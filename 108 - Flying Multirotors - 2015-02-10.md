@@ -50,13 +50,13 @@ A rare occurrence. I woke up and heard the. Shh. Shh. Of the garbage truck,
 Uh-huh.
 
 [00:01:34] Adam:  
-and made it downstairs in time to get my garbage on the street.
+And made it downstairs in time to get my garbage on the street.
 
 [00:01:46] Will:  
 You made the run
 
 [00:01:47] Adam:  
-and picked up. Yeah.
+And picked up. Yeah.
 
 [00:01:47] Will:  
 That is hard to do.
@@ -86,7 +86,7 @@ Yeah, they do. But here in my neighborhood, I think that the trash pass - how do
 Okay,
 
 [00:02:09] Adam:  
-and then the other two are like eight and nine a.m.
+And then the other two are like eight and nine a.m.
 
 [00:02:23] Norm:  
 It's never at the same time.
@@ -101,10 +101,10 @@ Never same time. I can leave, and the neighbors, every all the garbage will be o
 The missing the run is
 
 [00:02:33] Norm:  
-because you're paying a lot per month,
+Because you're paying a lot per month,
 
 [00:02:36] Adam:  
-and you can also actually you can get them to make a special trip.
+And you can also actually you can get them to make a special trip.
 
 [00:02:40] Norm:  
 That's no.
@@ -119,7 +119,7 @@ When I lived in Tennessee in the sub in the deep suburbs in the real suburbs, no
 Nice,
 
 [00:02:43] Will:  
-like I was dragging. And this wasn't fancy wheeled cans; it was like the metal banging cans.
+Like I was dragging. And this wasn't fancy wheeled cans; it was like the metal banging cans.
 
 [00:03:02] Adam:  
 At that point, you're making his morning.
@@ -140,10 +140,10 @@ Right, and he's like, " Oh, cool! Now I got a story."
 Isn’t that interesting? The iconic, the prototypical garbage can in all our minds, even though none of us have used this garbage can for years, is still
 
 [00:03:21] Adam:  
-the galvanized
+The galvanized
 
 [00:03:22] Norm:  
-metal cylinder.
+Metal cylinder.
 
 [00:03:23] Will:  
 I use those for kindling; they're great for that. So that's where the kindling for fireplaces.
@@ -209,7 +209,7 @@ Just leave a blank here, and I'll dub it in.
 Thank you. Just dub it in,
 
 [00:04:45] Will:  
-like in my voice,
+Like in my voice,
 
 [00:04:46] Adam:  
 David. There we go.
@@ -218,7 +218,7 @@ David. There we go.
 Yes,
 
 [00:04:46] Adam:  
-and I, Janet is a friend of mine. Cole has become a friend of mine, and so has David. And I've done lots of stuff for them over the years when they come. So I've interviewed the all the puppeteers from Labyrinth on stage at the Castro. I've participated with RiffTrax, Bill Corbett, Kevin Murphy, those guys at the on stage at the Castro multiple times. We do a w00tstock Founders Night every year, so
+And I, Janet is a friend of mine. Cole has become a friend of mine, and so has David. And I've done lots of stuff for them over the years when they come. So I've interviewed the all the puppeteers from Labyrinth on stage at the Castro. I've participated with RiffTrax, Bill Corbett, Kevin Murphy, those guys at the on stage at the Castro multiple times. We do a w00tstock Founders Night every year, so
 
 [00:05:15] Norm:  
 It's not just stand-up comedy.
@@ -233,7 +233,7 @@ It’s all kinds of comedy.
 No, it's all kinds of comedy. It is storytelling. It is stand-up. It is you know
 
 [00:05:24] Norm:  
-retrospective,
+Retrospective,
 
 [00:05:25] Adam:  
 retrospective tributes. So we did a tribute to Spinal Tap and Harry Shearer, Michael McKean, and Christopher Guest. Now I know Chris Christopher Guest a little bit. We have we are social and friendly. His son has watched a and he by default have watched a tremendous amount of MythBusters over the years, and that's how we met.
@@ -248,7 +248,7 @@ I interviewed him on stage at the Nourse as part of City Arts and Lectures a cou
 Wow,
 
 [00:05:49] Adam:  
-and I was nervous about this interview. These guys are like legends.
+And I was nervous about this interview. These guys are like legends.
 
 [00:06:02] Will:  
 Well, they clearly have worked together long enough, not just on Spinal Tap but on other stuff too, that they have a rhythm and a language that, like they know what the jokes what the punchlines are going to be.
@@ -272,19 +272,19 @@ So, in addition to all this, the Nourse is right around the corner from Traci De
 Right. They
 
 [00:06:54] Adam:  
-accepted. And look, all of this is by way of saying we had a fantastic dinner. They're lovely guys. They still love each other. They still make each other laugh hysterically, which they did repeatedly throughout dinner. So it was like. It was Spinal Tap Fantasy Camp for me. Watching these guys sort of play off of each other,
+Accepted. And look, all of this is by way of saying we had a fantastic dinner. They're lovely guys. They still love each other. They still make each other laugh hysterically, which they did repeatedly throughout dinner. So it was like. It was Spinal Tap Fantasy Camp for me. Watching these guys sort of play off of each other,
 
 [00:06:54] Will:  
 Oh yeah,
 
 [00:06:54] Adam:  
-and watching them riff on different things, seeing the different bends of each of their senses of humor. I'm such a huge. I've been a huge fan of all of theirs for decades, right?
+And watching them riff on different things, seeing the different bends of each of their senses of humor. I'm such a huge. I've been a huge fan of all of theirs for decades, right?
 
 [00:07:28] Norm:  
 Independently, also
 
 [00:07:29] Adam:  
-independently. Project Chris and Michael wrote one of my favorite early film school movies, The Big Picture with Kevin Bacon. It's a fantastic movie. And then Christopher Guest was, of course, the Six Fingered Man in Princess Bride. Michael McKean, Lenny of Lenny and Squiggy of Laverne and Shirley. I didn't even realize until a few years ago they were actually writers on that show.
+Independently. Project Chris and Michael wrote one of my favorite early film school movies, The Big Picture with Kevin Bacon. It's a fantastic movie. And then Christopher Guest was, of course, the Six Fingered Man in Princess Bride. Michael McKean, Lenny of Lenny and Squiggy of Laverne and Shirley. I didn't even realize until a few years ago they were actually writers on that show.
 
 [00:07:50] Will:  
 Oh yeah.
@@ -317,7 +317,7 @@ It is a really good burger, and it's a good burger town. Just to be clear,
 Yes,
 
 [00:08:55] Will:  
-like there are lots of good burgers here.
+Like there are lots of good burgers here.
 
 [00:09:01] Adam:  
 So that was just that was fantastic. I came home like on a cloud.
@@ -368,7 +368,7 @@ I had a couple of the Parrot drones. I didn't find them that easy to fly. I didn
 The iPhone controls were bad,
 
 [00:10:07] Adam:  
-and the footage, the low-res footage was was shite. The Inspire, on the other hand, is a magnificent piece of kit that I'm continually blown away by. And I know that you know Jamie and I were at their launch event for the Inspire. So you should take my opinion with a grain of salt, but I swear, up and down, this thing is incredible.
+And the footage, the low-res footage was was shite. The Inspire, on the other hand, is a magnificent piece of kit that I'm continually blown away by. And I know that you know Jamie and I were at their launch event for the Inspire. So you should take my opinion with a grain of salt, but I swear, up and down, this thing is incredible.
 
 [00:10:28] Will:  
 Just, I mean, just that that thing exists. All of those things, like from the $500 kit quads that you put together at home, all the way up to $3,000 or $4,000 for something that's pro, semi pro level in a lot of cases, is amazing.
@@ -467,7 +467,7 @@ So this is where we should talk about safety, right?
 Well, okay. So
 
 [00:12:35] Norm:  
-and safety is the other unique thing I think Adam brings to it.
+And safety is the other unique thing I think Adam brings to it.
 
 [00:12:38] Adam:  
 Understand that, yeah, I wouldn't have done that if I didn't feel 100% confident that that would have come out okay. I didn't fly from the same place we'd flown from earlier. I was line of sight, and even still, I watched as I passed by the metal gantry.
@@ -530,7 +530,7 @@ You kind of go otaku.
 Go otaku, yes, man. And I've also been making a checklist, which is really important because even though the Inspire makes a lot of things really easy, you do want to pay attention to the buildings around you, what the minimum height will be for return, because if you lose signal, the Inspire will rise to that height and fly across you. And if you have set a height lower than the buildings you're in, it's just going to fly into
 
 [00:15:08] Will:  
-trees, buildings, power lines, the whole thing. Yeah.
+Trees, buildings, power lines, the whole thing. Yeah.
 
 [00:15:10] Adam:  
 You want to choose a clear frequency. You want to look at the frequency spread and choose one that's not alone among a lot of interference. You want to choose one within a field of some clear signals.
@@ -557,7 +557,7 @@ With the Phantom.
 If we're doing other type of production with microphones all the frequencies, or other people
 
 [00:15:38] Will:  
-with other
+With other
 
 [00:15:39] Norm:  
 quadcopters.
@@ -713,7 +713,7 @@ And by passing, right? Everybody's the representative of their hobby, which is s
 And the FAA actually, I was reading the regulations last night. Among the regulations for more than X number of pound for hobby planes of higher than a certain amount of poundage,
 
 [00:22:00] Will:  
-like three kilograms or something, right?
+Like three kilograms or something, right?
 
 [00:22:01] Adam:  
 Yeah, you can fly them higher if you have a certification from your local community-based flying group. So the FAA recognizes the authority and the ability of local groups to self-police, which is fantastic. That's exactly the way all this should work. So I just made a sample checklist here, but on the bottom, I just thought I should put a slogan. Go slow. Don't be an idiot. That; those are two great axioms to follow. You know, if you are not sure what's happening, stop.
@@ -734,7 +734,7 @@ Well, you don't have the instincts.
 No,
 
 [00:22:45] Will:  
-like I mean, even Norm and I, who've flown quite a bit at this point, don't have that always looking for a place to land instinct, and don't have the kind of reactions that people who are even novice racers have when they don't have to think. Oh, okay, right stick is this, left stick is this.
+Like I mean, even Norm and I, who've flown quite a bit at this point, don't have that always looking for a place to land instinct, and don't have the kind of reactions that people who are even novice racers have when they don't have to think. Oh, okay, right stick is this, left stick is this.
 
 [00:22:45] Norm:  
 Well, muscle memory.
@@ -764,7 +764,7 @@ That's what Batman would do.
 It is what Batman would do. So,
 
 [00:24:42] Norm:  
-mind your surroundings.
+Mind your surroundings.
 
 [00:24:43] Adam:  
 I will. I will. I'll give you the files for this checklist. You post them, and I'd love feedback for other things that should go on there. I've tried to be pretty complete and pretty cross-platform. I recognize that all drones are different and systems are different, but still, choosing clear frequencies and many best practices apply across them.
@@ -788,7 +788,7 @@ I didn't know that. That's terrifying.
 Yeah, that was just. I was just reading about that yesterday. I think on Gizmodo. I can't remember when. But yeah, terrifying
 
 [00:25:34] Norm:  
-technology.
+Technology.
 
 [00:25:36] Adam:  
 Well, and basically, that's just going to force companies like 3D robotics and DJI to have countermeasures for that sort of thing. Not just have it be open,
@@ -806,7 +806,7 @@ The other thing is.
 What could possibly go wrong? Def Con. Yeah,
 
 [00:25:54] Will:  
-don't fly your quad at Def Con.
+Don't fly your quad at Def Con.
 
 [00:25:55] Adam:  
 Look, I think the main thing that I want to just to talk about is that really everybody who's flying a drone, even little tiny ones, you fly a little tiny five ounce drone into your brother's eye, and the news will cover it, right? Like, so every one of us is responsible for you like this thing, then consider yourself responsible for representing the hobby and think about it like that with the stuff you do.
@@ -818,13 +818,13 @@ Well, and one one last smaller note: when you're dealing with something like thi
 And go on the forums and check out other people's results with upgrading that firmware. You know, if you, yeah, it would be ridiculous to like a firmware update comes online at midnight for you to be flying at six a.m. the next morning in a public space with that firmware update is crazy. You need to
 
 [00:27:03] Will:  
-think about would you want to update the firmware for your car, right?
+Think about would you want to update the firmware for your car, right?
 
 [00:27:03] Adam:  
 Right,
 
 [00:27:03] Will:  
-and just take it on the freeway the next day.
+And just take it on the freeway the next day.
 
 [00:27:07] Adam:  
 I mean, remember the most recent iPhone,
@@ -833,7 +833,7 @@ I mean, remember the most recent iPhone,
 Yeah,
 
 [00:27:07] Adam:  
-update.
+Update.
 
 [00:27:11] Will:  
 Oops, we're gonna do over, guys. I mean, of course, the theoretically, the people that are making the quads, whether it's DJI or APM Copter or 3D Robotics or whoever, is doing more testing than I would think you would do.
@@ -842,10 +842,10 @@ Oops, we're gonna do over, guys. I mean, of course, the theoretically, the peopl
 Of course, they are,
 
 [00:27:25] Will:  
-but still you're the one that's responsible at the end of the day. If your quad takes off because you put a bad firmware update and forgot to recalibrate the mag, the compass, or whatever,
+But still you're the one that's responsible at the end of the day. If your quad takes off because you put a bad firmware update and forgot to recalibrate the mag, the compass, or whatever,
 
 [00:27:33] Adam:  
-and it's more than who's responsible. It's like if it goes and hits somebody, it doesn't matter who's responsible. That's a terrible thing to happen.
+And it's more than who's responsible. It's like if it goes and hits somebody, it doesn't matter who's responsible. That's a terrible thing to happen.
 
 [00:27:40] Will:  
 Well, I mean, yeah, but you like that's you that's on you.
@@ -863,7 +863,7 @@ Yeah, it is really like I can't describe my joy at playing with this thing and f
 multi rotor
 
 [00:28:12] Adam:  
-multi rotor. Sorry, UAS unmanned
+Multi rotor. Sorry, UAS unmanned
 
 [00:28:16] Norm:  
 UAV
@@ -914,7 +914,7 @@ Okay.
 Yeah, you run it right out of the DJI Pilot app on the iPad on the controller
 
 [00:29:22] Will:  
-using the sticks.
+Using the sticks.
 
 [00:29:23] Adam:  
 Yeah, and you have to turn on the quad the multirotor. You have to turn on the Inspire. Because Eric Cheng told me it's actually using the drone software to work with the flight simulator.

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:30] Kishore:  
-and I'm Mayor McCheese.
+And I'm Mayor McCheese.
 
 [00:00:31] Adam:  
 Mayor McCheese.
@@ -23,7 +23,7 @@ My goodness, we're here.
 It's actually Kishore, by the way. It’s Kishore.
 
 [00:00:36] Norm:  
-for people listening on the audio podcast. We are here at Silicon Valley Comic Con, the second one ever, and we're having a great time. It's been a fun weekend.
+For people listening on the audio podcast. We are here at Silicon Valley Comic Con, the second one ever, and we're having a great time. It's been a fun weekend.
 
 [00:00:47] Adam:  
 It has been a really fun weekend, and having been at the first one last year and at the second one this year, it's lovely to see the ways in which the con is bigger, to be sure. But the thing... the thing that I find most invigorating is that it's deeper. And what I mean is, I see so much. I see more effort put into the costumes. I see more custom. I see more mashups. I see more kids and diversity. It's just, it's fantastic moving around the floor here.
@@ -56,7 +56,7 @@ Well, there were the resistor hats where they literally
 Yes
 
 [00:03:41] Kishore:  
-made knit hats with resistor diagrams on them, which were pretty funny.
+Made knit hats with resistor diagrams on them, which were pretty funny.
 
 [00:03:45] Adam:  
 Yes, but when what I mean is also the what is the thing that the papers are going to keep on printing, right? The paper newspapers, papers of records. They loved just writing the words " pussy hat." It was clear, and at the science march, all of these amazing signs, including you know you and I finished. Finish the rally at Justin Herman Plaza with what do we want? Evidence-based. What was it? Evidence-based policies. When do we want it? After peer review.
@@ -116,19 +116,19 @@ I don't think so. I think there's still a purity to the idea that people underst
 I can introduce you to some suffering scientists, but
 
 [00:10:38] Norm:  
-and every science communicator I know, present company included, loves their job.
+And every science communicator I know, present company included, loves their job.
 
 [00:10:43] Adam:  
 Yes,
 
 [00:10:44] Kishore:  
-absolutely. I do want to call out one other thing that was just spectacular. We had a special guest speaker that just showed up the last minute with Baratunde Thurston,
+Absolutely. I do want to call out one other thing that was just spectacular. We had a special guest speaker that just showed up the last minute with Baratunde Thurston,
 
 [00:10:53] Adam:  
 Dude,
 
 [00:10:53] Kishore:  
-producer of The Daily Show from The Onion.
+Producer of The Daily Show from The Onion.
 
 [00:10:56] Adam:  
 I love that guy.
@@ -149,10 +149,10 @@ He was amazing.
 He talked about it. His mom. He talked about. How she was a government scientist. It was just beautiful. And then, as I was walking up Market Street, I am talking to people in the crowd, and he comes, grabs me, pulls me off to the side of the street, and he's like, " This guy organized this thing." And he's like, " He's a star. You should make scientists the star on just the side of the street on Market Street." It was so beautiful. I am forever impressed with his sense of where science can be in this land. And he, yeah,
 
 [00:11:33] Adam:  
-his talk was wonderful, really, and off the top of his head too, which frankly blows my mind,
+His talk was wonderful, really, and off the top of his head too, which frankly blows my mind,
 
 [00:11:39] Kishore:  
-which makes me have more respect for comedians than ever before.
+Which makes me have more respect for comedians than ever before.
 
 [00:11:42] Adam:  
 Well, I told him I was like we were talking backstage, and I was like I was still working my talk this morning. Do you how long how late do you engage with the writing process? And he was like, " I am still doing it right here."
@@ -164,10 +164,10 @@ But how have things been going down here?
 Things have been going great. I mean, so much. That's the other thing. Like, there's so much going on in the Bay Area this weekend. For all the how powerful yesterday was, you're here today, Kishore, wearing a Mayor McCheese cosplay and
 
 [00:11:57] Kishore:  
-vote McCheese,
+Vote McCheese,
 
 [00:12:12] Adam:  
-vote McCheese, people's right to cheese.
+Vote McCheese, people's right to cheese.
 
 [00:12:15] Norm:  
 So we've been here. We're actually recording in our cosplay repair shop. We've partnered with the organizers of this convention, Silicon Valley Comic Con, and it's the first time we're doing this. And we talked about it last week in the podcast. You've actually had this idea in your head for a long time, and we dipped our toes in it.
@@ -176,7 +176,7 @@ So we've been here. We're actually recording in our cosplay repair shop. We've p
 And this is - it's not an original idea. I saw the first time I saw this was at DragonCon, probably 10 years ago now. Somebody walking around with a repair kit on their body, helping people fix with safety pins and zip ties and glue and acrylic paint, fix whatever was broken in their costumes. Because as an avid cosplayer, I'm here to tell you, nothing ever goes as you planned,
 
 [00:12:53] Norm:  
-and no one ever wants to make that long walk back to the hotel on a hot day.
+And no one ever wants to make that long walk back to the hotel on a hot day.
 
 [00:12:58] Adam:  
 And so yeah, we've had a repair table set up here all day.
@@ -272,7 +272,7 @@ He McCoys it, yeah. And Gordon's fantastic as a three PO performer himself. We a
 Yeah,
 
 [00:17:10] Norm:  
-he just it transforms.
+He just it transforms.
 
 [00:17:24] Kishore:  
 You've worn a lot of hot costumes.
@@ -326,10 +326,10 @@ Wait, you just glossed it. Why do you need iPhones to power a Totoro?
 So one iPhone is wirelessly looking through the GoPro that's on my head, so that's how I see out
 
 [00:19:42] Norm:  
-and illuminating his face
+And illuminating his face
 
 [00:19:44] Adam:  
-and illuminating my face. But then I also wanted Totoro to have a voice, so Jeremy Williams found me an app called Robo Voice, which does a pitch shift. And he did the research and found me the correct splitter that works with the iPhone to split off out of the iPhone's jack, both a microphone and a headphone jack that goes to a UE Boom speaker underneath Totoro. So I can make sounds.
+And illuminating my face. But then I also wanted Totoro to have a voice, so Jeremy Williams found me an app called Robo Voice, which does a pitch shift. And he did the research and found me the correct splitter that works with the iPhone to split off out of the iPhone's jack, both a microphone and a headphone jack that goes to a UE Boom speaker underneath Totoro. So I can make sounds.
 
 [00:19:44] Unknown speaker:  
 [unclear: Roar! / I can roar.]
@@ -359,7 +359,7 @@ Yes.
 Yeah.
 
 [00:20:59] Adam:  
-and put it on her head.
+And put it on her head.
 
 [00:21:00] Norm:  
 Yes, yes.
@@ -368,7 +368,7 @@ Yes, yes.
 This is the most Simone thing ever. But
 
 [00:21:03] Adam:  
-she asked me; she emailed me and said, " Do you think that Woz will mind that I that I took apart a Mac to do this?"
+She asked me; she emailed me and said, " Do you think that Woz will mind that I that I took apart a Mac to do this?"
 
 [00:21:03] Kishore:  
 No way.
@@ -401,7 +401,7 @@ The Finder logo.
 Yeah,
 
 [00:21:28] Adam:  
-that's great.
+That's great.
 
 [00:21:28] Norm:  
 Photos of that.
@@ -422,7 +422,7 @@ Great. It was like it wasn't intentionally in incognito, but it ended up being s
 Yeah,
 
 [00:21:42] Norm:  
-and got really excited, and that was very pleasant.
+And got really excited, and that was very pleasant.
 
 [00:22:06] Adam:  
 Listen, one thing I want to do, and I would feel remiss if I didn't say this. I do. We do a lot at the cons. We cover a ton of different things. We get dozens of videos out of every con we go to, and I get to fulfill my childhood fantasy of putting on costumes of great elaboration and wear them on the floor, usually for between 30 minutes and 60 minutes, and I come back sweaty and exhausted and exhilarated. But this con is full of people who wake up at seven a.m. in their hotel, maybe blocks from the convention, because hotel rooms are hard to find in towns where a con is happening, and they put on a hot costume and they wear it all day long. That is a level of dedication and commitment to the act that I am. I want to tip my hat to because that's real. All I'm doing is I'm. I'm what do you call it? I'm a little bit of a cosplay tourist because I get to do it under these kind of idealized conditions, and I understand the dedication these cosplayers show and the beautiful handmade costumes. We took tons of pictures with people.
@@ -434,7 +434,7 @@ Yes.
 Yesterday,
 
 [00:23:16] Norm:  
-we met. There was a whole masquerade, the costume contest, and afterwards, we invited the participants to come back here and get some photos so we can check out their costumes. Honestly, and there are some really beautiful, like some of the most simpler designs, ideas.
+We met. There was a whole masquerade, the costume contest, and afterwards, we invited the participants to come back here and get some photos so we can check out their costumes. Honestly, and there are some really beautiful, like some of the most simpler designs, ideas.
 
 [00:23:29] Kishore:  
 They're charming when they're simple. Sometimes.
@@ -464,7 +464,7 @@ My thought was, I love that. I can tell that was made by the person who was wear
 Now, Adam, I know you have a big panel later today, and your autograph session. I hope you get a chance though to walk the floor a little bit. There's some really cool stuff. There's actually a screen used auction happening next door where they have some amazing props
 
 [00:25:17] Adam:  
-from
+From
 
 [00:25:18] Norm:  
 Robocop, Back to the Future 2, Superman.
@@ -482,7 +482,7 @@ The K2SO is amazing. The paper one?
 Yeah, I just started seeing K two S Os recently going to cons. I it is so phenomenal because it just is the least humanoid shape possible with how it like cuts in at the thorax. So seeing those people out there together in that way,
 
 [00:25:57] Adam:  
-totally. And the one that we covered recently on tested that you saw at Frank's prop party at the RPF prop party at Frank's shop. I've been following that build, and it is a build I would love to do at some point because K2SO is such a great character, and to do it in that Bunraku style - is that the way to describe it?
+Totally. And the one that we covered recently on tested that you saw at Frank's prop party at the RPF prop party at Frank's shop. I've been following that build, and it is a build I would love to do at some point because K2SO is such a great character, and to do it in that Bunraku style - is that the way to describe it?
 
 [00:26:13] Norm:  
 I'm not sure, but I think so. Yeah, where every one of your motions, your hands and your legs -
@@ -542,7 +542,7 @@ Awesome, and we'll hope to see you guys at future conventions where we'll hope t
 Absolutely,
 
 [00:28:01] Norm:  
-we'll be absolutely doing that. We have a lot of cool stuff on tested this week. People are listening to this on Tuesday, Wednesday is four two six, which is Alien Day.
+We'll be absolutely doing that. We have a lot of cool stuff on tested this week. People are listening to this on Tuesday, Wednesday is four two six, which is Alien Day.
 
 [00:28:10] Kishore:  
 No, no, Norm. No, we're not letting this be a thing.

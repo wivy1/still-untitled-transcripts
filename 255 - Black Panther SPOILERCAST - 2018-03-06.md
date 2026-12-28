@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:35] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:36] Adam:  
 Hey, everybody. Hello.
@@ -41,7 +41,7 @@ I don't think anyone anticipated that.
 I
 
 [00:00:56] Adam:  
-the jet ski was great.
+The jet ski was great.
 
 [00:00:57] Will:  
 I haven't slept yet. I was up all night just. Partying, celebrating - I couldn't get enough.
@@ -80,19 +80,19 @@ Selfie. Camera cuts to joke subject. Fish sex joke. We had a dispute about this,
 So as is my tradition post. Birth of my child, I vacate the house on Oscar Day around the time the red carpet stuff starts, so that Gina can like
 
 [00:02:03] Adam:  
-enjoy it.
+Enjoy it.
 
 [00:02:03] Will:  
-can bathe in it without any chance of distraction.
+Can bathe in it without any chance of distraction.
 
 [00:02:07] Adam:  
 Yeah,
 
 [00:02:07] Will:  
-so I saw Peter Rabbit instead of watching the Oscars yesterday, and I don't encourage anybody to do that
+So I saw Peter Rabbit instead of watching the Oscars yesterday, and I don't encourage anybody to do that
 
 [00:02:12] Adam:  
-to do the full operation or just to see Peter Rabbit.
+To do the full operation or just to see Peter Rabbit.
 
 [00:02:14] Will:  
 No, it's nice to get like if one person is more invested in the whole, you know, the soiree.
@@ -101,7 +101,7 @@ No, it's nice to get like if one person is more invested in the whole, you know,
 Yeah,
 
 [00:02:19] Will:  
-it's nice to vacate. I think, but Peter Rabbit, I would say, is probably a hard miss if you have any affinity for Peter Rabbit.
+It's nice to vacate. I think, but Peter Rabbit, I would say, is probably a hard miss if you have any affinity for Peter Rabbit.
 
 [00:02:25] Adam:  
 Well, I enjoyed the Oscars last night. I, you know, it is often a grind, and this year was no no no difference. But at the same time, a lot of great stuff was deservedly awarded for its excellence.
@@ -110,7 +110,7 @@ Well, I enjoyed the Oscars last night. I, you know, it is often a grind, and thi
 Like, looking at the list of winners, I got I have very few complaints, which is unusual,
 
 [00:02:47] Norm:  
-isn't it? I mean, leading up to the Oscars past couple of years, you have all these math models you see on like Five Thirty Eight, and even I think New York Times did one of like statistical models leading up for the anticipation. And so, isn't it almost like you're watching just to see if the model's wrong?
+Isn't it? I mean, leading up to the Oscars past couple of years, you have all these math models you see on like Five Thirty Eight, and even I think New York Times did one of like statistical models leading up for the anticipation. And so, isn't it almost like you're watching just to see if the model's wrong?
 
 [00:03:03] Adam:  
 Except that this year, apparently, there was a bunch of writing about how the Best Picture category was really, really hard to predict this year.
@@ -119,7 +119,7 @@ Except that this year, apparently, there was a bunch of writing about how the Be
 Well, first, it's been hard to predict since they started having up to 10.
 
 [00:03:15] Adam:  
-entries. Right. Yeah, that's true. That's true.
+Entries. Right. Yeah, that's true. That's true.
 
 [00:03:16] Will:  
 Second, over the last what two or three years, they've dramatically increased the number of member voting members of the Academy,
@@ -128,7 +128,7 @@ Second, over the last what two or three years, they've dramatically increased th
 Yeah.
 
 [00:03:22] Will:  
-bringing in a lot more youthful and diverse crowd.
+Bringing in a lot more youthful and diverse crowd.
 
 [00:03:25] Adam:  
 That's good because I read some excerpts of Academy voters and their commentary on films,
@@ -137,7 +137,7 @@ That's good because I read some excerpts of Academy voters and their commentary 
 Yeah,
 
 [00:03:30] Adam:  
-including things like, " Oh, I really liked Get Out, but when I was watching interviews and saw Jordan Peele pull the race card, I thought that was overdoing it."
+Including things like, " Oh, I really liked Get Out, but when I was watching interviews and saw Jordan Peele pull the race card, I thought that was overdoing it."
 
 [00:03:41] Will:  
 What did they watch the same movie?
@@ -152,7 +152,7 @@ How many? It's like what 3,000 or 4,000 Academy voters or something.
 I don't know. I mean,
 
 [00:03:54] Norm:  
-as an institution, it is just - I don't think any more valid than you know the SAG Awards or Independent Spirit Awards. It's just the one that's the most well-known.
+As an institution, it is just - I don't think any more valid than you know the SAG Awards or Independent Spirit Awards. It's just the one that's the most well-known.
 
 [00:04:04] Will:  
 Well, it's they've been doing it for 90 years, and the Academy of Motion Picture Arts and Sciences is like, I mean they're movies.
@@ -164,7 +164,7 @@ Ah, now I know you didn't see this because you didn't watch it, but Adam, did yo
 Yes. So here's what happened. We're fast forwarding through
 
 [00:04:28] Norm:  
-the commercials.
+The commercials.
 
 [00:04:28] Adam:  
 Yeah. Through the commercials, and I see a bunch of shots.
@@ -182,7 +182,7 @@ We did the same thing.
 I gotta, I'm sorry, but I think I actually didn't even respond. I was like, " It's already happening. It's starting. I don't need to have this argument because we're about to watch something from the shining," and it turned out to be for
 
 [00:04:58] Norm:  
-the Academy Museum. Yeah, they're opening.
+The Academy Museum. Yeah, they're opening.
 
 [00:05:00] Adam:  
 Yeah, that was really cool.
@@ -278,7 +278,7 @@ I believe that is the case. Damn, she is such an awesome human. Such a great act
 Inclusion riders,
 
 [00:06:30] Adam:  
-what's that?
+What's that?
 
 [00:06:31] Norm:  
 Inclusion riders.
@@ -299,10 +299,10 @@ But one of them was that it was designed to be pretty and not to be legible, lik
 Right.
 
 [00:07:11] Will:  
-what the category was. It was just a small line along the bottom, or something like that. And this year, it was like some big ass, like 40 point Futura best picture on the outside of the envelope,
+What the category was. It was just a small line along the bottom, or something like that. And this year, it was like some big ass, like 40 point Futura best picture on the outside of the envelope,
 
 [00:07:21] Adam:  
-big enough for old people.
+Big enough for old people.
 
 [00:07:22] Will:  
 Yeah.
@@ -314,7 +314,7 @@ Do they air the science and technical Emmys?
 Oscars, you mean
 
 [00:07:27] Norm:  
-the Oscars? Sorry,
+The Oscars? Sorry,
 
 [00:07:28] Adam:  
 I'll. You know what? I don't know, but I suspect you know same in the same way that the Creative Arts Emmys, the Schmies that I have gone to, is cut down to like 75 minutes and aired on during the daytime on some.
@@ -338,7 +338,7 @@ I mean, so one of the things that Gina and I were talking about because she give
 Yeah,
 
 [00:08:09] Will:  
-because if you look at Holly Hunter in The Big Sick, I don't know if you saw that, but like she was unbelievable in that movie.
+Because if you look at Holly Hunter in The Big Sick, I don't know if you saw that, but like she was unbelievable in that movie.
 
 [00:08:15] Adam:  
 Phenomenal. Yep.
@@ -377,7 +377,7 @@ Yeah, I still had not seen the majority of them, but I've seen enough of the mov
 14 nominations,
 
 [00:09:06] Norm:  
-and then he went up and thanked. Everyone he's worked with,
+And then he went up and thanked. Everyone he's worked with,
 
 [00:09:09] Adam:  
 Yeah, no, he's an amazing guy. I heard this about Blade Runner and other films. He does not have a second unit.
@@ -398,7 +398,7 @@ Yeah, when you see the plane taking off at the airport, that's a separate team t
 Yeah, I mean,
 
 [00:09:33] Adam:  
-on Lord of the Rings, they had I think four and sometimes five units, and I know that Andy Serkis for the Hobbit films directed a lot of the ancillary film crews.
+On Lord of the Rings, they had I think four and sometimes five units, and I know that Andy Serkis for the Hobbit films directed a lot of the ancillary film crews.
 
 [00:09:44] Will:  
 Huh. I mean, part of me says, yeah, that's awesome that he's like watches the whole thing. The other part of me says, hey, that's a valuable spot for people who are coming up to like get time on camera.
@@ -467,7 +467,7 @@ So we're playing around and doing some projects with Broken Nerd, a wonderful ma
 I mean, look,
 
 [00:12:32] Adam:  
-but not to anyone's. Not that anyone's complaining. And holy cow, did I love that movie so so much!
+But not to anyone's. Not that anyone's complaining. And holy cow, did I love that movie so so much!
 
 [00:12:40] Will:  
 So I walked out of the theater, and it's one of like I don't often walk out of the theater and think, man, I would turn around and walk back right in and watch another showing of that. Had it not been the Friday after it opened, I would have turned right back around and gone right back into the next showing because it was exceptional.
@@ -485,7 +485,7 @@ Talk about world building. Yeah, that was one of the best examples of world buil
 So, I mean, that moment, the reveal,
 
 [00:13:34] Adam:  
-coming through the forest.
+Coming through the forest.
 
 [00:13:36] Will:  
 Let's decide what we're going to talk about, and then we should have a spoiler.
@@ -500,13 +500,13 @@ I mean, we usually do, just in case, like the three people that haven't seen it 
 Sure,
 
 [00:13:47] Norm:  
-sure, sure. Performances were great.
+Sure, sure. Performances were great.
 
 [00:13:49] Will:  
 Yeah,
 
 [00:13:49] Norm:  
-emotionally resonant.
+Emotionally resonant.
 
 [00:13:50] Will:  
 Score was fabulous.
@@ -527,7 +527,7 @@ Kendrick Lamar made an explicit album, true to the film,
 Mm hmm.
 
 [00:14:08] Will:  
-for this PG. Is it PG?
+For this PG. Is it PG?
 
 [00:14:11] Adam:  
 PG 13
@@ -581,7 +581,7 @@ Let's do it.
 Yeah, let's get into spoilers. Okay, spoilers are happening
 
 [00:16:35] Will:  
-now. So the moment that they fly through the force field and see like Wakanda City, I don't know what it's called.
+Now. So the moment that they fly through the force field and see like Wakanda City, I don't know what it's called.
 
 [00:16:41] Norm:  
 Yeah.
@@ -617,7 +617,7 @@ I mean, opens up in Oakland, and then when they jump back to that flashback, and
 Yeah,
 
 [00:18:00] Norm:  
-and then how it goes back full circle to the very end, the very last scene nails that landing.
+And then how it goes back full circle to the very end, the very last scene nails that landing.
 
 [00:18:06] Will:  
 Yeah, it's the very last scene. It's been a while since I saw it. The very last scene is when Killmonger.
@@ -629,7 +629,7 @@ No, no, it's in,. In when they go back to Oakland.
 Oh,
 
 [00:18:12] Norm:  
-and the kid walks up to him, and says, " Who are you?" And when they reveal themselves, not only to the world but to the kids there,
+And the kid walks up to him, and says, " Who are you?" And when they reveal themselves, not only to the world but to the kids there,
 
 [00:18:19] Will:  
 Yeah.
@@ -653,7 +653,7 @@ I mean, and that's. I mean, it's a riff on that.
 Yeah,
 
 [00:18:40] Norm:  
-it's a riff on the Batman. At the end of you know Batman Dark Knight, right? It's a riff on all that that trope of the superhero revealing
+It's a riff on the Batman. At the end of you know Batman Dark Knight, right? It's a riff on all that that trope of the superhero revealing
 
 [00:18:48] Adam:  
 Self-actualization.
@@ -668,7 +668,7 @@ Yeah, and like I love Marvel for getting out of the way of its own movies.
 That's what sometimes
 
 [00:19:02] Adam:  
-feels like you're watching.
+Feels like you're watching.
 
 [00:19:04] Will:  
 I mean, it seems like they're doing that more because Thor was kind of the same way. Thor, Thor
@@ -680,7 +680,7 @@ Ragnarok was like a
 Yeah,
 
 [00:19:09] Adam:  
-a deeply New Zealand film and its sense of humor and play and folly. I mean, you know, this is a movie with a bunch of jokes that don't feel at all like Hollywood style jokes, and yet they totally scan and work.
+A deeply New Zealand film and its sense of humor and play and folly. I mean, you know, this is a movie with a bunch of jokes that don't feel at all like Hollywood style jokes, and yet they totally scan and work.
 
 [00:19:23] Will:  
 I mean, if they cut across during one of the fight scenes and like Jermaine Clements over there strumming a ukulele and singing, that would have been okay. I would have been okay with that. Yeah, so I mean, I don't know what like. Look, a lot of the stuff in Black Panther, I feel like I am woefully under equipped to discuss intelligently, and I don't think we need more.
@@ -689,10 +689,10 @@ I mean, if they cut across during one of the fight scenes and like Jermaine Clem
 I think the cultural implications of Black Panther have been covered extensively, and it's also a great film, and that's
 
 [00:19:47] Norm:  
-that's the
+That's the
 
 [00:19:48] Adam:  
-loveliest thing about the idea of this type of cultural normalization of bringing people closer together by giving them things to enjoy together.
+Loveliest thing about the idea of this type of cultural normalization of bringing people closer together by giving them things to enjoy together.
 
 [00:19:57] Norm:  
 Extremely efficient and competent in its action and its sequences. There is a great video that I think director Ryan Coogler did with Variety or Vanity Fair, where he maps out the casino scene, the fight scene in the casino, and it was one of the first scenes they shot. And it's a series on that YouTube channel where directors talk, and I think Taika Waititi did same thing for Thor.
@@ -761,10 +761,10 @@ I don't think he's in Civil War.
 Okay,
 
 [00:21:50] Norm:  
-his arm gets cut off by Ultron, and that's when he comes back. Yeah,
+His arm gets cut off by Ultron, and that's when he comes back. Yeah,
 
 [00:21:54] Will:  
-comes back with the vibranium arm.
+Comes back with the vibranium arm.
 
 [00:21:55] Norm:  
 Yeah,
@@ -785,13 +785,13 @@ Is such a good character, such a yeah, such a great portrayal, such a really goo
 Oh yeah,
 
 [00:22:38] Adam:  
-like I was like, oh wow, they wow, wow, yeah,
+Like I was like, oh wow, they wow, wow, yeah,
 
 [00:22:42] Will:  
 Yeah,
 
 [00:22:43] Adam:  
-that's great.
+That's great.
 
 [00:22:44] Will:  
 That's really good.
@@ -827,7 +827,7 @@ Visiting the Proles is a weird thing to
 That was peculiar. One of the Ellen years, they tromped a bunch of people through stage that thought they were on a tour of the Kodak Center or something. Yeah,
 
 [00:23:24] Norm:  
-same thing.
+Same thing.
 
 [00:23:24] Adam:  
 Yeah, right, right, right,
@@ -842,13 +842,13 @@ Yeah, so, you know, this is completely off topic. I want to shout out. I finally
 Okay,
 
 [00:23:35] Will:  
-the score on Justice League that Danny Elfman did,
+The score on Justice League that Danny Elfman did,
 
 [00:23:38] Adam:  
 Yeah,
 
 [00:23:38] Will:  
-is exceptional.
+Is exceptional.
 
 [00:23:39] Adam:  
 Oh, okay.
@@ -878,19 +878,19 @@ Yeah, he's like this is the Superman song, and he used the original John William
 Yeah,
 
 [00:24:11] Will:  
-all work together.
+All work together.
 
 [00:24:12] Adam:  
 Amazing
 
 [00:24:12] Will:  
-in the context of this film.
+In the context of this film.
 
 [00:24:15] Adam:  
 Okay,
 
 [00:24:15] Will:  
-and I thought I thought it was lovely.
+And I thought I thought it was lovely.
 
 [00:24:18] Adam:  
 Um.
@@ -902,7 +902,7 @@ Speaking of Wonder Woman, you have a sword there,
 I do.
 
 [00:24:21] Norm:  
-and recently we can tease if you're watching the video. Adam's been working on this sword. Now you didn't build this from scratch.
+And recently we can tease if you're watching the video. Adam's been working on this sword. Now you didn't build this from scratch.
 
 [00:24:26] Adam:  
 No, no, no, no. This is from a big bad toy store.
@@ -944,7 +944,7 @@ Right? And as a licensee, the people who have who pay money to get the rights to
 Yep,
 
 [00:27:02] Norm:  
-and rebuilding it.
+And rebuilding it.
 
 [00:27:04] Adam:  
 And so yeah, we'll show my results when we're all done. This is not one we're covering on camera because I'm it's probably going to take me dozens of hours of work over many days to do this. So it's just sitting on my bench with some files near it, and every time I have an extra 30 minutes, I kind of work on it for a bit.
@@ -1037,7 +1037,7 @@ Yeah, the stuff that we scanned, yeah, we built a fake not. Not at all like this
 Felt somewhat familiar,
 
 [00:31:18] Will:  
-and those will both be out real soon. The nano machines episode will be out this week, I think. We're doing final testing on that.
+And those will both be out real soon. The nano machines episode will be out this week, I think. We're doing final testing on that.
 
 [00:31:24] Norm:  
 Very cool. All right, thanks for watching.

@@ -194,7 +194,7 @@ But having the coffee and then the coffee having almost no effect.
 Right. I don't
 
 [00:03:49] Norm:  
-know. It just works.
+Know. It just works.
 
 [00:03:51] Rebecca:  
 Weird.
@@ -272,7 +272,7 @@ Of the wedding. And my friends Don and Angel. He is a really he's got he's an ec
 as the officiant
 
 [00:05:45] Rebecca:  
-as the officiant. And my record I'm two for three. In terms of the divorce rate, yeah.
+As the officiant. And my record I'm two for three. In terms of the divorce rate, yeah.
 
 [00:05:51] Adam:  
 No.
@@ -554,7 +554,7 @@ Oh, good question. I don't know offhand.
 I think I'm wrong about that, but
 
 [00:13:47] Rebecca:  
-she's clearly modeled on her. Yeah,
+She's clearly modeled on her. Yeah,
 
 [00:13:49] Adam:  
 Yeah, and
@@ -569,7 +569,7 @@ Oh, the neglectful mother.
 Yes, well,
 
 [00:13:56] Norm:  
-the one from Mad Men.
+The one from Mad Men.
 
 [00:13:57] Rebecca:  
 But the
@@ -653,10 +653,10 @@ The friendship. between the kids.
 Oh, the friendships between the kids was really lovely, and specifically, I thought the opening Dungeons and Dragons scenes - one of the most efficient bits of storytelling I have ever seen - was like, " Oh, your goal as a screenwriter is in two and a half minutes show me everything that's good about being 12 and playing D and D. Go!" Yeah, and they really did,
 
 [00:17:03] Norm:  
-and then still use those elements to then tell the story. It's the overture. It is. Yeah,
+And then still use those elements to then tell the story. It's the overture. It is. Yeah,
 
 [00:17:09] Adam:  
-the overture for the entire arc, and that's magnificent.
+The overture for the entire arc, and that's magnificent.
 
 [00:17:12] Rebecca:  
 And also it was the wrap up for it too. Like, here's what we just saw, and what we might see in season two. Right. There's a lot of fan theories about the you know the strange flowers in the cave and the princess. That's what they mention at the end. They're playing D and D. He wraps up the campaign, and they say, " Well, but what about these?" Three things, and so it was the like stuck up princess or something, the strange flowers in the cave, and one other thing, and so everybody's trying to figure out what each of these things refers to and how they're going to you know pay off in season two.
@@ -668,16 +668,16 @@ Well, and not only are the relationships with the kids amazing, but the acting. 
 Well, was the show
 
 [00:18:04] Adam:  
-as modern?
+As modern?
 
 [00:18:04] Unknown:  
 Yeah.
 
 [00:18:04] Adam:  
-feels just as
+Feels just as
 
 [00:18:06] Norm:  
-was the show produced in that way? Because one of these shows are like bought as a season, like they do all eight episodes, they probably film once, unlike shows where they need to film a pilot as a proof of concept and maybe they
+Was the show produced in that way? Because one of these shows are like bought as a season, like they do all eight episodes, they probably film once, unlike shows where they need to film a pilot as a proof of concept and maybe they
 
 [00:18:18] Adam:  
 This pilot feels much more contiguous with the other eight.
@@ -734,10 +734,10 @@ Mm-hmm.
 Again, we're
 
 [00:19:18] Rebecca:  
-just assuming
+Just assuming
 
 [00:19:18] Adam:  
-you watched the show at this point.
+You watched the show at this point.
 
 [00:19:19] Unknown:  
 Yep. Yep. Yep.
@@ -758,10 +758,10 @@ The bark closed around her.
 Yeah. Yeah. What are you doing? But I think Nancy is another good example of. She plays into some '80s stereotypes but also subverts some of them because when she's first introduced, she's introduced as the hot older sister who's too cool for her little brother's friends. Because if you'll recall, the one jokester kid tries to offer Dustin offers her some pizza, and like so, you think that what's coming is like he's got a crush on her, and she doesn't even see him. But then he'll be heroic in the end, and she'll recognize him. And it's no, that's
 
 [00:20:05] Norm:  
-not not at all
+Not not at all
 
 [00:20:06] Rebecca:  
-how things go down. She has her own arc that's happening, and it has nothing to do with them.
+How things go down. She has her own arc that's happening, and it has nothing to do with them.
 
 [00:20:12] Norm:  
 And also, they do the like she used to be cool, and so it's not out of nowhere.
@@ -770,7 +770,7 @@ And also, they do the like she used to be cool, and so it's not out of nowhere.
 Yeah
 
 [00:20:16] Norm:  
-the rekindling of their bond. Yeah.
+The rekindling of their bond. Yeah.
 
 [00:20:18] Adam:  
 Well, and I mean, of course, that's obviously what the whole thing is a metaphor for: is that coming into the age of being more of an adult, puberty, those changes that happen. You know, our main little male protagonist falling in love with Eleven,
@@ -785,7 +785,7 @@ And feeling those feelings in himself, and his friends seeing it. I, it all, lik
 And a little
 
 [00:20:49] Adam:  
-just whoa, why not? Well, we gotta go.
+Just whoa, why not? Well, we gotta go.
 
 [00:20:51] Rebecca:  
 A little too true to life, because I think that 11-year-olds do yell too much.
@@ -809,7 +809,7 @@ Slightly annoyed, yes.
 Yeah. So, and it's you're gonna be annoyed one way or the other. Either the monster is not gonna live up to your what you've built in your imagination, or you're gonna feel cheated. And I would prefer, like, we got it both ways. We got several episodes where it was creepy and on the edges of our vision, and then we did get those payoff shots later on,
 
 [00:22:03] Adam:  
-which made it kind of lame. Apparently, it was all practical, which I thought was great.
+Which made it kind of lame. Apparently, it was all practical, which I thought was great.
 
 [00:22:07] Norm:  
 Awesome. Yeah. I mean, the way the concept of the way they described it with no face, right, and no head, that was amazing. Because then once they unveiled that it was like this flower petal face, I love that part. But then once they put it in real bad, like stark lighting out in the open, then
@@ -821,7 +821,7 @@ It lost its terror. I thought the sound design of the sounds that it made was aw
 Yeah, and also I thought it was great when she when Eleven is reaching out to touch it, and you know that sort of stark black world. I thought that looked amazing, like
 
 [00:22:41] Norm:  
-just the whole black world.
+Just the whole black world.
 
 [00:22:42] Adam:  
 How about her standing, watching the Russians speaking? I thought that was as beautiful. Yeah, they’re borrowing from so many things. I don't know if you saw Under the Skin with Scarlett Johansson.
@@ -845,7 +845,7 @@ Well, the idea that it's sensory deprivation, and so it's visually to illustrate
 Yeah,
 
 [00:23:24] Norm:  
-that's terrifying.
+That's terrifying.
 
 [00:23:26] Rebecca:  
 Yeah,
@@ -932,10 +932,10 @@ Anyway, monsters.
 Yeah, facts change all
 
 [00:25:01] Rebecca:  
-the time. I want to point out real quick that the monster design is in part like I like that they didn't just pull from you know there's a lot of stuff that they're pulling from, and my first thought when seeing the monster was The Last of Us, a
+The time. I want to point out real quick that the monster design is in part like I like that they didn't just pull from you know there's a lot of stuff that they're pulling from, and my first thought when seeing the monster was The Last of Us, a
 
 [00:25:14] Norm:  
-video game.
+Video game.
 
 [00:25:14] Adam:  
 Oh, I never saw that.
@@ -1019,7 +1019,7 @@ That's what it felt like.
 But yes, that's what it felt like when your best friend is in the bedroom with her crush, and you're like out in the living room sipping your 40.
 
 [00:28:20] Norm:  
-or just being excluded,
+Or just being excluded,
 
 [00:28:22] Adam:  
 Right?
@@ -1082,7 +1082,7 @@ He looks exactly like Jean-Ralphio.
 He looks like James McAvoy combined with
 
 [00:29:10] Adam:  
-which one is he? Is he
+Which one is he? Is he
 
 [00:29:11] Norm:  
 He's Steve.
@@ -1172,7 +1172,7 @@ I think a lesser actress could have just gone histrionic continually.
 It's the toughest role I think for of any character because it seems on the surface there's not much to work with. Just act like
 
 [00:31:16] Adam:  
-it's just
+It's just
 
 [00:31:17] Norm:  
 hysteria.
@@ -1202,7 +1202,7 @@ Yeah. We're talking about the etymology of the word hysteria, which is based on
 Yeah,
 
 [00:31:32] Adam:  
-yes,
+Yes,
 
 [00:31:33] Rebecca:  
 and also is a dog whistle term a lot applied to women who are. Who's come across as being over the top, and so it was a nice. I thought it was a good part of that story where, yeah, they're going against this sort of sexist understanding of like the mother who completely loses her shit,
@@ -1268,7 +1268,7 @@ But he, they met, they did meet her mother. But he is with the mother of the chi
 Right. They have a relationship,
 
 [00:33:04] Rebecca:  
-and so in his head, like he has, he gets to save one,
+And so in his head, like he has, he gets to save one,
 
 [00:33:08] Norm:  
 Right?
@@ -1322,7 +1322,7 @@ She has. I can imagine, as showrunners, you sit down with a show like this, you 
 Yeah.
 
 [00:34:38] Adam:  
-and she. Kills it.
+And she. Kills it.
 
 [00:34:40] Rebecca:  
 Yeah, it's like you have three words of dialogue for the first three episodes or something. You need to convey this range of emotions, and she just nailed it.
@@ -1346,13 +1346,13 @@ Look it up. I'm sorry, I'm forgetting her name. There's a lot of facts in the wo
 Yeah,
 
 [00:34:58] Adam:  
-and I only know the useless. ones.
+And I only know the useless. ones.
 
 [00:35:00] Rebecca:  
 You only know the stuff about twins. Yeah,
 
 [00:35:01] Norm:  
-and the poems about little boys.
+And the poems about little boys.
 
 [00:35:03] Adam:  
 Yeah,
@@ -1361,7 +1361,7 @@ Yeah,
 Hey,
 
 [00:35:04] Norm:  
-that's all right.
+That's all right.
 
 [00:35:05] Rebecca:  
 We're probably gonna get pushback on that. I should mention that all of my knowledge of Shakespeare comes from when I was a huge Shakespeare fanatic in high school, and so a lot of that has probably been debunked by now. Because there's always all that like, yo, he's really de Vere, and
@@ -1376,7 +1376,7 @@ That Roland Emmerich movie.
 I can't get on there
 
 [00:35:23] Adam:  
-what's going on there. Oh, you're trying to get the internet.
+What's going on there. Oh, you're trying to get the internet.
 
 [00:35:25] Norm:  
 What do you guys think about the fact that they're going to do a season two, and what are your hopes and fears for a season two? Because a lot of people say that they wish this would have been a self-contained and a perfect note, even though there's all this background material that the Duffer Brothers did. Write down about their thoughts about the upside down and the monster.
@@ -1457,7 +1457,7 @@ Your Sixth Sense story is already better than mine.
 Well, John
 
 [00:38:55] Norm:  
-didn't involve Uber.
+Didn't involve Uber.
 
 [00:38:56] Rebecca:  
 Way to one up me, Adam.
@@ -1511,7 +1511,7 @@ Same font as the Choose Your Own Adventure books, and the Duffer Brothers asked 
 Yeah,
 
 [00:40:00] Adam:  
-and that was it's just such an amazing love letter to '80s cinema and all of those wonderful tropes. Can't wait. Yeah, Norm, what's going on tested this week?
+And that was it's just such an amazing love letter to '80s cinema and all of those wonderful tropes. Can't wait. Yeah, Norm, what's going on tested this week?
 
 [00:40:09] Norm:  
 This week we have a new project from Sean Charlesworth. We're unveiling on Wednesday, so please keep a lookout for that. And then next we'll have another podcast, but we're gonna try to gang record as many as we can because

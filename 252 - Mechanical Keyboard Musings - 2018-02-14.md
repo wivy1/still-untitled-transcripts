@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:10] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:11] Will:  
 Hey guys, how you all doing?
@@ -38,28 +38,28 @@ Isn't it one of those things where they can't hang up on you?
 It could be. It could be.
 
 [00:01:00] Norm:  
-where you have to tell them that you have ended this
+Where you have to tell them that you have ended this
 
 [00:01:04] Will:  
-this transaction. Is done.
+This transaction. Is done.
 
 [00:01:05] Norm:  
 Yes, this conversational transaction,
 
 [00:01:07] Adam:  
-and then - look, it's not their fault. I long ago stopped getting mad at customer service reps because
+And then - look, it's not their fault. I long ago stopped getting mad at customer service reps because
 
 [00:01:07] Will:  
 Yeah, I was just.
 
 [00:01:11] Adam:  
-it's never their fault.
+It's never their fault.
 
 [00:01:12] Will:  
 It's a bad job,
 
 [00:01:13] Adam:  
-and many times I've actually said to them things like, " Listen, I know that what we're about to talk about is not your fault, and I am sorry that I am activated and upset, but I understand that it is not your responsibility. It is just maybe something we can fix together."
+And many times I've actually said to them things like, " Listen, I know that what we're about to talk about is not your fault, and I am sorry that I am activated and upset, but I understand that it is not your responsibility. It is just maybe something we can fix together."
 
 [00:01:29] Will:  
 I had I've had two spectacularly good customer service interactions lately.
@@ -74,7 +74,7 @@ Yeah. One Virgin America's frequent flyer program is no more,
 Yeah,
 
 [00:01:40] Will:  
-and because of some confusion with me when they did the automatic transfer, it didn't work, and I had to call Alaska and get them to like reinstate my status and all that stuff. And like, I haven't talked to people. I haven't had to talk to customer service on the phone lately because I usually do the chat if that's an option. And I had a lovely conversation with the person who was on the other end of the line. Mm-hmm. Like I didn't have to. She didn't treat me like I was a two year old, which is the thing that makes me crazy when I deal with customer service because their scripts are bad.
+And because of some confusion with me when they did the automatic transfer, it didn't work, and I had to call Alaska and get them to like reinstate my status and all that stuff. And like, I haven't talked to people. I haven't had to talk to customer service on the phone lately because I usually do the chat if that's an option. And I had a lovely conversation with the person who was on the other end of the line. Mm-hmm. Like I didn't have to. She didn't treat me like I was a two year old, which is the thing that makes me crazy when I deal with customer service because their scripts are bad.
 
 [00:02:08] Adam:  
 Right.
@@ -119,7 +119,7 @@ And so often, I think a lot of our customer service interactions have to do with
 Yeah,
 
 [00:02:49] Norm:  
-like probably most of us have the shipping anxieties, tracking problems, or have had experience where we've had a package not arrive on time or don't know where it is, and we will go through heaven and hell to try to figure something out and get really angry about it. But the moment the package arrives at the door, it's like everything's lifted.
+Like probably most of us have the shipping anxieties, tracking problems, or have had experience where we've had a package not arrive on time or don't know where it is, and we will go through heaven and hell to try to figure something out and get really angry about it. But the moment the package arrives at the door, it's like everything's lifted.
 
 [00:03:22] Adam:  
 Well, so I'm in the middle of this right now. A couple of weeks ago, I ordered two new outdoor nest cameras.
@@ -128,7 +128,7 @@ Well, so I'm in the middle of this right now. A couple of weeks ago, I ordered t
 Oh yeah,
 
 [00:03:29] Adam:  
-and it was. I was like, I chose the rapid shipping. Thursday comes around and it's like it's out. It's on its way to you. It doesn't arrive. No ticket. No thing. So Friday, I go look, and it's like, we're sorry, your package is late.
+And it was. I was like, I chose the rapid shipping. Thursday comes around and it's like it's out. It's on its way to you. It doesn't arrive. No ticket. No thing. So Friday, I go look, and it's like, we're sorry, your package is late.
 
 [00:03:46] Will:  
 Yeah.
@@ -149,7 +149,7 @@ Yeah.
 But we don't know. Clearly, they don't seem to know. Yeah, it's like it's literally the equivalent of the text of the yeah yeah
 
 [00:04:00] Will:  
-the emoji.
+The emoji.
 
 [00:04:01] Norm:  
 Sometimes we just want more information. I just more information would be fine.
@@ -167,7 +167,7 @@ And from someplace in Kansas, and you put it in your credit card, and you're lik
 Yeah, yeah, yeah,
 
 [00:04:53] Will:  
-yeah, like yeah, yeah, It's bananas.
+Yeah, like yeah, yeah, It's bananas.
 
 [00:04:55] Norm:  
 It's okay to wait one more day sometimes.
@@ -218,7 +218,7 @@ But here's a question. Now I'm going to
 Yeah, don't look yeah
 
 [00:06:39] Adam:  
-tangential. I'm looking. Sorry everyone, that's my compressor.
+Tangential. I'm looking. Sorry everyone, that's my compressor.
 
 [00:06:44] Will:  
 You had to make the air thicker, didn't you?
@@ -260,7 +260,7 @@ Yeah.
 And then it's like almost a complete. It's like it's the you know the joke about like changing the oil in a Jaguar requires you to remove the engine. Mac is now Apple is now doing this. So I want a mechanical Bluetooth keyboard I want a mechanical keyboard for
 
 [00:07:30] Norm:  
-your laptop,
+Your laptop,
 
 [00:07:31] Adam:  
 For my laptop,
@@ -269,22 +269,22 @@ For my laptop,
 Yeah,
 
 [00:07:32] Adam:  
-and I'm having trouble with signal to noise ratio online for what is going to be the thing that satisfies.
+And I'm having trouble with signal to noise ratio online for what is going to be the thing that satisfies.
 
 [00:07:39] Norm:  
 Yep,
 
 [00:07:40] Adam:  
-and gives me what I need
+And gives me what I need
 
 [00:07:40] Norm:  
-because you want reliability and you want the satisfaction of a mechanical keyboard,
+Because you want reliability and you want the satisfaction of a mechanical keyboard,
 
 [00:07:40] Adam:  
 Mm-hmm.
 
 [00:07:40] Norm:  
-and sometimes those things come at odds.
+And sometimes those things come at odds.
 
 [00:07:47] Adam:  
 Yeah. Do, Have you gone down this road?
@@ -308,7 +308,7 @@ And it works over USB. And some of them you need PS2, which you're not going to 
 So for me, of course, it's USB C,
 
 [00:08:00] Norm:  
-and so you need an adapter, right, or a hub, and that makes a laptop not really a laptop,
+And so you need an adapter, right, or a hub, and that makes a laptop not really a laptop,
 
 [00:08:00] Will:  
 Right?
@@ -341,7 +341,7 @@ I like the idea of like a completely like a Tom Sachs you know box or
 Yeah,
 
 [00:08:32] Will:  
-just like hand drawn badly.
+Just like hand drawn badly.
 
 [00:08:39] Adam:  
 When Lego first came out with the space Legos, and you could buy that little slanty four two by two the four square that was the computer screen.
@@ -371,31 +371,31 @@ He modeled.
 He gave me one,
 
 [00:09:17] Norm:  
-and it's 3D printed, and now he's upgrading it with laser cut parts, so the panels are all laser cut acrylic, It’s super nice. But to go back to your keyboard problem,
+And it's 3D printed, and now he's upgrading it with laser cut parts, so the panels are all laser cut acrylic, It’s super nice. But to go back to your keyboard problem,
 
 [00:09:25] Adam:  
 Yeah,
 
 [00:09:26] Norm:  
-one other fundamental question I have is: Do you want to, do you use the function keys in a numpad?
+One other fundamental question I have is: Do you want to, do you use the function keys in a numpad?
 
 [00:09:31] Adam:  
 No,
 
 [00:09:32] Norm:  
-so you're okay.
+So you're okay.
 
 [00:09:33] Will:  
 So You need a ten keyless
 
 [00:09:34] Norm:  
-ten keyless, but you want the arrow keys, of course.
+Ten keyless, but you want the arrow keys, of course.
 
 [00:09:34] Adam:  
 Yeah,
 
 [00:09:37] Will:  
-so the ten keyless is my favorite of the mechanicals. It's what I use at home.
+So the ten keyless is my favorite of the mechanicals. It's what I use at home.
 
 [00:09:41] Adam:  
 Oh, is that the name of a product?
@@ -416,16 +416,16 @@ So it's 75% of keys.
 If you if yeah if you go
 
 [00:09:49] Adam:  
-if it doesn't have the final right hand data entry
+If it doesn't have the final right hand data entry
 
 [00:09:51] Will:  
 Right. It doesn’t have the numpad. It doesn't have the surrounding keys around that, but it has home end insert and just scroll lock
 
 [00:09:58] Adam:  
-and all that stuff. Command, escape, backspace, and
+And all that stuff. Command, escape, backspace, and
 
 [00:10:01] Norm:  
-and your number, numerical,
+And your number, numerical,
 
 [00:10:02] Adam:  
 Yeah, numerical, yeah.
@@ -452,7 +452,7 @@ Yeah. I don’t need the Dvorak.
 No, no, no. But so you can get keyboards that are that the keys are just arrayed vertically without the stagger. Now
 
 [00:10:33] Adam:  
-why?
+Why?
 
 [00:10:35] Will:  
 Because the movement side to side is bad for people with RSI.
@@ -461,7 +461,7 @@ Because the movement side to side is bad for people with RSI.
 Ah,
 
 [00:10:40] Will:  
-it also makes it incredibly difficult to type if you're used to touch typing.
+It also makes it incredibly difficult to type if you're used to touch typing.
 
 [00:10:42] Adam:  
 Yeah, no, I don't need to make it difficult.
@@ -470,7 +470,7 @@ Yeah, no, I don't need to make it difficult.
 Okay, Thanks. We can look. Ergodox is the keyboard that Norm and I built on A Tested show years ago.
 
 [00:10:49] Norm:  
-where it's more right hand left hand.
+Where it's more right hand left hand.
 
 [00:10:50] Will:  
 Yeah.
@@ -479,7 +479,7 @@ Yeah.
 Ah, oh right, like
 
 [00:10:52] Will:  
-so you can yeah you can
+So you can yeah you can
 
 [00:10:53] Adam:  
 No, I just want one keyboard
@@ -488,7 +488,7 @@ No, I just want one keyboard
 You can hacker console it if you want
 
 [00:10:56] Norm:  
-on my mechanical keyboard I have a functionality where it. The keys backlight when I touch the key when I depress it.
+On my mechanical keyboard I have a functionality where it. The keys backlight when I touch the key when I depress it.
 
 [00:11:03] Will:  
 Why would you need that?
@@ -515,19 +515,19 @@ We can make that happen. Yeah. I used so when I was at ord when I was at ord cam
 No no no there's a okay
 
 [00:11:41] Will:  
-that's that is apparently apocryphal
+That's that is apparently apocryphal
 
 [00:11:44] Adam:  
 Really
 
 [00:11:44] Will:  
-or unconfirmable
+Or unconfirmable
 
 [00:11:45] Adam:  
 Oh wow
 
 [00:11:46] Will:  
-because by the time QWERTY came into existence jamming keys like that wasn't really that much of a problem
+Because by the time QWERTY came into existence jamming keys like that wasn't really that much of a problem
 
 [00:11:52] Norm:  
 Oh wow anyway everything I know is wrong
@@ -536,7 +536,7 @@ Oh wow anyway everything I know is wrong
 I have a friend who collects typewriters I'm gonna ask them
 
 [00:11:56] Will:  
-he I mean I'm sure that everybody has a different feeling.
+He I mean I'm sure that everybody has a different feeling.
 
 [00:12:00] Adam:  
 Actually, no two people collect. Typewriters.
@@ -653,7 +653,7 @@ I sent him an EDC one bag.
 Yes,
 
 [00:14:43] Adam:  
-and hilariously, it got tied up in customs.
+And hilariously, it got tied up in customs.
 
 [00:14:48] Norm:  
 Wow, that's all his fault, isn't it?
@@ -680,7 +680,7 @@ So this is the first one I've. I think last time the Olympics were on, we were t
 Yeah.
 
 [00:15:29] Will:  
-and just watch the thing that you want to watch without any of the other business.
+And just watch the thing that you want to watch without any of the other business.
 
 [00:15:33] Adam:  
 We signed up for that, but we haven't done it.
@@ -689,7 +689,7 @@ We signed up for that, but we haven't done it.
 Pretty good,
 
 [00:15:35] Adam:  
-is it really?
+Is it really?
 
 [00:15:36] Will:  
 We watched a lot of curling.
@@ -698,7 +698,7 @@ We watched a lot of curling.
 Oh,
 
 [00:15:38] Will:  
-it's very it's captivating.
+It's very it's captivating.
 
 [00:15:39] Adam:  
 I watch. Sorry, everyone. The noise that's happening is just somebody I've hired to do some machining and he's working in the background. It's fine.
@@ -740,7 +740,7 @@ and also they talk about how awesome the occupation of Korea was by Japan in Wor
 Yeah,
 
 [00:16:59] Will:  
-oops. I mean, maybe having the sports, maybe they. I don't know. Maybe just get the sports guys to do that one isn't the best idea. But what do I know?
+Oops. I mean, maybe having the sports, maybe they. I don't know. Maybe just get the sports guys to do that one isn't the best idea. But what do I know?
 
 [00:17:09] Norm:  
 But it's an interesting media conundrum because we can get all the results immediately. They're on Twitter. They're on social media.
@@ -779,7 +779,7 @@ Okay, so I want to derail this for a second
 Of course.
 
 [00:18:08] Adam:  
-and talk about another aspect of this, which is you were talking about the sports commentator talking about historic historical relationships between countries. I listened to a long form interview recently with Ta-Nehisi Coates, and he's taking questions from the audience, and people are asking about about the state of education in America, and he goes, he says I have a problem with people who do public speaking who are in my position. He said, just because I'm an expert in one aspect of the thing that I have chosen to be an expert in, doesn't mean that I know anything about anything else, and so I don’t want to talk about what I think of the state of education because I'm not an educator and I don't know.
+And talk about another aspect of this, which is you were talking about the sports commentator talking about historic historical relationships between countries. I listened to a long form interview recently with Ta-Nehisi Coates, and he's taking questions from the audience, and people are asking about about the state of education in America, and he goes, he says I have a problem with people who do public speaking who are in my position. He said, just because I'm an expert in one aspect of the thing that I have chosen to be an expert in, doesn't mean that I know anything about anything else, and so I don’t want to talk about what I think of the state of education because I'm not an educator and I don't know.
 
 [00:18:59] Will:  
 I have opinions just like you, but they're not. Yeah, that makes total sense.
@@ -806,13 +806,13 @@ My favorite the best thing I saw on Twitter today was. Like you know, the Goofs 
 Yeah,
 
 [00:20:03] Will:  
-it was like, look, Jason Bourne had a nightmare and he was in India, and then he woke up and he went to the bathroom. It was really clear that the hum from the fluorescent lights, which came through in the audio, was at 60 hertz instead of 50, which is what it would be if you were in India.
+It was like, look, Jason Bourne had a nightmare and he was in India, and then he woke up and he went to the bathroom. It was really clear that the hum from the fluorescent lights, which came through in the audio, was at 60 hertz instead of 50, which is what it would be if you were in India.
 
 [00:20:03] Unknown speaker:  
 Wow,
 
 [00:20:33] Will:  
-and I am just like, yeah, that's the internet. Thanks, guys.
+And I am just like, yeah, that's the internet. Thanks, guys.
 
 [00:20:37] Adam:  
 Done.
@@ -833,7 +833,7 @@ Yeah.
 You guys want to talk about that? This is the new. I was thinking about
 
 [00:20:48] Adam:  
-everything they do gets more and more scary and beautiful all at the same time.
+Everything they do gets more and more scary and beautiful all at the same time.
 
 [00:20:52] Norm:  
 And we had talked about the Black Mirror episode, which is inspired by those Boston Dynamic dogs.
@@ -845,7 +845,7 @@ Which Black Mirror episode, Metalhead?
 Yes,
 
 [00:21:00] Adam:  
-which I keep wanting to call Slamhound.
+Which I keep wanting to call Slamhound.
 
 [00:21:02] Will:  
 Season four, episode five.
@@ -923,13 +923,13 @@ There is a device in that trilogy,
 Yes,
 
 [00:22:31] Adam:  
-where two people meet in a warehouse, and one of them pulls out a pelican case and turns a switch, and the other one says, " What's that?" He says, " That's our cone of silence." I'm not getting the dialogue correct, but effectively, it's a box that jams everything from VHF all the way up to short wave.
+Where two people meet in a warehouse, and one of them pulls out a pelican case and turns a switch, and the other one says, " What's that?" He says, " That's our cone of silence." I'm not getting the dialogue correct, but effectively, it's a box that jams everything from VHF all the way up to short wave.
 
 [00:22:49] Will:  
 That's,
 
 [00:22:49] Adam:  
-and it's just a whole bunch of jammers.
+And it's just a whole bunch of jammers.
 
 [00:22:51] Will:  
 Like there was a thing you could buy. You could buy cell jammers.
@@ -959,7 +959,7 @@ Oh. No, it's a totally the FCC. They could see it happening. They can see these 
 That’s amazing. Wow. A dead spot in The towers.
 
 [00:23:28] Adam:  
-yeah, they can see it when someone turns a jammer on. They can see that that blank spot. I don't know. That strikes me as interesting. I didn't know that that was possible, but yeah, they found him.
+Yeah, they can see it when someone turns a jammer on. They can see that that blank spot. I don't know. That strikes me as interesting. I didn't know that that was possible, but yeah, they found him.
 
 [00:23:38] Will:  
 Huh.
@@ -980,13 +980,13 @@ I was just saying the thing I found most interesting about that video wasn't the
 They were.
 
 [00:23:59] Norm:  
-the rela- the relationship between the two of them.
+The rela- the relationship between the two of them.
 
 [00:24:02] Will:  
 Yeah,
 
 [00:24:02] Norm:  
-it's one of the dogs going to a door, not being able to open it, and then another one opening it. And yes, it's all scripted animated, but
+It's one of the dogs going to a door, not being able to open it, and then another one opening it. And yes, it's all scripted animated, but
 
 [00:24:09] Will:  
 It's actually not scripted.
@@ -1004,7 +1004,7 @@ Oh, so that's automated.
 Presumably, they know what the they recognize the doorknob and then know how to open the door, and the other one
 
 [00:24:19] Adam:  
-tasers tasers got to take care of it, right? You, it's hard to shield a [unclear: can of dog / cannon dog / dog] against a taser isn’t it?
+Tasers tasers got to take care of it, right? You, it's hard to shield a [unclear: can of dog / cannon dog / dog] against a taser isn’t it?
 
 [00:24:24] Will:  
 Kick them over; they can't really get back up anymore, right? They were fine if we kick them.
@@ -1031,7 +1031,7 @@ If you haven't seen it yet, it's amazing. They had like 250 or 300 drones or som
 Amazing
 
 [00:24:49] Will:  
-robots working together.
+Robots working together.
 
 [00:24:50] Adam:  
 As a pause, do you smell that smell?
@@ -1040,7 +1040,7 @@ As a pause, do you smell that smell?
 Yeah,
 
 [00:24:53] Adam:  
-that's hot aluminum.
+That's hot aluminum.
 
 [00:24:54] Will:  
 Yeah.
@@ -1130,16 +1130,16 @@ Wow,
 Norm, you were running through some
 
 [00:27:25] Norm:  
-pretty dense
+Pretty dense
 
 [00:27:26] Will:  
-pines,
+Pines,
 
 [00:27:27] Norm:  
 Yeah,
 
 [00:27:27] Will:  
-like near gold. It looked like it was Golden Gate Park. I don’t think
+Like near gold. It looked like it was Golden Gate Park. I don’t think
 
 [00:27:30] Norm:  
 It was South City. Yep, yep, yep. And could not get it to crash.
@@ -1163,7 +1163,7 @@ You wanted to talk about the good place.
 I did. I did. Let's wrap up by talking about this. Okay. So, gosh, it's a show that if you guys haven't watched out there, we want to convince you to watch it, and we're going to use Will as our
 
 [00:27:55] Will:  
-it's an NBC show.
+It's an NBC show.
 
 [00:27:56] Norm:  
 Yes, it's an NBC show, and it's getting a lot of great reviews now. It's just wrapped up its second season.
@@ -1172,7 +1172,7 @@ Yes, it's an NBC show, and it's getting a lot of great reviews now. It's just wr
 Kristen Bell
 
 [00:28:03] Norm:  
-and Ted Danson, and the premise when they launched it was a very simple premise: a woman, Kristen Bell, dies and goes to Heaven, aka the good place, but she doesn't belong there.
+And Ted Danson, and the premise when they launched it was a very simple premise: a woman, Kristen Bell, dies and goes to Heaven, aka the good place, but she doesn't belong there.
 
 [00:28:12] Adam:  
 She's
@@ -1211,7 +1211,7 @@ And they play a brief clip of what happens to the people who aren't in the good 
 Yeah,
 
 [00:29:32] Will:  
-and so she's pretty committed to not getting kicked out of this place in the beginning. And it became it's really clear that there’s going to be a brinksmanship thing that goes on as the show. I watched two. Episodes.
+And so she's pretty committed to not getting kicked out of this place in the beginning. And it became it's really clear that there’s going to be a brinksmanship thing that goes on as the show. I watched two. Episodes.
 
 [00:29:43] Norm:  
 So will next that is this is so fascinating.
@@ -1220,7 +1220,7 @@ So will next that is this is so fascinating.
 This really is
 
 [00:29:46] Norm:  
-because Adam and I both we both binged it
+Because Adam and I both we both binged it
 
 [00:29:48] Adam:  
 We've been to the other side of the looking glass.
@@ -1229,7 +1229,7 @@ We've been to the other side of the looking glass.
 Yeah, so I have a theory,
 
 [00:29:51] Norm:  
-and we want to hear your theory.
+And we want to hear your theory.
 
 [00:29:53] Adam:  
 Basically, Wait, wait, let’s just say this. We're getting into territory of if you like to watch a show without knowing anything. You should perhaps stop listening now because even like hearing that there's a gigantic twist at the end of Sixth Sense.
@@ -1262,13 +1262,13 @@ Right. Right. Right. Right.
 So,
 
 [00:31:02] Will:  
-but I did not feel like it was a binging thing. It's like if I'm sitting up at midnight. I'll watch.
+But I did not feel like it was a binging thing. It's like if I'm sitting up at midnight. I'll watch.
 
 [00:31:06] Adam:  
 I was super compelled. Once I heard about the spoiler,
 
 [00:31:07] Will:  
-but my theory after watching the first two episodes is that much as we learned in the second and third Matrix, sorry, speculative spoilers here. I guess I don't know.
+But my theory after watching the first two episodes is that much as we learned in the second and third Matrix, sorry, speculative spoilers here. I guess I don't know.
 
 [00:31:17] Adam:  
 I guess so.
@@ -1319,7 +1319,7 @@ Laughably wrong or just wrong?
 No,
 
 [00:31:59] Will:  
-we'll find out soon.
+We'll find out soon.
 
 [00:32:00] Norm:  
 Totally interesting.
@@ -1337,7 +1337,7 @@ And it also it might be that that is actually also part and parcel of a future s
 Sure,
 
 [00:32:10] Adam:  
-we don't know.
+We don't know.
 
 [00:32:16] Norm:  
 We don't know. Yeah,
@@ -1352,7 +1352,7 @@ I mean, so like the first 10 minutes of the first episode was like I don't know 
 Right.
 
 [00:32:29] Will:  
-because it’s, this is going to be treacly and awful and touched by an angel.
+Because it’s, this is going to be treacly and awful and touched by an angel.
 
 [00:32:32] Norm:  
 And the best thing we can say about the show is that they do so many unexpected things where you would think that very thing. How can they get legs out of this concept?
@@ -1367,7 +1367,7 @@ And they find ways to.
 Oh, so
 
 [00:32:45] Will:  
-so Kristen Bell is like consistently amazing right? across all the stuff I’ve ever seen her in.
+So Kristen Bell is like consistently amazing right? across all the stuff I’ve ever seen her in.
 
 [00:32:49] Adam:  
 She's the best.
@@ -1394,22 +1394,22 @@ Okay. The good place is not the good place. She's in hell.
 Oh,
 
 [00:33:01] Adam:  
-and you find out she figures it out on her own at the end of the season, on the season finale of season one.
+And you find out she figures it out on her own at the end of the season, on the season finale of season one.
 
 [00:33:08] Will:  
 I mean, it makes sense you’d want to placate rather than entomb them,
 
 [00:33:10] Adam:  
-and it's part of a brand new pro. I'll leave it at that. But you, so you've met Janet, the Siri of the Good Place, right? When say Janet, she shows up, she becomes a hu- much more highly developed character, and the best part is, is hell, the bad place also has a Janet, but it's bad Janet, and so bad bad Janet is dressed in black leather, has long blonde hair, and is never not looking at her phone while she talks to you. And so when you go bad Janet, and she shows up, you’re like, Oh, my God. and you go, can you bring me some burgers? And she'll say, Why don't you roll off your mom and do it yourself. I love bad Janet so much. Bad Janet, and bad Janet
+And it's part of a brand new pro. I'll leave it at that. But you, so you've met Janet, the Siri of the Good Place, right? When say Janet, she shows up, she becomes a hu- much more highly developed character, and the best part is, is hell, the bad place also has a Janet, but it's bad Janet, and so bad bad Janet is dressed in black leather, has long blonde hair, and is never not looking at her phone while she talks to you. And so when you go bad Janet, and she shows up, you’re like, Oh, my God. and you go, can you bring me some burgers? And she'll say, Why don't you roll off your mom and do it yourself. I love bad Janet so much. Bad Janet, and bad Janet
 
 [00:33:57] Will:  
-curse, and she can't do any of the things that she enjoys.
+Curse, and she can't do any of the things that she enjoys.
 
 [00:33:59] Adam:  
 Yes,
 
 [00:34:00] Will:  
-she can't be an awful person.
+She can't be an awful person.
 
 [00:34:02] Adam:  
 Yeah, it's a beautiful wrinkle, and Danson Danson makes the Danson does the turn. Yeah, I mean, there's a reason that he's like one of the greatest TV actors ever.
@@ -1427,7 +1427,7 @@ You really so nothing nothing will be as you expect.
 Okay,
 
 [00:34:24] Adam:  
-it is really surprising. like I started watching the second season, and every single episode, I'm like, I don't know where they can go from here, and every time they took someplace different and weird and awesome.
+It is really surprising. like I started watching the second season, and every single episode, I'm like, I don't know where they can go from here, and every time they took someplace different and weird and awesome.
 
 [00:34:33] Will:  
 After listening to you talk to Vince Gilligan about their writing process for Breaking Bad and like the way that they would intentionally dig themselves into holes and then have to figure their way out of it based on like keeping the rules of the world, it's completely changed the way I watch TV in a really positive way, and it makes me very excited to go back and watch this now.
@@ -1439,7 +1439,7 @@ The show sneaks up on you and is much deeper philosophically than you know you w
 Well, I mean,
 
 [00:35:00] Norm:  
-in a comedy.
+In a comedy.
 
 [00:35:00] Will:  
 Look, it's There's nuance, like you can make a show that you can make a movie that appeals to small children and to adults, and it works.
@@ -1448,7 +1448,7 @@ Look, it's There's nuance, like you can make a show that you can make a movie th
 It's a show that you know cites Kant all the time, and you know paradoxes,
 
 [00:35:12] Adam:  
-all the moral philosophers.
+All the moral philosophers.
 
 [00:35:13] Norm:  
 Yeah, yeah.
@@ -1517,7 +1517,7 @@ Really,
 really, really great. The guy who created the show again, his name escapes me. Jonathan. God, he's a genius storyteller. I participated in a storytelling night in which he was the closer, and I will aspire the rest of my life to tell a story as funny and engaging as what he held the audience captivated with. And then a year later, he came out with Bored to Death, and Bored to Death is endlessly hilarious,
 
 [00:36:51] Unknown speaker:  
-fascinating.
+Fascinating.
 
 [00:36:51] Adam:  
 Yeah. Okay. All right.
@@ -1541,25 +1541,25 @@ Yeah, yeah.
 That
 
 [00:37:15] Will:  
-that. So my favorite thing about Bill Gibson novels is always his depiction of future art, like the description
+That. So my favorite thing about Bill Gibson novels is always his depiction of future art, like the description
 
 [00:37:22] Adam:  
-of the sandbenders
+Of the sandbenders
 
 [00:37:24] Will:  
-and yeah, the sandbenders. I like. Can we make a sandbender sometime? I would love to make a sandbender
+And yeah, the sandbenders. I like. Can we make a sandbender sometime? I would love to make a sandbender
 
 [00:37:29] Adam:  
 Totally
 
 [00:37:29] Will:  
-because we could put in a
+Because we could put in a
 
 [00:37:30] Adam:  
-as just to explain. Yeah. In one of the books, I can't remember which one it is. This
+As just to explain. Yeah. In one of the books, I can't remember which one it is. This
 
 [00:37:36] Will:  
-is Neuromancer.
+Is Neuromancer.
 
 [00:37:37] Adam:  
 Is it Neuromancer?
@@ -1574,7 +1574,7 @@ Yeah. Yeah. And so, computers at this point in the future are no longer you buy 
 And so, computers in the current work just for the Record.
 
 [00:37:48] Adam:  
-laptops.
+Laptops.
 
 [00:37:49] Will:  
 Yeah. Okay.
@@ -1598,7 +1598,7 @@ I you know he's somebody I've never met. I've always like he's so important to m
 You said it. Now it'll probably happen. Here's
 
 [00:39:02] Adam:  
-how. All right.
+How. All right.
 
 [00:39:03] Will:  
 That was awesome. Anything special on the site.

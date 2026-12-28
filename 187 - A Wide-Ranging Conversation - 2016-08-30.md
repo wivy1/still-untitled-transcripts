@@ -56,7 +56,7 @@ So you spray painted a flag, an American flag, onto the floor.
 Yeah,
 
 [00:04:00] Simone:  
-yeah.
+Yeah.
 
 [00:04:06] Tom:  
 Well, we, in a way, our main science package is a boombox. We bring the noise of American culture, and that's the African diaspora because we are built on African blood, and we do not do projects of any kind without acknowledging that because it's the Africans who helped us get to the moon, who, who brought cotton and tobacco from the earth and brought to Europe and gained economic independence and worked in the factories and helped us to defeat the Nazis and steal their best scientists and ultimately go to the moon and kill God.
@@ -95,28 +95,28 @@ Well, you know the thing about memory is you don't remember what you remember.
 Well, you remember watching the TV replay of the memory of
 
 [00:07:39] Tom:  
-the thing. Right, and it all kind of mushes together. So I was three,
+The thing. Right, and it all kind of mushes together. So I was three,
 
 [00:07:39] Will:  
 Okay,
 
 [00:07:39] Tom:  
-when it happened, but I don't really remember. But I watched Star Trek, and I've seen
+When it happened, but I don't really remember. But I watched Star Trek, and I've seen
 
 [00:07:50] Simone:  
 Just as good, yeah,
 
 [00:07:51] Tom:  
-and I've seen every episode of
+And I've seen every episode of
 
 [00:07:52] Will:  
-the original series, I assume.
+The original series, I assume.
 
 [00:07:52] Tom:  
 Well,
 
 [00:07:52] Will:  
-or all of them?
+Or all of them?
 
 [00:07:55] Tom:  
 No, the original and Next Generation, but mainly the original. I think I could be quizzed on pretty I'm pretty thorough. And I got to go to a shuttle launch, and I got to watch both disasters. And as a kid, I was definitely the right age to have had the vision that we all did - that going to space would be an everyday thing.
@@ -140,7 +140,7 @@ Would you go to space if you had the opportunity to?
 I don't think I have the right stuff,
 
 [00:09:06] Simone:  
-as in the right equipment.
+As in the right equipment.
 
 [00:09:09] Tom:  
 No, I think I'm too nervous. I don't think I'm equipped to do it
@@ -155,13 +155,13 @@ Yeah, and also I've done a lot of astronaut training, and I still kind of keep u
 Okay,
 
 [00:10:05] Simone:  
-the big wet warm kiss of Earth.
+The big wet warm kiss of Earth.
 
 [00:10:05] Tom:  
 Yeah,
 
 [00:10:05] Simone:  
-that's the artistry in it. I would never describe it as that. It's like stuff.
+That's the artistry in it. I would never describe it as that. It's like stuff.
 
 [00:10:12] Tom:  
 Oh no, I've watched you clean, fix your septic system on YouTube. There's some good artistry in there.
@@ -182,7 +182,7 @@ But I would say that
 It's not art.
 
 [00:10:33] Tom:  
-the expression of nausea, I've never heard so perfectly articulated. I think I have to rewind. I rewind and watch you gag on the smell because in movies and photography, it's impossible to represent smell. Like you ever see any movie, and you can tell that it's a bad smelling scene, you never get a sense of it. But that movie,
+The expression of nausea, I've never heard so perfectly articulated. I think I have to rewind. I rewind and watch you gag on the smell because in movies and photography, it's impossible to represent smell. Like you ever see any movie, and you can tell that it's a bad smelling scene, you never get a sense of it. But that movie,
 
 [00:10:55] Will:  
 Yeah, you knew that you didn't want to be in that room.
@@ -233,10 +233,10 @@ Possibly.
 Oh,
 
 [00:12:01] Tom:  
-better turn off your cell phones. So
+Better turn off your cell phones. So
 
 [00:12:03] Simone:  
-how are you feeling about the exhibit? Are you excited about it? Are you nervous about it? Are you?
+How are you feeling about the exhibit? Are you excited about it? Are you nervous about it? Are you?
 
 [00:12:10] Tom:  
 I'm really excited. We have the best installation crew, Tessa Freeman, director of installation, has been kicking ass for months. Dorothy Davila, the curator, has been leading an amazing, amazing team of people. We've got dozens of people working over at YBCA right now. We've got mission control section being set up on Wednesday. We have a historical section of earlier Sachs works with a timeline. We even have Logjam Cafe, where you can come buy a cup of coffee that we collaborated with. With we've got Lofted Coffee from Bushwick, Brooklyn, because we're bringing up representing East Coast. And
@@ -266,7 +266,7 @@ So this is something you talked about this in the talking room with Adam. I gues
 Yeah.
 
 [00:13:21] Will:  
-maybe three years ago.
+Maybe three years ago.
 
 [00:13:26] Tom:  
 I've been working on it.
@@ -287,7 +287,7 @@ Right there is a there is this quality of the work we call tedium, where we do t
 Yeah,
 
 [00:14:01] Tom:  
-even at minimum wage, which we don't pay.
+Even at minimum wage, which we don't pay.
 
 [00:14:29] Will:  
 You don't want to lose a week's worth of work ever,
@@ -338,7 +338,7 @@ So, you are saying Adderall is is our closest equivalent to Sapho?
 It's it is, and that's that movie, not the book, is about drug culture. And he's making comparison between drugs that we're addicted to, like heroin and cocaine. When there was a lot of cocaine on that set, if you read the stories, and the mind altering substance of the Spice Melange that helps people see visions and gain strength, and also the worms mine melange on Arrakis, and then the navigating guilds take the melange to navigate to like fold space
 
 [00:16:52] Will:  
-hyperspace.
+Hyperspace.
 
 [00:16:53] Tom:  
 Yeah, but the important thing is that this movie is a metaphor about our dependency on petroleum because the locals on Arrakis are these poor people that are. Miners and they're being exploited by these Belgians, the Atreides, and there's this war of other European states and developed nations. So it's really a metaphor for how we exploit the resources on Earth and fight over it. And you see that happening in Nigeria with this incredible wealth, that new wealth that this country has. But it's the government's so fucked up from its Belgian roots and French roots that it doesn't have a structure of democracy that's viable. So it's like a big it's a big mess. There's incredible poverty there. So these issues are you know not not explicit in the work, but they're implied, and these are issues that I'm interested in. So Simone, when you say that I'm a real artist and that you're not, I really am going to argue with you about that because you have a rich cultural. History of your own life, and I work hard to bring those ideas into the work. But bottom line, it's just about making spaceships. I only want to make cool shit, and I think that's where you and me and Adam - that's where we meet - is that there can be a reason behind it. But bottom line, it's the stuff like Adam's blaster, right from Blade Runner. Right, it's more accurate than the one that's made in the movie. It's heavier. It's not made of rubber. It's made of metal. It's there's a.
@@ -362,7 +362,7 @@ Right?
 Or this one is out of Cuben fiber,
 
 [00:20:15] Will:  
-and it appeals to me in the same way that
+And it appeals to me in the same way that
 
 [00:20:19] Tom:  
 Vectran also
@@ -380,7 +380,7 @@ Did you realize it was artistic expression, or did you just do it to be differen
 I
 
 [00:22:40] Will:  
-what was your motivation?
+What was your motivation?
 
 [00:22:40] Tom:  
 I did it because I love punk culture, and like I was introduced to ska and new wave, and it was a way of adapting to the things that inspired me, which is the music and the clothes. And the clothes were available because it was the '80s, so you could get clothes from the '60s. Now, if you go to the thrift shops, you're buying clothes from the '90s.
@@ -395,7 +395,7 @@ Yeah, it's awful, and it's and also those things were better made then, so it wa
 Makeup application?
 
 [00:23:31] Tom:  
-makeup application, hair hair brushing shampoo, all these like these these rituals that are part of presentation in the feminine body, you are channeling your experience as being a woman in the world, and you're smashing that up against your love of robots and science, and ultimately you're all you're and you're only doing that because you love making shit. I'm I hope I'm not putting words in your mouth.
+Makeup application, hair hair brushing shampoo, all these like these these rituals that are part of presentation in the feminine body, you are channeling your experience as being a woman in the world, and you're smashing that up against your love of robots and science, and ultimately you're all you're and you're only doing that because you love making shit. I'm I hope I'm not putting words in your mouth.
 
 [00:23:56] Simone:  
 No, I just see. I think it's interesting with the femininity point because I think I've only done one project that's like makeup. Related to the lipstick robot and the rest, no hair washing. I haven't done hair brushing.
@@ -404,7 +404,7 @@ No, I just see. I think it's interesting with the femininity point because I thi
 No, wasn't there like
 
 [00:24:08] Will:  
-a hair dryer thing?
+A hair dryer thing?
 
 [00:24:09] Simone:  
 No, I've done it. I've done an alarm clock that slaps me in the face and a hair washing machine that washes your hair. I think you could use it too.
@@ -422,7 +422,7 @@ Oh, that maybe a hair curler.
 Yeah,
 
 [00:24:24] Simone:  
-because it like catches my hair.
+Because it like catches my hair.
 
 [00:24:27] Tom:  
 That was that. What? Yeah, it was like got tangled. That
@@ -434,7 +434,7 @@ Yeah, it got tangled.
 Okay,
 
 [00:24:30] Simone:  
-but none of them are like feminine or have have stuff to do with that. I've shied away from it a little bit because I think that a lot of yeah people want to put it as like oh this is like how a woman tackles electronics or robotics and I just
+But none of them are like feminine or have have stuff to do with that. I've shied away from it a little bit because I think that a lot of yeah people want to put it as like oh this is like how a woman tackles electronics or robotics and I just
 
 [00:24:46] Tom:  
 I see
@@ -488,7 +488,7 @@ Yeah, he stopped.
 Yeah,
 
 [00:25:30] Simone:  
-but if you had a shaving robot. Built by me.
+But if you had a shaving robot. Built by me.
 
 [00:25:33] Tom:  
 Oh yeah,
@@ -512,7 +512,7 @@ I think I just do an exposed blade.
 Okay, the
 
 [00:25:46] Tom:  
-single, the single edge, the deadly one.
+Single, the single edge, the deadly one.
 
 [00:25:48] Simone:  
 Yeah, yeah, yeah.
@@ -533,7 +533,7 @@ Fuck feminine robots.
 I think that's as good a place as any to wrap it up today, we should explain why Adam's not here. I realize,
 
 [00:26:09] Simone:  
-and why you're wearing headphones and we're not wearing headphones.
+And why you're wearing headphones and we're not wearing headphones.
 
 [00:26:11] Will:  
 Oh yeah, okay. I'm wearing headphones because we didn't. Norms, Norm and Joey are in the Arctic.
@@ -584,7 +584,7 @@ Is he in Detroit now?
 Right now, as we speak. But he's on the way. He's on en route,
 
 [00:27:10] Will:  
-making the long. So he showed pictures of. I think he's tweeted a bunch of them, like Mount Rushmore. I think he went to Devil's Tower.
+Making the long. So he showed pictures of. I think he's tweeted a bunch of them, like Mount Rushmore. I think he went to Devil's Tower.
 
 [00:27:16] Tom:  
 Yep.
@@ -596,7 +596,7 @@ Which
 Oh, we were supposed to speak about that because there's an amazing scene where in
 
 [00:27:21] Will:  
-in Close Encounters,
+In Close Encounters,
 
 [00:27:22] Tom:  
 Close Encounters, where Richard Dreyfuss is. There are two scenes. He's starting to become obsessed with the Devil's Tower, where the UFO lands or whatever it's called. The Close Encounters guy, and he's carving it out of mashed potatoes at the kitchen table, and he gets more and more obsessed, and so obsessed that eventually his family leaves him, and he's takes over the kitchen. And he builds a giant model of Devil's Tower, and he doesn't know why, because somehow the aliens are communicating to his subconscious, and he's obsessed. And he even takes a garbage can. He makes the final tower part of it, and he's like standing back, and he's exhausted, and he's like got the TV on the corner, and there's a moment. And he's like the classic obsessed artist building this sculpture in 3D, which helps him find the root later. Versus another, a woman later in the movie is also making a painting of it because she's a painter. But the 3D model helps him find navigate up the mountainside. There's a moment where he's watching TV. He's watching TV, drifting off, staring at the thing, trying to figure out his next sculpture move. In the corner, he sees a news story about the Devil's Tower, and that there's all this activity around it. And then he's like, " Oh yeah, that's what I'm trying to make." And the moment that he sees that image on TV, he just walks out of the house.
@@ -614,7 +614,7 @@ I need to watch Close Encounters again.
 It's incredible. So that's where Adam is. It's almost like a pilgrimage. And he said it's only 250 feet wide. I think they make it bigger
 
 [00:29:21] Will:  
-at the top. Yeah. I mean, narrow lenses, long lenses, or something. So on that note, Adam, we're going to be here next week. The three of us, we're going to talk again. And then I think Adam will be back next the week after that, and we'll catch up with all the stuff like the reading of the dark forest, and I think we said we talk about Star Trek. I think they talked about Stranger Things a few weeks ago.
+At the top. Yeah. I mean, narrow lenses, long lenses, or something. So on that note, Adam, we're going to be here next week. The three of us, we're going to talk again. And then I think Adam will be back next the week after that, and we'll catch up with all the stuff like the reading of the dark forest, and I think we said we talk about Star Trek. I think they talked about Stranger Things a few weeks ago.
 
 [00:29:21] Simone:  
 Yeah,

@@ -14,7 +14,7 @@ Welcome to Still Untitled the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:10] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:11] Adam:  
 Good morning, everybody.
@@ -32,7 +32,7 @@ Hey guys, Star Wars came out on Wednesday or Thursday or maybe Friday, depending
 It did
 
 [00:00:25] Norm:  
-a week ago.
+A week ago.
 
 [00:00:27] Will:  
 Oh yeah, it was a week. Sorry, we didn't.
@@ -68,10 +68,10 @@ Yes.
 And talk in a non-spoilery way,
 
 [00:01:00] Adam:  
-by all means,
+By all means,
 
 [00:01:01] Will:  
-and just - I mean - I just think we should say that hey, the movie is really good. It's not perfect by any means, but nothing ever is. I think it's definitely worth watching in the theater. The thing that I was most taken by in a non-spoilery way is that in that first teaser trailer, the tracking shot of the Millennium Falcon flying right by the old busted-up Star Destroyer that's on the planet surface.
+And just - I mean - I just think we should say that hey, the movie is really good. It's not perfect by any means, but nothing ever is. I think it's definitely worth watching in the theater. The thing that I was most taken by in a non-spoilery way is that in that first teaser trailer, the tracking shot of the Millennium Falcon flying right by the old busted-up Star Destroyer that's on the planet surface.
 
 [00:01:01] Adam:  
 That's right.
@@ -107,7 +107,7 @@ Nice.
 Uh, oh, yeah. Last Friday. Last Friday. Yes. And then I saw it in 2D here at the Alamo Drafthouse on Sunday,
 
 [00:02:28] Norm:  
-which is a great way to watch it.
+Which is a great way to watch it.
 
 [00:02:29] Adam:  
 Wonderful.
@@ -212,22 +212,22 @@ Wow, interesting. Yeah, yeah, yeah.
 It’s all low - low
 
 [00:04:42] Adam:  
-terrestrial
+Terrestrial
 
 [00:04:43] Norm:  
-terrestrial battles, which is a very cool thing to do.
+Terrestrial battles, which is a very cool thing to do.
 
 [00:04:45] Adam:  
 Yeah,
 
 [00:04:45] Norm:  
-and it allows them to do really cool effects.
+And it allows them to do really cool effects.
 
 [00:04:47] Adam:  
 Okay
 
 [00:04:48] Norm:  
-the experience of watching this particular Star Wars movie.
+The experience of watching this particular Star Wars movie.
 
 [00:04:52] Adam:  
 Yes.
@@ -290,7 +290,7 @@ I don't. I don't care about. I'm the least spoilery caring person in the world
 Right.
 
 [00:05:52] Will:  
-because I knew. With reasonable certainty that when they announced that Harrison Ford was coming back for another Star Wars movie,
+Because I knew. With reasonable certainty that when they announced that Harrison Ford was coming back for another Star Wars movie,
 
 [00:05:57] Norm:  
 yeah,
@@ -305,7 +305,7 @@ I was thinking they could probably make another 20 minutes of the next film just
 Yeah.
 
 [00:06:17] Norm:  
-and the movie ended up being a lot about him, so
+And the movie ended up being a lot about him, so
 
 [00:06:20] Will:  
 It was much more about him than any of the original Star Wars movies.
@@ -332,19 +332,19 @@ Yep.
 I thought that Rey and Finn and Poe
 
 [00:06:50] Adam:  
-and funny and great and
+And funny and great and
 
 [00:06:52] Will:  
-even Adam Driver.
+Even Adam Driver.
 
 [00:06:54] Adam:  
 I thought Adam Driver was phenomenal. I thought that
 
 [00:06:54] Norm:  
-amazing hair
+Amazing hair
 
 [00:06:54] Adam:  
-that Kylo Ren was a good, scary villain who still managed, from a costume standpoint, to feel like a mini Darth Vader. Like his helmet is slightly diminutive, although reminiscent.
+That Kylo Ren was a good, scary villain who still managed, from a costume standpoint, to feel like a mini Darth Vader. Like his helmet is slightly diminutive, although reminiscent.
 
 [00:07:10] Will:  
 Well, it has the Asian inspiration that you know.
@@ -398,7 +398,7 @@ I’m starting with Cameron, but I'm going to transfer to Abrams. Is you know th
 Now, I think we’re going to disagree.
 
 [00:08:37] Will:  
-and adding something really new. Yeah, I'm going to disagree with you.
+And adding something really new. Yeah, I'm going to disagree with you.
 
 [00:08:39] Norm:  
 We're going to disagree with.
@@ -428,7 +428,7 @@ So where I disagree, and I'm interested to hear what Will says about this, is I 
 Well.
 
 [00:09:34] Norm:  
-in the same way that Terminator 2.
+In the same way that Terminator 2.
 
 [00:09:35] Adam:  
 I don't disagree with that. I don't disagree with that, and that that that is a yes. I don't disagree with that, but I think that's what Abrams. I feel like Abrams is almost a conduit in some time at some points. Like I think eight millimeter? No, super eight.
@@ -476,7 +476,7 @@ It's the hero's journey. It's Joseph Campbell, hero with a thousand faces, and s
 Yes, and I think that's exactly. I don't. I can't say that I wanted more than that. You know that that if that for Abrams to say, and then I'm going to put my personal stamp to change this thing. I
 
 [00:11:26] Will:  
-but. Okay, so the droid comes to the desert planet, finds the unknown person who happens to be the force sensitive.
+But. Okay, so the droid comes to the desert planet, finds the unknown person who happens to be the force sensitive.
 
 [00:11:26] Adam:  
 Yeah,
@@ -485,13 +485,13 @@ Yeah,
 I mean, you could argue that the force is driving the whole thing, and that the great power in this movie isn't plot, but it's the force,
 
 [00:11:40] Norm:  
-the narrative.
+The narrative.
 
 [00:11:41] Will:  
 Yeah,
 
 [00:11:41] Norm:  
-so
+So
 
 [00:11:42] Will:  
 Yeah, the narrative exactly. Thanks, John Scalzi.
@@ -506,7 +506,7 @@ The dual challenges of
 Or Tarantino
 
 [00:12:13] Norm:  
-of the Force Awakens, seems to be one create a satisfying sequel,
+Of the Force Awakens, seems to be one create a satisfying sequel,
 
 [00:12:13] Adam:  
 Right.
@@ -545,7 +545,7 @@ Right.
 on Princess Leia's spaceship. Basically, he sets up the entire world. You know who the good guys are. You know who the bad guys are. You know that the bad guy is incredibly evil. You know that you know well space fascist and the whole thing. This the cold open I thought was kind of weak. I was like, it looked small
 
 [00:14:16] Norm:  
-than the Tantive IV, but I think it was. I mean, it echoed the Tantive IV, introducing the force, introducing a powerful villain. I think Adam's mention of Indiana Jones is extremely apt. The Star Wars here succeeds in the way the fourth Indiana Jones movie, which doesn't exist, didn't. In that that was a sequel, but didn't do anything to itself. It didn't. It was pure fan service and did it poorly. Here, its fan service served the fans of the original as a sequel, but then it holds in itself. The fact that you like the new characters so much and you're happy to watch their journey. I think speaks to its success.
+Than the Tantive IV, but I think it was. I mean, it echoed the Tantive IV, introducing the force, introducing a powerful villain. I think Adam's mention of Indiana Jones is extremely apt. The Star Wars here succeeds in the way the fourth Indiana Jones movie, which doesn't exist, didn't. In that that was a sequel, but didn't do anything to itself. It didn't. It was pure fan service and did it poorly. Here, its fan service served the fans of the original as a sequel, but then it holds in itself. The fact that you like the new characters so much and you're happy to watch their journey. I think speaks to its success.
 
 [00:14:51] Will:  
 Well, but the conceit of the fourth Indiana Jones movie should have is the thing that we're asking for here. So maybe Adam's right. Maybe asking for this is right wrong. They took the pulpy adventure serials that that were the inspiration for the original Indiana Jones, moved it forward 20 years, and it was a world of science fiction and Russians, and it completely fucked up the whole thing.
@@ -563,7 +563,7 @@ Because I see Temple of Doom, and all I see in the like the mining cart chase is
 Well,
 
 [00:15:40] Adam:  
-and I didn't feel that in this, and the same thing with the pod races in Episode One.
+And I didn't feel that in this, and the same thing with the pod races in Episode One.
 
 [00:15:45] Will:  
 Well, the pod races were there for video games,
@@ -650,7 +650,7 @@ The amount of introduction. So in terms of it being a sequel for the old charact
 Yes.
 
 [00:17:53] Norm:  
-and you'll see him to the very end. It's because any time you introduce an original trilogy character, someone is important. They take over the movie, and it doesn't allow then the new characters to breathe.
+And you'll see him to the very end. It's because any time you introduce an original trilogy character, someone is important. They take over the movie, and it doesn't allow then the new characters to breathe.
 
 [00:18:30] Will:  
 So do you think that the new trilogy is the Han Solo movie, the Princess Leia movie, the Luke Skywalker movie?
@@ -683,7 +683,7 @@ Yeah.
 So
 
 [00:19:08] Norm:  
-only dreams.
+Only dreams.
 
 [00:19:08] Adam:  
 I want to go. I want to. So I was talking about all the places in which I got weepy.
@@ -698,7 +698,7 @@ I think it's a masterpiece.
 Star Trek 2009,
 
 [00:19:26] Adam:  
-one of the great franchise reboots.
+One of the great franchise reboots.
 
 [00:19:28] Will:  
 Mission Impossible Three is real good, guys. It
@@ -716,10 +716,10 @@ I will hold that Star Trek 2009 is better.
 You’re right.
 
 [00:19:36] Norm:  
-and there are a lot of elements
+And there are a lot of elements
 
 [00:19:37] Adam:  
-because he takes Chris because he takes Kirk and he makes it his own, just as Chris Pine does.
+Because he takes Chris because he takes Kirk and he makes it his own, just as Chris Pine does.
 
 [00:19:42] Norm:  
 That's right. Yeah. And in relation to Star Trek 2009 and Into Darkness, and this movie, those are training movies to make The Force Awakens. There are many shots the chase of the Millennium Falcon. Inside the Star Destroyer, that felt like when Kirk and Spock were being chased by the bird of prey.
@@ -770,7 +770,7 @@ It was like what they did with Xerxes in 300. Right, the same actor. They didn't
 Yes,
 
 [00:21:31] Norm:  
-and it made him menacing. And so when he took the helmet, that's when he's interrogating Rey.
+And it made him menacing. And so when he took the helmet, that's when he's interrogating Rey.
 
 [00:21:46] Adam:  
 And the interrogation of Rey, I submit, might be my favorite scene in any Star Wars movie. I thought that the shift in power that occurs during that scene, where she finds the force, and you watch her fear turn to confidence, and his confidence turn to fear - two actors really, really selling that moment so subtly and lovely - I'm going to see the movie again this week. By the way, I'm taking my mom. I'm probably going to see it a fourth time. I'm just - I'm enjoying the spit out of sitting through it.
@@ -821,10 +821,10 @@ So no, not a lot of lens flare in this, but I think the way that J.J. just in te
 crumbling,
 
 [00:23:10] Norm:  
-crumbling. That was beautiful. Yeah, and worked with that
+Crumbling. That was beautiful. Yeah, and worked with that
 
 [00:23:32] Will:  
-like the Finn Poe Tie fighter crash was amazing.
+Like the Finn Poe Tie fighter crash was amazing.
 
 [00:23:35] Norm:  
 Yeah, and then the long there's actually an Avengers long shot when we say like the end of Avengers that huge long sequence. You have the Poe shot where he’s flying, he’s sniping Tie fighters out of the sky.
@@ -833,7 +833,7 @@ Yeah, and then the long there's actually an Avengers long shot when we say like 
 I cried at that,
 
 [00:23:46] Norm:  
-and then hitting hitting the stormtroopers on the ground, and Finn says a line that otherwise would be hokey. He goes, " Well, that's a great pilot."
+And then hitting hitting the stormtroopers on the ground, and Finn says a line that otherwise would be hokey. He goes, " Well, that's a great pilot."
 
 [00:23:46] Will:  
 Well, I mean,
@@ -860,7 +860,7 @@ He's like the rogue leader.
 Yeah,
 
 [00:25:02] Norm:  
-and I like that. He's a he's actually a supporting cast member. You don't get his arc. He has he's like Wedge in the original Star Wars.
+And I like that. He's a he's actually a supporting cast member. You don't get his arc. He has he's like Wedge in the original Star Wars.
 
 [00:25:10] Will:  
 I think he has to end up being a bigger character.
@@ -884,7 +884,7 @@ In fact, when they cast Oscar Isaac, they told him, " You're not after after the
 And when his return, when the X wings come, that is a chilling moment when you see them in the distance. It's the Resistance,
 
 [00:25:38] Adam:  
-along with also so happy to see Greg Grunberg in this movie.
+Along with also so happy to see Greg Grunberg in this movie.
 
 [00:25:38] Will:  
 Who’s Greg Grunberg?
@@ -956,7 +956,7 @@ But I loved how he, while sitting there waiting, he’d do the waving and how so
 right. It was spitty was what they called it, and it was actually an idea in the concept art. It's not that way at all. J. J. Abrams had a conversation with Jony Ive, and Jony Ive. Of Apple was actually the one who inspired J. J. Abrams to make it kind of fiery and spitty,
 
 [00:27:10] Will:  
-janky.
+Janky.
 
 [00:27:10] Adam:  
 Really,
@@ -974,7 +974,7 @@ It is, and if you look at the prop, it's one that he hand built himself because 
 Yeah,
 
 [00:27:13] Norm:  
-or he’s not
+Or he’s not
 
 [00:27:18] Will:  
 Adam Driver.
@@ -1013,7 +1013,7 @@ Oh yeah, yeah.
 Um, uh,
 
 [00:28:06] Will:  
-but like that, that whole. The neophyte versus slightly better neophyte
+But like that, that whole. The neophyte versus slightly better neophyte
 
 [00:28:06] Adam:  
 Was wonderful.
@@ -1082,7 +1082,7 @@ He did that to the Force, the use and and representation of Force powers when Ky
 You mean the bolt,
 
 [00:30:04] Norm:  
-the bolt? When he when
+The bolt? When he when
 
 [00:30:06] Adam:  
 that was amazing.
@@ -1103,10 +1103,10 @@ The other thing that I thought he did better than anyone else who's done Star Wa
 And he did that with a mix of CG
 
 [00:30:34] Will:  
-and some
+And some
 
 [00:30:34] Adam:  
-wonderful practicals, which we'll talk to Frank about in another podcast because I want to hear his take on that.
+Wonderful practicals, which we'll talk to Frank about in another podcast because I want to hear his take on that.
 
 [00:30:39] Will:  
 The cantina scene, obviously,
@@ -1145,7 +1145,7 @@ Her first line: " Where's my boyfriend?"
 Yeah,
 
 [00:31:00] Norm:  
-when she said that,
+When she said that,
 
 [00:31:04] Adam:  
 I like that Wookiee.
@@ -1166,7 +1166,7 @@ There were two Chewbaccas?
 Well, Peter Mayhew was in it for many of the scenes,
 
 [00:31:22] Will:  
-like sitting and standing.
+Like sitting and standing.
 
 [00:31:23] Norm:  
 Yeah, I don't think Peter Mayhew could have done a lot of action sequences.
@@ -1205,7 +1205,7 @@ Oh hold on, but monsters.
 Before you get to that,
 
 [00:31:51] Will:  
-the scale of the monsters he varied wildly and he used CGI in a really smart way rather than using it as a hey let's just have a bunch of dewbacks here or whatever.
+The scale of the monsters he varied wildly and he used CGI in a really smart way rather than using it as a hey let's just have a bunch of dewbacks here or whatever.
 
 [00:32:00] Adam:  
 I yeah.
@@ -1235,16 +1235,16 @@ I was fine with it.
 Didn't mind. Julia had a comment before you get to. Julia had a comment which I my wife had a comment which I really agreed with, which I agree with, and she said in Star Wars, you felt when you were moving from Tatooine to other places, the Death Star, etc. You felt like you were moving around a universe that had a geography. And in this film, the way they used light speed as a kind of instant subway from everywhere to everywhere compressed that in a way that took away some of that interstellar geography
 
 [00:32:51] Norm:  
-because it was instantaneous.
+Because it was instantaneous.
 
 [00:32:52] Adam:  
 Yeah,
 
 [00:32:53] Norm:  
-there was no we're going to be in light speed for an hour and have a conversation
+There was no we're going to be in light speed for an hour and have a conversation
 
 [00:32:56] Will:  
-or three days like to get from Tatooine to Alderaan.
+Or three days like to get from Tatooine to Alderaan.
 
 [00:32:58] Adam:  
 It's like there's that. It's like that bit in I think it's Empire when Leia said they don't happen often, but you have your moments, and she gives him a kiss on the cheek, and that's this moment of peace while they're waiting to get from one place to another, which helps with that geography. That being said, Abrams takes a lot of moments in Force Awakens, and I really appreciated this to have moments of quiet, which I thought was great.
@@ -1319,10 +1319,10 @@ He's a terrific characterization and a lovely like. First of all, thank you for 
 Oh, his cameo, and I would call it a cameo,
 
 [00:34:33] Adam:  
-perfect, perfect length. But BB-8 as a as an update of R2, of a cute robotic character with a real personality,
+Perfect, perfect length. But BB-8 as a as an update of R2, of a cute robotic character with a real personality,
 
 [00:34:42] Norm:  
-a puppy.
+A puppy.
 
 [00:34:43] Adam:  
 Jesus Christ! At the point where Finn's like, " Come on, tell her where it is," and she tells him, and he gives him a thumbs up,
@@ -1331,7 +1331,7 @@ Jesus Christ! At the point where Finn's like, " Come on, tell her where it is," 
 Thumbs up.
 
 [00:34:49] Will:  
-and BB-8 sticks out the lighter.
+And BB-8 sticks out the lighter.
 
 [00:34:52] Adam:  
 So awesome! And I tell you that when I make a BB-8, because it's I figure that's really a fait accompli. I'm just gonna have to make one. He's gonna have to have a little lighter thumbs up.
@@ -1364,7 +1364,7 @@ Right?
 But the puppetry of BB-8 is amazing, both in the animator on the CG side and also
 
 [00:35:38] Will:  
-the practical.
+The practical.
 
 [00:35:39] Norm:  
 The practical. When you have when Rey hunts Finn down with a stick and says he's a thief, BB-8 is growling off the side. That is a real puppet being moved around. When BB-8 rolls down the staircase in Maz's castle, when Rey finds lightsaber, and he's in the background, or he or she, I don’t know - BB-8 - but he dips down, looks down, and then walks down the stairs.
@@ -1418,7 +1418,7 @@ That I hadn't noticed before. So. Obviously, for this film, they're creating wha
 The shots of Jakku, specific like the AT-AT walker when it's laying on its side and she set up camp there. It drops down and you see the whole world behind it, but you have
 
 [00:38:05] Adam:  
-one of the places I got misty seeing her camping in the shadow of an AT-AT.
+One of the places I got misty seeing her camping in the shadow of an AT-AT.
 
 [00:38:09] Norm:  
 She lived inside of it.
@@ -1427,7 +1427,7 @@ She lived inside of it.
 Yeah,
 
 [00:38:09] Norm:  
-and scratching, and she had a doll and with a helmet. Yeah, it's a photography trick. Foreground, background work together. Should we talk about gripes at all? And I want to talk speculation at the very end. I have one gripe.
+And scratching, and she had a doll and with a helmet. Yeah, it's a photography trick. Foreground, background work together. Should we talk about gripes at all? And I want to talk speculation at the very end. I have one gripe.
 
 [00:38:25] Adam:  
 Okay,
@@ -1463,7 +1463,7 @@ I think that they built. I mean, in the trailer, in the teaser, it's such a grea
 It is,
 
 [00:38:49] Norm:  
-and even the story. When you talk about clones and not clones, and she says, you know, her troopers are bred from birth and programmed.
+And even the story. When you talk about clones and not clones, and she says, you know, her troopers are bred from birth and programmed.
 
 [00:38:56] Adam:  
 Yeah,
@@ -1502,7 +1502,7 @@ So look, I'm going to watch this film again. I have to tell you that for me, the
 Well, of course,
 
 [00:39:42] Adam:  
-like they just didn't hit. As far as I could tell, the first time I saw it, there wasn't a wrong moment in the film. Then I started to think about some of the things that might have been weak here and there. But frankly, God damn, what a fun
+Like they just didn't hit. As far as I could tell, the first time I saw it, there wasn't a wrong moment in the film. Then I started to think about some of the things that might have been weak here and there. But frankly, God damn, what a fun
 
 [00:40:04] Will:  
 So, sorry, my big gripe and it's a pretty substantial one is that the relationship between Kylo Ren slash Ben and Han was comp and and the pay you know the when Kylo Ren kills Han maybe Han helps it's kind of unclear totally unearned I thought that was completely unearned
@@ -1514,25 +1514,25 @@ Well maybe they're gonna earn it in the next film
 Flashback.
 
 [00:40:25] Adam:  
-that we're gonna see more about how Snoke Snoke lured Kylo Ren
+That we're gonna see more about how Snoke Snoke lured Kylo Ren
 
 [00:40:33] Will:  
-is Snoke enormous or was that just the Emperor's holo projection setting
+Is Snoke enormous or was that just the Emperor's holo projection setting
 
 [00:40:36] Norm:  
-he's enormous
+He's enormous
 
 [00:40:36] Adam:  
 I hope he's enormous
 
 [00:40:36] Norm:  
-that’s so cool.
+That’s so cool.
 
 [00:40:39] Adam:  
 His face was one problem I had with the film
 
 [00:40:41] Will:  
-like all the jacked up scarring and stuff?
+Like all the jacked up scarring and stuff?
 
 [00:40:43] Adam:  
 Well I felt like and there's a little bit of it in Lupita Nyong'o's character
@@ -1541,7 +1541,7 @@ Well I felt like and there's a little bit of it in Lupita Nyong'o's character
 Yeah she looked a little CG
 
 [00:40:52] Adam:  
-whenever I'm looking at a fully CG face I feel like I'm being dragged into sometimes into Hobbitland into Weta workshops the there's something about the full animation of a face. Of a non-human face that's like there's like an alien, uncanny valley.
+Whenever I'm looking at a fully CG face I feel like I'm being dragged into sometimes into Hobbitland into Weta workshops the there's something about the full animation of a face. Of a non-human face that's like there's like an alien, uncanny valley.
 
 [00:41:09] Will:  
 It wasn't uncanny enough. Yeah,
@@ -1556,7 +1556,7 @@ Really, where's Max von Sydow?
 So Max von Sydow was in the first. He's in the first five. So
 
 [00:41:21] Adam:  
-he's the one who gives the thing to Poe. Oh,
+He's the one who gives the thing to Poe. Oh,
 
 [00:41:23] Will:  
 He has the macguffin and hands it to Poe.
@@ -1592,7 +1592,7 @@ And then so when but Max von Sydow, such a big actor, also like that's my I don'
 So there's another anthology film
 
 [00:42:08] Norm:  
-who discovered this key to Luke Skywalker, and then Max von Sydow has a great exchange with Kylo Ren, where he says and it was Poe Dameron, she's royalty, talking about Leia, and also I know where you come from,
+Who discovered this key to Luke Skywalker, and then Max von Sydow has a great exchange with Kylo Ren, where he says and it was Poe Dameron, she's royalty, talking about Leia, and also I know where you come from,
 
 [00:42:08] Will:  
 Right?
@@ -1640,7 +1640,7 @@ When there's the action sequence on the freighter where the smuggling freighter,
 Oh, is that
 
 [00:43:23] Norm:  
-the raid in the raid two? And it's just a cameo. They don't do any martial arts. That took me a little out of it because I was hoping that there would be some some space martial arts going on there. So speculation: this movie obviously ends on a cliffhanger. It's literally a helicopter shot that’s filmed differently than the entire movie.
+The raid in the raid two? And it's just a cameo. They don't do any martial arts. That took me a little out of it because I was hoping that there would be some some space martial arts going on there. So speculation: this movie obviously ends on a cliffhanger. It's literally a helicopter shot that’s filmed differently than the entire movie.
 
 [00:43:40] Adam:  
 The first orders. Oh wait, I actually also want to point out wonderful work by Mr. Gleeson, Brendan Gleeson’s son, who played the admiral next.
@@ -1649,13 +1649,13 @@ The first orders. Oh wait, I actually also want to point out wonderful work by M
 What a year for him,
 
 [00:43:52] Adam:  
-to Kylo Ren,
+To Kylo Ren,
 
 [00:43:53] Norm:  
 Ex Machina,
 
 [00:43:54] Adam:  
-and both him and Oscar Isaacson from Ex Machina in this film.
+And both him and Oscar Isaacson from Ex Machina in this film.
 
 [00:43:54] Will:  
 Wow,
@@ -1673,7 +1673,7 @@ So there's something that I thought was really great about Star Wars that doesn'
 The Tarkin Tarkin Vader,
 
 [00:44:12] Adam:  
-the Tarkin Vader push pull was wonderful, and he replicated that.
+The Tarkin Vader push pull was wonderful, and he replicated that.
 
 [00:44:15] Will:  
 I think that was like having just watched those first movies before going into this. I was like that. This is a really important thing.
@@ -1685,7 +1685,7 @@ And also, I love I loved Kylo Ren's tantrums.
 Oh,
 
 [00:44:23] Adam:  
-with the stormtroopers turning around and walking away again, and then he destroys the whole thing and goes, Was there anything else?
+With the stormtroopers turning around and walking away again, and then he destroys the whole thing and goes, Was there anything else?
 
 [00:44:35] Will:  
 I mean, that's one of the jokes. That's got to be the joke of the Empire, right? Is like you go serve on Darth Vader's spaceship. Pretty good chance you're going to get choked to death, right?
@@ -1694,10 +1694,10 @@ I mean, that's one of the jokes. That's got to be the joke of the Empire, right?
 You don't want
 
 [00:44:46] Will:  
-and JJ just acknowledges it
+And JJ just acknowledges it
 
 [00:44:48] Adam:  
-it's like working at Huff Po, right?
+It's like working at Huff Po, right?
 
 [00:44:51] Norm:  
 Oh really? Wow.
@@ -1790,7 +1790,7 @@ So here goes. I think Obi Wan connection to Obi Wan could be really appropriate.
 Yeah,
 
 [00:46:14] Norm:  
-that's something.
+That's something.
 
 [00:46:24] Will:  
 You think Obi Wan got kind of nasty with somebody on Jakku?
@@ -1820,25 +1820,25 @@ Sure, somebody got a check. At any rate, still think it's shitty.
 The one thing I know is that there'll be, the next film is all going to be, as far as I'm concerned, about Rey and Kylo Ren coming into their full powers,
 
 [00:47:11] Will:  
-and maybe something with Finn.
+And maybe something with Finn.
 
 [00:47:13] Adam:  
 And yes, obviously, yeah, but. Finn will be
 
 [00:47:18] Norm:  
-with Poe.
+With Poe.
 
 [00:47:18] Will:  
 I think Finn and Poe will be the B arc, yeah.
 
 [00:47:20] Adam:  
-and then the third film will obviously be the final showdown between Rey and Kylo. No,
+And then the third film will obviously be the final showdown between Rey and Kylo. No,
 
 [00:47:26] Norm:  
 I think by the end of the second film, Kylo is going to become good. I think
 
 [00:47:29] Adam:  
-by the end of the second film?
+By the end of the second film?
 
 [00:47:30] Norm:  
 I think he gets the redemption that
@@ -1865,13 +1865,13 @@ So, this is a point where
 I didn’t read it
 
 [00:47:59] Norm:  
-you can turn off the podcast because it is like a DB Cooper moment. Where remember the Mad Men, where people thought Don Draper could have been DB Cooper,
+You can turn off the podcast because it is like a DB Cooper moment. Where remember the Mad Men, where people thought Don Draper could have been DB Cooper,
 
 [00:48:08] Adam:  
 Yeah,
 
 [00:48:08] Norm:  
-and it was so far fetched, but it made sense.
+And it was so far fetched, but it made sense.
 
 [00:48:10] Adam:  
 Yeah,
@@ -1901,7 +1901,7 @@ So,
 Oh, from his hand,
 
 [00:48:29] Norm:  
-from his hand, and that Snoke is building the new Clone Wars.
+From his hand, and that Snoke is building the new Clone Wars.
 
 [00:48:33] Will:  
 Well, they said there's clones. They introduced clones in this film.
@@ -1925,7 +1925,7 @@ Well, I think the idea is that clones don't last long. They have like a 10-year 
 Since - since Empire.
 
 [00:48:44] Adam:  
-four-year lifespan,
+Four-year lifespan,
 
 [00:48:46] Norm:  
 Snoke has been breeding force-sensitive clones.

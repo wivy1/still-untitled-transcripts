@@ -41,7 +41,7 @@ Oh, yeah. Yeah,
 Yeah. Character, especially, yeah. It’s a strange thing. Yes, and
 
 [00:01:44] Adam:  
-and what is the other one? Oh, bruschetta.
+And what is the other one? Oh, bruschetta.
 
 [00:01:47] Norm:  
 Oh, bruschetta.
@@ -59,7 +59,7 @@ That's an Anglo versus Italian thing, right? So if you read,
 Yeah,
 
 [00:02:00] Will:  
-like there's the anglicization. Anyway, yeah,
+Like there's the anglicization. Anyway, yeah,
 
 [00:02:02] Adam:  
 Right, which is totally valid too because it's language and we're communicating. I find I get upset when people are hard to correct. Like someone said to me, " Have you seen this new movie, Cinedoshi New York?" And I said, "
@@ -71,7 +71,7 @@ Oh, yeah, Cinedouche."
 And I said, " I made the same thing. I had to look it up because I didn't get the joke, and then I realized Synecdoche, New York, Schenectady, New York. I get it. and I and I said it's actually Synecdoche." And
 
 [00:02:29] Norm:  
-as you were saying it, did you?
+As you were saying it, did you?
 
 [00:02:30] Adam:  
 No, I got it right, but they didn't take it well. This is a kind of person who doesn't like being corrected, and that is always really difficult. So both a corrector and correctee be, but just be gentle about it. You shouldn't. Why make fun of people for?
@@ -128,13 +128,13 @@ And what you were referencing to Adam earlier was one of the first comments you 
 I am not intending to be a dick. It was a complaint that I said it too much on MythBusters, and it's true I did,
 
 [00:04:00] Norm:  
-or you were cut to say it too much.
+Or you were cut to say it too much.
 
 [00:04:02] Adam:  
 Yeah, look, you know, when I am coming up with a way to say something, I am trying to reach a rhythm. I am trying to get to a point. I choose all sorts of filler words to
 
 [00:04:12] Norm:  
-to
+To
 
 [00:04:12] Adam:  
 [speaker unclear: Norm / Adam] get my way there. I have a. Poetic bent. I want to get something right out of it, and actually shows up as one of those. Look, there's a bunch of words that are the words you say when you're thinking about the next thing to say. I'm one of those people who visualizes what they're about to say, so I think in paragraphs and I scroll to the next one and I use some filler words to get there.
@@ -188,13 +188,13 @@ It’s How brains work? Yeah, it's just like you have these words, these verbal 
 You pick up their accent, you pick up their cadence,
 
 [00:06:16] Norm:  
-and not only that, but you pick up. I think some of the phrases they use.
+And not only that, but you pick up. I think some of the phrases they use.
 
 [00:06:19] Will:  
 You used to be really, really bad about that when you were doing interviews. It was all
 
 [00:06:23] Norm:  
-all the time, and there are words I know that
+All the time, and there are words I know that
 
 [00:06:27] Unknown:  
 At the end of somebody interviewing someone from New Orleans, he'd be like, " Oh, Cher."
@@ -212,13 +212,13 @@ So that used to be my biggest fear on stage. The I am standing up there, and all
 Yeah,
 
 [00:06:50] Will:  
-and then at XO a few weeks ago, when we did the Foo Show live on stage, and I am standing on a stage with a bunch of goggles on, with goggles on, so I can't a I can't see where the stage is. As soon as we teleport around a little bit, you can't remember where the actual people even are.
+And then at XO a few weeks ago, when we did the Foo Show live on stage, and I am standing on a stage with a bunch of goggles on, with goggles on, so I can't a I can't see where the stage is. As soon as we teleport around a little bit, you can't remember where the actual people even are.
 
 [00:07:07] Unknown:  
 [speaker unclear: Norm / Will] Yeah,
 
 [00:07:07] Will:  
-and. About three quarters of the way through this 40-minute talk, I am sitting there. I am thinking, " What if I take off the goggles and everybody's left?" Right?
+And. About three quarters of the way through this 40-minute talk, I am sitting there. I am thinking, " What if I take off the goggles and everybody's left?" Right?
 
 [00:07:17] Adam:  
 Or your fly is down.
@@ -242,7 +242,7 @@ Oh god! Well, that was definitely the case.
 So I had the same thing happen to me as happened with you at Maker Faire at the rally to restore sanity and or fear. Jamie and I
 
 [00:07:44] Will:  
-the first, the one that you did in 2012.
+The first, the one that you did in 2012.
 
 [00:07:45] Adam:  
 Yeah, Jamie and I were the opening act for Stephen and John. Wow! They asked us to do 20 minutes as a warm up to the crowd. We did a couple of experiments, and I am looking at 250,000 people.
@@ -269,7 +269,7 @@ I honestly can't remember. Because I walked out on stage to perform for 250,000 
 Yeah,
 
 [00:08:25] Adam:  
-and the teleprompter didn’t work.
+And the teleprompter didn’t work.
 
 [00:08:26] Will:  
 Fuck.
@@ -335,7 +335,7 @@ No, but look, you know, a lot of people don't.
 It's a normal. It's what the most
 
 [00:09:38] Norm:  
-having an audience.
+Having an audience.
 
 [00:09:38] Will:  
 There’s another Seinfeld joke. More people are afraid of talking in front of a crowd of people, speaking at your funeral, and being in it.
@@ -356,7 +356,7 @@ But you do get better at being able to witness what you do on camera, and you ge
 Always, oh, you told us that. You told us that maybe the second week we were over here,
 
 [00:10:38] Norm:  
-just did.
+Just did.
 
 [00:10:38] Will:  
 I literally just touched my eyes. You are like, don't touch your face. I was like, I can't pull back now.
@@ -383,13 +383,13 @@ And everyone lives in their own reality distortion field. How you perceive yours
 What? Oh, so Norm got a brand new camera,
 
 [00:11:34] Norm:  
-and I was walking into the cave
+And I was walking into the cave
 
 [00:11:38] Adam:  
 From, yeah
 
 [00:11:38] Norm:  
-and I turned a corner and I caught my hand on something, and the whole camera fell on the ground. With the lens, the 5D Mark Four.
+And I turned a corner and I caught my hand on something, and the whole camera fell on the ground. With the lens, the 5D Mark Four.
 
 [00:11:49] Unknown:  
 [unclear: Will: “Oh no!” / Adam: “Oh no!” / Norm: “Oh” - Will: “no!”].
@@ -455,7 +455,7 @@ Right. So the filter to inspect the lens, we need to remove the filter, but beca
 It fell right on the edge.
 
 [00:12:56] Will:  
-the lip of the,
+The lip of the,
 
 [00:12:56] Unknown:  
 [speaker unclear: Adam / Norm / Will] filter.
@@ -509,7 +509,7 @@ So what I did was I grabbed you know the filter only gives you about half a cent
 [speaker unclear: Will / Norm] Yeah,
 
 [00:13:57] Adam:  
-and so I grabbed a chain clamp, which is an adjustable clamp for oil filters.
+And so I grabbed a chain clamp, which is an adjustable clamp for oil filters.
 
 [00:14:02] Will:  
 It’s like, it’s also what you use for like opening jar lids that are tight. Yeah,
@@ -551,7 +551,7 @@ Oh my
 This pair of sorry channel locks that is like two and a half feet long. Wow. But they'll grip like something like eight inches in diameter,
 
 [00:14:54] Will:  
-like pipe wrench size.
+Like pipe wrench size.
 
 [00:14:54] Adam:  
 Yeah. So I used those and I couldn't do it. Finally. I took the lens and I took it over to my bandsaw.
@@ -566,10 +566,10 @@ Well, you popped, broke all the glass.
 I broke all the so I turned it upside down and with a tiny little hammer, I tapped until one piece of glass came out, and then I used
 
 [00:15:12] Unknown:  
-some jeweler's pliers
+Some jeweler's pliers
 
 [00:15:13] Adam:  
-to pull all the rest of the glass out in order to be able to determine that Norm's the actual lens completely undamaged and perfect.
+To pull all the rest of the glass out in order to be able to determine that Norm's the actual lens completely undamaged and perfect.
 
 [00:15:20] Will:  
 This is why you have the filter. The filter ate the shock.
@@ -593,7 +593,7 @@ Yeah,
 Right, and misshapen. It so pulling out the glass might make it easier. Totally didn't. I tried all the same things again. So then finally,
 
 [00:15:37] Will:  
-and at this point, it's aluminum, right? It's not flexible enough.
+And at this point, it's aluminum, right? It's not flexible enough.
 
 [00:15:40] Adam:  
 It’s Brass.
@@ -605,22 +605,22 @@ Oh, it's brass, so it's really rigid.
 Yeah,
 
 [00:15:42] Will:  
-and not you can't just squeeze it in and pull it out.
+And not you can't just squeeze it in and pull it out.
 
 [00:15:44] Adam:  
 Hard brass too, as I determined when I took it to the bandsaw and I cut a notch out of either side. [unclear: No, just / Now just]
 
 [00:15:51] Will:  
-hold on. You fed it into the bandsaw like this. I
+Hold on. You fed it into the bandsaw like this. I
 
 [00:15:58] Norm:  
-at the point where
+At the point where
 
 [00:15:59] Will:  
-at this point
+At this point
 
 [00:16:00] Norm:  
-functionally. The lens would have been already okay to use. No new filters could be screwed on it. But I’m like, wait, wait, wait, just, just, we can use this lens already.
+Functionally. The lens would have been already okay to use. No new filters could be screwed on it. But I’m like, wait, wait, wait, just, just, we can use this lens already.
 
 [00:16:09] Adam:  
 Here's if you could watch in real time. Here's what I did. I took the lens.
@@ -671,13 +671,13 @@ So I, those moments when you have the thing that is precious to someone. We were
 Yeah,
 
 [00:17:28] Will:  
-and I said, I can fix this. Took the MacBook Air apart, pulled the motherboard out, dried everything off, put it back in. Everything was fine.
+And I said, I can fix this. Took the MacBook Air apart, pulled the motherboard out, dried everything off, put it back in. Everything was fine.
 
 [00:17:34] Adam:  
 Right,
 
 [00:17:34] Will:  
-but I did it while we were sitting, like talking.
+But I did it while we were sitting, like talking.
 
 [00:17:38] Adam:  
 It’s Terrifying for a civilian to watch.
@@ -689,10 +689,10 @@ Yeah, so she was mortified, and I was like, I've done this 50 times. Right, this
 No,
 
 [00:17:47] Will:  
-like that's a completely different
+Like that's a completely different
 
 [00:17:49] Norm:  
-because that's an unconventional problem solving that you're doing. You're thinking as you're doing. it.
+Because that's an unconventional problem solving that you're doing. You're thinking as you're doing. it.
 
 [00:17:54] Will:  
 Now the thing I'm looking forward to is the people in the comments that do camera repair who've undoubtedly encountered this problem before. Like, oh yeah, you just got to get the 9 by 12 [unclear: Rasmuskiator / Rasmus skeeter / RAS mosquito] to whip that bad boy out, and it'll pop right [speaker unclear: Norm / Will] out.
@@ -713,10 +713,10 @@ Well, I guess. Anyway, thanks, Dremel, for. no, but it's it is the problem. Like
 Yeah,
 
 [00:18:50] Will:  
-it completely changed change or a small Dremel that you can use. You know. That you have a different kind of control loop. Anyway,
+It completely changed change or a small Dremel that you can use. You know. That you have a different kind of control loop. Anyway,
 
 [00:18:56] Norm:  
-depends what material you're going into, right?
+Depends what material you're going into, right?
 
 [00:18:57] Will:  
 Yeah.
@@ -854,7 +854,7 @@ I watched the first two last night.
 Yeah,
 
 [00:21:45] Will:  
-and it's one camera, which is it's a 30 minute or 23 minute, whatever. One camera, kind of drama, comedy. Some, it's just a story about this guy.
+And it's one camera, which is it's a 30 minute or 23 minute, whatever. One camera, kind of drama, comedy. Some, it's just a story about this guy.
 
 [00:21:55] Adam:  
 It's like Louie. It's filmmaking.
@@ -887,7 +887,7 @@ But Donald Glover, if you don't know, is Childish Gambino, and then also played 
 He’s On Community,
 
 [00:22:26] Will:  
-and he's on Community.
+And he's on Community.
 
 [00:22:27] Adam:  
 He’s on Community. He's been in a million things.
@@ -905,7 +905,7 @@ Yeah.
 And he's unbelievable in this show. I've been hiding my hyperbole because this show blew my freaking mind. How amazing it was! The dip into a culture I know nothing about, putting me right in the middle of it. Fascinating characters, all of them really interesting, beautifully written, beautifully acted. Gorgeously shot. It's incredible,
 
 [00:23:00] Norm:  
-and to a point where you don't want to give any of the plot away because it's something to be watched and enjoyed.
+And to a point where you don't want to give any of the plot away because it's something to be watched and enjoyed.
 
 [00:23:05] Will:  
 It's like the thing about it isn't plot though. It's not a plot. I mean, the plot is. I'm sure the plot's going to be great over time. The thing that I love about is the character interactions. There's this moment in the second episode where one of the main characters. There's actually two kind of they're kind of mirror images of the same moment. One is when he meets the rapper that the show is about, ostensibly not Donald Glover, meets a kid, a couple kids who are playing and emulating him, and he walks up to the mom as she's admonishing them for playing with guns, and says, " Hey, I'm sorry. This is kind of my fault." And she's like, " Who the hell are you?" And then they get into it, and you watch that that that interaction flip as she realizes that he's the guy she was listening to in the radio on the way over there, and that there's this place where like a it's a place where radio is still radio plays still really important in a way that like we you and I probably don't think of music as being about the radio anymore. And then the other side of that interaction. Is when he's interacting with an older man at a restaurant, who is just like saying, " Look, you're you're the thing. Our hopes are on you, right? Like, and it's it's you're seeing like the amount of pressure on this guy who's literally it's the second day his song's been played on the radio. [unclear: Right / acknowledgment absent in Q/M]
@@ -932,7 +932,7 @@ Yeah, a burgeoning up and coming rapper, I guess is what you’d say
 [speaker unclear for And prefix: Will / Adam] And Glover is doing. I mean, he's always been terrific, right? He's always great, and everything I've seen him in, he's exactly right. He get he's terrific, almost to the point of being of doing so much exactly what you expect that you lose track of people like him and Aaron Eckhart, what good actors they are,
 
 [00:24:49] Will:  
-yeah,
+Yeah,
 
 [00:24:49] Adam:  
 because they're not drawing attention to themselves, just doing the scene. And Glover, in his own show, he's a very interesting, conflicted character. He's a ne’er-do-well. He's trying to do right by his baby mama and his kid and his friends and his relatives and his parents, his relationship with his parents, totally fascinating.
@@ -941,7 +941,7 @@ because they're not drawing attention to themselves, just doing the scene. And G
 Oh yeah,
 
 [00:25:09] Adam:  
-and the level of complexity going on in what you see in his face and his in the interactions he's having is really compelling. It feels really
+And the level of complexity going on in what you see in his face and his in the interactions he's having is really compelling. It feels really
 
 [00:25:21] Will:  
 Well. It's not the stereotype that you expect from that from that.  show.
@@ -992,7 +992,7 @@ Look, I think that the kind of stripping bare you have to do to be a great comed
 Well, it's not just about being self deprecating, no, no. That's that's just
 
 [00:27:19] Adam:  
-just being present.
+Just being present.
 
 [00:27:19] Norm:  
 [unclear: Yeah / reply absent in Q/M].
@@ -1028,7 +1028,7 @@ I mean, we would have elected him God Emperor if he had let us.
 We would have,
 
 [00:28:25] Norm:  
-and the fact that he
+And the fact that he
 
 [00:28:25] Adam:  
 [unclear: Adam: “didn’t let us” / Will: “didn’t” - unnamed speaker: “And he didn’t let us” - Adam: “Yeah”] - that’s the thing. And look, I'm not going to go on and on and on. I mean the hagiography of Washington is a national pastime. And Chernow wrote this book to humanize him and really look through his letters. And there's been great scholarship over the last couple of hundred years, chronicling all of his letters and people's letters to him to really unpack a very complex and amazing man. The book is astounding when you realize what he achieved, what he did, handing over the army to the Continental Congress, reluctantly coming and taking the presidency twice, leaving the office of president, even though he was terrified of the Republicans. An amazing page turning, thrilling book. [speaker unclear: Will / Adam] [unclear: I highly / So highly] recommend.

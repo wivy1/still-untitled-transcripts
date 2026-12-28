@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:50] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:51] Will:  
 Hey, it seems like we just left here just minutes ago.
@@ -41,7 +41,7 @@ Thank you. It's so nice to be back. I rode my Onewheel over to Ritual Coffee thi
 Wow,
 
 [00:01:17] Adam:  
-just like old times.
+Just like old times.
 
 [00:01:18] Will:  
 And we've reached peak San Francisco.
@@ -95,7 +95,7 @@ You were probably in the front of the plane too. They're okay with those. They h
 Exactly. Anyway, I arrived at 7:30 in the morning and immediately crawled into bed and slept until noon with the dogs. With the dogs,
 
 [00:03:28] Will:  
-the dogs had to be thrilled.
+The dogs had to be thrilled.
 
 [00:03:30] Adam:  
 Were beside themselves. Huxley was like making all those like dog noises of extreme, extreme satisfaction.
@@ -107,19 +107,19 @@ I when I go away for like three days, I come back and Chloe. There's nobody that
 Maggie has trouble breathing. She's like
 
 [00:03:51] Norm:  
-as a relatively new dog owner. My fear is that there is it would be length of time to go on a trip and come back and the dog will forget who you are.
+As a relatively new dog owner. My fear is that there is it would be length of time to go on a trip and come back and the dog will forget who you are.
 
 [00:03:59] Will:  
 The new dog [unclear: that/that's possible]
 
 [00:04:00] Adam:  
-does not happen.
+Does not happen.
 
 [00:04:01] Norm:  
 Okay,
 
 [00:04:02] Adam:  
-that really doesn't happen. I mean, the dogs like look. I think to a dog, whether I've been gone an hour or three weeks, it's the same to them. I don't think they have the same sense of time that we do.
+That really doesn't happen. I mean, the dogs like look. I think to a dog, whether I've been gone an hour or three weeks, it's the same to them. I don't think they have the same sense of time that we do.
 
 [00:04:10] Will:  
 I like it's funny what the dogs remember. I had Chloe in the car the other day, and we were going. We ended up driving by one of our old apartments, the one that we had when she was a puppy, and she immediately recognized. Like she, her ears perked up. She recognized some sort of smell, like eucalyptus trees or something, and she was like, " I know this place. This is this is this is a place that I know."
@@ -128,7 +128,7 @@ I like it's funny what the dogs remember. I had Chloe in the car the other day, 
 Yeah,
 
 [00:04:10] Will:  
-so you'll be shocked at what they remember and what they don't. Like they're much more astute, but the sense of time they definitely do not have.
+So you'll be shocked at what they remember and what they don't. Like they're much more astute, but the sense of time they definitely do not have.
 
 [00:04:38] Adam:  
 Well, yeah, I think there's plenty of memory because I notice it on the dogs too when I take them through sections of town near dog parks I frequent. They're like, " What's going on?" But yeah, I think that they're, I think that their sense of temporal distance is is very different than ours.
@@ -158,7 +158,7 @@ Well, there is some. I think there is some science or some research that says a 
 Oh,
 
 [00:05:36] Norm:  
-about their owners.
+About their owners.
 
 [00:05:42] Adam:  
 How would they know? Oh, I guess when the dogs do fMRI and look at their.
@@ -191,7 +191,7 @@ Oh. But I think it's ripe for taking that gallop and blue screening it and you k
 Yes
 
 [00:06:10] Adam:  
-matting them into a landscape.
+Matting them into a landscape.
 
 [00:06:19] Norm:  
 Why you need those green green sheets?
@@ -200,7 +200,7 @@ Why you need those green green sheets?
 Right,
 
 [00:06:19] Norm:  
-green sheets. Yes, key that dog out.
+Green sheets. Yes, key that dog out.
 
 [00:06:24] Will:  
 This is the dog equivalent of like the sleeping baby costumes that you like. You assemble the flats behind the baby while they're unconscious, and you have these whole vignettes.
@@ -209,19 +209,19 @@ This is the dog equivalent of like the sleeping baby costumes that you like. You
 Somewhere in the world, we have photos of thing one and thing two when they were one years old. Lie with like lying. Oh,
 
 [00:06:43] Will:  
-and think about this one inside. You want to go down this path?
+And think about this one inside. You want to go down this path?
 
 [00:06:45] Adam:  
 No, no, no. Lying on some bare rug with a cigarette between their fingers, like asleep, totally asleep, with like a cigarette between their fingers and like a beer bottle next to them. Yeah,
 
 [00:06:55] Norm:  
-very posable.
+Very posable.
 
 [00:06:57] Will:  
 Norm took a picture at a friend of ours' wedding of my daughter when she was little, literally reaching out and grabbing a. We like we were at a friend's wedding. She was all dressed up in like fancy baby wedding clothes, and she was reaching out to grab somebody else's beer bottle and was pulling it toward her mouth. And she was like, " Bottles! I know how bottles work." Fuck yeah! Anyway,
 
 [00:07:18] Norm:  
-all right. So you took a long nap. You woke up with the dogs.
+All right. So you took a long nap. You woke up with the dogs.
 
 [00:07:21] Adam:  
 Yep.
@@ -251,7 +251,7 @@ Nice.
 Yeah,
 
 [00:08:00] Will:  
-you do a gel coat. You get the. what's your -
+You do a gel coat. You get the. what's your -
 
 [00:08:04] Adam:  
 My fingernails have not been this clean in decades.
@@ -311,7 +311,7 @@ order. It's not shooting shape right now.
 No,
 
 [00:08:59] Norm:  
-and I know the tour is coming back, and you guys you were in the Bay Area. You did San Jose's show.
+And I know the tour is coming back, and you guys you were in the Bay Area. You did San Jose's show.
 
 [00:08:59] Adam:  
 Yeah,
@@ -329,10 +329,10 @@ I hopefully will.
 I don't know that. I don't know whether San Francisco's on the. We're still routing it. It's this weird alchemy of routing a tour. Every date has to be within like 350 miles of it. Of
 
 [00:09:22] Norm:  
-the past, the
+The past, the
 
 [00:09:23] Adam:  
-past year yeah. So the bus only on the last day, on the sixth day, can the buses drive long distances? Because they have to. There's all these rules about driving
+Past year yeah. So the bus only on the last day, on the sixth day, can the buses drive long distances? Because they have to. There's all these rules about driving
 
 [00:09:32] Norm:  
 Rules of the road.
@@ -353,7 +353,7 @@ Well, I love those. Like when we did the live show, I love the getting to sit ar
 Yes.
 
 [00:10:32] Will:  
-what they liked that we've done, what like share the things that they're interested in because I found out about so much cool stuff talking to those people.
+What they liked that we've done, what like share the things that they're interested in because I found out about so much cool stuff talking to those people.
 
 [00:10:45] Adam:  
 Indeed, and that is one of the most satisfying parts about the tour. And people are like you must be exhausted, and it's like, are you kidding? After playing for a sold out house. I'm so wired that I need something to do for an hour afterwards.
@@ -374,13 +374,13 @@ By the way, Kishore's son,
 Yes,
 
 [00:11:14] Adam:  
-freaking adorable,
+Freaking adorable,
 
 [00:11:15] Norm:  
-super adorable,
+Super adorable,
 
 [00:11:16] Adam:  
-like times a million.
+Like times a million.
 
 [00:11:17] Norm:  
 It's ridiculous. Smiles nonstop.
@@ -467,22 +467,22 @@ Yes yes so very well attended super well attended we're gonna have videos all th
 Oh yeah
 
 [00:13:45] Norm:  
-they make the silicone masks and he did a incredibly surreal rendition of Ren and Stimpy
+They make the silicone masks and he did a incredibly surreal rendition of Ren and Stimpy
 
 [00:13:51] Adam:  
 Oh really I saw that yeah it's nightmare fuel
 
 [00:13:53] Norm:  
-nightmare he did it in one week
+Nightmare he did it in one week
 
 [00:13:55] Adam:  
-that is terrifying
+That is terrifying
 
 [00:13:56] Norm:  
-and painted everything looks like so everything is silicone but looks like you know mixed materials skin and acrylic and
+And painted everything looks like so everything is silicone but looks like you know mixed materials skin and acrylic and
 
 [00:14:03] Adam:  
-really upsetting is he selling those
+Really upsetting is he selling those
 
 [00:14:05] Norm:  
 No, just personal, and they're all personal projects.
@@ -500,7 +500,7 @@ But they're his version of that. There is a sculptor named Nick Marra, and he di
 Oh yeah,
 
 [00:14:12] Norm:  
-robotic robot a couple years ago, where the face actually came off. And if you saw the show Westworld, the new show HBO show, that figure, that portrait actually made an appearance as an Easter egg.
+Robotic robot a couple years ago, where the face actually came off. And if you saw the show Westworld, the new show HBO show, that figure, that portrait actually made an appearance as an Easter egg.
 
 [00:14:34] Will:  
 Oh, in the background of the West.
@@ -515,7 +515,7 @@ But he brought to this show a Robert Shaw Quint from Jaws that he'd been working
 Oh man,
 
 [00:14:55] Norm:  
-and piece of orca, and in talking them, yeah, like you can be a fantastic sculptor, like Mike Hill, fantastic sculptor, but you. Dressing up your portraits, your characters, and that's tough. And there's research, just as much obsession and research as you or a prop maker going into making a hand prop as there is in making a portrait
+And piece of orca, and in talking them, yeah, like you can be a fantastic sculptor, like Mike Hill, fantastic sculptor, but you. Dressing up your portraits, your characters, and that's tough. And there's research, just as much obsession and research as you or a prop maker going into making a hand prop as there is in making a portrait
 
 [00:15:16] Adam:  
 Right. to make sure the cloth is right and it sits right.
@@ -551,13 +551,13 @@ Oh, that's so cool.
 Yeah,
 
 [00:15:45] Norm:  
-very cool. And then just like artist alley tables of just sculptors from like you know sideshow, they make toys, licensed toys, but they're sculptors and they're artists do personal work and they have their tables. You can buy kits from them.
+Very cool. And then just like artist alley tables of just sculptors from like you know sideshow, they make toys, licensed toys, but they're sculptors and they're artists do personal work and they have their tables. You can buy kits from them.
 
 [00:15:45] Unknown speaker:  
 Wow,
 
 [00:15:45] Norm:  
-to paint.
+To paint.
 
 [00:15:59] Will:  
 Was this? Did you buy garage kits?
@@ -572,7 +572,7 @@ Did you get any for me?
 We did pick a couple extra. I'll show you later. Yes,
 
 [00:16:07] Will:  
-is it like painting kits, like sculpts you can paint,
+Is it like painting kits, like sculpts you can paint,
 
 [00:16:09] Norm:  
 Yeah, so they are all castings
@@ -587,13 +587,13 @@ They're all similar, yeah. So there is some that they're digital companies. So y
 Yeah,
 
 [00:16:26] Norm:  
-and then there are some companies up now that take ZBrush sculptures and then they turn them into 3D printed
+And then there are some companies up now that take ZBrush sculptures and then they turn them into 3D printed
 
 [00:16:33] Adam:  
 Oh wow
 
 [00:16:34] Norm:  
-kits that you can buy and make castings of those.
+Kits that you can buy and make castings of those.
 
 [00:16:37] Adam:  
 Huh.
@@ -605,7 +605,7 @@ So it's really a mix. It's hard. It's when you walk through. I think a lot of pe
 No,
 
 [00:16:51] Norm:  
-there is no scale in that, and two, you are paying for the opportunity to contribute to this art and and.
+There is no scale in that, and two, you are paying for the opportunity to contribute to this art and and.
 
 [00:16:58] Adam:  
 And frankly, painting stuff is super thrilling.
@@ -623,16 +623,16 @@ Well, when Frank came up and did we did a week of build with the sculpts. I thin
 Yeah, exactly. Yeah,
 
 [00:17:39] Will:  
-like it was. It is. I was skeptical when you said, " Hey, this is a thing we should do," and we did it, and it was the one of the most fun things that we did.
+Like it was. It is. I was skeptical when you said, " Hey, this is a thing we should do," and we did it, and it was the one of the most fun things that we did.
 
 [00:17:39] Adam:  
 Yeah,
 
 [00:17:54] Will:  
-because it's so like even when you mess up. You just kind of push on, and I mean, if there's anything that we've learned,
+Because it's so like even when you mess up. You just kind of push on, and I mean, if there's anything that we've learned,
 
 [00:17:59] Adam:  
-much is fixable.
+Much is fixable.
 
 [00:18:00] Will:  
 Yeah, yes, it's all fixable. It seems like almost almost all, I guess.
@@ -644,7 +644,7 @@ Totally, totally. And then also watching the makeup demos,
 Oh, cool.
 
 [00:18:08] Norm:  
-like Different artist companies. There are, I think, at least a dozen more than probably two dozen makeup demos happening the whole weekend, where artists would spend three hours putting on appliances and doing a custom creature on an actor, and then they would walk around.
+Like Different artist companies. There are, I think, at least a dozen more than probably two dozen makeup demos happening the whole weekend, where artists would spend three hours putting on appliances and doing a custom creature on an actor, and then they would walk around.
 
 [00:18:26] Will:  
 Wow.
@@ -665,7 +665,7 @@ Do they do that twice a year? Is the thing
 There is twice a year? There's a smaller one the fall,
 
 [00:18:45] Will:  
-like that's on Halloween weekend or something. Usually, is that something else?
+Like that's on Halloween weekend or something. Usually, is that something else?
 
 [00:18:47] Norm:  
 Some sometime in the fall. I want to make sure exactly. Son of Monsterpalooza. But the other thing I want to talk about because I drove down LA,
@@ -674,7 +674,7 @@ Some sometime in the fall. I want to make sure exactly. Son of Monsterpalooza. B
 Yeah,
 
 [00:18:47] Norm:  
-and I drove back on the drive back. A little late to this, but I listened to the audio book. Of between the world and me.
+And I drove back on the drive back. A little late to this, but I listened to the audio book. Of between the world and me.
 
 [00:18:47] Will:  
 Oh, by -
@@ -722,7 +722,7 @@ I, yeah, it is totally altering. And I was, I had a, I had an unpleasant dinner 
 I mean,
 
 [00:20:23] Adam:  
-he hadn't read it, and he just rejected it out of hand as any kind of document of utility to his worldview.
+He hadn't read it, and he just rejected it out of hand as any kind of document of utility to his worldview.
 
 [00:20:30] Norm:  
 Well, one of the things I found really interesting, like the book is deep, and the format of the book is it's a letter to his 15-year-old son. Because it was that format, listening to it, I felt invasive.
@@ -737,7 +737,7 @@ Like, yes, I'm. He obviously wrote as a book for people to read, but it's not fo
 No,
 
 [00:20:57] Norm:  
-the way he's talking about it, the way it's meant to be understood,
+The way he's talking about it, the way it's meant to be understood,
 
 [00:20:59] Will:  
 They won't be ingrained into your personality.
@@ -755,7 +755,7 @@ Well, I feel the same way, I mean, you can say the same thing about like the mov
 Yeah,
 
 [00:21:17] Norm:  
-like the what was someone tweeted? The it's funny that people raving about Get Out are the people in the movie Get Out are the same people who would have raved about the movie Get Out.
+Like the what was someone tweeted? The it's funny that people raving about Get Out are the people in the movie Get Out are the same people who would have raved about the movie Get Out.
 
 [00:21:30] Will:  
 When I was in Chicago a few weeks ago,
@@ -764,7 +764,7 @@ When I was in Chicago a few weeks ago,
 There's a -
 
 [00:21:32] Will:  
-it's very true. Yeah,
+It's very true. Yeah,
 
 [00:21:33] Norm:  
 Yeah.
@@ -818,13 +818,13 @@ Yeah, you got to get to know the libretto beforehand.
 Yeah,
 
 [00:23:53] Adam:  
-and it's really so. Anyway, that's really exciting. I'm taking my wife and I are taking my niece.
+And it's really so. Anyway, that's really exciting. I'm taking my wife and I are taking my niece.
 
 [00:23:59] Norm:  
 Oh, cool. I will say it. It did its job. The show did its job in that I am now a buying a reoccurring supporter of the musical arts. And
 
 [00:24:10] Adam:  
-you know what? Yeah, there's a lot of people complaining about theaters like SHN requiring you to buy season tickets in order to get access to the Hamilton tickets. But as a friend of mine pointed out, who works in musical theater, this sort of thing lifts the boats of a generation of performers. Yeah. That we because I bought four season tickets, and we will use the crap out of them. And that's nothing but a positive net good for culture and for those people traveling around the country with these shows.
+You know what? Yeah, there's a lot of people complaining about theaters like SHN requiring you to buy season tickets in order to get access to the Hamilton tickets. But as a friend of mine pointed out, who works in musical theater, this sort of thing lifts the boats of a generation of performers. Yeah. That we because I bought four season tickets, and we will use the crap out of them. And that's nothing but a positive net good for culture and for those people traveling around the country with these shows.
 
 [00:24:38] Norm:  
 It is. It's a luxury thing. I completely understand that you can spend your $100 here or there, a lot of different places. It's not cheap, but I think it's well worth it.
@@ -854,7 +854,7 @@ Well, I know somebody who actually had good tickets. They bought season tickets.
 Yeah,
 
 [00:25:00] Adam:  
-so they'll see five other shows for basically free.
+So they'll see five other shows for basically free.
 
 [00:25:18] Will:  
 Yeah, there you have it.
@@ -863,10 +863,10 @@ Yeah, there you have it.
 I'm not sure. I advocate that
 
 [00:25:20] Will:  
-black market theater. scalp those tickets, Adam Savage
+Black market theater. scalp those tickets, Adam Savage
 
 [00:25:22] Adam:  
-from Tested.com. I wanted to talk about something you haven't seen, Will, but I'm willing to spoil it for you.
+From Tested.com. I wanted to talk about something you haven't seen, Will, but I'm willing to spoil it for you.
 
 [00:25:30] Will:  
 Colossal.
@@ -926,7 +926,7 @@ Well, that's the movie where I realized that Benicio del Toro and Brad Pitt are 
 Yeah,
 
 [00:26:38] Adam:  
-and I'm not kidding. It's like it's oh, it's really exact. And I mentioned that to my wife, and my wife was like, " Yeah, yeah, no, I figured that out a long time ago."
+And I'm not kidding. It's like it's oh, it's really exact. And I mentioned that to my wife, and my wife was like, " Yeah, yeah, no, I figured that out a long time ago."
 
 [00:26:50] Will:  
 I thought Brad Pitt was in The Usual Suspects for a long time.
@@ -956,7 +956,7 @@ This is a spoiler. We're going to talk about Ghost in the Shell, and we're going
 Oh, the anime classic,
 
 [00:27:11] Adam:  
-the anime classic. Yes, which is now a movie about white people.
+The anime classic. Yes, which is now a movie about white people.
 
 [00:27:16] Will:  
 As
@@ -965,7 +965,7 @@ As
 I'm going to -
 
 [00:27:16] Will:  
-aren't they all?
+Aren't they all?
 
 [00:27:18] Adam:  
 And I am going to take them to task for this because Ghost in the Shell was not only it was disappointing, it was beautiful.
@@ -974,7 +974,7 @@ And I am going to take them to task for this because Ghost in the Shell was not 
 Yep,
 
 [00:27:18] Adam:  
-absolutely lovely. But I don't even know where to begin with my problems with it. Let's talk about whitewashing for one second.
+Absolutely lovely. But I don't even know where to begin with my problems with it. Let's talk about whitewashing for one second.
 
 [00:27:34] Norm:  
 Well, do you want to talk about the story? I mean, there's there's a whole meta story around it because obviously there was the controversy, the fan disappointment with the casting.
@@ -989,19 +989,19 @@ But all of this was before people had seen the movie, and the story can make all
 Absolutely,
 
 [00:27:50] Norm:  
-it can
+It can
 
 [00:27:50] Adam:  
-their story made it much worse for them.
+Their story made it much worse for them.
 
 [00:27:50] Norm:  
 Yeah,
 
 [00:27:50] Adam:  
-the way they wrote that movie
+The way they wrote that movie
 
 [00:27:54] Norm:  
-and.
+And.
 
 [00:27:55] Adam:  
 Took away any look. Scarlett Johansson is different. She's not the one writing the movie, and I think she's a wonderful actress. And I think the world of her. So I'm not blaming her for taking this role. Like, how can you blame someone for taking $10 million to go do something? That's, that's not the problem.
@@ -1037,7 +1037,7 @@ Yeah.
 Do you have affinity for that or
 
 [00:28:42] Adam:  
-totally, total affinity? And I saw it whenever a million years ago.
+Totally, total affinity? And I saw it whenever a million years ago.
 
 [00:28:46] Will:  
 Okay.
@@ -1085,7 +1085,7 @@ Right? In a white robot's body, but it gets even worse than that. And this is wh
 Yep.
 
 [00:30:14] Adam:  
-because she's in Japan. Why would she start speaking broken English to this random stranger? It doesn't. It doesn't make sense, and it's and she only ever speaks broken English for the rest of the film.
+Because she's in Japan. Why would she start speaking broken English to this random stranger? It doesn't. It doesn't make sense, and it's and she only ever speaks broken English for the rest of the film.
 
 [00:31:05] Norm:  
 And that's a perfectly that's a rational like plot hole,
@@ -1106,10 +1106,10 @@ That identity crisis is never explored. Never.
 Oh, so it
 
 [00:31:32] Adam:  
-turns out that the villain and
+Turns out that the villain and
 
 [00:31:34] Will:  
-so why write it in if you're not going to explore it?
+So why write it in if you're not going to explore it?
 
 [00:31:36] Adam:  
 I know. And then it turns out the villain also a white guy, played by the kid
@@ -1130,7 +1130,7 @@ From Boardwalk Empire and Hedwig the Angry Inch.
 Okay,
 
 [00:31:43] Adam:  
-and he's wonderful. He's always a great actor, but he is also basically the major and he are two Japanese dissident homeless dissidents who were like. Captured and their brains sucked out and put into robots. There were white people, and that's never explored in the film.
+And he's wonderful. He's always a great actor, but he is also basically the major and he are two Japanese dissident homeless dissidents who were like. Captured and their brains sucked out and put into robots. There were white people, and that's never explored in the film.
 
 [00:31:43] Norm:  
 Yeah, which there could be something there.
@@ -1172,13 +1172,13 @@ It was a fantastic interview of these working actresses about how they felt abou
 Right.
 
 [00:32:32] Norm:  
-film and like reviewed it from a film standpoint. But they talked off a lot about like what roles they typically get, and but one one perfect point was that they just didn't they took the culture in aesthetically, and it's all over the film. Right. But none of the nuances. So one of the women who reviewed the film talked about how when the mother and Scarlett Johansson at the very end of the film and Major they reconcile and Scarlett Johansson says something like " You'll never have to cry for your daughter" because like
+Film and like reviewed it from a film standpoint. But they talked off a lot about like what roles they typically get, and but one one perfect point was that they just didn't they took the culture in aesthetically, and it's all over the film. Right. But none of the nuances. So one of the women who reviewed the film talked about how when the mother and Scarlett Johansson at the very end of the film and Major they reconcile and Scarlett Johansson says something like " You'll never have to cry for your daughter" because like
 
 [00:32:32] Adam:  
 Right.
 
 [00:32:32] Norm:  
-that's who I am, and they cry like culturally that would never happen. Right. Like they would bow their heads down. They would never make eye contact. There would be no hug.
+That's who I am, and they cry like culturally that would never happen. Right. Like they would bow their heads down. They would never make eye contact. There would be no hug.
 
 [00:33:16] Adam:  
 Wow.
@@ -1187,7 +1187,7 @@ Wow.
 And they would and just none of that. They made it into
 
 [00:33:19] Adam:  
-an American film.
+An American film.
 
 [00:33:20] Norm:  
 Exactly.
@@ -1202,7 +1202,7 @@ I mean, can we compare and contrast this with Speed Racer for a minute?
 God, which I don't. I haven't seen the
 
 [00:33:57] Will:  
-the Wachowski brother Speed Racer.
+The Wachowski brother Speed Racer.
 
 [00:33:59] Adam:  
 I watched a couple of minutes of it, and it looked unwatchable to me.
@@ -1250,7 +1250,7 @@ Right. Like they didn't try to drop the white people into Japanese culture. It j
 Yeah yeah
 
 [00:34:38] Will:  
-anyway it doesn't matter
+Anyway it doesn't matter
 
 [00:34:38] Adam:  
 Emile Hirsch
@@ -1265,7 +1265,7 @@ I mean it felt like Paramount and the writers more than the studio could have we
 Sure
 
 [00:34:42] Norm:  
-and they could have told about Like what it means and more about the what the anime was about. And
+And they could have told about Like what it means and more about the what the anime was about. And
 
 [00:34:59] Will:  
 Well, it should have been about what it means to be a robot, a human in a robot body, right?
@@ -1274,7 +1274,7 @@ Well, it should have been about what it means to be a robot, a human in a robot 
 The other thing is, is that what they show of Japan is all like this is. It's basically what white people think Japan is like without having gone there, right? It's like it's like oh, it's the mysterious. Like, why not do it about Cleveland in 2600
 
 [00:35:16] Will:  
-like Cyberpunk Cleveland,
+Like Cyberpunk Cleveland,
 
 [00:35:17] Adam:  
 Right?
@@ -1286,7 +1286,7 @@ Yeah.
 In addition to this, it's also a badly made movie. Oh. Like there are it made me very angry. And look, I thought about this because I know that a lot of people listen to our podcast, and if there are people who worked on the writing and production of this film I understand how much heart, sweat, and blood, sweat, and tears goes into something like this. And I don't mean to say that your efforts are bad because it is a beautiful movie in many ways. There's tons of stuff in it that's gorgeous, and not just the stuff that our friends at Weta made, etc. There's a lot to recommend the visual iconography of this film. However, I feel like there's this Zack Snyderitis that is affecting filmmaking, and
 
 [00:35:59] Will:  
-that's a sick burn.
+That's a sick burn.
 
 [00:35:59] Adam:  
 And well, here's the problem. There's a wonderful analysis of Zack Snyder's filmmaking where he mistakes a cathartic visual for a cathartic moment.
@@ -1352,7 +1352,7 @@ Right.
 Precisely. And
 
 [00:38:21] Norm:  
-an adaptation.
+An adaptation.
 
 [00:38:22] Will:  
 And yeah.
@@ -1448,7 +1448,7 @@ Yeah.
 Like you don't need to spend. I bet they developed those cityscapes. Programmatically,
 
 [00:40:01] Adam:  
-it certainly could be. It certainly could be. It's just look. Here's the thing. I look at stuff like that, and I think I choose my words carefully, and I do this because I've actually gotten contacted by effects directors whose movies I've said, " Oh, this was not great," and they've actually said, " Look, I'm a fan of your work, but if you did if you had a problem with my work, I'd love to talk about it specifically." And I was like, " Holy crap!" Right? I take responsibility because I you know I recognize that hundreds and hundreds of people worked really hard to make these things look great, and I totally respect that work. I'm just talking about the question at the top of the pyramid: How does this move our characters through this plot in a way that the audience will emotionally connect with? So yeah,
+It certainly could be. It certainly could be. It's just look. Here's the thing. I look at stuff like that, and I think I choose my words carefully, and I do this because I've actually gotten contacted by effects directors whose movies I've said, " Oh, this was not great," and they've actually said, " Look, I'm a fan of your work, but if you did if you had a problem with my work, I'd love to talk about it specifically." And I was like, " Holy crap!" Right? I take responsibility because I you know I recognize that hundreds and hundreds of people worked really hard to make these things look great, and I totally respect that work. I'm just talking about the question at the top of the pyramid: How does this move our characters through this plot in a way that the audience will emotionally connect with? So yeah,
 
 [00:40:44] Will:  
 Well, and it's I mean nobody's setting out to make a bad racist movie when they start making this film.
@@ -1460,7 +1460,7 @@ Right? Yes, Angus MacLane from Pixar said to me, he goes, " Oh no, the axiom is 
 Yeah,
 
 [00:40:50] Adam:  
-your film is trying to be bad, and your goal as a director is to stop it. You're trying to run it off its own track, and its track is oh, I want to be terrible.
+Your film is trying to be bad, and your goal as a director is to stop it. You're trying to run it off its own track, and its track is oh, I want to be terrible.
 
 [00:41:08] Will:  
 Yeah, I mean,
@@ -1478,7 +1478,7 @@ It is, and I've said this before in the podcast. I really think that because spe
 Oh my God, I was just thinking about that.
 
 [00:41:33] Adam:  
-which was visually, honestly, visually ludicrously sophisticated, and in fact, some of the best imitation of the Blade Runner universe I have yet seen on film.
+Which was visually, honestly, visually ludicrously sophisticated, and in fact, some of the best imitation of the Blade Runner universe I have yet seen on film.
 
 [00:41:42] Will:  
 Is that the one with the tunnel that went through the planet for commuters.
@@ -1499,7 +1499,7 @@ And both that and Ghost in the Shell pull from the visual language of movies,
 Yes.
 
 [00:41:51] Norm:  
-which is not a bad thing.
+Which is not a bad thing.
 
 [00:41:57] Adam:  
 No, not at all. I don't begrudge that, and I totally understand it. And honestly, if I ever direct a science fiction movie, I know my mood box. It's going to be packed with Blade Runner.
@@ -1526,7 +1526,7 @@ Adaptations, even reboots, what like the thinking is that they the movie will fi
 Right
 
 [00:42:49] Norm:  
-what that is,
+What that is,
 
 [00:42:50] Will:  
 Yeah. If you're Marvel, you can get away with that now, I think, but I don't think anybody else has that kind of lift.
@@ -1541,7 +1541,7 @@ Well, yeah.
 Marvel has earned it time and time again by hiring good directors, and I know Joss. Whedon talk has talked extensively about how hard he fought to keep the Hawkeye farmhouse scene in Civil War, and he's 100% right. That movie is so importantly better
 
 [00:43:16] Will:  
-in Avengers two.
+In Avengers two.
 
 [00:43:18] Adam:  
 Avengers two, excuse me.
@@ -1550,7 +1550,7 @@ Avengers two, excuse me.
 Yeah,
 
 [00:43:18] Adam:  
-movie is so much importantly better because of that. Because of that scene, and it's. I know he's talking about having to had to fight against the machine to get that in, but it's to Marvel's credit that he won, and it's to Whedon's credit, of course. But Marvel has earned our trust for that.
+Movie is so much importantly better because of that. Because of that scene, and it's. I know he's talking about having to had to fight against the machine to get that in, but it's to Marvel's credit that he won, and it's to Whedon's credit, of course. But Marvel has earned our trust for that.
 
 [00:43:39] Will:  
 They made like 20 movies, and of them, all of them are great, except for maybe three, and they're still okay.

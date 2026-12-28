@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:01:53] Norm:  
-and I am Norm. I know we agreed on a topic, yeah. Before,
+And I am Norm. I know we agreed on a topic, yeah. Before,
 
 [00:01:56] Will:  
 Yes.
@@ -38,7 +38,7 @@ I am of two minds on Radio Shack.
 Yes,
 
 [00:02:20] Will:  
-because I spent a significant portion of my formative years in both Radio Shack and also screwdriver shops, like early PC - the places you would go to buy PC parts before the internet.
+Because I spent a significant portion of my formative years in both Radio Shack and also screwdriver shops, like early PC - the places you would go to buy PC parts before the internet.
 
 [00:02:31] Adam:  
 Screwdriver shops.
@@ -74,7 +74,7 @@ Perfect. That's good.
 [unclear: Nutra second] flavor.
 
 [00:02:58] Will:  
-and we're back. The screwdriver shops are places where you could go to buy PC components in the early days of PC building, say the early to mid '90s, before everybody got internet access, and then were able to take advantage of things like what was it? Price Watch was the one. Is it was the first one? Like the PC Price Matching Engine, which was a nationwide network of screwdriver shops, and they would all compete to get the lowest prices on white box hardware that was straight from the east. It was a short period of time that stuff happened because then CompUSA rose and those places went away. But both Radio Shack and screwdriver shops are kind of, in my mind, is the same thing because there were places that old nerds would go to share information and talk shop and find out what was the latest stuff. Yeah. In the days before message boards,
+And we're back. The screwdriver shops are places where you could go to buy PC components in the early days of PC building, say the early to mid '90s, before everybody got internet access, and then were able to take advantage of things like what was it? Price Watch was the one. Is it was the first one? Like the PC Price Matching Engine, which was a nationwide network of screwdriver shops, and they would all compete to get the lowest prices on white box hardware that was straight from the east. It was a short period of time that stuff happened because then CompUSA rose and those places went away. But both Radio Shack and screwdriver shops are kind of, in my mind, is the same thing because there were places that old nerds would go to share information and talk shop and find out what was the latest stuff. Yeah. In the days before message boards,
 
 [00:03:44] Norm:  
 I am not too young to remember these. It's when you would also find the price in the magazine. There were small chains of these shops. I didn't call them screwdrivers; other computer shops, but There would be like you'd have to get one of those trade publications or something like Computer Currents or Computer Shopper, and oh yeah, the franchise would like they would issue you know this month this went down $7 and you bring the magazine in and they would have a copy and that's how they would figure out their own prices as well. Wow.
@@ -122,7 +122,7 @@ Oh yeah,
 Right. So my experience
 
 [00:05:47] Will:  
-blank discs, just to be clear,
+Blank discs, just to be clear,
 
 [00:05:47] Adam:  
 Exactly. So my experience of Radio Shack over the past 25 years I've been in San Francisco is that they've never lived up to the promise of what I hoped they would be. I mean, if I needed a switch. And I needed three or four of them. They would have two or three of them. It was amazing their ability to not have in stock the thing I needed, or to have the wrong number.
@@ -203,7 +203,7 @@ Yeah. But at the very same time, you could buy a stack of 100 at Office Max for 
 Oh yeah,
 
 [00:11:00] Norm:  
-and with the rise of internet, I mean, as a retailer, it is you kind of have to accept that there is a premium if you want it that day.
+And with the rise of internet, I mean, as a retailer, it is you kind of have to accept that there is a premium if you want it that day.
 
 [00:11:07] Adam:  
 Which is a totally reasonable thing to pay.
@@ -212,7 +212,7 @@ Which is a totally reasonable thing to pay.
 Totally reasonable as long as they have what you need. So you're right. What is the business model? What could have saved a Radio Shack? Maybe does that kind of store is just impossible to be sustainable in that kind of nationwide chain level
 
 [00:11:20] Will:  
-in the internet age? I mean, that's scary if it's such a case because there's a lot of edge businesses.
+In the internet age? I mean, that's scary if it's such a case because there's a lot of edge businesses.
 
 [00:11:25] Adam:  
 Look, I feel like I mean we it's a very it's a difficult time because you have a lot of people. What do you call that when they go and look at the item in the store and then order it online?
@@ -254,7 +254,7 @@ Yeah, exactly.
 Kind of,
 
 [00:12:37] Norm:  
-and I think the internet analog in terms of retail to Radio Shack, it's like Monoprice. It's like they have every single length of cable, type of cable.
+And I think the internet analog in terms of retail to Radio Shack, it's like Monoprice. It's like they have every single length of cable, type of cable.
 
 [00:12:46] Will:  
 All colors.
@@ -263,7 +263,7 @@ All colors.
 They make it, and then and you can get it real cheap. And that is what people used to go to a RadioShack for. It is,
 
 [00:12:53] Adam:  
-and how could you? And you have this open question of how could that be supportable to keep a nationwide chain of franchises where you make sure that they all have a six inch, one foot, 18 inch, two foot, 36 inch, everything. It's not.
+And how could you? And you have this open question of how could that be supportable to keep a nationwide chain of franchises where you make sure that they all have a six inch, one foot, 18 inch, two foot, 36 inch, everything. It's not.
 
 [00:13:11] Will:  
 I mean, maybe the so two things. One, somebody who's writing about RadioShack's demise pointed out that there's never been a nationwide electronics chain that survived.
@@ -290,37 +290,37 @@ Yeah. So I mean it's a little scary because we're moving toward an Amazon-domina
 and that's I got a lot out of being a kid and wandering around hardware stores and looking at stuff. And hardware stores are one of those things that don't seem to be in I don't know I haven't looked into this, but I mean there's still plenty of little hardware stores around
 
 [00:14:11] Will:  
-here. They seem okay. They I don't know if that's equivalent to restaurants. I don't know if
+Here. They seem okay. They I don't know if that's equivalent to restaurants. I don't know if
 
 [00:14:14] Adam:  
 That's indicative. Yeah, it's self-selected here, but you know I got a lot out of wandering around and seeing stuff. If anyone's ever ordered from McMaster Carr, the difference between flipping through their print catalog and looking at them online, and McMaster was one of the earliest big companies, and they sell a little bit of everything, to have an incredibly navigable website that felt very much like navigating the catalog. They really worked hard on that interface, and they nailed it. And still, I think browsing that catalog is twice as useful. As going online because when you're looking at a wall of shelves or you're flipping through a catalog you're making connections that you wouldn't make normally you know you're looking for the micro switches but the micro switches are at the end of a 90 page chapter on switches of every kind oh I didn't know that wait they've got one I didn't even know you could get oh wait oh my god that one does 12 double pole double throw this and all of a sudden problems were solved you didn't know you had
 
 [00:15:16] Will:  
-you find a better solution for a problem that you didn't know you had
+You find a better solution for a problem that you didn't know you had
 
 [00:15:19] Adam:  
-by by by the random looking
+By by by the random looking
 
 [00:15:21] Will:  
 Well and then other stuff that's hard
 
 [00:15:23] Norm:  
-virtual reality is going to solve that by the way
+Virtual reality is going to solve that by the way
 
 [00:15:24] Adam:  
-do you think so
+Do you think so
 
 [00:15:25] Norm:  
 I think we'll have
 
 [00:15:28] Adam:  
-that's really nicely optimistic but I feel like that solution like the ideal application of that which is being able to sort of wander it wander the aisles of a virtual store where you know hell hell's bells like you probably put something in your basket and all the shelves you start to look at are different because they've prioritized again this is that's problematic to me even though it probably seems like well first of all it seems like 20 years away.
+That's really nicely optimistic but I feel like that solution like the ideal application of that which is being able to sort of wander it wander the aisles of a virtual store where you know hell hell's bells like you probably put something in your basket and all the shelves you start to look at are different because they've prioritized again this is that's problematic to me even though it probably seems like well first of all it seems like 20 years away.
 
 [00:15:53] Norm:  
 So you're saying the permanence of space and the our brains being able to sort and analyze and inventory
 
 [00:16:00] Adam:  
-could be
+Could be
 
 [00:16:00] Will:  
 Well, because when you look at a search results page, you only see the 10 things that you that were that the recommendation engine thinks you want to see.
@@ -398,10 +398,10 @@ In a lot of ways, right? I mean, it's a massive massive place. You can buy every
 Yeah,
 
 [00:19:39] Will:  
-and
+And
 
 [00:19:41] Adam:  
-even themselves.
+Even themselves.
 
 [00:19:41] Will:  
 Even themselves. Yeah, I mean, and they make no money, which is the making no money is the scariest part of Amazon to me, because that to me says, well, we're going to keep making no money until we've run everyone else out of business, and then it's going to be basically demolition man.
@@ -413,7 +413,7 @@ And this is the place where I get really scared. Yeah, like Uber, we want to des
 Yeah,
 
 [00:20:08] Adam:  
-especially in San Francisco. What they've done to the cab drivers: cab drivers haven't gotten a raise in 25 years. The taxi rates go up, but every time they go up, the companies raise their fees exactly that amount, so cab drivers don't make anything.
+Especially in San Francisco. What they've done to the cab drivers: cab drivers haven't gotten a raise in 25 years. The taxi rates go up, but every time they go up, the companies raise their fees exactly that amount, so cab drivers don't make anything.
 
 [00:20:21] Will:  
 Yeah.
@@ -434,10 +434,10 @@ I mean, here's the thing: you can behave like the underdog for a certain period 
 Well,
 
 [00:20:42] Will:  
-anyway,
+Anyway,
 
 [00:20:42] Norm:  
-and as well as Amazon is doing, there are areas that it doesn't do well. Like
+And as well as Amazon is doing, there are areas that it doesn't do well. Like
 
 [00:20:49] Will:  
 diapers. They built. They pulled out of the diaper thing
@@ -446,7 +446,7 @@ diapers. They built. They pulled out of the diaper thing
 Really?
 
 [00:20:51] Will:  
-three weeks in.
+Three weeks in.
 
 [00:20:52] Adam:  
 Really?
@@ -476,16 +476,16 @@ Go to dentist.amazon.com.
 You're like this, and like it's on its way to you,
 
 [00:21:35] Will:  
-but you send the X rays to China.
+But you send the X rays to China.
 
 [00:21:36] Norm:  
 You get a virtual
 
 [00:21:37] Will:  
-crown
+Crown
 
 [00:21:37] Norm:  
-first to see how it looks.
+First to see how it looks.
 
 [00:21:38] Adam:  
 Right. So that when you're doing Skype calls,
@@ -533,7 +533,7 @@ Yeah,
 What do you call them,
 
 [00:22:49] Will:  
-the cartridges.
+The cartridges.
 
 [00:22:49] Adam:  
 Right. There was a battery in that packet of film that you slipped into the camera.
@@ -578,7 +578,7 @@ Maybe Radio Shack will be born as an online marketplace of ideas.
 I was just thinking we needed some more idea marketplaces
 
 [00:24:00] Adam:  
-with vertical integration. And I don't even know what it is.
+With vertical integration. And I don't even know what it is.
 
 [00:24:03] Will:  
 Get your vertical integration out of here, Adam Savage. We'll be back next week with more. Synergy.
@@ -593,7 +593,7 @@ We need brand synergies between those
 Synergy, that's right.
 
 [00:24:08] Will:  
-and their vertical integration partners. You have to enhance your core competencies so you can lean into new verticals and you know expand into emerging markets around the world.
+And their vertical integration partners. You have to enhance your core competencies so you can lean into new verticals and you know expand into emerging markets around the world.
 
 [00:24:19] Adam:  
 You're so. Do you know about Battledecks?

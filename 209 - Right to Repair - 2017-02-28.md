@@ -77,7 +77,7 @@ I have every date entered on my calendar, so when I open up my main calendar I j
 Oh, cool.
 
 [00:01:49] Adam:  
-probably for about a week, and then I think shortly after that, Thing Two will join me, and hopefully hopefully, Mrs. Don't Try This. Shortly after that,
+Probably for about a week, and then I think shortly after that, Thing Two will join me, and hopefully hopefully, Mrs. Don't Try This. Shortly after that,
 
 [00:02:17] Will:  
 Awesome.
@@ -101,7 +101,7 @@ It's oppressive when you're not here, also, Adam. Physically,
 Oh.
 
 [00:02:37] Norm:  
-only only spiritually, yeah. But I'm in good company with all the props and the characters here.
+Only only spiritually, yeah. But I'm in good company with all the props and the characters here.
 
 [00:02:47] Adam:  
 Oh, good. I miss my shop.
@@ -218,7 +218,7 @@ Yeah, you know, the model for that that I find most amazing is the American Ninj
 Yeah,
 
 [00:12:51] Will:  
-but with that, the challenges are self-explanatory, so you can look at yeah, you can look at those lily pads and know, man, that would be really hard to jump across that. If you're looking at some sort of really like algebra puzzle, basically, how do you convey that in 20 seconds so the TV audience like that's hard.
+But with that, the challenges are self-explanatory, so you can look at yeah, you can look at those lily pads and know, man, that would be really hard to jump across that. If you're looking at some sort of really like algebra puzzle, basically, how do you convey that in 20 seconds so the TV audience like that's hard.
 
 [00:12:51] Adam:  
 No, yeah, sure.
@@ -239,7 +239,7 @@ I always personally just on a side note, I always personally wanted to try Wipeo
 The yeah,
 
 [00:13:35] Adam:  
-wipe Wipeout is sort of the cartoon version of American Ninja Challenge, where you're running across large padded bridges that are spinning and stuff, and
+Wipe Wipeout is sort of the cartoon version of American Ninja Challenge, where you're running across large padded bridges that are spinning and stuff, and
 
 [00:13:43] Norm:  
 Right, yeah, and they put the funky sound effects like when you get knocked into the water, like ooh. What about that that one that I think Fox did? Hole in the wall.
@@ -275,7 +275,7 @@ Yes.
 There is a legislation that's trying to get passed in I think I want to say five different states right now, for right to repair, which is the idea that manufacturers should and they don't allow third party repair shops or even end users to buy. The supplies, or even get the information needed to repair the hardware, the consumer electronics that they own. And so we're mostly talking about
 
 [00:15:11] Adam:  
-electronics companies like Apple and Microsoft and HP, and they're all resisting this and putting tons and tons of dough into these. I think it's is it Nevada that's the farthest along right now.
+Electronics companies like Apple and Microsoft and HP, and they're all resisting this and putting tons and tons of dough into these. I think it's is it Nevada that's the farthest along right now.
 
 [00:15:23] Norm:  
 Yeah, it's like Nebraska or Nevada.
@@ -299,7 +299,7 @@ There is an argument with lithium-ion batteries that that, as we've all seen, th
 It's a non-issue,
 
 [00:16:25] Will:  
-yeah, mom and pop shops, for sure.
+Yeah, mom and pop shops, for sure.
 
 [00:16:40] Adam:  
 We're bringing it. We're talking about electronics here, but another key player in this is John Deere, and the implications of John Deere's not allowing farmers who own their tractors to repair their own tractors until they get a licensed John Deere repairman in can cost a farmer tremendous amounts of lost time, lost wages, lost crops.
@@ -308,19 +308,19 @@ We're bringing it. We're talking about electronics here, but another key player 
 Absolutely,
 
 [00:17:03] Will:  
-and I mean this is something like I'm sure you guys have both gone to like AutoZone or Kragen or whatever and bought those unauthorized repair manuals for your car when you needed to figure out how to change a you know a fuel filter or something, right?
+And I mean this is something like I'm sure you guys have both gone to like AutoZone or Kragen or whatever and bought those unauthorized repair manuals for your car when you needed to figure out how to change a you know a fuel filter or something, right?
 
 [00:17:03] Adam:  
 Yeah,
 
 [00:17:03] Will:  
-and there's a infrastructure for that, but for phones, especially if you don't live in a major urban center, it's really hard to get your phone repaired if you break it. Like my when my dad smashed his phone screen, he had to drive two hours to the nearest Apple store, which is it's just not realistic for most people.
+And there's a infrastructure for that, but for phones, especially if you don't live in a major urban center, it's really hard to get your phone repaired if you break it. Like my when my dad smashed his phone screen, he had to drive two hours to the nearest Apple store, which is it's just not realistic for most people.
 
 [00:17:36] Norm:  
 The automobile industry is the perfect analogy for this. I think it would be you. We could not imagine a world where you bought a car and you had to take it to the dealer anytime you want to do anything [unclear: with it to repair]
 
 [00:17:48] Adam:  
-for the rest of the car's natural life.
+For the rest of the car's natural life.
 
 [00:17:49] Norm:  
 Exactly, and if you changed a windshield yourself, you would void the entire warranty for the car.
@@ -335,7 +335,7 @@ But in some cases, for electronics, like for video game consoles, right where th
 Really,
 
 [00:18:25] Norm:  
-but no one's been able to contest it because it's expensive.
+But no one's been able to contest it because it's expensive.
 
 [00:18:28] Adam:  
 It go and it goes right to the heart of what this is really about. Because you could listen to this argument and be like, " Well, if Apple's the best at repairing it, maybe they should repair it." No, the secret sauce here is that this goes right to what it means to own something and the fungibility of what it means to own something. Electronics companies are attempting to make a gray area there because for them it would be much better if they licensed you your nice piece of hardware. Rather than you own it and you have the right to do what you want with it, they would like to restrict those rights. I mean, up to and including John Deere, not only not allowing you to fix your own tractor, but actually gathering data about you, about your farming techniques through your tractor, and you don't necessarily have access to the data the tractor is collecting about you. And yet, John Deere and other companies like that are taking that data and using it as another revenue stream. They're selling it to other companies so that they have better data about how farm how the equipment is being used. And again, this all comes back to what we own: our data, our electronics, our machines that we purchase.
@@ -413,7 +413,7 @@ Starts with a B.
 Bernal Hill. The
 
 [00:24:41] Will:  
-one. Yeah.
+One. Yeah.
 
 [00:24:43] Adam:  
 That's Bernal Hill.
@@ -494,7 +494,7 @@ And far from being intense or tiring, I find it super, super invigorating. I jus
 Yeah, we got a
 
 [00:29:32] Adam:  
-lots of millennials. Go ahead, Norm. Sorry.
+Lots of millennials. Go ahead, Norm. Sorry.
 
 [00:29:34] Norm:  
 No, we got a small taste of that on the live shows we've done just in San Francisco, just the after party and the meet and greets,
@@ -503,7 +503,7 @@ No, we got a small taste of that on the live shows we've done just in San Franci
 Yeah.
 
 [00:29:34] Norm:  
-or even at Comic Con. Yeah, yeah, it's really great to chat with people.
+Or even at Comic Con. Yeah, yeah, it's really great to chat with people.
 
 [00:29:46] Will:  
 Invigorating. Um,
@@ -551,13 +551,13 @@ Yeah.
 Um, yeah, yeah. Anyway,
 
 [00:32:09] Adam:  
-we do a lot of we do a lot of our stationery shopping at that wonderful stationery store in Japan Town.
+We do a lot of we do a lot of our stationery shopping at that wonderful stationery store in Japan Town.
 
 [00:32:16] Will:  
 Oh yeah,
 
 [00:32:17] Adam:  
-you know where else can you buy an eraser in the shape of a tiny little hamburger?
+You know where else can you buy an eraser in the shape of a tiny little hamburger?
 
 [00:32:21] Will:  
 Well, and they have the super ultra mega fine pens like the 0.08 micron or a millimeter whatever pens there,
@@ -566,7 +566,7 @@ Well, and they have the super ultra mega fine pens like the 0.08 micron or a mil
 Yes.
 
 [00:32:21] Will:  
-which are delightful.
+Which are delightful.
 
 [00:32:32] Adam:  
 You can really carve paper.
@@ -575,7 +575,7 @@ You can really carve paper.
 Yeah,
 
 [00:32:34] Adam:  
-that's awesome.
+That's awesome.
 
 [00:32:35] Norm:  
 Speaking of Totoro and No Face, did you guys hear that Miyazaki is out of retirement?
@@ -587,7 +587,7 @@ Yes, for the sixth time.
 Yes,
 
 [00:32:46] Adam:  
-this is why I didn't respond to all the tweets when he announced his retirement last year. People like, what do you think, a savage? And I'm like, yeah we'll see.
+This is why I didn't respond to all the tweets when he announced his retirement last year. People like, what do you think, a savage? And I'm like, yeah we'll see.
 
 [00:32:55] Norm:  
 It's like superhero deaths. They're going to come back
@@ -596,7 +596,7 @@ It's like superhero deaths. They're going to come back
 Totally.
 
 [00:32:55] Norm:  
-because he's a real life superhero. Yeah,
+Because he's a real life superhero. Yeah,
 
 [00:33:00] Will:  
 I.
@@ -608,7 +608,7 @@ I'm really glad he's coming. Kind of going to make another movie.
 As look as long as he wants to keep making movies, I'll keep going to see them. So
 
 [00:33:09] Adam:  
-precisely, Precisely. He's not only a national treasure, but an international treasure.
+Precisely, Precisely. He's not only a national treasure, but an international treasure.
 
 [00:33:11] Will:  
 Yeah.
@@ -620,7 +620,7 @@ We are also recording this podcast before the Oscars, which are tonight.
 Right,
 
 [00:33:15] Norm:  
-and any predictions?
+And any predictions?
 
 [00:33:23] Will:  
 I think Amy Adams wins Best Actress. I finally saw Arrival. That was amazing. Like, if she doesn't win, then I don't know what happens.
@@ -632,7 +632,7 @@ Oh well. Will's poking fun of the fact that she was accidentally listed as a nom
 Yeah, wait,
 
 [00:33:40] Adam:  
-what's that?
+What's that?
 
 [00:33:42] Norm:  
 Yeah, Amy Adams was listed on the website as a nominee the day the Oscars nominations came out but she wasn't nominated.
@@ -641,10 +641,10 @@ Yeah, Amy Adams was listed on the website as a nominee the day the Oscars nomina
 Oh, oh, I didn't know that. But okay,
 
 [00:33:48] Adam:  
-whoops,
+Whoops,
 
 [00:33:48] Will:  
-that's terrible.
+That's terrible.
 
 [00:33:54] Adam:  
 That's a terrible mistake to make.
@@ -707,7 +707,7 @@ Will is that something people can watch on YouTube? Like a capture of that?
 Yeah. So if you so it was interesting, and we can I can talk a little bit about how it works if you guys are interested, or if not, that's also fine. If you look for Carl's Pigskin Pigskin let's see what comes up. Uh oh, God, I can't remember what they called it. It's it has a really long name. It's on the Adult Swim site, so we'll put
 
 [00:36:50] Norm:  
-a link in the show notes, in the YouTube description.
+A link in the show notes, in the YouTube description.
 
 [00:36:55] Will:  
 I'm very near Carl. Anyway, yeah. So, but we had a basically a feed. We like we set up a virtual studio, so we had our studio where Carl was walking around and interacting with the environment and stuff like that, and then we had multiple computers that were in that studio. We basically set up drone cameras that you controlled with an Xbox 360 controller that you could fly around the space just like you would with an Inspire Phantom 2 or whatever that that served as the 2D cameras for the actual show that went out on the stream and is on YouTube and all that stuff. So it was really it was interesting. It was interesting watching that work in a more real production environment. Too
@@ -788,7 +788,7 @@ That's rad.
 Yeah,
 
 [00:42:15] Will:  
-you need to ask them impossible questions, Adam. Give them no chance to give the right answer. I'm always lying.
+You need to ask them impossible questions, Adam. Give them no chance to give the right answer. I'm always lying.
 
 [00:42:23] Adam:  
 I'm all yeah. I cannot positively assert this sentence. Um, yeah, it's the show is so much fun to perform. I'm having such a great time out here. And also, by the way, if we didn't if this tour isn't passing through your city, pay attention. We are currently routing the fall tour and I'll have dates and cities for that in the next few weeks. And it's very likely if you're we're not going to repeat the same cities we just did. So it's going to be a whole new spate of cities and lots of parts of the country that are feeling neglected right now will get some attention.

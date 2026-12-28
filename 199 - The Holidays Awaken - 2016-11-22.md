@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:01:26] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:01:27] Adam:  
 You clipped a little there, just for a second.
@@ -71,7 +71,7 @@ It's something. It's more like Eraserhead than Giger.
 Well but the way the vocal cords. Like fold out into the triangle, and you can look down the trachea, and it's yeah,
 
 [00:02:06] Norm:  
-and it's all fleshy.
+And it's all fleshy.
 
 [00:02:07] Will:  
 It's fleshy, and there's mucus everywhere, and they're slightly inflamed.
@@ -134,13 +134,13 @@ Yeah, exactly. So I was just going to say, if you're sitting across from your lo
 No,
 
 [00:03:59] Adam:  
-it's a lot of work, and as a therapist of mine once said, " Your family aren't people who push your buttons; they installed them."
+It's a lot of work, and as a therapist of mine once said, " Your family aren't people who push your buttons; they installed them."
 
 [00:04:06] Will:  
 Yeah,
 
 [00:04:06] Adam:  
-and you know emotions are going to run high because they're already running high. And I guess I want to exhort anyone listening to just realize that you know the person across from you might disagree with them vehemently, but they're just a person and they have the they suffer just like we all do. And ultimately we do want to have a better world for our kids, and many of us just have we have varying, widely different ways of how we think that's going to be possible.
+And you know emotions are going to run high because they're already running high. And I guess I want to exhort anyone listening to just realize that you know the person across from you might disagree with them vehemently, but they're just a person and they have the they suffer just like we all do. And ultimately we do want to have a better world for our kids, and many of us just have we have varying, widely different ways of how we think that's going to be possible.
 
 [00:04:37] Will:  
 Some people it would be really nice if it's a lot warmer, and we all have water wings and gills. But other people want to elect a fascist. So it’s all good.
@@ -149,7 +149,7 @@ Some people it would be really nice if it's a lot warmer, and we all have water 
 I'm trying to be tolerant. Will
 
 [00:04:47] Will:  
-it's all I can do.
+It's all I can do.
 
 [00:04:48] Norm:  
 I’m voting for the Mariner. Yes,
@@ -182,7 +182,7 @@ Going to see some in-laws. Oh boy, in the Midwest. This is. I've been to the Mid
 Norm,
 
 [00:05:13] Norm:  
-not really. You,
+Not really. You,
 
 [00:05:21] Will:  
 Norm. When all I remember is that when we went to Texas once for a shoot, we were driving through what I would describe as a fairly normal part of suburban America, and Norm looked around and saw, " Man, it's a lot of strip malls, isn't it?" And I said, " Welcome to America." And he said, " I don't know how people live here. It's like, well, it's the same as you and I do. They go to work, they eat food, you know, they you know enjoy more barbecue here maybe than we do."
@@ -302,7 +302,7 @@ No. It was. What got me was the metal Russian guy with I thought some of the mos
 Well, so
 
 [00:07:36] Adam:  
-it was comic booky. I mean, it was very. Yeah, they were. Look, they were supplying a very specific genre. It's just one in which the suspension of disbelief was so far from anything for me, I couldn't really get into it. I get why it's funny, and I laughed out loud a few times. And Ryan Reynolds is perfect casting for that.
+It was comic booky. I mean, it was very. Yeah, they were. Look, they were supplying a very specific genre. It's just one in which the suspension of disbelief was so far from anything for me, I couldn't really get into it. I get why it's funny, and I laughed out loud a few times. And Ryan Reynolds is perfect casting for that.
 
 [00:07:54] Norm:  
 8 out of 10.
@@ -326,7 +326,7 @@ I am going this weekend.
 We can’t talk about it, but
 
 [00:08:18] Will:  
-you’ve seen it.
+You’ve seen it.
 
 [00:08:18] Norm:  
 Oh yeah,
@@ -347,7 +347,7 @@ All right. Yeah. High recommendations. Yeah. Do you guys watch movies with famil
 Oh,
 
 [00:08:27] Norm:  
-is that like a thing?
+Is that like a thing?
 
 [00:08:34] Adam:  
 I guess we should consider this down in LA on Friday.
@@ -371,7 +371,7 @@ We usually go visit family on Friday.
 Yeah,
 
 [00:08:46] Will:  
-but we used when I used to go to my parents before we moved to California. We used to always go to a movie on Friday because it was a nice way to get out of the house and like enjoy some snow or cold or whatever it was.
+But we used when I used to go to my parents before we moved to California. We used to always go to a movie on Friday because it was a nice way to get out of the house and like enjoy some snow or cold or whatever it was.
 
 [00:08:56] Adam:  
 Yeah.
@@ -383,7 +383,7 @@ I saw two towers. I think that might have been the day after Christmas.
 I saw two towers. When did that come out? 2003,
 
 [00:09:05] Will:  
-something like that.
+Something like that.
 
 [00:09:06] Norm:  
 No, no two.
@@ -404,7 +404,7 @@ Yes, sure, yes.
 I took my
 
 [00:09:16] Norm:  
-one after the other.
+One after the other.
 
 [00:09:16] Adam:  
 I went New Year's Day. I went New Year's Day by myself, and it was just after Julia and I had Julia and I met. Actually, Julia and I met 13 years ago this week.
@@ -431,7 +431,7 @@ Thank you. And we had a wonderful New Year's at the apartment that we that I had
 Wow.
 
 [00:09:52] Adam:  
-at the Metreon.
+At the Metreon.
 
 [00:09:53] Will:  
 I so I love.
@@ -455,13 +455,13 @@ And we got in, and it starts with Gandalf falling through blackness. So it's thi
 And then crying tiny people,
 
 [00:10:31] Will:  
-and she has been pissed off at me about that for 13 years, 14 years now.
+And she has been pissed off at me about that for 13 years, 14 years now.
 
 [00:10:31] Adam:  
 Really,
 
 [00:10:31] Will:  
-she was like, " This is it's it's like a four hour long movie," and she had no idea what was going on through the entire thing. Every time she would lean over to ask, it was a totally full theater, so she, shh, and she was just like, I had to sit there and wait, and I couldn't like go out to the car because it was 10 degrees outside. So yeah, so she's I think and I think rightfully I think that was
+She was like, " This is it's it's like a four hour long movie," and she had no idea what was going on through the entire thing. Every time she would lean over to ask, it was a totally full theater, so she, shh, and she was just like, I had to sit there and wait, and I couldn't like go out to the car because it was 10 degrees outside. So yeah, so she's I think and I think rightfully I think that was
 
 [00:10:57] Adam:  
 Totally reasonable.
@@ -563,7 +563,7 @@ Turns out it's a new reality. It was ridiculous, and frankly, I got to pick the 
 Yeah,
 
 [00:12:56] Adam:  
-that was like
+That was like
 
 [00:12:57] Norm:  
 That's worth it. Worth it.
@@ -581,10 +581,10 @@ Norm, I love Norm doing the cost benefit analysis. Yeah, I can sit through a pie
 Yeah,
 
 [00:13:05] Will:  
-two and a half hours
+Two and a half hours
 
 [00:13:05] Norm:  
-to be to. To curate the rest of yes, easily pick any piece of crap.
+To be to. To curate the rest of yes, easily pick any piece of crap.
 
 [00:13:12] Will:  
 So one of the nice things about having a kid that requires babysitting is that now the cost of going to a movie is so substantial that we really only do it if we're both in full agreement that we want to go see something. We'll probably go see the Arrival.
@@ -593,7 +593,7 @@ So one of the nice things about having a kid that requires babysitting is that n
 Yeah,
 
 [00:13:12] Will:  
-because that I'm in for that. That sounds great. Yeah,
+Because that I'm in for that. That sounds great. Yeah,
 
 [00:13:30] Norm:  
 Arrival will. It's just Arrival.
@@ -626,7 +626,7 @@ So okay, yeah, good comparisons because they're both science fiction films that 
 Yeah,
 
 [00:13:47] Norm:  
-in the movies, one is more about a romance. I would recommend if you can find it, reading the script for Passengers before watching the film, and for Arrival not.
+In the movies, one is more about a romance. I would recommend if you can find it, reading the script for Passengers before watching the film, and for Arrival not.
 
 [00:14:06] Will:  
 No, no, nothing about.
@@ -656,7 +656,7 @@ I will totally read it.
 Um,
 
 [00:14:37] Norm:  
-now it being the holidays, every year we also talk about gift giving and how.
+Now it being the holidays, every year we also talk about gift giving and how.
 
 [00:14:42] Adam:  
 Oh, wait, wait, hold on. I know you want to do a segue, but I just want to bring up something.
@@ -743,7 +743,7 @@ I think bridesmaids is a gross out comedy.
 You're right. Bridesmaids is much more dramatic than it leads you to believe it will be. Yeah,
 
 [00:15:46] Norm:  
-and it's almost like the romance part of it is merely functional now, as opposed to a part of the writing.
+And it's almost like the romance part of it is merely functional now, as opposed to a part of the writing.
 
 [00:15:53] Adam:  
 Anyway, I miss the classic romantic comedy.
@@ -758,7 +758,7 @@ I think a lot of the romantic comedies have also gone into like the gross out ki
 Yeah, yeah, yeah.
 
 [00:16:02] Norm:  
-like I Love You, Man.
+Like I Love You, Man.
 
 [00:16:03] Will:  
 Yeah, and bridesmaids is a good example. Sisters.
@@ -767,7 +767,7 @@ Yeah, and bridesmaids is a good example. Sisters.
 Yeah.
 
 [00:16:06] Will:  
-which was kind of bad, but also okay.
+Which was kind of bad, but also okay.
 
 [00:16:09] Adam:  
 Yeah. I couldn't finish it. I watched the first 30 minutes, and I love nobody loves Tina Fey more than me. But I didn't like that. I didn't like her in that.
@@ -821,7 +821,7 @@ Okay.
 I went into that
 
 [00:16:50] Norm:  
-with no drama.
+With no drama.
 
 [00:16:51] Will:  
 Here's the thing: expect nothing.
@@ -869,7 +869,7 @@ I we're all the way through season five of West Wing now,
 Um,
 
 [00:17:15] Will:  
-and it's bad, but it's still better than almost anything else.
+And it's bad, but it's still better than almost anything else.
 
 [00:17:19] Adam:  
 So speaking of West Wing, I'm there are some they're finally getting better at the ads on YouTube, or at least that I'm now actually watching some of them. You know, the ones you can click through the ad in five seconds.
@@ -878,7 +878,7 @@ So speaking of West Wing, I'm there are some they're finally getting better at t
 Sure,
 
 [00:17:19] Adam:  
-there are some that I'm going past, and one of them is the masterclass series.
+There are some that I'm going past, and one of them is the masterclass series.
 
 [00:17:35] Will:  
 Oh, the Aaron
@@ -908,7 +908,7 @@ My Amazon somebody one of the Angela from the double clips. Clicks.
 Yeah, yeah.
 
 [00:18:02] Will:  
-posted a link to a sack, a 40-pound sack of Lucky Charms marshmallows you can buy on Amazon.
+Posted a link to a sack, a 40-pound sack of Lucky Charms marshmallows you can buy on Amazon.
 
 [00:18:16] Norm:  
 Oh my god!
@@ -917,7 +917,7 @@ Oh my god!
 Every place, if you go look at that, every place on the internet which has Amazon ads, which is everywhere,
 
 [00:18:25] Norm:  
-everywhere. Yeah.
+Everywhere. Yeah.
 
 [00:18:25] Will:  
 All you ever get is marshmallows from cereal.
@@ -971,7 +971,7 @@ Ah.
 The Friday after Thanksgiving is
 
 [00:19:18] Adam:  
-we bought one of those big fake ones with the lights built in. Boy, we it's just really nice for the last three years.
+We bought one of those big fake ones with the lights built in. Boy, we it's just really nice for the last three years.
 
 [00:19:24] Will:  
 Wow. Don't you feel a little sad though?
@@ -1007,10 +1007,10 @@ Okay.
 My dad in 1981 when I was six years old we bought a new farm and it was like 15 20 acres
 
 [00:19:38] Adam:  
-bought the farm
+Bought the farm
 
 [00:19:38] Will:  
-but we didn't die but we literally bought a farm and the forest service would give you garbage bags full of pine trees if you would plant them it was just a thing that the forest service does and they were about the size of a pencil so you would take a pry bar jam it in the ground wedge it back and forth. Put the seedling in, the sapling in, and then push it closed with your foot. We did this for a grid of 80 by 8, two 80 by 80 grids of trees. I think
+But we didn't die but we literally bought a farm and the forest service would give you garbage bags full of pine trees if you would plant them it was just a thing that the forest service does and they were about the size of a pencil so you would take a pry bar jam it in the ground wedge it back and forth. Put the seedling in, the sapling in, and then push it closed with your foot. We did this for a grid of 80 by 8, two 80 by 80 grids of trees. I think
 
 [00:20:16] Adam:  
 That's a lot.
@@ -1040,7 +1040,7 @@ This is in Tennessee.
 Even though the tree monopoly, Christmas tree monopolies, Oregon has that
 
 [00:20:32] Will:  
-on the West Coast. It's all regional. Tennessee, North Carolina. It's usually so. The trick is people want specific kinds of trees. We were at an elevation that could only grow white pines. Nobody wants white pines. So by the time we rolled around to sell these trees, 15 years later, it was time for 13 years later. It was time for me to go to college. I had mowed between them every summer, twice a week for a decade at this point.
+On the West Coast. It's all regional. Tennessee, North Carolina. It's usually so. The trick is people want specific kinds of trees. We were at an elevation that could only grow white pines. Nobody wants white pines. So by the time we rolled around to sell these trees, 15 years later, it was time for 13 years later. It was time for me to go to college. I had mowed between them every summer, twice a week for a decade at this point.
 
 [00:20:53] Norm:  
 As you're mowing, dreaming of college and like all the future, Harvard,
@@ -1049,10 +1049,10 @@ As you're mowing, dreaming of college and like all the future, Harvard,
 Yale and whatever,
 
 [00:21:00] Norm:  
-petting the tree. Oh, you're a textbook I can buy. The future and
+Petting the tree. Oh, you're a textbook I can buy. The future and
 
 [00:21:05] Adam:  
-pieces of IKEA furniture.
+Pieces of IKEA furniture.
 
 [00:21:06] Will:  
 And every year. We couldn't sell the trees en masse, so we had to cut your own farm. So we put signs out on the road, and people would drive out from the city into the country to cut down their own Christmas tree. But the secret is nobody wants to cut their own damn Christmas tree down. What they want to do is go out, walk around in the field for a little bit, enjoy the outside for like 15 minutes, and then have some kid cut their Christmas tree down.
@@ -1061,7 +1061,7 @@ And every year. We couldn't sell the trees en masse, so we had to cut your own f
 And that would be
 
 [00:21:26] Will:  
-enter me.
+Enter me.
 
 [00:21:28] Norm:  
 Cut and pull back, he says, and drag it back.
@@ -1085,10 +1085,10 @@ I am going to keep you from having Christmas.
 I've said I would turn down the time machine because I am happy with my life. No, I would take the time machine to visit young Will
 
 [00:21:59] Will:  
-to come by a Christmas
+To come by a Christmas
 
 [00:22:00] Norm:  
-tree for me, Christmas tree, and make you cut it down and drag it.
+Tree for me, Christmas tree, and make you cut it down and drag it.
 
 [00:22:00] Will:  
 God.
@@ -1127,7 +1127,7 @@ Quantum leap rules totally apply.
 All right, Okay,
 
 [00:22:14] Will:  
-you could probably jump in and be me.
+You could probably jump in and be me.
 
 [00:22:17] Norm:  
 No.
@@ -1175,7 +1175,7 @@ The forest porn I found was was tossed out of a car by the side of the road
 Yep.
 
 [00:22:45] Adam:  
-on Route 9 in in New York, and then somebody once left left a magazine in the in the bathroom at the public library I worked at.
+On Route 9 in in New York, and then somebody once left left a magazine in the in the bathroom at the public library I worked at.
 
 [00:22:45] Will:  
 Nice.
@@ -1190,7 +1190,7 @@ You'll never forget.
 No, so I, I put that in my -
 
 [00:22:55] Norm:  
-describe it in excruciating detail.
+Describe it in excruciating detail.
 
 [00:22:56] Adam:  
 I put that in my very sweaty sock and worked the rest of a six-hour shift just waiting.
@@ -1226,7 +1226,7 @@ This is a serious conversation.
 Yes, gift. Yes,
 
 [00:23:20] Will:  
-important stuff.
+Important stuff.
 
 [00:23:26] Norm:  
 Love would love to know where people find unique gifts because it's a point of pride, and we talk about every year of not only of finding the gifts that are going to be perfect for your friends or the specific person, but also finding things that aren't just widely available. You know,
@@ -1247,7 +1247,7 @@ Yeah,
 They’re in the Mission, they sell taxidermy, they sell crystals, minerals, mounted bugs, little sculptures, just wonderful, wonderful, weird store. Some scientific
 
 [00:24:36] Will:  
-weird Japanese radios.
+Weird Japanese radios.
 
 [00:24:38] Adam:  
 Yeah, some art. There's art there. They have a gallery. They do shows of assemblage and found object art. The other one is a store in Potrero Hill called Dandelion.
@@ -1259,7 +1259,7 @@ Well, that place is great.
 Yes,
 
 [00:24:51] Will:  
-they have like all sorts of.
+They have like all sorts of.
 
 [00:24:53] Norm:  
 It's almost Japanese, like plate. Is it the plates and cups and
@@ -1283,13 +1283,13 @@ Golfing, but only in Scotland. Oh, they've got that coffee table book. You know 
 So,
 
 [00:25:19] Adam:  
-they've got some like French labeled cutlery and pottery.
+They've got some like French labeled cutlery and pottery.
 
 [00:25:23] Will:  
 You want a cheese board that you can slate that you can write the name of the cheese on
 
 [00:25:26] Adam:  
-in the shape of France? Yeah, I bought one there.
+In the shape of France? Yeah, I bought one there.
 
 [00:25:28] Will:  
 Yeah.
@@ -1304,10 +1304,10 @@ Did you get my Christmas present there this weekend?
 Oh, I. I'm not saying. Maybe. I got it four months ago, Adam. Don't worry about it. But even if you can't go to a convention, what I would do is go to the website and find the vendor list. And more often than not, these days, a lot of these vendors, even though they're small independent makers, will have Instagram feeds. I go to their Instagram, and after conventions, they'll always have extra kits, limited run things of wares, and Buy from them,
 
 [00:26:08] Will:  
-like stuff like Renegade Craft Fair, and you were at DesignerCon this weekend, but Ape is that other one,
+Like stuff like Renegade Craft Fair, and you were at DesignerCon this weekend, but Ape is that other one,
 
 [00:26:15] Norm:  
-the Alternative Press Expo.
+The Alternative Press Expo.
 
 [00:26:17] Unknown speaker:  
 That yep.
@@ -1322,7 +1322,7 @@ Oh Japanese stationery stores.
 Yeah,
 
 [00:26:24] Adam:  
-the stationery store in Japan Town.
+The stationery store in Japan Town.
 
 [00:26:29] Norm:  
 There are two of them.
@@ -1355,16 +1355,16 @@ No,
 I got a bag
 
 [00:26:57] Norm:  
-imported
+Imported
 
 [00:26:57] Will:  
-at one of those Japanese stores one time that looked like it was like cel-shaded.
+At one of those Japanese stores one time that looked like it was like cel-shaded.
 
 [00:27:02] Adam:  
 Yeah,
 
 [00:27:03] Will:  
-so it was like a messenger bag that was all yeah it was it's those are great
+So it was like a messenger bag that was all yeah it was it's those are great
 
 [00:27:07] Adam:  
 Hardware stores Japanese hardware stores also great for buying someone a Really cool mat knife that you don't see anywhere else. I love those kind of suggestions.
@@ -1379,7 +1379,7 @@ They are. If you really like stores like Paxton Gate, I recommend the site Atlas
 Ah, yeah,
 
 [00:27:24] Adam:  
-which will list weird stores in as many cities as there are weird stores in. So it's worth checking your city because the places Atlas I've often used that as a guide. Like when I'm on tour, Atlas Obscura, I'm checking them, and of course I'm going to a lot of towns too small for them to have a thing in. But when they've got one, I go there.
+Which will list weird stores in as many cities as there are weird stores in. So it's worth checking your city because the places Atlas I've often used that as a guide. Like when I'm on tour, Atlas Obscura, I'm checking them, and of course I'm going to a lot of towns too small for them to have a thing in. But when they've got one, I go there.
 
 [00:27:43] Will:  
 One of the oh, go ahead, Norm.
@@ -1394,13 +1394,13 @@ Museum stores free. Awesome.
 You don't have to pay for the exhibit. If there's a traveling exhibit, or even like the SFMOMA store,
 
 [00:27:57] Will:  
-or art stores especially,
+Or art stores especially,
 
 [00:27:58] Norm:  
-museum art museum stores.
+Museum art museum stores.
 
 [00:28:00] Adam:  
-de Young, the MoMA, the yeah, all of those great stores. I love the Museum of Modern Art store in the airports.
+De Young, the MoMA, the yeah, all of those great stores. I love the Museum of Modern Art store in the airports.
 
 [00:28:00] Norm:  
 Mm-hmm.
@@ -1412,43 +1412,43 @@ They're good for books too. Like you can get books that are special runs of the 
 Yeah, the catalogues
 
 [00:28:15] Will:  
-are
+Are
 
 [00:28:15] Adam:  
-absolutely books are one of my favorite gifts to give when I can find a book that matches the person I'm thinking about that like you know that it's a book they wouldn't go buy like the MoMA did a beautiful retrospective of Diane Arbus about 10 years ago that is one of the most beautiful exhibits I've ever seen and the book is amazing from it and if you know someone photography that's a great gift
+Absolutely books are one of my favorite gifts to give when I can find a book that matches the person I'm thinking about that like you know that it's a book they wouldn't go buy like the MoMA did a beautiful retrospective of Diane Arbus about 10 years ago that is one of the most beautiful exhibits I've ever seen and the book is amazing from it and if you know someone photography that's a great gift
 
 [00:28:35] Norm:  
 Yeah
 
 [00:28:35] Will:  
-the two things we always talk about Etsy Etsy's great
+The two things we always talk about Etsy Etsy's great
 
 [00:28:38] Adam:  
 Etsy's amazing
 
 [00:28:39] Will:  
-it's early enough now that you can still get Etsy stuff shipped in time for Christmas if you start looking now the other thing I like is going to rummage shops and looking for things that like you can turn into lamps and table you know
+It's early enough now that you can still get Etsy stuff shipped in time for Christmas if you start looking now the other thing I like is going to rummage shops and looking for things that like you can turn into lamps and table you know
 
 [00:28:50] Adam:  
 Sure
 
 [00:28:50] Will:  
-like that stuff is really easy to do it's easy to buy a lamp kit drill a hole if you can run a cord down through it and then put the end on
+Like that stuff is really easy to do it's easy to buy a lamp kit drill a hole if you can run a cord down through it and then put the end on
 
 [00:28:57] Adam:  
 Yeah
 
 [00:28:57] Will:  
-like it's a super easy thing to do it doesn't cost a ton of money and it's like something you make for somebody which is nice.
+Like it's a super easy thing to do it doesn't cost a ton of money and it's like something you make for somebody which is nice.
 
 [00:29:02] Adam:  
-a great idea and we'd love your suggestions in the comments
+A great idea and we'd love your suggestions in the comments
 
 [00:29:06] Norm:  
 Yes
 
 [00:29:06] Adam:  
-especially if you know Dandelion in San Francisco. And you know other stores like that in other big cities. Flax, great. We just lost Flax here.
+Especially if you know Dandelion in San Francisco. And you know other stores like that in other big cities. Flax, great. We just lost Flax here.
 
 [00:29:14] Will:  
 What's in Oakland now?
@@ -1508,7 +1508,7 @@ We're 70% as of Monday afternoon. This is awesome. If you want to know more, you
 And will the gift of
 
 [00:29:51] Will:  
-like continuing to do this thing that I'm doing?
+Like continuing to do this thing that I'm doing?
 
 [00:29:51] Norm:  
 Yeah.

@@ -17,7 +17,7 @@ And I'm Norm.
 Hey guys,
 
 [00:00:08] Norm:  
-we're gonna try every single permutation of remote locations. We'll do Will and me in the cave today, Adam remotely, and then Adam, me back here, and Will remotely, just to mix it up.
+We're gonna try every single permutation of remote locations. We'll do Will and me in the cave today, Adam remotely, and then Adam, me back here, and Will remotely, just to mix it up.
 
 [00:00:21] Will:  
 I'm so sorry you're in the Phantom Zone, Adam. I don't know what you did to deserve this, but like it's a yeah.
@@ -53,7 +53,7 @@ Yeah, it's not even that I feel specifically tired, but I notice that on tour th
 Ah,
 
 [00:01:21] Adam:  
-so we drove here to Birmingham. I believe I am across the street from the jail in which Martin Luther King wrote his letter from a Birmingham jail.
+So we drove here to Birmingham. I believe I am across the street from the jail in which Martin Luther King wrote his letter from a Birmingham jail.
 
 [00:01:30] Will:  
 Ah, so is this down? Like I used to go to football games in Birmingham.
@@ -65,7 +65,7 @@ I'm in center of downtown Birmingham. Beyond that, I have not left the room to e
 Oh, good. Yes,
 
 [00:01:46] Norm:  
-recuperate. I mean, you went to Austin last week, and I know I missed the podcast last week, but how was Austin?
+Recuperate. I mean, you went to Austin last week, and I know I missed the podcast last week, but how was Austin?
 
 [00:01:53] Adam:  
 Austin was, dude. It's hipster Disneyland.
@@ -98,7 +98,7 @@ It was a huge success. We got to meet all nine parties that found the puzzle pie
 Yeah,
 
 [00:03:28] Adam:  
-the finders.
+The finders.
 
 [00:04:01] Norm:  
 The whole point of the scavenger hunt was to one not only celebrate the culture of making but to really expand what people understand. And think of when they think of maker culture, and it's not just workshops, metal shops, or maker spaces in what you think is a traditional tech shop type space, laser cutters and mills, but everything. And any any time you make something that didn't exist before out of your own creativity, that's a part of the maker culture. So she designed these nine different areas of making, from theater to music to costuming, and there it's a wonderful, wonderful art piece. And because of the scavenger hunt, we're going to be releasing the files.
@@ -155,7 +155,7 @@ Yeah. You know, that's one of the reasons that I'm on the board of Nation of Mak
 Well, that was
 
 [00:07:22] Adam:  
-find like-minded makers.
+Find like-minded makers.
 
 [00:07:24] Will:  
 That was one of the things we talked about really early on when you came on to Tested, basically, is is like a lot of that information is out there, and if you don't know, like I would never know to go to Urban Ore to find tubing and pipes, except for you said, " Hey, Urban Ore is a great what? What is it you're looking for? Oh, go to Urban Ore, go to these other three places, and like there's a lot of that information is tied up in oral history, and getting it out in a way that people can find it is will make it a lot more accessible for a lot of people.
@@ -209,16 +209,16 @@ Oh right, I didn't read that book.
 The Dan Brown movie and
 
 [00:09:29] Will:  
-the yeah
+The yeah
 
 [00:09:29] Norm:  
-the book, but yeah, it's a multi billion dollar venture that took years, and its culmination, CERN itself as organization is over 50 years old, and it started with linear colliders, the smaller circular colliders, and the Large Hadron Collider, which opened in 2007, I believe, is a multi year, multi billion dollar effort, which you can't fathom today, an international effort for to do a to what boils down to science experiments.
+The book, but yeah, it's a multi billion dollar venture that took years, and its culmination, CERN itself as organization is over 50 years old, and it started with linear colliders, the smaller circular colliders, and the Large Hadron Collider, which opened in 2007, I believe, is a multi year, multi billion dollar effort, which you can't fathom today, an international effort for to do a to what boils down to science experiments.
 
 [00:09:54] Will:  
 Well, it's particle physics too, which is you know
 
 [00:09:54] Norm:  
-intangible.
+Intangible.
 
 [00:09:54] Will:  
 Well, it is. It is. They like a lot of the things that we use every like these. Every lot of stuff in our phones happen because of things that we learned doing particle physics 40 years ago. But the results from those experiments take a really long time to become apparent and to develop applications of. So the fact that we've Europe in large part has spent billions of dollars building this incredible experiment or series of experiments right is is incredible. So what last time you were there you went and looked at the
@@ -230,10 +230,10 @@ Atlas
 Atlas experiment
 
 [00:10:30] Norm:  
-right yes so our primary contact the physicist who part of the outreach program invited us they are Steven Goldfarb he also he works for the Atlas experiment so the way it's organizationally works is there's the LHC which is the ring and then along the ring there are four detectors or experiments where the particles collide and then they built these giant room size underground cavern machines that detect them and study them and we're talking about petabytes of data you know per hour that's being sent away to be analyzed. And it's all
+Right yes so our primary contact the physicist who part of the outreach program invited us they are Steven Goldfarb he also he works for the Atlas experiment so the way it's organizationally works is there's the LHC which is the ring and then along the ring there are four detectors or experiments where the particles collide and then they built these giant room size underground cavern machines that detect them and study them and we're talking about petabytes of data you know per hour that's being sent away to be analyzed. And it's all
 
 [00:11:03] Will:  
-petabyte is 1,000 terabytes.
+Petabyte is 1,000 terabytes.
 
 [00:11:03] Norm:  
 Yeah.
@@ -275,16 +275,16 @@ So Kishore, who works for the Bay Area, he runs the Bay Area Science Festival, w
 The A in STEAM,
 
 [00:12:18] Norm:  
-exactly, and surprisingly, it surprised me to hear from a lot of physicists and people who work there who don't understand why it's important to. They think the work is enough. The work speaks for itself when oftentimes it doesn't.
+Exactly, and surprisingly, it surprised me to hear from a lot of physicists and people who work there who don't understand why it's important to. They think the work is enough. The work speaks for itself when oftentimes it doesn't.
 
 [00:12:18] Adam:  
 Yeah,
 
 [00:12:18] Norm:  
-and many of them don't even realize that. I mean, there are parts that do, but that the misunderstanding there’s a whole like if you can let it get out of hand. I mean, if you search LHC and CERN in YouTube or even in Google, you know, a significant portion of the results are conspiracy theorists. Like
+And many of them don't even realize that. I mean, there are parts that do, but that the misunderstanding there’s a whole like if you can let it get out of hand. I mean, if you search LHC and CERN in YouTube or even in Google, you know, a significant portion of the results are conspiracy theorists. Like
 
 [00:12:52] Will:  
-the black hole is going to destroy. They're going to destroy the earth. There, man.
+The black hole is going to destroy. They're going to destroy the earth. There, man.
 
 [00:12:55] Norm:  
 And even popular media, they're controlling the conversation about this work, and it's important that it's an exchange, and it's not just a one-sided conversation.
@@ -332,7 +332,7 @@ You know, my mom. My mom called me up and she's like, " Can you do a podcast whe
 Adam, I think we talked about this in the podcast already, but at the New Year's party, your mom cornered me and was like, " Okay, I know you have to do the microphones, but you got to get them out. " I didn't know what Norm looked like, so yeah,
 
 [00:14:28] Adam:  
-so funny.
+So funny.
 
 [00:14:29] Norm:  
 But we did so much. It was a packed two days, so we got to see the robotics facility where they make the robots. So the tunnel, the tube, we couldn’t actually go down there because that's a very restricted area.
@@ -344,7 +344,7 @@ The 28 kilometers. The place between, okay,
 Yeah,
 
 [00:14:43] Will:  
-the people are just jogging down there all the time,
+The people are just jogging down there all the time,
 
 [00:14:47] Norm:  
 Right? Right.
@@ -356,7 +356,7 @@ That's the one policed by BPRD, right?
 Yeah, exactly, exactly. But they have robots, so
 
 [00:14:51] Will:  
-what?
+What?
 
 [00:14:51] Norm:  
 Yeah, so there's a monorail track that goes all the way around the ring, and the monorail track was originally built for construction purposes.
@@ -365,22 +365,22 @@ Yeah, so there's a monorail track that goes all the way around the ring, and the
 Monorail, monorail, monorail.
 
 [00:15:06] Norm:  
-a cart with materials, and people would, you know, the workers would go. Yeah, yeah, but because it's all built, they repurposed the monorail track and built a robot, and there'll be a series of robots that will go along the ring and can visually inspect and
+A cart with materials, and people would, you know, the workers would go. Yeah, yeah, but because it's all built, they repurposed the monorail track and built a robot, and there'll be a series of robots that will go along the ring and can visually inspect and
 
 [00:15:23] Will:  
-like if there's a fault in Sector 7G, they can send [unclear: Beppo / Bibo] the robot around there to check it out.
+Like if there's a fault in Sector 7G, they can send [unclear: Beppo / Bibo] the robot around there to check it out.
 
 [00:15:23] Norm:  
 Totally,
 
 [00:15:23] Will:  
-that is amazing.
+That is amazing.
 
 [00:15:30] Norm:  
 Yeah,
 
 [00:15:30] Will:  
-are we going to see that video before or is that after? Do you know?
+Are we going to see that video before or is that after? Do you know?
 
 [00:15:34] Norm:  
 But they actually wouldn't let us film in the robots lab, which is why I could I can talk about it. [unclear: Oh, I know / now, I know]. Yeah, Simone was very excited to see.
@@ -398,7 +398,7 @@ I had to imagine they were like trying to recruit her. Come in, let's get some s
 She wasn't allowed to touch some of the robots. I
 
 [00:15:47] Will:  
-can see why. Yeah,
+Can see why. Yeah,
 
 [00:15:49] Adam:  
 They'd have to explain to her that no, no, no, we're not trying to collide the robots into each other, just particles.
@@ -410,7 +410,7 @@ Yeah, yeah. So it's funny you talk about you. You went to the particle physicist
 Fascinating.
 
 [00:15:54] Will:  
-dump in the show notes. It was a really it's all it's a good way to learn things. Is is I found and to get people who are really educated is to just have somebody in there being really dumb and asking the dumb question over and over and over again until they explain it. Until you get somebody who's an expert to explain something at a level that anybody can understand.
+Dump in the show notes. It was a really it's all it's a good way to learn things. Is is I found and to get people who are really educated is to just have somebody in there being really dumb and asking the dumb question over and over and over again until they explain it. Until you get somebody who's an expert to explain something at a level that anybody can understand.
 
 [00:16:47] Norm:  
 Absolutely.
@@ -440,7 +440,7 @@ They have a whole facility. It is thousands and thousands of square feet with, I
 Wow,
 
 [00:17:12] Norm:  
-a whole giant and the guys there was I believe it was the Italian guys were working there. 7 a.m. just milling custom hardware. They had a titanium welding chamber. So it's this giant chamber that they fill with argon so they can weld titanium and it's a glove box essentially. And like you have, like it was eight pairs of gloves that you can go in there and weld titanium. They had a titanium 3D printing machine.
+A whole giant and the guys there was I believe it was the Italian guys were working there. 7 a.m. just milling custom hardware. They had a titanium welding chamber. So it's this giant chamber that they fill with argon so they can weld titanium and it's a glove box essentially. And like you have, like it was eight pairs of gloves that you can go in there and weld titanium. They had a titanium 3D printing machine.
 
 [00:17:42] Will:  
 Did they make the stuff for the collider on site or did they like bring in Atlas? Like were Atlas and those things assembled there or were they assembled elsewhere and then trucked in?
@@ -467,7 +467,7 @@ What?
 Oh,
 
 [00:18:08] Norm:  
-so we had a crazy way to get there because our flights got canceled. So Kishore and I actually flew to Paris from San Francisco. To we did Wow Air.
+So we had a crazy way to get there because our flights got canceled. So Kishore and I actually flew to Paris from San Francisco. To we did Wow Air.
 
 [00:18:18] Will:  
 Oh, really?
@@ -476,19 +476,19 @@ Oh, really?
 And we met two tested fans at the Paris train station, who one was standing behind us and recognized us by voice,
 
 [00:18:29] Will:  
-of course.
+Of course.
 
 [00:18:29] Adam:  
 No,
 
 [00:18:30] Norm:  
-and then yes, very, very nice guy. And then the other came up to us holding a phone with a screenshot of one of our videos and said, " Is this you?" Which I thought was very, very charming.
+And then yes, very, very nice guy. And then the other came up to us holding a phone with a screenshot of one of our videos and said, " Is this you?" Which I thought was very, very charming.
 
 [00:18:40] Will:  
 Wow,
 
 [00:18:40] Adam:  
-so awesome!
+So awesome!
 
 [00:18:41] Norm:  
 But high-speed train from Paris to Geneva, it's like three, two and a half hours, three hours, and it. I love the train ride. Yeah.
@@ -530,7 +530,7 @@ No, the top speed of this is actually almost 20 miles per hour,
 Oh, Jesus.
 
 [00:20:08] Adam:  
-and thing two was able to get it to 21.7 something miles per hour. He told me I came into my dressing room and he goes, " Dude, check out where I am on the leaderboard." And then I noticed that he's bandaging his hand because he took a spill.
+And thing two was able to get it to 21.7 something miles per hour. He told me I came into my dressing room and he goes, " Dude, check out where I am on the leaderboard." And then I noticed that he's bandaging his hand because he took a spill.
 
 [00:20:31] Will:  
 Yeah, I can see that.
@@ -545,7 +545,7 @@ No,
 Right? That's
 
 [00:20:34] Adam:  
-so good.
+So good.
 
 [00:20:35] Unknown speaker:  
 Wow.
@@ -560,7 +560,7 @@ Actually, no. It's fairly close to a bicycle in terms of time. With an average s
 No,
 
 [00:21:29] Adam:  
-it's worth going there just for that. It is one of the most beautiful exhibits, and the literally when you see the shuttle, you will burst into tears as I did because it is they have engineered your first view of it in such a beautiful way. It is a completely destination-worthy museum, and I only experienced like one tenth of it. In the few hours that we had,
+It's worth going there just for that. It is one of the most beautiful exhibits, and the literally when you see the shuttle, you will burst into tears as I did because it is they have engineered your first view of it in such a beautiful way. It is a completely destination-worthy museum, and I only experienced like one tenth of it. In the few hours that we had,
 
 [00:21:54] Norm:  
 That was the whole thing. Every museum that got a shuttle had to design it specific for their museum and to make that a unique experience. Because these are there are only so many of those relics.
@@ -569,10 +569,10 @@ That was the whole thing. Every museum that got a shuttle had to design it speci
 So
 
 [00:22:05] Norm:  
-it's, yeah,
+It's, yeah,
 
 [00:22:07] Will:  
-yeah. I was gonna say we saw the Enterprise on the Intrepid on the deck back when it was in the old place, but now it's across the street, and I haven't been back since, so I need to go see that. But I saw where they have the Discovery or Discovery, I guess, at the Air and Space Museum is just unbelievable. It's in a whole separate hangar all by itself, and you kind of come through this tunnel, and it's just where you walk through, you're nose-on at ground level, and it's just the biggest thing. It's not unimaginably big in the way that like a Saturn V is, but it is it's a unique perspective on it you've never seen before, and you know exactly where you stand in relation to the spaceship, right?
+Yeah. I was gonna say we saw the Enterprise on the Intrepid on the deck back when it was in the old place, but now it's across the street, and I haven't been back since, so I need to go see that. But I saw where they have the Discovery or Discovery, I guess, at the Air and Space Museum is just unbelievable. It's in a whole separate hangar all by itself, and you kind of come through this tunnel, and it's just where you walk through, you're nose-on at ground level, and it's just the biggest thing. It's not unimaginably big in the way that like a Saturn V is, but it is it's a unique perspective on it you've never seen before, and you know exactly where you stand in relation to the spaceship, right?
 
 [00:22:46] Adam:  
 Well, and so the Atlantis, which is what they've got at the Kennedy. Space Center, they've opted for a completely different viewing experience that is much more human scale and much more. You experience looking at. I'm getting chills as I'm telling you this. You experience looking at it that people built this. That this was a. Yeah, I know they built a bunch of them, but this each one of them was a custom one-off because there's so many little differences between them, and you can see the workmanship and the craftsmanship and the wear and the tear, and it's really inspiring. But that's not the best thing I did that day.
@@ -602,7 +602,7 @@ Oh my God. I bet you can see Disney from there.
 Dude, it was incredible. So, just for scale, the VAB is a 550-foot-tall building that's open on the inside, so you can assemble a full Saturn V rocket in there
 
 [00:23:49] Will:  
-vertically.
+Vertically.
 
 [00:23:49] Adam:  
 Or yes,
@@ -674,10 +674,10 @@ It feels even smaller.
 And it feels even smaller than that. Yeah,
 
 [00:28:26] Norm:  
-because you see photos that like Chris Hadfield, other astronauts take. You know, the exercise bikes or the cupola or the glove box room, and
+Because you see photos that like Chris Hadfield, other astronauts take. You know, the exercise bikes or the cupola or the glove box room, and
 
 [00:28:35] Will:  
-the little sleeping nooks.
+The little sleeping nooks.
 
 [00:28:37] Norm:  
 Right, all of that is actually much much closer than I had comprehended in my head. It's very very claustrophobic up there.
@@ -698,7 +698,7 @@ Yeah all of this talk of interesting places. I use Atlas Obscura when we're on t
 It’s Atlas Obscura
 
 [00:29:26] Norm:  
-is it also Atlas Obscura?
+Is it also Atlas Obscura?
 
 [00:29:26] Adam:  
 Yeah, yeah. No, they covered that as well. In fact, Michael Stevens is also a fan of Atlas Obscura. And a couple of different times, we've arrived in the city, and I would say they've got a blah blah blah here, and he goes, Yeah, I looked it up this morning.
@@ -713,7 +713,7 @@ That's really. I want to just give a shout out. This is going up on Tuesday, rig
 Yes,
 
 [00:30:06] Adam:  
-that's correct. So tonight, Brain Candy is in Birmingham, Birmingham, Alabama, and we have tickets left for this show. If you want to come out and see us, please come out. The show has been going stunningly well. The audiences are incredible. Michael and I are having a really fun time, and it's just delightful. The meet and greets afterwards with the kids and the families, and new engineers. It's a lot of new engineers. Is really thrilling.
+That's correct. So tonight, Brain Candy is in Birmingham, Birmingham, Alabama, and we have tickets left for this show. If you want to come out and see us, please come out. The show has been going stunningly well. The audiences are incredible. Michael and I are having a really fun time, and it's just delightful. The meet and greets afterwards with the kids and the families, and new engineers. It's a lot of new engineers. Is really thrilling.
 
 [00:30:40] Will:  
 That's cool.

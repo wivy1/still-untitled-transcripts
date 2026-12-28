@@ -44,7 +44,7 @@ I don't want to hear excuses, Savage. Just get it done.
 But I've been waiting for this day for a very long time,
 
 [00:01:13] Adam:  
-so that we can talk about some stuff. So we're going to talk about some media, which is very exciting. Well, it'll be in the title of the podcast.
+So that we can talk about some stuff. So we're going to talk about some media, which is very exciting. Well, it'll be in the title of the podcast.
 
 [00:01:21] Unknown speaker:  
 You know what it’s coming to.
@@ -77,10 +77,10 @@ People really liked it. The Netflix thing.
 We yeah we started watching it last night and it's
 
 [00:02:02] Norm:  
-lifetime
+Lifetime
 
 [00:02:03] Adam:  
-phenomenal.
+Phenomenal.
 
 [00:02:04] Will:  
 This isn’t People versus OJ Simpson.
@@ -107,16 +107,16 @@ This is new TV.
 Apologize, but what we're really yeah,
 
 [00:03:05] Will:  
-go ahead. Well, I was going to say, Io9 did their year-end list, which are always among my favorites.
+Go ahead. Well, I was going to say, Io9 did their year-end list, which are always among my favorites.
 
 [00:03:09] Adam:  
 Yes,
 
 [00:03:09] Will:  
-and they had both TV and movies, and they're they came out in with big love for Supergirl, the CW, the CW reboot of not reboot, but update of Supergirl,
+And they had both TV and movies, and they're they came out in with big love for Supergirl, the CW, the CW reboot of not reboot, but update of Supergirl,
 
 [00:03:20] Norm:  
-and what CW is doing with those DC characters, how it's not dark, how it's very joyful and interesting.
+And what CW is doing with those DC characters, how it's not dark, how it's very joyful and interesting.
 
 [00:03:27] Will:  
 It seems like that's where the DC characters that I love ended up, and I didn't know it.
@@ -131,7 +131,7 @@ Anyway,
 I haven't watched a lick of it because
 
 [00:03:36] Will:  
-the Expanse was number one.
+The Expanse was number one.
 
 [00:03:37] Adam:  
 The Expanse is. I'm so glad to hear that. I didn't know that. That's awesome.
@@ -152,16 +152,16 @@ I could be wrong, but I believe that before season two. Airs, they're going to a
 Oh, good. Okay.
 
 [00:03:56] Adam:  
-but I'm not positive about that.
+But I'm not positive about that.
 
 [00:03:58] Will:  
-because I watched like the first seven episodes, and then we have a TiVo, so we don't have them. I could use my Comcast app, I guess.
+Because I watched like the first seven episodes, and then we have a TiVo, so we don't have them. I could use my Comcast app, I guess.
 
 [00:04:03] Norm:  
 I bet
 
 [00:04:03] Will:  
-it's on there.
+It's on there.
 
 [00:04:04] Unknown speaker:  
 Anyway,
@@ -170,7 +170,7 @@ Anyway,
 It's yeah. I'm glad they said that season two is going to be even better,
 
 [00:04:08] Norm:  
-and we can also reveal that you got to be on set because you hosted the special.
+And we can also reveal that you got to be on set because you hosted the special.
 
 [00:04:12] Adam:  
 Yes, I hosted a half-hour Expanse special, teasing season two, recapping season one, and talking about some of the stuff. But I also got to talk to Naren Shankar, the showrunner, and my friends, James S. A., who make up James S. A. Corey, the author of the books.
@@ -191,16 +191,16 @@ So it was really fun. I spent a full week in Toronto on the set,
 Oh, cool.
 
 [00:04:40] Adam:  
-getting to walk through the spaceships. They built some really big sets, and
+Getting to walk through the spaceships. They built some really big sets, and
 
 [00:04:45] Norm:  
-for TV,
+For TV,
 
 [00:04:46] Adam:  
-for TV,
+For TV,
 
 [00:04:47] Norm:  
-cable TV.
+Cable TV.
 
 [00:04:48] Adam:  
 And let me also say this: I have never been on a set, and I've been on a lot of sets. I've never been on a set of people. More unified in their love for what they were making. Everybody from the carpenters and the painters all the way up to the showrunners, all having the same amount of fun. Actors included. That's just the best.
@@ -251,7 +251,7 @@ Damn it.
 Well,
 
 [00:06:08] Norm:  
-we gotta talk about
+We gotta talk about
 
 [00:06:09] Adam:  
 You’re getting above your station, Will.
@@ -275,19 +275,19 @@ Really?
 Whoa, yeah. Now I know that it's divisive, and like full caveat: if you got to be like me and love the old Vincent Minnelli musicals, the singing in the rain, and things like West Side Story, and you know,
 
 [00:06:35] Norm:  
-bright colors, breakout dance, choreography,
+Bright colors, breakout dance, choreography,
 
 [00:06:38] Adam:  
-old Hollywood musical, La La Land is magnificent.
+Old Hollywood musical, La La Land is magnificent.
 
 [00:06:43] Norm:  
 It's a movie where it celebrates Hollywood and it's unabashedly in love with itself, like the Hollywood culture,
 
 [00:06:51] Adam:  
-it is
+It is
 
 [00:06:51] Norm:  
-or a vision of Hollywood.
+Or a vision of Hollywood.
 
 [00:06:53] Adam:  
 A vision of Hollywood culture. The emotion is not stilted. It feels real. The two actors, which is Ryan Gosling and Emma Stone, are magnificent. It's like there's a reason you hire movie stars to do stuff.
@@ -302,7 +302,7 @@ I'm always fascinated when a screenwriter, right, paints themselves into a writi
 She’s a safe bet at this point.
 
 [00:07:31] Adam:  
-with her eyes the size of billiard balls. She is really incredible, and also Ryan Gosling. I found myself. I keep on meaning to look this up. He's a piano player, and she's an actress. He's a jazz pianist, and she's an actress. John Legend has a large cameo in the film, and he's wonderful.
+With her eyes the size of billiard balls. She is really incredible, and also Ryan Gosling. I found myself. I keep on meaning to look this up. He's a piano player, and she's an actress. He's a jazz pianist, and she's an actress. John Legend has a large cameo in the film, and he's wonderful.
 
 [00:07:47] Will:  
 Is he playing John Legend?
@@ -311,7 +311,7 @@ Is he playing John Legend?
 Doesn't he
 
 [00:07:48] Will:  
-or a John Legend-esque?
+Or a John Legend-esque?
 
 [00:07:50] Adam:  
 He's playing a John Legend-esque character, right? The guy with Charisma in buckets.
@@ -320,7 +320,7 @@ He's playing a John Legend-esque character, right? The guy with Charisma in buck
 Yeah,
 
 [00:07:54] Adam:  
-who's just beautiful and wonderful to watch. But he plays the piano throughout the film.
+Who's just beautiful and wonderful to watch. But he plays the piano throughout the film.
 
 [00:08:02] Will:  
 Gosling does.
@@ -401,7 +401,7 @@ And I thought, man, this would be an amazing movie for Neil Patrick Harris. Who 
 Yeah,
 
 [00:10:48] Will:  
-but Ryan Gosling is an amazing performer.
+But Ryan Gosling is an amazing performer.
 
 [00:10:50] Norm:  
 I don't think Neil Patrick Harris can smolder.
@@ -410,7 +410,7 @@ I don't think Neil Patrick Harris can smolder.
 I
 
 [00:10:54] Norm:  
-like that.
+Like that.
 
 [00:10:54] Will:  
 Maybe not.
@@ -446,7 +446,7 @@ Yeah, J T. Justin Timberlake. Yeah, Gosling starts out.
 My mind is completely blown
 
 [00:11:15] Norm:  
-from mouseketeer to possible replicant.
+From mouseketeer to possible replicant.
 
 [00:11:16] Will:  
 Holy hell!
@@ -458,7 +458,7 @@ Yeah, man. So
 Okay,
 
 [00:11:19] Adam:  
-actually,
+Actually,
 
 [00:11:20] Will:  
 I rescind my comment.
@@ -536,7 +536,7 @@ I don’t mind what…. So I actually now have a very specific policy. I don't m
 The first teaser.
 
 [00:12:55] Adam:  
-because it's usually very doesn't give you a lot to go on. But as on sites like Gizmodo and IO9, where they really start to take a trailer and look at every single shot of multiple trailers to break the plot down, and they're often really right. I so I stopped. Here's your segue. I stopped watching the Rogue One trailers a month and a half ago. I just stopped. I wanted to be really surprised, and I didn't want to have a lot of stuff anticipated to me.
+Because it's usually very doesn't give you a lot to go on. But as on sites like Gizmodo and IO9, where they really start to take a trailer and look at every single shot of multiple trailers to break the plot down, and they're often really right. I so I stopped. Here's your segue. I stopped watching the Rogue One trailers a month and a half ago. I just stopped. I wanted to be really surprised, and I didn't want to have a lot of stuff anticipated to me.
 
 [00:13:22] Norm:  
 There's usually teaser one, then trailer one, theatrical trailer two, under two minutes and 30 seconds.
@@ -554,10 +554,10 @@ Internationals where a lot of the
 Exactly
 
 [00:13:33] Unknown speaker:  
-interesting
+Interesting
 
 [00:13:33] Adam:  
-spoilers come out.
+Spoilers come out.
 
 [00:13:34] Norm:  
 But it's always fun to go back and watch how they marketed the films. And one of the best messages they got over the weekend and. It was from Joey, who did not know much about Rogue One going into it. He said, " Donnie Yen's in this movie."
@@ -617,7 +617,7 @@ It was in Dark Forces. It was the video game. Was the main representation of thi
 And this was an idea that John Knoll, creative director at ILM and special effects director of many films, including Oscar winner for Pirates of the Caribbean, Dead Man's Chest,
 
 [00:14:36] Will:  
-and the Minority Report hands. Right?
+And the Minority Report hands. Right?
 
 [00:14:38] Adam:  
 Minority Report hands. Yeah, John Knoll, good friend of mine, friend of tested.
@@ -671,10 +671,10 @@ Well, so I'm going to make an admission here, and even though I said I try not t
 Yeah, like the Rotten Tomatoes,
 
 [00:16:28] Adam:  
-and they were so different, each one that I was like, " Oh, I'm fascinated to see this," because clearly, what I’m seeing, when often when I see reviewers widely disagreeing with each other about how they felt about a movie, I feel like what that tells me is that a lot of people are going in with very specific expectations. It's less about the quality of the movie than the quality of the expectations of the review,
+And they were so different, each one that I was like, " Oh, I'm fascinated to see this," because clearly, what I’m seeing, when often when I see reviewers widely disagreeing with each other about how they felt about a movie, I feel like what that tells me is that a lot of people are going in with very specific expectations. It's less about the quality of the movie than the quality of the expectations of the review,
 
 [00:16:56] Will:  
-or that the movie is just incredibly dense.
+Or that the movie is just incredibly dense.
 
 [00:16:58] Adam:  
 Which is I think different than what we yeah. And so, I was pleasantly surprised when I went in. First of all, I'm going to say whether you like it or not, this is a really well put together movie. Yeah. The script is great. The performances are all great. The action is fantastic. The effects are wonderful.
@@ -683,7 +683,7 @@ Which is I think different than what we yeah. And so, I was pleasantly surprised
 And I think it plays a lot of tribute to the it. It is how you remember Star Wars in a way without trying to become something completely different visually,
 
 [00:17:25] Adam:  
-up to and including some of the sets looking kind of janky, like the original '77. Yeah. Some of the effects looking a little bit janky.
+Up to and including some of the sets looking kind of janky, like the original '77. Yeah. Some of the effects looking a little bit janky.
 
 [00:17:34] Norm:  
 And that's not to say the Force Awakens didn't have that. The Force Awakens they built a great Millennium Falcon. They built a great Jakku lived in world. Yep. But it did have a kind of clean, you know, a polish to it.
@@ -695,10 +695,10 @@ It was minimal. Like the what we saw of Jakku was basically a tiny tiny outpost 
 I agree yeah
 
 [00:18:12] Will:  
-and um
+And um
 
 [00:18:13] Adam:  
-you were in a you in a world you were in a world
+You were in a you in a world you were in a world
 
 [00:18:17] Will:  
 So other departures it was the first Star Wars that doesn't have a John Williams score
@@ -707,7 +707,7 @@ So other departures it was the first Star Wars that doesn't have a John Williams
 Yes Michael Giacchino
 
 [00:18:23] Will:  
-oh my god it's so good
+Oh my god it's so good
 
 [00:18:24] Adam:  
 Michael Giacchino so I will admit to you that Michael Michael revealed to me a couple of movements before the film came out and the score is beautiful and has all these wonderful little tips of the hat to Williams scores
@@ -719,19 +719,19 @@ Yeah well and like they drop he and he manages to use the Williams references wi
 Yep,
 
 [00:18:51] Will:  
-it's very deliberate.
+It's very deliberate.
 
 [00:18:53] Adam:  
 Totally,
 
 [00:18:53] Will:  
-you get that one riff, and then it goes away, and it goes back to the
+You get that one riff, and then it goes away, and it goes back to the
 
 [00:18:56] Adam:  
 Ben Mendelsohn gets his own sort of dark
 
 [00:18:59] Will:  
-imperial theme. His is so good.
+Imperial theme. His is so good.
 
 [00:19:00] Norm:  
 We’ve gone three minutes, guys.
@@ -761,7 +761,7 @@ Go watch New Hope before you go watch this.
 Yes,
 
 [00:19:09] Will:  
-that's my advice.
+That's my advice.
 
 [00:19:10] Norm:  
 No, no, it's a great point.
@@ -812,25 +812,25 @@ And there are things that happened Episode Four. You can't just have a whole new
 Understood. Yeah,
 
 [00:20:08] Norm:  
-like Vader and Tarkin. And it wasn't bad.
+Like Vader and Tarkin. And it wasn't bad.
 
 [00:20:10] Adam:  
 This film did this very bold thing that hasn't been revealed in the press up till very recently, which is they brought Peter Cushing back from the dead and make him a actually major character in this movie.
 
 [00:20:19] Norm:  
-major character,
+Major character,
 
 [00:20:20] Adam:  
 Yeah.
 
 [00:20:20] Norm:  
-an antagonist to the antagonist, which is as a conceptual, like you had the villain of the film have his own nemesis. 
+An antagonist to the antagonist, which is as a conceptual, like you had the villain of the film have his own nemesis. 
 
 [00:20:28] Unknown speaker:  
 So,
 
 [00:20:28] Adam:  
-so I will say I sat and watched this with my friend Stephen at the Alamo Drafthouse on Friday, and every time Grand Moff Tarkin was on screen, Stephen turned to me and went. Polar Express.
+So I will say I sat and watched this with my friend Stephen at the Alamo Drafthouse on Friday, and every time Grand Moff Tarkin was on screen, Stephen turned to me and went. Polar Express.
 
 [00:20:42] Norm:  
 Oh, come on! It wasn't that bad. It wasn't Beowulf. Here's, I mean, we've gone a long way with Jeff Bridges and Paul Walker.
@@ -851,7 +851,7 @@ Did you guys watch 3D or 2D?
 I watched 3D,
 
 [00:21:07] Will:  
-so I watched 2D,
+So I watched 2D,
 
 [00:21:08] Adam:  
 Yeah.
@@ -863,19 +863,19 @@ And I didn't think there were places that it definitely leapt out at me,
 Oh.
 
 [00:21:12] Will:  
-like the initial reveal.
+Like the initial reveal.
 
 [00:21:13] Adam:  
 [unclear: 2D was a little sparkly / 2D was better than 3D]. Yeah, he's a little sparkly,
 
 [00:21:15] Will:  
-but I think with the 3D, it may have been a little bit more pronounced and more noticeable.
+But I think with the 3D, it may have been a little bit more pronounced and more noticeable.
 
 [00:21:21] Norm:  
 When you talk about the technical sparkly,
 
 [00:21:22] Adam:  
-did you find that?
+Did you find that?
 
 [00:21:23] Norm:  
 So, it's tough to say because I watched the second time in 2D, so I knew what to expect. It wasn't as jarring, and in 3D,
@@ -920,7 +920,7 @@ But they didn't do it for the sake of doing it.
 No,
 
 [00:22:41] Norm:  
-it's not because oh, we have digital cameras now. Let’s shoot episode one in 1080p.
+It's not because oh, we have digital cameras now. Let’s shoot episode one in 1080p.
 
 [00:22:47] Adam:  
 You're absolutely right.
@@ -935,7 +935,7 @@ And I don't want to denigrate them for trying it. I like I said, it pulled me ou
 So how did you
 
 [00:23:00] Adam:  
-we live in an age where this should be done? People should be trying to move the needle of what's possible.
+We live in an age where this should be done? People should be trying to move the needle of what's possible.
 
 [00:23:04] Will:  
 I thought Leia was much more noticeable as the thing progressed.
@@ -956,7 +956,7 @@ Leia, I mean, because she's only there at the very end. I thought it was much be
 Oh no, I didn’t. I disagree.
 
 [00:23:15] Will:  
-still sparkly.
+Still sparkly.
 
 [00:23:15] Adam:  
 It took me way sparkly.
@@ -980,7 +980,7 @@ So they get somebody with the same bone structure and map it to their face. Is t
 So they did it to two characters, and this was the huge. I’m talking about CG
 
 [00:23:43] Adam:  
-systems.
+Systems.
 
 [00:23:44] Norm:  
 Well, yeah, you're right. So they,
@@ -1016,7 +1016,7 @@ And I think they even recorded some lines.
 And they added to the line. So when Red Leader says, " I'm ready to do my attack run," and they cut right when
 
 [00:24:30] Will:  
-it's Gold Leader.
+It's Gold Leader.
 
 [00:24:31] Norm:  
 Yeah, I'm ready to do my attack run, and they cut to say onto the shield generator, and they added the line in, but they used original dialogue and [unclear: merged melted in that, Elp, if… / merged, melded in that, El, if you… / meshed in that elk, if you…] in interviews with the director Gareth Edwards, he says the finding the archival footage. When they visited Lucasfilm archives and saying, " What are those film reels there? Oh, that's just extra Star Wars footage."
@@ -1025,10 +1025,10 @@ Yeah, I'm ready to do my attack run, and they cut to say onto the shield generat
 What
 
 [00:24:51] Norm:  
-unscanned? Okay, let's scan it. Finding those test shots and then putting that in the film and having those were the biggest cheers. I thought,
+Unscanned? Okay, let's scan it. Finding those test shots and then putting that in the film and having those were the biggest cheers. I thought,
 
 [00:24:59] Adam:  
-and here is the thing that I really enjoyed getting to the end of the movie and realizing, wow, this movie ends literally like 40 minutes before Star Wars: New Hope.
+And here is the thing that I really enjoyed getting to the end of the movie and realizing, wow, this movie ends literally like 40 minutes before Star Wars: New Hope.
 
 [00:25:09] Norm:  
 But No one expected that.
@@ -1037,7 +1037,7 @@ But No one expected that.
 Yeah, it was like that. So the thing that I was gonna say about Tarkin and Leia is they stood out because the blend between practical and digital effects was so good in the rest of the film. Yeah, that it was like you couldn't tell where the real world stopped and the digital effects ended. So when you saw those faces, it just leapt out of the screen at me. Anyway,
 
 [00:25:30] Norm:  
-and even to the Star Destroyers, we're talking about they use the effects to how you remember it. The way they designed the AT-AT walkers. If you compare a screenshot of the AT-ATs in Empire and the AT-ATs they have in this movie, which are Little different because they’re cargo ATs.
+And even to the Star Destroyers, we're talking about they use the effects to how you remember it. The way they designed the AT-AT walkers. If you compare a screenshot of the AT-ATs in Empire and the AT-ATs they have in this movie, which are Little different because they’re cargo ATs.
 
 [00:25:46] Will:  
 Well, these are the crappy predecessors, I assume, right? They learned from this battle to make them better for Empire.
@@ -1046,13 +1046,13 @@ Well, these are the crappy predecessors, I assume, right? They learned from this
 They are fundamentally different. They are sleeker, but they are how you remember it in your brain
 
 [00:25:56] Will:  
-when it moves. Right, right.
+When it moves. Right, right.
 
 [00:25:57] Norm:  
 Yeah,
 
 [00:25:57] Will:  
-like it moves at like 12 frames a second.
+Like it moves at like 12 frames a second.
 
 [00:25:59] Adam:  
 I feel like we're getting ahead of ourselves.
@@ -1064,10 +1064,10 @@ Yes, yes.
 I'd like to go back and talk about main performances
 
 [00:26:04] Norm:  
-and the story
+And the story
 
 [00:26:05] Adam:  
-and the story.
+And the story.
 
 [00:26:06] Norm:  
 Yeah.
@@ -1082,7 +1082,7 @@ Erso Felicity Jones
 Felicity Jones as Jyn was fantastic,
 
 [00:26:13] Norm:  
-and you know why? It's because they made the story about her and made it personal.
+And you know why? It's because they made the story about her and made it personal.
 
 [00:26:17] Adam:  
 Yeah.
@@ -1094,13 +1094,13 @@ And this was the fundamental difference between the John Knoll pitch, which was 
 And her father, Mads Mikkelsen, was terrific
 
 [00:26:34] Will:  
-really really like I was on the edge of bawling within the first four minutes of the movie
+Really really like I was on the edge of bawling within the first four minutes of the movie
 
 [00:26:39] Norm:  
-both fathers right
+Both fathers right
 
 [00:26:40] Adam:  
-absolutely and really like. I love a movie that starts late into the action and puts you right into the middle of it. And boy, and they really, really do that. I also thought, well, the one that I'm holding back that was maybe my favorite character in the film was Alan Tudyk.
+Absolutely and really like. I love a movie that starts late into the action and puts you right into the middle of it. And boy, and they really, really do that. I also thought, well, the one that I'm holding back that was maybe my favorite character in the film was Alan Tudyk.
 
 [00:26:58] Norm:  
 K-2SO.
@@ -1118,7 +1118,7 @@ Him and Bodhi, the tie is it's like I don't know. They're both amazing character
 Here's the thing: is I've often said, and I said this on the podcast. I think one of the big differences between the original Star Wars films and the prequels is that the prequels have no real sense of humor. And
 
 [00:27:22] Unknown speaker:  
-that's right.
+That's right.
 
 [00:27:22] Adam:  
 In the Star Wars films, you have Harrison Ford, who's Harrison Ford, and to a lesser extent, the C-3PO.
@@ -1148,7 +1148,7 @@ It was slapstick and way off the mark.
 And here, K-2SO, K-2SO is the audience, but also had just the ability to do a sassy robot
 
 [00:27:54] Adam:  
-and not just
+And not just
 
 [00:27:55] Will:  
 [unclear: a dry sassy robot, but / But a dry, sassy robot, but].
@@ -1178,13 +1178,13 @@ he puts the jokes to the logical end. Or when he's like, " Fine, I'll stay here,
 Right,
 
 [00:28:30] Norm:  
-and they have their moment.
+And they have their moment.
 
 [00:28:31] Adam:  
 Yeah,
 
 [00:28:31] Norm:  
-and I think he's the first one of the team that dies.
+And I think he's the first one of the team that dies.
 
 [00:28:35] Will:  
 Oh yeah, he's the first one.
@@ -1196,7 +1196,7 @@ When you first realized
 That was really intense. Well, too, by the way,
 
 [00:28:39] Norm:  
-whoa.
+Whoa.
 
 [00:28:40] Will:  
 So this is happening. Going into this,
@@ -1211,13 +1211,13 @@ My assumption was since these were all new characters we hadn't seen in Star War
 See, I didn't. I hadn’t thought through that
 
 [00:28:49] Will:  
-this is not a common thought.
+This is not a common thought.
 
 [00:28:50] Adam:  
 No, apparently you're a little bit of a misanthrope. Well,
 
 [00:28:53] Will:  
-look, I've been to a few movies. Adam, I know how this works.
+Look, I've been to a few movies. Adam, I know how this works.
 
 [00:28:55] Norm:  
 But also, it's a Disney film, so I think, yeah, I expected people to die. But even though my brain knew it was gonna happen, I still wanted okay, maybe, maybe it can happen. Maybe one will survive. Well, and it one by one to the very end when they're watching the explosion, I'm like, oh, it's really gonna happen. Yeah,
@@ -1235,13 +1235,13 @@ They don't have to make a sequel for this because it's already you know it's alr
 And I found that really really lovely. I found that fantastic. The sacrifice for a greater good. The the
 
 [00:29:43] Norm:  
-the. Thank goodness that Kyber crystal wasn't just a. Was a red herring and not a lampshade element.
+The. Thank goodness that Kyber crystal wasn't just a. Was a red herring and not a lampshade element.
 
 [00:29:48] Adam:  
 Well, and the…
 
 [00:29:49] Will:  
-what's a lampshade element?
+What's a lampshade element?
 
 [00:29:50] Norm:  
 Like she has it. her father… Her mother gives it to her in the beginning, and thank goodness she didn't whip it out at the end. This is going to charge the satellite.
@@ -1262,16 +1262,16 @@ They there's no sense of urgency, and then all of a sudden, as soon as it become
 Yeah,
 
 [00:30:27] Will:  
-which is something
+Which is something
 
 [00:30:29] Norm:  
-you get a sense of how desperate and how under equipped the rebellion is.
+You get a sense of how desperate and how under equipped the rebellion is.
 
 [00:30:33] Adam:  
 Right. Yeah,
 
 [00:30:33] Norm:  
-and how scrappy, and how how even amongst themselves they are not a unified rebellion Alliance.
+And how scrappy, and how how even amongst themselves they are not a unified rebellion Alliance.
 
 [00:30:39] Adam:  
 They can't agree to go. And that also I found really cool. I loved the casting of Mon Mothma,
@@ -1280,7 +1280,7 @@ They can't agree to go. And that also I found really cool. I loved the casting o
 Yes.
 
 [00:30:44] Adam:  
-who turns out to I realized a third of the way into the film is the blind. Wife, in episodes, she's the wife of the TV producer that Matt LeBlanc has an affair with.
+Who turns out to I realized a third of the way into the film is the blind. Wife, in episodes, she's the wife of the TV producer that Matt LeBlanc has an affair with.
 
 [00:30:57] Norm:  
 She was also Mon Mothma in episode three, deleted scene.
@@ -1322,19 +1322,19 @@ Yeah.
 But regardless of that, I think one of the reasons people walk out of this movie feeling so strongly about it is because it ended on such a great note with the Vader fight. And
 
 [00:32:04] Adam:  
-the Vader fight, where Vader is
+The Vader fight, where Vader is
 
 [00:32:06] Norm:  
-intimidating, and walking,
+Intimidating, and walking,
 
 [00:32:08] Adam:  
-absolutely terrifyingly mowing his way through a bunch of rebels,
+Absolutely terrifyingly mowing his way through a bunch of rebels,
 
 [00:32:12] Will:  
-and you don't ever see that. Like you never know,
+And you don't ever see that. Like you never know,
 
 [00:32:15] Norm:  
-you hear about it, and you get a sense of it.
+You hear about it, and you get a sense of it.
 
 [00:32:16] Adam:  
 No, you only ever see him fight other Jedi, and you see him defeat Han Solo in Empire.
@@ -1349,7 +1349,7 @@ So you can call back to Episode Two when they did the Yoda crazy Muppet
 Yeah.
 
 [00:32:34] Norm:  
-flying around, and it's the same effect, right?
+Flying around, and it's the same effect, right?
 
 [00:32:36] Adam:  
 Yeah.
@@ -1358,7 +1358,7 @@ Yeah.
 I remember watching that in theaters and people going crazy when Yoda cheered when Yoda brought out a lightsaber,
 
 [00:32:41] Will:  
-ping pong Yoda,
+Ping pong Yoda,
 
 [00:32:42] Unknown speaker:  
 Right?
@@ -1370,13 +1370,13 @@ And it was, but in retrospect, yeah, they didn't need Yoda to go crazy, and they
 I think Yoda fighting the way Yoda fought was important for Yoda because you needed to see Yoda as a force powered badass at some point in his arc. But this
 
 [00:33:00] Adam:  
-look, I agree that was very satisfying. I loved that they went with the deep red lenses of the original Star Wars. It felt very much like I'm looking at the Star Wars Vader with the helmet,
+Look, I agree that was very satisfying. I loved that they went with the deep red lenses of the original Star Wars. It felt very much like I'm looking at the Star Wars Vader with the helmet,
 
 [00:33:09] Will:  
 He hadn’t gotten the new helmet yet,
 
 [00:33:10] Adam:  
-not super shiny.
+Not super shiny.
 
 [00:33:12] Will:  
 The bacta tank.
@@ -1418,10 +1418,10 @@ It looked like Isengard.
 Yeah, it looked like
 
 [00:33:39] Adam:  
-you really got to bring the helmet sometimes,
+You really got to bring the helmet sometimes,
 
 [00:33:40] Norm:  
-totally. But the fact that it's at the end of a lava channel and it takes this chaotic lava energy and then takes puts it into this. Like this waterfall of lava, and the fact that he - it's a place where he can be vulnerable because Vader doesn't have arms and legs, so he's in his his bacta jar, and I think they called it like the Vader Spa, right? But a place where he's guarded, right? He's guarded by two red guards, and he looks while he's in the jar regenerating, looking at the place where he was born. Like that's a powerful thing, and then you have this great scene with him and Krennic, where Krennic gets put in his place, and you have the power that the organizational structure reestablished.
+Totally. But the fact that it's at the end of a lava channel and it takes this chaotic lava energy and then takes puts it into this. Like this waterfall of lava, and the fact that he - it's a place where he can be vulnerable because Vader doesn't have arms and legs, so he's in his his bacta jar, and I think they called it like the Vader Spa, right? But a place where he's guarded, right? He's guarded by two red guards, and he looks while he's in the jar regenerating, looking at the place where he was born. Like that's a powerful thing, and then you have this great scene with him and Krennic, where Krennic gets put in his place, and you have the power that the organizational structure reestablished.
 
 [00:34:18] Adam:  
 The audience when he does the little choke on Krennic and says, " Don't choke on your own aspirations."
@@ -1445,7 +1445,7 @@ Yes, yeah,
 Oh, I see. So that that and the only two places that I kind of like oh were the that and the Jyn speech to the Rebel Council,
 
 [00:34:43] Norm:  
-which that that was the thing that felt out of place.
+Which that that was the thing that felt out of place.
 
 [00:34:44] Will:  
 It went. It was like. She didn't seem like as a character she was ready to make that speech yet.
@@ -1454,7 +1454,7 @@ It went. It was like. She didn't seem like as a character she was ready to make 
 I agree. I agree. I agree. And
 
 [00:34:49] Will:  
-but I didn't care.
+But I didn't care.
 
 [00:34:51] Adam:  
 She sold it, and I loved the bit where she's talking to the guys, and they're all actually wearing like World War II helmets.
@@ -1475,16 +1475,16 @@ Yes.
 With is he just some crackpot that they picked up along the way to
 
 [00:35:23] Adam:  
-a temple guard?
+A temple guard?
 
 [00:35:24] Unknown speaker:  
 He was a, so I understand,
 
 [00:35:25] Will:  
-but
+But
 
 [00:35:26] Norm:  
-so both of those guys, they were both temple guards. They were both Guardians of the Whills, but one had lost his faith. Baze, Blaze, Baze?
+So both of those guys, they were both temple guards. They were both Guardians of the Whills, but one had lost his faith. Baze, Blaze, Baze?
 
 [00:35:33] Will:  
 the guy with the gun.
@@ -1517,7 +1517,7 @@ Their relationship also felt very much very Kurosawa.
 That that was yeah,
 
 [00:36:01] Adam:  
-and that I really liked because if you're a student of the Star Wars films, you already know this, but Lucas used a lot of Kurosawa in
+And that I really liked because if you're a student of the Star Wars films, you already know this, but Lucas used a lot of Kurosawa in
 
 [00:36:10] Will:  
 Star Wars.
@@ -1529,10 +1529,10 @@ C-3PO and R2-D2 are Kurosawa characters,
 Yeah, yeah.
 
 [00:36:11] Adam:  
-and that's in the DNA of Star Wars. And those guys felt completely natural being popped in there,
+And that's in the DNA of Star Wars. And those guys felt completely natural being popped in there,
 
 [00:36:20] Norm:  
-without needing to use exposition to tell their backstory.
+Without needing to use exposition to tell their backstory.
 
 [00:36:24] Unknown speaker:  
 Right.
@@ -1562,7 +1562,7 @@ What did you guys think about the environments of the film?
 They were. It was everything was amazing
 
 [00:36:55] Norm:  
-because there were four major environments. You had the home planet with the farming, the moisture farming,
+Because there were four major environments. You had the home planet with the farming, the moisture farming,
 
 [00:37:01] Will:  
 Iceland,
@@ -1586,7 +1586,7 @@ Mossad.
 Masada,
 
 [00:37:18] Norm:  
-with the sculptures carved into the mountains.
+With the sculptures carved into the mountains.
 
 [00:37:21] Adam:  
 God, I can’t…, this is terrible that I can't remember this.
@@ -1601,7 +1601,7 @@ It was made into a big miniseries.
 You want to talk about Star Wars planets? I can hook you up. But,
 
 [00:37:29] Norm:  
-and then you have Eadu.
+And then you have Eadu.
 
 [00:37:32] Will:  
 Eadu was the was
@@ -1610,7 +1610,7 @@ Eadu was the was
 the military installation,
 
 [00:37:35] Will:  
-the place where Jyn's father bought it.
+The place where Jyn's father bought it.
 
 [00:37:37] Norm:  
 And then, finally, oh, I mean Yavin, I guess Yavin, also Yavin Four, which and then Scarif.
@@ -1625,7 +1625,7 @@ Pinewood.
 Pinewood. So, the Jedha is the highlight I think for me
 
 [00:37:58] Adam:  
-because the Masada Masada is I believe what Jedha is based upon because it's effectively looks almost identical.
+Because the Masada Masada is I believe what Jedha is based upon because it's effectively looks almost identical.
 
 [00:38:04] Will:  
 So seeing an archipelago was interesting.
@@ -1634,7 +1634,7 @@ So seeing an archipelago was interesting.
 Yep,
 
 [00:38:06] Will:  
-for the first time in sort of an archipelago archipelago planet, but Jedha the density of that world and the way that it kind of captured what I as having never been to a market in the Middle East assume markets in the Middle East feel like.
+For the first time in sort of an archipelago archipelago planet, but Jedha the density of that world and the way that it kind of captured what I as having never been to a market in the Middle East assume markets in the Middle East feel like.
 
 [00:38:20] Adam:  
 Yeah.
@@ -1691,7 +1691,7 @@ Mm-hmm.
 The way they paced it, where Jyn ErsO, she's not a devoted rebellion fighter, right? She's kind of like ambivalent,
 
 [00:40:08] Will:  
-in the same way Han Solo was in the beginning, yeah. The first movie.
+In the same way Han Solo was in the beginning, yeah. The first movie.
 
 [00:40:10] Norm:  
 Her mission and Luke, her mission is not clear to her, and so their environment reflects that, where she's kind of like wandering through the Jedha and like, what am I doing here? And then like in the murky, the rainy Eadu, and then it becomes this bright, lush war zone. So you have the classic three things going on in the finale with the sky battle a war, and then the infiltration, just like in Jedi,
@@ -1703,7 +1703,7 @@ Yeah,
 Yeah,
 
 [00:40:42] Unknown speaker:  
-that, that thing, but it was executed better than anything else we’ve seen
+That, that thing, but it was executed better than anything else we’ve seen
 
 [00:40:45] Adam:  
 And the last third of the battle's really fantastic,
@@ -1736,7 +1736,7 @@ and that was when I was like oh right the balance of action in this has been rea
 Yeah
 
 [00:41:28] Will:  
-and then it just went worse and worse as it progressed.
+And then it just went worse and worse as it progressed.
 
 [00:41:32] Adam:  
 K two S O dying was very hard to take and very sad but I also loved the fact it's the first time I've seen in a Star Wars movie that a robot should be able to shoot at somebody without looking. I love that K two S O is sitting there talking to them and just shooting stormtroopers off to the side.
@@ -1757,7 +1757,7 @@ Right, and you get that in one film.
 Yep. So
 
 [00:41:56] Norm:  
-a character introduced less than 90 minutes ago.
+A character introduced less than 90 minutes ago.
 
 [00:41:59] Will:  
 Cassian, the other the Cassian, the intro to Cassian when he's meeting that informant,
@@ -1799,7 +1799,7 @@ Right?
 When he says, " You know, they are spies, saboteurs, and assassins," and that's
 
 [00:42:27] Adam:  
-and Diego Luna did an amazing job at writing that fine line of the moral ambiguity. Not pulling the trigger on
+And Diego Luna did an amazing job at writing that fine line of the moral ambiguity. Not pulling the trigger on
 
 [00:42:38] Will:  
 Jyn Erso's dad, Galen Erso.
@@ -1808,7 +1808,7 @@ Jyn Erso's dad, Galen Erso.
 Yeah,
 
 [00:42:40] Will:  
-and and then the speech that he gives when they're when the rebellion looks like it's gonna break up and run for cover, he's like, " Look, we've done horrible shit. If we walk away now, we're unredeemed."
+And and then the speech that he gives when they're when the rebellion looks like it's gonna break up and run for cover, he's like, " Look, we've done horrible shit. If we walk away now, we're unredeemed."
 
 [00:42:50] Adam:  
 Right, right, right,
@@ -1820,7 +1820,7 @@ Yeah, and like
 Totally true,
 
 [00:42:52] Will:  
-like that that to me totally recovered the Jyn Erso scene at the council. In a way that I kind of wasn't expecting quite so quick. It's like, oh man, that's a yeah. Okay,
+Like that that to me totally recovered the Jyn Erso scene at the council. In a way that I kind of wasn't expecting quite so quick. It's like, oh man, that's a yeah. Okay,
 
 [00:43:03] Adam:  
 I totally agree.
@@ -1844,7 +1844,7 @@ Different, and yet familiar.
 Yeah,
 
 [00:43:17] Will:  
-and making it a capsule gives it the opportunity to do things that would be impossible. Like if at the end of episode seven they had murdered Luke and Leia and Han and Chewie and R2D2 and C3PO, like they would have just pissed away $4 billion.
+And making it a capsule gives it the opportunity to do things that would be impossible. Like if at the end of episode seven they had murdered Luke and Leia and Han and Chewie and R2D2 and C3PO, like they would have just pissed away $4 billion.
 
 [00:43:30] Adam:  
 It gave them a lot of narrative freedom too, because they're not having to tease. Is there somebody? I read something where I said if you didn't like the second Avengers, Age of Ultron, just think about having to tease, having to introduce 14 new characters, a fight scene every 25 minutes, and you know you've got to tease eight other films.
@@ -1862,7 +1862,7 @@ And one last thing I want to end with is, as I was watching this film, I would t
 It puts it in context,
 
 [00:44:16] Norm:  
-it puts it in context. It makes it so much more meaningful.
+It puts it in context. It makes it so much more meaningful.
 
 [00:44:19] Adam:  
 Yeah, it really does. Yeah,
@@ -1883,16 +1883,16 @@ It was an inside job all along.
 I. I yeah I I was
 
 [00:44:58] Adam:  
-just really just a really really lovely good good solid movie
+Just really just a really really lovely good good solid movie
 
 [00:45:02] Will:  
-and you saw what the money is on the screen right yeah they spent a ton of money on it and it looks like it so yeah
+And you saw what the money is on the screen right yeah they spent a ton of money on it and it looks like it so yeah
 
 [00:45:07] Adam:  
 I love this new Star Wars universe and I don't just mean the standalone films but I also mean the creative collaborations the looking for plots and worlds to build outside the main arc of Star Wars it is it it a harbinger of excellent things to come
 
 [00:45:26] Norm:  
-and it doesn't feel gratuitous
+And it doesn't feel gratuitous
 
 [00:45:27] Adam:  
 No no no
@@ -1913,10 +1913,10 @@ Merry Christmas Happy Hanukkah Happy New Year Happy Festivus
 It's the it's for the rest of us.
 
 [00:45:37] Adam:  
-the airing of grievances and the feats of strength
+The airing of grievances and the feats of strength
 
 [00:45:40] Will:  
-maybe we should do that next week.
+Maybe we should do that next week.
 
 [00:45:40] Norm:  
 That comes next week, yeah
@@ -1931,7 +1931,7 @@ It's just an hour and a half of Norm
 Absolutely
 
 [00:45:44] Will:  
-flexing um okay Norm anything what should people look for What are you doing?
+Flexing um okay Norm anything what should people look for What are you doing?
 
 [00:45:50] Norm:  
 Oh my God we have a lot I mean we're ending the year really strong we had. Just this week, Adam's visit to the Lion King musical. We have some stuff. We have actually a new one-day build that Adam did last week with Michael Stevens. So that's going to pop on the site this week, and all our favorite things next week.
@@ -1940,7 +1940,7 @@ Oh my God we have a lot I mean we're ending the year really strong we had. Just 
 All right,
 
 [00:46:08] Will:  
-excellent. See you guys next time.
+Excellent. See you guys next time.
 
 [00:46:09] Unknown speaker:  
 Bye, bye, bye, bye, bye, bye, bye, bye.

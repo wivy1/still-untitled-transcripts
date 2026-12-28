@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:00:29] Norm:  
-and I'm Norm. Oh, did you think about that for a second?
+And I'm Norm. Oh, did you think about that for a second?
 
 [00:00:32] Adam:  
 No, no, I was actually just debating whether or not to use a contraction or say " I am."
@@ -20,7 +20,7 @@ No, no, I was actually just debating whether or not to use a contraction or say 
 I was already through the point of just making that decision before I realized I had not contracted. So,
 
 [00:00:42] Norm:  
-apologies for the late podcast this week. We're recording. We've decided to wait till 4/20 to record the podcast.
+Apologies for the late podcast this week. We're recording. We've decided to wait till 4/20 to record the podcast.
 
 [00:00:42] Will:  
 Woo! Dude! Something in the air when I was walking down the street in the mission today.
@@ -53,7 +53,7 @@ Yes, right.
 You’ve got to paint a word picture because Yelp has partnered with a robotics company named Marble, and they have a delivery robot, autonomous delivery robot with a chaperone, I guess. But the robot
 
 [00:01:23] Will:  
-semi-autonomous, I think.
+Semi-autonomous, I think.
 
 [00:01:24] Norm:  
 Really looks like a like ice cream cart.
@@ -179,13 +179,13 @@ I thought you were going to say the carpenters.
 Yeah,
 
 [00:03:23] Adam:  
-you hippies.
+You hippies.
 
 [00:03:25] Will:  
 Yeah,
 
 [00:03:26] Adam:  
-we were listening to Pete Seeger.
+We were listening to Pete Seeger.
 
 [00:03:27] Will:  
 Yeah, of course. Yeah, legitimately hippies.
@@ -215,19 +215,19 @@ I think that is Crystal Gayle singing the green rolling hills of West Virginia.
 Oh man,
 
 [00:03:58] Adam:  
-is where my dad grew up. So like, it's one of the few times I saw my dad saw my daddy cry. And then we were walking, and we passed Pete Seeger and his captain's hat. And my dad said, " Hi, Pete." And Pete looked at him, and my dad was also wearing a captain's hat because that's kind of he was a hat guy.
+Is where my dad grew up. So like, it's one of the few times I saw my dad saw my daddy cry. And then we were walking, and we passed Pete Seeger and his captain's hat. And my dad said, " Hi, Pete." And Pete looked at him, and my dad was also wearing a captain's hat because that's kind of he was a hat guy.
 
 [00:03:58] Will:  
 Yeah,
 
 [00:03:58] Adam:  
-hence me being a hat guy.
+Hence me being a hat guy.
 
 [00:03:58] Will:  
 Turns out,
 
 [00:03:58] Adam:  
-and Pete looked at my dad said, " Hey, Captain." And I was like, I couldn't believe that Pete Seeger spoke to my dad. That was awesome.
+And Pete looked at my dad said, " Hey, Captain." And I was like, I couldn't believe that Pete Seeger spoke to my dad. That was awesome.
 
 [00:04:27] Will:  
 He knew his name. Good old Captain Savage.
@@ -242,10 +242,10 @@ Norm, Norm, so you have to know who Crystal Gayle is. You have to know who Loret
 Okay,
 
 [00:04:34] Will:  
-that's in your wheelhouse,
+That's in your wheelhouse,
 
 [00:04:42] Adam:  
-right? 10 years ago,
+Right? 10 years ago,
 
 [00:04:42] Will:  
 Yeah.
@@ -257,7 +257,7 @@ So, so Pete Seeger was an is an American folk singer and an icon of the stripe o
 I think he's probably a communist,
 
 [00:05:23] Unknown speaker:  
-at least socialist,
+At least socialist,
 
 [00:05:24] Unknown speaker:  
 yeah.
@@ -278,7 +278,7 @@ Yeah,
 Wow.
 
 [00:05:39] Will:  
-one of their last shows. That was incredible. Like it was, I kind of went into that as a my grandmother took me.
+One of their last shows. That was incredible. Like it was, I kind of went into that as a my grandmother took me.
 
 [00:05:46] Adam:  
 Nice, yeah.
@@ -293,16 +293,16 @@ Yeah, exactly.
 There's no rock me amadeus here,
 
 [00:05:59] Norm:  
-guys. We're burying the lead here because the generation unifying thing of this week is the new Star Wars trailer.
+Guys. We're burying the lead here because the generation unifying thing of this week is the new Star Wars trailer.
 
 [00:06:06] Adam:  
 Oh yes, yes, the Last Jedi,
 
 [00:06:09] Norm:  
-the Last Jedi. There's
+The Last Jedi. There's
 
 [00:06:09] Will:  
-a trailer. I didn't know that something happened.
+A trailer. I didn't know that something happened.
 
 [00:06:11] Adam:  
 What? I it might I will tell you, I enjoyed watching it, but the degree to which it teased and delivered nothing.
@@ -332,10 +332,10 @@ You know that the trailer opens as you are sure the movie does with the training
 [unclear: Jedi / The end / last]
 
 [00:07:18] Will:  
-must
+Must
 
 [00:07:19] Adam:  
-end. Jedi must end. Whether he means that that means that they finally brought peace to the universe or somehow he is turned to the dark side, we don't know.
+End. Jedi must end. Whether he means that that means that they finally brought peace to the universe or somehow he is turned to the dark side, we don't know.
 
 [00:07:28] Norm:  
 I think it's enough for there to be some fun speculation, and we are in the camp where we think the speculation of this kind is fun, but not so much that I don't think we can be spoiled. And you're right; I think it succeeds in getting us ready for the film without giving us too much.
@@ -371,7 +371,7 @@ But the point of this trail, the trailers for these Star Wars movies, aren't to 
 Right? Or that's a smaller percentage of their ultimate goal. I also watched this week the Honest trailer of Rogue One. Oh,
 
 [00:08:30] Will:  
-is that the one with the split of the Force Awakens and the?
+Is that the one with the split of the Force Awakens and the?
 
 [00:08:33] Adam:  
 Oh no, no, no, no. This is Honest Trailers, so they're they say things like featuring a band, a cast of people who let's how do we say this just don't get too attached to them.
@@ -380,25 +380,25 @@ Oh no, no, no, no. This is Honest Trailers, so they're they say things like feat
 They do great voiceovers and oh,
 
 [00:08:49] Adam:  
-so good. And featuring none of the shots from this trailer. And actually, when you see all the shots from the trailer that aren't in the movie lined up none of the stories about why things are so different have really told the story. And I look forward to some extra material someday on some DVD that show us.
+So good. And featuring none of the shots from this trailer. And actually, when you see all the shots from the trailer that aren't in the movie lined up none of the stories about why things are so different have really told the story. And I look forward to some extra material someday on some DVD that show us.
 
 [00:09:09] Will:  
 I hope that somebody will like release the deathbed. Here's the making of story, right? Like I just want to know
 
 [00:09:17] Adam:  
-who knows
+Who knows
 
 [00:09:18] Norm:  
-the trailer form factor. The 90 second now two and a half minute trailer is just a piece of anthropology in the history, the chronology of filmmaking.
+The trailer form factor. The 90 second now two and a half minute trailer is just a piece of anthropology in the history, the chronology of filmmaking.
 
 [00:09:18] Adam:  
 Yeah,
 
 [00:09:18] Norm:  
-a part of the marketing process, the production process. Rogue One, especially part of the production process, is an artifact of that film being made,
+A part of the marketing process, the production process. Rogue One, especially part of the production process, is an artifact of that film being made,
 
 [00:09:36] Adam:  
-and so there's a, and there's also now a full culture that grows up each time a trailer comes out. Gizmodo and other sites, IO9, start doing articles about like, here's all the things we know. Putting it together, they build flow charts and they start looking at plot lines. And I'm never interested in that kind of discussion, so because I, it just doesn't, it doesn't enhance my movie making, movie going experience.
+And so there's a, and there's also now a full culture that grows up each time a trailer comes out. Gizmodo and other sites, IO9, start doing articles about like, here's all the things we know. Putting it together, they build flow charts and they start looking at plot lines. And I'm never interested in that kind of discussion, so because I, it just doesn't, it doesn't enhance my movie making, movie going experience.
 
 [00:09:59] Will:  
 So that's where I ended up. Joey did this years before any of us even considered, and he's this is why he's smarter than all of us. But when I went into Rogue One cold, I went into Arrival completely cold.
@@ -419,7 +419,7 @@ Before the film came out, and like this is a good example of a really well done 
 The training could be the whole film. Who knows? And I like the sizzle. I gotta say, I like,
 
 [00:10:42] Adam:  
-it gets exciting.
+It gets exciting.
 
 [00:10:43] Norm:  
 I like the anticipation. I like the water cooler talk, which we're doing right now. I like the deep dives, and it's even if you're not going to read those articles now. I like going back to the articles after the movie comes out. See what
@@ -428,22 +428,22 @@ I like the anticipation. I like the water cooler talk, which we're doing right n
 [unclear: was the impact of the / Oh, that’s absolutely, yeah]
 
 [00:10:56] Norm:  
-trailer. And
+Trailer. And
 
 [00:10:57] Adam:  
-on the flip side, I will tell you, I can't stop watching the trailer for Wonder Woman.
+On the flip side, I will tell you, I can't stop watching the trailer for Wonder Woman.
 
 [00:11:02] Will:  
 I haven't even seen it. Oh,
 
 [00:11:03] Adam:  
-so there's three.
+So there's three.
 
 [00:11:04] Will:  
 Yeah,
 
 [00:11:04] Adam:  
-and many sites are putting them all up in line so you can watch them all together. Gal Gadot is Wonder Woman. Aside from being preternaturally beautiful, as you'd expect them to cast, she seems amazing in the role. And from my friends at FBFX, who worked on her costume, she's totally a delight to work with. On she's they've now worked with her on three films. So there's Batman versus Superman, the Wonder Woman film, and now the Justice Justice League. And say she's just wonderful to work with, and the costumes are magnificent. And I don't know how that movie is going to be. It could totally blow. So I feel like for Wonder Woman, I'm like I'm enjoying the trailers so much. I'm just going to keep watching them and enjoying a movie that might not be the one I end up seeing.
+And many sites are putting them all up in line so you can watch them all together. Gal Gadot is Wonder Woman. Aside from being preternaturally beautiful, as you'd expect them to cast, she seems amazing in the role. And from my friends at FBFX, who worked on her costume, she's totally a delight to work with. On she's they've now worked with her on three films. So there's Batman versus Superman, the Wonder Woman film, and now the Justice Justice League. And say she's just wonderful to work with, and the costumes are magnificent. And I don't know how that movie is going to be. It could totally blow. So I feel like for Wonder Woman, I'm like I'm enjoying the trailers so much. I'm just going to keep watching them and enjoying a movie that might not be the one I end up seeing.
 
 [00:11:55] Norm:  
 In many cases, the trailer is the best part. And like
@@ -461,7 +461,7 @@ I like Watchmen. Norm,
 I like Watchmen too, but like the trailer is better than the film
 
 [00:12:08] Adam:  
-with the Trent Reznor.
+With the Trent Reznor.
 
 [00:12:09] Norm:  
 No, no, no, with a Smashing Pumpkins.
@@ -476,7 +476,7 @@ Yes, and there are just feats of editing. And sometimes, even if the film ends u
 So, speaking of trailers that were way better than the movie, I watched a thing just this morning, Nerdwriter's piece on how passengers would be far more watchable. If you watched it in a complete, if they cut it in a totally different order,
 
 [00:12:40] Norm:  
-so yeah, passengers is.
+So yeah, passengers is.
 
 [00:12:42] Adam:  
 So have you not seen this film?
@@ -506,10 +506,10 @@ Well, so hold on.
 I was
 
 [00:13:09] Will:  
-the visual like I read this. This is a script that I read years ago because Jon Spaihts has done. He wrote Doctor Strange last year. It’s a really good script,
+The visual like I read this. This is a script that I read years ago because Jon Spaihts has done. He wrote Doctor Strange last year. It’s a really good script,
 
 [00:13:16] Adam:  
-you read the script that Keanu Reeves had been developing for 10 years. Yeah, I want to read that.
+You read the script that Keanu Reeves had been developing for 10 years. Yeah, I want to read that.
 
 [00:13:20] Norm:  
 Yeah, I have that
@@ -521,13 +521,13 @@ Okay. I'd really like to read that.
 So,
 
 [00:13:23] Norm:  
-and Jon Spaihts also was one of the first writers on Prometheus, and this was a script to give you some sense context of why Hollywood. When you talk to a lot of people who are filmmakers, they say this. Everyone says the script was so good. The script was so good. The reason they're saying that is that passengers, the script that Jon Spaihts wrote, this is almost a decade ago now was on the blacklist as the blacklist was being formed, and this is the
+And Jon Spaihts also was one of the first writers on Prometheus, and this was a script to give you some sense context of why Hollywood. When you talk to a lot of people who are filmmakers, they say this. Everyone says the script was so good. The script was so good. The reason they're saying that is that passengers, the script that Jon Spaihts wrote, this is almost a decade ago now was on the blacklist as the blacklist was being formed, and this is the
 
 [00:13:47] Adam:  
-famous, famous yearly compendium of unproduced genius scripts,
+Famous, famous yearly compendium of unproduced genius scripts,
 
 [00:13:51] Norm:  
-which now has become a famous. I mean, Little Miss Sunshine came out of this, Social Network came out of it. But this is back in 2006 and 7 when Passengers was on the top of the blacklist. It was a film that Hollywood deemed could not be made because it was too expensive. The script, sometimes as great of a story as it could be, it was too expensive to make.
+Which now has become a famous. I mean, Little Miss Sunshine came out of this, Social Network came out of it. But this is back in 2006 and 7 when Passengers was on the top of the blacklist. It was a film that Hollywood deemed could not be made because it was too expensive. The script, sometimes as great of a story as it could be, it was too expensive to make.
 
 [00:13:51] Adam:  
 Right.
@@ -536,22 +536,22 @@ Right.
 They do the cost-benefit analysis, and so people in Hollywood had been championing this film from when Keanu Reeves been developing it to finally, Sony got the money to make it with Chris Pratt, Jennifer Lawrence, which spent the money,
 
 [00:14:22] Adam:  
-which necessitated apparently
+Which necessitated apparently
 
 [00:14:24] Norm:  
-radical changes
+Radical changes
 
 [00:14:25] Adam:  
-to the script,
+To the script,
 
 [00:14:26] Norm:  
-and it's not radical changes; it's radical direction.
+And it's not radical changes; it's radical direction.
 
 [00:14:26] Adam:  
 Yeah,
 
 [00:14:26] Norm:  
-and they had to present it and market it and edit it in a certain way because of those actors.
+And they had to present it and market it and edit it in a certain way because of those actors.
 
 [00:14:33] Adam:  
 Okay, so what was the original direction the script went in?
@@ -560,7 +560,7 @@ Okay, so what was the original direction the script went in?
 Okay,
 
 [00:14:36] Norm:  
-so let's talk about the movie shows first. Okay, the basic premise of the movie. Okay. It's a it's
+So let's talk about the movie shows first. Okay, the basic premise of the movie. Okay. It's a it's
 
 [00:14:43] Will:  
 It's Titanic meets Guardians of the Galaxy.
@@ -575,7 +575,7 @@ Hold on, even but before that, the basic story is it's a hard science fiction st
 Well,
 
 [00:14:57] Norm:  
-a generation ship.
+A generation ship.
 
 [00:14:58] Adam:  
 That's the background.
@@ -584,13 +584,13 @@ That's the background.
 Right, the background. The
 
 [00:15:01] Adam:  
-background is yes, the ship of people in hypersleep are heading on a 120 journey, a 100, a 120 year journey to a new Earth.
+Background is yes, the ship of people in hypersleep are heading on a 120 journey, a 100, a 120 year journey to a new Earth.
 
 [00:15:07] Norm:  
 Right. And Chris Pratt plays,
 
 [00:15:10] Adam:  
-and it's a luxury cruise ship version of traveling to a new planet.
+And it's a luxury cruise ship version of traveling to a new planet.
 
 [00:15:13] Will:  
 But with all of the things that a old ocean old style ocean liner. Yeah. There's multiple classes of passengers. There's a whole different. There's a whole thing going on.
@@ -614,7 +614,7 @@ Malfunction.
 He has 90 years on the voyage to go when he wakes up,
 
 [00:15:33] Norm:  
-and he's like 30 something years old. He's going to die. So the conflict comes in that he decides to wake up a fellow passenger.
+And he's like 30 something years old. He's going to die. So the conflict comes in that he decides to wake up a fellow passenger.
 
 [00:15:40] Adam:  
 He decides not to kill himself.
@@ -623,16 +623,16 @@ He decides not to kill himself.
 Yes,
 
 [00:15:43] Adam:  
-and then at the most dark moment of his soul, he becomes infatuated with another sleeping passenger who happens to be Jennifer Lawrence,
+And then at the most dark moment of his soul, he becomes infatuated with another sleeping passenger who happens to be Jennifer Lawrence,
 
 [00:15:52] Will:  
-a really attractive blonde woman.
+A really attractive blonde woman.
 
 [00:15:53] Norm:  
 And he can see her, and he becomes a very Sleeping Beauty type scenario where he then decides makes the decision to wake her up and
 
 [00:16:02] Adam:  
-and pretend that she's been woken up under the same conditions he has,
+And pretend that she's been woken up under the same conditions he has,
 
 [00:16:05] Norm:  
 and then they fall in love, or she falls in love with him by his design, and then when she finds out that he woke her up, thereby sentencing her to death on this ship, that's where the central conflict comes in.
@@ -641,19 +641,19 @@ and then they fall in love, or she falls in love with him by his design, and the
 And really, Groundhog Day meets Titanic. If you want to get down to it,
 
 [00:16:21] Norm:  
-at the end, the movie at the end, so
+At the end, the movie at the end, so
 
 [00:16:21] Adam:  
-that's awesome.
+That's awesome.
 
 [00:16:21] Norm:  
 At the end,
 
 [00:16:27] Adam:  
-he redeems himself
+He redeems himself
 
 [00:16:28] Norm:  
-because they save the ship. The ship was going to end up being destroyed anyway.
+Because they save the ship. The ship was going to end up being destroyed anyway.
 
 [00:16:33] Will:  
 His the malfunction that woke his pod up would have killed everyone on the ship anyway.
@@ -680,13 +680,13 @@ I think the film shows no
 Yeah,
 
 [00:17:18] Adam:  
-in a hotel, it was somewhere, and I only got up to the moment at which he decided to wake her up, and I was like, I can't watch anymore.
+In a hotel, it was somewhere, and I only got up to the moment at which he decided to wake her up, and I was like, I can't watch anymore.
 
 [00:17:26] Norm:  
 Well,
 
 [00:17:26] Will:  
-so so
+So so
 
 [00:17:26] Adam:  
 It made me so upset.
@@ -713,7 +713,7 @@ Yeah.
 And her choice at the end is madness versus waking him up and right and you know and doing the whole thing again. So like there's mirror image choices
 
 [00:18:03] Adam:  
-that they'd potentially solved the problem in their script.
+That they'd potentially solved the problem in their script.
 
 [00:18:07] Norm:  
 And I know that to the filmmakers' credit, they tried to tackle this as earnestly as they could with the confines of still trying to sell it as a romance story.
@@ -725,7 +725,7 @@ I totally agree with that. And that was the problem. And it's also a beautiful m
 Oh, it's
 
 [00:18:22] Adam:  
-it looks great. The set, the money is on the screen. Their performances are terrific. It's just the plot that drives me crazy.
+It looks great. The set, the money is on the screen. Their performances are terrific. It's just the plot that drives me crazy.
 
 [00:18:28] Will:  
 So here's the thing.
@@ -734,16 +734,16 @@ So here's the thing.
 Yeah,
 
 [00:18:28] Will:  
-in the script, sorry, Norm, in the script, they do a really good job illustrating that the character played by Chris Pratt. Is full on completely has completely lost his mind in his descent into madness, right? And in the movie, you get that he's on the edge of that, but you get you don't get that he is mad. Just get that
+In the script, sorry, Norm, in the script, they do a really good job illustrating that the character played by Chris Pratt. Is full on completely has completely lost his mind in his descent into madness, right? And in the movie, you get that he's on the edge of that, but you get you don't get that he is mad. Just get that
 
 [00:18:54] Norm:  
-he is because he's put on a big fake beard, a pretty bad beard, by the way.
+He is because he's put on a big fake beard, a pretty bad beard, by the way.
 
 [00:18:54] Will:  
 Yeah,
 
 [00:18:54] Norm:  
-and there was a sequence where he like looks in the mirror and he says, " Don't do this." As he's shaving his beard, so he's already made up his mind. He's going to do it, but he says, " Don't do this. Don't wake her up." And he's shaving, and that's like a nice like thriller psychological thriller moment.
+And there was a sequence where he like looks in the mirror and he says, " Don't do this." As he's shaving his beard, so he's already made up his mind. He's going to do it, but he says, " Don't do this. Don't wake her up." And he's shaving, and that's like a nice like thriller psychological thriller moment.
 
 [00:19:12] Adam:  
 But in the script, it's he's totally off the.
@@ -758,7 +758,7 @@ Right?
 Like
 
 [00:19:20] Adam:  
-so, he's like smearing his own poo on the wall.
+So, he's like smearing his own poo on the wall.
 
 [00:19:22] Will:  
 It's not quite that bad, but like the scene specifically, the scene where he's working on the outside of the door and like he
@@ -788,10 +788,10 @@ Right. Right.
 His conversations with the bartender, and in
 
 [00:20:08] Norm:  
-which in the film they like they just yeah here it's the shining look at the carpet it's the carpet from the shining it looks just like the shining well, that’s not enough
+Which in the film they like they just yeah here it's the shining look at the carpet it's the carpet from the shining it looks just like the shining well, that’s not enough
 
 [00:20:15] Will:  
-and Chris Pratt played it a little bit too goofy and a little bit not enough mad which you know who knows whether that's him or direction or whatever but that was the takeaway and I think if you had felt if you had believed that his descent into madness was complete and we were in like a heart of darkness situation
+And Chris Pratt played it a little bit too goofy and a little bit not enough mad which you know who knows whether that's him or direction or whatever but that was the takeaway and I think if you had felt if you had believed that his descent into madness was complete and we were in like a heart of darkness situation
 
 [00:20:30] Norm:  
 Listen. I still don't think it's redeemable
@@ -800,7 +800,7 @@ Listen. I still don't think it's redeemable
 I don’t think
 
 [00:20:32] Adam:  
-the shot of him but the shot of him. Outside the door, when you saw how much equipment he'd brought to try and get into the bridge, it made me deeply sad, and I really felt for that character of like, yeah, screw it, I am going to try every last thing, and all the tools laid out there, the mess - I mean, I've like was brilliantly laid out, and that was the one time I felt real.
+The shot of him but the shot of him. Outside the door, when you saw how much equipment he'd brought to try and get into the bridge, it made me deeply sad, and I really felt for that character of like, yeah, screw it, I am going to try every last thing, and all the tools laid out there, the mess - I mean, I've like was brilliantly laid out, and that was the one time I felt real.
 
 [00:20:52] Will:  
 And that was the show with the takeout food, [unclear: right? / Right. Right.]
@@ -818,7 +818,7 @@ So the Nerdwriter video that Adam's referring to
 You’ll love this.
 
 [00:21:13] Norm:  
-posits that the film could potentially be okay salvage with a re-edit.
+Posits that the film could potentially be okay salvage with a re-edit.
 
 [00:21:18] Will:  
 Can I guess?
@@ -860,31 +860,31 @@ So then it's a thriller rather than a romance.
 Exactly, and that's how yeah, and I think it does work that way, but I disagree. I disagree. I think that is a fair way to edit what's already been done, but I think it betrays the intent of the film, which is. It wasn't intended. It wasn't intended to be a thriller and a horror. If you wanted to make a thriller and a horror, yes, you could make it that way. But I would rather try to save the film and make it more thought provoking, with the intent that Jon Spaihts had in the film. And there are a couple ways that I think, as I watched this film, that I would have either changed or ended it. And people have thrown these suggestions out. Also, one I think would have been cool to have a reveal to show wake from her perspective as well, but reveal that he woke up not one year ago, but like 20 years ago
 
 [00:23:03] Will:  
-or eight years. [unclear: Like really, like / like a really like / Right, right, right] and
+Or eight years. [unclear: Like really, like / like a really like / Right, right, right] and
 
 [00:23:05] Norm:  
-so he has the mind of a child and been alone, and it's really the deep end.
+So he has the mind of a child and been alone, and it's really the deep end.
 
 [00:23:05] Adam:  
 That's cool. That's messed up, and I mean that that takes me a long way towards understanding. But then I would imagine that,
 
 [00:23:16] Norm:  
-and two,
+And two,
 
 [00:23:17] Will:  
-then it has the danger of that is it ends up being like a Florence Nightingale situation where she has to bring him back to humanity,
+Then it has the danger of that is it ends up being like a Florence Nightingale situation where she has to bring him back to humanity,
 
 [00:23:24] Adam:  
 Right. Right. But that's
 
 [00:23:25] Will:  
-which is also creepy, but for but is maybe a little bit more excusable. [unclear: I don't know / I don't know. I don't know. I don't know].
+Which is also creepy, but for but is maybe a little bit more excusable. [unclear: I don't know / I don't know. I don't know. I don't know].
 
 [00:23:30] Norm:  
 And the relationship is different. Then the relationship isn't maybe the lover, the creeper lover relationship, but it's maybe more of a. She's taking care of him,
 
 [00:23:38] Adam:  
-and frankly, I also have a problem with this because she's so young.
+And frankly, I also have a problem with this because she's so young.
 
 [00:23:41] Norm:  
 Yeah,
@@ -896,7 +896,7 @@ I mean, she's a wonderful actress, and I love her, and she deserves her Oscar. B
 Like when I was reading the script, it in my mind was like Michelle Monaghan. Someone like
 
 [00:23:52] Adam:  
-it creeped me out. The youth aspect.
+It creeped me out. The youth aspect.
 
 [00:23:53] Will:  
 Yeah, like if they were if it was Keanu Reeves and Michelle Monaghan, it would be a little bit different.
@@ -914,22 +914,22 @@ The other way that people have thought about how it could end, I completely agre
 Right,
 
 [00:24:00] Norm:  
-is not to let Chris Pratt live at all, not make it redeemable, to give up on the fact that he could be redeemed and that you can make a love story out of it. Let them go through the motions and then let put it on her to make the decision. Now, now then she gets to be the normal person put in the fantastical scenario, and let the film linger with she's left alone in the ship. He died saving the ship.
+Is not to let Chris Pratt live at all, not make it redeemable, to give up on the fact that he could be redeemed and that you can make a love story out of it. Let them go through the motions and then let put it on her to make the decision. Now, now then she gets to be the normal person put in the fantastical scenario, and let the film linger with she's left alone in the ship. He died saving the ship.
 
 [00:24:28] Will:  
 Well, that's your '70s science fiction,
 
 [00:24:29] Norm:  
-and then does she go and look through the wave of pods and wake someone else up?
+And then does she go and look through the wave of pods and wake someone else up?
 
 [00:24:29] Adam:  
 Right,
 
 [00:24:29] Norm:  
-a year later,
+A year later,
 
 [00:24:36] Adam:  
-or does she have his baby?
+Or does she have his baby?
 
 [00:24:37] Will:  
 Well, so the other thing, the other big difference in the script is that the computer failures that doomed the ship that they eventually fixed also killed everyone in the pods.
@@ -938,7 +938,7 @@ Well, so the other thing, the other big difference in the script is that the com
 Oh,
 
 [00:24:48] Norm:  
-except those two.
+Except those two.
 
 [00:24:50] Will:  
 Except for those two.
@@ -947,16 +947,16 @@ Except for those two.
 Oh, so him waking her up
 
 [00:24:52] Will:  
-saved her life,
+Saved her life,
 
 [00:24:54] Norm:  
-which I don't think
+Which I don't think
 
 [00:24:54] Will:  
-doesn't redeem either. But
+Doesn't redeem either. But
 
 [00:24:56] Norm:  
-again, it's the same problem that the film has. But Will’s.
+Again, it's the same problem that the film has. But Will’s.
 
 [00:24:59] Adam:  
 I'm really curious to. I would love. I have never met Keanu Reeves, and I know some people who know him, and apparently he's a delightful, wonderful person. And I would love to sit down and maybe he wouldn't want to do it publicly, but pick his brain about what he saw in the script and why he wanted to make it.
@@ -977,7 +977,7 @@ It was a hard sci-fi. Like the script as I read it was a really hard science fic
 You're never gonna see another person. You're gonna die,
 
 [00:25:31] Norm:  
-and you had the Martian. The same thing of him trying to work the problem, going through all the different. Possible solutions,
+And you had the Martian. The same thing of him trying to work the problem, going through all the different. Possible solutions,
 
 [00:25:31] Will:  
 Right?
@@ -1007,7 +1007,7 @@ And no, that's how the script ends. And the camera tracks inside.
 Oh, right. So everyone else dies, but they but
 
 [00:26:10] Norm:  
-create new [unclear: humanity / things].
+Create new [unclear: humanity / things].
 
 [00:26:11] Will:  
 So you think it's going to be a twist ending? But the twist that you expect that the ship lands and it's empty and it's a ghost ship isn't the twist that they give you.
@@ -1034,10 +1034,10 @@ Yeah harvest the skin cells out of the busted busted yeah
 Right right right We’re going to have to scrape the fingernails of
 
 [00:26:47] Norm:  
-the other solution that I have and this is what I'm most happy with
+The other solution that I have and this is what I'm most happy with
 
 [00:26:51] Adam:  
-we gotta move on from this
+We gotta move on from this
 
 [00:26:51] Norm:  
 I know this is my last thing and I think it's the best possible solution is the end of the film she's given a choice to go back to sleep
@@ -1046,19 +1046,19 @@ I know this is my last thing and I think it's the best possible solution is the 
 Yeah
 
 [00:27:00] Norm:  
-and she chooses not to
+And she chooses not to
 
 [00:27:00] Will:  
 Yeah
 
 [00:27:00] Norm:  
-and this is the director and the writer's way of saying
+And this is the director and the writer's way of saying
 
 [00:27:03] Will:  
 Stockholm syndrome is what that’s called
 
 [00:27:04] Norm:  
-yeah exactly it's like now she has a choice I would have been happier with her and him switching off and going to sleep one year at a time
+Yeah exactly it's like now she has a choice I would have been happier with her and him switching off and going to sleep one year at a time
 
 [00:27:14] Will:  
 That's a cop out though.
@@ -1070,28 +1070,28 @@ And they have one day with each other every every every year and so by the end o
 [unclear: 90 / You romantic, I love that]
 
 [00:27:20] Norm:  
-years later they are
+Years later they are
 
 [00:27:22] Will:  
-married last year.
+Married last year.
 
 [00:27:23] Norm:  
-they are 90 years old they get to see the landing of the ship
+They are 90 years old they get to see the landing of the ship
 
 [00:27:23] Adam:  
 Yeah
 
 [00:27:23] Norm:  
-and everyone wakes up and they are two old people because they've each have the time they needed the 45 years and they say spend one day with each other
+And everyone wakes up and they are two old people because they've each have the time they needed the 45 years and they say spend one day with each other
 
 [00:27:34] Will:  
-and then they both die holding hands but
+And then they both die holding hands but
 
 [00:27:36] Norm:  
-they get to see the planet
+They get to see the planet
 
 [00:27:36] Will:  
-and she holds him up as he falls off of the board and sinks into the ocean on the new planet. And then
+And she holds him up as he falls off of the board and sinks into the ocean on the new planet. And then
 
 [00:27:42] Adam:  
 I kind of dig that. I kind of dig that. That's kind of nice.
@@ -1103,7 +1103,7 @@ That's a total Deus ex machina,
 Totally
 
 [00:27:46] Will:  
-technological MacGuffin.
+Technological MacGuffin.
 
 [00:27:50] Adam:  
 All right,
@@ -1121,7 +1121,7 @@ Like I just I was so bummed out watching the movie because the script was so int
 Really, spacesuits
 
 [00:28:07] Will:  
-and like all the science, all the space. Like they even did the they did the conservation momentum right with him. Like he's untethered, flying away into space, and the way he gets going in the direction he needs to go is by throwing something the direction he doesn't want to go. Yeah,
+And like all the science, all the space. Like they even did the they did the conservation momentum right with him. Like he's untethered, flying away into space, and the way he gets going in the direction he needs to go is by throwing something the direction he doesn't want to go. Yeah,
 
 [00:28:21] Adam:  
 Yeah, it's great. It's yeah. I.
@@ -1172,19 +1172,19 @@ I want a Zigga Zigga Ah.
 Well, I was going to this. I was going to the Science March on Saturday, but
 
 [00:29:04] Norm:  
-generations apart, decades apart.
+Generations apart, decades apart.
 
 [00:29:06] Adam:  
 Anyway, yes, the Science March is happening on Saturday. That's very exciting. We are also going to have a heavy presence tested and my cosplay passions at the Silicon Valley Comic Con. This
 
 [00:29:18] Will:  
-is so cool.
+Is so cool.
 
 [00:29:18] Adam:  
 Steve Wozniak this weekend,
 
 [00:29:20] Will:  
-this is so cool. What you're doing?
+This is so cool. What you're doing?
 
 [00:29:21] Adam:  
 Really, really cool.
@@ -1262,13 +1262,13 @@ That game is unbelievable.
 Really,
 
 [00:31:01] Will:  
-it is. Norm, you've played it's they built a world. They did the thing. Open world games have been around for a really long time. Those games work by taking like different competing systems and kind of making them interact, making the player make them interact in interesting ways. And the thing that Nintendo did is brought that and added a level of polish to it that I've never seen before. Instead of gating your progression with a series of invisible walls and the kind of normal video game bullshit, they just give you a stamina meter and let you climb whatever you want. If you figure out a way around that, you can go to places you're not supposed to go.
+It is. Norm, you've played it's they built a world. They did the thing. Open world games have been around for a really long time. Those games work by taking like different competing systems and kind of making them interact, making the player make them interact in interesting ways. And the thing that Nintendo did is brought that and added a level of polish to it that I've never seen before. Instead of gating your progression with a series of invisible walls and the kind of normal video game bullshit, they just give you a stamina meter and let you climb whatever you want. If you figure out a way around that, you can go to places you're not supposed to go.
 
 [00:31:33] Adam:  
 Wow,
 
 [00:31:34] Will:  
-it's it is a mass. It is one of the most incredible video games I've ever played.
+It's it is a mass. It is one of the most incredible video games I've ever played.
 
 [00:31:39] Adam:  
 Josh, my lighting guy on the tour, was playing it every every single day.

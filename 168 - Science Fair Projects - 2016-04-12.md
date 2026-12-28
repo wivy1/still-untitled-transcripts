@@ -14,7 +14,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam Savage,
 
 [00:00:47] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:50] Will:  
 Apologies in advance for the jackhammering, which you may or may not hear. It all depends on Norm's skill with the audio tools.
@@ -41,7 +41,7 @@ It's a refreshing change. What's going on with everybody this week? Anything exc
 Very. Thank you for asking. I'm getting on a plane tonight and taking a red eye to Washington D.C. Where in the morning I'm going to go meet my friend Dave Lavery at NASA just to talk about some stuff. But after that,
 
 [00:01:30] Will:  
-at Goddard or downtown NASA? NASA,
+At Goddard or downtown NASA? NASA,
 
 [00:01:33] Adam:  
 NASA. Yeah, NASA, NASA. But then after that, I'm going to the White House Science Fair. Ooh, you did a spit take.
@@ -113,7 +113,7 @@ We never had a science fair.
 What
 
 [00:03:38] Adam:  
-in my high school there was not a science fair, or at least no one told me about it.
+In my high school there was not a science fair, or at least no one told me about it.
 
 [00:03:43] Will:  
 You really are a fake scientist.
@@ -128,7 +128,7 @@ So you know we had science fairs as a kid.
 I was one of those people,
 
 [00:03:51] Norm:  
-but. It was a time when there was a nebulous there was a difference between science demonstrations and science experiments.
+But. It was a time when there was a nebulous there was a difference between science demonstrations and science experiments.
 
 [00:04:01] Will:  
 That was the first time I went to a science fair. I got caught in that and did a demonstration
@@ -137,7 +137,7 @@ That was the first time I went to a science fair. I got caught in that and did a
 And it just got
 
 [00:04:07] Will:  
-shut down.
+Shut down.
 
 [00:04:07] Norm:  
 Right,
@@ -155,7 +155,7 @@ If you brought a volcano
 Okay.
 
 [00:04:10] Norm:  
-to a science to a fair where you're supposed to do experiments, that was no good.
+To a science to a fair where you're supposed to do experiments, that was no good.
 
 [00:04:15] Will:  
 I brought a robot in fourth grade to the like the regional science fair. There was an awesome robot that I had made and like put it all together and
@@ -164,7 +164,7 @@ I brought a robot in fourth grade to the like the regional science fair. There w
 Yeah.
 
 [00:04:22] Will:  
-built a little box to control and all that. And they wanted absolutely nothing to do with that.
+Built a little box to control and all that. And they wanted absolutely nothing to do with that.
 
 [00:04:27] Norm:  
 Because you weren't testing anything.
@@ -179,10 +179,10 @@ Oh, so you had to have a hypothesis.
 So I grew yeah I had the whole thing the whole loop
 
 [00:04:39] Norm:  
-multiple controls
+Multiple controls
 
 [00:04:40] Will:  
-and I had yeah a half dozen control plants a half dozen experimental plants of different concentrations of shot and they liked that they like that was received very well.
+And I had yeah a half dozen control plants a half dozen experimental plants of different concentrations of shot and they liked that they like that was received very well.
 
 [00:04:50] Adam:  
 Nice.
@@ -251,7 +251,7 @@ Well, that was also when parking tickets were probably like $8, right?
 But still,
 
 [00:06:38] Will:  
-as opposed to these $60 monsters.
+As opposed to these $60 monsters.
 
 [00:06:39] Adam:  
 One would assume. I mean, one of the reasons you have government is to make sure that everyone's going to play by the rules, and these there was no, so. There is now legislation requiring parking meters to be accurate, and it's called Lammer’s Law.
@@ -305,7 +305,7 @@ One of the things I learned as somebody who used to have a garage that was regul
 Right, right, um, right. No, so the parking meter people won't ticket in the red curbs at all unless requested,
 
 [00:08:42] Will:  
-or if you're in front of a fire hydrant.
+Or if you're in front of a fire hydrant.
 
 [00:08:44] Adam:  
 Right, right. No, no, no. Sorry, forgive me. But in residential neighborhoods, Yeah. the red curb doesn't mean anything to the meter maids until you actually call in and then you have to prove this is my driveway.
@@ -326,7 +326,7 @@ I will tell you that I live, I I live here in the Mission. I live in a space whe
 Well, your road's really narrow, too.
 
 [00:09:15] Adam:  
-to get my car out, and I, we know that I bought a Prius. I've mentioned it on Tested. The Prius is a little bit wider than our other cars. I think it's like maybe four inches wider, and that makes it even harder to get out and to get out. So
+To get my car out, and I, we know that I bought a Prius. I've mentioned it on Tested. The Prius is a little bit wider than our other cars. I think it's like maybe four inches wider, and that makes it even harder to get out and to get out. So
 
 [00:09:32] Will:  
 And it has kind of a long wheelbase for that length, that size car, too.
@@ -512,7 +512,7 @@ right?
 And have become really cheap and really accessible, and the way that they're changing our lives, like quadcopters and VR exist explicitly because smartphones got really cheap, and the components-
 
 [00:13:41] Adam:  
-because we're carrying a very powerful computer in our pocket,
+Because we're carrying a very powerful computer in our pocket,
 
 [00:13:43] Will:  
 Exactly. Yeah.
@@ -578,7 +578,7 @@ So what I was going to say, the reason I wanted to talk about this is because I 
 Yeah. So I heard something recently that I appreciated. We've talked before about technology in your house and multimedia technology and how it's difficult to make it work correctly. And I have a whole system in my house that's never quite worked correctly, and it's awful. And this is because-
 
 [00:16:36] Will:  
-and it was probably incredibly expensive, right?
+And it was probably incredibly expensive, right?
 
 [00:16:37] Adam:  
 Oh yeah, yeah, and on multiple levels, right? There was a system in place before I bought the house, and I've added to it. And it's one of these things of like you know the Chamberlain that that that opens a garage door can work 99 times out of 100, but that still means once a month you can't get into your goddamn house.
@@ -719,7 +719,7 @@ We, yeah, right there.
 Okay,
 
 [00:22:54] Adam:  
-end up being the, like the Etsy bio of the shop that does this. They all look like coal miners, right?
+End up being the, like the Etsy bio of the shop that does this. They all look like coal miners, right?
 
 [00:23:01] Norm:  
 Right, it's all black, and like hands, and
@@ -755,7 +755,7 @@ Oh, nice! Yes.
 There's Lego going up on the site this week. And if the what we alluded to last week. If you haven't seen it yet, Adam did a wonderful collaboration with
 
 [00:23:41] Adam:  
-the amazing
+The amazing
 
 [00:23:42] Norm:  
 Simone Giertz, who's our newest Tested team member. She's still in Sweden right now. But we are getting her over to the states, and you should check out her YouTube channel where she has all her robots.
@@ -782,7 +782,7 @@ Okay.
 Like Brazil,
 
 [00:23:58] Norm:  
-but a really wonderful project, and we’ll have more stuff with her soon on Tested.
+But a really wonderful project, and we’ll have more stuff with her soon on Tested.
 
 [00:24:03] Will:  
 Her wake-up alarm clock robot is the funniest thing I've seen on YouTube in a long time.

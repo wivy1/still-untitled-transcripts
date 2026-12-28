@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:48] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:48] Adam:  
 Hey!
@@ -62,7 +62,7 @@ Yes, but it's also still quite hers and hers alone. So he calls it an idiolect.
 Wow.
 
 [00:02:40] Norm:  
-idiolect.
+Idiolect.
 
 [00:02:42] Adam:  
 Idiolect. Sorry, idiolect. Yeah,
@@ -80,7 +80,7 @@ Very nice.
 Sorry, let's
 
 [00:02:47] Norm:  
-watch that video. 35 different Hollywood accents. Yeah,
+Watch that video. 35 different Hollywood accents. Yeah,
 
 [00:02:50] Adam:  
 He's not very happy with Brad Pitt's accents in many different films.
@@ -128,7 +128,7 @@ Popstar is real dumb.
 Yeah,
 
 [00:03:26] Will:  
-it's it's. Yeah, I don't know. Like it's a little bit. It's pretty dumb, but all over the place in a not bad way.
+It's it's. Yeah, I don't know. Like it's a little bit. It's pretty dumb, but all over the place in a not bad way.
 
 [00:03:34] Adam:  
 Mm-hmm.
@@ -152,7 +152,7 @@ Oh, that's what it was. Obama's anger counselor. Yes, one of the best bits,
 100
 
 [00:04:03] Norm:  
-sketches ever.
+Sketches ever.
 
 [00:04:04] Adam:  
 100%.
@@ -242,7 +242,7 @@ It's very like it's. So I went the last time I was there was 20 years ago. It's 
 In fact, those tiles are New York granite and basalt or something marble and granite, and they're gorgeous. There are fossils in them. You can look around and find like cut up shells from the masonry of. It's beautiful, but
 
 [00:07:52] Will:  
-even then, 20 years ago, it was jam packed. Yeah, everywhere was full.
+Even then, 20 years ago, it was jam packed. Yeah, everywhere was full.
 
 [00:07:55] Adam:  
 What you probably didn't see 20 years ago that's happening now is that out of many of the rooms, right outside the door of many of the rooms is a box you dump your cell phone in before going into the meeting.
@@ -287,7 +287,7 @@ Yeah, it's. Pretty, it's relatively small. We also on the day of the party, I me
 Oh.
 
 [00:09:13] Adam:  
-and we got to tour the White House kitchens on the day of the Christmas party.
+And we got to tour the White House kitchens on the day of the Christmas party.
 
 [00:09:30] Norm:  
 The workspaces, the maker spaces inside the White House.
@@ -296,7 +296,7 @@ The workspaces, the maker spaces inside the White House.
 We walked in the spiral staircase like they show in House of Cards. We walked in that little staircase, and the kit again, everything is so much tinier. And the pastry chef, she was telling me, they made 26,000 cookies this year,
 
 [00:09:46] Norm:  
-this holiday.
+This holiday.
 
 [00:09:47] Adam:  
 This holiday,
@@ -314,7 +314,7 @@ And Obama eats some damn cookies.
 Well, clearly,
 
 [00:09:53] Will:  
-how does he keep trim?
+How does he keep trim?
 
 [00:09:55] Adam:  
 And you know, the party was really lovely. It was press based, so a lot of the folks, the attendees, were kind of jaded about being there. They're the press corps; they live, eat, and breathe DC.
@@ -353,7 +353,7 @@ Look, I've taken pictures with maybe 250, 300 people at a time, at the most, max
 If it's 10 seconds each, it's two and a half hours, nonstop,
 
 [00:11:16] Will:  
-and like the side that which is insane. Good math,
+And like the side that which is insane. Good math,
 
 [00:11:19] Adam:  
 I love that. I want to tell you, right after we took the picture with them, my wife and I both actually got really choked up.
@@ -368,7 +368,7 @@ Well, to that end, you, to that end on Monday and Tuesday night. I think I left 
 They're always still there,
 
 [00:11:38] Adam:  
-and they're all putting in the hours to make the world as good as they can before they pass it on to whoever's going to sit at that desk next January.
+And they're all putting in the hours to make the world as good as they can before they pass it on to whoever's going to sit at that desk next January.
 
 [00:11:55] Will:  
 So when you are walking around, though, everything's still kind of as it. Like they don't do the turnover where they take the old art down and the new art take the Obama pictures down and all that stuff until the very last minute, right?
@@ -380,10 +380,10 @@ Yeah, no, so there it's all Christmas party,
 Okay,
 
 [00:12:04] Adam:  
-right? And in the Eisenhower Building, there were people had their offices. In Tom Kalil's office, there's all these brown paper bags saying " classified" and " unclassified." Jesus, right? It's really
+Right? And in the Eisenhower Building, there were people had their offices. In Tom Kalil's office, there's all these brown paper bags saying " classified" and " unclassified." Jesus, right? It's really
 
 [00:12:25] Will:  
-there. You go.
+There. You go.
 
 [00:12:26] Adam:  
 Yeah, I mean, it's all happening. I saved I saved the best for last. We also got to spend about an hour in the White House wood shop.
@@ -395,16 +395,16 @@ What?
 There's a wood shop in the basement of the White House
 
 [00:12:40] Norm:  
-in the actual building, not, not
+In the actual building, not, not
 
 [00:12:41] Adam:  
-in the actual nope in the actual building underneath. Wow. Yeah.
+In the actual nope in the actual building underneath. Wow. Yeah.
 
 [00:12:45] Will:  
 What do they? Why do they? To fix all broken furniture, like furniture and molding and stuff like that,
 
 [00:12:48] Adam:  
-among other things. That if you ever have everything that gets hung on a wall or hung in the White House is hung by the carpentry team there.
+Among other things. That if you ever have everything that gets hung on a wall or hung in the White House is hung by the carpentry team there.
 
 [00:12:55] Norm:  
 So much sense.
@@ -440,10 +440,10 @@ In all of the, you know, the green room and the blue room and
 Yeah, all the first floor,
 
 [00:13:44] Adam:  
-but both the library floor and the top floor. Wow. Yeah,
+But both the library floor and the top floor. Wow. Yeah,
 
 [00:13:48] Will:  
-so did you get to go? Did you go party in the Lincoln Bedroom?
+So did you get to go? Did you go party in the Lincoln Bedroom?
 
 [00:13:50] Adam:  
 No, no, no. Sorry, not the residence. No, okay. There is a main floor, and then there is the floor underneath where the White House Library, where MythBusters shot is.
@@ -452,7 +452,7 @@ No, no, no. Sorry, not the residence. No, okay. There is a main floor, and then 
 Got it. Okay,
 
 [00:13:50] Adam:  
-and then right there is a residence, and I don't know how any of that is laid out.
+And then right there is a residence, and I don't know how any of that is laid out.
 
 [00:14:02] Will:  
 So I think when you do the tour, they take you like through the main floor. They don't take you downstairs, but you go up to the second floor. When the residence, residence is the third floor.
@@ -515,7 +515,7 @@ And where do they film Westworld. Was that that was also Utah?
 That's different. Moab,
 
 [00:15:59] Will:  
-but that's like Painted Desert type of Utah, not 
+But that's like Painted Desert type of Utah, not 
 
 [00:15:59] Unknown:  
 Monument Valley.
@@ -527,13 +527,13 @@ Yeah, yeah. I got it.
 Which was where we filmed Duct Tape Canyon. It was in Moab and Monument Valley. Oh my god, what a beautiful place! Anyway,
 
 [00:16:10] Will:  
-so Park City, though, like it, just especially coming from the East Coast, it feels huge. Like driving up from Salt Lake, which is in this valley, and there's these gigantic old - I mean, sorry, new rather - rugged mountains, kind of on three sides.
+So Park City, though, like it, just especially coming from the East Coast, it feels huge. Like driving up from Salt Lake, which is in this valley, and there's these gigantic old - I mean, sorry, new rather - rugged mountains, kind of on three sides.
 
 [00:16:26] Adam:  
 Relatively young,
 
 [00:16:26] Will:  
-and yeah, geologically speaking, and it just felt like someplace. It felt like someplace out of a movie, you know, but not a western. It felt like Middle Earth or something. I don't know.
+And yeah, geologically speaking, and it just felt like someplace. It felt like someplace out of a movie, you know, but not a western. It felt like Middle Earth or something. I don't know.
 
 [00:16:37] Adam:  
 Yeah, Utah really has a lock on some of the most beautiful scenery in America, and I know. Look, actually, who could say? I drove across the country this summer, and every state has its amazing merits, and it's just beautiful place. But Utah, like I even in Salt Lake, looking around. Not even in Salt Lake, but in Salt Lake, the first time I went, I was like, " Oh my god, I've never." I didn't realize it was surrounded by such a beautiful mountain.
@@ -566,7 +566,7 @@ A lot of Ticket to Ride.
 I played a lot of Ticket to Ride. A train board game. So
 
 [00:17:38] Norm:  
-you skipped over GDT.
+You skipped over GDT.
 
 [00:17:39] Will:  
 Yeah.
@@ -575,7 +575,7 @@ Yeah.
 Oh, sorry. Yes,
 
 [00:17:42] Norm:  
-and I know you're. You did a collaboration with him there, but how was he? You guys talked about the show, visiting.
+And I know you're. You did a collaboration with him there, but how was he? You guys talked about the show, visiting.
 
 [00:17:47] Adam:  
 No, we so we were working on a. I'm not sure how much I can say about this project right yet. It's going to it's tested. It's going to benefit from this interview that we did. We talked about movies as viewers, as lovers of movies. We also talked about a bunch of Guillermo's favorite movies, and I watched in preparation. I had the list ahead of time. I watched a bunch of his favorite movies, and man it's a really amazing film education to watch movies like Vampire and The Spirit of the Beehive.
@@ -644,7 +644,7 @@ That is a really, really excellent question. Wow, it was. They all fell into thi
 Yeah,
 
 [00:21:16] Adam:  
-you know, it was lovely to hear one an encomium of you know one of the greatest filmmakers from another one.
+You know, it was lovely to hear one an encomium of you know one of the greatest filmmakers from another one.
 
 [00:21:23] Norm:  
 You've interviewed filmmakers from Coppola to Guillermo, who's a friend. Is there a filmmaker you haven't interviewed that you like? Who's your dream interview?
@@ -704,7 +704,7 @@ Guillermo and I spent a lot of time talking about Brazil and time bandits.
 I was going to say,
 
 [00:23:08] Adam:  
-and Brazil specifically, as just it's so important, and we've talked about it. We watched the whole podcast,
+And Brazil specifically, as just it's so important, and we've talked about it. We watched the whole podcast,
 
 [00:23:15] Will:  
 Right.
@@ -716,16 +716,16 @@ The thing that I found because I find myself talking to people who are in the cr
 Yeah
 
 [00:23:39] Will:  
-like the face shields in Brazil
+Like the face shields in Brazil
 
 [00:23:42] Adam:  
 Right
 
 [00:23:42] Will:  
-and like it was a concept I spent six minutes trying to describe and I was just like no it's like the things in Brazil with the lenticular and he was like oh yeah totally yeah I know exactly what you're talking about I'm like oh Jesus everybody yeah so it's a universal that's where I would
+And like it was a concept I spent six minutes trying to describe and I was just like no it's like the things in Brazil with the lenticular and he was like oh yeah totally yeah I know exactly what you're talking about I'm like oh Jesus everybody yeah so it's a universal that's where I would
 
 [00:23:56] Adam:  
-say and then time bandits
+Say and then time bandits
 
 [00:23:58] Will:  
 I've never seen time bandits which I know makes me a bad person
@@ -737,13 +737,13 @@ It does not make you a bad person I am never going to be someone who shames anyb
 Yes
 
 [00:24:08] Adam:  
-as I was of Julia when it turned out when we first met that she hadn't seen the thing oh now I am jealous that you get to see time bandits for the first time because it is ostensibly a children's movie. It is incredibly dark, incredibly subversive, super playful. It's tragic. As Guillermo had this great quote of the interview, he's like, " God doesn't care, he's up there making avocados." All right. And * Time Bandits* is really, really important to me as a seminal film. And it one of the things I realized in talking to Guillermo about it was because I saw it with my father, and my father took it really seriously.
+As I was of Julia when it turned out when we first met that she hadn't seen the thing oh now I am jealous that you get to see time bandits for the first time because it is ostensibly a children's movie. It is incredibly dark, incredibly subversive, super playful. It's tragic. As Guillermo had this great quote of the interview, he's like, " God doesn't care, he's up there making avocados." All right. And * Time Bandits* is really, really important to me as a seminal film. And it one of the things I realized in talking to Guillermo about it was because I saw it with my father, and my father took it really seriously.
 
 [00:24:55] Will:  
 I can see that,
 
 [00:24:55] Adam:  
-and that was important to me at that age. That my that this movie that I thought was for me was my dad was like, " Oh man, that ending was intense and hilarious and really black humor." And he's right. And it was the first time I got that deep insight into what black humor really was.
+And that was important to me at that age. That my that this movie that I thought was for me was my dad was like, " Oh man, that ending was intense and hilarious and really black humor." And he's right. And it was the first time I got that deep insight into what black humor really was.
 
 [00:25:12] Will:  
 I can totally see. Like, yes, I can totally I totally understand that.
@@ -752,13 +752,13 @@ I can totally see. Like, yes, I can totally I totally understand that.
 So that was it. It was an amazing trip. It was lovely, Mrs. Don't try this, Julia. My wife, of course, met me in DC. We had that amazing day touring around, and then the party, and then she flew back home. So I had two countries, three cities, six days. Got home on Sunday,
 
 [00:25:35] Norm:  
-and then we went to see the Lion King.
+And then we went to see the Lion King.
 
 [00:25:37] Adam:  
 And then we went to see the Lion King
 
 [00:25:38] Norm:  
-from theatrical films of the flair from theatrical the actual theater.
+From theatrical films of the flair from theatrical the actual theater.
 
 [00:25:42] Adam:  
 Yes,
@@ -782,13 +782,13 @@ We went and saw the stage play of the Lion King here at the SHN Orpheum Theater 
 Yes, yes,
 
 [00:25:56] Adam:  
-and it's beautiful.
+And it's beautiful.
 
 [00:25:57] Norm:  
 Oh, yeah,
 
 [00:25:58] Adam:  
-it's
+It's
 
 [00:25:59] Will:  
 You know what they've been doing that they've been doing it for 20 years,
@@ -800,7 +800,7 @@ You know what they've been doing that they've been doing it for 20 years,
 Wow, yeah,
 
 [00:26:02] Adam:  
-and you know what? The hype is totally justified. It's gorgeous and very moving and very beautiful, and it's just an incredible cast. Hey, if any members of the cast of Lion King is listening, my hat is off to you guys. That is an exhaust. That must be. A exhausting show to put on. You when you walk backstage and you see that all the like hundreds of costumes and prop pieces are all hanging the rafters and they're all moving up and down during the show as they move them out. Huge sets are actually in multiple pieces on either side of the stage and they're put together in the middle of dance routines.
+And you know what? The hype is totally justified. It's gorgeous and very moving and very beautiful, and it's just an incredible cast. Hey, if any members of the cast of Lion King is listening, my hat is off to you guys. That is an exhaust. That must be. A exhausting show to put on. You when you walk backstage and you see that all the like hundreds of costumes and prop pieces are all hanging the rafters and they're all moving up and down during the show as they move them out. Huge sets are actually in multiple pieces on either side of the stage and they're put together in the middle of dance routines.
 
 [00:26:35] Will:  
 Do they do? I mean, I assume the costumes, like when they have a giraffe or an elephant or something on, it's like a giant puppet. It's a puppetry.
@@ -812,7 +812,7 @@ So puppetry was the focus, the crux of the piece that we did, which will be comi
 No, there's never as much backstage as you would expect there to be backstage. No,
 
 [00:27:01] Adam:  
-actually, some theaters have tons of it. Some every theater is totally different. When you when we take our show around, when we'll take Brain Candy around, some theaters will have tons of crossover, big fat wings. Others will have nothing at all.
+Actually, some theaters have tons of it. Some every theater is totally different. When you when we take our show around, when we'll take Brain Candy around, some theaters will have tons of crossover, big fat wings. Others will have nothing at all.
 
 [00:27:13] Will:  
 I mean, I guess the place that Norman and I went - the Civic Coliseum in Bakersfield - they just opened up the trucks there.
@@ -821,7 +821,7 @@ I mean, I guess the place that Norman and I went - the Civic Coliseum in Bakersf
 You went to the biggest one there is. That is my - that's my favorite because the buses pull in right behind the stage. Yeah, we were
 
 [00:27:26] Will:  
-indoors. We drove away. We rolled in, and I texted you, " Is like, hey, where should we meet?" You were like, " Just come up to the loading dock. You'll see." And there were four, three 18 wheelers and two buses parked there. It was amazing.
+Indoors. We drove away. We rolled in, and I texted you, " Is like, hey, where should we meet?" You were like, " Just come up to the loading dock. You'll see." And there were four, three 18 wheelers and two buses parked there. It was amazing.
 
 [00:27:36] Adam:  
 Two 18 wheelers.
@@ -845,7 +845,7 @@ Yes.
 Jesus. So
 
 [00:27:43] Will:  
-you made Jamie park his bus way outside in the back, though.
+You made Jamie park his bus way outside in the back, though.
 
 [00:27:47] Adam:  
 Yeah, I did.
@@ -872,7 +872,7 @@ Timon
 Who's Timon and who's Pumbaa?
 
 [00:27:58] Norm:  
-the Lion King. Pumbaa, the Pumbaa.
+The Lion King. Pumbaa, the Pumbaa.
 
 [00:28:00] Adam:  
 Gotcha, gotcha.
@@ -899,7 +899,7 @@ And you went to the Midwest for Thanksgiving, so that
 Oh, wow,
 
 [00:28:25] Norm:  
-that takes care of my traveling. I'm doing two LA trips this week.
+That takes care of my traveling. I'm doing two LA trips this week.
 
 [00:28:28] Adam:  
 Whoa,
@@ -956,7 +956,7 @@ We fly.
 Okay,
 
 [00:29:21] Adam:  
-we fly.
+We fly.
 
 [00:29:21] Will:  
 It's a good drive.
@@ -974,7 +974,7 @@ That's not the. That doesn't bother me as much as just like it's a. You lose two
 Yeah, yeah. I mean,
 
 [00:29:39] Adam:  
-we're flying.
+We're flying.
 
 [00:29:39] Will:  
 Flying is the right choice.
@@ -1001,7 +1001,7 @@ At least. At least you have the special seat, and the you'll get to the boarding
 For, yes, for a little while,
 
 [00:30:14] Will:  
-for at least one more year.
+For at least one more year.
 
 [00:30:14] Adam:  
 Exactly.
@@ -1016,7 +1016,7 @@ A drone in the trunk
 That does make the drive.
 
 [00:30:19] Adam:  
-for chasing the dog or finding the dog when she gets away.
+For chasing the dog or finding the dog when she gets away.
 
 [00:30:24] Norm:  
 For shooting beautiful video on a road trip.
@@ -1103,13 +1103,13 @@ I would love to do another show next week.
 Yeah,
 
 [00:31:57] Norm:  
-you're
+You're
 
 [00:31:59] Will:  
-around. I'm around. Yeah, let's do one more. We'll do one more at the end of the year,
+Around. I'm around. Yeah, let's do one more. We'll do one more at the end of the year,
 
 [00:32:02] Norm:  
-and then we'll take the week between. I'll pull up an old episode of classic.
+And then we'll take the week between. I'll pull up an old episode of classic.
 
 [00:32:06] Adam:  
 There we go.
@@ -1127,13 +1127,13 @@ No, no. Sometimes you can set like you know a dollar limit, like you know at lea
 What
 
 [00:32:45] Norm:  
-bloodbath?
+Bloodbath?
 
 [00:32:45] Will:  
 God, I can only imagine
 
 [00:32:48] Adam:  
-people bidding or trading
+People bidding or trading
 
 [00:32:49] Norm:  
 Trading, stealing, trading.
@@ -1154,7 +1154,7 @@ What?
 That's the Simpsons joke. Homer buys Marge a bowling ball
 
 [00:33:34] Will:  
-for Christmas.
+For Christmas.
 
 [00:33:34] Norm:  
 For Christmas, that's reads Homer.
@@ -1190,7 +1190,7 @@ This year, she's like ready to go. Wakes up every morning. We have the little th
 Oh, the advent calendar
 
 [00:34:03] Will:  
-that she's moved through. Yeah, it's really like I don't I have not gotten excited about Christmas like this in a really long time.
+That she's moved through. Yeah, it's really like I don't I have not gotten excited about Christmas like this in a really long time.
 
 [00:34:03] Norm:  
 That's so sweet.
@@ -1226,7 +1226,7 @@ I can look forward to that.
 I can't wait for you guys to see this.
 
 [00:34:43] Norm:  
-on the site. In addition to not this most recent visit to the White House, but previously when you went to the White House South by South Lawn event, some videos from there are also going to be popping up on the site this week. So a lot of content throughout the rest of the year, and I think we're going to kick off next year with some exciting stuff from our trip from to Australia.
+On the site. In addition to not this most recent visit to the White House, but previously when you went to the White House South by South Lawn event, some videos from there are also going to be popping up on the site this week. So a lot of content throughout the rest of the year, and I think we're going to kick off next year with some exciting stuff from our trip from to Australia.
 
 [00:35:02] Adam:  
 Yeah, we have so much. in the hopper.
@@ -1238,7 +1238,7 @@ You had to save it for Australian summer when you shot here, right?
 Exactly. That's how it
 
 [00:35:08] Will:  
-works. [unclear: The seasons align, right? / The season’s at the line, right?]
+Works. [unclear: The seasons align, right? / The season’s at the line, right?]
 
 [00:35:10] Adam:  
 You know that I found out that in Ecuador, summer and winter happen at the same time, but because the country straddles the equator,
@@ -1256,7 +1256,7 @@ But no summer.
 They have right, but they
 
 [00:35:25] Will:  
-does the toilet flush clockwise or counterclockwise, Adam? That's the question.
+Does the toilet flush clockwise or counterclockwise, Adam? That's the question.
 
 [00:35:29] Adam:  
 Oh, that was one we always wanted to do on MythBusters.
@@ -1298,7 +1298,7 @@ So you okay?
 And I wanted to do this
 
 [00:36:06] Will:  
-custom toilet. Yeah. Water still for two days.
+Custom toilet. Yeah. Water still for two days.
 
 [00:36:09] Adam:  
 Toilet. I don't know why you're obsessed with a toilet.
@@ -1307,7 +1307,7 @@ Toilet. I don't know why you're obsessed with a toilet.
 Like it has to look like a toilet at least. How many golf balls do you put in to make sure that it works? That's the question I
 
 [00:36:19] Adam:  
-have. All right, thank you guys.
+Have. All right, thank you guys.
 
 [00:36:21] Will:  
 Bye guys. Thanks for listening to the podcast.

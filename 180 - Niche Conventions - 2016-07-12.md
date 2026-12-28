@@ -101,7 +101,7 @@ from San Francisco to Fresno and back. Not only that, we could only leave one ti
 Whoa.
 
 [00:02:37] Adam:  
-which cost a total of $1,800.
+Which cost a total of $1,800.
 
 [00:03:13] Rebecca:  
 That's awesome.
@@ -125,7 +125,7 @@ How long was the flight?
 45 minutes by helicopter
 
 [00:03:27] Adam:  
-from here to Fresno.
+From here to Fresno.
 
 [00:03:28] Rebecca:  
 That's so cool.
@@ -140,7 +140,7 @@ Yeah,
 Yeah,
 
 [00:03:33] Adam:  
-like less than $2,000. That's totally reasonable way to get to Fresno.
+Like less than $2,000. That's totally reasonable way to get to Fresno.
 
 [00:03:36] Rebecca:  
 Oh my god, do you guys want to go to Fresno right now? Yeah, turn off the cameras. We're going to Fresno. That's awesome.
@@ -149,7 +149,7 @@ Oh my god, do you guys want to go to Fresno right now? Yeah, turn off the camera
 It was
 
 [00:03:44] Rebecca:  
-that's the most baller way to get to Fresno.
+That's the most baller way to get to Fresno.
 
 [00:03:46] Adam:  
 It was. It's literally the only distance and maybe state at which that distance and cost works out.
@@ -230,7 +230,7 @@ Oh no!
 Having eaten a pound of See's, a whole layer of the, she even like we found she had not only eaten a pound, but she'd managed to hide five pieces in two, in three couches
 
 [00:05:12] Norm:  
-for later.
+For later.
 
 [00:05:12] Rebecca:  
 For later. Was she okay?
@@ -302,13 +302,13 @@ Jon Ronson,
 Yes,
 
 [00:06:26] Adam:  
-your friend
+Your friend
 
 [00:06:29] Rebecca:  
-and yours,
+And yours,
 
 [00:06:29] Adam:  
-my acquaintance. Oh, he's one. I love him. I'm a huge fan of his.
+My acquaintance. Oh, he's one. I love him. I'm a huge fan of his.
 
 [00:06:33] Norm:  
 From This American Life
@@ -326,7 +326,7 @@ Public Shaming book. I can't remember what that one's called.
 So you've been shamed,
 
 [00:06:42] Adam:  
-and he did a wonderful doc called Stanley Kubrick's Boxes. Yes, he's amazing, and I'm a huge fan of his. And he's got an amazing interview on the Amy Schumer Show.
+And he did a wonderful doc called Stanley Kubrick's Boxes. Yes, he's amazing, and I'm a huge fan of his. And he's got an amazing interview on the Amy Schumer Show.
 
 [00:06:42] Rebecca:  
 Oh,
@@ -509,7 +509,7 @@ Wow.
 So I'd heard him talking about it, and I thought, I just don't see. I don't see that what he's saying makes a difference in what I'm doing,
 
 [00:11:51] Norm:  
-which is tough in the moment.
+Which is tough in the moment.
 
 [00:11:53] Adam:  
 It is.
@@ -524,10 +524,10 @@ I also didn’t want - look, I built this thing out in front of a crowd. Nobody 
 That's the difficult part. Acknowledging and recognizing that missing measurement is one thing, but if there was no way to change it, at least not in a day's time, I mean, one possibility would have been to take. A lot of it apart,
 
 [00:12:49] Adam:  
-and I was prepared to do that. So I was up from four a.m. to six a.m. that morning, running through various ways to change the geometry, and they got, as usually happens in my head, they went from very complicated and elegant, very complicated and fancy, to simple and dumb, and simple and dumb won the day,
+And I was prepared to do that. So I was up from four a.m. to six a.m. that morning, running through various ways to change the geometry, and they got, as usually happens in my head, they went from very complicated and elegant, very complicated and fancy, to simple and dumb, and simple and dumb won the day,
 
 [00:13:10] Rebecca:  
-as it usually does in engineering.
+As it usually does in engineering.
 
 [00:13:12] Adam:  
 As soon as I changed this geometry, the whole thing just started moving beautifully.
@@ -572,10 +572,10 @@ Well, and so you know what's funny is, is that you were, I'm sure you were wonde
 No, it's perfect. I was transported. The thing with MythBusters, the difference though, would be like if something really goes wrong, you shelf it, right? I mean,
 
 [00:15:03] Adam:  
-we have done that, yeah,
+We have done that, yeah,
 
 [00:15:05] Rebecca:  
-because you're not doing it in front of a crowd of people.
+Because you're not doing it in front of a crowd of people.
 
 [00:15:07] Adam:  
 It's true. So on MythBusters, if we had something go seriously wrong, like bamboo growing through a person as a torture method, oh, that took us a year to get it right.
@@ -587,7 +587,7 @@ Well, yeah, bamboo takes a while to grow.
 It takes a while to grow, and we figured out so many different ways to kill bamboo. We built greenhouses. There was three greenhouses in order to get this to work. So yeah, we would have shelved it and just gone back to it. Added another production day. Yeah,
 
 [00:15:32] Norm:  
-we weren't going to get another three days at the Exploratorium to build this thing.
+We weren't going to get another three days at the Exploratorium to build this thing.
 
 [00:15:35] Adam:  
 No, and it was really fun to have people watch.
@@ -605,7 +605,7 @@ That is cool, and it's good for the Exploratorium too.
 Totally
 
 [00:15:55] Rebecca:  
-driving traffic to an awesome place.
+Driving traffic to an awesome place.
 
 [00:16:00] Adam:  
 I love the Exploratorium. I mean, I love it specifically because that's why it was the only place to do something like that. Because the exhibits at the Exploratorium, separate from every other science museum, show the work of their creators in the exhibits, and I mean, they're not polished; they're hand hewn and clearly loved, and they have the patina of thousands of booger-filled children's hands on them.
@@ -671,16 +671,16 @@ Have you ever tried to not touch your face?
 Yeah,
 
 [00:17:47] Adam:  
-that's awful.
+That's awful.
 
 [00:17:47] Norm:  
 Studies have shown. Yeah,
 
 [00:17:48] Adam:  
-you're like rubbing it on a couch by the end of the day,
+You're like rubbing it on a couch by the end of the day,
 
 [00:17:50] Rebecca:  
-like a dog.
+Like a dog.
 
 [00:17:51] Adam:  
 It’s, yes, exactly.
@@ -776,7 +776,7 @@ So it's like DefCon and the one journalist at DefCon gets has to be outed.
 Right. No. Yeah, that would be hilarious. And maybe when we branch off on our own, we'll do that. We'll have like one
 
 [00:20:41] Adam:  
-bring a brave soul into the subject.
+Bring a brave soul into the subject.
 
 [00:20:44] Rebecca:  
 They're generally terrified of us.
@@ -845,7 +845,7 @@ Oh, honey.
 Given that they've,
 
 [00:22:28] Rebecca:  
-if I had a nickel for every dude who has been like, " She doesn’t even have a science degree. You guys don't listen to her."
+If I had a nickel for every dude who has been like, " She doesn’t even have a science degree. You guys don't listen to her."
 
 [00:22:38] Adam:  
 Oh man! Right, right, right. So I've experienced in one microcosm what you get constantly.
@@ -920,7 +920,7 @@ Yeah, yeah.
 There are sub. The RPF is the largest, but there is like Prop Summit. There's a Ghostbusters forum, R2D2 Builders Club, BB-8, C3PO,
 
 [00:24:58] Norm:  
-and Yahoo groups are like one of those original ones. This guy there who is in the Lost in Space group, and he made
+And Yahoo groups are like one of those original ones. This guy there who is in the Lost in Space group, and he made
 
 [00:25:03] Adam:  
 That’s probably been going since 1974.
@@ -965,10 +965,10 @@ Okay, let's back up.
 One one A is the you know
 
 [00:25:48] Adam:  
-this is what I love about prop collecting
+This is what I love about prop collecting
 
 [00:25:51] Norm:  
-is Ghostbusters two, and Sean -
+Is Ghostbusters two, and Sean -
 
 [00:25:55] Rebecca:  
 What are the key differences between the one and one A?
@@ -1022,7 +1022,7 @@ When I built my first Blade Runner blaster, I sold it on the web. I sold five of
 Wow,
 
 [00:27:00] Rebecca:  
-that's awesome!
+That's awesome!
 
 [00:27:01] Adam:  
 Yeah,
@@ -1061,7 +1061,7 @@ Some of the most vigorous research happens between the first trailer,
 Right,
 
 [00:27:37] Adam:  
-and the film coming out because a lot of RPFers set as their goal the movie premiere to have a complete costume.
+And the film coming out because a lot of RPFers set as their goal the movie premiere to have a complete costume.
 
 [00:27:44] Rebecca:  
 Right. Yeah.
@@ -1211,7 +1211,7 @@ Ah, oh gosh. Well, there is Comic Con
 Right
 
 [00:30:32] Rebecca:  
-coming up.
+Coming up.
 
 [00:30:37] Adam:  
 I am very excited.
@@ -1226,7 +1226,7 @@ Yes, you have never been to Comic Con.
 I haven't,
 
 [00:30:41] Adam:  
-which is weird because in my memory palace, I have us hanging out there at least several times.
+Which is weird because in my memory palace, I have us hanging out there at least several times.
 
 [00:30:46] Rebecca:  
 That was my ghost. That was my spirit. But yeah, I've actually never been. I wanted to go last year because I only just moved to California, which makes it a little easier to go. And last year, I got so sick at Skepticon that I couldn't crawl out of bed.
@@ -1274,10 +1274,10 @@ Nope.
 They were just all their phones
 
 [00:32:01] Rebecca:  
-catching them Pokemon,
+Catching them Pokemon,
 
 [00:32:02] Norm:  
-catching those Pokemon.
+Catching those Pokemon.
 
 [00:32:03] Adam:  
 It's Pokemon Go. Well, this week have more active users than Twitter.
@@ -1289,7 +1289,7 @@ Yes, yeah,
 That's like two weeks
 
 [00:32:08] Rebecca:  
-and for good reason because
+And for good reason because
 
 [00:32:10] Adam:  
 and it's not even internationally released yet.
@@ -1325,7 +1325,7 @@ Those guys deserve. They deserve to take those phones. Like that was a brilliant
 Oh.
 
 [00:32:34] Rebecca:  
-and they should get some sort of scholarship or something. Like get these guys off the street.
+And they should get some sort of scholarship or something. Like get these guys off the street.
 
 [00:33:01] Adam:  
 Scholarship to the School of Hard Knocks. Clearly,
@@ -1346,7 +1346,7 @@ And Rebecca, when you've collected all the Pokemon,
 Mm-hmm.
 
 [00:33:21] Norm:  
-bird watching will be waiting.
+Bird watching will be waiting.
 
 [00:33:25] Rebecca:  
 Oh dear,
@@ -1358,7 +1358,7 @@ What?
 No,
 
 [00:33:26] Norm:  
-bird watching will be waiting.
+Bird watching will be waiting.
 
 [00:33:27] Adam:  
 What's bird watching?
@@ -1367,13 +1367,13 @@ What's bird watching?
 Unless
 
 [00:33:28] Norm:  
-the act, the activity,
+The act, the activity,
 
 [00:33:30] Adam:  
 The act of actual bird watching.
 
 [00:33:31] Norm:  
-bird watching will be waiting for you with open arms.
+Bird watching will be waiting for you with open arms.
 
 [00:33:34] Rebecca:  
 It's an augmented reality game where you go into the forest and look for a bird.
@@ -1445,7 +1445,7 @@ I'm in on it. It's like totally wonderful, obsessive dive into Apollo hardware.
 Nice,
 
 [00:34:50] Adam:  
-goodness.
+Goodness.
 
 [00:34:51] Norm:  
 All right, we'll see you next week. Thanks Rebecca for joining us.

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:05] Adam:  
 Good morning, gentlemen.
@@ -224,10 +224,10 @@ You've had a project going for, let's say, the better part of this year, maybe a
 It's, yeah, I decided that drawers are terrible
 
 [00:07:44] Will:  
-for
+For
 
 [00:07:44] Norm:  
-storage.
+Storage.
 
 [00:07:45] Adam:  
 They’re, it's terrible for storage. Unless you have dedicated a drawer like there are. If you go into a standard racing support trailer. The drawers in those toolboxes have been laser cut to fit every tool that they go in. Those are great drawers. That's what drawers are great for. But drawers, as like the drawer full of pliers, that's where your favorite pair of pliers will go to die because it'll get shoved to the back underneath a thing you won't see it. And I've lost so many tools that are still in my shop because of drawers.
@@ -239,7 +239,7 @@ This is the thing. Like I wish I was the kind of cleanly organized person that w
 Yeah. Look, I've had companies. I guess a couple of years ago, I had a company that made custom laser inserts for drawers. Offer me a full set, but my problem is, is my shop isn't a static. Again, going back to a racing car support trailer is a static toolbox. That is, they know all the tools they need to rebuild an engine in 45 minutes, and they have them. I have a shop where you know I may pick up another pair of crimpers, and if I laser cut all my drawers, well, that crimper becomes a white elephant for me. So I need dynamic storage, but drawers turns out to be my least favorite type of dynamic storage
 
 [00:09:16] Norm:  
-because they're not ideal for the tool. They're made for every tool, not for individual tools.
+Because they're not ideal for the tool. They're made for every tool, not for individual tools.
 
 [00:09:22] Adam:  
 Right. Right. Now another approach is I visited Mark Fuller's shop, Wet. Mark is the guy that was an Imagineer and designed the Bellagio fountains.
@@ -398,7 +398,7 @@ Seven deci, decimeters.
 I’m very happy with this stand. I pre-buy. One of my techniques in this shop. I like. I mean, I like everything on rollers, which I know Frank Frank Ippolito has
 
 [00:15:15] Will:  
-makes him crazy.
+Makes him crazy.
 
 [00:15:15] Adam:  
 Has enjoyed, but he's done it in his shop.
@@ -506,7 +506,7 @@ Right? But they have a ton of little drawers in them, and you've built a couple 
 Yes, I have one for electronics. I took all my electronics and was able to put them in one of those. Now, these airplane food containers. Here's the thing: they're on great casters. They lock as they need to on the airplane. They're awesome, and $250 is a total deal. But here's what you need to know: the drawers suck
 
 [00:19:37] Will:  
-because they're just aluminum, so they don't have slides.
+Because they're just aluminum, so they don't have slides.
 
 [00:19:38] Adam:  
 They’re just aluminum, and they're on phenolic sliders, and they're not meant to take a ton of weight. So I had them for a while holding stock, like brass stock and aluminum stock, and the drawers just they hate that amount of weight.
@@ -614,7 +614,7 @@ Oh, really?
 Three years ago, and then when my shop assistants were getting were emptying out the tool drawers, they found it in the back of a goddamn drawer. Yes,
 
 [00:24:21] Will:  
-black hole. Point made.
+Black hole. Point made.
 
 [00:24:22] Adam:  
 Yes,
@@ -629,7 +629,7 @@ Are you going to redo the? Are you like? Do you feel like this is the final desi
 On the rolling stack?
 
 [00:24:31] Will:  
-on the rolling stack?
+On the rolling stack?
 
 [00:24:32] Adam:  
 No, I think it's pretty good. I think it's pretty good. I think that I may I've got I bought a drawer sorter for my sockets, and that is my favorite drawer in this shop because they're all there. I can see when one's missing. It's all in front of me. I don't have one for my ratchet box end wrenches. And I need a couple of drawers for that, so that's the next stage: is to get those all fully organized. And I've got some gaps because I work in five different locations, and some of them have gotten lost. So now it's time to take the existing tool stacks I have and laser cut the interiors because I'm not going to. Once I have a full set of ratcheting box end wrenches, I don't need anymore. There's not that. That will be a complete collection.
@@ -701,7 +701,7 @@ Yeah. Those those the world is secure. Well, there's a whole we could talk about
 Suffice to say, no elevator is safe
 
 [00:27:29] Norm:  
-from it.
+From it.
 
 [00:27:30] Will:  
 You can open an Otis. You can open a.

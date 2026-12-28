@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:00:33] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:34] Will:  
 Hey guys, how are you all doing this lovely Tuesday morning?
@@ -20,7 +20,7 @@ Hey guys, how are you all doing this lovely Tuesday morning?
 Doing really good. Doing really good. Yeah. Having A productive week. A lot of planning and plotting. in the cave this week,
 
 [00:00:43] Will:  
-that's good.
+That's good.
 
 [00:00:44] Adam:  
 Projects that hopefully will be announced soon.
@@ -35,7 +35,7 @@ Well, yeah, we're working on some. It's always about organizing here.
 You don't say, but I look around and everything's on a shelf. It's everything is its place. There's a place for everything,
 
 [00:01:00] Adam:  
-but there isn't a place for everything. But we are constantly working towards that.
+But there isn't a place for everything. But we are constantly working towards that.
 
 [00:01:06] Will:  
 I, you know what you should start doing here, and it's probably too late for this space. But if you ever move, you should take a picture maybe every Friday or the last day of every month, just the same way. Frame it, do a 360 or something, and then like build a time lapse of that over. Interesting. Because the evolution of this space in the just seven six years that Norm and I have been coming here is astounding.
@@ -71,7 +71,7 @@ I got sick over the weekend, and it gave me an opportunity to catch up on a lot 
 Yeah, it's really good
 
 [00:02:17] Norm:  
-already.
+Already.
 
 [00:02:18] Adam:  
 We'll talk about it next week.
@@ -98,7 +98,7 @@ I think everything is earned, is what I would say.
 Yeah,
 
 [00:03:01] Adam:  
-fascinating.
+Fascinating.
 
 [00:03:01] Unknown speaker (Norm or Will):  
 Yeah,
@@ -116,7 +116,7 @@ Okay.
 But something that we have haven't really talked about in the podcast, and we're not a political podcast, but you know there are things going on in the world right now that actually kind of tangentially affect us. You posted something on Twitter the other day, reposted someone's a build of someone that someone did, you know, of a prop replica, and people got
 
 [00:03:43] Adam:  
-activated.
+Activated.
 
 [00:03:44] Norm:  
 Yes, yeah, I didn't want to say up in arms about it.
@@ -152,7 +152,7 @@ No, no, I’m turning myself down. No, you’re turning me down.
 Okay, sorry, I couldn’t tell which one’s
 
 [00:04:19] Unknown speaker (Adam or Will):  
-zero.
+Zero.
 
 [00:04:19] Adam:  
 That's okay. One, two.
@@ -182,7 +182,7 @@ Yes, this is literally a life and death issue, and I recognize that the passion 
 Yeah,
 
 [00:05:19] Adam:  
-they are incredible teachers.
+They are incredible teachers.
 
 [00:05:37] Norm:  
 But what about like for hobbyists, right? And when we share, when someone does a build of a you know a fan build of a space gun that from a video game, or you know even if it's not a space gun, right? And they are putting something together that is a prop replica. Hmm. And is it okay to celebrate that?
@@ -191,7 +191,7 @@ But what about like for hobbyists, right? And when we share, when someone does a
 The
 
 [00:05:59] Norm:  
-right now, and can we draw a line difference between making something that is Celebrating the act of making.
+Right now, and can we draw a line difference between making something that is Celebrating the act of making.
 
 [00:06:05] Adam:  
 You're asking a question about whether we can look at this in a black and white way, and I don't think we can. I don't think that's. I don't think that's reasonable. That's culture. I look. I you know. I had a girlfriend a long time ago who was mad that my sculpture and my art delved into like fantasy firearms. She thought that was violent and upsetting, and the world didn't need any more of that. And this was 35 years ago, 30 years ago, and my response back then was, " You presuppose that I have a choice. It's not like I don't have a choice. Of course I have a choice, but I'm also responding to my culture. I'm a child of you know. I've grew up in this culture. I'm responding to it and conversing with it. That's why I make the things that I do. That's very specifically what it means to be a person, as far as I'm concerned. So, I fully appreciate that when I retweet something and someone says, " Yo, it is too soon to be looking at something like that this week," and my response is. You're totally right. I get it. It doesn't mean that I'm going to stop doing the stuff that I'm doing, and I appreciate that emotional response. But that's different than advocating for some of the positions that have been advocated this week of like we need to put more guns in the schools. This is, you know,
@@ -233,7 +233,7 @@ Look, Jim, I think that there's also something that's compelling to. It tends to
 With an aesthetic appreciation,
 
 [00:09:47] Adam:  
-right? And it so it anchors in a completely alternate reality, which is the Blade Runner reality, which is one obviously that we're deeply inculcated with. But we did a Blade Runner build this week as a one-day build, and we're going to hold it back for a while because it's not time to post that up on Tested. So we're making that decision, I think, reasonably and rightfully to like, man, let's say, let’s not let's not make this what Tested's all about this month.
+Right? And it so it anchors in a completely alternate reality, which is the Blade Runner reality, which is one obviously that we're deeply inculcated with. But we did a Blade Runner build this week as a one-day build, and we're going to hold it back for a while because it's not time to post that up on Tested. So we're making that decision, I think, reasonably and rightfully to like, man, let's say, let’s not let's not make this what Tested's all about this month.
 
 [00:10:12] Will:  
 I mean, it's nice to not draw the line in the sand on something that is going to be inflammatory for no reason.
@@ -260,7 +260,7 @@ We just had earthquake ones.
 We didn't have. We just had fire. We had fires and tornadoes where I grew up, and like the thought of what that does to your psyche when you start out at five years old and they're telling you to all sit in the closet and be really quiet and have a good time, versus when these kids are 18 years old and they realize why they were 15 years old and they realize why they've been hiding in closets their entire life. Like I understand why they're angry. That like I would be angry. I I'm angry knowing about it now and that I didn't know about it before. And like I grew up with guns. I grew up in the south. I got a 410 when I turned 10 years old, probably. And grew up shooting skeet every weekend and shooting rifles when we went to the range and all that. And guns are fun. It's fun, fun to go out and it's a it is a skill that you can get proficient at. It's very satisfying, and you know they're fun tools. I went to the desert with a friend of mine one time in Arizona, and we shot assault rifles, and I was shocked. Yeah, I'd never been exposed. I'd been exposed to semi-automatic shotguns, which is a little different because you get like five rounds, but a semi-automatic assault rifle with a 20-round clip magazine. Sorry, sorry, gun people. Like, there's the reason you have that is because you like to collect guns, not because you need need it for hunting. You don't need to be able to shoot 20 rounds, reload in three seconds, and shoot another 20 rounds
 
 [00:12:42] Adam:  
-when you're going after a deer.
+When you're going after a deer.
 
 [00:12:43] Will:  
 Yeah, if you need 40 rounds to kill a deer, you're probably you probably shouldn't be hunting.
@@ -272,13 +272,13 @@ That's counteractive to the skill required.
 Yeah, I mean, look,
 
 [00:12:54] Norm:  
-when the Olympics are going, we talk about the biath the was it the when they ski and shoot the
+When the Olympics are going, we talk about the biath the was it the when they ski and shoot the
 
 [00:12:54] Will:  
-biathlon
+Biathlon
 
 [00:12:54] Norm:  
-the biathlon as being an amazing sport.
+The biathlon as being an amazing sport.
 
 [00:13:02] Will:  
 Yeah.
@@ -323,7 +323,7 @@ Yeah.
 In this week's podcast,
 
 [00:16:18] Will:  
-we’re not the people to do that.
+We’re not the people to do that.
 
 [00:16:18] Adam:  
 No, but I think it's important to just like bring up the fact that we're debating this with each other. We're debating it with ourselves, and we're debating this as a content producer.
@@ -341,7 +341,7 @@ Yeah.
 and they think less of me for this. That's fine. They totally, you know, that that is. There are people who invent everything out of whole cloth, and I like my hats off to them. This is part of how this is how I breathe in my culture, and I am agnostic as to how someone comes to making. And again, remember when I say making, we mean everything: we mean storytelling, we mean filmmaking, we mean recording, Music.
 
 [00:17:14] Will:  
-programming, 3D art, programming, yeah, sewing the whole thing.
+Programming, 3D art, programming, yeah, sewing the whole thing.
 
 [00:17:17] Adam:  
 So, so I don't care how someone gets interested in the need to make something. I think the act in and of itself is an affirm is a life affirming one, and a culture affirming one. And I think it makes you a critical thinker. I think of gateway drug. I think making is a gateway drug to critical thinking.
@@ -359,7 +359,7 @@ It is an incredible piece of design that was born of the objects that it's creat
 Yeah,
 
 [00:18:50] Will:  
-and she's like, " This is this is I don't I would not like to watch this, Dad."
+And she's like, " This is this is I don't I would not like to watch this, Dad."
 
 [00:18:50] Unknown speaker:  
 Oh. Oh.
@@ -518,7 +518,7 @@ Yeah,
 Yeah, and like there's a second episode about tacos, and the thing that I love the show so much. I've binged it all, and it's one of those shows that after you watch it, I wish I could buy like the Criterion Edition box set of the show
 
 [00:22:30] Will:  
-with all the supplemental materials.
+With all the supplemental materials.
 
 [00:22:32] Norm:  
 This is an important show.
@@ -575,7 +575,7 @@ Growing up and how he brought his family's food to schools, and that's not the f
 Right,
 
 [00:24:32] Norm:  
-you wanted the you wanted what everyone else had.
+You wanted the you wanted what everyone else had.
 
 [00:24:33] Will:  
 That was good marketing.
@@ -584,10 +584,10 @@ That was good marketing.
 Exactly, and it's funny because it's all spun around now because it's that quote unquote street food and the food trucks now that's become very hip and
 
 [00:24:43] Adam:  
-to want the authentic experience,
+To want the authentic experience,
 
 [00:24:44] Norm:  
-right? But what and authenticity is a huge thing. What does it mean to be authentic?
+Right? But what and authenticity is a huge thing. What does it mean to be authentic?
 
 [00:24:47] Will:  
 Well, orange chicken is the most authentic Chinese food I've ever had, right?
@@ -599,7 +599,7 @@ And fortune cookies.
 Well,
 
 [00:24:51] Adam:  
-it's just as I was saying that down in Australia and New Zealand, where the Asian food tastes totally different. There are all sorts of different tastes. Their proximity to Asia. I mean, they have a much wider variety of Asian tastes. Even like, I didn't know Northern Chinese food was a specific subset, and had a radically different meal than I've ever had.
+It's just as I was saying that down in Australia and New Zealand, where the Asian food tastes totally different. There are all sorts of different tastes. Their proximity to Asia. I mean, they have a much wider variety of Asian tastes. Even like, I didn't know Northern Chinese food was a specific subset, and had a radically different meal than I've ever had.
 
 [00:25:13] Norm:  
 Oh, right! Like, you know, that country is - it's like a continent. Every province is as big as a country in Europe.
@@ -656,13 +656,13 @@ The soba monk.
 Did we tell you about our David Chang story? Will and I,
 
 [00:27:19] Will:  
-when I when
+When I when
 
 [00:27:20] Norm:  
-when we took David Chang and
+When we took David Chang and
 
 [00:27:20] Adam:  
-to a terrible restaurant,
+To a terrible restaurant,
 
 [00:27:22] Will:  
 There's a problem with Yelp.
@@ -695,7 +695,7 @@ It's a quantity. It's a calories per dollar evaluation.
 So to set it up, this is an old tested video, but we at one point were able to bring David Chang along with Traci Chan to Houston to NASA, and
 
 [00:27:55] Will:  
-there was, we got to eat food from outer space. It wasn't from outer space, but we got to eat the food they eat in outer space.
+There was, we got to eat food from outer space. It wasn't from outer space, but we got to eat the food they eat in outer space.
 
 [00:28:00] Norm:  
 And I think you were unavailable, Adam. So we went and we picked up. Dave and one of his chefs from the airport.
@@ -713,7 +713,7 @@ But where Johnson Space Center is, it's a little bit of a food desert because it
 Yeah,
 
 [00:28:17] Will:  
-away from.
+Away from.
 
 [00:28:22] Norm:  
 And I'm not sure if it was Yelp or if it was recommendation from one of our friends, but we were looking for a barbecue place. It's like, what's a great barbecue place? We have to.
@@ -749,7 +749,7 @@ Nobody ate anything. The only thing anybody ate was the peach cobbler, which was
 Listen,
 
 [00:29:00] Will:  
-peach cobbler.
+Peach cobbler.
 
 [00:29:01] Adam:  
 Most people who end up eating with a chef of Traci or Dave's caliber ends up wondering, was I able to contribute to Dave's overall enjoyment of food?
@@ -764,13 +764,13 @@ Here's the thing: they live their lives not knowing, but you know definitively.
 Yes,
 
 [00:29:19] Adam:  
-you did not.
+You did not.
 
 [00:29:20] Will:  
 No, no,
 
 [00:29:21] Adam:  
-is a place of comfort, and you should take comfort in that.
+Is a place of comfort, and you should take comfort in that.
 
 [00:29:24] Will:  
 Not only that, we know because he said this is one of the worst meals I've ever eaten.
@@ -788,7 +788,7 @@ He's an adventurous eater
 Never forget.
 
 [00:29:36] Adam:  
-who will try anything, and you gave him one of the shittiest food experiences he's had. I would consider that a badge of honor.
+Who will try anything, and you gave him one of the shittiest food experiences he's had. I would consider that a badge of honor.
 
 [00:29:43] Will:  
 Look, if nothing else, we got a lovely story out of it. Exactly.
@@ -815,7 +815,7 @@ Firearms expert, sure, but that doesn't mean that I am qualified to talk about h
 The CDC needs to be allowed to study gun violence,
 
 [00:30:32] Adam:  
-exactly.
+Exactly.
 
 [00:30:32] Will:  
 And let's really have a like. If we can't quantify semi-automatic assault rifles in an easy way, then we need to talk about what makes them semi-automatic assault rifles, and just talk about you know dialing that. Back.
@@ -827,7 +827,7 @@ I totally agree. And so, listen, if you're getting activated by us talking about
 Yeah,
 
 [00:30:58] Adam:  
-because that's not going to carry this debate any further. We're all agreed we want children to stop dying.
+Because that's not going to carry this debate any further. We're all agreed we want children to stop dying.
 
 [00:31:05] Will:  
 Like the thing is, I'm sitting here with a five year old that's going into kindergarten in the fall. I am already dreading the conversation that's going to come with. Hey, we had to go hide in the closet in my classroom today.
@@ -851,16 +851,16 @@ The sorry, the last thing I will say that I really somebody tweeted. You know wh
 I mean, just the moment when Marco Rubio stood up and said, " Look, it's really difficult to to identify assault rifles." There are 2,000, 3,000 on the market, and we blah blah blah blah blah, and
 
 [00:31:57] Adam:  
-and the crowd went, Nuts.
+And the crowd went, Nuts.
 
 [00:31:58] Will:  
-the crowd was like, yeah, that's fine, ban them all,
+The crowd was like, yeah, that's fine, ban them all,
 
 [00:32:00] Adam:  
 and Rubio had misread the crowd, and I watched that professional politician that he is realize that he had misjudged, and I actually loved that he just said, fair enough yeah,
 
 [00:32:11] Will:  
-what else can you do?
+What else can you do?
 
 [00:32:12] Adam:  
 What there is nothing else you could do. Talk honestly to the bloody situation.

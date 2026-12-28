@@ -89,13 +89,13 @@ Yeah,
 Yeah. So there is a video on Tested about it,
 
 [00:02:17] Adam:  
-but you speak Chinese,
+But you speak Chinese,
 
 [00:02:18] Simone:  
-ish. Yeah,
+Ish. Yeah,
 
 [00:02:19] Adam:  
-you spent time living there.
+You spent time living there.
 
 [00:02:21] Simone:  
 I yeah, I've lived in China for one and a half years. I speak Mandarin Chinese, but in Shenzhen they speak Cantonese. But some people, yeah, most people can get around on Mandarin as well. But I visited the electronics market there, and a lot of like different hardware startups in Shenzhen. There is a lot of fun stuff going on there, but the electronics market was just like I don't know. It was there was so much stuff.
@@ -155,7 +155,7 @@ Oh, totally.
 You order online, and they go and fill the basket, mail it out,
 
 [00:04:40] Simone:  
-and also like people just being guides there because it is a very. I mean, if you have like a set list,
+And also like people just being guides there because it is a very. I mean, if you have like a set list,
 
 [00:04:45] [unclear speaker]:  
 You need a guide.
@@ -236,7 +236,7 @@ Adam.
 That was a perfect segue. Oh,
 
 [00:06:48] Simone:  
-perfect segue, because Norm and Adam were mocking me for not having seen Blade Runner.
+Perfect segue, because Norm and Adam were mocking me for not having seen Blade Runner.
 
 [00:06:52] Unknown speaker (Adam or Norm):  
 No.
@@ -266,10 +266,10 @@ I know. I know. So I'm never going to shame anybody for not having seen somethin
 We were not mocking. I think we were very excited at the prospect of being able to
 
 [00:07:31] Simone:  
-educate,
+Educate,
 
 [00:07:31] Norm:  
-of like introduce and learning also.
+Of like introduce and learning also.
 
 [00:07:34] Simone:  
 And I think it's really nice, just that notion of like not mocking people for not knowing is like as soon as you have that in an environment, you're going to create a place where people are afraid of sharing what they don't know or asking questions.
@@ -281,7 +281,7 @@ Exactly, and even down to in the U.S., there's a cultural thing that we do when 
 It is, and I think like -
 
 [00:08:23] Adam:  
-to make you say it again.
+To make you say it again.
 
 [00:08:24] Simone:  
 Yeah, and I think that I mean in like face-to-face interactions, but also like that's something I see a lot in my like in the comment sections on my YouTube channel or on my Facebook channel. Like, whenever somebody asks something, and they're like, " How did you wire this thing?" Then there's going to be a ton of people coming, like, " How can you not know? I was playing with this when I was seven years old. This is a disgrace to the education system." And I'm like, " That is not the way to go on about it." If people ask questions, and you think it's a stupid question, explain it to them, or like teach them how it's done, and don't mock them for not knowing.
@@ -407,7 +407,7 @@ You can trade.
 I can trade, and that's something I really would like to do. Is trade the stuff,
 
 [00:12:59] Norm:  
-especially with members of the tested community who are building, oftentimes, their own projects and costumes.
+Especially with members of the tested community who are building, oftentimes, their own projects and costumes.
 
 [00:13:04] Adam:  
 Because you know, when you trade something with someone, you get a story, right? You don't just get the object, but the object comes with a story, and the thing you traded them is a story. It becomes part of their lives, and it's an enhancement that I find. I find that interaction really rich.
@@ -422,7 +422,7 @@ Yeah, and when I have I hold fundraisers in this space occasionally, and one of 
 I think overall, I mean, as I said before, I kind of expected there to be a little bit more of a structure to it. That it's like, okay, this is the area where you can buy this type of stuff, and there is like a little bit of it, but it's also just very. I mean, I don't. I'm not sure about this, but I don't think that there's an overall organization that like organizes the market that there is. It's just individual shops and people renting. It's very organic, and so there's not really an overall structure to it, and I think that really surprised me. Hmm. But yeah,
 
 [00:14:29] Adam:  
-and it's way more anarchic than you thought.
+And it's way more anarchic than you thought.
 
 [00:14:30] Simone:  
 Yeah, but I think overall, I often forget what my expectations were as soon as I've been somewhere.
@@ -461,7 +461,7 @@ I mean, I feel that that just would like I mean I've done I haven't done electro
 Well, and it's I think this comes down to one of these things I think about a lot, which is expertise isn't about knowledge; it's knowledge of what are the proper questions to ask,
 
 [00:16:14] Simone:  
-what to Google,
+What to Google,
 
 [00:16:15] Adam:  
 Right?
@@ -497,7 +497,7 @@ If you are searching from, if you're on a forum, and then you start typing in th
 Yeah, yeah,
 
 [00:18:10] Norm:  
-the autocomplete or what people who are on that page have searched.
+The autocomplete or what people who are on that page have searched.
 
 [00:18:14] Adam:  
 Yeah, I am in Chrome. That's exactly. I noticed that it's sort of very prescient. Yeah.
@@ -569,7 +569,7 @@ All right.
 So you know whether it's Frozen or Colonel Sanders or MythBusters, there you're going to find some fan fiction pornography of that thing. Of that subset,
 
 [00:19:55] Simone:  
-people are weird.
+People are weird.
 
 [00:19:56] Adam:  
 Yeah, they totally.
@@ -581,10 +581,10 @@ People are very weird. Gosh.
 They totally are. So I have no interest in seeing in reading that.
 
 [00:20:04] Simone:  
-seeing that
+Seeing that
 
 [00:20:04] Adam:  
-reading that like it will not be able to be unseen.
+Reading that like it will not be able to be unseen.
 
 [00:20:08] Simone:  
 You know what? I think that is a very good thing that you're not interested in seeing that.
@@ -725,7 +725,7 @@ Oh, really? Because it is very like okay, all everything is fucked up, but I'm j
 Exactly, precisely,
 
 [00:23:53] Norm:  
-and we were big fans of The Martian, both the book and the movie, last year. Adam interviewed Andy Weir, and we did a bunch of events around it. And another book that we were also equally obsessed with is Seveneves
+And we were big fans of The Martian, both the book and the movie, last year. Adam interviewed Andy Weir, and we did a bunch of events around it. And another book that we were also equally obsessed with is Seveneves
 
 [00:24:05] Adam:  
 Yes.
@@ -743,7 +743,7 @@ Seveneves, with the screenwriter of Apollo 13,
 Yeah,
 
 [00:24:16] Norm:  
-who's adapting it.
+Who's adapting it.
 
 [00:24:18] Adam:  
 It's very exciting.
@@ -770,7 +770,7 @@ Oh wow!
 And so,
 
 [00:24:53] Simone:  
-so they don't follow a character.
+So they don't follow a character.
 
 [00:24:55] Norm:  
 They do, and we don't want to spoil too much about it, but The thing that you talk about about wanting to have some of that psychological trauma and implications of this.
@@ -806,13 +806,13 @@ Um. Yes, three distinct parts to it, and it's terrific. It's a really, really go
 I mean, that's an interesting thing. Seeing the movie, just how they solve all the problems,
 
 [00:26:09] Adam:  
-and the Martian. Yeah, the Martian is very fascinating because the movie has about a third of the problems. Mark Watney runs into about a third of the problems in the movie that he does in the book, because the movie would be like 10 or 12 hours long.
+And the Martian. Yeah, the Martian is very fascinating because the movie has about a third of the problems. Mark Watney runs into about a third of the problems in the movie that he does in the book, because the movie would be like 10 or 12 hours long.
 
 [00:26:19] Simone:  
 Yeah,
 
 [00:26:20] Norm:  
-like an HBO miniseries.
+Like an HBO miniseries.
 
 [00:26:23] Adam:  
 Look again. This is where I think television. We're in a great age because television can tell those long-form stories. It can take. I don't think the novel translates to movies very well. I think the short story translates to a screenplay, right? Because the screenplay is usually about a day or two, or it's about a specific occurrence over a period of time, but it's very localized. And novels can go.
@@ -899,7 +899,7 @@ That's exactly
 Yeah.
 
 [00:29:51] Simone:  
-because moving here from Sweden, it's a lot. Because I mean, also it's I have a fairly American accent, and sometimes people mistake me for being American. And then I just lack some like very obvious piece of knowledge. I mean, just somebody being like, " Oh, I'm from Oregon," and I'm like, " Yeah, really? Where's that?" And they're like, " Who is this girl?" Or beginning like when I moved to San Francisco the first time, and I was paying for something in a store, and she was like, " Yeah, it's $1.50 or whatever," and I was just like going through the coins, and I was like, " What's this little guy?"
+Because moving here from Sweden, it's a lot. Because I mean, also it's I have a fairly American accent, and sometimes people mistake me for being American. And then I just lack some like very obvious piece of knowledge. I mean, just somebody being like, " Oh, I'm from Oregon," and I'm like, " Yeah, really? Where's that?" And they're like, " Who is this girl?" Or beginning like when I moved to San Francisco the first time, and I was paying for something in a store, and she was like, " Yeah, it's $1.50 or whatever," and I was just like going through the coins, and I was like, " What's this little guy?"
 
 [00:30:21] [unclear speaker]:  
 Okay, yeah, so that's it.
@@ -923,7 +923,7 @@ I didn't know before moving here.
 Taste the rain
 
 [00:30:38] Norm:  
-world may not know.
+World may not know.
 
 [00:30:38] [unclear speaker]:  
 Or Pop-Tarts. No idea.

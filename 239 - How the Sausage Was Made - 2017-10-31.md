@@ -29,22 +29,22 @@ Okay, so you're double booking all the time.
 Oh my god,
 
 [00:00:35] Kishore:  
-that's pretty standard for me too.
+That's pretty standard for me too.
 
 [00:00:37] Norm:  
 Well, one of the reasons that we have you here, and we had you here, I think. You know what? We podcasted with you at Silicon Valley Comic Con, is because you put on a ton of events. Was
 
 [00:00:45] Kishore:  
-it was it me or was it Mayor McCheese? I can't remember. They're too different personas now.
+It was it me or was it Mayor McCheese? I can't remember. They're too different personas now.
 
 [00:00:48] Norm:  
 They are
 
 [00:00:49] Kishore:  
-maybe maybe
+Maybe maybe
 
 [00:00:50] Norm:  
-one and the same. And we had you at Silicon Valley Comic Con because you had just helped organize the March for Science in San Francisco in the Bay Area, and in the fall, you have run for the past seven years the Bay Area Science. Festival.
+One and the same. And we had you at Silicon Valley Comic Con because you had just helped organize the March for Science in San Francisco in the Bay Area, and in the fall, you have run for the past seven years the Bay Area Science. Festival.
 
 [00:01:05] Kishore:  
 Yeah, I have a science festival that's a first grader now. That's how old it is.
@@ -59,13 +59,13 @@ It's usually about 50 events over 10 days. This year we're two weeks long
 Fuck.
 
 [00:01:15] Kishore:  
-because basically, I guess I decided I wanted more gray in my beard. No, it's an awesome experience. I mean, most of my the stuff that gets me up in the morning is this idea of bringing people together and having science be part of that, but not the sole reason they're getting together. The getting together part, yeah, is the most important part. And I guess we live in a time when everyone's siloed from each other, and it seems the antithesis of that is physically getting together in the same space.
+Because basically, I guess I decided I wanted more gray in my beard. No, it's an awesome experience. I mean, most of my the stuff that gets me up in the morning is this idea of bringing people together and having science be part of that, but not the sole reason they're getting together. The getting together part, yeah, is the most important part. And I guess we live in a time when everyone's siloed from each other, and it seems the antithesis of that is physically getting together in the same space.
 
 [00:01:50] Adam:  
 Yeah,
 
 [00:01:50] Kishore:  
-and having conversations and having social experiences together. Sometimes there’s sausage shot.
+And having conversations and having social experiences together. Sometimes there’s sausage shot.
 
 [00:01:57] Norm:  
 Yes. Yeah. So the tested live show was is part of the Bay Area Science Festival, and we've been part of it for four years now. As we predicted last week. Huge success!
@@ -83,13 +83,13 @@ No, that was it. Was really, really fun. It was great. It crackled along. I love
 Yes,
 
 [00:02:15] Adam:  
-on accordion, trumpet, and stand-up bass. Which you're hearing that, and if you didn't see it, you'd be like, " How does that work?" And the answer is really well,
+On accordion, trumpet, and stand-up bass. Which you're hearing that, and if you didn't see it, you'd be like, " How does that work?" And the answer is really well,
 
 [00:02:30] Norm:  
 It was so classy,
 
 [00:02:31] Adam:  
-so good.
+So good.
 
 [00:02:32] Kishore:  
 Norm got to choose them.
@@ -98,10 +98,10 @@ Norm got to choose them.
 Yeah, no, Kishore, Kishore puts it on, and it's we start the planning for this a little bit of how the sausage is made a couple months before,
 
 [00:02:33] Adam:  
-at least,
+At least,
 
 [00:02:33] Norm:  
-at least, yeah. We talk about segments, we talk about ideas for team members, people like Sean and Jeremy, what projects they want to show, and also people that we want to bring in that are either going to be in town or we just want to reach out to and say you want to be part of our show, reach this audience because we'd love to spend more time with you. And then musically, we had a band last year. They played some covers of songs, but you sent me like. A list of like four or five bands, and once I click the YouTube link for Nice Guy Trio, I said that's the one.
+At least, yeah. We talk about segments, we talk about ideas for team members, people like Sean and Jeremy, what projects they want to show, and also people that we want to bring in that are either going to be in town or we just want to reach out to and say you want to be part of our show, reach this audience because we'd love to spend more time with you. And then musically, we had a band last year. They played some covers of songs, but you sent me like. A list of like four or five bands, and once I click the YouTube link for Nice Guy Trio, I said that's the one.
 
 [00:03:13] Kishore:  
 A little classier, a little more eclectic.
@@ -110,7 +110,7 @@ A little classier, a little more eclectic.
 Yeah,
 
 [00:03:16] Kishore:  
-fit the vibe of the show.
+Fit the vibe of the show.
 
 [00:03:17] Norm:  
 Totally.
@@ -164,7 +164,7 @@ There's one segment I have to ask about one finale. So we did this segment with 
 Yep,
 
 [00:07:06] Kishore:  
-and you hit your boss Norm with some sausage. So
+And you hit your boss Norm with some sausage. So
 
 [00:07:30] Norm:  
 I couldn't see.
@@ -191,10 +191,10 @@ The screen absorbs oil. Audience can wash themselves.
 That's right. Yeah,
 
 [00:07:49] Kishore:  
-but you - it was so funny. The second
+But you - it was so funny. The second
 
 [00:07:56] Adam:  
-one covered Margie with sausage.
+One covered Margie with sausage.
 
 [00:07:57] Kishore:  
 Literally hit Margie.
@@ -230,7 +230,7 @@ I was traveling a lot, but I passed you guys off to Tory Fink, our wonderful sho
 And it moves
 
 [00:08:56] Adam:  
-too slow.
+Too slow.
 
 [00:08:57] Norm:  
 Quarter inch.
@@ -248,7 +248,7 @@ But one of those things that it's almost like I know too innately how to make an
 I guess we have to find another reason to build a meat cannon
 
 [00:09:23] Norm:  
-or launch anything. With some pressure there.
+Or launch anything. With some pressure there.
 
 [00:09:24] Adam:  
 It's not the first meat cannon that I have made.
@@ -296,7 +296,7 @@ No.
 Terrific movie, really weird, the kind of weirdo movie that they made in the '70s, late '70s, I think. Anyway, there's a whole bank robbing scene where he his. I think the task is it's the hardest safe you've ever cracked. Make go and do it. And he
 
 [00:11:44] Kishore:  
-used bacon to get in.
+Used bacon to get in.
 
 [00:11:45] Adam:  
 No, he uses a thermic lance to cut a new door right in the vault.
@@ -317,19 +317,19 @@ Oh, absolutely, absolutely. Yeah, no, big thermic lance can go right through lay
 We cut a steel door the other day with one, but I didn't think it would get through that. Anyways,
 
 [00:12:04] Norm:  
-enough about thermic lances. Well, speaking of thermic lances, one of our other presenters had worked on the thermic lance, right? Is Alan worked on?
+Enough about thermic lances. Well, speaking of thermic lances, one of our other presenters had worked on the thermic lance, right? Is Alan worked on?
 
 [00:12:12] Kishore:  
 Oh, Alan built one, and we built a separate one. So Alan Pan, who was on Mythbusters: The Search, and he's sufficiently advanced and just an incredible inventor, and he's slightly obsessed with Thor right now,
 
 [00:12:24] Adam:  
-which was that was the most delightful talk because it was again so honest and so heartfelt, and you just felt like you were being led into a peculiar mind that has done a lot to facilitate its own peculiarity.
+Which was that was the most delightful talk because it was again so honest and so heartfelt, and you just felt like you were being led into a peculiar mind that has done a lot to facilitate its own peculiarity.
 
 [00:12:38] Norm:  
 Well, it's something that people might not realize who even attended the show was that whole thing came together in the last like four days. We originally had the plan. One of his projects that he has on his YouTube channel is this fire punch. Like it's a performance based gauntlet that based on your hand gestures launches fireballs. It's a it's
 
 [00:12:58] Kishore:  
-a butane fuel source, and it has an accelerometer on it. So as you go forward, it launches out the butane, and there's an electrical igniter on the end. I've worn it. It's a lot of fun.
+A butane fuel source, and it has an accelerometer on it. So as you go forward, it launches out the butane, and there's an electrical igniter on the end. I've worn it. It's a lot of fun.
 
 [00:13:08] Norm:  
 It's spectacular.
@@ -365,7 +365,7 @@ Norm got some genuine weathering. You now have a story
 Exactly
 
 [00:13:47] Adam:  
-built into the surface of your shield.
+Built into the surface of your shield.
 
 [00:13:49] Norm:  
 Totally, everyone's waiting for Infinity War. We know the shield's going to get messed up.
@@ -383,13 +383,13 @@ One last shout out about the live show. It was great seeing all the members that
 Yeah.
 
 [00:14:02] Kishore:  
-like she should do that more. She was incredible up there.
+Like she should do that more. She was incredible up there.
 
 [00:14:22] Adam:  
 I was - I thought the same exact thing, and I went up afterwards, and she and I shared this back and forth. I said, " I hadn't seen you speak in public before, and you're a natural. That was really, really impressive." And she said, " I have not seen you speak in public before,
 
 [00:14:33] Kishore:  
-and I'm horrified." Now
+And I'm horrified." Now
 
 [00:14:36] Adam:  
 No, she said, " I feel like I understood something a little deeper about you."
@@ -401,7 +401,7 @@ Yeah, I think that was the thing for a lot of our presenters that once even thro
 I.
 
 [00:14:41] Norm:  
-feed off of that, and no one was as good as they were actually in the moment of their talk.
+Feed off of that, and no one was as good as they were actually in the moment of their talk.
 
 [00:15:01] Adam:  
 Well, it's with an audience like that too, with that much love coming from the audience, it's really significant. That it. Whenever we have a super enthusiastic audience on Brain Candy, that's where a lot of new material comes out. Because when you have an audience that is that engaged, you can really start to move the material around and open it up. And that doesn't mean take longer, but jokes might find their heart quicker when the audience is super involved.
@@ -431,7 +431,7 @@ He does. Can I? I'm going to derail you for just a second. Many many years ago, 
 Wow, that's not where you want to go. It was
 
 [00:16:44] Norm:  
-like the opposite of Hamilton.
+Like the opposite of Hamilton.
 
 [00:16:44] Adam:  
 It was the opposite of the anti-Hamilton.
@@ -455,22 +455,22 @@ That's so funny.
 But I went from that to like a few hours later, I was Mayor McCheese. I was wandering around the Cal Academy where he'd built a science haunted house. And Peaches Christ, who's a famous local drag queen here, dragged me on stage as a giant cheeseburger, and she just went out and she said, " Please give it up to all the scientists here who do who do so much work to make our life better." And I was, I just remember walking off stage. I'm like, " Did a drag queen just do a better job of getting people excited about science than than me in a cheeseburger outfit?" Apparently so,
 
 [00:17:34] Adam:  
-at the years ago at the Purple Onion, I did a storytelling night with Peaches out of drag.
+At the years ago at the Purple Onion, I did a storytelling night with Peaches out of drag.
 
 [00:17:41] Kishore:  
 Oh, Joshua is great,
 
 [00:17:43] Adam:  
-and this was one of the very first times Joshua had done a thing out of drag and talked about Wigstock and told a story, which is really unprintable in this podcast, but brilliant
+And this was one of the very first times Joshua had done a thing out of drag and talked about Wigstock and told a story, which is really unprintable in this podcast, but brilliant
 
 [00:17:55] Kishore:  
-even for this podcast.
+Even for this podcast.
 
 [00:17:55] Adam:  
 Yes, seriously,
 
 [00:17:55] Kishore:  
-because I listen to this podcast. There's been some strange stories told here.
+Because I listen to this podcast. There's been some strange stories told here.
 
 [00:18:04] Adam:  
 Just yeah. This.
@@ -488,7 +488,7 @@ There's a lot more, so meaningful. We held a hands-on science day in the North B
 Yes,
 
 [00:18:17] Kishore:  
-and I think most people know.
+And I think most people know.
 
 [00:18:20] Adam:  
 [unclear: The Saturday of that morning / The Saturday of our, of Tesla].
@@ -506,13 +506,13 @@ and I went to cancel that event, and firefighters and community members said, " 
 Amazing,
 
 [00:19:06] Kishore:  
-and a science theme version where we. Got wrestlers to play act as famous scientific figures and have it out. So we had like Tyson versus Nye, Edison versus Tesla, where we built a cage
+And a science theme version where we. Got wrestlers to play act as famous scientific figures and have it out. So we had like Tyson versus Nye, Edison versus Tesla, where we built a cage
 
 [00:19:19] Adam:  
 My, oh wow.
 
 [00:19:19] Kishore:  
-their match, and we called it a Faraday cage. And people were like, " That's not accurate."
+Their match, and we called it a Faraday cage. And people were like, " That's not accurate."
 
 [00:19:24] Adam:  
 My money's on Tyson against Bill Nye.
@@ -527,7 +527,7 @@ Yeah, I was gonna say.
 Well, spoiler: Pluto came in and beat them both. Oh, as the run-in
 
 [00:19:29] Adam:  
-hilarious.
+Hilarious.
 
 [00:19:29] Kishore:  
 My favorite thing that happened though is we did this Rosalind Franklin versus Watson and Crick match, and they're fighting for we built a Nobel Prize championship belt.
@@ -539,7 +539,7 @@ Oh my god, I love this so much!
 And I thought I don't know how much wrestling fans are gonna know about this whole like Rosalind Franklin Watson Crick thing. I thought it's like an insider science thing,
 
 [00:19:46] Adam:  
-not anymore.
+Not anymore.
 
 [00:19:46] Kishore:  
 And just because of how they kind of covered up her contributions to discovery of DNA, she comes out like the biggest pop you've ever heard from a crowd, and like, and so she like she does this move that I just called the double helix, where she double DDTs them into the ground. And grabs the belt, and people are like so over, lost their mind. There's like 350 people in there that were cheering louder for that than anything I've ever done.
@@ -575,7 +575,7 @@ It was so they have to face a Q and A, and it's like a deadpan scientific semina
 Totally,
 
 [00:21:32] Kishore:  
-and so they ask like the most obscure, bizarre questions back to you, just like how scientists have to deal with their. Oh my gosh! It's like if you're defending your thesis, like somebody will ask something that is just ridiculous question.
+And so they ask like the most obscure, bizarre questions back to you, just like how scientists have to deal with their. Oh my gosh! It's like if you're defending your thesis, like somebody will ask something that is just ridiculous question.
 
 [00:21:51] Norm:  
 That's a ton of preparation needed.
@@ -590,7 +590,7 @@ Nice,
 Right? So that was a little absurd, but it. And he was a scientist and a stand-up comedian, so. A real ringer,
 
 [00:22:14] Kishore:  
-and he's a ringer.
+And he's a ringer.
 
 [00:22:15] Adam:  
 He's won before,
@@ -611,7 +611,7 @@ Right.
 This is the most in-science crowd you are going to get,
 
 [00:22:35] Adam:  
-and his ability to cough up wonderful, deeply relevant phraseology to defend his thesis was amazing.
+And his ability to cough up wonderful, deeply relevant phraseology to defend his thesis was amazing.
 
 [00:22:45] Kishore:  
 It was tough. Adam is the first keynote for that event, and it's happened all around the world. He's the first keynote that asked the judges to judge him.
@@ -620,7 +620,7 @@ It was tough. Adam is the first keynote for that event, and it's happened all ar
 Wow, okay,
 
 [00:22:45] Kishore:  
-that proved to be a mistake.
+That proved to be a mistake.
 
 [00:22:57] Adam:  
 Well, I was never there to win. Let's be clear, but I did want to. I did feel like getting judged was appropriate.
@@ -698,19 +698,19 @@ We're. I mean, now that the live show is over, I get to watch Stranger Things se
 Yes, I'm now four episodes in,
 
 [00:25:55] Norm:  
-three episodes in. So
+Three episodes in. So
 
 [00:25:55] Kishore:  
 Wow,
 
 [00:25:55] Norm:  
-yeah, this is. I'm sorry, Kishore, you have a science festival.
+Yeah, this is. I'm sorry, Kishore, you have a science festival.
 
 [00:26:00] Kishore:  
 I am zero in. Of course,
 
 [00:26:01] Adam:  
-it's intense.
+It's intense.
 
 [00:26:04] Norm:  
 Yes, and this is not a spoiler cast, and we will do a spoiler cast at some point. But I think I mean even leading up to it. Now there's gonna after show. It's probably like the most hyped up Netflix show, you know, a season two for a long time. And the first couple episodes delivers all the right '80s feels.
@@ -761,10 +761,10 @@ We showed her Thanksgiving. Which is maybe one of the greatest episodes of telev
 That won that actress, the Emmy. I feel like that. That episode, that without a doubt,
 
 [00:27:22] Adam:  
-incredible, incredible, incredible. I mean, just it's so heartfelt and so sweet and so straightforward. Like there's just...
+Incredible, incredible, incredible. I mean, just it's so heartfelt and so sweet and so straightforward. Like there's just...
 
 [00:27:22] Kishore:  
-just honest.
+Just honest.
 
 [00:27:22] Adam:  
 Angela Bassett is a goddess. And then we also showed her New York. I love you. And when you realize that these three shows exist on a continuum of a single show in 20 episodes.
@@ -779,10 +779,10 @@ Right. It hasn't been a third season, right?
 But you're talking about all three in one season. Those are all three episodes in one season. And
 
 [00:27:49] Kishore:  
-you're not even referring to the opening episode that's all in black and white that has
+You're not even referring to the opening episode that's all in black and white that has
 
 [00:27:53] Adam:  
-in Italy, yeah.
+In Italy, yeah.
 
 [00:27:55] Norm:  
 And you had to choose. You didn't choose Parents.
@@ -821,22 +821,22 @@ Did your mom enjoy the episodes?
 Very much. Yeah, yeah. I mean, they're masterpieces. They're really incredible, and you know, the dinner party, which if you don't remember, ends with effectively six solid minutes, a six minute shot. I think of Aziz saying goodbye to Francesca. All of them in the back of a cab
 
 [00:29:23] Norm:  
-a cab ride home,
+A cab ride home,
 
 [00:29:25] Adam:  
 and then you follow him for the entire song of a cab ride home as he sits and regrets that he didn't try and kiss her,
 
 [00:29:32] Norm:  
-or that they're not together,
+Or that they're not together,
 
 [00:29:33] Adam:  
-and she's got a boyfriend, and he's sad about it.
+And she's got a boyfriend, and he's sad about it.
 
 [00:29:35] Norm:  
 He's looking out the window
 
 [00:29:36] Adam:  
-and just like kind of dealing with it. And I mean, it's beautiful.
+And just like kind of dealing with it. And I mean, it's beautiful.
 
 [00:29:40] Kishore:  
 Right. I hope Netflix doesn't try to rush a season three because you like to have what came out of that takes a lot of time.
@@ -881,7 +881,7 @@ We had to do a little bit of a down note, but I'm cool with that.
 Yeah,
 
 [00:31:41] Kishore:  
-it always comes back to Master of None on this podcast. That's like the 20th time it's appeared here.
+It always comes back to Master of None on this podcast. That's like the 20th time it's appeared here.
 
 [00:31:47] Adam:  
 Is it really?
@@ -908,7 +908,7 @@ Yep.
 I love going. I mean, just on Twitter, just so many clever, clever costumes I've seen this year. So please share those on the site, and we'll be back. I think one more week before you go on tour, Adam. Brain Candy Live kicks off November. 14th, I believe,
 
 [00:32:16] Adam:  
-in Providence, Rhode Island.
+In Providence, Rhode Island.
 
 [00:32:16] Norm:  
 Yep.

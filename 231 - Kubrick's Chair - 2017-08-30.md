@@ -41,7 +41,7 @@ It's three times.
 No, it's
 
 [00:00:46] Will:  
-three times. It's three times. It's like part of a medley in one of them, though.
+Three times. It's three times. It's like part of a medley in one of them, though.
 
 [00:00:49] Norm:  
 No, it's three. Yeah,
@@ -65,10 +65,10 @@ Oh, that's awesome.
 Yeah, he's incredible. And what Groff does with King George with the little tiny,
 
 [00:02:11] Norm:  
-very subdued,
+Very subdued,
 
 [00:02:12] Adam:  
-tiny little when he's like, " You'll be back," and he starts to move his shoulders, and the audience is roaring.
+Tiny little when he's like, " You'll be back," and he starts to move his shoulders, and the audience is roaring.
 
 [00:02:18] Norm:  
 Yes. Because when you listen to it just on the album, it's tough to visualize one that costume. Yeah. And then two, how what contrasts because it's a slow walk compared to the big set pieces that come right before it.
@@ -89,7 +89,7 @@ Poor King George.
 It's the funniest physical comedy because he's rigidly moving in just a very prescribed way, so that every move he does off that line is hilarious. And it's a very
 
 [00:02:58] Norm:  
-great breaking of the fourth wall when he joins the audience in the third to watch the interpersonal conflict.
+Great breaking of the fourth wall when he joins the audience in the third to watch the interpersonal conflict.
 
 [00:03:04] Adam:  
 Anyway, I wanted so fellow haveer of children.
@@ -101,10 +101,10 @@ Yes,
 I
 
 [00:03:09] Will:  
-dad here,
+Dad here,
 
 [00:03:09] Adam:  
-fellow dad. I experienced a milestone yesterday.
+Fellow dad. I experienced a milestone yesterday.
 
 [00:03:15] Will:  
 You sent your kids to school for the first time.
@@ -137,10 +137,10 @@ That is a reasonable distance. It's not cross country.
 No, it's just far enough. But yeah, so
 
 [00:03:37] Will:  
-so okay for East Coast people, they're thinking, oh, Los Angeles is how far away? 368 miles. It's about a five-hour drive. It's
+So okay for East Coast people, they're thinking, oh, Los Angeles is how far away? 368 miles. It's about a five-hour drive. It's
 
 [00:03:45] Adam:  
-a lot. It's farther than driving to Cape Cod from New York City.
+A lot. It's farther than driving to Cape Cod from New York City.
 
 [00:03:48] Will:  
 Yeah, like I when I first moved, I went to college and I moved 300 miles, 250 miles,
@@ -149,13 +149,13 @@ Yeah, like I when I first moved, I went to college and I moved 300 miles, 250 mi
 Right,
 
 [00:03:56] Will:  
-right, which was a like it was a four-hour drive, right.
+Right, which was a like it was a four-hour drive, right.
 
 [00:03:56] Adam:  
 Yeah.
 
 [00:03:56] Will:  
-and that seemed like a good amount of distance to me. 19 year old me, 18 year old me. Yeah, and then it was like that was good. That's a big day.
+And that seemed like a good amount of distance to me. 19 year old me, 18 year old me. Yeah, and then it was like that was good. That's a big day.
 
 [00:04:08] Adam:  
 I want to tell you, I did not deal with it gracefully.
@@ -167,7 +167,7 @@ Did you cry?
 I got weepy. Yes, I did cry. I didn't cry in front of him. I mean, I. My
 
 [00:04:17] Will:  
-dad cried in front of me.
+Dad cried in front of me.
 
 [00:04:19] Adam:  
 I so one point we're moving stuff back and forth all weekend. Yeah, the whole weekend was about this move, and at one point I am like, I am getting, I am pissed off, and I am not yelling, but I am super mad, and my son goes, I don't understand why you are being so irrational because you are being irrational right now, and I said, I am freaked out that you are leaving, and he went, Oh, okay.
@@ -176,7 +176,7 @@ I so one point we're moving stuff back and forth all weekend. Yeah, the whole we
 Yeah, I mean, It's one of those things they don't
 
 [00:04:45] Norm:  
-have that perspective. It's a great new adventure for them.
+Have that perspective. It's a great new adventure for them.
 
 [00:04:48] Adam:  
 Yeah,
@@ -194,7 +194,7 @@ As if it was like, well, what is it Stephen King says? We picture ourselves in o
 Yes, yeah, yeah.
 
 [00:05:06] Will:  
-and yeah, I remember getting in the car. And did you drive him down, or did he drive himself?
+And yeah, I remember getting in the car. And did you drive him down, or did he drive himself?
 
 [00:05:11] Adam:  
 No, he drove himself.
@@ -215,10 +215,10 @@ It's the reason. It is the reason that I never ever bought a pickup truck.
 You -
 
 [00:05:30] Norm:  
-want to be that?
+Want to be that?
 
 [00:05:31] Will:  
-don't want to be the pickup truck guy. No, poor Drew. Never.
+Don't want to be the pickup truck guy. No, poor Drew. Never.
 
 [00:05:34] Adam:  
 I my first car was a Volvo station wagon because it was the it could fit a four by eight of plywood in the back.
@@ -245,13 +245,13 @@ Sorry, I am cursing a lot. I am freaked out that my son's left. It's the other t
 I am just like I am watching my friends send their five year olds off to kindergarten. I am like, oh my god, this is it. It's over. But that one, it really is over. When you
 
 [00:06:42] Adam:  
-send a kid off to kindergarten, you are just gonna have to sit through a bunch of really, really terrible concerts for the next 12 years.
+Send a kid off to kindergarten, you are just gonna have to sit through a bunch of really, really terrible concerts for the next 12 years.
 
 [00:06:48] Will:  
 I am fine with that. I have a phone. By then, the earbuds will be small enough you'll be able to see them. You are
 
 [00:06:54] Norm:  
-holding your phone up, but not to videotape. But still, the AR can give you the fancy something to look at. Yeah,
+Holding your phone up, but not to videotape. But still, the AR can give you the fancy something to look at. Yeah,
 
 [00:06:54] Adam:  
 Oh, look, I got a Pokémon. Oh come on!
@@ -266,7 +266,7 @@ You remember, by the way, mentioning at the last tested live show that some or t
 Yes,
 
 [00:07:15] Adam:  
-that was Thing Two.
+That was Thing Two.
 
 [00:07:15] Will:  
 Really, he did that.
@@ -293,7 +293,7 @@ I have a free room.
 Oh really,
 
 [00:07:29] Adam:  
-boy? Yeah.
+Boy? Yeah.
 
 [00:07:31] Will:  
 What's it doing tomorrow?
@@ -302,10 +302,10 @@ What's it doing tomorrow?
 It's going to become a it's a craft room and guest room already,
 
 [00:07:35] Norm:  
-already,
+Already,
 
 [00:07:36] Adam:  
-already.
+Already.
 
 [00:07:36] Will:  
 But it's one of those things that when you're 18, you're in the least probably self aware. At least I was the least self aware I would be for my entire life when I was 17 or 18 years old.
@@ -314,7 +314,7 @@ But it's one of those things that when you're 18, you're in the least probably s
 God, It was helpful to hear that
 
 [00:07:48] Will:  
-most tied up in my own stuff. Yeah, well, most definitely the most modest I ever was too. But like you know. I you were I was so fixated on what was happening to me that I didn't even consider the impact it was having on my mom and dad. And like I had the biggest fight I'd ever had with my mom two days before I moved out to go to college.
+Most tied up in my own stuff. Yeah, well, most definitely the most modest I ever was too. But like you know. I you were I was so fixated on what was happening to me that I didn't even consider the impact it was having on my mom and dad. And like I had the biggest fight I'd ever had with my mom two days before I moved out to go to college.
 
 [00:08:10] Adam:  
 Yeah, totally.
@@ -344,7 +344,7 @@ Do you feel that at this point?
 Sorry, I feel
 
 [00:09:06] Norm:  
-like you are you have stopped programming them.
+Like you are you have stopped programming them.
 
 [00:09:08] Adam:  
 Oh God, no, no, no!
@@ -356,7 +356,7 @@ The shaping continues.
 No, totally, the shaping continues. Clearly,
 
 [00:09:13] Will:  
-you just got to be more devious as they get older, so they don't notice it as much.
+You just got to be more devious as they get older, so they don't notice it as much.
 
 [00:09:16] Adam:  
 Exactly.
@@ -419,7 +419,7 @@ They did.
 It was honest and real, and I mean, I guess it's a true story. So
 
 [00:10:30] Adam:  
-look, I loved. I was mostly in love with Holly Hunter.
+Look, I loved. I was mostly in love with Holly Hunter.
 
 [00:10:34] Will:  
 I'm always in love with Holly Hunter.
@@ -437,10 +437,10 @@ She's not going to take no crap. No.
 I walked out of the Drafthouse after seeing that, and I told my wife, " I never want Holly Hunter to be mad at me
 
 [00:10:55] Norm:  
-ever,
+Ever,
 
 [00:10:55] Adam:  
-ever." Her or Frances McDormand.
+Ever." Her or Frances McDormand.
 
 [00:10:57] Will:  
 I think I can handle Frances McDormand's more in the my mom scale.
@@ -473,10 +473,10 @@ I don't like mean Frances McDormand.
 Oh no, I like
 
 [00:11:20] Will:  
-again. Well intentioned, but
+Again. Well intentioned, but
 
 [00:11:22] Adam:  
-both of those women.
+Both of those women.
 
 [00:11:23] Will:  
 Yes,
@@ -494,13 +494,13 @@ I just Frances McDormand is one of the greatest actresses ever, and so is Holly 
 Yeah,
 
 [00:11:34] Adam:  
-we showed the boys broadcast news a couple of years ago.
+We showed the boys broadcast news a couple of years ago.
 
 [00:11:42] Will:  
 That movie has aged so well;
 
 [00:11:44] Adam:  
-still a perfect movie.
+Still a perfect movie.
 
 [00:11:44] Will:  
 Yeah,
@@ -530,7 +530,7 @@ Apparently, Ingrid Goes West will probably fit into that in the future.
 Really,
 
 [00:12:01] Norm:  
-it's all about people Instagram.
+It's all about people Instagram.
 
 [00:12:05] Adam:  
 Looks so intensely disturbing.
@@ -557,10 +557,10 @@ His comedy bit, which I think is his album's on Spotify, is a great like backgro
 Mm hmm.
 
 [00:12:21] Norm:  
-if it's the most personal, I think of all the Judd Apatow produced movies,
+If it's the most personal, I think of all the Judd Apatow produced movies,
 
 [00:12:38] Adam:  
-without a doubt.
+Without a doubt.
 
 [00:12:40] Will:  
 I mean, it well, it feels real in a way that most comedies don't.
@@ -569,7 +569,7 @@ I mean, it well, it feels real in a way that most comedies don't.
 Yeah,
 
 [00:12:40] Will:  
-and it's a romantic comedy about the relationship between Kumail and his girlfriend's parents, really for more than anything else.
+And it's a romantic comedy about the relationship between Kumail and his girlfriend's parents, really for more than anything else.
 
 [00:12:51] Adam:  
 Right, and they're also I found. I found Ray Romano a little tiring, a little tiresome.
@@ -584,13 +584,13 @@ But when that when he and Holly Hunter they play the parents, when he and Holly 
 I thought all of the interpersonal relationships were written in that film in a way that felt shockingly honest. Yeah, for a Hollywood movie.
 
 [00:13:23] Adam:  
-either.
+Either.
 
 [00:13:23] Will:  
 Yeah,
 
 [00:13:23] Adam:  
-not what a normal. Yeah,
+Not what a normal. Yeah,
 
 [00:13:25] Will:  
 I mean they're real and standard for the real world, not for portrayals in film. Was what I walked away from.
@@ -602,7 +602,7 @@ So, speaking of,
 God, that movie's good. Everybody should like
 
 [00:13:33] Adam:  
-run to go see it. It'll make you feel awesome about the world. If you want a pick me up, especially after reading the news on any given day, that's your there is your palate cleanser.
+Run to go see it. It'll make you feel awesome about the world. If you want a pick me up, especially after reading the news on any given day, that's your there is your palate cleanser.
 
 [00:13:44] Will:  
 Yeah.
@@ -614,7 +614,7 @@ Speaking of things that I have thought I experienced many of like romantic comed
 A Klan?
 
 [00:13:45] Adam:  
-no a con.
+No a con.
 
 [00:13:58] Will:  
 Oh, sorry, it sounded like that. It's like
@@ -623,7 +623,7 @@ Oh, sorry, it sounded like that. It's like
 We went to
 
 [00:14:00] Will:  
-wait a second.
+Wait a second.
 
 [00:14:01] Adam:  
 We went to an anime con,
@@ -635,7 +635,7 @@ Crunchyroll Expo. They're one of our partners, and they invited us. We had a boo
 I have not been to a single anime convention before,
 
 [00:14:20] Norm:  
-not as embedded and there for so long.
+Not as embedded and there for so long.
 
 [00:14:23] Will:  
 Did you incognito?
@@ -704,7 +704,7 @@ We was a lovely gathering. And I love that so many people got to see and take pi
 Yeah,
 
 [00:17:12] Will:  
-that's rad.
+That's rad.
 
 [00:17:12] Adam:  
 Especially since last week, can we talk about this? We did an unauthorized commentary.
@@ -740,7 +740,7 @@ So we'll go see that in the theaters.
 My wife just revealed she has not seen. Castle in the Sky. I
 
 [00:18:05] Will:  
-don't think I've seen Castle in the Sky.
+Don't think I've seen Castle in the Sky.
 
 [00:18:05] Adam:  
 Wow!
@@ -752,7 +752,7 @@ Is it safe for a little? I assume so. It looked like it was for what? Yeah,
 No, no, no. There's, it's no. There's nothing. It's actually much safer even than Spirited Away.
 
 [00:18:16] Norm:  
-castle Moving Castle is the one for later.
+Castle Moving Castle is the one for later.
 
 [00:18:18] Will:  
 Well, and Princess Mononoke was like when she's 13, probably.
@@ -776,7 +776,7 @@ Unhinge friends of my kids because I introduced my kids to it so early. They wer
 That was her reaction when we showed her Texas Chainsaw Massacre. This is really unusual." But he died the other day, so we felt it was appropriate. You
 
 [00:18:53] Norm:  
-know,
+Know,
 
 [00:18:53] Adam:  
 Oh.
@@ -797,13 +797,13 @@ Yeah, really dark. Yeah, there was an article about it. I saw that when it came 
 Yeah, and there are parts of it just sticking in your brain. The
 
 [00:19:13] Adam:  
-borrowers and the rescuers; those are two different movies.
+Borrowers and the rescuers; those are two different movies.
 
 [00:19:16] Will:  
 Well, the rescuers has is
 
 [00:19:19] Norm:  
-the mice Disney one.
+The mice Disney one.
 
 [00:19:20] Will:  
 It's the mice with the not Zsa Zsa Gabor, but the Eva Gabor,
@@ -812,10 +812,10 @@ It's the mice with the not Zsa Zsa Gabor, but the Eva Gabor,
 Eva Gabor, one of the Gabor sisters,
 
 [00:19:26] Will:  
-one of the Gabor, and Bob Newhart. I think
+One of the Gabor, and Bob Newhart. I think
 
 [00:19:27] Norm:  
-rescuers.
+Rescuers.
 
 [00:19:27] Adam:  
 Yeah. I saw that when it came out too,
@@ -836,7 +836,7 @@ Well, that's. I mean, I'm glad. I'm glad there is a range that it's all not just
 It's funny. I was talking to a friend the other day about what a delight it is to live in the era of the four quadrant kids movie, so that you don't have to go and stab your eyes out watching The Fox and the Hound for the 50th fucking time. It's
 
 [00:20:02] Norm:  
-also less edgy. Less risky in some ways.
+Also less edgy. Less risky in some ways.
 
 [00:20:05] Will:  
 I mean, look, Boss Baby has a lot of fart jokes, Norm. A lot of fart jokes.
@@ -848,7 +848,7 @@ I'm not sure how that supports your point.
 Okay, so here, but here's the point
 
 [00:20:15] Norm:  
-is, but Inside Out also is very emotional.
+Is, but Inside Out also is very emotional.
 
 [00:20:17] Will:  
 Inside Out taught my three year old about emotions and how to manage her feelings.
@@ -881,7 +881,7 @@ Is is I expected from the trailer? I expected to be fart jokes and a nightmare, 
 Consumerism,
 
 [00:21:10] Will:  
-highly recommended. Yeah.
+Highly recommended. Yeah.
 
 [00:21:12] Adam:  
 I also, before we left the podcast, I wanted to talk about something that I was doing to the last couple of days. I've been making stuff in here as I do on most weeks, but this one I haven't been covering.
@@ -905,10 +905,10 @@ It's a unique setup, right? He had boxes on the side.
 This is so funny at LACMA where I first saw the exhibit. You see the multiple times now. It is. It's in the entrance way, but
 
 [00:21:46] Adam:  
-it's the front piece of the exhibit,
+It's the front piece of the exhibit,
 
 [00:21:48] Norm:  
-and I don't think they give it enough. Like they don't signify enough to tell you that this is a one of a kind. There is something special about the construction of this chair. It's just okay. It belonged to him.
+And I don't think they give it enough. Like they don't signify enough to tell you that this is a one of a kind. There is something special about the construction of this chair. It's just okay. It belonged to him.
 
 [00:22:00] Adam:  
 And it's a lovely chair. I wanted to find. I could see that it was built off a standard director's chair. But not an American director's chair. It turned out that it was a British director's chair.
@@ -935,7 +935,7 @@ Yeah, that was how they were built.
 Right, but they wouldn't. It wouldn't. I mean, when you look at the chair and there are photos of it from the exhibit, it is
 
 [00:24:24] Adam:  
-it's straight up and down in both axes. And I had to go and do that in order to
+It's straight up and down in both axes. And I had to go and do that in order to
 
 [00:24:29] Norm:  
 It’s not a detail that registers.
@@ -956,7 +956,7 @@ That's very cool.
 It feels like it. It feels like it. So it's very. I'm very close. I've been dyeing the fabric. You can see it hanging over there to match the faded green fabric that's on the thing. I have templates for the Stanley Kubrick writing. The two boxes are radically different. And when
 
 [00:25:27] Norm:  
-you said you cut out the boxes, it's not just like you took dimensions and they're not built like normal boxes.
+You said you cut out the boxes, it's not just like you took dimensions and they're not built like normal boxes.
 
 [00:25:34] Adam:  
 No, they're very poorly built. More than that, they're built using not plywood but Luan, which is a cheap veneer ply. And I went and bought a sheet of Luan and cut it up, but I'm trying to find grain that kind of matches the grain that they had. And oh, first of all, I also built the boxes. I built these. I built I'm making two of these chairs because I bought two of them.
@@ -983,7 +983,7 @@ You're welcome to borrow it anytime you want.
 No, I mean your bedroom, man. Like put it behind the shower curtain and the with the mirror. I don't know
 
 [00:26:40] Adam:  
-when. When I'm just going to ignore this and move on.
+When. When I'm just going to ignore this and move on.
 
 [00:26:42] Will:  
 Probably best.
@@ -992,7 +992,7 @@ Probably best.
 When Andrew and Grant from FBFX packed up that foam master, oh, sent it to me. They sent it in a Box a cardboard box that was lined in luan whose grain much better matched the grain from the Kubrick exhibit
 
 [00:26:57] Unknown [Adam / Will]:  
-because it was British [unclear: Luan / rule / …].
+Because it was British [unclear: Luan / rule / …].
 
 [00:26:58] Norm:  
 Wow!
@@ -1007,7 +1007,7 @@ You see the world a different way, Adam, because you saw the packing material fo
 Yeah,
 
 [00:27:07] Norm:  
-and registered.
+And registered.
 
 [00:27:14] Adam:  
 Yeah, totally.
@@ -1043,7 +1043,7 @@ I thought a Vickers was a pew pew pew airplane, not a swoosh airplane.
 No, I think it
 
 [00:27:50] Will:  
-makes sense. It looks like
+Makes sense. It looks like
 
 [00:27:51] Adam:  
 It looks like the portcullis of my knowledge.
@@ -1058,7 +1058,7 @@ Yeah.
 I mean,
 
 [00:28:02] Norm:  
-we're going to see at some point when you finish a project, we will do a piece on it and we'll take a look at it.
+We're going to see at some point when you finish a project, we will do a piece on it and we'll take a look at it.
 
 [00:28:07] Adam:  
 Oh yeah, yeah, yeah. We totally will. I'm making one for another fellow Kubrick fanatic, and I'm hoping that he will come and participate in the unveiling.
@@ -1070,7 +1070,7 @@ That'd be awesome.
 Do you that feeling of feeling bad when you don't make the video for the thing that you're making? Like, do you feel like that's a new thing for you? I assume. I mean, it's four or five years old at this point. It's
 
 [00:28:27] Adam:  
-as old as tested.
+As old as tested.
 
 [00:28:28] Will:  
 Tested. Yeah.
@@ -1112,13 +1112,13 @@ But we just didn't get we didn't get footage of that being carving. So we have t
 Yeah, yeah. So that actually is they use a multi-axis robot arm. to mill out
 
 [00:29:18] Adam:  
-repurposed auto industry.
+Repurposed auto industry.
 
 [00:29:20] Will:  
 Wow, and they have like a Dremel on the end that just like
 
 [00:29:23] Adam:  
-a 10-inch round-ended half-inch milling bit.
+A 10-inch round-ended half-inch milling bit.
 
 [00:29:27] Will:  
 Jesus.
@@ -1148,10 +1148,10 @@ That's how I'm going to be buried among like 3 600 versions of myself
 I think that's a fantastic idea
 
 [00:29:58] Norm:  
-someone gets making those glasses
+Someone gets making those glasses
 
 [00:29:59] Will:  
-yeah thank you all for watching anything else on the site
+Yeah thank you all for watching anything else on the site
 
 [00:30:02] Norm:  
 Yeah we have some other projects we're showing off some hydrochroming later this week
@@ -1169,16 +1169,16 @@ It's going to be very cool
 I'm still playing pubg almost every night I like that battle royale
 
 [00:30:21] Norm:  
-will the live streams we have talked about this on Twitch we'll talk about in another episode
+Will the live streams we have talked about this on Twitch we'll talk about in another episode
 
 [00:30:27] Will:  
-all right hey
+All right hey
 
 [00:30:27] Adam:  
 this has been 45 minutes of politics free entertainment
 
 [00:30:32] Norm:  
-we'll see you next time
+We'll see you next time
 
 [00:30:32] Will:  
 Trump sucks pickle Rick

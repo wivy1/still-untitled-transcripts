@@ -11,7 +11,7 @@ Welcome to Still Untitled the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:09] Ryan:  
-and I'm Ryan.
+And I'm Ryan.
 
 [00:00:10] Norm:  
 Ryan's back.
@@ -47,7 +47,7 @@ This is we had a Star Trek bit. Also, your microphone, I can't quite hear you. I
 Got it. Yeah,
 
 [00:00:40] Adam:  
-there you go.
+There you go.
 
 [00:00:41] Unknown speaker:  
 A little better.
@@ -59,7 +59,7 @@ We had a Star Trek bit in the Jamie Hyneman Adam Savage touring show for a while
 I knew I liked Gretchen,
 
 [00:01:08] Adam:  
-and yeah,
+And yeah,
 
 [00:01:08] Unknown speaker:  
 No,
@@ -95,7 +95,7 @@ Oh, I did not know about this. So this is okay to set up some context. Star Trek
 The Next Generation and all the other ancillary properties that grew out of that in the '90s were just a huge, huge cultural phenomenon.
 
 [00:01:45] Norm:  
-cover of Time Magazine multiple times. They broadcast on network television the 30th anniversary of Star Trek as a special on TV, like on CBS or something, in 1998. But it was such a big deal that Hilton hotels in Las Vegas had developed a attraction. So if you went to the Hilton, you're from Las Vegas, Ryan.
+Cover of Time Magazine multiple times. They broadcast on network television the 30th anniversary of Star Trek as a special on TV, like on CBS or something, in 1998. But it was such a big deal that Hilton hotels in Las Vegas had developed a attraction. So if you went to the Hilton, you're from Las Vegas, Ryan.
 
 [00:02:11] Ryan:  
 Yeah, it was quite popular,
@@ -104,7 +104,7 @@ Yeah, it was quite popular,
 Right? Yeah,
 
 [00:02:12] Ryan:  
-very, very popular.
+Very, very popular.
 
 [00:02:12] Norm:  
 And so as a Star Trek fan, I was reading magazines back then and on BBSes, eagerly awaiting the opening of this Star Trek. It was Disneyland for Star Trek.
@@ -128,7 +128,7 @@ Right. So it's 9:30 in the morning. I jump out of bed. I get on my clothes. I ru
 So sad.
 
 [00:03:56] Adam:  
-and the cab pulls up out front, and I look, and there's like 500 people on line, and I remember at that moment that I'm famous, and everyone turns and is like, " Oh, cool." So I get on line, and people are really awesome, and we start talking about Star Trek, and then the organizers come out. They've heard that I'm in line, so they come out and it's Mr. Savage. Will you join us? And so they bring me in before it opens.
+And the cab pulls up out front, and I look, and there's like 500 people on line, and I remember at that moment that I'm famous, and everyone turns and is like, " Oh, cool." So I get on line, and people are really awesome, and we start talking about Star Trek, and then the organizers come out. They've heard that I'm in line, so they come out and it's Mr. Savage. Will you join us? And so they bring me in before it opens.
 
 [00:04:25] Norm:  
 Fantastic!
@@ -185,7 +185,7 @@ Oh yeah, had to go. Yeah, had to go. But I never realized that there was two act
 Yeah,
 
 [00:06:22] Ryan:  
-that makes a lot of sense now.
+That makes a lot of sense now.
 
 [00:06:23] Norm:  
 There's a if you search on it might be on YouTube, but one of the cast members who worked there for many many years did like a VHS style documentary series about his time there. It's called Star Trek: My Experience, and it has a lot of footage of behind the scenes dressing rooms,
@@ -194,10 +194,10 @@ There's a if you search on it might be on YouTube, but one of the cast members w
 Nice.
 
 [00:06:23] Norm:  
-the people, what they would their holiday parties but it was fascinating.
+The people, what they would their holiday parties but it was fascinating.
 
 [00:06:44] Adam:  
-half dressed Klingons.
+Half dressed Klingons.
 
 [00:06:46] Norm:  
 Yeah, I mean you know it was just like
@@ -224,13 +224,13 @@ Sorry, I am a late convert. I wanted to talk a little bit about television for a
 Oh,
 
 [00:07:07] Adam:  
-the Jon Hamm.
+The Jon Hamm.
 
 [00:07:08] Norm:  
 This is the holiday special,
 
 [00:07:09] Ryan:  
-the American version, right?
+The American version, right?
 
 [00:07:09] Norm:  
 Yeah. Okay.
@@ -239,7 +239,7 @@ Yeah. Okay.
 Well, I said, I didn't realize there were
 
 [00:07:14] Ryan:  
-two versions.
+Two versions.
 
 [00:07:15] Norm:  
 Black Mirror did two seasons. It's all run by the same person, and it's British based. So they did two seasons in the UK. I believe it was like three movie length episodes per season, and then as they do with the UK shows, they did a holiday special, which is like a three part story. But as they typically, they all tied together at some point.
@@ -257,7 +257,7 @@ Okay, because I remember the original.
 I love Black Mirror. I find it slightly uneven, but that Christmas special is among the tightest, most efficient screenwriting I have come across in film or television. Boy, like every Thing that that show does to communicate to you the world that you're in and how much it doesn't communicate and lets you fill in, like you arrive and you're in some sort of Antarctic way station that these two guys have been in for five years. You understand this from the exposition, and you just fill in like, oh, it's somehow the post apocalypse and these guys are it's some kind of penance or prison or something,
 
 [00:08:21] Norm:  
-and they tell each other stories.
+And they tell each other stories.
 
 [00:08:22] Adam:  
 We'll just go with it, yeah,
@@ -299,16 +299,16 @@ Yep.
 So it's like if you put on a VR helmet and so did your partner, and the two of you did it, but while VR doing it with somebody else or in another time,
 
 [00:09:47] Norm:  
-memories of better times.
+Memories of better times.
 
 [00:09:47] Adam:  
 Yeah,
 
 [00:09:47] Norm:  
-that's
+That's
 
 [00:09:49] Adam:  
-totally. And I mean that is about as dark as you can get in terms of being disconnected from your reality and the like. You get to see their eyes are sort of glazed over, like their pupils turn gray when they're doing this. So you first you see them doing it, and you realize, oh, I'm looking at their POV of doing it. Then you cut to these two in bed, and both their eyes are gray, and they're like not actually present with each other, and it's really dark and intense.
+Totally. And I mean that is about as dark as you can get in terms of being disconnected from your reality and the like. You get to see their eyes are sort of glazed over, like their pupils turn gray when they're doing this. So you first you see them doing it, and you realize, oh, I'm looking at their POV of doing it. Then you cut to these two in bed, and both their eyes are gray, and they're like not actually present with each other, and it's really dark and intense.
 
 [00:10:12] Norm:  
 I mean, it's intense. We're not going to spoil Blade Runner and talk too much about it because we did an hour of that last week. But a lot of Blade Runner had that kind of feeling of that projecting a future, a fantasy alternate reality, and a lot of that's intentional. And I do want to say one thing we didn't talk about last week is there's an upcoming book.
@@ -320,7 +320,7 @@ Yes. Oh, yes, yes.
 So it's a lot of these films come out with art books. You know, the making of
 
 [00:10:36] Adam:  
-most big aesthetically important films have some large coffee table book that associate that comes out with them.
+Most big aesthetically important films have some large coffee table book that associate that comes out with them.
 
 [00:10:44] Norm:  
 And this one that's coming out for Blade Runner, I don't think it's exactly out yet. They call it specifically the art and soul of Blade Runner 2049, and it was. It's not just the art of But it's really chronicles journey. How did this film get made? And it's written by. I'm apologize. I forget her name. But it's the director's partner,
@@ -332,7 +332,7 @@ Villeneuve's wife.
 Partner
 
 [00:11:04] Adam:  
-wife. Yeah, yeah. Who is a journalist?
+Wife. Yeah, yeah. Who is a journalist?
 
 [00:11:05] Norm:  
 It's a journalist. So it's 100% taken from the journalist perspective of someone who's embedded in a production, and interviewed all the participants throughout, and writing it more than just hiring a writer who's a fan and writing captions for photos.
@@ -374,7 +374,7 @@ Oh, really?
 Yeah,
 
 [00:14:28] Adam:  
-fascinating.
+Fascinating.
 
 [00:14:30] Ryan:  
 Yeah. Now, just to clarify, how many times have you seen the new one? Now,
@@ -416,22 +416,22 @@ Now, speaking of great movies, I was lucky enough, and I'm allowed to talk about
 That's good,
 
 [00:14:43] Adam:  
-and then subverts those again.
+And then subverts those again.
 
 [00:15:52] Norm:  
 Yes,
 
 [00:15:53] Adam:  
-and so you basically about halfway through, you're like, I'm just along for the ride. I hope this all works out.
+And so you basically about halfway through, you're like, I'm just along for the ride. I hope this all works out.
 
 [00:15:59] Norm:  
 And one step ahead,
 
 [00:16:00] Adam:  
-and it is such a great ride. I've never seen lighting and sets and a subtlety of the distance of this incredible world that they created. This is not Book of Life, another wonderful film that also deals deeply in Mexican culture, produced by Guillermo del Toro. This is not the same plot. It's not a ripoff. They're you know completely separate entities. And the world premiere opening of Coco will be in Mexico City. If I understand correctly,
+And it is such a great ride. I've never seen lighting and sets and a subtlety of the distance of this incredible world that they created. This is not Book of Life, another wonderful film that also deals deeply in Mexican culture, produced by Guillermo del Toro. This is not the same plot. It's not a ripoff. They're you know completely separate entities. And the world premiere opening of Coco will be in Mexico City. If I understand correctly,
 
 [00:16:27] Norm:  
-what Pixar film do you think this mostly is a sibling to?
+What Pixar film do you think this mostly is a sibling to?
 
 [00:16:31] Adam:  
 Oh wow!
@@ -449,7 +449,7 @@ If you like this type of Pixar film, because some people like they like Incredib
 Plays on multiple levels. This one also plays on multiple levels. It is an adventure story. It is a journey inside, right? So there's a lot. There's a little Inside Out. There's a little Bugs Life. Like this is what the world looks like from this perspective in a way that you didn't expect. Okay, it's Deeply musical in a way that's really important, and
 
 [00:17:13] Norm:  
-that's different.
+That's different.
 
 [00:17:14] Adam:  
 And Michael Giacchino's score is incredible. There's some beautiful songs in it that will wreck you in the best way. It was originally apparently a musical, then scaled back. It still is a little. There's a musical aspect to it, a Hollywood musical aspect to it, but it’s not essentially a musical in terms of songs pushing the plot forward. But it's really magnificent, and there's so many. I mean, basically, this is a movie you can go see three times and never see the same thing twice because you're like you start looking at oh the density again the one of the things the undersung things about Pixar they get a lot of attention for their character and story because they pay deep attention to that they get a lot of attention for the look but when you talk about the look you're talking about entire teams of people designing sets of surpassing intricacy and then lighting teams who are writing algorithms about how light moves through these worlds and the light in these worlds are Mind-bendingly lovely. So it's. I can't gush enough about it. Full disclosure. Full disclosure. Lee Unkrich, the director co-director, is a good friend of mine, and a lot of friends of mine. I have a lot of friends at Pixar, so I've already drunk that Kool Aid. Just so you know,
@@ -482,7 +482,7 @@ And it's totally true. It really does feel like a bridge between cultures in a w
 Okay,
 
 [00:19:01] Unknown speaker:  
-can't wait.
+Can't wait.
 
 [00:19:02] Ryan:  
 I have to watch it.
@@ -491,7 +491,7 @@ I have to watch it.
 Yeah,
 
 [00:19:02] Ryan:  
-totally awesome. I'm super excited.
+Totally awesome. I'm super excited.
 
 [00:19:05] Norm:  
 Visually, so in terms of the Disney World, somebody did over the weekend. I was a quick shout out. We have in San Francisco the Walt Disney Family Museum, which is I think it's a hidden gem,
@@ -500,7 +500,7 @@ Visually, so in terms of the Disney World, somebody did over the weekend. I was 
 Amazing museum,
 
 [00:19:15] Norm:  
-a great museum. If you're any a fan of Anything related to Disney culture or just history of animation in general, and it's kind of secluded. It's in the Presidio, but they also do special exhibitions. So you know the history of like Snow White and Seven Dwarfs or Pinocchio, and most recently one of their what's going ongoing exhibition right now until January is the work of an artist named Eyvind, Eyvind Earle. It's a weird like old timey 1920 name E I W or E Y V I N D. But he was the lead concept artist for Sleeping Beauty. So when you think of Sleeping Beauty and all that gothic pastel like and all the trees looking very square, like that was all him. And it's his entire breadth of work because he worked until he died in 2000. And I just went to see the exhibit, and it was really breathtaking.
+A great museum. If you're any a fan of Anything related to Disney culture or just history of animation in general, and it's kind of secluded. It's in the Presidio, but they also do special exhibitions. So you know the history of like Snow White and Seven Dwarfs or Pinocchio, and most recently one of their what's going ongoing exhibition right now until January is the work of an artist named Eyvind, Eyvind Earle. It's a weird like old timey 1920 name E I W or E Y V I N D. But he was the lead concept artist for Sleeping Beauty. So when you think of Sleeping Beauty and all that gothic pastel like and all the trees looking very square, like that was all him. And it's his entire breadth of work because he worked until he died in 2000. And I just went to see the exhibit, and it was really breathtaking.
 
 [00:20:08] Adam:  
 Is it really?
@@ -545,19 +545,19 @@ Really, really, just puts you into the middle of it. And when you watch, you don
 Did not know,
 
 [00:22:24] Adam:  
-and they get it right, like most of the time on the first or second try, and that when you think about a 95-piece orchestra is like,
+And they get it right, like most of the time on the first or second try, and that when you think about a 95-piece orchestra is like,
 
 [00:22:33] Norm:  
 Well, that's
 
 [00:22:33] Adam:  
-mind-blowing.
+Mind-blowing.
 
 [00:22:34] Norm:  
 That's why the conductors there,
 
 [00:22:36] Adam:  
-and to watch them do their thing live is super thrilling.
+And to watch them do their thing live is super thrilling.
 
 [00:22:38] Norm:  
 I mean, I was super skeptical when Hans Zimmer said he was going to headline Coachella, but from every indication, that was a transformative experience for everyone who attended Coachella this past year.
@@ -590,7 +590,7 @@ It's one of those things that just before we sat down to record this. Podcast. R
 Yes.
 
 [00:24:18] Norm:  
-things for the show, and it's awesome. It was just incredible to be a fly on the wall to watch you build something and tinker with something that these thousands of people are going to get to see.
+Things for the show, and it's awesome. It was just incredible to be a fly on the wall to watch you build something and tinker with something that these thousands of people are going to get to see.
 
 [00:24:36] Adam:  
 Yeah, I am trying to figure out a way to you know dunk a kid's hand into a pot of boiling water safely. Safely.
@@ -599,7 +599,7 @@ Yeah, I am trying to figure out a way to you know dunk a kid's hand into a pot o
 Yeah,
 
 [00:24:44] Adam:  
-these are the kind of things we're trying to work out. Oh, how is that going to work out? You are just going to have to come and see how it goes.
+These are the kind of things we're trying to work out. Oh, how is that going to work out? You are just going to have to come and see how it goes.
 
 [00:24:50] Norm:  
 And if you are in San Francisco, end of next week is tested live show Saturday, October 28 at the Castro Theatre, our fourth annual one.

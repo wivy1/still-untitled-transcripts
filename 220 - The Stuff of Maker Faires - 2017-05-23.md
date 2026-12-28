@@ -11,10 +11,10 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:09] Norm:  
-and I'm Norm,
+And I'm Norm,
 
 [00:00:10] Adam:  
-and we have a special guest. Ian Cole.
+And we have a special guest. Ian Cole.
 
 [00:00:13] Will:  
 Hi, Ian. It's good to meet you.
@@ -41,7 +41,7 @@ Organizationally, for Nation of Makers, since you're based in Florida and your n
 Yeah. So when the when Nation of Makers was being formed late last year, there was thought to sort of geographic diversity. There was also thought to the type of spaces and for example, Harley, who's the co-founder of Burning Man is also on the board, and I think that really brings just you know yet another dynamic to it. People tend to think of makerspaces as being a lot of times sort of purely electronics or purely you know laser cutters, and while that's maybe core, I love when people come into our space and they're like, " There's so much art," and you go, " Yeah, that's kind of the point." Art is making too,
 
 [00:01:56] Adam:  
-and one of the things that drives me crazy about visiting makerspaces is they're often quite pristine, and I don't see enough shit on the walls. And I keep on advocating, like you guys need to take seven iterations of a project and put them all up in a row on the right.
+And one of the things that drives me crazy about visiting makerspaces is they're often quite pristine, and I don't see enough shit on the walls. And I keep on advocating, like you guys need to take seven iterations of a project and put them all up in a row on the right.
 
 [00:02:12] Ian:  
 Absolutely,
@@ -53,7 +53,7 @@ But I visited a space called Incite Focus in Detroit just last week. Again, ever
 Wow,
 
 [00:02:13] Adam:  
-who's giving them hundreds of acres in the middle of the city to develop sustainable housing that's being built by its residents?
+Who's giving them hundreds of acres in the middle of the city to develop sustainable housing that's being built by its residents?
 
 [00:02:49] Will:  
 That's amazing. You need to go to NYC Resistor sometime, Adam. Because Norm and I went there years. It was one of the first you know makerspaces we went to, and it is. Trust me, you'll feel right at home. It's, it is dense and rich, and it has the detritus of 1,000 in-progress projects, kind of strewn throughout.
@@ -80,13 +80,13 @@ I thought I should never again visit a makerspace without bringing a picture, bu
 Or make something
 
 [00:03:47] Ian:  
-some sparks
+Some sparks
 
 [00:03:47] Norm:  
-to bring there,
+To bring there,
 
 [00:03:49] Adam:  
-or make something and bring it. Yes, something to put on the walls because they need to. I get obviously. I gain energy from chaos.
+Or make something and bring it. Yes, something to put on the walls because they need to. I get obviously. I gain energy from chaos.
 
 [00:03:49] Unknown speaker:  
 Right, right, right.
@@ -104,7 +104,7 @@ Yep.
 And you left behind, like I think of some of the amazing salvage places I've been, and you find these like really cool bits. And if you just kind of pin that thing to the wall with maybe a little bit of history of what it was,
 
 [00:04:30] Will:  
-the belt punches.
+The belt punches.
 
 [00:04:31] Adam:  
 Right. Yeah. Well, and I have, I actually have a collection here and there in these cases. I'm trying to see if I can see one right now. I love buying tools that have clearly they were used to do something, but what they were meant for is a mystery.
@@ -140,13 +140,13 @@ That's a good one.
 That is a very good one. So speaking of bringing people around from all over the world into maker spaces and connecting people, this weekend in San Francisco was Bay Area Maker Faire,
 
 [00:05:23] Ian:  
-the big one.
+The big one.
 
 [00:05:23] Will:  
 It's it is the
 
 [00:05:32] Adam:  
-mothership.
+Mothership.
 
 [00:05:33] Ian:  
 [unclear: Yes / The mothership].
@@ -158,19 +158,19 @@ I have long long said it is my favorite weekend of the year. That has only becom
 Yeah,
 
 [00:05:45] Will:  
-but it's always exceptional, and I'm sure you're in town partly for that, among other things.
+But it's always exceptional, and I'm sure you're in town partly for that, among other things.
 
 [00:05:45] Ian:  
 I am,
 
 [00:05:45] Will:  
-and I just I think we should talk about Maker Faire because like
+And I just I think we should talk about Maker Faire because like
 
 [00:05:45] Unknown speaker:  
 Yeah,
 
 [00:05:45] Will:  
-we haven't talked about this stuff and. We don't talk about this enough, and it's important.
+We haven't talked about this stuff and. We don't talk about this enough, and it's important.
 
 [00:05:59] Norm:  
 Yeah, and we're most familiar, of course, with the Bay Area Maker Faire.
@@ -179,7 +179,7 @@ Yeah, and we're most familiar, of course, with the Bay Area Maker Faire.
 Sure,
 
 [00:05:59] Norm:  
-it's a talk of sermon every year. We'll have that video on the site; it might be up on the site right now.
+It's a talk of sermon every year. We'll have that video on the site; it might be up on the site right now.
 
 [00:06:08] Ian:  
 But he was preaching yesterday.
@@ -188,10 +188,10 @@ But he was preaching yesterday.
 Yeah, it was good. Preaching the makers. What did you ride out? I discovered this year that the best time to see the crowded parts of Maker Faire are when you're talking. Because we were walking around yesterday, my wife was like, " Where the hell did everybody go? It's there's nobody in the dark room. There's nobody in the yeah." So, so
 
 [00:06:25] Adam:  
-along those lines, I ran into Rodney Brooks last year from MIT, and he said, " You, I can't do his accent, but his charming Australian accent." And he said, " You gave me the worst public experience, public speaking experience I've ever had." And I was like, " Why?" And he's like, " I followed you at Maker Faire years ago and watched this room empty out." I'm sorry, Rodney. Um, yeah, so I gave a sermon yesterday, and I rode out. Have you ever seen that giant the French group that makes the giant puppets, the marionette little girl that's like. 30 feet high and operated from cranes,
+Along those lines, I ran into Rodney Brooks last year from MIT, and he said, " You, I can't do his accent, but his charming Australian accent." And he said, " You gave me the worst public experience, public speaking experience I've ever had." And I was like, " Why?" And he's like, " I followed you at Maker Faire years ago and watched this room empty out." I'm sorry, Rodney. Um, yeah, so I gave a sermon yesterday, and I rode out. Have you ever seen that giant the French group that makes the giant puppets, the marionette little girl that's like. 30 feet high and operated from cranes,
 
 [00:06:56] Norm:  
-spiders, the elephants.
+Spiders, the elephants.
 
 [00:06:58] Adam:  
 Those guys had this giant ant the size of a Volvo station wagon.
@@ -200,7 +200,7 @@ Those guys had this giant ant the size of a Volvo station wagon.
 Yes, a machine.
 
 [00:07:02] Adam:  
-made out of wood. What's that?
+Made out of wood. What's that?
 
 [00:07:04] Ian:  
 La Machine.
@@ -227,7 +227,7 @@ I was trying to think, how did they bring that over here? Because I've seen phot
 Yeah,
 
 [00:07:31] Norm:  
-it's a big shipping container, and then reassembled.
+It's a big shipping container, and then reassembled.
 
 [00:07:38] Adam:  
 And then there’s a task that’s got to leave like you know three months ago.
@@ -278,10 +278,10 @@ Well, and they made a baby elephant costume that is a single person operates it,
 Of course you have.
 
 [00:09:11] Adam:  
-because I love it.
+Because I love it.
 
 [00:09:13] Ian:  
-of course you have
+Of course you have
 
 [00:09:13] Adam:  
 Right
@@ -374,7 +374,7 @@ Yeah, some of the more spectacular things. They're in the big expo hall. There's
 Oh, that’s.
 
 [00:15:07] Norm:  
-the with 3D designs. So he brought his completely one third scale working engines. Wow. Not completely working. They are all 3D printed. 95% with some minor hardware.
+The with 3D designs. So he brought his completely one third scale working engines. Wow. Not completely working. They are all 3D printed. 95% with some minor hardware.
 
 [00:15:26] Ian:  
 Files online.
@@ -398,7 +398,7 @@ Half a dozen of them, and then he's also done a transmission, which he said he d
 Right.
 
 [00:15:36] Norm:  
-how a transmission works. You have to see it.
+How a transmission works. You have to see it.
 
 [00:15:38] Will:  
 Yeah.
@@ -488,7 +488,7 @@ A sheet of plywood, full sheet of plywood, three quarter inch, and then you have
 But it has a router, and so the best part is the weights are two bricks,
 
 [00:17:42] Will:  
-of course.
+Of course.
 
 [00:17:43] Norm:  
 You put your own bricks; they don't ship the bricks.
@@ -536,7 +536,7 @@ So I did my usual shtick. This year, as I gave a my Sunday talk at around noon, 
 It's always interesting,
 
 [00:21:18] Adam:  
-but there was a repeated answer which upset me, and I really want to drive it home, which was people saying, " Oh, I didn't make. I don't make anything. I code." That counts. And I, this is what I kept saying. Yeah. But I think I want a T-shirt that says, " Coding is making." Like,
+But there was a repeated answer which upset me, and I really want to drive it home, which was people saying, " Oh, I didn't make. I don't make anything. I code." That counts. And I, this is what I kept saying. Yeah. But I think I want a T-shirt that says, " Coding is making." Like,
 
 [00:21:35] Ian:  
 I'll make you that shirt.
@@ -548,7 +548,7 @@ Thank you.
 All right,
 
 [00:21:36] Adam:  
-because we need that. It amazed me that coders can go to makers maker faires and still think that they are somehow outside a loop, when they are completely inside the same nucleus that we're all playing around in.
+Because we need that. It amazed me that coders can go to makers maker faires and still think that they are somehow outside a loop, when they are completely inside the same nucleus that we're all playing around in.
 
 [00:21:50] Ian:  
 Most of those projects have code in them at some point, whether it's mechanical code or electronic code. But to your point, we even see this in Orlando in trying to recruit independent gamers or whatever. Is that they feel like they're outside our circle? And we had that originally with artists. We have a call for makers each year where we say, okay, you may now come and apply, and we would get the question, well, when is your call for artists?
@@ -566,13 +566,13 @@ And just to be clear, when you put out the call for makers, if people apply and 
 Oh, no, no.
 
 [00:22:16] Will:  
-for booth space and all that?
+For booth space and all that?
 
 [00:22:24] Ian:  
 No, absolutely not. So the general rule for maker faires is if you're just exhibiting, it is free. You know, the event itself pays for the space, and you pay for your exhibit and what you're doing. If you're selling, if you're a commercial maker, then usually there's some low fee, and that's very dependent on the specific fair. And some fairs are free fairs, some are paid. So it just really depends on the market. But generally, no, your person just exhibiting that thing that. They made is there for free,
 
 [00:22:53] Will:  
-and that's the way it works for this maker for Bay Area and every like you if you apply to be a maker and you get in then it's you have to get there and you have to bring your stuff and you have to make the stuff that you bring but otherwise you just get a space to show off what cool thing you've built
+And that's the way it works for this maker for Bay Area and every like you if you apply to be a maker and you get in then it's you have to get there and you have to bring your stuff and you have to make the stuff that you bring but otherwise you just get a space to show off what cool thing you've built
 
 [00:23:07] Norm:  
 And you never feel like you're being sold something
@@ -581,19 +581,19 @@ And you never feel like you're being sold something
 Yeah.
 
 [00:23:07] Norm:  
-when you're chatting with someone
+When you're chatting with someone
 
 [00:23:11] Adam:  
-even when you're talking to the you know
+Even when you're talking to the you know
 
 [00:23:11] Unknown speaker:  
 Yeah yeah
 
 [00:23:11] Adam:  
-people
+People
 
 [00:23:13] Norm:  
-and sometimes I want to buy the thing but no they're not selling it they just made the one
+And sometimes I want to buy the thing but no they're not selling it they just made the one
 
 [00:23:18] Adam:  
 I also want to give a shout out to Dale Dougherty and Sherry Huss
@@ -605,16 +605,16 @@ Yeah absolutely
 And the whole crew that puts on the Bay Area Maker Faire. I've known Sherry now for a decade or more than a decade and her level of calm given what I know is going through her brain
 
 [00:23:33] Ian:  
-she's amazing
+She's amazing
 
 [00:23:34] Adam:  
-blows my freaking mind and that whole team everyone from the people directing traffic to the people making sure the food's moving. And the attitude is one of such sunniness and brightness and it's hot as balls.
+Blows my freaking mind and that whole team everyone from the people directing traffic to the people making sure the food's moving. And the attitude is one of such sunniness and brightness and it's hot as balls.
 
 [00:23:49] Will:  
 Or raining,
 
 [00:23:51] Adam:  
-and there's tens of thousands of people coming through the gate every hour, and it is just the type of sweet atmosphere that I find really engenders that sort of cross discussion and cross inspiration.
+And there's tens of thousands of people coming through the gate every hour, and it is just the type of sweet atmosphere that I find really engenders that sort of cross discussion and cross inspiration.
 
 [00:24:04] Will:  
 And over the last few years, especially, they've evolved that the Bay Area one a lot, so it's much more humane. Like if you went five years ago and you found it was really crowded in the inside areas, or it was too loud in the dark space, or they've done it. They made some tough decisions, like getting rid of onsite parking and making everybody take shuttles in, which I know had to be like I know they had to talk about that stuff at length. They reduced the amount of booth space in the big interior areas so that the aisles are wider and you're not you know you're no longer feel claustrophobic and like that stuff isn't easy. I know, and the fact that they did it made it a much better event for everybody. And then they kind of counteracted a lot of the lost space by by using the parking lots for tents and more outdoor areas.
@@ -623,7 +623,7 @@ And over the last few years, especially, they've evolved that the Bay Area one a
 Yeah,
 
 [00:24:47] Will:  
-it's really good. It's a phenomenal event, and it's really well run, and those guys do awesome work.
+It's really good. It's a phenomenal event, and it's really well run, and those guys do awesome work.
 
 [00:24:52] Ian:  
 Yeah, they had a great program this year. I don't know if it's the first year, but they had producers from the other regional fairs come in and work as crew.
@@ -704,13 +704,13 @@ Yeah, and they're not small.
 No,
 
 [00:27:33] Ian:  
-that's the sort of humorous part is there's this definition of mini Maker Faire, but it's only mini because you're comparing against Bay Area, which is 100 plus thousand people,
+That's the sort of humorous part is there's this definition of mini Maker Faire, but it's only mini because you're comparing against Bay Area, which is 100 plus thousand people,
 
 [00:27:44] Adam:  
-and it's not small, and it's not small in scope either. You're still also going to see mind blowing constructions that people made one of
+And it's not small, and it's not small in scope either. You're still also going to see mind blowing constructions that people made one of
 
 [00:27:53] Will:  
-or that won't travel to the To New York or San Francisco, right?
+Or that won't travel to the To New York or San Francisco, right?
 
 [00:27:53] Adam:  
 Exactly.
@@ -746,7 +746,7 @@ But when you won that, that that was then fuel, right?
 Yes,
 
 [00:29:10] Ian:  
-that was fuel to get you to do the next thing.
+That was fuel to get you to do the next thing.
 
 [00:29:15] Adam:  
 Totally, I couldn't believe that such a thing could had happened and could like could go on my resume and was this. Yeah, you're right.
@@ -782,13 +782,13 @@ Thanks for having me.
 I realized I was driving back and forth to L.A. a lot lately. We need a sign out. We don't have a sign out. And most podcasts have like they say stay spicy or you know there's some like some sort of that was a bad well I don't want to
 
 [00:31:55] Adam:  
-that's the Spice Girls podcast, right?
+That's the Spice Girls podcast, right?
 
 [00:31:56] Will:  
 Yeah, it's just just three. just three of the five
 
 [00:31:59] Adam:  
-going to show up on the Spice Girls podcast.
+Going to show up on the Spice Girls podcast.
 
 [00:31:59] Will:  
 No, she's not going to do that.
@@ -812,7 +812,7 @@ Make stuff.
 Stuff. Make stuff. Oh, okay. Well,
 
 [00:32:08] Ian:  
-you guys, let us know what you think.
+You guys, let us know what you think.
 
 [00:32:08] Will:  
 We'll see you all next week.

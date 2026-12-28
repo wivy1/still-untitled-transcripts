@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:10] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:11] Will:  
 You got your batfleck there with that one. I have to say, I'm kind of surprised at the shirt today, Adam.
@@ -29,7 +29,7 @@ I think Thing Two picked this up for me at Comic Con last year.
 Oh, oh, so a lightly licensed shirt,
 
 [00:01:32] Adam:  
-lightly, yeah, exactly. And actually, I'm not wearing it because of the logo. I'm wearing it because it's a nice shirt. I like it.
+Lightly, yeah, exactly. And actually, I'm not wearing it because of the logo. I'm wearing it because it's a nice shirt. I like it.
 
 [00:01:39] Norm:  
 I favor nice shirts all the time now. Over it doesn't matter what's on it.
@@ -101,7 +101,7 @@ So let's talk about his pedigree.
 Yeah,
 
 [00:03:38] Norm:  
-because he has scored the past Star Trek movies. He did The Incredibles.
+Because he has scored the past Star Trek movies. He did The Incredibles.
 
 [00:03:46] Adam:  
 He did The Incredibles. He did all of Pete Docter's films.
@@ -125,7 +125,7 @@ Yep.
 And very
 
 [00:04:04] Adam:  
-alias. He started with alias,
+Alias. He started with alias,
 
 [00:04:04] Norm:  
 Yeah.
@@ -134,10 +134,10 @@ Yeah.
 And his beginning was he went to film school, then he went to Juilliard, then he was in marketing for years,
 
 [00:04:14] Will:  
-as one does,
+As one does,
 
 [00:04:16] Adam:  
-making a living like on the side doing composing for video games.
+Making a living like on the side doing composing for video games.
 
 [00:04:21] Will:  
 Well, video games. It turns out the composing video games is hard because you need dynamic scores, which means that they then have to generate either tons and tons of music with these weird transitions or build a really complex software thing that blends the two performances. Guess what people usually do?
@@ -203,7 +203,7 @@ right? Because you think of performers like musicians. One in orchestration, it'
 It's a it's incredible, and then what's really amazing is you are sitting in this. So it's a historical room. Jaws was recorded in this room. Shirley Temple used to make movies in this room. The tracks for the old sets are still in the ceiling. It's a legendary place, like any place on a studio lot, like many buildings on the studio lot. This one has a tremendous history. The insane competency of watching the musicians do their thing is like a magic trick happening that 100 people are doing perfectly every single time
 
 [00:07:02] Will:  
-in sync.
+In sync.
 
 [00:07:03] Adam:  
 But then
@@ -212,7 +212,7 @@ But then
 Yeah,
 
 [00:07:03] Adam:  
-you'll have like. Justin will be like, " Hey, when the blah blah blah does the blah blah blah? Can the strings be a little more like dent dent dent?" And and Michael go, " Yeah." And then he'll push a button and be like, " On 87, I want the strings to go mezzo forte," right? Like this whole language, and that's all he needs to say to say, and like the strings will all reach out and make a little tick mark on their scores, and then they get it right the next time.
+You'll have like. Justin will be like, " Hey, when the blah blah blah does the blah blah blah? Can the strings be a little more like dent dent dent?" And and Michael go, " Yeah." And then he'll push a button and be like, " On 87, I want the strings to go mezzo forte," right? Like this whole language, and that's all he needs to say to say, and like the strings will all reach out and make a little tick mark on their scores, and then they get it right the next time.
 
 [00:07:29] Will:  
 So is he is, but he's not like standing up in front of the
@@ -236,7 +236,7 @@ right? So they have the movie playing. And it's playing on a big screen, and it'
 a downbeat
 
 [00:08:27] Adam:  
-perfectly, right? And those actually have like a visual cue on the tape that is playing for the conductor.
+Perfectly, right? And those actually have like a visual cue on the tape that is playing for the conductor.
 
 [00:08:34] Norm:  
 Ah, so someone in the editing suite, whether it's Justin or his editor, they know like the beat. Okay, this for this take, we need to have that cue so that when the note needs to drop here, or
@@ -266,7 +266,7 @@ Yeah, no, they don't. They don't. They have a single large room, but people are 
 Yeah,
 
 [00:09:30] Adam:  
-the violins are all together. The basses, the stand up basses, and the cellos are all together. The percussionists are all in the way back behind not a wall, but there is like a barrier of glass to again hopefully sequester much of their sound so it doesn't spill into the other mics. And then it's not like everyone has an individual mic either. There, I don't think that actually
+The violins are all together. The basses, the stand up basses, and the cellos are all together. The percussionists are all in the way back behind not a wall, but there is like a barrier of glass to again hopefully sequester much of their sound so it doesn't spill into the other mics. And then it's not like everyone has an individual mic either. There, I don't think that actually
 
 [00:10:05] Unknown speaker:  
 [speaker unclear: Adam / Will] probably just boom.
@@ -314,7 +314,7 @@ How long? Like how this is a multi-day process. I assume?
 Yeah, multi-day. I have no idea how long, but I mean, I was asking. I was like, on Lost, and he was like, yeah, we had to do this every week
 
 [00:11:25] Will:  
-with a full orchestra.
+With a full orchestra.
 
 [00:11:25] Adam:  
 Uh huh.
@@ -332,7 +332,7 @@ That's
 Oh man,
 
 [00:11:30] Norm:  
-talking about
+Talking about
 
 [00:11:30] Adam:  
 23 episodes a year times
@@ -368,13 +368,13 @@ no not that version
 Okay
 
 [00:12:10] Norm:  
-but talk about what a great that would be a great VR experience to put in pull you in that room or for someone to play their own instrument along with you know a score
+But talk about what a great that would be a great VR experience to put in pull you in that room or for someone to play their own instrument along with you know a score
 
 [00:12:23] Adam:  
 That’d be cool.
 
 [00:12:23] Will:  
-slide whistle
+Slide whistle
 
 [00:12:25] Norm:  
 Yeah you could be the triangle yeah
@@ -383,7 +383,7 @@ Yeah you could be the triangle yeah
 Hey don't knock the triangle guy that's a hard job
 
 [00:12:29] Adam:  
-he has to get it right every single time
+He has to get it right every single time
 
 [00:12:29] Will:  
 every single time
@@ -398,10 +398,10 @@ major percussionist sorry I'm sorry
 I wonder if the musicians because they don't get to have a strong bond with that the music if they are detached at all because if they're working on this just for like this you know they have to move from movie to movie picture to picture it's completely different than let's say a Broadway musical
 
 [00:13:04] Adam:  
-oh right
+Oh right
 
 [00:13:05] Norm:  
-where they're playing the same thing and then they can develop a relationship with the performers
+Where they're playing the same thing and then they can develop a relationship with the performers
 
 [00:13:09] Adam:  
 I see what you mean I. The level of professionalism and yet also the thrill that the orchestra was getting at playing this music was clear.
@@ -455,19 +455,19 @@ Yeah,
 Yeah,
 
 [00:14:08] Norm:  
-fantastic. I love movie scores. I think they don't get enough appreciation. The one thing I wish composer - I don't know who decides this - if it's a composer,
+Fantastic. I love movie scores. I think they don't get enough appreciation. The one thing I wish composer - I don't know who decides this - if it's a composer,
 
 [00:14:17] Will:  
 Yeah -
 
 [00:14:17] Norm:  
-who names the songs, because
+Who names the songs, because
 
 [00:14:20] Will:  
-you mean the spoiler problem,
+You mean the spoiler problem,
 
 [00:14:21] Norm:  
-spoiler problem.
+Spoiler problem.
 
 [00:14:21] Will:  
 Ah,
@@ -506,7 +506,7 @@ That's okay. I would take that.
 He has pictures of himself on set in the stormtrooper uniform and sitting in the cockpit of the Millennium Falcon. I think
 
 [00:15:14] Norm:  
-is he the one that like that they turn away when they do that when Kylo Ren does the rage bit
+Is he the one that like that they turn away when they do that when Kylo Ren does the rage bit
 
 [00:15:21] Will:  
 Maybe it's it you know the Amazon MP3 tracks don't list the spoiler.
@@ -599,7 +599,7 @@ That's pretty scary.
 Yeah.
 
 [00:17:05] Norm:  
-that's a good bit of piece of writing.
+That's a good bit of piece of writing.
 
 [00:17:06] Adam:  
 Yeah, it is. It's a terrific. It's a terrifically written movie for all of its terrible racial and sexual politics, as I said last week.
@@ -620,7 +620,7 @@ Trading Places also holds up perfectly and is shockingly. It's a masterpiece. Tr
 Yeah, I was going to say
 
 [00:17:32] Adam:  
-forget about the gorilla scene.
+Forget about the gorilla scene.
 
 [00:17:32] Will:  
 Just we'll move over. We'll gloss over.
@@ -674,7 +674,7 @@ And so I mentioned this at Comic Con. Bandai has made some Star Wars kits,
 Mm-hmm.
 
 [00:18:22] Adam:  
-including a really magnificently detailed Millennium Falcon that's this big.
+Including a really magnificently detailed Millennium Falcon that's this big.
 
 [00:18:27] Norm:  
 Mm-hmm.
@@ -686,7 +686,7 @@ Really?
 Yeah. It's gorgeous,
 
 [00:18:29] Will:  
-and it's all snapped together.
+And it's all snapped together.
 
 [00:18:30] Adam:  
 It is all snapped together. I want to do it as a one day build because I'd love to do a paint.
@@ -725,7 +725,7 @@ Wow.
 Um, they
 
 [00:18:58] Will:  
-the stumpy with the stumpy back.
+The stumpy with the stumpy back.
 
 [00:19:00] Adam:  
 Yeah, Stumpy back.
@@ -788,7 +788,7 @@ Yeah, yeah, yeah. He looks like Michael Ironside.
 He looks like Michael Ironside, who also looks like Peter Sagal. Or Peter Sagal
 
 [00:20:08] Will:  
-looks like
+Looks like
 
 [00:20:08] Adam:  
 Yeah , Peter Sagal, the NPR host, bears a somewhat of a resemblance to John Saxon.
@@ -809,7 +809,7 @@ So it's basically it's another origin story kind of, but it basically tells the 
 Very cool.
 
 [00:20:34] Will:  
-and I think that the run just ended with the seventh issue, but I'm not sure.
+And I think that the run just ended with the seventh issue, but I'm not sure.
 
 [00:20:34] Adam:  
 Awesome.
@@ -842,7 +842,7 @@ That's true.
 That's a good point. Yeah. So, anyway, that's it for today. I guess
 
 [00:21:22] Adam:  
-that's it for today.
+That's it for today.
 
 [00:21:23] Norm:  
 Awesome.

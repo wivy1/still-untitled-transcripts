@@ -77,13 +77,13 @@ Okay,
 GoBots
 
 [00:01:33] Norm:  
-robots who are
+Robots who are
 
 [00:01:34] Adam:  
 Yeah,
 
 [00:01:34] Norm:  
-they're not worn by people,
+They're not worn by people,
 
 [00:01:36] Will:  
 Right?
@@ -92,7 +92,7 @@ Right?
 And
 
 [00:01:37] Will:  
-the robots are their own people.
+The robots are their own people.
 
 [00:01:38] Norm:  
 It's an important distinction. I just like the way they look.
@@ -188,13 +188,13 @@ Yes, co-molded.
 Wow,
 
 [00:03:37] Norm:  
-three times,
+Three times,
 
 [00:03:38] Adam:  
-dude,
+Dude,
 
 [00:03:38] Norm:  
-in one piece.
+In one piece.
 
 [00:03:40] Adam:  
 I'm speechless. I had no idea that it. I mean I knew my knowledge of that had extended only to that Tamiya had the best molds because they had the tightest castings. But I am but a baby in the woods in my knowledge. Given this is amazing.
@@ -212,7 +212,7 @@ And there, I guess there are hundreds, if not like thousands, of different kits 
 wow,
 
 [00:04:18] Norm:  
-you walk into these shops that are as big as maybe a large closet, a large walk-in closet, and just wall to wall.
+You walk into these shops that are as big as maybe a large closet, a large walk-in closet, and just wall to wall.
 
 [00:04:26] Adam:  
 Amazing
@@ -224,7 +224,7 @@ Are these kits and sets.
 So did you get any? That's where you
 
 [00:04:31] Norm:  
-got. Yeah, I did get some there, and also use that as an opportunity to kind of inventory and
+Got. Yeah, I did get some there, and also use that as an opportunity to kind of inventory and
 
 [00:04:37] Adam:  
 see what's out there. So then you can help me pick out a good one.
@@ -293,7 +293,7 @@ She had Oscar Madison, Oscar Goldman,
 Goldman,
 
 [00:05:45] Will:  
-and
+And
 
 [00:05:46] Adam:  
 Oscar Madison is the odd couple.
@@ -329,7 +329,7 @@ Oh, Starship Troop! It's just Starship Troopers like six times.
 You got
 
 [00:06:31] Will:  
-who's in Robocop?
+Who's in Robocop?
 
 [00:06:32] Adam:  
 Ice Pirates.
@@ -383,7 +383,7 @@ I think it might. I think
 I haven't watched Enter the Dragon in a long time,
 
 [00:06:59] Adam:  
-and not many people know this, but. Peter Sagal, the charming, brilliant, and amazing NPR host of Wait, Wait, Don't Tell Me, is a ringer for Michael Ironsides. He looks like a handsomer Michael Ironsides.
+And not many people know this, but. Peter Sagal, the charming, brilliant, and amazing NPR host of Wait, Wait, Don't Tell Me, is a ringer for Michael Ironsides. He looks like a handsomer Michael Ironsides.
 
 [00:07:13] Will:  
 I was at a conference that he was at earlier this year, and I was walking around. I was like, " Is Michael Ironsides here?" So he's like, " No, that's just Peter Sagal."
@@ -503,16 +503,16 @@ Wow.
 And um. Yeah, and did like the I used the same masks for both and just held them up and yeah it was good
 
 [00:09:05] Adam:  
-and F15 for you
+And F15 for you
 
 [00:09:07] Norm:  
 F15 strike eagle
 
 [00:09:08] Adam:  
-how deep did you go into the cockpit like did you
+How deep did you go into the cockpit like did you
 
 [00:09:11] Will:  
-not
+Not
 
 [00:09:12] Norm:  
 No
@@ -521,16 +521,16 @@ No
 I mean I painted the console but badly
 
 [00:09:15] Adam:  
-this is something I see on I love cockpits I have a whole folder full of pictures of them and I sometimes glory over the online community of people who just do cockpits every instrument every button every switch it's really lovely I was also recently looking at amazing paper models of the Mercury cockpit from Mercury capsule so
+This is something I see on I love cockpits I have a whole folder full of pictures of them and I sometimes glory over the online community of people who just do cockpits every instrument every button every switch it's really lovely I was also recently looking at amazing paper models of the Mercury cockpit from Mercury capsule so
 
 [00:09:40] Norm:  
-so that's the thing that's going to go away sometime in the future the cockpits will lose all their buttons
+So that's the thing that's going to go away sometime in the future the cockpits will lose all their buttons
 
 [00:09:46] Adam:  
 Yeah
 
 [00:09:46] Norm:  
-and there's going to be touchscreens well they don't have pilots maybe two buttons like in the Tesla
+And there's going to be touchscreens well they don't have pilots maybe two buttons like in the Tesla
 
 [00:09:51] Adam:  
 Yeah
@@ -578,10 +578,10 @@ Oh really
 Yeah cockpits. I thought that was such a good no
 
 [00:10:30] Adam:  
-it was a good segue,
+It was a good segue,
 
 [00:10:32] Norm:  
-but I forced it.
+But I forced it.
 
 [00:10:33] Will:  
 I'm so glad, Norm.
@@ -602,13 +602,13 @@ Can I? So I spent an hour going through that Apollo 11 VR thing last night.
 Yeah,
 
 [00:10:42] Will:  
-which basically it's narrated by Buzz Aldrin. I think they go through and they use the actual stock recordings.
+Which basically it's narrated by Buzz Aldrin. I think they go through and they use the actual stock recordings.
 
 [00:10:51] Adam:  
 Right. Oh, but the Capcom
 
 [00:10:53] Will:  
-from Capcom and like all that stuff. The amazing thing about it is that it puts you in the cockpit of both the Columbia command module. And the lem at different times, and you can like because it's VR, you can just lean forward and look at the knobs and dials.
+From Capcom and like all that stuff. The amazing thing about it is that it puts you in the cockpit of both the Columbia command module. And the lem at different times, and you can like because it's VR, you can just lean forward and look at the knobs and dials.
 
 [00:11:09] Adam:  
 Wow,
@@ -644,10 +644,10 @@ They have a concrete saw now?
 Oh, I love that. I have one of those Husqvarna cut off
 
 [00:11:51] Will:  
-the chain, the
+The chain, the
 
 [00:11:51] Adam:  
-abrasive cut off saws. Like you cut a car in half.
+Abrasive cut off saws. Like you cut a car in half.
 
 [00:11:53] Will:  
 Yeah,
@@ -689,7 +689,7 @@ The artist, [unclear: and globe painter from NASA].
 Yeah, yeah, they're probably
 
 [00:12:45] Norm:  
-one-off gauges from NASA. I mean, I guess in the far future when we do go beyond the solar system, that would be a very nice thing to have. That would be the compass home, like always let you know what direction the blue dot is.
+One-off gauges from NASA. I mean, I guess in the far future when we do go beyond the solar system, that would be a very nice thing to have. That would be the compass home, like always let you know what direction the blue dot is.
 
 [00:12:57] Will:  
 Well, so it was interesting the Apollo 11 thing because it got me thinking about like the rise of augmented reality and how that's going to impact like
@@ -698,7 +698,7 @@ Well, so it was interesting the Apollo 11 thing because it got me thinking about
 Right
 
 [00:13:06] Will:  
-and things like self driving cars. We're not going to have dashboards in cars in 20 years. You're not going to. There's no reason to put a dashboard in a self driving car.
+And things like self driving cars. We're not going to have dashboards in cars in 20 years. You're not going to. There's no reason to put a dashboard in a self driving car.
 
 [00:13:14] Adam:  
 Right.
@@ -731,7 +731,7 @@ Nice to you know.
 Wouldn't you like
 
 [00:13:42] Norm:  
-preppers are all self? They all want to self fulfill their prophecies.
+Preppers are all self? They all want to self fulfill their prophecies.
 
 [00:13:45] Will:  
 Have you seen Cloverfield yet?
@@ -743,7 +743,7 @@ No, Cloverfield Lane. No, I haven't.
 Oh. Okay, so it's
 
 [00:13:54] Adam:  
-a lot to do. I just haven't gotten around to all of it.
+A lot to do. I just haven't gotten around to all of it.
 
 [00:13:56] Will:  
 I know. The cockpit thing, like, so have you seen Jeremy's pinball VR pinball game?
@@ -803,13 +803,13 @@ Yeah, so one of our listeners and viewers, Christian, who actually gave us a tes
 Doors go like this.
 
 [00:15:38] Norm:  
-bigger version. It has the doors,
+Bigger version. It has the doors,
 
 [00:15:41] Will:  
-the gullwing doors.
+The gullwing doors.
 
 [00:15:41] Norm:  
-that go like this.
+That go like this.
 
 [00:15:43] Will:  
 That's just the back doors, though, right?
@@ -839,7 +839,7 @@ Changing lanes and stuff.
 Changing lanes. No! You sit in the driver's seat and the cruise control button, which is just like your light switch, your turn signal. You flip it and you flip it again, twice, and then two lights turn on, and it basically is smart adaptive cruise control. So
 
 [00:16:42] Adam:  
-that's how you wake up Skynet.
+That's how you wake up Skynet.
 
 [00:16:44] Norm:  
 Yeah. If you activate 100 of them, then it's a fleet.
@@ -917,7 +917,7 @@ So to be in the full mindset of a passenger, if we trust the car, that's going t
 Right.
 
 [00:18:29] Norm:  
-where you can drive it and optionally you can have the autopilot, and that state of being in the driver's seat where you feel like you should be driving, but you aren't, but you're also kind of a you could be a passenger.
+Where you can drive it and optionally you can have the autopilot, and that state of being in the driver's seat where you feel like you should be driving, but you aren't, but you're also kind of a you could be a passenger.
 
 [00:18:42] Adam:  
 Yeah,
@@ -935,7 +935,7 @@ Yeah, we can totally because. You can imagine, you can trust computer 80% of the
 But I mean, I am going to be honest. By the time I hit Grapevine and start going up the giant mountain, if I am like if I haven't gotten out of the car and walked around some, I'll have a hard time being fully conscious of the road. Then,
 
 [00:19:11] Adam:  
-but you'll be like, I wonder if there is natural flavorings in this mango lassi as you are driving.
+But you'll be like, I wonder if there is natural flavorings in this mango lassi as you are driving.
 
 [00:19:15] Norm:  
 What is what's it? What is on Twitter today?
@@ -959,7 +959,7 @@ And sorry, we buried the lead. First of all, let me just say that I also got to 
 Wow,
 
 [00:19:48] Adam:  
-and
+And
 
 [00:19:49] Will:  
 I'd be afraid to drive Lloyd's Tesla.
@@ -1016,19 +1016,19 @@ I mean,
 Really,
 
 [00:20:34] Will:  
-it was the jackhammers got us all off.
+It was the jackhammers got us all off.
 
 [00:20:36] Adam:  
 It is, but the footage of the rocket landing on the platform
 
 [00:20:42] Will:  
-was so amazing. That and the Blue Origin. Did you see the Blue Origin landing too? So that they come in. Unbelievably fast,
+Was so amazing. That and the Blue Origin. Did you see the Blue Origin landing too? So that they come in. Unbelievably fast,
 
 [00:20:49] Adam:  
 Yeah,
 
 [00:20:49] Will:  
-and and so here's a fun game. If you have Kerbal Space Program, which is a video game that mimics the way rockets work, it's a rocket simulator, basically. You can try this.
+And and so here's a fun game. If you have Kerbal Space Program, which is a video game that mimics the way rockets work, it's a rocket simulator, basically. You can try this.
 
 [00:21:00] Adam:  
 Oh, really?
@@ -1040,7 +1040,7 @@ You can build a robot, a rocket in Kerbal that will let you land the first stage
 Okay,
 
 [00:21:10] Will:  
-and even in a video game, it's incredibly difficult. The fact that they come in basically uncontrolled, not uncontrolled, but just enough thrust to keep it in the right orientation,
+And even in a video game, it's incredibly difficult. The fact that they come in basically uncontrolled, not uncontrolled, but just enough thrust to keep it in the right orientation,
 
 [00:21:23] Adam:  
 yeah,
@@ -1061,7 +1061,7 @@ Yeah.
 That they're landing on a barge that's smaller than a foot, very small, smaller than a football field,
 
 [00:21:59] Adam:  
-and just as complicated, just as complex from an engineering standpoint as the rocket that's landing on it.
+And just as complicated, just as complex from an engineering standpoint as the rocket that's landing on it.
 
 [00:22:05] Will:  
 Yeah.
@@ -1070,7 +1070,7 @@ Yeah.
 I mean, all this amazing technology for the two to be able to talk to each other,
 
 [00:22:08] Will:  
-and um, yeah, I mean that that's just it. Like, if you can reduce the cost of a launch, now of course we've heard this reusable space stuff is going to make things really cheap before, because that was the promise of the space shuttle.
+And um, yeah, I mean that that's just it. Like, if you can reduce the cost of a launch, now of course we've heard this reusable space stuff is going to make things really cheap before, because that was the promise of the space shuttle.
 
 [00:22:21] Adam:  
 Yeah.
@@ -1088,10 +1088,10 @@ I think I mean it's incredible, but the hesitation is that it's so difficult to 
 Right.
 
 [00:22:59] Norm:  
-to where
+To where
 
 [00:22:59] Adam:  
-human spaceflight
+Human spaceflight
 
 [00:23:00] Norm:  
 Human spaceflight.
@@ -1130,7 +1130,7 @@ When can we get exosuits? That's all I want. I want something that lets me lift 
 They're here. They're here,
 
 [00:23:28] Will:  
-but they're assistive. I want something that makes me super strong, superhero suit.
+But they're assistive. I want something that makes me super strong, superhero suit.
 
 [00:23:31] Adam:  
 No, but it's the MegaBots. The

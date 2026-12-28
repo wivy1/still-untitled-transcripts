@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Adam:  
 Hey, everybody.
@@ -53,7 +53,7 @@ We would all lose our minds. I mean, every once every five years, when the pipes
 Well, I mean, our houses aren't built to withstand any kind of weather whatsoever,
 
 [00:01:15] Norm:  
-except earthquake.
+Except earthquake.
 
 [00:01:16] Adam:  
 Except earthquake, there. So my wife has been looking at this list of a full taxonomy of foreign words for emotions that we don't have words for here.
@@ -74,7 +74,7 @@ There's a word for that.
 Yeah, yeah,
 
 [00:01:39] Adam:  
-a book that you're excited about reading but you haven't read yet,
+A book that you're excited about reading but you haven't read yet,
 
 [00:01:41] Will:  
 Like this shrink-wrapped. Pile of shame.
@@ -128,7 +128,7 @@ Oh how dare you
 I'm just a little possum
 
 [00:03:10] Will:  
-that is not nice I'm going to turn you down.
+That is not nice I'm going to turn you down.
 
 [00:03:13] Adam:  
 We went down a rabbit hole of watching a lot of Kate McKinnon this weekend watching her Jeff Sessions impression watching her Gal Gadot impression
@@ -140,31 +140,31 @@ Oh it's great
 I can't get enough of Kate McKinnon
 
 [00:03:23] Will:  
-she so she's we my daughter has been sick now for like a week and a half so we've watched a lot of children's TV in the Smith household and she's the voice of the new Miss Frizzle on Magic School Bus
+She so she's we my daughter has been sick now for like a week and a half so we've watched a lot of children's TV in the Smith household and she's the voice of the new Miss Frizzle on Magic School Bus
 
 [00:03:23] Adam:  
 Yeah
 
 [00:03:23] Will:  
-on the Netflix Magic School Bus and that show is a delight I know there was controversy about them sexing up Miss Frizzle for whatever reason
+On the Netflix Magic School Bus and that show is a delight I know there was controversy about them sexing up Miss Frizzle for whatever reason
 
 [00:03:41] Adam:  
 Yeah
 
 [00:03:41] Will:  
-and
+And
 
 [00:03:42] Adam:  
-but it's great
+But it's great
 
 [00:03:43] Will:  
-it's really good
+It's really good
 
 [00:03:44] Adam:  
-oh that's awesome yeah I love hearing that
+Oh that's awesome yeah I love hearing that
 
 [00:03:46] Will:  
-good good science and like my daughter loves it she doesn't care that she's learning stuff she's really it's really good
+Good good science and like my daughter loves it she doesn't care that she's learning stuff she's really it's really good
 
 [00:03:51] Norm:  
 Well have you watched that Black Mirror episode about child rearing
@@ -206,7 +206,7 @@ This video is this video basically. If you're wondering, hmm, those Boston Dynam
 Well, I think one of the reasons that we both come to conclusion that it feels like a great Terminator movie, and that's not to say there are you know some of the Terminator movies have been better than others. But there's
 
 [00:04:36] Will:  
-more than two.
+More than two.
 
 [00:04:37] Norm:  
 Yeah, exactly. Right, they're the good two.
@@ -254,7 +254,7 @@ Right. Arnold was born to play a robot.
 Even the second one,
 
 [00:05:50] Adam:  
-his whole face is in the uncanny valley.
+His whole face is in the uncanny valley.
 
 [00:05:51] Will:  
 Yeah, when Robert Pattinson,
@@ -269,7 +269,7 @@ Robert Pattinson is sparkly, sparkly Terminator.
 I don't think Cedric Diggory is going to make a good Terminator,
 
 [00:06:00] Will:  
-but he's running and it's such a mechanical, like the mechanism is repeated in a way that humans don't do when they run.
+But he's running and it's such a mechanical, like the mechanism is repeated in a way that humans don't do when they run.
 
 [00:06:09] Norm:  
 It really is about that that weird gap between Uncanny Valley, and they went way over the top in the most recent Terminator films, and well, what if it just looked like a robot with some like skin pasted on it? That's not Uncanny Valley. With a dog, it's like it doesn't need to look like a robot, a dog. But anyone who's watched the Boston Dynamics videos sees Uncanny Valley in that because we impose upon it life.
@@ -281,7 +281,7 @@ Also, the season opener for this year's Black Mirror, which is a Star Trek,
 Yes,
 
 [00:06:36] Adam:  
-starring Meth Damon. What's his name?
+Starring Meth Damon. What's his name?
 
 [00:06:39] Norm:  
 Jesse Plemons.
@@ -299,7 +299,7 @@ He was just in Breaking Bad, just that one season. Yeah, Neo-Nazi.
 He was amazing in Breaking Bad.
 
 [00:06:48] Norm:  
-and Fargo season two.
+And Fargo season two.
 
 [00:06:49] Adam:  
 That episode, I'm sorry, you.
@@ -320,7 +320,7 @@ No, no, no,
 Star Trek,
 
 [00:07:00] Adam:  
-and that's actually this plays on the dark side of that mirror.
+And that's actually this plays on the dark side of that mirror.
 
 [00:07:05] Will:  
 So everybody has mustaches.
@@ -377,7 +377,7 @@ Yeah,
 I haven't seen that,
 
 [00:08:10] Norm:  
-and I can give you the premise. It's called Arkangel. Jodie Foster directed it. It's not a big twist, long episode. It's one of those watching the performances of how these the technology, but simple premise. If you have the ability to implant in your child, and I'll give this to both of you, and the implant lets you through some type of tablet device see anything they see.
+And I can give you the premise. It's called Arkangel. Jodie Foster directed it. It's not a big twist, long episode. It's one of those watching the performances of how these the technology, but simple premise. If you have the ability to implant in your child, and I'll give this to both of you, and the implant lets you through some type of tablet device see anything they see.
 
 [00:08:29] Will:  
 Oh, I absolutely wouldn't do that.
@@ -398,13 +398,13 @@ I and then say your child at this point because you have a you have 18 year olds
 Look,
 
 [00:08:36] Norm:  
-like if you were two,
+Like if you were two,
 
 [00:08:42] Adam:  
-if such a technology existed
+If such a technology existed
 
 [00:08:43] Norm:  
-when they were two.
+When they were two.
 
 [00:08:45] Adam:  
 When they were two, no,
@@ -434,7 +434,7 @@ Like we turned off. Like, Gina and I had a big conversation about this because w
 Yeah,
 
 [00:09:03] Will:  
-yeah, it felt like she a she wasn't likely to suffocate in her sleep from laying the wrong way in the bed, but b she was a person and she deserves that privacy.
+Yeah, it felt like she a she wasn't likely to suffocate in her sleep from laying the wrong way in the bed, but b she was a person and she deserves that privacy.
 
 [00:09:34] Adam:  
 There's a video that that hit Reddit in the last few days of somebody who woke up in the middle of the night and they found their daughter, their toddler. I guess she was just over two, playing in her room after she was supposed to be in bed. And this was this is a lovely parent moment, right?
@@ -497,7 +497,7 @@ Yeah, and Drew Curtis has a practice in which whenever he and I have a meeting i
 Yeah,
 
 [00:11:18] Adam:  
-that morning he'll text me his loca he'll share with me his location.
+That morning he'll text me his loca he'll share with me his location.
 
 [00:11:28] Norm:  
 But that's a proactive thing where he is texting you like I can share for the next hour.
@@ -524,7 +524,7 @@ You got stuff to hide, Norm.
 No, I'm picked up at the airport. Well,
 
 [00:11:47] Will:  
-what's your Black Mirror episode?
+What's your Black Mirror episode?
 
 [00:11:48] Norm:  
 The car is still at the house.
@@ -548,7 +548,7 @@ Oh yeah, no, like no doubt a perfectly modern updated Twilight Zone.
 Yeah,
 
 [00:12:10] Norm:  
-and Twilight Zone's coming back, so we'll get the Twilight Zone actual Twilight Zone.
+And Twilight Zone's coming back, so we'll get the Twilight Zone actual Twilight Zone.
 
 [00:12:14] Will:  
 Yeah, okay. Sounds great.
@@ -566,7 +566,7 @@ I have seen Last Jedi again.
 Okay,
 
 [00:12:25] Adam:  
-and it's still great.
+And it's still great.
 
 [00:12:26] Will:  
 Really good.
@@ -590,10 +590,10 @@ I said I was going to go see it last weekend, and then I canceled because I'm a 
 Well, it is Monday morning after the Golden Globes, so congratulations to Andre Desplat, the composer of the score for Shape of Water, and to Guillermo del Toro for winning Best Director against an absolute murderers row of directors,
 
 [00:12:53] Norm:  
-male directors,
+Male directors,
 
 [00:12:54] Adam:  
-male, yeah, all white male directors. Let's be clear,
+Male, yeah, all white male directors. Let's be clear,
 
 [00:12:56] Will:  
 Natalie Portman.
@@ -605,7 +605,7 @@ God bless Natalie Portman.
 I mean, that was a
 
 [00:13:00] Adam:  
-that was a great Golden Globes on an activist front in every way.
+That was a great Golden Globes on an activist front in every way.
 
 [00:13:04] Will:  
 I love my way of watching like everything but the Academy Awards now is just to sit in Twitter and watch the clips as they come up, so I can watch the entire thing in about 18 minutes.
@@ -617,7 +617,7 @@ That's why I like Deadspin for seeing how soccer's doing.
 Yeah,
 
 [00:13:16] Adam:  
-it shows me just the highlights.
+It shows me just the highlights.
 
 [00:13:17] Will:  
 Hey, somebody scored a goal this weekend. Congratulations, guys!
@@ -638,7 +638,7 @@ I don't. Yeah, who knew? I don't know why they bleep Frances McDormand on the TV
 They were afraid she was. I think they kept on being afraid that she was going to say shit or fuck, and I think that a couple of times they thought she was saying that, so they kept on
 
 [00:13:39] Will:  
-trigger finger.
+Trigger finger.
 
 [00:13:39] Adam:  
 They were terrified.
@@ -656,7 +656,7 @@ Yeah,
 I love her
 
 [00:14:04] Will:  
-the best.
+The best.
 
 [00:14:05] Adam:  
 I love her.
@@ -749,13 +749,13 @@ David Hyde Pierce voiced him. He's not a monster.
 Exactly. Exactly. Still Doug Jones though, and so
 
 [00:15:54] Adam:  
-as the performer,
+As the performer,
 
 [00:15:54] Norm:  
-yeah. And so Shape of Water, an idea that. Actually, from his writing partner on The Strain, I believe, came up the idea. It said, " What if it was a love story between a creature and not the scientists, but of like the janitors in the place?" Or the
+Yeah. And so Shape of Water, an idea that. Actually, from his writing partner on The Strain, I believe, came up the idea. It said, " What if it was a love story between a creature and not the scientists, but of like the janitors in the place?" Or the
 
 [00:16:10] Will:  
-people who have to take care of the people you don't see in the movie usually.
+People who have to take care of the people you don't see in the movie usually.
 
 [00:16:13] Norm:  
 Exactly, and he laughed.
@@ -770,7 +770,7 @@ Over breakfast, when the idea was brought to him, he said, " That's my next movi
 Wow.
 
 [00:16:16] Norm:  
-and the movie's out. And it is an adult fairy tale.
+And the movie's out. And it is an adult fairy tale.
 
 [00:16:27] Adam:  
 It is. I loved watching Guillermo shut down the music, trying to play him off, and he turned and said, " No music, no music. It's been 25 years. Stop it."
@@ -806,7 +806,7 @@ Mm hmm.
 I did a set of interviews with Guillermo for Criterion last year, and he gave me, I think, 15 or 16 films to watch before the interview, and it was such a masterclass in seeing how amazing film history has been in these corners that you don't know about. So he's yeah, all of this he brings to bear on every project, and it might be a giant tentpole action adventure movie, or it might be like this, a really, really beautiful, small, intimate monster film that is unique
 
 [00:17:54] Norm:  
-and very clearly he is a visual artist, like from his sketchbooks, which he's in his Cabinet of Curiosities book. You get a lot of his sketches, whereas, like Tarantino, who. Made an equivalent number of films, I want to say, close to it. You kind of know what you get with a Tarantino film in the texture of the dialogue, like right. You are going to get Tarantino.
+And very clearly he is a visual artist, like from his sketchbooks, which he's in his Cabinet of Curiosities book. You get a lot of his sketches, whereas, like Tarantino, who. Made an equivalent number of films, I want to say, close to it. You kind of know what you get with a Tarantino film in the texture of the dialogue, like right. You are going to get Tarantino.
 
 [00:18:18] Adam:  
 Right, right.
@@ -848,7 +848,7 @@ Monster,
 Monster versus Robots. Yeah, yeah, but also you're going to see something you've probably never seen before. Like when you go into Pan's Labyrinth, he took us into a world of I like it's a world that I didn't know existed. It's a world I'd never even imagined existing,
 
 [00:19:47] Adam:  
-like Spirited Away.
+Like Spirited Away.
 
 [00:19:48] Will:  
 Yeah, it was. Yeah, exactly. Or the first time you saw Totoro, and you're like, oh, this is a completely different view on mythology than I have as somebody who grew up in North America in Christian mythology.
@@ -896,7 +896,7 @@ Okay,
 Yeah,
 
 [00:20:26] Adam:  
-yeah, yeah, because it didn't win anything last night, and it's an amazing movie.
+Yeah, yeah, because it didn't win anything last night, and it's an amazing movie.
 
 [00:20:26] Norm:  
 Totally,
@@ -908,7 +908,7 @@ Matt Reeves directed it.
 Matt Reeves, yeah,
 
 [00:20:32] Adam:  
-it's a masterpiece. Holy cow, is that movie great? And a significant portion of why it's great is Andy Serkis, and we're finally talking about.
+It's a masterpiece. Holy cow, is that movie great? And a significant portion of why it's great is Andy Serkis, and we're finally talking about.
 
 [00:20:41] Will:  
 He plays Caesar still,
@@ -938,10 +938,10 @@ So his performance as the monster in Shape of Water is also amazing. is is beaut
 Yeah, yeah. So we like there. There's a creature in it, and it's inspired obviously by Creature of Black Lagoon and lessons learned from designing Abe Sapien. But they wanted something more monsterish than the elegance of Abe Sapien. So Legacy Effects did the initial previs for it, and then we talked about last week. Guillermo brought in Mike Hill, sculptor Mike Hill, who is a patron of and a sculptor. We know amazing sculptor to
 
 [00:22:10] Adam:  
-unbelievable
+Unbelievable
 
 [00:22:11] Norm:  
-to do a you know maquettes and a clay sculpt.
+To do a you know maquettes and a clay sculpt.
 
 [00:22:13] Will:  
 Mike did the huge Frankenstein head, right?
@@ -992,7 +992,7 @@ It was written for her, and whereas Guillermo in one of his filmmaking processes
 She would get the character,
 
 [00:24:09] Norm:  
-she would get it, and she would bring more to it than he could ever write out for her.
+She would get it, and she would bring more to it than he could ever write out for her.
 
 [00:24:14] Adam:  
 So there is this great moment. Now we're getting to spoilers.
@@ -1004,7 +1004,7 @@ Yeah,
 Yeah. So if you don't want to get spoiled, like I am about to get spoiled,
 
 [00:24:21] Adam:  
-stop now. But Will is gonna get spoiled.
+Stop now. But Will is gonna get spoiled.
 
 [00:24:24] Will:  
 But I mean, the thing you told me, we talked about this before the show, and you said, " Look, this is a movie that's gorgeous. There is no, there is no big twist.
@@ -1022,19 +1022,19 @@ So there is obviously she falls in love with the creature that is the centerpiec
 Okay,
 
 [00:25:00] Adam:  
-we don't get to see that graphically, although it is a hard R-rated movie
+We don't get to see that graphically, although it is a hard R-rated movie
 
 [00:25:05] Norm:  
-that earns its hard R
+That earns its hard R
 
 [00:25:06] Adam:  
-from what it could do to have that hard R. But there's a point at which Octavia Spencer says, "Really?" to Sally Hawkins, and says, " Does he even have a?" And Sally Hawkins nods, and then I'm not going to try to do the pantomime, but she does a pantomime of what she encountered.
+From what it could do to have that hard R. But there's a point at which Octavia Spencer says, "Really?" to Sally Hawkins, and says, " Does he even have a?" And Sally Hawkins nods, and then I'm not going to try to do the pantomime, but she does a pantomime of what she encountered.
 
 [00:25:29] Will:  
 Oh boy,
 
 [00:25:29] Adam:  
-and it's beautiful. It's a beautiful pantomime, and the look on her face as she's doing this while thinking about it - it is one of these really gorgeously honest moments. And it's almost what you're looking at is her. I mean, I guess you are. You're watching her coming of age as a woman.
+And it's beautiful. It's a beautiful pantomime, and the look on her face as she's doing this while thinking about it - it is one of these really gorgeously honest moments. And it's almost what you're looking at is her. I mean, I guess you are. You're watching her coming of age as a woman.
 
 [00:25:46] Norm:  
 See, I think that's a little different than I think the film succeeds in not infantilizing her.
@@ -1043,19 +1043,19 @@ See, I think that's a little different than I think the film succeeds in not inf
 No,
 
 [00:25:46] Norm:  
-there was a fear.
+There was a fear.
 
 [00:25:52] Adam:  
-it does not infantilize her.
+It does not infantilize her.
 
 [00:25:53] Norm:  
-and there was a fear of like because she's mute because she has.
+And there was a fear of like because she's mute because she has.
 
 [00:25:55] Adam:  
 Excuse me, I don't mean. Yeah, and I like she shows up as a fully. Formed female human
 
 [00:26:01] Norm:  
-within the first scene.
+Within the first scene.
 
 [00:26:02] Adam:  
 Within the first scene, they establish this is a unique character with her own life.
@@ -1064,19 +1064,19 @@ Within the first scene, they establish this is a unique character with her own l
 A woman
 
 [00:26:07] Adam:  
-does not feel like she is excluded from any other part of life.
+Does not feel like she is excluded from any other part of life.
 
 [00:26:07] Norm:  
 Yeah,
 
 [00:26:07] Adam:  
-like I totally agree with you. But there's, and in addition to that, when she does that little pantomime, it's such a sweetly intimate moment of her enjoyment of the intimacy. She's not afraid of the intimacy at all.
+Like I totally agree with you. But there's, and in addition to that, when she does that little pantomime, it's such a sweetly intimate moment of her enjoyment of the intimacy. She's not afraid of the intimacy at all.
 
 [00:26:25] Norm:  
 Yeah,
 
 [00:26:26] Adam:  
-she embraces it. Yeah, it's good for you to point that out. It does not infantilize her at all.
+She embraces it. Yeah, it's good for you to point that out. It does not infantilize her at all.
 
 [00:26:30] Norm:  
 Right.
@@ -1097,7 +1097,7 @@ Completely different characters. Yeah, completely different characters. I feel l
 There's a lot of the Juno brothers in this film. There's a lot of inspiration. The Juno Brothers, who did City of Lost Children and Delicatessen, I
 
 [00:27:05] Norm:  
-felt there was a lot of Coen Brothers in this film too.
+Felt there was a lot of Coen Brothers in this film too.
 
 [00:27:07] Adam:  
 Interesting, yeah. Interesting.
@@ -1106,7 +1106,7 @@ Interesting, yeah. Interesting.
 In some of the quirk,
 
 [00:27:10] Adam:  
-what's that?
+What's that?
 
 [00:27:10] Norm:  
 In some of the quirk,
@@ -1136,7 +1136,7 @@ But yeah, the look of the film is textured for sure. It's 1960s, early 1960s,
 The men are all still in suits, they still wear hats,
 
 [00:27:49] Norm:  
-but it's not Mad Men. It's like at the end of Mad Men, before Vietnam, where like we feel like. America's in a fairy tale, but the ugliness is starting to seep in, and there is some ugliness.
+But it's not Mad Men. It's like at the end of Mad Men, before Vietnam, where like we feel like. America's in a fairy tale, but the ugliness is starting to seep in, and there is some ugliness.
 
 [00:28:03] Adam:  
 There's a lot of ugliness. In fact my misses don't try this. My wife there's a scene in which Michael Shannon as the villain in the film, and he's a much more complex villain than the trailers would lead you to believe. Where Michael Shannon is effectively torturing the creature with a cattle prod, and that's when my wife walked out. She couldn't deal.
@@ -1160,7 +1160,7 @@ Scene where the Colonel is sewing back up his face.
 Just just any any scene with the Colonel, frankly, like
 
 [00:28:48] Adam:  
-any scene with the Colonel is is almost
+Any scene with the Colonel is is almost
 
 [00:28:50] Will:  
 Dan Laustsen was the cinematographer, the DP.
@@ -1226,7 +1226,7 @@ Oh, that's funny. So at the end of the movie, what is this about? Like, is this 
 I think
 
 [00:30:40] Will:  
-tragedy? Is it a comedy?
+Tragedy? Is it a comedy?
 
 [00:30:42] Norm:  
 The most. It's a love story, and I think it's about love in many forms. I think the Shape of Water, the name of the film, is about how water is. You can't. It's the most powerful thing, the thing that's life-giving in all of the world. But we give it shape by containing it, and love is the same thing. And love is all around us, and we are the vessels for love, just like cups are vessels for water.
@@ -1244,10 +1244,10 @@ She teaches him sign language. She teaches him sign language.
 Yeah, there's that's that beautiful thing of her saying " egg." Yeah,
 
 [00:31:48] Norm:  
-and apparently it's sign language, circa ASL, circa nineteen. 1960s,
+And apparently it's sign language, circa ASL, circa nineteen. 1960s,
 
 [00:31:48] Adam:  
-which is different. Cool little bit of Easter egg stuff.
+Which is different. Cool little bit of Easter egg stuff.
 
 [00:31:54] Norm:  
 Yeah, so that had to be learned because ASL is an evolving language, and
@@ -1304,7 +1304,7 @@ Michael Shannon is absolutely really scary in this. You know what I realize he l
 Michael Shannon. Are you Michael Shannon from Walking Dead and
 
 [00:33:11] Norm:  
-from Man of Steel, Boardwalk Empire? Yeah,
+From Man of Steel, Boardwalk Empire? Yeah,
 
 [00:33:15] Will:  
 Yeah,
@@ -1325,7 +1325,7 @@ I'll give one more thing. This is something that I didn't realize. I had to read
 Mm-hmm.
 
 [00:33:22] Norm:  
-and it's in the film. This is a scene in the film.
+And it's in the film. This is a scene in the film.
 
 [00:33:35] Will:  
 It's right before the monster says, and that's the shape of water.
@@ -1340,7 +1340,7 @@ Oh, that's lovely.
 Yeah,
 
 [00:33:58] Adam:  
-that's a lovely elaboration.
+That's a lovely elaboration.
 
 [00:34:03] Will:  
 I mean, I'm excited to go see this in theater. Usually, his films are so big, and there's so much detail and texture in each shot that when you watch Pacific Rim, even on a 65 inch TV at home, it looks like a cartoon instead of like something that has real impact, and it's a different experience. So I'm going to go this week.

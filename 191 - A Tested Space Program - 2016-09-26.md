@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:50] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:50] Will:  
 Hey, guys, we're on a remote.
@@ -20,7 +20,7 @@ Hey, guys, we're on a remote.
 We are on a remote podcast. This rarely happens. We don't do this enough,
 
 [00:00:56] Norm:  
-but it's a special remote.
+But it's a special remote.
 
 [00:00:57] Adam:  
 We are in one of the coolest. We're in maybe the coolest thing that's happening in San Francisco right now. I'm just I'm biased, and I'm going to just say that
@@ -56,7 +56,7 @@ I haven’t been. It’s much bigger.
 Yeah,
 
 [00:01:55] Norm:  
-much much bigger, and it's very spacious.
+Much much bigger, and it's very spacious.
 
 [00:01:57] Adam:  
 So it's spacious until you realize that Collins and Aldrin and Armstrong spent days in this.
@@ -80,7 +80,7 @@ Yeah, that's well, and Norm said what Norm said is right. When you hit the door 
 It's shockingly large
 
 [00:02:26] Will:  
-because the room is a really good size for it because it makes it feel I think probably a little bit bigger even than it is.
+Because the room is a really good size for it because it makes it feel I think probably a little bit bigger even than it is.
 
 [00:02:33] Adam:  
 Yeah.
@@ -140,7 +140,7 @@ Well, and we will do separate coverage today, which will go up on tested of the 
 And be and there's a trailer out in the outside even. There's
 
 [00:04:36] Adam:  
-a quarantine trailer with spacesuits in it. It's a quarantine trailer. Yeah. So to be clear, in case you don't know about this, Tom Sachs is an American sculptor who, in over the last 10 years, has implemented two other. This is the third large-scale space program. It's not a performance; it's a mission. And space program opened at YBC here, YBCA here last weekend with a Europa landing. So two female astronauts got in the quarantine trailer, got suited up, and the suits are spacesuits made out of Tyvek with full cooling suits and Like reciprocating diastolic pumps and bubble helmets.
+A quarantine trailer with spacesuits in it. It's a quarantine trailer. Yeah. So to be clear, in case you don't know about this, Tom Sachs is an American sculptor who, in over the last 10 years, has implemented two other. This is the third large-scale space program. It's not a performance; it's a mission. And space program opened at YBC here, YBCA here last weekend with a Europa landing. So two female astronauts got in the quarantine trailer, got suited up, and the suits are spacesuits made out of Tyvek with full cooling suits and Like reciprocating diastolic pumps and bubble helmets.
 
 [00:05:13] Norm:  
 So when you're saying a replica spacesuit, is it like the replicas you have, or made in the aesthetic and the materials of this project?
@@ -149,7 +149,7 @@ So when you're saying a replica spacesuit, is it like the replicas you have, or 
 It's made in the materials of Tom's project. So it's Tyvek and it's resin and it's gaffer tape. The yeah. Here is one of the helmets. This is foam core and epoxy resin and
 
 [00:05:35] Will:  
-looks like there's a fiberglass shell inside, maybe. Oh no, it's the gold.
+Looks like there's a fiberglass shell inside, maybe. Oh no, it's the gold.
 
 [00:05:38] Adam:  
 Oh wow! It's fiberglass outside and a gold visor that you can actually kind of see through if you really needed to.
@@ -221,10 +221,10 @@ Absolutely, and the work is real. I don't mean to say that it's real space explo
 Wow.
 
 [00:07:46] Adam:  
-on Saturday,
+On Saturday,
 
 [00:07:47] Norm:  
-and that's everything led up to that landing, that mission.
+And that's everything led up to that landing, that mission.
 
 [00:07:50] Adam:  
 Exactly. So once they landed on Europa, they explored around. They found a Noguchi sculpture. Tom was able to get a sculpture lent by the Noguchi Museum, where he had a show earlier this year in Long Island City, New York, and then they found an ice pond which Tom had built with his crew as a koi pond, but he used refrigeration techniques to freeze over the top, and then They needed to drill through the ice, so they had a hole saw, and the hole saw was chucked into a drill. And the astronauts laid a ladder over the ice hole, and they put the drill down and they started drilling. And the drill was going fine, and then they paused for a couple of minutes, and of course the drill froze into place.
@@ -281,7 +281,7 @@ All unplanned.
 Absolutely,
 
 [00:10:57] Will:  
-it's like you literally had the we have this thing needs to connect to this thing. Here's all the stuff we have available to us
+It's like you literally had the we have this thing needs to connect to this thing. Here's all the stuff we have available to us
 
 [00:11:03] Adam:  
 Precisely that.
@@ -314,7 +314,7 @@ No, I'm saying it has a massive welded steel infrastructure.
 Yeah.
 
 [00:12:24] Adam:  
-and so it's in many parts. It's stored in a storage warehouse, and it comes out here in a bunch of trucks. It's a huge endeavor. So Tom and his team were here for more than a month in San Francisco, getting all these things in, getting them up, getting all the systems running. The amount of cabling for video throughout this whole gallery is gobsmacking. It's a massive endeavor.
+And so it's in many parts. It's stored in a storage warehouse, and it comes out here in a bunch of trucks. It's a huge endeavor. So Tom and his team were here for more than a month in San Francisco, getting all these things in, getting them up, getting all the systems running. The amount of cabling for video throughout this whole gallery is gobsmacking. It's a massive endeavor.
 
 [00:12:49] Will:  
 Do they only do the one mission, or are there more than that?
@@ -464,7 +464,7 @@ The thing, so I'm sure I know you guys have both seen the gods must be crazy, bu
 And the knowledge gets better, and the tools get better, but
 
 [00:19:01] Adam:  
-but the impulse is the same.
+But the impulse is the same.
 
 [00:19:01] Norm:  
 Exactly,
@@ -503,7 +503,7 @@ I was hoping the way it's documented too. Yes, it's Facebook live stream, but ho
 Absolutely
 
 [00:20:06] Norm:  
-and that type of filmed footage.
+And that type of filmed footage.
 
 [00:20:09] Adam:  
 Well, and if you'd like to really experience it, there's a beautiful film that Tom made with Van Neistat called. A space program that is the Armory Show, and it encompasses parts of Ten Bullets. It encompasses the space training. It encompasses the. It's going to sound facetious for me to say that they attack this as if it's life and death, but they really do. And the fact is, is that when you were a kid and you were pressing button, when I was a kid and I was pressing buttons on my mission control briefcase, I was fully invested in what that felt like and the responsibility given to me by the fiction I was creating.
@@ -533,7 +533,7 @@ That's a long. As you know.
 Yeah. No, that is brutal, and they were. They're getting cranky. Sometimes they're not doing everything that mission control is asking. Mission control's getting cranky. There's a famous Mercury
 
 [00:21:38] Will:  
-space
+Space
 
 [00:21:38] Adam:  
 Gemini mission where the astronauts yanked off all their telemetry because they were tired of NASA asking them why is your heart rate up and crap like that. I mean, all that's extant within this framework.
@@ -584,7 +584,7 @@ Yeah. It's eleven. It's ten a.m. right now. I got up at 5:30 this morning and ju
 Wow.
 
 [00:22:18] Adam:  
-against clips from Lost. And Carlton Cuse was there. Sawyer was there. I sat next to Penny. Bernard was also there. I'm naming all these people by their character names. It was a really really great evening. It was at the Ford Theater, which is an outdoor theater in Los Angeles.
+Against clips from Lost. And Carlton Cuse was there. Sawyer was there. I sat next to Penny. Bernard was also there. I'm naming all these people by their character names. It was a really really great evening. It was at the Ford Theater, which is an outdoor theater in Los Angeles.
 
 [00:22:18] Norm:  
 Okay.
@@ -596,7 +596,7 @@ It was gorgeous. The wind was really, really blustery. So at intermission, they 
 Wow.
 
 [00:22:18] Adam:  
-because during the performance, so the screen is obviously rigged and to a to a truss work and it's it's roped on top and on the bottom it's also roped. But when the wind's blowing really strong, you don't want it to be perfectly secured because then you put too much stress on the framework.
+Because during the performance, so the screen is obviously rigged and to a to a truss work and it's it's roped on top and on the bottom it's also roped. But when the wind's blowing really strong, you don't want it to be perfectly secured because then you put too much stress on the framework.
 
 [00:22:18] Unknown speaker:  
 Yeah, yeah.
@@ -635,7 +635,7 @@ There were so many interesting things that they talked about. They took question
 Mm-hmm.
 
 [00:24:55] Adam:  
-and those themes weaved together in different ways. There was 121 hours of Lost, something like that, somewhere over 100 hours of the show.
+And those themes weaved together in different ways. There was 121 hours of Lost, something like that, somewhere over 100 hours of the show.
 
 [00:25:06] Norm:  
 Yeah, that’s incredible.
@@ -683,13 +683,13 @@ Oh, and then they play the scene, and it just kills you. And it's like layer aft
 of course,
 
 [00:27:35] Adam:  
-who is the former head of ABC, whose idea Lost came out of.
+Who is the former head of ABC, whose idea Lost came out of.
 
 [00:27:39] Norm:  
 Yes, what a way to bookend that day. Yeah,
 
 [00:27:42] Will:  
-yeah, yeah. He has a real connection to the show that I don't think we're supposed to talk about, but I don't remember.
+Yeah, yeah. He has a real connection to the show that I don't think we're supposed to talk about, but I don't remember.
 
 [00:27:48] Adam:  
 No, no, no. Lloyd was on a retreat with executives at ABC when he conceived of the idea of Lost. Hired Damon Lindelof and hired J. J. Abrams and Damon to come up with a treatment and ended up shooting the most expensive pilot in television history at that point, I think over $10 million.
@@ -734,7 +734,7 @@ Right. Right. That's so different than when you have one composer who is definit
 Right, exactly.
 
 [00:28:54] Norm:  
-because they're trusting him because he's a collaborator.
+Because they're trusting him because he's a collaborator.
 
 [00:28:57] Adam:  
 And that's the thing that really comes out when you start to hear the producers and writers of Lost talk about it. It sounds like the hardest thing that any of them ever did. It was an unwieldy, grueling slog for years, where you know Damon talks about the tyranny of you finish a script, you deliver it, bang! Right now, you got to turn another one around in six days, and yet everyone taking part, taking responsibility for their piece of it. Michael in L.A. and the crew in Hawaii and the actors finding their you know sometimes, many times, the scripts didn't exist until the moment they're shooting them. They're looking at their sides, brand new, right there, and having to pick up and run with it. And what a result! I'm a I'm personally, just so you, if in case you wanted to know, I'm a huge fan of the end of Lost. I think the ending is exactly the emotional moment that I felt like I wanted. I understand everybody's objections about whether it was a science fiction show or a soap opera. I get it. I see it. I love that show. I've watched the whole thing twice.
@@ -764,7 +764,7 @@ And when you do,
 Yeah,
 
 [00:30:54] Adam:  
-you'll be astounded at how difficult their view was because that's real. Those are that's everything about the topography in this is actual.
+You'll be astounded at how difficult their view was because that's real. Those are that's everything about the topography in this is actual.
 
 [00:31:05] Will:  
 Well, this is a thing we’re never gonna like you're never gonna get to go inside one of the LEM trainers, right? Right. Like Norm and I got to go inside the shuttle trainer when we were in Houston, and it was a highlight of my life because like we're sitting there, it's the actual real cockpit. We're greased up in the seats, and like that is the closest I'm gonna get to being a real astronaut.
@@ -803,7 +803,7 @@ Excellent. I was just. I had lunch with Dale the other day. He was on his way th
 Oh, cool. Um. Yeah. So Dan Shapiro of Glowforge has a personal emergency and needed somebody to come in and help them run their panel. So they're taking me to New York, and I'm going to ask questions and talk about Glowforge, as I assume. So
 
 [00:32:14] Adam:  
-very cool.
+Very cool.
 
 [00:32:14] Will:  
 Find me there if you want to come say hi.
@@ -830,7 +830,7 @@ A lot going on.
 Yeah, a lot going on, and we're podcasting from
 
 [00:32:42] Will:  
-the from space. We are podcasting from space.
+The from space. We are podcasting from space.
 
 [00:32:45] Adam:  
 Mission Control, we have completed our podcast. Waiting further instructions. Over.

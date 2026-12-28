@@ -14,7 +14,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:10] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:11] Will:  
 Well, gentlemen,
@@ -35,7 +35,7 @@ They totally Luke Return of the Jedi lightsabered it.
 Yeah, but there's also some Obi Wan quotes. That's like the thing at the bottom of Obi Saber,
 
 [00:00:28] Will:  
-bottom stud.
+Bottom stud.
 
 [00:00:29] Adam:  
 Yeah, and it's super weathered. It's lovely work. Those guys do very excellent work, and I will say, it's not cheap. Oh, also, wait a second. Here we go. Watch this.
@@ -47,7 +47,7 @@ Oh.
 It changes color, RGB, and it scrolls through a whole
 
 [00:00:46] Norm:  
-bunch of colors.
+Bunch of colors.
 
 [00:00:47] Will:  
 Can you program the colors you want, or is it just a cycle?
@@ -89,10 +89,10 @@ Yes, it's exactly. It's using those big fatty batteries.
 There’s RGB lights. There’s motion sensing. It's actually sturdy enough with this polycarb that you can whack it against heads or
 
 [00:02:01] Will:  
-other swords,
+Other swords,
 
 [00:02:02] Norm:  
-or other swords, laser swords.
+Or other swords, laser swords.
 
 [00:02:03] Adam:  
 Excellent, excellent piece of engineering.
@@ -110,7 +110,7 @@ Is that one of those things you should always keep? I mean, in the back of your 
 I think
 
 [00:02:15] Will:  
-just in case.
+Just in case.
 
 [00:02:15] Norm:  
 Just in case you need a light.
@@ -320,7 +320,7 @@ I don’t know how, like it's a that's a brutal job because they're always bent 
 And working in the dark.
 
 [00:05:29] Will:  
-balls at the tennis court.
+Balls at the tennis court.
 
 [00:05:37] Norm:  
 Yeah, and you have to take credit cards and get all the bills, everything checked out. Like I would imagine. As technology gets better, and there's like you know Apple Pay or Google Pay, Google Wallet, you could just pay with your phone and not have that.
@@ -404,7 +404,7 @@ It's beautiful.
 Yeah,
 
 [00:07:04] Adam:  
-and they love film.
+And they love film.
 
 [00:07:05] Will:  
 Yeah, well, and so they also do old shows too. So after we went there, we grabbed the calendar, and they have like a they do a Saturday morning show of Miyazaki films sometimes. So they're doing like Spirited Away and Totoro, and stuff like that that you can bring your kids to.
@@ -485,7 +485,7 @@ So I saw the I didn't see the roadshow version
 Right
 
 [00:08:22] Will:  
-because it was gone by the time I got around to leaving the house. And the thing that struck me well, a there's amazing character performances right.
+Because it was gone by the time I got around to leaving the house. And the thing that struck me well, a there's amazing character performances right.
 
 [00:08:36] Adam:  
 So everyone in it's wonderful.
@@ -506,7 +506,7 @@ Right.
 What was that? You mean is that the flashback
 
 [00:09:12] Will:  
-after the flashback when you realize
+After the flashback when you realize
 
 [00:09:14] Adam:  
 So just post the intermission is when that happens
@@ -521,10 +521,10 @@ The roadshow.
 So okay, that's
 
 [00:09:19] Norm:  
-context for Well.
+Context for Well.
 
 [00:09:19] Will:  
-one of the things I wanted to know. I went and looked on the internet and there's no good list of what changes.
+One of the things I wanted to know. I went and looked on the internet and there's no good list of what changes.
 
 [00:09:25] Adam:  
 The intermission happens right after Marquis. Sam
@@ -539,7 +539,7 @@ Jackson shoots the son of Bruce Dern.
 Yes. Oh, so you know he has
 
 [00:09:36] Will:  
-that that flashback
+That that flashback
 
 [00:09:37] Norm:  
 A big. He has a big build-up and confrontation.
@@ -548,7 +548,7 @@ A big. He has a big build-up and confrontation.
 Yes, that is a flashback. You're right
 
 [00:09:40] Norm:  
-about, and it's a very gratuitous sequence where Sam Jackson provokes the old Confederate general.
+About, and it's a very gratuitous sequence where Sam Jackson provokes the old Confederate general.
 
 [00:09:40] Adam:  
 Yeah,
@@ -569,7 +569,7 @@ Oh, that's after the poison.
 Because after the poison, that's when
 
 [00:10:13] Adam:  
-that's when everything goes haywire.
+That's when everything goes haywire.
 
 [00:10:15] Norm:  
 That's right, Walton Goggins.
@@ -650,10 +650,10 @@ The thing that was most compelling was Jennifer Jason Leigh's performance, which
 Incredible and super. She's like wicked,
 
 [00:11:48] Will:  
-unbelievably good,
+Unbelievably good,
 
 [00:11:51] Adam:  
-unmitigatingly wicked person.
+Unmitigatingly wicked person.
 
 [00:11:53] Will:  
 I saw the and it started in the beginning. She's you she's painted as a relatively for a few moments as a kind of sympathetic character,
@@ -674,13 +674,13 @@ and then Kurt Russell just backhands the shit out of her, and about half the aud
 No, no,
 
 [00:12:30] Norm:  
-the movie was very brunt in the dialogue, and also I mean it felt cold. Also.
+The movie was very brunt in the dialogue, and also I mean it felt cold. Also.
 
 [00:12:30] Unknown speaker:  
 It did feel cold,
 
 [00:12:30] Norm:  
-super, super cold.
+Super, super cold.
 
 [00:12:39] Adam:  
 Oh, like actually cold, cold, cold. Not cold emotionally.
@@ -695,10 +695,10 @@ Right?
 And he said he would never do the movie because the script was leaked. And then
 
 [00:13:00] Adam:  
-this was a big brouhaha a couple
+This was a big brouhaha a couple
 
 [00:13:01] Norm:  
-years back. And then so what got the movie made, or what compelled Tarantino to make the movie, was then a live reading of the script. And there was a theater event where he and some of his regulars got together and they did a reading of it line by line. He narrated and did all the, and the reaction to that was so good that he felt like they then he should make this movie. And one of the reasons he got the movie made and they allowed him to make the movie, or he allowed the movie to be made, was that he got to also play with the Panavision 70 millimeter, which there's been a lot of discussion about his use of it. But I mean, I think just bring the format back and allowing to film and edit. In that format, I think is a great moment for modern film.
+Years back. And then so what got the movie made, or what compelled Tarantino to make the movie, was then a live reading of the script. And there was a theater event where he and some of his regulars got together and they did a reading of it line by line. He narrated and did all the, and the reaction to that was so good that he felt like they then he should make this movie. And one of the reasons he got the movie made and they allowed him to make the movie, or he allowed the movie to be made, was that he got to also play with the Panavision 70 millimeter, which there's been a lot of discussion about his use of it. But I mean, I think just bring the format back and allowing to film and edit. In that format, I think is a great moment for modern film.
 
 [00:13:40] Will:  
 I would love to see the first what two parts that are that happened on the trail, in that
@@ -719,10 +719,10 @@ But the thing I've walked away from it, and I liked it. Excuse me. I don't think
 It’s a one act play kind of
 
 [00:14:05] Adam:  
-interesting. It is the one room,
+Interesting. It is the one room,
 
 [00:14:07] Norm:  
-and there's there are moments like -
+And there's there are moments like -
 
 [00:14:08] Adam:  
 You can do without the whole traveling to the yeah
@@ -749,16 +749,16 @@ You couldn't.
 35 mill version. Oh,
 
 [00:15:10] Norm:  
-and
+And
 
 [00:15:11] Will:  
-you saw a hand, but you didn’t see who did it.
+You saw a hand, but you didn’t see who did it.
 
 [00:15:12] Norm:  
 And you don't see in the 70 mill either. But I'm saying, as a play, you could
 
 [00:15:16] Adam:  
-you might be able to block it. Yeah,
+You might be able to block it. Yeah,
 
 [00:15:18] Norm:  
 You can have that as part of the story.
@@ -809,7 +809,7 @@ Sorry. Did - When did you guys figure out? I mean, the so they he foreshadowed t
 Right,
 
 [00:17:15] Will:  
-but the rest of it, reading later, almost all of the other characters that had the turn, it was foreshadowed pretty heavily. Some one character or another knew something was up with all of them,
+But the rest of it, reading later, almost all of the other characters that had the turn, it was foreshadowed pretty heavily. Some one character or another knew something was up with all of them,
 
 [00:17:39] Adam:  
 Right, right, right.
@@ -836,7 +836,7 @@ There's a hierarchy. I mean, the hierarchy is clear, right? Because Sam Jackson.
 Right? Right,
 
 [00:18:23] Will:  
-and you like you go down there, and then you realize that Jennifer Jason Leigh is somewhere below the any of the men,
+And you like you go down there, and then you realize that Jennifer Jason Leigh is somewhere below the any of the men,
 
 [00:18:40] Adam:  
 Right, right?
@@ -944,10 +944,10 @@ But it’s - don’t don't go to the fallacy of false equivalency.
 Wow, got a reference
 
 [00:21:22] Will:  
-from the future or the past? I don't know which. The thing that I loved, one of the things that I loved watching this the first time. Was the number and use of hand props and costumes and you know each of the characters had a thing or multiple things that were their bits
+From the future or the past? I don't know which. The thing that I loved, one of the things that I loved watching this the first time. Was the number and use of hand props and costumes and you know each of the characters had a thing or multiple things that were their bits
 
 [00:21:44] Adam:  
-and I got to talk to Samm Levine a few years ago. Kevin Pollak came up to San Francisco and interviewed me on his wonderful podcast, and Samm Levine is his right hand in that podcast. Samm Levine was in Freaks and Geeks; it's a wonderful actor, and he's also in. He is also in. I'm sorry, Inglourious Basterds.
+And I got to talk to Samm Levine a few years ago. Kevin Pollak came up to San Francisco and interviewed me on his wonderful podcast, and Samm Levine is his right hand in that podcast. Samm Levine was in Freaks and Geeks; it's a wonderful actor, and he's also in. He is also in. I'm sorry, Inglourious Basterds.
 
 [00:22:07] Will:  
 He's one of the. He's one of Brad Pitt's guys.
@@ -959,10 +959,10 @@ He's one of Brad Pitt's men. Yeah, Aldo Raine's men. And he told me that the pro
 Well, but because this takes place mostly in this one room, there's a lot of time for the characters to be in the background. You know, [unclear: Noodling].
 
 [00:22:32] Adam:  
-noodling with something,
+Noodling with something,
 
 [00:22:33] Will:  
-or as part of a conversation, taking it out and looking at the like when Kurt Russell takes out his takes his spectacles out and puts them on to read the Lincoln letter in the carriage. It's just yeah, it's really really good. Like I'm gonna do a watch where I just go through and look at that's because it's unbelievable.
+Or as part of a conversation, taking it out and looking at the like when Kurt Russell takes out his takes his spectacles out and puts them on to read the Lincoln letter in the carriage. It's just yeah, it's really really good. Like I'm gonna do a watch where I just go through and look at that's because it's unbelievable.
 
 [00:22:50] Adam:  
 Yeah, I agree.
@@ -1016,7 +1016,7 @@ Oh, Stagecoach! So, Stagecoach is a relatively, I guess it was probably John Way
 Yeah,
 
 [00:25:31] Will:  
-and it's unbelievable to see it in real life.
+And it's unbelievable to see it in real life.
 
 [00:25:36] Adam:  
 Totes agree.
@@ -1064,7 +1064,7 @@ No, I don't think the hate. No, the hateful eight. You're right. The stagecoach 
 DB,
 
 [00:26:27] Adam:  
-old DB.
+Old DB.
 
 [00:26:29] Norm:  
 So so bad for him.
@@ -1157,7 +1157,7 @@ Isn't it beautiful?
 It's really nice,
 
 [00:27:38] Adam:  
-and I love. These are made to be whacked against each other.
+And I love. These are made to be whacked against each other.
 
 [00:27:44] Norm:  
 Ow!

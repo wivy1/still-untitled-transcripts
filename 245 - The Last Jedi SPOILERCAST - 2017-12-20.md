@@ -50,10 +50,10 @@ Yep.
 We're going to first talk about the movie in a general, non-spoiler way
 
 [00:01:43] Adam:  
-for a little bit,
+For a little bit,
 
 [00:01:43] Will:  
-for a while.
+For a while.
 
 [00:01:44] Adam:  
 Yep.
@@ -77,7 +77,7 @@ Let's just say you don't want spoilers. I managed. I will tell you, I did an adm
 Yeah.
 
 [00:02:06] Adam:  
-and miss and gliding right past the Twitter things that were saying things. And I literally went into this movie stone cold.
+And miss and gliding right past the Twitter things that were saying things. And I literally went into this movie stone cold.
 
 [00:02:13] Norm:  
 That's amazing because this past week was the toughest week to be online.
@@ -143,13 +143,13 @@ Right? And You know, a lot of there's a lot of press about what it's like to mak
 Well, so
 
 [00:04:31] Norm:  
-and also we had we've had two years of festering, not only theories but anticipation. I don't think it was as much of the build up as the Force Awakens,
+And also we had we've had two years of festering, not only theories but anticipation. I don't think it was as much of the build up as the Force Awakens,
 
 [00:04:43] Will:  
-but I mean, Force Awakens ends on an incredible, like a literal cliffhanger. I mean, they're not hanging off the cliff, but they're standing on a cliff,
+But I mean, Force Awakens ends on an incredible, like a literal cliffhanger. I mean, they're not hanging off the cliff, but they're standing on a cliff,
 
 [00:04:48] Adam:  
-a genuine cliffhanger.
+A genuine cliffhanger.
 
 [00:04:49] Norm:  
 Mystery boxes within mystery boxes.
@@ -158,13 +158,13 @@ Mystery boxes within mystery boxes.
 Yeah, so like there's all the threads are dangling from the end of Force Awakens,
 
 [00:04:55] Adam:  
-and within the two years since Force Awakens, it's two years,
+And within the two years since Force Awakens, it's two years,
 
 [00:04:59] Norm:  
 Yeah,
 
 [00:04:59] Adam:  
-since Force Awakens came out. In the intervening time, it has been really sort of, I think, culturally accepted that JJ made a very original trilogy continuation, as opposed to the direction Lucas goes in the prequels. Right, he stays within both the narrative confines and the aesthetic confines and even the special effects confines. It feels like a very authentic film to the first three films, and that was, I think, for me, a terrific bit of fan service. And that's exactly right the way he did that.
+Since Force Awakens came out. In the intervening time, it has been really sort of, I think, culturally accepted that JJ made a very original trilogy continuation, as opposed to the direction Lucas goes in the prequels. Right, he stays within both the narrative confines and the aesthetic confines and even the special effects confines. It feels like a very authentic film to the first three films, and that was, I think, for me, a terrific bit of fan service. And that's exactly right the way he did that.
 
 [00:05:35] Norm:  
 And not easy to achieve. You can call it a fresh coat of paint, but painting something the way we remember it in our head, the thing that most people love more than many things in the world, was difficult. So for all its criticisms of being very similar to a New Hope, maybe structurally, even plot point wise, it felt fresh and it was exciting and reassuring.
@@ -176,25 +176,25 @@ And yeah, absolutely. And so to follow that act,
 Yes,
 
 [00:06:00] Adam:  
-is again another pressure, a really difficult thing. So how do you take these Characters, these stories, and do something interesting with them. And again, when you're representing a giant tentpole for one of the biggest franchises in history,
+Is again another pressure, a really difficult thing. So how do you take these Characters, these stories, and do something interesting with them. And again, when you're representing a giant tentpole for one of the biggest franchises in history,
 
 [00:06:16] Norm:  
-and also we would be remiss not to mention that we had a Star Wars movie last year in Rogue One, which exceeded many people's expectations in being,
+And also we would be remiss not to mention that we had a Star Wars movie last year in Rogue One, which exceeded many people's expectations in being,
 
 [00:06:23] Adam:  
-including mine,
+Including mine,
 
 [00:06:24] Norm:  
-for what a Star Wars movie could be. And so it has to live with that as well. So I think it's time for opinions.
+For what a Star Wars movie could be. And so it has to live with that as well. So I think it's time for opinions.
 
 [00:06:31] Will:  
 Well, I just wanted I wanted to say like watching this movie
 
 [00:06:35] Norm:  
-in a minute,
+In a minute,
 
 [00:06:35] Will:  
-it became really clear to me that Rian Johnson loves Star Wars more than anybody else I've ever met, including like I love Star Wars. I grew up playing like my fifth birthday, I got a Millennium Falcon. I played with Star Wars every day for five, six, seven years. I don't know how I can't remember how I stopped playing with Star Wars stuff, but it was a large portion of my childhood. And I watched those movies so many times. I know all the beats. I know,
+It became really clear to me that Rian Johnson loves Star Wars more than anybody else I've ever met, including like I love Star Wars. I grew up playing like my fifth birthday, I got a Millennium Falcon. I played with Star Wars every day for five, six, seven years. I don't know how I can't remember how I stopped playing with Star Wars stuff, but it was a large portion of my childhood. And I watched those movies so many times. I know all the beats. I know,
 
 [00:06:55] Norm:  
 Yep,
@@ -206,13 +206,13 @@ I can recite Empire and A New Hope.
 Yep,
 
 [00:07:00] Will:  
-and he came in and took all the things that made me feel like a kid watching Return of the Jedi for the first time in the theaters. And like that, this is how that movie made me feel,
+And he came in and took all the things that made me feel like a kid watching Return of the Jedi for the first time in the theaters. And like that, this is how that movie made me feel,
 
 [00:07:13] Adam:  
 I
 
 [00:07:13] Will:  
-which is incredibly powerful.
+Which is incredibly powerful.
 
 [00:07:14] Norm:  
 So let's start with Adam's opinion, then, being the freshest off of viewing the first viewing.
@@ -299,7 +299,7 @@ But he clearly is invested in the role and into the making of this film, both in
 Well, so. Like he knows why people love Luke, and he's been invested in owning Luke for a long time, right? the thing that struck me about this film more than anything, especially watching it a couple times, is that it usurps expectations, all of your expectations, no matter what your expectations were coming into this film, they were almost immediately thrown out. You should you realize immediately you have to throw them out the window,
 
 [00:12:40] Adam:  
-and they did that gesturally with the very first moment of the film.
+And they did that gesturally with the very first moment of the film.
 
 [00:12:44] Will:  
 Oh well, and it's a thing. It's a thing that happens. It's a thing that's been happening. Like the first time I really was paying attention to this was when Joss Whedon's first Avengers movie came out, and you're like, oh, this isn't the comic book movie I've grown accustomed to. Starting with you know Tim Burton's Batman in 1989 and going forward from there, this is a completely different thing, and it's the meta commentary on what superhero movies are is now being applied by Rian Johnson to Star Wars, and I think it's discomforting to people.
@@ -317,7 +317,7 @@ I'd say because there are some people who may not have seen it yet. How do you? 
 Just go in, expect to have fun,
 
 [00:13:44] Norm:  
-have fun.
+Have fun.
 
 [00:13:45] Will:  
 Go, go and have fun. It's a fun movie.
@@ -350,7 +350,7 @@ Because Brothers Bloom, I feel like is the one both tonally and in terms of the 
 Ah, okay.
 
 [00:15:29] Norm:  
-and so I would actually of those three movies, Brothers Bloom is the one that is best projects what the Last Jedi ends up. being.
+And so I would actually of those three movies, Brothers Bloom is the one that is best projects what the Last Jedi ends up. being.
 
 [00:15:35] Adam:  
 I would like to say you know I can't stand it when I read some random commentary where they're like oh you know Meryl Streep really brought her A game and you're like oh you understand what you're talking about and so like again I'm not a film director and so it sounds like I'm an asshole to say Rian Johnson's earlier work didn't make me prepared for how amazingly competent this was because that's not what I'm saying I guess I'm a it is just it's a beautifully made jewel of a film
@@ -359,28 +359,28 @@ I would like to say you know I can't stand it when I read some random commentary
 It's more than competent it's confident
 
 [00:16:05] Adam:  
-it is it's really confident and deservedly it's yeah it's fabulous.
+It is it's really confident and deservedly it's yeah it's fabulous.
 
 [00:16:09] Will:  
 It blew away my expectations were
 
 [00:16:12] Norm:  
-which is like all you can hope for.
+Which is like all you can hope for.
 
 [00:16:13] Will:  
 Yeah for Empire Strikes Back
 
 [00:16:15] Norm:  
-my expectations
+My expectations
 
 [00:16:16] Will:  
-like the dark middle chapter yeah of a new trilogy featuring these new three kids with some good cameos from old friends
+Like the dark middle chapter yeah of a new trilogy featuring these new three kids with some good cameos from old friends
 
 [00:16:22] Norm:  
 Yep
 
 [00:16:22] Will:  
-and I think we're getting. We should get into spoiler territory now.
+And I think we're getting. We should get into spoiler territory now.
 
 [00:16:26] Adam:  
 I also would like to say, I've said this on the podcast before. To me, Harrison Ford's performance of Han Solo. I don't care really which one it is.
@@ -404,13 +404,13 @@ So it's interesting you say that because after I watched it the first time, I ca
 Yep.
 
 [00:17:29] Will:  
-maybe aren't exactly right because Poe Dameron is a little bit of Han and also a little bit of Leia
+Maybe aren't exactly right because Poe Dameron is a little bit of Han and also a little bit of Leia
 
 [00:17:34] Adam:  
 Yep.
 
 [00:17:34] Will:  
-because he's gonna you know things are gonna happen to him in the next movie.
+Because he's gonna you know things are gonna happen to him in the next movie.
 
 [00:17:38] Adam:  
 Yeah, yeah.
@@ -425,7 +425,7 @@ And Daisy Ridley. So I had last year at Silicon Valley Comic Con, I had a lovely
 Yeah,
 
 [00:18:12] Adam:  
-totally, totally right. She's incredible in this movie and an amazing heroine.
+Totally, totally right. She's incredible in this movie and an amazing heroine.
 
 [00:18:18] Norm:  
 All right,
@@ -434,7 +434,7 @@ All right,
 Last thing, score, score,
 
 [00:18:20] Adam:  
-score.
+Score.
 
 [00:18:20] Will:  
 The way John Williams used a lot of new music, which is exciting,
@@ -443,7 +443,7 @@ The way John Williams used a lot of new music, which is exciting,
 Yep.
 
 [00:18:26] Will:  
-but also Pulls in some real key bits, which we won't talk about right now, but we're going to talk about in a minute. Is astounding and lovely and incredibly well done, and heart wrenching and awesome.
+But also Pulls in some real key bits, which we won't talk about right now, but we're going to talk about in a minute. Is astounding and lovely and incredibly well done, and heart wrenching and awesome.
 
 [00:18:38] Norm:  
 It feels like a John Williams score.
@@ -479,7 +479,7 @@ XD at the Sony Metreon
 With the recliners,
 
 [00:18:58] Adam:  
-and holy shit balls!
+And holy shit balls!
 
 [00:19:01] Will:  
 Yeah.
@@ -500,7 +500,7 @@ I saw it at the Drafthouse on 35 mil or their digital version of that.
 No, Sony projector.
 
 [00:19:13] Will:  
-in 3D Sony projector, and then I saw it in the XD, and the XD far and away was the best presentation. Like the colors on that were astounding. You don't need to see it in 3D. There's a couple of really nice scenes in 3D.
+In 3D Sony projector, and then I saw it in the XD, and the XD far and away was the best presentation. Like the colors on that were astounding. You don't need to see it in 3D. There's a couple of really nice scenes in 3D.
 
 [00:19:24] Adam:  
 Yeah, I have no interest in 3D.
@@ -530,7 +530,7 @@ But that's the central conflict of the film.
 I yeah,
 
 [00:20:13] Adam:  
-and so they don't like that.
+And so they don't like that.
 
 [00:20:14] Will:  
 So they don’t like.
@@ -605,7 +605,7 @@ Well, so, and the thing about Star Wars is the Imperials, Darth Vader is scary a
 Yeah,
 
 [00:22:57] Will:  
-they're not great. Yeah, I mean they get lucky occasionally.
+They're not great. Yeah, I mean they get lucky occasionally.
 
 [00:23:01] Adam:  
 I still love that Reddit repost that makes it to the front page every few months of a bunch of stormtroopers standing there clean and says stormtroopers after paintball practice.
@@ -629,7 +629,7 @@ So John Scalzi wrote a piece on his blog, his impressions of the film, and he sa
 Right,
 
 [00:23:50] Norm:  
-right. Then you can say it's all about the characters and the big events. It's not about the little things like oh, what was this person doing during that event, or was this, why was,
+Right. Then you can say it's all about the characters and the big events. It's not about the little things like oh, what was this person doing during that event, or was this, why was,
 
 [00:23:59] Adam:  
 No, and
@@ -638,25 +638,25 @@ No, and
 Yeah,
 
 [00:24:00] Adam:  
-and the conflict between the main between Rey and Kylo or Ben was really really lovely.
+And the conflict between the main between Rey and Kylo or Ben was really really lovely.
 
 [00:24:07] Will:  
 It’s exceptional.
 
 [00:24:08] Adam:  
-the way this, I so again, if you are listening to this and you haven't watched the film, that's on you.
+The way this, I so again, if you are listening to this and you haven't watched the film, that's on you.
 
 [00:24:13] Will:  
 Too late,
 
 [00:24:13] Adam:  
-but that central thread of the conflict between Kylo with his good side and Rey with the bad side of being able to see the totality of the Force was really lovely, and I can't remember I said it on the podcast or just in my head, but I did have a suspicion that the Last Jedi meant that Jedi were not. A ex an exclusive order, but that the force was something that anybody could access.
+But that central thread of the conflict between Kylo with his good side and Rey with the bad side of being able to see the totality of the Force was really lovely, and I can't remember I said it on the podcast or just in my head, but I did have a suspicion that the Last Jedi meant that Jedi were not. A ex an exclusive order, but that the force was something that anybody could access.
 
 [00:24:42] Will:  
 Ben says that in the first Obi Wan Kenobi says in the first movie it flows through all of us. It's between the rock and the stone, and Yoda says in the second movie. Like
 
 [00:24:49] Norm:  
-and Luke saying that in lesson number one.
+And Luke saying that in lesson number one.
 
 [00:24:52] Will:  
 Also, yes,
@@ -668,7 +668,7 @@ Luke's lesson number one. I mean, if you don't listen to that monologue and see 
 Yeah,
 
 [00:25:00] Norm:  
-then it's not. I mean, then you've misunderstood it. I think.
+Then it's not. I mean, then you've misunderstood it. I think.
 
 [00:25:03] Adam:  
 So a couple things I want to call out. It's the first paper in the Star Wars universe.
@@ -677,16 +677,16 @@ So a couple things I want to call out. It's the first paper in the Star Wars uni
 Yeah, the book
 
 [00:25:07] Adam:  
-ever witnessed,
+Ever witnessed,
 
 [00:25:08] Norm:  
-and you know what? The books are saved at the end.
+And you know what? The books are saved at the end.
 
 [00:25:09] Adam:  
 Yes, I saw that
 
 [00:25:10] Norm:  
-there. There, and so the question is: Did Rey take them, or did Luke hide them on the ship when he snuck up?
+There. There, and so the question is: Did Rey take them, or did Luke hide them on the ship when he snuck up?
 
 [00:25:15] Adam:  
 So now I want reference material for those books. They're really lovely. I want to make one.
@@ -755,13 +755,13 @@ This isn't going to go the way you expect it to go. What do you want me to do? W
 Yeah,
 
 [00:26:21] Will:  
-and then he goes it like literally does that at the end of the movie. He tells Kylo Ren everything he said is wrong. He tells Rey everything she says about the Force is wrong. And then it's all it all ends up being true. It's all foreshadowed. The whole movie is foreshadowed. Exquisitely, in the same way that Brick and Looper are, frankly,
+And then he goes it like literally does that at the end of the movie. He tells Kylo Ren everything he said is wrong. He tells Rey everything she says about the Force is wrong. And then it's all it all ends up being true. It's all foreshadowed. The whole movie is foreshadowed. Exquisitely, in the same way that Brick and Looper are, frankly,
 
 [00:26:39] Norm:  
-interesting. Same with the other character development, like Rose. When
+Interesting. Same with the other character development, like Rose. When
 
 [00:26:45] Adam:  
-what a great character!
+What a great character!
 
 [00:26:46] Norm:  
 Great character.
@@ -782,19 +782,19 @@ Well, and that's Rian Johnson quote talking directly to our culture right now.
 Yeah,
 
 [00:27:10] Norm:  
-and she says it earlier. Beautiful, and she says it, and then she shows it earlier.
+And she says it earlier. Beautiful, and she says it, and then she shows it earlier.
 
 [00:27:14] Adam:  
 Yeah,
 
 [00:27:14] Norm:  
-at the in the casino scene when Finn's like, " We got him," and we took we punched that city in the face, and she and then she lets the and now she
+At the in the casino scene when Finn's like, " We got him," and we took we punched that city in the face, and she and then she lets the and now she
 
 [00:27:23] Adam:  
 Yes yes so Rian Johnson's partner Karina Longworth, whose podcast You Must Remember This is one of my favorite podcasts. Clearly, obviously, he's enmeshed and embedded and infused with film history. I saw one shot that I think comes from a 1927 silent movie called Wings, which has one of the earliest super advanced tracking shots through this bar, where you're going over tables, past characters, and it's completely mirrored in the casino in the opening shot of the casino. Right. As you're going past all the characters,
 
 [00:27:58] Will:  
-that's fascinating.
+That's fascinating.
 
 [00:27:59] Norm:  
 Talk about a hive of scum and villainy.
@@ -806,10 +806,10 @@ Oh yeah, a hive of scum and villainy, and I believe again, I haven't been readin
 Frank Oz's hand was inside Yoda,
 
 [00:28:15] Norm:  
-and the porgs were puppets,
+And the porgs were puppets,
 
 [00:28:16] Adam:  
-and that Yoda was a puppet was completely. I'm getting chills.
+And that Yoda was a puppet was completely. I'm getting chills.
 
 [00:28:19] Will:  
 Yeah.
@@ -851,10 +851,10 @@ Yeah. Okay, so usurping expectations, man. I had something and I completely lost
 Okay. Well, let's
 
 [00:29:21] Will:  
-let's go ahead. Let's
+Let's go ahead. Let's
 
 [00:29:22] Norm:  
-choose. Let's just talk about Snoke and Kylo Ren.
+Choose. Let's just talk about Snoke and Kylo Ren.
 
 [00:29:25] Adam:  
 I thought Snoke was maybe one of maybe the most beautiful, completely digital character.
@@ -899,7 +899,7 @@ So he's done that before.
 He's done that before, and so go sorry, go ahead, finish your thought.
 
 [00:30:03] Norm:  
-the expectation of Kylo Ren becoming good. Yeah, I think a lot of people had that in their hearts. It's about a redemption story. Is this about the hero's journey or the villain's journey? It turns out it's a villain's journey, and he is full on villain.
+The expectation of Kylo Ren becoming good. Yeah, I think a lot of people had that in their hearts. It's about a redemption story. Is this about the hero's journey or the villain's journey? It turns out it's a villain's journey, and he is full on villain.
 
 [00:30:18] Will:  
 I got it. So this is the thing that I was really interested in, in terms of disturbing expectations. All of the Star Warses, except for Rogue One, have at this point been about Skywalkers,
@@ -908,13 +908,13 @@ I got it. So this is the thing that I was really interested in, in terms of dist
 Right, right,
 
 [00:30:29] Will:  
-right. And one of the main subtexts of this movie is Rey’s a nobody, Finn's a nobody, Poe’s presumably nobody. We don't know. Kylo Ren comes out and tells Rey, " You're you're nobody." In that final sequence, yeah,
+Right. And one of the main subtexts of this movie is Rey’s a nobody, Finn's a nobody, Poe’s presumably nobody. We don't know. Kylo Ren comes out and tells Rey, " You're you're nobody." In that final sequence, yeah,
 
 [00:30:42] Norm:  
-the negging,
+The negging,
 
 [00:30:42] Will:  
-negging, yeah, yeah, the negging scene.
+Negging, yeah, yeah, the negging scene.
 
 [00:30:44] Norm:  
 It’s horrible.
@@ -995,7 +995,7 @@ Like I had to go out and take a call this morning right before, and I was like, 
 Oh my god, the Snoke's samurai red guard - Ah, that is a costume. That is an amazing costume. I can't wait to see a whole crap ton of those at Comic Con,
 
 [00:33:02] Will:  
-and they all have different, clearly like martial arts-inspired types of weapons. Is the chain sword?
+And they all have different, clearly like martial arts-inspired types of weapons. Is the chain sword?
 
 [00:33:08] Adam:  
 Oh, I mean, even down to the chain.
@@ -1004,7 +1004,7 @@ Oh, I mean, even down to the chain.
 Yeah,
 
 [00:33:09] Adam:  
-doing the bring you towards me like Gogo Yubari.
+Doing the bring you towards me like Gogo Yubari.
 
 [00:33:12] Will:  
 Oh, it's so good.
@@ -1019,13 +1019,13 @@ It's so good. And like that turn - the moment when Rey and Kylo are looking at e
 Really surprising and wonderful,
 
 [00:33:39] Will:  
-exceptional.
+Exceptional.
 
 [00:33:39] Adam:  
 Also I. So a repeated refrain in this film is that Kylo and Rey are connected. We find out that Snoke was connecting them, or seemingly connecting them, or perhaps
 
 [00:33:53] Will:  
-taking credit for connecting them.
+Taking credit for connecting them.
 
 [00:33:54] Adam:  
 Taking credit for connecting, there they were connecting with each other and having this movie-long conversation about good versus evil and literally finding their place in the world. I found it an amazingly wonderful choice that Johnson didn't do any special effect for that conversation. There was no " I'm looking at a ghostly apparition." It literally was reverse angles. I am in this space; you are in that space. The audience knows we're talking because of film language that we all understand. And there's nothing that needs to be done to make this better because it's an emotional, not visual, moment.
@@ -1034,10 +1034,10 @@ Taking credit for connecting, there they were connecting with each other and hav
 And it made the impact of when they touch and they're in the room together that much more. Where you have
 
 [00:34:32] Adam:  
-sorry for hitting you,
+Sorry for hitting you,
 
 [00:34:33] Norm:  
-and when Luke walks in, walks into the bedroom and sees like that's another like
+And when Luke walks in, walks into the bedroom and sees like that's another like
 
 [00:34:39] Will:  
 Yeah
@@ -1046,16 +1046,16 @@ Yeah
 Yeah
 
 [00:34:40] Norm:  
-caught the kids
+Caught the kids
 
 [00:34:41] Adam:  
 Caught Han kissing Leia.
 
 [00:34:41] Norm:  
-but you’re the point is made that. Even after Snoke dies, they have the connection. Mm-hmm. They see each other when she’s there. And so they may be connected, which leads maybe his
+But you’re the point is made that. Even after Snoke dies, they have the connection. Mm-hmm. They see each other when she’s there. And so they may be connected, which leads maybe his
 
 [00:34:52] Adam:  
-to an interesting conversation.
+To an interesting conversation.
 
 [00:34:53] Will:  
 She’s Adam Driver’s daughter.
@@ -1109,7 +1109,7 @@ It's not about so that what Luke says is you know what we've understood of the F
 I think that's I mean I that if I had to guess, I would say that's the thing that people have reacted most negatively to is that the rewriting the rules of the Jedi and the Sith and having more gray area. Okay,
 
 [00:36:17] Norm:  
-it's fantasy.
+It's fantasy.
 
 [00:36:18] Adam:  
 If
@@ -1118,16 +1118,16 @@ If
 I know,
 
 [00:36:19] Adam:  
-two hundred
+Two hundred
 
 [00:36:20] Will:  
-and eighty books. Norm,
+And eighty books. Norm,
 
 [00:36:21] Adam:  
-it's also very Jesus. Really,
+It's also very Jesus. Really,
 
 [00:36:23] Will:  
-there were 280 books that were wiped away in the extended universe. The petition on change.org explains exquisitely in detail.
+There were 280 books that were wiped away in the extended universe. The petition on change.org explains exquisitely in detail.
 
 [00:36:30] Adam:  
 Okay, it's very Buddhist. The idea of erasing your past. It is a very Buddhist idea that our self is construct. I think that there's. I'm going to have to see it again, but upon the first pass in my brain, Rey going to the down into the hole and seeing reflections of herself, and that delay. I think what she's looking at is the long tail of her actions always end up with her, right? So whatever you do, it is still you. You are still at the end of this tail of action. There's something there to scratch the surface of about what the force means, and you know what she says. What she thinks the force is is exactly what most people would say. Oh, it's a power that Jedi have so that they can float shit.
@@ -1136,7 +1136,7 @@ Okay, it's very Buddhist. The idea of erasing your past. It is a very Buddhist i
 And guess what? People do what they want, and make
 
 [00:37:23] Norm:  
-people do what they want. And that's what a lot of people wanted from the film. And that's not the force. So how about the ending? Let the big twist. The Luke fight at the end.
+People do what they want. And that's what a lot of people wanted from the film. And that's not the force. So how about the ending? Let the big twist. The Luke fight at the end.
 
 [00:37:33] Will:  
 I don't think that was a big twist. The fucking name of the movie is The Last Jedi.
@@ -1160,7 +1160,7 @@ Because they showed the Jedi lightsaber in the flashback with Kylo Ren when he t
 Yeah,
 
 [00:38:06] Will:  
-he has the Jedi lightsaber.
+He has the Jedi lightsaber.
 
 [00:38:08] Norm:  
 Oh, he has the green one.
@@ -1211,7 +1211,7 @@ That's right. That's like oh one motion. That's a that's from a Kurosawa movie.
 It is. And so much of the sword fights are from Kurosawa movies. The cuts to the feet. I don't think there's another Star Wars movie that does that. But if you are an aficionado like I am of Good samurai cinema, sword fights are all about the position of the feet. I think Sword of Doom is one of the best ever done, but that that position of the feet and the scraping away of the salt to see the red earth below really super super looking at the history of Japanese cinema.
 
 [00:39:07] Norm:  
-and guess what?
+And guess what?
 
 [00:39:08] Will:  
 Another usurped expectation, like oh, it's a snow planet. It's going to be like Hoth. Nope, not so much.
@@ -1241,7 +1241,7 @@ Oh, I mean, I don't know.
 That's what I always found it surprising how old the many of the rebels are. And boy, did they we they cut it to the quick by the end. There is like half a dozen left,
 
 [00:39:39] Norm:  
-and I think Leia saying that you know it's about saving lives, not in the in chastising Poe at the beginning, is because there are not a lot. It's like very Battlestar Galactica. There are only 400. The whole movie is one long chase scene.
+And I think Leia saying that you know it's about saving lives, not in the in chastising Poe at the beginning, is because there are not a lot. It's like very Battlestar Galactica. There are only 400. The whole movie is one long chase scene.
 
 [00:39:51] Will:  
 How did they mess this up? Like they win, they they. Took out the command and control structure of the empire at the end of Jedi, Yeah, right? They killed the emperor. They killed Darth Vader. The Death Star is blown up. The the executor with all of the top brass in the Imperial Navy is gone. How did the rebels lose the Republic in 20 years?
@@ -1271,7 +1271,7 @@ I thought Phasma was the only one that got short shrift.
 I, it’s a great character and I loved the line. You're only going to be scum, and he says, " Rebel scum,"
 
 [00:40:31] Will:  
-and then it explodes behind him.
+And then it explodes behind him.
 
 [00:40:32] Norm:  
 Very Joss Whedon that line.
@@ -1298,7 +1298,7 @@ I wondered if that was a late you speaking about the filmmaking. I wonder if tha
 No,
 
 [00:41:05] Will:  
-so because why does he give her the Falcon dice?
+So because why does he give her the Falcon dice?
 
 [00:41:08] Norm:  
 Okay, and remember, it's fake dice.
@@ -1328,7 +1328,7 @@ Yeah,
 Friend of Tested
 
 [00:41:23] Will:  
-from BattleBots as well.
+From BattleBots as well.
 
 [00:41:24] Adam:  
 Yes, indeed. From Mouser Mecha Catbot his wonderful Mouser Mecha Catbot, meow, meow. He has a great story. From many years, I think even before he worked at ILM, he was working at this place where there was a parking lot nearby, and he decided to go one day. Fon, you'll tell me if I got this story wrong. He decided to go one day and pulled up to the guy at the thing and said, " No, it's I am supposed to park here because of the because of the folks," and the guy was like, " Okay." And he just pulled into a parking space and did that every day for months.
@@ -1349,7 +1349,7 @@ That's amazing. Confidence.
 Oh man,
 
 [00:42:33] Norm:  
-gets you a lot of places.
+Gets you a lot of places.
 
 [00:42:34] Will:  
 Can we talk about the last scene?
@@ -1358,7 +1358,7 @@ Can we talk about the last scene?
 Yes,
 
 [00:42:37] Will:  
-the scene with the kids, Yep. the slave kids,
+The scene with the kids, Yep. the slave kids,
 
 [00:42:39] Adam:  
 Yes. like the new resistance.
@@ -1367,7 +1367,7 @@ Yes. like the new resistance.
 I mean, presumably, I mean, I think
 
 [00:42:43] Adam:  
-that's exactly what that.
+That's exactly what that.
 
 [00:42:44] Will:  
 I looked at it as the rise of the force, with the return of the force to the galaxy. Right.
@@ -1376,10 +1376,10 @@ I looked at it as the rise of the force, with the return of the force to the gal
 Well, that kid reaches out to grab the broom
 
 [00:42:50] Will:  
-with the force. Yeah,
+With the force. Yeah,
 
 [00:42:51] Norm:  
-and I don't think it's that one kid. Is like the next coming. It's all kids. Right. It's the end of Buffy. It's all the potentials getting all the power.
+And I don't think it's that one kid. Is like the next coming. It's all kids. Right. It's the end of Buffy. It's all the potentials getting all the power.
 
 [00:43:00] Adam:  
 This is what the last Jedi means: is that this is the Force's ability to be used for good is no longer in the hands of a single people who are training each other.
@@ -1430,7 +1430,7 @@ when they were in the Millennium Falcon fight on the mineral planet at the end. 
 There's one I want to say. There's one shot I wanted in this movie, which is when the Millennium Falcon shows up to help during the last battle. I wanted the first shot of the Falcon to be Chewie in the cockpit. I realized that would have that just just that one. Sorry, Rian. I just I want that one little piece of like ah Chewie
 
 [00:44:39] Will:  
-man Chewbacca. Yeah, Princess Leia got the Chewbacca hug that she missed at the end of Force Awakens.
+Man Chewbacca. Yeah, Princess Leia got the Chewbacca hug that she missed at the end of Force Awakens.
 
 [00:44:44] Adam:  
 Full nuzzle.
@@ -1439,7 +1439,7 @@ Full nuzzle.
 Yeah,
 
 [00:44:45] Norm:  
-and Poe got it. I know.
+And Poe got it. I know.
 
 [00:44:48] Will:  
 Yeah, Poe did get an I know.

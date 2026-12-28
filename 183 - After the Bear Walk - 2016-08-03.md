@@ -35,7 +35,7 @@ Nope Nope.
 You want a couple of originals,
 
 [00:00:47] Adam:  
-couple of custom ones.
+Couple of custom ones.
 
 [00:00:48] Will:  
 Welcome to.
@@ -62,7 +62,7 @@ And typically, like last year when we left for Comic Con, I remember Norm and I 
 Oh, yeah,
 
 [00:01:31] Will:  
-piled it all in the truck, and then Norm set off for San Diego. And when we left here, it looked. I mean, this is a dense environment on a good day, but it was the messiest I've ever seen it when we left last year.
+Piled it all in the truck, and then Norm set off for San Diego. And when we left here, it looked. I mean, this is a dense environment on a good day, but it was the messiest I've ever seen it when we left last year.
 
 [00:01:42] Adam:  
 And last year, it wasn't until October that I had the shop back to really clean.
@@ -140,7 +140,7 @@ In company, right, right, in the '60s and '70s, companies would sell like just l
 we they built one in my hometown in I think 1984, and it was all out of recycled lumber, and it was all bolted together, and it was really elaborate. Isn't
 
 [00:03:56] Will:  
-truck tires?
+Truck tires?
 
 [00:03:57] Adam:  
 Yeah, truck tires and stuff. It was really great. And I remember my friend and I. I worked for the local public access station at the time, and my friend Richard and I shot the fundraiser for it.
@@ -149,7 +149,7 @@ Yeah, truck tires and stuff. It was really great. And I remember my friend and I
 Nice
 
 [00:04:08] Adam:  
-and. Because we're like two 15-year-olds, like editing this fun, excruciating fundraiser video. The woman that was in charge of the fundraiser had this; her top teeth were covered in lipstick, and I think we actually zoomed in on her teeth.
+And. Because we're like two 15-year-olds, like editing this fun, excruciating fundraiser video. The woman that was in charge of the fundraiser had this; her top teeth were covered in lipstick, and I think we actually zoomed in on her teeth.
 
 [00:04:25] Will:  
 Oh no,
@@ -164,7 +164,7 @@ So,
 Okay,
 
 [00:04:29] Norm:  
-playgrounds of today, I think, are probably better designed and probably more innovative, more fun. Those indoor playgrounds, but I
+Playgrounds of today, I think, are probably better designed and probably more innovative, more fun. Those indoor playgrounds, but I
 
 [00:04:35] Will:  
 Don't know that they're more fun.
@@ -173,7 +173,7 @@ Don't know that they're more fun.
 I think they lack the imagination that the playgrounds of old gave you, like the spaceships and the airplanes that you climb in
 
 [00:04:45] Adam:  
-a metal frame.
+A metal frame.
 
 [00:04:45] Norm:  
 Yeah,
@@ -209,7 +209,7 @@ Right? The merry-go-rounds,
 Right? The
 
 [00:05:25] Adam:  
-merry-go-round is one of the greatest things. It was terrifying.
+Merry-go-round is one of the greatest things. It was terrifying.
 
 [00:05:28] Will:  
 They don't have those anymore.
@@ -248,7 +248,7 @@ If I go up, if I went upstairs in my parents in the bed in our bedroom at my par
 snope it
 
 [00:06:24] Will:  
-literally no idea what happened at Comic Con.
+Literally no idea what happened at Comic Con.
 
 [00:06:26] Adam:  
 It was great.
@@ -266,7 +266,7 @@ We have not done a podcast. Right.
 I totally didn't realize that,
 
 [00:06:41] Norm:  
-and it's only been like a week and a day, so not much time, but so much has gone by. The bear walk was successful.
+And it's only been like a week and a day, so not much time, but so much has gone by. The bear walk was successful.
 
 [00:06:49] Adam:  
 The bear walk was super successful.
@@ -278,7 +278,7 @@ Did anybody guess?
 No,
 
 [00:06:53] Norm:  
-to the very end.
+To the very end.
 
 [00:06:53] Adam:  
 At the very end, and I think that was after we tweeted the word roar, and literally, I was three feet from the doors to exit the hall, when a girl came up and said, " Are you Adam Savage?" and she figured it out, which was great. But it was the longest we've ever gone - 30 minutes before that happened.
@@ -332,7 +332,7 @@ That's awesome.
 The other part was the Revenant part of it. So, the bear came first, and the bear came about. I realized I didn't remember this until I was at the Academy of Sciences hosting their big picture exhibition last week. Was that in their green room, which I spent some time in January for Sketchfest and several times before that? They have some pictures of a bear photo studio. Shots of a bear sitting down against a white cyclorama,
 
 [00:08:56] Will:  
-like a live bear.
+Like a live bear.
 
 [00:08:56] Adam:  
 Uh huh.
@@ -374,7 +374,7 @@ Yeah. And oh, we weren't gonna. I wasn't gonna try and drag Leo the whole way. Y
 Danica, yeah,
 
 [00:09:48] Adam:  
-and Danica dragged the Leo dummy all the way to the hall and tried to leave him there for me to grab, and security went bananas.
+And Danica dragged the Leo dummy all the way to the hall and tried to leave him there for me to grab, and security went bananas.
 
 [00:09:56] Will:  
 Oh, I'm sure. Yeah.
@@ -398,13 +398,13 @@ No, it was like 80 degrees, but 75% humidity.
 Yeah. So Joey and I are already doing our like navigation, our weaving around, stealthy weaving, and then Team Two, which we sent ahead of time. So like people don't realize this is a big production for us. Like from the packing,
 
 [00:10:24] Will:  
-especially
+Especially
 
 [00:10:25] Norm:  
-to bring stuff down
+To bring stuff down
 
 [00:10:25] Will:  
-the first year. Yeah, after.
+The first year. Yeah, after.
 
 [00:10:26] Norm:  
 Mm-hmm.
@@ -416,7 +416,7 @@ That's less sweaty than you've been in the past.
 So they had the plan was for them to leave Leo in the middle of the lobby of Comic Con. That's
 
 [00:10:35] Will:  
-for Adam
+For Adam
 
 [00:10:36] Adam:  
 Of Hall A lobby.
@@ -440,16 +440,16 @@ This is my job.
 I understand the theory.
 
 [00:10:50] Norm:  
-relaying, but
+Relaying, but
 
 [00:10:51] Adam:  
-they were yeah,
+They were yeah,
 
 [00:10:51] Norm:  
-but the security and they. Rightly so, they were concerned about the fire hazard. What
+But the security and they. Rightly so, they were concerned about the fire hazard. What
 
 [00:10:57] Adam:  
-the hell are you doing?
+The hell are you doing?
 
 [00:10:58] Will:  
 Well, I mean, then it could be a the B word.
@@ -488,7 +488,7 @@ It was very. It was so much fun. I mean, people were just laughing their asses o
 Did you get the hugs like you do? I didn't
 
 [00:11:45] Adam:  
-get the hugs. No, people didn't want to come up and hug the bear. I think he looked a little scary.
+Get the hugs. No, people didn't want to come up and hug the bear. I think he looked a little scary.
 
 [00:11:49] Will:  
 Imagine why? He's a very affable looking bear. He doesn't look scary at all.
@@ -515,7 +515,7 @@ Well, so what we're going to do is there's a place that I now know about that I 
 Wow,
 
 [00:12:39] Adam:  
-that's it. It's six yards of fur, 10 pieces. Really, really straightforward. the claws can be made in a bunch of different ways. It's all really accessible. The head is more complex, of course. I think there's like 11 pieces of fabric in the head alone, but we'll publish all those pieces. And then yeah, and the body, the form is all corset boning, but I'm experimenting with rattan for a next one. Because it's really, really lightweight. It's really simple. The whole costume weighed 10 pounds.
+That's it. It's six yards of fur, 10 pieces. Really, really straightforward. the claws can be made in a bunch of different ways. It's all really accessible. The head is more complex, of course. I think there's like 11 pieces of fabric in the head alone, but we'll publish all those pieces. And then yeah, and the body, the form is all corset boning, but I'm experimenting with rattan for a next one. Because it's really, really lightweight. It's really simple. The whole costume weighed 10 pounds.
 
 [00:13:07] Will:  
 That's amazing.
@@ -530,7 +530,7 @@ Yeah,
 Yeah. You weren't dripping out sweat when you took the arms off,
 
 [00:13:15] Will:  
-and it looked like you had the arms. The arms were loose enough that there was a little bit of air moving through there.
+And it looked like you had the arms. The arms were loose enough that there was a little bit of air moving through there.
 
 [00:13:19] Adam:  
 Were, yeah. No people actually commented that they could see holes in the arms as I was walking, and only
@@ -629,7 +629,7 @@ No, I didn't see him. I didn't meet him, unfortunately. But we the Kevin Smith c
 He seems like just the nicest guy. I’ve -
 
 [00:14:44] Adam:  
-and a better interviewer I have not met. He's incredible.
+And a better interviewer I have not met. He's incredible.
 
 [00:14:47] Will:  
 So I mean, I started listening to podcasts like many people with this podcast years and years ago, and like watching him turn that from a show that was just two dudes in the den in his office,
@@ -638,7 +638,7 @@ So I mean, I started listening to podcasts like many people with this podcast ye
 Yeah,
 
 [00:15:01] Will:  
-and then the gradual evolution of that over the last it's got to be almost 10 years now or more.
+And then the gradual evolution of that over the last it's got to be almost 10 years now or more.
 
 [00:15:05] Adam:  
 It's wonderful.
@@ -686,10 +686,10 @@ Patty Jenkins or Gal Gadot.
 Gal Gadot,
 
 [00:16:08] Norm:  
-the actress, yes,
+The actress, yes,
 
 [00:16:09] Adam:  
-beautiful, really, really, and she's got a kind of a right mix of innocence and badassery that I thought was pretty impressive.
+Beautiful, really, really, and she's got a kind of a right mix of innocence and badassery that I thought was pretty impressive.
 
 [00:16:17] Norm:  
 It's going to be a movie that I think will compare well to Thor, which was another you know fish out of water story, except on a much bigger scale. So Thor was like nice little comedic moments because he's a fish out of water. They built that whole Arizona town
@@ -719,7 +719,7 @@ Okay, and that's a woman.
 Yes, yep,
 
 [00:16:48] Adam:  
-that's awesome.
+That's awesome.
 
 [00:16:49] Unknown speaker:  
 Yeah, yeah.
@@ -788,7 +788,7 @@ Well, so I've read I think all of those books except for maybe the one that came
 Oh please, yeah, let's write it down
 
 [00:19:06] Will:  
-and. Basically, the Takeshi Kovacs books. Each one is a different kind of book. There's one that's kind of a hard-boiled detective novel in the vein of Your Boy in L. A.
+And. Basically, the Takeshi Kovacs books. Each one is a different kind of book. There's one that's kind of a hard-boiled detective novel in the vein of Your Boy in L. A.
 
 [00:19:06] Adam:  
 Yeah.
@@ -848,7 +848,7 @@ The cast, I really, I just, I love that cast. So that was a tremendous amount of
 Any good buys from Comic Con? Anything that you were able to pick up? And,
 
 [00:21:10] Adam:  
-gosh, I don't think so. I don't. Think I purchased anything this year? I meant to go get. I, you know, the guys who make those beautiful wooden swords out of Seattle,
+Gosh, I don't think so. I don't. Think I purchased anything this year? I meant to go get. I, you know, the guys who make those beautiful wooden swords out of Seattle,
 
 [00:21:20] Norm:  
 Geek Chic,
@@ -896,7 +896,7 @@ Yep.
 Oh, we got to get. I got. I
 
 [00:22:40] Will:  
-got.
+Got.
 
 [00:22:40] Norm:  
 We're getting those.
@@ -977,7 +977,7 @@ Like I look at that and think that they're doing the same thing they did with th
 It’s an old, bitter Batman, so he's Oh.
 
 [00:24:01] Adam:  
-fascinating.
+Fascinating.
 
 [00:24:02] Norm:  
 And so you'll wait for the follow up movies to see him turn.
@@ -989,13 +989,13 @@ And it's got a San Francisco Oakland thing going there too, which I like.
 Oh,
 
 [00:24:05] Will:  
-because Gotham and Metropolis
+Because Gotham and Metropolis
 
 [00:24:05] Adam:  
 Oh, right.
 
 [00:24:05] Will:  
-are across the bay from each other.
+Are across the bay from each other.
 
 [00:24:05] Adam:  
 Right, right,
@@ -1022,7 +1022,7 @@ They've always said they have firmly, firmly disavowed a real location for Sprin
 I know, but I believe that the general consensus is that it's
 
 [00:24:29] Will:  
-because that's where Groening grew up.
+Because that's where Groening grew up.
 
 [00:24:30] Adam:  
 I don't know.
@@ -1088,7 +1088,7 @@ It's still intentionally bad.
 Yeah,
 
 [00:26:01] Will:  
-but now it's so self aware and bad.
+But now it's so self aware and bad.
 
 [00:26:03] Adam:  
 I have to say, so I spent some time with Michael and Giacchino and Justin Lin at one of the scoring sessions and
@@ -1100,7 +1100,7 @@ Fantasy Camp.
 A Fantasy Camp, totally insane. Justin. Is such a like a lovely fanboy geek, right? He's the real deal. He was asking me about MythBuster stuff we had done based on Fast and the Furious, and I told him look, a lot of the stuff you guys did was so unrealistic we couldn't get near it, but we did have a whole Fast and Furious episode planned for a couple of years that we never got to. It was lovely, you know. That's another one where it's clear the cast loves each other, like yeah, meeting those guys backstage, Zachary, Chris, and Karl, they're all friends, and again that comes across on screen how cohesive that unit of JJ Justin and the whole cast is,
 
 [00:26:54] Norm:  
-and just like watching that movie, you have to appreciate like the amount of skill a director has. He's a very subdued person. I very briefly met him at the fan event we went to, but like there's so much going on in his head to be able to orchestrate like storytelling and action. And just manage and be a leader in that role.
+And just like watching that movie, you have to appreciate like the amount of skill a director has. He's a very subdued person. I very briefly met him at the fan event we went to, but like there's so much going on in his head to be able to orchestrate like storytelling and action. And just manage and be a leader in that role.
 
 [00:27:14] Adam:  
 Yeah, and watching, yeah, it was amazing watching a scoring session because there'd be a bit where we'd watch the orchestra record ba bum, da da da, ba ba ba and it’s as like things are happening, and they'll finish a you know two and a half minutes bit of music, and then Justin will turn to Michael and say, " Hey, when he opens the door, can we get a little more like punch out of the violins?" And Michael will be like, " Yes," and then he'll push a button and go, " Can we get mezzo forte at 79?" Oh my god, so cool! And then you know a whole bunch of like violinists to reach out and mark their score, and they play it again, and it's totally different.
@@ -1133,7 +1133,7 @@ Speaking of Landis, who was also present at your Comic Con panel. That's the thi
 Oh, cool,
 
 [00:28:29] Norm:  
-and Jay Justice talking about cosplay.
+And Jay Justice talking about cosplay.
 
 [00:28:44] Adam:  
 It was really, again, it exceeded my expectations. It was a little bit of a smaller, was a niche, it was a niche panel.
@@ -1145,7 +1145,7 @@ It wasn't your big explosion, real Mythbusters panel that you’ve done in the p
 No, and so most of the audience came in costume. It was
 
 [00:28:59] Will:  
-that’s awesome.
+That’s awesome.
 
 [00:29:00] Adam:  
 some real diehard, awesome, awesome Comic Con fans, and Jay Justice is a legend, and she's hand built over 70 costumes. She also runs this thing, LGBT HQ, which provides safe spaces for people at. Cons, she's an activist, she's an advocate, and Deborah is just one of my great friends and one of my heroes. She did Raiders, she did Thriller, and Deborah was amazing because I asked her to talk about the brilliance of Dorothy's dress from The Wizard of Oz because she's seen the real thing and it was in her exhibit. And I won't spoil the story because it's up on the site, but she really made it a beautiful story and kept on actually bringing the panel back to the storytelling that exists within the making of a costume and how that costume gets paired with an actor.
@@ -1280,7 +1280,7 @@ Yep.
 Uh, so
 
 [00:32:10] Adam:  
-it's an excellent translation. Um, yeah,
+It's an excellent translation. Um, yeah,
 
 [00:32:13] Norm:  
 Yes. Let's make that homework for a couple of weeks, and then we will circle back.

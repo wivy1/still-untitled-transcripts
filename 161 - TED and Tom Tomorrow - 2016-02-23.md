@@ -89,7 +89,7 @@ Well. So you just got back from a conference, and one of the things
 I did.
 
 [00:02:18] Will:  
-not to bury the lead,
+Not to bury the lead,
 
 [00:02:20] Adam:  
 No.
@@ -101,19 +101,19 @@ But one of the things that somebody told me years ago about going to conferences
 Yeah,
 
 [00:02:27] Will:  
-is to load up on decongestants
+Is to load up on decongestants
 
 [00:02:28] Unknown speaker:  
 [unclear: Yeah, you load up on decongestants]
 
 [00:02:30] Will:  
-for the days prior to the conference,
+For the days prior to the conference,
 
 [00:02:32] Adam:  
 Oh.
 
 [00:02:32] Will:  
-so you eliminate all postnasal drip, and then your vocal cords hold for a lot longer at the actual trade show.
+So you eliminate all postnasal drip, and then your vocal cords hold for a lot longer at the actual trade show.
 
 [00:02:39] Adam:  
 Wow.
@@ -122,10 +122,10 @@ Wow.
 Yeah,
 
 [00:02:40] Adam:  
-it's
+It's
 
 [00:02:42] Will:  
-and it sounds like hooey, but it totally it's worked for me for years.
+And it sounds like hooey, but it totally it's worked for me for years.
 
 [00:02:45] Norm:  
 Pre-partying
@@ -146,7 +146,7 @@ We can be totally clear. Let's just explicate. I was at TED.
 Yeah,
 
 [00:02:53] Adam:  
-this week
+This week
 
 [00:02:54] Norm:  
 You were just at TED.
@@ -161,7 +161,7 @@ Not to, I think everybody probably knows what TED is, but just to be safe,
 Yeah,
 
 [00:03:19] Will:  
-it is a conference that is run by somebody who actually Norm and I used to work for years ago,
+It is a conference that is run by somebody who actually Norm and I used to work for years ago,
 
 [00:03:24] Adam:  
 Chris Anderson.
@@ -197,10 +197,10 @@ So it stands for technology, entertainment, design. And I remember when it first
 Yeah,
 
 [00:05:10] Norm:  
-of
+Of
 
 [00:05:11] Adam:  
-a new product.
+A new product.
 
 [00:05:13] Norm:  
 Right, but that's not what you did.
@@ -239,7 +239,7 @@ And so then I went back to my room, and Saturday, Sunday, Monday, I rehearsed fo
 Wow,
 
 [00:07:33] Adam:  
-of just I think of it now as polishing.
+Of just I think of it now as polishing.
 
 [00:07:37] Will:  
 Did you have someone there with you, or are you just recording and watching?
@@ -311,13 +311,13 @@ Or somebody who changed the way we understand something about the deep mind or. 
 Yeah,
 
 [00:11:03] Will:  
-and that's intense to come up and be like, " Well, I like dressing up. like aliens."
+And that's intense to come up and be like, " Well, I like dressing up. like aliens."
 
 [00:11:06] Adam:  
 I'm glad to have been first. Yeah, no, I'm glad to have been first on this front. My talk will go up soon. I don't know exactly the date yet. We will link to it on Tested. The third,
 
 [00:11:19] Norm:  
-but you were happy with it.
+But you were happy with it.
 
 [00:11:20] Adam:  
 I'm really happy with it. I'm very happy. I've seen the rough video of the talk. I'm very happy.
@@ -329,7 +329,7 @@ And they do some amazing. My, so I've watched the live feed out of the conferenc
 They are
 
 [00:11:40] Will:  
-cutting down and punching up those talks.
+Cutting down and punching up those talks.
 
 [00:11:42] Adam:  
 They're tight as a drum, and I mean, a friend of mine, Drew Curtis. I spent some time with Drew there. Drew told me that in the past, there's been people whose talks did not go well, and when the video went up, you couldn't tell.
@@ -350,7 +350,7 @@ Wait, wait, you say that as if we all know that.
 Oh, wait. Sorry. This is great. So,
 
 [00:12:10] Dan:  
-you know that year,
+You know that year,
 
 [00:12:11] Will:  
 it was around the time that Bill Bill and Melinda were launching the Bill and Melinda Gates Foundation. Around the time he left Microsoft, and he was like talking about making change that's impactful, and the kind of punchline, the moment in this in the thing that was, I think, one of the big moments that year was that he released a bunch of mosquitoes.
@@ -368,13 +368,13 @@ And how does the high powered TED crowd react to
 I -
 
 [00:12:45] Dan:  
-this moment?
+This moment?
 
 [00:12:46] Will:  
 Watching it live, I felt like it was there were gasps and it was not a very positive. I felt like people were maybe upset,
 
 [00:12:54] Adam:  
-which was his point.
+Which was his point.
 
 [00:12:55] Will:  
 Yeah, of course, but they cut the video and it gets the kind of appropriate. Like they, I don't think they had it a laugh or anything, but it. It felt impactful in a way that didn't feel alive. This is the touch point I have. I heard that the Al Gore talk was outstanding.
@@ -389,7 +389,7 @@ Right. You had the Tuesday eight AM talk, so got it out of the way. It's like ha
 Totally true.
 
 [00:13:26] Norm:  
-on the first day. of finals.
+On the first day. of finals.
 
 [00:13:27] Adam:  
 My friends who hadn't gotten their talk done were just like, I can't come out tonight. Got to go back to my room and work on it. Ah.
@@ -404,7 +404,7 @@ The bar gets - yeah. So we were standing in the lunch line. This is something I 
 You're the rock stars of the conference,
 
 [00:13:51] Adam:  
-but also we're all the ones who are stressing the hell out.
+But also we're all the ones who are stressing the hell out.
 
 [00:13:54] Will:  
 Everybody else, is just chilling out.
@@ -473,7 +473,7 @@ gorgeous baby
 lead singer
 
 [00:14:53] Adam:  
-lead singer of the Dresden Dolls.
+Lead singer of the Dresden Dolls.
 
 [00:14:54] Norm:  
 Yeah.
@@ -575,10 +575,10 @@ Yes, but not closely.
 So basically, what they're looking for is a fluctuation in space time, and so what they're doing is they're trying to measure something incredibly precisely, and then seeing if that measurement changes ever so slightly
 
 [00:19:59] Will:  
-in two places,
+In two places,
 
 [00:20:00] Adam:  
-in two different places. So they're watching. A laser beam bouncing off a mirror over two and a half kilometers, so it's a it's two and a half miles.
+In two different places. So they're watching. A laser beam bouncing off a mirror over two and a half kilometers, so it's a it's two and a half miles.
 
 [00:20:11] Norm:  
 And the fluctuation is so small to be a just a fraction of.
@@ -632,10 +632,10 @@ You’ve been doing it every week for
 25 years,
 
 [00:21:56] Dan:  
-and in fact, yes, just kickstarted a compilation of 25 years worth of cartoons, and it's. Two volumes and it weighs 15 pounds,
+And in fact, yes, just kickstarted a compilation of 25 years worth of cartoons, and it's. Two volumes and it weighs 15 pounds,
 
 [00:22:07] Adam:  
-almost 1,300 separate cartoons.
+Almost 1,300 separate cartoons.
 
 [00:22:08] Dan:  
 There's my life, yeah, and oh well, probably more because I did a lot of extra work
@@ -647,7 +647,7 @@ Right, right, right.
 on top of the weekly cartoon, and continue to do so. Yeah, no, I've been for various reasons that it's not yet time to go into. I've been kind of thinking about the storytelling process because in the cartoon I have this whole cast of characters, I have this whole sort of world going on, but that's always subservient to making a political point. And I've been actually kind of starting to explore turning that around and playing with the actual narrative and playing with the actual characters,
 
 [00:22:46] Adam:  
-telling a story for its own sake.
+Telling a story for its own sake.
 
 [00:22:47] Dan:  
 telling a story for its own sake, which is which I hope to continue to explore because it's actually much more fun. There's a certain there's there's a certain element of of Being involved in in doing this political work every week that's that's actually kind of depressing.
@@ -698,13 +698,13 @@ I guess it’s true.
 Like
 
 [00:23:45] Adam:  
-you can't parody him
+You can't parody him
 
 [00:23:46] Dan:  
 It's really hard.
 
 [00:23:46] Adam:  
-because he's always going to be weirder.
+Because he's always going to be weirder.
 
 [00:23:47] Dan:  
 He's always going to be one step further than anything you imagine. And just like everyone else, I completely got him wrong. I expected he was going to be in it for a month or so, and then that would be the last we saw of him. I was actually reluctant to even bother with Trump cartoons. One of the first ones I did was actually called. Obligatory Trump cartoon because I just thought, oh god do I really have to do this and he just won't go away.
@@ -851,7 +851,7 @@ Yeah, well, when I was when I was going over this stuff, it was this weird, weir
 Of course.
 
 [00:31:36] Dan:  
-and that was interesting to me. Maybe not to anyone else, but I did annotate a lot of the cartoons in that also.
+And that was interesting to me. Maybe not to anyone else, but I did annotate a lot of the cartoons in that also.
 
 [00:31:46] Will:  
 What was your favorite? Like going back and with a fresh look at everything, what was your favorite time period? Who? What was the most interesting time period to work in?

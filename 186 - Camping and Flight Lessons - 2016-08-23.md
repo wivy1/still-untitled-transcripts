@@ -290,7 +290,7 @@ And there was this cat, this white cat that used to literally sit on its ass lik
 Yep, that's a bodega cat
 
 [00:04:53] Adam:  
-by the counter. It was so disturbing. They're just sitting there looking at you, and somebody at one point took a coffee cup and put it there like, "Change please." It was just.
+By the counter. It was so disturbing. They're just sitting there looking at you, and somebody at one point took a coffee cup and put it there like, "Change please." It was just.
 
 [00:05:01] Norm:  
 To describe for people just listening to the audio, Need tuna.
@@ -521,13 +521,13 @@ Thing two is a good driver, an excellent driver,
 He's a great driver,
 
 [00:09:35] Adam:  
-and he drove your Mini Cooper.
+And he drove your Mini Cooper.
 
 [00:09:37] Rebecca:  
 Yeah, I, I, I'd like to say you know I have brothers, but they're both older than me, so it felt like oh, I get to be like a big sister, and and yeah, teach him to drive, and yeah, he was great. He, he, we didn't run into anything, and later on in the day when everyone had already had one beer and wanted more because we were out and no one could drive anywhere,
 
 [00:10:01] Adam:  
-he drove Rebecca.
+He drove Rebecca.
 
 [00:10:02] Rebecca:  
 He drove me to the bodega. The bad bodega. Yeah, yeah, and he was everything was perfect until he was turning into the bodega. Did not use his blinker. And the car behind us honked, and he was like, " What's her problem?" And I said, " Her problem is you didn’t- you didn't use a blinker." And he's like, " I was just turning into the bodega," and I was like, " Yeah, so you use a goddamn blinker."
@@ -572,7 +572,7 @@ How can I make the smallest cuts that do the most amount of damage that gets me 
 Yeah,
 
 [00:11:15] Adam:  
-people who key cars really upset me. Yeah.
+People who key cars really upset me. Yeah.
 
 [00:11:17] Norm:  
 I-
@@ -683,7 +683,7 @@ When things feel really different when you're moving, and when the thing you do 
 Right, right, right.
 
 [00:17:20] Rebecca:  
-but yeah in arcades we would have these crazy spaceship style things where you lift up on hydraulics and yeah if you like lean one way or the other and I was a huge flight simulator nerd and so getting to feel what it feels like when you go to the left or the right it's a very different experience you know
+But yeah in arcades we would have these crazy spaceship style things where you lift up on hydraulics and yeah if you like lean one way or the other and I was a huge flight simulator nerd and so getting to feel what it feels like when you go to the left or the right it's a very different experience you know
 
 [00:17:42] Adam:  
 Excuse me.
@@ -725,7 +725,7 @@ Put the throttle down." So yeah, he let me take off and fly around Delaware, bas
 That is so cool.
 
 [00:19:13] Rebecca:  
-for like an hour. Yeah, and then yeah, he landed it, but. It was like the flight Microsoft Flight Simulator '94 or whatever. Like,
+For like an hour. Yeah, and then yeah, he landed it, but. It was like the flight Microsoft Flight Simulator '94 or whatever. Like,
 
 [00:19:24] Norm:  
 and it wasn't until last year that you realized it was all simulation.
@@ -746,7 +746,7 @@ And you have to be much more a finely granular situational awareness than you do
 Yeah,
 
 [00:19:59] Adam:  
-because you have obstacles, things moving.
+Because you have obstacles, things moving.
 
 [00:20:01] Rebecca:  
 Yeah, there's a lot less to avoid in the air.
@@ -785,7 +785,7 @@ Yeah, yeah. What's worse, as a cyclist though, are people who park in the bike l
 Yes, well, like all Uber drivers. Yes. And what I really like is when they put on their flashers and just drift halfway into the bike lane and crawl. Yeah. In which case, oh no, no, no! You have no idea which door is going to open
 
 [00:21:20] Rebecca:  
-at any point.
+At any point.
 
 [00:21:20] Adam:  
 At any point, it could be any one of them. Yeah. I mean, I've been doored before. I used to ride a bicycle in Manhattan in the '80s, so I definitely have hit my share of car doors.

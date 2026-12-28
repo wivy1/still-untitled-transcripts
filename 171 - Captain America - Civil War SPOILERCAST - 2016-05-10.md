@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:26] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:27] Adam:  
 Good morning.
@@ -98,7 +98,7 @@ I want to launch into it.
 Hey,
 
 [00:02:26] Norm:  
-a movie came out on the
+A movie came out on the
 
 [00:02:27] Will:  
 weekend. You had
@@ -155,7 +155,7 @@ Every theater in every multiplex I went to, except for the one that had Zootopia
 I see,
 
 [00:03:24] Norm:  
-and I think you reach a peak theater saturation in a movie like Star Wars: Force Awakens, and even that, the Sunday seats there's a drop on Sundays.
+And I think you reach a peak theater saturation in a movie like Star Wars: Force Awakens, and even that, the Sunday seats there's a drop on Sundays.
 
 [00:03:31] Adam:  
 There is okay. So, but before we get to that, I consumed a bunch of media this week.
@@ -185,7 +185,7 @@ No, no, no, no, no. It's not even remotely close to Laverne and Shirley. It's ab
 Okay,
 
 [00:04:05] Adam:  
-and it's a totally different show too. The it's a it it's. However, I guess the thing that Vince, the space that Vince and his team really like, is that tension of the self-actualized person who knows that they're good, even though they're doing terrible things.
+And it's a totally different show too. The it's a it it's. However, I guess the thing that Vince, the space that Vince and his team really like, is that tension of the self-actualized person who knows that they're good, even though they're doing terrible things.
 
 [00:04:26] Will:  
 Well, everybody thinks they're good,
@@ -260,7 +260,7 @@ Her characterization. She's the naive one.
 She's yes. She
 
 [00:05:54] Will:  
-starts out.
+Starts out.
 
 [00:05:54] Norm:  
 She started off as the naive. Okay.
@@ -278,10 +278,10 @@ She is the one who's most unabashedly like she continues to circle back and love
 Wow,
 
 [00:06:32] Adam:  
-and it's
+And it's
 
 [00:06:33] Will:  
-that is bold.
+That is bold.
 
 [00:06:34] Adam:  
 Oh, I'm totally. I will go toe to toe against that Amsterdam shit.
@@ -401,7 +401,7 @@ It sounds like you know Master of None, Catastrophe Girls.
 It is
 
 [00:09:51] Norm:  
-funny shows about realistic people.
+Funny shows about realistic people.
 
 [00:09:53] Adam:  
 So, what warmed me up to it is one of the great dramatic comedies. Thank you for pointing out that category ever made is Sports Night, which is Aaron Sorkin's first show. Felicity Huffman, Josh Malina, Robert Guillaume. I mean, it is a masterpiece of a show. It only went for two seasons. Clark Gregg shows up at the end. William H Macy. It's phenomenal. In fact, it's something that I want to do on tested, and it's a long term plan to do
@@ -410,7 +410,7 @@ So, what warmed me up to it is one of the great dramatic comedies. Thank you for
 Where you watch it.
 
 [00:10:22] Adam:  
-to podcast the series.
+To podcast the series.
 
 [00:10:24] Will:  
 So, I watched Studio 60 on the Sunset Strip, which was it's one of my like for one season TV shows. It's really really high on my list.
@@ -425,7 +425,7 @@ It's super smart and super good, and I never went back to watch The West Wing.
 Oh,
 
 [00:10:39] Will:  
-having seen that before, Gina and I just started watching that. Maybe like she started watching it, and then because she was like, " You are in your office working all the time, so I need something to do." And then I started bringing my laptop out to sit and listen because it works as a radio drama as well as anything.
+Having seen that before, Gina and I just started watching that. Maybe like she started watching it, and then because she was like, " You are in your office working all the time, so I need something to do." And then I started bringing my laptop out to sit and listen because it works as a radio drama as well as anything.
 
 [00:10:53] Adam:  
 Yeah, no, totally.
@@ -437,7 +437,7 @@ Like the uses of silence. You are so used to the boom, boom, boom, boom, boom, b
 Right, right,
 
 [00:11:14] Will:  
-same thing, same feeling.
+Same thing, same feeling.
 
 [00:11:15] Adam:  
 Totally right.
@@ -449,7 +449,7 @@ I why did nobody tell me that West Wing is good? That's what I wanted. to know.
 Well, everybody, everybody
 
 [00:11:21] Will:  
-told me it
+Told me it
 
 [00:11:22] Adam:  
 was good. It turns out it's amazing. It's amazing. It was. We were all living out our fantasy presidency. Maybe
@@ -458,7 +458,7 @@ was good. It turns out it's amazing. It's amazing. It was. We were all living ou
 I just started watching John Adams,
 
 [00:11:33] Adam:  
-the
+The
 
 [00:11:34] Norm:  
 HBO show.
@@ -551,7 +551,7 @@ Adams was the second president, right?
 Yes,
 
 [00:13:15] Will:  
-he's between Jefferson and Washington.
+He's between Jefferson and Washington.
 
 [00:13:17] Adam:  
 Correct, and he turned it turned Hamilton in. It was so awful. It turned both Hamilton and Adams into pariahs. Wow, and it made Adams the very first one term president.
@@ -560,7 +560,7 @@ Correct, and he turned it turned Hamilton in. It was so awful. It turned both Ha
 Yeah,
 
 [00:13:30] Adam:  
-and That rap didn't make it into the show because it was too long. But Miranda, apparently, at one point on his bucket list, he got to deliver that rant to Paul Giamatti.
+And That rap didn't make it into the show because it was too long. But Miranda, apparently, at one point on his bucket list, he got to deliver that rant to Paul Giamatti.
 
 [00:13:46] Unknown speaker:  
 Wow.
@@ -605,13 +605,13 @@ It. I mean, you have to do his entire life, or his. It goes through like at leas
 I see.
 
 [00:14:14] Norm:  
-in seven episodes.
+In seven episodes.
 
 [00:14:15] Will:  
 I assume it starts with the early days of
 
 [00:14:19] Norm:  
-of revolution.
+Of revolution.
 
 [00:14:20] Will:  
 Revolution and finishes with the Constitution. Right.
@@ -632,7 +632,7 @@ Exactly, and it was one of the reasons I wanted to watch the show.
 Yeah, totally. Okay,
 
 [00:14:40] Norm:  
-different, different media perspectives.
+Different, different media perspectives.
 
 [00:14:41] Adam:  
 Is it well made? Is it?
@@ -647,7 +647,7 @@ Yeah, is it? It's based on the book, right?
 Yes,
 
 [00:14:47] Will:  
-on the Walter Isaacson book. Maybe is that right?
+On the Walter Isaacson book. Maybe is that right?
 
 [00:14:48] Norm:  
 I don't think it's Walter Isaacson, but they're definitely in the credits. Based on the book by.
@@ -686,7 +686,7 @@ Oh, that’s not good.
 When he finished, it was just like
 
 [00:16:02] Will:  
-some eight-year-old does a sarcastic slow clap in the back.
+Some eight-year-old does a sarcastic slow clap in the back.
 
 [00:16:05] Adam:  
 Yeah, it was just one of those like, don't just go and do your prepared material that works everywhere else when you're going. with kids.
@@ -737,13 +737,13 @@ Exactly.
 I mean, Iron Man is cool,
 
 [00:16:58] Norm:  
-and Tom Robert Downey Jr. is like super, super cool.
+And Tom Robert Downey Jr. is like super, super cool.
 
 [00:17:02] Adam:  
 Yeah, well, okay, that's a really good,
 
 [00:17:04] Norm:  
-like, more of a character.
+Like, more of a character.
 
 [00:17:05] Adam:  
 What I'm fascinated by is the fact that I'm not sure your question refines the point.
@@ -797,16 +797,16 @@ Oh, that was so good!
 I that was a legolas
 
 [00:18:06] Will:  
-moment. Yeah,
+Moment. Yeah,
 
 [00:18:07] Adam:  
-a legolas like doing anyway. I thought there was nothing dumb in this movie. There were no plot points that made me like, oh come on. There was none of that shit.
+A legolas like doing anyway. I thought there was nothing dumb in this movie. There were no plot points that made me like, oh come on. There was none of that shit.
 
 [00:18:17] Norm:  
 And let's wait till two weeks later before we revisit. Okay,
 
 [00:18:20] Will:  
-but I think the characters were true to themselves though.
+But I think the characters were true to themselves though.
 
 [00:18:23] Adam:  
 I totally agree. The thing that I just felt was that the stakes weren't quite as high. Well, to me personally, now my son, my 17-year-old son, and was like, " Oh, I got totally weepy at the end." He like really bought in and loved, loved the spit out of it.
@@ -833,7 +833,7 @@ Daniel Bruhl. Sorry, I keep getting those two mixed up.
 From
 
 [00:19:11] Adam:  
-all the Germans look alike to me.
+All the Germans look alike to me.
 
 [00:19:13] Norm:  
 He, what a vengeful! Someone posted on Twitter and said Daniel Bruhl plays a better vengeful Batman than Ben Affleck does a vengeful Batman.
@@ -848,7 +848,7 @@ I should go see that,
 but it's interesting because
 
 [00:19:27] Will:  
-same movie.
+Same movie.
 
 [00:19:27] Norm:  
 The movie is getting universal praise and like best Marvel movie ever. I still think the Winter Soldier is the best.
@@ -878,10 +878,10 @@ I don't have any spectacular, astonishing powers. They're holding back.
 Wait, so hold on. We've done a great job not spoiling. That's good. Okay, so
 
 [00:20:04] Will:  
-that's
+That's
 
 [00:20:05] Norm:  
-are we going to jump into the spoiler moment?
+Are we going to jump into the spoiler moment?
 
 [00:20:07] Will:  
 I mean,
@@ -920,7 +920,7 @@ And I'm curious to see how this movie sits a year from now. It may be that I'm t
 All right, so we are now moving into 100%. If you haven't seen the movie trailers, spoilers territory. The movie is great. I think you guys should watch it. It is
 
 [00:21:12] Will:  
-spoilercast starts now.
+Spoilercast starts now.
 
 [00:21:13] Adam:  
 If this, if yeah, I think you're right. Superhero movies are great. This is one of the great superhero movies. It's just not as great as
@@ -989,7 +989,7 @@ Right. Um. Well, but
 Tom Holland, so he plays the classic Marvel Spider-Man. He talks constantly through all the action sequences. And there's a point
 
 [00:22:50] Will:  
-two people.
+Two people.
 
 [00:22:51] Adam:  
 There's a point. What's that?
@@ -1010,7 +1010,7 @@ Yeah. Yeah, to be fair, but to Andrew Garfield who played the last film and the 
 Yeah.
 
 [00:23:11] Norm:  
-in the last movie.
+In the last movie.
 
 [00:23:11] Will:  
 Those movies were better than I thought they were going to be when I watched them.
@@ -1100,7 +1100,7 @@ I'm glad that they dealt with the civilians because it's an interesting issue.
 I mean, I feel like we've been talking about that since the Watchmen,
 
 [00:26:07] Adam:  
-probably
+Probably
 
 [00:26:08] Will:  
 Right, right, and or maybe Kingdom Come. I don't know, whatever some comic book arc 20 years ago. I hope that we can go back to just punching people and not thinking about the civilian casualties quite as much. The thing about the airport sequence to me. Is that it was incredibly coherent. This is the thing I loved about the Winter Soldier too. Is at no point did I get lost in action. At no point did I think, oh, where? Hold on, where is Black Widow and Black Panther? Where what are they doing standing?
@@ -1124,10 +1124,10 @@ Like Batman v Superman, it's all nighttime fighting.
 But even like Spider Man swinging,
 
 [00:26:49] Norm:  
-it's yeah,
+It's yeah,
 
 [00:26:49] Will:  
-you still know where he is. You know that he's swinging around the yeah, like it's really hard to do those tracking shots. Like the thing that J J Abrams did in the Force Awakens in the Jakku Millennium Falcon escape sequence,
+You still know where he is. You know that he's swinging around the yeah, like it's really hard to do those tracking shots. Like the thing that J J Abrams did in the Force Awakens in the Jakku Millennium Falcon escape sequence,
 
 [00:27:01] Norm:  
 Right?
@@ -1139,7 +1139,7 @@ Where he's doing all these tracked camera shots, you have no idea where the actu
 Within space, yeah.
 
 [00:27:07] Will:  
-and like Spider Man's doing those same movements, Iron Man and Iron Patriot and Falcon are doing the same movements.
+And like Spider Man's doing those same movements, Iron Man and Iron Patriot and Falcon are doing the same movements.
 
 [00:27:16] Norm:  
 Yeah.
@@ -1175,7 +1175,7 @@ Like completely isolated nation. Like, he's actually very ambivalent. They intro
 Right
 
 [00:28:12] Norm:  
-as his motivation, and so he's like a wild card. You know,
+As his motivation, and so he's like a wild card. You know,
 
 [00:28:15] Will:  
 He's his own interest.
@@ -1187,7 +1187,7 @@ Exactly, but they bring him in. Ties perfectly with you know the vibranium story
 Yeah,
 
 [00:28:29] Norm:  
-that chase scene with him and Bucky and Captain America running through the garage.
+That chase scene with him and Bucky and Captain America running through the garage.
 
 [00:28:34] Adam:  
 That was the only thing that got almost a little hokey with some of the quick running, but just barely. Just I mean, still incredibly enjoyable.
@@ -1220,16 +1220,16 @@ Nice moments.
 Well, it’s a punchline on the action sequence,
 
 [00:29:21] Adam:  
-and it’s yeah, and it really is. I swear they were like, we're gonna have a Legolas moment because it totally felt like that bit when Legolas drag gets
+And it’s yeah, and it really is. I swear they were like, we're gonna have a Legolas moment because it totally felt like that bit when Legolas drag gets
 
 [00:29:29] Norm:  
-crowd pleasing
+Crowd pleasing
 
 [00:29:30] Adam:  
-pulled up on the horse
+Pulled up on the horse
 
 [00:29:32] Will:  
-or runs up the back of the elephant thing and
+Or runs up the back of the elephant thing and
 
 [00:29:34] Adam:  
 yeah, exactly,
@@ -1244,7 +1244,7 @@ So I will agree and say the actual conflict of the Civil War was not the ended u
 Yeah,
 
 [00:29:51] Norm:  
-the conflict, and I like that the red herring was that the conflict was really about the Winter Soldier.
+The conflict, and I like that the red herring was that the conflict was really about the Winter Soldier.
 
 [00:29:55] Adam:  
 Yeah,
@@ -1277,7 +1277,7 @@ Well, it was. I thought it was a little creepy.
 Yeah,
 
 [00:30:36] Will:  
-and they did that. No, no, it was definitely creepy. Okay, I was like, " Is this just me?"
+And they did that. No, no, it was definitely creepy. Okay, I was like, " Is this just me?"
 
 [00:30:40] Norm:  
 They've done the de aging. If you saw Ant Man, right? They do digital de aging. They did it with
@@ -1310,7 +1310,7 @@ I’m sad Gwyneth wasn't in this movie. I love her Pepper Potts.
 She's a great Pepper Potts,
 
 [00:31:34] Norm:  
-and her not being there kind of explains why you know he has no conscience, like he can go completely like there's no balance. He's in this turmoil, emotional turmoil.
+And her not being there kind of explains why you know he has no conscience, like he can go completely like there's no balance. He's in this turmoil, emotional turmoil.
 
 [00:31:44] Adam:  
 Right.
@@ -1358,7 +1358,7 @@ I feel like he was in just.
 I mean,
 
 [00:32:40] Adam:  
-hard to say that they would do it any differently,
+Hard to say that they would do it any differently,
 
 [00:32:42] Norm:  
 right? Because they hadn't introduced him before. If there was a whole Spider-Man before, yeah, and they brought him back.
@@ -1385,7 +1385,7 @@ Wow!
 Right,
 
 [00:33:12] Adam:  
-that could be
+That could be
 
 [00:33:12] Will:  
 Thanks, North Korea.
@@ -1400,7 +1400,7 @@ Domestic Vision, yes, trying to cook,
 Well, domestic protector Vision.
 
 [00:33:21] Adam:  
-even though he doesn't eat.
+Even though he doesn't eat.
 
 [00:33:22] Norm:  
 Yeah, and wearing the sweater, like that's a great-
@@ -1454,7 +1454,7 @@ Just like she has like a little bit of a gimpy hand, I guess. Yeah, so the Black
 I love her
 
 [00:34:55] Will:  
-in terms of superheroes.
+In terms of superheroes.
 
 [00:34:56] Adam:  
 I love her. Of course, everyone loves her. But I love Black Panther. I'm sorry, Black Widow. I love Black Widow. I love her patented now scissor leg around your neck, flip you upside down.
@@ -1553,7 +1553,7 @@ All right.
 Yes, and oh, and Adam, you're going to be emceeing a Star Trek event, fan event, at the end of this month.
 
 [00:37:29] Adam:  
-in Los Angeles on the 20th.
+In Los Angeles on the 20th.
 
 [00:37:31] Norm:  
 On the 20th. And I think there's some information about. Well, I'll put information below about how people can win tickets to that event.

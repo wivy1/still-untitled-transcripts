@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:31] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:32] Will:  
 And joining us today, we have a very special guest from NASA.
@@ -116,7 +116,7 @@ You see that as the most promising.
 There's a whole bunch. Some of them are exciting, but they're also to try to get us through some terrifying events. So if you if anyone watched the Curiosity landing on Mars,
 
 [00:05:01] Will:  
-seven minutes of terror.
+Seven minutes of terror.
 
 [00:05:03] Dave Miller:  
 Yes, terror. Seven minutes terror. So a thing to think about is that at the surface of Mars, the thickness of the atmosphere is is about 1% Earth's, and so it's like our atmosphere at 100,000 feet. So it's really hard to get a bite on that atmosphere. So we're working on a lot of different ways of doing this, like inflatable, high well, HIAD's a name for it, but inflatable deceleration devices that would work at supersonic speeds. It's just a series of events that is seven minutes of terror. And we're trying to figure out since we have to land much larger payloads on the surface, Curiosity was one ton. We have to get a lot more than that to support humans. So you really got to get a bite on that air, and we're going to have to rely a lot more on retropropulsion, basically firing engines to get that last sort of kilometer per second down to a so we can land softly.
@@ -158,7 +158,7 @@ I mean, so Hubble is one of the great telescopes, right? There's a handful of ot
 Yeah, the little satellite that could, the little telescope that could, Kepler. So it's been looking at. Let's see. Let me a little history going all the way back to 1995. In 1995, we knew of nine planets, and then we demoted. Poor old Pluto, but that was in 2006. But now we know of over 2,000, and there's probably three more that are on the yet to be verified list. 3,000 more on the yet to be verified list, and Kepler was only looking at about 1% of the sky, and the so we can in that 1% we've also identified a handful, maybe 8 or 10 that are planets about our size in the what we call the well not the technical term the Goldilocks zone,
 
 [00:09:39] Will:  
-which means not too hot and not too cold.
+Which means not too hot and not too cold.
 
 [00:09:40] Dave Miller:  
 Yeah, not too hot to boil off the water, and it's not too cold to freeze it. It's just right, liquid water on the surface, and so when you take that 1% and you see how many we found, and you extrapolate that around the sky, we estimate there's 11 billion Earth-like planets in the habitable zones in our galaxy alone. So anyone know the Frank Drake equation? So you know it's when I first learned about it, it's the product of a bunch of numbers that leads you down to how many intelligent Civilizations could communicate with us, and it seemed like, well, who knows any of these parameters? It's an interesting equation. But we've been marching along and starting to answer that. And one of the key ones that we're answering now is how many Earth-like planets - not only planets around other stars, which we think is on average is at least one - but how many Earth-like planets in a habitable zone are around each Sun-like star. And so we're really starting to knock that down. And the news is good. We're still in the billions of possibilities to look for intelligence.
@@ -203,10 +203,10 @@ So then you can start to say, does it have water? Does it have oxygen? Might it 
 So you're able to do spectroscopy on the refraction that’s, wow.
 
 [00:11:45] Dave Miller:  
-that's right
+That's right
 
 [00:11:46] Will:  
-from dozens or hundreds of light years away.
+From dozens or hundreds of light years away.
 
 [00:11:49] Dave Miller:  
 Yeah, well, the signal’s strong. It's not me, personally.
@@ -248,7 +248,7 @@ That's right.
 And then after that,
 
 [00:12:49] Dave Miller:  
-and I think Juno arrives at Jupiter in about next year or so.
+And I think Juno arrives at Jupiter in about next year or so.
 
 [00:12:49] Unknown speaker:  
 Does anybody know? I don’t know.
@@ -389,7 +389,7 @@ So I'll bet there's more than one. But what are some of the most significant tec
 Boy, one of them is keeping up with the pace of what's happening in the broader community. We're going to Mars in the 2030s, probably first orbit and then to land, and trying to figure out how to plan that out so we can best integrate with the various what we call emerging space companies. Some of those companies are no longer emerging; they're getting they're going prime time now. And you know, what I say to my students, I'm also I'm on leave from my university. I say to my students that we're in the modern age of Howard Hughes, where people make a fortune in a non aerospace field and then spend it all on their passion for aerospace. And we really want to fan the flames on that and see how we can best work with those companies. And
 
 [00:18:17] Adam:  
-and when you need a civilian to go up to space, I'm just letting you know I'm volunteering right now.
+And when you need a civilian to go up to space, I'm just letting you know I'm volunteering right now.
 
 [00:18:22] Dave Miller:  
 You want to be the first?
@@ -491,7 +491,7 @@ That's a good one for the chief scientist. Okay, yes, something like that. So we
 It wasn't designed
 
 [00:22:45] Dave Miller:  
-to measure life.
+To measure life.
 
 [00:22:46] Will:  
 Cassini 12 years ago when we launched it wasn't designed, or 20 years ago when we launched it wasn't designed to fly through the geyser.
@@ -563,10 +563,10 @@ But like laptops and iPads and Android tablets and the it's all just kind of up 
 I'm not going to pick a particular vendor, but that's all right. Yes, yes, smartphones and tablets and laptops, and it's kind of like the shuttle where technology evolved, and some of the best computing was actually in the laptops versus what was actually in the shuttle main computers in terms of power computational power. But you have to be able to adapt that. So, yeah,
 
 [00:27:24] Will:  
-very cool. I think we have time for one more. If either of you guys have something,
+Very cool. I think we have time for one more. If either of you guys have something,
 
 [00:27:28] Dave Miller:  
-weird astronaut stories, I can tell you.
+Weird astronaut stories, I can tell you.
 
 [00:27:29] Will:  
 Oh, always good for weird astronaut stories.
@@ -641,4 +641,4 @@ Thank you.
 Thank you so much, Dave. Yes.
 
 [00:30:47] Norm:  
-and thank you guys for listening. And we'll see you next week.
+And thank you guys for listening. And we'll see you next week.

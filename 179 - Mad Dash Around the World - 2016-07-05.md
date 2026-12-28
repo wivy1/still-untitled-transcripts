@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:54] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:55] Will:  
 It's been a while, guys.
@@ -77,7 +77,7 @@ All right, there's a lot to talk about. I think briefly what we could say is, ye
 Yeah, yeah,
 
 [00:01:41] Adam:  
-because it all just happened. It's a fat cast.
+Because it all just happened. It's a fat cast.
 
 [00:01:48] Will:  
 Oi.
@@ -122,7 +122,7 @@ Oh, that's awesome!
 Yeah,
 
 [00:02:45] Norm:  
-and we stayed close to the Sydney Opera House, which the thing I realize is it's not crowded at all. Early In the morning, you can walk, and it's like completely empty.
+And we stayed close to the Sydney Opera House, which the thing I realize is it's not crowded at all. Early In the morning, you can walk, and it's like completely empty.
 
 [00:02:56] Adam:  
 Well, because we had jet lag too, we're waking up at like four in the morning, and so you like by seven, and the sun is just coming up over Sydney Harbour. You're like, oh wow, Sydney Harbour wins in the postcard department.
@@ -146,7 +146,7 @@ Do the walk,
 Yeah. And
 
 [00:03:27] Will:  
-then I like having that kind of crushing jet lag because it gives you the opportunity to be the kind of morning person that I have never ever been.
+Then I like having that kind of crushing jet lag because it gives you the opportunity to be the kind of morning person that I have never ever been.
 
 [00:03:34] Adam:  
 Yeah, it does. No, seeing a city at dawn is a really unique vantage point on that city because it is like a zombie film.
@@ -179,7 +179,7 @@ But also very expensive,
 Really,
 
 [00:04:11] Norm:  
-because of the VAT.
+Because of the VAT.
 
 [00:04:13] Adam:  
 Yeah, yeah, electronics are incredibly expensive down under and in NZ and Oz.
@@ -206,7 +206,7 @@ Yeah, no, and like to say we visited Weta, we had two days there, and I think we
 Oh, easily,
 
 [00:04:28] Adam:  
-without ever crossing over the same material. Weta is this like Rabbit Warren of shops, filled with some of the most vibrant, awesome, funny, dedicated craftspeople in the world.
+Without ever crossing over the same material. Weta is this like Rabbit Warren of shops, filled with some of the most vibrant, awesome, funny, dedicated craftspeople in the world.
 
 [00:04:51] Norm:  
 Right, and we have to clarify: this is Weta workshop. Because that's where we were embedded.
@@ -278,7 +278,7 @@ And those are two different.
 It's true,
 
 [00:07:42] Will:  
-but equally challenging kinds of busy, I think.
+But equally challenging kinds of busy, I think.
 
 [00:07:43] Adam:  
 So one of the things we got to do was I got to make swords.
@@ -389,7 +389,7 @@ Joey's like, " Can I try that?" Yeah. And so Joey takes the sword, and Joey goes
 And poor Joey has a history when we're on location
 
 [00:10:35] Adam:  
-of breaking things.
+Of breaking things.
 
 [00:10:36] Will:  
 Well, not really breaking things.
@@ -416,7 +416,7 @@ Anytime you get a big group of interesting people with multiple multi disciplina
 Yeah,
 
 [00:11:30] Will:  
-like you, if you don't have interesting conversations, you're doing something really wrong.
+Like you, if you don't have interesting conversations, you're doing something really wrong.
 
 [00:11:42] Adam:  
 So at one point, we're hanging out in this one department. And I'm showing, so the word got around. I'd made some swords, so when I whenever I was around people from Weta, they were like, " Oh, you made some swords? Let's see." So I'm showing that picture I showed you proudly, and this one woman says, " I've got lots of swords in my house." And I said, " How come?" And she said, " Well, I did. My husband and I worked on the sound effects for Lord of the Rings, so there's lots of clang, clang, ching, ching."
@@ -455,10 +455,10 @@ We got tons of.
 Stuff. Yeah lots, lots of stuff. And you alluded to being in those different rooms, like the sculpting room. The mold room, the cast room, the paint room, the those rooms were all like as opposed being one big warehouse. They were it's like a compound, and they had just like in Peter Lyon's workshop artifacts from the past projects, which I think is unique to Weta Workshop. Not a lot of practical effects or effects studios have a lot of their old work because it goes off the studios and
 
 [00:13:11] Adam:  
-more and more. I mean, a lot of places, a lot of commercial production will just be like, " Can you get this out of our hair and give you back the prop you built?" Because they don't have a place to store it. Yeah, studios now it's a real negotiation, and it's a key part of Weta’s contract that they keep props from most of the projects they work on. And so it's just everywhere you look, and it's overwhelming. I mean,
+More and more. I mean, a lot of places, a lot of commercial production will just be like, " Can you get this out of our hair and give you back the prop you built?" Because they don't have a place to store it. Yeah, studios now it's a real negotiation, and it's a key part of Weta’s contract that they keep props from most of the projects they work on. And so it's just everywhere you look, and it's overwhelming. I mean,
 
 [00:13:33] Will:  
-like more so than this.
+Like more so than this.
 
 [00:13:34] Adam:  
 Oh, it's like this except picture you know 80,000 square feet of shop space, room after room, where all the walls are lined with like oh you know there's Gimli's axe in three different scales depending on what they were filming.
@@ -470,7 +470,7 @@ Wow!
 Right, sting in small scale,
 
 [00:13:50] Adam:  
-small scale for the little people.
+Small scale for the little people.
 
 [00:13:50] Will:  
 Wow!
@@ -491,7 +491,7 @@ What's the Gallipoli battle?
 It's off the coast. I want to say of Italy, where they have several hundred New Zealand soldiers were land there, and it was like a month of devastating battle. Their big contribution, but the way this exhibit
 
 [00:14:42] Adam:  
-devastating battle. And by the way, actually, before you talk about the exhibit, this is a famous and amazing film by Peter Weir called Gallipoli, starring a very young Mel Gibson. In fact, if you when people often talk about iconic film moments, they talk about William. Sorry, not Willem Dafoe. Tom Barron, no Willem Dafoe, getting shot in platoon, right?
+Devastating battle. And by the way, actually, before you talk about the exhibit, this is a famous and amazing film by Peter Weir called Gallipoli, starring a very young Mel Gibson. In fact, if you when people often talk about iconic film moments, they talk about William. Sorry, not Willem Dafoe. Tom Barron, no Willem Dafoe, getting shot in platoon, right?
 
 [00:15:07] Unknown:  
 [speaker unclear: Will / Adam] Oh, it’s the one where he’s, yeah, yeah,
@@ -530,7 +530,7 @@ It's really disconcerting.
 Of the soldiers and the medic
 
 [00:15:44] Adam:  
-and they’re huge.
+And they’re huge.
 
 [00:15:44] Norm:  
 Yes, three and a half times.
@@ -563,7 +563,7 @@ No,
 Yeah, three times. Yeah,
 
 [00:16:10] Adam:  
-so we saw. I wasn't able to get to the exhibit because the line was so long, but they had one of the figures in the shop that they were working on, and it's like every hair is punched. They use multiple grades depending on where it is on the face. Wow, the heads are giant. These figures, it's very disconcerting.
+So we saw. I wasn't able to get to the exhibit because the line was so long, but they had one of the figures in the shop that they were working on, and it's like every hair is punched. They use multiple grades depending on where it is on the face. Wow, the heads are giant. These figures, it's very disconcerting.
 
 [00:16:27] Norm:  
 Yeah, and it's hyper realistic and super realistic. This is
@@ -686,7 +686,7 @@ Right. You came to that where you read a tweet and you said the idea came fully 
 Right.
 
 [00:20:02] Norm:  
-and for many builds , beginning to end, you know how you're going to build it.
+And for many builds , beginning to end, you know how you're going to build it.
 
 [00:20:06] Adam:  
 Yeah.
@@ -743,13 +743,13 @@ No. I was just saying that, and there's a difference between building in your sh
 Yes,
 
 [00:23:06] Will:  
-filled with super smart people who can help you. There's a big difference between being in your shop here, being the Mythbuster shop at M5,
+Filled with super smart people who can help you. There's a big difference between being in your shop here, being the Mythbuster shop at M5,
 
 [00:23:13] Adam:  
 Yes,
 
 [00:23:14] Will:  
-and someplace that's you know a pilgrim and a stranger in an unholy land,
+And someplace that's you know a pilgrim and a stranger in an unholy land,
 
 [00:23:19] Adam:  
 Exactly. And there are things that it's like. For instance, one of the a key thing I'm using in this, I've had to apply a lot of slop. There's hundreds of mechanical linkages, and if I tried to get too precise, which I did at the beginning of my design, I could end up with nothing aligning.
@@ -764,13 +764,13 @@ They have tons of slop, but they also don't support humans.
 Oh right,
 
 [00:23:42] Norm:  
-and they're also made of different materials.
+And they're also made of different materials.
 
 [00:23:44] Adam:  
 They're made of. So this is all. I don't know how this is going to respond when I put my weight on top of it. It may
 
 [00:23:50] Will:  
-seize up, right?
+Seize up, right?
 
 [00:23:51] Adam:  
 It could totally seize up. Now I'm ready for that. I have. I'm not going to say what my options are, but I have options for making it run if it doesn't support me.
@@ -848,7 +848,7 @@ Yeah, that's not what you are looking for.
 And the four gentlemen that got out of the car were the look. They were just they were very impressed with the idea that I was leaning on my horn and my hands are out the windows, going, " My horn is stuck on. My horn is stuck on," which they then thought was hilarious
 
 [00:27:06] Norm:  
-because you want to do everything possible to indicate not my fault.
+Because you want to do everything possible to indicate not my fault.
 
 [00:27:11] Adam:  
 This is not me being agro.
@@ -866,7 +866,7 @@ I mean, the good thing is once you get the first piece done. It should go pretty
 But also realize this thing is going to weigh hundreds of pounds. It's going to be like six feet long, five feet high, five feet, six feet wide. Just the assembly of it is itself a fairly complicated set of maneuvers
 
 [00:27:59] Norm:  
-and problem solving.
+And problem solving.
 
 [00:28:00] Will:  
 What's gonna happen after?

@@ -17,7 +17,7 @@ I'm Norm.
 Hey, everybody,
 
 [00:00:34] Will:  
-guys! Paddington Two is the best movie I've seen this year.
+Guys! Paddington Two is the best movie I've seen this year.
 
 [00:00:37] Norm:  
 Oh wow!
@@ -131,16 +131,16 @@ That is a casting of one of the stop motion models that is was a gift to me from
 It’s lovely.
 
 [00:02:10] Adam:  
-and when I got it's all resin, right? Or sorry when Phil gave it to me, it was almost all just resin, and it didn't stand on its own because the resin's just not strong enough. This is a puppet in which it's a stop motion puppet in which every joint is pretty much visible, but there is over 200 parts in this. So when I first got it, I actually paid one of the machinists from Tippett's studio to build parts of the legs so it could stand on its own, and that got it about 80% there. And then over the last couple of weeks, I brought in Brett Foxwell, a wonderful machinist who also works at Tippett.
+And when I got it's all resin, right? Or sorry when Phil gave it to me, it was almost all just resin, and it didn't stand on its own because the resin's just not strong enough. This is a puppet in which it's a stop motion puppet in which every joint is pretty much visible, but there is over 200 parts in this. So when I first got it, I actually paid one of the machinists from Tippett's studio to build parts of the legs so it could stand on its own, and that got it about 80% there. And then over the last couple of weeks, I brought in Brett Foxwell, a wonderful machinist who also works at Tippett.
 
 [00:02:48] Norm:  
 He made the armatures for the Force Awakens. Puppets, Dejarik
 
 [00:02:53] Adam:  
-table for the Dejarik
+Table for the Dejarik
 
 [00:02:54] Norm:  
-table. Yes.
+Table. Yes.
 
 [00:02:55] Adam:  
 Oh, cool. So Brett is wonderful, and he spent a couple weeks in my shop putting more parts into Cain. This is one of those off-camera things that's like going on the back burner in my shop all the time.
@@ -185,13 +185,13 @@ Yeah.
 Does it just?
 
 [00:03:30] Norm:  
-piece piece by piece by piece
+Piece piece by piece by piece
 
 [00:03:32] Adam:  
-by piece.
+By piece.
 
 [00:03:33] Will:  
-by piece. I want. I think it might be instructive for people who don't know.
+By piece. I want. I think it might be instructive for people who don't know.
 
 [00:03:33] Adam:  
 Yeah.
@@ -206,13 +206,13 @@ Well, so when RoboCop two came out, Cain was without a doubt the most complex st
 Like the toy manufacturer,
 
 [00:04:03] Adam:  
-the toy manufacturers, they were pissed that the Ed 209 just showed up everywhere after RoboCop, and so Cain was like the anti-copy. Cain has built-in DRM.
+The toy manufacturers, they were pissed that the Ed 209 just showed up everywhere after RoboCop, and so Cain was like the anti-copy. Cain has built-in DRM.
 
 [00:04:13] Will:  
 Yeah,
 
 [00:04:13] Adam:  
-he's uncopyable.
+He's uncopyable.
 
 [00:04:13] Will:  
 I mean, which is evidenced by the fact that when people at Phil's shop made a casting for you and presumably some other folks, like you had to do work on it to get it had to be propped to stand up and stuff like that. It's a difficult replication.
@@ -233,13 +233,13 @@ Yeah, and I have to tell you to actually handle it and move the real thing - if 
 Well, and they have to be tuned regularly because you
 
 [00:05:17] Adam:  
-tuned to each animator,
+Tuned to each animator,
 
 [00:05:18] Norm:  
 Right,
 
 [00:05:18] Adam:  
-right, right. I mean, not just tuned on set so that they make sure the joints don't drift or droop, but each animator has a feel that they prefer. And so you could, could you? I can't even imagine how many Allen wrenches an animator on set would need to make sure this thing maintains its perfect.
+Right, right. I mean, not just tuned on set so that they make sure the joints don't drift or droop, but each animator has a feel that they prefer. And so you could, could you? I can't even imagine how many Allen wrenches an animator on set would need to make sure this thing maintains its perfect.
 
 [00:05:35] Will:  
 Well, they're all the same size Allen wrench.
@@ -260,7 +260,7 @@ I mean, the thing that I was amazed by when we first started talking about stop 
 Right, right.
 
 [00:05:46] Will:  
-and so on and so like it's incredible. It's an incredible, incredible thing. This and the canes like this Cain. I mean, it'll look cool in the video, but it looks even better up close. So I hope.
+And so on and so like it's incredible. It's an incredible, incredible thing. This and the canes like this Cain. I mean, it'll look cool in the video, but it looks even better up close. So I hope.
 
 [00:06:10] Adam:  
 I remember being when the movie came out, like doing searches to find out the toys from this. And Hot Toys was supposed to do a version of this. A figure came out a couple years ago, which I have in my collection, and it's lovely. But this is really this is one of the best pieces in my whole collection, and you know I love Phil. I owe him a deep life debt. Someday he will call upon me, Adam.
@@ -269,10 +269,10 @@ I remember being when the movie came out, like doing searches to find out the to
 It's funny. Well, Last time I visited Phil, he was doing his most recent Kickstarter for Mad God, and they were doing some puppets, and he is still working on Mad God, and which is a stop motion short film. Unending, many parts
 
 [00:06:54] Adam:  
-been doing for like 20 years. It's amazing
+Been doing for like 20 years. It's amazing
 
 [00:06:56] Norm:  
-from his mind,
+From his mind,
 
 [00:06:56] Adam:  
 Yeah.
@@ -284,13 +284,13 @@ And he was working on armatures. He was taking apart armatures from these sixth 
 Oh my gosh!
 
 [00:07:16] Norm:  
-pre built on the inside.
+Pre built on the inside.
 
 [00:07:17] Adam:  
 No, no,
 
 [00:07:17] Norm:  
-that you could get for like $70 or $80, and these like musculature big like Arnold Schwarzenegger type body types, Yes. and he would just take the heads off and put you know like Minotaur heads or something on them.
+That you could get for like $70 or $80, and these like musculature big like Arnold Schwarzenegger type body types, Yes. and he would just take the heads off and put you know like Minotaur heads or something on them.
 
 [00:07:28] Will:  
 My favorite thing when we went to that first Mad God video, we went over there to see was like walking through Phil's graveyard of toys and potential Mad God set and costume and creature design stuff. It was incredible.
@@ -299,16 +299,16 @@ My favorite thing when we went to that first Mad God video, we went over there t
 Well, and it you know Jamie and I used to talk about this in light of the kind of builds that would come out of his shop. Every shop. Every single shop, whether it's in your closet or in a case or in a building or a room, is a philosophy about how to work, and the things that are kept in that shop inform what then later comes out of that shop. And yeah, I being having been in Phil's space many times and seeing the graveyard, there's a type of shopping that he does with his mind, with his aesthetic through that graveyard. That's really important to projects like Mad God, and it's really exciting to watch them grow out of this labeled boxes of things like long sliders and little balls and
 
 [00:08:28] Will:  
-like scaffold rusted scaffoldings. And yeah,
+Like scaffold rusted scaffoldings. And yeah,
 
 [00:08:32] Adam:  
-exactly. I finally, I because I don't know, I was an idiot, I couldn't get around to it, but I finally watched the last two episodes of the Good Place,
+Exactly. I finally, I because I don't know, I was an idiot, I couldn't get around to it, but I finally watched the last two episodes of the Good Place,
 
 [00:08:40] Will:  
 Oh,
 
 [00:08:40] Adam:  
-season two.
+Season two.
 
 [00:08:41] Will:  
 Oh, Okay,
@@ -326,7 +326,7 @@ That was. I can't wait for season three.
 Okay,
 
 [00:08:51] Norm:  
-what a nice. I mean. It is a show that does not. It starts off with a premise, and I know we talked about the show a bunch. It starts off with a premise, but does not stick just with that one premise.
+What a nice. I mean. It is a show that does not. It starts off with a premise, and I know we talked about the show a bunch. It starts off with a premise, but does not stick just with that one premise.
 
 [00:09:00] Adam:  
 No, we’re now on, we're now on a third premise.
@@ -338,7 +338,7 @@ Yeah, exactly.
 Not just
 
 [00:09:02] Will:  
-one premise a season. Okay, I got it.
+One premise a season. Okay, I got it.
 
 [00:09:04] Adam:  
 Yeah. What else did you guys want to talk?
@@ -350,7 +350,7 @@ Oh well, yes. Will
 I had a question for you. Well, I mentioned Frank Oz this morning, and then you said, " Have you seen that show?" He tweets about
 
 [00:09:17] Will:  
-at like 11 o'clock on many nights. Frank Oz will just blast out a retweet.
+At like 11 o'clock on many nights. Frank Oz will just blast out a retweet.
 
 [00:09:22] Norm:  
 Yoda Thoughts.
@@ -359,7 +359,7 @@ Yoda Thoughts.
 Wait, by the way,
 
 [00:09:23] Norm:  
-at [unclear: Yoda / Yodathos].
+At [unclear: Yoda / Yodathos].
 
 [00:09:24] Adam:  
 Frank Oz, new to Twitter, is slaying at Twitter.
@@ -383,7 +383,7 @@ You like, you retweet, you quote, you talk about it's all that kind of stuff. So
 Oh, it's really good
 
 [00:10:16] Adam:  
-in the best way.
+In the best way.
 
 [00:10:17] Will:  
 Yeah.
@@ -404,7 +404,7 @@ I haven't asked him, but I will. Maybe I will.
 I wouldn't. I probably wouldn't actually. But hey, yeah, but yeah. So he started tweeting about this magic show in New York that I think is a Broadway
 
 [00:11:15] Adam:  
-in and of itself. It's off Broadway.
+In and of itself. It's off Broadway.
 
 [00:11:15] Will:  
 Off Broadway. Okay.
@@ -413,7 +413,7 @@ Off Broadway. Okay.
 It's on a small theater off of Union Square in New York, and it's called In and of Itself, and it stars Derek DelGaudio. Derek Delgaudio is an unbelievable magician. A magician. I'm not sure if this is
 
 [00:11:31] Will:  
-what kind of magician is he.
+What kind of magician is he.
 
 [00:11:32] Adam:  
 Well, I'm not sure if I'm correct in saying this, but he's a magician that hates magic.
@@ -428,7 +428,7 @@ He doesn't like the. He wants magic to be something. More essential and more pur
 Penn and Teller hate love magic, but hate magicians. I think
 
 [00:11:56] Adam:  
-so. There's a little in the same way that Penn and Teller were a left turn for magic, and they really pushed magic in a new direction. I think Derek is the same kind of amazing new direction. In and of itself, is a 70 minute show with six magic tricks in it.
+So. There's a little in the same way that Penn and Teller were a left turn for magic, and they really pushed magic in a new direction. I think Derek is the same kind of amazing new direction. In and of itself, is a 70 minute show with six magic tricks in it.
 
 [00:12:15] Will:  
 Wow!
@@ -440,7 +440,7 @@ And every one of them is the likes of what you haven't seen.
 You’re
 
 [00:12:21] Norm:  
-is it storytelling?
+Is it storytelling?
 
 [00:12:22] Will:  
 You're breathless.
@@ -452,7 +452,7 @@ I am. I actually got a little choked up when I started to talk about the framewo
 Something.
 
 [00:12:23] Adam:  
-of 2018. Listen, it is worth flying to New York to see this show.
+Of 2018. Listen, it is worth flying to New York to see this show.
 
 [00:12:44] Norm:  
 It's like a three Michelin star.
@@ -461,7 +461,7 @@ It's like a three Michelin star.
 Norm, you want to go?
 
 [00:12:46] Adam:  
-sitting in a theater and watching this show unfold. Plus, having watched the show, I saw it within the within its first week of opening at the Geffen, and then I saw it a few months later at the Geffen, and then I saw it off Broadway. And a show like this, Derek and Frank Oz directed it.
+Sitting in a theater and watching this show unfold. Plus, having watched the show, I saw it within the within its first week of opening at the Geffen, and then I saw it a few months later at the Geffen, and then I saw it off Broadway. And a show like this, Derek and Frank Oz directed it.
 
 [00:13:03] Will:  
 Oh, okay.
@@ -488,7 +488,7 @@ People describe it as a spiritual experience. Like people come out of it and see
 Well,
 
 [00:13:46] Will:  
-in a good way.
+In a good way.
 
 [00:13:47] Adam:  
 Yeah, and it feels like that. It definitely feels like that. There's a mentalism trick in that show that I think I have a bead on how it works, but holy cow, is it mind blowing? And I'm still not positive.
@@ -497,7 +497,7 @@ Yeah, and it feels like that. It definitely feels like that. There's a mentalism
 Wow, that's like the kind of like pick a word. I know the word you're thinking of, kind of thing, or the
 
 [00:14:06] Adam:  
-it's so much more.
+It's so much more.
 
 [00:14:08] Norm:  
 But in the essence, like it's reading someone's mind.
@@ -515,7 +515,7 @@ I like this is Julia Sweeney once said, " Magic is all us atheists have left." a
 Yeah,
 
 [00:14:29] Adam:  
-but yes, you sit in that theater and you watch that show happen, and some it's something remarkable, and it's only could happen in that room.
+But yes, you sit in that theater and you watch that show happen, and some it's something remarkable, and it's only could happen in that room.
 
 [00:14:37] Will:  
 So the first place I heard about this show was somebody I think South by or Sundance was presenting something and kind of ripped off the initial walking in the theater experience.
@@ -524,19 +524,19 @@ So the first place I heard about this show was somebody I think South by or Sund
 So I, Yeah, so. When you walk into Derek's,
 
 [00:14:51] Norm:  
-whoa! I don't want.
+Whoa! I don't want.
 
 [00:14:52] Adam:  
 Well, yeah,
 
 [00:14:53] Norm:  
-without getting into spoilers. Yeah,
+Without getting into spoilers. Yeah,
 
 [00:14:54] Adam:  
-let's. I don't want to get too far into this because
+Let's. I don't want to get too far into this because
 
 [00:14:56] Will:  
-it's on all the marketing.
+It's on all the marketing.
 
 [00:14:57] Adam:  
 It telegraphs. Yeah, somebody at South by, and it probably was one of these things where someone said, " You got to figure out something great by tomorrow," and
@@ -545,13 +545,13 @@ It telegraphs. Yeah, somebody at South by, and it probably was one of these thin
 Yeah,
 
 [00:14:57] Adam:  
-some young intern who really didn't know better. I am really giving them the benefit of the doubt because it was such an obvious lift,
+Some young intern who really didn't know better. I am really giving them the benefit of the doubt because it was such an obvious lift,
 
 [00:15:10] Will:  
-actually. But Yeah,
+Actually. But Yeah,
 
 [00:15:11] Adam:  
-at Sundance, and they basically copied this whole framework of the entry into Derek's show in for this opening at Sundance, and it was shitty. And it was a dumb move on that part, and it was sad.
+At Sundance, and they basically copied this whole framework of the entry into Derek's show in for this opening at Sundance, and it was shitty. And it was a dumb move on that part, and it was sad.
 
 [00:15:29] Norm:  
 But when you say six magic tricks in 70 minutes, it means that the seven the construction of the 70 minutes is is the like the performance. It's not just the six tricks.
@@ -560,7 +560,7 @@ But when you say six magic tricks in 70 minutes, it means that the seven the con
 No, it's not about the tricks. The tricks are in service of a narrative, not the other way around,
 
 [00:15:47] Norm:  
-and that's why it's suitable for Broadway and off Broadway.
+And that's why it's suitable for Broadway and off Broadway.
 
 [00:15:49] Adam:  
 They push. And extend and deepen that narrative.
@@ -569,13 +569,13 @@ They push. And extend and deepen that narrative.
 So I was going to say, like when we saw Penn and Teller's show in Vegas, which is the most recent big magic show I've seen, they do maybe 10 tricks in an hour, hour and a half,
 
 [00:16:02] Norm:  
-maybe a little more than that. Yeah,
+Maybe a little more than that. Yeah,
 
 [00:16:03] Will:  
 Yeah. It's not. It's not. It isn't that much,
 
 [00:16:06] Norm:  
-but the story behind each trick, as they're executing as they're communicating with the audience, that's the fun part.
+But the story behind each trick, as they're executing as they're communicating with the audience, that's the fun part.
 
 [00:16:11] Adam:  
 This is one guy on a small stage telling some autobiographical stories within a framework that is like every good story a universal, a set of universal truths about what it is to be a person and to realize who you are and what you are.
@@ -596,7 +596,7 @@ Well, okay. So magicians out there who listen to this podcast, please forgive me
 You are magician adjacent,
 
 [00:16:52] Adam:  
-but within card magic, most of all the tricks in card magic went started their lives with card hustlers and cheats, and made their way to magicians. There is a unique outlier out there, a type of shuffle called the Zarrow shuffle that actually went from magicians to card cheats. And Derek Delgaudio, one of his early bits of fame was in modifying and coming up with a thing he calls the Delgaudio shuffle, which is a shuffle in which he takes cards, riffle shuffles them, bridge shuffles them, and they are still in the exact same order as when he started.
+But within card magic, most of all the tricks in card magic went started their lives with card hustlers and cheats, and made their way to magicians. There is a unique outlier out there, a type of shuffle called the Zarrow shuffle that actually went from magicians to card cheats. And Derek Delgaudio, one of his early bits of fame was in modifying and coming up with a thing he calls the Delgaudio shuffle, which is a shuffle in which he takes cards, riffle shuffles them, bridge shuffles them, and they are still in the exact same order as when he started.
 
 [00:17:33] Will:  
 How in the hell does he?
@@ -647,7 +647,7 @@ While we think about that, I've been following the stuff that's been coming out 
 Yes,
 
 [00:18:49] Norm:  
-and we all love Westworld, the TV show,
+And we all love Westworld, the TV show,
 
 [00:18:49] Unknown speaker:  
 Mm-hmm.
@@ -701,10 +701,10 @@ I know that they're a real person,
 And yet they're inviting you to treat them not as like
 
 [00:19:56] Will:  
-non-human, and it was incredibly discomfiting
+Non-human, and it was incredibly discomfiting
 
 [00:20:00] Norm:  
-because you have empathy.
+Because you have empathy.
 
 [00:20:00] Adam:  
 That sounds really upsetting,
@@ -728,7 +728,7 @@ Ah,
 You don't know. You don't know
 
 [00:20:27] Adam:  
-that. It creeps me the hell out.
+That. It creeps me the hell out.
 
 [00:20:29] Will:  
 Yeah, I stopped watching the show. I didn't get to the end of the show.
@@ -764,7 +764,7 @@ Thandie Newton. Oh my God!
 Yeah,
 
 [00:21:17] Adam:  
-she's my favorite character on that show.
+She's my favorite character on that show.
 
 [00:21:21] Will:  
 I have no like the performances were incredible. Yeah, like the show just made me feel really, really bad about humanity in general.
@@ -815,13 +815,13 @@ No, no British accent. So weird. They were at South by Southwest talking about t
 I think because
 
 [00:22:16] Norm:  
-you don't have the week to week
+You don't have the week to week
 
 [00:22:44] Adam:  
-serialized,
+Serialized,
 
 [00:22:45] Norm:  
-serialized Yeah. the week, the wait,
+Serialized Yeah. the week, the wait,
 
 [00:22:46] Will:  
 Right? Well, you need to think about it, right? Like if you think about if they had dropped 23 episodes of Lost at one time, you wouldn't have had that week. To digest and think about and run through all the potential outcomes.
@@ -875,7 +875,7 @@ But I'm really interested in seeing what they're doing.
 Yeah, yeah, yeah.
 
 [00:24:03] Norm:  
-because you know they're savvy with the internet and the community.
+Because you know they're savvy with the internet and the community.
 
 [00:24:09] Adam:  
 Indeed,
@@ -887,7 +887,7 @@ It seems like two decades ago that Westworld came out.
 Yeah, I know,
 
 [00:24:10] Will:  
-like it literally seems like 10 years ago.
+Like it literally seems like 10 years ago.
 
 [00:24:17] Norm:  
 There’s been a lot of good stuff out there.
@@ -926,10 +926,10 @@ We have a special guest coming to visit the shop.
 We're not going to it’s a special project that we will be unveiling
 
 [00:25:07] Adam:  
-at there
+At there
 
 [00:25:07] Norm:  
-at Silicon Valley.
+At Silicon Valley.
 
 [00:25:08] Adam:  
 And we're currently making plans for San Diego and New York beyond that. So the cons are happening.
@@ -971,10 +971,10 @@ I don't think so.
 You're Kovatch. So, the other guy who plays. So the setup of the show is that your consciousness is fungible. You can be beamed from body to body,
 
 [00:26:35] Adam:  
-uploadable to new body,
+Uploadable to new body,
 
 [00:26:36] Will:  
-and it's about class warfare. Like the. Right. ultimately, the whole thing is about the old people who have had started out with a lot of money were able to transfer from body to body, while the poor is when they run out their first body just get dumped into long term storage, and the young Takeshi on the planet he grew up on, I like that actor a lot.
+And it's about class warfare. Like the. Right. ultimately, the whole thing is about the old people who have had started out with a lot of money were able to transfer from body to body, while the poor is when they run out their first body just get dumped into long term storage, and the young Takeshi on the planet he grew up on, I like that actor a lot.
 
 [00:26:36] Adam:  
 Oh, okay.
@@ -1019,7 +1019,7 @@ House of Cards.
 Yeah, yeah. Anyway, yeah, it's I I
 
 [00:27:18] Adam:  
-what is he in House of Cards? So that I've missed the last couple of seasons?
+What is he in House of Cards? So that I've missed the last couple of seasons?
 
 [00:27:20] Norm:  
 He plays the other presidential candidate.
@@ -1031,7 +1031,7 @@ Ah. Okay.
 Oh man,
 
 [00:27:24] Norm:  
-the competing one.
+The competing one.
 
 [00:27:25] Adam:  
 I have that. This is stuff I hadn't seen yet.

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:50] Jeremy:  
-and I'm Jeremy.
+And I'm Jeremy.
 
 [00:00:51] Norm:  
 Jeremy Williams.
@@ -29,7 +29,7 @@ Of course.
 Is this your first time on this podcast? It
 
 [00:00:56] Jeremy:  
-is. It's my first time on the Smart Person Show.
+Is. It's my first time on the Smart Person Show.
 
 [00:00:58] Norm:  
 Long-time listener.
@@ -41,7 +41,7 @@ Are we kidding? Is that really?
 Oh yeah,
 
 [00:01:02] Norm:  
-does that that feel weird? That sounds weird to me.
+Does that that feel weird? That sounds weird to me.
 
 [00:01:03] Adam:  
 Totally seems. I'm having like -
@@ -74,7 +74,7 @@ No, I've done countless. This is only a test podcast, but
 Right.
 
 [00:01:23] Jeremy:  
-this is the short one. I'm looking forward to it.
+This is the short one. I'm looking forward to it.
 
 [00:01:27] Norm:  
 Yeah, and you're here in the cave occasionally working on, of course, things like the captain's chair.
@@ -107,7 +107,7 @@ One of the voice artists for Adventure Time actually saw the video and asked me 
 Nice,
 
 [00:01:56] Jeremy:  
-but I'm not sure that's going to happen. But we'll see.
+But I'm not sure that's going to happen. But we'll see.
 
 [00:01:58] Adam:  
 Well, it's a trip to L.A.
@@ -116,7 +116,7 @@ Well, it's a trip to L.A.
 It's a lot of work. If there's support issues, I can't come on his podcast and get the support call right away. So it's we'll see. Right,
 
 [00:02:07] Norm:  
-but it's also it would be a captain's chair.
+But it's also it would be a captain's chair.
 
 [00:02:07] Unknown speaker:  
 Yeah.
@@ -140,7 +140,7 @@ Adam's actual build. Yeah.
 But it would apply to more than just the captain's chair. If you wanted to have
 
 [00:02:24] Adam:  
-integrating electronics requires coordination in the building, in the design, in the execution. There's all sorts of stuff we had to communicate about, and we had a whole system that didn't work at first, right?
+Integrating electronics requires coordination in the building, in the design, in the execution. There's all sorts of stuff we had to communicate about, and we had a whole system that didn't work at first, right?
 
 [00:02:37] Jeremy:  
 That's right. Yeah. Well, that was the beauty of that show. I think is that it did fail. And it failed really well. Yeah. But yeah, then we went back and saw what was wrong and fixed it.
@@ -170,13 +170,13 @@ Yeah.
 They all used to be physical switches, and then they moved to optical switches. So that's a possibility too: is just to put IR holes maybe in the bottom of the card so that it would read that way. Or yeah, there is a
 
 [00:03:34] Norm:  
-what's the smallest form factor card you could put you can make that would still have that magnet inside a specific location?
+What's the smallest form factor card you could put you can make that would still have that magnet inside a specific location?
 
 [00:03:42] Adam:  
 Depends on how small the magnet is. I mean, really,
 
 [00:03:44] Norm:  
-so you can do pretty small.
+So you can do pretty small.
 
 [00:03:45] Adam:  
 Yeah, what I've got on well, these cards are specific size; they're Canon to Star Trek, and I've I machined three grooves in each one, and in some I have a magnet in one, and some I have a magnet in one of three places, and then I have a couple with two magnets. I can't even remember.
@@ -197,7 +197,7 @@ No, the beauty is it looks like a regular switch. I mean, I'd never used those s
 And it's me from because I was born in the '70s, and I was like, oh yeah, reed switch. I had literally, it's a Will Smith was like, why didn't you use a blankety blank switch? And I know you guys are going to write about it in the comments because I can't remember because I'm old. But
 
 [00:04:39] Jeremy:  
-now the beautiful thing is, like nowadays, anybody can make Arduino code because it's also accessible. And it just you look for a change in a pin. It looks like a switch, whether it's a leaf switch or a reed switch or whatever you want.
+Now the beautiful thing is, like nowadays, anybody can make Arduino code because it's also accessible. And it just you look for a change in a pin. It looks like a switch, whether it's a leaf switch or a reed switch or whatever you want.
 
 [00:04:51] Adam:  
 I have an idea for your Adventure Time chair build. Is we could try doing it with something like LittleBits. Which really ought to be able to handle,
@@ -218,7 +218,7 @@ And we have a bunch of sound files.
 It really is
 
 [00:05:10] Norm:  
-plug and play. Yeah, take something off the shelf, adapt it. It's all hidden behind the prop anyway. Doesn't matter what's behind there. Yeah,
+Plug and play. Yeah, take something off the shelf, adapt it. It's all hidden behind the prop anyway. Doesn't matter what's behind there. Yeah,
 
 [00:05:17] Adam:  
 We could just put a laptop back there.
@@ -266,10 +266,10 @@ That's funny.
 Now there are people that build that. They there are people that have built functioning, yeah,
 
 [00:06:26] Jeremy:  
-like actually
+Like actually
 
 [00:06:27] Adam:  
-scanning functioning motion sensors into their Aliens motion tracker.
+Scanning functioning motion sensors into their Aliens motion tracker.
 
 [00:06:27] Jeremy:  
 That’s great. We've been rewatching Star Trek: Next Generation in my household because my 10 year old is now interested in this, and it's so cool to see all the displays in the earlier seasons because none of them are actual displays. It's just like plastic with some moving filters behind them that reveal light in various ways, and it just creates an effect.
@@ -296,7 +296,7 @@ No, no, no.
 You're smiling indulgently like I've told this story
 
 [00:07:30] Norm:  
-twice before. Yeah, because that's a unnecessary aspect of production design. It's like a makeup artist programming LEDs to blink Morse code or something. Right. But it's like it totally because it's almost easier to make it functional and it adds to the performance.
+Twice before. Yeah, because that's a unnecessary aspect of production design. It's like a makeup artist programming LEDs to blink Morse code or something. Right. But it's like it totally because it's almost easier to make it functional and it adds to the performance.
 
 [00:07:46] Adam:  
 It totally adds to the performance. So Ridley Scott said that when they kludged together all the interior of the Nostromo for Alien, the actors totally got into it because every switch lit something.
@@ -353,13 +353,13 @@ They had the NASA mission control, their fake version of NASA mission control, a
 Right,
 
 [00:09:12] Norm:  
-and then they press the button, and then with the line, the screen image changed.
+And then they press the button, and then with the line, the screen image changed.
 
 [00:09:42] Adam:  
 Wait, Jeff Bridges
 
 [00:09:43] Norm:  
-or sorry, Jeff Daniels.
+Or sorry, Jeff Daniels.
 
 [00:09:44] Adam:  
 I was going to say Jeff Bridges is not in the Martian.
@@ -371,7 +371,7 @@ Jeff Daniels, yes, he's in the Martian. Jeremy, the reason, or I'm not sure why 
 Yeah.
 
 [00:09:46] Norm:  
-that you've been on this podcast for, but that effect is very real. The Mandela effect.
+That you've been on this podcast for, but that effect is very real. The Mandela effect.
 
 [00:10:01] Jeremy:  
 You've been referring to this recently. Can you refresh my memory? What is the Mandela effect?
@@ -395,7 +395,7 @@ Yes.
 But there's many other
 
 [00:10:40] Norm:  
-phenomena.
+Phenomena.
 
 [00:10:40] Adam:  
 Phenomena like this, like the Berenstein Bears, which I grew up with, which turns out to be spelled the Berenstain Bears.
@@ -497,7 +497,7 @@ You got the 5D Mark IV. The first day you had it, there was a little slip, and y
 We tried. I think we tried. We talked about this in a previous podcast where we tried unscrewing it. You tried all these ways. I
 
 [00:13:57] Adam:  
-tried chain clamps. I tried strap clamps. I tried oil changer clamps, wrenches.
+Tried chain clamps. I tried strap clamps. I tried oil changer clamps, wrenches.
 
 [00:14:03] Norm:  
 And you said, " Leave it with me."
@@ -515,13 +515,13 @@ So Norm, like Norm, you contorted into a sort of a question mark where you were 
 Yeah, six months ago. Yeah, six months ago. Yes, absolutely. So
 
 [00:14:40] Adam:  
-then you dropped. You had the same thing happen again. This time, confident that I knew I could do this, I again took it to the bandsaw and notched it. We covered it on Tested, but there was a whole bunch of commentary in the thread.
+Then you dropped. You had the same thing happen again. This time, confident that I knew I could do this, I again took it to the bandsaw and notched it. We covered it on Tested, but there was a whole bunch of commentary in the thread.
 
 [00:14:53] Norm:  
 Yes, and people were posting in the comments of the video. I've seen this. This is a video I've seen before, to the point where people on Twitter were saying they had seen, they had vividly remembered the thumbnail of the video. Which was the thumbnail is the lens going into the bandsaw, and
 
 [00:15:11] Jeremy:  
-because they would have seen a video, a photo of your cracked lens six months ago.
+Because they would have seen a video, a photo of your cracked lens six months ago.
 
 [00:15:15] Norm:  
 Yes, the photo absolutely. The only documentation happened with a photo of the cracked lens and of the storytelling that you did.
@@ -542,7 +542,7 @@ No, you were by yourself.
 So there are there is a class of problem solving, and that involves like you can't have anyone else around. Yeah,
 
 [00:15:45] Norm:  
-or cameras on.
+Or cameras on.
 
 [00:15:46] Adam:  
 Yeah, you just have to go into your head and be like, Do I have what it takes to do this thing in this way? And you just need to like shut out all the noise. And I don't think anyone was in this building when I notched it.
@@ -554,10 +554,10 @@ Yeah.
 And yet,
 
 [00:16:02] Norm:  
-and yet, people.
+And yet, people.
 
 [00:16:03] Adam:  
-such are my powers of storytelling.
+Such are my powers of storytelling.
 
 [00:16:05] Norm:  
 It's amazing. People are absolutely convinced, and I think some one way they tried to justify it was they think that there was a similar reaction that Michael Stevens had when you did the video with him when you tweaked his glasses to put the microphone in. Oh,
@@ -569,7 +569,7 @@ That was dremeling, and people found it awful to watch me Dremel close to glasse
 Exactly. Yeah,
 
 [00:16:28] Adam:  
-interesting.
+Interesting.
 
 [00:16:30] Jeremy:  
 I just want to know how do you know where to stop? I mean, watching you do that on the bandsaw, you there's no margin of error. I mean, you won't.
@@ -578,10 +578,10 @@ I just want to know how do you know where to stop? I mean, watching you do that 
 There's a yeah
 
 [00:16:40] Jeremy:  
-there's a
+There's a
 
 [00:16:40] Adam:  
-yeah there's like 50 thou margin of error. That's 10 sheets of paper, man. That's a veritable canyon.
+Yeah there's like 50 thou margin of error. That's 10 sheets of paper, man. That's a veritable canyon.
 
 [00:16:47] Jeremy:  
 I mean, but you don't want to hit the lens, so you go through enough metal. Is there some left over that you just have to rip apart?
@@ -593,7 +593,7 @@ No, no, no, no. All I need to do, all I need mechanically, is a notch. Two notch
 Right
 
 [00:16:54] Adam:  
-that's like probably 80 thou.
+That's like probably 80 thou.
 
 [00:17:10] Jeremy:  
 I got it
@@ -614,7 +614,7 @@ But what you do is you create two notches to put a larger
 Yeah,
 
 [00:17:54] Jeremy:  
-piece of metal and you can torque it.
+Piece of metal and you can torque it.
 
 [00:18:04] Adam:  
 To get a better mechanical advantage, right?
@@ -635,7 +635,7 @@ So I'm pulling it off like a scope ring, or any other. These watches use this ty
 Hmm. which is
 
 [00:18:25] Adam:  
-which is that it's caused by anomalies created by experiments in the Large Hadron Collider.
+Which is that it's caused by anomalies created by experiments in the Large Hadron Collider.
 
 [00:18:33] Norm:  
 This is the conspiracy theory.
@@ -659,7 +659,7 @@ But we only notice what’s significant,
 Right? Exactly.
 
 [00:19:32] Jeremy:  
-and your lens.
+And your lens.
 
 [00:19:33] Adam:  
 It could just be my dad misplaced his glasses, and then
@@ -683,7 +683,7 @@ The Great Wall.
 The Great Wall. In no alternate reality is the movie " The Great Wall" an amazingly great movie. Oh
 
 [00:19:59] Norm:  
-my goodness!
+My goodness!
 
 [00:20:00] Adam:  
 But it is. It is a movie that both Norm and I have watched in its entirety recently.
@@ -707,10 +707,10 @@ I think, or it could have been Seattle. I can't remember.
 It. I am curious, Adam. Why did you watch this movie? Because I've told people recently, I saw the Great Wall, and it's terrible. And
 
 [00:20:26] Adam:  
-people like, what
+People like, what
 
 [00:20:26] Norm:  
-why would you watch that?
+Why would you watch that?
 
 [00:20:28] Adam:  
 You were getting into.
@@ -722,7 +722,7 @@ Did you watch in theaters?
 No, then why? I once ran into a guy at a party just after Con Air came out, and he went, " I saw that piece of shit. Oh, it's terrible." And I said, quite honestly, what I say, I've said this on the podcast before. I've told this story, but I said, " How, how, what, what did you think you were getting into?" I am sorry, but Con Air delivered precisely what it promised in the trailers, and
 
 [00:20:49] Norm:  
-one of our listeners
+One of our listeners
 
 [00:20:49] Adam:  
 And the Great Wall, really, what you saw in the trailer, if you were like, " Mmm," that's precisely what. That is the movie is exactly what you think you're going to get from watching the trailers.
@@ -740,7 +740,7 @@ So he reached out and you know every film. The reason I watched The Great Wall, 
 Also, look, I wanted to. There's been a there has been a lot of important debate about the casting of people of color in Hollywood, consistently taking white actors and turning them Japanese, like Scarlett Johansson in Ghost in the Shell, or not even turning Japanese but changing the plot of Japanese stories to fit white actors, and these are important debates to have. And this came up with Matt Damon starring in The Great Wall, and
 
 [00:21:51] Norm:  
-which is not an American film.
+Which is not an American film.
 
 [00:21:53] Adam:  
 It's not an American film. It's a Chinese film with American. So what's been going on over the past? I'm not exactly sure how long - 10, 15 years - is that China's film community of investors has started to really join up with Hollywood, and so there's a lot more. You'll see a lot more Chinese companies listed in the opening producer credits of big movies. There's a lot of money coming from China. There's a lot of cross pollination, and it struck me that the Great Wall was this sort of key moment of a huge Chinese production starring an A-list major American actor. I don't, I wasn't sure whether this was whitewashing or an attempt to join two cultures through a film.
@@ -773,7 +773,7 @@ It was made for both? So I think it was done within the Chinese film industry. I
 It's a peculiar movie,
 
 [00:24:00] Norm:  
-and the stars of the film. There's no denying Matt Damon is the star of the film. He is the hero of the story.
+And the stars of the film. There's no denying Matt Damon is the star of the film. He is the hero of the story.
 
 [00:24:00] Jeremy:  
 Right. Speaking English exclusively.
@@ -782,13 +782,13 @@ Right. Speaking English exclusively.
 Speaking English exclusively,
 
 [00:24:11] Adam:  
-with the Chinese actors, and look, I just thought I'm in a hotel room in Seattle. I've got I can't sleep, and I'm scrolling through the movies, and I'm thinking, what do I have energy for, right? So, there was like a lot of emotional movies, and I'm there. Right. I'm away from home. I don't want to watch something that's going to make me sad about the world. I need some escapism, and I don't want to watch another Jason Sudeikis comedy. So, which seems to be
+With the Chinese actors, and look, I just thought I'm in a hotel room in Seattle. I've got I can't sleep, and I'm scrolling through the movies, and I'm thinking, what do I have energy for, right? So, there was like a lot of emotional movies, and I'm there. Right. I'm away from home. I don't want to watch something that's going to make me sad about the world. I need some escapism, and I don't want to watch another Jason Sudeikis comedy. So, which seems to be
 
 [00:24:38] Norm:  
-like those
+Like those
 
 [00:24:39] Adam:  
-as much as good as those are. I decided, yeah, let's watch this. And again, for all these reasons, I'm interested in the cultural exchange.
+As much as good as those are. I decided, yeah, let's watch this. And again, for all these reasons, I'm interested in the cultural exchange.
 
 [00:24:49] Unknown speaker:  
 Yeah.
@@ -800,7 +800,7 @@ I've always loved the idea that the American Western sort of died in America. We
 Yep.
 
 [00:25:41] Adam:  
-and the answer is cheesy.
+And the answer is cheesy.
 
 [00:25:44] Norm:  
 This is all
@@ -815,7 +815,7 @@ It feels like a movie made by committee, and you would like when you. On paper, 
 Matt Damon okay? I mean, is he sort of like
 
 [00:26:09] Norm:  
-his accent, his weird accent?
+His accent, his weird accent?
 
 [00:26:13] Adam:  
 It goes in and out.
@@ -833,19 +833,19 @@ No, okay, yes,
 Okay. Wait a minute. You mentioned Crouching Tiger. I wanted to derail for a second and talk about the sequel to Crouching Tiger,
 
 [00:26:45] Norm:  
-which is another example of that very thing happening.
+Which is another example of that very thing happening.
 
 [00:26:47] Adam:  
 And
 
 [00:26:48] Norm:  
-and the Netflix funded sequel, which is all in English,
+And the Netflix funded sequel, which is all in English,
 
 [00:26:52] Adam:  
-is all in English. It stars Michelle Yeoh,
+Is all in English. It stars Michelle Yeoh,
 
 [00:26:54] Norm:  
-who was in the first one. It's a movie that could not have existed if not for the actors and their bilingual talents.
+Who was in the first one. It's a movie that could not have existed if not for the actors and their bilingual talents.
 
 [00:26:54] Adam:  
 Right.
@@ -857,7 +857,7 @@ And it's Donnie Yen.
 Donnie Yen
 
 [00:27:03] Jeremy:  
-is that Ang Lee involved?
+Is that Ang Lee involved?
 
 [00:27:05] Norm:  
 No, no
@@ -869,7 +869,7 @@ No. And here's the thing about it that's really interesting because I watched it
 Wow,
 
 [00:27:19] Adam:  
-like that's how much I love that movie. And I watched it again recently, and it is still a masterpiece.
+Like that's how much I love that movie. And I watched it again recently, and it is still a masterpiece.
 
 [00:27:24] Norm:  
 It was one of the first movies I saw in IMAX, even though it wasn’t an IMAX film. They had put it on the IMAX film on the screen.
@@ -893,13 +893,13 @@ Sword of destiny. Well done. That was because you were like, I don't know. Oh, a
 I would expect that a movie like that, probably done on a stricter budget, who knows? Netflix has, you know, their own banks probably, but that it would be done using a lot more computers than the originally used wires. Yeah,
 
 [00:28:43] Norm:  
-and there's a famous scene in the trailer for the new one where you can tell it's almost it's not great computer animation.
+And there's a famous scene in the trailer for the new one where you can tell it's almost it's not great computer animation.
 
 [00:28:51] Jeremy:  
 Okay,
 
 [00:28:52] Norm:  
-it just loses the gracefulness.
+It just loses the gracefulness.
 
 [00:28:53] Adam:  
 Yeah, there's also look culturally there's In both films, the Great Wall and Sword of Destiny, there are aspects of the fight scenes that I find mystifying. That I don't think it's because that was poorly done. I think culturally, there's a visual language to fight scenes that Chinese audiences expect and have grown up with, and thus are conversant with. That make no sense to a Western audience, and vice versa.
@@ -941,7 +941,7 @@ And that is the director of God. He's done a bunch of really, really beautiful m
 Absolutely, in the beginning.
 
 [00:29:44] Adam:  
-in which the entire fight happens in their minds before they fight.
+In which the entire fight happens in their minds before they fight.
 
 [00:30:05] Jeremy:  
 Yeah.
@@ -1010,7 +1010,7 @@ Is it?
 He's not Asian. Yeah,
 
 [00:31:46] Adam:  
-it's not the Australian guy. It is. It's the Australian guy that shoots for Wong Kar Wai.
+It's not the Australian guy. It is. It's the Australian guy that shoots for Wong Kar Wai.
 
 [00:31:50] Norm:  
 I believe so.
@@ -1076,7 +1076,7 @@ He looks just sullen and depressed.
 This is not a movie you go to see in that same Buster Keaton style to see him do his own stunts, despite the fact that he does them. This
 
 [00:33:14] Norm:  
-is Taken.
+Is Taken.
 
 [00:33:15] Jeremy:  
 The yeah, it is. It's his.
@@ -1133,7 +1133,7 @@ Yes. And it was written in the height of the poker craze, and yet the hands they
 I've got a full house. I've got a bigger full house. I've got four of a kind. I've got a straight flush. I've got a royal straight flush. Oh my! Like the
 
 [00:34:40] Norm:  
-someone. I wish someone did the has done the math. The odds on the odds of everyone getting
+Someone. I wish someone did the has done the math. The odds on the odds of everyone getting
 
 [00:34:44] Adam:  
 It’s so astronomically out of any range of possibility.
@@ -1172,7 +1172,7 @@ I mean, if you want to teach your kids some really good sexist, semi-rapey,
 Okay,
 
 [00:35:17] Adam:  
-male-female relationships, which is the movie in which Sean Connery does the whole " Yersh" and the woman's like " No," and he's like " Yersh."
+Male-female relationships, which is the movie in which Sean Connery does the whole " Yersh" and the woman's like " No," and he's like " Yersh."
 
 [00:35:25] Norm:  
 I think it's Thunderball.
@@ -1196,7 +1196,7 @@ Oh God!
 Which are not
 
 [00:35:47] Adam:  
-great. Can we just forget the whole Pierce Brosnan? Exactly. But the whole that whole period.
+Great. Can we just forget the whole Pierce Brosnan? Exactly. But the whole that whole period.
 
 [00:35:51] Norm:  
 But if you want to do it appropriately, so they appreciate
@@ -1205,7 +1205,7 @@ But if you want to do it appropriately, so they appreciate
 Right.
 
 [00:35:54] Norm:  
-the filmmaking, then you gotta wait later till they're old enough, and then go back to From Russia with Love.
+The filmmaking, then you gotta wait later till they're old enough, and then go back to From Russia with Love.
 
 [00:36:00] Adam:  
 I don't know if they have to be older than 10 to enjoy Russia with Love. I mean, there's all the wonderful gadgets. Doctor No, Goldfinger, and From Russia with Love are all really good for gadgets and toys and good chases and like fine, semi-cheesy fights. But Connery is really great.
@@ -1217,7 +1217,7 @@ Don't show many of the '80s ones.
 Don't show them any Roger Moore until they're a little older and they can appreciate the cheesy, the cheeseballness of Roger Moore
 
 [00:36:26] Norm:  
-and Dalton much later because they won't. You need the context. You need to have Connery before you have Dalton.
+And Dalton much later because they won't. You need the context. You need to have Connery before you have Dalton.
 
 [00:36:31] Adam:  
 You could do a whole experiment. You could start them on Lazenby.
@@ -1226,7 +1226,7 @@ You could do a whole experiment. You could start them on Lazenby.
 That's the best one of that era. It's one of my favorites
 
 [00:36:38] Adam:  
-on Her Majesty's Secret Service.
+On Her Majesty's Secret Service.
 
 [00:36:40] Norm:  
 Yes, the only one he did, only one he breaks the fourth wall.
@@ -1250,7 +1250,7 @@ Yes. Did Doctor Strangelove did so many important Bond films, including Moonrake
 It's out of print
 
 [00:37:36] Adam:  
-is it really?
+Is it really?
 
 [00:37:37] Norm:  
 Yeah, it's expensive.
@@ -1262,7 +1262,7 @@ It is. It's astounding to see how much he communicates in his early drawings of 
 Yeah.
 
 [00:37:39] Adam:  
-and then you see the final set, and you're like, oh, that's exactly what he drew. And yet this guy's like, it's like cocktail napkin impressionist Picasso like swaths of a pen, and yet you see the physical forms that he's communicating.
+And then you see the final set, and you're like, oh, that's exactly what he drew. And yet this guy's like, it's like cocktail napkin impressionist Picasso like swaths of a pen, and yet you see the physical forms that he's communicating.
 
 [00:37:39] Unknown speaker:  
 Ken Adams is a giant
@@ -1307,7 +1307,7 @@ No, no, no, no, no. So what I remember is, as a friend of mine pointed out quite
 It’s satire. It’s black
 
 [00:39:29] Adam:  
-the movie goes at the satire with great seriousness. And whenever the parts of the script are super absurd, the movie just doubles down and is like, " These aren't absurd. This is how it works.
+The movie goes at the satire with great seriousness. And whenever the parts of the script are super absurd, the movie just doubles down and is like, " These aren't absurd. This is how it works.
 
 [00:39:41] Norm:  
 Earnestness.
@@ -1316,10 +1316,10 @@ Earnestness.
 Yeah,
 
 [00:39:43] Norm:  
-the heroes are fascists,
+The heroes are fascists,
 
 [00:39:44] Adam:  
-and it makes it kind of amazing.
+And it makes it kind of amazing.
 
 [00:39:45] Jeremy:  
 I got to watch it again. I saw it once. I said, this is stupid. I didn't get how self referential it probably was.
@@ -1352,7 +1352,7 @@ That's when I saw The Shining, and that was a mistake.
 Yeah. No. I. You know. But
 
 [00:40:42] Norm:  
-sometimes you want them to have that visceral.
+Sometimes you want them to have that visceral.
 
 [00:40:42] Jeremy:  
 Oh yeah.
@@ -1373,7 +1373,7 @@ But the thing, the thing is, is wonderful horror and body horror at that. But it
 Yeah,
 
 [00:41:23] Adam:  
-and that's where we had to turn it off. Oh,
+And that's where we had to turn it off. Oh,
 
 [00:41:26] Jeremy:  
 You didn't make it.
@@ -1385,7 +1385,7 @@ We, my boys, have still not watched American Werewolf,
 Oh, wow.
 
 [00:41:26] Adam:  
-and every time I bring it up, they're like, " You asshole! You showed it to us when we were too young."
+And every time I bring it up, they're like, " You asshole! You showed it to us when we were too young."
 
 [00:41:34] Norm:  
 But then they get the satisfaction now of watching it when they're older and overcoming their fears.
@@ -1394,7 +1394,7 @@ But then they get the satisfaction now of watching it when they're older and ove
 Yeah, yeah.
 
 [00:41:34] Norm:  
-and that's a great feeling. Like I love watching these movies now. Even movie like Superman four, where the woman turns into a robot. Like there are God,
+And that's a great feeling. Like I love watching these movies now. Even movie like Superman four, where the woman turns into a robot. Like there are God,
 
 [00:41:48] Adam:  
 I don't know that I've ever seen. Is this the one with Richard Pryor?
@@ -1433,7 +1433,7 @@ Love to hear your guys' thoughts on the proper way to introduce a 10-year-old to
 Indeed,
 
 [00:42:23] Adam:  
-not necessarily for all the right reasons, not necessarily for the reasons they intended even at the time. But it's it should be understood.
+Not necessarily for all the right reasons, not necessarily for the reasons they intended even at the time. But it's it should be understood.
 
 [00:42:31] Norm:  
 It's it opens up the entire spy movie genre.
@@ -1445,7 +1445,7 @@ That's right,
 Absolutely,
 
 [00:42:35] Jeremy:  
-and video games.
+And video games.
 
 [00:42:37] Adam:  
 I mean have you ever seen the Spy Who Came in from the Cold?
@@ -1454,7 +1454,7 @@ I mean have you ever seen the Spy Who Came in from the Cold?
 No,
 
 [00:42:41] Adam:  
-with Richard Burton. It's from a John le Carré novel, and it's one of the darkest spy movies. Really, really hard to take, and really bleak in its outlook and execution. An amazing film, but le Carré was kind of writing the antithesis of what Fleming was.
+With Richard Burton. It's from a John le Carré novel, and it's one of the darkest spy movies. Really, really hard to take, and really bleak in its outlook and execution. An amazing film, but le Carré was kind of writing the antithesis of what Fleming was.
 
 [00:43:02] Norm:  
 Well, we'd love to hear from you in the comments below, and thank you, Jeremy, for joining us.
@@ -1472,7 +1472,7 @@ This was Jeremy's first appearance on Still Untitled.
 All right, and we'll see you guys next week. Bye,
 
 [00:43:16] Adam:  
-bye, guys.
+Bye, guys.
 
 [00:43:18] Norm:  
 And thank you guys for listening. See you next week.

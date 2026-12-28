@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:08] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:09] Will:  
 Hello.
@@ -44,13 +44,13 @@ The hand coming up, hold my hand, please, Dad. Is one of the best. We so we were
 Yeah.
 
 [00:00:54] Will:  
-because we're into that time of year for us. And I haven't talked about the podcast, but I know that this is a thing that's happening kind of around the country now, and it's especially good for kids in the city. But her preschool, we send her to a thing called Forest School in San Francisco, which is a a preschool where we basically drop her off at Golden Gate Park in the morning, and then they spend four or five hours tromping around and like when it's raining, rain or shine. If there's like.
+Because we're into that time of year for us. And I haven't talked about the podcast, but I know that this is a thing that's happening kind of around the country now, and it's especially good for kids in the city. But her preschool, we send her to a thing called Forest School in San Francisco, which is a a preschool where we basically drop her off at Golden Gate Park in the morning, and then they spend four or five hours tromping around and like when it's raining, rain or shine. If there's like.
 
 [00:01:26] Adam:  
 So they're like camping and busking and
 
 [00:01:28] Unknown speaker:  
-looking for
+Looking for
 
 [00:01:28] Will:  
 Yeah, well they go to the homeless encampments and they clean up the needles.
@@ -65,7 +65,7 @@ All the four and five year olds out there.
 They wear the puncture proof gloves.
 
 [00:01:35] Norm:  
-forest in San Francisco
+Forest in San Francisco
 
 [00:01:36] Unknown speaker:  
 Yeah,
@@ -98,7 +98,7 @@ Yeah, exactly. Wow, but yeah, it's really good, and I know. So I've talked to fr
 Yeah,
 
 [00:01:51] Will:  
-and then they like when I go for a walk with her in the park. She's like, " Oh, Dad, that's that's Pride of Madeira bush."
+And then they like when I go for a walk with her in the park. She's like, " Oh, Dad, that's that's Pride of Madeira bush."
 
 [00:01:51] Norm:  
 Wow.
@@ -125,16 +125,16 @@ Yeah,
 I think we've finally all seen
 
 [00:02:23] Adam:  
-a movie,
+A movie,
 
 [00:02:24] Will:  
-a movie
+A movie
 
 [00:02:24] Adam:  
-that we can talk about
+That we can talk about
 
 [00:02:24] Will:  
-at the same time.
+At the same time.
 
 [00:02:26] Norm:  
 Whoa, it's been a while.
@@ -146,13 +146,13 @@ Well superhero movies only come out 12 months a year now, so it's tough
 That’s right.
 
 [00:02:28] Will:  
-to kind of pack them all in.
+To kind of pack them all in.
 
 [00:02:34] Adam:  
 So I think this is time to have a again standard two part spoiler cast about Guardians of the Galaxy. So we'll talk in loose terms for a while, and then we'll tell you to turn off the
 
 [00:02:45] Will:  
-the podcast.
+The podcast.
 
 [00:02:46] Adam:  
 Turn off the podcast
@@ -221,7 +221,7 @@ And you end up with a little bit of a dissonance on the sequel sometimes, and th
 Yeah,
 
 [00:03:59] Norm:  
-and then gave it some heart and. And didn't let secondary characters fall by the wayside.
+And then gave it some heart and. And didn't let secondary characters fall by the wayside.
 
 [00:04:05] Adam:  
 It also, both movies take their time to get around to their point. Well, both movies are just kind of like here's a world, and you're kind of swirling around in it. What I mean is, is that for some movies, there's this capital P plot. Is everything all right with the sound?
@@ -245,7 +245,7 @@ That's me.
 Yeah, well,
 
 [00:04:30] Adam:  
-sorry about that. Oh, it’s all good. For a lot of movies, the plot is paramount, and we talk about plot holes and plot difficulties and suspensions of disbelief and such like that. And there's a standard trope that by page 11 or 15, you need to know the whole thing of what's about to happen in the movie, so you're invested. And both Guardians films are - I was thinking about this in the middle of the sequel - are much more like you're just jumping into a world, and there is a kind of some thing to do, but it's more just like people are doing what they do.
+Sorry about that. Oh, it’s all good. For a lot of movies, the plot is paramount, and we talk about plot holes and plot difficulties and suspensions of disbelief and such like that. And there's a standard trope that by page 11 or 15, you need to know the whole thing of what's about to happen in the movie, so you're invested. And both Guardians films are - I was thinking about this in the middle of the sequel - are much more like you're just jumping into a world, and there is a kind of some thing to do, but it's more just like people are doing what they do.
 
 [00:05:00] Will:  
 Well, they're character pieces.
@@ -266,7 +266,7 @@ Yeah, and the and actually, you said that take its time. That's another thing th
 Well, right? And yeah,
 
 [00:05:31] Adam:  
-it's such a peaceful, lovely respite, and that's a repeated refrain within the film. This kind of silent part.
+It's such a peaceful, lovely respite, and that's a repeated refrain within the film. This kind of silent part.
 
 [00:06:15] Will:  
 I think of that as the, and I say this without malice. I think of it as the Simpsonization of media, right? Like if you think about before Simpsons, comedies, sitcoms had laugh tracks, and there was always a joke, beat, audience laughs, home audience laughs, and you move on. Then the Simpsons just came on and packed three times as many jokes into 23 minutes as anybody had ever done before. And the temptation to do that with this movie had to be there, and the restraint that they showed in giving the characters kind of room to breathe
@@ -275,7 +275,7 @@ I think of that as the, and I say this without malice. I think of it as the Simp
 Yeah.
 
 [00:06:15] Will:  
-was really awesome. I thought the same thing. There was yeah, one moment we'll talk about in a little bit.
+Was really awesome. I thought the same thing. There was yeah, one moment we'll talk about in a little bit.
 
 [00:06:47] Norm:  
 The comparison you make with someone like Michael Bay, who I think you know the writers of those films will sometimes throw in a capital moment, m moment of realization or self reflection, and for someone like Michael Bay, that's an opportunity for him to do something fancy, a flourish with a shot
@@ -284,7 +284,7 @@ The comparison you make with someone like Michael Bay, who I think you know the 
 [unclear: big explosion / Well, it's a / And it's a]
 
 [00:07:06] Adam:  
-classic Zack Snyder. We build to a moment without building the emotional clarity to earn that moment.
+Classic Zack Snyder. We build to a moment without building the emotional clarity to earn that moment.
 
 [00:07:12] Norm:  
 And the actors in those scenes are often in those films just it’s pose pose for the camera, flag wave the flag behind them,
@@ -305,7 +305,7 @@ There is a lot of there is a. I think we're getting close to the part that we ha
 I mean, were the things that you guys did not like about it
 
 [00:07:45] Will:  
-that Transformers trailer before the movie was really garbage.
+That Transformers trailer before the movie was really garbage.
 
 [00:07:48] Adam:  
 I actually, I am going to say here that I loved Transformers trailers. I find the Transformers trailer to be far more interesting and more watchable than the movies themselves.
@@ -326,13 +326,13 @@ And the other thing, the plot that they set up in that trailer is literally the 
 There wasn't a plot in two of them, so
 
 [00:09:05] Will:  
-listen,
+Listen,
 
 [00:09:05] Adam:  
-fair. Listen, you know,
+Fair. Listen, you know,
 
 [00:09:08] Will:  
-those movies.
+Those movies.
 
 [00:09:08] Adam:  
 Some of my favorite movies are sequels that are the same story as their predecessor, and I can't. Anthony Bourdain's been making the same show for 15 years, and it's a great show. And I don't care how many names he wants to call it.
@@ -344,7 +344,7 @@ Yes,
 I, the I can't believe we're this is pivoting to Transformers talk, but that shot where you know you see Marky Mark do the slow motion and the amazing things tumbles, the CG thing tumbles and happens. That's got to be like film historians 50 years from now, 20 years from now, are going to look back and that's going to be a type of shot and a type of action sequence that is in all of Michael Bay's work. And so, from a history of filmmaking standpoint, like that's going to be like a chapter in a book on
 
 [00:09:21] Will:  
-well, that's the end of the hard-boiled jump. That's the end of the John. That's the other end of the John Woo jump with the two guns.
+Well, that's the end of the hard-boiled jump. That's the end of the John. That's the other end of the John Woo jump with the two guns.
 
 [00:09:54] Adam:  
 And it's also Bollywood. You remember that famous Bollywood sequence in which the guy shoots at the SUV, which rolls, and as it's rolling over him, he. Pulls the bad guy out of the sunroof.
@@ -359,7 +359,7 @@ So back to Guardians.
 Yes,
 
 [00:10:13] Adam:  
-back to I think we should talk about some spoilers because the screenwriters whose names escape me right now because I'm dumb and I didn't do my homework but I believe it's a man and a woman.
+Back to I think we should talk about some spoilers because the screenwriters whose names escape me right now because I'm dumb and I didn't do my homework but I believe it's a man and a woman.
 
 [00:10:26] Will:  
 I'll look while you talk.
@@ -380,7 +380,7 @@ Nebula.
 Nebula, that's it. Okay, when Gamora and Nebula are finally fighting and screaming at each other, and Nebula reveals that Thanos. Pulled her eye out when she lost a fight. Pulled her arm off her body when she lost a fight with Gamora. Each time, and replaced her to try and make her better. I and this is why she hates Gamora. I found that to be one of the most. Oh, right. And so Gamora is first yelling at Nebula about her vindictiveness, and you're on Gamora's side. [unclear: You stabbed through / You start through] the whole other movie, seeing how much Nebula was. You know,
 
 [00:11:25] Will:  
-she was just the bad kid.
+She was just the bad kid.
 
 [00:11:25] Adam:  
 Yeah, the bad kid.
@@ -413,10 +413,10 @@ Well, but like it was one of those things in the trailer. I saw. Okay, they have
 Right
 
 [00:11:48] Will:  
-that retconned both of those performances in the first movie and made them better as a result of this movie
+That retconned both of those performances in the first movie and made them better as a result of this movie
 
 [00:12:18] Adam:  
-and set up the villain like the villain what's gonna involve us in the villain oh he wants to destroy the universe that's not as involving for us as the audience as he was a really screwed up dad
+And set up the villain like the villain what's gonna involve us in the villain oh he wants to destroy the universe that's not as involving for us as the audience as he was a really screwed up dad
 
 [00:12:18] Will:  
 Yeah yeah
@@ -428,7 +428,7 @@ right that's the one that makes us like hate him that's what makes him the worst
 Oh that was amazing
 
 [00:12:42] Adam:  
-mind blowing.
+Mind blowing.
 
 [00:12:43] Norm:  
 They're the same person
@@ -440,10 +440,10 @@ Yeah
 Yeah
 
 [00:12:43] Adam:  
-what's that
+What's that
 
 [00:12:43] Norm:  
-they're the same
+They're the same
 
 [00:12:43] Adam:  
 Right
@@ -452,7 +452,7 @@ Right
 Yes
 
 [00:12:47] Adam:  
-that that yeah I mean
+That that yeah I mean
 
 [00:12:49] Norm:  
 I mean the name of the I mean it's obviously inspired based on a Marvel comic but it's called Guardians of the Galaxy so I think a lot of the mainstream audience at least in the first film had an expectation of what does it mean that this is a quote unquote super team that Saves the galaxy, but that's not what it's all about at all. The saving of the galaxy is merely incidental. They don't intend. They don't set out to do that.
@@ -530,7 +530,7 @@ Yeah, he just comes in, he does the big smile, he does the aw shucks grin, and t
 What is the year the computer wore tennis shoes came out?
 
 [00:14:17] Will:  
-like 1983 or something, right?
+Like 1983 or something, right?
 
 [00:14:19] Unknown speaker:  
 No, no.
@@ -590,7 +590,7 @@ It's the one that did. I'm going to guess it's the one that did Benjamin Buttons
 I don't even know if it's that one,
 
 [00:15:34] Adam:  
-but it's that technology.
+But it's that technology.
 
 [00:15:35] Norm:  
 Yeah, it's that technology, and they've gotten so good at it that I mean, it's difficult not to believe that actors have it built into their contracts to have these.
@@ -614,7 +614,7 @@ Star Lord,
 Peter Quill, Star Lord, in a car with Star Lord's mom, and so it's clearly it's the '70s, and they're doing the so it's Kurt Russell in his 20s,
 
 [00:16:09] Will:  
-and they're listening to Brandy.
+And they're listening to Brandy.
 
 [00:16:11] Adam:  
 They're listening to Brandy, which, by the way, bookmark Brandy. And they're do so he's in an open, he's in a sunroofed. It's like a Trans Am or something.
@@ -659,7 +659,7 @@ Um.
 Okay, so
 
 [00:18:18] Adam:  
-especially Tom Waits,
+Especially Tom Waits,
 
 [00:18:19] Will:  
 Dave Dave Bautista,
@@ -677,7 +677,7 @@ So, I didn't have an issue with I love Drax, and I think turning Drax into this 
 Yeah.
 
 [00:18:46] Norm:  
-and then there's a turn that oh, he takes everything literally, and he's really funny. And in this film, he didn't have that. He just started off with being the comic relief almost.
+And then there's a turn that oh, he takes everything literally, and he's really funny. And in this film, he didn't have that. He just started off with being the comic relief almost.
 
 [00:18:54] Adam:  
 Mm-hmm.
@@ -722,13 +722,13 @@ Well, I think the character that ended up being the surprise revelation was Yond
 Right
 
 [00:20:33] Norm:  
-by the end of the film.
+By the end of the film.
 
 [00:20:41] Adam:  
 And how many different versions of why Yondu didn't turn Quill over to Ego
 
 [00:20:48] Will:  
-or eat him?
+Or eat him?
 
 [00:20:49] Adam:  
 Right, there's at least like four different sub stories we had bouncing around in our heads, and what they chose, what that what ended up being the reason was the best.
@@ -803,10 +803,10 @@ to do whatever you want to me, yeah. And that like for a character that is in of
 Yes
 
 [00:22:38] Will:  
-they taught the and the trash panda joke was also a real high point
+They taught the and the trash panda joke was also a real high point
 
 [00:22:41] Adam:  
-trash panda joke was amazing.
+Trash panda joke was amazing.
 
 [00:22:42] Norm:  
 Mary Poppins
@@ -824,10 +824,10 @@ I know Tilda Swinton isn't in this movie but she, that was a planet
 She's already in the Marvel universe
 
 [00:22:52] Norm:  
-and bad wigs
+And bad wigs
 
 [00:22:53] Adam:  
-and bad wigs
+And bad wigs
 
 [00:22:54] Norm:  
 Yeah
@@ -842,13 +842,13 @@ Really well done
 Yeah
 
 [00:23:01] Adam:  
-really like again the other thing that I and look I'm an unqualified fan of this film you know I think if I watched again I might spot some things that I thought were clunky but I just enjoyed sitting through it and Being a passenger along for the ride,
+Really like again the other thing that I and look I'm an unqualified fan of this film you know I think if I watched again I might spot some things that I thought were clunky but I just enjoyed sitting through it and Being a passenger along for the ride,
 
 [00:23:17] Will:  
-and I mean,
+And I mean,
 
 [00:23:18] Norm:  
-and it starts off with that amazing opening title sequence. They had the yeah, they had to one up the one from the last film.
+And it starts off with that amazing opening title sequence. They had the yeah, they had to one up the one from the last film.
 
 [00:23:18] Will:  
 I don't even remember it.
@@ -884,13 +884,13 @@ Yeah, totally. Sure.
 This still follows the formula. Mostly,
 
 [00:24:12] Adam:  
-but character is much more front and center.
+But character is much more front and center.
 
 [00:24:14] Will:  
 That's it, and because I care so much about those characters, like they made it's shocking to me that they made the movie with the talking raccoon and the tree that only says " I am Groot," and that's the franchise that I think I care more about than anything else in Marvel right now. Although that Thor trailer looked pretty good,
 
 [00:24:28] Adam:  
-the Thor trailer looked great. I loved after the first Guardians movie was such a success. Joss Whedon's quote that, " Well, now that now that Hollywood's realized an animated raccoon can anchor a movie, maybe they'll let a woman do it." And by the way, I am really excited that the advance word on Wonder Woman is that it's fantastic.
+The Thor trailer looked great. I loved after the first Guardians movie was such a success. Joss Whedon's quote that, " Well, now that now that Hollywood's realized an animated raccoon can anchor a movie, maybe they'll let a woman do it." And by the way, I am really excited that the advance word on Wonder Woman is that it's fantastic.
 
 [00:24:47] Unknown speaker:  
 Yeah,
@@ -908,7 +908,7 @@ Dude, dude, I am so there.
 Yeah,
 
 [00:24:54] Adam:  
-although I am not there.
+Although I am not there.
 
 [00:24:57] Will:  
 No, you are going to be. You guys are. I'll be there,
@@ -935,7 +935,7 @@ Me too.
 James Gunn, I believe, has signed on for the third installment,
 
 [00:25:21] Will:  
-and he wrote it too. He was the writer and the director.
+And he wrote it too. He was the writer and the director.
 
 [00:25:24] Adam:  
 Okay.
@@ -959,13 +959,13 @@ Right.
 It didn't be about this big,
 
 [00:25:52] Adam:  
-even in the multiple
+Even in the multiple
 
 [00:25:54] Norm:  
-stingers,
+Stingers,
 
 [00:25:55] Adam:  
-post credits, it, pre, what do you call during credit?
+Post credits, it, pre, what do you call during credit?
 
 [00:25:59] Unknown speaker:  
 Yeah, yeah.
@@ -977,7 +977,7 @@ It had the best post credit, like during credit stuff I've seen in a long time,
 Like seven of them.
 
 [00:26:03] Will:  
-or something like that. That Stan Lee, the Stan Lee, when he popped up on the Planetoid, with those are those guys are the Watchers, right? Okay, yeah.
+Or something like that. That Stan Lee, the Stan Lee, when he popped up on the Planetoid, with those are those guys are the Watchers, right? Okay, yeah.
 
 [00:26:10] Adam:  
 Right. I can't. I can't.
@@ -1052,7 +1052,7 @@ Oh my! You jump right in the…
 Yes,
 
 [00:27:02] Adam:  
-unbelievable, and we have this other one. Julia's been telling me I've got to watch the this dinner party one.
+Unbelievable, and we have this other one. Julia's been telling me I've got to watch the this dinner party one.
 
 [00:27:10] Norm:  
 You got to watch the whole season.
@@ -1064,7 +1064,7 @@ I know.
 The first, even the first episode, which Aziz Ansari directs,
 
 [00:27:15] Adam:  
-the one in Italy.
+The one in Italy.
 
 [00:27:16] Norm:  
 Yes.
@@ -1076,7 +1076,7 @@ Yeah, I watched that one.
 Okay, you did. Okay,
 
 [00:27:18] Adam:  
-really like. I love how much room they're giving writer, director, actors like Aziz to work with the team and build these incredible shows that are just like you're willing. I think they could go into a science fiction realm, and you'd be like, " Oh yeah, I guess this is where they're going."
+Really like. I love how much room they're giving writer, director, actors like Aziz to work with the team and build these incredible shows that are just like you're willing. I think they could go into a science fiction realm, and you'd be like, " Oh yeah, I guess this is where they're going."
 
 [00:27:37] Will:  
 I watched. Nobody needs me to tell you that Archer is good after they've done like seven seasons, but I finally picked up the last season.
@@ -1085,7 +1085,7 @@ I watched. Nobody needs me to tell you that Archer is good after they've done li
 Yeah,
 
 [00:27:44] Will:  
-and it's it is astounding.
+And it's it is astounding.
 
 [00:27:47] Adam:  
 Oh, okay.
@@ -1103,7 +1103,7 @@ Awesome. I don't know if you guys should record a. I'm not here.
 You're not here next week.
 
 [00:28:03] Norm:  
-for next week. I am in Europe.
+For next week. I am in Europe.
 
 [00:28:06] Adam:  
 We will record a podcast. We'll find a guest, and we will actually actually. I have a couple of ideas already.

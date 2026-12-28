@@ -32,7 +32,7 @@ I just, like. I think we should skip the preamble this week.
 Okay,
 
 [00:00:59] Will:  
-something big happened.
+Something big happened.
 
 [00:00:59] Adam:  
 Something big.
@@ -56,7 +56,7 @@ After what, like 14 seasons, 14.5 seasons.
 Well, I've been filming MythBusters since the summer of 2002, so for me, it's 14 years, and the last ever episode, the last ever new episode of MythBusters aired Saturday night
 
 [00:01:27] Will:  
-until Netflix comes in like three years, puts the whole team together, and you do another six episodes, and they release them all on a Sunday night.
+Until Netflix comes in like three years, puts the whole team together, and you do another six episodes, and they release them all on a Sunday night.
 
 [00:01:32] Adam:  
 I guess Never say never, but that would strike me as unlikely.
@@ -80,7 +80,7 @@ So the finale aired at eight p.m. and that was the last episode. Then Kari, Gran
 Trebuchets were always fun,
 
 [00:02:31] Adam:  
-but specifically engineering so that there was no attachment method but wood and duct tape.
+But specifically engineering so that there was no attachment method but wood and duct tape.
 
 [00:02:38] Will:  
 So, so you're like doing lashings and all that stuff.
@@ -113,13 +113,13 @@ So there seems to be two things I want to talk about for this. One, a little beh
 Okay,
 
 [00:03:25] Norm:  
-and then also your experience of watching the finale because I know you guys had a big party and got together. We can go in either order.
+And then also your experience of watching the finale because I know you guys had a big party and got together. We can go in either order.
 
 [00:03:39] Adam:  
 So yeah, to the watching, we had a party at a bar in San Francisco. I can't remember what it's called, fromage or
 
 [00:03:50] Will:  
-a cheese bar,
+A cheese bar,
 
 [00:03:50] Adam:  
 Jeopardy or something. I can't remember. Some. I really.
@@ -215,7 +215,7 @@ Oh yeah.
 If all you need are to measure a few pixels wide,
 
 [00:07:53] Adam:  
-and that's the thing is when they say, " Oh, it's got a maximum of 500,000 frames per second," that means it's like. 12 by 30 pixels.
+And that's the thing is when they say, " Oh, it's got a maximum of 500,000 frames per second," that means it's like. 12 by 30 pixels.
 
 [00:08:00] Will:  
 It means basically you need something that's going to flash the entire field of view in order to see what happens.
@@ -233,7 +233,7 @@ For research.
 Absolutely,
 
 [00:08:07] Norm:  
-because if you just need to study the distance between something for television, it's different. And in filming high speed, you find that there's like a perfect speed to demonstrate different things. Like you don't need
+Because if you just need to study the distance between something for television, it's different. And in filming high speed, you find that there's like a perfect speed to demonstrate different things. Like you don't need
 
 [00:08:18] Adam:  
 Oh no
@@ -275,10 +275,10 @@ The second thing that was really notable at 50,000 frames per second was we had 
 That was the incredible, like that, and the lensing that you got around the edge of it was like my wife, who is a fan of things that explode, but not at the same level that I think all the three of us are, was like, okay, I, I'm usually unimpressed. That is gorgeous. Like the shot of that,
 
 [00:09:56] Norm:  
-the wide shot
+The wide shot
 
 [00:09:56] Will:  
-with the wide shot of that with the spherical lensing. Like it was unbelievable.
+With the wide shot of that with the spherical lensing. Like it was unbelievable.
 
 [00:10:02] Adam:  
 So the best way to describe what that lensing really is is in the same way that light moves differently through a fish tank than it moves through water. It moves differently through denser mediums. That that bubble moving outward from the explosion is a denser medium of air compressed by the explosion, and so you're watching that denser air move the light in slightly different fashion, and thus lensing it. It's I've never seen anything like that.
@@ -290,10 +290,10 @@ There's a distinct barrier.
 Oh yeah,
 
 [00:10:31] Will:  
-there was a line. Yeah,
+There was a line. Yeah,
 
 [00:10:32] Adam:  
-and that line, if it moves through you, it's bad.
+And that line, if it moves through you, it's bad.
 
 [00:10:36] Will:  
 You wouldn't feel it, Norm. But you'd feel it really quickly.
@@ -302,10 +302,10 @@ You wouldn't feel it, Norm. But you'd feel it really quickly.
 You'd be there'd be this, and then your jelly. Because what it will do is it will accelerate all the cells in your body at about 20,000 feet per second, but just the tiniest fraction of an inch. But it'll tear apart all the connective whatever inside of you and just turn you to a bag full of jelly, which arguably we already are, but
 
 [00:11:01] Will:  
-more so,
+More so,
 
 [00:11:02] Adam:  
-more so.
+More so.
 
 [00:11:02] Will:  
 Why do you guys use ANFO for that kind of stuff? Because it's
@@ -353,13 +353,13 @@ Looked like it was what 5,000, 10,000 feet, or something. It was really high.
 Okay.
 
 [00:12:58] Norm:  
-wide-angle lenses.
+Wide-angle lenses.
 
 [00:12:59] Will:  
 Yeah, it was. It was,
 
 [00:13:00] Adam:  
-and that was also, you know, that was really tricky because we had 22 minutes out of the Inspire,
+And that was also, you know, that was really tricky because we had 22 minutes out of the Inspire,
 
 [00:13:00] Will:  
 Yeah,
@@ -398,7 +398,7 @@ Yeah, so it's not very many.
 It's not very many. You got to get it,
 
 [00:14:20] Will:  
-and if you miss it,
+And if you miss it,
 
 [00:14:20] Adam:  
 Oh, you're screwed.
@@ -416,7 +416,7 @@ light trigger, and New Mexico Tech has their own triggers for explosive for high
 I mean, I assume Duncan
 
 [00:14:43] Adam:  
-and Sawz and Will.
+And Sawz and Will.
 
 [00:14:44] Will:  
 You had a really other, not me.
@@ -425,7 +425,7 @@ You had a really other, not me.
 Sorry. Just
 
 [00:14:47] Will:  
-to be clear,
+To be clear,
 
 [00:14:47] Adam:  
 Will Nail, Duncan Clark, and Scott Sorensen are the three cameramen for MythBusters for the last few years.
@@ -455,7 +455,7 @@ Okay.
 It’s hilarious. The explosion was far enough away. I think we were about two kilometers from the explosion in that bunker, so we didn't feel it very significantly. A couple of days before that final explosion, we had filmed the Jamie flattening the car explosion, and that one we felt. That one cleared all the air out of. I mean, it moved all the air inside our bunker
 
 [00:15:38] Will:  
-just because it was slamming straight down into the ground.
+Just because it was slamming straight down into the ground.
 
 [00:15:40] Adam:  
 It was only a few hundred feet away.
@@ -494,7 +494,7 @@ That was the rocket sled. That was so. It seems so obvious now. It seems so righ
 I wasn't the same one.
 
 [00:16:40] Will:  
-pretty magical.
+Pretty magical.
 
 [00:16:41] Norm:  
 Okay, I was wondering.
@@ -503,10 +503,10 @@ Okay, I was wondering.
 Yeah,
 
 [00:16:43] Adam:  
-and then
+And then
 
 [00:16:44] Will:  
-you've really bulked up since you.
+You've really bulked up since you.
 
 [00:16:46] Adam:  
 I will tell you that I missed this great opportunity. So you know that I love punning on MythBusters, and I'll tell you easily half of my puns, and most of the good ones came from my sound man Matt Jepson. Matt, Matty's been with the show for forever. And Maddie's just got the worst punning brain ever, and by worst I mean best.
@@ -548,7 +548,7 @@ And then I had painted the target with 2002 to 2016, and he left a hole with a y
 Yeah. the only way you could have improved that is if he left the Bugs Bunny shaped hole in the wall, which and I don't, I mean,
 
 [00:18:13] Adam:  
-which my friend Ben was saying the other day, I can't believe you never tested that myth, and I'm like, yeah, it's right up there with does a frying pan adhere to the shape of your head when someone hits you really hard.
+Which my friend Ben was saying the other day, I can't believe you never tested that myth, and I'm like, yeah, it's right up there with does a frying pan adhere to the shape of your head when someone hits you really hard.
 
 [00:18:22] Will:  
 I have often thought a Looney Tunes episode would have been amazing. So, okay, so Buster Buster meets his his mortal demise.
@@ -560,7 +560,7 @@ Yeah, then there was the drive down memory lane.
 Oh boy, yeah, the mile long,
 
 [00:18:34] Adam:  
-the mile long, it was amazing.
+The mile long, it was amazing.
 
 [00:18:36] Norm:  
 Is this the same place where the Alameda swap meet?
@@ -581,7 +581,7 @@ Where the car chase in the Matrix was right?
 That's where all the car chases
 
 [00:18:48] Will:  
-freeway and all that. Yep, yeah,
+Freeway and all that. Yep, yeah,
 
 [00:18:50] Adam:  
 and so we've filmed there hundreds of times over the years on MythBusters, and that was the last shoot. It was beautiful.
@@ -617,19 +617,19 @@ They all get a fraction of the time on camera.
 Yeah,
 
 [00:20:01] Norm:  
-the car is going to get a lot of camera time.
+The car is going to get a lot of camera time.
 
 [00:20:01] Adam:  
 Yeah,
 
 [00:20:01] Norm:  
-but little things. All that matters.
+But little things. All that matters.
 
 [00:20:12] Will:  
 How many? How did? How did you get that stuff over there? Was it just a couple of trucks,
 
 [00:20:16] Adam:  
-trucks, and trucks? And trucks.
+Trucks, and trucks? And trucks.
 
 [00:20:16] Will:  
 Yeah, constant ferrying back and forth.
@@ -656,10 +656,10 @@ And you say it on camera, but the drive was it was difficult to stay straight.
 I couldn't see. 20 seconds in, I stopped being able to see out the front of the car,
 
 [00:20:39] Will:  
-and it took how long? About a minute,
+And it took how long? About a minute,
 
 [00:20:41] Adam:  
-about 55 seconds.
+About 55 seconds.
 
 [00:20:41] Will:  
 Yeah,
@@ -716,13 +716,13 @@ We did.
 I mean, aside from the obvious,
 
 [00:22:22] Adam:  
-we did. Jamie designed the front fin, and we put in an extra, I think, like 10,000 pounds on the backside to balance it,
+We did. Jamie designed the front fin, and we put in an extra, I think, like 10,000 pounds on the backside to balance it,
 
 [00:22:22] Will:  
 Okay,
 
 [00:22:22] Adam:  
-so that even when it hit stuff, it wouldn't dig into the ground. It would have some counterweight to it, and we also wanted the truck to have a lot of momentum.
+So that even when it hit stuff, it wouldn't dig into the ground. It would have some counterweight to it, and we also wanted the truck to have a lot of momentum.
 
 [00:22:22] Will:  
 Yeah.
@@ -734,7 +734,7 @@ So we rented trench plates again; those giant steel plates they used to cover co
 Yeah, they don't care,
 
 [00:22:52] Adam:  
-and grind the welds, and as long as it's still a piece of steel, they don't care.
+And grind the welds, and as long as it's still a piece of steel, they don't care.
 
 [00:22:55] Norm:  
 Low center of gravity and a lot of momentum. 50 miles per hour.
@@ -752,7 +752,7 @@ I at one point it kicked itself out of gear 70% of the way in,
 Wow.
 
 [00:23:10] Adam:  
-and I downshifted back to seventh and back into eighth gear to get the last bit.
+And I downshifted back to seventh and back into eighth gear to get the last bit.
 
 [00:23:10] Will:  
 Wow!
@@ -782,10 +782,10 @@ Yeah, we had a large. We had all of the above.
 Okay,
 
 [00:23:54] Adam:  
-we had a large. So all the cars that we had hit had had their fluids removed. Alameda has very particular requirements for leaving the runway, as we found it, and we've had a great relationship with them over the years. So, it was picking up the big stuff, then sweeping up the small stuff. Street sweepers, road cleaners, making sure that no other toxic fluids were left,
+We had a large. So all the cars that we had hit had had their fluids removed. Alameda has very particular requirements for leaving the runway, as we found it, and we've had a great relationship with them over the years. So, it was picking up the big stuff, then sweeping up the small stuff. Street sweepers, road cleaners, making sure that no other toxic fluids were left,
 
 [00:24:19] Will:  
-and off on the sides as well.
+And off on the sides as well.
 
 [00:24:20] Adam:  
 Yeah, everything,
@@ -830,10 +830,10 @@ Now, what people also will notice when they watch the episode is we have two car
 Oh yeah,
 
 [00:25:01] Norm:  
-that Scott that Saws built,
+That Scott that Saws built,
 
 [00:25:01] Adam:  
-and we should do it.
+And we should do it.
 
 [00:25:01] Norm:  
 And we already have one that's I think will be up tomorrow.
@@ -854,7 +854,7 @@ He was on Octobercast. He came on Octobercast the first year we worked with you 
 So Scott had Scott bought one of the Chevy Impalas. Yeah, no, not Chevy Impala. Sorry, Chevy Caprice. Yeah, that we used in one of our cop car episodes. This one was in particularly okay shape, and he's been fixing it up and turning it into a camera platform vehicle. With what you saw was he was off to my right, this large metal framework on the back of his car. This allowed him to dolly basically. Dolly up a remote camera from inside the car at the same time as he's filming out the window,
 
 [00:26:13] Norm:  
-and he had a three three axis gimbal on that, so he could control it and actually like get some elevation. I think up to eight feet or so. It's pretty neat. And so we got test ride.
+And he had a three three axis gimbal on that, so he could control it and actually like get some elevation. I think up to eight feet or so. It's pretty neat. And so we got test ride.
 
 [00:26:23] Adam:  
 I also just want to I want to point out that Saws did that all on his own time at the same time as he's filming MythBusters, like 60 hours a week. So he's in on weekends, welding and machining, and you know he worked with Bimba, donated a bunch of the technology and the design work for for that rig, and he's machining giant plates of aluminum and steel to to their specs. It was a lot of work, and it worked magnificently.
@@ -911,7 +911,7 @@ Everything that's loose has been blown away.
 Yeah,
 
 [00:28:14] Will:  
-except for what fell went straight up and came straight back down.
+Except for what fell went straight up and came straight back down.
 
 [00:28:17] Adam:  
 Exactly.
@@ -935,7 +935,7 @@ And what did you find? You found pieces of the truck.
 Oh, many, many pieces of the truck,
 
 [00:28:34] Will:  
-but pretty, pretty good sized chunks.
+But pretty, pretty good sized chunks.
 
 [00:28:35] Adam:  
 I think the biggest chunk we found was like 50 pounds. Right, so it just tore that thing to absolute shreds.
@@ -968,7 +968,7 @@ Yeah, totally. It was amazing.
 It was pretty incredible. I was a little disappointed when the credit, you the explosion went off. You showed all the replay shots of the explosion, and then the credits rolled. And I was like, oh man, they went out with a bang. That's amazing. And then you cut back because you had to look at the crater, and the crater was cool. But
 
 [00:29:33] Adam:  
-we saved the coda of the codas. We saved the last coda for the end of the reunion episode. And I don't know if you watched it.
+We saved the coda of the codas. We saved the last coda for the end of the reunion episode. And I don't know if you watched it.
 
 [00:29:40] Will:  
 Oh no, my TiVo cut out before the end.
@@ -983,10 +983,10 @@ Oh no, I did see that.
 We sat eating shawarmas in the exact pose of the Avengers. Where
 
 [00:29:48] Norm:  
-what venue? Where place was that? Because they didn't sweep or you didn't
+What venue? Where place was that? Because they didn't sweep or you didn't
 
 [00:29:51] Will:  
-sweep it in.
+Sweep it in.
 
 [00:29:52] Adam:  
 That was Oscars. That was Oscars. Well, it was Oscars Deli on Cesar Chavez at Missouri, which is right
@@ -998,7 +998,7 @@ Where it looked perfectly, just like it.
 Yeah, no, it was absolutely amazing. That's one of my producers, Yvette is the one sweeping up in the background,
 
 [00:30:08] Norm:  
-and you had Tory with a hand over the mouth, covering his beard, it's like Chris covering over the beard that Chris Evans had to do.
+And you had Tory with a hand over the mouth, covering his beard, it's like Chris covering over the beard that Chris Evans had to do.
 
 [00:30:15] Adam:  
 Yeah, it was really fun. And sorry, just to finish out this amazing week, the other thing that happened was I went and did Colbert.
@@ -1025,7 +1025,7 @@ So I flew in on Sunday. I rehearsed over at Sullivan Theater on Monday. They had
 Oh yeah,
 
 [00:31:26] Adam:  
-loves working on that show. Stephen couldn't be nicer.
+Loves working on that show. Stephen couldn't be nicer.
 
 [00:31:28] Will:  
 What's the when you go in to do a segment like that? Do you come in with a bit and then kind of sit down with the writers and work through it?
@@ -1076,7 +1076,7 @@ And Jim Fyfe, the producer that I was working with, was so like everyone was ama
 Wow,
 
 [00:34:40] Norm:  
-because it's just they worked you.
+Because it's just they worked you.
 
 [00:34:42] Will:  
 Yeah,
@@ -1094,7 +1094,7 @@ I'll just do it. Yeah, I'm ready. I've already been making it on national televi
 I've never been any more game. Yeah,
 
 [00:34:50] Norm:  
-but that's their operating procedure. I can imagine it. They warm you up to the idea, and then they on day of when you.
+But that's their operating procedure. I can imagine it. They warm you up to the idea, and then they on day of when you.
 
 [00:34:56] Will:  
 I mean, it's much less humiliating to actually just take your pants off than to wear the pink Spanx. I think
@@ -1106,7 +1106,7 @@ I feel like it would be. And then yes, we posted the we they blurred it on telev
 Nice, nice,
 
 [00:35:10] Adam:  
-lovely.
+Lovely.
 
 [00:35:10] Will:  
 It sounded like a lot of fun, and the bit was really funny. It was
@@ -1118,13 +1118,13 @@ great. Stephen is such a fan and such a deep fan. He's watched the show for year
 Well, and on top of that, like he had the whole, is this the performance or is this not the performance? And all that stuff to like your
 
 [00:35:50] Norm:  
-identity.
+Identity.
 
 [00:35:51] Will:  
 Yeah,
 
 [00:35:51] Adam:  
-it's again, it couldn't happen to a nicer team. I you know I'll go on and do that show as many times as they want. It was great,
+It's again, it couldn't happen to a nicer team. I you know I'll go on and do that show as many times as they want. It was great,
 
 [00:35:59] Will:  
 Awesome,
@@ -1142,10 +1142,10 @@ Shut out of us at all. No need to ease me into that.
 Okay. I was at dinner with someone last night who was like, " Wait a minute! He put a penny in your anus," and I'm like, " Okay, no, you're way over extrapolating it." He just shot me in the butt
 
 [00:36:20] Norm:  
-on your
+On your
 
 [00:36:20] Adam:  
-butt on the cheek,
+Butt on the cheek,
 
 [00:36:21] Will:  
 30 degrees to the right, guys. And on that, I think we should probably wrap this up. No, no, no, no, no. This is for kids. This is show for kids. Norm,
@@ -1157,7 +1157,7 @@ congratulations, Adam.
 Thank you
 
 [00:36:31] Norm:  
-on a successful finale.
+On a successful finale.
 
 [00:36:31] Adam:  
 Thank you, gentlemen.

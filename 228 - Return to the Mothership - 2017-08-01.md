@@ -101,7 +101,7 @@ Wow, yeah, happy birthday.
 Thank you very much. We had a little gathering at my house. It was lovely. I am. I am now on the long slide towards death. So
 
 [00:02:16] Norm:  
-don't worry, we all.
+Don't worry, we all.
 
 [00:02:17] Adam:  
 Yeah, we are.
@@ -116,7 +116,7 @@ Here is one thing I've noticed: is that I've noticed now. I like. I enjoy callin
 Wow,
 
 [00:02:33] Adam:  
-it's very enjoyable.
+It's very enjoyable.
 
 [00:02:34] Norm:  
 But in terms of things that happened at Comic Con, oh, so when we last recorded podcast, it was a Saturday morning at Comic Con, and after we did the podcast, you did a third incognito walk.
@@ -131,7 +131,7 @@ Yep.
 In the Alien Covenant spacesuit,
 
 [00:02:50] Norm:  
-it was a beautiful, amazing spacesuit made by the team at FBFX.
+It was a beautiful, amazing spacesuit made by the team at FBFX.
 
 [00:02:50] Adam:  
 Mm-hmm. Incredible! Incredible! You wouldn't believe the craftsmanship on this thing. It's mind blowing.
@@ -167,13 +167,13 @@ Bill Prady’s party, which is a really fun gathering of a lot of like the frien
 It's the place where yeah. Besides w00tstock, that's where I catch up with all my favorite people,
 
 [00:03:45] Norm:  
-and it was really funny because you know you have a lot of people you gotta say hi to. The tested team, we kind of huddled together and ate our desserts
+And it was really funny because you know you have a lot of people you gotta say hi to. The tested team, we kind of huddled together and ate our desserts
 
 [00:03:45] Adam:  
 Yeah.
 
 [00:03:45] Norm:  
-and like oh look that's that person what's that person's name again oh my god that's the actor from that one TV show and then this year it was really funny because Danica was there and she spent a good so we're all hanging out. And then some people walk into the party and leave the party throughout. Right, it's a three-hour event, right? And at one point, Nichelle Nichols walks in.
+And like oh look that's that person what's that person's name again oh my god that's the actor from that one TV show and then this year it was really funny because Danica was there and she spent a good so we're all hanging out. And then some people walk into the party and leave the party throughout. Right, it's a three-hour event, right? And at one point, Nichelle Nichols walks in.
 
 [00:04:13] Adam:  
 Lieutenant Uhura from the original Star Trek series.
@@ -203,7 +203,7 @@ That is a talent.
 They and then sitting next to her? And by the end of half an hour,
 
 [00:05:27] Adam:  
-running their fingers through her hair after an hour,
+Running their fingers through her hair after an hour,
 
 [00:05:30] Norm:  
 making her laugh. [unclear: that is / listening to song].
@@ -224,7 +224,7 @@ And creeped on.
 And creeped on. Yeah.
 
 [00:07:18] Simone:  
-mostly creeped on.
+Mostly creeped on.
 
 [00:07:18] Adam:  
 Yeah,
@@ -248,7 +248,7 @@ The Spasmatics that played at the Nerd HQ Syfy Party were fantastic. That was a 
 Yep, that was great. Okay,
 
 [00:07:30] Adam:  
-so that's Comic Con.
+So that's Comic Con.
 
 [00:08:00] Norm:  
 Yes.
@@ -326,16 +326,16 @@ I was there.
 We so we can't talk about this, but Simone and I were working on a project, an extra tested project that will be announced at some point in the future. I'm not even sure it's the near future. Sometime in the next few months. I
 
 [00:10:18] Simone:  
-don't know.
+Don't know.
 
 [00:10:18] Adam:  
 Yeah. Yeah, that's up to others. But it was we had a tremendous amount of fun, and you were investigating something. I
 
 [00:10:26] Simone:  
-was I was investigated. This is one of the proudest moments of my life. There was a pile of cow shit on the ground that I thought was so interesting that I squatted above it to look at it, and I ripped my pants. It
+Was I was investigated. This is one of the proudest moments of my life. There was a pile of cow shit on the ground that I thought was so interesting that I squatted above it to look at it, and I ripped my pants. It
 
 [00:10:39] Adam:  
-was like wow. We got it on camera. We got the sound.
+Was like wow. We got it on camera. We got the sound.
 
 [00:10:42] Norm:  
 That's amazing.
@@ -344,7 +344,7 @@ That's amazing.
 On the mic. It was
 
 [00:10:44] Simone:  
-this whole team, and I just couldn’t I I started crying a bit from laughing so hard.
+This whole team, and I just couldn’t I I started crying a bit from laughing so hard.
 
 [00:10:49] Adam:  
 You couldn't speak for about two minutes.
@@ -359,7 +359,7 @@ Oh, I certainly have.
 Yeah. When was the last time you ripped your pants
 
 [00:10:58] Norm:  
-on camera? Pants ripping.
+On camera? Pants ripping.
 
 [00:11:00] Simone:  
 You ripped your pants on camera.
@@ -383,7 +383,7 @@ And you have the - I think you tweeted this.
 I did. I tweeted a picture
 
 [00:11:45] Norm:  
-just to make sure that
+Just to make sure that
 
 [00:11:45] Adam:  
 Sure.
@@ -413,7 +413,7 @@ But whatever,
 Yeah.
 
 [00:12:21] Simone:  
-only the best for my butt.
+Only the best for my butt.
 
 [00:12:23] Norm:  
 It's plumbed from two different places.
@@ -479,7 +479,7 @@ Wash my hands.
 Turn on my faucet. My faucet. Wash my faucet. Faucet
 
 [00:14:37] Norm:  
-playing my faucet.
+Playing my faucet.
 
 [00:14:38] Simone:  
 Yeah.
@@ -497,7 +497,7 @@ No, we jumped right into working on this project,
 Yeah.
 
 [00:14:47] Adam:  
-and that was every day last week, long days.
+And that was every day last week, long days.
 
 [00:14:53] Simone:  
 It was a lot. It was like really long days. One call time was 4:30 a.m. Yeah. So, but it was so much. I felt. I mean, even though it took a lot of energy, it was also one of those projects that gives a lot of energy because I was really tired Friday, but just one night of sleep, I slept for 10, like 12 hours, and then I'm like, let's do it again.
@@ -533,10 +533,10 @@ The same. No, I'm addicted to getting stuff done, and getting stuff done is rela
 Cooking,
 
 [00:17:38] Adam:  
-cooking,
+Cooking,
 
 [00:17:39] Simone:  
-good for the people you had over for dinner, Adam. It’s really fun.
+Good for the people you had over for dinner, Adam. It’s really fun.
 
 [00:17:46] Adam:  
 So, yeah, cooking is a nice way to kind of fulfill that. I've got to get stuff done, but not leaving my house.
@@ -548,7 +548,7 @@ Yeah, it's hard. You get to find good activities that are relaxing but still pro
 Yeah.
 
 [00:17:52] Simone:  
-or I didn't have enough materials for things, and it's just this really because you're like I just want it, like I just want to saw some wood, and you just don't know what you would do it for.
+Or I didn't have enough materials for things, and it's just this really because you're like I just want it, like I just want to saw some wood, and you just don't know what you would do it for.
 
 [00:18:14] Adam:  
 Yeah,
@@ -581,7 +581,7 @@ No, no, no time.
 No,
 
 [00:18:50] Norm:  
-my eyes were focused on the task. Working. The only relaxing thing we did was on Sunday when Danica and I walked the floor, and because we're big fans of Wonder Woman, and Wonder Woman was a big thing at Comic Con this year.
+My eyes were focused on the task. Working. The only relaxing thing we did was on Sunday when Danica and I walked the floor, and because we're big fans of Wonder Woman, and Wonder Woman was a big thing at Comic Con this year.
 
 [00:19:01] Adam:  
 Wonder Woman was the costume at Comic Con. All versions of Wonder Woman.
@@ -605,7 +605,7 @@ Yeah, I bought a like a. The biggest thing I bought was a Batwing from the Batma
 Ooh.
 
 [00:19:22] Norm:  
-and not because the movie's great, but because the design of that airplane - it's almost like the alien character. Like it's in the film for very short period.
+And not because the movie's great, but because the design of that airplane - it's almost like the alien character. Like it's in the film for very short period.
 
 [00:19:32] Adam:  
 Yeah.
@@ -626,7 +626,7 @@ Nice. Yeah. I didn't. I never got to walk the floor this year.
 For yourself,
 
 [00:19:51] Adam:  
-never. No. Nope. Not even once.
+Never. No. Nope. Not even once.
 
 [00:19:53] Simone:  
 Can you? Isn't it very hard for you to walk the floor?
@@ -665,10 +665,10 @@ Yeah, no, and that's the Blade Runner event is one I didn't get to see.
 That was actually really fun. So, Blade Runner 2049 had a tent set up in the Gaslamp across the street from Comic Con, and on display they set up a piece of the world of Blade Runner, which is all in this you know sort of it's post the big war and there is a lot of nuclear winter fallout. So they had ground rock salt on the floor to look like snow slush, which was really awesome. They had props and costumes on display, and by the way, Ryan Gosling's jacket
 
 [00:21:17] Norm:  
-from the Blade Runner,
+From the Blade Runner,
 
 [00:21:17] Adam:  
-the high necked Shearling line.
+The high necked Shearling line.
 
 [00:21:20] Simone:  
 There is a new Blade Runner. I haven't even seen the old Blade Runner yet.
@@ -701,7 +701,7 @@ They'll take old roller coasters and sync up a VR experience with it,
 Right, right,
 
 [00:22:32] Norm:  
-right, and enhance it to make it feel like you're riding a dragon or on some type of crazy adventure. Yeah, it's revitalizing.
+Right, and enhance it to make it feel like you're riding a dragon or on some type of crazy adventure. Yeah, it's revitalizing.
 
 [00:22:38] Adam:  
 A second life for roller coasters.
@@ -725,13 +725,13 @@ A gimbal chair. Because it really simulated. They did a really good job. So the 
 Yeah, the synchronization really needs to be there,
 
 [00:23:06] Adam:  
-and it also helped. I have we all know I have the weak weak stomach. That helped me because I wasn't moving my whole upper body. I was literally just looking out the window, right, and watching what they did. So the Blade Runner 2049 display was great. I got hundreds of pictures of the costumes and props.
+And it also helped. I have we all know I have the weak weak stomach. That helped me because I wasn't moving my whole upper body. I was literally just looking out the window, right, and watching what they did. So the Blade Runner 2049 display was great. I got hundreds of pictures of the costumes and props.
 
 [00:23:20] Norm:  
 We can also I was checking the calendar, and it is coming out this week. We can reveal that we did something. We brought back a feature for tested members, and we had Simone. You watch Alien for the first time. So this is something that
 
 [00:23:36] Adam:  
-unauthorized commentary of Alien.
+Unauthorized commentary of Alien.
 
 [00:23:38] Norm:  
 Yes,
@@ -749,7 +749,7 @@ Monday morning we watched Alien.
 Monday morning first thing we watched a horror movie. You did really well. You said you are very bad at horror movies, but it
 
 [00:23:49] Simone:  
-wasn't it wasn't horror horror There were some jump scares.
+Wasn't it wasn't horror horror There were some jump scares.
 
 [00:23:51] Adam:  
 When the chestburster came out. So that chestburster, when it came out, made cinema history as the most disturbing thing that anyone had ever put to film in 1980.
@@ -794,7 +794,7 @@ What else is I think that reasonably covers it.
 Yeah I got some recommendations. Yeah. I know we haven't done we're not doing spoiler casts of these, but Dunkirk is a movie that deserves to be watched in theaters
 
 [00:25:06] Adam:  
-in 70 millimeter.
+In 70 millimeter.
 
 [00:25:07] Norm:  
 In 70, you can find an IMAX theater. This is Christopher Nolan's film about World War Two.
@@ -803,19 +803,19 @@ In 70, you can find an IMAX theater. This is Christopher Nolan's film about Worl
 A fictionalized film about a real event in World War Two
 
 [00:25:16] Norm:  
-the rescuing of the British soldiers stranded on Dunkirk. Highly recommend that. The Big Sick.
+The rescuing of the British soldiers stranded on Dunkirk. Highly recommend that. The Big Sick.
 
 [00:25:24] Adam:  
 The Big Sick, yes,
 
 [00:25:25] Norm:  
-highly recommend that. It's a indie romantic comedy written by Kumail Nanjiani and his wife Emily V. Gordon. They're both writers in L. A. Kumail is a comedian who's also on Silicon Valley, and this is about their real life relationship and how and the the cultural challenges they had to overcome to to be together.
+Highly recommend that. It's a indie romantic comedy written by Kumail Nanjiani and his wife Emily V. Gordon. They're both writers in L. A. Kumail is a comedian who's also on Silicon Valley, and this is about their real life relationship and how and the the cultural challenges they had to overcome to to be together.
 
 [00:25:46] Adam:  
 I've heard it's delightful and sweet,
 
 [00:25:48] Norm:  
-so delightful. Yeah, so those two were highly recommended.
+So delightful. Yeah, so those two were highly recommended.
 
 [00:25:52] Adam:  
 I finished season two of Master of None, Aziz Ansari's show. You just started it?
@@ -827,7 +827,7 @@ I just started watching it. I'm like four episodes in on season one. I'm not a, 
 Or it's just
 
 [00:26:12] Norm:  
-his acting.
+His acting.
 
 [00:26:12] Simone:  
 Everybody's acting. I mean, it is like a style. Like I know that there's definitely way better actors than that, but I just I don't know. It just like throws me out of the story all the time.
@@ -869,7 +869,7 @@ I heard a little bit about it. It's people pimping or like making these wheelcha
 Yes, [unclear: play wheelchairs for / wheelchair sports]. Yeah,
 
 [00:27:25] Norm:  
-and they've done in the past. They've done Star Wars theme ones, Dragon theme ones, and At Comic Con this year, it was the Justice League theme one. So they had five wheelchairs that were just gobsmackingly beautiful. Like the Stan Winston Studio worked on them. Some people we know from the RPF worked on them.
+And they've done in the past. They've done Star Wars theme ones, Dragon theme ones, and At Comic Con this year, it was the Justice League theme one. So they had five wheelchairs that were just gobsmackingly beautiful. Like the Stan Winston Studio worked on them. Some people we know from the RPF worked on them.
 
 [00:27:25] Adam:  
 Yeah.
@@ -884,7 +884,7 @@ I committed Tested to next year.
 Oh, yeah. We'll
 
 [00:27:47] Adam:  
-contribute something. Yeah. for next year.
+Contribute something. Yeah. for next year.
 
 [00:27:49] Norm:  
 Yeah.
@@ -902,7 +902,7 @@ Thanks for having me.
 Gotta have you back more often. Welcome
 
 [00:28:02] Adam:  
-back to the United States.
+Back to the United States.
 
 [00:28:03] Simone:  
 So good to be back.

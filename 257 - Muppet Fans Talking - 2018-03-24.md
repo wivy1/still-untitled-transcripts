@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:07] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Will:  
 I just love trolling Norm with it at this point.
@@ -44,7 +44,7 @@ Yeah. Hey, welcome back.
 Thank you. Thank you. I've been home for an inordinately long amount of time, like without big trips for like two months. No, no, not even
 
 [00:00:40] Norm:  
-not not even. But it feels like because it feels like we've seen you a lot when we come to the shop.
+Not not even. But it feels like because it feels like we've seen you a lot when we come to the shop.
 
 [00:00:45] Will:  
 Yeah, I just had a regular like Monday morning date to come over here and chat for the last few months, which is nice. It's a it's nice to have a schedule.
@@ -92,7 +92,7 @@ It is not that robot.
 Oh, it's the one
 
 [00:02:39] Adam:  
-everyone saw Jeff Bezos taking out for a walk the other day.
+Everyone saw Jeff Bezos taking out for a walk the other day.
 
 [00:02:41] Will:  
 Yeah. Is it the one with the hand that opened the doorknob and then the other one goes through? Okay.
@@ -128,7 +128,7 @@ Someone posting, it was pretty detailed, and it was more importantly the decisio
 And it's cool the way it breaks it down. So it looks if there's like posts and stuff like this, it first makes a path for its torso, and then it looks at the ground and separates the ground into steppable space, which is green, and unsteppable space, which is red. So if it's like stones, it's looking for the ones in which they the you know it's flat,
 
 [00:03:42] Will:  
-looking at flat, and whether it's like an uneven surface like gravel or roots or something like that.
+Looking at flat, and whether it's like an uneven surface like gravel or roots or something like that.
 
 [00:03:48] Adam:  
 And then in a plan view, what they showed us was it looks at its torso path and the red and green step spaces, and it estimates a cadence.
@@ -143,7 +143,7 @@ And if that cadence doesn't work, it tries a slower one or a faster one until it
 So it's not standing still, deciding, and then walking. It's doing this while
 
 [00:04:11] Adam:  
-while it's going.
+While it's going.
 
 [00:04:12] Will:  
 Wow. When Norm and I went to that DARPA thing, the robotics challenge, a few years ago, and we were talking to people, one of the things I didn't realize is that most of the robots like always stay over the center of gravity, which is not at all the way normal.
@@ -167,7 +167,7 @@ It's all in the hips.
 It's a fine line between looking like you're drunk and looking like You're walking with intention,
 
 [00:04:52] Adam:  
-or in the case of Asimo, looking like you just shit yourself.
+Or in the case of Asimo, looking like you just shit yourself.
 
 [00:04:56] Norm:  
 Squat.
@@ -200,10 +200,10 @@ Right.
 Grabbing around the bottle,
 
 [00:05:30] Adam:  
-but it also has to kind of build a model of the object in order to determine that, and it has to estimate the rough physics of that object,
+But it also has to kind of build a model of the object in order to determine that, and it has to estimate the rough physics of that object,
 
 [00:05:37] Norm:  
-like where the center of weight is,
+Like where the center of weight is,
 
 [00:05:39] Adam:  
 Right?
@@ -221,10 +221,10 @@ Because it knows its arm, but its arm has different strength profiles based on h
 Yeah,
 
 [00:05:46] Norm:  
-and how it's grabbing
+And how it's grabbing
 
 [00:05:47] Will:  
-and like. How rigid the thing is like this versus an aluminum can. The aluminum can it's going to grab it and it'll crush it.
+And like. How rigid the thing is like this versus an aluminum can. The aluminum can it's going to grab it and it'll crush it.
 
 [00:05:52] Adam:  
 Well, and this that's part of the estimation process. And then talked he showed some of the items that just can't be picked up, like a washer.
@@ -233,7 +233,7 @@ Well, and this that's part of the estimation process. And then talked he showed 
 Oh, yeah, I can see that
 
 [00:06:02] Norm:  
-because it's so flat.
+Because it's so flat.
 
 [00:06:03] Adam:  
 It's so flat. You so there's two ways they can pick it up with a grasp or they can pick it up with a suction cup.
@@ -242,7 +242,7 @@ It's so flat. You so there's two ways they can pick it up with a grasp or they c
 Yeah,
 
 [00:06:03] Adam:  
-and both work great. But like a washer, neither
+And both work great. But like a washer, neither
 
 [00:06:11] Will:  
 It's invisible. Yeah,
@@ -293,7 +293,7 @@ Can but robots? But turns out, you know what, Adam? You don't have to pay the ro
 There was also a couple of amazing talks about gravitational wave detection, both using LIGO and also using pulsars,
 
 [00:07:27] Will:  
-the newest form of astronomy.
+The newest form of astronomy.
 
 [00:07:30] Adam:  
 Yeah.
@@ -314,7 +314,7 @@ Yes, that's him. No, no, no, not that's a different one. No, he launched. But wh
 Yeah, yeah.
 
 [00:08:56] Adam:  
-polished dome that that that flashes as it flies across, and he pissed off astronomers all over the world.
+Polished dome that that that flashes as it flies across, and he pissed off astronomers all over the world.
 
 [00:09:09] Will:  
 Oh yeah, because I'm sure it's messing up their plates.
@@ -371,7 +371,7 @@ Wow.
 In like a day, he can 3D print one in a day,
 
 [00:10:37] Will:  
-and he can get small things to orbit. That's bonkers.
+And he can get small things to orbit. That's bonkers.
 
 [00:10:40] Adam:  
 Yeah. Yeah. No, it's totally amazing. And again, like this was the kind of conversations you were having every 30 minutes.
@@ -383,7 +383,7 @@ That's invigorating.
 Yeah. No, it was,
 
 [00:10:49] Norm:  
-and also incredibly daunting. Well, it's the smartest people in the world.
+And also incredibly daunting. Well, it's the smartest people in the world.
 
 [00:10:53] Adam:  
 On the last night, Tuesday night, I'm like sitting there talking about what perfect happiness really is, and I look down at one of the people I'm talking to, and it's Stephen Wolfram. Again.
@@ -437,7 +437,7 @@ Oh, that's super cool.
 Yeah,
 
 [00:12:38] Will:  
-it sounds really fun.
+It sounds really fun.
 
 [00:12:40] Adam:  
 It was intimate. It was super egalitarian.
@@ -473,13 +473,13 @@ I mean, you look at what's come out of commercial space exploration exploitation
 Yeah,
 
 [00:14:06] Will:  
-and I mean the same thing happened with VR. The same thing happened with drones. Like, there is all these places that having people come from outside the core areas has done interesting things.
+And I mean the same thing happened with VR. The same thing happened with drones. Like, there is all these places that having people come from outside the core areas has done interesting things.
 
 [00:14:26] Adam:  
 It was totally inspiring. I came out
 
 [00:14:26] Unknown speaker:  
-very cool.
+Very cool.
 
 [00:14:26] Adam:  
 Came out super inspired. It was fabulous.
@@ -488,7 +488,7 @@ Came out super inspired. It was fabulous.
 Speaking of astrophysicists, we would be remiss if we did not acknowledge the passing of Stephen Hawking. I don't think we talked about on
 
 [00:14:40] Adam:  
-such a great, such a not just a great mind in the field of astrophysics and his incredible Nobel Prize winning work, but also in the way he was with the world. You know the way he impacted the world, the way he purposefully impacted the world.
+Such a great, such a not just a great mind in the field of astrophysics and his incredible Nobel Prize winning work, but also in the way he was with the world. You know the way he impacted the world, the way he purposefully impacted the world.
 
 [00:14:57] Will:  
 There were two books that I read when I was in middle school that made a massive impact and shaped the person I became. One of them was Hitchhiker's Guide to the Galaxy, which we've talked about here in the past. The other was A Brief History of Time, and the fact that Stephen Hawking, who was the great mind of our time. Took time to write a book for normals to understand to explain the basics of his work,
@@ -512,7 +512,7 @@ And if you want, yeah, seriously, if you haven't read A Brief History of Time, i
 Both of those both that book and the follow up, which I can't I can never
 
 [00:15:36] Norm:  
-universe in a nutshell.
+Universe in a nutshell.
 
 [00:15:37] Will:  
 Thanks, Norm. Yeah, are eminently worth your time if you're curious.
@@ -530,7 +530,7 @@ Well, I'm young enough that that's the one. I grew up with.
 Yeah,
 
 [00:15:44] Adam:  
-will this go up on Tuesday?
+Will this go up on Tuesday?
 
 [00:15:46] Norm:  
 No, it's going to go up soon. This is that we're late on this podcast.
@@ -560,13 +560,13 @@ Yeah, and they're not just you want to take all my guns. No, I don't.
 Yeah, I mean, it's well, it's I mean, the work that they're doing is empowering other people that have been doing this for a longer time too. Like if you look at the number of people showing up to Moms Demand Chapter meetings around the country, like there's something happening
 
 [00:16:35] Adam:  
-exactly.
+Exactly.
 
 [00:16:35] Will:  
 And we're even starting to see legislative small at this point legislative victories, but there are legislative victories happening, which is exciting. So
 
 [00:16:56] Adam:  
-totally, yeah, totally. So I just wanted to get that out there.
+Totally, yeah, totally. So I just wanted to get that out there.
 
 [00:16:59] Norm:  
 Oh, absolutely. One thing that also happened since we recorded last episode was the release of a film that premiered at South by Southwest, I believe, last year. Muppet Guys. Talking.
@@ -581,10 +581,10 @@ Now I saw you posted on Twitter that the folks involved in it, Frank Oz who dire
 They did a they did their own premiere because they released the film at MuppetGuysTalking dot com, which is where you can go get it right now,
 
 [00:17:28] Will:  
-just on the website,
+Just on the website,
 
 [00:17:29] Adam:  
-on the website. And as part of the release, the night before, they had a red carpet event, and it was on Zoom. I think it was on Zoom.
+On the website. And as part of the release, the night before, they had a red carpet event, and it was on Zoom. I think it was on Zoom.
 
 [00:17:29] Norm:  
 Yeah.
@@ -668,7 +668,7 @@ And that was a the repeated refrain of this film was what a magical. Human Henso
 And the other thing, like I really encourage everybody who thinks, oh, you need a lot of money to go do something or go build something, to watch that first season of the Muppet Show. You can get the DVD for like $7 on Amazon, and the production, like the show, is there, right? The show is as you remember it from your childhood, but the production value on that first season could have been done in most midwestern basements. With
 
 [00:21:53] Adam:  
-except, I will tell you, it was still a super expensive show even in that first season.
+Except, I will tell you, it was still a super expensive show even in that first season.
 
 [00:21:57] Will:  
 I know it was especially for the time.
@@ -677,7 +677,7 @@ I know it was especially for the time.
 Yeah,
 
 [00:21:57] Will:  
-but if you look at what like the technological advances that we have now versus we had then the TV monitoring rigs that they used to do the puppeteering were phenomenally expensive back then. But the sets were tiny, like they're small sets.
+But if you look at what like the technological advances that we have now versus we had then the TV monitoring rigs that they used to do the puppeteering were phenomenally expensive back then. But the sets were tiny, like they're small sets.
 
 [00:22:12] Adam:  
 Really?
@@ -719,7 +719,7 @@ We have enough.
 I mean,
 
 [00:23:05] Norm:  
-enough buckets here.
+Enough buckets here.
 
 [00:23:06] Will:  
 Look, I think it would be an instructive process.
@@ -731,7 +731,7 @@ I think you're totally right, but really the trick would maybe to bring
 You need to bring somebody in,
 
 [00:23:15] Adam:  
-call up somebody who knew to help coach us through this.
+Call up somebody who knew to help coach us through this.
 
 [00:23:18] Will:  
 Oh, I think you need. I think you need guidance. I think we definitely need guidance.
@@ -746,16 +746,16 @@ Well, we released two one day builds. I don't know if we want to talk about thos
 I love
 
 [00:23:27] Norm:  
-incredibly popular
+Incredibly popular
 
 [00:23:28] Adam:  
-the one day build of my lamps.
+The one day build of my lamps.
 
 [00:23:30] Norm:  
 Yes, which I got this past week.
 
 [00:23:31] Adam:  
-a Twitter stream of epic proportions of a million different versions of the same thing. I love and not not inspired by my build. Clearly, everyone's building this exactly.
+A Twitter stream of epic proportions of a million different versions of the same thing. I love and not not inspired by my build. Clearly, everyone's building this exactly.
 
 [00:23:40] Norm:  
 Everyone has the problem of in their workbench, in their own workspace, wherever it's in your shop or in your garage or at your desk, needing better lighting.
@@ -779,16 +779,16 @@ Oh, you didn't? You showed me these last time. Yeah, yeah, yeah.
 And honestly, they've changed my life. I have been working on a Jason Eaton kit. That I got recently, which we will
 
 [00:24:13] Norm:  
-at some point
+At some point
 
 [00:24:13] Adam:  
-do some building. I will probably end up featuring it as a paint job,
+Do some building. I will probably end up featuring it as a paint job,
 
 [00:24:17] Norm:  
 Yeah,
 
 [00:24:18] Adam:  
-because it's super involved. But the light, those lights have been completely critical for this work.
+Because it's super involved. But the light, those lights have been completely critical for this work.
 
 [00:24:23] Will:  
 One of the things I did a few years ago that was incredibly good was I got a bus USB bus powered LED light strip that's exactly the length that I could cut to be the length of underneath my monitor.
@@ -797,7 +797,7 @@ One of the things I did a few years ago that was incredibly good was I got a bus
 Right,
 
 [00:24:34] Will:  
-my monitor is on an arm.
+My monitor is on an arm.
 
 [00:24:35] Adam:  
 Oh, nice!
@@ -827,16 +827,16 @@ Color temp too. But so I saw the comments after I just saw when there was about 
 Yep.
 
 [00:25:13] Adam:  
-and it's not an expensive problem to solve.
+And it's not an expensive problem to solve.
 
 [00:25:15] Norm:  
 And if you want the full armature, you can get the Loc-Line and armature wire, or you can just put it on like
 
 [00:25:20] Adam:  
-put someone put one on that on a microphone,
+Put someone put one on that on a microphone,
 
 [00:25:22] Norm:  
-a mic stand, yeah, and then put it on a ball head. And
+A mic stand, yeah, and then put it on a ball head. And
 
 [00:25:24] Adam:  
 I guarantee you, in every dumpster full of stuff out of an apartment that you've ever driven past, there is one of these arms.
@@ -851,13 +851,13 @@ Exactly.
 And then there is also the week before we published a one day build, which was a collaboration with Bill Doran making the gauntlets your Nazgul gauntlets, which are on your pool table, but then patterning those and making them out of foam,
 
 [00:25:57] Adam:  
-which and they look so badass.
+Which and they look so badass.
 
 [00:25:59] Will:  
 He's so good with foam;
 
 [00:26:00] Adam:  
-you can't even believe how good it looks. And then there is all these folks trying it in. Other materials like Sintra and Worbla and other things.
+You can't even believe how good it looks. And then there is all these folks trying it in. Other materials like Sintra and Worbla and other things.
 
 [00:26:09] Norm:  
 The patterns are free. There, you can find them on our site or on Bill's video. But you can download them, and if you have a laser cutter or you have some any type of cutter, you can just.
@@ -905,7 +905,7 @@ So Eames.
 It is. I don't. Let's not go that far. That's that's
 
 [00:27:01] Norm:  
-powers of ten.
+Powers of ten.
 
 [00:27:02] Will:  
 Bit much. Yeah. I mean, I did say powers of ten, which I guess brings it on, but it's very good.
@@ -968,7 +968,7 @@ No, we're not. Look, we've sold literally hundreds of copies of the Foo Show. We
 No, no,
 
 [00:28:28] Will:  
-not yet. No, no. We're mostly making cartoons.
+Not yet. No, no. We're mostly making cartoons.
 
 [00:28:30] Adam:  
 I've been listening to Lovett or Leave It, and I love their little theme song.
@@ -989,7 +989,7 @@ Yeah, and I'll be down in L.A. for WonderCon in Anaheim. So if
 You're heading down there tonight,
 
 [00:29:04] Norm:  
-tomorrow morning.
+Tomorrow morning.
 
 [00:29:04] Adam:  
 Wow.
@@ -1010,7 +1010,7 @@ Oh yeah, I have to talk to you after this about looking for some things for me t
 Oh okay,
 
 [00:29:20] Will:  
-all right, very mysterious.
+All right, very mysterious.
 
 [00:29:20] Norm:  
 We're going to take it offline then, and we'll see you next week. Thanks for listening.

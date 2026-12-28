@@ -137,7 +137,7 @@ You need to go back to Twitter and look through the whole... The whole history o
 Exactly. It's
 
 [00:06:36] Will:  
-that's so cool.
+That's so cool.
 
 [00:06:38] Adam:  
 Yeah.
@@ -263,7 +263,7 @@ Well, specifically with Justice League and speaking about aggregates obviously R
 Oh boy
 
 [00:15:29] Norm:  
-with like a web show they were debuting last night.
+With like a web show they were debuting last night.
 
 [00:15:33] Will:  
 Ooh, how'd that go for Justice League? It's pretty good, right?
@@ -308,7 +308,7 @@ That's awesome.
 Yeah,
 
 [00:17:43] Will:  
-so cool.
+So cool.
 
 [00:17:45] Norm:  
 And I believe people have they've put up the first act of the show on their Facebook page, MythBusters Facebook page. So if you don't have Science Channel, you can still watch a good chunk of that show online.
@@ -323,7 +323,7 @@ The future, guys! I got fiber into the house. It's so fast. It's so good. Oh my 
 It's amazing. Yeah,
 
 [00:18:11] Will:  
-everything uploads really fast. Downloads really fast.
+Everything uploads really fast. Downloads really fast.
 
 [00:18:15] Norm:  
 I know we'll talk about the Hulk next week, but, I mean, not the Hulk, the Thor Ragnarok next week. But another movie that is coming out next week that I did get this chance to see, and you saw this already, Adam, is Coco. I saw Coco this past weekend.
@@ -467,7 +467,7 @@ The puppets are disassembled but they are diagrams, and the apparatus that the p
 Cool,
 
 [00:26:22] Norm:  
-totally worth visiting. The other thing I want to give a shout out to that's on the site this week is our final video from Adam. Your visit to the Blade Runner set, where you were honorary stuntmen in the second biggest water tank in Europe. It's a it was truly astounding to see those waves crash into you.
+Totally worth visiting. The other thing I want to give a shout out to that's on the site this week is our final video from Adam. Your visit to the Blade Runner set, where you were honorary stuntmen in the second biggest water tank in Europe. It's a it was truly astounding to see those waves crash into you.
 
 [00:26:41] Adam:  
 It really was. 1 million gallons, and the dive crew for Blade Runner was super awesome, super professional. They were fabulous about putting me in their rig and letting me receive the full force of it afterwards. They gave me a dive crew T shirt. They made me an honorary member of their crew. They just they welcomed me like family.

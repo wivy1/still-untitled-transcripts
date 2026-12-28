@@ -14,7 +14,7 @@ I'm Adam.
 And I'm Norm. It's
 
 [00:00:46] Will:  
-really hard to say that it turns out. How many times? This is the first time we've had to take like four shots at it in two, five years.
+Really hard to say that it turns out. How many times? This is the first time we've had to take like four shots at it in two, five years.
 
 [00:00:52] Adam:  
 It’s the first time you’ve ever had to take more than one.
@@ -56,7 +56,7 @@ No she left her phone in a car yesterday.
 Uh-oh,
 
 [00:01:16] Adam:  
-and is still waiting to get it back.
+And is still waiting to get it back.
 
 [00:01:24] Will:  
 Like a Lyft,
@@ -71,10 +71,10 @@ Great. Do you have a phone, a landline here?
 No, I actually I do have a landline here. Oh, I do. I was
 
 [00:01:44] Will:  
-gonna say this might be the last landline I know of. You
+Gonna say this might be the last landline I know of. You
 
 [00:01:46] Norm:  
-need landlines sometimes for security.
+Need landlines sometimes for security.
 
 [00:01:47] Adam:  
 Here’s the best part about the landline here: it rings every now and then, and I have no idea why.
@@ -98,7 +98,7 @@ So, but it is weird. So this happened last night, and I was having dinner with T
 Well, let's see. Have you guys had a shoot lately where you don't have cell service? Like Norm, you went to the Arctic a year before. Well,
 
 [00:02:24] Adam:  
-not having service is different than not having the phone to me.
+Not having service is different than not having the phone to me.
 
 [00:02:24] Will:  
 That's true.
@@ -140,16 +140,16 @@ I would think that this is the space where you would feel happy, even without yo
 So you're absolutely right. We're going to get started. Silicon Valley Comic Con is coming up this weekend. We are furiously in the cave with a special guest working on some stuff for this weekend, and it's a great, it's a very fun build. And you're absolutely correct. The moment we get started working, I'm going to forget. I almost never pull out my phone while working in the shop,
 
 [00:04:01] Will:  
-unless you're like taking a picture or looking something up specific that you need. Yeah,
+Unless you're like taking a picture or looking something up specific that you need. Yeah,
 
 [00:04:04] Adam:  
-and like that, the surfing of the web. Almost doesn't happen for me here in the shop because that play this space just doesn't engender that anymore.
+And like that, the surfing of the web. Almost doesn't happen for me here in the shop because that play this space just doesn't engender that anymore.
 
 [00:04:16] Will:  
 There's better stuff to do in this space,
 
 [00:04:17] Adam:  
-so it's like years ago. I worked for a machine artist in San Francisco named Chico MacMurtrie of Amorphic Robot Works, and he's now in Red Hook, Brooklyn. But I was in his assistant for about a year and a half in the very early '90s, and Chico lived in a space down in Hunters Point, a building that I eventually lived in for a couple years. But Chico's shop was, if you think this is like a kind of a cave, Chico's was like this, except it was all robots and machine art and greasy hydraulic cylinders and stuff just filling this room, this giant room, like 3,000 square feet, 2,000 square feet. And Chico's place, I stayed there for a few weeks while he was in Czechoslovakia on an art tour, and I stayed in his shop. And his shop had the most amazing effect on me in that that shop required you to either be working on something or leave.
+So it's like years ago. I worked for a machine artist in San Francisco named Chico MacMurtrie of Amorphic Robot Works, and he's now in Red Hook, Brooklyn. But I was in his assistant for about a year and a half in the very early '90s, and Chico lived in a space down in Hunters Point, a building that I eventually lived in for a couple years. But Chico's shop was, if you think this is like a kind of a cave, Chico's was like this, except it was all robots and machine art and greasy hydraulic cylinders and stuff just filling this room, this giant room, like 3,000 square feet, 2,000 square feet. And Chico's place, I stayed there for a few weeks while he was in Czechoslovakia on an art tour, and I stayed in his shop. And his shop had the most amazing effect on me in that that shop required you to either be working on something or leave.
 
 [00:05:11] Will:  
 Like there’s no idle space. There’s no couch?
@@ -287,7 +287,7 @@ What's the longest you've been without your phone slash internet?
 Oh wow! In the in recent times,
 
 [00:09:04] Norm:  
-like past couple years, a week.
+Like past couple years, a week.
 
 [00:09:08] Adam:  
 Good God, no! I don't even think it's more. Frankly, I'm not even sure it's more than two hours.
@@ -299,7 +299,7 @@ Yeah, sometimes, like if I go to the bathroom and I'm like, " Oh man, I left my 
 This is the bathroom is some of my highest quality phone time. I
 
 [00:09:21] Will:  
-know that's what I'm saying is I missed a real opportunity. I'm like, I got to get this over and done with.
+Know that's what I'm saying is I missed a real opportunity. I'm like, I got to get this over and done with.
 
 [00:09:25] Norm:  
 I bet Google knows exactly where in your house your bathroom is.
@@ -338,7 +338,7 @@ Then the game gets bad, but it's like it's an interesting like now in the inform
 I was like, oh, I want to look something up. Let me go. Oh, it's not my phone. While we're
 
 [00:10:09] Will:  
-talking about this. Profound sense of loss, Adam.
+Talking about this. Profound sense of loss, Adam.
 
 [00:10:13] Norm:  
 It's like I see people say, " Oh, the worst thing you can do is like you're on Twitter, you're reading something, and then you reach your hand to the back of your pocket to pick up your phone to check something."
@@ -350,7 +350,7 @@ Yeah,
 It’s already in your hand.
 
 [00:10:22] Will:  
-it's the modern equivalent of like my glasses on my forehead.
+It's the modern equivalent of like my glasses on my forehead.
 
 [00:10:25] Adam:  
 The spectacles, testicles, watch, wallet.
@@ -407,7 +407,7 @@ Here's that last, this last moment you guys had together as a group. Yeah, you s
 All right, so
 
 [00:11:42] Will:  
-what's going on, guys?
+What's going on, guys?
 
 [00:11:43] Adam:  
 I wanted to change topics just for a second. This is going up today.
@@ -422,7 +422,7 @@ Okay. So this is today is Wednesday. Am I right?
 Yes, it is. That
 
 [00:11:49] Will:  
-seems right. Yeah.
+Seems right. Yeah.
 
 [00:11:49] Adam:  
 I just I wanted to announce that tomorrow night at 7 p.m. at the piano fight in the Tenderloin, I'll be participating in Rebecca Watson's Quiz-o-Tron.
@@ -434,7 +434,7 @@ Piano fight is a great venue for Quiz-o-Tron.
 I have not been there, and Rebecca, just one of my favorite humans, and every single time she's invited me to do Quiz-o-Tron, I have not been able to do it, and this time she invited me a couple weeks ago, and Frankly, I looked at my calendar and was like, " Oh, I can do it." And then something shiny distracted me, and I forgot to respond. So this last night, she texted me, " I can take a hint," and I was like, " Oh, no, no, no, no, I can do it." Oh,
 
 [00:12:28] Norm:  
-surprise guest!
+Surprise guest!
 
 [00:12:29] Will:  
 So we should explain what Quiz-o-Tron is.
@@ -470,7 +470,7 @@ This is like the British talk show. What's my word?
 Kind of. Yeah. Yeah. It's similar, kind of similar. So, like for example, one of the I expect there will be the last time I did there were a lot of Trump shots because it was right after
 
 [00:13:06] Adam:  
-shocking.
+Shocking.
 
 [00:13:07] Will:  
 I mean, it doesn't matter. It was like sometime between now and 2015. But yeah, like. Just think about science in the news. You all, I think you also have to tell which story is real and which one's fake.
@@ -500,7 +500,7 @@ Really.
 And it's just like I mean they are they could not be going for it more. But yeah, it's
 
 [00:13:57] Norm:  
-good writing.
+Good writing.
 
 [00:13:58] Will:  
 It's very good writing right now. It's a good time for good writing.
@@ -539,13 +539,13 @@ Oh, you did!
 I did the
 
 [00:14:19] Will:  
-original one, the one from MythBusters.
+Original one, the one from MythBusters.
 
 [00:14:21] Adam:  
 What's that? The
 
 [00:14:22] Will:  
-one that was on MythBusters all those times?
+One that was on MythBusters all those times?
 
 [00:14:22] Adam:  
 Yeah,
@@ -554,19 +554,19 @@ Yeah,
 Yeah, cool. Tangent. Speaking of those vehicles, this past weekend we went on a film shoot. Adam,
 
 [00:14:24] Adam:  
-we did.
+We did.
 
 [00:14:24] Norm:  
 We were in Southern California, and we're not going to talk about specifics of what we shot, but something that happened.
 
 [00:14:34] Adam:  
-not going to talk about what we shot because you will see it on Tested later.
+Not going to talk about what we shot because you will see it on Tested later.
 
 [00:14:37] Norm:  
 You will absolutely,
 
 [00:14:37] Adam:  
-and it will be awesome. And we don't want to,
+And it will be awesome. And we don't want to,
 
 [00:14:39] Norm:  
 Yes, yeah, spoil it right now. But it was a lot of downtime. We were in the desert, and during that downtime, almost everyone learned a little bit of riding the Onewheel.
@@ -575,10 +575,10 @@ Yes, yeah, spoil it right now. But it was a lot of downtime. We were in the dese
 Yeah, I brought my Onewheel, and Margie,
 
 [00:14:51] Norm:  
-who helps on Tested,
+Who helps on Tested,
 
 [00:14:56] Adam:  
-also brought her Onewheel, and yeah, we were riding them all over the place.
+Also brought her Onewheel, and yeah, we were riding them all over the place.
 
 [00:15:00] Norm:  
 Everyone had a chance to ride around the Onewheel and
@@ -593,7 +593,7 @@ No,
 Well,
 
 [00:15:05] Adam:  
-did you?
+Did you?
 
 [00:15:06] Norm:  
 There were two people who may have done a race
@@ -602,7 +602,7 @@ There were two people who may have done a race
 Oh.
 
 [00:15:09] Norm:  
-off in the distance.
+Off in the distance.
 
 [00:15:10] Adam:  
 Okay,
@@ -623,13 +623,13 @@ Yeah.
 To getting around on a big on a set on location,
 
 [00:15:22] Adam:  
-going to check a camera 500 feet away,
+Going to check a camera 500 feet away,
 
 [00:15:24] Norm:  
 Yeah. collecting GoPros. It
 
 [00:15:26] Adam:  
-turns out Gunther is really good at riding it.
+Turns out Gunther is really good at riding it.
 
 [00:15:27] Norm:  
 Yes, yeah.
@@ -641,10 +641,10 @@ I mean, I have to imagine,
 Joey and Gunther, yeah.
 
 [00:15:29] Will:  
-like having some sort of wheeled transport, whether it's a bicycle or a scooter or an electric thing or whatever, has to be incredibly useful when you're like out in the salt flats doing, yeah,
+Like having some sort of wheeled transport, whether it's a bicycle or a scooter or an electric thing or whatever, has to be incredibly useful when you're like out in the salt flats doing, yeah,
 
 [00:15:40] Adam:  
-and it's also look being out doing production is both exciting and boring, right? There's a lot of downtime while you're waiting on cameras to be set up or cars to cool down and things like that, and having something like that to kind of move around. I got I gave myself some new skills of turning in very very tight radii, like less than a few inches.
+And it's also look being out doing production is both exciting and boring, right? There's a lot of downtime while you're waiting on cameras to be set up or cars to cool down and things like that, and having something like that to kind of move around. I got I gave myself some new skills of turning in very very tight radii, like less than a few inches.
 
 [00:16:02] Will:  
 Did you get your guest on the Onewheel?
@@ -716,10 +716,10 @@ That's so cool. I got to take a picture of this.
 Yeah, the eyes moving is really messed up. Honestly, you should take a little video
 
 [00:17:46] Norm:  
-and then
+And then
 
 [00:17:47] Adam:  
-post it as a gif.
+Post it as a gif.
 
 [00:17:48] Norm:  
 Yeah, yeah, yeah.
@@ -779,7 +779,7 @@ I later went and saw it probably in '93 '94 at the Castro.
 Okay,
 
 [00:19:23] Adam:  
-and that was.
+And that was.
 
 [00:19:25] Will:  
 I mean, it's
@@ -800,13 +800,13 @@ They hadn't invented motion control yet.
 They hadn't invented it yet. Yeah, we were still years from the first Dykstra Flex, and. Oh,
 
 [00:20:00] Will:  
-what's a Dykstra Flex?
+What's a Dykstra Flex?
 
 [00:20:01] Adam:  
 That was John. I believe that's the first motion control camera that John Dykstra built for Lucasfilm
 
 [00:20:08] Unknown speaker (Adam then Will or Will or Adam then unknown speaker):  
-for Star Wars.
+For Star Wars.
 
 [00:20:08] Will:  
 Okay.
@@ -827,7 +827,7 @@ Well, and it used images from one of the space probes, probably from Pioneer, ri
 I can’t remember.
 
 [00:20:32] Will:  
-for the Jupiter shots and all that stuff.
+For the Jupiter shots and all that stuff.
 
 [00:20:39] Adam:  
 I actually don’t remember. I don’t know. This is not something. I do.
@@ -839,10 +839,10 @@ I'll look that up on my pocket internet device and just decide.
 But the internet fervor over the 50th anniversary has yielded a brand new not conspiracy theory, but idea.
 
 [00:20:51] Norm:  
-interpretation
+Interpretation
 
 [00:20:52] Adam:  
-about the theme of 2001 being all about food.
+About the theme of 2001 being all about food.
 
 [00:20:52] Norm:  
 What
@@ -863,13 +863,13 @@ I mean, the ham sandwich does come into play.
 The ham sandwiches that Floyd Heywood Floyd eats with his crew on the way to Tycho. Yes, it’s true. And. by the way, I love the fact that on the moon in the future, they like. Well, we called Tycho base, but we've just got the machine. Like,
 
 [00:21:28] Will:  
-like, look! If you look at, it's fascinating to look at like late '60s science fiction, including 2001, the Charlton Heston trio with Planet of the Apes and Omega Man and Soylent Green, and see which of the tiny bits of these films they got right, right? Like, there's they're real close on a lot of stuff, but just you know, the AT and T video phone terminal in the airport,
+Like, look! If you look at, it's fascinating to look at like late '60s science fiction, including 2001, the Charlton Heston trio with Planet of the Apes and Omega Man and Soylent Green, and see which of the tiny bits of these films they got right, right? Like, there's they're real close on a lot of stuff, but just you know, the AT and T video phone terminal in the airport,
 
 [00:21:28] Adam:  
 Yeah,
 
 [00:21:28] Will:  
-you're like you're a solid 80% of the way there, guys.
+You're like you're a solid 80% of the way there, guys.
 
 [00:21:57] Adam:  
 There's also the fact that all the beautiful flat screen computer screens in 2001 also have these big push buttons next to them.
@@ -878,7 +878,7 @@ There's also the fact that all the beautiful flat screen computer screens in 200
 Yeah,
 
 [00:21:57] Adam:  
-just they didn't realize that you could have windows within windows. All the displays were primary displays with no secondary sub displays. Let's see what else. I love the iPads on the table, but so
+Just they didn't realize that you could have windows within windows. All the displays were primary displays with no secondary sub displays. Let's see what else. I love the iPads on the table, but so
 
 [00:22:16] Norm:  
 FaceTime and video calls.
@@ -896,13 +896,13 @@ Oh no! So when the antenna breaks. And they put the antenna on the table. You ac
 Oh,
 
 [00:22:34] Adam:  
-on the computer screen, like in high con,
+On the computer screen, like in high con,
 
 [00:22:37] Norm:  
 Sure,
 
 [00:22:37] Adam:  
-high contrast. And IBM had told Kubrick's people that this would be possible. We'll be able to make an object in 3D in the computer, but they couldn't quite do it yet. So that wireframe graphic on that computer screen, and the computer screen, by the way, is a 16 millimeter projector on a loop projecting at a back rear projection screen. That wireframe is a model of the antenna built in wire.
+High contrast. And IBM had told Kubrick's people that this would be possible. We'll be able to make an object in 3D in the computer, but they couldn't quite do it yet. So that wireframe graphic on that computer screen, and the computer screen, by the way, is a 16 millimeter projector on a loop projecting at a back rear projection screen. That wireframe is a model of the antenna built in wire.
 
 [00:23:03] Will:  
 Oh my god, you've got to be kidding me! It’s an actual wire?
@@ -926,7 +926,7 @@ I love the analog solution to the digital.
 But they visualized. They had an idea of what it should look like,
 
 [00:23:28] Adam:  
-and they replicated it.
+And they replicated it.
 
 [00:23:29] Norm:  
 That's pretty amazing.
@@ -950,10 +950,10 @@ It really is the makeup, the characters, the fact that that's all shot on a soun
 I mean, so it's been. I probably don't need to watch 2000. I'm probably actually now that we talk about, I'm probably going to watch 2001 tonight. But like the scenes that stick with me are Dawn of Man, the Pan Am, the trans, the circular walk, which is an unbelievable effect sequence that they did in the '60s. I mean,
 
 [00:24:40] Adam:  
-it's crazy,
+It's crazy,
 
 [00:24:40] Will:  
-holy hell!
+Holy hell!
 
 [00:24:42] Adam:  
 And then the more you know about how they did it, the more crazy it gets, right?
@@ -962,16 +962,16 @@ And then the more you know about how they did it, the more crazy it gets, right?
 Well, and then the last one is the. I mean, there's actually way more than this, but the pod bay doors scene when they're or not the pod bay doors, when they're sitting in the when the pod and talking to each other and Hal's reading their lips and you're like the way that's shot and like
 
 [00:25:01] Adam:  
-the way it's communicated,
+The way it's communicated,
 
 [00:25:02] Will:  
-you're like, oh right, the computer knows what they're saying and they're completely fucked now. So, yeah,
+You're like, oh right, the computer knows what they're saying and they're completely fucked now. So, yeah,
 
 [00:25:07] Adam:  
 I also really love. I also really love the sound of Bowman's breathing and while Hal is singing,
 
 [00:25:15] Will:  
-where’s like when you put your helmet on me and you’re like, just let me. I want to show you something. And you put your 2001 helmet on me. He’s like. They recorded the sound from inside the helmet. This is the best thing.
+Where’s like when you put your helmet on me and you’re like, just let me. I want to show you something. And you put your 2001 helmet on me. He’s like. They recorded the sound from inside the helmet. This is the best thing.
 
 [00:25:25] Adam:  
 So this is one of the artifacts of prop replication that is the most esoteric and the most rewarding. Is when Mike Scott sent me his make construction of the 2001 helmet, and I put it on. The sound of my breathing reminded me of something, and it took me a minute to realize. Oh my god! The whole section of the film where all you hear is Bowman's breathing.
@@ -1001,7 +1001,7 @@ Yeah, yeah, exactly. They were working together. I forget the book is on Mar Jup
 It's on Jupiter,
 
 [00:26:34] Will:  
-so the movie's on Jupiter and the book is on Saturn. So the book they flip flop Europa and Titan basically. It's a it's like the story of how it how the movie is made is exceptional as well because it was kind of a first of a kind collaboration between like one of the greats of the golden age of science fiction and Stanley Kubrick man
+So the movie's on Jupiter and the book is on Saturn. So the book they flip flop Europa and Titan basically. It's a it's like the story of how it how the movie is made is exceptional as well because it was kind of a first of a kind collaboration between like one of the greats of the golden age of science fiction and Stanley Kubrick man
 
 [00:26:34] Adam:  
 I know
@@ -1010,7 +1010,7 @@ I know
 He did a genre like people didn't do genre films like serious directors didn't do genre films like that so it's a fascinating film
 
 [00:27:04] Adam:  
-so if you have not seen it on the big screen all of us exhort you to find a big screen near you where it is likely to be playing and this whole 50th anniversary thing is about to get really cool. Because we're only a year away from the 50th anniversary of the Apollo Moon.
+So if you have not seen it on the big screen all of us exhort you to find a big screen near you where it is likely to be playing and this whole 50th anniversary thing is about to get really cool. Because we're only a year away from the 50th anniversary of the Apollo Moon.
 
 [00:27:20] Will:  
 What was I say? Today was actually the 50th anniversary of Apollo 6, which was the last unmanned test flight of the Apollo capsule.
@@ -1022,7 +1022,7 @@ Very cool.
 So yeah, it's coming. And just to be clear I'm going to give you some grief. Like, I do you guys think 2001's like? I It's hard to watch for me now. What
 
 [00:27:42] Norm:  
-part of it's hard to watch?
+Part of it's hard to watch?
 
 [00:27:43] Will:  
 It's very slow. Like
@@ -1046,7 +1046,7 @@ Yeah.
 It is in many ways. It this is a slow tone poem of a piece about space and death and mortality and
 
 [00:28:01] Will:  
-it's very deliberate and it's like just pay attention to what's going on in the shots. There's a lot of places where there's not a lot of exposition and it's just a really gorgeous sequence. It's like six minutes long in the middle of the film.
+It's very deliberate and it's like just pay attention to what's going on in the shots. There's a lot of places where there's not a lot of exposition and it's just a really gorgeous sequence. It's like six minutes long in the middle of the film.
 
 [00:28:14] Adam:  
 So I have a whole library of books on 2001, as having been obsessed with it for years. And one of them is this old paperback that goes into all these news articles about it, and it sort of it felt like one of those things they rushed out when the film because I remember like visiting going to New York with my dad in the early '70s, and 2001 was always playing in some theater. It played for years.
@@ -1061,7 +1061,7 @@ It's true. Like a movie like Jaws would stick around in theaters for 6 to 10 mon
 the book,
 
 [00:28:49] Norm:  
-the paperback book.
+The paperback book.
 
 [00:28:50] Will:  
 Thank you.
@@ -1106,7 +1106,7 @@ I mean, yeah, sounds good. We should go. I'll go and watch 2010. 2001. Sorry,
 Oh, really? I've never seen it
 
 [00:30:26] Adam:  
-with Bob Balaban as Dr. Chandra. You get to find out. Oh, 2010 is wonderful.
+With Bob Balaban as Dr. Chandra. You get to find out. Oh, 2010 is wonderful.
 
 [00:30:31] Will:  
 It's a much more conventional '80s science fiction movie.
@@ -1163,7 +1163,7 @@ I learned yesterday. This is a bit of a tangent, but talking about authorial int
 Oh,
 
 [00:31:23] Will:  
-have either of you listened to it yet?
+Have either of you listened to it yet?
 
 [00:31:24] Adam:  
 No,
@@ -1196,7 +1196,7 @@ He should record those in binaural audio, so it sounds like he's sitting next to
 Oh, it would be nice if he just
 
 [00:31:58] Norm:  
-sat there. as opposed to in your head. Yeah,
+Sat there. as opposed to in your head. Yeah,
 
 [00:31:58] Will:  
 Yeah,
@@ -1211,7 +1211,7 @@ Every now and then,
 This is me and my buddy Rian watching this movie.
 
 [00:32:03] Adam:  
-every now and then. You should lean into your binaural ear, and Rian will go. This guy was an asshole.
+Every now and then. You should lean into your binaural ear, and Rian will go. This guy was an asshole.
 
 [00:32:10] Will:  
 Well, yeah,
@@ -1337,4 +1337,4 @@ I think one of us went out of order.
 Yes. Range on this is a little tight. Welcome to Still Untitled the Adam Savage [unclear: / Project]. Ah, fuck! We’re going to have
 
 [00:34:00] Adam:  
-to put all this in.
+To put all this in.

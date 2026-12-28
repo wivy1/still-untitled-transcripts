@@ -20,7 +20,7 @@ And we're Comic Con.
 We're at Comic Con,
 
 [00:01:07] Norm:  
-and our voices sound like this.
+And our voices sound like this.
 
 [00:01:10] Adam:  
 Mine every year. Every year we do this podcast on Saturday morning, and I sound like I somehow I'm a Canadian goose that learned to speak.
@@ -44,7 +44,7 @@ Yeah.
 We know you like your dance parties. We went to SyFy’s like nerd party
 
 [00:01:46] Adam:  
-with Nerd HQ and SyFy together.
+With Nerd HQ and SyFy together.
 
 [00:01:46] Norm:  
 Yes.
@@ -59,7 +59,7 @@ Zachary Levi. And fantastic venue.
 Fantastic venue. We walked in. The DJ was playing " Shut Up." Come dance with me, and we were all like ah, and we jump dancing, dancing, totally
 
 [00:02:04] Norm:  
-dancing.
+Dancing.
 
 [00:02:05] Adam:  
 Yeah, and then this band, the Plasmatics.
@@ -86,13 +86,13 @@ Let's go crazy. That's it. They did. Let's go crazy, and the guitarist nailed th
 Yeah, it was endless fun. Well,
 
 [00:03:11] Danica:  
-so that was the end of the set.
+So that was the end of the set.
 
 [00:03:13] Norm:  
 Yes, and then
 
 [00:03:14] Danica:  
-and then they went off stage.
+And then they went off stage.
 
 [00:03:16] Adam:  
 They went off stage. They came back for an encore.
@@ -113,7 +113,7 @@ Yeah, it was perfect.
 The right
 
 [00:03:38] Adam:  
-and true. I was like, I think I suggested something they could have sung. I was like, they could choose something nostalgic but awesome, like Aerosmith, and start to mess with that. No, they made a left hand turn into such awesome territory of goodwill and love.
+And true. I was like, I think I suggested something they could have sung. I was like, they could choose something nostalgic but awesome, like Aerosmith, and start to mess with that. No, they made a left hand turn into such awesome territory of goodwill and love.
 
 [00:03:56] Danica:  
 Well, I'm trying to remember what was mashed up with, but it. Started off? Did it start off there? They did. It was this dramatic start off of a whole new world.
@@ -122,16 +122,16 @@ Well, I'm trying to remember what was mashed up with, but it. Started off? Did i
 It was a whole new world
 
 [00:04:05] Danica:  
-from Aladdin.
+From Aladdin.
 
 [00:04:06] Adam:  
 Yes, with all of y'all singing along,
 
 [00:04:06] Norm:  
-of course,
+Of course,
 
 [00:04:06] Adam:  
-through the whole thing. It was so awesome.
+Through the whole thing. It was so awesome.
 
 [00:04:11] Danica:  
 It was dramatic interpretation,
@@ -152,7 +152,7 @@ I hope it turned out. It was a nice moment.
 Actually, I think I have the turn. I think I can tell you
 
 [00:04:24] Danica:  
-what it's mashed up with.
+What it's mashed up with.
 
 [00:04:25] Adam:  
 Yeah, what it was mashed up because they did because they started that with the Aladdin song for like a minute and a half.
@@ -167,13 +167,13 @@ Let's see here.
 Oh my goodness! We're watching a video of a party we went to yesterday. Hold on,
 
 [00:04:44] Adam:  
-we just have to answer the question of what they mashed up Aladdin with.
+We just have to answer the question of what they mashed up Aladdin with.
 
 [00:04:47] Danica:  
 Oh my! Oh, Gunther, Ryan, this is great. Oh, it's Sweet Child O’ Mine. Which did bring the house down?
 
 [00:04:57] Norm:  
-yes.
+Yes.
 
 [00:04:58] Danica:  
 That was a Fantastic way to end.
@@ -212,13 +212,13 @@ A single moment, but so what they had was I think it was a dozen,
 Yes,
 
 [00:05:49] Adam:  
-dozen DSLR cameras set up in a line that was about five feet wide, and you'd get in a pose, and they'd take a shot with all of them and make a gif out of it, in which the cameras seemed to be panning
+Dozen DSLR cameras set up in a line that was about five feet wide, and you'd get in a pose, and they'd take a shot with all of them and make a gif out of it, in which the cameras seemed to be panning
 
 [00:06:02] Norm:  
 Mm-hmm.
 
 [00:06:02] Adam:  
-panning, yeah,
+Panning, yeah,
 
 [00:06:03] Adam:  
 like this in front of you,
@@ -233,7 +233,7 @@ If you don't know what bullet time is, you should go to Google and look up the. 
 Yeah,
 
 [00:06:31] Adam:  
-that was a absolutely groundbreaking technique in 1999.
+That was a absolutely groundbreaking technique in 1999.
 
 [00:06:31] Danica:  
 Seven?
@@ -263,7 +263,7 @@ I'll tell you something really funny about the Bullet Time rig. Is I ended up be
 Mm.
 
 [00:07:33] Adam:  
-because it's 99. They don't have the megapixels.
+Because it's 99. They don't have the megapixels.
 
 [00:07:36] Norm:  
 Not even a DSLR. It’s an SLR.
@@ -299,13 +299,13 @@ Oh my god.
 Yeah,
 
 [00:08:09] Norm:  
-and how far we've come to almost two decades later, with people off-the-shelf cameras, you can sync them all up with desktop software. People are building these photogrammetry rigs using hundreds of cameras now.
+And how far we've come to almost two decades later, with people off-the-shelf cameras, you can sync them all up with desktop software. People are building these photogrammetry rigs using hundreds of cameras now.
 
 [00:08:21] Adam:  
 Yeah,
 
 [00:08:21] Norm:  
-it's essentially the same thing.
+It's essentially the same thing.
 
 [00:08:22] Adam:  
 Yeah, exactly.
@@ -314,13 +314,13 @@ Yeah, exactly.
 Wow,
 
 [00:08:25] Adam:  
-it's pretty amazing.
+It's pretty amazing.
 
 [00:08:26] Norm:  
 That was cool. Yeah,
 
 [00:08:27] Adam:  
-and then I guess you pointed at your watch. It was about one one. Oh yeah, it was about 1:15 when you pointed to your watch, and I went and grabbed Thing Two and his girlfriend, and we all walked back to the hotel. I figured you guys left soon after.
+And then I guess you pointed at your watch. It was about one one. Oh yeah, it was about 1:15 when you pointed to your watch, and I went and grabbed Thing Two and his girlfriend, and we all walked back to the hotel. I figured you guys left soon after.
 
 [00:08:27] Norm:  
 Oh yeah. Yeah. Five minutes. Five minutes.
@@ -356,7 +356,7 @@ He wants to dance, and he doesn't want to buck around and all he just would so l
 Yeah,
 
 [00:09:17] Adam:  
-and it's always been the best dance party. Like I have had so much fun. I have multiple times been dancing and had people tell me, " Oh, last night you were dancing in front of Doc. You were dancing right next to Doctor Who." And I was like, " Oh, cool! I thought that young English gentleman seemed like a nice guy." And last night was no exception.
+And it's always been the best dance party. Like I have had so much fun. I have multiple times been dancing and had people tell me, " Oh, last night you were dancing in front of Doc. You were dancing right next to Doctor Who." And I was like, " Oh, cool! I thought that young English gentleman seemed like a nice guy." And last night was no exception.
 
 [00:09:35] Norm:  
 No, it was a Doctor Who companion, and the cast of Arrow, and the Expanse, and Iron Fist, and they were all hanging out.
@@ -389,7 +389,7 @@ The party is top of mind, but it's been quite a week. Also at Comic Con, you had
 Audience questions were phenomenal. So it's always like an interesting conversation with the audience when I do my panel at Comic Con. Yesterday, I brought two friends: Aaron Douglas, who played Chief on Battlestar Galactica, and Wes Chatham, who plays Amos on. The Expanse, and we didn't even get to this. Wes Chatham plays. I love the whole. Sorry, I love the whole cast of The Expanse. They are awesome. They are family like all of the people I know from Battlestar Galactica. They are like a deeply connected television show family. But when Wes Chatham auditioned for the part of Amos, he didn't know who he was reading for, but he had read the books, and his favorite character was Amos. So he got to play a character he had already identified with in books he loved before he auditioned for the show, based on them
 
 [00:11:44] Danica:  
-so sweet.
+So sweet.
 
 [00:11:46] Adam:  
 I know.
@@ -398,7 +398,7 @@ I know.
 Yeah,
 
 [00:11:46] Danica:  
-especially because he's such a sweetheart. Like the idea that you would have that kind of satisfaction unexpectedly - that that joy - that's great.
+Especially because he's such a sweetheart. Like the idea that you would have that kind of satisfaction unexpectedly - that that joy - that's great.
 
 [00:11:55] Adam:  
 You feel this, like yeah, he's lovely, and so we talked a little bit. We talked briefly, the three of us, because I was asking them about how costume informs character, and they talked. Oh, totally! You put on that spacesuit, you put on that gear, and it's the shoes. Yeah,
@@ -413,7 +413,7 @@ Aaron Douglas's comment about the shoes - that he had in his closet for eight ye
 Totally,
 
 [00:12:20] Norm:  
-and there were some characters also in line. the guy who asked I think was the last question.
+And there were some characters also in line. the guy who asked I think was the last question.
 
 [00:12:26] Adam:  
 The Oogie
@@ -428,25 +428,25 @@ Oogie Boogie. He was dressed as a full size Oogie Boogie, and it was an amazing,
 And when the panel started, so the panel's a packed room. There were more people outside waiting to get into the panel than in the panel. Oogie Boogie was sitting in the back, and my eyes went immediately to him because the canvas that he had picked for the sack, and it was
 
 [00:12:48] Adam:  
-perfect. He had little weird arms. The Oogie Boogie had
+Perfect. He had little weird arms. The Oogie Boogie had
 
 [00:12:51] Norm:  
-stitching.
+Stitching.
 
 [00:12:52] Adam:  
 The proportions were perfect,
 
 [00:12:54] Norm:  
-and it turned out that he had built that based on inspired by both the Revenant Bear costume.
+And it turned out that he had built that based on inspired by both the Revenant Bear costume.
 
 [00:12:59] Adam:  
 No, no, he was inspired by the Revenant Bear costume,
 
 [00:13:01] Norm:  
-the Totoro,
+The Totoro,
 
 [00:13:02] Adam:  
-the Totoro. He was like, oh, that's so much easier to build it that way.
+The Totoro. He was like, oh, that's so much easier to build it that way.
 
 [00:13:05] Norm:  
 And you could see the concentric rings inside his Oogie Boogie, and what a great idea!
@@ -467,13 +467,13 @@ And then the other shout I want to give is to the guy who wore the Mandalorian a
 Yes,
 
 [00:14:13] Norm:  
-made out of steel,
+Made out of steel,
 
 [00:14:14] Adam:  
-made out of steel. He scavenged
+Made out of steel. He scavenged
 
 [00:14:17] Norm:  
-from a file cabinet.
+From a file cabinet.
 
 [00:14:18] Danica:  
 Brilliant.
@@ -500,7 +500,7 @@ Yes. Oh right, we haven't talked about that officially
 We haven’t.
 
 [00:14:53] Adam:  
-under the aegis of the site.
+Under the aegis of the site.
 
 [00:14:54] Norm:  
 Yeah, the video is up on the site now, but it can be revealed that your big incognito walk this year was a lifelong a fulfillment of a lifelong dream.
@@ -512,7 +512,7 @@ I was Arthur from John Boorman's 1981 film Excalibur,
 Oh, God.
 
 [00:15:03] Adam:  
-and we all went to Cornwall, England. We stayed in St Ives and drove over to Terry's shop every morning for a week. Terry is, of course. You don't know this, but Terry English, master armorer, he's made armor for a bazillion movies, from the Harry Potter films and Excalibur, most famously for me. And Terry led us into a shop, and we filmed a whole bunch of videos about how to make armor, how Terry makes armor, the history of his creation, and then together he let me assist him in making my all-time dream suit of armor.
+And we all went to Cornwall, England. We stayed in St Ives and drove over to Terry's shop every morning for a week. Terry is, of course. You don't know this, but Terry English, master armorer, he's made armor for a bazillion movies, from the Harry Potter films and Excalibur, most famously for me. And Terry led us into a shop, and we filmed a whole bunch of videos about how to make armor, how Terry makes armor, the history of his creation, and then together he let me assist him in making my all-time dream suit of armor.
 
 [00:15:44] Norm:  
 It was the learning process. Anyone who's watched the video of you with Peter Lyon at Weta being almost apprentice for a day to make a sword, this was that over the span of 10 days almost.
@@ -560,10 +560,10 @@ The armor was is it is more beautiful than the original armor. The original Nige
 Yeah, yeah, very proud. And you had that on stage at the panel. That was just one of your incognitos. The day before that,
 
 [00:17:25] Adam:  
-the day before that, I was a Chewbacca, which I did at Silicon Valley Comic Con earlier this year. The wrinkle was, we were two Chewbaccas, and the second Chewbacca was Judge John Hodgman
+The day before that, I was a Chewbacca, which I did at Silicon Valley Comic Con earlier this year. The wrinkle was, we were two Chewbaccas, and the second Chewbacca was Judge John Hodgman
 
 [00:17:37] Norm:  
-in his very first time doing cosplay.
+In his very first time doing cosplay.
 
 [00:17:40] Danica:  
 At the and at the mothership, he's never been to San Diego. I thought,
@@ -674,10 +674,10 @@ Did you see it?
 Which
 
 [00:21:44] Danica:  
-this suit is on display right there
+This suit is on display right there
 
 [00:21:45] Norm:  
-in the Weta booth. The Ghost of the Shell suit.
+In the Weta booth. The Ghost of the Shell suit.
 
 [00:21:45] Danica:  
 The Ghost of the Shell.
@@ -704,7 +704,7 @@ I, we can find that out for you.
 Yeah,
 
 [00:22:05] Danica:  
-it's beautiful.
+It's beautiful.
 
 [00:22:06] Adam:  
 Yeah, it's really lovely, and one of the things about UD Replicas is everything's made out of leather. So everything is. It's not urethane. They're not movie props. They're making motorcycle armor and. It's real and like it's made for humans, not for superheroes.
@@ -716,7 +716,7 @@ What I enjoyed about it is when you're looking at it and the form is beautiful. 
 Right,
 
 [00:22:20] Danica:  
-it is definitely leather, and the stitching is so beautiful. The detail work is so nice.
+It is definitely leather, and the stitching is so beautiful. The detail work is so nice.
 
 [00:22:33] Norm:  
 Like it's a corset, basically.
@@ -728,7 +728,7 @@ It was gorgeous.
 Yeah. What else was that on the floor? So yeah,
 
 [00:22:40] Danica:  
-let's not go away from Wonder Woman. Let's go back to Wonder Woman.
+Let's not go away from Wonder Woman. Let's go back to Wonder Woman.
 
 [00:22:43] Adam:  
 Go.
@@ -740,7 +740,7 @@ So they had all of the. I always say Suicide Suicide Squad instead of Justice Le
 Oh, they did
 
 [00:22:53] Norm:  
-at the DC booth. Yep.
+At the DC booth. Yep.
 
 [00:22:55] Danica:  
 They had the new updated Wonder Woman armor that we saw like in the plastic storage bin and FBFX when we were there at the end of the trip.
@@ -782,7 +782,7 @@ Yeah, so I guess they're doing a big auction in September, and they have you kno
 Which is
 
 [00:23:36] Norm:  
-a Val Kilmer Batman.
+A Val Kilmer Batman.
 
 [00:23:46] Danica:  
 Extraordinary! Wow! Extraordinary!
@@ -821,7 +821,7 @@ I see. Is that a hot pink?
 Yes,
 
 [00:24:29] Norm:  
-hot pink Chewbacca.
+Hot pink Chewbacca.
 
 [00:24:29] Adam:  
 There was a super hot pink Chewbacca that was different than a trio of three female neon Chewbaccas.
@@ -839,7 +839,7 @@ The colors were cotton candy. It was what was it? Pink, green, and purple.
 Yes, David Silverman took some pictures and showed them to me. That's he's like these guys were stopping the clock wherever they were, which is totally incredible. And that pink Chewbacca, the hot pink was like
 
 [00:24:52] Norm:  
-with a really great Ackbar companion. That was also hot pink.
+With a really great Ackbar companion. That was also hot pink.
 
 [00:24:57] Adam:  
 Yes, the Ackbar. The like caricature of Ackbar.
@@ -866,13 +866,13 @@ Yes.
 And that's
 
 [00:25:38] Adam:  
-that's the one that's
+That's the one that's
 
 [00:25:39] Norm:  
-it's 1:72 so
+It's 1:72 so
 
 [00:25:41] Adam:  
-it's like 26 28 inches or something.
+It's like 26 28 inches or something.
 
 [00:25:43] Norm:  
 A little, it's still a little smaller than that. Like ah, it's like yeah, a little maybe 14 inches or so, 14 15 16 inches.
@@ -881,7 +881,7 @@ A little, it's still a little smaller than that. Like ah, it's like yeah, a litt
 But I cannot wait to get my hands on that
 
 [00:25:52] Norm:  
-crazy amount of detail.
+Crazy amount of detail.
 
 [00:25:54] Adam:  
 Yeah. Yeah. I spent some time with John Eblan, who's a master model maker. He did that beautiful model of the Firefly.
@@ -935,7 +935,7 @@ Which they made.
 Which they made, and it was like it was four by five feet. John John [unclear: Imboden / and one] told me about this,
 
 [00:26:55] Norm:  
-and it got lost in shipping.
+And it got lost in shipping.
 
 [00:26:58] Adam:  
 Half of it got lost in shipping.
@@ -953,7 +953,7 @@ Whatever they spent.
 Yeah, it would never be -
 
 [00:27:07] Adam:  
-most of what they spent was on that model, right? And there, it's somewhere in the ether.
+Most of what they spent was on that model, right? And there, it's somewhere in the ether.
 
 [00:27:13] Norm:  
 Fell off the back of a truck. That is so hard to believe. Yeah, I,
@@ -980,7 +980,7 @@ Right.
 Right. A chain of evidence all the way from where I am to where it's going
 
 [00:27:42] Norm:  
-because that's what it is.
+Because that's what it is.
 
 [00:27:43] Danica:  
 Yeah.
@@ -1001,7 +1001,7 @@ Still, it’s not the reveal. Yeah.
 Exactly. Exactly. And they build again. They got to build another one again. Crazy. Blade Runner,
 
 [00:27:57] Adam:  
-the Blade Runner experience. Did you guys get to go to it?
+The Blade Runner experience. Did you guys get to go to it?
 
 [00:27:59] Norm:  
 I haven’t.
@@ -1031,7 +1031,7 @@ And then there are a whole bunch of they recreated the world of Blade Runner, so
 Oh shoot! Oh yeah,
 
 [00:28:38] Adam:  
-it's really good.
+It's really good.
 
 [00:28:40] Norm:  
 I think I know someone working in VR there. Then.
@@ -1052,13 +1052,13 @@ You would do that, make like the same process that you use for your baby.
 I well, if this is made from some real gun parts, then yes. I don’t know anything just yet.
 
 [00:29:39] Danica:  
-you knew that it would take as long to make that as it took to make,
+You knew that it would take as long to make that as it took to make,
 
 [00:29:43] Adam:  
 I can't tell you at the beginning of a project how obsessed I might end up. I will. There was also a. There was also a really cool. There was a Ryan Gosling's jacket that you can see in the trailer. Was there? Yeah,
 
 [00:30:00] Norm:  
-that big collar jacket,
+That big collar jacket,
 
 [00:30:01] Adam:  
 yeah, beautiful jacket with the fur on the inside, and then. There was this really cool like basically [unclear: goosebumped / goose top] military radio clearly being used as a telephone and that's a standard radio. I bought a blank version of this yesterday on eBay.
@@ -1100,13 +1100,13 @@ And yeah, so Blade Runner's there, and it's like you don't even need a Comic Con
 Yeah.
 
 [00:30:59] Norm:  
-the convention. Like they had Star Trek Discovery had all their costumes and props. Right in the Gaslamp District,
+The convention. Like they had Star Trek Discovery had all their costumes and props. Right in the Gaslamp District,
 
 [00:31:04] Adam:  
 Yeah.
 
 [00:31:05] Norm:  
-just walk into a pop-up.
+Just walk into a pop-up.
 
 [00:31:06] Adam:  
 Well, also by the way, at the Blade Runner exhibit, I met both the author of * Future Noir*, that famous big tome about all things Blade Runner, and I met the guy who built the original Rocketeer helmets. He was just standing there, and he's like, " Oh, Adam Savage, I'm a big fan. I built your original Rocketeer helmets." I was like, " What?"
@@ -1142,7 +1142,7 @@ So, before we go,
 Yeah,
 
 [00:31:50] Adam:  
-we should talk a little bit about * Planet of the Apes*.
+We should talk a little bit about * Planet of the Apes*.
 
 [00:31:52] Norm:  
 Okay, yeah, we didn't plan for not a full spoiler cast, but like a couple, mostly recommendations. We all three of us. Saw recently
@@ -1154,7 +1154,7 @@ War for Planet of the Apes.
 War for Planet of the Apes.
 
 [00:32:02] Adam:  
-and it's Matt Reeves.
+And it's Matt Reeves.
 
 [00:32:03] Norm:  
 It is Matt Reeves who's directing the new Batman film. He also directed Cloverfield. It's a friend of J. J. Abrams at school, and he did the last movie, Dawn of the Planet of the Apes.
@@ -1163,7 +1163,7 @@ It is Matt Reeves who's directing the new Batman film. He also directed Cloverfi
 Dawn of the Planet of the Apes. So the Planet of the Apes movie are a funny trilogy to me because they're all really solid movies, but they're not like, oh, they're amazing. For some reason, they exist in this space in my head that isn't like, oh, you've got to go see it, but more like, oh yeah, solid, solidly great movie,
 
 [00:32:33] Norm:  
-a movie that I didn't need to exist,
+A movie that I didn't need to exist,
 
 [00:32:33] Adam:  
 Maybe, yeah sure.
@@ -1172,13 +1172,13 @@ Maybe, yeah sure.
 But when I watch it,
 
 [00:32:33] Danica:  
-thoroughly enjoyed.
+Thoroughly enjoyed.
 
 [00:32:38] Adam:  
 Yeah, and the first one it's anchored by Andy Serkis's performance as Caesar. As Caesar becomes self aware, the second film much more about the apes. I think the apes are like 65% of the screen time, and you don't care. And the performances again, Judy Greer, Andy Serkis, a host of really great actors. Only playing apes, not appearing as themselves in the movie at all. This movie, it's official. I we have left the uncanny valley,
 
 [00:33:05] Norm:  
-at least for these animals. There are scenes, and without going into the plotty, there are scenes and close-ups of the faces of Andy Serkis and Maurice, the orangutan, and the emotion that you get out of them. Just camera held onto a face for 10 seconds. It's unbelievable.
+At least for these animals. There are scenes, and without going into the plotty, there are scenes and close-ups of the faces of Andy Serkis and Maurice, the orangutan, and the emotion that you get out of them. Just camera held onto a face for 10 seconds. It's unbelievable.
 
 [00:33:23] Adam:  
 Totally. You see the little hair and the sweat and the bokeh. And there's nothing wrong with these shots. There's nothing I can spot that's not this is a real entity being in front of me. Steve Zahn has an incredible turn in the Planet of the Apes movie as one of the apes, and it's an amazing performance. It really is incredible, and I met one of the other actors who played Winter, the white ape.
@@ -1187,7 +1187,7 @@ Totally. You see the little hair and the sweat and the bokeh. And there's nothin
 There's an albino ape in the film
 
 [00:33:51] Adam:  
-and super intense character, and the actor. I was like looking. He came to a little gathering I had in the room a couple nights ago with Aaron Douglas from BSG and. He, you could see winter on his face.
+And super intense character, and the actor. I was like looking. He came to a little gathering I had in the room a couple nights ago with Aaron Douglas from BSG and. He, you could see winter on his face.
 
 [00:33:51] Norm:  
 Yeah.
@@ -1205,13 +1205,13 @@ And that's not necessarily a credit to. It is a credit to the technology partly,
 Right,
 
 [00:34:58] Norm:  
-it could end it differently. So it's a credit to the team, the collaboration that they trusted the performances,
+It could end it differently. So it's a credit to the team, the collaboration that they trusted the performances,
 
 [00:35:03] Adam:  
 Yes,
 
 [00:35:03] Norm:  
-and then allowed the animators to use them honestly. Yeah, yeah, they tweak it, of course, and it is really the animators and the performance artists and the actors collaborating, even though they may never meet.
+And then allowed the animators to use them honestly. Yeah, yeah, they tweak it, of course, and it is really the animators and the performance artists and the actors collaborating, even though they may never meet.
 
 [00:35:15] Adam:  
 I have heard that Steve Zahn said it was one of the most physically taxing roles he's ever played.
@@ -1229,13 +1229,13 @@ The score to this film is so special. It is there's it's this is a much quieter 
 Yeah,
 
 [00:35:57] Danica:  
-and you notice it in ways like it's not like this film needs that score, and the fact that it has this very special piece is something that just I don’t know, You start going through it, and you realize how subtle it is, and how beautiful, and like semi-militant, and like this gorgeous, like staccato stuff is happening, and then this muted marimba and these earworm, the da da da da da da, amazing.
+And you notice it in ways like it's not like this film needs that score, and the fact that it has this very special piece is something that just I don’t know, You start going through it, and you realize how subtle it is, and how beautiful, and like semi-militant, and like this gorgeous, like staccato stuff is happening, and then this muted marimba and these earworm, the da da da da da da, amazing.
 
 [00:36:23] Adam:  
 Yeah,
 
 [00:36:23] Danica:  
-but it's such an important. It is a good movie no matter what, but it would not be what it is without this beautiful score that Giacchino has done.
+But it's such an important. It is a good movie no matter what, but it would not be what it is without this beautiful score that Giacchino has done.
 
 [00:36:32] Adam:  
 I is he? Yeah, I totally agree. You had told me to look out for it, and I was watching, and it was delightful, and it felt almost like an older Hollywood movie
@@ -1244,16 +1244,16 @@ I is he? Yeah, I totally agree. You had told me to look out for it, and I was wa
 Yeah.
 
 [00:36:32] Adam:  
-in that kind of really lovely way in which the score worked with the action
+In that kind of really lovely way in which the score worked with the action
 
 [00:36:46] Norm:  
-and the cinematography. Yeah, I think Matt Reeves said they wanted to make it look like a western almost. They're they shot 65 mil, and they're like these the one shot in particular when they're riding on horseback along the water like at sunset.
+And the cinematography. Yeah, I think Matt Reeves said they wanted to make it look like a western almost. They're they shot 65 mil, and they're like these the one shot in particular when they're riding on horseback along the water like at sunset.
 
 [00:36:46] Adam:  
 Yeah, yeah,
 
 [00:36:46] Norm:  
-it's like it's majestic.
+It's like it's majestic.
 
 [00:37:03] Adam:  
 Well, yeah, we just put up a piece, but you got to visit the set in Vancouver.
@@ -1274,10 +1274,10 @@ And all this is they're only filming with people on there.
 Yep. And then and the apes
 
 [00:37:31] Adam:  
-and the actors dressed as apes and the actors not dressed as apes.
+And the actors dressed as apes and the actors not dressed as apes.
 
 [00:37:34] Norm:  
-in the middle of the night wearing very thin. They have to wear very thin clothes because if the if they're if they have any type of the performance capture if they have any type of layering you lose movement.
+In the middle of the night wearing very thin. They have to wear very thin clothes because if the if they're if they have any type of the performance capture if they have any type of layering you lose movement.
 
 [00:37:45] Adam:  
 Wow. So they must have been freezing.

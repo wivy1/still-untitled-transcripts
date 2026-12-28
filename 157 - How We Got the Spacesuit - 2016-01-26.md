@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:14] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:15] Adam:  
 Good morning.
@@ -32,7 +32,7 @@ Everybody’s doing gr-. I'm doing great.
 Norm,
 
 [00:01:22] Norm:  
-most relaxed I've ever been.
+Most relaxed I've ever been.
 
 [00:01:22] Adam:  
 Really?
@@ -74,7 +74,7 @@ He did skiing and snowboarding.
 Oh, that's him
 
 [00:01:52] Norm:  
-off the back of a truck
+Off the back of a truck
 
 [00:01:53] Adam:  
 Yeah. I saw that that was happening. Of course,
@@ -128,10 +128,10 @@ I think they incorporated it all into the main site a lot of that stuff I don't 
 Oh, did they
 
 [00:03:45] Will:  
-a lot of those side Kinjas got rolled back up into the sites a few weeks ago
+A lot of those side Kinjas got rolled back up into the sites a few weeks ago
 
 [00:03:49] Adam:  
-it is the thing that makes me kind of sad because it's one of the like reading about how crazy well so I love reading about worst restaurant customers like I can't stop reading about that have I already talked about this
+It is the thing that makes me kind of sad because it's one of the like reading about how crazy well so I love reading about worst restaurant customers like I can't stop reading about that have I already talked about this
 
 [00:03:49] Will:  
 No
@@ -140,7 +140,7 @@ No
 Oh okay
 
 [00:04:04] Norm:  
-specifically restaurant customers not like Airplane passengers.
+Specifically restaurant customers not like Airplane passengers.
 
 [00:04:08] Adam:  
 Well, so I'm a big fan of the Tumblr of passengershaming. Com of the flight attendants looking at people's nasty, uncut toenails sitting on the seat in front of them, and oh, it gets so much worse than that.
@@ -167,10 +167,10 @@ Oh yeah
 I had to use three toilets in emergencies, and every single one had unfortunately very recently been used by somebody
 
 [00:05:45] Norm:  
-who did not
+Who did not
 
 [00:05:46] Will:  
-who's foul,
+Who's foul,
 
 [00:05:47] Adam:  
 Yeah,
@@ -194,10 +194,10 @@ Yeah, Denny’s bathroom’s not good.
 Oh man.
 
 [00:06:08] Norm:  
-but at the Emmys. Classy.
+But at the Emmys. Classy.
 
 [00:06:11] Adam:  
-at the Emmys, I sat there eating ice chips in the VIP room, going, " Oh, look, it's Harvey Weinstein." I did find out at that wonderful that that I actually, you know, how you don't remember the pain.
+At the Emmys, I sat there eating ice chips in the VIP room, going, " Oh, look, it's Harvey Weinstein." I did find out at that wonderful that that I actually, you know, how you don't remember the pain.
 
 [00:06:24] Will:  
 Yeah,
@@ -215,7 +215,7 @@ You need an outlet.
 That's the best.
 
 [00:06:40] Norm:  
-but restaurant, Customers.
+But restaurant, Customers.
 
 [00:06:41] Adam:  
 Restaurant. Sorry, so right, so yeah. To go back, I read worst restaurant customer stories, and I read them with the same glee that anyone does about entitled, crazy people. But then I also realize that we are systematically in this country destroying the middle class, and that there's a whole bunch of people that just think I need to get something for free. I need to screw somebody over to get something for free. So there is just a whole type of person who is like, " Well, if I complain, I'll get precisely what I want," and then they've built their identity around the " I need the fresh cup of coffee" because that's just the kind of precision person I am. And it ends up making me not mad at them; it just makes me a little sad.
@@ -224,7 +224,7 @@ Restaurant. Sorry, so right, so yeah. To go back, I read worst restaurant custom
 So,
 
 [00:07:19] Norm:  
-entitlement, right?
+Entitlement, right?
 
 [00:07:20] Adam:  
 But it's a very specific kind of. It's not even. I don't even think that's entitlement. I actually think that's some other psychological thing. Of well, it's the scarcity model. The scarcity model.
@@ -233,7 +233,7 @@ But it's a very specific kind of. It's not even. I don't even think that's entit
 If someone's getting a fresh cup of coffee at some point of this day, and I'm not, then they're getting the better of me. Right,
 
 [00:07:34] Will:  
-coffee pot isn't a zero sum game. Right, it's like if Norm gets a good cup of coffee doesn't mean I get a garbage cup of coffee. It means we both get this. To me, though, the larger issue - I mean, the entitlement thing - is is sad, frankly. People who are unkind to people who have bad jobs or unpleasant - they're not bad jobs; they're unpleasant jobs. A lot of times, customer-facing jobs, whether it's retail or waiting tables or whatever - and in this, when I say bad, I mean anything like. I think people who tip badly, like even if you have bad service at a restaurant, I tip.
+Coffee pot isn't a zero sum game. Right, it's like if Norm gets a good cup of coffee doesn't mean I get a garbage cup of coffee. It means we both get this. To me, though, the larger issue - I mean, the entitlement thing - is is sad, frankly. People who are unkind to people who have bad jobs or unpleasant - they're not bad jobs; they're unpleasant jobs. A lot of times, customer-facing jobs, whether it's retail or waiting tables or whatever - and in this, when I say bad, I mean anything like. I think people who tip badly, like even if you have bad service at a restaurant, I tip.
 
 [00:08:12] Adam:  
 Yeah.
@@ -272,10 +272,10 @@ It was a blizzard.
 Well, there is also some great relationships between the people who make the pizza. Like if you know them, and they you ask for special requests, and then you know it's
 
 [00:09:04] Adam:  
-listen. There is nothing better than building a relationship with the. There's nothing to me. There's nothing better than building a relationship with people who are making great things with you for you. You know the restaurants. Anyway,
+Listen. There is nothing better than building a relationship with the. There's nothing to me. There's nothing better than building a relationship with people who are making great things with you for you. You know the restaurants. Anyway,
 
 [00:09:16] Norm:  
-that's called a community.
+That's called a community.
 
 [00:09:17] Will:  
 So it is. So I was with the food thing. Like people who don't work in food service don't understand this. When you're working at a restaurant, the waiter is at the tip of a fairly large. Even at a small restaurant, like a Fridays or a chain thing or something like that, the waiter is at the tip of a very large pyramid. Right. It's usually three layers deep. Sometimes even a little bit longer. And if the that person is the one that gets boned because they're the one who is getting less than minimum wage typically.
@@ -302,7 +302,7 @@ Did it change the way they went to restaurants? Their behavior.
 Well we have a funny relationship with restaurants because we're frequently going to a place where, you know, the restaurant knows who I am, and sometimes people get excited and they send out other stuff, and so I I can’t, I've always tried to tell them this isn't real. This is a passing thing. This is you know this is really great. Therefore, if someone ever gives you a dish, I add that cost of the dish to the check and tip based on that, not on the number they've given me,
 
 [00:11:01] Will:  
-and that counts if they do like a make good too, right? Like if the guy's like, " Hey, I'm sorry, this is taking so long. Here's an extra beer," then you tip based on the Yeah.
+And that counts if they do like a make good too, right? Like if the guy's like, " Hey, I'm sorry, this is taking so long. Here's an extra beer," then you tip based on the Yeah.
 
 [00:11:09] Adam:  
 Look. Also, if you want some fun, get into get in the back of a taxi cab in Las Vegas and ask about celebrities who are shitty tippers. That driver will regale you with tales of cheap bastards all the way to your destination. And all I want is for someone to tell a story about the fact that I'm a great tipper. I want to go on. You know [unclear: who's ready to tip / who's driven] Spread the word.
@@ -443,7 +443,7 @@ Well, thank you for plugging the art gallery because it's perfect. Speaking of p
 Oh my plug for the Blu-ray,
 
 [00:16:02] Norm:  
-the Blu-ray for the Martian. I was waiting. I was trying to tie it together.
+The Blu-ray for the Martian. I was waiting. I was trying to tie it together.
 
 [00:16:06] Adam:  
 I love that. There you go. Well done. Segue. Segue to Norm. Three points. Four yards.
@@ -509,7 +509,7 @@ Oh, when he texted you,
 Yeah,
 
 [00:18:19] Norm:  
-the picture.
+The picture.
 
 [00:18:22] Adam:  
 It was hold on, where is it?
@@ -548,7 +548,7 @@ He's carried some amazing stuff in that van.
 And then the three of us took the crate down and met Adam at Frank's shop,
 
 [00:19:38] Adam:  
-and then it was so cool.
+And then it was so cool.
 
 [00:19:39] Norm:  
 Yeah, it was super, super cool.
@@ -572,7 +572,7 @@ There's a logic in that world, and I you can tell that the makers of FBFX, the s
 Well, yeah,
 
 [00:20:46] Norm:  
-and a lot of people ask on YouTube why couldn't you just reach out to them and buy a suit? And they don't understand when productions end, that's it. It's intellectual property. It belongs to Fox. You know, the production Ridley or whoever. Decides.
+And a lot of people ask on YouTube why couldn't you just reach out to them and buy a suit? And they don't understand when productions end, that's it. It's intellectual property. It belongs to Fox. You know, the production Ridley or whoever. Decides.
 
 [00:20:58] Adam:  
 Oh, people were wondering that.
@@ -623,7 +623,7 @@ They do auctions, and they’re, yeah, sometimes directors have stuff destroyed 
 Sometimes directors keep stuff at the end of films, or they buy it themselves,
 
 [00:23:41] Adam:  
-or executives, high executives with the company, will get key pieces. That's you know, that's how Maltese Falcon made it around. It was given to William Conrad by the studio. Those. Absolutely, there are many other channels in which stuff becomes available. And frankly, for the longest time, Hollywood itself didn't value. The props very much.
+Or executives, high executives with the company, will get key pieces. That's you know, that's how Maltese Falcon made it around. It was given to William Conrad by the studio. Those. Absolutely, there are many other channels in which stuff becomes available. And frankly, for the longest time, Hollywood itself didn't value. The props very much.
 
 [00:24:00] Will:  
 That's a story that's told over and over again across all mediums, right? For a long time, early NES cartridges were really really expensive, and then as people who grew up with the NES got old, nostalgia kicked in, and all of a sudden they get the
@@ -647,10 +647,10 @@ It was great.
 We did that during the what was it? It was
 
 [00:24:56] Norm:  
-the Bitcoin
+The Bitcoin
 
 [00:24:57] Will:  
-video, right? Yeah.
+Video, right? Yeah.
 
 [00:24:58] Adam:  
 So for the Martian suit, this is all by way of. I'm going to make a Martian suit, put it in my collection, and with the reference that we've now got, and we're going to use some amazing tools. In addition to taking pictures with color charts and rulers and measuring and taking notes, we also did photogrammetry.

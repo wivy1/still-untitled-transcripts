@@ -26,7 +26,7 @@ Wait, where’s this lineup? [unclear: We’re missing…]. This isn't the right
 It has been
 
 [00:01:00] Will:  
-a month, maybe.
+A month, maybe.
 
 [00:01:01] Adam:  
 It's been a month. I have been gone for almost 23, 24 days.
@@ -107,7 +107,7 @@ You sat him next to me. Thank you. That was lovely. We had a lot of fun, and I k
 The show.
 
 [00:02:49] Adam:  
-and
+And
 
 [00:02:50] Norm:  
 EG and also our live show.
@@ -137,10 +137,10 @@ You don’t remember?
 No,
 
 [00:03:08] Adam:  
-that's the trick. You never
+That's the trick. You never
 
 [00:03:08] Norm:  
-remember. Never
+Remember. Never
 
 [00:03:09] Will:  
 Remember it. See, Gina and I eloped. So we went to an island someplace because we hadn't been on vacation in 20 years, and we're just like, let's just spend this money on a vacation instead of our.
@@ -167,7 +167,7 @@ that's on you.
 And
 
 [00:03:43] Will:  
-if he turns out to be evil.
+If he turns out to be evil.
 
 [00:03:44] Adam:  
 every year on our anniversary, she texts me and says happy anniversary because this is the anniversary of me meeting my husband.
@@ -200,7 +200,7 @@ So? I get to put on some haz- a level five hazmat suit to go take care of it.
 Welcome,
 
 [00:04:21] Norm:  
-welcome back.
+Welcome back.
 
 [00:04:21] Adam:  
 Thank you. Welcome back to the mission.
@@ -215,7 +215,7 @@ They don't have that in Toronto, do they?
 Uh, no,
 
 [00:04:27] Norm:  
-or in the high Arctic.
+Or in the high Arctic.
 
 [00:04:28] Adam:  
 Um, no, you know what? I saw some homeless people, some nut jobs in the in Toronto.
@@ -242,7 +242,7 @@ Yes, indeed. It was very fun to watch all that happening from the road, and from
 So,
 
 [00:05:09] Adam:  
-like, I've traveled for longer, but I have not traveled more in a compressed space of time.
+Like, I've traveled for longer, but I have not traveled more in a compressed space of time.
 
 [00:05:14] Norm:  
 And you meant actually on the road, a real driving across country.
@@ -257,10 +257,10 @@ Wow, you went that way. Oh, because it's summertime when you left.
 Yeah,
 
 [00:05:49] Will:  
-now it’s fall.
+Now it’s fall.
 
 [00:05:52] Norm:  
-long drive.
+Long drive.
 
 [00:05:53] Adam:  
 It is.
@@ -269,7 +269,7 @@ It is.
 We one day to
 
 [00:05:54] Adam:  
-one day to Boise. So it was 80 out to Winnemucca and then north, oh, and then across to Boise.
+One day to Boise. So it was 80 out to Winnemucca and then north, oh, and then across to Boise.
 
 [00:06:03] Will:  
 That’s like 12, 13 hours?
@@ -383,7 +383,7 @@ And it's a big drive. It's like nine and a half hours, but five. Once you got pa
 Yeah,
 
 [00:09:20] Will:  
-it's gorgeous. Driving through Shasta is unbelievable, and even you know even with the lakes down, there's still snow on the mountain, and you get to
+It's gorgeous. Driving through Shasta is unbelievable, and even you know even with the lakes down, there's still snow on the mountain, and you get to
 
 [00:09:27] Adam:  
 Yeah.
@@ -392,7 +392,7 @@ Yeah.
 It was just so so so pretty,
 
 [00:09:30] Adam:  
-and we took routes out of both Jackson Hole and out of Sun Valley that took us on like 20 mile dirt roads to get out of those.
+And we took routes out of both Jackson Hole and out of Sun Valley that took us on like 20 mile dirt roads to get out of those.
 
 [00:09:39] Will:  
 Oh wow!
@@ -434,7 +434,7 @@ Oh my God! Really?
 There's some horror movie where
 
 [00:11:11] Will:  
-like overnight they like got. It's a doc. There's a documentary in addition to the horror movie where people got stuck on the chairlift overnight and like they stopped it with people still on because they missed the count.
+Like overnight they like got. It's a doc. There's a documentary in addition to the horror movie where people got stuck on the chairlift overnight and like they stopped it with people still on because they missed the count.
 
 [00:11:21] Norm:  
 When you're on, yes, exactly. It’s happened. It happens all the time.
@@ -452,7 +452,7 @@ Well, without cell phones back in middle school, the '90s, it's the time slows d
 Yeah,
 
 [00:11:26] Norm:  
-and I'm there with someone else, and you're making the decision who has to jump.
+And I'm there with someone else, and you're making the decision who has to jump.
 
 [00:11:40] Adam:  
 Oh wow! You were
@@ -506,10 +506,10 @@ Did he like dangle by his hands and then drop?
 Yep. Yep. It's the hold on
 
 [00:12:02] Adam:  
-in ski boots
+In ski boots
 
 [00:12:02] Norm:  
-in ski. Well, you take off ski boots.
+In ski. Well, you take off ski boots.
 
 [00:12:02] Unknown speaker:  
 Okay.
@@ -572,7 +572,7 @@ Yeah.
 I mean,
 
 [00:12:38] Norm:  
-but the deal was, if something happened, that I would also make the jump.
+But the deal was, if something happened, that I would also make the jump.
 
 [00:12:43] Will:  
 Oh, like if he broke his leg, you'd take your shot too.
@@ -584,7 +584,7 @@ Absolutely.
 And then you are both lying at the bottom
 
 [00:12:47] Will:  
-on top of each other.
+On top of each other.
 
 [00:12:48] Adam:  
 I would have stayed. I don't know. No, you’re exposed.
@@ -608,7 +608,7 @@ There is not a lot of space on those.
 No, no,
 
 [00:13:01] Norm:  
-they're made to be the people movers. Yeah,
+They're made to be the people movers. Yeah,
 
 [00:13:04] Adam:  
 Yeah, yeah. Oh my god, Norm, that's incredible.
@@ -629,7 +629,7 @@ Oh, it's not that kind of boat. No. Because at Whistler, now in the summertime, 
 No, we did that with the boys a few years ago. And there is mountain biking all around. It just wasn't down the mountain we were on. There was there were some people on tracks we could see from a few of the vantage points. By the way, I just want to point out this is not a butt plug. This is
 
 [00:13:31] Norm:  
-wait
+Wait
 
 [00:13:32] Will:  
 Wait Adam Adam don't read the comments.
@@ -641,7 +641,7 @@ I read the comments.
 Wait wait don't
 
 [00:13:35] Will:  
-read the comments.
+Read the comments.
 
 [00:13:36] Norm:  
 The first thing I saw when I look that's clearly a hazard cone,
@@ -683,7 +683,7 @@ It's really creepy.
 Yeah, that's a hybrid
 
 [00:14:09] Norm:  
-happy face.
+Happy face.
 
 [00:14:10] Adam:  
 It's a hybrid three. I think. Three-year-old,
@@ -713,7 +713,7 @@ I've never so I've only been on the South Road. I've only gone across 40 because
 Yeah,
 
 [00:15:01] Will:  
-and 40 is great, and you get to go to the Grand Canyon if you want to drive a couple hours extra, and there's like things like Meteor Crater, and but It's not like this route that you went. I think if you are talking about kind of the top, the Big 10 national parks.
+And 40 is great, and you get to go to the Grand Canyon if you want to drive a couple hours extra, and there's like things like Meteor Crater, and but It's not like this route that you went. I think if you are talking about kind of the top, the Big 10 national parks.
 
 [00:15:22] Adam:  
 Oh yeah,
@@ -737,7 +737,7 @@ Oh, Badlands! Oh, god, Badlands are all real high on the list of
 [unclear: It].
 
 [00:15:28] Will:  
-natural wonders of North America.
+Natural wonders of North America.
 
 [00:15:35] Adam:  
 So we took some time in each place. We did not dawdle for whole days to do hiking and stuff. We got ourselves to Minneapolis, where we had a lovely dinner with my RiffTrax friends. Some smoked meat at Kevin Murphy's house was delicious. Then we went down to Chicago, where we spent a couple of days with my friends Kim and Clark and some other friends.
@@ -761,7 +761,7 @@ Okay.
 And then Thing One and I went on to Detroit. We went to Detroit. We got to visit Third Man Records and see their. They still haven't installed the machines there. That the record plant is still
 
 [00:16:23] Will:  
-is it still in Nashville or something, right?
+Is it still in Nashville or something, right?
 
 [00:16:25] Adam:  
 Well, there's a Third Man Records in Nashville. They've opened one in the Cass District in Detroit.
@@ -788,7 +788,7 @@ What?
 Dude. And he takes me to this building. Of course, you're in Detroit. You're in historic, legendary Detroit, where he's like, " This is the building where the automatic transmission was invented,
 
 [00:17:06] Will:  
-the Dynaflow."
+The Dynaflow."
 
 [00:17:07] Adam:  
 Yeah.
@@ -881,7 +881,7 @@ Dude, that's the whole analog feel. Like the road trip is a it feels like it's a
 It really is because you. It's hard to overestimate how beautiful this country is. Any look, any place where you're really driving long enough to feel differences in the undulations of the terrain, coming out of the Rockies, going through the river valleys, going into Big Sky Country, going into sedimentary rock formations, and
 
 [00:19:58] Will:  
-driving through Kansas and seeing the Rockies grow up in front of you,
+Driving through Kansas and seeing the Rockies grow up in front of you,
 
 [00:20:01] Adam:  
 Right.
@@ -917,7 +917,7 @@ So if you, when I was in San Francisco, if you put my destination Portland in, i
 Yeah it's exhausting
 
 [00:21:19] Will:  
-it's not good
+It's not good
 
 [00:21:19] Adam:  
 Yeah
@@ -926,19 +926,19 @@ Yeah
 It isn't a great experience it freezes for like five minutes
 
 [00:21:22] Norm:  
-and the reason I ask if you documented it is because that trip across country that 10 day trip or however long it usually takes that is the right amount of time you see enough different things that when people used to do it in the 20th century and they shot it with film you get this amazing story
+And the reason I ask if you documented it is because that trip across country that 10 day trip or however long it usually takes that is the right amount of time you see enough different things that when people used to do it in the 20th century and they shot it with film you get this amazing story
 
 [00:21:36] Adam:  
 Right right
 
 [00:21:37] Norm:  
-that you have a whole beginning middle end and it's you can't get that any other any type of other trip
+That you have a whole beginning middle end and it's you can't get that any other any type of other trip
 
 [00:21:42] Adam:  
 well I kept on one of the main pictures I kept taking was I would hand my camera and have one of the boys hold the camera right up to the dashboard and just look at the road and that view is so similar and yet changes so radically in so many ways and we went through wildfires so we saw terrifying skies and we talked about you know my sons started to ask questions about like why do the clouds have flat bottoms and we talked about thermal layers and how air is liquid and it's like you actually start to understand that when you have enough time to contemplate and look at that
 
 [00:22:15] Will:  
-well and the thing is when you're driving First off, the windshield of the car kind of frames the world for you when you're on that kind of a long road trip, and it becomes a static part of your environment, and then everything else is framed around it. So when you're driving through the Rockies or the Eastern Sierras, and you're in a giant valley, and there's you know 3,000-4,000 foot mountains on either side of you, the world feels a little bit smaller.
+Well and the thing is when you're driving First off, the windshield of the car kind of frames the world for you when you're on that kind of a long road trip, and it becomes a static part of your environment, and then everything else is framed around it. So when you're driving through the Rockies or the Eastern Sierras, and you're in a giant valley, and there's you know 3,000-4,000 foot mountains on either side of you, the world feels a little bit smaller.
 
 [00:22:15] Adam:  
 Yeah.
@@ -1007,7 +1007,7 @@ The automobile solved this problem. It brought all sorts of new problems, but go
 Yeah,
 
 [00:25:07] Adam:  
-and the most beautiful thing about taking the train across the country, and we mirrored some of the trip that I took.
+And the most beautiful thing about taking the train across the country, and we mirrored some of the trip that I took.
 
 [00:25:12] Will:  
 Did you do Empire Builder from Seattle to Minnesota?
@@ -1022,7 +1022,7 @@ Well, and it's usually you're often going through such desolate parts of the cou
 No, and but again, still on the freeway, you're still looking at all this farmland. Most of the drive is really the nuts and bolts of America that you're driving through. And I think that when you have an autonomous car, it'll still be look. There's going to be plenty of people who will sleep the whole way there, but I don't think it's going to inhibit the ability to enjoy how beautiful this country is.
 
 [00:25:58] Norm:  
-and the attention
+And the attention
 
 [00:25:59] Adam:  
 [unclear: across].
@@ -1043,7 +1043,7 @@ I want to take all the pictures that we took. The boys and I both talked about t
 Oh, that's awesome
 
 [00:26:12] Adam:  
-to have as a memento.
+To have as a memento.
 
 [00:26:13] Will:  
 I was going to ask. This is your boys are about to finish high school.
@@ -1097,7 +1097,7 @@ Yeah, I was moving on island time.
 Yeah,
 
 [00:28:30] Adam:  
-and then I ended up in Toronto, hanging out with my friends on the Expanse, the sci-fi show whose panel I did at Comic Con.
+And then I ended up in Toronto, hanging out with my friends on the Expanse, the sci-fi show whose panel I did at Comic Con.
 
 [00:28:30] Will:  
 Oh, awesome!
@@ -1115,13 +1115,13 @@ And that's also going to show up on Tested later on. I don't want to spoil anyth
 It’s less than 10.
 
 [00:28:57] Adam:  
-it's 13. I think it's 13. It might be 10. Anyway,
+It's 13. I think it's 13. It might be 10. Anyway,
 
 [00:29:00] Will:  
-the rest of the season,
+The rest of the season,
 
 [00:29:02] Adam:  
-the special effects and the acting and the camaraderie and the ensemble only gets better.
+The special effects and the acting and the camaraderie and the ensemble only gets better.
 
 [00:29:07] Will:  
 Well, the stuff that we watched and talked about on the show basically gets you through the prologue, for all intents and purposes.
@@ -1139,7 +1139,7 @@ Well, so the show only gets better all the way through the whole first season, a
 Yeah,
 
 [00:29:34] Adam:  
-so it's all because of the dedication of the crew. And like, I'm just going to gush about it for months because I've rarely been on a set where every single person from the painter to the showrunner was having the time of their lives and really enjoying working with each other. And there's not like four huge sound stages and giant three-story sets and spaceships and ice tunnels and all sorts of amazing stuff. Yeah, it was great.
+So it's all because of the dedication of the crew. And like, I'm just going to gush about it for months because I've rarely been on a set where every single person from the painter to the showrunner was having the time of their lives and really enjoying working with each other. And there's not like four huge sound stages and giant three-story sets and spaceships and ice tunnels and all sorts of amazing stuff. Yeah, it was great.
 
 [00:29:58] Will:  
 I can't. I have not had a lot of time to watch TV. I can't wait to watch where it goes from where it ended.
@@ -1169,7 +1169,7 @@ Yeah, just came back 18 days from the high Arctic with Joey.
 From top of the world,
 
 [00:30:30] Norm:  
-top of the world.
+Top of the world.
 
 [00:30:30] Will:  
 Did you get to the North Pole?
@@ -1178,7 +1178,7 @@ Did you get to the North Pole?
 Did not get to the North Pole. This wasn't the specific trip there. But at one point, the last tease I'll say is, at one point, we sat down and thought about it, and basically, I guess there are fewer than 100 people north of us in the world, out of 7 billion. So
 
 [00:30:44] Adam:  
-that's significant because on the South Pole there's like 10,000 people. Yeah, right on the South Pole.
+That's significant because on the South Pole there's like 10,000 people. Yeah, right on the South Pole.
 
 [00:30:50] Will:  
 Well, only during the summer though.
@@ -1217,7 +1217,7 @@ It's the wrong time of year, right?
 Summer, so
 
 [00:31:03] Will:  
-so it's light all the time,
+So it's light all the time,
 
 [00:31:03] Norm:  
 All the time.
@@ -1229,7 +1229,7 @@ Oh, bummer.
 Yeah,
 
 [00:31:03] Will:  
-that's the yeah. Well, never mind. Wasted trip, I guess.
+That's the yeah. Well, never mind. Wasted trip, I guess.
 
 [00:31:10] Norm:  
 So many regrets.
@@ -1274,7 +1274,7 @@ Love that.
 And it was Norm and Gary
 
 [00:31:43] Norm:  
-up at four o'clock in the morning. You mean stayed up all night?
+Up at four o'clock in the morning. You mean stayed up all night?
 
 [00:31:45] Will:  
 Well, you stayed up all night because you are insane. But you and Gary and Wes, I think, and I were in the car, and you and Wes were asleep in the back, and Gary was laying down in the bench, just DJing music the whole way. And he had just told us that he his wife was pregnant. And it was one of those. It was one of those ones like this is a like change is coming. Right.
@@ -1292,7 +1292,7 @@ And they love some great old time rock and roll. We're listening to Jimi Hendrix
 Yeah,
 
 [00:32:49] Adam:  
-like I'm, it's ringing through my head ever since.
+Like I'm, it's ringing through my head ever since.
 
 [00:32:53] Will:  
 I heard Sammus at XOXO this weekend. She did a little performance during her talk. It's unbelievable, and I listened to all of her albums on the way back and was just blown away. I'll I'll play yeah
@@ -1307,10 +1307,10 @@ Okay
 All right.
 
 [00:33:07] Will:  
-see you guys next week
+See you guys next week
 
 [00:33:08] Adam:  
-see you next week
+See you next week
 
 [00:33:09] Will:  
 Bye guys.

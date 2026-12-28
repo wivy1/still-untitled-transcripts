@@ -59,13 +59,13 @@ Okay.
 I watched him look like a deer in the headlights for just a second, and then he was like, " Well, let's do this." Welcome to, and he did.
 
 [00:01:45] Will:  
-got the head swirl and everything. [unclear: That's good. Yeah / Yeah, he did a little bit. Oh].
+Got the head swirl and everything. [unclear: That's good. Yeah / Yeah, he did a little bit. Oh].
 
 [00:01:48] Simone:  
 There's a head
 
 [00:01:48] Will:  
-swirl. That's my move. Yeah. It's a whole up. It's a whole body performance over here.
+Swirl. That's my move. Yeah. It's a whole up. It's a whole body performance over here.
 
 [00:01:52] Adam:  
 Yeah. So you were talking about sacking somebody.
@@ -80,7 +80,7 @@ Because well, look, I just want to say that like I don't think that the reason t
 Well, and I don't want to give specifics, but so it was basically about not following style
 
 [00:02:19] Adam:  
-guidelines.
+Guidelines.
 
 [00:02:26] Unknown speaker:  
 [unclear: His name was / The person’s name is] James Patterson, and they live at [unclear: 13th Road / thirteen rude / 13 Rood].
@@ -155,7 +155,7 @@ Like how is this going to translate into a GIF? And I think it's such a good rul
 [unclear: you can / That’s so good].
 
 [00:04:05] Simone:  
-just explain it in a seven-second.
+Just explain it in a seven-second.
 
 [00:04:07] Adam:  
 That's so funny.
@@ -170,7 +170,7 @@ That's super good focusing technique. But I've never seen any [unclear: giraffes
 Let's not litigate this one. I wrote Mythbusters episodes along the same exact lines, which was I always I knew I was in a good place if I knew precisely what the last experiment would be. I knew the punchline. As long as I know the punchline, I can write the episode towards that and keep it kind of floating until then. But yeah, I need to know the punchline
 
 [00:04:40] Unknown speaker:  
-first.
+First.
 
 [00:04:41] Will:  
 Well, it's about giving like figuring out what the surprise and delight moment is for the audience, right?
@@ -194,7 +194,7 @@ Oh, yeah.
 No ninjas." You had done an episode
 
 [00:05:36] Adam:  
-about ninjas. [unclear: Yeah / Okay]. He said, " You guys did an episode about ninjas. There are no ninjas. The ninja line was broken in the 18th century. It's ludicrous for you to do. It's like doing an episode about Minutemen."
+About ninjas. [unclear: Yeah / Okay]. He said, " You guys did an episode about ninjas. There are no ninjas. The ninja line was broken in the 18th century. It's ludicrous for you to do. It's like doing an episode about Minutemen."
 
 [00:05:47] Will:  
 Okay.
@@ -206,7 +206,7 @@ And I was like, " Oh, all right." And then one of his writers was like, " Well, 
 Yes, and
 
 [00:06:32] Adam:  
-what's that? Well, but even more than that, I said, 'How do you both know where the joke was going?'" And he said, " Any comedy writer worth his salt understands the punchline right off the premises instantly. The goal is take as long as you can to get there without wasting anybody's time.
+What's that? Well, but even more than that, I said, 'How do you both know where the joke was going?'" And he said, " Any comedy writer worth his salt understands the punchline right off the premises instantly. The goal is take as long as you can to get there without wasting anybody's time.
 
 [00:06:46] Simone:  
 That would be a fun like game to play where you watch comedy and you all had to pause at different increments and you have to guess what the punchline is. Where are they going with this joke? It's like Jeopardy, but with comedy.
@@ -251,13 +251,13 @@ I was like, I was laughing.
 But I've always been confused about the expression " balls deep." Do we want to dive  into
 
 [00:07:53] Will:  
-this? No, we can't talk about that one here. We can talk about
+This? No, we can't talk about that one here. We can talk about
 
 [00:07:55] Adam:  
 " balls to the
 
 [00:07:57] Will:  
-wall" if you'd like, Simone.
+Wall" if you'd like, Simone.
 
 [00:07:58] Simone:  
 Poor confused Swede.
@@ -293,7 +293,7 @@ Yeah.
 Anyway,
 
 [00:08:43] Will:  
-so there was a segue in there somewhere.
+So there was a segue in there somewhere.
 
 [00:08:45] Adam:  
 We promised. We promised last week that Simone would tell a story, and let me just preface this story by saying I found Simone's amazing videos online, and then we started corresponding, and you became part of the tested family, and then you moved to San Francisco, and you were here for like two months before you revealed to me this story. Which I found astounding that you could keep it to yourself for that long.
@@ -302,7 +302,7 @@ We promised. We promised last week that Simone would tell a story, and let me ju
 I was worried I was going to insult you. You
 
 [00:09:19] Adam:  
-never know.
+Never know.
 
 [00:09:21] Will:  
 Were you like following him down the mission one day or something?
@@ -410,7 +410,7 @@ Whole Foods or Safeway.
 Yeah,
 
 [00:11:58] Simone:  
-but just let's track this back.
+But just let's track this back.
 
 [00:12:00] Will:  
 So you were in the grocery store.
@@ -437,7 +437,7 @@ Was it the last season?
 Yeah, I think
 
 [00:12:07] Adam:  
-so. Okay, it might have been. Oh yeah, you're right. You're right. You're right. Because we made like 8,000 labeled cans of like, [unclear: Oh, my God / …].
+So. Okay, it might have been. Oh yeah, you're right. You're right. You're right. Because we made like 8,000 labeled cans of like, [unclear: Oh, my God / …].
 
 [00:12:17] Simone:  
 Yeah, it was wild. I mean,
@@ -491,7 +491,7 @@ But we did take it. We took a photo, right? Did we take a photo with everybody?
 I can’t remember, maybe we should [unclear: find us / …]. We usually
 
 [00:12:58] Adam:  
-do that.
+Do that.
 
 [00:12:58] Simone:  
 I did take a photo with Jamie. He was very grumpy.
@@ -539,25 +539,25 @@ One of the last. The still. When you guys made those gorgeous stills, we came ou
 Oh right, that was the Alameda County Sheriff’s
 
 [00:13:50] Will:  
-bombing range, and we stood. I had no idea how far away that bunker is. A
+Bombing range, and we stood. I had no idea how far away that bunker is. A
 
 [00:13:55] Adam:  
 500
 
 [00:13:56] Will:  
-feet, which is amazing.
+Feet, which is amazing.
 
 [00:13:56] Adam:  
 Yeah,
 
 [00:13:56] Will:  
-but we were in there, and it was a long time because like it was unclear when they were going to explode.
+But we were in there, and it was a long time because like it was unclear when they were going to explode.
 
 [00:13:56] Adam:  
 Oh, it's just hours
 
 [00:13:56] Will:  
-of waiting, like hours and hours of waiting, and we were in there with Temple Grandin.
+Of waiting, like hours and hours of waiting, and we were in there with Temple Grandin.
 
 [00:14:07] Adam:  
 Oh, that day! Oh my God, that was so fun.
@@ -584,22 +584,22 @@ Or she's a good friend of hers in the East Bay. Yeah,
 Yeah, and we were just kind of just chatting, waiting for some stills to blow up. Yeah, which was
 
 [00:15:52] Simone:  
-sounds
+Sounds
 
 [00:15:52] Will:  
-like you had
+Like you had
 
 [00:15:53] Simone:  
-a better experience than I had.
+A better experience than I had.
 
 [00:15:55] Will:  
 Look, that grocery store episode. I apply the lessons learned in that every time I'm waiting in line at Safeway,
 
 [00:16:04] Adam:  
-which is
+Which is
 
 [00:16:04] Will:  
-because the lesson is it's the number of transactions. Not the amount of items. That's what that was one of the takeaways you had at the end of that episode.
+Because the lesson is it's the number of transactions. Not the amount of items. That's what that was one of the takeaways you had at the end of that episode.
 
 [00:16:12] Adam:  
 Oh, did I?
@@ -614,7 +614,7 @@ There's a lot to remember.
 Well, but the point was they can scan 50 things and 20 things in about the same amount of time, but actually swiping the card and signing the thing and all that stuff takes time. Yeah. And if God forbid you get somebody with a check
 
 [00:16:28] Adam:  
-we added that in occasionally.
+We added that in occasionally.
 
 [00:16:30] Simone:  
 Really?
@@ -623,7 +623,7 @@ Really?
 People
 
 [00:16:30] Simone:  
-like I'm so baffled here in the States. I'd never written a check prior to moving to the States.
+Like I'm so baffled here in the States. I'd never written a check prior to moving to the States.
 
 [00:16:34] Adam:  
 Yeah.
@@ -692,16 +692,16 @@ I wore my gloves and my hat this morning when I got in the car, despite it being
 You laugh,
 
 [00:17:28] Will:  
-but if you're here for five or six years,
+But if you're here for five or six years,
 
 [00:17:30] Simone:  
 Gosh,
 
 [00:17:30] Will:  
-you're gonna wake up one morning. Because I grew up in the mountains of Tennessee, where it actually like it's not Scandinavia cold, but it gets snowy and
+You're gonna wake up one morning. Because I grew up in the mountains of Tennessee, where it actually like it's not Scandinavia cold, but it gets snowy and
 
 [00:17:37] Adam:  
-cold. Simone wakes up every morning and chips the ice off of her bare feet in order to clomp to the bathroom.
+Cold. Simone wakes up every morning and chips the ice off of her bare feet in order to clomp to the bathroom.
 
 [00:17:43] Simone:  
 Like when I was living on a houseboat in Stockholm.
@@ -719,7 +719,7 @@ Did it get frozen in?
 Yeah, it got yeah totally gets frozen in. And also, like I came to a point when I realized it was colder in my kitchen than in my refrigerator. So I realized I could just turn 
 
 [00:17:43] Adam:  
-it off. The refrigerator was a heater.
+It off. The refrigerator was a heater.
 
 [00:18:04] Simone:  
 Yeah, the refrigerator was definitely a heater.
@@ -734,7 +734,7 @@ Yeah.
 And
 
 [00:18:13] Simone:  
-here in California.
+Here in California.
 
 [00:18:14] Will:  
 No, no, I was in Tennessee, so same thing. But we had to winterize Yeah. It's east in the mountains.
@@ -752,7 +752,7 @@ There are a lot of issues around that. I mean, especially because I always, I me
 I like the rocking, but you were describing to us in one of our early phone calls back at the beginning of our association. You were saying we're frozen in right now, and if you think it's quiet, you said we're hearing these cracks in the ice moving across the river that are making the whole boat
 
 [00:18:42] Simone:  
-vibrate. Yeah, it's either that. I mean, sometimes you can hear it. Almost sounds like whales because the ice gets these cracks and it's, but then as soon as it starts cracking up, it's just like scraping against a hull, and it's actually really loud.
+Vibrate. Yeah, it's either that. I mean, sometimes you can hear it. Almost sounds like whales because the ice gets these cracks and it's, but then as soon as it starts cracking up, it's just like scraping against a hull, and it's actually really loud.
 
 [00:19:11] Will:  
 Is it metal hull?
@@ -773,7 +773,7 @@ No, if you ever so, if you ever meet Jamie,
 Yeah,
 
 [00:19:32] Adam:  
-and you will again at some point, I suspect. You should talk to him about living on a boat because he lived on a sailboat for seven years.
+And you will again at some point, I suspect. You should talk to him about living on a boat because he lived on a sailboat for seven years.
 
 [00:19:39] Simone:  
 Yeah, yeah, I've been considering. Yeah, I'm looking to different living options here. [unclear: There’s houseboats / …]
@@ -833,7 +833,7 @@ You know when you blow your fireplace with the bellows and yeah, yeah, yeah, lik
 Yeah, the death tolls in like three people, very low,
 
 [00:21:39] Will:  
-very low,
+Very low,
 
 [00:21:39] Adam:  
 very. I'm glad not many people have been injured or killed.
@@ -848,7 +848,7 @@ Wow! Oh wow!
 So, well, because it's
 
 [00:22:13] Simone:  
-it's in all of the states.
+It's in all of the states.
 
 [00:22:14] Will:  
 In all the states, yeah. Well, because it's you know it's kind of centrally located on the east coast. So it's a few hours. It's a 10-hour drive from D.C. or five hours from Atlanta, and all of North Carolina is. It's easy to get to, and it's really really gorgeous. But yeah, it's really sad. Brutal. A lot of, I mean, it's the community as always. They do has pulled together in a really lovely way, and the Dollywood Foundation is giving money to everybody whose houses got burned down until they get back settled. And like, it's people are taking care of each other, which is always the kind of heartwarming thing that comes out of stuff like this.
@@ -866,7 +866,7 @@ Yeah.
 Well,
 
 [00:22:57] Will:  
-that’s sad.
+That’s sad.
 
 [00:22:59] Adam:  
 [unclear: Yeah. Well, we we / Really / That’s really, we, we, we]
@@ -875,10 +875,10 @@ that’s sad.
 just finished by singing Hallelujah and call it a 
 
 [00:23:01] Adam:  
-day. I don't think that we should
+Day. I don't think that we should
 
 [00:23:05] Unknown speaker:  
-slaughter.
+Slaughter.
 
 [00:23:05] Simone:  
 Wow.
@@ -929,7 +929,7 @@ Yeah.
 Lucky
 
 [00:23:46] Will:  
-you. How's that? How's that? We get. I don't. What are you? You have no common ground there.
+You. How's that? How's that? We get. I don't. What are you? You have no common ground there.
 
 [00:23:47] Adam:  
 Drawing a total blank. Actually, I already figured out their gift, and it's so cool. I'm gonna make two of them because I gotta make one for myself too. I'm gonna do it as a build on Tested.
@@ -941,7 +941,7 @@ So yeah, I was thinking about that too.
 I was like, I You should totally.
 
 [00:24:05] Simone:  
-want to do it as a build.
+Want to do it as a build.
 
 [00:24:06] Simone:  
 [unclear: Totally / Yeah].
@@ -956,7 +956,7 @@ I spent. I spent a good portion this week making new shelves for one of my walls
 Well. I do that too. I’m like, I could have done this, but I just want to do it on the fly, like right now. [unclear: And then it’s you / And then it’s / Yep. Yep. Then it’s, yeah],
 
 [00:24:25] Unknown speaker:  
-selfish, selfish people.
+Selfish, selfish people.
 
 [00:24:27] Simone:  
 Yeah, you’re
@@ -1004,10 +1004,10 @@ It’s the number of lessons I learned by screwing up my Kickstarter.
 The medium post is
 
 [00:25:01] Adam:  
-coming. [unclear: This is / Yeah. It’s just] amazing. How many
+Coming. [unclear: This is / Yeah. It’s just] amazing. How many
 
 [00:25:02] Will:  
-of those I’ve read. But so first, I have to say that i had no idea how difficult the crowdfunding campaigns are actually in practice. Like we have covered a lot of them, tested over the years, and I had like you looked at it and you are like, oh, this is like a feature length article with a video, right? And then it's absolutely way more work than a feature length article with a video.
+Of those I’ve read. But so first, I have to say that i had no idea how difficult the crowdfunding campaigns are actually in practice. Like we have covered a lot of them, tested over the years, and I had like you looked at it and you are like, oh, this is like a feature length article with a video, right? And then it's absolutely way more work than a feature length article with a video.
 
 [00:25:27] Simone:  
 So, in what ways is it more work? Like, what were the surprising parts?
@@ -1037,7 +1037,7 @@ I know it's terrible, right?
 What
 
 [00:26:50] Will:  
-what really? Well, like you wake up first thing in the morning, like where are? Okay, we got 50 more people. That's great. Okay, we need to get 200 people today.
+What really? Well, like you wake up first thing in the morning, like where are? Okay, we got 50 more people. That's great. Okay, we need to get 200 people today.
 
 [00:26:57] Simone:  
 Yeah.
@@ -1049,7 +1049,7 @@ And what really matters is that people out there are excited about this thing th
 Yeah,
 
 [00:27:03] Will:  
-which is the super cool thing, and I've never really done like I've never been in a position to do that before, so it's really exciting.
+Which is the super cool thing, and I've never really done like I've never been in a position to do that before, so it's really exciting.
 
 [00:27:03] Adam:  
 That's cool. Congratulations! I can’t wait to see how how it goes.
@@ -1067,22 +1067,22 @@ Yeah.
 Ooh,
 
 [00:27:15] Will:  
-we're gonna do hats.
+We're gonna do hats.
 
 [00:27:18] Simone:  
 Plug that
 
 [00:27:18] Adam:  
-hats
+Hats
 
 [00:27:20] Will:  
-hats. So like people will we'll put hats in the world that people can put on the guest's head.
+Hats. So like people will we'll put hats in the world that people can put on the guest's head.
 
 [00:27:20] Simone:  
 Yeah,
 
 [00:27:20] Will:  
-whichever whatever hat they want. Some dumb ones.
+Whichever whatever hat they want. Some dumb ones.
 
 [00:27:27] Adam:  
 Are you gonna end up with some gold farming?
@@ -1112,7 +1112,7 @@ But how are you feeling now? Because I feel like sometimes when you reach your g
 You just
 
 [00:27:45] Simone:  
-get a little bit deflated."
+Get a little bit deflated."
 
 [00:27:47] Will:  
 We have a pretty good plan of attack, and we have a like the Kickstarter has knocked loose a lot of interest in the thing that we've built, just the publicity we got around that, and so we are so busy that there is not time to be kind of deflated right now,
@@ -1121,13 +1121,13 @@ We have a pretty good plan of attack, and we have a like the Kickstarter has kno
 That’s good.
 
 [00:27:47] Will:  
-which is a good place to be. Yeah, it's a little terrifying, but yeah, like I'm we're confident that we can deliver what we've promised. We had it was a modest promise. We're only doing five episodes, so I feel pretty good about it. And we're really excited that people people yeah like it's fun to be on the other side of that. Yeah, and terrifying for after covering Kickstarter stuff since the very beginning.
+Which is a good place to be. Yeah, it's a little terrifying, but yeah, like I'm we're confident that we can deliver what we've promised. We had it was a modest promise. We're only doing five episodes, so I feel pretty good about it. And we're really excited that people people yeah like it's fun to be on the other side of that. Yeah, and terrifying for after covering Kickstarter stuff since the very beginning.
 
 [00:28:23] Adam:  
 It's gonna go great. So it's
 
 [00:28:25] Unknown speaker:  
-gonna go great. Yeah,
+Gonna go great. Yeah,
 
 [00:28:26] Simone:  
 Yeah.
@@ -1172,19 +1172,19 @@ And I realized why people would want to go skiing as a result of going skiing on
 Because it's warmer and it's
 
 [00:28:57] Will:  
-because there's snow instead of ice.
+Because there's snow instead of ice.
 
 [00:28:58] Adam:  
 Ah,
 
 [00:28:59] Will:  
-so where I learned to ski, you skied on. Solid sheets of packed ice that were made by machines.
+So where I learned to ski, you skied on. Solid sheets of packed ice that were made by machines.
 
 [00:29:04] Simone:  
 Yeah,
 
 [00:29:05] Will:  
-and if like if you're really good and fast, it's really exciting. But I'm not an alpine skier, so
+And if like if you're really good and fast, it's really exciting. But I'm not an alpine skier, so
 
 [00:29:10] Adam:  
 I only went skiing once.
@@ -1196,7 +1196,7 @@ Okay,
 In my whole life. We did. Really, yeah, it wasn't something I grew up doing. And then MythBusters did a week long, like eight days worth of an episode in Telluride, Colorado, which is unbelievable skiing. And we had a day off, and so some of the mountain rescue people were like, " Well, you know, we can take you out skiing." So I thought that was great. So I'm on the I turned I pick it up pretty quickly. I'm going down a blue route. I'm having a lot of fun. I'm falling, and I fall like a drunk. So I'm not getting hurt. [unclear: But the the / Yeah. Yeah. Yeah. Yeah. Yeah. The] second time I fall, I look back up the hill, and I can see that the mountain rescue people, the two who are like with me, shadowing me, are like practically losing their lunch, nauseous, watching me. Fall and I realized, oh my God, they've been told don't let him get hurt. Like I'm ruining their day by careening down this hill. So I got to the bottom and I was like, I think I'm good. And they were like, [unclear: Oh / oh, this call / oh, that’s cool]
 
 [00:30:09] Simone:  
-you broke Adam Savage. [unclear: Exactly / …].
+You broke Adam Savage. [unclear: Exactly / …].
 
 [00:30:10] Will:  
 He was your responsibility. I've had that responsibility before. The don't break Adam Savage job. It is not. It's not a fun job. So thank you for appreciating that.
@@ -1253,10 +1253,10 @@ What's going on in Toronto and Washington? Anything you can talk about?
 His his the pictures that you took in his LACMA. Exposition
 
 [00:31:59] Adam:  
-in the LACMA
+In the LACMA
 
 [00:32:00] Will:  
-in the LACMA was unbelievable.
+In the LACMA was unbelievable.
 
 [00:32:02] Adam:  
 That exhibition was so beautiful. We you weren't here last week when we talked about it, but
@@ -1271,7 +1271,7 @@ No, it was really, really thrilling and beautiful. And there’s a great book fr
 Yeah,
 
 [00:32:11] Adam:  
-it was not what I expected. I didn't realize how much of it would be on the inspiration. So really, a very small percentage was stuff from his films, and more of it was stuff that inspired his films.
+It was not what I expected. I didn't realize how much of it would be on the inspiration. So really, a very small percentage was stuff from his films, and more of it was stuff that inspired his films.
 
 [00:32:23] Will:  
 It’s stuff from his house,
@@ -1289,22 +1289,22 @@ Yeah, no, it’s a fabulous museum. I don't know if you've ever been.
 No,
 
 [00:32:51] Adam:  
-it's great. And right out front, there's this. What do you? What is the collective noun for street lamps? A
+It's great. And right out front, there's this. What do you? What is the collective noun for street lamps? A
 
 [00:32:58] Unknown speaker:  
 Um,
 
 [00:33:00] Adam:  
-there's like 80 street lamps in this tight grid. It's a sculpture by Chris Burden, and it's really really cool. And you can almost not take a bad picture of it. I will show you guys a picture, and then because it's rude to do that without
+There's like 80 street lamps in this tight grid. It's a sculpture by Chris Burden, and it's really really cool. And you can almost not take a bad picture of it. I will show you guys a picture, and then because it's rude to do that without
 
 [00:33:00] Will:  
-sharing, we’ll
+Sharing, we’ll
 
 [00:33:17] Adam:  
-make sure we post this online so that you guys can see. Come on, where is this
+Make sure we post this online so that you guys can see. Come on, where is this
 
 [00:33:22] Simone:  
-on your Instagram?
+On your Instagram?
 
 [00:33:24] Adam:  
 On the what the in the wait a second.
@@ -1367,7 +1367,7 @@ Okay. And then my Kickstarter is still live at at foovr.com/Kickstarter.
 Yes,
 
 [00:34:15] Will:  
-we have three more days, and there will be some dope stretch goals that go beyond hats. We might have a band leader.
+We have three more days, and there will be some dope stretch goals that go beyond hats. We might have a band leader.
 
 [00:34:26] Adam:  
 What?
@@ -1415,7 +1415,7 @@ It’s Quiet Uptown." [unclear: It’s so good / It’s so good. It’s so good]
 I have no idea what you're talking 
 
 [00:34:53] Adam:  
-about. I'll explain after the podcast. [unclear: And Simone / Yeah. Um, And Simone] is still awesome.
+About. I'll explain after the podcast. [unclear: And Simone / Yeah. Um, And Simone] is still awesome.
 
 [00:34:58] Simone:  
 Oh, thank you.

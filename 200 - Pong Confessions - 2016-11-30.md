@@ -41,7 +41,7 @@ So, what is ASMR?
 It's this bizarre phenomenon. I don't really know what it is. I've just seen these videos. It's a people speaking really faintly and just like a lot of mouth sounds and like plastics folding. It's just sounds, and people use it as a way to fall asleep. So.
 
 [00:02:34] Norm:  
-or relaxing. Like it's a phenomenon where some people their brains are very receptive to very comforting sounds, like the sounds of small whispers or popping. Bubble wrap, and there’s a whole. If you search YouTube there's a whole genre of people who make these videos.
+Or relaxing. Like it's a phenomenon where some people their brains are very receptive to very comforting sounds, like the sounds of small whispers or popping. Bubble wrap, and there’s a whole. If you search YouTube there's a whole genre of people who make these videos.
 
 [00:02:55] Simone:  
 And It's really like when you watch it; it's like really, it's comforting in some way. It's also really unsettling. But I think what it did, does is it gives this like false, or it gives this like feeling of intimacy because you're so you feel like you're so close to this person and that they're kind of whispering into your ear.
@@ -62,7 +62,7 @@ Norm goes dark.
 How’s marriage treating, No.
 
 [00:03:26] Adam:  
-and we were also talking about how freaking cold it is here today. It is when I went to get coffee. I came home and changed my jacket because it's 46 degrees outside. Which I know the I know where you are. It's a lot freaking colder, but in San Francisco, 46 degrees is a noteworthy cold.
+And we were also talking about how freaking cold it is here today. It is when I went to get coffee. I came home and changed my jacket because it's 46 degrees outside. Which I know the I know where you are. It's a lot freaking colder, but in San Francisco, 46 degrees is a noteworthy cold.
 
 [00:03:47] Norm:  
 Yeah, and this is Fahrenheit.
@@ -71,7 +71,7 @@ Yeah, and this is Fahrenheit.
 This is Fahrenheit. Yeah,
 
 [00:03:50] Simone:  
-just let us whine.
+Just let us whine.
 
 [00:03:51] Norm:  
 So this is our first time getting together. First time for you on the podcast, in a while Simone, but we just had Thanksgiving.
@@ -80,16 +80,16 @@ So this is our first time getting together. First time for you on the podcast, i
 Wait, first
 
 [00:03:58] Simone:  
-first time
+First time
 
 [00:03:59] Norm:  
-in a while. Oh,
+In a while. Oh,
 
 [00:04:00] Simone:  
-in a while,
+In a while,
 
 [00:04:00] Norm:  
-in a while, Simone. But we just had Thanksgiving, American Thanksgiving.
+In a while, Simone. But we just had Thanksgiving, American Thanksgiving.
 
 [00:04:06] Simone:  
 Yeah, it was very American.
@@ -98,7 +98,7 @@ Yeah, it was very American.
 How did you guys celebrate it,
 
 [00:04:08] Adam:  
-our American holiday?
+Our American holiday?
 
 [00:04:10] Simone:  
 It was I asked my American friends that I celebrated with. Am I an American girl now, just like Pinocchio? Am I a real girl now? But no, it was nice. I celebrated with some of my like the swing community. So some of the people that I danced with. So we were just like playing music. I was playing the washboard, which I've never done before. Yeah, yeah, it was a lot of fun. We’re just singing and eating food and.
@@ -122,7 +122,7 @@ Are you a good ping pong player?
 Uh, no, like I've lived in China. I have
 
 [00:05:10] Unknown speaker:  
-some moves.
+Some moves.
 
 [00:05:11] Simone:  
 I have some moves, but no, I'm definitely not. I mean, I'm not a great ping pong player in any way. He was pretty great, and but it was just like he just like crushed me in a way that I felt when I was a kid and I lost in a game, and it was just like not fun because usually I'm a pretty good loser. But
@@ -137,7 +137,7 @@ No,
 Yes,
 
 [00:05:40] Simone:  
-the meanest thing I’ve ever heard.
+The meanest thing I’ve ever heard.
 
 [00:05:41] Adam:  
 He, the other thing he was famous for saying in pool, like golf, you can handicap your opponent if you guys are of unequal skills. So you would call that spotting. So if you're playing a game of straight pool to 50 points, you can spot your opponent 10 points if they're slightly less proficient than you, and say the first one of us to 50 wins, but you already start with 10 points.
@@ -164,7 +164,7 @@ Wow. I mean, that's in that scenario, you're playing 49. You're gonna sink 49 of
 It's the duration. Yeah. No, it's waiting for. Yeah. No. It This is why. This is why. I was never ever going to be a truly great pool player. I just…
 
 [00:06:43] Simone:  
-because you're too nice.
+Because you're too nice.
 
 [00:06:44] Adam:  
 I lack that killer spirit.
@@ -260,7 +260,7 @@ That's something else.
 Proper
 
 [00:09:47] Adam:  
-the repeat visitors you the people you keep seeing in these videos clearly they're amazing. And there are some tournament hits, like one guy returns a ping pong volley from below the level of the table, and the ping pong ball crawls up and just touches the corner of the table, and then goes back down.
+The repeat visitors you the people you keep seeing in these videos clearly they're amazing. And there are some tournament hits, like one guy returns a ping pong volley from below the level of the table, and the ping pong ball crawls up and just touches the corner of the table, and then goes back down.
 
 [00:10:04] Unknown speaker:  
 Amazing.
@@ -269,7 +269,7 @@ Amazing.
 I mean, this is
 
 [00:10:07] Norm:  
-level spin. Yeah, we had the Summer Olympics this year, I believe, and one of the best things come out of that was photos of competitive ping pong players as they would take these high, like telephoto lens, zoom in as the ball goes right up to their faces, their intense look of their faces as they would about smack the ball. Yeah.
+Level spin. Yeah, we had the Summer Olympics this year, I believe, and one of the best things come out of that was photos of competitive ping pong players as they would take these high, like telephoto lens, zoom in as the ball goes right up to their faces, their intense look of their faces as they would about smack the ball. Yeah.
 
 [00:10:28] Adam:  
 I can't get enough of those photos of tennis players in the middle of hits, their faces all contorted,
@@ -278,7 +278,7 @@ I can't get enough of those photos of tennis players in the middle of hits, thei
 Oh yeah,
 
 [00:10:36] Adam:  
-and the text is something like blah, blah, blah.
+And the text is something like blah, blah, blah.
 
 [00:10:38] Simone:  
 It's kind of like dogs catching balls in high speed.
@@ -326,7 +326,7 @@ It's like when computer scientists made it out of oscilloscopes like games out o
 Right
 
 [00:11:43] Norm:  
-scientific equipment. Yeah.
+Scientific equipment. Yeah.
 
 [00:11:45] Adam:  
 So I had a. I had. I had pong, and I would play it late at night. In my room, my parents let me have this black and white TV in my room, and my mom opens the door. What? I'm like 15, and I'm just there,
@@ -338,13 +338,13 @@ boop, boop, boop,
 boop
 
 [00:11:52] Adam:  
-for hours, hours, and she's like, she comes in, and of course kids are really good at this. Like, covers with a blanket, everything's on, pretend to be asleep. And she's like, " Are you playing pong?" I'm like, " Hmm, what? No."
+For hours, hours, and she's like, she comes in, and of course kids are really good at this. Like, covers with a blanket, everything's on, pretend to be asleep. And she's like, " Are you playing pong?" I'm like, " Hmm, what? No."
 
 [00:12:11] Norm:  
 Yeah, It’s such an
 
 [00:12:12] Simone:  
-innocent thing that she thought. She's like, " That you're playing pong." You could have been done doing much worse things when you’re 15, alone in your bed.
+Innocent thing that she thought. She's like, " That you're playing pong." You could have been done doing much worse things when you’re 15, alone in your bed.
 
 [00:12:19] Adam:  
 No, that was as bad as it got for me.
@@ -353,10 +353,10 @@ No, that was as bad as it got for me.
 Oh my God
 
 [00:12:22] Adam:  
-some pong with the euphemism,
+Some pong with the euphemism,
 
 [00:12:24] Simone:  
-wild Adam. Wow, really wild.
+Wild Adam. Wow, really wild.
 
 [00:12:27] Norm:  
 Those electronic balls.
@@ -458,7 +458,7 @@ What I've said always about his films, and he has his oeuvre is getting bigger a
 Yep,
 
 [00:14:41] Norm:  
-and some time in the film, some part in the film.
+And some time in the film, some part in the film.
 
 [00:14:43] Simone:  
 Did you get any gut punches?
@@ -497,7 +497,7 @@ That is so cool.
 It's really amazing. And by the way, your
 
 [00:16:03] Norm:  
-how many people can go through it at once?
+How many people can go through it at once?
 
 [00:16:04] Adam:  
 It's about like 15 or so.
@@ -506,7 +506,7 @@ It's about like 15 or so.
 Okay,
 
 [00:16:07] Adam:  
-so it's very. It still feels very intimate, and wherever you look is rain. So if you're standing next to someone and they're like five feet away, there's rain between you and them, but around you there's no rain.
+So it's very. It still feels very intimate, and wherever you look is rain. So if you're standing next to someone and they're like five feet away, there's rain between you and them, but around you there's no rain.
 
 [00:16:18] Norm:  
 Wow. Can you combine spaces and create a bubble?
@@ -518,7 +518,7 @@ So there's only so many they can have it there at once. This is an exhibit that 
 Yeah, yeah, yeah.
 
 [00:16:21] Adam:  
-because you see the drops and the lighting is such that the drops are really bright. It is absolutely gorgeous. I tweeted some photos from it, and the Guillermo exhibit. I managed to catch it on its last day. So I go to LA like once a week, and then for the last two months, not at all. So it was great. I caught it on the last day. It's a beautiful exhibit. It is. So I don't know if you know, Guillermo del Toro, the filmmaker, released a bunch of art from his collection. So only, I'd say maybe only 30% was pieces of stuff and ephemera from Guillermo's films. But there's a lot of super beautiful original artwork, original Moebius, original Edward Gorey, original Drew Struzan stuff, artwork that he found inspiring, books and volumes and automata that he had purchased.
+Because you see the drops and the lighting is such that the drops are really bright. It is absolutely gorgeous. I tweeted some photos from it, and the Guillermo exhibit. I managed to catch it on its last day. So I go to LA like once a week, and then for the last two months, not at all. So it was great. I caught it on the last day. It's a beautiful exhibit. It is. So I don't know if you know, Guillermo del Toro, the filmmaker, released a bunch of art from his collection. So only, I'd say maybe only 30% was pieces of stuff and ephemera from Guillermo's films. But there's a lot of super beautiful original artwork, original Moebius, original Edward Gorey, original Drew Struzan stuff, artwork that he found inspiring, books and volumes and automata that he had purchased.
 
 [00:17:23] Norm:  
 It's from his cave.
@@ -542,7 +542,7 @@ The one thing I was curious about was somebody had tweeted to me. A couple of pe
 Yes,
 
 [00:18:26] Adam:  
-from Hellboy there, and I couldn't quite tell from the photos people had sent me if he was exhibiting the mecha hand that I made and gave him, or if the one on exhibit was the original. And it turned out it was the original built by Mike Elizalde and the amazing people at Spectral Motion. So he had yeah, that was a terrific exhibit. It was really really lovely to go through. Obviously I ran into a lot of fans in that exhibit. I got to talk to a lot of people who love Tested. Hey, I'm giving you a shout out. Oh, there's my compressor going.
+From Hellboy there, and I couldn't quite tell from the photos people had sent me if he was exhibiting the mecha hand that I made and gave him, or if the one on exhibit was the original. And it turned out it was the original built by Mike Elizalde and the amazing people at Spectral Motion. So he had yeah, that was a terrific exhibit. It was really really lovely to go through. Obviously I ran into a lot of fans in that exhibit. I got to talk to a lot of people who love Tested. Hey, I'm giving you a shout out. Oh, there's my compressor going.
 
 [00:18:56] Unknown speaker:  
 What’s that?
@@ -629,7 +629,7 @@ I never realized his last name was Family until I we were checking into the forc
 What?
 
 [00:20:59] Adam:  
-and she was like, " Mr. Family is already here," and I'm like, " Family?"
+And she was like, " Mr. Family is already here," and I'm like, " Family?"
 
 [00:21:02] Simone:  
 I didn't even thought about that.
@@ -647,7 +647,7 @@ Oh, what a good last name.
 Yeah,
 
 [00:21:09] Simone:  
-that's great.
+That's great.
 
 [00:21:10] Adam:  
 Yeah. So we found we talked about this, but Joey was telling us when he travels, when he gets home after lots of travel, this is good because you've been traveling a lot too.
@@ -662,10 +662,10 @@ How he downregulates is he makes pasta. He hand rolls and cuts pasta in his kitc
 Joey Family making
 
 [00:21:32] Norm:  
-pasta. Makes his own pasta
+Pasta. Makes his own pasta
 
 [00:21:33] Simone:  
-from scratch.
+From scratch.
 
 [00:21:34] Norm:  
 Yeah.
@@ -710,7 +710,7 @@ If that's a spoiler alert to you deserve to be spoiled.
 Exactly. When Sonny gets killed in the very first note he makes on it, he writes, " Um, oh no, not Sonny!" When Michael shoots Sollozzo and the police captain Coppola writes a red mist of blood, Hmm, and sure enough, in the film, there it is. It's like this first impression he has of how the scene should play out, and it's there in black and white. It's just a gorgeous book, and he's a lovely talker. I think I asked five questions in
 
 [00:23:20] Norm:  
-in all stories
+In all stories
 
 [00:23:20] Adam:  
 75 minutes, and he just had story after story.
@@ -752,7 +752,7 @@ Oh, she's holding herself.
 The clock's
 
 [00:24:09] Norm:  
-ticking.
+Ticking.
 
 [00:24:10] Simone:  
 People who have their own art exhibits.
@@ -806,7 +806,7 @@ Oh, but it is really nerve wracking. Yeah, kids.
 Simone, since we had you on the podcast last, you traveled. You went back to Sweden. You came back. You were
 
 [00:25:37] Adam:  
-gone for a month.
+Gone for a month.
 
 [00:25:38] Simone:  
 Yeah, I was in Scotland.
@@ -830,7 +830,7 @@ You know,
 I signed a contract. So it was. I felt really terrible. It was this like
 
 [00:26:14] Adam:  
-you drew them to Scotland and then you left.
+You drew them to Scotland and then you left.
 
 [00:26:15] Simone:  
 Yeah, I was like, I'm going to show you that I'm still dedicated to being family, friends, and family. Sorry, I'll have to bail.
@@ -899,22 +899,22 @@ Yeah, good. So I didn't realize that was part of that build. Awesome.
 Yeah, it was so much fun, and it was just nice because I yeah I'd been on the move for almost a month, and just being able to be in a workshop and actually get to build some things was really nice. Yeah, it's like pasta for me
 
 [00:28:55] Norm:  
-making
+Making
 
 [00:28:56] Adam:  
-pasta. No, I know I after during one of our trips I did the math by the way I've flown almost 130,000 miles
+Pasta. No, I know I after during one of our trips I did the math by the way I've flown almost 130,000 miles
 
 [00:29:05] Norm:  
-this year
+This year
 
 [00:29:05] Adam:  
-this year
+This year
 
 [00:29:06] Simone:  
-this year this is the most how how what's the
+This year this is the most how how what's the
 
 [00:29:09] Norm:  
-circumference of the earth
+Circumference of the earth
 
 [00:29:10] Adam:  
 Yeah thanks every from Budapest London all through the United States and to New Zealand and Australia so
@@ -926,13 +926,13 @@ I think it's more than the circumference of the earth
 Yeah yeah yeah yeah I wonder how many times
 
 [00:29:23] Adam:  
-the diameter this the circumference of the earth is about 22,000 miles okay yeah so
+The diameter this the circumference of the earth is about 22,000 miles okay yeah so
 
 [00:29:29] Norm:  
-so five times around the earth
+So five times around the earth
 
 [00:29:32] Simone:  
-good job
+Good job
 
 [00:29:32] Adam:  
 Anyway so one of the times I got back on a Sunday afternoon and Monday morning I woke up and like I got up and my wife was like you're just going to the shop you're just getting up and going you got back last night you're going to the shop and I'm like Baby, I haven't got my hands dirty in a month. I think I told the story on the podcast already. Anyway, yeah, that's my. That's how I downregulate.
@@ -1016,7 +1016,7 @@ Uh, well, I can tell you a couple of weeks ago, but uh, yeah, it was. I was in I
 Yeah.
 
 [00:30:50] Norm:  
-in the Midwest.
+In the Midwest.
 
 [00:30:51] Adam:  
 Yeah, man.
@@ -1070,7 +1070,7 @@ I've had a couple of cities where I felt, oh, I could live here. One of them, in
 Oh,
 
 [00:31:49] Adam:  
-one of the most beautiful little towns I have ever been to.
+One of the most beautiful little towns I have ever been to.
 
 [00:31:53] Norm:  
 Yeah,
@@ -1103,7 +1103,7 @@ I live near the statue.
 Let's not talk about the past. Let's talk about
 
 [00:32:22] Simone:  
-today. Yeah,
+Today. Yeah,
 
 [00:32:23] Norm:  
 I put that behind me.
@@ -1115,7 +1115,7 @@ Yeah, it's traumatic. I miss it a lot.
 It's been a month since Halloween, hasn't it? Yeah, almost. It’s been almost a month since Halloween,
 
 [00:32:32] Simone:  
-and since my birthday.
+And since my birthday.
 
 [00:32:34] Adam:  
 Since your birthday, happy happy birthday!
@@ -1205,7 +1205,7 @@ But it was funny. I actually talked to Kari Byron about hands.
 Oh, mannequin hands.
 
 [00:34:19] Simone:  
-and plastic hands.
+And plastic hands.
 
 [00:34:20] Adam:  
 Yeah.
@@ -1232,7 +1232,7 @@ Special discount.
 Name, yeah, name drop
 
 [00:34:46] Unknown speaker:  
-that, really?
+That, really?
 
 [00:34:46] Adam:  
 So you hung out with Kari for a day, and that came up.
@@ -1274,7 +1274,7 @@ Yeah. I do want to give a shout out. Will's not here this week, but he does have
 Yep,
 
 [00:35:51] Norm:  
-still going. So please check it out. You can search Foo VR on Kickstarter. I think he's really close to his goal. So it'd be great if you can help him out. And we'll be doing projects all this week. Lots of stuff going on.
+Still going. So please check it out. You can search Foo VR on Kickstarter. I think he's really close to his goal. So it'd be great if you can help him out. And we'll be doing projects all this week. Lots of stuff going on.
 
 [00:36:04] Adam:  
 A sorry, one other shout out. I tweeted earlier this week. My friend Ken Plume is doing a fundraiser for some stuff for surgery that he needs. Go check it out. Give him $5. Give him $10. Ken is literally one of the sweetest humans alive, and this is really important to him. And he's a very brave guy. So help him out.

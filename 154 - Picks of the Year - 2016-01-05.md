@@ -11,7 +11,7 @@ I'm gonna. I saw a rainbow on the way over here. Ah, yeah. Welcome to Still Unti
 I'm Adam,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:10] Adam:  
 Happy New Year!
@@ -32,7 +32,7 @@ Well, we often have a party. We did this year. We had a very intimate party, abo
 Oh,
 
 [00:00:36] Adam:  
-from a famous place over in the Sunset
+From a famous place over in the Sunset
 
 [00:00:39] Norm:  
 Kingdom of Dumpling.
@@ -86,10 +86,10 @@ Yeah, it seems like now's the time to start.
 Yeah, right. I myself have been taking pictures. I've been i've built every day this year so far, and I know it's only the third day, fourth day,
 
 [00:02:13] Will:  
-fourth day,
+Fourth day,
 
 [00:02:13] Adam:  
-fourth day. I want to build something every day, whether it means that if I'm in the middle of nowhere and I grab a coat hanger and my Leatherman and make something, yeah, that's what I do. But I'm going to build something and take a picture of it every single day.
+Fourth day. I want to build something every day, whether it means that if I'm in the middle of nowhere and I grab a coat hanger and my Leatherman and make something, yeah, that's what I do. But I'm going to build something and take a picture of it every single day.
 
 [00:02:27] Norm:  
 There's a psychology to the streak. of continuing to do something, whether it's for fitness or for creating something or making something. Jerry Seinfeld used to do it. He used to have a big calendar on his wall and mark a big X for every day he wrote right a joke. And then if you don't, once you have that hole there, like your brain doesn't want to. No, what bells against it?
@@ -122,7 +122,7 @@ Wow!
 So, highly recommended that
 
 [00:03:30] Norm:  
-the emergency sous vide.
+The emergency sous vide.
 
 [00:03:31] Will:  
 The like who I was sitting there, I was like, I open the I opened the oven two hours before the meat was supposed to be done because I was doing it. It's like you cook it at 150, 170 degrees as low as your oven goes. Yeah, and I opened the door and I stuck my hand in there. I was like, man, it feels a lot cooler than 170 degrees. Wait, it's room to,. Wait, this hasn't cooked at all. What's and it was the full on Christmas emergency. Yeah, and then it worked out, so it was all good. That's we had a really good time. Norm,
@@ -134,7 +134,7 @@ I was over at a friend's place in Alameda. Some friends have tested. Hung out wi
 Excellent, yeah. He
 
 [00:04:07] Norm:  
-ate a lot of chicken wings.
+Ate a lot of chicken wings.
 
 [00:04:09] Adam:  
 I'm going to do Rebecca's Quizotron.
@@ -179,7 +179,7 @@ spend some time with your kids,
 watch a movie. I've read several books over Christmas. Oh God, there's so much we haven't talked about. I spent the day over at intellectual ventures in Seattle. Ooh,
 
 [00:05:45] Will:  
-woo! Oh, hold on.
+Woo! Oh, hold on.
 
 [00:05:46] Adam:  
 No, I mean, look, I yes,
@@ -251,7 +251,7 @@ Yes.
 Applications for the next wave of astronauts
 
 [00:07:36] Adam:  
-right
+Right
 
 [00:07:36] Will:  
 is open are open until I think February 12th or February 16th. So that means ISS astronauts, the next wave of ISS astronauts, the next class, private spaceflight, so Dragon and the SpaceX and the Boeing capsules
@@ -305,7 +305,7 @@ What are the requirements?
 That would be the point at which he'd go. Adam, we're going to need to talk. Yeah,
 
 [00:08:30] Norm:  
-a little different than a quote for a book.
+A little different than a quote for a book.
 
 [00:08:32] Will:  
 Your attention span. Maybe.
@@ -347,7 +347,7 @@ What kind of shoes were you wearing?
 You should apply to their space program. In the
 
 [00:09:46] Adam:  
-back of this coffee house, you too can go to the moon.
+Back of this coffee house, you too can go to the moon.
 
 [00:09:50] Will:  
 Sorry, Holland. Anyway, to find out about that, go to. I think it's on USA. dot one jobs or whatever. It's the same place you apply to be a mailman.
@@ -383,7 +383,7 @@ Yeah, so last episode we did a big spoiler cast, and we ended the year without a
 Yes.
 
 [00:10:49] Norm:  
-from the past year, so why not kick off this year with things from last year that we want to recommend to people?
+From the past year, so why not kick off this year with things from last year that we want to recommend to people?
 
 [00:10:55] Adam:  
 Absolutely! Oh my gosh! So I didn't do my homework, and I don't have.
@@ -395,7 +395,7 @@ Yeah, well, how about to make it easy? Come up as we talk. Yeah, let's go. Let's
 I will tell you. Okay. I just finished * River of Dreams*, which is Rebecca Solnit, who's a wonderful writer. Her book about Eadweard Muybridge. Eadweard Muybridge, you would know if you've seen the running cycles of people running against a grid. He is. She makes a very powerful case that he is absolutely the father of motion picture cinema. In terms of letting people understand what was possible with the camera, but also how a camera like the train caused what was popularly referred to back then as the annihilation of time and space. And it is a beautifully written book. It is not quite a auto. It's not quite a biography. It's not quite a history. It's a little bit of both, but it's also a social commentary. I found it riveting all the way through, and it's an amazing story. He's also a local San Franciscan,
 
 [00:11:57] Norm:  
-and she writes about San Francisco history.
+And she writes about San Francisco history.
 
 [00:11:59] Adam:  
 She writes a lot about San Francisco history, and Stanford was his benefactor for the longest time. It's an incredible story, and if you think you know about Muybridge, you really don't because it's a much deeper story than I had any idea.
@@ -407,7 +407,7 @@ I can't wait to read that. That sounds fabulous. I read a book called I'm actual
 Oh, nice.
 
 [00:12:41] Will:  
-kind of give you like a well translated foreign novel gives you a really good glimpse into the mindset of a different culture.
+Kind of give you like a well translated foreign novel gives you a really good glimpse into the mindset of a different culture.
 
 [00:12:49] Adam:  
 Yeah,
@@ -431,7 +431,7 @@ I mean, that's a collaboration.
 It's yeah. Well, and Murakami actually speaks wonderful English, so he does look over his English translations and makes corrections. Apparently, which is one of the reasons his translations are so
 
 [00:13:11] Will:  
-beautiful. Yeah, I don't know who did the translation. It's uh, it's actually. Yeah, it doesn't say he may have actually written. He may have done the translation himself. I, I don’t know.
+Beautiful. Yeah, I don't know who did the translation. It's uh, it's actually. Yeah, it doesn't say he may have actually written. He may have done the translation himself. I, I don’t know.
 
 [00:13:18] Adam:  
 You don’t know how it ends, though. They could totally screw the pooch.
@@ -458,7 +458,7 @@ It's uh, it's been it's. I don't know if it's my favorite book of the year, but 
 Seveneves at length, and I mentioned Elizabeth Gilbert, the signature of all things. I
 
 [00:13:44] Will:  
-think it's next. Yeah,
+Think it's next. Yeah,
 
 [00:13:45] Adam:  
 it floored me. Totally floored me. It still sticks. It sticks with me still. Norm,
@@ -476,7 +476,7 @@ And one of my favorites of the year,
 Really,
 
 [00:13:57] Norm:  
-by far. I loved it.
+By far. I loved it.
 
 [00:13:58] Adam:  
 I don't think Emily Blunt will ever love me as much as I love her. Is she terrific in it?
@@ -554,16 +554,16 @@ that's great. I liked it more than the Bond movie.
 I liked it better than Ghost. I mean, I didn't like it better than Ghost Protocol
 
 [00:16:00] Adam:  
-the same movie as the Bond movie.
+The same movie as the Bond movie.
 
 [00:16:01] Norm:  
 Well, the same premise,
 
 [00:16:02] Adam:  
-identical films,
+Identical films,
 
 [00:16:03] Norm:  
-so much better written and more fun.
+So much better written and more fun.
 
 [00:16:05] Adam:  
 That's the thing. I found it very entertaining. And oh speaking of Mission Impossible and Simon Pegg, I watched Man Up, the romantic comedy starring Simon Pegg and the unbelievably wonderful and beautiful Lake Bell. Lake Bell,
@@ -593,7 +593,7 @@ It's not. I don't think it's Edgar Wright.
 You don't like
 
 [00:16:34] Norm:  
-not Edgar Wright, not Hot Fuzz.
+Not Edgar Wright, not Hot Fuzz.
 
 [00:16:35] Adam:  
 Look it up, but it's very funny. It's very sweet. Lake Bell, you might know if you ever saw How to Make It in America, which was a terrific two shortly run series.
@@ -650,7 +650,7 @@ Did you see the edit of Inside Out?
 Someone with just Riley
 
 [00:18:39] Norm:  
-with just the it's called the outside Inside Out.
+With just the it's called the outside Inside Out.
 
 [00:18:42] Adam:  
 They cut all the inside guts out.
@@ -662,7 +662,7 @@ So it's just
 And how long is it? It's
 
 [00:18:44] Will:  
-like 12 minutes,
+Like 12 minutes,
 
 [00:18:45] Norm:  
 15 minutes, and it makes perfect sense as a short film.
@@ -830,7 +830,7 @@ I watched it. Like I watched it. Like I said, each one is a little bit less movi
 You might not be able to take its gore on repeated viewing. I
 
 [00:23:30] Norm:  
-think if you look at the oeuvre of a of Tarantino, Inglourious Basterds and Django work. They're similar movies. They're timepieces. They're revenge movies.
+Think if you look at the oeuvre of a of Tarantino, Inglourious Basterds and Django work. They're similar movies. They're timepieces. They're revenge movies.
 
 [00:23:41] Will:  
 Well, they're about building tension and releasing it all at once.
@@ -881,7 +881,7 @@ Hong Kong. It's a great film. To it's a great adaptation. I know because only th
 The cloth with which Scorsese cuts the film out of is made of America and Boston. Right,
 
 [00:25:28] Adam:  
-and well, and then there's also the fact that it was only in the edit that they decided to put the opening credits 15 minutes in.
+And well, and then there's also the fact that it was only in the edit that they decided to put the opening credits 15 minutes in.
 
 [00:25:34] Will:  
 Really,
@@ -914,7 +914,7 @@ I watched all of it over the break.
 Oh,
 
 [00:26:11] Norm:  
-and it's fantastic. I mean, if you like Scorsese and his love for America and mob stories, it's one of them.
+And it's fantastic. I mean, if you like Scorsese and his love for America and mob stories, it's one of them.
 
 [00:26:18] Adam:  
 I okay all right.
@@ -929,7 +929,7 @@ A lot of it's a lot of work. It's a lot of viewing.
 57 hours. There's
 
 [00:26:23] Adam:  
-a
+A
 
 [00:26:25] Will:  
 That’s a lot of wild damage. Yeah,
@@ -962,7 +962,7 @@ Yeah.
 Oh, and new Super Mario Brothers, the ones from like three years ago. And it turns out, and you use the Wii U, so use that. That has a touchpad with a stylus. You can place blocks. You basically everybody who's ever played Mario understands the rules of this world, right? Right. Go right. You jump
 
 [00:27:09] Adam:  
-can make really difficult
+Can make really difficult
 
 [00:27:10] Will:  
 You smash blocks. You can make incredibly difficult ones. It's much harder to make something that's easier and fun than to make something that's insanely difficult. It turns out.
@@ -974,7 +974,7 @@ I was hanging out with my nephew, my lovely nephew, up in Portland over Christma
 Yeah,
 
 [00:27:28] Adam:  
-on his phone, on a -.
+On his phone, on a -.
 
 [00:27:29] Will:  
 On it's only on the Wii U.
@@ -1181,10 +1181,10 @@ It's unless you actually sit and watch a real stopmo animator do his thing, it's
 Well, and so what we saw with the Tippett shoot, I mean, they were just animating characters. When you're doing an actual stop motion shoot in a stop motion set, you have to the sets. When you see that scene where the scene the background seems alive, and there's a bird flying through, and there's water flowing,
 
 [00:34:52] Adam:  
-every last thing has been touched by a person. Every frame, 24 frames a second, 60 seconds a minute. I mean,
+Every last thing has been touched by a person. Every frame, 24 frames a second, 60 seconds a minute. I mean,
 
 [00:34:58] Norm:  
-breaking space time.
+Breaking space time.
 
 [00:34:59] Will:  
 Yes, you're saying every frame is a painting.
@@ -1250,4 +1250,4 @@ So we'll see you guys next week.
 Bye. Bye, guys.
 
 [00:36:25] Norm:  
-and thanks for you guys for listening. Until then, we'll see you next time. Bye.
+And thanks for you guys for listening. Until then, we'll see you next time. Bye.

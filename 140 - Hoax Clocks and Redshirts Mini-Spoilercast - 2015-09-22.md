@@ -11,7 +11,7 @@ Today, sorry for the double ads. Today, we were actually doing two today because
 I'm Adam,
 
 [00:01:27] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:27] Adam:  
 So as I was saying, I got this tent for the roof rack of my Land Cruiser.
@@ -20,7 +20,7 @@ So as I was saying, I got this tent for the roof rack of my Land Cruiser.
 Yes,
 
 [00:01:34] Will:  
-as one does.
+As one does.
 
 [00:01:34] Adam:  
 As one does. And oh, just because I'm like kind of obsessed, and I think camping a lot these days, I was thinking one of the standard things in science fiction books is people visit other planets and they set up perimeter alarms.
@@ -35,13 +35,13 @@ Right. That's a standard science fiction trope.
 You put the stakes in the ground, and then when
 
 [00:01:57] Adam:  
-they call them whalers or hailers or something,
+They call them whalers or hailers or something,
 
 [00:02:00] Will:  
-the salt sucking monster comes up. Yeah, the alarm goes off. Right,
+The salt sucking monster comes up. Yeah, the alarm goes off. Right,
 
 [00:02:02] Norm:  
-five feet tall.
+Five feet tall.
 
 [00:02:04] Adam:  
 So I did a search on eBay. Perimeter alarm. Turns out, there is like 20 different companies that make exactly this.
@@ -62,7 +62,7 @@ as the trip wires, and you can buy those right. So you could basically drive eye
 Really?
 
 [00:02:19] Adam:  
-that you can point outwards from your campsite that will let you know when beasties are approaching.
+That you can point outwards from your campsite that will let you know when beasties are approaching.
 
 [00:02:42] Norm:  
 It’s made for 12 year olds with treehouses.
@@ -83,13 +83,13 @@ Because if you are in some place with leaves
 Right.
 
 [00:02:45] Will:  
-and wind, motion sensors,
+And wind, motion sensors,
 
 [00:02:45] Adam:  
 Yeah,
 
 [00:02:45] Will:  
-not going to be so great.
+Not going to be so great.
 
 [00:02:58] Adam:  
 No, this reminds me, we were doing a hot water heater. I know hot water heaters redundant. We were doing water heater. Explosions through two floors of a house a few years ago up at Altamont landfill, and we brought in a ballistics expert who had ballistic tracking technology, a machine that would be able to watch something take off and track exactly its flight path, its speed, its trajectory, and where it lands.
@@ -143,16 +143,16 @@ Oh, it just rolls up. Right.
 So the whole it doesn't even roll up. The whole package is seven inches thick when it's folded and zippered,
 
 [00:04:05] Will:  
-and it just lives on the roof of your car.
+And it just lives on the roof of your car.
 
 [00:04:06] Adam:  
-and lives on the roof of… You. Unzipper it. You pull out the ladder. Use the ladder to extend the floor pan, and the ladder is the other stand of the other half of the floor pan, which is like aircraft aluminum. You know the honeycomb,
+And lives on the roof of… You. Unzipper it. You pull out the ladder. Use the ladder to extend the floor pan, and the ladder is the other stand of the other half of the floor pan, which is like aircraft aluminum. You know the honeycomb,
 
 [00:04:06] Unknown speaker:  
 Yeah. Yeah.
 
 [00:04:06] Adam:  
-and it's big and roomy with a big rainfly.
+And it's big and roomy with a big rainfly.
 
 [00:04:24] Will:  
 Nice. Does that mean you also have a shade spot?
@@ -191,7 +191,7 @@ So the tent I've been most interested in for the last, let's say year and a half
 Oh yeah,
 
 [00:05:11] Will:  
-the ones you put between three trees, and then you basically have come alongs on all the ends. You cinch it up really tight, and then it's like a trampoline in there.
+The ones you put between three trees, and then you basically have come alongs on all the ends. You cinch it up really tight, and then it's like a trampoline in there.
 
 [00:05:18] Adam:  
 Yeah,
@@ -236,7 +236,7 @@ I think that what they do is have a nylon. I think they have a nylon mesh that h
 Right.
 
 [00:05:59] Will:  
-that is sewn into that, so that when you pull it tight,
+That is sewn into that, so that when you pull it tight,
 
 [00:06:11] Adam:  
 Are there posts, poles?
@@ -311,7 +311,7 @@ Well, so let's go through. Because if you're on the internet listening to this a
 I think that's. I mean, it's possible though, because we live in a circle filled with people who make stuff, and
 
 [00:08:09] Adam:  
-it's true they
+It's true they
 
 [00:08:10] Will:  
 were especially offended by it.
@@ -323,16 +323,16 @@ Ahmed is a 12 year old kid,
 14
 
 [00:08:13] Norm:  
-year old ninth grader,
+Year old ninth grader,
 
 [00:08:14] Adam:  
-ninth grader,
+Ninth grader,
 
 [00:08:14] Norm:  
 Irving, Texas,
 
 [00:08:14] Adam:  
-in Texas, who hand built an electronic clock as a project.
+In Texas, who hand built an electronic clock as a project.
 
 [00:08:21] Will:  
 I've done that.
@@ -353,10 +353,10 @@ Tons of kits for that.
 Exactly. And he brought it to school. He was apparently telling everyone, " I'm making a clock. I'm making a clock." And he brought it to school, and he showed it to his teachers. And the response, I think, what I heard was one of the teachers, the science teacher,
 
 [00:08:50] Will:  
-his engineering teacher,
+His engineering teacher,
 
 [00:08:51] Adam:  
-his engineering teacher said, " This is great, but don't show it to anyone else."
+His engineering teacher said, " This is great, but don't show it to anyone else."
 
 [00:08:51] Will:  
 Yeah.
@@ -377,7 +377,7 @@ Ridiculous.
 So that I mean, I can't imagine what kind of amazing bastard you have to be to look at this scrawny 14-year-old nerd
 
 [00:09:28] Norm:  
-wearing a NASA shirt. Yes.
+Wearing a NASA shirt. Yes.
 
 [00:09:32] Adam:  
 Okay, Ahmed, if you are listening, scrawny here is a marker for how harmless you totally are. We were all scrawny.
@@ -404,7 +404,7 @@ I had the like the hole underneath your ribcage because there was just nothing t
 Right. The nanobots hadn't finished
 
 [00:10:07] Will:  
-building you. Basically, no body fat at all. I sank like a rock.
+Building you. Basically, no body fat at all. I sank like a rock.
 
 [00:10:11] Adam:  
 So we don't mean scrawny as any type of insult. We heart Ahmed, and the story went massive.
@@ -431,7 +431,7 @@ I don't understand.
 I mean, is is this or is this Orwellian? Texas
 
 [00:11:19] Adam:  
-is in a different place. Look, I think the thing is, is
+Is in a different place. Look, I think the thing is, is
 
 [00:11:22] Norm:  
 How dare you build your own clock?
@@ -527,10 +527,10 @@ Oh yeah,
 Oh right,
 
 [00:13:47] Adam:  
-they
+They
 
 [00:13:47] Will:  
-built the LED things and stuck them on in bridges in Boston, and they thought that that like that shut down the city for the day.
+Built the LED things and stuck them on in bridges in Boston, and they thought that that like that shut down the city for the day.
 
 [00:13:52] Norm:  
 This is I mean overall a gross outside of the racial stuff, a gross misunderstanding and underestimating of what technology is today and what makers can do today.
@@ -569,7 +569,7 @@ his parents moved him to a school where he could learn about that stuff, and the
 Look, all of this is to say the plural of anecdote it is not evidence. No. But the idea of a 14-year-old kid who is doing everything right - he's indulging his passion. He is exploring a new field for him, electronics. He is building something. He is making something,
 
 [00:15:10] Norm:  
-and he's proud of it.
+And he's proud of it.
 
 [00:15:10] Adam:  
 Proud of it.
@@ -599,7 +599,7 @@ did you see the response from the school system? The note they sent out to paren
 I did. I
 
 [00:16:15] Will:  
-mean, it was laughable.
+Mean, it was laughable.
 
 [00:16:16] Adam:  
 I know.
@@ -638,7 +638,7 @@ I don't know. Wires are very dangerous.
 Wires do look scary. Wires,
 
 [00:16:42] Norm:  
-multicolored wires. The red. It's got a red and a blue.
+Multicolored wires. The red. It's got a red and a blue.
 
 [00:16:44] Will:  
 Yeah, don't cut the blue wire. So Jeremy is working on electron on an electronics project right now for us that we're going to use potentially during the stage show at the end of October.
@@ -677,7 +677,7 @@ I think this is a good place.
 I wanted to talk. I wanted to talk. Let's
 
 [00:17:29] Will:  
-talk about Redshirts. We have some time. Yes.
+Talk about Redshirts. We have some time. Yes.
 
 [00:17:31] Adam:  
 Yes. We have some time. We have all read the wonderful John Scalzi novel Redshirts. Is this a semi-spoiler cast?
@@ -692,7 +692,7 @@ I think at this point, let's make it. I like this new. I like the idea.
 We can talk generally, and then we'll have a switch point,
 
 [00:17:46] Will:  
-and then we say, " Hey, don't go past."
+And then we say, " Hey, don't go past."
 
 [00:17:47] Adam:  
 All right, but so
@@ -704,10 +704,10 @@ Redshirts you can't spoil.
 It's Redshirts is hard to spoil. Although the
 
 [00:17:52] Norm:  
-the there is a point which there is absolutely
+The there is a point which there is absolutely
 
 [00:17:54] Adam:  
-the primary conceit is lovely and I found quite like genuinely warmly surprising.
+The primary conceit is lovely and I found quite like genuinely warmly surprising.
 
 [00:17:54] Will:  
 Gratifying on its own. Yeah.
@@ -764,10 +764,10 @@ Totally, totally, totally.
 And while it's essentially about Trek because you know red shirts are a Trek trope, I mean it could apply to anything. Stargate, Firefly. Well, I mean not Firefly, but
 
 [00:19:59] Adam:  
-when Scalzi worked on
+When Scalzi worked on
 
 [00:20:01] Will:  
-he worked on Stargate Universe, right?
+He worked on Stargate Universe, right?
 
 [00:20:01] Adam:  
 He actually says it in the He says, This is not about Stargate Universe.
@@ -782,7 +782,7 @@ Well, so here's the spoiler. Do you want to?
 Yeah, so
 
 [00:20:10] Will:  
-spoilers start now.
+Spoilers start now.
 
 [00:20:10] Norm:  
 Spoilers start now.
@@ -800,7 +800,7 @@ Right?
 And then
 
 [00:20:38] Adam:  
-when they go back to Earth's early history,
+When they go back to Earth's early history,
 
 [00:20:40] Norm:  
 yes, yeah, they go back to through because they're in the future, and they can analyze their own situation through the lens of actual Star Trek.
@@ -812,7 +812,7 @@ To the point that they literally do data analyses on rates of crew death,
 right,
 
 [00:20:50] Will:  
-and mission all that stuff.
+And mission all that stuff.
 
 [00:20:56] Adam:  
 And what's really funny is if you actually look at, let's say, the first season of the original series, it's like every time the landing crew goes down, they're minus a crew member when they come back, and the book just starts to casually go through these figures. Like, do you realize in the last like nine missions they've lost 12? People,
@@ -821,16 +821,16 @@ And what's really funny is if you actually look at, let's say, the first season 
 Yeah.
 
 [00:20:56] Adam:  
-like that, is insane, and
+Like that, is insane, and
 
 [00:21:16] Norm:  
-and also what the main characters' the roles are
+And also what the main characters' the roles are
 
 [00:21:19] Adam:  
 Right.
 
 [00:21:20] Norm:  
-in telling a dramatic story. You know, the main character who can't be expendable but must be hurt.
+In telling a dramatic story. You know, the main character who can't be expendable but must be hurt.
 
 [00:21:25] Will:  
 Right?
@@ -839,7 +839,7 @@ Right?
 Why the captain and the bridge crew are on these away missions in the first place,
 
 [00:21:30] Will:  
-or just the way science works in this universe. You get 90% of the way to the solution of a problem, come up, spout some gibberish, and then Spock says, " Oh, well, you just need to realign the Rasmuskeeters in order to get the phase, what's McCall it in in line?
+Or just the way science works in this universe. You get 90% of the way to the solution of a problem, come up, spout some gibberish, and then Spock says, " Oh, well, you just need to realign the Rasmuskeeters in order to get the phase, what's McCall it in in line?
 
 [00:21:44] Norm:  
 Yeah, the magic box.
@@ -848,16 +848,16 @@ Yeah, the magic box.
 The main character works in is it in engineering
 
 [00:21:45] Will:  
-science?
+Science?
 
 [00:21:45] Adam:  
 Science. He works in science, and the science lab eventually reveals to him that if he's approached by one of the big main characters for a solution, he is to promise it within an impossible amount of time. And at 90 minutes before that time, he go they go and get this black box, which will somehow solve the problem,
 
 [00:22:05] Will:  
-and it will give them the answer in just enough time for it to be dramatically interesting. The delivery of the response,
+And it will give them the answer in just enough time for it to be dramatically interesting. The delivery of the response,
 
 [00:22:11] Adam:  
-and at this point, when you are reading it, you are like, I am really not sure where this is going. It's very peculiar.
+And at this point, when you are reading it, you are like, I am really not sure where this is going. It's very peculiar.
 
 [00:22:16] Will:  
 And so it's really like when you read it. So I just read it the second time because I read it when it came out in 2012 and read it again when we started talking about this. The thing that's interesting about it is he sets it all up really well in the beginning. So when he introduces the four main characters,
@@ -875,16 +875,16 @@ the main character.
 One is the main character. One is has another kind of interesting backstory, and then one has absolutely no backstory whatsoever for no apparent reason. Like they he and he really he's like
 
 [00:22:49] Adam:  
-the Sam Rockwell,
+The Sam Rockwell,
 
 [00:22:51] Will:  
-and it's like oh yeah, and then this guy's over here,
+And it's like oh yeah, and then this guy's over here,
 
 [00:22:53] Adam:  
 Yeah,
 
 [00:22:53] Will:  
-and like the setup when he first goes into the science lab and he's sitting there and he's talking to people and he turns around and everybody's gone. He's like where the hell did everybody go? And then dramatic moment happens, right?
+And like the setup when he first goes into the science lab and he's sitting there and he's talking to people and he turns around and everybody's gone. He's like where the hell did everybody go? And then dramatic moment happens, right?
 
 [00:23:04] Adam:  
 Right.
@@ -902,10 +902,10 @@ Oh no! I was gonna say, like the characters approach their situation with logic 
 Impeccable logic,
 
 [00:23:17] Norm:  
-and the way they reconcile that is then through the lens of not just narrative fiction, but television fiction,
+And the way they reconcile that is then through the lens of not just narrative fiction, but television fiction,
 
 [00:23:32] Adam:  
-and the logic and the weird logic of television fiction, which they're able to apply to the universe. It turns out they're in. So what they realize is they are in a universe that is created by the television show that is occasionally dictated by that television show.
+And the logic and the weird logic of television fiction, which they're able to apply to the universe. It turns out they're in. So what they realize is they are in a universe that is created by the television show that is occasionally dictated by that television show.
 
 [00:23:32] Unknown speaker:  
 Mm-hmm. Mm-hmm.
@@ -920,7 +920,7 @@ Memories pop in. yeah, and the rules change. They don't know why they behave tha
 Yeah,
 
 [00:24:06] Norm:  
-which is a great conceit because it's not always Star Trek,
+Which is a great conceit because it's not always Star Trek,
 
 [00:24:09] Will:  
 Right?
@@ -941,13 +941,13 @@ force of the story that the characters discover, is that it's otherwise a logica
 But occasionally,
 
 [00:24:31] Will:  
-occasionally things get bonkers.
+Occasionally things get bonkers.
 
 [00:24:32] Adam:  
 So they figure out a way to use the time travel idiocy of one of the plot points in order to actually go through a wormhole,
 
 [00:24:42] Norm:  
-and yes, that's right, and confront their creators.
+And yes, that's right, and confront their creators.
 
 [00:24:45] Adam:  
 Good, they go to Earth. They literally go to Hollywood and they go and find the showrunner.
@@ -956,10 +956,10 @@ Good, they go to Earth. They literally go to Hollywood and they go and find the 
 They find the actor, the showrunner,
 
 [00:24:54] Norm:  
-the writer,
+The writer,
 
 [00:24:54] Will:  
-and a writer.
+And a writer.
 
 [00:24:55] Norm:  
 It's very much that Star Trek Voyager episode where they go back in time and you know falls in love with Sarah Silverman, Tom Paris.
@@ -977,7 +977,7 @@ Who wouldn't fall in love with Sarah Silverman? I ask you.
 Yeah, speaking of
 
 [00:25:08] Norm:  
-in all Star Treks you go back to the time. There was a time travel episode where you go back to the era in which that show was written, which is how they know. To go back to that era,
+In all Star Treks you go back to the time. There was a time travel episode where you go back to the era in which that show was written, which is how they know. To go back to that era,
 
 [00:25:18] Will:  
 Right?
@@ -1046,10 +1046,10 @@ He's the guy who always gets hurt.
 Always gets hurt,
 
 [00:26:33] Adam:  
-but healed. He gets hurt, but healed.
+But healed. He gets hurt, but healed.
 
 [00:26:34] Norm:  
-hurt and healed. And he has a bond with the actor who plays him.
+Hurt and healed. And he has a bond with the actor who plays him.
 
 [00:26:34] Adam:  
 Yes.
@@ -1211,13 +1211,13 @@ Yeah, totally,
 Totally, totally,
 
 [00:31:01] Adam:  
-completely.
+Completely.
 
 [00:31:01] Norm:  
 I see
 
 [00:31:03] Will:  
-the straight dark hair guy.
+The straight dark hair guy.
 
 [00:31:05] Norm:  
 Yes, yes.
@@ -1253,7 +1253,7 @@ Yeah, Alan Tudyk is
 Well
 
 [00:31:34] Norm:  
-done as a Kerensky.
+Done as a Kerensky.
 
 [00:31:35] Adam:  
 Yeah, totally right. Yeah, and Galaxy Quest slots right in there.
@@ -1277,7 +1277,7 @@ I don't know how you'd turn that into a...?
 Well, it would be. I think the
 
 [00:31:57] Will:  
-conceit, right?
+Conceit, right?
 
 [00:31:58] Norm:  
 The conceit would be there, but not the exact story. I would love to see it as a straightforward movie.
@@ -1286,19 +1286,19 @@ The conceit would be there, but not the exact story. I would love to see it as a
 Yeah,
 
 [00:32:02] Will:  
-like oh, yeah, or I mean, I think here is the thing. Lower decks is one of my favorite Trek episodes because it tells a story that you don't expect to see, and I think that there is an interesting story about what it's like to live day to day in the future.
+Like oh, yeah, or I mean, I think here is the thing. Lower decks is one of my favorite Trek episodes because it tells a story that you don't expect to see, and I think that there is an interesting story about what it's like to live day to day in the future.
 
 [00:32:15] Adam:  
 Yeah,
 
 [00:32:16] Will:  
-for normal people.
+For normal people.
 
 [00:32:17] Adam:  
-even in the utopia,
+Even in the utopia,
 
 [00:32:18] Will:  
-even in the utopia. Yeah, that'll do it for us this week. Thank you guys for watching. We will be back next week with another episode of Still Untitled.
+Even in the utopia. Yeah, that'll do it for us this week. Thank you guys for watching. We will be back next week with another episode of Still Untitled.
 
 [00:32:24] Adam:  
 Ahmed, we'll see you soon.
@@ -1310,7 +1310,7 @@ Hopefully, yeah.
 Clocks
 
 [00:32:26] Will:  
-keep clocks. Keep making stuff.
+Keep clocks. Keep making stuff.
 
 [00:32:28] Adam:  
 Keep making stuff. Don't stop.
@@ -1325,7 +1325,7 @@ We have a live show.
 Live show
 
 [00:32:33] Adam:  
-coming up. Live show coming up, October
+Coming up. Live show coming up, October
 
 [00:32:34] Norm:  
 23rd.
@@ -1334,10 +1334,10 @@ coming up. Live show coming up, October
 We also have something new to announce,
 
 [00:32:37] Adam:  
-which is
+Which is
 
 [00:32:38] Will:  
-we're going to do two podcasts on Alcatraz.
+We're going to do two podcasts on Alcatraz.
 
 [00:32:40] Norm:  
 Yes, on the
@@ -1391,7 +1391,7 @@ Ah,
 I'm sure we'll be able to.
 
 [00:33:29] Adam:  
-which is a very spooky place.
+Which is a very spooky place.
 
 [00:33:32] Norm:  
 Yes.

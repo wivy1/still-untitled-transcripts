@@ -11,10 +11,10 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:16] Norm:  
-and I'm Norm. Well,
+And I'm Norm. Well,
 
 [00:01:17] Adam:  
-good morning, everybody.
+Good morning, everybody.
 
 [00:01:18] Will:  
 We're recording this the day before it goes up.
@@ -71,10 +71,10 @@ Norm. I just have to say, I know Joey probably said it,
 I said it too.
 
 [00:01:51] Will:  
-but your talk about your trip to the Arctic. I heard it in practice, and I was almost in tears during the real thing. It was absolutely lovely,
+But your talk about your trip to the Arctic. I heard it in practice, and I was almost in tears during the real thing. It was absolutely lovely,
 
 [00:02:05] Norm:  
-hilarious.
+Hilarious.
 
 [00:02:05] Adam:  
 I can't wait to separate it out and to put it up.
@@ -83,13 +83,13 @@ I can't wait to separate it out and to put it up.
 Yeah,
 
 [00:02:05] Adam:  
-so that people can see it
+So that people can see it
 
 [00:02:11] Will:  
 It was so so so well done. Not that the rest of the show wasn't also awesome, but
 
 [00:02:11] Norm:  
-garbage.
+Garbage.
 
 [00:02:11] Will:  
 I mean, it was all downhill from there. Breaking your toys.
@@ -149,7 +149,7 @@ The thing that bugs me the most about pre-sorting is not the number how few some
 like the Death Star, the Star Destroyer, Super Star Destroyer. When we had dozens and dozens. When
 
 [00:03:47] Norm:  
-your pile is of four or seven, yeah, as opposed to 30, you have a lot of small piles to make, and you can't stack them your way.
+Your pile is of four or seven, yeah, as opposed to 30, you have a lot of small piles to make, and you can't stack them your way.
 
 [00:03:54] Will:  
 I like the small piles. The small piles are very soothing. to me.
@@ -170,19 +170,19 @@ What is Sushi Go?
 Sushi Go is a board game. So it's a card game actually. It's but it's a German style card game where you basically you're you serve as I think you're playing a sushi chef
 
 [00:04:19] Adam:  
-sushi chef
+Sushi chef
 
 [00:04:20] Will:  
-and you're
+And you're
 
 [00:04:21] Adam:  
-that's an interesting one sushi chef.
+That's an interesting one sushi chef.
 
 [00:04:23] Will:  
-sushi chef
+Sushi chef
 
 [00:04:23] Norm:  
-sushi chef.
+Sushi chef.
 
 [00:04:24] Will:  
 Actually, you're playing a customer ordering food and you're trying to get specific sets. So it works kind of like a game like Rummy where you have to get say threes and twos or you know you're making melds or streaks. But each type of sushi has a different scoring goal. So for example, in order to score sashimi, you need three pieces of sashimi. In order to score nigiri, you just need one. But if you want to double it, you can put some wasabi on it, and it ends up being this really fast to learn, but kind of deep German style board game. That's actually quite good.
@@ -194,7 +194,7 @@ I like saying Sue Sushi Chef.
 I'm trying to think of like Sue sees
 
 [00:04:59] Will:  
-sushi chef
+Sushi chef
 
 [00:05:00] Adam:  
 Sue sees sushi chefs sea shoes.
@@ -215,7 +215,7 @@ You know what the most difficult tongue twister of all is, and this is disputed.
 Betty bought some butter, but she said [unclear: the spreader butter better than the butter. I’m like the butter better / this butter’s bitter, bitter, bitter, bitter, bitter, bitter, bitter / this butter’s better, better, better, better, better, better, better],
 
 [00:05:15] Adam:  
-but she said if I blend some better butter, better than the butter, but I put in my bitter butter. I'm like my bitter butter, [unclear: better butter, butter butter butter butter butter butter / better, better, better, better, better, better] Better than the bitter butter. Put it in a better butter now. Bitter butter is better. That's not a tongue twister.
+But she said if I blend some better butter, better than the butter, but I put in my bitter butter. I'm like my bitter butter, [unclear: better butter, butter butter butter butter butter butter / better, better, better, better, better, better] Better than the bitter butter. Put it in a better butter now. Bitter butter is better. That's not a tongue twister.
 
 [00:05:24] Will:  
 That’s an auctioneering practice.
@@ -236,10 +236,10 @@ Buffalo, Buffalo, Buffalo, Buffalo, Buffalo.
 New York. You need New York. You know you need unique New York. Every now and then, you can hear Stephen Colbert run through vocal exercises for verbal clarity,
 
 [00:05:49] Norm:  
-enunciation,
+Enunciation,
 
 [00:05:50] Adam:  
-enunciation. But that’s we’re getting off topic. I want to talk about Westworld.
+Enunciation. But that’s we’re getting off topic. I want to talk about Westworld.
 
 [00:05:54] Norm:  
 We're going to finally talk about it.
@@ -251,7 +251,7 @@ We promised to talk about Westworld. Let's talk about Westworld. Let's do this a
 Yeah.
 
 [00:05:55] Adam:  
-if you don't want to hear spoilers.
+If you don't want to hear spoilers.
 
 [00:06:04] Will:  
 I think that's a good. Good strategy overall.
@@ -266,7 +266,7 @@ Oh God, really?
 The adversary
 
 [00:06:12] Adam:  
-and Norm watched it. I have not, so I am up to episode five. You've watched episode one and two.
+And Norm watched it. I have not, so I am up to episode five. You've watched episode one and two.
 
 [00:06:17] Will:  
 Yeah,
@@ -281,10 +281,10 @@ It is based on a legendary film, written, and directed by author Michael Crichto
 Right, of the Andromeda Strain
 
 [00:06:31] Norm:  
-and Jurassic Park,
+And Jurassic Park,
 
 [00:06:31] Will:  
-and Jurassic Park.
+And Jurassic Park.
 
 [00:06:35] Norm:  
 It's very much a proto Jurassic Park.
@@ -308,7 +308,7 @@ It did. It is the very first film to utilize. It is agreed that it's the first f
 Yeah, not not computer models, but computer altered imagery in the vision of Yul Brynner. His pixelized view.
 
 [00:07:23] Will:  
-the overlay, right?
+The overlay, right?
 
 [00:07:25] Norm:  
 Yeah. Yeah. How he see a heat map is like is Predator.
@@ -323,7 +323,7 @@ I do believe that the first digital character ever in a film is young Sherlock H
 Ah, yes,
 
 [00:07:34] Adam:  
-is the stained glass knight from Young Sherlock Holmes.
+Is the stained glass knight from Young Sherlock Holmes.
 
 [00:07:37] Norm:  
 But the first digital representation of a real person is Peter Fonda in Future World.
@@ -332,25 +332,25 @@ But the first digital representation of a real person is Peter Fonda in Future W
 Well,
 
 [00:07:44] Will:  
-today's trivia minute is brought to you by.
+Today's trivia minute is brought to you by.
 
 [00:07:47] Adam:  
 So anyway so this is the original film is effectively a long termin-, you're right it's the proto Terminator and it's thrilling it's great Yul Brynner is terrifying as a robot cowboy murder as a murderous robot. Robot cowboy
 
 [00:08:01] Norm:  
-who doesn't have to do much but say draw
+Who doesn't have to do much but say draw
 
 [00:08:01] Adam:  
-yes
+Yes
 
 [00:08:01] Norm:  
-and be met and be imposing which also pulls upon his role in the Magnificent Seven. For that gunslinger persona.
+And be met and be imposing which also pulls upon his role in the Magnificent Seven. For that gunslinger persona.
 
 [00:08:11] Will:  
 So for me though, the old the original movie is more. It's almost as if a robot amusement park met like one of the old west kind of tourist destinations it’s like Tombstone or Central City or something like that. There's no, they aren't trying to make a realistic experience. They're trying to make a real world. They're trying to make an amusement park ride. Whereas the modern incarnation of Westworld feels much more
 
 [00:08:37] Norm:  
-fully immersive.
+Fully immersive.
 
 [00:08:38] Will:  
 It actually feels like a like one of the open world video games that are very popular now, like GTA or Skyrim or something like that.
@@ -368,16 +368,16 @@ Jonathan Nolan is Christopher Nolan's brother.
 That's right,
 
 [00:09:36] Adam:  
-and he’s the co-writer of most of Christopher Nolan’s projects,
+And he’s the co-writer of most of Christopher Nolan’s projects,
 
 [00:09:42] Norm:  
-the good ones,
+The good ones,
 
 [00:09:42] Adam:  
 Yeah, right,
 
 [00:09:42] Norm:  
-the ones he didn't wholly write on his own, and Christopher Nolan, and also the one without the accent. He doesn't have the British accent.
+The ones he didn't wholly write on his own, and Christopher Nolan, and also the one without the accent. He doesn't have the British accent.
 
 [00:09:50] Adam:  
 Oh, does Christopher Nolan have a British accent?
@@ -389,7 +389,7 @@ Christopher Nolan's fully British.
 I didn’t know.
 
 [00:09:54] Will:  
-wait, what? How does that work?
+Wait, what? How does that work?
 
 [00:09:56] Norm:  
 I don't know.
@@ -401,7 +401,7 @@ All right, moving on.
 Anyway, this is a big thing. Like HBO wanted a Game of Thrones level success in a show, and they knew they had their fantasy. So they wanted something that's science fiction, and so this is their big sci-fi show. getting both
 
 [00:10:10] Will:  
-major genres.
+Major genres.
 
 [00:10:11] Norm:  
 That's right. $100 million put in this series.
@@ -437,7 +437,7 @@ That's absolutely true.
 Oh, absolutely,
 
 [00:11:47] Norm:  
-and that the robots are as much have as much agency and as much story on them as the humans.
+And that the robots are as much have as much agency and as much story on them as the humans.
 
 [00:11:54] Will:  
 So the three main groups are the creators of the park.
@@ -446,13 +446,13 @@ So the three main groups are the creators of the park.
 Yep,
 
 [00:11:54] Will:  
-and there's interesting dynamics that happen there. There's the people who come and pay money to come to this park,
+And there's interesting dynamics that happen there. There's the people who come and pay money to come to this park,
 
 [00:11:54] Adam:  
 The guests.
 
 [00:11:54] Will:  
-which is presented as an incredibly expensive
+Which is presented as an incredibly expensive
 
 [00:11:54] Adam:  
 Yeah.
@@ -461,7 +461,7 @@ Yeah.
 Disney World with guns and murder and sex,
 
 [00:12:10] Adam:  
-and in the order of like you know mid five figures per day to enjoy this park.
+And in the order of like you know mid five figures per day to enjoy this park.
 
 [00:12:14] Norm:  
 It's $40,000 a day base, but if you do the website and you want all the amenities, meaning like lodging and money and clothes, it gets up to about $250,000 a day in future currency, which they've said is in mid 21st century.
@@ -470,7 +470,7 @@ It's $40,000 a day base, but if you do the website and you want all the amenitie
 Oh, is that what they've said? So
 
 [00:12:27] Will:  
-with inflation, that's like going to Disney World.
+With inflation, that's like going to Disney World.
 
 [00:12:29] Adam:  
 Before we dive too down this rabbit hole, I want to say from the front top line down, the casting is one of the just a phenomenal cast.
@@ -488,7 +488,7 @@ I was going to say, like just watching the first episode, which features a coupl
 Right.
 
 [00:13:33] Will:  
-that that make the city run. And the first episode does a good job of setting up the rules. Guests can't hurt other guests; they can do whatever they want to the robots.
+That that make the city run. And the first episode does a good job of setting up the rules. Guests can't hurt other guests; they can do whatever they want to the robots.
 
 [00:13:51] Adam:  
 Literally, they literally are not able to hurt other guests.
@@ -503,16 +503,16 @@ The hosts aren’t physically programmed
 Right. Yeah,
 
 [00:13:57] Will:  
-and presumably. You’re they say you are not able to hurt anybody. You are not supposed to, right?
+And presumably. You’re they say you are not able to hurt anybody. You are not supposed to, right?
 
 [00:13:57] Adam:  
 Yeah,
 
 [00:13:57] Will:  
-which presumably means that the hosts, the guests, can't hurt other guests either. But that remains to be seen for me. The
+Which presumably means that the hosts, the guests, can't hurt other guests either. But that remains to be seen for me. The
 
 [00:14:07] Norm:  
-host has to. The hosts have mechanisms in place to prevent other guests, as they observe, to prevent guests from hurting other guests, right?
+Host has to. The hosts have mechanisms in place to prevent other guests, as they observe, to prevent guests from hurting other guests, right?
 
 [00:14:13] Will:  
 Right. The guests can do whatever they want to the hosts.
@@ -521,7 +521,7 @@ Right. The guests can do whatever they want to the hosts.
 Yes, it's a fantasy world,
 
 [00:14:19] Will:  
-like including.
+Like including.
 
 [00:14:20] Adam:  
 And if you want to think on that one, like if you have a world populated by very realistic robots and you can do whatever you want, how how the show has a fairly dim view of humanity because what the guests do to the hosts is appalling.
@@ -533,13 +533,13 @@ Well, so I am friends with a lot of game developers, and this is a thing. I thin
 Yes,
 
 [00:14:49] Will:  
-because what they've essentially done is put human faces on what are typically viewed as kind of thin characters of non-player characters in video games, right?
+Because what they've essentially done is put human faces on what are typically viewed as kind of thin characters of non-player characters in video games, right?
 
 [00:14:49] Adam:  
 Right, right,
 
 [00:14:49] Will:  
-and The behavior that say Ed Harris exhibits in the first episode of the show, and even going forward for what I've seen so far, is exactly the kind of stuff that players do in games like World of Warcraft and Skyrim, and without even without without any kind of thought or consequence.
+And The behavior that say Ed Harris exhibits in the first episode of the show, and even going forward for what I've seen so far, is exactly the kind of stuff that players do in games like World of Warcraft and Skyrim, and without even without without any kind of thought or consequence.
 
 [00:15:15] Norm:  
 We're moving into spoiler territory as we talk about that character, but you're right. I think the, I think the producers, the showrunners, the writers of the show have been very forthcoming in saying that they look to video games as their bible and how and it's relatable. It's how the viewers of the show can relate, and it's the first thing people talk about when they talk about, oh my god, this is just like that video game, where this is I've never thought of the video game characters like this, thinking those things to a logical extreme.
@@ -587,7 +587,7 @@ You may recognize him also in the Bond films, the most recent Bond. He plays Fel
 Okay.
 
 [00:16:45] Norm:  
-in Source Code plays a very similar computer scientist with the glasses.
+In Source Code plays a very similar computer scientist with the glasses.
 
 [00:16:50] Adam:  
 He's wonderful. He's an actor. I think of I put him in a category with Oliver Platt as a truly, really rounded, amazing character actor who's never fully gotten there to. It's never really hit it. Big. I think of them both as slightly under recognized by Hollywood.
@@ -638,28 +638,28 @@ Choose your hat: white hat, black hat, paragon, villain. Yeah.
 But one of the things that occurs a lot is that, as you could imagine, if hosts can do whatever they want to the, if guests can do whatever they want to the hosts, then the hosts require lots of repair. Yeah. So there's lots of scenes of the hosts being reconfigured for the next day. So they're shot up, they're bleeding, they have parts cut off, or
 
 [00:18:57] Will:  
-swapped out wholesale,
+Swapped out wholesale,
 
 [00:18:58] Adam:  
 Or swapped out wholesale. Yes, and When they're in the background, when all the hosts, the robots of the show, are in the underside of the park, they are completely naked, and so you have every single actor who plays a host has many scenes in which they're completely naked and
 
 [00:19:15] Will:  
-and deadpan
+And deadpan
 
 [00:19:16] Adam:  
-and deadpan and there's a way in which the show does one of the problems I have with television and movies is a phrase I came across recently online, which is can we please someone wrote can we please stop confusing sexualizing with sexy and just as a brief aside I'll say I tried to watch The Shallows with Blake Lively because I heard it was a well-made film it is not and it is just all it's literally like two hours about the crack of her ass I mean it's just like it's ridiculous how much it just looks at her boobs constantly and tries to make a shark movie around it and this like I can't stand this kind of thing right
+And deadpan and there's a way in which the show does one of the problems I have with television and movies is a phrase I came across recently online, which is can we please someone wrote can we please stop confusing sexualizing with sexy and just as a brief aside I'll say I tried to watch The Shallows with Blake Lively because I heard it was a well-made film it is not and it is just all it's literally like two hours about the crack of her ass I mean it's just like it's ridiculous how much it just looks at her boobs constantly and tries to make a shark movie around it and this like I can't stand this kind of thing right
 
 [00:19:53] Will:  
 Right. This is what bounced this is why I bounced off of Game of Thrones frankly
 
 [00:19:56] Adam:  
-like and
+Like and
 
 [00:19:56] Will:  
 It’s because of the weird sexposition stuff that they do in that show.
 
 [00:19:56] Adam:  
-constantly. yeah, and let's talk about sexy. Real sexy is something like, and this is old, and I give my age here, but like the Big Easy is a sexy movie. There's almost, I don't think there's any nudity in that film, but it's two characters falling in love, and it's sexy, and it's that's awesome.
+Constantly. yeah, and let's talk about sexy. Real sexy is something like, and this is old, and I give my age here, but like the Big Easy is a sexy movie. There's almost, I don't think there's any nudity in that film, but it's two characters falling in love, and it's sexy, and it's that's awesome.
 
 [00:20:13] Norm:  
 But there's also a third difference. There’s nudity, and then there’s sexy, and then there's sexualizing. And this does nudity for storytelling.
@@ -686,7 +686,7 @@ Right. And it’s very. I find it like the second episode. There's a scene where
 Yeah, Prince Caspian,
 
 [00:20:53] Will:  
-and the other there is to go full full hedonism,
+And the other there is to go full full hedonism,
 
 [00:20:56] Norm:  
 McPoyle.
@@ -725,13 +725,13 @@ again, so many layers. It sets up that character Dolores, spelled with O, to be 
 Right, you think he's going to be the Yul Brynner? You
 
 [00:22:16] Norm:  
-think he's the renegade robot?
+Think he's the renegade robot?
 
 [00:22:18] Adam:  
 Very quickly,
 
 [00:22:18] Norm:  
-but right in the first episode, they turn that expectation upside down, and he is instead he’s one of the VIP guests.
+But right in the first episode, they turn that expectation upside down, and he is instead he’s one of the VIP guests.
 
 [00:22:25] Adam:  
 Well, he and we don't know whether he's. We really, really don't know whether he's ultimately a good guy or a bad guy, or how he is going to propel the plot.
@@ -743,7 +743,7 @@ I can. I'm going to go ahead and make my prediction now based on two episodes, a
 He does say as much, and I think that is actually. Yeah, it’s a good…
 
 [00:22:50] Will:  
-my point is that he's that’s neither a force for good. Neither a force for good nor evil. It's just it's a he's the guy who goes out and finds his own weird goal on top of this other game layer.
+My point is that he's that’s neither a force for good. Neither a force for good nor evil. It's just it's a he's the guy who goes out and finds his own weird goal on top of this other game layer.
 
 [00:22:58] Norm:  
 There's purpose on top of that.
@@ -755,37 +755,37 @@ There's purpose on top of that.
 Oh, fascinating! No, I think it's even. I think it goes. So, one of the things that I did read about Westworld is that they shut production down for a significant period of time,
 
 [00:23:04] Will:  
-yeah,
+Yeah,
 
 [00:23:04] Adam:  
-in order to make sure they knew precisely how the whole series would lay out
+In order to make sure they knew precisely how the whole series would lay out
 
 [00:23:19] Will:  
-of the whole thing, okay,
+Of the whole thing, okay,
 
 [00:23:20] Adam:  
 Right. Right? And they didn't want to get into a situation or a perceived situation like Lost, the way people perceive Lost went, where you know bounced back and forth between a science fiction show and a soap opera, et cetera. I mean, all the complaints,
 
 [00:23:34] Will:  
-everything that goes on for a long time and isn’t of a fixed length to begin with. So,
+Everything that goes on for a long time and isn’t of a fixed length to begin with. So,
 
 [00:23:37] Adam:  
-have they said how many episodes they're planning to make?
+Have they said how many episodes they're planning to make?
 
 [00:23:40] Norm:  
 I believe this season is 10 or 12 episodes, but the season two has not been
 
 [00:23:45] Adam:  
-announced, and so they don't know whether so.
+Announced, and so they don't know whether so.
 
 [00:23:47] Norm:  
 So, they wrote it for one season for it to be a
 
 [00:23:50] Will:  
-so this is a capsule
+So this is a capsule
 
 [00:23:51] Norm:  
-encapsulated thing,
+Encapsulated thing,
 
 [00:23:51] Will:  
 Yeah.
@@ -806,7 +806,7 @@ And then, honestly, I'm on episode five, and I've loved every bit of it. Now, Ju
 It's dense. It is a dense show, not just in the dialogue and the scenes. Every piece of dialogue seems like it matters, but also in the edits, the way they edit it, and even just the allegories. The piano playing robot is
 
 [00:24:36] Adam:  
-the piano playing robot, the player piano that plays without a program. I mean, all these all of these wonderful wonderful bits. The way that you get to see the characters go through their loops, and you see that while you see the same loop repeatedly in many different scenarios, it's always a little bit different.
+The piano playing robot, the player piano that plays without a program. I mean, all these all of these wonderful wonderful bits. The way that you get to see the characters go through their loops, and you see that while you see the same loop repeatedly in many different scenarios, it's always a little bit different.
 
 [00:24:55] Will:  
 That's the incredible acting [unclear: chat]. Like, how does Evan Rachel Wood bump into the drop the can? At the same place in the same time. I mean,
@@ -815,10 +815,10 @@ That's the incredible acting [unclear: chat]. Like, how does Evan Rachel Wood bu
 Oh, so let me actually. I'll give you one that's going to be a little bit of a spoiler for you, but with Thandie Newton, there's a sequence later on. I think it's episode three or
 
 [00:25:02] Unknown:  
-four. Four,
+Four. Four,
 
 [00:25:02] Adam:  
-where they keep on pulling her offline to adjust her aggressiveness because
+Where they keep on pulling her offline to adjust her aggressiveness because
 
 [00:25:17] Unknown:  
 [unclear wording/speaker sequence: Will “customers are turning”; Adam “her down”; Will “Yeah” / unknown “Oh, that’s in the second episode”; Will “I just watched”; Adam “that one, yeah”].
@@ -875,7 +875,7 @@ That’s like Chappie.
 Go ahead,
 
 [00:26:36] Norm:  
-sorry. But then you would think that okay, wow, she's finally breaking through. She's gonna remember who these people are who repair her, and then she hides.
+Sorry. But then you would think that okay, wow, she's finally breaking through. She's gonna remember who these people are who repair her, and then she hides.
 
 [00:26:46] Adam:  
 She goes to hide it under her floorboard.
@@ -887,7 +887,7 @@ She goes to hide the floorboard, and she pulls up the floorboard, and there are 
 Wow. Oh yeah,
 
 [00:26:53] Norm:  
-and then she realizes that you know it's futile. because like.
+And then she realizes that you know it's futile. because like.
 
 [00:26:56] Will:  
 I’ve been here before. So I mean, the, like at the core of it, this is about dehumanizing people and free will, right? The humans are clearly the monsters,
@@ -902,13 +902,13 @@ They're dehumanizing repeatedly, repeatedly,
 Yeah, this is the, yeah. Yeah,
 
 [00:27:11] Will:  
-and then the question is, are the robots in a position that they're going to develop free will and presumably
+And then the question is, are the robots in a position that they're going to develop free will and presumably
 
 [00:27:11] Norm:  
 Consciousness, yeah.
 
 [00:27:19] Will:  
-go on a murderous rampage? And it seems like that's inevitable if it's a one season show.
+Go on a murderous rampage? And it seems like that's inevitable if it's a one season show.
 
 [00:27:24] Norm:  
 I think that's the point. Like they want to show the progress of these robots in two different ways: Thandie Newton, probably a violent revolution, and then for Dolores a more self realizing revolution in terms of how they liberate themselves.
@@ -929,10 +929,10 @@ Oh, were you traveling? I hadn't heard.
 And I so you know you finish five episodes, you've got this sort of whole melange in your head of what happened, and then you re I rewatched the first episode and I was like, holy cow! I can't believe how much territory they cover in this one 58 minute episode,
 
 [00:28:42] Norm:  
-and they do it.
+And they do it.
 
 [00:28:42] Adam:  
-and it doesn't feel like they're shoveling a lot of narrative past you and giving you tons of exposition.
+And it doesn't feel like they're shoveling a lot of narrative past you and giving you tons of exposition.
 
 [00:28:49] Norm:  
 The best part is they also do it without going the logical way of telling you the guest perspective. They save that for episode two,
@@ -950,7 +950,7 @@ Yeah.
 That's not in the first episode,
 
 [00:29:03] Adam:  
-and it feels
+And it feels
 
 [00:29:03] Norm:  
 Drop you in.
@@ -974,7 +974,7 @@ No, no, no. Even so
 There's a fan theory. Well,
 
 [00:29:20] Norm:  
-before we spoil, Will, you get the choice here. You get to make a choice. Neo, get like Neo. You get to.
+Before we spoil, Will, you get the choice here. You get to make a choice. Neo, get like Neo. You get to.
 
 [00:29:25] Will:  
 I'm not taking the red pill. I know how this works. I know what happens when you take the red pill.
@@ -986,7 +986,7 @@ Want to know the big prevailing fan theory? Because on the meta discussion level
 Yeah.
 
 [00:29:52] Norm:  
-and all that media. Does it ruin a show? Does it ruin your own enjoyment? I know you like binging.
+And all that media. Does it ruin a show? Does it ruin your own enjoyment? I know you like binging.
 
 [00:29:57] Will:  
 I don't like binging.
@@ -1028,7 +1028,7 @@ Oh yeah, the third Hemsworth boy. They’re a handsome family. We call the Thorb
 It’s a. It’s a. It’s a.
 
 [00:30:49] Norm:  
-second Thorbro.
+Second Thorbro.
 
 [00:30:51] Adam:  
 They’re. They’re. They’re. Do you think they all work out together?
@@ -1046,7 +1046,7 @@ So. So it's he has he pulls Evan Rachel Wood off by herself and something like c
 Oh Jeffrey Wright yeah
 
 [00:31:14] Will:  
-yeah is it Jeffrey Wright Bernard yeah yeah
+Yeah is it Jeffrey Wright Bernard yeah yeah
 
 [00:31:15] Adam:  
 Bernard.
@@ -1058,19 +1058,19 @@ She, he pulls her out and does the whole the debrief by himself
 Yep.
 
 [00:31:21] Will:  
-she has her clothes on so you know something's weird
+She has her clothes on so you know something's weird
 
 [00:31:23] Norm:  
 Yeah
 
 [00:31:24] Will:  
-and at the end he tells her to erase all memory of that conversation
+And at the end he tells her to erase all memory of that conversation
 
 [00:31:24] Adam:  
 Mm-hmm.
 
 [00:31:24] Will:  
-and I don't remember where I was going with this now but the point is I want to go back and watch that bit again that's what I was going with I want to go back and watch that again because I feel like there's something important there
+And I don't remember where I was going with this now but the point is I want to go back and watch that bit again that's what I was going with I want to go back and watch that again because I feel like there's something important there
 
 [00:31:38] Adam:  
 So would you like to hear this prevailing fantasy?
@@ -1079,13 +1079,13 @@ So would you like to hear this prevailing fantasy?
 Let’s hear the prevailing fan theory blow it for me
 
 [00:31:41] Norm:  
-and you know this is the double
+And you know this is the double
 
 [00:31:43] Adam:  
 I don't want this
 
 [00:31:44] Will:  
-double spoilers
+Double spoilers
 
 [00:31:45] Adam:  
 Double spoiler, and by the way I don’t want this spoiler to be true. I don’t want this fantasy to be true.
@@ -1094,19 +1094,19 @@ Double spoiler, and by the way I don’t want this spoiler to be true. I don’t
 So there's a whole
 
 [00:31:50] Adam:  
-it bothers
+It bothers
 
 [00:31:50] Norm:  
-and we will have a whole separate podcast about
+And we will have a whole separate podcast about
 
 [00:31:52] Will:  
 Anthony Hopkins really a robot
 
 [00:31:53] Norm:  
-no well no we'll have a whole separate podcast about whether spoilers and discussions like what the relationship between the viewer and the storytellers are when the storytellers also read the comments like that's a whole deep thing so the prevailing theory And it's been widely - it's like 50-50, 46, 43 right now. Is that
+No well no we'll have a whole separate podcast about whether spoilers and discussions like what the relationship between the viewer and the storytellers are when the storytellers also read the comments like that's a whole deep thing so the prevailing theory And it's been widely - it's like 50-50, 46, 43 right now. Is that
 
 [00:32:10] Will:  
-that's too real,
+That's too real,
 
 [00:32:11] Adam:  
 Norm? Norm has always done the homework. This is really.
@@ -1118,28 +1118,28 @@ By the way, guys, you should vote today.
 Yeah,
 
 [00:32:14] Will:  
-please, please do,
+Please, please do,
 
 [00:32:17] Adam:  
 Yes, vote,
 
 [00:32:17] Will:  
-for the love of God, go vote,
+For the love of God, go vote,
 
 [00:32:18] Adam:  
-go vote.
+Go vote.
 
 [00:32:19] Will:  
 Speaking of 46, 43,
 
 [00:32:21] Norm:  
-is that the storyline that you just got introduced to? William and Logan is actually set 30 years ago, and their interactions with Dolores are in the past, and that one of them becomes the Man in Black.
+Is that the storyline that you just got introduced to? William and Logan is actually set 30 years ago, and their interactions with Dolores are in the past, and that one of them becomes the Man in Black.
 
 [00:32:36] Will:  
 That’s -
 
 [00:32:36] Norm:  
-becomes Ed Harris.
+Becomes Ed Harris.
 
 [00:32:38] Will:  
 That's super interesting.
@@ -1154,7 +1154,7 @@ And here's the evidence. Here's the evidence. The most prevailing evidence is th
 Yeah.
 
 [00:32:52] Norm:  
-it's a distinctly different logo than the show logo, the modern day logo, which you see with Anthony Hopkins and Bernard. And in reshoots, the most compelling evidence is that HBO actually went back and redid those scenes to change the logo.
+It's a distinctly different logo than the show logo, the modern day logo, which you see with Anthony Hopkins and Bernard. And in reshoots, the most compelling evidence is that HBO actually went back and redid those scenes to change the logo.
 
 [00:33:06] Will:  
 Whoa!
@@ -1184,13 +1184,13 @@ Yeah.
 That indicates
 
 [00:33:21] Norm:  
-which is why
+Which is why
 
 [00:33:22] Will:  
 A potential storyline inside the show,
 
 [00:33:24] Norm:  
-which is why the whole discussion about whether discussions and spoilers ruin the show for people.
+Which is why the whole discussion about whether discussions and spoilers ruin the show for people.
 
 [00:33:28] Will:  
 Which one is it that they think is Ed Harris?
@@ -1199,7 +1199,7 @@ Which one is it that they think is Ed Harris?
 The most people think William
 
 [00:33:32] Will:  
-the black hat or the white hat.
+The black hat or the white hat.
 
 [00:33:33] Norm:  
 The white hat. Most people think what William becomes. He it's his. The story is as much about Dolores's self-discovery and awakening as it is his turn from white hat to black hat.
@@ -1223,7 +1223,7 @@ They describe to you. They describe to you the two the two polar ends of the vis
 He's the reason that team damage is not on by default in online shooters, and
 
 [00:34:19] Norm:  
-he's one who understands the game. He says in the show, " Oh, an Easter egg. This is a great mission to go on."
+He's one who understands the game. He says in the show, " Oh, an Easter egg. This is a great mission to go on."
 
 [00:34:24] Adam:  
 And so the idea that he would become Ed Harris posits that there's a moment in which instead of just becoming a sort of indulgent dick, he actually has his own consciousness shifted. As he's claiming, William will have happened to him. His own consciousness is shifted by the game, and he desires to go deeper. I can see that being.
@@ -1259,7 +1259,7 @@ Can we put a graphic of Norm's theory coming up on the screen? Norm's theory.
 The theory is. The multiple multiple layers of deception. William and Logan go into the park 30 years ago. They discuss later on that Logan's company wants to buy the park, that the park is suffering. Hence
 
 [00:35:24] Will:  
-the logo change.
+The logo change.
 
 [00:35:25] Norm:  
 Hence the logo, possibly hence the logo change. Now it's a Delos company. William falls in love with Dolores, as we'll eventually see. I believe that to be true, and I think there's going to be a great tragedy where Dolores almost reaches her point of self-realization and fails 30 years ago, and William dies. Now the thing that people have kind of dropped hints about, maybe this is true, is that when you have sex with the robot in the park, and if you look at the terms of service in the the legalese, they own all your biological. They they own everything.
@@ -1268,7 +1268,7 @@ Hence the logo, possibly hence the logo change. Now it's a Delos company. Willia
 So it's like 23andMe,
 
 [00:35:59] Norm:  
-kind of.
+Kind of.
 
 [00:36:00] Adam:  
 So they own your
@@ -1289,7 +1289,7 @@ So people are speculating that people go to the park and donate their DNA. They 
 Oh man, that makes
 
 [00:36:10] Unknown speaker:  
-what?
+What?
 
 [00:36:12] Norm:  
 And you have Rodrigo Santoro, who's a host robot. He's the bandit.
@@ -1355,10 +1355,10 @@ Who’s Arnold?
 You will find out in episode four. Look,
 
 [00:36:46] Adam:  
-among the other things that are going on is I think at the end of towards the end of episode four, there's a lovely conversation between Robert Ford, Anthony Hopkins' character, and the woman whose name is
+Among the other things that are going on is I think at the end of towards the end of episode four, there's a lovely conversation between Robert Ford, Anthony Hopkins' character, and the woman whose name is
 
 [00:36:58] Will:  
-the QA woman.
+The QA woman.
 
 [00:36:59] Adam:  
 Yes.
@@ -1388,10 +1388,10 @@ So the other thing from the second episode that I wanted to go back and watch ag
 Yeah,
 
 [00:37:52] Will:  
-who's a visitor,
+Who's a visitor,
 
 [00:37:59] Adam:  
-who's clearly him as a young boy.
+Who's clearly him as a young boy.
 
 [00:38:00] Norm:  
 It's him as a young boy. It is actually.
@@ -1436,7 +1436,7 @@ If you’re into Westworld. EW does a great weekly interview right after the sho
 like Robert Downey Jr. in Civil War,
 
 [00:39:02] Norm:  
-what would you do? Yes, so this is their logical conclusion. Like if you could talk to your young self and have conversations, what would you say?
+What would you do? Yes, so this is their logical conclusion. Like if you could talk to your young self and have conversations, what would you say?
 
 [00:39:10] Will:  
 All I’d ever do. I’d just be talking to me.
@@ -1502,16 +1502,16 @@ I still haven't watched Lost. Don't tell Lloyd. Is there anything else? Anything
 I watched again the Netflix special Ali Wong Baby Cobra, which is comedian Asian American comedian Ali Wong did her special her first comedy special. She's been stand up comedian for 15 years
 
 [00:40:28] Norm:  
-from San Francisco.
+From San Francisco.
 
 [00:40:28] Adam:  
 From San Francisco, and she did it seven months pregnant. Yeah, and
 
 [00:40:32] Will:  
-holy hell,
+Holy hell,
 
 [00:40:33] Adam:  
-it's a real tour de force.
+It's a real tour de force.
 
 [00:40:35] Unknown:  
 [unclear speaker/wording/order: Norm “Amazing, I relate”; Adam “Yeah, it’s a real tour de force”; Norm “It is went to high school here, and yeah” / Norm “Amazing. I relate. She’s like right about my age”].
@@ -1532,7 +1532,7 @@ You can see the through line from that to like the thing that he used to do, Amy
 Yeah,
 
 [00:41:31] Will:  
-that was the increasing, but this is a little bit more real and it’s quite good.
+That was the increasing, but this is a little bit more real and it’s quite good.
 
 [00:41:40] Adam:  
 And I fully get that I'm exhibiting my full politics by talking about the very people that I'm watching, and so be it.
@@ -1541,10 +1541,10 @@ And I fully get that I'm exhibiting my full politics by talking about the very p
 Just vote,
 
 [00:41:48] Will:  
-please, for the love of God, vote. It's really important. It's not too late unless it's after eight o'clock on the West Coast, and
+Please, for the love of God, vote. It's really important. It's not too late unless it's after eight o'clock on the West Coast, and
 
 [00:41:53] Adam:  
-your vote matters.
+Your vote matters.
 
 [00:41:54] Will:  
 Yeah. All right. Thanks, guys. Norm, anything on site? Anything good?

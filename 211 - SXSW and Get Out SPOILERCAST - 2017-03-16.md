@@ -41,10 +41,10 @@ Cool. Anything? So you so you did Joey come with you? Did you get somebody?
 No, no. We used we brought out Burke and Tyson from Whalerock. There's
 
 [00:02:46] Will:  
-gotcha
+Gotcha
 
 [00:02:46] Adam:  
-two camera people that I've worked with before on this on this project, and it's just it's never not thrilling to watch kids and how they're changed by being exposed to making and problem-solving based learning. It's really exciting.
+Two camera people that I've worked with before on this on this project, and it's just it's never not thrilling to watch kids and how they're changed by being exposed to making and problem-solving based learning. It's really exciting.
 
 [00:03:12] Will:  
 It's one of those things you kind of get little glimpses of it when you watch like a kid play a video game not not not like a clicky just a you know a skinner box type game but something that has real problem solving or playing a board game even where they have to kind of put pieces together and you see how they learn and it's absolutely fascinating I think
@@ -56,7 +56,7 @@ I totally agree yeah and Austin man what so I stayed at the same hotel this time
 Yeah.
 
 [00:03:30] Adam:  
-which I didn't get to see because I was too busy doing other stuff and I didn't know about it in time. But I'll see it soon, hopefully. Oh man, get to watch like original Muppeteers improvising and Jim Henson, those guys doing their incredible magic.
+Which I didn't get to see because I was too busy doing other stuff and I didn't know about it in time. But I'll see it soon, hopefully. Oh man, get to watch like original Muppeteers improvising and Jim Henson, those guys doing their incredible magic.
 
 [00:04:38] Will:  
 Wow. Well, I mean, yeah, like we've talked about Muppets before, but I so I went when my daughter was born a few years ago. I went and bought as many of the DVDs of the Muppet Show as are available, and started watching them. Not necessarily with her at first, but now with her, and she's kind of into it. She's finally getting into it. But it's amazing how much they did with so so little, especially in the beginning of that show, like the first season of that show, I think they could have shot it in somebody's in like a big apartment in Brooklyn, right? It wasn't. I mean, I know that they had a theater, but like the props weren't elaborate, the sets weren't elaborate, the puppets they spent clearly all their money on.
@@ -71,7 +71,7 @@ Yeah.
 So this is 1980-ish, right? That was, I think, roughly
 
 [00:05:21] Will:  
-late '70s, early '80s.
+Late '70s, early '80s.
 
 [00:05:22] Adam:  
 Yeah, yeah. So you know that at that point, I think the Muppet Show was one of the most expensive shows ever made for television.
@@ -89,7 +89,7 @@ Holy hell, dude! It looks like something we could put together in a basement som
 Oh yeah,
 
 [00:05:30] Will:  
-it's like it's real. Like it's before they do the open. They had the opening with all the Muppets where they green screen the million Muppets into the big shot. Like before they have that one. They do that same thing, but only with like two rows of Muppets, and it wasn't green screen. It looked like it was practical. It's just it's fascinating to go back and watch that and see like it. It's a time capsule, right?
+It's like it's real. Like it's before they do the open. They had the opening with all the Muppets where they green screen the million Muppets into the big shot. Like before they have that one. They do that same thing, but only with like two rows of Muppets, and it wasn't green screen. It looked like it was practical. It's just it's fascinating to go back and watch that and see like it. It's a time capsule, right?
 
 [00:06:13] Adam:  
 Yeah. No, and you know now some of those guys are friends of mine, and listening to them sit around a dinner table and reminisce about how much fun it was and how goofy Jim Henson was, and how much camaraderie and love and I mean the crazy stories they have traveling all around the world doing performances at the Royal Albert Hall and you know movie openings and premieres and just it's was a really really fun evening. That Muppet film premiered on Monday this week, and they did a panel with Dave Goelz and Frank Oz and other wonderful Muppeteers, and the panel was moderated by, of all people, Austin's own Robert Rodriguez.
@@ -143,7 +143,7 @@ The sequence in the tunnels coming out of the Italy assassination, especially wh
 Yeah,
 
 [00:09:56] Will:  
-like and that that whole sequence when he's preparing when he's covering his ass for the out right. When he's planting guns in the tunnel and all that, you're like, " Okay, this is this is this makes sense. This is why he's the best, right?"
+Like and that that whole sequence when he's preparing when he's covering his ass for the out right. When he's planting guns in the tunnel and all that, you're like, " Okay, this is this is this makes sense. This is why he's the best, right?"
 
 [00:09:56] Adam:  
 Yeah.
@@ -239,10 +239,10 @@ I saw somebody posted a picture this morning from the East Coast blizzard, which
 Really,
 
 [00:14:59] Will:  
-yeah. I mean, so that restaurant, Noma, has won Best Restaurant at the James Beard Awards multiple times over the last five or six years. It's a relatively new restaurant. It's a completely unique experience. They collect flavors like artists collect colors palettes and tools, and they do a lot of foraging and things like that to find novel ingredients and flavors that people have never tasted before. So
+Yeah. I mean, so that restaurant, Noma, has won Best Restaurant at the James Beard Awards multiple times over the last five or six years. It's a relatively new restaurant. It's a completely unique experience. They collect flavors like artists collect colors palettes and tools, and they do a lot of foraging and things like that to find novel ingredients and flavors that people have never tasted before. So
 
 [00:15:27] Adam:  
-what really? Yeah, I'm adventurous, but that sounds scary.
+What really? Yeah, I'm adventurous, but that sounds scary.
 
 [00:15:31] Will:  
 I mean, I've eaten stuff that I've picked up out of the woods before, but it's been stuff that I knew was okay. Not I went with somebody who knew what they were doing, right? And that's always the way foraging works. There you go. Just don't don't go pick mushrooms out of the cow field and expect to not die. Is is always my rule. So,
@@ -281,7 +281,7 @@ Oh boy. I like if you want to talk about Wikipedia holes
 Yeah.
 
 [00:16:27] Will:  
-that that I tend to go down. Like the most poison. Like I love a good list of you know Wikipedia has the list of alternative rock albums from 2002. That's like stuff like that, and then they get into really weird esoteric ones the list of the most deadly jellyfish. The little tiny one in the Indian Ocean is the winner there.
+That that I tend to go down. Like the most poison. Like I love a good list of you know Wikipedia has the list of alternative rock albums from 2002. That's like stuff like that, and then they get into really weird esoteric ones the list of the most deadly jellyfish. The little tiny one in the Indian Ocean is the winner there.
 
 [00:16:52] Adam:  
 Yes, but that's because you can fall into a swarm of them. Am I right about that?
@@ -290,7 +290,7 @@ Yes, but that's because you can fall into a swarm of them. Am I right about that
 I think that or is it
 
 [00:16:57] Adam:  
-a little tiny one that really will just. Override your nervous system.
+A little tiny one that really will just. Override your nervous system.
 
 [00:17:01] Will:  
 I think it's a little tiny one that shuts down, like the calcium channels or something in your nervous system.
@@ -338,7 +338,7 @@ Yeah. Yeah.
 But will have spines and barbs and are relatively horrible. So. Ugh. You don't go up barefoot in New Mexico, apparently. Anyway, speaking of New Mexico,
 
 [00:18:36] Adam:  
-wait, I have one last one to mention. Is Jamie Hyneman, who has spent many years doing you know backwoods camping and you know living on a boat, he and I have spent hours and hours on different planes and methods of conveyance while he regaled me with stories of dangerous things that he's encountered or heard about. And there was this book that he'd read years ago about a couple that did like backpacking down through South America through you know places that people just don't go. And there was an island that they were. I'm going to try and remember this story. There was an island, like a small little island, maybe a few acres, in the middle of this river, that they'd heard was haunted. And they went out there to the island and camped overnight, and were stung by these flies or some type of insect that nearly paralyzed them.
+Wait, I have one last one to mention. Is Jamie Hyneman, who has spent many years doing you know backwoods camping and you know living on a boat, he and I have spent hours and hours on different planes and methods of conveyance while he regaled me with stories of dangerous things that he's encountered or heard about. And there was this book that he'd read years ago about a couple that did like backpacking down through South America through you know places that people just don't go. And there was an island that they were. I'm going to try and remember this story. There was an island, like a small little island, maybe a few acres, in the middle of this river, that they'd heard was haunted. And they went out there to the island and camped overnight, and were stung by these flies or some type of insect that nearly paralyzed them.
 
 [00:19:29] Will:  
 Oh my god!
@@ -395,7 +395,7 @@ Nice job.
 Amazing, and it's totally deserved. And the thing that I found most surprising about it was, it wasn't scary in the way that I thought it was going to be scary. It was much much smarter than that. It's
 
 [00:21:51] Will:  
-much much scarier than I. So like I went into it. Yeah, I expected.
+Much much scarier than I. So like I went into it. Yeah, I expected.
 
 [00:21:55] Adam:  
 So I think that we should tell people if you want to listen to if you want to watch it unsullied, which we strongly recommend, just. Don't pay attention to anything about and go see it. Turn off the podcast now.
@@ -407,7 +407,7 @@ Yeah, I think that's. I think that's. If you have, it's definitely worth your yo
 In fact, I'll even say, you know what, we should put in the paragraph that announces this podcast up on Tested. We should tell you that you can you listen to the podcast for the first like 18 or 19 minutes. I don't know exactly what the
 
 [00:22:28] Will:  
-twenty two. I think twenty ish.
+Twenty two. I think twenty ish.
 
 [00:22:30] Adam:  
 22 minutes, and then we go to spoilers. So let's head into spoiler land.
@@ -416,7 +416,7 @@ twenty two. I think twenty ish.
 Yeah,
 
 [00:22:35] Adam:  
-let's talk about Get Out.
+Let's talk about Get Out.
 
 [00:22:37] Will:  
 So, so I went into this expecting kind of a comedy comedy harm, a horror comedy. I don't know your kind of scream slash scary movie kind of
@@ -425,7 +425,7 @@ So, so I went into this expecting kind of a comedy comedy harm, a horror comedy.
 Yeah
 
 [00:22:37] Will:  
-parody joint. And somebody had kind of said something to me that about halfway through the movie, I was like, oh, and I realized what the twist was because I I had heard like you know conversation on a bus or something and kind of picked up what was going on. But holy hell! So okay, so the setup for the movie is really straightforward. If you're listening to this, I hope you've already seen it. But a couple a girl wants to take her boyfriend home to meet her parents for the weekend, and the boyfriend's black, the girl's white.
+Parody joint. And somebody had kind of said something to me that about halfway through the movie, I was like, oh, and I realized what the twist was because I I had heard like you know conversation on a bus or something and kind of picked up what was going on. But holy hell! So okay, so the setup for the movie is really straightforward. If you're listening to this, I hope you've already seen it. But a couple a girl wants to take her boyfriend home to meet her parents for the weekend, and the boyfriend's black, the girl's white.
 
 [00:23:20] Adam:  
 He's nervous about meeting her family,
@@ -488,16 +488,16 @@ That's where I know him from. Holy cow! I was trying to figure it out. He's so g
 Yeah, because and he plays in Sicario. He plays kind of the hey, this shit's going bad, guy, in a lot of ways, and it works really well. Like, I at first I saw that in this because the thing that happens is as they meet the parents, and the parents are kind of well, the dad is kind of like I would describe it as low key racist, probably like. Like he uses words like he says my man and
 
 [00:27:13] Adam:  
-so yeah yeah he's infused with the classic East Coast white guilt I think that's pretty that's the liberal liberal white guilt I think that's the way the character is presented
+So yeah yeah he's infused with the classic East Coast white guilt I think that's pretty that's the liberal liberal white guilt I think that's the way the character is presented
 
 [00:27:23] Will:  
 Yeah but it gets real uncomfortable and you're like and at this point you kind of forget that it's a horror movie right there's little tinges the score cues you that it's a horror movie but you're just like shit maybe this whole thing is just about how horrible it is like the discomfort and then it quickly becomes apparent that that's not the case so yeah like I don't know I kind of don't know I guess the next yeah I mean the thing that that hit me was the they had this party I guess we can talk about the brother there's a lot of foreshadowing there's the
 
 [00:27:59] Adam:  
-brothers really upsetting
+Brothers really upsetting
 
 [00:28:00] Will:  
-the brothers is yeah yeah
+The brothers is yeah yeah
 
 [00:28:03] Adam:  
 I mean the brothers like. Right out of Walking Dead, scary, sort of. He's got that that yeah. It's a classic, another classic horror movie thing of like this southern, terrifying anything could happen from this guy sort of vibe to him.
@@ -506,7 +506,7 @@ I mean the brothers like. Right out of Walking Dead, scary, sort of. He's got th
 Well, and so that's
 
 [00:28:22] Adam:  
-like he could vomit in the middle of a poker game and then just keep on playing. I don't know what to expect from this person.
+Like he could vomit in the middle of a poker game and then just keep on playing. I don't know what to expect from this person.
 
 [00:28:28] Will:  
 Well, but but also at this point, I am thinking, oh right, this guy's gonna end up murdering everybody. Everybody else is just kind of you know a little racist and shitty, and and then he's gonna come in and flip out because of the black boyfriend or something.
@@ -521,10 +521,10 @@ So, so Bradley Whitford, I've come to expect when I see him cast in a horror mov
 Well, so this is the thing: is in the middle of the night. He gets up to the boyfriend gets up to have a cigarette, and this is a kind of a this seems like a minor theme in the films that he's trying to quit smoking, and his girlfriend doesn't like that he smokes, and he sort of sneaks downstairs, but not quite, and he's standing outside when the black gardener or groundskeeper, like he looks up, and the black groundskeeper is running at full bore towards him across the darkened yard,
 
 [00:29:28] Will:  
-like a sprinter, yes,
+Like a sprinter, yes,
 
 [00:29:30] Adam:  
-like a sprinter, and they've previously had a little bit of an interaction that was just weird. But does the party happen before that?
+Like a sprinter, and they've previously had a little bit of an interaction that was just weird. But does the party happen before that?
 
 [00:29:38] Will:  
 Party happens after that. So
@@ -554,7 +554,7 @@ Yeah.
 Okay, so the party, yeah, or yeah,
 
 [00:30:39] Adam:  
-just prior to the party, just again before we get to the party when he visits the parents, he meets two two two black people in their staff right in their house. He's got a housekeeper, this woman, and the groundskeeper, and they're both really strange, but you don't. You have a hard time figuring out exactly why they're strange, except that their behavior is really weird in its affect. They seem overly, overly syrupy in their pleasantness, and in fact, just before you meet the housekeeper, the father says something about how their his mother died, but they kept a piece of her in the kitchen. It's this weird throwaway line that you that I almost didn't quite register because at that moment the camera pans around and she's standing there in the kitchen in this kind of like I'm ready for service and this crazy robotic smile on her face. But then you, of course, yeah, it'll become clear as we talk what he actually means.
+Just prior to the party, just again before we get to the party when he visits the parents, he meets two two two black people in their staff right in their house. He's got a housekeeper, this woman, and the groundskeeper, and they're both really strange, but you don't. You have a hard time figuring out exactly why they're strange, except that their behavior is really weird in its affect. They seem overly, overly syrupy in their pleasantness, and in fact, just before you meet the housekeeper, the father says something about how their his mother died, but they kept a piece of her in the kitchen. It's this weird throwaway line that you that I almost didn't quite register because at that moment the camera pans around and she's standing there in the kitchen in this kind of like I'm ready for service and this crazy robotic smile on her face. But then you, of course, yeah, it'll become clear as we talk what he actually means.
 
 [00:31:46] Will:  
 Well, so so that's it's interesting that you say that because I I wasn't sure with that whether they were trying to portray oh this is like the help situation right like a. 30 years ago, representation of having, you know, a African American staff at your house, which would be really weird in the setting of this movie, or if there was something else completely different going on, and like I I had I I, like it was so discomforting to me. I kind of just set that aside and was like, okay, I'm gonna leave that over here. Not, not not figure this out right now and went on anyway. Okay, so so he goes out, he smokes a cigarette or he doesn't smoke a cigarette. The mom, Catherine Keener, hypnotizes him kind of secretly.
@@ -563,10 +563,10 @@ Well, so so that's it's interesting that you say that because I I wasn't sure wi
 Yes,
 
 [00:31:46] Will:  
-like like he he
+Like like he he
 
 [00:32:37] Adam:  
-bumps into her. Yeah, he bumps into her in the house on his way back inside, and she's sitting in her office. She's a psychotherapist or a therapist, and a hypnotist, as has been earlier said, in the film.
+Bumps into her. Yeah, he bumps into her in the house on his way back inside, and she's sitting in her office. She's a psychotherapist or a therapist, and a hypnotist, as has been earlier said, in the film.
 
 [00:32:51] Will:  
 So they and she had offered to help him stop smoking with hypnosis, and he was like, no, I'm I'm okay. I don't need anybody fucking around in my head. He hypnotizes her.
@@ -617,7 +617,7 @@ Yeah, and
 Yes,
 
 [00:35:19] Will:  
-and what's his name from Office Space?
+And what's his name from Office Space?
 
 [00:35:23] Adam:  
 Right, right, right. Yes, I was told there would be staplers. Yes.
@@ -689,16 +689,16 @@ Yeah, yeah, like that. That so the scariest moments for me were that, and when S
 Right,
 
 [00:40:34] Will:  
-which like it didn't seem that evil, and then I was sitting there thinking about it. I was like, " Oh my god, this is this is like bad moments all around." and that that and that and the Allison Williams moment when you're like they did it. I'd be interested to know how they if they tested this a bunch because it feels like something that they would have had to get it this right. But the sequence where he's looking at the pictures in Allison Williams's closet in her bedroom,
+Which like it didn't seem that evil, and then I was sitting there thinking about it. I was like, " Oh my god, this is this is like bad moments all around." and that that and that and the Allison Williams moment when you're like they did it. I'd be interested to know how they if they tested this a bunch because it feels like something that they would have had to get it this right. But the sequence where he's looking at the pictures in Allison Williams's closet in her bedroom,
 
 [00:40:34] Adam:  
 Right,
 
 [00:40:34] Will:  
-and she realizes.
+And she realizes.
 
 [00:41:26] Adam:  
-this is the point at which he's trying to get the hell out now.
+This is the point at which he's trying to get the hell out now.
 
 [00:41:28] Will:  
 Well, right, but he kind of like he knows he should be leaving, but curiosity gets him as is is a horror trope. And he finds a bunch of pictures of her old boyfriends, and she told him, " Hey, you're the first black boyfriend I've had." So at this point, I think he's not sure if she's in on the whole thing or not. Right, that that's what we're supposed to take from that. And then he flips through the pictures and realizes with increasing horror that he's been played for the last five months, and that this person he's sleeping with is every bit as evil as the people that had had him tied up in the basement, tried to take out a big chunk of his brain. And like the oh, I don't know where the keys are. I don't know where the keys are.
@@ -710,7 +710,7 @@ Right.
 You realize I'm not going to give you the keys, right? Is
 
 [00:41:28] Adam:  
-so yeah. That moment is awful. I. Of course, everyone sees it coming, but that doesn't make it any less awful. And horror movies are full of horror movies. Traditionally, are full of moments in which the main character is doing something, and you are saying to yourself, " Why are you doing that? Don't go in there! Come on!
+So yeah. That moment is awful. I. Of course, everyone sees it coming, but that doesn't make it any less awful. And horror movies are full of horror movies. Traditionally, are full of moments in which the main character is doing something, and you are saying to yourself, " Why are you doing that? Don't go in there! Come on!
 
 [00:42:30] Will:  
 Don't run up the stairs. It's the classic. Right. Yeah.
@@ -722,7 +722,7 @@ But in this movie, he looks. He finds the cache of photos of her and all these o
 Yeah,
 
 [00:42:31] Adam:  
-that he's thinking there's some tiny possibility she's actually still good.
+That he's thinking there's some tiny possibility she's actually still good.
 
 [00:43:30] Will:  
 Maybe the mom hypnotized her too, right?
@@ -782,16 +782,16 @@ Yeah.
 Yeah, and she's he says, " Hey, if you were, it's too bad you didn't say the other way because you know the screaming would have started later." And then smashes her head in the wall when he takes off because there's no seatbelt. And it's it is on paper it is an awful horrible thing and it always gets a laugh right and there were so many like all of the Rod scenes had that same kind of like you know it's the it's literally the guy yelling in the movie theater right like they're hypnotizing you they're going to steal you and use you as a sex slave get the fuck out don't go there
 
 [00:47:44] Adam:  
-yeah also by the way the movie has a really awesome surprise ending where just as it seems like Chris has triumphed the cops show up and you think oh my god we're about to there you know it's this is a Jeffrey Dahmer moment right where the cops give the victim back to the murderer
+Yeah also by the way the movie has a really awesome surprise ending where just as it seems like Chris has triumphed the cops show up and you think oh my god we're about to there you know it's this is a Jeffrey Dahmer moment right where the cops give the victim back to the murderer
 
 [00:48:03] Will:  
-yeah exactly
+Yeah exactly
 
 [00:48:05] Adam:  
 and yet it turns out to be Rod driving the airport police van and he says I just I love him he says it's I'm T he says how did you find me and he says I'm T S motherfucking A
 
 [00:48:20] Will:  
-literally the only time I've ever cheered for the T S A. Sorry, TSA folks.
+Literally the only time I've ever cheered for the T S A. Sorry, TSA folks.
 
 [00:48:25] Adam:  
 This shit is handled.
@@ -824,13 +824,13 @@ Okay.
 Wow. That that moment, like that's another one of those good horror tropes, right? When they both look at the gun on the table, except for in this case, it's a teacup with a you know the
 
 [00:49:23] Adam:  
-yes
+Yes
 
 [00:49:23] Will:  
-right
+Right
 
 [00:49:35] Adam:  
-the teacup that will paralyze him if she gets to touch it.
+The teacup that will paralyze him if she gets to touch it.
 
 [00:49:38] Will:  
 Yeah. Exactly. Yeah. Anyway, that's I. I don't think I have anything else. I thought
@@ -839,7 +839,7 @@ Yeah. Exactly. Yeah. Anyway, that's I. I don't think I have anything else. I tho
 No I like
 
 [00:49:45] Will:  
-yeah super good all around.
+Yeah super good all around.
 
 [00:49:46] Adam:  
 Thanks. Thanks for unpacking that with me. I my Julia, my wife, has not seen it yet.

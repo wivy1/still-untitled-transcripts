@@ -23,7 +23,7 @@ Welcome to Still Untitled, the Adam Savage project. I am Will.
 I am Adam,
 
 [00:00:16] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:18] Will:  
 Hello, gentlemen.
@@ -53,7 +53,7 @@ I grew up. I saw Titanic at that theater three times.
 Three times
 
 [00:00:42] Norm:  
-in middle school. It was
+In middle school. It was
 
 [00:00:43] Will:  
 Wow.
@@ -71,7 +71,7 @@ Oh, I did. I ended up parking on Portola.
 Oh, yes, yes,
 
 [00:00:56] Adam:  
-was fun. That was a
+Was fun. That was a
 
 [00:01:01] Norm:  
 great little theater. I think. [unclear: used / it used to], it’s now.
@@ -89,7 +89,7 @@ It's not like Cinemark or something, is it?
 No, it's not one of those. I forget the name, but regardless,
 
 [00:01:30] Adam:  
-even though I saw a movie there yesterday,
+Even though I saw a movie there yesterday,
 
 [00:01:30] Norm:  
 It's a lovely theater.
@@ -104,7 +104,7 @@ Oh,
 Yes,
 
 [00:01:36] Adam:  
-which is you saw Spotlight as well.
+Which is you saw Spotlight as well.
 
 [00:01:39] Will:  
 Good that we're going to launch off on a real high note here.
@@ -125,7 +125,7 @@ Yeah, Oscars were great. Though the Best Picture, of course, went to Spotlight.
 Went to Spotlight,
 
 [00:01:56] Norm:  
-and I think a lot of people thought it would go between Spotlight and The Big Short, and so I hadn't seen either of those. I saw both of those this weekend.
+And I think a lot of people thought it would go between Spotlight and The Big Short, and so I hadn't seen either of those. I saw both of those this weekend.
 
 [00:02:05] Adam:  
 Yeah, I've seen both. So let's talk about them.
@@ -146,16 +146,16 @@ They're similar.
 They're not dissimilar. Yes, they're covering. They're covering a real world event in a cinematic way,
 
 [00:02:20] Will:  
-fictionalized.
+Fictionalized.
 
 [00:02:21] Adam:  
 I think based on true events. So I think some characters are probably combined. Some real world people are combined into into character amalgams or some way in which screenwriters work that kind of magic. I will say both involve incredible casts of people at their at the absolute peak of their powers
 
 [00:02:42] Norm:  
-and directing
+And directing
 
 [00:02:42] Adam:  
-and directing. Yes, no, full stop. Every performance in both movies is incredible.
+And directing. Yes, no, full stop. Every performance in both movies is incredible.
 
 [00:02:49] Norm:  
 I think the challenge of both those movies is they tackle these real big real world crises and they have different challenges. But the problem with telling a film is you have to be entertained also as well as informed. And what The Big Short is trying to Educate you about is the complexities of the financial crisis,
@@ -218,13 +218,13 @@ This is the guy that played in
 Yeah,
 
 [00:04:59] Will:  
-this is the guy
+This is the guy
 
 [00:05:02] Adam:  
-that played Sabretooth,
+That played Sabretooth,
 
 [00:05:03] Norm:  
-the voice of HBO Sports. Let's just say,
+The voice of HBO Sports. Let's just say,
 
 [00:05:05] Will:  
 Okay,
@@ -239,7 +239,7 @@ Yes.
 Oh,
 
 [00:05:21] Norm:  
-spoiler alert! Double agent. Too late. Statute of limitations.
+Spoiler alert! Double agent. Too late. Statute of limitations.
 
 [00:05:25] Adam:  
 Wow. And he does so little in this film, and yet has such a great impact. And everybody in the film is kind of doing that. They're not. They're not. There's not a lot of show. Look at me. There's none of that. It is just ensemble acting of the best kind. I enjoyed the spit out of it.
@@ -248,7 +248,7 @@ Wow. And he does so little in this film, and yet has such a great impact. And ev
 Yeah. And the story they're telling -
 
 [00:05:48] Adam:  
-it's the worst story ever
+It's the worst story ever
 
 [00:05:49] Norm:  
 about the scandal itself, of course.
@@ -299,13 +299,13 @@ And the whole movie is about how the journalists, the team of journalists, the f
 And to be clear, the Spotlight Group is a specialized group of five reporters within the Boston Globe that does long-term research on deep stories that have wide-ranging that go deep within their culture.
 
 [00:07:11] Norm:  
-big stories,
+Big stories,
 
 [00:07:11] Adam:  
 big stories. And so, this one took them months to bring to fruition. And there's discussions happening right on screen. Are we covering the crime committed by the cardinal or by the church? And this is actually one of the first big turns. Is that the new editor says, " No, no, no, no, no. We don't want to just bring down a cardinal that shuffled around these priests. If this is institutional, find me the evidence. Let's let's go after the institution,
 
 [00:07:52] Norm:  
-the systemic problem.
+The systemic problem.
 
 [00:07:52] Adam:  
 Yes.
@@ -323,7 +323,7 @@ Right?
 And that barely exists. They call it
 
 [00:08:17] Adam:  
-long form, but that’s not it.
+Long form, but that’s not it.
 
 [00:08:18] Will:  
 Right. Long long form means it's got a lot of words, not that somebody spent six months working on it.
@@ -335,7 +335,7 @@ Right. Exactly. When in when Michael Keaton, who plays their editor, the Spotlig
 Yeah,
 
 [00:08:33] Norm:  
-which will be in print for that one one weekend, and they're doing it for nine months.
+Which will be in print for that one one weekend, and they're doing it for nine months.
 
 [00:08:37] Adam:  
 It's amazing. It's an amazing investment from the Fourth Estate. It's an amazing level of trust that the organization has in Keaton and his team. And Michael Keaton is he's just amazing.
@@ -353,7 +353,7 @@ Of course.
 And watching his face in this one, this is one of those films. My wife was saying as we were driving away, like, " Wow, can you imagine being a director and thinking I'm going to need to hold the camera on this actor's face for long periods of time and?" All sorts of stories are going to get told by just that,
 
 [00:09:14] Norm:  
-yeah.
+Yeah.
 
 [00:09:15] Adam:  
 And Keaton delivers.
@@ -377,13 +377,13 @@ I'm sorry, I am yelling because there is this point in All the President's Men w
 If you've never seen All the President's Men, yeah, by the way, it's totally one of the great films of the 20th century, absolutely,
 
 [00:09:53] Norm:  
-and an important film and for U.S. history. Also, John Slattery, it's a little bit Roger Sterling, also.
+And an important film and for U.S. history. Also, John Slattery, it's a little bit Roger Sterling, also.
 
 [00:09:59] Adam:  
 John has
 
 [00:10:00] Will:  
-his thing. He is Roger Sterling. He does his thing, or Roger Sterling.
+His thing. He is Roger Sterling. He does his thing, or Roger Sterling.
 
 [00:10:03] Norm:  
 Even his role, like he's going between the editor and his boss, and I.
@@ -416,7 +416,7 @@ So this is the thing that I love about this kind of movie is that you get like b
 Totally
 
 [00:11:14] Will:  
-of of that that's the interesting turning point and the wedge of this this whole event.
+Of of that that's the interesting turning point and the wedge of this this whole event.
 
 [00:11:30] Norm:  
 Well, never glamorizes what those reporters do. I mean, they are the heroes of the story, and there is a cathartic moment at the end,
@@ -440,13 +440,13 @@ If you keep hammering at it long enough, the story gets knocked loose. You find 
 Will mention that one of the things you love about these kind of docudramas is how they pinpoint these historical pivots
 
 [00:12:45] Will:  
-the pivots, right?
+The pivots, right?
 
 [00:12:46] Norm:  
 And when we're talking about a movie like The Big Short, this is a movie that does that and really excels in making a piece of entertainment because it too is telling a series of events, historical events in from 2005 to 2008 in the financial crisis and the mortgage crisis. And one, like I mentioned earlier, they have to explain these incredibly complex ideas in finance, and then they do it elegantly
 
 [00:13:10] Adam:  
-about what credit default. They do it. I don't say that that's elegant. I say it's informational and wonderful because they have to communicate these really complicated things. So they're like, " Here's Margot Robbie in a bathtub telling you about credit default swaps."
+About what credit default. They do it. I don't say that that's elegant. I say it's informational and wonderful because they have to communicate these really complicated things. So they're like, " Here's Margot Robbie in a bathtub telling you about credit default swaps."
 
 [00:13:21] Will:  
 So I mean, the difference here between these two movies, these two films, is that one is something that's really the villain is really easy to understand, right? Sexually abusive priests,
@@ -551,7 +551,7 @@ Wall Street.
 The yes, the system as a whole. And
 
 [00:15:23] Adam:  
-in fact, you could even make the argument at the end of the Big Short that that among the villains are all the main characters of the film.
+In fact, you could even make the argument at the end of the Big Short that that among the villains are all the main characters of the film.
 
 [00:15:29] Norm:  
 All the main everyone who
@@ -566,7 +566,7 @@ The gist of the Big Short is that they saw that the mortgage securities were wea
 There were several players who saw what was happening coming down the pike,
 
 [00:15:43] Norm:  
-and these aren't the people who caused the financial crisis. And there are some of the people, like in all levels, from Standard and Poor’s, some rating agencies, to the people giving out writing loans. All those people and banks.
+And these aren't the people who caused the financial crisis. And there are some of the people, like in all levels, from Standard and Poor’s, some rating agencies, to the people giving out writing loans. All those people and banks.
 
 [00:15:55] Will:  
 The guy who wrote the software that made the swaps actually happen -
@@ -695,7 +695,7 @@ It's a really it's a lovely film.
 But you are right. So the breaking of the fourth wall to get through some of the complicated financial instruments and players that The Big Short does,
 
 [00:19:11] Norm:  
-and to tighten the story, but also to accentuate the crazy, the farce that happened in real reality.
+And to tighten the story, but also to accentuate the crazy, the farce that happened in real reality.
 
 [00:19:17] Adam:  
 So let's also talk about the fact that Adam McKay, the director of The Big Short, is not a director of dramas.
@@ -716,7 +716,7 @@ Will Ferrell vehicles.
 Yeah,
 
 [00:19:29] Adam:  
-and this is one of the things I've maintained for years, and I might have said it on this podcast. I think that comedians often make among the best actors because I think of stand-up comedy as one of the more intense art forms of confronting yourself and getting over your own shit in order to be honest about what's going on with you in front of an audience. And there is that's just my working theory. But a lot of amazing comedians have become incredible actors.
+And this is one of the things I've maintained for years, and I might have said it on this podcast. I think that comedians often make among the best actors because I think of stand-up comedy as one of the more intense art forms of confronting yourself and getting over your own shit in order to be honest about what's going on with you in front of an audience. And there is that's just my working theory. But a lot of amazing comedians have become incredible actors.
 
 [00:19:59] Will:  
 You have to be really self aware to be a comic.
@@ -728,7 +728,7 @@ I think so.
 And you look at Michael Keaton, who was originally a comic. Right. Remember when he was cast to play Batman? It was like, oh man, there's no way this Joker can play Batman. Yeah, it's long history of that. Yeah,
 
 [00:20:11] Adam:  
-and I think that there's also it's very interesting to me that McKay uses some of his knowledge of comic timing to get great moments out of the big short, but he also uses those same skills to pull great drama out of this super complicated story.
+And I think that there's also it's very interesting to me that McKay uses some of his knowledge of comic timing to get great moments out of the big short, but he also uses those same skills to pull great drama out of this super complicated story.
 
 [00:20:29] Will:  
 This should be the darkest of comedies, right?
@@ -851,7 +851,7 @@ That's a movie.
 No,
 
 [00:23:11] Will:  
-isn't it?
+Isn't it?
 
 [00:23:11] Adam:  
 Yeah, it is a movie. But also,
@@ -866,7 +866,7 @@ They have a show.
 I haven't seen. I don't know that. This is not
 
 [00:23:16] Adam:  
-togetherness. Togetherness.
+Togetherness. Togetherness.
 
 [00:23:18] Norm:  
 That's so much television
@@ -896,13 +896,13 @@ Because he produced girls, and he's still producing girls. Is this his like? Oka
 I wouldn't [unclear: have a]
 
 [00:23:43] Norm:  
-millennials type thing.
+Millennials type thing.
 
 [00:23:44] Will:  
 I think that these people probably are technically
 
 [00:23:48] Adam:  
-past that.
+Past that.
 
 [00:23:49] Will:  
 Well, no, Norm, you're a millennial, right? Technically.
@@ -950,7 +950,7 @@ It's phenomenal.
 Really,
 
 [00:25:03] Adam:  
-he's a wonderful writer. It's. Great historical writing. He pauses every now and then to go. Let's just tally up the amount of crap he had to deal with before he was 17. Here's what happened. Okay, now you know they really, really, really lovely writing and tremendous scholarship. He went through all 20,000 pages of Hamilton's writings. I mean,
+He's a wonderful writer. It's. Great historical writing. He pauses every now and then to go. Let's just tally up the amount of crap he had to deal with before he was 17. Here's what happened. Okay, now you know they really, really, really lovely writing and tremendous scholarship. He went through all 20,000 pages of Hamilton's writings. I mean,
 
 [00:25:25] Will:  
 Wow,
@@ -962,7 +962,7 @@ Yeah, astounding, huge. He refers to assumptions made by other historians and gi
 Awesome,
 
 [00:25:38] Will:  
-excellent,
+Excellent,
 
 [00:25:38] Norm:  
 Awesome. Speaking of books, your friend Mary Roach has a new book coming out soon.

@@ -29,7 +29,7 @@ So, which of you is a replicant?
 Everybody’s a replicant.
 
 [00:00:16] Norm:  
-jumping right in.
+Jumping right in.
 
 [00:00:17] Adam:  
 Yeah, why not?
@@ -38,7 +38,7 @@ Yeah, why not?
 Well, we
 
 [00:00:17] Adam:  
-are going to do. This is going to be a longer one.
+Are going to do. This is going to be a longer one.
 
 [00:00:22] Norm:  
 Yeah, yeah, I think it's been a long anticipated one too, because we promised that we would be talking about Blade Runner 2049.
@@ -140,7 +140,7 @@ Those movies have not aged well.
 Sure, yeah,
 
 [00:03:32] Adam:  
-absolutely. I was hanging out with some comedians. I went and did Janet Varney's Plan Nine from Outer Space reading in Brooklyn.
+Absolutely. I was hanging out with some comedians. I went and did Janet Varney's Plan Nine from Outer Space reading in Brooklyn.
 
 [00:03:32] Will:  
 Oh, really?
@@ -152,7 +152,7 @@ Yeah, so with Gilbert Gottfried and John Hodgman, Scott Adsit, Gagliardi, John H
 Oh yeah,
 
 [00:04:11] Adam:  
-was like, there’s so much problematic material.
+Was like, there’s so much problematic material.
 
 [00:04:15] Will:  
 Chandler might be gay, and Joey's kind of offensive womanizing. Like not even kind of offensive, just offensive womanizing.
@@ -179,7 +179,7 @@ And then that '70s show,
 Mm-hmm.
 
 [00:04:41] Will:  
-and then I guess Rick and Morty. I don't know what the current is. I don’t.
+And then I guess Rick and Morty. I don't know what the current is. I don’t.
 
 [00:04:51] Unknown speaker (Adam or Norm):  
 There was a
@@ -191,7 +191,7 @@ How I Met Your Mother.
 Yes, How I Met Your Mother is the
 
 [00:04:53] Norm:  
-recycling of Friends.
+Recycling of Friends.
 
 [00:04:55] Adam:  
 Can I tell you how many Rick and Morty costumes there were at Comic Con?
@@ -218,7 +218,7 @@ Yes, that's absolutely.
 And we saw, I saw much fewer Wonder Woman even though there were plenty. But much, it wasn't as much of a presence. I think this year
 
 [00:05:14] Will:  
-the movie came out what in May,
+The movie came out what in May,
 
 [00:05:17] Norm:  
 Uh, June,
@@ -248,7 +248,7 @@ Yeah,
 Yeah,
 
 [00:05:48] Will:  
-that's cool.
+That's cool.
 
 [00:05:48] Adam:  
 Yeah, no, it was totally cool. I went out on Saturday, my last day at the con, and put on an incredible mask that was built by my friend Steve Neill down in Los Angeles, who's a Old school effects tech cut his teeth with Rick Baker on animatronics and mask and gorilla stuff for you know 30 40 years, and Steve made a Moonwatcher mask. From Moonwatcher is the lead ape from 2001, a space Odyssey, and it's incredible with animatronics. So when you open the mouth, the lips curl back. It's totally mind blowing.
@@ -299,7 +299,7 @@ Yeah, that was maybe the high point for me. And Norm, Norm, we
 I know
 
 [00:07:28] Adam:  
-we initiated Norm into cosplay.
+We initiated Norm into cosplay.
 
 [00:07:31] Norm:  
 Oh yeah, Thursday, you were Chewbacca 
@@ -314,7 +314,7 @@ Because you have your habit.
 I've got a Chewbacca problem now,
 
 [00:07:39] Norm:  
-and
+And
 
 [00:07:39] Adam:  
 I can’t stop cosplaying as Chewie.
@@ -332,10 +332,10 @@ Right.
 That’s just another
 
 [00:07:58] Adam:  
-some other amazing guy. And I think Spina and Gordon Tarpley know who it is. Yes, it's a
+Some other amazing guy. And I think Spina and Gordon Tarpley know who it is. Yes, it's a
 
 [00:08:04] Norm:  
-small community. Yeah, it's a very small community.
+Small community. Yeah, it's a very small community.
 
 [00:08:07] Adam:  
 If there's an excellent Chewie, it's only a few people.
@@ -359,10 +359,10 @@ How was it?
 Oh, it was amazing. It was. So. What
 
 [00:08:18] Will:  
-did you dress up? It
+Did you dress up? It
 
 [00:08:18] Norm:  
-was a first order stormtrooper.
+Was a first order stormtrooper.
 
 [00:08:20] Will:  
 Okay.
@@ -410,7 +410,7 @@ What's the donning process for stormtrooper armor for first order armor?
 It's the limiting factor. Do
 
 [00:08:54] Will:  
-you have a cod piece?
+You have a cod piece?
 
 [00:08:55] Norm:  
 Yes. There's the cod armor piece.
@@ -425,7 +425,7 @@ It's body suit and then gaskets are not a whole whole suit. It's just like Elbow
 You like velcro the pads on,
 
 [00:09:07] Norm:  
-and everything is velcro and buttons and snaps. Yeah,
+And everything is velcro and buttons and snaps. Yeah,
 
 [00:09:10] Adam:  
 I would like to. I've been thinking about how to approach this since the con, but I'd like to talk to the folks out there who attend cons and love to take pictures of people in costume. And I have a couple of pet peeves that I encountered out on the floor. If you see someone in a big covered costume, like a Chewbacca or a Stormtrooper, and you want to take their picture, if you just poke them in the back and hope that they'll turn around, after a very short time, it feels just like you are being seriously violated. Like it's hard to move around in a costume where your whole face is covered because you usually have limited sight, you have limited ability to turn on a dime. You are in a very crowded space, and so simply poking. Me is maybe one of the worst ways to try and get a photo, and also calling out Chewie, Chewie, Chewie, Chewie, when there's a whole crowd of people all yelling Chewie. Also, look, I recognize that it's a crowded space, and you see this costume, and you want a picture of it. But please, put yourself in the mind, is my request of the person who's wearing that costume. Stand in front of them and go, " Hey, can I take a picture?" And they will always say yes. It's why we cosplay; we want to take those pictures. But boy, is it hard when people are poking. I've had people poke me while I'm taking pictures with children and families and stuff, and it's like, dude, can you not see what's happening here?
@@ -458,10 +458,10 @@ Totally understand it. If it's a big costume like Chewie or a big big foam costu
 Right, that's true. Yeah,
 
 [00:11:38] Adam:  
-big big elaborate costumes often have a friend and a handler,
+Big big elaborate costumes often have a friend and a handler,
 
 [00:11:41] Norm:  
-and the handler will make sure you get ushered in. It's not about the person in the costume always. And then three, if they're walking away, you can. I mean, it's tough for like a Chewie to get down an aisle. In a reasonable time, it's going to take a couple of minutes. You can plan your route. You can take the long way and get ahead of it, as opposed to poking from behind.
+And the handler will make sure you get ushered in. It's not about the person in the costume always. And then three, if they're walking away, you can. I mean, it's tough for like a Chewie to get down an aisle. In a reasonable time, it's going to take a couple of minutes. You can plan your route. You can take the long way and get ahead of it, as opposed to poking from behind.
 
 [00:11:59] Adam:  
 Also, let's just say this: if you're asking for a photo, the answer is always going to be yes. So go ahead and get your phone out and get it ready. Don't say, " Hey, can I have a photo?" And then when they say yes, start rooting around in your purse for the photo because this happened a whole bunch of times. And I'm standing there. I'm respectfully going to wait for you because we now have an oral agreement, and I appreciate that. But man, I also suffered through several people who were like not ready, and it took a long time for them to scroll through the apps and find the photo thing. One woman with a DSLR camera sat there and took probably like 15 photos over a full two minutes with this giant crowd around me, and she's like literally taking pictures and checking them each one. And it's like, look, take your picture and move on. There's a lot of people who want. Well, the goal is to spread the love, not to concentrate it on your camera.
@@ -500,7 +500,7 @@ Okay.
 Anyway,
 
 [00:14:13] Adam:  
-that being said, let's move to Blade Runner.
+That being said, let's move to Blade Runner.
 
 [00:14:16] Will:  
 Hold on. Do you any notable meals? I'm going to New York this weekend, so
@@ -521,7 +521,7 @@ Excellent, excellent.
 Excellent. So yeah, that was with Paul and Storm and Travis McElroy and a bunch of other friends. Oh, cool. Oh,
 
 [00:14:57] Will:  
-cool. Okay. So we get to the business at hand.
+Cool. Okay. So we get to the business at hand.
 
 [00:14:59] Norm:  
 Yeah. Let’s get to the business. I mean, the other big thing of Blade Runner. I think Kristen was asking us at the end of the show, " What was your favorite moment of the favorite moment of the weekend?" I think you were your panel, and I was trying to think about what my favorite moment of the weekend was, and was, well, I got to see Blade Runner.
@@ -542,7 +542,7 @@ No, no. It was Adam. By then, had already seen it, and Joey and Adam went to the
 Yeah, very, very wonderful of Alcon to invite Joey and I and our wives to the premiere. It was really stunning. Oh
 
 [00:15:45] Norm:  
-man. The Dolby Cinema in L. A. , and so. Both in both of Joey was at New York Comic Con as well. So Tuesday, Wednesday, when we saw everyone, and Thursday, they were like
+Man. The Dolby Cinema in L. A. , and so. Both in both of Joey was at New York Comic Con as well. So Tuesday, Wednesday, when we saw everyone, and Thursday, they were like
 
 [00:15:59] Will:  
 They couldn't stop.
@@ -566,13 +566,13 @@ I thought they explained it really well, though. I mean, and it's basically the 
 Yes,
 
 [00:16:49] Norm:  
-or Escape from L.A.
+Or Escape from L.A.
 
 [00:16:51] Will:  
 Yeah. So,
 
 [00:16:52] Norm:  
-are we going to enter spoiler territory?
+Are we going to enter spoiler territory?
 
 [00:16:55] Will:  
 No, no, no. Let's give it a sec. Because here’s...
@@ -602,7 +602,7 @@ Nifty.
 I don't know that they made the second part, but we'll talk about that in a little bit. The point, but my thing was they made me much more curious about the world without going through and saying, okay, this is how all of these things happen, and this is why the world is like this, and this was the apocalypse that we had, and this was the blah blah blah, and this was the it's a it was and they didn't answer the outstanding mysteries from the first movie
 
 [00:17:50] Norm:  
-for a world that for a movie that had so much world building, as much as the first movie, it still ended up being a story about a person.
+For a world that for a movie that had so much world building, as much as the first movie, it still ended up being a story about a person.
 
 [00:17:58] Will:  
 That's true,
@@ -641,19 +641,19 @@ Oh, that sucks.
 That was, it really sucked, and it was it's unforgivable. It's
 
 [00:18:41] Norm:  
-giant, and then we don't have it in San Francisco, so it was the first time I experienced this. These are wall size, bright. LED IMAX logos that I suppose are supposed to be turned on during the credits, which some would argue that's unconscionable too.
+Giant, and then we don't have it in San Francisco, so it was the first time I experienced this. These are wall size, bright. LED IMAX logos that I suppose are supposed to be turned on during the credits, which some would argue that's unconscionable too.
 
 [00:18:56] Adam:  
 But I could deal with that. I could deal with that on the credits,
 
 [00:18:59] Norm:  
-but to do it to tell you the movie is going to be over, where the emotional climax is going to be, with that,
+But to do it to tell you the movie is going to be over, where the emotional climax is going to be, with that,
 
 [00:19:06] Will:  
-that's awful,
+That's awful,
 
 [00:19:06] Norm:  
-unacceptable.
+Unacceptable.
 
 [00:19:07] Adam:  
 It's awful. I tweeted about it, so hopefully someone in IMAX woke up and took care of that because it's ridiculous. I am sorry, but like I, we love IMAX. We go see a lot of movies on real IMAX, and it's awesome. But that was ridiculous.
@@ -698,7 +698,7 @@ Just just we talked about this with I think Pacific Rim maybe where when you saw
 Yeah,
 
 [00:20:21] Will:  
-and when you watch it at home, even on like a 60 inch TV, it feels like toys fighting.
+And when you watch it at home, even on like a 60 inch TV, it feels like toys fighting.
 
 [00:20:21] Adam:  
 Yeah.
@@ -710,7 +710,7 @@ This like there's so much detail in each of these frames that even when you watc
 So you're talking about that same idea applies to the cityscapes. I'm
 
 [00:20:48] Will:  
-talking about the cityscapes. There are these incredible establishing shots of the different locations that they go, whether it's you know the a desert or a you know Los Angeles or whatever, and there is so much detail in every single frame of what you can see in the city that I was just sitting there and I was like I I would pause this if I were able to and watch and just go up and look at each quadrant of the screen and kind of like take this whole thing in because they layered like this is the other thing that I loved is it felt like they didn't do anything at least in those landscape shots with effects that they couldn't have done in the '80s with the same kind of techniques that Ridley and his team used on the first movie like the compositing of the dynamic billboards and all that stuff it seemed like it was it moved forward in time the appropriate number of years the 20 or 30 years that's between the first movie and the second movie but it didn't feel like they were they went CG crazy. I mean, I know it was all CG, but it felt like they, it was all stuff that could have been done practically.
+Talking about the cityscapes. There are these incredible establishing shots of the different locations that they go, whether it's you know the a desert or a you know Los Angeles or whatever, and there is so much detail in every single frame of what you can see in the city that I was just sitting there and I was like I I would pause this if I were able to and watch and just go up and look at each quadrant of the screen and kind of like take this whole thing in because they layered like this is the other thing that I loved is it felt like they didn't do anything at least in those landscape shots with effects that they couldn't have done in the '80s with the same kind of techniques that Ridley and his team used on the first movie like the compositing of the dynamic billboards and all that stuff it seemed like it was it moved forward in time the appropriate number of years the 20 or 30 years that's between the first movie and the second movie but it didn't feel like they were they went CG crazy. I mean, I know it was all CG, but it felt like they, it was all stuff that could have been done practically.
 
 [00:21:50] Norm:  
 Miniatures for the
@@ -746,7 +746,7 @@ All right, so go watch the film.
 Don’t, don’t.
 
 [00:22:09] Norm:  
-and then come back because there'll be plenty to talk about.
+And then come back because there'll be plenty to talk about.
 
 [00:22:13] Will:  
 And don't listen to spoilers. Like go into this. This is worth going in cold.
@@ -800,7 +800,7 @@ Right?
 Like if you look at the structure of the first movie, not a lot happens, and if you break down, and we're in spoiler territory now, what Ryan Gosling does, what K does in this film, it's he's following a logical progression of events based on his job, but there's no Big meeting the girl,
 
 [00:23:49] Will:  
-falling in love.
+Falling in love.
 
 [00:23:50] Norm:  
 Like, yeah, it's no, it's noir.
@@ -815,16 +815,16 @@ Okay, so how do you want to talk about this? I'm like, there's so much to go ove
 Can we talk about
 
 [00:24:03] Will:  
-how the movie looks. Well,
+How the movie looks. Well,
 
 [00:24:04] Norm:  
-let's do this way.
+Let's do this way.
 
 [00:24:04] Will:  
 Okay,
 
 [00:24:04] Norm:  
-let's each take turns calling out something we want to talk about, and then discussing those things one at a time.
+Let's each take turns calling out something we want to talk about, and then discussing those things one at a time.
 
 [00:24:10] Adam:  
 Okay. I was fascinated by two. There's two aspects that that I found really interesting. One was, Ryan Gosling's relationship with his effectively holographic fleshlight, played by Ana de Armas
@@ -833,7 +833,7 @@ Okay. I was fascinated by two. There's two aspects that that I found really inte
 Joi,
 
 [00:24:29] Adam:  
-who plays a character named Joi, and this is a product that that Niander Wallace, the villain in the film, sells, and it is a holographic girlfriend.
+Who plays a character named Joi, and this is a product that that Niander Wallace, the villain in the film, sells, and it is a holographic girlfriend.
 
 [00:24:29] Norm:  
 Mm-hmm.
@@ -860,7 +860,7 @@ The slave has a slave.
 Yeah, and there’s nothing about it.
 
 [00:25:24] Norm:  
-degrees of artificiality.
+Degrees of artificiality.
 
 [00:25:26] Adam:  
 Yeah, and so there's this key moment in the film when the villain Luv steps on the emanator and basically kills Joi.
@@ -887,10 +887,10 @@ love you. Like, bzzz. And then the music is all like, boom. and this is clearly,
 I felt pain for God, Ryan Gosling,
 
 [00:25:56] Norm:  
-and this is the
+And this is the
 
 [00:25:57] Adam:  
-little pain. But really, it's like no, no, no, no, no. This is now you are growing up. You've been addicted to a toy.
+Little pain. But really, it's like no, no, no, no, no. This is now you are growing up. You've been addicted to a toy.
 
 [00:26:03] Will:  
 I was gonna say my knock against the Joi character, like that, like people say the movie's too long. They're maybe right. I don't know. I felt like the entire Joi arc was unnecessary, other than to give Ryan Gosling something to feel bad about at the end of the movie.
@@ -908,7 +908,7 @@ a really, really, really weird, like to beat the weirdest sex scene title from T
 [unclear speaker: Adam or Will] Oh, it's really brilliantly done. I like executed really nicely, but like
 
 [00:26:40] Adam:  
-the actress that plays the prostitute whose name escapes me,
+The actress that plays the prostitute whose name escapes me,
 
 [00:26:41] Will:  
 Mackenzie Phillips. She was in
@@ -923,7 +923,7 @@ Mackenzie. She was she played
 Halt and Catch Fire, also in The Martian,
 
 [00:26:48] Will:  
-and yeah, she was the yeah. She was the like the tech at NASA who discovers.
+And yeah, she was the yeah. She was the like the tech at NASA who discovers.
 
 [00:26:48] Adam:  
 Oh, that’s her in The Martian.
@@ -971,7 +971,7 @@ But the memories are only to give them some type of. Yes, you’re right. It's s
 But the film takes pains to let you know that they're children. When Luv thinks that she's defeated, K at the end, she turns to him and says, " At the water's edge, I'm the best one." Okay, yeah. Dives into the water,
 
 [00:29:32] Norm:  
-and that's something that Wallace reinforces when he tells her to go. You are the best, and she's like the child that's like, " I'm the best replicant." Like, yeah, no one else.
+And that's something that Wallace reinforces when he tells her to go. You are the best, and she's like the child that's like, " I'm the best replicant." Like, yeah, no one else.
 
 [00:29:40] Will:  
 But I was going to say the whole infantilizing an oppressed minority is a we have a long and horrible tradition of doing that, right? These are people that that are not smart enough to take care of themselves. These are people that are not capable of. I
@@ -995,7 +995,7 @@ Does he die at the end?
 Yeah,
 
 [00:30:26] Norm:  
-his eyes stop.
+His eyes stop.
 
 [00:30:28] Will:  
 They play time to die.
@@ -1007,7 +1007,7 @@ And they play Time to Die. The theme comes out. It's snowflakes as opposed to ra
 And so he has, I believe, learned what it means to love because he has learned to sacrifice himself for another. And
 
 [00:30:41] Norm:  
-and he's told to have a purpose is to be the closest they can be to human.
+And he's told to have a purpose is to be the closest they can be to human.
 
 [00:30:41] Adam:  
 Exactly. But so I think that the idea to me isn't to be human; it's another evolution of sentience. That's to me. There is a difference, and look, the end of the movie has Deckard and K, and again, Deckard's replicant. Deckard's a replicant.
@@ -1016,7 +1016,7 @@ Exactly. But so I think that the idea to me isn't to be human; it's another evol
 I think Deckard’s
 
 [00:31:08] Adam:  
-totally a replicant, and we can talk about this in a minute.
+Totally a replicant, and we can talk about this in a minute.
 
 [00:31:08] Norm:  
 We will.
@@ -1037,10 +1037,10 @@ That was great. That was.
 That was when I felt I was in really good hands. I was like, oh, they're dispensing with this question right away,
 
 [00:32:05] Norm:  
-and then they do just enough to convince you he's the child, and then they do the gut. Punch the false, but they
+And then they do just enough to convince you he's the child, and then they do the gut. Punch the false, but they
 
 [00:32:10] Adam:  
-do just enough to make you feel like you figured out he's the child early, like maybe early,
+Do just enough to make you feel like you figured out he's the child early, like maybe early,
 
 [00:32:10] Norm:  
 Yeah.
@@ -1070,19 +1070,19 @@ But also recognize that she's she is simply a program. She's simply what was the
 I wasn't a Mac guy back then. Same with
 
 [00:33:00] Adam:  
-all the early
+All the early
 
 [00:33:01] Norm:  
 Alice. No.
 
 [00:33:02] Adam:  
-it might be.
+It might be.
 
 [00:33:02] Will:  
 Did you
 
 [00:33:03] Adam:  
-anyway?
+Anyway?
 
 [00:33:03] Will:  
 It's like Dr. Sbaitso, so.
@@ -1091,19 +1091,19 @@ It's like Dr. Sbaitso, so.
 But when she says to him, " You're special." Ah, born not made, wanted loved. Clearly, she didn't come up with that on her own. These are all things he has said to her about his past,
 
 [00:33:18] Will:  
-or she's programmed to say that to everyone.
+Or she's programmed to say that to everyone.
 
 [00:33:20] Adam:  
 I,
 
 [00:33:21] Will:  
-because that's what we all want to hear, really, isn't it?
+Because that's what we all want to hear, really, isn't it?
 
 [00:33:23] Adam:  
 Yeah,
 
 [00:33:24] Will:  
-you are special, Adam.
+You are special, Adam.
 
 [00:33:25] Adam:  
 Yeah,
@@ -1112,13 +1112,13 @@ Yeah,
 You’re wanted and loved. They’re
 
 [00:33:26] Norm:  
-cues. They're definitely to me.
+Cues. They're definitely to me.
 
 [00:33:27] Adam:  
 I feel like it's yeah. I to a certain extent, you are right, but I also think that she's going to take her cues from the environment that she's in, and it gives us insight into K’s character. Do
 
 [00:33:39] Will:  
-real humans have holographic fleshlight girlfriends?
+Real humans have holographic fleshlight girlfriends?
 
 [00:33:43] Adam:  
 I think I, I think absolutely.
@@ -1127,10 +1127,10 @@ I think I, I think absolutely.
 I think so. I think yeah, I think. I mean, the billboard's so big. The fact that he spends his money on it to play house, like he so desperately wants to,
 
 [00:33:52] Will:  
-and like it was a precious thing, like that pocket projector thing was a
+And like it was a precious thing, like that pocket projector thing was a
 
 [00:33:52] Adam:  
-the emanator,
+The emanator,
 
 [00:33:52] Will:  
 Yeah,
@@ -1139,7 +1139,7 @@ Yeah,
 Yeah.
 
 [00:33:52] Will:  
-the emanator.
+The emanator.
 
 [00:33:59] Norm:  
 I think you clearly, it's very clear from the filmmaker's intent that she has no real agency, but the illusion of agency,
@@ -1151,16 +1151,16 @@ Yeah.
 Um,
 
 [00:34:07] Adam:  
-and and the the,
+And and the the,
 
 [00:34:09] Will:  
-but he, I mean, he also has no agency.
+But he, I mean, he also has no agency.
 
 [00:34:11] Norm:  
 Well, I mean that's the central theme of the movie, right? Is like,
 
 [00:34:14] Will:  
-does anyone in the movie have agency? No,
+Does anyone in the movie have agency? No,
 
 [00:34:16] Adam:  
 No, no. He does have agency when he decides to deliver Deckard and die.
@@ -1172,22 +1172,22 @@ Yes, and
 [unclear: And I think the parity is / And I think the parity is. Which goes against the resistance].
 
 [00:34:23] Adam:  
-the parody is she. The first time you see her, with what seems like agency, she's on the roof and her programming is adapting to the rain and adding it to her outline. And then, boop, she's frozen because he's getting a call.
+The parody is she. The first time you see her, with what seems like agency, she's on the roof and her programming is adapting to the rain and adding it to her outline. And then, boop, she's frozen because he's getting a call.
 
 [00:34:39] Norm:  
 Right, and then at the end of the
 
 [00:34:40] Adam:  
-movie, there's K, and the snowflakes are landing on. And this is what they're saying. I think. He's adapting to his surroundings, but this is real, and this is and
+Movie, there's K, and the snowflakes are landing on. And this is what they're saying. I think. He's adapting to his surroundings, but this is real, and this is and
 
 [00:34:50] Norm:  
-he does it twice. So there's two points in the film where he holds his hands out and the snowflakes, and he self realizes he feels differently about the world. The first is when he thinks he's the child, and that's when I think the snowflakes make him feel like he's a real person. In the end, it's like the opposite.
+He does it twice. So there's two points in the film where he holds his hands out and the snowflakes, and he self realizes he feels differently about the world. The first is when he thinks he's the child, and that's when I think the snowflakes make him feel like he's a real person. In the end, it's like the opposite.
 
 [00:34:50] Adam:  
 Yeah,
 
 [00:34:50] Norm:  
-and but the same movement, and then he dies.
+And but the same movement, and then he dies.
 
 [00:35:09] Will:  
 I, okay, okay, I can go along with that.
@@ -1196,10 +1196,10 @@ I, okay, okay, I can go along with that.
 Going back to the Joi thing, she says. I love you, early in the film, and he says you don't have to say that because
 
 [00:35:19] Adam:  
-she says I love being here with you or something like that. She doesn’t say I love you
+She says I love being here with you or something like that. She doesn’t say I love you
 
 [00:35:24] Norm:  
-until the end.
+Until the end.
 
 [00:35:25] Adam:  
 When he says you don't have to say that, she says I'm so happy when I'm with you. I think that's
@@ -1211,7 +1211,7 @@ Right. But the point is that he has some awareness, subconsciously, of the fact 
 That he wishes it wasn’t such a
 
 [00:35:36] Adam:  
-program.
+Program.
 
 [00:35:37] Will:  
 Yeah. So, but he only has agency in the end of the movie because no human says don't do this.
@@ -1247,13 +1247,13 @@ Humans aren't ready for because I mean again going back to them being five years
 Luv the replicant. Luv
 
 [00:36:25] Adam:  
-is the replicant. [unclear speaker: Adam or Will] Luv is the.
+Is the replicant. [unclear speaker: Adam or Will] Luv is the.
 
 [00:36:26] Will:  
 Wallace
 
 [00:36:28] Adam:  
-is
+Is
 
 [00:36:28] Norm:  
 Sylvia. Sylvia,
@@ -1274,7 +1274,7 @@ Yeah, I mean that's absolutely true.
 Yeah,
 
 [00:36:53] Norm:  
-and then Robin Wright's, Madam's relationship with K, also
+And then Robin Wright's, Madam's relationship with K, also
 
 [00:36:58] Will:  
 Oh
@@ -1304,7 +1304,7 @@ Let’s just say that. Incredible. I love her when she’s in, I, I, the scene w
 Yeah,
 
 [00:37:15] Norm:  
-and it's very clear that she can make the order to. To own him,
+And it's very clear that she can make the order to. To own him,
 
 [00:37:15] Adam:  
 Right?
@@ -1313,7 +1313,7 @@ Right?
 Physically. What
 
 [00:37:20] Adam:  
-happens if I finish that? Are you going to bone me?
+Happens if I finish that? Are you going to bone me?
 
 [00:37:22] Norm:  
 And he has the he has to talk his way out of it. Can I just finish? Can I just do my [unclear speaker: Norm or Adam] job?
@@ -1337,7 +1337,7 @@ Well, and when you're talking about that, yeah, that's where Harrison Ford's per
 Oh my God,
 
 [00:38:03] Adam:  
-gets better and better each time I've seen it. And I was watching him getting chills as I described this, but I was watching it the third time, and I was watching him go, and I was like, right, that's what you get when you have a movie star of this caliber. He comes in and just layers and layers and layers of wonderful storytelling on his face of the narrative with just the way he's moving his eyes and his head and his body.
+Gets better and better each time I've seen it. And I was watching him getting chills as I described this, but I was watching it the third time, and I was watching him go, and I was like, right, that's what you get when you have a movie star of this caliber. He comes in and just layers and layers and layers of wonderful storytelling on his face of the narrative with just the way he's moving his eyes and his head and his body.
 
 [00:38:25] Norm:  
 It’s got to be his face. It’s not with his wardrobe. Not with that t-shirt.
@@ -1400,7 +1400,7 @@ I actually could see at least three movies that could come out of this.
 Yeah, there are three, [unclear speaker: Unknown] It would be lovely to make
 
 [00:39:40] Adam:  
-two or three easy movies. But that is what they have said. This is true.
+Two or three easy movies. But that is what they have said. This is true.
 
 [00:39:43] Will:  
 So here's the thing, and I'm not looking at it from a character development standpoint. I'm looking at from a mechanics of making more movies standpoint.
@@ -1433,13 +1433,13 @@ And he takes a lot of abuse in the. And he
 takes a lot of abuse in the second film, and he is a match for Ryan Gosling. And like, understand, we don't ever see any other replicant go up against a human except for Luv against Robin Wright Penn, and that is not even a contest. And Robin Wright Penn doesn't even she
 
 [00:41:04] Will:  
-doesn’t even try. Yeah,
+Doesn’t even try. Yeah,
 
 [00:41:05] Norm:  
-and Sapper against K in the beginning where Sapper’s smashing him against the wall, and then
+And Sapper against K in the beginning where Sapper’s smashing him against the wall, and then
 
 [00:41:12] Adam:  
-and then K wins.
+And then K wins.
 
 [00:41:13] Norm:  
 K punches him in the throat.
@@ -1454,7 +1454,7 @@ Then K punches him in the throat.
 I, that, that was, On the list of things that I loved about. What they did with this movie to retcon the first movie without retconning the first movie the hey replicants are going to fight and they're going to fight like '80s action stars was awesome
 
 [00:41:33] Adam:  
-and by the way that scene with Sapper Morton was written for the first film
+And by the way that scene with Sapper Morton was written for the first film
 
 [00:41:36] Unknown speaker (Norm or Will):  
 Really
@@ -1472,7 +1472,7 @@ It was really good
 Harrison Ford is has a preternatural ability to fight and take care of himself that speaks to me directly to that he's a replicant and he's the unicorn replicant because he's the one that can grow old he's the only replicant that ages
 
 [00:42:14] Norm:  
-in the film No, Sapper aged. [unclear speaker: Adam] No. Sapper, Sapper, absolutely aged.
+In the film No, Sapper aged. [unclear speaker: Adam] No. Sapper, Sapper, absolutely aged.
 
 [00:42:18] Adam:  
 Sapper Morton is 20 years old I don't think that he was aging I think they made him about that age.
@@ -1526,10 +1526,10 @@ Ah.
 When they zoom into the bones, the
 
 [00:43:03] Will:  
-serial number
+Serial number
 
 [00:43:04] Norm:  
-starts out with N7. And the idea was that Tyrell, who was a everyone agreed, manipulative bastard, made Rachel with the idea that procreation.
+Starts out with N7. And the idea was that Tyrell, who was a everyone agreed, manipulative bastard, made Rachel with the idea that procreation.
 
 [00:43:04] Adam:  
 Right.
@@ -1562,7 +1562,7 @@ That's fascinating. That’s an interesting question. But then he organized his 
 I mean, the thing when you see him directly control is Deckard. Interviewing Rachel, he's like that's like when he gets really excited. But indulge me,
 
 [00:45:31] Will:  
-but without the replicants, there'd be no reason for Deckard to interview Rachel.
+But without the replicants, there'd be no reason for Deckard to interview Rachel.
 
 [00:45:35] Adam:  
 Yeah, no, you are absolutely right. This is curious. Um, yeah.
@@ -1571,13 +1571,13 @@ Yeah, no, you are absolutely right. This is curious. Um, yeah.
 Can we talk about how the movie looks for a little bit,
 
 [00:45:39] Norm:  
-please? Yes,
+Please? Yes,
 
 [00:45:39] Will:  
 Roger Deakins is
 
 [00:45:45] Adam:  
-a god.
+A god.
 
 [00:45:46] Will:  
 Yeah, who has like when I went through and looked, I was like, I gotta see who did the who the DP and the cinematographer were on this, and was like, oh right, Roger Deakins, and I went down the list of movies Roger Deakins has made, and it's basically everything the Coen brothers have done since Hud Sucker, I think, and then like Sam Mendes, so Skyfall, and Sicario, Arrival. Sicario. No, he didn’t do Arrival.
@@ -1610,16 +1610,16 @@ Yeah.
 And he also said that he's never wheeled his DP into a movie as deeply as he and Deakins collaborated on this film. He said they spent weeks in a room in Montreal storyboarding every frame of this movie,
 
 [00:47:07] Will:  
-and you can feel yeah
+And you can feel yeah
 
 [00:47:09] Adam:  
-the deliberateness and the painterly aspects of it.
+The deliberateness and the painterly aspects of it.
 
 [00:47:12] Norm:  
 Yeah, and Deakins has no single look because it's masterful in service of a director's vision and a collaboration with both the director and the production designer, who also worked on Skyfall. So a lot of things in Skyfall, like the fight in the Yes, the Macau bits and very evocative of the Vegas was evocative of Macau in Skyfall. The casino scene that you and Joey were there was very much like the skyscraper fight in Skyfall
 
 [00:47:42] Will:  
-as well. I loved that Vegas looked this. The set design looked a lot like the pleasure area from AI. Like it had those large statues and right, like it's very evocative.
+As well. I loved that Vegas looked this. The set design looked a lot like the pleasure area from AI. Like it had those large statues and right, like it's very evocative.
 
 [00:47:54] Adam:  
 Right. Like it's a great thing to drag out, and apparently Deakins was super inspired by shots from an Australian dust storm that had happened a few years back. And when you see, I'm still kind of mystified by how they filmed some of that. I can only imagine it was on an absolutely gargantuan soundstage with some digital replacement of some distant objects. But I also know that Gosling said he had to learn while shooting this film to go to the set a couple of hours before he was needed to get used to the sets because he would step onto a set, it would be so overwhelming. It would throw off his ability to get into character.
@@ -1652,7 +1652,7 @@ She's the pet that gets all the manicures.
 well. She's the good pet. She has the nice clothes and that gets to murder people
 
 [00:49:25] Norm:  
-in that space. The old Tyrell headquarters, I guess Wallace Corporation headquarters. So, oh yeah. It's so cool that those cameras are very static for the most part, but there is always some moving light, like some like shade that's being moved.
+In that space. The old Tyrell headquarters, I guess Wallace Corporation headquarters. So, oh yeah. It's so cool that those cameras are very static for the most part, but there is always some moving light, like some like shade that's being moved.
 
 [00:49:42] Adam:  
 That is to me the specific callback to the first one, in which light's always moving. And Ridley Scott said specifically he wanted it to feel like you were always being looked at or trying to be found. Like there was nowhere you could escape this world. There was no quiet space.
@@ -1688,7 +1688,7 @@ Yeah. Love that. Let's talk about the daughter.
 Yes, that so to me the reveal of the daughter like you reveal you realize it right when
 
 [00:50:42] Norm:  
-they hammer a little bit hard because they have her quotes you know every every every artist puts themselves in the work [unclear speaker: Unknown] with the show.
+They hammer a little bit hard because they have her quotes you know every every every artist puts themselves in the work [unclear speaker: Unknown] with the show.
 
 [00:50:50] Adam:  
 I thought
@@ -1700,10 +1700,10 @@ I was you know 100% positive she was the kid or a kid.
 Oh really
 
 [00:50:50] Will:  
-the moment I saw her
+The moment I saw her
 
 [00:50:56] Adam:  
-oh I was not and at the end of the movie when Deckard walks in and she turns and walks towards him and that's when you realize she looks just like Sean Young I was like oh
+Oh I was not and at the end of the movie when Deckard walks in and she turns and walks towards him and that's when you realize she looks just like Sean Young I was like oh
 
 [00:50:56] Norm:  
 Yeah
@@ -1712,16 +1712,16 @@ Yeah
 Yeah
 
 [00:51:05] Adam:  
-and I started crying
+And I started crying
 
 [00:51:06] Will:  
-she looked so much even in the opening scene she looked so much like Sean Sean hold on
+She looked so much even in the opening scene she looked so much like Sean Sean hold on
 
 [00:51:11] Norm:  
 Sean Young
 
 [00:51:11] Will:  
-no no no I am thinking who is the who's the woman that played the kind of in Breakfast Club not Molly Ringwald the other woman
+No no no I am thinking who is the who's the woman that played the kind of in Breakfast Club not Molly Ringwald the other woman
 
 [00:51:20] Adam:  
 Ally Sheedy.
@@ -1739,19 +1739,19 @@ I was like oh right okay
 Yeah it's great casting it
 
 [00:51:29] Will:  
-was really good
+Was really good
 
 [00:51:29] Norm:  
-but her the way her performance as well
+But her the way her performance as well
 
 [00:51:29] Adam:  
 She’s wonderful.
 
 [00:51:29] Norm:  
-the device that she used to make those dreams
+The device that she used to make those dreams
 
 [00:51:36] Adam:  
-and that device. I got to handle that device in Doug Harlocker's prop room, and let me tell you, it was entirely practical.
+And that device. I got to handle that device in Doug Harlocker's prop room, and let me tell you, it was entirely practical.
 
 [00:51:36] Norm:  
 Wow!
@@ -1760,16 +1760,16 @@ Wow!
 So it
 
 [00:51:44] Will:  
-looked like just a bunch of camera lenses kind [unclear speaker: Will or Adam] of jammed together.
+Looked like just a bunch of camera lenses kind [unclear speaker: Will or Adam] of jammed together.
 
 [00:51:46] Adam:  
 It was not. That was completely custom built by Doug, a mechanical genius on his crew, or somebody he hired came in and did all the linkages so that it could expand and contract like kind of a concertina with all the
 
 [00:51:58] Norm:  
-buttons. It's like an accordion,
+Buttons. It's like an accordion,
 
 [00:52:00] Adam:  
-and so the actress could kind of add her own things to it and make it do different turns. And this is
+And so the actress could kind of add her own things to it and make it do different turns. And this is
 
 [00:52:06] Norm:  
 But didn’t overdo it.
@@ -1787,7 +1787,7 @@ It had moving pieces, and the actual Emanator itself, the light was this power l
 That wood box that Jared Leto Wallace opens, so he puts his plug. It feels very much like Ridley Scott buttons from his Alien films,
 
 [00:53:03] Adam:  
-and all of that was built by Harlocker. And again, none of it was overdone, and all of it was really in service of this story. You just felt like, oh, this is more of this world.
+And all of that was built by Harlocker. And again, none of it was overdone, and all of it was really in service of this story. You just felt like, oh, this is more of this world.
 
 [00:53:12] Will:  
 Well, and the interesting thing to me about the memory making UI thing is that it's kind of the antithesis of the Minority Report Tom Cruise twisting hands,
@@ -1814,7 +1814,7 @@ Thematically, I like that. If she's supposed to be their savior, like there is a
 She's the parent at that point,
 
 [00:53:48] Adam:  
-or and this is another interesting thing, and I'm not sure how I feel about this because I'm not convinced of this, but or she put a real memory in on purpose to help her parents find her again.
+Or and this is another interesting thing, and I'm not sure how I feel about this because I'm not convinced of this, but or she put a real memory in on purpose to help her parents find her again.
 
 [00:54:02] Will:  
 Breadcrumb. I don’t think she intentionally -
@@ -1829,7 +1829,7 @@ No, she doesn't know.
 She doesn't know. Okay, so
 
 [00:54:07] Will:  
-she thinks she's human, right? Yeah. She thinks she’s human.
+She thinks she's human, right? Yeah. She thinks she’s human.
 
 [00:54:09] Unknown speaker (Norm or Will):  
 Well,
@@ -1841,7 +1841,7 @@ She could be lying, but she has the orphanage memory.
 Yeah,
 
 [00:54:14] Will:  
-but no, she has. She thinks she's human.
+But no, she has. She thinks she's human.
 
 [00:54:14] Adam:  
 She has her memory,
@@ -1889,7 +1889,7 @@ Well, that's the way good resistance works.
 And
 
 [00:54:53] Will:  
-pop up,
+Pop up,
 
 [00:54:53] Norm:  
 and they tell him, " Kill Deckard," and it's like, well, these are ambiguously like good people. Like, I like Deckard, and he doesn't, so it's just there is a plot point to give him an opportunity for agency when he sees the giant Joi hologram at the end.
@@ -1901,7 +1901,7 @@ And that Joi hologram is to me this lovely moment. She's soulless. She's and act
 You are talking about the Billboard one, yeah, huge one with
 
 [00:55:14] Norm:  
-the black eyes.
+The black eyes.
 
 [00:55:15] Adam:  
 The prostitute, the replicant pleasure model says, " I love." She says, " Now, quiet now. I've been inside you. There is not as much there as you think."
@@ -1916,7 +1916,7 @@ Yep.
 It's a really intense line, and when I first saw it, I was like, " Oh, that's kind of, inside," and then later on, I am like, " Oh, right, of course there isn't." I also think, and I want to talk about this because my wife was like. That relationship with Joi was totally messed up, and I was like, " Well, I kind of understood it." She was like, " No, it's totally," and I feel like there's a gender difference in the reception of that relationship. And you were saying, Annalee Newitz had some problems with the movie. I'm really curious about what they were. I haven't read. I haven't read her on Twitter,
 
 [00:55:55] Norm:  
-and she said that she didn't like it because. And I don’t want to simplify because she wrote a lot about it. It's on
+And she said that she didn't like it because. And I don’t want to simplify because she wrote a lot about it. It's on
 
 [00:56:01] Will:  
 Ars Technica, I assume, right?
@@ -1928,19 +1928,19 @@ Yes, and also on Twitter.
 I’m gonna go check that out after this. Annalee, good friend and amazing, love her, and I'm dying to hear her take. The
 
 [00:56:10] Norm:  
-film posits that what gives a person a soul - the old soul trope - is their ability to give birth, which she had huge problems with.
+Film posits that what gives a person a soul - the old soul trope - is their ability to give birth, which she had huge problems with.
 
 [00:56:20] Will:  
 Oh, see, I think it's about love. That’s what I felt. But
 
 [00:56:23] Adam:  
-the film actually states that only if you’re born,
+The film actually states that only if you’re born,
 
 [00:56:24] Will:  
-and the
+And the
 
 [00:56:26] Adam:  
-film states that completely, it’s in the text.
+Film states that completely, it’s in the text.
 
 [00:56:27] Norm:  
 [unclear: So you’re a cat, exactly right? Yeah / Exactly, right. And you’re born to give a soul].
@@ -1949,7 +1949,7 @@ film states that completely, it’s in the text.
 You have a soul, and you're born. You have a soul. Yeah, she says you’re okay without it,
 
 [00:56:32] Norm:  
-and that's just one. Both thematically, I think there's an issue with that because I don't think you can. That I don't think that really works. And then also mechanically, logistically, the replicants, even if they could make babies, there's, then the that's exactly what Wallace wants because Wallace wants them to make babies too, so he can enslave them.
+And that's just one. Both thematically, I think there's an issue with that because I don't think you can. That I don't think that really works. And then also mechanically, logistically, the replicants, even if they could make babies, there's, then the that's exactly what Wallace wants because Wallace wants them to make babies too, so he can enslave them.
 
 [00:56:50] Adam:  
 Right, So why is it subversive? Well, it's subversive if they have the control. It's basically who controls the means of production.
@@ -1976,13 +1976,13 @@ I was just going to say, let's be clear. Like filmmakers and writers, they put, 
 I mean, and that's I think that's the way all film works, right? That's
 
 [00:58:05] Adam:  
-the way all art works.
+The way all art works.
 
 [00:58:06] Will:  
 Oh yeah,
 
 [00:58:06] Adam:  
-the way you know the artist brings something out of themselves and then starts to examine it, and it teaches them both about themselves and about the work that they've done. And as that piece, if it's really good, it changes with culture and teaches culture about itself, and it changes too.
+The way you know the artist brings something out of themselves and then starts to examine it, and it teaches them both about themselves and about the work that they've done. And as that piece, if it's really good, it changes with culture and teaches culture about itself, and it changes too.
 
 [00:58:21] Norm:  
 You're saying there's a little bit of every artist in their work.
@@ -1991,7 +1991,7 @@ You're saying there's a little bit of every artist in their work.
 Wow,
 
 [00:58:25] Adam:  
-tautologically almost mundane comment.
+Tautologically almost mundane comment.
 
 [00:58:28] Will:  
 Yes. Did you guys get that Wallace was blind?
@@ -2015,19 +2015,19 @@ Jared chose a very man, Jared Leto. Amazing actor chose a very mannerist approac
 So I the screen I saw he was interviewed afterwards, and there were two things. One is that that I don't think they hit this in the movie very hard, but there's a moment in the beginning where he said where literally it becomes clear that Wallace. Saved the humanity from the blackout. He's responsible for food
 
 [00:59:47] Unknown speaker (Norm or Will):  
-production post
+Production post
 
 [00:59:48] Will:  
 blackout and it's in the prequel as well. The and that and that's the basis of his kind of megalomania, right? The other part of it is that when he kills the replicant in the bag, he looked at that. What he this is what Leto said is he looked at that as Steve Jobs picks up an iPhone off the line, looks at it, it's got a scratch on the front. He smashes it so that they can't send a bad one out to market, right? And would you feel morally would you feel like that's morally repugnant if you smash an iPhone that's broken? And I
 
 [01:00:22] Adam:  
-got that the second time, but the first time it was intense, and I couldn't quite figure it out. Yeah, it wasn't really super obvious to me. And look, this is the measure of a truly great film that it engenders so many different interpretations and so much different layering of how those interpretations play out when you start to tease them.
+Got that the second time, but the first time it was intense, and I couldn't quite figure it out. Yeah, it wasn't really super obvious to me. And look, this is the measure of a truly great film that it engenders so many different interpretations and so much different layering of how those interpretations play out when you start to tease them.
 
 [01:00:41] Norm:  
 I think my only issue with him is that they hired Jared Leto because he has a mystique to him, which I think they wanted in the character. And you get that you get the mystique, but you also get this baggage of because of his Joker role, and you get him being like evil. And they talked about wanting to get David Bowie potentially for the role initially, and then with that, I think David Bowie, you would get all mystique, and but none of the like you would have to, it would be more, maybe more layered. Oh,
 
 [01:01:10] Will:  
-the character has to be evil.
+The character has to be evil.
 
 [01:01:11] Adam:  
 Well, I know, the character is evil. And I look Leto's performance gets better for me also each time I've seen the film. Yeah, it gets more nuanced. Once I understand, once I know the dialogue, it becomes I can concentrate on other aspects of the performance and what's going on.
@@ -2057,13 +2057,13 @@ What are we forgetting here?
 So,
 
 [01:01:55] Adam:  
-a big shout out to Dave Bautista's incredible performance. He's on screen for five minutes, and he is one of the most powerful performances in the film. The looks on his face throughout that interaction with K are just again remarkable.
+A big shout out to Dave Bautista's incredible performance. He's on screen for five minutes, and he is one of the most powerful performances in the film. The looks on his face throughout that interaction with K are just again remarkable.
 
 [01:02:13] Will:  
 When does he realize he's going to fight K? Have you noticed? I think he
 
 [01:02:17] Norm:  
-knows the moment he walks in and sees and then.
+Knows the moment he walks in and sees and then.
 
 [01:02:22] Adam:  
 I think he sees that car.
@@ -2078,7 +2078,7 @@ He sees the spinner in the yard.
 When he sees the spinner?
 
 [01:02:25] Adam:  
-like, "Oh, here it is".
+Like, "Oh, here it is".
 
 [01:02:26] Norm:  
 Yeah, because his short film, he's on the run.
@@ -2087,7 +2087,7 @@ Yeah, because his short film, he's on the run.
 Okay,
 
 [01:02:29] Norm:  
-it shows him why he's how he gets to be on the run.
+It shows him why he's how he gets to be on the run.
 
 [01:02:31] Will:  
 And they're hunting all the Nexus eights, right?
@@ -2099,16 +2099,16 @@ Yeah,
 Okay,
 
 [01:02:32] Norm:  
-yeah. And then, so when K after retiring Sapper, he just brings the eyeball back in to scan.
+Yeah. And then, so when K after retiring Sapper, he just brings the eyeball back in to scan.
 
 [01:02:32] Adam:  
 So good,
 
 [01:02:32] Norm:  
-and then
+And then
 
 [01:02:40] Will:  
-the Resistance leader.
+The Resistance leader.
 
 [01:02:41] Norm:  
 Yes, and then you see all the several faces of the Resistance, where I guess you assume they are all Nexus eight models,
@@ -2126,10 +2126,10 @@ How great is the inside of the spinner that he's like he's got the eyeball in th
 And he’s wiping it off.
 
 [01:02:57] Will:  
-oh yeah, and
+Oh yeah, and
 
 [01:02:58] Adam:  
-then he wipes off the detector and sticks the eyeball on it. It's like these are the tiny little subtle things that build a world, and boy, is this world fully realized.
+Then he wipes off the detector and sticks the eyeball on it. It's like these are the tiny little subtle things that build a world, and boy, is this world fully realized.
 
 [01:03:07] Norm:  
 So one thing we're also missing is talking about their version of the VK, which isn’t a VK, but it's the baseline test.
@@ -2150,7 +2150,7 @@ Right. I'm just saying just in terms of the baseline test was like the big idea 
 Now.
 
 [01:03:22] Norm:  
-asking the questions.
+Asking the questions.
 
 [01:03:30] Adam:  
 So in the making of Blade Runner 2049, the book, they go into some detail about this baseline test, which I found one of the more chilling and intense scenes in the film.
@@ -2177,7 +2177,7 @@ And his lieutenant says, " I can get you out of this building alive, but you've 
 Jeez.
 
 [01:03:42] Adam:  
-to unpack an acting exercise in which you take key words from a scene and repeat words and phrases with your acting partner from a scene until the words become the super abstraction. And it's a very difficult and intense kind of way to workshop your way through a dialogue. And Gosling built that into the baseline test, and I think it's incredibly complex and beautiful because of that extra work.
+To unpack an acting exercise in which you take key words from a scene and repeat words and phrases with your acting partner from a scene until the words become the super abstraction. And it's a very difficult and intense kind of way to workshop your way through a dialogue. And Gosling built that into the baseline test, and I think it's incredibly complex and beautiful because of that extra work.
 
 [01:04:44] Will:  
 It was really discomforting both both times. Yeah,
@@ -2186,7 +2186,7 @@ It was really discomforting both both times. Yeah,
 Yeah, and that was discomforting. The music in that one, the screech almost as it's getting to the finale. I
 
 [01:04:53] Adam:  
-want to make one of those. Eyes that he's looking at while he's having the baseline test.
+Want to make one of those. Eyes that he's looking at while he's having the baseline test.
 
 [01:04:57] Norm:  
 Also, like the voice that comes out from behind the eye, it's very casual.
@@ -2231,13 +2231,13 @@ USSR, like brutalist architecture, which is totally makes sense because 30 years
 Well, I just want to, as a slight aside, I've seen questions about this. On the comments on tested for regular listeners of the podcast, that's my compressor kicking in and refilling with air. Sorry about that.
 
 [01:06:57] Will:  
-so one of the things that's interesting - it's a world without wood, right? When the, when without
+So one of the things that's interesting - it's a world without wood, right? When the, when without
 
 [01:07:02] Adam:  
-organic material,
+Organic material,
 
 [01:07:03] Will:  
-right? When the guy realizes, hey, the horse is made of wood. Yeah, the horse is made of real wood. He's like, you are rich, and that also like it all feeds back in because in a world without wood, what are you built out of? Oh, everything's built out of concrete. And here we are in our brutalist nightmare.
+Right? When the guy realizes, hey, the horse is made of wood. Yeah, the horse is made of real wood. He's like, you are rich, and that also like it all feeds back in because in a world without wood, what are you built out of? Oh, everything's built out of concrete. And here we are in our brutalist nightmare.
 
 [01:07:17] Norm:  
 Yeah, yeah. In terms of the shot, the when they're in the fire after K gets rescued by the resistance and he's looking at the fire and the camera pans up to the embers and then that the embers transform into this sweeping shot going through the city and it's the rain coming at you. That is incredible.
@@ -2267,7 +2267,7 @@ One minor thing, and I don't know if this is actually up for debate because it i
 Yeah,
 
 [01:08:18] Norm:  
-or is it October 6?
+Or is it October 6?
 
 [01:08:31] Adam:  
 Oh, are they doing a European date or an American?
@@ -2303,13 +2303,13 @@ I do have to say it's another Ridley Scott. Produced movie about Jesus of Aliens
 I think we should finish by I want to talk about my extreme disappointment at its difficult opening weekend that Blade Runner had they were on track they were tracking at 47 million and the film made 31 million domestic
 
 [01:09:16] Will:  
-so people not show up on Sunday
+So people not show up on Sunday
 
 [01:09:16] Adam:  
-what's that
+What's that
 
 [01:09:16] Will:  
-did people just not show up on Sunday
+Did people just not show up on Sunday
 
 [01:09:20] Norm:  
 They show up any [unclear speaker: Norm or Adam] day.
@@ -2318,10 +2318,10 @@ They show up any [unclear speaker: Norm or Adam] day.
 Really
 
 [01:09:20] Adam:  
-word of mouth wasn't as strong as they were hoping and it seems like the deep Blade Runner fan base was smaller than anticipated or the knockdown effects of how fervid that fan base might be because the film itself is truly excellent and I wanted it to make a shit ton of money if only because I want more films like this I want more companies with the bravery of Alcon to put together the partnership to give Denis all the resources to make a film this great
+Word of mouth wasn't as strong as they were hoping and it seems like the deep Blade Runner fan base was smaller than anticipated or the knockdown effects of how fervid that fan base might be because the film itself is truly excellent and I wanted it to make a shit ton of money if only because I want more films like this I want more companies with the bravery of Alcon to put together the partnership to give Denis all the resources to make a film this great
 
 [01:09:52] Will:  
-and look. At this point, Denis has made five films. I guess is this the fifth?
+And look. At this point, Denis has made five films. I guess is this the fifth?
 
 [01:09:52] Norm:  
 More than that,
@@ -2390,7 +2390,7 @@ Look, it's not a great movie.
 Oh, right, he's the yeah, he's the
 
 [01:10:43] Norm:  
-suave guy.
+Suave guy.
 
 [01:10:44] Adam:  
 I will say, Crazy Stupid Love is not a great movie. It is great every moment that Gosling and or Emma Stone are on camera.
@@ -2447,7 +2447,7 @@ Prisoners. Prisoners.
 Prisoners. And then there's
 
 [01:11:23] Norm:  
-another one. Incendies.
+Another one. Incendies.
 
 [01:11:25] Adam:  
 What's that?
@@ -2486,10 +2486,10 @@ I watched it on a plane ride home on my iPad, and I got home. I was like, " Gina
 Yep,
 
 [01:11:53] Will:  
-and like it is the first 15 minutes are one of the most intense opening scenes I've ever seen in a film, and it is shot just oh, it's lovely. Oh,
+And like it is the first 15 minutes are one of the most intense opening scenes I've ever seen in a film, and it is shot just oh, it's lovely. Oh,
 
 [01:12:08] Norm:  
-lucky we are to be alive right now.
+Lucky we are to be alive right now.
 
 [01:12:09] Adam:  
 Speaking of such a thing, here is an exercise I'd love to kick around. I watched on the plane home last night two nights ago. I watched the first 11 minutes of Close Encounters of the Third Kind,
@@ -2498,7 +2498,7 @@ Speaking of such a thing, here is an exercise I'd love to kick around. I watched
 Ooh.
 
 [01:12:09] Adam:  
-which I submit are among it's one of the great film openings in history. It begins with the desert discovery in the Sonoran Desert of the flight, the famous flight lost in 1940s of airplanes, and they all seem brand new and it then continues to air traffic controllers in a control room hearing a plane have an encounter with a UFO. Just. Spielberg, young Spielberg, showing this incendiary talent and I just I love the idea of great film openings. You talk about the first 15 minutes of Sicario. Agreed. Nilo Rodis-Jamero exhorted me to watch Laputa or Castle in the Sky in the early '90s. He sent me to Japan to buy a Japanese VHS so I could watch it. He goes, " You won't be able to. It's not subtitled, but it doesn't matter." He said, " In the opening of Castle in the Sky is maybe one of the greatest openings in film history." Oh, you’re thinking about
+Which I submit are among it's one of the great film openings in history. It begins with the desert discovery in the Sonoran Desert of the flight, the famous flight lost in 1940s of airplanes, and they all seem brand new and it then continues to air traffic controllers in a control room hearing a plane have an encounter with a UFO. Just. Spielberg, young Spielberg, showing this incendiary talent and I just I love the idea of great film openings. You talk about the first 15 minutes of Sicario. Agreed. Nilo Rodis-Jamero exhorted me to watch Laputa or Castle in the Sky in the early '90s. He sent me to Japan to buy a Japanese VHS so I could watch it. He goes, " You won't be able to. It's not subtitled, but it doesn't matter." He said, " In the opening of Castle in the Sky is maybe one of the greatest openings in film history." Oh, you’re thinking about
 
 [01:13:20] Will:  
 Star Wars. I mean, it opens and it introduces two incredible characters and these villains, and right, it's a short film in and of itself, right?
@@ -2525,7 +2525,7 @@ Yeah.
 I saw your list on social media. [unclear speaker: Adam or Unknown] I’ve been thinking about it for about two weeks. I haven’t considered that. I haven't really thought
 
 [01:13:55] Norm:  
-through that. What is this? The five movies.
+Through that. What is this? The five movies.
 
 [01:13:56] Adam:  
 Five movies that you would give to a significant other to explain yourself.

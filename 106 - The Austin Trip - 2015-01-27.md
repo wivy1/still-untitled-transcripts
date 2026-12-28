@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:02:26] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:02:27] Adam:  
 Good afternoon.
@@ -71,7 +71,7 @@ So every now and then, someone has to come and clear out a whole like bin full o
 I have to imagine that that is that [unclear: It’s]
 
 [00:03:32] Norm:  
-not compressed and burned immediately.
+Not compressed and burned immediately.
 
 [00:03:33] Adam:  
 Yeah, maybe
@@ -83,10 +83,10 @@ Maybe it just goes into the replicator.
 DNA is used to
 
 [00:03:36] Norm:  
-colonize other
+Colonize other
 
 [00:03:37] Will:  
-planets. I think that they have a squeegee on the inside, and it's just one continuous loop of ass gasket.
+Planets. I think that they have a squeegee on the inside, and it's just one continuous loop of ass gasket.
 
 [00:03:42] Adam:  
 So my favorite, you know, when you used to go in and they would have the towel machine that was on the endless loop.
@@ -152,7 +152,7 @@ And you could put your head in that slack.
 Totally can. I did
 
 [00:04:38] Norm:  
-with the purpose of cleaning your face.
+With the purpose of cleaning your face.
 
 [00:04:40] Adam:  
 I have no idea. [unclear: I think]
@@ -191,7 +191,7 @@ I looked at Google. And it said same 25 minutes quicker to get from O'Hare to do
 Yeah.
 
 [00:05:01] Will:  
-on the train than the car. That's an easy decision. $5 and I'm there. And I walked around for about 10 minutes. It was like this. This place is unbelievable. How have I never been here before?
+On the train than the car. That's an easy decision. $5 and I'm there. And I walked around for about 10 minutes. It was like this. This place is unbelievable. How have I never been here before?
 
 [00:05:10] Adam:  
 It's a terrific city. It gets balls hot in the summer and crazy cold in the winter. But the food's really good.
@@ -200,7 +200,7 @@ It's a terrific city. It gets balls hot in the summer and crazy cold in the wint
 Oh my god,
 
 [00:05:18] Adam:  
-people are awesome.
+People are awesome.
 
 [00:05:19] Will:  
 I had such good Italian food within three minutes of yeah. It was delightful.
@@ -233,7 +233,7 @@ I'm looking up the name of something so I don't mess it up because it was good t
 All right,
 
 [00:06:08] Will:  
-but I went for breakfast on one morning. I can't remember Friday maybe. I went to a place called a Little Goat Diner with a friend, and it is by Stephanie Izard, I think, who was on Top Chef, like one of the early seasons. of Top Chef was the winner, and I had for breakfast a thing that had a biscuit. Then on top of the biscuit was a slice of pork belly. Top of the pork belly was a poached egg, and then there was some kimchi and like a kale salad. And then there was this sauce, and it has a name, but I don't remember the name. That was like pureed salt cod and potatoes.
+But I went for breakfast on one morning. I can't remember Friday maybe. I went to a place called a Little Goat Diner with a friend, and it is by Stephanie Izard, I think, who was on Top Chef, like one of the early seasons. of Top Chef was the winner, and I had for breakfast a thing that had a biscuit. Then on top of the biscuit was a slice of pork belly. Top of the pork belly was a poached egg, and then there was some kimchi and like a kale salad. And then there was this sauce, and it has a name, but I don't remember the name. That was like pureed salt cod and potatoes.
 
 [00:06:43] Adam:  
 Wow.
@@ -266,10 +266,10 @@ Is, is one of my favorites, and Tom had a retrospective of his boom boxes going 
 So I'm not familiar with the boom boxes. We talked about his Le Corbusier stuff and all that, but
 
 [00:07:41] Adam:  
-so he has been making custom boom boxes for over for 15 years,
+So he has been making custom boom boxes for over for 15 years,
 
 [00:07:47] Will:  
-like parting out old boom boxes and then putting them in new cases or?
+Like parting out old boom boxes and then putting them in new cases or?
 
 [00:07:48] Adam:  
 No, this is literally taking speakers. And a driver of some kind, and a mini amp, and putting them into different form factors. There's a boombox built into a cinder block.
@@ -389,7 +389,7 @@ So we go to this parking lot that's right next door to the hotel, and we do a co
 Mm-hmm.
 
 [00:11:26] Adam:  
-and at some point we realize, oh man, we're flying back on a 5 p.m. flight. We want to be home. We don't want to wait around all day. Like Austin's great, and we're really happy, but also we like to travel and we also like to get home. Yeah. So we checked, and there's an 8 a.m. flight, so we booked it. We changed our seats. We booked the 8 a.m. flight. So now it's like 12:30 at night, and I know Tom and everybody is still hanging out in the bar.
+And at some point we realize, oh man, we're flying back on a 5 p.m. flight. We want to be home. We don't want to wait around all day. Like Austin's great, and we're really happy, but also we like to travel and we also like to get home. Yeah. So we checked, and there's an 8 a.m. flight, so we booked it. We changed our seats. We booked the 8 a.m. flight. So now it's like 12:30 at night, and I know Tom and everybody is still hanging out in the bar.
 
 [00:11:50] Will:  
 Yeah.
@@ -458,10 +458,10 @@ No
 No it's
 
 [00:13:17] Adam:  
-it's
+It's
 
 [00:13:17] Will:  
-or is it just about
+Or is it just about
 
 [00:13:18] Adam:  
 I'm not exactly sure you know we worked this all out and when we did we shot a drifting episode that will air later on this year
@@ -470,7 +470,7 @@ I'm not exactly sure you know we worked this all out and when we did we shot a d
 Okay
 
 [00:13:24] Adam:  
-and because my brain is very spongy the science piece to camera that I did is now escaping me
+And because my brain is very spongy the science piece to camera that I did is now escaping me
 
 [00:13:31] Will:  
 Well it'll be a surprise for everyone in a few months
@@ -491,7 +491,7 @@ Oh yeah,
 and it's moving sideways [unclear: Around.] around these light poles in this parking lot,
 
 [00:14:14] Norm:  
-and it's not like it's fixed in one position doing a circle. It's actually moving. There's a radius.
+And it's not like it's fixed in one position doing a circle. It's actually moving. There's a radius.
 
 [00:14:18] Adam:  
 It is both the front and yeah it is moving.
@@ -614,7 +614,7 @@ People are gonna love this.
 You're just gonna have. I know. And
 
 [00:17:58] Will:  
-give us a pause.
+Give us a pause.
 
 [00:18:08] Adam:  
 Oh, we definitely can't put that in the podcast.
@@ -662,7 +662,7 @@ We went and we went over to Jack's room and hung out for about half an hour. He'
 Third Man Records
 
 [00:19:23] Adam:  
-venue in Nashville is actually one of the only places. I think it's the only place you can actually do a performance there and press it to acetate right away.
+Venue in Nashville is actually one of the only places. I think it's the only place you can actually do a performance there and press it to acetate right away.
 
 [00:19:32] Will:  
 It's yeah, Third Man Records is the name of the label that he runs, and it's amazing.
@@ -734,10 +734,10 @@ I know.
 This is this is absolutely. Yeah, I mean, that's that's. It's just, it's incredible. Like this is yeah,
 
 [00:21:30] Adam:  
-it was an epic, epic,
+It was an epic, epic,
 
 [00:21:31] Will:  
-incredible sequence of events.
+Incredible sequence of events.
 
 [00:21:31] Adam:  
 It was epic to fulfill the Caprice's purpose. Oh yeah, which was to have it have the a good run in that wasn't overblown.
@@ -749,7 +749,7 @@ Never say no.
 I think you guys need to go. Yeah, never say no,
 
 [00:21:43] Norm:  
-and also don't try it at home.
+And also don't try it at home.
 
 [00:21:44] Adam:  
 No, do not. I am not advocating doing this.
@@ -854,7 +854,7 @@ And it really feels like that, like a great city with real character. It's a rea
 They're spending money on museums, which is exciting,
 
 [00:24:51] Adam:  
-and they've got a great. Donor culture there. I met a lot of the people intrinsic to the up and coming art scene there, and it's just it's really exciting to be part of that.
+And they've got a great. Donor culture there. I met a lot of the people intrinsic to the up and coming art scene there, and it's just it's really exciting to be part of that.
 
 [00:25:01] Will:  
 I think we should also take a moment to acknowledge some privilege, in your dealing with John Q. Law.
@@ -872,7 +872,7 @@ No, fully admit. I fully admit, but at the same time, that privilege carries a d
 oh, absolutely,
 
 [00:25:17] Norm:  
-doubly,
+Doubly,
 
 [00:25:18] Adam:  
 and I can certainly see officer approaches, sees it's me. Oh, I wonder who I'm gonna get. I wonder if it turns out that this guy's a dick. I wonder if he's drunk. I wonder if he's on drugs. All of those things are going through his mind. So my goal is not only to just be totally honest so sorry, we're idiots. This is but also I I it is not to in any way try. I don't want to parlay that privilege.

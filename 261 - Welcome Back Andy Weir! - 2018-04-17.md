@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:35] Andy:  
-and I'm Andy.
+And I'm Andy.
 
 [00:00:36] Adam:  
 Andy Weir.
@@ -35,7 +35,7 @@ Yay! It's good to be back. Thanks for having me again.
 I think the last time we saw you, Andy, was maybe on Tested, at least at Comic Con. Two and a half years ago,
 
 [00:00:56] Andy:  
-something like that. Yeah, it's been a while.
+Something like that. Yeah, it's been a while.
 
 [00:00:58] Adam:  
 Is it really that long?
@@ -116,7 +116,7 @@ So here is a question: There is a moment in time when you finally decided, " I'v
 Yeah,
 
 [00:03:06] Adam:  
-that's an intense moment to come to a realization. What does it feel like to make that decision?
+That's an intense moment to come to a realization. What does it feel like to make that decision?
 
 [00:03:11] Andy:  
 It feels bad, Adam.
@@ -131,7 +131,7 @@ No, no, it was a slow dawning. It's basically the story was having problems. the
 Mm-hmm.
 
 [00:03:15] Andy:  
-and they kept not working. So it wasn't like all at once. I was like, " Doink!" Oh, this is bad.
+And they kept not working. So it wasn't like all at once. I was like, " Doink!" Oh, this is bad.
 
 [00:03:15] Unknown speaker (Andy or Adam):  
 Sure.
@@ -149,7 +149,7 @@ When I got to about the 70,000 word mark, I was like, " I am still in the first 
 Oh,
 
 [00:03:57] Andy:  
-and I'm like, this is going to be like a 700-page tome if I continue at this rate. So, in order to make this happen, I would have to cut out all this stuff. But cutting out all this stuff would mean that I would have to cut out a bunch of critical plot lines.
+And I'm like, this is going to be like a 700-page tome if I continue at this rate. So, in order to make this happen, I would have to cut out all this stuff. But cutting out all this stuff would mean that I would have to cut out a bunch of critical plot lines.
 
 [00:03:57] Adam:  
 Right.
@@ -245,7 +245,7 @@ Yeah, yeah. It's I'm very much like I loved the book. I love the movie. And so t
 I think that's true of every one of us,
 
 [00:08:15] Andy:  
-except that one guy. That way we can have the exception.
+Except that one guy. That way we can have the exception.
 
 [00:08:17] Adam:  
 That one consistent guy.
@@ -293,7 +293,7 @@ And like I'm, you will never get me on one of those parabolic flights. I mean, t
 Yeah,
 
 [00:09:35] Andy:  
-but I was,
+But I was,
 
 [00:09:36] Adam:  
 I feel you.
@@ -305,7 +305,7 @@ I don't even like going on the normal planes.
 Normal planes. So,
 
 [00:09:41] Andy:  
-but in that episode, you did the you did you had these wire work guys who put you in a harness that kind of, I mean, it wasn't perfect, but it was like pretty good at that. And what I was trying to figure out is how do you how would you run in zero g because this is a situation that hasn't come up in the real world before where people are in a pressurized environment. And moving around, so you don't have an EVA suit on or anything like that, but it's still one six G. I'm like, what kind of traction would you get with shoes?
+But in that episode, you did the you did you had these wire work guys who put you in a harness that kind of, I mean, it wasn't perfect, but it was like pretty good at that. And what I was trying to figure out is how do you how would you run in zero g because this is a situation that hasn't come up in the real world before where people are in a pressurized environment. And moving around, so you don't have an EVA suit on or anything like that, but it's still one six G. I'm like, what kind of traction would you get with shoes?
 
 [00:10:10] Adam:  
 Oh, right.
@@ -326,7 +326,7 @@ Higher ceilings.
 Jazz. Yeah,
 
 [00:10:26] Adam:  
-you bump your head.
+You bump your head.
 
 [00:10:26] Unknown speaker (Andy or Adam):  
 A lot.
@@ -350,7 +350,7 @@ Yes.
 The problems of that. And writing Artemis,
 
 [00:10:42] Andy:  
-those parties are off the hook too.
+Those parties are off the hook too.
 
 [00:10:43] Norm:  
 Well, now you're in the company of people who think about space cities.
@@ -389,7 +389,7 @@ Those are awesome.
 The lava tubes are
 
 [00:11:48] Adam:  
-what?
+What?
 
 [00:11:49] Norm:  
 You got your non-expired Diet Coke.
@@ -425,13 +425,13 @@ Lava tubes. There you go.
 Okay, so
 
 [00:12:27] Adam:  
-and then you pointed, and I was like, " Do I have a lava tube on my shirt?
+And then you pointed, and I was like, " Do I have a lava tube on my shirt?
 
 [00:12:29] Andy:  
 Yes. So lava tubes. A lot of people talk about that. The idea of both Mars and the Moon have lava tubes, and the idea
 
 [00:12:36] Adam:  
-does the Moon? I didn't know.
+Does the Moon? I didn't know.
 
 [00:12:37] Andy:  
 Yeah, oh, absolutely.
@@ -455,7 +455,7 @@ Well, wait, you could explain why you need a couple of meters of dirt on top of 
 Yes. So Artemis has a full meter of crushed lunar regolith. It serves like kind of a triple purpose. First off, it's like armor, so it Protects against like fast moving objects like idiots with rivet guns inside your city or micro meteorites coming from outside your city, and it maintains the pressure even though you broke one of the hulls. Number two, it provides thermal insulation. The moon has wild, well, and Mars as well has wild temperature variations from day and night, and they're very much not human habitable temperatures. And finally, and probably most importantly, it provides radiation protection. Anywhere outside of Earth's magnetic field has a whole bunch of like fast moving. They're called GCRs, which means galactic cosmic rays, but that's a bad name because they're actually very fast moving atoms. But they're they'll smack into you and give you know a lethal dose of radiation, and you need a lot of just mass between you and it. Lava tubes are cool because you're going into a cave underground, and so you're completely surrounded by radiation protection material, and also that area would be Would have much less variance in temperature. Me though, a lot of people are big fans of lava tubes, and not just enthusiasts, but actual like real hardcore scientists who study this and do this for a living. I'm just an enthusiast, but my opinion is that you can basically simulate lava tubes by piling a bunch of dirt on top of your city, and then you're not limited to building in lava tubes. Yeah. Then you can have your city be anywhere. And in the case of Artemis, Artemis's main source of income is that it's a tourist destination for people who want to see the Apollo 11 landing site. So it has to be near the Apollo 11 landing site, and
 
 [00:14:35] Adam:  
-which means you don't have the choice that it's got lava tubes.
+Which means you don't have the choice that it's got lava tubes.
 
 [00:14:38] Andy:  
 Yeah, you don't have lava tubes, but yes, the moon does have skylights, as they call them. That's how we identify lava tubes. Is you see what appears to be a crater, but underneath you see the shadow of the crater is shifted, which means that it's a crater that leads into a larger area, and then the sunlight's going down and hitting the bottom. And it's really cool.
@@ -467,7 +467,7 @@ I want to tell you after having spent many dozens of hours in Andy's company tha
 Yes,
 
 [00:15:07] Adam:  
-you ask.
+You ask.
 
 [00:15:08] Andy:  
 It’s that boring.
@@ -476,10 +476,10 @@ It’s that boring.
 You get no. That was the most fun part is that we would get into these weeds, and the people we were working with would just like sit there and be like, " We just have to let them go. We just have to let them go." This,
 
 [00:15:20] Norm:  
-having gone through the process of having one of your books adapted into a film, and we're all very happy with the film. It's
+Having gone through the process of having one of your books adapted into a film, and we're all very happy with the film. It's
 
 [00:15:20] Andy:  
-very happy.
+Very happy.
 
 [00:15:20] Norm:  
 Does it? Do you read books and watch the adapted films differently? And you think about that process as you're writing a book?
@@ -491,7 +491,7 @@ Yeah, it does. Actually, just entering the world of fiction, even before the mov
 Yeah.
 
 [00:15:33] Andy:  
-and I am like, " Oh, they cut out, you know, this part instead."
+And I am like, " Oh, they cut out, you know, this part instead."
 
 [00:16:14] Norm:  
 Well, he was a co-writer too.
@@ -563,7 +563,7 @@ Here's the question: You were saying that you have a more difficult time because
 Mm-hmm.
 
 [00:17:51] Adam:  
-but I'm often surprised when movies bypass those and I don't care about them. We were just up in the green room, and I was I saw Mads Mikkelsen, who I'm a huge fan of, and I said, " You're my favorite Bond villain." And that's actually my favorite Bond movie, even though the poker in Casino Royale is abysmally terrible at poker. And I'm a poker player, so it should offend me to my core. And yet, I just don't care. Like I watch the movie, I'm like, Ah, this is great.
+But I'm often surprised when movies bypass those and I don't care about them. We were just up in the green room, and I was I saw Mads Mikkelsen, who I'm a huge fan of, and I said, " You're my favorite Bond villain." And that's actually my favorite Bond movie, even though the poker in Casino Royale is abysmally terrible at poker. And I'm a poker player, so it should offend me to my core. And yet, I just don't care. Like I watch the movie, I'm like, Ah, this is great.
 
 [00:18:15] Norm:  
 Well, there's certain buy-ins I think, like in terms of Ready Player One, and not in terms of we're not going to talk spoilers. But I like the conceit is that that world is like essentially governed by a video game, and that the biggest corporation in the world is still beholden to the rules of a video game.
@@ -572,7 +572,7 @@ Well, there's certain buy-ins I think, like in terms of Ready Player One, and no
 Yeah,
 
 [00:18:15] Norm:  
-doesn't make any sense, but you just buy into it.
+Doesn't make any sense, but you just buy into it.
 
 [00:18:31] Adam:  
 But so I'm curious what if you can think of some of your surprising non-dealbreakers.
@@ -584,7 +584,7 @@ Well, for me, I get it doesn't surprise me that much, but it often surprises oth
 To keep breaking
 
 [00:18:59] Andy:  
-to keep breaking it that way. If you have like you know there was I remember there was one episode of classic Trek where for whatever reason they went from the planet Mercury to the planet Earth like with the Enterprise and it took them a while and I'm like what you can go lots and lots of times the speed of light it does not take a while to get from Mercury to Earth
+To keep breaking it that way. If you have like you know there was I remember there was one episode of classic Trek where for whatever reason they went from the planet Mercury to the planet Earth like with the Enterprise and it took them a while and I'm like what you can go lots and lots of times the speed of light it does not take a while to get from Mercury to Earth
 
 [00:19:19] Norm:  
 They're going half impulse
@@ -593,16 +593,16 @@ They're going half impulse
 Yeah right exactly
 
 [00:19:20] Adam:  
-they basically put the Enterprise in drive and took their foot off the gas and let it sort of drag them there
+They basically put the Enterprise in drive and took their foot off the gas and let it sort of drag them there
 
 [00:19:26] Unknown speaker (Norm or Andy):  
-even half
+Even half
 
 [00:19:26] Andy:  
-impulse would only take 15 minutes
+Impulse would only take 15 minutes
 
 [00:19:28] Norm:  
-half impulse is eighth eighth light speed one eighth c yeah
+Half impulse is eighth eighth light speed one eighth c yeah
 
 [00:19:32] Adam:  
 I love you two so much right now
@@ -617,10 +617,10 @@ No, I thought impulse was one c
 No warp one is one c impulse is quarter c I read recently that the way it works
 
 [00:19:41] Adam:  
-ladies where are you going ladies
+Ladies where are you going ladies
 
 [00:19:41] Norm:  
-oh Impulse is non-warp.
+Oh Impulse is non-warp.
 
 [00:19:44] Andy:  
 Adam there were no ladies here
@@ -629,7 +629,7 @@ Adam there were no ladies here
 There is a couple
 
 [00:19:50] Norm:  
-impulse is I believe quarter c and it is not warping space so the effects of time dilation happens and that's why full impulse is Starfleet regulated at quarter c to limit time dilation So that you don't have to readjust your clocks.
+Impulse is I believe quarter c and it is not warping space so the effects of time dilation happens and that's why full impulse is Starfleet regulated at quarter c to limit time dilation So that you don't have to readjust your clocks.
 
 [00:20:04] Andy:  
 Nice. So that you don't have to readjust your clocks. That's the whole reason. I always love the fact that the starship is like guided by Sulu reaching over to that analog little pointy thing between the navigation and weapons stations, and that's the course heading. And I'm like, that is awesome. I want a spaceship with like an analog.
@@ -665,7 +665,7 @@ I'm a nerd.
 No, I'm totally. So you mean like the economics of the world that they're writing about?
 
 [00:21:24] Andy:  
-the world that they're in? So it's like I can't think of examples off the top of my head, but I'm like, wait a minute, how does that work? Like why?
+The world that they're in? So it's like I can't think of examples off the top of my head, but I'm like, wait a minute, how does that work? Like why?
 
 [00:21:32] Adam:  
 How does that work as an economy?
@@ -731,7 +731,7 @@ Yeah, yeah, no, I love post-apocalyptic.
 Okay,
 
 [00:23:10] Norm:  
-all right. Now you are here at Silicon Valley. You are doing panels, but you are also a fan. Like you were there at Comic Con, you were there going to panels and checking things out. What are some of the things you are excited for for the rest of the year?
+All right. Now you are here at Silicon Valley. You are doing panels, but you are also a fan. Like you were there at Comic Con, you were there going to panels and checking things out. What are some of the things you are excited for for the rest of the year?
 
 [00:23:20] Andy:  
 For oh, you mean like upcoming movies?
@@ -782,7 +782,7 @@ Oh, cool.
 Yeah, [unclear: saw a lot of really cool costumes]. Yeah,
 
 [00:23:57] Adam:  
-probably now.
+Probably now.
 
 [00:23:58] Norm:  
 Yeah, yeah.

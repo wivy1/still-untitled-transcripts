@@ -14,7 +14,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:09] Will:  
 You did that laughing thing at the beginning just to ice me.
@@ -59,7 +59,7 @@ Got back from the White House.
 But so since,
 
 [00:00:34] Norm:  
-which is that video has been it's out, and everyone should watch it because it's awesome.
+Which is that video has been it's out, and everyone should watch it because it's awesome.
 
 [00:00:39] Adam:  
 It is really awesome.
@@ -83,16 +83,16 @@ Oh, that's awesome.
 And I mean and he's there, really talking to all these kids, and they're amazing. My personal favorite moment from the White House side story are the two little girls who made a balloon launcher that took a
 
 [00:01:10] Norm:  
-weather balloon
+Weather balloon
 
 [00:01:11] Adam:  
-a weather balloon to 79,000 feet with a GoPro,
+A weather balloon to 79,000 feet with a GoPro,
 
 [00:01:14] Will:  
-holy cow,
+Holy cow,
 
 [00:01:15] Adam:  
-and a picture of their cat. And they're like 8 and 10, 8 and 11.
+And a picture of their cat. And they're like 8 and 10, 8 and 11.
 
 [00:01:19] Norm:  
 They look tinier.
@@ -305,7 +305,7 @@ One is the Cold War Spy Museum,
 oh,
 
 [00:07:01] Will:  
-which is off the Mall and is supposed to be incredible. And it's
+Which is off the Mall and is supposed to be incredible. And it's
 
 [00:07:01] Norm:  
 Joey went.
@@ -353,7 +353,7 @@ And so this is part of a project that I'm starting to work on with the White Hou
 Yeah,
 
 [00:08:40] Adam:  
-and with a threshold of entry that is nearly zero.
+And with a threshold of entry that is nearly zero.
 
 [00:08:40] Will:  
 Huh?
@@ -419,7 +419,7 @@ It's amazing. They've built software so that when you go up to the laser cutter 
 I mean that's advanced and that's for a facility that has you know $50 million and set up from the ground up to be that purpose
 
 [00:11:33] Adam:  
-to be that purpose and it's free to the public.
+To be that purpose and it's free to the public.
 
 [00:11:36] Will:  
 Wow, like residents of is it like library rules, residents of Cleveland or is it?
@@ -440,7 +440,7 @@ I mean that that's a great model going forward.
 It's incredible
 
 [00:11:46] Norm:  
-as like the new public library, but even in the old institutions like public libraries and schools that then incorporate makerspaces, how do they reconcile like just the different skills needed and the mindset of people going in?
+As like the new public library, but even in the old institutions like public libraries and schools that then incorporate makerspaces, how do they reconcile like just the different skills needed and the mindset of people going in?
 
 [00:11:57] Adam:  
 Well, again, you there are in a library you don't necessarily need to have dust making tools, but you could have a variety of 3D printers where the access. The execution is much more reasonable for a low threshold of somebody who doesn't have a lot of technical. Still, can still actually get something done, and the library is perfect for this. I talked to the superintendent of a school in which they had placed sewing machines in the local libraries.
@@ -473,7 +473,7 @@ That's also specifically that that type of machine is something that it's not ne
 Right.
 
 [00:12:45] Norm:  
-to teach and use it.
+To teach and use it.
 
 [00:12:47] Adam:  
 Yeah,
@@ -530,7 +530,7 @@ So anyway, just to wrap this up, I did the tour again. Lisa Camp and Sonya Pryor
 Okay,
 
 [00:15:42] Adam:  
-also a really amazing guy, and it was an eye opening journey. I'm going to I'm still gathering all the data about the visits, but we're going to do a post where I link to all these different organizations I visited on tested because it was just so transformative, and I'm going to go to other cities in the next few months.
+Also a really amazing guy, and it was an eye opening journey. I'm going to I'm still gathering all the data about the visits, but we're going to do a post where I link to all these different organizations I visited on tested because it was just so transformative, and I'm going to go to other cities in the next few months.
 
 [00:16:04] Will:  
 If people want to know, if librarians or people in city government are listening to this now and want to know how to do this on their scale,
@@ -581,7 +581,7 @@ I have also. Sorry, just to say, FabLab, MIT's FabLab, the machine that can make
 Okay,
 
 [00:17:16] Adam:  
-and it was Sonya Pryor-Jones that brought the first FabLab to Cleveland, and so they've been part of this. They've been looking at this solution for a long time.
+And it was Sonya Pryor-Jones that brought the first FabLab to Cleveland, and so they've been part of this. They've been looking at this solution for a long time.
 
 [00:17:35] Will:  
 Did you find that they were engaging? Like the, I know that there's a lot of like retired machinists and retired woodworkers and stuff like that that are out there, just kind of looking, maybe not looking for stuff to do, but that are an incredible resource for people who are trying to get this stuff off the ground.
@@ -665,7 +665,7 @@ Like we, somebody found a piece of of steel from the from the ground. Embedded h
 Yeah,
 
 [00:19:03] Will:  
-terrifying.
+Terrifying.
 
 [00:19:03] Adam:  
 Lexan,
@@ -677,13 +677,13 @@ Lexan. Sorry. Yeah.
 At any rate, so Blendo was the very first spinner. Jamie's first idea for Blendo was that he'd spin it up to 20,000 RPM, and its own momentum would keep it running for the three minutes of a match. Now he reached out to a friend of his who's a physicist to explain that at 20,000 RPM it would explode because of the friction with the air. It would catch on fire and just disintegrate. So he's like, " All right, I'll lower my sights." And he attached a five horsepower Briggs and Stratton engine to a chassis that we machined out of steel. I was on this team back at back when it was Colossal Pictures Model Shop, and it was a spinning upside down wok with a steel ring around it and two hardened case hardened steel blades. And
 
 [00:19:59] Will:  
-like
+Like
 
 [00:20:00] Adam:  
 Yeah,
 
 [00:20:01] Will:  
-three inches.
+Three inches.
 
 [00:20:01] Adam:  
 Yeah, something like that. Bolted on with grade eight bolts.
@@ -692,7 +692,7 @@ Yeah, something like that. Bolted on with grade eight bolts.
 Yeah,
 
 [00:20:05] Adam:  
-but. When we first started it up, when we first finished the machine, the question was, how do you start a machine in which the entire exterior is is is one thing and it's spinning? So Jamie rigged up the pull cord spindle of the engine to a threaded attachment, and he stood on an apple box and chucked a drill into the threaded attachment and pulled the drill until it started the engine. And then when the engine spun up, it spun the threads back out.
+But. When we first started it up, when we first finished the machine, the question was, how do you start a machine in which the entire exterior is is is one thing and it's spinning? So Jamie rigged up the pull cord spindle of the engine to a threaded attachment, and he stood on an apple box and chucked a drill into the threaded attachment and pulled the drill until it started the engine. And then when the engine spun up, it spun the threads back out.
 
 [00:20:36] Will:  
 Oh wow!
@@ -728,7 +728,7 @@ We didn't bend it. It was a flat plate
 [unclear: Okay.]
 
 [00:21:30] Adam:  
-that Jamie machined by putting it on a turntable and putting an angle grinder on it for days.
+That Jamie machined by putting it on a turntable and putting an angle grinder on it for days.
 
 [00:21:35] Norm:  
 Oh my god!
@@ -746,7 +746,7 @@ Right. So we set this sharpened blade on the outside of this wok, welded to it, 
 Oh, see, the only way you make the wheels go is by okay
 
 [00:22:12] Adam:  
-by actually spinning up the outside.
+By actually spinning up the outside.
 
 [00:22:12] Will:  
 Wow.
@@ -761,7 +761,7 @@ Wow! Why did it go off?
 Well, it's either going or spinning. You want it going, not spinning, right? Yeah,
 
 [00:22:39] Adam:  
-we we turned it off. We we
+We we turned it off. We we
 
 [00:22:41] Norm:  
 No. Why Why did it go off in that direction?
@@ -770,10 +770,10 @@ No. Why Why did it go off in that direction?
 Just it was. It took a lot to harness
 
 [00:22:48] Norm:  
-the balance,
+The balance,
 
 [00:22:48] Adam:  
-the amount of energy and balance, and I mean, it was terrifying. It was terrifying. I can't exactly remember what the initial problem was. It might have been just a glitch in the RC, or starting it every single time was terrifying.
+The amount of energy and balance, and I mean, it was terrifying. It was terrifying. I can't exactly remember what the initial problem was. It might have been just a glitch in the RC, or starting it every single time was terrifying.
 
 [00:23:01] Will:  
 My favorite question that we asked people last year was, " How did you test this at home? "
@@ -782,13 +782,13 @@ My favorite question that we asked people last year was, " How did you test this
 And many times they did not. They have not
 
 [00:23:08] Will:  
-most of the time.
+Most of the time.
 
 [00:23:09] Norm:  
 We were we're excited for the opportunity to test it in the battle box
 
 [00:23:13] Adam:  
-in situ.
+In situ.
 
 [00:23:13] Will:  
 Yeah,
@@ -806,13 +806,13 @@ It's great. There were some, there are some truly unbelievable matches, includin
 Yeah, 500 pounds of metal smashing into each other with incredible amounts of energy,
 
 [00:23:37] Norm:  
-and even from production standpoint, I'm sure we talked about this. Just how to document that to translate it for film,
+And even from production standpoint, I'm sure we talked about this. Just how to document that to translate it for film,
 
 [00:23:37] Adam:  
 Yeah,
 
 [00:23:37] Norm:  
-for TV is itself a huge challenge because you want to relay like the impact. You don't. You can't. It's impossible. You have to be there to just to feel it and to hear it. It doesn't translate.
+For TV is itself a huge challenge because you want to relay like the impact. You don't. You can't. It's impossible. You have to be there to just to feel it and to hear it. It doesn't translate.
 
 [00:23:59] Will:  
 If you're watching it, go to the subwoofer, turn it from whatever it's set at by default, and crank it up like say three or four notches.
@@ -821,7 +821,7 @@ If you're watching it, go to the subwoofer, turn it from whatever it's set at by
 Yeah,
 
 [00:23:59] Will:  
-give it a little oomph.
+Give it a little oomph.
 
 [00:24:07] Adam:  
 It's it they make it really like a sporting event. There's commentary before and after the matches. Color commentary, and as a judge, we had the greatest seats in the house. We're sitting there just looking right through the window, and most of the action ends up right in front of us.

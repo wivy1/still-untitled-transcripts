@@ -29,7 +29,7 @@ Don LaFontaine, RIP.
 Yeah, the only
 
 [00:01:28] Will:  
-what?
+What?
 
 [00:01:28] Norm:  
 Well, the guy who did the voice. He passed away several years ago.
@@ -68,7 +68,7 @@ Wow!
 And
 
 [00:02:09] Will:  
-today I learned.
+Today I learned.
 
 [00:02:10] Norm:  
 Yeah. So, but Adam, you were a little sick.
@@ -122,7 +122,7 @@ Just a tiny bit. Yeah.
 Oh man,
 
 [00:03:03] Adam:  
-just a little bit.
+Just a little bit.
 
 [00:03:03] Will:  
 That that always like as a kid who grew up in the south, I was in the mountains. We got snow, but like once I moved down in the valley, you get six inches of snow in Atlanta.
@@ -131,7 +131,7 @@ That that always like as a kid who grew up in the south, I was in the mountains.
 Yeah,
 
 [00:03:14] Will:  
-and pretty much the world ends. I mean, there's there's there's no coming back from that. It's all over.
+And pretty much the world ends. I mean, there's there's there's no coming back from that. It's all over.
 
 [00:03:18] Adam:  
 My dad. My dad went to high school in the thirty in the '30s and '40s in Texas, and he said at one point it snowed and everyone lost their mind.
@@ -167,7 +167,7 @@ Yeah, that was if that if that's when I remember it's when I lived in the inner 
 Yeah,
 
 [00:04:07] Will:  
-there was snow and it was sticking on cars. We did the same thing, like we scraped it off the hoods of people's cars.
+There was snow and it was sticking on cars. We did the same thing, like we scraped it off the hoods of people's cars.
 
 [00:04:32] Adam:  
 That's exactly the best place.
@@ -182,7 +182,7 @@ Just perfect.
 Yeah,
 
 [00:04:37] Adam:  
-so we did meet and greets every night for 100 VIPs, people who paid extra for their tickets, and whenever I toured with Jamie, it used to drive him nuts because he would always get sick, and I almost never got sick. I think I've gotten sick on tour twice, and this is the second time, and it didn't kick my ass literally until the last day of the tour.
+So we did meet and greets every night for 100 VIPs, people who paid extra for their tickets, and whenever I toured with Jamie, it used to drive him nuts because he would always get sick, and I almost never got sick. I think I've gotten sick on tour twice, and this is the second time, and it didn't kick my ass literally until the last day of the tour.
 
 [00:05:00] Will:  
 Well, I mean, you. So we talked about this a couple weeks ago, and I think people were confused in the comments because there were a lot of questions. But about rules about cameras and stuff like that for the meet and greets, and a lot of like those rules are like a. There's somebody there to take the picture with your phone, so that there's no like fumbling with the phone and like no selfies and stuff like that. But then there's also usually somebody standing there. When we've been there at least with like some hand sanitizer, so that you can shake hands and then immediately hand sanitize. It's not because you're like grossed out about touching in public.
@@ -224,13 +224,13 @@ Maybe people were looking for an excuse to get a big camera.
 I it's fascinating to me. I mean, obviously, sorry, not obviously. I will say the point and shoots outnumbered the DSLRs two or three to one, and it renewed my hatred of digital cameras of dedicated digital photography equipment because it's like hold that button down, and then somebody turns a crank and there's like a monkey that hits a hammer and something happens eventually and there's no feedback and it's like we've had a 200 170 years with cameras can't we just make this the same thing for everybody
 
 [00:06:41] Will:  
-the Nikon what FT seven or whatever the manual with the light meter
+The Nikon what FT seven or whatever the manual with the light meter
 
 [00:06:41] Adam:  
 Yeah
 
 [00:06:41] Will:  
-like film camera manual exposure manual focus this is a pinnacle that's a high watermark sorry Norm a lot of people in chat in the comments thought that when you said hey bring a camera and no selfies I think they thought that that meant Don't bring your cell phone. Bring a real camera.
+Like film camera manual exposure manual focus this is a pinnacle that's a high watermark sorry Norm a lot of people in chat in the comments thought that when you said hey bring a camera and no selfies I think they thought that that meant Don't bring your cell phone. Bring a real camera.
 
 [00:07:08] Adam:  
 Yeah, no, I heard that too. But we went and checked the way it was worded, and it's been the same the whole time.
@@ -242,7 +242,7 @@ Oh, that's funny.
 I think it's a testament to how bad cell phone battery life has been, and so people can't they don't trust having cameras and their phones powered on. You know,
 
 [00:07:22] Adam:  
-here's how bad cell phone battery life is. Every single meet and greet, somebody's phone is at 1%.
+Here's how bad cell phone battery life is. Every single meet and greet, somebody's phone is at 1%.
 
 [00:07:28] Norm:  
 That's great. It's end of day,
@@ -254,7 +254,7 @@ Right? Yep, end of day, and this mostly affects the youth, so that most anybody 
 That's what I do
 
 [00:07:42] Adam:  
-with all the yeah. So my Grie, who is our on my crew and is in charge of taking all the photos, she'd be like, I I I.
+With all the yeah. So my Grie, who is our on my crew and is in charge of taking all the photos, she'd be like, I I I.
 
 [00:07:51] Will:  
 I can't see this one.
@@ -269,7 +269,7 @@ Well, well, I mean, over the last so so I when my kid was born, I bought a mirro
 Yeah,
 
 [00:07:56] Will:  
-and I used it a ton the first year, and then she got faster. Like once she started running, then she was faster than the shitty autofocus in that camera could keep up with.
+And I used it a ton the first year, and then she got faster. Like once she started running, then she was faster than the shitty autofocus in that camera could keep up with.
 
 [00:08:11] Adam:  
 That's why I bought my first DSLR,
@@ -278,7 +278,7 @@ That's why I bought my first DSLR,
 Yeah,
 
 [00:08:11] Adam:  
-because I couldn't deal, especially also with the kids.
+Because I couldn't deal, especially also with the kids.
 
 [00:08:15] Will:  
 Well, but coincidentally, about that same time, the smartphone cameras started getting good enough to keep up with her.
@@ -287,13 +287,13 @@ Well, but coincidentally, about that same time, the smartphone cameras started g
 Yeah,
 
 [00:08:15] Will:  
-you could do burst mode and stuff like that, and I just started taking like now she'll pose; she's five almost.
+You could do burst mode and stuff like that, and I just started taking like now she'll pose; she's five almost.
 
 [00:08:27] Adam:  
 Yeah,
 
 [00:08:27] Will:  
-she'll pose, so I started taking the mirrorless back out and going places, and it's still amazing how much like that camera is worse at a lot of things like low light and things like that at this point than my phone camera is. But the pictures, when they're in focus and when they're good, are still way better than what I'm getting, even with more megapixels and whatever out of this much smaller glass on the phone camera. Anyway, I totally get why you carry it.
+She'll pose, so I started taking the mirrorless back out and going places, and it's still amazing how much like that camera is worse at a lot of things like low light and things like that at this point than my phone camera is. But the pictures, when they're in focus and when they're good, are still way better than what I'm getting, even with more megapixels and whatever out of this much smaller glass on the phone camera. Anyway, I totally get why you carry it.
 
 [00:08:50] Adam:  
 Uh,
@@ -344,7 +344,7 @@ They might. I don't know. I do. Before we continue any farther, something near a
 Yeah.
 
 [00:10:01] Adam:  
-will very likely vote to destroy our internet.
+Will very likely vote to destroy our internet.
 
 [00:10:07] Norm:  
 By repealing the Obama era
@@ -356,7 +356,7 @@ Title II delineation of it as a public utility,
 Yeah,
 
 [00:10:13] Adam:  
-and. This is, I'm assuming, this is a terrible thing.
+And. This is, I'm assuming, this is a terrible thing.
 
 [00:10:19] Will:  
 It's potentially really really damaging and bad. Meaning, what Title II basically says is that all services, the internet is an open pipe. It's open to all. So whether you're Facebook or my company or something that you guys just chuck up on the web for funsies, we all get the same priority when we're going through the pipe, and that the ISPs aren't allowed to charge the users more or the companies more for preferred access to end users.
@@ -374,7 +374,7 @@ They're getting paid by the companies hosting their service, and they're getting
 Well, and more importantly than that you could say you could safely say that in a competitive environment. It would be okay if they repeal that because then one of the providers in your area will say, " Look, we're the guys who aren't going to prioritize you. You can do whatever you want." But since most of us, in reality, have, if we're lucky, one provider for actual high speed internet, something faster than 200 mega, 100 megabits,
 
 [00:11:26] Adam:  
-and we're in San Francisco. If you're rural, you maybe have one provider.
+And we're in San Francisco. If you're rural, you maybe have one provider.
 
 [00:11:31] Will:  
 I literally just got a second provider that was faster that was cable modem speed or faster in my neighborhood a month ago.
@@ -392,7 +392,7 @@ And what that means is that your favorite, you know, your favorite website would
 Yeah, so
 
 [00:12:07] Adam:  
-because if they're not on one of those programs.
+Because if they're not on one of those programs.
 
 [00:12:10] Will:  
 So, so already we're in a situation where the big five company - I can't remember. There's a funny acronym that people use for them, but it's Apple, Amazon, Microsoft, Google, and Facebook, or FANGs - is what they call them. Are controlling a terrifying amount of the internet now, right? Like in terms of advertising revenue, time spent online, stuff like that between Facebook and Google and YouTube and all of these places. You know, the fact that people buy most of their stuff from Amazon now is is like it's becoming problematic.
@@ -413,7 +413,7 @@ Just just use numbers. So the takeaway from this, from the activists I've read a
 No,
 
 [00:12:58] Will:  
-don't use Twitter.
+Don't use Twitter.
 
 [00:13:04] Adam:  
 No,
@@ -425,16 +425,16 @@ I mean you can, but it doesn't do anything.
 Yeah,
 
 [00:13:06] Will:  
-if you want to make a difference, call your local representative, your House member, your two senators. Call the chairman of the FCC's office. There's a voicemail box that you can leave a message in. You leave your name, your hometown, and zip code, and tell them how you feel about net neutrality.
+If you want to make a difference, call your local representative, your House member, your two senators. Call the chairman of the FCC's office. There's a voicemail box that you can leave a message in. You leave your name, your hometown, and zip code, and tell them how you feel about net neutrality.
 
 [00:13:22] Adam:  
 And you could visit your Congress or senator's office,
 
 [00:13:25] Will:  
-your local office,
+Your local office,
 
 [00:13:25] Adam:  
-your local office. Those those interns have to deal with you, and they're great people.
+Your local office. Those those interns have to deal with you, and they're great people.
 
 [00:13:30] Will:  
 You were one of those. I was one of those. I was in the DC office, but yeah, I answered a lot of phone calls from people who were pissed off about NAFTA. I guess in summer '93 or four.
@@ -452,7 +452,7 @@ So that's just what I want to say. Time is ticking, and it's important to call y
 And just to be clear, this is a bipartisan. There's massive bipartisan support for this issue everywhere, but in Washington,
 
 [00:14:07] Adam:  
-and I am, and just to also be clear, I'm not anti-competition. I'm pro-competition, but there isn't any within cable, and these guys are looking to. These are companies that have passed legislation in hundreds of districts that make it illegal for cities or municipalities to form, or make, or even research, or in Colorado discuss alternative broadband ideas beyond just buying it from one person.
+And I am, and just to also be clear, I'm not anti-competition. I'm pro-competition, but there isn't any within cable, and these guys are looking to. These are companies that have passed legislation in hundreds of districts that make it illegal for cities or municipalities to form, or make, or even research, or in Colorado discuss alternative broadband ideas beyond just buying it from one person.
 
 [00:14:32] Norm:  
 And many of the things that they promised they wouldn't be doing, they did before Title II.
@@ -515,7 +515,7 @@ This sounds this year more than any other year. I'm a little bit disgusted with 
 It's in real time.
 
 [00:16:16] Will:  
-through an incredible large pile of things over there.
+Through an incredible large pile of things over there.
 
 [00:16:19] Norm:  
 Adam takes off his headphones. Yeah, he grabs the book. He puts on his headphones. He returns.
@@ -539,7 +539,7 @@ It's like it's just like this sort of dad programming that comes in as I turn 50
 Is it an icebox plum? Icebox plum? We talk about
 
 [00:16:54] Adam:  
-my word. So Emily Wilson has retranslated the Odyssey, and it's a magnificent translation. It's really moving. It is. It is. It feels like you're reading something meant for the masses, and I mean that like in the Best possible way. It's super accessible. The emotions are really there. It's incredible.
+My word. So Emily Wilson has retranslated the Odyssey, and it's a magnificent translation. It's really moving. It is. It is. It feels like you're reading something meant for the masses, and I mean that like in the Best possible way. It's super accessible. The emotions are really there. It's incredible.
 
 [00:17:16] Will:  
 Dan Brown meets Homer.
@@ -548,7 +548,7 @@ Dan Brown meets Homer.
 No, not Dan. F. Dan Brown. But I bought two of these. I bought one for myself, and I bought one thinking after I read the reviews, I'm like, I'm going to really like this. Let me buy it so I can give it to someone. And I haven't figured out who I'm going to give it to. Oh, I guess
 
 [00:17:31] Will:  
-spoilers.
+Spoilers.
 
 [00:17:32] Adam:  
 Who could I give it to? That's listening to this. Now, well,
@@ -560,7 +560,7 @@ There was a there was an excerpt posted someplace, and I was like, oh, I read th
 Absolutely yes,
 
 [00:18:04] Will:  
-as opposed to the litany of bullfinches and you know all the other folks that have done
+As opposed to the litany of bullfinches and you know all the other folks that have done
 
 [00:18:04] Adam:  
 Exactly yeah
@@ -590,13 +590,13 @@ Oh, that's a good one.
 That
 
 [00:18:40] Will:  
-hard to find.
+Hard to find.
 
 [00:18:40] Norm:  
 Yep. Yep. So when
 
 [00:18:42] Adam:  
-wait, you're telling me there's women at NASA?
+Wait, you're telling me there's women at NASA?
 
 [00:18:42] Will:  
 Not anymore.
@@ -647,7 +647,7 @@ Wow!
 This year, so she had a fever the other day, and she was having nightmares. So I slept slept in there with her, and as we're laying there talking, it she's
 
 [00:19:42] Adam:  
-like snuggling with a light bulb, isn't it?
+Like snuggling with a light bulb, isn't it?
 
 [00:19:44] Will:  
 Oh my god! She's like, Dad, you're so cool. I'm like, Jesus Christ, you're you're like 104 degrees. It's time to go get an ice bag to put on your other side. Anyway, she said, Dad, I really want I want this thing. It's a little thing that you can make muffins and cakes in, and I want to be able to make that with my. I was like, You want an oven? And she was like. No, not a big kid, and we went through the whole thing. She described exactly how an easy bake oven works.
@@ -656,7 +656,7 @@ Oh my god! She's like, Dad, you're so cool. I'm like, Jesus Christ, you're you'r
 Wow,
 
 [00:19:44] Will:  
-had no idea what it was called.
+Had no idea what it was called.
 
 [00:20:13] Adam:  
 There you go.
@@ -680,7 +680,7 @@ So, so my I assume I haven't looked yet, but I assume that there is a site somep
 Oh, I'm sure.
 
 [00:20:29] Will:  
-that actually tells you how to make good stuff with the easy bake oven.
+That actually tells you how to make good stuff with the easy bake oven.
 
 [00:20:39] Adam:  
 You can do a bouillabaisse and a souffle.
@@ -689,7 +689,7 @@ You can do a bouillabaisse and a souffle.
 Oh, oh yeah, the easy bake souffles,
 
 [00:20:43] Norm:  
-easy sous vide. Yeah, all you need is your app.
+Easy sous vide. Yeah, all you need is your app.
 
 [00:20:46] Will:  
 You put a 120 watt light bulb instead of the 60 in there, and man, that thing cranks up to 500.
@@ -719,7 +719,7 @@ Wow!
 It's exactly what you think it is. It's the same people who run like the Ren Fair. We don't have a Ren Fair, I think, in San Francisco because
 
 [00:21:24] Adam:  
-wasn't there used to be one in Marin?
+Wasn't there used to be one in Marin?
 
 [00:21:25] Norm:  
 Well, in San Francisco proper, right in the city, because it's it. We don't have any farmland, and like we don't have a state fair.
@@ -731,7 +731,7 @@ They're not gonna do it.
 Exactly. So what we do have is the Cow Palace, and
 
 [00:21:37] Adam:  
-so right the Dickens Fair, the Cow Palace. That's right. It's really it's at the Cow Palace.
+So right the Dickens Fair, the Cow Palace. That's right. It's really it's at the Cow Palace.
 
 [00:21:40] Norm:  
 It's downstairs.
@@ -740,7 +740,7 @@ It's downstairs.
 Yeah, it's in the weird, like low ceiling.
 
 [00:21:43] Will:  
-in the
+In the
 
 [00:21:43] Norm:  
 Right, right. It's like this
@@ -758,7 +758,7 @@ Yeah, and they turn this. I don't know how many square feet, but thousands of sq
 Legless orphans begging,
 
 [00:22:00] Norm:  
-totally right. You could be like, okay, I'm I'm here for the merriment. I'm here for like the cosplaying because there's plenty of that. I'm here for the Westworld like Feel because there are actors, hundreds of actors, performing in character, running around, or you can be there for the food.
+Totally right. You could be like, okay, I'm I'm here for the merriment. I'm here for like the cosplaying because there's plenty of that. I'm here for the Westworld like Feel because there are actors, hundreds of actors, performing in character, running around, or you can be there for the food.
 
 [00:22:14] Adam:  
 Did you guys dress up?
@@ -767,7 +767,7 @@ Did you guys dress up?
 We did not. We're recovering from
 
 [00:22:17] Adam:  
-disappointed.
+Disappointed.
 
 [00:22:17] Norm:  
 Yeah. Well, next year.
@@ -782,7 +782,7 @@ No, Scottish pies.
 Okay,
 
 [00:22:22] Norm:  
-that's what that was. Scottish pies. Scottish pies.
+That's what that was. Scottish pies. Scottish pies.
 
 [00:22:25] Will:  
 Okay, is that? I assume that some has some sort of blood or intestine in there.
@@ -839,7 +839,7 @@ Like the
 Wow,
 
 [00:22:49] Will:  
-like it was. It seemed like I - I would guess it is the San Francisco Parks and Rec Department, which is an awesome, awesome, awesome Parks and Rec Department. It seems like it may be one of their showcase events for the year because they were all there. Everybody was really excited. Everything was free. I mean, I guess they charge for food, but there were food trucks and stuff. And they had like Ferris wheels and big, giant fiberglass slides and trains, and it was a great family activity. So highly recommended if you see it next year. We'll be going next year again. It was fun.
+Like it was. It seemed like I - I would guess it is the San Francisco Parks and Rec Department, which is an awesome, awesome, awesome Parks and Rec Department. It seems like it may be one of their showcase events for the year because they were all there. Everybody was really excited. Everything was free. I mean, I guess they charge for food, but there were food trucks and stuff. And they had like Ferris wheels and big, giant fiberglass slides and trains, and it was a great family activity. So highly recommended if you see it next year. We'll be going next year again. It was fun.
 
 [00:23:40] Adam:  
 Well done.
@@ -866,13 +866,13 @@ Yeah.
 But now you see more. If you go to like your local big box store, not next to the incandescent lights, next to LED lights are projectors,
 
 [00:24:08] Will:  
-laser projectors,
+Laser projectors,
 
 [00:24:09] Norm:  
-laser projectors, and also regular like
+Laser projectors, and also regular like
 
 [00:24:12] Will:  
-just bright
+Just bright
 
 [00:24:12] Norm:  
 1080p projectors.
@@ -932,16 +932,16 @@ Yeah.
 Well,
 
 [00:26:17] Will:  
-we talk about our favorite Christmas movies.
+We talk about our favorite Christmas movies.
 
 [00:26:19] Adam:  
 I wanted to talk about the herpes of crafting glitter,
 
 [00:26:19] Will:  
-glitter. Yeah,
+Glitter. Yeah,
 
 [00:26:19] Adam:  
-now it's no longer, glitter is significantly contributing to fish eating plastic all over the planet, just like the micro beads in your astringents.
+Now it's no longer, glitter is significantly contributing to fish eating plastic all over the planet, just like the micro beads in your astringents.
 
 [00:26:34] Will:  
 Those are gone in astringents.
@@ -950,10 +950,10 @@ Those are gone in astringents.
 They are
 
 [00:26:36] Norm:  
-in many, not in some parts of the country, unfortunately,
+In many, not in some parts of the country, unfortunately,
 
 [00:26:38] Adam:  
-and not in some other parts of the world where they haven't outlawed them. But glitter is also a significant contributor to the microplastics filling our environment.
+And not in some other parts of the world where they haven't outlawed them. But glitter is also a significant contributor to the microplastics filling our environment.
 
 [00:26:47] Norm:  
 What is your glitter alternative?
@@ -971,7 +971,7 @@ It's good riddance to me.
 Okay,
 
 [00:26:55] Adam:  
-so so you get riddance as far as I'm concerned.
+So so you get riddance as far as I'm concerned.
 
 [00:26:56] Will:  
 I have two glitter thoughts. One is that you can get metal glitter. in addition to plastic glitter.
@@ -983,10 +983,10 @@ That's one.
 That's a yeah, abrasive lube is not what you want. Two is that the all time greatest ask me anything I've ever read on Amazon on Reddit was I think a glitter company. Owner, CEO, or president, or something that just shared a bunch of stories about glitter
 
 [00:27:21] Adam:  
-and things people did,
+And things people did,
 
 [00:27:22] Will:  
-and things people did to it that was bad. It was fabulous, really, really good. Night glitter nightmares along the lines of things that I've heard you and Bonnie talk about.
+And things people did to it that was bad. It was fabulous, really, really good. Night glitter nightmares along the lines of things that I've heard you and Bonnie talk about.
 
 [00:27:33] Adam:  
 Glitter nightmares should be I miss Cake Wrecks.
@@ -1010,7 +1010,7 @@ Yeah, sure. Like I watched Love Actually for the first time the other day.
 The movie where everyone falls in love with their servant,
 
 [00:27:55] Will:  
-except Emma Thompson, who ends up crying at the end.
+Except Emma Thompson, who ends up crying at the end.
 
 [00:27:59] Adam:  
 Who ends up the most fully realized character is the most abused by the plot.
@@ -1019,7 +1019,7 @@ Who ends up the most fully realized character is the most abused by the plot.
 I
 
 [00:28:04] Adam:  
-let's just make that all really. Don't get me wrong. I enjoyed the spit out of Love Actually when I saw it, and I was like, " That is really sweet," and I cried. And then I read some post about it years later that was like, " You realize it's all about people fall in love with their servants," and I'm like, " I can't see anything but that."
+Let's just make that all really. Don't get me wrong. I enjoyed the spit out of Love Actually when I saw it, and I was like, " That is really sweet," and I cried. And then I read some post about it years later that was like, " You realize it's all about people fall in love with their servants," and I'm like, " I can't see anything but that."
 
 [00:28:19] Will:  
 Yeah, well, and thanks, Adam. Now I'm like replaying the movie. I'm like, shit, he's right.
@@ -1196,10 +1196,10 @@ And is just incredibly. Violent to Bill Murray.
 I love. I've always loved everything she's ever done. She takes everything she does and
 
 [00:31:19] Will:  
-off the wall, and batty and delightful.
+Off the wall, and batty and delightful.
 
 [00:31:19] Adam:  
-bends it around a pipe and beats you over the head with it.
+Bends it around a pipe and beats you over the head with it.
 
 [00:31:22] Will:  
 That's a good one. Bad Santa is very dark.
@@ -1208,13 +1208,13 @@ That's a good one. Bad Santa is very dark.
 Never seen Bad Santa,
 
 [00:31:27] Will:  
-but is is is enjoyable?
+But is is is enjoyable?
 
 [00:31:29] Adam:  
 Is it really? Have you heard the radio interview about? Is it bad Santa? No,
 
 [00:31:34] Will:  
-with Billy Bob Thornton. [unclear: and Mark Graham].
+With Billy Bob Thornton. [unclear: and Mark Graham].
 
 [00:31:35] Adam:  
 No, it's all I can think of with Billy Bob Thornton is that hilarious and amazing radio interview he did in Canada where he went off the rails.
@@ -1238,7 +1238,7 @@ Got it.
 Oh,
 
 [00:32:06] Adam:  
-and the reporter asked him a question about. That and he just stopped cooperating with the interview.
+And the reporter asked him a question about. That and he just stopped cooperating with the interview.
 
 [00:32:15] Norm:  
 Oh no!
@@ -1301,25 +1301,25 @@ I've never seen it.
 Oh,
 
 [00:33:27] Will:  
-it's
+It's
 
 [00:33:28] Norm:  
-a Boogie Nights light. It's about the story of a filmmaker
+A Boogie Nights light. It's about the story of a filmmaker
 
 [00:33:31] Will:  
 Yeah.
 
 [00:33:31] Norm:  
-and filmmaking.
+And filmmaking.
 
 [00:33:32] Adam:  
 All right,
 
 [00:33:32] Norm:  
-through this weird lens,
+Through this weird lens,
 
 [00:33:34] Adam:  
-but so that makes me more interested in seeing the disaster artist. I still don't have any interest in seeing the room.
+But so that makes me more interested in seeing the disaster artist. I still don't have any interest in seeing the room.
 
 [00:33:39] Will:  
 The room is one of those things that if you want, it's not going to be against your time. You shouldn't watch it at home unless you get a big, giant group of people because you need like it's like go to see Rocky Horror
@@ -1343,7 +1343,7 @@ Would have said was impossible.
 Yes, is is write and direct a film,
 
 [00:34:08] Will:  
-made a $50,000 film for $6 million.
+Made a $50,000 film for $6 million.
 
 [00:34:10] Norm:  
 That's true. Also, yeah, yeah,
@@ -1385,7 +1385,7 @@ No, no.
 After
 
 [00:35:16] Norm:  
-the wind rises.
+The wind rises.
 
 [00:35:18] Adam:  
 After our conversation about our frustration with Apple, I got several tweets from people going, " I work for Apple. There's no way to solve your problem." Yeah.
@@ -1472,7 +1472,7 @@ Yes.
 Um,
 
 [00:37:35] Norm:  
-saw him in Armageddon recently.
+Saw him in Armageddon recently.
 
 [00:37:37] Adam:  
 He was the bank guy in Batman, and he was also the deaf guy in the deaf scientists in Contact.
@@ -1499,7 +1499,7 @@ So we started watching The Americans finally,
 Yeah,
 
 [00:38:23] Will:  
-which I had not seen before,
+Which I had not seen before,
 
 [00:38:25] Adam:  
 Yeah.
@@ -1541,7 +1541,7 @@ Ah, I don't know about that.
 That's the Western. It's about a town that's massacred and the women. Take over, run the town, and
 
 [00:39:22] Adam:  
-that sounds really cool. I didn't realize that was about. I've seen it on the Netflix originals.
+That sounds really cool. I didn't realize that was about. I've seen it on the Netflix originals.
 
 [00:39:26] Norm:  
 I listened to an interview with the director writer of all the episodes, and that sold me on, the interview sold me on the show.
@@ -1559,10 +1559,10 @@ And it is that I got to the end of both of those seasons and thought, great acto
 Of story,
 
 [00:39:43] Adam:  
-of story,
+Of story,
 
 [00:40:02] Norm:  
-that got stretched out.
+That got stretched out.
 
 [00:40:02] Adam:  
 It's a lot of.
@@ -1652,7 +1652,7 @@ It's rapey and like I didn't watch. I didn't watch. Like I came in four episodes
 Okay,
 
 [00:42:12] Will:  
-the first four were. I didn't watch. I don't know.
+The first four were. I didn't watch. I don't know.
 
 [00:42:15] Adam:  
 I can't. I can't. Oh, I've been listening to a bunch of podcasts.
@@ -1757,10 +1757,10 @@ It's yeah. It was a like I read I read a ton of those essays in college.
 Yeah, I read all of Thompson'
 
 [00:44:17] Will:  
-bananas
+Bananas
 
 [00:44:17] Norm:  
-listening or reading about that, and
+Listening or reading about that, and
 
 [00:44:18] Adam:  
 that made me feel sorry. That just made me feel better about right. Now, like I need to feed on times when our country felt this unstable to everybody. And I I reminded somebody asked me a political question in meet and greet the other night. I reminded people like, if you're my age, you remember when the idea of nuclear annihilation was a comedy punchline that you didn't even need to explain.
@@ -1790,7 +1790,7 @@ And and if if you're going to be active at any politically active at any point i
 I think so.
 
 [00:44:58] Will:  
-because if you don't start now, you might not have a chance later.
+Because if you don't start now, you might not have a chance later.
 
 [00:45:16] Adam:  
 Indeed.
@@ -1805,7 +1805,7 @@ Um.
 Yeah,
 
 [00:45:18] Adam:  
-but we were talking about Christmas movies.
+But we were talking about Christmas movies.
 
 [00:45:20] Will:  
 Scrooged, real good. You should watch it.
@@ -1877,7 +1877,7 @@ Yeah, that was a really shameful moment. We all got lectured when we got home.
 Sure,
 
 [00:46:16] Adam:  
-it wasn't our class though.
+It wasn't our class though.
 
 [00:47:12] Will:  
 Yeah, your kids, your friends were all good. I'm sure
@@ -1886,7 +1886,7 @@ Yeah, your kids, your friends were all good. I'm sure
 It wasn't Sleepy Hollow. No,
 
 [00:47:15] Will:  
-you guys were all okay.
+You guys were all okay.
 
 [00:47:17] Norm:  
 It's good to have you back, Adam.
@@ -1895,7 +1895,7 @@ It's good to have you back, Adam.
 Yeah,
 
 [00:47:17] Norm:  
-it's good that we don't have this lag barrier. I'm not looking at empty spaces to my left and right, imagining you there.
+It's good that we don't have this lag barrier. I'm not looking at empty spaces to my left and right, imagining you there.
 
 [00:47:25] Adam:  
 Also, you kept on podcasting for me without turning the lights on in the cabinets, which really made me sad.
@@ -1916,7 +1916,7 @@ You're sitting on the what are you sitting on the bus chair? Yeah, the bus seat.
 Yes, and this whole episode is just building up for next week's episode,
 
 [00:47:46] Adam:  
-which we'll be discussing. There's a movie.
+Which we'll be discussing. There's a movie.
 
 [00:47:49] Will:  
 Well, Justice League comes out this weekend, so we're going to go see that.
@@ -1928,7 +1928,7 @@ There's something called the Last Jedi. Last Jedi. Jedi. Jedi.
 Jedi. I think is the name. It's for a planet from. I
 
 [00:47:58] Norm:  
-believe it's a
+Believe it's a
 
 [00:47:59] Will:  
 Rogue One.
@@ -2003,7 +2003,7 @@ Yeah, when you go to an old podcast, do you start at the beginning and work your
 I cherry pick.
 
 [00:50:18] Norm:  
-depends on the type of podcast.
+Depends on the type of podcast.
 
 [00:50:21] Adam:  
 Yeah.
@@ -2018,49 +2018,49 @@ Tony Zhu
 Zhu sorry who made
 
 [00:50:28] Norm:  
-every frame of painting
+Every frame of painting
 
 [00:50:29] Adam:  
-officially retired from making everything
+Officially retired from making everything
 
 [00:50:31] Will:  
 He had a co creator
 
 [00:50:32] Norm:  
-with his wife
+With his wife
 
 [00:50:32] Adam:  
-with his wife
+With his wife
 
 [00:50:33] Will:  
-with his wife yeah
+With his wife yeah
 
 [00:50:33] Adam:  
-yeah I really loved the article that he wrote about making that show with his wife
+Yeah I really loved the article that he wrote about making that show with his wife
 
 [00:50:38] Will:  
 I mean it was yeah it was narrated it was the script that was going to be for the last episode they've never gotten around doing
 
 [00:50:43] Adam:  
-and I found it really moving
+And I found it really moving
 
 [00:50:44] Will:  
-it was lovely so
+It was lovely so
 
 [00:50:45] Adam:  
-and it's a you know I look Tony's going to keep on producing content he's doing it now for Criterion and the world is better
+And it's a you know I look Tony's going to keep on producing content he's doing it now for Criterion and the world is better
 
 [00:50:54] Will:  
 There's no better place yeah
 
 [00:50:55] Adam:  
-no and look I've become really addicted to places like Nerdwriter and other that long form that I mentioned that breaks down like Fincher over seven and a half hours but Tony's are just the best and every frame of painting if you haven't watched it it's a great like five or six hours of your time to go through them all
+No and look I've become really addicted to places like Nerdwriter and other that long form that I mentioned that breaks down like Fincher over seven and a half hours but Tony's are just the best and every frame of painting if you haven't watched it it's a great like five or six hours of your time to go through them all
 
 [00:51:14] Will:  
 Yeah like start
 
 [00:51:15] Norm:  
-read the medium posts because it's not even just about his process. It's about creative process in general.
+Read the medium posts because it's not even just about his process. It's about creative process in general.
 
 [00:51:18] Will:  
 It's about their process and how they did. Why they did it and why it was good? I think. I mean, I read that and I understood more about why it was good than watching 10 hours of those videos.
@@ -2072,7 +2072,7 @@ I also really appreciated his field testing, his failure testing of YouTube's al
 Yeah,
 
 [00:51:27] Adam:  
-he really worked hard on making sure that would work, and he did a great job at it.
+He really worked hard on making sure that would work, and he did a great job at it.
 
 [00:51:45] Will:  
 I mean, it's every film Mikey Neumann who post movies with Mikey, which is another great film appreciation series. It like is constantly battling his videos going up for three hours and then disappearing.
@@ -2087,7 +2087,7 @@ I find myself wondering, well, how that's all going to shake out? What the hell 
 Which
 
 [00:52:11] Adam:  
-the auto created weirdly creepy stuff that seems to be for children until Spider Man and the Super Friends all shoot each other with guns.
+The auto created weirdly creepy stuff that seems to be for children until Spider Man and the Super Friends all shoot each other with guns.
 
 [00:52:20] Will:  
 I think a lot of that is intentionally made and manufactured in content mills.

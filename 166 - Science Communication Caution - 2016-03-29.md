@@ -38,7 +38,7 @@ Well, yeah, and at the time he was.
 Prominent,
 
 [00:00:53] Will:  
-he was working at a large media company, and they had opsec concerns. I'm sure,
+He was working at a large media company, and they had opsec concerns. I'm sure,
 
 [00:01:02] Adam:  
 Right? Ryan is definitely at the top of a list of people who could be desirous to be compromised.
@@ -107,7 +107,7 @@ Yes, so twenty about half an hour outside Hong Kong.
 Yeah.
 
 [00:01:49] Norm:  
-is those giant one of the biggest electronics markets in the world.
+Is those giant one of the biggest electronics markets in the world.
 
 [00:01:52] Adam:  
 Here's what I would want. I would want something that exemplifies the only place you could get this is in this amazing confluence of technology that is. Current modern day China, right? So, so whether it's the iPhone knockoff that has like a drawer for cigarettes built into it, or something, or
@@ -224,16 +224,16 @@ I wish I was going to Japan.
 Panda would be really cool
 
 [00:03:56] Norm:  
-because one of the things, and we've had friends who do this. There are certain marketplaces in Japan and also in China where you it's very expensive to import those products here. They build them in limited supply, whether it's model kit or specific piece electronics kit. And there's a community there that supports that.
+Because one of the things, and we've had friends who do this. There are certain marketplaces in Japan and also in China where you it's very expensive to import those products here. They build them in limited supply, whether it's model kit or specific piece electronics kit. And there's a community there that supports that.
 
 [00:04:14] Adam:  
 We let's just make a commitment. Sometime in the next year, you and I should go to Japan together
 
 [00:04:19] Norm:  
-love.
+Love.
 
 [00:04:20] Adam:  
-and to do a couple tested things there.
+And to do a couple tested things there.
 
 [00:04:23] Will:  
 Yeah, there's a lot of interesting science and technology happening truly all the time.
@@ -272,10 +272,10 @@ It's it is a little bit of it's a one of those movies that is semi genreless.
 Oh,
 
 [00:05:02] Adam:  
-which means that it probably was a nightmare for them to market,
+Which means that it probably was a nightmare for them to market,
 
 [00:05:06] Will:  
-like the Hurt Locker.
+Like the Hurt Locker.
 
 [00:05:07] Adam:  
 Ah, no, the Hurt Locker is far more of a genre. Yeah,
@@ -287,7 +287,7 @@ Sorry.
 Okay,
 
 [00:05:11] Will:  
-wasn't an obvious joke.
+Wasn't an obvious joke.
 
 [00:05:12] Adam:  
 This film is lovely. At every point, you think it's going to go for an obvious joke, it pivots very expertly and doesn't.
@@ -347,7 +347,7 @@ Why?" Because they half the audience goes in with one expectation or one reason,
 Yeah,
 
 [00:06:17] Norm:  
-or because they like director, or they want they're in the mood for comedy, and when they get mixed, emotions are hard.
+Or because they like director, or they want they're in the mood for comedy, and when they get mixed, emotions are hard.
 
 [00:06:30] Adam:  
 I you know and it leads me to want more than just a Rotten Tomatoes rating, which I find to be a very reliable rating for movies I will like, except in cases where movies are like this, I think that they it goes way off the rail.
@@ -362,7 +362,7 @@ Chinese food, and I didn't like this Chinese restaurant.
 Yeah. So
 
 [00:06:54] Norm:  
-my friends and I were stumbling at two a.m. We wandered in this place. The service okay, but it sure hit the spot.
+My friends and I were stumbling at two a.m. We wandered in this place. The service okay, but it sure hit the spot.
 
 [00:07:00] Adam:  
 Yeah,
@@ -392,10 +392,10 @@ What's that?
 Somebody on Reddit figured out how to get the entire list of all the secret categories on Netflix, and that going down that list was amazing fun. Like we found a ton. I can't remember anything off the top of my head. It was like two months ago, but we found a ton of stuff that we wanted to watch that was in categories that probably never would have
 
 [00:07:45] Adam:  
-would have
+Would have
 
 [00:07:46] Will:  
-been exposed.
+Been exposed.
 
 [00:07:47] Norm:  
 So can you tell me why the categories?
@@ -407,7 +407,7 @@ So this was what they did was they found a way to access the list of categories.
 This is Alexis Madrigal from the Atlantic.
 
 [00:07:55] Will:  
-and the categories are like yeah, so Netflix. An example would be like. Edge of the seat thriller with magical elements, right? So it's like there's maybe a little bit of a mystic element. So like big trouble in Little China is probably in that.
+And the categories are like yeah, so Netflix. An example would be like. Edge of the seat thriller with magical elements, right? So it's like there's maybe a little bit of a mystic element. So like big trouble in Little China is probably in that.
 
 [00:08:08] Norm:  
 So you think of how Netflix organizes its content. It's a big, basically a big Excel document, and you they cross reference and movies fit into categories. But the describing factors, the things that tie together, it's almost like a Mad Lib. You have adjective subject, noun, adjective, and it's far more far vaster than you would imagine.
@@ -437,7 +437,7 @@ Right?
 But and by not surfacing the list, then You have to trust Netflix to show you what they
 
 [00:09:06] Adam:  
-think you want. Now, here is the problem I have with that: is on Netflix, it doesn't take me very much searching to feel like I've reached the end of what you've got to show me.
+Think you want. Now, here is the problem I have with that: is on Netflix, it doesn't take me very much searching to feel like I've reached the end of what you've got to show me.
 
 [00:09:13] Will:  
 They're bad.
@@ -458,7 +458,7 @@ Will, your Samsung television notices that you and your wife have been arguing l
 yeah, it's
 
 [00:09:36] Adam:  
-time to watch Harold and Maude again.
+Time to watch Harold and Maude again.
 
 [00:09:38] Will:  
 Yeah, or what was the?
@@ -494,7 +494,7 @@ It's now three and one against one of the world's top Go players.
 Go players,
 
 [00:10:21] Adam:  
-and Go is a game which keeps being described in the articles, and I haven't looked into if this is actually true as exponentially more complex than chess.
+And Go is a game which keeps being described in the articles, and I haven't looked into if this is actually true as exponentially more complex than chess.
 
 [00:10:29] Will:  
 The thing I saw is that the decision, the problem set, the list of possible board positions is like the number of atoms in the universe or something insane.
@@ -506,7 +506,7 @@ So, not the number of possible moves in Go,
 Yeah,
 
 [00:10:37] Norm:  
-outnumbers the number of atoms in the universe.
+Outnumbers the number of atoms in the universe.
 
 [00:10:43] Will:  
 Yes,
@@ -533,7 +533,7 @@ They have to be odd,
 Right? And not five,
 
 [00:11:11] Will:  
-never five,
+Never five,
 
 [00:11:11] Adam:  
 Right? So when you are studying prime numbers, it you would imagine that as you look at these long strings that are that is a prime number, that the ending number would be random. But that's not the case. It actually turns out that prime numbers resist. It would. This is how the mathematicians are describing it. They seem to resist being next to other prime numbers that have the same numbers at the finish.
@@ -557,7 +557,7 @@ The fact that we can calculate this not by a sample size, but just do math.
 Well, this is the way
 
 [00:12:05] Norm:  
-prime numbers are found,
+Prime numbers are found,
 
 [00:12:07] Adam:  
 Right? And this is the thing where they're talking about. They're like they're looking at the first 400 or 500 million prime numbers.
@@ -596,25 +596,25 @@ Right, so 39 places is accurate enough to calculate the circumference of the kno
 This is one of those
 
 [00:12:56] Norm:  
-powers of 10, though.
+Powers of 10, though.
 
 [00:12:57] Adam:  
 Yeah,
 
 [00:12:57] Norm:  
-at 39,
+At 39,
 
 [00:12:58] Adam:  
 Yeah,
 
 [00:12:59] Norm:  
-the 10, you know, that's yeah, that's a lot. I like that when you talk about how prime numbers tend to resist or prefer.
+The 10, you know, that's yeah, that's a lot. I like that when you talk about how prime numbers tend to resist or prefer.
 
 [00:13:08] Adam:  
 This is what I found so intoxicating about reading the article. It was out of off of Slashdot, talking about mathematicians using words like resist,
 
 [00:13:15] Norm:  
-and those that verbiage. Gives them because our association, maybe they're mathematical technical terms, but the association that we have with those terms is that is very human.
+And those that verbiage. Gives them because our association, maybe they're mathematical technical terms, but the association that we have with those terms is that is very human.
 
 [00:13:25] Adam:  
 Well, and the thing is, is that the thing that's apparently astonishing, and again, I haven't read deeply into this story, but it's very recently discovered, and it's not clear why. It's kind of amazing that something so basic wasn't discovered before, and all these mathematicians were hearing about it and be like, that can't be right, and they'd run a program and build a thing and test it on their computer. Sure enough, no, wow, there does really say what does this mean, and it could mean potentially all these things that we like. Again, the distribution of prime numbers is not necessary; it's not random, but it's not predictable. So this may illuminate for mathematicians some of the underlying structure built within mathematics that helps us understand why prime numbers are distributed the way they are.
@@ -623,10 +623,10 @@ Well, and the thing is, is that the thing that's apparently astonishing, and aga
 And by imbuing them with using those that verbiage, imbuing them with more than just characteristics,
 
 [00:14:18] Will:  
-intent,
+Intent,
 
 [00:14:19] Norm:  
-but with those words,
+But with those words,
 
 [00:14:19] Will:  
 Yeah,
@@ -638,13 +638,13 @@ Right. Well, which is not something you would give to numbers.
 It also turns out to be the case whether or not you're looking at primes using a base 10 or log three or many other different permutations
 
 [00:14:33] Will:  
-of notating number systems.
+Of notating number systems.
 
 [00:14:34] Adam:  
 Yeah,
 
 [00:14:35] Will:  
-that's crazy.
+That's crazy.
 
 [00:14:36] Adam:  
 I know.
@@ -677,7 +677,7 @@ Well, that that sorry, I just pulled out the mic. That is the best.
 Wow,
 
 [00:15:39] Adam:  
-that's.
+That's.
 
 [00:15:45] Will:  
 I mean, is that this is a job that's existed for a while? Because in chess, computer chess playing games,
@@ -761,7 +761,7 @@ As many, many, many, many people, including biologists, pointed out to Neil,
 He got it enough, so let me just state as a tweeting science communicator, he got in trouble enough to make me nervous
 
 [00:18:53] Will:  
-about saying things on Twitter.
+About saying things on Twitter.
 
 [00:18:54] Adam:  
 Yeah, totally. I mean
@@ -878,10 +878,10 @@ I it is my belief that and then your tweet but people don't read it as that they
 Right
 
 [00:23:35] Norm:  
-and it must be that
+And it must be that
 
 [00:23:38] Will:  
-it's also really hard to know what your audience is on Twitter you know I mean there's there are ways to get that information kind of but not really so like I don't have no idea what his audience is on Twitter
+It's also really hard to know what your audience is on Twitter you know I mean there's there are ways to get that information kind of but not really so like I don't have no idea what his audience is on Twitter
 
 [00:23:51] Adam:  
 look I mean we're also in this place where you know Stephen Colbert in trying to make a joke about how bad cultural racism can be names a I'm not even going to repeat his joke but names a terrible Asian organization for the betterment of Chinese Americans and it's horribly racist, the name of the organization, and that's the joke is that this is, and yet gets a boycott movement against him from people who feel that the joke is well, don't feel they object to the joke's racist, yeah, even though what he's doing with the joke is attempting to call out
@@ -917,7 +917,7 @@ Right, but they expected, knowing that he has made himself known as a science co
 Let's cast this forward about. Let's cast this forward about being an authority. When Neil deGrasse Tyson tweets something that's cool, which he does constantly,
 
 [00:25:12] Will:  
-yeah,
+Yeah,
 
 [00:25:12] Adam:  
 you go out and you repeat it. And you use it, and we have tons of conversational shorthand because many people aren't even reading the articles; they're reading the headlines, and then having political discussions based on a bunch of headlines they've read without any deeper knowledge. This is how the world is working right now.
@@ -950,7 +950,7 @@ I guess if you're going to be a black astrophysicist, you're going to have a pre
 I would assume so. Yeah,
 
 [00:26:51] Norm:  
-and we love Neil deGrasse Tyson.
+And we love Neil deGrasse Tyson.
 
 [00:26:54] Adam:  
 We love Neil deGrasse Tyson. This is yeah, no, he's a friend. He's a colleague. He's an amazing, wonderful, vibrant man. I you know
@@ -1031,7 +1031,7 @@ Wait, what?
 There's a jet ski comes out of the
 
 [00:29:17] Adam:  
-wave. It's
+Wave. It's
 
 [00:29:18] Will:  
 jet ski on a wave or something.
@@ -1040,7 +1040,7 @@ jet ski on a wave or something.
 On a wave comes out and plows. Right into an inspire,
 
 [00:29:22] Norm:  
-and it's like 15 feet in the air, and inspires filming it, and then it just shatters, and all the props go out.
+And it's like 15 feet in the air, and inspires filming it, and then it just shatters, and all the props go out.
 
 [00:29:31] Adam:  
 Well, it was amazing, but here's my problem with the video: is the video said, " Watch this inspire one getting taken out," and it was like 12 minutes of jet skis flipping, and then that was the last shot.

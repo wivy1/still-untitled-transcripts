@@ -11,7 +11,7 @@ Welcome to Still Untitled the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:01:11] Joey Fameli:  
-and I'm Joey.
+And I'm Joey.
 
 [00:01:12] Adam:  
 Joey Fameli.
@@ -62,7 +62,7 @@ No, no, Frankfurt. I got to see a little bit of Frankfurt. So the Budapest to Fr
 I have not.
 
 [00:02:16] Joey Fameli:  
-massive, massive.
+Massive, massive.
 
 [00:02:29] Adam:  
 Oh, really?
@@ -77,7 +77,7 @@ Was that the same airport we went to on the way to France?
 Yeah,
 
 [00:02:40] Norm:  
-for CERN.
+For CERN.
 
 [00:02:43] Joey Fameli:  
 Yeah, for CERN. Yeah, yeah. If you remember, we like walked down in escalators into like a tunnel and then like a mile of tunnel, and then it's a huge airport. But anyway, I got held up there. They offered me a hotel, drove me out to a little hotel in Frankfurt,
@@ -134,10 +134,10 @@ Oh my!
 And the my bag gets flagged, and so now there's like robot that like takes your bag and goes shunk, and it goes down a separate thing, but it goes into a line of five or six other bags all being checked by this one gentleman. Now, I applaud this gentleman's dedication to his job. He was invariably professional and calm and directed, but he was slow, and he was. It was literally like it just made my heart hurt watching the useless exercise that this guy was putting everyone through. So it was like everything that had liquid was being checked. And
 
 [00:05:12] Norm:  
-they would take out the containers,
+They would take out the containers,
 
 [00:05:13] Adam:  
-take out all the containers, swab them all, put them all through the gas chromatograph or whatever it was,
+Take out all the containers, swab them all, put them all through the gas chromatograph or whatever it was,
 
 [00:05:13] Unknown speaker:  
 [unclear: and then put them all back / Check the volume].
@@ -146,7 +146,7 @@ take out all the containers, swab them all, put them all through the gas chromat
 Yeah, all that, everything. And then this one woman had Heathrow's requirement was that all your toiletries, all your liquids, fit in a single eight by eight inch Ziploc baggie,
 
 [00:05:32] Norm:  
-not a gallon bag.
+Not a gallon bag.
 
 [00:05:34] Adam:  
 No,
@@ -155,13 +155,13 @@ No,
 I have never done the plastic bag,
 
 [00:05:35] Adam:  
-and this no, I never, I almost never do either. But this woman had a whole bunch of liquids toiletries in a nine by nine inch bag, and so no, this is I am not exaggerating. He made he got her an eight inch bag, and he handed it to her, and he stood there with his arms crossed, watching her while she put everything in, and he wouldn't let her go until the eight by eight inch bag could close all the way, and. I this brought me to such a point of rage for my culture.
+And this no, I never, I almost never do either. But this woman had a whole bunch of liquids toiletries in a nine by nine inch bag, and so no, this is I am not exaggerating. He made he got her an eight inch bag, and he handed it to her, and he stood there with his arms crossed, watching her while she put everything in, and he wouldn't let her go until the eight by eight inch bag could close all the way, and. I this brought me to such a point of rage for my culture.
 
 [00:06:11] Norm:  
 17 square inches. Right, by the way,
 
 [00:06:16] Adam:  
-eight by eight inch.
+Eight by eight inch.
 
 [00:06:17] Norm:  
 The difference.
@@ -197,7 +197,7 @@ And standing in lines in those environments, that time distortion effect.
 Well,
 
 [00:07:35] Adam:  
-standing in line isn't a problem. It's literally, it's like I'm out in the middle of an airport. Which way am I supposed to run? And what gate is my flight at? Also, because in Europe they don't, your gate doesn't get announced until like 20 minutes before the flight. It's all very much more fluid.
+Standing in line isn't a problem. It's literally, it's like I'm out in the middle of an airport. Which way am I supposed to run? And what gate is my flight at? Also, because in Europe they don't, your gate doesn't get announced until like 20 minutes before the flight. It's all very much more fluid.
 
 [00:07:50] Norm:  
 Yeah.
@@ -230,7 +230,7 @@ Yeah, it was much more. It was much prettier than I imagined it being, and it ha
 Yeah,
 
 [00:08:31] Joey Fameli:  
-like element, but architecturally it was just gorgeous.
+Like element, but architecturally it was just gorgeous.
 
 [00:08:35] Adam:  
 There's tons of Art Nouveau architecture. People were like, " Those melting windows," and I'm like, " I know what you mean." The hotel we were in, the Four Seasons, is just right by the Danube, right by the oldest bridge in Budapest, the Chain Bridge. Gorgeous. There's several pictures you've seen in my Twitter feed this week were from my hotel window, looking right out over, and the Four Seasons itself, absolutely stunning building.
@@ -245,16 +245,16 @@ Were you in Buda side or Pest side?
 Pest side. So the Pest side is the flatter
 
 [00:09:12] Adam:  
-urban
+Urban
 
 [00:09:12] Joey Fameli:  
-urban area. Yeah. Then you get over across Chain Bridge to the Buda side, and then you have a lot of hills, a lot of real gorgeous architecture and old buildings. It's much more. It feels much more European over on the Buda side. But I've been walking past the Four Seasons all weekend, and I was like, I kept looking at this building. Like that is a beautiful building. And then I come to check in, and I was like, woo! All right, that's the building. Inside it was
+Urban area. Yeah. Then you get over across Chain Bridge to the Buda side, and then you have a lot of hills, a lot of real gorgeous architecture and old buildings. It's much more. It feels much more European over on the Buda side. But I've been walking past the Four Seasons all weekend, and I was like, I kept looking at this building. Like that is a beautiful building. And then I come to check in, and I was like, woo! All right, that's the building. Inside it was
 
 [00:09:33] Adam:  
 Nice,
 
 [00:09:33] Joey Fameli:  
-gorgeous inside.
+Gorgeous inside.
 
 [00:09:34] Adam:  
 I want to say for tested listeners for Still Untitled listeners if you're wondering eagerly what we were doing in Budapest, unfortunately, we're here to tell you that we're not going to tell you. You're not going to learn about it during this podcast.
@@ -269,7 +269,7 @@ A lot of the travel that we've been doing to Australia, New Zealand, and Budapes
 Yeah,
 
 [00:10:09] Adam:  
-like we saw some really awesome shit in Budapest.
+Like we saw some really awesome shit in Budapest.
 
 [00:10:14] Norm:  
 And I heard the exchange rate wasn't so bad.
@@ -278,13 +278,13 @@ And I heard the exchange rate wasn't so bad.
 The exchange rate was terrific. We ate on the last night at a Michelin star restaurant called Costes around the corner from our hotel. It was fantastic. The menu was all in Hungarian, and they were like, " If you'd like, you can get the chef's tasting menu, and you can choose, or we can choose." And we were all like, " You guys choose!" And boy, was that a good choice,
 
 [00:10:39] Joey Fameli:  
-which is like the my ideal way to eat.
+Which is like the my ideal way to eat.
 
 [00:10:39] Adam:  
 Yes,
 
 [00:10:39] Joey Fameli:  
-like I just just give me whatever. I hate choosing. Just give me whatever you think is the best.
+Like I just just give me whatever. I hate choosing. Just give me whatever you think is the best.
 
 [00:10:44] Adam:  
 I yeah, I don't. I love it when Bar Agricole has a deal here. If you are six or more people outdoors, you don't get to look at a menu; they'll just choose for you. And if you have food allergies, of course. And if there’s something you really loved, they'll bring it again. I mean, they'll work with you, but. I love the model of your menu being chosen for you, and frankly, because it's getting more and more expensive to staff up a full restaurant with a total number of servers, I think we're going to look at we're going to start seeing restaurants with more novel options for how to order and how to eat.
@@ -323,7 +323,7 @@ It's all built with like the hills, the mountains. You can see it goes flat, fla
 Wow.
 
 [00:12:53] Joey Fameli:  
-where you can kind of see the entire like landscape and the geography of everything. It was really cool.
+Where you can kind of see the entire like landscape and the geography of everything. It was really cool.
 
 [00:12:57] Adam:  
 How did you do with the jet lag? Nine hours ahead.
@@ -335,7 +335,7 @@ It was rough. Usually, I'm okay with jet lag, but getting there, I was wiped out
 Oh, nice.
 
 [00:12:59] Joey Fameli:  
-at some point in the midday, I'd just pass out and then wake back up, and it was eight and nine at night.
+At some point in the midday, I'd just pass out and then wake back up, and it was eight and nine at night.
 
 [00:13:15] Norm:  
 And you can't sleep on airplanes.
@@ -347,7 +347,7 @@ Yeah, I’m. Yeah, I’m. Yeah, I had a lot of room on this plane, and I just ev
 No,
 
 [00:13:16] Joey Fameli:  
-not sleep.
+Not sleep.
 
 [00:13:24] Norm:  
 Wow.
@@ -374,7 +374,7 @@ Because both you, both Adam and Joey, got back literally the day and for Joey, t
 And we're going to be putting videos of the live
 
 [00:13:58] Norm:  
-show up on. Yeah, yeah.
+Show up on. Yeah, yeah.
 
 [00:13:59] Adam:  
 Are we going to be separating those out?
@@ -386,7 +386,7 @@ There'll be our premium members are going to get the full show.
 Yeah,
 
 [00:14:01] Norm:  
-the full two hours, and some of the segments go will go out after.
+The full two hours, and some of the segments go will go out after.
 
 [00:14:07] Adam:  
 Cool. Awesome!
@@ -413,7 +413,7 @@ It was you're right. I so I walked out of the Castro. This was Friday night. No 
 Saturday night,
 
 [00:14:42] Adam:  
-which was effectively the night San Francisco celebrated Halloween. Although the Castro's famous Halloween celebration is always on Halloween.
+Which was effectively the night San Francisco celebrated Halloween. Although the Castro's famous Halloween celebration is always on Halloween.
 
 [00:14:50] Norm:  
 That's tonight.
@@ -425,10 +425,10 @@ Yeah. Oh. And again, I don't know if the city allows it anymore, but I went to i
 I'm not unfortunately. No, no, I'm resting,
 
 [00:15:15] Adam:  
-resting,
+Resting,
 
 [00:15:15] Norm:  
-resting for Halloween.
+Resting for Halloween.
 
 [00:15:17] Joey Fameli:  
 Yeah, I got nothing. No, I had these big two months ago. I had these big ideas for a costume and this whole thing and travel and just stuff.
@@ -479,7 +479,7 @@ Yeah, yeah, we'll see all of that on Saturday. It's all hush hush right now, and
 Yeah,
 
 [00:16:29] Norm:  
-like you know the Renegade Craft Fair and the what's the other one in San Francisco, the Bazaar Bizarre.
+Like you know the Renegade Craft Fair and the what's the other one in San Francisco, the Bazaar Bizarre.
 
 [00:16:57] Adam:  
 The Bazaar Bizarre is so awesome. It's like a live Etsy.
@@ -512,7 +512,7 @@ We'll be down there. We'll have a little booth set up, and we're bringing Bill D
 Awesome.
 
 [00:17:50] Norm:  
-and we'll be chatting with people. Yeah.
+And we'll be chatting with people. Yeah.
 
 [00:17:51] Adam:  
 Fabulous. Fabulous.
@@ -527,7 +527,7 @@ Joey, we were having dinner the other night, and our dinner companion and asked 
 Oh yeah,
 
 [00:18:04] Adam:  
-and you had an answer. I was really didn't. I just thought it was really cool and unique. What do you do to unwind after a long week of travel?
+And you had an answer. I was really didn't. I just thought it was really cool and unique. What do you do to unwind after a long week of travel?
 
 [00:18:13] Joey Fameli:  
 So, usually when we're out eating at restaurants or just grabbing a quick bite on the road. But I love to cook, so when I get home, the first thing I do is kind of get in the kitchen, get everything squared away, get my mise en all set up, and then just roll out basically sheets of pasta or I bake pizza. But pasta has been the big one, just to get dough ready and just get the machine going and just start rolling out raviolis.
@@ -548,7 +548,7 @@ It’s a great way to like normalize
 Yeah
 
 [00:19:01] Joey Fameli:  
-after a week of travel.
+After a week of travel.
 
 [00:19:01] Adam:  
 So it's a hand crank or a motorized pasta maker.
@@ -557,7 +557,7 @@ So it's a hand crank or a motorized pasta maker.
 It's a hand crank, so it's got a few different attachments I can do for you know. Different pasta types, but
 
 [00:19:11] Adam:  
-but you know the if you have a Hamilton Beach mixer, you can get a pasta attachment that plugs into the top of that. Yeah, I got to tell you, owning one, it's pretty awesome.
+But you know the if you have a Hamilton Beach mixer, you can get a pasta attachment that plugs into the top of that. Yeah, I got to tell you, owning one, it's pretty awesome.
 
 [00:19:19] Joey Fameli:  
 I've flirted with the idea quite a bit, but I really like
@@ -581,7 +581,7 @@ Oh yeah, Let’s try it out.
 I would love to try your pasta. I homemade pasta is like unless you've actually tried it, it's almost like candy. I mean, it's so luscious and it's really hard. I mean, you've had it in restaurants because most restaurants that serve pasta seriously now are making their own pasta,
 
 [00:19:51] Joey Fameli:  
-and I won't order pasta out unless it's made in house. Yeah, I won't do the box pasta eating out because I can do that at home.
+And I won't order pasta out unless it's made in house. Yeah, I won't do the box pasta eating out because I can do that at home.
 
 [00:19:57] Adam:  
 So and the one that I'm obsessed with lately is the cacio e pepe, the simple butter and salt pasta spaghetti at Locanda here in the Mission District. Oh, it's I mean, it's comfort food times 90. It's just so so delicious. I also cooked yesterday. Julia was got some chicken that she'd cooked up with some spices and thought, oh, we could have chicken sandwiches for dinner. And then she didn't make the chicken sandwiches, but I had bought one of those grills for like serious grilled cheese making, like a big 16 by 20 inch. No, like a it's a big restaurant griddle.
@@ -611,7 +611,7 @@ That's exactly what we had for lunch yesterday.
 I kept on wanting to clean the house because right now my office at home is a little messy, and for the life of me, I could not muster the energy to. To get into it,
 
 [00:21:11] Norm:  
-but once you got back in the shop, you're back to.
+But once you got back in the shop, you're back to.
 
 [00:21:13] Adam:  
 So yeah, I'm back here today just for the day, doing some infrastructure, cleaning up some wiring in the cruiser, and I'm actually been working on Totoro.
@@ -638,7 +638,7 @@ Little tiny umbrella.
 Yeah. I also had a camera on Totoro's top, and we had problems because the HDMI cable somehow got sheared or broke inside and didn't work. And
 
 [00:21:50] Joey Fameli:  
-which is your eyes, basically, as everything goes. And
+Which is your eyes, basically, as everything goes. And
 
 [00:21:52] Adam:  
 You're. But then I realized the GoPro Hero Five that I bought at Heathrow has Wi-Fi.
@@ -674,7 +674,7 @@ You may lit up a little bit. You know what we need is. Have you seen the artist 
 Yes,
 
 [00:23:04] Norm:  
-we need a cross section of Totoro, but it’s you inside with the harness.
+We need a cross section of Totoro, but it’s you inside with the harness.
 
 [00:23:15] Adam:  
 We got to get him to do it.
@@ -686,7 +686,7 @@ I know him, Brad McGinty.
 Okay. Okay, I'm gonna reach out. I'll commission Brad to draw a Totoro cross section,
 
 [00:23:23] Norm:  
-but with you and with your full harness inside. Yeah,
+But with you and with your full harness inside. Yeah,
 
 [00:23:25] Adam:  
 and this would be my goal here is, and again, I'll say this in person. I said it on the in the comments, but I the Totoro build video is my favorite build video we've yet done, and your editing and shooting is awesome. I watched the whole thing, and I don't watch all of my videos. I don't watch them all the way through. It was a longer one, but I found I really loved the pacing, and since I watch so many of other people's build videos online, and I love complaining that no one knows how to edit, it doesn't even matter because I just love watching people build shit. But I feel like that Totoro build is for my money, like the kind of builds I like to watch, a real gold standard, and so I'm hoping more people watch it and make their own Totoros.
@@ -758,7 +758,7 @@ right. Yeah, I've been putting together a list of everything I need to go see an
 Oh, right, you are leaving in a wow
 
 [00:25:47] Norm:  
-a month, less than a couple of weeks.
+A month, less than a couple of weeks.
 
 [00:25:48] Joey Fameli:  
 That's right. Basically, Thanksgiving, I'll be out.
@@ -797,7 +797,7 @@ I’m powered down on the plane.
 Yeah, yeah,
 
 [00:26:40] Norm:  
-that's why I do the red eyes to New York.
+That's why I do the red eyes to New York.
 
 [00:26:41] Adam:  
 I sleep on the plane too. I generally do. I'm able to sleep through about half of every given plane ride. I also, you know, what I've mostly stopped eating on airplanes.
@@ -809,7 +809,7 @@ Oh, it makes you feel terrible when you get off.
 To not eat, to eat,
 
 [00:26:56] Norm:  
-to eat.
+To eat.
 
 [00:26:57] Adam:  
 Well, I just find that the food is it's fine. Like at the very best, it's fine. And like my thinking is, why would I waste a meal on this food that's just okay when actually I could probably grab a sandwich in the airport that would be twice as good and fresh. So yeah, and I've also heard that fasting is one way to deal with jet lag, although I've never been able to do it
@@ -818,7 +818,7 @@ Well, I just find that the food is it's fine. Like at the very best, it's fine. 
 Really?
 
 [00:26:57] Adam:  
-because, like. It's like comfort of food is really important when you're. It's that beat.
+Because, like. It's like comfort of food is really important when you're. It's that beat.
 
 [00:27:28] Norm:  
 Hmm. Yeah.
@@ -878,10 +878,10 @@ Is the next place it's going? I could be wrong about that, but it is going to tr
 Yeah,
 
 [00:28:41] Adam:  
-if I remember correctly,
+If I remember correctly,
 
 [00:28:42] Norm:  
-there's still the Tom Sachs exhibit.
+There's still the Tom Sachs exhibit.
 
 [00:28:45] Adam:  
 Tom Sachs's A Space Program. It's still at Yerba Buena Center for the Arts. If you've ever heard me mention him on the podcast, and you live in San Francisco, go see it. It is a, the deepest of dives into Tom's whole whole oeuvre, and it's really thrilling and overwhelming and amazing. It's an incredible show, and it's got some pieces from his whole history.
@@ -920,7 +920,7 @@ It finished.
 Strandbeest.
 
 [00:29:51] Norm:  
-in August, end of August.
+In August, end of August.
 
 [00:29:52] Adam:  
 Yeah,

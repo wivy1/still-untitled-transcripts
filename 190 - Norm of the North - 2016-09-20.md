@@ -38,7 +38,7 @@ When you get a certain age, they shove cameras down both ends.
 Norm, no,
 
 [00:01:15] Will:  
-usually it's just a finger, or maybe two.
+Usually it's just a finger, or maybe two.
 
 [00:01:17] Adam:  
 This is what it was like to hang out with Norm when he was 10.
@@ -47,7 +47,7 @@ This is what it was like to hang out with Norm when he was 10.
 Welcome,
 
 [00:01:22] Adam:  
-just go ahead.
+Just go ahead.
 
 [00:01:22] Will:  
 Welcome to Still Untitled: The Adam Savage Project.
@@ -62,7 +62,7 @@ I'm Will. He's an adult.
 I'm Adam,
 
 [00:01:28] Norm:  
-and I'm Norm. It's nice to be back.
+And I'm Norm. It's nice to be back.
 
 [00:01:30] Will:  
 Um,
@@ -89,13 +89,13 @@ This is a part two. Yeah. I just got back from the Emmys, or as we affectionatel
 Nokia,
 
 [00:02:08] Norm:  
-at the Lowe's, the big one,
+At the Lowe's, the big one,
 
 [00:02:11] Adam:  
 Yeah,
 
 [00:02:11] Norm:  
-the one where the Oscars are.
+The one where the Oscars are.
 
 [00:02:12] Will:  
 It's the one where we had a show.
@@ -134,10 +134,10 @@ So look, this is -
 This is awkward.
 
 [00:02:59] Adam:  
-our category. Our category, which is structured reality, which is in and of itself a hilarious philosophical concept,
+Our category. Our category, which is structured reality, which is in and of itself a hilarious philosophical concept,
 
 [00:03:06] Norm:  
-yeah, I met him,
+Yeah, I met him,
 
 [00:03:08] Adam:  
 was Antiques Roadshow, Mythbusters, Diners, Drives, and Guy Fieri, Undercover Boss, Celebrity Lip Sync Battle, and Shark Tank.
@@ -182,7 +182,7 @@ Yeah, completely. Until the next show, until the hopefully. But we saw some. The
 A special variety show, variety special. Yeah,
 
 [00:05:30] Will:  
-this is literally like the Simpsons joke,
+This is literally like the Simpsons joke,
 
 [00:05:33] Adam:  
 Right?
@@ -203,7 +203,7 @@ Yeah, totally enjoyable. But Lemonade is a cultural phenomenon.
 Why is it
 
 [00:05:48] Norm:  
-and lost production design?
+And lost production design?
 
 [00:05:49] Unknown speaker:  
 [unclear: Yeah, yeah / Yeah, yeah, yeah].
@@ -248,7 +248,7 @@ Yes, the structured unstructured was only implemented last year.
 Wow,
 
 [00:06:26] Norm:  
-unbelievable.
+Unbelievable.
 
 [00:06:28] Adam:  
 So anyway, that's enough of my bellyaching. I don't really care because I got to walk the red carpet again. I got to see friends like Aisha Tyler and Janet Varney and Kristen Schaal on the carpet. Everyone looked amazing.
@@ -296,7 +296,7 @@ Will was not prepared for this level of detail.
 I was kind of joking with my joke question, and I'm like, This is impressive. You were prepared
 
 [00:07:29] Norm:  
-and proud.
+And proud.
 
 [00:07:31] Will:  
 Yeah, the blue suit was awesome. It looked really good. I don't remember we're going to talk about next.
@@ -368,7 +368,7 @@ November 12. If you are in Toronto, you can see Adam, and we're actually thinkin
 Oh, nice! Yeah,
 
 [00:08:56] Norm:  
-it's a it's like their stage show. Like we do a stage show last year from All Reports. It was amazing. A lot of life, like world changing people there. And
+It's a it's like their stage show. Like we do a stage show last year from All Reports. It was amazing. A lot of life, like world changing people there. And
 
 [00:09:07] Adam:  
 Chris invites you to do something.
@@ -398,7 +398,7 @@ Yeah, it was a really good concept because what we found out is that most of the
 They don’t have the science-ish background necessarily,
 
 [00:10:05] Norm:  
-or just it's. Going up to the Arctic is a rare thing, right? To experience that, and so because we have our YouTube channel and we have an audience we want to share what it means, what this beautiful place means to us with the rest of the world. So we filmed a lot, and it was just a great time.
+Or just it's. Going up to the Arctic is a rare thing, right? To experience that, and so because we have our YouTube channel and we have an audience we want to share what it means, what this beautiful place means to us with the rest of the world. So we filmed a lot, and it was just a great time.
 
 [00:10:22] Adam:  
 So that's the informational. Was it? Did you? Was it altering? Was it mind blowing?
@@ -482,7 +482,7 @@ It's a tusk.
 Well, I mean, but
 
 [00:12:11] Norm:  
-the unicorn of the sea has a little bit.
+The unicorn of the sea has a little bit.
 
 [00:12:12] Will:  
 Yeah. Okay. We went.
@@ -641,7 +641,7 @@ Oh. So hold on. So you were smashing through ice.
 Smashing through ice,
 
 [00:16:14] Will:  
-like through sheets or through
+Like through sheets or through
 
 [00:16:16] Norm:  
 Yeah, not icebergs. You don't crash an iceberg.
@@ -656,7 +656,7 @@ But like big, massive ice sheets. Where if you went outside and you see a mile t
 And then behind you,
 
 [00:16:26] Norm:  
-and behind you is the crack.
+And behind you is the crack.
 
 [00:16:28] Adam:  
 No way
@@ -674,7 +674,7 @@ Oh, I assumed it was all like you were through the melty parts.
 No, I mean part of it because it's you use a lot of fuel. It's a diesel. Diesel. Most of the trip, the money was for the fuel. It's the weight of the ship, and we learn about how icebreakers work, but it's just the weight of the ship and the shape of the front of the ship,
 
 [00:16:51] Adam:  
-prow.
+Prow.
 
 [00:16:51] Norm:  
 Yeah, is just crushing the ice.
@@ -689,7 +689,7 @@ Going above the ice and then pushing down on it and then cracking it, and someti
 ship's moving like this,
 
 [00:17:00] Norm:  
-but it's in one fluid motion. So it's just like nonstop weight of the ship.
+But it's in one fluid motion. So it's just like nonstop weight of the ship.
 
 [00:17:04] Adam:  
 Fascinating.
@@ -782,7 +782,7 @@ We shared a room. It was fine. We had our own bathroom. It was
 Did you get lonely at night. Norm,
 
 [00:18:07] Norm:  
-we all stayed up late. Open bar.
+We all stayed up late. Open bar.
 
 [00:18:10] Will:  
 Oh, is this a bar on the Russian ship?
@@ -809,7 +809,7 @@ Oh, nice.
 So it wasn't just like eating sludge every day. There was a fancy,
 
 [00:18:31] Will:  
-so
+So
 
 [00:18:32] Norm:  
 fancy, fancy meals every day.
@@ -830,13 +830,13 @@ Yeah, at least from the Russian government and the Russian crew, Russian captain
 Mm-hmm.
 
 [00:18:43] Norm:  
-but the rooms were converted. We had like fancy meals, not buffets, but like we had like you know we had fish or lamb and duck and
+But the rooms were converted. We had like fancy meals, not buffets, but like we had like you know we had fish or lamb and duck and
 
 [00:18:52] Adam:  
 Amazing.
 
 [00:18:52] Norm:  
-there was an Austrian pastry chef who made desserts for lunch and dinner every day.
+There was an Austrian pastry chef who made desserts for lunch and dinner every day.
 
 [00:18:55] Will:  
 Sounds like you really suffered.
@@ -875,7 +875,7 @@ So, people usually go on these trips are you know rich people, old people,
 Yeah, yeah.
 
 [00:19:18] Norm:  
-not very young people. I think the youngest person one person in their 30s. I think aside from our group, two people in their 30s. They usually do not interact a lot with the crew, like with the help, the service. So the people working the ship, we made friends with them, and we got to hang out with the Russians.
+Not very young people. I think the youngest person one person in their 30s. I think aside from our group, two people in their 30s. They usually do not interact a lot with the crew, like with the help, the service. So the people working the ship, we made friends with them, and we got to hang out with the Russians.
 
 [00:19:36] Adam:  
 That's where all the cool. That's where you learned all the cool stuff.
@@ -887,7 +887,7 @@ All the cool stuff is and go actually in the bowels of the ship, hang out in eng
 Dude, that's yeah,
 
 [00:19:43] Will:  
-that's really cool.
+That's really cool.
 
 [00:19:44] Norm:  
 And they were so happy. They threw a disco party for us in the gym the last night because they said they would never have this type of experience again. We traded them whiskey because they weren't allowed to drink. For access, and it was
@@ -926,16 +926,16 @@ Did they like when you signed on for this trip? Did they have a like the conting
 Yeah, no, this ship would not get trapped. I mean, you could break a propeller, but then you have three massive propeller, or yeah, for three propellers. If you even broke one blade, they have replacement blades on board, and
 
 [00:20:36] Will:  
-so they'd have to like get down and scuba in and put a new blade on.
+So they'd have to like get down and scuba in and put a new blade on.
 
 [00:20:40] Norm:  
 They used to do that. They used to have a dedicated five-person scuba team in, like old, yeah, old like spacesuits,
 
 [00:20:47] Will:  
-dry suits, yeah,
+Dry suits, yeah,
 
 [00:20:48] Norm:  
-and a lift, an elevator, basically that they sink down. But now that's too expensive, so you can get by with two propellers and go to port and then spend two weeks there replacing a blade.
+And a lift, an elevator, basically that they sink down. But now that's too expensive, so you can get by with two propellers and go to port and then spend two weeks there replacing a blade.
 
 [00:20:59] Will:  
 Wow!
@@ -944,13 +944,13 @@ Wow!
 But we got to see the massive four-ton blades
 
 [00:21:03] Adam:  
-sitting in storage,
+Sitting in storage,
 
 [00:21:04] Norm:  
-sitting in storage
+Sitting in storage
 
 [00:21:05] Will:  
-or brass or something.
+Or brass or something.
 
 [00:21:06] Norm:  
 I think steel.
@@ -995,7 +995,7 @@ Oh wow! No way.
 In negative two degree water,
 
 [00:22:16] Adam:  
-two degree
+Two degree
 
 [00:22:17] Norm:  
 negative two,
@@ -1004,7 +1004,7 @@ negative two,
 negative two,
 
 [00:22:18] Will:  
-two negative two Celsius or Fahrenheit? Must be Celsius.
+Two negative two Celsius or Fahrenheit? Must be Celsius.
 
 [00:22:21] Norm:  
 Yeah, Celsius. Right below
@@ -1031,16 +1031,16 @@ No,
 Okay,
 
 [00:22:34] Norm:  
-swim trunks.
+Swim trunks.
 
 [00:22:35] Unknown speaker:  
 Okay,
 
 [00:22:35] Norm:  
-but when you immediately,
+But when you immediately,
 
 [00:22:38] Adam:  
-the world's not ready.
+The world's not ready.
 
 [00:22:38] Will:  
 I would not put that past Fameli. If everybody's doing it, He's game.
@@ -1139,7 +1139,7 @@ Write a new email and keep it text. And at the end of the day, I would look and 
 Yeah,
 
 [00:24:19] Norm:  
-compress it down to 80k, and send one photo home every day.
+Compress it down to 80k, and send one photo home every day.
 
 [00:24:23] Adam:  
 Wow.
@@ -1166,7 +1166,7 @@ Okay. Yeah. I guess there's no point. Like, there's a local intranet where like 
 You get the email?
 
 [00:24:46] Norm:  
-but you have the fake what the local website. Just clicking refresh, get your daily updates. Yeah.
+But you have the fake what the local website. Just clicking refresh, get your daily updates. Yeah.
 
 [00:24:52] Will:  
 Did you feel like did this did it spawn some inner creativity that you didn't anticipate or didn't know you had?
@@ -1184,13 +1184,13 @@ Yeah, oh, definitely. It was also really humbling to be with a really Amazing gr
 Mm-hmm.
 
 [00:25:09] Norm:  
-so musicians and amazing photographers and videographers, some YouTubers who just do incredible work, and to watch them work was really really inspiring. It's really like a kick in the pants, like get stuff done. Late at night, one of the guys there, a musician named Danny Michel, a friend of Chris's, they would bring out their guitars just at like eleven p.m. and a bottle of whiskey, and you know play guitar in the lounge.
+So musicians and amazing photographers and videographers, some YouTubers who just do incredible work, and to watch them work was really really inspiring. It's really like a kick in the pants, like get stuff done. Late at night, one of the guys there, a musician named Danny Michel, a friend of Chris's, they would bring out their guitars just at like eleven p.m. and a bottle of whiskey, and you know play guitar in the lounge.
 
 [00:25:36] Adam:  
 I love the dedicated musician Chris really is. That's awesome,
 
 [00:25:38] Norm:  
-and sing songs while the ice while the sun was still setting at you know one a.m. and the ice is rolling by. Like those are the kind of nice moments that.
+And sing songs while the ice while the sun was still setting at you know one a.m. and the ice is rolling by. Like those are the kind of nice moments that.
 
 [00:25:47] Unknown speaker:  
 That's awesome!
@@ -1211,7 +1211,7 @@ Yeah.
 Oh my gosh,
 
 [00:26:17] Will:  
-not good. That's not what you want.
+Not good. That's not what you want.
 
 [00:26:19] Norm:  
 I met the I believe the northernmost tested fan.
@@ -1229,7 +1229,7 @@ If you're more north than Eureka Station, Eureka, Greenland.
 That's you know
 
 [00:26:29] Norm:  
-weather station.
+Weather station.
 
 [00:26:30] Adam:  
 I want to tell you that traveling around the country now, most of the time, what people come up and say is, " I love the Tested videos, man. It's just everywhere. It's so satisfying. I love hearing that.

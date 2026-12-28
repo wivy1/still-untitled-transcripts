@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:01:23] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:01:24] Will:  
 And it has been a long long time since we've done this.
@@ -56,7 +56,7 @@ Okay, so you didn't go over one, like I've been driving back and forth to LA a l
 Yeah,
 
 [00:02:39] Will:  
-and that 152 by the reservoir and all that is my favorite part of the drive now.
+And that 152 by the reservoir and all that is my favorite part of the drive now.
 
 [00:02:43] Adam:  
 Oh yeah, no, totally. 152 is phenomenal. This is totally different.
@@ -80,7 +80,7 @@ So then a Thing Two drove me home last night after the show
 Oh, awesome.
 
 [00:03:09] Adam:  
-and we so I woke up again with the dogs and they're just ecstatic about it. And it's been amazing. We've had this amazing run on this show. Like the crowds have been incredible everywhere we go, and even when the house isn't fully sold, they're super noisy, and that's been really fun to perform for.
+And we so I woke up again with the dogs and they're just ecstatic about it. And it's been amazing. We've had this amazing run on this show. Like the crowds have been incredible everywhere we go, and even when the house isn't fully sold, they're super noisy, and that's been really fun to perform for.
 
 [00:03:25] Will:  
 They have to be excited. I mean, this is the Jamie farewell.
@@ -179,10 +179,10 @@ You never go in through the front. Always through the side door.
 It's funny to go someplace that because you guys have done, what, seven or eight shows at that
 
 [00:05:55] Adam:  
-something like that yeah.
+Something like that yeah.
 
 [00:05:56] Will:  
-theater like it's weird to go into a place that you're so so familiar with in one context and then go some go in a completely different into a completely different context
+Theater like it's weird to go into a place that you're so so familiar with in one context and then go some go in a completely different into a completely different context
 
 [00:06:03] Norm:  
 Well it feels like home
@@ -191,7 +191,7 @@ Well it feels like home
 But it does feel like home and then I'm downstairs and I'm like what are you doing putting the pizza in that green room the pizza goes in the other green room but those guys were really fun Joey and Ken and their crew we had a great time They did the guy who's opening for them Julian Lage also we just it was a whole day of sort of mutual admiration society and hanging out and laughing
 
 [00:06:24] Will:  
-that's cool
+That's cool
 
 [00:06:25] Norm:  
 Were you able to stay in touch with pop culture media news
@@ -200,7 +200,7 @@ Were you able to stay in touch with pop culture media news
 Yes actually I have been this is going to be a longer podcast than most I suspect I spent I just finished last night the 13 episodes of Jessica Jones
 
 [00:06:38] Norm:  
-incredible
+Incredible
 
 [00:06:38] Adam:  
 holy crap holy cow it's amazing
@@ -230,7 +230,7 @@ like I was just like I don't think I need like I'm not okay with this. This isn'
 So there is some intense violence in Jessica Jones. It is an amazing show on so many many levels, and I you know we should probably do an actual spoiler cast at some point. But I want to say
 
 [00:07:43] Norm:  
-watch it Will.
+Watch it Will.
 
 [00:07:43] Adam:  
 First off, it is the most diverse show you've ever seen. In fact, it's episode five before you see a cisgendered relationship.
@@ -254,7 +254,7 @@ Well, the showrunner had been working, had been trying to do this project long b
 No
 
 [00:08:32] Norm:  
-live in that Daredevil universe. It really stands on its own.
+Live in that Daredevil universe. It really stands on its own.
 
 [00:08:36] Will:  
 What's the? I know nothing about Jessica Jones.
@@ -269,7 +269,7 @@ Okay,
 that's the only thing they have, and then imagine they had a terribly abusive relationship, and I won't spoil the nature of the abusive relationship. It wasn't. It's different than you think, and David Tennant is the scariest. Marvel villain, yet
 
 [00:09:00] Norm:  
-yeah, it's both his power, but also just every scene gets you paranoid about who to trust and anything could happen.
+Yeah, it's both his power, but also just every scene gets you paranoid about who to trust and anything could happen.
 
 [00:09:10] Adam:  
 And you end up, I ended up being sort of long term stressed about like how is she going to defeat this guy? Like they keep the show is so great because it keeps you interested and involved episode to episode. But you're also like you know where this is leading. How is that going to? When is the who and you get really? I mean, you super involved in the whole arc.
@@ -296,7 +296,7 @@ No, complex.
 Right, Loki is the best that they've run,
 
 [00:10:04] Adam:  
-and they ran him in four movies. Yeah, yeah. This is you're absolutely right.
+And they ran him in four movies. Yeah, yeah. This is you're absolutely right.
 
 [00:10:09] Will:  
 Actually, Winter Soldier has probably had the best villains.
@@ -350,7 +350,7 @@ And they're really interesting because they mix. Well, I don't want to talk. Let
 They posit a future with a lot of how do I say this? They're very sophisticated in the way they plot forward the various natural consequences of various futures vectors
 
 [00:12:12] Will:  
-expansion into space
+Expansion into space
 
 [00:12:13] Norm:  
 They have almost only one conceit, which is a thruster system, a mechanism for traveling making travel between Earth and Mars as far as you could go, not take eight months.
@@ -362,7 +362,7 @@ Well, what their conceit is, and he gets into this in the book, but it's hard sc
 Yeah,
 
 [00:12:32] Will:  
-the conceit is that they have a thruster system that lets them accelerate, speeding up half of the trip and slowing down the other half of the trip. Right. I think in the TV show, that's for two reasons. One is so they don't have to do a bunch of expensive zero G stuff. Two is that it means that it takes three months to get from you know Earth to Jupiter instead of you know 18 months or two years.
+The conceit is that they have a thruster system that lets them accelerate, speeding up half of the trip and slowing down the other half of the trip. Right. I think in the TV show, that's for two reasons. One is so they don't have to do a bunch of expensive zero G stuff. Two is that it means that it takes three months to get from you know Earth to Jupiter instead of you know 18 months or two years.
 
 [00:12:54] Norm:  
 Right, right, right. And then from a storytelling perspective you can extrapolate that. So what does it mean if you have a spaceship? Where you are accelerating and decelerating for almost equally half the time, well, then you get artificial gravity that way,
@@ -374,16 +374,16 @@ Right.
 And that. And then, what does it mean if we can colonize Mars and we can, you know, colonize an asteroid and mine an asteroid? What type of cultural implications does that have? And I think that's the super
 
 [00:13:19] Adam:  
-and the cultural implications of living in space, of being in space. They, the bone deterioration is the key part of the world and the plots that they spend
+And the cultural implications of living in space, of being in space. They, the bone deterioration is the key part of the world and the plots that they spend
 
 [00:13:31] Will:  
-of the factions.
+Of the factions.
 
 [00:13:31] Adam:  
 Yeah,
 
 [00:13:31] Will:  
-the factions are just divided not just by their long term goals. Not, but you, on Earth, factions are divided generally by where we live, right?
+The factions are just divided not just by their long term goals. Not, but you, on Earth, factions are divided generally by where we live, right?
 
 [00:13:39] Adam:  
 Yeah,
@@ -395,19 +395,19 @@ You know the the different countries have different feelings about different thi
 Yeah,
 
 [00:13:50] Will:  
-the Martians, people who went out to colonize Mars, seems like a pretty substantial period of time ago.
+The Martians, people who went out to colonize Mars, seems like a pretty substantial period of time ago.
 
 [00:13:56] Adam:  
 Exactly,
 
 [00:13:57] Will:  
-living in domes,
+Living in domes,
 
 [00:13:58] Adam:  
 Yeah,
 
 [00:13:58] Will:  
-they've had a little bit of bone loss. They're all really tall. It seems like they speak a little bit of a different dialect than the Earth humans.
+They've had a little bit of bone loss. They're all really tall. It seems like they speak a little bit of a different dialect than the Earth humans.
 
 [00:14:04] Adam:  
 Yeah.
@@ -443,7 +443,7 @@ The end of the fourth episode is the same place that the end of that pilot, that
 Yeah,
 
 [00:15:17] Will:  
-like they've just everything up to this point has been setting up the world
+Like they've just everything up to this point has been setting up the world
 
 [00:15:21] Adam:  
 Exactly.
@@ -491,7 +491,7 @@ So
 No, it doesn't. And I enjoy. I think that I kept finding each time we bounced into a different faction. I am like, oh, cool! I get to find out what's happening next in this one. Oh, cool! I get to find out what's happening next in this one,
 
 [00:16:23] Norm:  
-which is kind of that Game of Thrones model when you have so many storylines happening at the same time. You jumping back and forth, and eventually, hopefully, there'll be episodes where you don't need to see. They'll devote more time, and it's less about bouncing and checking in.
+Which is kind of that Game of Thrones model when you have so many storylines happening at the same time. You jumping back and forth, and eventually, hopefully, there'll be episodes where you don't need to see. They'll devote more time, and it's less about bouncing and checking in.
 
 [00:16:35] Will:  
 So, Game of Thrones has what seven families?
@@ -512,7 +512,7 @@ We're going to keep checking in with the detective on Ceres. We keep checking in
 Well, and eventually, Tom Miller's. Case will somehow match up with the other
 
 [00:17:06] Norm:  
-convergence will happen. Yeah,
+Convergence will happen. Yeah,
 
 [00:17:07] Will:  
 I don't know. Maybe they'll all end up on that ship at the end of the. Yeah, we don't know.
@@ -611,7 +611,7 @@ It reminded me a lot of Seveneves.
 Right,
 
 [00:20:46] Norm:  
-if you're projecting X many thousands year into the future, how does language, culture, communication change, and identity?
+If you're projecting X many thousands year into the future, how does language, culture, communication change, and identity?
 
 [00:20:54] Adam:  
 And by the way, if you go to Amazon and you look at The Martian, it suggests that you read Seveneves, and I feel like we might be partially responsible. for that.
@@ -680,7 +680,7 @@ No, we got more.
 Oh, we got more
 
 [00:23:06] Norm:  
-for 20 minutes.
+For 20 minutes.
 
 [00:23:07] Will:  
 But wait, there is more.
@@ -779,7 +779,7 @@ Look, my sensual life iPhone experience is based on Taking my iPhone's clothes o
 I
 
 [00:25:17] Norm:  
-a new harder aluminum.
+A new harder aluminum.
 
 [00:25:18] Adam:  
 But I mean it's less less capacity than the competitors, more of the price, and it's not as attractive. This is like a trifecta of fail to me.
@@ -815,7 +815,7 @@ Can we talk about the iPad Pro a little bit?
 Yeah,
 
 [00:26:23] Will:  
-because I haven't I hadn't seen it until this morning.
+Because I haven't I hadn't seen it until this morning.
 
 [00:26:26] Adam:  
 I got one.
@@ -920,13 +920,13 @@ And it won't - you can't scale them. You can't add more icons into the.
 They'll fix that in the
 
 [00:29:24] Norm:  
-home screen needs
+Home screen needs
 
 [00:29:25] Adam:  
-the home screen is
+The home screen is
 
 [00:29:26] Norm:  
-completely revamped.
+Completely revamped.
 
 [00:29:27] Will:  
 This is the same thing that happened with the first iPad.
@@ -953,10 +953,10 @@ Yeah. And then what's the other app situation like? Can you are there other good
 So there was a slew of existing kind of productivity apps that
 
 [00:29:54] Adam:  
-are doing updates for them
+Are doing updates for them
 
 [00:29:55] Norm:  
-that support the tilt and the pencil.
+That support the tilt and the pencil.
 
 [00:29:57] Will:  
 So they have to actively support the pencil.
@@ -965,7 +965,7 @@ So they have to actively support the pencil.
 Paper
 
 [00:29:59] Norm:  
-fifty-three,
+Fifty-three,
 
 [00:30:01] Adam:  
 Um, penultimate,
@@ -992,7 +992,7 @@ Really.
 So if you have a drawing app, you can't use the pencil the way that Apple's applications use the pencil,
 
 [00:30:21] Norm:  
-and the latency is noticeably slower.
+And the latency is noticeably slower.
 
 [00:30:24] Will:  
 And what other apps? What applications?
@@ -1049,10 +1049,10 @@ Yeah, sketching. It's a new
 Absolutely
 
 [00:31:08] Will:  
-hobby
+Hobby
 
 [00:31:09] Norm:  
-of yours.
+Of yours.
 
 [00:31:09] Adam:  
 Yeah,
@@ -1097,7 +1097,7 @@ Right.
 So yeah,
 
 [00:31:48] Adam:  
-but they don't have the keyboards. You can't get anywhere. And the pencils.
+But they don't have the keyboards. You can't get anywhere. And the pencils.
 
 [00:31:51] Norm:  
 Yep.
@@ -1220,7 +1220,7 @@ We have started watching Star Warses.
 Oh,
 
 [00:34:07] Will:  
-because you know that's next week for us,
+Because you know that's next week for us,
 
 [00:34:08] Adam:  
 Right? Right? Right?
@@ -1259,7 +1259,7 @@ Amazing.
 Shout out
 
 [00:35:03] Adam:  
-some of them. Amazing. I'm very excited. Very excited about the new Star Wars film.
+Some of them. Amazing. I'm very excited. Very excited about the new Star Wars film.
 
 [00:35:07] Will:  
 George Lucas is, seems real apathetic about it, so I think that's a good sign for everybody.
@@ -1268,7 +1268,7 @@ George Lucas is, seems real apathetic about it, so I think that's a good sign fo
 Uh, well,
 
 [00:35:14] Will:  
-fans are gonna love this.
+Fans are gonna love this.
 
 [00:35:15] Adam:  
 The biggest spoiler I've heard about the new Star Wars film from my friends is that it's good.
@@ -1373,7 +1373,7 @@ It was cool, but it was in the Field Notes style.
 It was in the Field Notes. I actually said that, ripped off from Field Notes, on the cover,
 
 [00:37:17] Norm:  
-and Field Notes. Saw the video, loved it, and work with us then to make an official flight log, which is now available.
+And Field Notes. Saw the video, loved it, and work with us then to make an official flight log, which is now available.
 
 [00:37:25] Adam:  
 Which is now available, and can I just say what a kind of fantasy camp it was to work with the designers at Field Notes?
@@ -1442,10 +1442,10 @@ Absolutely.
 And if you do pick up the Field Notes flight log and use it, send us photos,
 
 [00:38:30] Adam:  
-please
+Please
 
 [00:38:30] Norm:  
-as well.
+As well.
 
 [00:38:31] Adam:  
 Fill it in.

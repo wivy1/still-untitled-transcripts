@@ -17,7 +17,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:23] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:24] Will:  
 We're back from Comic Con, guys.
@@ -50,7 +50,7 @@ We like it. It's fun.
 Absolutely. And we've talked specifically about how because it's a new field, everyone who flies UAVs is representing the hobby. And there are some. I'm not even going to qualify it. There's some idiots out there who are not representing. Not only To say they are not representing the hobby well is such a freaking understatement. What I'm talking about is recent news reports of wildfires, and then the fire on the LA freeway last week
 
 [00:02:20] Will:  
-actually came from a
+Actually came from a
 
 [00:02:21] Adam:  
 wildfire, which actually came from a wildfire in which firefighting efforts were hampered by unmanned aerial vehicles. And from what I understood from reading the news stories, mostly home-built octo rotors, larger, larger size platforms.
@@ -62,10 +62,10 @@ They didn't say usually they say phantoms if they're saying if it's phantoms.
 Yeah, yeah. But unmanned aerial vehicles filming the wildfires, hampering firefighting efforts. Now I'm going to give them the benefit of the doubt and say maybe you don't realize that filming a wildfire, which I get the reason you want to get high up that it's going to look amazing and the footage will be cool. But you need to know is that when a firefighting helicopter or plane comes through and they see any bogeys in the air, they do not waste any time; they go back home to base. And
 
 [00:03:04] Will:  
-each of those flights is a cost of about $10,000, right? Right,
+Each of those flights is a cost of about $10,000, right? Right,
 
 [00:03:07] Adam:  
-and they're not dropping water.
+And they're not dropping water.
 
 [00:03:07] Will:  
 Yeah,
@@ -116,10 +116,10 @@ That basically they couldn't they had to call off the flame retardant drops beca
 And let's be clear, that quad was was a couple of thousand feet in the air. If not, I think remember I remember it was 4,000 feet. Now,
 
 [00:04:38] Norm:  
-these
+These
 
 [00:04:38] Adam:  
-systems can fly that high, but you need to know that FAA rules restrict amateurs to 400 a 400 foot ceiling.
+Systems can fly that high, but you need to know that FAA rules restrict amateurs to 400 a 400 foot ceiling.
 
 [00:04:38] Will:  
 Yeah.
@@ -158,13 +158,13 @@ Yeah.
 Then there is illusion that they're the responsibilities are lower as well,
 
 [00:05:18] Adam:  
-yeah. And not and they're not. I mean, lives literally lives are at stake here. So cut it the fuck out.
+Yeah. And not and they're not. I mean, lives literally lives are at stake here. So cut it the fuck out.
 
 [00:05:26] Norm:  
 It is an industry that's still figuring itself out, and you know we've championed how great these things can be used for things like video and photos, but in again in the right context in the right situations. I was just at the drone national competitions over the weekend at the California State Fair, and they have to they had to have both representatives from the FAA and the FCC there,
 
 [00:05:26] Adam:  
-yeah,
+Yeah,
 
 [00:05:26] Norm:  
 to make sure they couldn't. I mean, while technically they could, you know, slip on all their transmitters, but they had to make sure because it was the first time they had eight people flying at the same time in essentially like a soccer field.
@@ -188,7 +188,7 @@ So what were the competitions?
 A race and then a freestyle competition,
 
 [00:06:11] Will:  
-like a stunts basically.
+Like a stunts basically.
 
 [00:06:12] Norm:  
 Stunts. Okay.
@@ -248,7 +248,7 @@ And I hate that. I mean, we did it safely. We actually had - I don't know if we 
 Okay,
 
 [00:07:14] Adam:  
-like there was no physical way for it to turn around or to do anything but what we had slated to do.
+Like there was no physical way for it to turn around or to do anything but what we had slated to do.
 
 [00:08:00] Will:  
 That didn't make it into the cut, but it's good.
@@ -284,7 +284,7 @@ You could absolutely, but season five, as Julia kept saying, " Fully operatic." 
 Yeah, I'm glad he got out of the Canada, where wherever it was,
 
 [00:09:22] Adam:  
-the New Hampshire.
+The New Hampshire.
 
 [00:09:22] Norm:  
 Yeah, in the cold, wherever he was. Yes, yes, got out that quickly.
@@ -299,7 +299,7 @@ That's good.
 Yeah,
 
 [00:09:43] Will:  
-that's good. It was good. Good second watch though.
+That's good. It was good. Good second watch though.
 
 [00:09:46] Adam:  
 Oh my god, it's actually so much richer the second time. Okay, you get to see since you know the arcs, what the actors are doing is so amazing. Dean Norris is just incredible as Hank. Anna Gunn, everybody in it, just is just amazing.
@@ -311,13 +311,13 @@ And it seems like the that the way they pulled together the last season, the way
 Yeah. And I’m, sorry,
 
 [00:10:12] Norm:  
-or the episodes, like Rian Johnson's episodes. Every time you see him, he's directing that episode. Like when they're both in that one room the entire time with the fly.
+Or the episodes, like Rian Johnson's episodes. Every time you see him, he's directing that episode. Like when they're both in that one room the entire time with the fly.
 
 [00:10:21] Adam:  
 Yes,
 
 [00:10:22] Will:  
-the capsule episodes.
+The capsule episodes.
 
 [00:10:23] Norm:  
 Yeah. Oh my god, so good.
@@ -365,7 +365,7 @@ Sorry. I
 No no no. It's fine. The Emmy Academy the governing board of the Emmys is I think a little slow to recognize how many different genres of reality television there are. But a couple of years ago, they made a step in the right direction by instead of having just one, in which we're up against Antiques Roadshow, Diners Drives, and
 
 [00:11:22] Will:  
-and Survivor.
+And Survivor.
 
 [00:11:23] Adam:  
 Yeah, yeah. It's like these are all different genres. So now they have unstructured reality, which is shows like Survivor and Amazing Race, and structured reality, which is like MythBusters and Shark Tank.
@@ -461,10 +461,10 @@ Wave at the back of Bill Shatner's head and move right on.
 I shook his hand. I met him. That's the second time I've met Bill. Oh. But
 
 [00:14:01] Will:  
-it means shaving cream
+It means shaving cream
 
 [00:14:02] Adam:  
-and Commander Chris Hadfield.
+And Commander Chris Hadfield.
 
 [00:14:02] Will:  
 Yeah,
@@ -473,7 +473,7 @@ Yeah,
 I mean it's very fun. There are certain times you get to watch very famous people suck the oxygen out of a room. I've met and had spent a little time with Gary Oldman. Now, there's someone who sucks the oxygen out of a room, right? People just Gary Oldman. But taking Hadfield to Comic Con so much fun. The Nerd HQ panel we did, where pretty much everyone on stage, all they wanted to do was talk to Chris, and we had Bobak there. I mean, we had more than one representative,
 
 [00:14:36] Will:  
-space people,
+Space people,
 
 [00:14:36] Adam:  
 Yes, space people. But
@@ -482,19 +482,19 @@ Yes, space people. But
 Oh yeah,
 
 [00:14:39] Adam:  
-he's he had a great time. It was so much fun playing with him there.
+He's he had a great time. It was so much fun playing with him there.
 
 [00:14:43] Will:  
 There was a moment
 
 [00:14:44] Norm:  
-humanity.
+Humanity.
 
 [00:14:44] Adam:  
 Yes,
 
 [00:14:44] Norm:  
-got to see.
+Got to see.
 
 [00:14:46] Will:  
 He is, and he's absolutely the most wonderful man.
@@ -503,7 +503,7 @@ He is, and he's absolutely the most wonderful man.
 I think you and Norm were both kind of like this by the end of the
 
 [00:14:54] Will:  
-weekend.
+Weekend.
 
 [00:14:54] Norm:  
 Oh, and I was for the New Horizons flyby.
@@ -605,7 +605,7 @@ Totally. And look, I when I grew up, there were phenomenal big budget movies tha
 The Matrix,
 
 [00:18:03] Adam:  
-the Matrix. How about that?
+The Matrix. How about that?
 
 [00:18:04] Will:  
 Yeah,
@@ -632,16 +632,16 @@ And the way they feel like they have to earn R, and the same thing happened with
 Uh huh.
 
 [00:18:31] Norm:  
-like that was for shock value for sure,
+Like that was for shock value for sure,
 
 [00:18:31] Adam:  
 Yeah,
 
 [00:18:31] Norm:  
-and because they feel like oh, we earned our R
+And because they feel like oh, we earned our R
 
 [00:19:03] Adam:  
-and.
+And.
 
 [00:19:03] Will:  
 Well, I think it's also to lay the stake in the ground that says, " Hey, we're going to have this kind of movie," so they can't pull back at the last minute.
@@ -662,7 +662,7 @@ $200 million, hundred and fifty film. Yeah, I mean, but the thing that happens i
 Yes.
 
 [00:19:43] Will:  
-and then people have to either be more inventive or use different effects or other
+And then people have to either be more inventive or use different effects or other
 
 [00:19:43] Adam:  
 Yeah, right.
@@ -680,7 +680,7 @@ We watched. We all watched that.
 Yes,
 
 [00:20:03] Will:  
-we were in the room together, Norm. That was very.
+We were in the room together, Norm. That was very.
 
 [00:20:07] Norm:  
 We didn't talk about on this.
@@ -734,7 +734,7 @@ The thing that I took away from the whole thing is that Batman looked at all the
 Yeah,
 
 [00:21:29] Will:  
-and realized that everyone is corruptible, right? So that's why he feels like there has to be an antidote for Superman.
+And realized that everyone is corruptible, right? So that's why he feels like there has to be an antidote for Superman.
 
 [00:21:42] Norm:  
 It's a righteousness.
@@ -755,7 +755,7 @@ Okay, Nolan films.
 Oh, the end of the second film, The Dark Knight. He's like, I must be what Gotham needs. I'll be bad, and that doesn't make any sense to me. So
 
 [00:21:58] Norm:  
-all right, apologetics time.
+All right, apologetics time.
 
 [00:21:59] Adam:  
 I'm. I'm.
@@ -791,7 +791,7 @@ It's a changing, and that was a big complaint that you know Ralph Garman and Kev
 Yeah,
 
 [00:22:39] Norm:  
-and fear is what. Defines his character.
+And fear is what. Defines his character.
 
 [00:22:53] Adam:  
 Yeah, no, it's ridiculous, ridiculous. So I'm worried that Batman v Superman will have a couple. I mean, and even Man of Steel has the. Look, I get the I'm not sure what Batman's running towards in the Batman v Superman film, except I can only imagine it might be the crumbling city that's crumbling as Batman and Superman, General Zod. Sorry, Superman and General Zod are destroying a city with their fist fight.
@@ -827,7 +827,7 @@ And they use that as a plot device.
 I mean, but
 
 [00:23:37] Norm:  
-but and it wasn't obviously not planned ahead of time. Like they didn't make Man of Steel and say, " Oh, this would be a great way to bring Batman into it." No, they said, " Oh, people didn't like that at the end. Maybe let's turn that into a plot point, and this is how we can have Batman in the movie.
+But and it wasn't obviously not planned ahead of time. Like they didn't make Man of Steel and say, " Oh, this would be a great way to bring Batman into it." No, they said, " Oh, people didn't like that at the end. Maybe let's turn that into a plot point, and this is how we can have Batman in the movie.
 
 [00:23:51] Will:  
 " But I mean, this illustrates what Warner Brothers and DC are trying to do with their films. Versus what Marvel's doing with their films, Marvel is making light, kind of fluffy for the most part, light kind of popcorn fare.
@@ -839,7 +839,7 @@ Yeah.
 And DC has said, " Hey, we're going to make dark, gritty movies
 
 [00:24:07] Adam:  
-and darker.
+And darker.
 
 [00:24:07] Will:  
 And it's going to be. There's going to be real, real repercussions for the things that happen in our films.
@@ -887,7 +887,7 @@ I thought it was more of a teaser than a trailer, and I was expecting glimpses o
 Also, can we please stop having like teenagers in short skirts as villains or as Harley Quinn? I mean, that just again, it's another like she
 
 [00:25:22] Will:  
-was. She was
+Was. She was
 
 [00:25:22] Norm:  
 Let's make this cosplay friendly.
@@ -896,10 +896,10 @@ Let's make this cosplay friendly.
 She was a psychiatrist, right? Presumably,
 
 [00:25:26] Adam:  
-presumably,
+Presumably,
 
 [00:25:27] Norm:  
-and there's a scene in the teaser where the Joker scene actually is implied that who he's talking to is her.
+And there's a scene in the teaser where the Joker scene actually is implied that who he's talking to is her.
 
 [00:25:27] Adam:  
 Right.
@@ -923,7 +923,7 @@ I was gonna say usually we do a full video.
 Yes,
 
 [00:26:06] Will:  
-that comes out with the walk, and just the schedule didn't work this year,
+That comes out with the walk, and just the schedule didn't work this year,
 
 [00:26:09] Adam:  
 Right?
@@ -965,7 +965,7 @@ Yeah.
 You know. That oh, it was very, very.
 
 [00:27:59] Norm:  
-insights. It was just fun. I'm glad we included that bit where you're just riding on the way back and just having that chat with him, you know about about spacesuits and
+Insights. It was just fun. I'm glad we included that bit where you're just riding on the way back and just having that chat with him, you know about about spacesuits and
 
 [00:28:07] Adam:  
 And to be clear, to build this suit, Mike and I had to meet up at I think three different parts of America because of our schedules. I saw him when I was coming through his city on tour a couple of times, and then he's actually been here to get costume fittings to make sure the suits fit. Because the 2001 suits are not your loose fitting spacesuits; they're actually quite form fitting, and they had to be built exactly to my specification.
@@ -1040,7 +1040,7 @@ So the other,
 Yeah,
 
 [00:31:54] Will:  
-but the other, but the reason you would want that is if you end up using a thermoelectric cooler, which is the other thing, thousands of people. No,
+But the other, but the reason you would want that is if you end up using a thermoelectric cooler, which is the other thing, thousands of people. No,
 
 [00:32:01] Adam:  
 No, right?
@@ -1064,7 +1064,7 @@ We're talking about the Hall effects for other stuff.
 Yes,
 
 [00:32:08] Will:  
-the Peltier cooler is basically it's two pieces of metal that are welded together somehow, and when you apply a current to it, one side gets hot, one side gets cold.
+The Peltier cooler is basically it's two pieces of metal that are welded together somehow, and when you apply a current to it, one side gets hot, one side gets cold.
 
 [00:32:16] Adam:  
 And I have a Peltier junction. I just didn't get around to trying that out. Running a little radiator system past it,
@@ -1073,7 +1073,7 @@ And I have a Peltier junction. I just didn't get around to trying that out. Runn
 Right? You're gonna have to put like a chill plate or something on it in order for that to work right. But it means you'll be able to do it presumably with a lot less water in the system,
 
 [00:32:30] Adam:  
-and that would be very cool. I'd really like to try that system perhaps next year with the two that I've got.
+And that would be very cool. I'd really like to try that system perhaps next year with the two that I've got.
 
 [00:32:37] Will:  
 We can experiment.
@@ -1085,7 +1085,7 @@ Yes. Oh, one thing I'll say is that you might be familiar with Mike Scott's work
 Okay.
 
 [00:32:49] Adam:  
-over the years. He's had them signed by Keir Dullea and other people from 2001. Again, they're gorgeous work. It was me that convinced him to try the silver suit. So we went back and forth on the different vinyls. That stretchy silver vinyl is so hard to sew.
+Over the years. He's had them signed by Keir Dullea and other people from 2001. Again, they're gorgeous work. It was me that convinced him to try the silver suit. So we went back and forth on the different vinyls. That stretchy silver vinyl is so hard to sew.
 
 [00:33:06] Will:  
 I can only imagine.
@@ -1100,10 +1100,10 @@ Pretty good. So what’s the URL again?
 I know. I made Chris sign my lunchbox. The
 
 [00:33:28] Will:  
-best part. The best part about that was I think I don't even think it's in the video. After we finished and you were going to get changed to go back out, Chris was standing in the other room and he was like he was doing the post spacewalk stuff. for your space suits
+Best part. The best part about that was I think I don't even think it's in the video. After we finished and you were going to get changed to go back out, Chris was standing in the other room and he was like he was doing the post spacewalk stuff. for your space suits
 
 [00:33:41] Adam:  
-dismantling them all back down to the number of parts they had gone in. So using the drills to take back apart the straps. He emptied out the reservoirs for water. He then pulled the suits inside out in this very like oh this is how we do it at NASA
+Dismantling them all back down to the number of parts they had gone in. So using the drills to take back apart the straps. He emptied out the reservoirs for water. He then pulled the suits inside out in this very like oh this is how we do it at NASA
 
 [00:33:58] Will:  
 Right like they were sitting up leaned against the wall. Like they were kind of looked like quadruple amputees,
@@ -1124,10 +1124,10 @@ I wonder. He's been up there long enough. I wonder if he gets to go back.
 I wonder
 
 [00:34:34] Will:  
-because you know there's vision like there's there's degenerative stuff that comes back. Sometimes it doesn't. Well, I don't know if you mean for a couple hours. Yeah, what's what's going to
+Because you know there's vision like there's there's degenerative stuff that comes back. Sometimes it doesn't. Well, I don't know if you mean for a couple hours. Yeah, what's what's going to
 
 [00:34:42] Adam:  
-matter? A couple days, sure.
+Matter? A couple days, sure.
 
 [00:34:44] Will:  
 Take a weekend in space.
@@ -1136,7 +1136,7 @@ Take a weekend in space.
 There's no more. Yeah,
 
 [00:34:46] Will:  
-of all the great losses, what
+Of all the great losses, what
 
 [00:34:48] Norm:  
 Do you think?
@@ -1145,13 +1145,13 @@ Do you think?
 The shuttle,
 
 [00:34:49] Will:  
-the of all the great losses from Arthur Clarke's vision of the 21st century.
+The of all the great losses from Arthur Clarke's vision of the 21st century.
 
 [00:34:54] Adam:  
 Yeah,
 
 [00:34:54] Will:  
-the no space tourism is the only one I'm really disappointed because we have all the rest of it.
+The no space tourism is the only one I'm really disappointed because we have all the rest of it.
 
 [00:34:59] Adam:  
 Well, hopefully we'll have that. Hopefully we'll have that in the next few years.
@@ -1166,7 +1166,7 @@ What do you think Chris's answer would have been to the question you were posed 
 Oh gosh, okay, so yeah, io9, Annalee, and Charlie Jane Anders, Annalee Newitz, and Charlie Jane Anders, two of my favorite writers, were on the red carpet. It was so awesome to run into them, and they had some wonderful questions. But most wonderful of all was Enterprise versus Millennium Falcon. Who would win? And they
 
 [00:35:37] Norm:  
-produced a video where throughout their entire Comic Con experience, they everyone they talked to, every celebrity, asked that question, and they build that into this montage. You can find it on Tested and on their site. And they save you for last.
+Produced a video where throughout their entire Comic Con experience, they everyone they talked to, every celebrity, asked that question, and they build that into this montage. You can find it on Tested and on their site. And they save you for last.
 
 [00:35:51] Adam:  
 They did.
@@ -1199,10 +1199,10 @@ Um.
 So
 
 [00:36:10] Adam:  
-so I I have read extensively on the subject, and I have seen both sides of the argument represented. I think cogent arguments have been made on both sides. Re the physics of they don't call them lasers in Star Wars; they call them
+So I I have read extensively on the subject, and I have seen both sides of the argument represented. I think cogent arguments have been made on both sides. Re the physics of they don't call them lasers in Star Wars; they call them
 
 [00:36:27] Will:  
-turbo lasers.
+Turbo lasers.
 
 [00:36:28] Adam:  
 Turbo lasers, right? Which is maybe something totally different. I get all those arguments.
@@ -1217,7 +1217,7 @@ I get all those arguments. I choose to agree with a recent article on Gizmodo th
 And fast,
 
 [00:36:57] Will:  
-fastest hunk of junk in the galaxy.
+Fastest hunk of junk in the galaxy.
 
 [00:36:59] Adam:  
 It is great. It is wonderful. It is. I look. If you ask me if I could have a magic wand and exist in a world where I could have a spaceship, it's the Falcon. On the extra materials for Firefly, or maybe it's for Serenity. They asked Joss Whedon. Joss Whedon, the origin story. They asked him the origin story for the Firefly universe.
@@ -1232,13 +1232,13 @@ And he said he was watching a documentary about the Civil War, and it got him th
 Nerd
 
 [00:37:32] Adam:  
-on this case.
+On this case.
 
 [00:37:33] Will:  
 I think I mean just the mass advantage that the Enterprise has over the Millennium Falcon. There's no
 
 [00:37:39] Norm:  
-and the fact they have shields.
+And the fact they have shields.
 
 [00:37:41] Will:  
 Right.
@@ -1256,10 +1256,10 @@ Yes.
 The fact that they have transporters Oh yeah. Transport a photon torpedo onto their bridge. They
 
 [00:37:48] Will:  
-transport a little bit of antimatter
+Transport a little bit of antimatter
 
 [00:37:49] Norm:  
-that. They've done that. Yeah. Strategy wise. Yeah.
+That. They've done that. Yeah. Strategy wise. Yeah.
 
 [00:37:52] Adam:  
 There's a million reasons, but. Basically in the Star Wars universe, these are planes with effectively machine guns strapped to them. It's very World War II technology, and it's well known if you watch things like Everything's a Remix that George Lucas borrowed heavily from films about World War II and actual World War II dogfight footage to lay out the cutting sequences of his Tie Fighter X Wing battles in Star Wars.
@@ -1286,10 +1286,10 @@ Oh, I forgot about that specifically.
 Who womanizes? Who who's trying to? He's being chased by two different factions, but he is the most Han Solo like character that
 
 [00:38:47] Adam:  
-has shown up in TNG
+Has shown up in TNG
 
 [00:38:48] Norm:  
-has shown up in Star Star
+Has shown up in Star Star
 
 [00:38:50] Adam:  
 Trek. Well, and so the line I referred to is Worf is like. Telling the captain the security situation, he's like, " Sir, they're firing lasers at us," and it sounds like you know stone tools.
@@ -1298,7 +1298,7 @@ Trek. Well, and so the line I referred to is Worf is like. Telling the captain t
 They're like, they're firing lasers, and Picard's like, " That won't even get past our navigational shield." I guess regulations do call for a yellow alert,
 
 [00:39:11] Adam:  
-right? Well, well, we won't totally diss them. We'll pretend this is somewhat of an emergency.
+Right? Well, well, we won't totally diss them. We'll pretend this is somewhat of an emergency.
 
 [00:39:16] Will:  
 It's the spaceship equivalent of somebody pushing their hand on somebody's forehead while they're swinging at you,
@@ -1322,19 +1322,19 @@ Actually, no, I'll go even further than that because I did an interview at the p
 Yeah,
 
 [00:40:22] Adam:  
-but when the reporter asked me that question, I realized when I thought about it they supply two different satisfactions. They're apples and oranges. What I like about Star Trek is not what I like about Star Wars, and vice versa. What I like about Star Trek is the intellectual exercise, very much like the new Battlestar Galactica. Star Trek is a thinly veiled excuse for some very sophisticated social commentary.
+But when the reporter asked me that question, I realized when I thought about it they supply two different satisfactions. They're apples and oranges. What I like about Star Trek is not what I like about Star Wars, and vice versa. What I like about Star Trek is the intellectual exercise, very much like the new Battlestar Galactica. Star Trek is a thinly veiled excuse for some very sophisticated social commentary.
 
 [00:40:50] Will:  
 Yeah,
 
 [00:40:50] Adam:  
-across the entire span of the television series and the movies,
+Across the entire span of the television series and the movies,
 
 [00:40:54] Norm:  
-as is the tradition of science fiction,
+As is the tradition of science fiction,
 
 [00:40:56] Adam:  
-as is the tradition of science fiction, you are totally right.
+As is the tradition of science fiction, you are totally right.
 
 [00:40:58] Will:  
 It's also an opportunity to show us in a time when we were seeing a lot of dystopian stuff. You know, the Charlton Heston trio trilogy of science fiction movies.
@@ -1346,7 +1346,7 @@ Yeah,
 Gene Roddenberry came out with Star Trek, and it was a utopian vision of the best we could be,
 
 [00:41:10] Adam:  
-the best we could do with technology, right?
+The best we could do with technology, right?
 
 [00:41:12] Will:  
 Right.
@@ -1361,13 +1361,13 @@ Yeah,
 I mean they are rip roaring Saturday morning serial adventure films, and that's what George grew up on, and what love, what he loved. And I think they're amazing at that. So for me, I think of Star Trek as the intellectual satisfaction, and Star Wars as the aesthetic satisfaction. I love the ships better in Star Wars,
 
 [00:41:37] Will:  
-the dirty universe, the
+The dirty universe, the
 
 [00:41:37] Adam:  
-dirty universe. They're built, everything's kludged together. I mean, and having worked on props from both. There was a lot of discussion at ILM. One of the key things we came up with as a descriptor for someone who was a model maker who might be working on one is in Star Trek, it's totally okay to have three identical greeblies next to each other, one, two, three in a row. In Star Wars, you would never do that. In Star Wars, it's one, two, a blank space where one fell off, and then a third one. It's always kludged, every bit of…
+Dirty universe. They're built, everything's kludged together. I mean, and having worked on props from both. There was a lot of discussion at ILM. One of the key things we came up with as a descriptor for someone who was a model maker who might be working on one is in Star Trek, it's totally okay to have three identical greeblies next to each other, one, two, three in a row. In Star Wars, you would never do that. In Star Wars, it's one, two, a blank space where one fell off, and then a third one. It's always kludged, every bit of…
 
 [00:42:10] Will:  
-maintained versus found.
+Maintained versus found.
 
 [00:42:13] Adam:  
 Right, utopian versus modded car culture from the '50s.
@@ -1418,7 +1418,7 @@ The costumes that people wore to the party
 Totally
 
 [00:43:23] Will:  
-brought their R2 units. Like
+Brought their R2 units. Like
 
 [00:43:28] Adam:  
 I never got a chance to spend some up close time with that R2 unit. I was a little sad. It looked much better than mine.
@@ -1454,7 +1454,7 @@ So then we went to Urban Ore over in the East Bay, which is someplace we sent th
 I've been shopping at Urban Ore since 1990,
 
 [00:44:25] Will:  
-and I bought all of the corrugated pipe, all the CPAP pipe, all of the plumbing pipe that they had.
+And I bought all of the corrugated pipe, all the CPAP pipe, all of the plumbing pipe that they had.
 
 [00:44:25] Adam:  
 So great.

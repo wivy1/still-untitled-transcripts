@@ -41,7 +41,7 @@ Okay.
 And first of all if your name isn’t Einstein or Euler, you're pretty much not on that list. I mean,
 
 [00:00:30] Norm:  
-in terms of your contributions to elegant and beautiful formulas.
+In terms of your contributions to elegant and beautiful formulas.
 
 [00:00:33] Adam:  
 Yes, and I'm being I'm exaggerating, but Euler, holy cow, this guy, like everything, everything you can think of in geometry and mathematics, he seems to have already discovered.
@@ -71,7 +71,7 @@ And it has real-world implications.
 Yes,
 
 [00:01:02] Adam:  
-but among them that I found was one that I thought was particularly hilarious and lovely, which is that 0.999999 infinity equals one.
+But among them that I found was one that I thought was particularly hilarious and lovely, which is that 0.999999 infinity equals one.
 
 [00:01:18] Will:  
 Well, because you always have to round up.
@@ -152,7 +152,7 @@ This is a deep science fiction. It's Chinese. It's translated. There is a lot to
 Like you, if you don't, I didn't understand what the implications of the Cultural Revolution were, and this gave me enough to start to know that I should go like first dig into Wikipedia, and now I am probably going to go read some more books. Actually, as a result,
 
 [00:03:01] Adam:  
-and there are some bits in it. Like there's a bit early on where something. I'm not just no spoilers or anything. I'm just talking in the most general terms. When something happens and you're like, how is that possible? And then they explain how it's possible. And I have not been able to stop thinking about that. Yeah,
+And there are some bits in it. Like there's a bit early on where something. I'm not just no spoilers or anything. I'm just talking in the most general terms. When something happens and you're like, how is that possible? And then they explain how it's possible. And I have not been able to stop thinking about that. Yeah,
 
 [00:03:20] Will:  
 Yeah. We live in a world of magic and wonder, Adam.
@@ -173,19 +173,19 @@ That's the 22nd, I believe.
 Yes,
 
 [00:03:38] Will:  
-it's a
+It's a
 
 [00:03:38] Norm:  
-that's right. 23rd or twenty, yeah, 23rd. Yeah,
+That's right. 23rd or twenty, yeah, 23rd. Yeah,
 
 [00:03:41] Will:  
 Liu Cixin, I think is right. I don't know people. Nobody corrected my pronunciation last time, so I assume that was
 
 [00:03:48] Norm:  
-three body problem
+Three body problem
 
 [00:03:49] Will:  
-and it is it's the first in a series. I haven't read the second one. It may go to hell, and the third one comes out this August.
+And it is it's the first in a series. I haven't read the second one. It may go to hell, and the third one comes out this August.
 
 [00:03:54] Adam:  
 This is very exciting to me to discover that it was the first book of a trilogy because as soon as I finished it, I wanted more.
@@ -224,25 +224,25 @@ or been on exactly. So there's China. Like again, completely different experienc
 and even more recently, they went through an entire like they know what the current right war on science like they saw the much amplified and much much worse version of that in the I guess '50s and '60s
 
 [00:05:22] Adam:  
-during the cultural
+During the cultural
 
 [00:05:23] Will:  
-during the cultural revolution and have since come out the other side because they realized down that path lies ruin
+During the cultural revolution and have since come out the other side because they realized down that path lies ruin
 
 [00:05:29] Adam:  
 Right. And, yeah that glimpse is really one of the as far as science fiction is always supposed to give you a glimpse of something that you would have never imagined just China as a subject in this book is a pretty remarkable reality I had I was unfamiliar with
 
 [00:05:46] Norm:  
-you know what's another remarkable reality in science fiction that apparently exists
+You know what's another remarkable reality in science fiction that apparently exists
 
 [00:05:49] Adam:  
-segue segue segue
+Segue segue segue
 
 [00:05:50] Norm:  
 Oh is there a signal signal
 
 [00:05:53] Will:  
-we should really get a light starts flashing when it's time for Norm to segue
+We should really get a light starts flashing when it's time for Norm to segue
 
 [00:05:57] Norm:  
 It's the the sentiment that the Earth is flat, which apparently people still believe.
@@ -260,13 +260,13 @@ Well, but there's people who don't believe that vaccines that believe that vacci
 autism,
 
 [00:06:09] Will:  
-and that chemtrails are controlling us all.
+And that chemtrails are controlling us all.
 
 [00:06:11] Norm:  
 Right? Yes,
 
 [00:06:12] Will:  
-people are crazy.
+People are crazy.
 
 [00:06:12] Adam:  
 Both of those are harder to prove.
@@ -287,7 +287,7 @@ No, I have no idea why this is coming up.
 So Neil deGrasse Tyson got into a public Twitter feud with, I believe, a musician, a rapper,
 
 [00:06:51] Adam:  
-a rapper whose name is
+A rapper whose name is
 
 [00:06:53] Norm:  
 I forget. But
@@ -353,7 +353,7 @@ No I'm I mean association wise, like I'm not going to like demean them based on 
 No,
 
 [00:07:50] Norm:  
-like just on the belief itself. I just want to come to an understanding of what. And so I looked up some maps.
+Like just on the belief itself. I just want to come to an understanding of what. And so I looked up some maps.
 
 [00:08:00] Will:  
 So what's the argument? Yeah, I'm interested.
@@ -365,16 +365,16 @@ Can I see this map?
 And like. And there are pictures like, hey, that's
 
 [00:08:05] Will:  
-if
+If
 
 [00:08:05] Norm:  
-you flatten
+You flatten
 
 [00:08:06] Will:  
-the Earth
+The Earth
 
 [00:08:07] Norm:  
-and you have just a disc, there. That's not a real. There’s no belief system.
+And you have just a disc, there. That's not a real. There’s no belief system.
 
 [00:08:10] Adam:  
 Wait a second. Hold on. Hold on.
@@ -398,7 +398,7 @@ The Earth is flat, but it's bowl shaped.
 But it's bowl shaped and it bulges in a way, which explains for them
 
 [00:08:38] Adam:  
-some of the curvature.
+Some of the curvature.
 
 [00:08:39] Norm:  
 Some of the curvature.
@@ -437,7 +437,7 @@ So yeah, the this escalated to a point where Neil deGrasse Tyson, he has nephew,
 He did. And he finished. This is the one where he finishes by dropping
 
 [00:10:00] Norm:  
-and he drops the mic.
+And he drops the mic.
 
 [00:10:01] Will:  
 It was like a $600 mic, right? It was a really this is the thing I know about this it was a really expensive microphone. I happened to be on blogs. Talking about recent destruction of invaluable or priceless instruments.
@@ -485,13 +485,13 @@ That the 50 to 100 years that we occupy is of special significance in the histor
 I mean, if you look at
 
 [00:11:58] Norm:  
-because the other
+Because the other
 
 [00:11:59] Will:  
-technological pace of growth, sorry, of our people, the fifty to hundred most recent years are almost certainly, except for a few hundred years in the dark ages. The most interesting time to live,
+Technological pace of growth, sorry, of our people, the fifty to hundred most recent years are almost certainly, except for a few hundred years in the dark ages. The most interesting time to live,
 
 [00:12:11] Adam:  
-and if you are on the southern end of the of southern side of the Mediterranean during the quote unquote Dark Ages, things were going really well.
+And if you are on the southern end of the of southern side of the Mediterranean during the quote unquote Dark Ages, things were going really well.
 
 [00:12:17] Will:  
 That's true. Yeah,
@@ -554,7 +554,7 @@ Oh, too many. What is it? Too many secrets.
 But what's the
 
 [00:13:16] Will:  
-word? Cosmodrome. What is it before they figure out the anagram?
+Word? Cosmodrome. What is it before they figure out the anagram?
 
 [00:13:22] Adam:  
 Oh, that it's too many secrets. God, I can't remember.
@@ -593,7 +593,7 @@ But going back to why people believe these things, and it's their need to believ
 I have all the cognitive biases,
 
 [00:14:59] Norm:  
-cognitive biases, and a lot of these fall under cognitive biases, right? And it's tough to step out of that. If you look at the list, there are so many that you can look at and say -
+Cognitive biases, and a lot of these fall under cognitive biases, right? And it's tough to step out of that. If you look at the list, there are so many that you can look at and say -
 
 [00:15:07] Adam:  
 Oh God, I can't read more than 10 of them before I'm so depressed. I have to move on.
@@ -638,7 +638,7 @@ If you want to see a perfect example of this, play a game like Werewolf or The R
 Yeah,
 
 [00:17:10] Will:  
-and I completely fucked up the entire game for everybody playing in the most spectacular way possible.
+And I completely fucked up the entire game for everybody playing in the most spectacular way possible.
 
 [00:17:15] Adam:  
 Oh wow!
@@ -662,7 +662,7 @@ And there's nothing stronger than your own sense of conviction.
 Yeah,
 
 [00:17:35] Norm:  
-and that was the premise.
+And that was the premise.
 
 [00:17:37] Adam:  
 And it shows that when I mean, I know that there's been studies that when you try and can give someone logical arguments against their conviction, it often makes them dig in.
@@ -725,7 +725,7 @@ It is insane.
 And it’s something that I mean, that's when legislation
 
 [00:19:50] Adam:  
-and yeah, I agree.
+And yeah, I agree.
 
 [00:19:51] Will:  
 Which ended up happening.
@@ -821,10 +821,10 @@ Yeah, it's you know it’s like braveheart.
 No,
 
 [00:21:27] Adam:  
-brave fart,
+Brave fart,
 
 [00:21:29] Will:  
-brave fart.
+Brave fart.
 
 [00:21:33] Adam:  
 All right, lead us in, will.

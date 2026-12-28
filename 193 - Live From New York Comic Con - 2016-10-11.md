@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:01:11] John Scalzi:  
-and I'm John.
+And I'm John.
 
 [00:01:13] Adam:  
 We have a special guest. We are, well, first of all, we are on the floor at Jacob Javits Center on the west side of New York City at New York's Comic Con 2016.
@@ -53,7 +53,7 @@ And I couldn't see except from a camera hidden under my leaf hat that I had a mo
 Yeah,
 
 [00:02:19] Adam:  
-what I was doing was I was using a sharpie because I had both my hands free inside the costume.
+What I was doing was I was using a sharpie because I had both my hands free inside the costume.
 
 [00:02:23] John Scalzi:  
 Sure.
@@ -212,7 +212,7 @@ I'm not going to do that.
 No, I don't. Think so,
 
 [00:05:02] Adam:  
-but I actually have a wig of my hair that you could wear. You can cosplay as me.
+But I actually have a wig of my hair that you could wear. You can cosplay as me.
 
 [00:05:06] John Scalzi:  
 That's a thought.
@@ -290,7 +290,7 @@ Well, the other thing that happens at these cons, I'm sure this happens for you 
 Yes,
 
 [00:07:21] Adam:  
-but for a really concentrated amount of time. Like it's not just like we're in, we're out a Vegas thing. It's literally like three days. Everyone's hanging out, and there's lots of dinners. There's lots of
+But for a really concentrated amount of time. Like it's not just like we're in, we're out a Vegas thing. It's literally like three days. Everyone's hanging out, and there's lots of dinners. There's lots of
 
 [00:07:31] John Scalzi:  
 right. Well, and that's the funny thing is, is that I tell people where I live because I live in rural Ohio in a town that has one hundredth of the population of the a number of people who are going to be here this weekend. Right. Right. I mean, it's literally, you know, a traffic jam is three cars behind an Amish buggy sort of town. [unclear reply: Yeah / Right] And people are like, " Don't you ever feel isolated?" Or and I'm like, " No, I go to conventions, and I will see I will see Wil Wheaton more often than I will see my literal next door neighbor."
@@ -344,7 +344,7 @@ Yes, and. And we met, and it was just so great to meet her, and she knew my stuf
 Yeah,
 
 [00:09:30] John Scalzi:  
-that's fabulous,
+That's fabulous,
 
 [00:09:31] Adam:  
 Yeah. So it's always cool when that happens.
@@ -356,13 +356,13 @@ Speaking of your books, we're we did a spoiler cast of your book. I think it's t
 Yeah, yeah,
 
 [00:09:40] Norm:  
-on our podcast.
+On our podcast.
 
 [00:09:41] John Scalzi:  
 Yeah, yeah,
 
 [00:09:41] Norm:  
-loved it. I feel like that book ties into this environment very well.
+Loved it. I feel like that book ties into this environment very well.
 
 [00:09:46] John Scalzi:  
 Yes, it does. Well, I mean, because you know, it does a couple things. It is the book is explicitly about you know the science fiction culture and how it permeates in ways that you don't expect.
@@ -410,7 +410,7 @@ Well, and that was why for me it was fun to write. I mean, the thing about Redsh
 Right, right.
 
 [00:10:52] John Scalzi:  
-and we all get that - that's a five-minute joke. But you know, the thing about it is, and I think this is a testament to my nerddom, is you want to go deeper than that. It's like, well, why has it been this way? Why, you know, how would this affect people if they found out? You know, how would they try to solve that problem? Because everybody has been that person who, whether or not it's been like you're in a group of friends and you are the last friend picked, almost sort of thing. It's like, all right, you can come along too. Right.
+And we all get that - that's a five-minute joke. But you know, the thing about it is, and I think this is a testament to my nerddom, is you want to go deeper than that. It's like, well, why has it been this way? Why, you know, how would this affect people if they found out? You know, how would they try to solve that problem? Because everybody has been that person who, whether or not it's been like you're in a group of friends and you are the last friend picked, almost sort of thing. It's like, all right, you can come along too. Right.
 
 [00:11:38] Adam:  
 That was all of my grade school experience.
@@ -491,7 +491,7 @@ Because that's not easy to do. Well, you're a maker, you know how it is.
 I do, so.
 
 [00:13:39] Norm:  
-and you're wearing a shirt inspired by Stranger Things, and we just saw before we started this,
+And you're wearing a shirt inspired by Stranger Things, and we just saw before we started this,
 
 [00:13:43] Adam:  
 We saw great Stranger Things cosplay.
@@ -680,7 +680,7 @@ You paint yourself into a corner, and then suddenly,
 [unclear speaker/wording: Adam “good”; John “luck getting out of that” / John “And you just get out of that”]. Yeah,
 
 [00:18:04] Adam:  
-that's great.
+That's great.
 
 [00:18:05] John Scalzi:  
 But that's the whole thing is and the fan appreciation of the guy running around with an ice cream maker is exactly that. The fact that Star Wars Rebels exists and has Wedge in it.
@@ -710,7 +710,7 @@ And as people interested in esoterica and collecting information and stuff, we'r
 Right, right, right,
 
 [00:19:01] Adam:  
-and that's what this is all about.
+And that's what this is all about.
 
 [00:19:02] John Scalzi:  
 Right,
@@ -725,7 +725,7 @@ The books and the TVs are just tiny windows into worlds that exist in there
 Yeah.
 
 [00:19:05] Norm:  
-and in here. Right.
+And in here. Right.
 
 [00:19:13] John Scalzi:  
 Well, that's the whole thing about. There was a. It's almost 10 years now, but there was a real argument in science fiction circles about fanfic and whether it was gross appropriation or if it was positive. And my feeling was and always has been, if you have people making fanfic of your worlds, go ahead and buy that Mercedes because they are so invested in what you're doing that they literally can't wait for you. They're going to go on ahead and they're going to build up. And you may not necessarily follow where they go, but the point is they are thinking about the worlds that you built. That they are completists, they are.
@@ -746,7 +746,7 @@ Sure. Well, I mean, it is. It is easy, especially if you do a lot of conventions
 Yeah.
 
 [00:22:03] John Scalzi:  
-that that moment is a good moment for them. And when you make it a good moment for them, it becomes a good moment for you.
+That that moment is a good moment for them. And when you make it a good moment for them, it becomes a good moment for you.
 
 [00:22:08] Norm:  
 Yeah, immortality. That's how it happens.

@@ -29,7 +29,7 @@ It's another month of trips.
 It is
 
 [00:01:15] Will:  
-you. When you quit MythBusters,
+You. When you quit MythBusters,
 
 [00:01:21] Adam:  
 Yeah,
@@ -104,7 +104,7 @@ looking at colleges with my son and having some meetings.
 New York
 
 [00:03:16] Adam:  
-and New York in the first week in October is literally like the greatest place on earth.
+And New York in the first week in October is literally like the greatest place on earth.
 
 [00:03:22] Will:  
 So I was there the weekend before you guys were there for New York Comic Con for Maker Faire.
@@ -113,13 +113,13 @@ So I was there the weekend before you guys were there for New York Comic Con for
 Yes,
 
 [00:03:26] Will:  
-and it was rainy and crappy,
+And it was rainy and crappy,
 
 [00:03:29] Norm:  
 Sorry.
 
 [00:03:29] Will:  
-but still really good. Like it was wet and you know, it wasn't springtime in New York, which is the best New York.
+But still really good. Like it was wet and you know, it wasn't springtime in New York, which is the best New York.
 
 [00:03:37] Adam:  
 Well, no, I see. New York has these two periods, and it's in April and it's in October, and those two seasons, if you will New York is like it's this perfect temperature. Everyone, I mean, I just I love New York. I lived there, I grew up there. I and going back there in October and taking my kid and his girlfriend. Was just thrilling to watch them become intoxicated with Manhattan,
@@ -164,7 +164,7 @@ Yes.
 Just like with
 
 [00:04:45] Will:  
-in JFK
+In JFK
 
 [00:04:45] Norm:  
 In or in the
@@ -197,7 +197,7 @@ Thank you, Ross Mill. Well, we were really tired. Ross Miller from The Verge let
 Very nice.
 
 [00:05:30] Will:  
-in his apartment, which was tiny, and we filled it, and it was up like six flights of stairs. So it was a very New York experience for us.
+In his apartment, which was tiny, and we filled it, and it was up like six flights of stairs. So it was a very New York experience for us.
 
 [00:05:36] Adam:  
 So New York was amazing, and the whole trip was amazing. I mean, we got a ton of great material for Tested, which will be going up in the next few weeks.
@@ -263,7 +263,7 @@ And that was a very visceral reaction that you had, and also as a performer, and
 Yes.
 
 [00:07:31] Norm:  
-and there's some tangible aspect to those characters.
+And there's some tangible aspect to those characters.
 
 [00:07:34] Adam:  
 It really does, and I wanted what I want to do with Totoro is over various cons, I would like to deepen the experience of the costuming. So I think I want to add a sound system, so I can make Totoro sounds that have a real rumbling bass. Actually, Jeremy's coming by today to talk to me about this. I want some smaller Totoros behind me, like following me.
@@ -275,7 +275,7 @@ I mean, that should be easy to do.
 Right? I want to put in some other functionality that I won't talk about just yet because it’ll be a surprise. But like the idea is just continuing to, again, sometimes you dress up because you want an experience for yourself of what it's like to be a superhero, and I totally get that. And the Miyazaki characters is kind of like it's more like I'm dressing up to give other people the experience of what it's like to look up and there's Totoro
 
 [00:08:25] Norm:  
-and be in that world
+And be in that world
 
 [00:08:26] Adam:  
 and be in that world and let's just be there together. And I was doing a dance and I had no idea how it looked, but when I saw the tapes, I was like, oh, the dance looks great.
@@ -296,7 +296,7 @@ So a question is, does that experience also work outside of conventions?
 Well,
 
 [00:08:53] Norm:  
-like, would the reactions be as visceral on the street?
+Like, would the reactions be as visceral on the street?
 
 [00:08:57] Adam:  
 I don't know.
@@ -374,7 +374,7 @@ It was at the White House. So this was the last major South Lawn event of the Ob
 Wow,
 
 [00:11:28] Adam:  
-it was totally inspiring.
+It was totally inspiring.
 
 [00:11:31] Norm:  
 I mean, obviously a play on South by Southwest. So thematically, was it kind of that festival atmosphere, music and culture,
@@ -446,13 +446,13 @@ And she came up with a simple yet complicated way to build this sign that she ma
 Right, and she also has a project called We the Builders, which I want to give a shout out to. It's a 3D printing project where she designs and sculpts a model, and then they get people from all over the country to contribute a chunk of it to make it into a statue, 3D printed chunk. So this year it's Rosie the Riveter as the beautiful sculpture, and
 
 [00:16:23] Will:  
-and they're large scale, like her large, large scale, big
+And they're large scale, like her large, large scale, big
 
 [00:16:25] Norm:  
-scale,
+Scale,
 
 [00:16:26] Will:  
-thousands of people contribute.
+Thousands of people contribute.
 
 [00:16:27] Norm:  
 Right, right, and then everyone prints different colors, becomes this mosaic of 3D printing, and we're going to get Sean and Simone to work together to contribute a piece to it.
@@ -473,7 +473,7 @@ The other funny thing about Jen is that she and I have almost both of us were sh
 Really,
 
 [00:16:49] Adam:  
-like we have an almost identical drawing style. So as we were before the you know in advance of this, because this all came together very quickly. Like we were first talking about the sign maybe 25 days before the event, and Like she was cutting the pieces three days before the event, so there was lots of back and forth of me taking drawing in my notebook and sending her a screen grab of it, and she's doing the same thing. And I saw her drawing, and I was like, " Did I don't remember drawing that? It's oh, it's not my drawing." And she had had the exact same experience.
+Like we have an almost identical drawing style. So as we were before the you know in advance of this, because this all came together very quickly. Like we were first talking about the sign maybe 25 days before the event, and Like she was cutting the pieces three days before the event, so there was lots of back and forth of me taking drawing in my notebook and sending her a screen grab of it, and she's doing the same thing. And I saw her drawing, and I was like, " Did I don't remember drawing that? It's oh, it's not my drawing." And she had had the exact same experience.
 
 [00:17:20] Will:  
 Oh, that's funny.
@@ -503,13 +503,13 @@ Well, one of when I was at Maker Faire, I hung out at the Glowforge booth for a 
 Yeah.
 
 [00:18:31] Will:  
-like central library, but they were talking about adding makerspaces to the library because one of the challenges of being a librarian in a world where you can just go to Amazon and buy whatever book you want
+Like central library, but they were talking about adding makerspaces to the library because one of the challenges of being a librarian in a world where you can just go to Amazon and buy whatever book you want
 
 [00:18:40] Adam:  
 Right.
 
 [00:18:40] Will:  
-and have it instantly is that libraries are a little bit less relevant now.
+And have it instantly is that libraries are a little bit less relevant now.
 
 [00:18:44] Adam:  
 They seem a little bit less relevant.
@@ -572,7 +572,7 @@ But it was small, and she would take us to the main one downtown once a week, ba
 Just great,
 
 [00:19:53] Will:  
-and we had 45 minutes to get as many books as we could get the librarians to give us.
+And we had 45 minutes to get as many books as we could get the librarians to give us.
 
 [00:19:57] Norm:  
 Maybe it's retired that idea of. Needs to be quiet in the library for the local branches and reassign the quiet areas to.
@@ -614,7 +614,7 @@ So let's see. But is there anything I am missing? Comic Con was incredible. I am
 I was in
 
 [00:21:05] Adam:  
-at the con.
+At the con.
 
 [00:21:05] Norm:  
 Two hour ride to the airport.
@@ -641,7 +641,7 @@ Oh, I've done that.
 I jumped and rolled
 
 [00:21:25] Adam:  
-because it was. I had people showing up at my room for dinner, and these guys ended up taking a wrong turn and ended up in Hoboken.
+Because it was. I had people showing up at my room for dinner, and these guys ended up taking a wrong turn and ended up in Hoboken.
 
 [00:21:32] Will:  
 Oh man, I don't think that's good.
@@ -653,7 +653,7 @@ And so we, Ty and Daniel and some other really close friends, [unclear: um / Ann
 Nice.
 
 [00:21:44] Adam:  
-a good portion of the evening.
+A good portion of the evening.
 
 [00:21:45] Will:  
 Cool.
@@ -689,7 +689,7 @@ So it's basically the train station where the trains come in from New Jersey and
 Sure,
 
 [00:22:20] Will:  
-and it's right under the it's in the same one World Trade one World Trade Center, and it is the most gorgeous piece of modern architecture that I have ever seen in person.
+And it's right under the it's in the same one World Trade one World Trade Center, and it is the most gorgeous piece of modern architecture that I have ever seen in person.
 
 [00:22:32] Norm:  
 What? How big is it?
@@ -764,13 +764,13 @@ Oh god, it sounds amazing!
 It's it is. It is
 
 [00:24:59] Norm:  
-for that to be your daily commute.
+For that to be your daily commute.
 
 [00:25:01] Unknown speaker:  
 Yeah. That's not bad.
 
 [00:25:02] Norm:  
-to live in the future.
+To live in the future.
 
 [00:25:03] Adam:  
 Well, I mean, When I was when I lived for a portion of my time in New York, Grand Central was part of my daily commute.
@@ -779,7 +779,7 @@ Well, I mean, When I was when I lived for a portion of my time in New York, Gran
 Oh man,
 
 [00:25:10] Adam:  
-again, one of the loveliest buildings in the world.
+Again, one of the loveliest buildings in the world.
 
 [00:25:12] Will:  
 So I stayed in the Hyatt in Grand Central this time.
@@ -803,7 +803,7 @@ My dad just said it was the most beautiful building. It's such a shame that it w
 But yeah, so it's it was a lovely visit. It's
 
 [00:25:52] Adam:  
-that's awesome.
+That's awesome.
 
 [00:25:53] Will:  
 Yeah.
@@ -917,7 +917,7 @@ And one last shout out. Last week, I was down in L. A. and I visited Prop Store,
 Really,
 
 [00:28:29] Norm:  
-full size top torso of Cain.
+Full size top torso of Cain.
 
 [00:28:32] Will:  
 The one that I put my arm in? Oh yeah. Oh wow.
@@ -947,7 +947,7 @@ I was me using my sting for orcs, just in case
 For the audio listeners
 
 [00:29:31] Adam:  
-who are just listening to the audio were wondering why that sound showed up.
+Who are just listening to the audio were wondering why that sound showed up.
 
 [00:29:35] Will:  
 Yeah, so we have we announced what?

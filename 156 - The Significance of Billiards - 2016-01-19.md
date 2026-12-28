@@ -14,7 +14,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:11] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:12] Adam:  
 Hey, good morning.
@@ -38,7 +38,7 @@ I am out on the road, even though in this incarnation it is the past, and I have
 So we've talked about Thanksgiving a lot. I think
 
 [00:00:28] Adam:  
-over the years.
+Over the years.
 
 [00:00:29] Will:  
 Yeah, over the years, it's one of my favorite holidays. I'm going to go back to the Julia Child's turkey. People have already been asking on Twitter. The deconstructed, reconstructed from America's Test Kitchen.
@@ -74,7 +74,7 @@ Yes, yes.
 When I was talking to Chris Kimball in Boston earlier this year,
 
 [00:01:24] Adam:  
-which is a sentence I love.
+Which is a sentence I love.
 
 [00:01:25] Will:  
 It was one of my favorite sentences to say. It turns out he said that they have a whole file of complaint letters that start with, " I I I tried your recipe, but it didn't turn out the way I wanted it to." After I substituted, and then dot dot dot. So it's like we didn't follow your recipe, but we didn't like the way it worked out.
@@ -86,10 +86,10 @@ Right, and somehow it's your fault.
 Yeah,
 
 [00:01:50] Adam:  
-and somehow
+And somehow
 
 [00:01:50] Will:  
-it's a lovely glove.
+It's a lovely glove.
 
 [00:01:51] Adam:  
 Isn't that amazing?
@@ -128,10 +128,10 @@ And I have much to be thankful for about Canada. By the way, can I? Can we talk 
 Yeah,
 
 [00:02:17] Adam:  
-like
+Like
 
 [00:02:19] Will:  
-he dressed up for Halloween.
+He dressed up for Halloween.
 
 [00:02:20] Adam:  
 Did he really?
@@ -146,7 +146,7 @@ He is awesome. I actually have met him a couple of years ago. We had dinner toge
 That was the emoticon shrug. In case you missed it,
 
 [00:02:56] Adam:  
-and then he appoints a science minister. And I don't know if you've been paying attention to what Stephen Harper has been doing in Canada for the past 10 years, but he's been doing things like eliminating the census. And stopping Canadian scientists from being able to publish their work without prior permission.
+And then he appoints a science minister. And I don't know if you've been paying attention to what Stephen Harper has been doing in Canada for the past 10 years, but he's been doing things like eliminating the census. And stopping Canadian scientists from being able to publish their work without prior permission.
 
 [00:03:12] Will:  
 Well, it's the same things that we have like having somebody who believes that the Earth was created 4,000 years ago.
@@ -236,10 +236,10 @@ George Clooney in Up in the Air. Yeah.
 Yeah,
 
 [00:05:28] Unknown speaker:  
-remember
+Remember
 
 [00:05:28] Will:  
-he gets back to sales guys.
+He gets back to sales guys.
 
 [00:05:29] Adam:  
 Yeah,
@@ -296,7 +296,7 @@ We've done a lot of videos on the pool table.
 Yeah,
 
 [00:07:06] Will:  
-like laying out props,
+Like laying out props,
 
 [00:07:07] Adam:  
 and it's a gold gold felt. Pool table that I've had for several years. We had it. re... I had it recovered a couple of years back, and normally it is covered with shit all the time. But for the last few weeks, it has been open, and that is a specific reason because I've been playing a lot of pool with my kids.
@@ -311,7 +311,7 @@ yeah full regulation size.
 The room, and the amount. The appropriate amount of because the problem everybody has they buy a pool table and they're like oh man this is a lot bigger than I thought it was
 
 [00:07:38] Adam:  
-for the pool table. That room needs to be like six feet all the way around minimum. Plus, you have, plus you want to be able to have people sit in chairs without interrupting the space. So a genuine pool room can be like 20 by 25 feet.
+For the pool table. That room needs to be like six feet all the way around minimum. Plus, you have, plus you want to be able to have people sit in chairs without interrupting the space. So a genuine pool room can be like 20 by 25 feet.
 
 [00:07:52] Will:  
 It gets really big really quickly.
@@ -416,7 +416,7 @@ I grew up in a very idyllic old Thomas Kinkade kind of.
 Yeah, this is very
 
 [00:11:07] Adam:  
-wide streets, a block from the Hudson River. It was gorgeous, and the house was built with a billiard room in its basement,
+Wide streets, a block from the Hudson River. It was gorgeous, and the house was built with a billiard room in its basement,
 
 [00:11:15] Norm:  
 That’s convenient. of which you still have one of the balls.
@@ -449,10 +449,10 @@ wonderful artist. The story's better if he's Irish.
 Randy, friend of my dad's, we're playing pool, and I am playing terribly. And he turns to me and says, " It's not really a game, is it?" And I thought, " Fuck you!" And so I don't know for some reason I started practicing,
 
 [00:12:33] Norm:  
-nice
+Nice
 
 [00:12:33] Adam:  
-and.
+And.
 
 [00:12:35] Will:  
 And you actually started practicing shots, not just hitting the balls around.
@@ -461,7 +461,7 @@ And you actually started practicing shots, not just hitting the balls around.
 I started running through practice drills, and in fact, until I so I then played. I think I was 17 when that happened, so that would have been 1984. I played. I started playing and then played probably between one and two hours a day through 1990 when I moved out here to San Francisco. And by the by, the end, I was a I was in really, really good shape. I was going, I was going to New York. I was living in New York, so I was going between Society Billiards and Chelsea Billiards every single day. I had friends at both. I would sit and hang out with the hustlers and watch them play one pocket and one arm pool and crazy nine ball variants
 
 [00:13:16] Unknown speaker:  
-and trick shots,
+And trick shots,
 
 [00:13:18] Will:  
 Yeah, 15 ball,
@@ -506,13 +506,13 @@ But the thing about it is, so I, for a while when I was in Tennessee before I mo
 Yeah,
 
 [00:15:17] Will:  
-and then almost got in trouble, right? Because I got in and I played a couple of games and I was real real bad, and then it kind of the switch flipped back on, and I was like, okay, I can do this again, and the dude thought I was hustling him,
+And then almost got in trouble, right? Because I got in and I played a couple of games and I was real real bad, and then it kind of the switch flipped back on, and I was like, okay, I can do this again, and the dude thought I was hustling him,
 
 [00:15:29] Adam:  
 Yeah,
 
 [00:15:30] Will:  
-and like I almost took a beating in the parking lot at the pool hall.
+And like I almost took a beating in the parking lot at the pool hall.
 
 [00:15:32] Adam:  
 I got offered many fights when I was a good pool player because I would go to I could go to a bar. I remember in the early '90s going to the Albion and holding the table all night long against the locals, and they would get pissy about it after a while.
@@ -572,7 +572,7 @@ It's Street Fighter. It's Street Fighter at the arcade.
 Yeah, Street Fighter
 
 [00:17:33] Adam:  
-at the arcade.
+At the arcade.
 
 [00:17:34] Norm:  
 Yeah, I think that's what it is.
@@ -761,7 +761,7 @@ My one more thing. It's a funny story. I was sitting in a bar playing pool, and 
 I have one more story, which is many of my best nights at pool had been when I lost, but so spectacularly that I got the respect of the room,
 
 [00:27:13] Will:  
-like a theatrical failing.
+Like a theatrical failing.
 
 [00:27:15] Adam:  
 Theatrical failing. I had one in which in a game of eight ball in a nightclub I cleared the entire table, including spotting a pair of balls per... touching but perpendicular to the pocket, and did a two bank kick shot to sink one in the corner, and the crowd went bananas. That I called what looked like a ball wedged into the middle of a stack right into the corner, and then through literally no fault of my own scratched on the eight ball. I mean, it was one of those no one could have seen it, but the rest of the night as I walked up to the table, people would clear. For me, and there was one night. There was this bar in New York called MK. Back in the mid '80s, it was the place, and they had a top room full of glass fronted cabinets filled with bones, which is an early inspiration for this room. And they had this big gold pool table in the middle of the room, and you put quarters up to play. And I used to go there alone. I had a friend who got me on the list of the nightclub a lot, and I would go and play alone. I was a weird kid, but one night I'm playing, and I’m on the eight ball. And the eight ball is right in front of a corner, and I'm just about to sink it for the game when the guy I'm playing says, " No, no, no, no, no, no, we're playing last pocket." And last pocket is a variant of eight ball, which means that your eight ball has to go into the pocket that the that you sunk your last ball in. It just so happens that the last ball I'd sunk was in the opposite corner pocket, and the eight ball I'll remind you is nearly wedged into the corner pocket. And he goes last pocket, and I'm like. Fuck you, last pocket. He's like, no, last pocket, and the rest of the crowd's like, yeah, last pocket. And I'm like, you are all. I can tell you don't want me here. And I did a kick shot banking off the horn of the corner with the cue ball.
@@ -773,10 +773,10 @@ Okay.
 Hit the other side of the ball and brought it all the way across the table. Into
 
 [00:29:14] Will:  
-diagonally
+Diagonally
 
 [00:29:14] Adam:  
-diagonal.
+Diagonal.
 
 [00:29:16] Will:  
 Oh wow!

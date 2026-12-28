@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:42] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:43] Will:  
 This chair is very uncomfortable, Adam.
@@ -26,7 +26,7 @@ It's for people that are about three inches shorter than me.
 There, yeah they really are. Like, I think there's height requirements in the in flying fighter jets. What are the
 
 [00:00:58] Norm:  
-buckles on that like? The seat belt buckles.
+Buckles on that like? The seat belt buckles.
 
 [00:01:01] Will:  
 It's a five-point, right?
@@ -50,7 +50,7 @@ It's purely cost savings.
 It is
 
 [00:01:17] Norm:  
-purely cost savings..
+Purely cost savings..
 
 [00:01:19] Adam:  
 You mean just because it's still so cheap to make that?
@@ -59,13 +59,13 @@ You mean just because it's still so cheap to make that?
 That type of buckle, as opposed, and we could have much better buckles, but
 
 [00:01:28] Adam:  
-what would make them better? Like I don't have any problem with airplane buckles.
+What would make them better? Like I don't have any problem with airplane buckles.
 
 [00:01:31] Norm:  
 Well, you think about what we have in cars, right? The cars are the buttons, and
 
 [00:01:34] Will:  
-those used to be in cars though. That's why old timey cars had buckles, right?
+Those used to be in cars though. That's why old timey cars had buckles, right?
 
 [00:01:38] Norm:  
 Right. They put the belt in and snap the hinge over.
@@ -125,10 +125,10 @@ It's one of those like you've made a modification that I don't think is necessar
 Yeah,
 
 [00:02:53] Adam:  
-perhaps mechanically there is a safety difference. In terms of the polarity and where that one is facing, and the amount of force that goes upon the female,
+Perhaps mechanically there is a safety difference. In terms of the polarity and where that one is facing, and the amount of force that goes upon the female,
 
 [00:03:03] Norm:  
-so why can't they be bidirectional? Why can't this is the USB A problem? for cars.
+So why can't they be bidirectional? Why can't this is the USB A problem? for cars.
 
 [00:03:08] Will:  
 So it's a car seat thing?
@@ -137,31 +137,31 @@ So it's a car seat thing?
 Yeah, but it's plausibly a it's probably a regulation issue and a cost issue,
 
 [00:03:14] Will:  
-probably because the shoulder needs to be attached to the same
+Probably because the shoulder needs to be attached to the same
 
 [00:03:19] Adam:  
 Yep.
 
 [00:03:19] Will:  
-physical seat as the thing.
+Physical seat as the thing.
 
 [00:03:22] Adam:  
 It could be something like that.
 
 [00:03:22] Will:  
-and with those split back seats, then I don't know. That's a guess.
+And with those split back seats, then I don't know. That's a guess.
 
 [00:03:26] Adam:  
 But
 
 [00:03:26] Will:  
-my favorite part about that Atlas Obscura article, though, was a problem that I literally hit six years ago now because we first started tested. I wanted to find the person who designed airline seats.
+My favorite part about that Atlas Obscura article, though, was a problem that I literally hit six years ago now because we first started tested. I wanted to find the person who designed airline seats.
 
 [00:03:37] Adam:  
 Oh yeah,
 
 [00:03:38] Will:  
-because clearly, like that was done in like 1963, and then nobody's ever touched it because the FAA approves, everybody's cool with it. Nobody would talk about it.
+Because clearly, like that was done in like 1963, and then nobody's ever touched it because the FAA approves, everybody's cool with it. Nobody would talk about it.
 
 [00:03:48] Adam:  
 Really?
@@ -173,7 +173,7 @@ If you call Boeing? I called Boeing's press office and was like, " Hey, I want t
 Wow,
 
 [00:03:55] Will:  
-who's the subcontractor who makes airplane seats?" Yeah?
+Who's the subcontractor who makes airplane seats?" Yeah?
 
 [00:03:59] Norm:  
 Well, they the place to go would be a convention because there are international conventions for airplane manufacturers and the subcontractors. It's like a CES, yeah, for those parts.
@@ -191,22 +191,22 @@ Yeah, the new first class bed seats.
 Exactly. It's all for the first class. It's where the money
 
 [00:04:18] Adam:  
-can be spent, and
+Can be spent, and
 
 [00:04:19] Will:  
-then there's
+Then there's
 
 [00:04:19] Adam:  
 Greenhouse in it and massage and puppies.
 
 [00:04:20] Will:  
-down in the basement by the parking garage entrance. There's like a 10 by 10 booth with one of the airline seats, the standard coach seats.
+Down in the basement by the parking garage entrance. There's like a 10 by 10 booth with one of the airline seats, the standard coach seats.
 
 [00:04:27] Norm:  
 You know, I love.
 
 [00:04:28] Will:  
-good luck, mother.
+Good luck, mother.
 
 [00:04:29] Norm:  
 And related to that, I mean, in the article they explain as we all know, the seatbelt on the airplane is not gonna. It's really not for crashes
@@ -272,7 +272,7 @@ First thing you got to go to passengershaming dot com and see pictures from flig
 I'm happy to shame
 
 [00:06:20] Adam:  
-of the like inch long, uncut, filthy toenails of people who shove them into the window.
+Of the like inch long, uncut, filthy toenails of people who shove them into the window.
 
 [00:06:26] Norm:  
 Whoa, whoa, whoa!
@@ -281,7 +281,7 @@ Whoa, whoa, whoa!
 Yeah,
 
 [00:06:27] Norm:  
-socks are on, shoes are off. Look, and they're new socks.
+Socks are on, shoes are off. Look, and they're new socks.
 
 [00:06:31] Adam:  
 Yeah, I've sat next to too many smelly people to take my shoes off under any circumstances.
@@ -347,7 +347,7 @@ Welcome to the web.
 So here's the thing: don't test this by harassing your flight attendants. Please,
 
 [00:07:37] Adam:  
-please, yeah, their jobs are awful.
+Please, yeah, their jobs are awful.
 
 [00:07:40] Will:  
 Yeah, it's a hard job.
@@ -359,22 +359,22 @@ Yes, yes, there is a difficult job. I have found that flight attendants get very
 Yeah,
 
 [00:07:57] Adam:  
-it's just like a mostly a policy with me of like, why would I waste one of the meals of my life on an airplane?
+It's just like a mostly a policy with me of like, why would I waste one of the meals of my life on an airplane?
 
 [00:08:04] Will:  
 Yeah,
 
 [00:08:05] Adam:  
-that's just the way that I think.
+That's just the way that I think.
 
 [00:08:07] Will:  
 That's from a Hannibal book,
 
 [00:08:08] Adam:  
-but really,
+But really,
 
 [00:08:09] Will:  
-yeah, he literally. It's not. It's not. It's not Anthony Hopkins, but yeah, like in your head, it's Anthony Hopkins, and he's in there. He's like talking to a 10-year-old sitting next to him on the airplane.
+Yeah, he literally. It's not. It's not. It's not Anthony Hopkins, but yeah, like in your head, it's Anthony Hopkins, and he's in there. He's like talking to a 10-year-old sitting next to him on the airplane.
 
 [00:08:18] Norm:  
 I kind of like the equality of it all.
@@ -389,7 +389,7 @@ Yeah, no, no, no, no. But they look very confused. A shout out to the incredible
 Okay,
 
 [00:08:29] Adam:  
-gracefully took me to and from my trip down under. I flew into New Zealand. I flew out of Australia, but back via New Zealand Air, and I love those crews. They are just the sunniest, the most awesome, and I mean, I think I extolled their virtues last week.
+Gracefully took me to and from my trip down under. I flew into New Zealand. I flew out of Australia, but back via New Zealand Air, and I love those crews. They are just the sunniest, the most awesome, and I mean, I think I extolled their virtues last week.
 
 [00:08:44] Will:  
 This is not a paid product placement. FTC.
@@ -401,13 +401,13 @@ Not even a little bit.
 Straight out, straight up
 
 [00:08:48] Adam:  
-endorsement, straight up love for
+Endorsement, straight up love for
 
 [00:08:50] Will:  
-very, very
+Very, very
 
 [00:08:51] Adam:  
-good NZ and their airlines.
+Good NZ and their airlines.
 
 [00:08:52] Norm:  
 You talk about cars. You talk about planes. I want to talk about trains.
@@ -422,7 +422,7 @@ I took a train ride this past weekend.
 Oh,
 
 [00:08:59] Norm:  
-for the hell of it.
+For the hell of it.
 
 [00:09:01] Adam:  
 Where did you go?
@@ -446,7 +446,7 @@ No, well, it is. It is 12 hours from Emeryville, which is right by Oakland,
 Yeah.
 
 [00:09:17] Norm:  
-a few blocks away from Pixar. 12 hours from that to Los Angeles Union Station, and then we flew back next morning.
+A few blocks away from Pixar. 12 hours from that to Los Angeles Union Station, and then we flew back next morning.
 
 [00:09:25] Will:  
 Why did it take so? Did you stop at every town?
@@ -476,7 +476,7 @@ No, okay,
 Okay,
 
 [00:09:35] Norm:  
-and I don't know if there. I don't believe there is.
+And I don't know if there. I don't believe there is.
 
 [00:09:37] Adam:  
 Is it a lovely ride?
@@ -494,7 +494,7 @@ And Boing Boing actually had a really wonderful article in 2014. They retired on
 Right,
 
 [00:10:15] Norm:  
-which was the flagship standout car in the Coast Starlight.
+Which was the flagship standout car in the Coast Starlight.
 
 [00:10:19] Adam:  
 Viewing observation deck or anything? like that?
@@ -506,7 +506,7 @@ I'll show you some photos. I'll actually post some. It has the it is like the eq
 Yeah.
 
 [00:10:31] Norm:  
-and also the observation cars. And the observation cars on most modern Amtrak's are two rows of bucket seats, plastic bucket seats, all facing diagonally outward.
+And also the observation cars. And the observation cars on most modern Amtrak's are two rows of bucket seats, plastic bucket seats, all facing diagonally outward.
 
 [00:10:41] Adam:  
 Yeah.
@@ -518,13 +518,13 @@ So you get your view,
 They're really awesome,
 
 [00:10:43] Norm:  
-right? Which is great if you want to if you are going through the California Zephyr.
+Right? Which is great if you want to if you are going through the California Zephyr.
 
 [00:10:48] Adam:  
 Exactly. I've taken that. Hope to take it again this summer. Actually,
 
 [00:10:51] Norm:  
-so the Parlor car, the Pacific Parlor car on the Amtrak, is not that it is an observation car, but it's all wood and benches and parlor tables and a bar, and downstairs there's a little movie theater room.
+So the Parlor car, the Pacific Parlor car on the Amtrak, is not that it is an observation car, but it's all wood and benches and parlor tables and a bar, and downstairs there's a little movie theater room.
 
 [00:11:06] Adam:  
 Did you play like? Cribbage with some of your co.
@@ -536,13 +536,13 @@ We made a puzzle. We put together a puzzle,
 Okay,
 
 [00:11:11] Norm:  
-a 300 piece puzzle, and had cocktails, wine tasting with some of the train enthusiasts.
+A 300 piece puzzle, and had cocktails, wine tasting with some of the train enthusiasts.
 
 [00:11:17] Adam:  
 You were the youngest people on the train by 25 years,
 
 [00:11:19] Norm:  
-by far. Oh yes, yeah, yes. A lovely gentleman we met, Eric, who's a school teacher and has ridden every long train ride across country, called it his favorite route. And they shut down that parlor car because of how expensive it is to maintain. It was the last ride.
+By far. Oh yes, yeah, yes. A lovely gentleman we met, Eric, who's a school teacher and has ridden every long train ride across country, called it his favorite route. And they shut down that parlor car because of how expensive it is to maintain. It was the last ride.
 
 [00:11:35] Adam:  
 This was the last ride.
@@ -560,7 +560,7 @@ I am sad, and I am totally impressed. That's a train is my favorite way to trave
 I've never gone on a long train ride. I've always wanted to, and it's so hard to say. I'll tell you, like
 
 [00:11:48] Norm:  
-when you think of trains, because people, of course, Amtrak is fine way to commute, right? People do the and when you think of trains like Bart, it is row by row. You are sitting, and it's like an airplane.
+When you think of trains, because people, of course, Amtrak is fine way to commute, right? People do the and when you think of trains like Bart, it is row by row. You are sitting, and it's like an airplane.
 
 [00:11:56] Adam:  
 Yeah.
@@ -605,7 +605,7 @@ Yeah, and we and that it's beautiful up through up up from here up north, and it
 That's right,
 
 [00:13:24] Adam:  
-and that's thrilling to me. That feels like an incredible way to see America and to experience the country.
+And that's thrilling to me. That feels like an incredible way to see America and to experience the country.
 
 [00:13:30] Norm:  
 Could not recommend it enough. Even with this car leaving the service, it's still a wonderful journey. And the train enthusiasts we talked to - they said this car made it this route. This parlor car made this route the best, the favorite route. But second, if you're going for the views, it is what you're talking about - the Rockies and San Francisco to Denver, then to Chicago - is the California Zephyr. It's two and a half days. If you just want to do, because it gets expensive if you want to do the sleeper car. Just from San Francisco to Denver, or actually from Denver to San Francisco,
@@ -614,7 +614,7 @@ Could not recommend it enough. Even with this car leaving the service, it's stil
 Yeah,
 
 [00:14:09] Norm:  
-because of when you wake up and when the sun sets and where the sun sets and the increasing majesty of the canyons going westbound and you know the journey west, yeah, that is the recommended line.
+Because of when you wake up and when the sun sets and where the sun sets and the increasing majesty of the canyons going westbound and you know the journey west, yeah, that is the recommended line.
 
 [00:14:20] Adam:  
 Well, I will tell you when we've when we took it to Denver, the Rockies were mind blowing because you're going through these tunnel systems and you can sometimes see three and four tunnels ahead of you because you're winding or you see Donner Pass down below you, but you come out of the Rockies above the Denver Plain and whatever time of year we were going, I'll have to look it up. Was it was sunset, so the sun is setting.
@@ -623,7 +623,7 @@ Well, I will tell you when we've when we took it to Denver, the Rockies were min
 Oh, behind you,
 
 [00:14:46] Adam:  
-behind you, looking at the Denver Plain as the train comes in, it was absolutely gobsmackingly gorgeous.
+Behind you, looking at the Denver Plain as the train comes in, it was absolutely gobsmackingly gorgeous.
 
 [00:14:53] Will:  
 That's like when we used to drive to Vegas for CES and we would just.
@@ -638,7 +638,7 @@ Yeah, we would get through Tehachapi and then we'd go coming through the Mojave 
 Yeah,
 
 [00:15:08] Will:  
-like you understand why the people who came here got to this part of the country. Like, wow, this is really, really, this is unlike anything we've ever seen before.
+Like you understand why the people who came here got to this part of the country. Like, wow, this is really, really, this is unlike anything we've ever seen before.
 
 [00:15:16] Norm:  
 And for those train ride enthusiasts, because there are like the railroads are laid right, but not all of them are used necessarily. Sometimes Amtrak will say there will be maintenance on one track, and so they'll take an alternate route, and so they keep an eye out for the alternate route.
@@ -665,7 +665,7 @@ As of 2014, it was $10,000. $10,000 for a whole car.
 Yeah,
 
 [00:16:01] Adam:  
-for a whole car.
+For a whole car.
 
 [00:16:02] Will:  
 How many people?
@@ -686,7 +686,7 @@ And some of the private cars there are three in the country. I'll wrap up with t
 Yeah,
 
 [00:16:18] Norm:  
-three of them have the bubble view, which go above the train.
+Three of them have the bubble view, which go above the train.
 
 [00:16:24] Will:  
 Oh, nice!
@@ -710,7 +710,7 @@ Yeah, we did the first time we went, we got the family sleeper because we though
 Yes,
 
 [00:16:39] Adam:  
-and that's just yeah, it's just it's. Everybody has their own way of doing it. When you're up top, you rattle more. That's just a given. But the view is so much better up top than it is down on the bottom.
+And that's just yeah, it's just it's. Everybody has their own way of doing it. When you're up top, you rattle more. That's just a given. But the view is so much better up top than it is down on the bottom.
 
 [00:16:52] Norm:  
 Yeah.
@@ -767,7 +767,7 @@ Acker and Blacker, writers of the thrilling Adventure Hour, came and he was at t
 Oh,
 
 [00:18:27] Adam:  
-and so a friend of mine started asking him questions about himself, and he was answering in charades, and it was like as he said, it was like this is the greatest thing to have happened to small talk ever.
+And so a friend of mine started asking him questions about himself, and he was answering in charades, and it was like as he said, it was like this is the greatest thing to have happened to small talk ever.
 
 [00:18:44] Norm:  
 So interactive,
@@ -794,13 +794,13 @@ And then the next day he came and took all the booze that people didn't drink.
 Oh,
 
 [00:19:17] Adam:  
-because he was having a Super Bowl party, and that's totally reasonable.
+Because he was having a Super Bowl party, and that's totally reasonable.
 
 [00:19:21] Norm:  
 Yeah,
 
 [00:19:22] Adam:  
-why not? That is understandable.
+Why not? That is understandable.
 
 [00:19:24] Norm:  
 Yeah, can't assume everyone listened or watched the Super Bowl.
@@ -842,7 +842,7 @@ That's right. That was a crazy thing.
 For which one?
 
 [00:19:52] Norm:  
-for the Cloverfield paradox? And we're calling that a direct to video. Direct to Netflix.
+For the Cloverfield paradox? And we're calling that a direct to video. Direct to Netflix.
 
 [00:19:56] Will:  
 It was going to be a direct to video movie. Like it bounced around, and they didn't have a release date for it, and they had one, and they didn't, and they did.
@@ -863,16 +863,16 @@ So I'll tell you this yeah even if you in terms of the ingenuity of commercials 
 Yeah
 
 [00:20:25] Norm:  
-right because Tide had the series of commercials with David Harbour from Stranger Things
+Right because Tide had the series of commercials with David Harbour from Stranger Things
 
 [00:20:29] Will:  
 Yeah yeah
 
 [00:20:29] Norm:  
-and he started off by faking psyching out you out with commercial like things that look like beer commercials or car commercials and then he'd go but I'm wearing a clean shirt so guess what it's actually a Tide ad
+And he started off by faking psyching out you out with commercial like things that look like beer commercials or car commercials and then he'd go but I'm wearing a clean shirt so guess what it's actually a Tide ad
 
 [00:20:41] Will:  
-see
+See
 
 [00:20:41] Norm:  
 and so they would do they bought a sequence of advertisements throughout the whole game where it would look like it was one type of ad including like the Old Spice guy on the horse
@@ -881,16 +881,16 @@ and so they would do they bought a sequence of advertisements throughout the who
 Right, right, right
 
 [00:20:51] Norm:  
-except psych it's clean
+Except psych it's clean
 
 [00:20:53] Adam:  
 Yes it's
 
 [00:20:53] Norm:  
-a Tide ad and it works out because Procter and Gamble owns both and so you get them thinking about both and basically every commercial which every commercial has clear clean clothes
+A Tide ad and it works out because Procter and Gamble owns both and so you get them thinking about both and basically every commercial which every commercial has clear clean clothes
 
 [00:21:05] Will:  
-look. I fully expected those that the last ad in that sequence to be a Taco Bell slash Tide ad, where they introduce the new Tide Pod Chalupa.
+Look. I fully expected those that the last ad in that sequence to be a Taco Bell slash Tide ad, where they introduce the new Tide Pod Chalupa.
 
 [00:21:13] Adam:  
 From Taco Bell meet and party with Paulie Shore.
@@ -956,7 +956,7 @@ That that is also May.
 That is also May. I was thinking that tested we should cosplay going to that movie
 
 [00:22:23] Norm:  
-as who? There's so many. They're like three dozen characters.
+As who? There's so many. They're like three dozen characters.
 
 [00:22:26] Adam:  
 Pick and choose.
@@ -1022,7 +1022,7 @@ Fidget spinners are so 2017.
 And yet,
 
 [00:23:27] Norm:  
-and yet, it's actually a zoetrope.
+And yet, it's actually a zoetrope.
 
 [00:23:30] Adam:  
 It is by friend of tested Jonatron
@@ -1064,7 +1064,7 @@ No, no, just like CAD.
 Oh, okay,
 
 [00:24:36] Adam:  
-stuff like that. I now finally feel the pull of some things that I want to build in the shop. A one day build that we're going to shoot later on this week, where I could use some 3D parts. And it's time to stop just asking Sean Charlesworth to carry my water.
+Stuff like that. I now finally feel the pull of some things that I want to build in the shop. A one day build that we're going to shoot later on this week, where I could use some 3D parts. And it's time to stop just asking Sean Charlesworth to carry my water.
 
 [00:24:50] Norm:  
 Well, we have a lot of listeners out there who are professional 3D modelers, and maybe they could put some advice in the comments as to what programs they use or what would be a good process to start.
@@ -1088,7 +1088,7 @@ Yeah, but yeah, so you're like working with clay, but you have all the undo and 
 Okay,
 
 [00:25:45] Will:  
-layers.
+Layers.
 
 [00:25:45] Norm:  
 I do have one more recommendation, and it's an escape room.
@@ -1097,13 +1097,13 @@ I do have one more recommendation, and it's an escape room.
 Ooh,
 
 [00:25:48] Norm:  
-it's in the Bay Area at the Palace of Fine Arts. So this is all kind of totally in like late, early early 20th century, late 19th century feel right now. There is an escape room, a three escape room set up by a company called Palace Games, in the old Palace of Fine Arts, where the Exploratorium is,
+It's in the Bay Area at the Palace of Fine Arts. So this is all kind of totally in like late, early early 20th century, late 19th century feel right now. There is an escape room, a three escape room set up by a company called Palace Games, in the old Palace of Fine Arts, where the Exploratorium is,
 
 [00:26:06] Adam:  
 Was.
 
 [00:26:06] Norm:  
-and it was, and it is. One's Houdini themed, one's Roosevelt themed, and one's Thomas Edison themed. We did the Roosevelt themed one, and it is by far no, no. It's a series of puzzles, but the electronics that they built to automate the system and multiple rooms and things that happen with lights and sound was really, really impressive.
+And it was, and it is. One's Houdini themed, one's Roosevelt themed, and one's Thomas Edison themed. We did the Roosevelt themed one, and it is by far no, no. It's a series of puzzles, but the electronics that they built to automate the system and multiple rooms and things that happen with lights and sound was really, really impressive.
 
 [00:26:31] Adam:  
 Oh, cool!
@@ -1115,7 +1115,7 @@ Those are the only ones in the Bay Area that I haven't done yet, just because I 
 Yeah,
 
 [00:26:38] Will:  
-and the people that I know that have seen them have said that they are by far among the best production value escape rooms they've seen anywhere.
+And the people that I know that have seen them have said that they are by far among the best production value escape rooms they've seen anywhere.
 
 [00:26:46] Norm:  
 That's exactly it. The production value, the theming,
@@ -1163,7 +1163,7 @@ Yeah, they're.
 Set dressing and
 
 [00:28:03] Adam:  
-that's awesome.
+That's awesome.
 
 [00:28:03] Will:  
 They're except that that that one's interesting and the. The problem, the reason I haven't done it yet is because usually you can buy single tickets if you want, or you can buy out a whole room if like you're going with a friend for a birthday or something like that. You can always get four or five people, but getting eight people and getting schedules lined up is tough. But I know a friend. We have some friends of Tested who would definitely be into doing it..
@@ -1208,7 +1208,7 @@ We are able to visit their production studios.
 What a treat
 
 [00:28:57] Norm:  
-for you, Adam, to interview and meet some of their animators, animation directors, their sculptors, or set builders.
+For you, Adam, to interview and meet some of their animators, animation directors, their sculptors, or set builders.
 
 [00:29:03] Adam:  
 Nick Park.
@@ -1226,10 +1226,10 @@ Right.
 Plus, they're using all these totally different systems between the clay and the silicones and the armatures to keep everything matching. It's an astounding achievement from an engineering standpoint
 
 [00:29:35] Norm:  
-and from a collaboration standpoint.
+And from a collaboration standpoint.
 
 [00:29:36] Adam:  
-collaboration and creative. And they really did let us see the whole process.
+Collaboration and creative. And they really did let us see the whole process.
 
 [00:29:39] Will:  
 I mean, I can't believe they let you guys tromp around the set when if you bump a camera, then there goes three days worth of work or two weeks. worth of work or whatever.
@@ -1250,7 +1250,7 @@ Yeah, yeah, that's amazing. Well, I mean, look if you look at the rise of like m
 Yeah.
 
 [00:30:35] Will:  
-because like that kind of motion control camera would have been phenomenally expensive 10 years ago, and now you know you can hack it together in a weekend.
+Because like that kind of motion control camera would have been phenomenally expensive 10 years ago, and now you know you can hack it together in a weekend.
 
 [00:30:42] Adam:  
 But still, what I keep on noticing when I visit these companies is that even though that stuff is all over the place, these guys are all still coming up with their own bespoke solutions to stuff because there is no single off the shelf solution. So FBFX will write its own software to make an auto robot carve me out of foam, and Aardman has all this proprietary technology built into everything from the pre visualization to the shooting to the execution to the compositing. I mean, all of that. It's like it's really awesome seeing how much these Companies have to build their own R and D departments to keep pace with their vision.

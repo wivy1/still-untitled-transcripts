@@ -11,7 +11,7 @@ Welcome to Still Untitled the Adam Savage project. I am Will.
 I am Adam,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:10] Adam:  
 Oh, contraction!
@@ -65,7 +65,7 @@ I mean, every every one of these interviews was so yeah, it was awesome. Like I 
 Don't put all your cards out on the table. You gotta kind of side eye him a little bit, kind of just be like,
 
 [00:01:15] Adam:  
-just to say, it was straight up fun. My team was amazing. Was really great.
+Just to say, it was straight up fun. My team was amazing. Was really great.
 
 [00:01:19] Will:  
 Much better than the chuckleheads over here.
@@ -149,10 +149,10 @@ It wasn't even like that. They were just like, we don't have, we don't want to i
 Rick Baker,
 
 [00:04:05] Adam:  
-and then they brought in people like D.C. Fontana, Nnedi Okorafor, Sana Amanat, and like these interviews were so so invigorating, and because those folks weren't on my first list radar, for me it was like this awesome treat of getting to unpack these other ways of looking at the same thing that I love. Right? I sit down with Doug Chiang, and it's not like I know exactly where it's going to go, but I understand the territory. I know Doug, and
+And then they brought in people like D.C. Fontana, Nnedi Okorafor, Sana Amanat, and like these interviews were so so invigorating, and because those folks weren't on my first list radar, for me it was like this awesome treat of getting to unpack these other ways of looking at the same thing that I love. Right? I sit down with Doug Chiang, and it's not like I know exactly where it's going to go, but I understand the territory. I know Doug, and
 
 [00:04:05] Will:  
-we've a working relationship.
+We've a working relationship.
 
 [00:04:05] Adam:  
 Yeah. So for me, it was just there. There's equal parts of awesome in some of the interviews of people that I knew as much as the people I didn't know.
@@ -164,7 +164,7 @@ But somebody like DC Fontana comes in. And she, right? Yeah, I never, I was like
 Totally.
 
 [00:04:44] Will:  
-and so she was there when science fiction was still a super, super small, like edge case niche, and then watched it become this massive mainstream thing where the science fiction movies are making billions of dollars every year.
+And so she was there when science fiction was still a super, super small, like edge case niche, and then watched it become this massive mainstream thing where the science fiction movies are making billions of dollars every year.
 
 [00:05:06] Adam:  
 My favorite bit of comeuppance that I got was in my interview with DC, as I said, so you worked on the original Star Trek in the '60s, and then of course you worked on the reboot about the Next Generation, and she went, she basically went stop right there. Yeah, there was an animated Star Trek series. I was like, yeah, no, I know about that. She's like, right, none of the writers or any of the production staff of Star Trek considered that anything less than a full blown reboot of Star Trek was the same writers room, the same complexity of plots and same complexity of character development, just happened to be animated. So she was really clear that within the canon of Star Trek, the animated series belongs after the TOS, and that was really cool to me. I didn't expect that.
@@ -182,19 +182,19 @@ They're all streaming on, I think, Netflix or Hulu or something like now. And I 
 Yeah,
 
 [00:06:01] Will:  
-was like super interesting to go back and see that through the lens of 50 years in the past.
+Was like super interesting to go back and see that through the lens of 50 years in the past.
 
 [00:06:06] Unknown speaker:  
 Yeah.
 
 [00:06:06] Will:  
-and then the animated series literally picks up like it's the five year mission. It's the holes filled in the five year mission.
+And then the animated series literally picks up like it's the five year mission. It's the holes filled in the five year mission.
 
 [00:06:11] Adam:  
 Right, right,
 
 [00:06:12] Will:  
-and it's really well done. Like it's really well done. Animation's a little janky by modern standards, but
+And it's really well done. Like it's really well done. Animation's a little janky by modern standards, but
 
 [00:06:17] Adam:  
 I loved the creator being so proud of the creation and like as soon as she said that, I'm never gonna let that one slide. Like that, it totally belongs within that canon.
@@ -206,13 +206,13 @@ And that's a perspective that you're gonna get from the writer in the writer's r
 Yeah.
 
 [00:06:37] Norm:  
-fans, but many different perspectives across. It's multi-dimensional, right?
+Fans, but many different perspectives across. It's multi-dimensional, right?
 
 [00:06:41] Adam:  
 Yeah.
 
 [00:06:42] Norm:  
-different their relationships, different across different timelines.
+Different their relationships, different across different timelines.
 
 [00:06:45] Adam:  
 And I sorry, go ahead.
@@ -254,7 +254,7 @@ Yeah, yeah,
 Which was really well, good,
 
 [00:07:48] Adam:  
-and it was a bunch of those. Yeah, there was a bunch of interviews we weren't able to.
+And it was a bunch of those. Yeah, there was a bunch of interviews we weren't able to.
 
 [00:07:50] Will:  
 So when I prep like an episode of the Foo Show, and I need to talk to a game developer whose work I'm familiar with, but I want to know more about that, and kind of like my goal, one of my goals is always, and this was one of our goals on the Talking Room too, is to kind of find the questions that people haven't asked them a million times, and kind of you know everybody knows like when you talk to Jason Reitman, then you know we talked about all sorts of stuff that I'd never heard in an interview before,
@@ -317,10 +317,10 @@ Well, but and sometimes having the giving the room that moment like gives the pe
 This is true. This is totally true. And it's different if they're on the phone and I'm sitting there and I'm like doodling, which is kind of one of the ways I listen. I'll sit there and doodle and I'll like mark off which questions I've asked to kind of give myself a sense of the landscape. And I can see questions coming because I can look down. But if I'm in person with someone, I don't want to take that pause and go. That's great. Hey, so what about that thing that time? So I'm very sensitive to the actual conversational dynamic of two people in a room together. And I like you know it's
 
 [00:11:12] Norm:  
-and it's okay to go
+And it's okay to go
 
 [00:11:12] Adam:  
-change over time. It's just interviewing is both hard and super fun all at the same time.
+Change over time. It's just interviewing is both hard and super fun all at the same time.
 
 [00:11:17] Will:  
 It's a muscle. It's like anything else. The more you do it, the better you get at it. And like it's one of the things that I fear having taken essentially two. Like I used to interview people every day. Now I do it once a month, maybe if I'm really, really working hard.
@@ -359,7 +359,7 @@ What a great crowd! What a great turnout!
 Let's have a
 
 [00:11:59] Adam:  
-moment of silence.
+Moment of silence.
 
 [00:12:00] Will:  
 This is the best moment of silence I've ever had.
@@ -416,7 +416,7 @@ I was on Nerve. She was on Salon dot com, but they both shared the same backbone
 Oh yeah,
 
 [00:12:35] Adam:  
-the date, the API or whatever it was. And then we were we met in November of 2003, and we were married in September of 2004.
+The date, the API or whatever it was. And then we were we met in November of 2003, and we were married in September of 2004.
 
 [00:12:35] Will:  
 Oh wow.
@@ -512,7 +512,7 @@ Right?
 But yeah,
 
 [00:15:44] Norm:  
-and chose that arbitrarily as, but it's universal constant.
+And chose that arbitrarily as, but it's universal constant.
 
 [00:15:47] Will:  
 Yeah.
@@ -551,10 +551,10 @@ It's so funny because the past two podcasts we've talked about projects that we 
 Oh yes, yes the DL 44 blaster. You
 
 [00:16:25] Will:  
-guys did one of these a few years ago. We
+Guys did one of these a few years ago. We
 
 [00:16:27] Adam:  
-built Norms, which is often mistaken for mine. Yeah. Like people are like, I loved your DL 44 build. I'm like, technically that was Norms, and they're like, I didn't hear anything you just said.
+Built Norms, which is often mistaken for mine. Yeah. Like people are like, I loved your DL 44 build. I'm like, technically that was Norms, and they're like, I didn't hear anything you just said.
 
 [00:16:36] Will:  
 Norm Norm spent a long time collecting the parts to do that, as I recall.
@@ -569,19 +569,19 @@ Dave Goldberg sent me the tip. A friend who was the VFX supervisor on Con Air.
 Oh, ah,
 
 [00:16:50] Norm:  
-random, random.
+Random, random.
 
 [00:16:56] Adam:  
 I did not realize that
 
 [00:16:57] Will:  
-one of the greatest of the Nick Cage movies.
+One of the greatest of the Nick Cage movies.
 
 [00:16:59] Adam:  
 I love that movie. It's great,
 
 [00:17:01] Will:  
-like that The Rock. And what was the third movie made by that time?
+Like that The Rock. And what was the third movie made by that time?
 
 [00:17:03] Norm:  
 We bashed and talked about how we much love that movie on this podcast.
@@ -617,7 +617,7 @@ They're milled. I sanded them, stained them, and then lacquered them. But the al
 Right.
 
 [00:17:44] Adam:  
-we've been working up that technology here. So we'll be happy to do yours. You've ordered one of these too,
+We've been working up that technology here. So we'll be happy to do yours. You've ordered one of these too,
 
 [00:18:05] Norm:  
 I have. Yes,
@@ -629,7 +629,7 @@ I think this is a darn good looking side arm.
 That’s a lovely arm. Yeah, I mean, as your
 
 [00:18:11] Adam:  
-sorry for putting it down on the table, pointed at your belly,
+Sorry for putting it down on the table, pointed at your belly,
 
 [00:18:13] Will:  
 your gun safety there. Years on MythBusters. It's totally worn off. I can see.
@@ -671,7 +671,7 @@ Somebody's invented it.
 All right,
 
 [00:18:44] Norm:  
-but if you put the guns side by side. It's by far the most ridiculous looking.
+But if you put the guns side by side. It's by far the most ridiculous looking.
 
 [00:18:48] Adam:  
 It is totally Andy Richter. Immediately, that middle one looks really stupid.
@@ -683,7 +683,7 @@ Yeah,
 it's the coolest. I mean, look, Blade Runner gun is amazing, and it's lovely, and yours is exceptional. But this is the one that I grew up with, my finger pointing and shooting at people in my backyard,
 
 [00:19:03] Adam:  
-and being able to take this, you know, this knob and weather it down until you can see the brass, and take some steel wool to the front of this and really fine tune it is a deep pleasure.
+And being able to take this, you know, this knob and weather it down until you can see the brass, and take some steel wool to the front of this and really fine tune it is a deep pleasure.
 
 [00:19:15] Will:  
 What changes the Empire one? It's a silver. It's a silver [unclear: light / shot, right?].
@@ -701,16 +701,16 @@ The Greedo Killer is different than this one.
 You assume that like when he leaves the Millennium Falcon each morning, he just has a rack of DL 44s and he picks the one that he wants, right? It's like this one goes with my outfit today, so
 
 [00:19:45] Norm:  
-and of course where I am when the new movie comes out. It's gotta be in the film, right? I mean, I guess he the
+And of course where I am when the new movie comes out. It's gotta be in the film, right? I mean, I guess he the
 
 [00:19:51] Adam:  
-new the Force Awakens one is a MGC base DL 44,
+New the Force Awakens one is a MGC base DL 44,
 
 [00:19:58] Norm:  
-and which is also different than the one they used in like the poster,
+And which is also different than the one they used in like the poster,
 
 [00:20:03] Adam:  
-which is I think a straight up Denix.
+Which is I think a straight up Denix.
 
 [00:20:04] Norm:  
 Yeah, it looks very much like one.
@@ -743,16 +743,16 @@ Huh? I didn't know that.
 Just like the Millennium Falcon was cobbled together out of a what YT 23000
 
 [00:20:32] Norm:  
-or something. Yeah. Oh, the I don't know. This is spoiler territory, but the idea is that we hopefully will see in the new film the Millennium Falcon actually hauling,
+Or something. Yeah. Oh, the I don't know. This is spoiler territory, but the idea is that we hopefully will see in the new film the Millennium Falcon actually hauling,
 
 [00:20:41] Adam:  
-hauling, hauling, actually being a space tug
+Hauling, hauling, actually being a space tug
 
 [00:20:43] Will:  
-being a space fighter,
+Being a space fighter,
 
 [00:20:44] Norm:  
-freighter, yeah, freighter.
+Freighter, yeah, freighter.
 
 [00:20:44] Will:  
 Freight.
@@ -812,7 +812,7 @@ It's both.
 Now that's the
 
 [00:21:18] Will:  
-that's the metric.
+That's the metric.
 
 [00:21:18] Norm:  
 The metric
@@ -830,7 +830,7 @@ When people is is Lego is this Lego set overpriced? Well, is it $0.10 a piece? Y
 But usually the Star Wars ones are a little bit more because of the license, I think. But
 
 [00:21:30] Norm:  
-but the reviewers will say you know $0.10 a piece, but 200 of these pieces are like or tracks of a tread or tiny tiles. Like then you're not getting really good money.
+But the reviewers will say you know $0.10 a piece, but 200 of these pieces are like or tracks of a tread or tiny tiles. Like then you're not getting really good money.
 
 [00:21:38] Will:  
 [unclear: Not agree / The Sandcrawler, not agreeing on it].
@@ -854,7 +854,7 @@ Interesting. It's all we're gonna say right now.
 And we may have a line on the original one. So
 
 [00:21:49] Will:  
-we built the original one.
+We built the original one.
 
 [00:21:51] Norm:  
 I know. We do have a line on the original.
@@ -878,7 +878,7 @@ We at Foo have got a couple things that just came out in the last few weeks. So 
 Mm-hmm.
 
 [00:22:11] Will:  
-using our animated characters and we put them in games using green screen technology and all sorts of interesting superimposition.
+Using our animated characters and we put them in games using green screen technology and all sorts of interesting superimposition.
 
 [00:22:17] Norm:  
 I saw them on TV.
@@ -905,7 +905,7 @@ How was it working on an actual commercial production?
 So I'd never worked on an actual commercial before, and that was one of the hardest days I've ever like. When we work on tested, it's a small crew, and it's like three or four people, and shit goes wrong, and it's just kind of the way things go when you work with a small crew. And everybody's pretty chill about it, and you like roll on. On this commercial shoot, there are like 25 people there, and
 
 [00:22:52] Adam:  
-still a very tiny crew for commercials.
+Still a very tiny crew for commercials.
 
 [00:22:53] Will:  
 It is a very small crew.
@@ -920,7 +920,7 @@ But like, the last thing you want to be is the guy that's holding everybody else
 Yeah,
 
 [00:22:53] Will:  
-like there is all sorts of complexity with that stuff, and so it was like, and my stuff was the stuff that was most likely to break.
+Like there is all sorts of complexity with that stuff, and so it was like, and my stuff was the stuff that was most likely to break.
 
 [00:22:53] Unknown speaker:  
 Yeah.
@@ -932,7 +932,7 @@ Because we're doing some weird experimental VR animation, and it worked. It work
 Amazing,
 
 [00:22:53] Will:  
-like the complexity of what we're doing with each shoot gets higher and higher. The actors who are playing the guys in the commercials are getting more and more comfortable. Like they're finding the roles, and it's becoming like we're beginning to kind of appreciate the absurdist nature of putting these you know cartoon essentially cartoon guys into these weird. Anyway, it's been really it's been a great learning experience. It's been really fun.
+Like the complexity of what we're doing with each shoot gets higher and higher. The actors who are playing the guys in the commercials are getting more and more comfortable. Like they're finding the roles, and it's becoming like we're beginning to kind of appreciate the absurdist nature of putting these you know cartoon essentially cartoon guys into these weird. Anyway, it's been really it's been a great learning experience. It's been really fun.
 
 [00:23:47] Adam:  
 God, that's awesome. That sounds like so much fun.
@@ -986,7 +986,7 @@ Yeah, I got in on Monday Monday night.
 Oh,
 
 [00:25:40] Will:  
-we had Labor Day weekend stuff.
+We had Labor Day weekend stuff.
 
 [00:25:44] Norm:  
 They were sweeping up. The yeah like all the hotels.
@@ -1016,10 +1016,10 @@ Their costumes ripped my leather.
 Yeah, exactly. Some guy got in and wanted. He was dressed up like a Ewok, and it seemed like he might not have pants on. I don't know. No one
 
 [00:26:13] Adam:  
-got
+Got
 
 [00:26:13] Norm:  
-fucking what.
+Fucking what.
 
 [00:26:14] Will:  
 Yeah, so yeah, Atlanta was great. It was nice to go someplace where the weather's nice for a change.
@@ -1040,7 +1040,7 @@ Yeah, the weather was awesome.
 Oh my god! Compared to here,
 
 [00:26:22] Will:  
-it's been terrible.
+It's been terrible.
 
 [00:26:27] Adam:  
 It's still been 60% humidity here. I'm sweating all day long.
@@ -1127,10 +1127,10 @@ We were the hottest place on Earth that day.
 Yeah,
 
 [00:27:47] Norm:  
-were we really
+Were we really
 
 [00:27:47] Will:  
-like we were right there with Abu Dhabi and like places that like
+Like we were right there with Abu Dhabi and like places that like
 
 [00:27:51] Adam:  
 I've been to Abu Dhabi and that place is no joke. That heat is like opening an oven and walking around in it.
@@ -1166,7 +1166,7 @@ Houston's still bone too, just for the record.
 Yeah, let's all. God, it's terrible. We have
 
 [00:28:48] Will:  
-happy anniversary, Adam.
+Happy anniversary, Adam.
 
 [00:28:50] Adam:  
 Thank you. We have bedside tables like most people, yeah. And on the bedside table every night, put a glass of ice water.
@@ -1175,19 +1175,19 @@ Thank you. We have bedside tables like most people, yeah. And on the bedside tab
 Yep,
 
 [00:28:57] Adam:  
-it's a standard part of our mo. And I've got a little coaster.
+It's a standard part of our mo. And I've got a little coaster.
 
 [00:29:01] Unknown speaker:  
 Yep.
 
 [00:29:01] Adam:  
-and these coasters were handmade, and they're like silk embroidery or something like that that someone gave us for our wedding or something years ago.
+And these coasters were handmade, and they're like silk embroidery or something like that that someone gave us for our wedding or something years ago.
 
 [00:29:08] Will:  
 Yeah,
 
 [00:29:09] Adam:  
-and my wife is putting my water down this weekend, and she goes, " Oh, look at this! This coaster makes me realize and know that I'm married to a hardworking man." And she holds up the coaster, and it's dirty. It's actually got like dirt, and it's visibly like grease. Dirt.
+And my wife is putting my water down this weekend, and she goes, " Oh, look at this! This coaster makes me realize and know that I'm married to a hardworking man." And she holds up the coaster, and it's dirty. It's actually got like dirt, and it's visibly like grease. Dirt.
 
 [00:29:25] Will:  
 So the water comes off of the glass. So
@@ -1226,13 +1226,13 @@ Yeah.
 Oh man,
 
 [00:30:25] Norm:  
-it is.
+It is.
 
 [00:30:30] Will:  
 Look,
 
 [00:30:30] Norm:  
-my dog is eating ice cubes out of my ice water at night.
+My dog is eating ice cubes out of my ice water at night.
 
 [00:30:33] Will:  
 We've had so much like it's so humid. It's unusual here, but it's so humid that like the if you put a glass of ice water out, it's just whatever's underneath it is soaked in like four minutes now.
@@ -1250,13 +1250,13 @@ So I got out my steampunk crossbow and I went investigating.
 Nice,
 
 [00:31:11] Will:  
-very good,
+Very good,
 
 [00:31:11] Adam:  
 Dirk Gently,
 
 [00:31:11] Will:  
-very good. Yes, yes,
+Very good. Yes, yes,
 
 [00:31:13] Adam:  
 I appreciate that.
@@ -1268,7 +1268,7 @@ Yes.
 I read the books. I haven't watched the TV show,
 
 [00:31:16] Norm:  
-but seriously, some parts of U.S. and also U.S. Virgin Islands under serious trouble and totally worth making some donations.
+But seriously, some parts of U.S. and also U.S. Virgin Islands under serious trouble and totally worth making some donations.
 
 [00:31:16] Will:  
 Barbuda, Saint Barth.
@@ -1304,7 +1304,7 @@ And we're talking about places in which like 90% of the buildings on some of the
 Yeah, yeah. So yeah, take a look and I mean, also this is a great time to look at your 72 hour kit and refill it and replace all the stuff that you have,
 
 [00:32:34] Adam:  
-making sure I actually just double checked all the water jugs I keep in the house.
+Making sure I actually just double checked all the water jugs I keep in the house.
 
 [00:32:39] Will:  
 One of the things we added last year to ours is a water filtration kit because you can keep enough water, but if you can clean the water that you can collect or get from creeks or whatever, then that helps a ton.
@@ -1325,7 +1325,7 @@ Oh, that's awesome!
 Yeah,
 
 [00:33:27] Will:  
-that's really good.
+That's really good.
 
 [00:33:29] Adam:  
 So I've got that in my camping go bag as well.
@@ -1334,7 +1334,7 @@ So I've got that in my camping go bag as well.
 Yeah,
 
 [00:33:32] Adam:  
-cool. And Burning Man was this weekend, and none of us went to Burning Man, but I got to tell you, the traffic in San Francisco was absolutely dreamy.
+Cool. And Burning Man was this weekend, and none of us went to Burning Man, but I got to tell you, the traffic in San Francisco was absolutely dreamy.
 
 [00:33:40] Will:  
 I mean, Burning Man weekend is traditionally one of my favorite weekends of the year in San Francisco because it's you can go to brunch anywhere you want, you don't have to wait in line.
@@ -1349,7 +1349,7 @@ Oh yeah, right. All the car washes are just nothing but
 Yeah, decimated
 
 [00:33:55] Adam:  
-black rock dust.
+Black rock dust.
 
 [00:33:57] Norm:  
 A bunch of stuff going on this week. I think we have a build going up this week. Adam did a infrastructure build in the cave in a place you've never seen before.
@@ -1361,7 +1361,7 @@ Oh, oh, yeah. This is nice work.
 That was really
 
 [00:34:08] Will:  
-a major improvement.
+A major improvement.
 
 [00:34:10] Adam:  
 Yeah, my wife was here just the other day for the first time since I'd done that repair. She's like, " Whoa, yeah." So look forward to that.

@@ -218,7 +218,7 @@ Tiny living, yeah. Tiny workshop spaces.
 And yeah, you know I've had both. I've had really small spaces. I've had really big workspaces. This isn't the biggest shop I've ever had, but it's the best. For me, it's like the ideal size
 
 [00:04:24] Simone:  
-of your like hamster cage.
+Of your like hamster cage.
 
 [00:04:25] Adam:  
 Exactly. Yeah. Well, and out in that shop, like that's exactly. Even if you gave me another 5,000 square feet, which by the way I would love, so I could pull my Land Cruiser in and work on it indoors. But I'd still have my tools arranged pretty much how they're arranged, so that I don't have to walk too far to get to anything.
@@ -239,7 +239,7 @@ And it’s also the more space you have, the more junk you're going to store. Li
 No, totally,
 
 [00:04:53] Norm:  
-but like one person's junk.
+But like one person's junk.
 
 [00:04:54] Simone:  
 Yeah, but I mean, it's just. I don't know. It feels like you. I mean, whenever I have more like closet space, I just put a lot of random stuff that I don't need in there.
@@ -260,7 +260,7 @@ Yep. Yeah, which inventorying is is its own endeavor, right? It's huge, huge pro
 I did, yeah,
 
 [00:05:36] Adam:  
-like a couple of blocks from here.
+Like a couple of blocks from here.
 
 [00:05:37] Simone:  
 A couple of blocks, yeah. I was right in the Mission, and I was working at a hardware company. So I am not. I mean, I my specialty has become building shitty robots, and I started working with hardware or like just building stuff with hardware about two and a half years ago. I just got an Arduino board, and it was like love at first blink. I just loved it, so I started teaching myself about it, and then after about six months, I got a job as like a maker in residence at a company here in San Francisco. So I moved here from Sweden, and then I moved back after a year. And I was just like, I don't know what to do with my life. I was so I just a typical, typical like 25 year old. What am I supposed to do? How do I find purpose? And I moved back home to Sweden, and I try to cut back on all of my costs so I could free up as much time as possible to spend on the things I found interesting. And that was when like the Queen of Shitty Robots was born because I just started building useless machines because I thought it was a lot of fun. It was a good learning process, and I think like when you take out the necessity of having to build something useful, you just have a lot more freedom. Like if you set out to do something shitty or something useless, you can't really fail, or like failing is accidentally building something useful.
@@ -314,10 +314,10 @@ Wow, that's awesome. That's like getting a cat. To do your responding for you.
 Right, yeah, yeah, yeah. Maybe you should get a cat assistant
 
 [00:09:12] Adam:  
-because they care very much what other people think. Cats are such dicks,
+Because they care very much what other people think. Cats are such dicks,
 
 [00:09:19] Norm:  
-but yeah.
+But yeah.
 
 [00:09:20] Adam:  
 So sorry, I'm a dog person.
@@ -344,13 +344,13 @@ Yes, I know.
 Sorry, sorry. Keep on track. So, when I was, I took a taxi from San Francisco Airport, and I was like to the taxi driver. I was like, we have an important mission, and I took him to like one of the taquerias here in the Mission, and I just picked up a burrito that I've been craving for a solid year. So that was one of the big things. Yeah, my
 
 [00:10:03] Adam:  
-and which burrito is that?
+And which burrito is that?
 
 [00:10:04] Simone:  
 So I'm vegetarian, so I had yeah one with pinto beans, rice, guac,
 
 [00:10:11] Adam:  
-but from where?
+But from where?
 
 [00:10:12] Simone:  
 From Taqueria Cancun.
@@ -440,7 +440,7 @@ Well, you also, I have good friends who are vegetarians, and they are so sick of
 I think it's often like in Stockholm, it's always like risotto with like asparagus. Right. It's just like
 
 [00:11:54] Adam:  
-that's the vegetarian,
+That's the vegetarian,
 
 [00:11:54] Simone:  
 yeah. That's the vegetarian option. Yeah, I'm not complaining. I mean, San Francisco is great for that. So yeah, a lot of food that I wanted to eat.
@@ -476,22 +476,22 @@ What's in vegan sushi?
 Well, here is the thing:
 
 [00:12:22] Simone:  
-everything
+Everything
 
 [00:12:23] Adam:  
-it's vegan, but they've cured and pickled and baked and fried all the different vegetables to feel texturally like fish.
+It's vegan, but they've cured and pickled and baked and fried all the different vegetables to feel texturally like fish.
 
 [00:12:32] Simone:  
 Yeah,
 
 [00:12:32] Adam:  
-and what you realize eating it is that sushi is a whole textural aesthetic in terms of the sweet, sour, crunchy, soft tastes and feels that are going on in a piece of sushi, and fish is ancillary to that. It turns out
+And what you realize eating it is that sushi is a whole textural aesthetic in terms of the sweet, sour, crunchy, soft tastes and feels that are going on in a piece of sushi, and fish is ancillary to that. It turns out
 
 [00:12:49] Simone:  
 I love Adam that you are talking about sushi in the same way as you talk about costumes. It's the
 
 [00:12:54] Adam:  
-textural art, it's always absolutely. And Shizen is like you could serve it to full meat eaters, and it would be like 15 minutes before they realized something was like, " What's going? Wait a minute! Wait,
+Textural art, it's always absolutely. And Shizen is like you could serve it to full meat eaters, and it would be like 15 minutes before they realized something was like, " What's going? Wait a minute! Wait,
 
 [00:13:06] Simone:  
 Yeah."
@@ -539,7 +539,7 @@ I'd love to hear about some of your travels. You're this week, I think, on Colbe
 The Late Show.
 
 [00:13:49] Norm:  
-or not the Late Show.
+Or not the Late Show.
 
 [00:13:51] Simone:  
 The Late Show. It's yeah. So I just moved to San Francisco. I came here like the day before yesterday, and I flew from Stockholm to L. A. Where I was at an internal YouTube conference, and then I was in Vancouver to pick up my visa because you can't pick up your U. S. Visa in the states because why make it easy? And then I flew to New York. To be on the Late Show,
@@ -560,7 +560,7 @@ They were so nice. Like I was just, can I just befriend all of you? Because they
 Yeah, that's
 
 [00:14:44] Simone:  
-and it's a very long time to be nervous for.
+And it's a very long time to be nervous for.
 
 [00:14:47] Adam:  
 Did you? Yeah, it is. But they do a lot to put you at ease and to help you feel comfy.
@@ -587,19 +587,19 @@ He's a. It's actually I dealt with him a lot when I was on Colbert back in Janua
 Yeah, yeah, yeah,
 
 [00:15:11] Adam:  
-something like that. And he turns out I didn't realize. Sorry, I didn't realize. How do I say this? Eddie used to work for me on a commercial back in the mid '90s,
+Something like that. And he turns out I didn't realize. Sorry, I didn't realize. How do I say this? Eddie used to work for me on a commercial back in the mid '90s,
 
 [00:15:23] Norm:  
 Oh.
 
 [00:15:23] Adam:  
-and then he went back to New York, and he's been working on the Colbert Report with Colbert for a long time. And he's like, " I used to work for you," and I'm like, " Oh my God, yeah, I used to sing at the right spot. Wow, that's amazing. It's like totally worlds collide." Anyway, how did the appearance go? How do you? It airs this week.
+And then he went back to New York, and he's been working on the Colbert Report with Colbert for a long time. And he's like, " I used to work for you," and I'm like, " Oh my God, yeah, I used to sing at the right spot. Wow, that's amazing. It's like totally worlds collide." Anyway, how did the appearance go? How do you? It airs this week.
 
 [00:15:38] Simone:  
 Yeah, it airs this week. I think it went well. So my main thing, like, I don't. I mean, of course, I can get nervous for interviews as well, but the main nervousness is around because I was demoing four machines, and I think whenever you do I mean, it's not live, but it's live on tape,
 
 [00:15:53] Adam:  
-yeah.
+Yeah.
 
 [00:15:53] Simone:  
 So it's basically almost live, and I just think whenever you bring a hardware demo, it's just doomed to not work. Like for example, like I brought the breakfast machine on a kids show in Sweden that was live, and it was like a small thing, but five minutes before the robot arm just completely broke down.
@@ -653,16 +653,16 @@ So you realized that it was him.
 Not that moment. Not until much later. Until I looked through the photo,
 
 [00:17:49] Adam:  
-fabulous,
+Fabulous,
 
 [00:17:50] Norm:  
-and posted picture online, and people matched up his eyes, and
+And posted picture online, and people matched up his eyes, and
 
 [00:17:53] Simone:  
-and you
+And you
 
 [00:17:53] Norm:  
-and it was Colbert.
+And it was Colbert.
 
 [00:17:55] Simone:  
 Oh wow!
@@ -680,7 +680,7 @@ Yeah, I have a friend years ago who was a technology writer for Wired, and so he
 Right,
 
 [00:18:36] Adam:  
-and I remember his first appearance was on Regis and Kathie Lee, and on the appearance he started. He didn't quite stutter, but he paused for a second, and you could tell he was really nervous. And if you watch the appearance, you see Kathie Lee just reach over and sort of just hold on to his arm with a little bit of pressure, and you realize that these people who are the hosts are so good at putting you at ease in whatever way it turns out you need. Like that's their job,
+And I remember his first appearance was on Regis and Kathie Lee, and on the appearance he started. He didn't quite stutter, but he paused for a second, and you could tell he was really nervous. And if you watch the appearance, you see Kathie Lee just reach over and sort of just hold on to his arm with a little bit of pressure, and you realize that these people who are the hosts are so good at putting you at ease in whatever way it turns out you need. Like that's their job,
 
 [00:19:04] Simone:  
 but it's. I mean, then they're so good at it, and I just always I've done some improv theater, and I think that helps so much because there is always like unexpected things happening. And I remember one of the best like improv people I know. He was always like. Whenever I go on stage, all I think about is being happy, healthy, and sexy. And I think it's such a nice thing. Like, yeah, happy, healthy, sexy, because then people feel comfortable with looking at you and comfortable with I don't know. you don't have to be nervous on your behalf.
@@ -734,7 +734,7 @@ Your brain is very malleable, and I think it trains itself over time. I don't kn
 It just comes flying, like the Star Wars text. Yeah, It's just,
 
 [00:22:26] Norm:  
-the name comes flying. The name comes like I'm talking to Danny right now.
+The name comes flying. The name comes like I'm talking to Danny right now.
 
 [00:22:28] Adam:  
 That's so funny.
@@ -743,7 +743,7 @@ That's so funny.
 Okay, I will acknowledge
 
 [00:22:30] Simone:  
-six minutes.
+Six minutes.
 
 [00:22:31] Adam:  
 It's at TED this year. There are some talks I do where it's way off the cuff, like at Maker Faire, and there's other talks I do like TED where it's a heavily workshopped piece until I feel like it's this really polished thing. And at TED, when I was doing my talk, which was 14 minutes long, two and a half minutes in, I had this thought like I'm a little ahead of my material, like I'm over anticipating, and I want to be like on that kind of talk. I want to be right on top of the material. I want it to feel, from an improvisational standpoint, like it's really fresh. And I realized that with any talk that I've rehearsed, I always feel like that two minutes in. Like that's one of my mechanisms. Two minutes in, I feel like I'm ahead of the material, so it's time to just slow down and let the material come a little more naturally.
@@ -752,13 +752,13 @@ It's at TED this year. There are some talks I do where it's way off the cuff, li
 Yeah,
 
 [00:23:18] Adam:  
-and so yeah, you do develop those
+And so yeah, you do develop those
 
 [00:23:19] Simone:  
 mechanisms,
 
 [00:23:20] Adam:  
-those mechanisms, and
+Those mechanisms, and
 
 [00:23:21] Norm:  
 Oh, this is going to be fun.
@@ -767,7 +767,7 @@ Oh, this is going to be fun.
 Yeah,
 
 [00:23:22] Norm:  
-over the next couple of years when we do this, we're going to go do a lot more traveling. I know you want to visit shops, Adam.
+Over the next couple of years when we do this, we're going to go do a lot more traveling. I know you want to visit shops, Adam.
 
 [00:23:29] Adam:  
 That's the I want to visit shops. I want to visit big shops. You know how much fun it is to visit somebody else's shop and see the way they organize stuff. I always find it inspiring. And actually, I just won't actually have any make any sense to tested viewers in time. But right after we do this podcast, we're going to shoot a piece to camera because I've been getting hundreds of photos from people on Twitter of their shops, big and small, and it's super inspiring. It's just it's super exciting, and so yeah, we'll be visiting shops. We'll be working together on some projects.
@@ -812,7 +812,7 @@ Right, and that's the trick. Is it's not about failing safely; it's really about
 Yeah, being, I mean, being flexible. And I see, I mean, I still see the build process as getting to know the idea. In some way,
 
 [00:25:43] Adam:  
-that's a great way to put it.
+That's a great way to put it.
 
 [00:25:45] Simone:  
 Yeah, because I mean, you're building it, and you're learning so much about the project. And I think that's why. I mean, I start building at a very early stage, so I have an idea. I maybe do a sketch, and then I start building, and then you just learn so much about the project that you wouldn't be able to anticipate.
@@ -866,7 +866,7 @@ Well, if you have a plan that you're rigidly adhering to,
 Right? Yeah,
 
 [00:27:47] Adam:  
-in the lieu of data that's coming in, there's a quote that came about at this year's TED, which I had not heard before, which is what's required for something great to happen is an excellent plan and not quite enough time.
+In the lieu of data that's coming in, there's a quote that came about at this year's TED, which I had not heard before, which is what's required for something great to happen is an excellent plan and not quite enough time.
 
 [00:28:02] Simone:  
 That's true because if you don't have a time frame, you're just not going to get your ass out of the wagon, as we say in Swedish.
@@ -914,7 +914,7 @@ moved to the United States to the Dakotas in like 1906, and he was one of the No
 healthy
 
 [00:29:04] Adam:  
-within his Norwegian community, right?
+Within his Norwegian community, right?
 
 [00:29:08] Simone:  
 Right? Right. Right.
@@ -956,7 +956,7 @@ I don't mean that. well. He was a surgeon. He was actually my grandfather was on
 Wow,
 
 [00:30:37] Adam:  
-like that's how he responded to
+Like that's how he responded to
 
 [00:30:40] Simone:  
 to have a child to
@@ -1010,7 +1010,7 @@ Yeah, it'll be fun. I really look forward to it.
 Yes,
 
 [00:31:47] Adam:  
-that's really cool. I'm actually, and again, this will help you guys place this in time. I'm interviewing Mary Roach on stage tonight. Yeah. And I don't know if you're familiar with her writing, but she's a good friend, and she's amazing.
+That's really cool. I'm actually, and again, this will help you guys place this in time. I'm interviewing Mary Roach on stage tonight. Yeah. And I don't know if you're familiar with her writing, but she's a good friend, and she's amazing.
 
 [00:31:58] Simone:  
 Good stuff.
@@ -1031,7 +1031,7 @@ On the site this week, depending on when this episode goes up. We may have some 
 Oh, nice. Oh my God.
 
 [00:32:13] Norm:  
-because the show airs.
+Because the show airs.
 
 [00:32:14] Adam:  
 Yes. So the yes, the answer you were asking earlier is yes.

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:00:47] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:48] Unknown speaker:  
 Happy New Year!
@@ -68,7 +68,7 @@ Ooh.
 Soon, and I just purchased a. I think a Canada Canada Goose, not an expedition, but
 
 [00:01:18] Norm:  
-they have the store. They have a store at the mall.
+They have the store. They have a store at the mall.
 
 [00:01:20] Will:  
 Oh, do they really?
@@ -152,7 +152,7 @@ Really, it's the ultimate in luxury.
 I it's really funny because I know you have one at home, and I actually
 
 [00:02:14] Adam:  
-the one the espresso machine I have at home, by the way, and we've seen have we seen it on the pod? No, we haven't.
+The one the espresso machine I have at home, by the way, and we've seen have we seen it on the pod? No, we haven't.
 
 [00:02:14] Norm:  
 No, no,
@@ -173,16 +173,16 @@ Did you have go take? So I got kind of into coffee a few years ago, and where I 
 Okay,
 
 [00:02:48] Will:  
-the market for espresso machines has changed a lot since then because back then you couldn't get a double boiler machine for less than like $1,500 or $2,000
+The market for espresso machines has changed a lot since then because back then you couldn't get a double boiler machine for less than like $1,500 or $2,000
 
 [00:02:48] Adam:  
-at the least, yeah,
+At the least, yeah,
 
 [00:02:48] Will:  
-and now you are in a much more reasonable price frame for that,
+And now you are in a much more reasonable price frame for that,
 
 [00:02:58] Norm:  
-and we're not Nespresso people. We're not
+And we're not Nespresso people. We're not
 
 [00:03:01] Will:  
 No, we're not pod people.
@@ -212,7 +212,7 @@ It's also complicated by the fact that a lot of times what people like in terms 
 Yeah,
 
 [00:03:39] Will:  
-all like there's a local anyway.
+All like there's a local anyway.
 
 [00:03:59] Adam:  
 But the market has changed.
@@ -227,7 +227,7 @@ No, we didn't take a class. We actually we live nearby Ritual Coffee here on Val
 Well, that's awesome,
 
 [00:04:13] Adam:  
-and it was a lovely afternoon. They were a little flummoxed by being in my house. Yeah, they were sweet about it, and ultimately, after three hours of like walking through all the different ways you can adjust this machine, we can, we tried a bunch of different coffees and we came up with the way that we brew coffee. So I think everyone has just the way they do it on their machine.
+And it was a lovely afternoon. They were a little flummoxed by being in my house. Yeah, they were sweet about it, and ultimately, after three hours of like walking through all the different ways you can adjust this machine, we can, we tried a bunch of different coffees and we came up with the way that we brew coffee. So I think everyone has just the way they do it on their machine.
 
 [00:04:37] Will:  
 I mean, some people like a long shot, some people like a pre infusion. There's all sorts of stuff you can do.
@@ -248,13 +248,13 @@ Yeah, Breville. Mine's called the Infuser, and yours the Barista Express.
 Okay,
 
 [00:04:53] Norm:  
-and the only difference I think is that yours is a grinder built in.
+And the only difference I think is that yours is a grinder built in.
 
 [00:04:56] Adam:  
 It does,
 
 [00:04:58] Norm:  
-and it's super simple to use.
+And it's super simple to use.
 
 [00:04:59] Will:  
 And Breville. Like just Breville is Australian. I mean, they own the Australian espresso market. And if you don't know. In Australia, people don't drink brewed coffee. I mean, they, I'm sure they do now, but for the most part, everybody has an espresso machine in their house. And if you want an americano, you can get an americano. But that's pretty much what you get.
@@ -293,7 +293,7 @@ Have a.
 I am going to have a little sink set up next to the coffee maker, so you can and yeah,
 
 [00:06:15] Norm:  
-workflow is really important.
+Workflow is really important.
 
 [00:06:17] Adam:  
 Workflow is completely important.
@@ -347,7 +347,7 @@ Wow, really?
 Mm-hmm, by far,
 
 [00:07:10] Will:  
-it felt a lot less packed this year for whatever reason.
+It felt a lot less packed this year for whatever reason.
 
 [00:07:15] Adam:  
 So were you here la-? I can't remember
@@ -455,7 +455,7 @@ My mom.
 Yeah,
 
 [00:09:27] Adam:  
-my mom is a force of nature. We had she we went to Portland with her for Christmas with the in laws, and then she stayed through the New Year's party. And the litany of my New Year's party was people coming up and going, " Dude, I love your mom."
+My mom is a force of nature. We had she we went to Portland with her for Christmas with the in laws, and then she stayed through the New Year's party. And the litany of my New Year's party was people coming up and going, " Dude, I love your mom."
 
 [00:09:41] Norm:  
 Yeah, people, who's that lady? She's so cool. That's Adam's mom. Of course she is.
@@ -467,10 +467,10 @@ She came up and grabbed me, and she said, " Is your wife here?" I would love to 
 But yeah, my mom will get everyone's life story out of them in a minute and a half,
 
 [00:09:58] Will:  
-like four four minutes. Yeah, we were talking about we had an extended conversation about you know three and a half year olds laying down on the floor of the grocery store screaming, " Daddy, don't touch me." She's like, " Yeah, no, they all do that. It's what happens when they you know when they when they have free will but no self control, and it just you know eventually it implodes." So
+Like four four minutes. Yeah, we were talking about we had an extended conversation about you know three and a half year olds laying down on the floor of the grocery store screaming, " Daddy, don't touch me." She's like, " Yeah, no, they all do that. It's what happens when they you know when they when they have free will but no self control, and it just you know eventually it implodes." So
 
 [00:10:15] Adam:  
-you pushed me. One of my sons once said, "
+You pushed me. One of my sons once said, "
 
 [00:10:17] Will:  
 Yeah, Daddy, stop touching me. You're hurting me on the floor of Target is the all time worst.
@@ -488,7 +488,7 @@ Oh good lord!
 You said she had something to request of the podcast. She
 
 [00:10:29] Will:  
-she
+She
 
 [00:10:29] Adam:  
 Did she get you too?
@@ -533,7 +533,7 @@ No, no. Tell me, that's not what you say either. You say, " Hey, I don't think t
 Right, and does yeah,
 
 [00:12:14] Will:  
-like that is if you want a piece of advice and you have to work with people who make things, that is the single best thing I've ever learned that helped me be better at not making people angry at me all the time.
+Like that is if you want a piece of advice and you have to work with people who make things, that is the single best thing I've ever learned that helped me be better at not making people angry at me all the time.
 
 [00:12:26] Adam:  
 Well, and as a problem solver, if you come to me with a base problem, there's nothing I love more than being like, " Oh, great,
@@ -548,7 +548,7 @@ But if you come to me halfway to a solution, the silence you'll hear from me wil
 Yeah.
 
 [00:12:44] Adam:  
-because you haven't actually stated it to me. It's a fascinating bit of unpacking.
+Because you haven't actually stated it to me. It's a fascinating bit of unpacking.
 
 [00:12:48] Will:  
 Yeah, it's like yeah, it was like I said, it was a revelation. I was 30 years old when I realized this. I was like, oh, right. I've been doing this wrong my entire life.
@@ -602,7 +602,7 @@ There's good stuff up there.
 That would be a fun problem to solve,
 
 [00:13:47] Norm:  
-and that you can hear the sound changes as you move away from the mic.
+And that you can hear the sound changes as you move away from the mic.
 
 [00:13:47] Will:  
 Yes. So the other question we get about this stuff when your mom didn't ask this one is why do we wear headphones? And it's specifically so that you if you’re, if you turn to talk to Norm you learn and you learn which way to aim to
@@ -611,7 +611,7 @@ Yes. So the other question we get about this stuff when your mom didn't ask this
 Yeah
 
 [00:14:02] Will:  
-turn your head.
+Turn your head.
 
 [00:14:03] Adam:  
 I also you know I've been on podcasts and I've been on the radio where people don't give you headphones. Sometimes the producer the host likes that kind of energy. I really prefer the headphones because I love this cone of silence.
@@ -629,7 +629,7 @@ Well, and when you do a podcast like this where there's no actual off camera pro
 Indeed
 
 [00:14:35] Will:  
-mistakes are made. So yeah, behind the sausage making from courtesy of your mom.
+Mistakes are made. So yeah, behind the sausage making from courtesy of your mom.
 
 [00:14:39] Adam:  
 So happy New Year!
@@ -680,7 +680,7 @@ So before I know what you’re gonna talk about.
 Yeah,
 
 [00:15:24] Norm:  
-it's made in America.
+It's made in America.
 
 [00:15:28] Adam:  
 Yeah,
@@ -689,7 +689,7 @@ Yeah,
 OJ Simpson
 
 [00:15:28] Adam:  
-made in America.
+Made in America.
 
 [00:15:30] Will:  
 I haven't watched it yet.
@@ -698,7 +698,7 @@ I haven't watched it yet.
 One of the
 
 [00:15:32] Norm:  
-so we talked about in our last podcast, but our last one of the year, our favorite piece of the media, and Adam said in two well respected media journalists rated this Yeah, documentary series, ESPN documentary series, which is on iTunes and on Hulu.
+So we talked about in our last podcast, but our last one of the year, our favorite piece of the media, and Adam said in two well respected media journalists rated this Yeah, documentary series, ESPN documentary series, which is on iTunes and on Hulu.
 
 [00:15:46] Adam:  
 Yep.
@@ -707,7 +707,7 @@ Yep.
 For people who want to watch it as their favorite show of 2016,
 
 [00:15:51] Will:  
-and it's made in America, not the people versus OJ Simpson.
+And it's made in America, not the people versus OJ Simpson.
 
 [00:15:51] Adam:  
 That's correct. It's which is also amazing, Ryan Murphy's * The People vs. O.J. Simpson* is astounding, and if you and as a companion piece to * Made in America*, you get to really see how unbelievable the cast of * The People vs. O.J. Simpson* really is. And I want to call out Sarah Paulson's Marsha Clark.
@@ -719,7 +719,7 @@ Oh, she's awesome, though!
 Is astounding. I mean, these weird little vocal inflections that Martha, Marsha Clark has
 
 [00:16:22] Norm:  
-but you would want to watch * Made in America* first.
+But you would want to watch * Made in America* first.
 
 [00:16:24] Adam:  
 I think you would.
@@ -734,19 +734,19 @@ Is it eight hours?
 [unclear: eight hours, nine eight hours / It’s eight hours].
 
 [00:16:29] Adam:  
-eight hours
+Eight hours
 
 [00:16:30] Norm:  
-over three like three hour episodes,
+Over three like three hour episodes,
 
 [00:16:32] Adam:  
-and it's confusing because it says part one, part two,
+And it's confusing because it says part one, part two,
 
 [00:16:37] Norm:  
 Yeah,
 
 [00:16:37] Adam:  
-three, but each part has like interior parts, chapters. So it's very. We actually screwed up, my wife and I, and we watched the last three hours first.
+Three, but each part has like interior parts, chapters. So it's very. We actually screwed up, my wife and I, and we watched the last three hours first.
 
 [00:16:49] Norm:  
 Oh no!
@@ -776,7 +776,7 @@ Right? And then we watched one, two, three, four, five, and then we watched the 
 Yeah.
 
 [00:17:20] Adam:  
-a second time. It is an amazing, an incredible document, and I was talking to a friend of mine Adrian [unclear: Lekan / Lacon / Lacan] who's a wonderful documentary filmmaker, and she was saying that she was expressing opinions about certain documentaries that tend to show you misery in a way that she feels is exploitative, both to the subject and to our emotions.
+A second time. It is an amazing, an incredible document, and I was talking to a friend of mine Adrian [unclear: Lekan / Lacon / Lacan] who's a wonderful documentary filmmaker, and she was saying that she was expressing opinions about certain documentaries that tend to show you misery in a way that she feels is exploitative, both to the subject and to our emotions.
 
 [00:17:49] Norm:  
 And there are parts of this that are difficult to watch.
@@ -785,16 +785,16 @@ And there are parts of this that are difficult to watch.
 Well, and this is what I brought up to her. As I said, look, I don't know how you feel about. Made in America, but Made in America is not just about the O.J. Simpson trial. It's about our whole culture and how it looks at an African American man, how it looks at celebrity, how it looks at football, how it looks, looked at O.J., how he placed within our culture, how we placed him. It's an amazing deep dive into into this into everything you can think of about the subject of O.J. Simpson and what it meant to us as a culture
 
 [00:18:19] Norm:  
-and the symbol that he represented. And I think contextually today, 20 years later, I think a lot of the viewers never experienced that. I mean, even
+And the symbol that he represented. And I think contextually today, 20 years later, I think a lot of the viewers never experienced that. I mean, even
 
 [00:18:29] Will:  
-like you're on the like
+Like you're on the like
 
 [00:18:31] Norm:  
 I’m on the tail end
 
 [00:18:32] Will:  
-like eight when O.J. murdered
+Like eight when O.J. murdered
 
 [00:18:33] Norm:  
 Yeah I mean
@@ -812,7 +812,7 @@ There's no mystery. There's no mystery. I,
 You know,
 
 [00:18:43] Adam:  
-like you there's just none.
+Like you there's just none.
 
 [00:18:45] Will:  
 It's completely different conversation.
@@ -821,7 +821,7 @@ It's completely different conversation.
 It's not a spoiler. Yeah, not a spoiler. But like the context of like what he meant to America as a celebrity, as a football player, as a spokesperson,
 
 [00:18:55] Adam:  
-what he meant to himself,
+What he meant to himself,
 
 [00:18:57] Norm:  
 And all of that. You may get pieces of that, but it’s. you’ve this encapsulates it all in eight hours, and then gives you about the story of L.A.,
@@ -833,31 +833,31 @@ the story of Los Angeles, the story of racial relations in Los Angeles, and by e
 But with human foibles and human like they if they you feel empathy for them because you feel like they made mistakes whether they admit that they made mistakes or not,
 
 [00:19:54] Adam:  
-and you feel like they're trying to be honest. That's maybe the thing is that sometimes you watch a documentary and you feel like this guy's putting one over on me, and this time you watch it and Fuhrman, who's a really Complex and complicated dude, and I like I don't like that dude. Let's I'll state state that outright. But you know what? He's sitting there in this interview, and I can see that he's really trying to be honest, and he is delving. And the filmmakers are to be commended, and so is he for sitting there and trying to unpack this shit.
+And you feel like they're trying to be honest. That's maybe the thing is that sometimes you watch a documentary and you feel like this guy's putting one over on me, and this time you watch it and Fuhrman, who's a really Complex and complicated dude, and I like I don't like that dude. Let's I'll state state that outright. But you know what? He's sitting there in this interview, and I can see that he's really trying to be honest, and he is delving. And the filmmakers are to be commended, and so is he for sitting there and trying to unpack this shit.
 
 [00:20:26] Norm:  
 And I, actually, I think he's probably the most interesting character that they got to interview. But the jurors, the two jurors,
 
 [00:20:32] Adam:  
-dudes, those two jurors, the woman in the yellow is astounding.
+Dudes, those two jurors, the woman in the yellow is astounding.
 
 [00:20:37] Norm:  
 But the other woman, the younger one,
 
 [00:20:38] Adam:  
-the other one, the older woman,
+The other one, the older woman,
 
 [00:20:40] Norm:  
-they'll both. Yeah,
+They'll both. Yeah,
 
 [00:20:40] Adam:  
 Yeah,
 
 [00:20:40] Norm:  
-it's yeah, it's
+It's yeah, it's
 
 [00:20:42] Adam:  
-they have interviews with jurors that will absolutely knock your freaking socks off.
+They have interviews with jurors that will absolutely knock your freaking socks off.
 
 [00:20:46] Will:  
 I can't imagine because they were sequestered for what, like, nine months or something insane.
@@ -866,7 +866,7 @@ I can't imagine because they were sequestered for what, like, nine months or som
 It was almost a year, yeah.
 
 [00:20:50] Adam:  
-so one of the jurors. There's this great moment when they ask this younger juror, she's African American, and they say, " You watched a trial that took. Two hundred and I'm gonna
+So one of the jurors. There's this great moment when they ask this younger juror, she's African American, and they say, " You watched a trial that took. Two hundred and I'm gonna
 
 [00:21:02] Norm:  
 260 days.
@@ -881,28 +881,28 @@ And it took you three hours to come to how could, how’s that justice?
 And she says,
 
 [00:21:08] Norm:  
-and this is one of the rare moments in documentary where you hear the interviewer
+And this is one of the rare moments in documentary where you hear the interviewer
 
 [00:21:08] Adam:  
 Right.
 
 [00:21:08] Norm:  
-come in because you normally don't get that,
+Come in because you normally don't get that,
 
 [00:21:13] Adam:  
 Right? And he says, 260 days. How the hell can you come to a conclusion in three hours? And she said, how many days was it? And he says, two hundred sixty-three. And she says,
 
 [00:21:22] Norm:  
-two hundred sixty-two nights alone, going back to the hotel room,
+Two hundred sixty-two nights alone, going back to the hotel room,
 
 [00:21:27] Adam:  
-not being able to read any media,
+Not being able to read any media,
 
 [00:21:27] Will:  
 Thinking about it.
 
 [00:21:27] Adam:  
-not being able to talk to your family, not being able to do anything except go into the hotel room for the better part of a year. And it's not like that's an explanation, but she's giving you and she has a really impressive way of giving you an insight into how complicated it was for the jury.
+Not being able to talk to your family, not being able to do anything except go into the hotel room for the better part of a year. And it's not like that's an explanation, but she's giving you and she has a really impressive way of giving you an insight into how complicated it was for the jury.
 
 [00:21:46] Will:  
 Oh, I mean, I can't imagine. Like you look at something like Survivor, where people are taken out on an island and dumped there, away from family and friends, for 20 days. And this is 262 nights is insane.
@@ -929,7 +929,7 @@ Right. It's what the thing uncovers about us helps us see about ourselves. There
 No, no, I was trying to think about it because like no, it is
 
 [00:23:33] Adam:  
-it's archival footage. It's interview footage with the with many of the major players now.
+It's archival footage. It's interview footage with the with many of the major players now.
 
 [00:23:38] Norm:  
 Yeah, and when you think of documentary and how a lot of documentaries are done they interview their pool of people and they go for hours, and you have everyone they interview typically in documentary tell the same like ask them the same questions,
@@ -998,7 +998,7 @@ Yeah, it was incredible.
 So this is people. This is OJ Simpson made in America. Made in America versus OJ Simpson. Not people versus
 
 [00:27:23] Adam:  
-good, but which is Ryan Murphy's People Versus Those, is is is talking about melodrama. It's much more melodrama, but man, it's great.
+Good, but which is Ryan Murphy's People Versus Those, is is is talking about melodrama. It's much more melodrama, but man, it's great.
 
 [00:27:30] Will:  
 Cool. Can we talk about La La Land?
@@ -1016,7 +1016,7 @@ I don't mean to give a song and dance to.
 Oh my goodness,
 
 [00:27:37] Will:  
-it's a completely different kind of LA movie. Gina and I took advantage of a babysitter on New Year's and went to a movie before we came to the party.
+It's a completely different kind of LA movie. Gina and I took advantage of a babysitter on New Year's and went to a movie before we came to the party.
 
 [00:27:45] Adam:  
 Oh, lovely.
@@ -1073,7 +1073,7 @@ Yeah, and you’re in this campy, awesome, crazy. And I agree with you. And it's
 Yeah.
 
 [00:29:02] Adam:  
-one of its biggest influences,
+One of its biggest influences,
 
 [00:29:02] Unknown speaker:  
 Yeah.
@@ -1103,7 +1103,7 @@ And I was, and I felt pandered to.
 Ah,
 
 [00:29:23] Norm:  
-so endlessly pandered to.
+So endlessly pandered to.
 
 [00:29:24] Adam:  
 Interesting.
@@ -1154,16 +1154,16 @@ It's an achievement.
 Yeah,
 
 [00:30:37] Norm:  
-like you can't make that movie. Like it's one of those things you think you can't make a movie like that today, and then they did.
+Like you can't make that movie. Like it's one of those things you think you can't make a movie like that today, and then they did.
 
 [00:30:44] Adam:  
 Well, and they did it pretty cheaply, if I remember correctly.
 
 [00:30:46] Will:  
-thirty mil, right? Which I mean, look, it's yeah, like yeah, yeah. I was so interested in that I walked out of the theater and was like, how much did that movie cost to make? It was it's like a $5 million thing that they used their own money and didn't do anything else for. And it was a yeah thirty million
+Thirty mil, right? Which I mean, look, it's yeah, like yeah, yeah. I was so interested in that I walked out of the theater and was like, how much did that movie cost to make? It was it's like a $5 million thing that they used their own money and didn't do anything else for. And it was a yeah thirty million
 
 [00:31:02] Adam:  
-thirty million is almost for free in Hollywood. Well, it’s not quite, but it's really really inexpensive for a movie starring Ryan Gosling and Emma Stone.
+Thirty million is almost for free in Hollywood. Well, it’s not quite, but it's really really inexpensive for a movie starring Ryan Gosling and Emma Stone.
 
 [00:31:13] Will:  
 Well, it’s but John Waters years ago wrote an essay about how it's impossible to get an $8 million movie made today. Yeah. The thing that I realized is that the meta awareness of the people that created that film of what audiences expect at specific moments and because of specific setups and as our as the audiences
@@ -1178,13 +1178,13 @@ Yeah, maturity, well even cinematically too. So let's see, there was the shot wh
 Yeah,
 
 [00:31:35] Will:  
-even better example
+Even better example
 
 [00:31:44] Norm:  
-they walked away from each other and then they had
+They walked away from each other and then they had
 
 [00:31:45] Adam:  
-spoilers
+Spoilers
 
 [00:31:46] Will:  
 Minor, minor. Minor spoilers. Minor, minor. So there's a scene in the trailer where they she sees him getting sacked. She walks into this club. She sees him getting sacked, and then they walk up and in the trailer they kiss. And you're like, oh, this is that it's that kind of movie. I love that kind of movie. I'm just In the actual film, they showed a different take of that action, and it was your expectation is so strong. Oh, this is the meet cute, right? They're going to come up, they're going to meet each other, it’s, and then we're going to see a love story that goes on for the next hour and a half, and it doesn't happen, and like it's that kind of playing with expectations is something that just like Joss Whedon does really well in the Avengers movies and it's so neat to see that happening in other places because it’s really rewards you for paying attention in a way that a lot of modern media kind of doesn’t, which I like. I was I really liked the movie a lot. [unclear: I thought it was crazy / I thought it was great]
@@ -1193,7 +1193,7 @@ Minor, minor. Minor spoilers. Minor, minor. So there's a scene in the trailer wh
 I also loved the tension of the of that last song and so bigger spoiler:the end of the film is is Ryan Gosling in his club playing a song that Emma Watson is in the audience watching with her husband and
 
 [00:32:55] Will:  
-future Emma Watson, yeah, or not Emma Stone,
+Future Emma Watson, yeah, or not Emma Stone,
 
 [00:32:57] Adam:  
 Emma Stone. Excuse me, Emma Watson, Emma Stone. My apologies. It’s a different movie. Emma Stone, and I watched that and thought, " Oh, this is him going through all of his regrets and the things he wished he'd done differently." And then I realized, " Oh, no, no, no, no, no! He's playing the song, but he's communicating something to her, so it's her point of view."
@@ -1223,7 +1223,7 @@ So, and for that reason, I liked it more than Five Hundred Days of Summer.
 That that’s what I was going to say, yeah. Which
 
 [00:33:59] Norm:  
-is a parallel.
+Is a parallel.
 
 [00:34:00] Will:  
 It could have the other side of this could have been Five Hundred Days of Summer.
@@ -1274,7 +1274,7 @@ Go see La La Land. Nothing we’ve said will spoil this movie for you.
 Yeah, and it's
 
 [00:35:28] Adam:  
-it's really really lovely, and more than that, in an age where everything is a franchise, is a remake, is a reboot, this is an original idea, an original movie that we need more of. The world would be better if more movies were trying to cast their net as wide as La La Land does.
+It's really really lovely, and more than that, in an age where everything is a franchise, is a remake, is a reboot, this is an original idea, an original movie that we need more of. The world would be better if more movies were trying to cast their net as wide as La La Land does.
 
 [00:35:50] Will:  
 I said last week that it looked like the kind of thing that Neil Patrick Harris should have been in, which was completely wrong. Couldn't have been more, I think, like my thought was oh it's an Anna Kendrick Neil Patrick Harris movie that other people are in. I was wrong. I apologize.
@@ -1328,7 +1328,7 @@ And I can’t, I’ve been trying to do my own Churchill the whole week because 
 Well, you know that Gary Oldman also just played him in a movie that they just finished. You got to look up. You got to Google Gary Oldman
 
 [00:36:40] Will:  
-or something.
+Or something.
 
 [00:36:40] Adam:  
 It, it’s. You got to look up Gary Oldman. Hold on, I'm going to show it to you now.
@@ -1346,7 +1346,7 @@ That's amazing casting. It’s written by Peter Morgan, who's a screenwriter and
 Okay,
 
 [00:37:04] Adam:  
-which is wonderful.
+Which is wonderful.
 
 [00:37:05] Norm:  
 Which is a wonderful, wonderful film.
@@ -1358,7 +1358,7 @@ That's the Helen Mirren one.
 Yes. So he actually wrote a bunch of movies. He did, The Queen is actually part of his Tony Blair trilogy. So he had
 
 [00:37:16] Adam:  
-that's
+That's
 
 [00:37:16] Norm:  
 Oh, that’s amazing.
@@ -1409,13 +1409,13 @@ And you got to watch the I'd say watch the Queen again.
 Okay,
 
 [00:37:45] Norm:  
-and then watch the Crown. There's also if you have HBO there's the special relationship, which is Tony Blair and President Clinton.
+And then watch the Crown. There's also if you have HBO there's the special relationship, which is Tony Blair and President Clinton.
 
 [00:37:51] Will:  
 Right.
 
 [00:37:52] Norm:  
-and that was it's part of that Tony Blair trilogy. It's like this Peter Morgan cinematic universe,
+And that was it's part of that Tony Blair trilogy. It's like this Peter Morgan cinematic universe,
 
 [00:37:56] Will:  
 Oh, fascinating.
@@ -1484,7 +1484,7 @@ Yeah.
 And one city super bifurcated because Juarez doesn't look anything like El Paso, and the difference is really stark. And this starkness is part of the plot of the film. Really wonderful,
 
 [00:40:05] Norm:  
-and the team that he had for Sicario, Roger Deakins, cinematographer. And also the composer, same team for Blade Runner, the score also incredible.
+And the team that he had for Sicario, Roger Deakins, cinematographer. And also the composer, same team for Blade Runner, the score also incredible.
 
 [00:40:16] Adam:  
 The score is really incredible, and he uses this musical motif in Sicario of this like bump, bump, bump. I mean,
@@ -1523,7 +1523,7 @@ I saw Sing yesterday.
 Sing. Oh,
 
 [00:41:24] Will:  
-the Illumination, the Despicable Me.
+The Illumination, the Despicable Me.
 
 [00:41:27] Adam:  
 How is it?

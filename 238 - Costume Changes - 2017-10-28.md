@@ -20,7 +20,7 @@ We're back
 All back.
 
 [00:00:11] Will:  
-from outer space.
+From outer space.
 
 [00:00:13] Norm:  
 Yes.
@@ -89,7 +89,7 @@ It's really bad. I mean,
 Starbucks is less bad but
 
 [00:01:30] Adam:  
-still bad.
+Still bad.
 
 [00:01:31] Will:  
 Starbucks is bad, too.
@@ -161,7 +161,7 @@ Yeah,
 like the actual event. It was a one of those live. His all his music was played
 
 [00:02:51] Will:  
-before you went on this trip. You described. You said, " Hey, I'm going to Michael Giacchino's birthday party at Royal Albert Hall."
+Before you went on this trip. You described. You said, " Hey, I'm going to Michael Giacchino's birthday party at Royal Albert Hall."
 
 [00:02:56] Adam:  
 How did you imagine?
@@ -197,10 +197,10 @@ But are those people you mentioned? Are they in the audience? Is there is it a V
 So
 
 [00:04:05] Norm:  
-hovering around
+Hovering around
 
 [00:04:07] Adam:  
-it ended up being kind of like a destination wedding because we were all staying in the same hotel, and because we were all basically from the East and West Coast, every night we held the bar until like four a.m.
+It ended up being kind of like a destination wedding because we were all staying in the same hotel, and because we were all basically from the East and West Coast, every night we held the bar until like four a.m.
 
 [00:04:17] Will:  
 Can you imagine? Just be a normal person staying in that hotel. You walk in and like there's you're like an American tourist in London, and you walk in and it's like, is that JJ Abrams over there in the corner?
@@ -320,7 +320,7 @@ In fact, I was who was I talking to? I think Colin Trevorrow. No, it was maybe A
 Oh, man,
 
 [00:06:56] Adam:  
-at 10 and 12 years old with the like the teen dreams of working with Spielberg, and then he works with Spielberg. They played Super Eight.
+At 10 and 12 years old with the like the teen dreams of working with Spielberg, and then he works with Spielberg. They played Super Eight.
 
 [00:07:57] Will:  
 Did he score Super Eight?
@@ -377,7 +377,7 @@ kill time if you need between setups or whatever.
 Exactly
 
 [00:09:02] Adam:  
-just a little bit. And that's a fun gig to do, you know. It's not a you're just moving things forward, and that was really entertaining.
+Just a little bit. And that's a fun gig to do, you know. It's not a you're just moving things forward, and that was really entertaining.
 
 [00:09:12] Will:  
 That's rad,
@@ -455,7 +455,7 @@ Very good.
 Oh, awesome. Yeah, the last time I did Colbert, or maybe two times ago, I was backstage with my mom and my lawyer Joel was also there, and I took a selfie with the three of them, and I wrote, " My mom, my lawyer, and I backstage at Colbert," and someone wrote, " Do you always bring your lawyer and your mother to every appearance
 
 [00:10:53] Will:  
-as your attorney?" Joel never makes as your attorney. He doesn't seem like that. That he
+As your attorney?" Joel never makes as your attorney. He doesn't seem like that. That he
 
 [00:10:58] Adam:  
 He's my friend first and foremost. If I had to give up one, I'd give up the attorney part.
@@ -509,7 +509,7 @@ Yeah,
 Oh, awesome,
 
 [00:12:15] Norm:  
-like a 40 minute video that’ll be up on Tested in a few weeks.
+Like a 40 minute video that’ll be up on Tested in a few weeks.
 
 [00:12:18] Adam:  
 Stunning!
@@ -530,7 +530,7 @@ So I also came across, and I'll have to get you the link so we can post it here.
 Okay,
 
 [00:12:41] Adam:  
-and there is seven and a half hours on Fincher.
+And there is seven and a half hours on Fincher.
 
 [00:12:45] Norm:  
 Wow,
@@ -539,13 +539,13 @@ Wow,
 That seems right,
 
 [00:12:47] Adam:  
-and I watched it all.
+And I watched it all.
 
 [00:12:48] Will:  
 Yeah,
 
 [00:12:49] Adam:  
-this week.
+This week.
 
 [00:12:49] Norm:  
 So this is like the antithesis of like your three minute
@@ -554,7 +554,7 @@ So this is like the antithesis of like your three minute
 Yeah
 
 [00:12:49] Norm:  
-like snack YouTube
+Like snack YouTube
 
 [00:12:55] Adam:  
 deep deep dive into Fincher's aesthetics, his development. Beginning with his music video, his commercial work, his stuff for Industrial Light and Magic and Colossal Pictures, moving on to music videos, then to film, Alien Three, ups and downs, films that did great, films that did poorly, but also his developing aesthetic and style.
@@ -569,13 +569,13 @@ It's a little like nerd writer. It's a little like every frame of painting, but 
 Yeah,
 
 [00:13:18] Adam:  
-it was terrific.
+It was terrific.
 
 [00:13:24] Will:  
 Cameron Beyl,
 
 [00:13:24] Adam:  
-what's that?
+What's that?
 
 [00:13:24] Will:  
 I think is the director. Is the filmmaker who does the essays?
@@ -614,7 +614,7 @@ No, it's okay. It's just a really intense film. Like it's hard to watch.
 Yeah,
 
 [00:14:08] Will:  
-it's uncomfortable.
+It's uncomfortable.
 
 [00:14:12] Norm:  
 Does Mindhunter feel like Zodiac?
@@ -659,7 +659,7 @@ My, I have I've spent more time than I probably care to admit trying to isolate 
 Yeah. the [unclear: / dominus]
 
 [00:16:26] Will:  
-yes, yeah, yeah, exactly, and because I think that would make such a such an amazing horrible ringtone. Oh my god! Like the most obnoxious ringtone is the tittering laugh every time it rings. You're like, oh, I'm happy.
+Yes, yeah, yeah, exactly, and because I think that would make such a such an amazing horrible ringtone. Oh my god! Like the most obnoxious ringtone is the tittering laugh every time it rings. You're like, oh, I'm happy.
 
 [00:16:37] Adam:  
 Wow, that's good.
@@ -695,10 +695,10 @@ Wow.
 Yeah, no, I'm just you have
 
 [00:18:08] Will:  
-trigger warning. I, I, I mean, the thing I love about Fincher is he kind of he has same he follows the same things, but he never really does the same thing twice. Like, like each of his movies stands alone and is a either shot in a completely unique way or is is a completely unique kind of story or is you know yeah
+Trigger warning. I, I, I mean, the thing I love about Fincher is he kind of he has same he follows the same things, but he never really does the same thing twice. Like, like each of his movies stands alone and is a either shot in a completely unique way or is is a completely unique kind of story or is you know yeah
 
 [00:18:28] Adam:  
-totally well so you know Tarantino is fond of saying that he writes movies so that if you came in anywhere in the movie you'd be like how did we get here
+Totally well so you know Tarantino is fond of saying that he writes movies so that if you came in anywhere in the movie you'd be like how did we get here
 
 [00:18:28] Will:  
 Yeah
@@ -707,10 +707,10 @@ Yeah
 Right like you
 
 [00:18:38] Will:  
-that makes sense
+That makes sense
 
 [00:18:38] Adam:  
-and Fincher every time I hear about a new project of Fincher's I think how is that going to work I thought that when I heard he's going to make a Facebook movie
+And Fincher every time I hear about a new project of Fincher's I think how is that going to work I thought that when I heard he's going to make a Facebook movie
 
 [00:18:46] Will:  
 Yeah.
@@ -737,7 +737,7 @@ I mean the thing about it is after he made the Facebook movie and it was amazing
 Yeah,
 
 [00:19:05] Adam:  
-that opening dialogue between Rooney Mara and
+That opening dialogue between Rooney Mara and
 
 [00:19:05] Will:  
 Jesse Eisenberg
@@ -749,10 +749,10 @@ Jesse Eisenberg in the in
 Actors.
 
 [00:19:13] Adam:  
-the Social Network is remarkable. Is a totally mind blowing bit of the. It's perfect writing, perfect camera design, direction, everything,
+The Social Network is remarkable. Is a totally mind blowing bit of the. It's perfect writing, perfect camera design, direction, everything,
 
 [00:19:26] Norm:  
-and legendary. How many takes?
+And legendary. How many takes?
 
 [00:19:28] Adam:  
 97 takes.
@@ -785,13 +785,13 @@ Well, and I appreciated. Did you see the story this week about Fincher having sa
 Yes,
 
 [00:20:20] Adam:  
-he was.
+He was.
 
 [00:20:20] Norm:  
 Yeah, and he said,
 
 [00:20:22] Adam:  
-and he was like, " No way, no way."
+And he was like, " No way, no way."
 
 [00:20:22] Will:  
 Yeah,
@@ -854,7 +854,7 @@ I have also been listening to a new podcast. I can't remember if we've spoken ab
 No,
 
 [00:22:13] Adam:  
-oh, it's so good. Podcast by Karina Longworth.
+Oh, it's so good. Podcast by Karina Longworth.
 
 [00:22:22] Will:  
 It's amazing.
@@ -932,7 +932,7 @@ Over 15 or 16 questions
 We should play that one day. Just have the phone out here and it's play. It
 
 [00:25:46] Adam:  
-get like 20 of us.
+Get like 20 of us.
 
 [00:25:47] Will:  
 Yeah, get all the brains. We need to get the brains.
@@ -986,7 +986,7 @@ We should record another one on Tuesday.
 There will be one. That will be Halloween. Actually,
 
 [00:26:32] Adam:  
-on Tuesday
+On Tuesday
 
 [00:26:33] Norm:  
 I believe [unclear: / so].
@@ -1061,7 +1061,7 @@ Yes. Yeah. Yeah. This I guess this will go out the morning live show. You're in 
 Stop by the Castro Theatre
 
 [00:27:28] Norm:  
-the Castro Theatre and hang out with us.
+The Castro Theatre and hang out with us.
 
 [00:27:29] Adam:  
 There's still some tickets available. Yeah. A couple dozen.
@@ -1139,10 +1139,10 @@ America.
 And if you are easily offended, I would encourage you to steer clear. Carl's co-host is a friend of his that he met at let's say late night establishment that involves dancing, perhaps. And also, there is a talking fleshlight. So,
 
 [00:28:03] Norm:  
-all right,
+All right,
 
 [00:28:03] Will:  
-talking fleshlight.
+Talking fleshlight.
 
 [00:28:40] Adam:  
 Oh, I thought that's what you said.

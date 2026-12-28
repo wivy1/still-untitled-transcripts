@@ -38,7 +38,7 @@ We watched three movies from this from similar era
 Okay.
 
 [00:00:31] Adam:  
-in movie time, and of course, for me, the most important time in movies is the early '80s. Like this is where for me,
+In movie time, and of course, for me, the most important time in movies is the early '80s. Like this is where for me,
 
 [00:00:44] Will:  
 It’s because of your age, right?
@@ -80,7 +80,7 @@ First Blood's amazing, and it was lovely to see all three of these. So, just in 
 That’s a fabulous movie.
 
 [00:01:09] Adam:  
-and then we watched 48 Hours.
+And then we watched 48 Hours.
 
 [00:01:20] Will:  
 I've never seen 48 Hours.
@@ -176,7 +176,7 @@ Right, yeah.
 Yeah,
 
 [00:03:11] Adam:  
-holy crap! It's just like I can't even breathe.
+Holy crap! It's just like I can't even breathe.
 
 [00:03:11] Will:  
 Yeah.
@@ -200,7 +200,7 @@ My best friend in high school and I used to just call each other up all the time
 Well,
 
 [00:03:40] Norm:  
-some of those movies blend.
+Some of those movies blend.
 
 [00:03:42] Will:  
 Beverly Hills Cop, though, man. Beverly Hills Cop is like you have Judge Reinhold on one side playing perfect straight man,
@@ -323,7 +323,7 @@ really well really amazing. Forty eight hours has the worst racial and sexual po
 It’s, yeah,
 
 [00:05:50] Adam:  
-like Nick Nolte spends the movie calling Eddie Murphy. Every racial epithet that there is,
+Like Nick Nolte spends the movie calling Eddie Murphy. Every racial epithet that there is,
 
 [00:05:57] Will:  
 it's like the John Pryor free association skit from SNL in '76, made into a feature length film.
@@ -401,7 +401,7 @@ Well, I mean that that that whole that whole kind of movie kind of peaked and di
 Yeah,
 
 [00:08:29] Will:  
-for a long time.
+For a long time.
 
 [00:08:30] Adam:  
 I haven't researched enough to think about to see if I have an opinion about where the action movie got quick and to the point where you know all of those things that started to happen is really fascinating.
@@ -416,7 +416,7 @@ The other guys, yeah, all the rock movies.
 I mean, people don’t realize that.
 
 [00:08:52] Will:  
-all the Fast and the Furious movies. Really,
+All the Fast and the Furious movies. Really,
 
 [00:08:53] Adam:  
 I don't know if people realize that Stallone wrote Rocky and invented that genre of triumph over adversity film. And to be clear, he wrote it and kept on peddling it around, knowing it would be his vehicle, and turned down $1 million to sell the script without him attached.
@@ -425,7 +425,7 @@ I don't know if people realize that Stallone wrote Rocky and invented that genre
 Wow,
 
 [00:09:11] Adam:  
-because he knew it was his vehicle.
+Because he knew it was his vehicle.
 
 [00:09:13] Will:  
 So it was made.
@@ -434,7 +434,7 @@ So it was made.
 Rudy also, to be fair,
 
 [00:09:15] Adam:  
-but Rudy's way after.
+But Rudy's way after.
 
 [00:09:15] Norm:  
 Way after,
@@ -455,7 +455,7 @@ Rudy, Rudy, the Notre Dame football game
 Yeah.
 
 [00:09:23] Will:  
-with Sean Elliott,
+With Sean Elliott,
 
 [00:09:28] Norm:  
 He triumphed over adversity, Sean Astin,
@@ -500,13 +500,13 @@ And he created those genres in the '80s.
 Yes,
 
 [00:09:51] Norm:  
-and he's come full circle. So,
+And he's come full circle. So,
 
 [00:09:52] Adam:  
 Well, and we've talked about " Long Kiss Goodnight" on the podcast. That is,
 
 [00:09:55] Will:  
-we haven't talked about that on the podcast. I don't think
+We haven't talked about that on the podcast. I don't think
 
 [00:09:57] Adam:  
 Shane Black's " Long Kiss Goodnight" is one of my all-time favorite action movies.
@@ -518,7 +518,7 @@ Is that the Remy? That's the
 Renny Harlin
 
 [00:10:03] Will:  
-and
+And
 
 [00:10:04] Adam:  
 Geena Davis, [unclear: Post], Samuel Jackson, David Morse.
@@ -554,7 +554,7 @@ God, I don't think you know. I don’t think I’ve ever seen Cobra. Or if I did
 I can’t. Stallone, right? Stallone
 
 [00:10:38] Norm:  
-glasses.
+Glasses.
 
 [00:10:38] Will:  
 Oh yeah.
@@ -593,7 +593,7 @@ Right, right, right. Yeah,
 Here’s how we open.
 
 [00:11:06] Adam:  
-and his name is Rock Star because he's a rock climber. But over the top is Sylvester Stallone's Rocky type of movie, except the sport that they're battling in is arm wrestling.
+And his name is Rock Star because he's a rock climber. But over the top is Sylvester Stallone's Rocky type of movie, except the sport that they're battling in is arm wrestling.
 
 [00:11:19] Will:  
 Oh, right, I’ve seen this.
@@ -608,7 +608,7 @@ I've seen this.
 Oh yeah, and you know that he's about to get in the zone, quote unquote, when he turns his baseball cap backwards,
 
 [00:11:29] Will:  
-and the climactic scene has like metal spikes on each side of the arm wrestling.
+And the climactic scene has like metal spikes on each side of the arm wrestling.
 
 [00:11:36] Adam:  
 Maybe I don't even remember. I was a projectionist for that movie, and I don't remember much of it.
@@ -659,7 +659,7 @@ Captain America, Steve Rogers'
 Yeah,
 
 [00:12:08] Norm:  
-catch-up notebook.
+Catch-up notebook.
 
 [00:12:11] Will:  
 Wow. Yeah. Okay, so should we? I think we need to. If we're going to change topics, we need to shift gears. This is the time for it to happen.
@@ -668,16 +668,16 @@ Wow. Yeah. Okay, so should we? I think we need to. If we're going to change topi
 I think it's time to shift gears, but I am sure in this thread we'll get some suggestions for other movies, other arcs of the action movie to pay attention to, and I'd love to hear the suggestions
 
 [00:12:30] Norm:  
-and hear them as pairings.
+And hear them as pairings.
 
 [00:12:30] Adam:  
 Yeah,
 
 [00:12:30] Norm:  
-two or three,
+Two or three,
 
 [00:12:32] Adam:  
-two or three. It's just it's really great.
+Two or three. It's just it's really great.
 
 [00:12:34] Will:  
 Yeah, more '80s action movies, man.
@@ -710,10 +710,10 @@ So you have Karl.
 We corresponded. He's
 
 [00:12:58] Norm:  
-we have a theater here that we have
+We have a theater here that we have
 
 [00:13:00] Adam:  
-a theater here.
+A theater here.
 
 [00:13:00] Will:  
 Relationship.
@@ -794,13 +794,13 @@ And they all found it different ways because the source weren't there. Like DeFo
 I think he probably watched a lot of all the original series episodes,
 
 [00:14:36] Adam:  
-and Pine did it his own. I mean, with just a wonderful amount of swagger. I love his Kirk.
+And Pine did it his own. I mean, with just a wonderful amount of swagger. I love his Kirk.
 
 [00:14:41] Norm:  
 Yeah,
 
 [00:14:42] Will:  
-the thing that they did is they may did it without making it karaoke. Right, right. Like that was the danger: is that it would be really easy to go out and do Kirk Spock bones karaoke.
+The thing that they did is they may did it without making it karaoke. Right, right. Like that was the danger: is that it would be really easy to go out and do Kirk Spock bones karaoke.
 
 [00:14:52] Adam:  
 He did it with. I feel like the two things he grabbed were the swagger and the bedroom eyes. Right there's a way and way.
@@ -839,7 +839,7 @@ That was 7.5. We need to get there somewhere.
 We did. Um. Yeah,
 
 [00:15:22] Norm:  
-and we didn't talk about it last week.
+And we didn't talk about it last week.
 
 [00:15:23] Adam:  
 One of my heroes came to San Francisco, and we got to spend some time with him. His name is Theo Jansen, and he is the inventor, creator, father of the Strandbeest, which are the multi-legged walking robots that I'm obsessed with. I have the whole shelf here behind me. Hold on. Yeah, I'll grab it.
@@ -854,7 +854,7 @@ Wow, really?
 And yeah, the story of how he came up with them is fascinating because he was a physicist
 
 [00:16:06] Adam:  
-building computer algorithms to take a look at walking.
+Building computer algorithms to take a look at walking.
 
 [00:16:06] Will:  
 Wow.
@@ -863,7 +863,7 @@ Wow.
 Yeah,
 
 [00:16:11] Norm:  
-evolutionary algorithms because he is fascinated with the idea of evolution.
+Evolutionary algorithms because he is fascinated with the idea of evolution.
 
 [00:16:14] Adam:  
 He is, and he thinks about them as evolving, so that they have skeletal structures and they have lungs and organs. In fact, many of them are wind powered, not directly but indirectly. So the wind actually builds pressure within a chamber built into it that he calls a wind stomach.
@@ -884,7 +884,7 @@ Right? You can make them walk by just pushing them. But he puts them on the beac
 But like when he like this one that's in front of us, the demo one, which is one of the ones from one of the Japanese
 
 [00:16:57] Norm:  
-model kits.
+Model kits.
 
 [00:16:58] Will:  
 Model kits. Like this one has a wind powering a drivetrain, right?
@@ -899,7 +899,7 @@ I think the one he built is out of cardboard.
 Cardboard. Yeah,
 
 [00:17:16] Will:  
-like cardboard tubes.
+Like cardboard tubes.
 
 [00:17:17] Norm:  
 Yes, that has this shape. Yeah, yeah, a cardboard flat flat cardboard.
@@ -935,7 +935,7 @@ They had at Maker Faire like a two-leg-wide or four-leg-wide segment in the Expl
 Yeah,
 
 [00:18:00] Will:  
-and even that was transfixing.
+And even that was transfixing.
 
 [00:18:00] Adam:  
 Right,
@@ -1019,7 +1019,7 @@ No, so many people when we talk about Strandbeest, we associate it with one the 
 Oh, there's a whole central framework that has to be incredibly rigid. He talked to me about that. Like, if you're going to make it weight bearing, the rigidity is really vital because if it can adjust, you'll have problems. You won't. That won't be obvious in terms of the necessary,
 
 [00:20:33] Will:  
-like a little skitter sideways or something.
+Like a little skitter sideways or something.
 
 [00:20:36] Adam:  
 I don't even know. But he's yeah. So he has a long term experience with ways in which these fail because he's made a lot that don't work. And it's I'm just I'm very excited about building this. I've always wanted to make one. It's going to be human powered. Mine.
@@ -1040,10 +1040,10 @@ That's it. That's it. I mean, I'm just interested. It's neat to me because he or
 Yes,
 
 [00:20:51] Will:  
-like footing than when they're walking on asphalt or any of the other places that he's run them now. So
+Like footing than when they're walking on asphalt or any of the other places that he's run them now. So
 
 [00:21:04] Norm:  
-all of their design is informed by the environments. So he sees them as migration animals that were conceived as to defend the beaches of his homeland from the rising tides.
+All of their design is informed by the environments. So he sees them as migration animals that were conceived as to defend the beaches of his homeland from the rising tides.
 
 [00:21:17] Will:  
 Well, I mean,
@@ -1091,19 +1091,19 @@ Dutch, yeah.
 So he, I didn't realize this. I thought that the Strandbeest were all yellow because they had spent a lot of time in the sun. No, they actually arrive from the manufacturer yellow. He calls them. He's like, yeah, I built them all out of cheese-colored tube,
 
 [00:22:21] Norm:  
-cheese
+Cheese
 
 [00:22:21] Adam:  
-cheese-colored tube.
+Cheese-colored tube.
 
 [00:22:23] Norm:  
 Yes,
 
 [00:22:23] Adam:  
-but over long exposure in the sunlight, they turn white and they become, as he says, as Norm said earlier, extinct. They are skeletons,
+But over long exposure in the sunlight, they turn white and they become, as he says, as Norm said earlier, extinct. They are skeletons,
 
 [00:22:31] Norm:  
-and you can not quote unquote carbon date them based on the discoloration from yellow to white. And so, all the extinct ones he calls fossils, the pieces.
+And you can not quote unquote carbon date them based on the discoloration from yellow to white. And so, all the extinct ones he calls fossils, the pieces.
 
 [00:22:31] Adam:  
 Wow.
@@ -1154,7 +1154,7 @@ It was really cool to see the reaction of people to even the small chunk of one 
 Yeah,
 
 [00:23:47] Will:  
-and it's not the first time Strandbeest inspired design has been at Maker Faire. Because,
+And it's not the first time Strandbeest inspired design has been at Maker Faire. Because,
 
 [00:23:50] Adam:  
 No, not at all.
@@ -1172,16 +1172,16 @@ Right? And I was actually a little nervous when I decided to make mine out of st
 Wiggliness,
 
 [00:24:29] Adam:  
-wiggliness. Yeah, the material is imperfect, but he loves the limitations the material imposes, and feels that the product he gets out of those limitations is better than what he would get with any other material. So he's in that. And look, having been an assistant to a machine artist, I understand exactly that relationship of the triumph of the machine over its own problems with locomotion. I mean,
+Wiggliness. Yeah, the material is imperfect, but he loves the limitations the material imposes, and feels that the product he gets out of those limitations is better than what he would get with any other material. So he's in that. And look, having been an assistant to a machine artist, I understand exactly that relationship of the triumph of the machine over its own problems with locomotion. I mean,
 
 [00:24:55] Norm:  
-it's applicable to any material, but he's just working with a specific type of constraints,
+It's applicable to any material, but he's just working with a specific type of constraints,
 
 [00:24:59] Adam:  
 Exactly. But he's totally excited about everybody making Strandbeest. Oh, that's awesome! Whether they’re wood, beautiful Japanese shoes that have Strandbeest locomotion
 
 [00:25:09] Norm:  
-and 3D printed ones, he sees it as the viral, the meme nature of it. These are how they self propagate.
+And 3D printed ones, he sees it as the viral, the meme nature of it. These are how they self propagate.
 
 [00:25:15] Will:  
 We, at some point, we should do an episode about pieces of art that exist because of the limitations, and talk about this and jaws and all because like there’s an interesting talking to a lot of creative people lately,
@@ -1196,7 +1196,7 @@ People, the question, the most common question that I get is, " What are the lim
 Yeah,
 
 [00:25:48] Will:  
-but didn't really appreciate upfront. And thinking about how the PVC works with the Strandbeest is like, yeah, it's interesting.
+But didn't really appreciate upfront. And thinking about how the PVC works with the Strandbeest is like, yeah, it's interesting.
 
 [00:25:57] Norm:  
 Got a sneeze.
@@ -1295,7 +1295,7 @@ Someone came with a Shiba Inu in a backpack.
 Oh,
 
 [00:27:34] Norm:  
-very chill dog.
+Very chill dog.
 
 [00:27:38] Adam:  
 Very chill. Or did it have legs? Or maybe it was a legless dog.
@@ -1304,7 +1304,7 @@ Very chill. Or did it have legs? Or maybe it was a legless dog.
 No, it was
 
 [00:27:42] Will:  
-the C-3PO of dogs. Sorry, too soon. See you guys next week.
+The C-3PO of dogs. Sorry, too soon. See you guys next week.
 
 [00:27:42] Adam:  
 Thank you.

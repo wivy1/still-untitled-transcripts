@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:26] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:26] Adam:  
 Hey,
@@ -44,7 +44,7 @@ I do.
 Oh,
 
 [00:01:40] Adam:  
-but I want to hear about your stuff.
+But I want to hear about your stuff.
 
 [00:01:42] Will:  
 Oh so the Kickstarter for my company goes live if everything goes well later today. But if not today, then tomorrow.
@@ -86,13 +86,13 @@ Well, and then like I had to figure out how to pay for it,
 Yeah. Yeah.
 
 [00:03:50] Will:  
-and we initially were going to go the venture capital route because that seemed to be the thing to do in San Francisco if you are starting a new technology company. And when I talked to a bunch of venture capitalists, it seemed like not the right fit for where we were at the time. We might take venture capital money in the future. But as a small company with three people and no revenue, it seemed smarter to take a small amount of money from friends and family and and some angel investors.
+And we initially were going to go the venture capital route because that seemed to be the thing to do in San Francisco if you are starting a new technology company. And when I talked to a bunch of venture capitalists, it seemed like not the right fit for where we were at the time. We might take venture capital money in the future. But as a small company with three people and no revenue, it seemed smarter to take a small amount of money from friends and family and and some angel investors.
 
 [00:04:15] Adam:  
 That is really smart
 
 [00:04:16] Will:  
-and build revenue.
+And build revenue.
 
 [00:04:17] Adam:  
 Yeah.
@@ -116,7 +116,7 @@ F O
 O F O O V R dot com slash Kickstarter, and that will probably take you where you want to go. If it doesn't, then I will have it up by the time the podcast
 
 [00:04:52] Norm:  
-is done.
+Is done.
 
 [00:04:52] Adam:  
 [speaker unclear: Adam / Norm] Brilliant.
@@ -185,13 +185,13 @@ God.
 So I never,
 
 [00:05:47] Adam:  
-and I lent you this costume.
+And I lent you this costume.
 
 [00:05:49] Will:  
 Yeah, you lent me your Baymax, one of your Baymax costumes,
 
 [00:05:51] Adam:  
-an inflatable Baymax costume. Yeah, it's a holy grail of mine. Mine's not perfect, but it works.
+An inflatable Baymax costume. Yeah, it's a holy grail of mine. Mine's not perfect, but it works.
 
 [00:05:57] Will:  
 It's pretty good.
@@ -200,7 +200,7 @@ It's pretty good.
 It's pretty good,
 
 [00:06:00] Norm:  
-and you had put it on Adam at some point. You had put on this costume.
+And you had put it on Adam at some point. You had put on this costume.
 
 [00:06:02] Adam:  
 I did. I put it on in the shop, and then I immediately took it off because I expected. It's giant, and I expect it to be punctured on anything within seconds.
@@ -278,16 +278,16 @@ Oh, maybe maybe that’s so. I you know what I didn’t take a lot of stock of h
 So so I told her I was going to dress up, and then it started pouring rain on Halloween Day. So instead of walking around the neighborhood, which would have been safe and manageable for me in the giant costume,
 
 [00:08:33] Norm:  
-which is awesome,
+Which is awesome,
 
 [00:08:34] Will:  
-we went to the mall.
+We went to the mall.
 
 [00:08:35] Norm:  
 Right, right,
 
 [00:08:35] Will:  
-which was I I was like I don't think I can wear the costume at the mall. She said, Dad, You said you'd wear the costume. I was like, oh, okay, I got to wear the costume.
+Which was I I was like I don't think I can wear the costume at the mall. She said, Dad, You said you'd wear the costume. I was like, oh, okay, I got to wear the costume.
 
 [00:08:42] Norm:  
 So did you bring it to the mall and then put it on?
@@ -296,10 +296,10 @@ So did you bring it to the mall and then put it on?
 I went to the mall with the unitard on underneath a pair of like gym shorts. Gym shorts and a t shirt, and then I got inside the costume, took the gym shorts and the t shirt off,
 
 [00:08:54] Norm:  
-and is there
+And is there
 
 [00:08:54] Will:  
-in the parking lot of the mall?
+In the parking lot of the mall?
 
 [00:08:55] Norm:  
 Is there a hole that you can like then you can throw other?
@@ -317,7 +317,7 @@ So I handed a pair of shorts out, and then I just started I inflated it, which t
 [speaker unclear: Norm / Adam] it’s very fast,
 
 [00:09:07] Will:  
-and I started walking.
+And I started walking.
 
 [00:09:08] Norm:  
 But so there's natural cooling built in. It was inflatable.
@@ -383,7 +383,7 @@ So good.
 Yeah,
 
 [00:10:26] Adam:  
-if he's willing. I don't know if he's contractually allowed.
+If he's willing. I don't know if he's contractually allowed.
 
 [00:10:28] Will:  
 Yeah, he might not be allowed to do it. I could just pull him off the Blu-ray too.
@@ -452,7 +452,7 @@ What you do is you wear Frank's creepy Lego guy inside, and you just nightmare h
 How do scar children for life
 
 [00:11:40] Norm:  
-or make viral internet videos?
+Or make viral internet videos?
 
 [00:11:42] Will:  
 Oh my god, that's terrible. So yeah, like I had a fanny pack inside with the unitard, and you couldn't see through the mask of the unitard at all, and then see through the window. So anytime I had to move, I had to pull the mask off.
@@ -467,7 +467,7 @@ Because like the little kids can see through the clear window,
 Ah.
 
 [00:12:01] Will:  
-and if they look inside and they see a person there, then they're like, and you completely ruin it for them.
+And if they look inside and they see a person there, then they're like, and you completely ruin it for them.
 
 [00:12:06] Norm:  
 So instead they see the white faceless.
@@ -476,7 +476,7 @@ So instead they see the white faceless.
 They see nothing because the white faceless unitard guy and the background of the suit
 
 [00:12:12] Norm:  
-blends in.
+Blends in.
 
 [00:12:12] Adam:  
 You can wear one of those Really, really like decaying zombie mask. Inside, like the realistic silicone ones,
@@ -512,7 +512,7 @@ Well, and it's really, it's lovely to just be in a place where people are excite
 Yeah.
 
 [00:12:54] Will:  
-meeting someone who's not you,
+Meeting someone who's not you,
 
 [00:12:55] Adam:  
 Right?
@@ -536,13 +536,13 @@ It was funny when I was a little kid. When I was a really little kid, I was like
 Right, yeah.
 
 [00:13:37] Will:  
-and a Spider Man, and some other like people. A lot of people wearing spandex, but like the fact that somebody had a real enough looking Darth Vader costume that, as an eight year old, I saw it was like, I'm too scared to get my picture taken with Darth Vader, Mom.
+And a Spider Man, and some other like people. A lot of people wearing spandex, but like the fact that somebody had a real enough looking Darth Vader costume that, as an eight year old, I saw it was like, I'm too scared to get my picture taken with Darth Vader, Mom.
 
 [00:13:52] Adam:  
 I
 
 [00:13:53] Will:  
-like I remember like it. I it all came rushing back as I was standing there.
+Like I remember like it. I it all came rushing back as I was standing there.
 
 [00:13:56] Adam:  
 Years and years ago in New York, I I briefly dated this lovely woman named Suzanne, whose ex boyfriend. I don't know why I had to say her name, but she's I remember her fondly.
@@ -605,7 +605,7 @@ And speaking of No Face, did you see that photo at Halloween? The little girl in
 No,
 
 [00:15:19] Norm:  
-really, this is the best thing. So okay, okay, it's a sequence of images, and if you search " No Face costume little girl Halloween," you'll find it. So it's a little girl. She's No Face. It's the most adorable No Face because it's
+Really, this is the best thing. So okay, okay, it's a sequence of images, and if you search " No Face costume little girl Halloween," you'll find it. So it's a little girl. She's No Face. It's the most adorable No Face because it's
 
 [00:15:31] Adam:  
 It feels really that feels right too.
@@ -617,7 +617,7 @@ Yeah, but the best part here's the best part is the follow up picture, and then 
 Yeah,
 
 [00:15:40] Norm:  
-of the girls in her class and the kids in her class freaking
+Of the girls in her class and the kids in her class freaking
 
 [00:15:44] Adam:  
 [speaker unclear for first out completion: Adam / Norm] out, freaking out,
@@ -641,7 +641,7 @@ Yeah.
 So Norm gave me a segue earlier. Yeah,
 
 [00:15:59] Norm:  
-let’s Inception back up.
+Let’s Inception back up.
 
 [00:16:00] Unknown:  
 Okay.
@@ -710,10 +710,10 @@ Oh, that's awesome.
 There's a wonderful nonprofit I've done a lot of fundraising for here in San Francisco that Traci Des Jardins introduced me to, called La Cocina. La Cocina specifically provides kid, There is a sorry. There's a long tradition in various immigrant communities of providing food for each other as a small side business. La Cocina provides kitchen space for those side businesses to be turned into actual brick and mortar businesses. So they not only provide kitchen space for a woman to come in and make her tamales, but they also provide her information on how to get business loans, how to get leases, transactional law, actually
 
 [00:20:15] Unknown:  
-food code,
+Food code,
 
 [00:20:15] Adam:  
-all of that stuff. They've started something like 70 brick and mortar businesses over the last few years. This is exactly the kind of thing we're talking about for nation of makers and for sharing these opportunities. I love the Onewheel, and we talked about the Onewheel. I love them; they're friends of mine. But I also love that they're hand built in San Jose. I love Shinola. I love that Shinola's watches are hand assembled and in Detroit by people from Detroit.
+All of that stuff. They've started something like 70 brick and mortar businesses over the last few years. This is exactly the kind of thing we're talking about for nation of makers and for sharing these opportunities. I love the Onewheel, and we talked about the Onewheel. I love them; they're friends of mine. But I also love that they're hand built in San Jose. I love Shinola. I love that Shinola's watches are hand assembled and in Detroit by people from Detroit.
 
 [00:20:44] Norm:  
 And the point of pride of that community.
@@ -734,7 +734,7 @@ And I think it's important to acknowledge that even though the initiative is cal
 Yeah, absolutely.
 
 [00:22:06] Norm:  
-it's not just for people in the United States. [speaker unclear: Adam / Norm] The lessons can be applied everywhere, and it is in a global movement.
+It's not just for people in the United States. [speaker unclear: Adam / Norm] The lessons can be applied everywhere, and it is in a global movement.
 
 [00:22:12] Adam:  
 And I actually, yeah, I was in Toronto this weekend. Oh, great, I was in Toronto this weekend. We haven't talked about this.
@@ -758,7 +758,7 @@ Wow, he did it! That's incredible. It was incepted.
 It was literally, I couldn’t -
 
 [00:22:30] Adam:  
-that's incredible. He like tipped a switch in my brain and I didn't even know it got tipped. I was in Toronto this weekend. I did an appearance and ended up emceeing Chris Hadfield, Chris Hadfield's Generator, which was a lovely variety show performance about two and a half hours long at Massey Hall in Toronto on Saturday night. We had pretty much a full house of really one of the best crowds I've performed for in a long time. Just loving, really smart, really engaged. It was fantastic. A couple people were there who were on your Arctic trip.
+That's incredible. He like tipped a switch in my brain and I didn't even know it got tipped. I was in Toronto this weekend. I did an appearance and ended up emceeing Chris Hadfield, Chris Hadfield's Generator, which was a lovely variety show performance about two and a half hours long at Massey Hall in Toronto on Saturday night. We had pretty much a full house of really one of the best crowds I've performed for in a long time. Just loving, really smart, really engaged. It was fantastic. A couple people were there who were on your Arctic trip.
 
 [00:23:02] Norm:  
 Yeah, on the Generator Arctic trip, yeah, Tom Scott and I believe Vivienne Gucwa, photographer from New York and YouTuber, yeah, they were there. I don't know about the other presenters. Can you tell us about some of their presentations or some?
@@ -773,7 +773,7 @@ Amazing, amazing story!
 He's yes
 
 [00:23:40] Norm:  
-about changing the world with a simple idea,
+About changing the world with a simple idea,
 
 [00:23:42] Adam:  
 Right?
@@ -788,13 +788,13 @@ So this is in Thailand, I believe.
 Yes,
 
 [00:23:51] Adam:  
-where anemia is a problem.
+Where anemia is a problem.
 
 [00:23:52] Norm:  
 Yeah,
 
 [00:23:52] Adam:  
-and the way you normally deal with it is by giving out vitamin supplements, but this can be expensive, and the amount of adoption is taciturn.
+And the way you normally deal with it is by giving out vitamin supplements, but this can be expensive, and the amount of adoption is taciturn.
 
 [00:24:01] Will:  
 So you literally put a piece of metal in the [speaker unclear: Adam / Will] food.
@@ -860,10 +860,10 @@ A materials champion.
 But and so they didn't know that. They had the same problem with foam core and hot glue that a lot of people do, which is if you use a hot hot glue gun and you try and edge glue foam core, the the glue is so hot it boils and bubbles out of the edge of the foam core. But if you use a lower temperature hot glue gun, either that orange three M one that Frank Frank Ippolito is a big fan of, or there is some dual temperature or adjustable temperature ones if you are willing to spend like $50 or $60 or more, then you can lower the temperature and hot glue and foam core were a match made in heaven. I love those things and
 
 [00:26:53] Norm:  
-welding for foam core
+Welding for foam core
 
 [00:26:55] Adam:  
-exactly. And in a drawer where you don't have a lot of dynamic load on the foam core, it lasts forever. That was the case I was making for them, and that was this. I was up until like two in the morning in Toronto. I had to get up at five a.m. to catch a seven a.m.
+Exactly. And in a drawer where you don't have a lot of dynamic load on the foam core, it lasts forever. That was the case I was making for them, and that was this. I was up until like two in the morning in Toronto. I had to get up at five a.m. to catch a seven a.m.
 
 [00:27:08] Will:  
 At that point, you just roll through.
@@ -875,7 +875,7 @@ I meditated for 40 minutes and then slept for ninety.
 Yeah,
 
 [00:27:13] Adam:  
-and that got me.
+And that got me.
 
 [00:27:14] Will:  
 Do you sleep on planes?
@@ -884,7 +884,7 @@ Do you sleep on planes?
 I sleep on planes. Yeah,
 
 [00:27:16] Will:  
-that must be nice.
+That must be nice.
 
 [00:27:17] Adam:  
 I do, and oh hey, by the way. Adam's book club. I decided to read one of the Jack Reacher novels.
@@ -932,7 +932,7 @@ I mean, you know what you're getting into when you're getting into a Tom Cruise,
 So
 
 [00:27:53] Norm:  
-the screenplay.
+The screenplay.
 
 [00:28:02] Adam:  
 Let me tell you that there's the fight scenes in the first. I haven't seen the new Jack Reacher movie, but the fight scenes in the first one are among the best fight scenes ever filmed. There, I said it.
@@ -959,7 +959,7 @@ Yeah, and it's not like jump cuts. Everything is really, really, really clear
 Hmm.
 
 [00:28:44] Adam:  
-and perfectly done. I mean, really, really wonderful. So Lee Child is an author. I guarantee you, he's completely inspired by Raymond Chandler.
+And perfectly done. I mean, really, really wonderful. So Lee Child is an author. I guarantee you, he's completely inspired by Raymond Chandler.
 
 [00:28:53] Norm:  
 Hmm.
@@ -974,19 +974,19 @@ Some of them are from first person.
 Some of them might be first person,
 
 [00:29:08] Norm:  
-but they're pulpy.
+But they're pulpy.
 
 [00:29:10] Adam:  
 They're definitely pulpy. They're definitely pulpy, and he writes like Chandler. From what I understand, he doesn't know where the novel's going when he starts it. So as Reacher figures out the plot, so is Lee Childs, which is an amazing way to write, as far as I'm concerned. But the character of Reacher is very much like Marlowe. He's he has a surprisingly wide range of awareness of understanding of empathy for people. Yet you know he will
 
 [00:29:38] Will:  
-right before he rips their throat out.
+Right before he rips their throat out.
 
 [00:29:39] Adam:  
 There's a lot of that. I mean, the -
 
 [00:29:41] Norm:  
-unflappable.
+Unflappable.
 
 [00:29:42] Adam:  
 Yeah, very unflappable and very in the present all the time. And a lovely character to read. I enjoyed both books immensely. Very fast reads. I like, I read the second one. I bought the second one at Chicago O'Hare Airport, and I was done before I reached SFO.
@@ -1010,7 +1010,7 @@ I guess pattern recognition, maybe the first of the new
 William Gibson Yeah.
 
 [00:30:09] Will:  
-the Gibson books, and I read that on a flight from Atlanta to Hawaii one time, and was just like this is literally the best way I've ever spent an airplane ride.
+The Gibson books, and I read that on a flight from Atlanta to Hawaii one time, and was just like this is literally the best way I've ever spent an airplane ride.
 
 [00:30:17] Adam:  
 It feels so much better than just blearily like waiting for the Wi-Fi to get faster.
@@ -1025,7 +1025,7 @@ That's a spectrum, right? That's you just that's both ends.
 It is
 
 [00:30:31] Norm:  
-completely reading a book or trying to get faster Wi-Fi.
+Completely reading a book or trying to get faster Wi-Fi.
 
 [00:30:35] Adam:  
 Can I ask? Because anyone, so I always because it's a business expense, I always pay for the quote unquote faster hotel internet.
@@ -1034,7 +1034,7 @@ Can I ask? Because anyone, so I always because it's a business expense, I always
 Yeah,
 
 [00:30:44] Adam:  
-but I want to know if anyone has done a study comparing the speeds. In fact, I should do this because I could easily do it comparing the speed of the cheap and the quote unquote fast Wi-Fi in hotels and compare the speed difference.
+But I want to know if anyone has done a study comparing the speeds. In fact, I should do this because I could easily do it comparing the speed of the cheap and the quote unquote fast Wi-Fi in hotels and compare the speed difference.
 
 [00:31:02] Norm:  
 So it’s more like guaranteed speeds.
@@ -1046,7 +1046,7 @@ I have spent a lot of time in hotels in the last year, and I have spent a lot of
 Yeah
 
 [00:31:11] Will:  
-back and forth with people in other places. I need fast internet. The things I've learned are to avoid Hilton properties at all costs.
+Back and forth with people in other places. I need fast internet. The things I've learned are to avoid Hilton properties at all costs.
 
 [00:31:19] Adam:  
 Really?
@@ -1112,7 +1112,7 @@ but yeah, so the main thing that you usually get is a is an external IP address.
 Ah, okay,
 
 [00:32:38] Will:  
-that's my takeaway.
+That's my takeaway.
 
 [00:32:40] Adam:  
 Okay, so hell with Hilton.
@@ -1136,7 +1136,7 @@ Best Western in Europe and Canada is a really nice hotel chain.
 Yeah. I've stayed in some excellent Best Westerns here in California,
 
 [00:32:55] Norm:  
-and in
+And in
 
 [00:32:56] Will:  
 California, on the coast, they're great.
@@ -1145,7 +1145,7 @@ California, on the coast, they're great.
 They're accessories to IHOPs
 
 [00:32:57] Adam:  
-in Crows Landing in the Central Valley. That's a fantastic Best Western. San Luis Obispo. There's a Best Western that is the Best Western. It's right on the Pacific.
+In Crows Landing in the Central Valley. That's a fantastic Best Western. San Luis Obispo. There's a Best Western that is the Best Western. It's right on the Pacific.
 
 [00:33:08] Will:  
 They almost always let you bring dogs.
@@ -1232,7 +1232,7 @@ So Norm will take some pictures. We'll also put up a little post about these and
 Like the just so everybody knows the leather. If you ride horses, feel like the knee roll leather on a on like an English saddle,
 
 [00:34:50] Adam:  
-maybe.
+Maybe.
 
 [00:34:50] Will:  
 But I don't know.
@@ -1256,7 +1256,7 @@ I've already made all of them.
 Will's just made them, and I
 
 [00:35:09] Will:  
-they're horrible.
+They're horrible.
 
 [00:35:09] Adam:  
 Yeah, I just don't care to read them.
@@ -1301,7 +1301,7 @@ Is it just sitting in your bedroom looking at you?
 Yeah,
 
 [00:35:58] Will:  
-it's not good, Norm.
+It's not good, Norm.
 
 [00:35:59] Adam:  
 Good morning, Norm.
@@ -1340,7 +1340,7 @@ And just have scoring lines, cut lines,
 Do it out of bright paper,
 
 [00:36:26] Will:  
-and so. So while the Kickstarter is going, I think I'm gonna if I can sneak in and borrow your laser, we'll do a live [speaker unclear: Adam / Will] build.
+And so. So while the Kickstarter is going, I think I'm gonna if I can sneak in and borrow your laser, we'll do a live [speaker unclear: Adam / Will] build.
 
 [00:36:31] Adam:  
 I'm gonna Ask you to do one of my head too.

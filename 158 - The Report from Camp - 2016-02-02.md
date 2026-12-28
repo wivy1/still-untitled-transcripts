@@ -35,7 +35,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:00:32] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:33] Will:  
 How are you guys doing this morning?
@@ -65,7 +65,7 @@ And to be fair, this is a friend.
 Yeah,
 
 [00:00:56] Norm:  
-but
+But
 
 [00:00:56] Will:  
 I'm not going to out them. You were there.
@@ -77,7 +77,7 @@ Yes. Yeah, people are buying water bottles that then alert you that you haven't 
 So this is Perhaps the most -
 
 [00:01:08] Norm:  
-thirst is what I use.
+Thirst is what I use.
 
 [00:01:10] Will:  
 You and I have reviewed a lot of dumb things over the years, right? But this is
@@ -173,7 +173,7 @@ Right? The Internet of shit. There's a guy who's been tweeting. I follow it. I l
 It's a
 
 [00:04:02] Will:  
-some of the most misguided. It's a high bar actually to get the worst stuff. Is you have to really work to find the. The terrible garbage.
+Some of the most misguided. It's a high bar actually to get the worst stuff. Is you have to really work to find the. The terrible garbage.
 
 [00:04:08] Norm:  
 The camera that's inside your fridge to look inside your fridge. Right.
@@ -182,13 +182,13 @@ The camera that's inside your fridge to look inside your fridge. Right.
 I kind of wouldn't mind having a camera inside that is like a wildlife camera that when I open the fridge door, it takes a picture
 
 [00:04:13] Norm:  
-of you.
+Of you.
 
 [00:04:13] Will:  
 Yeah. To like,
 
 [00:04:20] Adam:  
-or whoever opens the door, Oh, I see that you got some ice cream in the middle of the night.
+Or whoever opens the door, Oh, I see that you got some ice cream in the middle of the night.
 
 [00:04:25] Norm:  
 This is so. If you're at the grocery store, I can understand why they made this. You can get the live feed from inside your fridge to see if you still have milk. I'm sure they use IR or
@@ -197,7 +197,7 @@ This is so. If you're at the grocery store, I can understand why they made this.
 Oh my God
 
 [00:04:34] Norm:  
-flashlight.
+Flashlight.
 
 [00:04:34] Will:  
 Right. Like, look, I'm, I am the worst. Like, I put all the smart bulbs and all that stuff in my house last year, and when the smart bulbs stop talking to my hub in December, basically, I wasn't able to turn on lights. I wasn't able to control the lights in my kids' room because I'd taken her agency away.
@@ -227,10 +227,10 @@ Uh, yeah, I had some difficulty with my smoke alarms, but anyway, yeah, it hasn'
 Well, so in fairness, the SmartThings thing I talked about this on This Is Only a Test a few weeks ago. I did actually finally get through to support, and they walked me through a process that was laborious and time intensive. And if I had a house that was any larger at all, it would have not at all been worth it. But everything works again, and internet of shit,
 
 [00:05:54] Norm:  
-and so much of it is tied through you know your router, which is possibly if you have a bad one, the most unreliable piece of technology,
+And so much of it is tied through you know your router, which is possibly if you have a bad one, the most unreliable piece of technology,
 
 [00:06:00] Will:  
-the least secure,
+The least secure,
 
 [00:06:01] Norm:  
 Yes, and the most inconsistent in performing.
@@ -245,13 +245,13 @@ You saw some future technology.
 Yeah. So,
 
 [00:06:07] Norm:  
-speaking of camp,
+Speaking of camp,
 
 [00:06:07] Will:  
-speaking of camp,
+Speaking of camp,
 
 [00:06:10] Norm:  
-camping.
+Camping.
 
 [00:06:11] Will:  
 We talk about camping with the ants.
@@ -398,13 +398,13 @@ But the interesting thing about it is it's self organizing. So if you wanted to 
 Right
 
 [00:11:36] Will:  
-it would be there's no reason you can't do one. Assuming you find you have space that you can
+It would be there's no reason you can't do one. Assuming you find you have space that you can
 
 [00:11:45] Adam:  
 Right
 
 [00:11:45] Will:  
-get a group of people together,
+Get a group of people together,
 
 [00:11:47] Adam:  
 Right?
@@ -413,7 +413,7 @@ Right?
 Um,
 
 [00:11:48] Adam:  
-and that's really cool.
+And that's really cool.
 
 [00:11:49] Will:  
 Yeah, the self organizing nature of it is the thing that I think is really interesting, and it means that if like you have a community of people who make games or people who make or woodworkers or people who do this, you can bring them all in. And have your fun weekend. Send them out and tell them to bring to invite three friends next year, and you can grow it like it will grow organically over time.
@@ -422,10 +422,10 @@ Yeah, the self organizing nature of it is the thing that I think is really inter
 Yeah,
 
 [00:12:09] Will:  
-if you manage the people that you bring, well,
+If you manage the people that you bring, well,
 
 [00:12:12] Adam:  
-very cool.
+Very cool.
 
 [00:12:13] Will:  
 So, yeah, it's highly recommended.
@@ -455,7 +455,7 @@ Of course.
 You're you can literally only concentrate on these two incredibly difficult things while you're doing this exercise. So that was good. A friend of mine who raises bees in Chicago and is she has a company called Bike a Bee. So she harvests honey. Did a really great session. Two great sessions. One about tasting different Chicago honeys, which taste completely different from Northern California honeys because they have a lot of linden there. So it's
 
 [00:13:50] Adam:  
-a lot of what?
+A lot of what?
 
 [00:13:50] Will:  
 It's a tree called linden, which is something that the pollinators get on, and it has a almost like medicinal. Like a fennelly kind of.
@@ -476,13 +476,13 @@ The honey's very light, and they come in different. And we talked about like why
 Yeah,
 
 [00:14:14] Will:  
-but the different crystal. Like she had three honeys from the same hive
+But the different crystal. Like she had three honeys from the same hive
 
 [00:14:18] Unknown speaker:  
 Mm-hmm.
 
 [00:14:19] Will:  
-that were different amounts of crystallization at different times.
+That were different amounts of crystallization at different times.
 
 [00:14:23] Adam:  
 Oh, nice.
@@ -539,7 +539,7 @@ Intellectual venture.
 Yeah, exactly. Well, not not exactly
 
 [00:15:23] Adam:  
-ventures.
+Ventures.
 
 [00:15:23] Will:  
 Yeah, not intellectual ventures, but intellectual. So yeah, it's worth saying. Google gives people gives them the space to do it. The guy who the two folks the two guys who started are Zach Kaplan from Inventables. They make the Carvey, which I think you guys have one now, right?
@@ -551,7 +551,7 @@ We've not, no.
 Oh, it's
 
 [00:15:41] Norm:  
-coming. X Carve and Carvey,
+Coming. X Carve and Carvey,
 
 [00:15:41] Will:  
 Okay. And Brian Fitzpatrick, who was formerly at Google and now has a startup, but he was he's he was in charge of data takeout. So, like the thing that you can use to pull all your data off Google stuff, I think, was him back in the old days.
@@ -659,16 +659,16 @@ It's relevant. In both the aftermath and the context.
 Okay,
 
 [00:19:03] Norm:  
-so I started the Muybridge book. It's great,
+So I started the Muybridge book. It's great,
 
 [00:19:05] Adam:  
-isn't it beautiful?
+Isn't it beautiful?
 
 [00:19:06] Norm:  
 So great. It's two chapters, and every, every like, it's a slow two chapters getting into, but almost every page has like a college level thesis. In one sentence, it's like wow,
 
 [00:19:18] Adam:  
-this is Rebecca Solnit's book, River of Dreams, about Eadweard Muybridge, and it's and his Muggeridge. He has five different names throughout his lifetime. It's beautifully written, and you're right. Yeah, there's a tremendous. There's many more ideas presented in the book than are actually thought all the way through.
+This is Rebecca Solnit's book, River of Dreams, about Eadweard Muybridge, and it's and his Muggeridge. He has five different names throughout his lifetime. It's beautifully written, and you're right. Yeah, there's a tremendous. There's many more ideas presented in the book than are actually thought all the way through.
 
 [00:19:34] Norm:  
 Right, just like ideas, like oh, as trains were being developed they were digging into the earth, and just the explosion of geology like expanded time as trains collapse time. Like what? Oh wow!
@@ -692,7 +692,7 @@ I think that's as good a place as any to.
 Yeah, I think that's a good,
 
 [00:20:00] Adam:  
-quiet podcast.
+Quiet podcast.
 
 [00:20:01] Norm:  
 We also like taking recommendations from. From you guys,
@@ -707,7 +707,7 @@ What have you been enjoying reading, watching, listening to? Again, there's so m
 Yeah. Okay, we'll see you guys next week. Thanks for watching. Like us on YouTube, Facebook, iTunes podcast, all the places you can. Just press that thumbs up or the thumb. It's fine. We love feedback. See you guys
 
 [00:20:22] Adam:  
-next week.
+Next week.
 
 [00:20:23] Norm:  
 Bye guys.

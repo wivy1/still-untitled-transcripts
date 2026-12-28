@@ -77,7 +77,7 @@ I always imagine when I cross the border, because I wait in the line, like drivi
 Yeah,
 
 [00:04:11] Norm:  
-and it's like to me they're the Night's Watch from Game of Thrones.
+And it's like to me they're the Night's Watch from Game of Thrones.
 
 [00:04:15] Will:  
 Well the crows are there because people throw out the food; they're not allowed to bring across the border, right? I, yeah, I always get really nervous crossing borders. Yeah. Yeah. I've done it a ton of times. It's always a source of like, oh, what if I mess this up and I get locked in the and I'm a middle-aged white guy. I don't know. It's got, yeah. Anyway, so, um, okay, so it's day before Thanksgiving. Your Thanksgiving's done, Norm. You're getting ready to travel today. You're going to travel on the busiest travel day of the year.
@@ -140,10 +140,10 @@ The whole plot is one detour that they get off course, and then they have to con
 But
 
 [00:08:40] Norm:  
-but and yeah, go ahead. Well,
+But and yeah, go ahead. Well,
 
 [00:08:42] Will:  
-no, go ahead, Norm.
+No, go ahead, Norm.
 
 [00:08:43] Norm:  
 And the tone, the fact that Thor two and three it is a sequel to Thor two. The things that happen at the end of the Dark World that left it as a cliffhanger get resolved, and these are absolutely the same characters, but it can be completely, tonally different and have more comedy. And fans are okay with that. There's no continuity scare about that.
@@ -155,13 +155,13 @@ And now I'd love to dive into the spoiler cast aspect.
 Yes, let’s do it.
 
 [00:09:06] Adam:  
-and so here we go. Turn off your radio if you haven't watched Thor. I loved the Matt Damon Sam Neill cameo in Ragnarok.
+And so here we go. Turn off your radio if you haven't watched Thor. I loved the Matt Damon Sam Neill cameo in Ragnarok.
 
 [00:09:20] Will:  
 What
 
 [00:09:21] Norm:  
-and Thorbro, Thorbro the third.
+And Thorbro, Thorbro the third.
 
 [00:09:25] Will:  
 Were Matt Damon and Sam Neill, Thor and Loki in the play?
@@ -179,7 +179,7 @@ Loki and Odin.
 Loki and Odin. Sorry, that’s correct.
 
 [00:09:39] Will:  
-fucking Matt Damon. Wow. Okay.
+Fucking Matt Damon. Wow. Okay.
 
 [00:09:42] Norm:  
 And who played Thor was the third Hemsworth.
@@ -209,7 +209,7 @@ And at the end of this film, you have like Thor has gone like had a full arc for
 Are you the god of hammers? One of my favorite lines in the movie. That is,
 
 [00:10:51] Norm:  
-and nothing against. Yeah, nothing against Alan Taylor who directed Thor two. Like we got a really cool Lord of the Rings esque Thor movie in the second one. Big capes, sharp swords, elves. But it was the same Earth in peril, right? London like it was the world was going to end, and it didn't make sense because when you have a shared universe of all these heavy hitters, you can't have the world ending with every movie.
+And nothing against. Yeah, nothing against Alan Taylor who directed Thor two. Like we got a really cool Lord of the Rings esque Thor movie in the second one. Big capes, sharp swords, elves. But it was the same Earth in peril, right? London like it was the world was going to end, and it didn't make sense because when you have a shared universe of all these heavy hitters, you can't have the world ending with every movie.
 
 [00:11:16] Adam:  
 Well, how great was also the Doctor Strange cameo? Like, I totally didn’t expect that. That blew my mind.
@@ -233,7 +233,7 @@ From Nerdist, my friend from Nerdist, who hosted.
 He has the long Thor hair
 
 [00:12:00] Will:  
-cutting. There is a time and place. For long hair on men, and it is not right now.
+Cutting. There is a time and place. For long hair on men, and it is not right now.
 
 [00:12:08] Adam:  
 Did you see someone tweeted recently that the man bun is the mullet of today?
@@ -242,7 +242,7 @@ Did you see someone tweeted recently that the man bun is the mullet of today?
 I walked out of the movie theater behind a guy with a man bun last night It was a man bun. It was - at midnight, and I was like, oh yeah, this is going to be a thing in a few years that we're going to make fun of. Okay, so back to Thor. We had some technical difficulties there. Look, the bit with Loki in the beginning replacing Odin. Like, I wondered how they were going to write themselves out of that hole. When I saw I rewatched Dark World the other day, which isn't a it's not definitely not my favorite Marvel movie, but it's entertaining enough, I guess. This takes the threads left by that and makes a thing of joy. The interactions between Thor and the Hulk and Thor and Banner are everything I wanted out of a Planet Hulk storyline, without any of the other bullshit that I didn't need, like Hulk getting married and all that stuff that would have messed up the relationships with the Black Widow and Tasha. Like it's fabulous. It explains where Banner's been during the events of Civil War and all those things. Like it I don't know. And watching Thor just have a conversation, like playing both sides off of the middle with Banner and the Hulk, where he's like, " Look, I'm your friend, Hulk. You're the you're the strong one." they go through the whole thing, and then he does the exact same thing with Banner as the smart one in the Quinjet. It's fabulous. It's really good. So
 
 [00:13:35] Adam:  
-good.
+Good.
 
 [00:13:37] Norm:  
 I think that was for comic book fans, right? A little bit of how the sausage was made. Like Marvel cannot do a standalone Hulk movie contractually, like because Universal still owns the rights to standalone Hulk films.
@@ -305,7 +305,7 @@ Weta released a video this week because they worked on the costumes for the film
 Yeah,
 
 [00:17:16] Norm:  
-that look like with Cate Blanchett in the flashbacks that looked the most gorgeous hard shadow lighting you'd seen.
+That look like with Cate Blanchett in the flashbacks that looked the most gorgeous hard shadow lighting you'd seen.
 
 [00:18:01] Adam:  
 Well, and speaking of that, how amazing is Cate Blanchett? As it's like if you get to hire Cate Blanchett as your villain, you're like 70% of the way there. She's amazing.
@@ -326,7 +326,7 @@ And you could tell she was having, and everyone was having fun making that film.
 Oh,
 
 [00:18:50] Norm:  
-like her smiles, her grimaces, the you know over dramatic acting, like that was all intentional and fun. While having a very serious backstory about you know essentially Asgardian colonialism.
+Like her smiles, her grimaces, the you know over dramatic acting, like that was all intentional and fun. While having a very serious backstory about you know essentially Asgardian colonialism.
 
 [00:19:04] Adam:  
 Right, and I, as soon as I realized that was Karl Urban, I was like, " Oh, this is going to be great!" Again, another actor who is often playing a supporting role, but if he's in a movie, and I’ve said this before, he’s going to make the movie much better.
@@ -389,7 +389,7 @@ Star Star Lord has it right now.
 Yeah,
 
 [00:22:38] Adam:  
-my bag has one pocket. That's it. It's got open bottom with some Velcro because we hope to sell some expansion modules for it, and it's got some pen holders. And again, it's really, really simple. It's made so that the speed of being able to retrieve stuff out of it is the paramount functionality.
+My bag has one pocket. That's it. It's got open bottom with some Velcro because we hope to sell some expansion modules for it, and it's got some pen holders. And again, it's really, really simple. It's made so that the speed of being able to retrieve stuff out of it is the paramount functionality.
 
 [00:22:57] Will:  
 First order retrievability.
@@ -464,7 +464,7 @@ We're going to keep making them as long as there's orders, so
 Okay,
 
 [00:29:56] Adam:  
-they're not going to sell out. I'm not. I haven't put a limit on the edition at all. We just had a certain number that were available to be delivered by Christmas, the maximum amount the factory could make and deliver. I believe the final shipping date is the 19th to guarantee Christmas delivery. But there's still plenty that are that can be ordered that will be delivered by the end of January. At that point, if we sell out of those, we're just going to say we're out of stock for now, and we'll probably delay for a couple of weeks taking new orders until we have a factory pipeline that guarantees a delivery date. I don't want to sell a bag without being able to guarantee a specific delivery date.
+They're not going to sell out. I'm not. I haven't put a limit on the edition at all. We just had a certain number that were available to be delivered by Christmas, the maximum amount the factory could make and deliver. I believe the final shipping date is the 19th to guarantee Christmas delivery. But there's still plenty that are that can be ordered that will be delivered by the end of January. At that point, if we sell out of those, we're just going to say we're out of stock for now, and we'll probably delay for a couple of weeks taking new orders until we have a factory pipeline that guarantees a delivery date. I don't want to sell a bag without being able to guarantee a specific delivery date.
 
 [00:30:35] Will:  
 Okay, I think that was the big one. Yeah, that sounds good.
@@ -476,7 +476,7 @@ Awesome, awesome. I think that's a good place to end. I got to get on the road s
 I wanted to tell you one one thing is that you know I have my kids I had my kids with another woman besides my current wife I was married before and as such I enjoyed Thanksgivings with a whole different family 15 years ago, my ex wife's family and my old my ex mother in law, my noni as it was because she's Italian had an amazing recipe for a sweet potato pie with a marshmallow covering, and my current sister in law my now sister in law asked me do you have that recipe because I had been waxing on about how delicious it was, and my ex wife very generously not only shared the recipe but in her mother's hand she took a picture of her the original recipe that her mother came up with and it's like I'm so jealous that they're going to make it because it's one of the best Thanksgiving dishes ever,
 
 [00:31:46] Will:  
-that that like that's one of those things everybody has right everybody has the family we've had we've hosted East Coast expatriate. Thanksgiving for almost 20 years now, and usually we tell people to either bring the thing that they love, like their family, the thing that they think when they think about Thanksgiving, bring the dish that is the one, or give us the recipe and we'll make it. Right, so we make my friend Brad's broccoli casserole and green bean casserole from somebody else, and that's what makes that's one of the things makes Thanksgiving special. It's my favorite holiday of the year. So I hope you guys have a really good one and don't work too hard tomorrow on the road. Adam, enjoy your Canadian you know Thursday.
+That that like that's one of those things everybody has right everybody has the family we've had we've hosted East Coast expatriate. Thanksgiving for almost 20 years now, and usually we tell people to either bring the thing that they love, like their family, the thing that they think when they think about Thanksgiving, bring the dish that is the one, or give us the recipe and we'll make it. Right, so we make my friend Brad's broccoli casserole and green bean casserole from somebody else, and that's what makes that's one of the things makes Thanksgiving special. It's my favorite holiday of the year. So I hope you guys have a really good one and don't work too hard tomorrow on the road. Adam, enjoy your Canadian you know Thursday.
 
 [00:32:23] Adam:  
 I will. I will. Have a wonderful Thanksgiving to both of you. Safe travels, Norm. Enjoy spatchcocking, Will.

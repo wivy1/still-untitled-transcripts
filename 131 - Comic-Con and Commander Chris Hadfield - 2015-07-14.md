@@ -8,13 +8,13 @@ Episode URL: https://www.youtube.com/watch?v=44jHz28kTzI
 In a world where people dress in costume as part of walking around,
 
 [00:00:08] Will:  
-welcome to Still Untitled, the Adam Savage Project. I am Will.
+Welcome to Still Untitled, the Adam Savage Project. I am Will.
 
 [00:00:11] Adam:  
 I am Adam,
 
 [00:00:12] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:13] Adam:  
 [unclear: I - my] my voice is completely trashed from the party last night, and I knew it was first of all I knew it was happening at w00tstock because backstage gets real noisy, and you know I it's all these people I only see once a year, so Thursday night was spent kind of yelling and screaming, and like okay, I've got to hold my voice back until I sing, and then I can talk.
@@ -23,7 +23,7 @@ and I am Norm.
 Yeah,
 
 [00:00:35] Adam:  
-and so then I sang the Commander thinks aloud. Then we hung out some more, but last night the club was so loud. I woke up this morning and I was like, I wonder if I can talk.
+And so then I sang the Commander thinks aloud. Then we hung out some more, but last night the club was so loud. I woke up this morning and I was like, I wonder if I can talk.
 
 [00:00:45] Will:  
 I can teach you something for once.
@@ -71,7 +71,7 @@ Yes.
 36 week
 
 [00:01:37] Adam:  
-norm continues for giving some actual context to this.
+Norm continues for giving some actual context to this.
 
 [00:01:40] Norm:  
 This is our Comic Con episode of Still Untitled. We do it every year.
@@ -89,7 +89,7 @@ Every other year, I've been coming now. I don't know for almost a decade, and I'
 Yeah,
 
 [00:02:00] Adam:  
-and may I say these accommodations are just lovely.
+And may I say these accommodations are just lovely.
 
 [00:02:04] Will:  
 I like the wall art a lot better.
@@ -140,7 +140,7 @@ Well, and three years ago, I can't. If I can, I try and come on Wednesday nights
 Yeah.
 
 [00:03:22] Adam:  
-in conjunction with Aisha Tyler. And I had to miss that this year because I couldn't come down till Thursday.
+In conjunction with Aisha Tyler. And I had to miss that this year because I couldn't come down till Thursday.
 
 [00:03:27] Will:  
 I drank her beer.
@@ -203,10 +203,10 @@ If you don't know about Comic Con, but you've ever read about it, what you've re
 Yeah, so it's all the big presentations, all the big celebrities. Chris Hardwick moderates all the panels, and then J. J. Abrams and Kathleen Kennedy they just literally everyone stood up and were escorted by stormtroopers, of course,
 
 [00:04:48] Adam:  
-amazing
+Amazing
 
 [00:04:48] Norm:  
-to watch the San Diego Philharmonic play Star Wars. I don't know if it's because John Williams was there, Harrison Ford was there, and they had fireworks.
+To watch the San Diego Philharmonic play Star Wars. I don't know if it's because John Williams was there, Harrison Ford was there, and they had fireworks.
 
 [00:04:56] Will:  
 I got the scoop. It was John Williams. John Williams wasn't there. He came in by video conference. He basically said, " Look, this is my favorite stuff that I've done for Star Wars over the years. This is my this is my all time faves." And rolled through it all, and it was just - it's open with the Imperial March. Yeah, it was. Yeah, super good.
@@ -239,7 +239,7 @@ You know how much people loved the five minutes of
 farting around
 
 [00:06:41] Norm:  
-and terror.
+And terror.
 
 [00:06:42] Will:  
 I
@@ -278,13 +278,13 @@ Oh my goodness!
 And meanwhile, I'm like through two or three different panic attacks. I'm like, man, I don't even have the needle nose pliers are up in the attic. I'm not able to get them. How am I going to do this? It's just getting worse and worse. So I come out and I'm like, who is going to be able to solve this problem? And it's the bouncer. The bouncer is the savior because those guys deal with it. They know how to deal with anything, right? Like I'm like, I've got
 
 [00:08:47] Norm:  
-signed to them. Like
+Signed to them. Like
 
 [00:08:48] Will:  
 I know, I was just like, hey, he's like, are you okay? You were in there for a long time. I was like, I got an earplug,
 
 [00:08:54] Adam:  
-and he was probably like, oh, you put the earplug in too far. Yeah, that's problem 17.
+And he was probably like, oh, you put the earplug in too far. Yeah, that's problem 17.
 
 [00:08:57] Will:  
 Yeah, we, yeah. So he's like, one of the girl, one of the waiter waitresses that probably has tweezers. We'll just stay here.
@@ -341,7 +341,7 @@ The other DJ was trying. He had a tough. He had a tough row.
 Yes, and yeah,
 
 [00:09:51] Will:  
-because it's a not dancing crowd. So he got him pumped. It was good.
+Because it's a not dancing crowd. So he got him pumped. It was good.
 
 [00:09:54] Norm:  
 The cadence of the party is something that was really interesting because last year we had a party. It was called Incognito. With your costumes on display, and we invited tested premium members and tested fans who are here because it's Comic Con.
@@ -362,7 +362,7 @@ The reason we're talking about it is because we're sitting in the shop
 Yeah.
 
 [00:10:58] Will:  
-before a show, and we're like, " Hey, what should we talk about today?" And you are like, " Oh, we just we're good. We just talked about it. Let's go deeper on this."
+Before a show, and we're like, " Hey, what should we talk about today?" And you are like, " Oh, we just we're good. We just talked about it. Let's go deeper on this."
 
 [00:11:07] Adam:  
 Exactly, and I got tons of feedback just that that stuff that the stuff that we're doing really it hits on a deep level, and people really appreciate it. And
@@ -437,7 +437,7 @@ Adam, you slow played something kind of important here.
 Chris Hadfield,
 
 [00:14:20] Chris Hadfield:  
-gentlemen, hello.
+Gentlemen, hello.
 
 [00:14:22] Adam:  
 Thank you for joining us.
@@ -452,10 +452,10 @@ So by the time this podcast airs,
 Yeah,
 
 [00:14:26] Adam:  
-this will have already happened. But Chris is here in our in my hotel suite
+This will have already happened. But Chris is here in our in my hotel suite
 
 [00:14:32] Chris Hadfield:  
-next to the nice art.
+Next to the nice art.
 
 [00:14:33] Adam:  
 Next to the nice art to get ready to enjoy his first Comic Con in costume.
@@ -491,7 +491,7 @@ We do now, but we didn't then.
 So back when I was a kid, Baskin Robbins was where we went to get ice cream in town, and they had the ice cream that they had out the counter was in these giant cardboard tubs,
 
 [00:15:27] Chris Hadfield:  
-right? tubs, circular.
+Right? tubs, circular.
 
 [00:15:27] Adam:  
 And you could go to them and ask them for old tubs, and they would as soon as they were empty of ice cream, they'd wash them out and keep them in back. And at least three years in a row, between like the ages of six and eight, I would get the tub and I'd cut out a shield and use my dad's animation acetate and make myself a space helmet.
@@ -602,10 +602,10 @@ And you've been working on this for what two three five years at this point?
 I think four or five years, yeah. Assembling the parts, I commissioned the soft parts and the front pack was made by a friend of mine, and then the backpack was first sculpted by my friend John Goodson, who's a model maker at ILM. I did all the machining of all the parts and the dials. The cooling units come. Basically, the cool shirts are from a company called Cool Shirt. They make cooling systems for race car drivers. Oh, and the submersible pumps are a standard cooling system submersible pump for getting people back from being having heat stroke. Like ambulance drivers would have the system in their trucks. What else? And the boots of the Clavius suit are in fact the original boots are Tebbutt and Hall firemen's boots, which is a British company from the '50s and '60s. You can't find them. They're actually suede on the outside, but there is a boot that looks almost precisely like it. And
 
 [00:23:01] Will:  
-unfortunately,
+Unfortunately,
 
 [00:23:02] Adam:  
-it's UGGs.
+It's UGGs.
 
 [00:23:02] Norm:  
 Oh,
@@ -638,7 +638,7 @@ I will also point out that I replicated the lunchbox that Floyd and his team hav
 And because the last time we saw you, Adam taunted you with a pickle when you were on orbit and just wanted something crunchy, as I recall. Yes. I think we even have pickles. Ah, so
 
 [00:23:59] Chris Hadfield:  
-the beauty of being back on Earth.
+The beauty of being back on Earth.
 
 [00:24:01] Will:  
 There you go. So that'll do it for us this week. Thank you guys for watching. Thank you for coming by, Commander Hadfield.
@@ -674,4 +674,4 @@ Have you seen that movie?
 Lake Bell
 
 [00:24:23] Norm:  
-directed. It's fantastic.
+Directed. It's fantastic.

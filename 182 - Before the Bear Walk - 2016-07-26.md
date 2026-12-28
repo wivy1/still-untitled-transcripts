@@ -62,7 +62,7 @@ Yeah, I think this is my eighth Comic Con.
 Eighth or ninth Comic Con in
 
 [00:01:41] Simone:  
-a row.
+A row.
 
 [00:01:42] Adam:  
 Mm-hmm.
@@ -125,7 +125,7 @@ Yeah. It came back on Sunday.
 So you're saying
 
 [00:04:13] Norm:  
-everything just fine?
+Everything just fine?
 
 [00:04:14] Simone:  
 Clean shop, clean heart.
@@ -134,7 +134,7 @@ Clean shop, clean heart.
 You know,
 
 [00:04:17] Simone:  
-clean shop, clean Adam.
+Clean shop, clean Adam.
 
 [00:04:18] Adam:  
 No, not necessarily. It's just a nice place to start. I'll trash it again. You know how that goes.
@@ -173,7 +173,7 @@ I saw a female. I saw a drag Thor.
 Right, right,
 
 [00:05:59] Adam:  
-like a man dressed as a woman dressed as Thor. And I was like, it's freaking fantastic.
+Like a man dressed as a woman dressed as Thor. And I was like, it's freaking fantastic.
 
 [00:06:04] Norm:  
 And then you see a lot of like the new Ghostbusters and Yeah, I think the comics have gone more diverse.
@@ -188,7 +188,7 @@ And so you understand a little bit of the history of Comic Con and cons in gener
 Yes,
 
 [00:06:51] Adam:  
-because these women and girls are getting groped and or their photos taken creepily. The ethic here is that you ask someone to take their photo, you let them pose for you take the photo, you don't just creep out and take lots of them.
+Because these women and girls are getting groped and or their photos taken creepily. The ethic here is that you ask someone to take their photo, you let them pose for you take the photo, you don't just creep out and take lots of them.
 
 [00:07:04] Norm:  
 Yeah, we walked around. Simone and I walked around and did a little tour of the show, and we saw like. Just in like the statues and figurines. This is the most impractical costume.
@@ -251,7 +251,7 @@ Speaking of great costumes, so I wore Kylo Ren yesterday
 Yes.
 
 [00:08:43] Adam:  
-out on the floor - the Anovos Kylo Ren, which is, from what I understand, it's patterned right off the original that Adam Driver wore. I did a test fit with the Anovos of the suit that was cut to Driver to discover that turns out my shoulders are less broad than his, but I think we knew that. But the costume itself was an amazing costume to wear. I think, I mean, the pictures came out incredibly. But also Deborah Nadoolman Landis talks about how a good costume puts you into the character, literally, physically pours you into a character. How a British naval uniform from the 18th century will pull your shoulders back, that a captain can't even raise his arm above this because it's supposed to look regal. And Kylo's costume does that. It's like four heavy layers of fabric around your midsection and this tight belt. And there's a way in which it just wearing the costume makes you stand like an angry Sith.
+Out on the floor - the Anovos Kylo Ren, which is, from what I understand, it's patterned right off the original that Adam Driver wore. I did a test fit with the Anovos of the suit that was cut to Driver to discover that turns out my shoulders are less broad than his, but I think we knew that. But the costume itself was an amazing costume to wear. I think, I mean, the pictures came out incredibly. But also Deborah Nadoolman Landis talks about how a good costume puts you into the character, literally, physically pours you into a character. How a British naval uniform from the 18th century will pull your shoulders back, that a captain can't even raise his arm above this because it's supposed to look regal. And Kylo's costume does that. It's like four heavy layers of fabric around your midsection and this tight belt. And there's a way in which it just wearing the costume makes you stand like an angry Sith.
 
 [00:09:41] Norm:  
 Now that's a really good point because Simone asked a good question. What's the difference between cosplay and like just costuming for Halloween? And since we podcasted last, your TED Talk has come out in which you talk about your lifelong love of cosplay, and that's exactly what you're talking about. I think it's struggled to explain it, but like when you cosplay, you embody the character more.
@@ -260,10 +260,10 @@ Now that's a really good point because Simone asked a good question. What's the 
 You are. It's a performance more than it is. There's a performative aspect to Halloween, but it is often swept under the rug because it's a little weird and it's a little embarrassing. And when people put on we do this every day. We put on our favorite shirt and we feel a little better about the day, and that's great. That's important, and that's a costume. That's a signifier both to you and to the people you're meeting. Costumes are the same thing, but it can be so extreme when you put on a Han Solo outfit that feels good and it's weird. That Halloween, I think, is a little bit more
 
 [00:10:41] Simone:  
-people don't really dare to like go full force into character, and
+People don't really dare to like go full force into character, and
 
 [00:10:45] Adam:  
-but when you and I had to learn this, I first came in Hellboy, and I wasn't thinking about posing as Hellboy, but when you work towards building a costume, and then once you have the costume, you work on putting the character into it. It's this whole other layer.
+But when you and I had to learn this, I first came in Hellboy, and I wasn't thinking about posing as Hellboy, but when you work towards building a costume, and then once you have the costume, you work on putting the character into it. It's this whole other layer.
 
 [00:11:00] Norm:  
 It's like Batman, Bruce Wayne is the mask. Batman is the true character.  It’s the true persona.
@@ -275,7 +275,7 @@ Yes, yes, right. The Kill Bill monologue.
 Yes,
 
 [00:11:09] Simone:  
-but it is - it's interesting how clothes and costumes and things like that affect you. I mean, I just feel I just have something like I can't work if I don't put on pants. Like if I'm in my pajamas all day, I'm not going to get any work done. Like I have to actually put a bra and a pant or pair of pants on, and then it's like, okay, now I'm like work, Simone. Yeah,
+But it is - it's interesting how clothes and costumes and things like that affect you. I mean, I just feel I just have something like I can't work if I don't put on pants. Like if I'm in my pajamas all day, I'm not going to get any work done. Like I have to actually put a bra and a pant or pair of pants on, and then it's like, okay, now I'm like work, Simone. Yeah,
 
 [00:11:28] Adam:  
 Yeah, absolutely.
@@ -308,7 +308,7 @@ Because.
 The little hint of beard, of the gorgeous, or my hair in the back -
 
 [00:12:02] Simone:  
-the way his neck creases - isn't that Adam Savage?
+The way his neck creases - isn't that Adam Savage?
 
 [00:12:06] Adam:  
 I told you this yesterday, and you were like, " Is it your walk?"
@@ -326,7 +326,7 @@ Oh, that's great!
 So that was awesome. I signed autographs for two hours for several hundred people yesterday, and that was also amazing. We took some pictures. We tweeted a bunch of people's costumes. There's every manner. There's a couple things I love here. One is the beautiful costumes. Two is people committing to wearing them, and every costume is hot. Yeah, and every costume is uncomfortable. That's
 
 [00:12:59] Simone:  
-and it's been really warm here.
+And it's been really warm here.
 
 [00:13:01] Adam:  
 60% humidity, 85 degrees Fahrenheit. But the other thing I love are the costumes where it's like the materials and the skills are really low, and yet what you're seeing is made extant is the drive to put the thing on. My Captain America shield is printed on 8.5 by 11 sheets of paper and glued to cardboard, and I made it and I'm wearing it and I feel great in it.
@@ -338,7 +338,7 @@ I'm Captain America.
 Yes,
 
 [00:13:27] Norm:  
-you're just as much Captain America as someone who bought the $800 replica.
+You're just as much Captain America as someone who bought the $800 replica.
 
 [00:13:31] Adam:  
 I had an experience yesterday as Kylo, where I'm walking through and I'm kind of giving my all, and this little boy walks up and he's like Kylo, and I'm like I give him a little high five, he gives me a high five, and his dad's like, you want to take a picture? And kid's like, yeah, and I get down on the kid's level, and as I get down, the kid looks more and more horrified and runs away screaming. It was a little too much Kylo, too close.
@@ -434,16 +434,16 @@ So the movie had no they had a cut of the movie without the score.
 That's exactly right,
 
 [00:17:32] Norm:  
-and without the choir,
+And without the choir,
 
 [00:17:34] Adam:  
 Uh-huh.
 
 [00:17:34] Norm:  
-a live orchestra and choir
+A live orchestra and choir
 
 [00:17:36] Adam:  
-and choir a full 40 member choir.
+And choir a full 40 member choir.
 
 [00:17:39] Simone:  
 How did that work out?
@@ -596,7 +596,7 @@ And actually, not a lot of people are back there. But the two ends, like there a
 Yeah,
 
 [00:22:40] Norm:  
-and the Hilton Bayfront, and then the Marriott Marquis.
+And the Hilton Bayfront, and then the Marriott Marquis.
 
 [00:22:43] Adam:  
 Yeah.
@@ -641,7 +641,7 @@ Let's be clear, Comic Con is a Warren of one way streets here in the Gaslamp Dis
 Well, there's also other ways getting around. There were the
 
 [00:24:01] Adam:  
-pedicabs
+Pedicabs
 
 [00:24:02] Norm:  
 And Simone you had an interesting experience. Well, yeah, you had a.
@@ -710,16 +710,16 @@ Finn. Yeah, walking around with a Finn, just like holding his hand, and yeah, ma
 Well, one of the things that happens here on Friday mornings of Comic Con is there's a lot of raffles to get into various panels and to get various exclusives here at Comic Con. There's raffles and there's auctions and there's like lotteries and there's people wait in line just to get maybe a ticket to get in a lottery to
 
 [00:27:43] Norm:  
-buy something
+Buy something
 
 [00:27:44] Adam:  
-to buy something,
+To buy something,
 
 [00:27:45] Unknown speaker:  
 Oh my gosh, yeah.
 
 [00:27:45] Adam:  
-and so Friday morning is frankly a litany of disappointment for a large portion of attendees. I ran into like. As I'm signing autographs, I say, " How's your con going?" Easily 20% of people are going not so great up until now, but this is better. And it's always the same story. We waited for hours this morning, and it didn't come to fruition.
+And so Friday morning is frankly a litany of disappointment for a large portion of attendees. I ran into like. As I'm signing autographs, I say, " How's your con going?" Easily 20% of people are going not so great up until now, but this is better. And it's always the same story. We waited for hours this morning, and it didn't come to fruition.
 
 [00:28:07] Simone:  
 Yeah, it's crazy. I didn't anticipate that the people. I mean, they wait for like full days.
@@ -734,7 +734,7 @@ because, as I mean, as a person who hasn't been to Comic Con before, I'm like, t
 Oh, they tried.
 
 [00:28:49] Simone:  
-and then have a lottery and stuff like that? I mean, it just people pay with their time, or that's like how you prove how much you want this. But maybe that is a part. I mean, maybe it's a part of the experience.
+And then have a lottery and stuff like that? I mean, it just people pay with their time, or that's like how you prove how much you want this. But maybe that is a part. I mean, maybe it's a part of the experience.
 
 [00:29:01] Adam:  
 It is, and it's the earning of the thing. It's the you know
@@ -755,7 +755,7 @@ Yeah, choose your own con. I gotta give a shout out to Conan O'Brien.
 Yeah,
 
 [00:29:30] Norm:  
-talk about people who go all out and incognito and put a costume on. He had a costume made by Ironhead Studios, who they did.
+Talk about people who go all out and incognito and put a costume on. He had a costume made by Ironhead Studios, who they did.
 
 [00:29:37] Adam:  
 We cover.
@@ -782,7 +782,7 @@ And your kids have been enjoying it. It's because you've taken them many Comic C
 They have. They really have. I didn't realize that, but yeah, they've worked for me every Comic Con. I pay them a day rate plus meals,
 
 [00:30:30] Simone:  
-travel.
+Travel.
 
 [00:30:34] Adam:  
 Yeah. And they real they're having a fantastic time. Again, tonight is the big industry party, the EW party, and Thing One has never gotten to go to it. So tonight he's my date, and this is where it's a crazy heady mix of like all your favorite television actors, plus all your favorite showrunners, plus a bunch of your favorite movie stars, like all in one room.
@@ -800,7 +800,7 @@ You think you're gonna head back to the floor, Simone?
 I'm not sure, but I really want to see your incognito, so I'm again gonna hide. Yeah,
 
 [00:31:08] Adam:  
-excellent.
+Excellent.
 
 [00:31:08] Simone:  
 Yeah, And look at you, yeah, I’ll keep my distance.
@@ -821,7 +821,7 @@ So it’s gonna be easier to see me. Amazingly, the other night at w00tstock, I 
 Wow,
 
 [00:31:57] Adam:  
-which is the other thing that I've done with the Captain Jack Aubrey and the Admiral Lord Nelson uniforms. So we became fast friends.
+Which is the other thing that I've done with the Captain Jack Aubrey and the Admiral Lord Nelson uniforms. So we became fast friends.
 
 [00:32:05] Norm:  
 Let us stay in touch.
@@ -842,7 +842,7 @@ That's called a furry convention.
 Regency era. It's going to be a Regency era furry. No, it's there is specifically this Regency era men's costume that I found a picture of that I've had in my files for a few years now that I'm kind of obsessed with because I don't think of it's almost like it could look like an Alex it could be an Alexander McQueen or Gautier outfit because it's so well cut and it's it has so much character and attitude within it. We think of Regency as just being the men in the stiff Mr. Derby Derby jackets and the breeches and things like that. This one is like the high art form of design from that era, and I'd love to replicate that costume. Why? I have no idea, yeah.
 
 [00:33:00] Simone:  
-but it's No, having no idea is good enough reason. Just so you want to do it
+But it's No, having no idea is good enough reason. Just so you want to do it
 
 [00:33:04] Adam:  
 Exactly. Do you have any ideas, Simone, of what kind of costume you might be interested in wearing?
@@ -857,7 +857,7 @@ Oh, yeah, we could totally help you with that.
 Yeah, I'm a sucker for astronauts. I would, yeah, I would feel like a million bucks in it. I think
 
 [00:33:23] Adam:  
-excellent.
+Excellent.
 
 [00:33:24] Norm:  
 We'll get that. we’ll get started on that.
@@ -884,7 +884,7 @@ There's a reason you're riding around on a Segway,
 Exactly.
 
 [00:33:43] Simone:  
-looking blank.
+Looking blank.
 
 [00:33:45] Adam:  
 Thank you, guys.

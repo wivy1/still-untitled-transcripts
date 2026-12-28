@@ -11,10 +11,10 @@ So the joke that I wanted to tell you,
 Yeah,
 
 [00:00:00] Adam:  
-is, uh -
+Is, uh -
 
 [00:00:08] Norm:  
-welcome to Still Untitled the Adam Savage Project. This is not easy.
+Welcome to Still Untitled the Adam Savage Project. This is not easy.
 
 [00:00:08] Adam:  
 No,
@@ -26,7 +26,7 @@ I'm Norm.
 I'm Adam,
 
 [00:00:14] Norm:  
-and we have a special guest this week. We're joined by Rebecca Watson.
+And we have a special guest this week. We're joined by Rebecca Watson.
 
 [00:00:17] Rebecca:  
 Hello.
@@ -104,7 +104,7 @@ He made that album knowing that it was going to be his last. Released it on his 
 I know.
 
 [00:01:13] Rebecca:  
-and he still nailed it.
+And he still nailed it.
 
 [00:01:41] Adam:  
 Well, this is the thing: is is that Bowie the place Bowie occupies, and you we say this when a giant of the of an art form passes. That they it's how do I put this? There are so - certain artists. Most artists fit like a keyhole into the culture, but there are some that are the door. Michael Jackson,
@@ -131,10 +131,10 @@ And having been born in the '80s, it is completely mind-boggling to me that " Sp
 Yeah,
 
 [00:02:44] Rebecca:  
-he needed to do it,
+He needed to do it,
 
 [00:03:03] Norm:  
-and of course, his presence in movies from Labyrinth all the way to The Prestige, playing Nikola Tesla.
+And of course, his presence in movies from Labyrinth all the way to The Prestige, playing Nikola Tesla.
 
 [00:03:03] Adam:  
 Yeah,
@@ -227,7 +227,7 @@ Absolutely right. No, you are right. It's an unfair comparison, and to be clear,
 Yeah, and what she is is it's an act. When you talk about David Bowie, there is nothing ever that came across as phony about him. Everything he did with sincerity.
 
 [00:09:33] Adam:  
-even as theatrical as it was,
+Even as theatrical as it was,
 
 [00:09:33] Rebecca:  
 Yeah,
@@ -401,7 +401,7 @@ Was unable to watch more than one episode at a time, and I needed at least half 
 yeah,
 
 [00:13:44] Adam:  
-their sibling.
+Their sibling.
 
 [00:14:21] Rebecca:  
 It's the sort of show. I agree with you. I could do up to two episodes at a time, but only near the end when I was like in the mode. But it is the sort of show. I had this thought early on, by episode three or something, like, well, this should be wrapped up soon. You know, what are they going to do for the next six episodes or however many?
@@ -422,7 +422,7 @@ Yeah, and you know that she knows it because she's telling other characters this
 I want to also give credit to. The to David Tennant, and
 
 [00:16:00] Adam:  
-the scariest villain I have seen in a long time.
+The scariest villain I have seen in a long time.
 
 [00:16:03] Norm:  
 I mean, one of the great things I think the show does is make you feel so nervous and on edge the entire time, almost getting just a taste of what the character of what Jessica Jones is supposed to be feeling. Because in I think is at the very first episode where the girl Hope, or is Hope she kills her parents,
@@ -431,13 +431,13 @@ I mean, one of the great things I think the show does is make you feel so nervou
 yeah,
 
 [00:16:03] Norm:  
-and just that moment okay, you can't trust anyone in this show, just like she can't trust anyone in the city,
+And just that moment okay, you can't trust anyone in this show, just like she can't trust anyone in the city,
 
 [00:16:03] Rebecca:  
 Right.
 
 [00:16:03] Norm:  
-and you get that feeling throughout the entire show.
+And you get that feeling throughout the entire show.
 
 [00:16:31] Rebecca:  
 And the casting of Tennant, perfect, because one huge part about what makes an abuser so successful is that they don't look like monsters and they don't act like monsters generally on the outside. And David Tennant perfectly encapsulated a monster who is so likable,
@@ -650,7 +650,7 @@ Yeah,
 and wrote this beautiful pilot about himself at 14, in which within the pilot, all the kids he's hanging out with are played by children. And at our reading, we had many children, including a couple of people I already knew, but Hodgman playing himself as an adult, playing 14-year-old Hodgman, and it was
 
 [00:29:38] Rebecca:  
-so I laughed until I was crying. And what I really loved is that he introduced it. I love the whole concept of this podcast. I can't wait for it to come out. But he talked a little bit about why. It didn't get picked up, and he said that they pitched it to I think it was FX, and FX was like, " We really like it," and they bought it in the end. But they said it's we tend to go edgier, and he said, " So you're saying that a 45 year old man almost kissing a 13 year old girl is not edgy?"
+So I laughed until I was crying. And what I really loved is that he introduced it. I love the whole concept of this podcast. I can't wait for it to come out. But he talked a little bit about why. It didn't get picked up, and he said that they pitched it to I think it was FX, and FX was like, " We really like it," and they bought it in the end. But they said it's we tend to go edgier, and he said, " So you're saying that a 45 year old man almost kissing a 13 year old girl is not edgy?"
 
 [00:30:09] Adam:  
 I was thinking about that too because there's this point towards the end where they're slow dancing, and I was like, " This is going to be really." Actually, it wouldn't be that hard to shoot. The director in me is thinking, right? You do the slow dance where they're both sort of arced away, and then it's not too creepy, especially if the girl has her own sort of. You cast somebody and you direct them well, and then that won't be too creepy. But he's right,
@@ -659,7 +659,7 @@ I was thinking about that too because there's this point towards the end where t
 Yeah. So edgy,
 
 [00:30:32] Norm:  
-not edgy enough.
+Not edgy enough.
 
 [00:30:33] Adam:  
 I don't want to. I don't want to spoil. There's a couple of there's like a couple of amazing jaw dropping spit take jokes within this really poignant, beautiful coming of age. Pilot that I don't want to spoil, so I won't. But we'll include a link to that podcast on Tested, either with this or as soon as it's up.
@@ -716,13 +716,13 @@ I love James Spader.
 I love him too,
 
 [00:31:45] Norm:  
-but not the Blacklist.
+But not the Blacklist.
 
 [00:31:45] Adam:  
 Oh,
 
 [00:31:45] Norm:  
-the TV show, the movie script. Yeah,
+The TV show, the movie script. Yeah,
 
 [00:31:50] Adam:  
 Oh, right. That's Shane Black, like the best unproduced scripts on Hollywood.
@@ -764,13 +764,13 @@ That he's like, well, you wouldn't have said it that like her poker face is to r
 Yeah,
 
 [00:32:53] Adam:  
-it's not as simple as you can reach out and pluck someone up and they'll be okay. I think that I feel like they're going to continue the theme of damaged relationships. Have damaged relationships that harm us have long tails, and they have tails that can affect others. And when you reach out to save someone, you form a relationship with them, and you can become affected by those relationships. And I feel like that's what the second season is going to explore.
+It's not as simple as you can reach out and pluck someone up and they'll be okay. I think that I feel like they're going to continue the theme of damaged relationships. Have damaged relationships that harm us have long tails, and they have tails that can affect others. And when you reach out to save someone, you form a relationship with them, and you can become affected by those relationships. And I feel like that's what the second season is going to explore.
 
 [00:33:19] Rebecca:  
 That's so well put, and I agree. And I really, one of the things that I loved most about that ending was the it brought her relationship with her sister, her adopted sister. Their relationship, I mean, it's like Frozen in how suddenly we haven't talked about it at all. But to me, it's a huge part of the show. Is Their bond as women and as sisters and as friends,
 
 [00:33:50] Adam:  
-and it will be as superheroes too, because Patsy Trish becomes Hellcat, yeah, and that’s a whole nother.
+And it will be as superheroes too, because Patsy Trish becomes Hellcat, yeah, and that’s a whole nother.
 
 [00:33:56] Rebecca:  
 I am really looking forward to exploring because they're two very different people who have this friendship, and to me, it's one of the best examples of a friendship between two women on screen right now. And so I am really looking forward to them exploring more of the, yeah, the all of the facets of that complicated relationship.
@@ -782,7 +782,7 @@ It passes the Bechdel test.
 It does,
 
 [00:34:18] Norm:  
-which also, and not only does it pass, it also puts it also makes you realize that that's the test itself. It passes it so immediately that it becomes not important,
+Which also, and not only does it pass, it also puts it also makes you realize that that's the test itself. It passes it so immediately that it becomes not important,
 
 [00:34:28] Adam:  
 Right?
@@ -818,7 +818,7 @@ Thank you for having me. This is fun.
 Let’s have you back
 
 [00:34:56] Adam:  
-the last time. Let’s
+The last time. Let’s
 
 [00:34:56] Rebecca:  
 Let's do it again sometime.

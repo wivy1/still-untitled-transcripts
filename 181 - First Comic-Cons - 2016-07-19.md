@@ -8,10 +8,10 @@ Episode URL: https://www.youtube.com/watch?v=ExmvLikDYbE
 Welcome to Still Untitled, the Adam Savage Project. I'm Adam,
 
 [00:00:30] Norm:  
-and I'm Norm,
+And I'm Norm,
 
 [00:00:31] Rebecca:  
-and I'm Rebecca.
+And I'm Rebecca.
 
 [00:00:32] Norm:  
 We're back again. We promise. We promise you'll be on soon. And guess what?
@@ -68,10 +68,10 @@ Wait, You're talking about like the villain
 Yeah, the villain.
 
 [00:01:39] Norm:  
-who cooks the candy,
+Who cooks the candy,
 
 [00:01:40] Rebecca:  
-but he wasn't really a villain.
+But he wasn't really a villain.
 
 [00:01:40] Norm:  
 He worked for Wonka.
@@ -179,10 +179,10 @@ Yes.
 Just like all the ways we categorize people
 
 [00:03:53] Rebecca:  
-like race,
+Like race,
 
 [00:03:54] Adam:  
-like race, exactly. This is what I love. That's actually one of the things I love. You haven't read Between the World and Me.
+Like race, exactly. This is what I love. That's actually one of the things I love. You haven't read Between the World and Me.
 
 [00:04:00] Rebecca:  
 I'm reading it right now.
@@ -212,7 +212,7 @@ I tend to love hearing the authors read their work, even if they're not excellen
 Yeah, like
 
 [00:04:31] Norm:  
-because it's how they imagine.
+Because it's how they imagine.
 
 [00:04:33] Rebecca:  
 It's how he hears it in his head.
@@ -263,13 +263,13 @@ Prince.
 Prince, yeah, and people at the service are
 
 [00:05:42] Adam:  
-we mean
+We mean
 
 [00:05:42] Rebecca:  
-praying for the cop,
+Praying for the cop,
 
 [00:05:43] Adam:  
-not the singer Prince,
+Not the singer Prince,
 
 [00:05:44] Rebecca:  
 right? Not not singer Prince. He was not shot.
@@ -314,7 +314,7 @@ Yeah,
 Yes,
 
 [00:07:40] Adam:  
-and he talks about the body, the black body. He talks about that control, that societal, that threat, and it's super intense to really internalize that, or to try internalize that and see what it's like from that point of view.
+And he talks about the body, the black body. He talks about that control, that societal, that threat, and it's super intense to really internalize that, or to try internalize that and see what it's like from that point of view.
 
 [00:07:54] Rebecca:  
 Yeah, and speaking of all of this, Melissa Melissa Melissa Harris Perry, is that right? Just wrote this amazing like suicide letter that she she didn't actually commit suicide before you worry, but she performed it on stage with Jamie Kilstein and the Agenda in New York, and then she posted it online, and it's so incredibly powerful. You should go read it.
@@ -329,10 +329,10 @@ It's really good. I'll send it to you.
 We love—
 
 [00:08:27] Rebecca:  
-it, and we—
+It, and we—
 
 [00:08:27] Adam:  
-love Jamie Kilstein.
+Love Jamie Kilstein.
 
 [00:08:29] Rebecca:  
 Yeah, he's great.
@@ -419,7 +419,7 @@ You read the blog.
 And
 
 [00:09:41] Norm:  
-dancing barefoot,
+Dancing barefoot,
 
 [00:09:42] Adam:  
 we had a lot of mutual friends in common. But there was a time I didn't know him, and now having him as a friend, he's such a lovely, important presence in my life. I mean, not just as a personal thing, but every now and then he'll put up one of his. Blogs about depression, which I find so powerful.
@@ -491,7 +491,7 @@ He’s Also in Stand By Me,
 Stand By, of course, yeah,
 
 [00:11:06] Adam:  
-seminal and important bit of Americana.
+Seminal and important bit of Americana.
 
 [00:11:08] Norm:  
 Yep, yep. But in terms of like a lot of those actors in that sci fi universe, the genre space are much more interesting outside of the characters, even though you first become familiar with them because of the characters.
@@ -620,7 +620,7 @@ Sorry. At any rate, Patrick Stewart. Yeah, he should come to San Francisco. I am
 The invitation's out there,
 
 [00:13:36] Adam:  
-and I haven't met. I haven't met Q.
+And I haven't met. I haven't met Q.
 
 [00:13:40] Norm:  
 John de Lancie,
@@ -629,7 +629,7 @@ John de Lancie,
 John de Lancie, yeah.
 
 [00:13:41] Adam:  
-wonderful actor.
+Wonderful actor.
 
 [00:13:43] Rebecca:  
 Yeah.
@@ -656,7 +656,7 @@ But you've heard this story, Rebecca, from the other Adam about we wanted to go 
 Oh yeah. And Aaron Douglas always throws this epic party at DragonCon,
 
 [00:14:10] Rebecca:  
-and he is the nicest guy.
+And he is the nicest guy.
 
 [00:14:11] Norm:  
 Super nice, and so
@@ -692,7 +692,7 @@ So I had lunch with Aaron in Vancouver late last year, and I told him this story
 Yeah,
 
 [00:16:02] Adam:  
-and he went, " Oh yeah," he said, " Eddie doesn't wait."
+And he went, " Oh yeah," he said, " Eddie doesn't wait."
 
 [00:16:11] Norm:  
 Yep.
@@ -710,7 +710,7 @@ It's a great, great party. I like particularly that he has the party in a room i
 Oh my God.
 
 [00:16:27] Adam:  
-from noise complaints. So he has buffer rooms.
+From noise complaints. So he has buffer rooms.
 
 [00:16:30] Unknown speaker:  
 Yep.
@@ -797,13 +797,13 @@ He’s in Master of None, Also,
 Yes, he is.
 
 [00:18:02] Norm:  
-he plays the co-actor when Aziz has that gig.
+He plays the co-actor when Aziz has that gig.
 
 [00:18:04] Adam:  
 Oh,
 
 [00:18:04] Norm:  
-the one who.
+The one who.
 
 [00:18:05] Rebecca:  
 Yeah, he's very rarely on screen as something other than a voice.
@@ -815,7 +815,7 @@ I might be able to help. I know some of the other cast of.
 I know Lucky from Archer, and so
 
 [00:18:16] Adam:  
-do you. Have you not met Aisha?
+Do you. Have you not met Aisha?
 
 [00:18:18] Rebecca:  
 I have not. I would love to meet Aisha as well.
@@ -827,7 +827,7 @@ She’s a Good friend, and she's really.
 You give me that hookup
 
 [00:18:23] Adam:  
-twice as awesome.
+Twice as awesome.
 
 [00:18:24] Rebecca:  
 Give me that hookup.
@@ -923,7 +923,7 @@ Right? Yeah. Where's the?
 She knew that, she was like
 
 [00:20:30] Norm:  
-that's not going to happen. No,
+That's not going to happen. No,
 
 [00:20:32] Adam:  
 Adam's not hanging out with the dude.
@@ -938,7 +938,7 @@ But that is the kind of thing that happens at Comic Con
 Yeah.
 
 [00:20:37] Adam:  
-of late. The green room hasn't been as much of a spectacular star-spotting place as it used to be.
+Of late. The green room hasn't been as much of a spectacular star-spotting place as it used to be.
 
 [00:20:43] Rebecca:  
 Mm.
@@ -1034,16 +1034,16 @@ Yeah
 Thanks Hilton
 
 [00:22:22] Rebecca:  
-that's normal ah unfortunately
+That's normal ah unfortunately
 
 [00:22:24] Adam:  
-they were like I was like we prepaid for it and they were like yeah but it went into a special mode what's that mode well we just give away whatever rooms are empty and I'm like it wasn't empty I paid for it and they're like yeah we still gave it away
+They were like I was like we prepaid for it and they were like yeah but it went into a special mode what's that mode well we just give away whatever rooms are empty and I'm like it wasn't empty I paid for it and they're like yeah we still gave it away
 
 [00:22:37] Rebecca:  
 Yeah that's the fuck you mode
 
 [00:22:38] Adam:  
-ah anyway but we finally did get to a room and I texted Ken at like 7:30 and said I'm in my room we just got in and he said Well, come upstairs to blah blah blah and have breakfast with me and Terry. And we did.
+Ah anyway but we finally did get to a room and I texted Ken at like 7:30 and said I'm in my room we just got in and he said Well, come upstairs to blah blah blah and have breakfast with me and Terry. And we did.
 
 [00:22:51] Rebecca:  
 Nice.

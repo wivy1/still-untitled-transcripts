@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 Oh, I'm Adam,
 
 [00:00:43] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:44] Will:  
 You look like the White Witch.
@@ -23,7 +23,7 @@ I, this is I brought this in, but many people know that I collect lightsabers an
 pretty much everything,
 
 [00:00:55] Adam:  
-ephemera of everything. But one of my particular favorite things are weirdly. Staffs, like I have all of the, I have all of the wizard staffs that were released for Lord of the Rings, Gandalf's, Radagast's, Gandalf's other, etc. And this is a replica of the White Witch's magic staff from The Lion, the Witch, and the Wardrobe. And I have to say, it is actually maybe one of the loveliest production piece props I've ever seen.
+Ephemera of everything. But one of my particular favorite things are weirdly. Staffs, like I have all of the, I have all of the wizard staffs that were released for Lord of the Rings, Gandalf's, Radagast's, Gandalf's other, etc. And this is a replica of the White Witch's magic staff from The Lion, the Witch, and the Wardrobe. And I have to say, it is actually maybe one of the loveliest production piece props I've ever seen.
 
 [00:01:23] Will:  
 It's you. I can't. I was. I saw you when you were walking in, and it was. I was like, that is really gorgeous.
@@ -80,7 +80,7 @@ I did.
 Yeah,
 
 [00:02:20] Norm:  
-that’s the kind of thing a gentleman spy would walk around with.
+That’s the kind of thing a gentleman spy would walk around with.
 
 [00:02:22] Adam:  
 It is.
@@ -125,7 +125,7 @@ Okay, so speaking of when only three people listen to the podcast,
 Yes,
 
 [00:02:40] Adam:  
-and where we are now, I was at Ritual yesterday buying some coffee, and this is my neighborhood. coffee shop.
+And where we are now, I was at Ritual yesterday buying some coffee, and this is my neighborhood. coffee shop.
 
 [00:02:46] Will:  
 I do that too.
@@ -155,7 +155,7 @@ He's only random to me. He's not random to anybody else.
 So I find it interesting
 
 [00:03:23] Adam:  
-specifically
+Specifically
 
 [00:03:24] Norm:  
 Yeah. because we also get a lot of people who are new to the podcast every week.
@@ -203,10 +203,10 @@ What?
 Yeah,
 
 [00:03:49] Norm:  
-in a weekend,
+In a weekend,
 
 [00:03:50] Adam:  
-a lot of material.
+A lot of material.
 
 [00:03:51] Norm:  
 How many times have we contradicted ourselves?
@@ -215,7 +215,7 @@ How many times have we contradicted ourselves?
 Oh, many,
 
 [00:03:54] Norm:  
-many, so many.
+Many, so many.
 
 [00:03:55] Will:  
 We're all hypocrites. Just to wrap up, I went and saw 10 Cloverfield.
@@ -284,25 +284,25 @@ He's a sartorial. Wow. Wow. That was Adam haters. So I went to Warby Parker over
 IPD. to
 
 [00:04:49] Will:  
-get no no to get the narrow the
+Get no no to get the narrow the
 
 [00:04:51] Adam:  
-narrowest frame
+Narrowest frame
 
 [00:04:52] Will:  
-the micrometer
+The micrometer
 
 [00:04:52] Adam:  
-within VR goggles
+Within VR goggles
 
 [00:04:53] Will:  
-to get yeah because I needed something that I could take the goggles on and off without grabbing them and this works
+To get yeah because I needed something that I could take the goggles on and off without grabbing them and this works
 
 [00:04:58] Adam:  
 Nice
 
 [00:04:58] Will:  
-so yeah it was either that or get the surface of my eyeballs scraped sculpted with lasers. So I've chose not to do that so far.
+So yeah it was either that or get the surface of my eyeballs scraped sculpted with lasers. So I've chose not to do that so far.
 
 [00:05:05] Adam:  
 You, speaking of VR goggles, you had an announcement.
@@ -326,7 +326,7 @@ So we got word at about four o'clock on Friday afternoon that we'd finally clear
 Right
 
 [00:05:57] Will:  
-now,
+Now,
 
 [00:05:58] Adam:  
 that's like when the that's when the White House. Puts out its worst.
@@ -344,7 +344,7 @@ And I sat there and I thought about it. I was like, look, the people who are goi
 That's fantastic,
 
 [00:06:47] Will:  
-like universally positive. The people who tried it, a lot of people are like, this sounds a little weird, and they tried it, and they're like, oh, this is really neat.
+Like universally positive. The people who tried it, a lot of people are like, this sounds a little weird, and they tried it, and they're like, oh, this is really neat.
 
 [00:06:53] Norm:  
 Have you announced it on YouTube?
@@ -365,16 +365,16 @@ I heard about this game. It sounds fascinating.
 So we really we I know we've been promising this for a long time, but there are like three games that have come out in the last few years
 
 [00:08:00] Norm:  
-but you would be
+But you would be
 
 [00:08:01] Will:  
-that you would be really into,
+That you would be really into,
 
 [00:08:02] Adam:  
-and this is
+And this is
 
 [00:08:03] Will:  
-this is one of them.
+This is one of them.
 
 [00:08:03] Adam:  
 Awesome! I want to try.
@@ -392,10 +392,10 @@ So, we talked about the game for a little bit. We showed a clip, and then in the
 Wow.
 
 [00:08:28] Will:  
-that they've been working on for two years
+That they've been working on for two years
 
 [00:08:30] Norm:  
-that they've been looking on a flat screen,
+That they've been looking on a flat screen,
 
 [00:08:31] Will:  
 Yeah. And like it becomes real for them in a really short order. And we're all in the room together, so there's three people in the VR room, which is kind of an unusual unusual situation. And the people who are watching this in their goggles get that same experience. So, like when I'm talking to Jake, Jake can pick up a prop from the room and say, " Hey, take a look at this." I Jane made this. Their modeler made this in an afternoon. She streamed the making of it on YouTube, so you can see how she turned this thing from a cylinder into a thing that looks like a Coleman lantern.
@@ -482,7 +482,7 @@ Right?
 Just because it was moving like I expected a person to move,
 
 [00:11:34] Adam:  
-and that incontrovertible human. movement.
+And that incontrovertible human. movement.
 
 [00:11:37] Norm:  
 It's I see eyes on cars all the time. Yeah. Faces on cars. Yeah.
@@ -581,10 +581,10 @@ I got invited. It was a league, so I couldn't bowl.
 Yeah,
 
 [00:14:41] Adam:  
-but
+But
 
 [00:14:42] Will:  
-you were in the cheering section.
+You were in the cheering section.
 
 [00:14:42] Adam:  
 Really, the whole company of Hamilton, the whole company, the crew, the cast, everyone could not. It was a. Where do I begin?
@@ -599,7 +599,7 @@ Yeah. Oh my goodness!
 Transformative show,
 
 [00:14:56] Norm:  
-and you had been building it up for yourself for so long. Oh,
+And you had been building it up for yourself for so long. Oh,
 
 [00:14:58] Adam:  
 I've been listening to Hamilton like once or twice a day for months.
@@ -683,7 +683,7 @@ So you did your research beforehand. Not to
 Yeah, I'd watched iPhone videos
 
 [00:16:04] Norm:  
-blow your expectations, or to you want to have them somewhat aligned, which I think is important.
+Blow your expectations, or to you want to have them somewhat aligned, which I think is important.
 
 [00:16:09] Adam:  
 And I don't think that any amount of pre-exposure to pieces of this show online will ruin it for anybody.
@@ -728,13 +728,13 @@ What were the three or four songs?
 Well, so but just to let you know, like I had reduced my obsession in her presence to one Hamilton fact per day. Because this is
 
 [00:18:46] Norm:  
-at what point of the day
+At what point of the day
 
 [00:18:48] Adam:  
-fact of the day
+Fact of the day
 
 [00:18:49] Norm:  
-does this fact come out? It's like in the morning. I can't wait to tell you the fact.
+Does this fact come out? It's like in the morning. I can't wait to tell you the fact.
 
 [00:18:52] Adam:  
 It's exactly like this. I'm reading the Chernow bio, which is amazing. By the way, the Ron Chernow biography of Hamilton is beautiful history.
@@ -746,7 +746,7 @@ Which is the book that Lin Manuel read to come up with the book?
 Exactly, and it's super inspiring. So much of the book is in the show, including there's a lyric where. Hamilton's wife, the love of his life, Eliza Schuyler, has a sister, Angelica Schuyler, and by every measure from Hamilton's letters, there was a really deep amount of affection between him and both of the Schuyler sisters, and all of them with each other. And it's unknown whether Hamilton had an affair with Angelica Schuyler,
 
 [00:19:32] Norm:  
-but those commas.
+But those commas.
 
 [00:19:33] Adam:  
 Their opinions, but their letters betray a very deep and abiding affection. So they play with that in the show, and at one point, Elizabeth, Eliza, sorry, Eliza Schuyler says, " My sister wants to form a harem," and Angelica says, " I'm just saying if you really loved me, you would share them." There's an actual letter from Angelica Schuyler saying something very similar
@@ -782,10 +782,10 @@ Winter's Ball is Hamilton meeting the Schuyler sisters. Helpless is Eliza Hamilt
 Yes,
 
 [00:21:07] Adam:  
-and I
+And I
 
 [00:21:08] Norm:  
-again chills, chills. Yes.
+Again chills, chills. Yes.
 
 [00:21:11] Adam:  
 It's amazing.
@@ -821,7 +821,7 @@ da. And you saw it, but you listened to the soundtrack without seeing it. Now th
 Really?
 
 [00:21:48] Norm:  
-devoted to Hamilton. One of which are from these comedy writers who have never seen the show and still are obsessed like you are.
+Devoted to Hamilton. One of which are from these comedy writers who have never seen the show and still are obsessed like you are.
 
 [00:21:55] Adam:  
 So I will tell you, I had. Where was it? Jesus Christ! Where was I? I was. I had drinks with a bunch of the writers from Big Bang Theory. Half of whom are totally obsessed with Hamilton and hadn't seen it. We talked about it then, and then Thursday night, I was in Los Angeles. I did Thrilling Adventure Hour, my friends Acker and Blacker's wonderful stage show at Largo. And again, it's most of what we were talking about backstage among everybody was Hamilton, Hamilton, Hamilton.
@@ -836,7 +836,7 @@ And so this is what Julia said: " Is I wish I'd listened to more of it. It is so
 and his giggle,
 
 [00:23:22] Adam:  
-his Mozart giggle. The thing is, is that actor is so amazing on stage. Listening to his songs doesn't prepare you for how brilliantly funny that execution is on stage. It's an audience favorite. So,
+His Mozart giggle. The thing is, is that actor is so amazing on stage. Listening to his songs doesn't prepare you for how brilliantly funny that execution is on stage. It's an audience favorite. So,
 
 [00:23:40] Will:  
 So what is it like? What if you had to pick one thing? What is it that that triggered the obsession on this? Is that it's? It feels like for me, Hamilton feels very, very deliberate, and I mean that in the best possible way, as in everything is to a purpose, and it feels.
@@ -926,13 +926,13 @@ What's mannerist?
 I mean, it's instead of trying to give you a suspension of disbelief, like you're actually in a drawing room, it's basically you're clear that people are acting out that it's now we're in a drawing room. It's like the
 
 [00:28:29] Norm:  
-in that sense, it feels more like small theater than big theater.
+In that sense, it feels more like small theater than big theater.
 
 [00:28:32] Adam:  
 And it reminded me of the opening monologue from Henry the Fifth, which is one of the great opening monologues about a play. It's worth reading just because, and it begins with the famous lines, " O for a muse of fire." And the narrator of Henry the Fifth comes out and says, " We're about to create a really big play with wars and kings and stuff, and it's going to be on this little tiny stage. So you're going to have to do a lot of the work in your head. And when we say about when we talk about horses, you're going to have to picture them printing their proud hoofs in the earth and uh uh. It's I can't quote any of it from memory,
 
 [00:29:05] Will:  
-but the gist is this is a bigger story than this stage will hold.
+But the gist is this is a bigger story than this stage will hold.
 
 [00:29:09] Adam:  
 Oh, we're all going to go on an adventure. So come along, and Hamilton embodies that to the nth degree.
@@ -968,7 +968,7 @@ yeah, for the music for
 the musical, yeah,
 
 [00:29:59] Adam:  
-hilarious, yeah. That was an incredible thing.
+Hilarious, yeah. That was an incredible thing.
 
 [00:30:03] Will:  
 What else in New York? Anything else while you were there?
@@ -1058,7 +1058,7 @@ Yeah,
 I think that’s a little bit of a catch up,
 
 [00:32:20] Will:  
-ranging, wide-ranging podcast. But we're back on the normal schedule,
+Ranging, wide-ranging podcast. But we're back on the normal schedule,
 
 [00:32:24] Norm:  
 Yes.
@@ -1067,10 +1067,10 @@ Yes.
 Now and everybody's around for a little while. Although I'm going to LA next week,
 
 [00:32:28] Norm:  
-you are,
+You are,
 
 [00:32:28] Will:  
-yeah. But yeah, thank you guys for watching, and we'll be back next week with another edition of Still Untitled. Norm, anything on tested this week?
+Yeah. But yeah, thank you guys for watching, and we'll be back next week with another edition of Still Untitled. Norm, anything on tested this week?
 
 [00:32:34] Norm:  
 Yeah, a bunch of stuff. You'll want to watch the video we have going up Thursday. I can't really can't say any more than that, but we got some exciting stuff this Thursday, and then check out Will's thing.

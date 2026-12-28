@@ -44,7 +44,7 @@ I am going to say. If you have a chance to see Hamilton, familiarizing yourself 
 No,
 
 [00:01:57] Adam:  
-this is Shakespeare level writing. In terms of its density, its complexity, the beautiful external internal rhymes that he's doing, he gives different kinds of rhyming ability to different characters. He then changes that ability over the course of the character's arc, and it's different. The two Schuyler sisters have different ways of speaking, and their lyricism. It's an amazing achievement, and it's a dense, dense with information. So it is really worth knowing. I think worth knowing the book before seeing.
+This is Shakespeare level writing. In terms of its density, its complexity, the beautiful external internal rhymes that he's doing, he gives different kinds of rhyming ability to different characters. He then changes that ability over the course of the character's arc, and it's different. The two Schuyler sisters have different ways of speaking, and their lyricism. It's an amazing achievement, and it's a dense, dense with information. So it is really worth knowing. I think worth knowing the book before seeing.
 
 [00:02:29] Norm:  
 And when you say the book, you mean the book, the musical,
@@ -95,7 +95,7 @@ That you pick up the cadence,
 Yeah,
 
 [00:05:42] Will:  
-and
+And
 
 [00:05:42] Adam:  
 Alexander Hamilton,
@@ -104,10 +104,10 @@ Alexander Hamilton,
 Yeah, and filmed live
 
 [00:05:46] Adam:  
-and filmed live
+And filmed live
 
 [00:05:47] Norm:  
-in front of a live audience.
+In front of a live audience.
 
 [00:05:48] Adam:  
 Then when they won the Grammy, he rapped his acceptance speech. You can find him on Fallon. He actually Fallon challenges him to a freestyle rap battle against one of the Roots, and he. Freaking brings it! It's amazing. There's tons of stuff of Miranda online showing off his incredible verbal skills, including he performed the opening song Alexander Hamilton at the White House a few years ago when he was first working on this.
@@ -161,7 +161,7 @@ This is spoiler cast.
 Spoiler cast. Okay, so we'll talk about it generally, and then there'll be a point at which we tell you to turn off your sound generating device or unplug your headphones
 
 [00:07:16] Norm:  
-unless you’ve read it.
+Unless you’ve read it.
 
 [00:07:16] Adam:  
 If you don't want it spoiled.
@@ -179,10 +179,10 @@ Well, so when we, when occasionally we put out calls for books, and this is one 
 And it's pretty dense,
 
 [00:07:43] Will:  
-epic, but it's dense, and it jumps back and forth in places and times. The framework story is takes place on Earth over the last 60 years or so, starting in the Chinese Cultural Revolution, which happened in the late '50s, started in the late '50s, early '60s. We've talked about it a little bit. It's interesting to me. Because it parallels our kind of modern American rejection of science and scientific study,
+Epic, but it's dense, and it jumps back and forth in places and times. The framework story is takes place on Earth over the last 60 years or so, starting in the Chinese Cultural Revolution, which happened in the late '50s, started in the late '50s, early '60s. We've talked about it a little bit. It's interesting to me. Because it parallels our kind of modern American rejection of science and scientific study,
 
 [00:08:09] Adam:  
-such as the cultural revolution.
+Such as the cultural revolution.
 
 [00:08:11] Will:  
 Cultural revolution did.
@@ -215,16 +215,16 @@ Oh, it's up on the comments for our first podcast about it.
 I think it's a [unclear: Tijianlu].
 
 [00:08:32] Adam:  
-wonderful, careful explanation. Yeah. Of how to say a Chinese name,
+Wonderful, careful explanation. Yeah. Of how to say a Chinese name,
 
 [00:08:36] Will:  
-and then Ken Liu is the translator,
+And then Ken Liu is the translator,
 
 [00:08:39] Norm:  
-who's a science fiction author in his own right,
+Who's a science fiction author in his own right,
 
 [00:08:41] Adam:  
-which is awesome. He's it's a terrific translation. But I found the most surprising thing about it. The first really surprising thing was, oh, science fiction from a completely different cultural standpoint, which is China. I they look at us as the Western imperialists.
+Which is awesome. He's it's a terrific translation. But I found the most surprising thing about it. The first really surprising thing was, oh, science fiction from a completely different cultural standpoint, which is China. I they look at us as the Western imperialists.
 
 [00:08:57] Norm:  
 And not just told in that setting, like you can have a Western author write about the Cultural Revolution, but told from someone who grew up through it and wants to write science fiction as an expression of how he felt about it.
@@ -254,7 +254,7 @@ We're probably close to time.
 Just to flip over, but I love the book. Sets up some things in the beginning that you are like, I have no idea why that's how that would be possible,
 
 [00:10:48] Will:  
-and you know what, the framework story I got it wrong. The framework story is in the '80s or modern current day.
+And you know what, the framework story I got it wrong. The framework story is in the '80s or modern current day.
 
 [00:10:53] Norm:  
 The framework story is in for a little past. Modern day, so it's jumps between nineteen, late, late '70s and 2020 say forty more than 40 years later.
@@ -284,7 +284,7 @@ The Sophons,
 Yeah,
 
 [00:11:47] Adam:  
-holy shit balls!
+Holy shit balls!
 
 [00:11:48] Will:  
 So the setup. Can we, hold on, the Sophons are the aliens right? Isn’t that what they’re called?
@@ -308,10 +308,10 @@ So the idea is,
 Yeah, science fiction stories a lot has many twists and big ideas. This is perhaps the biggest one. It borderlines Deus Ex Machina, but to jump to the end,
 
 [00:12:29] Will:  
-any any technology sufficiently advanced is
+Any any technology sufficiently advanced is
 
 [00:12:31] Norm:  
-this magic. This the magic technology in this book that reveals a lot of things set up in the thriller aspects of the first half of the book is that the aliens have developed a technology where they can unfold a single proton into nine 11 dimensions, and if you think about an 11th-dimensional being, and so you can think about in terms like folding origami, right? A If something exists in three dimensions and you unfold it to two dimensions, it is bigger. In one dimension, a line, you know, it is even bigger. Something that's 11 dimensions, an 11-dimensional proton unfolded into two dimensions, can then be encoded to be a programming computer.
+This magic. This the magic technology in this book that reveals a lot of things set up in the thriller aspects of the first half of the book is that the aliens have developed a technology where they can unfold a single proton into nine 11 dimensions, and if you think about an 11th-dimensional being, and so you can think about in terms like folding origami, right? A If something exists in three dimensions and you unfold it to two dimensions, it is bigger. In one dimension, a line, you know, it is even bigger. Something that's 11 dimensions, an 11-dimensional proton unfolded into two dimensions, can then be encoded to be a programming computer.
 
 [00:13:10] Adam:  
 And this is they go to great. If that sounds confusing, go ahead and still read the book because they make it very palatable how this is remotely possible.
@@ -335,19 +335,19 @@ intentionally, so to stunt our growth of science.
 And to be clear, the way they break it is they start making sure that any result we get from testing the laws of physics gives different and
 
 [00:14:16] Will:  
-beyond a certain point
+Beyond a certain point
 
 [00:14:16] Adam:  
-different answer,
+Different answer,
 
 [00:14:17] Norm:  
-which goes back to the gravitational waves. This is like those are the fundamental. You know, when we talk about large Hadron Collider
+Which goes back to the gravitational waves. This is like those are the fundamental. You know, when we talk about large Hadron Collider
 
 [00:14:17] Unknown speaker:  
 Nice, well done, yeah.
 
 [00:14:17] Norm:  
-and the gravitational wave, and these are a type of experiments in fundamental in theoretical physics that we need those advances so that applied science
+And the gravitational wave, and these are a type of experiments in fundamental in theoretical physics that we need those advances so that applied science
 
 [00:14:17] Unknown speaker:  
 Yes.
@@ -359,10 +359,10 @@ can make the technology we use. And there's a great analogy of you know if human
 Right,
 
 [00:14:45] Norm:  
-that we'd be stuck in that
+That we'd be stuck in that
 
 [00:14:47] Adam:  
-that frame of understanding.
+That frame of understanding.
 
 [00:14:48] Unknown speaker:  
 That’s a great way, yeah.
@@ -413,10 +413,10 @@ All right.
 Put a little. We should make a little graphic
 
 [00:15:48] Will:  
-star
+Star
 
 [00:15:48] Adam:  
-for that. Yeah. Okay. So go ahead. Continue.
+For that. Yeah. Okay. So go ahead. Continue.
 
 [00:15:50] Will:  
 You know what you should get is an enormous gold YouTube play button.
@@ -479,13 +479,13 @@ Gravitational effects on each other - it's that's what the three-body problem is
 And more importantly, though, the video game that he's interacting with has these, this, these people that
 
 [00:17:16] Adam:  
-the trisolarans.
+The trisolarans.
 
 [00:17:16] Will:  
 The trisolarans. He doesn't know they're trisolarans at the time, but you don't understand. They have this insane life cycle that involves basically getting alternately frozen and torched, and going into a kind of hibernation and protecting themselves.
 
 [00:17:28] Adam:  
-hibernation where they release all the fluid from their body and dry out, and then.
+Hibernation where they release all the fluid from their body and dry out, and then.
 
 [00:17:32] Norm:  
 So, I think in terms of taking a step back and how to structure the book starts off with a retelling of the cultural revolution from a very small perspective. This woman who grows up, she's a child. A child. She's her father is killed, and then it jumps back to her later,
@@ -503,16 +503,16 @@ So it's very destabilizing,
 It's very destabilizing, and he has this great and scientists are murdering and they're committing suicide. He has this very unsettling conversation with the husband or boyfriend of one of the scientists, where he has this he demonstrates what if, and this is I think the second big idea in the book. What if all the fundamental science that we know is only temporary and is only our understanding of this limited view? It's the what was it they called it the hunter farmer the shooter farmer S F the shooter farmer theory. Our 10,000 years of humanity, all our understanding of Newtonian physics and quantum physics, it's under this relatively small sample size in terms of the history of the universe. If that becomes unravel, then
 
 [00:18:45] Adam:  
-what can we do?
+What can we do?
 
 [00:18:46] Will:  
 So that's a Vernor Vinge concept. That has no he like this actually has a little bit of scientific backing behind it. The and it lines with physics in some interesting ways. The Vernor Vinge concept is that there's different different areas of space, and that things behave differently.
 
 [00:19:02] Adam:  
-the laws of physics may be different
+The laws of physics may be different
 
 [00:19:02] Will:  
-depending on different areas.
+Depending on different areas.
 
 [00:19:04] Adam:  
 Okay, yeah.
@@ -539,7 +539,7 @@ There's a great Star Trek Next Generation episode called " The Inner Light," whi
 We've talked about this before on the podcast.
 
 [00:19:43] Norm:  
-the entire memory,
+The entire memory,
 
 [00:19:44] Adam:  
 Yeah,
@@ -563,7 +563,7 @@ That I think is the next big idea of this book.
 And it's a video game that you put on with virtual reality goggles and a suit that makes you hot or cold as it needs to, and gives you sensations. And it's
 
 [00:20:18] Norm:  
-but as a reader, like you are reading through it. In the first few times he enters the game, it feels very video game like.
+But as a reader, like you are reading through it. In the first few times he enters the game, it feels very video game like.
 
 [00:20:22] Will:  
 You are wondering why this is happening. Like it's totally a side note for the main plot.
@@ -596,7 +596,7 @@ Yeah.
 So it's an alien civilization that they are doomed civilization because they live in a system with three suns they are doomed in the sense that they technologically progress very linearly which matches the storytelling of the video game and they now have this opportunity to communicate with Earth and that's where The first interactions between that civilization and Cultural Revolution in China
 
 [00:21:56] Adam:  
-on both sides shocking that interaction absolutely blew my mind. So she writes back, "
+On both sides shocking that interaction absolutely blew my mind. So she writes back, "
 
 [00:22:02] Will:  
 Come come destroy us."
@@ -605,7 +605,7 @@ Come come destroy us."
 So what happens is is they're sending messages out to space from this Japanese radar station,
 
 [00:22:09] Will:  
-the Chinese
+The Chinese
 
 [00:22:09] Adam:  
 Chinese excuse me Chinese radar station, and they get a reply, and the reply is, " Do not reply to this message. I am a I am a pacifist of this culture, the Trisolarians. If you reply, they will be able to triangulate and figure out where you are, and they will come and conquer you. So do not reply. Do not reply. Do not reply.
@@ -629,7 +629,7 @@ Says, 'Come on and conquer conquer this. This I will help you. This we deserve t
 Yeah,
 
 [00:22:51] Adam:  
-come along.'"
+Come along.'"
 
 [00:22:53] Will:  
 And then she's caught,
@@ -653,7 +653,7 @@ Sorry,
 Sorry. Yeah,
 
 [00:23:10] Norm:  
-the story falls apart a little bit. The potential of the human civilization, alien civilization interaction, being an echo and being really infused with the lingering aspects of the Cultural Revolution. I think it does fall apart at the end.
+The story falls apart a little bit. The potential of the human civilization, alien civilization interaction, being an echo and being really infused with the lingering aspects of the Cultural Revolution. I think it does fall apart at the end.
 
 [00:23:25] Adam:  
 Well, again, though, this is the first book of a trilogy, and I didn't realize that until I was almost done with it.
@@ -698,7 +698,7 @@ So the thing for me about this I got to the end of this book and I was so satisf
 Yeah,
 
 [00:24:04] Will:  
-and they have to figure out how to counter them.
+And they have to figure out how to counter them.
 
 [00:24:06] Norm:  
 They feel like bugs.
@@ -713,10 +713,10 @@ How does humanity fight against an alien invasion that's going to happen several
 A little bit of a spoiler about the second book that helps illuminate that
 
 [00:24:18] Norm:  
-and where the agents of the aliens are super computers that they cannot see the size of two protons
+And where the agents of the aliens are super computers that they cannot see the size of two protons
 
 [00:24:25] Adam:  
-that we can't see or detect and they can
+That we can't see or detect and they can
 
 [00:24:27] Norm:  
 And then maybe, I don’t know, that they can, we can. Well I'm going to read the book I think
@@ -725,13 +725,13 @@ And then maybe, I don’t know, that they can, we can. Well I'm going to read th
 I mean I'll read it but I'm I would have been
 
 [00:24:33] Adam:  
-dubious
+Dubious
 
 [00:24:33] Will:  
 I would have been totally happy if it all wrapped up nicely and
 
 [00:24:37] Norm:  
-and it didn't need to wrap it didn't have wrapped up nicely because
+And it didn't need to wrap it didn't have wrapped up nicely because
 
 [00:24:39] Will:  
 no no
@@ -743,7 +743,7 @@ and I'm happy that it didn't because the message at the end that the police chie
 I loved that take on it
 
 [00:24:55] Will:  
-but that seems like such the normal aliens versus humans trope.
+But that seems like such the normal aliens versus humans trope.
 
 [00:24:59] Adam:  
 Oh really?
@@ -752,10 +752,10 @@ Oh really?
 Yeah, I mean that's basically V or alien Independence Day or
 
 [00:25:03] Adam:  
-a little bit. Yeah,
+A little bit. Yeah,
 
 [00:25:03] Will:  
-if you put enough bugs up against a lion, eventually the lion goes down.
+If you put enough bugs up against a lion, eventually the lion goes down.
 
 [00:25:08] Adam:  
 I guess you're right. I don't know. For some reason, it felt novel the way they were revealing it.
@@ -806,7 +806,7 @@ I want to go back again to the Sophons and the presentation and the explanation 
 It’s beautiful. It’s such a thrilling chapter.
 
 [00:27:07] Norm:  
-because they do it through empirical trial and error. It's failure and failure.
+Because they do it through empirical trial and error. It's failure and failure.
 
 [00:27:12] Adam:  
 Failures are fascinating.
@@ -818,7 +818,7 @@ The failures explained to you.
 Yeah,
 
 [00:27:15] Will:  
-the failures are way more interesting than the success, as is frequently the case. Yeah, so I thoroughly enjoyed it. I'm going to read the next one, even though I kind of wish that it wasn't necessary.
+The failures are way more interesting than the success, as is frequently the case. Yeah, so I thoroughly enjoyed it. I'm going to read the next one, even though I kind of wish that it wasn't necessary.
 
 [00:27:29] Norm:  
 There, I mean, I think it's also it's a book that you could reread and see a lot of the themes that repeat itself. Like for example, in the game, they explained in Trisolaran history, they attempted to build a computer with 3 million of their soldiers.
@@ -830,7 +830,7 @@ That was an amazing part that explains how computers work.
 Right, gates,
 
 [00:27:48] Adam:  
-amazing totally amazing.
+Amazing totally amazing.
 
 [00:27:48] Norm:  
 Yeah, and that is an analog to the machine of the Cultural Revolution of all these independent, a less organized computer. But it is a in mass over history, when you have millions of people uniting to do one thing, they get a result. And he says that in the beginning, like it's like a CPU, what the soldiers were doing.
@@ -842,7 +842,7 @@ It's the thing that was neat about this was it was very similar to, and I can't 
 Oh,
 
 [00:28:16] Will:  
-the Stephen King book that's now a mini series on Hulu
+The Stephen King book that's now a mini series on Hulu
 
 [00:28:19] Adam:  
 A series with James Franco, right?
@@ -866,7 +866,7 @@ Or anybody yeah. So it's kind of for the conspiracy.
 It's hard science too. I mean, there are aliens, and I don't know if Alpha Centauri is
 
 [00:28:56] Will:  
-four light years away. I know.
+Four light years away. I know.
 
 [00:28:57] Norm:  
 I don't know.
@@ -902,7 +902,7 @@ I I look. The prose is lovely. I I'm always everybody who listens to this and li
 Absolutely,
 
 [00:29:32] Will:  
-because it's unusual.
+Because it's unusual.
 
 [00:29:33] Adam:  
 Yeah.

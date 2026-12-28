@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:51] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:52] Will:  
 Hello, gentlemen.
@@ -47,7 +47,7 @@ I can see that
 Pleasantville. Pleasantville has one great failing as a script,
 
 [00:01:17] Will:  
-which is
+Which is
 
 [00:01:17] Adam:  
 so the plot of Pleasantville is that everyone lives in a black and white world, and then Tobey Maguire starts to be able to see in color, and he starts to infect other people with the ability to see in color. Right? Yes. We understand this allegory,
@@ -80,7 +80,7 @@ He died a few years ago. At any rate, the black and white. Townspeople start get
 Kind of, because yeah,
 
 [00:02:19] Adam:  
-because you vend your allegory onto reality wrong.
+Because you vend your allegory onto reality wrong.
 
 [00:02:24] Norm:  
 It's too on the nose.
@@ -110,7 +110,7 @@ So, have we talked about my WALL-E theory? Speaking of
 No.
 
 [00:02:39] Will:  
-viral, viral knowledge through a movie.
+Viral, viral knowledge through a movie.
 
 [00:02:42] Adam:  
 Go for it.
@@ -209,7 +209,7 @@ Yeah, there was a follow up. Like, hey what happened to this girl 20 years later
 I read that
 
 [00:04:18] Will:  
-in salon or something a few weeks ago.
+In salon or something a few weeks ago.
 
 [00:04:19] Adam:  
 She sounded fairly healthy.
@@ -233,10 +233,10 @@ Mm-hmm.
 When this is airing
 
 [00:04:43] Will:  
-in r/makers,
+In r/makers,
 
 [00:04:44] Adam:  
-in our makers, that I repeatedly got the question: How do you deal with the fact that when? How do you deal with it when builds go really terribly and you feel terrible about it?
+In our makers, that I repeatedly got the question: How do you deal with the fact that when? How do you deal with it when builds go really terribly and you feel terrible about it?
 
 [00:04:55] Will:  
 And you are in a kind of unique situation for that because like if you for a lot of people if they burn through materials and ruin materials then they are at a stopping point for a while.
@@ -251,7 +251,7 @@ Right, and that doesn't necessarily apply to you, but in a lot of ways, your tim
 Yeah and I've said this before when you're first starting out it's materials that are expensive and your time that's cheap and later it's materials that get cheap and your time that gets expensive and you have to find that balance
 
 [00:05:28] Will:  
-it's important you start when your time is still cheap
+It's important you start when your time is still cheap
 
 [00:05:30] Adam:  
 Yeah well yeah it's really important that you start then but it was so that AMA happened on a Wednesday morning and I was right in the middle of maybe one of the most difficult weeks of building I have ever had
@@ -308,7 +308,7 @@ It was a change of pace.
 It's totally a change of pace,
 
 [00:10:49] Norm:  
-even when you're working
+Even when you're working
 
 [00:10:50] Adam:  
 A completely different set of processes, more organic,
@@ -320,19 +320,19 @@ Right? And when you're working on maybe project A, even in the back of your mind
 Oh yeah,
 
 [00:10:58] Norm:  
-and that accumulation helped you when you pivoted to project B get a nice jump start on it.
+And that accumulation helped you when you pivoted to project B get a nice jump start on it.
 
 [00:11:04] Adam:  
 And that pivot really did sort of surprise me with how invigorating I felt to work with a brand new material and a new process. But -
 
 [00:11:14] Will:  
-the important thing isn't the project or what you did. It's that you got back. You know the old saying: you get back on the horse when you get thrown off.
+The important thing isn't the project or what you did. It's that you got back. You know the old saying: you get back on the horse when you get thrown off.
 
 [00:11:23] Adam:  
 Success is failing repeatedly with enthusiasm. Right,
 
 [00:11:27] Norm:  
-as somebody really curious how this applies to athletes because when they get Into a rut, they can't change things up. They sometimes have to do the same thing.
+As somebody really curious how this applies to athletes because when they get Into a rut, they can't change things up. They sometimes have to do the same thing.
 
 [00:11:36] Will:  
 Well, it depends on the athlete.
@@ -347,7 +347,7 @@ They don't have the luxury.
 There's endless stories of things like professional runners getting totally boned by trying to change their running form in tiny, tiny ways,
 
 [00:11:48] Will:  
-or golfers trying to change their swing, or tennis players, or whatever. Yeah,
+Or golfers trying to change their swing, or tennis players, or whatever. Yeah,
 
 [00:11:53] Adam:  
 Look, there are ways in which you approach your practice. There are I would imagine. I think it is analogous, Norm. I think there are ways in which it's analogous. Like if you're a sports person, you’re attuned to what you know and don't know about your sport in a really deep way, and so I could see this being of like if I'm a golfer, it's not like I'm not going to go out and play around, but I might play a very different round or on a very different course or with a very different mindset.
@@ -377,10 +377,10 @@ And what you take away from that path is the that's the benefit and the utility.
 Exactly. If you always knew the outcome of what you were going to do, you'd just be rubber stamping something
 
 [00:14:13] Will:  
-every single
+Every single
 
 [00:14:13] Adam:  
-day.
+Day.
 
 [00:14:23] Will:  
 There is a place and time for that, but so what do you do to get out of the rut? Well, like this time you went and started a different project. Do you like? Sometimes I go read. Like if I'm stuck writing, I'll just go sit down and start reading books. Right? Yeah. Which isn't always always possible, but is the luxury that I have a lot of times.
@@ -398,7 +398,7 @@ And she said, " My fidelity is to sit at my desk and write. What I write isn't a
 Well, I think this is
 
 [00:14:58] Adam:  
-to me, yeah, it's getting back into the shop and continuing to make, despite the fact that it doesn't feel like I know what I am doing.
+To me, yeah, it's getting back into the shop and continuing to make, despite the fact that it doesn't feel like I know what I am doing.
 
 [00:15:04] Will:  
 I think that's a lot of the Yeah, yeah. like when I look when you look at novelists who are really successful. I mean, there, there’s two opposite ends of that spectrum. Like there are many things, right? There is people that sit on one end that that write when they feel like writing and they produce some unbelievable work and it's good, but it's a it's not at a workman like pace. On the other end, You have people like Scalzi who sits down and writes 3,000 or 4,000 words every day or something insane, and cranks out two awesome books a year on a bad year.
@@ -467,13 +467,13 @@ There was. If you want to know more about this, the first XOXO, all the talks ar
 Oh, really?
 
 [00:18:05] Will:  
-for most of the talks. It's the one that you came in on the last day and spoke at. But a lot of people talked about it, and if you go to the XOXO YouTube channel,
+For most of the talks. It's the one that you came in on the last day and spoke at. But a lot of people talked about it, and if you go to the XOXO YouTube channel,
 
 [00:18:22] Adam:  
 Dan Harmon, I think did a tremendous job of talking about
 
 [00:18:25] Will:  
-fabulous talk.
+Fabulous talk.
 
 [00:18:26] Adam:  
 That guy is fearless about his process.

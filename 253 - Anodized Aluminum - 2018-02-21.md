@@ -38,7 +38,7 @@ You guys are wearing t-shirts. You're maniacs. I have a look. I have a. I have a
 We can’t talk about the cold.
 
 [00:00:54] Will:  
-just in case. Look,
+Just in case. Look,
 
 [00:00:56] Adam:  
 It's not really cold. Yeah,
@@ -83,7 +83,7 @@ Well, at any rate, it was like 80 degrees Fahrenheit, and everyone in Wellington
 Yes,
 
 [00:01:55] Will:  
-it's like this is 80 is totally tolerable and very comfortable.
+It's like this is 80 is totally tolerable and very comfortable.
 
 [00:02:10] Adam:  
 Completely,
@@ -116,7 +116,7 @@ Yeah, Norman Chan. You know this is the reason you got to watch the video, or yo
 We did
 
 [00:02:33] Norm:  
-not because it was a build; it's something you had already built, but because you knew that you could not contain the excitement, and we needed to capture it on camera.
+Not because it was a build; it's something you had already built, but because you knew that you could not contain the excitement, and we needed to capture it on camera.
 
 [00:02:42] Adam:  
 And so we did. So many times on the podcast before, if you watch the podcast, which I think most people do,
@@ -155,7 +155,7 @@ The real one?
 Yes,
 
 [00:03:39] Adam:  
-they're aluminum.
+They're aluminum.
 
 [00:03:40] Norm:  
 Aluminum. Okay.
@@ -167,7 +167,7 @@ Yeah, they're aluminum, and I don't actually even really understand quite how th
 Wow.
 
 [00:03:41] Adam:  
-and here is one of them. And here's the thing: I sent it out to be anodized, and this is the first time I've been machining stuff for like 25 years. But this is the first time I've ever sent something to an anodizer to be really for real anodized, and it's so much fun,
+And here is one of them. And here's the thing: I sent it out to be anodized, and this is the first time I've been machining stuff for like 25 years. But this is the first time I've ever sent something to an anodizer to be really for real anodized, and it's so much fun,
 
 [00:04:18] Will:  
 It's so cool.
@@ -188,7 +188,7 @@ It's not a dimensional. Electroplating is a dimensional process where coating ge
 Oh, okay.
 
 [00:04:27] Adam:  
-and because aluminum oxide is one of the hardest substances on the planet, this is why camera equipment when it's Black and aluminum still doesn't scratch like aluminum does because it's been coated with a super hard coating, and when you're doing that coating, you can introduce a dye to the process, and that dye will dictate the color of the part, which is why you see so many different colors of anodization.
+And because aluminum oxide is one of the hardest substances on the planet, this is why camera equipment when it's Black and aluminum still doesn't scratch like aluminum does because it's been coated with a super hard coating, and when you're doing that coating, you can introduce a dye to the process, and that dye will dictate the color of the part, which is why you see so many different colors of anodization.
 
 [00:05:15] Will:  
 Yeah.
@@ -209,10 +209,10 @@ You can’t see it in the video right now, and you will see in the future video.
 I have again not machined. This is the first time I've sent something out. It's also the first time I've done something that required so many operations, like. For instance, on this little part here, this is the flange. Now, this is a pretty straightforward part. It's got six holes around its perimeter. It's got a little shoulder. I had to machine for the lathe a round a rounded edge lathing bit to make that radius exactly right
 
 [00:06:18] Norm:  
-on the inner inner
+On the inner inner
 
 [00:06:18] Norm and Adam:  
-edge of the flange. Yeah. Yeah.
+Edge of the flange. Yeah. Yeah.
 
 [00:06:20] Adam:  
 And then I had to countersink these holes. I also had to. This one was done in a single operation, so I was able to drill the center hole, mill it to the, lathe it to the correct depth, cut it, and then do this. And then I had to hold it in a dividing head on my mill to drill the holes in each of them. So this is a multiple step operation where I'm doing each part one step at a time. Yeah. Then these guys got turned down. Then they got chucked in, and these notches got made. Then these notches got made. Then turned on its side. Then these notches. got made, then it had to be remounted from the backside. So I had to make a tool. I had to machine a tool for holding the parts so that I could machine them.
@@ -227,7 +227,7 @@ Yeah. No, it was. This was. I. I think I did seven, six of these connectors, six
 Wow.
 
 [00:07:12] Adam:  
-and it took me about 12 hours of machining. I mean, probably take a real machinist a fraction of that.
+And it took me about 12 hours of machining. I mean, probably take a real machinist a fraction of that.
 
 [00:07:25] Norm:  
 You were making a set for you, and you were making a set for Ryan. So,
@@ -236,13 +236,13 @@ You were making a set for you, and you were making a set for Ryan. So,
 [Norm] Oh, no. [Adam] No, no, no.
 
 [00:07:29] Adam:  
-just a set for me. Ryan can go to hell.
+Just a set for me. Ryan can go to hell.
 
 [00:07:34] Norm:  
 So did you think about
 
 [00:07:35] Unknown speaker (Adam or Norm):  
-like
+Like
 
 [00:07:35] Adam:  
 Ryan has already made himself a set, and neither of us is a professional machinist, so it's not like we could take the. It's like it's. I figured, like at some point, there might be machined runs of parts. Like he's making more suits, and I'd love to get in on that, and he knows that. But as far as making parts like this, um, yeah,
@@ -254,7 +254,7 @@ You weren’t in a position
 We made our own each one set.
 
 [00:07:57] Norm:  
-to make a do a run because you were figuring out the order of operations as you were going. So If you had the wrong order of operations, you were doing five at a time. That's five pieces wasted.
+To make a do a run because you were figuring out the order of operations as you were going. So If you had the wrong order of operations, you were doing five at a time. That's five pieces wasted.
 
 [00:08:06] Will:  
 And with hand machining, it's not like making 50 of them. It's not like there's efficiencies in making 50 of them versus three. Like once you get the process down, you'll be a little bit faster each time. But you're not going to be an order of magnitude faster each time, like you would with casting or something like that.
@@ -275,7 +275,7 @@ Very cool.
 I know you guys are very excited about that,
 
 [00:09:03] Will:  
-like hose clamps or something, like.
+Like hose clamps or something, like.
 
 [00:09:06] Adam:  
 They're like L L brackets for a certain type of plumbing thread.
@@ -284,7 +284,7 @@ They're like L L brackets for a certain type of plumbing thread.
 Oh, okay. Yeah, yeah,
 
 [00:09:11] Adam:  
-probably for radiator hose or something like that.
+Probably for radiator hose or something like that.
 
 [00:09:11] Unknown speaker:  
 Makes sense.
@@ -311,7 +311,7 @@ It is.
 If you're machining, like replica gun parts or
 
 [00:09:33] Adam:  
-or or I could even take it's less expensive than I thought it was. It's not cheap, but it's less expensive than I thought it was. And it occurred to me to take some of the things I've machined to be custom pieces for machines I have to take those parts out and send them out and have them anodized, and then they're much more durable.
+Or or I could even take it's less expensive than I thought it was. It's not cheap, but it's less expensive than I thought it was. And it occurred to me to take some of the things I've machined to be custom pieces for machines I have to take those parts out and send them out and have them anodized, and then they're much more durable.
 
 [00:09:48] Will:  
 Or I mean, there are machined pieces on the front of like your your fifth element blaster, the the Zorg ZF1, right?
@@ -323,13 +323,13 @@ Yes, this is true.
 That you blued with bluing,
 
 [00:09:59] Adam:  
-except no, I blued it with Dykem marking fluid for machinists. But that's how the real one's done.
+Except no, I blued it with Dykem marking fluid for machinists. But that's how the real one's done.
 
 [00:09:59] Will:  
 Oh, okay.
 
 [00:09:59] Adam:  
-the real one isn't anodized. The real one is done precisely the way I did it.
+The real one isn't anodized. The real one is done precisely the way I did it.
 
 [00:10:08] Will:  
 That makes more sense given that it's a prop. Yeah,
@@ -350,7 +350,7 @@ Yeah, and I get a chance to talk about it.
 Look,
 
 [00:10:22] Will:  
-look. Sometimes these things happen, Adam. It's fine. We get. It's important to be honest with each other. Norm rode in a tiny boat.
+Look. Sometimes these things happen, Adam. It's fine. We get. It's important to be honest with each other. Norm rode in a tiny boat.
 
 [00:10:28] Norm:  
 One of the best days ever. So Ryan, actually on our team, had dug up a Facebook video, something that was shared widely, and he's like, " You got to check this out. This guy is making a kit to build. Oh, build, build your own boat. Yeah.
@@ -371,19 +371,19 @@ Like especially the promises, like all these amazing technologies, or like here'
 Here's a cooler with a blender and a chill pad,
 
 [00:11:00] Norm:  
-like a new cassette tape player that's going to you know bring back analog or something. Like the things that people typically share are sometimes too. Too good to be true. Many, many times
+Like a new cassette tape player that's going to you know bring back analog or something. Like the things that people typically share are sometimes too. Too good to be true. Many, many times
 
 [00:11:10] Will:  
-it turns out in this country we might have a problem with people and their understanding of media and their critical analysis of media. Who knew?
+It turns out in this country we might have a problem with people and their understanding of media and their critical analysis of media. Who knew?
 
 [00:11:17] Norm:  
 Who knew? I was my immediate reaction was to be a little dismissive, but we looked it up and it turns out this guy Josh, he's local, which and then piqued our interest again in Emeryville. He is a product designer, industrial designer, and designed his own single person boat, a motorized boat,
 
 [00:11:34] Will:  
-a tiny boat,
+A tiny boat,
 
 [00:11:35] Norm:  
-a tiny boat, a six foot long boat that is all made of parts, 90% made of parts that he laser cut either laser cut in his own 100 watt laser cutter in his home slash shop or 3D printed.
+A tiny boat, a six foot long boat that is all made of parts, 90% made of parts that he laser cut either laser cut in his own 100 watt laser cutter in his home slash shop or 3D printed.
 
 [00:11:49] Will:  
 And you rode in one of these boats.
@@ -404,7 +404,7 @@ And the handling with a motor, unbelievable. A motor, like a four horsepower mot
 [Will] Electric. [Norm] Electric.
 
 [00:12:29] Norm:  
-literally, they put a 12 volt car battery.
+Literally, they put a 12 volt car battery.
 
 [00:12:29] Will:  
 Yep.
@@ -413,10 +413,10 @@ Yep.
 As also as balance
 
 [00:12:35] Unknown speaker (Will or Adam):  
-as balance
+As balance
 
 [00:12:35] Norm:  
-that makes sense. Yeah, two of them, one for extra balance, right? And the way he designed it, it's I didn't realize, and I have no CAD experience. We're talking about you know designing and in the computer, but you can. He did all his calculations on where on tipping points and center of balance and everything all digitally. The coolest thing was how the thing came together. When we, you and I, will tried to build a model boat, we reached a point where we had to take these plywood sheets and steam them around a jig, right?
+That makes sense. Yeah, two of them, one for extra balance, right? And the way he designed it, it's I didn't realize, and I have no CAD experience. We're talking about you know designing and in the computer, but you can. He did all his calculations on where on tipping points and center of balance and everything all digitally. The coolest thing was how the thing came together. When we, you and I, will tried to build a model boat, we reached a point where we had to take these plywood sheets and steam them around a jig, right?
 
 [00:13:06] Will:  
 Yeah, and that's when we were like, well. This has been fun.
@@ -425,13 +425,13 @@ Yeah, and that's when we were like, well. This has been fun.
 Yeah,
 
 [00:13:06] Will:  
-we're gonna move on and do something else now.
+We're gonna move on and do something else now.
 
 [00:13:11] Norm:  
 We do not have necessarily the expertise. And how would you do that for a big boat? His is all done with a method called stitch and glue, zip tied pieces together, and then epoxy the hinges. And it formed. There's no jig. It's the shell, the boat, the
 
 [00:13:27] Will:  
-holes. So there's holes. So there's ribs.
+Holes. So there's holes. So there's ribs.
 
 [00:13:27] Norm:  
 Yep.
@@ -467,7 +467,7 @@ Yeah. There's marine grade ply apparently.
 Yeah. Yeah. There is multi. Yeah. Yeah. Marine grade ply is great. So
 
 [00:13:49] Will:  
-wait, that's nice. Is it bendy like the wobbly wood?
+Wait, that's nice. Is it bendy like the wobbly wood?
 
 [00:13:51] Adam:  
 It is, but it's got multiple. It's got more plies than average plywood, so it is much bendier and can take a lot more stress. Yeah.
@@ -488,7 +488,7 @@ So when you laser cut plywood. Cheap plywood will have voids sometimes between, 
 Well, that’s interesting.
 
 [00:14:22] Norm:  
-ingenuity of designing something so that could be made with the tools he had on hand - in this case, cutting quarter-inch ply and 3D printing parts the volume about the size of that bottle, right?
+Ingenuity of designing something so that could be made with the tools he had on hand - in this case, cutting quarter-inch ply and 3D printing parts the volume about the size of that bottle, right?
 
 [00:14:22] Adam:  
 Yeah.
@@ -569,7 +569,7 @@ Yeah.
 [unclear speaker: Will or Adam] and
 
 [00:15:41] Adam:  
-so I shall.
+So I shall.
 
 [00:15:42] Will:  
 I'm going to tell you, spoilers aren't going to detract from your enjoyment of that film. So, you know, if you want, we can just drop everything right now.
@@ -590,7 +590,7 @@ So he made his. The character made his first appearance in the MCU.
 I watched Civil War recently, actually. Holy,
 
 [00:16:00] Norm:  
-great! And would you agree that the character stole much of the show?
+Great! And would you agree that the character stole much of the show?
 
 [00:16:05] Adam:  
 He's wonderful. Yeah, Civil War. All the ancillary characters. Tom Holland is amazing.
@@ -617,7 +617,7 @@ Right?
 The whole movie is like that.
 
 [00:16:44] Unknown speaker (Will or Adam):  
-delivers.
+Delivers.
 
 [00:16:44] Adam:  
 Okay, that's awesome.
@@ -653,7 +653,7 @@ Oh my God, that's one less pair of those in the world.
 God. Ah,
 
 [00:17:22] Adam:  
-and then of course it flashed up Tom Sachs Nike X Mars Yard shoes, $200.
+And then of course it flashed up Tom Sachs Nike X Mars Yard shoes, $200.
 
 [00:17:28] Unknown speaker (Norm or Adam):  
 What?
@@ -668,7 +668,7 @@ They had originally put them on sale.
 Sweet merciful Jesus,
 
 [00:17:33] Norm:  
-person. I was going to raffle or go through the space camp.
+Person. I was going to raffle or go through the space camp.
 
 [00:17:33] Will:  
 Yes, yes, yes, yes.
@@ -710,13 +710,13 @@ Right? I mean, it's kind of intense.
 So, what are these
 
 [00:18:29] Adam:  
-really great? Episode two is a guy who's very shut off, but episode one, the pilot, or I guess you'd call it the pilot. There's no pilots anymore. I guess just
+Really great? Episode two is a guy who's very shut off, but episode one, the pilot, or I guess you'd call it the pilot. There's no pilots anymore. I guess just
 
 [00:18:38] Will:  
-you just ordered 13 episodes. Yeah,
+You just ordered 13 episodes. Yeah,
 
 [00:18:39] Norm:  
-unless you're on Amazon because they do a whole pilot.
+Unless you're on Amazon because they do a whole pilot.
 
 [00:18:41] Adam:  
 This is Netflix. Yeah. So episode one is with this old Kentucky guy named Tom, big beard, rosacea trying to get himself out of a rut. This seems to be the theme, and Tom is so open. To everything, that it is very moving to watch the episode.
@@ -728,7 +728,7 @@ It's funny hearing that because the first time they did this, which was what pro
 Well, just the premise, right? Yeah, the name Queer Eye for the Straight Guy
 
 [00:19:26] Will:  
-was controversial.
+Was controversial.
 
 [00:19:27] Norm:  
 The premise takes advantage of preconceptions you have,
@@ -737,13 +737,13 @@ The premise takes advantage of preconceptions you have,
 Right? Yeah,
 
 [00:19:27] Norm:  
-that. But the whole the show isn't leaning into those.
+That. But the whole the show isn't leaning into those.
 
 [00:19:35] Adam:  
 Well, but the original one did. I mean, Carson Carson leaned way into all the stereotypes that any Midwestern rube might have about gay people, yeah, and played them way up. And not to say that this show seems like I was thinking, telling my wife, I was like, wow, I bet the producer has a checklist of like every transition needs someone going. Here we go! Some crazy, fay specific. Yeah. Forgive me for that. I made that impression
 
 [00:20:05] Will:  
-to illustrate the point.
+To illustrate the point.
 
 [00:20:05] Adam:  
 To illustrate a point, but they are not just talking about the look; they're talking about the life, they're talking about the health, they're talking about the food, and they're talking about the rut, and they get into some really genuinely sophisticated psychological stuff. And the stuff they get to with each of these people is really impressive.
@@ -755,16 +755,16 @@ Do they actually have a psychologist or psychiatrist this go round? They don't. 
 This is a little less breaking. Well, they also begin the very first episode saying, " Last time it was about tolerance. This time it's about acceptance." And that is actually a really lovely flag in the ground of clearly what was their producing rubric, yeah, and about where it really goes. And it's when we. When they say acceptance, what they really mean is self acceptance. Of course, what these people are looking for is a way to kind of get out of a rut that has shielded them from the world or pushed away part of the world that they would like to bring to them. But really, that's what most of the discussions are about: about self acceptance and realizing. And
 
 [00:21:19] Norm:  
-you're talking about the subject that they,
+You're talking about the subject that they,
 
 [00:21:21] Adam:  
 Yeah,
 
 [00:21:21] Norm:  
-that they're working on
+That they're working on
 
 [00:21:22] Adam:  
-the person they're working on, and they get into the real weeds with it. So anyway, I'm just I can't like I really enjoyed this bit out of this reboot, and I didn't think I would.
+The person they're working on, and they get into the real weeds with it. So anyway, I'm just I can't like I really enjoyed this bit out of this reboot, and I didn't think I would.
 
 [00:21:32] Will:  
 So I've watched most of the first season of The Good Place now.
@@ -803,16 +803,16 @@ I was gonna go see on Sunday, early man.
 Oh yeah,
 
 [00:22:28] Will:  
-and because Gina wants to see I, Tonya, and it's only in theaters. We watched. We're in the pre-Oscar
+And because Gina wants to see I, Tonya, and it's only in theaters. We watched. We're in the pre-Oscar
 
 [00:22:34] Adam:  
 Right.
 
 [00:22:34] Will:  
-ramp-up time, so we watched three billboards. I
+Ramp-up time, so we watched three billboards. I
 
 [00:22:36] Adam:  
-might have a screener. I'll text you later.
+Might have a screener. I'll text you later.
 
 [00:22:39] Will:  
 Three billboards outside Ebbing, Missouri.
@@ -827,7 +827,7 @@ Yeah, I don't know. I don't know what the rules are in that. But you don’t nee
 Yeah,
 
 [00:22:51] Adam:  
-someone in a room just went like, "
+Someone in a room just went like, "
 
 [00:22:52] Will:  
 Oh, Savage is on his bullshit again." Yeah, no, it's three three billboards. If It's on on demand, I think, and in theaters. If you like, that movie absolutely wrecked me in a really like. I thoroughly enjoyed it.
@@ -857,7 +857,7 @@ Completely unrelated, but spoiler related. We do talk about spoilers a lot in th
 Oh, so you can
 
 [00:23:38] Norm:  
-so we turn on red alert for spoiler talk, so people watching the video can scrub.
+So we turn on red alert for spoiler talk, so people watching the video can scrub.
 
 [00:23:42] Adam:  
 We can just make a spoiler sign.
@@ -866,25 +866,25 @@ We can just make a spoiler sign.
 And just put it up, and
 
 [00:23:46] Adam:  
-that is a one-day build and on air. But this one will be spoiler
+That is a one-day build and on air. But this one will be spoiler
 
 [00:23:49] Will:  
-and for audio
+And for audio
 
 [00:23:50] Adam:  
-light up.
+Light up.
 
 [00:23:51] Will:  
 I like it. for audio, we'll just play a buzzing sound when spoilers are on. It's just like. The whole time, underneath the talking, yeah, that's good, that's great. Yeah,
 
 [00:24:01] Norm:  
-four channel audio. Yeah,
+Four channel audio. Yeah,
 
 [00:24:02] Will:  
-but yeah,
+But yeah,
 
 [00:24:05] Norm:  
-three billboards highly recommended.
+Three billboards highly recommended.
 
 [00:24:06] Will:  
 Highly recommended. I am excited to see I, Tonya. I mean, early man Gina goes to I, Tonya. Need nothing more of that.
@@ -905,7 +905,7 @@ Yes, it is. It's '50s, not like Mad Men at all.
 Yeah,
 
 [00:24:34] Norm:  
-even though they inhabit the same New York world, production design beautiful, beautiful. The costumes are beautiful. The apartments they live in are amazing, and the lead actress Rachel Brosnahan, who is in House of Cards as I guess also Rachel, is it? I think she is. She's wonderful.
+Even though they inhabit the same New York world, production design beautiful, beautiful. The costumes are beautiful. The apartments they live in are amazing, and the lead actress Rachel Brosnahan, who is in House of Cards as I guess also Rachel, is it? I think she is. She's wonderful.
 
 [00:25:00] Adam:  
 I have also been listening to a lot of podcasts. I've mentioned Pod Save America, haven't I? I've listened to a whole bunch of that. I'm pretty religiously listening to Lovett or Leave It.
@@ -920,7 +920,7 @@ Crooked Media brand. And I've been listening to the New York Times, The Daily.
 Oh,
 
 [00:25:18] Adam:  
-which is the
+Which is the
 
 [00:25:18] Will:  
 Daily Pod? It's like a news wrap up. That's what I wanted for a long time.
@@ -1025,7 +1025,7 @@ So yeah, mad props, Eleanor Amplified, because that show is okay.
 Yeah,
 
 [00:27:47] Will:  
-and they do like full foley work and everything. So it's and fully fully voice acted. So it's bonkers. It's really really funny.
+And they do like full foley work and everything. So it's and fully fully voice acted. So it's bonkers. It's really really funny.
 
 [00:27:52] Adam:  
 Wait, there was something else I was going to mention.
@@ -1037,10 +1037,10 @@ Podcast wise,
 No
 
 [00:27:57] Will:  
-book,
+Book,
 
 [00:27:58] Norm:  
-movie.
+Movie.
 
 [00:27:58] Adam:  
 I don't know.
@@ -1052,7 +1052,7 @@ I started reading * Neuromancer*. It's astounding. Like, do you want me to spoil
 Yeah,
 
 [00:27:59] Will:  
-cell phones.
+Cell phones.
 
 [00:28:10] Adam:  
 Oh yeah, yeah, yeah.
@@ -1061,10 +1061,10 @@ Oh yeah, yeah, yeah.
 I mean, famously, other than that, like it's prescient, right? The book is
 
 [00:28:15] Adam:  
-every last bit of it
+Every last bit of it
 
 [00:28:16] Will:  
-every bit of it is yeah is there or five years from now.
+Every bit of it is yeah is there or five years from now.
 
 [00:28:20] Adam:  
 Amazing, yeah. I can't wait to jump in. I am still reading the Silk Roads, a new book about the history of the world through the Silk Roads, which is a completely riveting. I just finished Mary Beard's SPQR, kind of an overall history of Rome from about 600 BC to 200 AD.
@@ -1079,7 +1079,7 @@ Right?
 After the Greeks had fallen,
 
 [00:28:44] Adam:  
-and it's quite amazing. Just briefly, when you look at history at that point, it's like after Rome falls. And as it slowly moves to Constantinople. Oh, Constantine moves the capital, and then it slowly they slowly get ground to dust over the next couple of centuries.
+And it's quite amazing. Just briefly, when you look at history at that point, it's like after Rome falls. And as it slowly moves to Constantinople. Oh, Constantine moves the capital, and then it slowly they slowly get ground to dust over the next couple of centuries.
 
 [00:28:44] Will:  
 Yeah.
@@ -1136,7 +1136,7 @@ Okay, except obviously except for Warcraft.
 I don't think Source Codes in the
 
 [00:30:34] Will:  
-same world. Source Code is just a one train ride away, right? Ah,
+Same world. Source Code is just a one train ride away, right? Ah,
 
 [00:30:37] Adam:  
 That was a good movie.
@@ -1178,7 +1178,7 @@ Michelle Monaghan
 Michelle Monaghan right right
 
 [00:31:03] Norm:  
-right. Also coming back in Mission Impossible Fallout.
+Right. Also coming back in Mission Impossible Fallout.
 
 [00:31:07] Adam:  
 I haven't watched that trailer either.
@@ -1193,10 +1193,10 @@ Let me tell you this: I there's a good. You don't have to watch the trailer beca
 I did like the last one,
 
 [00:31:20] Norm:  
-and it's a lot of the recurring
+And it's a lot of the recurring
 
 [00:31:21] Will:  
-stars. Christopher McQuarrie came back.
+Stars. Christopher McQuarrie came back.
 
 [00:31:23] Norm:  
 Came back to.
@@ -1211,10 +1211,10 @@ He wrote it and came back. It is the culmination. It may be the last one. I woul
 Yeah,
 
 [00:31:34] Norm:  
-is Tom Cruise broke his ankle on a stunt,
+Is Tom Cruise broke his ankle on a stunt,
 
 [00:31:37] Adam:  
-and they showed that
+And they showed that
 
 [00:31:39] Norm:  
 [unclear speaker: Norm or Adam carry] And that is the take they use in the trailer. Oh
@@ -1367,28 +1367,28 @@ One of the things I realized is that you people don't sell birch beer on the Wes
 Oh,
 
 [00:35:34] Will:  
-that's a thing that I always had when I was a kid growing up because you got it in DC. It's like a little spicier root beer, right? Like it’s, it’s got a little more nutmeg
+That's a thing that I always had when I was a kid growing up because you got it in DC. It's like a little spicier root beer, right? Like it’s, it’s got a little more nutmeg
 
 [00:35:47] Adam:  
-sarsaparilla is one branch of root beer and birch beer is another branch.
+Sarsaparilla is one branch of root beer and birch beer is another branch.
 
 [00:35:51] Will:  
 Yeah, birch beer is more root beery and sarsaparilla is more I don't know. It's brighter is what I would describe. But yeah, you nobody makes birch beer that I've been able to find on the West Coast at all. And I've been to the point of like going to Amazon Marketplace stores that sell stuff. I assume that they get in the grocery store in Maryland and pack it up in a UPS box and we'll ship it out here. Anyway,
 
 [00:36:13] Norm:  
-on that note,
+On that note,
 
 [00:36:13] Will:  
 You got anything else?
 
 [00:36:13] Norm:  
-you can exit your cars now and go home to your families and kiss your children.
+You can exit your cars now and go home to your families and kiss your children.
 
 [00:36:20] Adam:  
 Everybody,
 
 [00:36:21] Will:  
-go watch Black Panther.
+Go watch Black Panther.
 
 [00:36:23] Adam:  
 Can't wait.
@@ -1397,10 +1397,10 @@ Can't wait.
 Okay,
 
 [00:36:24] Norm:  
-bye,
+Bye,
 
 [00:36:24] Adam:  
-bye, [unclear speaker: Adam or Will] guys.
+Bye, [unclear speaker: Adam or Will] guys.
 
 [00:36:24] Will:  
 Next week, guys.

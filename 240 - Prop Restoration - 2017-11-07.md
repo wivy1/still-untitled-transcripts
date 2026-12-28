@@ -47,7 +47,7 @@ Yeah, yeah, totally. And it grew out of me making masks and monsters and things 
 This is how I first became acquainted with you: is that I had visited Bob Burns' place and seen the American Werewolf in London head of the werewolf and its decaying state as foam latex
 
 [00:02:23] Tom Spina:  
-often does.
+Often does.
 
 [00:02:24] Adam:  
 As foam latex often does, it was hardened and rotting and falling to powder, turning to powder.
@@ -65,10 +65,10 @@ Well, and that was one of the most oh gosh, I mean, it's such an honor just to w
 Bob and Kathy Burns,
 
 [00:02:57] Tom Spina:  
-obviously. Yes, yeah, yeah, and who are if you're an effects guy or if you're an artist, they are just among the most supportive people. In the world,
+Obviously. Yes, yeah, yeah, and who are if you're an effects guy or if you're an artist, they are just among the most supportive people. In the world,
 
 [00:03:06] Adam:  
-and the number of people that cut their teeth in Bob and Kathy's house - from John Landis to Rick Baker to Peter Jackson to Dennis Muren, George Lucas, young George Lucas would go there, and this would - he would have Halloween celebrations there at his place in Burbank.
+And the number of people that cut their teeth in Bob and Kathy's house - from John Landis to Rick Baker to Peter Jackson to Dennis Muren, George Lucas, young George Lucas would go there, and this would - he would have Halloween celebrations there at his place in Burbank.
 
 [00:03:19] Tom Spina:  
 Yeah,
@@ -80,7 +80,7 @@ Jon Berg.
 Yeah.
 
 [00:03:20] Tom Spina:  
-like, oh, yeah. There's so many guys. You go back and look at these old Halloween shows that Bob would do, and they're just littered with these people who would become amazing effects industry leaders. Yeah. So restoration - I've got a great crew of people in New York with me that now restore stuff. We make things. We make big styrofoam things, like a giant 20-foot Statue of Liberty bust we did.
+Like, oh, yeah. There's so many guys. You go back and look at these old Halloween shows that Bob would do, and they're just littered with these people who would become amazing effects industry leaders. Yeah. So restoration - I've got a great crew of people in New York with me that now restore stuff. We make things. We make big styrofoam things, like a giant 20-foot Statue of Liberty bust we did.
 
 [00:03:47] Adam:  
 So you do a lot of standard effects, like yeah, effects shops are effectively Swiss Army knives, right?
@@ -119,7 +119,7 @@ What we also this is the thing we like having this stuff in our lives.
 Yeah,
 
 [00:04:45] Adam:  
-it has given us it gives both of us in our surroundings and our environments a lot of sustenance and inspiration.
+It has given us it gives both of us in our surroundings and our environments a lot of sustenance and inspiration.
 
 [00:04:56] Tom Spina:  
 It maintains that sense of curiosity and everything.
@@ -137,7 +137,7 @@ It's not a prop. It's not a prop replica.
 No,
 
 [00:05:03] Norm:  
-it's that's different.
+It's that's different.
 
 [00:05:07] Tom Spina:  
 It lives in between the. space of you know home goods and prop replicas, and it's sort of collectible in some cases, and it's sort of functional in other cases. But it's just you know for the most part, we're doing themed home decor, furniture, and sculpture and art.
@@ -173,7 +173,7 @@ You can't talk about a lot of stuff you work on, can you?
 Yeah, that's really it. So we're working on one of my favorite things. We're working on I can't talk about. But we actually have a very full shop. So you guys were there just three or four weeks ago at this point, and when you guys were there, I think we had like four tables we were able to clear and work with while we were shooting, and now we have no tables. No, no, nothing. Everything is just full. That's a lot of restoration. We've got we've still got a couple of Gremlins in the shop. There's always Gremlins in the shop,
 
 [00:06:55] Norm:  
-and that's really started with the Rick Baker auction that prop store did.
+And that's really started with the Rick Baker auction that prop store did.
 
 [00:06:58] Tom Spina:  
 So now I've been I restored one of the first movie Gremlins. It was actually the first one I restored, one of the Chris Walas ones.
@@ -197,7 +197,7 @@ Yeah, right. Somebody got one of them wet, and now. But between the first movie 
 You're building that institutional knowledge too of the color because these are parts that I'm blown away by what I watched your folks do because
 
 [00:07:53] Tom Spina:  
-thank you.
+Thank you.
 
 [00:07:54] Adam:  
 Like these are parts that really are rotting. It's like take a look at a peach in which there's this big bruise, and then imagine going in with paint and
@@ -206,13 +206,13 @@ Like these are parts that really are rotting. It's like take a look at a peach i
 And cotton.
 
 [00:08:04] Adam:  
-some cotton and Pros-Aide and stuff, and slowly rebuilding that peach so you can't tell that it's there.
+Some cotton and Pros-Aide and stuff, and slowly rebuilding that peach so you can't tell that it's there.
 
 [00:08:10] Norm:  
 It has to maintain the essence of that peach, built in that time
 
 [00:08:14] Tom Spina:  
-and the age of the peach, and the character of the peach.
+And the age of the peach, and the character of the peach.
 
 [00:08:15] Adam:  
 And you're also ceasing the rotting of the rest of it.
@@ -227,13 +227,13 @@ Oh, I've got a project to talk to you offline.
 Okay,
 
 [00:08:25] Adam:  
-a restoration project. of the largest proportion.
+A restoration project. of the largest proportion.
 
 [00:08:27] Tom Spina:  
 This isn't for you guys, but we'll yeah
 
 [00:08:28] Norm:  
-do the things that come through. A lot of it are were things that were made in the '80s and '90s, or a certain type of material.
+Do the things that come through. A lot of it are were things that were made in the '80s and '90s, or a certain type of material.
 
 [00:08:35] Tom Spina:  
 Well, yeah, it's a lot of foam latex. There's a lot of people don't even know what foam latex is if you're a layperson, and that you know,
@@ -254,7 +254,7 @@ Great when it's on set.
 Yeah,
 
 [00:08:57] Tom Spina:  
-not so great 20 30 years later. But we've seen stuff going way back to 2001. We restored one of Stuart's apes head to toe. In fact, it was missing a foot, so head to toe on one side, head to an ankle on the other, and then we made the foot. But yeah, in some cases like that, Stuart's foam on the face for that was 90% of it felt fresh.
+Not so great 20 30 years later. But we've seen stuff going way back to 2001. We restored one of Stuart's apes head to toe. In fact, it was missing a foot, so head to toe on one side, head to an ankle on the other, and then we made the foot. But yeah, in some cases like that, Stuart's foam on the face for that was 90% of it felt fresh.
 
 [00:08:57] Adam:  
 Wow.
@@ -263,7 +263,7 @@ Wow.
 Yeah, and this is
 
 [00:09:22] Adam:  
-someone had just stored this completely out of the light.
+Someone had just stored this completely out of the light.
 
 [00:09:24] Tom Spina:  
 It just yeah and there's so many factors that go into foam though. It's like how was it blended?
@@ -287,7 +287,7 @@ They're geniuses, and they keep a notebook of every foam mix they've ever made
 Yeah.
 
 [00:09:44] Adam:  
-and the temperature, humidity, elevation, everything matters.
+And the temperature, humidity, elevation, everything matters.
 
 [00:09:55] Norm:  
 So you have to reproduce that, or somehow?
@@ -329,7 +329,7 @@ So it's this weird latex shirt, and so I'm we're trying to figure out what it is
 Oh. So that's
 
 [00:13:25] Norm:  
-why he remembers that
+Why he remembers that
 
 [00:13:26] Tom Spina:  
 Exactly. Yeah, and just that's like there's no way to get that latex off with that. That's like a wax job.
@@ -347,16 +347,16 @@ I have done it. I've actually done that on purpose. I've painted my whole body i
 Oh no,
 
 [00:13:39] Adam:  
-on purpose for Mythbusters. And let me tell you, pulling it off is a lot.
+On purpose for Mythbusters. And let me tell you, pulling it off is a lot.
 
 [00:13:44] Tom Spina:  
-comes with it. Yeah,
+Comes with it. Yeah,
 
 [00:13:45] Norm:  
-not a production thing, just accidental in his home.
+Not a production thing, just accidental in his home.
 
 [00:13:47] Tom Spina:  
-accidental, but and so yeah, so that's it.
+Accidental, but and so yeah, so that's it.
 
 [00:13:51] Adam:  
 So can we? I don't know how much of have you watched Stranger Things season two at all?
@@ -365,10 +365,10 @@ So can we? I don't know how much of have you watched Stranger Things season two 
 So on the
 
 [00:13:56] Adam:  
-this is what I wanted to talk about
+This is what I wanted to talk about
 
 [00:13:57] Tom Spina:  
-on the plane here today. I was actually watching this. I got through episode. I'm up to episode six, so I saw all the way through episode five.
+On the plane here today. I was actually watching this. I got through episode. I'm up to episode six, so I saw all the way through episode five.
 
 [00:14:07] Adam:  
 So you're halfway done.
@@ -458,7 +458,7 @@ When he walks up to it,
 Yeah,
 
 [00:15:20] Norm:  
-and. The kid is not as terrified as I thought he should have been.
+And. The kid is not as terrified as I thought he should have been.
 
 [00:15:25] Adam:  
 Dustin is a Dustin's born to be a special forces killer or something. He's that guy is so even keeled.
@@ -473,13 +473,13 @@ He has a deeply
 Straight cold.
 
 [00:15:37] Adam:  
-deeply straightforward ego. Is amazing. I found something interesting. You know as I do that like sometimes you'll watch the early VHS copies of Star Wars.
+Deeply straightforward ego. Is amazing. I found something interesting. You know as I do that like sometimes you'll watch the early VHS copies of Star Wars.
 
 [00:15:48] Tom Spina:  
 Oh yeah,
 
 [00:15:48] Adam:  
-you can see the matte lines because the color and the balancing was done for film, not for video.
+You can see the matte lines because the color and the balancing was done for film, not for video.
 
 [00:15:55] Tom Spina:  
 Right.
@@ -512,7 +512,7 @@ Yeah, I'm curious if that's because that was all made for Netflix 4K HDR and bri
 Oh, it certainly could be. I should. We should
 
 [00:16:52] Tom Spina:  
-maybe.
+Maybe.
 
 [00:16:53] Adam:  
 Do we have a 4K TV in our?
@@ -566,19 +566,19 @@ He has the what is the best line he says to the two kids. When he talks about oh
 Oh it's a burden seeing things as clearly as I do, right? You've told me a lot of whoppers tonight but that's the first lie yeah that was great interaction so what's going on with Hop right now in oh
 
 [00:18:40] Tom Spina:  
-so he they just saved him from the right the tunnels
+So he they just saved him from the right the tunnels
 
 [00:18:43] Adam:  
-so that the yep that that episode and it's
+So that the yep that that episode and it's
 
 [00:18:46] Norm:  
 It's right before
 
 [00:18:47] Adam:  
-those are this episode and the next episode are the two that Andrew Stanton director of John Carter and Finding Dory and WALL-E
+Those are this episode and the next episode are the two that Andrew Stanton director of John Carter and Finding Dory and WALL-E
 
 [00:18:56] Norm:  
-not Wally just finding Finding Nemo Finding Dory and John Carter
+Not Wally just finding Finding Nemo Finding Dory and John Carter
 
 [00:18:59] Adam:  
 Right he directed these two episodes I had dinner with him a couple weeks ago and asked what it was like and he said it's so the whole cast and crew of Stranger Things is so surprised to be in the middle of this wonderful maelstrom that they're in they're all so great and it is a deeply like loving family he said it was Absolutely amazing to spend a couple of episodes.
@@ -593,10 +593,10 @@ I love it. Opens up with the arcade. Like the arcade is a staple of the '80s. Oh
 Oh no, I grew that my
 
 [00:19:37] Tom Spina:  
-mine were in malls,
+Mine were in malls,
 
 [00:19:39] Adam:  
-but yeah, no, mine was at the Premier Theater down in Tarrytown, New York, and there was a big arcade. And I think it was like my 12th birthday. Yeah, only a dick in middle school would have asked for this. It was my 12th birthday. I was like, all I want for my birthday is a roll of quarters and a trip to the arcade, which of course sounded like a dream come true. I spent it in like seven minutes flat, and then I got shitty with my mom, and my mom was like, " What kind of asshole are you?"
+But yeah, no, mine was at the Premier Theater down in Tarrytown, New York, and there was a big arcade. And I think it was like my 12th birthday. Yeah, only a dick in middle school would have asked for this. It was my 12th birthday. I was like, all I want for my birthday is a roll of quarters and a trip to the arcade, which of course sounded like a dream come true. I spent it in like seven minutes flat, and then I got shitty with my mom, and my mom was like, " What kind of asshole are you?"
 
 [00:20:09] Norm:  
 And the Dragon's Lair was exactly.
@@ -605,16 +605,16 @@ And the Dragon's Lair was exactly.
 Oh right,
 
 [00:20:13] Norm:  
-that that was the experience. Yeah,
+That that was the experience. Yeah,
 
 [00:20:16] Tom Spina:  
-yeah, I remember playing that on a laserdisc so many times. I don't think I ever played Dragon's Lair for more than about 12 seconds.
+Yeah, I remember playing that on a laserdisc so many times. I don't think I ever played Dragon's Lair for more than about 12 seconds.
 
 [00:20:21] Adam:  
 Right,
 
 [00:20:22] Tom Spina:  
-like I never figured out the gameplay on it.
+Like I never figured out the gameplay on it.
 
 [00:20:23] Norm:  
 Five minutes, right? Like the timing.
@@ -635,16 +635,16 @@ Oh, okay, right.
 There was a Nathan's that was like old school, you know, the Coney Island print art around the top,
 
 [00:20:39] Adam:  
-totally, totally, the hot dogs.
+Totally, totally, the hot dogs.
 
 [00:20:40] Tom Spina:  
-and on either side of it, down the sides were just video games, and so you would get the Nathan's hot dogs and the crinkle cut fries, and you'd play a bunch of video games, and then there was just there was always the one in the mall. I was always on the Star Wars, you know, the first Star Wars, the Vector.
+And on either side of it, down the sides were just video games, and so you would get the Nathan's hot dogs and the crinkle cut fries, and you'd play a bunch of video games, and then there was just there was always the one in the mall. I was always on the Star Wars, you know, the first Star Wars, the Vector.
 
 [00:20:59] Adam:  
 Yeah, yeah, the Vector stuff was beautiful,
 
 [00:21:01] Tom Spina:  
-so good.
+So good.
 
 [00:21:02] Adam:  
 Only game I ever played is right over there, and it's Millipede.
@@ -701,16 +701,16 @@ Yeah, I just wanted one that's like blended into the background. I would have sh
 I do feel like
 
 [00:22:12] Tom Spina:  
-to me the other day,
+To me the other day,
 
 [00:22:14] Norm:  
-without going into, I feel like they do her a little bit of a disservice by the end of the series, though.
+Without going into, I feel like they do her a little bit of a disservice by the end of the series, though.
 
 [00:22:14] Tom Spina:  
 Um,
 
 [00:22:14] Norm:  
-like, not as developed as I'd hoped.
+Like, not as developed as I'd hoped.
 
 [00:22:22] Tom Spina:  
 I'm not listening.
@@ -719,13 +719,13 @@ I'm not listening.
 But
 
 [00:22:23] Adam:  
-he does. I don't disagree with you on that. We will do a full spoiler for the second half of Stranger Things, where we can really talk through the plot arcs, which is what we can't do now that you're only halfway through.
+He does. I don't disagree with you on that. We will do a full spoiler for the second half of Stranger Things, where we can really talk through the plot arcs, which is what we can't do now that you're only halfway through.
 
 [00:22:33] Norm:  
 But so far, super effective in terms of the rift she creates between this tight bond of the party,
 
 [00:22:39] Tom Spina:  
-certainly, certainly.
+Certainly, certainly.
 
 [00:22:41] Adam:  
 And the kid - it's so great to see the kids. It's like it - it's hard. It's been almost two years.
@@ -794,7 +794,7 @@ I heard them say it's like a black hole, and I thought, huh, was black hole in c
 Well, you had the movie The Black Hole.
 
 [00:23:46] Adam:  
-been using black hole in that way since the '60s.
+Been using black hole in that way since the '60s.
 
 [00:23:49] Tom Spina:  
 Wow. Okay.
@@ -833,7 +833,7 @@ Oh yeah. Oh yeah. My wife still orders Shirley Temple anytime we go to a wedding
 I've discovered the adult equivalent of Shirley Temple since I don't drink alcohol is ginger ale. With a dash of bitters and a little lime,
 
 [00:25:20] Norm:  
-so a virgin Moscow Mule.
+So a virgin Moscow Mule.
 
 [00:25:22] Tom Spina:  
 Oh, yes. So I do. I do a lot of like I'll do ginger ale with pineapple juice. Don't know, a similar kind of vibe.
@@ -851,7 +851,7 @@ Really, really important San Francisco institution for a long time, and some gre
 Okay,
 
 [00:26:11] Adam:  
-yuzu is a Japanese citrus. I think it's a citrusy kind of fruit, and they make a soda. So three to one ginger beer and yuzu with a splash of orange juice, and then Chinese five spice.
+Yuzu is a Japanese citrus. I think it's a citrusy kind of fruit, and they make a soda. So three to one ginger beer and yuzu with a splash of orange juice, and then Chinese five spice.
 
 [00:26:39] Norm:  
 Oh, in a drink.
@@ -887,7 +887,7 @@ No, no. Going back, I want to say also, I'd be remiss in the first five episodes
 Wow,
 
 [00:27:04] Adam:  
-so good,
+So good,
 
 [00:27:06] Norm:  
 Great casting.
@@ -899,7 +899,7 @@ Yeah. And Paul Reiser, you know, my wife and I still, on a randomly daily basis,
 Oh yeah,
 
 [00:27:25] Adam:  
-terrific show, wonderful show. So I love Paul Reiser.
+Terrific show, wonderful show. So I love Paul Reiser.
 
 [00:27:28] Norm:  
 I felt like if they had not cast him, if Harold Ramis was alive, it would have been great for.
@@ -935,10 +935,10 @@ Yep.
 But it would have to be a cameo. Then Frank would have.
 
 [00:27:48] Unknown speaker:  
-to talk a little like
+To talk a little like
 
 [00:27:49] Adam:  
-this because that's his cameo voice.
+This because that's his cameo voice.
 
 [00:27:51] Norm:  
 Sean Astin working at the Radio Shack.
@@ -968,7 +968,7 @@ I got worried about him for a second, like episode two and three.
 Totally. Totally reasonable. Like
 
 [00:28:04] Norm:  
-being a spy.
+Being a spy.
 
 [00:28:05] Tom Spina:  
 Yeah,
@@ -977,7 +977,7 @@ Yeah,
 Yeah. I thought, oh no,
 
 [00:28:07] Tom Spina:  
-he's totally. This is.
+He's totally. This is.
 
 [00:28:08] Adam:  
 I had him pegged. Yeah.
@@ -1067,13 +1067,13 @@ I love that you asked that because I thought that the D and D scene, which I rec
 Yeah,
 
 [00:29:47] Adam:  
-tell me everything that's great about D and D in two minutes flat. Tell me everything that's formative about it, and they really did. Yeah, they nailed. I felt like jumping to the arcade and the social aspect of the arcade and the games and the who's got the high scores.
+Tell me everything that's great about D and D in two minutes flat. Tell me everything that's formative about it, and they really did. Yeah, they nailed. I felt like jumping to the arcade and the social aspect of the arcade and the games and the who's got the high scores.
 
 [00:30:16] Tom Spina:  
 The other shared experience of the time,
 
 [00:30:18] Adam:  
-all of that, completely. I thought that was exactly the right way to go.
+All of that, completely. I thought that was exactly the right way to go.
 
 [00:30:21] Norm:  
 I felt like the stuff in the school. It's not one event, but The feeling of being an outsider,
@@ -1082,7 +1082,7 @@ I felt like the stuff in the school. It's not one event, but The feeling of bein
 Yeah,
 
 [00:30:21] Norm:  
-was better this season in school, especially with Will coming back and being [unclear: the free].
+Was better this season in school, especially with Will coming back and being [unclear: the free].
 
 [00:30:32] Tom Spina:  
 Oh, yeah,
@@ -1091,7 +1091,7 @@ Oh, yeah,
 Yeah, yeah,
 
 [00:30:34] Tom Spina:  
-yeah. Well, which you would be. I mean,
+Yeah. Well, which you would be. I mean,
 
 [00:30:35] Adam:  
 I so here is my prediction for the next next season.
@@ -1193,13 +1193,13 @@ It's not even there's something about the first series that felt like you discov
 Right right
 
 [00:32:14] Tom Spina:  
-you know it didn't
+You know it didn't
 
 [00:32:15] Adam:  
-you've never seen Goonies
+You've never seen Goonies
 
 [00:32:15] Tom Spina:  
-it wasn't pastiche it didn't feel that way anyway it was just yeah like oh there was another Goonies
+It wasn't pastiche it didn't feel that way anyway it was just yeah like oh there was another Goonies
 
 [00:32:21] Adam:  
 I just realized of course how great is it that they cast Sean Astin.

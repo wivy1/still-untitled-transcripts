@@ -77,7 +77,7 @@ Yeah, and I'm gonna get the promotional stuff out of the way first. Our live sho
 Wait, what? The
 
 [00:02:19] Norm:  
-three of us will be there. Yeah. Oh, yeah. Put it on your calendar.
+Three of us will be there. Yeah. Oh, yeah. Put it on your calendar.
 
 [00:02:22] Adam:  
 The way this is recorded.
@@ -131,13 +131,13 @@ I'm glad. I'm glad racism ended in 2004.
 So, if you're in San Francisco, the Bay Area, we'd love to see you Saturday. It's at part of the Bay Area Science Festival at the Castro Theatre. At
 
 [00:03:08] Adam:  
-the amazing, beautiful Castro Theatre.
+The amazing, beautiful Castro Theatre.
 
 [00:03:10] Norm:  
 Yes, everyone who's gone in past years have had a wonderful time, and we promise you a good time this year as well,
 
 [00:03:15] Adam:  
-including all of us on stage. It's a lovely, it's lovely. Again, doing this channel, this YouTube channel is, it's not very glamorous, like I've said about MythBusters too. We all work hard, we get dirty, so it's really fun to get up on a stage and hear direct response from the audience. There's just nothing quite like it.
+Including all of us on stage. It's a lovely, it's lovely. Again, doing this channel, this YouTube channel is, it's not very glamorous, like I've said about MythBusters too. We all work hard, we get dirty, so it's really fun to get up on a stage and hear direct response from the audience. There's just nothing quite like it.
 
 [00:03:35] Will:  
 There's, when you're used to working and talking to a camera, there's nothing like standing on stage and having people yell and be excited about the thing you just did.
@@ -185,10 +185,10 @@ No.
 Okay. We have interesting things to talk about and explore, and
 
 [00:04:18] Adam:  
-to do,
+To do,
 
 [00:04:19] Will:  
-and to do that we will be doing that we could only do in VR, or we'd have to. I guess. I mean, we could do this one in the real world, but it's still going to be fun.
+And to do that we will be doing that we could only do in VR, or we'd have to. I guess. I mean, we could do this one in the real world, but it's still going to be fun.
 
 [00:04:29] Norm:  
 And for people in the audience to see that type of performance and to see it projected on screen is something that, as I've read in many VR publications, is exciting. Is a thrilling adventure.
@@ -260,13 +260,13 @@ This is fascinating. This is a really lovely thing. This came about. I never fou
 Yeah,
 
 [00:05:52] Adam:  
-or more actually, almost two years ago. I was. I'm a completist, so. I started to look at every aspect of the maze. I got access to some amazing archival materials from behind the scenes on The Shining, some ektachromes that allowed me to see things like the Shining maze plaque on the back of the maze that's in the exhibit that no one knew about. All of this is really, really cool stuff. But I was also looking at the kiosk in the full size maze fascia that's in the movie, and you get to see Wendy and Danny and Mr. Ullman walk past this kiosk, and it's like a well, there's two things: there's a magazine kiosk, and then there's also a sort of like a here's your Shining maze sort of like the bulletin board at any dog park kind of thing. And hanging on this kiosk are a bunch of different things,
+Or more actually, almost two years ago. I was. I'm a completist, so. I started to look at every aspect of the maze. I got access to some amazing archival materials from behind the scenes on The Shining, some ektachromes that allowed me to see things like the Shining maze plaque on the back of the maze that's in the exhibit that no one knew about. All of this is really, really cool stuff. But I was also looking at the kiosk in the full size maze fascia that's in the movie, and you get to see Wendy and Danny and Mr. Ullman walk past this kiosk, and it's like a well, there's two things: there's a magazine kiosk, and then there's also a sort of like a here's your Shining maze sort of like the bulletin board at any dog park kind of thing. And hanging on this kiosk are a bunch of different things,
 
 [00:06:46] Norm:  
-like pamphlets,
+Like pamphlets,
 
 [00:06:47] Adam:  
-pamphlets and other stuff. And so I started to think, I started to realize when I was looking at the references and influences of the Shining maze that Kubrick sent his people. To like Colorado and to places like that around the United States to look at lodges and what they're what they would have, so they all brought back tremendous volumes of reference material, and I started to think about that, and I was like, you know what, I see this, I see, I think it's this that I saw. So right, I could make out that it was clearly a map of something. So I started to think, I wonder if I could find that map.
+Pamphlets and other stuff. And so I started to think, I started to realize when I was looking at the references and influences of the Shining maze that Kubrick sent his people. To like Colorado and to places like that around the United States to look at lodges and what they're what they would have, so they all brought back tremendous volumes of reference material, and I started to think about that, and I was like, you know what, I see this, I see, I think it's this that I saw. So right, I could make out that it was clearly a map of something. So I started to think, I wonder if I could find that map.
 
 [00:07:26] Norm:  
 How big on the frame was that?
@@ -287,7 +287,7 @@ So they, it's got six of them and folded them in different ways.
 Uh huh,
 
 [00:08:10] Norm:  
-and display them in the set dressing.
+And display them in the set dressing.
 
 [00:08:16] Adam:  
 And this is literally from Central City, Idaho,
@@ -326,10 +326,10 @@ So this
 Yeah.
 
 [00:08:44] Adam:  
-to me, I managed to find on eBay a piece of ephemera that really probably doesn't exist anymore, and shows also the depth of research that Kubrick would do for any one of these films,
+To me, I managed to find on eBay a piece of ephemera that really probably doesn't exist anymore, and shows also the depth of research that Kubrick would do for any one of these films,
 
 [00:08:56] Norm:  
-and also the versatility of finding one prop can work six places.
+And also the versatility of finding one prop can work six places.
 
 [00:08:56] Adam:  
 Right
@@ -383,7 +383,7 @@ I find sometimes it's more satisfying when those journeys take you take the long
 Oh, totally
 
 [00:11:17] Norm:  
-that's the more satisfying result.
+That's the more satisfying result.
 
 [00:11:38] Adam:  
 Well, and I suspected just knowing what, so I knew that researchers went out into the U.S. for Kubrick and came back with all sorts of pictures, information, and ephemera, and that he said, all right, so here I want a bulletin board thing, and just Put up some things that you've gotten on your journeys from folder 75, right? I'm sure that's exactly how that direction went. So knowing that, I was the auction only showed this page and I wanted to see what was inside. So when I got it, having spent hours looking at the like Blu-ray screen grab of The Shining, when I opened it up, and I saw that, right? I recognized that that was clearly an illustration of a building that must have been in some sort of old town tourist trap type of place. That reveal in my house at that time was super thrilling.
@@ -461,13 +461,13 @@ No, it is.
 Okay,
 
 [00:13:52] Will:  
-it's a it's an '80s, it's the late '80s action movie
+It's a it's an '80s, it's the late '80s action movie
 
 [00:13:52] Adam:  
 Yeah.
 
 [00:13:52] Will:  
-pre-eraser.
+Pre-eraser.
 
 [00:13:57] Adam:  
 So I went. I enjoyed the spit out of it, and then I was at this cocktail party a couple days later, and there's a guy there, and he was like, " Ah, Con Air, what a piece of crap," which I I don't disagree with, but he was angry about it. But the movie had only just come out, so he had taken the time to go see it, right? So my question to him was, what about the advertising campaign led you to believe it was a different movie?
@@ -512,7 +512,7 @@ Now I've never seen this, but repeatedly in the article and then in the comments
 I also had no idea it was great,
 
 [00:15:43] Norm:  
-and you know what? Like when we say, " Oh, like we we often lament," okay, like. Thank goodness, Nicolas Cage didn't make that Superman movie.
+And you know what? Like when we say, " Oh, like we we often lament," okay, like. Thank goodness, Nicolas Cage didn't make that Superman movie.
 
 [00:15:52] Will:  
 I would have loved to see that Superman movie.
@@ -530,7 +530,7 @@ If Bryan Singer
 We can agree to this.
 
 [00:16:02] Will:  
-if Bryan Singer had never left X Men and made X Men Three, that would have been better on two fronts.
+If Bryan Singer had never left X Men and made X Men Three, that would have been better on two fronts.
 
 [00:16:08] Norm:  
 Right. Exactly.
@@ -611,7 +611,7 @@ All of these are Kevin Costner is absolutely vat-grown to play washed-up sports 
 I would also, I would add post-apocalyptic
 
 [00:17:16] Norm:  
-here in... the Quaid, Randy, not Randy Quaid,
+Here in... the Quaid, Randy, not Randy Quaid,
 
 [00:17:19] Will:  
 Dennis Quaid,
@@ -653,19 +653,19 @@ He's terrific. He is wonderfully committed, and actually, Dances with Wolves is 
 Dances with Wolves is great,
 
 [00:18:21] Adam:  
-terrific film.
+Terrific film.
 
 [00:18:21] Will:  
 It's like it's a little long. If we want to be critical,
 
 [00:18:27] Norm:  
-in good company.
+In good company.
 
 [00:18:30] Will:  
 Ah,
 
 [00:18:30] Adam:  
-in good company, right? Oh my God, somebody thought that was a great title.
+In good company, right? Oh my God, somebody thought that was a great title.
 
 [00:18:33] Norm:  
 In like, oh wow, yeah.
@@ -698,10 +698,10 @@ We just wandering around.
 We're
 
 [00:18:58] Norm:  
-we were talking about the shining maze and
+We were talking about the shining maze and
 
 [00:19:00] Adam:  
-the shining maze.
+The shining maze.
 
 [00:19:01] Will:  
 You said let's talk about the brown piece.
@@ -722,7 +722,7 @@ You find them in literally every Holiday Inn in Middle America, gas stations, re
 Yeah,
 
 [00:19:34] Will:  
-all the places.
+All the places.
 
 [00:19:43] Adam:  
 This is one of those pamphlets when you check into the hotel and there's that big pamphlet rack. This is one of those from the '80s.
@@ -731,7 +731,7 @@ This is one of those pamphlets when you check into the hotel and there's that bi
 Hey, if you're here at our hotel and don't know what you're doing tomorrow, we have some ideas,
 
 [00:19:52] Adam:  
-and I'm sure. Hot air ballooning is at the top of that goddamn list.
+And I'm sure. Hot air ballooning is at the top of that goddamn list.
 
 [00:19:56] Will:  
 It's always hot air ballooning. There is a go kart track, some place you can ride horses.
@@ -791,7 +791,7 @@ We have had this joke before.
 But the thing I do want to do -
 
 [00:20:59] Adam:  
-the joke is that sorry, just for those listening, the joke is that an alcoholic calls New Year's Eve amateur night.
+The joke is that sorry, just for those listening, the joke is that an alcoholic calls New Year's Eve amateur night.
 
 [00:20:59] Will:  
 Right, right.
@@ -920,7 +920,7 @@ I believe this is actually original, OG chapstick.
 So. OG chapstick always did that to me. I use the Burt's Bees,
 
 [00:24:02] Adam:  
-and it doesn't do that to you.
+And it doesn't do that to you.
 
 [00:24:03] Will:  
 I don't do that. I use it like twice a week. I don't have a problem, man. I'm clean.
@@ -983,7 +983,7 @@ They do. And they're spitting. There was spitting involved.
 On people,
 
 [00:25:02] Norm:  
-there was saliva and things involved. I don't want to give it away, but
+There was saliva and things involved. I don't want to give it away, but
 
 [00:25:05] Adam:  
 Look, well, oh wow, that's.
@@ -1091,10 +1091,10 @@ What's that?
 The performers or the
 
 [00:26:52] Adam:  
-the performers, but also
+The performers, but also
 
 [00:26:53] Norm:  
-the guests.
+The guests.
 
 [00:26:53] Adam:  
 Frankly, a lot of that redounds to women tied in chairs and being abused, or the implication of abuse. And frankly, there's Look, I don't have a problem with horror movies per se, but like this, there's enough imagery in the world of women being harmed that I don't need to see anymore.
@@ -1163,7 +1163,7 @@ I know. Yeah, could you imagine? Like, that sounds like a lot of trouble.
 I any mistakes would be made,
 
 [00:29:16] Adam:  
-and you wouldn't know they were mistakes, right? Talk about losing the plot.
+And you wouldn't know they were mistakes, right? Talk about losing the plot.
 
 [00:29:20] Will:  
 Yeah, like it seems like that is a real, like a very well structured way to have a really really bad time.
@@ -1181,7 +1181,7 @@ So the other thing that happens on Halloween, and I'm curious to see how it happ
 I love those. Couples
 
 [00:29:41] Adam:  
-dress up as me. I will say that almost steadfastly, if the couple is a heterosexual couple, invariably the man dresses up as Jamie and the woman dresses up as me. I don't know what that means in the world.
+Dress up as me. I will say that almost steadfastly, if the couple is a heterosexual couple, invariably the man dresses up as Jamie and the woman dresses up as me. I don't know what that means in the world.
 
 [00:29:54] Will:  
 We have to ask some questions here. How does this make you feel, Adam?
@@ -1217,7 +1217,7 @@ Yeah, I think when Will and I working together, we missed the opportunity for th
 We talked about it when that movie
 
 [00:30:57] Norm:  
-came out.
+Came out.
 
 [00:30:57] Will:  
 What? You're crazy. Clearly, you have a Kato mask. Even
@@ -1247,25 +1247,25 @@ I take my daughter around.
 Is she gonna be a like a loaf of bread or a
 
 [00:31:08] Norm:  
-little bumblebee?
+Little bumblebee?
 
 [00:31:12] Will:  
 She's almost four. I. So we're a
 
 [00:31:17] Adam:  
-very funny bunch.
+Very funny bunch.
 
 [00:31:18] Will:  
 We're all over the place,
 
 [00:31:19] Adam:  
-at least to me.
+At least to me.
 
 [00:31:20] Will:  
 We made the mistake of like I've been we've been introducing movies to her for the last couple years, and we showed her Little Mermaid. I hadn't watched Little Mermaid in a long time, and I love the music, which is what I'm most familiar with from Little Mermaid. But as a messaging movie to show a little girl, it's a fucking shit show. So
 
 [00:31:41] Adam:  
-that's hilarious.
+That's hilarious.
 
 [00:31:42] Will:  
 She said, " Oh, I want to be Ariel for Halloween." We're like, " Oh, Christ! Okay, I'll make a tail and all that." She's like, " No, I want to be human Ariel because I have legs." So my wife took her to the Disney store, and that that Probably was the biggest mistake to date of our parenting.
@@ -1292,7 +1292,7 @@ No, and they position it in the store in such a way that the kids see another $1
 Right, but have the logo and have the picture and the logo
 
 [00:32:35] Adam:  
-trident and things.
+Trident and things.
 
 [00:32:36] Will:  
 It's like no, it's not even a trident. It's just a fucking wand. It is so offensive to me.
@@ -1331,10 +1331,10 @@ I mean she's three years old and she's really excited about it she's dressing up
 Of course.
 
 [00:33:10] Will:  
-but it's a shitty thing to do for the people who make the merch
+But it's a shitty thing to do for the people who make the merch
 
 [00:33:21] Adam:  
-are you gonna dress up to go with her are you gonna be like
+Are you gonna dress up to go with her are you gonna be like
 
 [00:33:24] Will:  
 I don't think I'm gonna wear a King Triton costume
@@ -1349,7 +1349,7 @@ I thought about for a while she was on a Baymax she was on a Big Hero Six kick
 I have an inflatable Baymax costume here you could
 
 [00:33:35] Will:  
-you do can I borrow it
+You do can I borrow it
 
 [00:33:36] Adam:  
 Yeah totally
@@ -1370,7 +1370,7 @@ Yeah I want an inflatable Baymax costume and I know I just said I had one but I 
 Yeah
 
 [00:33:53] Adam:  
-you'll have it's amazing and you can see through the thing on his chest okay you'll I'll pull it down after the podcast, but I want to. This one's it's slightly translucent, and I want one that's a little bit better than that.
+You'll have it's amazing and you can see through the thing on his chest okay you'll I'll pull it down after the podcast, but I want to. This one's it's slightly translucent, and I want one that's a little bit better than that.
 
 [00:34:05] Will:  
 Do I have to wear like a white leotard inside it so I don't show through?
@@ -1388,10 +1388,10 @@ Picture didn't happen.
 Frank and I have been talking about it for a while
 
 [00:34:13] Adam:  
-about making a Baymax
+About making a Baymax
 
 [00:34:14] Will:  
-how to make a good one.
+How to make a good one.
 
 [00:34:15] Adam:  
 It's got to be inflatable.
@@ -1418,7 +1418,7 @@ So for the stage, I'm working on another stage tour, but that's just I'm not goi
 Oh cool,
 
 [00:34:32] Adam:  
-costume type stuff.
+Costume type stuff.
 
 [00:34:46] Will:  
 Okay,
@@ -1448,10 +1448,10 @@ Please send us pictures of your costumes. And if you're one of those couples whe
 Just once,
 
 [00:35:06] Adam:  
-just once,
+Just once,
 
 [00:35:07] Will:  
-one time. We'll see you guys on Saturday, hopefully.
+One time. We'll see you guys on Saturday, hopefully.
 
 [00:35:11] Norm:  
 Hopefully, see you guys on Saturday.

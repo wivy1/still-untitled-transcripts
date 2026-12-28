@@ -32,7 +32,7 @@ When you were a kid, way back in the last century,
 Yeah,
 
 [00:00:16] Will:  
-last millennia even, what did you think 2018 was going to be like?
+Last millennia even, what did you think 2018 was going to be like?
 
 [00:00:20] Adam:  
 Oh my, what did I think 2018?
@@ -47,13 +47,13 @@ Honestly, never thought about this year specifically.
 Okay, wait, wait, okay.
 
 [00:00:26] Adam:  
-until just a few years before 2000,
+Until just a few years before 2000,
 
 [00:00:30] Will:  
 Mm-hmm.
 
 [00:00:30] Adam:  
-all I thought about was how old I'd be in 2000.
+All I thought about was how old I'd be in 2000.
 
 [00:00:33] Will:  
 Yeah.
@@ -101,13 +101,13 @@ So the movies never get the triviality of technology, right? So there's never go
 Oh, yeah.
 
 [00:01:19] Adam:  
-in which Tom Cruise bursts in a jetpack into someone's apartment and they're like videotaping their Roomba annoying their cat, or
+In which Tom Cruise bursts in a jetpack into someone's apartment and they're like videotaping their Roomba annoying their cat, or
 
 [00:01:33] Will:  
 Yeah, or the entire movie is just a series of selfies from posted Instagram.
 
 [00:01:38] Norm:  
-mundane Black Mirror.
+Mundane Black Mirror.
 
 [00:01:38] Adam:  
 Selfies in terrible positions, right?
@@ -134,7 +134,7 @@ Wow!
 Thanks for bringing these things, these people back into my life and consciousness. Yeah, 2018, after a long, what felt like a very long 2017. It was
 
 [00:02:21] Adam:  
-really nice. Let me just describe this in the harshest terms possible: to put a bullet in 2017.
+Really nice. Let me just describe this in the harshest terms possible: to put a bullet in 2017.
 
 [00:02:21] Norm:  
 Remember in 2016,
@@ -146,22 +146,22 @@ Remember in 2016,
 R.I.P. 2017, to 2017
 
 [00:02:31] Adam:  
-out behind the shed.
+Out behind the shed.
 
 [00:02:32] Will:  
 Remember at the end of 2016 when we thought, ah, this is can't get worse. That's
 
 [00:02:39] Adam:  
-what I kept saying the other night.
+What I kept saying the other night.
 
 [00:02:40] Will:  
 Yeah,
 
 [00:02:41] Adam:  
-we had a lovely party at Casa Sauvage. Sadly,
+We had a lovely party at Casa Sauvage. Sadly,
 
 [00:02:46] Will:  
-my daughter popped a five-year-old fever at three o'clock in the afternoon.
+My daughter popped a five-year-old fever at three o'clock in the afternoon.
 
 [00:02:50] Adam:  
 I hate it when they suddenly decide to be radiators.
@@ -194,7 +194,7 @@ That's when Matt Damon dug up from you know to warm himself.
 Yeah, yeah, pretty much. So yeah,
 
 [00:03:27] Norm:  
-what's that in the Martian? [unclear speaker: Norm or Adam] oh,
+What's that in the Martian? [unclear speaker: Norm or Adam] oh,
 
 [00:03:31] Adam:  
 I was like, what?
@@ -203,7 +203,7 @@ I was like, what?
 I thought you were going to be Interstellar there. That got
 
 [00:03:34] Adam:  
-really dark for in my head for a second.
+Really dark for in my head for a second.
 
 [00:03:36] Will:  
 Um, yeah. So no, she's fine now. She just you know they get sick. They're bad for like 36 hours, and now everything's cool again. Yeah,
@@ -221,13 +221,13 @@ The bartenders that we hire have some really awesome random radical non alcoholi
 It's a lovely every year. It's a lovely party. I was like, I had multiple people sent me texts and Twitter messages like, " Hey, we're sorry we didn't see you this year. You're still on the good list, right?" I was like, " Yeah, we were good. We're cool." But sick.
 
 [00:04:58] Adam:  
-a lot of friends of mine brought their spouses that I had not met
+A lot of friends of mine brought their spouses that I had not met
 
 [00:04:58] Will:  
 Ooh.
 
 [00:04:58] Adam:  
-or not spent lots of Time with I had not spent lots of time with Kishore's amazing wife, and holy hell, are those two just like?
+Or not spent lots of Time with I had not spent lots of time with Kishore's amazing wife, and holy hell, are those two just like?
 
 [00:05:11] Will:  
 Yeah,
@@ -245,7 +245,7 @@ Yeah, my mom was there. She was the life of the party. James Randi, the Amazing 
 Wow.
 
 [00:05:30] Adam:  
-came with some friends of mine and some friends of his, and that was lovely. He held court over in the over by my couch in the living room. Perfect. I was thinking because the previous year was it the previous year that Phil Tippett sat close to that same spot, pretended to be cranky. I Phil pretends to be cranky, but Phil is just a sweet pussy cat of a man, and he's not actually cranky. So I was thinking Randi was like the white bearded guy over there in the corner.
+Came with some friends of mine and some friends of his, and that was lovely. He held court over in the over by my couch in the living room. Perfect. I was thinking because the previous year was it the previous year that Phil Tippett sat close to that same spot, pretended to be cranky. I Phil pretends to be cranky, but Phil is just a sweet pussy cat of a man, and he's not actually cranky. So I was thinking Randi was like the white bearded guy over there in the corner.
 
 [00:05:58] Norm:  
 Yes, yes, He'd watch over the tree. Yeah. I was very impressed that you had much of your house open, and I know we've done like one video a long time ago about your home office, but you had your home office. It was great to see.
@@ -278,7 +278,7 @@ Oh yeah, you could do it. It was back in the freewheeling days.
 That was when
 
 [00:06:56] Norm:  
-we had supervision.
+We had supervision.
 
 [00:06:57] Adam:  
 Yeah, we flew a drone over the Mission District for an hour.
@@ -287,7 +287,7 @@ Yeah, we flew a drone over the Mission District for an hour.
 I, at one point, I think we said, " Let's see how." Well, never mind. We shouldn't talk about this. But yeah. How did
 
 [00:07:07] Norm:  
-you guys spend your the week leading up to New Year's? The week between Christmas and New Year's? Always exactly one week.
+You guys spend your the week leading up to New Year's? The week between Christmas and New Year's? Always exactly one week.
 
 [00:07:13] Will:  
 Oh, we did toys. I mean, I have a five year old, so we played with toys. We went out and rode scooters and bicycles, and we went all over the bay in search of wind to fly the new kite.
@@ -320,13 +320,13 @@ We did down 101 this time. So we took from Portland. We went due west and then s
 Nope,
 
 [00:07:51] Adam:  
-the fastest way is 101, and we were like, " Wow, I guess we got seven and a half hours of driving ahead of us."
+The fastest way is 101, and we were like, " Wow, I guess we got seven and a half hours of driving ahead of us."
 
 [00:08:08] Will:  
 Yeah,
 
 [00:08:09] Adam:  
-and so we got up really early. I think at like 6:30 in the morning, and yeah, we were home by four. It was great.
+And so we got up really early. I think at like 6:30 in the morning, and yeah, we were home by four. It was great.
 
 [00:08:15] Will:  
 I wish I'd known you were going there. I would have told you. The Tillamook factory is there.
@@ -350,13 +350,13 @@ And that was very cool. There were a couple of micro breweries which we were goi
 Oh, like dog areas, yeah, yeah.
 
 [00:08:38] Adam:  
-and even places where you can go to their shop. There are some, yeah, a lot of micro breweries. So we picked up some growlers for some friends.
+And even places where you can go to their shop. There are some, yeah, a lot of micro breweries. So we picked up some growlers for some friends.
 
 [00:08:44] Will:  
 Nice, that Tillamook factory tour. If you are ever there,
 
 [00:08:48] Adam:  
-is it great?
+Is it great?
 
 [00:08:48] Will:  
 It's, I mean, it's not a tour. You just can walk in, and they have the factory open with glass on the top.
@@ -365,7 +365,7 @@ It's, I mean, it's not a tour. You just can walk in, and they have the factory o
 Yeah,
 
 [00:08:53] Will:  
-but you get to see how the cheese is made and all the machinery and the conveyor belts and all that stuff. If it's running, it's highly recommended.
+But you get to see how the cheese is made and all the machinery and the conveyor belts and all that stuff. If it's running, it's highly recommended.
 
 [00:09:00] Adam:  
 That's great.
@@ -386,7 +386,7 @@ No.
 Oh, it's one of the McMenamins properties. They renovate old
 
 [00:09:13] Will:  
-institutions, right?
+Institutions, right?
 
 [00:09:14] Norm:  
 Oh, and it's an old, I think, elementary or middle school, but it's a beautiful hotel. Danica loves, and we stayed there once.
@@ -404,13 +404,13 @@ It was cold as all. Get out!
 Really,
 
 [00:10:03] Adam:  
-and there was a snow and ice storm.
+And there was a snow and ice storm.
 
 [00:10:10] Will:  
 Great,
 
 [00:10:11] Adam:  
-the night of Christmas or the day before Christmas. So going home Christmas Eve was the second scariest driving experience I've ever had.
+The night of Christmas or the day before Christmas. So going home Christmas Eve was the second scariest driving experience I've ever had.
 
 [00:10:21] Will:  
 Over the hills south of Crescent City, a
@@ -461,10 +461,10 @@ They're from California. They don't. They don't. This
 Really can be
 
 [00:11:22] Will:  
-no. Like the black ice thing,
+No. Like the black ice thing,
 
 [00:11:22] Adam:  
-it's real.
+It's real.
 
 [00:11:22] Will:  
 For a long time, when I was when I lived in Tennessee with my when I was in high school, my mom and dad during the winter, the last thing they would tell me every time we left, I left the house to get in the car and drive was watch out for black ice.
@@ -482,7 +482,7 @@ There’s not a lot you like momentum. This is the thing: is you have to drive e
 Okay, Dad. Whatever, combat driving through Portland,
 
 [00:12:12] Norm:  
-not driving with your knees.
+Not driving with your knees.
 
 [00:12:12] Will:  
 Yeah,
@@ -545,7 +545,7 @@ I put on a sweater. She’ll do it. Yeah. But we love driving.
 I loved all the dogs in sweaters in Portland, by the way. Booties, sweaters,
 
 [00:12:54] Unknown speaker (Will or Adam):  
-super cute.
+Super cute.
 
 [00:13:00] Norm:  
 Yeah, yeah. How about gift giving? You guys had success in your gift giving.
@@ -560,7 +560,7 @@ What was your favorite gift to give?
 That is a really, really great question
 
 [00:13:18] Norm:  
-this year that you gave this year.
+This year that you gave this year.
 
 [00:13:20] Will:  
 I put together a Barbie Dream House, Norm.
@@ -638,10 +638,10 @@ Ooh.
 Like that is something really specific to this movie. Like
 
 [00:15:32] Norm:  
-not just creatures,
+Not just creatures,
 
 [00:15:32] Adam:  
-but not just creatures, but characters, and these are people you haven't met the likes of before.
+But not just creatures, but characters, and these are people you haven't met the likes of before.
 
 [00:15:38] Norm:  
 Because I see the trailer, and Michael Shannon is in it and I just see Michael Shannon from Boardwalk Empire.
@@ -659,7 +659,7 @@ Yes, yes, we bought a zoo part two.
 Let me tell you about
 
 [00:16:00] Norm:  
-a smaller zoo.
+A smaller zoo.
 
 [00:16:01] Adam:  
 Let me tell you about downsizing. Everything you've seen in the trailer is the first 20 minutes of the movie.
@@ -674,7 +674,7 @@ So
 Yeah,
 
 [00:16:07] Adam:  
-it is a very different movie than you expect. It's an Alexander Payne movie, so it's if you're familiar with Alexander Payne's oeuvre, you should be able to assess what you can emotionally expect. But again, characters there are characters in this movie, and I don't want to overspoil it that you just you haven't met characters like them before. You really haven't. That's how unique and cool it is.
+It is a very different movie than you expect. It's an Alexander Payne movie, so it's if you're familiar with Alexander Payne's oeuvre, you should be able to assess what you can emotionally expect. But again, characters there are characters in this movie, and I don't want to overspoil it that you just you haven't met characters like them before. You really haven't. That's how unique and cool it is.
 
 [00:16:32] Will:  
 What else did Alexander Payne do?
@@ -689,7 +689,7 @@ Sideways.
 Yes, sorry, Sideways. So it's a lot of coming of age and coming to slow realization stories. There's a lot of emotional content in his movies. The Descendants is a great example. That Shailene Woodley's first. big breakout with George Clooney
 
 [00:16:55] Norm:  
-and Hawaii, right?
+And Hawaii, right?
 
 [00:16:56] Adam:  
 Hawaii, yeah. So Payne is a. I kept watching downsizing, thinking, " Is this a Steven Soderbergh film? Because it felt just as deeply competent and like. I also was going back and forth thinking, is it that or is it a Spike Jonze film? Right, it could have been either one in terms of how. Yeah,
@@ -701,13 +701,13 @@ I like both of those things.
 That's this intersection that we're talking about
 
 [00:17:20] Norm:  
-because it had the weirdness of a Spike Jonze premise,
+Because it had the weirdness of a Spike Jonze premise,
 
 [00:17:20] Adam:  
 Mm-hmm.
 
 [00:17:20] Norm:  
-but the emotional depth. Nice, nice.
+But the emotional depth. Nice, nice.
 
 [00:17:25] Will:  
 It looked like it could have been like a little K-Pax-y with like a little trite
@@ -716,7 +716,7 @@ It looked like it could have been like a little K-Pax-y with like a little trite
 K-Pax-y?
 
 [00:17:25] Will:  
-bow on the end.
+Bow on the end.
 
 [00:17:31] Adam:  
 No, it's not simple.
@@ -755,10 +755,10 @@ Yeah, Niander Wallace's office from Blade Runner, like some gorgeous, gorgeous l
 Yeah,
 
 [00:18:08] Will:  
-through the whole thing,
+Through the whole thing,
 
 [00:18:26] Adam:  
-it's true. It's totally true, and it's not quite as. It's funny, like when you realize, like I made the joke that Niander Wallace in Blade Runner seems to spend all of his dialogue in that movie explaining that he is the bad guy and why, right? Like all of his dialogue, I am the bad guy, and here is why.
+It's true. It's totally true, and it's not quite as. It's funny, like when you realize, like I made the joke that Niander Wallace in Blade Runner seems to spend all of his dialogue in that movie explaining that he is the bad guy and why, right? Like all of his dialogue, I am the bad guy, and here is why.
 
 [00:18:48] Norm:  
 But I can't.
@@ -782,7 +782,7 @@ I love. Cranky Luke. I love Cranky Luke. I love him drinking weird alien green t
 Milking, milking the
 
 [00:19:04] Norm:  
-that was. Did you read the story? How that was an animatronic, and there were puppeteers inside there, and the only thing they did in CG was make the milk look weirder afterwards.
+That was. Did you read the story? How that was an animatronic, and there were puppeteers inside there, and the only thing they did in CG was make the milk look weirder afterwards.
 
 [00:19:10] Adam:  
 They made the milk look tinted, tinted green.
@@ -791,7 +791,7 @@ They made the milk look tinted, tinted green.
 Yeah,
 
 [00:19:10] Adam:  
-but frankly, it was important to Rian Johnson to shoot that live.
+But frankly, it was important to Rian Johnson to shoot that live.
 
 [00:19:18] Norm:  
 Uh huh.
@@ -812,7 +812,7 @@ To make that shooting day.
 And then sealing two two people inside of it
 
 [00:19:37] Will:  
-on a cliffside.
+On a cliffside.
 
 [00:19:37] Adam:  
 On a cliffside,
@@ -836,7 +836,7 @@ I also love when Rey says. I followed you around. You are not busy,
 Yeah.
 
 [00:19:55] Adam:  
-because I thought it was going to go different. I was like, " I followed you around. I can tell you're in great shape, or like, you know, you are whatever.
+Because I thought it was going to go different. I was like, " I followed you around. I can tell you're in great shape, or like, you know, you are whatever.
 
 [00:20:08] Will:  
 You're ready to train me.
@@ -863,16 +863,16 @@ Oh, cool.
 Yeah,
 
 [00:20:31] Adam:  
-and like Mike is a master sculptor who's done some of the large, beautiful pieces that you've seen in photo essays of Bleak House, Guillermo's amazing compendium of collection of stuff,
+And like Mike is a master sculptor who's done some of the large, beautiful pieces that you've seen in photo essays of Bleak House, Guillermo's amazing compendium of collection of stuff,
 
 [00:20:43] Norm:  
-unveils something new at a Monsterpalooza every year, and he understands creature anatomy,
+Unveils something new at a Monsterpalooza every year, and he understands creature anatomy,
 
 [00:20:49] Adam:  
 Yeah,
 
 [00:20:49] Norm:  
-like in a very tangible way. So like one of those really hand sculpted creatures.
+Like in a very tangible way. So like one of those really hand sculpted creatures.
 
 [00:20:53] Adam:  
 And Sally Hawkins, the lead in Shape of Water. The two leads are Sally Hawkins and Richard Jenkins is one of those " Hey, it's that guy"s. He's the guy opposite Bradley Whitford in Cabin in the Woods, the other technician. And despite Robert McKee's exhortation to never use voiceover to explain your movie, Guillermo del Toro loves voiceover. He loves it. He's put it in most of his movies.
@@ -881,7 +881,7 @@ And Sally Hawkins, the lead in Shape of Water. The two leads are Sally Hawkins a
 The opening of the Pacific Rim?
 
 [00:21:28] Adam:  
-but he does not necessarily. It's always at a different service. The Shape of Water. The voiceover is never really explaining the movie. It's just lending some extra depth emotionally to what's going on. And Jenkins' voice is magnificent. Like just even in the trailer, that trailer where you hear him
+But he does not necessarily. It's always at a different service. The Shape of Water. The voiceover is never really explaining the movie. It's just lending some extra depth emotionally to what's going on. And Jenkins' voice is magnificent. Like just even in the trailer, that trailer where you hear him
 
 [00:21:46] Will:  
 I'm going to go see it this week. I like. We'll bust out.
@@ -890,7 +890,7 @@ I'm going to go see it this week. I like. We'll bust out.
 That's not a full spoiler cast. We'll
 
 [00:21:51] Adam:  
-talk about it because it's a beautiful fairy tale and. I love that it's getting so much critical acclaim. That it's doing so well. It's doing well in the box office, right?
+Talk about it because it's a beautiful fairy tale and. I love that it's getting so much critical acclaim. That it's doing so well. It's doing well in the box office, right?
 
 [00:22:01] Norm:  
 It's still a limited release.
@@ -935,7 +935,7 @@ Yeah, saw Valerian.
 We never talked about it. I thought I was. I like Valerian a lot. Like I, I, I.
 
 [00:22:54] Norm:  
-miscast, I think, a little bit in the leads, but I thought story wise was fantastic. Visually, of course,
+Miscast, I think, a little bit in the leads, but I thought story wise was fantastic. Visually, of course,
 
 [00:23:01] Adam:  
 I still haven't finished it. I got about 45 minutes in and I couldn't take the dialogue.
@@ -953,7 +953,7 @@ I'll tell you this: I got a new TV over this past month,
 Wow, do you have to down crank its resolution to watch older movies? Because I find
 
 [00:23:28] Norm:  
-they oh the upscaling's been okay. I mean, because the graininess I you sometimes see, but it's fine.
+They oh the upscaling's been okay. I mean, because the graininess I you sometimes see, but it's fine.
 
 [00:23:33] Adam:  
 A friend of mine was teaching a film class at SF State, and he knows Walter Murch and brought Walter Murch in to give a lecture to the students. If you don't know who Walter Murch is, look him up. He's an absolute legend and a genius. And Walter Murch came in, and they the college's video projector. Walter Murch looked at it and was like. No, we can't show my movie on this. He's like, it's upscaled and it's making my movie look like a soap opera. It's over sharpening it, and unless we can down crank it, there's no reason to watch an old movie on this this terrible upscaling projector.
@@ -1064,7 +1064,7 @@ And my favorite meetup this year, as we've talked about on the podcast, I releas
 That's always like nobody knows what to pay designers. It turns out,
 
 [00:26:47] Adam:  
-and I. So I call. I realize. Wait a minute. I actually know somebody who is in the business of blogging about how to comport yourself as a young designer and how to pay designers and treat them fairly. Mike Monteiro.
+And I. So I call. I realize. Wait a minute. I actually know somebody who is in the business of blogging about how to comport yourself as a young designer and how to pay designers and treat them fairly. Mike Monteiro.
 
 [00:27:00] Will:  
 Oh yeah.
@@ -1088,7 +1088,7 @@ Right?
 And like the thing that he does on his blog, I can't is it on the Mule Designs blog or is it on his Medium blog? That's
 
 [00:28:28] Adam:  
-a good question. I'm not exactly sure. If you...
+A good question. I'm not exactly sure. If you...
 
 [00:28:30] Will:  
 If you search for Mike Monteiro, it's M O N T E I R O, I think.
@@ -1109,7 +1109,7 @@ But yeah, it's super important that you establish what your time is worth,
 Yeah.
 
 [00:28:39] Will:  
-and you figure out a way to do this and make a living at it.
+And you figure out a way to do this and make a living at it.
 
 [00:28:46] Adam:  
 And
@@ -1133,13 +1133,13 @@ This is the thing that that Brian, our friend Brian Lam, figured out with Wirecu
 Yeah,
 
 [00:29:20] Will:  
-like take the time. He pays his writers hourly.
+Like take the time. He pays his writers hourly.
 
 [00:29:22] Adam:  
 Yeah,
 
 [00:29:22] Will:  
-so you know they get paid for testing time and writing time. Traditionally, writers get paid by the word.
+So you know they get paid for testing time and writing time. Traditionally, writers get paid by the word.
 
 [00:29:28] Adam:  
 Right.
@@ -1151,13 +1151,13 @@ When at this point, it's like anywhere from $0.05 to maybe $1 if you're writing 
 Yeah,
 
 [00:29:33] Will:  
-and like you can't do 40 hours of testing on a set of products.
+And like you can't do 40 hours of testing on a set of products.
 
 [00:29:38] Adam:  
 No,
 
 [00:29:39] Will:  
-for a 500 word review that you're going to get paid $30 for.
+For a 500 word review that you're going to get paid $30 for.
 
 [00:29:43] Adam:  
 Indeed.
@@ -1169,10 +1169,10 @@ Yeah. So anyway, yeah, support people, pay them what they're worth.
 Exactly,
 
 [00:29:47] Norm:  
-and it's also law now that if you're looking for a job, your employer or prospective employer cannot ask you
+And it's also law now that if you're looking for a job, your employer or prospective employer cannot ask you
 
 [00:29:52] Will:  
-in California
+In California
 
 [00:29:52] Norm:  
 in California what your previous salary was.
@@ -1229,13 +1229,13 @@ Awesome.
 I think I did Alice Waters cream spinach because that's the classic that we always do. Yeah, yeah. Let's see some cakes, some beef stew, and then my yeah. It's Kenji. Thank you so much,
 
 [00:31:01] Adam:  
-absolutely, and joy, and happy New Year, everybody. Happy New Year, Merry Christmas, Happy Holidays, Kwanzaa, Hanukkah, whatever you're going to celebrate, whatever you celebrate, it Festivus,
+Absolutely, and joy, and happy New Year, everybody. Happy New Year, Merry Christmas, Happy Holidays, Kwanzaa, Hanukkah, whatever you're going to celebrate, whatever you celebrate, it Festivus,
 
 [00:31:10] Will:  
-whatever you celebrated,
+Whatever you celebrated,
 
 [00:31:12] Adam:  
-whatever you celebrated, Happy New Year.
+Whatever you celebrated, Happy New Year.
 
 [00:31:15] Will:  
 See you guys next week.
@@ -1244,4 +1244,4 @@ See you guys next week.
 Bye,
 
 [00:31:15] Will:  
-bye, guys.
+Bye, guys.

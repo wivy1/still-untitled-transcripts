@@ -11,7 +11,7 @@ Welcome to Still Untitled the Adam Savage project. I'm Norm.
 I'm Adam,
 
 [00:00:09] Jeremy Williams:  
-and I'm Jeremy.
+And I'm Jeremy.
 
 [00:00:10] Norm:  
 Jeremy Williams.
@@ -35,7 +35,7 @@ I mean, I have hung out, but not enough to analyze his voice. But don't you thin
 One should.
 
 [00:00:40] Adam:  
-for,
+For,
 
 [00:00:41] Norm:  
 More specific maybe for intros? Yeah, for when you have the very definitive thing.
@@ -92,7 +92,7 @@ No, yesterday, as we're recording this, we were out in outside the cave, actuall
 I was up on my roof with thing one and thing two here in the mission,
 
 [00:02:12] Norm:  
-and then you came rolling by on a Onewheel with three welding masks and threw them at us.
+And then you came rolling by on a Onewheel with three welding masks and threw them at us.
 
 [00:02:18] Jeremy Williams:  
 You were looking at the sky with your naked eyes.
@@ -146,7 +146,7 @@ Yeah.
 That you're only witnessing the corona, but for every other instance before and after that, you're in danger,
 
 [00:04:03] Norm:  
-and that's only in the path of totality.
+And that's only in the path of totality.
 
 [00:04:05] Jeremy Williams:  
 Exactly.
@@ -176,13 +176,13 @@ Right?
 To use the
 
 [00:04:27] Norm:  
-and I think the best. I mean, people were tweeting their photos, but the best thing, even if you didn't have the glasses, it was cool to walk down the street and see. You can see who was picking out who if you were wearing the glasses. Of course, you're looking up. A lot of people were holding out their colanders. They were looking at shadows from trees.
+And I think the best. I mean, people were tweeting their photos, but the best thing, even if you didn't have the glasses, it was cool to walk down the street and see. You can see who was picking out who if you were wearing the glasses. Of course, you're looking up. A lot of people were holding out their colanders. They were looking at shadows from trees.
 
 [00:04:44] Adam:  
 Oh yeah, they were doing pinhole cameras. And yeah,
 
 [00:04:46] Norm:  
-and it was really cool. Just as around 9:30, 9 9 to 10, just to watch people on the street, everyone kind of do their thing and observe it their own way.
+And it was really cool. Just as around 9:30, 9 9 to 10, just to watch people on the street, everyone kind of do their thing and observe it their own way.
 
 [00:04:54] Adam:  
 From my roof, looking around my particular block in the Mission, it was fun because there was like four or five people dotted around the roofs of the buildings, all doing it. Someone tweeted a photo of them and their kids, which was hilarious because they all made these oblong. Camera obscuras out of cardboard, and so it was like these three children, all giant long cardboard boxes on their heads, trying to variously aim at this particular location. It was very entertaining.
@@ -206,7 +206,7 @@ Yeah, lots of I think yeah people made up their made the way up to the Oregon co
 Did you see the traffic
 
 [00:06:15] Norm:  
-map? That’s the thing.
+Map? That’s the thing.
 
 [00:06:15] Adam:  
 Yeah, no, no. Thank you.
@@ -227,7 +227,7 @@ I think there's two right away.
 Really,
 
 [00:06:31] Jeremy Williams:  
-in 10 years, I think there's two right, like one year after another.
+In 10 years, I think there's two right, like one year after another.
 
 [00:06:37] Norm:  
 I didn't realize the culture of eclipse chasing was so obsessive.
@@ -245,10 +245,10 @@ Oh, that's like. Oh wow.
 Oh right. No, you'd have these
 
 [00:07:40] Norm:  
-expensive trips to Tasmania and Indonesia
+Expensive trips to Tasmania and Indonesia
 
 [00:07:41] Adam:  
-to get to the darkest Africa. to go, oh, it's raining. All right.
+To get to the darkest Africa. to go, oh, it's raining. All right.
 
 [00:07:46] Jeremy Williams:  
 That's life.
@@ -269,7 +269,7 @@ And it was piggybacking on the story in 2016 when I think it was an astronomer f
 Wow.
 
 [00:08:13] Norm:  
-so that everyone on the flight could see totality.
+So that everyone on the flight could see totality.
 
 [00:08:16] Adam:  
 That's genius.
@@ -281,10 +281,10 @@ YouTube video that Alaska Airlines.
 But imagine if you're sitting one away from the window and in the window is some like bratty kid who's like covered in Cheeto dust and
 
 [00:08:18] Jeremy Williams:  
-looking at his iPhone,
+Looking at his iPhone,
 
 [00:08:18] Adam:  
-just like looking at his iPhone.
+Just like looking at his iPhone.
 
 [00:08:27] Norm:  
 And once word got out about that flight, there it was booked up immediately. But there were already people on that plane who had just booked the flight
@@ -293,7 +293,7 @@ And once word got out about that flight, there it was booked up immediately. But
 Right, yeah.
 
 [00:08:27] Norm:  
-for the flight, and they got a special treat.
+For the flight, and they got a special treat.
 
 [00:08:35] Jeremy Williams:  
 So this wasn't a flight that was launched for the eclipse.
@@ -314,7 +314,7 @@ Okay.
 Yeah, they did one for this year, and I think they'll probably do one
 
 [00:08:45] Jeremy Williams:  
-like take off and land from the same airport.
+Like take off and land from the same airport.
 
 [00:08:46] Norm:  
 I don't know exactly what it was, but I mean, it's a regulation wise, it's complicated.
@@ -347,13 +347,13 @@ These are two solid pieces. Here you go.
 So you find more satisfaction in the problem-solving process to figure out that order of operations, or would you, if you were able to cam that up and then have that cam the CAD that up and have the CAD CAM pipeline automate that for machine, would that be your path of least resistance? Or
 
 [00:10:35] Adam:  
-look, I certainly have enough people with CNC machines where it would not be very difficult for me to take a detailed drawing and have this done. That is totally something I can do, but I'm not that interested in doing it. I do find the process of machining. I made six of these. It was exhausting. It was about 15 hours of work. It's super tedious, super precise work where every step of the way you have to double check all your shit, and it's tiring. It's literally like a workout. And when I'm done and I look at them, I'm like, " Damn, that was cool." The but being in the middle of it, it's not fun. It's just deeply satisfying. There's a way in which the lack of fun
+Look, I certainly have enough people with CNC machines where it would not be very difficult for me to take a detailed drawing and have this done. That is totally something I can do, but I'm not that interested in doing it. I do find the process of machining. I made six of these. It was exhausting. It was about 15 hours of work. It's super tedious, super precise work where every step of the way you have to double check all your shit, and it's tiring. It's literally like a workout. And when I'm done and I look at them, I'm like, " Damn, that was cool." The but being in the middle of it, it's not fun. It's just deeply satisfying. There's a way in which the lack of fun
 
 [00:11:21] Jeremy Williams:  
-like any workout,
+Like any workout,
 
 [00:11:22] Adam:  
-when you get yes, when you get into that tedium and you like you've given yourself over to it, like I am now going to do what it takes to finish this fucking thing.
+When you get yes, when you get into that tedium and you like you've given yourself over to it, like I am now going to do what it takes to finish this fucking thing.
 
 [00:11:31] Jeremy Williams:  
 Right. Well, you get in far enough for you yourself to get hooked, because at the beginning, it's a blank slate, and this completely frustrating. But once you're hooked by the project, I can, I imagine you can't stop.
@@ -371,7 +371,7 @@ That's a good question. It could be. Here's the reason I don't think it will be 
 Yeah,
 
 [00:13:03] Adam:  
-and I feel like there's enough. I don't know. I have this hope that there's enough people like me who like. I like to problem solve on the fly on the milling machine, and I do that all the time. I make tool holders. I do stuff where I'm not measuring and I'm just machining by feel. And there's a way in which that I really appreciate that process.
+And I feel like there's enough. I don't know. I have this hope that there's enough people like me who like. I like to problem solve on the fly on the milling machine, and I do that all the time. I make tool holders. I do stuff where I'm not measuring and I'm just machining by feel. And there's a way in which that I really appreciate that process.
 
 [00:13:22] Norm:  
 And for something like this, you didn't make a test piece first, did you? Like you didn't take a piece of Delrin and mill out.
@@ -380,7 +380,7 @@ And for something like this, you didn't make a test piece first, did you? Like y
 No,
 
 [00:13:30] Norm:  
-it went straight to the metal.
+It went straight to the metal.
 
 [00:13:32] Adam:  
 Well, I went straight to the metal, but you can see in the tweet. I tweeted this one photo. I'm not actually sure if I included you, but I actually wrote out the whole order of operations. Okay, the first thing I do is turn this. Then I bevel it. Then I'm going to chuck it back in the other way. Then I need to make a tool holder for it. Then I need to put it into the indexing head. Then I need to make sure the indexing. I actually where I screwed up is I had my indexing head set up to do these circular cuts, and once I had those at the correct degrees, then it was time to put these slots in. And on the first set of slots, my indexing head was perfectly aligned upright. But when I brought it to 90 degrees, it was off. By about three quarters of an inch, and I can see it in the slots, and I have to repair that on all six of these.
@@ -398,7 +398,7 @@ So it really didn't make sense to just make the one.
 No,
 
 [00:14:24] Norm:  
-the Delrin one. When you can make 6 or 10 all at once.
+The Delrin one. When you can make 6 or 10 all at once.
 
 [00:14:30] Adam:  
 Plus, by the way, there's two different kinds of. Actually, there's three different kinds of these.
@@ -428,7 +428,7 @@ No no never never no I haven't. That's a good question. No, I use my notes app n
 I well, I to me, it's I plotted all the Mythbusters episodes on a whiteboard, and I have to plot as I am EPing a show for a friend of ours. I had to write the plot out in longhand on paper just because that's how I am paced to think about a script
 
 [00:15:53] Jeremy Williams:  
-like Eminem.
+Like Eminem.
 
 [00:15:56] Adam:  
 That is the only time I will ever be compared to a genius of the level of. Did by the way, sorry. There is that Apple. There's the Apple documentary about Jimmy Iovine and
@@ -449,22 +449,22 @@ Yeah HBO
 HBO
 
 [00:16:13] Jeremy Williams:  
-the defiant ones
+The defiant ones
 
 [00:16:13] Adam:  
-the defiant ones
+The defiant ones
 
 [00:16:14] Jeremy Williams:  
-that's excellent
+That's excellent
 
 [00:16:15] Adam:  
-and there's a sequence in there that they released early of Eminem and Dre and Iovine talking about their first meeting and they have footage of Eminem freestyling in Dre's studio
+And there's a sequence in there that they released early of Eminem and Dre and Iovine talking about their first meeting and they have footage of Eminem freestyling in Dre's studio
 
 [00:16:29] Jeremy Williams:  
 Yeah
 
 [00:16:30] Adam:  
-that's electric
+That's electric
 
 [00:16:30] Jeremy Williams:  
 Yeah, yeah.
@@ -473,7 +473,7 @@ Yeah, yeah.
 I mean I've just never it's so exciting seeing how both impressed Eminem is by what's going on and yet that's not affecting his ability in any way to just bring it
 
 [00:16:45] Jeremy Williams:  
-it just turns him on
+It just turns him on
 
 [00:16:45] Adam:  
 Right
@@ -482,10 +482,10 @@ Right
 Yeah
 
 [00:16:47] Adam:  
-super amazing
+Super amazing
 
 [00:16:48] Jeremy Williams:  
-yeah I enjoyed that whole documentary series that was good
+Yeah I enjoyed that whole documentary series that was good
 
 [00:16:51] Adam:  
 I mean I would never want to be at the other side of a negotiating table with Jimmy Iovine
@@ -521,7 +521,7 @@ Yeah, Having gone to CES
 It's just amazing
 
 [00:18:01] Norm:  
-for 10 years. And when you went like Beats, which now Apple owns, was a monster cable product.
+For 10 years. And when you went like Beats, which now Apple owns, was a monster cable product.
 
 [00:18:08] Adam:  
 Mm-hmm.
@@ -587,7 +587,7 @@ Oh wow!
 Yeah,
 
 [00:19:30] Norm:  
-so he's invested in this.
+So he's invested in this.
 
 [00:19:31] Adam:  
 Well, it's wonderfully directed. The script is a little all over the place. The like I ended the first episode not being sure who to care about, but we're going to give it another few episodes because I tend to stop on the first episode if I'm not immediately drawn in, and I'm missing apparently some good stuff.
@@ -620,7 +620,7 @@ Electric Sleep. Nice little allusion there that they did to get. Yeah. No, I had
 It looks good, and I think this resurgence. I mean, there's Black Mirror, which is fantastic, but this resurgence of anthology series, anthology sci-fi,
 
 [00:20:24] Adam:  
-which is super exciting because we, I grew up on the Twilight Zone and Tales of Ordinary Madness, Outer Limits, and it's really exciting that this is happening. If you want to feel better about the world, if you need that as a pill just to take, you should watch a trailer for a film called Patti Cake$.
+Which is super exciting because we, I grew up on the Twilight Zone and Tales of Ordinary Madness, Outer Limits, and it's really exciting that this is happening. If you want to feel better about the world, if you need that as a pill just to take, you should watch a trailer for a film called Patti Cake$.
 
 [00:20:42] Jeremy Williams:  
 Okay.
@@ -632,7 +632,7 @@ And the S on Patti Cake$ is a money is a dollar sign, and it's about a young wom
 Oh yes, yes,
 
 [00:20:52] Adam:  
-a young obese white woman who wants to be a rapper, and the actress they cast is so electrically, invigoratingly exciting to watch, and it is looks like kind of an amazing film.
+A young obese white woman who wants to be a rapper, and the actress they cast is so electrically, invigoratingly exciting to watch, and it is looks like kind of an amazing film.
 
 [00:21:05] Norm:  
 Great.
@@ -647,10 +647,10 @@ Yeah.
 Thing two and I watched Apocalypse Now last night
 
 [00:21:12] Jeremy Williams:  
-for the first time for him
+For the first time for him
 
 [00:21:13] Adam:  
-for the first time for him.
+For the first time for him.
 
 [00:21:14] Norm:  
 Wow.
@@ -692,7 +692,7 @@ And it's funny. I was thinking about Zack Snyder watching this because there was
 Yeah
 
 [00:22:20] Adam:  
-he doesn't actually do a lot of the dramatic work to get you to those moments. He just builds them. Apocalypse now is this object lesson in both the drama being worthy of the imagery and the imagery being worthy of the genre of the drama, because every single shot in that movie is a painting.
+He doesn't actually do a lot of the dramatic work to get you to those moments. He just builds them. Apocalypse now is this object lesson in both the drama being worthy of the imagery and the imagery being worthy of the genre of the drama, because every single shot in that movie is a painting.
 
 [00:22:41] Norm:  
 I'm trying to think of films that do the other thing where they earn so much of it and the payoff is just missing the flourish.
@@ -713,7 +713,7 @@ Yeah, yeah. You're right. In those days, yeah, there was those like really beaut
 Yeah,
 
 [00:23:34] Adam:  
-a little contemplative moment here.
+A little contemplative moment here.
 
 [00:23:50] Norm:  
 Yes, exactly. Speaking of reissues, is there a new Blade Runner reissue coming out? I saw.
@@ -734,7 +734,7 @@ I thought it was, and I thought it was nationwide.
 Yeah,
 
 [00:24:12] Jeremy Williams:  
-for a week.
+For a week.
 
 [00:24:12] Norm:  
 Yes,
@@ -842,7 +842,7 @@ It's like Brian Cox's character in Adaptation when he's like. Don't you dare go 
 He says in a movie that is narrated,
 
 [00:26:10] Norm:  
-and then it jumps him, cut immediately. Charlie Kaufman slash Nicolas Cage's voice.
+And then it jumps him, cut immediately. Charlie Kaufman slash Nicolas Cage's voice.
 
 [00:26:14] Adam:  
 And God help you if you now put narration in your film.
@@ -902,16 +902,16 @@ on the site this week. There's a couple things unboxings and things that we're g
 Very exciting,
 
 [00:28:03] Norm:  
-and. For our premium members, we are building a model kit this week - a papercraft model kit from a Studio Ghibli film. So you can check that out. Also,
+And. For our premium members, we are building a model kit this week - a papercraft model kit from a Studio Ghibli film. So you can check that out. Also,
 
 [00:28:13] Adam:  
-so exciting!
+So exciting!
 
 [00:28:13] Norm:  
 Yeah,
 
 [00:28:13] Adam:  
-beautiful work.
+Beautiful work.
 
 [00:28:15] Norm:  
 And I think people in San Francisco, there's a screening of The Incredibles that we might be at the Alamo Drafthouse. They're doing the screening.
