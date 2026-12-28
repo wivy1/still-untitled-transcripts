@@ -259,8 +259,11 @@ Yep, that's me, Will Smith, tall guy, person who is tall.
 [00:05:07] Unknown speaker:  
 [unclear: You say / He said, do] you want to use your shoulder for a sec?
 
-[00:05:08] Adam:  
-Yeah. Thank you. Problem with skinny jeans. Maybe there isn't a button on this one. Okay, so there's hold on, there's no that should have a light too. There's no light. There's no light out of the yellow cord. Oh, Out of the yellow cord, and the yellow cord comes back too. Could it be that? Oh, that light up the yellow cord?
+[00:05:08] Will:  
+Yeah. Thank you. Problem with skinny jeans. Maybe there isn't a button on this one. Okay, so there's hold on, there's no that should have a light too. There's no light. There's no light out of the yellow cord.
+
+[00:05:24] Adam:  
+Oh, out of the yellow cord, and the yellow cord comes back too. Could it be that? Oh, that light up the yellow cord?
 
 [00:05:31] Norm:  
 Nope.

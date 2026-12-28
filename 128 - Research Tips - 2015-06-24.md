@@ -653,7 +653,7 @@ And stuff from those museum books catalogs.
 Museum catalogs; those can be very hard to find and very expensive if you do find them. So having them archived is terrific.
 
 [00:21:59] Will:  
-Norm alluded to it a little while ago, but I think it's worth hitting again. Using the typeahead search on Google, where it gives you a list where you type in " how do I," and then it fills in the top 10 queries that start with " how do I." Gives you incredible insight into how other people think about search, and how, more importantly, that how the aggregate thinks about search, which lets you shape your queries to be smarter and better and more potent.
+Norm alluded to it a little while ago, but I think it's worth hitting again. Using the typeahead search on Google, where it gives you a list where you type in " how do I," and then it fills in the top 10 queries that start with " how do I," gives you incredible insight into how other people think about search, and how, more importantly, that how the aggregate thinks about search, which lets you shape your queries to be smarter and better and more potent.
 
 [00:22:23] Norm:  
 I also perform all my searches incognito because then they're not biased by your own Google.

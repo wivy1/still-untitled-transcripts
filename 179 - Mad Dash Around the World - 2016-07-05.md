@@ -626,9 +626,9 @@ Oh my goodness!
 Well, it's next week for me now, but when this airs, it's today.
 
 [00:18:08] Norm:  
-Today, yeah. Oh
+It's today, yeah. Oh
 
-[00:18:09] Unknown:  
+[00:18:09] Will:  
 Wow. Okay.
 
 [00:18:10] Norm:  
