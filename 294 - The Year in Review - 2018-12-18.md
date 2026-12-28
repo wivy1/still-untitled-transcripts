@@ -206,7 +206,7 @@ it's really satisfying.
 I love the and it rattles. You can hear it. It's actually a really noisy part of the model, and I find it makes me very affectionate. Oh yeah, feel very affectionate towards it.
 
 [00:08:32] Kayte:  
-I actually had these ornaments as a kid that you could plug into your Christmas lights on the tree, and so it was like little elves that were hammering in their workshop, and the sound of that motor going was because when I was a kid, I used to like to go lay by the Christmas tree at night and I'd fall asleep to it, and so the sound of that motor going was of a little motor whirring is just like oh something's working in there and I love it.
+I actually had these ornaments as a kid that you could plug into your Christmas lights on the tree, and so it was like little elves that were hammering in their workshop, and the sound of that motor going was because when I was a kid, I used to like to go lay by the Christmas tree at night and I'd fall asleep to it, and so the sound of a little motor whirring is just like oh something's working in there and I love it.
 
 [00:08:55] Adam:  
 Well, and sorry, that's the other part of the two screens, the two advertising screens on the blimp. They are two auto playing monitors, photo frames, and one of them plays that a new life awaits you on the off world colonies, but the other one just Play sort of ambient noise that the Asian woman saying what sounds like ET phone home.
