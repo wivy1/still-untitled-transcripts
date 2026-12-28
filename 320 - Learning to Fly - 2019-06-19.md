@@ -1625,7 +1625,7 @@ Yeah. Anything that challenges him, it seems.
 And so I think. It might be the i it's very yeah I haven't yet fully unpacked in my head the narrative grid of the way she deals with her own sexuality and also the priest deals with his own sexuality and the way they deal with their sexuality to each other. It's such a fascinating set of portraits.
 
 [00:42:58] Will:  
-The turn when her dad says, " That's why you're so that's why you're so hurt by it." When they're talking about love, you
+The turn when her dad says, " That's why you're so hurt by it." When they're talking about love, you
 
 [00:43:05] Adam:  
 love more than all of us.

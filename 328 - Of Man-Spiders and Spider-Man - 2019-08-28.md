@@ -209,7 +209,7 @@ Well, it was interesting because that was. I assume that that wasn't a $400 Walk
 No.
 
 [00:05:25] Adam:  
-no, it was probably a $100 Walkman. Walkmans were having bought. I bought one for my wife as a 10 year anniversary present. I actually made a mixtape.
+No, it was probably a $100 Walkman. Walkmans were having bought. I bought one for my wife as a 10 year anniversary present. I actually made a mixtape.
 
 [00:05:34] Norm:  
 Aww.

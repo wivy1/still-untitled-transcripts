@@ -482,7 +482,7 @@ Well, yeah, and we have
 Repeat appearances.
 
 [00:22:14] Sam Farrell:  
-So I wouldn't want to suggest that anybody who comes to Roadshow is anything other than. Charming and wonderful.
+So I wouldn't want to suggest that anybody who comes to Roadshow is anything other than charming and wonderful.
 
 [00:22:19] Adam:  
 I'm just saying, from a producing standpoint, there might be headaches caused by certain fans,
@@ -929,7 +929,7 @@ Oh, well, and I don't mean to put you on the spot.
 No, but that's okay. But I have a suspicion that your glee around this is is it's something more than just a curiosity.
 
 [00:45:15] Adam:  
-It is, in fact, if you were a woman, what I understand is, and is if you were, I think this is Japanese, and if you were a woman who went to the doctor in the 19th century, you'd never be so untoward as to mention body parts or. Talk about your body, but if you had an ailment, this reclining figure and the way it's posed allows you to point to where it hurts without having to be so uncouth as to say the words.
+It is, in fact, if you were a woman, what I understand is, and is if you were, I think this is Japanese, and if you were a woman who went to the doctor in the 19th century, you'd never be so untoward as to mention body parts or talk about your body, but if you had an ailment, this reclining figure and the way it's posed allows you to point to where it hurts without having to be so uncouth as to say the words.
 
 [00:45:43] Sam Farrell:  
 I would suggest that that's a very nice story, but highly unlikely.

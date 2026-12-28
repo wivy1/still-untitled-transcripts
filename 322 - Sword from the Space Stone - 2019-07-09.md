@@ -200,7 +200,7 @@ over
 the years.
 
 [00:03:33] Adam:  
-and another tangent off of Spider Man. Just before the podcast aired, we watched Tom Holland do his mind blowing lip sync of Rihanna's Umbrella from Lip Sync Battle.
+And another tangent off of Spider Man. Just before the podcast aired, we watched Tom Holland do his mind blowing lip sync of Rihanna's Umbrella from Lip Sync Battle.
 
 [00:03:45] Norm:  
 Yeah, yeah, it's on YouTube.
@@ -445,14 +445,14 @@ yeah, Princess Bride
 [00:10:35] Adam:  
 and Robin Roberts.
 
-[00:10:35] Norm:  
-Yep,
+[00:10:36] Norm:  
+Yep, exactly.
 
-[00:10:36] Adam:  
-exactly. I'm so glad. I'm so glad that we'll get to see him. He was in
+[00:10:37] Adam:  
+I'm so glad. I'm so glad that we'll get to see him.
 
-[00:10:40] Will:  
-something recently. He popped up somewhere, and not in a way you would expect him.
+[00:10:39] Will:  
+He was in something recently. He popped up somewhere, and not in a way you would expect him.
 
 [00:10:43] Adam:  
 Well, he's in all the Saw movies, right?
@@ -464,28 +464,40 @@ Oh, that's right.
 Oh,
 
 [00:10:46] Norm:  
-yeah, yeah. But he is the perfectly '80s actor to bring into a show to pay tribute to the '80s,
+yeah, yeah. But he is the perfectly '80s actor to bring into a show to pay tribute to the '80s, just like Matthew Modine.
 
-[00:10:52] Norm:  
-Cause you’d be like, hey, it’s that guy,
+[00:10:52] Adam:  
+Cause you’d be like, hey, it’s that guy!
 
-[00:10:52] Norm:  
-exactly, exactly. Oh, what's he been in? Hop is the relationship between Hop and L is much better developed,
+[00:10:54] Norm:  
+Exactly, exactly. Oh, what's he been in? Hop is - the relationship between Hop and El is much better developed.
 
-[00:11:00] Unknown speaker (Adam or Will):  
+[00:11:00] Adam:  
+Oh, good.
+
+[00:11:00] Will:  
 Which kid is Hop?
 
 [00:11:01] Norm:  
-No, no, Hop is the is David Harbour
+No, no, Hop is the - is David Harbour.
 
 [00:11:03] Adam:  
-chief. Oh, oh, oh, okay, got it. I binged. The Night Manager.
+Chief.
+
+[00:11:03] Norm:  
+He's the chief.
+
+[00:11:04] Will:  
+Oh, oh, oh, okay, got it.
+
+[00:11:06] Adam:  
+I binged The Night Manager.
 
 [00:11:11] Norm:  
 I don't know what that is.
 
 [00:11:11] Adam:  
-The Night Manager was a John le Carré novel about a former soldier turned night manager at a Cairo hotel, who's who's turned by British British intelligence service to work against a gun runner.
+The Night Manager was a John le Carré novel about a former soldier turned night manager at a Cairo hotel, who's turned by British intelligence service to work against a gun runner.
 
 [00:11:26] Will:  
 Oh,
@@ -722,7 +734,7 @@ Wow.
 Yeah, this is my Excalibur. I have yet to make a scabbard for it or to finish the grip, but these are future plans.
 
 [00:17:03] Norm:  
-I mean, this is also it's Excalibur, so two interesting things. One, the design of it, right? Mm-hmm. Mm-hmm. So you went through this. Book to pick out a 10th century designed.
+I mean, this is also it's Excalibur, so two interesting things. One, the design of it, right? Mm-hmm. Mm-hmm. So you went through this book to pick out a 10th century designed.
 
 [00:17:12] Adam:  
 Well, so the classic book is Oakeshott's Book of Swords, and I don't know how you pronounce it, whether it's Oak-a-shot or Oakshot. But Oakeshott, I knew I know about this book because I was told about it by Peter Lyon, swordmaster at Weta, and basically Oakeshott developed the typology of swords, types 10 through 16, I believe, with all these subsets, Mm-hmm. And it’s everything from the Roman gladius to you know the last swords that were being made in the like 16th century, 17th.
@@ -749,7 +761,7 @@ something about 100 years old,
 right?
 
 [00:18:06] Adam:  
-And I actually got some tweets about the. Different versions of Morte d'Arthur and Excalibur is a very confusing subject, to be honest. There's Excalibur is the sword that the lady in the lake gives Arthur, but it's not clear whether it's the sword he's holding that whether Uther Pendragon, it’s not Uther. Yes, Uther Pendragon is carrying in the beginning of the legend, and some versions it is, and in some that it isn't.
+And I actually got some tweets about the different versions of Morte d'Arthur and Excalibur is a very confusing subject, to be honest. There's Excalibur is the sword that the lady in the lake gives Arthur, but it's not clear whether it's the sword he's holding that whether Uther Pendragon, it’s not Uther. Yes, Uther Pendragon is carrying in the beginning of the legend, and some versions it is, and in some that it isn't.
 
 [00:18:33] Will:  
 And it’s not the one from the stone at all, right?
@@ -767,19 +779,22 @@ from the stone. Sometimes it's the one from the stone, and sometimes it's not.
 Yeah, it's
 
 [00:18:39] Adam:  
-very confusing, right? At any rate, I didn't worry about a lot of that. I simply chose this design, and this is the one we made. It's it's I love that it's made of sky metal.
+very confusing, right? At any rate, I didn't worry about a lot of that. I simply chose this design, and this is the one we made. I love that it's made of sky metal.
 
 [00:18:49] Norm:  
 Yeah, it's space stone.
 
-[00:18:50] Unknown speaker (Will or Norm):  
-Where else would they have iron in the 10th century, right?
+[00:18:50] Will:  
+Where else would they buy iron in the 10th century, right?
+
+[00:18:51] Norm:  
+It's the sword from the space stone.
 
 [00:18:52] Adam:  
-exactly.
+Exactly.
 
 [00:18:53] Norm:  
-Oh, and that's what gives it this pattern here.
+Oh, and that's what gives it this pattern here?
 
 [00:18:55] Adam:  
 Yes, so the dark parts are the nickel transitions, and the lighter parts are the regular steel. And we used meteorite that was basically nickel and iron, which is a very common meteorite material. And it took freaking forever to cut through it like 45 minutes, on the bandsaw.
@@ -1004,7 +1019,7 @@ I'm going to DC to be participating in a couple of different live stage events. 
 Of Apollo 11, specifically.
 
 [00:25:17] Adam:  
-excuse me, Apollo 11. Yeah, and then there's one on the 20th at the Kennedy Center. There's also a dinner. There's also Jen Schachter and I are going to be assembling Project Egress. 44 makerspaces contributed parts to this Microsoft product division. Jimmy DiResta, Kate Nevelin, and Bill Doran, all sorts of friends of ours from all across the world, have been building parts for the last month for Project Egress, which is a multiple makerspace calico, exquisite corpse assemblage of the escape hatch from the Apollo command capsule.
+Excuse me, Apollo 11. Yeah, and then there's one on the 20th at the Kennedy Center. There's also a dinner. There's also Jen Schachter and I are going to be assembling Project Egress. 44 makerspaces contributed parts to this Microsoft product division. Jimmy DiResta, Kate Nevelin, and Bill Doran, all sorts of friends of ours from all across the world, have been building parts for the last month for Project Egress, which is a multiple makerspace calico, exquisite corpse assemblage of the escape hatch from the Apollo command capsule.
 
 [00:25:17] Unknown speaker (Adam or Will):  
 Uh,
@@ -1157,7 +1172,7 @@ Well, obviously we have Blicks and we have Flax, both impossible to drive to. We
 Fort Mason. Fort Mason. Oh, oh, I thought you moved to the east.
 
 [00:31:57] Adam:  
-yeah. Again, impossible to park at. Yeah, and the same thing with Blicks on Market, impossible to park at. So I have a hard time visiting both of those.
+Yeah. Again, impossible to park at. Yeah, and the same thing with Blicks on Market, impossible to park at. So I have a hard time visiting both of those.
 
 [00:32:05] Norm:  
 Yeah, model making in terms of supporting you know small scale model makers.
@@ -1291,8 +1306,11 @@ Oh yeah,
 [00:36:12] Will:  
 I mean a couple, right?
 
-[00:36:13] Unknown speaker (Adam or Norm):  
-Yeah, we've done a couple.
+[00:36:13] Adam:  
+Yeah.
+
+[00:36:13] Norm:  
+We've done a couple.
 
 [00:36:14] Will:  
 But have you done? Well, you did the one where you made the spaceship.

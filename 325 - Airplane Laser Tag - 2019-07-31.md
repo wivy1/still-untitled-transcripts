@@ -272,7 +272,7 @@ We were all really nervous.
 So in previous episodes, you know, when you approach a build, you have an idea for an episode, like for example, meteorite sword. You basically have the idea of how you're going to do it in your head, going into it. Right? It's something that you know can can all the variables are known.
 
 [00:13:08] Adam:  
-not only that you actually have the idea of the things that can go wrong and the things that can't go wrong.
+Not only that you actually have the idea of the things that can go wrong and the things that can't go wrong.
 
 [00:13:08] Norm:  
 Right.

@@ -224,7 +224,7 @@ Oh my God.
 They can't even precisely count them because there's just too damn many.
 
 [00:06:29] Will:  
-and they've been getting them for 150 years at this point, and like it's just yeah. You when you I got to go on the backstage the back scenes tour once when I was a kid, and they just have rooms and rooms and rooms of these. They're not quite card catalog drawers, but they're like wide. They're just like wide drawers that are flat, and when you open. They'll open one. They'd be like, I have no idea what's going to be in here, and then it's just a million different butterflies from like Polynesia or something,
+And they've been getting them for 150 years at this point, and like it's just yeah. You when you I got to go on the backstage the back scenes tour once when I was a kid, and they just have rooms and rooms and rooms of these. They're not quite card catalog drawers, but they're like wide. They're just like wide drawers that are flat, and when you open. They'll open one. They'd be like, I have no idea what's going to be in here, and then it's just a million different butterflies from like Polynesia or something,
 
 [00:06:50] Adam:  
 or arrowheads or nails from a ship that got dug up. Yeah. I will say in getting to meet the Neil Armstrong suit before the museum opened. So the Neil Armstrong suit was revealed on Thursday, I believe, last week. And the public's appetite for seeing it was incredible. There was a line out the door every single day. Usually, like an hour to two hour wait to get in to see it. I got to see it before the museum opened, so I decided to put on Ryan Nagata's spacesuit to see it. Yes. And the best part was, is that Ryan is good friends with Lisa Young, and she's every bit as enthusiastic and dedicated as you would hope her to be. And when she saw me wearing Ryan's suit, she was like, " Oh, come over here! I want to see it. I haven't seen Ryan's work up close." It was like that kind of wonderful collaborative relationship. I wore Anthony Kovacs's checklist pocket on my leg and Tom Sachs's Mars Yard Moon boots.
@@ -242,7 +242,7 @@ One of the things from the build was I heard somebody on like in the crowd on mi
 And this was the Smithsonian was the one doing it right. This in conjunction with NASA, but it was the Smithsonian's party. They took over the whole mall. They had space themes exhibits across the mall all week. On Friday, I helped host a NASA TV one hour program, which aired on the Science Channel as well about about all aspects of the 50th anniversary.
 
 [00:08:50] Norm:  
-In which you wore a tux and. The A7L is that right?
+In which you wore a tux and the A7L, is that right?
 
 [00:08:54] Adam:  
 No, no, not quite. At the end of that day, I went to a gala celebration at the Smithsonian, where we had dinner in that front hall.
