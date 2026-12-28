@@ -1217,7 +1217,7 @@ It's a yeah, it's a riff on true crime serialized documentaries. It's a
 No winks, no nods mockumentary about like manhunter and serial and those kinds,
 
 [00:31:26] Norm:  
-But set in high school.
+But set in a high school.
 
 [00:31:28] Will:  
 Yes, it's like imagine. Look, the here's your incredibly derivative breakdown. It's brick meets, S-Town.

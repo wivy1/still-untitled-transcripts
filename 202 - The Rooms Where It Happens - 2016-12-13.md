@@ -973,10 +973,10 @@ That's not the. That doesn't bother me as much as just like it's a. You lose two
 [00:29:39] Will:  
 Yeah, yeah. I mean,
 
-[00:29:39] Adam:  
+[00:29:40] Adam:  
 We're flying.
 
-[00:29:39] Will:  
+[00:29:41] Will:  
 Flying is the right choice.
 
 [00:29:42] Adam:  

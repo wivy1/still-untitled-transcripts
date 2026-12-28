@@ -551,12 +551,12 @@ Oh my god!
 Right, so I've been watching him in movies forever, and he looks so good, and he is so. Just he's the best. He's the embodiment of wonderful charisma, which is perfect casting to play ego.
 
 [00:14:54] Norm:  
-And they open it with Marvel is just bold. Or every year, every movie in with the de aging process.
+And they open it with Marvel is just bolder every year, every movie in, with the de aging process.
 
-[00:14:54] Adam:  
+[00:15:02] Adam:  
 Oh right!
 
-[00:14:54] Will:  
+[00:15:03] Will:  
 Yeah. Oh right! I forgot about that.
 
 [00:15:05] Adam:  

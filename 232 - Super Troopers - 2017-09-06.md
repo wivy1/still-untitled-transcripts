@@ -121,10 +121,10 @@ Yeah, and most people, included myself, do not have AC. I don't understand what 
 [00:03:33] Adam:  
 There's almost no air conditioning in San Francisco.
 
-[00:03:33] Norm:  
+[00:03:35] Norm:  
 At all,
 
-[00:03:33] Adam:  
+[00:03:35] Adam:  
 If you're from somewhere else in the world, it's rarely ever above 75 degrees here.
 
 [00:03:41] Norm:  
