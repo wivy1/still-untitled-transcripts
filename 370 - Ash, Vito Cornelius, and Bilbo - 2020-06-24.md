@@ -53,7 +53,7 @@ Well, I mean, I have so many black T-shirts. I was, I'm doing a job in a few wee
 I assume you just have in your closet like just a row of glass cases with the Adam Savage unit, like the clothing unit on it, right? Like jeans, the Blundstones, the black T shirt.
 
 [00:01:21] Adam:  
-It's a pretty. I mean, it's an easy uniform, right?
+It's a pretty— I mean, it's an easy uniform, right?
 
 [00:01:25] Will:  
 Yeah,

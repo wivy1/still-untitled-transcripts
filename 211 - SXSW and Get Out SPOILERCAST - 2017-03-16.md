@@ -23,7 +23,7 @@ Yes.
 Gathering more content for you, for everybody.
 
 [00:00:55] Will:  
-Yeah, for all of us. For all of us. For all. He's doing. Trust me, it's rad. So. We miss him this week, but we had a little bit of time today and figured we'd hop on the old Zencastr and bang out a quick podcast. Apologies for no videos since Norm's gone. I don't know how he set up the weird Phantom Zone things that he did a few weeks ago. So here we are.
+Yeah, for all of us. For all of us. For all. He's doing. Trust me, it's rad. So we'll miss him this week, but we had a little bit of time today and figured we'd hop on the old Zencastr and bang out a quick podcast. Apologies for no videos since Norm's gone. I don't know how he set up the weird Phantom Zone things that he did a few weeks ago. So here we are.
 
 [00:01:17] Adam:  
 Well, we will be back and doing it next week. And I'm sorry again we're late this week with the podcast. That's me. But I've been really busy because with the tour, but also because I took Monday and Tuesday off of the tour and went to Austin to participate in South by Southwest.
