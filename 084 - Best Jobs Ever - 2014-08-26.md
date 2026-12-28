@@ -635,13 +635,13 @@ You feel like there's a culture change now where people, not just employees, but
 I don't know,
 
 [00:20:28] Norm:  
-And so it's not worth the investment because
+And so it's not worth the investment because -
 
 [00:20:30] Will:  
 It's both.
 
 [00:20:31] Adam:  
-It's both sides, man. I think that I don't know if I can possibly generalize. I will say that the that a bunch of my crew on MythBusters stays late. They work on their own stuff. They learn. They absorb. And we've got people on our crew everywhere from 22 all the way up to you know Jamie was like 90.
+It's both sides, man. I think that - I don't know if I can possibly generalize. I will say that a bunch of my crew on MythBusters stays late. They work on their own stuff. They learn. They absorb. And we've got people on our crew everywhere from 22 all the way up to you know Jamie was like 90.
 
 [00:20:51] Norm:  
 And they stay there for a while.

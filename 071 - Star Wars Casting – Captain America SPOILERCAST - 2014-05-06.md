@@ -938,7 +938,7 @@ And I'm okay not doing that again. I've been there.
 Right.
 
 [00:23:40] Will:  
-I'm going to go in. I find especially now the more hyped a movie is, the more I go in cold to that first showing, the happier I'm going to be because I don't have any preconceived notions. I can just go in and enjoy myself and have fun. And watch a movie, and whether that's Transformers with the dinosaurs, or the next Star Wars movie, or the third Star Trek movie, or what, I'm happy.
+I'm going to go in. I find especially now the more hyped a movie is, the more I go in cold to that first showing, the happier I'm going to be because I don't have any preconceived notions. I can just go in and enjoy myself and have fun and watch a movie. And whether that's Transformers with the dinosaurs, or the next Star Wars movie, or the third Star Trek movie, or what, I'm happy.
 
 [00:24:02] Adam:  
 Is there dinosaurs in the new Transformers?
