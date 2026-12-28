@@ -842,7 +842,7 @@ Yes.
 What's coming up on the site this week?
 
 [00:28:01] Norm:  
-Oh gosh, we have some for community members. We have some new how-to videos. Kayte and I actually we did some model making with Machination Studios models, and we did some great paint finish with it. And we're taking that model, and every time we get together, we're improving it a little bit. So we created some water effect dioramas using some Smooth-On Sil-Poxy and Clearcast, and sculpting water, taking inspiration from a lot of what you guys out there have been showing us. I love seeing people who tweeted us with like things they've done with smoke smoke effects or water effects in their miniatures, and then we try to reverse engineer and experiment with those processes.
+Oh gosh, we have some for community members. We have some new how-to videos. Kayte and I actually we did some model making with Machination Studios models, and we did a great paint finish with it. And we're taking that model, and every time we get together, we're improving it a little bit. So we created some water effect dioramas using some Smooth-On Sil-Poxy and Clearcast, and sculpting water, taking inspiration from a lot of what you guys out there have been showing us. I love seeing people who tweeted us with like things they've done with smoke smoke effects or water effects in their miniatures, and then we try to reverse engineer and experiment with those processes.
 
 [00:28:41] Adam:  
 At some point, I want to do one of those the cotton balls lit from the inside to be the rocket taking off. I think you might have
