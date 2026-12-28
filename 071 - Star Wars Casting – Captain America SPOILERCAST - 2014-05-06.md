@@ -515,7 +515,7 @@ that I'm not sure. I know it was streamed. I believe it was streamed, which mean
 And I'll see if we can track it down, and we'll push on the site.
 
 [00:13:24] Adam:  
-It was lovely to finally meet John Moe, who you know I've only met on the phone before, and Chuck Klosterman and I are fans of each other's work.
+It was lovely to finally meet John Moe, who you know I've only met on the phone before. And Chuck Klosterman and I are fans of each other's work.
 
 [00:13:32] Will:  
 Cool.

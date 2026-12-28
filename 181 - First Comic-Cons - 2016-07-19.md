@@ -1025,7 +1025,7 @@ You could put a Gilliam-approved stamp on your website.
 Yeah, yeah. Hell on my forehead.
 
 [00:22:02] Adam:  
-Ken Plume did the same. He told me come to DragonCon the first time I went to DragonCon come to DragonCon I'll introduce you to Terry Gilliam and I was like all right we'll see how that goes I've heard such things before and I arrived at DragonCon at 6 a.m. only to find that the Hilton had given away my hotel room that I had prepaid for
+Ken Plume did the same. He told me come to DragonCon the first time I went to DragonCon come to DragonCon I'll introduce you to Terry Gilliam. And I was like all right we'll see how that goes I've heard such things before. And I arrived at DragonCon at 6 a.m. only to find that the Hilton had given away my hotel room that I had prepaid for
 
 [00:22:21] Rebecca:  
 Yeah

@@ -608,7 +608,7 @@ Yeah, iFixit, and others sell it. And so if you're doing little kind of taking o
 Oh, that's great.
 
 [00:24:50] Adam:  
-Years ago when I worked as a graphic designer in New York in the mid '80s, that we used to buy. Something akin to the cutting board on a roll and cover our desks with it, and it was dimensional, probably about a sixteenth of an inch thick. And I can't remember what we called it; I might have called it like Borco or something like that. I'll have to see if I can find it.
+Years ago when I worked as a graphic designer in New York in the mid '80s, that we used to buy. Something akin to the cutting board on a roll and cover our desks with it. And it was dimensional, probably about a sixteenth of an inch thick. And I can't remember what we called it; I might have called it like Borco or something like that. I'll have to see if I can find it.
 
 [00:25:11] Norm:  
 It was on a roll, so you can when you use too much, you can just replace it.

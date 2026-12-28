@@ -668,7 +668,7 @@ It's just a movie. It's not real." I grew up watching tons of Disney movies. Lik
 The Rescuers the Borrowers
 
 [00:22:23] Will:  
-I've never seen the Borrowers I've seen the Rescuers and the Rescuers Down Under
+I've never seen the Borrowers. I've seen the Rescuers and the Rescuers Down Under
 
 [00:22:27] Adam:  
 the Rescuers

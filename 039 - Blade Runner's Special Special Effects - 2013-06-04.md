@@ -497,7 +497,7 @@ Actually, even probably slower to expose for the low light situation that you ar
 Right.
 
 [00:16:00] Adam:  
-So they will do an exposure for the blimp and the buildings and the camera movement, and they'll just do an exposure for, let's say, the glow coming up from below, from the streets.
+So they will do an exposure for the blimp and the buildings and the camera movement. And they'll just do an exposure for, let's say, the glow coming up from below, from the streets.
 
 [00:16:10] Will:  
 Okay, so then they rewind the film.

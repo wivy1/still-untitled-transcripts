@@ -1640,7 +1640,7 @@ For the first time in sort of an archipelago archipelago planet, but Jedha the d
 Yeah.
 
 [00:38:21] Will:  
-They it was really it was neat the street ambushes and all that stuff worked really well.
+They it was really it was neat. The street ambushes and all that stuff worked really well.
 
 [00:38:26] Norm:  
 Fallen giant mountain giant statues that were the landscape

@@ -80,7 +80,7 @@ That had not been sullied by any kind of intellectual critical theory, and he al
 Okay.
 
 [00:02:06] Adam:  
-He never published it. It was just an exercise, and then he began developing his character, who had become his main character, Philip Marlowe. He developed him under several different names in a bunch of stories that were printed in the pulp magazines at the time, like Black Mask, and eventually published his first novel, which is The Big Sleep.
+He never published it. It was just an exercise. And then he began developing his character, who had become his main character, Philip Marlowe. He developed him under several different names in a bunch of stories that were printed in the pulp magazines at the time, like Black Mask, and eventually published his first novel, which is The Big Sleep.
 
 [00:02:31] Will:  
 Okay.

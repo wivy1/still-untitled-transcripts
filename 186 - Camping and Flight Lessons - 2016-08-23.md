@@ -692,7 +692,7 @@ Excuse me.
 And I'll also say like-
 
 [00:17:43] Adam:  
-It's totally a different experience it's really hard to equate I think flying simulators are easier to give you that kind of you know that pitch and yaw that happens when you're in a plane Wow, I'm- Excuse me.
+It's totally a different experience it's really hard to equate. I think flying simulators are easier to give you that kind of you know that pitch and yaw that happens when you're in a plane Wow, I'm- Excuse me.
 
 [00:17:56] Rebecca:  
 Are you allergic to me?

@@ -236,7 +236,7 @@ I have spilled more water on my latest laptop than ever before. I've spilled wat
 Hmm.
 
 [00:08:46] Adam:  
-And was just a totally superficial spill like here's a corner, there's a corner over here, and
+And was just a totally superficial spill. Like here's a corner, there's a corner over here, and
 
 [00:08:51] Will:  
 A modern MacBook, it's all battery, right? There's a little tiny motherboard, a whole lot of battery, and the battery only has a couple of places where anything can get on it. So

@@ -800,7 +800,7 @@ In fact, when I was freelancing, when I was in the mid '90s, early '90s through 
 Yeah.
 
 [00:26:25] Adam:  
-And that meant that I got to really lay into something because I knew it was going to be mine. It was going to be cool. It was going to be a design of mine, and yet they were covering materials, which was the expensive part for me doing my stuff at home. $50 means a lot when you're 22, and you've got to buy them art. You got to spend that on art.
+And that meant that I got to really lay into something because I knew it was going to be mine. It was going to be cool. It was going to be a design of mine. And yet they were covering materials, which was the expensive part for me doing my stuff at home. $50 means a lot when you're 22, and you've got to buy them art. You got to spend that on art.
 
 [00:26:43] Will:  
 If you can find somebody who'll supply tools and materials, go nuts.

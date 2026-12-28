@@ -731,7 +731,7 @@ We found a tape cassette in one of the cars we destroyed last week
 What was on it Creedence
 
 [00:19:44] Adam:  
-I have no idea but my cameraman Soz and I did stretch it out to see what the distance of a tape cassette was of a 60 minute tape cassette was and it wasn't as far as I thought it was like 450 feet
+I have no idea but my cameraman Soz and I did stretch it out to see what the distance of a tape cassette was of a 60 minute tape cassette was. And it wasn't as far as I thought. It was like 450 feet
 
 [00:19:57] Will:  
 That's a lot

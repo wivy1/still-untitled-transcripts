@@ -212,7 +212,7 @@ Now...
 So did we talk about the derivation of the word, though?
 
 [00:05:05] Adam:  
-Well, the derivation is actually great. It comes from supposedly what's his first name, the famous designer Knoll one of the mid-century modern designers.
+Well, the derivation is actually great. It comes from supposedly what's his first name? The famous designer Knoll one of the mid-century modern designers.
 
 [00:05:15] Will:  
 Oh I saw this in one of the comments. I didn't know that was the true answer.
@@ -383,7 +383,7 @@ On one sense, yes, a copyright isn't a copyright unless you demonstrate that you
 Right,
 
 [00:09:46] Adam:  
-That is one thing, but I think that's only a small part of why they're coming after the Jayne hats. I think that for them, there's also this construct within large corporations, which is we control our brand, and the moment somebody does something unauthorized with it, we need to shut that down because brand control is paramount,
+That is one thing, but I think that's only a small part of why they're coming after the Jayne hats. I think that for them, there's also this construct within large corporations, which is we control our brand. And the moment somebody does something unauthorized with it, we need to shut that down because brand control is paramount,
 
 [00:10:11] Norm:  
 Regardless of whether it's good for the brand or not.

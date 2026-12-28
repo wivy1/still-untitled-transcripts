@@ -533,7 +533,7 @@ Oh, yeah. We'll watch it right after this. Okay. It's one of the funniest things
 It's a map projection.
 
 [00:17:52] Adam:  
-The making brain to the science brain. For me, there is a direct intersection between the two. When I was a maker, when I was a maker, I'm still maker. When I was making things for a living in special effects industry, I think that one of the things that made me valuable as an employee was I was always interested in what the big picture was, and that means I was interested in what I was making and how it fit into the bigger picture. Because if I knew that, I could often come up with efficiencies and maybe even whole new solutions that would fit the big picture better than what my supervisor or art director had given me.
+The making brain to the science brain. For me, there is a direct intersection between the two. When I was a maker, when I was a maker, I'm still maker. When I was making things for a living in special effects industry, I think that one of the things that made me valuable as an employee was I was always interested in what the big picture was. And that means I was interested in what I was making and how it fit into the bigger picture. Because if I knew that, I could often come up with efficiencies and maybe even whole new solutions that would fit the big picture better than what my supervisor or art director had given me.
 
 [00:18:32] Norm:  
 Right.

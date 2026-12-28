@@ -1358,7 +1358,7 @@ Well, that's right. I know that at certain points the government contracts peopl
 I would certainly enjoy such a mission, but I find it hard to believe that I would come up with anything that NASA engineers didn't.
 
 [00:52:34] Adam:  
-I'm also curious about your book, the accuracy in your book is such a key point that that that is so clear. What did you think of gravity?
+I'm also curious about your book. The accuracy in your book is such a key point that that that is so clear. What did you think of gravity?
 
 [00:52:44] Andy Weir:  
 Well, okay, so I—
