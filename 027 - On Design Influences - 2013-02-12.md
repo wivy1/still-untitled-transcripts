@@ -821,7 +821,7 @@ Whenever, sorry, yeah.
 Some of your art, your early art kind of has a little bit of, you can tell that Duchamp, right?
 
 [00:23:27] Adam:  
-Yeah, absolutely, some of my art, the found stuff has a lot of Duchamp influence, but I'd say the thing that would classify my early art more than anything else is steampunk, although that was, I was doing that in '91, '92. Well, I've said this here before.
+Yeah, absolutely, some of my art, the found stuff has a lot of Duchamp influence, but I'd say the thing that would classify my early art more than anything else is steampunk, although I was doing that in '91, '92. Well, I've said this here before.
 
 [00:23:42] Unknown speaker:  
 Yeah.
