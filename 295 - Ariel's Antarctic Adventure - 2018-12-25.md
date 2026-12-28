@@ -482,7 +482,7 @@ I mean we can keep asking questions for hours. Yeah, we'll have to have you back
 And Ariel, I know this is an ongoing project because not only did you document a lot, you filmed videos of yourself, and you're waiting for samples to come back from the trip to do further work on it. But eventually, this stuff will, and your stories will make their way not only on your YouTube channel but also on your website and the site you're setting up. Is that
 
 [00:35:22] Ariel:  
-Right. Yeah, yeah, absolutely. So I'll be working on all this stuff for the months. To come and yeah, I'm still in the process of actually editing five weeks of video from Antarctica. So, if anyone is interested in checking it out, you can go to my YouTube channel, Instagram, and Patreon are probably the three best places to find me. And those are all under Ariel Waldman.
+Right. Yeah, yeah, absolutely. So I'll be working on all this stuff for the months to come, and yeah, I'm still in the process of actually editing five weeks of video from Antarctica. So, if anyone is interested in checking it out, you can go to my YouTube channel, Instagram, and Patreon are probably the three best places to find me. And those are all under Ariel Waldman.
 
 [00:35:43] Norm:  
 Thanks for sending us the postcard from Antarctica too. Yeah, really awesome.

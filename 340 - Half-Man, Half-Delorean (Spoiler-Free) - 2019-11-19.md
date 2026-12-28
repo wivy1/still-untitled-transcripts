@@ -1100,7 +1100,7 @@ It's a fun thing. If you want to see the mixed reality stuff I shot, which it tu
 Yeah, yeah, with Adam's build, yeah,
 
 [00:33:14] Will:  
-With the Adams Adams Quest build. But yeah, I did the thing on the Twitch channel last night, so it's Twitch.tv/slash NotThatWillSmith.
+With Adam's Quest build. But yeah, I did the thing on the Twitch channel last night, so it's Twitch.tv/slash NotThatWillSmith.
 
 [00:33:20] Norm:  
 Alrighty,
