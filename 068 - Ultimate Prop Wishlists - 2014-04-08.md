@@ -340,7 +340,7 @@ They didn't know. No,
 [00:07:48] Adam:  
 It's clear that it wasn't their point. Yeah, no, I understand. I understand that. From I understand that because I know Damon, and I no, I know that. But at the same time, what they decided to do and what they achieved was an incredibly emotionally satisfying ending. If you were invested in the series,
 
-[00:07:48] Will:  
+[00:08:12] Will:  
 Yep.
 
 [00:08:13] Adam:  

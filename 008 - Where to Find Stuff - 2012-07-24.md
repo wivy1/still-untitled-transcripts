@@ -47,7 +47,7 @@ And it turns out nobody has nichrome wire anymore.
 You should have called me.
 
 [00:00:55] Will:  
-I if I had known you, I would have called you.
+If I had known you, I would have called you.
 
 [00:00:57] Adam:  
 I believe I've got a little stash right over.
