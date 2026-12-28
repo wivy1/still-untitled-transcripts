@@ -593,7 +593,7 @@ It's your north star.
 Yeah,
 
 [00:11:09] Adam:  
-it's not. It's a shitty theater to have as your north star.
+It's not. It's a shitty theater to have as your north star.
 
 [00:11:11] Will:  
 The Dolby Cinema.
@@ -911,7 +911,7 @@ Like they justified Eddie Brock in a way that like we don't think of a washed-up
 Right,
 
 [00:19:45] Ben:  
-and that and that's hard. And like we buy, this is a guy who cares so passionately about this stuff that if you gave him a symbiote, he would do some shit.
+And that and that's hard. And like we buy, this is a guy who cares so passionately about this stuff that if you gave him a symbiote, he would do some shit.
 
 [00:19:54] Norm:  
 I laughed out loud when they had Venom's motivation.
@@ -1064,7 +1064,7 @@ There was a post credit scene.
 I know that there was.
 
 [00:24:14] Norm:  
-There are two post credits. yeah, and
+There are two post credits. Yeah, and
 
 [00:24:16] Ben:  
 two,
@@ -1784,7 +1784,7 @@ No, he's pretty. He's an Australian actor.
 Okay,
 
 [00:40:34] Ben:  
-but it's but he has a cover job at a piping factory.
+But it's but he has a cover job at a piping factory.
 
 [00:40:34] Will:  
 Huh.

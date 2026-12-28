@@ -653,10 +653,10 @@ There's no such thing as clean coal, Norm.
 I know. I know the cleanest you could have it. The most sanctioned. coal.
 
 [00:21:15] Will:  
-There you go. The pieces of coal that they use are about this big. They're about about a half an inch
+There you go. The pieces of coal that they use are about this big. They're about about a half an inch square.
 
 [00:21:20] Norm:  
-square. The engineers are scooping the coal into the burners and explaining how at that small scale they have to run. They have to tune their engine, make sure the cooling's there, the they self lubricate, and they run around the track. And because there's no engineer on the train. They have to make sure it all works because if you run a train, you got to change the power for elevation and braking.
+The engineers are scooping the coal into the burners and explaining how at that small scale they have to run. They have to tune their engine, make sure the cooling's there, the they self lubricate, and they run around the track. And because there's no engineer on the train. They have to make sure it all works because if you run a train, you got to change the power for elevation and braking.
 
 [00:21:45] Adam:  
 That's true. That's
@@ -722,7 +722,7 @@ and then the second train group, I just fell in love with. This is the European 
 Oh,
 
 [00:23:20] Norm:  
-yeah, and they have this massive train set made of 28 different segments. Each segment's about like a yard long,
+Yeah, and they have this massive train set made of 28 different segments. Each segment's about like a yard long,
 
 [00:23:20] Unknown speaker:  
 Oh, man.

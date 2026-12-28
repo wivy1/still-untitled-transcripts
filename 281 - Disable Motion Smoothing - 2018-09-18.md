@@ -158,10 +158,10 @@ And yeah, that's absolutely right. I want to make sure I'm not advocating that y
 It's why you know most of the people who went up last night to receive their awards for the Emmys thank not only their creative partners but mostly their producing partners and the networks that paid and managed them.
 
 [00:06:19] Adam:  
-That pay up $10 million per episode.
+That pay up $10 million per episode sometimes.
 
 [00:06:21] Norm:  
-Sometimes they're the ones who made it possible.
+They're the ones who made it possible.
 
 [00:06:22] Adam:  
 Yeah, nice segue, Norm.

@@ -425,7 +425,7 @@ No robots and S is space.
 Okay,
 
 [00:13:56] Adam:  
-and it is 200 of the top researchers around the world in all of those disciplines and a bunch of others, including some TV people.
+And it is 200 of the top researchers around the world in all of those disciplines and a bunch of others, including some TV people.
 
 [00:14:06] Will:  
 Yeah.
@@ -842,7 +842,7 @@ because there is like 15 or so. I watched the first three of the. I sat down to 
 Okay,
 
 [00:24:49] Will:  
-it is a series of vignettes produced by David Fincher.
+It is a series of vignettes produced by David Fincher.
 
 [00:24:54] Max:  
 Oh,
@@ -1361,7 +1361,7 @@ Can you get that on your phone if you need? If you're out and about or you know 
 No,
 
 [00:43:07] Will:  
-you could share it to Dropbox.
+You could share it to Dropbox.
 
 [00:43:09] Adam:  
 I certainly could share it to Dropbox, and I've done screen sharing sometimes, but I've never found that I needed it because my laptop is almost always within six feet of me.
@@ -1616,7 +1616,7 @@ And I didn't get. I don't. I still don't get along with Jamie, but I value the f
 Yeah,
 
 [00:52:24] Adam:  
-but we derailed back into a podcast. Sorry.
+But we derailed back into a podcast. Sorry.
 
 [00:52:28] Will:  
 Max, we'll have to have you back next time you're in San Francisco. Or we're in Chicago.

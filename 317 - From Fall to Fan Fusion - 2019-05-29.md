@@ -782,7 +782,7 @@ And it just happens that because he has a great eye, every shot that he shot was
 Right.
 
 [00:22:10] Norm:  
-and that 's why the cream of the crop is that good.
+And that 's why the cream of the crop is that good.
 
 [00:22:18] Will:  
 Well, and it's also possible that his process changed from the time he made Spartacus to the time he made Eyes Wide Shut, because that was what 35, 40 years.
@@ -1100,7 +1100,7 @@ Still.
 Really,
 
 [00:30:04] Norm:  
-it's all HBO is owned by Oh yeah, AT and T now.
+It's all HBO is owned by Oh yeah, AT and T now.
 
 [00:30:09] Will:  
 Yeah, it was amazing. Like the work that the people that worked on that show did was the most amazing I've ever seen in terms of props and costumes.

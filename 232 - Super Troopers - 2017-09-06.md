@@ -461,7 +461,7 @@ and it's a different type of structure.
 Downtown Atlanta,
 
 [00:14:00] Norm:  
-right? It is open ballrooms, open atriums of interconnected hotels, as opposed to an exhibit floor with booths to buy stuff. This is a three-day long, 72-hour party.
+Right? It is open ballrooms, open atriums of interconnected hotels, as opposed to an exhibit floor with booths to buy stuff. This is a three-day long, 72-hour party.
 
 [00:14:00] Adam:  
 Yeah,
@@ -827,10 +827,10 @@ Well, did you hear about the six stages of fandom? Right, it's like I love this 
 Mm-hmm.
 
 [00:26:24] Norm:  
-I control this, I can't control this, I hate this, I must destroy this. The
+I control this, I can't control this, I hate this, I must destroy this.
 
 [00:26:43] Adam:  
-other thing that happened very recently, might even be today, is that Colin Trevorrow has been announced that he is leaving Star Wars Episode Nine.
+The other thing that happened very recently, might even be today, is that Colin Trevorrow has been announced that he is leaving Star Wars Episode Nine.
 
 [00:26:43] Norm:  
 Yeah,

@@ -398,7 +398,7 @@ and especially when you get to like the skinny, the sixteenth inch black plex, w
 Yeah,
 
 [00:15:01] Adam:  
-it's anywhere from like o four to o eight.
+It's anywhere from like o four to o eight.
 
 [00:15:03] Zach:  
 Yep, you just oversize all your holes and you fill it full of glue, and it works
@@ -788,7 +788,7 @@ which is Olive Kitteridge.
 Oh,
 
 [00:27:32] Adam:  
-this is a four-part series. They are four films, I believe that I think that one of the executive producers. Okay, two of the executive producers are two of my favorite female filmmakers, Mimi Leder and Lisa Cholodenko. Lisa Cholodenko did The Kids Are All Right and Laurel Canyon, both with Frances McDormand. Frances McDormand is the star of the show, and like she always is, she's mind-blowingly great. She plays a super difficult to deal with, brilliant, awesome human being. Like I love her, but she's she can be awful to people.
+This is a four-part series. They are four films, I believe that I think that one of the executive producers. Okay, two of the executive producers are two of my favorite female filmmakers, Mimi Leder and Lisa Cholodenko. Lisa Cholodenko did The Kids Are All Right and Laurel Canyon, both with Frances McDormand. Frances McDormand is the star of the show, and like she always is, she's mind-blowingly great. She plays a super difficult to deal with, brilliant, awesome human being. Like I love her, but she's she can be awful to people.
 
 [00:28:09] Norm:  
 She's determined.

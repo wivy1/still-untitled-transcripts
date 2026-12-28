@@ -140,7 +140,7 @@ Well, you could also do the big hotel thing they're opening up in like two years
 No,
 
 [00:02:38] Norm:  
-they're because they have so much space.
+They're because they have so much space.
 
 [00:02:40] Will:  
 Hold on, can I pitch this?
@@ -401,13 +401,13 @@ And somehow one of the submissions someone else put in, or so they say, was twee
 Yeah,
 
 [00:07:47] Adam:  
-that's. I mean, I don't envy the poor soul at the Academy who had to manage the aftermath of this.
+That's. I mean, I don't envy the poor soul at the Academy who had to manage the aftermath of this.
 
 [00:07:55] Norm:  
 Yeah,
 
 [00:07:55] Adam:  
-but that's freaking hilarious.
+But that's freaking hilarious.
 
 [00:07:57] Will:  
 Well, presumably that was definitely their worst day.
@@ -416,7 +416,7 @@ Well, presumably that was definitely their worst day.
 Yeah,
 
 [00:08:00] Adam:  
-but that's really fun.
+But that's really fun.
 
 [00:08:01] Will:  
 Presumably, the accountants are handling like the presumably nobody at the Academy knows.
@@ -719,7 +719,7 @@ Taika Waititi holy cow! Like, the are you and a couple of friends of mine had re
 Oh, yeah.
 
 [00:15:55] Will:  
-and I was just like, this is this. How is this movie? How is this person not just making as many movies as humanly possible?
+And I was just like, this is this. How is this movie? How is this person not just making as many movies as humanly possible?
 
 [00:16:01] Adam:  
 Right, right. That just slay you?
@@ -977,7 +977,7 @@ I try not to do that because then I'm like leaning way forward, and that puts me
 Yeah,
 
 [00:25:36] Adam:  
-you try not to get too rigid on the Onewheel because then it'll pop you right off.
+You try not to get too rigid on the Onewheel because then it'll pop you right off.
 
 [00:25:40] Will:  
 Stay floppy.
@@ -1178,7 +1178,7 @@ I didn't do a lot of that character interaction.
 Okay,
 
 [00:31:10] Norm:  
-you can. You can get the app, and there are hidden layers of the world that you can reveal if you have the time. If you want to spend your whole day there, and we know people who've done that. Yeah. And the promise is they will have droids and robots that will walk around.
+You can. You can get the app, and there are hidden layers of the world that you can reveal if you have the time. If you want to spend your whole day there, and we know people who've done that. Yeah. And the promise is they will have droids and robots that will walk around.
 
 [00:31:25] Adam:  
 But no cosplaying.

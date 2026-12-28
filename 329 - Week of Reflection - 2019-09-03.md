@@ -785,7 +785,7 @@ Completely holds up.
 Okay,
 
 [00:23:36] Adam:  
-it is it is intense and weird in the best way. It's sort of in the look. I'm this may be controversial, but like I think of Labyrinth as a half failed experiment. Like there's a lot about Labyrinth that leaves me a bit cold. It to me, Dark Crystal always felt like the zenith of the Muppets getting weird in the best way.
+It is it is intense and weird in the best way. It's sort of in the look. I'm this may be controversial, but like I think of Labyrinth as a half failed experiment. Like there's a lot about Labyrinth that leaves me a bit cold. It to me, Dark Crystal always felt like the zenith of the Muppets getting weird in the best way.
 
 [00:24:03] Norm:  
 Okay,
@@ -935,7 +935,7 @@ and where Hero and House Flying Daggers and Great Wall are colorful.
 Yeah,
 
 [00:26:33] Norm:  
-this is a monochromatic. It's color, but the palette is all black and white. It's all light and dark. And the movie's a little slow. It does become a little bit of like a palace melodrama. Times has crazy action stuff toward the end, but visually, I found it to be one of his best.
+This is a monochromatic. It's color, but the palette is all black and white. It's all light and dark. And the movie's a little slow. It does become a little bit of like a palace melodrama. Times has crazy action stuff toward the end, but visually, I found it to be one of his best.
 
 [00:26:50] Adam:  
 Wow.

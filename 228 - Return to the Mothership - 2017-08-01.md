@@ -563,10 +563,10 @@ I like that you're measuring something to better know it, and also
 Yeah no, it’s how I wrap my head around it.
 
 [00:18:22] Norm:  
-Right, right. And
+Right, right.
 
 [00:18:23] Adam:  
-it has a couple of details that I'd never noticed in all of my research on this part before.
+And it has a couple of details that I'd never noticed in all of my research on this part before.
 
 [00:18:27] Norm:  
 I started doing that with 3D modeling because there's some web-based 3D modeling programs, and I bought like a few things at Comic Con. And last week, during some downtime, just went online and see if I could replicate it in a 3D modeling program and 3D print it. But yeah, just nice, nice exercise in geometry.

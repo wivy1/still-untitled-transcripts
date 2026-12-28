@@ -347,7 +347,7 @@ but it wasn't a fish cheek.
 No,
 
 [00:10:15] Will:  
-what if none of you were getting fish cheeks, and they were just eating the fish cheeks?
+What if none of you were getting fish cheeks, and they were just eating the fish cheeks?
 
 [00:10:18] Norm:  
 And then it wasn't until four or five years old; there are only two cheeks.
@@ -653,7 +653,7 @@ And you called it excellence. And in his TED talk, he talks about the exact same
 Right,
 
 [00:19:43] Norm:  
-they're exactly the same thing because he talks about how he climbed before he did El Cap, years before he did Half Dome, and he wasn't satisfied with that because he felt like he got lucky with one of the holds. It wasn't a mastering of it, and so he actually didn't do free soloing. He said for over a year after that because he didn't want to then fall into the trap of relying on getting lucky.
+They're exactly the same thing because he talks about how he climbed before he did El Cap, years before he did Half Dome, and he wasn't satisfied with that because he felt like he got lucky with one of the holds. It wasn't a mastering of it, and so he actually didn't do free soloing. He said for over a year after that because he didn't want to then fall into the trap of relying on getting lucky.
 
 [00:20:06] Will:  
 Right.
@@ -974,7 +974,7 @@ Go watch the Sting, man.
 Yeah,
 
 [00:29:49] Will:  
-it's a it's it was a fast '70s movie too.
+It's a it's it was a fast '70s movie too.
 
 [00:29:53] Unknown (Adam or Norm):  
 Right, right, right.
@@ -1310,7 +1310,7 @@ She doesn't care.
 Exactly,
 
 [00:35:33] Will:  
-she was fine.
+She was fine.
 
 [00:35:34] Adam:  
 Well, happy New Year!

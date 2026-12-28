@@ -44,7 +44,7 @@ Oh, you've said too much already.
 Yeah,
 
 [00:00:39] Norm:  
-they're so good out there. You guys are so good at guessing.
+They're so good out there. You guys are so good at guessing.
 
 [00:00:43] Will:  
 Look, Madagascar Five is coming out.
@@ -1133,7 +1133,7 @@ about an hour long. Nine of them.
 They feel each one feels like a movie almost. Like not in the not in that there's like. Opening enclosure of plotting and the storyline.
 
 [00:31:52] Adam:  
-but it's super cinematic.
+But it's super cinematic.
 
 [00:31:53] Will:  
 It's gorgeous.
@@ -1307,7 +1307,7 @@ And it was like you start at like nine o'clock in the morning, you hit the ferry
 Yeah,
 
 [00:36:16] Will:  
-it's a really really walkable city. Get the you can get your Clipper card so you can ride BART and the Muni, and the cable cars and the streetcars and the whole thing and yeah, bring your walking shoes.
+It's a really really walkable city. Get the you can get your Clipper card so you can ride BART and the Muni, and the cable cars and the streetcars and the whole thing and yeah, bring your walking shoes.
 
 [00:36:31] Adam:  
 I think that when we do this episode, let's do some of our memories of doing those things.

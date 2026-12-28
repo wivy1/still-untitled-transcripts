@@ -680,7 +680,7 @@ In Puerto Rico, doing the rehearsals with the main cast, so that Lin could helic
 Yeah,
 
 [00:14:39] Adam:  
-and that guy whose name escapes me right now, and I'm really sorry about that. He was basically it was a phenomenal cast. I thought it was super super tight because I saw the previous San Francisco show, which was great, but I felt that the Puerto Rican cast was way tighter with each other.
+And that guy whose name escapes me right now, and I'm really sorry about that. He was basically it was a phenomenal cast. I thought it was super super tight because I saw the previous San Francisco show, which was great, but I felt that the Puerto Rican cast was way tighter with each other.
 
 [00:14:55] Norm:  
 We are Broadway nerds for this show.
@@ -773,7 +773,7 @@ You don't know if you're supposed to laugh, but you laugh.
 Yeah,
 
 [00:17:46] Will:  
-it's an uncomfortable titter from the audience.
+It's an uncomfortable titter from the audience.
 
 [00:17:50] Adam:  
 I got to we got to go backstage when we saw it so I got to hold King George's crown,
@@ -869,7 +869,7 @@ It's super stressful.
 Yeah,
 
 [00:20:30] Adam:  
-it's super stressful all the way through. It is a almost a fever dream. The movie takes place over like three days as you're watching a New York diamond merchant's life kind of falling apart. There's tons of non actors in the movie who you don't realize are non actors. Several of the main characters have never been on camera before. Eric Bogosian plays the villain. He's terrifying.
+It's super stressful all the way through. It is a almost a fever dream. The movie takes place over like three days as you're watching a New York diamond merchant's life kind of falling apart. There's tons of non actors in the movie who you don't realize are non actors. Several of the main characters have never been on camera before. Eric Bogosian plays the villain. He's terrifying.
 
 [00:20:55] Norm:  
 And the premise is that he works in like New York diamond trade,
@@ -1601,7 +1601,7 @@ Thelma Louise is later than that.
 Yeah,
 
 [00:39:38] Will:  
-this was when I was in high school.
+This was when I was in high school.
 
 [00:39:39] Adam:  
 Right, so Luke Perry's right there in there.

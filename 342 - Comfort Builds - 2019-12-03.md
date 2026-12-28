@@ -170,7 +170,7 @@ But for some reason, they're not; they're too evenly spaced. So when you spiral 
 Yeah,
 
 [00:04:34] Norm:  
-you want it to be broken up.
+You want it to be broken up.
 
 [00:04:36] Jen Schachter:  
 Yeah.
@@ -1115,7 +1115,7 @@ while thinking about the problems I don't. So the chips sit on the thing. Okay, 
 Yeah,
 
 [00:44:18] Adam:  
-we'll do a show and tell this week. I promise.
+We'll do a show and tell this week. I promise.
 
 [00:44:20] Norm:  
 Yeah, yeah, you'll see that soon on the site. I also feel like this project was the low hanging fruit in a list of projects since you had not, you wanted to not tackle the other project.

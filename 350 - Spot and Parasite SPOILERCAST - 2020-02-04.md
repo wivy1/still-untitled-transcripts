@@ -164,7 +164,7 @@ Wait, what?
 Yep,
 
 [00:03:47] Will:  
-they're making a fourth Matrix.
+They're making a fourth Matrix.
 
 [00:03:48] Adam:  
 They're making the Wachowskis are making the fourth Matrix right now.
@@ -962,7 +962,7 @@ The birthday boy.
 Yeah,
 
 [00:26:50] Adam:  
-he's about the most unsullied character in the entire.
+He's about the most unsullied character in the entire.
 
 [00:26:53] Will:  
 I would say the two Park kids are the victims of this whole thing.

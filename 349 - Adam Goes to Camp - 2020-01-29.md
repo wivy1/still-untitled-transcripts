@@ -74,7 +74,7 @@ Right.
 Yes,
 
 [00:01:17] Adam:  
-it's exactly that. So, Will and I just got back from ORD Camp in Chicago. Do you want to? You can give the elevator pitch for ORD Camp.
+It's exactly that. So, Will and I just got back from ORD Camp in Chicago. Do you want to? You can give the elevator pitch for ORD Camp.
 
 [00:01:25] Will:  
 We have talked about it in the past, but it is an unconference, which means that the curators the hosts pick an interesting group of people. Some people have been there many times, like me. I'm hashtag blessed. Some people who are brand new, like you, and they put you together and they explain the ground rules of the event. And then at the end of that opening session, they give everybody these big, like three by five Post-it cards and some Sharpies, and you write something that either you'd like to teach, that you'd like to talk about, or that you think you would like to learn. And you smack them up on this big board that has a list of all the. It has a grid of all the rooms and all the times, and Then it kind of organizes itself from there. Like you put dots on, but the dots are really just to help get the big talks in the big rooms and the small talks in the small rooms.
@@ -125,7 +125,7 @@ That was the most people I've ever seen. I've, I think I've made it to seven eve
 Yeah,
 
 [00:03:01] Will:  
-and that's the most people I've ever seen.
+And that's the most people I've ever seen.
 
 [00:03:02] Adam:  
 It was, I mean, just.
@@ -554,7 +554,7 @@ He was wearing a quilted shirt underneath the chainmail to prevent that from rub
 Yeah,
 
 [00:16:58] Will:  
-you get really dirty because he had spent time polishing it.
+You get really dirty because he had spent time polishing it.
 
 [00:17:00] Norm:  
 Gambeson,
@@ -995,7 +995,7 @@ and like that's how I ended up. The Bobak was at the Spam Musubi thing.
 Yeah,
 
 [00:29:56] Will:  
-and I was like, I'm going to talk to Bobak, and then I was like, oh, yeah, this also seems useful.
+And I was like, I'm going to talk to Bobak, and then I was like, oh, yeah, this also seems useful.
 
 [00:30:00] Adam:  
 Oh, I also love. I did this twice at the conference. Was finding out that one person I knew didn't. Hadn't yet met another person I knew,

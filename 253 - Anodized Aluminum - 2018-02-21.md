@@ -29,10 +29,10 @@ I'm doing.
 I'm cold.
 
 [00:00:45] Adam:  
-I’m cold as hell. You
+I’m cold as hell.
 
 [00:00:46] Will:  
-guys are wearing t-shirts. You're maniacs. I have a look. I have a. I have a. I have a warm cap in my jacket pocket.
+You guys are wearing t-shirts. You're maniacs. I have a look. I have a. I have a. I have a warm cap in my jacket pocket.
 
 [00:00:54] Norm:  
 We can’t talk about the cold.

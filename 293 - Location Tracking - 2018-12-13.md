@@ -212,10 +212,10 @@ Right. No, seriously.
 And um and yeah, so I'll be interested to see. The clothes were really like cheap. Like you can go to there’s plenty of tailors here I could go to and get custom stuff made, or I could go to Taylor Stitch or any number of other places. And yeah, well, I mean, we'll see. I'm interested to see what a $50 white button down that's custom made for me looks like.
 
 [00:06:34] Adam:  
-I was in Mexico City earlier this year, and one of the things I noticed is that many more people in Mexico wear fitted clothing. You can just see, you can tell the difference, and it's very much the same as like in London and in Europe. You see the same thing. We Americans are very much an off the rack culture, and I really appreciate stuff that's been fitted. And
+I was in Mexico City earlier this year, and one of the things I noticed is that many more people in Mexico wear fitted clothing. You can just see, you can tell the difference, and it's very much the same as like in London and in Europe. You see the same thing. We Americans are very much an off the rack culture, and I really appreciate stuff that's been fitted.
 
 [00:06:58] Norm:  
-it's Often much less expensive than you think.
+And it's Often much less expensive than you think.
 
 [00:07:01] Adam:  
 No, and my son found this out. I gave him an old jacket a few years ago, and he was like, " It's too big for me." And I said, " Take it and get it tailored." And he's like, " I can't afford that." I'm like, " It's like $15 to get a jacket taken in,

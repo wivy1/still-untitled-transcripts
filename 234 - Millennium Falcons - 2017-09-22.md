@@ -284,10 +284,10 @@ You felt it important to say that we had at least briefly a world's record for s
 I think so.
 
 [00:11:58] Adam:  
-and I think that you saying that might have been what had engendered some of the nasty tweets about the fact that it took us a total of 12 hours
+and I think that you saying that might have been what had engendered some of the nasty tweets about the fact that it took us a total of 12 hours to do.
 
 [00:12:04] Norm:  
-to do, and that it was too long.
+And that it was too long?
 
 [00:12:04] Adam:  
 Yeah.

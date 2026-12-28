@@ -536,7 +536,7 @@ Mr. and Mrs. Smith.
 Yeah,
 
 [00:16:04] Adam:  
-how did that go?
+How did that go?
 
 [00:16:04] Will:  
 It's not a great idea.
@@ -617,7 +617,7 @@ and they have a good foundation.
 Yeah,
 
 [00:19:46] Norm:  
-they chose the right people.
+They chose the right people.
 
 [00:19:47] Adam:  
 You get when you like when I talk about it, just for people who might not like think about this like this. But when I say a dynamic in a relationship, I mean you and I might have had a fight eight years ago about a thing, and both of us took something from that fight that. Stuck with us, and it colors the way in which we talk around that issue forever after, and it becomes difficult to even approach the issue because there's so much of this feedback loop happening.
@@ -791,7 +791,7 @@ Did you see him at Silicon Valley?
 No,
 
 [00:24:37] Will:  
-he was there apparently.
+He was there apparently.
 
 [00:24:38] Norm:  
 No, he wasn't.
@@ -959,7 +959,7 @@ Yeah, it's what was so refreshing about Fleabag.
 Yeah,
 
 [00:28:33] Will:  
-it's like there was no no extra flesh on those.
+It's like there was no no extra flesh on those.
 
 [00:28:37] Adam:  
 What do they call those bottle episodes? Not a bottle episode in the bunch.
@@ -1559,7 +1559,7 @@ he's good.
 Yeah,
 
 [00:43:24] Will:  
-they're clean. They're lightweight.
+They're clean. They're lightweight.
 
 [00:43:25] Norm:  
 Produced by Amazon. Can email, reach out directly.

@@ -452,7 +452,7 @@ Got it.
 And that's. I mean, that goes back to the beginning. It's the decreasing the amount of friction and the threshold to getting something started and breaking that seal, the dam of getting something started. That's I think across the country and the world, people are staying at home who are finding it difficult to feel motivated. Like the recommendation is just try and do it, and it's the same for you know all the tips we give to every any maker who's asked questions for the past eight years, right? Like the hardest thing to do is get started, and it's magnified now.
 
 [00:29:20] Will:  
-and it's it's okay. Like it's okay to stop paying attention to the big bad thing that's happening and focus on your thing, no matter how small or trivial it seems in comparison.
+And it's it's okay. Like it's okay to stop paying attention to the big bad thing that's happening and focus on your thing, no matter how small or trivial it seems in comparison.
 
 [00:29:30] Adam:  
 It's not just okay. It's not just okay. It's really necessary to do what you can to lower your stress level. Elevated stress levels mean lowered immune systems, weakened immune systems. That's a straight up, that's straight up direct relationship. Making sure we're getting enough sleep, which is still really hard for me. I'm still having probably three three nights of insomnia per week.

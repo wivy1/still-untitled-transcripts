@@ -527,10 +527,10 @@ because they would have seen a video, a photo of your cracked lens six months ag
 Yes, the photo absolutely. The only documentation happened with a photo of the cracked lens and of the storytelling that you did.
 
 [00:15:22] Adam:  
-And So vivid was my storytelling, so evocative,
+And So vivid was my storytelling, so evocative, so colorful.
 
 [00:15:26] Norm:  
-so colorful. I talked to Will yesterday, and he was he's convinced that he was in the room with you when you used the bandsaw, and I do not believe he was.
+I talked to Will yesterday, and he was he's convinced that he was in the room with you when you used the bandsaw, and I do not believe he was.
 
 [00:15:34] Adam:  
 I don't think anyone was.
@@ -692,10 +692,10 @@ But it is. It is a movie that both Norm and I have watched in its entirety recen
 Where do you watch this movie now? It's not in the theaters.
 
 [00:20:08] Norm:  
-No, no, I
+No, no.
 
 [00:20:09] Adam:  
-watched it in a hotel in England.
+I watched it in a hotel in England.
 
 [00:20:09] Jeremy:  
 Okay.
@@ -749,10 +749,10 @@ It's not an American film. It's a Chinese film with American. So what's been goi
 It's an interesting take on that exchange, that cultural exchange, because the way we typically think of it is that there's an American film made in the Hollywood studio system that maybe has some foreign investment, and for that movie to be successful overseas, then they put in a token character, and that's it happens so often. Token casting.
 
 [00:22:55] Adam:  
-There's a theory online that I've read that the length of the scenes in * The Martian* about the Chinese help with getting help to Matt Damon had to do with Chinese money for the Martian film. It
+There's a theory online that I've read that the length of the scenes in * The Martian* about the Chinese help with getting help to Matt Damon had to do with Chinese money for the Martian film.
 
 [00:23:09] Norm:  
-portrayed the country in a very national good light.
+It portrayed the country in a very national good light.
 
 [00:23:13] Adam:  
 There's also cases in which American films are edited differently with extra storylines added for release in China.

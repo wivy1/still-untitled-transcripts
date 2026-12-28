@@ -1025,10 +1025,10 @@ all you could lose. I mean, on a good day, those guys will shoot two or maybe th
 Right, right, right. Yeah, no,
 
 [00:27:02] Will:  
-and I mean that's it's like a really fast day. That's
+and I mean that's it's like a really fast day. That's bonkers.
 
 [00:27:06] Adam:  
-bonkers. But suffice to say. Laika, for your next movie, I'll watch all the behind the scenes footage you can throw at me.
+But suffice to say. Laika, for your next movie, I'll watch all the behind the scenes footage you can throw at me.
 
 [00:27:15] Norm:  
 Yeah,

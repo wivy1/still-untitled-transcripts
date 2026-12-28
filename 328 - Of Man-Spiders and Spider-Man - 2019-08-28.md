@@ -479,7 +479,7 @@ That’s awful.
 Yeah,
 
 [00:10:22] Adam:  
-that's absolutely that's the best.
+That's absolutely that's the best.
 
 [00:10:23] Will:  
 Really good.
@@ -569,7 +569,7 @@ I loved. I loved watching Jake Gyllenhaal and realizing and knowing that he insi
 Yeah,
 
 [00:11:45] Adam:  
-they offered him a digital costume.
+They offered him a digital costume.
 
 [00:11:47] Will:  
 Oh,
@@ -950,7 +950,7 @@ It's incredible.
 Yeah,
 
 [00:23:19] Adam:  
-it's a really it's an amazing convention, and I found it really thrilling. I was like, oh my god, I got to get a pair of those sunglasses.
+It's a really it's an amazing convention, and I found it really thrilling. I was like, oh my god, I got to get a pair of those sunglasses.
 
 [00:23:26] Will:  
 Yeah, I figured you were already working on it.
@@ -1133,7 +1133,7 @@ Yeah, and you can tell when he talks about it on interviews and when he does a c
 Yes,
 
 [00:28:39] Norm:  
-he doesn't need to be an architect. He doesn't need to be you know directing Iron Man.
+He doesn't need to be an architect. He doesn't need to be you know directing Iron Man.
 
 [00:28:51] Adam:  
 Well, I think that Favreau is never, ever, at all removed from being a fan.
@@ -1370,7 +1370,7 @@ We've had a couple of people that have their own doors in progress, but no, I ha
 Okay,
 
 [00:35:09] Adam:  
-and I'm curious.
+And I'm curious.
 
 [00:35:18] Will:  
 You should send them in if you're working on that.

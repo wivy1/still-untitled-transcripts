@@ -1574,10 +1574,10 @@ And the director told me that when Jon Hamm and Elisabeth Moss are in a room, ju
 And that that whole episode is just putting them in the room.
 
 [00:35:44] Will:  
-It's a capsule episode again. It's like it's and it's the essence of what that show is: is this relationship between these two people? And
+It's a capsule episode again. It's like it's and it's the essence of what that show is: is this relationship between these two people?
 
 [00:35:51] Adam:  
-the two of them are so amazing. I mean, the two of them are so incredible, and also getting to watch there is like three different scenes throughout the series between Don and Joan, like the two alpha sharks just talking to each other, and it's just. But that that episode of Suitcases,
+And the two of them are so amazing. I mean, the two of them are so incredible, and also getting to watch there is like three different scenes throughout the series between Don and Joan, like the two alpha sharks just talking to each other, and it's just. But that that episode of Suitcases,
 
 [00:36:11] Will:  
 the episode when she's negotiating the transaction with was it the car dealer when he's like don't when he tells her not to sleep with the car dealer, and he she already has. That's
@@ -1655,10 +1655,10 @@ Yeah, I know J. J. Abrams.
 It's such a crazy solid pilot.
 
 [00:37:22] Will:  
-It's the. I only watched the first season of Lost, and then I was like, nope. Oh, which makes me - I know a bad person. You
+It's the. I only watched the first season of Lost, and then I was like, nope. Oh, which makes me - I know a bad person.
 
 [00:37:29] Adam:  
-have a lot to look forward to.
+You have a lot to look forward to.
 
 [00:37:30] Will:  
 No, I am probably okay.
@@ -1691,10 +1691,10 @@ Topher Grace
 did both Star Wars and just recently The Hobbit
 
 [00:37:56] Will:  
-and The Matrix too, right? He did the back two Matrix movies and Oh, did he really? Are
+and The Matrix too, right? He did the back two Matrix movies and-
 
 [00:38:01] Adam:  
-they watchable when you do that?
+Oh, did he really? Are they watchable when you do that?
 
 [00:38:02] Will:  
 I don't know, but like, yeah, I would watch a fan edit of like the 20 episodes of Lost that I need to see. Anyway,

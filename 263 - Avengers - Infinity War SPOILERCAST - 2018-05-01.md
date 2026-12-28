@@ -530,10 +530,10 @@ the 18th Marvel movie after 10 years
 since Iron Man
 
 [00:16:05] Will:  
-since either Iron Man or
+since either Iron Man or Hulk.
 
 [00:16:06] Norm:  
-Hulk and they technically count Incredible Hulk which was Universal Studios. That was the one with Edward Norton. That's the same Hulk.
+And they technically count Incredible Hulk which was Universal Studios. That was the one with Edward Norton. That's the same Hulk.
 
 [00:16:12] Unknown speaker:  
 They count that?

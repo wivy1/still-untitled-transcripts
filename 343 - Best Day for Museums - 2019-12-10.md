@@ -464,7 +464,7 @@ and the lodge on the lake is literally called the Lodge on the Lake, and it's in
 Okay,
 
 [00:10:39] Adam:  
-so they did all those big exteriors over there.
+So they did all those big exteriors over there.
 
 [00:10:42] Will:  
 Okay,
@@ -1250,7 +1250,7 @@ with more television discussion.
 Yes,
 
 [00:29:28] Will:  
-what's up on the site this week?
+What's up on the site this week?
 
 [00:29:29] Unknown speaker:  
 Uh,

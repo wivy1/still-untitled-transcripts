@@ -128,7 +128,7 @@ dude.
 Yeah,
 
 [00:02:48] Adam:  
-that was a really really fun.
+That was a really really fun.
 
 [00:02:50] Will:  
 Did you get to go?
@@ -392,7 +392,7 @@ And so that's me at 14 seeing that room.
 Yeah,
 
 [00:09:41] Adam:  
-and we reached out to the Met because they have an exhibit that is going up this week called The Last Knight, and it is a glimpse into the history of the art and artifice and craftsmanship of armor through the lens of Emperor Maximilian, the last Holy Roman Emperor, who was also I think the last Emperor to go to battle on foot in armor.
+And we reached out to the Met because they have an exhibit that is going up this week called The Last Knight, and it is a glimpse into the history of the art and artifice and craftsmanship of armor through the lens of Emperor Maximilian, the last Holy Roman Emperor, who was also I think the last Emperor to go to battle on foot in armor.
 
 [00:10:08] Will:  
 Is Holy Roman what became Austrian Hungary?
@@ -845,7 +845,7 @@ That's so rad!
 Yeah,
 
 [00:22:22] Will:  
-that's so good.
+That's so good.
 
 [00:22:22] Norm:  
 And then we hit Comic Con, and you did two Incognitos.
@@ -926,7 +926,7 @@ Someone guessed it within 10 minutes. Oh well, that could be mouth mechanics for
 Wow,
 
 [00:24:17] Adam:  
-you can't hide a thing from these people.
+You can't hide a thing from these people.
 
 [00:24:20] Will:  
 They Sherlock Holmesed it.
@@ -983,7 +983,7 @@ the food that that Jen and Mel made is like the costume's great. It's amazing. I
 Yeah,
 
 [00:25:34] Will:  
-it's so good.
+It's so good.
 
 [00:25:35] Adam:  
 It's. I basically showed them. I had sent them to purchase some foam from a mattress supplier, and the mattress supplier said, " Well, you don't need to purchase it. You could just pull all this open cell foam out of our dumpster that we don't need." So they came back with like a car full of foam, and I showed them how to cut open cell urethane foam on a band saw and shape it on a belt sander and do final shaping. And I like unleashed. I unleashed a new version of Mel and Jen because like I just said make a couple things each, and they made me like a dozen objects: birthday cake, fish with one eye and human teeth, terrifying nightmare fuel. It was beautiful.
@@ -1025,7 +1025,7 @@ Not huggable at all.
 No,
 
 [00:27:03] Adam:  
-it was. So, you get all the way inside a build like this, and you don't have a real clear idea of what its affect is going to be. And I walk out of our New York Comic Con. Is great about giving us a room for our base of operations.
+It was. So, you get all the way inside a build like this, and you don't have a real clear idea of what its affect is going to be. And I walk out of our New York Comic Con. Is great about giving us a room for our base of operations.
 
 [00:27:18] Will:  
 That's wonderful.
@@ -1040,7 +1040,7 @@ That sound and then clapping gasp and then cheers.
 Yeah,
 
 [00:28:04] Will:  
-it was so good.
+It was so good.
 
 [00:28:05] Adam:  
 Really, really cool. The crushed velvet for the inside of the mouth lent that specular wet look that was really cool. The crushed velvet on the outside, which was slightly brown, made it really look kind of oily in a way that felt terrific. And honestly. If I was going to make this film, this costume for a live action film, there are a bunch of small things I might alter in terms of its internal structure. I might give it more of an internal structure that undulated or moved, but I could not be happier with the effect of this.
@@ -1133,7 +1133,7 @@ No, we stayed in New Jersey.
 Oh,
 
 [00:30:49] Norm:  
-we stayed in Weehawken. Yeah, our team.
+We stayed in Weehawken. Yeah, our team.
 
 [00:30:51] Will:  
 They have food there too.

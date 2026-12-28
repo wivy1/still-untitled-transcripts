@@ -1229,7 +1229,7 @@ I know.
 Yeah,
 
 [00:28:28] Will:  
-he had a good run.
+He had a good run.
 
 [00:28:29] Norm:  
 Lin-Manuel was cameoed at the end.

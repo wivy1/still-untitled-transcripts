@@ -38,7 +38,7 @@ When this goes up next Tuesday.
 Yes,
 
 [00:00:34] Adam:  
-we are on our way to D.C. to, in the largest schema, participate in the week of incredible celebrations, celebrating and commemorating the 50th anniversary of the Apollo 11 moon landing, an incredible human achievement, and I feel like it's sorely needed right now.
+We are on our way to D.C. to, in the largest schema, participate in the week of incredible celebrations, celebrating and commemorating the 50th anniversary of the Apollo 11 moon landing, an incredible human achievement, and I feel like it's sorely needed right now.
 
 [00:00:55] Jen Schachter:  
 Yeah, it's sort of a celebration of what we can do when we really put our minds to something good.
@@ -47,7 +47,7 @@ Yeah, it's sort of a celebration of what we can do when we really put our minds 
 Indeed,
 
 [00:01:02] Norm:  
-and it's across the scientific community, across the museum community. There are science museums, art museums, institutions all over the country doing their own thing to celebrate the occasion. And you guys are working with probably one of the most prestigious museums, the Smithsonian National Air and Space Museum.
+And it's across the scientific community, across the museum community. There are science museums, art museums, institutions all over the country doing their own thing to celebrate the occasion. And you guys are working with probably one of the most prestigious museums, the Smithsonian National Air and Space Museum.
 
 [00:01:22] Adam:  
 I've heard of it.

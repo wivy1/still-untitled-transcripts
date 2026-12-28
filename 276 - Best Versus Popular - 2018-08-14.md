@@ -101,7 +101,7 @@ I found the types the specific the specificity of the questions they ask from th
 and amazing.
 
 [00:03:05] Adam:  
-Really nifty like oh this is. Even deeper than I thought it would be.
+Really nifty like oh, this is even deeper than I thought it would be.
 
 [00:03:05] Will:  
 Yeah, that's their job.
@@ -1478,10 +1478,10 @@ This is the fundamental problem with the Academy's categorize the Academy's new 
 Mm-hmm.
 
 [00:33:40] Norm:  
-Right? Is that if they're gonna pick if the category is for popular film, then they have to pick the one within that criteria
+Right? Is that if they're gonna pick if the category is for popular film, then they have to pick the one within that criteria that it was selected.
 
 [00:33:55] Adam:  
-that it was selected. Which is the rating system that takes the fan ratings?
+Which is the rating system that takes the fan ratings?
 
 [00:34:00] Norm:  
 Both Metacritic and Rotten Tomatoes have a fan rating section.

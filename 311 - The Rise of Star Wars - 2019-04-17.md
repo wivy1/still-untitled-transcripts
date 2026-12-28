@@ -17,7 +17,7 @@ And I'm Jeremy.
 Wow,
 
 [00:00:43] Will:  
-it's pretty sweaty in there.
+It's pretty sweaty in there.
 
 [00:00:45] Norm:  
 If you're watching the video, actually, if you're just listening to the audio, you realize Adam is not here this week because he is not even in the state. I can say
@@ -170,7 +170,7 @@ They're flat, so he's probably a grass eater.
 Ah,
 
 [00:03:53] Jeremy:  
-are the people of Monsterpalooza excited about the new Godzilla movie?
+Are the people of Monsterpalooza excited about the new Godzilla movie?
 
 [00:03:58] Norm:  
 I think that was not promoted there.
@@ -221,7 +221,7 @@ It's a Godzilla ass Godzilla.
 Heck yeah.
 
 [00:04:40] Norm:  
-and you know from the trailers they're going full full monsters.
+And you know from the trailers they're going full full monsters.
 
 [00:04:45] Will:  
 Is there a cosplay scene at Monsterpalooza, Norm?
@@ -563,7 +563,7 @@ This Christmas.
 Okay,
 
 [00:10:58] Norm:  
-that's right. But of course, the movie has been a little bit. The production for this movie has been a little different than the past ones because they had a director, Colin Trevorrow, and then they decided to not go with him, and so they went back to JJ Abrams, who came on board under the condition that he would to co-write the script.
+That's right. But of course, the movie has been a little bit. The production for this movie has been a little different than the past ones because they had a director, Colin Trevorrow, and then they decided to not go with him, and so they went back to JJ Abrams, who came on board under the condition that he would to co-write the script.
 
 [00:11:17] Jeremy:  
 Start from scratch.
@@ -860,7 +860,7 @@ It's a wasteland.
 Ah,
 
 [00:16:28] Will:  
-so it's not technically a desert planet.
+So it's not technically a desert planet.
 
 [00:16:30] Norm:  
 So this did look more like a desert than it did a wasteland. So wherever it is, a tie interceptor, which is good. It's not Kylo Ren’s striker, TIE striker.
@@ -911,7 +911,7 @@ Yeah, so a lot of people speculated like this could be. I don't think it's a fin
 Yeah,
 
 [00:17:32] Norm:  
-it could be a training sequence.
+It could be a training sequence.
 
 [00:17:35] Will:  
 Mm-hmm. Oh no, that you don't
@@ -1817,7 +1817,7 @@ It looks. I mean, it looks. Respawn makes really gorgeous moving games.
 Yeah,
 
 [00:34:50] Will:  
-and I'm excited to see what they do with Jedi.
+And I'm excited to see what they do with Jedi.
 
 [00:34:52] Jeremy:  
 Me too. It looks good. Is it first person or third? Third. It's going to be third.
@@ -2270,7 +2270,7 @@ and then they were like, " Okay, what what do the Avengers do? Thanos. Okay, gre
 Yeah,
 
 [00:45:16] Will:  
-and we'll see.
+And we'll see.
 
 [00:45:16] Jeremy:  
 Galaxy's Edge is a big part of their Star Wars universe.

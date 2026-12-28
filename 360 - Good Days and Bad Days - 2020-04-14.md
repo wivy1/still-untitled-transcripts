@@ -710,7 +710,7 @@ I literally I think I just watched that movie about four weeks or three weeks ag
 Yeah,
 
 [00:32:16] Adam:  
-that's one of my go to like safe spaces.
+That's one of my go to like safe spaces.
 
 [00:32:19] Will:  
 Yeah, that and Ragnarok.

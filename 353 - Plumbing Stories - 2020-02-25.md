@@ -884,7 +884,7 @@ your success with those people that you call.
 Yeah,
 
 [00:19:26] Adam:  
-and it's all about having the right parts.
+And it's all about having the right parts.
 
 [00:19:28] Unknown speaker (Will or Norm):  
 Yes,
@@ -1049,7 +1049,7 @@ Oh my god! I mean, it was like so. I am using one of those slop mop buckets.
 Yeah,
 
 [00:24:28] Adam:  
-and I think we went through 40 to pick up all the water.
+And I think we went through 40 to pick up all the water.
 
 [00:24:31] Will:  
 2,000 square feet of two inches of water - that is an unbelievable amount of water.

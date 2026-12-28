@@ -245,10 +245,10 @@ two versions.
 Black Mirror did two seasons. It's all run by the same person, and it's British based. So they did two seasons in the UK. I believe it was like three movie length episodes per season, and then as they do with the UK shows, they did a holiday special, which is like a three part story. But as they typically, they all tied together at some point.
 
 [00:07:36] Adam:  
-They did, and so and
+They did, and so-
 
 [00:07:38] Norm:  
-then they did an American Netflix release.
+And then they did an American Netflix release.
 
 [00:07:39] Ryan:  
 Okay, because I remember the original.

@@ -674,7 +674,7 @@ Yeah, I love like these random things, things that like are embedded and associa
 Wow,
 
 [00:33:06] Adam:  
-amazing!
+Amazing!
 
 [00:33:06] Kayte:  
 That's pretty impressive.

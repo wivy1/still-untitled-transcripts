@@ -53,7 +53,7 @@ really. Because they started really at exactly five p.m.
 Okay,
 
 [00:01:18] Adam:  
-so I should have showed up at like 4:45. But I'm always terrified of being early. I'm almost as terrified of being early as I am of being late.
+So I should have showed up at like 4:45. But I'm always terrified of being early. I'm almost as terrified of being early as I am of being late.
 
 [00:01:24] Will:  
 Yeah, you bring it, you brought your WASP business.
@@ -155,7 +155,7 @@ So you don't have a backyard, right?
 No,
 
 [00:03:22] Will:  
-you have like a little deck, or you can go up on the roof, which seems ill advised.
+You have like a little deck, or you can go up on the roof, which seems ill advised.
 
 [00:03:25] Adam:  
 That's not that seems very ill advised.
@@ -851,7 +851,7 @@ Oh, really?
 Yeah,
 
 [00:25:12] Adam:  
-it actually says that?
+It actually says that?
 
 [00:25:13] Will:  
 Well, they don't put it on the video; it's only on the descriptions. So, like for example, Peter Pan, racist as hell, really, really bad.

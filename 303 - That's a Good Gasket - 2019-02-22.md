@@ -56,7 +56,7 @@ Oh, I thought you were going to say casual.
 No,
 
 [00:01:17] Kishore:  
-it actually is too good at what it does. It like keeps stuff too hot. It's like six hours later, it's like still burning hot.
+It actually is too good at what it does. It like keeps stuff too hot. It's like six hours later, it's like still burning hot.
 
 [00:01:25] Will:  
 Nice. So the secret is to not preheat that. Like you make a pour over coffee or something, you preheat the mug.
@@ -323,7 +323,7 @@ You can just put a cup of water in there and be fine.
 Okay,
 
 [00:07:36] Kishore:  
-but it ruined it. It kind of dulls the effect. I mean, we should talk about this. So if you've never done this experiment, do try this at home.
+But it ruined it. It kind of dulls the effect. I mean, we should talk about this. So if you've never done this experiment, do try this at home.
 
 [00:07:44] Adam:  
 Look, microwaves are exceedingly inexpensive. Right, you can buy a $70 microwave
@@ -671,7 +671,7 @@ Commensurate with this, as a slight tangent. Have you seen the College Humor Gro
 No,
 
 [00:20:26] Adam:  
-it's worth seeing.
+It's worth seeing.
 
 [00:20:29] Kishore:  
 Does it have Stephen Tobolowsky in it? Because I am in.

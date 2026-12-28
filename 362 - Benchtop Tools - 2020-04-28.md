@@ -221,7 +221,7 @@ Interesting.
 Yeah,
 
 [00:09:12] Adam:  
-it sounds like it looks beautiful.
+It sounds like it looks beautiful.
 
 [00:09:13] Will:  
 It was lovely. I have a picture. I'll send it over, and when we're done.

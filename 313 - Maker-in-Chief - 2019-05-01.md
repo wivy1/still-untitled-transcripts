@@ -737,7 +737,7 @@ We do a kind of an exquisite corpse.
 Yeah,
 
 [00:28:11] Steph:  
-that'd be like a remote build.
+That'd be like a remote build.
 
 [00:28:13] Will:  
 Yeah, exactly.

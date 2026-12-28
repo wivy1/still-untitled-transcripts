@@ -338,7 +338,7 @@ doesn't have to be a makeup or a creature.
 No,
 
 [00:25:43] Richard Taylor:  
-and we have found, with reference to your comments on the items that you were saying had detail beyond detail, our most Extraordinary person that does beading here, extremely complex beading, would never have thought to bring me initially a piece of beading, never thinking that it would connect the dots to a job. But that person's hand skills are beyond anything you could almost imagine, and therefore beneficial.
+And we have found, with reference to your comments on the items that you were saying had detail beyond detail, our most Extraordinary person that does beading here, extremely complex beading, would never have thought to bring me initially a piece of beading, never thinking that it would connect the dots to a job. But that person's hand skills are beyond anything you could almost imagine, and therefore beneficial.
 
 [00:26:17] Adam:  
 Well, so there's an art director at Industrial Light and Magic told me this thing years ago, which I really liked because someone said to me, " Oh, you work at ILM. I have a digital portfolio. Would you ask one of the digital people there what they'd like to see in a portfolio?" And the head of digital said, " They've got to bring in something that I know what it looks like because if you bring me a digital portfolio of stuff you've designed, it's probably great, but I'm not going to hire you right away to design. I'm going to hire you to solve problems for me. If you bring me a digital drawing of a '57 Cadillac and it's perfect, I'll know, and that will tell me that you're useful to me."

@@ -140,10 +140,10 @@ Oh no.
 Yeah, so we'll finish it on Thursday, which is fine. But I like I screwed it up badly, and I
 
 [00:05:51] Will:  
-like Leatherman sleeve badly, or
+like Leatherman sleeve badly, or worse?
 
 [00:05:53] Adam:  
-worse. I had to bend this specific piece of aluminum. And I'd bought a specific piece of aluminum, and in order to make sure, so I'm doing both long, wide arch bends, but I'm also doing hard right angle bends. And this piece fits into - this is a bit of a tease. I'm sorry.
+I had to bend this specific piece of aluminum. And I'd bought a specific piece of aluminum, and in order to make sure, so I'm doing both long, wide arch bends, but I'm also doing hard right angle bends. And this piece fits into - this is a bit of a tease. I'm sorry.
 
 [00:05:53] Norm:  
 That's all right.

@@ -53,10 +53,10 @@ Yeah, I've never been to New York Comic Con, so I'm excited to hear how it is.
 I'm here to tell you that New York Comic Con runs like a Swiss watch of efficiency. I really, I'm so in love with the team that runs New York Comic Con. They are fabulous. So
 
 [00:00:49] Norm:  
-Reed Pop is the organizer, and front of house, back of house. It's a different flavor of convention because it's I think just as many, if not more, people than San Diego. But it doesn't engulf the city. It
+Reed Pop is the organizer, and front of house, back of house. It's a different flavor of convention because it's I think just as many, if not more, people than San Diego. But it doesn't engulf the city.
 
 [00:01:03] Adam:  
-doesn't engulf the city because New York is much bigger, and so if we're on the way on the west side, there's nothing over there.
+It doesn't engulf the city because New York is much bigger, and so if we're on the way on the west side, there's nothing over there.
 
 [00:01:09] Norm:  
 It's subwayable. People travel from all over the five boroughs and pop out, and then at night they vanish, and you can walk literally three blocks and not know you were in a city with a comic con.
@@ -230,10 +230,10 @@ June. Yeah, so it was right, right time for that to like peak.
 Yeah.
 
 [00:05:21] Will:  
-So like New York Comic Con has always been really interesting to me because I assume it's like when we go to Maker Faire here and when we went to Maker Faire in New York, they kind of have it's like going to Canada, right? Everybody speaks the same language, everything's the same. It's the same event. It's
+So like New York Comic Con has always been really interesting to me because I assume it's like when we go to Maker Faire here and when we went to Maker Faire in New York, they kind of have it's like going to Canada, right? Everybody speaks the same language, everything's the same. It's the same event. It's a little twisted, right?
 
 [00:05:34] Adam:  
-a little twisted, right? Yes, exactly right.
+Yes, exactly right.
 
 [00:05:35] Will:  
 They put Canadian bacon instead of normal bacon on their breakfast sandwiches.
@@ -1345,11 +1345,8 @@ It’s got to be his face. It’s not with his wardrobe. Not with that t-shirt.
 [00:38:30] Will:  
 Look, man, he's hanging out in the house. He's lounging around with his robot dog, having a $1,000 whiskey.
 
-[00:38:36] Norm:  
-There are pictures
-
-[00:38:37] Adam:  
-in the making of in the book. The book, which is amazing, and we should talk about that. But the book of the making of Blade Runner shows all these costume ideas for Deckard and hoodies and other costumes, and he shows up in this like t-shirt.
+[00:38:36] Adam:  
+There are pictures in the making of in the book. The book, which is amazing, and we should talk about that. But the book of the making of Blade Runner shows all these costume ideas for Deckard and hoodies and other costumes, and he shows up in this like t-shirt.
 
 [00:38:51] Will:  
 Look, man, I have a Henley. It's comfortable.
@@ -2066,10 +2063,10 @@ a big shout out to Dave Bautista's incredible performance. He's on screen for fi
 When does he realize he's going to fight K? Have you noticed? I think he
 
 [01:02:17] Norm:  
-knows the moment he walks in and sees and then. I think he
+knows the moment he walks in and sees and then.
 
 [01:02:22] Adam:  
-sees that car.
+I think he sees that car.
 
 [01:02:23] Norm:  
 Yeah.
@@ -2180,10 +2177,10 @@ And his lieutenant says, " I can get you out of this building alive, but you've 
 Jeez.
 
 [01:03:42] Adam:  
-to unpack an acting exercise in which you take key words from a scene and repeat words and phrases with your acting partner from a scene until the words become the super abstraction. And it's a very difficult and intense kind of way to workshop your way through a dialogue. And Gosling built that into the baseline test, and I think it's incredibly complex and beautiful because of that extra work. It
+to unpack an acting exercise in which you take key words from a scene and repeat words and phrases with your acting partner from a scene until the words become the super abstraction. And it's a very difficult and intense kind of way to workshop your way through a dialogue. And Gosling built that into the baseline test, and I think it's incredibly complex and beautiful because of that extra work.
 
 [01:04:44] Will:  
-was really discomforting both both times. Yeah,
+It was really discomforting both both times. Yeah,
 
 [01:04:46] Norm:  
 Yeah, and that was discomforting. The music in that one, the screech almost as it's getting to the finale. I

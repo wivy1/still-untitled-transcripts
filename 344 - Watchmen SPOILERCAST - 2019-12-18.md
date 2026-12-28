@@ -182,7 +182,7 @@ Mm-hmm.
 Okay,
 
 [00:03:35] Adam:  
-what was that? Was it someone yelling?
+What was that? Was it someone yelling?
 
 [00:03:37] Will:  
 Somebody's yelling. Yeah, somebody's yelling on the street. Sorry. They basically told the story of him going into interview this person and then sending him over to Caroll Spinney first. And he had taken off the top of Big Bird and was just wearing the legs and was resting. And he said. He said in the big bird voice, " Oh hi, how how are you?" And the reporter just started crying, just burst into tears, right?
@@ -446,7 +446,7 @@ Okay.
 Yeah,
 
 [00:09:15] Will:  
-that sounds good.
+That sounds good.
 
 [00:09:16] Adam:  
 Maybe. Yeah. Maybe the thing for me to maybe we record a well. We'll talk about that. We'll make the
@@ -995,7 +995,7 @@ Which is, I felt that for such a raging narcissist as her, while she shows rage 
 Yeah,
 
 [00:28:47] Adam:  
-but it's real and it's terrifying.
+But it's real and it's terrifying.
 
 [00:28:50] Norm:  
 She was not terrifying.

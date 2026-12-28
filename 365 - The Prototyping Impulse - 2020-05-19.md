@@ -428,7 +428,7 @@ Oh my! I mean, if we notice it through the Dropbox that you populate on such a r
 Yeah,
 
 [00:20:11] Norm:  
-and is that something that you are thinking about more now because of the small scale of these tools that you are making? That these wooden stands they're so beautiful.
+And is that something that you are thinking about more now because of the small scale of these tools that you are making? That these wooden stands they're so beautiful.
 
 [00:20:21] Adam:  
 I am, um, yeah, I am. I am still often leaving it till the end to think about what to put it on, but as you saw with my mini drill press,
@@ -527,7 +527,7 @@ and I mean, I have all those commands in my head from snap, circle, radius, etc.
 Yeah,
 
 [00:28:26] Norm:  
-that's the hardest part of a new digital tool is relearning and remapping the shortcuts, and it's oftentimes it's just like it's painful. It's painful mentally to get to the point. But once you like unlock the rumpelstiltskin of it, of like the three commands you need.
+That's the hardest part of a new digital tool is relearning and remapping the shortcuts, and it's oftentimes it's just like it's painful. It's painful mentally to get to the point. But once you like unlock the rumpelstiltskin of it, of like the three commands you need.
 
 [00:28:44] Adam:  
 Can't Wolfram work on this? Can't I just say, hey, hey,

@@ -674,10 +674,10 @@ All the well,
 It's dehumanizing, but that's the point.
 
 [00:20:40] Adam:  
-Yes, the
+Yes.
 
 [00:20:41] Norm:  
-point is to make them not human,
+The point is to make them not human,
 
 [00:20:43] Will:  
 Right. And it’s very. I find it like the second episode. There's a scene where the two of the two visitors who come in have very different goals. One is there to shoot up some people, or maybe just see what the old west was like,

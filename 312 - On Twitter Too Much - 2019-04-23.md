@@ -65,7 +65,7 @@ Thank you. I haven't been here in a while. I love it. I went to college up in th
 Yeah,
 
 [00:01:40] Michael Green:  
-why are we not here all the time?
+Why are we not here all the time?
 
 [00:01:44] Adam:  
 Now you were asking me why the seat here is so uncomfortable.
@@ -587,7 +587,7 @@ This is a lungfish.
 Yeah,
 
 [00:24:44] Michael Green:  
-it's a new thing that's just like crawling out from the muck and saying, and we probably wouldn't be the first ones to do it if we did it that way, but why not? Because you're you have this new time where not only are people trying things, but you have places like a Netflix where they don't need to recoup their investment by having more episodes. They their whole state of intent is we're just looking for interesting things to make people want to come and spend their money on the subscription service. So, given the right host, that may work. We might find another host says we'd really like it to be series, and we'll go right back to that. But it's a great creative moment where you can just think, we have this story. I have this idea. What does it want to be?
+It's a new thing that's just like crawling out from the muck and saying, and we probably wouldn't be the first ones to do it if we did it that way, but why not? Because you're you have this new time where not only are people trying things, but you have places like a Netflix where they don't need to recoup their investment by having more episodes. They their whole state of intent is we're just looking for interesting things to make people want to come and spend their money on the subscription service. So, given the right host, that may work. We might find another host says we'd really like it to be series, and we'll go right back to that. But it's a great creative moment where you can just think, we have this story. I have this idea. What does it want to be?
 
 [00:25:23] Adam:  
 Yeah,
@@ -779,7 +779,7 @@ Yeah, a character with no speech bubble, nothing.
 Yeah,
 
 [00:31:39] Norm:  
-and that is a moment, and you engage that moment and digest it.
+And that is a moment, and you engage that moment and digest it.
 
 [00:31:44] Adam:  
 That's awesome. I'm curious, is there anything coming up that you're really excited about?

@@ -1235,10 +1235,10 @@ Look,
 my dog is eating ice cubes out of my ice water at night.
 
 [00:30:33] Will:  
-We've had so much like it's so humid. It's unusual here, but it's so humid that like the if you put a glass of ice water out, it's just whatever's underneath it is soaked in like four minutes now. I
+We've had so much like it's so humid. It's unusual here, but it's so humid that like the if you put a glass of ice water out, it's just whatever's underneath it is soaked in like four minutes now.
 
 [00:30:44] Adam:  
-came into the shop on the day after the first heat wave. And some of the we have a bunch of cardboard photos we've used for parties in the past, and I've hung some of them on the wall. One of them bowed to such a large degree it fell off the wall and knocked my like sorting bin of dowels off the wall. I came in to find dowels like everywhere.
+I came into the shop on the day after the first heat wave. And some of the we have a bunch of cardboard photos we've used for parties in the past, and I've hung some of them on the wall. One of them bowed to such a large degree it fell off the wall and knocked my like sorting bin of dowels off the wall. I came in to find dowels like everywhere.
 
 [00:31:02] Will:  
 That's like a Dirk Gently mystery there.

@@ -491,13 +491,7 @@ Oh, radio tubes. Yeah.
 Yeah. Yeah.
 
 [00:14:11] Adam:  
-Yeah. Yeah. Yeah. Yeah. Yeah. But those tubes could not work in the vacuum of space because they needed air
-
-[00:14:33] Will:  
-movement around them
-
-[00:14:34] Adam:  
-to keep them cool. So Sputnik was pressurized with an atmosphere.
+Yeah. Yeah. Yeah. Yeah. Yeah. But those tubes could not work in the vacuum of space because they needed air movement around them to keep them cool. So Sputnik was pressurized with an atmosphere.
 
 [00:14:34] Will:  
 [unclear: So / Is that why / Is that what] it was around?

@@ -386,7 +386,7 @@ And people are really incredible. Like somebody offered to help me with my coat 
 Yeah,
 
 [00:11:54] Will:  
-it's a kinder, gentler place.
+It's a kinder, gentler place.
 
 [00:11:56] Adam:  
 So that was, and it's also. I'm doing a bunch more cons this year of this type, where I'm doing autograph lines and photo lines. So we signed autographs. We, maybe I mean I signed autographs and took pictures with over 700 fans this weekend.
@@ -1094,7 +1094,7 @@ I really enjoyed it. It's really long. It's like two, almost two and a half hour
 Wow,
 
 [00:27:45] Will:  
-it likes itself a lot.
+It likes itself a lot.
 
 [00:27:46] Adam:  
 Christian Bale's never not amazing.
@@ -1427,7 +1427,7 @@ Does David Bowie have to? Did would he have to have changed his contact lenses f
 Yeah,
 
 [00:34:30] Adam:  
-my brain isn't working.
+My brain isn't working.
 
 [00:34:31] Will:  
 Nailed

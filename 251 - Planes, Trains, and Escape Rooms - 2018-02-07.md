@@ -131,10 +131,10 @@ perhaps mechanically there is a safety difference. In terms of the polarity and 
 so why can't they be bidirectional? Why can't this is the USB A problem? for cars.
 
 [00:03:08] Will:  
-So it's a car seat
+So it's a car seat thing?
 
 [00:03:08] Adam:  
-thing, yeah, but it's plausibly a it's probably a regulation issue and a cost issue,
+Yeah, but it's plausibly a it's probably a regulation issue and a cost issue,
 
 [00:03:14] Will:  
 probably because the shoulder needs to be attached to the same

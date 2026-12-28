@@ -878,10 +878,10 @@ Yeah.
 So she spends like 12 hours, 12 separate episodes, talking about the Blacklist. Another seven hours talking about Boris Karloff and Bela Lugosi. So she does seasons that are based nominally on different categories or portions of the film of film history, and then just does the deepest, deepest dives into it. And you can drop in anywhere.
 
 [00:22:58] Will:  
-And it's very loving. It's very accessible. Before she did this. She was a writer, like she was a film reviewer, film critic, and writer. And
+And it's very loving. It's very accessible. Before she did this. She was a writer, like she was a film reviewer, film critic, and writer.
 
 [00:23:10] Adam:  
-her and her background is in film history.
+And her and her background is in film history.
 
 [00:23:12] Will:  
 Yeah, but she's a film historian, and has always come at her work from a real point of love like love of the medium.

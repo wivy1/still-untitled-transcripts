@@ -77,7 +77,7 @@ My parents live outside D.C. down south a little bit, and Dad sent me a picture 
 Yeah,
 
 [00:00:46] Will:  
-and he was just like just sweat. It all it was gross.
+And he was just like just sweat. It all it was gross.
 
 [00:00:57] Adam:  
 So yeah. It was all like that, except it was also an amazing week because we were in DC celebrating Apollo's 50th anniversary.
@@ -479,7 +479,7 @@ Yeah, because like well, and you and Joey working together too. At this point, i
 Yeah,
 
 [00:20:09] Will:  
-and it was really fun watching it.
+And it was really fun watching it.
 
 [00:20:11] Adam:  
 It's a delightful. So it's funny that now you say that it strikes me that maybe we could do a one day build of actually making a video and talking about how we. I mean one of the things that I think is really unique about our tested build videos is the amount of silence in them, and that's something that Joey and I figured out together in collaboration of like, let's do this. And once it happened, it started opening up this whole other kind of way of cutting, and it'd be really delightful to show that process because I have the same sort of some I have the same simpatico relationship with Scott Sorensen, who's my MythBusters main cameraman, and that when that relationship is good people ask me about advice for being on television. Like I've acted as consigliere to a lot of new television talent, and one of the key things I say is like, it's really important to have a cameraman you like, even maybe more important than having a director you like, although both are real really important.

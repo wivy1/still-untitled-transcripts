@@ -68,7 +68,7 @@ So I left. I think the coldest it got while I was there was like negative teens,
 Yeah,
 
 [00:01:22] Will:  
-so it feels like there's a caterpillar in your nostrils.
+So it feels like there's a caterpillar in your nostrils.
 
 [00:01:41] Unknown speaker:  
 That's gross.
@@ -344,7 +344,7 @@ And here is like I have a great test case for why it's important to talk about i
 Yeah,
 
 [00:11:31] Adam:  
-and I was like, " Oh, buddy, I am so glad to welcome you to the club."
+And I was like, " Oh, buddy, I am so glad to welcome you to the club."
 
 [00:11:54] Will:  
 Well, so and so one of the things that Fitz and Zach do at the beginning is they say, " Look, everybody's here because for a reason, right? If you were invited to come here, your or your application was accepted, you are interesting and you have something to add, whether it's in terms of presenting or sharing something that you know, or just." Asking questions or listening and being generally interesting, right? Like there's no right or wrong, and everybody contributes, and it's a lovely weekend. So
@@ -518,7 +518,7 @@ and Captain Marvel. Berman is her name.
 Yes,
 
 [00:17:56] Norm:  
-and it was exactly what you're talking about, but for film, and I realized that also applied to TV shows. And it's with interview I think with Charles Pulliam-Moore, totally worth reading on io nine. But the insights what people say about film is true. Films are made multiple times when it's written, when it's shot, and when it's edited. And from her perspective as an editor, she said she edits a film without having it's almost like being dropped into the kitchen when the meal’s already been half cooked, but she's cooking it then her way, like without any of the direction of the director.
+And it was exactly what you're talking about, but for film, and I realized that also applied to TV shows. And it's with interview I think with Charles Pulliam-Moore, totally worth reading on io nine. But the insights what people say about film is true. Films are made multiple times when it's written, when it's shot, and when it's edited. And from her perspective as an editor, she said she edits a film without having it's almost like being dropped into the kitchen when the meal’s already been half cooked, but she's cooking it then her way, like without any of the direction of the director.
 
 [00:18:34] Adam:  
 She was saying she does the first cut pass without talking, not without talking to anybody, but as a totally fresh pair of eyes.
@@ -527,7 +527,7 @@ She was saying she does the first cut pass without talking, not without talking 
 Yeah,
 
 [00:18:34] Adam:  
-and that's Martin Scorsese is has been very vocal in his career that editing is the one aspect of filmmaking that's different than any other narrative art form. Every filmmaking uses all the other narrative art forms, but editing is its own.
+And that's Martin Scorsese is has been very vocal in his career that editing is the one aspect of filmmaking that's different than any other narrative art form. Every filmmaking uses all the other narrative art forms, but editing is its own.
 
 [00:18:56] Will:  
 Well, it's like you have a found footage film. Like you find the editor walks into a room. There's a bunch of footage, and they have to figure out how to glue it all together. Right,

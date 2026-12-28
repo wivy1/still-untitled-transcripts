@@ -86,7 +86,7 @@ they love gathering. There's one event happening this year. I'm so bummed I won'
 Yeah,
 
 [00:02:18] Norm:  
-you spend like four hours in 1920s a 1920s speakeasy somewhere in North Beach of San Francisco. It's all era appropriate, and they're doing events for sketch fest with comedians on the stage. I think John Hodgman's doing it.
+You spend like four hours in 1920s a 1920s speakeasy somewhere in North Beach of San Francisco. It's all era appropriate, and they're doing events for sketch fest with comedians on the stage. I think John Hodgman's doing it.
 
 [00:02:34] Will:  
 Are they doing 1920s era sets? Because
@@ -875,7 +875,7 @@ I'm sorry. I'm sorry.
 I don’t mean to troll you.
 
 [00:27:58] Norm:  
-but it was just especially like that was the accomplishment back then.
+But it was just especially like that was the accomplishment back then.
 
 [00:27:58] Adam:  
 Yeah, yeah.
@@ -902,7 +902,7 @@ Right, yeah, the end of the trilogy.
 Yeah,
 
 [00:28:19] Adam:  
-is it Winterbottom? No, it's not Winterbottom.
+Is it Winterbottom? No, it's not Winterbottom.
 
 [00:28:23] Will:  
 It's the one with Claire Danes.
@@ -965,7 +965,7 @@ it is. It is difficult to watch at times. It is very, very intense.
 Yes,
 
 [00:28:59] Will:  
-it does. I don't want to spoil stuff. But the opening, it's like that entire story is told in the first like five minutes of the movie, and it's just up to you to get there with Tom Cruise by the end.
+It does. I don't want to spoil stuff. But the opening, it's like that entire story is told in the first like five minutes of the movie, and it's just up to you to get there with Tom Cruise by the end.
 
 [00:29:22] Adam:  
 Yeah, yeah, yeah. So it's a slower movie than you think.
@@ -1100,7 +1100,7 @@ So they probably 15 years ago now they changed the font on all of the green high
 Yeah,
 
 [00:34:31] Will:  
-and it was really controversial because the font that was in place before was designed specifically to be readable at like 600 meters or something like that when you're going 70 miles an hour in the dark with just headlights reflecting off of it. And it was an infinitesimal font change, but yeah, you know, a huge undertaking, and like that design was all done 60, 70 years, 75 years ago now.
+And it was really controversial because the font that was in place before was designed specifically to be readable at like 600 meters or something like that when you're going 70 miles an hour in the dark with just headlights reflecting off of it. And it was an infinitesimal font change, but yeah, you know, a huge undertaking, and like that design was all done 60, 70 years, 75 years ago now.
 
 [00:35:03] Adam:  
 There's a beautiful 99% invisible about some LA pranksters.

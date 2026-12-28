@@ -908,7 +908,7 @@ That's much more annoying.
 Yeah,
 
 [00:28:07] Adam:  
-but we still have to accommodate for it.
+But we still have to accommodate for it.
 
 [00:28:10] Mark Rober:  
 Why? So I love this idea. What was the point of him doing this thing just to show empirically that?
@@ -1280,7 +1280,7 @@ But you know that was based on all sorts of different factors that we kind of sc
 Yeah,
 
 [00:38:55] Adam:  
-there was a lot of room to perfect the model.
+There was a lot of room to perfect the model.
 
 [00:38:58] Mark Rober:  
 Can I just say, by the way, and I know you hear this all the time, and so it like stops moving the needle, but yeah, that show is certainly what I. What I. The point I want to drive home is like you inspired so many people, myself included. Like a lot of what I do is kind of has a MythBusters angle to it, and what I think is so interesting is like you're not like what you did there wasn't just inspiring people like one to one, but now I'm turning around, and I'm inspiring like the next generation, right? So it's like this concept of like you never know, like to me, like success. The definition of success to me is like what is your - what's the net delta of like how much the bet- the world is better because of your influence, right? And there's people who are really rich who by the world's definition are successful, but they're like by my definition absolute, right?
@@ -1505,7 +1505,7 @@ Mark.
 Yeah,
 
 [00:45:06] Adam:  
-what a pleasure to have you.
+What a pleasure to have you.
 
 [00:45:07] Mark Rober:  
 Yeah, it was great to be here.

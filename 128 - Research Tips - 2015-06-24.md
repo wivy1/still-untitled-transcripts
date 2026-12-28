@@ -56,13 +56,7 @@ and the organizers, Brad Fyfe, who was one of the RPF guys.
 Jedifyfe.
 
 [00:01:43] Norm:  
-Yeah, he. I think so. He ordered the biggest pizza I've ever seen. I don't know how they bake this. It was
-
-[00:01:51] Will:  
-literally
-
-[00:01:51] Norm:  
-that wide.
+Yeah, he. I think so. He ordered the biggest pizza I've ever seen. I don't know how they bake this. It was literally that wide.
 
 [00:01:53] Will:  
 I don't know how they delivered it. It looked like it would have to come in a pickup truck bed. How did they deliver it?

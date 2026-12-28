@@ -629,7 +629,7 @@ The characters all do things that are deeply in line and unexpected. It is astou
 Yes,
 
 [00:17:00] Adam:  
-and they also exhibit each of the characters exhibits exactly why you love them.
+And they also exhibit each of the characters exhibits exactly why you love them.
 
 [00:17:13] Will:  
 So, so as opposed to like Breaking Bad, where they spread that moment out over like each character, each pair of characters got kind of got their own scene.
@@ -1079,7 +1079,7 @@ I like wrote them. I was like, hey, do you guys like the reason? Here's why it w
 Yeah,
 
 [00:31:06] Will:  
-and they just were slicing up the apartments to put the most square footage. Anyway, there's also a piece of land on Point Reyes on the point across Tomales Bay from the mainland.
+And they just were slicing up the apartments to put the most square footage. Anyway, there's also a piece of land on Point Reyes on the point across Tomales Bay from the mainland.
 
 [00:31:06] Adam:  
 Yeah,
@@ -1181,7 +1181,7 @@ The way those shows always work is that the person knows which house they're goi
 Yes,
 
 [00:33:01] Will:  
-they show them a couple of others to break them and make them sad that they're buying that house.
+They show them a couple of others to break them and make them sad that they're buying that house.
 
 [00:33:08] Norm:  
 No, or they just want to be on television.
@@ -1199,7 +1199,7 @@ The canoe kayaking at Lake Sonoma in Sonoma County.
 Yeah,
 
 [00:33:10] Will:  
-there's a half of the lake that there's no motorboats and there's not really accessible by land, so you can load up a canoe with your stuff and kayak back there. It's super easy and really nice, and you don't have to deal with waves and salt water and stuff.
+There's a half of the lake that there's no motorboats and there's not really accessible by land, so you can load up a canoe with your stuff and kayak back there. It's super easy and really nice, and you don't have to deal with waves and salt water and stuff.
 
 [00:33:10] Norm:  
 Oh, lovely.
@@ -1214,7 +1214,7 @@ I want to do some camping again soon. I'm excited about the spring coming, and y
 Yeah,
 
 [00:33:39] Adam:  
-it's really kicking our ass from a production standpoint. We keep having, losing locations because they become mud pits.
+It's really kicking our ass from a production standpoint. We keep having, losing locations because they become mud pits.
 
 [00:33:44] Will:  
 Oh, like I've run the dehumidifier every, like I empty the thing every two or three times a day, so that we don't have mold in our house. It's great.

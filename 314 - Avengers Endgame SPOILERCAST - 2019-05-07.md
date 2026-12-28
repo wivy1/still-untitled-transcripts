@@ -1151,7 +1151,7 @@ and she says, 'You are not on that ship.' And I'm getting chills as I describe i
 Yeah,
 
 [00:27:16] Adam:  
-that that is what he has to do, and she's so mad about it. I thought that was a lovely moment.
+That that is what he has to do, and she's so mad about it. I thought that was a lovely moment.
 
 [00:27:23] Will:  
 It was really good.
@@ -1865,7 +1865,7 @@ and people talking.
 Like a 90 minutes of groundwork being laid.
 
 [00:43:13] Will:  
-and it didn't feel like 90 minutes.
+And it didn't feel like 90 minutes.
 
 [00:43:14] Adam:  
 No, it did not.
@@ -2039,7 +2039,7 @@ No, no, no. It's Black Panther and Shuri.
 Oh,
 
 [00:46:52] Norm:  
-and they're almost like ghostly, and it's almost like this is it a vision or something?
+And they're almost like ghostly, and it's almost like this is it a vision or something?
 
 [00:46:58] Adam:  
 Right, but in that
@@ -2165,7 +2165,7 @@ Who calls him Cap? He goes. That's what we call him. And she does it, and they l
 Yeah,
 
 [00:49:24] Norm:  
-they're so plucky.
+They're so plucky.
 
 [00:49:25] Adam:  
 I'm glad to see Wasp also fully among the assembled.
@@ -2282,7 +2282,7 @@ Doesn't matter. The movie. Watch it again.
 Okay,
 
 [00:52:10] Norm:  
-it's clear as day.
+It's clear as day.
 
 [00:52:11] Will:  
 Really clear. Okay.
@@ -2312,7 +2312,7 @@ Right.
 There's no post credit scene, so they
 
 [00:52:31] Adam:  
-Oh no, they didn't say that. in the art.
+Oh no, they didn't say that in the art.
 
 [00:52:33] Will:  
 Get the next people in, people were walking out like crying, shell shocked, mascara everywhere. Like there were spoilers written on the face of every person that left the theater.

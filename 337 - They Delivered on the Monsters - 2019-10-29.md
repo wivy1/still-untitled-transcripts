@@ -104,7 +104,7 @@ Oh, it's worth seeing.
 Okay,
 
 [00:03:04] Adam:  
-it's worth seeing. Like I said, the characters are great. We stayed right in the middle of the Gothic Quarter.
+It's worth seeing. Like I said, the characters are great. We stayed right in the middle of the Gothic Quarter.
 
 [00:03:12] Unknown speaker:  
 Ooh,
@@ -866,7 +866,7 @@ You can tell me you don't like it, but don't tell me that it's not worth liking.
 Yeah,
 
 [00:29:04] Adam:  
-that's all I want to say about that. Like, don't be an idiot.
+That's all I want to say about that. Like, don't be an idiot.
 
 [00:29:08] Norm:  
 There's room for both.
@@ -1130,7 +1130,7 @@ And it's about two cities that are completely distinct from each other, complete
 Oh,
 
 [00:37:14] Will:  
-and it's a Chandler-esque kind of detective story that happens in that space.
+And it's a Chandler-esque kind of detective story that happens in that space.
 
 [00:37:19] Adam:  
 Love it.

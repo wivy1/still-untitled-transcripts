@@ -428,7 +428,7 @@ When I was that age, we did not have call waiting.
 Yeah,
 
 [00:10:45] Adam:  
-we did not have Star 70 or Star 69.
+We did not have Star 70 or Star 69.
 
 [00:10:47] Will:  
 So anyway, when my dad got a caller ID box that did call waiting plus caller ID, he was like, " Hey, wait a second." He was flipping through the numbers one day. He's like, " The hell is this at 10 o'clock on Tuesday night?" And then he went back. 10 o'clock on Monday night. 10 o'clock on Sunday. Yeah, yeah. What? Why? Why are you getting a? How are you getting a call? And I had to explain it, and he like, and I lost. They pulled the phone out of my room.
@@ -743,7 +743,7 @@ Exactly. You know about the multiple port USB chargers, right? That you can go t
 Yeah,
 
 [00:18:33] Will:  
-and I use a 10-head USB fast charger that will charge 10 devices at once.
+And I use a 10-head USB fast charger that will charge 10 devices at once.
 
 [00:18:37] Adam:  
 Oh, I didn’t. I haven’t seen 10-head ones. I have a dual. Oh, that's nice.

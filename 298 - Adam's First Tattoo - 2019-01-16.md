@@ -149,7 +149,7 @@ That's really cool.
 Yeah,
 
 [00:04:23] Norm:  
-but how high?
+But how high?
 
 [00:04:25] Adam:  
 Well, I think well, there's a standard mound, right? It makes that angle of repose that that particulate matter does, and it's meant to accommodate that. Unfortunately, over the years, areas that move a lot tend to wear away the tattoo, so it requires. I would wager they've had to have it touched up. But yeah, so the pressure of like, what am I going to get? It's going to be permanent. I'm going to live with it for the rest of my life.
@@ -530,7 +530,7 @@ I mean, it makes me wish they stuck with Solo because it feels like they have so
 Yeah,
 
 [00:21:37] Norm:  
-and you see things like, I think Sony's trying to patent the animation style, but like going in frame by frame, mixing 24 frame with 12 frame animation, so some of the characters would move in twos, and some would move.
+And you see things like, I think Sony's trying to patent the animation style, but like going in frame by frame, mixing 24 frame with 12 frame animation, so some of the characters would move in twos, and some would move.
 
 [00:21:51] Adam:  
 Fascinating.
@@ -797,10 +797,7 @@ and is confident about it. So I was really happy to see that Peter Parker, portr
 a wonderful voice characterization of the character. You are immediately drawn to him, and then the other universe Peter Parker, who's voiced by that guy from the
 
 [00:27:17] Norm:  
-New Girl,
-
-[00:27:18] Norm:  
-Yes, and Jurassic World.
+New Girl, yes, and Jurassic World.
 
 [00:27:19] Adam:  
 Oh, he's also wonderful. Are you starting to forget names, Papa?

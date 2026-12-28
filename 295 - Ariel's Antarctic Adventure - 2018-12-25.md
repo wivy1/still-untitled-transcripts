@@ -173,7 +173,7 @@ From what I heard, a lot of the people who do winter over, so they stay for the 
 Wow,
 
 [00:12:06] Ariel:  
-so it really clears out.
+So it really clears out.
 
 [00:12:06] Unknown speaker:  
 That really is like the Thing.

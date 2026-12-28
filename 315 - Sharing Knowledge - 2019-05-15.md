@@ -44,7 +44,7 @@ Someone paid me the high compliment right after my audiobook came out. Of saying
 Wow,
 
 [00:01:04] Kevin:  
-what a compliment!
+What a compliment!
 
 [00:01:04] Adam:  
 I know.
@@ -59,7 +59,7 @@ Yes, yeah. This is so good; it's worth listening to at one x.
 Exactly,
 
 [00:01:13] Norm:  
-it's like college lecture did not suck today. I will listen to it in real time.
+It's like college lecture did not suck today. I will listen to it in real time.
 
 [00:01:17] Adam:  
 And [unclear: I know that I know that / I know that] you're not. I don't read my own comments. I really don't, and yet I did go to Amazon to see if there were reviews of my book, Every Tool's a Hammer. And my favorite review is this: " Great book. I'm not a fan of books, but like this one." Five stars.
@@ -380,13 +380,13 @@ I like to say that what we make on Tested aren't how-to videos. We do make some 
 Yes,
 
 [00:14:18] Adam:  
-how did it go?
+How did it go?
 
 [00:14:19] Kevin:  
 Right,
 
 [00:14:20] Norm:  
-it's the journey we go through.
+It's the journey we go through.
 
 [00:14:20] Adam:  
 Yeah,
@@ -575,7 +575,7 @@ Yes. So China has been innovating in the area of excellence, like the Japanese, 
 Yeah.
 
 [00:25:02] Kevin:  
-And they're beginning. To learn that they basically they came to the American gurus of innovation and they said how do we become more innovative? The gurus gave them a long list of things and the Chinese are just going down the list. Oh, you need science fairs, okay, we'll have science fairs. You need to have makerspaces, okay, we'll make those, and they're just going down the list.
+And they're beginning to learn that they basically they came to the American gurus of innovation and they said how do we become more innovative? The gurus gave them a long list of things and the Chinese are just going down the list. Oh, you need science fairs, okay, we'll have science fairs. You need to have makerspaces, okay, we'll make those, and they're just going down the list.
 
 [00:26:12] Adam:  
 Amazing,
@@ -758,7 +758,7 @@ I love how much exposure there is at Maker Faire to just every possible executio
 Yeah,
 
 [00:32:24] Norm:  
-that is a good place as any to stop on the site this week. We have another shop tips from Sean. Also, a year and a half ago, wow, we filmed a series at Weta Workshop, and that's going to go on the site starting this week.
+That is a good place as any to stop on the site this week. We have another shop tips from Sean. Also, a year and a half ago, wow, we filmed a series at Weta Workshop, and that's going to go on the site starting this week.
 
 [00:32:24] Unknown speaker (Norm or Adam):  
 Oh, fabulous!

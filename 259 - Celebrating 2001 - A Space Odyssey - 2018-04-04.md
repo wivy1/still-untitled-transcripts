@@ -509,10 +509,10 @@ It's very good writing right now. It's a good time for good writing.
 And you wanted to talk a little bit about the fact that it is the 50th anniversary.
 
 [00:14:04] Norm:  
-That is the most inelegant segue ever. I was working
+That is the most inelegant segue ever. I was working on it.
 
 [00:14:07] Adam:  
-on it. That's my job is inelegant segues. Yours is elegant segues.
+That's my job is inelegant segues. Yours is elegant segues.
 
 [00:14:09] Will:  
 I just don't do it anymore. I'm just rambling on.

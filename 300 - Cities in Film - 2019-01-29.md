@@ -221,7 +221,7 @@ And Midge's apartment is in a fictitious building over in North Beach. There's a
 Okay,
 
 [00:08:14] Adam:  
-it's literally at the corner of Fort Mason on the water.
+It's literally at the corner of Fort Mason on the water.
 
 [00:08:18] Norm:  
 Hmm.
@@ -581,7 +581,7 @@ Right, the Jim Halpert, right, the character. I think you know the guy was hired
 Yeah,
 
 [00:20:32] Norm:  
-it's very different. Yeah, I think you're right. The type of humor, there's some stuff that like that plays overseas, maybe harder to watch here.
+It's very different. Yeah, I think you're right. The type of humor, there's some stuff that like that plays overseas, maybe harder to watch here.
 
 [00:20:39] Adam:  
 It could be.
@@ -902,7 +902,7 @@ Oh, do you know? Sorry. So there's this huge Chinese science fiction movie that'
 Okay,
 
 [00:31:08] Adam:  
-it's gigantic. It's been touted in the review and the trailer I saw is maybe the biggest Chinese produced sci fi epic yet. It looks stunning, but it turns out that they filmed a film of the Three Body Problem that they never released.
+It's gigantic. It's been touted in the review and the trailer I saw is maybe the biggest Chinese produced sci fi epic yet. It looks stunning, but it turns out that they filmed a film of the Three Body Problem that they never released.
 
 [00:31:24] Norm:  
 Yeah, I've.

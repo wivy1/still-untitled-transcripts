@@ -713,7 +713,7 @@ It had this bad finish, yeah, like this dark lacquer over it, and they had remov
 Exactly,
 
 [00:37:17] Adam:  
-it was supposed to be an imitation.
+It was supposed to be an imitation.
 
 [00:37:18] Sam Farrell:  
 Was it lacquer or veneer? Probably a veneer. Yes,
