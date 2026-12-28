@@ -713,7 +713,7 @@ Yeah. Oh, and First Man comes out this week. It's getting great reviews. I'm goi
 I'm Literally leaving the country for the next few days, and I won't see it until next week. It's killing me.
 
 [00:34:11] Norm:  
-As long as you promise to watch it at some point, [unclear: I / you] will talk about it.
+As long as you promise to watch it at some point, I will talk about it.
 
 [00:34:14] Adam:  
 We were going to put on all these. We're going to a whole bunch of us from Tested. We're going to put on spacesuits and go to see it, and now we can't because I'm lame. I won't be here.
