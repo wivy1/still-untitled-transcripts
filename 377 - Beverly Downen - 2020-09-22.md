@@ -11,7 +11,7 @@ Welcome to the Adam Savage Project. I'm Adam.
 I'm Norm,
 
 [00:00:04] Beverly:  
-and I'm Beverly.
+And I'm Beverly.
 
 [00:00:06] Adam:  
 Hello, Beverly.
@@ -35,7 +35,7 @@ Ah, it's good to be here. Yeah, it's so nice to talk to you and Norm today. It's
 Yeah.
 
 [00:00:35] Beverly:  
-which feels like I don't know about you guys, but it feels like it was 16 years ago.
+Which feels like I don't know about you guys, but it feels like it was 16 years ago.
 
 [00:00:39] Adam:  
 New York Comic Con feels both like 16 years ago and about a month ago because I ended up with having the most epic and weird and amazing week that week where I met all sorts of new friends and New York was electric and I had a Onewheel ride around empty Central Park in the middle of the night that was like transformative.
@@ -65,7 +65,7 @@ Exactly, and then you get to you know interact with everyone and say, " Oh, I've
 Yeah,
 
 [00:04:01] Beverly:  
-but for now we have virtual things, and I for one, I’m really glad to be seeing a lot of the conventions pivoting into the virtual realm and figuring that out. And I kind of I hope that that continues well past the time when we get to go physically back to conventions, because I think there's a lot of value to bringing the virtual audience to a convention. I don't know. It's exciting. It's like a like another metamorphosis, I guess.
+But for now we have virtual things, and I for one, I’m really glad to be seeing a lot of the conventions pivoting into the virtual realm and figuring that out. And I kind of I hope that that continues well past the time when we get to go physically back to conventions, because I think there's a lot of value to bringing the virtual audience to a convention. I don't know. It's exciting. It's like a like another metamorphosis, I guess.
 
 [00:04:30] Norm:  
 Yeah, especially for the. Well, I was gonna say, especially the folks who never get a chance to go to Dragon Con or Comic Con, just kind of see it from the outside. I know we know this is all gonna be temporary, but like all these lessons learned can definitely be beneficial to the wider fan community.
@@ -134,7 +134,7 @@ Oh, yeah, exactly. To pull yourself out. To pull yourself away from doom scrolli
 Best word.
 
 [00:12:18] Beverly:  
-which is the best.
+Which is the best.
 
 [00:12:21] Adam:  
 Totally [wording uncertain: is it / is a / isn't] totally how I want to relax.
@@ -167,7 +167,7 @@ Every single, every time.
 Yeah. And so I did do a better job this time with documenting my at least the helmet build, which I didn't really document the first time around because I was in a time crunch and it takes a long time to set up a camera and like move it around. And
 
 [00:15:56] Norm:  
-it's stressful too.
+It's stressful too.
 
 [00:15:56] Beverly:  
 It's super stressful. And I was gonna say, I am impressed, Adam, with your ability to like move your camera around your shop and like position it, and then get back to work. And
@@ -329,7 +329,7 @@ How are you finding other cosplayers dealing with the same thing, the same lack 
 Yeah, pretty much. It's been interesting, and I spend so much time in my SheProp group, kind of like noodling around in there and trying to create places where people can talk about what they're working on, or inspiring people to share work in progress pictures or whatnot I think that going back to like the virtual content that that is happening more like more and more is happening. The virtual contests that are popping up all over the place has actually created a great outlet for a lot of these cosplayers who they want to have a deadline. They want to have something to work towards. Like the TwitchCon contest is the deadline's coming up, and someone posted it in the group the other day, and someone was like, " Oh, I think I can probably do that. I'm insane, but I kind of want to do that." So, I mean, I think that's crazy, but that's right up her alley. So, I think that those kinds of ti- smaller events that can give someone something to work towards has been something that has been injecting a little bit more normal into cosplayers' worlds because we certainly won't be seeing each other in costume in person anytime soon. Yeah,
 
 [00:29:01] Adam:  
-and it's it felt weird to notice that the cons. Like, of course, I understood the cons were the outlet for this wonderful hobby habit excursion that I do, but without them, when do I do it?
+And it's it felt weird to notice that the cons. Like, of course, I understood the cons were the outlet for this wonderful hobby habit excursion that I do, but without them, when do I do it?
 
 [00:29:15] Beverly:  
 Right, yeah.
@@ -350,7 +350,7 @@ Yeah, it's very exciting. And I think that I've always wanted the cosplay commun
 Yeah,
 
 [00:30:37] Beverly:  
-but I am excited about this one.
+But I am excited about this one.
 
 [00:30:41] Adam:  
 That is really exciting to hear about that because you know that's one of my favorite things about the cosplay community is that it spontaneously embraced open source and sharing of information, despite the fact that there are small corners of the whole genre, where people don't like to talk about their things, but those are isolated, and I'm glad for that.
@@ -386,7 +386,7 @@ Yeah, absolutely, and that's what's exciting about it too. I have people that co
 I totally have that experience where they use a tutorial and then they show me something that I don't know how to build, and I'm like,
 
 [00:33:12] Beverly:  
-yeah, it's very neat. It's neat to feel like you're part of that process and that you are a little acorn of inspiration in their mind.
+Yeah, it's very neat. It's neat to feel like you're part of that process and that you are a little acorn of inspiration in their mind.
 
 [00:33:24] Adam:  
 You know, that spontaneous benefit of that sort of thing is exactly what at Silicon we kept talking or keep talking about about how do you bring that experience of the serendipitous meetings into a virtual space? And it, I don't think it's been worked out yet, but it is a key aspect. If I think there's going to be virtual cons going into the future, and some of what we're talking about is sort of like that. Posting tutorials and learning new things, new techniques for doing something you didn't realize, and then communicating back through that chain and saying that helped me.

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:03] Jen Schachter:  
-and I'm Jen.
+And I'm Jen.
 
 [00:00:04] Adam:  
 Jen Schachter, welcome back.
@@ -32,7 +32,7 @@ Yeah, They have a different type of Thanksgiving, but yeah, it was about a month
 And so the trees are going up now. That's traditionally
 
 [00:00:26] Adam:  
-ours went up on Friday.
+Ours went up on Friday.
 
 [00:00:27] Norm:  
 That's exactly it.
@@ -98,7 +98,7 @@ Oh no!
 Yeah, and there's like a master bulb on each light string on both ends of each light string. That kind of I haven't been able to suss out the problem. So there's like a band in the middle that's gone out. It's
 
 [00:01:45] Jen Schachter:  
-just blacked out.
+Just blacked out.
 
 [00:01:45] Adam:  
 However, every year we wrap it up. It goes into a canvas bag. It goes into storage. It comes out every year. It's just it's so simple to set up. I totally agree with the fake tree.
@@ -125,13 +125,13 @@ It's worth the investment because I think that I read a report that like real tr
 Yeah,
 
 [00:02:35] Norm:  
-and in the Bay Area, especially people are paying crazy amounts of money for the experience, quote unquote, of picking out a tree. And yeah, I think that's totally worthwhile and fun. You can get a great tree also at like a Lowe's or Home Depot.
+And in the Bay Area, especially people are paying crazy amounts of money for the experience, quote unquote, of picking out a tree. And yeah, I think that's totally worthwhile and fun. You can get a great tree also at like a Lowe's or Home Depot.
 
 [00:02:48] Adam:  
 You can,
 
 [00:02:49] Norm:  
-and not so expensive. But the fake tree technology and how well I appreciate the artifice what they've done, and they're very load bearing. The branches are all load bearing.
+And not so expensive. But the fake tree technology and how well I appreciate the artifice what they've done, and they're very load bearing. The branches are all load bearing.
 
 [00:02:59] Adam:  
 That's something that Julia pointed out too. Is you can put ornaments way out at the end of things because you can. Turn the wire up, and it'll hold on to stuff. And you're totally right. You get a lot more balance. Look, every year our tree looks like a Hallmark card.
@@ -185,7 +185,7 @@ Yeah. Well, it's the holidays officially. Last time we had you on the podcast, J
 Things have been good. I feel like I live here now. I feel adjusted because I got here and it was like immediately dive into Egress and. That whole
 
 [00:05:02] Adam:  
-we threw you into the deep end between Savage Builds and Egress. Yeah,
+We threw you into the deep end between Savage Builds and Egress. Yeah,
 
 [00:05:07] Jen Schachter:  
 I didn't get out much. Let's say that. But yeah, no, I feel like I live here now. We got a spot over in Oakland, so I get to be here in the city for work every day, and I get to explore some of East Bay too. And we did a little bit of a northern on the way up to Northern California, like Napa and Marin, and all that stuff recently. And it's gorgeous out there. It's amazing.
@@ -293,7 +293,7 @@ Somebody was telling me that they were getting they got on a plane recently. May
 What?
 
 [00:10:03] Adam:  
-to the seat back in front of them and watched that.
+To the seat back in front of them and watched that.
 
 [00:10:07] Norm:  
 Wow!
@@ -311,7 +311,7 @@ Well it's not going to last forever.
 No,
 
 [00:10:23] Norm:  
-just enough for the flight.
+Just enough for the flight.
 
 [00:10:25] Jen Schachter:  
 Yeah,
@@ -335,7 +335,7 @@ We're actually specifically my mom's coming out for Christmas. My mom sees every
 Oh.
 
 [00:10:53] Adam:  
-but we said this anyway. Did you guys watch any cool anything, any great things over the weekend, over the holidays?
+But we said this anyway. Did you guys watch any cool anything, any great things over the weekend, over the holidays?
 
 [00:11:00] Jen Schachter:  
 I did watch. I did watch the movies on the plane. I watched Ghostbusters for the first time, the original Ghostbusters.
@@ -353,7 +353,7 @@ You found Bill Murray's [unclear: race dance] You found his character just a lit
 Yeah, I was. I wasn't prepared for his level of like cringeworthy
 
 [00:11:29] Adam:  
-womanizing.
+Womanizing.
 
 [00:11:29] Jen Schachter:  
 Womanizing. I was like, has anyone else seen this? Like he's really kind of like, ugh, and she falls for him. Like really? That was the part that surprised me. I was like, his character is whatever he is, but the fact that she goes for him in the end, I was like, oh, come on. I also started watching I Am Mother which is I didn't finish it because the plane landed, but really, really good. Oh my gosh.
@@ -374,7 +374,7 @@ Yeah, that practical suit, which Weta Workshop made, of course. They made just. 
 Yeah,
 
 [00:12:05] Norm:  
-it's 3D printed titanium, all sorts of custom built.
+It's 3D printed titanium, all sorts of custom built.
 
 [00:12:08] Adam:  
 It's an amazing costume. Up close, it looks even better than it does in the film, and it looks amazing.
@@ -401,7 +401,7 @@ Yeah, Mandalorian. Yeah, continuing on that.
 Yeah, I love the last episode. Was basically Magnificent Seven, or at least like the major plot points of
 
 [00:12:51] Norm:  
-right. And there was this online kind of discussion, I'll call it that, about its influences, and people are saying it's a western. No, it's not a western. It's a samurai film.
+Right. And there was this online kind of discussion, I'll call it that, about its influences, and people are saying it's a western. No, it's not a western. It's a samurai film.
 
 [00:13:01] Adam:  
 Those two things are completely conjoined in American film because of Kurosawa and Sergio Leone,
@@ -443,7 +443,7 @@ Yeah, that's the thing, right? It can it doesn't need to be an hour and a half, 
 Yeah, yeah,
 
 [00:14:24] Norm:  
-episodic in the exactly the right pacing.
+Episodic in the exactly the right pacing.
 
 [00:14:28] Adam:  
 Are you watching anything right now that you're obsessed with?
@@ -488,10 +488,10 @@ Oh, is it really?
 Well, there's. It's not. It's not like docudrama style. Like it's. It's very much a. It's a
 
 [00:15:14] Adam:  
-scripted
+Scripted
 
 [00:15:15] Jen Schachter:  
-scripted narrative. But there's a lot of stuff. I mean, they, the various different cultures around at that time, you see where they encounter each other. Like there's one scene where the vikings invade a monastery and they've never seen paper before because there's all these illuminated manuscripts and they're just like having a blast setting fire to all the paper. But they're also like they just discovered paper. Like they've never seen paper before. Wow. There's some really neat stuff. And the lead female character is this Norse woman from the sagas, Lagertha, and she's like my hands down my favorite female character in anything I've ever seen. Really. I cannot give a bigger endorsement. She's incredible. The acting, the writing, like. It's incredible.
+Scripted narrative. But there's a lot of stuff. I mean, they, the various different cultures around at that time, you see where they encounter each other. Like there's one scene where the vikings invade a monastery and they've never seen paper before because there's all these illuminated manuscripts and they're just like having a blast setting fire to all the paper. But they're also like they just discovered paper. Like they've never seen paper before. Wow. There's some really neat stuff. And the lead female character is this Norse woman from the sagas, Lagertha, and she's like my hands down my favorite female character in anything I've ever seen. Really. I cannot give a bigger endorsement. She's incredible. The acting, the writing, like. It's incredible.
 
 [00:15:54] Adam:  
 Ooh, that sounds awesome.
@@ -503,7 +503,7 @@ Yeah, it's worth watching the show just for this one character.
 How many seasons is it? I believe this
 
 [00:16:00] Jen Schachter:  
-is the final season. I think this is season six.
+Is the final season. I think this is season six.
 
 [00:16:03] Adam:  
 Jesus,
@@ -530,7 +530,7 @@ Are we so last most recent episode was episode seven for those of you.
 So I found myself wondering if eight would be the last one.
 
 [00:16:28] Norm:  
-two more episodes.
+Two more episodes.
 
 [00:16:29] Adam:  
 Two more.
@@ -551,13 +551,13 @@ Yep, I will. This is a really important show. It just feels really important fro
 Yes,
 
 [00:16:54] Adam:  
-and then some of the most like intense class-based commentary happened on Battlestar Galactica.
+And then some of the most like intense class-based commentary happened on Battlestar Galactica.
 
 [00:17:00] Norm:  
 All good science fiction is commentary. Yeah,
 
 [00:17:04] Adam:  
-famously Star Trek. So this Watchmen is really good. I'm watching. I'm loving His Dark Materials.
+Famously Star Trek. So this Watchmen is really good. I'm watching. I'm loving His Dark Materials.
 
 [00:17:10] Norm:  
 Hmm.
@@ -620,13 +620,13 @@ Yeah. I know in the poster there's people who look happy and one person's upside
 That's about it. That's
 
 [00:18:09] Adam:  
-all you need to know.
+All you need to know.
 
 [00:18:10] Norm:  
 That's about
 
 [00:18:11] Adam:  
-all right. Yeah. I, just for a second, I want to talk about Mandalorian and the helmet.
+All right. Yeah. I, just for a second, I want to talk about Mandalorian and the helmet.
 
 [00:18:18] Norm:  
 Okay.
@@ -638,13 +638,13 @@ This is something that I've I'm really impressed with because the character neve
 Right. I've been hearing about this,
 
 [00:18:29] Adam:  
-and it's clear that it's a plot point. Right. It's part of the religion of the Mandalorians that they don't take off the helmet, as we just found out,
+And it's clear that it's a plot point. Right. It's part of the religion of the Mandalorians that they don't take off the helmet, as we just found out,
 
 [00:18:36] Norm:  
-and publicly,
+And publicly,
 
 [00:18:37] Adam:  
-publicly,
+Publicly,
 
 [00:18:37] Norm:  
 Right?
@@ -707,10 +707,10 @@ Tracking markers.
 I might have figured out a way. To cosplay looking glass,
 
 [00:20:53] Jen Schachter:  
-ooh,
+Ooh,
 
 [00:20:53] Adam:  
-that is to my satisfaction. Knowing, by the way, that I hate it when you can see where the operator is looking out from, and so on. Looking glasses, the problem with doing Looking Glass’s hood is that it's fully reflective, and you can't see out of any super reflective material. I've been ordering them for weeks, and everything I've got is either not reflective enough, or if it is, you can't see out of it. I think I have a solution.
+That is to my satisfaction. Knowing, by the way, that I hate it when you can see where the operator is looking out from, and so on. Looking glasses, the problem with doing Looking Glass’s hood is that it's fully reflective, and you can't see out of any super reflective material. I've been ordering them for weeks, and everything I've got is either not reflective enough, or if it is, you can't see out of it. I think I have a solution.
 
 [00:21:17] Norm:  
 And so much of it is environment that you can't control. They control when they're filming the environment, the lights, and the places that they put looking glass in. When you're talking about a costume or cosplay, you are in some of the best lighting environments in a studio or a photoshoot, or some of the very worst lighting environments in a convention center, outdoors, or in the rain. And same with the Mandalorian; they chose a sheen and a reflectivity so that it looks heavy. It looks maybe not even heavy. It looks like has importance and weight, and yet, it doesn't betray like the filming of it.
@@ -728,7 +728,7 @@ It's just a really, really good one
 Yeah.
 
 [00:22:06] Adam:  
-because it feels totally like a metallic,
+Because it feels totally like a metallic,
 
 [00:22:09] Norm:  
 Right? And you know, if you've seen the helmet and you know what Boba Fett's helmet is like, it's a big helmet, right?
@@ -758,7 +758,7 @@ I'm like, where did you get that great coat?
 But that's the thing. We look at costuming in film, and we've had great conversations with costume designers who, when they draw out a silhouette, rarely do you have something that's exactly what they drew get put on screen because there are things that they can't control. You know, the proportions of the actor. Right. Real people have hips, and real people are proportioned a certain way. Not everyone's going to be a six four perfect specimen. And same with the fabric material. So. That is a really curious and interesting thing,
 
 [00:23:49] Adam:  
-and I love the fact that the men like Boba Fett's always been super compelling. And one of the main reasons is that armor is so mismatched, and there's all these different. What is the story behind that? There's a great narrative, and you do this with even minor characters. You build narratives into the as we've talked about into the construction and into the painting. But the Mandalorian makes manifest exactly why Boba Fett's suit is multicolored. How the Mandalorian religion and culture works.
+And I love the fact that the men like Boba Fett's always been super compelling. And one of the main reasons is that armor is so mismatched, and there's all these different. What is the story behind that? There's a great narrative, and you do this with even minor characters. You build narratives into the as we've talked about into the construction and into the painting. But the Mandalorian makes manifest exactly why Boba Fett's suit is multicolored. How the Mandalorian religion and culture works.
 
 [00:24:19] Norm:  
 Yeah, some of my favorite shots in the show so far is when he's just resting, just sitting.
@@ -791,7 +791,7 @@ I underestimated how long it actually takes to prepare because I've never been t
 Oh, wow.
 
 [00:26:13] Jen Schachter:  
-and there was like the whole house of friends was cooking and prepping, and there are two kitchens in this house, so we were running up and down three flights of stairs, like who's got the mashed potatoes? Okay, they got to go in this oven and bring the pie up there because they can't be at the same temperature. And it was fun. It was like a good friend bonding experience. But yeah,
+And there was like the whole house of friends was cooking and prepping, and there are two kitchens in this house, so we were running up and down three flights of stairs, like who's got the mashed potatoes? Okay, they got to go in this oven and bring the pie up there because they can't be at the same temperature. And it was fun. It was like a good friend bonding experience. But yeah,
 
 [00:26:29] Norm:  
 Yeah, yeah, same here. Lots of traditional foods: turkey, pie, scalloped potatoes, the green beans, all that jazz.
@@ -833,7 +833,7 @@ That's my favorite. My wife made some gratin, which we didn't even get to, so we
 I don't know
 
 [00:27:38] Adam:  
-about the Zuni chicken.
+About the Zuni chicken.
 
 [00:27:39] Norm:  
 No.
@@ -932,10 +932,10 @@ Oh, yeah.
 It was weird because normally I do a lot of like I sketch everything out before I go to a build, but this one I was like, " I'm just gonna hold the pieces up and see." And I was like, built the outer structure and then figured out where the shelves should fit in based on putting stuff on there. But yeah, like there's a little home for everything. Every tool that you need, there's a little
 
 [00:31:23] Norm:  
-so satisfying
+So satisfying
 
 [00:31:24] Jen Schachter:  
-place for it, and drawers and the mats hang on the side. But yeah, I'll draw something up now that it's been made with measurements and all that.
+Place for it, and drawers and the mats hang on the side. But yeah, I'll draw something up now that it's been made with measurements and all that.
 
 [00:31:31] Adam:  
 It's just a fabulous addition to the shop, and I think we it's a trick. The question is, do you put a plex cover on it? Because if you do, well, if you put a cover on it. Then you're gonna put stuff on the cover,
@@ -977,7 +977,7 @@ Oh my God! Yes. So we're gonna do this. I have two projects to tell you about. O
 That's the thing that's so striking me about the story. It wasn't something necessarily from scratch, but you turned a simple, cheap thing off the shelf
 
 [00:33:17] Adam:  
-into a way cooler thing.
+Into a way cooler thing.
 
 [00:33:19] Norm:  
 And you're and the iterative upgrades,
@@ -1001,7 +1001,7 @@ I don't think we've done a video on the chips I have from Rounders.
 The one that's that
 
 [00:34:12] Adam:  
-the ones that sit over here. Did we ever cover that on the website?
+The ones that sit over here. Did we ever cover that on the website?
 
 [00:34:16] Norm:  
 Maybe. God, we've been doing this for a long time.
@@ -1058,10 +1058,10 @@ That's right, and you're looking for the art department graphic designer that a 
 Yeah.
 
 [00:38:29] Norm:  
-to create all the decals and the stencils for this. Yeah,
+To create all the decals and the stencils for this. Yeah,
 
 [00:38:35] Adam:  
-and there's no then there's no graphic iconography in the film in KGB's place and Teddy's place.
+And there's no then there's no graphic iconography in the film in KGB's place and Teddy's place.
 
 [00:38:41] Jen Schachter:  
 Well, we were talking about earlier about like Eastern promises - that's a huge part of the movie - is the tattoos and the story that they tell
@@ -1082,7 +1082,7 @@ I also like that you've appropriately teased it, where you haven't actually desc
 Yeah,
 
 [00:39:25] Norm:  
-looks like
+Looks like
 
 [00:39:26] Adam:  
 I am curious too.
@@ -1109,7 +1109,7 @@ I'd say about 75%. Okay, and so then I sit there, and when I'm working on a proj
 Yeah,
 
 [00:43:34] Adam:  
-while thinking about the problems I don't. So the chips sit on the thing. Okay, they sit on the thing. Okay, they're going to sit this high. I don't know how high that's going to be, so I'm just going to make it overly long, and then I'll sort of pare it down. And it was this process of doing that, and it's all. All plywood construction. So now in the shop, as you've seen, Jen, we've gone with using every thickness of super high quality plywood. So I have like sixteenth inch that's like five ply, and eighth inch that's like 11 ply, and that allows me a freedom of construction because everything's going to be really rigid and easy to attach, easy to glue, and the finish is great. As you see, just matte black spray paint that looks really great.
+While thinking about the problems I don't. So the chips sit on the thing. Okay, they sit on the thing. Okay, they're going to sit this high. I don't know how high that's going to be, so I'm just going to make it overly long, and then I'll sort of pare it down. And it was this process of doing that, and it's all. All plywood construction. So now in the shop, as you've seen, Jen, we've gone with using every thickness of super high quality plywood. So I have like sixteenth inch that's like five ply, and eighth inch that's like 11 ply, and that allows me a freedom of construction because everything's going to be really rigid and easy to attach, easy to glue, and the finish is great. As you see, just matte black spray paint that looks really great.
 
 [00:44:18] Jen Schachter:  
 Yeah,
@@ -1148,13 +1148,13 @@ Well, thank you so much, Jen, for joining us this week. We hope you all out ther
 Oh, wait, no,
 
 [00:45:36] Norm:  
-one. We'll be we'll have another episode of Watchmen to digest in next week's episode.
+One. We'll be we'll have another episode of Watchmen to digest in next week's episode.
 
 [00:45:40] Adam:  
 Yes,
 
 [00:45:41] Norm:  
-two more episodes, I think.
+Two more episodes, I think.
 
 [00:45:42] Adam:  
 Oh, and then we'll have to do a full spoiler.
@@ -1163,7 +1163,7 @@ Oh, and then we'll have to do a full spoiler.
 I think
 
 [00:45:44] Adam:  
-full spoiler cast, 100% of Watchmen and Mandalorian.
+Full spoiler cast, 100% of Watchmen and Mandalorian.
 
 [00:45:47] Norm:  
 Yeah,

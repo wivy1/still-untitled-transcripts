@@ -50,7 +50,7 @@ Okay. Okay, I think it might be time to start on Cain
 Yay!
 
 [00:00:55] Adam:  
-because I broke him out the other day. He still needs some machine parts, so maybe. Well, let's just do some business on the while people listen. We'll get Brett Foxwell in while you're working on it to machine some parts and get it standing better.
+Because I broke him out the other day. He still needs some machine parts, so maybe. Well, let's just do some business on the while people listen. We'll get Brett Foxwell in while you're working on it to machine some parts and get it standing better.
 
 [00:01:11] Kayte:  
 That would be fantastic. I love working with Brett.
@@ -68,7 +68,7 @@ Yes.
 Yeah, well, I'm. I'm kind of scoping out places potentially for the future. So
 
 [00:01:25] Adam:  
-you came to the most expensive city in the world.
+You came to the most expensive city in the world.
 
 [00:01:27] Melissa:  
 Yeah, I mean New York. New York is really great too, right?
@@ -104,7 +104,7 @@ Mm-hmm. You've got some of those.
 I have a gorget,
 
 [00:02:03] Melissa:  
-headdresses, and so all of them are a little bit more multifunctional because that's important to me. I want the versatility. But the same thing with the gauntlets. And if you're a gaming fan, are you guys game right? Or you like?
+Headdresses, and so all of them are a little bit more multifunctional because that's important to me. I want the versatility. But the same thing with the gauntlets. And if you're a gaming fan, are you guys game right? Or you like?
 
 [00:02:14] Adam:  
 I played millipede, and that's it.
@@ -113,7 +113,7 @@ I played millipede, and that's it.
 I'm aware of it. Yeah,
 
 [00:02:17] Melissa:  
-but in games, you acquire higher level armor.
+But in games, you acquire higher level armor.
 
 [00:02:21] Norm:  
 Yes, right, of course.
@@ -152,7 +152,7 @@ Yeah, thank you. I mean, it's interesting just because like some people won't us
 Yeah,
 
 [00:03:28] Melissa:  
-and if you want to see later, you'll see the difference.
+And if you want to see later, you'll see the difference.
 
 [00:03:31] Adam:  
 Oh, totally.
@@ -167,10 +167,10 @@ So we recently sent a crew to your space to do some filming, which will be revea
 Yeah,
 
 [00:03:45] Adam:  
-and I think it's a really great object lesson for listeners of Tested and anyone who comes across this podcast because. We all have limitations in our spaces. I'd love to be able to drive my car in my space. It's too small for two people, right? It becomes really, really tight when two people are moving around. Everybody's space presents different challenges, and I've asked people to tweet their tiny shops, their closet sewing kits, and things like that because I find it really inspiring. But your space is tight and difficult to work in a way
+And I think it's a really great object lesson for listeners of Tested and anyone who comes across this podcast because. We all have limitations in our spaces. I'd love to be able to drive my car in my space. It's too small for two people, right? It becomes really, really tight when two people are moving around. Everybody's space presents different challenges, and I've asked people to tweet their tiny shops, their closet sewing kits, and things like that because I find it really inspiring. But your space is tight and difficult to work in a way
 
 [00:04:16] Melissa:  
-that's uncomfortable.
+That's uncomfortable.
 
 [00:04:18] Adam:  
 Well, I am amazed at the output you bring out of that space, and I am curious. Like you've been clearly working ever since you were last here. How many hours a week do you put into that space? Do you work out of there?
@@ -197,7 +197,7 @@ Because, I mean, I'm fortunate that I love
 Yeah.
 
 [00:05:14] Melissa:  
-designing these things, but I'm also fortunate that I found what I loved along the way.
+Designing these things, but I'm also fortunate that I found what I loved along the way.
 
 [00:05:19] Adam:  
 Yeah.
@@ -227,13 +227,13 @@ As that's what I've always struggled with myself. It's like, am I doing this rig
 Yeah,
 
 [00:07:36] Norm:  
-and the feedback loops that you get from the work, like from putting pictures online,
+And the feedback loops that you get from the work, like from putting pictures online,
 
 [00:07:40] Melissa:  
 Yeah,
 
 [00:07:40] Norm:  
-and sharing that stuff, and being surrounded by like-minded people, like I'm sure that helps.
+And sharing that stuff, and being surrounded by like-minded people, like I'm sure that helps.
 
 [00:07:44] Melissa:  
 Yeah,
@@ -293,7 +293,7 @@ Yeah, but I mean, I don't know for other people. I know for me, since I'm split 
 Yeah.
 
 [00:10:43] Melissa:  
-thinking because those are still two separate companies. You're working with students and teachers and pianos and stuff. Lumecluster is. Fantasy armor, yeah, totally similar, right? It's totally similar, but it's also like you know those interruptions and maybe I shouldn't say interruptions, but those shifts can also really be a drag sometimes. But still, things have to be done. But people think that you know it's got to be. They think it's just a switch.
+Thinking because those are still two separate companies. You're working with students and teachers and pianos and stuff. Lumecluster is. Fantasy armor, yeah, totally similar, right? It's totally similar, but it's also like you know those interruptions and maybe I shouldn't say interruptions, but those shifts can also really be a drag sometimes. But still, things have to be done. But people think that you know it's got to be. They think it's just a switch.
 
 [00:11:11] Adam:  
 Yeah, you're supposed to just go gear switching is maybe the most tiring thing.
@@ -302,7 +302,7 @@ Yeah, you're supposed to just go gear switching is maybe the most tiring thing.
 Yeah, and I think people, myself included we beat ourselves up way too much, and I still have trouble with that. But
 
 [00:11:23] Kayte:  
-you beat yourself up about beating yourself up.
+You beat yourself up about beating yourself up.
 
 [00:11:25] Melissa:  
 Yeah, I feel bad. I feel bad about feeling bad, and then I feel worse because I I tell myself I shouldn't worry, and then I worry about worrying, and then it just becomes this awful cycle.
@@ -341,7 +341,7 @@ I hope so. I'm gonna pitch that one. And so right now it's this tiny space, and 
 Yep.
 
 [00:14:43] Kayte:  
-because it's quite a tall space.
+Because it's quite a tall space.
 
 [00:15:01] Adam:  
 Oh, good.
@@ -368,7 +368,7 @@ Very positive, and he can adjust the shelves constantly to the needs of the clos
 And they don't come out from the wall a lot
 
 [00:16:40] Adam:  
-because no, no, he's got shallow shelves. He's got like eight inch deep, but it gives him. This is the problem: is committing to a -
+Because no, no, he's got shallow shelves. He's got like eight inch deep, but it gives him. This is the problem: is committing to a -
 
 [00:16:46] Kayte:  
 'Cause you're constantly rearranging. Yeah, every time, like every time you see one of those beautiful pegboards, and there's the outline of every tool, and I'm sitting there going. What happens when I get a new tool? Like, I've committed already. This is my only layout I'm allowed to have. So, how do you change that? I like being able to add.
@@ -380,7 +380,7 @@ Okay, your shop is that at your house or is that a place you rent?
 Currently the small space is what I rent. The barn will go on my property. So,
 
 [00:17:12] Norm:  
-do you guys have thoughts about? I don't like having the place where I work be at home. I feel like it's tough to do this thing. I would rather rent a location that can keep messy. And when I'm there, that's the only thing I'm working on.
+Do you guys have thoughts about? I don't like having the place where I work be at home. I feel like it's tough to do this thing. I would rather rent a location that can keep messy. And when I'm there, that's the only thing I'm working on.
 
 [00:17:26] Kayte:  
 Originally, I thought that's what I wanted, and I'll tell you this. So, before I had space in my house, but I wanted somewhere external. So, I started renting a studio space, and I found that I would find any excuse possible not to go there. I would be on my living room floor with everything spread out, and it's just like, wait, I'm paying for a space. Why am I doing this? And so, the idea of having a place in my house or like just outside my house on my property. Where I'm there, I can't have an excuse not to go in and get to work, and I can stay in my pajamas. I can do whatever I want. I really like having it as close as possible. Now,
@@ -515,19 +515,19 @@ I'm going to change the topic,
 Yeah, go ahead.
 
 [00:30:05] Norm:  
-real quick. You mentioned theater,
+Real quick. You mentioned theater,
 
 [00:30:06] Adam:  
 Yeah,
 
 [00:30:06] Norm:  
-and working in local theater. Well, I'm sure we all saw the local theater
+And working in local theater. Well, I'm sure we all saw the local theater
 
 [00:30:11] Adam:  
 Oh my God!
 
 [00:30:11] Norm:  
-in New Jersey.
+In New Jersey.
 
 [00:30:13] Adam:  
 Yes, the Bergen, New Jersey, version of Alien made by high school students with costumes and a full Xenomorph. They did the film exactly. Wait till Norm shows you the pictures.
@@ -572,10 +572,10 @@ Bergen, New Jersey, three staff, 20 high school students with no budget. They di
 Every scene
 
 [00:31:10] Norm:  
-in every scene
+In every scene
 
 [00:31:12] Adam:  
-with a couple of extended scenes, so that they could initiate costume changes. So at one point, while they're like getting Kane's chestburster ready, the or no no no no later on. At one point, there a big costume change is happening, and they just the alien goes out into the audience and interacts with the crowd, so that they have time to change.
+With a couple of extended scenes, so that they could initiate costume changes. So at one point, while they're like getting Kane's chestburster ready, the or no no no no later on. At one point, there a big costume change is happening, and they just the alien goes out into the audience and interacts with the crowd, so that they have time to change.
 
 [00:31:29] Norm:  
 It's you can Google it's Bergen, yeah, and then like there's a scene at the end, the aliens climbing out from behind the curtains. They have the white spacesuit, the Nostromo spacesuit, and I think they're gonna film. They're gonna film it
@@ -584,7 +584,7 @@ It's you can Google it's Bergen, yeah, and then like there's a scene at the end,
 Really?
 
 [00:31:43] Norm:  
-with multi cameras.
+With multi cameras.
 
 [00:31:46] Adam:  
 When can I? I want to be there. I want to go to there. I want to help them make more props.
@@ -617,7 +617,7 @@ The Variety article retweet.
 Yeah, no, I bet
 
 [00:32:06] Norm:  
-with your tweet. [unclear: I'm more uplisted / I'm more on listening than]
+With your tweet. [unclear: I'm more uplisted / I'm more on listening than]
 
 [00:32:09] Adam:  
 Oh, my flying spaghetti monster! I need to see this. Wow.
@@ -626,7 +626,7 @@ Oh, my flying spaghetti monster! I need to see this. Wow.
 Yeah,
 
 [00:32:12] Adam:  
-that was my tweet, my big tweet. Do you think we should convince them to do RoboCop next month?
+That was my tweet, my big tweet. Do you think we should convince them to do RoboCop next month?
 
 [00:32:16] Kayte:  
 Please.
@@ -692,7 +692,7 @@ Where's the Glee show, but for the theater department?
 For the theater nerds
 
 [00:34:01] Norm:  
-and the shop. Yeah.
+And the shop. Yeah.
 
 [00:34:04] Adam:  
 Look, I feel like there's a place for tested to. The next high school that wants to make a version of Alien, I would like to go help them.
@@ -755,7 +755,7 @@ Definitely, I've had that was one thing that I really liked about any time somet
 No, Phil. Phil. I mean, he might present as a cranky old man, but I think of him like Jonesy from Alien. Like he's a big tabby. He's a big cuddly tabby cat. Sorry, Phil. I gave away your secret. Not that I've snuggled with Phil, but
 
 [00:36:57] Norm:  
-and he walks among monsters.
+And he walks among monsters.
 
 [00:37:00] Adam:  
 He does walk among monsters. Well, I think that's a good place.

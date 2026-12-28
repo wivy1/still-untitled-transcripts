@@ -71,7 +71,7 @@ I'm over segueing, Norm.
 Yeah. So
 
 [00:02:20] Adam:  
-under segue me.
+Under segue me.
 
 [00:02:21] Norm:  
 Well, next Thursday, you guys will both be in the middle of Project Egress.
@@ -89,7 +89,7 @@ Sure. Yeah. So we're undertaking a sort of I don't know our own honorary hatch r
 Exactly.
 
 [00:03:26] Jen Schachter:  
-and so it was this really horrible tragedy. And out of that came a need to redesign that hatch door with sort of minimal changes to the actual command module. So they had to reverse engineer and make this door that could be opened in three seconds.
+And so it was this really horrible tragedy. And out of that came a need to redesign that hatch door with sort of minimal changes to the actual command module. So they had to reverse engineer and make this door that could be opened in three seconds.
 
 [00:03:41] Adam:  
 And this is this that last the caveat you gave is really really significant here because not many people realize. How many different teams of tens of thousands of people were working on all the systems to get us to the moon, and so the exterior, the interior, all the different pieces of the command module all had to work in concert with each other. And so to pull off a door and then decide to put in a completely new, redesigned door without altering or getting in the way of anything else that had been designed is a tremendous engineering achievement.
@@ -134,7 +134,7 @@ Right.
 So in my research, I found all this really amazing stuff. But one of my favorite pictures that I came across is a sort of a wide shot of the manufacturing facility. I think it's - I believe it was North American Rockwell. I think at the time was the name of the company, which has since been acquired and acquired by Boeing. But their facility was in Downey, California, and it's a wide shot of the whole the floor. And there are these conical wooden structures made out of plywood that look like cabinets. And it's prototypes of the command module, but they're in like the most basic everyday materials. And for me, as someone who's not an engineer, that was like it just made it more accessible and tangible to be like these people weren't wizards; they were real people that had to solve and figure out all the shapes, and that was really cool. Oh,
 
 [00:06:30] Adam:  
-the cat! You specifically called that picture out to me a few weeks ago, and I agree with you. It's remarkable, especially because it does make the whole process more accessible. In film, we would before we build anything, whether it's a prop or a set, we build a foam core or cardboard mock-up of it in order to get to know it. And again, yeah, you tend to think in the abstract, like oh, all those brilliant men and women that got us to the moon. And it's like no, they were just building a whole bunch of command modules and seeing which ones were the easiest to fit inside. And that's the only way you can actually do it is to make it and climb in it.
+The cat! You specifically called that picture out to me a few weeks ago, and I agree with you. It's remarkable, especially because it does make the whole process more accessible. In film, we would before we build anything, whether it's a prop or a set, we build a foam core or cardboard mock-up of it in order to get to know it. And again, yeah, you tend to think in the abstract, like oh, all those brilliant men and women that got us to the moon. And it's like no, they were just building a whole bunch of command modules and seeing which ones were the easiest to fit inside. And that's the only way you can actually do it is to make it and climb in it.
 
 [00:07:02] Jen Schachter:  
 Yeah, yeah. And we, I worked on a cardboard prototype of just the hatch and the stand here a couple of days ago, and I was marveling at how tiny it is. Like I actually finally built it to scale and stood next to it, and I was like, this is really small. Yeah. The window is like it's like a little porthole. It's tiny.
@@ -155,7 +155,7 @@ Well, they were. They had scanned the command module itself,
 Mm-hmm.
 
 [00:07:51] Adam:  
-and in doing so, had uncovered some wonderful little details, handwritten notes and things like that.
+And in doing so, had uncovered some wonderful little details, handwritten notes and things like that.
 
 [00:07:56] Unknown speaker:  
 Mm-hmm.
@@ -167,7 +167,7 @@ But they had never gotten around to refining the hatch scan until we reached out
 Mm-hmm.
 
 [00:08:10] Adam:  
-who was such a freaking rock star on this project. I mean, it's he's his talent at 3D construction and design and engineering is remarkable. Also, because he's, it's only been dawning on him slowly that it's a genuine and abiding skill he possesses, right?
+Who was such a freaking rock star on this project. I mean, it's he's his talent at 3D construction and design and engineering is remarkable. Also, because he's, it's only been dawning on him slowly that it's a genuine and abiding skill he possesses, right?
 
 [00:08:31] Unknown speaker:  
 Yeah.
@@ -185,7 +185,7 @@ The gearbox. He put he tweeted the gearbox the other day. He managed to reach ou
 Yeah,
 
 [00:09:14] Adam:  
-how much detail.
+How much detail.
 
 [00:09:14] Jen Schachter:  
 Yeah, and he you know he based it off of the scan, so it's directly modeled off of the drawings and the original scan data. So it's perfectly to scale. I mean, it's as close as I think we could ever get to having a real model of a piece of space hardware that's fully functioning. It’s, I mean, it’s like it's amazing. I know Andrew is listening and he's building this with us currently as this is airing, and it's like. Andrew, you did an amazing job.
@@ -200,7 +200,7 @@ Yeah, oh, I think almost 45 other makers that we've curated and recruited
 Yeah.
 
 [00:09:51] Jen Schachter:  
-to represent lots of different mediums and techniques. There's machinists, there's electronics artists, there's woodworkers, and a piece in ceramic. There, it's a wide range of different materials.
+To represent lots of different mediums and techniques. There's machinists, there's electronics artists, there's woodworkers, and a piece in ceramic. There, it's a wide range of different materials.
 
 [00:10:03] Norm:  
 So it's different than you know when we the builders, the past kind of collaborative projects you've done, where the sculptures have been kind of jigsawed together. How did you decide how to split apart the model that Andrew had done and distribute that between these collaborators?
@@ -251,7 +251,7 @@ Yeah, everyone will have a different interpretation, and some of them will be wa
 Yeah, struggling to visualize what that is, individually I’ve seen, right? But like, yeah,
 
 [00:14:03] Adam:  
-what was that great description someone used that it's like a calico exquisite corpse?
+What was that great description someone used that it's like a calico exquisite corpse?
 
 [00:14:07] Jen Schachter:  
 Yeah, like exquisite corpse. You know those things where you fold the paper and draw, and, uh, yeah, it'll be very much like that. We have no idea because we haven't. I've seen individual parts, but we haven't seen them all laid out next to each other. So
@@ -287,7 +287,7 @@ Well, and that everyone gets to see it and go. I contributed to that.
 Yeah,
 
 [00:15:41] Adam:  
-that was I. I was one of the people. That's awesome.
+That was I. I was one of the people. That's awesome.
 
 [00:15:44] Norm:  
 I'm blown away by just how many different programs they have going on next week or this week as you’re listening to this to celebrate the occasion. There’s the projection mapping they have announced for Washington Monument.
@@ -332,7 +332,7 @@ I do. It's required. I am not going to Comic Con for the first time in 12 years.
 And then, in terms of the other things happening, I think we can say that SFMOMA is doing something interesting. They have an exhibit. They’ve announced
 
 [00:18:48] Adam:  
-the night after. Sorry, yeah. So this goes up on the 16th.
+The night after. Sorry, yeah. So this goes up on the 16th.
 
 [00:18:51] Norm:  
 Yes, the Tuesday. Yep. That’s
@@ -395,7 +395,7 @@ how it helps the object tell its own story. I every time I see a little custom h
 Yeah,
 
 [00:21:17] Norm:  
-and the meeting of the objects themselves too, because while you have the four suits there, they're arranged in a way alongside other suits, which is a way where you’ve never been able to see your suits.
+And the meeting of the objects themselves too, because while you have the four suits there, they're arranged in a way alongside other suits, which is a way where you’ve never been able to see your suits.
 
 [00:21:28] Adam:  
 Oh, and they also have a three-foot diameter model of the space station from 2001, lovingly built by Steve Neill, in what I think was like 40 days flat.
@@ -554,7 +554,7 @@ Because we have a lot of tools,
 Logistics.
 
 [00:28:12] Adam:  
-costumes, pieces, logistics, materials to take with us to make sure this build goes smoothly. I'm sorry for the clicking. I can't stop playing with this magnet. I apologize. It's all my fault. There we go. Magnet gone.
+Costumes, pieces, logistics, materials to take with us to make sure this build goes smoothly. I'm sorry for the clicking. I can't stop playing with this magnet. I apologize. It's all my fault. There we go. Magnet gone.
 
 [00:28:27] Norm:  
 And we have camera crews going to DC. We have camera crews going to San Diego with me, so we're gonna have a ton of this content rolling out on the site. Like I'm envious of all of us. Everything we're doing next week.
@@ -566,7 +566,7 @@ Are you going to get some time in San Diego to do a photo?
 I hope so. Yeah,
 
 [00:28:45] Adam:  
-this is really important. I miss those when you don't get to do a photo one.
+This is really important. I miss those when you don't get to do a photo one.
 
 [00:28:47] Norm:  
 I think I we're there fewer days this year, but I'm going to definitely spend some time. Because Kishore's going to be down there with me. I'm going to hang out with him. Probably meet up with Frank down there.

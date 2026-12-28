@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Adam:  
 Hello, guys.
@@ -62,10 +62,10 @@ So it's less about the protection for your clothes because you're not welding no
 Yeah.
 
 [00:02:07] Norm:  
-and just kind of hose yourself clean with air afterward. It's about the tool access, and looks like the apron you have has right in the center of your chest places for your Pica pens, your pencil. It's
+And just kind of hose yourself clean with air afterward. It's about the tool access, and looks like the apron you have has right in the center of your chest places for your Pica pens, your pencil. It's
 
 [00:02:20] Adam:  
-it's fantastic. I've got two loops for little thwackers that I can carry on my belt. It's got a plethora of pockets, and I'm really digging this one. Right here's my square. It was in the wrong pocket.
+It's fantastic. I've got two loops for little thwackers that I can carry on my belt. It's got a plethora of pockets, and I'm really digging this one. Right here's my square. It was in the wrong pocket.
 
 [00:02:37] Norm:  
 Anyway, utility belt, utility apron.
@@ -113,7 +113,7 @@ She does.
 And there she goes. And
 
 [00:06:05] Will:  
-on a walk. Hi, Maggie.
+On a walk. Hi, Maggie.
 
 [00:06:07] Adam:  
 She just wanted a little bit of.
@@ -167,7 +167,7 @@ Good God, he's almost 40 years old in 1940, and he looks like that.
 Wow,
 
 [00:07:28] Norm:  
-he's pretty old in North by Northwest.
+He's pretty old in North by Northwest.
 
 [00:07:30] Adam:  
 John Landis told me that the old Hollywood stars like Cary Grant literally glowed like they had a light inside them. Like it was really like it was so. It there was such a aura around them, and I was like, " What about someone like Bill - George Clooney?" He was like, " Ha, no, Bill Clinton's the closest we got."
@@ -191,7 +191,7 @@ So and we're gonna do
 Yeah,
 
 [00:08:07] Norm:  
-we're gonna do like a whole spoiler discussion about it. But it's you know it's a 60 year old film now, so there's not much to spoil. But if you haven't seen it is on the
+We're gonna do like a whole spoiler discussion about it. But it's you know it's a 60 year old film now, so there's not much to spoil. But if you haven't seen it is on the
 
 [00:08:15] Adam:  
 80-year-old film.
@@ -209,7 +209,7 @@ It's 2020.
 Forever. It's 2000 in my head. That's how old we are when we think it's always
 
 [00:08:25] Adam:  
-forever. It's 2000 in my head is the lead single of Norm's boy band.
+Forever. It's 2000 in my head is the lead single of Norm's boy band.
 
 [00:08:30] Will:  
 That's a Stephen King thing. He says that we always picture ourselves. Our mental picture of ourselves is locked when we turn 19, and you always imagine yourself at 19 from that point forward.
@@ -245,7 +245,7 @@ Yeah no
 Yeah
 
 [00:09:15] Norm:  
-well the premise is Rosalind Russell and Cary Grant were married. She was a reporter. He was the editor of a newspaper, and she's going to tell him that she's getting remarried and that she's getting married tomorrow. Essentially, the final goodbye, and she's leaving that life.
+Well the premise is Rosalind Russell and Cary Grant were married. She was a reporter. He was the editor of a newspaper, and she's going to tell him that she's getting remarried and that she's getting married tomorrow. Essentially, the final goodbye, and she's leaving that life.
 
 [00:09:33] Adam:  
 And he's a big time New York, right? New York City.
@@ -293,7 +293,7 @@ Have a seat.
 Sure,
 
 [00:11:28] Adam:  
-have a seat.
+Have a seat.
 
 [00:11:30] Norm:  
 So, Will
@@ -305,13 +305,13 @@ mom has been sorting Legos for weeks now.
 Hey,
 
 [00:11:36] Norm:  
-well, it was 100% intentional. So,
+Well, it was 100% intentional. So,
 
 [00:11:39] Will:  
 Okay,
 
 [00:11:39] Norm:  
-it was in the script.
+It was in the script.
 
 [00:11:40] Adam:  
 I am curious about what I am curious about. I mean, you were young when this movie came out, but like when you were a teenager, were movies like this kind of the norm? Was that like what you expected from a movie, a screwball comedy?
@@ -353,7 +353,7 @@ Her fiancé arrested three times in one day.
 Yeah, yeah, kidnapping the mother-in-law and hauling her off, maybe to her doom. But it turns out she was okay. Maybe a little ruffled. Like,
 
 [00:13:28] Karen (Adam's mother):  
-let me mention one thing in here which really struck me in the middle of all of this.
+Let me mention one thing in here which really struck me in the middle of all of this.
 
 [00:13:32] Adam:  
 Well, we're going to get to this in just a second.
@@ -365,7 +365,7 @@ Okay.
 Yeah, we're moving our way towards the super darkness
 
 [00:13:38] Karen (Adam's mother):  
-because that's.
+Because that's.
 
 [00:13:39] Adam:  
 No, I know both of us. Yeah, okay, go ahead.
@@ -437,7 +437,7 @@ Yeah.
 But, And there's also some really like beautifully efficient character development within the script and the performance. When Rosalind Russell, the first shot is her walking into the newsroom. You watch her walking in, saying hello to everybody, and right away you're on her side. You see that everyone really likes her. You see that they like her for the right reasons. There's all these hardened reporters, and she's wearing some couture weirdness, with like stripes and stuff, and
 
 [00:18:05] Will:  
-the made for black and white movies striped jacket. Yeah.
+The made for black and white movies striped jacket. Yeah.
 
 [00:18:08] Adam:  
 And then she fits right in. By the way, it was hard for me to find a non-colorized version of this film, but I did.
@@ -446,16 +446,16 @@ And then she fits right in. By the way, it was hard for me to find a non-coloriz
 Oh. Oh. It was on Criterion
 
 [00:18:15] Will:  
-version
+Version
 
 [00:18:16] Norm:  
-one.
+One.
 
 [00:18:17] Adam:  
 Oh, I didn't watch it on Criterion. I watched it on right. Okay, I forgot the Criterion bit. But I found a nice crisp copy, and the cinematography is also gorgeous. The newsroom is an incredible set. All these actors is really well done. Come on, man. No. She just wants
 
 [00:18:33] Will:  
-to. Just rejected over and over again.
+To. Just rejected over and over again.
 
 [00:18:37] Adam:  
 Welcome to my world.
@@ -473,7 +473,7 @@ Well, but I mean, when but did was the movie supposed to take place in the '20s 
 I think it was contemporary
 
 [00:19:41] Norm:  
-contemporary.
+Contemporary.
 
 [00:19:41] Adam:  
 Right.
@@ -503,7 +503,7 @@ it's not just that it's a woman whose only connection to the story is that she s
 Yeah,
 
 [00:20:29] Will:  
-and then was hooked to him in the press.
+And then was hooked to him in the press.
 
 [00:20:31] Adam:  
 Yeah,
@@ -548,7 +548,7 @@ Oh, right, because he's being tried for murder because he shot a black policeman
 Right, and the mayor doesn't want to lose the black community's vote in the next election on Tuesday, so they have to hang the guy. And the guy who I don't know who plays the murderer, but he's he plays such a '40s sad sack in like
 
 [00:21:32] Adam:  
-he's literally like I didn't do it.
+He's literally like I didn't do it.
 
 [00:21:32] Will:  
 I feel really upset.
@@ -578,7 +578,7 @@ right? So you're saying
 [cheaper?]
 
 [00:22:54] Norm:  
-the audience expected that because of the chaos happening in the real world, and so for it to be believable. They had to be cynical that way.
+The audience expected that because of the chaos happening in the real world, and so for it to be believable. They had to be cynical that way.
 
 [00:23:03] Adam:  
 I what by the end of the film, I found myself wondering. Look, if I was friends with David Fincher, and I wish I was. If I knew David Fincher, I would call him up and say, " I think you should watch this movie, and I think you should attempt to make a serious non-comedy version of this, where it's all sold." Because
@@ -602,10 +602,10 @@ But let me point out the way Rosalind Russell bribes the jailer.
 Just like,
 
 [00:24:29] Adam:  
-oh yeah,
+Oh yeah,
 
 [00:24:30] Karen (Adam's mother):  
-everyday event as she goes in there.
+Everyday event as she goes in there.
 
 [00:24:33] Will:  
 Well, but I so we touch on this earlier. I really don't think Rosalind Russell did all that many awful things. The bribing the jailer is maybe the worst one, right?
@@ -626,7 +626,7 @@ It was so interesting to see their professional courtesies they would extend eac
 No, and then we
 
 [00:26:10] Norm:  
-have a relation to. Yeah.
+Have a relation to. Yeah.
 
 [00:26:11] Adam:  
 When you see them all, like you were saying, Norman, when you see them all jump on the phone and you hear five different reporters' versions of the story, none of them are similar and none of them reflect reality.
@@ -647,7 +647,7 @@ I was rooting for him. I was.
 You were?
 
 [00:26:56] Karen (Adam's mother):  
-back together.
+Back together.
 
 [00:26:57] Will:  
 You can't root against Cary Grant.
@@ -725,10 +725,10 @@ And most of those are character studies. I mean, not a lot happens because the e
 Yeah, and I think this was what three sets in this whole, three or four sets maybe in this whole
 
 [00:31:59] Will:  
-newsroom,
+Newsroom,
 
 [00:32:01] Adam:  
-and it all takes place inside of like 18 hours.
+And it all takes place inside of like 18 hours.
 
 [00:32:03] Norm:  
 Yes, yeah, it's yeah, super, super fast.
@@ -782,7 +782,7 @@ And I'm not even sure. I mean, I recognize that there's a lot of classism going 
 Doesn't have that. Right, right. It's just it's very surface level for the laughs. It's a really interesting pairing comparison because the more I think about it, it's absolutely right. It's the same, essentially, very similar plots: a woman about to get married and an ex-husband trying to get her back. But the way it all resolves and is very
 
 [00:36:03] Adam:  
-well. And everybody, everybody I've ever told Philadelphia stories is one of my all-time favorite films, says, " Oh, you got to watch His Girl Friday. It's as good, if not better." And I mean, it is amazing, but for me, it's not nearly in the same category.
+Well. And everybody, everybody I've ever told Philadelphia stories is one of my all-time favorite films, says, " Oh, you got to watch His Girl Friday. It's as good, if not better." And I mean, it is amazing, but for me, it's not nearly in the same category.
 
 [00:36:18] Will:  
 Well, if you want that emotional catharsis in His Girl Friday, they've already like that time in their relationship is past, right?
@@ -803,7 +803,7 @@ I'm doing that a lot now too. I'm watching a lot of the old films on Criterion, 
 Yeah,
 
 [00:37:26] Norm:  
-like I said last week, I think I was watching What's Up Doc? It's a Barbra Streisand, Ryan O'Neal film, and Ryan O'Neal is that's Ryan Reynolds, right? In a modern movie today, that would be that role.
+Like I said last week, I think I was watching What's Up Doc? It's a Barbra Streisand, Ryan O'Neal film, and Ryan O'Neal is that's Ryan Reynolds, right? In a modern movie today, that would be that role.
 
 [00:37:43] Adam:  
 Yeah, totally, totally. Ryan O'Neal, Oh my God,
@@ -860,7 +860,7 @@ And Ralph Bellamy was at the peak of his fame.
 Oh yeah,
 
 [00:39:30] Adam:  
-in 1940, right?
+In 1940, right?
 
 [00:39:32] Will:  
 Yeah,

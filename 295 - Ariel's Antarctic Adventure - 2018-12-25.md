@@ -56,7 +56,7 @@ He had a lot of like he sounded kind of like he might have been a janitor. I thi
 I mean, for me, it was certainly difficult. I spent five years trying to get a grant, and this grant was the NSF Antarctic Artists and Writers Grant, which is amazing because it's a grant that you know they send artists and writers down to Antarctica and they get to explore and do a bunch of awesome stuff. And so I figured, well, this might be you know my really good shot because I went to art school, and even though I do all the sciencey stuff now I still do artsy stuff as well. So I applied for this for five years, and I finally finally got it. So my path was a little bit strenuous. But
 
 [00:02:03] Will:  
-but I mean that that doesn't sound It doesn't like he. I know a lot of people apply a lot to get to go just for any period of time. So, what was your pitch? You were you. I'm going to go down and document stuff. I'm going to make art with things that are only available materials that are only available in Antarctica.
+But I mean that that doesn't sound It doesn't like he. I know a lot of people apply a lot to get to go just for any period of time. So, what was your pitch? You were you. I'm going to go down and document stuff. I'm going to make art with things that are only available materials that are only available in Antarctica.
 
 [00:02:24] Ariel:  
 Yeah, I mean, so my whole pitch was looking at life underneath the ice, the microbial life beneath the ice, and so I was working with ice divers who were getting samples for me from the sea floor. I was working with researchers. We hiked up a glacier and we got to drill into the top of a glacier and like I got to look at the microbes that live on tops of glaciers and frozen lakes and subglacial pools and all these different locations. And this is my pitch was the fact that a lot of people when they think about Antarctica they think it's you know barren and lifeless except for maybe penguins. And so I really wanted to showcase how Antarctica is kind of an oasis or a Serengeti of life and show. All of the life that actually exists there. So, what I was doing was actually doing microscopy of all of these different little microorganisms and doing video microscopy because there's not a lot of images or videos of what these microorganisms look like in Antarctica.
@@ -107,10 +107,10 @@ But I mean, that's still a tiny town by like North American standards.
 It's way more than the thing, though. The thing you have like
 
 [00:06:37] Will:  
-well, that's a dozen,
+Well, that's a dozen,
 
 [00:06:38] Norm:  
-dozen or two people, and that's when I think of like remote base.
+Dozen or two people, and that's when I think of like remote base.
 
 [00:06:41] Ariel:  
 And I was in locations where I was only with like eight people. So when I was in the dry valleys, which is a helicopter ride away from McMurdo, these are locations that very few people who go to Antarctica can go. And yeah, the campsites that I was at, and I was camping like in the valleys of mountains, like only had eight people. So for 10 days, I was sleeping in five degree Fahrenheit weather in a normal camping tent, which was intense. And yeah, and the camps were like eight people or so.
@@ -143,10 +143,10 @@ You just use rocks around the area to sort of weigh down the tent, and then yeah
 So, Will's analogy for McMurdo Base it wasn't 1,000 people; they were up to 1,000,
 
 [00:08:36] Ariel:  
-up to
+Up to
 
 [00:08:36] Norm:  
-like a small town, or as I would think of it, that's high school, the crew contingent of the Enterprise, right? Right, or did it have a small town feel?
+Like a small town, or as I would think of it, that's high school, the crew contingent of the Enterprise, right? Right, or did it have a small town feel?
 
 [00:08:51] Ariel:  
 It definitely did, but in I would say a positive way. So a lot of people equate McMurdo to being like a mining town, and certainly in appearance it has that because yeah, there's a lot of tractors, there's a lot of like industrial machines around and everything. But life at McMurdo is actually kind of comfortable. Like if you're not doing field work a lot, so you know they've got two bars, they've got a coffee shop, they've got a huge laboratory which I worked in, and they've got the galley, which is the big cafeteria where everyone has the same meal times and everything. And so it's I don't know. It was really it was comfy. And the thing that really struck me about McMurdo the most that I wasn't expecting was just how friendly everyone is. Just everyone is extremely friendly, and I wasn't really expecting that. Not that I thought they were going to be unfriendly, but in a lot of science communities, there's a lot of you know prove yourself sort of behavior and things like that. And I just didn't get that at all in McMurdo. Like everyone was here in Antarctica, and everyone respected everyone else, and it was just really fantastic.
@@ -182,7 +182,7 @@ That really is like the Thing.
 So it goes from like 900 to 150 ish. And so once the summer starts up, all these people who have sort of been in hermit mode and in eternal darkness, suddenly there's all these people who are like really excited. It's like, who are you? How are you doing? And they're a bit like, whoa! Like I have to wait in line for food, and all these people are too joyful, and you know stuff like that. So
 
 [00:12:30] Will:  
-what? So okay. So you said the people there in the winter have a lot of video games and stuff like that. What like when you're packing for Antarctica, like how much stuff do you like when you get there? This like here's the last person's coat. This one looks like it'll fit you. Smack it on. Are you responsible for bringing everything that you're going to need and like survival gear and the whole thing?
+What? So okay. So you said the people there in the winter have a lot of video games and stuff like that. What like when you're packing for Antarctica, like how much stuff do you like when you get there? This like here's the last person's coat. This one looks like it'll fit you. Smack it on. Are you responsible for bringing everything that you're going to need and like survival gear and the whole thing?
 
 [00:12:48] Ariel:  
 So essentially, there is like a quartermaster of sorts in New Zealand when you land in New Zealand from the U.S. And they give you all of your external gear. So they give you a big parka. They give you know some snow overalls. They give you gloves and goggles and boots that are way too huge for everyone and are really cumbersome, but So all your external stuff they give you, they issue you, but everything that goes beneath that you have to bring yourself. So you've got to do all your base layers, all your mid layers, you know, everything else, sunglasses, everything like that. And for me, as someone who doesn't go skiing or snowboarding and doesn't go camping, I had to do a lot of shopping before I went and buy a lot of gear that I knew nothing about prior. But now I just had a friend who was going to spend a few days in Antarctica, and I was just like, oh yeah, you definitely want these socks and you want this base layer pant, and so now I feel like I know what to bring.
@@ -236,7 +236,7 @@ So I know you probably posted pictures of the stuff to your Instagram and Twitte
 I mean, it definitely has, and I would actually say you know most government facilities, NASA included, are not like all sleek and clean, like
 
 [00:17:03] Norm:  
-not the way you see in the Martian.
+Not the way you see in the Martian.
 
 [00:17:04] Ariel:  
 No,
@@ -284,7 +284,7 @@ Yeah, so I sit on the sides on the walls, and they had like huge pallets of carg
 And it opens up in the back, and
 
 [00:20:15] Will:  
-you put on your halo mask, and the Tom Cruise jumps out and you follow after.
+You put on your halo mask, and the Tom Cruise jumps out and you follow after.
 
 [00:20:18] Ariel:  
 Yeah, so that was actually pretty comfortable considering on the way. Back from Antarctica, so coming back, the runways as the summer goes on, the runways start melting, and then different planes are not allowed to fly in anymore. And so I had to take a smaller plane on the way back, which was a C 130, which is a four propeller plane.
@@ -329,7 +329,7 @@ So around McMurdo, as I said, like McMurdo's. Pretty comfortable. So I got there
 It's pretty dry, right? So you're not. It's
 
 [00:25:19] Ariel:  
-very dry.
+Very dry.
 
 [00:25:20] Will:  
 It's not like you get the humidity sucking all the warmth out of you.
@@ -371,7 +371,7 @@ Is there fauna? Is it soft? Is it like rock?
 So there's no you know trees or anything you know there's no plants that are you know not microbial and it is soft, which was the weirdest thing because I was going there. It's the dry valleys. You're in Antarctica. You expect everything to be frozen solid, but everything is soft. So you get out. Of the helicopter in the dry valleys, and your first step, it's like squishy the way sand would be squishy, and it weirded me out because it gives you the feeling that like everything's like wet, but it's not. What I think is actually happening is the fact that the permafrost doesn't start until like 20 centimeters below or something, and all the rocks and sand and stuff that sits on top never has any moisture, so it never clumps together. So it's just all loose constantly, and so you step on things and your foot like just squishes into the ground everywhere you step. It was really a weird sensation. Well,
 
 [00:28:56] Will:  
-because I mean, there's no bio, there's no like biomass to make the soil matrix, so it's just fines and pebbles and stuff.
+Because I mean, there's no bio, there's no like biomass to make the soil matrix, so it's just fines and pebbles and stuff.
 
 [00:29:01] Ariel:  
 Yeah, like there's you know there's some microbes around, but otherwise, yeah, it's very limited. You don't have like moss or anything.
@@ -389,7 +389,7 @@ Yeah, it's weird because it. It again. It just it gives you the same feeling as 
 Presumably been isolated for millions of years
 
 [00:30:03] Ariel:  
-or yes yeah like most of these subglacial lakes yeah are fascinating to study because yeah they sort of have these ecosystems in them but they're completely remote from the surface.
+Or yes yeah like most of these subglacial lakes yeah are fascinating to study because yeah they sort of have these ecosystems in them but they're completely remote from the surface.
 
 [00:30:14] Norm:  
 Tell us about the underwater stuff.
@@ -437,7 +437,7 @@ Yeah, like pretty thick, and then in other places maybe it was closer to like 40
 Yeah, I mean, I was just wondering like how much how far below the ice are you when you're in the 20 foot deep tube, and it seems like you're pretty close. But
 
 [00:32:57] Ariel:  
-yeah, you're you know I feel like if I'm sitting in the ob tube, then you know the ice is maybe I don't know ice is maybe 15 feet above me or something, and yeah, and then the sea floor is I don't know maybe 30 feet below.
+Yeah, you're you know I feel like if I'm sitting in the ob tube, then you know the ice is maybe I don't know ice is maybe 15 feet above me or something, and yeah, and then the sea floor is I don't know maybe 30 feet below.
 
 [00:33:12] Will:  
 Oh, so it's that was my next question.
@@ -452,7 +452,7 @@ What's the sea life like on the floor under the ice? Like, I assume there's not 
 There’s a lot of life. There's a lot. You have crinoids, which are those weird little I don't know the
 
 [00:33:44] Will:  
-wavy things.
+Wavy things.
 
 [00:33:44] Ariel:  
 Yeah, the wavy things. They go like this.

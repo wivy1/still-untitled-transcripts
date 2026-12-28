@@ -17,7 +17,7 @@ I'm Joey.
 Joey,
 
 [00:00:06] Joey:  
-hello,
+Hello,
 
 [00:00:06] Adam:  
 Joey. How is the weather down south in Southern California, sir?
@@ -56,13 +56,13 @@ Well, we have Joey here this week because we are doing our a spoiler cast, which
 Absolutely
 
 [00:01:49] Norm:  
-the characters and who they are. And then we wanted to bring Joey in because you've been enjoying the show. Also head of our production, you are experimenting with a lot of camera gear and lenses, and want to bring your perspective into this.
+The characters and who they are. And then we wanted to bring Joey in because you've been enjoying the show. Also head of our production, you are experimenting with a lot of camera gear and lenses, and want to bring your perspective into this.
 
 [00:02:02] Adam:  
 Absolutely,
 
 [00:02:03] Joey:  
-looking forward to it.
+Looking forward to it.
 
 [00:02:05] Norm:  
 So.
@@ -275,7 +275,7 @@ Did you do the same double take I did? I was like, " That has to be Patton Oswal
 It's one of the benefits of Amazon owning IMDb. You pause it in Prime, it tells you all the names of the characters. It's like -
 
 [00:19:10] Joey:  
-really.
+Really.
 
 [00:19:12] Adam:  
 It might be one of the best features of Amazon Prime that they have - that X-ray vision - because it's just it's terrific.
@@ -329,7 +329,7 @@ Yeah.
 Yeah, well, that's what I was going to say. That the revealing of everything, I think that's the one thing with her that I kind of wanted a little bit. I wanted her manipulation and infiltration into him and into the whole seven to be a little bit. To be a little more subdued I felt like she kind of came out at 11, right? Like she came out and she, like snarky you said, kind of had this attitude, where my mind just automatically goes like, okay, yeah, she's gonna do something. Like it was kind of
 
 [00:22:10] Norm:  
-she has a plan.
+She has a plan.
 
 [00:22:11] Joey:  
 She's yeah, I was kind of spelling it out a little bit too much for me. I was I thought it'd be interesting to have her really kind of make her way in through the traditional ways of becoming a good team player and then start to break down from inside. But yeah, once you like episode five, yeah, it kind of ramps up with her, which is great.
@@ -341,7 +341,7 @@ It's pretty clear that they're harking towards a fight between her and Homelande
 I think the idea is that he's such a wild card. I mean, power level wise, it would just make sense. There's no one that they could pit against Homelander,
 
 [00:22:46] Adam:  
-and I don't know. No, I mean that's
+And I don't know. No, I mean that's
 
 [00:22:49] Norm:  
 Right, right, right, because there was the institution where you have these adult people with Compound V. Very powerful as well.
@@ -353,10 +353,10 @@ An unknown quantity, and she's still an unknown quantity, right? Yeah. He has po
 Yeah, and where does the show go, right? The escalation of it all, right? Like, if he's the most powerful, is the show more interesting when he's not the most powerful, or is the show more interesting when, as it has been, where he's the most powerful, but everyone is trying to find all these ways to manipulate his insecurity? To keep us on the brink, and that's where the tension is, because that's what it feels like. Season two is still about like the scene where he's in the trailer by himself, and he bought her flowers, and he's just staring at the flowers and kind of like cursing himself,
 
 [00:24:03] Joey:  
-moving the little name tag around. Yeah,
+Moving the little name tag around. Yeah,
 
 [00:24:06] Adam:  
-that's the superhero version of Jon Favreau's call from Singles. It's not Singles, Swingers.
+That's the superhero version of Jon Favreau's call from Singles. It's not Singles, Swingers.
 
 [00:24:13] Joey:  
 Yeah, there is like that. I mean, it goes back to that celebrity celebrityism. There is like the world, like everyone around him in his orbit, are trying to like trying to handle him and manage and make sure okay, no, don't do that. Like, that's not the good. Let's back up a little bit, and now it's just starting to become a little bit more. It's off the rails.
@@ -386,7 +386,7 @@ It reminds me a little bit of Kick-Ass, where but in that world, no one really h
 Yeah.
 
 [00:26:26] Norm:  
-and that helps kind of bring everything more to a relatable, you know, a sense to us as viewers.
+And that helps kind of bring everything more to a relatable, you know, a sense to us as viewers.
 
 [00:26:33] Adam:  
 You're also something else occurred to me. I realized that because it's a television show, their per episode budget is way lower than a feature film, so they probably have to parcel out how many. Homelander lands shots they could actually achieve within a season. I mean, we know that from talking to Bob Munroe about the expanse and what we do in the shadows. And I'm curious about the development. Like, does the team have in reserve? Like, we can do this many of this thing and that many of that thing.
@@ -440,7 +440,7 @@ It's also one of those things. I think that was taken from the graphic novel, th
 Yeah,
 
 [00:28:56] Norm:  
-and I think it's Darick Robertson who does the art for the comic. Where you know it's obviously much cheaper in the comic to write that and then to draw that as a panel, which is still shocking because it's not something you typically see in a comic book. But to adapt that and make that shocking by having it linger on screen has that same effect by saying, you know, this is what a real super powered character would be able to do,
+And I think it's Darick Robertson who does the art for the comic. Where you know it's obviously much cheaper in the comic to write that and then to draw that as a panel, which is still shocking because it's not something you typically see in a comic book. But to adapt that and make that shocking by having it linger on screen has that same effect by saying, you know, this is what a real super powered character would be able to do,
 
 [00:29:20] Adam:  
 Right?
@@ -482,7 +482,7 @@ Yeah, yeah, and I think it's so successful. They did announce they're going to d
 Oh,
 
 [00:31:39] Norm:  
-it's going to be I think on a college campus with Supes in and Supes in school. I think a younger Supes, so it's definitely something that Amazon investing in, and they're putting the money on the screen.
+It's going to be I think on a college campus with Supes in and Supes in school. I think a younger Supes, so it's definitely something that Amazon investing in, and they're putting the money on the screen.
 
 [00:31:56] Adam:  
 Well, we know our people at Amazon. Can hey Amazon, can you embed us for season three of The Boys? We - Tested wants to go. I want to. I'll make my own superhero costume without guilt. Without guilt.

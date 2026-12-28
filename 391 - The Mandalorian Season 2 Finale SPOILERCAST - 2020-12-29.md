@@ -29,7 +29,7 @@ The season has finished.
 So many of you out there have been pinging us about our thoughts and, of course, discussing among yourselves the reactions to all the revelations, not only from the end of the second season of the Mandalorian, but from that big Disney announcement of their slate of Star Wars shows that Lucasfilm is now producing,
 
 [00:00:38] Joey:  
-the Marvelization.
+The Marvelization.
 
 [00:00:39] Norm:  
 Yes, the MCU-ing of the Star Wars universe. We're talking about all of that and more today, and this should be about a week and a half after the season closed. So spoilers within, but we think it's fair. There's been enough time to talk about it, and certainly as we're recording this it's only been a couple of days for us. So new announcements may be happening. So forgive us if we. Omit anything that gets announced in the meantime because news is coming fast and heavy. But first, a recap. I guess we should do of not only this episode but the season. As we start the episode, it's chapter 16 called " The Rescue,"
@@ -53,7 +53,7 @@ Wait did we miss did we have episode chapter 15 on our last?
 We didn't talk about it ourselves. I think the last time we talked was the one before that.
 
 [00:02:00] Joey:  
-the Robert Rodriguez directed
+The Robert Rodriguez directed
 
 [00:02:01] Norm:  
 Yes.
@@ -68,7 +68,7 @@ Yes. Yeah. Yeah, where Boba Fett was brought into the fore
 Who?
 
 [00:02:08] Norm:  
-for the show.
+For the show.
 
 [00:02:09] Adam:  
 Who directed the penultimate episode, the precursor to the rescue?
@@ -125,13 +125,13 @@ I mean, I think last time we. Sorry, what did I [unclear]?
 Oh, I'm saying I'm wondering if they if the volume is dynamic enough now, where it doesn't necessarily always have to be 360. If they're not doing you know a mid shot with conversation where you need to have a camera going around like three people, right? If they're just doing, if can they have a wall further out,
 
 [00:05:35] Joey:  
-fly out a wall?
+Fly out a wall?
 
 [00:05:35] Adam:  
 Oh, I'm so totally sure. I'm sure that lots of things we see through doorways are the volume in the distance
 
 [00:05:41] Norm:  
-and modular and make it and that allows more flexibility and you can see the comfort with them and that.
+And modular and make it and that allows more flexibility and you can see the comfort with them and that.
 
 [00:05:47] Adam:  
 I also really liked the conversation between Burr and Mando in the truck cab because it's also a battle. It's a conversational battle, but Burr is trying to get under his skin. He's actually not just trying to do that for that. He's not trolling,
@@ -155,7 +155,7 @@ I also want to give a big shout out to in the opening prison scene when they wer
 Yes.
 
 [00:07:27] Norm:  
-practical models by Tippett Studio, and that that that looked amazing. Yeah,
+Practical models by Tippett Studio, and that that that looked amazing. Yeah,
 
 [00:07:33] Adam:  
 Totally looked amazing. Again, the scale of just that set was awesome.
@@ -176,16 +176,16 @@ But I also loved it. Like he puts his arm up to block something, and the thing s
 So the other really thing notable thing about this episode, which I believe is called " The Believer," is the cafeteria scene, where not only is it you have Mando taking off the helmet, but also that intense conversation between Mando. Bill Burr's character, and also the Imperial the lieutenant, the general,
 
 [00:09:08] Adam:  
-the Imperial bastard.
+The Imperial bastard.
 
 [00:09:10] Norm:  
 Yes, which is like a perfect bit of character acting of someone like I didn't recognize, but like,
 
 [00:09:16] Adam:  
-yeah,
+Yeah,
 
 [00:09:17] Joey:  
-you've seen him
+You've seen him
 
 [00:09:17] Norm:  
 a great sinister performance which gives you that Imperial perspective, and we got a little bit of that as we'll talk about the rescue in the opening of the rescue as well.
@@ -323,13 +323,13 @@ Yeah, Boba Fett. It was weird at the time, but makes sense at the end. Kind of j
 It would have been interesting. Yeah,
 
 [00:15:46] Norm:  
-it would have been very interesting. It would have distracted. I think
+It would have been very interesting. It would have distracted. I think
 
 [00:15:48] Joey:  
-it would have been a lot of
+It would have been a lot of
 
 [00:15:49] Norm:  
-payoff.
+Payoff.
 
 [00:15:50] Joey:  
 I'm not here.
@@ -380,7 +380,7 @@ I mean, again, an amazing bit of choreography to make clear to the audience is t
 Yeah,
 
 [00:18:42] Adam:  
-that's fascinating.
+That's fascinating.
 
 [00:18:44] Joey:  
 Yeah,
@@ -413,7 +413,7 @@ I don't think they. Otherwise, it would have been anticlimactic. I mean, part of
 Yeah.
 
 [00:20:08] Norm:  
-and potentially come back in. And so, it totally paid off.
+And potentially come back in. And so, it totally paid off.
 
 [00:20:11] Joey:  
 I mean, after that, they were just making money rain on the screen with what they were showing. Oh, this looks
@@ -458,7 +458,7 @@ It's a good excuse to do some Star Wars swearing lingo, right? More Dank farriks
 Yeah,
 
 [00:21:27] Norm:  
-where it would casually come out and it wouldn't sound corny because the way the actress delivered it. I don't think Dank farrik has that yet.
+Where it would casually come out and it wouldn't sound corny because the way the actress delivered it. I don't think Dank farrik has that yet.
 
 [00:21:36] Adam:  
 No.
@@ -485,7 +485,7 @@ Him being so ready to like him him coming up there with Bo and with the crew. Ha
 but I think it would have been technically a betrayal but it speaks to his bond with Grogu like
 
 [00:23:23] Joey:  
-and he did
+And he did
 
 [00:23:24] Norm:  
 his priority
@@ -497,7 +497,7 @@ like earlier in the episode he did I think explicitly say like my only priority 
 Yeah
 
 [00:23:32] Joey:  
-it was an interesting conversation that I didn't think about until I read
+It was an interesting conversation that I didn't think about until I read
 
 [00:23:36] Adam:  
 I was I I I frankly the end of the Believer in which Mando sends a video message to Moff Gideon that mirrors Moff Gideon's season one closer I thought that was some lovely stagecraft from Mando right the idea that he would send a similar message to his enemy and with a similar phrasing and all of that I thought that was again more of that strategic martial Knowledge that Mando has.
@@ -530,13 +530,13 @@ Yeah.
 And
 
 [00:24:43] Joey:  
-yeah,
+Yeah,
 
 [00:24:44] Norm:  
-and then that leads them all to the bridge where you a couple of revelations. First of all, that Mando having the dark saber
+And then that leads them all to the bridge where you a couple of revelations. First of all, that Mando having the dark saber
 
 [00:24:55] Adam:  
-is problematic.
+Is problematic.
 
 [00:24:57] Norm:  
 Is for Bo-Katan, and the creed that she stands by is is that that must be won through battle. So that is laying the groundwork for the next season, potentially.
@@ -581,7 +581,7 @@ So let me just say we're getting into the biggest spoiler of the season finale.
 So this from here on out,
 
 [00:26:15] Adam:  
-if you haven't watched, I'm about to tell you that I had the ending screwed for me. I am really good at not looking at spoilers. I am, I have been really good at not looking at spoilers, but last Tuesday or something, somebody had an article on one of the sites that said, " Now that Grogu is safe with Luke, what happens next?" And I'm a little pissed about that. I'm not spoiler precious. I take my lumps, but that one, I'm like, I couldn't even un you know. I was like, now I can't unsee it. So I was just waiting. As soon as I saw them loaded up in the hallway and the X-wing comes in, I knew it was.
+If you haven't watched, I'm about to tell you that I had the ending screwed for me. I am really good at not looking at spoilers. I am, I have been really good at not looking at spoilers, but last Tuesday or something, somebody had an article on one of the sites that said, " Now that Grogu is safe with Luke, what happens next?" And I'm a little pissed about that. I'm not spoiler precious. I take my lumps, but that one, I'm like, I couldn't even un you know. I was like, now I can't unsee it. So I was just waiting. As soon as I saw them loaded up in the hallway and the X-wing comes in, I knew it was.
 
 [00:26:59] Norm:  
 What you are being deprived of is the emotional, the thought process, right?
@@ -659,10 +659,10 @@ There's an aspect that I found super thrilling, which is at '83, so at 16, when 
 Right, that time
 
 [00:31:17] Adam:  
-he, yeah, when he stands like Hamill, Hamill is undersung as an actor because he's phenomenal and he's done amazing things. And the physical confidence he imbues Luke with at the end of in Jedi and again in this is really lovely to witness. And I felt a direct connection to that Luke that I saw at 16 years old, and that felt really
+He, yeah, when he stands like Hamill, Hamill is undersung as an actor because he's phenomenal and he's done amazing things. And the physical confidence he imbues Luke with at the end of in Jedi and again in this is really lovely to witness. And I felt a direct connection to that Luke that I saw at 16 years old, and that felt really
 
 [00:31:39] Norm:  
-even the beginning of Jedi when he walks in the Jabba's palace with the deleted scene of him putting together his lightsaber, like that's such a stark difference. It shows the time jump between where they are at the end of Empire and where they are at the beginning of Jedi.
+Even the beginning of Jedi when he walks in the Jabba's palace with the deleted scene of him putting together his lightsaber, like that's such a stark difference. It shows the time jump between where they are at the end of Empire and where they are at the beginning of Jedi.
 
 [00:31:52] Adam:  
 There are lightsaber artisans right now arguing over whose lightsaber was purchased and used as Luke's.
@@ -674,7 +674,7 @@ Oh,
 Yeah,
 
 [00:32:02] Norm:  
-interesting.
+Interesting.
 
 [00:32:03] Adam:  
 If one was, I it could have been built, but I mean, you know, if I'm the prop master. There's so many amazing hilts out there. I would just be buying like my friend Rilo's or somebody's.
@@ -692,7 +692,7 @@ Yeah. But what does this mean for the end of?
 Oh,
 
 [00:32:39] Norm:  
-this arc.
+This arc.
 
 [00:32:40] Adam:  
 I also listen. I there's a lot about Star Wars universe that Favreau and the entire Mandalorian team aren't talking about, and I really appreciate that. Like they're their own unit and all of that, but I really appreciate the nod to the Rogue One, Darth Vader decimating rebels in a hallway, Luke decimating troopers in a hall. That I thought was a great bit of franchise connection.
@@ -704,7 +704,7 @@ It was measured. It was methodical. It wasn't wild, right? He was in control.
 Yeah,
 
 [00:33:15] Norm:  
-he was confident, and for all the people who say this is the Luke we've been waiting for, right? I don't think that's mutually like you can. It's not mutually exclusive with also loving the portrayal and appreciating the portrayal of Luke in the Last Jedi, because you couldn't have this Luke in the Last Jedi. It's fundamentally 25 years later. After this there's so much story to fulfill, but now they're filling in the blanks, and so it's appropriate, and that's you know the benefit of them working in this time frame.
+He was confident, and for all the people who say this is the Luke we've been waiting for, right? I don't think that's mutually like you can. It's not mutually exclusive with also loving the portrayal and appreciating the portrayal of Luke in the Last Jedi, because you couldn't have this Luke in the Last Jedi. It's fundamentally 25 years later. After this there's so much story to fulfill, but now they're filling in the blanks, and so it's appropriate, and that's you know the benefit of them working in this time frame.
 
 [00:33:44] Joey:  
 The way they revealed it too, like the starting with the security cam footage and then slowly kind of moving your way out until you get that last final sequence, was a really cool, reminded me like Godzilla. Some of the better scenes of Godzilla.
@@ -722,7 +722,7 @@ That's the other thing that blows my mind is that a week before the finale, they
 Star Wars shows over the next couple years, animated and live action,
 
 [00:34:24] Joey:  
-and then plus one after the finale.
+And then plus one after the finale.
 
 [00:34:25] Adam:  
 And then that wasn't even all of them.
@@ -737,10 +737,10 @@ The thing is, is that the way I watch, my wife hasn't been watching Mandalorian 
 The post-credit stinger. I mean, it's fan service because you know you go back to Jabba's palace. You have what's his name, Jabba's
 
 [00:35:21] Joey:  
-second
+Second
 
 [00:35:22] Norm:  
-in command,
+In command,
 
 [00:35:22] Adam:  
 Bib Fortuna.
@@ -758,10 +758,10 @@ everyone survived.
 Everyone survived, and now Boba is the new Hutt. That classic pose at the end, such a like Conan the Barbarian style, one foot up pose with you know with a lieutenant off to the side in Ming-Na's Fennec. And the confusion was that some people thought I was inclined to believe it that the Book of Boba Fett could have been Mandalorian season three. That they're just like
 
 [00:35:53] Adam:  
-certainly
+Certainly
 
 [00:35:54] Norm:  
-telling another part of the Mandalorian anthology, but no, it will be its own separate show, and Robert Rodriguez is producing that one too.
+Telling another part of the Mandalorian anthology, but no, it will be its own separate show, and Robert Rodriguez is producing that one too.
 
 [00:36:03] Adam:  
 Dude, that's so exciting! I mean, the thing about Rodriguez that is so exciting is he's not only an amazing action director, but he specifically. Trained himself to work on super tight budgets, with only what he needed in every shot. I mean, so precisely. I remember reading an interview with him where he'd be like, " Just build this door with one foot of wall," and they'd build a 10 foot wide wall, and he'd be like, " What are you doing? All I need is just this, and that's all I'm going to frame." Like he's perfect for this type of low budget, high quality production.
@@ -770,7 +770,7 @@ Dude, that's so exciting! I mean, the thing about Rodriguez that is so exciting 
 And so we can expect him to become kind of the Dave Filoni for this show. Is that the idea? Is he kind of going to be the showrunner ish? With
 
 [00:36:51] Norm:  
-they haven't announced the specifics yet. It's still also Favreau and Filoni produce as well because I think all of this set in the same time frame will tie together for some type of big event. But I can imagine he's have has a deep hand in it. And you know, if he's available, and it sort of sounds like he's interested. I for one, am very excited to see Danny Trejo definitely pop up in the Star Wars universe.
+They haven't announced the specifics yet. It's still also Favreau and Filoni produce as well because I think all of this set in the same time frame will tie together for some type of big event. But I can imagine he's have has a deep hand in it. And you know, if he's available, and it sort of sounds like he's interested. I for one, am very excited to see Danny Trejo definitely pop up in the Star Wars universe.
 
 [00:37:17] Adam:  
 Hilarious, and Lava Boy,
@@ -797,7 +797,7 @@ You have these episodes that have these characters. I mean, even Boba Fett. I'm 
 With these, a question though: Do you think because of the success of Mandalorian, I think just from a from an acknowledgement of the fans part of it, like Grogu's got to come back at some point, right? I don't think Grogu and Mando. That's the heart of the show. I think they're going to find a way somehow to reunite them. Maybe it's a time jump. Who knows, right? But is a Mandalorian the show their flagship show? Is that going to be the anchor for which all these shows kind of revolve around? And maybe that's a creative thing. Maybe like
 
 [00:39:05] Adam:  
-so is Mando the Tony Stark of the Star Wars Extended Universe?
+So is Mando the Tony Stark of the Star Wars Extended Universe?
 
 [00:39:09] Norm:  
 Yeah, and is Filoni and Favreau is that the one they're most passionate about, perhaps? Because the one they grew from the ground up. Yeah, they have confirmed it's going to be a season three with Pedro Pascal. No other details there, but if they make that the show where they explore the history of Mandalore and Bo-Katan and the Dark Saber, right? I don't think it has to be a little more than that. I think they got to bring the Grogu of it back into it.
@@ -836,7 +836,7 @@ Yeah, and there are more Jedi, right? There's Jedi. There's ex Jedi. You have Ah
 Yeah,
 
 [00:41:52] Norm:  
-has has ever been right.
+Has has ever been right.
 
 [00:41:53] Adam:  
 And then there's the beautiful parting of Grogu and Mando.
@@ -854,7 +854,7 @@ I also, when Mando says he doesn't want to go with you, I said to the television
 Just like the touch on the face. Oh, everything was just.
 
 [00:42:50] Adam:  
-the. I haven't done a study of it, but I feel like the puppeteering of Grogu. Has been a progression of him having more and more character, and I don't necessarily. I think that's partially just from him understanding the character better, and also the mechanics of Legacy's beautiful prop and what they learn they could do with it, and under different circumstances. But that final one, that hand touching his face, just feels it's such a real moment. It was amazing.
+The. I haven't done a study of it, but I feel like the puppeteering of Grogu. Has been a progression of him having more and more character, and I don't necessarily. I think that's partially just from him understanding the character better, and also the mechanics of Legacy's beautiful prop and what they learn they could do with it, and under different circumstances. But that final one, that hand touching his face, just feels it's such a real moment. It was amazing.
 
 [00:43:25] Norm:  
 And you got to believe also that institutional knowledge; they're not going to let that go by the wayside.
@@ -887,13 +887,13 @@ They said
 Both December?
 
 [00:44:22] Norm:  
-next, yeah, end of next year, and Mando. They haven't said when Mando season three is in the air, but like I think the best thing for them is to do kind of you know let's do eight weeks of this show, then eight weeks of this show, and roll into them, so you get like different flavors. So you know we're going to get a Star Wars a Jedi Ahsoka show, you're going to get a bounty hunter show, you're going to get an X-wing New Republic style show. All that seems very cool.
+Next, yeah, end of next year, and Mando. They haven't said when Mando season three is in the air, but like I think the best thing for them is to do kind of you know let's do eight weeks of this show, then eight weeks of this show, and roll into them, so you get like different flavors. So you know we're going to get a Star Wars a Jedi Ahsoka show, you're going to get a bounty hunter show, you're going to get an X-wing New Republic style show. All that seems very cool.
 
 [00:44:49] Adam:  
 Hey Disney, send tested to all the sets,
 
 [00:44:52] Norm:  
-or just the one volume and let us know.
+Or just the one volume and let us know.
 
 [00:44:55] Adam:  
 Or just one book, please.
@@ -926,7 +926,7 @@ I'm really interested in the there's the one that happens kind of pre like hundr
 The acolyte.
 
 [00:45:57] Joey:  
-acolyte.
+Acolyte.
 
 [00:45:57] Norm:  
 Yeah, it's, uh, it's gonna be in the High Republic.
@@ -938,7 +938,7 @@ High Republic, right? That sounds like it could be interesting if they play that
 I have a guarantee: if it's hundreds of years in the past, we're gonna meet Yoda,
 
 [00:46:25] Joey:  
-like a younger, like a spry Yoda.
+Like a younger, like a spry Yoda.
 
 [00:46:27] Adam:  
 Totally.
@@ -962,7 +962,7 @@ And I hope the production team at Lucasfilm still do what they did with these tw
 Oh yeah,
 
 [00:47:27] Norm:  
-amazing. Pulling in some John Williams at the end here I think it's yeah, it's Star Wars in long form, right? That's what we wanted, live action long form. That's what we're getting. So it's yeah, it's been fun going over the episode with you guys.
+Amazing. Pulling in some John Williams at the end here I think it's yeah, it's Star Wars in long form, right? That's what we wanted, live action long form. That's what we're getting. So it's yeah, it's been fun going over the episode with you guys.
 
 [00:47:44] Adam:  
 So much fun.

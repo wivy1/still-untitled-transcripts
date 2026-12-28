@@ -11,7 +11,7 @@ Welcome to the Adam Savage Project. I'm Adam.
 I'm Norm,
 
 [00:00:04] Joey:  
-and I'm Joey.
+And I'm Joey.
 
 [00:00:05] Adam:  
 Joey, welcome back for a second week in a row.
@@ -44,7 +44,7 @@ Still under, still on probation. Apple TV.
 Exactly, exactly. It's still proving itself, and. And you know it's a comedy, so like, okay, I can binge at any time. Jason Sudeikis is in it, and we're going to talk about the spoiler free to start. But it really is that first leap where you once you get through the first episode, you're like, this feels it's not your Parks and Rec, your Office style, the style of half hour comedy that we've seen. It felt a little bit more like a like an HBO show. To be honest,
 
 [00:02:22] Joey:  
-it was a hybrid between like a sitcom and a one camera drama. HBO,
+It was a hybrid between like a sitcom and a one camera drama. HBO,
 
 [00:02:26] Norm:  
 Right?
@@ -62,7 +62,7 @@ we don't.
 So like the fish out of water story is something that like was the only hook that people could get right. What does it feel like for a stupid American to be in the UK out of water coaching a sport he has no experience in and
 
 [00:03:25] Joey:  
-which doesn't sound great. Like on paper, I was like, I don't want to see that. But
+Which doesn't sound great. Like on paper, I was like, I don't want to see that. But
 
 [00:03:28] Norm:  
 yeah, exactly.
@@ -89,7 +89,7 @@ Nice.
 That is a lot of
 
 [00:04:46] Norm:  
-great half hour. Yeah.
+Great half hour. Yeah.
 
 [00:04:48] Adam:  
 So, Joey, when did you find out about it, and how did you guys watch it?
@@ -107,13 +107,13 @@ I could see something here, and I was trying to like direct my mind around like 
 Well, and more than that, like the hour long shows, I find a lot of I find there's been a lot of shows which are just fine to watch and just great narratively, except that. Like maybe 20% of the season feels like a bunch of bottle episodes that I don't need for the plot, and I get exhausted at the grind of like and I look it's great that directors are getting money and time to like hey let's drag this scene out for 10 minutes that's got to be amazing for a director but like for us sometimes it can be tiring and so you kind of want something that kind of moves along at a little bit more of a clip
 
 [00:06:22] Joey:  
-that's like mostly Netflix shows, right?
+That's like mostly Netflix shows, right?
 
 [00:06:22] Norm:  
 Yeah totally Netflix they're on that model one they want you to start and watch 80% 80% plus of the season in one go but this isn't the type of show to watch day by day or week by week because there's a water cooler moment because there's plot points to digest this is purely it's like a pie you know delicious cake a baked good where I'm savoring a slice and like trying to eat smaller slices of it as I get closer to the end so that there will still be some left
 
 [00:06:54] Adam:  
-so let me tell you I'm now three quarters of the way through it again. We watched two episodes the other night. I skipped episode one. I just I didn't feel like I needed it. We watched two, three, four, and five. Yeah, I think we're now on episode six. So before we get to the spoilers, and by the way, watching it again, totally great. Like nothing about it feels slow or grindy. It's like we're starting to. And when we get to spoilers, I'm looking forward to talking, unpacking some of the really amazing interpersonal dynamics they've written in. But I'm curious because I had a very specific reaction to it. Did either of you guys get weepy watching any of the episodes?
+So let me tell you I'm now three quarters of the way through it again. We watched two episodes the other night. I skipped episode one. I just I didn't feel like I needed it. We watched two, three, four, and five. Yeah, I think we're now on episode six. So before we get to the spoilers, and by the way, watching it again, totally great. Like nothing about it feels slow or grindy. It's like we're starting to. And when we get to spoilers, I'm looking forward to talking, unpacking some of the really amazing interpersonal dynamics they've written in. But I'm curious because I had a very specific reaction to it. Did either of you guys get weepy watching any of the episodes?
 
 [00:07:37] Norm:  
 Yeah, by the at the end of every episode.
@@ -152,7 +152,7 @@ No, I know as much about soccer as I know about cricket. Right, but at the same 
 But done in a not a corny way, done with you know pure comedy and there's the suspension of disbelief that they have you buy into. There's an assistant coach who is very competent. That clearly, you know, if you follow you know American football coaching staffs, it's all about assistant coach and like the coaching team. And so
 
 [00:10:48] Adam:  
-that is a classic film trope too. Yeah. The right hand that knows all, while the coach can concentrate on the more important, like big picture stuff. That is a movie trope, trope, trope, right? Like that's a thing.
+That is a classic film trope too. Yeah. The right hand that knows all, while the coach can concentrate on the more important, like big picture stuff. That is a movie trope, trope, trope, right? Like that's a thing.
 
 [00:11:02] Norm:  
 Yeah. So, shall we get into some spoilers? And anything else?
@@ -179,13 +179,13 @@ I was thinking about that from like just a production standpoint because almost 
 Well, it's also that the directing is highly modulated, right? Like a lot of the actors go super big for certain stuff and are asked to do that, and I have a feeling that the writers actually looked at all those caricatures, and then when you said caricatures, I think that's totally on purpose. But they also thought, what are all the plot points you expect from these caricatures, and then they did the opposite of all of those things.
 
 [00:13:44] Norm:  
-subversing everything, where by the end you can like, oh, Grew as a person. Grew as a person.
+Subversing everything, where by the end you can like, oh, Grew as a person. Grew as a person.
 
 [00:13:49] Adam:  
 Yeah,
 
 [00:13:49] Norm:  
-grew as a person.
+Grew as a person.
 
 [00:13:51] Adam:  
 And there's also a psycho-educated aspect to the show, in which characters talk openly, in a psychologically sophisticated way that I think is pretty remarkable.
@@ -305,7 +305,7 @@ I gotta say, I gotta call Higgins. Okay, Higgins, the assistant, who's like he's
 [Cody, unclear],
 
 [00:22:22] Norm:  
-the one that I say, oh, right, looks like a combination of what's his name from Office Space, Milton from Office Space with Stephen Colbert blended together.
+The one that I say, oh, right, looks like a combination of what's his name from Office Space, Milton from Office Space with Stephen Colbert blended together.
 
 [00:22:37] Adam:  
 The big boss from NewsRadio.
@@ -317,13 +317,13 @@ Yes, yes, Jimmy James from NewsRadio. Milton from Office Space combined with Ste
 Nice,
 
 [00:22:48] Norm:  
-but he's yeah, I love him because he starts off as a character and he has like these wildly just like offbeat comedic moments. You know when Rebecca sees him, goes to his house at the end and he grows his like his bass playing beard or whatever it is. The trump- he plays the instrument, but yeah. But when they form that, the
+But he's yeah, I love him because he starts off as a character and he has like these wildly just like offbeat comedic moments. You know when Rebecca sees him, goes to his house at the end and he grows his like his bass playing beard or whatever it is. The trump- he plays the instrument, but yeah. But when they form that, the
 
 [00:23:10] Adam:  
-the diamond dogs,
+The diamond dogs,
 
 [00:23:11] Norm:  
-the diamond dogs, yes, yeah, yeah.
+The diamond dogs, yes, yeah, yeah.
 
 [00:23:14] Adam:  
 So that there's this early on in the show, you get to witness this beautiful dynamic between Lasso and Coach Beard. And Coach Beard is a man of almost no words. Right, he nods. There's like eye, like eye stuff. Very rarely says things, and you get to witness actually, and as the show progresses, you get to witness more conversations between Lasso and Beard, and you always feel privileged to hear Beard say anything. Ah. But the way that those two talk becomes expanded when they realize that Higgins and Nate are also both really psycho educated, and they form this little cadre called the Diamond Dogs, and they're there solving emotional problems. Which is, I swear to God, when Roy Kent goes to them with his issues with Keeley, and they like unpack it, that is one of the again I'm going to use this phrase. That is one of the more psycho educated sequences I've ever seen in television. And Roy Kent is like, I can't control my emotions, and Ted goes, Well, by all means, you should let them control you.
@@ -335,7 +335,7 @@ And they're doing in a way where you, as the viewer, you subconsciously empathiz
 Yeah. And by that episode, like you, you're, you know them. You know their life, and you know what's shaped them, and it's, yeah, it is satisfying to watch them kind of figure that out with the
 
 [00:24:55] Adam:  
-and in that one of the most immediate transformations is of Nate, who is effectively like the water boy, the kit boy, and they ask his name when they first arrive in episode one, and he says, " Why do you want to know my name? No one ever asks my name." And then he pauses, and Ted's like, " Well, I'm ready whenever you want to tell me." And then there's this great scene in which they're trying to work out some plays, new plays for the team, and Nate clears his throat, and Ted Lasso says, " You got an idea?" And Nate says, " No, no, I don't. I might, I might have an idea, but I don't. It's a terrible idea." And Ted goes, " I'm sorry, I'm very hard of hearing when people don't believe in themselves." Says, " Do you think that this idea will work?" And Nate says. Yes, I do. And at that moment, Ted and Beard blow back, and they're like, " Whoa, why are you yelling?" And you can see that it's a performance that they know to do at that moment. That Ted is the guy who pushes on people until they reveal what they're confident about, and then he grows and adds water and sunlight to that confidence.
+And in that one of the most immediate transformations is of Nate, who is effectively like the water boy, the kit boy, and they ask his name when they first arrive in episode one, and he says, " Why do you want to know my name? No one ever asks my name." And then he pauses, and Ted's like, " Well, I'm ready whenever you want to tell me." And then there's this great scene in which they're trying to work out some plays, new plays for the team, and Nate clears his throat, and Ted Lasso says, " You got an idea?" And Nate says, " No, no, I don't. I might, I might have an idea, but I don't. It's a terrible idea." And Ted goes, " I'm sorry, I'm very hard of hearing when people don't believe in themselves." Says, " Do you think that this idea will work?" And Nate says. Yes, I do. And at that moment, Ted and Beard blow back, and they're like, " Whoa, why are you yelling?" And you can see that it's a performance that they know to do at that moment. That Ted is the guy who pushes on people until they reveal what they're confident about, and then he grows and adds water and sunlight to that confidence.
 
 [00:26:01] Joey:  
 Yeah,
@@ -359,7 +359,7 @@ Go ahead. Yeah.
 Well, you can easily see in any like a show doing the next episode where it shows like a flashback of them too when they come to that that thing where they work together and like
 
 [00:26:47] Adam:  
-totally. The show really like trusts your intelligence to pick up this kind of these historical things and understand that there's a lot of layering underneath what's going on.
+Totally. The show really like trusts your intelligence to pick up this kind of these historical things and understand that there's a lot of layering underneath what's going on.
 
 [00:26:57] Norm:  
 And you find that toward the end, the conflict of the show ends up not being whether they're going to win, but whether they can trust in their system. And where Ted wants to believe in Roy's ability to step back and so that they can win. And Coach Beard has to tell him, you know, it is about winning for these people. And even though their whole mantra has been to let the people grow, and the more important thing is to let the players grow as people.
@@ -377,7 +377,7 @@ Oh, is that who that is?
 That's, yeah, Giles. Is I mean, with all that charisma, you've never seen Giles do anything but a Hugh Grant impression so far. And Anthony Head shows up, and he's all like, " Hello, darlings." So that episode, we watched that last night, and I had some new ideas about that episode. So this is the episode in which the team has its annual fundraising dinner, and the players all get auctioned off to rich old ladies. There's a lot of opportunity for comedy and jealousy, and Ted engineers to have the two warring soccer players at the same table, Jamie and
 
 [00:28:22] Norm:  
-and Roy,
+And Roy,
 
 [00:28:22] Adam:  
 Roy Kent. And so clearly. Lasso knows that this night is about conflict. He is engendering and fomenting some conflict between these players so they can work out what's going on between them. And yet, when he meets Giles, he meets Rupert, played by Anthony Head. Right after he meets Rupert, he goes to the bar and asks for a triple drink. And he's like, " Can I have a scotch? Can I have a double scotch? Can I get a double and a single? Can you put it all in the same glass? Give me a triple." And you realize Ted's in conflict, even though he's come to this evening expecting conflict. And my theory, I thought about last night, is he's in conflict because he's actually just met a genuinely awful human being, and he hasn't yet in the show. Everybody else is essentially good, even if they don't realize that they're good. But Anthony Head plays a wanton monster of a human being,
@@ -386,7 +386,7 @@ Roy Kent. And so clearly. Lasso knows that this night is about conflict. He is e
 Yeah.
 
 [00:29:22] Adam:  
-and. Ted's reaction to it is really interesting to me. It hurts his soul to be around someone like that, and he immediately needs a big stiff drink.
+And. Ted's reaction to it is really interesting to me. It hurts his soul to be around someone like that, and he immediately needs a big stiff drink.
 
 [00:29:32] Norm:  
 Yeah, yeah, and it rocks him. And he's not a saint either, right? He takes the joy and pleasure in giving Rupert his comeuppance later on the season. To White Knight Rebecca, as he says himself, in a wonderful dart scene.
@@ -404,7 +404,7 @@ It is that is a really intense thing to witness his emotional landscape. Again, 
 Yeah, having that dinner with the reporter, or like just spending the day with the reporter, like he's like this embodiment of what the entire country thinks of him when all these people, and he's just he's okay, just like going to the dinner and saying, hey, the waiter at this restaurant, you should meet this guy. You two are great guys. You be friends. Like, wow, what a,
 
 [00:32:13] Adam:  
-and you know that that's what's going to happen. You know that this like jaded bohemian reporter Trent Kim of the Independent or whatever his name is, and that crazy like mop of hair he's got. And you know that oh, Ted's going to win him over in this episode. But still, the way Ted wins him over, you really get the psychological weight of what it is for the reporter to like really witness. Wow, this guy's trying to win me over, and it's freaking working because he's remarkable.
+And you know that that's what's going to happen. You know that this like jaded bohemian reporter Trent Kim of the Independent or whatever his name is, and that crazy like mop of hair he's got. And you know that oh, Ted's going to win him over in this episode. But still, the way Ted wins him over, you really get the psychological weight of what it is for the reporter to like really witness. Wow, this guy's trying to win me over, and it's freaking working because he's remarkable.
 
 [00:32:39] Norm:  
 He was the only character where I felt like was a little bit just cliche. The reporter writing that article is very much like the end of Ratatouille, right? That the voiceover, right? Of like he's won over my heart, and now you can win over yours too. I'll be rooting for him. Like, yeah, yeah, yeah. And there are some cliche characters that are great. Like Sam is a little bit of a cliche. Dani Rojas, football is life. Like, the great little comedic moments.
@@ -413,7 +413,7 @@ He was the only character where I felt like was a little bit just cliche. The re
 What did you guys think of? I'm blanking on his name. Jamie, Jamie's the hot, the
 
 [00:33:12] Norm:  
-yeah, Jamie Tartt.
+Yeah, Jamie Tartt.
 
 [00:33:14] Joey:  
 I mean, I thought talking about like subverting expectations. Like by the moment we actually see something happen with him and Ted. He's gone from the show, essentially. Yeah. I thought that was an interesting choice. That ultimately, by the end, after digesting everything, left me more fulfilled. I think, and seeing his effect on Jamie. Even though he beat the team that we were supposed to be rooting for.
@@ -428,7 +428,7 @@ Yeah.
 But it also gives Ted a chance to tell Jamie, " Nice work on passing the ball before that goal that destroyed us." Yeah. Because that's what he's been trying to get Jamie to do the whole episode is to play as part of a team rather than be alone, and that's a beautiful moment when Jamie opens
 
 [00:34:04] Norm:  
-character. [Bro, unclear] is a character.
+Character. [Bro, unclear] is a character.
 
 [00:34:06] Joey:  
 Yeah. I mean, it says something about his coaching as it his coaching as like transcended just his team, right? It's like he's inflicted something in this character in his own character for him to go on and succeed in ways.
@@ -446,16 +446,16 @@ There's ties in soccer.
 Yeah, the fact that they do get relegated means that they get to extend that story. Where whenever they end up winning or getting back in their Premier League, like that becomes much more satisfying. And this show is renewed for two more seasons. So
 
 [00:35:43] Adam:  
-two more seasons. So I had a theory, which is that this show is based off of. Am I correct? A set of commercials,
+Two more seasons. So I had a theory, which is that this show is based off of. Am I correct? A set of commercials,
 
 [00:35:50] Norm:  
-like a web series, right? I think the character was created as I read an article about this. The Ted Lasso was created by Sudeikis as part of this like NBC web series to help integrate us football into American audiences.
+Like a web series, right? I think the character was created as I read an article about this. The Ted Lasso was created by Sudeikis as part of this like NBC web series to help integrate us football into American audiences.
 
 [00:36:07] Adam:  
 Okay,
 
 [00:36:07] Norm:  
-because they had the rights to broadcast Premier League in the states.
+Because they had the rights to broadcast Premier League in the states.
 
 [00:36:13] Adam:  
 I see. Okay.
@@ -497,10 +497,10 @@ That's a great way to spend your evening.
 And then
 
 [00:38:25] Norm:  
-after you participate in the civic process,
+After you participate in the civic process,
 
 [00:38:28] Adam:  
-and then reach out to us to thank us because we'll say you're welcome. You're absolutely welcome. Jason Sudeikis is making the world a little bit of a better place, and I'm so glad for it.
+And then reach out to us to thank us because we'll say you're welcome. You're absolutely welcome. Jason Sudeikis is making the world a little bit of a better place, and I'm so glad for it.
 
 [00:38:36] Norm:  
 Oh, I think that's a great place to end. We're wearing stickers.
@@ -518,7 +518,7 @@ And you guys should all vote.
 Hey. Also the Mandalorian came out. I watched episode one. I know we're not going to do a spoiler cast of that, but
 
 [00:38:58] Norm:  
-not for a couple weeks.
+Not for a couple weeks.
 
 [00:38:59] Adam:  
 That first episode was a doozy.
@@ -530,7 +530,7 @@ There'll be things to say. We'll leave it at that. Lots of things to say. We'll 
 100 percent. I'm already working on a full Mando. I think
 
 [00:39:16] Norm:  
-with Beskar or Without Beskar,
+With Beskar or Without Beskar,
 
 [00:39:20] Adam:  
 I'm a Beskar. I'm a Beskar guy.
@@ -545,7 +545,7 @@ Yeah, I prefer the. I prefer the. I prefer the latter half of season one armor.
 Really? Oh, interesting. I am the opposite. I like the more western look. I
 
 [00:39:35] Joey:  
-raggedy. Yeah.
+Raggedy. Yeah.
 
 [00:39:35] Norm:  
 Yeah. The old the more. Yeah. Anyway. All right. Well, more to talk about then. Thanks so much, you guys, for listening. And yeah, we'll see you next week.

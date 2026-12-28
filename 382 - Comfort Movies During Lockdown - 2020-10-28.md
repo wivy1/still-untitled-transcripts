@@ -107,7 +107,7 @@ Chris Hemsworth.
 Chris Hemsworth
 
 [00:03:33] Norm:  
-famously with the remake of Red Dawn.
+Famously with the remake of Red Dawn.
 
 [00:03:37] Joey:  
 Was that what it was?
@@ -137,10 +137,10 @@ I mean that that whole thing, that whole Marvel franchise, how easily it could h
 Can you yeah? Can you unsee the gaffe though in the effects the one thing that continuity error that bugs me every time? Okay, I'm gonna unleash it for you and for those listening,
 
 [00:05:45] Joey:  
-for those
+For those
 
 [00:05:45] Norm:  
-who watch Endgame,
+Who watch Endgame,
 
 [00:05:47] Adam:  
 Is this like DLP televisions in the rainbow that you can never unsee?
@@ -287,7 +287,7 @@ Hanging out vibe is really specific. It's a genre I hadn't considered before bec
 Big Lebowski.
 
 [00:20:05] Adam:  
-isn't the main goal, and you spend a lot more time just learning about the dumb weirdness of each of the characters.
+Isn't the main goal, and you spend a lot more time just learning about the dumb weirdness of each of the characters.
 
 [00:20:12] Joey:  
 Yeah, and even like the old I mean, you're a Raymond Chandler fan, but looking back the Big Sleep, it's like those kind of noir movies where it's Chinatown. Like there was this one thing happening in the back, but it's really you're spending a lot of time with one or two people and kind of getting to know them, and like, I don't know, there's something comforting in that right now for me.
@@ -344,10 +344,10 @@ Well, even Wilford Brimley in the shed, he's like, " Well, I don't want to be lo
 Yeah, no,
 
 [00:24:29] Adam:  
-that's about how you'd say it. Norm, do you have a repeated refrain? You know,
+That's about how you'd say it. Norm, do you have a repeated refrain? You know,
 
 [00:24:40] Norm:  
-sometimes we play the game of turning on the TV and guessing which fast film is on. It's like how quickly can you? Can you identify which fast film this is, and then and you know watching the rest of it, and so there's a lot of hours in that. But yeah, when those come on,
+Sometimes we play the game of turning on the TV and guessing which fast film is on. It's like how quickly can you? Can you identify which fast film this is, and then and you know watching the rest of it, and so there's a lot of hours in that. But yeah, when those come on,
 
 [00:25:02] Adam:  
 The Fast film is one of your like once you get to it, you got to finish it.
@@ -377,7 +377,7 @@ We twice on MythBusters we came extremely close to doing the bank vault two cars
 fast five
 
 [00:25:52] Joey:  
-and like fast five in Rio, I believe it was yeah.
+And like fast five in Rio, I believe it was yeah.
 
 [00:25:54] Adam:  
 We, uh, yeah, we came very close to it. It is nearly impossible to find a stretch of road, even that's like a mile and a half long, that someone would let you do untold damage.
@@ -437,7 +437,7 @@ It's interesting now. Because production's happening again, and everyone's kind 
 Oh, interesting.
 
 [00:29:44] Joey:  
-and lights and C-stands. A lot more hats being worn which kind of speeds things up. But at the same time, like setups take a little longer.
+And lights and C-stands. A lot more hats being worn which kind of speeds things up. But at the same time, like setups take a little longer.
 
 [00:29:54] Adam:  
 So it feels like film school almost.
@@ -494,10 +494,10 @@ Yes. Okay. Adam, I would love to talk about that.
 Just -
 
 [00:33:20] Norm:  
-speaking of stage,
+Speaking of stage,
 
 [00:33:21] Adam:  
-the comfort food of the idea that someone in charge actually gives a shit.
+The comfort food of the idea that someone in charge actually gives a shit.
 
 [00:33:25] Norm:  
 And it ties everything we're talking about together in terms of it being Sorkin written for the stage. It is a modern production. They showed in the special the precautions they took. But to lay it out for people who don't know we're obviously big fans of West Wing. We talk a lot endlessly when Will was on specifically, and it's been off the air for so long. And the cast of they've come together a few times for small little things supporting. Causes here and there, but this is a full-blown HBO Max produced re. They call it a reading, but basically a performance of one of the famous episodes, Hartsfield's Landing.
@@ -506,7 +506,7 @@ And it ties everything we're talking about together in terms of it being Sorkin 
 It's a really impressive interpretation because it's more than a reading; it's less than a filmed episode, but it's pieces of both used really artistically in a way that Joey. I'm really curious what you'd think about it because the way they block it, it's like
 
 [00:34:24] Norm:  
-how do you do a walk and talk?
+How do you do a walk and talk?
 
 [00:34:26] Adam:  
 Exactly, it's exactly Brechtian. It's totally mannerist. They're not trying to hide the artifice of a stage at all, and yet you are in hook, line, and sinker right away.
@@ -515,7 +515,7 @@ Exactly, it's exactly Brechtian. It's totally mannerist. They're not trying to h
 Yeah, and then -
 
 [00:34:35] Adam:  
-the dialogue and the actors are also great.
+The dialogue and the actors are also great.
 
 [00:34:38] Norm:  
 And they count on. I think Danica was saying this. It was very much in her mind because she'd seen the series and that episode so many times, almost like the difference between listening to the cast recording of Hamilton and then seeing it live or watching the live version, because the beats are all the same, but You're going to notice if you're a fan of the show the subtle differences in performance, and obviously everyone's two decades older now, or decade and a half older now. But they bleed right into it, and then of course because of
@@ -527,7 +527,7 @@ John Spencer.
 Yes, John Spencer, past his passing, they brought in
 
 [00:35:15] Adam:  
-or maybe Vance.
+Or maybe Vance.
 
 [00:35:16] Norm:  
 Uh no no the guy from
@@ -575,7 +575,7 @@ Oh, they're doing elaborate camera work. They use that that boom camera we saw o
 Oh, right, the techno crane,
 
 [00:37:12] Norm:  
-huge techno cranes in theater.
+Huge techno cranes in theater.
 
 [00:37:14] Adam:  
 And then there's some also really stunning, delicate steadicam work that is just really a dance between the actors and the camera people that are really lovely.
@@ -605,7 +605,7 @@ That's the reason to sit, watch it with someone, and talk to them about it as th
 Yeah,
 
 [00:39:22] Norm:  
-my fear is that it becomes someone telling you their dream. It's so personal that no one can relate to it except the person telling it, and I am just going to nod along, yeah, unless we all have the shared experience of watching that same movie. But yeah,
+My fear is that it becomes someone telling you their dream. It's so personal that no one can relate to it except the person telling it, and I am just going to nod along, yeah, unless we all have the shared experience of watching that same movie. But yeah,
 
 [00:39:37] Adam:  
 I was chatting with a friend the other day, and he told me this dream that he had, and then I was talking about some comedian, and I said, " Oh, well, do you mind if I tell you this joke that he told?" And my friend goes, " Hey, I just told you my dream, so all bets are off."
@@ -614,7 +614,7 @@ I was chatting with a friend the other day, and he told me this dream that he ha
 Awesome. Well, that was a lot of things covered. I think, gosh, I wish I knew you watched the West Wing live special. And I would have wanted to talk more about that. But yeah,
 
 [00:40:04] Adam:  
-talk about that in more detail, perhaps. But I think that the next spoiler cast has to be the Mandalorian. Yeah. We'll be a month in, yes, in four weeks. So let's plan for our next spoiler cast to be talking about the Mandalorian.
+Talk about that in more detail, perhaps. But I think that the next spoiler cast has to be the Mandalorian. Yeah. We'll be a month in, yes, in four weeks. So let's plan for our next spoiler cast to be talking about the Mandalorian.
 
 [00:40:19] Norm:  
 Absolutely.
@@ -668,7 +668,7 @@ Go vote. We have a few days.
 Oh my gosh,
 
 [00:41:50] Adam:  
-vote, everybody, vote, vote, vote, vote.
+Vote, everybody, vote, vote, vote, vote.
 
 [00:41:54] Norm:  
 Take care, and we'll see you next week.

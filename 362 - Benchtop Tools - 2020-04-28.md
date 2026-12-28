@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Adam:  
 Hello, gentlemen.
@@ -128,7 +128,7 @@ Oh, and
 I don't even think he uses. The machine. I think he just rolls it out by hand with the guides,
 
 [00:05:05] Norm:  
-and he has.
+And he has.
 
 [00:05:05] Unknown speaker (Norm or Adam):  
 I know.
@@ -161,7 +161,7 @@ One extra step we do in our house for pizza, and depends on the pizza. You know,
 No,
 
 [00:06:31] Norm:  
-when it's done,
+When it's done,
 
 [00:06:32] Will:  
 I've done the blowtorch on the top before, which is the same effect. Yeah,
@@ -203,7 +203,7 @@ I have a waffle iron. I'll report back.
 Buying a waffle iron just to try this thing once, but
 
 [00:07:42] Will:  
-so the my waffle iron nightmare food is if you buy canned biscuit dough or canned cinnamon rolls, you can take those. I think you taught me. Maybe your maybe Danica taught me this, Norm. I feel it was this came from your household, but you put them flat. You put just put the cinnamon rolls out on the waffle iron and mash it down, and you get. Cinnamon roll flavored waffles, that are just wow!
+So the my waffle iron nightmare food is if you buy canned biscuit dough or canned cinnamon rolls, you can take those. I think you taught me. Maybe your maybe Danica taught me this, Norm. I feel it was this came from your household, but you put them flat. You put just put the cinnamon rolls out on the waffle iron and mash it down, and you get. Cinnamon roll flavored waffles, that are just wow!
 
 [00:08:06] Adam:  
 Oh yeah, yeah. No, I've that was another that there and then. Then there was a whole set of reviews. I think someone on someone somewhere did a review of like all the waffle techniques.
@@ -302,10 +302,10 @@ Yeah, does that fall into the whole category of like these tabletop, benchtop, d
 Exactly.
 
 [00:15:47] Norm:  
-small versions of like a disc sander and a chop saw? But like
+Small versions of like a disc sander and a chop saw? But like
 
 [00:15:51] Adam:  
-no, that's now you're getting into Proxxon.
+No, that's now you're getting into Proxxon.
 
 [00:15:54] Norm:  
 Okay.
@@ -440,7 +440,7 @@ Yeah. Um.
 Not we're not doing a Mikey and Nicky spoiler cast this week. So I want to -
 
 [00:21:38] Adam:  
-because I can't get with the program. I'm so sorry.
+Because I can't get with the program. I'm so sorry.
 
 [00:21:41] Will:  
 Two of us have watched the movie.
@@ -458,7 +458,7 @@ But you guys have been watching other things. We've all been watching other thin
 Yeah, yeah, yeah. Shh,
 
 [00:22:02] Norm:  
-spoilers.
+Spoilers.
 
 [00:22:03] Adam:  
 Where are you, Norm?
@@ -521,7 +521,7 @@ I have a question for you guys because a lot of the appeal the show is obviously
 The second season, the third season,
 
 [00:25:43] Norm:  
-third season. Do you like? Do you feel like? Well, I'm not going to say much more than that. Is the Western theme a big appeal to you of the show, or is it less the Western theme and more like the gamification of how these systems are built to have this host world work?
+Third season. Do you like? Do you feel like? Well, I'm not going to say much more than that. Is the Western theme a big appeal to you of the show, or is it less the Western theme and more like the gamification of how these systems are built to have this host world work?
 
 [00:26:01] Will:  
 For me, it's about free will.
@@ -530,7 +530,7 @@ For me, it's about free will.
 Yeah,
 
 [00:26:04] Will:  
-like it's interesting the same way Blade Runner is, right?
+Like it's interesting the same way Blade Runner is, right?
 
 [00:26:07] Adam:  
 What is it that makes us human? What is it that yeah drives us? Yeah, when you make a perfect simulacrum, haven't you just recreated the original thing? You haven't made it. The simulacrum is so accurate it becomes real.
@@ -539,7 +539,7 @@ What is it that makes us human? What is it that yeah drives us? Yeah, when you m
 The philosophical explorations, you know, when William is first indoctrinated in the in, you know, when you see that how he gets in the world, you know, the [actor / actress] says if you can't tell the difference, doesn't matter, right? That is a throughline,
 
 [00:26:36] Adam:  
-and I feel like they've earned that. They've totally earned that. I have no problem with them going that far afield.
+And I feel like they've earned that. They've totally earned that. I have no problem with them going that far afield.
 
 [00:26:45] Norm:  
 I will say that the third season is departure thematically as well, where those themes are not explored, and it's more plot driven as to what happens as a consequence of the things that happen in season one and season two. And that is one of the reasons why I think season one, season two are better because it explores those philosophical ideas more thoroughly, and also with Anthony Hopkins and all of his like poetic exposition, you don't get that in the third season.
@@ -572,7 +572,7 @@ There's a moment in the first season when Anthony Hopkins is. I don't want to do
 yeah,
 
 [00:28:57] Will:  
-and with him, you realize, you know, again it plays with that idea of free will versus happenstance and in a way that makes it abundantly clear what the premise of the first season was with like three episodes to go or four episodes or something like that, and it's just yeah, it's an incredible cast given that it's a TV show.
+And with him, you realize, you know, again it plays with that idea of free will versus happenstance and in a way that makes it abundantly clear what the premise of the first season was with like three episodes to go or four episodes or something like that, and it's just yeah, it's an incredible cast given that it's a TV show.
 
 [00:29:27] Adam:  
 It's wonderful. It's really great television. I'm really liking the second season way better than the first. And by the way, all the money is on the screen.
@@ -713,7 +713,7 @@ It's Cary Grant playing Cary Grant.
 Yeah,
 
 [00:33:36] Will:  
-which is fun.
+Which is fun.
 
 [00:33:37] Adam:  
 Sorry, Amazon was trying to deliver to me.
@@ -746,7 +746,7 @@ Is it the origin of the * Girl Friday* accent?
 No,
 
 [00:34:05] Will:  
-like the like the Jennifer Jason Leigh and Hudsucker Proxy.
+Like the like the Jennifer Jason Leigh and Hudsucker Proxy.
 
 [00:34:10] Adam:  
 Oh, she's definitely referring to that style. Yes, she is.
@@ -764,13 +764,13 @@ It is 200 words a minute, where the average speaking speed is 90 words a minute,
 Yeah,
 
 [00:34:28] Norm:  
-and if you're going to watch it twice, maybe do it once with and without, once without and then with. But I did it with subtitles, and it made me love the film. And it is, if you love Hudsucker Proxy, it is the same, very similar.
+And if you're going to watch it twice, maybe do it once with and without, once without and then with. But I did it with subtitles, and it made me love the film. And it is, if you love Hudsucker Proxy, it is the same, very similar.
 
 [00:34:43] Adam:  
 We got to wrap. You know
 
 [00:34:46] Will:  
-what?
+What?
 
 [00:34:46] Adam:  
 I got to wrap it up. I got stuff coming to the door. I got things on the shop.

@@ -68,7 +68,7 @@ Yeah, no, absolutely. And Tania came to the rescue because we needed some counte
 Yeah,
 
 [00:03:02] Richard Taylor:  
-remember that, so you and I could push it into the dockway of the actual brake specialist.
+Remember that, so you and I could push it into the dockway of the actual brake specialist.
 
 [00:03:08] Adam:  
 We took all the concrete out and put it in the wheel wells in the backs of both cars. We now had, and it was like that myth, that famous story of the guy who went to Home Depot and tried to he tried to put all the materials for building a house onto a hatchback. And so you can see in this picture, he's got like a foot thick stack of plywood on the top of this hatchback, and what you can't see is he also has 1,200 pounds of concrete bags inside, and the car is riding a half inch above the ground. We did this on Mythbusters; we were actually able to drive forward a few feet in this car. That's what it felt like.
@@ -104,7 +104,7 @@ Ah, not in this situation.
 Not a positive name. Anyway, they were snuggling in bed and they were talking about. Pillow talk about disaster, and he
 
 [00:04:53] Johnny Fraser-Allen:  
-when they saw you at the window.
+When they saw you at the window.
 
 [00:04:55] Adam:  
 No, okay, okay. he said to her, " If there was a big earthquake, would you run over to my house?" And she went, " Hell no, I'm going to Savages."
@@ -125,7 +125,7 @@ I almost find that as a good cadence. Cause I was here two years ago, and we fil
 Yeah,
 
 [00:05:49] Norm:  
-and there's so much in the workshop we couldn't film, but we were being hinted at that that was a lot of work, and so. Maybe two years later, now some of that stuff is finally being going to cinemas soon. I think like Mulan's coming out soon.
+And there's so much in the workshop we couldn't film, but we were being hinted at that that was a lot of work, and so. Maybe two years later, now some of that stuff is finally being going to cinemas soon. I think like Mulan's coming out soon.
 
 [00:06:02] Richard Taylor:  
 Yes, yeah, that's exciting.
@@ -134,7 +134,7 @@ Yes, yeah, that's exciting.
 A lot of that stuff is being worked on,
 
 [00:06:05] Richard Taylor:  
-and we're in the thick of Avatar, which is extraordinary for us, of course, because we so thoroughly enjoyed working on the original for a number of years, and we're now back in into that world.
+And we're in the thick of Avatar, which is extraordinary for us, of course, because we so thoroughly enjoyed working on the original for a number of years, and we're now back in into that world.
 
 [00:06:18] Adam:  
 I'm curious, actually, as you know, you guys have been a special effects house from almost the very beginning of digital effects being used in film until now, when they've taken over so much of the actual business. That must change the very language with which you discuss with directors, because 20 years ago, a director needed to be pretty versed in a lot of different disciplines to do special effects.
@@ -155,7 +155,7 @@ And this is a film about a robot that's raising a child on a space station or on
 yeah
 
 [00:07:44] Adam:  
-in a alone.
+In a alone.
 
 [00:07:46] Richard Taylor:  
 It's funny. I would say traditionally, it would be done digitally.
@@ -170,7 +170,7 @@ Over the last 10, 15 years, that's how it predominantly have been done. But he f
 Yeah.
 
 [00:08:05] Richard Taylor:  
-and the robot could not be realised if it wasn't through the connection of a physical actor in a suit working with the actress.
+And the robot could not be realised if it wasn't through the connection of a physical actor in a suit working with the actress.
 
 [00:08:15] Adam:  
 And there's a lot of people that watch this movie that don't even realise that there's an actor in the suit. They think it must be CG because we're immune to that.
@@ -188,7 +188,7 @@ Exactly. That sometimes are built, or to have physicalised digital things, but i
 And you can totally understand why, because the vernacular of effects and film today is in that world, and it's not. I've never really seen it as a competition. It's the right. Solution for the particular challenge, and I like the fact that we can complement Weta Digital and other companies as they do us,
 
 [00:09:00] Adam:  
-and to be able to talk to each other because you're doing stuff that has to match. I love the fact that in I am Mother the robot actor, our friend and your wonderful colleague Luke Hawker, also built the costume, worked on the team that built the costume, so he had to get bolted into this. We shot a Tested video about this, watching him get bolted into this robot costume, which is not trivial for anyone, but made much easier by the fact that he helped design.
+And to be able to talk to each other because you're doing stuff that has to match. I love the fact that in I am Mother the robot actor, our friend and your wonderful colleague Luke Hawker, also built the costume, worked on the team that built the costume, so he had to get bolted into this. We shot a Tested video about this, watching him get bolted into this robot costume, which is not trivial for anyone, but made much easier by the fact that he helped design.
 
 [00:09:27] Richard Taylor:  
 Oh yeah, sure, and he's got no grounds for complaint. He's going to have to suffer if he designed and built it along with the team.
@@ -203,7 +203,7 @@ The only other situation I've heard of where the artist was focused on directing
 Yeah,
 
 [00:09:52] Johnny Fraser-Allen:  
-was worked on by the person.
+Was worked on by the person.
 
 [00:09:52] Richard Taylor:  
 Yeah, the guys at Amalgamated Dynamics build the suits that they wear. Rick Baker's another excellent example, of course. Most famously in the De Laurentiis King Kong, where he saved the movie. In fact, he was the movie because of his suit-wearing capabilities. And I think you find many of the effects guys of the world have ultimately, at some point, been in suits that have ended up in the films.
@@ -245,10 +245,10 @@ Right.
 And this is the reason your video resonated, specifically because you're so. I mean, I'd say insane with the highest of compliments because I share. We all share the same insanity. It's such a pure love of bringing something extant. That that resonates to anybody that sees it of like holy cow look at that and there it is and now you get to experience it
 
 [00:15:02] Richard Taylor:  
-and I might say of course that people such as Johnny and many others that has preceded Johnny and are here in the building right now are very gracious in their thanks to myself and Tania for giving them the environment the platform in some cases the funding to do these things but we benefit hugely too as you know only too well from your interactions with the people that you both of you are building a community for the opportunity to hang out and live in this in these worlds is phenomenally rewarding and then to see how they then spur on other people and that
+And I might say of course that people such as Johnny and many others that has preceded Johnny and are here in the building right now are very gracious in their thanks to myself and Tania for giving them the environment the platform in some cases the funding to do these things but we benefit hugely too as you know only too well from your interactions with the people that you both of you are building a community for the opportunity to hang out and live in this in these worlds is phenomenally rewarding and then to see how they then spur on other people and that
 
 [00:15:48] Adam:  
-that virtuous cycle that starts to build
+That virtuous cycle that starts to build
 
 [00:15:50] Richard Taylor:  
 Yeah, it's really really actually quite beautiful
@@ -260,7 +260,7 @@ You said something in your book about this it really resonated for me with how W
 Yes,
 
 [00:16:07] Johnny Fraser-Allen:  
-and you learnt so much from that. And from Richard hired me straight out of high school, and it really kicked off for me when King Kong wrapped up and there was kind of like some downtime of you know we didn't have work for everyone because Weta fluctuates and staff on a big project. I asked, well, is it okay if I because I'd fallen in love with sculpting by that stage. I'd kept creeping off to the sculpting room in my breaks and annoying everyone there and tried to learn as much as I could. And I asked Richard if even though I'm for a short period of time, however long it is, not working for Weta, would it be okay if I can keep coming in and teach myself how to sculpt? Of course, didn't even know why I was asking it and that's when I made a life size Hoggle and some other stuff and my first sculpting lesson was with Richard in the kitchen, just out there, I showed him my first sculpt of a goblin, and he got a teaspoon out of the drawer and said, " Like the mouth should be deeper." And he's carving into my first sculpt, and you got to get used to that pretty quickly around here. And I remember in about 10 minutes, I felt like I'd had like a three-year course in sculpting with a teaspoon and that that went and you know it just kept going and going to the point. In 2007, I was in my early 20s. I did an entire exhibition where I redesigned the labyrinth. Sorry, I redesigned Wizard of Oz and Alice in Wonderland while listening only to Tom Waits because I was in my 20s. I thought that was cool to try and engage into the artwork. And Richard came up to the exhibition and bought the whole thing which funded the next two years of my artistic endeavours, which became this massive project called The Gloaming. Which Richard also like Magwitch to Finn or Pip as it was in Dickens
+And you learnt so much from that. And from Richard hired me straight out of high school, and it really kicked off for me when King Kong wrapped up and there was kind of like some downtime of you know we didn't have work for everyone because Weta fluctuates and staff on a big project. I asked, well, is it okay if I because I'd fallen in love with sculpting by that stage. I'd kept creeping off to the sculpting room in my breaks and annoying everyone there and tried to learn as much as I could. And I asked Richard if even though I'm for a short period of time, however long it is, not working for Weta, would it be okay if I can keep coming in and teach myself how to sculpt? Of course, didn't even know why I was asking it and that's when I made a life size Hoggle and some other stuff and my first sculpting lesson was with Richard in the kitchen, just out there, I showed him my first sculpt of a goblin, and he got a teaspoon out of the drawer and said, " Like the mouth should be deeper." And he's carving into my first sculpt, and you got to get used to that pretty quickly around here. And I remember in about 10 minutes, I felt like I'd had like a three-year course in sculpting with a teaspoon and that that went and you know it just kept going and going to the point. In 2007, I was in my early 20s. I did an entire exhibition where I redesigned the labyrinth. Sorry, I redesigned Wizard of Oz and Alice in Wonderland while listening only to Tom Waits because I was in my 20s. I thought that was cool to try and engage into the artwork. And Richard came up to the exhibition and bought the whole thing which funded the next two years of my artistic endeavours, which became this massive project called The Gloaming. Which Richard also like Magwitch to Finn or Pip as it was in Dickens
 
 [00:18:04] Adam:  
 Yeah, yeah.
@@ -284,13 +284,13 @@ And it is a virtuous cycle, right? Like Jamie knew, I didn't know that he knew t
 That's the comment that I was going to say. That's the comment that really resonated to me because I'm now art directing a big project for Richard and Weta that you've seen, and but so the reason Richard thought of me to art direct that is because I had made my own world of The Gloaming and Wandering Woods and Hagglethorn Hollow. I was able to do those. I was able to find my feet as an artist on those projects because of the opportunity Richard and Weta had presented me. Had they not presented those opportunities to me, I wouldn't have been the right fit to art direct this project for Weta. And
 
 [00:21:12] Adam:  
-and this is why it's so important as a young person. I don't even think to limit it to creative enterprise, but to when you're starting out in your career, to point to the things that you want to know about and tell. If your boss doesn't realize that that's a value, then they're not a good boss. Because anytime one of your employees says, " I'm curious about this thing," that means they're going to get really good at that if you give them that opportunity.
+And this is why it's so important as a young person. I don't even think to limit it to creative enterprise, but to when you're starting out in your career, to point to the things that you want to know about and tell. If your boss doesn't realize that that's a value, then they're not a good boss. Because anytime one of your employees says, " I'm curious about this thing," that means they're going to get really good at that if you give them that opportunity.
 
 [00:21:41] Richard Taylor:  
 Of course, you want every person that's working with you to be highly inquisitive, highly motivated, driven to explore and experience their own worlds, because that is only helping to hone their craft and, in turn. Creates something very special around the team,
 
 [00:22:00] Adam:  
-and I know that what you love to do here, and it's so inspiring. And you talk to people here, and they started in one department, they moved to another, they did a third, they're running something else. And it's not like it's any kind of creative dictatorship where there's one creative mind and just spills out to everybody else. It's that you're counting on everybody on the team to bring their creativity to bear on the thing that they're working on.
+And I know that what you love to do here, and it's so inspiring. And you talk to people here, and they started in one department, they moved to another, they did a third, they're running something else. And it's not like it's any kind of creative dictatorship where there's one creative mind and just spills out to everybody else. It's that you're counting on everybody on the team to bring their creativity to bear on the thing that they're working on.
 
 [00:22:22] Richard Taylor:  
 We have literally had the young gentleman that is our cleaner. He looks after the facility. Make a suggestion which we've actioned.
@@ -308,7 +308,7 @@ It doesn't matter.
 So
 
 [00:22:39] Johnny Fraser-Allen:  
-the only time Richards ever discouraged me is perhaps I could be more tidier in my workspaces because I work in chaos. And Richard taught me something quite valuable in myself one day after years of my workspace being cluttered. He just said to me, " uh, you, you kind of like it. Just you had this resigned tone. It's like you do really need to work in chaos, don't you, Johnny?" I didn't realize that that was it was completely true. But I'm going to try, I'm after after every tool is a hammer. I'm really quite interested in doing some knolling and cleaning my workspace up and being more efficient. But the other discouragement is maybe I shouldn't use power tools quite so much.
+The only time Richards ever discouraged me is perhaps I could be more tidier in my workspaces because I work in chaos. And Richard taught me something quite valuable in myself one day after years of my workspace being cluttered. He just said to me, " uh, you, you kind of like it. Just you had this resigned tone. It's like you do really need to work in chaos, don't you, Johnny?" I didn't realize that that was it was completely true. But I'm going to try, I'm after after every tool is a hammer. I'm really quite interested in doing some knolling and cleaning my workspace up and being more efficient. But the other discouragement is maybe I shouldn't use power tools quite so much.
 
 [00:23:18] Adam:  
 Well, it is actually, it's so. It's fascinating when you get feedback about your process and it changes the way you think about it. Because something I pointed out to someone the other day is that very few times in our lives does someone come to us with their creative output and says specifically, " Please tell me what you think about this."
@@ -326,13 +326,13 @@ When I get to meet a lot of people that have done creative things and they want 
 Yeah,
 
 [00:25:30] Richard Taylor:  
-and it's all about hand skills, color balance, capability, dedication, irrelevant to what the actual product is.
+And it's all about hand skills, color balance, capability, dedication, irrelevant to what the actual product is.
 
 [00:25:38] Adam:  
 Yeah,
 
 [00:25:38] Richard Taylor:  
-doesn't have to be a makeup or a creature.
+Doesn't have to be a makeup or a creature.
 
 [00:25:43] Adam:  
 No,
@@ -395,7 +395,7 @@ Yeah, let them run down and get into all the creases and crevices and look like 
 Yeah,
 
 [00:32:45] Richard Taylor:  
-and I said to the young chap that had done a beautiful job painting them let the gravity and nature take over and bring this.
+And I said to the young chap that had done a beautiful job painting them let the gravity and nature take over and bring this.
 
 [00:32:56] Adam:  
 Because it’s.
@@ -560,13 +560,13 @@ Thank you so much for your generosity, and we feel so much like family when we c
 You are
 
 [00:41:30] Adam:  
-just love you guys.
+Just love you guys.
 
 [00:41:30] Johnny Fraser-Allen:  
 Yeah,
 
 [00:41:31] Adam:  
-coming to San Francisco, Johnny.
+Coming to San Francisco, Johnny.
 
 [00:41:32] Johnny Fraser-Allen:  
 Yeah, I'll come out this year.
@@ -578,7 +578,7 @@ Good.
 I've got a con I gotta be at. So
 
 [00:41:36] Adam:  
-we're going to build something in the cave while you're there. And you too, Richard. You have not been to the cave yet.
+We're going to build something in the cave while you're there. And you too, Richard. You have not been to the cave yet.
 
 [00:41:41] Richard Taylor:  
 No, I haven't. No,

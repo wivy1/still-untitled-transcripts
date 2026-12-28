@@ -65,7 +65,7 @@ Yeah, yeah, and then you invited me back. So it was a big geek out moment for me
 Yeah.
 
 [00:01:12] Greg:  
-and it blew my mind. It was freaking unbelievable. I was such a geek for that. I know that you love coming down to Weta and seeing the stuff.
+And it blew my mind. It was freaking unbelievable. I was such a geek for that. I know that you love coming down to Weta and seeing the stuff.
 
 [00:01:26] Adam:  
 I was totally geeked for you being there. I was like, Greg Broadmore’s in the house.
@@ -89,7 +89,7 @@ Yeah. Yeah. So. So I've been at Weta Workshop for about 17 years or something li
 Mm-hmm.
 
 [00:02:09] Greg:  
-just beautiful, rugged bit of coast. And he took me out and he stuck me in front of a boat, this miniature boat, and I was on one side holding a massive piece of metal, and on the other side was this other girl, and we were puppeteering the master and commander boat. And that was my first day.
+Just beautiful, rugged bit of coast. And he took me out and he stuck me in front of a boat, this miniature boat, and I was on one side holding a massive piece of metal, and on the other side was this other girl, and we were puppeteering the master and commander boat. And that was my first day.
 
 [00:02:22] Adam:  
 The surprise.
@@ -152,7 +152,7 @@ Yeah, because if you're going to put pixels in the real world,
 Yeah.
 
 [00:06:58] Greg:  
-and interact with them you need to be able to reach out and touch them. You need to be able to control them. And games are all about UX, about input, right?
+And interact with them you need to be able to reach out and touch them. You need to be able to control them. And games are all about UX, about input, right?
 
 [00:07:07] Will:  
 It's about verbs.
@@ -179,10 +179,10 @@ No, this is what it's like when I watch my kids playing NBA basketball video gam
 apparently, this stick makes you look up. Apparently, this button makes you jump. Apparently, this you
 
 [00:08:11] Adam:  
-know. This is
+Know. This is
 
 [00:08:12] Greg:  
-these are all quite.
+These are all quite.
 
 [00:08:12] Adam:  
 That's me.
@@ -200,7 +200,7 @@ Yeah, yeah, and that's actually the challenge. It's a difference in mindset when
 I was I had a Magic Leap at my house for a few weeks over Christmas. And during Christmas, my living room is, I think, probably your worst-case scenario because it's like,
 
 [00:10:57] Adam:  
-oh, you were using mine.
+Oh, you were using mine.
 
 [00:10:58] Will:  
 No, no, I had a.
@@ -266,7 +266,7 @@ Yeah, I I have started letting my six year old try a little bit of VR.
 Yeah,
 
 [00:13:00] Will:  
-and when we hit the magic leap, I couldn't resist letting her try it.
+And when we hit the magic leap, I couldn't resist letting her try it.
 
 [00:13:00] Greg:  
 Yeah,
@@ -278,7 +278,7 @@ I didn't put her in Doctor Grordbort’s because of the shooting.
 Yeah,
 
 [00:13:11] Will:  
-but I did put her in the Sigur Rós. It's called Tor Tor.
+But I did put her in the Sigur Rós. It's called Tor Tor.
 
 [00:13:16] Greg:  
 Tonandi.
@@ -287,13 +287,13 @@ Tonandi.
 Tonandi. Yeah,
 
 [00:13:18] Adam:  
-put her in that. That's the procedural.
+Put her in that. That's the procedural.
 
 [00:13:20] Greg:  
 Yeah,
 
 [00:13:20] Will:  
-it grows.
+It grows.
 
 [00:13:21] Adam:  
 Yeah,
@@ -308,7 +308,7 @@ Yeah, very tranquil. That's procedural as well. That's looking at your space
 Oh, it’s amazing.
 
 [00:13:37] Greg:  
-and figuring out where to grow
+And figuring out where to grow
 
 [00:13:37] Unknown (Will or Adam):  
 I loved it so much.
@@ -320,7 +320,7 @@ This kind of surreal
 Yeah.
 
 [00:13:37] Greg:  
-spacescape.
+Spacescape.
 
 [00:13:37] Unknown speaker (Will or Greg):  
 Yeah,
@@ -470,7 +470,7 @@ but that's the problem. The parody isn't harsh enough to work. Like if you look 
 Yeah.
 
 [00:20:12] Will:  
-and makes it much, much, much worse. Even that's not enough of a parody joke to work in the real world.
+And makes it much, much, much worse. Even that's not enough of a parody joke to work in the real world.
 
 [00:20:34] Greg:  
 No, when you're in the thick of it, like the reality is darker than fiction.
@@ -539,7 +539,7 @@ Oh no, and I pointed out that I can open my stupid I could open my stupid solita
 Yeah.
 
 [00:23:04] Adam:  
-and it will know the game I was playing 10 months ago, but whatever I was listening to this morning is a mystery to iTunes. And I did the eight tweet, seven tweet thing. Anyway, we got a call from like their concierge service, like we can help you with your.
+And it will know the game I was playing 10 months ago, but whatever I was listening to this morning is a mystery to iTunes. And I did the eight tweet, seven tweet thing. Anyway, we got a call from like their concierge service, like we can help you with your.
 
 [00:23:31] Will:  
 Oh, the famous people help.
@@ -572,7 +572,7 @@ I've been a GDC all day talking to people about business development. I'm wearin
 No,
 
 [00:24:21] Will:  
-it was. Yeah, it's just a terrible. Like I don't even use iTunes. No, I use Spotify, and it always plays.
+It was. Yeah, it's just a terrible. Like I don't even use iTunes. No, I use Spotify, and it always plays.
 
 [00:24:37] Adam:  
 We don't have to waste Greg's lovely time here on the podcast complaining about shitty software.
@@ -608,10 +608,10 @@ So the fireplace was made for Wuzhen, the city in Shanghai. So that was for that
 How did you we haven't brought him on the podcast? But Andrew Stanton, who's the director of John Carter of Mars,
 
 [00:26:21] Greg:  
-among other things,
+Among other things,
 
 [00:26:22] Adam:  
-among many other things, is a friend of Tested, and I feel like you guys would get along famously talking about extraterrestrial design.
+Among many other things, is a friend of Tested, and I feel like you guys would get along famously talking about extraterrestrial design.
 
 [00:26:30] Greg:  
 Yeah, yeah, absolutely.
@@ -635,7 +635,7 @@ God, it was so good. They made it for Burning Man first, and they brought it to 
 Yes,
 
 [00:27:01] Will:  
-unbelievable. And then it sat out on the Embarcadero for until the grant ran out.
+Unbelievable. And then it sat out on the Embarcadero for until the grant ran out.
 
 [00:27:10] Adam:  
 And it has a whole interior.
@@ -734,7 +734,7 @@ I don't know what that is. I can hear a little Richard.
 A little bit, yeah. No, my apologies, New Zealanders, for butchering your beautiful accent. But I don't try this on Twitter,
 
 [00:33:52] Greg:  
-folks. Is that you? We're saying beautiful accent.
+Folks. Is that you? We're saying beautiful accent.
 
 [00:33:54] Adam:  
 I do. Yeah. I love the accent.
@@ -749,7 +749,7 @@ I do. I every time you say chips, I hear that you. chips,
 Chips. fush and chups,
 
 [00:34:02] Adam:  
-fush and chups, and we ended up. We drove the 45 minutes up to his farm and back on a random Thursday afternoon, and just had the loveliest conversation in the middle of the day, outside of rush hour. Just
+Fush and chups, and we ended up. We drove the 45 minutes up to his farm and back on a random Thursday afternoon, and just had the loveliest conversation in the middle of the day, outside of rush hour. Just
 
 [00:34:14] Greg:  
 Yeah, that's Richard’s point.
@@ -758,7 +758,7 @@ Yeah, that's Richard’s point.
 Yeah,
 
 [00:34:14] Greg:  
-he's a good dude.
+He's a good dude.
 
 [00:34:18] Adam:  
 Greg, thank you so much for
@@ -767,7 +767,7 @@ Greg, thank you so much for
 Pleasure.
 
 [00:34:18] Adam:  
-one visiting the cave, but being on the podcast, and I hope it's not the last time.
+One visiting the cave, but being on the podcast, and I hope it's not the last time.
 
 [00:34:24] Greg:  
 Yeah, we'll do it again. Anytime.
@@ -782,16 +782,16 @@ Wait, what?
 I
 
 [00:34:27] Greg:  
-you write a book
+You write a book
 
 [00:34:27] Adam:  
-occasionally? Apparently, a book called " Every Tool's a Hammer." Simon and Schuster is releasing it, and we have a sweepstakes in which you can go to AdamSavageBook dot com and enter this sweepstakes. And the grand prize is an early model of Chewbacca's bandolier that I made. Without enough reference material, it's not entirely correct, but all the leather work and boxes. Built by me, with a bag on it, and then there's also a prize for a 15 minute phone call with me. I'll advise you or consult on anything you want to talk about, whether it's practical or
+Occasionally? Apparently, a book called " Every Tool's a Hammer." Simon and Schuster is releasing it, and we have a sweepstakes in which you can go to AdamSavageBook dot com and enter this sweepstakes. And the grand prize is an early model of Chewbacca's bandolier that I made. Without enough reference material, it's not entirely correct, but all the leather work and boxes. Built by me, with a bag on it, and then there's also a prize for a 15 minute phone call with me. I'll advise you or consult on anything you want to talk about, whether it's practical or
 
 [00:34:27] Greg:  
-question
+Question
 
 [00:35:13] Adam:  
-just conversational. AdamSavageBook dot com is where you can go enter the sweepstakes. And again, my book " Every Tool's a Hammer" comes out. You can pre-order it now on Amazon. And if you have an inkling that you might get it, please go pre-order it. I can't wait to hear the feedback when people start to actually read it.
+Just conversational. AdamSavageBook dot com is where you can go enter the sweepstakes. And again, my book " Every Tool's a Hammer" comes out. You can pre-order it now on Amazon. And if you have an inkling that you might get it, please go pre-order it. I can't wait to hear the feedback when people start to actually read it.
 
 [00:35:30] Will:  
 Pre-orders are super important to people who've written books because it determines how many like it determines how many copies of the book the stores order and things like that.
@@ -809,7 +809,7 @@ It's funny. One of my closest friends was like you never go through your detaile
 No,
 
 [00:35:51] Adam:  
-you don't ever walk through it beat by beat. He's like, " There's all this stuff I didn't know where it fit in, but now I do."
+You don't ever walk through it beat by beat. He's like, " There's all this stuff I didn't know where it fit in, but now I do."
 
 [00:36:03] Will:  
 It all makes sense now. Dark secrets.
@@ -818,7 +818,7 @@ It all makes sense now. Dark secrets.
 Yes,
 
 [00:36:07] Will:  
-great. Thank you so much. Where can people find out more about you, Groggport? Groggport.
+Great. Thank you so much. Where can people find out more about you, Groggport? Groggport.
 
 [00:36:13] Greg:  
 Well, that’s good. I am. I am shit at social media. I think you probably just go.

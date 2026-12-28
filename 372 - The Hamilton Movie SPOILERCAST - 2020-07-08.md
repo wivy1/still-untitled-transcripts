@@ -26,10 +26,10 @@ Yes, exactly.
 But we wanted to get together to talk about well there's some fun movie stuff. It feels like a culmination of a journey almost. I'm getting right into people know from the description of the podcast we're going to be talking about the Hamilton film,
 
 [00:00:31] Adam:  
-dude, dude. Yeah, so I will say that I saw Hamilton in
+Dude, dude. Yeah, so I will say that I saw Hamilton in
 
 [00:00:40] Norm:  
-our bona fides. Yes,
+Our bona fides. Yes,
 
 [00:00:42] Adam:  
 Yeah, I saw Hamilton on Broadway with the original cast in April of 2016.
@@ -56,7 +56,7 @@ and then in early 2016 at Sketchfest here, and I remember it was at the backstag
 Yes,
 
 [00:03:31] Adam:  
-and that turned out to be less than 60 days later. And I said, " When is that going to be released?" And he's like, " 5 or 10 years. 5 or 10 years." And here we are. It's almost five years. Actually, the scheduled release date was five years later.
+And that turned out to be less than 60 days later. And I said, " When is that going to be released?" And he's like, " 5 or 10 years. 5 or 10 years." And here we are. It's almost five years. Actually, the scheduled release date was five years later.
 
 [00:03:46] Norm:  
 It's oh my gosh! Wow, you're right. It was right toward the end of their run. So yeah. 2016, before all the original cast, the Broadway cast not the workshop or the off Broadway, but
@@ -65,13 +65,13 @@ It's oh my gosh! Wow, you're right. It was right toward the end of their run. So
 Right.
 
 [00:03:59] Norm:  
-before they left to do the other things, and it is for the vast majority of people who are fans of the show or maybe even new to the show, but presumably a lot of the people had listened to the album, right? Yeah. The album was for most people the way they had connected with this material unless you're very fortunate enough to be able to see the touring show, and there have been many thousands and thousands of people who were, but we both come from this very interesting position of having seen the live show, and so
+Before they left to do the other things, and it is for the vast majority of people who are fans of the show or maybe even new to the show, but presumably a lot of the people had listened to the album, right? Yeah. The album was for most people the way they had connected with this material unless you're very fortunate enough to be able to see the touring show, and there have been many thousands and thousands of people who were, but we both come from this very interesting position of having seen the live show, and so
 
 [00:04:29] Adam:  
 Yeah,
 
 [00:04:29] Norm:  
-it was what an interesting interesting way to one film and release this phenomenon, this musical and not adapt it to be a film movie, not shorten it in any way, you know, the purity of the two hour and 40 minute length time, like they really wanted to make it feel like you were you went you had a ticket to the theater and Got you know the best seat, and then watched it for two and a half hours.
+It was what an interesting interesting way to one film and release this phenomenon, this musical and not adapt it to be a film movie, not shorten it in any way, you know, the purity of the two hour and 40 minute length time, like they really wanted to make it feel like you were you went you had a ticket to the theater and Got you know the best seat, and then watched it for two and a half hours.
 
 [00:04:59] Adam:  
 Well, so let me. You've seen the show twice, right?
@@ -107,7 +107,7 @@ Experience of listening to the car or the shower, and so it is fundamentally a d
 Absolutely.
 
 [00:05:51] Norm:  
-piece of that continuum.
+Piece of that continuum.
 
 [00:05:53] Adam:  
 But I guess what I wanted to point out is that because I kept noticing new things about the staging. I mean, the more you watch the show, the more you see the show live the more you start to notice how insanely great the ensemble is.
@@ -125,7 +125,7 @@ And I kept on talking to Danica about we did the thing where we glanced at each 
 Well, and moreover.
 
 [00:07:44] Norm:  
-even if you have the best home theater or theater experience,
+Even if you have the best home theater or theater experience,
 
 [00:07:47] Adam:  
 Absolutely. And there are ways in which I think that someone who hasn't seen the show, I could imagine them looking at the filmed version and going, " Wait." Where is this taking place? Because the stage morphs so many times and so quickly.
@@ -146,7 +146,7 @@ You when the stage morphs and all of a sudden you're going from clearly you're o
 Yes, yes. There was only a few shots of the overhead camera
 
 [00:08:53] Adam:  
-where you see it actually moving. See the
+Where you see it actually moving. See the
 
 [00:08:55] Norm:  
 counter-rotate the two turntables.
@@ -173,7 +173,7 @@ That's right, because they're also they went on stage and they've very they use 
 Yeah,
 
 [00:09:40] Norm:  
-they did it for
+They did it for
 
 [00:09:42] Adam:  
 Leslie Odom's " Room Where It Happens."
@@ -182,7 +182,7 @@ Leslie Odom's " Room Where It Happens."
 Yes,
 
 [00:09:44] Adam:  
-and Dear Theodosia.
+And Dear Theodosia.
 
 [00:09:46] Norm:  
 And that's where they can actually, when you see some more dynamic camera movement, you know, the room where it happens. That has it's a very upbeat,
@@ -206,13 +206,13 @@ And you talked about " Burn." I one of the other things that comes across is jus
 She's the powerhouse. I mean,
 
 [00:10:55] Adam:  
-dude,
+Dude,
 
 [00:10:55] Norm:  
-satisfied and. Even at the end, when she comes into the side to sing about after,
+Satisfied and. Even at the end, when she comes into the side to sing about after,
 
 [00:11:04] Adam:  
-who tells your story? Yeah,
+Who tells your story? Yeah,
 
 [00:11:06] Norm:  
 Yes, and yeah, she deserved the Tony 100% for. I think she got the best lead Tony that year. I will. I mean, I keep on going back to the comparison, right? Is the you have like these strong sense memories? I'm sure you have of the first time you listened to the album, like the first few times,
@@ -233,10 +233,10 @@ For me, it was a big family vacation trip that Danica and I went to China. Like 
 feeling it in your chest,
 
 [00:11:54] Norm:  
-feeling it exactly, and
+Feeling it exactly, and
 
 [00:11:55] Adam:  
-and you're in the same room.
+And you're in the same room.
 
 [00:11:57] Norm:  
 Yes.
@@ -266,22 +266,22 @@ Look, I mean Daveed Diggs is not just an amazing performer; he's a world class r
 and they make it their own,
 
 [00:12:51] Adam:  
-and they make it their own. Yeah,
+And they make it their own. Yeah,
 
 [00:12:52] Norm:  
-and that's one thing I noticed mostly about this because. I started off watching this Hamilton version, making those very same comparisons because you're talking about the end of their 2016 run versus when they recorded the cast album, which was toward the beginning of the show. So already you see the places.
+And that's one thing I noticed mostly about this because. I started off watching this Hamilton version, making those very same comparisons because you're talking about the end of their 2016 run versus when they recorded the cast album, which was toward the beginning of the show. So already you see the places.
 
 [00:13:10] Adam:  
 Yes, you hear differences in the deliveries
 
 [00:13:13] Norm:  
-and the ways they've gotten more comfortable or they've developed the flourishes that they liked.
+And the ways they've gotten more comfortable or they've developed the flourishes that they liked.
 
 [00:13:19] Adam:  
 Yeah,
 
 [00:13:19] Norm:  
-and that was wonderful. And then in addition to that for people who got to see the touring shows, you then notice, oh wow, you know the Eliza that we saw in San Francisco, I appreciated the deeper grief in this
+And that was wonderful. And then in addition to that for people who got to see the touring shows, you then notice, oh wow, you know the Eliza that we saw in San Francisco, I appreciated the deeper grief in this
 
 [00:13:34] Adam:  
 Yes.
@@ -296,7 +296,7 @@ absolutely
 Right. And
 
 [00:13:40] Adam:  
-so the most recent touring show in San Francisco, the man who played Hamilton's amazing grief when Philip dies is radically different than what the choices Lin-Manuel made, and really a wonderful difference between their two performances.
+So the most recent touring show in San Francisco, the man who played Hamilton's amazing grief when Philip dies is radically different than what the choices Lin-Manuel made, and really a wonderful difference between their two performances.
 
 [00:13:56] Norm:  
 And the show allows for those actors to bring those moments, right?
@@ -323,7 +323,7 @@ Yeah, it's one of those the inevitability of what happens every time you watch i
 I always want him not to go home with the with Miss Reynolds,
 
 [00:15:24] Norm:  
-and that was the difficulty I think in Lin writing this show and what they accomplished because history is history, and yet to dramatize it in a way, and it is a dramatization, right? It's
+And that was the difficulty I think in Lin writing this show and what they accomplished because history is history, and yet to dramatize it in a way, and it is a dramatization, right? It's
 
 [00:15:34] Adam:  
 Absolutely
@@ -368,7 +368,7 @@ and you could see the spit in the theater too. It was super visible in the theat
 Oh my gosh! I think theater performers are just that. Like they could
 
 [00:17:59] Adam:  
-be. By the way, if you're a Jonathan Groff stan like I am. And we should include a link to this. There is an incredible version of Jonathan Groff at a Broadway fundraiser, doing a version of Anything Goes with the entire dance troupe from Anything Goes, and it shows off just what a powerhouse stage talent Jonathan Groff is. In case you didn't already get it from his depiction of King George, he does the entire lead dance from Anything Goes, and it's super super charming.
+Be. By the way, if you're a Jonathan Groff stan like I am. And we should include a link to this. There is an incredible version of Jonathan Groff at a Broadway fundraiser, doing a version of Anything Goes with the entire dance troupe from Anything Goes, and it shows off just what a powerhouse stage talent Jonathan Groff is. In case you didn't already get it from his depiction of King George, he does the entire lead dance from Anything Goes, and it's super super charming.
 
 [00:18:34] Norm:  
 No big fan from Glee. It's even his work on the Frozen stuff, and yeah, it's he's so good. Did you watch it with captions or without captions? That is
@@ -383,7 +383,7 @@ It doesn't matter. I don't think that was a big family decision.
 Really,
 
 [00:18:52] Norm:  
-we decided to leave them on.
+We decided to leave them on.
 
 [00:18:55] Adam:  
 How come?
@@ -416,10 +416,10 @@ How come?
 Because I think it was shot at 30 fps, but we wanted we discussed this and we wanted the soap opera effect because we wanted to feel more like
 
 [00:20:36] Adam:  
-oh like it was more like live oh fascinating
+Oh like it was more like live oh fascinating
 
 [00:20:39] Norm:  
-as opposed to a film the filmic look.
+As opposed to a film the filmic look.
 
 [00:20:42] Adam:  
 There is that's really cool.
@@ -443,13 +443,13 @@ And I think so many people don't realize how much of the main character he is.
 Yeah,
 
 [00:22:00] Norm:  
-and it's called Hamilton. It's you know it's Lin-Manuel Miranda's show, but He Burr opens the show and basically closes it,
+And it's called Hamilton. It's you know it's Lin-Manuel Miranda's show, but He Burr opens the show and basically closes it,
 
 [00:22:09] Adam:  
 Yeah.
 
 [00:22:10] Norm:  
-and the angst you know that he get you know he sets the stage for the perception of Hamilton, right
+And the angst you know that he get you know he sets the stage for the perception of Hamilton, right
 
 [00:22:17] Adam:  
 Yeah.
@@ -515,10 +515,10 @@ and yeah and it's about him not wanting to be with his family and then the same 
 Right, right.
 
 [00:24:58] Norm:  
-realizes that to
+Realizes that to
 
 [00:25:00] Adam:  
-the way each of those phrases changes depending on who's saying it under what circumstances yeah can we talk about bullet
+The way each of those phrases changes depending on who's saying it under what circumstances yeah can we talk about bullet
 
 [00:25:09] Norm:  
 Sure. Yeah, yeah.
@@ -578,10 +578,10 @@ Yeah.
 It has to flow. The physical movement has to flow as well, and that's something I don't think they get enough credit for. Is all the background performing,
 
 [00:27:33] Adam:  
-dude. When you
+Dude. When you
 
 [00:27:34] Norm:  
-that happens around, it becomes part of the set.
+That happens around, it becomes part of the set.
 
 [00:27:37] Adam:  
 When you watch Hurricane, which is my favorite, it's among my favorite choreography in the show. I -
@@ -605,13 +605,13 @@ Yeah, I almost wanted the intermission to be longer so it could be a real pee br
 Oh, really? We paused. We actually paused and took a day because it was so late. It was like 10:30 at night when we finished Act One, and we're like, we have the Act Two is longer. I think
 
 [00:30:02] Norm:  
-it is hour and 40 minutes. We looked the timestamp, the tips. So for people, if you haven't seen it, right, I do think it's worth listening to the sound the score first as a way, and that's a personal choice if you hadn't listened to it, right?
+It is hour and 40 minutes. We looked the timestamp, the tips. So for people, if you haven't seen it, right, I do think it's worth listening to the sound the score first as a way, and that's a personal choice if you hadn't listened to it, right?
 
 [00:30:19] Adam:  
 Well, we've always been advocates of knowing the libretto because it's super dense. And we're here to say, knowing it better makes the show better. You don't have to play so much pickup. Getting to understand what they're saying,
 
 [00:30:32] Norm:  
-and that's not to say you need to obsess over and memorize it. Just even like once or twice, so you know the general beat, so you can kind of then form in your own head how you think the performance will take, and then to see that contrast. And it's gonna, it's always better. That's the thing.
+And that's not to say you need to obsess over and memorize it. Just even like once or twice, so you know the general beat, so you can kind of then form in your own head how you think the performance will take, and then to see that contrast. And it's gonna, it's always better. That's the thing.
 
 [00:30:47] Adam:  
 I agree.
@@ -656,13 +656,13 @@ there's. It's not just I know the spaghetti westerns. I know like the songs are 
 Wow! And from the thing to Once Upon a Time in the West and Once Upon a Time in America, like
 
 [00:33:40] Adam:  
-yeah,
+Yeah,
 
 [00:33:41] Norm:  
-and there is no easy through line for what makes a Morricone score his score, but the it's the swelling of emotion is in every you know ecstasy of gold is forever something. I know today it's like associated with beer commercials and car commercials, right? Ripped on so many times, and even filmmakers like Tarantino, but to watch it in the original context, like
+And there is no easy through line for what makes a Morricone score his score, but the it's the swelling of emotion is in every you know ecstasy of gold is forever something. I know today it's like associated with beer commercials and car commercials, right? Ripped on so many times, and even filmmakers like Tarantino, but to watch it in the original context, like
 
 [00:34:08] Adam:  
-well, and that's something everyone should do. That the I didn't know this until I was reading on him last night that he wrote the score for Once Upon a Time in the West, my personal favorite western, before they shot the movie that more that that Leone was playing the score for the actors so they could hear how their themes would play in the theater.
+Well, and that's something everyone should do. That the I didn't know this until I was reading on him last night that he wrote the score for Once Upon a Time in the West, my personal favorite western, before they shot the movie that more that that Leone was playing the score for the actors so they could hear how their themes would play in the theater.
 
 [00:34:32] Norm:  
 Yeah,
@@ -698,7 +698,7 @@ There is something I've been meaning to mention to you. Hold on, just a second. 
 I have not,
 
 [00:36:52] Adam:  
-dude. I am sending this to you, and this is something we can talk about next time we're talking about this. It's totally amazing. Basically, this guy has gone through every bit of canon reference, every documentary, and pulled together all the details he can. He literally has Ralph McQuarrie's very first sketch the day he read the script for Star Wars, and how that is of the what was the pirate ship and became the Rebel blockade runner, and all of the different details that led. As best he could figure to the design and implementation of the Millennium Falcon. So talks about Colin Cantwell, talks about Joe Johnston, and each of these guys does interviews within this.
+Dude. I am sending this to you, and this is something we can talk about next time we're talking about this. It's totally amazing. Basically, this guy has gone through every bit of canon reference, every documentary, and pulled together all the details he can. He literally has Ralph McQuarrie's very first sketch the day he read the script for Star Wars, and how that is of the what was the pirate ship and became the Rebel blockade runner, and all of the different details that led. As best he could figure to the design and implementation of the Millennium Falcon. So talks about Colin Cantwell, talks about Joe Johnston, and each of these guys does interviews within this.
 
 [00:37:34] Norm:  
 Oh, that's awesome!

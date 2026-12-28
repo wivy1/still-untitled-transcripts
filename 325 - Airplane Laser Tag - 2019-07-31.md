@@ -29,13 +29,13 @@ That's ridiculous.
 Wow, the timing worked out. We're actually recording our other podcast shortly after. So, but we have both of you here because both of you worked on the most recent episode or one of the seventh episode,
 
 [00:01:21] Adam:  
-actually the very last episode.
+Actually the very last episode.
 
 [00:01:22] Norm:  
 Yeah,
 
 [00:01:22] Adam:  
-of Savage Builds.
+Of Savage Builds.
 
 [00:01:24] Zach:  
 We did
@@ -164,7 +164,7 @@ Where anyone is allowed to come, and it was the year that they revealed that six
 So good,
 
 [00:06:50] Jeremy:  
-and I just remember thinking that that. The most amazing feat of engineering is not even happening on our planet, like this year.
+And I just remember thinking that that. The most amazing feat of engineering is not even happening on our planet, like this year.
 
 [00:06:50] Adam:  
 Right,
@@ -200,7 +200,7 @@ The last time I was down in New Zealand, Peter took me out to the Hood Aerodrome
 I got to go up, yeah, and especially the landscape, right
 
 [00:09:36] Adam:  
-over the patchwork quilt of New Zealand, which is literally like a Disney dream landscape come true.
+Over the patchwork quilt of New Zealand, which is literally like a Disney dream landscape come true.
 
 [00:09:36] Norm:  
 Yeah.
@@ -230,7 +230,7 @@ And he did the trans. He did the transformation. So he took a London bus and the
 I mean, it's all about the experience. Yes. That's the whole thing. It's from the moment you walk in that door,
 
 [00:10:25] Adam:  
-wasn't it?
+Wasn't it?
 
 [00:10:26] Norm:  
 Yeah. And he got excited because once you were in the air, he had a surprise.
@@ -329,7 +329,7 @@ Yeah. And the weight balance is very, very accurate.
 Yeah,
 
 [00:14:40] Jeremy:  
-and so we don't want to disturb that.
+And so we don't want to disturb that.
 
 [00:14:47] Zach:  
 All of those things.
@@ -398,13 +398,13 @@ yes, yes. It turned out that the maximum distance we could operate at was just a
 Yeah,
 
 [00:17:27] Adam:  
-that worked out. Really, that was not planned. That was just a lucky happenstance.
+That worked out. Really, that was not planned. That was just a lucky happenstance.
 
 [00:17:42] Zach:  
 A lot of things lined up in this one,
 
 [00:17:43] Norm:  
-and it allowed for the filming of it to look extra exciting when something's about 150 yards away.
+And it allowed for the filming of it to look extra exciting when something's about 150 yards away.
 
 [00:17:49] Adam:  
 That was a really interesting one because we ended up we had this wonderful pilot, John, who has. I don't think he's 70, and he has like 60 years of flying experience.
@@ -419,7 +419,7 @@ He's been flying since he was a child, and we we attached a red camera to his wi
 Was that third plane typically above you guys? And
 
 [00:18:53] Adam:  
-it was all over the place.
+It was all over the place.
 
 [00:18:53] Norm:  
 All over the place.
@@ -434,7 +434,7 @@ And that third plane was a two seater.
 Yes, it was
 
 [00:19:14] Jeremy:  
-with a cameraman.
+With a cameraman.
 
 [00:19:15] Adam:  
 Yes, with Saws, Saws as the cameraman, but also the wing cam.
@@ -530,13 +530,13 @@ especially since one of the Fokkers go to moves is to park underneath my tail so
 yeah yeah so yeah so we had to come up with a system that was totally flexible and it just kind of had to work with all of these different setups and we didn't have a clue what was going to kind of what the final configuration was until we got there
 
 [00:23:07] Adam:  
-there was just this moment where we closed the doors of the aerodrome in order to focus because you had you guys had built this lovely redundant system with four lasers
+There was just this moment where we closed the doors of the aerodrome in order to focus because you had you guys had built this lovely redundant system with four lasers
 
 [00:23:07] Zach:  
 Right
 
 [00:23:07] Adam:  
-that we focused at a 150 yards or 50 yards,
+That we focused at a 150 yards or 50 yards,
 
 [00:23:20] Zach:  
 50 yeah is where we focused them, but yeah they worked out further.
@@ -545,10 +545,10 @@ that we focused at a 150 yards or 50 yards,
 And we couldn't we like couldn't see
 
 [00:23:27] Zach:  
-well so yeah so so so day one you know so I show up like early in the morning I'm I fly in and then drive up to the aerodrome and I I just I didn't have it in my brain that like oh the first thing that we need to do is focus these lasers and that it would be daytime like the whole time change just didn't click as far as you know I'm like oh yeah I'll get there we'll we'll line them all up I'll be great was bright daylight out and the problem with infrared is the sun is a great source of infrared washes out everything I mean I have an infrared camera that I use to see the actual dots and you know these things you know you have
+Well so yeah so so so day one you know so I show up like early in the morning I'm I fly in and then drive up to the aerodrome and I I just I didn't have it in my brain that like oh the first thing that we need to do is focus these lasers and that it would be daytime like the whole time change just didn't click as far as you know I'm like oh yeah I'll get there we'll we'll line them all up I'll be great was bright daylight out and the problem with infrared is the sun is a great source of infrared washes out everything I mean I have an infrared camera that I use to see the actual dots and you know these things you know you have
 
 [00:23:57] Adam:  
-even that was non trivial even in the darkness of our air of the hangar
+Even that was non trivial even in the darkness of our air of the hangar
 
 [00:24:01] Zach:  
 Yeah well I mean there's still a ton of light in there even when it is you know closed up and whatnot so we're looking for shadows and we're looking for like places where it's like oh there's a little less sunlight and you can kind of make it out and the first test that we did actually wasn't aligned at all and it was kind of just like close. Enough to go. Yeah, I think that'll work. It's worth the keep going.
@@ -626,7 +626,7 @@ And it didn't look fast.
 No,
 
 [00:29:38] Zach:  
-like it looked like the panel that was there, and it had the same exact curves and the bevels and the bends and every little part. And it's like clearly he's a craftsman, but is also able to knock this stuff out so incredibly fast.
+Like it looked like the panel that was there, and it had the same exact curves and the bevels and the bends and every little part. And it's like clearly he's a craftsman, but is also able to knock this stuff out so incredibly fast.
 
 [00:29:52] Norm:  
 And that's a shop where they can build entire plane from scratch if they need to.
@@ -644,7 +644,7 @@ And I think we all. I mean, that they would say the same thing, right? Like. The
 It really really was. I mean, I felt so close to everybody there. I mean, even those like the local staff, as far as the production was concerned, like we were so well taken care of, and like oh, so so good. I mean, all of it was
 
 [00:30:33] Norm:  
-sounds like New Zealand.
+Sounds like New Zealand.
 
 [00:30:35] Adam:  
 Exactly. That is so. This is my experience of New Zealand every time I go. That's why one of the reasons I am so moved by how much I love that country.
@@ -659,7 +659,7 @@ Well, the next so the next thing that I want to do with you guys is low is more 
 Hopefully stable
 
 [00:31:13] Adam:  
-for an amazing with an amazing collaborator. That's all I'm gonna say.
+For an amazing with an amazing collaborator. That's all I'm gonna say.
 
 [00:31:17] Zach:  
 Sounds great. Yeah, sign me up.
@@ -713,7 +713,7 @@ We have a little bit of an epilogue too, because we put out a video on Tested th
 Oh yes,
 
 [00:32:53] Norm:  
-something that happened. Yeah. So as you were chatting with Peter about his collection of planes and the restoration of planes, he told you.
+Something that happened. Yeah. So as you were chatting with Peter about his collection of planes and the restoration of planes, he told you.
 
 [00:33:03] Adam:  
 Well, he had a barn find of a plane that he had bought that had been sitting in the rafters of some British barn for decades and he bought it. And one of the first things they do in a restoration is they peel off the canvas, which is never in a state that's flight.
@@ -731,7 +731,7 @@ Yeah, and within the first hour.
 Within the first hour,
 
 [00:33:41] Norm:  
-found the Wikipedia page, and it turns out it's a pilot, an ace named Mick Mannock, who that's what we think.
+Found the Wikipedia page, and it turns out it's a pilot, an ace named Mick Mannock, who that's what we think.
 
 [00:33:41] Adam:  
 Yeah.
@@ -779,10 +779,10 @@ Because if you can see them,
 Yes, exactly. It is hard to overstate how those gas blowback aspect, which our armorer brought to this, which was like some map gas and a little relay that was
 
 [00:35:48] Zach:  
-and some oxygen
+And some oxygen
 
 [00:35:49] Adam:  
-and some oxygen, and so I got to actually see muzzle flash from my opponents and hear the sound as I was generating.
+And some oxygen, and so I got to actually see muzzle flash from my opponents and hear the sound as I was generating.
 
 [00:35:56] Zach:  
 Oh, and you even feel a little bit of that air pushback. I mean like
@@ -845,10 +845,10 @@ Wow,
 very
 
 [00:37:19] Norm:  
-that's very cool,
+That's very cool,
 
 [00:37:20] Adam:  
-awesome. Well, thank you guys for joining us today.
+Awesome. Well, thank you guys for joining us today.
 
 [00:37:22] Jeremy:  
 Pleasure.

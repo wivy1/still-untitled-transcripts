@@ -8,7 +8,7 @@ Episode URL: https://www.youtube.com/watch?v=Wf15R6uZloY
 Welcome to the Adam Savage Project. I'm Adam,
 
 [00:00:03] Norm:  
-and I'm Norm,
+And I'm Norm,
 
 [00:00:04] Adam:  
 and our special guest today is Mike Birbiglia. We're going to visit him in his virtual studio in Providence, Rhode Island.
@@ -20,7 +20,7 @@ So, Adam, can I start by saying, first of all, thank you for having me on. Secon
 I love your setup. I love that it's all on iPhones. That's actually we're doing the same thing. Where's my iPhone is somewhere. But basically,
 
 [00:02:45] Mike Birbiglia:  
-our camera four is here. Our camera four is here.
+Our camera four is here. Our camera four is here.
 
 [00:02:45] Adam:  
 Nice. Camera four is my favorite shot. That's my favorite.
@@ -80,7 +80,7 @@ Oh, we have the fancy fade, by the way. Check this out. Here we go. The fancy fa
 I love it. If I had notes, Mike, it would just be to maybe increase the distance from the desk to the back wall so you get a little better depth of field. But besides that,
 
 [00:04:48] Mike Birbiglia:  
-yeah. No, I think you're absolutely right, and I think that that's something we can consider down the road. I mean, the fun, the funny thing, and I'm sure you deal with this a lot too, is like it's also our office. So like, there has to be a functionality. It's like there's C-stands everywhere, and lights, and all these things, and it's like. And then we have to show up to work and ship books. Like this is not a joke. Like I'm signing like hundreds of copies of my book today, and I know you've dealt with this with your book before, where you sign all these copies at once.
+Yeah. No, I think you're absolutely right, and I think that that's something we can consider down the road. I mean, the fun, the funny thing, and I'm sure you deal with this a lot too, is like it's also our office. So like, there has to be a functionality. It's like there's C-stands everywhere, and lights, and all these things, and it's like. And then we have to show up to work and ship books. Like this is not a joke. Like I'm signing like hundreds of copies of my book today, and I know you've dealt with this with your book before, where you sign all these copies at once.
 
 [00:05:24] Adam:  
 And it there's moments during it where I got tired and was like, ah, do I have to do this? And I just kept on thinking of each person opening it up and seeing a signature and being like, oh,
@@ -254,7 +254,7 @@ Oh yeah.
 I would
 
 [00:21:31] Mike Birbiglia:  
-even you could you you could even you can edit it in here if people want to just see it just to know the context.
+Even you could you you could even you can edit it in here if people want to just see it just to know the context.
 
 [00:21:39] Adam:  
 We will totally do that. I saw a picture of you on stage, filled with toys, and then I started watching this special, and it was a blank stage, and I started thinking, how are the toys going to get out there? I know they're coming out. How are they getting out? And when they came out, I was like, " Yes!" I was so happy.
@@ -272,7 +272,7 @@ Yes, I think that's 100% true because yeah, there's no trickery that your brain 
 yeah,
 
 [00:26:13] Mike Birbiglia:  
-and all the bags go, and it's like, boom, and the audience all every night on Broadway, 1,000 people go, and it was so fun knowing that secret every night that that's what they were going to experience.
+And all the bags go, and it's like, boom, and the audience all every night on Broadway, 1,000 people go, and it was so fun knowing that secret every night that that's what they were going to experience.
 
 [00:26:34] Adam:  
 There's a David Mamet quote he says, " You can uh you can easily blackmail an audience into a standing ovation. And it is impossible to blackmail them into a gasp."
@@ -326,7 +326,7 @@ That's incredible. That's an incredible story. That's amazing. That really is. I
 Oh my! I saw it twice in LA and also off Broadway. Derek's a good friend,
 
 [00:29:08] Norm:  
-and we just watched the documentary.
+And we just watched the documentary.
 
 [00:29:09] Mike Birbiglia:  
 I saw. I saw. I also saw it twice, and I saw an advance screening of the movie, and also directed by Frank Oz. Both of them are the stage and the in the film. Have you seen the film yet?
@@ -365,7 +365,7 @@ That's interesting.
 That's so. I was thinking in the film, and again, I'm not going to do any spoilers. You get to see some people confront the I am that they chose, and it's really intense, and it's really
 
 [00:31:41] Mike Birbiglia:  
-it's very intense.
+It's very intense.
 
 [00:31:43] Adam:  
 Well, I guess the final magic trick in the show is a transformation that I don't think a magician has ever tried before - a kind of transformation - and the film perfectly illustrates that transformation.
@@ -419,7 +419,7 @@ Green Room, yeah,
 Yeah, yeah. That has that vibe,
 
 [00:36:37] Adam:  
-and I found it really yeah. I the creative process, listening to it happening, listening to you bounce these ideas off other comedians is thrilling. Because also, you guys don't tend to laugh at each other either. You don't,
+And I found it really yeah. I the creative process, listening to it happening, listening to you bounce these ideas off other comedians is thrilling. Because also, you guys don't tend to laugh at each other either. You don't,
 
 [00:36:51] Norm:  
 Yeah, yeah,
@@ -503,7 +503,7 @@ I did safely distanced outdoor shows this summer,
 Ooh.
 
 [00:41:34] Mike Birbiglia:  
-and in Connecticut and some places where numbers were really low and people wore masks and it was very, it was you know small crowds and small groups and that kind of thing. It was really fun. I mean, I think there is a way to do it safely. Certainly not this winter, prob you know probably not this spring, but maybe in the summer or fall. It's definitely made me. It's funny. I was talking on my podcast the other day with Jack Antonoff, who's a musician in Bleachers and he contributed to the new Taylor Swift albums and everything, and it was a writer on those and He was saying this interesting thing, which is the pandemic has made you realize which performers wanted to be performers and which ones were just doing it because it was part of the job.
+And in Connecticut and some places where numbers were really low and people wore masks and it was very, it was you know small crowds and small groups and that kind of thing. It was really fun. I mean, I think there is a way to do it safely. Certainly not this winter, prob you know probably not this spring, but maybe in the summer or fall. It's definitely made me. It's funny. I was talking on my podcast the other day with Jack Antonoff, who's a musician in Bleachers and he contributed to the new Taylor Swift albums and everything, and it was a writer on those and He was saying this interesting thing, which is the pandemic has made you realize which performers wanted to be performers and which ones were just doing it because it was part of the job.
 
 [00:42:26] Adam:  
 Right.
@@ -524,10 +524,10 @@ Yeah, that there's an immediacy to the interaction and reactivity, right? And th
 Yeah,
 
 [00:43:23] Adam:  
-like I don't know if you've ever played Austin City Limits indoors.
+Like I don't know if you've ever played Austin City Limits indoors.
 
 [00:43:30] Mike Birbiglia:  
-which venue? It's called Austin City Limits?
+Which venue? It's called Austin City Limits?
 
 [00:43:32] Adam:  
 It's called Austin City Limits.
@@ -554,7 +554,7 @@ And no member of the audience is more than about 75 feet from the stage, because
 You know, I couldn't recommend more a theater in Minneapolis called the Guthrie. They have a
 
 [00:44:12] Adam:  
-oh I don't know.
+Oh I don't know.
 
 [00:44:13] Mike Birbiglia:  
 They have a thrust stage. It's in a theater complex that has, I think, the three different theaters. But for what for whatever reason, I think it's like no one. It's like 1,000 seats, and it's like no one is more than I would say like 50 feet from the stage. Like it's so intimate, you just can't even believe it. But it's also very hard to book. It's like everyone wants to get in there. Like it's a real marvel of our architecture.
@@ -593,7 +593,7 @@ Speaking of which, and I think I have to wrap in a second because I have a socce
 Football, football, football,
 
 [00:46:04] Mike Birbiglia:  
-football. But you were on the Amber Ruffin episode. You were asking for what she was listening to, watching, etc., right now. And the thing that man, I just finished Watchmen on HBO, and that's one of the best things I've ever seen in my life.
+Football. But you were on the Amber Ruffin episode. You were asking for what she was listening to, watching, etc., right now. And the thing that man, I just finished Watchmen on HBO, and that's one of the best things I've ever seen in my life.
 
 [00:46:20] Adam:  
 Yep. I've now watched it all the way through three times because I love it so much, and it gets better with every successive viewing.

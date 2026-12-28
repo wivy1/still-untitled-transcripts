@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Will:  
 Hello, gentlemen.
@@ -53,19 +53,19 @@ The actual mission, right?
 And then so, but then 25 years. So more time. Technically, has passed since
 
 [00:00:58] Adam:  
-the movie came out.
+The movie came out.
 
 [00:00:58] Norm:  
 And the movie, and
 
 [00:01:01] Adam:  
-all right.
+All right.
 
 [00:01:03] Unknown speaker (Will, Norm or Adam):  
 So, so. Yeah.
 
 [00:01:05] Adam:  
-and we're closer to Jesus than Jesus was to the pyramids. Yeah, yeah, yeah.
+And we're closer to Jesus than Jesus was to the pyramids. Yeah, yeah, yeah.
 
 [00:01:11] Will:  
 Look, Adam, the pyramids weren't real. They were just focusing the spectral energy into the earth. The thing about the Apollo 13 movie for me was it was the first time that I saw I mean, Jurassic Park. Obviously, you saw a movie with CG, and the CG looked good, and it blended in, but you could still tell it was CG, right? And those shots in Apollo 13 where they had like the rocket zooming by the camera and all that stuff, you couldn't tell that those weren't practical shots. I couldn't at the time, yeah, and that was a real moment for me.
@@ -80,7 +80,7 @@ Yeah.
 Yes, and they shot documentary style. It feel. I mean, it's what an interesting document because as a docudrama, as a dramatization of something that happened in the collective consciousness we conflate the imagery. Like we, when we think of the mission, it's hard to separate the mission now from Tom Hanks and Gary Sinise and those shots of
 
 [00:02:37] Will:  
-yeah.
+Yeah.
 
 [00:02:38] Adam:  
 The one thing that is the missed opportunity. Maybe he was already too old, but a young Jim Lovell was a ringer for a young Kevin Costner.
@@ -335,16 +335,16 @@ Which is the thing that did not happen when I was a kid for sure. It's like if y
 at 18 or 19 months old, right now, which is what Avery is at right now, he's still he's starting to become more responsive, and you can tell that this is the stage where he's becoming less of a amorphous blob and something emergence of a personality. And there's almost this rush. I don't know if you guys felt it, but I can't wait to see the person that
 
 [00:19:43] Will:  
-oh yeah
+Oh yeah
 
 [00:19:44] Norm:  
-he will become right there. No, no,
+He will become right there. No, no,
 
 [00:19:45] Adam:  
 No, but that
 
 [00:19:46] Norm:  
-doesn't happen. I mean I, I realize it's not going to happen for years and years. And then when I think about myself. Like the thing, I didn't become the person I was, really until I found my people.
+Doesn't happen. I mean I, I realize it's not going to happen for years and years. And then when I think about myself. Like the thing, I didn't become the person I was, really until I found my people.
 
 [00:19:57] Adam:  
 Right.
@@ -389,7 +389,7 @@ Look, I I think that the ultimately the decisions that you're making are such th
 Yeah,
 
 [00:23:34] Adam:  
-and you earn that by listening to the subtler clues, but taking into account their experience. I am a total believer in saying, Ah, you committed to doing it for six weeks. We're going to finish out this six weeks. I think those are great. Things to do at the same time grind. I don't believe in. I, obviously, you guys don't either. Is grinding them into the commitment until it loses anything, but it just becomes this like a policy.
+And you earn that by listening to the subtler clues, but taking into account their experience. I am a total believer in saying, Ah, you committed to doing it for six weeks. We're going to finish out this six weeks. I think those are great. Things to do at the same time grind. I don't believe in. I, obviously, you guys don't either. Is grinding them into the commitment until it loses anything, but it just becomes this like a policy.
 
 [00:24:04] Will:  
 Yeah. When she signed up for a sports team, we made her go to all the practices and go to all the games, even though she wasn't enjoying it. But like I'm not going to make her do it again if she doesn't want to sign back up again. Obviously.
@@ -398,7 +398,7 @@ Yeah. When she signed up for a sports team, we made her go to all the practices 
 And you guys were active participants in those activities too. It wasn't just like okay,
 
 [00:24:19] Will:  
-sometimes.
+Sometimes.
 
 [00:24:19] Norm:  
 Like, but you, is that helpful? Like, is that one of those things that when they, when you're doing it with them, or they feel like you are invested in it as well, that encourages them to be invested in it?

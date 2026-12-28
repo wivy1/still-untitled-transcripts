@@ -122,7 +122,7 @@ No, no, no! Don't make your, don't make Danica do that to you, Norm. It's a bad 
 No, because she'll enjoy messing you up. She's she wants to learn
 
 [00:05:10] Will:  
-do that.
+Do that.
 
 [00:05:11] Adam:  
 No, no, no, no. It's not that she would delight in screwing Norm up, but she would consider it a learning exercise because she likes learning new skills, and she would use Norm as her hairdressing doll, and it might not work. It's anybody's guess.
@@ -161,7 +161,7 @@ No matter what day it is, you know that I'm wearing Blundstones, blue jeans, and
 I haven't worn a non-elastic waistband in about 14 days at this point, probably. So
 
 [00:07:08] Adam:  
-nice. Yeah, we went to ground. I think three days before they called it. So yeah, this is like day 17 or 18 for us.
+Nice. Yeah, we went to ground. I think three days before they called it. So yeah, this is like day 17 or 18 for us.
 
 [00:07:18] Will:  
 Yeah, we're. I think Gina said we're at 24, 25 today. I can't remember.
@@ -197,10 +197,10 @@ Damn that kid.
 bread is bread dependent, right? So we're like,
 
 [00:08:30] Adam:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:08:31] Will:  
-like we have one week of sandwiches, and then week two, we're like, what are we going to do for lunch today? Oh, let's do yogurt parfaits today because granola keeps for a long time. And I mean, we're trying to do groceries every other week just so we don't put unnecessary trips out and or load on delivery systems and all that stuff. So
+Like we have one week of sandwiches, and then week two, we're like, what are we going to do for lunch today? Oh, let's do yogurt parfaits today because granola keeps for a long time. And I mean, we're trying to do groceries every other week just so we don't put unnecessary trips out and or load on delivery systems and all that stuff. So
 
 [00:08:48] Adam:  
 Yeah, yeah,
@@ -215,7 +215,7 @@ I find it's the opposite for me. I'm snacking more, and there's a direct relatio
 Oh,
 
 [00:09:01] Norm:  
-and that's bad.
+And that's bad.
 
 [00:09:03] Adam:  
 Yeah, I am eating my feelings at night. Certainly, having snacking up on the sugar. Hold on, I do have one interesting physical change, which is that Julia pointed out.
@@ -233,7 +233,7 @@ Yeah.
 So
 
 [00:09:32] Will:  
-you're clean, right, man? You're clean. Tell me you're clean.
+You're clean, right, man? You're clean. Tell me you're clean.
 
 [00:09:35] Adam:  
 Julia points out, I'm holding into the coming into the camera. She points out that there's like this that my brow is now a little bit of a furrow in my brow that wasn't there before.
@@ -281,7 +281,7 @@ I saw the tweet, but I figured we'd probably talk about it, so I did not read it
 All right. Well then, here you go.
 
 [00:11:13] Will:  
-coming in cold.
+Coming in cold.
 
 [00:11:14] Adam:  
 Yeah. Friday, I was not sure what to work on, and I remembered that my lathe has had this problem. My lathe has about 11 dials that change different parts of its speed, and the main dial for the spindle speed has four settings. Ah, well, eight settings, but four on the primary arm, and I lost one. Like I could get it into three settings, but not all four, and it's been a.
@@ -317,10 +317,10 @@ You're lucky you have a finger still.
 And I had a very short well, there was a period of time before it dragged my hand in that I knew that that was the likely outcome. And I will tell you that yeah.
 
 [00:15:09] Will:  
-left hand, right hand,
+Left hand, right hand,
 
 [00:15:11] Adam:  
-left hand.
+Left hand.
 
 [00:15:12] Will:  
 Oh, okay, that's good at least.
@@ -341,7 +341,7 @@ I mean, it's extra scary because you were there by yourself. So if you'd gotten 
 I was moved. My hand is being pulled towards the machine, and. Yeah, I'm like, I could lose my whole head. I have no idea what's about to happen, and this is the worst thing that I've ever been party to. And I
 
 [00:16:11] Will:  
-really, this is worse than the upside down car. You think?
+Really, this is worse than the upside down car. You think?
 
 [00:16:17] Adam:  
 Yeah.
@@ -371,10 +371,10 @@ I mean, the mistake isn't making the mistake. It's it, you shouldn't, you don't 
 I know
 
 [00:18:20] Will:  
-the thing. Don't is it's only a mistake if you don't learn from it, right? I know somebody smart said that
+The thing. Don't is it's only a mistake if you don't learn from it, right? I know somebody smart said that
 
 [00:18:25] Adam:  
-totally, totally, totally. And yet that feeling at the fresh feeling right afterwards is is real. So I pulled my hand out, and now I experienced the second moment of terror, which is the inspection. How bad is it going to be? So I hold my hand up, and Will or Norm, would either of you like to see what I was looking at?
+Totally, totally, totally. And yet that feeling at the fresh feeling right afterwards is is real. So I pulled my hand out, and now I experienced the second moment of terror, which is the inspection. How bad is it going to be? So I hold my hand up, and Will or Norm, would either of you like to see what I was looking at?
 
 [00:18:47] Will:  
 Yeah, send it. Send me the picture. It can't be that bad, or else you wouldn't have taken the picture, right? That's
@@ -437,7 +437,7 @@ Oh no, no, that is so. In every injury in a shop, there is when you go to inspec
 Or life, yeah.
 
 [00:21:04] Adam:  
-and sometimes it's a fence post. Should I go get stitches? Shouldn't I? And I've had like I cut myself on a bandsaw about eight years ago, 10 years ago, and the second I did it, I'm like hospital. I knew without even looking at it that this was a hospital visit. This one, 100%. This is a hospital visit. This is totally stitch worthy. But again, at this moment in time, I don't want to get around doctors. Well, I don't want to waste their time. I don't want to expose myself.
+And sometimes it's a fence post. Should I go get stitches? Shouldn't I? And I've had like I cut myself on a bandsaw about eight years ago, 10 years ago, and the second I did it, I'm like hospital. I knew without even looking at it that this was a hospital visit. This one, 100%. This is a hospital visit. This is totally stitch worthy. But again, at this moment in time, I don't want to get around doctors. Well, I don't want to waste their time. I don't want to expose myself.
 
 [00:21:35] Will:  
 I was gonna say this is the threshold for. Do I take a picture of this before I have to sit down? Right.
@@ -482,7 +482,7 @@ And so this was a cut that was completely addressable with butterfly closures.
 Okay, I mean, it looks - it's bad, but it is not. Yeah,
 
 [00:24:07] Adam:  
-it's bad.
+It's bad.
 
 [00:24:08] Will:  
 As long as you watch it, make sure it doesn't get infected. It'll be fine.
@@ -551,7 +551,7 @@ Yeah, it is part of. It is. Something it's part of every shop, and it's part of 
 Yeah,
 
 [00:28:23] Adam:  
-well, that totally tracks to me.
+Well, that totally tracks to me.
 
 [00:28:25] Will:  
 I'm glad. I'm glad it's okay. Keep keep keep track. Oh keep up on it, Adam. That that you're a lucky man. Oh yeah.
@@ -605,10 +605,10 @@ So, are you just working on a bunch of one hand projects this week? What's what'
 Actually, out of the frying
 
 [00:30:26] Will:  
-pan into the
+Pan into the
 
 [00:30:26] Adam:  
-fire. Out of the frying pan into the fire. I've been working on the lathe today. Mostly, mostly I I had a second intractable problem, which is on the cross slide was sticking, and it turns out. So, within a cross slide of a lathe or a machine tool, you have a dovetail, and the dovetail keeps everything together, and you have screws that allow you to pressure that dovetail to have as little movement as possible. But there's also this long I'm trying to remember what it's called - the gib arm or the gib. I'm terrible about this stuff, but there's a long tapered piece of metal along one side of the dovetail, and there are two screws on either side of it. And because it's tapered, it allows you to precisely adjust everything about the dovetail, so that as it wears, you can increase the pressure and keep it at a constant pressure. And when I took off took apart the cross slide this morning, I found that one of my old shop assistants, ah, had while working on the lathe, broken that cast iron long tapered piece, and it was floating, and it meant that I couldn't pull my cross slide out all the way. Luckily, he only cracked like the last half inch of it, which means that I figured out a way to actually reintroduce the adjustability that I need, and I literally just solved that problem about five minutes before this podcast. When we're done, I'm putting it all back together, and I'm going to go home and sleep.
+Fire. Out of the frying pan into the fire. I've been working on the lathe today. Mostly, mostly I I had a second intractable problem, which is on the cross slide was sticking, and it turns out. So, within a cross slide of a lathe or a machine tool, you have a dovetail, and the dovetail keeps everything together, and you have screws that allow you to pressure that dovetail to have as little movement as possible. But there's also this long I'm trying to remember what it's called - the gib arm or the gib. I'm terrible about this stuff, but there's a long tapered piece of metal along one side of the dovetail, and there are two screws on either side of it. And because it's tapered, it allows you to precisely adjust everything about the dovetail, so that as it wears, you can increase the pressure and keep it at a constant pressure. And when I took off took apart the cross slide this morning, I found that one of my old shop assistants, ah, had while working on the lathe, broken that cast iron long tapered piece, and it was floating, and it meant that I couldn't pull my cross slide out all the way. Luckily, he only cracked like the last half inch of it, which means that I figured out a way to actually reintroduce the adjustability that I need, and I literally just solved that problem about five minutes before this podcast. When we're done, I'm putting it all back together, and I'm going to go home and sleep.
 
 [00:32:06] Will:  
 Our lesson, and our lesson is when you're putting it back together, you're even more careful than when you were taking it apart. Wow!
@@ -626,7 +626,7 @@ Yeah. All I did was put together some baby gates in the house.
 Oh,
 
 [00:32:24] Norm:  
-very simple by comparison.
+Very simple by comparison.
 
 [00:32:26] Adam:  
 He's mobile now, and so it's time to
@@ -677,7 +677,7 @@ I will say, yeah, for West Wing and people who it's you know over 10 years old, 
 Really?
 
 [00:33:30] Norm:  
-of some new actors. They bring in Kristin Chenoweth who's wonderful and lovely. Jimmy Smits is in it. There's Hawkeye Alan. John Goodman is just a cameo for a few episodes, but he is a great character.
+Of some new actors. They bring in Kristin Chenoweth who's wonderful and lovely. Jimmy Smits is in it. There's Hawkeye Alan. John Goodman is just a cameo for a few episodes, but he is a great character.
 
 [00:33:48] Will:  
 He's there at the end of the fourth season. Yeah.
@@ -686,7 +686,7 @@ He's there at the end of the fourth season. Yeah.
 Yeah, I don't want to spoil if you haven't seen the show, but it's one of those things that as we're getting close to the end of the series, like a lot of these ensemble shows, you grow with these characters or you come to know them over 100 and something episodes, and you really fall in love with them, and it's really hard to say goodbye. I don't know. It's like reading a book, and you're getting to the last chapter or so, and especially like a show like Mad Men, right? You're at the last season, you see how far someone like Peggy's gone Roger and everyone, and the last like three or four episodes, you're like kind of savoring every scene because they're wrapping up all the stories, and you're finding out you'll never know where these characters are after the show ends. That you know, the door is closed to your window, right into their world. And the West Wing does something interesting, where in the beginning of the last season, the very opening scene of season seven is a flash forward to three years later, and so they give you this tiny five minute glimpse into three years later as to who's married, who lives where, and so you get that little peek into where they are. And it's very if you're a sentimental person,
 
 [00:34:57] Adam:  
-do Donna and Christian Slater end up together? That's what I want to know.
+Do Donna and Christian Slater end up together? That's what I want to know.
 
 [00:35:00] Norm:  
 No, no, no, no. They don't. They are not OTP. They are not the one true pairing. Okay. They, she is shipped with someone else but we finished the series, and the fun thing for me, though, is when I started it. I started on season two.
@@ -713,13 +713,13 @@ and watched six seasons essentially. But what was really fun is that now I have 
 they're all so yeah,
 
 [00:35:59] Norm:  
-and where the actors haven't really locked into their portrayals of the characters, like Toby, he, their essences of Toby there and mannerisms. That become his character,
+And where the actors haven't really locked into their portrayals of the characters, like Toby, he, their essences of Toby there and mannerisms. That become his character,
 
 [00:36:11] Adam:  
 Yeah.
 
 [00:36:12] Norm:  
-and it's a real fun way to watch this show because it's all for me almost like bonus material.
+And it's a real fun way to watch this show because it's all for me almost like bonus material.
 
 [00:36:17] Adam:  
 Yeah, yeah. Oh my God, what a great gift Danica gave you and setting it up like that. That's amazing.
@@ -809,10 +809,10 @@ Dude, Sports Night hits the ground running so hard. It's so great. It's and I've
 Awesome. Well I do want to use also take a moment to shout out some resources. I know we get a lot of questions, and we have been getting questions on social media. About places. If you have a 3D printer, for example, that you can help because there are some great resources, and there have been we've been like inundated with a lot. There's so many different great groups working on their own solutions,
 
 [00:39:58] Adam:  
-and these are solutions for ventilator parts, but also face shields and other personal protection equipment that doctors and nurses are asking for. Some people are sewing masks. Some people are using soda bottle PET plastic with 3D printed visor stuff that fit existing pieces. Yeah, there's a ton of amazing ingenuity and creation going on,
+And these are solutions for ventilator parts, but also face shields and other personal protection equipment that doctors and nurses are asking for. Some people are sewing masks. Some people are using soda bottle PET plastic with 3D printed visor stuff that fit existing pieces. Yeah, there's a ton of amazing ingenuity and creation going on,
 
 [00:40:17] Norm:  
-and with that also a lot of risk because there's not a lot of validation happening because things are happening so quickly as to how safe things are to use. I want to point out MatterHackers. They're a retailer based in Southern California who sell 3D printer filament, and we're good friends with them. But they've put together a really good hub where people with 3D printers and whether they're printing in PLA or PETG can print PPE equipment. So face shields is the primary thing, and also they're connecting those people with the healthcare workers and facilities who may want those. If you just go to MatterHackers.com, the top link for COVID-19, that's right there. Prusa 3D, they're the maker of the 3D printer, very popular one, very good one. They have a great design for a face shield. It's a mount for a face shield. You have to pair it with a laser cut. Shield, but that's what that's linked as well. And then there's a website, getusppe.org. That's g-e-t-u-s-p-p-e.org, and that's also connecting people. These are great hubs as resources.
+And with that also a lot of risk because there's not a lot of validation happening because things are happening so quickly as to how safe things are to use. I want to point out MatterHackers. They're a retailer based in Southern California who sell 3D printer filament, and we're good friends with them. But they've put together a really good hub where people with 3D printers and whether they're printing in PLA or PETG can print PPE equipment. So face shields is the primary thing, and also they're connecting those people with the healthcare workers and facilities who may want those. If you just go to MatterHackers.com, the top link for COVID-19, that's right there. Prusa 3D, they're the maker of the 3D printer, very popular one, very good one. They have a great design for a face shield. It's a mount for a face shield. You have to pair it with a laser cut. Shield, but that's what that's linked as well. And then there's a website, getusppe.org. That's g-e-t-u-s-p-p-e.org, and that's also connecting people. These are great hubs as resources.
 
 [00:41:26] Will:  
 We had Kishore on the TechPod this week to answer questions, people's questions about coronavirus, and we talked about everything from like how to maintain your home quarantine and how to like how to handle groceries and how to handle packages that come in to you know questions like how long do we think this is going to last and how long are we going to be maintaining like socially distancing versus sheltering in place. Yeah, and we talked through all that at techpod.content.how.
@@ -830,7 +830,7 @@ Yeah,
 a lot of local support stuff needs a ton of help wherever you happen to be. So, anything you can do is good. But if you can't do anything, just stay home, please. That's all you have to do. Yeah,
 
 [00:42:24] Adam:  
-your civic duty is staying home.
+Your civic duty is staying home.
 
 [00:42:27] Will:  
 Sit Netflix and chill, man. All the time. That's all you have to do.
@@ -863,10 +863,10 @@ And I think that's the biggest thing is the recognition about how much the stres
 Yeah. For me, activities that require full concentration are incredibly helpful. Like,
 
 [00:44:22] Adam:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:44:23] Will:  
-just stuff that whether we're playing a board game with Gina or working on a laser project or something like that. Something that requires full attention is so precious to me right now, and it lets that stuff go away.
+Just stuff that whether we're playing a board game with Gina or working on a laser project or something like that. Something that requires full attention is so precious to me right now, and it lets that stuff go away.
 
 [00:44:35] Norm:  
 Yeah.
@@ -878,7 +878,7 @@ So. All right. But I will try and read this week, Norm, so we can talk about.
 Yeah, yeah. Let us know what you're reading. We'll talk about it next week, and then you know we'll be doing this for at least a couple more weeks, and maybe we can pick a book and share with people out there. Book
 
 [00:44:50] Will:  
-club and finally do that third episode of the Three Body Problem.
+Club and finally do that third episode of the Three Body Problem.
 
 [00:44:54] Norm:  
 Hey, that's right. Oh, Dark Forest and.
@@ -905,7 +905,7 @@ Yeah.
 Uh, And
 
 [00:45:36] Adam:  
-be gentle with each other. We're all packed in like sardines, and it's intense.
+Be gentle with each other. We're all packed in like sardines, and it's intense.
 
 [00:45:41] Will:  
 Yeah,

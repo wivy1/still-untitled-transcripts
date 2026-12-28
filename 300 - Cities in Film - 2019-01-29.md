@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:04] Jen:  
-and I'm Jen.
+And I'm Jen.
 
 [00:00:05] Adam:  
 Hi, Jen Schachter.
@@ -53,13 +53,13 @@ Wow. You were in Baltimore previously.
 Yeah, I've been in Baltimore for about 12 years, so this was it was almost like home, and this was a big move. So,
 
 [00:00:44] Norm:  
-what was the what made you want to move to San Francisco?
+What was the what made you want to move to San Francisco?
 
 [00:00:47] Jen:  
 Well, I had a really great opportunity to work with this gentleman here on a number of different projects, and yeah, the timing was just right. And I've been coming out for you know projects over the past several years, and this seemed like a good time to finally. Commit and be in San Francisco. So
 
 [00:01:05] Adam:  
-so we're here really early because we're in production and today is a final build day before we head to a undisclosed location tomorrow to engage in some shenanigans.
+So we're here really early because we're in production and today is a final build day before we head to a undisclosed location tomorrow to engage in some shenanigans.
 
 [00:01:18] Norm:  
 That sounds like your life for the past 15 years. Final build days upon final build days before shenanigans.
@@ -104,7 +104,7 @@ what is that like? Like,
 I think
 
 [00:02:26] Norm:  
-you know a lot of authors, right?
+You know a lot of authors, right?
 
 [00:02:30] Adam:  
 I think we yes, but I think we should leave that discussion for another podcast closer to the book.
@@ -257,7 +257,7 @@ Quicksilver, the Kevin Bacon bike messenger movie, includes a bike race in Manha
 Yeah,
 
 [00:08:54] Adam:  
-there's okay. There's one hill on the East 90s. I know about it, but Manhattan has no hills, and Quicksilver added some by filming in San Francisco.
+There's okay. There's one hill on the East 90s. I know about it, but Manhattan has no hills, and Quicksilver added some by filming in San Francisco.
 
 [00:09:04] Jen:  
 That's really funny.
@@ -266,13 +266,13 @@ That's really funny.
 So
 
 [00:09:06] Norm:  
-one thing I want to talk about, I actually finally got it was able to leave the house recently.
+One thing I want to talk about, I actually finally got it was able to leave the house recently.
 
 [00:09:06] Adam:  
 Oh,
 
 [00:09:06] Norm:  
-with a newborn, very rare opportunities. But last week I went to see my very first Cirque du Soleil.
+With a newborn, very rare opportunities. But last week I went to see my very first Cirque du Soleil.
 
 [00:09:19] Adam:  
 Oh, what's this one called? Volta.
@@ -290,7 +290,7 @@ I had no idea, but I tried to guess how many trucks the show was, and then I fou
 Okay,
 
 [00:09:59] Norm:  
-is this show?
+Is this show?
 
 [00:10:08] Adam:  
 The very top end is the last is a U2 tour, which is like 85 trucks.
@@ -302,7 +302,7 @@ What?
 Yeah, it’s so big.
 
 [00:10:16] Norm:  
-semi trucks.
+Semi trucks.
 
 [00:10:17] Adam:  
 Semi trucks. It's that was I believe I was told at the time it was the largest tour in history. But Cirque du Soleil's got to travel with a lot of stuff, so I think it's like more than 20. I think it's less than 50. I'm going to say 35.
@@ -314,7 +314,7 @@ It is a 74
 Oh!
 
 [00:10:32] Norm:  
-truck show.
+Truck show.
 
 [00:10:35] Adam:  
 I was off by a factor of two.
@@ -326,7 +326,7 @@ Blew my mind.
 74 semi trucks
 
 [00:10:41] Norm:  
-of gear.
+Of gear.
 
 [00:10:42] Adam:  
 How long is their load in?
@@ -356,7 +356,7 @@ It really felt like a small city
 Yeah.
 
 [00:11:06] Norm:  
-gets deployed because in San Francisco, where it plays, is in basically the. We don't have a fairgrounds in the city proper, so it's the parking lot of our local baseball stadium.
+Gets deployed because in San Francisco, where it plays, is in basically the. We don't have a fairgrounds in the city proper, so it's the parking lot of our local baseball stadium.
 
 [00:11:20] Adam:  
 Oh yeah, yeah. That's where they always play.
@@ -389,7 +389,7 @@ It's called Volta. They had to have Tesla coils.
 I know. Sometimes they bring their own power too, but I think they do shore power from the city for this one, and a lot of you know a lot of electronic stuff, but the. The fact that they can pack it up in two days, and deploy and play in new city in two weeks is
 
 [00:12:10] Adam:  
-just
+Just
 
 [00:12:10] Norm:  
 mind-boggling.
@@ -401,7 +401,7 @@ The logistics involved in that, they beggar my imagination.
 Yeah,
 
 [00:12:11] Adam:  
-that's thrilling.
+That's thrilling.
 
 [00:12:20] Jen:  
 I'm thinking about like the one or two trucks that we have to pack up at the end of today, and thinking about that times six or seven per day.
@@ -410,7 +410,7 @@ I'm thinking about like the one or two trucks that we have to pack up at the end
 Right, right,
 
 [00:12:26] Adam:  
-and I'm assuming they're spreading it out, but they might not. Maybe it's 15 trucks in a single day, and there's just someone with a walkie knowing where everything is.
+And I'm assuming they're spreading it out, but they might not. Maybe it's 15 trucks in a single day, and there's just someone with a walkie knowing where everything is.
 
 [00:12:35] Norm:  
 And all the trucks become the walls of the city.
@@ -521,7 +521,7 @@ I'm not sure exactly about that.
 I would believe,
 
 [00:19:08] Adam:  
-but they're franchising from a single location in a single place.
+But they're franchising from a single location in a single place.
 
 [00:19:15] Jen:  
 It's like weird concept.
@@ -533,7 +533,7 @@ I know. I no look. I could be totally wrong about all this, but it sounds totall
 It's the
 
 [00:19:24] Adam:  
-he'll say I wasn't allowed to talk about it. I signed an NDA. You screwed me, Savage.
+He'll say I wasn't allowed to talk about it. I signed an NDA. You screwed me, Savage.
 
 [00:19:29] Norm:  
 It's like there was a documentary about everybody loves Raymond, but the Russian version, right?
@@ -542,7 +542,7 @@ It's like there was a documentary about everybody loves Raymond, but the Russian
 What
 
 [00:19:29] Norm:  
-it's like they have the exact same show, except now it's done with Russian actors because the comedy still works, but it's localized that way. They just redo it.
+It's like they have the exact same show, except now it's done with Russian actors because the comedy still works, but it's localized that way. They just redo it.
 
 [00:19:43] Adam:  
 A lot of sitcoms are done this way.
@@ -602,7 +602,7 @@ What?
 They dye their own fabric and they screen print everything themselves because they can't trust that the suppliers for their textiles will have the same color match when they need to revive something or repair something, you know, a decade later. And so they have
 
 [00:21:30] Adam:  
-that is a lot of foresight.
+That is a lot of foresight.
 
 [00:21:31] Norm:  
 Samples and reference. So when they're designing new show, oh, what show we had back two
@@ -611,7 +611,7 @@ Samples and reference. So when they're designing new show, oh, what show we had 
 [unclear: decades / Let’s bring in the sprinkled costumes from the fairy sequence]
 
 [00:21:38] Norm:  
-ago! Had exactly had the feathers or these sparkly bits, and they can open up a binder and pull out from a drawer the sample fabric, and that would be quite a place to visit.
+Ago! Had exactly had the feathers or these sparkly bits, and they can open up a binder and pull out from a drawer the sample fabric, and that would be quite a place to visit.
 
 [00:21:48] Adam:  
 Amazing!
@@ -620,7 +620,7 @@ Amazing!
 So
 
 [00:21:49] Jen:  
-everything about it sounds fascinating.
+Everything about it sounds fascinating.
 
 [00:23:05] Adam:  
 You are in the neighborhood, as it were. Jen, are you? Have you partaken of any local cuisine?
@@ -686,10 +686,10 @@ Well, here's the best part: is when you eat a full meal of it and you're like st
 Yeah,
 
 [00:25:04] Adam:  
-there's a way about eating vegetarian food that you can stuff yourself till I can't eat anymore, and you don't hate yourself,
+There's a way about eating vegetarian food that you can stuff yourself till I can't eat anymore, and you don't hate yourself,
 
 [00:25:09] Norm:  
-and you know you've had your greens and your fiber for the day, so you'll be happy eight hours later. I can't, I cannot abide.
+And you know you've had your greens and your fiber for the day, so you'll be happy eight hours later. I can't, I cannot abide.
 
 [00:25:19] Adam:  
 You got to try.
@@ -716,7 +716,7 @@ Well, yeah, I have. I didn't know that's what it was, but it was delicious.
 Yes,
 
 [00:25:32] Adam:  
-it's like super spicy. A couple people in the crew were having a little trouble with the spice that makes your face numb.
+It's like super spicy. A couple people in the crew were having a little trouble with the spice that makes your face numb.
 
 [00:25:38] Norm:  
 Yeah, yeah. They're chicken wings. It's a numbing. It's a Szechuan pepper. I want to say that is so good. Yeah, I want to sprinkle you sprinkle that on popcorn if you can buy that.
@@ -767,16 +767,16 @@ That's far out.
 Like Tom Brokaw on Twitter, kind of weird. Yeah, and using the parlance. Yeah, but as a recommendation, obviously, right stuff the biopic. You know, the adaptation, the film adaptation, I guess,
 
 [00:27:38] Adam:  
-by Taylor Hackford, which is an amazing,
+By Taylor Hackford, which is an amazing,
 
 [00:27:41] Norm:  
-wonderful watch. There is also a complimentary documentary that's on Netflix called " The Mercury 13."
+Wonderful watch. There is also a complimentary documentary that's on Netflix called " The Mercury 13."
 
 [00:27:41] Adam:  
 Oh,
 
 [00:27:41] Norm:  
-about the women who were
+About the women who were
 
 [00:27:50] Adam:  
 trained alongside
@@ -800,7 +800,7 @@ Yes, and it went to Congress, and they testified, and the very men in the Mercur
 Really?
 
 [00:28:20] Adam:  
-and so this is when you read Nicholas de Monchaux’s book Space Suit about the development of the space suit, he talks about Wolfe helping to create a mythos of the perfect physical specimen.
+And so this is when you read Nicholas de Monchaux’s book Space Suit about the development of the space suit, he talks about Wolfe helping to create a mythos of the perfect physical specimen.
 
 [00:28:31] Jen:  
 Yeah, it's very the book is very I mean, so far it's it has a very patriarchal perspective, and yeah, you have to take it for what it's worth, but it is really excellent read.
@@ -812,10 +812,10 @@ I read a lovely review of First Man the other day, talking about that it's a sha
 Yeah.
 
 [00:28:53] Adam:  
-because this is such a terrific movie. But then they pointed out that it fits perfectly between the movies The Right Stuff and Apollo 13, and I thought that would be a really great triple feature. To enjoy
+Because this is such a terrific movie. But then they pointed out that it fits perfectly between the movies The Right Stuff and Apollo 13, and I thought that would be a really great triple feature. To enjoy
 
 [00:29:05] Norm:  
-that'd be seven hours.
+That'd be seven hours.
 
 [00:29:06] Adam:  
 Yeah, it would be, but you'd be getting this incredible scope of the American space program.
@@ -824,7 +824,7 @@ Yeah, it would be, but you'd be getting this incredible scope of the American sp
 Yeah,
 
 [00:29:11] Adam:  
-across all that, and then you follow it with Space Cowboys.
+Across all that, and then you follow it with Space Cowboys.
 
 [00:29:14] Jen:  
 Yeah,
@@ -920,13 +920,13 @@ Yeah.
 In China, but it's it's not, it's not like
 
 [00:31:35] Adam:  
-not making the rounds.
+Not making the rounds.
 
 [00:31:35] Norm:  
 No,
 
 [00:31:35] Adam:  
-fascinating.
+Fascinating.
 
 [00:31:37] Norm:  
 Yeah, I think the book was so successful. Like some company did just just made their own film.
@@ -968,7 +968,7 @@ In that they play a little bit with time, and she it's in two time periods, so a
 I love her
 
 [00:32:42] Norm:  
-intense, intense role.
+Intense, intense role.
 
 [00:32:44] Adam:  
 Wow.
@@ -998,7 +998,7 @@ Yeah. But. The she's in prosthetic makeup, and she act, and it she becomes this 
 Wow,
 
 [00:33:03] Norm:  
-at all.
+At all.
 
 [00:33:03] Adam:  
 I love her in the hours.
@@ -1124,7 +1124,7 @@ Jen and I got to go get some coffee
 Yes
 
 [00:35:34] Adam:  
-and get to work.
+And get to work.
 
 [00:35:35] Norm:  
 Same here. Thank you guys. Thank you, Jen, so much for coming in this early and welcome to San Francisco.
@@ -1145,7 +1145,7 @@ Yeah, and tell us about if you live. Doesn't matter if you live in San Francisco
 Oh, yes.
 
 [00:35:50] Norm:  
-old films about cities you live in and because. Next time I go, I will watch those films before visiting the city.
+Old films about cities you live in and because. Next time I go, I will watch those films before visiting the city.
 
 [00:36:04] Adam:  
 When you go to Cleveland,
@@ -1154,7 +1154,7 @@ When you go to Cleveland,
 Yeah,
 
 [00:36:04] Adam:  
-people love pointing out where they did all the Avengers filming.
+People love pointing out where they did all the Avengers filming.
 
 [00:36:08] Norm:  
 Yes, Atlanta, I guess,
@@ -1163,7 +1163,7 @@ Yes, Atlanta, I guess,
 Exactly
 
 [00:36:10] Norm:  
-everywhere.
+Everywhere.
 
 [00:36:10] Adam:  
 Yeah,

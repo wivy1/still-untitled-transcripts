@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:03] Zach:  
-and I'm Zach.
+And I'm Zach.
 
 [00:00:04] Adam:  
 Zach.
@@ -41,10 +41,10 @@ It is now my go-to of what do you do? I explain that, and that is you know my ex
 Oh my god! And I don't want to oversell you, but I will say,
 
 [00:00:40] Zach:  
-please do
+Please do
 
 [00:00:40] Adam:  
-because I don't know if it'll do you any favors. Your rig worked out of the box on the first try and every subsequent try.
+Because I don't know if it'll do you any favors. Your rig worked out of the box on the first try and every subsequent try.
 
 [00:00:47] Zach:  
 You've now jinxed every project I'm going to take on from now on.
@@ -194,7 +194,7 @@ Right. Remember how destabilizing it was to all of a sudden be on a planet,
 Right? Absolutely,
 
 [00:08:20] Adam:  
-and all the resulting things that came about because of that.
+And all the resulting things that came about because of that.
 
 [00:08:24] Zach:  
 I think there are no more space battles for a moment,
@@ -212,7 +212,7 @@ The actors also talked about the fact that it was filmed in December and January
 Oh man,
 
 [00:08:36] Adam:  
-which is brutal.
+Which is brutal.
 
 [00:08:37] Norm:  
 If you want that alien planet atmosphere, sure.
@@ -227,7 +227,7 @@ I was. It was this past weekend. Said hello to many friends of tested. Our frien
 Right, right.
 
 [00:09:16] Norm:  
-like it's very possible now if you are a graphic artist, whether 2D artist or 3D artist, to have whatever character you design be a physical product.
+Like it's very possible now if you are a graphic artist, whether 2D artist or 3D artist, to have whatever character you design be a physical product.
 
 [00:09:25] Zach:  
 Oh yeah, now it's a service.
@@ -296,7 +296,7 @@ Wow,
 And just hang out. And I didn't even realize there's that's like a real person. I thought it was a company. Yeah,
 
 [00:11:25] Adam:  
-how thrilling!
+How thrilling!
 
 [00:11:25] Norm:  
 And he just works out of Ventura and has been doing it. He never goes to conventions, and he was just at this one.
@@ -311,7 +311,7 @@ And it's all you can tell in the work; it's all hand done.
 That's super cool.
 
 [00:11:40] Norm:  
-and then they find a way to then manufacture that. Yeah. That’s amazing. I think that was my highlight. Yeah,
+And then they find a way to then manufacture that. Yeah. That’s amazing. I think that was my highlight. Yeah,
 
 [00:11:44] Adam:  
 Zach, where have you been recently?
@@ -320,7 +320,7 @@ Zach, where have you been recently?
 Oh man, where have I been? Lake Tahoe. I've been Chicago, all over the place. Nothing as cool as you. I don't get invited to movie sets or. Yeah, no, it's fine. This is a busy time of year and also a slow time of year. So I get to work on some of my shop stuff, and mostly it's like this is the time. I don't get spring cleaning because that's when I'm really busy. It's mostly winter cleaning. So I've been going through old stuff and trying to get my shop in a little bit more of an order. But
 
 [00:12:11] Norm:  
-and for people who don't know, Zach's shop, you run a company called Build Cool Stuff.
+And for people who don't know, Zach's shop, you run a company called Build Cool Stuff.
 
 [00:12:14] Zach:  
 Build Cool Stuff.
@@ -386,13 +386,13 @@ There is a funny thing that you get to learn with the laser cutter, which is tha
 Oh, oh, absolutely, yeah. Well, and the problem is most companies sell you know quarter inch plexiglass, and it's like, oh no, it's o two three or you know 2.23
 
 [00:14:45] Adam:  
-anywhere from 0.23 to 0.26.
+Anywhere from 0.23 to 0.26.
 
 [00:14:47] Zach:  
 Yeah, right,
 
 [00:14:47] Adam:  
-and especially when you get to like the skinny, the sixteenth inch black plex, which is seriously one of the most important ones at ILM, where you had to have light blocking ability. That is anywhere it should be o six two.
+And especially when you get to like the skinny, the sixteenth inch black plex, which is seriously one of the most important ones at ILM, where you had to have light blocking ability. That is anywhere it should be o six two.
 
 [00:15:01] Zach:  
 Yeah,
@@ -404,7 +404,7 @@ It's anywhere from like o four to o eight.
 Yep, you just oversize all your holes and you fill it full of glue, and it works
 
 [00:15:07] Adam:  
-well. It bears directly on one of my goals when I was laser cutting was I wanted to get the whole thing in the first pass. So you want a tab and slot, so the whole thing engineers and does half three quarters of your work for you, and the goal is like, hmm. How thick is the Plex that I'm cutting out over here versus how thick is that piece over there?
+Well. It bears directly on one of my goals when I was laser cutting was I wanted to get the whole thing in the first pass. So you want a tab and slot, so the whole thing engineers and does half three quarters of your work for you, and the goal is like, hmm. How thick is the Plex that I'm cutting out over here versus how thick is that piece over there?
 
 [00:15:26] Zach:  
 And it all matters if it's cast or you know all the different flavors of acrylic,
@@ -425,10 +425,10 @@ When you cut it. Yeah, no, there's a weird difference in smell. So yeah, there's
 Right, right.
 
 [00:16:02] Zach:  
-and you can't do tight corners anymore. So you have to do dog bones, and again you think about all these different things, and then you're looking around at like, oh, when you go you know buy a piece of furniture at IKEA or wherever, it's like
+And you can't do tight corners anymore. So you have to do dog bones, and again you think about all these different things, and then you're looking around at like, oh, when you go you know buy a piece of furniture at IKEA or wherever, it's like
 
 [00:16:13] Norm:  
-everything is made.
+Everything is made.
 
 [00:16:14] Zach:  
 It's how everything is made, and you go, oh, that's why these weird little slots and those little attachment points, and yeah, no, it's really.
@@ -437,7 +437,7 @@ It's how everything is made, and you go, oh, that's why these weird little slots
 The depth of corners,
 
 [00:16:22] Zach:  
-the depth of corners, exactly. Exactly,
+The depth of corners, exactly. Exactly,
 
 [00:16:25] Norm:  
 It’s like seeing through the matrix of manufacturing.
@@ -479,22 +479,22 @@ Well, yeah. So, but what's happening is it's at a very very small level, you are
 The material. Okay.
 
 [00:17:09] Zach:  
-through the material. Yeah, so it's actually moving. Well, I think the wire doesn't typically sometimes the wire moves, sometimes the material
+Through the material. Yeah, so it's actually moving. Well, I think the wire doesn't typically sometimes the wire moves, sometimes the material
 
 [00:17:14] Norm:  
-moves. It's a
+Moves. It's a
 
 [00:17:14] Zach:  
-combination depending on the EDM. But basically, it's a really really precise way because it's cutting so slow and almost at the microscopic level. And it just it really just basically eats away at the material super, super slowly, and lots of little tiny arcs between the wire and the material, and you can cut just so precise. And then they get really complex curves by moving the top and the bottom of the wire,
+Combination depending on the EDM. But basically, it's a really really precise way because it's cutting so slow and almost at the microscopic level. And it just it really just basically eats away at the material super, super slowly, and lots of little tiny arcs between the wire and the material, and you can cut just so precise. And then they get really complex curves by moving the top and the bottom of the wire,
 
 [00:17:34] Norm:  
-so you
+So you
 
 [00:17:35] Zach:  
-can get instead of a straight.
+Can get instead of a straight.
 
 [00:17:35] Norm:  
-chamfer,
+Chamfer,
 
 [00:17:36] Zach:  
 Yeah, yeah, you can do chamfers and you can do compound curves.
@@ -515,13 +515,13 @@ Yeah.
 Is using EDM to -
 
 [00:17:50] Zach:  
-and then there’s also the sink EDM sinking. That's how they do like the molds for the final pass of molds for injection molding. So you can't machine really, really, really deep, really, really hard materials. So they make a special electrode that is the shape, the sort of the negative space, and they slowly plunge it into the machine.
+And then there’s also the sink EDM sinking. That's how they do like the molds for the final pass of molds for injection molding. So you can't machine really, really, really deep, really, really hard materials. So they make a special electrode that is the shape, the sort of the negative space, and they slowly plunge it into the machine.
 
 [00:18:08] Adam:  
 Oh, really. That's how they do that,
 
 [00:18:09] Zach:  
-and then they get this just beautiful finish, and that's how they get these like really complex shapes and these really tight corners using the you know EDM.
+And then they get this just beautiful finish, and that's how they get these like really complex shapes and these really tight corners using the you know EDM.
 
 [00:18:16] Adam:  
 Amazing!
@@ -533,7 +533,7 @@ Have you had experience with injection molding
 A little bit.
 
 [00:18:18] Norm:  
-with regular tooling?
+With regular tooling?
 
 [00:18:19] Zach:  
 Yeah, a little bit.
@@ -551,13 +551,13 @@ how complex the tool is, how thick the part you're going to shoot in it. But you
 Yeah,
 
 [00:18:42] Adam:  
-to make a small part repeatedly. There was a guy in the East Bay that Industrial Light and Magic used to buy from. He made tiny little bolt gusseted bolt plates
+To make a small part repeatedly. There was a guy in the East Bay that Industrial Light and Magic used to buy from. He made tiny little bolt gusseted bolt plates
 
 [00:18:53] Zach:  
 Sure.
 
 [00:18:53] Adam:  
-out of styrene that he injection molded. He made the tools himself. He injection molded them himself, and we bought them by the metric ton at ILM as detailing on the sides of ships and stuff.
+Out of styrene that he injection molded. He made the tools himself. He injection molded them himself, and we bought them by the metric ton at ILM as detailing on the sides of ships and stuff.
 
 [00:19:02] Zach:  
 Yeah, absolutely. I mean, there's people that are actually doing injection molding out of 3D printed materials. So you know, if you only want like you know 10, or
@@ -566,7 +566,7 @@ Yeah, absolutely. I mean, there's people that are actually doing injection moldi
 And you don't care about the longevity of it,
 
 [00:19:11] Zach:  
-you don't care about longevity or how it degrades or how precise it is.
+You don't care about longevity or how it degrades or how precise it is.
 
 [00:19:14] Unknown speaker:  
 Yeah.
@@ -581,7 +581,7 @@ Right.
 Getting a mold that doesn't degrade over time, and all of those sorts of things, or complexity. There's all these different things about gates and inner cuts and
 
 [00:19:37] Adam:  
-moving parts. Oh my god!
+Moving parts. Oh my god!
 
 [00:19:38] Zach:  
 So it can get really, really.
@@ -590,7 +590,7 @@ So it can get really, really.
 And Is it factory specific? Like every factory does it their own way, and that's why you have to buy it from them. So they do the
 
 [00:19:45] Zach:  
-yeah. I mean, it depends on the machines that they have. So there's the machines. You know, if it's just a single pass where it's you know two plates that come together and you squirt plastic in it, you know, that's one thing. But most of the time, there's extra bits and pieces that move in and out to give you those complex features, like you know the over center kind of latches or you know living hinges and all these different things.
+Yeah. I mean, it depends on the machines that they have. So there's the machines. You know, if it's just a single pass where it's you know two plates that come together and you squirt plastic in it, you know, that's one thing. But most of the time, there's extra bits and pieces that move in and out to give you those complex features, like you know the over center kind of latches or you know living hinges and all these different things.
 
 [00:20:04] Adam:  
 I worked for a company called Zoob, which has ball and socket joints. You remember that toy?
@@ -638,7 +638,7 @@ Right?
 Yeah, yeah, no,
 
 [00:21:31] Adam:  
-it's exactly that. And it's something that weighs like 150 pounds and it's $1 million worth of worth of effort.
+It's exactly that. And it's something that weighs like 150 pounds and it's $1 million worth of worth of effort.
 
 [00:21:37] Norm:  
 Oh, My God, that's a cool story right there. That's a ripe for
@@ -647,7 +647,7 @@ Oh, My God, that's a cool story right there. That's a ripe for
 There was a mid-
 
 [00:21:41] Norm:  
-dramatization.
+Dramatization.
 
 [00:21:41] Adam:  
 Legendarily within the company, there was like a midnight. I can say all this because the company imploded. That tool is probably I.
@@ -677,7 +677,7 @@ Oh my god, I totally had no idea.
 Yeah,
 
 [00:22:37] Adam:  
-that's hilarious.
+That's hilarious.
 
 [00:22:38] Zach:  
 They climbed down much faster.
@@ -698,7 +698,7 @@ And what he loves about them, and he's very, very, he's very gracious in his ass
 See, I want to see the cliffhanger version of the tooling heist story. Master mold,
 
 [00:23:04] Zach:  
-master mold.
+Master mold.
 
 [00:23:07] Norm:  
 Yeah, and that goes back to DesignerCon because these are what the people I talk to have to contend with, also on their day to day basis, like the cost, doing the cost benefit analysis of how much they want to spend, which factories to work with, the you know how much back and forth. That's All modern toy design.
@@ -740,10 +740,10 @@ Dude, Mandalorian episode three is fantastic. Also, Watchmen remains phenomenal.
 Oh God, that last - I got back from DesignerCon at like 12:30 a.m. last night, and I still had to stay up to watch the latest episode, episode six of Watchmen. That that should win all the Emmys. That episode
 
 [00:25:59] Adam:  
-it is. There are levels of cultural intersection of talking about important issues that television can do in a way that is way deeper than films can do because you can carry things across long arcs like. Breaking Bad,
+It is. There are levels of cultural intersection of talking about important issues that television can do in a way that is way deeper than films can do because you can carry things across long arcs like. Breaking Bad,
 
 [00:26:18] Zach:  
-well, and the timescale is much shorter you know from production to actually showing it
+Well, and the timescale is much shorter you know from production to actually showing it
 
 [00:26:22] Norm:  
 Exactly, and the timescale for people enjoying the content is much longer rather than the first opening weekend being the most important thing. DVR binging Netflix,
@@ -782,7 +782,7 @@ especially with choosing at as its temporal center the Tulsa race massacre in th
 Oh yeah,
 
 [00:27:27] Adam:  
-which is Olive Kitteridge.
+Which is Olive Kitteridge.
 
 [00:27:31] Zach:  
 Oh,
@@ -797,7 +797,7 @@ She's determined.
 She is like she's kind of like Aspie. She's going to say what she thinks. She has a super quick moral center. She reads people instantaneously
 
 [00:28:18] Norm:  
-in three billboards.
+In three billboards.
 
 [00:28:19] Adam:  
 Um, Yeah, a little bit like that. Like. Yeah, I mean, look, Frances McDormand is kind of plays that character a lot. This is a sort of a wonderful example of that. But I was talking about the casting in Watchmen.
@@ -851,7 +851,7 @@ Yeah.
 But all the same, remote access. And to be honest, when my house was renovated. Before I bought it, it was renovated a couple years before I bought it, so I got to see the bill that it cost them to put in this Cat Five fully wired multimedia system,
 
 [00:30:23] Zach:  
-which is now out of date because you don't use it.
+Which is now out of date because you don't use it.
 
 [00:30:25] Adam:  
 It was they spent $20,000 on this.
@@ -890,7 +890,7 @@ Apparently, there's like two guys full time just to keep that system going.
 In theory, it sounds good, but yeah,
 
 [00:31:10] Norm:  
-people in the walls. Pulling the doors open, right?
+People in the walls. Pulling the doors open, right?
 
 [00:31:13] Adam:  
 But now you buy a television, and as long as it's got internet, all that shit just works on each TV.
@@ -899,7 +899,7 @@ But now you buy a television, and as long as it's got internet, all that shit ju
 Yeah,
 
 [00:31:20] Norm:  
-that's it.
+That's it.
 
 [00:31:21] Adam:  
 And so I'm getting for $400, I'm getting this thing that would have cost me $10,000 10 years ago.
@@ -947,7 +947,7 @@ Yeah.
 So I don't. I didn't even have to route anything custom in the wall for it. It's just this tiny little silver cord, and it's done.
 
 [00:32:17] Zach:  
-nice industrial design.
+Nice industrial design.
 
 [00:32:18] Adam:  
 Oh god, it's so nice when things work the way they're supposed to.
@@ -1013,7 +1013,7 @@ I don't miss flying with infants.
 Oh, oh yes,
 
 [00:33:34] Norm:  
-sometimes you don't have a choice.
+Sometimes you don't have a choice.
 
 [00:33:35] Adam:  
 No, of course not. And I actually
@@ -1028,19 +1028,19 @@ I flew with 11 month old twins alone.
 Wow,
 
 [00:33:41] Adam:  
-at one point.
+At one point.
 
 [00:33:42] Zach:  
 Well, there is a stage when it's easy when you can just kind of like you know
 
 [00:33:45] Adam:  
-when they sleep anywhere
+When they sleep anywhere
 
 [00:33:46] Zach:  
-or they're eating like the whole time or or sleeping like then then it's easy and then there is this period where they want to move and you are probably at that period so
+Or they're eating like the whole time or or sleeping like then then it's easy and then there is this period where they want to move and you are probably at that period so
 
 [00:33:54] Norm:  
-very wiggly
+Very wiggly
 
 [00:33:54] Zach:  
 Yeah bring some entertaining things.
@@ -1058,7 +1058,7 @@ No one tells you when that transition is. I did both, and the second one was lik
 I wonder why the airlines haven't figured out, like there should be a drop-down box to say, like, " I have an infant. Here's how old they are," and then like section them off or some algorithm to feel like oh, this is
 
 [00:34:23] Norm:  
-now people would game it.
+Now people would game it.
 
 [00:34:24] Adam:  
 I totally agree with you, and I see that thread on Twitter all the time.
@@ -1085,7 +1085,7 @@ I was gonna apologize to everyone on the flight coming up.
 Well, yeah, bring some like extra snacks for people around, and be like, you know what, you know, thank you for putting up with my
 
 [00:34:47] Adam:  
-distraction. Here's some earplugs. Here's a cookie.
+Distraction. Here's some earplugs. Here's a cookie.
 
 [00:34:49] Zach:  
 Yeah, and some earplugs.
@@ -1127,10 +1127,10 @@ I'm going to see it later in December for the fourth time.
 Yeah,
 
 [00:35:45] Adam:  
-so
+So
 
 [00:35:46] Norm:  
-well worth it.
+Well worth it.
 
 [00:35:46] Zach:  
 Very, very rewatchable.
@@ -1163,7 +1163,7 @@ Zach. Anything you want to talk on? Promote anything? Yeah, projects that you're
 I mean, Most of my stuff is is all secret, so you know it's pre production prototyping. But yeah, you can always find me at buildcoolstuff.com. And you know I'm on Twitter. It's funny every time I do a podcast, my Twitter count goes up by you know four or five, which is you know huge for me because
 
 [00:37:30] Adam:  
-we're going to see more of Zach in the future on Tested. We're going to be playing together.
+We're going to see more of Zach in the future on Tested. We're going to be playing together.
 
 [00:37:34] Zach:  
 I'm excited.
@@ -1184,7 +1184,7 @@ Yeah, yeah. All right, we'll leave it there. The videos from DesignerCon coming 
 Absolutely.
 
 [00:37:57] Norm:  
-if you're celebrating that. And we'll see y'all next week. Thank you so much, Zach.
+If you're celebrating that. And we'll see y'all next week. Thank you so much, Zach.
 
 [00:38:00] Zach:  
 Thank you for having me.

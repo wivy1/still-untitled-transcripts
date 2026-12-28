@@ -29,10 +29,10 @@ Farrell. Welcome to the show,
 Sam. Sam, I'm so glad you're joining us. I gave you about 45 minutes notice that you're going to be on the podcast,
 
 [00:00:14] Sam Farrell:  
-and some lovely Chinese food,
+And some lovely Chinese food,
 
 [00:00:16] Adam:  
-and some lovely Chinese food. We just got back from Mission Chinese.
+And some lovely Chinese food. We just got back from Mission Chinese.
 
 [00:00:18] Will:  
 Oh man.
@@ -65,16 +65,16 @@ It is. She lost at 19, I believe. Oh, sorry, won the first one at 19, and with t
 Well, Okay, just to bellyache a little bit about the Television Academy, when you look at the list of nominees in our category, which is scripted reality,
 
 [00:01:26] Norm:  
-structured
+Structured
 
 [00:01:27] Sam Farrell:  
 Or structured.
 
 [00:01:28] Norm:  
-structured, yeah, you guys
+Structured, yeah, you guys
 
 [00:01:30] Sam Farrell:  
-know, we are in structured reality.
+Know, we are in structured reality.
 
 [00:01:32] Adam:  
 Yes, right.
@@ -86,10 +86,10 @@ Unstructured reality is like is what like Real Housewives of New York or somethi
 I think you're correct about that. Structured is like someone did get around to writing a script that we kind of follow, but also in this category are things like Shark Tank, Intervention, the
 
 [00:01:50] Norm:  
-boss that
+Boss that
 
 [00:01:51] Adam:  
-undercover boss, my Life on the D-List.
+Undercover boss, my Life on the D-List.
 
 [00:01:53] Sam Farrell:  
 Diners, Drive-Ins and Dives. Yeah.
@@ -107,25 +107,25 @@ Right?
 Unstructured reality, and there's also informational, which you know,
 
 [00:02:16] Will:  
-it's like documentaries.
+It's like documentaries.
 
 [00:02:17] Sam Farrell:  
 Yeah,
 
 [00:02:17] Adam:  
-actually, informational is like Nova.
+Actually, informational is like Nova.
 
 [00:02:20] Sam Farrell:  
 No, no, it's not. It's so. Last year it was Morgan Freeman. I'm trying to remember the title, but they.
 
 [00:02:27] Adam:  
-one of the Penguin Films or something like that.
+One of the Penguin Films or something like that.
 
 [00:02:29] Sam Farrell:  
 Well, anyway, it was documentary style, but it's not the document. News and Docs is on in New York in June, I believe. So,
 
 [00:02:38] Norm:  
-so you're saying that everything that because diners and drives and dives and so every
+So you're saying that everything that because diners and drives and dives and so every
 
 [00:02:44] Will:  
 Triple D, Norm.
@@ -146,7 +146,7 @@ Right. No, no, he was in informational.
 Oh, he was in informational. Oh,
 
 [00:02:59] Norm:  
-that is a weird line.
+That is a weird line.
 
 [00:02:59] Unknown speaker (Norm or Will):  
 Bourdain,
@@ -230,7 +230,7 @@ Yeah, and we shot in Sacramento at the Crocker Art Museum, and we made some pret
 Is it part of how you decide where you go in a season, or
 
 [00:05:43] Sam Farrell:  
-well, we like to spread ourselves across the country as much as possible, and so you know, if we've been somewhere, we have a rule that we'll never return to that city in less than five years. The stuff doesn't come in very different each time, and we know the people and so on and so forth. And if you go back too often, it loses its. Edge.
+Well, we like to spread ourselves across the country as much as possible, and so you know, if we've been somewhere, we have a rule that we'll never return to that city in less than five years. The stuff doesn't come in very different each time, and we know the people and so on and so forth. And if you go back too often, it loses its. Edge.
 
 [00:06:06] Adam:  
 So I know that you must field all sorts of superlative questions, like what's the weirdest thing. But what I'm curious about is: are there objects or categories of objects that are weirdly regional?
@@ -290,7 +290,7 @@ I mean, that's a great. That happens a lot. That's a great story. This guy, it w
 yeah,
 
 [00:08:50] Sam Farrell:  
-and were worth a lot of money. And I said, but everybody's seen Star Wars. Everybody knows it so well. The Ark is everybody's seen that too. But they haven't it's not something you think of immediately when you think of star when you think of movies and so on. So it seemed to me like it was the best. The best thing to pull out of this, and it ended up being worth, I believe, I think, $80,000.
+And were worth a lot of money. And I said, but everybody's seen Star Wars. Everybody knows it so well. The Ark is everybody's seen that too. But they haven't it's not something you think of immediately when you think of star when you think of movies and so on. So it seemed to me like it was the best. The best thing to pull out of this, and it ended up being worth, I believe, I think, $80,000.
 
 [00:09:17] Adam:  
 Wow!
@@ -350,19 +350,19 @@ So I have a wish.
 Okay,
 
 [00:12:27] Adam:  
-this goes out onto the podcast. In the front foyer of Mount Vernon is a small converted lantern in which hangs a key to the Bastille that was sent to Washington by his former aide de camp, the Marquis de Lafayette, and it came with a letter that said, " You know, from a defender of liberty to the father of liberty, as a small offering." It was during the French Revolution, obviously. Anyway, you're not allowed to take pictures at Mount Vernon, and so there are very few good high res photographs of this. And it's a piece I've been working on for years, making a replica of both the key and the box, the half lantern that it's actually sitting in. So if you get to Mount Vernon, I have a wish list of photos.
+This goes out onto the podcast. In the front foyer of Mount Vernon is a small converted lantern in which hangs a key to the Bastille that was sent to Washington by his former aide de camp, the Marquis de Lafayette, and it came with a letter that said, " You know, from a defender of liberty to the father of liberty, as a small offering." It was during the French Revolution, obviously. Anyway, you're not allowed to take pictures at Mount Vernon, and so there are very few good high res photographs of this. And it's a piece I've been working on for years, making a replica of both the key and the box, the half lantern that it's actually sitting in. So if you get to Mount Vernon, I have a wish list of photos.
 
 [00:13:09] Sam Farrell:  
 If we ever get that,
 
 [00:13:10] Adam:  
-and by the way, if anyone who works at Mount Vernon or lives there wants to get me some of these photos,
+And by the way, if anyone who works at Mount Vernon or lives there wants to get me some of these photos,
 
 [00:13:15] Will:  
 I was gonna say, " Adam, you can just say this out loud. You don't have to wait until." Yeah,
 
 [00:13:18] Sam Farrell:  
-but so to continue that thought about these locations, one of the things it offers is this visual richness and a great background and a better understanding of the places we are, and it feels great, and the crowd love it, and surprisingly, our appraisers mostly like it, although some are not fans of having to sit outside in the sun or the rain.
+But so to continue that thought about these locations, one of the things it offers is this visual richness and a great background and a better understanding of the places we are, and it feels great, and the crowd love it, and surprisingly, our appraisers mostly like it, although some are not fans of having to sit outside in the sun or the rain.
 
 [00:13:40] Adam:  
 Yeah,
@@ -425,10 +425,10 @@ So Everyone gets an appraisal if they get to the point the first.
 Everybody gets an appraisal,
 
 [00:18:38] Norm:  
-and it's not necessarily the monetary value that gets them selected. It's
+And it's not necessarily the monetary value that gets them selected. It's
 
 [00:18:42] Sam Farrell:  
-correct
+Correct
 
 [00:18:42] Norm:  
 the story, the interesting provenance.
@@ -479,7 +479,7 @@ I'm really curious about the crazies. I am sure that you have had to deal with p
 Well, yeah, and we have
 
 [00:22:13] Norm:  
-repeat appearances.
+Repeat appearances.
 
 [00:22:14] Sam Farrell:  
 So I wouldn't want to suggest that anybody who comes to Roadshow is anything other than. Charming and wonderful.
@@ -512,7 +512,7 @@ Totally amazing how effective that is.
 Yeah, so we get that, and we also have. I mean, I have to say, everybody is almost 100% wonderful, and we
 
 [00:25:13] Adam:  
-obviously. But I just wonder: is there someone whose picture you have on the wall of the van that says, " Don't let this guy in"?
+Obviously. But I just wonder: is there someone whose picture you have on the wall of the van that says, " Don't let this guy in"?
 
 [00:25:18] Sam Farrell:  
 Funnily enough, the UK show - I think I can tell this story. The UK show has pictures of people because they like to have people in the background. We don't generally have people who are just standing watching the action. The UK show has pictures of people who make it a habit to come to the show and stand in the background, and they ask them to move out of the shot.
@@ -521,7 +521,7 @@ Funnily enough, the UK show - I think I can tell this story. The UK show has pic
 That's really
 
 [00:25:39] Sam Farrell:  
-funny. But we occasionally get people. We have a fabulous security guy, Sean, who's a ex New York narcotics detective.
+Funny. But we occasionally get people. We have a fabulous security guy, Sean, who's a ex New York narcotics detective.
 
 [00:25:47] Adam:  
 Oh, there you go.
@@ -569,7 +569,7 @@ Yeah.
 So I are
 
 [00:28:17] Adam:  
-well. How many episodes are in a season?
+Well. How many episodes are in a season?
 
 [00:28:20] Sam Farrell:  
 Well, all right. So there are this year, 15 new episodes, three themed specials, and six of what we call vintage, where we have repacked shows from 15 years ago and updated the prices.
@@ -626,7 +626,7 @@ Wow! Are there cases in which you and your crew have become experts at things th
 That's an interesting point. The people come in expecting, well, I saw this on eBay, and so on and so forth. And I like to say where we differentiate ourselves is it's all very well you can categorize things, you can even catalogue things, but it takes an expert to spot the really special things. And so they come in with this and they say, " Well, I know it's worth you know $10,000." Well, it would be if you know. I mean, you are in the Star Wars collectibles. You know, if what is that? There is the Jawa with a cape,
 
 [00:31:08] Norm:  
-the Kenner, or yes,
+The Kenner, or yes,
 
 [00:31:09] Sam Farrell:  
 Yes,
@@ -719,10 +719,10 @@ It was supposed to be an imitation.
 Was it lacquer or veneer? Probably a veneer. Yes,
 
 [00:37:20] Will:  
-it was a veneer
+It was a veneer
 
 [00:37:21] Adam:  
-from 20 years earlier, and that if they hadn't removed it, it would have been worth like over $100,000, and because they'd removed it, it was worth 20.
+From 20 years earlier, and that if they hadn't removed it, it would have been worth like over $100,000, and because they'd removed it, it was worth 20.
 
 [00:37:28] Sam Farrell:  
 Yeah. Yeah, that happens a lot.
@@ -803,7 +803,7 @@ I believe there is a statute that he's violating.
 Misrepresentation,
 
 [00:40:57] Adam:  
-but it took a long time to find him, and his pieces are in all of these museums.
+But it took a long time to find him, and his pieces are in all of these museums.
 
 [00:41:01] Sam Farrell:  
 And there also happens to be a statute of limitations.
@@ -848,7 +848,7 @@ But so what he talked about was you build something. His particular expertise wa
 Sold them on the experience,
 
 [00:42:20] Sam Farrell:  
-which is why one of the criteria that we value perhaps most value in our appraisers is integrity. And it’s. It's a great business, and there's some fabulous stuff, and you learn a lot about culture and so on and so forth. But there's also not maybe an un a disproportionate number of people are out there who might want to make more money than they were properly allowed out of whatever it is they're selling
+Which is why one of the criteria that we value perhaps most value in our appraisers is integrity. And it’s. It's a great business, and there's some fabulous stuff, and you learn a lot about culture and so on and so forth. But there's also not maybe an un a disproportionate number of people are out there who might want to make more money than they were properly allowed out of whatever it is they're selling
 
 [00:42:48] Adam:  
 within the ethos of the system itself.
@@ -863,7 +863,7 @@ I discovered touring around the country that the best thing to look for in each 
 Yes,
 
 [00:43:10] Adam:  
-those are fruitful locuses of lots of different things, in my experience.
+Those are fruitful locuses of lots of different things, in my experience.
 
 [00:43:16] Sam Farrell:  
 You have to walk a long way in an antique mall to find something good.
@@ -878,7 +878,7 @@ And unsalable in California.
 Oh, probably. Oh, right. Yeah, I have a couple. I have actually a piece of ivory my grandfather gave me in here. Oh, actually, this is a lovely piece. Hold on,
 
 [00:43:53] Will:  
-headphones. He's going to ask for an appraisal. It's going to be very awkward.
+Headphones. He's going to ask for an appraisal. It's going to be very awkward.
 
 [00:43:59] Norm:  
 Adam just went to the bookshelves. He's grabbing something.
@@ -899,7 +899,7 @@ Yeah. This is awkward for everyone now.
 All right,
 
 [00:44:08] Norm:  
-you got to paint a word picture.
+You got to paint a word picture.
 
 [00:44:10] Will:  
 Tested dot com does not endorse this sale by any means.
@@ -947,7 +947,7 @@ Adam just got Antiques Roadshowed,
 This -
 
 [00:45:53] Norm:  
-live on the podcast.
+Live on the podcast.
 
 [00:45:54] Sam Farrell:  
 I am not an expert. This doesn't look to me like anything other than a decorative object.

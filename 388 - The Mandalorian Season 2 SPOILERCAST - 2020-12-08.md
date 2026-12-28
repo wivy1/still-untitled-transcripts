@@ -11,13 +11,13 @@ Welcome to the Adam Savage Project Spoiler Cast Edition. I'm Adam.
 I'm Norm,
 
 [00:00:05] Joey:  
-and I'm Joey.
+And I'm Joey.
 
 [00:00:06] Adam:  
 Joey,
 
 [00:00:07] Joey:  
-hello.
+Hello.
 
 [00:00:07] Adam:  
 It's good to see you, sir. How are things down in Southern California?
@@ -59,7 +59,7 @@ Yeah.
 We're gonna get to the episode. So as we're recording this depending on when you're listening to this episode, Mandalorian season two has not finished airing yet on a week by week basis. We are through episode -
 
 [00:00:51] Adam:  
-two episodes left, right?
+Two episodes left, right?
 
 [00:00:51] Norm:  
 That's correct. We're through episode six or chapter 14, as it were, and we will be talking spoilers, but we're going to kind of go through the entire season so far because we haven't had a chance to dive into it. We're going to go episode by episode, loosely talk about our favorite moments, the things that surprise us, thing that we love, and then really hold back on some of the spoilers for this week specifically for episode six because that was it was a big one.
@@ -125,7 +125,7 @@ And as you're looking at some of the behind-the-scenes pictures from the first v
 And tell me what you guys think of this. I feel like there's a new technique or a more a maturation of a technique towards hiding the crimes of any given effects shot is deeply embedded in the aesthetics. Like there are these big, wide master shots that are just so damn pretty. I'm not even looking for where the potential composite lines might be or where, which is I'm normally. That my brain sort of defaults to that of like, ooh, how do they do that? Where is it? But so many of the shots are so arrestingly gorgeous. I feel like
 
 [00:08:01] Norm:  
-it's a psychological thing, right? It's so much of it. I also think is in the editing, where they're choosing judiciously to hit you with a gorgeous effect shot. That's why with the set extension, and then quickly mix it with a medium that is purely volume, or could have been a pickup. Like your brain just connects the two, and you believe it's a real space. But it's like it's all in the editing because they know how your brain is going to react to absorbing the visual information.
+It's a psychological thing, right? It's so much of it. I also think is in the editing, where they're choosing judiciously to hit you with a gorgeous effect shot. That's why with the set extension, and then quickly mix it with a medium that is purely volume, or could have been a pickup. Like your brain just connects the two, and you believe it's a real space. But it's like it's all in the editing because they know how your brain is going to react to absorbing the visual information.
 
 [00:08:27] Adam:  
 Yeah. Oh man, I really want to ask them. I want to sit down with Filoni for a day and just be like I mean, Doug Chiang talked about that sort of like that transition of learning how to paint, like not paint like Ralph McQuarrie, but make Doug Chiang paintings that fit within the Star Wars universe.
@@ -143,7 +143,7 @@ There's a thing that I know we're getting a little behind, maybe in terms of the
 Interesting
 
 [00:09:39] Norm:  
-for continuity for because one of the things when they started on the show was they wanted to film in a way that if George Lucas couldn't film it that way, in The in 1977, then they didn't want to. They wanted to look more like a original trilogy Star Wars than the kind of fast camera moves that you saw in the sequel trilogy. JJ Abrams so many sweeping camera moves, nonstop cameras going around characters. You don't see any of that here, and I think it's very intentional. And they gradually stepped away from that, I think. But that was one of their guiding principles.
+For continuity for because one of the things when they started on the show was they wanted to film in a way that if George Lucas couldn't film it that way, in The in 1977, then they didn't want to. They wanted to look more like a original trilogy Star Wars than the kind of fast camera moves that you saw in the sequel trilogy. JJ Abrams so many sweeping camera moves, nonstop cameras going around characters. You don't see any of that here, and I think it's very intentional. And they gradually stepped away from that, I think. But that was one of their guiding principles.
 
 [00:10:13] Adam:  
 Well, that was that's a guiding principle of Dennis Muren's shot choices as an effects director. He's really specific, and I remember an interview with him after the first Lord of the Rings film came out. He said, " It's beautiful, and the effects work that Weta did was amazing." He has a problem when a camera in a movie does something that a real camera could not do.
@@ -203,10 +203,10 @@ What's that?
 They're all using the shared early toolsets. The
 
 [00:13:21] Adam:  
-yeah,
+Yeah,
 
 [00:13:21] Norm:  
-that create the shortcuts.
+That create the shortcuts.
 
 [00:13:22] Adam:  
 And not knowing how to bound the problem because it's a brand new technology, and you just have to try everything and then kind of rein it in. And I think that's what's happening right now, as I talked earlier on in this podcast about how sophisticated and beautiful the shots are. I think that's also part of the sophistication and how to integrate effect shots with narratives, right?
@@ -332,7 +332,7 @@ They seem to be keeping Baby Yoda or Grogu really close to the vest.
 Oh, Grogu. Okay, chapter 11. This one, Bryce Dallas Howard directed. The one direct again. They're going direct continuations, even though they're fun to watch by themselves. The stories that Razor Crest is still damaged. As this episode starts, they land on a seafaring planet, and he meets other Mandalorians. So this is direct tie-ins to the Clone Wars series. And you also had the character of Bo-Katan,
 
 [00:22:03] Adam:  
-and you had a bunch of shipbuilding mon calamari.
+And you had a bunch of shipbuilding mon calamari.
 
 [00:22:05] Norm:  
 Yeah, yeah, wearing some nice sweaters.
@@ -362,10 +362,10 @@ I also really appreciated his surprise when they take off their helmets, and he'
 I was fascinated by that moment. I was just considering him and his ideals, and then seeing their reaction to that. I was like, " Oh, this can actually go in a lot of interesting directions." Of
 
 [00:24:03] Adam:  
-totally
+Totally
 
 [00:24:03] Joey:  
-being like they almost considered him like a cultist like completely lost in his ways, and now he's
+Being like they almost considered him like a cultist like completely lost in his ways, and now he's
 
 [00:24:10] Adam:  
 right.
@@ -383,10 +383,10 @@ Right?
 Armorer, all the ones,
 
 [00:24:22] Joey:  
-and it kind of changes the way you look at them. Like,
+And it kind of changes the way you look at them. Like,
 
 [00:24:24] Adam:  
-yeah, I, I the Mandalorian, the woman that goes after Grogu when it gets eaten by the beast in the ship's hold. Did you read about how she got cast?
+Yeah, I, I the Mandalorian, the woman that goes after Grogu when it gets eaten by the beast in the ship's hold. Did you read about how she got cast?
 
 [00:24:37] Norm:  
 The wrestler.
@@ -416,7 +416,7 @@ No.
 So when he when it's because the ship's so messed up when he comes into the planet it's almost like a shot by shot remake of how the landing capsule for an Apollo 13 kind of comes in just by like all the visuals and
 
 [00:25:19] Adam:  
-oh my gosh I totally
+Oh my gosh I totally
 
 [00:25:20] Joey:  
 you should look it up. There's a bunch of videos kind of showing how that how they look side by side.
@@ -470,7 +470,7 @@ They knew that. I'm sure they knew what they were doing, right? They knew that t
 I mean, if anything,
 
 [00:29:13] Adam:  
-they came up with a new term for it, which they might have different plans.
+They came up with a new term for it, which they might have different plans.
 
 [00:29:17] Joey:  
 Like, and even whatever the prequels, whatever we can say about them, like Dave Filoni, there is a lot in the prequels that he loves dearly, and he pulls from all his favorite things from that. And I think ignoring everything is probably just not in his. Like he wants to still wants to.
@@ -509,7 +509,7 @@ Yeah, those two kind of meld together. * Sanjuro* is the one where he kind of co
 Yes, and somehow that felt watching this episode after watching Sanjuro. It felt like I was stepping right into a Kurosawa world, a gray world where people aren't happy. The peasants are living downtrodden. I mean, it's almost exactly lifted from like feudal Japan,
 
 [00:32:07] Joey:  
-or like Hidden Fortress had that Hidden Fortress a lot of fog and.
+Or like Hidden Fortress had that Hidden Fortress a lot of fog and.
 
 [00:32:11] Adam:  
 And then, and that took me longer than Tim Olyphant. Michael Biehn is the guy at the front door.
@@ -560,7 +560,7 @@ Yep, exactly. I love everything that town, everything you are talking about. I t
 First time we've seen a lightsaber in this show. If
 
 [00:33:11] Norm:  
-not counting dark saber,
+Not counting dark saber,
 
 [00:33:12] Joey:  
 Yes, the dark saber, right? But that dark saber we haven't seen, yeah, yeah, yeah.
@@ -575,10 +575,10 @@ I am also assuming that they did a lot of harkening back to Clone Wars type figh
 Yeah,
 
 [00:33:48] Norm:  
-and that force that that burnt world was 100% inspired by you know the California fires and
+And that force that that burnt world was 100% inspired by you know the California fires and
 
 [00:33:57] Adam:  
-oh wow
+Oh wow
 
 [00:33:58] Norm:  
 Northern California where Dave Filoni lives you know and what's happening that that's the landscape he wanted to evoke.
@@ -623,7 +623,7 @@ Well, and that's actually the other wonderful elaboration was Ahsoka Tano saying
 Yeah, there's a moment when -
 
 [00:37:44] Norm:  
-goes back to Yoda, right, saying, " I can't train Luke; he's too old. Right, he's too emotional."
+Goes back to Yoda, right, saying, " I can't train Luke; he's too old. Right, he's too emotional."
 
 [00:37:49] Joey:  
 There was a moment too. I think it was in this episode near the end when it's just them too, Mando and Grogu flying, and I think Grogu's like interacting with him some way, and Mando even just says like I need to take you there. Like, I don't know how. Like, I I'm not good enough to help you at this point. There's this like awareness that is actually like having that character Mando himself like grow into this a very different character than we saw in the very first season first couple episodes.
@@ -671,7 +671,7 @@ We've mentioned the Chef Show on the podcast before, and there is an episode, I 
 Oh, that's awesome! I totally
 
 [00:41:19] Norm:  
-so worth watching. This going to Netflix, watching that episode of Chef Show, and then going back to watching the tragedy.
+So worth watching. This going to Netflix, watching that episode of Chef Show, and then going back to watching the tragedy.
 
 [00:41:29] Adam:  
 Here's the thing that I get really excited about watching this show is that I feel like I'm watching characters come to fruition rather than plots coming to fruition. Obviously, there is a plot, and we are participating in it, and there are some bottle episodes and some one offs, etc. But every single episode, I feel like I understand the characters better, and the new characters that I meet are constantly interesting, and even the villains are. I often really like the villains, even if I'm scared of them. You know.
@@ -695,7 +695,7 @@ There's only so many episodes in a movie. Yeah.
 There's like eight a comic book tie into the movie and then the movie
 
 [00:43:19] Norm:  
-and then Serenity.
+And then Serenity.
 
 [00:43:20] Adam:  
 Doesn't it connect up with Buffy at some point?
@@ -704,7 +704,7 @@ Doesn't it connect up with Buffy at some point?
 So we're gonna go into spoilers for the last couple minutes here because I do want to give us a chance to talk about the big reveal. I want to also RIP Razor Crest. So
 
 [00:43:35] Adam:  
-dude, that messed me up.
+Dude, that messed me up.
 
 [00:43:39] Norm:  
 They haven't even shipped the toys yet. No one even has the Hasbro Razor Crest toy, and they blew up the ship.
@@ -734,7 +734,7 @@ Oh yeah, I absolutely.
 However, I too have PTSD from a lot of the fan service from the last three films of characters under being underutilized or. And that's the thing that gives me hope. Here is that Filoni and Favreau have infused so much great character into all of these. I like several things about Boba showing up that I didn't expect. I like the way he fought; was very different than the way Mando fights. I like the fact that they argued over whose armor was over the armor being Boba's. I thought that was like, oh, that's an interesting tactic to take. Where Mando's like, can't give it to you; it's not the rule. And then later, Boba kind of earns the right to wear the armor. I thought that was really neat. I also like -
 
 [00:46:34] Norm:  
-it's way more honorable, I think, than people expected.
+It's way more honorable, I think, than people expected.
 
 [00:46:37] Adam:  
 Yeah,
@@ -743,7 +743,7 @@ Yeah,
 Because you associate him with being a bounty hunter, and him being kind of this antihero, rogue, but on the Mando side. I think that was subverting my expectation. At least,
 
 [00:46:48] Joey:  
-but when does this take place? What five years after Return the Jedi?
+But when does this take place? What five years after Return the Jedi?
 
 [00:46:51] Norm:  
 Yeah.

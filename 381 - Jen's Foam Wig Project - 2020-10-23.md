@@ -38,7 +38,7 @@ I wish I had known because I have here in my camera department a fake resin news
 Um,
 
 [00:01:12] Norm:  
-and Jen, you've been embarking on a bunch of projects as people are listening to this because there's a video on Tested right now on our YouTube channel. Hopefully, they've watched it, but if not, go ahead and watch it after listening to this - It’s a podcast of the project that you spent the past couple of weeks deep in. It's your first big foam fabrication project. Yeah, in time for Halloween, can you talk about the mannequin you have next to you and that wig?
+And Jen, you've been embarking on a bunch of projects as people are listening to this because there's a video on Tested right now on our YouTube channel. Hopefully, they've watched it, but if not, go ahead and watch it after listening to this - It’s a podcast of the project that you spent the past couple of weeks deep in. It's your first big foam fabrication project. Yeah, in time for Halloween, can you talk about the mannequin you have next to you and that wig?
 
 [00:01:40] Jen:  
 Yeah, this is it. This is what I've been completely absorbed with for the past. I mean, probably the past month. I've never worked with EVA foam ever, so I wanted. I was like, this is the year. Every year I do, you know, a different handmade costume, and I was like, this is the year I'm going to learn about EVA foam. So I researched. I read Bill's book. I watched all the videos, and I got some foam, and I made this wig, this Marie Antoinette. Wig, it's rather large. It's very big.
@@ -92,7 +92,7 @@ Yeah, you need to go way farther for camera than you need to go in person. It's 
 Yeah, yeah, and I'm learning that every time. Like I've watched you do that with builds, where I'll see you painting something, and I'm like, oh, really? But then on camera, it looks you know what it's going to look like on camera, and it reads perfectly. This I was like, I don't want to take it too far, and now that I'm seeing it on camera, it sort of flattens out all the texture that I put in there. So yeah,
 
 [00:07:31] Adam:  
-was there a point in the build or more than one at which you felt like you were losing hope?
+Was there a point in the build or more than one at which you felt like you were losing hope?
 
 [00:07:37] Jen:  
 Ah, several, several points.
@@ -143,7 +143,7 @@ I was gonna say yeah, as someone who's gone through footage of both of you who f
 Yeah.
 
 [00:12:11] Norm:  
-on variety of builds, it's funny that you can I can see the waves of like of energy and of just in type of footage and how much you're you know talking to camera or what becomes a long process shot and those are reflective not only of the type of build you're doing but also where your mental state is at and it's very eerily similar just like if there was like a histogram of you know types of footage or duration of footage or tone of footage which I think goes right to the thing you were saying, Adam. Like at some point of the project you just have to shift the balance of like focusing on filming versus finishing.
+On variety of builds, it's funny that you can I can see the waves of like of energy and of just in type of footage and how much you're you know talking to camera or what becomes a long process shot and those are reflective not only of the type of build you're doing but also where your mental state is at and it's very eerily similar just like if there was like a histogram of you know types of footage or duration of footage or tone of footage which I think goes right to the thing you were saying, Adam. Like at some point of the project you just have to shift the balance of like focusing on filming versus finishing.
 
 [00:12:55] Adam:  
 And also like I have expectations about. I want the audience to get something out of this. I'm hoping there'll be a big reveal at the end. I did a build yesterday in which I had to call the end of the build even though it wasn't perfectly satisfying to me. And I think people are gonna be a little pissed off about it. But I was really honest about why I'm letting this one go and why I'm stopping where I'm stopping. And it's. I always go home at the end of those days, and I second guess a bit. I end up second guessing. Am I revealing too much, or do I seem like I'm too pissed off, or what's going on? And then, frankly, every time the more I'm questioning those videos when they go up, the more rewarding the response is, because that kind of truth really resonates with people. Watching that vulnerability happen.
@@ -176,7 +176,7 @@ I will tell you, Jen, in the storage space, in the similar bins that all my Lego
 Oh, okay,
 
 [00:15:15] Adam:  
-and there's all sorts of bangles and rings and baubles and pins and stuff. You might just go sift through that and see if any of it's useful.
+And there's all sorts of bangles and rings and baubles and pins and stuff. You might just go sift through that and see if any of it's useful.
 
 [00:15:22] Jen:  
 Thank you. That's great.
@@ -206,7 +206,7 @@ A foam cake. Yes.
 Yeah, she felt like an appropriate villain for the times. You know,
 
 [00:16:09] Adam:  
-amazing.
+Amazing.
 
 [00:16:10] Norm:  
 Was there a part of working with EVA foam end to end, from you know making the cap to the painting, that you found that you liked? That's the part of the working with foam you liked the most?
@@ -290,7 +290,7 @@ Baby's been sick. Yeah, and so like last year we did Jurassic Park themes. Actua
 Ah.
 
 [00:20:02] Norm:  
-with bubbles and. And this year we're doing Sleeping Beauty. And I think Avery is going to be Prince Phillip Danica is going to be Maleficent, and I have a giant crow costume, so I'm going to be the crow on her shoulder.
+With bubbles and. And this year we're doing Sleeping Beauty. And I think Avery is going to be Prince Phillip Danica is going to be Maleficent, and I have a giant crow costume, so I'm going to be the crow on her shoulder.
 
 [00:20:22] Adam:  
 Nice,
@@ -374,7 +374,7 @@ This is the thing. That central fixture in the middle of the ceiling is the wors
 Yes, and especially just like you can buy bulbs now that are very - they're not wide; they're just narrow focus and kind of little spots. And yeah, looking at that, I've been loving. I did a video of this little magic arm, mini magic arm, but I attach a LED light to it, and it has a snoot. But I've been like pointing at things in my office, and I love like every time we go to a museum, Adam. I love museum lighting. I feel like people who design because they have big open rooms, but they can mount lights anywhere, and everything they have on display is so beautifully lit. It's why it makes them so easy and great to photograph. Like, how can I make my living space look more, or my working space look more like museum lit? And so I'm thinking a lot about that. Yeah, and Jen,
 
 [00:25:48] Adam:  
-more shadow boxes.
+More shadow boxes.
 
 [00:25:49] Jen:  
 Yes, Yeah.
@@ -386,10 +386,10 @@ Yes, and little barn doors.
 Yeah,
 
 [00:25:52] Norm:  
-for sure. Yeah,
+For sure. Yeah,
 
 [00:25:53] Adam:  
-indeed.
+Indeed.
 
 [00:25:54] Jen:  
 Yeah, there's like it's like little vignettes. Like you're creating these little. Areas of look over here. Now look over, over there. And moods for the whole space. There's one. Speaking of museums, I think I've mentioned this once before. There is a one of my favorite museum displays of all time is in the Museum of Natural History in New York, and it's a whole wall. It's probably like two stories tall, and it's a it's sort of like a frosted acrylic with a whole like taxidermied animals. So it - and it's they're all organized like it'll be like a turtle and then a smaller turtle and a smaller one and a smaller one. So it's this very sort of organized taxonomy of things, and it's all backlit just by this diffused white glowing wall. So it's like it's silhouettes, but you can they're also lit from the front, and it's so beautiful and so satisfying in this like, mm, organized way of I don't know of looking at something, but I've wanted to recreate that. I don't quite know how, but I've wanted to recreate that like organization of things backlit with the labels, and it's just it's such a phenomenal display. I've taken so many pictures of it.
@@ -401,7 +401,7 @@ That type of inspiration it will follow you for your whole life. I can guarantee
 Yeah, yeah.
 
 [00:27:38] Adam:  
-with some bored girl behind it taking your coat for $10. But the top floor of MK had a gold felt pool table, and the room was lined in lit cabinets filled with bones, and that is completely the inspiration for the display area of my cave, and will be for the next, you know, the next when I move from this cave to another one, I'll be still following that same kind of muse.
+With some bored girl behind it taking your coat for $10. But the top floor of MK had a gold felt pool table, and the room was lined in lit cabinets filled with bones, and that is completely the inspiration for the display area of my cave, and will be for the next, you know, the next when I move from this cave to another one, I'll be still following that same kind of muse.
 
 [00:28:06] Norm:  
 I mean, everything's a remix, right?

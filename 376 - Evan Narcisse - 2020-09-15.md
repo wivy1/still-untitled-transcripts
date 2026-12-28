@@ -11,7 +11,7 @@ Welcome to the Adam Savage Project. I'm Adam.
 I'm Norm,
 
 [00:00:04] Evan Narcisse:  
-and I'm Evan.
+And I'm Evan.
 
 [00:00:05] Adam:  
 Evan Narcisse, welcome to the podcast.
@@ -95,7 +95,7 @@ But it's also asking an open question. You didn’t go saying, hey, this happene
 No,
 
 [00:11:48] Adam:  
-you said other people must be experiencing this. Let's unpack this. Create - you dove into the creative aspect to filter and examine.
+You said other people must be experiencing this. Let's unpack this. Create - you dove into the creative aspect to filter and examine.
 
 [00:11:58] Evan Narcisse:  
 Yeah, very much so. And one of the things. When's it going up, guys?
@@ -170,7 +170,7 @@ Find some commonality.
 Right, right, and so it's like, okay, well, how does, you know how does she interact with the character who Jack Kirby created? Right like in 1970, whatever. Like, and what are the frictions? What are the tensions there? So and does it give you something bigger about the idea of Wakanda in the fiction? And for me, it did. So that was pretty cool. Anyway,
 
 [00:24:07] Norm:  
-one of my favorite parts of reading Rise of the Black Panther, and maybe this is unique to comics as well, is that you can in one panel spark so much world building in the reader as well. You can like describe a location with four words, right? Like some vibranium mine, right? And then the reader automatically populates it with what they think, and It makes me wonder. You talk about writing for comics and animation, and also contributing to interactive storytelling in games. You know, those are different relationships with the audience.
+One of my favorite parts of reading Rise of the Black Panther, and maybe this is unique to comics as well, is that you can in one panel spark so much world building in the reader as well. You can like describe a location with four words, right? Like some vibranium mine, right? And then the reader automatically populates it with what they think, and It makes me wonder. You talk about writing for comics and animation, and also contributing to interactive storytelling in games. You know, those are different relationships with the audience.
 
 [00:24:39] Evan Narcisse:  
 Yeah.

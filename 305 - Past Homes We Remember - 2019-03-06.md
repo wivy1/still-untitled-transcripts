@@ -50,7 +50,7 @@ And I was like, " How is it possible no one's come up with that rhetorical flour
 Well,
 
 [00:01:22] Norm:  
-which only works because for people who know Space Cowboy,
+Which only works because for people who know Space Cowboy,
 
 [00:01:22] Adam:  
 Yeah, come on, Space Cowboy is huge.
@@ -80,7 +80,7 @@ Well, there you go. See,
 It’s a common term of phrase,
 
 [00:01:47] Norm:  
-the filmmaking reference.
+The filmmaking reference.
 
 [00:01:48] Adam:  
 But her previous album called Pageant Material is an unfettered delight, and I listen to it every morning. Now I wake up and I go Alexa. Please play pageant material by Kacey Musgraves.
@@ -128,13 +128,13 @@ Well, good morning, everybody.
 Good morning. Hey,
 
 [00:02:33] Will:  
-good morning.
+Good morning.
 
 [00:02:33] Norm:  
 Speaking of awards, I'm going to go right into it. It made me think about the Academy Awards, which I know we had talked about, but recently
 
 [00:02:40] Will:  
-you guys talked about it.
+You guys talked about it.
 
 [00:02:41] Norm:  
 We talked about it.
@@ -170,7 +170,7 @@ We had talked about this, but Steven Spielberg had. There's a story about him ta
 Yeah.
 
 [00:02:56] Norm:  
-spending so much money. Netflix to promote a movie Roma when they don't have to do what the studio system does, which is this spend money on distribution because they own a distribution channel,
+Spending so much money. Netflix to promote a movie Roma when they don't have to do what the studio system does, which is this spend money on distribution because they own a distribution channel,
 
 [00:02:56] Adam:  
 Right?
@@ -203,7 +203,7 @@ I mean, it's not a people in a tent with a hand projector,
 Yeah, right, right,
 
 [00:04:58] Will:  
-and an accordion.
+And an accordion.
 
 [00:04:58] Norm:  
 That is admirable. I don't see those goals as mutually exclusive.
@@ -227,7 +227,7 @@ Will's ranting is clipping in my headphones.
 I apologize. Sometimes I
 
 [00:05:39] Norm:  
-take a step back.
+Take a step back.
 
 [00:05:41] Will:  
 Look, sir. No, I mean, look,
@@ -236,16 +236,16 @@ Look, sir. No, I mean, look,
 Exactly to your point, Adam, in a in an age in the past couple years where the Oscars have been criticized for being archaic as an institution,
 
 [00:05:54] Adam:  
-the criticism is warranted and completely correct.
+The criticism is warranted and completely correct.
 
 [00:05:58] Norm:  
 So, but to take one step back, if the crux of the argument is what is film and what deserves to be celebrated,
 
 [00:06:05] Adam:  
-so I don't think that that's the crux of the argument. I mean,
+So I don't think that that's the crux of the argument. I mean,
 
 [00:06:09] Norm:  
-but that is the more interesting argument to have.
+But that is the more interesting argument to have.
 
 [00:06:11] Adam:  
 Well, actually, I think it goes one step even further. How do we take in our media? I mean, look, I'm confronting this right now. I'm making a television show after two and a half years of making content in here, and what I've come to understand by listening to the people that watch me on television, watch our stuff on Tested here, is those two use cases are completely different. I mean, they're radically different consciousnesses about taking in media. When people watch YouTube videos, they often put our stuff up at the end of their workbench or craft table or apartment while they're doing something else, and we spend time together. It's a very congenial. There's something totally much more personal about that than sitting down. And watching a movie. That being said, I've been watching a lot more movies lately because my attention span is diminished to the size of a matchstick. Because I watch short things all day long, and I've been trying to
@@ -254,7 +254,7 @@ Well, actually, I think it goes one step even further. How do we take in our med
 That’s why we have the webbies
 
 [00:07:03] Adam:  
-put more movies into me. And it is a totally different consciousness. takes a you know it takes a specific amount of time, and I devote a certain portion of my brain to it.
+Put more movies into me. And it is a totally different consciousness. takes a you know it takes a specific amount of time, and I devote a certain portion of my brain to it.
 
 [00:07:15] Norm:  
 Put your phone down.
@@ -296,10 +296,10 @@ Everything is $100 million. Everything is the world at stake.
 Bridesmaids,
 
 [00:08:07] Adam:  
-bridesmaids,
+Bridesmaids,
 
 [00:08:08] Will:  
-bridesmaids is a hard R comedy.
+Bridesmaids is a hard R comedy.
 
 [00:08:09] Adam:  
 Bridesmaids is like seven years old.
@@ -344,7 +344,7 @@ Yeah.
 Which is it? Just which is a delightful movie, but it's
 
 [00:08:34] Norm:  
-but it does feel like anomaly.
+But it does feel like anomaly.
 
 [00:08:36] Adam:  
 It does. Yeah.
@@ -353,7 +353,7 @@ It does. Yeah.
 It does. In the way it got made,
 
 [00:08:39] Adam:  
-was it rated R?
+Was it rated R?
 
 [00:08:41] Norm:  
 No, it wasn't. Okay, so you're talking rated R.
@@ -377,13 +377,13 @@ I mean, but it's not going to. It never does because it's the same thing that ha
 Right,
 
 [00:09:45] Will:  
-and then it's not like we saw a bunch of romantic comedies that spun out of that.
+And then it's not like we saw a bunch of romantic comedies that spun out of that.
 
 [00:09:45] Adam:  
 Yeah,
 
 [00:09:45] Will:  
-it just they did a sequel and it didn't make as much money, and then nobody did it again.
+It just they did a sequel and it didn't make as much money, and then nobody did it again.
 
 [00:10:02] Norm:  
 I mean, that and the argument for Netflix is that they give long legs to the flash in the pan.
@@ -395,7 +395,7 @@ Well, I mean, also at Netflix, I mean, so Kristen, who we work with, one of my p
 Yeah,
 
 [00:10:09] Adam:  
-and so when I tweet about you know Mythbusters Junior airing in the U.S. and I can't get numbers from Discovery about when it's airing in Canada, in South America, Central America, Asia, Europe, those are the those people follow us in all of those places and want to know that kind of stuff. And Netflix makes that trivial.
+And so when I tweet about you know Mythbusters Junior airing in the U.S. and I can't get numbers from Discovery about when it's airing in Canada, in South America, Central America, Asia, Europe, those are the those people follow us in all of those places and want to know that kind of stuff. And Netflix makes that trivial.
 
 [00:10:44] Will:  
 Well, so there's. There's the thing that they did is you know half of a but of if a movie costs $100 million to make often the studio will spend another $75 million or $100 million marketing it.
@@ -455,7 +455,7 @@ He's doing everything from short films, full-length films, to commercial project
 Yeah, and he's literally he's renting out an old shopping mall in Vancouver to do
 
 [00:13:18] Will:  
-this. It's what it's why we built the animation studio that we built with Foo. 
+This. It's what it's why we built the animation studio that we built with Foo. 
 
 [00:13:18] Adam:  
 Right,
@@ -467,7 +467,7 @@ is so that you can instead of you know spending you know six months pre-producti
 Yeah.
 
 [00:13:18] Will:  
-and then getting it back and doing the last cleanup and publishing it, we can do that. We can take out that 50 weeks and make it like two or three weeks.
+And then getting it back and doing the last cleanup and publishing it, we can do that. We can take out that 50 weeks and make it like two or three weeks.
 
 [00:13:18] Adam:  
 Yeah.
@@ -476,7 +476,7 @@ Yeah.
 So, but it's not happening with film, and part of it is that that. Distribution is hard once you get out. Although that's changing with Amazon and Hulu and Netflix and the AMC. The sorry, the
 
 [00:13:53] Adam:  
-and I think that's only good. I think that's only good when the distribution can get wider for smaller projects.
+And I think that's only good. I think that's only good when the distribution can get wider for smaller projects.
 
 [00:13:58] Will:  
 Well, that's why it feels gross when Spielberg complains about Roma being in the Academy Awards because it feels like he's trying to pull up the ladder after him when he's one of those people that directly benefited from the people that that that broke the studio system in the '60s.
@@ -494,13 +494,13 @@ His career comes out at this perfect moment in time when everything's a little b
 Yeah,
 
 [00:14:21] Adam:  
-and all those guys can kind of cut loose and do, but
+And all those guys can kind of cut loose and do, but
 
 [00:14:27] Will:  
-because his,
+Because his,
 
 [00:14:28] Adam:  
-but he's always been a very.
+But he's always been a very.
 
 [00:14:30] Will:  
 He's a genre director that had massive success because genres broke out of genres around the time he was starting.
@@ -518,7 +518,7 @@ Jaws was on Hotel Television, where I was. I was on a shoot recently, and I sat 
 It's, I mean, it's the thing about it is like Alien. There's hardly any action, right? Like it's just straight up horror
 
 [00:15:00] Norm:  
-face reactions, yeah, just reactions.
+Face reactions, yeah, just reactions.
 
 [00:15:01] Adam:  
 Oh my god, it's Roy Scheider going whoop into frame.
@@ -527,10 +527,10 @@ Oh my god, it's Roy Scheider going whoop into frame.
 Yeah, and dolly pan,
 
 [00:15:06] Norm:  
-dolly zooms,
+Dolly zooms,
 
 [00:15:07] Will:  
-but yeah, that like that. Anytime somebody tries who's established and massively successful like Spielberg is, and it feels like they're pulling up the ladder, that feels icky.
+But yeah, that like that. Anytime somebody tries who's established and massively successful like Spielberg is, and it feels like they're pulling up the ladder, that feels icky.
 
 [00:15:07] Adam:  
 Yeah, I agree.
@@ -551,7 +551,7 @@ That you’d seen on the theater.
 That’s a big
 
 [00:15:30] Will:  
-stream. Annihilation.
+Stream. Annihilation.
 
 [00:15:31] Norm:  
 Yeah,
@@ -560,7 +560,7 @@ Yeah,
 I mean that came out of theaters first, but in other regions it was
 
 [00:15:35] Norm:  
-it was exactly. And I think the convenience of Netflix. I think that turned me away from watching theaters.
+It was exactly. And I think the convenience of Netflix. I think that turned me away from watching theaters.
 
 [00:15:35] Adam:  
 Right, right.
@@ -617,10 +617,10 @@ I totally yeah.
 It is a 12-minute scene where you are literally watching six seasons of a show for this one scene
 
 [00:16:56] Will:  
-come to a point,
+Come to a point,
 
 [00:16:57] Norm:  
-and it's unexpected.
+And it's unexpected.
 
 [00:17:00] Adam:  
 The characters all do things that are deeply in line and unexpected. It is astoundingly tense.
@@ -659,7 +659,7 @@ I mean, sometimes real life isn't satisfying. Doesn't conclude in the.
 But it was honest. The characters were honest to themselves, and the portrayals were amazing. It was you know,
 
 [00:18:12] Adam:  
-the what I kind of thought that they could have. Yeah, I thought they left money on the table. Obviously, I thought at the very end, I thought they left some money on the table.
+The what I kind of thought that they could have. Yeah, I thought they left money on the table. Obviously, I thought at the very end, I thought they left some money on the table.
 
 [00:18:17] Norm:  
 And we're not in that position. Like the writers and the directors, the showrunners have the fortunate position of they got to explore every single possibility with their rewrites with the story. We didn't get that satisfaction.
@@ -668,13 +668,13 @@ And we're not in that position. Like the writers and the directors, the showrunn
 Well, and it's so easy. Look, Ben Acker, the other week, writer Ben Acker was here on the podcast, and I love Ben, and I love how. Ben is very opinionated. He has really specific ideas about character and plot and how they should work, and he also has such a deep compassion for creators. And we were about to talk about something, and he was like, " It's so hard to make something," and he's totally right. So I always want to couch these opinion fests with the caveat that like all of these people busted their ass for the better part of a decade to make this great show,
 
 [00:19:07] Norm:  
-and I'm not saying it wasn't a good ending. I'm just saying that the feeling they chose to intentionally leave us with was, you know, a different type of feeling than I got from watching Breaking Bad, and I think it was all intentional. I don't think they did it as a mistake. They left
+And I'm not saying it wasn't a good ending. I'm just saying that the feeling they chose to intentionally leave us with was, you know, a different type of feeling than I got from watching Breaking Bad, and I think it was all intentional. I don't think they did it as a mistake. They left
 
 [00:19:07] Adam:  
 I think you’re probably right.
 
 [00:19:07] Norm:  
-me feeling unfulfilled in certain ways. I think that was 100% their intention. It's just that I would have wanted more, and that's you know being a fan of the show. I think I can say I want more.
+Me feeling unfulfilled in certain ways. I think that was 100% their intention. It's just that I would have wanted more, and that's you know being a fan of the show. I think I can say I want more.
 
 [00:19:34] Will:  
 It's one of those situations where I would give a lot of money to have like recordings of the writers' room. For honestly, the entire run of Breaking Bad, I know that putting recording devices in the writers' room is probably going to mess up the writers' room.
@@ -698,22 +698,22 @@ Ozymandias? episode eight of the final season.
 Yeah, it is
 
 [00:20:24] Will:  
-around there.
+Around there.
 
 [00:20:24] Adam:  
 It is sorry, it's the hinge pin because then they paused for like six months and we waited for the next eight episodes,
 
 [00:20:30] Norm:  
-and it's a roller coaster from there. I wanted more leeway or more runway on the roller coaster at the end of the Americans
+And it's a roller coaster from there. I wanted more leeway or more runway on the roller coaster at the end of the Americans
 
 [00:20:38] Will:  
-as opposed to say Mad Men. Right, we're all talking about AMC shows today, I guess.
+As opposed to say Mad Men. Right, we're all talking about AMC shows today, I guess.
 
 [00:20:38] Norm:  
 FX, FX first. Yeah,
 
 [00:20:38] Will:  
-for Americans.
+For Americans.
 
 [00:20:43] Norm:  
 Mad Men is another good example where
@@ -725,7 +725,7 @@ I thought Mad Men stuck the landing magnificently.
 Oh, it did,
 
 [00:20:49] Adam:  
-and I thought that I also we watched Mad Men again last year. Do you know there's not a? I think I already said this, but there's not a dud. I really had a hard time thinking: is any of these episodes going to be bad or even slightly less interesting? Because everything, every show is incredible.
+And I thought that I also we watched Mad Men again last year. Do you know there's not a? I think I already said this, but there's not a dud. I really had a hard time thinking: is any of these episodes going to be bad or even slightly less interesting? Because everything, every show is incredible.
 
 [00:21:04] Norm:  
 I think that Mad Men, every character landed perfectly, except for Don.
@@ -734,7 +734,7 @@ I think that Mad Men, every character landed perfectly, except for Don.
 Really,
 
 [00:21:11] Will:  
-but Don, Don shouldn't have landed perfectly.
+But Don, Don shouldn't have landed perfectly.
 
 [00:21:14] Norm:  
 I think that I think the whole the retreat storyline was meandering.
@@ -767,7 +767,7 @@ The one who talks with a beautiful, sonorous voice. Are you too young to remembe
 He has curly hair,
 
 [00:22:12] Adam:  
-short hair. Very handsome, incredibly handsome. He's got a painting in the attic. He looks way younger than he should.
+Short hair. Very handsome, incredibly handsome. He's got a painting in the attic. He looks way younger than he should.
 
 [00:22:19] Will:  
 Chiseled, chiseled, Grecian.
@@ -776,7 +776,7 @@ Chiseled, chiseled, Grecian.
 Oh, yeah. I mean, absolutely gorgeous. Yeah. He's married to Lisa Rinna. I met him at the Emmys one year, right after losing at the Emmys. I saw him and Lisa Rinna ahead of me, and I called to them, and they were insanely polite and sweet, and made me feel so much better immediately. Not with any commiseration, just by being lovely  humans,
 
 [00:22:37] Will:  
-being delightful human beings.
+Being delightful human beings.
 
 [00:22:39] Norm:  
 I gotta rewatch Mad Men.
@@ -800,7 +800,7 @@ Yeah, I had the
 [unclear: the R5 / the R5?].
 
 [00:23:01] Adam:  
-the NEX-6,
+The NEX-6,
 
 [00:23:05] Norm:  
 Yes, seven, yeah, one of the high end one that was amazing. The very
@@ -827,7 +827,7 @@ I think that's it, and I know. That the Sony menus are all nice, touchscreen and
 I can't understand the way Sony thinks about menus, and it's just like
 
 [00:23:45] Will:  
-the structure of the menu hierarchy?
+The structure of the menu hierarchy?
 
 [00:23:47] Adam:  
 Yeah, it just never. And I worked with that mirrorless for months.
@@ -851,7 +851,7 @@ So the Canon has what, like two thumb, a thumb wheel, a finger wheel, and then t
 Has a nub and a big wheel,
 
 [00:24:53] Adam:  
-and you can adjust the priority. I tend to choose the aperture and let the camera choose the speed.
+And you can adjust the priority. I tend to choose the aperture and let the camera choose the speed.
 
 [00:24:53] Unknown speaker (Adam or Norm):  
 Yep.
@@ -983,7 +983,7 @@ Did I tell you about the time I was on r/architecture, and they're like, " What 
 Yes, I saw you tweet that. Really, your old apartment in San Francisco. Yeah,
 
 [00:29:27] Will:  
-you've been there.
+You've been there.
 
 [00:29:28] Norm:  
 I actually have never been there.
@@ -998,10 +998,10 @@ Yeah, it has. What was the distinguishing feature?
 So I lived there from 2001 to 2004. It was a remodeled warehouse that was a one of those quick up lofts in South Market. It was okay. It's across from Costco. At division,
 
 [00:29:33] Adam:  
-got it,
+Got it,
 
 [00:29:33] Will:  
-and it was relatively inexpensive. We were paying $2,400 a month for three, two bedrooms and two baths.
+And it was relatively inexpensive. We were paying $2,400 a month for three, two bedrooms and two baths.
 
 [00:29:33] Adam:  
 Yeah,
@@ -1016,7 +1016,7 @@ Oh, I love that so much!
 So
 
 [00:30:12] Norm:  
-tripping hazard.
+Tripping hazard.
 
 [00:30:12] Will:  
 Like we literally looked at him. We're like, man, we've been in this 400 square foot apartment that we're paying almost the exact same thing for a year.
@@ -1070,7 +1070,7 @@ Yeah, no, that's wow.
 There's also
 
 [00:31:05] Adam:  
-that's awesome that it was featured.
+That's awesome that it was featured.
 
 [00:31:06] Will:  
 I like wrote them. I was like, hey, do you guys like the reason? Here's why it was like this because it was like they in order to get the most square footage, they that was where the beam had to the beam was there.
@@ -1085,7 +1085,7 @@ And they just were slicing up the apartments to put the most square footage. Any
 Yeah,
 
 [00:31:06] Will:  
-that's like 1,000 acres for only $13 million right now. So if anybody wants to, you know, get a farm up on Westeroma,
+That's like 1,000 acres for only $13 million right now. So if anybody wants to, you know, get a farm up on Westeroma,
 
 [00:31:31] Adam:  
 Oh well I'm sure some billionaire would like to buy it and limit beach access like a douchebag.
@@ -1106,7 +1106,7 @@ I've always wanted to do the kayak camping campground on Tomales at Point Reyes.
 So I've done
 
 [00:31:48] Adam:  
-that's the one where you have to paddle across to it.
+That's the one where you have to paddle across to it.
 
 [00:31:50] Will:  
 Well, you don't have to, but it's way easier.
@@ -1157,7 +1157,7 @@ Oh,
 I did not realize
 
 [00:32:40] Will:  
-infinite.
+Infinite.
 
 [00:32:41] Norm:  
 There are many, and these are folks who spent upwards of like $10 million on, and the range is like the $1 million, the $5 million, and a $10 million house lakeside in one episode. I'm like, how is this even believable that these people are choosing between these three?
@@ -1166,13 +1166,13 @@ There are many, and these are folks who spent upwards of like $10 million on, an
 I know,
 
 [00:32:58] Norm:  
-they've already chosen the one,
+They've already chosen the one,
 
 [00:32:58] Will:  
 They chose.
 
 [00:32:58] Norm:  
-and everything is for show.
+And everything is for show.
 
 [00:33:01] Will:  
 The way those shows always work is that the person knows which house they're going to get.
@@ -1223,7 +1223,7 @@ Oh, like I've run the dehumidifier every, like I empty the thing every two or th
 Yeah,
 
 [00:33:44] Will:  
-living on the coast, highly recommended. I think that’s as I think that’s all I have to end on
+Living on the coast, highly recommended. I think that’s as I think that’s all I have to end on
 
 [00:33:59] Adam then Norm:  
 You got Norm’s got a plane

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:32] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:32] Adam:  
 Well, good morning.
@@ -20,7 +20,7 @@ Well, good morning.
 Hello,
 
 [00:00:33] Norm:  
-hey everyone.
+Hey everyone.
 
 [00:00:33] Will:  
 Hello, you wonderful nerds. How's everybody doing?
@@ -113,7 +113,7 @@ Yeah, he was there because there was a big Terminator reunion
 Yeah.
 
 [00:01:32] Norm:  
-at Silicon Valley Comic Con, and Robert Patrick was there, Linda Hamilton, and Furlong. The first time that cast was really close together.
+At Silicon Valley Comic Con, and Robert Patrick was there, Linda Hamilton, and Furlong. The first time that cast was really close together.
 
 [00:01:38] Adam:  
 I saw Eddie Furlong in the green room.
@@ -155,7 +155,7 @@ I did. I did a Star Lord incognito, and this was one. This was a hasty incognito
 Yeah,
 
 [00:02:56] Will:  
-you guys were working on it. But every time I came in.
+You guys were working on it. But every time I came in.
 
 [00:02:58] Adam:  
 We were burning on it for a solid week and a half, and The costume came out way better than I thought it was going to. I mean, it just it is it's a beautiful rendition of volume one Star Lord from the opening scene.
@@ -185,19 +185,19 @@ Huge team effort. Yeah. You didn't feel like you had to do everything, but at th
 I thought that was a really fun one day build, and we haven't put that up yet. Yeah, so when we put that up, the thing I like about it is a lot of people look at that build and they’re like, ah, the $ 400 Walkman, and there are a lot of people are making resin ones that they sell on eBay and even Amazon for like $20. It's a really easy, great, high reward build. And by the way, we made a little, I think DXF of the graphic
 
 [00:05:02] Norm:  
-of the decal sheet
+Of the decal sheet
 
 [00:05:03] Adam:  
-of the decal sheet that says Sony Walkman for the Cricut cutter, and maybe we can post.
+Of the decal sheet that says Sony Walkman for the Cricut cutter, and maybe we can post.
 
 [00:05:03] Norm:  
 Yeah,
 
 [00:05:03] Adam:  
-that DXF
+That DXF
 
 [00:05:09] Norm:  
-on this, yeah, yeah, yeah, or when the build video goes up for sure.
+On this, yeah, yeah, yeah, or when the build video goes up for sure.
 
 [00:05:12] Adam:  
 Because this is one of those ones where cutting out nice, crisp, chrome letters just made the thing made your whole eye just goes. That's a real thing.
@@ -221,7 +221,7 @@ And I burned it onto a cassette, and I bought a Walkman, and I gave it to her an
 Recorded it on a cassette. That's really cool,
 
 [00:05:45] Adam:  
-but yeah, Walkman running original Walkman. Yeah, they were they weren't $400, but they're about $100.
+But yeah, Walkman running original Walkman. Yeah, they were they weren't $400, but they're about $100.
 
 [00:05:45] Will:  
 Okay, it was fantastic. I thought your dance was really good.
@@ -242,7 +242,7 @@ To play Star Lord, you need a certain level of complete
 Abandon.
 
 [00:06:16] Will:  
-lack of self reflection.
+Lack of self reflection.
 
 [00:06:21] Adam:  
 Exactly, and that's very difficult for me to do.
@@ -257,13 +257,13 @@ So yeah, I watched that and I was like, ah, I wish my dancing was a little more 
 Yeah,
 
 [00:06:39] Adam:  
-it was pretty easy to spot me. Well,
+It was pretty easy to spot me. Well,
 
 [00:06:41] Will:  
 Well, you know,
 
 [00:06:41] Norm:  
-impressively, people are being blown away by the fact that you bolted yourself in that. I mean, you were bolted.
+Impressively, people are being blown away by the fact that you bolted yourself in that. I mean, you were bolted.
 
 [00:06:47] Adam:  
 Oh yes, that is what the first helmet I've literally had to screw me into the helmet.
@@ -275,16 +275,16 @@ Yeah,
 wow,
 
 [00:06:52] Adam:  
-two bolts.
+Two bolts.
 
 [00:06:52] Norm:  
 There's no way to
 
 [00:06:54] Will:  
-take it off fast
+Take it off fast
 
 [00:06:55] Norm:  
-without
+Without
 
 [00:06:55] Adam:  
 No. No,
@@ -347,13 +347,13 @@ Oh, did he?
 Yeah, I think he. Was
 
 [00:07:44] Will:  
-it the
+It the
 
 [00:07:45] Norm:  
 [unclear: other peak show / Eric Bana one / I would hope he showed up in some Hulk cameo]? An Eric Bana one
 
 [00:07:46] Adam:  
-might have been the Eric Bana one.
+Might have been the Eric Bana one.
 
 [00:07:47] Will:  
 I don't know. He looked good.
@@ -380,13 +380,13 @@ Oh, that’s it.
 They’re trying to sell his house. Rashida Jones. Yeah,
 
 [00:07:58] Will:  
-that's exactly it. Yeah.
+That's exactly it. Yeah.
 
 [00:08:00] Norm:  
 Stop
 
 [00:08:00] Adam:  
-calling me Hulk.
+Calling me Hulk.
 
 [00:08:02] Norm:  
 I do want to give a couple shout outs at Silicon Valley Comic Con. Got a chance to walk through the artist alley.
@@ -413,7 +413,7 @@ And other stuff.
 This is
 
 [00:08:36] Adam:  
-the one that did me as a panda dressed as.
+The one that did me as a panda dressed as.
 
 [00:08:39] Norm:  
 Oh, I don't know. Hmm, maybe I don't know. And then I met - I was looking for kits and stuff, and I found one guy who day job is a 3D modeler working for like Hasbro or some toy company, and just started doing his own line of tiny, like Warhammer style miniatures. Oh,
@@ -422,7 +422,7 @@ Oh, I don't know. Hmm, maybe I don't know. And then I met - I was looking for ki
 Okay. Like sixteenth scale or something, sixty fourth
 
 [00:08:58] Norm:  
-scale. Yeah, real small, and they're all wax sculpted and then hand cast. I bought a few of those.
+Scale. Yeah, real small, and they're all wax sculpted and then hand cast. I bought a few of those.
 
 [00:09:04] Will:  
 Like lost wax sculpting?
@@ -443,7 +443,7 @@ And we ran into last year, Mike and Shelly, this couple who cosplay together. Th
 Oh, I saw a picture of that. Yeah,
 
 [00:09:40] Norm:  
-where it's you know Peter Parker turning into a giant spider with you know with big spider claws with PVC pipe, and it turns out that the fur of the man spider is repurposed Totoro.
+Where it's you know Peter Parker turning into a giant spider with you know with big spider claws with PVC pipe, and it turns out that the fur of the man spider is repurposed Totoro.
 
 [00:09:51] Adam:  
 Oh my God! They took apart
@@ -524,7 +524,7 @@ Oh yeah. that this is Olivia Wilde's film, a coming of age two teenage girls.
 Yeah,
 
 [00:10:53] Adam:  
-often people were talking about it like super bad for girls.
+Often people were talking about it like super bad for girls.
 
 [00:10:56] Will:  
 It's not. It is. I mean, I would see why you could cursory. If you were going to be reductive, that would be a good way to describe the movie.
@@ -539,16 +539,16 @@ But yeah, it's very worth watching. It's very sweet.
 I can't wait. The trailer made me super excited. I just wasn't able to get out to see it in theaters. Sorry,
 
 [00:11:13] Will:  
-it's very real and painful in a way that I remember being like. You know
+It's very real and painful in a way that I remember being like. You know
 
 [00:11:17] Norm:  
-when you were a 17-year-old girl,
+When you were a 17-year-old girl,
 
 [00:11:19] Will:  
 Yeah. When I was a 17-year-old girl,
 
 [00:11:20] Norm:  
-overachieving in high school.
+Overachieving in high school.
 
 [00:11:22] Adam:  
 I was not overachieving in high school.
@@ -575,7 +575,7 @@ They offered him a digital costume.
 Oh,
 
 [00:11:47] Adam:  
-and he was like, " No, you got to. I want to wear something. I want something that glows. I want the thing." Yeah.
+And he was like, " No, you got to. I want to wear something. I want something that glows. I want the thing." Yeah.
 
 [00:11:52] Norm:  
 So, can we make this like a semi-spoiler cast? Because I do want to talk spoilers at some point.
@@ -593,16 +593,16 @@ And they address some of the issues of Endgame. Post Endgame,
 they I mean
 
 [00:12:13] Adam:  
-they elide well more issues than they actually.
+They elide well more issues than they actually.
 
 [00:12:22] Norm:  
 Oh my God, the I mean, the I do not envy the screenwriters and the filmmakers who have to make films in the wake of Endgame because if you even think about like
 
 [00:12:32] Adam:  
-the
+The
 
 [00:12:32] Norm:  
-logistics of like what happens if half the world's population suddenly reappears five years later?
+Logistics of like what happens if half the world's population suddenly reappears five years later?
 
 [00:12:37] Adam:  
 How do you integrate them?
@@ -623,10 +623,10 @@ Food? Do we have enough food?
 Yeah,
 
 [00:12:42] Norm:  
-for them,
+For them,
 
 [00:12:44] Will:  
-there is a whole host of problems.
+There is a whole host of problems.
 
 [00:12:46] Norm:  
 Or are there people who like pretended to disappear?
@@ -641,10 +641,10 @@ So sure,
 Right, and never disappeared and didn't age and created new lives. I mean, the only way to really approach it is through comedy, which is how it opens and which is the way they do it. Right? They introduce the idea of the blip, the people coming back from the snap, and you know Aunt May has that throwaway line how she popped up and
 
 [00:13:09] Adam:  
-what wait to remind me of her throwaway line
+What wait to remind me of her throwaway line
 
 [00:13:11] Norm:  
-where she says
+Where she says
 
 [00:13:13] Will:  
 I went back to my apartment. She
@@ -668,7 +668,7 @@ I thought that was a great way to start it.
 It was a lovely bit of exposition, and the shot of the marching band blipping back in while the basketball team is playing is just wow. It's very good,
 
 [00:13:45] Norm:  
-and also the production value of that daily school news thing, where they pull from Getty images with the Getty logo there,
+And also the production value of that daily school news thing, where they pull from Getty images with the Getty logo there,
 
 [00:13:53] Will:  
 Oh, yeah.
@@ -758,7 +758,7 @@ Everyone was super nice.
 Yeah, they were on a bridge, and yeah, everybody. Yeah,
 
 [00:15:10] Norm:  
-it was in Holland. That was the best when he's in. Well, he's he pops in Holland and he's with the other the footballers, and they're just like the nicest folks because everyone's super nice. They’re gonna borrow your cellphone. Yeah, no problem. Here you go.
+It was in Holland. That was the best when he's in. Well, he's he pops in Holland and he's with the other the footballers, and they're just like the nicest folks because everyone's super nice. They’re gonna borrow your cellphone. Yeah, no problem. Here you go.
 
 [00:15:21] Will:  
 I was like, " Where are you?" And it's some in cup. Yeah, he's like, " Can you just say it into the phone?" It was so. It was all like the good European movie road trip tropes jammed into a Spider-Man movie, which I really appreciated.
@@ -776,16 +776,16 @@ I mean, Homecoming. Homecoming is about asking a girl out on a date.
 Yeah, the whole movie,
 
 [00:15:52] Will:  
-and then yeah, the whole movie, yeah,
+And then yeah, the whole movie, yeah,
 
 [00:15:53] Norm:  
-and the big twist in Homecoming, which we were, it's too late. We can spoil it with Michael Keaton being the father. That's what the best idea ever. The feeling that the you know projecting the feeling that a young boy has to ask to meet the father of his date, that feeling also meant. Combining with being the arch villain,
+And the big twist in Homecoming, which we were, it's too late. We can spoil it with Michael Keaton being the father. That's what the best idea ever. The feeling that the you know projecting the feeling that a young boy has to ask to meet the father of his date, that feeling also meant. Combining with being the arch villain,
 
 [00:16:12] Adam:  
 Right, right,
 
 [00:16:13] Norm:  
-the greatest conceit.
+The greatest conceit.
 
 [00:16:14] Will:  
 Well, and the realization happening. Oh, it's so good. That that scene is is like it's right up there with the yeah.
@@ -803,7 +803,7 @@ He's my favorite Spider-Man hands down, and I'm a early Tobey Maguire adopter. I
 Yep.
 
 [00:16:24] Adam:  
-films, and Tom Holland is just I think the most proto perfect Spider-Man.
+Films, and Tom Holland is just I think the most proto perfect Spider-Man.
 
 [00:18:03] Will:  
 So, do we want to talk about spoilers?
@@ -815,7 +815,7 @@ Yeah, let's go right in. There are many spoilers to talk about.
 The, so I want to talk about the first spoiler.
 
 [00:18:10] Will:  
-want to give people a second so they can like they can turn off
+Want to give people a second so they can like they can turn off
 
 [00:18:13] Adam:  
 The first spoiler, which is Jake Gyllenhaal. The realization that Jake Gyllenhaal is pulling a con.
@@ -824,7 +824,7 @@ The first spoiler, which is Jake Gyllenhaal. The realization that Jake Gyllenhaa
 Yeah,
 
 [00:18:13] Adam:  
-is really heartbreaking.
+Is really heartbreaking.
 
 [00:18:20] Will:  
 I mean,
@@ -845,7 +845,7 @@ But you wanted it to bring to be true the mentorship the hole that was in Peter 
 Absolutely
 
 [00:18:52] Norm:  
-affinity there.
+Affinity there.
 
 [00:19:04] Will:  
 They're sitting on the roof. They're talking about life and girls and Tony Stark.
@@ -866,7 +866,7 @@ And to be honest, that scene where they're talking on the roof is one of those. 
 Well, and that that's yeah,
 
 [00:19:43] Adam:  
-that's amazing. Perfect.
+That's amazing. Perfect.
 
 [00:19:43] Will:  
 Well, and the thing that they do, the thing that they've done with Spider-Man really well in both the MCU and the Sony films, is that I mean, I guess they're both MCU in the Tom Holland era, is that they've made it really clear that he is aware of his limits as Spider-Man. Like he has the choice at the end of Homecoming to become an Avenger and be like the universe's Spider-Man. He's like, I want to be your friendly neighborhood Spider-Man. I'm not ready for this yet. I want to go be a high school kid.
@@ -893,7 +893,7 @@ And to the credit of you know the Marvel Studios and the writers and the filmmak
 yeah,
 
 [00:21:11] Norm:  
-and without having to say the great power.
+And without having to say the great power.
 
 [00:21:25] Will:  
 Let's run this one more time.
@@ -911,13 +911,13 @@ But then the vulnerability they both have when they lie, then lie to each other.
 Yeah,
 
 [00:21:42] Norm:  
-and then that again is the heart of it. Is the teenage relationship that
+And then that again is the heart of it. Is the teenage relationship that
 
 [00:21:52] Adam:  
-well, and
+Well, and
 
 [00:21:53] Norm:  
-everyone can relate to.
+Everyone can relate to.
 
 [00:21:54] Adam:  
 I like the fact that, and I'm not sure because I don't read a lot of online discussion about this, but is there discussion about the fact that she's clearly a little spectrumy? That her character is a little spectrumy.
@@ -926,7 +926,7 @@ I like the fact that, and I'm not sure because I don't read a lot of online disc
 I don't. I haven't. I don't. I
 
 [00:22:06] Adam:  
-think that she. I think that the character is is slightly on the spectrum. I think it's what makes her that gives her that slightly flat delivery.
+Think that she. I think that the character is is slightly on the spectrum. I think it's what makes her that gives her that slightly flat delivery.
 
 [00:22:16] Will:  
 She does a lot of face acting, like there's a lot of expressiveness.
@@ -935,7 +935,7 @@ She does a lot of face acting, like there's a lot of expressiveness.
 Yeah,
 
 [00:22:16] Will:  
-it's the thing. Watching the movie three times, I'm like, oh, wow, she's doing a lot with her eyes in this bit, and it's clearly like I agree. I don't. I think now that you say that, I see it, but I hadn't thought about it.
+It's the thing. Watching the movie three times, I'm like, oh, wow, she's doing a lot with her eyes in this bit, and it's clearly like I agree. I don't. I think now that you say that, I see it, but I hadn't thought about it.
 
 [00:22:32] Adam:  
 So that's an interesting thing that like maybe he doesn't see that she's more like him than he realizes. But she's fantastic in both movies. I just I she's very compelling and very real, and they don't just make her a cardboard cutout at all.
@@ -962,22 +962,22 @@ They were saying that those sunglasses, which are the sunglasses or the glasses 
 They're awesome,
 
 [00:23:54] Norm:  
-which work for their the AR story mechanic.
+Which work for their the AR story mechanic.
 
 [00:23:56] Will:  
 So, there is a couple. I think that the scene that was the CG scene where Tony, where Spider Man fights Mysterio, and he realizes
 
 [00:24:07] Norm:  
-in Berlin,
+In Berlin,
 
 [00:24:07] Will:  
-in Berlin,
+In Berlin,
 
 [00:24:07] Norm:  
-it's very trippy,
+It's very trippy,
 
 [00:24:11] Will:  
-and he gets hit by the train.
+And he gets hit by the train.
 
 [00:24:12] Norm:  
 Yes,
@@ -1004,13 +1004,13 @@ Well, they what they did was they did a good job keeping you confused as to what
 Yeah, you’re right.
 
 [00:24:53] Norm:  
-in illusion. And so for someone who doesn't have his Peter Tingle for most of the film can't navigate.
+In illusion. And so for someone who doesn't have his Peter Tingle for most of the film can't navigate.
 
 [00:24:59] Will:  
 Please don’t say that.
 
 [00:25:00] Norm:  
-through the world, right?
+Through the world, right?
 
 [00:25:01] Adam:  
 The look on his face every time that got spoken was so delightful.
@@ -1028,10 +1028,10 @@ Ungrounded.
 You were trying to create a sense of what the real space was
 
 [00:25:22] Will:  
-exactly
+Exactly
 
 [00:25:22] Norm:  
-at the same time as he was blindfolded essentially
+At the same time as he was blindfolded essentially
 
 [00:25:24] Will:  
 Yeah
@@ -1040,7 +1040,7 @@ Yeah
 Yeah what I also like was that you know with the mysterious reveal right one of the best parts about the comics whenever comics try to make like a superhero real they just add more support cast right? No, Iron Man the realistic version of Iron Man has like a team of 100 technicians that helps him put him on and this is what they did for the villain a realistic version of how a villain works well he has a whole support team that he directs he's a director and they I love that him going back to the steaming of the cape right that the vanity of that that that bit was so funny
 
 [00:25:56] Will:  
-well that and the whole idea of his actual supervillain costume being a 3D motion capture suit
+Well that and the whole idea of his actual supervillain costume being a 3D motion capture suit
 
 [00:25:56] Norm:  
 Yeah what's wrong with my hand?
@@ -1055,7 +1055,7 @@ Oh wow!
 Yeah, wow. Speaking of coming of age,
 
 [00:26:22] Will:  
-that's a big day.
+That's a big day.
 
 [00:26:24] Adam:  
 Yeah, the nest is empty. I went downstairs and fumigated their entire floor.
@@ -1091,7 +1091,7 @@ No, I know, but the Happy Aunt May,
 Yeah, that like the line, the like surprise. It was
 
 [00:27:32] Norm:  
-just a summer fling.
+Just a summer fling.
 
 [00:27:35] Will:  
 But like the surprise. Oh, Happy is the new is the father figure. Is the like the sequence in the plane above Holland when Happy is like, look, dude, you're in charge, but I'm here to help you.
@@ -1100,7 +1100,7 @@ But like the surprise. Oh, Happy is the new is the father figure. Is the like th
 Yeah,
 
 [00:27:46] Will:  
-was so sweet. At the same time, is Happy balancing out his like I work with Spider Man, not for Spider Man.
+Was so sweet. At the same time, is Happy balancing out his like I work with Spider Man, not for Spider Man.
 
 [00:27:52] Adam:  
 And this is one of those ones where Jon Favreau just makes this minor what would in under almost every other circumstances be a cameo minor character.
@@ -1109,7 +1109,7 @@ And this is one of those ones where Jon Favreau just makes this minor what would
 Yeah,
 
 [00:27:52] Adam:  
-and puts enough into it both as a director and an actor that it brings this whole new dimension.
+And puts enough into it both as a director and an actor that it brings this whole new dimension.
 
 [00:28:08] Norm:  
 He does in Homecoming too. There's a whole thing where he's in the insecurity of Favreau, even though he is the best friend and the right hand guy. For Tony Stark, he's like he went. He wanted to be head of security. Wanted to be in like a equipment management
@@ -1151,7 +1151,7 @@ Well, I think that's why. I think that's why Iron Man landed the way it did. I t
 Yeah,
 
 [00:29:20] Will:  
-and I mean I think because he came at from a place of a fan it colors the whole thing and it set the right tone for everything that came after that.
+And I mean I think because he came at from a place of a fan it colors the whole thing and it set the right tone for everything that came after that.
 
 [00:29:29] Adam:  
 Yeah, he hit this perfect tonal balance for a superhero film. Yeah, just stunning. My hat is off to Favreau,
@@ -1160,10 +1160,10 @@ Yeah, he hit this perfect tonal balance for a superhero film. Yeah, just stunnin
 Jon Favreau. You are okay,
 
 [00:29:38] Norm:  
-and of course
+And of course
 
 [00:29:40] Adam:  
-gosh darn it, people like you.
+Gosh darn it, people like you.
 
 [00:29:41] Norm:  
 The big news from last week. Oh,
@@ -1193,7 +1193,7 @@ Spider Verse is in the so we were talking about this before the podcast. There i
 I think somebody. I think they just sacked enough executives as they were going. That was you know
 
 [00:30:16] Adam:  
-like just it was so sing. It Spider Verse is so singular and such a unique and perfect vision. It's. I'm so happy it exists.
+Like just it was so sing. It Spider Verse is so singular and such a unique and perfect vision. It's. I'm so happy it exists.
 
 [00:30:23] Will:  
 It's like the matrix.
@@ -1208,7 +1208,7 @@ However, the contrast between the Andrew Garfield Spider Man movies and the Tom 
 There's a thing that Tom Holland does, but
 
 [00:30:55] Norm:  
-he's still doing it. I mean, he's going to be Spider Man. He's come out and said it may be different in terms of how it's connected, but they're making more Spider Man films. The people in front of camera are presumably the same people. I mean, as long as The creative team, I think, is there. Well, I'm excited for it.
+He's still doing it. I mean, he's going to be Spider Man. He's come out and said it may be different in terms of how it's connected, but they're making more Spider Man films. The people in front of camera are presumably the same people. I mean, as long as The creative team, I think, is there. Well, I'm excited for it.
 
 [00:31:15] Will:  
 I mean, the thing that Tom Holland brings is in a is like Tom Holland seems like he's okay not being cool, which is a thing that's important for Spider Man.
@@ -1217,7 +1217,7 @@ I mean, the thing that Tom Holland brings is in a is like Tom Holland seems like
 Yeah,
 
 [00:31:24] Will:  
-and like even Tobey Maguire was pretty cool in most of those movies.
+And like even Tobey Maguire was pretty cool in most of those movies.
 
 [00:31:29] Norm:  
 Spider Man three?
@@ -1250,7 +1250,7 @@ This is so. This is one where having working in the entertainment industry, wher
 Oh yeah,
 
 [00:32:18] Adam:  
-and this one makes me sad that I don't know the actual story. I would love Marvel and Sony to solve their differences and for their collaboration to be as fruitful in the future as it has been in the past.
+And this one makes me sad that I don't know the actual story. I would love Marvel and Sony to solve their differences and for their collaboration to be as fruitful in the future as it has been in the past.
 
 [00:32:32] Will:  
 I mean, they made I don't know $1 billion.
@@ -1289,7 +1289,7 @@ Look, if they put Lord Miller on the next Spider-Man, I'm okay with that. That s
 Yeah,
 
 [00:33:20] Adam:  
-this is totally.
+This is totally.
 
 [00:33:21] Norm:  
 Yeah, and it really isn't the end of the world if Spider-Man's not in the next big Phase Four. It's Phase Five. There are so many characters.
@@ -1349,7 +1349,7 @@ And the project egress build is just about a week away, where it's being wrapped
 We've been
 
 [00:34:39] Norm:  
-building ancillary material around it.
+Building ancillary material around it.
 
 [00:34:40] Adam:  
 That's it. The delay for Project Egress posting that video has been that we're working hard on making sure that we have a structure that can highlight all of our collaborators. So Jen Schachter has been doing a tremendous amount of project management, making sure that when we launch, we have all that support. And I cannot wait for you to see this. These live builds, man, I'm so excited about.
@@ -1361,7 +1361,7 @@ People started sending in their own doors.
 Their
 
 [00:35:08] Will:  
-pictures of their own doors.
+Pictures of their own doors.
 
 [00:35:09] Adam:  
 We've had a couple of people that have their own doors in progress, but no, I haven't seen. I haven't seen many in a couple weeks.
@@ -1394,7 +1394,7 @@ It's really probably.
 I don’t know how. I don't know what that'll do for me in any other circumstance. I'm useless in an apocalypse with that skill, but
 
 [00:35:51] Will:  
-it's a real. Yeah, that's a real. That's a real niche market there, Adam. Congratulations.
+It's a real. Yeah, that's a real. That's a real niche market there, Adam. Congratulations.
 
 [00:35:56] Adam:  
 It is, but there's a way in which when you're in your own head trying to fit something together, and you get it to go, and you hear a crowd behind you, go, oh, and you're like, oh, it's like your own mental landscape being voiced by this Greek chorus around you.
@@ -1406,10 +1406,10 @@ There was a moment in that build when I was watching on the live stream when you
 It is,
 
 [00:36:23] Norm:  
-yeah. And then there are so many other videos from that DC trip that are still rolling out from visits to the hazy repair center, the seeing Alan Eustace’s suit under incredible display, and also I think Close Encounters. You guys did something with that
+Yeah. And then there are so many other videos from that DC trip that are still rolling out from visits to the hazy repair center, the seeing Alan Eustace’s suit under incredible display, and also I think Close Encounters. You guys did something with that
 
 [00:36:41] Will:  
-model that was yeah,
+Model that was yeah,
 
 [00:36:42] Adam:  
 Yeah. The mothership is there. It's lovely. Such a beautiful model.
@@ -1445,7 +1445,7 @@ Well, because that's researchable. Isn't the polycar? They had to be polycarbona
 And it didn’t harm him?
 
 [00:38:04] Will:  
-and it didn't irritate his eye from an impact on a canopy.
+And it didn't irritate his eye from an impact on a canopy.
 
 [00:38:04] Adam:  
 Oh.

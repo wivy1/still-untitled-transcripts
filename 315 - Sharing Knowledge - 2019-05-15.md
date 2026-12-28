@@ -20,7 +20,7 @@ Kevin Kelly.
 Hey,
 
 [00:00:41] Adam:  
-welcome.
+Welcome.
 
 [00:00:44] Kevin:  
 I'm here.
@@ -101,13 +101,13 @@ Mm hmm. Yep.
 Unfettered by
 
 [00:04:36] Kevin:  
-by previous
+By previous
 
 [00:04:36] Norm:  
-past search
+Past search
 
 [00:04:37] Adam:  
-by my data.
+By my data.
 
 [00:04:38] Unknown (Kevin or Norm):  
 Yeah.
@@ -131,7 +131,7 @@ And it's yeah.
 If it's so valuable, I could imagine someday maybe. People charge for
 
 [00:05:06] Norm:  
-that's exactly right. Yeah, right, right. Do you want the [unclear: pure / peer] unfiltered? What is the unbiased version of information?
+That's exactly right. Yeah, right, right. Do you want the [unclear: pure / peer] unfiltered? What is the unbiased version of information?
 
 [00:05:13] Unknown speaker (Adam then Kevin or Kevin):  
 And if.
@@ -197,7 +197,7 @@ For the accelerant that it's doing to culture and learning, I think maybe in 50 
 Absolutely
 
 [00:07:01] Kevin:  
-technical stuff.
+Technical stuff.
 
 [00:07:02] Adam:  
 The number of, and I find myself really invigorated by the sheer generosity of it because while there are a lot of high-profile players, like us, like Man at Arms and other maker channels, Clickspring, etc. There's tons of those. There are also for every one of those, there's like 1,000 of some guy in his shop in the winter in Connecticut who's like, I just learned this new thing with a hammer. Let me show this to you and walks you through it. I have learned to fix so many things by just watching. Like, oh, okay, that's pretty straightforward.
@@ -218,7 +218,7 @@ It is
 Right. So one of, but it's not just in the making world. My point was that even in like the world of science, like if I wanted to find out something very technical, what I look for is a journal club, and a journal club is informal groups of people in the technical world, scientists who share a paper. Every week, so one person decides that they're going to read this paper and they're going to report on that paper to all their other members of their journal club
 
 [00:08:12] Adam:  
-via YouTube.
+Via YouTube.
 
 [00:08:13] Kevin:  
 And they'll some of them are recording that on YouTube and putting it up. And so there's nothing better to have a paper explained than having somebody who's just read it try to explain it to all their peers.
@@ -239,16 +239,16 @@ And then this is the way you learn. Like if you want to know millimeter wave bea
 Totally
 
 [00:09:01] Kevin:  
-for increasing the speed at which we're learning as a human species,
+For increasing the speed at which we're learning as a human species,
 
 [00:09:04] Norm:  
-and that's simply information that's been gated journals and through paywalls.
+And that's simply information that's been gated journals and through paywalls.
 
 [00:09:04] Kevin:  
 Yes,
 
 [00:09:04] Norm:  
-and very difficult to be democratized.
+And very difficult to be democratized.
 
 [00:09:10] Adam:  
 But it's also like if you want someone to explain. I mean, I've read a lot of scientific papers, and I mean, I've been mystified by a lot of scientific papers. Having someone having the luxury of someone who can explain it to you,
@@ -299,7 +299,7 @@ Yeah, but no. But if you do a search, term do add solution.
 Yeah,
 
 [00:10:18] Kevin:  
-looking for something that's also very helpful.
+Looking for something that's also very helpful.
 
 [00:10:18] Adam:  
 Oh, nice.
@@ -308,7 +308,7 @@ Oh, nice.
 Yes,
 
 [00:10:25] Norm:  
-solved.
+Solved.
 
 [00:10:26] Kevin:  
 [unclear: Solved / So].
@@ -323,7 +323,7 @@ I will tell you that there is one thing I have not yet been able to solve via Yo
 [unclear: Right. Right. Right / Right. Right],
 
 [00:11:53] Adam:  
-because anything else was not safe.
+Because anything else was not safe.
 
 [00:11:53] Kevin:  
 Right,
@@ -359,7 +359,7 @@ I always find even in YouTube videos back there, watching things that don't work
 Yes.
 
 [00:13:22] Kevin:  
-than than not. And I'm always perplexed why people don't include more of that. And maybe it's a time issue, maybe it's embarrassment, but in fact, you are conveying more information about how you recover from it. You're teaching more because this you’re telling people. No, something doesn't work. So the problem with science is they often don't report negative results.
+Than than not. And I'm always perplexed why people don't include more of that. And maybe it's a time issue, maybe it's embarrassment, but in fact, you are conveying more information about how you recover from it. You're teaching more because this you’re telling people. No, something doesn't work. So the problem with science is they often don't report negative results.
 
 [00:14:00] Adam:  
 We need to be able to this not publishing null result scientific papers is so much damage to our.
@@ -371,7 +371,7 @@ And I would say the same thing about video and YouTube.
 Yeah,
 
 [00:14:09] Kevin:  
-report the failures.
+Report the failures.
 
 [00:14:11] Adam:  
 I like to say that what we make on Tested aren't how-to videos. We do make some how-to videos, but many of our videos are what happened videos.
@@ -392,7 +392,7 @@ It's the journey we go through.
 Yeah,
 
 [00:14:20] Norm:  
-in problem solving.
+In problem solving.
 
 [00:14:23] Adam:  
 I mean, I think that you can watch a lot of videos of people doing how-to's, and you feel like you're watching them succeed constantly at something you don’t know, [unclear: ∅ / Right] which makes us feel when we hit failures like, well, I'm just not as smart as that guy.
@@ -413,7 +413,7 @@ And the incredible path that they went down to come to the ones that they did. I
 Yeah, it's much more instructive talking about the things that don't work. Oh,
 
 [00:15:26] Norm:  
-and I could go for more because you get those double page spreads with like here are eight versions of the character design. I want a full essay about each one and why they didn't go for that one.
+And I could go for more because you get those double page spreads with like here are eight versions of the character design. I want a full essay about each one and why they didn't go for that one.
 
 [00:15:36] Adam:  
 So speaking of that, I watched. I said to Kevin earlier that I watched Aliens the other night. I was so wired from my talk in Cleveland, I went back to my hotel room and I didn't sleep for another four hours. So I was like, I better watch Aliens, and I loved it. And then I was like, I want to watch a making of Aliens. So I found this video from 2004, the making of Aliens, and it's funny that now you go on the you. Take a video tour of the set of the Marvel Universe, and it's all rosy, and everyone's like, " This is great." But 2004, they were removed enough from the production of Aliens that everyone was really talking openly about what a shitty production it was for so many of the people on it. And it was sort of really refreshing to hear these people complain and say, " Oh yeah, no, I did the best work of my career." [unclear: ∅ / and] Man, what a nightmare! And they, every single one of them appreciates the final product and under like, this is a thing, and it's a real abiding thing. But holy hell, it was hard to get there. It's like reading the early issues of Cinefex when people were like, " Well, the art director didn't really know what he wanted, so he figured it out." They won't say that now, but back then you now you have to kind of read between the lines.
@@ -500,10 +500,10 @@ And I know you worked on. The Whole Earth Catalog, with Stewart and Wired. And I
 Yes, [unclear: ∅ / And] that is actually the subtitle for Cool Tools, which is a catalog of possibilities. And I think part of what you guys are doing here with Tested is opening up the possible, saying, " Look, you know, you don't know it, but you too, you could make a suit of armor. You can make something, you know, a new variety of materials that doesn't even exist now. You, 12-year-old girl out in the audience, that's something that you are capable of. [unclear: ∅ / Yeah]. Here are some tools that would allow you to do that. And the thing about tools, since we're talking about tools, is that even if you don't own it, knowing that it exists,
 
 [00:21:55] Norm:  
-its name, yeah,
+Its name, yeah,
 
 [00:21:56] Kevin:  
-it opens up this door of possibilities.
+It opens up this door of possibilities.
 
 [00:21:58] Adam:  
 It's Rumpelstiltskin.
@@ -518,7 +518,7 @@ You break the spell, and right, it adds this whole new in the same way that a sp
 Right,
 
 [00:22:09] Adam:  
-the tools are extensions of our ability to act.
+The tools are extensions of our ability to act.
 
 [00:22:12] Kevin:  
 Right, and if you know that it exists, that gives you new power.
@@ -545,7 +545,7 @@ And then a couple years after that, when I discovered Archie McPhee,
 Right,
 
 [00:22:57] Adam:  
-and just the. All of the possibilities.
+And just the. All of the possibilities.
 
 [00:22:58] Kevin:  
 So they'd have two foot Fresnel lens, and you think, what could I do
@@ -581,7 +581,7 @@ And they're beginning to learn that they basically they came to the American gur
 Amazing,
 
 [00:26:13] Norm:  
-and that's ethos, of course, that we'll see a lot of this weekend because
+And that's ethos, of course, that we'll see a lot of this weekend because
 
 [00:26:17] Adam:  
 Absolutely
@@ -599,7 +599,7 @@ Bay Area Maker Faire.
 Segue, good.
 
 [00:26:21] Adam:  
-very well done, Norm.
+Very well done, Norm.
 
 [00:26:22] Norm:  
 And you're going to be there.
@@ -704,7 +704,7 @@ Yeah, or maybe you could talk about it at Maker Faire.
 Yes,
 
 [00:31:03] Norm:  
-awesome. We'll have that probably on the site next week. The talk from Maker Faire.
+Awesome. We'll have that probably on the site next week. The talk from Maker Faire.
 
 [00:31:08] Adam:  
 Oh my gosh! Yes, yes, indeed, absolutely. Every year I really look forward to the conversations I get to have with makers at Maker Faire.
@@ -740,7 +740,7 @@ Yeah, there's one corner there.
 Yeah, yeah, Soft goods are -
 
 [00:32:00] Norm:  
-felting,
+Felting,
 
 [00:32:01] Kevin:  
 felting. Yeah, somehow I don't know. I don't see enough of that. I guess.
@@ -776,10 +776,10 @@ So, it's a film based on your time at Weta.
 Kind of. Yes. I guess we should probably explain it. Yeah, we spent a week there with the idea of making a short film that Adam conceived of
 
 [00:32:52] Adam:  
-that would highlight all the different physical. Departments at Weta Workshop: mold making and painting, and the filmmaking and prosthetics and
+That would highlight all the different physical. Departments at Weta Workshop: mold making and painting, and the filmmaking and prosthetics and
 
 [00:33:01] Norm:  
-creature design,
+Creature design,
 
 [00:33:02] Adam:  
 Gore effects, creature design, etc.
@@ -791,7 +791,7 @@ Right. It is having been there, it is a remarkable assemblage of the variety of 
 Yeah.
 
 [00:33:03] Kevin:  
-and you would not have expected that. At least I did not expect that. Just the depth of the talent and the history of all the stuff that they've made over time, and all the what's the word I want? All the new things. I mean, I was shown things that I did not have not seen anywhere else. I'm like, they look like materials that maybe came from outer space or something in terms of what they're made of. Like I couldn't identify it, and so I was like, I couldn't identify how it was made. What is that process? And so there was this sort of wondrous variety of ways of making things that were present in that workshop.
+And you would not have expected that. At least I did not expect that. Just the depth of the talent and the history of all the stuff that they've made over time, and all the what's the word I want? All the new things. I mean, I was shown things that I did not have not seen anywhere else. I'm like, they look like materials that maybe came from outer space or something in terms of what they're made of. Like I couldn't identify it, and so I was like, I couldn't identify how it was made. What is that process? And so there was this sort of wondrous variety of ways of making things that were present in that workshop.
 
 [00:33:52] Adam:  
 Well, and that mix between the old and the new,
@@ -800,7 +800,7 @@ Well, and that mix between the old and the new,
 Right.
 
 [00:33:52] Adam:  
-because Richard is Richard Taylor who runs Weta Workshop is Always looking for brand new technologies at the very cutting edge. Working with 3D printing companies, using their prototypes for stuff that might be useful to him to see what they can do, and yet they're also doing some of the oldest techniques for making there is. I had one laugh when they were saying, when the Hobbit was shot in 4K, and when movies are shot in 4K, it puts an extra burden on the makeup artists and the prop makers because there is so much more detail extant on the screen. Weta didn't have to make much of a pivot because they were already layering in all of that storytelling into every object they made. That was just built right into the ethos of the place.
+Because Richard is Richard Taylor who runs Weta Workshop is Always looking for brand new technologies at the very cutting edge. Working with 3D printing companies, using their prototypes for stuff that might be useful to him to see what they can do, and yet they're also doing some of the oldest techniques for making there is. I had one laugh when they were saying, when the Hobbit was shot in 4K, and when movies are shot in 4K, it puts an extra burden on the makeup artists and the prop makers because there is so much more detail extant on the screen. Weta didn't have to make much of a pivot because they were already layering in all of that storytelling into every object they made. That was just built right into the ethos of the place.
 
 [00:34:33] Kevin:  
 Well, look forward to the

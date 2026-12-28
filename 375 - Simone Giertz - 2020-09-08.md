@@ -83,7 +83,7 @@ No, and I think that's what the thing, like the perk of quarantine, is that I've
 Right.
 
 [00:04:09] Simone:  
-build like silly things, and now I actually want to make things that look nice and that function well.
+Build like silly things, and now I actually want to make things that look nice and that function well.
 
 [00:04:16] Adam:  
 And those are fundamentally different problems to solve. I mean, are you finding the extended time in the shop changes? Not, I mean, obviously problems can be easier to solve when you have more time to do it. But has there been any aspects of it other than time that have also changed your problem solving? Like, what things you're going to tackle?
@@ -182,7 +182,7 @@ Oh, God, pop artists, modern artists, all the time, right? That's yeah, they get
 I think yeah, just seeing the prototyping and seeing the product come together. From, I mean, I did the first Every Day Calendar as a project for Tested, right? And it was just something I did for myself, yeah. And it had 365 switches, which I tried to explore if it would work as a product. But the BOM cost is fucking ridiculous. Like it would be like a $1,000 product because you can't have mechanical switches. Or 365 of anything gets really, really expensive. So yeah, just seeing it come together and kind of developing the use case for it, I really like. I like crafting the message for it and like doing all the graphic design for it as well. I mean, I've always thought of myself as aesthetically challenged but I designed the front board or the front plate of the Every Day Calendar. And
 
 [00:16:40] Adam:  
-this beautiful thing. This made me so happy.
+This beautiful thing. This made me so happy.
 
 [00:16:43] Simone:  
 Yeah, and the packaging slip.
@@ -248,7 +248,7 @@ But we're also, I mean, timing-wise, I think the last time I saw you in person w
 I mean, that's one of the things I really enjoyed about quarantine because I was really squeamish about driving Truckla, because in part she's really recognizable, and it's like people know that I'm in the car, so if I drive like a dick, they'll know it was me which I try to avoid in general too. But yeah, I mean, I was I didn't really drive her. I mean, I was I wasn't really having - taking her around the city, but when I couldn't take shared rides anymore, then I was really forced to start driving her and kind of breaking that dam or that river. No, breaking that. What am I trying to say? Breaking that barrier,
 
 [00:23:46] Adam:  
-opening the floodgates.
+Opening the floodgates.
 
 [00:23:46] Simone:  
 Opening the floodgates. Yeah. So I've definitely I mean, she's been my daily driver, which is really fun. I mean, thoroughly impractical at points, but really fun. Yeah.
@@ -320,7 +320,7 @@ Well, it's materials, right? It's making. Yeah, again, every time I'm doing a sh
 Yeah, no, I'm really excited to set up the new shop, and like I want to bring in people to help, like make it as easy as possible to film. Like I wish that there was a way to just push one button and everything was rolling, and the lights, like everything was set up. Because then I mean, I -
 
 [00:27:00] Norm:  
-we talk about that all the time. Yeah, what the - what that would be like? There's no way. I mean there's
+We talk about that all the time. Yeah, what the - what that would be like? There's no way. I mean there's
 
 [00:27:05] Adam:  
 No way.
@@ -395,7 +395,7 @@ I'm super glad for that.
 Yeah, no, it was a really fun build, actually. I'm enjoying building things more than I think I ever have. Yeah,
 
 [00:30:14] Adam:  
-that's really awesome to hear. I'm really I'm so glad to hear that.
+That's really awesome to hear. I'm really I'm so glad to hear that.
 
 [00:30:17] Simone:  
 Yeah, it's.
@@ -437,7 +437,7 @@ Yeah.
 Yeah, but -
 
 [00:32:08] Norm:  
-oh, I want to be Jesse Jesse Pinkman from the end of Breaking Bad. In his head, he's just always doing in that perfect box. Yeah
+Oh, I want to be Jesse Jesse Pinkman from the end of Breaking Bad. In his head, he's just always doing in that perfect box. Yeah
 
 [00:32:17] Adam:  
 Do you have in your head some inkling of an idea about the next product you want to make? Is

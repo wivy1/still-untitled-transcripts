@@ -11,7 +11,7 @@ Welcome to Still Untitled, [unclear: the Adam’s Hard / the Adam’s Head / the
 I'm Adam,
 
 [00:00:03] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:04] Adam:  
 Hello, everybody. Back, back, back to the original trio.
@@ -47,7 +47,7 @@ So the Midwest.
 I was in Chicago this weekend. Every year, I've been lucky enough to be invited to a thing that's put on by some friends of ours, Zach from Inventables, and Fitz from Tock, formerly of Google, who I think everybody here knows. And we they do this thing called Ord Camp, and I went to Chicago in the middle of January. When you go in, they have a sign that says " [unclear: takes / It takes] a special kind of person to come to Chicago in January." Welcome, you badass. And
 
 [00:01:00] Adam:  
-the very first time I ever went to Chicago was in January.
+The very first time I ever went to Chicago was in January.
 
 [00:01:02] Will:  
 Yeah, it's a great time to go there.
@@ -119,7 +119,7 @@ No, the boats were made in Ketchikan.
 Okay,
 
 [00:02:57] Adam:  
-that was the second time we went. You know the one thing Ketchikan needs? A bridge. That’s where the
+That was the second time we went. You know the one thing Ketchikan needs? A bridge. That’s where the
 
 [00:03:05] Will:  
 Bridge to nowhere?
@@ -143,7 +143,7 @@ Dynamite fishing on a frozen lake.
 Oh yeah,
 
 [00:03:21] Adam:  
-losing the SUV into the lake.
+Losing the SUV into the lake.
 
 [00:03:21] Will:  
 Yeah.
@@ -161,19 +161,19 @@ But it was also like part of. We were there in early January, and there was some
 Wow.
 
 [00:03:38] Adam:  
-and like walking into the hotel, totally immune to that cold. It was incredible.
+And like walking into the hotel, totally immune to that cold. It was incredible.
 
 [00:03:59] Will:  
 So
 
 [00:04:00] Adam:  
-we're bundled. Oh yeah! Angry and these like girls are getting out in miniskirts and not even responding.
+We're bundled. Oh yeah! Angry and these like girls are getting out in miniskirts and not even responding.
 
 [00:04:08] Will:  
 Um,
 
 [00:04:08] Norm:  
-did you see that video on social media? Was it Greenland? The airport that's that runway that's basically on a strip of ice, and it's a POV video from the cockpit of the airplane. Oh boy! Adds approaching, and it's beautiful because it's like persistent golden hour at that time of year or something. But it's basically ice on water, and you see this landing strip and the lights lining it, and it's like science fiction. Wow! And it lands on
+Did you see that video on social media? Was it Greenland? The airport that's that runway that's basically on a strip of ice, and it's a POV video from the cockpit of the airplane. Oh boy! Adds approaching, and it's beautiful because it's like persistent golden hour at that time of year or something. But it's basically ice on water, and you see this landing strip and the lights lining it, and it's like science fiction. Wow! And it lands on
 
 [00:04:33] Adam:  
 amazing. You just you kind of you don't stop. You just skid until you are no longer skidding.
@@ -188,7 +188,7 @@ Fantasy camp.
 There were board games and like unreleased board games and old classic stuff. Like there was a
 
 [00:05:33] Adam:  
-so much
+So much
 
 [00:05:33] Will:  
 Lego Millennium Falcon that was just set up there that people would kind of sit down and figure out. Like Norm and I have done this a bunch with these big projects. It's hard to divvy that stuff up. Yeah, and the people there would just kind of sit down and spontaneously figure out. Okay, you do this part, I'll do this part. You find some pieces, I'll do some pieces. Yeah, yada yada. A lot of like novel foods to taste. One of a local beekeeper always brings honey that she's collected from all around and all around town, so you can tell like, oh, this is where the lingonberries are, and this is where the grass, this is where the clover is, and all this stuff.
@@ -218,7 +218,7 @@ The love of a child
 got it covered. Yeah, the love of a human being. A cognitive neuroscientist taught me how to get dizzy in a new way. Yeah, so
 
 [00:06:45] Norm:  
-is this something you can share?
+Is this something you can share?
 
 [00:06:46] Unknown speaker (Adam then Will or Adam):  
 [unclear: Like I can share body hack / It’s like active body hacking / I can share this].
@@ -269,7 +269,7 @@ well, and so we were talking because we were talking about VR stuff for obvious 
 right,
 
 [00:08:05] Will:  
-and then spin in the office chair and stop suddenly, and like you have no sense of forward and backwards. Like, do don't do this if you don't have somebody there to catch you when you get up out of the chair
+And then spin in the office chair and stop suddenly, and like you have no sense of forward and backwards. Like, do don't do this if you don't have somebody there to catch you when you get up out of the chair
 
 [00:08:05] Adam:  
 You’re gonna fall down.
@@ -284,7 +284,7 @@ Does it matter how far?
 I’m getting a little ill just thinking about this,
 
 [00:08:48] Norm:  
-like off the chair, you are leaning.
+Like off the chair, you are leaning.
 
 [00:08:50] Will:  
 So I asked that, and she said no. She said all you are doing is getting this, getting the liquid sloshing out up on the sides, and then stopping suddenly,
@@ -311,7 +311,7 @@ The smaller rooms,
 Yeah,
 
 [00:10:14] Will:  
-but it kind of self organizes. It's really a neat process. And as opposed to a normal conference, it goes from like nine o'clock in the morning until five o'clock, and then you go home and go to a bar or something, Yeah, hang out with people that you met that day. This one starts at like 10 and goes until six o'clock in the morning. Sometimes,
+But it kind of self organizes. It's really a neat process. And as opposed to a normal conference, it goes from like nine o'clock in the morning until five o'clock, and then you go home and go to a bar or something, Yeah, hang out with people that you met that day. This one starts at like 10 and goes until six o'clock in the morning. Sometimes,
 
 [00:10:31] Adam:  
 oh wow!
@@ -371,7 +371,7 @@ It’s not necessarily, I’m not
 like
 
 [00:12:53] Adam:  
-that's an extension of someone could be taking more advantage of this opportunity than what I can do with it.
+That's an extension of someone could be taking more advantage of this opportunity than what I can do with it.
 
 [00:12:59] Norm:  
 Yes.
@@ -446,7 +446,7 @@ So I went to the very first one, and I immediately made a couple of friends in l
 Yeah,
 
 [00:14:30] Will:  
-it's like, well, I've really boned this up, haven't I?
+It's like, well, I've really boned this up, haven't I?
 
 [00:14:51] Norm:  
 Post- event FOMO.
@@ -488,7 +488,7 @@ Yeah, of course.
 And that's just in my bones about the way that I tell stories, but yes,
 
 [00:16:47] Will:  
-there is an opportunity to kind of do something different too [unclear: ∅ / right]?
+There is an opportunity to kind of do something different too [unclear: ∅ / right]?
 
 [00:16:50] Adam:  
 Well, not [unclear: an opportunity / an oppor]. It’s, I think of it as less an opportunity than a requirement,
@@ -512,7 +512,7 @@ This reminds Did you read that io nine interview with one of the editors of Blac
 I did,
 
 [00:17:48] Norm:  
-and Captain Marvel. Berman is her name.
+And Captain Marvel. Berman is her name.
 
 [00:17:55] Adam:  
 Yes,
@@ -533,10 +533,10 @@ And that's Martin Scorsese is has been very vocal in his career that editing is 
 Well, it's like you have a found footage film. Like you find the editor walks into a room. There's a bunch of footage, and they have to figure out how to glue it all together. Right,
 
 [00:19:02] Norm:  
-but it's not just about reviewing takes and picking out the best take from your perspective as an editor, but also what she says she reviews like the minutes before takes begin and the minutes after just to feel the energy on set and what's said between the actors, between the directors and the crew, just so that's how she absorbs. The tone,
+But it's not just about reviewing takes and picking out the best take from your perspective as an editor, but also what she says she reviews like the minutes before takes begin and the minutes after just to feel the energy on set and what's said between the actors, between the directors and the crew, just so that's how she absorbs. The tone,
 
 [00:19:22] Adam:  
-and if you're curious about this process at all, I strongly recommend you try filming something on your phone, a few shots that you lay out. Okay, I need this, this, this, this, and then try cutting them together in iMovie. Just incredibly simple, and it'll give you this gargantuan amount of respect for editors because the amount of finesse you can have in the pacing of a story just by choosing between one frame and the next frame for cutting, and the way a set of cuts pace together, and when you take a series of shots and you find a way to cut them together that you don't notice the cuts are happening, but you're just experiencing a story. Holy cow! That is it's magic
+And if you're curious about this process at all, I strongly recommend you try filming something on your phone, a few shots that you lay out. Okay, I need this, this, this, this, and then try cutting them together in iMovie. Just incredibly simple, and it'll give you this gargantuan amount of respect for editors because the amount of finesse you can have in the pacing of a story just by choosing between one frame and the next frame for cutting, and the way a set of cuts pace together, and when you take a series of shots and you find a way to cut them together that you don't notice the cuts are happening, but you're just experiencing a story. Holy cow! That is it's magic
 
 [00:20:07] Will:  
 Yeah,
@@ -596,7 +596,7 @@ And that's a again, that's a really good director because, you don't want to say
 Is that when they were doing like the dotted lines [unclear: ∅ / and stuff]? Uh huh. It was so good to
 
 [00:23:13] Adam:  
-layer in all that super graphics, and it added so much dimensionality. That stuff is expensive. Yeah, it's hard to do. It's hard to find people that can do it well. There's animation. There's graphics. All this stuff around it. But when you really get to spend time layering that in, you just make better stories.
+Layer in all that super graphics, and it added so much dimensionality. That stuff is expensive. Yeah, it's hard to do. It's hard to find people that can do it well. There's animation. There's graphics. All this stuff around it. But when you really get to spend time layering that in, you just make better stories.
 
 [00:23:31] Norm:  
 It's one of the reasons that like shows like No Reservations when Bourdain was doing was so good because they took that very seriously and every episode was like edited and shot differently and they experimented with the formats.
@@ -620,7 +620,7 @@ No, watch them in another language with subtitles.
 Oh,
 
 [00:24:56] Adam:  
-because terrible dialogue is not so bad when you're reading it.
+Because terrible dialogue is not so bad when you're reading it.
 
 [00:24:59] Will:  
 Oh, that's interesting.
@@ -650,10 +650,10 @@ No, the dialogue's still terrible. It's just less terrible when you can kind of 
 I wish it was like a localization where like they
 
 [00:25:35] Will:  
-translated it back
+Translated it back
 
 [00:25:36] Norm:  
-and translated it back.
+And translated it back.
 
 [00:25:37] Adam:  
 Oh,
@@ -734,7 +734,7 @@ But there's a big difference between that and making something that just evokes 
 Yes.
 
 [00:27:28] Will:  
-and your shot choices and stuff like that. It's incredible.
+And your shot choices and stuff like that. It's incredible.
 
 [00:27:31] Adam:  
 It really is.
@@ -833,7 +833,7 @@ Yeah,
 Right. You take in something that's so other; it changes your whole perspective on that landscape. In the mood for love made it clear to me that I know nothing about color in film. It is a mind blowing. Dive into the power of color as a as an emotional driver of the plot, like a Stanley Donen film. It's so incredible. And he, Wong Kar Wai, used the same DP for a lot of films. An Australian man whose name escapes me right off the top of my head. But in the mood for love,
 
 [00:30:47] Norm:  
-he did a Hero as well.
+He did a Hero as well.
 
 [00:30:49] Adam:  
 What’s that?
@@ -857,7 +857,7 @@ Yeah, I guess that makes watching films in foreign cinema and having that sense 
 Right, right,
 
 [00:31:01] Norm:  
-you're being evoked in the back in the corner of your eye.
+You're being evoked in the back in the corner of your eye.
 
 [00:31:12] Adam:  
 Having your nohito and yeah, yeah, yeah.
@@ -872,7 +872,7 @@ I watched Vertigo recently. It was on TV with my housemates who had not seen it 
 I haven’t seen it in years.
 
 [00:31:28] Norm:  
-and it was like near the end of the film. I was like I don’t get this film, and so I jumped up out of my couch, and I had the remote. And you know how on like DVR, you can on like YouTube TV or something, you can scroll back and forth, and you see like on Netflix, and you see the small thumbnail.
+And it was like near the end of the film. I was like I don’t get this film, and so I jumped up out of my couch, and I had the remote. And you know how on like DVR, you can on like YouTube TV or something, you can scroll back and forth, and you see like on Netflix, and you see the small thumbnail.
 
 [00:31:41] Adam:  
 Yeah.
@@ -911,7 +911,7 @@ I had the exact opposite experience. I watched Star Trek Discovery on the plane,
 Yeah,
 
 [00:32:33] Will:  
-and I hadn't watched Star Trek Discovery yet.
+And I hadn't watched Star Trek Discovery yet.
 
 [00:32:35] Norm:  
 The TV show?
@@ -941,16 +941,16 @@ There's 15.
 Okay,
 
 [00:32:59] Will:  
-and there's two new ones now. It is an interesting premise with some really. I have some real problems with the early character development. They introduce characters solely for you to hate, and then redeem them over the next like two episodes of each after the introduction of the character. And it doesn't, unlike every other Trek, which starts out with, " Hey, here's a crew that is a unified, cohesive team." This one starts, and this is maybe a spoiler, but it happens in the first like 30 minutes with a mutiny, which doesn't seem very Roddenberry-esque. [unclear: Plot wise,]
+And there's two new ones now. It is an interesting premise with some really. I have some real problems with the early character development. They introduce characters solely for you to hate, and then redeem them over the next like two episodes of each after the introduction of the character. And it doesn't, unlike every other Trek, which starts out with, " Hey, here's a crew that is a unified, cohesive team." This one starts, and this is maybe a spoiler, but it happens in the first like 30 minutes with a mutiny, which doesn't seem very Roddenberry-esque. [unclear: Plot wise,]
 
 [00:33:31] Norm:  
-it’s not
+It’s not
 
 [00:33:31] Unknown speaker (Norm or Adam):  
 no,
 
 [00:33:32] Will:  
-not great. It's not good.
+Not great. It's not good.
 
 [00:33:32] Norm:  
 Not great.
@@ -968,7 +968,7 @@ yeah, Run Silent, Run Deep. A little more tense, a little bit less. Let's send t
 Wow,
 
 [00:33:53] Will:  
-it's it and gets kind of intense, and then deals with some philosophical stuff that isn't entirely vapid.
+It's it and gets kind of intense, and then deals with some philosophical stuff that isn't entirely vapid.
 
 [00:34:09] Adam:  
 Speaking of submarine movies, the star of one of the great ones, Crimson Tide.
@@ -986,7 +986,7 @@ Wow.
 Yeah. No, I know. Gene Hackman is a national treasure.
 
 [00:34:26] Will:  
-the French Connection [unclear: ∅ / and you know]
+The French Connection [unclear: ∅ / and you know]
 
 [00:34:27] Adam:  
 I’m a huge Gene Hackman is like we've talked about this before, but there are actors that whenever they're in a movie, you know that that movie is going to be better. And there are people like Aaron Eckhart, Don Cheadle, Gene Hackman. You put them in any movie, any role, and they're going to do something interesting with it. William Fichtner is another.
@@ -1058,13 +1058,13 @@ But Gene Hackman also comes out of that 1970s. I feel like he's a direct result 
 [unclear: in these / Yeah, the uglies].
 
 [00:36:16] Adam:  
-big roles because they were great actors, but they weren't just they weren't pretty.
+Big roles because they were great actors, but they weren't just they weren't pretty.
 
 [00:36:20] Will:  
 Yeah,
 
 [00:36:21] Adam:  
-and Hackman comes out of I think that that early indie film shift in the way we made movies.
+And Hackman comes out of I think that that early indie film shift in the way we made movies.
 
 [00:36:28] Will:  
 So they thought Hackman wasn't an attractive man.
@@ -1085,7 +1085,7 @@ Yeah, I mean, I guess if you have Cary Grant over here, then Gene Hackman is a l
 Yeah, he's a he's kind of a troll. Yeah. Standing next to Cary Grant or Robert Redford,
 
 [00:36:45] Norm:  
-and they are both together in the maybe not classic film " Runaway Jury" with John Cusack.
+And they are both together in the maybe not classic film " Runaway Jury" with John Cusack.
 
 [00:36:45] Adam:  
 Wow.
@@ -1121,7 +1121,7 @@ It is not bookended by Thor's. There's a Time to Kill, which is the one that got
 Sam Jackson, Matthew McConaughey, Sandra Bullock, terrific movie,
 
 [00:37:43] Will:  
-exceptional movie. And then the last one is Pelican Brief.
+Exceptional movie. And then the last one is Pelican Brief.
 
 [00:37:45] Adam:  
 Pelican Brief, phenomenal.
@@ -1130,7 +1130,7 @@ Pelican Brief, phenomenal.
 With Julia Roberts,
 
 [00:37:48] Adam:  
-wonderful movie with Denzel Washington and Julia Roberts and Sam Shepard. I believe plays the professor that dies in the beginning. Spoilers.
+Wonderful movie with Denzel Washington and Julia Roberts and Sam Shepard. I believe plays the professor that dies in the beginning. Spoilers.
 
 [00:37:57] Will:  
 Yeah, those are the only three. John Grisham books worth reading.
@@ -1175,7 +1175,7 @@ Really?
 Yeah. About that,
 
 [00:38:27] Will:  
-who knew?
+Who knew?
 
 [00:38:27] Adam:  
 Back when I worked for Jamie, I've got a piece of one of them over there underneath.
@@ -1223,7 +1223,7 @@ Yeah.
 Make sure you have a spotter. Maybe don’t do it
 
 [00:39:41] Adam:  
-while you're driving. I'm just gonna go out there and say that.
+While you're driving. I'm just gonna go out there and say that.
 
 [00:39:43] Will:  
 Good advice.
@@ -1238,7 +1238,7 @@ Maybe if you're someplace it's really cold, you don't have to go out of the hous
 Right
 
 [00:40:11] Will:  
-when you rode in the car last time?
+When you rode in the car last time?
 
 [00:40:12] Adam:  
 Yep, yep.
@@ -1268,7 +1268,7 @@ If you've been watching the video, you'll notice that I am wearing the new teste
 It’s very good,
 
 [00:40:45] Norm:  
-but it was designed by one of you out there, [unclear: listener of this podcast or watcher of viewers / listening to this podcast or review, watch or review, or / I listen to this podcast or watch a review or] Karen, who goes by those nerdy design sketches. She does amazing sketch art, and we worked with her to design this. It's available for the next two weeks on Cotton Bureau, or you can find a link below.
+But it was designed by one of you out there, [unclear: listener of this podcast or watcher of viewers / listening to this podcast or review, watch or review, or / I listen to this podcast or watch a review or] Karen, who goes by those nerdy design sketches. She does amazing sketch art, and we worked with her to design this. It's available for the next two weeks on Cotton Bureau, or you can find a link below.
 
 [00:41:02] Will:  
 And as always with Cotton Bureau, it's print to order, so they'll do all the orders at the end of two weeks, they'll close them, they'll print them, so it'll be like a month probably before you, at least more than two weeks before you start seeing T-shirts.

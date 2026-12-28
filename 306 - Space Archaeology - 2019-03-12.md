@@ -128,7 +128,7 @@ Are there like satellite based spectrographs, or are you just looking?
 [unclear: so so? / So so / so?] There are hundreds of different satellites, of course, that are observing the Earth, and every satellite is taking a different kind of picture. So some satellites are purely visual, which is great. Think of like a Google Earth image; it's a visual color image. You can zoom in and zoom out, but a lot of satellites take pictures in different parts of the light spectrum, so the near, middle, far infrared, or thermal infrared, and there are even hyperspectral cameras that we can use. You attach them to airplanes, and instead of getting say four, eight, 12, 15 bands within the light spectrum, you can get hundreds of bands. Oh wow! So geologists can use that data to say, right I want this particular. I'm looking for this particular kind of stone in the middle of nowhere because that could help me with prospecting for say oil, and you can get the exact Spectral signature of the type of geology
 
 [00:09:18] Will:  
-or you can see that somebody brought stone from one place to another,
+Or you can see that somebody brought stone from one place to another,
 
 [00:09:20] Unknown speaker:  
 right?
@@ -203,7 +203,7 @@ Ancient aliens guy.
 No, no.
 
 [00:16:34] Adam:  
-on Halloween.
+On Halloween.
 
 [00:16:35] Sarah:  
 No, I think if you say his name three times, you'll get sucked into the Stargate.
@@ -248,7 +248,7 @@ Yeah, yeah, the goo from the bottom of the thing
 When you say the code in the book and it unlocks for you,
 
 [00:18:57] Will:  
-the biochemist always tests everything, tastes everything. So I assume that the archaeologists are the same way.
+The biochemist always tests everything, tastes everything. So I assume that the archaeologists are the same way.
 
 [00:19:01] Sarah:  
 Yeah, we lick.
@@ -323,7 +323,7 @@ Wow. Wow. Not not even not even National Treasure. I couldn't say it with a stra
 I was going to ask about the mummy, Adam. So you know
 
 [00:22:50] Adam:  
-when I visited the archives where the Declaration of Independence sits,
+When I visited the archives where the Declaration of Independence sits,
 
 [00:22:56] Will:  
 Get out the black light?
@@ -386,7 +386,7 @@ So. But yeah, tombs that have been excavated can just smell very heavy. Like I, 
 Essence of tomb.
 
 [00:24:21] Will:  
-wet basement, and dust.
+Wet basement, and dust.
 
 [00:24:23] Adam:  
 [unclear: And then right there / And I’m right there], there's never any snakes.
@@ -422,7 +422,7 @@ So we had to be really, really careful. And because the tents where we were work
 So you mentioned
 
 [00:25:18] Adam:  
-face syringes they have.
+Face syringes they have.
 
 [00:25:20] Unknown speaker:  
 Oh yeah. Yeah.
@@ -581,10 +581,10 @@ Well, it's funny because that to me it took me a while to get there, but when we
 Yeah, and it's
 
 [00:34:01] Norm:  
-funny,
+Funny,
 
 [00:34:01] Will:  
-and it's funny.
+And it's funny.
 
 [00:34:02] Norm:  
 That's all I want to say.
@@ -608,7 +608,7 @@ The mohawk suit was fabulous, and I loved. Oh my god, Annette Bening! Annette Be
 Yes,
 
 [00:34:46] Adam:  
-from Guardians. I didn't realize I was bracketing Ronan in the MCU by watching Guardians last night.
+From Guardians. I didn't realize I was bracketing Ronan in the MCU by watching Guardians last night.
 
 [00:34:53] Will:  
 Well, we started the movie, and I was like, because it starts with " Hey, Kree homeworld," yada yada. I was like, hold on, wait a second. These are the bad people from Fantastic Four. I know Kree, and then it becomes clear as the movie progresses. But yeah,
@@ -620,13 +620,13 @@ I don't want to say anything more.
 Yeah, no
 
 [00:35:10] Norm:  
-because they’re. We’ll go into spoilers.
+Because they’re. We’ll go into spoilers.
 
 [00:35:12] Adam:  
 We will go into spoilers. Okay, so we'll park this right now. But Captain Marvel is terrific, and I
 
 [00:35:19] Will:  
-probably it'll be a couple of weeks. Before we revisit with a spoiler cast, I want to watch it again before we do a spoiler cast.
+Probably it'll be a couple of weeks. Before we revisit with a spoiler cast, I want to watch it again before we do a spoiler cast.
 
 [00:35:24] Adam:  
 You and me both.
@@ -638,7 +638,7 @@ I also want to give a recommendation to the Apollo 11 documentary. I was able to
 Audio and film?
 
 [00:35:44] Norm:  
-audio and film from the past.
+Audio and film from the past.
 
 [00:35:46] Adam:  
 How long is it?
@@ -656,7 +656,7 @@ Yes, I was gonna say it is. you told me probably my daughter, who's six, is mayb
 because there is some slow parts. Like they draw out the how, like how they try to build up the tension, and they do convey the tension of landing in the Sea of Tranquility way more even than First Man did. The First Man had the in the moment, but they do it in an intellectual level. From
 
 [00:36:23] Adam:  
-so they laid the groundwork for how complicated and how wow.
+So they laid the groundwork for how complicated and how wow.
 
 [00:36:26] Norm:  
 And all that is really appreciated.
@@ -665,7 +665,7 @@ And all that is really appreciated.
 First Man doesn’t get into the like they had three seconds left when they finally when he finally finally touched down in the hole
 
 [00:36:31] Norm:  
-both that and also the return home yeah so the only thing I'll say it is it starts off like three hours before launch as they're suiting up and is a linear story with some parts sped up to when they return
+Both that and also the return home yeah so the only thing I'll say it is it starts off like three hours before launch as they're suiting up and is a linear story with some parts sped up to when they return
 
 [00:36:46] Will:  
 Oh and is it in like both in cockpit you know in the capsule and in mission control, the whole thing?
@@ -683,10 +683,10 @@ Did you see it in IMAX
 Yeah it's worth it
 
 [00:37:04] Adam:  
-at the Metreon
+At the Metreon
 
 [00:37:05] Norm:  
-when I was in LA
+When I was in LA
 
 [00:37:06] Adam:  
 Oh, okay.
@@ -728,7 +728,7 @@ Fascinating.
 Yeah, like all of their thumbnail images and stuff are
 
 [00:38:02] Adam:  
-are that guy
+Are that guy
 
 [00:38:02] Will:  
 that guy in the spacesuit, and it's just it like it's a really it's like I thought I was blown away by it. I thought it was really lovely.
@@ -749,7 +749,7 @@ Oh
 I felt what I felt like was scenery chewing. I, if you told me the second episode -
 
 [00:38:23] Will:  
-it earns the whole thing. Okay, I think it sticks the landing better than any any comic book. Thing I've seen in a long time
+It earns the whole thing. Okay, I think it sticks the landing better than any any comic book. Thing I've seen in a long time
 
 [00:38:29] Adam:  
 Then, totally willing to go back in.

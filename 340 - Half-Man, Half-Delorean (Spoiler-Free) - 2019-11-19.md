@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:02] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:03] Adam:  
 Well, good morning, everybody.
@@ -32,7 +32,7 @@ Localized trips in L.A. are my favorite because you never have to embrace. The f
 Yeah,
 
 [00:00:58] Norm:  
-and you never feel like it's the sprawl of it never gets to you. The anxiety of it all,
+And you never feel like it's the sprawl of it never gets to you. The anxiety of it all,
 
 [00:01:02] Adam:  
 Yeah,
@@ -47,7 +47,7 @@ I also had this little moment where, you know, the invitation said starts at fiv
 Yeah,
 
 [00:01:14] Adam:  
-really. Because they started really at exactly five p.m.
+Really. Because they started really at exactly five p.m.
 
 [00:01:18] Norm:  
 Okay,
@@ -62,7 +62,7 @@ Yeah, you bring it, you brought your WASP business.
 I did,
 
 [00:01:26] Will:  
-and so that's an on-time event.
+And so that's an on-time event.
 
 [00:01:28] Adam:  
 So it's already happening. I sneak in from the back, and I'm like feeling kind of crappy because I'm late. Luckily, a whole bunch of people showed up after me. But as I'm sitting down, I look all the way across the temple, and there's Wil and Anne Wheaton looking over and giving me a little bit of a wave. And I was like, Oh, I don't feel so bad. There's my friends. So yeah, and I caught up on some TV.
@@ -74,10 +74,10 @@ Nice. Well, we're going to talk about some of that TV today. It's. I don't think
 The Mandalorian,
 
 [00:02:07] Norm:  
-half man,
+Half man,
 
 [00:02:08] Will:  
-half Delorean. Yeah.
+Half Delorean. Yeah.
 
 [00:02:10] Norm:  
 The Mandalorian.
@@ -89,7 +89,7 @@ I haven't heard that joke.
 Yeah, it's going to be. But
 
 [00:02:14] Adam:  
-the other joke on Twitter was how many of you have dated a Mandalorian only to discover that he was a boy Delorean?
+The other joke on Twitter was how many of you have dated a Mandalorian only to discover that he was a boy Delorean?
 
 [00:02:21] Norm:  
 Oh, nice, nice. Well, you needed the bat mitzvah Delorean.
@@ -185,10 +185,10 @@ I've gone out in the backyard and it's awesome because you have a ton of space.
 Yeah,
 
 [00:03:45] Will:  
-and yeah,
+And yeah,
 
 [00:03:46] Adam:  
-we could do it. We could do a party where we there's a zone set up.
+We could do it. We could do a party where we there's a zone set up.
 
 [00:03:52] Norm:  
 That's right, the VR zone.
@@ -254,10 +254,10 @@ Yeah,
 Yeah. I also end up doing a lot of like rotating the whole top half of my body on a kind of a regular basis, so that you have it. They have a chance to aim and then miss me as I am. Yeah, exactly. Well,
 
 [00:05:44] Norm:  
-you're nailing it,
+You're nailing it,
 
 [00:05:45] Will:  
-straight neo business.
+Straight neo business.
 
 [00:05:46] Adam:  
 I'm finding the game to be really, really delightful. Um, yeah, I just I can't get enough of it.
@@ -278,7 +278,7 @@ Now, two things before we get to Mandalorian. Yeah. One, I heard you both saw at
 Yes, the Lady Trieu with the Vietnamese actress
 
 [00:06:35] Norm:  
-from Downsizing
+From Downsizing
 
 [00:06:37] Adam:  
 Trillionaire. Yeah, yeah, she's amazing.
@@ -314,7 +314,7 @@ Well, I so I went back and listened to the podcast with him and Craig Mazin that
 Fascinating,
 
 [00:08:13] Will:  
-because like
+Because like
 
 [00:08:13] Adam:  
 Because Moore wasn't ever going to talk about it.
@@ -332,7 +332,7 @@ I mean, well, the supplemental stuff that's at the end of the comics,
 Sure,
 
 [00:08:20] Will:  
-like is his way of providing that. I think you know the fake biography and the pirate story, all that.
+Like is his way of providing that. I think you know the fake biography and the pirate story, all that.
 
 [00:08:28] Norm:  
 But Damon Lindelof very clearly says there was a time when he was watching the news and watching what's happening in Charlottesville,
@@ -341,7 +341,7 @@ But Damon Lindelof very clearly says there was a time when he was watching the n
 Yeah.
 
 [00:08:33] Norm:  
-and also reading Ta-Nehisi Coates Between the World and Me, and those were direct inspirations
+And also reading Ta-Nehisi Coates Between the World and Me, and those were direct inspirations
 
 [00:08:39] Will:  
 Wow.
@@ -368,7 +368,7 @@ Comes back to it.
 Nice,
 
 [00:09:02] Will:  
-but yeah, it's a it is. So I never really got into Lost. I watched most of the first season and kind of was like, I don't think they know where they're going with this. Turns out.
+But yeah, it's a it is. So I never really got into Lost. I watched most of the first season and kind of was like, I don't think they know where they're going with this. Turns out.
 
 [00:09:13] Norm:  
 This is very clear.
@@ -380,7 +380,7 @@ Maybe they didn’t. Yeah. I bounced off of leftovers in the first season just b
 You should.
 
 [00:09:24] Will:  
-now.
+Now.
 
 [00:09:25] Norm:  
 Yeah,
@@ -431,7 +431,7 @@ I here's my reason for having high hopes. They shot those two sequels together,
 Yeah.
 
 [00:10:57] Adam:  
-which is, in general, in film history, not a high percentage. I think Lord of the Rings got it right, but I think Back to the Future was a eh, and this one was Matrix was definitely eh.
+Which is, in general, in film history, not a high percentage. I think Lord of the Rings got it right, but I think Back to the Future was a eh, and this one was Matrix was definitely eh.
 
 [00:11:09] Will:  
 Yeah.
@@ -485,10 +485,10 @@ I noticed that.
 Oh yeah, they're really
 
 [00:12:22] Adam:  
-well. Bezos, she's effectively Bezos,
+Well. Bezos, she's effectively Bezos,
 
 [00:12:25] Norm:  
-essentially.
+Essentially.
 
 [00:12:25] Adam:  
 Yeah,
@@ -497,7 +497,7 @@ Yeah,
 Yeah. It's just there's so much there like it's just I can watch each episode multiple times and find new things every single time. Yeah. Anyway,
 
 [00:12:36] Adam:  
-so awesome. Okay. And then moving on from there to Disney Plus's new show,
+So awesome. Okay. And then moving on from there to Disney Plus's new show,
 
 [00:14:33] Norm:  
 Yes,
@@ -509,7 +509,7 @@ Lone Wolf and Cub. I mean, The Mandalorian.
 Yes. What's a
 
 [00:14:38] Will:  
-hold on? What's Lone Wolf and Cub?
+Hold on? What's Lone Wolf and Cub?
 
 [00:14:39] Norm:  
 Let's talk about this first.
@@ -533,7 +533,7 @@ But the first thing you need to know is that it's really clear that this series 
 Hidden Fortress.
 
 [00:15:18] Adam:  
-including yeah, Hidden Fortress is spectacular and clearly one of the main influences. There are also ancillary characters in Kurosawa's films that C-3PO and R2D2 are absolutely mirroring. And Favreau, who created Mandalorian, has seems to have taken the same direction. So Lone Wolf and Cub is this, I think, 14 movie series in Japan.
+Including yeah, Hidden Fortress is spectacular and clearly one of the main influences. There are also ancillary characters in Kurosawa's films that C-3PO and R2D2 are absolutely mirroring. And Favreau, who created Mandalorian, has seems to have taken the same direction. So Lone Wolf and Cub is this, I think, 14 movie series in Japan.
 
 [00:15:39] Will:  
 Good God!
@@ -560,7 +560,7 @@ I've got to go find these. I've never seen these before.
 They are wonderful.
 
 [00:16:35] Will:  
-and if they're Criterion, then they'll be on the service, I guess.
+And if they're Criterion, then they'll be on the service, I guess.
 
 [00:16:38] Adam:  
 Yes. Okay. And they're terrific. They're wonderful. They're much loved deep series with a long history.
@@ -587,7 +587,7 @@ So. So the thing that struck me about Mandalorian, watching it, having never see
 Yep,
 
 [00:18:11] Will:  
-like a Sergio Leone.
+Like a Sergio Leone.
 
 [00:18:12] Adam:  
 Not only pace, but shot.
@@ -626,7 +626,7 @@ Right? Like unbelievable amount of characterization for not showing a lot of you
 It's all lip acting. There,
 
 [00:19:23] Adam:  
-even it's really impressive that the helmet, which is clearly a super important character in the film, is a impressive and beautiful piece of design and character. And Pedro Pascal brings a tremendous amount of character to this role, given that you at least until this is one you don't see his face. He's hidden in the mask.
+Even it's really impressive that the helmet, which is clearly a super important character in the film, is a impressive and beautiful piece of design and character. And Pedro Pascal brings a tremendous amount of character to this role, given that you at least until this is one you don't see his face. He's hidden in the mask.
 
 [00:19:49] Will:  
 We moved from the man with no name to the man with no face,
@@ -650,7 +650,7 @@ Yeah, turns out they're stored in a VHS.
 Yeah, but the point is, you don't like instead of when you have those stories where the holes are where you're filling in holes, there's not as much the stakes aren't as high. And on this the one thing that I loved about the first episode is the stakes feel incredibly high. Like you know exactly where he is. You
 
 [00:20:44] Adam:  
-and it's about five years post Jedi. Am I correct?
+And it's about five years post Jedi. Am I correct?
 
 [00:20:47] Norm:  
 I don't know the exact time of yeah, post Jedi.
@@ -659,7 +659,7 @@ I don't know the exact time of yeah, post Jedi.
 I think I read that it was Battle of Yavin plus nine, and Jedi is Battle of Yavin plus four, and so this is about four five years after Jedi
 
 [00:20:57] Will:  
-versus the Star Wars video game that came out last week, which is five years after Revenge of the Sith.
+Versus the Star Wars video game that came out last week, which is five years after Revenge of the Sith.
 
 [00:21:04] Norm:  
 Oh wow! Between three and four.
@@ -740,13 +740,13 @@ Well, and even more than that, I noticed that Favreau's co-creator directed the 
 Yeah, Filoni.
 
 [00:22:48] Adam:  
-and wrote the first episode, and Favreau wrote the second episode.
+And wrote the first episode, and Favreau wrote the second episode.
 
 [00:22:50] Norm:  
 Yes,
 
 [00:22:51] Adam:  
-so clearly they're handing off.
+So clearly they're handing off.
 
 [00:22:53] Norm:  
 Yes.
@@ -863,7 +863,7 @@ Star Wars has a smoking warning in it. There's depictions of drug use in Episode
 This is rated G
 
 [00:25:29] Norm:  
-because in the cantina. Yeah.
+Because in the cantina. Yeah.
 
 [00:25:31] Will:  
 Oh
@@ -905,7 +905,7 @@ Yeah.
 Points for Will, so there's a lot of backlash. All every episode Simpson, I think Disney has come out to say that starting next year they're going to reformat the Simpsons, the four by three, and not 16 by nine, because right now it's as it is broadcast on cable, which is scaled up to HD, but you lose the top and the bottom, and you lose many jokes. Oh,
 
 [00:26:26] Will:  
-the famous example is the
+The famous example is the
 
 [00:26:29] Norm:  
 Duff beer.

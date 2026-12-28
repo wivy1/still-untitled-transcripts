@@ -65,7 +65,7 @@ I was so I was just reading yesterday about the probable condition of Elon Musk'
 Oh wow
 
 [00:02:46] Adam:  
-and then in a few years it'll just be an aluminum frame
+And then in a few years it'll just be an aluminum frame
 
 [00:02:48] Mary Roach:  
 I would love to see that I just man I would love to see like when he first let it go I guess there are images of that although.
@@ -83,10 +83,10 @@ But Mary, you like all of us have survived the last nine months or so in lockdow
 For me, the timing was. I don't mean to say anything positive about COVID, but the timing was okay because I wasn't researching, I wasn't traveling, researching. I wasn't in that phase because that would have completely derailed me for a year. I would have been able. I would have been just hamstrung. So I was at the end of a project. I was finishing writing. I was going over edits. I was doing all that crap. Finished that, and then had a couple. I did a adaptation of a Packing for Mars for middle grades, so that
 
 [00:04:01] Adam:  
-oh neat
+Oh neat
 
 [00:04:02] Mary Roach:  
-that could all be done at home. It's basically just take 80,000 words, turn it into 20,000 words, and rewrite every single one of those 20,000 words. I was like, hey, no problem. We'll just jettison some chapters, throw it together. Well, no, no, no more work than you'd think, but fun. So I had and then I yeah had. I'm doing an update. Stiff. It's been 20 years since Stiff came out.
+That could all be done at home. It's basically just take 80,000 words, turn it into 20,000 words, and rewrite every single one of those 20,000 words. I was like, hey, no problem. We'll just jettison some chapters, throw it together. Well, no, no, no more work than you'd think, but fun. So I had and then I yeah had. I'm doing an update. Stiff. It's been 20 years since Stiff came out.
 
 [00:04:28] Adam:  
 Wow,
@@ -95,13 +95,13 @@ Wow,
 I know, right? And I'm old. Wow
 
 [00:04:31] Adam:  
-you must count a whole bunch of forensic pathologists that you must be responsible for thousands of forensic pathologists.
+You must count a whole bunch of forensic pathologists that you must be responsible for thousands of forensic pathologists.
 
 [00:04:40] Mary Roach:  
 Yeah, I've launched many careers. I have. I, yeah, every now and then someone at a reading will go, " Oh man, you know, you're I'm now studying to be a forensic pathologist or or whatever you know something from Stiff and and you're the reason." And I'm all like. Yay! Sorry,
 
 [00:04:57] Adam:  
-whoever it is that cuts those heads off.
+Whoever it is that cuts those heads off.
 
 [00:05:00] Mary Roach:  
 Yeah, exactly. So, yeah, a little update, epilogue, sort of bringing stuff up to date for Stiff. So, I had things to do to keep myself busy because I don't have hobbies. I don't have a like. I'm not like you. I don't have a cave and a like Ed's got a studio in the backyard, the basement, the he's got a workshop. He's just my husband Ed can occupy himself easily. He likes to cook, whereas I'm just I'm a one burner gal. I don't have four burners ever going. So it's good that I had something to do.
@@ -155,7 +155,7 @@ And in that difference, she's like, " Wow, we may be able to actually compute th
 It's amazing.
 
 [00:07:41] Adam:  
-sixty years ago, yeah.
+Sixty years ago, yeah.
 
 [00:07:43] Mary Roach:  
 Very cool.
@@ -248,7 +248,7 @@ Anyway, there's a it's a murder story. This woman and the people who show up are
 it sounds like
 
 [00:16:24] Mary Roach:  
-so good.
+So good.
 
 [00:16:24] Adam:  
 I tried to watch. Oh my gosh Norm! What is Ron Moore's Scottish time travel show?
@@ -353,7 +353,7 @@ Oh, there are two Grants. And there's... Marianne Heller, I want to say? Yeah.
 Yeah. Yeah. Wonderful director. Yeah. Oh, okay. So, because she was as an actress, really interesting to me, because it was always a tension, of like because she's a little quirky, and she's a, and you're like, is she a good mother or a terrible mother? Ah, she's weird. Like, and I always think they're about to devolve into some horrible yelling match. But they had a they're both strange, damaged people, but they meshed in this really interesting way. And I think that actress, yes, she, however she decided to play that,
 
 [00:22:09] Adam:  
-yeah,
+Yeah,
 
 [00:22:09] Mary Roach:  
 created this lovely tension, not in a don't go down there way, but just a whoop, what? It's just like y'all is a little off kilter.
@@ -473,13 +473,13 @@ When we were working on when Simon and Schuster and I were working on my book, a
 Bastards!
 
 [00:32:04] Adam:  
-alternative, and I was like, " You bastards, exactly!" But
+Alternative, and I was like, " You bastards, exactly!" But
 
 [00:32:08] Norm:  
 Like a movie director on a movie poster. Like,
 
 [00:32:11] Adam:  
-well, here's the rub. I don't think I have a copy of it right near me, but if you take the book jacket off my book, on the spine is still that old font, and I can't abide it. I can't bear to look at it.
+Well, here's the rub. I don't think I have a copy of it right near me, but if you take the book jacket off my book, on the spine is still that old font, and I can't abide it. I can't bear to look at it.
 
 [00:32:23] Mary Roach:  
 Ah, oh my God! I just talked to a guy. I just talked to you know, the podcast Sawbones.
@@ -503,7 +503,7 @@ No, I mean, I used to work in graphic design, where when we put an image on a la
 Oh yeah, no, I can't even. I mean, it just, but it was a very interesting index. I kind of lost myself in the
 
 [00:34:23] Adam:  
-yeah
+Yeah
 
 [00:34:23] Mary Roach:  
 the knives index. It's like, wow, this is a world. This is a complicated world. I mean, my next book is going to be stick
@@ -521,10 +521,10 @@ I love the idea of someone who specializes in reading indices.
 Ah, yeah, I love. I, I'm a. I go straight for the index. I mean, it's you know, if it's something, a research type of project, I don't. Even think about reading the whole book, just straight to the index, and there, and also people who do indexes. What are they? Have index indexers? I guess they're called indexers. Yeah, that's a.
 
 [00:35:04] Adam:  
-and I found myself wondering because they did one for my book, and I didn't even ask them. Did you? Do you guys just run a computer program for common words, and then you
+And I found myself wondering because they did one for my book, and I didn't even ask them. Did you? Do you guys just run a computer program for common words, and then you
 
 [00:35:11] Norm:  
-word cloud, right?
+Word cloud, right?
 
 [00:35:12] Adam:  
 Yeah. Yeah, or should I tell you some words that should be in the index? I think I did suggest a few.
@@ -605,7 +605,7 @@ Yeah, well, I took it all the way to Wisconsin, and then down to Salt Lake, Denv
 Wow, wow, yeah. I came out. I originally came out west on the on 80. In the
 
 [00:39:06] Adam:  
-oh, really?
+Oh, really?
 
 [00:39:06] Mary Roach:  
 When I moved out, it was a driveaway car. Some poor schmo.
@@ -638,7 +638,7 @@ Yeah. Love the Salt Flats. That's the highlight for me. I don't remember a lot a
 Right.
 
 [00:40:20] Mary Roach:  
-before they would see anyone. We're like two weeks in South Florida. Oh, oh.
+Before they would see anyone. We're like two weeks in South Florida. Oh, oh.
 
 [00:40:24] Adam:  
 Maybe not.
@@ -707,10 +707,10 @@ I'm pretty sure I pitched that idea to them at some point. Maybe it was a soft p
 Oh well, they went ahead and did it. Some version of
 
 [00:42:37] Adam:  
-television,
+Television,
 
 [00:42:37] Mary Roach:  
-television. Yeah, but um, uh, yeah, I just I want to keep I want to go to those weird, obscure corners. I mean, there are a lot left out there to go to.
+Television. Yeah, but um, uh, yeah, I just I want to keep I want to go to those weird, obscure corners. I mean, there are a lot left out there to go to.
 
 [00:42:48] Adam:  
 And you've been to Antarctica like more than a few times, right?
@@ -767,7 +767,7 @@ Lifelong dream of mine.
 Yeah, Adam, I thought of you today. Well, I thought obviously thought of you today because how could I not? How could I do your podcast and not think about you? That'd be really weird. But no, actually, yesterday it started. It was a tweet. It was a Twitter thread based on the could an astronaut propel herself or himself across the flight deck using flatus? And somebody, bless their heart, actually did a bunch of calculations and said, even if you weren't eating a Chipotle something or other burrito, it would be a challenge. And then someone else came in and said, what about the urine stream? Would the urine stream do it? And they calculated like
 
 [00:45:34] Adam:  
-that's a good question.
+That's a good question.
 
 [00:45:35] Mary Roach:  
 If you're pissing really hard, would that do it? And so was just I thought about yeah because that's how we met.

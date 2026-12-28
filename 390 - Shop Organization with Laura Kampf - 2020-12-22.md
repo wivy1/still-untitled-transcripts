@@ -185,7 +185,7 @@ That's why it's always sucked.
 Yeah,
 
 [00:10:55] Adam:  
-it's massive when you come up with that clarity.
+It's massive when you come up with that clarity.
 
 [00:10:58] Laura:  
 Absolutely, it's finding out the positive things that work and finding the negative. It's so equally valuable. Yeah, so that was a big moment, and now I'm trying to come up with a good color code so I can. I want to change out the snaps from the different boxes so I can instantly tell the ones with the white snaps are for wood. The ones with the blue snaps are for you know machine screws or whatever. So I'm really making a deep dive on shop organization and taking inventory this week, and it's perfect. I love it.
@@ -221,7 +221,7 @@ I'm so right there with you because I realize that when we organize in our shop,
 Yeah,
 
 [00:13:18] Adam:  
-and then once we've got this one, this one's really easy. But frequently, this one's really weird because we haven't understood this one yet.
+And then once we've got this one, this one's really easy. But frequently, this one's really weird because we haven't understood this one yet.
 
 [00:13:26] Laura:  
 Yeah, that's true.
@@ -398,7 +398,7 @@ But I think that all those decisions are the same decision. Like when I - I don'
 Yes,
 
 [00:28:00] Adam:  
-those are both the same amount of importance of decision because they're about the operator and what is important to them.
+Those are both the same amount of importance of decision because they're about the operator and what is important to them.
 
 [00:28:07] Laura:  
 Mm-hmm. And that makes designing stuff also gets easier if you are a hoarder. I think because I surround myself with cool stuff constantly. Whenever I see an interesting piece of metal or an old machine that I like, the label of or a piece of wood that I think is beautiful, I take it with me. And the next time I need a piece of wood, I have a selection of 15 different pieces that I collected over the years for a specific reason. And I never go to the store and buy a brand new two by four. And that's why my stuff looks the way it does because I'm a hoarder, and I have an organized hoarder.
@@ -449,7 +449,7 @@ Yes.
 They're, like there are so many ways to screw up a bevel joint, and I was trying to use my bandsaw, and then trying to use my disc sander to clean them, and it turns out, Laura, I just discovered that my disc sander has a table in front of it with a slot in the table, so I can use a
 
 [00:30:46] Laura:  
-yeah yeah
+Yeah yeah
 
 [00:30:46] Adam:  
 Right a square. The slot isn't parallel with the disc.
@@ -458,7 +458,7 @@ Right a square. The slot isn't parallel with the disc.
 No,
 
 [00:30:53] Adam:  
-and I almost screwed up a piece I'd spent like four hours making by just assuming that it was parallel. And then I ran, and I was like, " Oh, it's off by like a quarter of an inch across." Yeah, I have to figure it out this week.
+And I almost screwed up a piece I'd spent like four hours making by just assuming that it was parallel. And then I ran, and I was like, " Oh, it's off by like a quarter of an inch across." Yeah, I have to figure it out this week.
 
 [00:31:06] Laura:  
 Yeah, but that's another therapy session in the workshop. Then, like figuring out how to make this parallel.
@@ -518,7 +518,7 @@ And I poured that, and I was able to reduce the moisture from about 25% to about
 Oh wow! Do you have a meter, like a moisture meter? For
 
 [00:35:29] Adam:  
-yeah,
+Yeah,
 
 [00:35:29] Laura:  
 Oh, interesting. Yeah, that's another cool thing about living on the countryside because everybody has like oak slabs in their backyard that they haven't been using for 30 years. Like, do you want them?
