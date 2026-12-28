@@ -253,10 +253,10 @@ So, just let me go through this as quickly as possible. My sons and I, the day a
 [00:05:49] Will:  
 Wow, you went that way. Oh, because it's summertime when you left.
 
-[00:05:49] Adam:  
+[00:05:51] Adam:  
 Yeah,
 
-[00:05:49] Will:  
+[00:05:52] Will:  
 Now it’s fall.
 
 [00:05:52] Norm:  

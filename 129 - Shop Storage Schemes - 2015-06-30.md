@@ -311,10 +311,10 @@ It’s not that big.
 Maybe even less. And it's sort of in a ladder construction, and each step of the ladder has holes in it that hold every pair of pliers, nippers, grabbers, grippers, Channellocks, Vise-Grips. Let's see, scissors, C wrenches, not screwdrivers.
 
 [00:12:32] Will:  
-No screwdrivers. Are elsewhere.
+No, screwdrivers are elsewhere.
 
 [00:12:33] Adam:  
-I have not yet screwdrivers. Is coming, and then at the top, I've got metal benders. I've got pens and pencils. I got rid of my entire pen drawer and pen and pencil drawer, and then on the back, all the X-Acto blades because I need total access and crazy glue, the cyanoacrylate glue. All of these things are things that getting up to walk to a drawer slows me down. And when I'm working at my table, I can have this whole stand there. As I was this weekend, I spent about 14 hours in the shop this weekend working on Comic Con. The stand proved incredibly versatile. We should actually do it.
+I have not yet. Screwdrivers is coming, and then at the top, I've got metal benders. I've got pens and pencils. I got rid of my entire pen drawer and pen and pencil drawer, and then on the back, all the X-Acto blades because I need total access and crazy glue, the cyanoacrylate glue. All of these things are things that getting up to walk to a drawer slows me down. And when I'm working at my table, I can have this whole stand there. As I was this weekend, I spent about 14 hours in the shop this weekend working on Comic Con. The stand proved incredibly versatile. We should actually do it.
 
 [00:13:07] Will:  
 We’ll do a video about it.

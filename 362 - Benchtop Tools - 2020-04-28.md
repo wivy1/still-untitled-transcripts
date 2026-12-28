@@ -65,7 +65,7 @@ I made a Scalzi burrito the other day.
 Yeah, how was that? [Was that a tuna, tuna-like barbecue burrito? / It was horrible. Is that a tuna barbecue burrito?]
 
 [00:02:56] Will:  
-I took no, no. It's like whatever you have left over. So I had like some leftover meatloaf and some mashed potatoes and some peas and like some cheese and just. Chucked it all in there and rolled it up, and it was fine. It was like a meatloaf sandwich. It was pretty tasty.
+I took no, no. It's like whatever you have left over. So I had like some leftover meatloaf and some mashed potatoes and some peas and like some cheese and just chucked it all in there and rolled it up, and it was fine. It was like a meatloaf sandwich. It was pretty tasty.
 
 [00:03:11] Adam:  
 We did Indian food from Zante a couple of nights ago. Ah, and again last night, like two nights later. You guys have done. We've talked about the reheating pizza hack.

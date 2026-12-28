@@ -269,7 +269,7 @@ I think there. I mean, my goals. I usually have two goals. One is workflow devel
 Give us a sense of the scale of data.
 
 [00:20:36] Eric Cheng:  
-Yeah, well, I have I probably have 40 or 50 terabytes of data at home that I have to constantly back up and have to. That's a whole other project.
+Yeah, well, I have I probably have 40 or 50 terabytes of data at home that I have to constantly back up and you have to. That's a whole other project.
 
 [00:20:47] Adam:  
 Just to be really clear, like the entirety of Toy Story One was like six terabytes.
