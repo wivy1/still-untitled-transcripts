@@ -578,7 +578,7 @@ No, no.
 Oh, there's a famous one that went viral a couple of years ago where you know just like 800 people wrote reviews of a single gallon of milk.
 
 [00:21:15] Will:  
-I love it when the silly reviews, the three wolf shirt review is, I think the first one of those that I saw that really blew up. But when you get the ridiculous review on the fantastic on the ridiculous product, it's a lovely thing.
+I love it when the silly reviews, the three wolf shirt review is, I think the first one of those that I saw that really blew up. But when you get the ridiculous review on the fantastic - on the ridiculous product, it's a lovely thing.
 
 [00:21:28] Adam:  
 Anyway, I was equating your Goodreads with Amazon reviews, and I'm probably totally off the mark.

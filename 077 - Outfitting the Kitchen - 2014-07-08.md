@@ -911,18 +911,18 @@ When you see one that's actually been used, oh, it's all brown and yeah, but tha
 Absolutely. Yeah. Ours are beat to hell.
 
 [00:25:11] Will:  
-Yeah, but it's it works perfect.
+Yeah, but it works perfect.
 
-[00:25:11] Adam:  
+[00:25:13] Adam:  
 Oh yeah.
 
-[00:25:11] Will:  
-Probably better because there’s the pores are filled in with.
+[00:25:13] Will:  
+Probably better because the pores are filled in with -
 
-[00:25:11] Adam:  
+[00:25:16] Adam:  
 They’re wonderful.
 
-[00:25:11] Will:  
+[00:25:16] Will:  
 It’s a wonderful piece of tool.
 
 [00:25:17] Adam:  
