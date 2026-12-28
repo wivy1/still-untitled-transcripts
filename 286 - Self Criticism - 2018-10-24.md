@@ -548,7 +548,7 @@ That was Matthew Fox.
 Wow, you're right. And that was the part of the script they got. Yeah.
 
 [00:25:30] Adam:  
-They so they cut the last third of the movie out and reshoot it. Damon Lindelof famously rewrote the whole end, and they spent millions, tens of millions of dollars reshooting it. And in the original screenplay, Brad Pitt finally makes it back home, and his wife is now married to Matthew Fox,
+They so they cut the last third of the movie out and reshot it. Damon Lindelof famously rewrote the whole end, and they spent millions, tens of millions of dollars reshooting it. And in the original screenplay, Brad Pitt finally makes it back home, and his wife is now married to Matthew Fox,
 
 [00:25:47] Norm:  
 And he's cut out of the movie essentially.

@@ -788,7 +788,7 @@ So I stayed in the Hyatt in Grand Central this time.
 Oh yeah, yeah.
 
 [00:25:15] Will:  
-I usually don't stay. I usually stay in little hotels when I'm in New York, but this time it worked and it was on the right train lines. And I mean, what an amazing thing to walk like to walk through the main concourse of Grand Central is it's just I listened to that episode of 99 Pi on the plane on the way back where they talked about Penn Station and Grand Central and the battle between the two.
+I usually don't stay. I usually stay in little hotels when I'm in New York, but this time it worked and it was on the right train lines. And I mean, what an amazing thing to walk through the main concourse of Grand Central is it's just I listened to that episode of 99 Pi on the plane on the way back where they talked about Penn Station and Grand Central and the battle between the two.
 
 [00:25:36] Adam:  
 Yeah, yeah, yeah.

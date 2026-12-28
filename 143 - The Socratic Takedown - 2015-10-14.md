@@ -875,10 +875,10 @@ And these are things we don't necessarily ascribe to animals of the lower order,
 Well, and they're not simple survival mechanisms necessarily.
 
 [00:24:08] Adam:  
-No, that there's an argument to be made that that complexity is real, and that there is a genuine sentience, deep and real intelligence going on. Which I any dog owner will tell you. And as a dog owner, I totally feel that that's more than just instinct and more than just breeding. Although the argument could be made that our relations with each other is all just that.
+No, that there's an argument to be made that that complexity is real, and that there is a genuine sentience, deep and real intelligence going on. Which any dog owner will tell you. And as a dog owner, I totally feel that that's more than just instinct and more than just breeding. Although the argument could be made that our relations with each other is all just that.
 
 [00:24:31] Will:  
-I mean, the everybody who's had a dog has done something that pissed off the dog and came home to find a couch cushion destroyed.
+I mean, everybody who's had a dog has done something that pissed off the dog and came home to find a couch cushion destroyed.
 
 [00:24:38] Adam:  
 Right.

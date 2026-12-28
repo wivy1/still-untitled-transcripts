@@ -491,13 +491,13 @@ Well, so we first tried this wrench that I thought was meant for removing filter
 Yes, the Canon 5D.
 
 [00:13:32] Adam:  
-You got the 5D Mark IV. The first day you had it, there was a little slip, and you dropped it and shattered the filter. You couldn't get the filter off an expensive lens, and I took it by myself. I didn't want to film this because I didn't want the pressure, but I took it by myself and on the bandsaw.
+You got the 5D Mark IV. The first day you had it, there was a little slip, and you dropped it and it shattered the filter. You couldn't get the filter off an expensive lens, and I took it by myself. I didn't want to film this because I didn't want the pressure, but I took it by myself and on the bandsaw.
 
 [00:13:50] Norm:  
-We tried. I think we tried. We talked about this in a previous podcast where we tried unscrewing it. You tried all these ways. I
+We tried. I think we tried. We talked about this in a previous podcast where we tried unscrewing it. You tried all these ways.
 
 [00:13:57] Adam:  
-Tried chain clamps. I tried strap clamps. I tried oil changer clamps, wrenches.
+I tried chain clamps. I tried strap clamps. I tried oil changer clamps, wrenches.
 
 [00:14:03] Norm:  
 And you said, " Leave it with me."

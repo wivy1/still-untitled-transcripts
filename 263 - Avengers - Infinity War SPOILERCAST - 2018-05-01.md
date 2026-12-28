@@ -638,7 +638,7 @@ Right, he looks like a scrotum.
 Yeah, I just wasn't sure how I was going to take it. And I will say we were lucky enough to enjoy War for Planet of the Apes last year with Andy Serkis and all of those incredible performers in motion, incredible motion capture performances. And Josh Brolin's performance as Thanos is one that belongs in that canon. It has so much subtlety and depth to it. You under, you feel, you get to see so much more of that character.
 
 [00:18:46] Norm:  
-So again, not going to spoilers. The Thanos character first appeared at the end of Avengers, and that was before they cast Josh Brolin. So they had a CG face already for that, and had to kind of meld that with their interpretation of Josh Brolin as Thanos.
+So again, not going to spoilers. The Thanos character first appeared at the end of Avengers, and that was before they cast Josh Brolin. So they had a CG face already for that, and they had to kind of meld that with their interpretation of Josh Brolin as Thanos.
 
 [00:19:01] Will:  
 And they did that over a few movies, right?
