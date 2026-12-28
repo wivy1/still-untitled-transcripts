@@ -497,7 +497,7 @@ Yeah,
 And that's not they don't have to. That's not the job requirement, but man, it makes the product so much better when it's there.
 
 [00:21:20] Will:  
-Well, I mean, and having somebody who shoots and edits makes a big difference. Even if they're not going to be the editor,
+Well, I mean, and having somebody who shoots and edits makes a big difference, or even if they're not going to be the editor,
 
 [00:21:20] Adam:  
 No,
