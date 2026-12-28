@@ -397,9 +397,6 @@ Yeah. So, what were the ways in which you felt like you could rebel?
 [00:19:46] Karen Savage:  
 All kids do.
 
-[00:19:46] Unknown speaker:  
-But you did.
-
 [00:19:46] Adam:  
 Yeah. No, I remember at one point, my, one Monday or what, my mom is asking me at the breakfast table, like, " What did you do this weekend?" And in my head, it is literally like a Judd Apatow film of the most epic proportions of teenage shenanigans of cars racing down the highway and running from you know law enforcement and
 

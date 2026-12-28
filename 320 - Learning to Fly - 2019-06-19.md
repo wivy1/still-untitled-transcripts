@@ -946,9 +946,6 @@ So I liked it a lot.
 [00:25:22] Norm:  
 I like the simplicity of the first film.
 
-[00:25:22] Unknown (Norm, Adam or Will):  
-But you loved it.
-
 [00:25:29] Will:  
 I liked it a lot better than the second one. The first one is still far and away my favorite.
 
