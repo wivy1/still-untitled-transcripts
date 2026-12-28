@@ -1073,7 +1073,7 @@ That I want to try that out.
 Yeah. Another one is cordless Dremel. We all know Dremels. Now that they're cordless, is like, why do why would you buy one that wasn't?
 
 [00:37:52] Adam:  
-I have a I have an issue with this one.
+I have an issue with this one.
 
 [00:37:55] Kevin:  
 Okay.
