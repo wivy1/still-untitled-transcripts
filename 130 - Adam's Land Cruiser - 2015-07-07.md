@@ -779,7 +779,7 @@ I'm reasonably sure.
 That might be an FJ40.
 
 [00:20:07] Will:  
-I think it's the short. I think it's the short wheelbase.
+I think it's the short wheelbase.
 
 [00:20:10] Adam:  
 Well, the FJ and the BJ are hard to determine. You have to know your Land Cruisers to tell the difference between them.

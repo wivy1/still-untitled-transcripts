@@ -428,7 +428,7 @@ They get a patch. They get a patch that says I went to Mars and only circled.
 All I got was this laugh. Yeah.
 
 [00:19:22] Dave Miller:  
-Well, one you know Apollo 8 did that and around the moon and that was one of the most impactful missions we had because and talk about a hail mary pass if you know the history of Apollo 8 the lem was late and being developed so they had they pulled it off it was supposed to be an Earth orbit test of the lunar module. And instead, and they heard that the Russians were probably going to make a try, and so they said, " Okay, we're going to reconfigure this mission on the fly." And and it was the it was the first launch of the Saturn V, and there were two test launches before it, and the one just before it had had a double main engine out, so the next flight goes to the moon with people on board. That's a real hail Mary pass.
+Well, one you know Apollo 8 did that and around the moon and that was one of the most impactful missions we had because and talk about a hail mary pass if you know the history of Apollo 8 the lem was late and being developed so they had they pulled it off it was supposed to be an Earth orbit test of the lunar module. And instead, and they heard that the Russians were probably going to make a try, and so they said, " Okay, we're going to reconfigure this mission on the fly." And it was the first launch of the Saturn V, and there were two test launches before it, and the one just before it had had a double main engine out, so the next flight goes to the moon with people on board. That's a real hail Mary pass.
 
 [00:20:03] Will:  
 It was a Jim Lovell,

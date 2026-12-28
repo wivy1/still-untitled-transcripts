@@ -305,7 +305,7 @@ Oh yes. Product placement.
 What are they? What are these stormtrooper helmets?
 
 [00:06:51] Norm:  
-Well, they're they're from the new film, and this one you actually got from the the RPF.
+Well, they're from the new film, and this one you actually got from the RPF?
 
 [00:06:55] Adam:  
 Yes, that is an RPF purchase, version 2 of a fan sculpt of Stormtrooper.

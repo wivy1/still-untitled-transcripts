@@ -752,7 +752,7 @@ Yeah, I'm never going to agree with those guys. I mean, that that's in the extre
 So, to go to the other extreme, let's talk about why feminists, for example, think the movie doesn't go too far enough.
 
 [00:20:25] Adam:  
-Well, look, and I'm in this. I'm a believer that the perfect is the that the perfect is the enemy of the good. Sure, there's man. We have a lot to atone for in the ways that we have treated women in our culture, in our media. There's this, There are Many things to leap forward for, and there's a lot of bodies along the side of the road to make a.
+Well, look, and I'm in this. I'm a believer that the perfect is the enemy of the good. Sure, there's man. We have a lot to atone for in the ways that we have treated women in our culture, in our media. There's this, There are Many things to leap forward for, and there's a lot of bodies along the side of the road to make a.
 
 [00:20:50] Will:  
 There are a lot of bodies on the side of the road.

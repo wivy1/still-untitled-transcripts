@@ -545,7 +545,7 @@ Yeah,
 but you know our perception of what. Bombs should look like everyone's living in 24.
 
 [00:14:14] Will:  
-My my favorite thing was that a bomb disposal expert from a local police department popped up on my Facebook, and and the quote was like, " Look, you have to be the worst bomb maker in the world to make a bomb that needs a circuit board to detonate. Like, why? Why would you? Why even bother? "
+My favorite thing was that a bomb disposal expert from a local police department popped up on my Facebook, and the quote was like, " Look, you have to be the worst bomb maker in the world to make a bomb that needs a circuit board to detonate. Like, why? Why would you? Why even bother? "
 
 [00:14:30] Adam:  
 And oh god, yeah. I mean, hold on, I had a point. I had a point. The one of the things I've been seeing on Twitter that that I find really shocking is all of these white people saying, " Oh yeah, a couple of years ago in high school, I actually made a thing called a fake bomb, and a little flame came out of it, and I got an A in my science class. " Yeah,

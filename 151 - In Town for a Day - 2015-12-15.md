@@ -389,7 +389,7 @@ The factions are just divided not just by their long term goals. Not, but you, o
 Yeah,
 
 [00:13:39] Will:  
-You know the the different countries have different feelings about different things, and we have a lot of conflict as a result of those things. Here, you have three factions: the Earthers, the old school, which is where the brunt of humanity lives.
+You know the different countries have different feelings about different things, and we have a lot of conflict as a result of those things. Here, you have three factions: the Earthers, the old school, which is where the brunt of humanity lives.
 
 [00:13:50] Adam:  
 Yeah,

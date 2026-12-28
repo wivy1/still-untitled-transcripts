@@ -278,7 +278,7 @@ So, speaking of space,
 Yes,
 
 [00:09:17] Will:  
-Norm and I went to DARPA Robotic Challenge this weekend. Down in
+Norm and I went to DARPA Robotic Challenge this weekend down in Pomona.
 
 [00:09:22] Adam:  
 Wow, I'm so jealous. I got invited and I couldn't go.

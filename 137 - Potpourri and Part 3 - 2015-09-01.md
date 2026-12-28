@@ -182,13 +182,19 @@ Yes,
 We do have
 
 [00:06:33] Will:  
-More tangents.
+More tangents?
 
 [00:06:33] Adam:  
 I do have another tangent.
 
+[00:06:34] Norm:  
+One more.
+
+[00:06:34] Adam:  
+I just wanted to say -
+
 [00:06:35] Will:  
-I just wanted to say this is unprecedented.
+This is unprecedented.
 
 [00:06:38] Adam:  
 I came to the shop today on a new toy.
@@ -692,7 +698,7 @@ And how effective it is,
 And how effective and poisonous it is.
 
 [00:17:43] Will:  
-And it's been a while since I read this, Ada. Was she Ieda? Like her, I thought. I thought even worse than Julia was the Ieda character. Her manipulation of the willful ignorance. This we did talk about this a little bit. Like the the rise of modern American conservatism,
+And it's been a while since I read this, Ada. Was she Ieda? Like her, I thought. I thought even worse than Julia was the Ieda character. Her manipulation of the willful ignorance. This we did talk about this a little bit. Like the rise of modern American conservatism,
 
 [00:18:00] Adam:  
 and it was fascinating to me as they went 5,000 years in the future that you had a culture built on a suspicious approach to that type of [unclear: well, some help./some healthy.]

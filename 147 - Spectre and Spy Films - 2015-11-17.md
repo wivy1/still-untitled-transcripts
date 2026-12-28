@@ -107,7 +107,7 @@ Season. That's a lot of stories.
 A lot to cover.
 
 [00:04:08] Will:  
-But the capsule episodes, especially the ones where they had, where they were like, " Well, we don't have any budget for this episode, so let's just make a cabin in the woods, and the the thing that happens is that when it's dark, monsters come out or insects come out to eat you or something like that, and they're Scully and Mulder are trapped usually with some crazy person in a little tiny room.
+But the capsule episodes, especially the ones where they had, where they were like, " Well, we don't have any budget for this episode, so let's just make a cabin in the woods, and the thing that happens is that when it's dark, monsters come out or insects come out to eat you or something like that, and they're Scully and Mulder are trapped usually with some crazy person in a little tiny room.
 
 [00:04:27] Norm:  
 Yeah,
@@ -356,7 +356,7 @@ Bardem's character and his animosity toward Judi Dench, M,
 Yeah,
 
 [00:09:23] Norm:  
-is that this this matronly character? You know, the the relationship was that she abandoned him, and he tried to kill himself, and that's why he's disfigured.
+is that this matronly character? You know, the relationship was that she abandoned him, and he tried to kill himself, and that's why he's disfigured.
 
 [00:09:31] Will:  
 Yeah,
@@ -458,10 +458,16 @@ Can I tell you, speaking of it getting exhausting after a while, I love all the 
 Yeah,
 
 [00:11:39] Adam:  
-it's like awesome. He's Daniel Craig's becoming my new. I mean, you can't imagine how tired he must be after two years of doing this fight scenes and sequences and hurting his knee, blowing out.
+it's like awesome. He's Daniel Craig's becoming my new. I mean, you can't imagine how tired he must be after two years of doing this fight scenes and sequences and hurting his knee, blowing out. I mean, you know.
 
 [00:11:50] Will:  
-I mean, you know that scene at the end of Casino Royale must have been really awful for him. Is all I can. You know, yeah.
+That scene at the end of Casino Royale must have been really awful for him, is all I can -
+
+[00:11:54] Adam:  
+Totally.
+
+[00:11:54] Will:  
+You know, yeah.
 
 [00:11:56] Norm:  
 Will’s talking about the torture scene.

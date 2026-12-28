@@ -332,7 +332,7 @@ Maybe we'll get you to New York this fall.
 But You guys went.
 
 [00:12:31] Will:  
-We went. We were there. We got a lot of we got a lot of people said they missed you. We saw some pretty amazing. Like one of the things that I love about Maker Faire is that they've done a really good job in the last few years of kind of mixing up, especially the big stuff, but even the small stuff. So for a while you'd see that mousetrap every year, and the mousetrap is great.
+We went. We were there. We got a lot of people said they missed you. We saw some pretty amazing. Like one of the things that I love about Maker Faire is that they've done a really good job in the last few years of kind of mixing up, especially the big stuff, but even the small stuff. So for a while you'd see that mousetrap every year, and the mousetrap is great.
 
 [00:12:31] Adam:  
 Yeah,
@@ -428,16 +428,28 @@ Oh man!
 So their whole thing is paintball. Paintballs the size of a bigger than a softball, smaller than a cantaloupe that they're making themselves,
 
 [00:14:50] Adam:  
-And you can't be anywhere near it. Well, you have to be protected. Like that'll hurt you.
+And you can't be anywhere near it.
+
+[00:14:51] Will:  
+Well -
+
+[00:14:52] Adam:  
+You have to be protected. Like that'll hurt you.
 
 [00:14:53] Will:  
-So they're going to put like
+So they're going to put, like - that'll do damage.
 
 [00:14:54] Norm:  
-That'll do damage. They shot at a car.
+They shot at a car.
 
 [00:14:56] Will:  
-Yes, yeah. They shot at a car. Their goal is to have like a protective cage around the cockpit. Around. So they're two men. Two men drive those. One in the back is the driver. One in the front is the gunner. The gunner controls the two arms, which are independently aimable.
+Yes.
+
+[00:14:56] Norm:  
+Yeah.
+
+[00:14:57] Will:  
+They shot at a car. Their goal is to have like a protective cage around the cockpit. Around. So they're two men. Two men drive those. One in the back is the driver. One in the front is the gunner. The gunner controls the two arms, which are independently aimable.
 
 [00:15:09] Adam:  
 I have to do this.

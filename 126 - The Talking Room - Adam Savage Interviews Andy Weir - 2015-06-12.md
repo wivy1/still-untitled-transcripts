@@ -1379,7 +1379,7 @@ It has. So first off, I thought it was cinematically beautiful, like it was just
 That’s... yeah.
 
 [00:52:57] Andy Weir:  
-And yeah, and so that I really enjoyed it for the artistry and stuff like that. And yeah, there are a bunch of there are a bunch of like problems.
+And yeah, and so that I really enjoyed it for the artistry and stuff like that. And yeah, there are a bunch of like problems.
 
 [00:53:07] Adam:  
 Orbital mechanics,
