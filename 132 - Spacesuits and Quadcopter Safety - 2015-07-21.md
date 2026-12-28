@@ -458,7 +458,7 @@ Yes.
 Wave at the back of Bill Shatner's head and move right on.
 
 [00:13:54] Adam:  
-I shook his hand. I met him. That's the second time I've met Bill. Oh. But
+I shook his hand. I've met him. That's the second time I've met Bill. Oh. But
 
 [00:14:01] Will:  
 It means shaving cream

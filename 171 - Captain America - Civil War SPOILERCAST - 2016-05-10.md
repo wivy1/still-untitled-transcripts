@@ -140,7 +140,7 @@ On Friday afternoon, wait, no, yeah, on Friday afternoon, I bought four tickets 
 Mm-hmm.
 
 [00:03:00] Adam:  
-And they were like, " No, it was Saturday afternoon." I bought four tickets for Sunday's show, and there was like maybe 15 people in the audience at that point. I just thought that's really unlike.
+And they were like, " No, it was Saturday afternoon." I bought four tickets for Sunday's show, and there was like maybe 15 people in the audience at that point. I just thought that's really unlike...
 
 [00:03:10] Norm:  
 That's what happens when you play a movie and debut it in more than 4,000 theaters.

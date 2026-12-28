@@ -761,7 +761,7 @@ Yeah, he did it. He did the thing. Yeah, yeah. No kidding. God, Jeff Bridges. It
 Oh yeah. And
 
 [00:32:14] Janet Varney:  
-I'm not talking about Flynn from the 2.0, whatever it was called.
+I'm not talking about Flynn from the 2.0, or whatever it was called.
 
 [00:32:18] Will:  
 Look, that was okay.

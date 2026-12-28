@@ -389,7 +389,7 @@ Now, so I had to calculate this trajectory where you have Earth moving, Mars mov
 So did you choose a year?
 
 [00:14:50] Andy Weir:  
-I had to choose a date. I had to choose a specific date. So for any day, and I'm not going to reveal it because I may someday have a contest where I might have people like from clues in the book. I want you to figure out the launch date of Ares III. But
+I had to choose a date. I had to choose a specific date. So for any day, and I'm not going to reveal it because I may someday have a contest where I might have people like from clues in the book. I want you to figure out the launch date of Ares III. But...
 
 [00:15:04] Adam:  
 This is so great. This is exactly the kind of level of detail I go into with my project.

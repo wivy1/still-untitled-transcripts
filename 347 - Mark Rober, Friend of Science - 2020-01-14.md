@@ -620,7 +620,7 @@ I'm currently doing all three of those things, but yes,
 but I'm like, no, like unless it's like a hell yes, it's like a no for me, and I really just you know because I have a family and stuff.
 
 [00:20:12] Adam:  
-Yeah, well, that's so. The four years since I've been doing MythBusters has been a very slow. Accretion of our core team here, which has grown very slowly.
+Yeah, well, that's so. The four years since I've been doing MythBusters has been a very slow accretion of our core team here, which has grown very slowly.
 
 [00:20:20] Mark Rober:  
 Right.

@@ -244,10 +244,10 @@ Yeah, it's the J. J. Abrams monsters before J. J. Abrams,
 [00:05:36] Adam:  
 Sure, exactly. So I built my friend Mark Siegel and I built the very first architectural model of that arena up at the ranch in the art department, and then the model shop took that and made a bigature. You know, it was like eight feet on eight feet in diameter, all beautifully, just absolutely gorgeous, incredible work. And I had just gotten the Canon Powershot 110.
 
-[00:05:36] Will:  
+[00:06:01] Will:  
 Oh yeah,
 
-[00:05:36] Adam:  
+[00:06:01] Adam:  
 The very first
 
 [00:06:02] Will:  
