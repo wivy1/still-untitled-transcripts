@@ -1493,7 +1493,7 @@ It's Pencil written, it's lists written in pencil with check boxes on the left.
 How do you know what to...? So, leaving aside maybe any specific build, just you don't have a to-do list in general.
 
 [00:47:40] Adam:  
-It's I have all these buckets of to-do lists, right? So I have like for Tested, I'm working right now on the next year's worth of the types of stories that I want to tell on Tested, and some of them are one-offs, some of them are trips, some of them are 12 hours of content escapades that I want to go on. So I'll sit in my with my notebook and make lists of Tested stuff. Then there'll be other shows I want to pitch. That's another one. There'll be people I collaborate with. Is another kind of list. My whole life is sort of moving these lists around. There's lists of things we want to do with our house.
+It's I have all these buckets of to-do lists, right? So I have like for Tested, I'm working right now on the next year's worth of the types of stories that I want to tell on Tested, and some of them are one-offs, some of them are trips, some of them are 12 hours of content escapades that I want to go on. So I'll sit with my notebook and make lists of Tested stuff. Then there'll be other shows I want to pitch. That's another one. There'll be people I collaborate with—is another kind of list. My whole life is sort of moving these lists around. There's lists of things we want to do with our house.
 
 [00:48:13] Will:  
 Do you have lists of lists?
