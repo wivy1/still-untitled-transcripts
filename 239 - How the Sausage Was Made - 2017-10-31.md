@@ -731,7 +731,7 @@ It sets the mood.
 I don't like that. The skipping the intro. I mean, I know some shows.
 
 [00:26:36] Adam:  
-I skip the intro on a lot.
+I skip the intro on a lot of shows.
 
 [00:26:36] Kishore:  
 Most shows, I do.
