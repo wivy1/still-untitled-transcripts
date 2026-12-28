@@ -101,7 +101,7 @@ Dennis Quaid's son, by the way.
 Yes, and Meg Ryan's son too.
 
 [00:05:13] Adam:  
-oh, right, of course,
+Oh, right, of course,
 
 [00:05:14] Norm:  
 He looks like a perfect combination of his parents -
@@ -317,7 +317,7 @@ Right. There's actually there. So in the second season, as Stormfront shows up a
 And she, Okay.
 
 [00:21:27] Norm:  
-oh no, and then she reveals everything. Right, she's unable to control him, manipulate him. Just through sex, to a point where she has to be honest with him as a way to reveal the [unclear: mass / master]
+Oh no, and then she reveals everything. Right, she's unable to control him, manipulate him. Just through sex, to a point where she has to be honest with him as a way to reveal the [unclear: mass / master]
 
 [00:21:42] Adam:  
 As a way to manipulate.

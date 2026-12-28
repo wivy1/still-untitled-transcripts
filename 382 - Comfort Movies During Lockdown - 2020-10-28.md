@@ -28,11 +28,14 @@ Morning.
 [00:00:09] Norm:  
 Good morning.
 
-[00:00:09] Unknown speaker:  
+[00:00:09] Adam:  
 How are you guys doing today?
 
+[00:00:11] Joey:  
+Good.
+
 [00:00:11] Norm:  
-Good. I'm doing all right. Yeah. Yeah. It's. I think last week was a little crazy. We had a big site relaunch. We talked a little bit about when we after our podcast last week. I had a sick kid. We also announced another kid. So it was a pretty eventful week.
+I'm doing all right. Yeah. Yeah. It's. I think last week was a little crazy. We had a big site relaunch. We talked a little bit about when we after our podcast last week. I had a sick kid. We also announced another kid. So it was a pretty eventful week.
 
 [00:00:28] Adam:  
 Your kid announcement made the front page of Reddit.

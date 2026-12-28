@@ -16,6 +16,9 @@ And I'm Joey.
 [00:00:05] Adam:  
 Joey, welcome back for a second week in a row.
 
+[00:00:06] Joey:  
+Thank you.
+
 [00:00:09] Norm:  
 Oh, we had to do this. This was - it was one of those things where, yes, last week we, I think we attempted to do a spoiler cast.
 

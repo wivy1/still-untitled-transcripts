@@ -104,7 +104,7 @@ I 2020 has been a difficult year by every. I mean, it's just it it's impossible 
 yeah, yeah.
 
 [00:22:16] Adam:  
-And yeah, it was like last night. I was texting with Adam Rogers, our friend from Wired, and he knew Grant pretty well. And we were like, " We want to go to a bar. We want to go to a bar and kick back a few and share stories." And the Zoom is really great, but it's just it is that is one of the hardest parts right now is not being able to get together with the mutual friends and commiserate in person We have to be satisfied with the digital frame.
+And yeah, it was like last night. I was texting with Adam Rogers, our friend from Wired, and he knew Grant pretty well. And we were like, " We want to go to a bar. We want to go to a bar and kick back a few and share stories." And the Zoom is really great, but it's just it is that is one of the hardest parts right now is not being able to get together with the mutual friends and commiserate in person. We have to be satisfied with the digital frame.
 
 [00:22:49] Norm:  
 Yeah, his presence is gonna you know is we're gonna feel not being there. And next time there is a Comic Con or a Dragon Con or

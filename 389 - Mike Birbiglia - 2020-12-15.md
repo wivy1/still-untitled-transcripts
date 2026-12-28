@@ -119,13 +119,13 @@ Wow.
 And if I'm monologuing to two, I can see 40 people right here and 40 different people right there. So when I go back to to three, it's like it actually is the effect of It's a type of being in the same room. It's not being in the same room, but it's a type of it.
 
 [00:08:23] Norm:  
-Well, it also looks like even.
+Well, it also looks like even -
 
-[00:08:25] Unknown speaker (Adam or Mike Birbiglia):  
-Oh, go ahead.
+[00:08:24] Adam:  
+So I'm curious - oh, go ahead, Norm.
 
-[00:08:25] Norm:  
-Within the fifteen twenty feet you're going between camera one, two, and three, that space, that breath that you get from that short walk, gives a feeling of more space, of a space, and also lets you pace and time differently.
+[00:08:26] Norm:  
+Within the fifteen, twenty feet you're going between camera one, two, and three, that space, that breath that you get from that short walk, gives a feeling of more space, of a space, and also lets you pace and time differently.
 
 [00:08:44] Mike Birbiglia:  
 Yeah, no, it's its own thing. I mean, like. Yeah. When I try to describe it to people, I go, it's a cross between interactive and a talk show and a stand up comedy show. Like it's just it's not a thing that exists. It's just this thing that's pandemic created, which of course is you know Adam what you what you've dealt with your whole career, which is like facing a series of obstacles and then being like, how do we do this in a way. That not only makes it as good as it would be, but maybe even better.

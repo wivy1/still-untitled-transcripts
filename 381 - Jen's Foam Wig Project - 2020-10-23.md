@@ -304,7 +304,7 @@ And do you guys? I mean, I guess it's different this year, but will you guys go 
 [00:20:29] Norm:  
 I think it's just kind of for ourselves. I think Halloween is is so it's a perfect excuse to dress up, and we'll take photos as a family. We'll kind of wave to our neighbors and from our windows, and if people come by, we’ll have candy. But yeah, I don't think we're probably doing a walk. I don't. I have no idea how.
 
-[00:20:47] Unknown speaker (Adam or Jen):  
+[00:20:47] Adam:  
 Slingshots for the candy?
 
 [00:20:49] Norm:  

@@ -146,7 +146,7 @@ but he's asking personal questions, and you can feel Mando. Hey, step. You that 
 I mean, we think about and to sort of reference MCU again, some of the best stuff is when there's two people in the car. You know, when it's Captain America and Black Widow driving to the military base. That's when they can have those quiet moments, and that's when it feels very comic booky of just the dialogue. Bubbles like this that felt very much like that here, and that's why Bill Burr I think is great casting for this because it very much is his persona and pushing buttons and knowing that he's pushing buttons in the real world too.
 
 [00:06:52] Adam:  
-Well, he's, he satisfies this really interesting thing of. Being very blue collar, right? Like solidly blue collar, with his Boston accent and his manner and his lack of airs. And then there's also the fact that he's crazy smart. I mean, I'm sure Burr in person is whip smart, and his character too. Is informed by that, and that's delightful to watch.
+Well, he's, he satisfies this really interesting thing of being very blue collar, right? Like solidly blue collar, with his Boston accent and his manner and his lack of airs. And then there's also the fact that he's crazy smart. I mean, I'm sure Burr in person is whip smart, and his character, too, is informed by that, and that's delightful to watch.
 
 [00:07:16] Norm:  
 I also want to give a big shout out to in the opening prison scene when they were in the prison camp scene when they're getting Bill Burr's character out. The scrapwalkers in the back were
@@ -314,10 +314,10 @@ Starbuck.
 Yeah, totally. Landing crash landing into the hangar.
 
 [00:15:02] Adam:  
-I've been having a cognitive dissonance because we are almost done with season one with the three-hour movie and season one of Battlestar Galactica. We're watching it for the. Second time and so I'm seeing Starbuck every night, and then see Katee Sackhoff playing Bo Katan is so awesome.
+I've been having a cognitive dissonance because we are almost done with season one with the three-hour movie and season one of Battlestar Galactica. We're watching it for the second time, and so I'm seeing Starbuck every night, and then see Katee Sackhoff playing Bo-Katan is so awesome.
 
 [00:15:21] Norm:  
-Yeah, Boba Fett. It was weird at the time, but makes sense at the end. Kind of jets off at the end of that, right? He does. He destroys the Tie Fighters. Great little maneuver in space, and then just hyper drives out of there and isn't doesn't join them for the fight. And I think it makes sense plot wise at the end because of the character interaction.
+Yeah, Boba Fett. It was weird at the time, but makes sense at the end. Kind of jets off at the end of that, right? He does. He destroys the TIE Fighters. Great little maneuver in space, and then just hyper drives out of there and isn't doesn't join them for the fight. And I think it makes sense plot wise at the end because of the character interaction.
 
 [00:15:45] Joey:  
 It would have been interesting. Yeah,
@@ -797,7 +797,7 @@ With these, a question though: Do you think because of the success of Mandaloria
 So is Mando the Tony Stark of the Star Wars Extended Universe?
 
 [00:39:09] Norm:  
-Yeah, and is Filoni and Favreau is that the one they're most passionate about, perhaps? Because the one they grew from the ground up. Yeah, they have confirmed it's going to be a season three with Pedro Pascal. No other details there, but if they make that the show where they explore the history of Mandalore and Bo-Katan and the Dark Saber, right? I don't think it has to be a little more than that. I think they got to bring the Grogu of it back into it.
+Yeah, and is Filoni and Favreau is that the one they're most passionate about, perhaps? Because the one they grew from the ground up. Yeah, they have confirmed it's going to be a season three with Pedro Pascal. No other details there, but if they make that the show where they explore the history of Mandalore and Bo-Katan and the Darksaber, right? I don't think it has to be a little more than that. I think they got to bring the Grogu of it back into it.
 
 [00:39:36] Joey:  
 It'd be interesting to see how he ages as well. I mean, he's a child at 50 right now, right? When Mando gets to become old and on his deathbed, is he still going to be the child?

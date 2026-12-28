@@ -22,16 +22,16 @@ Good morning, gentlemen.
 [00:00:08] Norm:  
 As you're listening to this, it's probably June 30th for you, but it's a holiday week for us, so we're actually recording a few days earlier. And I was looking at June 30th, and like I was wondering should we talk about movies? And I realized June 30th is the 25th anniversary of the release of Apollo 13.
 
-[00:00:28] Unknown speaker (Will, Norm or Adam):  
+[00:00:28] Will:  
 Wow!
 
 [00:00:28] Adam:  
 [Five / twenty-five] years! Oh my god!
 
 [00:00:30] Norm:  
-25!
+25 years!
 
-[00:00:31] Unknown speaker:  
+[00:00:31] Will:  
 Oh crap! I'm so old.
 
 [00:00:34] Adam:  
@@ -416,7 +416,7 @@ Yeah, that's cool.
 They're the only people in my life who do it, and it always is like, oh, I cold calling is so weird, but I don't complain at all because there'll be a moment in which they stop doing it, and I'm going to want them to call. So I'm just taking each one as it comes.
 
 [00:25:08] Will:  
-Yeah, yeah. Enjoy it. The it's easy to get hooked up hooked stuck on what the future is going to be like, and not just enjoy like one of my favorite favorite days that we spent when my daughter was about the same age as Avery was. I had been down. We'd been recording it at Tested, and I was like, I'm I'm going to skip out early. Gina brought her down, and she went to go do something in the city, and I just strapped her into the chest carrier thing, and we just walked down Valencia, and like if she pointed at a shop window, we walked into the shop and looked at what was inside, and like where she could touch stuff, she touched stuff, and where she couldn't, she didn't. And we got an ice cream and shared an ice cream cone, and like it was just she was just excited to. Be hanging out, literally hanging off of me. Yeah. But yeah, it was a like that. That enjoy those times. Enjoy all of it.
+Yeah, yeah. Enjoy it. The it's easy to get hooked up hooked stuck on what the future is going to be like, and not just enjoy like one of my favorite favorite days that we spent when my daughter was about the same age as Avery was. I had been down. We'd been recording it at Tested, and I was like, I'm I'm going to skip out early. Gina brought her down, and she went to go do something in the city, and I just strapped her into the chest carrier thing, and we just walked down Valencia, and like if she pointed at a shop window, we walked into the shop and looked at what was inside, and like where she could touch stuff, she touched stuff, and where she couldn't, she didn't. And we got an ice cream and shared an ice cream cone, and like it was just she was just excited to be hanging out, literally hanging off of me. Yeah. But yeah, it was a like that. That enjoy those times. Enjoy all of it.
 
 [00:25:58] Norm:  
 Yeah. Yeah. And the thing that I always come back to. I mean, maybe this is being a new parent is looking at all these things I'm projecting onto my kid, and then reversing that and thinking about, well, my parents probably had the same thing for me. Totally. And so, how am I, how do I bounce back these feelings upward in a way that, in reciprocate, in a way that I probably never did when I before I was a parent.
