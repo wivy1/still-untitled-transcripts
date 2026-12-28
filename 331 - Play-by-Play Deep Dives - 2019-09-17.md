@@ -47,7 +47,7 @@ Air conditioning.
 Oh, that's true. It's hot as balls outside again.
 
 [00:01:26] Will:  
-Ugh! Look, I did the genius thing last night. I, as I was going to bed, I looked at the weather tomorrow. It's supposed to be 90 degrees.
+Ugh! Look, I did the genius thing last night. I, as I was going to bed, I looked at the weather tomorrow and saw it was going to be 90 degrees.
 
 [00:01:34] Unknown speaker:  
 Yeah.

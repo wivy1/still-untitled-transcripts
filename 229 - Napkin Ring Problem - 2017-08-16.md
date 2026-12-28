@@ -1376,10 +1376,10 @@ I wanted to shout out. I fell into an Atlas Obscura hole the other day.
 Oh, such a good site.
 
 [00:29:40] Will:  
-And if you don't know about Atlas Obscura, you should go type it into Google right now and just prepare to lose like four or five hours.
+And if you don't know about Atlas Obscura, you should go type it into Google right now and just prepare to lose like four or five hours, I would say.
 
 [00:29:47] Adam:  
-I would say if you’re traveling. If you are traveling, Michael Stevens and I turned out to both have the same method on tour, which is Atlas Obscura. Atlas Obscura is one of our very first stops on any given day to find out. Oh, maybe we should go to the haunted insane asylum here.
+If you’re traveling. If you are traveling, Michael Stevens and I turned out to both have the same method on tour, which is Atlas Obscura. Atlas Obscura is one of our very first stops on any given day to find out. Oh, maybe we should go to the haunted insane asylum here.
 
 [00:29:58] Unknown speaker:  
 Well.

@@ -20,7 +20,7 @@ Hello. Hello, everybody.
 Hey, everybody. We have Simone with us this week. How's it going, Simone?
 
 [00:00:41] Simone:  
-It's going so good. So good. So much stuff happening.
+It's going so good. There's so much stuff happening.
 
 [00:00:41] Norm:  
 Oh my gosh.

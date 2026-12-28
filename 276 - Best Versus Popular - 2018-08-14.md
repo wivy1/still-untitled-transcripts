@@ -1100,10 +1100,10 @@ Yeah.
 After that, that's the thing when she crosses no man's land. I'm like, this is the greatest film I've ever seen, and then it doesn't stick the landing.
 
 [00:27:42] Adam:  
-It doesn't stick the landing. It's not terrible. It just doesn't stick the landing. So, that's why I think Ragnarok, which is amazing.
+It doesn't stick the landing. It's not terrible. It just doesn't stick the landing. So, that's why I think Ragnarok, which is amazing all the way through.
 
-[00:27:48] Will:  
-Ragnarok is perfect all the way through. I've watched Ragnarok probably 10 times now. Like Netflix has become the Thor Ragnarok channel in my house, and is it is
+[00:27:50] Will:  
+I've watched Ragnarok probably 10 times now. Like Netflix has become the Thor Ragnarok channel in my house, and is it is
 
 [00:27:57] Norm:  
 And unquestionably a popular film and one that would not get recognized in a typical best picture.
