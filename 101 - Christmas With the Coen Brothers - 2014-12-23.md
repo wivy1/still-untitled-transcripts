@@ -958,7 +958,7 @@ Oh, she bought the car.
 [00:18:44] Adam:  
 She bought the car without telling me, and it was had a bow on it in the garage.
 
-[00:18:44] Will:  
+[00:18:44] Norm:  
 How big was the bow?
 
 [00:18:44] Adam:  
