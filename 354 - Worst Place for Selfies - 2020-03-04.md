@@ -365,7 +365,7 @@ Wow, I always wondered. I was hoping
 I actually don't know either. Yeah, I will know in next five minutes.
 
 [00:10:34] Adam:  
-Chicago is one of my favorite cities. It is. It has some of my favorite people in the world in that city. In addition to my son, some some very good friends there who live there, and also it's the home of the amazing Peter Sagal. And the con itself. This is the first Midwest con that I've been to, and I found the fans to be exceedingly polite. And really, really gracious and lovely. And in, look, in general, my fandom is always that way. In different places, you can run into different kinds of strange entitlement sometimes, but it's relatively minor. But there was effectively none of it in Chicago. Like everyone was incredible.
+Chicago is one of my favorite cities. It is. It has some of my favorite people in the world in that city. In addition to my son, some some very good friends there who live there, and also it's the home of the amazing Peter Sagal. And the con itself. This is the first Midwest con that I've been to, and I found the fans to be exceedingly polite and really, really gracious and lovely. And in, look, in general, my fandom is always that way. In different places, you can run into different kinds of strange entitlement sometimes, but it's relatively minor. But there was effectively none of it in Chicago. Like everyone was incredible.
 
 [00:11:15] Will:  
 There's a level of politeness in all aspects, and I think it comes from dealing with horrific weather, like nine months a year.

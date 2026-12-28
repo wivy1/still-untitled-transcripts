@@ -1244,7 +1244,7 @@ Yeah, it totally does.
 But maybe I don't know if Tobey Maguire is the man to. Anyway, I'm just I am I don't care about the cameos. I don't care about the crossover. I care about losing Happy because I feel like that that that father figure anchor is important for where Spider Man the character is right now.
 
 [00:31:57] Adam:  
-This is so. This is one where having working in the entertainment industry, where I get to hear sometimes the inside baseball of deals that fall through or got made, I've heard I know enough of these things to know that the story is rarely what you think the story is.
+This is so. This is one where working in the entertainment industry, where I get to hear sometimes the inside baseball of deals that fall through or got made, I've heard I know enough of these things to know that the story is rarely what you think the story is.
 
 [00:32:18] Will:  
 Oh yeah,

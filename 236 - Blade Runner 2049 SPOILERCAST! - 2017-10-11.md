@@ -1733,7 +1733,7 @@ No no no I am thinking who is the who's the woman that played the kind of in Bre
 Ally Sheedy.
 
 [00:51:20] Will:  
-Ally Sheedy she looked like young Ally Sheedy which is I always get young Ally Sheedy and young Sean Young mixed up
+Ally Sheedy. She looked like young Ally Sheedy, which is, I always get young Ally Sheedy and young Sean Young mixed up.
 
 [00:51:26] Adam:  
 Interesting.

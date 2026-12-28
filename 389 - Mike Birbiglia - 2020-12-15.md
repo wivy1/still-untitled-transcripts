@@ -188,7 +188,7 @@ Because it's the only thing you can do alone in a room. Without an audience,
 Right.
 
 [00:12:13] Mike Birbiglia:  
-and so so. Typically, I'm harvesting to create, like Thank God for Jokes or The New One or My Girlfriend's Boyfriend. It usually takes me harvesting about five or six hours of stand-up comedy material and stories, and then it whittles down to a 90-minute show. In this instance, now because we're all indoors, it's probably going to be more like eight or nine hours. Wow! Like just more because it's like because what am I going to fill my day with? I'm not going to go to the Comedy Cellar. I'm not going to go Bananas in Cincinnati. Like I can't. I can't. No one can.
+and so so. Typically, I'm harvesting to create, like Thank God for Jokes or The New One or My Girlfriend's Boyfriend. It usually takes me harvesting about five or six hours of stand-up comedy material and stories, and then it whittles down to a 90-minute show. In this instance, now because we're all indoors, it's probably going to be more like eight or nine hours. Wow! Like just more because it's like because what am I going to fill my day with? I'm not going to go to the Comedy Cellar. I'm not going to go to Go Bananas in Cincinnati. Like I can't. I can't. No one can.
 
 [00:12:51] Adam:  
 Yeah, yeah. Can we talk about the new book? Because I read.
