@@ -700,28 +700,28 @@ Look, I feel like there's a place for tested to. The next high school that wants
 [00:34:13] Kayte:  
 Me too. I'm in.
 
-[00:34:13] Adam:  
+[00:34:14] Adam:  
 Wouldn't that be amazing?
 
-[00:34:13] Kayte:  
+[00:34:15] Kayte:  
 I'm in. All right, we're gonna start talking to San Francisco schools and see what we can drum up around here.
 
 [00:34:19] Adam:  
 And the whole goal would be not to come in and do it for them.
 
-[00:34:19] Kayte:  
+[00:34:23] Kayte:  
 No.
 
-[00:34:19] Adam:  
+[00:34:23] Adam:  
 Just to show them how much you can get done with some camping foam and a hot glue gun and foam core.
 
 [00:34:27] Kayte:  
 Those are my favorite kind of builds.
 
-[00:34:27] Adam:  
+[00:34:29] Adam:  
 Right.
 
-[00:34:27] Kayte:  
+[00:34:29] Kayte:  
 I love that.
 
 [00:34:30] Norm:  

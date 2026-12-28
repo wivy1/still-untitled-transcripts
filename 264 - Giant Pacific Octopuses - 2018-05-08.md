@@ -1163,7 +1163,7 @@ This is true.
 They're the geese of the cephalopod world.
 
 [00:28:59] Norm:  
-But the genesis of it was that research that octopuses not only are intelligent but need to be intellectually. Stimulated
+But the genesis of it was that research that octopuses not only are intelligent but need to be intellectually stimulated.
 
 [00:29:07] Adam:  
 To enjoy to otherwise they get bored and they don't live as long and they live less quality lives.

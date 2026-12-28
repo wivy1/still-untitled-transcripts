@@ -709,19 +709,19 @@ That really was magic. I mean, it really was.
 [00:32:53] Norm:  
 We have a little bit of an epilogue too, because we put out a video on Tested this week.
 
-[00:32:53] Adam:  
+[00:32:57] Adam:  
 Oh yes,
 
-[00:32:53] Norm:  
+[00:32:58] Norm:  
 Something that happened. Yeah. So as you were chatting with Peter about his collection of planes and the restoration of planes, he told you.
 
 [00:33:03] Adam:  
 Well, he had a barn find of a plane that he had bought that had been sitting in the rafters of some British barn for decades and he bought it. And one of the first things they do in a restoration is they peel off the canvas, which is never in a state that's flight.
 
-[00:33:03] Zach:  
+[00:33:17] Zach:  
 It just rots.
 
-[00:33:03] Adam:  
+[00:33:18] Adam:  
 Yeah, so they're peeling the canvas off, and inside the leading edge of one of the wings, they find this rolled up drawing of a British officer. And Peter asked if I could crowdsource using my platform a solution to who that pilot might have been, and we put it up on YouTube and Twitter. And what was it? Less than 30 minutes.
 
 [00:33:39] Norm:  

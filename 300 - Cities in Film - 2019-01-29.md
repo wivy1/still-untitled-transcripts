@@ -121,17 +121,17 @@ That's a hard question. I’ve been coming here for a long time, so I have exten
 [00:03:35] Adam:  
 I wonder if there are filters we put over our experience depending upon how lasting that experience is perceived to be for us when we're taking something in. I just I wonder like I remember walking out of a hotel in 1988 on Gough and Lombard.
 
-[00:03:35] Norm:  
+[00:03:57] Norm:  
 Okay.
 
-[00:03:35] Adam:  
+[00:03:58] Adam:  
 The Marina Inn.
 
-[00:03:35] Unknown speaker (Norm or Jen):  
+[00:03:58] Unknown speaker (Norm or Jen):  
 Yep.
 
-[00:03:35] Adam:  
-The first place I stayed in San Francisco for my brother's wedding in '88, and I remember thinking, this is the most beautiful city in the world. And like Gough and Lombard is a Shitty, terrible corner. I mean, that's okay. It's not a terrible corner, but it's not a great corner. It's not like anybody's taking pictures there and going, " This is classic San Francisco." But it wasn't until I moved here that I really started to understand how beautiful the city is in so many layers.
+[00:03:58] Adam:  
+That's the first place I stayed in San Francisco for my brother's wedding in '88, and I remember thinking, this is the most beautiful city in the world. And like Gough and Lombard is a Shitty, terrible corner. I mean, that's okay. It's not a terrible corner, but it's not a great corner. It's not like anybody's taking pictures there and going, " This is classic San Francisco." But it wasn't until I moved here that I really started to understand how beautiful the city is in so many layers.
 
 [00:04:22] Jen:  
 Yeah, I've had. There's a place that my uncle took us to years ago, City Lights Bookstore, which I love. And in the basement of that bookstore, there's a door in between shelves, so it's just bookshelves right up to the edge of this door, and the door is painted, and it says, " I am the door," and I loved that, and I went back home when I was probably like 16 or 17, and I painted it on my bedroom door. So my bedroom door back home where I grew up has this.

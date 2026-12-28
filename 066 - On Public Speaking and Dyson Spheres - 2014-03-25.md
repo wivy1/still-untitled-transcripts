@@ -365,7 +365,7 @@ We've actually talked about that.
 Yeah. We have talked about that. But when it comes to public speaking, I try and make sure I have material I really am comfortable with.
 
 [00:07:45] Will:  
-So those are two different things. The fear when you're interviewing someone is that you're not going to ask, like you.
+So those are two different things. The fear when you're interviewing someone is that you're not going to ask, like you -
 
 [00:07:50] Adam:  
 I'm just run out of questions.
@@ -790,13 +790,13 @@ Maybe. We’re, tickets go on sale soon. We're going to do Australia, New Zealan
 [00:24:39] Will:  
 Yeah. So, so will you? I mean, at some point, do you just say, " Okay, we're we're going to start start from the ground up, and maybe bring back one or two old favorites" There is some serious honking going on out there.
 
-[00:24:48] Adam:  
+[00:24:51] Adam:  
 What is going on out there?
 
-[00:24:48] Will:  
+[00:24:52] Will:  
 It's St. Patrick's Day. We got to get the hell out of the city.
 
-[00:24:48] Adam:  
+[00:24:54] Adam:  
 Jesus crow. This is kiss my ass. I am Irish.
 
 [00:24:57] Will:  

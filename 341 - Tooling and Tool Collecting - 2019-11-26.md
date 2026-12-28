@@ -410,7 +410,7 @@ Well. It bears directly on one of my goals when I was laser cutting was I wanted
 And it all matters if it's cast or you know all the different flavors of acrylic,
 
 [00:15:29] Adam:  
-Yeah, yeah, yeah. It’s the extruded that that that sands much better because it doesn't melt as fast,
+Yeah, yeah, yeah. It’s the extruded that sands much better because it doesn't melt as fast,
 
 [00:15:34] Zach:  
 Right? And the cast smells worse.

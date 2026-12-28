@@ -964,10 +964,10 @@ Older than that,
 [00:33:53] Will:  
 yeah, Run Silent, Run Deep. A little more tense, a little bit less. Let's send the new kid down into the bowels to die.
 
-[00:33:53] Adam:  
+[00:34:00] Adam:  
 Wow,
 
-[00:33:53] Will:  
+[00:34:01] Will:  
 It's it and gets kind of intense, and then deals with some philosophical stuff that isn't entirely vapid.
 
 [00:34:09] Adam:  

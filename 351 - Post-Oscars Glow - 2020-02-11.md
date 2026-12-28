@@ -167,7 +167,7 @@ They're building.
 Oh, is that what it is?
 
 [00:03:00] Norm:  
-. That's what it is. They're building out a hotel. In the Walt Disney World compound,
+That's what it is. They're building out a hotel in the Walt Disney World compound.
 
 [00:03:05] Adam:  
 It's funny. I tried to watch that HBO show with Hugh Laurie, and I just couldn't get into it.

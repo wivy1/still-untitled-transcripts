@@ -1321,11 +1321,11 @@ I just I don't I feel like, I mean knowing what we know after Attack of the Clon
 [00:24:44] Norm:  
 right? And Vader's redemption is only in is very narrowly focused. He is redeemed only in that he saves his son.
 
-[00:24:44] Will:  
+[00:24:51] Will:  
 Yeah,
 
-[00:24:44] Norm:  
-but. He still dies, and it's not like he's suddenly a good person. He chose to save his son.
+[00:24:52] Norm:  
+but he still dies, and it's not like he's suddenly a good person. He chose to save his son.
 
 [00:24:58] Will:  
 Gets the blue force ghost.
@@ -1345,10 +1345,10 @@ That is the good ending for Vader. Yeah,
 [00:25:12] Jeremy:  
 Siths are not capable of that. That's why they seek everlasting life.
 
-[00:25:12] Will:  
+[00:25:16] Will:  
 Yeah,
 
-[00:25:12] Jeremy:  
+[00:25:17] Jeremy:  
 Yeah,
 
 [00:25:17] Norm:  

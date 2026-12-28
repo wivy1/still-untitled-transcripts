@@ -431,7 +431,7 @@ Oh, yeah.
 As one that costs $200.
 
 [00:20:37] Will:  
-Yeah, especially if you're just doing rough, like if you're doing rough solders, there's the cheap one is better because it heats up faster a lot of times.
+Yeah, especially if you're just doing rough, like if you're doing rough solders, the cheap one is better because it heats up faster a lot of times.
 
 [00:20:44] Adam:  
 I've been to - I've - my friends at Apple don't use soldering irons that look any more advanced than, you know, the ones that I've got in my drawers over here.

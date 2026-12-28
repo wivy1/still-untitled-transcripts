@@ -292,11 +292,11 @@ Right, yeah, one share. And then there was even in the layouts, things got reall
 [00:08:25] Norm:  
 This reminds me of like there's the like these for investor meetings, like big conventions or corporations that they like sometimes put on musicals or presentations that no one will ever see
 
-[00:08:25] Adam:  
+[00:08:36] Adam:  
 Yep.
 
-[00:08:25] Norm:  
-except the 1,000 people that were there. for the shareholders meeting.
+[00:08:37] Norm:  
+except the 1,000 people that were there for the shareholders meeting.
 
 [00:08:40] Will:  
 Oh, that’s what my wife used to do for a living. And

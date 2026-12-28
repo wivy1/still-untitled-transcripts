@@ -206,10 +206,10 @@ There are some, I mean, a bunch of local mission places are turning into small g
 That's smart. Yeah.
 
 [00:08:03] Will:  
-Also, the restaurant supply places are mostly selling direct to consumer now too.
+Also, the restaurant supply places are mostly selling direct to consumer now too. Ah, that's right.
 
-[00:08:07] Adam:  
-Ah, that's right. I mean, I have an account at one.
+[00:08:09] Adam:  
+I mean, I have an account at one.
 
 [00:08:10] Will:  
 Well, yeah, and then you have the, but then you do have the problem of like, okay, I've got a 30 pound bag of flour. How do I store this once I take the three cups out I need for my bread today or whatever it is? So
