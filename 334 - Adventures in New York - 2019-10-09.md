@@ -739,9 +739,6 @@ and I think it's hilarious when you watch a hard R from the '80s. It announces t
 [00:20:41] Will:  
 Well, that and even like PG-13 movies from the early '80s before PG-13 came on are really, really a lot. Like you have to be careful with a with like a 1982 PG.
 
-[00:20:51] Adam:  
-Oh, really?
-
 [00:20:51] Will:  
 Yeah, like I sat down. We were gonna watch. I mean, like Indian Raiders of the Lost Ark is a PG.
 

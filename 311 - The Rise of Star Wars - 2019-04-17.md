@@ -2290,9 +2290,6 @@ I hope with his opinions on the Star Wars teaser. Yeah. Yeah. I hope you can fit
 [00:45:43] Norm:  
 I think we'll try.
 
-[00:45:43] Unknown (Jeremy, Norm or Will):  
-All right.
-
 [00:45:44] Will:  
 What's on the site this week, Norm? Anything exciting?
 
