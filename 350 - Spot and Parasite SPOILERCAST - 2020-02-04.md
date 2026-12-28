@@ -701,7 +701,7 @@ And it's in theaters in the states because of the Oscar campaign.
 Yeah.
 
 [00:20:58] Norm:  
-So it is a hat on a hat, though. Which is the convention to say that you know they take something literal, and it is also the metaphor. So the fact that people live there is a class system, and people literally live under people.
+So it is a hat on a hat, though, which is the convention to say that you know they take something literal, and it is also the metaphor. So the fact that people live - there is a class system, and people literally live under people.
 
 [00:21:13] Adam:  
 Yeah.

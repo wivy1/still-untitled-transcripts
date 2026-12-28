@@ -1733,7 +1733,7 @@ That one's really good.
 I haven't seen that yet.
 
 [00:42:55] Adam:  
-I am really listen. I like I haven't yet. I've been saving it. I haven't watched the Eddie Murphy SNL performance. I mean, he's one of my favorite comedians, and my friends who are comedy writers in Hollywood, I know a couple people that know him say he is still the funniest guy. Alive, that you go over to his house as a professional comedy writer, and you're like, I shouldn't be doing this. When you see him do what he does while making breakfast, so I'm really glad he's got a big film coming out. I thought he was amazing in Showgirls, and I'd love to see him get some more current.
+I am really listen. I like I haven't yet. I've been saving it. I haven't watched the Eddie Murphy SNL performance. I mean, he's one of my favorite comedians, and my friends who are comedy writers in Hollywood, I know a couple people that know him say he is still the funniest guy alive, that you go over to his house as a professional comedy writer, and you're like, I shouldn't be doing this when you see him do what he does while making breakfast. So I'm really glad he's got a big film coming out. I thought he was amazing in Showgirls, and I'd love to see him get some more current.
 
 [00:43:28] Will:  
 Dreamgirls.

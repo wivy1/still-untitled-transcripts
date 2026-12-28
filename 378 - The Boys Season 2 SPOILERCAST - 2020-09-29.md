@@ -326,7 +326,7 @@ As a way to manipulate.
 Yeah.
 
 [00:21:43] Joey:  
-Yeah, well, that's what I was going to say. That the revealing of everything, I think that's the one thing with her that I kind of wanted a little bit. I wanted her manipulation and infiltration into him and into the whole seven to be a little bit. To be a little more subdued I felt like she kind of came out at 11, right? Like she came out and she, like snarky you said, kind of had this attitude, where my mind just automatically goes like, okay, yeah, she's gonna do something. Like it was kind of
+Yeah, well, that's what I was going to say, that the revealing of everything, I think that's the one thing with her that I kind of wanted a little bit. I wanted her manipulation and infiltration into him and into the whole seven to be a little bit - to be a little more subdued. I felt like she kind of came out at 11, right? Like she came out and she, like snarky you said, kind of had this attitude, where my mind just automatically goes like, okay, yeah, she's gonna do something. Like it was kind of
 
 [00:22:10] Norm:  
 She has a plan.
