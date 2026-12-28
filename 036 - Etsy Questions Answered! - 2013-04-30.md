@@ -590,7 +590,7 @@ Yeah.
 And that Etsy, like I've said this before, it's exactly what I would have been doing 20 years ago when I first got to San Francisco if Etsy existed back then.
 
 [00:22:26] Norm:  
-And there's an increasing number of those Etsy in-person events. Yeah.
+And there's an increasing number of those Etsy in-person events.
 
 [00:22:29] Adam:  
 Yeah.

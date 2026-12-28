@@ -851,16 +851,16 @@ At some point, I want to do one of those the cotton balls lit from the inside to
 We just did one.
 
 [00:28:48] Adam:  
-Yeah, I think I saw it over there.
+I think I saw it over there.
 
 [00:28:50] Norm:  
-We Just did one.
+We just did one.
 
 [00:28:51] Adam:  
-It’s Something I want to try.
+It’s something I want to try.
 
 [00:28:52] Norm:  
-And it’s Super fun. We'll tackle it when you’ve got some time.
+Super fun. We'll tackle it when you’ve got some time.
 
 [00:28:56] Adam:  
 Awesome.

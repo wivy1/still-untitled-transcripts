@@ -563,7 +563,7 @@ I brought it all back around.
 It's a good wrap around. Any final Comic Con thoughts before we close this? The last time we'll talk about Comic Con for at least another like 10 months.
 
 [00:21:01] Adam:  
-10 months. I will say that the - I love the culture of Comic Con. I learn, I get credit in the press for being sort of like. There's a lot of articles that are like, Adam Savage is the ultimate Comic Con cosplayer. It's so not the case. I am still a dilettante when it comes to a lot of this stuff.
+10 months. I will say that the - I love the culture of Comic Con. I learn - I get credit in the press for being sort of like - there's a lot of articles that are like, "Adam Savage is the ultimate Comic Con cosplayer." It's so not the case. I am still a dilettante when it comes to a lot of this stuff.
 
 [00:21:22] Will:  
 There are people, just to be clear, who go out in costume and go to the con. Yeah, you hit the floor for half an hour.

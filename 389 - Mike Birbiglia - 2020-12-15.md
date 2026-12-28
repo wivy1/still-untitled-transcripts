@@ -287,7 +287,7 @@ That and the gasp on the Broadway show is totally intense. Like you can hear the
 One of the fun things about it is that people have said so many parents come to the show and they go, " That's what my living room looks."
 
 [00:27:12] Adam:  
-No, it's exactly what all of our living rooms looks.
+No, it's exactly what all of our living rooms look like.
 
 [00:27:16] Norm:  
 I have that thing. Oh my god, you picked up the thing that we bought. Oh, I'm taking notes. Maybe we should buy that thing.
