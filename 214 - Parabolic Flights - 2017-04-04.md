@@ -509,7 +509,7 @@ I didn't realize when you visit an airplane boneyard, you can. They have like a 
 Sometimes. Sometimes, some not always, and the big boneyard in Tucson actually is where the military parks its old stuff. So no, there is no outlet. They auction stuff off occasionally, and there are some local places that buy that stuff and sell it. But those were all closed over the weekend.
 
 [00:25:11] Norm:  
-Ah, and a lot of those local places. I've walked in a lot of shops that repurpose a lot of airplane parts, but they always turn them into like furniture, like propellers that become coffee tables. There's a great one that Kishore and I actually saw, walked into Paris. Ends up being really expensive too when you buy something that's then been turned into a piece of art or furniture.
+Ah, and a lot of those local places, I've walked in a lot of shops that repurpose a lot of airplane parts, but they always turn them into like furniture, like propellers that become coffee tables. There's a great one that Kishore and I actually saw, walked into Paris. Ends up being really expensive too when you buy something that's then been turned into a piece of art or furniture.
 
 [00:25:31] Adam:  
 Yeah. Yeah, but it's beautiful. Like, yeah, it's beautiful stuff. Was when you hold up a piece of an airplane wing, it's always shocking how lightweight it is. I mean, obviously they built optimized for strength and weight, but it's still intense on a physical level to touch it. What's that?

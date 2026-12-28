@@ -398,7 +398,7 @@ Yeah,
 A part of the marketing process, the production process. Rogue One, especially part of the production process, is an artifact of that film being made,
 
 [00:09:36] Adam:  
-And so there's a, and there's also now a full culture that grows up each time a trailer comes out. Gizmodo and other sites, IO9, start doing articles about like, here's all the things we know. Putting it together, they build flow charts and they start looking at plot lines. And I'm never interested in that kind of discussion, so because I, it just doesn't, it doesn't enhance my movie making, movie going experience.
+And so there's a, and there's also now a full culture that grows up. Each time a trailer comes out, Gizmodo and other sites, IO9, start doing articles about like, here's all the things we know. Putting it together, they build flow charts and they start looking at plot lines. And I'm never interested in that kind of discussion, so because I, it just doesn't, it doesn't enhance my movie making, movie going experience.
 
 [00:09:59] Will:  
 So that's where I ended up. Joey did this years before any of us even considered, and he's this is why he's smarter than all of us. But when I went into Rogue One cold, I went into Arrival completely cold.

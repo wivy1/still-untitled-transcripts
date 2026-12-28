@@ -521,7 +521,7 @@ Yeah,
 And this is one of those ones where. That is a. It's a complicated issue. It's not complicated. Whoever's doing that with other people's IP is shitty, and like that's bad. But how much energy should you expend as an artist and someone who hopes to make a living from your work? How much is it worth your time to go deal with that? My thinking is, in most cases, probably not much.
 
 [00:16:39] Will:  
-I mean, that's the place that this conversation went. Is I just mostly say thanks and ignore those because it's not worth chasing those down, because the takedown process for all the different sites is involved enough that it's not worth the hassle to stop somebody from selling three T-shirts.
+I mean, that's the place that this conversation went is I just mostly say thanks and ignore those because it's not worth chasing those down, because the takedown process for all the different sites is involved enough that it's not worth the hassle to stop somebody from selling three T-shirts.
 
 [00:16:56] Norm:  
 Well, isn't that the problem with the infrastructure of that?

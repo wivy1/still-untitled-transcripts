@@ -323,7 +323,7 @@ So it's a lot of these films come out with art books. You know, the making of
 Most big aesthetically important films have some large coffee table book that associate that comes out with them.
 
 [00:10:44] Norm:  
-And this one that's coming out for Blade Runner, I don't think it's exactly out yet. They call it specifically the art and soul of Blade Runner 2049, and it was. It's not just the art of But it's really chronicles journey. How did this film get made? And it's written by. I'm apologize. I forget her name. But it's the director's partner,
+And this one that's coming out for Blade Runner, I don't think it's exactly out yet. They call it specifically the art and soul of Blade Runner 2049, and it was. It's not just the art of - but it's really chronicles journey. How did this film get made? And it's written by. I'm apologize. I forget her name. But it's the director's partner,
 
 [00:11:03] Adam:  
 Villeneuve's wife.

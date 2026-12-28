@@ -686,7 +686,7 @@ The new master is we watched not the Redux but the color of what we were watchin
 Okay.
 
 [00:22:02] Adam:  
-And it's funny. I was thinking about Zack Snyder watching this because there was a terrific article. We talked about it on the podcast about how Zack Snyder. Seems to be moving as a director always towards building a moment like Superman with his cape flowing while the people are below with a dramatic sky behind him.
+And it's funny. I was thinking about Zack Snyder watching this because there was a terrific article. We talked about it on the podcast about how Zack Snyder seems to be moving as a director always towards building a moment like Superman with his cape flowing while the people are below with a dramatic sky behind him.
 
 [00:22:20] Norm:  
 Yeah
