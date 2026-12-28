@@ -713,7 +713,7 @@ I am zero in. Of course,
 It's intense.
 
 [00:26:04] Norm:  
-Yes, and this is not a spoiler cast, and we will do a spoiler cast at some point. But I think I mean even leading up to it. Now there's gonna after show. It's probably like the most hyped up Netflix show, you know, a season two for a long time. And the first couple episodes delivers all the right '80s feels.
+Yes, and this is not a spoiler cast, and we will do a spoiler cast at some point. But I think, I mean, even leading up to it, now there's an after show. It's probably like the most hyped up Netflix show, you know, a season two for a long time. And the first couple episodes delivers all the right '80s feels.
 
 [00:26:23] Adam:  
 Yeah. Oh yeah. Yeah. No. And so my wife turns to me and she goes, " Do you want me to skip the intro?" And I'm like, " No.
