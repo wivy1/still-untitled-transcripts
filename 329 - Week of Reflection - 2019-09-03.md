@@ -962,7 +962,7 @@ It's a there's no dialogue.
 It's in one of the first fights.
 
 [00:27:02] Adam:  
-See them face off in the rain, and he manages to communicate filmically that they are standing, staring at each other, while going through exactly how a fight between them would go, and having that fight mentally.
+You see them face off in the rain, and he manages to communicate filmically that they are standing, staring at each other, while going through exactly how a fight between them would go, and having that fight mentally.
 
 [00:27:17] Norm:  
 But of course, you see the fight.

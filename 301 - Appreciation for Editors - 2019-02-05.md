@@ -181,10 +181,10 @@ amazing. You just you kind of you don't stop. You just skid until you are no lon
 [00:04:38] Will:  
 It’s a stunt.. So so I I can't talk about a lot of what goes on at Ord Camp because it's a friendie a kind of unconference thing, and I don't know if we've ever actually explained. We've talked about this a couple times before, but we've never explained what an unconference is. And it's kind of I would describe it as a super inclusive thing, depending on who how you do your invitations and stuff. Yeah. But they do a really good job of getting people of Diverse viewpoints and perspectives and backgrounds and everything, and then the people that they invite kind of determine what the topics are. So I went to sessions about playing the accordion and learning to write a song, and I went to like I there were a couple of astronauts there, so I got to go to astronaut sessions.
 
-[00:04:38] Norm:  
+[00:05:26] Norm:  
 Fantasy camp.
 
-[00:04:38] Will:  
+[00:05:27] Will:  
 There were board games and like unreleased board games and old classic stuff. Like there was a
 
 [00:05:33] Adam:  

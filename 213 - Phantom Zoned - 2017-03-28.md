@@ -239,7 +239,7 @@ Picture five of us on the bus. We are on this bus: five men and one woman. And C
 Was it Salt Lick or something like that? Do you know? We'll have to find out and put in the notes.
 
 [00:10:51] Adam:  
-Yeah, I will. I will. I will find out. The ribs had like a. Almost a peppercorn crust that was crispy and smoky, and the barbecue sauce wasn't too sweet. It had a bite to it. The pickles were amazing. It was really, it was stunning. All of us were barely talking while enjoying the spoils. So that's usually where the best meal of the day comes from. Is we have catering in the theaters, and the catering on our tour is darn fantastic. But the end of the day, after loadout, once the crew has put the show back on the trucks, that's when we get something from a local eatery, and that's often where the it's really just it's stunning.
+Yeah, I will. I will. I will find out. The ribs had like a, almost a peppercorn crust that was crispy and smoky, and the barbecue sauce wasn't too sweet. It had a bite to it. The pickles were amazing. It was really, it was stunning. All of us were barely talking while enjoying the spoils. So that's usually where the best meal of the day comes from, is we have catering in the theaters, and the catering on our tour is darn fantastic. But the end of the day, after loadout, once the crew has put the show back on the trucks, that's when we get something from a local eatery, and that's often where the it's really just it's stunning.
 
 [00:11:37] Will:  
 Is that do you guys when you do that meal? Do you kind of break down how the show went that night sometimes, or is it like family meal at a restaurant, or is it

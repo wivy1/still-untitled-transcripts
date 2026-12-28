@@ -1169,7 +1169,7 @@ Some familiar friends of Tested. So Beverly Downen.
 Beverly Downen, Downen Creative.
 
 [00:31:16] Norm:  
-Yep, yep, and some cosplayers we had met before, but. Incredible work. I don't want to spoil too much of it, but there's series of interviews coming. Gobsmacking.
+Yep, yep, and some cosplayers we had met before, but. Incredible work. I don't want to spoil too much of it, but there's a series of interviews coming. Gobsmacking.
 
 [00:31:25] Adam:  
 Yeah. So, Kristen Lomasney, part of our tested team, curated this group of cosplayers, and each one bringing unbelievable skill and totally different approaches to some amazing costumes. I saw some really nifty techniques. For instance, Beverly Downen did a Hela costume. She did Hela without the headdress.

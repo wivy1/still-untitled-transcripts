@@ -182,13 +182,13 @@ It's funny to go someplace that because you guys have done, what, seven or eight
 Something like that yeah.
 
 [00:05:56] Will:  
-Theater like it's weird to go into a place that you're so so familiar with in one context and then go some go in a completely different into a completely different context
+Theater like it's weird to go into a place that you're so so familiar with in one context and then go into a completely different context
 
 [00:06:03] Norm:  
 Well it feels like home
 
 [00:06:05] Adam:  
-But it does feel like home and then I'm downstairs and I'm like what are you doing putting the pizza in that green room the pizza goes in the other green room but those guys were really fun Joey and Ken and their crew we had a great time They did the guy who's opening for them Julian Lage also we just it was a whole day of sort of mutual admiration society and hanging out and laughing
+But it does feel like home. And then I'm downstairs and I'm like, “What are you doing putting the pizza in that green room? The pizza goes in the other green room.” But those guys were really fun. Joey and Ken and their crew we had a great time They did the guy who's opening for them Julian Lage also we just it was a whole day of sort of mutual admiration society and hanging out and laughing
 
 [00:06:24] Will:  
 That's cool
