@@ -635,7 +635,7 @@ Yeah. That Sunday afternoon sleep, that Sunday night sleep, is always one of the
 It truly is.
 
 [00:17:49] Norm:  
-You're going. You don't realize how tired you are, and then the moment you mentally realize you're done, and your feet goes up, you're out for a couple hours.
+You're going, you're going, you're going. You don't realize how tired you are, and then the moment you mentally realize you're done, and your feet goes up, you're out for a couple hours.
 
 [00:17:57] Will:  
 I mean, it's one of the only places I've ever slept. Like I I don't usually sleep on planes.

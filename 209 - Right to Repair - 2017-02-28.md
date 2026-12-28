@@ -344,7 +344,7 @@ It go and it goes right to the heart of what this is really about. Because you c
 Well, this is the nightmare dystopia that Cory Doctorow has been screaming about for two decades. So, congratulations, guys, we're there.
 
 [00:19:51] Norm:  
-And they try to build it into the EULAs, into the end user license agreements, but a lot of consumers just they don't know that they have these. We have the right to take apart. Hardware and repair hardware, and I think philosophically we would agree that, like taking apart hardware, it would actually for if for the iFixit guys, you don't own something unless you've taken it apart and put it back together. And I think you're right, Adam. Like companies like Apple, they want to lease you things. They don't want. They want you to be the product, and they want you to pay for you to be the product.
+And they try to build it into the EULAs, into the end user license agreements, but a lot of consumers just they don't know that they have these. We have the right to take apart hardware and repair hardware, and I think philosophically we would agree that, like taking apart hardware, it would actually for if for the iFixit guys, you don't own something unless you've taken it apart and put it back together. And I think you're right, Adam. Like companies like Apple, they want to lease you things. They don't want. They want you to be the product, and they want you to pay for you to be the product.
 
 [00:20:25] Adam:  
 Right.
