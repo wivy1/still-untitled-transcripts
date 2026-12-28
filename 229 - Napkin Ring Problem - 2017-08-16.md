@@ -871,7 +871,7 @@ So we've cored a solid ball the size of a tennis ball, and we're left with a rem
 [00:21:24] Unknown speaker:  
 Okay.
 
-[00:21:24] Adam:  
+[00:21:32] Adam:  
 We do the same thing to the beach ball. We cored the beach ball so that the remaining ring
 
 [00:21:39] Will:  

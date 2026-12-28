@@ -748,10 +748,10 @@ I was invited to at least three shuttle launches, yeah, I couldn't to any of the
 [00:17:39] Will:  
 Well, and the problem we had was I either worked at a magazine or worked here, and like I couldn't take a three-day trip or a seven-day trip.
 
-[00:17:39] Adam:  
+[00:17:46] Adam:  
 Right,
 
-[00:17:39] Will:  
+[00:17:46] Will:  
 Like it had to be the one or the other, and yeah,
 
 [00:17:48] Norm:  

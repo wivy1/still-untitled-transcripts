@@ -424,7 +424,7 @@ I was going to say there's a couple of additions I'd make to this list. One is t
 [00:24:14] Will:  
 Wait, is that Quicksilver or the? Oh, oh no, yeah, Quicksilver. Yeah, yes, yes, yes, yes, yes.
 
-[00:24:20] Adam:  
+[00:24:23] Adam:  
 The other movie I want to mention, which also shows San Francisco in a really elaborate way, like you really get some scale and scope of San Francisco, is Guess Who's Coming to Dinner with Spencer Tracy and Katharine Hepburn, Sidney Poitier, and they live up on the north side of Coit Tower, and you actually have a whole scene in which they drive from their house to Mel's Drive-in, and there's a whole scene in the parking lot of Mel's Drive-in, so you really get to see this whole portion of the city in the late '60s that you don't normally get to see.
 
 [00:24:57] Norm:  

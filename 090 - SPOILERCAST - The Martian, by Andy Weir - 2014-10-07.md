@@ -968,10 +968,10 @@ He didn't call it that. They ended up no, but
 To use the currently returning crew’s acceleration speed to do a gravity assist from Earth while picking up a food supply and slingshot back to Mars faster than anybody else can
 
 [00:25:14] Will:  
-Because they don't have to stop and
+Because they don't have to stop and start again.
 
 [00:25:16] Adam:  
-Start again. But there's a bit of a mutiny, and the mutiny is announced. By the Hermes three, Ares three, the Hermes ship or the Ares three crew, sending a missive to NASA saying, " Rich Parnell is a steely-eyed rocket man." Well, that's the point at which I got a little teary. I was like, "
+But there's a bit of a mutiny, and the mutiny is announced by the Hermes three, Ares three, the Hermes ship or the Ares three crew, sending a missive to NASA saying, " Rich Parnell is a steely-eyed rocket man." Well, that's the point at which I got a little teary. I was like, "
 
 [00:25:37] Will:  
 That's awesome." Well, and then there's a moment. There's a moment as the Hermes is coming into Earth where.

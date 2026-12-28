@@ -58,7 +58,7 @@ It's usually about 50 events over 10 days. This year we're two weeks long
 [00:01:15] Adam:  
 Fuck.
 
-[00:01:15] Kishore:  
+[00:01:21] Kishore:  
 Because basically, I guess I decided I wanted more gray in my beard. No, it's an awesome experience. I mean, most of my the stuff that gets me up in the morning is this idea of bringing people together and having science be part of that, but not the sole reason they're getting together. The getting together part, yeah, is the most important part. And I guess we live in a time when everyone's siloed from each other, and it seems the antithesis of that is physically getting together in the same space.
 
 [00:01:50] Adam:  
@@ -175,10 +175,10 @@ So Norm was holding a target, which was a Captain America shield, and the sausag
 [00:07:39] Adam:  
 Norm was also expressly told make sure the sausage does not hit the expensive screen behind you.
 
-[00:07:39] Norm:  
+[00:07:46] Norm:  
 Yeah.
 
-[00:07:39] Adam:  
+[00:07:46] Adam:  
 So the audience is expendable in this equation.
 
 [00:07:49] Norm:  

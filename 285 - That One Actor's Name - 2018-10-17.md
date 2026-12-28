@@ -55,10 +55,10 @@ There's no slack time in Winter Soldier. Either you're learning about about Nata
 [00:01:00] Adam:  
 It's shocking how much happens in the film. Like in the beginning of the film, I'm like, " Oh, this is the film with the elevator fight."
 
-[00:01:00] Will:  
+[00:01:06] Will:  
 Oh yeah,
 
-[00:01:00] Adam:  
+[00:01:07] Adam:  
 We got a long way to go to get there.
 
 [00:01:10] Will:  

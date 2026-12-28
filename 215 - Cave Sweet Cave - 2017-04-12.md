@@ -907,10 +907,10 @@ So viewers out there and listeners out there can go back and find that podcast a
 [00:26:08] Will:  
 I think I like well. The thing that was fun watching a second time is like the first time I was entirely on the surface,
 
-[00:26:08] Adam:  
+[00:26:15] Adam:  
 Yeah.
 
-[00:26:08] Will:  
+[00:26:15] Will:  
 And the second time I was paying attention to the structure of the film, and I'm not going to spoil it. I'm not going to spoil anything, but that is a film that very much rewards second viewings. I'm going to go back and watch Sicario again.
 
 [00:26:28] Adam:  

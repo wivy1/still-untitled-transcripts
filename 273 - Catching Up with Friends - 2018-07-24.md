@@ -628,10 +628,10 @@ And that's why the parties are like. Throwing a party last night and going to th
 [00:17:59] Norm:  
 They're social events. They're literally - it's not a place to get hammered. It's a place to literally just catch up. It's like the summer camp.
 
-[00:17:59] Adam:  
+[00:18:06] Adam:  
 Exactly.
 
-[00:17:59] Norm:  
+[00:18:07] Norm:  
 Every year, on the main floor for people who collect toys and or collect collectibles, a bunch of things I want to give shout-outs to Moebius, or at the Moebius booth, the company that made the 2001 Discovery model, they have a new one that is almost twice as long.
 
 [00:18:28] Adam:  

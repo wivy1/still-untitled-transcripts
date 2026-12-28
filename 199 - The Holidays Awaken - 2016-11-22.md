@@ -907,7 +907,7 @@ My Amazon somebody one of the Angela from the double clips. Clicks.
 [00:18:02] Norm:  
 Yeah, yeah.
 
-[00:18:02] Will:  
+[00:18:10] Will:  
 Posted a link to a sack, a 40-pound sack of Lucky Charms marshmallows you can buy on Amazon.
 
 [00:18:16] Norm:  

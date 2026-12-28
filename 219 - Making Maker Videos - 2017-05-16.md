@@ -472,10 +472,10 @@ And that's it's a permission machine in the other sense. It gives, it feels like
 [00:23:18] Adam:  
 But let's go back to the lovely world of inspiring young girls and boys to pick up tools and make things.
 
-[00:23:18] Laura Kampf:  
+[00:23:25] Laura Kampf:  
 Yeah,
 
-[00:23:18] Adam:  
+[00:23:25] Adam:  
 That is having someone say that to me under any circumstances. You inspired me to build one thing for my house or to be an engineer. That full spectrum is the most humbling and amazing thing that can happen.
 
 [00:23:36] Laura Kampf:  
@@ -631,7 +631,7 @@ So Tom Sachs was a friend of Simone's and I. says that when he can't think of wh
 [00:32:31] Laura Kampf:  
 Oh, cool.
 
-[00:32:31] Adam:  
+[00:32:40] Adam:  
 And it's like he's always made them. I, you saw my desk on my workbench. I've got a crow, a taxidermied raven. One of the things I do off camera, just for my own enjoyment, is I buy taxidermy crows and I remount them in different ways. And it's just like because I love taxidermy crows, it's like this side hobby.
 
 [00:33:01] Laura Kampf:  

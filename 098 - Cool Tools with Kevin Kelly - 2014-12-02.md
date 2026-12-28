@@ -905,7 +905,7 @@ Well, because otherwise you always will grab this. So the whole idea is to alway
 Yeah, yeah, yeah.
 
 [00:33:06] Kevin:  
-And so I have a whole box of them. Ready to go, so you can always reach and get them.
+And so I have a whole box of them, ready to go, so you can always reach and get them.
 
 [00:33:10] Will:  
 Well, so the thing I did when I switched over was, I just every time I replaced batteries, I replaced them with Eneloops

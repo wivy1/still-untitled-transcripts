@@ -274,10 +274,10 @@ Like the end of my freshman year in college, I remember loading what seemed like
 [00:06:36] Norm:  
 Totally. And for fans of Tested, I do. I did recognize a few things here and there that were born out of things that you're done on Tested. So
 
-[00:06:36] Adam:  
+[00:06:43] Adam:  
 Yes,
 
-[00:06:36] Norm:  
+[00:06:43] Norm:  
 That will be fun for
 
 [00:06:44] Adam:  

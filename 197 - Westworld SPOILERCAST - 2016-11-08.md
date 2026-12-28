@@ -1447,10 +1447,10 @@ And what would you learn about yourself in that process?
 [00:39:14] Adam:  
 Maybe, yeah so. Therein lies the end of our Westworld spoiler cast.
 
-[00:39:14] Norm:  
+[00:39:20] Norm:  
 Part one.
 
-[00:39:14] Adam:  
+[00:39:20] Adam:  
 Part one of Westworld spoiler cast.
 
 [00:39:21] Will:  
