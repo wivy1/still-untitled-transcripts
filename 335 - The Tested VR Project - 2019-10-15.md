@@ -335,7 +335,7 @@ No, it's great. It's great because that's what this kind of thing takes. It take
 So this precipice that you talk about, I think it's really interesting because I think this particular precipice has been a journey of hundreds of years, or maybe 100 something years. But panorama I was actually in your bathroom, and you have a. A picture. You have a bunch of pictures printed out. You know, that's a panorama in there of a workbench, and that kind of work has happened since the beginning of film. People have been doing panoramic photography and looking for ways to experience it. Other than a giant print, there was no way to look at it in the past.
 
 [00:26:06] Adam:  
-In fact, perhaps the inventor of cinema, Edward Muybridge, shot some incredible panoramas from the top of Nob Hill here in San Francisco in like 1875, 1880. It's like, and they would display them in galleries,
+In fact, perhaps the inventor of cinema, Eadweard Muybridge, shot some incredible panoramas from the top of Nob Hill here in San Francisco in like 1875, 1880. It's like, and they would display them in galleries,
 
 [00:26:23] Eric Cheng:  
 Right,

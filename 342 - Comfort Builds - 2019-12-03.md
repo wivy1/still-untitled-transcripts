@@ -197,7 +197,7 @@ I mean, as a transplant to San Francisco are there things on your bucket list of
 Alcatraz is totally worth doing.
 
 [00:05:39] Norm:  
-highly recommended. Book early because if you're going to be here for the weekend and you haven't booked tickets, you probably won't be able to get tickets. But now that you live here, what are the things that you like or that you found that you want to do in San Francisco?
+Highly recommended. Book early because if you're going to be here for the weekend and you haven't booked tickets, you probably won't be able to get tickets. But now that you live here, what are the things that you like or that you found that you want to do in San Francisco?
 
 [00:05:51] Jen Schachter:  
 It's interesting because I've been coming here for a long time. Like I visited family out here like 15 years ago, and I've been coming. So I've done things like. Coit Tower, and we never did Alcatraz actually, but we did like Muir Woods, and oh gosh, City Lights Books is still one of my favorite places in the whole city. So I've got a little bit of the tourist stuff under my belt already. I'm trying to think if there's anything that I really wanted to do that I have not done yet. Let's see, we did like fireworks up on Twin Peaks for Fourth of July, and you can see out over the whole city, it was foggy up there. It was really dramatic, and of course, there's a ton of stuff going on around the Mission around that time. Yeah, I missed the Day of the Dead festival that goes on right after Halloween. That's here in the Mission. That's just like really phenomenal. Have you guys been to that?

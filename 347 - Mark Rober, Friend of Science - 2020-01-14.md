@@ -1091,7 +1091,7 @@ Oh, it was a good hit, a good solid hit. No, no, no, he really laid into it. I m
 That's amazing. Yeah, he is he's exactly as advert- Like I don't know. You have experience meeting people like that a lot more than I do, and I'm sure some are like as advertised, and some are like, oh yeah, he's kind of a jerk.
 
 [00:33:55] Adam:  
-it's a mixed bag.
+It's a mixed bag.
 
 [00:33:56] Mark Rober:  
 Jimmy though, he's like the real like exactly like you like walking up to his office and stuff. He knows all the security guards. He's fist bumping all of them. He's talking about their families. He's just like the real deal.

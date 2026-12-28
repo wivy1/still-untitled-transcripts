@@ -638,7 +638,7 @@ Washing - it's still a disease vector. Washing your hands is the most effective 
 I can't believe that.
 
 [00:19:28] Adam:  
-the COVID-19 is actually encased in some fatty lipids, which are nicely dissolved by rubbing alcohol.
+The COVID-19 is actually encased in some fatty lipids, which are nicely dissolved by rubbing alcohol.
 
 [00:19:36] Will:  
 It takes a moment.
@@ -923,7 +923,7 @@ Yeah, well, and like then they also have to be able to take care of the babies a
 I am only like a couple hundred pages in.
 
 [00:25:03] Norm:  
-choosing that right when you know kids hit puberty is crazy,
+Choosing that right when you know kids hit puberty is crazy,
 
 [00:25:07] Adam:  
 Right? I mean, it's fabulous idea.

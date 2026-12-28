@@ -1028,7 +1028,7 @@ XOXO is it's not an unconference, but it is very similar vibe. Andy McMillan, wh
 Awesome.
 
 [00:30:34] Will:  
-But yeah, XOXO is a more accessible way to this. Also, there are a lot of there are a lot of unconferences around. There is people starting new ones every day. I talked to three people who are bringing unconferences to their local localities.
+But yeah, XOXO is a more accessible way to this. Also, there are a lot of unconferences around. There is people starting new ones every day. I talked to three people who are bringing unconferences to their local localities.
 
 [00:30:47] Adam:  
 We could really use one here in the Bay Area.

@@ -530,7 +530,7 @@ Ah, okay.
 If we want to get into the thing.
 
 [00:12:16] Adam:  
-yeah yeah yeah, if that's where you want to start. But what was your unearned moment?
+Yeah yeah yeah, if that's where you want to start. But what was your unearned moment?
 
 [00:12:19] Will:  
 The Hux turn. We know he's a snivelly weasel the whole time, right? But it's the most obvious setup in the world. You walk, he's in there, he has a gun. There's a couple of stormtroopers. They're about to execute you. He's like, I want to do this, and then he just guns down the stormtroopers, and he's like, I'm the spy, and you're just like, Oh, come the on.

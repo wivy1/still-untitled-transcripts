@@ -1115,7 +1115,7 @@ Chernobyl,
 Who wrote Chernobyl and Scriptnotes podcast. But very very good.
 
 [00:31:13] Adam:  
-Watchmen is doing a wonderful job. Look, I was complaining last year about TV TV shows like Westworld, where I'd finish a whole season and I felt like I watched 10 or 12 hours of 10 or 12 hours of television. I felt like I watched four.
+Watchmen is doing a wonderful job. Look, I was complaining last year about TV TV shows like Westworld, where I'd finish a whole season and I felt like I watched 10 or 12 hours of television. I felt like I watched four.
 
 [00:31:28] Will:  
 It's like plot? Right, you're just getting plot.

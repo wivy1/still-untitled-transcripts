@@ -809,7 +809,7 @@ The ways in which those radii intersect with the parallel lines describes a sine
 I still think it's the simulation. You can tell me this all you want, but you know.
 
 [00:19:32] Adam:  
-so it was delightful. Matt has become a pal, and we had Brady Haran on the podcast just a few weeks ago, and I love. Look, I'm a serial enthusiast, so I love when someone is able to show me the depth of why something's even more interesting than I thought it was. Right when we find out something like, " Oh, did you know the drive shaft of ships is a really weird science that no one understands, that you know is way deeper than you thought? Like, take me there." And Numberphile and mathematics has been that for the last couple of years, and like I've said on this one on the podcast before, but my wife has actually leaned over to me while we're surfing, co-surfing, and watching stuff in bed together. She's watching something, I'm watching something. She'll turn around to me and go, " Are you actually getting choked up about what looks like a geometry video?" And I'm like, " Yes, geometry is really beautiful."
+So it was delightful. Matt has become a pal, and we had Brady Haran on the podcast just a few weeks ago, and I love. Look, I'm a serial enthusiast, so I love when someone is able to show me the depth of why something's even more interesting than I thought it was. Right when we find out something like, " Oh, did you know the drive shaft of ships is a really weird science that no one understands, that you know is way deeper than you thought? Like, take me there." And Numberphile and mathematics has been that for the last couple of years, and like I've said on this one on the podcast before, but my wife has actually leaned over to me while we're surfing, co-surfing, and watching stuff in bed together. She's watching something, I'm watching something. She'll turn around to me and go, " Are you actually getting choked up about what looks like a geometry video?" And I'm like, " Yes, geometry is really beautiful."
 
 [00:20:26] Norm:  
 And that wasn't the last thing that you guys did together, so there will be more to come.
@@ -950,7 +950,7 @@ It was just to be clear, Northern California. The power has gone out at my house
 Yeah, and still didn't help them not burn down the state.
 
 [00:24:56] Will:  
-still didn't help them not burn down the state. But look, that's a whole other can of worms. That's a politics podcast for another day. Yeah, it was. It was really. It was. Like we were going to go for a bike ride, and we turned, got out, and we're like, " No, I'm no, it's too windy."
+Still didn't help them not burn down the state. But look, that's a whole other can of worms. That's a politics podcast for another day. Yeah, it was. It was really. It was. Like we were going to go for a bike ride, and we turned, got out, and we're like, " No, I'm no, it's too windy."
 
 [00:25:09] Adam:  
 Yeah,

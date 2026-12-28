@@ -923,7 +923,7 @@ Philosophical question.
 no, and from his perspective,
 
 [00:25:57] Adam:  
-I'm not sure I agree. And I would point out that I think actually the one bit of free will Doctor Manhattan does, I think this entire series is predicated on Doctor Manhattan's first meeting with Angela Abar, and. His understanding that in meeting her six months after they fall in love, she's going to say, " What are you risking?" and then he is literally going to risk everything. And that I think that the central message of the film is this beautiful description of love as leaving a part of yourself in the people that you. This actually choking me up as I say it. Him leaving the egg for her is both a leaving of his powers with the person most equipped to see the world for what it is and to actually do something good with those powers.
+I'm not sure I agree. And I would point out that I think actually the one bit of free will Doctor Manhattan does, I think this entire series is predicated on Doctor Manhattan's first meeting with Angela Abar, and his understanding that in meeting her six months after they fall in love, she's going to say, " What are you risking?" and then he is literally going to risk everything. And that I think that the central message of the film is this beautiful description of love as leaving a part of yourself in the people that you. This actually choking me up as I say it. Him leaving the egg for her is both a leaving of his powers with the person most equipped to see the world for what it is and to actually do something good with those powers.
 
 [00:26:46] Norm:  
 And an acknowledgement, because he is unimaginative,

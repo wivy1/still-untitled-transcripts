@@ -98,7 +98,7 @@ Thanks, Amazon.
 Thank you, Amazon. Thank you for keeping one of the best shows on television up and running. I'll tell you, the first time I visited was at the end of season two. I famously get killed at the end of season two in the atmosphere of Venus. But there's easily twice as many sets now as there were in season two. I mean, not only twice as many sets, but I got lost on a set. I got lost in Fred Johnson's office with all the attached spaceship parts. I like couldn't find my way out for a second, which was awesome.
 
 [00:03:05] Norm:  
-you're not talking about in the soundstage. You got lost in a set.
+You're not talking about in the soundstage. You got lost in a set.
 
 [00:03:09] Adam:  
 I got lost in a set in a soundstage for a minute because I couldn't figure out which way was out. And I mean, look, I got to interview the actors. I got to interview a bunch of Steven Strait, Dominique Tipper, and Wes Chatham, and they agreed. The more set you have around you, the easier it makes your job as an actor

@@ -734,7 +734,7 @@ the main protagonist family is a husband and a wife and their son and their adul
 Yes.
 
 [00:22:06] Adam:  
-the son is a university student.
+The son is a university student.
 
 [00:22:08] Norm:  
 Mm hmm.
@@ -797,7 +797,7 @@ And the other family is a very wealthy family.
 Yeah, so the Kim family is the poor family, and then the wealthy family is the Park family, and
 
 [00:23:10] Adam:  
-the Park family lives in this. Amazing architectural masterpiece of a house,
+the Park family lives in this amazing architectural masterpiece of a house,
 
 [00:23:14] Norm:  
 which was a completely constructed set.
@@ -1178,7 +1178,7 @@ Yes,
 and the Kim family is talking about her as, Oh man, she's there before them. She's in.
 
 [00:33:27] Will:  
-they love her.
+They love her.
 
 [00:33:27] Adam:  
 That's her house.
@@ -1253,7 +1253,7 @@ They're poors
 They are.
 
 [00:34:50] Adam:  
-and this is when you immediately cut back to the Kims back at home, realizing that they are going to all need to shower with different products and not cross pollinate. And that's when you realize they are deeply committed to this ruse and to taking it very very far. And so very shortly after that, the rich family, if we hadn't made this clear, the Parks are super rich. The Kims super poor. The Parks family goes on a camping trip,
+And this is when you immediately cut back to the Kims back at home, realizing that they are going to all need to shower with different products and not cross pollinate. And that's when you realize they are deeply committed to this ruse and to taking it very very far. And so very shortly after that, the rich family, if we hadn't made this clear, the Parks are super rich. The Kims super poor. The Parks family goes on a camping trip,
 
 [00:35:16] Norm:  
 Mm hmm.
@@ -1439,7 +1439,7 @@ And then. There's a point in the film when the camera flashes back to what the s
 I'm getting chills.
 
 [00:38:33] Adam:  
-you're looking at the stairs to the basement, which have already been like a character in the film.
+You're looking at the stairs to the basement, which have already been like a character in the film.
 
 [00:38:37] Norm:  
 And it's late at night. It's the classic kids. When you're a little child, you're scared of what's in the basement. And it's late at night. He's going to find some food in the fridge. And this is when the husband would sneak and steal some food. They show the black, the emptiness of the cavity of the stairwell.
