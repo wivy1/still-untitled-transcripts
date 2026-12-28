@@ -79,8 +79,8 @@ It is. I've said this before, but there is a way in which all the ways in which 
 [00:02:33] Karen Savage:  
 And I remember you calling me up and telling me, " Oh my god, you never warned me that I will never have a peaceful moment again for the rest of my life."
 
-[00:02:40] Unknown speaker, Norm or Adam:  
-[unclear: Get your sleep in when you can / That wasn't exactly true.]
+[00:02:40] Norm:  
+Get your sleep in when you can.
 
 [00:02:42] Karen Savage:  
 It was more. I mean, you meant more that you were you loved them so much that you were a hostage to fortune at this point now more than you ever had been, and it's a rare discovery.

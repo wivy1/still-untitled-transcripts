@@ -389,7 +389,7 @@ I was like, this is bad parenting. But I’m only gonna have this for a couple m
 Yeah, we don't know. Like, there's obviously a lot of science and research to figure out what is right for different age groups and with this sort of stuff. But I know that all of our efforts and Rony's real ambition is to make sure it's human friendly at every level, at the physiological level. So, I think it's probably pretty good.
 
 [00:15:10] Will:  
-And I feel like the with painting stuff on the real world is a little bit less scary in terms of like the reason you don't put kids in VRs because they don't really fully develop binocular vision until an age that we’re not entirely sure of. And it seems like when you're painting things on top of the real world, it's. I think it's probably. This is my non-scientific thought, but my hunch is that it's [unclear: less affecting / less effective]
+And I feel like the with painting stuff on the real world is a little bit less scary in terms of like the reason you don't put kids in VRs because they don't really fully develop binocular vision until an age that we’re not entirely sure of. And it seems like when you're painting things on top of the real world, it's. I think it's probably. This is my non-scientific thought, but my hunch is that it's less effective
 
 [00:15:30] Greg:  
 Yeah, the yeah, I'd have to get we'd have to get technical and probably get in trouble.

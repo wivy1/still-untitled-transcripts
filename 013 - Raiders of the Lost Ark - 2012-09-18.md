@@ -635,7 +635,10 @@ Big Trouble in Little China.
 Yes. Yeah. Silkwood. I grew up with Kurt.
 
 [00:19:37] Will:  
-The Computer Who Wore Tennis Shoes.
+The Computer
+
+[00:19:37] Adam:  
+Who Wore Tennis Shoes.
 
 [00:19:38] Adam:  
 Oh. I'm going all the way back.

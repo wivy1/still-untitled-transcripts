@@ -338,7 +338,7 @@ That's right. I was thinking about that because, you is there a market for tiny 
 Well, and actually, the Daily recently, Michael Barbaro on the Daily did an extensive dive into how much information is being tracked on you, and it shocked even me, who seem who feel I feel like I keep a pretty good eye on this stuff, and I still felt that what they came back with was, oh, whoa,
 
 [00:12:49] Norm:  
-[unclear: and I thought about / This is from the New York Times].
+This is from the New York Times.
 
 [00:12:49] Will:  
 It was a New York Times article.
