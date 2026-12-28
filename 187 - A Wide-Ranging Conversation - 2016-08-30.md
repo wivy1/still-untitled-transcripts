@@ -35,7 +35,7 @@ No, I'm leaving out some details
 I think we need to take a step back, yeah, because what you do is kind of cargo cultish, right?
 
 [00:02:03] Tom:  
-sure a cargo cult is is sort of a Anthropological term used to describe a culture that's adapted and morphed by another one. The most famous is is the John Frum cult, or maybe there's a movie called The Gods Must Be Crazy, where the local or the Aboriginal people find a Coke bottle that falls from the sky and worship it because it can be used for as a rolling pin and screws up their entire economy. It comes from a text about the Yamo Yamo Mamo Indians who called iron axes for Stone Age Indians. Where anthropologists introduced iron axes into a Stone Age society and totally fucked up the economy.
+Sure a cargo cult is is sort of a Anthropological term used to describe a culture that's adapted and morphed by another one. The most famous is is the John Frum cult, or maybe there's a movie called The Gods Must Be Crazy, where the local or the Aboriginal people find a Coke bottle that falls from the sky and worship it because it can be used for as a rolling pin and screws up their entire economy. It comes from a text about the Yamo Yamo Mamo Indians who called iron axes for Stone Age Indians. Where anthropologists introduced iron axes into a Stone Age society and totally fucked up the economy.
 
 [00:02:49] Will:  
 Hold on, they did this on purpose?
@@ -71,7 +71,7 @@ And you're an artist.
 I'm not. I'm not cool enough to be an artist. I feel
 
 [00:05:02] Tom:  
-you're an artist because your robots are self proclaimed shit. What do you call shit robots?
+You're an artist because your robots are self proclaimed shit. What do you call shit robots?
 
 [00:05:10] Simone:  
 Shitty robots. Not I. I Google translated a headline on a Spanish article, and it said " Simone Giertz builds robot of shit." They're not made of shit. They're shitty robots. But I mean, because you have this like whole thought process around it, and this very like good way to talk about what you do. This beautiful way of talking about what you do. Do you feel that that's like telling the story of what you do is a big part of your artistry, or is it mainly the art itself?
@@ -98,7 +98,7 @@ Well, you remember watching the TV replay of the memory of
 the thing. Right, and it all kind of mushes together. So I was three,
 
 [00:07:39] Will:  
-okay,
+Okay,
 
 [00:07:39] Tom:  
 when it happened, but I don't really remember. But I watched Star Trek, and I've seen
@@ -188,7 +188,7 @@ It's not art.
 the expression of nausea, I've never heard so perfectly articulated. I think I have to rewind. I rewind and watch you gag on the smell because in movies and photography, it's impossible to represent smell. Like you ever see any movie, and you can tell that it's a bad smelling scene, you never get a sense of it. But that movie,
 
 [00:10:55] Will:  
-yeah, you knew that you didn't want to be in that room.
+Yeah, you knew that you didn't want to be in that room.
 
 [00:10:57] Tom:  
 Yeah, yeah.
@@ -209,7 +209,7 @@ So September 16 at Yerba Buena Center for the Arts on Mission and 3rd will be la
 A subject, as in,
 
 [00:11:37] Tom:  
-we don't really know what lies beneath the ocean beneath the frozen crust of Europa.
+We don't really know what lies beneath the ocean beneath the frozen crust of Europa.
 
 [00:11:43] Will:  
 Well, I mean, Arthur Clarke said, " Don't go there." Right.
@@ -218,7 +218,7 @@ Well, I mean, Arthur Clarke said, " Don't go there." Right.
 Right. Use these in peace. All these other, all
 
 [00:11:48] Will:  
-these belong to you.
+These belong to you.
 
 [00:11:50] Tom:  
 Use them in peace, but this one doesn't. And we say, " Fuck that." We're going.
@@ -245,7 +245,7 @@ how are you feeling about the exhibit? Are you excited about it? Are you nervous
 I'm really excited. We have the best installation crew, Tessa Freeman, director of installation, has been kicking ass for months. Dorothy Davila, the curator, has been leading an amazing, amazing team of people. We've got dozens of people working over at YBCA right now. We've got mission control section being set up on Wednesday. We have a historical section of earlier Sachs works with a timeline. We even have Logjam Cafe, where you can come buy a cup of coffee that we collaborated with. With we've got Lofted Coffee from Bushwick, Brooklyn, because we're bringing up representing East Coast. And
 
 [00:12:54] Will:  
-no gang signs, please, Tom.
+No gang signs, please, Tom.
 
 [00:12:55] Tom:  
 And
@@ -329,7 +329,7 @@ And the, which one's the Mentat prayer?
 It's by,
 
 [00:15:47] Will:  
-it's Frank Herbert, right?
+It's Frank Herbert, right?
 
 [00:15:48] Tom:  
 It's well, it's actually David David Lynch wrote it. It's not actually in the book, but they you know they stuck it in. It's by Will Alone. I set my mind in motion. Is by the juice of Sapho that lips acquire. Stains that thoughts acquire speed. It is by will alone I set my mind in motion.
@@ -359,7 +359,7 @@ I mean, when I so when I haven't seen anything you've made in person. I don't. I
 ortho fiber,
 
 [00:20:11] Will:  
-right?
+Right?
 
 [00:20:11] Tom:  
 Or this one is out of Cuben fiber,
@@ -392,7 +392,7 @@ I did it because I love punk culture, and like I was introduced to ska and new w
 It's early 2000s,
 
 [00:23:01] Tom:  
-yeah, it's awful, and it's and also those things were better made then, so it was. So I didn't really view it as art or creativity. It was just something that I did that had an honest connection with my life, and I think all we're looking for is authenticity. And I would argue that you are an artist because if you're making a shitty robot that addresses issues of femininity and like lipstick
+Yeah, it's awful, and it's and also those things were better made then, so it was. So I didn't really view it as art or creativity. It was just something that I did that had an honest connection with my life, and I think all we're looking for is authenticity. And I would argue that you are an artist because if you're making a shitty robot that addresses issues of femininity and like lipstick
 
 [00:23:30] Will:  
 Makeup application?
@@ -431,7 +431,7 @@ because it like catches my hair.
 That was that. What? Yeah, it was like got tangled. That
 
 [00:24:30] Simone:  
-yeah, it got tangled.
+Yeah, it got tangled.
 
 [00:24:30] Tom:  
 Okay,
@@ -485,7 +485,7 @@ I stopped.
 Yeah,
 
 [00:25:27] Simone:  
-yeah, he stopped.
+Yeah, he stopped.
 
 [00:25:27] Tom:  
 Yeah,
@@ -497,7 +497,7 @@ but if you had a shaving robot. Built by me.
 Oh yeah,
 
 [00:25:33] Simone:  
-it would be so much easier.
+It would be so much easier.
 
 [00:25:36] Will:  
 Yeah, okay.
@@ -533,7 +533,7 @@ This will be a great video. Everybody will love this. It's what they've been wan
 Fuck feminine robots.
 
 [00:25:48] Will:  
-I think that's as good a place as any to. To wrap it up today, we should explain why Adam's not here. I realize,
+I think that's as good a place as any to wrap it up today, we should explain why Adam's not here. I realize,
 
 [00:26:09] Simone:  
 and why you're wearing headphones and we're not wearing headphones.
@@ -596,7 +596,7 @@ Yep.
 Which
 
 [00:27:17] Tom:  
-oh, we were supposed to speak about that because there's an amazing scene where in
+Oh, we were supposed to speak about that because there's an amazing scene where in
 
 [00:27:21] Will:  
 in Close Encounters,
@@ -623,7 +623,7 @@ at the top. Yeah. I mean, narrow lenses, long lenses, or something. So on that n
 Yeah,
 
 [00:29:43] Tom:  
-we should always talk about Star Trek.
+We should always talk about Star Trek.
 
 [00:29:45] Will:  
 We can talk about Star Trek next time if you want.
@@ -632,7 +632,7 @@ We can talk about Star Trek next time if you want.
 If you want,
 
 [00:29:48] Will:  
-okay. Well, We'll be back next week with more. See you guys then.
+Okay. Well, We'll be back next week with more. See you guys then.
 
 [00:29:50] Tom:  
 Bye.

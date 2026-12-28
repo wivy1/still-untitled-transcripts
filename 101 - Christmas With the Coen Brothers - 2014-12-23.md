@@ -47,7 +47,7 @@ Yeah.
 Or, you know.
 
 [00:00:52] Adam:  
-impossible. Yeah, Miller's Crossing is an early film. I think it's their third or second film. I mean, it's really, really early.
+Impossible. Yeah, Miller's Crossing is an early film. I think it's their third or second film. I mean, it's really, really early.
 
 [00:01:02] Will:  
 So before raising Arizona, then?
@@ -164,7 +164,7 @@ I got it.
 Yeah,
 
 [00:03:08] Will:  
-you're gonna make a Carmen Sandiego hat, but with fish instead of fruit.
+You're gonna make a Carmen Sandiego hat, but with fish instead of fruit.
 
 [00:03:08] Adam:  
 No,
@@ -194,7 +194,7 @@ True detectives.
 Yeah,
 
 [00:03:33] Adam:  
-yeah.
+Yeah.
 
 [00:03:33] Norm:  
 Memory edition.
@@ -215,7 +215,7 @@ Yeah.
 So
 
 [00:03:44] Will:  
-what would you like to see Adam do with these fish?
+What would you like to see Adam do with these fish?
 
 [00:03:47] Adam:  
 I have no idea.
@@ -248,7 +248,7 @@ best gift giver ever.
 And so it's always
 
 [00:04:17] Adam:  
-have you done that?
+Have you done that?
 
 [00:04:17] Norm:  
 Oh yeah.
@@ -269,7 +269,7 @@ But it's not drinking, but just like sleepy. Yeah. Like any time.
 Yeah. Oh
 
 [00:04:29] Will:  
-yeah. Like two weeks later, a package comes. You open it what the hell is this? And then it's some taxidermy fish.
+Yeah. Like two weeks later, a package comes. You open it what the hell is this? And then it's some taxidermy fish.
 
 [00:04:33] Adam:  
 Oh well, that happens all the time.
@@ -377,7 +377,7 @@ Yeah, but
 that's they sold you the plans. Also, the plans.
 
 [00:06:08] Adam:  
-you need a photo. This was literally one photo, all that you need to know.
+You need a photo. This was literally one photo, all that you need to know.
 
 [00:06:14] Will:  
 So I got my Estes rocket kit from the back of a Boys' Life or something like that. Oh yeah, that was not a ripoff.
@@ -449,7 +449,7 @@ try canceling your AOL dial in.
 Oh, right,
 
 [00:08:57] Will:  
-right. I got still
+Right. I got still
 
 [00:08:59] Adam:  
 something like 20% of their actual annual income is that
@@ -482,7 +482,7 @@ But I think Norm is right. The analogy is a direct one.
 Yes,
 
 [00:09:25] Adam:  
-it's exploiting a market that doesn't know. It's figuring out a way to make money from a market that is completely naive.
+It's exploiting a market that doesn't know. It's figuring out a way to make money from a market that is completely naive.
 
 [00:09:33] Will:  
 But with the magazines, what they're trying to do is make it easier for you to just keep paying than to cancel. What the in app purchase is doing is triggering psychological levers that you probably don't know exist to get you to keep hitting
@@ -512,7 +512,7 @@ it's time to talk about Christmas.
 It's Christmas, guys, and
 
 [00:09:57] Adam:  
-well done. That might be the best segue ever.
+Well done. That might be the best segue ever.
 
 [00:09:59] Will:  
 Most inappropriate for sure. So it's the week before Christmas.
@@ -524,7 +524,7 @@ It is.
 And for us, it's the week before Thanksgiving. Still,
 
 [00:10:07] Adam:  
-it is.
+It is.
 
 [00:10:07] Will:  
 So we're recording this in the past.
@@ -563,7 +563,7 @@ I ordered a turkey this weekend. Let me tell you, I may miss a bunch of other th
 Next week,
 
 [00:10:29] Adam:  
-this is why I can't have nice things. I let's see.
+This is why I can't have nice things. I let's see.
 
 [00:10:33] Norm:  
 Is today Monday?
@@ -632,7 +632,7 @@ Did you meet anybody?
 Probably
 
 [00:11:19] Will:  
-okay. We'll talk about that next week.
+Okay. We'll talk about that next week.
 
 [00:11:25] Norm:  
 Wow!
@@ -887,7 +887,7 @@ Maybe not a hot air balloon. Yeah, exactly.
 That's a
 
 [00:16:50] Will:  
-exactly.
+Exactly.
 
 [00:16:50] Norm:  
 Look, honey, that's a 20-year experience.
@@ -1097,7 +1097,7 @@ Well, because the thing about a gift guide is what it promises is is universal a
 Yeah, and that's actually why I will start to look. Being on tour is great for Christmas because I am in different cities every day, and I will start to look for things and just see what sort of captures my idea, rather than you know scrambling around San Francisco. Although San Francisco,
 
 [00:23:11] Will:  
-it's a good gift city.
+It's a good gift city.
 
 [00:23:12] Adam:  
 It is a great San Francisco is a great gift city, and I will tell you there is a great gift store here.
@@ -1124,7 +1124,7 @@ It's on Potrero and like 14th,
 15th,
 
 [00:23:27] Will:  
-maybe 15th. Yeah, you've been there. We pick something up there one time.
+Maybe 15th. Yeah, you've been there. We pick something up there one time.
 
 [00:23:30] Adam:  
 Amazing!
@@ -1187,7 +1187,7 @@ Another great one is the books printed. Printed books like from Apple, which is 
 Oh,
 
 [00:25:03] Norm:  
-we should get some last minute tips.
+We should get some last minute tips.
 
 [00:25:05] Adam:  
 Last minute tips.
@@ -1310,7 +1310,7 @@ They've been, the people, they've been attempted to be flapped by everybody
 and at that time of year they deal with a lot of extemporaneous situations.
 
 [00:27:45] Adam:  
-you guys, you're staying in town.
+You guys, you're staying in town.
 
 [00:27:47] Will:  
 I'm probably staying in town. We haven't decided yet for sure. We're we're we might punt at the last minute and go to the East Coast. But do you
@@ -1367,7 +1367,7 @@ he has the. Oh,
 he's the Rohan,
 
 [00:28:38] Norm:  
-right? Yeah, he's the blonde, blonde Urban.
+Right? Yeah, he's the blonde, blonde Urban.
 
 [00:28:40] Adam:  
 Yes,
@@ -1439,7 +1439,7 @@ I would. I would go to a Karl Urban. I mean, somebody else has to go. I believe 
 without his involvement, see if he shows up. Yeah,
 
 [00:29:45] Will:  
-yeah. It's like waiting for Guffman beats.
+Yeah. It's like waiting for Guffman beats.
 
 [00:29:47] Adam:  
 I don't think you should cut this part out. I think this. You think we should
@@ -1496,7 +1496,7 @@ Yeah, yeah. There's so much SVU.
 So many episodes.
 
 [00:30:41] Will:  
-yeah. I mean, at this point,
+Yeah. I mean, at this point,
 
 [00:30:41] Adam:  
 Detective Unstabler,
@@ -1595,7 +1595,7 @@ That's the thing. You can go to a bookstore. I'm sure they still exist.
 That's one of the things that I used to like. Well,
 
 [00:32:08] Adam:  
-you can go to real bookstores, and I mean non-chain bookstores like Dogeared Books in the Mission or Green Apple over in the Sunset, and find old copies. If someone has a favorite book, buy them a first edition of it. Yeah, that is a great. Gift. It's a lovely. I bought Julia a limited edition of only. They were only printed 50 books of this poem, " Morning in Suburbia," by her favorite poet. And I bought a. I bought one of the monographs signed by the poet, and it was not crazy, crazy expensive.
+You can go to real bookstores, and I mean non-chain bookstores like Dogeared Books in the Mission or Green Apple over in the Sunset, and find old copies. If someone has a favorite book, buy them a first edition of it. Yeah, that is a great. Gift. It's a lovely. I bought Julia a limited edition of only. They were only printed 50 books of this poem, " Morning in Suburbia," by her favorite poet. And I bought a. I bought one of the monographs signed by the poet, and it was not crazy, crazy expensive.
 
 [00:32:38] Will:  
 Well, and I mean, we always talk about Etsy in this context.
@@ -1607,7 +1607,7 @@ John Ashbery is the name of that poet. I realized it would be stupid to elide th
 We always talk about Etsy. It's a little late for Etsy, maybe sometimes not, depending on when we post
 
 [00:32:51] Adam:  
-this week, couple weeks. Yeah, it gets kind of late, but there's also a lot of people prepped for the holidays on Etsy, and in general, gift giving via Etsy, phenomenal. And I've talked about this endlessly on the podcast. It's just I love buying Christmas presents on Etsy.
+This week, couple weeks. Yeah, it gets kind of late, but there's also a lot of people prepped for the holidays on Etsy, and in general, gift giving via Etsy, phenomenal. And I've talked about this endlessly on the podcast. It's just I love buying Christmas presents on Etsy.
 
 [00:33:07] Will:  
 We, I was used to buy TV shows for people like favorite, favorite. There was a year that I gave everybody copies of Freaks and Geeks.
@@ -1649,7 +1649,7 @@ I do a lot of that. I'm terrible. I'm terrible. Yeah.
 And the best gift is one that you know there's only one, and you decide to buy it for them. Yeah, and not for
 
 [00:34:09] Adam:  
-you. But the best gifts are always ones that you want. Yeah. Right. Those are. That's a lovely thing. I really enjoyed that. What about New Year's? Should we talk about New Year's?
+You. But the best gifts are always ones that you want. Yeah. Right. Those are. That's a lovely thing. I really enjoyed that. What about New Year's? Should we talk about New Year's?
 
 [00:34:19] Will:  
 New Year. I have a. Two year old, so I'll be watching Dick Clark and the ball drop and all that business, most likely. Well, I guess I'm not watching Dick Clark. Sorry, Dick. R.I.P.

@@ -98,7 +98,7 @@ It's a real city.
 I love it a little bit. Yeah.
 
 [00:00:54] Adam:  
-Well, there are a lot of great food and great stores, and craftspeople have moved into Cleveland. Cost of living is very low and what you end up with. Is a midwestern city that is very urbane and very familiar to a coastal attached person like me, like myself. I felt very at home in Cleveland.
+Well, there are a lot of great food and great stores, and craftspeople have moved into Cleveland. Cost of living is very low and what you end up with is a midwestern city that is very urbane and very familiar to a coastal attached person like me, like myself. I felt very at home in Cleveland.
 
 [00:01:14] Will:  
 It's on the Ohio River, right?
@@ -320,7 +320,7 @@ Whatever it was, however many, however, whatever degree to which n is more than 
 I love Michael Caine, but damn,
 
 [00:04:45] Norm:  
-it's still a Gatorade commercial or Nike commercial, one of those.
+It's still a Gatorade commercial or Nike commercial, one of those.
 
 [00:04:48] Adam:  
 But,
@@ -536,7 +536,7 @@ Right?
 I mean, it is a phenomenal film. And while I like the fourth one better,
 
 [00:10:31] Adam:  
-yeah,
+Yeah,
 
 [00:10:31] Frank:  
 which was the one in Abu Dhabi.
@@ -572,7 +572,7 @@ and Alias,
 terrific show. Alias and Lost,
 
 [00:11:00] Norm:  
-yeah.
+Yeah.
 
 [00:11:01] Adam:  
 Actually, I reached out to Damon Lindelof and said, " You know, if they need an R2-D2, I've got one."
@@ -656,7 +656,7 @@ It’s dark.
 Yeah,
 
 [00:14:19] Norm:  
-it's dark stuff.
+It's dark stuff.
 
 [00:14:21] Adam:  
 And yet it's also a great movie. So I like the idea that that we go back, do we see Han Solo again 30 years later? I mean, he is the he's the rogue's rogue man. He's the one of my favorite characters in film.
@@ -704,7 +704,7 @@ Pinewood,
 Pinewood, right? Seeing the flyovers of that - I mean, my favorite ship in the whole world - I seriously considered flying to London and trying to get a visit to the set just to see it.
 
 [00:16:13] Norm:  
-outside the gates.
+Outside the gates.
 
 [00:16:14] Adam:  
 Oh, but, Abrams has made it clear he is going practical as much as possible. Give the actors real environments to work in, but also - and I'm not even positive that that means he's going to do motion control ship filming and stuff. It's probably hard to justify the expense of moco rigs given how inexpensive CG is. And frankly, I'm not sure you'd see the difference in the hands of a great director. But the idea that we'd be seeing practical effects, practical droids, actors in real environments really excites me.
@@ -863,7 +863,7 @@ It looks like a spheroid with a thing on top.
 Yeah, I did. But that's the one part that bugged me. But again,
 
 [00:22:17] Frank:  
-oh, I was going to say I had heard that there was. It's like a it's like got a an arm or something that controls it, and that arm gets painted out, so it is like practically no. But it's still augmented by something
+Oh, I was going to say I had heard that there was. It's like a it's like got a an arm or something that controls it, and that arm gets painted out, so it is like practically no. But it's still augmented by something
 
 [00:22:28] Will:  
 To make that
@@ -926,7 +926,7 @@ And you know that look on his face, that look of like he's running away.
 Yeah,
 
 [00:24:11] Norm:  
-it reminds me so much of you know.
+It reminds me so much of you know.
 
 [00:24:18] Adam:  
 It does
@@ -950,7 +950,7 @@ Clips in that don't give anything away.
 Oh, you, I I think that JJ.
 
 [00:24:39] Adam:  
-no, so I think that they were carefully chosen, and JJ is he's absolutely doing what his job is. If you were JJ, there's a point at which the studio in
+No, so I think that they were carefully chosen, and JJ is he's absolutely doing what his job is. If you were JJ, there's a point at which the studio in
 
 [00:24:49] Frank:  
 obeying Disney marketing.
@@ -1082,7 +1082,7 @@ And that's a good idea not to do it anymore.
 Oh, you can't do that anymore. But
 
 [00:27:35] Norm:  
-yeah, back in those days, send your letters in for story ideas. I'll take your.
+Yeah, back in those days, send your letters in for story ideas. I'll take your.
 
 [00:27:39] Adam:  
 Luke and Han find themselves stranded in a cabin over the weekend. Is that where they ended up? Is that where? Oh boy! All the storms washed out the road. Looks like we're going to be here for a while.
@@ -1103,7 +1103,7 @@ Seems like a good one, yeah. Thank you guys for listening. Thanks for coming by,
 Talk about Star Wars slash fic,
 
 [00:27:59] Will:  
-yeah. If you'd like to support the podcast, go to iTunes and write us a review. Like us on Facebook. Like us on YouTube.
+Yeah. If you'd like to support the podcast, go to iTunes and write us a review. Like us on Facebook. Like us on YouTube.
 
 [00:28:06] Frank:  
 And listen to Creature Geek. Also.

@@ -197,7 +197,7 @@ I finally have seen the hateful eight.
 Ah,
 
 [00:03:12] Norm:  
-it's a long trail.
+It's a long trail.
 
 [00:03:13] Will:  
 I know it was a long. It's been a long road. First off, I've seen two things lately that are worth talking about. We're not going to talk about Anomalisa today because I don't think either of you've seen it yet.
@@ -305,7 +305,7 @@ It was a really important call.
 Now, the food service. Do
 
 [00:05:13] Will:  
-you know who I am?
+You know who I am?
 
 [00:05:14] Norm:  
 Oh no! Oh boy, the food service at these type of theaters is a great part of the experience, and the waitstaff is trained to. They come in at a specific time at the movie, so it's not to distract you. They kind of ninja around.
@@ -359,7 +359,7 @@ I don't know if I want to watch that for a movie I'm really, really invested in 
 I. So I found in the small theater, and we had kind of the bad seats in the small. So we're in the first row up near the front for Anomalisa,
 
 [00:06:17] Adam:  
-right?
+Right?
 
 [00:06:17] Will:  
 And it's a super, super short film. It's like 78 minutes or something. I didn't mind at all. Like I was so invested in the thing, and the projection was really nice, and they did a good job with it.
@@ -374,7 +374,7 @@ It's three o'clock now. You can probably make it over there and back. Um. Yeah, 
 Yeah,
 
 [00:06:50] Will:  
-right. Yeah, that's my new go to.
+Right. Yeah, that's my new go to.
 
 [00:06:53] Adam:  
 And for just personally for me, they're like five blocks from my house,
@@ -386,7 +386,7 @@ and the tickets were cheap too.
 Yeah,
 
 [00:06:57] Will:  
-it was like $10.
+It was like $10.
 
 [00:06:59] Adam:  
 It's a great place.
@@ -422,10 +422,10 @@ Those movies are perfect for second run and special events like Zombie Night or.
 I think we should host a tested event there. I
 
 [00:07:29] Will:  
-would love to. I think that would be rad.
+Would love to. I think that would be rad.
 
 [00:07:31] Norm:  
-we'll figure that out. Yeah,
+We'll figure that out. Yeah,
 
 [00:07:32] Will:  
 Can I come?
@@ -446,7 +446,7 @@ So what did you think of Hateful Eight? The other movie you saw.
 Well, Anomalisa is great. You should watch it. Hateful Eight is
 
 [00:07:42] Norm:  
-is this a spoiler cast?
+Is this a spoiler cast?
 
 [00:07:44] Adam:  
 For Hateful Eight, yes, I think it should be.
@@ -482,7 +482,7 @@ What do you what did you what was your takeaway about what was so compelling?
 So I saw the I didn't see the roadshow version
 
 [00:08:22] Adam:  
-right
+Right
 
 [00:08:22] Will:  
 because it was gone by the time I got around to leaving the house. And the thing that struck me well, a there's amazing character performances right.
@@ -500,7 +500,7 @@ I know, I think that at this point we could start within a couple of minutes her
 And we talked about the Alamo first, so there's like there's 10 minutes of podcast for people who haven't seen the movie yet. I like so I thought that the turn you know at the moment in the roadhouse in the haberdashery where you realize oh none of the people that were in the haberdashery at the beginning are what they seemed
 
 [00:09:11] Adam:  
-right.
+Right.
 
 [00:09:11] Norm:  
 What was that? You mean is that the flashback
@@ -512,7 +512,7 @@ after the flashback when you realize
 So just post the intermission is when that happens
 
 [00:09:14] Will:  
-right
+Right
 
 [00:09:14] Adam:  
 The roadshow.
@@ -689,7 +689,7 @@ Oh, like actually cold, cold, cold. Not cold emotionally.
 No, both. At times, both. I like the cabin atmosphere to it. What I really wanted to, after watching it, was because the story of how this movie got made is also interesting, right? Because the script was leaked,
 
 [00:12:56] Unknown speaker:  
-right?
+Right?
 
 [00:12:57] Norm:  
 And he said he would never do the movie because the script was leaked. And then
@@ -704,13 +704,13 @@ years back. And then so what got the movie made, or what compelled Tarantino to 
 I would love to see the first what two parts that are that happened on the trail, in that
 
 [00:13:48] Adam:  
-yeah, it was - it’s absolutely beautiful.
+Yeah, it was - it’s absolutely beautiful.
 
 [00:13:48] Will:  
 Yeah,
 
 [00:13:48] Adam:  
-it's totally gorgeous.
+It's totally gorgeous.
 
 [00:13:51] Norm:  
 But the thing I've walked away from it, and I liked it. Excuse me. I don't think it's high up there in his pantheon of movies. I really want to see later on this become a theater, a play, because it is the one room,
@@ -728,7 +728,7 @@ and there's there are moments like -
 You can do without the whole traveling to the yeah
 
 [00:14:11] Will:  
-yeah. It just happens when he arrives.
+Yeah. It just happens when he arrives.
 
 [00:14:13] Norm:  
 There's a whole you know. It almost seems like you wrote it for that. You have the people leaving the room, coming back in the room, people doing things on their own when you have other people interacting.
@@ -761,7 +761,7 @@ And you don't see in the 70 mill either. But I'm saying, as a play, you could
 you might be able to block it. Yeah,
 
 [00:15:18] Norm:  
-you can have that as part of the story.
+You can have that as part of the story.
 
 [00:15:20] Adam:  
 There's something I really loved. So, a key bit in the film is that Sam Jackson has the Lincoln letter, supposedly the letter written to him from Abraham Lincoln, and it features fairly heavily between him and Kurt Russell's character. And at a certain point. Walter Scoggins, who, by the way, gets a standout as like an amazing performance in this.
@@ -785,7 +785,7 @@ Yeah.
 Oh
 
 [00:16:55] Adam:  
-yeah!
+Yeah!
 
 [00:16:55] Norm:  
 Yeah, I didn't think of that.
@@ -812,7 +812,7 @@ Right,
 but the rest of it, reading later, almost all of the other characters that had the turn, it was foreshadowed pretty heavily. Some one character or another knew something was up with all of them,
 
 [00:17:39] Adam:  
-right, right, right.
+Right, right, right.
 
 [00:17:39] Will:  
 And it was there. I, it's. To be honest, it's the kind of movie that I said I would have turned around and gone back and rewatched again just because I wanted to unpack the performances after having, you know, the first viewing is for plot, the second one is for the individual performances.
@@ -833,25 +833,25 @@ That made me want to go experience it again, looking at it from the front of the
 There's a hierarchy. I mean, the hierarchy is clear, right? Because Sam Jackson. says, look, Hattie doesn't allow Mexicans in her establishment,
 
 [00:18:23] Adam:  
-right? Right,
+Right? Right,
 
 [00:18:23] Will:  
 and you like you go down there, and then you realize that Jennifer Jason Leigh is somewhere below the any of the men,
 
 [00:18:40] Adam:  
-right, right?
+Right, right?
 
 [00:18:40] Will:  
 Until you realize maybe not so much,
 
 [00:18:40] Adam:  
-yeah.
+Yeah.
 
 [00:18:40] Will:  
 It's an interesting,
 
 [00:18:44] Norm:  
-yeah. As much as they get along, Kurt Russell and Sam Jackson do their relationship. It's also clear the context of that
+Yeah. As much as they get along, Kurt Russell and Sam Jackson do their relationship. It's also clear the context of that
 
 [00:18:44] Adam:  
 right?
@@ -890,13 +890,13 @@ I don’t know.
 If she knows the cameras are rolling,
 
 [00:19:53] Adam:  
-it was a mistake. This wasn't. This wasn't. I'm so method. I believe this was a genuine from what I've read.
+It was a mistake. This wasn't. This wasn't. I'm so method. I believe this was a genuine from what I've read.
 
 [00:19:58] Norm:  
 What I’m saying, but from her perspective in that moment,
 
 [00:19:58] Adam:  
-right?
+Right?
 
 [00:19:58] Norm:  
 She has an. Like she has the option to give the delivery. She could have broken character,
@@ -998,7 +998,7 @@ Oh, Django lives, doesn't he?
 Yeah,
 
 [00:23:59] Norm:  
-they ride off.
+They ride off.
 
 [00:24:00] Adam:  
 It's as bleak as Reservoir Dogs. Okay, so I'm going to go back to saying that I think Quentin was really like going back to. He's thinking. Let me go back to my roots. Let me start and think about a bleak movie that takes place in a single room.
@@ -1136,13 +1136,13 @@ I want to. Maybe I'll listen to it again.
 I'm. I’m probably going to listen. It's been a month or two since I read it.
 
 [00:27:22] Adam:  
-I'm going away for. Seven days, so I got to bring some books with me.
+I'm going away for seven days, so I got to bring some books with me.
 
 [00:27:26] Norm:  
 All right,
 
 [00:27:27] Will:  
-there you go. See you guys next week.
+There you go. See you guys next week.
 
 [00:27:28] Adam:  
 Thanks, guys.

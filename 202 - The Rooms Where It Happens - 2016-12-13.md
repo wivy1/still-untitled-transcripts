@@ -23,7 +23,7 @@ Wow, we're in a non-traditional seating layout here again.
 We are, and your voice is a little muted today. It just sounds a little bit sort of in the higher register.
 
 [00:00:56] Will:  
-Well, so I've been going to vocal therapy, and I've learned to use the front of my voice and. Take breaths so I can use breath the entire way through, which is where I was causing most of my problems.
+Well, so I've been going to vocal therapy, and I've learned to use the front of my voice and take breaths so I can use breath the entire way through, which is where I was causing most of my problems.
 
 [00:01:08] Norm:  
 You didn't breathe when you were talking.
@@ -233,7 +233,7 @@ But you were there working in addition to attending the party,
 I think a lot of people don't realize. I mean, you see the White House, whether it's portrayed in media or entertainment, as a place for a showy place, but it is also a place of work.
 
 [00:07:09] Adam:  
-Yeah, it's a place of work, and. It's tiny, and the Eisenhower Office Building next door is also. I mean, it's a big building, but there's a ton of people in it, and there's not a lot of space for all of them.
+Yeah, it's a place of work, and it's tiny, and the Eisenhower Office Building next door is also. I mean, it's a big building, but there's a ton of people in it, and there's not a lot of space for all of them.
 
 [00:07:19] Will:  
 It's very like it's. So I went the last time I was there was 20 years ago. It's been a little while, but but the Eisenhower especially feels like almost like a university, like an administrative building in a university because there's just all these endless linoleum or not linoleum but tile yeah floors.
@@ -578,7 +578,7 @@ Oh, sorry. Yes,
 and I know you're. You did a collaboration with him there, but how was he? You guys talked about the show, visiting.
 
 [00:17:47] Adam:  
-No, we so we were working on a. I'm not sure how much I can say about this project right yet. It's going to it's tested. It's going to benefit from this interview that we did. We talked about movies as viewers, as lovers of movies. We also talked about a bunch of Guillermo's favorite movies, and I watched in preparation. I had the list ahead of time. I watched a bunch of his favorite movies, and man it's a really amazing film education to watch movies like Vampire and. The Spirit of the Beehive.
+No, we so we were working on a. I'm not sure how much I can say about this project right yet. It's going to it's tested. It's going to benefit from this interview that we did. We talked about movies as viewers, as lovers of movies. We also talked about a bunch of Guillermo's favorite movies, and I watched in preparation. I had the list ahead of time. I watched a bunch of his favorite movies, and man it's a really amazing film education to watch movies like Vampire and The Spirit of the Beehive.
 
 [00:18:18] Will:  
 I've never even heard of the Spirit of the Beehive.
@@ -1241,7 +1241,7 @@ Exactly. That's how it
 works. [unclear: The seasons align, right? / The season’s at the line, right?]
 
 [00:35:10] Adam:  
-You know that I found out that in Ecuador, summer and winter happen at the same time, but. Because the country straddles the equator,
+You know that I found out that in Ecuador, summer and winter happen at the same time, but because the country straddles the equator,
 
 [00:35:15] Will:  
 it's just always summer. There's no winter,

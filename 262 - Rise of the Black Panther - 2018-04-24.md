@@ -224,7 +224,7 @@ So you've seen it, right? And he says the tension is between tradition and innov
 So I mean, each of us gets to each of us imbibes the different media and fiction and nonfiction that we do to help us help ourselves parse the world. And it sounds like the same thing's happening to you in writing it.
 
 [00:22:59] Evan:  
-Yeah, it's you know it's funny. Like the first issue of Rise of Black Panther, I had narrated by T'Challa's birth mother and his. Adopted mother because I was raised by a single mom and you know like yeah mechanically in the story it serves a certain purpose but like you know it it was a way for me to work out my own grief over my mom not being here anymore acknowledging you know that I wouldn't be here doing what I was doing without her you know you work out your stuff in the series you know I was able to sneak in my twin brother and my sister as characters in the book
+Yeah, it's you know it's funny. Like the first issue of Rise of Black Panther, I had narrated by T'Challa's birth mother and his adopted mother because I was raised by a single mom and you know like yeah mechanically in the story it serves a certain purpose but like you know it it was a way for me to work out my own grief over my mom not being here anymore acknowledging you know that I wouldn't be here doing what I was doing without her you know you work out your stuff in the series you know I was able to sneak in my twin brother and my sister as characters in the book
 
 [00:22:59] Adam:  
 that's awesome

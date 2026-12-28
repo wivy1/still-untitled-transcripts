@@ -104,7 +104,7 @@ Mr. Nagata.
 So what do you do on the road? Like last year, we were in Canada, I think. Yeah, on the road for Thanksgiving.
 
 [00:01:58] Adam:  
-last two years, we've been in Canada during Thanksgiving, and this year I believe on Thanksgiving proper we might. Be in Ontario. I can't quite remember.
+Last two years, we've been in Canada during Thanksgiving, and this year I believe on Thanksgiving proper we might. Be in Ontario. I can't quite remember.
 
 [00:02:05] Norm:  
 Wow!
@@ -113,7 +113,7 @@ Wow!
 But
 
 [00:02:06] Norm:  
-they had their Thanksgiving a while ago.
+They had their Thanksgiving a while ago.
 
 [00:02:08] Adam:  
 Yeah,
@@ -170,7 +170,7 @@ Yes.
 Yeah. Anyway. Um, Okay. So,
 
 [00:03:33] Norm:  
-so what do you do in Canada on the road for Thanksgiving.
+So what do you do in Canada on the road for Thanksgiving.
 
 [00:03:34] Adam:  
 Well, on the road we work six day weeks.
@@ -275,7 +275,7 @@ No, we've been brought cookies before. Some we've eaten, some we haven't.
 Yeah, it's the Halloween candy analysis. You look at the house, you look at the person, you're like, I don't know about this one. Thanks, though.
 
 [00:06:28] Adam:  
-maybe not. Yeah,
+Maybe not. Yeah,
 
 [00:06:29] Will:  
 I'm a little weird about eating. When we get people send us food all the time at Tested, and for a long time we just ate it without thinking about it. Then somebody was like, Are you out of your fucking mind?
@@ -377,7 +377,7 @@ Well, so the thing, the nice thing about pool is it's an application of practice
 Thinking through the table, thinking through, yeah,
 
 [00:09:33] Will:  
-yeah, yeah, and it is like it is a sport. I mean, there's a conversation.
+Yeah, yeah, and it is like it is a sport. I mean, there's a conversation.
 
 [00:09:39] Adam:  
 There's a physicality to it, right? No, there's a definite physicality. to it.
@@ -434,7 +434,7 @@ Oh, really? They talk about the development of the first industrial plastic.
 Yes,
 
 [00:11:40] Adam:  
-it's a great story.
+It's a great story.
 
 [00:11:41] Will:  
 Might have been a Radiolab, but I think it was.
@@ -464,7 +464,7 @@ I started running through practice drills, and in fact, until I so I then played
 and trick shots,
 
 [00:13:18] Will:  
-yeah, 15 ball,
+Yeah, 15 ball,
 
 [00:13:20] Adam:  
 15 ball,
@@ -503,13 +503,13 @@ No way. Yeah. So you really like yeah, it's a wonderful education, and it's brin
 But the thing about it is, so I, for a while when I was in Tennessee before I moved here, I lived down the street from a pool hall, and it became it was the neighborhood bar first, and then I was like, well I'd play pool, and I was there long enough to know who I should and shouldn’t play,
 
 [00:15:17] Adam:  
-yeah,
+Yeah,
 
 [00:15:17] Will:  
 and then almost got in trouble, right? Because I got in and I played a couple of games and I was real real bad, and then it kind of the switch flipped back on, and I was like, okay, I can do this again, and the dude thought I was hustling him,
 
 [00:15:29] Adam:  
-yeah,
+Yeah,
 
 [00:15:30] Will:  
 and like I almost took a beating in the parking lot at the pool hall.

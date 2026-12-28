@@ -689,7 +689,7 @@ So yeah, it's fine. We can spoil away.
 Well, let's do a couple minutes of non-spoilery talk. It's been so the background for The Shape of Water. Guillermo del Toro. It's his 10th film. He has done you know previous to this. I think his last two films were Crimson Peak and then Pacific Rim. And this is apparently an idea that he had festering in his head while the making of Pacific Rim, kind of like the Universal monster movie he's always wanted to make.
 
 [00:14:53] Adam:  
-He said it to me. It was his version of. Creature from the Black Lagoon,
+He said it to me. It was his version of Creature from the Black Lagoon,
 
 [00:14:56] Norm:  
 right? And that movie and that creature is probably one of the most influential creatures for special effects artists and horror directors. It's

@@ -89,7 +89,7 @@ I can't imagine it would.
 Remember, there's one weird spot. If you do that,
 
 [00:02:08] Will:  
-well, there's some missing sequences. There's like a fair amount of missing time, right?
+Well, there's some missing sequences. There's like a fair amount of missing time, right?
 
 [00:02:11] Adam:  
 Yeah,
@@ -206,7 +206,7 @@ Really?
 Yeah,
 
 [00:05:58] Adam:  
-it's amazing.
+It's amazing.
 
 [00:05:59] Will:  
 It's what like three and a half hours long, four hours long.
@@ -281,7 +281,7 @@ Right, that's it. The chance of me messing that up when I program it, or it mess
 Right,
 
 [00:08:20] Will:  
-is too high for me.
+Is too high for me.
 
 [00:08:22] Adam:  
 I agree. I totally agree.
@@ -326,10 +326,10 @@ Yeah, me too.
 We don't ever have to send that text. The hey, when are you going to be here? Text because you can see,
 
 [00:10:18] Adam:  
-right,
+Right,
 
 [00:10:18] Will:  
-right, right. You don't worry like if somebody hasn't called or you're running late or whatever. You just go look. Like oh, still at the grocery store. She'll be here when she gets here.
+Right, right. You don't worry like if somebody hasn't called or you're running late or whatever. You just go look. Like oh, still at the grocery store. She'll be here when she gets here.
 
 [00:10:25] Adam:  
 Exactly.
@@ -365,7 +365,7 @@ The thing that I love well, two things you said a long time ago, I think on the 
 Well, that happened almost immediately with Jason Reitman,
 
 [00:12:49] Will:  
-right?
+Right?
 
 [00:12:49] Adam:  
 You know,
@@ -398,7 +398,7 @@ Nice.
 Then that's like these are the things that they do for fun or for a living,
 
 [00:13:57] Adam:  
-right?
+Right?
 
 [00:13:57] Will:  
 I love finding out about that stuff because it's super fascinating.
@@ -416,13 +416,13 @@ Yeah, yeah.
 Is that a European thing? Really,
 
 [00:14:36] Adam:  
-it is. It's very European. So you can have a whole dinner party with people who don't know each other, and almost no one will find out what each other does for a living by the end of the night because it's not a standard question. It's just a cultural difference, and it's a definitive difference. And in America, where we tend to identify very deeply with our careers with our jobs, that's not necessarily the case the world over.
+It is. It's very European. So you can have a whole dinner party with people who don't know each other, and almost no one will find out what each other does for a living by the end of the night because it's not a standard question. It's just a cultural difference, and it's a definitive difference. And in America, where we tend to identify very deeply with our careers with our jobs, that's not necessarily the case the world over.
 
 [00:15:01] Will:  
 It's funny. This started for me because I had such a phenomenally difficult time explaining what I do for a living without sounding like a crazy person. Yeah. That I just stopped asking because then you avoid the question back,
 
 [00:15:13] Adam:  
-right?
+Right?
 
 [00:15:14] Will:  
 But it ended up being a good conversational gambit,
@@ -440,7 +440,7 @@ Oh yeah, and but the thing is, is I also then avoid what do you do as a question
 Yeah, you can't slow play that,
 
 [00:15:40] Adam:  
-right? No.
+Right? No.
 
 [00:15:40] Will:  
 Oh yeah, I've been on TV for last 13 or 14 years. No big deal.
@@ -479,7 +479,7 @@ So yeah, avoid talking about work, and then when they do get there, that's this 
 Somewhere in there is an answer. You can take home.
 
 [00:17:05] Will:  
-work it out. Andrew Murphy. Or stoppable Murph. Stop. That's a pretty good Twitter handle too.
+Work it out. Andrew Murphy. Or stoppable Murph. Stop. That's a pretty good Twitter handle too.
 
 [00:17:14] Adam:  
 Stoppable Murph.
@@ -488,7 +488,7 @@ Stoppable Murph.
 I mean,
 
 [00:17:16] Adam:  
-is that an alternate reality to?
+Is that an alternate reality to?
 
 [00:17:19] Will:  
 I assume that one day he'll level up and become unstoppable Murph.
@@ -581,10 +581,10 @@ Did you? Is Android's Dream the one that starts with the description of the extr
 No,
 
 [00:18:59] Will:  
-that must be Agent to the Stars. Agent to the Stars is another Scalzi book about. An alien race that is unpleasant looking by human standards, who comes to L.A. and gets an Ari Gold type character to be their agent,
+that must be Agent to the Stars. Agent to the Stars is another Scalzi book about an alien race that is unpleasant looking by human standards, who comes to L.A. and gets an Ari Gold type character to be their agent,
 
 [00:19:14] Adam:  
-yeah,
+Yeah,
 
 [00:19:14] Will:  
 to slowly seed humanity to make them ready for first encounter through pop culture.
@@ -608,7 +608,7 @@ Oh, nifty!
 Right, right, right. Yeah, it's a good. It's the kind of thing you don't think about, but then you're like, oh
 
 [00:19:42] Adam:  
-yeah, okay,
+Yeah, okay,
 
 [00:19:43] Will:  
 tiny blue dot. Who knew? You should read King Killer. They are.
@@ -707,7 +707,7 @@ Scott Martin asked how we got how you guys got involved with us.
 Yeah,
 
 [00:21:44] Will:  
-we haven't really talked about that, have we?
+We haven't really talked about that, have we?
 
 [00:21:45] Adam:  
 No, no, we haven't.
@@ -818,7 +818,7 @@ Yeah, don't want to go to the Blade Runner world.
 No,
 
 [00:24:18] Adam:  
-no,
+No,
 
 [00:24:19] Will:  
 Alien seems like a bad way to go.
@@ -842,7 +842,7 @@ Not so bad. That's it's still pretty darn good.
 You write your own story,
 
 [00:24:39] Adam:  
-totally, totally.
+Totally, totally.
 
 [00:24:41] Will:  
 What about? We could go some weird meta level. Do you see Stranger than Fiction?
@@ -980,7 +980,7 @@ Bill Prady is one of the is created Big Bang Theory with Chuck Lorre and was got
 So I when I saw him we were at his party at Comic Con
 
 [00:27:45] Adam:  
-yeah
+Yeah
 
 [00:27:45] Will:  
 and I saw him and it was really all I could do to be like man I'm really glad you're doing the Muppets don't fuck it up or I will come for you.
@@ -1019,7 +1019,7 @@ Why don't you just take a picture, or you just want them searchable?
 I want them searchable, and sometimes I am writing things down like sing along. And like, I know what that means,
 
 [00:29:13] Will:  
-yeah, of course.
+Yeah, of course.
 
 [00:29:13] Adam:  
 But it's not going to be clear to me in a week or in a month, so I have to get it down. I'm just literally like, so when I go to concerts or stage shows, I get ideas for my stage show. And I was at Weird Al last week here in San Francisco, and that was wonderful. And then two nights ago, I took the boys, Thing One and Thing Two, to see Billy Joel at Pac Bell Park.
@@ -1214,7 +1214,7 @@ Oh my god! Wow.
 Anyway,
 
 [00:36:37] Adam:  
-that was the that was an older time.
+That was the that was an older time.
 
 [00:36:40] Will:  
 Well standards change, times evolve. What once was just a Tuesday afternoon is now crippling alcoholism. There you go.

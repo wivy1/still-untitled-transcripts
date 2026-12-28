@@ -29,7 +29,7 @@ it just happened this morning. That the Force Awakens Japanese international tra
 But it's such a
 
 [00:01:08] Norm:  
-well, we when we talked about the trailer last time, we were praising J. J. Abrams the amount of control he has over the trailers. But it's an international movie, so footage clips in there, and there's actually one. I think IGN did an edit of all the scenes you've seen from all the trailers.
+Well, we when we talked about the trailer last time, we were praising J. J. Abrams the amount of control he has over the trailers. But it's an international movie, so footage clips in there, and there's actually one. I think IGN did an edit of all the scenes you've seen from all the trailers.
 
 [00:01:25] Adam:  
 Oh, really?
@@ -107,7 +107,7 @@ Yes. I don't know if you want to take them up on that, but we can discuss it off
 Let's discuss this offline because yes is the answer, but I'd be looking at a matinee because
 
 [00:03:23] Will:  
-yeah, you have to work at night. It turns out
+Yeah, you have to work at night. It turns out
 
 [00:03:23] Adam:  
 Yeah.
@@ -161,7 +161,7 @@ Oh my goodness!
 What an amazing San Francisco Fresno the 18th. The fates are aligned. They're dueling. Hey,
 
 [00:04:33] Adam:  
-nice. Well done, Will.
+Nice. Well done, Will.
 
 [00:04:34] Will:  
 I have moments.
@@ -197,7 +197,7 @@ It's out there.
 It's out there. Oh, that's huge.
 
 [00:05:01] Adam:  
-the other thing that came out yesterday. Yeah, was the second Hateful Eight trailer. That's right.
+The other thing that came out yesterday. Yeah, was the second Hateful Eight trailer. That's right.
 
 [00:05:01] Unknown speaker:  
 I haven’t seen it.
@@ -257,7 +257,7 @@ but it's a stage play.
 Okay. Kurt Russell
 
 [00:05:41] Will:  
-is Madsen in it?
+Is Madsen in it?
 
 [00:05:42] Adam:  
 Michael Madsen is in it. God, who else? Who else am I forgetting? Jennifer Jason Leigh.
@@ -338,7 +338,7 @@ On the inside, the padding on the inside, yeah, really nice.
 It's really, really like
 
 [00:07:31] Norm:  
-yeah, That looks comfy.
+Yeah, That looks comfy.
 
 [00:07:31] Adam:  
 like you'd imagine a real thing might look, and it has an incredible substance and weight to it.
@@ -419,19 +419,19 @@ They're gone now. They're not in the movie anymore. Sy Snootles and Max Rebo got
 What
 
 [00:09:14] Will:  
-you got to go to the internet and get the Harmy’s to get Noodles back?
+You got to go to the internet and get the Harmy’s to get Noodles back?
 
 [00:09:17] Adam:  
 What was
 
 [00:09:18] Norm:  
-okay?
+Okay?
 
 [00:09:18] Will:  
 Sorry,
 
 [00:09:19] Norm:  
-yeah. There are also new posters for the Force Awakens.
+Yeah. There are also new posters for the Force Awakens.
 
 [00:09:22] Adam:  
 There are.
@@ -443,7 +443,7 @@ Yeah, I’m not the biggest fan of them.
 No,
 
 [00:09:24] Norm:  
-those headshots.
+Those headshots.
 
 [00:09:25] Will:  
 They're gorgeous headshots.
@@ -569,7 +569,7 @@ It's one of Matt Damon's finest early films.
 And Ed Norton. It's great. John Malkovich with the worst Russian accent in film history, but so exciting,
 
 [00:12:15] Will:  
-so menacing. Nothing now. There's nothing worse than a bad Russian accent to make you a little terrified.
+So menacing. Nothing now. There's nothing worse than a bad Russian accent to make you a little terrified.
 
 [00:12:21] Adam:  
 Totally true.
@@ -806,13 +806,13 @@ Can I guess? Can I guess what you're going to say? You're going to say The Shini
 I actually
 
 [00:18:40] Norm:  
-no no from the filming from your film.
+No no from the filming from your film.
 
 [00:18:42] Will:  
-oh from MythBusters
+Oh from MythBusters
 
 [00:18:43] Norm:  
-yes
+Yes
 
 [00:18:43] Adam:  
 so sorry actually
@@ -821,13 +821,13 @@ so sorry actually
 maybe I am reading it wrong let's let's make it a two part question
 
 [00:18:48] Adam:  
-yeah
+Yeah
 
 [00:18:48] Norm:  
 if you could go back and revisit any of the places you've gone and produced on for MythBusters
 
 [00:18:53] Adam:  
-oh
+Oh
 
 [00:18:53] Norm:  
 where would you want to go back and then the B part question maybe which I think is what he was asking is for actual film
@@ -836,7 +836,7 @@ where would you want to go back and then the B part question maybe which I think
 So we get a lot of production value out of MythBusters without ever really having to travel for the most part, we've done 95% of what we needed to do here in San Francisco or within a day's drive we did get to travel to Africa in the mid 2000s
 
 [00:19:14] Will:  
-oh wow
+Oh wow
 
 [00:19:14] Adam:  
 for one of the Shark Week episodes we spent almost two weeks in Simonstown South Africa on False Bay where the great white sharks leap all the way out of the water and I got to watch that happen right in front of me like right over there
@@ -854,7 +854,7 @@ got it.
 That was amazing. Being in Africa was the only time I've been was astounding and really sort of life changing. Afterwards we went to an amazing reserve called the Shamwari Nature Preserve. We did a safari, and it was incredible. I would totally go back there in a heartbeat. If I could visit any film set,
 
 [00:19:57] Norm:  
-yeah, film set or production,
+Yeah, film set or production,
 
 [00:19:59] Adam:  
 I mean, it'd be hard to pass up just wanting to visit the Millennium Falcon on the original set of Star Wars. And it's The Shining is an interesting one, but I might find myself more interested in visiting the set of 2001 simply because of this. I don't know.. That was the first thing that came to my mind.
@@ -983,7 +983,7 @@ Yeah, he seemed really nice. He partook in the cosplay contest. Casper Van Dien 
 Wouldn’t they do
 
 [00:25:09] Adam:  
-you can okay, I'm going to tell the story. You know what Jamie Hyneman did on Halloween?
+You can okay, I'm going to tell the story. You know what Jamie Hyneman did on Halloween?
 
 [00:25:14] Norm:  
 What did he do on Halloween?
@@ -992,7 +992,7 @@ What did he do on Halloween?
 Um,
 
 [00:25:16] Will:  
-this year?
+This year?
 
 [00:25:17] Adam:  
 Yeah.
@@ -1031,7 +1031,7 @@ Wow. It's like those children's stories when the monsters come out on Halloween,
 Wow,
 
 [00:25:50] Adam:  
-wow.
+Wow.
 
 [00:25:50] Will:  
 " Norm, I'm the one that's a short timer. You better watch out.
@@ -1106,16 +1106,16 @@ we have to look into that.
 you should
 
 [00:30:30] Adam:  
-oh yeah yeah
+Oh yeah yeah
 
 [00:30:30] Will:  
 I'll introduce you guys
 
 [00:30:32] Adam:  
-totally
+Totally
 
 [00:30:33] Norm:  
-cool well we answered. Two to three questions. Wow, I think it's a good rate. I like. I mean, the quality of questions and
+Cool well we answered. Two to three questions. Wow, I think it's a good rate. I like. I mean, the quality of questions and
 
 [00:30:40] Adam:  
 the quality of questions is terrific. And yeah, these are involved answers. We yeah

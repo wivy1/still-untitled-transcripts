@@ -68,7 +68,7 @@ Statistically, you'd have to.
 Yeah, exactly.
 
 [00:02:40] Will:  
-limited number of fish in the barrel.
+Limited number of fish in the barrel.
 
 [00:02:41] Norm:  
 Adam Savage baseball card. I have a crush on every girl,
@@ -230,7 +230,7 @@ So did a lot of other kids.
 Yeah. Wow. But also imagine. That if he was still there in 2006, and he was teaching me in 1985, it
 
 [00:06:13] Will:  
-was a completely different science back then.
+Was a completely different science back then.
 
 [00:06:16] Frank Ippolito:  
 Right, he's a thousand years old.
@@ -278,10 +278,10 @@ in my high school,
 but I, but
 
 [00:07:00] Norm:  
-yeah, I
+Yeah, I
 
 [00:07:01] Will:  
-don't know.
+Don't know.
 
 [00:07:01] Norm:  
 They're not just, the things that happen in the teachers' lounge and the things they say, like. Like just
@@ -476,7 +476,7 @@ look, normally we were selling between 2,000 and 3,000 tickets out on the tour, 
 Well, we were sitting fairly back in the audience. It looked like a full house because they had spaced everybody out really, really nicely. They
 
 [00:10:16] Adam:  
-did a really good job with it. So that show, which I was worried - you know - I have tons of friends in LA. I brought dozens and dozens of them to that show, and I wanted it to be a good show. And I was very gratified that the energy in the house felt really vital and vibrant. And we - it was really, I think, one of the best shows of the tour.
+Did a really good job with it. So that show, which I was worried - you know - I have tons of friends in LA. I brought dozens and dozens of them to that show, and I wanted it to be a good show. And I was very gratified that the energy in the house felt really vital and vibrant. And we - it was really, I think, one of the best shows of the tour.
 
 [00:10:33] Will:  
 I mean, if you've never stood on stage and done a show like that where people are coming to see you, like the worst fear is that you stand up there and there's like 55 people in the audience and nobody laughs.
@@ -557,7 +557,7 @@ Yeah, Tennessee.
 But
 
 [00:12:38] Will:  
-you're not supposed to make fun of the South anymore, Adam. There were comments. Were there? Oh yeah.
+You're not supposed to make fun of the South anymore, Adam. There were comments. Were there? Oh yeah.
 
 [00:12:46] Adam:  
 Anyway,
@@ -740,7 +740,7 @@ Well, you guys, I would
 love to learn if any of you people are archival mold makers, contact me. I want to come see your stuff. I want to chat and
 
 [00:19:08] Adam:  
-yeah, man,
+Yeah, man,
 
 [00:19:09] Frank Ippolito:  
 be your friend.
@@ -938,7 +938,7 @@ It was a great tour. It was really really fun. We're doing it again in the. We'r
 In the states or
 
 [00:24:10] Adam:  
-yeah, in the states.
+Yeah, in the states.
 
 [00:24:11] Frank Ippolito:  
 Are you gonna do one in Europe ever?
@@ -965,7 +965,7 @@ What do they do?
 A month? They sent They send a container over there, and then yeah,
 
 [00:24:46] Adam:  
-yeah, it's got to leave like eight weeks beforehand.
+Yeah, it's got to leave like eight weeks beforehand.
 
 [00:24:49] Frank Ippolito:  
 Yeah, I've helped them pack those containers before. Wow,
@@ -1061,7 +1061,7 @@ It does. But watching the Master Chef Junior, I was just like, oh my god, those 
 Well, but here's the thing: is
 
 [00:27:00] Will:  
-they have to be a lighter touch.
+They have to be a lighter touch.
 
 [00:27:01] Adam:  
 It’s a completely different atmosphere.
@@ -1121,7 +1121,7 @@ There's none of that. There's none of that. This is, I've - what I've heard is t
 While I agree with your assessment of the show,
 
 [00:29:56] Adam:  
-don't tell me anything about the finale. By the way.
+Don't tell me anything about the finale. By the way.
 
 [00:29:58] Frank Ippolito:  
 Okay. I think that I have these like really kind of weird like PTSD flashbacks when I see that because I see how things are edited and how things are cut, and I'm like. Oh my God! I know what those guys are going through. I know what they're not showing. Like you can feel what they're not showing, and because I've been in that situation, I'm just like, Oh my God! These kids are going to be so worked over after this.

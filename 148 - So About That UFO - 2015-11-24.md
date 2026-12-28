@@ -53,7 +53,7 @@ I'll need some.
 Maybe. Maybe.
 
 [00:01:24] Adam:  
-one of my favorite parts of we got to do a video about this. Yeah, his replica of the brass flashlight with the correct acid etching in the side. He did it all himself.
+One of my favorite parts of we got to do a video about this. Yeah, his replica of the brass flashlight with the correct acid etching in the side. He did it all himself.
 
 [00:01:37] Will:  
 God, That’s beautiful. and serial number one seven zero one because he's an enormous nerd.
@@ -71,7 +71,7 @@ You. That's an interesting question. I hadn't thought about it. I mean, referenc
 At a certain distance, it won't matter as much,
 
 [00:02:05] Adam:  
-right?
+Right?
 
 [00:02:05] Norm:  
 And you can get some scale.
@@ -92,7 +92,7 @@ Longer, longer, flatter, fewer, less barrel distortion.
 Yeah, yeah,
 
 [00:02:39] Will:  
-yeah. Should we talk about this weekend for us?
+Yeah. Should we talk about this weekend for us?
 
 [00:02:44] Adam:  
 Yes.
@@ -224,7 +224,7 @@ I mean, right? Nobody who has goats could possibly be bad.
 No,
 
 [00:05:31] Norm:  
-you know, my fear is that he's the person that Neal Stephenson is referencing.
+You know, my fear is that he's the person that Neal Stephenson is referencing.
 
 [00:05:35] Adam:  
 You think he's Dub?
@@ -251,7 +251,7 @@ Yeah, or Carl Zimmerman.
 Yeah, this is
 
 [00:05:48] Will:  
-no kidding. Carl Zimmerman's great.
+No kidding. Carl Zimmerman's great.
 
 [00:05:50] Adam:  
 Phil is up there with Phil, as far as I'm concerned, is right up there with Neil deGrasse Tyson as astrophysicist in chief, an important explainer of sky phenomena
@@ -275,7 +275,7 @@ It’s just true.
 Yeah,
 
 [00:06:34] Will:  
-absolutely.
+Absolutely.
 
 [00:06:35] Adam:  
 Anyway, so Phil had.
@@ -326,7 +326,7 @@ it looked so local,
 fascinating,
 
 [00:07:45] Unknown speaker:  
-huh?
+Huh?
 
 [00:07:46] Will:  
 That must have been a moment of like what?
@@ -356,7 +356,7 @@ It wasn't miraculous.
 I mean,
 
 [00:08:09] Norm:  
-there is no indication that it was miraculous.
+There is no indication that it was miraculous.
 
 [00:08:12] Will:  
 If I can see something that people in Southern California can see, there is an element of
@@ -368,7 +368,7 @@ Of holy crap.
 of the unusual and
 
 [00:08:19] Norm:  
-there’s two two things going on possibly, right? One, which is it's high enough in the atmosphere that everyone can see it.
+There’s two two things going on possibly, right? One, which is it's high enough in the atmosphere that everyone can see it.
 
 [00:08:26] Will:  
 Yeah,
@@ -449,7 +449,7 @@ Okay, okay, okay, okay, okay. Well, I'll do the black light thing next time I go
 Oh, really?
 
 [00:10:21] Will:  
-is what she said. Yeah, so you just see like millions of little glowy scorpions. Anyway,
+Is what she said. Yeah, so you just see like millions of little glowy scorpions. Anyway,
 
 [00:10:25] Adam:  
 God, that's terrifying and awesome.
@@ -515,7 +515,7 @@ I can do it, but when not on.
 Yeah,
 
 [00:11:08] Norm:  
-when not in front of a camera.
+When not in front of a camera.
 
 [00:11:08] Will:  
 Oh boy!
@@ -569,7 +569,7 @@ the potential Dyson sphere.
 Like you know, this is small scale because millions of people couldn't see it at the same time. Yeah. But for the people who read that news, the idea that Kepler found a star that randomly 20% of its light is blocked -
 
 [00:12:14] Adam:  
-yeah -
+Yeah -
 
 [00:12:15] Will:  
 people are like, " Huh?
@@ -629,7 +629,7 @@ I grew up watching BH Niner. I mean, grew up. I mean, like when I moved out here
 Yeah,
 
 [00:13:27] Adam:  
-it was well. First, the first thing we did was the Thursday night lineup, which was Seinfeld, Mad About You, and Friends, all on Thursday night, and then followed by ER.
+It was well. First, the first thing we did was the Thursday night lineup, which was Seinfeld, Mad About You, and Friends, all on Thursday night, and then followed by ER.
 
 [00:13:37] Will:  
 Yeah,
@@ -701,7 +701,7 @@ Well, and I mean now, if you look at like the whole breadth of cable TV, a teste
 Oh yeah, yeah, yeah, totally, totally,
 
 [00:15:18] Norm:  
-yeah. I mean, another thing that people couldn't relate to, also tying it back to the phenomena.
+Yeah. I mean, another thing that people couldn't relate to, also tying it back to the phenomena.
 
 [00:15:24] Adam:  
 Yeah.
@@ -752,7 +752,7 @@ Do they not still do that in elementary school?
 I don't know. I
 
 [00:16:29] Norm:  
-don't. I don't know.
+Don't. I don't know.
 
 [00:16:30] Will:  
 I mean, what are you supposed to do? I mean, everything I've ever. Did you guys ever test this?
@@ -821,7 +821,7 @@ Yes.
 Yes. I thought some of the photos were so beautiful;
 
 [00:18:57] Will:  
-it's gorgeous.
+It's gorgeous.
 
 [00:18:58] Adam:  
 The long exposures, and I really wish I had seen it. I'm very disappointed.

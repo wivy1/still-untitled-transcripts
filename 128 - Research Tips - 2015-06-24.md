@@ -92,7 +92,7 @@ He, yeah, he, the amazing fabrication, and he also spacesuit aficionado.
 Yeah,
 
 [00:02:23] Norm:  
-so he brought his Mercury, his new Apollo suit.
+So he brought his Mercury, his new Apollo suit.
 
 [00:02:27] Adam:  
 Oh, his Apollo suit isn't finished.
@@ -179,10 +179,10 @@ The web was for amateurs,
 kind of, yeah,
 
 [00:04:54] Adam:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:04:54] Will:  
-You could find a lot of stuff on Usenet, but ultimately, if you wanted, including like reprints of. Scientific articles, but at the end of the day, you tramped down to the library, and I quickly realized that I was really good at finding stuff, not just good at finding stuff, but like I would walk into the library and I would just get lost and start reading stuff, and I'd pull random books off the shelves and start reading. And then the internet came, and that was a whole other thing.
+You could find a lot of stuff on Usenet, but ultimately, if you wanted, including like reprints of scientific articles, but at the end of the day, you tramped down to the library, and I quickly realized that I was really good at finding stuff, not just good at finding stuff, but like I would walk into the library and I would just get lost and start reading stuff, and I'd pull random books off the shelves and start reading. And then the internet came, and that was a whole other thing.
 
 [00:05:18] Norm:  
 It's a problem of indexing. It's how the internet and you know search engines, early search engines, and the current search engine Google, indexes and takes data back versus how the databases, research databases, LexisNexis, are indexed and tagged, and it's completely different paradigm.
@@ -221,10 +221,10 @@ and that that was a sea change, and the people who are good at that were the peo
 Right. Boolean searches and
 
 [00:06:55] Will:  
-yeah, just even where to use quotes,
+Yeah, just even where to use quotes,
 
 [00:06:58] Adam:  
-right?
+Right?
 
 [00:06:58] Will:  
 Literally, you can find almost anything you want on the internet just knowing where to put double quotes. And how to rule out the things that you don't want to see.
@@ -248,7 +248,7 @@ Right. I mean, look, there's a reason you pay for Lexis Nexis. The indexing on i
 Whereas in Google, it's how many. It's the it's you know you type in the question, the first two words of a question, and that's what's informing Google all those suggestions that people search.
 
 [00:07:57] Adam:  
-Well, we found on MythBusters that that Google was great for. Getting an idea of where people might be doing things, but you had to go to PubMed and the other scientific publishers to find the actual information on the stuff. And even then, sometimes it's so now the noise to signal ratio for published scientific papers gets pretty high, and you don't know whether you're going to some link dump site or the actual server where the stuff is stored.
+Well, we found on MythBusters that that Google was great for getting an idea of where people might be doing things, but you had to go to PubMed and the other scientific publishers to find the actual information on the stuff. And even then, sometimes it's so now the noise to signal ratio for published scientific papers gets pretty high, and you don't know whether you're going to some link dump site or the actual server where the stuff is stored.
 
 [00:08:23] Will:  
 Well, I mean, the good news is a lot of scientists are now publishing stuff on open publishing their papers on open sites. I can never know I don't know how you pronounce it, but the physics repository. The physicists seem to be leading this early on, and astronomers and stuff like that. And they were posting full versions of their transcripts, not just the abstract.
@@ -275,10 +275,10 @@ yeah the game I like to play is what would my dad ask right like how do I phrase
 it's amazing how effective that can be
 
 [00:09:44] Will:  
-oh it's super effective
+Oh it's super effective
 
 [00:09:45] Norm:  
-when you're searching for something the one of the toughest things is finding the name for it.
+When you're searching for something the one of the toughest things is finding the name for it.
 
 [00:09:50] Adam:  
 Yes.
@@ -377,7 +377,7 @@ Well, TinEye was the first reverse image search before Google built it into thei
 I have. I must say, I have found reverse image search to be a very difficult thing for me, specifically because I'm often looking for a part or piece of something, and it's very hard for any of the reverse search engines that I've used, and I've mostly used Google's. To extrapolate what I'm actually looking,
 
 [00:14:09] Will:  
-so it's really good at finding the same image used in different places.
+So it's really good at finding the same image used in different places.
 
 [00:14:12] Norm:  
 Yes, high resolution.
@@ -671,7 +671,7 @@ Oh, nice!
 Yeah, so like if you often get Adam Savage or tested results,
 
 [00:22:34] Adam:  
-yeah,
+Yeah,
 
 [00:22:34] Will:  
 because you visit tested a ton.
@@ -713,7 +713,7 @@ Drives me crazy. You got to right-click and find the source and change the exten
 Isn't that called hacking? According to the federal prosecutors,
 
 [00:25:58] Will:  
-wait, what is that? That's against the law.
+Wait, what is that? That's against the law.
 
 [00:26:00] Adam:  
 People have been prosecuted for changing URLs and prosecuted and. Convicted of hacking because of zealous prosecutors.

@@ -71,7 +71,7 @@ Oh, really?
 It deals with like you get off the plane onto a bus, get your bus over to like the main structure, then you're running like a mile to your next gate. So I didn't really think about any of that stuff. And
 
 [00:02:40] Norm:  
-was that the same airport we went to on the way to France?
+Was that the same airport we went to on the way to France?
 
 [00:02:40] Joey Fameli:  
 Yeah,
@@ -86,10 +86,10 @@ Yeah, for CERN. Yeah, yeah. If you remember, we like walked down in escalators i
 Oh.
 
 [00:02:58] Adam:  
-what hotel they offer you sounds—
+What hotel they offer you sounds—
 
 [00:03:00] Joey Fameli:  
-yeah. It was it's basically around airports. They just got like a couple of hotels. They put you at. And the thing was, my suitcase was checked in, so they said we're gonna hold on to your suitcase upon the next flight. I was like, I but I need things. I am wearing one pair of clothes and toothbrush, so I ran around downtown Frankfurt eight p.m. and bought American Apparel in Germany to have new underwear for the next day.
+Yeah. It was it's basically around airports. They just got like a couple of hotels. They put you at. And the thing was, my suitcase was checked in, so they said we're gonna hold on to your suitcase upon the next flight. I was like, I but I need things. I am wearing one pair of clothes and toothbrush, so I ran around downtown Frankfurt eight p.m. and bought American Apparel in Germany to have new underwear for the next day.
 
 [00:03:23] Norm:  
 A patriot, a real patriot.
@@ -110,7 +110,7 @@ which part of Children of Men?
 You just
 
 [00:03:44] Norm:  
-it's not the nice place.
+It's not the nice place.
 
 [00:03:45] Adam:  
 The dystopic part.
@@ -227,7 +227,7 @@ Absolutely gorgeous.
 Yeah, it was much more. It was much prettier than I imagined it being, and it had a little bit of. There were some areas that are a little bit more of like the Eastern European,
 
 [00:08:31] Adam:  
-yeah,
+Yeah,
 
 [00:08:31] Joey Fameli:  
 like element, but architecturally it was just gorgeous.
@@ -251,7 +251,7 @@ urban
 urban area. Yeah. Then you get over across Chain Bridge to the Buda side, and then you have a lot of hills, a lot of real gorgeous architecture and old buildings. It's much more. It feels much more European over on the Buda side. But I've been walking past the Four Seasons all weekend, and I was like, I kept looking at this building. Like that is a beautiful building. And then I come to check in, and I was like, woo! All right, that's the building. Inside it was
 
 [00:09:33] Adam:  
-nice,
+Nice,
 
 [00:09:33] Joey Fameli:  
 gorgeous inside.
@@ -296,7 +296,7 @@ Yeah, I think those like the electronic menus, the robot servers. That's not goi
 It’s going to -
 
 [00:11:25] Adam:  
-no, no. We're not going to eat at the automat.
+No, no. We're not going to eat at the automat.
 
 [00:11:28] Unknown speaker:  
 Yeah.
@@ -344,7 +344,7 @@ And you can't sleep on airplanes.
 Yeah, I’m. Yeah, I’m. Yeah, I had a lot of room on this plane, and I just even, even the best circumstances, I just could not,
 
 [00:13:16] Adam:  
-no,
+No,
 
 [00:13:16] Joey Fameli:  
 not sleep.
@@ -407,7 +407,7 @@ Yeah.
 It was great. That festival still going on. It's we didn’t know if we were going to record a podcast this week, but it's Halloween. It's very it was very festive out on the Castro. Also,
 
 [00:14:34] Adam:  
-it was you're right. I so I walked out of the Castro. This was Friday night. No Saturday.
+It was you're right. I so I walked out of the Castro. This was Friday night. No Saturday.
 
 [00:14:41] Norm:  
 Saturday night,
@@ -476,7 +476,7 @@ He's got a bunch of stuff that he’s been doing for Blizzard.
 Yeah, yeah, we'll see all of that on Saturday. It's all hush hush right now, and then in November, we're going to be down at DesignerCon, and this is a convention. It's a smaller one. It's almost like Monsterpalooza size. I don't know if you've heard this, Adam, but you know how we've talked on the podcast about those craft fairs that we get,
 
 [00:16:29] Adam:  
-yeah,
+Yeah,
 
 [00:16:29] Norm:  
 like you know the Renegade Craft Fair and the what's the other one in San Francisco, the Bazaar Bizarre.
@@ -545,7 +545,7 @@ It's the best.
 It’s a great way to like normalize
 
 [00:19:01] Adam:  
-yeah
+Yeah
 
 [00:19:01] Joey Fameli:  
 after a week of travel.
@@ -590,7 +590,7 @@ So and the one that I'm obsessed with lately is the cacio e pepe, the simple but
 Oh yeah, okay,
 
 [00:20:39] Adam:  
-right. So I bought one of those because I take grilled cheese really seriously.
+Right. So I bought one of those because I take grilled cheese really seriously.
 
 [00:20:43] Joey Fameli:  
 And is that sitting on your stove, or is it?
@@ -620,7 +620,7 @@ So yeah, I'm back here today just for the day, doing some infrastructure, cleani
 Ah, yeah,
 
 [00:21:24] Adam:  
-yeah, yeah, yeah. I was thinking, Norm. I don't know what you're doing later on today, but I was thinking, toying around with the idea of taking Totoro, because it's a little rainy.
+Yeah, yeah, yeah. I was thinking, Norm. I don't know what you're doing later on today, but I was thinking, toying around with the idea of taking Totoro, because it's a little rainy.
 
 [00:21:31] Norm:  
 Yes.
@@ -641,7 +641,7 @@ Yeah. I also had a camera on Totoro's top, and we had problems because the HDMI 
 which is your eyes, basically, as everything goes. And
 
 [00:21:52] Adam:  
-you're. But then I realized the GoPro Hero Five that I bought at Heathrow has Wi-Fi.
+You're. But then I realized the GoPro Hero Five that I bought at Heathrow has Wi-Fi.
 
 [00:21:52] Norm:  
 Yep.
@@ -674,7 +674,7 @@ You may lit up a little bit. You know what we need is. Have you seen the artist 
 Yes,
 
 [00:23:04] Norm:  
-we need a cross section of. Totoro, but it’s you inside with the harness.
+we need a cross section of Totoro, but it’s you inside with the harness.
 
 [00:23:15] Adam:  
 We got to get him to do it.
@@ -710,7 +710,7 @@ I am modifying. So I've been modifying him in terms of how easy it is to perform
 I don’t think so. Well,
 
 [00:25:05] Norm:  
-yeah, yeah. Joey does.
+Yeah, yeah. Joey does.
 
 [00:25:07] Joey Fameli:  
 I am. I'm relocating a bit.
@@ -782,7 +782,7 @@ That's fantastic.
 Yeah,
 
 [00:26:02] Adam:  
-I love that. I love to hear. You know, the jet lag when you travel is a real ass kicker. It's hard to stay focused, especially because we all have multiple projects. We're always every long plane ride is an opportunity to. Get down and do some work and email sorting that you haven't done, and those wind down techniques, especially Norm. I think you're the one who hits the ground more running than anybody I've ever met. The wind down techniques are really important in terms of down regulating.
+I love that. I love to hear. You know, the jet lag when you travel is a real ass kicker. It's hard to stay focused, especially because we all have multiple projects. We're always every long plane ride is an opportunity to get down and do some work and email sorting that you haven't done, and those wind down techniques, especially Norm. I think you're the one who hits the ground more running than anybody I've ever met. The wind down techniques are really important in terms of down regulating.
 
 [00:26:36] Norm:  
 I sleep on the plane.
@@ -872,7 +872,7 @@ It goes back into its it goes back into its box, and I believe it goes to Mexico
 Okay,
 
 [00:28:35] Adam:  
-is the next place it's going? I could be wrong about that, but it is going to travel for another couple of years.
+Is the next place it's going? I could be wrong about that, but it is going to travel for another couple of years.
 
 [00:28:41] Norm:  
 Yeah,
@@ -926,7 +926,7 @@ in August, end of August.
 Yeah,
 
 [00:29:53] Norm:  
-yeah.
+Yeah.
 
 [00:29:54] Adam:  
 They all walked away.

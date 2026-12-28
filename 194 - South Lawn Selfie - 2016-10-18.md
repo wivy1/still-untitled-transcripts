@@ -32,7 +32,7 @@ It is
 you. When you quit MythBusters,
 
 [00:01:21] Adam:  
-yeah,
+Yeah,
 
 [00:01:21] Will:  
 I thought, oh, it's going to be nice. Adam's going to get to spend some time at home. He'll be in the shop some.
@@ -41,7 +41,7 @@ I thought, oh, it's going to be nice. Adam's going to get to spend some time at 
 Yeah, I know,
 
 [00:01:27] Will:  
-he's going to just relax, have fun.
+He's going to just relax, have fun.
 
 [00:01:30] Adam:  
 Well, so I am spending more time in the shop. Actually, blissfully so. My time in San Francisco is spent with a much more regular oscillation in here. I'm working on a belt grinder right now. Okay. And having a lot of fun, but yeah, I'm traveling like ludicrous amounts. So then there was the month long trip of driving my boys across country, right? Doing all that stuff, going on to the Expanse, and then I just got back.
@@ -62,7 +62,7 @@ There's
 Can you talk about that?
 
 [00:02:03] Norm:  
-we can’t, there are some things we can’t talk about yet.
+We can’t, there are some things we can’t talk about yet.
 
 [00:02:04] Adam:  
 We can't talk about that just yet.
@@ -170,7 +170,7 @@ in JFK
 In or in the
 
 [00:04:48] Adam:  
-there are no storage lockers in New York anymore. Like you used to be able to drop your luggage at Grand Central.
+There are no storage lockers in New York anymore. Like you used to be able to drop your luggage at Grand Central.
 
 [00:04:53] Norm:  
 All right,
@@ -218,7 +218,7 @@ He has a standing invitation to visit.
 Okay,
 
 [00:06:01] Norm:  
-so he will come and visit us in the cave.
+So he will come and visit us in the cave.
 
 [00:06:05] Will:  
 Oh, that's so good!
@@ -272,7 +272,7 @@ It really does, and I wanted what I want to do with Totoro is over various cons,
 I mean, that should be easy to do.
 
 [00:07:59] Adam:  
-right? I want to put in some other functionality that I won't talk about just yet because it’ll be a surprise. But like the idea is just continuing to, again, sometimes you dress up because you want an experience for yourself of what it's like to be a superhero, and I totally get that. And the Miyazaki characters is kind of like it's more like I'm dressing up to give other people the experience of what it's like to look up and there's Totoro
+Right? I want to put in some other functionality that I won't talk about just yet because it’ll be a surprise. But like the idea is just continuing to, again, sometimes you dress up because you want an experience for yourself of what it's like to be a superhero, and I totally get that. And the Miyazaki characters is kind of like it's more like I'm dressing up to give other people the experience of what it's like to look up and there's Totoro
 
 [00:08:25] Norm:  
 and be in that world
@@ -338,7 +338,7 @@ I really like I just I want to see what the kids' reactions are because for I th
 Right,
 
 [00:10:11] Will:  
-it's Mei, is it Mei that falls in? I can't remember.
+It's Mei, is it Mei that falls in? I can't remember.
 
 [00:10:15] Adam:  
 I can't quite remember.
@@ -353,7 +353,7 @@ and it never.
 And then it never does because it's Japan, and the
 
 [00:10:22] Adam:  
-it's just a big beautiful heart.
+It's just a big beautiful heart.
 
 [00:10:23] Will:  
 They're delightful.
@@ -437,7 +437,7 @@ And I we have to give a proper shout out to Jen, who worked on the design for th
 She's going to come and make something. Jen is an amazing find. I'm so glad to have met her. She took the construction of this sign. I've said this before. I can only build something when I put it in my head,
 
 [00:15:40] Norm:  
-yeah.
+Yeah.
 
 [00:15:40] Adam:  
 And she came up with a simple yet complicated way to build this sign that she managed and totally worked. And there was some always stuff to fix at the last minute, and we didn't quite have enough materials, and didn't quite have the right tools, and yet we totally made it work. She was completely. Perfect collaborator on this, and that's not the end of our collaboration.
@@ -485,7 +485,7 @@ Where's that sign gonna live now?
 That's a really good question, and I heard some special some speculation, but I really don't know. It is you know the thing is is because this was part of an official White House event the emails and the documentation and the designs of the sign are part of the Obama legacy,
 
 [00:17:42] Will:  
-right?
+Right?
 
 [00:17:43] Adam:  
 I mean, we were contributing.
@@ -524,7 +524,7 @@ Yeah.
 And so they were talking about how to get virtual reality and how to get you know home CNC type devices and how to build a makerspace. In one case. We were talking about how to use a space that was about four feet by six feet. I think it was
 
 [00:19:01] Adam:  
-right, right,
+Right, right,
 
 [00:19:02] Will:  
 A ti- a big closet.
@@ -545,13 +545,13 @@ No, no, there's no. What's the public good in giving people free access to books
 Right,
 
 [00:19:33] Norm:  
-right, and internet.
+Right, and internet.
 
 [00:19:34] Will:  
 It's anti-capitalist,
 
 [00:19:35] Adam:  
-right? And it's but yet it is such a deeply important part of our culture. I grew up going to the library every weekend.
+Right? And it's but yet it is such a deeply important part of our culture. I grew up going to the library every weekend.
 
 [00:19:40] Will:  
 Yeah,
@@ -596,7 +596,7 @@ right?
 Because I could definitely use a sewing machine twice a year,
 
 [00:20:36] Adam:  
-absolutely. And to me, that kind of giving the citizenry the ability to expand a little bit without having to use up their own space - it's that public space where they can go expand their minds and expand their abilities - is just brilliant.
+Absolutely. And to me, that kind of giving the citizenry the ability to expand a little bit without having to use up their own space - it's that public space where they can go expand their minds and expand their abilities - is just brilliant.
 
 [00:20:51] Norm:  
 Instead of coin checks, library card checks.
@@ -662,7 +662,7 @@ Cool.
 Um,
 
 [00:21:47] Norm:  
-yeah, good times in New York.
+Yeah, good times in New York.
 
 [00:21:49] Will:  
 When I was in New York, I went. I haven't had time to like sightsee in New York for like five years,
@@ -677,7 +677,7 @@ And I left Sunday morning. I had a five o'clock flight. I had to check out my ho
 Yeah,
 
 [00:22:03] Will:  
-so I went. I went down to the Oculus, which is the new PATH transit hub at World Trade Center.
+So I went. I went down to the Oculus, which is the new PATH transit hub at World Trade Center.
 
 [00:22:11] Adam:  
 Oh, I did not know about this.
@@ -725,7 +725,7 @@ Well, it just opened in March.
 Okay,
 
 [00:24:13] Will:  
-so it's new.
+So it's new.
 
 [00:24:13] Adam:  
 I was there for like four days. I'm a total idiot.
@@ -734,7 +734,7 @@ I was there for like four days. I'm a total idiot.
 Oh, I'm so sorry. I
 
 [00:24:18] Adam:  
-no no no no. I'm going to go next time.
+No no no no. I'm going to go next time.
 
 [00:24:20] Will:  
 It's it is. I went and just walked around and took pictures for like an hour and a half. I was afraid that the security people were going to like.
@@ -818,7 +818,7 @@ Is he Astro Mike on Twitter?
 He is astro underscore Mike on Twitter. A delightful, an amazing man. He's got a brand new book out. I was interviewing him about the book at the JCC yesterday and then we went out to dinner. And in a lovely bit of confluence Tom Sachs is also in town. So I brought Tom to meet Mike. And Mike didn't know about Tom's work. And watching the two of them,
 
 [00:26:27] Will:  
-oh, that had to be great!
+Oh, that had to be great!
 
 [00:26:28] Adam:  
 Oh, it was. Tom was like, " I don't even know where to begin. There's so much to go over, but you know, and starting the download. And Mike just totally got it and loved it. And yeah, it was a very energetic and fun, uh, dinner conversation we had last night.
@@ -971,7 +971,7 @@ That's right.
 Okay,
 
 [00:29:41] Norm:  
-good policy. Yeah. Okay, special lots of special things.
+Good policy. Yeah. Okay, special lots of special things.
 
 [00:29:44] Will:  
 Okay, see you guys next week.

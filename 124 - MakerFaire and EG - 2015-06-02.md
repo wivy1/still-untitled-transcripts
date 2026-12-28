@@ -248,7 +248,7 @@ You didn't have radio or TV to watch, so people went out to the Community hall a
 and it's something smaller than a circus, but larger than just a lecture series. And they
 
 [00:09:04] Norm:  
-do this for us.
+Do this for us.
 
 [00:09:05] Adam:  
 What's that?
@@ -293,7 +293,7 @@ He popped up someplace in something I was watching. Completely, was it Daredevil
 Tobolowsky is a he's got a long tail. He's got many, many hidden depths, and he's he is." I'm not going to say remarkably intelligent because all sorts of people are intelligent, but he's wonderful to talk to and an incredible, incredible dinner companion. If you ever get a chance,
 
 [00:11:07] Will:  
-we'll put him on the list. He's on the good list.
+We'll put him on the list. He's on the good list.
 
 [00:11:11] Norm:  
 But Adam, because you were at EG conference this year and also traveling for work, you're unable to make it to Maker Faire this year.
@@ -368,7 +368,7 @@ Oh, really?
 Project Loon, which is their hot air balloon project to spread Wi-Fi. They actually got to see that that payload, how they pushed out that Wi-Fi. You know,
 
 [00:13:44] Adam:  
-were they supplying Wi-Fi for?
+Were they supplying Wi-Fi for?
 
 [00:13:45] Norm:  
 No, they weren’t.
@@ -506,7 +506,7 @@ The handlebar becomes the lock. No chains.
 I really that
 
 [00:16:25] Will:  
-really remarkable piece. An e-bike motor, so that you as an assist, not necessarily as a drive.
+Really remarkable piece. An e-bike motor, so that you as an assist, not necessarily as a drive.
 
 [00:16:30] Adam:  
 No chains. Is it direct drive?
@@ -587,10 +587,10 @@ Well, and so, but the other thing he's added is because he's doing the microcont
 It's puppeteering,
 
 [00:18:10] Will:  
-yeah,
+Yeah,
 
 [00:18:10] Adam:  
-yeah,
+Yeah,
 
 [00:18:11] Will:  
 it's amazing. It was pretty cool.
@@ -611,13 +611,13 @@ Yeah, yeah, yeah. I mean it's way outgrown San Mateo.
 People, yes,
 
 [00:18:46] Norm:  
-yeah.
+Yeah.
 
 [00:18:46] Will:  
 This year was much better. Like last year, getting in at eight o'clock in the morning, I sat in traffic for an hour, which is two hours before the show opens. Yeah,
 
 [00:18:54] Adam:  
-yeah.
+Yeah.
 
 [00:18:55] Will:  
 So closing the parking lots helped that that problem a lot.
@@ -638,7 +638,7 @@ Yeah.
 I have been privy to intimate views of the back running of it, and the crew that runs it under the careful tutelage of Sherry Huss is an amazing amazing production crew. The fact that they put it on, and the fact that every year that I see them, they are not tearing their heads out. Because I mean, given the scale and size, I mean,
 
 [00:19:40] Will:  
-well, and it's a small company.
+Well, and it's a small company.
 
 [00:19:40] Adam:  
 Like we've got 600 people an hour going through the south gate.
@@ -677,7 +677,7 @@ Do you have a specific high point?
 I think
 
 [00:20:24] Adam:  
-that really stood out for you.
+That really stood out for you.
 
 [00:20:28] Will:  
 I got to think about it for a minute. Norm,
@@ -722,7 +722,7 @@ It's just you know it's ready to go. It they yeah. I think I may just do that.
 So I think for me,
 
 [00:20:56] Norm:  
-good project.
+Good project.
 
 [00:20:56] Adam:  
 Put me in touch. Yeah, we should do. We should bring him in.
@@ -761,7 +761,7 @@ I mean, literally, they. This is one of those movie things. It's like the Griffi
 Yeah,
 
 [00:21:38] Will:  
-it's in all sorts of movies, like Pacific Rim. Dozens of Griffin has a page that lists all the movies they've seen it in.
+It's in all sorts of movies, like Pacific Rim. Dozens of Griffin has a page that lists all the movies they've seen it in.
 
 [00:21:45] Adam:  
 I have one of those. They're beautiful.
@@ -770,7 +770,7 @@ I have one of those. They're beautiful.
 Yeah, it's this milled aluminum. It's really really pretty. The Saitek X52
 
 [00:21:46] Adam:  
-yeah
+Yeah
 
 [00:21:46] Will:  
 is the science fiction ship joystick of choice for Hollywood prop designers. They take it, they paint it, they put new lights on it and stuff like that. But it's the same, same basic cast hand and throttle.
@@ -845,7 +845,7 @@ Did you see the 3D printed Master Lock cracker?
 No,
 
 [00:23:54] Will:  
-no,
+No,
 
 [00:23:54] Norm:  
 that’d be cool.
@@ -863,7 +863,7 @@ Wow. Does it do it by vibration or does it do it just by doing iterating?
 runs it through the paces and
 
 [00:24:06] Norm:  
-wow, it's not digital. Like there's no, doesn't lock itself up after you know extra tries.
+Wow, it's not digital. Like there's no, doesn't lock itself up after you know extra tries.
 
 [00:24:12] Adam:  
 Isn’t that beautiful?
@@ -872,7 +872,7 @@ Isn’t that beautiful?
 That's amazing. Google brought one of their hard drive destroying robots. So when they retire hard drives from their cloud,
 
 [00:24:19] Adam:  
-yeah,
+Yeah,
 
 [00:24:20] Will:  
 basically it goes through this process where they put it in, they run the firmware wiping on it, and then they put it in a shredder and a robot does all the drive moving. So they somebody at Google had programmed one of the robots to play the knife game from Aliens
@@ -890,7 +890,7 @@ Oh, that's great!
 And they had that there in a giant you know plexi box,
 
 [00:24:35] Adam:  
-yes,
+Yes,
 
 [00:24:35] Will:  
 just doing the knife game on dummy hands all day.
@@ -950,16 +950,16 @@ Bed. I'm. Eating a chocolate chip cookie, surfing the web, big gun on the bedsid
 It's gonna work out. Oh man,
 
 [00:27:11] Adam:  
-yeah. You must have felt like that sitting in that warrior.
+Yeah. You must have felt like that sitting in that warrior.
 
 [00:27:14] Will:  
 every pretty much every moment of every day, right? It's like
 
 [00:27:17] Adam:  
-yeah,
+Yeah,
 
 [00:27:18] Will:  
-right. Yeah, this is this worked out okay.
+Right. Yeah, this is this worked out okay.
 
 [00:27:21] Adam:  
 Not bad.
@@ -995,13 +995,13 @@ Ooh, exciting stuff!
 You, we should have revealed it by now, right? This is going to be
 
 [00:27:57] Norm:  
-yes,
+Yes,
 
 [00:27:57] Will:  
-yeah,
+Yeah,
 
 [00:27:58] Norm:  
-yeah.
+Yeah.
 
 [00:27:58] Will:  
 So you drew. You have these toolboxes.

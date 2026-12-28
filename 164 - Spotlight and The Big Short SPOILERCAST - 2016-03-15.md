@@ -56,7 +56,7 @@ Three times
 in middle school. It was
 
 [00:00:43] Will:  
-wow.
+Wow.
 
 [00:00:43] Adam:  
 I don't get upset about parking anymore because I am an adult now, and that just doesn't happen. But it's that neighborhood parking in that neighborhood is a goddamn nightmare.
@@ -92,7 +92,7 @@ No, it's not one of those. I forget the name, but regardless,
 even though I saw a movie there yesterday,
 
 [00:01:30] Norm:  
-it's a lovely theater.
+It's a lovely theater.
 
 [00:01:30] Adam:  
 It was lovely. It was lovely, and I saw Spotlight.
@@ -101,7 +101,7 @@ It was lovely. It was lovely, and I saw Spotlight.
 Oh,
 
 [00:01:36] Norm:  
-yes,
+Yes,
 
 [00:01:36] Adam:  
 which is you saw Spotlight as well.
@@ -140,7 +140,7 @@ Yeah, yeah.
 I thought
 
 [00:02:10] Norm:  
-they're similar.
+They're similar.
 
 [00:02:11] Adam:  
 They're not dissimilar. Yes, they're covering. They're covering a real world event in a cinematic way,
@@ -161,7 +161,7 @@ and directing. Yes, no, full stop. Every performance in both movies is incredibl
 I think the challenge of both those movies is they tackle these real big real world crises and they have different challenges. But the problem with telling a film is you have to be entertained also as well as informed. And what The Big Short is trying to Educate you about is the complexities of the financial crisis,
 
 [00:02:49] Adam:  
-right?
+Right?
 
 [00:02:49] Norm:  
 Which things like NPR and Planet Money have tried to do over podcasts and radio shows.
@@ -215,7 +215,7 @@ It's very understated and real. It's terrific. Liev Schreiber plays the new edit
 This is the guy that played in
 
 [00:04:59] Adam:  
-yeah,
+Yeah,
 
 [00:04:59] Will:  
 this is the guy
@@ -227,10 +227,10 @@ that played Sabretooth,
 the voice of HBO Sports. Let's just say,
 
 [00:05:05] Will:  
-okay,
+Okay,
 
 [00:05:06] Adam:  
-okay. And Liev Schreiber has for years. He's Naomi Watts's husband. He's for years been one of my favorite actors. He's in Ray Donovan. He's Ray Donovan and he's phenomenal. Give him anything to do, action hero movie. Give him a. He's the villain in Salt, right?
+Okay. And Liev Schreiber has for years. He's Naomi Watts's husband. He's for years been one of my favorite actors. He's in Ray Donovan. He's Ray Donovan and he's phenomenal. Give him anything to do, action hero movie. Give him a. He's the villain in Salt, right?
 
 [00:05:06] Norm:  
 Yes.
@@ -290,7 +290,7 @@ Was that long ago?
 I know exactly, right? I mean, it feels like it was yesterday, but also that's enough time where the details have kind of lost of our been lost in our collective memory, and there was a whole generation who never experienced that. You might have heard of it, and it becomes essentially a Wikipedia entry page, a thing that still it's probably maybe happening today, but has impact lasting through today. But the story that never gets told, and I think I'm not sure if it was a book that because Big Short was a book, but the story of the Spotlight team, when you're talking about the institutions that harbored this scandal, in effect, they create the resistance of journalism of the seeking of truth,
 
 [00:06:16] Adam:  
-right?
+Right?
 
 [00:06:16] Norm:  
 And the whole movie is about how the journalists, the team of journalists, the four of them, face these walls. As they go out into their community.
@@ -317,7 +317,7 @@ And the fact that I think in the news cycle today, and with blogs and a lot of p
 I mean, it doesn't exist anymore,
 
 [00:08:15] Norm:  
-right?
+Right?
 
 [00:08:15] Unknown:  
 And that barely exists. They call it
@@ -332,7 +332,7 @@ Right. Long long form means it's got a lot of words, not that somebody spent six
 Right. Exactly. When in when Michael Keaton, who plays their editor, the Spotlight's editor, when he says, " Okay, I'm gonna need more time with this," and they're working on one story,
 
 [00:08:32] Adam:  
-yeah,
+Yeah,
 
 [00:08:33] Norm:  
 which will be in print for that one one weekend, and they're doing it for nine months.
@@ -407,13 +407,13 @@ Oh yeah, this is a spoiler.
 Okay,
 
 [00:10:40] Adam:  
-right here is a big spoiler." But it's look, none of these spoiler alerts are going. None of these spoilers are going to ruin this movie for you. This is a great bit of negotiation. Michael Keaton says to Billy Crudup, " Hey, you got to tell us who you defended." And Billy Crudup says, " I can't." And he says, " I'm going to write one of two stories. One story is about the Catholic Church shuffling around a bunch of child molesters. The other is about lawyers turning the protection of of pedophilic priests into a cottage industry." Which story would you like me to write? And the next morning, a full list of clients shows up.
+Right here is a big spoiler." But it's look, none of these spoiler alerts are going. None of these spoilers are going to ruin this movie for you. This is a great bit of negotiation. Michael Keaton says to Billy Crudup, " Hey, you got to tell us who you defended." And Billy Crudup says, " I can't." And he says, " I'm going to write one of two stories. One story is about the Catholic Church shuffling around a bunch of child molesters. The other is about lawyers turning the protection of of pedophilic priests into a cottage industry." Which story would you like me to write? And the next morning, a full list of clients shows up.
 
 [00:11:14] Will:  
 So this is the thing that I love about this kind of movie is that you get like because they have to fit it into two hours, they end up distilling down to the moment and the conversation, even if it's probably fictionalized,
 
 [00:11:14] Adam:  
-totally
+Totally
 
 [00:11:14] Will:  
 of of that that's the interesting turning point and the wedge of this this whole event.
@@ -422,7 +422,7 @@ of of that that's the interesting turning point and the wedge of this this whole
 Well, never glamorizes what those reporters do. I mean, they are the heroes of the story, and there is a cathartic moment at the end,
 
 [00:11:38] Adam:  
-yeah,
+Yeah,
 
 [00:11:38] Norm:  
 You know, the phone calls. But it's not it's about telling the process, and it's not like putting them on pedestals.
@@ -470,7 +470,7 @@ I would say that for both those movies, the villains are actually not as clear-c
 How do they portray the priests in Spotlight?
 
 [00:13:57] Norm:  
-they. They barely, and there was one encounter with an interview with the priest.
+They. They barely, and there was one encounter with an interview with the priest.
 
 [00:13:57] Adam:  
 It’s very upsetting.
@@ -497,7 +497,7 @@ Oh yeah, and okay.
 I mean, they didn't do a full true detective on her, which is the worst haircut that's ever been perpetrated on an actress in history. But sorry, go ahead.
 
 [00:14:27] Norm:  
-amazing era-appropriate pants is what my fiancée says.
+Amazing era-appropriate pants is what my fiancée says.
 
 [00:14:30] Will:  
 Really high waists.
@@ -557,7 +557,7 @@ in fact, you could even make the argument at the end of the Big Short that that 
 All the main everyone who
 
 [00:15:30] Adam:  
-they all profited right off of the downfall of the American economy.
+They all profited right off of the downfall of the American economy.
 
 [00:15:34] Will:  
 The gist of the Big Short is that they saw that the mortgage securities were weak and shorted them, meaning that they bet that they were going to drop.
@@ -572,7 +572,7 @@ and these aren't the people who caused the financial crisis. And there are some 
 The guy who wrote the software that made the swaps actually happen -
 
 [00:15:57] Norm:  
-they're all portrayed to some extent. But the protagonists of The Big Short are kind of the people who saw it happening, and they all made money from it. And really, the story is about why didn't people see it happen? Why didn't the system acknowledge that it was happening? And the thesis of The Big Short is two: one, greed, stupidity, and just blindness to it allowed this to happen. And two, they knew they would get away with it.
+They're all portrayed to some extent. But the protagonists of The Big Short are kind of the people who saw it happening, and they all made money from it. And really, the story is about why didn't people see it happen? Why didn't the system acknowledge that it was happening? And the thesis of The Big Short is two: one, greed, stupidity, and just blindness to it allowed this to happen. And two, they knew they would get away with it.
 
 [00:16:22] Will:  
 So you mean the people who were doing the short? Yeah,
@@ -623,7 +623,7 @@ Oh, that's a fantastic movie.
 It's trust me,
 
 [00:17:48] Will:  
-you'd love it.
+You'd love it.
 
 [00:17:49] Adam:  
 Phenomenal, Steve Coogan is it? Michael Winterbottom?
@@ -653,7 +653,7 @@ It's on Hulu. It's. Seriously, it is one of those movies when you watch it, you 
 So it's Steve Coogan, Paddy Considine,
 
 [00:18:27] Adam:  
-who directed it?
+Who directed it?
 
 [00:18:32] Will:  
 Michael Winterbottom.
@@ -671,7 +671,7 @@ Yeah, Serkis plays the producer for the band, amazing band in there.
 Sorry.
 
 [00:18:43] Norm:  
-sounds like an American Splendor thing. Do you remember American Splendor? Where Paul Giamatti?
+Sounds like an American Splendor thing. Do you remember American Splendor? Where Paul Giamatti?
 
 [00:18:47] Adam:  
 I never saw American.
@@ -887,7 +887,7 @@ It's pretty funny, and it also makes you kind of think about how you treat peopl
 Oh,
 
 [00:23:19] Will:  
-so like I said, I don't know if I really like it or not, but I watched all of the episodes, which is more than I do for most TV.
+So like I said, I don't know if I really like it or not, but I watched all of the episodes, which is more than I do for most TV.
 
 [00:23:36] Norm:  
 Because he produced girls, and he's still producing girls. Is this his like? Okay, I'm going to do my thing in this kind in this world.
@@ -953,10 +953,10 @@ Really,
 he's a wonderful writer. It's. Great historical writing. He pauses every now and then to go. Let's just tally up the amount of crap he had to deal with before he was 17. Here's what happened. Okay, now you know they really, really, really lovely writing and tremendous scholarship. He went through all 20,000 pages of Hamilton's writings. I mean,
 
 [00:25:25] Will:  
-wow,
+Wow,
 
 [00:25:26] Adam:  
-yeah, astounding, huge. He refers to assumptions made by other historians and gives his take on them. It's a very well rounded biography.
+Yeah, astounding, huge. He refers to assumptions made by other historians and gives his take on them. It's a very well rounded biography.
 
 [00:25:38] Norm:  
 Awesome,
@@ -965,7 +965,7 @@ Awesome,
 excellent,
 
 [00:25:38] Norm:  
-awesome. Speaking of books, your friend Mary Roach has a new book coming out soon.
+Awesome. Speaking of books, your friend Mary Roach has a new book coming out soon.
 
 [00:25:43] Adam:  
 I just got it in the mail. I haven't read it yet.

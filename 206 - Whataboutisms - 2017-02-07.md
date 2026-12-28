@@ -314,7 +314,7 @@ I take it on faith that the majority of people who disagree with me still have t
 And so much of it is emotional, and that's why so much of arguing is is not about the substance, but about the feeling.
 
 [00:11:30] Adam:  
-It feels like the stakes are really high. It genuinely feels like the stakes are really high, and at the point that I was tweeting, I was sitting there in my hotel room in London, unable to sleep from like two a.m. to six a.m. Alternatively, getting choked up and totally worked up. Anyway, suffice to say, I feel an important need to find a balance, and I have been really working on that balance over the past few couple of weeks to. Continue to tweet about the stuff that I love, just like people building stuff that's awesome to them, but also engaging.
+It feels like the stakes are really high. It genuinely feels like the stakes are really high, and at the point that I was tweeting, I was sitting there in my hotel room in London, unable to sleep from like two a.m. to six a.m. Alternatively, getting choked up and totally worked up. Anyway, suffice to say, I feel an important need to find a balance, and I have been really working on that balance over the past few couple of weeks to continue to tweet about the stuff that I love, just like people building stuff that's awesome to them, but also engaging.
 
 [00:12:04] Simone:  
 I think it's really difficult not to let it get to you. Like I, I've had nightmares like every night of the week,

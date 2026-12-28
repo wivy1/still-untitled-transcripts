@@ -377,7 +377,7 @@ I am glad they said it was your shield because the first thing I thought was, " 
 Walking around the cave, I see multiple shields. One must be expendable.
 
 [00:14:02] Kishore:  
-One last shout out about the live show. It was great seeing all the members that came and everyone that said hello. It's wonderful to see you all, but. My last shout out - the one thing that I didn't expect - that was just blew me away. Simone is a hell of an MC. Holy cow!
+One last shout out about the live show. It was great seeing all the members that came and everyone that said hello. It's wonderful to see you all, but my last shout out - the one thing that I didn't expect - that was just blew me away. Simone is a hell of an MC. Holy cow!
 
 [00:14:02] Adam:  
 Yeah.

@@ -95,7 +95,7 @@ and I'm Norm.
 Hey guys, Yes.
 
 [00:02:29] Adam:  
-last time we left, Norm teased that he had watched a bunch of movies, so we talk about it next time.
+Last time we left, Norm teased that he had watched a bunch of movies, so we talk about it next time.
 
 [00:02:34] Norm:  
 Yeah. So today we're doing a spoiler cast.
@@ -107,7 +107,7 @@ Spoiler cast,
 but when we get to the movie in question,
 
 [00:02:39] Will:  
-we will give you a clear delineation when the spoilers start. We're going to talk about Birdman, which I haven't seen.
+We will give you a clear delineation when the spoilers start. We're going to talk about Birdman, which I haven't seen.
 
 [00:02:39] Adam:  
 I have.
@@ -125,7 +125,7 @@ Boyhood.
 Boyhood, but also Gravity. Would be right, like you can tell somebody the whole plot of Gravity
 
 [00:03:03] Will:  
-it doesn't matter. Yeah, she dies at the end. It's cool.
+It doesn't matter. Yeah, she dies at the end. It's cool.
 
 [00:03:06] Norm:  
 It's all in her head. It's all. No, no, no, no.
@@ -188,13 +188,13 @@ And they can then program; they can pick up the shows that people actually watch
 But they understand what demographic, how they watched it. Like if they stopped 20 minutes in, if they paused, how
 
 [00:04:18] Norm:  
-exactly if they watched them more than one time,
+Exactly if they watched them more than one time,
 
 [00:04:20] Will:  
 when they if they rewinded to see certain bits,
 
 [00:04:22] Norm:  
-right, right, and there and then they're also connected to Amazon, or I mean, I'm sorry, IMDb, because they own IMDb, IMDb, so they can like see if people are looking up actors and like you know they can so much data, yeah,
+Right, right, and there and then they're also connected to Amazon, or I mean, I'm sorry, IMDb, because they own IMDb, IMDb, so they can like see if people are looking up actors and like you know they can so much data, yeah,
 
 [00:04:33] Adam:  
 Really? that I didn't know.
@@ -257,7 +257,7 @@ that's done without any plot hole, any loopholes or plot holes.
 What? No cheats, no looper style cheats,
 
 [00:05:43] Norm:  
-no looper style, and it is in the 12 Monkeys vein.
+No looper style, and it is in the 12 Monkeys vein.
 
 [00:05:46] Will:  
 Ooh, I like 12 Monkeys a lot.
@@ -293,7 +293,7 @@ Yeah, I watched Lucy on the plane.
 Yeah,
 
 [00:06:37] Norm:  
-oh god, I am so sorry.
+Oh god, I am so sorry.
 
 [00:06:38] Will:  
 It was.
@@ -308,7 +308,7 @@ There is a moment. There was a moment that I recognized as I was watching that f
 Oh, you know,
 
 [00:06:49] Will:  
-it's gorgeous.
+It's gorgeous.
 
 [00:06:49] Adam:  
 It is gorgeous, and I love Scarlett. She's great.
@@ -329,7 +329,7 @@ Limitless was great.
 Of yes,
 
 [00:07:07] Norm:  
-yes,
+Yes,
 
 [00:07:08] Adam:  
 but it goes like this: She's like, " I am getting smarter, and now I am really smart." And it went from smart, smarter, and then now I can see through time and space.
@@ -479,7 +479,7 @@ I got to see Primer, and I got to see Infinite Man. I might watch Infinite Man w
 Yes,
 
 [00:10:00] Adam:  
-they would totally. We all loved John Wick, but back to Birdman.
+They would totally. We all loved John Wick, but back to Birdman.
 
 [00:10:04] Norm:  
 Birdman.
@@ -506,7 +506,7 @@ Could please ruin this movie for me?
 Um, so
 
 [00:10:11] Norm:  
-there's really only one thing you can say that would that I think is it comes as a surprise that it was ruined for me before the movie. I watched the movie, but didn't ruin the experience.
+There's really only one thing you can say that would that I think is it comes as a surprise that it was ruined for me before the movie. I watched the movie, but didn't ruin the experience.
 
 [00:10:11] Unknown speaker:  
 What was that?
@@ -545,7 +545,7 @@ Holy shit!
 Oh yeah,
 
 [00:10:56] Norm:  
-yes.
+Yes.
 
 [00:10:57] Adam:  
 But the whole movie is effectively in a single shot.
@@ -587,7 +587,7 @@ Well, they rehearsed. Apparently, they rehearsed for weeks, and the actors. Acto
 Emmanuel Lubezki,
 
 [00:13:11] Adam:  
-yes.
+Yes.
 
 [00:13:12] Norm:  
 There's one thing that I mean. Technically, I would say if you haven't seen it yet, when you watch it, well, don't try to get distracted by the technical aspects. It's very easy to want to try to pick out. Oh, there's a cut. There's a cut.
@@ -623,7 +623,7 @@ I was driving. So there's a monologue of hers where she yells at her dad. That l
 Her eye-to-head ratio, yeah, is enormous. Yeah,
 
 [00:14:35] Adam:  
-it's like two to one to two. And I'm watching her go, and I actually had this thought: How do I not know who this actress is? Who is this actress that I have not heard of? That is this good? That is holding this frame, just in like a chokehold of great acting, and then she has all these scenes with Ed Norton, who's one of my favorite actors alive. Everything between them is just completely electric. Am I right?
+It's like two to one to two. And I'm watching her go, and I actually had this thought: How do I not know who this actress is? Who is this actress that I have not heard of? That is this good? That is holding this frame, just in like a chokehold of great acting, and then she has all these scenes with Ed Norton, who's one of my favorite actors alive. Everything between them is just completely electric. Am I right?
 
 [00:15:01] Norm:  
 Yes, yeah,
@@ -638,7 +638,7 @@ I think we need to take. Well, I assume that everybody's here has watched the mo
 So, the basic plot is that Michael Keaton plays basically a version of himself, where you know it is
 
 [00:15:17] Adam:  
-he was famous years ago.
+He was famous years ago.
 
 [00:15:19] Will:  
 He was famous as the actor Michael Keaton. Yes. Okay.
@@ -659,7 +659,7 @@ And Zach Galifianakis plays his agent. Ed Norton and Naomi Watts are. Two of the
 Andrea Gainsborough, who is in Oblivion, she is
 
 [00:16:12] Adam:  
-she's incredible.
+She's incredible.
 
 [00:16:13] Will:  
 She was wonderful in Oblivion.
@@ -704,7 +704,7 @@ Didn't he also make after Batman? Wasn't the Pacific Heights? Wasn't that after 
 As a villain,
 
 [00:17:29] Will:  
-yeah, I mean that was amazing. It's a wonderful film.
+Yeah, I mean that was amazing. It's a wonderful film.
 
 [00:17:31] Adam:  
 Keaton is. I think Keaton, and I really appreciate that he's getting a lot of love for this movie because it turns out that what a lot of people didn't realize is Michael Keaton's always been a world class actor, and you really get to see it here.
@@ -749,7 +749,7 @@ I agree, and she's phenomenal.
 Yeah. So there's a critic in the movie who has a vendetta against this production, and
 
 [00:20:07] Adam:  
-who plays her?
+Who plays her?
 
 [00:20:08] Norm:  
 I don't know.
@@ -794,7 +794,7 @@ We should ask Joey. He went in without knowing.
 Okay, and but post in the comments if you went in cold,
 
 [00:21:37] Norm:  
-yes,
+Yes,
 
 [00:21:37] Will:  
 and where in the movie?
@@ -833,13 +833,13 @@ It’s really, really good.
 really. I also think that movie does not stick the ending. At the end, when she’s the [unclear: plane].
 
 [00:23:00] Will:  
-we didn't promise Hanna spoilers. We should watch that on a Friday. Maybe add that to a commentary.
+We didn't promise Hanna spoilers. We should watch that on a Friday. Maybe add that to a commentary.
 
 [00:23:04] Adam:  
 I didn't find myself unsatisfied at the end. I want to see a sequel. Yeah, I think there's
 
 [00:23:11] Will:  
-this is about the little girl that's programmed to be a like from birth to be a killer. Yeah.
+This is about the little girl that's programmed to be a like from birth to be a killer. Yeah.
 
 [00:23:16] Adam:  
 Well, no, she's genetically optimized.
@@ -917,7 +917,7 @@ Wow.
 Yeah. Anyway,
 
 [00:24:44] Norm:  
-what else? Up, Birdman. Any final words? Final thoughts?
+What else? Up, Birdman. Any final words? Final thoughts?
 
 [00:24:47] Adam:  
 I love the fact that these old friends and colleagues Iñárritu, Cuarón, and Guillermo del Toro are inventing. At this late in the film, in within the genre of filmmaking, are inventing brand new ways using some of the latest technology and also some of the oldest to achieve whole new ways of looking at making a movie, and that's super exciting.
@@ -944,13 +944,13 @@ Yeah.
 So he moves through the entire history of film,
 
 [00:25:36] Adam:  
-right,
+Right,
 
 [00:25:37] Will:  
 and shows each new technique, both the creation of it in the filmmaking inside the story, but then also starts using it,
 
 [00:25:43] Adam:  
-right, right.
+Right, right.
 
 [00:25:44] Will:  
 Like we people have been trying to add, for example, 3D to film for the last 8 or 10 years at this point.
@@ -1028,7 +1028,7 @@ behind them. Yeah.
 Or between two actors in a mirror because they're in a dressing room and you see them. And the way they do this, when you think about it, it's not that simple. Is they there is no mirror there? There's actually just another camera, and they green screen it. And they actually, it's not. It's a synchronized performance. Those are two separate performances in the mirror
 
 [00:27:18] Will:  
-that they're just repeating and they're repeating.
+That they're just repeating and they're repeating.
 
 [00:27:20] Norm:  
 And your brain knows that it's not perfect because it can never be 100 percent perfect. But

@@ -185,7 +185,7 @@ And if you have to snip the wires on the doorbell, probably. I mean, just as a t
 Oh, nice. Yes, yes,
 
 [00:04:57] Will:  
-yes. The dog can be literally sitting outside of her bedroom window, barking her little furry ass off,
+Yes. The dog can be literally sitting outside of her bedroom window, barking her little furry ass off,
 
 [00:04:57] Adam:  
 Yep.
@@ -203,7 +203,7 @@ Maybe later on.
 Okay,
 
 [00:05:18] Will:  
-you have time.
+You have time.
 
 [00:05:19] Norm:  
 I am absorbing.
@@ -251,7 +251,7 @@ We were on the sidewalk. We're like, this is crazy. They were three and four pou
 Oh God,
 
 [00:06:13] Adam:  
-when we got them home.
+When we got them home.
 
 [00:06:20] Will:  
 Put them in a car seat.
@@ -275,10 +275,10 @@ Yeah, they were freaking tiny.
 Like that's like
 
 [00:06:27] Adam:  
-oh yeah, you could hold them both with one arm. They were
+Oh yeah, you could hold them both with one arm. They were
 
 [00:06:27] Will:  
-oh my goodness
+Oh my goodness
 
 [00:06:27] Adam:  
 about this big swaddled.
@@ -323,10 +323,10 @@ But it's I've got them at every age, and it's really a pleasure to go back throu
 You can see it.
 
 [00:07:13] Adam:  
-tiny babies. You can see it. You can see their, you know, the outgoingness, the inwardness, the personality traits you like and don't like. It's all there.
+Tiny babies. You can see it. You can see their, you know, the outgoingness, the inwardness, the personality traits you like and don't like. It's all there.
 
 [00:07:32] Will:  
-smiles. The same.
+Smiles. The same.
 
 [00:07:33] Adam:  
 Yeah, it's really it's lovely. It's a lovely record to have. Wow, we're already 10 minutes in.
@@ -443,7 +443,7 @@ Exactly.
 The thing I would say is that that transition from 2D to 3D that that uncooked meatloaf asked about,
 
 [00:11:49] Adam:  
-yeah,
+Yeah,
 
 [00:11:49] Will:  
 is just something that comes with practice and doing it a lot. I think.
@@ -473,7 +473,7 @@ And cardboard box, cardboard, really, I it's there's no I. So my son ended up pr
 Yeah,
 
 [00:13:50] Adam:  
-they are everything you want to know about Ghostbusters props is out there, and not only out there, but put into beautifully illustrated infographics with layout plans that you can print out on A4 or 8.5 by 11 sheets of paper. And I would recommend a ghost trap.
+They are everything you want to know about Ghostbusters props is out there, and not only out there, but put into beautifully illustrated infographics with layout plans that you can print out on A4 or 8.5 by 11 sheets of paper. And I would recommend a ghost trap.
 
 [00:14:09] Will:  
 Yeah, it's simple. It's there's a lot of straight edges, so it's not going to be hard on curves and stuff like that, right?
@@ -485,7 +485,7 @@ Yeah, there are there also. Not only have the Ghostbusters fans gone and figured
 And it's that industrial look that the hardware store is going to be
 
 [00:14:35] Adam:  
-exactly
+Exactly
 
 [00:14:35] Norm:  
 most of.
@@ -509,7 +509,7 @@ But now you can get a strip of blue LEDs from Amazon for $15. So.
 It's true, but even still, a lot of people are gonna prefer that entry level. Put a nine volt battery, and it's got the
 
 [00:15:26] Will:  
-oh yeah,
+Oh yeah,
 
 [00:15:26] Adam:  
 the little chaser in it, and your ghost trap looks totally like it's factory made.
@@ -608,7 +608,7 @@ All of those guys.
 Gary, I guess,
 
 [00:17:33] Adam:  
-really, really, really great decisions. Abrams' decision to go to more practical effects
+Really, really, really great decisions. Abrams' decision to go to more practical effects
 
 [00:17:41] Norm:  
 and not as a token gesture.
@@ -653,7 +653,7 @@ Yeah.
 It is really hard to operate one of those things. And now we've got motors that can potentially keep a camera stable under the most completely adverse conditions for $5,000,
 
 [00:20:14] Will:  
-yeah,
+Yeah,
 
 [00:20:14] Adam:  
 $6,000,
@@ -731,7 +731,7 @@ That is constantly changing. I hope the answer is I hope. I really do hope. And 
 Who are the other filmmakers? I mean, Guillermo for sure, but
 
 [00:22:37] Adam:  
-well, I said you know Peter Jackson. Although there's a lot of CG in Hobbit. When I met Peter in New Zealand a few weeks ago, he was very clear that he loves, loves, loves the practical effects.
+Well, I said you know Peter Jackson. Although there's a lot of CG in Hobbit. When I met Peter in New Zealand a few weeks ago, he was very clear that he loves, loves, loves the practical effects.
 
 [00:22:48] Will:  
 Well, I mean, he built a whole studio to make orc swords.
@@ -773,7 +773,7 @@ so Mike Elizalde told me that the one thing they had been told was, " It's not g
 soaking. Yeah.
 
 [00:25:56] Adam:  
-So the they are. You can look at. Close-up pictures of the glove, and you can see silicone around the motor contacts that they scrambled to waterproof this thing.
+So the they are. You can look at close-up pictures of the glove, and you can see silicone around the motor contacts that they scrambled to waterproof this thing.
 
 [00:25:56] Will:  
 Wow!
@@ -941,7 +941,7 @@ No, no, no, no. I think that's totally reasonable to talk about. I mean. We're s
 any effects house really,
 
 [00:34:07] Adam:  
-right? Any effects house. The fact is, is that if you are going to want pictures of your work, you should get them. But no one should ever see you doing that, and those should never show up in the world.
+Right? Any effects house. The fact is, is that if you are going to want pictures of your work, you should get them. But no one should ever see you doing that, and those should never show up in the world.
 
 [00:34:21] Will:  
 Right. Don't post them on your Instagram.
@@ -968,7 +968,7 @@ So how? So then, how do you? When you leave ILM and you go someplace else, how d
 I have it in a portfolio and I show a physical document. I don't email those documents out. I would
 
 [00:35:11] Will:  
-oh. I'm saying if you didn't take the photos, how would you? How would you?
+Oh. I'm saying if you didn't take the photos, how would you? How would you?
 
 [00:35:13] Adam:  
 Because like, well, you could probably find screenshots or screen grabs and stuff like that to show to but

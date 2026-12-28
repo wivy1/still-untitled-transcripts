@@ -17,7 +17,7 @@ and I'm Norm.
 Some people have suggested that we might it might finally, after like 130 episodes, be time to come up with a title. For Still Untitled,
 
 [00:00:58] Adam:  
-you’re wrong.
+You’re wrong.
 
 [00:00:58] Norm:  
 I don’t think so. [unclear: Yeah.] I think that’s a thing now.
@@ -92,7 +92,7 @@ He got a good read on it.
 Yes,
 
 [00:02:39] Will:  
-it's funny when you get when you are looking at something like that. How much of that is is like deep knowledge, and then how much of it is just your instinctual memory of how it. It's of the that comes from the knowledge.
+It's funny when you get when you are looking at something like that. How much of that is is like deep knowledge, and then how much of it is just your instinctual memory of how it. It's of the that comes from the knowledge.
 
 [00:02:49] Adam:  
 It's funny. It's both. It's totally an equal amount of both. You take you in. You take your intuition, and I mean, which means it's this is rife with bias. I have a friend who, an old friend who's an [unclear: uh,/-] antique dealer, and at one point he showed me three artifacts, and he said one of these is a fake. Tell me which one, and I looked at it, and I looked at them for a while, and after a while, as I kept on looking at them and kept on sort of going over them, two of them just felt weirder, and I was like, this third one is the copy. And he said, yes, you're right. And he said, this is this whole thing about being a in this kind of business is you've got to play on your intuition in order to kind of look for those metrics that are really hard to quantify, and sometimes you're wrong. But I've looked at enough pictures of that buckle up close. I will tell you that the little evergreen tree that is part of the logo on the buckle. Is on the one that that got given to me is slightly not square. It's ever so slightly not square, and in the pictures I have on my computer, they're dead square, and that led me to wonder: is maybe a post-manufacturing stamp? I'm not sure.
@@ -110,7 +110,7 @@ like in the South and the Northeast as a kid, and just by osmosis, you get the f
 Yes,
 
 [00:04:42] Will:  
-so it's a weird weird business.
+So it's a weird weird business.
 
 [00:04:45] Adam:  
 It is, and actually. A wonderful, wonderful book. Which neither of you have read, The Goldfinch,
@@ -230,7 +230,7 @@ It also means that this giant wheel also means that it. Takes obstacles beautifu
 I assume those handicap ramps with like the texturing stuff, the [unclear: bum bum bum bum bum/bum bum bum bum/bump bump bump bump], that if you hit on a skateboard would be unpleasant. But okay with this,
 
 [00:07:55] Adam:  
-totally fine. And so I rode it around the mission here, and it's my new favorite auto transportation.
+Totally fine. And so I rode it around the mission here, and it's my new favorite auto transportation.
 
 [00:07:55] Will:  
 So
@@ -254,7 +254,7 @@ I love the boosted board.
 You do?
 
 [00:08:08] Norm:  
-also can’t ride skateboards, but that felt like the future.
+Also can’t ride skateboards, but that felt like the future.
 
 [00:08:13] Adam:  
 We gotta, I gotta get, I gotta try one of those.
@@ -263,7 +263,7 @@ We gotta, I gotta get, I gotta try one of those.
 So the thing that I was bummed about that though is you use a remote control to control speed, so you have like a thing in your hand,
 
 [00:08:15] Adam:  
-right?
+Right?
 
 [00:08:15] Will:  
 That you have to use, which both seems safer and less safe at the same time.
@@ -416,7 +416,7 @@ But it was like I got high fives and stuff as I'm riding down the street, and th
 hipster,
 
 [00:11:23] Will:  
-right?
+Right?
 
 [00:11:23] Adam:  
 Hipster.
@@ -509,7 +509,7 @@ Yeah, so I'm gonna have to I don't know take up hiking the moment we're done. I 
 just get a giant dog something that you have to go out and run five miles a day. It'll work itself out
 
 [00:13:33] Adam:  
-exactly.
+Exactly.
 
 [00:13:33] Will:  
 Should we? I feel like we've missed the window on talking about the other thing we're going to talk about today.
@@ -530,7 +530,7 @@ from this point on. Spoilers abound.
 Spoilers abound. Also, I really appreciate. I read the comment on Tested where someone, or maybe someone, tweeted to me, " Hmm, the third time Will and Adam said, 'Don't listen any further if you don't want to spoil,' they actually, I think it was a she, she actually turned the podcast off at that point." Thank you. That is exactly how this works. I didn't want to spoil what Seveneves is about. So, if you are going to continue to listen to this, and you want to read Seven, actually, I'll just say this: if you want to read Seveneves, don’t listen to anything we’re about to say.
 
 [00:14:17] Will:  
-we don't want you to listen anymore.
+We don't want you to listen anymore.
 
 [00:14:18] Adam:  
 We want you to stop. We've given you some fun, fun,
@@ -722,7 +722,7 @@ From a structural standpoint, when you have a third of the book set basically, w
 And it could be the harbinger of the next set of books.
 
 [00:19:20] Norm:  
-exactly because it never the book at the end doesn't have a finite conclusion. No, it could lead forward.
+Exactly because it never the book at the end doesn't have a finite conclusion. No, it could lead forward.
 
 [00:19:27] Will:  
 Well, Nor does it even wrap up all the threads.
@@ -785,7 +785,7 @@ Well, the three that we know about.
 And that’s the optimistic,
 
 [00:21:29] Will:  
-yeah,
+Yeah,
 
 [00:21:29] Adam:  
 and that is what's crazy.
@@ -923,7 +923,7 @@ yes
 pause just for a second
 
 [00:27:31] Will:  
-okay I don't remember what we were talking about though
+Okay I don't remember what we were talking about though
 
 [00:27:32] Norm:  
 we were talking about Seveneves
@@ -944,7 +944,7 @@ art
 art
 
 [00:27:38] Will:  
-oh right right theater is the first thing that comes back after the apocalypse
+Oh right right theater is the first thing that comes back after the apocalypse
 
 [00:27:41] Adam:  
 right. And I really believe, and when I say theater, I don't mean putting on full costumes and doing a dance routine, but I mean telling each other stories and making those stories have a greater impact. The development of storytelling, theater is just the natural extension of storytelling, [unclear: Storytelling/-] as film is, as any other art form is. And I would be interested to see what kind of art would survive after 5,000 years. What it would look like. What it would feel.
@@ -953,7 +953,7 @@ right. And I really believe, and when I say theater, I don't mean putting on ful
 And how storytelling informs the culture,
 
 [00:28:10] Adam:  
-exactly.
+Exactly.
 
 [00:28:10] Norm:  
 Especially if you're going to bring in three different types of culture: space, ground, and sea. It really felt like the ground, the Rufus people, and the Pingers were the ones who had the stories actually define their culture most.
@@ -962,13 +962,13 @@ Especially if you're going to bring in three different types of culture: space, 
 Right, right, right. Interesting. You're right because they had a singular
 
 [00:28:32] Norm:  
-yes, right. Yes, where you know the especially the sea people because their connection is that one are the cell phone photos, yeah, and that's something that could only be told over time, and that's what they recognize, like. Fables from 5,000 years ago,
+Yes, right. Yes, where you know the especially the sea people because their connection is that one are the cell phone photos, yeah, and that's something that could only be told over time, and that's what they recognize, like. Fables from 5,000 years ago,
 
 [00:28:47] Will:  
 but also the CP the pingers wouldn't if they evolved to live in the water, they lose the ability to write, so their tradition becomes oral at that point. I would think,
 
 [00:28:56] Adam:  
-yes, maybe.
+Yes, maybe.
 
 [00:28:57] Will:  
 I mean, unless they’re carrying iPads. I don't know. Yeah,
@@ -995,7 +995,7 @@ I needed it. I needed that denouement. I needed that come down.
 You did, [unclear: ah./-]
 
 [00:29:19] Adam:  
-yeah, dramatically.
+Yeah, dramatically.
 
 [00:29:20] Will:  
 If you ever read 2001, so the spoilers for 2001 here.
@@ -1019,7 +1019,7 @@ Yeah.
 So you have the start and the end of that star, and that's that. Then the book ends, and it's I like it. It is profoundly unsatisfying,
 
 [00:30:08] Adam:  
-right?
+Right?
 
 [00:30:08] Will:  
 In a way that I thought this wasn't. Like I thought this was a very satisfying way to end this book, and
@@ -1061,7 +1061,7 @@ The flipping tube that then just puts a laser down. You stand underneath it and 
 Yeah,
 
 [00:31:02] Norm:  
-it's all just mechanical based.
+It's all just mechanical based.
 
 [00:31:03] Will:  
 Yeah, the I mean, and that so that that was my favorite part of the third part of the book is all of the what how if you have infinite mass in orbit and iron and nickel and you're very rich in those things that are going to be hard for say people under the sea to get to like how do you adjust your technology
@@ -1079,7 +1079,7 @@ I'm also there Am I right that there's a book of illustrations inspired by the b
 Oh, I didn't know that.
 
 [00:31:42] Norm:  
-I only know in the book the first and last pages. There's one. Weta did drawings of. Izzy and drawing of the cradle,
+I only know in the book the first and last pages. There's one. Weta did drawings of Izzy and drawing of the cradle,
 
 [00:31:49] Adam:  
 and the cradle and Izzy are beautiful.
@@ -1118,7 +1118,7 @@ New York.
 It's a road on the spice route, right? It's yeah,
 
 [00:32:46] Norm:  
-wow, yeah, it's fantastic.
+Wow, yeah, it's fantastic.
 
 [00:32:48] Will:  
 We could talk indefinitely, but I think unless.
@@ -1130,13 +1130,13 @@ We'd love to hear what you think.
 Yeah,
 
 [00:32:51] Adam:  
-absolutely.
+Absolutely.
 
 [00:32:51] Norm:  
 And for people who are still reading the book or just finishing it,
 
 [00:32:55] Will:  
-no, you shouldn't be listening to this.
+No, you shouldn't be listening to this.
 
 [00:32:56] Norm:  
 You shouldn't be listening. But when you finish the book, you can Google Seveneves illustrations and find the drawings. And people have done fan drawings as well of what they think.
@@ -1157,7 +1157,7 @@ Right.
 Of people who are presumably going to live in really un
 
 [00:33:26] Norm:  
-really difficult circumstances.
+Really difficult circumstances.
 
 [00:33:27] Will:  
 Difficult circumstances. No hope of ever ending those circumstances, and they're literally working for something that's going to take generations and generations and generations down the road.
@@ -1166,7 +1166,7 @@ Difficult circumstances. No hope of ever ending those circumstances, and they're
 Right. He labels them as phases,
 
 [00:33:41] Will:  
-right?
+Right?
 
 [00:33:41] Adam:  
 And it's interesting that even as factions that don't get along, they're able to prioritize to get along and basically
@@ -1256,7 +1256,7 @@ I would have said Kate Mara, but she's already in The Martian, and I didn't want
 Yeah, Kate Mara is actually perfect. I mean, it's a younger Sandra Bullock. That kind of
 
 [00:36:20] Will:  
-she needs. She needs to be a little like hands dirty, though.
+She needs. She needs to be a little like hands dirty, though.
 
 [00:36:20] Norm:  
 Marcus,
@@ -1304,7 +1304,7 @@ No, that's me. So people always ask for book recommendations at the end of these
 I will give one more casting thing, and I'll shut up. Tekla, Gwendoline Christie
 
 [00:37:00] Will:  
-is Tekla the Russian?
+Is Tekla the Russian?
 
 [00:37:01] Norm:  
 Yes.

@@ -1172,7 +1172,7 @@ Yes, it's an NBC show, and it's getting a lot of great reviews now. It's just wr
 Kristen Bell
 
 [00:28:03] Norm:  
-and Ted Danson, and the premise when they launched it was a very simple premise: a woman, Kristen Bell, dies and goes to. Heaven, aka the good place, but she doesn't belong there.
+and Ted Danson, and the premise when they launched it was a very simple premise: a woman, Kristen Bell, dies and goes to Heaven, aka the good place, but she doesn't belong there.
 
 [00:28:12] Adam:  
 She's

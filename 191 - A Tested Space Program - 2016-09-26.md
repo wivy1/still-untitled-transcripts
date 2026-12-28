@@ -26,13 +26,13 @@ but it's a special remote.
 We are in one of the coolest. We're in maybe the coolest thing that's happening in San Francisco right now. I'm just I'm biased, and I'm going to just say that
 
 [00:01:05] Norm:  
-maybe even in the Bay Area or even the country.
+Maybe even in the Bay Area or even the country.
 
 [00:01:08] Adam:  
 Well we are in a full-size LEM. We're in a full-size
 
 [00:01:08] Will:  
-well LEM.
+Well LEM.
 
 [00:01:08] Adam:  
 LEM. Let me explain. We are at Yerba Buena Arts Center for the Arts in the middle of Tom Sachs’s A Space Program show colon Europa, and the centerpiece of the show is a full-size lunar lander that Tom and his crew built out of plywood and resin, and we are inside the crew compartment of this, and it is actual size.
@@ -95,7 +95,7 @@ Right.
 It's in a huge 150 foot high gallery, or something.
 
 [00:02:40] Adam:  
-so it looks small. Yeah.
+So it looks small. Yeah.
 
 [00:02:40] Will:  
 It feels tiny.
@@ -335,7 +335,7 @@ Okay.
 And we, the YBCA, actually impromptu did a Facebook live stream of the landing of the mission on Saturday, and 65,000 people. Tuned in,
 
 [00:13:11] Norm:  
-yeah, and that's gonna be archived so you guys can watch that. Amazing.
+Yeah, and that's gonna be archived so you guys can watch that. Amazing.
 
 [00:13:15] Adam:  
 Absolutely, it's this is it's words can't really do it justice. We're sitting here, and all three of us came in and were just like, ah.
@@ -350,7 +350,7 @@ Right,
 I know. Yeah, we entered in this capsule through a ladder up the side where the camera is right now. Climbed in through
 
 [00:13:34] Adam:  
-right, right behind me. Yeah,
+Right, right behind me. Yeah,
 
 [00:13:36] Norm:  
 and then there's a hatch here for the lower stage.
@@ -470,7 +470,7 @@ but the impulse is the same.
 Exactly,
 
 [00:19:03] Adam:  
-I think that the thing that you made me realize by your phrasing there is what's being exemplified in this is the very small leap from. Human ambition to the most remarkable executions of that ambition, going to another planet and stepping on that planet is astounding, and it's done with the same level of enthusiasm that Tom and his team are doing this, as exemplified by Adam Steltzner getting up and getting right in and saying, " This is exactly what it's actually like. It's this hard to talk to astronauts from mission control and figure out what the hell's going on."
+I think that the thing that you made me realize by your phrasing there is what's being exemplified in this is the very small leap from human ambition to the most remarkable executions of that ambition, going to another planet and stepping on that planet is astounding, and it's done with the same level of enthusiasm that Tom and his team are doing this, as exemplified by Adam Steltzner getting up and getting right in and saying, " This is exactly what it's actually like. It's this hard to talk to astronauts from mission control and figure out what the hell's going on."
 
 [00:19:37] Will:  
 They didn't simulate time lag, I guess.
@@ -494,13 +494,13 @@ Oh God, it's even longer. Right, right, right. Sorry. Yeah, it's a long time.
 And then when we were talking about earlier,
 
 [00:19:53] Adam:  
-thank you for correcting me in the comments. Appreciate it.
+Thank you for correcting me in the comments. Appreciate it.
 
 [00:19:56] Norm:  
 I was hoping the way it's documented too. Yes, it's Facebook live stream, but hopefully they document in the same way that NASA documents in terms of recording all the audio
 
 [00:19:56] Adam:  
-absolutely
+Absolutely
 
 [00:20:06] Norm:  
 and that type of filmed footage.
@@ -569,7 +569,7 @@ So. I think we've talked a lot about this. I just want to talk a little bit abou
 Oh,
 
 [00:22:13] Norm:  
-oh, yeah. So Adam, you flew back this morning to make this podcast.
+Oh, yeah. So Adam, you flew back this morning to make this podcast.
 
 [00:22:13] Adam:  
 I did.
@@ -743,7 +743,7 @@ And that's the thing that really comes out when you start to hear the producers 
 There you go. I think that's
 
 [00:30:02] Norm:  
-why you ended on a very controversial note.
+Why you ended on a very controversial note.
 
 [00:30:06] Adam:  
 Yeah, but that'll get more comments than space program.
@@ -761,7 +761,7 @@ I want to go stand at the window with my arms on the armrests and look out from 
 And when you do,
 
 [00:30:54] Will:  
-yeah,
+Yeah,
 
 [00:30:54] Adam:  
 you'll be astounded at how difficult their view was because that's real. Those are that's everything about the topography in this. Is actual.

@@ -17,7 +17,7 @@ and I'm Norm.
 Good afternoon,
 
 [00:01:08] Norm:  
-good evening,
+Good evening,
 
 [00:01:09] Adam:  
 and good night.
@@ -44,7 +44,7 @@ And it's yes, right.
 Yeah,
 
 [00:01:24] Adam:  
-it is Australian in origin.
+It is Australian in origin.
 
 [00:01:27] Will:  
 Really?
@@ -197,13 +197,13 @@ Is this like when Arnold Schwarzenegger was the governor of California?
 Oh boy,
 
 [00:03:23] Adam:  
-he's the best Democrat we've ever had in that office.
+He's the best Democrat we've ever had in that office.
 
 [00:03:25] Norm:  
 That's True,
 
 [00:03:26] Will:  
-absolutely true.
+Absolutely true.
 
 [00:03:27] Norm:  
 But I think Jean-Claude Van Damme is due for a great revenge flick.
@@ -233,7 +233,7 @@ sad that he Liam Neeson is now like that is the thing he's known for in popular 
 Well, no, no, no,
 
 [00:03:44] Will:  
-no. Better than Qui-Gon Jinn.
+No. Better than Qui-Gon Jinn.
 
 [00:03:46] Adam:  
 Actually, I there was a long article I think it was on the Dissolve last year, which is one of my new favorite film websites, and you should check it out because they have great film writing.
@@ -248,7 +248,7 @@ Yeah. And they talked about the fact that Liam Neeson does a couple of maybe one
 Taken one was great.
 
 [00:04:23] Will:  
-the first one was really good.
+The first one was really good.
 
 [00:04:24] Norm:  
 Two and three, not so much.
@@ -263,7 +263,7 @@ I only watched it once.
 The plot bugged the crap out of me. I want to see someone. I want to see reasons why they're smart instead of like a. I just determined exactly who it was. Yeah, I mean, it just seems sort of like randomly. Like,
 
 [00:04:39] Will:  
-was that Craig Ferguson doing Liam Neeson?
+Was that Craig Ferguson doing Liam Neeson?
 
 [00:04:41] Adam:  
 This is the whole. Yeah. I'm terrible.
@@ -284,7 +284,7 @@ I've only watched two. I've only watched the two Taken movies. I think I don't t
 Oh,
 
 [00:04:57] Adam:  
-he's really really good at that stuff.
+He's really really good at that stuff.
 
 [00:04:59] Norm:  
 I'm just sad. I'm saying that I'm just sad that people remember him for that now, not for like Schindler's List.
@@ -401,7 +401,7 @@ I'm always the last because I'm a two year old.
 Okay, right, right,
 
 [00:07:18] Will:  
-right. That movie. So we watched it on. On we rented it a few nights ago. I'm gonna. I ordered the Blu-ray as soon as we finished watching because I'm like, I'm gonna watch this three or four times easily. It is. It is the like the thing that people are doing now.
+Right. That movie. So we watched it on. On we rented it a few nights ago. I'm gonna. I ordered the Blu-ray as soon as we finished watching because I'm like, I'm gonna watch this three or four times easily. It is. It is the like the thing that people are doing now.
 
 [00:07:31] Adam:  
 Oh, spoiler cast.
@@ -428,13 +428,13 @@ Okay.
 The invention of the smart, self-aware action movie over the last say 15 years, 12 or 15 years,
 
 [00:08:10] Adam:  
-yes.
+Yes.
 
 [00:08:10] Will:  
 And I'm trying. I've been looking for a while to try to figure out what the starting point for this was. I kind of want to think it was Mission Impossible three, somewhere around there. But the self-aware script for an action movie that that culminated with like the Avengers and Guardians of the Galaxy, where the whole thing is kind of a wink and a nod to the audience,
 
 [00:08:28] Adam:  
-right,
+Right,
 
 [00:08:28] Will:  
 is never been more obvious to me than in John Wick. So it is a movie that knows you know all the beats of this story going in,
@@ -455,7 +455,7 @@ And then at the end.
 The only question is going to be how how is how bad is the dip before his triumph,
 
 [00:08:48] Will:  
-right?
+Right?
 
 [00:08:48] Adam:  
 That really is almost the only question,
@@ -569,7 +569,7 @@ But
 then there's like his house looks like a Malibu house,
 
 [00:12:01] Adam:  
-right? Yeah, totally does. But that could be Westchester County. Yep.
+Right? Yeah, totally does. But that could be Westchester County. Yep.
 
 [00:12:04] Will:  
 Right. Okay.
@@ -638,19 +638,19 @@ and gets killed with the same guy as the concierge.
 No, no, no, right, right, right. But yeah,
 
 [00:13:12] Adam:  
-um,
+Um,
 
 [00:13:13] Norm:  
 and when they go, actually through it's a very tropey thing. Go through the kitchen down the elevator into the nightclub. That stuff
 
 [00:13:23] Adam:  
-where the Russian gangsters all hang out.
+Where the Russian gangsters all hang out.
 
 [00:13:24] Will:  
 Oh yeah,
 
 [00:13:25] Norm:  
-awesome.
+Awesome.
 
 [00:13:25] Will:  
 Willem Dafoe was phenomenal.
@@ -680,13 +680,13 @@ right? And John Wick, which is sort of gesturally, one entire wink and a nod at 
 No one's going to look at the camera. There's not going to be a quip, no quips,
 
 [00:14:18] Will:  
-right or anything. But it reminds me of when you go to a fancy restaurant and you have like a deconstructed version of something that's super familiar to you, and then it reassembles in your mouth.
+Right or anything. But it reminds me of when you go to a fancy restaurant and you have like a deconstructed version of something that's super familiar to you, and then it reassembles in your mouth.
 
 [00:14:28] Adam:  
 Yeah,
 
 [00:14:28] Will:  
-it's this was a film that was very much like that, right?
+It's this was a film that was very much like that, right?
 
 [00:14:31] Adam:  
 Yes.
@@ -725,7 +725,7 @@ No, I didn't like that at all. I mean, I want to keep on that for a second becau
 Something different. This is this means something different,
 
 [00:15:47] Adam:  
-right?
+Right?
 
 [00:15:47] Will:  
 Which is what changes in subtitles should indicate.
@@ -764,13 +764,13 @@ I so I the thing I one of the last thing I was stunned that they killed the dog.
 The killing the dog. So so this is the first big trope, right? So and we should point out that within film language, there's a whole school, and there's a lot of filmmakers who like hate this idea, but there's a school that if you've got a main character and The audience isn't fully identifying with him. You've got to do put in what's called a save the cat moment, in which he literally saves a cat, and you see, oh, he's a nice guy. Like he gives up his parking space for the old lady across the street, or he gives up his subway seat, or
 
 [00:16:52] Will:  
-he sticks his hand out no, stops the elevator door from closing.
+He sticks his hand out no, stops the elevator door from closing.
 
 [00:16:55] Norm:  
 Right, right,
 
 [00:16:56] Adam:  
-right. These are called save the cat moments, and you know, the other side of it is George Lucas is my, the one of the best quotes I've ever heard. Is Lucas said, " It's easy to make the audience care about a movie. All you have to do is twist a kitten's neck."
+Right. These are called save the cat moments, and you know, the other side of it is George Lucas is my, the one of the best quotes I've ever heard. Is Lucas said, " It's easy to make the audience care about a movie. All you have to do is twist a kitten's neck."
 
 [00:17:11] Will:  
 It's true,
@@ -806,7 +806,7 @@ He's from a Game of Thrones.
 Oh, right,
 
 [00:18:06] Norm:  
-right, right. He's so lovely. He's so amazingly hateable.
+Right, right. He's so lovely. He's so amazingly hateable.
 
 [00:18:09] Adam:  
 Yes.
@@ -998,7 +998,7 @@ I don't. I think you know the way we had the conversation was that we can go int
 I totally agree, and I don't disagree with that. But I think John Wick supplies this other strata of enjoyment that is it's bubble gum. I mean, this is really like
 
 [00:24:02] Will:  
-it is a popcorn movie.
+It is a popcorn movie.
 
 [00:24:03] Adam:  
 It is a popcorn movie, and it cost almost nothing. I think 14 million or something like that.
@@ -1037,7 +1037,7 @@ wait, wait, no, I'll tell you. Okay,
 cut it out and cut back in. No, no, no, no,
 
 [00:24:57] Adam:  
-no, no, no, no, no.
+No, no, no, no, no.
 
 [00:24:59] Will:  
 People get really mad.
@@ -1115,7 +1115,7 @@ It seems like more. There are some very funny bits in the supercut as he's pumpi
 So I guess the first 20 or so you really pay attention to, and then after that, it just seems like
 
 [00:27:25] Adam:  
-we didn't even talk about the cop showing up.
+We didn't even talk about the cop showing up.
 
 [00:27:28] Norm:  
 Yes, this is the send. Who are you going to send? Send everybody.
@@ -1154,7 +1154,7 @@ Well, it's just where you realize that the universe has a the universe you're in
 he's like, hey John,
 
 [00:28:37] Adam:  
-hey John, yeah,
+Hey John, yeah,
 
 [00:28:38] Norm:  
 heard some noise complaints from neighbors.

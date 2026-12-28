@@ -14,7 +14,7 @@ I am Adam,
 and I am Norm. I know we agreed on a topic, yeah. Before,
 
 [00:01:56] Will:  
-yes.
+Yes.
 
 [00:01:56] Norm:  
 But there might be a better topic.
@@ -53,7 +53,7 @@ Never heard that term.
 So you're probably a little bit on the wrong side, a little bit on the too old side,
 
 [00:02:37] Norm:  
-right?
+Right?
 
 [00:02:37] Will:  
 But when I was in college, the place you would go to buy - people are going to yell at us for chomping chips on the podcast, Adam. The place I would go.
@@ -83,7 +83,7 @@ I am not too young to remember these. It's when you would also find the price in
 Well, and so like I am here because of screwdriver shops,
 
 [00:04:15] Adam:  
-right?
+Right?
 
 [00:04:15] Will:  
 Like I learned how to build PCs in those places and then I found Boot Magazine, which led to me getting a job writing about technology on the internet, and then I ended up writing at the successor to Boot, which was Maximum PC, for almost 10 years.
@@ -95,7 +95,7 @@ That's so fun.
 So like I am sad that Radio Shack is gone, but Radio Shack of the last decade and a half has not has been a
 
 [00:04:36] Adam:  
-so much longer than that.
+So much longer than that.
 
 [00:04:37] Will:  
 Yep.
@@ -119,13 +119,13 @@ well, but you can still get exactly what you. I am thinking of Radio Shack as th
 Oh yeah,
 
 [00:05:45] Adam:  
-right. So my experience
+Right. So my experience
 
 [00:05:47] Will:  
 blank discs, just to be clear,
 
 [00:05:47] Adam:  
-exactly. So my experience of Radio Shack over the past 25 years I've been in San Francisco is that they've never lived up to the promise of what I hoped they would be. I mean, if I needed a switch. And I needed three or four of them. They would have two or three of them. It was amazing their ability to not have in stock the thing I needed, or to have the wrong number.
+Exactly. So my experience of Radio Shack over the past 25 years I've been in San Francisco is that they've never lived up to the promise of what I hoped they would be. I mean, if I needed a switch. And I needed three or four of them. They would have two or three of them. It was amazing their ability to not have in stock the thing I needed, or to have the wrong number.
 
 [00:06:09] Norm:  
 That was the token business. It was like we have it because that's what we're kind of known for. But that's not where they're making money from.
@@ -242,7 +242,7 @@ And frankly, I will tell you, I like Best Buy. The Best Buy we have here in San 
 When I was in Chicago a few weeks ago, I needed to get a DVI to HDMI adapter, and the people at Best Buy not only knew exactly where it was, they were happy to direct me to it. It was only $30. I'm serious. It was a $29.97 thing that usually comes with your video card for free,
 
 [00:12:31] Adam:  
-right?
+Right?
 
 [00:12:31] Will:  
 But I mean, they knew where it was and they had it, so I guess I'm okay with that.
@@ -272,7 +272,7 @@ I mean, maybe the so two things. One, somebody who's writing about RadioShack's 
 Right,
 
 [00:13:20] Will:  
-right. They all have a 12 or 20 25 year lifespan at most. The other thing that comes to mind is what Amazon is doing in New York, which is they're stocking the most commonly ordered things in locations in Midtown, that then they can do put on a bike courier or a one hour courier and do one hour delivery for. Yeah. Which, for my purposes, like one hour delivery to where I am is much better than going to the store.
+Right. They all have a 12 or 20 25 year lifespan at most. The other thing that comes to mind is what Amazon is doing in New York, which is they're stocking the most commonly ordered things in locations in Midtown, that then they can do put on a bike courier or a one hour courier and do one hour delivery for. Yeah. Which, for my purposes, like one hour delivery to where I am is much better than going to the store.
 
 [00:13:47] Adam:  
 Absolutely.
@@ -302,7 +302,7 @@ you find a better solution for a problem that you didn't know you had
 by by by the random looking
 
 [00:15:21] Will:  
-well and then other stuff that's hard
+Well and then other stuff that's hard
 
 [00:15:23] Norm:  
 virtual reality is going to solve that by the way
@@ -335,7 +335,7 @@ The fundamental problem with online purchasing versus catalogs or retail, and it
 Yeah. Let me make it. There's a wonderful model makers catalog called Micro-Mark. There's another one called the Small Parts Catalog. Both of them, I recommend you go to their websites and order a catalog from each. They're delicious catalogs. Sit there; they're both probably about 50, 60 pages, and you can sit there and browse through every kind of tool and knife and little ball bearing and rods and you know rod ends and electronics and just fantastic, fantastic catalogs for learning about new ways that are being developed to make things in ways that the website's not necessarily going to lead you to, because websites are all what do you need to find here? It is
 
 [00:17:33] Will:  
-well. I mean, they're very transactional. Like it's intentionally that way because they want you to find something, and their goal is to get you to click buy on something in as few clicks as possible and as less time because the more you click buy, the more money they make.
+Well. I mean, they're very transactional. Like it's intentionally that way because they want you to find something, and their goal is to get you to click buy on something in as few clicks as possible and as less time because the more you click buy, the more money they make.
 
 [00:17:45] Adam:  
 Exactly. And I get that. And it's just I don't mean to say. I'm not lamenting the good old days.
@@ -365,7 +365,7 @@ It's a place where people go to learn.
 It's that's the trick. Is that it is a brand that is still pretty strong. I would have loved to have helped them out in some way. You know, it strikes me as the Adam Savage brand, the Adam and Jamie brand, the Tested brand are all brands that would dovetail nicely with Radio Shack's you know their perception, their curating, whatever that is, the public's idea.
 
 [00:18:45] Will:  
-their original thing.
+Their original thing.
 
 [00:18:46] Adam:  
 Yeah. We've got a good Radio Shack up in Noe Valley here. Jamie and I both shop there frequently.
@@ -389,7 +389,7 @@ I'd love to hear from people who maybe work at or don't go to or own not a Radio
 Well, and when you look at the threat, I mean, because at this point, Amazon is has gone from being the internet underdog to being the Walmart killer,
 
 [00:19:31] Adam:  
-right?
+Right?
 
 [00:19:32] Will:  
 In a lot of ways, right? I mean, it's a massive massive place. You can buy everything. They undercut everyone else.
@@ -410,7 +410,7 @@ Even themselves. Yeah, I mean, and they make no money, which is the making no mo
 And this is the place where I get really scared. Yeah, like Uber, we want to destroy the classic taxi company. Okay. I don't mind that because taxi companies, by and large, as far as I've been able to determine, because it's one of my areas that I get fascinated by, so I talk to cab drivers all the time. Taxi companies suck,
 
 [00:20:08] Will:  
-yeah,
+Yeah,
 
 [00:20:08] Adam:  
 especially in San Francisco. What they've done to the cab drivers: cab drivers haven't gotten a raise in 25 years. The taxi rates go up, but every time they go up, the companies raise their fees exactly that amount, so cab drivers don't make anything.
@@ -425,7 +425,7 @@ I, as far as I'm concerned, I don't see Uber doing anything different once they 
 Well, and I mean they're behaving in
 
 [00:20:29] Adam:  
-yeah.
+Yeah.
 
 [00:20:29] Will:  
 I mean, here's the thing: you can behave like the underdog for a certain period of time, but until you're not the underdog anymore, at that point, behaving like the underdog and being scrappy and an upstart makes you seem kind of like a jerk.
@@ -473,7 +473,7 @@ Yeah, exactly.
 Go to dentist.amazon.com.
 
 [00:21:30] Adam:  
-you're like this, and like it's on its way to you,
+You're like this, and like it's on its way to you,
 
 [00:21:35] Will:  
 but you send the X rays to China.
@@ -515,7 +515,7 @@ Yeah, we could do a whole podcast like that if you want.
 No,
 
 [00:21:59] Will:  
-yes,
+Yes,
 
 [00:21:59] Adam:  
 I'm into it. Yeah, I'm sad that Radio Shack is going, but I've been sad about. Here's my Radio Shack apocryphal tale. Now, this isn't a story about Radio Shack. It's about one employee who didn't know what he was doing. 1993, 1993, '94. I go into the Radio Shack right, actually, over here on Mission Street, and the counter guy is occupied because there's this old couple there, and they've brought in their Polaroid Instamatic camera.

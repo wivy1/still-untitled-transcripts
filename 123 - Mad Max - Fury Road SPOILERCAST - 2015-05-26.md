@@ -74,7 +74,7 @@ Cut to me on tour in April. I start getting a toothache, so I go to the dentist.
 Yeah,
 
 [00:02:13] Adam:  
-it's just too much going on. You just need to have it out.
+It's just too much going on. You just need to have it out.
 
 [00:02:16] Will:  
 And you can't do it while you're on the tour because you can't take a day off or two days off or whatever.
@@ -173,7 +173,7 @@ Teeth are gross.
 They are absolutely sickening. And it's
 
 [00:04:56] Will:  
-you guys are really dainty.
+You guys are really dainty.
 
 [00:04:58] Norm:  
 I mean, over time, yeah, with all that plaque and stuff. First of all, flossing is [unclear: I know] number one thing.
@@ -224,7 +224,7 @@ I just found it's unrelenting.
 Yes,
 
 [00:06:52] Adam:  
-you have to give it that.
+You have to give it that.
 
 [00:06:54] Will:  
 Oh no no. I like, but yeah, like when I think about super stressful, I think about like the kind of existential dread that I get watching Breaking Bad or something like that.
@@ -236,7 +236,7 @@ It's not that kind of stressful. Not even Pulp Fiction stressful.
 Yeah,
 
 [00:07:06] Adam:  
-is this going to be as bad as I think it's going to be? No, it's more just like it's unrelenting. It is the most expansive car chase ever.
+Is this going to be as bad as I think it's going to be? No, it's more just like it's unrelenting. It is the most expansive car chase ever.
 
 [00:07:15] Norm:  
 Oh, it's amazing
@@ -254,7 +254,7 @@ Do we want to talk about a little bit and then transition to spoiler cast after 
 Sure,
 
 [00:07:25] Will:  
-we'll do no spoilers for a bit and then we'll warn you haven't seen it yet.
+We'll do no spoilers for a bit and then we'll warn you haven't seen it yet.
 
 [00:07:30] Adam:  
 That sounds good.
@@ -269,7 +269,7 @@ It's fantastic.
 Yeah,
 
 [00:07:35] Adam:  
-it's fantastic, and I think that let's just talk about the Mad Max Road Warrior franchise thus far. I'm a big believer that the Road Warrior, which is also called Mad Max Two, is the best.
+It's fantastic, and I think that let's just talk about the Mad Max Road Warrior franchise thus far. I'm a big believer that the Road Warrior, which is also called Mad Max Two, is the best.
 
 [00:07:48] Will:  
 I think that's a general, a very safe statement.
@@ -284,7 +284,7 @@ more B movie.
 Beyond Thunderdome is very similar to Army of Darkness for me, right? It is, here's a cult thing that was in this case a foreign movie and did pretty well,
 
 [00:08:11] Adam:  
-yeah,
+Yeah,
 
 [00:08:11] Will:  
 and then got a big release in the U.S. and then they made a third one Hollywood style, and it's kind of eh. I'd rather have the original.
@@ -389,7 +389,7 @@ I'm thinking him on set on Babe.
 Okay, yeah,
 
 [00:11:05] Norm:  
-he's directing Babe, and he's like, oh, well, I'm wondering what Matt, what Max is doing right now.
+He's directing Babe, and he's like, oh, well, I'm wondering what Matt, what Max is doing right now.
 
 [00:11:10] Adam:  
 And again,
@@ -419,7 +419,7 @@ That's the best thing I've heard all day.
 It’s like the world falls apart because of the things that happen in Happy Feet, and then.
 
 [00:11:33] Adam:  
-look, I think, and I actually think of Babe as one of the sweetest movies ever made. I know I'm given to hyperbole.
+Look, I think, and I actually think of Babe as one of the sweetest movies ever made. I know I'm given to hyperbole.
 
 [00:11:40] Will:  
 I've never seen Babe. Oh, or Happy Feet, probably.
@@ -431,7 +431,7 @@ Babe is amazing. Babe is Babe loves you.
 I have a two year old now, so I'm in the window for watching Babe again. Yeah,
 
 [00:11:48] Adam:  
-no, Babe is a masterpiece.
+No, Babe is a masterpiece.
 
 [00:11:50] Will:  
 So. So I love everything you look at has a rich backstory that they don't tell you. Like you look at characters walking through the desert who have nothing to do with the race, and there is very clearly they're up to something. George knows what it is. Yeah, we don't. I'm I I love having that kind of it's the same kind of backstory that like the Millennium Falcon had in Star Wars.
@@ -497,7 +497,7 @@ From his head.
 Yeah, I'll just yeah, I'll get right on that. Okay,
 
 [00:13:37] Norm:  
-what do you want to start?
+What do you want to start?
 
 [00:13:38] Adam:  
 I want to start with the fact that it's totally blew me away that Charlize Theron's the main character of this movie.
@@ -518,7 +518,7 @@ or R2-D2.
 Well, no, R2-D2 and C-3PO are the lens.
 
 [00:14:11] Will:  
-are the cameras. Yeah, yeah.
+Are the cameras. Yeah, yeah.
 
 [00:14:12] Adam:  
 Interesting
@@ -593,7 +593,7 @@ Imperator Furiosa is the name of Charlize Theron's character.
 His story appears to be done actually because he's caged
 
 [00:15:40] Adam:  
-right, and he actually remains caged for the first third of the movie and doesn't actually get all the way out of his bonds until halfway through.
+Right, and he actually remains caged for the first third of the movie and doesn't actually get all the way out of his bonds until halfway through.
 
 [00:15:47] Norm:  
 And when the You know when they're framing up the caravans do the trade for oil with the guzzling town, which again
@@ -674,7 +674,7 @@ they share blood.
 Right,
 
 [00:17:22] Will:  
-literally.
+Literally.
 
 [00:17:22] Adam:  
 By the end, that becomes the ritual. I wanted to talk about there's been a lot of frufruff. What do you call it?
@@ -890,7 +890,7 @@ Yeah,
 she doesn't know that he's
 
 [00:24:22] Adam:  
-no nor he her.
+No nor he her.
 
 [00:24:23] Norm:  
 It’s his name on the movie or whatever. He’s the lens, right? And it takes a while, and that feels earned. And like she has no, she doesn't hesitate to pull that trigger with the shotguns.
@@ -932,7 +932,7 @@ To qualify it,
 this isn't necessarily a deep movie because it's a big action movie, which is fine. Again,
 
 [00:25:58] Norm:  
-yeah, no, no, no.
+Yeah, no, no, no.
 
 [00:25:59] Adam:  
 What do you think?
@@ -953,13 +953,13 @@ it's more complex than the Bechdel test, right?
 Yeah, it passes the Bechdel test repeatedly, where women are talking
 
 [00:26:16] Will:  
-yes
+Yes
 
 [00:26:16] Adam:  
 on camera with names about something other than a man. This is
 
 [00:26:20] Will:  
-yeah, this is. But I mean, the Bechdel test is the thinnest of like criteria
+Yeah, this is. But I mean, the Bechdel test is the thinnest of like criteria
 
 [00:26:26] Adam:  
 because it's shocking that it's so hard to pass it.
@@ -971,7 +971,7 @@ Yes,
 even given its thin veneer of
 
 [00:26:31] Will:  
-yeah, even in movies that that are theoretically made for women.
+Yeah, even in movies that that are theoretically made for women.
 
 [00:26:35] Norm:  
 There's a good comparison in an article you sent over with Guardians of the Galaxy.
@@ -1046,10 +1046,10 @@ It's an anthology.
 It's an anthology series where
 
 [00:28:22] Adam:  
-well, and the film ends with Max moving on
+Well, and the film ends with Max moving on
 
 [00:28:24] Norm:  
-exactly.
+Exactly.
 
 [00:28:24] Adam:  
 Max is leaving the Citadel, and Max is off to other adventures.
@@ -1118,7 +1118,7 @@ I had to see it in 3D because that's the ticket I could get, and it wasn't that.
 It's some of the best best best stunts, best cinematography for car chase. I mean,
 
 [00:30:07] Adam:  
-it's oh, and also most of the stunts. There's a lot of CG in this movie, but only in service of the stunts, which were practically done. So it's not like cars flying through the air while people are playing chess inside them and crap like that.
+It's oh, and also most of the stunts. There's a lot of CG in this movie, but only in service of the stunts, which were practically done. So it's not like cars flying through the air while people are playing chess inside them and crap like that.
 
 [00:30:20] Will:  
 Well, there's there are cars flying through the air,
@@ -1151,7 +1151,7 @@ Oh my god, that's intense. They're huffing the paint to get jacked up to go kill
 Great line. It's
 
 [00:31:37] Will:  
-really, really creepy. Also,
+Really, really creepy. Also,
 
 [00:31:40] Adam:  
 the production design is among the best production. I mean, there's tons of internet video of all the behind the scenes cars and testing and building that they did for the chase stuff.

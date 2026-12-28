@@ -404,7 +404,7 @@ it does
 The white paint?
 
 [00:14:08] Adam:  
-no it's totally
+No it's totally
 
 [00:14:09] Will:  
 it's the patterns it's basically like what was the razzle dazzle camouflage for your face

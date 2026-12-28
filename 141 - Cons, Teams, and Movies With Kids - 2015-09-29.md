@@ -26,7 +26,7 @@ Yeah.
 Um,
 
 [00:00:36] Adam:  
-it's a it's going to be a right. It's going to be a for me an intense couple of days because last night we're not going to talk about this until next week.
+It's a it's going to be a right. It's going to be a for me an intense couple of days because last night we're not going to talk about this until next week.
 
 [00:00:45] Norm:  
 Yeah, next week.
@@ -125,7 +125,7 @@ are you staying downtown in one of the big DragonCon hotels
 I plausibly am
 
 [00:02:28] Norm:  
-oh that's the weirdest thing to be in a hotel that hotel when DragonCon's not happening I don't know maybe it's weirder than San Diego
+Oh that's the weirdest thing to be in a hotel that hotel when DragonCon's not happening I don't know maybe it's weirder than San Diego
 
 [00:02:36] Adam:  
 because that's yeah
@@ -134,7 +134,7 @@ because that's yeah
 it was okay we didn't talk about DragonCon a lot but I do want to say a few things I realize now
 
 [00:02:42] Adam:  
-yeah
+Yeah
 
 [00:02:42] Norm:  
 one how weird it was I stayed one extra day like it goes went till Labor Day DragonCon is Labor Day every weekend Friday to Monday everyone's gone Monday and because DragonCon is such a nonstop 72 hour party
@@ -197,7 +197,7 @@ you just walk through like, oh, this new carpet, which is ugly.
 Now fugly.
 
 [00:04:05] Norm:  
-is now fugly.
+Is now fugly.
 
 [00:04:05] Unknown speaker:  
 Is now fugly.
@@ -209,7 +209,7 @@ Now needs some work.
 Oh, I understand. Oh,
 
 [00:04:10] Norm:  
-yes, yeah.
+Yes, yeah.
 
 [00:04:11] Adam:  
 Dragon con. I will say there is a. I mean, it's costume. It's hardcore cosplay.
@@ -221,7 +221,7 @@ That's right.
 I mean, they just did.
 
 [00:04:21] Norm:  
-the most creative and elaborate.
+The most creative and elaborate.
 
 [00:04:22] Will:  
 Boom Chicka Wow Wow? Hardcore?!
@@ -293,7 +293,7 @@ Oh, that’s so good. He was walking around going " Yippee ki yay, mofo,"
 and you could run, and if you didn't know,
 
 [00:05:55] Adam:  
-wow,
+Wow,
 
 [00:05:55] Norm:  
 you could just run into. Wait a minute! Ah, and you'd get it.
@@ -314,7 +314,7 @@ The photo does not exist, and my assistant took very, very good care of me at th
 Oh,
 
 [00:07:10] Will:  
-it's good to have somebody there. making, for the smart brain, yeah, the good angel and the bad devil, right?
+It's good to have somebody there. making, for the smart brain, yeah, the good angel and the bad devil, right?
 
 [00:07:17] Norm:  
 This is only tangentially related, but something I did realize I mentioned this yesterday. I had the friends I were hanging out with. We had an encounter with the cast of the Battlestar Galactica.
@@ -455,7 +455,7 @@ Mm-hmm.
 and
 
 [00:13:26] Adam:  
-what if you know the joke, right?
+What if you know the joke, right?
 
 [00:13:27] Will:  
 What if feelings had feelings?
@@ -488,7 +488,7 @@ the boyfriend, the you know imagination boyfriend thing.
 I don't expect.
 
 [00:15:01] Norm:  
-right. That's
+Right. That's
 
 [00:15:02] Adam:  
 that was awesome.
@@ -554,7 +554,7 @@ well, so we started with stuff like Totoro. You would mention Ghibli films and T
 there are in the Miyazaki of there are some really sweet ones that don't get at all scary,
 
 [00:17:06] Will:  
-right?
+Right?
 
 [00:17:06] Adam:  
 And Totoro and Kiki are both like that.
@@ -575,7 +575,7 @@ At that age, are the kids getting plot, or is it more just empathy and like mimi
 So Totoro was the first thing we let her watch, and she watched Totoro a lot. She
 
 [00:17:31] Adam:  
-is so beautiful.
+Is so beautiful.
 
 [00:17:31] Will:  
 Oh, and it's lovely, and it's funny because the first time I watched, I think I've mentioned this on the podcast maybe before, but the first time I watched Totoro, I was kind of unsettled the entire time, and I had to really think about it to figure out why, and it's because in Western mythology, if you go into the forest and you meet some sort of forest sprite, somebody's about to get eaten.
@@ -692,7 +692,7 @@ and they're redoing it
 are they really
 
 [00:22:47] Norm:  
-yes I believe
+Yes I believe
 
 [00:22:49] Will:  
 is it a live action redo or what
@@ -773,7 +773,7 @@ No, he's the partner.
 Oh,
 
 [00:24:05] Adam:  
-is Gary Busey?
+Is Gary Busey?
 
 [00:24:05] Will:  
 Is he the guy that gets shot in the beginning?
@@ -851,7 +851,7 @@ I totally don't remember this. This is before he was crazy, right?
 Wow. At any rate,
 
 [00:24:55] Will:  
-yeah.
+Yeah.
 
 [00:24:55] Adam:  
 Spy Magazine used to have movie reviews by Walter Monheit, and Walter Monheit was fictional movie reviewer whose only goal was to get his movie reviews to be blurbs on the poster. Thus, he wrote. Pithy, punny movie reviews that were only one line, and his review for Point Break was, " Get ready for the lazy, hazy, swazy days of summer, Keanu, feel the heat."
@@ -878,7 +878,7 @@ which I haven't seen.
 Seen it twice,
 
 [00:25:46] Adam:  
-really
+Really
 
 [00:25:46] Norm:  
 fantastic. Small they do it at the DNA Lounge in San Francisco. The L A. shows, the San Francisco shows.

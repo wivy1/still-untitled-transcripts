@@ -533,7 +533,7 @@ all the time,
 all the time. We are vexed and concerned by the things that we built, but we are also enriched by them and enriched by the people that we learn from and collaborate with.
 
 [00:25:54] Kayte:  
-Yes, I. So this was my first real year with Tested, and I'm I was really surprised by how many people have reached out to me from the internet either through Instagram or through my website, saying I saw a video of you on Tested. I am just getting into you know puppet making or. Airbrushing, or doing this for the first time, can you offer any advice? And it's been great to be able to help any way I can. I mean, obviously there are things that people ask me that I don't know, but I can say, hold on, I know how to get you in touch with somebody who does know, and that is just so satisfying.
+Yes, I. So this was my first real year with Tested, and I'm I was really surprised by how many people have reached out to me from the internet either through Instagram or through my website, saying I saw a video of you on Tested. I am just getting into you know puppet making or airbrushing, or doing this for the first time, can you offer any advice? And it's been great to be able to help any way I can. I mean, obviously there are things that people ask me that I don't know, but I can say, hold on, I know how to get you in touch with somebody who does know, and that is just so satisfying.
 
 [00:26:29] Adam:  
 It really is. I agree.

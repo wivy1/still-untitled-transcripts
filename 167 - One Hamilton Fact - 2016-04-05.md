@@ -113,7 +113,7 @@ No.
 Yeah,
 
 [00:02:33] Adam:  
-they would. They would be. They would stay down.
+They would. They would be. They would stay down.
 
 [00:02:35] Norm:  
 Or we could unleash the kraken.
@@ -122,7 +122,7 @@ Or we could unleash the kraken.
 Okay, so speaking of when only three people listen to the podcast,
 
 [00:02:40] Will:  
-yes,
+Yes,
 
 [00:02:40] Adam:  
 and where we are now, I was at Ritual yesterday buying some coffee, and this is my neighborhood. coffee shop.
@@ -134,7 +134,7 @@ I do that too.
 At Ritual,
 
 [00:02:48] Will:  
-yeah, that's where I go to get my beans because I don't have a Ritual in my neighborhood.
+Yeah, that's where I go to get my beans because I don't have a Ritual in my neighborhood.
 
 [00:02:51] Adam:  
 Yes, so I go back and forth between Ritual and Stanza on 16th Street. And at Ritual, this guy came up to me and he goes. I'm a big fan, and I said, " Oh, thank you very much." And he said, " I'm listening to your podcast right now."
@@ -167,7 +167,7 @@ Yeah.
 People are discovering it. People go back and listen. They
 
 [00:03:31] Adam:  
-we have a lot of archives.
+We have a lot of archives.
 
 [00:03:31] Norm:  
 They binge on it
@@ -176,7 +176,7 @@ They binge on it
 Do they
 
 [00:03:34] Norm:  
-really, and that's terrifying.
+Really, and that's terrifying.
 
 [00:03:35] Adam:  
 Right. Well, I think of it as, yeah, I know what you mean.
@@ -188,13 +188,13 @@ I mean, we've done what a couple hundred hours of this now, and we, I mean, and 
 But when someone says, " Oh, I just finished the backlog,"
 
 [00:03:47] Adam:  
-right?
+Right?
 
 [00:03:47] Norm:  
 And like,
 
 [00:03:48] Adam:  
-what?
+What?
 
 [00:03:48] Norm:  
 What?
@@ -236,7 +236,7 @@ It is. It is.
 Okay, so
 
 [00:04:02] Will:  
-it's not a spoiler cast.
+It's not a spoiler cast.
 
 [00:04:03] Norm:  
 Right. Right. Yeah.
@@ -299,7 +299,7 @@ within VR goggles
 to get yeah because I needed something that I could take the goggles on and off without grabbing them and this works
 
 [00:04:58] Adam:  
-nice
+Nice
 
 [00:04:58] Will:  
 so yeah it was either that or get the surface of my eyeballs scraped sculpted with lasers. So I've chose not to do that so far.
@@ -317,7 +317,7 @@ Because I was, it happens to everyone. It's totally normal.
 Hey, I am not the one that has the staff collection. So I was on another show, and we got word from Oculus that we were finally approved that our app was finally approved. Yeah, when you release on like a console or an app store or a new platform like this, usually they have a little bit of a hand on and they make sure that like you've dotted all your i’s and crossed your t’s. And with VR, especially, it's important because if you mess up, you are going to make people feel bad. You are going to make them physically ill,
 
 [00:05:42] Adam:  
-right?
+Right?
 
 [00:05:42] Will:  
 So we got word at about four o'clock on Friday afternoon that we'd finally cleared the process, and I was sitting there on camera looking at my phone, saying, " Hmm, I could launch at Friday four o'clock on April Fool's.
@@ -398,7 +398,7 @@ that they've been working on for two years
 that they've been looking on a flat screen,
 
 [00:08:31] Will:  
-yeah. And like it becomes real for them in a really short order. And we're all in the room together, so there's three people in the VR room, which is kind of an unusual unusual situation. And the people who are watching this in their goggles get that same experience. So, like when I'm talking to Jake, Jake can pick up a prop from the room and say, " Hey, take a look at this." I Jane made this. Their modeler made this in an afternoon. She streamed the making of it on YouTube, so you can see how she turned this thing from a cylinder into a thing that looks like a Coleman lantern.
+Yeah. And like it becomes real for them in a really short order. And we're all in the room together, so there's three people in the VR room, which is kind of an unusual unusual situation. And the people who are watching this in their goggles get that same experience. So, like when I'm talking to Jake, Jake can pick up a prop from the room and say, " Hey, take a look at this." I Jane made this. Their modeler made this in an afternoon. She streamed the making of it on YouTube, so you can see how she turned this thing from a cylinder into a thing that looks like a Coleman lantern.
 
 [00:09:03] Adam:  
 Right?
@@ -413,7 +413,7 @@ Yeah.
 They wrote journal pages for the character in the game, and they're all there. And then we also got to see a little bit about how behind the scenes stuff, like how the in a video game, not everything has a back, right? Because lots of you are not going to be able to interact with. And we pulled all that stuff off, and we're able to look at that and show how that stuff works. And it gives you both a real appreciation for the amount of love and effort that goes into making that game,
 
 [00:09:34] Adam:  
-yeah.
+Yeah.
 
 [00:09:35] Will:  
 But also lets you kind of experience it in a whole new way.
@@ -476,7 +476,7 @@ Yeah.
 But when you're in a room with 3D modeled avatars that that move and behave like an actual human, you know, it turns out it doesn't take that much body language to make something read as human. When Norm and I saw Oculus Touch, which just showed a wireframe head and wireframe frame hands, I realized within like 20 30 seconds of being in there that my brain was treating that wireframe as if it was a person,
 
 [00:11:32] Adam:  
-right?
+Right?
 
 [00:11:32] Will:  
 Just because it was moving like I expected a person to move,
@@ -593,7 +593,7 @@ Really, the whole company of Hamilton, the whole company, the crew, the cast, ev
 You seem verklempt
 
 [00:14:54] Norm:  
-yeah. Oh my goodness!
+Yeah. Oh my goodness!
 
 [00:14:55] Adam:  
 Transformative show,
@@ -671,7 +671,7 @@ Yeah.
 Right. This is like you get so familiar with the way people are talking, what they're talking about. You realize, oh, that must be a transition from this to that. And yet,
 
 [00:15:53] Norm:  
-well, could you imagine that?? You'd seen the stage.
+Well, could you imagine that?? You'd seen the stage.
 
 [00:15:56] Adam:  
 I had seen the stage from the Grammys. I'd watched the White House clips. I'd watched.
@@ -773,7 +773,7 @@ She had watched him rap his acceptance speech. I had played, and I had played fo
 It's kind of
 
 [00:20:47] Norm:  
-oh wow yeah those are
+Oh wow yeah those are
 
 [00:20:49] Adam:  
 Winter's Ball is Hamilton meeting the Schuyler sisters. Helpless is Eliza Hamilton falling in love with Ham. Sorry, Eliza Schuyler falling in love with Hamilton, and Satisfied is the same meeting from Angelica's point of view and Angelica falling in love with Hamilton.
@@ -824,7 +824,7 @@ Really?
 devoted to Hamilton. One of which are from these comedy writers who have never seen the show and still are obsessed like you are.
 
 [00:21:55] Adam:  
-So I will tell you, I had. Where was it? Jesus Christ! Where was I? I was. I had drinks with a bunch of the writers from. Big Bang Theory. Half of whom are totally obsessed with Hamilton and hadn't seen it. We talked about it then, and then Thursday night, I was in Los Angeles. I did Thrilling Adventure Hour, my friends Acker and Blacker's wonderful stage show at Largo. And again, it's most of what we were talking about backstage among everybody was Hamilton, Hamilton, Hamilton.
+So I will tell you, I had. Where was it? Jesus Christ! Where was I? I was. I had drinks with a bunch of the writers from Big Bang Theory. Half of whom are totally obsessed with Hamilton and hadn't seen it. We talked about it then, and then Thursday night, I was in Los Angeles. I did Thrilling Adventure Hour, my friends Acker and Blacker's wonderful stage show at Largo. And again, it's most of what we were talking about backstage among everybody was Hamilton, Hamilton, Hamilton.
 
 [00:22:28] Norm:  
 I'll say that you know I was also on the fence about whether to listen to it before eventually seeing it. Listening to it helps so much more because it's so dense.
@@ -839,7 +839,7 @@ and his giggle,
 his Mozart giggle. The thing is, is that actor is so amazing on stage. Listening to his songs doesn't prepare you for how brilliantly funny that execution is on stage. It's an audience favorite. So,
 
 [00:23:40] Will:  
-so what is it like? What if you had to pick one thing? What is it that that triggered the obsession on this? Is that it's? It feels like for me, Hamilton feels very, very deliberate, and I mean that in the best possible way, as in everything is to a purpose, and it feels.
+So what is it like? What if you had to pick one thing? What is it that that triggered the obsession on this? Is that it's? It feels like for me, Hamilton feels very, very deliberate, and I mean that in the best possible way, as in everything is to a purpose, and it feels.
 
 [00:24:01] Norm:  
 It's a story of a man's life. I think that is deeply rooted in the origins of our country.
@@ -857,7 +857,7 @@ like gender just doesn't matter. They're all dressed the same, and then they'll 
 I mean, outside even just like the visual performance,
 
 [00:25:55] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:25:55] Norm:  
 like the songs are catchy.
@@ -1061,7 +1061,7 @@ I think that’s a little bit of a catch up,
 ranging, wide-ranging podcast. But we're back on the normal schedule,
 
 [00:32:24] Norm:  
-yes.
+Yes.
 
 [00:32:24] Will:  
 Now and everybody's around for a little while. Although I'm going to LA next week,

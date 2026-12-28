@@ -989,7 +989,7 @@ But you finish your last big beat, which is OJ gets convicted. How do you? What 
 You do the National Lampoon ending. And now Donald Trump's. Yeah, yeah, yeah.
 
 [00:26:46] Adam:  
-I think that the like five. I think there's like five little codas from some of their interviews that they choose to. Put in order before the credits, and I think that the choice they made was fascinating and amazing. I, was like can’t gush enough about how incredible I thought this was. My wife and I watched it over about a week, and we kept on rewatching large chunks of it. We'd go back to the beginning of the episode we were in the middle of, and we never found it repetitive. We, I mean, we just found it endlessly amazing.
+I think that the like five. I think there's like five little codas from some of their interviews that they choose to put in order before the credits, and I think that the choice they made was fascinating and amazing. I, was like can’t gush enough about how incredible I thought this was. My wife and I watched it over about a week, and we kept on rewatching large chunks of it. We'd go back to the beginning of the episode we were in the middle of, and we never found it repetitive. We, I mean, we just found it endlessly amazing.
 
 [00:27:18] Norm:  
 Yeah, it was incredible.

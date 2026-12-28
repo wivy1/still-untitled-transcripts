@@ -59,7 +59,7 @@ adult, I was terrible about brushing my teeth, and I am now suffering. Look, I h
 And the fog is the medicine.
 
 [00:02:17] Adam:  
-the fog is because I'm on my fourth round and third type of antibiotics over the last two months. I'm now on Cipro, and I I cannot stand the way it makes my brain feel. It feels like I'm inside a helmet.
+The fog is because I'm on my fourth round and third type of antibiotics over the last two months. I'm now on Cipro, and I I cannot stand the way it makes my brain feel. It feels like I'm inside a helmet.
 
 [00:02:31] Will:  
 Wow, not a fun helmet either.
@@ -122,7 +122,7 @@ It is. It is, but like Speed Racer is visually lovely and a good movie, right? I
 And they're both Wachowski movies,
 
 [00:03:14] Adam:  
-yeah.
+Yeah.
 
 [00:03:14] Will:  
 Yeah, there's a common thread here.
@@ -179,7 +179,7 @@ There's a secret world. We're not going to spoil, but there's secret worlds in t
 It gets very weird, and some of the -
 
 [00:04:06] Will:  
-it's very reminiscent of Dune.
+It's very reminiscent of Dune.
 
 [00:04:09] Adam:  
 Like, I - I had some significant problems with some of the biggest pieces, like the way our hero moves around.
@@ -194,7 +194,7 @@ Channing Tatum.
 Yeah. The way Channing Tatum moves around with his -
 
 [00:04:21] Will:  
-oh, his rocket, his
+Oh, his rocket, his
 
 [00:04:22] Norm:  
 floating skate.
@@ -365,7 +365,7 @@ Yes, yes. Yeah. Okay. So just start with the your only problem was with the hero
 I had a large problem with the central piece of this movie, which is how Channing Tatum, our hero, moves through the world with his special way of moving.
 
 [00:07:44] Will:  
-you know the
+You know the
 
 [00:07:45] Norm:  
 Floaty rollerblades.
@@ -380,7 +380,7 @@ No, I love Channing Tatum.
 I do too. Usually,
 
 [00:07:50] Adam:  
-he's terrific. Yeah, I didn't even think he was bad in this movie, and I love Mila Kunis. I think she's a terrific actress.
+He's terrific. Yeah, I didn't even think he was bad in this movie, and I love Mila Kunis. I think she's a terrific actress.
 
 [00:07:57] Will:  
 Always good
@@ -407,7 +407,7 @@ space opera.
 Space opera,
 
 [00:08:27] Adam:  
-yeah.
+Yeah.
 
 [00:08:28] Norm:  
 With the love story, and that felt that was the stuff that felt unnecessary.
@@ -452,7 +452,7 @@ beautiful. It's just fun.
 Yeah,
 
 [00:09:32] Norm:  
-there's two. The end of the first act, the scene where they're leaving Earth, that whole action sequence, the way they shot that with helicopters, only in the minutes of dawn every day for months, three months.
+There's two. The end of the first act, the scene where they're leaving Earth, that whole action sequence, the way they shot that with helicopters, only in the minutes of dawn every day for months, three months.
 
 [00:09:32] Adam:  
 Wow,
@@ -476,13 +476,13 @@ Oh, I didn't know that. Wow.
 It's you know it's combination of green screen, but the real like instead of real buildings,
 
 [00:09:46] Adam:  
-right? Uh-huh.
+Right? Uh-huh.
 
 [00:09:46] Norm:  
 And three, that spaceship that they had at the kind of like it's the B characters, but it's like their Star Trek. Where it had the female captain. And the Ganesh like the crew members
 
 [00:09:46] Adam:  
-right, right.
+Right, right.
 
 [00:09:46] Norm:  
 they're cruising through the universe that's it's really good world building there
@@ -494,7 +494,7 @@ A to - beautiful world building I give it that that the script was bizarre and w
 I feel I watched the movie and I felt at the end of it I was like man I feel like if there were a couple more establishing shots for that whole B story the whole what's happening in space story
 
 [00:10:34] Norm:  
-yeah
+Yeah
 
 [00:10:35] Will:  
 like it could have made it. The reason I compare it to the Matrix is because for the first hour you're kind of going okay there's a story about this woman that's cleaning toilets and then huh because it kept cutting back and forth between these two places. Totally. You’re like, what the hell's going on I don't know I thought it was I was not disappointed that I watched it and I thought it was quite fun even though it was incomprehensible I probably watch it again
@@ -506,13 +506,13 @@ All right, [unclear: Yeah], I, I should watch it again I I don't have a segue bu
 was this the thing that ended up with me laying on the ground in the mission last week
 
 [00:11:07] Adam:  
-yes
+Yes
 
 [00:11:07] Will:  
-okay
+Okay
 
 [00:11:11] Adam:  
-indeed. I years ago was the subject of a Department of Defense briefing about security and location tracking in the new smartphones.
+Indeed. I years ago was the subject of a Department of Defense briefing about security and location tracking in the new smartphones.
 
 [00:11:24] Will:  
 Okay, this was was this prior to the iPhone.
@@ -623,7 +623,7 @@ and I've. Just I've fallen back in love with it. I've been making this more mods
 Yeah,
 
 [00:14:59] Adam:  
-do a walkthrough because it's a lovely car.
+Do a walkthrough because it's a lovely car.
 
 [00:15:15] Will:  
 I love that you have both a bumper jack and a winch on the front, and then you have a couple of jerry cans. I think padlocked on the back.
@@ -662,7 +662,7 @@ Bureau of Land Management.
 Yes,
 
 [00:16:42] Will:  
-yeah.
+Yeah.
 
 [00:16:44] Adam:  
 And we took some fairly hairy fire roads to get to the campsite, only to fall asleep that night and wake up in the rain to discover we had to leave.
@@ -695,7 +695,7 @@ It's Toyota's version of the military jeep.
 Okay.
 
 [00:17:44] Adam:  
-So, just like a jeep, you can actually take off the. Doors and the rear window panels and the roof, and you can put soft top on it. It has a roll bar, so it's very configurable. I, in order to make this thing a daily driver, added a ton of sound dampening. I did my own carpeting in the interior, and it's very quiet and very a reasonably comfortable ride for one that you can still take in the extreme conditions that it's built for.
+So, just like a jeep, you can actually take off the doors and the rear window panels and the roof, and you can put soft top on it. It has a roll bar, so it's very configurable. I, in order to make this thing a daily driver, added a ton of sound dampening. I did my own carpeting in the interior, and it's very quiet and very a reasonably comfortable ride for one that you can still take in the extreme conditions that it's built for.
 
 [00:18:31] Will:  
 It's super fun cars. Is it four speed or five speed?
@@ -716,7 +716,7 @@ little outdated now, probably
 way outdated. Considering I now have a phone,
 
 [00:18:52] Will:  
-yeah.
+Yeah.
 
 [00:18:52] Adam:  
 So I replaced that with Wirecutter's recommendation for the best Bluetooth head unit.

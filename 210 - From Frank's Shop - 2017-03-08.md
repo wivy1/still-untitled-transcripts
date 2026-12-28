@@ -395,7 +395,7 @@ And I think it's genuine. What's really funny is if you watch old Hitchcock movi
 So, as a viewer, you are unnerved as the main character becomes unnerved.
 
 [00:18:40] Adam:  
-Yes, and boy, has he given a main character who is this is again I've quoted Raymond Chandler a lot, but a good plot would be no adventure if it did not happen to a person fit for adventure. And our protagonist in Get Out is really smart and really trying to. Understand what the hell is going on, and you're with him, and it's freaky, and this what turns out to be what's going on is so much weirder and cooler and far out than you imagined it was going to be.
+Yes, and boy, has he given a main character who is this is again I've quoted Raymond Chandler a lot, but a good plot would be no adventure if it did not happen to a person fit for adventure. And our protagonist in Get Out is really smart and really trying to understand what the hell is going on, and you're with him, and it's freaky, and this what turns out to be what's going on is so much weirder and cooler and far out than you imagined it was going to be.
 
 [00:19:13] Norm:  
 So, is there an aspect of a of comedy or weirdness in it that harkens to Jordan Peele's previous work?

@@ -41,7 +41,7 @@ I am of two minds about that for a musical theater. Whether I want to experience
 I am going to say. If you have a chance to see Hamilton, familiarizing yourself with the book first is smart money, and here is why: it is this is I don't think I am exaggerating. Although we all know that I am prone to hyperbole,
 
 [00:01:57] Will:  
-no,
+No,
 
 [00:01:57] Adam:  
 this is Shakespeare level writing. In terms of its density, its complexity, the beautiful external internal rhymes that he's doing, he gives different kinds of rhyming ability to different characters. He then changes that ability over the course of the character's arc, and it's different. The two Schuyler sisters have different ways of speaking, and their lyricism. It's an amazing achievement, and it's a dense, dense with information. So it is really worth knowing. I think worth knowing the book before seeing.
@@ -92,7 +92,7 @@ At the Grammys this last week, they performed from the stage that Hamilton is pe
 That you pick up the cadence,
 
 [00:05:42] Adam:  
-yeah,
+Yeah,
 
 [00:05:42] Will:  
 and
@@ -101,7 +101,7 @@ and
 Alexander Hamilton,
 
 [00:05:45] Norm:  
-yeah, and filmed live
+Yeah, and filmed live
 
 [00:05:46] Adam:  
 and filmed live
@@ -155,7 +155,7 @@ Oh yeah, we're spoiling it.
 It is
 
 [00:07:07] Will:  
-this is spoiler cast.
+This is spoiler cast.
 
 [00:07:08] Adam:  
 Spoiler cast. Okay, so we'll talk about it generally, and then there'll be a point at which we tell you to turn off your sound generating device or unplug your headphones
@@ -203,7 +203,7 @@ Recently, very recently, I think.
 [unclear: Lu Shichen / Liu Cixin] is the Chinese writer. Writer,
 
 [00:08:24] Adam:  
-you saw the person educating you in how to say the name.
+You saw the person educating you in how to say the name.
 
 [00:08:28] Will:  
 Oh no, I missed that.
@@ -248,7 +248,7 @@ And it's a great, like everything. Like he is the Superman, and everything. It's
 Absolutely, and the book, the book does a couple of things I really, really enjoyed. Again, I won't get too spoilery here until
 
 [00:10:39] Will:  
-we're probably close to time.
+We're probably close to time.
 
 [00:10:41] Adam:  
 Just to flip over, but I love the book. Sets up some things in the beginning that you are like, I have no idea why that's how that would be possible,
@@ -281,7 +281,7 @@ I have definitely criticisms. Yeah, of it. Okay, we'll get to that. But at this 
 The Sophons,
 
 [00:11:46] Will:  
-yeah,
+Yeah,
 
 [00:11:47] Adam:  
 holy shit balls!
@@ -305,7 +305,7 @@ It is a huge idea, and it's so thrillingly large and so radically different than
 So the idea is,
 
 [00:12:20] Norm:  
-yeah, science fiction stories a lot has many twists and big ideas. This is perhaps the biggest one. It borderlines Deus Ex Machina, but to jump to the end,
+Yeah, science fiction stories a lot has many twists and big ideas. This is perhaps the biggest one. It borderlines Deus Ex Machina, but to jump to the end,
 
 [00:12:29] Will:  
 any any technology sufficiently advanced is
@@ -470,7 +470,7 @@ That starts out as like the Aristophanes problem. It's basically setting out a p
 And a three-body system is three planetary objects moving around each other and having incredibly complicated math about unpredictable. Actually, potentially. Impossible to predict,
 
 [00:16:57] Norm:  
-yeah.
+Yeah.
 
 [00:16:57] Adam:  
 Gravitational effects on each other - it's that's what the three-body problem is. How do you calculate these effects?
@@ -536,13 +536,13 @@ The reveal, yeah, the reveal is totally the set of reveals in the book is absolu
 There's a great Star Trek Next Generation episode called " The Inner Light," which won a Hugo, and in it, Captain Picard he experiences
 
 [00:19:42] Adam:  
-we've talked about this before on the podcast.
+We've talked about this before on the podcast.
 
 [00:19:43] Norm:  
 the entire memory,
 
 [00:19:44] Adam:  
-yeah,
+Yeah,
 
 [00:19:44] Norm:  
 of a man's life and the sole member of a of a
@@ -557,7 +557,7 @@ dead culture and through him it he it lives through him, and so the idea that a 
 Yeah,
 
 [00:20:06] Norm:  
-that I think is the next big idea of this book.
+That I think is the next big idea of this book.
 
 [00:20:09] Adam:  
 And it's a video game that you put on with virtual reality goggles and a suit that makes you hot or cold as it needs to, and gives you sensations. And it's
@@ -593,7 +593,7 @@ or they all freeze to death.
 Yeah.
 
 [00:21:29] Norm:  
-so it's an alien civilization that they are doomed civilization because they live in a system with three suns they are doomed in the sense that they technologically progress very linearly which matches the storytelling of the video game and they now have this opportunity to communicate with Earth and that's where The first interactions between that civilization and Cultural Revolution in China
+So it's an alien civilization that they are doomed civilization because they live in a system with three suns they are doomed in the sense that they technologically progress very linearly which matches the storytelling of the video game and they now have this opportunity to communicate with Earth and that's where The first interactions between that civilization and Cultural Revolution in China
 
 [00:21:56] Adam:  
 on both sides shocking that interaction absolutely blew my mind. So she writes back, "
@@ -650,7 +650,7 @@ China.
 Sorry,
 
 [00:23:09] Will:  
-sorry. Yeah,
+Sorry. Yeah,
 
 [00:23:10] Norm:  
 the story falls apart a little bit. The potential of the human civilization, alien civilization interaction, being an echo and being really infused with the lingering aspects of the Cultural Revolution. I think it does fall apart at the end.
@@ -857,7 +857,7 @@ And I love the convention that he's going back to buy cheap meat.
 Exactly. Yeah, it's super good. This is the same kind of thing. Like the initial setup that I thought this book was going for was, you know, what if there are aliens around us all the time talking to us, and we just don't know,
 
 [00:28:47] Adam:  
-right?
+Right?
 
 [00:28:47] Will:  
 Or anybody yeah. So it's kind of for the conspiracy.
@@ -881,7 +881,7 @@ It's totally amazing.
 It totally it doesn't do any tricks. You know,
 
 [00:29:12] Will:  
-it doesn't cheat.
+It doesn't cheat.
 
 [00:29:12] Norm:  
 It doesn't cheat with the science.
@@ -920,7 +920,7 @@ Who's your favorite character?
 That's a really tough question.
 
 [00:29:57] Will:  
-the cop was my favorite.
+The cop was my favorite.
 
 [00:30:00] Adam:  
 I love the cop.
@@ -944,7 +944,7 @@ I say the nanowire net. I think that's when it went off the rails.
 That was
 
 [00:30:16] Norm:  
-that was yeah. See that's again. I think it doesn't. It's not as tight.
+That was yeah. See that's again. I think it doesn't. It's not as tight.
 
 [00:30:19] Adam:  
 I enjoyed the construct.

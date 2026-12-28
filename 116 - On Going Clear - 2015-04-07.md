@@ -29,7 +29,7 @@ and I'm Norm.
 Good evening and good night. Just before we start,
 
 [00:00:14] Adam:  
-yeah,
+Yeah,
 
 [00:00:14] Will:  
 we're using a new camera today. This is the Zoom Q8, which is their podcasters' camera. They sent it to us to test out. We have it before anybody else in the world.
@@ -80,7 +80,7 @@ We. Anyway, we talked about feedback from the driving episode,
 but we weren't recording, so
 
 [00:00:55] Will:  
-well, we have audio.
+Well, we have audio.
 
 [00:00:56] Adam:  
 We have audio.
@@ -146,7 +146,7 @@ The South Park one, like this, is what Scientologists actually believe. That has
 Yes, and they're yeah, it's all accurate and was vetted by the lawyers at South Park,
 
 [00:01:43] Will:  
-right?
+Right?
 
 [00:01:43] Adam:  
 Carefully vetted.
@@ -170,7 +170,7 @@ Yeah, Sunday night, a week ago.
 We're talking about an organization that beat the IRS,
 
 [00:02:15] Adam:  
-right?
+Right?
 
 [00:02:15] Norm:  
 You need the lawyers.
@@ -188,7 +188,7 @@ The book.
 Sorry, I tell a lie. I forgive me. The article in the New Yorker was written by Paul Haggis,
 
 [00:02:40] Will:  
-right?
+Right?
 
 [00:02:40] Adam:  
 Who is a filmmaker? He directed Crash and has written many great films. And Paul Haggis was a Scientologist for almost three decades and got out and wrote about it in the New Yorker. And he's probably the central subject of Going Clear, the HBO doc. Which is a terrific and chilling and intense documentary about revealing for the first time to many people. Not they actually don't spend a lot of time talking about the church doctrine about Xenu and thetans. Those are asides in the film. What they really talk about is some of the abuses that longtime members of the church endure willingly while inside the church.
@@ -224,7 +224,7 @@ And to be clear, the Church of Scientology maintains that all of the former Scie
 Which, okay,
 
 [00:04:21] Adam:  
-that that is a disclaimer that's been in everything I've ever read about Scientology. So I'm putting it in our podcast.
+That that is a disclaimer that's been in everything I've ever read about Scientology. So I'm putting it in our podcast.
 
 [00:04:26] Will:  
 Okay, thanks, Adam. And we are relaying. Our legal team thanks you in advance.
@@ -323,7 +323,7 @@ There's some really up close shots, and he does have a very confident look. Now,
 No,
 
 [00:06:30] Adam:  
-we did not. But I saw it and I loved it.
+We did not. But I saw it and I loved it.
 
 [00:06:32] Norm:  
 And it was it's these. I mean, the HBO documentary and the Master are almost pair a pair of -
@@ -404,7 +404,7 @@ willingly,
 willingly,
 
 [00:09:56] Adam:  
-right?
+Right?
 
 [00:09:56] Norm:  
 And then go on camera.
@@ -611,10 +611,10 @@ Yeah, the basic precept that That there's an there's aliens from outer space tha
 and the outlandishness of the you know the OT level beliefs of the Xenu stuff. I think that is not the focus of this story, and that's not the stuff that
 
 [00:17:20] Will:  
-well, that was the focus of South Park,
+Well, that was the focus of South Park,
 
 [00:17:21] Norm:  
-right? Right, and that's not and that and that's where this documentary is. That's the South Park stuff. South Park is very pop interpretation.
+Right? Right, and that's not and that and that's where this documentary is. That's the South Park stuff. South Park is very pop interpretation.
 
 [00:17:27] Adam:  
 Going clear centers on the social aspect, on the
@@ -629,7 +629,7 @@ human.
 All that stuff aside,
 
 [00:17:30] Adam:  
-right?
+Right?
 
 [00:17:30] Norm:  
 It's still a horrifying, horrifying way they conduct, you know, the organization.
@@ -698,7 +698,7 @@ and I had the same response in the book,
 and then
 
 [00:19:39] Will:  
-it's the Replica Prop Forum, but really nice. I mean, it's very inclusive.
+It's the Replica Prop Forum, but really nice. I mean, it's very inclusive.
 
 [00:19:39] Norm:  
 And two -
@@ -737,7 +737,7 @@ But you could also tell because it was flying so close to a tree.
 Yeah,
 
 [00:20:03] Adam:  
-it was like here is a tree. I am like, no helicopter does that.
+It was like here is a tree. I am like, no helicopter does that.
 
 [00:20:09] Norm:  
 So I thought you would appreciate those two things at least for Tested listeners. Yes,
@@ -785,7 +785,7 @@ They also did.
 Well, I mean,
 
 [00:21:17] Adam:  
-they also didn't talk about Operation Snow White, in which the Church of Scientology had hundreds of their own people within.
+They also didn't talk about Operation Snow White, in which the Church of Scientology had hundreds of their own people within.
 
 [00:21:23] Will:  
 Is this all these, as alleged by the book?
@@ -812,7 +812,7 @@ Is there is the precept of the documentary that Scientology is a threat?
 No,
 
 [00:22:12] Adam:  
-no,
+No,
 
 [00:22:12] Norm:  
 I don't. I don't think so.
@@ -845,7 +845,7 @@ Sorry.
 Hold on. We wanted to talk about the documentary about Scientology. Oh, here's the thing about cults. I think a really a super important marker to me that a place is not on the up and up. And doesn't necessarily care as much about your well-being as they claim is when they ask for lots of money. Actually, when they ask for any, money.
 
 [00:22:59] Will:  
-churches do that too.
+Churches do that too.
 
 [00:23:00] Adam:  
 Churches ask to do that too, except, and they drive hard, but it's not a requirement to go to church.
@@ -968,7 +968,7 @@ I thought there are robot cars that can do that.
 We ground the i three into the curb. No,
 
 [00:25:31] Norm:  
-it ground itself into the curb.
+It ground itself into the curb.
 
 [00:25:33] Will:  
 Technically, we clicked a thing that said we were responsible for the car's actions. Yada yada. I'm sure a lot of lawyers vetted that, and it made a really bad noise as the you know the noise that like a 3d printer or a printer makes when the carriage tries to keep going past the end.
@@ -1085,7 +1085,7 @@ No, you were getting you were going out to teach him that afternoon.
 So
 
 [00:27:56] Will:  
-how did it go?
+How did it go?
 
 [00:27:59] Adam:  
 It went pretty well.
@@ -1166,7 +1166,7 @@ And we all scared of our parents driving.
 I wasn't for the first 30 years, but the last ten have been pretty terrifying. But I mean, it's they're fine in quiet areas. It's just here it gets kind of busy. Anyway,
 
 [00:29:54] Adam:  
-yeah.
+Yeah.
 
 [00:30:07] Norm:  
 Um. Well, I'm gonna go one one.

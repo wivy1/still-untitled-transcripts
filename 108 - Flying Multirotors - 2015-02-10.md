@@ -95,7 +95,7 @@ It's never at the same time.
 It's never at the same time?
 
 [00:02:25] Norm:  
-never same time. I can leave, and the neighbors, every all the garbage will be out. Yeah, missing the run is the worst thing.
+Never same time. I can leave, and the neighbors, every all the garbage will be out. Yeah, missing the run is the worst thing.
 
 [00:02:32] Adam:  
 The missing the run is
@@ -221,7 +221,7 @@ Yes,
 and I, Janet is a friend of mine. Cole has become a friend of mine, and so has David. And I've done lots of stuff for them over the years when they come. So I've interviewed the all the puppeteers from Labyrinth on stage at the Castro. I've participated with RiffTrax, Bill Corbett, Kevin Murphy, those guys at the on stage at the Castro multiple times. We do a w00tstock Founders Night every year, so
 
 [00:05:15] Norm:  
-it's not just stand-up comedy.
+It's not just stand-up comedy.
 
 [00:05:17] Adam:  
 No, it's not
@@ -275,7 +275,7 @@ Right. They
 accepted. And look, all of this is by way of saying we had a fantastic dinner. They're lovely guys. They still love each other. They still make each other laugh hysterically, which they did repeatedly throughout dinner. So it was like. It was Spinal Tap Fantasy Camp for me. Watching these guys sort of play off of each other,
 
 [00:06:54] Will:  
-oh yeah,
+Oh yeah,
 
 [00:06:54] Adam:  
 and watching them riff on different things, seeing the different bends of each of their senses of humor. I'm such a huge. I've been a huge fan of all of theirs for decades, right?
@@ -314,7 +314,7 @@ Snapper. He had the snapper. Harry had the steak, and Chris and I each had the b
 It is a really good burger, and it's a good burger town. Just to be clear,
 
 [00:08:55] Adam:  
-yes,
+Yes,
 
 [00:08:55] Will:  
 like there are lots of good burgers here.
@@ -344,7 +344,7 @@ Well, yeah, I guess it could be.
 Yeah,
 
 [00:09:31] Adam:  
-they off. You have to consider that they'll often take their middle name after having changed their name post divorce. That that has happened.
+They off. You have to consider that they'll often take their middle name after having changed their name post divorce. That that has happened.
 
 [00:09:43] Will:  
 That'd be an awesome last name. Hi, I'm Ruth Eleven.
@@ -419,7 +419,7 @@ The Inspire is not.
 It's just a camera platform. So
 
 [00:12:07] Will:  
-it's like it drives like a Cadillac, right?
+It's like it drives like a Cadillac, right?
 
 [00:12:07] Norm:  
 Yes.
@@ -635,7 +635,7 @@ Looks really good.
 I'm facing west. The sun is setting.
 
 [00:18:44] Will:  
-are you walking behind it as you do this?
+Are you walking behind it as you do this?
 
 [00:18:46] Adam:  
 No, no, I'm not. And so right about here, I'm like, I'm kind of nervous. Okay, pause right there. Now I'm going to turn it around. Except I got my controls wrong. Oh, oh, yeah.
@@ -725,7 +725,7 @@ Well, the reduced barrier to entry creates a really false sense of security.
 Yes, it's - that's a great way to put it. Yeah,
 
 [00:22:39] Norm:  
-that you are just as capable as someone who's been doing it for 10, 15 years.
+That you are just as capable as someone who's been doing it for 10, 15 years.
 
 [00:22:45] Will:  
 Well, you don't have the instincts.
@@ -773,13 +773,13 @@ I will. I will. I'll give you the files for this checklist. You post them, and I
 Well, and I mean, the other thing to always be aware of is that sometimes things go wrong that are completely outside of your control or preparation, and you have to be aware of that and be ready to deal with that too. So, whether it's the quad taking off in one direction with no human input accessible, which happens to all the time to lots of different quads, or
 
 [00:25:21] Adam:  
-there's new malware.
+There's new malware.
 
 [00:25:21] Will:  
 Really,
 
 [00:25:21] Adam:  
-there's new malware that that actually that actively takes over the quad itself.
+There's new malware that that actually that actively takes over the quad itself.
 
 [00:25:28] Will:  
 I didn't know that. That's terrifying.
@@ -794,7 +794,7 @@ technology.
 Well, and basically, that's just going to force companies like 3D robotics and DJI to have countermeasures for that sort of thing. Not just have it be open,
 
 [00:25:47] Will:  
-yeah, open open Wi Fi signals, which is what everybody uses now.
+Yeah, open open Wi Fi signals, which is what everybody uses now.
 
 [00:25:47] Adam:  
 Yeah.
@@ -830,7 +830,7 @@ and just take it on the freeway the next day.
 I mean, remember the most recent iPhone,
 
 [00:27:07] Will:  
-yeah,
+Yeah,
 
 [00:27:07] Adam:  
 update.
@@ -854,7 +854,7 @@ Well, I mean, yeah, but you like that's you that's on you.
 Yeah,
 
 [00:27:40] Will:  
-you have to live with that, and that's thing that's a thing you have to keep in mind. So, okay, this was kind of a downer at the end, but there's a lot of neat stuff.
+You have to live with that, and that's thing that's a thing you have to keep in mind. So, okay, this was kind of a downer at the end, but there's a lot of neat stuff.
 
 [00:27:51] Adam:  
 Yeah, it is really like I can't describe my joy at playing with this thing and filming. I I it really is. It the multi rotors have added tremendously to MythBusters' production value over the last couple of years. Duncan Clark, our second camera op, does amazing stuff with it, and this copter copter quad drone

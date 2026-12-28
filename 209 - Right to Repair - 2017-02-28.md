@@ -656,7 +656,7 @@ It is.
 Well, but I mean, if you're nominated, they call you. So she couldn't have not known, right?
 
 [00:34:01] Norm:  
-It was yeah, just for the. Public, yeah,
+It was yeah, just for the public, yeah,
 
 [00:34:03] Will:  
 yeah,

@@ -50,7 +50,7 @@ But and it's something that you know. People like Guillermo love.
 Yeah,
 
 [00:01:05] Norm:  
-he visited Japan when he made Pacific Rim, and he there's a video of him on YouTube.
+He visited Japan when he made Pacific Rim, and he there's a video of him on YouTube.
 
 [00:01:10] Will:  
 He likes giant robots.
@@ -71,7 +71,7 @@ It’s like armor.
 Right. Right. and then there's also just straight up giant robots. I guess Transformers would be different because
 
 [00:01:32] Adam:  
-okay,
+Okay,
 
 [00:01:32] Will:  
 GoBots
@@ -80,13 +80,13 @@ GoBots
 robots who are
 
 [00:01:34] Adam:  
-yeah,
+Yeah,
 
 [00:01:34] Norm:  
 they're not worn by people,
 
 [00:01:36] Will:  
-right?
+Right?
 
 [00:01:36] Norm:  
 And
@@ -137,7 +137,7 @@ All you need are snips. It's all color.
 Okay,
 
 [00:02:29] Norm:  
-it's all. You can paint it afterward. So what's impressive is the design of the model kits.
+It's all. You can paint it afterward. So what's impressive is the design of the model kits.
 
 [00:02:35] Unknown speaker (Adam or Will):  
 Yeah.
@@ -218,7 +218,7 @@ you walk into these shops that are as big as maybe a large closet, a large walk-
 Amazing
 
 [00:04:26] Norm:  
-are these kits and sets.
+Are these kits and sets.
 
 [00:04:29] Adam:  
 So did you get any? That's where you
@@ -269,7 +269,7 @@ Micronauts. Remember Micronaut?
 No, I'm too. That's before my time. Yeah,
 
 [00:05:15] Norm:  
-those are pretty cool.
+Those are pretty cool.
 
 [00:05:15] Adam:  
 Those are plastic with diecast metal in there. That was really
@@ -371,7 +371,7 @@ He was a guest doctor on ER for one season.
 Yeah,
 
 [00:06:49] Adam:  
-yeah. Am I right that he's in Enter the Dragon, or is that not Michael Ironsides?
+Yeah. Am I right that he's in Enter the Dragon, or is that not Michael Ironsides?
 
 [00:06:56] Will:  
 I'd have to look it up to see.
@@ -515,7 +515,7 @@ how deep did you go into the cockpit like did you
 not
 
 [00:09:12] Norm:  
-no
+No
 
 [00:09:12] Will:  
 I mean I painted the console but badly
@@ -527,16 +527,16 @@ this is something I see on I love cockpits I have a whole folder full of picture
 so that's the thing that's going to go away sometime in the future the cockpits will lose all their buttons
 
 [00:09:46] Adam:  
-yeah
+Yeah
 
 [00:09:46] Norm:  
 and there's going to be touchscreens well they don't have pilots maybe two buttons like in the Tesla
 
 [00:09:51] Adam:  
-yeah
+Yeah
 
 [00:09:52] Will:  
-oh
+Oh
 
 [00:09:53] Norm:  
 Which I rode in last week.
@@ -545,7 +545,7 @@ Which I rode in last week.
 That was a nice segue
 
 [00:09:54] Adam:  
-nice well done
+Nice well done
 
 [00:09:55] Norm:  
 Yeah.
@@ -572,10 +572,10 @@ There's two, I think, that they made by hand, so they're the most expensive chea
 I'm sorry, I forced the segue. I want to continue talking about model the cockpits.
 
 [00:10:28] Will:  
-oh really
+Oh really
 
 [00:10:28] Norm:  
-yeah cockpits. I thought that was such a good no
+Yeah cockpits. I thought that was such a good no
 
 [00:10:30] Adam:  
 it was a good segue,
@@ -593,10 +593,10 @@ The cockpits were interesting.
 The cockpits were
 
 [00:10:36] Norm:  
-yes. So
+Yes. So
 
 [00:10:37] Will:  
-can I? So I spent an hour going through that Apollo 11 VR thing last night.
+Can I? So I spent an hour going through that Apollo 11 VR thing last night.
 
 [00:10:42] Adam:  
 Yeah,
@@ -629,7 +629,7 @@ All you have to do is look at that and see all of Star Wars in that one piece of
 Yeah,
 
 [00:11:39] Adam:  
-there's a device in the Apollo module that's also in the Mercury module.
+There's a device in the Apollo module that's also in the Mercury module.
 
 [00:11:43] Will:  
 Ooh, the concrete saw.
@@ -638,7 +638,7 @@ Ooh, the concrete saw.
 What
 
 [00:11:45] Will:  
-they have a concrete saw now?
+They have a concrete saw now?
 
 [00:11:47] Adam:  
 Oh, I love that. I have one of those Husqvarna cut off
@@ -680,13 +680,13 @@ Don't you think they just bought one off the shelf back then? You didn't make on
 Ah, it's
 
 [00:12:42] Will:  
-those are probably one-off gauges.
+Those are probably one-off gauges.
 
 [00:12:43] Norm:  
 The artist, [unclear: and globe painter from NASA].
 
 [00:12:44] Adam:  
-yeah, yeah, they're probably
+Yeah, yeah, they're probably
 
 [00:12:45] Norm:  
 one-off gauges from NASA. I mean, I guess in the far future when we do go beyond the solar system, that would be a very nice thing to have. That would be the compass home, like always let you know what direction the blue dot is.
@@ -695,7 +695,7 @@ one-off gauges from NASA. I mean, I guess in the far future when we do go beyond
 Well, so it was interesting the Apollo 11 thing because it got me thinking about like the rise of augmented reality and how that's going to impact like
 
 [00:13:06] Adam:  
-right
+Right
 
 [00:13:06] Will:  
 and things like self driving cars. We're not going to have dashboards in cars in 20 years. You're not going to. There's no reason to put a dashboard in a self driving car.
@@ -716,7 +716,7 @@ Just trust the machine, man.
 So you're still going to need if the Internet of Things is any harbinger. I'm still going to want to keep a gas burning car somewhere. So in case of a societal collapse,
 
 [00:13:34] Norm:  
-let's just say Tesla superchargers.
+Let's just say Tesla superchargers.
 
 [00:13:35] Adam:  
 And I'm secretly a prepper in my.
@@ -725,7 +725,7 @@ And I'm secretly a prepper in my.
 You are a prepper. Yes,
 
 [00:13:41] Norm:  
-nice to you know.
+Nice to you know.
 
 [00:13:41] Will:  
 Wouldn't you like
@@ -743,7 +743,7 @@ No, Cloverfield Lane. No, I haven't.
 Oh. Okay, so it's
 
 [00:13:54] Adam:  
-a lot to do. I just haven't gotten around to. all of it.
+a lot to do. I just haven't gotten around to all of it.
 
 [00:13:56] Will:  
 I know. The cockpit thing, like, so have you seen Jeremy's pinball VR pinball game?
@@ -764,7 +764,7 @@ It's just the end of the pinball machine that you interact with, and he uses it 
 I totally agree
 
 [00:14:43] Will:  
-when you're in your VRs.
+When you're in your VRs.
 
 [00:14:44] Adam:  
 I did a VR experience at TED where at one point you reached out to grab a torch. And to in the virtual space, reach out and find a thing where it should be, and put your hands around it.
@@ -923,7 +923,7 @@ where you can drive it and optionally you can have the autopilot, and that state
 Yeah,
 
 [00:18:42] Norm:  
-that is the weird limbo state.
+That is the weird limbo state.
 
 [00:18:44] Adam:  
 That freaks me out. I want that. I want that experience. Can you arrange that for me?
@@ -1007,13 +1007,13 @@ barge.
 Totally,
 
 [00:20:28] Adam:  
-totally amazing! I can't believe we didn't bring it up last week. We're kind of idiots.
+Totally amazing! I can't believe we didn't bring it up last week. We're kind of idiots.
 
 [00:20:33] Will:  
 I mean,
 
 [00:20:33] Adam:  
-really,
+Really,
 
 [00:20:34] Will:  
 it was the jackhammers got us all off.
@@ -1025,7 +1025,7 @@ It is, but the footage of the rocket landing on the platform
 was so amazing. That and the Blue Origin. Did you see the Blue Origin landing too? So that they come in. Unbelievably fast,
 
 [00:20:49] Adam:  
-yeah,
+Yeah,
 
 [00:20:49] Will:  
 and and so here's a fun game. If you have Kerbal Space Program, which is a video game that mimics the way rockets work, it's a rocket simulator, basically. You can try this.
@@ -1118,7 +1118,7 @@ from Gundam to the from the mechanized robots to
 the mechanized
 
 [00:23:18] Norm:  
-yes, that's how we're going to get there.
+Yes, that's how we're going to get there.
 
 [00:23:19] Adam:  
 Always looking at the big picture.
@@ -1136,7 +1136,7 @@ but they're assistive. I want something that makes me super strong, superhero su
 No, but it's the MegaBots. The
 
 [00:23:35] Will:  
-oh, the MegaBots.
+Oh, the MegaBots.
 
 [00:23:36] Adam:  
 Yeah, the MegaBots.

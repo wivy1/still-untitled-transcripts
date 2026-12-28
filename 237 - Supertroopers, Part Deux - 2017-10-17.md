@@ -95,7 +95,7 @@ Oh, I did not know about this. So this is okay to set up some context. Star Trek
 The Next Generation and all the other ancillary properties that grew out of that in the '90s were just a huge, huge cultural phenomenon.
 
 [00:01:45] Norm:  
-cover of Time Magazine multiple times. They broadcast on network television the 30th anniversary of. Star Trek as a special on TV, like on CBS or something, in 1998. But it was such a big deal that Hilton hotels in Las Vegas had developed a attraction. So if you went to the Hilton, you're from Las Vegas, Ryan.
+cover of Time Magazine multiple times. They broadcast on network television the 30th anniversary of Star Trek as a special on TV, like on CBS or something, in 1998. But it was such a big deal that Hilton hotels in Las Vegas had developed a attraction. So if you went to the Hilton, you're from Las Vegas, Ryan.
 
 [00:02:11] Ryan:  
 Yeah, it was quite popular,
@@ -428,7 +428,7 @@ and so you basically about halfway through, you're like, I'm just along for the 
 And one step ahead,
 
 [00:16:00] Adam:  
-and it is such a great ride. I've never seen lighting and sets and a subtlety of the. Distance of this incredible world that they created. This is not Book of Life, another wonderful film that also deals deeply in Mexican culture, produced by Guillermo del Toro. This is not the same plot. It's not a ripoff. They're you know completely separate entities. And the world premiere opening of Coco will be in Mexico City. If I understand correctly,
+and it is such a great ride. I've never seen lighting and sets and a subtlety of the distance of this incredible world that they created. This is not Book of Life, another wonderful film that also deals deeply in Mexican culture, produced by Guillermo del Toro. This is not the same plot. It's not a ripoff. They're you know completely separate entities. And the world premiere opening of Coco will be in Mexico City. If I understand correctly,
 
 [00:16:27] Norm:  
 what Pixar film do you think this mostly is a sibling to?

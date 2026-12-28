@@ -95,7 +95,7 @@ Yes.
 Yeah. Okay. Yeah, you're absolutely right. I'd forgotten about that. All - Yeah,
 
 [00:02:33] Norm:  
-they could have been a little more clever.
+They could have been a little more clever.
 
 [00:02:33] Adam:  
 I've been waiting my whole life to give that diatribe.
@@ -245,16 +245,16 @@ And you are in a kind of unique situation for that because like if you for a lot
 Yeah,
 
 [00:05:06] Will:  
-right, and that doesn't necessarily apply to you, but in a lot of ways, your time that you are spending in that shop is is much more valuable to you. Than say the material the raw material cost of something that goes kind of sideways
+Right, and that doesn't necessarily apply to you, but in a lot of ways, your time that you are spending in that shop is is much more valuable to you. Than say the material the raw material cost of something that goes kind of sideways
 
 [00:05:17] Adam:  
-yeah and I've said this before when you're first starting out it's materials that are expensive and your time that's cheap and later it's materials that get cheap and your time that gets expensive and you have to find that balance
+Yeah and I've said this before when you're first starting out it's materials that are expensive and your time that's cheap and later it's materials that get cheap and your time that gets expensive and you have to find that balance
 
 [00:05:28] Will:  
 it's important you start when your time is still cheap
 
 [00:05:30] Adam:  
-yeah well yeah it's really important that you start then but it was so that AMA happened on a Wednesday morning and I was right in the middle of maybe one of the most difficult weeks of building I have ever had
+Yeah well yeah it's really important that you start then but it was so that AMA happened on a Wednesday morning and I was right in the middle of maybe one of the most difficult weeks of building I have ever had
 
 [00:05:43] Norm:  
 right we were there on Monday you were
@@ -299,7 +299,7 @@ I think it was firing off a different part of the brain. It was like jump into a
 So you did something you needed to be good enough, rather than something that needed to be perfect?
 
 [00:10:45] Adam:  
-yeah, but also also
+Yeah, but also also
 
 [00:10:47] Norm:  
 It was a change of pace.
@@ -314,7 +314,7 @@ even when you're working
 A completely different set of processes, more organic,
 
 [00:10:52] Norm:  
-right? And when you're working on maybe project A, even in the back of your mind, you're maybe thinking a little bit about project B.
+Right? And when you're working on maybe project A, even in the back of your mind, you're maybe thinking a little bit about project B.
 
 [00:10:57] Adam:  
 Oh yeah,
@@ -341,7 +341,7 @@ Well, it depends on the athlete.
 Yeah, well, yeah, but yeah you're right. There's like
 
 [00:11:41] Norm:  
-they don't have the luxury.
+They don't have the luxury.
 
 [00:11:42] Adam:  
 There's endless stories of things like professional runners getting totally boned by trying to change their running form in tiny, tiny ways,
@@ -437,7 +437,7 @@ Always the most interesting thing that everything you do, the next thing you do 
 Yeah. Look, I -
 
 [00:16:59] Will:  
-we're in a unique situation on that front.
+We're in a unique situation on that front.
 
 [00:17:01] Adam:  
 But I was just thinking about people who might come to this podcast this week, last week because of the AMA I did in R Makers, and I wanted to say, and I've said this on the podcast before, back when I was working at Industrial Light and Magic, and I got in at the end of the wire, at the end of an era, and got to work with many of my heroes in a place that I'd been dreaming about working since I was 11 years old. It was Valhalla, and there wasn't a single job that I worked on at ILM that didn't, at some point in it, include the feeling from me of like, wow, someone's going to come up behind me and tap me on the shoulder and tell me to go home because I don't know, clearly don't know what the hell that I'm doing.

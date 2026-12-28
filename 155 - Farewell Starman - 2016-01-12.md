@@ -8,7 +8,7 @@ Episode URL: https://www.youtube.com/watch?v=gnfswOWezy4
 So the joke that I wanted to tell you,
 
 [00:00:00] Norm:  
-yeah,
+Yeah,
 
 [00:00:00] Adam:  
 is, uh -
@@ -65,7 +65,7 @@ That's right.
 Well, the good news is that there is a very good possibility that there's a parallel universe where David Bowie does, in fact, live forever. I was hoping it was ours, but you know what? It's not, and we just have to accept that. Unfortunately,
 
 [00:00:49] Norm:  
-it came really suddenly. Now we're recording this the morning after the news broke. He just turned 69.
+It came really suddenly. Now we're recording this the morning after the news broke. He just turned 69.
 
 [00:00:49] Adam:  
 Yeah.
@@ -74,7 +74,7 @@ Yeah.
 He just Dropped an album,
 
 [00:00:49] Adam:  
-right?
+Right?
 
 [00:00:49] Norm:  
 And the album has all sorts of new meaning and significance now that it happened.
@@ -110,7 +110,7 @@ and he still nailed it.
 Well, this is the thing: is is that Bowie the place Bowie occupies, and you we say this when a giant of the of an art form passes. That they it's how do I put this? There are so - certain artists. Most artists fit like a keyhole into the culture, but there are some that are the door. Michael Jackson,
 
 [00:02:09] Norm:  
-yeah,
+Yeah,
 
 [00:02:09] Adam:  
 Bob Dylan, and fucking David Bowie. I, you know, when you when I go every time I hear something like " Changes" or " Space Oddity," I'm gobsmacked by both how innovative it is, how poppy it is, how Kurt Weill and theatrical it is, and how important it is. Every single one of these just feels completely. Every single one of his songs, whenever I hear them, feels completely current.
@@ -122,7 +122,7 @@ Yeah, he was like a hallway full of doors because he changed. He never rested.
 Yeah,
 
 [00:02:37] Norm:  
-he was always whatever cool was, because he made it cool.
+He was always whatever cool was, because he made it cool.
 
 [00:02:44] Rebecca:  
 And having been born in the '80s, it is completely mind-boggling to me that " Space Oddity" at one point didn't exist, and David Bowie had to come along and make it. Like. It wasn't nothing like that was out there.
@@ -164,7 +164,7 @@ John Hodgman,
 Rhett Miller, John Hodgman, all of these wonderful people who like I just I love this week because Janet, Cole and David bring all these all my favorite people to San Francisco. And last night, a friend of mine was telling me they were at a party, a loud party, and another friend came over and he thought he heard David Bowie is here, which
 
 [00:04:51] Norm:  
-oh no.
+Oh no.
 
 [00:04:52] Adam:  
 Is just weird enough during Sketchfest. I mean, I've had the strangest people walk in this shop during Sketchfest, just to be possible.
@@ -230,16 +230,16 @@ Yeah, and what she is is it's an act. When you talk about David Bowie, there is 
 even as theatrical as it was,
 
 [00:09:33] Rebecca:  
-yeah,
+Yeah,
 
 [00:09:35] Norm:  
-it was very honest.
+It was very honest.
 
 [00:09:36] Adam:  
 Yeah, and it's really shocking how rare that really is that someone can bring both that theatricality and yet you feel like you are seeing something wholly genuine,
 
 [00:09:36] Norm:  
-yeah.
+Yeah.
 
 [00:09:47] Rebecca:  
 Well, oh, okay. I'm sorry.
@@ -254,7 +254,7 @@ Really?
 [unclear: Because] Well, Golden Globes. Here's the thing: just if you're going to be cynical about the math, I'm sorry to interrupt you, but if you're going to be cynical about the math, The Martian was never going to win against The Revenant,
 
 [00:10:08] Rebecca:  
-right?
+Right?
 
 [00:10:08] Adam:  
 And yet, it's a very funny movie with some big laughs, so they stuck it in comedy. And then Ridley - this was the really shameful part: is that Ridley Scott got up to accept the award for Best Picture and went comedy, which is like I am totally dissing all of these actual comedies that I'm up against. Yeah.
@@ -443,7 +443,7 @@ and you get that feeling throughout the entire show.
 And the casting of Tennant, perfect, because one huge part about what makes an abuser so successful is that they don't look like monsters and they don't act like monsters generally on the outside. And David Tennant perfectly encapsulated a monster who is so likable,
 
 [00:16:31] Norm:  
-right?
+Right?
 
 [00:16:31] Rebecca:  
 He's incredibly likable and charming and good looking.
@@ -569,7 +569,7 @@ Yeah. Oh God, I am glad you mentioned that because when you brought up Luke Cage
 I totally do too. I totally do too.
 
 [00:26:45] Rebecca:  
-But I know that slight spoiler. I saw that he is going to be paired with. The nurse from what's the actress's name?
+But I know that slight spoiler. I saw that he is going to be paired with the nurse from what's the actress's name?
 
 [00:26:54] Adam:  
 Rosario Dawson. Right. Who was also in Daredevil, and she makes an appearance towards the end of this.
@@ -587,7 +587,7 @@ Yes. So I am looking forward to their relationship, but also at the same time, i
 The best jokes last night at the Golden Globes were America Ferrera and Eva Longoria getting up and telling you all the Latina actresses they're not
 
 [00:27:17] Norm:  
-right, which was self-aware because when the when their nominations were announced, they mixed up America Ferrera with the actress from Jane the Virgin.
+Right, which was self-aware because when the when their nominations were announced, they mixed up America Ferrera with the actress from Jane the Virgin.
 
 [00:27:17] Adam:  
 Right.
@@ -656,7 +656,7 @@ so I laughed until I was crying. And what I really loved is that he introduced i
 I was thinking about that too because there's this point towards the end where they're slow dancing, and I was like, " This is going to be really." Actually, it wouldn't be that hard to shoot. The director in me is thinking, right? You do the slow dance where they're both sort of arced away, and then it's not too creepy, especially if the girl has her own sort of. You cast somebody and you direct them well, and then that won't be too creepy. But he's right,
 
 [00:30:31] Rebecca:  
-yeah. So edgy,
+Yeah. So edgy,
 
 [00:30:32] Norm:  
 not edgy enough.
@@ -680,7 +680,7 @@ I think we're thinking of maybe the same spit take near the end.
 His, yeah,
 
 [00:31:04] Rebecca:  
-yeah.
+Yeah.
 
 [00:31:04] Adam:  
 No, that that towards the end, but also the earlier one. His, I can't even do it. [unclear: I don’t have experience].
@@ -785,7 +785,7 @@ It does,
 which also, and not only does it pass, it also puts it also makes you realize that that's the test itself. It passes it so immediately that it becomes not important,
 
 [00:34:28] Adam:  
-right?
+Right?
 
 [00:34:29] Norm:  
 That it's just about how strongly these characters are written and whether their motivations. Like there are scenes in the show where the test is passed, but the scene may not be so great. And there are some scenes are they're super fantastic.
@@ -821,7 +821,7 @@ Let’s have you back
 the last time. Let’s
 
 [00:34:56] Rebecca:  
-let's do it again sometime.
+Let's do it again sometime.
 
 [00:34:57] Norm:  
 Yeah. And where can people find you on the internet?

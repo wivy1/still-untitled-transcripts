@@ -299,7 +299,7 @@ It gave us the tiniest glimpse of, as a director, as he is a director,
 Yeah.
 
 [00:07:55] Norm:  
-how familiar he is and how passionate he can be about footage, and so you hear stories about you know making of Lord of the Rings and making of the Hobbit, where they would go and. Watch their dailies. This was the tiniest glimpse of that. So with him and an iPad,
+how familiar he is and how passionate he can be about footage, and so you hear stories about you know making of Lord of the Rings and making of the Hobbit, where they would go and watch their dailies. This was the tiniest glimpse of that. So with him and an iPad,
 
 [00:08:08] Adam:  
 he had an iPad full of like 70 hours of this converted footage that he's working on for this doco, and he's showing it to us. And it's all all these folders. It's like dead soldiers or you know

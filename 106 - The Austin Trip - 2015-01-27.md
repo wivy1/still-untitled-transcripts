@@ -32,7 +32,7 @@ Or good night. Sorry, I didn't take the lead.
 Um,
 
 [00:02:37] Adam:  
-yes, I was in Austin, Texas this weekend.
+Yes, I was in Austin, Texas this weekend.
 
 [00:02:40] Will:  
 I was in Chicago, Illinois this weekend.
@@ -77,7 +77,7 @@ not compressed and burned immediately.
 Yeah, maybe
 
 [00:03:34] Will:  
-maybe it just goes into the replicator.
+Maybe it just goes into the replicator.
 
 [00:03:36] Adam:  
 DNA is used to
@@ -107,7 +107,7 @@ No, I think it's just like so because you could trip and fall and choke yourself
 Wow,
 
 [00:04:06] Adam:  
-you'd have to work pretty hard.
+You'd have to work pretty hard.
 
 [00:04:08] Norm:  
 What do you mean, put your head inside the towel loop?
@@ -134,13 +134,13 @@ There's slack on the towel.
 There is
 
 [00:04:32] Will:  
-yeah. So it dangles like three feet below.
+Yeah. So it dangles like three feet below.
 
 [00:04:34] Adam:  
 Yeah,
 
 [00:04:34] Will:  
-maybe two.
+Maybe two.
 
 [00:04:34] Adam:  
 Yeah, exactly.
@@ -212,7 +212,7 @@ There's a famous burger place called Kuma's Corner.
 Okay,
 
 [00:05:28] Adam:  
-where they serve up a split in half sausage burger thing that they call the Goblin Cock.
+Where they serve up a split in half sausage burger thing that they call the Goblin Cock.
 
 [00:05:37] Will:  
 So it is a sausage on top of a burger.
@@ -251,7 +251,7 @@ Oh yeah!
 Holy cow! What I mean,
 
 [00:07:03] Will:  
-they're also into pigs there.
+They're also into pigs there.
 
 [00:07:05] Adam:  
 Yes, they are, and oh my god, it was so good. We [unclear: hit], we ate really, really well. I was down there because Tom Sachs, the artist, we've covered him on Tested a bunch.
@@ -308,13 +308,13 @@ So it's a like '70s era, early '80s,
 Okay, so it's in the land boat category of cars. And like
 
 [00:09:03] Adam:  
-you look at it, and it says cop car.
+You look at it, and it says cop car.
 
 [00:09:05] Will:  
 Yeah,
 
 [00:09:05] Adam:  
-it's not painted with any markings. It doesn't have a light bar, but it does have one of the spotlights on the left side.
+It's not painted with any markings. It doesn't have a light bar, but it does have one of the spotlights on the left side.
 
 [00:09:10] Will:  
 Is the Caprice the Blues Brothers car?
@@ -326,7 +326,7 @@ That I do not know.
 It would be the right era, but maybe not. I don’t know.
 
 [00:09:16] Adam:  
-might be a Lincoln, but you know.
+Might be a Lincoln, but you know.
 
 [00:09:18] Will:  
 Okay. Well, no, it wouldn't have been a Lincoln.
@@ -356,7 +356,7 @@ Oh boy.
 So. Friday we went to the opening, right? So Friday we went to the opening, and then after the opening, I hung out with Tom and his friends in the bar. Oh, we also stayed at this hotel in Austin called the Saint Cecilia, which is an amazing, amazing. It's he's instantly one of I've stayed there before. Julia has not. Is
 
 [00:10:12] Will:  
-this the place you stayed at South by?
+This the place you stayed at South by?
 
 [00:10:13] Adam:  
 No, that was the Driskill, which was also amazing.
@@ -425,7 +425,7 @@ Yeah, it's a sequence.
 Yeah,
 
 [00:12:29] Norm:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:12:29] Adam:  
 There is a sequence to activate.
@@ -452,10 +452,10 @@ Okay. So we go back out to the same parking lot, and. I do some drifting, and I 
 So you are steering with the centrifugal force that comes off of the transaxle because you are doing
 
 [00:13:16] Adam:  
-no
+No
 
 [00:13:16] Will:  
-no it's
+No it's
 
 [00:13:17] Adam:  
 it's
@@ -467,19 +467,19 @@ or is it just about
 I'm not exactly sure you know we worked this all out and when we did we shot a drifting episode that will air later on this year
 
 [00:13:24] Will:  
-okay
+Okay
 
 [00:13:24] Adam:  
 and because my brain is very spongy the science piece to camera that I did is now escaping me
 
 [00:13:31] Will:  
-well it'll be a surprise for everyone in a few months
+Well it'll be a surprise for everyone in a few months
 
 [00:13:33] Adam:  
 [unclear: So] you've you've been on ice where you are skidding
 
 [00:13:35] Will:  
-yeah
+Yeah
 
 [00:13:35] Adam:  
 and the car moves sideways and you turn into this into the skid drifting is very similar except that [unclear: But] because you are actually spinning the wheels you are getting a different kind of rolling traction and you can utilize that so. I was showing Tom how we do 360s. Now Tom wasn't drunk or anything, but I showed him how to do some drifting, and then I got back in the driver's seat, and I did some final 360s. And this is understand the car is doing these 360s; it's always pointed towards the center.
@@ -587,7 +587,7 @@ Okay.
 The moment I saw him, I thought maybe we're not flying home in the morning. I mean, really,
 
 [00:17:41] Will:  
-that could be. Right. How does the call to Julia go?
+That could be. Right. How does the call to Julia go?
 
 [00:17:43] Adam:  
 Right. Exactly.
@@ -698,7 +698,7 @@ He is a hell of a performer.
 Yeah,
 
 [00:20:08] Adam:  
-yeah, and he just finished a two-hour performance in Austin, which he did the next night. And Tom went to that.
+Yeah, and he just finished a two-hour performance in Austin, which he did the next night. And Tom went to that.
 
 [00:20:14] Will:  
 Oh, that's awesome.
@@ -893,13 +893,13 @@ I do recognize that it exists.
 I meant the default. The starting out at a better default because of your status as a white male who's middle aged, rather than
 
 [00:25:55] Adam:  
-oh, there's that too, yeah,
+Oh, there's that too, yeah,
 
 [00:25:57] Will:  
-yeah. So anyway,
+Yeah. So anyway,
 
 [00:25:58] Adam:  
-yeah, that's that is also true.
+Yeah, that's that is also true.
 
 [00:26:01] Will:  
 Uh.

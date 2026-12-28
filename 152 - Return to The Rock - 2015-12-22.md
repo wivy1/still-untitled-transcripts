@@ -98,7 +98,7 @@ Well, the trick is, and I realize this early on, you don't have to know it all. 
 Ah, yes.
 
 [00:04:42] Dave Miller:  
-you got to have a good black book. That's the trick.
+You got to have a good black book. That's the trick.
 
 [00:04:45] Adam:  
 Okay.
@@ -110,7 +110,7 @@ What are those technologies that you're most excited about?
 Boy,
 
 [00:04:50] Norm:  
-you see that as the most promising.
+You see that as the most promising.
 
 [00:04:51] Dave Miller:  
 There's a whole bunch. Some of them are exciting, but they're also to try to get us through some terrifying events. So if you if anyone watched the Curiosity landing on Mars,
@@ -194,7 +194,7 @@ In incredible, unimaginable distances.
 So after you do that, then there's an even more unimaginable thing that. Unimaginable thing we do, and that is if the planet has an atmosphere that is transparent enough, kind of like our atmosphere, that when the planet goes in front of its star from our perspective and it dims the light that we see, that's how we know it's there. Then the light refracts through that atmosphere, and we see it. We see that there are additional molecular absorption. I don't want to get too techie here, but more
 
 [00:11:34] Will:  
-you can nerd out. It's fine.
+You can nerd out. It's fine.
 
 [00:11:36] Dave Miller:  
 So then you can start to say, does it have water? Does it have oxygen? Might it have oceans. Might it have things. So let me put this in context.
@@ -317,7 +317,7 @@ Wasn't good enough. No tang didn't do it. You needed more qualifications than th
 Yeah,
 
 [00:15:09] Unknown speaker:  
-yeah.
+Yeah.
 
 [00:15:09] Dave Miller:  
 Okay, memory foam. Those winglets on the end of airplane wings, anti skid runways.
@@ -335,7 +335,7 @@ Yeah, get nerdy.
 So
 
 [00:15:22] Adam:  
-you are in good company.
+You are in good company.
 
 [00:15:23] Dave Miller:  
 So high pressure under the wing, low pressure on top of the wing, and at the tip of the wing, the high pressure wants to sneak around and come up onto top side, and that induces that energy into a vortex, a vorticity, and so that helps to prevent that leaking of the high pressure into low pressure.
@@ -374,7 +374,7 @@ So they've been tracking the depletion, and it's and it's not even by looking at
 Just the missing mass,
 
 [00:17:21] Dave Miller:  
-right?
+Right?
 
 [00:17:21] Adam:  
 Wow!
@@ -434,7 +434,7 @@ Well, one you know Apollo 8 did that and around the moon and that was one of the
 It was a Jim Lovell,
 
 [00:20:04] Dave Miller:  
-yeah, and Bill Anders took the photo of Earthrise, which you know changed our whole perspective.
+Yeah, and Bill Anders took the photo of Earthrise, which you know changed our whole perspective.
 
 [00:20:14] Will:  
 All of humanity minus two people in this one picture,
@@ -473,7 +473,7 @@ So if you watch the movie Interstellar, you understand us all. So okay.
 It’s a documentary,
 
 [00:20:42] Norm:  
-right? Segue.
+Right? Segue.
 
 [00:20:42] Dave Miller:  
 Yes. Right. So we've been thinking that the best place to look for life outside Earth is probably at Mars, and that's probably still a very good shot because we're finding water and liquid water, and we're finding methane, and we found organic compounds in the fossil record at Mars. We're just getting really close, but the what the ocean worlds in our solar system, and there are a number of them are showing a lot of promise. So Europa has an ocean under a frozen surface, and Enceladus, which I think is only like 500 kilometers in diameter very near to Saturn, its southern hemisphere has sort of a bulge in it that's a bit of a deep ocean, liquid water, and it has geysers shooting out of it. I don't know if you've seen those photos, but the Cassini spacecraft, which has been up there for 12 years now, going around Mars, going around Saturn, has flew through it. But tomorrow we're going to fly through it at an altitude of 30 miles, right through it. And the last time we went through, it's got plenty of water. I mean, it freezes. It comes out. It's got ice crystals. But we've also measured organic compounds in it, so it's kind of like a soup. There's stuff coming out of that It's a briny ocean. There's stuff coming out of there that you know. If only we could measure, detect life, and that's a good question. How do you do that? But it that's a very promising place. And tomorrow, think of this: we're gonna with about a one mile accuracy. We're gonna fly 30 miles above the surface of Enceladus, and that's we're flying it from a distance of 800,000,000 miles away. That's called threading the needle.
@@ -500,7 +500,7 @@ Cassini 12 years ago when we launched it wasn't designed, or 20 years ago when w
 Yeah,
 
 [00:22:51] Norm:  
-you mentioned Europa. It makes me think of. The movie Europa Report that we were talking about earlier, where they find life, and I know you watched The Martian.
+You mentioned Europa. It makes me think of the movie Europa Report that we were talking about earlier, where they find life, and I know you watched The Martian.
 
 [00:22:58] Will:  
 Spoilers, by the way.

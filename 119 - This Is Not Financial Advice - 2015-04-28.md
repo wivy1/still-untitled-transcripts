@@ -35,7 +35,7 @@ It's good.
 Um,
 
 [00:00:21] Adam:  
-well done.
+Well done.
 
 [00:00:21] Will:  
 It's amazing to me that in San Francisco, in the middle of the great California drought of the last five years, we can go from no rain for like say the eight weeks that we normally get rain every single day, and then the one day that I have tons of little kids coming over to my house to go catch eggs in the backyard,
@@ -122,10 +122,10 @@ There's a surprising number of golf courses in San Francisco.
 Yeah, like
 
 [00:01:51] Will:  
-yeah, I didn't realize that when I first moved here.
+Yeah, I didn't realize that when I first moved here.
 
 [00:01:51] Norm:  
-nestled like seven or eight of them or something in our seven by seven space. It's a little ridiculous.
+Nestled like seven or eight of them or something in our seven by seven space. It's a little ridiculous.
 
 [00:01:56] Will:  
 I I don’t I mean so here's the thing I look at the almond trees and I look at the citrus orchards. And I look at golf courses, frankly, as things that we've already invested tons of water in.
@@ -158,10 +158,10 @@ I got much more upset a few years ago when the reports about the farmers in the 
 Seen the light and
 
 [00:03:03] Will:  
-yeah, more modern irrigation methods. Kind of after the horse was out of the barn, but
+Yeah, more modern irrigation methods. Kind of after the horse was out of the barn, but
 
 [00:03:07] Adam:  
-right,
+Right,
 
 [00:03:07] Will:  
 It's all good. We'll figure it out, I guess.
@@ -203,7 +203,7 @@ Yeah,
 I mean the fact that
 
 [00:03:53] Will:  
-yeah
+Yeah
 
 [00:03:53] Norm:  
 we're so resistant to change anyway.
@@ -305,7 +305,7 @@ True that.
 No, there was a. One of the merit badges.,
 
 [00:06:43] Will:  
-we had the management badge.
+We had the management badge.
 
 [00:06:45] Norm:  
 The finance, the personal management badge.
@@ -374,7 +374,7 @@ bam
 everything and then I I thought if I ignored it would go away
 
 [00:08:47] Will:  
-oh no it doesn't work
+Oh no it doesn't work
 
 [00:08:47] Norm:  
 oh no no no No.
@@ -410,7 +410,7 @@ Yeah, but like home financing, the difference between a home loan and a loan tha
 The vig,
 
 [00:09:25] Will:  
-yeah, exactly. Well you got a real nice leg here. It'd be a pity if something happened to it. Yeah, it's. I mean, it's that stuff's never explained.
+Yeah, exactly. Well you got a real nice leg here. It'd be a pity if something happened to it. Yeah, it's. I mean, it's that stuff's never explained.
 
 [00:09:35] Adam:  
 No,
@@ -449,7 +449,7 @@ Because it's very appealing to me.
 It is very appealing. And there's Airbnb and there's the progression of as they explain it internet was spotty at times, but then once internet got spotty enough, they just put away their phones for weeks at a time, and it's not a concept I can. Connect with
 
 [00:10:50] Adam:  
-yeah,
+Yeah,
 
 [00:10:50] Norm:  
 that's incredible. And they said it was the most liberating thing ever. Everyone says that.
@@ -485,7 +485,7 @@ No,
 it's not even even numbers,
 
 [00:13:40] Adam:  
-right? And this whole like I think I have $100 in the bank. Like that doesn't.
+Right? And this whole like I think I have $100 in the bank. Like that doesn't.
 
 [00:13:45] Norm:  
 Yeah, let me Venmo something. Nope, overdrawn. Yeah,
@@ -497,7 +497,7 @@ debt. And even down to understanding, do you know what the credit card companies
 No,
 
 [00:13:55] Adam:  
-they call them deadbeats.
+They call them deadbeats.
 
 [00:13:57] Norm:  
 Yeah, it's good to be a deadbeat.
@@ -521,7 +521,7 @@ We pay off every month.
 Yeah,
 
 [00:14:02] Adam:  
-exactly.
+Exactly.
 
 [00:14:04] Will:  
 Wow.
@@ -638,7 +638,7 @@ Well, you learned the hard way. I mean, everybody. I did the same thing when I w
 It sounds like a difference between what they teach in school is more of the macro side, like the big picture. You know how how banks screw over corporations, other banks,
 
 [00:16:16] Will:  
-right?
+Right?
 
 [00:16:16] Norm:  
 But now how it affects you directly.

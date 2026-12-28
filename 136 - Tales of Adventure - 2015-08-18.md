@@ -77,7 +77,7 @@ And then these are a pair of sunglasses with the monofilament bottom. They're fr
 Yeah,
 
 [00:02:11] Adam:  
-yeah, do it.
+Yeah, do it.
 
 [00:02:33] Will:  
 This is an investment.
@@ -167,13 +167,13 @@ It feels like that. It feels a little like Blade Runner. And I'm can I talk arch
 Yeah,
 
 [00:04:48] Adam:  
-absolutely. So one of the things that they've been doing with their money is trying to build a genuine real metropolis, not a fake one, and they're spending tons of dough bringing radical and interesting and amazing architecture to the place. If I was an architecture student, I would absolutely be moving there because this is where they're willing to try radical things that are awesome.
+Absolutely. So one of the things that they've been doing with their money is trying to build a genuine real metropolis, not a fake one, and they're spending tons of dough bringing radical and interesting and amazing architecture to the place. If I was an architecture student, I would absolutely be moving there because this is where they're willing to try radical things that are awesome.
 
 [00:05:12] Will:  
 Well,
 
 [00:05:12] Norm:  
-it happens so quickly. It's not like where metropolises of you know of Europe and even in America where you have cities built on top of older cities on top of older cities. It's all happening at once.
+It happens so quickly. It's not like where metropolises of you know of Europe and even in America where you have cities built on top of older cities on top of older cities. It's all happening at once.
 
 [00:05:22] Will:  
 Well, and it's amazing to me because you're talking about these cities that are building up. Like normally, when you talk about mega skyscrapers, it's some place like Manhattan or Chicago where there's a limited amount of space to develop. And here, we're talking about a place that's surrounded by infinite space, almost
@@ -221,7 +221,7 @@ like the old school World War One flat ones.
 Yeah, just like a disc with flat sides. I passed these buildings, which we kept calling the pineapples. These two buildings in the shape of sort of cucumbers with this outer shell on them. Now, this outer shell is something you see a lot in the Middle East because you want light in your building, but you don't want direct sunlight. That's just it's hard to chill a place when direct sunlight is shining into it. So, this outer shell was sort of a lattice of triangles, except the triangles were moving ceramic louvers. That when the sun was in that direction, the louvers closed, and so these louvers changed which ones were open based on the sun's path through the course of the day. So,
 
 [00:07:35] Will:  
-this is one of the things that architecture aficionados have been talking about for years, where you have buildings that are smart and adapt themselves to the climate around them, whether it's weather in the middle Midwest of the United States tornadoes and stuff like that. Or incredibly hot conditions.
+This is one of the things that architecture aficionados have been talking about for years, where you have buildings that are smart and adapt themselves to the climate around them, whether it's weather in the middle Midwest of the United States tornadoes and stuff like that. Or incredibly hot conditions.
 
 [00:07:52] Adam:  
 Well, and one of the places at the forefront of this is the Masdar Institute, which is a really what I, as far as what I could see, a world class university looking at alternative fuels, alternative energies, new new industries. They're really so the man, the sheikh that was in charge of Abu Dhabi as it was coming up, his name was Sheikh Zayed, and apparently one of his axioms was what you can build with your two hands, no man can take away from you. And this is a real guiding axiom in Abu Dhabi and at the Masdar Institute, where they're really training, they're really building the intellectual capital of Abu Dhabi with a world class science institute. They're building a city; it's you know a long 20 year plan, but they're building a completely self sustained green city. So they have a solar farm. They're experimenting with different types of solar farms, from the passive to the active to the heating of the sodium
@@ -230,7 +230,7 @@ Well, and one of the places at the forefront of this is the Masdar Institute, wh
 and salt,
 
 [00:08:49] Adam:  
-yeah, and trying different mediums to heat and stuff like that. They've oriented the buildings of the city so that they're in the direction of the prevailing winds. So you have breezeways. The buildings are close together but tall, so that you have you can see sky, but you don't get direct sunlight down to the bottom.
+Yeah, and trying different mediums to heat and stuff like that. They've oriented the buildings of the city so that they're in the direction of the prevailing winds. So you have breezeways. The buildings are close together but tall, so that you have you can see sky, but you don't get direct sunlight down to the bottom.
 
 [00:09:06] Will:  
 Well, it's the benefit of designing a city from scratch rather than, like Norm said, building one city on the corpse of the one that came before.
@@ -266,7 +266,7 @@ Well, and so apparently in the infrastructure they embedded magnets. In the grou
 Wow,
 
 [00:09:47] Adam:  
-we saw a lot of cool stuff.
+We saw a lot of cool stuff.
 
 [00:10:14] Will:  
 This is okay. So you said it was a little bit like Blade Runner. You don't mean that in a dystopian sense. You mean in a it feels like you're in the future sense.
@@ -293,7 +293,7 @@ The humidity makes things that bad.
 Walk outside, you're
 
 [00:11:13] Adam:  
-so. Have you ever been in a restaurant where you've got the heat lamp on and you stand up to put your coat on and you realize I'm standing too close to the heater?
+So. Have you ever been in a restaurant where you've got the heat lamp on and you stand up to put your coat on and you realize I'm standing too close to the heater?
 
 [00:11:13] Will:  
 Yeah,
@@ -404,7 +404,7 @@ in a Ferrari.
 No. Camel farms, and you're seeing
 
 [00:13:46] Will:  
-was it like drift over the road?
+Was it like drift over the road?
 
 [00:13:49] Adam:  
 But no, no, no.
@@ -551,7 +551,7 @@ That's awesome. We took these. We took. We took our guys. You guys can't see it,
 Summer Whistler
 
 [00:17:27] Norm:  
-is so beautiful there, and the strong American dollar. Thank you for that.
+Is so beautiful there, and the strong American dollar. Thank you for that.
 
 [00:17:31] Adam:  
 Yeah, but you realize that the strong American dollar is because of the bad Canadian management of the. Government, government of Canada. I'm not a big fan of the prime minister of Canada right now. He's a little too conservative for my taste, and I'm not Canadian, but you know,
@@ -578,7 +578,7 @@ they were like pissed off at Obama for vetoing
 for vetoing vetoing the Keystone Pipeline,
 
 [00:18:12] Norm:  
-yeah, yeah, yeah, and things like that. And they have, and I was there while the
+Yeah, yeah, yeah, and things like that. And they have, and I was there while the
 
 [00:18:16] Adam:  
 please don't think I'm trashing Canadians.
@@ -614,7 +614,7 @@ the Donald Trump kazoo band is going full blast.
 So funny to you know go to a website like BuzzFeed or Huffington Post and get the Canada version. It's like filtered,
 
 [00:18:54] Adam:  
-right?
+Right?
 
 [00:18:55] Norm:  
 I like this is where's the headline news.
@@ -740,7 +740,7 @@ Wow. Wow.
 And it was fun to drive through across Utah. Utah,
 
 [00:20:41] Adam:  
-yeah,
+Yeah,
 
 [00:20:41] Norm:  
 back.
@@ -773,7 +773,7 @@ So. Okay, I'm not going to say that, but we'll talk about it later. Yeah, it's a
 The terrain, yeah,
 
 [00:21:58] Will:  
-it's like you suddenly have an understanding of what geological time, the difference in geological time between the Appalachians and the and the Sierras.
+It's like you suddenly have an understanding of what geological time, the difference in geological time between the Appalachians and the and the Sierras.
 
 [00:22:07] Adam:  
 So where did you go? Well, you also
@@ -803,7 +803,7 @@ Oh, just oh, right in the heart." Um, but we we uh we were in Northern Virginia,
 Oh,
 
 [00:23:16] Will:  
-so this is I think of it as the new Air and Space Museum, but I think it's like 10 or 11 years old now.
+So this is I think of it as the new Air and Space Museum, but I think it's like 10 or 11 years old now.
 
 [00:23:20] Adam:  
 Right, right.
@@ -839,7 +839,7 @@ It's amazing. Like I've been to a bunch of Air Force airplane museums. I've been
 Yeah,
 
 [00:23:57] Will:  
-this is it's. We've been to the Intrepid. We've shot videos on the Intrepid.
+This is it's. We've been to the Intrepid. We've shot videos on the Intrepid.
 
 [00:23:57] Adam:  
 Right.
@@ -866,7 +866,7 @@ Right, yeah.
 you know the plane
 
 [00:25:15] Adam:  
-that dropped Fat Man and Little Boy on.
+That dropped Fat Man and Little Boy on.
 
 [00:25:17] Will:  
 Yeah, exactly. I think was it just I think it was just Fat Man.
@@ -890,7 +890,7 @@ You just needed a way to get it there.
 The so they have two big rooms. One is all aircraft. They have a Concorde. They have an SR. The first thing you see when you walk in is an SR-71, and I mean
 
 [00:25:38] Adam:  
-wow.
+Wow.
 
 [00:25:38] Will:  
 I think flying in a U-2 is pretty cool,
@@ -914,7 +914,7 @@ Yeah,
 or LA to DC rather. But
 
 [00:26:04] Adam:  
-oh, right. Jesus Christ! An hour and four minutes.
+Oh, right. Jesus Christ! An hour and four minutes.
 
 [00:26:07] Will:  
 Yeah, as I had gotten off a plane two days before, and it took five hours. Yeah, so I was envious.
@@ -998,7 +998,7 @@ Well, I've been so I've been getting back into this because we just ran the vide
 Cool,
 
 [00:29:01] Adam:  
-yeah, and we've just been trading our everything's going?
+Yeah, and we've just been trading our everything's going?
 
 [00:29:05] Will:  
 We're good.
@@ -1013,7 +1013,7 @@ And he's the one who made that Snoopy cap.
 He made this beautiful Snoopy cap. I'm so proud to have this in my collection. Yeah,
 
 [00:29:26] Will:  
-it doesn't really fit over your other headphones, it turns out. You look a little derpy.
+It doesn't really fit over your other headphones, it turns out. You look a little derpy.
 
 [00:29:28] Adam:  
 Derpy.
@@ -1034,7 +1034,7 @@ Yeah.
 So you can go into the Natural History, American History, the Art Museums, Air and Space, all of that stuff, and it's just. I mean, it's astounding. The zoo,
 
 [00:30:20] Adam:  
-it is, and so it's like when you go to the National Gallery in London, when you walk in and you see Monets and Picassos, you realize that the ones you're seeing are the ones you grew up seeing in textbooks. Like they have, in many cases, the quintessential iconic example of that artist's work in their collection. And the Smithsonian. I walked into the Smithsonian the first time. I was like, " Oh, there's the actual spirit of St. Louis.
+It is, and so it's like when you go to the National Gallery in London, when you walk in and you see Monets and Picassos, you realize that the ones you're seeing are the ones you grew up seeing in textbooks. Like they have, in many cases, the quintessential iconic example of that artist's work in their collection. And the Smithsonian. I walked into the Smithsonian the first time. I was like, " Oh, there's the actual spirit of St. Louis.
 
 [00:30:44] Will:  
 Right?
@@ -1058,7 +1058,7 @@ Totally.
 It's. I mean, I could have spent two days there. We have a two-year-old, so we spent like three hours and then left. The only thing that pissed me off,
 
 [00:31:47] Adam:  
-yeah,
+Yeah,
 
 [00:31:48] Will:  
 the only food concession that they have is McDonald's.

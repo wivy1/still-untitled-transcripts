@@ -26,7 +26,7 @@ It's always a good morning these days.
 Ah there is yes, it is always a good morning. We are well. We are in the last few weeks of production on MythBusters. This is the big announcement. I guess we're starting right off with it. And my schedule is ludicrous. This moment,
 
 [00:01:00] Will:  
-yeah, it's pretty busy.
+Yeah, it's pretty busy.
 
 [00:01:00] Adam:  
 And I know it's usually ludicrous, but right now it's even more than normal.
@@ -65,16 +65,16 @@ It’s a lot. Vacations. Yeah, that's 40 cross countries.
 It works out to something close to that. I mean we were in Abu Dhabi this summer, and
 
 [00:02:19] Norm:  
-hey, we try not burying the lead, but let's talk about that Star Wars trailer.
+Hey, we try not burying the lead, but let's talk about that Star Wars trailer.
 
 [00:02:24] Adam:  
 Wait, wait, wait. No.
 
 [00:02:24] Norm:  
-no, no, that's not. I know
+No, no, that's not. I know
 
 [00:02:27] Adam:  
-we'll get to that.
+We'll get to that.
 
 [00:02:28] Norm:  
 The number one thing people have been asking.
@@ -236,7 +236,7 @@ And how much of your brain does that use versus beforehand?
 Oops. Oh, the Star Trek chair is waking up. Hold on,
 
 [00:11:26] Norm:  
-it's coming alive.
+It's coming alive.
 
 [00:11:30] Will:  
 Good night, Captain.
@@ -368,7 +368,7 @@ Oh yeah.
 I didn't. Here's what. Here's where it showed. Where it showed was that I couldn't get to sleep that night. I didn't get to sleep until about two a.m. in the hotel in Vegas. I had to fly that evening to Las Vegas to do an appearance. Yesterday, this all happened on Sunday. Wow. And
 
 [00:16:06] Will:  
-were you just replaying it in your head over and over again?
+Were you just replaying it in your head over and over again?
 
 [00:16:08] Adam:  
 It wasn't even like I was replaying it. It was more just like the adrenaline rush that I dealt with, just just totally threw me over the moon in terms of being able to be sort of. It wasn't like I was irrational or even like shaky. It was just like that's messed up. That was the scariest thing that has ever happened to me in a car. Full stop. And I'm including all the things I've done,
@@ -527,7 +527,7 @@ Four o'clock in the afternoon.
 For sure. Oh, Friday. Got it. The
 
 [00:19:18] Will:  
-first show is on Thursday.
+First show is on Thursday.
 
 [00:19:19] Adam:  
 I um.
@@ -602,7 +602,7 @@ I wanted to throw money at the screen.
 I got you.
 
 [00:20:29] Will:  
-shut up and take my money. I want to see this right now.
+Shut up and take my money. I want to see this right now.
 
 [00:20:32] Adam:  
 I remind myself that I was excited at the episode one trailer.
@@ -677,13 +677,13 @@ People will get upset if we do a-.
 At this point, if you have, if you're not going to watch trailers,
 
 [00:22:43] Will:  
-you got 25 minutes of good podcast.
+You got 25 minutes of good podcast.
 
 [00:22:46] Adam:  
 Yes. Okay. But
 
 [00:22:46] Norm:  
-we're going to talk about the trailer.
+We're going to talk about the trailer.
 
 [00:22:47] Adam:  
 Here's my question: Where's Luke?
@@ -761,13 +761,13 @@ Those are all isolated Jedi incidents.
 We were the only witnesses of any of that,
 
 [00:24:35] Adam:  
-right?
+Right?
 
 [00:24:35] Will:  
 And the last time Jedi were probably seen in public was when Ben Kenobi chopped that dude's arm off,
 
 [00:24:40] Adam:  
-right?
+Right?
 
 [00:24:40] Will:  
 In the in Mos Eisley.
@@ -884,7 +884,7 @@ Well, it could be the inside of that crash Star Destroyer that we see on whateve
 That's
 
 [00:28:40] Adam:  
-why I think it's absolutely. And I somehow, I suspect that's on the planet Arrakis or something like that.
+Why I think it's absolutely. And I somehow, I suspect that's on the planet Arrakis or something like that.
 
 [00:28:45] Will:  
 Yeah, yeah. You got to get. You can't. You got to walk off step or else the sandworms come. [unclear: It’s the]
@@ -992,7 +992,7 @@ Not in the Danny Elfman way.
 I know,
 
 [00:31:24] Will:  
-no, no, not in the Danny Elfman way.
+No, no, not in the Danny Elfman way.
 
 [00:31:26] Adam:  
 I know there are times when it feels like he's borrowing from himself, but I mean, God, I mean, let this you know that's fine. Considering that we get Raiders and Jaws and Star Wars,
@@ -1010,7 +1010,7 @@ Close Encounters. Danny Elfman.
 Oh my God,  Close Encounters,
 
 [00:31:41] Will:  
-yeah,
+Yeah,
 
 [00:31:41] Adam:  
 Close Encounters is still amazing.
@@ -1046,7 +1046,7 @@ There is no time travel.
 So, what do you mean by
 
 [00:32:09] Will:  
-well? I mean, with Into Darkness, he said spoilers for Into Darkness. He said, " Oh no, there's no Khan, there's no Khan, there's no Khan."
+Well? I mean, with Into Darkness, he said spoilers for Into Darkness. He said, " Oh no, there's no Khan, there's no Khan, there's no Khan."
 
 [00:32:14] Adam:  
 Oh yeah, yeah, yeah.
@@ -1172,7 +1172,7 @@ all right.
 If you haven't seen it, somebody Medley Weaver went back and recut
 
 [00:34:58] Adam:  
-yes
+Yes
 
 [00:34:58] Will:  
 footage from the original trilogy using the same voiceover techniques as is used in the Force Awakens trailer
@@ -1199,7 +1199,7 @@ If you search for, there's an IO9 story that's called " This Force Awakens style
 chills,
 
 [00:35:20] Will:  
-yeah,
+Yeah,
 
 [00:35:21] Adam:  
 excellent. I think that's a great place to stop.
@@ -1262,7 +1262,7 @@ So we're going to do. What are we going to talk? Are we going to do the spoiler 
 We're going to talk about some Alcatraz stuff. It's gonna be fun. Okay, all right,
 
 [00:36:00] Will:  
-okay, good. We'll see you guys next week. Thanks for watching.
+Okay, good. We'll see you guys next week. Thanks for watching.
 
 [00:36:02] Adam:  
 Thanks for watching.

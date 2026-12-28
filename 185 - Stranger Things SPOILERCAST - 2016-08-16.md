@@ -98,7 +98,7 @@ Hmm. I feel the same way, except for like 10 hours of sleep from, I'd say, like 
 This is one of the nicer things about getting older. Is the amount of sleep you need gets lesser, but I can't violate it. Like if I get six hours for, like when we were traveling to down under,
 
 [00:01:34] Norm:  
-yep,
+Yep,
 
 [00:01:34] Adam:  
 I went for like four days in a row with less than seven hours, and I start to get really twitchy.
@@ -452,7 +452,7 @@ I was waiting for this.
 This is the not-safe for work Tested podcast. I'm sorry about that. But look, I'm just quoting John Donne, who's a clergyman,
 
 [00:11:38] Rebecca:  
-right?
+Right?
 
 [00:11:39] Adam:  
 Right.
@@ -557,7 +557,7 @@ I think I'm wrong about that, but
 she's clearly modeled on her. Yeah,
 
 [00:13:49] Adam:  
-yeah, and
+Yeah, and
 
 [00:13:50] Rebecca:  
 And also the other mother. Her name, I don't-
@@ -620,7 +620,7 @@ Exactly.
 Like all the stress from that shit, I can't watch those plots, and they
 
 [00:15:56] Rebecca:  
-they're infuriating.
+They're infuriating.
 
 [00:15:57] Adam:  
 They're infuriating, and go all the way back to I Love Lucy and the Flintstones, and up to Seinfeld and whatever.
@@ -815,10 +815,10 @@ which made it kind of lame. Apparently, it was all practical, which I thought wa
 Awesome. Yeah. I mean, the way the concept of the way they described it with no face, right, and no head, that was amazing. Because then once they unveiled that it was like this flower petal face, I love that part. But then once they put it in real bad, like stark lighting out in the open, then
 
 [00:22:26] Adam:  
-it lost its terror. I thought the sound design of the sounds that it made was awesome.
+It lost its terror. I thought the sound design of the sounds that it made was awesome.
 
 [00:22:30] Rebecca:  
-yeah, and also I thought it was great when she when Eleven is reaching out to touch it, and you know that sort of stark black world. I thought that looked amazing, like
+Yeah, and also I thought it was great when she when Eleven is reaching out to touch it, and you know that sort of stark black world. I thought that looked amazing, like
 
 [00:22:41] Norm:  
 just the whole black world.
@@ -842,7 +842,7 @@ It's really upsetting and weird in a unique way because it's not gory, but it's 
 Well, the idea that it's sensory deprivation, and so it's visually to illustrate that she has nothing, no sense of the outside world, and it's just herself. Then something that's infringing on your just that personal sense of self,
 
 [00:23:24] Rebecca:  
-yeah,
+Yeah,
 
 [00:23:24] Norm:  
 that's terrifying.
@@ -851,7 +851,7 @@ that's terrifying.
 Yeah,
 
 [00:23:27] Adam:  
-so the Duffer Brothers the creators of this show, and the director of several of the episodes, directors of several of the episodes. They are apparently twins and they're ident they're identical. They think, but they've never been genetically tested as to whether or not they're identical. And they're so attached, attached to being identical that they won't get genetically tested.
+So the Duffer Brothers the creators of this show, and the director of several of the episodes, directors of several of the episodes. They are apparently twins and they're ident they're identical. They think, but they've never been genetically tested as to whether or not they're identical. And they're so attached, attached to being identical that they won't get genetically tested.
 
 [00:23:48] Unknown:  
 Cause
@@ -887,7 +887,7 @@ I have twins. That's how come I know these twin facts.
 Right,
 
 [00:24:30] Rebecca:  
-you're an encyclopedia of twin facts.
+You're an encyclopedia of twin facts.
 
 [00:24:32] Adam:  
 I am an encyclopedia of twin knowledge, and that's most of it. You just heard.
@@ -1007,7 +1007,7 @@ And they still left a whole wholly unanswered what the Upside Down actually is. 
 Yeah,
 
 [00:27:45] Adam:  
-it was an amazing reveal because you thought, oh, she's in some sort of organ, and then she climbs up, and you realize she's in the kidney pool behind the house, but clearly in some completely alternate universe.
+It was an amazing reveal because you thought, oh, she's in some sort of organ, and then she climbs up, and you realize she's in the kidney pool behind the house, but clearly in some completely alternate universe.
 
 [00:27:54] Rebecca:  
 That was so heartbreaking, especially because when they're cutting in pictures of Nancy getting it on, and it's like, I mean, I don't know about you guys, but I feel like many of us were at some point in that position in high school, not in an upside down world pool about to be murdered by a monster.
@@ -1022,7 +1022,7 @@ But yes, that's what it felt like when your best friend is in the bedroom with h
 or just being excluded,
 
 [00:28:22] Adam:  
-right?
+Right?
 
 [00:28:22] Norm:  
 Being excluded from any activity.
@@ -1115,7 +1115,7 @@ Oh wow! I didn't realize that.
 Yeah, the
 
 [00:29:46] Adam:  
-oh yeah, Hop does that.
+Oh yeah, Hop does that.
 
 [00:29:47] Rebecca:  
 The mother did it, and Hop did it, and he did it, and that's how like. So when he got in the car, I was like, oh, he's gonna come back! Yay!
@@ -1142,7 +1142,7 @@ I was waiting for it. Yeah.
 [unclear speaker: What a piece of -]
 
 [00:30:04] Adam:  
-he's too removed from the plot to end up getting chopped up.
+He's too removed from the plot to end up getting chopped up.
 
 [00:30:08] Rebecca:  
 He doesn't deserve.
@@ -1181,7 +1181,7 @@ hysteria.
 Yeah,
 
 [00:31:18] Rebecca:  
-yeah, and good choice of word.
+Yeah, and good choice of word.
 
 [00:31:19] Adam:  
 Yeah, I know we're using the.
@@ -1199,7 +1199,7 @@ Because of her uterus.
 Yeah. We're talking about the etymology of the word hysteria, which is based on
 
 [00:31:32] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:31:32] Adam:  
 yes,
@@ -1241,7 +1241,7 @@ I think he did.
 I'm not sure
 
 [00:32:20] Adam:  
-he gave up eleven. I feel like he gave up eleven, but he made a deal with eleven that eleven is actually that eleven was aware of what was going to happen on some. I don't know.
+He gave up eleven. I feel like he gave up eleven, but he made a deal with eleven that eleven is actually that eleven was aware of what was going to happen on some. I don't know.
 
 [00:32:31] Norm:  
 Is there a scene?
@@ -1271,7 +1271,7 @@ Right. They have a relationship,
 and so in his head, like he has, he gets to save one,
 
 [00:33:08] Norm:  
-right?
+Right?
 
 [00:33:08] Rebecca:  
 It's going to be.
@@ -1286,7 +1286,7 @@ Oh, in terms of saving one, I meant between Eleven and Will.
 Oh, right,
 
 [00:33:19] Norm:  
-right, right. So you think that last scene where he puts the waffles in the box is him like his him paying his penance, like his showing respect, like he he sacrificed her.
+Right, right. So you think that last scene where he puts the waffles in the box is him like his him paying his penance, like his showing respect, like he he sacrificed her.
 
 [00:33:28] Rebecca:  
 Well, no, I think that he does know that she's alive, and I do think that there's something else going on. But remember, he gets into that car, that black car.
@@ -1301,7 +1301,7 @@ So he's. He's working with them in some capacity. I don't think he's completely 
 [unclear speaker: “but you know”]. But also, they have something to learn from him because he went in and came back out, whereas none of their people did. And
 
 [00:33:52] Rebecca:  
-he has something to learn from them because the way he is, he probably does still want to save Eleven.
+He has something to learn from them because the way he is, he probably does still want to save Eleven.
 
 [00:33:57] Adam:  
 Yeah.
@@ -1331,7 +1331,7 @@ Yeah, it's like you have three words of dialogue for the first three episodes or
 Yeah, she's and she's British. I
 
 [00:34:51] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:34:51] Adam:  
 I'm drawing a blank on her name, Holly May.
@@ -1358,7 +1358,7 @@ and the poems about little boys.
 Yeah,
 
 [00:35:04] Rebecca:  
-hey,
+Hey,
 
 [00:35:04] Norm:  
 that's all right.
@@ -1367,7 +1367,7 @@ that's all right.
 We're probably gonna get pushback on that. I should mention that all of my knowledge of Shakespeare comes from when I was a huge Shakespeare fanatic in high school, and so a lot of that has probably been debunked by now. Because there's always all that like, yo, he's really de Vere, and
 
 [00:35:19] Adam:  
-right, yeah, and Christopher Marlowe, etc., etc.
+Right, yeah, and Christopher Marlowe, etc., etc.
 
 [00:35:22] Norm:  
 That Roland Emmerich movie.
@@ -1499,7 +1499,7 @@ All right. Well, I think that's a good place to end.
 I think that is a good place. We are. I'm super excited about season two of Stranger Things. Yeah. I have high hopes. It really did feel, even down to the typography of those amazing titles, which I watched in full. Every time.
 
 [00:39:44] Norm:  
-oh yeah, every time. Yes, it's the same
+Oh yeah, every time. Yes, it's the same
 
 [00:39:46] Adam:  
 Which is a great rarity.
@@ -1517,7 +1517,7 @@ and that was it's just such an amazing love letter to '80s cinema and all of tho
 This week we have a new project from Sean Charlesworth. We're unveiling on Wednesday, so please keep a lookout for that. And then next we'll have another podcast, but we're gonna try to gang record as many as we can because
 
 [00:40:22] Adam:  
-we're all about to travel for a bit. So there may be a gap, but we might do some Skype podcasts. Yes. That's always possible.
+We're all about to travel for a bit. So there may be a gap, but we might do some Skype podcasts. Yes. That's always possible.
 
 [00:40:28] Rebecca:  
 Ooh, technology.

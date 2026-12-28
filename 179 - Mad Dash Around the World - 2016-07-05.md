@@ -29,7 +29,7 @@ Thank you. Thank you. I tried to roll it. Welcome, you know the way. you’re Re
 I get a little. No, no, no, no, don't. That's it's a trademark phrase. We can't say that out loud. There was
 
 [00:01:16] Norm:  
-that inflection.
+That inflection.
 
 [00:01:17] Adam:  
 There were several points on MythBusters where, of course, I wanted to use that phrase, and they were like, "Do, do, do, do."
@@ -143,7 +143,7 @@ And for some people jogging, there's a beautiful botanical garden right on the s
 Do the walk,
 
 [00:03:26] Adam:  
-yeah. And
+Yeah. And
 
 [00:03:27] Will:  
 then I like having that kind of crushing jet lag because it gives you the opportunity to be the kind of morning person that I have never ever been.
@@ -158,7 +158,7 @@ Yeah.
 So then we went from Australia after four or five days down to New Zealand. So just to be clear, Australia in general, depending on daylight savings time, which falls in different times in different countries, in general, Australia is seven hours behind. Except tomorrow,
 
 [00:03:58] Will:  
-so they're the future past.
+So they're the future past.
 
 [00:03:59] Adam:  
 Yes.
@@ -176,7 +176,7 @@ I know that New Zealand is where you go if you want to buy phones before anybody
 But also very expensive,
 
 [00:04:11] Will:  
-really,
+Really,
 
 [00:04:11] Norm:  
 because of the VAT.
@@ -203,7 +203,7 @@ Weta workshop.
 Yeah, no, and like to say we visited Weta, we had two days there, and I think we could have spent a week and a half,
 
 [00:04:28] Norm:  
-oh, easily,
+Oh, easily,
 
 [00:04:28] Adam:  
 without ever crossing over the same material. Weta is this like Rabbit Warren of shops, filled with some of the most vibrant, awesome, funny, dedicated craftspeople in the world.
@@ -218,7 +218,7 @@ Right.
 When you say something like ILM there are many different departments. There is Weta Digital,
 
 [00:05:01] Adam:  
-right?
+Right?
 
 [00:05:01] Norm:  
 There is a lot of special the computer effects. But the place that we wanted to see was Weta Workshop, which is the all the fabricators who built the sets and the costumes,
@@ -269,7 +269,7 @@ Yeah, and it's difficult because, like Norm is saying, here the work is very cat
 Well, there's busy for you, and then there's busy for a team of people you employ,
 
 [00:07:33] Adam:  
-right?
+Right?
 
 [00:07:33] Will:  
 And those are two different.
@@ -323,7 +323,7 @@ Yeah.
 So you. So okay. So you didn't do like the folding over and hammering it. Like
 
 [00:08:23] Adam:  
-no, no, no, no.
+No, no, no, no.
 
 [00:08:23] Norm:  
 Not enough time to do that.
@@ -398,7 +398,7 @@ Well, not really breaking things.
 No, no,
 
 [00:10:38] Will:  
-no. But because he has the camera on his shoulder and he's moving around to track stuff and all that, he's bumped into some stuff that's of really high value or. Maybe like a stop motion set before.
+No. But because he has the camera on his shoulder and he's moving around to track stuff and all that, he's bumped into some stuff that's of really high value or. Maybe like a stop motion set before.
 
 [00:10:48] Adam:  
 Oh, whoops!
@@ -413,7 +413,7 @@ At any rate, it was like that's just one of the dozens of things that we shot an
 Anytime you get a big group of interesting people with multiple multi disciplinary backgrounds,
 
 [00:11:30] Adam:  
-yeah,
+Yeah,
 
 [00:11:30] Will:  
 like you, if you don't have interesting conversations, you're doing something really wrong.
@@ -449,7 +449,7 @@ So there's, we're going to be parceling out the coverage we did at Weta for mont
 Yeah,
 
 [00:12:38] Adam:  
-we got tons of.
+We got tons of.
 
 [00:12:43] Norm:  
 Stuff. Yeah lots, lots of stuff. And you alluded to being in those different rooms, like the sculpting room. The mold room, the cast room, the paint room, the those rooms were all like as opposed being one big warehouse. They were it's like a compound, and they had just like in Peter Lyon's workshop artifacts from the past projects, which I think is unique to Weta Workshop. Not a lot of practical effects or effects studios have a lot of their old work because it goes off the studios and
@@ -503,7 +503,7 @@ but he's dying to Adagio for Strings.
 Yeah,
 
 [00:15:08] Adam:  
-that moment, if I remember correctly, is lifted wholesale from Gallipoli.
+That moment, if I remember correctly, is lifted wholesale from Gallipoli.
 
 [00:15:08] Will:  
 Really,
@@ -560,7 +560,7 @@ No,
 [unclear: is enormous / absent in the M whole-Will alternative]. Yeah,
 
 [00:16:09] Norm:  
-yeah, three times. Yeah,
+Yeah, three times. Yeah,
 
 [00:16:10] Adam:  
 so we saw. I wasn't able to get to the exhibit because the line was so long, but they had one of the figures in the shop that they were working on, and it's like every hair is punched. They use multiple grades depending on where it is on the face. Wow, the heads are giant. These figures, it's very disconcerting.
@@ -737,28 +737,28 @@ But I also want to normalize the not knowing. I also want to talk about the not 
 Do you have a hierarchy? Sorry,
 
 [00:22:49] Will:  
-no. I was just saying that, and there's a difference between building in your shop where you know all of the things that are available to you, both tools and materials. If you need to make a game day changeup, and being someplace where you're not familiar with the shop, you're not familiar with the materials on hand, even though it's an incredibly well-equipped shop,
+No. I was just saying that, and there's a difference between building in your shop where you know all of the things that are available to you, both tools and materials. If you need to make a game day changeup, and being someplace where you're not familiar with the shop, you're not familiar with the materials on hand, even though it's an incredibly well-equipped shop,
 
 [00:23:06] Adam:  
-yes,
+Yes,
 
 [00:23:06] Will:  
 filled with super smart people who can help you. There's a big difference between being in your shop here, being the Mythbuster shop at M5,
 
 [00:23:13] Adam:  
-yes,
+Yes,
 
 [00:23:14] Will:  
 and someplace that's you know a pilgrim and a stranger in an unholy land,
 
 [00:23:19] Adam:  
-exactly. And there are things that it's like. For instance, one of the a key thing I'm using in this, I've had to apply a lot of slop. There's hundreds of mechanical linkages, and if I tried to get too precise, which I did at the beginning of my design, I could end up with nothing aligning.
+Exactly. And there are things that it's like. For instance, one of the a key thing I'm using in this, I've had to apply a lot of slop. There's hundreds of mechanical linkages, and if I tried to get too precise, which I did at the beginning of my design, I could end up with nothing aligning.
 
 [00:23:36] Will:  
 Well, but I mean, the original Strandbeests don't have
 
 [00:23:39] Adam:  
-they have tons of slop, but they also don't support humans.
+They have tons of slop, but they also don't support humans.
 
 [00:23:42] Will:  
 Oh right,
@@ -803,7 +803,7 @@ Wow. All of these things have to be worked out before I'm on site because I stil
 And are you assembling the entire thing? Are you going to have like the bike linkage and all that stuff set up? Ready to go beforehand? Do you think
 
 [00:24:46] Adam:  
-it's a good question? I'm not sure.
+It's a good question? I'm not sure.
 
 [00:24:46] Will:  
 TBD.

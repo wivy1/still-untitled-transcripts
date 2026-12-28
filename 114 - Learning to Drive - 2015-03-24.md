@@ -53,7 +53,7 @@ Well, it's thing two is the first one to have completed his online driver's test
 That's the most valuable slip of paper for 15 year olds,
 
 [00:01:54] Adam:  
-yeah,
+Yeah,
 
 [00:01:54] Norm:  
 the driver's permit.
@@ -68,7 +68,7 @@ the online test takes the online course takes something like 20 hours.
 Wow,
 
 [00:02:07] Adam:  
-it's a bunch of time. I'm not positive that's exactly 20 hours, but he did it over Christmas, I think.
+It's a bunch of time. I'm not positive that's exactly 20 hours, but he did it over Christmas, I think.
 
 [00:02:15] Will:  
 It's a lot of like watching videos and stuff like that?
@@ -176,7 +176,7 @@ Yeah,
 they are the reason that in an emergency room they call them donor cycles. I had three different motorcycles and I loved them, but I gave them up when the boys were in utero because
 
 [00:04:50] Will:  
-you didn't want to make orphans of them.
+You didn't want to make orphans of them.
 
 [00:04:51] Adam:  
 Yes.
@@ -227,7 +227,7 @@ You can mail a letter to the clutch, and the clutch will respond.
 But the momentum of a car - we're talking about rolling and how electric cars don't roll like
 
 [00:06:27] Adam:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:06:27] Norm:  
 gas cars do. In the future, if we have all electric, like people are going to learn to drive differently. The rolling aspect of a car helps so much.
@@ -251,7 +251,7 @@ I mean, if you think about my daughter, who's two now, in 16 years, 14 years, it
 Oh yeah, and you can sit in the back and
 
 [00:06:59] Will:  
-right. Wow. And she'll look at me and be like, " Oh, you
+Right. Wow. And she'll look at me and be like, " Oh, you
 
 [00:07:01] Norm:  
 this is yeah, I've heard this theory."
@@ -344,7 +344,7 @@ You're saying if it saves a certain number of lives.
 Right. I think that Norm. I think if it all of a sudden starts to save lives and be incredibly convenient, and also perhaps instead.
 
 [00:08:31] Norm:  
-convenience, I think is the bigger factor.
+Convenience, I think is the bigger factor.
 
 [00:08:33] Adam:  
 Convenience.
@@ -359,7 +359,7 @@ and also mobility across class systems, right? So it's not like you have these r
 And we have some understanding of how you know Google's testing autonomous cars, and logistically it makes sense. A car sharing economy makes sense. A system, infrastructure, where you know your car isn't being wasted in a garage,
 
 [00:09:03] Adam:  
-right?
+Right?
 
 [00:09:03] Norm:  
 Where it's always picking someone up, and the problems solve themselves.
@@ -458,7 +458,7 @@ Oh, really?
 Um, yeah, it's why insurance premiums for 16 and 17 year olds are so spectacularly high. So I had an accident when I was 17 years old, and literally it was because I wasn't, I hadn't internalized the mechanics of other cars on the road and me on the road, and I was, I just made a bad judgment. On a car that was coming out in front of me, and I crossed in front of him too close, and he was probably speeding,
 
 [00:11:14] Adam:  
-right?
+Right?
 
 [00:11:14] Will:  
 But still, still my fault, so and my mistake.
@@ -551,7 +551,7 @@ And one thing I was saying to them is, you have to have an impression of how thi
 think about that because you're lane changing. You have to speed up to eventually lane change,
 
 [00:14:05] Adam:  
-right?
+Right?
 
 [00:14:05] Norm:  
 And so situational awareness, like the glance, like you don't. Glance and linger.
@@ -650,7 +650,7 @@ Yeah. I'd much rather hit a road alligator, one of those big retread tires that'
 Do you feel like that? Obviously, like the things that stick with you are when you when you've made the mistakes, you know. Whether it's
 
 [00:17:27] Adam:  
-well, and that's the trick is to get.
+Well, and that's the trick is to get.
 
 [00:17:28] Norm:  
 And so, do you almost hope that you know they get the fear, they get into not they get hurt, but they you want to have a way for them to get that lesson ingrained in them.
@@ -662,7 +662,7 @@ You totally do, and that is a that's a tricky one. Look, I was I have to admit I
 Oh,
 
 [00:18:05] Adam:  
-that kind of thing.
+That kind of thing.
 
 [00:18:06] Will:  
 You were a New York driver. We had a word for you, people.
@@ -674,7 +674,7 @@ And. I I did have, I have had my share of all minor accidents, but I've had four
 You don't make
 
 [00:18:32] Adam:  
-it's a terrible cost.
+It's a terrible cost.
 
 [00:18:33] Norm:  
 It's the near miss.
@@ -701,7 +701,7 @@ Oh my goodness!
 Back in
 
 [00:18:57] Will:  
-oh that's funny.
+Oh that's funny.
 
 [00:18:57] Adam:  
 2004, and I recently mentioned it to Traci, and she's like, " Oh my god, that was you! I totally remember that happening."
@@ -725,10 +725,10 @@ like the big square boxy one
 the big square box
 
 [00:19:49] Will:  
-nice
+Nice
 
 [00:19:50] Norm:  
-yeah
+Yeah
 
 [00:19:50] Will:  
 rides like your living room
@@ -749,19 +749,19 @@ oh yeah my grandmother had one of those.
 Really?
 
 [00:19:57] Norm:  
-yeah it was
+Yeah it was
 
 [00:19:58] Will:  
 it probably had an enormous like 358 engine or something in it
 
 [00:20:01] Norm:  
-yeah it was very powerful
+Yeah it was very powerful
 
 [00:20:02] Adam:  
 did you both pass your first actual driver's test
 
 [00:20:05] Will:  
-yeah but Tennessee it was like Tennessee Some sort of livestock could probably pass the driver's test.
+Yeah but Tennessee it was like Tennessee Some sort of livestock could probably pass the driver's test.
 
 [00:20:11] Norm:  
 I did, but I remember the mistake I made.
@@ -770,10 +770,10 @@ I did, but I remember the mistake I made.
 You did?
 
 [00:20:14] Norm:  
-yeah. I did. I had one strike that was not like a touching the curb with the parking, which I think is
+Yeah. I did. I had one strike that was not like a touching the curb with the parking, which I think is
 
 [00:20:20] Will:  
-really. They give you a strike if you touch the curb when you park.
+Really. They give you a strike if you touch the curb when you park.
 
 [00:20:22] Norm:  
 If you touch the curb, when you park, you fail the exam.

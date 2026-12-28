@@ -92,7 +92,7 @@ yeah.
 How's the tour, Adam? You having fun?
 
 [00:05:52] Adam:  
-The tour is great. The tour is really great. The audiences are outrageously awesome. We performed last night in Minneapolis. I had I know a large number of people in Minneapolis, so I had a wonderful brunch with. Bill Corbett, Kevin Murphy from RiffTrax, with Ana Marie Cox and her husband, and Maggie Koerth-Baker and her husband, all came out to lunch, and we had a fantastic brunch. And then the show was off the hook. The Minneapolis audience was insane. It was just the best show.
+The tour is great. The tour is really great. The audiences are outrageously awesome. We performed last night in Minneapolis. I had I know a large number of people in Minneapolis, so I had a wonderful brunch with Bill Corbett, Kevin Murphy from RiffTrax, with Ana Marie Cox and her husband, and Maggie Koerth-Baker and her husband, all came out to lunch, and we had a fantastic brunch. And then the show was off the hook. The Minneapolis audience was insane. It was just the best show.
 
 [00:06:26] Will:  
 Maggie is one of my favorite Twitter followers, Twitter follows, because she posts the most interesting, weird, good, fun science stuff. And she wrote several years ago, I think we even talked about on the podcast, a book about how the energy, how the best book I read about how the power grid works in the U.S. I'll look it up in a second and post the name, but it's if you ever wondered how electricity gets from the nuclear power plant or the coal plant or the solar farm or whatever to your house and why solar is interesting, why wind's interesting, and all that stuff, she really breaks it down. It's a fascination. She's a great science writer.

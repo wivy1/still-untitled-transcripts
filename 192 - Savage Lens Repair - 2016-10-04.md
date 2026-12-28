@@ -38,7 +38,7 @@ Completely. I read most of the Hobbit thinking I was reading the Adventures of B
 Oh, yeah. Yeah,
 
 [00:01:39] Norm:  
-yeah. Character, especially, yeah. It’s a strange thing. Yes, and
+Yeah. Character, especially, yeah. It’s a strange thing. Yes, and
 
 [00:01:44] Adam:  
 and what is the other one? Oh, bruschetta.
@@ -47,7 +47,7 @@ and what is the other one? Oh, bruschetta.
 Oh, bruschetta.
 
 [00:01:49] Adam:  
-bruschetta is the way people mispronounce it. Bruschetta is the correct pronunciation.
+Bruschetta is the way people mispronounce it. Bruschetta is the correct pronunciation.
 
 [00:01:54] Norm:  
 Really? Oh, there you go.
@@ -56,13 +56,13 @@ Really? Oh, there you go.
 That's an Anglo versus Italian thing, right? So if you read,
 
 [00:01:59] Adam:  
-yeah,
+Yeah,
 
 [00:02:00] Will:  
 like there's the anglicization. Anyway, yeah,
 
 [00:02:02] Adam:  
-right, which is totally valid too because it's language and we're communicating. I find I get upset when people are hard to correct. Like someone said to me, " Have you seen this new movie, Cinedoshi New York?" And I said, "
+Right, which is totally valid too because it's language and we're communicating. I find I get upset when people are hard to correct. Like someone said to me, " Have you seen this new movie, Cinedoshi New York?" And I said, "
 
 [00:02:16] Will:  
 Oh, yeah, Cinedouche."
@@ -143,7 +143,7 @@ to
 Actually,
 
 [00:04:34] Adam:  
-actually, in the last tour, did I tell you? Did I talk about this on the last tour with Jamie? The very last tour with Jamie, the opening night, which was in New Orleans, which was my first time in that lovely city.
+Actually, in the last tour, did I tell you? Did I talk about this on the last tour with Jamie? The very last tour with Jamie, the opening night, which was in New Orleans, which was my first time in that lovely city.
 
 [00:04:48] Will:  
 You mean actually? I think it's pronounced Nawlins.
@@ -179,7 +179,7 @@ Oh no!
 So I gave him his first line, and then he was home free. Like you give him a marker, and he knows precisely where he is.
 
 [00:05:51] Will:  
-that always helps when you're in that situation.
+That always helps when you're in that situation.
 
 [00:05:53] Norm:  
 It’s How brains work? Yeah, it's just like you have these words, these verbal tics, whatever you want to call them, to help you get to your thought. Everyone performs differently on camera or in conversation, and it's not a bad thing to go and review yourself on camera. I think and think about how you say words. I think just like how when you're talking with someone. You mimic, right?
@@ -251,7 +251,7 @@ Yeah, Jamie and I were the opening act for Stephen and John. Wow! They asked us 
 As is it an incomprehensible? Like
 
 [00:08:02] Adam:  
-it's incomprehensible. Yes, we did a wave that started at the front and took something like 65 seconds to reach the back of the mall, a mile away. And back to the stage.
+It's incomprehensible. Yes, we did a wave that started at the front and took something like 65 seconds to reach the back of the mall, a mile away. And back to the stage.
 
 [00:08:12] Will:  
 And you were at the Washington Memorial or the Lincoln Memorial?
@@ -311,7 +311,7 @@ Wow!
 Yeah, he just
 
 [00:09:12] Norm:  
-he just walked on, and then they're like live live presentation, everyone.
+He just walked on, and then they're like live live presentation, everyone.
 
 [00:09:15] Will:  
 But there were no the monitor. The teleprompters broke. Something.
@@ -371,7 +371,7 @@ Right, right.
 It fulfills that itch.
 
 [00:10:48] Adam:  
-It's, it is. What is it? Yeah, I put my glasses up like this. Yeah, I don't know. I and my TED talk that I did back in January, that was one where I listened to myself, and that gave me that last bit of. Understanding of where I was potentially overselling it - that's my proclivity.
+It's, it is. What is it? Yeah, I put my glasses up like this. Yeah, I don't know. I and my TED talk that I did back in January, that was one where I listened to myself, and that gave me that last bit of understanding of where I was potentially overselling it - that's my proclivity.
 
 [00:11:07] Will:  
 Getting the cadence and the rhythm right is the difference between something that people enjoy and is good, and people are like, " Wow, that was an amazing talk."
@@ -479,10 +479,10 @@ Yeah, and then I walked went to a video shoot, and when we came back,
 did you try even like getting a pair pliers and oh oh yeah wrenching it like
 
 [00:13:21] Adam:  
-yeah yeah yeah
+Yeah yeah yeah
 
 [00:13:21] Will:  
-okay.
+Okay.
 
 [00:13:21] Norm:  
 And so the process that Adam went to fix it, he told me after the fact because it may have been too stressful for me to watch him do it.
@@ -590,7 +590,7 @@ Still get this edge off. And I was thinking that maybe the glass had wedged.
 Yeah,
 
 [00:15:30] Adam:  
-right, and misshapen. It so pulling out the glass might make it easier. Totally didn't. I tried all the same things again. So then finally,
+Right, and misshapen. It so pulling out the glass might make it easier. Totally didn't. I tried all the same things again. So then finally,
 
 [00:15:37] Will:  
 and at this point, it's aluminum, right? It's not flexible enough.
@@ -662,7 +662,7 @@ But it took all my strength with both hands to do it. No other method would have
 Oh,
 
 [00:17:15] Norm:  
-you just wanted to feel alive.
+You just wanted to feel alive.
 
 [00:17:16] Will:  
 So I, those moments when you have the thing that is precious to someone. We were at a meeting one time, and Margie poured water in her laptop.
@@ -686,7 +686,7 @@ It’s Terrifying for a civilian to watch.
 Yeah, so she was mortified, and I was like, I've done this 50 times. Right, this is no problem. That is a completely different thing. Yeah,
 
 [00:17:47] Norm:  
-no,
+No,
 
 [00:17:47] Will:  
 like that's a completely different
@@ -803,13 +803,13 @@ Absolutely. Sure.
 This is a terrible segue. I apologize, but
 
 [00:20:29] Adam:  
-no, no, no. I've been one. I wanted to get to this too.
+No, no, no. I've been one. I wanted to get to this too.
 
 [00:20:30] Will:  
 Okay, so
 
 [00:20:31] Adam:  
-you're going to bring up a show that I love.
+You're going to bring up a show that I love.
 
 [00:20:32] Will:  
 Last night, Max Landis tweeted like four times in about five minutes about a show that I'd heard a lot about, and was like, " I should probably watch this." And then he gave me the kick when I was sitting there in my like post West Wing stupor. By the way, like end of season three, start of season four, really, really good.
@@ -926,7 +926,7 @@ Oh no, no, no, no!
 [unclear: Got it. Got it / reply absent in Q/M].
 
 [00:24:24] Will:  
-yeah, a burgeoning up and coming rapper, I guess is what you’d say
+Yeah, a burgeoning up and coming rapper, I guess is what you’d say
 
 [00:24:30] Adam:  
 [speaker unclear for And prefix: Will / Adam] And Glover is doing. I mean, he's always been terrific, right? He's always great, and everything I've seen him in, he's exactly right. He get he's terrific, almost to the point of being of doing so much exactly what you expect that you lose track of people like him and Aaron Eckhart, what good actors they are,
@@ -944,7 +944,7 @@ Oh yeah,
 and the level of complexity going on in what you see in his face and his in the interactions he's having is really compelling. It feels really
 
 [00:25:21] Will:  
-well. It's not the stereotype that you expect from that from that.  show.
+Well. It's not the stereotype that you expect from that from that.  show.
 
 [00:25:25] Adam:  
 There’s no there's no like all expectations are off. It feels like watching Louie for the first time, right? Like remember how so Louie to me the first season didn't hit its stride. It's still freaking amazing, but the episode in the first season that made me catch my breath was the bully, the first season of Louie.
@@ -965,7 +965,7 @@ Right, yeah. totally. Well, because you got to get to the point in 20 minutes.
 Yeah, but in this, it's just kind of here's the story of this guy
 
 [00:26:33] Adam:  
-who can embrace multitudes.
+Who can embrace multitudes.
 
 [00:26:35] Will:  
 Yeah, yeah. He says at some point I feel like I'm the guy that's always in other people's lives just to lose, right?
@@ -1178,7 +1178,7 @@ May have been filmed. I don't know.
 I don't. Maybe. Yeah. The they're live stream. They live streamed the panel on Saturday morning at 10:30 a. M. To The Twitch channel,
 
 [00:31:09] Norm:  
-okay.
+Okay.
 
 [00:31:10] Will:  
 You could have watched that.

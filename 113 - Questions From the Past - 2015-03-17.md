@@ -71,7 +71,7 @@ Right.
 Are you finding ways then you know if you say one phrase too often, then you got to choose five or six things that you can replace that with, that then you ingrain in your brains. You naturally go to the
 
 [00:03:24] Adam:  
-yeah. There is some of that for a phrase for a verbal tic. I it's not hard for me to start a talk and just know you are not going to do that this time. No, so I can keep that. I can run that as a subroutine while I am talking. But more than that, I think that I can, as a speaker, get too comfortable with the off the cuff narrative, and I'll give that narrative an arc. And sometimes I'll give a talk, and it'll be like four of those arcs all going to the same level and doing the same kind of travel. So on a graph, it just whereas really what I want is a graph that climbs.
+Yeah. There is some of that for a phrase for a verbal tic. I it's not hard for me to start a talk and just know you are not going to do that this time. No, so I can keep that. I can run that as a subroutine while I am talking. But more than that, I think that I can, as a speaker, get too comfortable with the off the cuff narrative, and I'll give that narrative an arc. And sometimes I'll give a talk, and it'll be like four of those arcs all going to the same level and doing the same kind of travel. So on a graph, it just whereas really what I want is a graph that climbs.
 
 [00:04:05] Will:  
 Do you want a stair step, not not a wave.
@@ -131,10 +131,10 @@ And I was thinking, wow, time is moving so slowly for him. He can see. He knows 
 But it's his what 20,000th show or something,
 
 [00:07:39] Adam:  
-right? Right, right. So
+Right? Right, right. So
 
 [00:07:40] Norm:  
-it's subconscious. He's not even there.
+It's subconscious. He's not even there.
 
 [00:07:42] Adam:  
 No, and it is really important. Same thing for me doing MythBusters, right? I'm talking on camera. I'm not thinking about the camera. I'm thinking about the story. I'm thinking about the narrative. I have my own thoughts. And when someone comes in who's nervous, I can actually take some of my mental energy and give it to them to slow time down for them.
@@ -161,7 +161,7 @@ and she said, " Well, it's funny. Everywhere I go, whether it's you know, JPL fa
 But also, the first day after that, they run out. They only have one day of the front,
 
 [00:09:17] Adam:  
-right?
+Right?
 
 [00:09:17] Norm:  
 And that's it. And then you have to go back to being yourself.
@@ -170,13 +170,13 @@ And that's it. And then you have to go back to being yourself.
 You can watch the moment in some of our interviews where they're like, and this is the end of what the local TV people usually ask,
 
 [00:09:25] Adam:  
-right?
+Right?
 
 [00:09:25] Will:  
 And then they're like, and then Norm or I ask a question. They're like, " Oh,
 
 [00:09:35] Adam:  
-oh, it's a great moment. It's a beautiful moment to see.
+Oh, it's a great moment. It's a beautiful moment to see.
 
 [00:09:39] Will:  
 It's my favorite thing."
@@ -212,7 +212,7 @@ Yes.
 Speaking of questions about what to do with your hands,
 
 [00:10:30] Adam:  
-yes,
+Yes,
 
 [00:10:30] Will:  
 we have more questions from the audience.
@@ -341,7 +341,7 @@ Well, I'm glad we've gotten all the way to that, so I don't have to go back over
 So we don't have to go over that again.
 
 [00:12:27] Adam:  
-second question.
+Second question.
 
 [00:12:27] Will:  
 The second question is: I'm a middle school technology teacher. I'm pushing my curriculum toward the maker idea, and I have some tuition reimbursement through my work, but I must take master's level courses in order to qualify for it. What areas would you recommend I look at to gain skills that will be useful in my classes? Should I do arts, design, computer science, all of the above, any of the above? Is there anything specific that you would look for that's available at a master's level institution?
@@ -377,7 +377,7 @@ Right.
 and let you pull multi things from multiple disciplines. So that if you want to be an industrial designer and your school doesn't have an industrial design program,
 
 [00:13:52] Adam:  
-well, and that's exactly what I was going to say is product design. Is a fantastic general degree that will give you access to every making lab that college has. Any college that offers product design will give you access to a wood shop, a metal shop, a plastic shop, 3D printing, laser cutting, water cutting. All of that stuff should be within their offering.
+Well, and that's exactly what I was going to say is product design. Is a fantastic general degree that will give you access to every making lab that college has. Any college that offers product design will give you access to a wood shop, a metal shop, a plastic shop, 3D printing, laser cutting, water cutting. All of that stuff should be within their offering.
 
 [00:14:15] Will:  
 Essentially, a badass state-supported maker space.
@@ -434,7 +434,7 @@ I think that says
 why spend all that money. Getting your entry level requirements out of the way,
 
 [00:17:03] Norm:  
-it means nothing.
+It means nothing.
 
 [00:17:04] Adam:  
 Totally, you get the degree from the college you graduate from. So the
@@ -443,7 +443,7 @@ Totally, you get the degree from the college you graduate from. So the
 the and also don't take the entry level class. Don't don't take your classes based on the job you think you're going to get from that class. Just take the classes
 
 [00:17:15] Adam:  
-that you're interested in. And then the college where it's only a few thousand dollars a year, as opposed to tens of thousands of dollars a year, it makes it gives you a lot more freedom.
+That you're interested in. And then the college where it's only a few thousand dollars a year, as opposed to tens of thousands of dollars a year, it makes it gives you a lot more freedom.
 
 [00:17:24] Will:  
 So the only problem with that, and I transferred after my first year in school, is that the first that first few weeks of school when you're when it's all the freshmen living in the dorm, it's really easy to meet new friends and make new friends, especially if you're in a large faceless.
@@ -458,7 +458,7 @@ You know, enormous institution.
 If you transfer now for a lot of schools,
 
 [00:17:40] Will:  
-oh, you do. You
+Oh, you do. You
 
 [00:17:41] Norm:  
 get they put you on a
@@ -749,7 +749,7 @@ just throw away.
 Amazing,
 
 [00:28:00] Will:  
-it's terrible.
+It's terrible.
 
 [00:28:01] Adam:  
 I used to wear my old ones for 20 days at a 30 days at a stretch.
@@ -899,7 +899,7 @@ It's not Linda Fiorentino. I'm gonna look this up because that's like a sense me
 Good God! Anyway, so this body was a key moment in the film. Because it's super horrible. Because he was supposedly engaging in S and M play, and there he is, like flayed on the bed and slashed to bits, naked. So they built this body at C W I, Chris Walas' special effects company. They did Arachnophobia and Naked Lunch and RoboCop and a bunch of other things. And my friend [unclear: Carol Beulman / Bowman] had to drive this complete. So when you finish a body like this, right? It's expensive. I don't know what they spent. $100,000, $200,000. to build this thing. I mean,
 
 [00:31:24] Will:  
-it looks. It looks very real. I mean, it's what 20 years old now. It looks really good.
+It looks. It looks very real. I mean, it's what 20 years old now. It looks really good.
 
 [00:31:28] Adam:  
 Looks phenomenal. So they finished it. It was all fresh and wounded and everything. And they had to get it to L A. You can't just put something like that in a box and drive it.
@@ -968,7 +968,7 @@ Yeah, I've had these castings from Tim Ketzer for a while, but there are other t
 It's well, it's like when we were at Comic Con and you unveiled the Mecha Hand and Guillermo came in and you got to live that experience of seeing it completed, which you don't really get because you've been working on it for so long. It's all in your head,
 
 [00:34:44] Adam:  
-right?
+Right?
 
 [00:34:44] Will:  
 You get that feeling.
@@ -980,13 +980,13 @@ You get that feeling, and that's so for me. The making and the completion - it's
 Well, for me, it's often like, " A, do I have time to actually?" Like, I don't have the big space to just leave stuff kind of partially done. So if I'm going to start something, I have let's say six weeks before,
 
 [00:35:44] Adam:  
-right?
+Right?
 
 [00:35:44] Will:  
 I have to. I have critical mass. Yeah,
 
 [00:35:44] Adam:  
-yeah.
+Yeah.
 
 [00:35:44] Will:  
 Um,
@@ -1016,7 +1016,7 @@ Yeah.
 Super fascinating to me because
 
 [00:36:33] Adam:  
-yes,
+Yes,
 
 [00:36:33] Will:  
 we should be able to then take things that would be impossible to make with anything other than the 3D printer and turn them into metal things that have all the structural strength of something that's been forged.

@@ -353,7 +353,7 @@ I'm not the person that anybody should be looking at for information. You know w
 Right.
 
 [00:15:37] Janet Varney:  
-So I really ended up having to kind of take a huge step back. And but the point is, after that happened, after I did that, now I know what it feels like to live and breathe the news, and I don't pay any attention to it. I mean, I very much don't. I can't even read Twitter feed really. I haven't really been looking at anyone's Twitter feed since it became clear that he was going to. Be the person who was running.
+So I really ended up having to kind of take a huge step back. And but the point is, after that happened, after I did that, now I know what it feels like to live and breathe the news, and I don't pay any attention to it. I mean, I very much don't. I can't even read Twitter feed really. I haven't really been looking at anyone's Twitter feed since it became clear that he was going to be the person who was running.
 
 [00:16:53] Adam:  
 I totally, I'm there with you. I've written. I wrote to a friend of mine last night who was engaging with somebody during the whole Rob Schneider thing that happened yesterday.

@@ -194,7 +194,7 @@ Like you have a capsule hotel type situation.
 You have a capsule. It is yeah. It is the
 
 [00:04:56] Adam:  
-how much? It's not that expensive.
+How much? It's not that expensive.
 
 [00:04:57] Norm:  
 Yeah, it's like $50 to $70 or something.
@@ -281,7 +281,7 @@ Is it so? They took the motel and the structure is still the same, but all the r
 I'm not going to say anything. Just
 
 [00:06:57] Will:  
-you should just go.
+You should just go.
 
 [00:06:57] Adam:  
 You should. It's really. It is literally worth a trip to Memphis to go.
@@ -407,7 +407,7 @@ Resistor.
 Resistor. NYC Resistor started. I think they were the one of the first people that came up with this. It's like, look, you teach people what they need to know to not hurt themselves or the equipment,
 
 [00:11:07] Adam:  
-right?
+Right?
 
 [00:11:07] Will:  
 And then let them experiment and let them fail and support them.
@@ -428,7 +428,7 @@ Wow, like residents of is it like library rules, residents of Cleveland or is it
 I know it's open and free.
 
 [00:11:41] Will:  
-just go. That's awesome.
+Just go. That's awesome.
 
 [00:11:42] Adam:  
 You just go.
@@ -464,7 +464,7 @@ But I frequently need to borrow one for like a half hour.
 Yeah,
 
 [00:12:27] Will:  
-yeah.
+Yeah.
 
 [00:12:36] Norm:  
 That's also specifically that that type of machine is something that it's not new, so it's not going to be difficult to get someone trained
@@ -527,7 +527,7 @@ But it’s actually like you hold the left side and then you hold the right side
 So anyway, just to wrap this up, I did the tour again. Lisa Camp and Sonya Pryor-Jones were my spirit animals on this journey, and they were incredible. I was also with the White House Deputy Director in charge of making Andrew Coy,
 
 [00:15:25] Will:  
-okay,
+Okay,
 
 [00:15:42] Adam:  
 also a really amazing guy, and it was an eye opening journey. I'm going to I'm still gathering all the data about the visits, but we're going to do a post where I link to all these different organizations I visited on tested because it was just so transformative, and I'm going to go to other cities in the next few months.
@@ -680,7 +680,7 @@ At any rate, so Blendo was the very first spinner. Jamie's first idea for Blendo
 like
 
 [00:20:00] Adam:  
-yeah,
+Yeah,
 
 [00:20:01] Will:  
 three inches.
@@ -764,7 +764,7 @@ Well, it's either going or spinning. You want it going, not spinning, right? Yea
 we we turned it off. We we
 
 [00:22:41] Norm:  
-no. Why Why did it go off in that direction?
+No. Why Why did it go off in that direction?
 
 [00:22:43] Adam:  
 Just it was. It took a lot to harness
@@ -794,7 +794,7 @@ in situ.
 Yeah,
 
 [00:23:13] Adam:  
-yeah, it was amazing. So,
+Yeah, it was amazing. So,
 
 [00:23:17] Will:  
 I'm so excited to see the next season.
@@ -809,7 +809,7 @@ Yeah, 500 pounds of metal smashing into each other with incredible amounts of en
 and even from production standpoint, I'm sure we talked about this. Just how to document that to translate it for film,
 
 [00:23:37] Adam:  
-yeah,
+Yeah,
 
 [00:23:37] Norm:  
 for TV is itself a huge challenge because you want to relay like the impact. You don't. You can't. It's impossible. You have to be there to just to feel it and to hear it. It doesn't translate.

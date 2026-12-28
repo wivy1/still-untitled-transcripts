@@ -32,7 +32,7 @@ So yeah, we have some jackhammering. There was some water issues in this area, a
 Okay, that's good. I mean, we have water issues throughout California, so
 
 [00:01:07] Adam:  
-we do.
+We do.
 
 [00:01:07] Will:  
 It's a refreshing change. What's going on with everybody this week? Anything exciting happening today?
@@ -59,7 +59,7 @@ Yeah, this is all good stuff.
 Okay, so this is the sixth annual science fair, the last one of the Obama administration, and it is showcasing young geniuses. from all over the country, regional and national science fair winners. I've been to one before. I went to one a few years ago, and it's amazing. I mean,
 
 [00:02:08] Norm:  
-it's on the White House grounds.
+It's on the White House grounds.
 
 [00:02:10] Adam:  
 It's in the White House.
@@ -143,7 +143,7 @@ shut down.
 Right,
 
 [00:04:07] Adam:  
-really?
+Really?
 
 [00:04:07] Will:  
 Yeah.
@@ -314,7 +314,7 @@ Right, right. No, no, no. Sorry, forgive me. But in residential neighborhoods, Y
 And it's a legit red curb,
 
 [00:08:55] Unknown speaker:  
-right?
+Right?
 
 [00:08:55] Norm:  
 And sometimes those driveway openings are much wider than the actual path needed. But if you're just into the curb,
@@ -344,7 +344,7 @@ Oh my god!
 And they just park there. Just go, walk away, go to Costco, go get a 45-pound bag of chips or something. And I probably had a dozen people towed a year at that place because people would come in and try to park there after normal people would go to work. And I worked at a magazine, so I was going to work at like ten,
 
 [00:10:01] Adam:  
-right?
+Right?
 
 [00:10:01] Will:  
 And I couldn't get to work. You couldn't get to work, so somebody's got to get towed.
@@ -410,13 +410,13 @@ Oh yes, that's right. That's right. And but wait, we were going to cover somethi
 Oh,
 
 [00:11:11] Adam:  
-that we didn't get to on your front again. Sorry about the jackhammers.
+That we didn't get to on your front again. Sorry about the jackhammers.
 
 [00:11:22] Will:  
 Yeah, it's so I did a talk a couple of weeks ago at a women's club here in San Francisco about
 
 [00:11:30] Adam:  
-what is that?
+What is that?
 
 [00:11:31] Will:  
 So. Have you ever heard of the Bohemian Club? Yeah, I had to do some research about this.
@@ -425,7 +425,7 @@ So. Have you ever heard of the Bohemian Club? Yeah, I had to do some research ab
 Yeah,
 
 [00:11:31] Will:  
-so the Bohemian Club is a social club.
+So the Bohemian Club is a social club.
 
 [00:11:39] Adam:  
 Bohemian Grove.
@@ -443,7 +443,7 @@ As a way for really, really hyper wealthy white guys to go hang out with each ot
 and piss on trees. Out in the open,
 
 [00:11:55] Will:  
-do whatever they wanted. No talking about business. Still exists. It's very exclusive.
+Do whatever they wanted. No talking about business. Still exists. It's very exclusive.
 
 [00:12:01] Norm:  
 It's like.
@@ -473,10 +473,10 @@ so this is so this was made by the wives of the gentlemen who founded the Bohemi
 I love this idea, though.
 
 [00:12:35] Will:  
-so, so this was
+So, so this was
 
 [00:12:36] Adam:  
-do they piss on trees?
+Do they piss on trees?
 
 [00:12:37] Will:  
 No no tree pissing. Okay. It's a very nice building [unclear: in in ferns / in, in / in - Ferns. Ferns].
@@ -488,7 +488,7 @@ Nice.
 Oh my god, this is going just worse, way worse than I imagined. so they reached out and wanted me to come talk about technology, and just they never had anybody talk about technology, and they do weekly luncheons with like a speaker. So sometimes they have the conductor of the symphony come in. Sometimes they have you know it's usually arts and education.
 
 [00:13:02] Norm:  
-focused. It's kind of like a Commonwealth Club of California.
+Focused. It's kind of like a Commonwealth Club of California.
 
 [00:13:04] Will:  
 It's very much like Commonwealth Club.
@@ -515,7 +515,7 @@ And have become really cheap and really accessible, and the way that they're cha
 because we're carrying a very powerful computer in our pocket,
 
 [00:13:43] Will:  
-exactly. Yeah.
+Exactly. Yeah.
 
 [00:13:44] Norm:  
 And they were building them at scale very cheaply. So how did you get hooked up with this?
@@ -524,7 +524,7 @@ And they were building them at scale very cheaply. So how did you get hooked up 
 A friend of a friend. So somebody said they were looking for somebody, and somebody recommended me, and I went in and met them a few weeks ago, and it was we hit it off. But the interesting thing about the talk wasn't the talk so much as the questions I got afterwards. So this is a club of, I mean, I would say that the median age was probably in the mid 50s, Mm-hmm, and there were people all the way up into their early 90s, and people as young as probably Norm's age. The questions I got were fascinating because it was questions I we don't get exposed to normals that often, yeah. And these were people they were asking the Q and A at the end they used as an opportunity just to ask a nerd about general tech questions. So I got questions about one of the first questions I got was about securing the Internet of Things, which I thought was fascinating,
 
 [00:14:38] Adam:  
-totally fascinating.
+Totally fascinating.
 
 [00:14:39] Norm:  
 So
@@ -575,7 +575,7 @@ Oh, nice.
 So what I was going to say, the reason I wanted to talk about this is because I wanted to encourage people, you guys, who probably are nerds, to go out and engage the people in your lives that are not, and see what questions they have about things that are going on and things that are happening. Because I think the results will be really fascinating, and I'd like to hear back from people who like what kind of questions they get. Because I think,
 
 [00:16:17] Adam:  
-yeah. So I heard something recently that I appreciated. We've talked before about technology in your house and multimedia technology and how it's difficult to make it work correctly. And I have a whole system in my house that's never quite worked correctly, and it's awful. And this is because-
+Yeah. So I heard something recently that I appreciated. We've talked before about technology in your house and multimedia technology and how it's difficult to make it work correctly. And I have a whole system in my house that's never quite worked correctly, and it's awful. And this is because-
 
 [00:16:36] Will:  
 and it was probably incredibly expensive, right?
@@ -662,7 +662,7 @@ Windows just says something's wrong with your computer, and then does a big smil
 But here
 
 [00:21:08] Will:  
-it's completely useless.
+It's completely useless.
 
 [00:21:08] Adam:  
 Okay, now here's something that's not an error code. But last time I tried printing something double sided, I was confronted with your classic
@@ -677,7 +677,7 @@ Your classic print dialogue of odds evens. Go for it, right? And it was like
 What does collate mean anyway?
 
 [00:21:27] Adam:  
-It's total nightmare. So then I’m starting to think through this problem, and I realize this box is full of information. In fact, I could potentially write a. Script for that printer driver that says I want to print something double sided, and the printer will go okay, great. Feed through the odd pages first and go like this. So step number one, you feed them through. Then it will tell you pull those out of your printer, turn them upside down, turn them 180 degrees, put in, and print back to front. That's what we're about to do, and then it does it.
+It's total nightmare. So then I’m starting to think through this problem, and I realize this box is full of information. In fact, I could potentially write a script for that printer driver that says I want to print something double sided, and the printer will go okay, great. Feed through the odd pages first and go like this. So step number one, you feed them through. Then it will tell you pull those out of your printer, turn them upside down, turn them 180 degrees, put in, and print back to front. That's what we're about to do, and then it does it.
 
 [00:21:56] Will:  
 This is like the glowforge. So the glowforge, when you want to cut through a thing that's twice as thick as the laser can cut, it looks at the layout of the thing. You cut the one side, and then it says, okay, take it out and flip it this way, so that it knows what orientation it is on the other side.
@@ -710,7 +710,7 @@ Oh my god! We just invented artisanal laser printing.
 Oh, handcrafted,
 
 [00:22:42] Will:  
-right? I'm so into this. This is such a bad, dumb idea. You have a laser cutter right there. Do you have a laser cutter? A laser printer? We can bust open some toner.
+Right? I'm so into this. This is such a bad, dumb idea. You have a laser cutter right there. Do you have a laser cutter? A laser printer? We can bust open some toner.
 
 [00:22:52] Adam:  
 We, yeah, right there.
@@ -725,7 +725,7 @@ end up being the, like the Etsy bio of the shop that does this. They all look li
 Right, it's all black, and like hands, and
 
 [00:23:03] Will:  
-oh my god,
+Oh my god,
 
 [00:23:04] Norm:  
 and they're holding a perfectly white sheet of paper with.
@@ -737,7 +737,7 @@ It turns out toner is really, really bad for you. They all get black lung and di
 I think that is as good a place as
 
 [00:23:16] Will:  
-we're not going to top that.
+We're not going to top that.
 
 [00:23:17] Adam:  
 The march of technology, as any.

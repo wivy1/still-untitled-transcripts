@@ -185,7 +185,7 @@ woo! Oh, hold on.
 No, I mean, look, I yes,
 
 [00:05:48] Will:  
-hold on.
+Hold on.
 
 [00:05:49] Adam:  
 Well, I had a really fun time over there. It’s really got a fun shop.
@@ -194,7 +194,7 @@ Well, I had a really fun time over there. It’s really got a fun shop.
 It's like a playground. Isn't that the best shop you've ever seen? It
 
 [00:05:54] Adam:  
-is a great shop.
+Is a great shop.
 
 [00:05:55] Will:  
 Turns out, super villains always have good shops.
@@ -224,7 +224,7 @@ He was unimpressed. I mean, I'm going to go and tell you. I've seen some people 
 I think that impressing Nathan is a gargantuan achievement. Perhaps
 
 [00:06:39] Will:  
-he's maybe yeah. Anyway, I mean, I joke. I joke about intellectual ventures. I had lunch with some of the guys from ChefSteps when they were down showing the Joule, which is their new immersion circulator.
+He's maybe yeah. Anyway, I mean, I joke. I joke about intellectual ventures. I had lunch with some of the guys from ChefSteps when they were down showing the Joule, which is their new immersion circulator.
 
 [00:06:49] Adam:  
 I saw it up there in Seattle that same day. I hung out with Chris Young for a while.
@@ -368,13 +368,13 @@ No, it's a book.
 Okay,
 
 [00:10:07] Adam:  
-he was a mailman for like a decade and a half, and he writes about it. It's intense and, per Bukowski, dark as hell. He, I think, in the middle of the book, he stopped. He worked for them for a few years and then stopped, and then worked for them again. And in the second half of the book, when he's like, I went back to the post office because somebody told me something. I am still trying to find that guy. He wrote.
+He was a mailman for like a decade and a half, and he writes about it. It's intense and, per Bukowski, dark as hell. He, I think, in the middle of the book, he stopped. He worked for them for a few years and then stopped, and then worked for them again. And in the second half of the book, when he's like, I went back to the post office because somebody told me something. I am still trying to find that guy. He wrote.
 
 [00:10:34] Will:  
 Okay,
 
 [00:10:35] Adam:  
-hey, there’s been a lot of movies that came out. We did the Star Wars spoiler cast.
+Hey, there’s been a lot of movies that came out. We did the Star Wars spoiler cast.
 
 [00:10:39] Norm:  
 Yeah, so last episode we did a big spoiler cast, and we ended the year without a ton of because we watched a lot of movies, a lot of television, read a lot of books, but we didn't really give our recommendations for any of the favorite media. 
@@ -407,13 +407,13 @@ I can't wait to read that. That sounds fabulous. I read a book called I'm actual
 Oh, nice.
 
 [00:12:41] Will:  
-kind of give you like a well translated foreign novel gives you a really good glimpse into the mindset of. Of a different culture.
+kind of give you like a well translated foreign novel gives you a really good glimpse into the mindset of a different culture.
 
 [00:12:49] Adam:  
 Yeah,
 
 [00:12:49] Will:  
-it's. I have the same kind of vibes. It's not at all the same kind of book as it's like a Murakami book.
+It's. I have the same kind of vibes. It's not at all the same kind of book as it's like a Murakami book.
 
 [00:12:54] Norm:  
 Yeah. Who does the localization?
@@ -473,7 +473,7 @@ Oh, yeah!
 And one of my favorites of the year,
 
 [00:13:57] Adam:  
-really,
+Really,
 
 [00:13:57] Norm:  
 by far. I loved it.
@@ -500,7 +500,7 @@ Yes, and Hugh Jackman. It's an ensemble.
 Very dark and
 
 [00:14:33] Norm:  
-yes, all his movies end. You leave the theater or you end the screening, and you feel like your whole your soul has been drained.
+Yes, all his movies end. You leave the theater or you end the screening, and you feel like your whole your soul has been drained.
 
 [00:14:40] Adam:  
 I'm worried about that.
@@ -512,7 +512,7 @@ Well, he's directing Blade Runner too.
 Oh, but, well, that seems right
 
 [00:14:45] Norm:  
-so. It's something I think Sicario and Roger Deakins, cinematographer who did Skyfall and Coen Brothers movies, legendary DP, also did Sicario and is doing Blade Runner two.
+So. It's something I think Sicario and Roger Deakins, cinematographer who did Skyfall and Coen Brothers movies, legendary DP, also did Sicario and is doing Blade Runner two.
 
 [00:14:58] Adam:  
 Ooh.
@@ -569,13 +569,13 @@ so much better written and more fun.
 That's the thing. I found it very entertaining. And oh speaking of Mission Impossible and Simon Pegg, I watched Man Up, the romantic comedy starring Simon Pegg and the unbelievably wonderful and beautiful Lake Bell. Lake Bell,
 
 [00:16:23] Unknown speaker:  
-who directed this?
+Who directed this?
 
 [00:16:24] Will:  
 Do you know
 
 [00:16:25] Adam:  
-it is?
+It is?
 
 [00:16:27] Will:  
 I can go to the internet and answer your question while you talk.
@@ -671,7 +671,7 @@ like 12 minutes,
 Really,
 
 [00:18:48] Norm:  
-it totally works.
+It totally works.
 
 [00:18:49] Adam:  
 Wow, I've got to see it. I saw that it existed. I didn't watch it yet.
@@ -683,13 +683,13 @@ I really like Mad Max. I saw Trainwreck over the break, which I thought was a lo
 Oh,
 
 [00:18:58] Will:  
-it's a, it's.
+It's a, it's.
 
 [00:19:00] Adam:  
 I haven't seen it. It
 
 [00:19:01] Norm:  
-was it was good. I thought it didn't land.
+Was it was good. I thought it didn't land.
 
 [00:19:04] Will:  
 I the it did not the premise did not deliver on the premise.
@@ -887,7 +887,7 @@ and well, and then there's also the fact that it was only in the edit that they 
 Really,
 
 [00:25:34] Adam:  
-yeah.
+Yeah.
 
 [00:25:36] Will:  
 Well, that makes a lot of sense. I mean, that movie wouldn’t have worked
@@ -971,7 +971,7 @@ You smash blocks. You can make incredibly difficult ones. It's much harder to ma
 I was hanging out with my nephew, my lovely nephew, up in Portland over Christmas, and he was making Mar he was making Mario levels with that game,
 
 [00:27:28] Norm:  
-yeah,
+Yeah,
 
 [00:27:28] Adam:  
 on his phone, on a -.
@@ -986,7 +986,7 @@ Oh, okay. This is different then.
 Yeah, I think you can pick levels to play or something on your phone. I haven't done any of that stuff. There's two things I like about it. One is that it's basically infinite new Mario levels,
 
 [00:27:41] Adam:  
-right?
+Right?
 
 [00:27:41] Will:  
 And it is very much proof of the if you give a million monkeys an infinite number of monkeys an infinite number of typewriters eventually Hamlet will emerge.
@@ -995,7 +995,7 @@ And it is very much proof of the if you give a million monkeys an infinite numbe
 Yes,
 
 [00:27:48] Will:  
-there's probably a Hamlet level in Super Mario Maker.
+There's probably a Hamlet level in Super Mario Maker.
 
 [00:27:52] Adam:  
 You know the response to that is now thanks to the internet we know this is not true.
@@ -1004,7 +1004,7 @@ You know the response to that is now thanks to the internet we know this is not 
 Somewhere in the YouTube comments,
 
 [00:27:59] Norm:  
-hey, The Martian came out of the internet.
+Hey, The Martian came out of the internet.
 
 [00:28:01] Adam:  
 Hey, is there? Yeah, is there? That’s right. Yes, it is. Is there a Chrome? Extension, which will allow me to never have to read comments again.
@@ -1076,7 +1076,7 @@ and he said, " What do you do with your spare time?" And he said, " Well, I play
 And over the past the weekend, the first episode MythBusters revealed aired. Yes,
 
 [00:30:01] Will:  
-this is a big one.
+This is a big one.
 
 [00:30:02] Adam:  
 Yeah, Discovery has been telling people that the season premiere is next Saturday, January 9, nine p.m. on Discovery. But in point of fact, the initial episode of the season happened on Saturday night, which we were covering on my social. And yeah, MythBusters revealed a bit of a teaser into how an episode of MythBusters gets put together, and also a harbinger of the next dozen or so episodes that will ring out the end of MythBusters.

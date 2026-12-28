@@ -59,7 +59,7 @@ Yeah.
 which I didn't get to see because I was too busy doing other stuff and I didn't know about it in time. But I'll see it soon, hopefully. Oh man, get to watch like original Muppeteers improvising and Jim Henson, those guys doing their incredible magic.
 
 [00:04:38] Will:  
-Wow. Well, I mean, yeah, like we've talked about Muppets before, but I so I went when my daughter was born a few years ago. I went and bought as many of the DVDs of the Muppet Show as are available, and started watching them. Not necessarily with her at first, but now with her, and she's kind of into it. She's finally getting into it. But it's amazing how much they did with so so little, especially in the beginning of that show, like the. First season of that show, I think they could have shot it in somebody's in like a big apartment in Brooklyn, right? It wasn't. I mean, I know that they had a theater, but like the props weren't elaborate, the sets weren't elaborate, the puppets they spent clearly all their money on.
+Wow. Well, I mean, yeah, like we've talked about Muppets before, but I so I went when my daughter was born a few years ago. I went and bought as many of the DVDs of the Muppet Show as are available, and started watching them. Not necessarily with her at first, but now with her, and she's kind of into it. She's finally getting into it. But it's amazing how much they did with so so little, especially in the beginning of that show, like the first season of that show, I think they could have shot it in somebody's in like a big apartment in Brooklyn, right? It wasn't. I mean, I know that they had a theater, but like the props weren't elaborate, the sets weren't elaborate, the puppets they spent clearly all their money on.
 
 [00:05:16] Adam:  
 And you know that,
@@ -104,7 +104,7 @@ Yeah.
 So he's the most Muppety person in Austin, right?
 
 [00:06:59] Adam:  
-Well, I mean, you realize actually, I it seemed sort of. Incongruous at first when you think Planet Terror and other films of his, but of course he's Spy Kids. He's he loves making really deep kid, not just kid friendly, but kids smart programming. Spy Kids is a master masterfully fun kids film that is like deeply infused with a sense of wonder and magic. I love that movie.
+Well, I mean, you realize actually, I it seemed sort of incongruous at first when you think Planet Terror and other films of his, but of course he's Spy Kids. He's he loves making really deep kid, not just kid friendly, but kids smart programming. Spy Kids is a master masterfully fun kids film that is like deeply infused with a sense of wonder and magic. I love that movie.
 
 [00:07:25] Will:  
 That's so that's probably a little old. My daughter's just four, so probably a couple of years for that. You think, or is that getting close?
@@ -464,7 +464,7 @@ Well, and so when you're talking about foreshadowing, yes, I agree with you. And
 But it was shot in Alabama. It looks like Southern like jungle forest to me, kind of.
 
 [00:24:53] Adam:  
-Yeah, and on their way through the back roads, they hit a deer, and in classic horror movie, sort of. Parlance, right? This seemingly everyday event is infused and a little more complicated and difficult than it seems like it should be. And they hit this deer, and they think it's dead, but they hear it moaning, and the moan is really upsetting. And then he goes to investigate, and so there's this dynamic. She's like, " Don't investigate," and he's like, " I've just got to make sure things are okay." So that's one thing that is a total heart call forward.
+Yeah, and on their way through the back roads, they hit a deer, and in classic horror movie, sort of parlance, right? This seemingly everyday event is infused and a little more complicated and difficult than it seems like it should be. And they hit this deer, and they think it's dead, but they hear it moaning, and the moan is really upsetting. And then he goes to investigate, and so there's this dynamic. She's like, " Don't investigate," and he's like, " I've just got to make sure things are okay." So that's one thing that is a total heart call forward.
 
 [00:24:53] Will:  
 Yeah.

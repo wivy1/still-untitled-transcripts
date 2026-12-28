@@ -1118,7 +1118,7 @@ And
 It’s okay to get paid.
 
 [00:28:46] Adam:  
-[unclear: the Mule Design, Isaac / Isaac] is very fast, and as Mike points out, time and materials does nothing but. Screw the maker,
+[unclear: the Mule Design, Isaac / Isaac] is very fast, and as Mike points out, time and materials does nothing but screw the maker,
 
 [00:28:54] Will:  
 yeah.

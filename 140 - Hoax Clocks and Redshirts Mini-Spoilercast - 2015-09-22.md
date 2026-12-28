@@ -29,7 +29,7 @@ As one does. And oh, just because I'm like kind of obsessed, and I think camping
 Yeah,
 
 [00:01:34] Adam:  
-right. That's a standard science fiction trope.
+Right. That's a standard science fiction trope.
 
 [00:01:55] Will:  
 You put the stakes in the ground, and then when
@@ -71,7 +71,7 @@ It’s made for 12 year olds with treehouses.
 Exactly,
 
 [00:02:45] Will:  
-it seems like the kind of thing that would make you really super duper crazy if you used it in the real world.
+It seems like the kind of thing that would make you really super duper crazy if you used it in the real world.
 
 [00:02:45] Adam:  
 Yeah, totally.
@@ -86,7 +86,7 @@ Right.
 and wind, motion sensors,
 
 [00:02:45] Adam:  
-yeah,
+Yeah,
 
 [00:02:45] Will:  
 not going to be so great.
@@ -206,7 +206,7 @@ That is a rough price.
 It is like it's like
 
 [00:05:29] Adam:  
-we should think about making one.
+We should think about making one.
 
 [00:05:30] Will:  
 I don't know if I trust us that much.
@@ -239,7 +239,7 @@ Right.
 that is sewn into that, so that when you pull it tight,
 
 [00:06:11] Adam:  
-are there posts, poles?
+Are there posts, poles?
 
 [00:06:13] Will:  
 No, no. You know what? I think that yeah, I think you're right. I think that the structure for above are probably fiberglass or carbon fiber poles.
@@ -434,7 +434,7 @@ I mean, is is this or is this Orwellian? Texas
 is in a different place. Look, I think the thing is, is
 
 [00:11:22] Norm:  
-how dare you build your own clock?
+How dare you build your own clock?
 
 [00:11:23] Will:  
 I don't know if you saw the pictures of it, but it's it is in a briefcase. It's a great big screen.
@@ -482,13 +482,13 @@ And I corresponded a little bit with Anil Dash, who's been running interference 
 It's really nice,
 
 [00:12:17] Adam:  
-really, really heartening. This is exactly the kind of story that we need to kind of remind ourselves. I think that not to give in to this idea of like brown people with clocks is bad, or some type of Islamophobia that is just ludicrous.
+Really, really heartening. This is exactly the kind of story that we need to kind of remind ourselves. I think that not to give in to this idea of like brown people with clocks is bad, or some type of Islamophobia that is just ludicrous.
 
 [00:12:37] Will:  
 Well, and I know, I mean, one of the things that Anil posted the other day actually is is that the temptation is to think, hey, this is a Texas problem,
 
 [00:12:45] Adam:  
-right?
+Right?
 
 [00:12:46] Will:  
 And then he went, he said, look, here are five other instances where stuff just as ridiculous happened in places that aren't Texas, and that you would think of as not having you know Southern. Here is the thing: I am from the South. There is a perception in the country that racism is a Southern thing,
@@ -512,7 +512,7 @@ I've known many people who have - I've known many people of color who said they 
 predictable and yeah, the rural rural poor, scary conservative. Those are the three markers,
 
 [00:13:28] Adam:  
-right, right, right. The MIT student who was arrested, I think, at Logan Airport for wearing the shirt with blinky LEDs wired into it.
+Right, right, right. The MIT student who was arrested, I think, at Logan Airport for wearing the shirt with blinky LEDs wired into it.
 
 [00:13:38] Will:  
 Well, or the Aqua what was it Aqua Aqua Teen Hunger Force thing in 2008.
@@ -524,7 +524,7 @@ Oh yeah,
 2007. Where they put the
 
 [00:13:46] Norm:  
-oh right,
+Oh right,
 
 [00:13:47] Adam:  
 they
@@ -650,7 +650,7 @@ Oh, nice.
 And we originally were going to make it really nice and clean, so it looked like it was a real professional job. But I think now we're going to make it like a raw dog. Yeah, like a raw dog circuit board with a bunch of wires dangling off, and it's going to be as crunchy as we can make it.
 
 [00:17:04] Adam:  
-So Ahmed, this is an open invitation to come on. Still Untitled, come out to San Francisco when you can. We'll give you a tour of the cave. It is an unholy mess right now. But
+So Ahmed, this is an open invitation to come on Still Untitled, come out to San Francisco when you can. We'll give you a tour of the cave. It is an unholy mess right now. But
 
 [00:17:15] Norm:  
 Let’s make clocks.
@@ -794,7 +794,7 @@ Spoilers start now. If you want to read redshirts, don't listen further.
 At one point in the book, the big turn is that they reference they're on a ship called Intrepid and the whatever Universal Union or something, which is clearly analog to the Federation. There is a character in the book who then does the research and realize that they refer to Star Trek, and that is like they're actually aware of the television show Star Trek,
 
 [00:20:15] Adam:  
-right?
+Right?
 
 [00:20:15] Norm:  
 And then
@@ -881,7 +881,7 @@ the Sam Rockwell,
 and it's like oh yeah, and then this guy's over here,
 
 [00:22:53] Adam:  
-yeah,
+Yeah,
 
 [00:22:53] Will:  
 and like the setup when he first goes into the science lab and he's sitting there and he's talking to people and he turns around and everybody's gone. He's like where the hell did everybody go? And then dramatic moment happens, right?
@@ -917,13 +917,13 @@ So that show is in one hour spurts, and occasionally for an hour at a time, the 
 Memories pop in. yeah, and the rules change. They don't know why they behave that way, and then everything goes back to normal,
 
 [00:24:05] Will:  
-yeah,
+Yeah,
 
 [00:24:06] Norm:  
 which is a great conceit because it's not always Star Trek,
 
 [00:24:09] Will:  
-right?
+Right?
 
 [00:24:10] Norm:  
 And the characters, the main characters, at least, don't realize that they're being. Influenced by some writer in the past writing their television show.
@@ -980,7 +980,7 @@ Yeah, speaking of
 in all Star Treks you go back to the time. There was a time travel episode where you go back to the era in which that show was written, which is how they know. To go back to that era,
 
 [00:25:18] Will:  
-right?
+Right?
 
 [00:25:18] Norm:  
 Right.
@@ -1025,7 +1025,7 @@ Oh, that's right.
 And he tells the story of the that woman,
 
 [00:26:18] Adam:  
-right?
+Right?
 
 [00:26:19] Will:  
 Yeah. And they go back to the place that they met. That they were on Earth in the future in the fictional future.
@@ -1034,7 +1034,7 @@ Yeah. And they go back to the place that they met. That they were on Earth in th
 Yes,
 
 [00:26:24] Will:  
-yeah. So it's really sweet.
+Yeah. So it's really sweet.
 
 [00:26:25] Norm:  
 It's a great point where they bring one of the main crew members, Kerensky, the science officer, with them.
@@ -1145,7 +1145,7 @@ Now the wife Jenkins' wife. In my head I saw her as the actress who plays the Ba
 Oh, who
 
 [00:30:15] Adam:  
-was also in Swimming with Sharks.
+Was also in Swimming with Sharks.
 
 [00:30:16] Norm:  
 Oh my god, Kira Nerys is the name of the character.
@@ -1154,13 +1154,13 @@ Oh my god, Kira Nerys is the name of the character.
 And the actress's name? Come on, she's amazing. She's in Swimming with Sharks. She's been in a ton of
 
 [00:30:25] Will:  
-so good.
+So good.
 
 [00:30:26] Adam:  
 You know it doesn't hold up,
 
 [00:30:27] Will:  
-really.
+Really.
 
 [00:30:28] Adam:  
 Yeah, I just watched it a couple of years ago with Julia, and it's not quite.
@@ -1169,7 +1169,7 @@ Yeah, I just watched it a couple of years ago with Julia, and it's not quite.
 Oh. So Jenkins, the character who ends up being the lead writer,
 
 [00:30:32] Adam:  
-yeah,
+Yeah,
 
 [00:30:32] Norm:  
 I see as T J Miller. He's a comic relief, wild man.
@@ -1178,7 +1178,7 @@ I see as T J Miller. He's a comic relief, wild man.
 Yeah, yeah,
 
 [00:30:41] Will:  
-has to be somebody with like long hair.
+Has to be somebody with like long hair.
 
 [00:30:42] Norm:  
 Yeah, T J from Silicon Valley.
@@ -1208,7 +1208,7 @@ Yeah, I know Jenkins could also be Martin Starr.
 Yeah, totally,
 
 [00:31:01] Norm:  
-totally, totally,
+Totally, totally,
 
 [00:31:01] Adam:  
 completely.
@@ -1250,7 +1250,7 @@ Oh, nice.
 Yeah, Alan Tudyk is
 
 [00:31:34] Adam:  
-well
+Well
 
 [00:31:34] Norm:  
 done as a Kerensky.

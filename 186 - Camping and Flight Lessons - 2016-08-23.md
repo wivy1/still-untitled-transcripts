@@ -503,7 +503,7 @@ I just brought my actual pillow, so that was quite nice.
 Right,
 
 [00:09:23] Adam:  
-yeah. So I mean, sleeping with your actual pillow makes a huge difference.
+Yeah. So I mean, sleeping with your actual pillow makes a huge difference.
 
 [00:09:26] Rebecca:  
 Yeah,

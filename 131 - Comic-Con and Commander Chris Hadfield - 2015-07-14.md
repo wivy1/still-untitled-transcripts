@@ -62,7 +62,7 @@ Yeah. My jokes aren't landing. I'm gonna need to take some cetirizine.
 Oh wait, this is Comic Con. Still,
 
 [00:01:35] Norm:  
-we're at Comic Con.
+We're at Comic Con.
 
 [00:01:36] Adam:  
 Yes.
@@ -104,7 +104,7 @@ I think they're building a new tower.
 Yes,
 
 [00:02:26] Will:  
-so like I feel like that's going to be there. There may be a move back there if they get it done in time for next year.
+So like I feel like that's going to be there. There may be a move back there if they get it done in time for next year.
 
 [00:02:31] Norm:  
 I have Comic Con fatigue.
@@ -116,7 +116,7 @@ You're in Comic Con fatigue.
 Yes,
 
 [00:02:33] Will:  
-this is like your 10th year in a row, right?
+This is like your 10th year in a row, right?
 
 [00:02:35] Norm:  
 11th year.
@@ -245,7 +245,7 @@ and terror.
 I
 
 [00:06:43] Adam:  
-so that was I love how much people loved watching that. I got so many tweets about it.
+So that was I love how much people loved watching that. I got so many tweets about it.
 
 [00:06:48] Will:  
 Here's my moment of horror. I had the stomach flu that night. I was laying. I was like, I've got to get this done before. I was on a clock. I was. It was Mission Impossible stuff. I've got to finish this. Boom, boom, boom, boom, boom. Didn't watch it. Normally watch it. I was just like straight to YouTube. Fuck it. Boom. And then the next morning I wake up. I roll over. I'm like, oh, this is horrible. And what do I see? Hey man, you should look at the podcast. You should really look at the podcast. Hey man, listen to the podcast.
@@ -266,7 +266,7 @@ So I went decided at some point I was overstimulated to the point that I was lik
 Oh,
 
 [00:08:02] Norm:  
-what?
+What?
 
 [00:08:03] Will:  
 Yeah. So I it's not a foam style earplug. It's like a hearing aid style earplug. That's like you know. So, so you can talk with them in because the foam style earplugs you can't talk in. But for like $20, you can get a pair of earplugs that you can actually hear music through and talk. So I went to the VIP bathroom in the back of the area, and I was in there for as the bouncer said, " Hey man, did you take three dumps while you were in there?"
@@ -332,7 +332,7 @@ Those bouncers were great.
 They were awesome.
 
 [00:09:43] Adam:  
-deadmau5 was epic, and so was the other DJ.
+Deadmau5 was epic, and so was the other DJ.
 
 [00:09:46] Will:  
 The other DJ was trying. He had a tough. He had a tough row.
@@ -350,7 +350,7 @@ The cadence of the party is something that was really interesting because last y
 Yeah,
 
 [00:10:07] Norm:  
-it's frankly it's a lot of nerds, but it's also in San Diego, and people like to party in San Diego. So we planned it better this year, so we had a good hour before the general admission where fans and test members could come and chat with you. And Adam, you met a ton of them.
+It's frankly it's a lot of nerds, but it's also in San Diego, and people like to party in San Diego. So we planned it better this year, so we had a good hour before the general admission where fans and test members could come and chat with you. And Adam, you met a ton of them.
 
 [00:10:24] Adam:  
 Yeah, I spent about 80 minutes out front at the beginning of the party talking to premium members and people telling me about their stories, about stuff that they were making, troubles they were having, getting stuff done, balancing work and life. And I love those conversations. It's like you we talk about the stuff that we talk about, and we're kind of just responding to the world and responding to our own lives. And then people come back and let you know that what you are saying is resonating with them, and exactly the way that we're talking about it resonates with us too.
@@ -413,7 +413,7 @@ But it functions identically to the real one. You know, if only we had someone h
 If only. If only
 
 [00:13:01] Adam:  
-we could get them. I think this is a replica. It has this little Christmas tree on it, and it has been identified as a German company. Chris, you want to take a look at that and tell me what you think?
+We could get them. I think this is a replica. It has this little Christmas tree on it, and it has been identified as a German company. Chris, you want to take a look at that and tell me what you think?
 
 [00:13:17] Adam:  
 I figure, with all the aircraft you have flown over the years, you might have encountered one of these.
@@ -422,10 +422,10 @@ I figure, with all the aircraft you have flown over the years, you might have en
 Interesting. So this is designed to be used one-handed, spring-loaded. So yeah, it's on some sort of safety release mechanism, like a lot of parachute gear that I've used, and fairly clear imagery on it. I doubt it's a one-off. That looks like a manufactured item. Yeah,
 
 [00:13:40] Adam:  
-yeah,
+Yeah,
 
 [00:13:40] Chris Hadfield:  
-yeah. I think it probably is. And you looked up the acronym in the back.
+Yeah. I think it probably is. And you looked up the acronym in the back.
 
 [00:13:44] Adam:  
 So I haven't gone back into my research on this recently because I just got this last night. But back when I did, I spent a couple of weeks trying to do internet research to find this company. I found the company, but not any catalog, not any old buckles. And hundreds of members of the RPF have spent time doing this. And like I said, I believe this is one of the replicas from a few years ago. Even still, the replicas are rare as hen's teeth and almost never show up. So for him. To hand this over to me, I'm going to pull my rocketeer off the rafters and start working on it.
@@ -449,7 +449,7 @@ My pleasure. Thanks.
 So by the time this podcast airs,
 
 [00:14:26] Will:  
-yeah,
+Yeah,
 
 [00:14:26] Adam:  
 this will have already happened. But Chris is here in our in my hotel suite
@@ -470,7 +470,7 @@ It's both your is it your first Comic Con and your first Comic Con in costume? W
 In fact, it's the other order. That's right. Yeah, yeah,
 
 [00:14:47] Adam:  
-it is. Also, here's my question because I've worn many, but have you ever worn a fake spacesuit before?
+It is. Also, here's my question because I've worn many, but have you ever worn a fake spacesuit before?
 
 [00:14:53] Chris Hadfield:  
 No.
@@ -536,7 +536,7 @@ He said, " I've got this vehicle. It runs really rough for the first 25 minutes,
 That's
 
 [00:17:27] Chris Hadfield:  
-right. Yeah, it's got a heck of a set of brakes on it for sure. Yeah.
+Right. Yeah, it's got a heck of a set of brakes on it for sure. Yeah.
 
 [00:17:32] Norm:  
 So, your first Comic Con, what are your anticipations for the floor? What is? How has Adam prepped you?
