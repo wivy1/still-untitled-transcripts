@@ -595,11 +595,14 @@ We don't. We don't have to agree on everything. I did a North by Northwest again
 [00:31:07] Adam:  
 North by Northwest. By the way, the rear projection view of the Hudson River out the window of their train ride in that is the Upper Hudson River. That's my train line that I grew up on, the Metro North train line out the window. So it's very funny to see an old movie with rear projection where the view is one that's totally familiar to me.
 
-[00:31:34] Will:  
+[00:31:34] Norm:  
+That's awesome.
+
+[00:31:35] Will:  
 That's awesome.
 
 [00:31:36] Norm:  
-That's awesome. Has a great train ride,
+Has a great train ride.
 
 [00:31:37] Adam:  
 Dude. It's an amazing film. Did we watch anything? We watched. We watched. We watched the Bodyguard.

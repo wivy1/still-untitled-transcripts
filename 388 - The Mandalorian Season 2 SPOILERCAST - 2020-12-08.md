@@ -632,10 +632,10 @@ There was a moment too. I think it was in this episode near the end when it's ju
 Well, and that's a perfect segue to the opening of the most recent episode without giving away too many spoilers. The opening of the of this last week's episode is this long sequence of Mando and Grogu sort of connecting with each other in the bridge of the Razor Razor. I keep wanting to say Razor Quest, Razor Crest and it's a really sweet and weird scene. We don't. We haven't seen. We've never seen the Mando go. Well, I mean, we've you know that's just not a sound that he's made up till now.
 
 [00:38:53] Norm:  
-Yeah, yeah. In the name of the episode, you get a sense that that is the theme of what the series will end up being. It's the tragedy, and the whole thing. I think eventually it will become. Feels like it has to be a tragedy. I mean, I don't get
+Yeah, yeah. In the name of the episode, you get a sense that that is the theme of what the series will end up being. It's the tragedy, and the whole thing. I think eventually it will become. Feels like it has to be a tragedy. I mean, I don't get—
 
 [00:39:06] Adam:  
-right because the child does not figure into the last.
+Right, because the child does not figure into the last.
 
 [00:39:10] Norm:  
 Exactly, there's there 30 years or wherever they are. Right, 25 years from where wherever the show is. We don't have.

@@ -704,7 +704,7 @@ Given bacterium will take over yeah that there it really is these are regional s
 I have heard of people ordering tap water to do this.
 
 [00:26:31] Adam:  
-Well, I'm sure a friend of Tested would be willing to send a couple of liters of water, Joey. I'm positive this is something that that doesn't require you to fly yourself all the way back to New York.
+Well, I'm sure a friend of Tested would be willing to send a couple of liters of water, Joey. I'm positive this is something that doesn't require you to fly yourself all the way back to New York.
 
 [00:26:40] Norm:  
 I know if you didn't pull it from the tap yourself.

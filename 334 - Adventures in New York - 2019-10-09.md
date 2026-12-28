@@ -1289,7 +1289,7 @@ I mean, when we started talking to you, and we're like, hey, we've done some 3D 
 He expanded my mind about what is possible.
 
 [00:36:20] Will:  
-He showed you what somebody who's really spent time and devoted. Effort to learning how to do it versus what Norm and I were doing.
+He showed you what somebody who's really spent time and devoted effort to learning how to do it versus what Norm and I were doing.
 
 [00:36:26] Adam:  
 Yeah,
