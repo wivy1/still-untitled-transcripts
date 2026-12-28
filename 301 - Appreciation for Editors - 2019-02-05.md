@@ -442,10 +442,10 @@ Yeah.
 [00:14:30] Will:  
 So I went to the very first one, and I immediately made a couple of friends in like the first three hours I was there, and then I hung out with those people the rest of the weekend, and it was great. It was a lovely time, but when I went back and saw all the people posting about that weekend and saw all the other interesting people that were there that I missed because I just hung out with like three people I was comfortable with immediately,
 
-[00:14:30] Adam:  
+[00:14:48] Adam:  
 Yeah,
 
-[00:14:30] Will:  
+[00:14:48] Will:  
 It's like, well, I've really boned this up, haven't I?
 
 [00:14:51] Norm:  

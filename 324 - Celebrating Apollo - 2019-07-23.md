@@ -1006,10 +1006,10 @@ Consider this podcast a tease for all the content. Everything we talk about, the
 [00:36:39] Adam:  
 Oh, I did learn one amazing thing.
 
-[00:36:39] Norm:  
+[00:36:41] Norm:  
 Oh,
 
-[00:36:39] Adam:  
+[00:36:42] Adam:  
 so I'm backstage when Neil Armstrong's son comes back to look at my spacesuit, and we're standing there talking about it. And he,
 
 [00:36:48] Will:  

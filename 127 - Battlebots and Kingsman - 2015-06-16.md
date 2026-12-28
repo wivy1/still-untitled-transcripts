@@ -355,10 +355,10 @@ Yeah.
 [00:12:53] Norm:  
 Yeah. So Mark actually brought. It's called Axis, and we did a video with him. Will be on the site in a few weeks, where it's a the Just the trophy stand itself, the mechanics are these five fingers that constantly spin.
 
-[00:12:53] Will:  
+[00:13:04] Will:  
 Yeah.
 
-[00:12:53] Norm:  
+[00:13:05] Norm:  
  And I can't even do it with my hand.
 
 [00:13:07] Adam:  

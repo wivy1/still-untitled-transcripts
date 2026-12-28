@@ -526,10 +526,10 @@ Lasers and routers.
 [00:15:17] Steph:  
 Laser cutter, yeah, laser. I mean, they have laser cutting, vinyl cutting, 3D printing. Oh, they also have on the floor below like a high, like it's a high quality music production studio.
 
-[00:15:17] Adam:  
+[00:15:31] Adam:  
 What?
 
-[00:15:17] Steph:  
+[00:15:31] Steph:  
 And so you can actually, I mean, they do workshops. You can you know you can use it for recording, you know, your own music, but also for like things like podcasts and things like that. So
 
 [00:15:42] Will:  

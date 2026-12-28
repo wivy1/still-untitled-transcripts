@@ -1094,7 +1094,7 @@ We talked about it on our podcast.
 He's a great voice actor. He, there's a video of him like just trying to eat just raw potatoes. Like he's just like I'm getting into character and stuff like that. He's like, ah, this is disgusting.
 
 [00:42:55] Adam:  
-Have you had? There must be all sorts of different fan interactions about this. People cosplaying, perhaps, or
+Have you had... There must be all sorts of different fan interactions about this. People cosplaying, perhaps, or
 
 [00:43:03] Andy Weir:  
 Nothing to that level.
