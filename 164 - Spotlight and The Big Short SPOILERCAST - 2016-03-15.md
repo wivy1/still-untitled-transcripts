@@ -80,7 +80,7 @@ great little theater. I think. [unclear: used / it used to], it’s now.
 Is it a twin? But they broke it back open.
 
 [00:01:06] Norm:  
-No, no. It used to be called just the Empire Theater. San Francisco has had. If you look at all the photos, okay, tons of like classic Balboa Theater, Roxie Theater, Empire, and then now a lot of them are you know owned by bigger companies. This one, I believe, is a oh my god, it's a small like chain theater chain.
+No, no. It used to be called just the Empire Theater. San Francisco has had, if you look at all the photos, okay, tons of like classic Balboa Theater, Roxie Theater, Empire, and then now a lot of them are you know owned by bigger companies. This one, I believe, is a oh my god, it's a small like chain theater chain.
 
 [00:01:25] Will:  
 It's not like Cinemark or something, is it?
