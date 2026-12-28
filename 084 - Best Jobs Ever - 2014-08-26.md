@@ -491,7 +491,7 @@ I totally am. Oh. That's a missed opportunity.
 So, yeah, so when you have a great job like that, do people like people must you must have known at the time you had an amazing job, or is that only in retrospect?
 
 [00:14:37] Adam:  
-I think it's really only in retrospect. I mean, I knew I worked with people that I liked. I knew I got to try different things, and I got to see examples. I mean, I was working with these young illustrators who'd be like, one of them got a village voice. One of them got their illustration in the village voice. Right. We all had a party about it, and it was like everyone was at the beginning of their careers.
+I think it's really only in retrospect. I mean, I knew I worked with people that I liked. I knew I got to try different things, and I got to see examples. I mean, I was working with these young illustrators who'd be like, one of them got their illustration in the village voice. Right. We all had a party about it, and it was like everyone was at the beginning of their careers.
 
 [00:14:58] Will:  
 And I mean, when you are 19 years old, or at least when I was 19 years old. I didn't have any sense of perspective.
