@@ -1004,10 +1004,10 @@ That’s why it’s hard to wrap your head around.
 That sounds great.
 
 [00:23:29] Norm:  
-And it's not. Yeah, it's not so much a paradox as it is, I guess, a
+And it's not. Yeah, it's not so much a paradox as it is, I guess,
 
 [00:23:33] Will:  
-Weird physical property or something.
+A weird physical property or something.
 
 [00:23:35] Norm:  
 Yeah. So

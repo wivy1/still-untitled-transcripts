@@ -668,7 +668,7 @@ a parasite. I've been dying to talk about this film because so Ben Acker, friend
 delightful human being.
 
 [00:19:32] Adam:  
-One of the things I love, we all know how fun it is to talk to screenwriters about film, right? To hear what someone who is immersed in the mechanics of it thinks about various things. And one of the things I love about Ben and the way he talks about it is, it's always about character for him. Character, character, character. He doesn't give a shit about plots if it's not about the characters and what they're what was actually happening because of the characters. And
+One of the things I love, we all know how fun it is to talk to screenwriters about film, right? To hear what someone who is immersed in the mechanics of it thinks about various things. And one of the things I love about Ben and the way he talks about it is, it's always about character for him. Character, character, character. He doesn't give a shit about plots if it's not about the characters and what was actually happening because of the characters. And
 
 [00:19:55] Will:  
 It took me 40 years to get to that spot, just for the record.

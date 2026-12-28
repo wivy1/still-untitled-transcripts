@@ -161,10 +161,10 @@ Why don't you explain what the
 So the ZOZOSUIT is? It's a company that's I think out of out of Hong Kong, maybe. And they, what they do is they send you what is essentially one of those like nylon lycra skin suits, but it has a bunch of fiducials on it, like like hundreds of fiducials.
 
 [00:05:05] Norm:  
-QR codes, QR
+QR codes.
 
 [00:05:06] Will:  
-Codes, yeah, right, right. So it's it's something that you put the suit on and you like fit it over your over your thumbs and over your ankles and all this so that they can exactly measure your precise dimensions
+QR codes, yeah, right, right. So it's it's something that you put the suit on and you like fit it over your over your thumbs and over your ankles and all this so that they can exactly measure your precise dimensions
 
 [00:05:06] Adam:  
 Theoretically,
