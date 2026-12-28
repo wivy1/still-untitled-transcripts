@@ -377,7 +377,7 @@ But you know who you are.
 So while you're doing the show, you're still doing YouTube stuff too.
 
 [00:11:58] Mark Rober:  
-Yeah, that's right. So my yeah, YouTube is still my first love, and I've pushed back on the TV thing like a lot. Because it's like you have people when you have a channel that does well on YouTube. You have TV producers who come out of the woodwork.
+Yeah, that's right. So my yeah, YouTube is still my first love, and I've pushed back on the TV thing like a lot because it's like you have people when you have a channel that does well on YouTube. You have TV producers who come out of the woodwork.
 
 [00:12:11] Adam:  
 Yeah,

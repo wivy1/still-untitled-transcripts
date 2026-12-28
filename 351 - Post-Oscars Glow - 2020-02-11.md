@@ -1124,7 +1124,7 @@ In four different processes.
 Mm-hmm.
 
 [00:29:56] Adam:  
-Yeah, so there are a lot of technological aspects like that. So it's fascinating to read. About the international camaraderie between the enthusiasts of this field, from France to England, to the United States, and how quickly everyone took what the Wright brothers did and ran with it..
+Yeah, so there are a lot of technological aspects like that. So it's fascinating to read about the international camaraderie between the enthusiasts of this field, from France to England, to the United States, and how quickly everyone took what the Wright brothers did and ran with it..
 
 [00:30:10] Will:  
 Were they writing letters? Like, obviously, they didn't have like Yahoo groups or something.

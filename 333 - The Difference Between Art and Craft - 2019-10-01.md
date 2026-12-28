@@ -284,7 +284,7 @@ Parallel universe. And it was a wonderful day. Was that was really really fun? T
 Well, one of the neat things about the Twitch cosplay community is that a lot of people will show the in progress work. Like they check in and they do like if you're doing this if you have three hours of sewing to do, fire up the stream and do the sewing and answer questions and talk to people as you're building your costumes, and it's amazing.
 
 [00:11:44] Adam:  
-And I I really that interests me in doing that here. Like that is actually we did the live build at the Smithsonian in July, and I really found that differently than a cut video. When people are genuinely there watching the process unfold, they're seeing something they don't normally get to see, and I really I like that kind of access.
+And I I really that interests me in doing that here. Like that is actually we did the live build at the Smithsonian in July, and I really found that differently than a cut video when people are genuinely there watching the process unfold, they're seeing something they don't normally get to see, and I really I like that kind of access.
 
 [00:12:06] Will:  
 It would be really easy to put together a cart that you have a couple of cameras on some booms,
@@ -866,7 +866,7 @@ They had to go to press,
 Yeah,
 
 [00:29:44] Norm:  
-Right. But they're also then making of books that are done released after. The film and for Solo, the visual effects supervisor guy, ILM Rob Bredow, B-R-E-D-O-W, I don't know how to pronounce it. I don't know if you work with him at all.
+Right. But they're also then making of books that are done released after the film and for Solo, the visual effects supervisor guy, ILM Rob Bredow, B-R-E-D-O-W, I don't know how to pronounce it. I don't know if you work with him at all.
 
 [00:29:56] Adam:  
 I don't think so.

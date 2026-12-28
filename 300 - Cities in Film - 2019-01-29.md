@@ -455,7 +455,7 @@ Yeah so they that will be pulled to attract lightning if there's a storm. They k
 The amount of technical wizardry involved in any Cirque du Soleil show is mind blowing, let alone a touring one.
 
 [00:15:04] Norm:  
-Well, I think that's the thing that surprised me the most because I really only. Knew about the show from, and most people in America probably know about the show from it's the residencies in Vegas,
+Well, I think that's the thing that surprised me the most because I really only knew about the show from, and most people in America probably know about the show from it's the residencies in Vegas,
 
 [00:15:13] Adam:  
 Yeah,

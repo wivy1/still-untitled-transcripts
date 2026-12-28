@@ -350,7 +350,7 @@ So. That's the whole reason Japanese swords are done that way. It is; it's basic
 And yeah, what does that mean, Aragorn's hero sword? Oh, well, that's the one that was carried on film,
 
 [00:09:30] Adam:  
-right? And then so I pick it up, and the balance is amazing, and I go, the handle, the leather, and the handle is black. I thought it was green, and he said that's very funny that you say that. It was green, and it started its life as green, and we couldn't figure it out, and then we realized, of course, it's black now because. Of orc blood, right?
+right? And then so I pick it up, and the balance is amazing, and I go, the handle, the leather, and the handle is black. I thought it was green, and he said that's very funny that you say that. It was green, and it started its life as green, and we couldn't figure it out, and then we realized, of course, it's black now because of orc blood, right?
 
 [00:09:30] Will:  
 Wow!

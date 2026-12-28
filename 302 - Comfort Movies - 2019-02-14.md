@@ -392,7 +392,7 @@ All right, that whole humor is weirdly lost on me. I feel like I'm just too old 
 Maybe
 
 [00:11:49] Adam:  
-I. But all that being said, speaking of coincidences, getting your hero out of trouble, there is no bigger violator of this than the Girl with the Dragon Tattoo book series. And the subsequent movie series.
+I. But all that being said, speaking of coincidences, getting your hero out of trouble, there is no bigger violator of this than the Girl with the Dragon Tattoo book series and the subsequent movie series.
 
 [00:12:03] Will:  
 I've never read or I've never engaged with any of that.

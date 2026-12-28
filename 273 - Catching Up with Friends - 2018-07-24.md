@@ -392,7 +392,7 @@ There you go. It's a deep cut.
 It's a real deep cut,
 
 [00:10:08] Norm:  
-And I really the thing I hope. That we get out of this is that more people now will be aware of that suit, and so when they go to the Smithsonian, they can see it and appreciate that being the very first.
+And I really the thing I hope that we get out of this is that more people now will be aware of that suit, and so when they go to the Smithsonian, they can see it and appreciate that being the very first.
 
 [00:10:18] Simone:  
 At the Smithsonian?

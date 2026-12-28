@@ -473,7 +473,7 @@ It was intense. Like there was a lot of tension there. It was fun. It was fun wa
 Right?
 
 [00:19:56] Will:  
-Yeah, because like well, and you and Joey working together too. At this point, is really fascinating because like you know when you should do an aside to the camera and show something, so Joey's going to have the bit to connect the thing, and Joey knows. He needs the bit and what pieces to get to make that work.
+Yeah, because like well, and you and Joey working together too at this point, is really fascinating because like you know when you should do an aside to the camera and show something, so Joey's going to have the bit to connect the thing, and Joey knows he needs the bit and what pieces to get to make that work.
 
 [00:20:09] Adam:  
 Yeah,
@@ -950,7 +950,7 @@ He did a 36 inch model of the space station in I think six weeks.
 Yeah,
 
 [00:34:45] Adam:  
-and it's mind blowing. And I'll tell you a little bit of behind the scenes action is that of course because a lot of the hard parts, the actual shells, are self similar. He made a section and cast it only to have his resin fail. So he then scratch built all that he needed out of styrene. So he built the entire thing effectively twice in six weeks. I don't know many other people that could have done it. It did tax him, as you know. We were corresponding during the whole thing, but the model itself is. Gorgeous! It's lit. You can actually see the Pan Am jet coming into the lit. You know the poster. You get to see it there.
+and it's mind blowing. And I'll tell you a little bit of behind the scenes action is that of course because a lot of the hard parts, the actual shells, are self similar. He made a section and cast it only to have his resin fail. So he then scratch built all that he needed out of styrene. So he built the entire thing effectively twice in six weeks. I don't know many other people that could have done it. It did tax him, as you know. We were corresponding during the whole thing, but the model itself is gorgeous! It's lit. You can actually see the Pan Am jet coming into the lit. You know the poster. You get to see it there.
 
 [00:35:22] Norm:  
 I mean, one of my favorite things. We got a little preview of it. The things that really from my childhood from the NASA Ames collection were these commissions of what would be like for humans to live on like ring worlds and space stations.

@@ -659,7 +659,7 @@ I think I always knew that that was a painting.
 I think I just wanted to appreciate like in the '80s those kind of that key art.
 
 [00:32:46] Kayte:  
-Whereas you told me the reverse. On the cover of NBA Jam for Sega Genesis.
+Whereas you told me the reverse on the cover of NBA Jam for Sega Genesis.
 
 [00:32:52] Norm:  
 Oh yes,

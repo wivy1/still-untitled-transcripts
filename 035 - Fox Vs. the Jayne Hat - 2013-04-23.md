@@ -383,7 +383,7 @@ On one sense, yes, a copyright isn't a copyright unless you demonstrate that you
 Right,
 
 [00:09:46] Adam:  
-That is one thing, but I think that's only a small part. Of why they're coming after the Jayne hats. I think that for them, there's also this construct within large corporations, which is we control our brand, and the moment somebody does something unauthorized with it, we need to shut that down because brand control is paramount,
+That is one thing, but I think that's only a small part of why they're coming after the Jayne hats. I think that for them, there's also this construct within large corporations, which is we control our brand, and the moment somebody does something unauthorized with it, we need to shut that down because brand control is paramount,
 
 [00:10:11] Norm:  
 Regardless of whether it's good for the brand or not.

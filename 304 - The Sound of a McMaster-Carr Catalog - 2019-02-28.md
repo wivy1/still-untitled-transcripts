@@ -161,7 +161,7 @@ No one else can complain about people not recognizing Clark Kent as Superman bec
 Exactly
 
 [00:05:52] Norm:  
-He's super nerdy." That show, I'm really the first two seasons. I felt like I had a natural like. Arc to it, and with all its twists and turns, third season to me felt like they were exploring a little bit the weirdness, a little bit, and there wasn't like every the plot changed, the direction of the show felt like it changed every two episodes.
+He's super nerdy." That show, I'm really the first two seasons. I felt like I had a natural like arc to it, and with all its twists and turns, third season to me felt like they were exploring a little bit the weirdness, a little bit, and there wasn't like every the plot changed, the direction of the show felt like it changed every two episodes.
 
 [00:06:14] Adam:  
 The whole pace changes. Yeah, and I really appreciate that. I imagine, I mean, I know I know some of the performers on the show. I'm a big fan of several of the writers in the writers' room. I imagine that that also keeps it interesting for them.

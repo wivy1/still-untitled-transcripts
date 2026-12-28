@@ -146,7 +146,7 @@ Yes, but today, many directors have not got that depth of understanding of physi
 Right.
 
 [00:06:53] Richard Taylor:  
-because they've grown up in recent years as a young filmmaker. Primarily, if not exclusively, working in digital effects, they can. In many cases, they're doing them themselves on their own computer, or they've put together a team of university graduates or friends that have helped them make their first short film and then their first feature film. So, with some directors, it's a process of inspiring them to think about physical effects. And what's lovely today, though, is that we're getting some directors, and " I Am Mother" is a very good example of a movie by an amazing director that came to us only focused on trying to do it with a physical suit.
+because they've grown up in recent years as a young filmmaker, primarily, if not exclusively, working in digital effects, they can. In many cases, they're doing them themselves on their own computer, or they've put together a team of university graduates or friends that have helped them make their first short film and then their first feature film. So, with some directors, it's a process of inspiring them to think about physical effects. And what's lovely today, though, is that we're getting some directors, and " I Am Mother" is a very good example of a movie by an amazing director that came to us only focused on trying to do it with a physical suit.
 
 [00:07:38] Adam:  
 And this is a film about a robot that's raising a child on a space station or on a
@@ -473,7 +473,7 @@ I know it's totally true. It's also the universal symbol for money, right? But o
 Yeah, value. For maybe it is that.
 
 [00:36:49] Adam:  
-I always like the fact that that was the direction Steven Spielberg gave to Alfred Molina. As Harrison Ford was about to tip the bag for the idol, and he goes, " Oh, like this," and you see in the behind-the-scenes material that Spielberg comes up with this in that moment and goes, " You know what? Put your fingers up and do this," and it's the gesture of value.
+I always like the fact that that was the direction Steven Spielberg gave to Alfred Molina as Harrison Ford was about to tip the bag for the idol, and he goes, " Oh, like this," and you see in the behind-the-scenes material that Spielberg comes up with this in that moment and goes, " You know what? Put your fingers up and do this," and it's the gesture of value.
 
 [00:37:08] Richard Taylor:  
 Yeah. Yeah. Maybe it's finding the value of the idea.

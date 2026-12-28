@@ -671,7 +671,7 @@ Damon Lindelof.
 This is, and when we finish this podcast, I'm going home to watch Watchmen.
 
 [00:22:45] Will:  
-I've watched Watchmen. I think two times, maybe two and a half. At this point, yeah,
+I've watched Watchmen. I think two times, maybe two and a half at this point, yeah,
 
 [00:22:49] Norm:  
 Really. First episode came out this past weekend, or by the time you're listening to this, the second episode will be out already.
@@ -833,7 +833,7 @@ Do we want to get it?
 No, I tweeted about it. You know. Old man yells at cloud.
 
 [00:28:16] Will:  
-There was a really good vulture article about it. Is what I was gonna plug.
+There was a really good vulture article about it is what I was gonna plug.
 
 [00:28:18] Adam:  
 Oh yeah, tell me what did vulture what was vulture take on this? So just to be clear for podcast listeners, Francis Ford Coppola said last week that he found the Marvel films not just bad, he found them despicable.

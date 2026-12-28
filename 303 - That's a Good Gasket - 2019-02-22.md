@@ -656,7 +656,7 @@ I wonder. Part of the reason I think I enjoyed it so much is that it just showed
 Right, right, right.
 
 [00:19:36] Kishore:  
-And then I just went into it, and then I'm hooked. 20 Minutes in, and it's that sort of Netflix model pushing stuff out. Where I just have none of this pre hype knowledge, anything else.
+And then I just went into it, and then I'm hooked. 20 Minutes in, and it's that sort of Netflix model pushing stuff out where I just have none of this pre hype knowledge, anything else.
 
 [00:19:48] Adam:  
 I love this show. It makes me so excited about science fiction and narrative. And I love how, like I was saying to this last week on the podcast, the rules are weird and inscrutable, but they feel consistent.

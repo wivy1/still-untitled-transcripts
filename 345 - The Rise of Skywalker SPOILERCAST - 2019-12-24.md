@@ -398,7 +398,7 @@ But every one of us has our own experience of it. So how do you?
 But you want some sort of closure. You want to put a tidy bow on it. And you know
 
 [00:08:57] Norm:  
-The movie review line that I hate so much now is. It's not for everyone. Like, what movie is for everyone?
+The movie review line that I hate so much now is: It's not for everyone. Like, what movie is for everyone?
 
 [00:09:04] Will:  
 It's a mixed bag.

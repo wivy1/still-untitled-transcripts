@@ -338,7 +338,7 @@ Yeah,
 Okay.
 
 [00:07:03] Adam:  
-And it is, yeah, it's a retelling of how the film got made. Often talking to the producers, talking to people that worked on the film. Here is who you are never talking to: any of the people who are in the film,
+And it is, yeah, it's a retelling of how the film got made, often talking to the producers, talking to people that worked on the film. Here is who you are never talking to: any of the people who are in the film,
 
 [00:07:14] Norm:  
 Really?
@@ -1190,7 +1190,7 @@ I haven't been this excited about a TV show, and this kind of not even excited, 
 Crackles along, yeah,
 
 [00:28:09] Norm:  
-And that's why I think this show does. That's what I think HBO does. Better than some of the other networks. They don't waste any minutes. I mean, any seconds writing.
+And that's why I think this show does. That's what I think HBO does better than some of the other networks. They don't waste any minutes. I mean, any seconds writing.
 
 [00:28:16] Adam:  
 Right, you don't feel like you're watching a bottle episode.

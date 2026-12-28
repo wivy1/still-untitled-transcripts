@@ -1544,7 +1544,7 @@ Now, let's also point out to me the logic of the world speaks to Deckard being a
 I think you're probably right. I just hope that we don't end up with replicants versus humans as an enormous war.
 
 [00:44:24] Norm:  
-I like the I like it being like Will said. That it's the replicant and a human coming together that makes a child because that also makes Rachel's death in child not just childbirth but she died because her time was up but the timing was perfect for her to have a child before she expired.
+I like the I like it being, like Will said, that it's the replicant and a human coming together that makes a child because that also makes Rachel's death in child not just childbirth but she died because her time was up but the timing was perfect for her to have a child before she expired.
 
 [00:44:40] Adam:  
 I think that it's about the fact that there's some aspect of yes he was programmed to like Rachel and she to like him and that that the love between them was the linchpin that allowed conception.

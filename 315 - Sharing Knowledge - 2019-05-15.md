@@ -38,7 +38,7 @@ Is that what you do?
 Yes.
 
 [00:00:53] Adam:  
-Someone paid me the high compliment right after my audiobook came out. Of saying, I'm enjoying this so much, I've slowed you down to one.
+Someone paid me the high compliment, right after my audiobook came out, of saying, I'm enjoying this so much, I've slowed you down to one.
 
 [00:00:53] Norm:  
 Wow,
@@ -800,7 +800,7 @@ Well, and that mix between the old and the new,
 Right.
 
 [00:33:52] Adam:  
-Because Richard is Richard Taylor who runs Weta Workshop is Always looking for brand new technologies at the very cutting edge. Working with 3D printing companies, using their prototypes for stuff that might be useful to him to see what they can do, and yet they're also doing some of the oldest techniques for making there is. I had one laugh when they were saying, when the Hobbit was shot in 4K, and when movies are shot in 4K, it puts an extra burden on the makeup artists and the prop makers because there is so much more detail extant on the screen. Weta didn't have to make much of a pivot because they were already layering in all of that storytelling into every object they made. That was just built right into the ethos of the place.
+Because Richard is Richard Taylor who runs Weta Workshop is Always looking for brand new technologies at the very cutting edge, working with 3D printing companies, using their prototypes for stuff that might be useful to him to see what they can do, and yet they're also doing some of the oldest techniques for making there is. I had one laugh when they were saying, when the Hobbit was shot in 4K, and when movies are shot in 4K, it puts an extra burden on the makeup artists and the prop makers because there is so much more detail extant on the screen. Weta didn't have to make much of a pivot because they were already layering in all of that storytelling into every object they made. That was just built right into the ethos of the place.
 
 [00:34:33] Kevin:  
 Well, look forward to the

@@ -386,7 +386,7 @@ Oh, good.
 I've been meaning to mention this because it really is stunning instruction on a step by step basis about how to make certain kinds of molds, how to cast in them, and if you really follow those directions carefully, you're using great materials and they will not steer you wrong.
 
 [00:14:52] Will:  
-I mean, is there a rule of thumb about where you need to start looking for information before? Is it anytime you're dealing with like an epoxy situation where you have two chemicals that come together and something happens, or is it just you know consult? Is there there's a there's books I know. That you get like at the paint store that tell you what to use where and when and where you - when you need a respirator and all that kind of stuff. But this is something I never, I've never done, so I don’t really know about it.
+I mean, is there a rule of thumb about where you need to start looking for information before? Is it anytime you're dealing with like an epoxy situation where you have two chemicals that come together and something happens, or is it just you know consult? Is there there's a there's books I know that you get like at the paint store that tell you what to use where and when and where you - when you need a respirator and all that kind of stuff. But this is something I never, I've never done, so I don’t really know about it.
 
 [00:15:13] Adam:  
 Yeah in general, if you're just doing your hobby stuff, the your basic precautions of a standard NIOSH filter and rubber gloves are going to suffice for pretty much everything you really need to do.

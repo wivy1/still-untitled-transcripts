@@ -713,7 +713,7 @@ and watched six seasons essentially. But what was really fun is that now I have 
 they're all so yeah,
 
 [00:35:59] Norm:  
-And where the actors haven't really locked into their portrayals of the characters, like Toby, he, their essences of Toby there and mannerisms. That become his character,
+And where the actors haven't really locked into their portrayals of the characters, like Toby, he, their essences of Toby there and mannerisms that become his character,
 
 [00:36:11] Adam:  
 Yeah.

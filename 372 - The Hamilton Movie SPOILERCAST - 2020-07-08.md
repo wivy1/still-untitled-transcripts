@@ -608,7 +608,7 @@ Oh, really? We paused. We actually paused and took a day because it was so late.
 It is hour and 40 minutes. We looked the timestamp, the tips. So for people, if you haven't seen it, right, I do think it's worth listening to the sound the score first as a way, and that's a personal choice if you hadn't listened to it, right?
 
 [00:30:19] Adam:  
-Well, we've always been advocates of knowing the libretto because it's super dense. And we're here to say, knowing it better makes the show better. You don't have to play so much pickup. Getting to understand what they're saying,
+Well, we've always been advocates of knowing the libretto because it's super dense. And we're here to say, knowing it better makes the show better. You don't have to play so much pickup getting to understand what they're saying,
 
 [00:30:32] Norm:  
 And that's not to say you need to obsess over and memorize it. Just even like once or twice, so you know the general beat, so you can kind of then form in your own head how you think the performance will take, and then to see that contrast. And it's gonna, it's always better. That's the thing.

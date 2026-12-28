@@ -620,7 +620,7 @@ Oh, wow.
 And then produce it, and those are so much better. The ones I don't like is when they have people. They try to structure and they build these piecemeal people who almost like aren't even the same room together.
 
 [00:32:53] Will:  
-I hate it when they're not watching at the same time. When they're just like dropping anecdotes in on top of the movie.
+I hate it when they're not watching at the same time, when they're just like dropping anecdotes in on top of the movie.
 
 [00:32:58] Adam:  
 It's not you don't want pop up videos. You want to feel what the Russo brothers feel when they're like, oh, this shot. We had to do it seven times. And they're mad about it.

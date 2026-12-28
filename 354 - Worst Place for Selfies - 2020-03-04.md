@@ -977,7 +977,7 @@ Oh, okay. She's that. Okay.
 Wait, that guy is with the other guy.
 
 [00:26:11] Will:  
-Well, so the thing about it, and I understand why people don't like this, but the thing about it that's interesting is that it's just basically a character study, and it's going through. The regrets of an old man, right? Like the things that he.
+Well, so the thing about it, and I understand why people don't like this, but the thing about it that's interesting is that it's just basically a character study, and it's going through the regrets of an old man, right? Like the things that he.
 
 [00:26:22] Norm:  
 I can relate.
@@ -1415,7 +1415,7 @@ They did the same thing in The Social Network because their Harvard quad was the
 What a good prop! Right? What a good
 
 [00:34:11] Adam:  
-No. I know. I know that would be like the total weird deep. Cut of like, why are you wearing?
+No. I know. I know that would be like the total weird deep cut of like, why are you wearing?
 
 [00:34:16] Norm:  
 And the actors get to see themselves as they see themselves in the mirror, which works out for vanity.

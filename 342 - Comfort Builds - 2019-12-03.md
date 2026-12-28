@@ -104,7 +104,7 @@ Just blacked out.
 However, every year we wrap it up. It goes into a canvas bag. It goes into storage. It comes out every year. It's just it's so simple to set up. I totally agree with the fake tree.
 
 [00:01:56] Jen Schachter:  
-Now, I'm assuming if the lights are already on there, it's not the kind that you. Put in branch by branch, and they're all lettered branches.
+Now, I'm assuming if the lights are already on there, it's not the kind that you put in branch by branch, and they're all lettered branches.
 
 [00:02:03] Norm:  
 No, no, no. I think that the modern fake tree.
@@ -398,7 +398,7 @@ There’s there’s a lot of really cool throwbacks in there.
 Yeah, Mandalorian. Yeah, continuing on that.
 
 [00:12:45] Adam:  
-Yeah, I love the last episode. Was basically Magnificent Seven, or at least like the major plot points of
+Yeah, I love the last episode was basically Magnificent Seven, or at least like the major plot points of
 
 [00:12:51] Norm:  
 Right. And there was this online kind of discussion, I'll call it that, about its influences, and people are saying it's a western. No, it's not a western. It's a samurai film.
@@ -920,7 +920,7 @@ It's fantastic.
 Revelation.
 
 [00:30:14] Adam:  
-It really is, and the degree to which if you were going to get one rapid prototyping tool for a home maker shop, honestly, I think it's Cowboy Crunchy was showing us Cowbutt Crunchy cosplayers were showing us that they were using the Cricut cutter on one millimeter sticky foam in layers to do a gold brocade that was like phenomenal. Basically, it's the one. If you can only afford a couple hundred bucks for a maker tool, this is the one to get. And we had been using it. On a fair bit of projects, and I said before I left, " Hey, we should have a rolling stand for this thing. You see how I like to make rolling stands? Go ahead and make something like that." That's all I said, and you went and took me to rolling stand school because this is the best rolling stand in the shop.
+It really is, and the degree to which if you were going to get one rapid prototyping tool for a home maker shop, honestly, I think it's Cowboy Crunchy was showing us Cowbutt Crunchy cosplayers were showing us that they were using the Cricut cutter on one millimeter sticky foam in layers to do a gold brocade that was like phenomenal. Basically, it's the one. If you can only afford a couple hundred bucks for a maker tool, this is the one to get. And we had been using it on a fair bit of projects, and I said before I left, " Hey, we should have a rolling stand for this thing. You see how I like to make rolling stands? Go ahead and make something like that." That's all I said, and you went and took me to rolling stand school because this is the best rolling stand in the shop.
 
 [00:31:03] Jen Schachter:  
 Oh, thanks.
@@ -1037,7 +1037,7 @@ In a series. So I'd want a big Cyrillic. No. My first question is: Do Russians a
 It still has some story to tell. It doesn’t need to have specific meaning. It just needs to evoke all the sensibilities of a brand or of.
 
 [00:37:28] Adam:  
-I could grab some random Cyrillic letters, and that would work for most people. But I want this. I want this to have a specific effect on anybody that looks on it. That it tells a story. So if a Russian person looked at it, they'd be like, " Oh, that's interesting." Now, I don't want the marking to be so accurate that I might run into trouble with the Russian mob in San Francisco. I don't even know if there is a Russian mob in San Francisco, but I'm assuming there is. I don't want to run into trouble with anybody.
+I could grab some random Cyrillic letters, and that would work for most people. But I want this. I want this to have a specific effect on anybody that looks on it that it tells a story. So if a Russian person looked at it, they'd be like, " Oh, that's interesting." Now, I don't want the marking to be so accurate that I might run into trouble with the Russian mob in San Francisco. I don't even know if there is a Russian mob in San Francisco, but I'm assuming there is. I don't want to run into trouble with anybody.
 
 [00:37:51] Norm:  
 Big trouble in China.

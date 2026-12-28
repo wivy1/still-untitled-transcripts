@@ -443,7 +443,7 @@ Same thing, same feeling.
 Totally right.
 
 [00:11:15] Will:  
-I why did nobody tell me that West Wing is good? That's what I wanted. to know.
+I why did nobody tell me that West Wing is good? That's what I wanted to know.
 
 [00:11:20] Adam:  
 Well, everybody, everybody

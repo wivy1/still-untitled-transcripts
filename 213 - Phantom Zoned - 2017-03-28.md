@@ -380,7 +380,7 @@ I see people carrying iPads around with you know, the little yeah, I like it was
 Yeah,
 
 [00:21:51] Norm:  
-And I love the analogy they had in the film where they realize. That the Chinese were using Mahjong as their analog to understand the language,
+And I love the analogy they had in the film where they realize that the Chinese were using Mahjong as their analog to understand the language,
 
 [00:22:03] Will:  
 Just like in the current geopolitical scene, like that that the way that story was framed as there is what 12 of these all around the world, and different people are approaching them in different ways was really like it had a different impact on me now than it would have when it came out last year if I'd seen it then. I think

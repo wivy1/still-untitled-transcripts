@@ -227,7 +227,7 @@ Yep. But and it was fascinating that the shows that I had that I always have the
 They're doing their bits.
 
 [00:06:56] Adam:  
-The worst ones are the ones in which you are pre-recorded and the person asking you questions. Will not be on tape
+The worst ones are the ones in which you are pre-recorded and the person asking you questions will not be on tape
 
 [00:07:04] Norm:  
 Oh, with you?
@@ -695,7 +695,7 @@ which actually terrific, terrific freaking podcast. Usually politics. Ezra Klein
 The chapters that Chris Hadfield answered, where he asked Chris Hadfield questions in that book, are exceptional.
 
 [00:18:50] Adam:  
-Well, that was the best part of the interview. Is his going through like he said he called Chris Hadfield with the goal to get Chris Hadfield to hang up on him by asking him ever more absurd aviation questions, and so he opened with, " If you had to land a plane and there's no roads and there's no parking lots and no flat land around you, is there a crop that is better than others?" And not only did he take this. Question seriously, but Chris had actual protocols in his head about which crops are better to land in at which times of year. Like corn is good, but only until May, right? Like, and it got it went nuts from there. Like, there was no question too absurd for Chris not to have considered it already as part of surviving in the air. Like
+Well, that was the best part of the interview is his going through like he said he called Chris Hadfield with the goal to get Chris Hadfield to hang up on him by asking him ever more absurd aviation questions, and so he opened with, " If you had to land a plane and there's no roads and there's no parking lots and no flat land around you, is there a crop that is better than others?" And not only did he take this. Question seriously, but Chris had actual protocols in his head about which crops are better to land in at which times of year. Like corn is good, but only until May, right? Like, and it got it went nuts from there. Like, there was no question too absurd for Chris not to have considered it already as part of surviving in the air. Like
 
 [00:19:34] Will:  
 The moments that we had with Chris, like at the green room at Comic Con and stuff like that, we had like an hour, and I was just grilling him. I was like, " Am I asking too many questions?" It's like I don't care how many times I'm going to get to talk to him. It's he's it's it captures that. Randall did a really amazing job of capturing that kind of access.

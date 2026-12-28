@@ -311,7 +311,7 @@ So okay, so just to give people an idea, so okay, there is two things everybody 
 It takes a huge amount of consciousness and institutional knowledge to do it right. I think.
 
 [00:09:57] Will:  
-However, if you want to do something like this in your community, they started ORD Camp 12 years ago. I think Fitz said 75 people attended the first one. So you know you get to get 75 people, you get 10 friends and tell them to invite two people, three people each, and then you add some more people and like starting with 50 or 75 people is eminently doable. For I bet a lot of people who listen to us, it is a profoundly profoundly recharging and moving experience for me. That's why I keep going back every year because I learn new things and it fills my brain and my heart up almost to bursting. I mean over a 48 hour period.
+However, if you want to do something like this in your community, they started ORD Camp 12 years ago. I think Fitz said 75 people attended the first one. So you know you get to get 75 people, you get 10 friends and tell them to invite two people, three people each, and then you add some more people and like starting with 50 or 75 people is eminently doable for I bet a lot of people who listen to us, it is a profoundly profoundly recharging and moving experience for me. That's why I keep going back every year because I learn new things and it fills my brain and my heart up almost to bursting. I mean over a 48 hour period.
 
 [00:10:33] Adam:  
 On the first day, I started watching people juggle, and that's when I met Taylor, whose YouTube channel

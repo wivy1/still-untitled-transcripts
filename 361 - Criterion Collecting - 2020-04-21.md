@@ -245,7 +245,7 @@ Is it video settings? Can you?
 I'm looking at video settings. Touch up my appearance.
 
 [00:16:06] Norm:  
-I think that's Skype only, Adam. My depth of field looks nice. Because I'm using the office camera.
+I think that's Skype only, Adam. My depth of field looks nice because I'm using the office camera.
 
 [00:16:13] Adam:  
 Oh wow! It's not an effect.

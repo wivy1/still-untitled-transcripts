@@ -443,7 +443,7 @@ I realized it was too close to the bench, so I bought a. I have a watchmaker's, 
 Sweet vision spot.
 
 [00:21:39] Adam:  
-Yeah, and everything guided towards that. And no matter how many times, no matter how much time I spend while working. Thinking about the process and what could make it more efficient, I keep asking new questions that yield brand new answers about stuff. You know,
+Yeah, and everything guided towards that. And no matter how many times, no matter how much time I spend while working thinking about the process and what could make it more efficient, I keep asking new questions that yield brand new answers about stuff. You know,
 
 [00:21:54] Norm:  
 And the way the stands work, like when you talk about, I think it was the drill press. It's a it's an arch, right, that you have on the bottom, and yet next to it you have another tool. I think it's a die filer, and it's like angled. And just the feet, I mean, and the way they interlock, it just looks very very satisfying. It looks hefty and it looks sturdy, and it's like you building a box except the stand that's

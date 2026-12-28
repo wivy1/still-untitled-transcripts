@@ -809,7 +809,7 @@ I, we're not at a point in real life where if that was happening, if the moon bl
 We talked about it a little bit. I don't know if you listened to the podcast, but did you feel like I really left the end of part one thinking that the effort to build the ark, the cloud ark, was a panacea to keep the people on the ground [unclear: um,/-] from revolting from to keep chaos at bay as long as possible.
 
 [00:22:22] Adam:  
-To give people something to do and to something to focus. on.
+To give people something to do and to something to focus on.
 
 [00:22:24] Will:  
 You have to have hope,

@@ -263,7 +263,7 @@ Oh boy! I will say, I know you haven't seen Knives Out yet.
 No, I have not.
 
 [00:05:39] Norm:  
-So this is not necessarily a spoiler, but it is another reason to see it. Is that Frank Oz has a part in it?
+So this is not necessarily a spoiler, but it is another reason to see it is that Frank Oz has a part in it?
 
 [00:05:48] Adam:  
 What?
@@ -818,7 +818,7 @@ Yeah
 Regina King's character.
 
 [00:22:06] Adam:  
-No, like I said, I'm agnostic on that front. But if Damon and the whole team and Regina King wanted to make another series, holy hell, I would want them to make that series. And I think people should. Pull up trucks full of money and let them do what they want to do.
+No, like I said, I'm agnostic on that front. But if Damon and the whole team and Regina King wanted to make another series, holy hell, I would want them to make that series. And I think people should pull up trucks full of money and let them do what they want to do.
 
 [00:22:20] Will:  
 I think that's the right answer, probably. Okay, spoiler time. I'm not going to no more false starts.

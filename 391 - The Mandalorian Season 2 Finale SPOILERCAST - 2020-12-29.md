@@ -32,7 +32,7 @@ So many of you out there have been pinging us about our thoughts and, of course,
 The Marvelization.
 
 [00:00:39] Norm:  
-Yes, the MCU-ing of the Star Wars universe. We're talking about all of that and more today, and this should be about a week and a half after the season closed. So spoilers within, but we think it's fair. There's been enough time to talk about it, and certainly as we're recording this it's only been a couple of days for us. So new announcements may be happening. So forgive us if we. Omit anything that gets announced in the meantime because news is coming fast and heavy. But first, a recap. I guess we should do of not only this episode but the season. As we start the episode, it's chapter 16 called " The Rescue,"
+Yes, the MCU-ing of the Star Wars universe. We're talking about all of that and more today, and this should be about a week and a half after the season closed. So spoilers within, but we think it's fair. There's been enough time to talk about it, and certainly as we're recording this it's only been a couple of days for us. So new announcements may be happening. So forgive us if we omit anything that gets announced in the meantime because news is coming fast and heavy. But first, a recap. I guess we should do of not only this episode but the season. As we start the episode, it's chapter 16 called " The Rescue,"
 
 [00:01:15] Adam:  
 which is which I'm so happy for that name. Just like screw anything subtle, just bang the rescue.

@@ -746,7 +746,7 @@ And it was like
 Yeah, constantly.
 
 [00:23:00] Norm:  
-The archetype of the television courtroom drama and procedural. And this is not that; it's very much a Boardwalk Empire-esque miniseries. It's almost like Boardwalk Empire. True detective crossover. It's Matthew Rhys playing Perry Mason.
+The archetype of the television courtroom drama and procedural. And this is not that; it's very much a Boardwalk Empire-esque miniseries. It's almost like Boardwalk Empire True detective crossover. It's Matthew Rhys playing Perry Mason.
 
 [00:23:18] Will:  
 I was gonna say it’s

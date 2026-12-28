@@ -95,7 +95,7 @@ Great half hour. Yeah.
 So, Joey, when did you find out about it, and how did you guys watch it?
 
 [00:04:51] Joey:  
-It was right before our Nashville trip. I think I was. Talking to Norm a little bit about it because I'm like I was trying to figure it out myself. We watched like two episodes, and I don't think the show like totally hooks you in the first two. At least for us we watched it, we're like
+It was right before our Nashville trip. I think I was talking to Norm a little bit about it because I'm like I was trying to figure it out myself. We watched like two episodes, and I don't think the show like totally hooks you in the first two. At least for us we watched it, we're like
 
 [00:05:05] Adam:  
 I totally agree.
@@ -416,7 +416,7 @@ What did you guys think of? I'm blanking on his name. Jamie, Jamie's the hot, th
 Yeah, Jamie Tartt.
 
 [00:33:14] Joey:  
-I mean, I thought talking about like subverting expectations. Like by the moment we actually see something happen with him and Ted. He's gone from the show, essentially. Yeah. I thought that was an interesting choice. That ultimately, by the end, after digesting everything, left me more fulfilled. I think, and seeing his effect on Jamie. Even though he beat the team that we were supposed to be rooting for.
+I mean, I thought talking about like subverting expectations. Like by the moment we actually see something happen with him and Ted. He's gone from the show, essentially. Yeah. I thought that was an interesting choice that ultimately, by the end, after digesting everything, left me more fulfilled. I think, and seeing his effect on Jamie. Even though he beat the team that we were supposed to be rooting for.
 
 [00:33:39] Adam:  
 Yeah, and not only beat them, but beat them by enough points that they're relegated, right? Like it's a really crushing defeat.
@@ -473,7 +473,7 @@ Or different sport. All of a sudden, next year.
 Yeah, or two seasons with soccer, and then he's doing cricket or bowling or crokinole or whatever.
 
 [00:37:08] Norm:  
-Yeah, soccer football fans apparently. Love the show as well.
+Yeah, soccer football fans apparently love the show as well.
 
 [00:37:13] Adam:  
 Do they? Oh, I'm so glad to hear that.

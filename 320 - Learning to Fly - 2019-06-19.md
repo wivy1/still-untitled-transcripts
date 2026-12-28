@@ -290,7 +290,7 @@ It was so intense.
 Yeah,
 
 [00:07:36] Adam:  
-and the Colorado School of Mines. I've been lucky enough to spend a lot of time now at two small prestigious, hyper focused engineering schools. The first one was New Mexico Tech, where MythBusters and I did a ton of stories down there in New Mexico. Colorado School of Mines is so much of a piece. Of the same kind of concentrated brilliance of the students and the teachers, I just love that place. And a few of the Colorado School of Mines students came to NOMCon. I saw them there this weekend in Chattanooga,
+and the Colorado School of Mines. I've been lucky enough to spend a lot of time now at two small prestigious, hyper focused engineering schools. The first one was New Mexico Tech, where MythBusters and I did a ton of stories down there in New Mexico. Colorado School of Mines is so much of a piece of the same kind of concentrated brilliance of the students and the teachers, I just love that place. And a few of the Colorado School of Mines students came to NOMCon. I saw them there this weekend in Chattanooga,
 
 [00:07:36] Norm:  
 Awesome.
