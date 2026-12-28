@@ -185,7 +185,7 @@ And Lorne Peterson - And they did a talk about miniature making.
 Yeah.
 
 [00:02:57] Norm:  
-which I think you worked at.
+Which I think you worked at.
 
 [00:02:59] Adam:  
 I didn't know that.
@@ -767,7 +767,7 @@ Oh, great.
 It's fantastic. I get it. I mean, I understand. It's a great. I'm in a different kind of price range than Vogue clothes,
 
 [00:19:23] Norm:  
-and it's perfect because there's actually three movies, two other movies you can watch along with that September issue which is a page one New York Times.
+And it's perfect because there's actually three movies, two other movies you can watch along with that September issue which is a page one New York Times.
 
 [00:19:30] Will:  
 Yes.
@@ -803,7 +803,7 @@ Unintentional, totally unintentional.
 But September issue is great because it shows you the work that goes into making a 400 page magazine,
 
 [00:19:56] Adam:  
-right?
+Right?
 
 [00:19:56] Will:  
 500 page magazine, which is amazing. You get to see a character that you don't see in the real world, a character that you probably saw portrayed in * The Devil Wears Prada* portrayed in the real world.
@@ -839,19 +839,19 @@ Meryl Streep. Meryl Streep is she's always so.
 September issue is mostly about Anna Wintour, the editor in chief of Vogue,
 
 [00:20:30] Adam:  
-and her
+And her
 
 [00:20:30] Norm:  
-and her creative director,
+And her creative director,
 
 [00:20:31] Adam:  
-right?
+Right?
 
 [00:20:31] Norm:  
 Who I think is the more interesting character,
 
 [00:20:34] Will:  
-definitely more interesting.
+Definitely more interesting.
 
 [00:20:34] Norm:  
 And HBO did a documentary film about the creative directors of Vogue.
@@ -860,7 +860,7 @@ And HBO did a documentary film about the creative directors of Vogue.
 What is her name again? Camilla, no, no,
 
 [00:20:42] Norm:  
-no.
+No.
 
 [00:20:42] Adam:  
 Come on, look it up, Will.
@@ -872,16 +872,16 @@ Oh, sorry. Shit. Fact checking kills podcasts.
 If you like September issue and you have HBO and you haven't seen that, then HBO has a wonderful documentary movie. Also,
 
 [00:20:52] Will:  
-this is Netflix, HBO Go, and Amazon Prime open the door to so many
+This is Netflix, HBO Go, and Amazon Prime open the door to so many
 
 [00:20:57] Adam:  
-yes
+Yes
 
 [00:20:57] Will:  
-excellent documentaries because apparently you can just scoop them up by the thousand.
+Excellent documentaries because apparently you can just scoop them up by the thousand.
 
 [00:21:01] Norm:  
-oh yeah they're cheap for HBO or for Netflix to get rights to as opposed to a blockbuster film and distribution for documentary films because they don't make prints they don't make 4,000 prints that they do for movies you have to either wait you know be aware of these documentaries or see them when they're in your town or likely find them on HBO or Netflix.
+Oh yeah they're cheap for HBO or for Netflix to get rights to as opposed to a blockbuster film and distribution for documentary films because they don't make prints they don't make 4,000 prints that they do for movies you have to either wait you know be aware of these documentaries or see them when they're in your town or likely find them on HBO or Netflix.
 
 [00:21:20] Adam:  
 It is worth noting here that when talking HBO, HBO is one of the great producers of documentary films over the past 30 years. Yeah. Sheila Nevins over there is like an incredible
@@ -893,7 +893,7 @@ Grace Coddington.
 Grace Coddington, that's it. Yes. Yeah, HBO's contribution to American documentary filmmaking has been incredible. They've just done some unbelievable stuff,
 
 [00:21:44] Norm:  
-even their sports documentaries.
+Even their sports documentaries.
 
 [00:21:45] Adam:  
 Did you ever watch any of the Maysles Brothers films? Have you seen Pimp?
@@ -905,10 +905,10 @@ No.
 That is
 
 [00:21:51] Will:  
-really
+Really
 
 [00:21:51] Adam:  
-that is one messed up.
+That is one messed up.
 
 [00:21:53] Will:  
 It was worthy of a.
@@ -935,7 +935,7 @@ Wow.
 Oh yeah,
 
 [00:22:10] Norm:  
-no, not what I was expecting when I was asking Adam for.
+No, not what I was expecting when I was asking Adam for.
 
 [00:22:13] Adam:  
 It is totally incredible. So the Maysles also did Grey Gardens, which is another.
@@ -1022,10 +1022,10 @@ Oh, right, right, right.
 And, um, yeah.
 
 [00:23:04] Will:  
-the
+The
 
 [00:23:05] Norm:  
-yeah, and through the financial crisis. I Jiro Dreams of Sushi.
+Yeah, and through the financial crisis. I Jiro Dreams of Sushi.
 
 [00:23:09] Will:  
 I haven't seen that.
@@ -1055,13 +1055,13 @@ So, how many people during our Google Hangout showed up disappointed that you we
 I said in the title, not, not that one. It was really clear,
 
 [00:23:38] Adam:  
-but still, I think I got a lot of tweets about it.
+But still, I think I got a lot of tweets about it.
 
 [00:23:40] Will:  
 One of our interns in.
 
 [00:23:43] Adam:  
-don't get me wrong, I would love to do a Google Hangout with Will Smith. I think he's a fantastic, ingenious actor.
+Don't get me wrong, I would love to do a Google Hangout with Will Smith. I think he's a fantastic, ingenious actor.
 
 [00:23:50] Norm:  
 That's an open invitation.
@@ -1070,7 +1070,7 @@ That's an open invitation.
 Yeah,
 
 [00:23:51] Adam:  
-it is.
+It is.
 
 [00:23:51] Will:  
 It's out there.
@@ -1079,7 +1079,7 @@ It's out there.
 Invitation. Will come on the show.
 
 [00:23:53] Will:  
-we know people? We know people who know Will.
+We know people? We know people who know Will.
 
 [00:23:55] Adam:  
 Really?
@@ -1142,16 +1142,16 @@ I'm a huge font. I'm a font nerd.
 I'm going to go ahead and tell you. You can watch. You watch. You should watch the first like. Two thirds,
 
 [00:24:48] Adam:  
-yeah,
+Yeah,
 
 [00:24:48] Will:  
-and then just leave for the last part.
+And then just leave for the last part.
 
 [00:24:50] Adam:  
 Oh, okay,
 
 [00:24:50] Will:  
-because it kind of gets long.
+Because it kind of gets long.
 
 [00:24:52] Adam:  
 I wanted to make a pitch here for an amazing documentary made for the web called " Everything Is a Remix" by Kirby Ferguson.
@@ -1163,7 +1163,7 @@ Yes.
 Oh,
 
 [00:25:01] Adam:  
-now
+Now
 
 [00:25:01] Will:  
 I've seen people talk about that, but I haven't watched it.
@@ -1235,7 +1235,7 @@ Both, but there's two versions of " Man on Wire," so you got to be careful. Ther
 Oh.
 
 [00:26:45] Will:  
-in a short. That is like a 14 minute animated short. It was nominated for, or maybe won an Academy Award for short film a few years ago.
+In a short. That is like a 14 minute animated short. It was nominated for, or maybe won an Academy Award for short film a few years ago.
 
 [00:26:53] Adam:  
 Hmm.
@@ -1250,7 +1250,7 @@ Philippe Petit.
 Thank you for the name who walked on a tightrope between the two World Trade Center towers,
 
 [00:27:04] Adam:  
-and he did it without permission.
+And he did it without permission.
 
 [00:27:07] Will:  
 Yes. Well, I don't think you can get permission for something like that.
@@ -1310,7 +1310,7 @@ If you ever, yeah. If you ever watched the right stuff or Apollo 13, we're like,
 documentaries about the design of the spacesuit. They're doing one documentary about
 
 [00:28:39] Will:  
-about the playtex women who made spacesuits.
+About the playtex women who made spacesuits.
 
 [00:28:41] Norm:  
 So there's a book about that that was optioned, and
@@ -1325,7 +1325,7 @@ Are you talking about spacesuit?
 Yeah,
 
 [00:28:50] Will:  
-yeah. We've talked about that before.
+Yeah. We've talked about that before.
 
 [00:28:52] Adam:  
 Have we on the podcast?
@@ -1343,7 +1343,7 @@ I had to go dig up a link for it, because people were really curious and they co
 Ah,
 
 [00:28:58] Norm:  
-and then one upcoming documentary that I, not out yet, but I just saw a trailer for is about J. D. Salinger, and it's by the Weinstein Company.
+And then one upcoming documentary that I, not out yet, but I just saw a trailer for is about J. D. Salinger, and it's by the Weinstein Company.
 
 [00:29:05] Adam:  
 Oh wow!
@@ -1355,13 +1355,13 @@ I hopefully
 I wonder how that's going to turn out because any detailed study of J. D. Salinger as a person turns up a pretty creepy dude,
 
 [00:29:16] Norm:  
-very weird dude, like peeing in jars. Type of dude.
+Very weird dude, like peeing in jars. Type of dude.
 
 [00:29:18] Adam:  
 Not just weird, but creepy and almost. I mean,
 
 [00:29:22] Will:  
-like Howard Hughes, crazy?
+Like Howard Hughes, crazy?
 
 [00:29:23] Adam:  
 No, just like his. You gotta read Joyce Maynard's account of going up there and being with him. He, it wa- it wasn't. He has weird ideas about men and women and sex and relationships. He was controlling. He's bizarre. He does not come across very well on anyone else's account of him.
@@ -1388,7 +1388,7 @@ All of those nine stories, JD Salinger. That stuff is great. And the New Yorker 
 Okay, I gotta imagine.
 
 [00:30:12] Adam:  
-the early '60s.
+The early '60s.
 
 [00:30:12] Will:  
 Like when you meet in the last year, we've met many more interesting people in parties than we have in the previous 10 years.
@@ -1424,7 +1424,7 @@ They’re just not that into you.
 Yeah. It turns out. And I guess on that note
 
 [00:30:58] Norm:  
-we should also ask people
+We should also ask people
 
 [00:31:00] Will:  
 Yeah.
@@ -1454,7 +1454,7 @@ Why don't you tell us your favorite documentaries,
 That's you guys.
 
 [00:31:11] Adam:  
-and we'll compile a list of -
+And we'll compile a list of -
 
 [00:31:13] Will:  
 No, let's not get crazy.

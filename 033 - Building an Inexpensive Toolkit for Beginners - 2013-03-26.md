@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Will:  
 Hey, so we are here in the cave.
@@ -35,7 +35,7 @@ I, through an Etsy maker, I have pulled the trigger on a commission for a Mercur
 Well, because they didn't -
 
 [00:00:39] Norm:  
-because of its design, its look, or like its place in history.
+Because of its design, its look, or like its place in history.
 
 [00:00:42] Will:  
 That shiny silver.
@@ -119,10 +119,10 @@ Cool spacesuit design is really interesting recently because NASA is trying to r
 Well, and it's funny because I was talking to a friend of mine who's also obsessed with spacesuits, and he was talking about the, we were talking about the fact that NASA's always had these two camps: one that wanted to make soft suits per astronaut,
 
 [00:02:36] Will:  
-yeah,
+Yeah,
 
 [00:02:36] Adam:  
-because that's an efficient way to solve the problem, and then NASA's always wanted to make a one-size-fits-all hard suit, which is a much more difficult problem to solve.
+Because that's an efficient way to solve the problem, and then NASA's always wanted to make a one-size-fits-all hard suit, which is a much more difficult problem to solve.
 
 [00:02:47] Will:  
 Well, but I mean, and with the ISS and long-term habitation, and a lot of people cycling in and out of that station, then the suit becomes more of a problem because they don't take their suits up with them.
@@ -137,7 +137,7 @@ It's you, when you get up there, when Commander Hadfield's on the station, he go
 Right,
 
 [00:03:02] Will:  
-right. But if you really want to go down a wiki hole, go look at spacesuits from how they've changed from the shuttle period, the beginning of the shuttle period in 1981, to today on the ISS.
+Right. But if you really want to go down a wiki hole, go look at spacesuits from how they've changed from the shuttle period, the beginning of the shuttle period in 1981, to today on the ISS.
 
 [00:03:14] Adam:  
 Oh, really?
@@ -152,7 +152,7 @@ I have one upstairs.
 Yeah,
 
 [00:03:29] Adam:  
-yeah, exactly. I mean, I have a model of one upstairs that I've been meaning to put together.
+Yeah, exactly. I mean, I have a model of one upstairs that I've been meaning to put together.
 
 [00:03:31] Will:  
 But it was like they eventually over a period of time shrunk that down, and they changed the way the suits fit, and they worked to design the one-size-fits-all suit that's on the shuttle now. But then over, you're right, over the period of time, there were people that wanted to build like deep sea diving suits, like the hard body
@@ -218,19 +218,19 @@ Yes.
 So we, because we talked about materials, yeah, and you talk about how you find materials, but you got to use tools to manipulate those. And the question specifically, what someone asked was, you know, if someone is just building out their workshop,
 
 [00:05:32] Adam:  
-right?
+Right?
 
 [00:05:32] Norm:  
 Obviously, if you have a project in mind, you buy the tools for those that project,
 
 [00:05:36] Adam:  
-right?
+Right?
 
 [00:05:36] Norm:  
 If you have $200, $300 to spend,
 
 [00:05:39] Adam:  
-your basic toolkit, and what should be in that kit?
+Your basic toolkit, and what should be in that kit?
 
 [00:05:41] Norm:  
 And you're just starting out. Well, what do you buy?
@@ -242,7 +242,7 @@ Yeah. First off, I, for some reason, this is in my head, and I want to get it ou
 Like you mean the one that you're buying, you roll out and it has like six different size heads and it has -
 
 [00:05:58] Adam:  
-no no no no. There's like in every hardware area of every big box store or in every hardware store, they always have like the 12 screwdrivers. Truth be told, you need four. You need a big Phillips, a small Phillips, a big flathead, and a small flathead. And really, you could then also invest in some Wiha, W I H A, jeweler's screwdrivers, which are really nice. But again, you only need like a couple.
+No no no no. There's like in every hardware area of every big box store or in every hardware store, they always have like the 12 screwdrivers. Truth be told, you need four. You need a big Phillips, a small Phillips, a big flathead, and a small flathead. And really, you could then also invest in some Wiha, W I H A, jeweler's screwdrivers, which are really nice. But again, you only need like a couple.
 
 [00:06:26] Will:  
 So, like I have this set of basically take-it-apart screwdrivers. It came from iFixit or someplace like that.
@@ -293,7 +293,7 @@ Hardly ever use them.
 So you know, a big and a small plus a jeweler's size of Phillips and -
 
 [00:07:07] Will:  
-yeah, the jewelers can be adjustable.
+Yeah, the jewelers can be adjustable.
 
 [00:07:09] Adam:  
 I think the jewelers can totally be adjustable. You're going to need a hammer. You're going to need a thwacker.
@@ -347,7 +347,7 @@ Interesting.
 I really don't. I'm agnostic when it comes to hammer design. A claw hammer is really good because prying is a really important part of making. Prying things apart is totally vital
 
 [00:08:36] Will:  
-and fixes mistakes.
+And fixes mistakes.
 
 [00:08:37] Norm:  
 Yes, crates.
@@ -383,7 +383,7 @@ If you want really, if you want good wire strippers, the kind that are actually 
 The ones that, you, yeah -
 
 [00:10:10] Adam:  
-they grab the wire and strip the end off, and I love showing those to people who never knew they existed because they change your life.
+They grab the wire and strip the end off, and I love showing those to people who never knew they existed because they change your life.
 
 [00:10:17] Will:  
 Well, and they do just the right depth.
@@ -392,7 +392,7 @@ Well, and they do just the right depth.
 Yeah, which is
 
 [00:10:20] Will:  
-the awesome part about the whole thing.
+The awesome part about the whole thing.
 
 [00:10:21] Adam:  
 But again, that's not the $200 starter kit. That's something to move up to. Now you're also going to need, in addition to the pair of dikes, those won't cut really hard things.
@@ -461,7 +461,7 @@ Absolutely. Weller.
 Oh yeah,
 
 [00:11:48] Adam:  
-you know, a Weller soldering station.
+You know, a Weller soldering station.
 
 [00:11:50] Will:  
 You want adjustable. You want to be able to adjust the heat on the end of the tip and do multiple tips, is the key.
@@ -473,7 +473,7 @@ You mentioned a Leatherman earlier? You recommend multi-tool?
 Multi-tool is totally key. A multi-tool is a reasonable investment. Now it is an investment. If you're talking, you only have a couple hundred bucks, you're going to spend $60 on a Leatherman. I'm. It's a close call to me because it's got like 19 tools in there,
 
 [00:12:12] Will:  
-but they're not very good. The pliers are great, and the knives are great. But the rest of it's kind of just okay in a pinch.
+But they're not very good. The pliers are great, and the knives are great. But the rest of it's kind of just okay in a pinch.
 
 [00:12:18] Adam:  
 Yeah, absolutely. But it's also great to have on your belt because it'll take care of a bunch of different things. I'm going to move on to a drill. You can buy a hand drill that plugs into the wall with an adjustable chuck, with a hand-adjustable chuck.
@@ -491,13 +491,13 @@ I have probably four drills in the garage. Most of mine at this point are cordle
 Yeah,
 
 [00:12:48] Will:  
-but the corded one is still there. I would add an extension cord to your list too, because you're going to want an extension cord if you're buying corded appliances.
+But the corded one is still there. I would add an extension cord to your list too, because you're going to want an extension cord if you're buying corded appliances.
 
 [00:12:54] Norm:  
 I think most people buy the cordless because they think it's more convenient. But -
 
 [00:12:57] Adam:  
-well, and again, I'm thinking if you're really on the tightest budget, that's the cheapest, really versatile drill that you can get. It'll have a, I think a three-eighths chuck to it, so you can fit a reasonably sized bit in there. You'll obviously need a drill index. Those can cost everything from $15 up to hundreds of dollars for really high quality ones. If you're just starting out, you don't need the really high quality ones. You can buy the cheap ones. Even the ones from Harbor Freight will serve you just fine.
+Well, and again, I'm thinking if you're really on the tightest budget, that's the cheapest, really versatile drill that you can get. It'll have a, I think a three-eighths chuck to it, so you can fit a reasonably sized bit in there. You'll obviously need a drill index. Those can cost everything from $15 up to hundreds of dollars for really high quality ones. If you're just starting out, you don't need the really high quality ones. You can buy the cheap ones. Even the ones from Harbor Freight will serve you just fine.
 
 [00:13:27] Will:  
 Yeah.
@@ -512,7 +512,7 @@ Well, the other nice thing about the drill is if you get a vise clamp for your b
 Yes.
 
 [00:13:57] Will:  
-then you can put things like a wire brush or a sander on the end of the drill and use that as kind of an impromptu way to grind stuff down.
+Then you can put things like a wire brush or a sander on the end of the drill and use that as kind of an impromptu way to grind stuff down.
 
 [00:14:03] Adam:  
 And in fact, actually, one of the most versatile things you can chuck into that drill is a drum sander, and you can buy drum sanding kits for drill presses and hand drills, and those are really useful for sanding and moving stuff around. You can even clamp the drill in and use it as a impromptu drum sander.
@@ -560,7 +560,7 @@ Okay.
 Uh, and -
 
 [00:15:20] Will:  
-so when you're talking about instead of the ones that go twang when you wobble.
+So when you're talking about instead of the ones that go twang when you wobble.
 
 [00:15:24] Adam:  
 I'm talking about one. It's what, it's got a long bamboo-wrapped handle and it has a trapezoidal blade with usually a fine fine tooth on one side and a rough tooth on the other and it'll cut through everything. You take good care of that. I still have the first one I ever. Excuse me, I still have the first one I ever bought and three others besides it because you can do really, really, really fine cuts.
@@ -572,7 +572,7 @@ That's a good question. How long do you expect these to last?
 Um, so -
 
 [00:15:52] Norm:  
-are you buying for things to last, or just spending $200, or you're just buying so you?
+Are you buying for things to last, or just spending $200, or you're just buying so you?
 
 [00:15:56] Adam:  
 I think if you're a beginning maker, you're getting what you can afford. If something breaks, you definitely need to invest in a better one. That's absolutely true.
@@ -602,10 +602,10 @@ Yeah, I think you mentioned. Yeah.
 Where I would often take a job for just the cost of materials plus a little bit, and that would afford me to buy like a tool,
 
 [00:17:19] Will:  
-yeah,
+Yeah,
 
 [00:17:19] Adam:  
-and the materials, which was often one of the more difficult things to expense when I was making $11 an hour.
+And the materials, which was often one of the more difficult things to expense when I was making $11 an hour.
 
 [00:17:27] Will:  
 Well, when I built shell, I built shelves a few months ago, and the materials were $500, $600,
@@ -662,13 +662,13 @@ Yeah.
 If you just use it occasionally. We should, we talked about, Norm, you asked about the expensive tools versus the cheap tools, and this is an important thing. I firmly believe in buying cheap tools when you start out, whether they're used or going out, because you don't know what you what
 
 [00:19:11] Adam:  
-you don't know what you don't know yet.
+You don't know what you don't know yet.
 
 [00:19:12] Will:  
 I know that there's a ton of stuff in here that you probably went out and bought the cheap one, and it's been good enough because you use it every three years,
 
 [00:19:17] Adam:  
-yeah.
+Yeah.
 
 [00:19:17] Will:  
 And it's just sitting here, but when you start using stuff, you find out, oh, okay, this is something that I'm going to use a ton. I use my table saw 10 times a day. I'm really glad that I spent a lot of money on this
@@ -677,7 +677,7 @@ And it's just sitting here, but when you start using stuff, you find out, oh, ok
 Right.
 
 [00:19:29] Will:  
-because it's a good thing. It's a good tool.
+Because it's a good thing. It's a good tool.
 
 [00:19:31] Adam:  
 I'll also drop this bit of knowledge on you. There are some tools, and I'll probably come up with more as we're talking here, but like a pop riveter.
@@ -746,7 +746,7 @@ Tape measure,
 Tape measure,
 
 [00:22:51] Norm:  
-and in terms of X-Acto knives, the ones with the replaceable blades.
+And in terms of X-Acto knives, the ones with the replaceable blades.
 
 [00:22:53] Adam:  
 X-Acto, yeah, an X-Acto knife is a tool handle with these replaceable blades. They're crazy, incredibly, ridiculously sharp.
@@ -758,13 +758,13 @@ Yeah.
 I'd also say have single-edge razor blades,
 
 [00:23:04] Will:  
-like a box cutter blade, kind of.
+Like a box cutter blade, kind of.
 
 [00:23:05] Adam:  
 No, no, no, no. A single-edge razor blade is a razor with a back on it, so that it's got a spine on its top,
 
 [00:23:12] Norm:  
-so you can hold on to it.
+So you can hold on to it.
 
 [00:23:13] Adam:  
 Yeah. So you can hold on to it.
@@ -875,10 +875,10 @@ You know, a crescent wrench is going to be, again, for your starting out, your $
 Yeah,
 
 [00:26:52] Adam:  
-those are going to handle all the bolt needs that you have. Socket sets are pretty inexpensive. I can't stand the way they're all packaged. I think
+Those are going to handle all the bolt needs that you have. Socket sets are pretty inexpensive. I can't stand the way they're all packaged. I think
 
 [00:27:01] Will:  
-you mean if you open it upside down, then you have an incredible mess.
+You mean if you open it upside down, then you have an incredible mess.
 
 [00:27:03] Adam:  
 Yeah, and they're all made in these big blow-molded things. They drive me crazy. I've never loved socket sets. I have always. I'm still struggling. I have designed the perfect transportable socket set carrier. I haven't revealed it to the world yet because I actually I want to
@@ -899,7 +899,7 @@ I think we should carry on.
 Okay,
 
 [00:27:33] Adam:  
-because I'm gonna. What I'd like to do is pause here. I'm just gonna go take a turn through my tools.
+Because I'm gonna. What I'd like to do is pause here. I'm just gonna go take a turn through my tools.
 
 [00:27:37] Will:  
 Yeah, that's a good idea.
@@ -911,7 +911,7 @@ Make sure I'm not missing anything and come back.
 Okay,
 
 [00:27:40] Adam:  
-and we're back. So we've taken a turn around the shop. We're gonna go down a list of some things that again I think beginning makers who aren't sure what they want to make. I'm thinking of someone who's not sure what they want to make or where they want to focus.
+And we're back. So we've taken a turn around the shop. We're gonna go down a list of some things that again I think beginning makers who aren't sure what they want to make. I'm thinking of someone who's not sure what they want to make or where they want to focus.
 
 [00:27:52] Will:  
 Just has ideas and energy.
@@ -926,7 +926,7 @@ Yeah, tweezers are great.
 Tweezers are really great. I will tell you, there are like three different kinds of tweezers. There's your standard, like hardware store tweezers, which are kind of like big and
 
 [00:28:07] Will:  
-they're chunky.
+They're chunky.
 
 [00:28:08] Adam:  
 They're kind of chunky,
@@ -983,7 +983,7 @@ So I would say you get them loose. That pocket knife one tends to inhibit your a
 Yeah,
 
 [00:29:24] Adam:  
-those all in ones tend to work for things that are out in the middle of nowhere, but where you're doing close quarter assembly and you've got to get a wrench in tightly, don't use the all in one pocket knife Allen wrench. It's a good thing to have in the car in an emergency, but it's not a regular everyday use tool as far as
+Those all in ones tend to work for things that are out in the middle of nowhere, but where you're doing close quarter assembly and you've got to get a wrench in tightly, don't use the all in one pocket knife Allen wrench. It's a good thing to have in the car in an emergency, but it's not a regular everyday use tool as far as
 
 [00:29:41] Will:  
 my all time favorite Allen wrenches were these Japanese T Allen wrenches that we got with an embroidery machine when I was a kid.
@@ -1010,7 +1010,7 @@ Yeah.
 Now, I would recommend two different scissors. If you're a beginning maker, you need to have a pair for cloth that you write on them, cloth or die. Only if you have a pair of scissors that you plan to use for cloth, you need to make them only for cloth and cloth only, because the moment you cut like a piece of paper with them, they get dull. In fact,
 
 [00:30:23] Will:  
-really,
+Really,
 
 [00:30:24] Adam:  
 paper is one of the worst things you can cut with a blade. The specific polymer chains that make up, or the chains of molecules that make up paper, are custom made for dulling steel.
@@ -1034,7 +1034,7 @@ Oh, oh my God!
 Yeah,
 
 [00:30:57] Will:  
-so yeah, the cutting steel, like I, the one thing that we had the rule in the electronics shop when I first my first job out of college was, for the love of God, don't use the wire snips on any kind of steel wire. Nothing but copper. Nope.
+So yeah, the cutting steel, like I, the one thing that we had the rule in the electronics shop when I first my first job out of college was, for the love of God, don't use the wire snips on any kind of steel wire. Nothing but copper. Nope.
 
 [00:31:07] Adam:  
 No. Yeah. Yeah. Yeah. Okay. So now moving into slightly into the electronics, there is a thing called a clip lead, which is effectively a length of wire with an alligator clip at each end. If you're going to do any kind of electrical work at all, buy a set of clip leads. It's like $3 at Fry's for a set of 10 of these. They're all multicolored. They'll allow you to hook a nine volt up to a light bulb. It's just a way of testing a circuit before you put it together. And clip leads are have been a staple of my toolkit for 25 years.
@@ -1073,13 +1073,13 @@ Yeah.
 But that's a real specific thing. Don't buy that unless you're planning on doing
 
 [00:32:05] Adam:  
-totally. And by the time you're getting breadboards, you already have. Purchased a multimeter,
+Totally. And by the time you're getting breadboards, you already have. Purchased a multimeter,
 
 [00:32:09] Will:  
-yeah,
+Yeah,
 
 [00:32:09] Adam:  
-an electrical multimeter. Electrical multimeters - they come in all shapes and sizes. If you're going to buy one, make sure you buy one. It's an electronic device that allows you to read the voltage coming out of a battery or a circuit,
+An electrical multimeter. Electrical multimeters - they come in all shapes and sizes. If you're going to buy one, make sure you buy one. It's an electronic device that allows you to read the voltage coming out of a battery or a circuit,
 
 [00:32:23] Will:  
 resistance, continuity.
@@ -1088,7 +1088,7 @@ resistance, continuity.
 Yeah,
 
 [00:32:25] Will:  
-yeah.
+Yeah.
 
 [00:32:26] Adam:  
 Continuity is the biggest one. Some cheap multimeters do not come with a continuity alarm, and continuity alarm means I want to make sure that this is connected all the way to that. So when I touch both ends, it goes beep and tells me I have continuity across the circuit. That is one of the single most useful parts of every multimeter. And if yours, if the one you're looking at doesn't have it, don't get it. Grip clips, those spring clips that are just like you grab the bottom and they open up and they hold stuff. They've got a rubberized ends. Those are crazy useful. And like clamping is going to be a key thing that most people don't think about when they begin making.
@@ -1097,7 +1097,7 @@ Continuity is the biggest one. Some cheap multimeters do not come with a continu
 Yeah,
 
 [00:33:02] Norm:  
-those are expensive, right?
+Those are expensive, right?
 
 [00:33:03] Will:  
 I spent $150 on clamps.
@@ -1115,19 +1115,19 @@ Just go get four of those. I have like 20, and I use them all the time. There ar
 Yeah. Yeah. Well, and the thing about clamps is you can always use more clamps. So
 
 [00:33:35] Adam:  
-always use you never have too many clamps.
+Always use you never have too many clamps.
 
 [00:33:37] Will:  
 Yeah, the cheap clamps, even if you get better clamps that are easier, faster, whatever down the line, the cheap ones we'll still end up using, and sometimes the cheap ones are actually better. And the quick ones are not as secure as the C ones. I think
 
 [00:33:48] Adam:  
-it's true. No, they're totally not as secure. But I do know that Harbor Freight has tons of little where you pull the trigger and it slowly clamps. Those are like a couple bucks a piece at Harbor Freight, and those are just fine for model making.
+It's true. No, they're totally not as secure. But I do know that Harbor Freight has tons of little where you pull the trigger and it slowly clamps. Those are like a couple bucks a piece at Harbor Freight, and those are just fine for model making.
 
 [00:33:59] Will:  
 Oh, okay,
 
 [00:34:00] Adam:  
-yeah. Let's talk about tape. Tape should be in your toolkit.
+Yeah. Let's talk about tape. Tape should be in your toolkit.
 
 [00:34:03] Will:  
 Tape is a good thing to have.
@@ -1139,7 +1139,7 @@ You're gonna need if you're only choosing a couple kinds, you're gonna need mask
 Okay,
 
 [00:34:09] Adam:  
-you're gonna need. Duct tape.
+You're gonna need. Duct tape.
 
 [00:34:11] Will:  
 Hmm.
@@ -1196,7 +1196,7 @@ I'm looking at your tape wall right now, and it's like 45 different kinds of tap
 Yeah, I mean, I've got some fairly specialized ones. I'll tell you for making as well. If you want to make a metal surface plumber's aluminum tape, which is used for wrapping pipes and stuff like that,
 
 [00:35:32] Will:  
-okay,
+Okay,
 
 [00:35:33] Adam:  
 Is phenomenal for like when you're making early props and you want to make something look metal. It's basically a sticky aluminum foil, and you can cover it, and you can cover it in multiple pieces, and you burnish it down, weather it down with a little black, and no one will know that the thing that you covered is not metal. It will look and feel like metal. It'll be cold to the touch. It'll be awesome.
@@ -1208,7 +1208,7 @@ Is it conductive?
 It is conductive, and I've actually used it for circuits. It's hard to solder to. You've got to kind of put a screw into it,
 
 [00:36:01] Will:  
-yeah.
+Yeah.
 
 [00:36:02] Adam:  
 But it is totally conductive and fantastic. You can also buy it in copper. I actually got a big roll of copper. It's that's expensive.
@@ -1220,7 +1220,7 @@ Cool.
 I also want to talk glues. If you are going to get only a few kinds of glue my recommendation would be Elmer's glue,
 
 [00:36:18] Will:  
-like white school glue,
+Like white school glue,
 
 [00:36:19] Adam:  
 white school glue contact cement.
@@ -1259,7 +1259,7 @@ Absolutely, glued forever.
 Very good.
 
 [00:37:27] Adam:  
-and then si- crazy glue, cyanoacrylate
+And then si- crazy glue, cyanoacrylate
 
 [00:37:30] Will:  
 glue, which
@@ -1277,7 +1277,7 @@ I do have two secrets on that. In a hobby store, you'll also be able to buy what
 Mm-hmm.
 
 [00:37:41] Adam:  
-which makes cyanoacrylate set instantly. You spray it on; it just it makes it set in like five seconds. Totally amazing, awesome. But if you want to go the really cheap route, baking soda.
+Which makes cyanoacrylate set instantly. You spray it on; it just it makes it set in like five seconds. Totally amazing, awesome. But if you want to go the really cheap route, baking soda.
 
 [00:37:54] Will:  
 Uh.
@@ -1334,7 +1334,7 @@ Wow.
 And three in one oil is absolutely the thing to maintain your bicycle chain or to make sure that the you know the machine or bearing that you're working on stays good
 
 [00:38:51] Will:  
-for squeaky doors.
+For squeaky doors.
 
 [00:38:51] Unknown speaker:  
 Yeah.
@@ -1346,7 +1346,7 @@ Anything that's metal rubbing on metal that shouldn't be making a noise.
 Exactly. I can't stress enough having a good toolbox, having a good box that you like. If you want something nonstandard, you could look on Craigslist for things like a radio tube sales box, which are actually these kind of great big sample case suitcase size, not suitcase size, a sample case sized thing. With compartments in it, those are awesome. They look beautiful. They're vintage. They're usually not that expensive. Old toolboxes show up on Craigslist constantly,
 
 [00:39:23] Will:  
-and again, garage sales, estate sales, all that kind of stuff.
+And again, garage sales, estate sales, all that kind of stuff.
 
 [00:39:25] Adam:  
 Yeah, absolutely.
@@ -1382,7 +1382,7 @@ Absolutely. And we have to turn this into like a written story so people can.
 Yeah, I'll do. We'll I'll go through and pull out all the links as we go. So there'll be a thing on Tested, which is the site that's attached to the podcast. If you're just watching us on YouTube or iTunes,
 
 [00:40:01] Adam:  
-right?
+Right?
 
 [00:40:02] Will:  
 We'll have a whole list of all the stuff that we talked about here.
@@ -1391,7 +1391,7 @@ We'll have a whole list of all the stuff that we talked about here.
 Yes,
 
 [00:40:05] Will:  
-maybe with pictures.
+Maybe with pictures.
 
 [00:40:06] Norm:  
 Mentally taking notes.
@@ -1403,10 +1403,10 @@ Yeah, get to making.
 Um,
 
 [00:40:08] Adam:  
-and also, yeah, success stories. Like, if I'd love to see comments on things like the tools that aren't worth the cheap versions, like the pop riveter, I'm sure a lot of people have versions of tools that they're like, don't waste your time with the cheap X Y Z,
+And also, yeah, success stories. Like, if I'd love to see comments on things like the tools that aren't worth the cheap versions, like the pop riveter, I'm sure a lot of people have versions of tools that they're like, don't waste your time with the cheap X Y Z,
 
 [00:40:23] Norm:  
-or ones that you can get away with the cheap X Y Z.
+Or ones that you can get away with the cheap X Y Z.
 
 [00:40:26] Adam:  
 Well, I will also tell you that like if you're buying screw assortment kits, don't buy the cheapest ones. They're made of some kind of pot metal that strips out so fast. Screws and nuts and bolts are not something to totally skimp on. I've found Allen Allen cap head screws that were really cheap that literally stripped the first time you used.
@@ -1415,19 +1415,19 @@ Well, I will also tell you that like if you're buying screw assortment kits, don
 Yeah, there's really nothing that'll ruin your day more than having to get out, find the tiny drill bit, and drill out a three millimeter screw. It's just no good. So I guess that'll do it for us. Yeah, if you have let's see, there's a lot. We're asking for a lot of feedback today. If you have stuff that we missed,
 
 [00:41:03] Adam:  
-yep,
+Yep,
 
 [00:41:03] Will:  
 Things that you shouldn't buy cheap or that are okay to buy cheap,
 
 [00:41:07] Adam:  
-yeah,
+Yeah,
 
 [00:41:08] Will:  
 Pictures of your toolkits, maybe
 
 [00:41:09] Adam:  
-great versions of that are still inexpensive.
+Great versions of that are still inexpensive.
 
 [00:41:12] Will:  
 Exactly. Um, maybe post pictures of your toolkits.
@@ -1436,7 +1436,7 @@ Exactly. Um, maybe post pictures of your toolkits.
 Absolutely,
 
 [00:41:16] Will:  
-we'd love to see that stuff.
+We'd love to see that stuff.
 
 [00:41:17] Adam:  
 Could, I love pictures of toolkits.
@@ -1448,16 +1448,16 @@ It's like nerd. It's like it's a nerd pornography.
 Yeah,
 
 [00:41:23] Will:  
-yeah. So I guess that'll do it for us this week. Thank you guys for watching and listening, as always.
+Yeah. So I guess that'll do it for us this week. Thank you guys for watching and listening, as always.
 
 [00:41:27] Adam:  
 Thanks for your comments on you on the iTunes,
 
 [00:41:29] Will:  
-all the places,
+All the places,
 
 [00:41:30] Adam:  
-always,
+Always,
 
 [00:41:30] Will:  
 iTunes comments, reviews, YouTube comments, likes, whatever you want to do. Thank you guys. We'll see you next week.

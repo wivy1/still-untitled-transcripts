@@ -20,7 +20,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:10] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:12] Will:  
 Did you guys see the thing on Laughing Squid today or yesterday, where the, he what's his name? I broke down the visual difference in visual comedy and American comedies.
@@ -32,7 +32,7 @@ Oh, it was what's his name? Edgar Wright.
 It's well, it was using Edgar Wright as
 
 [00:00:29] Adam:  
-the example. So I haven't watched that. It's on. It's literally it's open on my browser to watch tonight.
+The example. So I haven't watched that. It's on. It's literally it's open on my browser to watch tonight.
 
 [00:00:35] Will:  
 It's super. Everybody should watch that.
@@ -50,10 +50,10 @@ It's not about physical comedy so much as it's about visual cues, using cuts and
 Comic timing with cuts, right.
 
 [00:00:46] Will:  
-and stuff like that to and it brought out all of the examples of. I mean, basically, it was like a hey, Judd Apatow kind of has ruined American comedy because he's like it's just all about dialogue. Like American comedy is just about dialogue and improv,
+And stuff like that to and it brought out all of the examples of. I mean, basically, it was like a hey, Judd Apatow kind of has ruined American comedy because he's like it's just all about dialogue. Like American comedy is just about dialogue and improv,
 
 [00:01:02] Adam:  
-right?
+Right?
 
 [00:01:02] Will:  
 And he and then he went through and showed.
@@ -134,7 +134,7 @@ Both him and Phil Tippett are just. They have boxes of photos. They're on. They 
 No,
 
 [00:02:38] Norm:  
-he'll just post it.
+He'll just post it.
 
 [00:02:53] Adam:  
 Yeah, and it's great, great stuff. Stuff you've always wondered about. I mean, there. It turned out there were fans of the idea of night skies who'd been wondering what those alien looked like for the last 30 years.
@@ -149,7 +149,7 @@ And he just tweets these pictures, and it's just it's great. It's this wonderful
 Of character design,
 
 [00:03:31] Adam:  
-yeah, of character design and animatronics and integration of different types of special effects to serve different shots. I mean, just working with great directors. That period of special effects is so fertile and so amazing.
+Yeah, of character design and animatronics and integration of different types of special effects to serve different shots. I mean, just working with great directors. That period of special effects is so fertile and so amazing.
 
 [00:03:45] Will:  
 When it set the tone for everything that came for the next 40 years.
@@ -176,19 +176,19 @@ And he's still working today.
 Yes,
 
 [00:04:31] Norm:  
-doing work with 3D printing.
+Doing work with 3D printing.
 
 [00:04:33] Adam:  
 Yeah,
 
 [00:04:33] Norm:  
-he's amazing in Maya. Apparently,
+He's amazing in Maya. Apparently,
 
 [00:04:35] Adam:  
-really,
+Really,
 
 [00:04:36] Norm:  
-and has computer models and is now experimenting with printing out those 3D models and then painting them.
+And has computer models and is now experimenting with printing out those 3D models and then painting them.
 
 [00:04:41] Adam:  
 Baker is he's a kindred soul to he and I are kindred souls building lots and lots of stuff just in every spare moment that we have.
@@ -209,7 +209,7 @@ Yeah, What you gotta do is visit the Frankenstein lab in his house.
 Oh,
 
 [00:05:00] Adam:  
-it's totally amazing.
+It's totally amazing.
 
 [00:05:01] Will:  
 Interesting. Speaking of people who build stuff all the time.
@@ -221,22 +221,22 @@ Well, yeah, you wanted to talk about about good enough or tolerance.
 Yeah, it's something I was thinking about yesterday because I was working here in the shop
 
 [00:05:15] Adam:  
-yeah
+Yeah
 
 [00:05:15] Will:  
 Working on an upcoming video series we have coming in a few weeks now but you know when you get down the thing that I always have to fight against when I'm working on something is this feeling that you know if I spend a little bit more time I can make this perfect versus just getting it good enough to do what it's going to do for the purpose that I need and being done and moving on to the next part or moving on to the next thing or whatever
 
 [00:05:41] Adam:  
-right
+Right
 
 [00:05:41] Will:  
 And we talked about it a little bit while we were in here and I think at some point you were like we should this we should talk about this on the podcast
 
 [00:05:48] Adam:  
-yeah
+Yeah
 
 [00:05:48] Will:  
-um
+Um
 
 [00:05:49] Adam:  
 and it's also came up when I wrote out the Ten Commandments for Maker Faire about measuring carefully and about loose and tight tolerance I played it for my wife the other night and when I said that phrase in the speech the difference between knowing when to use a loose tolerance and a tight tolerance is everything that separates the craftsman from the novice is she said wow and I was like, I know. I hadn't really really. I hadn't realized that until I'd written down that list, and then understood. No, that really is one of the most key things because anybody who takes enough time can make a violin or a couch. Time is usually the only limiting factor. Even if you have no skill, you can slowly work through every part and every piece and kind of figure it out.
@@ -248,7 +248,7 @@ Especially tools only reduce the amount of time it takes.
 Tools and technique and knowledge reduce the time and make it actually a doable thing. And so there's two phases of the good enough. One is how do you get things to fit together correctly to move on to the next stage,
 
 [00:06:38] Will:  
-right?
+Right?
 
 [00:06:38] Adam:  
 And then there's what is good enough. And then there's also how do you hide what steps can you take while building that you know you'll be able to hide the crimes of the tool marks and the difficulties and the mistakes that you made.
@@ -266,7 +266,7 @@ Oh my gentle Jesus. Um, Okay, so when you introduced this to me, you said you kn
 Yeah,
 
 [00:07:32] Will:  
-as fast as you can push.
+As fast as you can push.
 
 [00:07:53] Adam:  
 As fast as you can push. That's the thing. Every every professional model shop I've worked in has one of these giant sanders. Now, just to make it clear, visualize the disc is 16 inches. It's mount the disc itself is a 16 inch, half inch plate of steel, perfectly balanced mounted to this. Giant 220 volt motor, so it spins at a very very high speed. I don't know the exact.
@@ -275,7 +275,7 @@ As fast as you can push. That's the thing. Every every professional model shop I
 It seemed like it was a few thousand RPMs at least, right,
 
 [00:08:20] Adam:  
-maybe a couple thousand RPM. And when you turn it off, it spins by itself for another 25 minutes.
+Maybe a couple thousand RPM. And when you turn it off, it spins by itself for another 25 minutes.
 
 [00:08:25] Will:  
 My the game that I was playing.
@@ -299,22 +299,22 @@ You can get into real trouble with the sander in ways that you don't realize. I 
 Yeah.
 
 [00:09:42] Adam:  
-and then I'd slow it down by shoving a piece of wood in and then I'd use it spinning down,
+And then I'd slow it down by shoving a piece of wood in and then I'd use it spinning down,
 
 [00:09:49] Will:  
-just graze it.
+Just graze it.
 
 [00:09:49] Adam:  
 Yeah,
 
 [00:09:49] Will:  
-yeah, I, I, yeah. So the game that I played after a while was, can I sand something? Go do something else, and then get back before it stops spinning.
+Yeah, I, I, yeah. So the game that I played after a while was, can I sand something? Go do something else, and then get back before it stops spinning.
 
 [00:09:49] Adam:  
 Oh yeah,
 
 [00:09:49] Will:  
-and absolutely every time.
+And absolutely every time.
 
 [00:10:01] Norm:  
 Woodworking equivalent of doing something while the microwave is going down, right?
@@ -323,7 +323,7 @@ Woodworking equivalent of doing something while the microwave is going down, rig
 Yes,
 
 [00:10:05] Will:  
-exactly. But yeah, so the like, how do you When you are working on stuff, because I know, I mean, you are working on a project right now that you've been working on for I think probably years.
+Exactly. But yeah, so the like, how do you When you are working on stuff, because I know, I mean, you are working on a project right now that you've been working on for I think probably years.
 
 [00:10:16] Adam:  
 Years, yeah, yeah, 10 years.
@@ -341,7 +341,7 @@ Yeah, it's like well, one of the things we've noticed after what two years of co
 Yeah, yeah
 
 [00:10:22] Will:  
-and it seems like we're in the latter right now.
+And it seems like we're in the latter right now.
 
 [00:10:43] Adam:  
 We are totally in the latter right now, and it's not that I'm actually – I am spending less time in the shop than normal. I am only coming in for like 25 minutes every morning before work to just do one thing and then head out to go work.
@@ -350,7 +350,7 @@ We are totally in the latter right now, and it's not that I'm actually – I am 
 So how do you keep? So I was working on a super simple project,
 
 [00:10:58] Adam:  
-right?
+Right?
 
 [00:10:58] Will:  
 You are working on stuff that's very complex. Has lots of pieces, has electronics, has lights, has you know all sorts of stuff that has to go together. How do you keep from getting If you're working on something you've been working on for 10 years, how do you keep from how do you dodge the perfect
@@ -359,7 +359,7 @@ You are working on stuff that's very complex. Has lots of pieces, has electronic
 Oh, man.
 
 [00:11:13] Will:  
-to get good enough?
+To get good enough?
 
 [00:11:14] Adam:  
 Well, so there's a bunch of things. One is the stuff I'm working on now is to be weathered, so I can beat the crap out of it, and it's just more drastic.
@@ -371,7 +371,7 @@ Hide crimes.
 Yes. Two is I do a lot of thinking, and so I encounter lots of problems that I then just stop working while I think about the problem, and so it's not -
 
 [00:11:35] Will:  
-that's why the ZF1 has taken 20 years to put together
+That's why the ZF1 has taken 20 years to put together
 
 [00:11:38] Adam:  
 exactly. Okay. And so I hit a thing where it's like, oh my gosh it's these side plates which I have at 58 millimeters, which I need to re water cut a bunch of panels because they're actually supposed to be 52 millimeters apart. I finally learned from someone who worked on the actual guns, and it's killing me. But wait, wait, wait! I'm getting away from myself. Understand when I'm thinking through a project and I'm trying to avoid the pitfalls. The only way I'm Successfully avoiding the pitfalls is the fact that I've screwed up in all of the ways that I am now avoiding. So I've built enough things when I have I fucked up in every way possible in all of these things.
@@ -380,13 +380,13 @@ exactly. Okay. And so I hit a thing where it's like, oh my gosh it's these side 
 On different projects.
 
 [00:12:19] Adam:  
-and different projects, and I still screw up. I mean, I was just telling you today. I was like trying to get too fancy by joining four separate parts with the same bolt. What a nightmare for alignment and you know getting it.
+And different projects, and I still screw up. I mean, I was just telling you today. I was like trying to get too fancy by joining four separate parts with the same bolt. What a nightmare for alignment and you know getting it.
 
 [00:12:30] Will:  
 Considering that two of them are spherical, yeah,
 
 [00:12:32] Adam:  
-yes, it was ridiculous. I mean, how - What do you want to bet? Five of the first six comments are people guessing what project we're talking about.
+Yes, it was ridiculous. I mean, how - What do you want to bet? Five of the first six comments are people guessing what project we're talking about.
 
 [00:12:39] Norm:  
 They've guessed.
@@ -434,10 +434,10 @@ But that doesn't work.
 Yeah,
 
 [00:13:41] Will:  
-no, you really
+No, you really
 
 [00:14:00] Adam:  
-have to. You really have to. You also learn before you, so you can consider each operation in making thing, making something a door.
+Have to. You really have to. You also learn before you, so you can consider each operation in making thing, making something a door.
 
 [00:14:08] Unknown speaker:  
 Mm-hmm.
@@ -449,13 +449,13 @@ Now there are some doors you can come back through, and some doors you can't. Ri
 Mm-hmm.
 
 [00:14:14] Adam:  
-and glue is a door you can't come. Actually, you can come back through the glue door, but it is a giant pain in the ass.
+And glue is a door you can't come. Actually, you can come back through the glue door, but it is a giant pain in the ass.
 
 [00:14:20] Will:  
 You don't want to go back through the glue door. No,
 
 [00:14:21] Adam:  
-there's the you're going to have to go to the keymaster.
+There's the you're going to have to go to the keymaster.
 
 [00:14:21] Will:  
 Yeah.
@@ -470,7 +470,7 @@ And it's not necessarily that you save all the one way doors for the end.
 No,
 
 [00:14:39] Norm:  
-because that's not how it works.
+Because that's not how it works.
 
 [00:14:43] Adam:  
 No, you can't. But I mean it's like the number of times I've gotten to the end of machining something for three hours, I'm tapping with a 2-56 tap, which is a really fine little tap, and I'm going too fast because I'm impatient, and it's like I got five minutes left before I got to go meet somebody at dinner, and I snap the tap in this piece and thus lose six hours worth of work. I've done that. I think I did that four weeks ago. The my solution on that front was because I was tapping a hole for a screw that was dressing. I ground the top of the tap. I took the screw that goes there. I cut off the head and glued it over the tap.
@@ -485,13 +485,13 @@ But I mean, the in all of the stuff that I've done that involves building someth
 Yeah,
 
 [00:15:25] Will:  
-and then you end up having to go back and do tons of work over
+And then you end up having to go back and do tons of work over
 
 [00:15:44] Adam:  
-because you, yeah,
+Because you, yeah,
 
 [00:15:45] Will:  
-because I was an asshole.
+Because I was an asshole.
 
 [00:15:46] Adam:  
 You sprayed it, and the room is still dusty, and now the dust is in your spray coat and stuff like that.
@@ -506,7 +506,7 @@ And it's like I. It's funny because as we're talking about it,
 Sorry, the room is still dusty, by the way,
 
 [00:15:57] Adam:  
-what?
+What?
 
 [00:15:58] Will:  
 Sorry, the room is still dusty, by the way.
@@ -551,22 +551,22 @@ So I'll tell you a story from Industrial Light and Magic because one of the grea
 R2's periscope one,
 
 [00:18:37] Adam:  
-yeah, sort of like that, but even more complicated given the art director's drawing, and I tried something that hadn't been done before, which was I laser cut something, and then I thermoformed a laser cut thing, and I'm I so what I did was I laser cut this elaborate sort of lattice structure as a flat piece of sixteenth inch plex, and then I knew the bowl that I wanted, so I lathed the bowl in a modeling plastic called RenShape, a modeling urethane,
+Yeah, sort of like that, but even more complicated given the art director's drawing, and I tried something that hadn't been done before, which was I laser cut something, and then I thermoformed a laser cut thing, and I'm I so what I did was I laser cut this elaborate sort of lattice structure as a flat piece of sixteenth inch plex, and then I knew the bowl that I wanted, so I lathed the bowl in a modeling plastic called RenShape, a modeling urethane,
 
 [00:19:09] Adam:  
-and I lathed both sides of the bowl. I lathed the negative concave and a convex. Okay, then I put the concave underneath a vacuum form heater, and I laid the acrylic on top of it, and then once it was soft, I pressed the top on. Now the moment I'm doing this. Lorne Peterson comes over. Lorne Peterson, one of the gods of model making. Lorne Peterson is the guy that found cyanoacrylate glue at Eastman Kodak, bought it in this large brown bottle, and introduced crazy glue to model making,
+And I lathed both sides of the bowl. I lathed the negative concave and a convex. Okay, then I put the concave underneath a vacuum form heater, and I laid the acrylic on top of it, and then once it was soft, I pressed the top on. Now the moment I'm doing this. Lorne Peterson comes over. Lorne Peterson, one of the gods of model making. Lorne Peterson is the guy that found cyanoacrylate glue at Eastman Kodak, bought it in this large brown bottle, and introduced crazy glue to model making,
 
 [00:19:39] Unknown speaker:  
 Mm-hmm.
 
 [00:19:39] Adam:  
-which is
+Which is
 
 [00:19:40] Unknown speaker:  
 Think about that.
 
 [00:19:40] Adam:  
-it wouldn't exist without model making.
+It wouldn't exist without model making.
 
 [00:19:42] Unknown speaker:  
 Right.
@@ -578,7 +578,7 @@ Lorne Peterson, if you've ever seen a shot of a guy sanding the teeth of the pup
 Oh, The Empire Strikes Back worm, yeah, yeah,
 
 [00:19:52] Adam:  
-yeah, that's Lorne Peterson, and he's just one of the original model makers from Star Wars. He's a good friend of mine and an amazing model maker. So I am doing this slumping, and I've got to do like eight of them or something like that. Actually, I've got it here, and I've got one here in the shop. I'll pull ah I'll pull it out. And You can take a picture and we can show people.
+Yeah, that's Lorne Peterson, and he's just one of the original model makers from Star Wars. He's a good friend of mine and an amazing model maker. So I am doing this slumping, and I've got to do like eight of them or something like that. Actually, I've got it here, and I've got one here in the shop. I'll pull ah I'll pull it out. And You can take a picture and we can show people.
 
 [00:20:12] Will:  
 Yeah, Yeah, I'll use it as a show art.
@@ -590,7 +590,7 @@ Lorne comes over and he goes, " What are you doing?" And I said, " I am slump fo
 Well, and they all everybody who's coming over and talking to you has to have a different set of mistakes and lessons that they've learned doing similar stuff,
 
 [00:20:42] Adam:  
-right?
+Right?
 
 [00:20:42] Will:  
 And then they can apply, and everything comes out better as a result.
@@ -605,7 +605,7 @@ Well, this is one of the things I like about like communal workspaces, whether i
 Yes.
 
 [00:21:07] Will:  
-or something like that, where you go in, there is a bunch of people working on stuff. Everybody's for the most part, like you said, pretty pretty open about what they're doing and like giving advice. Oh, hey, I, I've never used this before. You know, what do you what did you know what should I know if I want to come in and do something like you are doing right now? And they're, everybody shares information, and as a result, everybody's stuff ends up better.
+Or something like that, where you go in, there is a bunch of people working on stuff. Everybody's for the most part, like you said, pretty pretty open about what they're doing and like giving advice. Oh, hey, I, I've never used this before. You know, what do you what did you know what should I know if I want to come in and do something like you are doing right now? And they're, everybody shares information, and as a result, everybody's stuff ends up better.
 
 [00:21:27] Adam:  
 And for anybody out there, frankly, and I want to speak to this because I said it at Maker Faire again. No secrets for anybody out there who gets asked how they do something because they came up with a really cool technique and they don't want to reveal it because somehow they feel that it's proprietary to them. And if someone else has that technique, they're going to do stuff that somehow infringes on them personally, or just don't keep your information a secret. How did you learn the stuff you did? You learned it from people that showed you what they knew. You've got to pay that back by showing other people the stuff that you figured out. It's really vital. It's the only way that that process works. You have to give back into that.
@@ -632,7 +632,7 @@ You're working on your own thing.
 And so, this comedian whose name is escaping me right now, Chris Hardwick, told me that line that I used at Maker Faire, which is, " No one's you. You're the you have a monopoly on being you." And I added to that. If you think the technique that you're using is what makes you special, you're an idiot,
 
 [00:22:15] Norm:  
-right?
+Right?
 
 [00:22:15] Adam:  
 Because it's not. It's the things you do with your technique. And so don't hide the fact that you use latex in your gouache or whatever you used as the sealer and stuff like that. Special effects is full of people sharing information. It's really awesome, and it's just it like nothing to me is more exciting than learning something that someone else is excited about, and nothing makes me madder when someone's like, " I'd rather keep that a secret."
@@ -641,13 +641,13 @@ Because it's not. It's the things you do with your technique. And so don't hide 
 But I mean, the hide hiding crimes, figuring out how to do stuff the fast way, and then watch it if you want to know how to do stuff. And I know you said it's too big a topic, but go watch some of the box videos, specifically the Winston one, where we went through like four or five different iterations trying to get down to where we were
 
 [00:22:56] Adam:  
-oh right right right
+Oh right right right
 
 [00:22:56] Will:  
-a something that would fit in the TSA size wise thing more or less, and b something that that held the beaver
+A something that would fit in the TSA size wise thing more or less, and b something that that held the beaver
 
 [00:22:56] Adam:  
-right.
+Right.
 
 [00:22:56] Will:  
 You went through this whole process, and you started off with a pretty big box, and just kept cutting it down, cutting it down, cutting it down, until all of a sudden we had the right size box for Winston, and the TSA, and everybody was happy.
@@ -713,7 +713,7 @@ Sanding is it's funny when I taught at the Academy of Art College, which I did i
 Like a nail file. Yeah,
 
 [00:27:24] Adam:  
-yeah. And I'm going. I mean, it's literally like one pass and looking, and then it gets so so subtle. Moving down through that from 80 grit all the way up to 400 grit, and then polishing something, it's a whole set of processes that if you do it wrong, will take you five times as long.
+Yeah. And I'm going. I mean, it's literally like one pass and looking, and then it gets so so subtle. Moving down through that from 80 grit all the way up to 400 grit, and then polishing something, it's a whole set of processes that if you do it wrong, will take you five times as long.
 
 [00:27:49] Will:  
 Yeah, if you start with 220 instead of 80, it's going to take forever.
@@ -803,7 +803,7 @@ I'm sure there's some of them listening right now going, " I'm okay. I'm a nice 
 I'm sure they are. You absolutely yeah
 
 [00:30:01] Adam:  
-yeah. Just Don't mean to paint everyone with the same.
+Yeah. Just Don't mean to paint everyone with the same.
 
 [00:30:03] Will:  
 Nope, nope. Not all 14 year olds are evil. Just all the ones I've ever met.
@@ -821,7 +821,7 @@ They're pretty polite.
 For 14 year olds, they're pretty good,
 
 [00:30:11] Adam:  
-and they're 15.
+And they're 15.
 
 [00:30:12] Will:  
 Yeah, see, they're out of the window now.

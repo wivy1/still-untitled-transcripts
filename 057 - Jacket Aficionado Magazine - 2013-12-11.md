@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Will:  
 Once again, we're doing this weird three head roadcast thing. We don't see it the way it's going to look right now, so hopefully it all works out in the end. We're putting our hands in the our fate in the hands of Joey Fameli, who's a talented and brilliant man who you guys might not see behind the scenes a lot, but he's here all the time and does. Norm vogued.
@@ -20,7 +20,7 @@ Once again, we're doing this weird three head roadcast thing. We don't see it th
 I'm framing myself because the
 
 [00:00:26] Will:  
-it looked like you were you know
+It looked like you were you know
 
 [00:00:28] Norm:  
 Everyone sees my head. Vogue
@@ -68,7 +68,7 @@ If you were to go to a museum in New York, what's your go to museum?
 My go to is the Museum of Natural History. Actually,
 
 [00:02:47] Norm:  
-okay,
+Okay,
 
 [00:02:48] Will:  
 It's made famous by the by a night in the museum,
@@ -80,7 +80,7 @@ night in the museum, and actually
 The Squid
 
 [00:02:54] Adam:  
-and the Whale.
+And the Whale.
 
 [00:02:55] Will:  
 Okay. Okay it's I had never been there until we were in New York last fall for Maker Faire, and the guy I grew up going to the Smithsonian's in D.C., which are fantastic museums, but the American History Museum in New York on Central, it's in Central Park, basically is unbelievable.
@@ -95,16 +95,16 @@ It's a museum ass museum, like it is the museum that all other museums aspire to
 It's known for the animals they have there,
 
 [00:03:48] Will:  
-the taxonomy collection, yeah.
+The taxonomy collection, yeah.
 
 [00:03:49] Norm:  
-yeah, yes, taxidermy,
+Yeah, yes, taxidermy,
 
 [00:03:50] Will:  
 taxidermy. They have taxidermy. They have dinosaurs. They have the Planetarium is there,
 
 [00:03:54] Norm:  
-and it's real, and it's the home of the Hayden Planetarium,
+And it's real, and it's the home of the Hayden Planetarium,
 
 [00:03:58] Will:  
 Mm hmm.
@@ -125,10 +125,10 @@ Well, there were infinite animals at that point.
 Yes,
 
 [00:04:18] Adam:  
-it was more like Eden. It's true
+It was more like Eden. It's true
 
 [00:04:20] Will:  
-we hadn't reached peak animal yet.
+We hadn't reached peak animal yet.
 
 [00:04:23] Norm:  
 I have to also give a shout out to the Museum of Moving Image. I think I've mentioned it on the podcast before.
@@ -188,7 +188,7 @@ comfort food is a different thing though.
 But
 
 [00:07:37] Will:  
-so dessert,
+So dessert,
 
 [00:07:38] Adam:  
 dessert was what they called red rooster donuts, which were like donut holes coated in cinnamon and powdered sugar with a filling of sweet potatoes. And then dipped in whipped cream. Yeah, it was amazing, amazing, amazing.
@@ -200,7 +200,7 @@ Oh, oh boy. Hey, so I have a question for you.
 Yeah,
 
 [00:08:04] Will:  
-we are going to make pork buns this weekend, and I wondered if you had a hoisin sauce recommendation.
+We are going to make pork buns this weekend, and I wondered if you had a hoisin sauce recommendation.
 
 [00:08:12] Adam:  
 Actually, you're going to have to ask Julia for her hoisin sauce recommendation. I don't think we have a brand that we consider to be like better than any other. We just go to Duc Loi, which is around the corner from us, and usually has the great selection of Asian condiments, and we use their brand.
@@ -209,10 +209,10 @@ Actually, you're going to have to ask Julia for her hoisin sauce recommendation.
 And when you make the buns, because you made a mean set of momofuku pork buns,
 
 [00:08:38] Adam:  
-yeah,
+Yeah,
 
 [00:08:38] Will:  
-for your New Year's party last year.
+For your New Year's party last year.
 
 [00:08:40] Adam:  
 Yeah,
@@ -251,7 +251,7 @@ Actually, after this podcast -
 That's why I asked.
 
 [00:09:13] Adam:  
-after this podcast, I'll hook you up by email with Julia. Julia found a recipe whose buns are as good as Chang's, but less work.
+After this podcast, I'll hook you up by email with Julia. Julia found a recipe whose buns are as good as Chang's, but less work.
 
 [00:09:24] Will:  
 Ooh, that sounds compelling.
@@ -287,7 +287,7 @@ We were going to talk about New York and jackets.
 Oh,
 
 [00:10:17] Adam:  
-yeah. Just as we were starting the podcast, I was telling Norm that on my way back to the hotel last night, I stopped by the All Saints store here on the West Side, and lo, I found a jacket that I loved, and it's this. I think that I have a problem. I have a hard time finding meeting a jacket that I don't fall in love with.
+Yeah. Just as we were starting the podcast, I was telling Norm that on my way back to the hotel last night, I stopped by the All Saints store here on the West Side, and lo, I found a jacket that I loved, and it's this. I think that I have a problem. I have a hard time finding meeting a jacket that I don't fall in love with.
 
 [00:10:37] Will:  
 It's funny because I have the exact opposite problem. I am now in probably year three of my quest for the perfect San Francisco jacket, and I have a lot of hoodies, which you know kind of are okay.
@@ -296,7 +296,7 @@ It's funny because I have the exact opposite problem. I am now in probably year 
 Yeah,
 
 [00:10:48] Will:  
-but like I want to find a nice jacket, and I keep buying them and wearing them for a week and then returning them because they're either too warm or too cold or not enough pockets or too many pockets or giant, big and bulky. Or it's a trick, it's a tricky piece of clothing.
+But like I want to find a nice jacket, and I keep buying them and wearing them for a week and then returning them because they're either too warm or too cold or not enough pockets or too many pockets or giant, big and bulky. Or it's a trick, it's a tricky piece of clothing.
 
 [00:11:05] Adam:  
 It is a tricky piece of clothing. But let me ask you some questions as the owner of at least 30 jackets. Um, maybe we can hone in on the perfect jacket for you. Like what do you want there? What are you looking for? Something that's good for any occasion?
@@ -338,7 +338,7 @@ It's possible you have a jacket problem. We may need to have a jacket interventi
 No, like I said, I don't think I need an intervention. You know,
 
 [00:13:39] Will:  
-no one ever thinks they need an intervention.
+No one ever thinks they need an intervention.
 
 [00:13:41] Adam:  
 Maybe what could solve it is you know the perfect jacket.
@@ -347,16 +347,16 @@ Maybe what could solve it is you know the perfect jacket.
 I think I told you this when we went to see Gravity, Adam, but. Sometimes I pick out my jackets by I watch movies. I go, that looks like a really good jacket that Colin Farrell is wearing in Total Recall. And so there's a forum,
 
 [00:14:02] Adam:  
-yeah,
+Yeah,
 
 [00:14:02] Norm:  
-just for people who find the jackets that stars wear in movies, and the best, the closest substitute that might not be$1,000 or $2,000. And I go buy those.
+Just for people who find the jackets that stars wear in movies, and the best, the closest substitute that might not be$1,000 or $2,000. And I go buy those.
 
 [00:14:15] Adam:  
 Interesting. I need to know that forum. That's a great idea. I mean, I know the replica prop forum does that a lot, but.
 
 [00:14:20] Norm:  
-oh no, there's one just for jackets.
+Oh no, there's one just for jackets.
 
 [00:14:23] Will:  
 Oh, is it? Is it called Jacket Aficionado? Because if it's not, I'm going to be a little sad. So, okay, so when you're buying a jacket, clearly you're searching for something. What what's the do you pick a use in mind, or are you just looking for style and cut and kind of the hang of the thing?
@@ -395,7 +395,7 @@ Oh, it is a total recall jacket. Have you always done this, and I've just never 
 Oh yeah,
 
 [00:15:30] Adam:  
-that's awesome. I love that. Hey, that's a good jacket.
+That's awesome. I love that. Hey, that's a good jacket.
 
 [00:15:33] Will:  
 Yeah, it is a good jacket. Norm always has good jackets.
@@ -404,10 +404,10 @@ Yeah, it is a good jacket. Norm always has good jackets.
 That’s, yeah, the silhouette and the fit are the most important things. Like
 
 [00:15:41] Adam:  
-yeah, and a good jacket
+Yeah, and a good jacket
 
 [00:15:43] Norm:  
-yeah will look bad.
+Yeah will look bad.
 
 [00:15:43] Adam:  
 A lot of people buy a jacket that's one size too big for them,
@@ -434,7 +434,7 @@ Absolutely, that makes all the sense in the world. It's just I wear a 40 regular
 Yeah,
 
 [00:16:18] Adam:  
-and so jackets tend to be sized a little over, and maybe it's just because people wear them over stuff and stuff like that.
+And so jackets tend to be sized a little over, and maybe it's just because people wear them over stuff and stuff like that.
 
 [00:16:27] Will:  
 Well, I think the old rule was you were supposed to wear the jacket over your sport coat, right? Or your suit jacket when you were going to work, which completely throws off the whole system.
@@ -506,7 +506,7 @@ Oh, I was going to say I do this thing where if I find a pair that I really like
 Well, and by, by the time you wear out those shirts, something else will be in fashion anyway. So you’ll
 
 [00:19:58] Adam:  
-exactly, exactly. So you were in the middle of the life cycle of your jeans.
+Exactly, exactly. So you were in the middle of the life cycle of your jeans.
 
 [00:20:02] Will:  
 Oh, the life cycle of the jeans. They start out as the nice jeans you wear out in the evening, and then they become the jeans you wear to work, and then they become the jeans you wear when you're working around the house, and then eventually they become the jeans that you wear when you can't wear sweatpants because of social reasons. But they're so soft and like worn out and broken in and run down that it's like wearing a chambray shirt.
@@ -608,10 +608,10 @@ Did somebody push on his chest at the very end? Like what's the mechanism there?
 I don't think anyone's going to open it up and see, but it'd be nice to sample that and be like, oh,
 
 [00:26:28] Will:  
-yeah,
+Yeah,
 
 [00:26:28] Adam:  
-he had some mashed potatoes on the last day and a shot of vodka.
+He had some mashed potatoes on the last day and a shot of vodka.
 
 [00:26:33] Will:  
 It's a great museum. Everybody, everybody, if you are ever in the Detroit area, should go to Henry Ford Museum. It is an absolutely singular experience.
@@ -788,7 +788,7 @@ Oh really?
 I did
 
 [00:34:38] Adam:  
-the breast separately and butterflied it and all that stuff.
+The breast separately and butterflied it and all that stuff.
 
 [00:34:40] Will:  
 I did the deconstructed turkey and like deboned the thighs and stuffed them and cooked that cooked everything separately. Brined the breast alone, didn't brine the thighs, and cooked it all on a bed of stuffing. So I got the equivalent of about three times as much stuffing as you can safely pack into the turkey's ass. It was amazing. It was a fantastic turkey. Highly recommend it. So

@@ -14,7 +14,7 @@ Welcome to Still Untitled, the Adam Savage project. I am Will.
 I am Adam Savage,
 
 [00:00:09] Norm:  
-and I am just Norm.
+And I am just Norm.
 
 [00:00:09] Adam:  
 I’m the only one with a surname.
@@ -38,7 +38,7 @@ Don't you know that we come in six packs now? It's like lines from Zaphod Beeble
 You can buy right now at Prop Store of London on their website. You can buy Sam Rockwell's second head for Zaphod Beeblebrox's second head. It's not that much
 
 [00:00:41] Will:  
-from the movie.
+From the movie.
 
 [00:00:41] Norm:  
 Not that much. What do you mean when not that much?
@@ -50,7 +50,7 @@ I believe it's somewhere in the $2,000 range.
 The actual how many heads they make? Not
 
 [00:01:00] Adam:  
-probably, you know, a dozen.
+Probably, you know, a dozen.
 
 [00:01:02] Norm:  
 I don't know if that's very attractive.
@@ -65,7 +65,7 @@ The movie in a world where there weren't fifty million other adaptations of Hitc
 Yes,
 
 [00:01:20] Will:  
-but that there is no way you can make a Hitchhiker. Douglas Adams was right that you can't make a Hitchhiker's Guide movie that's going to please the fans.
+But that there is no way you can make a Hitchhiker. Douglas Adams was right that you can't make a Hitchhiker's Guide movie that's going to please the fans.
 
 [00:01:27] Adam:  
 I believe that he actually. Am I right that I read this that he actually wrote the first draft of the screenplay of the film we saw?
@@ -98,13 +98,13 @@ That sounds about like broadcast television.
 Yeah, yeah, and then the books came out of the plays, but he fixed the stuff in the books that he didn't like in the plays because it was all the last minute, and he's like, " Oh, yeah, this would be a much better resolution for this." Ah, and then they did audio books of the books,
 
 [00:02:53] Adam:  
-right? That were different.
+Right? That were different.
 
 [00:02:54] Will:  
 That were different
 
 [00:02:55] Adam:  
-than the plays. Yeah, I know. I remember reading him saying, " There's not a single form of Hitchhiker's Guide that's that's similar to any other form."
+Than the plays. Yeah, I know. I remember reading him saying, " There's not a single form of Hitchhiker's Guide that's that's similar to any other form."
 
 [00:03:03] Will:  
 Oh no, no, it's all wonderful. It's all really good. There's a great bit about shoes.
@@ -137,7 +137,7 @@ I would like to. That's what I want to believe.
 Yeah,
 
 [00:04:00] Will:  
-is that if you're wearing a necktie, then you know you deserve my wrath. Otherwise, we're cool.
+Is that if you're wearing a necktie, then you know you deserve my wrath. Otherwise, we're cool.
 
 [00:04:06] Norm:  
 Hey, what are these boxes in front of us?
@@ -158,7 +158,7 @@ You mean when they first wake up and they're oh wow?
 Yeah, I have some taller ones too. Really hard to find. These are Rossetti, Mep- Rosti Mepal, M E P A L from 2007, and I bought a case of them. I don't need a case of them, so hence,
 
 [00:04:40] Will:  
-well, thank you.
+Well, thank you.
 
 [00:04:40] Adam:  
 My loss is your gain.
@@ -251,13 +251,13 @@ Is the question that you approach the tools you have in the kitchen much like yo
 That is a good question.
 
 [00:06:51] Norm:  
-in terms of you know when you're starting out, get the cheap one that you can learn with.
+In terms of you know when you're starting out, get the cheap one that you can learn with.
 
 [00:06:55] Adam:  
 Well, I'd say that the gamut of Quality is a narrower bandwidth than kitchen tools. I mean, you've got some; you can get some really cheapy stuff on some fronts, but like a flour sifter is a flour sifter,
 
 [00:07:05] Will:  
-right?
+Right?
 
 [00:07:06] Adam:  
 A colander is a colander. They're all going to work pretty much the same.
@@ -296,13 +296,13 @@ So for each recipe, there is two things going on. On one. There's just the recip
 We tried starting at a high temperature and coming down to a low to finish. We tried low the whole way through. They go through. They go through not just what they ended up with, but their whole testing process. So you understand, and they explain the science of what they found
 
 [00:08:26] Adam:  
-in terms of both the technique, the texture, and the taste. So you can look cooking on one level can be quite easy. It can be like baking. You just follow a recipe and do what the recipe say. And different cookbooks are better and worse at writing a recipe that's easy to follow and delivers a result.
+In terms of both the technique, the texture, and the taste. So you can look cooking on one level can be quite easy. It can be like baking. You just follow a recipe and do what the recipe say. And different cookbooks are better and worse at writing a recipe that's easy to follow and delivers a result.
 
 [00:08:42] Will:  
 Well, at that level, the difficulty comes in understanding decoding the lingo. So knowing that a julienne is a thin sliced chop of whatever,
 
 [00:08:51] Adam:  
-or knowing even as simple as things like, yeah, if you're going to chop something, chop them all the same size so that they cook at the exact same rate. Those are little bits. But what cooks does is you can either just follow the recipe and get a great meal, or you can learn the philosophy of the recipe, which allows you to improvise. It gives you another way.
+Or knowing even as simple as things like, yeah, if you're going to chop something, chop them all the same size so that they cook at the exact same rate. Those are little bits. But what cooks does is you can either just follow the recipe and get a great meal, or you can learn the philosophy of the recipe, which allows you to improvise. It gives you another way.
 
 [00:09:09] Norm:  
 You know where the why -
@@ -311,22 +311,22 @@ You know where the why -
 Yeah,
 
 [00:09:09] Norm:  
-this thing’s happened.
+This thing’s happened.
 
 [00:09:11] Will:  
 And once for example, their high roast bird turkey technique is a wonderful way to cook a turkey. You start at a really high temperature, and then once you get the outside to the kind of look that you want, you turn the oven way down and just let it go until it reaches the internal temperature you want. So that is a technique that once you learn that, for one thing, you can apply it to beef and to pork and to anything else you want to cook. So that's the benefit of reading those other that that that the left page is what
 
 [00:09:35] Adam:  
-exactly yes the
+Exactly yes the
 
 [00:09:36] Norm:  
 left side of the page. Going back to tools, we've always said sometimes that in a shop, for example, you can buy really expensive tools and really nice tools, but all the tools do is help you speed up your time, and that technique can, in some cases,
 
 [00:09:50] Adam:  
-they actually they help you speed up your time and they aid in precision
+They actually they help you speed up your time and they aid in precision
 
 [00:09:53] Norm:  
-and precision and time.
+And precision and time.
 
 [00:09:54] Adam:  
 Two things.
@@ -356,10 +356,10 @@ Like Alton's theory, Alton Brown's theory on this is pretty good. His thing has 
 I find among the things that I can't ever have too many of is you can't have too many baking sheets of different sizes
 
 [00:11:01] Will:  
-and with lips and with -
+And with lips and with -
 
 [00:11:01] Adam:  
-with lips. Not without. And you can't have too much parchment paper. Boy, that is one that like that changed our lives.
+With lips. Not without. And you can't have too much parchment paper. Boy, that is one that like that changed our lives.
 
 [00:11:09] Will:  
 Parchment and wax paper are both always haves.
@@ -380,13 +380,13 @@ Just to be clear, that's how most restaurants work too. You do all your prep wor
 A good, absolutely, obviously, a good knife, a good frying pan, a good deeper,
 
 [00:12:18] Will:  
-a non-stick,
+A non-stick,
 
 [00:12:19] Adam:  
 non-stick. Honestly, yeah,
 
 [00:12:19] Will:  
-a pot.
+A pot.
 
 [00:12:19] Adam:  
 There is no need. We cook a ton, and the pans that get the most use in our house are the 8 inch and the 14 inch non-stick frying pan. And we buy the cheapest restaurant version for like $15. They last for about a year until one of my kids or some guest in the house uses a metal utensil and scratches the crap out of it, and we toss it in the garbage.
@@ -395,7 +395,7 @@ There is no need. We cook a ton, and the pans that get the most use in our house
 Yeah, even if you don't do that, it eventually it ages out and you start to get bubbles. The one Test Kitchen recommends is a T-fal that's like $20, $18. It's great,
 
 [00:12:52] Adam:  
-and it's no need to go any fancier than that for your basic egg frying pan, your meat frying pan, and the stuff.
+And it's no need to go any fancier than that for your basic egg frying pan, your meat frying pan, and the stuff.
 
 [00:12:58] Will:  
 The only thing you get by spending more money is a handle that you can put in the oven, which you probably shouldn't do with a non-stick.
@@ -437,7 +437,7 @@ Really, like the
 one of those, yeah. And it's actually not a brilliant one. It wasn't that expensive. It was not a brilliant one. I actually want to buy a better one because. I did some. We had a top chef style competition fundraiser at our house last year for my kid's school, and I researched a bunch of different methods and tried five different ones to hone in an ideal recipe for sweet potato fries. And the fry cutter is absolutely critical for this
 
 [00:14:31] Will:  
-because you have to have them the same size.
+Because you have to have them the same size.
 
 [00:14:31] Adam:  
 Yeah, they always they have to be the same size, and it is really straightforward. Sweet potatoes, cut them into fry shapes, soak them in water for an hour. That brings the starch out. Dry them off, pat them off, put them in a paper bag, and cornstarch coat them all. Oh, the patting is really key because you don't want the cornstarch to be a goopy mess on them. You want them to be dusted. The removing the starch and adding the cornstarch will actually help you crisp up the outside and to get that bifurcated crispy outside,
@@ -449,10 +449,10 @@ mushy,
 mushy inside,
 
 [00:15:01] Will:  
-awesome inside. Yeah,
+Awesome inside. Yeah,
 
 [00:15:03] Adam:  
-then you take them, you heat up a sauté pan with vegetable oil to just under 400 degrees. Like 390,
+Then you take them, you heat up a sauté pan with vegetable oil to just under 400 degrees. Like 390,
 
 [00:15:15] Will:  
 smoking or shimmering?
@@ -464,7 +464,7 @@ Uh, no, not smoking, but definitely shimmering. It's hot. Okay, like my candy th
 Okay,
 
 [00:15:16] Adam:  
-and scoop them into a paper bag.
+And scoop them into a paper bag.
 
 [00:15:16] Will:  
 Just one cook though.
@@ -488,7 +488,7 @@ My sweet potato fries are incredible.
 Um,
 
 [00:15:41] Adam:  
-and it's that simple. Sorry, but that's a fry cutter, and because I love that food, I'm happy to have that thing. I store it in the basement.
+And it's that simple. Sorry, but that's a fry cutter, and because I love that food, I'm happy to have that thing. I store it in the basement.
 
 [00:15:48] Will:  
 But that's the kind of thing that if you once you start cooking, you'll quickly learn what you use frequently.
@@ -503,7 +503,7 @@ my wife and I like to make pizza, so we bought a fancy pizza stone, right?
 Right, right,
 
 [00:15:58] Will:  
-and a peel, and the whole all the stuff that goes with that. If you're not gonna make, if you make pizza once and you're not into it, you will know, and that's money and space wasted.
+And a peel, and the whole all the stuff that goes with that. If you're not gonna make, if you make pizza once and you're not into it, you will know, and that's money and space wasted.
 
 [00:16:06] Adam:  
 Yeah,
@@ -590,7 +590,7 @@ And you can put it on top like when you're cooking when you're cutting chicken o
 You don't want to put meat on the wood,
 
 [00:18:15] Will:  
-right? Well putting meat on the wood is fine. Don't listen. Have you? You guys should. This is in your alley.
+Right? Well putting meat on the wood is fine. Don't listen. Have you? You guys should. This is in your alley.
 
 [00:18:15] Adam:  
 Yeah, it’s true.
@@ -611,7 +611,7 @@ Nested mixing bowls are worth their weight in gold.
 Yeah,
 
 [00:18:38] Adam:  
-you can never have too many bowls.
+You can never have too many bowls.
 
 [00:18:40] Will:  
 Right.
@@ -623,7 +623,7 @@ A big and small. You can never have too many cutting boards.
 A decent chef's knife, a decent paring knife,
 
 [00:18:47] Adam:  
-and again, those aren't hard to get good quality ones for
+And again, those aren't hard to get good quality ones for
 
 [00:18:50] Will:  
 $20 $20. Yeah, I mean, you can once you decide you're going to do this, go out and buy the Henckels. They're great.
@@ -632,7 +632,7 @@ $20 $20. Yeah, I mean, you can once you decide you're going to do this, go out a
 Absolutely,
 
 [00:18:56] Will:  
-but the Victorinox is a lovely, lovely blade. They use it on America's Test Kitchen every week. It works.
+But the Victorinox is a lovely, lovely blade. They use it on America's Test Kitchen every week. It works.
 
 [00:19:01] Adam:  
 Right.
@@ -689,7 +689,7 @@ Not the Hamilton Beach, but the mixer.
 Yeah,
 
 [00:20:08] Adam:  
-yeah. And it stopped working. Like it worked sometimes, and it didn't work other times. We have it in the freezer. I don't know. Maybe our freezer. It's a long story. At any rate, our toaster crapped out. So we bought a little convection oven, which is actually a magnificent little device and a really nice adjunct.
+Yeah. And it stopped working. Like it worked sometimes, and it didn't work other times. We have it in the freezer. I don't know. Maybe our freezer. It's a long story. At any rate, our toaster crapped out. So we bought a little convection oven, which is actually a magnificent little device and a really nice adjunct.
 
 [00:20:27] Norm:  
 We've had this.
@@ -716,7 +716,7 @@ You could do a lot with the toaster oven.
 Okay,
 
 [00:20:45] Adam:  
-okay, okay. At any rate, when she was getting the toaster oven, she got an ice cream maker. We were making tons of ice cream, but that's not the point of my story. The point of my story was this guy's recipe said use X number of cups of this stuff or X ounces, and those two were totally different.
+Okay, okay. At any rate, when she was getting the toaster oven, she got an ice cream maker. We were making tons of ice cream, but that's not the point of my story. The point of my story was this guy's recipe said use X number of cups of this stuff or X ounces, and those two were totally different.
 
 [00:21:05] Will:  
 Oh, really?
@@ -728,10 +728,10 @@ Yeah.
 Well, so I was going to say, if you're going to do, if you're going to get serious about cooking, the first real there's two pieces of tool instruments you need. One is a good digital scale,
 
 [00:21:15] Adam:  
-a digital scale,
+A digital scale,
 
 [00:21:16] Will:  
-and one is a great digital thermometer. An instant read digital thermometer will change your life.
+And one is a great digital thermometer. An instant read digital thermometer will change your life.
 
 [00:21:21] Adam:  
 And that one that folds out, what is that?
@@ -785,7 +785,7 @@ I mean they are expensive. It is a lovely gift to give someone who wants to cook
 When you say care, I will say that. Nothing is worse than trying to clean out someone's non-stick frying pan of some slow-cooked scrambled eggs that have been
 
 [00:22:10] Norm:  
-not soaked.
+Not soaked.
 
 [00:22:10] Adam:  
 That is, and I would point out, bartender's friend,
@@ -794,19 +794,19 @@ That is, and I would point out, bartender's friend,
 bartender's friend is great,
 
 [00:22:16] Adam:  
-is an amazing cleaning product for exactly that kind of thing.
+Is an amazing cleaning product for exactly that kind of thing.
 
 [00:22:20] Will:  
 Traci told me when we were doing the egg thing that you should season your stick pan,
 
 [00:22:25] Adam:  
-and we should try this.
+And we should try this.
 
 [00:22:27] Will:  
 Yeah,
 
 [00:22:27] Adam:  
-because she had a way of seasoning it, which involved like heating it up until it was black, and then cleaning it out, then heating it up until it was.
+Because she had a way of seasoning it, which involved like heating it up until it was black, and then cleaning it out, then heating it up until it was.
 
 [00:22:33] Will:  
 And she said, if you did that three times, you'd never have to scrape anything off again. which sounds really nice to me.
@@ -824,13 +824,13 @@ digital scale,
 digital scale to weigh ingredients,
 
 [00:22:46] Adam:  
-totally phenomenal.
+Totally phenomenal.
 
 [00:22:48] Will:  
 Especially if you are going to do any kind of baking, is super vital because measuring baked the same amount of flour by volume can be like at 20% either side,
 
 [00:22:48] Adam:  
-absolutely
+Absolutely
 
 [00:22:48] Will:  
 depending on the relative humidity and all that stuff.
@@ -842,7 +842,7 @@ Really a stickler about that -
 sifting because -
 
 [00:22:48] Adam:  
-of that.
+Of that.
 
 [00:23:01] Will:  
 Two pounds is probably two kilograms. Rather is a good. This is the one I use most of the time. If you're going to do a lot of meat, then you might want more. And I'm going to go ahead and head off the complaints about the $100 thermometer. If you're cooking a piece of meat, if you buy a nice piece of meat for Thanksgiving or Christmas or whatever, if you buy a $50 turkey, which isn't impossible, not at all, yeah. If you buy a big giant T-bone roast or a rib roast or anything that's a nice expensive piece of meat, you're going to have $50 or $60 or $70 worth of meat. And if the $100 thermometer saves you from ruining two of those money that you know you've saved yourself a lot of heartache.
@@ -887,13 +887,13 @@ A roasting pan is great. You can get away with the aluminum disposable ones from
 I love the lasagna trays for all sorts of things, from baking and prepping and Pyrex. Yeah,
 
 [00:24:25] Will:  
-a good Dutch oven is a like we. I got a Le Creuset for Christmas a few 10 years ago. Now it is probably the most used piece of cookware in our house because you can sauté stuff in it, and then when you are ready to turn, if you are making chili, you sauté the meat, you brown the meat, you chuck all your vegetables in, and then you just boil it. If you are making a casserole, you can start it up on the range, move it into the oven. It's great.
+A good Dutch oven is a like we. I got a Le Creuset for Christmas a few 10 years ago. Now it is probably the most used piece of cookware in our house because you can sauté stuff in it, and then when you are ready to turn, if you are making chili, you sauté the meat, you brown the meat, you chuck all your vegetables in, and then you just boil it. If you are making a casserole, you can start it up on the range, move it into the oven. It's great.
 
 [00:24:48] Adam:  
 And the
 
 [00:24:49] Will:  
-but you can use the non you don't have to get the ceramic one.
+But you can use the non you don't have to get the ceramic one.
 
 [00:24:49] Adam:  
 That Le Creuset stuff is there is no bullshit about it. It's wonderful, wonderful stuff. It's expensive.
@@ -938,10 +938,10 @@ unless you're into baking.
 If you bake a lot,
 
 [00:25:34] Adam:  
-if you bake a lot, and we do, so Julia does, so absolutely we use a stand mixer all the time. the KitchenAid.
+If you bake a lot, and we do, so Julia does, so absolutely we use a stand mixer all the time. the KitchenAid.
 
 [00:25:34] Will:  
-yeah.
+Yeah.
 
 [00:25:34] Norm:  
 That's like okay.
@@ -1010,13 +1010,13 @@ You have a real blender though, so it's a different thing. Yes, like if you don'
 One of the when is this airing? When are we gonna
 
 [00:27:34] Will:  
-next week? Probably
+Next week? Probably
 
 [00:27:34] Adam:  
-next week. Pretty close. I've invested recently in some screens, some sieves,
+Next week. Pretty close. I've invested recently in some screens, some sieves,
 
 [00:27:44] Will:  
-like panning for gold.
+Like panning for gold.
 
 [00:27:45] Adam:  
 Well, it's a so there's this amazing website run by one of the guys who co-wrote Nathan Myhrvold's Modernist Cuisine called ChefSteps. I don't know if you know Chef's really really awesome site ChefSteps.com. They're based up in Seattle at Pike's Market. They've got like 2,000 square feet of experimental space.
@@ -1031,7 +1031,7 @@ And they do lots of modernist cooking, and they release these videos that have n
 Wow.
 
 [00:28:26] Adam:  
-and then serving them. And it's just like your mouth starts to water watching these videos. And they've used screens a bunch recently for things like making soups and getting really fine textures. And I've now reached the limit of what the Vitamix can do in terms of getting a, you know, a restaurant quality soup texture. And I want that because I we make a ton of soups, hot and cold soups, in the house. It's like one of my favorite things.
+And then serving them. And it's just like your mouth starts to water watching these videos. And they've used screens a bunch recently for things like making soups and getting really fine textures. And I've now reached the limit of what the Vitamix can do in terms of getting a, you know, a restaurant quality soup texture. And I want that because I we make a ton of soups, hot and cold soups, in the house. It's like one of my favorite things.
 
 [00:28:50] Will:  
 Soups are wonderful.
@@ -1043,13 +1043,13 @@ Soups are so good, like a cucumber gazpacho and stuff like that. Oh yeah.
 Since it’s 80 degrees outside right now, that sounds really nice,
 
 [00:29:00] Adam:  
-doesn't it? There's this. Did we talk about plenty?
+Doesn't it? There's this. Did we talk about plenty?
 
 [00:29:03] Will:  
 No,
 
 [00:29:03] Adam:  
-the cookbook. It's a vegetarian cookbook, which honestly, I would give up meat if all my food could taste this good. But more than that, as I said, there are different cookbooks which. Are better and worse at giving you a high quality product. We've cooked about probably half of the Plenty Cookbook at this point, and not a single thing hasn't come out insanely good.
+The cookbook. It's a vegetarian cookbook, which honestly, I would give up meat if all my food could taste this good. But more than that, as I said, there are different cookbooks which. Are better and worse at giving you a high quality product. We've cooked about probably half of the Plenty Cookbook at this point, and not a single thing hasn't come out insanely good.
 
 [00:29:25] Will:  
 Wow!
@@ -1064,13 +1064,13 @@ salt. Yeah, I can taste salt. Cookbooks are tough, like especially if you are st
 Yeah, yeah,
 
 [00:29:52] Will:  
-and don’t get that now; it hasn’t aged well.
+And don’t get that now; it hasn’t aged well.
 
 [00:29:55] Adam:  
 No,
 
 [00:29:56] Will:  
-but the America’s Test Kitchen -
+But the America’s Test Kitchen -
 
 [00:29:57] Adam:  
 America’s Test Kitchen.
@@ -1088,7 +1088,7 @@ subscribe to their website. They have a website that you can pay like $10 a mont
 so good.
 
 [00:30:07] Will:  
-that that stuff. Like, if you want staples, if you want to know how to make meatloaf and spaghetti, and even like hamburgers and stuff like that. They'll kind of walk you through that, and they do it with without a lot of lingo, which I think is really helpful.
+That that stuff. Like, if you want staples, if you want to know how to make meatloaf and spaghetti, and even like hamburgers and stuff like that. They'll kind of walk you through that, and they do it with without a lot of lingo, which I think is really helpful.
 
 [00:30:18] Adam:  
 Absolutely. Now, at the top end, you could go with Thomas Keller.
@@ -1103,7 +1103,7 @@ who's incredible at explaining in great detail both the method and the science o
 four days of prep. You have to start by going out to the farm and getting the meat fresh from the cow. Crime. Alice Waters' Art of Simple Food or Art of Simple Cooking, I can't remember, is a it's a classic cookbook. It is the exact opposite of Tom of the Thomas Keller book. It's three, maybe four ingredients per recipe. It's here’s how to poach a piece of salmon and then there’s a lot of it. It's very Berkeley in a lot of ways,
 
 [00:30:43] Adam:  
-yeah.
+Yeah.
 
 [00:30:43] Will:  
 But you will be able to make very good food very quickly if you follow those recipes. And she also advocates like some really simple stuff that's kind of fun, like. planting a little herb garden for yourself that you can put on the windowsill in your kitchen and stuff like that. It's a lovely cookbook.
@@ -1169,7 +1169,7 @@ Now that wouldn't take 12 hours.
 Okay,
 
 [00:32:21] Adam:  
-you get you have to separately clamp for each of the four runs and be pretty precise, but you could do that in about an hour.
+You get you have to separately clamp for each of the four runs and be pretty precise, but you could do that in about an hour.
 
 [00:32:29] Will:  
 Okay, that's not too bad.
@@ -1187,7 +1187,7 @@ Frying pans, bowls, trays. Uh, yeah, we can't stress the parchment enough.
 I almost think the Dutch like if you're gonna if you're only gonna get one thing to cook in,
 
 [00:32:49] Adam:  
-that’s like a gadget.
+That’s like a gadget.
 
 [00:32:49] Will:  
 Dutch oven is a like you can use the Dutch oven instead of a frying pan instead of a saucepan.
@@ -1208,7 +1208,7 @@ Or you can just put a glass Pyrex bowl on top of the top of your saucepan. I act
 Oh, and it gets too
 
 [00:33:14] Will:  
-and it gets too hot on the sides.
+And it gets too hot on the sides.
 
 [00:33:16] Adam:  
 I will say that there's a gadget I had for a while, which was a deep fryer, which I loved until you use that just a little bit, and all of a sudden, every time you use it, your whole house smells like a deep fryer. So I've actually gone back to just using a frying pan, a deep frying pan.
@@ -1217,13 +1217,13 @@ I will say that there's a gadget I had for a while, which was a deep fryer, whic
 I have a deep fryer that lives in the garage, just so that it doesn't because you know when you it's when all your tool is a hammer,
 
 [00:33:40] Norm:  
-everything you want.
+Everything you want.
 
 [00:33:40] Will:  
 Yeah, everything, everything. Hey, yeah,
 
 [00:33:40] Norm:  
-a couple
+A couple
 
 [00:33:40] Will:  
 more fried ice cream.
@@ -1238,7 +1238,7 @@ Oh, good. That's
 And tempura, it turns out, no one quite tells you this clearly, but tempura is ludicrously simple. Just
 
 [00:33:59] Norm:  
-is it all on the batter?
+Is it all on the batter?
 
 [00:34:00] Adam:  
 It's one cup of flour, one egg, one cup of water. Mix it with chopsticks. You want it lumpy, but more than that, the water that you use that you pour in should be Ice cold. I mean, literally, like you should have a big thing of ice water that you've let sit for half an hour before you pour out your one cup of water, and then mix it in a metal bowl that's sitting in another metal bowl with ice and salt. You want your mixture for tempura to be super cold. It actually helps it adhere to your vegetables or your hot dog, and throw it in again hot oil, like 380. Uh huh. And yeah, these were stunning. This is not my technique. It's Japa Dog in Vancouver. It's one of the greatest roadside hot dogs in history.
@@ -1304,7 +1304,7 @@ Not wooden spatulas.
 You can never. Plastic spatulas. You can never have enough spatulas and wooden spoons and mixing spoons. Honestly,
 
 [00:35:56] Will:  
-a whisk is good too. But you can use a fork in a pinch.
+A whisk is good too. But you can use a fork in a pinch.
 
 [00:35:58] Adam:  
 I yeah yeah yeah yeah. But I mean, you can't. I wouldn't try and make whipped cream with a fork.
@@ -1355,10 +1355,10 @@ Because what do you do? You drink your juice, and then you spend like half an ho
 So I have the old kind of like thing that you put half the orange on,
 
 [00:37:02] Adam:  
-yeah,
+Yeah,
 
 [00:37:02] Will:  
-and then just clamp it. Yeah, that thing's amazing.
+And then just clamp it. Yeah, that thing's amazing.
 
 [00:37:04] Adam:  
 Oh yeah, yeah. No, and I've got one of the
@@ -1367,7 +1367,7 @@ Oh yeah, yeah. No, and I've got one of the
 A reamer,
 
 [00:37:07] Adam:  
-the ones that the
+The ones that the
 
 [00:37:09] Will:  
 It spins.
@@ -1418,13 +1418,13 @@ There’s a lot of the meat though.
 No,
 
 [00:37:53] Adam:  
-no,
+No,
 
 [00:37:53] Norm:  
-just just the cherry. Yeah,
+Just just the cherry. Yeah,
 
 [00:38:04] Will:  
-not if the cherries are ripe.
+Not if the cherries are ripe.
 
 [00:38:05] Adam:  
 It's pretty good.
@@ -1487,10 +1487,10 @@ You put them between them.
 Between them, so like clam shell between them, holding onto the edges. Clang clang clang clang clang clang. It's loud as. So
 
 [00:39:07] Will:  
-it's a big open it's the two open faces facing each other
+It's a big open it's the two open faces facing each other
 
 [00:39:07] Adam:  
-so it's this interior space bang bang bang bang bang 20 seconds turn it up they'll all be perfectly peeled there's a corollary you have never gotten this to work
+So it's this interior space bang bang bang bang bang 20 seconds turn it up they'll all be perfectly peeled there's a corollary you have never gotten this to work
 
 [00:39:19] Will:  
 I've never gotten it to work
@@ -1520,13 +1520,13 @@ with a toilet brush -
 we have to try it -
 
 [00:39:22] Adam:  
-on a drill -
+On a drill -
 
 [00:39:22] Norm:  
-oh, and -
+Oh, and -
 
 [00:39:22] Will:  
-so he -
+So he -
 
 [00:39:22] Adam:  
 in a bucket of water -
@@ -1538,16 +1538,16 @@ He said it was a new toilet brush first.
 Your results may vary.
 
 [00:39:44] Will:  
-yeah
+Yeah
 
 [00:39:45] Adam:  
-it's a bit nutty
+It's a bit nutty
 
 [00:39:45] Will:  
-he took a drywall mud bucket and put the put a 10 pounds of potatoes in there
+He took a drywall mud bucket and put the put a 10 pounds of potatoes in there
 
 [00:39:54] Adam:  
-and filled it with water
+And filled it with water
 
 [00:39:54] Will:  
 yep and just let her rip
@@ -1556,10 +1556,10 @@ yep and just let her rip
 and with it with a toilet brush on the end of a drill and it's just you could see him cycling and the water was brown at first and then it got cleaner and literally like four minutes they were all perfectly peeled
 
 [00:40:07] Will:  
-it was amazing I'm gonna try it we'll try it
+It was amazing I'm gonna try it we'll try it
 
 [00:40:09] Adam:  
-totally should try it.
+Totally should try it.
 
 [00:40:10] Will:  
 I think on that note, we're going to.
@@ -1586,16 +1586,16 @@ $0.50 worth of twine.
 Trussing the chicken,
 
 [00:40:23] Will:  
-yeah,
+Yeah,
 
 [00:40:23] Adam:  
-one of the easiest things to make really good chicken. It's a significant and notable difference because you are keeping the extremities from drying out. You're making it into a single unified thing, and it's just it's yeah.
+One of the easiest things to make really good chicken. It's a significant and notable difference because you are keeping the extremities from drying out. You're making it into a single unified thing, and it's just it's yeah.
 
 [00:40:37] Will:  
 And it takes 30 seconds, if
 
 [00:40:39] Adam:  
-that. Yeah, there's no mystery to it. It's and there's no technique that's right or wrong. As long as you're trussing it up, you're good.
+That. Yeah, there's no mystery to it. It's and there's no technique that's right or wrong. As long as you're trussing it up, you're good.
 
 [00:40:45] Will:  
 Measuring spoons, measuring cups.

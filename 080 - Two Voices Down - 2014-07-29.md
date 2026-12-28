@@ -107,10 +107,10 @@ If you don't know how to throw a party or host a party in San Diego, of all plac
 Well, I did hear that the owner of Sidebar comes via Vegas and
 
 [00:02:27] Will:  
-oh yeah,
+Oh yeah,
 
 [00:02:27] Adam:  
-some genuine genuine bar owning chops and is well known for the how well run his establishment is and I have to say I found that entirely. I love that.
+Some genuine genuine bar owning chops and is well known for the how well run his establishment is and I have to say I found that entirely. I love that.
 
 [00:02:44] Will:  
 So the go ahead Norm.
@@ -122,7 +122,7 @@ The vast majority of people listening to this weren't there unfortunately,
 Sorry, guys.
 
 [00:02:45] Norm:  
-and we'll have photos and video and stuff of the event. So let's describe the event. What was it?
+And we'll have photos and video and stuff of the event. So let's describe the event. What was it?
 
 [00:02:54] Will:  
 So well, the thing we started out when we wanted to have a comic con party is like Norm and I have a long history of not getting into comic con parties. That changed when we met you to a certain small extent, but still. So we wanted to have a something for people that that are have supported tested. We had people there. Always be clothing on the forum was there. It's the first time I think I met him in person, but he was probably the first guy on the forums whose username I recognized because he was when we launched tested in 2010. He was all in immediately. It was like this is awesome. I love what you guys are doing. We're in. So it was wonderful to get to meet some of those guys. Sorry, Norm, but we wanted to have a party that everybody could come to, and we wanted to showcase like what you've done at Comic Con, Dragon Con, other places you've done cosplay.
@@ -134,7 +134,7 @@ Well, also I will point out that the first time I came to Comic Con, I got turne
 Yeah,
 
 [00:03:41] Adam:  
-and. Yeah, I discovered that. I think I've talked about this before.
+And. Yeah, I discovered that. I think I've talked about this before.
 
 [00:03:52] Will:  
 We talked about yeah last week's podcast.
@@ -173,16 +173,16 @@ It was small. Yeah.
 We had a larger area. For everyone else, we had open bar,
 
 [00:04:44] Norm:  
-a photo booth,
+A photo booth,
 
 [00:04:55] Adam:  
-a photo booth, and about a dozen of my costumes on display from past Comic Cons and from my collection.
+A photo booth, and about a dozen of my costumes on display from past Comic Cons and from my collection.
 
 [00:05:01] Will:  
 Yeah, so it was -
 
 [00:05:01] Norm:  
-a little inside baseball and like the party planning, right? We work with you to pick out what costumes you want to bring. You want to bring the stuff that you'd worn at Comic Con, stuff that we'd shown on Tested, some of the projects, and it really was the whole pantheon of your history of costume making.
+A little inside baseball and like the party planning, right? We work with you to pick out what costumes you want to bring. You want to bring the stuff that you'd worn at Comic Con, stuff that we'd shown on Tested, some of the projects, and it really was the whole pantheon of your history of costume making.
 
 [00:05:21] Adam:  
 And actually, I didn't quite realize how much of a pantheon it was until I saw my original Apollo AL7 suit there, looking so shitty.
@@ -209,7 +209,7 @@ So there are people that show up and that just have a splash of one color of mak
 I talked to guys who are like, " Well, you know, a guy an arc reactor on his shirt, which is if you're a dude, probably the easiest Tony Stark out of armor is the easiest costume in the world because I think you can go and buy the arc reactors now. Yeah,
 
 [00:06:15] Adam:  
-it's a shirt with a EL pad in the yeah, wear a battery pack.
+It's a shirt with a EL pad in the yeah, wear a battery pack.
 
 [00:06:18] Will:  
 So, so like from that all the way up to there were people like you said that were in I think Mass Effect armor that they made out of like hard. floor mats. Yeah, it was amazing.
@@ -230,13 +230,13 @@ were wonderful. They were so good.
 And we met a lot of. She was the one with the -
 
 [00:06:29] Will:  
-she was the one with the freaky contacts. Yeah.
+She was the one with the freaky contacts. Yeah.
 
 [00:06:29] Unknown speaker:  
 Oh, my God,
 
 [00:06:39] Adam:  
-she was freaking me out. And the Harley Quinn.
+She was freaking me out. And the Harley Quinn.
 
 [00:06:42] Will:  
 Oh, she was so good. Yeah,
@@ -248,7 +248,7 @@ She had the full face and the it was incredible.
 So people came in costume. I mean, people came from Comic Con. It wasn't just you know hobnobbing with friends and VIPs. It was. Tested members and people from the community and just Comic Con fans,
 
 [00:06:59] Adam:  
-and it served all those purposes. I got to see so many of my favorite people at Comic Con in one place. I have to iterate again how much fun it is to go to parties that I throw and not be drinking.
+And it served all those purposes. I got to see so many of my favorite people at Comic Con in one place. I have to iterate again how much fun it is to go to parties that I throw and not be drinking.
 
 [00:06:59] Will:  
 Yeah.
@@ -263,7 +263,7 @@ I just, I it's like I have the same. Nothing deteriorates throughout the night.
 Norm and I wrapped up at four, and I feel better than I have any Monday morning after Comic Con party that I drank. So,
 
 [00:07:23] Adam:  
-so I kept on. There is a VIP area where I bring my friends, and you know that we I get to spend some time with them. But there is the general area, and I spent probably well over an hour over like five or six times out there taking pictures and talking to attendees, and every conversation followed. I can't say every conversation was similar because they weren't, but they all had this. They were all conversations about making and about passions for costumes and cosplay.
+So I kept on. There is a VIP area where I bring my friends, and you know that we I get to spend some time with them. But there is the general area, and I spent probably well over an hour over like five or six times out there taking pictures and talking to attendees, and every conversation followed. I can't say every conversation was similar because they weren't, but they all had this. They were all conversations about making and about passions for costumes and cosplay.
 
 [00:07:55] Will:  
 Well, the thing I realized early on is that because I was talking to people, I was doing the same thing. We were walking around talking to people. We let tested members in, premium members in an hour before the party opened, so they could get a good shot at pictures and see the costumes and you know talk to us and take pictures and all that stuff before it got like a mob scene in there. And I realized really early on that those that everybody there had at least one axis of interest in common, right? So it's either people who are into cosplay or costumes or making stuff, or at the very least, they were into tested at least for the first like five hours of the party. And it was really neat because we were I like I was like I'm the guy at the party who sits in the corner and is like quietly talking to people he knows because I'm you know I don't like introducing myself it's terrible so you know it was great to see people who were sitting in the corner. Go out and introduce themselves to other people and be like, " Hey, what are you into?" And then they're, " Oh, we have massive shared interest." And
@@ -272,7 +272,7 @@ Well, the thing I realized early on is that because I was talking to people, I w
 Totally,
 
 [00:07:55] Will:  
-it was awesome to make to have that happen.
+It was awesome to make to have that happen.
 
 [00:08:58] Adam:  
 I love having fans share the stories of stuff that they're making, stuff that they're working on, stuff that they learned on Tested. I mean, that was also the depth of the Tested passion was lovely to experience because just so many people had talked about videos where they learned this technique or that thing, or they had a modified modification on something that they learned, and it's just those are my favorite conversations.
@@ -302,7 +302,7 @@ there's a guy we got to put up on the site. Brian Mix, did you get to see him?
 No,
 
 [00:09:58] Adam:  
-he was wearing the Forbidden Planet.
+He was wearing the Forbidden Planet.
 
 [00:10:00] Will:  
 Oh, that was so good.
@@ -311,7 +311,7 @@ Oh, that was so good.
 Okay, so -
 
 [00:10:02] Will:  
-sorry.
+Sorry.
 
 [00:10:02] Adam:  
 He’s just so amazing.
@@ -332,13 +332,13 @@ I know it was fantastic. Anyway, Brian is an amazing maker of replicas. He's got
 Metropolis
 
 [00:10:23] Adam:  
-from Metropolis in his house that he built.
+From Metropolis in his house that he built.
 
 [00:10:23] Norm:  
 Oh, you visited him,
 
 [00:10:23] Adam:  
-and he has the most unbelievable
+And he has the most unbelievable
 
 [00:10:23] Norm:  
 Robby the Robot,
@@ -359,7 +359,7 @@ Destroy all humans.
 He's got C3PO. Anyway,
 
 [00:10:36] Norm:  
-when you were on tour,
+When you were on tour,
 
 [00:10:36] Adam:  
 Tested needs to cover him.
@@ -413,7 +413,7 @@ Oh.
 Also,
 
 [00:11:47] Adam:  
-yeah, Guillermo
+Yeah, Guillermo
 
 [00:11:47] Norm:  
 Guillermo del Toro was there.
@@ -428,7 +428,7 @@ You got to introduce him to the Mecha Hand prop,
 The Mecha Hand?
 
 [00:12:00] Norm:  
-and his face lit up.
+And his face lit up.
 
 [00:12:00] Will:  
 Oh, he's like a small child.
@@ -452,7 +452,7 @@ That’s her.
 Oh my god,
 
 [00:12:34] Adam:  
-she's amazing!
+She's amazing!
 
 [00:12:35] Will:  
 You could have stopped at Indiana Jones' outfit; I would have been great. But it gets better.
@@ -482,7 +482,7 @@ We’ll figure it out.
 But she’s she talked about all the things that she was able. She got this exhibit has some unbelievable things on open display. She has Indiana Jones hat number one, jacket number one,
 
 [00:13:38] Will:  
-good grief.
+Good grief.
 
 [00:13:40] Adam:  
 Nobody knew which was number one until she went to the archives and she said, as the mother. Of this costume looked and remembered, oh, it was this kind of D ring and this kind of zipper, and it could only be this. And the young me who did this movie never would have written that inside the hat, so it can't be this hat. Oh, it's this one. It has to be.
@@ -527,7 +527,7 @@ Yeah. So it's like on every level. It was. I didn't even realize that it's about
 I feel I felt pretty good about how we did it.
 
 [00:15:31] Norm:  
-we can make it bigger and better next year.
+We can make it bigger and better next year.
 
 [00:15:34] Adam:  
 Yeah, totally. We need an area that's quiet next year.
@@ -551,10 +551,10 @@ Wait, I mean, just hold on. Let me ask you a question, Norm. Did you ever, when 
 Oh yeah, the lead singer of Snow Patrol
 
 [00:16:27] Will:  
-really?
+Really?
 
 [00:16:28] Norm:  
-and wasn't on the list, and we had to Google image search his face to confirm that it was him because it's totally one of those things that like I remember that band, I like that band,
+And wasn't on the list, and we had to Google image search his face to confirm that it was him because it's totally one of those things that like I remember that band, I like that band,
 
 [00:16:38] Will:  
 I like Snow Patrol. yeah.
@@ -575,7 +575,7 @@ Yeah, that's fine. Yeah, that's okay. I’m not a big dubstep fan, but it's cool
 Yeah, we talked for a while. He was very, very cool and very sweet. I mean, that's the other thing is you know,
 
 [00:17:26] Will:  
-well, he's a maker too, kind of, right?
+Well, he's a maker too, kind of, right?
 
 [00:17:28] Adam:  
 Yes, yes.
@@ -629,10 +629,10 @@ Like as a movie, as we went over to Tippett's studio and saw both the Cain robot
 Yeah,
 
 [00:19:10] Will:  
-did you know? I mean, so Mark told us the story, which was basically that they wanted to make something that was impossible for Chinese toy factories to knock off two weeks after the movie came out,
+Did you know? I mean, so Mark told us the story, which was basically that they wanted to make something that was impossible for Chinese toy factories to knock off two weeks after the movie came out,
 
 [00:19:22] Adam:  
-and they totally -
+And they totally -
 
 [00:19:23] Will:  
 mission accomplished, guys.
@@ -689,7 +689,7 @@ It was mind blowing. Actually, standing there in front of the Joker's, I'm gonna
 Those looking at the Catwoman mask from Dark Knight Rises,
 
 [00:21:02] Adam:  
-where you can see that it's 3D printed.
+Where you can see that it's 3D printed.
 
 [00:21:02] Will:  
 Oh, dude, you can totally see the lines. It's amazing. The I didn't realize Bane's head was so small. Was the other thing
@@ -704,7 +704,7 @@ Tom Hardy has a small small head, but those Joker masks were every single one of
 It’s just great,
 
 [00:21:22] Will:  
-and there's multiple layers of yeah. It's really good.
+And there's multiple layers of yeah. It's really good.
 
 [00:21:25] Adam:  
 Yeah. The con is overwhelming. You could spend every day here walking the floor, and you wouldn't be able to see everything that's out there.
@@ -749,7 +749,7 @@ Cory Doctorow has been covering tiki bars on Boing Boing for years.
 He's got it
 
 [00:22:30] Will:  
-because he's super into them.
+Because he's super into them.
 
 [00:22:31] Norm:  
 And you know Paul Francis?
@@ -764,7 +764,7 @@ Paul Francis, the guy who runs Chronicles, Chronicle Collectibles, has one of th
 I think it's an obsession for a certain age,
 
 [00:22:46] Adam:  
-and also the number of the list of things that Cory Doctorow is into that are weird and esoteric is so awesomely long.
+And also the number of the list of things that Cory Doctorow is into that are weird and esoteric is so awesomely long.
 
 [00:22:52] Will:  
 Oh, it's yeah, like the most mainstream thing is the haunted mansion at Disney World
@@ -800,7 +800,7 @@ Well, I was gonna say, I mean,
 communal,
 
 [00:23:42] Will:  
-yeah, it's a perfect overlap. I talked to Mike McMasters about this last night, and he was like, " Look, the R2 guys have been on this early because we realize that if one guy learns something about building an R2 and we share it with everyone else, then the 14,000 people that are in the R2 Builders Club get stronger as a whole, and at the most selfish level, like that's motivation to share and share alike.
+Yeah, it's a perfect overlap. I talked to Mike McMasters about this last night, and he was like, " Look, the R2 guys have been on this early because we realize that if one guy learns something about building an R2 and we share it with everyone else, then the 14,000 people that are in the R2 Builders Club get stronger as a whole, and at the most selfish level, like that's motivation to share and share alike.
 
 [00:24:06] Adam:  
 Well, and here's another that I'm going to say because surprisingly they are not horn tooters, but the 501st, right? The group of guys that dress up as stormtroopers and Darth Vader, and then their sister the Rebel Legion, which dresses up as the good guys from Star Wars. Those are all they do all that stuff for charity. None of them get paid. If you bring them to your event, and we've had them come to our events, they refuse payment. They do not want it. They go to hospitals. They go to birthday parties. They help out kids in cancer wards, and they go to fundraisers. I mean, that is absolutely again like the R2 group, the early adopters of the recognition that that kind of passion can be used for a certain awesome kind of activism.
@@ -815,13 +815,13 @@ Very good. Yeah. Very egalitarian, very very sharing across groups. There's nobo
 I had a great talk with a guy who's in the 501st from Calgary last night. I can't remember his name, but we had an extended conversation about making armor. So,
 
 [00:25:06] Adam:  
-and on that note,
+And on that note,
 
 [00:25:07] Will:  
-yeah,
+Yeah,
 
 [00:25:08] Adam:  
-it was. This is we're still only halfway through.
+It was. This is we're still only halfway through.
 
 [00:25:10] Norm:  
 Oh my goodness!
@@ -896,7 +896,7 @@ I hope she walked around saying things like mostly.
 I she didn't she she just yeah it was. What is this? I I just
 
 [00:26:55] Norm:  
-yeah that's that'll be the best.
+Yeah that's that'll be the best.
 
 [00:26:57] Will:  
 Hey, okay.
@@ -935,13 +935,13 @@ To have cocktail napkins.
 Yeah,
 
 [00:27:58] Adam:  
-that's funny. We had drinks made up based on costumes.
+That's funny. We had drinks made up based on costumes.
 
 [00:28:05] Will:  
 Yep, the bartenders were wearing shirts that said. Tested on them,
 
 [00:28:05] Adam:  
-amazing.
+Amazing.
 
 [00:28:05] Will:  
 Yeah, it was bananas.

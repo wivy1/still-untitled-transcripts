@@ -56,7 +56,7 @@ Always skip the first 30 seconds.
 At least. And I think we're good now. So, um, yeah let's talk about getting stuff. We've talked about this a little bit before, like where you find materials,
 
 [00:00:40] Adam:  
-where you find materials, and it's actually interesting that the last couple of years I've been speaking at Maker Faire, and I'll be speaking there again this year
+Where you find materials, and it's actually interesting that the last couple of years I've been speaking at Maker Faire, and I'll be speaking there again this year
 
 [00:00:46] Will:  
 Ooh.
@@ -119,10 +119,10 @@ because people would get a new TV and their old like 1955 Victrola, which was an
 Now, so I'll tell you about looking for raw materials. It's catch as catch can to go through the dumpsters in a neighborhood. However, on a Sunday, driving to an industrial area where there's a lot of companies that make stuff, those dumpsters, if they're not locked, are actually often going to be full of lots of great stuff,
 
 [00:02:42] Will:  
-like functioning computers,
+Like functioning computers,
 
 [00:02:45] Adam:  
-well, or sheets of rubber that other shapes were punched out of scraps of plywood, scraps of acrylic clear plastic, scraps of leather. I've found all of that stuff in industrial parks. The trick is, don't do it at night.
+Well, or sheets of rubber that other shapes were punched out of scraps of plywood, scraps of acrylic clear plastic, scraps of leather. I've found all of that stuff in industrial parks. The trick is, don't do it at night.
 
 [00:03:00] Will:  
 Yeah,
@@ -155,10 +155,10 @@ And it turns out you'll find garage sales.
 Yeah. And -
 
 [00:03:46] Will:  
-especially in the summer,
+Especially in the summer,
 
 [00:03:47] Adam:  
-you can find Craigslist now is a fantastic resource. You can just list off like 10 of them you're going to go to, and again, people will often list that they've got materials and you can get a lot of great stuff there.
+You can find Craigslist now is a fantastic resource. You can just list off like 10 of them you're going to go to, and again, people will often list that they've got materials and you can get a lot of great stuff there.
 
 [00:04:00] Will:  
 I like construction dumpsters too.
@@ -167,7 +167,7 @@ I like construction dumpsters too.
 Construction dumpsters awesome,
 
 [00:04:03] Will:  
-and they're never locked because they're usually those open top ones.
+And they're never locked because they're usually those open top ones.
 
 [00:04:05] Norm:  
 Have you ever gone to a business where you're like, okay, this dumpster is really rich of stuff, but I don't want to, you know, why are they throwing a dumpster when I get it from them when they're done with it? I mean, will they wise up and then not throw that stuff away?
@@ -182,7 +182,7 @@ Or try to sell to?
 I used to live across the street from a rubber company called Darcoid Rubber. They moved out to the East Bay like everybody else did. But back when they were across the street from me, I actually first I would grab stuff out of their dumpster, and then I would just go over and be like, can I buy some more sheets of that stuff you guys punch all the circles out of? And they're like, yeah, and they were just, and then you know, if you get a friendly person over there, they'll just hand you
 
 [00:04:44] Will:  
-if they're going to throw it out,
+If they're going to throw it out,
 
 [00:04:45] Adam:  
 carfuls of crap. Yeah, if you go to
@@ -371,7 +371,7 @@ Yes.
 If you want,
 
 [00:09:46] Adam:  
-yes, exactly.
+Yes, exactly.
 
 [00:09:46] Will:  
 If you want, headliners are good for stuff. Latches and
@@ -389,7 +389,7 @@ Um, yeah, pick, pull,
 Take your own wrenches.
 
 [00:09:57] Adam:  
-are fantastic. Yeah, take your own wrenches. You will lose one there one day, but you'll also find others that people other people have lost. You'll find a never-ending source of sticky change.
+Are fantastic. Yeah, take your own wrenches. You will lose one there one day, but you'll also find others that people other people have lost. You'll find a never-ending source of sticky change.
 
 [00:10:09] Norm:  
 And
@@ -428,10 +428,10 @@ This lamp I bought there. I don't know what a computer refurbisher was doing wit
 Well, and so yeah, like look for places that buy scrap, broken appliances, stuff like that. Call those people because the guy who buy, who buys the broken dishwasher from the people at Lowe's that come and haul your old dishwasher away when they put the new one in,
 
 [00:11:26] Adam:  
-yes,
+Yes,
 
 [00:11:26] Will:  
-like that guy's going to have a bunch of stuff that kind of works, and you might be able to dig around and find some sheet metal or racks or wheels, whatever you need. There's all sorts of weird stuff in that kind of business.
+Like that guy's going to have a bunch of stuff that kind of works, and you might be able to dig around and find some sheet metal or racks or wheels, whatever you need. There's all sorts of weird stuff in that kind of business.
 
 [00:11:36] Adam:  
 So yeah, those are my primary recommendations. You know, the trick is not to get too greedy. Like, don't, and I, look, I dragged home whole cash registers and stuff like that that turned out to look really cool, but it was hard to get parts out of them. Boy, was my roommate pissed off.
@@ -449,7 +449,7 @@ Yeah.
 But like old Blu-ray, or not probably not old Blu-ray players. If you take away part of your Blu-ray player, your parents might get upset with you. But like old VCRs and DVD players and stuff like that have great like tons of little motors that are great for electronic stuff. Computer. If you have old optical drives, they have at least two motors in there that are usually good,
 
 [00:12:17] Adam:  
-absolutely great motors.
+Absolutely great motors.
 
 [00:12:18] Will:  
 They have lasers,
@@ -467,7 +467,7 @@ Beautiful magnets in old computer hard drives.
 Yeah, actually, specifically the swing arm on that goes back and forth to read the read heads has at least two or three really strong rare earth magnets. Always,
 
 [00:12:33] Adam:  
-always. I mean, it's just that's, I have hundreds of those.
+Always. I mean, it's just that's, I have hundreds of those.
 
 [00:12:37] Will:  
 Yeah, they're great. And also, if you're worried about data privacy, then it's a good way to destroy the data on the hard drive before you put it in the landfill. So.
@@ -509,7 +509,7 @@ Exactly.
 Because like I found, well, I mean, I ask you a lot of times, which I know probably gets annoying, but
 
 [00:14:24] Adam:  
-no, no, no, I love dispensing information. It's one of my favorite things.
+No, no, no, I love dispensing information. It's one of my favorite things.
 
 [00:14:28] Will:  
 Well, so, but you can also go into like a carpentry shop, and a lot of times a cabinet maker will say, "Oh yeah, there's three good wood shops here. Here's where you need to go."
@@ -536,7 +536,7 @@ Wow, that was a good one.
 Thank you. You end up understanding something about an industry that you didn't know about before, and so look, there you are wanting to make stuff, and you know you're calling up a cabinet company, and they might be willing to have you sweep up the floors for a few bucks an hour,
 
 [00:15:56] Will:  
-yeah,
+Yeah,
 
 [00:15:56] Adam:  
 One day a week, and then give you a chance to actually cut some wood and learn something.
@@ -575,7 +575,7 @@ Consumables. There's not really an inexpensive intersection to those.
 So go to Michael's or,
 
 [00:16:41] Norm:  
-or if you share.
+Or if you share.
 
 [00:16:42] Adam:  
 Yes. Yeah. Absolutely. You can buy nice small amounts of most things at the hobby store.
@@ -854,10 +854,10 @@ American Science and Surplus. Their mothership store is in Chicago. I have visit
 Scientific supply catalogs are also great. So if you want, if you need like weird shaped glassware and some sort of crazy expensive like distilling column,
 
 [00:25:25] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:25:25] Will:  
-you can get that there. It's the only place you can get that stuff.
+You can get that there. It's the only place you can get that stuff.
 
 [00:25:35] Adam:  
 So, you know, if you want to know what stuff is out there, that's really important to kind of put that in your brain. Get catalogs and start flipping through them. Cabela's is fantastic for just like a broad array of sporting, sporting hardware stuff.
@@ -866,7 +866,7 @@ So, you know, if you want to know what stuff is out there, that's really importa
 What's that too? Old, older ones,
 
 [00:25:50] Adam:  
-absolutely.
+Absolutely.
 
 [00:25:51] Will:  
 Because once you know what something's called, you can find it.

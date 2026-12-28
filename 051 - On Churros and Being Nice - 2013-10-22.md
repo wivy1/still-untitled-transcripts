@@ -11,7 +11,7 @@ Eat the churros. Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I am Adam,
 
 [00:00:25] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:26] Will:  
 Oh, you didn't tell me we weren't doing contractions, guys.
@@ -47,7 +47,7 @@ Churros are weird.
 They're ridgy. Sorry, I don't know what weird anatomy. That's unusual, but
 
 [00:01:03] Adam:  
-what flavor of churro related humor have you indulged in thus far?
+What flavor of churro related humor have you indulged in thus far?
 
 [00:01:07] Will:  
 I can't remember. I remember at one point we needed an excuse to drive around town for a video to test something stupid like 3D data speeds or something. We were like, let's go find a churro, and you know it's surprisingly hard to find a churro in San Francisco outside of the Mission.
@@ -62,7 +62,7 @@ I mean, if you come to a real taqueria, no problem.
 Right,
 
 [00:01:26] Will:  
-but if you go to one of the other taquerias anywhere else throughout the city, nobody has churros, and there's no churro stands.
+But if you go to one of the other taquerias anywhere else throughout the city, nobody has churros, and there's no churro stands.
 
 [00:01:31] Norm:  
 Costco has churros. Costco, Target has churros.
@@ -86,13 +86,13 @@ Do you know, back in '96, '97, my first wife and I were living in the Mission, a
 Something's
 
 [00:01:49] Adam:  
-right in the middle of it all.
+Right in the middle of it all.
 
 [00:01:50] Will:  
 Yeah,
 
 [00:01:50] Adam:  
-and she worked in Palo Alto. And at one point, she called me up, and she was like, " I'm on my way home. Do you want some dinner?" And I said, " Yeah, pick me up a burrito." And she brought me a burrito. And when she brought it in, I said, " There, we must have violated some law for you to have brought a burrito from a mall in Palo Alto into the Mission District."
+And she worked in Palo Alto. And at one point, she called me up, and she was like, " I'm on my way home. Do you want some dinner?" And I said, " Yeah, pick me up a burrito." And she brought me a burrito. And when she brought it in, I said, " There, we must have violated some law for you to have brought a burrito from a mall in Palo Alto into the Mission District."
 
 [00:02:10] Will:  
 Hold on, was it Chipotle?
@@ -113,13 +113,13 @@ into the Mission.
 Yeah,
 
 [00:02:18] Norm:  
-people don't know. People in the Mission don't know how lucky they are to have the Mission burrito.
+People don't know. People in the Mission don't know how lucky they are to have the Mission burrito.
 
 [00:02:23] Adam:  
 Totally,
 
 [00:02:23] Norm:  
-like around the country, you can't get burritos.
+Like around the country, you can't get burritos.
 
 [00:02:27] Will:  
 No, it's going out. It's getting out.
@@ -173,7 +173,7 @@ The food truck burrito, so is a wonderful thing.
 I totally agree. I totally agree. I also particularly love the salsa. At Papalote,
 
 [00:03:58] Will:  
-oh,
+Oh,
 
 [00:03:58] Adam:  
 their burritos are fine. Their super grilled chicken quesadillas are great.
@@ -197,7 +197,7 @@ It's also, that's
 Salsa verde is just like
 
 [00:04:28] Will:  
-the whole El Farolito experience. Not that you guys could hear what we just said.
+The whole El Farolito experience. Not that you guys could hear what we just said.
 
 [00:04:32] Adam:  
 The painting of the rack of lamb. That's what we'll tell you. You can bleep the name, but I'll tell you, yeah, this place is open late, like till four a.m. And in the back is a oil painting.
@@ -221,7 +221,7 @@ Yeah, almost certainly. Look,
 look below. Speaking of comments,
 
 [00:04:56] Norm:  
-oh man, that was excellent.
+Oh man, that was excellent.
 
 [00:04:57] Adam:  
 Do you like that?
@@ -230,10 +230,10 @@ Do you like that?
 That, I saw it coming,
 
 [00:04:59] Will:  
-and yeah, yeah. Well, the first comment is probably that I'm a jerk,
+And yeah, yeah. Well, the first comment is probably that I'm a jerk,
 
 [00:05:04] Adam:  
-right?
+Right?
 
 [00:05:04] Will:  
 Yes.
@@ -260,7 +260,7 @@ And yeah, their whole algorithms that detect what the first comment is and then 
 Wow. So, so
 
 [00:05:34] Will:  
-the top, yeah.
+The top, yeah.
 
 [00:05:34] Adam:  
 So last week, Popular Science.
@@ -269,7 +269,7 @@ So last week, Popular Science.
 Maybe a few weeks ago. By now,
 
 [00:05:38] Adam:  
-what's that? Is it a few weeks ago?
+What's that? Is it a few weeks ago?
 
 [00:05:39] Will:  
 Well, this will be. Okay, we're recording this from the distant past. No, no, no. Oh, it's the last. It's a few week week last week for us.
@@ -281,7 +281,7 @@ Got it.
 But maybe a few weeks ago for people. By the time I might post this one next week, which is going to really confuse people when I disappear again two weeks from now. But anyway,
 
 [00:05:52] Adam:  
-the venerable hundred and some
+The venerable hundred and some
 
 [00:05:54] Will:  
 44 year old,
@@ -308,7 +308,7 @@ It wasn't even that. It was just. It was just the battle against science that ha
 Yes.
 
 [00:06:30] Will:  
-in a kind of organized way.
+In a kind of organized way.
 
 [00:06:30] Adam:  
 Right.
@@ -320,10 +320,10 @@ Has been scientifically shown to change people's opinions
 Yes.
 
 [00:06:38] Will:  
-about the things that are being said in the articles,
+About the things that are being said in the articles,
 
 [00:06:40] Norm:  
-except that it doesn't, because that's not what the study says at all.
+Except that it doesn't, because that's not what the study says at all.
 
 [00:06:44] Will:  
 Right. That's the. This is the where it all breaks. down.
@@ -332,7 +332,7 @@ Right. That's the. This is the where it all breaks. down.
 So after I tweeted the article that I'd found about PopSci, I tweeted the rebuttal that the article doesn't say that, but. After reading their analysis, I'm not convinced. Well, first of all,
 
 [00:06:58] Norm:  
-well, let's say what the study said.
+Well, let's say what the study said.
 
 [00:06:59] Will:  
 Yeah.
@@ -350,7 +350,7 @@ Right.
 And they.
 
 [00:07:09] Adam:  
-and it was a fake article.
+And it was a fake article.
 
 [00:07:09] Norm:  
 Right. And they put two sets of comments in front of the subjects. One very pro, one very anti.
@@ -395,7 +395,7 @@ Go ahead.
 Yeah. So,
 
 [00:08:23] Will:  
-sorry,
+Sorry,
 
 [00:08:23] Adam:  
 I want to read the actual study. That's the next stage that I would like to do. But I do see that the other thing they said in the popular in the PopSci press release was, unfortunately, things that are already decided get redebated constantly in the comment section, like evolution and global warming. And I could imagine being at the head of a science magazine thinking, " Jesus Christ, when will these nutjobs?" I'm talking to you, nutjobs. Stop coming out of the woodwork and denying evolution and anthropogenic warming.
@@ -404,7 +404,7 @@ I want to read the actual study. That's the next stage that I would like to do. 
 So
 
 [00:09:01] Adam:  
-that is the right term, anthropogenic, right?
+That is the right term, anthropogenic, right?
 
 [00:09:02] Will:  
 People caused
@@ -437,10 +437,10 @@ This is for the good of everyone, yes, that wants to have an intelligent convers
 moderate them.
 
 [00:09:38] Will:  
-yes,
+Yes,
 
 [00:09:38] Norm:  
-isn't that a manpower issue? If you start, if you have the policy that you are going to moderate, then you have to do it for everything.
+Isn't that a manpower issue? If you start, if you have the policy that you are going to moderate, then you have to do it for everything.
 
 [00:09:44] Adam:  
 So that's fine. And I do think that's fine. And now I will give the counterpoint, which is the my particular favorite home of balanced debate on the web, and I've said this before on this podcast is MetaFilter.
@@ -473,7 +473,7 @@ You know, when I went to reload, it had already been taken out.
 Gone, yeah,
 
 [00:10:32] Adam:  
-and they delete a lot of front page posts. They delete. I don't know how many. I've had front page posts deleted for not holding to the rules of Metafilter, and I agreed with their reason after I read it. It's just also all to the point of it is possible to moderate to get a real balanced debate.
+And they delete a lot of front page posts. They delete. I don't know how many. I've had front page posts deleted for not holding to the rules of Metafilter, and I agreed with their reason after I read it. It's just also all to the point of it is possible to moderate to get a real balanced debate.
 
 [00:10:51] Norm:  
 But you can't moderate forever. An article will still exist, you know, a year from now, two years from now, and people will still be commenting.
@@ -542,13 +542,13 @@ Yeah, that's the right approach.
 Yeah, it was a plot point on the newsroom. Also,
 
 [00:12:54] Adam:  
-oh, was it?
+Oh, was it?
 
 [00:12:54] Norm:  
 Yeah, yeah, Will McAvoy was very in season one. He was incensed by the comments on their site. And
 
 [00:13:01] Adam:  
-well, this is if you want to crawl back. I love Aaron Sorkin. If I am graced with enough like wonderfulness for you to actually listen to this podcast, I will say I love everything you've ever done. But Aaron Sorkin has a very complicated relationship to the World Wide Web, going all the way back to Sports Night, exemplified deeply in The West Wing.
+Well, this is if you want to crawl back. I love Aaron Sorkin. If I am graced with enough like wonderfulness for you to actually listen to this podcast, I will say I love everything you've ever done. But Aaron Sorkin has a very complicated relationship to the World Wide Web, going all the way back to Sports Night, exemplified deeply in The West Wing.
 
 [00:13:23] Will:  
 So, so I mean, so what's the underlying problem with comments? Because the PopSci thing is just an example. It seems to me that there is a overall lack of civility that has arisen on the internet.
@@ -590,10 +590,10 @@ People are uncivil between each other in cars for the same reason. I think that 
 Well, and
 
 [00:14:12] Adam:  
-they're distanced from the person that they're angry at.
+They're distanced from the person that they're angry at.
 
 [00:14:16] Will:  
-you see a car, not a person.
+You see a car, not a person.
 
 [00:14:17] Norm:  
 The people in cars, yeah, had to be accountable for their actions and what they said in cars.
@@ -602,7 +602,7 @@ The people in cars, yeah, had to be accountable for their actions and what they 
 That's a CollegeHumor skit,
 
 [00:14:23] Adam:  
-right? Oh my god.
+Right? Oh my god.
 
 [00:14:26] Will:  
 Five guys walking down a hall.
@@ -617,7 +617,7 @@ Nice turn, jackass.
 I hope you die. Yeah. I think people feel totally protected, and the lack of civility. I mean, to call it a lack of civility is in and of itself way underpinning how how. I mean, it's horrifying what goes on in the comment sections in some places. So,
 
 [00:14:48] Norm:  
-how does how's this problem solved? Is it just getting rid of anonymity, or is it?
+How does how's this problem solved? Is it just getting rid of anonymity, or is it?
 
 [00:14:52] Adam:  
 I don't think it's getting rid of anonymity as it is as much as a thing that most websites have the comments and they're just something that sits there, and then, you know, a machine allows them to load and people to put them up.
@@ -638,7 +638,7 @@ substantially smaller.
 half size
 
 [00:15:44] Norm:  
-comments per article.
+Comments per article.
 
 [00:15:45] Will:  
 Comments per article.
@@ -650,7 +650,7 @@ Yes,
 but they're also so I spoke to some people on the web after this PopSci, I think because I kind of took a stand on Twitter and said, hey, look, this is they're throwing out something that can be incredibly valuable and have had interesting conversations with people at similar publications, and there is a concerted effort by specifically by the climate change deniers, yes, and anti-abortion people and intelligent design, yeah, teachers to go out and seek out publications like PopSci. No, no, it's actually even publication by publication basis. There's like there are mailing lists to say, hey, there's an article here that we need to go get. Right, it's on AOL, on PopSci, on, MSN, on CNN, on TED, TED talks. Yeah, like they go and attack TED talk comments, and it's a concerted thing, but it's very similar to the kind of human driven spam that you see on other message boards on other sites. So you see things like. Man United football, yeah. It's
 
 [00:16:46] Norm:  
-or on the other side people spamming Fox News, yeah, and skewing polls on cable news channels.
+Or on the other side people spamming Fox News, yeah, and skewing polls on cable news channels.
 
 [00:16:52] Will:  
 Absolutely, Baba Booey. It's a tough problem.
@@ -674,10 +674,10 @@ Exactly.
 Exactly. There's no solution. How about having common sense and you know when you read comments, being able to filter and think about
 
 [00:17:25] Will:  
-well
+Well
 
 [00:17:25] Norm:  
-the substance of the comments.
+The substance of the comments.
 
 [00:17:27] Adam:  
 I don't.
@@ -698,7 +698,7 @@ Oh right.
 So comments are just a flat threaded file. Of the most recent thing at the top,
 
 [00:17:50] Adam:  
-right?
+Right?
 
 [00:17:50] Will:  
 Or so that what that ends up happening is the people with the loudest voices end up seeing more and more, or being seen more.
@@ -716,7 +716,7 @@ Well, you can, that's, you can sort
 sort by upvotes or time,
 
 [00:18:17] Norm:  
-or sort by controversy.
+Or sort by controversy.
 
 [00:18:19] Adam:  
 Okay. See, on Metafilter, it is literally time, yeah. And you're starting at the earliest one and moving down. And I got so used to that at my first few weeks on Metafilter, it's like I can't parse this stuff at all. However, I sort by upvotes, and it means that when I click on a thing that's I wonder if this article, I wonder if this headline is actually true. I know that the top thing is likely to be the most useful information in the Reddit article, and I really appreciate that.
@@ -725,7 +725,7 @@ Okay. See, on Metafilter, it is literally time, yeah. And you're starting at the
 Well, that's what I want. Yeah. Like if I if I'm looking at comments, I want to see. Hey, somebody else took the time to go out and vet this, and yes, it's correct. But the
 
 [00:18:51] Norm:  
-people vetting again, it could be the mobs.
+People vetting again, it could be the mobs.
 
 [00:18:53] Adam:  
 Totally could. It absolutely could. But Reddit, while a very diverse community, the largest portion of the time seems to be properly vetted, as far as I've determined. I haven't done that kind of experiment.
@@ -764,16 +764,16 @@ The tools that they need to moderate that community. So there is the popularity 
 And there have been studies that say that you reach a snowball where you know people see an upvote and they click an upvote because
 
 [00:20:13] Adam:  
-right, that's
+Right, that's
 
 [00:20:14] Norm:  
-the populist thing.
+The populist thing.
 
 [00:20:14] Will:  
 And I mean, there is probably a comments event horizon beyond which no, beyond which the size of the site gets so large that no intelligent conversation, can exist.
 
 [00:20:23] Norm:  
-the most intelligent comment could be buried there because it's not reached that.
+The most intelligent comment could be buried there because it's not reached that.
 
 [00:20:27] Will:  
 If I get -
@@ -821,10 +821,10 @@ I really hope they are
 studying comment culture and
 
 [00:22:17] Adam:  
-well, and also how it
+Well, and also how it
 
 [00:22:20] Norm:  
-and what systems work best.
+And what systems work best.
 
 [00:22:22] Adam:  
 And I must say, I in general don't read comments on articles unless I want to like unless it's a certain kind of article, and I think, oh, I want to read some nut jobs take on this shit. And then I'll go in and read gleeful troll bait and watch people get unhinged.
@@ -851,7 +851,7 @@ That's absolutely true. Especially, and I find on the web these days more and mo
 Yeah,
 
 [00:23:05] Adam:  
-right. So they're like, this is blah blah blah blah blah blah blah blah blah, and then they'll give one more fact, and then they're done. And I'm like, that's we're just getting started.
+Right. So they're like, this is blah blah blah blah blah blah blah blah blah, and then they'll give one more fact, and then they're done. And I'm like, that's we're just getting started.
 
 [00:23:15] Will:  
 Yeah.
@@ -875,19 +875,19 @@ I agree with that. I agree with that in theory.
 Now, it -
 
 [00:23:46] Will:  
-but you have to maintain it.
+But you have to maintain it.
 
 [00:23:47] Adam:  
 Yes,
 
 [00:23:48] Norm:  
-is it worth getting worked up about the comments?
+Is it worth getting worked up about the comments?
 
 [00:23:51] Adam:  
 I totally think it is. I think that I take personal umbrage at a network of people attempting to deny science.
 
 [00:24:00] Norm:  
-well, yes, the that type of gaming. system.
+Well, yes, the that type of gaming. system.
 
 [00:24:02] Adam:  
 I think that is absolutely - gaming the system is absolutely something that is worth getting worked up over because yeah, it's worth getting worked over.
@@ -899,7 +899,7 @@ Well,
 worked up over,
 
 [00:24:12] Will:  
-and at the same time, the people for a fairly long time, I was in the don't read the comments school, which is as somebody who puts video of himself on the internet is a healthy thing to do. I
+And at the same time, the people for a fairly long time, I was in the don't read the comments school, which is as somebody who puts video of himself on the internet is a healthy thing to do. I
 
 [00:24:22] Adam:  
 never read the comments about myself. I can, I, you know, what Chris Hardwick calls it, cutting.
@@ -917,7 +917,7 @@ So I was of the school that yeah, wait, comments were a complete waste of time. 
 Yeah.
 
 [00:24:59] Will:  
-and actually were upset that we lacked some of the features that other sites in our network had, and wanted more opportunity to contribute. And this was a new experience for me.
+And actually were upset that we lacked some of the features that other sites in our network had, and wanted more opportunity to contribute. And this was a new experience for me.
 
 [00:25:07] Adam:  
 Yeah.
@@ -926,7 +926,7 @@ Yeah.
 And by normal people saying no, I'm not going to deal with the trolls. I'm going to go to Twitter where there's a block button or Facebook and have those same conversations on thing Facebook and Twitter feeds that are linked to those articles rather than attached to them has fractured those conversations a ton, and it means that they just don't happen as much. And it also means that the only people left on the comments are the marginalized weirdos,
 
 [00:25:31] Adam:  
-right?
+Right?
 
 [00:25:31] Will:  
 That don't believe in things that are pretty obviously true. And I think by not taking time to participate in those conversations and not hit the report abuse button or the thumbs down button or whatever, we're contributing to the problem even by inaction. So I think you know good people should spend time in the comments.
@@ -938,7 +938,7 @@ I do too. You, and your point about good people spending time in the comments is
 I don't think you should spend eight hours a day in the comments. No, no,
 
 [00:26:01] Norm:  
-no, it's part of the responsibility.
+No, it's part of the responsibility.
 
 [00:26:03] Adam:  
 I have definitely thought of piping in here and there, and sometimes don't because I think ah, this is just going to be I'm pissing into the wind.
@@ -1016,34 +1016,34 @@ and just to be clear, always welcome constructive criticism.
 Always welcome constructive criticism.
 
 [00:29:08] Will:  
-even even if you're rude with it. I'm okay if the - because we are not we make mistakes all the time.
+Even even if you're rude with it. I'm okay if the - because we are not we make mistakes all the time.
 
 [00:29:14] Adam:  
 100%,
 
 [00:29:15] Will:  
-but
+But
 
 [00:29:16] Adam:  
-but Twitter because people know that I'm going to respond. I'm could respond to their tweet.
+But Twitter because people know that I'm going to respond. I'm could respond to their tweet.
 
 [00:29:24] Will:  
 You're going to see it,
 
 [00:29:25] Adam:  
-yeah. There is a level of civility on Twitter in general, at least in my experience. That I find really refreshing on the web,
+Yeah. There is a level of civility on Twitter in general, at least in my experience. That I find really refreshing on the web,
 
 [00:29:35] Will:  
-and because it's because each person's experience on Twitter and Facebook too, for that matter, is tailored to them. If somebody doesn't like you, the only way they're going to see you is if somebody else that they follow retweets you,
+And because it's because each person's experience on Twitter and Facebook too, for that matter, is tailored to them. If somebody doesn't like you, the only way they're going to see you is if somebody else that they follow retweets you,
 
 [00:29:46] Norm:  
-and they face the repercussion of the block.
+And they face the repercussion of the block.
 
 [00:29:48] Will:  
 Right,
 
 [00:29:48] Norm:  
-which means not only do you not see there, they can't see what you post.
+Which means not only do you not see there, they can't see what you post.
 
 [00:29:51] Adam:  
 I block a lot.
@@ -1055,7 +1055,7 @@ I block a lot.
 I will tell you, I block a lot if someone says something really shitty, and I don't mind being disagreed with. I get disagreed with a lot, and for instance, when I posted that PopSci article, I immediately got a rebuttal, and I posted that too, and that's like I'm happy to show both sides of the debate and still say that I'm not sure where I fall, and this conversation's part of coming to that, right? But definitely, when people say crappy things, I totally
 
 [00:30:17] Will:  
-right. It's not worth the time. Like when if you have a limited amount of time to spend on stuff like Twitter and talking to people, why spend it with people who are pissed off at you and don't like you? When you can spend it with somebody who's going to be excited to talk to you.
+Right. It's not worth the time. Like when if you have a limited amount of time to spend on stuff like Twitter and talking to people, why spend it with people who are pissed off at you and don't like you? When you can spend it with somebody who's going to be excited to talk to you.
 
 [00:30:28] Adam:  
 Exactly.
@@ -1073,7 +1073,7 @@ Well, and just to be clear, if you want to go and have a horrible conversation w
 On your particular subreddit,
 
 [00:31:01] Will:  
-you can go to 4chan, wherever you want. It's all there. It's all. I mean, and I know there's lovely conversations that happen on 4chan. I don't want to denigrate everything we do with 4chan, but like, there's,
+You can go to 4chan, wherever you want. It's all there. It's all. I mean, and I know there's lovely conversations that happen on 4chan. I don't want to denigrate everything we do with 4chan, but like, there's,
 
 [00:31:12] Adam:  
 please don't hurt me, 4chan.

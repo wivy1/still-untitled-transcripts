@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:07] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:08] Will:  
 We're doing something different today, guys. In case you didn't notice, the enormous headshots. This is the exact opposite of what we normally do. When I think about it, because normally it's one really wide shot from far away that you can kind of see a bunch of detail in the room, but can't really see us. And now we have these really ridiculous. If you're watching the video, we have these ridiculous three large headshots framed.
@@ -80,7 +80,7 @@ I'm waking up in a new place every day, and in contrast to the last time we did 
 Well, like I can understand why people who are after seeing what it's like on the bus on the tour bus because you're on like a rock star tour bus now. I can totally understand why people who are
 
 [00:03:37] Adam:  
-like totally broke
+Like totally broke
 
 [00:03:37] Will:  
 touring a lot.
@@ -194,7 +194,7 @@ And the marine toilet was the thing that turned me off of the whole deal. I just
 Wow,
 
 [00:09:56] Will:  
-wow.
+Wow.
 
 [00:09:57] Adam:  
 Don't you just have to like stick a hose in it and pump it out once a week or once a month or something?
@@ -215,7 +215,7 @@ Yeah, why not? Why not? I just watched a very cool movie last night called Europ
 It's found footage.
 
 [00:10:45] Adam:  
-the documentary. Yeah, it's a found footage film. And it's good. It it's low budget is clearly visible in a bunch of ways.
+The documentary. Yeah, it's a found footage film. And it's good. It it's low budget is clearly visible in a bunch of ways.
 
 [00:10:56] Will:  
 Like in a bad way or an okay way?
@@ -230,7 +230,7 @@ Oh, so you have to describe let the people know it's a space exploration movie. 
 Yes, it's set in the future. A manned mission of, I think, eight astronauts to one of the moons of Jupiter, Europa, to do samples of the water under the ice on Europa, and hopefully to see if there is life on the planet. Of course, that's where the drama comes in. It's a
 
 [00:11:34] Will:  
-oh, go ahead.
+Oh, go ahead.
 
 [00:11:35] Adam:  
 It's like an 18 month 18 month trip, so you bounce back and forth in time a bit. Testimonials from the astronauts, right to a camera, footage from all over the space station from fixed cameras, each one labeled every time you cut to it, and it is really well constructed. It's a sophisticated and well constructed film. Like I said, some of its budget shows up in some of the CG shots of the exterior of the capsule. I think they're CG, even if they're model shots, they're still pretty low res. Like the model making isn't. Isn't as tight as I would have expected.
@@ -260,7 +260,7 @@ No, no, no, no. Moon was a far higher budget look than this.
 Okay,
 
 [00:13:29] Adam:  
-but that's not to say that you know. I guess when we think low budget, often we think things that are dumbly obvious.
+But that's not to say that you know. I guess when we think low budget, often we think things that are dumbly obvious.
 
 [00:13:38] Will:  
 I think Capricorn One. You know.
@@ -275,7 +275,7 @@ They wrote the movie so they could work around the low budget. Like you said, th
 Yeah, exactly, exactly. They have a spinning capsule,
 
 [00:14:35] Norm:  
-exactly. So they didn't have to have zero gravity for the whole movie, right? And you said it was a documentary at the beginning. It is kind of documentary because the whole movie is framed from a looking back at the mission and looking back at the found footage with commentary from people on Earth, which is a cool perspective of you know how do you communicate with people on an 18-month mission.
+Exactly. So they didn't have to have zero gravity for the whole movie, right? And you said it was a documentary at the beginning. It is kind of documentary because the whole movie is framed from a looking back at the mission and looking back at the found footage with commentary from people on Earth, which is a cool perspective of you know how do you communicate with people on an 18-month mission.
 
 [00:14:55] Adam:  
 Exactly. Exactly. I will say that having just read, it has a dramatist's idea of what space exploration is like and what astronauts are like. And having just spent some time with Commander Chris Hadfield and having read his book, " An Astronaut's Guide to Life on Earth," I happen to know. That astronauts are nothing like the characters portrayed in this movie. At one point something goes beep, and someone in the crew goes, " What the hell was that?" And the fact is, is at NASA they have such a culture of training for every possible worst case scenario. That's all they do is train and make mistakes and go over those mistakes until when they're actually in space, everything that happens is expected, even the things they didn't expect. And you don't get to be an astronaut unless you respond coolly to large pressures. They learned early on with some of the Mercury and early Apollo flights that there were specific personality types that turned out did not make great astronauts. So by this point in the future, the idea that people would be like, " Shut up! What's going on?" in the middle of a landing, it just wouldn't ever happen.
@@ -416,7 +416,7 @@ Michael Cera is my new hero.
 Did you see? So This Is the End also was the last movie rented at a blockbuster. That movie
 
 [00:19:36] Will:  
-that didn't happen by accident.
+That didn't happen by accident.
 
 [00:19:38] Norm:  
 Are you sure?
@@ -497,7 +497,7 @@ See, Adam, I think that because there's a guy for the Atlantic looking up Netfli
 Yeah,
 
 [00:20:51] Norm:  
-it's really funny that you know how they can categorize
+It's really funny that you know how they can categorize
 
 [00:20:55] Will:  
 raunchy independent late night comedies.
@@ -509,7 +509,7 @@ Oh yeah, or talking animals are judgmental too or something like that, like some
 Yeah,
 
 [00:21:16] Norm:  
-and you think of
+And you think of
 
 [00:21:17] Will:  
 movies almost.
@@ -584,7 +584,7 @@ He was in Assassination of Jesse James by the Coward Robert Ford
 Oh, really?
 
 [00:22:23] Will:  
-which is a great movie.
+Which is a great movie.
 
 [00:22:24] Adam:  
 Is it really?

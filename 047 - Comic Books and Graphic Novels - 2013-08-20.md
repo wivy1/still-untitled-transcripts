@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Adam:  
 We're getting really good at that.
@@ -35,7 +35,7 @@ they'll be there.
 The flash mob,
 
 [00:00:31] Norm:  
-the flash mob will be up by the time they watch this.
+The flash mob will be up by the time they watch this.
 
 [00:00:33] Adam:  
 Fantastic.
@@ -77,7 +77,7 @@ But when you're up grabbing your Master and Commander uniform and you have this 
 Yes,
 
 [00:01:07] Norm:  
-they could spot the names like Vader, Vader. Tell me about that. We'll tell them about that some other time.
+They could spot the names like Vader, Vader. Tell me about that. We'll tell them about that some other time.
 
 [00:01:14] Adam:  
 Yeah, we should go on a tour of the costumes at some point. So this is part of a. Yeah, I had pieces of costumes all over the place, just drifting here and there, and I didn't have a centralized way to store them. I had a clothing rack upstairs, but you know it rapidly gets filled, and then stuff falls through the cracks because a lot of costumes have props. Where do those props go? So that's me buying a bunch of nice, robust wardrobes with clear fronts on Amazon for about $10 a piece. I bought two cases of them, and I've been slowly just every time I find a costume part, I get on a ladder and throw it in the place that it goes. And eventually, my goal is to archive all of it and actually serial number it and note that what's in the collection. I have custom clothing labels I had printed up. Of the Adam Savage costume collection, with a space for a number and the item itemization, and then pictures of it, because you know I meticulously gathered that my V for Vendetta costume has a bunch of parts, and they're all super accurate. Many of them from the actual film, and so I want to. I'm the only one that knows what parts came from the real place and what parts are replicas.
@@ -89,13 +89,13 @@ It's one of those things. The other cosplayers, some people assemble their costu
 Yes,
 
 [00:02:34] Will:  
-like a bunch of mannequins.
+Like a bunch of mannequins.
 
 [00:02:35] Adam:  
 Well, so that is the other thing is I want to do that at some point. Lord, I mean, what I've got here that I could just take to a gallery and put up,
 
 [00:02:43] Norm:  
-right? And it'd be this meta exhibit because it's not like going to a like the cost like the props from the movie. It's like these are the costumes that you've made and you've worn. Yeah, everyone has such stories.
+Right? And it'd be this meta exhibit because it's not like going to a like the cost like the props from the movie. It's like these are the costumes that you've made and you've worn. Yeah, everyone has such stories.
 
 [00:02:54] Adam:  
 Yes. And for me, getting them up getting the costumes up onto mannequins involves. So I have some mannequins. Real mannequins are a pain in the ass because they're not very poseable. They're heavy. They're they don't love standing up.
@@ -119,10 +119,10 @@ I mean, for $700, I'll just put the costume on and stand there.
 But I would really like more costumes standing here, and I think I'm going to take one of the poseables and hang the Rocketeer in full backpack mode here
 
 [00:03:46] Will:  
-in flight
+In flight
 
 [00:03:46] Adam:  
-in flight
+In flight
 
 [00:03:49] Will:  
 Have him ride the Hammerhead.
@@ -137,7 +137,7 @@ There you go, Slim Pickens should ride the Hammerhead.
 Yee-haw.
 
 [00:03:58] Norm:  
-that's wonderful.
+That's wonderful.
 
 [00:04:00] Adam:  
 By the way, we were talking about Kubrick last time.
@@ -209,7 +209,7 @@ Look at Slim Pickens' filmography sometime. Just come back in like four hours wh
 I know
 
 [00:05:21] Will:  
-it's amazing.
+It's amazing.
 
 [00:05:22] Adam:  
 It's a mile long.
@@ -263,7 +263,7 @@ So. I want to talk about Comic Con as a way to talk about comic books.
 Oh,
 
 [00:07:10] Norm:  
-so let's just talk about comic books.
+So let's just talk about comic books.
 
 [00:07:13] Adam:  
 Okay.
@@ -308,7 +308,7 @@ I'll go to the comic book store and I'll just be like, " What? What don't I have
 okay,
 
 [00:08:46] Adam:  
-which is done with Bill Sienkiewicz, and one of the best graphic novels ever written. Am I given to hyperbole? The answer is yes.
+Which is done with Bill Sienkiewicz, and one of the best graphic novels ever written. Am I given to hyperbole? The answer is yes.
 
 [00:08:53] Will:  
 There's a penchant for that around the table.
@@ -320,10 +320,10 @@ So Frank Miller is I'm huge on Frank Miller. Just I love all of them
 All the Sin Cities.
 
 [00:09:03] Adam:  
-and yeah Alan Moore as well
+And yeah Alan Moore as well
 
 [00:09:05] Will:  
-yeah
+Yeah
 
 [00:09:05] Adam:  
 Neil Gaiman
@@ -338,10 +338,10 @@ early adopter of Sandman.
 Sandman was one of those things that when I picked up a trade, and I read the first like four pages, and I, by the time I got to the end of the first issue in the trade, I was on Amazon, and I'd ordered all of the absolutes that existed to date, and like I just sit through, and I mean they're just gorgeous,
 
 [00:09:25] Adam:  
-they're amazing. The compendium now the big
+They're amazing. The compendium now the big
 
 [00:09:28] Norm:  
-so that's the absolutes
+So that's the absolutes
 
 [00:09:29] Adam:  
 set, yeah,
@@ -350,13 +350,13 @@ set, yeah,
 So it's the, but yeah
 
 [00:09:30] Norm:  
-yeah absolutes are DC's big.
+Yeah absolutes are DC's big.
 
 [00:09:32] Adam:  
 Oh right right
 
 [00:09:32] Norm:  
-they blow it up because the comics are drawn at the big at that size.
+They blow it up because the comics are drawn at the big at that size.
 
 [00:09:36] Will:  
 When they re- do they recolor like there's the coloring is better on that stuff, it seems like,
@@ -365,19 +365,19 @@ When they re- do they recolor like there's the coloring is better on that stuff,
 They do some recolor. Sometimes,
 
 [00:09:39] Will:  
-yeah
+Yeah
 
 [00:09:40] Adam:  
-or they'll yeah they'll recolor time it because like the color timing the coloring is amazing.
+Or they'll yeah they'll recolor time it because like the color timing the coloring is amazing.
 
 [00:09:46] Will:  
 As we've established yeah
 
 [00:09:47] Norm:  
-so the funny thing is we've talked about movies a lot on this podcast and we're all big movie buffs but there's a huge parallel in the way you ingest movies and comics and also the way those industries have like tier you know different genres and highbrow lowbrow
+So the funny thing is we've talked about movies a lot on this podcast and we're all big movie buffs but there's a huge parallel in the way you ingest movies and comics and also the way those industries have like tier you know different genres and highbrow lowbrow
 
 [00:10:04] Adam:  
-and these are genres that get translated between each other a lot and between, and we're all readers as well between books and they're all incredibly different mediums I know that's like Tautologically, almost stupid to say, but like there are things that you could tolerate from a comic book, from the layout of a comic book, ridiculous bits of dialogue that don't that you couldn't hear anyone say.
+And these are genres that get translated between each other a lot and between, and we're all readers as well between books and they're all incredibly different mediums I know that's like Tautologically, almost stupid to say, but like there are things that you could tolerate from a comic book, from the layout of a comic book, ridiculous bits of dialogue that don't that you couldn't hear anyone say.
 
 [00:10:27] Will:  
 It's like video games.
@@ -410,7 +410,7 @@ Batman - and Robin, Batman Forever.
 Holy rusted metal island, and it's a
 
 [00:10:45] Norm:  
-it's holy.
+It's holy.
 
 [00:10:46] Will:  
 It is an island that is full of holes.
@@ -446,7 +446,7 @@ No.
 Oh,
 
 [00:11:10] Adam:  
-before that.
+Before that.
 
 [00:11:11] Norm:  
 Oh.
@@ -476,13 +476,13 @@ So, the comic books you guys all mention, and a lot of people did start with Fra
 It was
 
 [00:12:00] Norm:  
-in late
+In late
 
 [00:12:01] Adam:  
 Mm-hmm.
 
 [00:12:01] Norm:  
-in terms of the tone of comics.
+In terms of the tone of comics.
 
 [00:12:04] Adam:  
 Right. Um.
@@ -518,7 +518,7 @@ Okay.
 And totally like talked to me about the joys of serial reading stuff every month, and you know,
 
 [00:13:15] Will:  
-well, they're like soap operas.
+Well, they're like soap operas.
 
 [00:13:15] Adam:  
 Yeah,
@@ -527,7 +527,7 @@ Yeah,
 I mean, it is all character
 
 [00:13:17] Norm:  
-and no plot. One writer said. All that matters is the first page and the last page of a comic book.
+And no plot. One writer said. All that matters is the first page and the last page of a comic book.
 
 [00:13:22] Adam:  
 Really?
@@ -563,13 +563,13 @@ Right, right, right.
 The maxi series,
 
 [00:14:55] Adam:  
-for example,
+For example,
 
 [00:14:55] Norm:  
-just like if you watch like a BBC television show they're not going to drag it on forever. You are going to have the story
+Just like if you watch like a BBC television show they're not going to drag it on forever. You are going to have the story
 
 [00:15:01] Will:  
-three episodes of Sherlock,
+Three episodes of Sherlock,
 
 [00:15:02] Norm:  
 maybe a year or two, and that's it. And then you can buy the compendium.
@@ -584,7 +584,7 @@ So that, like the American Splendor, or Crumb days?
 Uh, no, long before,
 
 [00:15:39] Norm:  
-even before the [unclear: world / one]?
+Even before the [unclear: world / one]?
 
 [00:15:40] Adam:  
 long before and totally influenced. I mean, if you talk to Art Spiegelman, you talk to Chris Ware, you talk to Dan Clowes, they would all say Krazy Kat is a primordial and vital influence, just alongside Winsor McCay, Little Nemo, and all of that early early American Sunday Sunday spreads
@@ -641,7 +641,7 @@ It's written by Warren Ellis.
 Yeah,
 
 [00:18:07] Norm:  
-and it's about a, it's future techno.
+And it's about a, it's future techno.
 
 [00:18:11] Will:  
 It's Hunter Thompson in the year 3000.
@@ -650,7 +650,7 @@ It's Hunter Thompson in the year 3000.
 Ah,
 
 [00:18:13] Will:  
-right. So
+Right. So
 
 [00:18:15] Adam:  
 I'm a huge. Have we talked? We haven't talked about it.
@@ -665,7 +665,7 @@ Yeah, Hunter Thompson bookmark.
 The Spider Jerusalem is the guy's name,
 
 [00:18:27] Adam:  
-and that is a great name.
+And that is a great name.
 
 [00:18:28] Will:  
 And he, but anyway, so Darick Robertson. Somebody asked him on Twitter and this is one of the other great things about comics: is the most of the many of the artists and writers are accessible on Twitter,
@@ -683,7 +683,7 @@ Yeah.
 And Hero Con and some stuff like that that that are very much
 
 [00:19:00] Adam:  
-much more about comics.
+Much more about comics.
 
 [00:19:00] Will:  
 big big con about comics that are not Comic Con.
@@ -704,10 +704,10 @@ The other one that I know falls in for me fell in the there'll be water if God w
 Same writer. So Warren Ellis, 26 issues, and that's the one that came out. A year like it took five years for
 
 [00:19:25] Adam:  
-wow
+Wow
 
 [00:19:25] Norm:  
-it to come out, come out and the idea is that it's set in this like a universe that where other superheroes live
+It to come out, come out and the idea is that it's set in this like a universe that where other superheroes live
 
 [00:19:33] Will:  
 it's a meta, metaverse kind of yeah
@@ -716,16 +716,16 @@ it's a meta, metaverse kind of yeah
 It's about people who are archaeologists of pop culture of the 20th century so a secret organization and they study artifacts like Godzilla and they the myths of like Hong Kong revenge dramas I think you really like it.
 
 [00:19:48] Will:  
-but it's a universe where that stuff's real
+But it's a universe where that stuff's real
 
 [00:19:50] Adam:  
-oh okay
+Oh okay
 
 [00:19:50] Will:  
-it's very meta and weird and Warren Ellis is great
+It's very meta and weird and Warren Ellis is great
 
 [00:19:53] Adam:  
-who else that I have a complete collection of actually I think right over there is Moebius
+Who else that I have a complete collection of actually I think right over there is Moebius
 
 [00:19:58] Will:  
 Oh, okay
@@ -734,13 +734,13 @@ Oh, okay
 Jean Giraud
 
 [00:19:59] Norm:  
-and Moebius,
+And Moebius,
 
 [00:20:00] Adam:  
-the French comic artist whose work is, he is effectively the production designer of the Fifth Element
+The French comic artist whose work is, he is effectively the production designer of the Fifth Element
 
 [00:20:06] Will:  
-yeah
+Yeah
 
 [00:20:06] Adam:  
 And beautiful beautiful stuff he designed the spacesuit from Alien and his comic books are super surreal
@@ -797,7 +797,7 @@ Yeah.
 Yeah,
 
 [00:21:59] Will:  
-and that's the other thing. We so we've talked about a lot of graphic novels, but I love I also love going in and taking characters that everybody knows at this point because even when you get down deep into the Marvel pantheon into like Daredevil and stuff like that, you still know Daredevil, and you can come in and jump into that. If there's a particularly good arc, you can jump in and read a 12 or 13 issue arc of that story, and then you know you Can choose to keep going if you want, or you can let that go.
+And that's the other thing. We so we've talked about a lot of graphic novels, but I love I also love going in and taking characters that everybody knows at this point because even when you get down deep into the Marvel pantheon into like Daredevil and stuff like that, you still know Daredevil, and you can come in and jump into that. If there's a particularly good arc, you can jump in and read a 12 or 13 issue arc of that story, and then you know you Can choose to keep going if you want, or you can let that go.
 
 [00:22:27] Adam:  
 And then, like I said, I fall in love with authors, so I love the Daredevil. All of Frank Miller's Daredevil arcs, you know, that started with you know that introduced you to Elektra, etc. So yeah, I read Y: The Last Man the first couple of issues on the recommendation of my cameraman on MythBusters.
@@ -839,13 +839,13 @@ He worked on the good season, the
 penultimate, season.
 
 [00:22:57] Norm:  
-the penultimate season, which was the best season.
+The penultimate season, which was the best season.
 
 [00:22:59] Adam:  
 That's before they got to the
 
 [00:23:01] Norm:  
-that is the one
+That is the one
 
 [00:23:01] Adam:  
 temple in the middle of the island.
@@ -866,16 +866,16 @@ Wow, Alternate history.
 Yeah,
 
 [00:23:30] Will:  
-yeah,
+Yeah,
 
 [00:23:30] Adam:  
-that's intense.
+That's intense.
 
 [00:23:32] Norm:  
 So there are a lot of like modern comic writers who do like dip their hands in everything,
 
 [00:23:37] Adam:  
-right?
+Right?
 
 [00:23:37] Norm:  
 Who write comic books and then also do TV shows and then have movies and stuff like that.
@@ -950,7 +950,7 @@ But with every writer and artist, you can separate the person from the work.
 Yes,
 
 [00:25:27] Norm:  
-absolutely, and Frank Miller did 300.
+Absolutely, and Frank Miller did 300.
 
 [00:25:31] Will:  
 300 is great.
@@ -968,7 +968,7 @@ So they have there's that new movie coming out.
 Yeah,
 
 [00:25:42] Norm:  
-it's three it's 300.
+It's three it's 300.
 
 [00:25:44] Will:  
 You mean the Immortals?
@@ -1010,7 +1010,7 @@ But I read an early review on the web of it that said, I like this movie, but th
 It's
 
 [00:26:16] Norm:  
-you have Proto Michael Fassbender in that movie.
+You have Proto Michael Fassbender in that movie.
 
 [00:26:17] Adam:  
 Proto Michael Fassbender, yes.
@@ -1019,7 +1019,7 @@ Proto Michael Fassbender, yes.
 Wow. Yeah,
 
 [00:26:20] Will:  
-yeah. That
+Yeah. That
 
 [00:26:21] Norm:  
 Plays Stelios.
@@ -1193,7 +1193,7 @@ And V for Vendetta.
 From hell,
 
 [00:28:37] Adam:  
-from hell. So something I was reading. Was I reading it? No, no, no, no. This is a shitty segue. It was when I was interviewing Neil Gaiman on stage. He told me this story. There you go. Okay. What an asshole. Yeah. Neil told me that he and I were talking about taking time for your fans, and it is always a push pull when you're a public personality. And Neil said that he is incredibly, was incredibly inspired and early formed by Alan Moore, who we think of now as a kind of a crazy genius, right? A hermetic crazy genius.
+From hell. So something I was reading. Was I reading it? No, no, no, no. This is a shitty segue. It was when I was interviewing Neil Gaiman on stage. He told me this story. There you go. Okay. What an asshole. Yeah. Neil told me that he and I were talking about taking time for your fans, and it is always a push pull when you're a public personality. And Neil said that he is incredibly, was incredibly inspired and early formed by Alan Moore, who we think of now as a kind of a crazy genius, right? A hermetic crazy genius.
 
 [00:29:18] Will:  
 Yeah.
@@ -1217,7 +1217,7 @@ When I saw him at Comic Con, we were eating and talking about what he's been doi
 Yeah, yeah. I mean, he is, and
 
 [00:29:53] Adam:  
-and that was over a one month book tour.
+And that was over a one month book tour.
 
 [00:29:56] Will:  
 Novels, novels, comics, the biography that he did as a 19 year old about Douglas Adams. Everything he's ever done is worth reading.
@@ -1226,7 +1226,7 @@ Novels, novels, comics, the biography that he did as a 19 year old about Douglas
 Yeah, And he's annoyingly prolific and
 
 [00:30:08] Will:  
-yeah, I mean,
+Yeah, I mean,
 
 [00:30:08] Adam:  
 ridiculous. Short stories.
@@ -1277,7 +1277,7 @@ So yeah,
 Where are the recommendations?
 
 [00:31:21] Norm:  
-let's do some unconventional recommendations like that. There's a comic book called Habibi by Craig Thompson. He did Blankets, and he released this two years ago. It's a big book. It is nothing like blankets at all, but the art is great. He does brush inking.
+Let's do some unconventional recommendations like that. There's a comic book called Habibi by Craig Thompson. He did Blankets, and he released this two years ago. It's a big book. It is nothing like blankets at all, but the art is great. He does brush inking.
 
 [00:31:37] Adam:  
 Oh, wow!
@@ -1295,7 +1295,7 @@ It Just keeps there's there's you keep going deeper and deeper. My favorite seri
 It's under the Vertigo.
 
 [00:32:12] Will:  
-you shouldn't read it. And then Transmetropolitan is amazing. Transmetropolitan is my all-time favorite of anything, I think.
+You shouldn't read it. And then Transmetropolitan is amazing. Transmetropolitan is my all-time favorite of anything, I think.
 
 [00:32:18] Norm:  
 Excellent.
@@ -1304,19 +1304,19 @@ Excellent.
 Preacher is about a preacher wandering Earth with a vampire friend,
 
 [00:32:23] Norm:  
-and he has the word of God.
+And he has the word of God.
 
 [00:32:25] Will:  
 Yeah,
 
 [00:32:25] Norm:  
-it's
+It's
 
 [00:32:25] Will:  
-can make
+Can make
 
 [00:32:25] Norm:  
-people do things.
+People do things.
 
 [00:32:26] Will:  
 it's Preacher is supernatural and very gritty and raw and. Awful things happen to awful people. It's real good.
@@ -1340,7 +1340,7 @@ but not the Walking Dead. All his other stuff is excellent.
 All right. Superhero stuff,
 
 [00:32:58] Adam:  
-and I'm sure we're going to get a bunch of recommendations. from everybody.
+And I'm sure we're going to get a bunch of recommendations. from everybody.
 
 [00:32:59] Will:  
 Yeah, post stuff in the comments, and we'll grab some stuff, read it, come back and talk about it at some point in the future. I'm sure. And that'll do it for us this week. As always, if you like or dislike or just you know want to talk about something random, post a comment, leave a review on iTunes, whatever. All the iTunes stuff. I hate to ask for it every week, but the iTunes stuff is it like leaving a review on iTunes is the biggest way
@@ -1373,7 +1373,7 @@ And for you, it's probably what like Mary Tyler Moore.
 Yeah, Mary Tyler Moore
 
 [00:34:11] Will:  
-was just slightly
+Was just slightly
 
 [00:34:12] Adam:  
 before my time. So not slightly, Petticoat Junction was definitely before my time. Okay. I grew up on Happy Days, Mary Tyler Moore. Bob Newhart was a little bit old for me when I was a young kid.

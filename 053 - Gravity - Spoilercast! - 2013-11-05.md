@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Adam:  
 I am.
@@ -44,7 +44,7 @@ Hello.
 Hi, guys. So we are. We just finished recording our first totally unauthorized commentary,
 
 [00:00:28] Adam:  
-which is I love. I want to do lots of these.
+Which is I love. I want to do lots of these.
 
 [00:00:30] Will:  
 It was really fun.
@@ -74,19 +74,19 @@ Yeah,
 Would that work, it's amazing how many people work on a film that's that scale.
 
 [00:01:16] Adam:  
-that you don't even see. In fact, actually, the credits list is probably about half of the actual number of people that worked on the film.
+That you don't even see. In fact, actually, the credits list is probably about half of the actual number of people that worked on the film.
 
 [00:01:23] Will:  
 Because there are people that are just
 
 [00:01:25] Adam:  
-they actually have a limited amount of time to run the credits at ILM when they were finishing up Star Wars. I know the model shop was about 200 people strong,
+They actually have a limited amount of time to run the credits at ILM when they were finishing up Star Wars. I know the model shop was about 200 people strong,
 
 [00:01:34] Will:  
 Wow.
 
 [00:01:35] Adam:  
-and you couldn't get a credit on it unless you'd worked on it for a certain number of weeks. And they kept on increasing the number of weeks you had to have worked on it to get a credit because there was just too many people for the length of the crawl.
+And you couldn't get a credit on it unless you'd worked on it for a certain number of weeks. And they kept on increasing the number of weeks you had to have worked on it to get a credit because there was just too many people for the length of the crawl.
 
 [00:01:47] Will:  
 So,
@@ -176,7 +176,7 @@ Yep.
 You know the last. Thing that I saw that was of a similar kind of tone was probably Moon,
 
 [00:03:14] Adam:  
-right?
+Right?
 
 [00:03:14] Will:  
 Or maybe I mean, you could argue that like the first half of Sunshine or something like that.
@@ -203,7 +203,7 @@ To die for. The end
 Gus Van Sant
 
 [00:03:51] Will:  
-the end credits of that. There's this shot of somebody skating on a pond.
+The end credits of that. There's this shot of somebody skating on a pond.
 
 [00:03:55] Adam:  
 Oh, right.
@@ -239,13 +239,13 @@ put out a flaming car. So there's this long shot in the car where the camera's p
 It Goes in the car,
 
 [00:04:40] Adam:  
-in the car, out of the car, and this is an assemblage of, I think, three or four different shots with an incredibly specific camera, car, vehicle with a driver both front and back, so that the car could reverse, and there was somebody steering the car.
+In the car, out of the car, and this is an assemblage of, I think, three or four different shots with an incredibly specific camera, car, vehicle with a driver both front and back, so that the car could reverse, and there was somebody steering the car.
 
 [00:04:55] Will:  
 So it's like a fire truck,
 
 [00:04:56] Adam:  
-yeah. Even
+Yeah. Even
 
 [00:04:57] Will:  
 But you can go either way.
@@ -287,19 +287,19 @@ That was actually a happenstance that Cuarón really loved and utilized to a gre
 And the movie is near. I mean, from a plot perspective, it's near real time. Little some segments are condensed, but the idea is that it
 
 [00:06:33] Adam:  
-is effectively real time, and all the shots are long.
+Is effectively real time, and all the shots are long.
 
 [00:06:36] Norm:  
 Right,
 
 [00:06:36] Adam:  
-there is almost no quick, quick, quick, quick cuts back and forth.
+There is almost no quick, quick, quick, quick cuts back and forth.
 
 [00:06:39] Norm:  
-which is
+Which is
 
 [00:06:39] Will:  
-which is wonderful.
+Which is wonderful.
 
 [00:06:40] Adam:  
 Yeah, no, and it is. It is. I don't remember the 3D. That's the thing about it. I don't remember going, " Oh, that's really cool 3D." I just remember being completely exhausted by how incredibly tense the film. was.
@@ -314,7 +314,7 @@ I kind of, I am having trouble just revealing what goes on because I don't want 
 It's a
 
 [00:07:09] Norm:  
-spoiler cast.
+Spoiler cast.
 
 [00:07:09] Adam:  
 So I mean, her tear.
@@ -329,10 +329,10 @@ her tear moving from focus to blurry.
 So focus tricks with 3D really irk me,
 
 [00:07:18] Adam:  
-really,
+Really,
 
 [00:07:18] Will:  
-because I'm looking at the world right now. I don't want to alarm you. I don't have depth of field because my eyeball is pretty awesome.
+Because I'm looking at the world right now. I don't want to alarm you. I don't have depth of field because my eyeball is pretty awesome.
 
 [00:07:24] Adam:  
 Right, right, right. But he's directing your attention with the focus.
@@ -446,7 +446,7 @@ Yeah, we should go into that a little bit because there are places in which, to 
 So the jetpack was the first is the first thing because Clooney was flying around like he was the rocketeer,
 
 [00:10:49] Adam:  
-right?
+Right?
 
 [00:10:49] Will:  
 With in a way that doesn't work in microgravity.
@@ -482,7 +482,7 @@ Yeah.
 With a resuscitated space shuttle program, or a never, never put-out-of-commission space shuttle program.
 
 [00:11:33] Norm:  
-a shuttle that did not exist.
+A shuttle that did not exist.
 
 [00:11:36] Adam:  
 I mean, we're looking at an alternate reality.
@@ -521,25 +521,25 @@ But I mean it. I'm a little bothered by the fact that Tyson was so quick to twee
 Yeah, and
 
 [00:12:40] Norm:  
-he had to go on the radio and back up
+He had to go on the radio and back up
 
 [00:12:42] Adam:  
-and mea culpa and say, " Okay, you know, it’s a tempest in a teapot here."
+And mea culpa and say, " Okay, you know, it’s a tempest in a teapot here."
 
 [00:12:47] Will:  
 It's not like we were watching the core and you know,
 
 [00:12:51] Adam:  
-yeah, exactly,
+Yeah, exactly,
 
 [00:12:53] Will:  
-yeah. So,
+Yeah. So,
 
 [00:12:54] Norm:  
-but like things like even the tear that we mentioned earlier,
+But like things like even the tear that we mentioned earlier,
 
 [00:12:57] Adam:  
-the core.
+The core.
 
 [00:12:57] Norm:  
 There was a lot of talk, and
@@ -557,7 +557,7 @@ Oh, it's great!
 It is
 
 [00:13:04] Will:  
-the best B movie, highest production value. It is intentionally bad.
+The best B movie, highest production value. It is intentionally bad.
 
 [00:13:08] Adam:  
 I think I've seen the last 20 minutes of it. Oh, it's so good, right? Hilary Swank, right?
@@ -572,40 +572,40 @@ Hilary Swank, yeah, right off a Million Dollar Baby, I think, or no, Boys Don’
 Sorry, what were you going to say?
 
 [00:13:17] Norm:  
-the tear.
+The tear.
 
 [00:13:18] Will:  
 Norm
 
 [00:13:18] Norm:  
-is, and one of the nitpicks was, oh, astronauts can't cry in space, and to me that is a nitpick. It's more letting people know, hey, there was actually a study the astronauts did trying to cry in space,
+Is, and one of the nitpicks was, oh, astronauts can't cry in space, and to me that is a nitpick. It's more letting people know, hey, there was actually a study the astronauts did trying to cry in space,
 
 [00:13:31] Adam:  
-and Hadfield actually did a lovely video about it with his tears splashing like waves on his cheeks,
+And Hadfield actually did a lovely video about it with his tears splashing like waves on his cheeks,
 
 [00:13:36] Norm:  
-right? Because the surface tension holds it there,
+Right? Because the surface tension holds it there,
 
 [00:13:38] Adam:  
-but from a storytelling standpoint, this is the thing. Is this is I will give it up for that, and so will anybody else. I'll go toe to toe against that Amsterdam shit any day of the week. That that needs to you know let's all put it in perspective.
+But from a storytelling standpoint, this is the thing. Is this is I will give it up for that, and so will anybody else. I'll go toe to toe against that Amsterdam shit any day of the week. That that needs to you know let's all put it in perspective.
 
 [00:13:53] Norm:  
 So the movie starts,
 
 [00:13:54] Adam:  
-but sorry, just to go back, this opening shot starts out at this great distance. It's really giving you the audience this kind of astronaut's eye view of how intensely beautiful the planet is from there, because the lingering shots of Earth throughout this movie are astonishing.
+But sorry, just to go back, this opening shot starts out at this great distance. It's really giving you the audience this kind of astronaut's eye view of how intensely beautiful the planet is from there, because the lingering shots of Earth throughout this movie are astonishing.
 
 [00:14:10] Will:  
 I could watch just the background
 
 [00:14:12] Adam:  
-totally.
+Totally.
 
 [00:14:12] Will:  
 I mean, it's IMAX. I remember going to see IMAX movies of the Earth, and you know. I can't remember what it was called. but it was at the National Air and Space Museum? It was amazing,
 
 [00:14:19] Adam:  
-totally incredible. You still haven't reset your clocks here.
+Totally incredible. You still haven't reset your clocks here.
 
 [00:14:23] Will:  
 It's Monday morning.  man.
@@ -644,13 +644,13 @@ But B, the tension of having a shot that goes on that long in the viewer's head,
 What a cut can do is to change perspective, jump forward in time,
 
 [00:16:13] Will:  
-right?
+Right?
 
 [00:16:13] Norm:  
 And what this does, being near real time and having protracted shots. Is give you the gravity of their peril,
 
 [00:16:20] Adam:  
-and it also makes it the degree to which the film is in real time aids the action so much because you know you're going to suffer through the whole trip. You it almost increases the claustrophobia while you're looking at her O2.
+And it also makes it the degree to which the film is in real time aids the action so much because you know you're going to suffer through the whole trip. You it almost increases the claustrophobia while you're looking at her O2.
 
 [00:16:37] Norm:  
 You're holding your breath every time she calls out from 8% to 5%. You're oh, maybe I should be conserving my breath.
@@ -677,7 +677,7 @@ And that's the soundtrack of that 18 minutes. Is her?
 Oh yeah,
 
 [00:16:51] Adam:  
-and you're hearing it. It's just like this whole extra level of tension.
+And you're hearing it. It's just like this whole extra level of tension.
 
 [00:16:56] Will:  
 It's super intense. And then the close ups of her face as she's sitting there, you watch the panic come on her face. She spins out of the. Yeah. You actually get a pretty good sense of how terrifying it would be to not have any control at all over your momentum and your motion.
@@ -695,7 +695,7 @@ Yes. And now the other thing about it that's totally amazing is that pretty much
 Even yeah,
 
 [00:17:31] Adam:  
-except for the faces of George Clooney and Sandra Bullock in their helmets.
+Except for the faces of George Clooney and Sandra Bullock in their helmets.
 
 [00:17:34] Will:  
 What's that? And the Earth, right?
@@ -749,16 +749,16 @@ So the amazing thing to me about that movie, though, it's an effects movie, but 
 That would be amazing.
 
 [00:18:59] Will:  
-like there's no the
+Like there's no the
 
 [00:19:01] Adam:  
-the effects aren't front and center. The drama is.
+The effects aren't front and center. The drama is.
 
 [00:19:03] Will:  
-no,
+No,
 
 [00:19:04] Adam:  
-yeah,
+Yeah,
 
 [00:19:04] Will:  
 By the end of that first shot, you’re kind of like okay, effects, whatever. This is an incredibly tense story about a woman.
@@ -767,7 +767,7 @@ By the end of that first shot, you’re kind of like okay, effects, whatever. Th
 It's a character piece,
 
 [00:19:12] Will:  
-yeah.
+Yeah.
 
 [00:19:12] Adam:  
 And so that was the thing that. So when I say it was almost all CG, Sandra Bullock's face and George Clooney's face were composited into CG astronaut suits. I don't know if they did motion capture for the suits or not.
@@ -812,13 +812,13 @@ It is custom built for this,
 You could see it for a mech movie,
 
 [00:22:14] Adam:  
-what's that?
+What's that?
 
 [00:22:14] Norm:  
 A giant, giant dude-in-a-robot-suit movie,
 
 [00:22:16] Adam:  
-right? Right, right. But I also think that I mean, given how little ability to stretch out the actors had, it is a testament to the fact that both Clooney and Bullock are the highest caliber actors. That it doesn't feel like they're pushed into a tight boundary.
+Right? Right, right. But I also think that I mean, given how little ability to stretch out the actors had, it is a testament to the fact that both Clooney and Bullock are the highest caliber actors. That it doesn't feel like they're pushed into a tight boundary.
 
 [00:22:34] Will:  
 I never would have known that they weren't making eye contact when they were making eye contact. in that movie.
@@ -845,22 +845,22 @@ Taking the pieces apart, putting them back together in a different way.
 I cannot wait to get the Cinefex about this movie. I'm going to read it twice. I was - I just want to say one other thing is that apparently Sandra Bullock, who, if you know her, apparently says, " Call me Sandy," and is every bit as nice and sweet as you could imagine. I know a couple people who know her. Was a machine and would sit in that chair in the box for nine hours at a stretch to get her stuff in. I mean, you only ever see two people on two people in this movie. It is her and Clooney, and Clooney's gone halfway through the movie. This whole movie is her in every single shot, and she just kills it. I
 
 [00:24:16] Will:  
-yeah
+Yeah
 
 [00:24:16] Adam:  
-yeah
+Yeah
 
 [00:24:16] Will:  
-it's
+It's
 
 [00:24:19] Norm:  
-it's cheaper. I mean, for an $80 million movie, to get her as a great actress to do that than to do effect shots over and over again.
+It's cheaper. I mean, for an $80 million movie, to get her as a great actress to do that than to do effect shots over and over again.
 
 [00:24:26] Adam:  
 Yeah yeah it's totally astonishing. I’ll also say something else I really liked about her casting was you know there are some other nitpicks that some people had
 
 [00:24:34] Will:  
-like she wasn't wearing a diaper man
+Like she wasn't wearing a diaper man
 
 [00:24:36] Adam:  
 she wasn't wearing a diaper. Hadfield said you know I don't look nearly that good when I get out of a spacesuit and I totally get that he didn't say that it bothered him very much but you know even though she gets out and she's in shorts and a tank top I won't say that she's not a beautiful woman because she totally is but they didn't make it a T and A shot
@@ -869,7 +869,7 @@ she wasn't wearing a diaper. Hadfield said you know I don't look nearly that goo
 oh it was a T and A it was an IMAX 80-foot-tall
 
 [00:24:58] Norm:  
-no no no it was
+No no no it was
 
 [00:24:59] Will:  
 Sandra Bullock
@@ -881,13 +881,13 @@ I appreciate that but I really look she's an older woman she's in her late 40s a
 Oh, no, no.
 
 [00:25:09] Adam:  
-the type you normally see in movies
+The type you normally see in movies
 
 [00:25:11] Will:  
 sure
 
 [00:25:11] Adam:  
-it felt like a much more regular worked out sort of Athletic body.
+It felt like a much more regular worked out sort of Athletic body.
 
 [00:25:14] Unknown speaker:  
 Right.
@@ -911,7 +911,7 @@ Yeah, the average age of the astronaut corps is like 40 48.
 Right, she's like the appropriate age, and the appropriate.
 
 [00:25:50] Adam:  
-so after you're done being a football player, you could go in.
+So after you're done being a football player, you could go in.
 
 [00:25:52] Norm:  
 Yeah, that's right.
@@ -920,10 +920,10 @@ Yeah, that's right.
 So, go ahead.
 
 [00:25:52] Will:  
-oh no, I was just gonna say I thought I felt like at some point when they when she took off the spacesuit in the space station ISS,
+Oh no, I was just gonna say I thought I felt like at some point when they when she took off the spacesuit in the space station ISS,
 
 [00:26:01] Adam:  
-yeah,
+Yeah,
 
 [00:26:01] Will:  
 and you're like, oh Jesus, really? I just felt like at some point somebody had to have a conversation. And yeah, we'll we'll yeah we'll do a Sigourney Weaver taking her out of the spacesuit scene. It'll be good. It'll be real sexy. And the Hollywood producer guy was like, " Oh, okay. Well, in that case, here's another $20 million."
@@ -935,7 +935,7 @@ Right, and I will actually. That's a great example of the difference. I mean, th
 Okay, you're right. It's not necessary because it's vulnerability,
 
 [00:26:33] Adam:  
-right? There's vulnerability, but it's also - I mean, she's a gorgeous woman, and she's in her tighty whities, and the contrast between that and Sandra Bullock in her athletic gear - it's a real contrast. It was much less of that kind of.
+Right? There's vulnerability, but it's also - I mean, she's a gorgeous woman, and she's in her tighty whities, and the contrast between that and Sandra Bullock in her athletic gear - it's a real contrast. It was much less of that kind of.
 
 [00:26:48] Norm:  
 But it was also it functioned as showing her vulnerability in that, in even in a breathable, oxygen-rich atmosphere.
@@ -944,19 +944,19 @@ But it was also it functioned as showing her vulnerability in that, in even in a
 I also loved that first shot of her in the ISS when she goes into
 
 [00:26:59] Norm:  
-the fetal
+The fetal
 
 [00:26:59] Adam:  
 position
 
 [00:27:00] Norm:  
-and rolls
+And rolls
 
 [00:27:01] Adam:  
-there,
+There,
 
 [00:27:01] Norm:  
-and you have the strategic placement of the tubes for the umbilical cord.
+And you have the strategic placement of the tubes for the umbilical cord.
 
 [00:27:05] Adam:  
 Yep, yep.
@@ -968,10 +968,10 @@ And it's the Star Child, right?
 Right. Yeah. Yeah. I saw a totally 2001 kind of reference. They did so. If you watch that scene, you can see that her thighs are tensed,
 
 [00:27:19] Norm:  
-yes,
+Yes,
 
 [00:27:19] Adam:  
-and there's a good reason for this, is because when she was weightless, they investigated wire work in all sorts of other ways, and they used. I'm not sure if this is brand new, but it seems pretty. I haven't heard of it being done before. They actually repurposed and a factory robot, a five-axis factory robot arm, with a fiberglass shell cast to her body and spun her, so she's actually holding her orientation tightly, perfectly during all those interior ISS shots.
+And there's a good reason for this, is because when she was weightless, they investigated wire work in all sorts of other ways, and they used. I'm not sure if this is brand new, but it seems pretty. I haven't heard of it being done before. They actually repurposed and a factory robot, a five-axis factory robot arm, with a fiberglass shell cast to her body and spun her, so she's actually holding her orientation tightly, perfectly during all those interior ISS shots.
 
 [00:27:49] Will:  
 It's The kind of thing you can do if you work that out.
@@ -983,13 +983,13 @@ When she gets on the radio, talks trying to reach back to Clooney, and he doesn'
 Yes,
 
 [00:27:57] Norm:  
-you can tell she's perfectly still, and like her legs are like shaking just a little bit,
+You can tell she's perfectly still, and like her legs are like shaking just a little bit,
 
 [00:28:03] Will:  
 Yep, yep.
 
 [00:28:03] Norm:  
-because she's being held up by 12 wires.
+Because she's being held up by 12 wires.
 
 [00:28:05] Adam:  
 She's did a very, very incredible job at holding steady in that stuff, and they did a lot of, I think, from what I understand from the articles that I've read, and I've gone and read a whole crap ton of them. Did a ton of removal of that robot arm, but it allowed them a freedom. And repeatability of movement through the sets that you wouldn't have otherwise got. They also did a ton of building out the interiors of those sets in CG, from what I understand.
@@ -1007,10 +1007,10 @@ I assume that any time she was interacting with the walls was probably practical
 I think so, but I've also seen some behind-the-scenes shots that made me think otherwise. Like I've seen behind-the-scenes shots of her and Clooney when they're together in the Soyuz, where he appears,
 
 [00:28:52] Norm:  
-one front panel,
+One front panel,
 
 [00:28:52] Adam:  
-where yeah, and also his suit has no details on the chest plate, but they're there in the film, and I don't know if that was a practice run or if they then added in all that detail later because it was cheaper to do it in CG than to have a model maker spend $10,000 building a suit perfectly.
+Where yeah, and also his suit has no details on the chest plate, but they're there in the film, and I don't know if that was a practice run or if they then added in all that detail later because it was cheaper to do it in CG than to have a model maker spend $10,000 building a suit perfectly.
 
 [00:29:08] Will:  
 Wow.
@@ -1055,7 +1055,7 @@ So badly.
 Yeah, yeah. But you know they're feeding oxygen in there,
 
 [00:30:07] Will:  
-but it's low pressure and there's all sorts of yeah. It's anyway.
+But it's low pressure and there's all sorts of yeah. It's anyway.
 
 [00:30:10] Adam:  
 It was totally totally intense, and the fire was beautiful. And I think that was all CG.
@@ -1082,7 +1082,7 @@ I don't think so, but her movement through it, her we have some experience of Ha
 Oh, it's amazing,
 
 [00:30:40] Adam:  
-and it felt exactly like that, just like that.
+And it felt exactly like that, just like that.
 
 [00:30:43] Will:  
 The only difference is when you get it from them, it's a static camera because they can't give you an extra astronaut to aim and float with them.
@@ -1106,13 +1106,13 @@ But you can with so many parts and pieces that you can't actually get lost.
 Oh yeah,
 
 [00:31:10] Adam:  
-like there's there's it's longer than you think.
+Like there's there's it's longer than you think.
 
 [00:31:13] Will:  
 Every module has arrows that point you toward the you know let you give you orientation because also your orientation is constantly out of whack because who knows
 
 [00:31:20] Adam:  
-there's no up and down
+There's no up and down
 
 [00:31:20] Will:  
 There's no up and down, yeah.
@@ -1130,10 +1130,10 @@ The bursting out they did I think one too many times. The flap on the hatch.
 The, I loved the last one, although the motion, the kinematics on that motion felt just a little ragdolly,
 
 [00:31:59] Will:  
-a little bouncy
+A little bouncy
 
 [00:32:00] Adam:  
-on that last one.
+On that last one.
 
 [00:32:01] Will:  
 Yeah, on the Chinese station.
@@ -1142,13 +1142,13 @@ Yeah, on the Chinese station.
 On the Chinese station, although, and I'm jumping around, I know. I loved the fire extinguisher,
 
 [00:32:10] Will:  
-the WALL-E,
+The WALL-E,
 
 [00:32:11] Norm:  
-the WALL-E,
+The WALL-E,
 
 [00:32:11] Adam:  
-the using of that to
+The using of that to
 
 [00:32:14] Norm:  
 Right out of WALL-E.
@@ -1163,16 +1163,16 @@ I don't. Ah... You should bust that one because I think I don't think you could 
 No, you can't. There's not enough in there, but it was great that she would. As she was doing it, she'd see the station, and she was spinning,
 
 [00:32:28] Adam:  
-right.
+Right.
 
 [00:32:28] Norm:  
 And then she was
 
 [00:32:29] Adam:  
-she'd go 180, right,
+She'd go 180, right,
 
 [00:32:29] Norm:  
-and count 45, 90, 180, and then launch.
+And count 45, 90, 180, and then launch.
 
 [00:32:34] Will:  
 Yeah. So, so, and that stuff also falls in the if you think about it too much, you are not going to have fun.
@@ -1202,7 +1202,7 @@ I'll never let go, George Clooney.
 Yes,
 
 [00:33:12] Norm:  
-never let go.
+Never let go.
 
 [00:33:14] Adam:  
 His knowledge that it's time to let go and his delivery of that really there’s a thing that about movie stars at that caliber, and I guess he is, you know, the top one. They just know when to not do, you know, just to it's too much, and not to overact, not to oversell, but just to let the moment take it.
@@ -1238,7 +1238,7 @@ It's pushing back.
 Yeah,
 
 [00:34:12] Adam:  
-all of that stuff is super intense with the clock ticking.
+All of that stuff is super intense with the clock ticking.
 
 [00:34:15] Will:  
 Yes, so, so the clock ticking, the suit sounds when she was running low on oxygen. All that stuff was done really well. I still feel like they undersold the danger of space. And I know that sounds weird, but you think about the aborted spacewalk with Luca Parment. Oh hell Luca Parmitana. Ah, he had a water leak. The water was crawling up the back of his bald head.
@@ -1247,13 +1247,13 @@ Yes, so, so the clock ticking, the suit sounds when she was running low on oxyge
 Yes,
 
 [00:34:44] Will:  
-he was going to drown inside his spacesuit because he couldn't shake the water off.
+He was going to drown inside his spacesuit because he couldn't shake the water off.
 
 [00:34:49] Adam:  
-yes, Yes,
+Yes, Yes,
 
 [00:34:49] Will:  
-because surface tension is stronger than the other forces working on the water.
+Because surface tension is stronger than the other forces working on the water.
 
 [00:34:52] Adam:  
 Hadfield had something else - the same thing - happen, and it turned out to be. It was oh, it turned out to be a droplet of the antifog he had used in his suit, and he had vigorously put antifog in the inside of. This is in his book.
@@ -1304,16 +1304,16 @@ You can see the shape of the thing that went through.  his face.
 It is the exact shape, like a Bugs Bunny right through the fence outline, and it is that shot is. It's terrifying when you think about how scary that stuff can be,
 
 [00:36:38] Will:  
-and it sets the yeah, it's danger at beyond a human scale,
+And it sets the yeah, it's danger at beyond a human scale,
 
 [00:36:42] Adam:  
 beyond any scale. Right. So these objects are flying 10 times faster
 
 [00:36:49] Will:  
-than
+Than
 
 [00:36:49] Adam:  
-the fastest
+The fastest
 
 [00:36:49] Will:  
 bullet. There's some hinky science there too. We're not going to get into that.
@@ -1322,7 +1322,7 @@ bullet. There's some hinky science there too. We're not going to get into that.
 Yeah,
 
 [00:36:53] Norm:  
-yeah, about the
+Yeah, about the
 
 [00:36:53] Adam:  
 cascade effect and how fast they would travel if they're already orbiting in the same direction, et cetera.
@@ -1331,7 +1331,7 @@ cascade effect and how fast they would travel if they're already orbiting in the
 So, design of ISS and spacecraft tries to take into account for that in the real world,
 
 [00:37:03] Adam:  
-right?
+Right?
 
 [00:37:03] Norm:  
 And they, NASA has shown like what happens when something traveling at that speed hits the side of ISS. It's just a big dent; doesn't go through, but you do see lots of dents.
@@ -1343,16 +1343,16 @@ Right. You see lots of dents. There's a reason for that cloth covering helps to 
 Well, and also the other astronauts inside the space shuttle
 
 [00:37:27] Will:  
-that was also pretty scary.
+That was also pretty scary.
 
 [00:37:27] Norm:  
-when they tried to go back to explore.
+When they tried to go back to explore.
 
 [00:37:29] Adam:  
 Yeah,
 
 [00:37:30] Norm:  
-and you have like a little horror moment.
+And you have like a little horror moment.
 
 [00:37:32] Adam:  
 Another Jaws, yeah. I'll tell you the one bit of science that bugged the crap out of me.
@@ -1361,7 +1361,7 @@ Another Jaws, yeah. I'll tell you the one bit of science that bugged the crap ou
 Okay,
 
 [00:37:41] Adam:  
-she lands on Earth. I guess she's somewhere in China.
+She lands on Earth. I guess she's somewhere in China.
 
 [00:37:44] Norm:  
 The last three minutes of the movie, I did not like.
@@ -1370,7 +1370,7 @@ The last three minutes of the movie, I did not like.
 Ah, I actually loved it. I actually
 
 [00:37:48] Norm:  
-no,
+No,
 
 [00:37:48] Adam:  
 I loved her climbing out of the water. I loved the idea of birth. I loved the idea of her being on a new planet.
@@ -1388,13 +1388,13 @@ no, no, absolutely died. No,
 no, no,
 
 [00:37:59] Will:  
-no. Clooney was an oxygen deprivation hallucination. No,
+No. Clooney was an oxygen deprivation hallucination. No,
 
 [00:38:03] Norm:  
-she came back to Earth and is reborn.
+She came back to Earth and is reborn.
 
 [00:38:05] Will:  
-everything else?
+Everything else?
 
 [00:38:06] Adam:  
 No, I don't accept that. Well, so here's the problem I had. She's in the capsule. It lands in the water. It fills up with water. Can't she can't get out?
@@ -1403,7 +1403,7 @@ No, I don't accept that. Well, so here's the problem I had. She's in the capsule
 You know
 
 [00:38:14] Adam:  
-that's all. I know exactly what that's like, and she can't get out. So she holds her breath. She gets out. She's in the suit. The suit is making her sink. She gets out of the suit underwater, and then swims to the surface without releasing her breath.
+That's all. I know exactly what that's like, and she can't get out. So she holds her breath. She gets out. She's in the suit. The suit is making her sink. She gets out of the suit underwater, and then swims to the surface without releasing her breath.
 
 [00:38:29] Will:  
 No bubbles.
@@ -1424,7 +1424,7 @@ Right, never. It is literally the first thing they tell you every time you get i
 Yep. Yeah. And
 
 [00:38:57] Norm:  
-but her picking herself up, I understand that she's strong and that she. But like we've seen astronauts getting rescued and like they can't. There's they have no way.
+But her picking herself up, I understand that she's strong and that she. But like we've seen astronauts getting rescued and like they can't. There's they have no way.
 
 [00:39:09] Adam:  
 That is not a hard and fast rule. That is not a hard and fast rule. There have been astronauts who, and I can't remember. I think it was I think Ed Lu, who spent six months on the ISS. I had dinner with him and Phil Plait a few years ago, and if I remember correctly, Ed was telling me, trying to see if I remember the story correctly, that on his mission it was really important that he walk out of the shuttle and he. It took, he said, it took everything he had, but he was able to. Your muscles are not used to gravity. It is a really, really debilitating experience to come back to Earth’s gravity.
@@ -1433,7 +1433,7 @@ That is not a hard and fast rule. That is not a hard and fast rule. There have b
 But it's also a function of the time you spent up there. And if they were on a shuttle mission, they would have been up for two or three weeks
 
 [00:39:49] Adam:  
-at the most, presumably. Yeah. I didn't have a problem with that. I know that some astronauts have been able to walk their way out of a shuttle. mission.
+At the most, presumably. Yeah. I didn't have a problem with that. I know that some astronauts have been able to walk their way out of a shuttle. mission.
 
 [00:39:57] Norm:  
 Maybe I think maybe it was more heavy-handed. The heavy handed, like she is doing the literal climbing out of the water.
@@ -1481,7 +1481,7 @@ I just I you landing the capsules are hard.
 Yeah,
 
 [00:41:07] Will:  
-a lot of stuff was broken. She didn't follow the normal procedure.
+A lot of stuff was broken. She didn't follow the normal procedure.
 
 [00:41:11] Adam:  
 She's guessing, et cetera.
@@ -1556,7 +1556,7 @@ because either this is the beginning of her death throes,
 or there's
 
 [00:42:48] Adam:  
-no way. In your opinion,
+No way. In your opinion,
 
 [00:42:51] Will:  
 I'm going to ride this all the way down.
@@ -1622,7 +1622,7 @@ Ah, It
 left IMAX for Ender's Game this weekend.
 
 [00:43:43] Norm:  
-and it was number two,
+And it was number two,
 
 [00:43:45] Adam:  
 Which I’ve heard is not bad.
@@ -1643,10 +1643,10 @@ and I think that's fantastic. Well, I mean, look, that may not be. You know, the
 And I can really see in studio pitch rooms using Gravity as an anchor point to pitch a movie. It's like Gravity, but
 
 [00:44:50] Adam:  
-yeah,
+Yeah,
 
 [00:44:51] Norm:  
-with squirrels.
+With squirrels.
 
 [00:44:52] Adam:  
 Apollo 19, we're gonna fix Apollo 18.
@@ -1655,7 +1655,7 @@ Apollo 19, we're gonna fix Apollo 18.
 Gravity meets some Jaws,
 
 [00:44:56] Norm:  
-but underwater.
+But underwater.
 
 [00:44:56] Adam:  
 Speaking of space sequels, I found out what the sequels to Spaceballs was going to be called.
@@ -1664,13 +1664,13 @@ Speaking of space sequels, I found out what the sequels to Spaceballs was going 
 Oh God,
 
 [00:45:03] Adam:  
-which never got made.
+Which never got made.
 
 [00:45:05] Will:  
 Yeah,
 
 [00:45:05] Adam:  
-but the tentative title was Spaceballs Three: The Search for Spaceballs Two.
+But the tentative title was Spaceballs Three: The Search for Spaceballs Two.
 
 [00:45:12] Will:  
 That's perfect. That's exactly right.
@@ -1679,7 +1679,7 @@ That's perfect. That's exactly right.
 Isn't that? It's just
 
 [00:45:15] Will:  
-like just go to the video store and there it is.
+Like just go to the video store and there it is.
 
 [00:45:16] Adam:  
 Yep.
@@ -1691,7 +1691,7 @@ Yeah. It's a really good movie, guys.
 I think that about wraps it up. It is a stunning movie. It is really, really wonderful. If you really, if you get a chance, and I'll bet it'll come back to IMAX. It really needs to be seen in IMAX in 3D. That is the proper way to see this film. The Blu-ray, I'm sure, will be incredible. But if you have a 3D television, please watch it in that. But the immersive, it is intended to be immersive, and like Pacific Rim, which I saw both in normal,
 
 [00:45:50] Will:  
-yeah,
+Yeah,
 
 [00:45:50] Adam:  
 70 millimeter, whatever, and IMAX 3D, it suffers mightily from watching it on a smaller screen.
@@ -1709,13 +1709,13 @@ The scale of this movie is astounding on IMAX, and I also have to say, props to 
 Infinitely better for people who wear glasses. Nice wide field of view, super light. Don't you don't spend your whole time kind of
 
 [00:46:27] Will:  
-doing this shit. They still do the radial polarization, so if you tend to tilt your head while you watch the movie, then don't do that.
+Doing this shit. They still do the radial polarization, so if you tend to tilt your head while you watch the movie, then don't do that.
 
 [00:46:32] Adam:  
 It's going to make texting really difficult while the film is happening because you only see your phone
 
 [00:46:35] Will:  
-with one eye.
+With one eye.
 
 [00:46:36] Adam:  
 But if you are texting during a film, screw you.

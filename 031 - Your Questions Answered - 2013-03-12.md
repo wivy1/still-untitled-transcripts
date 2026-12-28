@@ -11,7 +11,7 @@ Welcome to Still Untitled. I'm Will.
 I'm Adam,
 
 [00:00:05] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:06] Will:  
 It's the Adam Savage Project.
@@ -80,7 +80,7 @@ That's why we moved there from Sunnyside. We used to live in Sunnyside, which wa
 Oh yeah, I'm sure
 
 [00:01:07] Adam:  
-it is. It is. It is the neck of the city. Where if you look at San Francisco like a fist, it's the wrist, and this just 18 mile per hour chilly salt breeze just races past that neighborhood 24 seven.
+It is. It is. It is the neck of the city. Where if you look at San Francisco like a fist, it's the wrist, and this just 18 mile per hour chilly salt breeze just races past that neighborhood 24 seven.
 
 [00:01:22] Unknown speaker:  
 Yeah.
@@ -92,7 +92,7 @@ The Japanese maples we had out front of the house, which we thought were going t
 Well, the way I judge is if you see rosemary growing wild on the side of the street, it's going to be cold and foggy because it's English,
 
 [00:01:37] Adam:  
-right?
+Right?
 
 [00:01:38] Will:  
 Right. So there you go.
@@ -113,16 +113,16 @@ It's almost the geographic like
 It's really quite central. Yeah,
 
 [00:01:47] Will:  
-yeah. Like, well, I think the center center is like Castro someplace, right? So you're like
+Yeah. Like, well, I think the center center is like Castro someplace, right? So you're like
 
 [00:01:51] Adam:  
 I'm not
 
 [00:01:51] Will:  
-maybe a little bit over, but yeah, it's
+Maybe a little bit over, but yeah, it's
 
 [00:01:53] Norm:  
-it's where the fun is.
+It's where the fun is.
 
 [00:01:54] Adam:  
 It's where the sun is and the fun. When we first moved into the Mission a few years ago, it was during Pride weekend.
@@ -215,7 +215,7 @@ Their brains are wired.
 Holding all that stuff in your brain.
 
 [00:05:36] Will:  
-it's about being able to concentrate at a level which I have trouble.
+It's about being able to concentrate at a level which I have trouble.
 
 [00:05:41] Adam:  
 So that's, since so that's a good example of a skill in which I you know while I did, while I enjoy editing, I have no qualms about taking something that I've shot, storyboarded and shot, and giving it to someone to cut together for me.
@@ -305,7 +305,7 @@ I believe I might commission one of my old colleagues from ILM to put it togethe
 Oh, professionals,
 
 [00:09:39] Adam:  
-yeah, yeah, yeah, because they'll actually the guys I know do it much faster than I could, and then it'll be here and it'll be lit.
+Yeah, yeah, yeah, because they'll actually the guys I know do it much faster than I could, and then it'll be here and it'll be lit.
 
 [00:09:47] Will:  
 What about stuff you do you've done that you absolutely love, and you you've it's I mean, sets you so deep down the path that you ended up learning like what's the other side of this?
@@ -353,7 +353,7 @@ Well, no, sorry. Working smart, not hard, is a phrase that sounds good in theory
 Yeah.
 
 [00:11:37] Adam:  
-but I don't think anyone sets out to work dumb.
+But I don't think anyone sets out to work dumb.
 
 [00:11:40] Unknown speaker:  
 Hmm.
@@ -368,13 +368,13 @@ Ineffectively,
 Ineffectively.
 
 [00:11:48] Norm:  
-you want to be both. Yeah, but you don't want to work smart just so you don't have to work hard.
+You want to be both. Yeah, but you don't want to work smart just so you don't have to work hard.
 
 [00:11:53] Adam:  
 I, you know,
 
 [00:11:54] Will:  
-now there's an argument for that too because our friend Brian does that.
+Now there's an argument for that too because our friend Brian does that.
 
 [00:11:57] Adam:  
 What?
@@ -392,7 +392,7 @@ He works very hard.
 Well, there. But
 
 [00:12:02] Will:  
-in a limited, in a smart way, so that he has a lot of freedom to do other stuff.
+In a limited, in a smart way, so that he has a lot of freedom to do other stuff.
 
 [00:12:04] Adam:  
 I like to think that I do the same thing. I think about things for a while and then I jump in and I tackle them, and I, I. I don't get upset about procrastinating if I'm thinking that I know I'm going to tackle this. I know I'm gestating this. The there's not enough people out there who work hard. We've talked about this. We talked about work ethic. So working hard is really great, and working hard, work like busting your ass, really has its place and its main place is at the beginning of your career in doing anything. Like you should just be killing yourself.
@@ -491,7 +491,7 @@ The torque on this thing on the four wheel drive is incredible. But it's the eng
 Yeah.
 
 [00:16:30] Adam:  
-it's you can't get above 45 in a headwind.
+It's you can't get above 45 in a headwind.
 
 [00:16:33] Will:  
 So I learned how to drive a manual transmission on not the short wheel but the long long one from same era. And I mean it was literally like first gear was to three miles an hour or something like that. And then you shift into you basically took off in second.
@@ -569,7 +569,7 @@ Especially with the two tanks, and I'm not positive about this, but someone told
 clean out
 
 [00:19:11] Adam:  
-to flush it out.
+To flush it out.
 
 [00:19:12] Will:  
 Wow.
@@ -578,7 +578,7 @@ Wow.
  which could be awesome. I again,
 
 [00:19:14] Will:  
-you'll smell like French fries everywhere you go.
+You'll smell like French fries everywhere you go.
 
 [00:19:16] Adam:  
 Wouldn't that be great?
@@ -674,25 +674,25 @@ Is that work that you could do and learn? Would that give you the skill to do so
 Well, the it's. I'm not even sure. The play the place in which you would get into that you know you'd almost be doing it from an art direction standpoint like there is making props which when you say oh I'd like to make props for a living there's making props in which if you want to do that you can do it for theater all day long theater always needs props and you know you're going to get $10 and three days to make something really complex but it's a great training ground if you want to make props for movies, um, well you could try and get hired by a prop shop but again work is going to be tight. It's not going to be constant but you're going to get more work if you turn out to also be a great designer
 
 [00:22:52] Will:  
-okay
+Okay
 
 [00:22:52] Adam:  
-so to me I would say the intersection for that is to go into design and if you really are interested in the model making and the props clearly that means you're interested also in multidisciplinary skills and in that case I would look for a school that not only had a solid design program. But look for a degree within that design school that gave you access to the largest number of departments in that school.
+So to me I would say the intersection for that is to go into design and if you really are interested in the model making and the props clearly that means you're interested also in multidisciplinary skills and in that case I would look for a school that not only had a solid design program. But look for a degree within that design school that gave you access to the largest number of departments in that school.
 
 [00:23:18] Unknown speaker:  
 Okay.
 
 [00:23:18] Adam:  
-so you could go. So
+So you could go. So
 
 [00:23:20] Will:  
-so whether it's like a fine arts, multidisciplinary thing, or 
+So whether it's like a fine arts, multidisciplinary thing, or 
 
 [00:23:22] Unknown speaker:  
 Right.
 
 [00:23:22] Will:  
-yeah.
+Yeah.
 
 [00:23:24] Adam:  
 So if it's mixed media, where you learn your design skills, or again, I haven't looked at the syllabi of art schools lately. What SVA?
@@ -791,7 +791,7 @@ Oh, you wouldn't have tolerated our BS back then. The other thing I was going to
 Absolutely.
 
 [00:25:58] Will:  
-and that's a good way to learn that stuff.
+And that's a good way to learn that stuff.
 
 [00:25:59] Adam:  
 In fact, when I was freelancing, when I was in the mid '90s, early '90s through the late '90s through the early 2000s was my freelancing days, about 12 years. 14 years, I would have a price structure where I'd often say to people, " They would say, 'We got, we don't have enough money to do this.'" And I'd say, " Great, I will build it for you for your budget if you cover materials, but I get to keep it when we're done."
@@ -800,7 +800,7 @@ In fact, when I was freelancing, when I was in the mid '90s, early '90s through 
 Yeah.
 
 [00:26:25] Adam:  
-and that meant that I got to really lay into something because I knew it was going to be mine. It was going to be cool. It was going to be a design of mine, and yet they were covering materials, which was the expensive part for me doing my stuff at home. $50 means a lot when you're 22, and you've got to buy them art. You got to spend that on art.
+And that meant that I got to really lay into something because I knew it was going to be mine. It was going to be cool. It was going to be a design of mine, and yet they were covering materials, which was the expensive part for me doing my stuff at home. $50 means a lot when you're 22, and you've got to buy them art. You got to spend that on art.
 
 [00:26:43] Will:  
 If you can find somebody who'll supply tools and materials, go nuts.
@@ -830,7 +830,7 @@ Photos of the car will be on Tested.
 Photos of the car will be up on Tested. Absolutely
 
 [00:27:47] Will:  
-excellent. We'll see you guys next time.
+Excellent. We'll see you guys next time.
 
 [00:27:49] Adam:  
 Bye.

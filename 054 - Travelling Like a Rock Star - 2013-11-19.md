@@ -11,7 +11,7 @@ How do I start this show?
 Welcome to Still Untitled,
 
 [00:00:04] Will:  
-the Adam Savage Project.
+The Adam Savage Project.
 
 [00:00:04] Adam:  
 Hey, go ahead. Go ahead. Sorry.
@@ -23,7 +23,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:13] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:14] Will:  
 Hey guys.
@@ -113,7 +113,7 @@ Predator grew out of a pitch that Rocky should fight aliens.
 So that means the Rocky universe is connected to the Blade Runner universe. No, no, no,
 
 [00:01:51] Adam:  
-no, no. Predator is Blade Runner. Oh,
+No, no. Predator is Blade Runner. Oh,
 
 [00:01:52] Will:  
 Aliens!
@@ -164,13 +164,13 @@ I'm pretty sure I've seen it.
 Jean Claude Van Damme doing a split between two trucks going backwards
 
 [00:02:20] Will:  
-on a runway
+On a runway
 
 [00:02:20] Norm:  
 Yes, to Enya
 
 [00:02:22] Adam:  
-to Enya. It is transformative. This video.
+To Enya. It is transformative. This video.
 
 [00:02:25] Will:  
 Well, it's
@@ -191,7 +191,7 @@ stuff. It's been there've been Family Guy bits, I'm sure, about him doing splits
 but this commercial takes him seriously. It takes Volvo. It's and
 
 [00:02:52] Adam:  
-it's amazing, and it's totally amazing to watch. Yeah, could I have a little more volume in my headphones?
+It's amazing, and it's totally amazing to watch. Yeah, could I have a little more volume in my headphones?
 
 [00:02:56] Will:  
 Yeah, of course.
@@ -200,7 +200,7 @@ Yeah, of course.
 So yeah, I guess you're right. The Rocky universe does connect. Right to the Prometheus universe,
 
 [00:03:03] Will:  
-all the way through Blade Runner, through Aliens, through Predator. What a complete disaster!
+All the way through Blade Runner, through Aliens, through Predator. What a complete disaster!
 
 [00:03:09] Adam:  
 That's amazing.
@@ -239,13 +239,13 @@ Yeah, I know. That's that's where it's kind of cheap. The one problem I have wit
 That's. That's a little on the nose. It's just
 
 [00:03:49] Adam:  
-like no. That's okay. Let's put it there and we'll just
+Like no. That's okay. Let's put it there and we'll just
 
 [00:03:52] Will:  
 leave it there. Nice. So so
 
 [00:03:54] Norm:  
-it's it's not even like a sticker. It's it's etched in there.
+It's it's not even like a sticker. It's it's etched in there.
 
 [00:03:56] Will:  
 It's stamped in. Yeah,
@@ -314,7 +314,7 @@ I eventually took it into a shop, and they ran it on a grinder, angle grinder, a
 Yeah,
 
 [00:05:17] Will:  
-but it was never. I never lived that down.
+But it was never. I never lived that down.
 
 [00:05:19] Adam:  
 There are however many knives for however many Rambo movies, and they show up on the RPF from time to time. The trick is, if you want the one that is the most accurate, it's made by the guy who made the original, or a guy who actually worked for him and has the license and makes the perfect replica. But they're expensive, like genuinely expensive, well over $1,000.
@@ -326,10 +326,10 @@ A well knife, like a should be any kind of well any kind of blade is expensive.
 Yeah,
 
 [00:05:44] Will:  
-if it's made well, if it's not stamped out of metal and then ground down,
+If it's made well, if it's not stamped out of metal and then ground down,
 
 [00:05:47] Adam:  
-this is true. This is true.
+This is true. This is true.
 
 [00:05:48] Norm:  
 If it's not sold on the Home Shopping Network.
@@ -338,7 +338,7 @@ If it's not sold on the Home Shopping Network.
 Yeah,
 
 [00:05:50] Adam:  
-yeah. Have we we've talked about Bill Harsey on the podcast before?
+Yeah. Have we we've talked about Bill Harsey on the podcast before?
 
 [00:05:54] Will:  
 Yeah, long time ago.
@@ -413,7 +413,7 @@ Oh no, have you seen the Home Shopping Network video where the guy is selling kn
 oh yeah
 
 [00:08:38] Norm:  
-and breaks and that's the brittleness.
+And breaks and that's the brittleness.
 
 [00:08:40] Adam:  
 That's a classic. I used to watch that guy.
@@ -509,16 +509,16 @@ Yeah, we do weekend shows here and there. So just a few weeks ago, we did two sh
 Okay, so
 
 [00:11:08] Adam:  
-so I'm very excited about
+So I'm very excited about
 
 [00:11:10] Norm:  
-real rock star experience.
+Real rock star experience.
 
 [00:11:11] Adam:  
 It is a little bit of a rock star experience. You
 
 [00:11:14] Norm:  
-do your laundry.
+Do your laundry.
 
 [00:11:15] Adam:  
 You we have a bus. Actually, there's two buses.
@@ -545,7 +545,7 @@ Okay.
 So there's like five crew members on my bus, five on Jamie's bus in bunks in the middle, and then the back, like 30% of the bus is a suite,
 
 [00:11:36] Will:  
-like the Air Force One. Yeah. It's like the under the nose.
+Like the Air Force One. Yeah. It's like the under the nose.
 
 [00:11:38] Adam:  
 Exactly.
@@ -581,7 +581,7 @@ So when you when people are driving along the interstate over the next few month
 It's not. Yeah, it would be rad, but it's not. That's
 
 [00:12:22] Norm:  
-not the case. The
+Not the case. The
 
 [00:12:23] Adam:  
 buses are unmarked. Last year, when we went out on tour, I was riding in Bob Weir's bus.
@@ -644,7 +644,7 @@ And is it is there a show every day?
 We're doing I think six day weeks. So we do like six shows in a row, and then we have a day off. And
 
 [00:14:50] Will:  
-do you do matinees or anything anywhere?
+Do you do matinees or anything anywhere?
 
 [00:14:52] Adam:  
 It depends. It depends on ticket sales go. If the ticket sales are fantastic, we will add a matinee if it's a weekend show or if the market looks good.
@@ -659,13 +659,13 @@ Every venue knows its market really well. And so last time we did add a bunch of
 I gotta imagine one of the best things about going on tour and doing shows in different cities is seeing the. Theaters that you perform at,
 
 [00:15:17] Adam:  
-yes,
+Yes,
 
 [00:15:17] Norm:  
-and
+And
 
 [00:15:18] Adam:  
-yes, you get to see some beautiful, beautiful houses. The Fox theaters, we've done Detroit, we've done Minneapolis.
+Yes, you get to see some beautiful, beautiful houses. The Fox theaters, we've done Detroit, we've done Minneapolis.
 
 [00:15:26] Will:  
 Were you at the Fox in Atlanta?
@@ -683,13 +683,13 @@ The Fox theaters are all gorgeous. Some beautiful halls. The Beacon in New York 
 Coming home. Yeah,
 
 [00:15:47] Adam:  
-it's like a look at that fly rail and the pig weights hanging there, and I just love it.
+It's like a look at that fly rail and the pig weights hanging there, and I just love it.
 
 [00:15:51] Will:  
 So okay, so then for people who haven't been on tour, been to a tour show,
 
 [00:15:56] Adam:  
-yeah,
+Yeah,
 
 [00:15:56] Will:  
 what's the show? Is it is this an adult? Is this a provocative adults only night of entertainment like w00tstock?
@@ -701,13 +701,13 @@ We play our comedy Bugs Bunny style, so the adults can laugh at the jokes the ki
 Okay,
 
 [00:16:06] Adam:  
-so it actually was an interesting thing when we talked about trying to bring MythBusters to the stage. We know we're not going to be up there doing experiments.
+So it actually was an interesting thing when we talked about trying to bring MythBusters to the stage. We know we're not going to be up there doing experiments.
 
 [00:16:16] Will:  
 Yeah, you weren't going to like launch a car off a ramp with a jet engine attached,
 
 [00:16:18] Adam:  
-or do something where we don't know what the outcome's going to be. But we also don't want to just do a bunch of science demos. Like, isn't gravity amazing? So we settled on playing around.
+Or do something where we don't know what the outcome's going to be. But we also don't want to just do a bunch of science demos. Like, isn't gravity amazing? So we settled on playing around.
 
 [00:16:28] Will:  
 It just sits right here. The phone's been here this whole time.
@@ -716,7 +716,7 @@ It just sits right here. The phone's been here this whole time.
 Cereal just goes right into the bowl,
 
 [00:16:33] Will:  
-every time.
+Every time.
 
 [00:16:34] Adam:  
 Every time. Today we're folding laundry. I can't get enough of that.
@@ -770,7 +770,7 @@ Yeah, I remember it was cool because weeks before that, I was on some tour, a sp
 Oh, you were at ILM, at Kernerworks, yeah, yes,
 
 [00:20:05] Norm:  
-and I. Didn't know what it was that for, and then when I saw the bit, I'm like, ah, that's where that was built.
+And I. Didn't know what it was that for, and then when I saw the bit, I'm like, ah, that's where that was built.
 
 [00:20:11] Adam:  
 That Nvidia thing, and we should post a link.
@@ -779,7 +779,7 @@ That Nvidia thing, and we should post a link.
 We can post a link to it. Yeah,
 
 [00:20:15] Adam:  
-that was a very interesting deal because Nvidia came to us and asked us to demonstrate the difference between parallel and
+That was a very interesting deal because Nvidia came to us and asked us to demonstrate the difference between parallel and
 
 [00:20:21] Will:  
 serial
@@ -797,16 +797,16 @@ and a lot of those. Kids have been up all night doing gaming competitions and st
 Yeah, a lot of people. Yeah, and hopped up on Red Bull and
 
 [00:21:18] Norm:  
-one big conference.
+One big conference.
 
 [00:21:19] Adam:  
 Right, right, right. It was a very intense crowd to perform for, and of course, you're performing for two crowds. You're performing for the crowd that's in front of you, and you know that you're recording this because you know you want people to see it. So there are times that you like when I'm out on the touring show. One of my favorite things that I've gotten to really understand is that relationship that the performer can have with the audience. It's not just I hope they like me. It's way much more of an interaction between the performer and the audience, and what they expect, and how you can play with those expectations, how you can subvert them, how you can redirect them, how you can lose them. I'm we were down south in some football college, and I made a joke about oh, is this the one with the pointy ball? And the whole crowd was like oh,
 
 [00:22:03] Will:  
-no, no, no, no, no.
+No, no, no, no, no.
 
 [00:22:06] Adam:  
-and then I turned around and I said, calm down. It was a joke, and they all like oh. It's like you can that that relationship with the audience is a very interesting one, and stand up comedians really. That's the thing that I'm most fascinated by. What stand up comedians do is have that deep interaction with the audience in a way that most people find absolutely terrifying. But it's like a comedian sits up there and puts his head in the lion's mouth every night.
+And then I turned around and I said, calm down. It was a joke, and they all like oh. It's like you can that that relationship with the audience is a very interesting one, and stand up comedians really. That's the thing that I'm most fascinated by. What stand up comedians do is have that deep interaction with the audience in a way that most people find absolutely terrifying. But it's like a comedian sits up there and puts his head in the lion's mouth every night.
 
 [00:22:30] Will:  
 Well, sounds good. Lion's mouth head. Why would you not want to do that?
@@ -821,13 +821,13 @@ And then you guys actually build all the stuff right?
 No,
 
 [00:23:04] Will:  
-not all.
+Not all.
 
 [00:23:04] Adam:  
 No, no, we designed all the stuff. The builds came out of came actually. Out of a couple of different places, one of the main ones is my friend Fon Davis,
 
 [00:23:12] Will:  
-okay,
+Okay,
 
 [00:23:12] Adam:  
 up in Marin County, and he's actually just finished refurbishing a bunch of stuff because it's beaten up after 70 shows.
@@ -839,7 +839,7 @@ Yeah, I can imagine
 touring is really hard on objects
 
 [00:23:23] Will:  
-and people too. I would think. I remember at the end of the tour last year, you guys had planned a big trip, and you were just like, I just want to spend some time at home with the sweatpants on, watching movies.
+And people too. I would think. I remember at the end of the tour last year, you guys had planned a big trip, and you were just like, I just want to spend some time at home with the sweatpants on, watching movies.
 
 [00:23:33] Adam:  
 Yes, exactly.
@@ -854,7 +854,7 @@ And this tour will end in just before Christmas, and actually, I think I am goin
 Beautiful,
 
 [00:23:44] Adam:  
-yeah, it's going to be really nice.
+Yeah, it's going to be really nice.
 
 [00:23:46] Will:  
 So that's your next. 37 days.
@@ -1019,10 +1019,10 @@ So what I what my wife and I favorite way to travel. My favorite way to travel i
 I've done the first like three hours of that, which is Vancouver to Whistler,
 
 [00:27:19] Adam:  
-yeah,
+Yeah,
 
 [00:27:19] Will:  
-and that was amazing.
+And that was amazing.
 
 [00:27:20] Adam:  
 Whistler's great.
@@ -1109,10 +1109,10 @@ save all the good ones for Canada.
 I mean, we stay in Best Westerns when we travel with the dog because you can take the dog in, which tells you what kind of hotel they are in the U.S. But
 
 [00:29:24] Adam:  
-well, that's the Kimpton group. Also, is very dog friendly.
+Well, that's the Kimpton group. Also, is very dog friendly.
 
 [00:29:26] Will:  
-that's a little more expensive than the Best Western typically.
+That's a little more expensive than the Best Western typically.
 
 [00:29:28] Adam:  
 If you like your decor a little like Beetlejuice, dog friendly people.

@@ -11,7 +11,7 @@ We didn't get a pithy saying before the last episode. Welcome to Still Untitled:
 I'm Adam,
 
 [00:00:10] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:10] Will:  
 I'm Will Smith.
@@ -44,7 +44,7 @@ Middle name people are the best people.
 People who
 
 [00:00:29] Will:  
-people who go by their middle names.
+People who go by their middle names.
 
 [00:00:33] Norm:  
 Will goes by his middle name.
@@ -125,7 +125,7 @@ Was it last year that Hodgman came out? Maybe it was the previous year. I can't 
 Hodgman was here last year. [unclear: You did. Was -]
 
 [00:01:46] Adam:  
-did Hodgman get interviewed by Paul F. Tompkins on stage this year? This most recent year, I think that was actually a year and a half ago now.
+Did Hodgman get interviewed by Paul F. Tompkins on stage this year? This most recent year, I think that was actually a year and a half ago now.
 
 [00:01:53] Will:  
 I think that was the first year we knew you. Yeah.
@@ -146,7 +146,7 @@ Like I don't want your opinion about my dog's name, much less the baby's name. t
 Yep,
 
 [00:02:33] Will:  
-because you don't want negative feedback at that point. You have no hesitation.
+Because you don't want negative feedback at that point. You have no hesitation.
 
 [00:02:36] Adam:  
 We came, so we found out early it was twins. Then we found out they were both boys, and we had one girl's name picked out and two boys' names picked out. Okay. The oh right, so I don't generally say my kids' names on air, so I won't this time. Wow, this that discussion ends up sort of
@@ -242,10 +242,10 @@ Move on.
 So I will say I've said this before that I think there are two kinds of people in the world: Hammett people and Chandler people. Dashiell Hammett, detective fiction writer, who basically reinvented the genre in the '30s, and Raymond Chandler, who took it and made it a mature and genuine literary form. I think that's my opinion. Your results may vary. Hammett has been adapted umpteen times, probably most famously the Maltese Falcon, which is if you've got an afternoon of five or six hours, you can read the entire book, the Maltese Falcon, in about two and a half, three hours,
 
 [00:06:16] Will:  
-like 180 pages, and
+Like 180 pages, and
 
 [00:06:17] Adam:  
-then watch the movie. And they are fantastic. They are such a pair. They are really just joined together and a beautiful sort of equation of a fantastic translation from one medium to another, where almost nothing's lost.
+Then watch the movie. And they are fantastic. They are such a pair. They are really just joined together and a beautiful sort of equation of a fantastic translation from one medium to another, where almost nothing's lost.
 
 [00:06:32] Will:  
 And then
@@ -254,13 +254,13 @@ And then
 And much is gained,
 
 [00:06:33] Will:  
-and then you have adaptations like Dune.
+And then you have adaptations like Dune.
 
 [00:06:36] Adam:  
 Ah, yeah, Dune, Dune, and Dune went through so many. In fact, the first attempt to bring Dune to the screen is one of the reasons that we have Alien, Alien,
 
 [00:06:46] Will:  
-and there is a documentary about this. It's on. It's been on my list of things to watch for the last couple of weeks. So
+And there is a documentary about this. It's on. It's been on my list of things to watch for the last couple of weeks. So
 
 [00:06:52] Norm:  
 Chandler is on the other hand, his movies, his books also adapted.
@@ -290,7 +290,7 @@ Case in point, I'd say Harry Potter books are incredibly
 Lord of the Rings and Harry Potter's, and this is where the fan base and the people who they want to get to go on the first day, and are have a special connection to the material. It happens with Twilight and all that stuff. It's. I'm not a screenwriter, and I knew I wasn't a screenwriter because I can read a book and I can, and everyone has read a book and imagine how it would be on screen, and you think you're a director. I know exactly how this seemed to play out. But when you watch a movie, and you see how they twist the words around, and how they shorten scenes, or how does the craft,
 
 [00:08:47] Will:  
-the cuts are the heart. Like if you look at what came out of those Harry Potter books to make a movie that feels exactly like those Harry Potter books made me feel. I the Harry Potter books were probably the first adaptation I read because I don't I wasn't I love the Lord of the Rings movies as movies I don't think they're particularly good adaptations of the things that I liked about the Lord of the Rings books when I was 15 I also watched them when I was 30
+The cuts are the heart. Like if you look at what came out of those Harry Potter books to make a movie that feels exactly like those Harry Potter books made me feel. I the Harry Potter books were probably the first adaptation I read because I don't I wasn't I love the Lord of the Rings movies as movies I don't think they're particularly good adaptations of the things that I liked about the Lord of the Rings books when I was 15 I also watched them when I was 30
 
 [00:08:47] Norm:  
 you wanted more songs
@@ -299,16 +299,16 @@ you wanted more songs
 more song yeah and where the fuck was Tom Bombadil man that Peter Jackson is an asshole no but the Harry Potter books and the movies like those movies I watched after I read most of the books and they looked like I imagined that world because of the descriptions that Jo Rowling wrote in the books like they were incredibly faithful and really really good I also really liked the Watchmen movie which I know is controversial amongst comic book fans but
 
 [00:09:37] Adam:  
-it's controversial because Moore hates it
+It's controversial because Moore hates it
 
 [00:09:40] Will:  
 Moore hates everything though that doesn't narrow
 
 [00:09:42] Norm:  
-and that that's from the per that's from the perspective the direction was a fan yeah a fan adaptation a big budget $100 million fan adaptation
+And that that's from the per that's from the perspective the direction was a fan yeah a fan adaptation a big budget $100 million fan adaptation
 
 [00:09:53] Will:  
-well in a dramatically different ending
+Well in a dramatically different ending
 
 [00:09:54] Adam:  
 also it is a dramatically different ending
@@ -323,16 +323,16 @@ look I. One of the things that I think often gets lost is that it's really the a
 Yeah,
 
 [00:10:12] Adam:  
-and so the short story is almost the perfect form to adapt to a feature-length film. I mean, there's a reason the Harry Potter movies are all running close to three hours
+And so the short story is almost the perfect form to adapt to a feature-length film. I mean, there's a reason the Harry Potter movies are all running close to three hours
 
 [00:10:21] Norm:  
-or two movies
+Or two movies
 
 [00:10:22] Adam:  
-and cover tremendous amounts of material,
+And cover tremendous amounts of material,
 
 [00:10:24] Will:  
-and they still cut an unbelievable amount of stuff. Like there is a ton of Harry Potter that you never saw.
+And they still cut an unbelievable amount of stuff. Like there is a ton of Harry Potter that you never saw.
 
 [00:10:29] Adam:  
 Well, they're about to do a new set of movies.
@@ -365,7 +365,7 @@ If they're writing more descriptively and doing the production design in the boo
 It is,
 
 [00:10:42] Norm:  
-and to distance yourself.
+And to distance yourself.
 
 [00:11:03] Adam:  
 What gets me excited about what's happening with television now, where even more than we have this golden age, seven seasons of The Sopranos and Breaking Bad, et cetera, but it's also these short-run seasons, like 10-episode runs of American Horror Story and True Detectives, where all of a sudden that is potentially the ultimate playing ground for an adaptation of a novel in a way that it really can breathe.
@@ -374,13 +374,13 @@ What gets me excited about what's happening with television now, where even more
 Well, Fargo, and
 
 [00:11:28] Will:  
-well, and there are huge adaptations. Like there's a Pat Rothfuss's Kingkiller Chronicles, Chronicle, Chronicle. Anyway, those books are wonderful, wonderful fantasy books. They are written like his prose is good for good fiction, not good for genre fiction. He's a wonderful, wonderful writer. He's very kind of has a twisted perspective on things that I find delightful. And they're making a series in the Game of Thrones style. Of those books,
+Well, and there are huge adaptations. Like there's a Pat Rothfuss's Kingkiller Chronicles, Chronicle, Chronicle. Anyway, those books are wonderful, wonderful fantasy books. They are written like his prose is good for good fiction, not good for genre fiction. He's a wonderful, wonderful writer. He's very kind of has a twisted perspective on things that I find delightful. And they're making a series in the Game of Thrones style. Of those books,
 
 [00:11:28] Adam:  
 Oh, that's great.
 
 [00:11:28] Will:  
-which is the perfect place to explore really this sprawling story of a young man who's coming of age.
+Which is the perfect place to explore really this sprawling story of a young man who's coming of age.
 
 [00:12:03] Norm:  
 And you mentioned Game of Thrones, that is a perfect example of an adaptation now being fleshed out into many seasons and books. And that is there are stories dedicated to what's different from the books and the TV show, and it is the craft of adaptation.
@@ -401,13 +401,13 @@ Wow!
 And
 
 [00:12:34] Will:  
-is this pre-cad Colin Firth? Like before he became a cad?
+Is this pre-cad Colin Firth? Like before he became a cad?
 
 [00:12:39] Adam:  
 Oh, yeah,
 
 [00:12:40] Will:  
-yeah. Okay.
+Yeah. Okay.
 
 [00:12:40] Adam:  
 This is the role that defined him, and in fact, it's the reason he plays Mister Darcy in * Bridget Jones' Diary* because it's the same character, effectively.
@@ -422,7 +422,7 @@ Modernized, but the BBC version of that film is so great. I can't recommend it e
 What do you think makes a good adaptation? Like you look at things like * Hitchhiker's Guide to the Galaxy*, which should be a slam dunk adaptation,
 
 [00:13:33] Adam:  
-right?
+Right?
 
 [00:13:33] Will:  
 But then when you actually look at it, a lot of the stuff that's that makes * Hitchhiker's Guide* clever and smart are kind of written gags that may not translate to film.
@@ -431,7 +431,7 @@ But then when you actually look at it, a lot of the stuff that's that makes * Hi
 So I think that there's one. There's a respect for understanding what can and can't translate to film. But I also think, I don't think there's anything special about adaptations that make them more or less difficult to make than movies, because,
 
 [00:13:55] Will:  
-yeah,
+Yeah,
 
 [00:13:55] Adam:  
 I mean. From what I know of the directors that I know, and the process of movie making, I know you can do all the right things and end up with a terrible movie, and you can do all the wrong things and end up with an amazing movie. Francis Ford Coppola thought he was going to be fired every day on The Godfather, and he was under 30. He was working under the most egregiously terrible conditions and made one of the greatest movies in cinema. Right? You never have any idea what when you put all the elements in and shake them, what you're going to come out with. So I feel like it's a it's there's always people going to be unhappy. There's all there are always going to be people unhappy with an adaptation because it didn't follow the source material, or took things in a different direction, or it didn't even con it didn't think that the main point that they liked was actually the point that the film.
@@ -521,16 +521,16 @@ Sin City is a is the character he plays in Sin City is Marlowe, right? Maybe a l
 yeah, yeah, yeah, indeed,
 
 [00:16:55] Will:  
-very Marlowe esque. One of the things like. I people I think a lot of times people get upset about adaptations because they don't they change plot points or they change the small details without like I think the mark of a really great adaptation is something that captures the essence of what makes the original source material great not necessarily that at the end the this guy ends up with this girl and the bad guy dies by falling off of the edge of a cliff
+Very Marlowe esque. One of the things like. I people I think a lot of times people get upset about adaptations because they don't they change plot points or they change the small details without like I think the mark of a really great adaptation is something that captures the essence of what makes the original source material great not necessarily that at the end the this guy ends up with this girl and the bad guy dies by falling off of the edge of a cliff
 
 [00:17:21] Adam:  
-right
+Right
 
 [00:17:21] Will:  
-and I'm of course blanking on any kind of example of something like this.
+And I'm of course blanking on any kind of example of something like this.
 
 [00:17:23] Adam:  
-well so we could also talk about adaptations of a different sort which is for instance like Kurosawa paying homage to the American Western and then getting copied by Sergio Leone yeah and then Sam Peckinpah you know to all of that sort of movement across and when we get to that zone we get to my favorite awful adaptation which is the remake of Wim Wenders's Angels city sorry
+Well so we could also talk about adaptations of a different sort which is for instance like Kurosawa paying homage to the American Western and then getting copied by Sergio Leone yeah and then Sam Peckinpah you know to all of that sort of movement across and when we get to that zone we get to my favorite awful adaptation which is the remake of Wim Wenders's Angels city sorry
 
 [00:17:51] Will:  
 Angel not the movie from Home Alone.
@@ -560,19 +560,19 @@ And wait, this is the best part. This will sound like a Hollywood pitch meeting 
 So he's a creeper
 
 [00:18:35] Adam:  
-and pines after her. It's very sweet and strange.
+And pines after her. It's very sweet and strange.
 
 [00:18:38] Will:  
 Okay,
 
 [00:18:38] Adam:  
-but she's a circus performer. She's got long blonde curly hair, and she's a circus performer.
+But she's a circus performer. She's got long blonde curly hair, and she's a circus performer.
 
 [00:18:41] Will:  
 Of course,
 
 [00:18:43] Adam:  
-in the American adaptation, she's a famous brain surgeon.
+In the American adaptation, she's a famous brain surgeon.
 
 [00:18:47] Will:  
 Well, it's Meg Ryan.
@@ -584,7 +584,7 @@ It's like, are you kidding me? From circus performer. To famous brain surgeon.
 Okay, so but let's break this down. What's wrong with circus performer? Because if the character is it that the changes the fundamental behavior of the character, it
 
 [00:19:05] Adam:  
-it speaks to this level of the audience wouldn't care unless we make her a world class at something impossible.
+It speaks to this level of the audience wouldn't care unless we make her a world class at something impossible.
 
 [00:19:13] Will:  
 Does she have to be super smart? Is that what it is?
@@ -596,7 +596,7 @@ It turns her into a superhero.
 Yeah,
 
 [00:19:15] Adam:  
-because how many people are famous brain surgeons?
+Because how many people are famous brain surgeons?
 
 [00:19:18] Will:  
 Like six, probably.
@@ -611,7 +611,7 @@ I can buy that.
 I'm sure. Absolutely. I'm sure there are thousands of super attractive doctors all over the place. What I'm saying is, is this classic Hollywood sort of
 
 [00:19:32] Will:  
-like, yeah, yeah.
+Like, yeah, yeah.
 
 [00:19:33] Adam:  
 We wouldn't buy it unless.
@@ -626,7 +626,7 @@ I'm disappointed. Isn't I knew that wasn't going to be that great. Like Point of
 Oh God, that's so bad.
 
 [00:19:41] Adam:  
-of Femme Nikita.
+Of Femme Nikita.
 
 [00:19:48] Will:  
 It is. It is. But that's one that they actually kind of took. Like they lifted scenes from, like the diving down the laundry chute or the dumbwaiter, whatever it is.
@@ -671,7 +671,7 @@ No, Gone in 60 seconds, man. Gone in 60 seconds is a terrible movie.
 Both car movies, but
 
 [00:21:15] Will:  
-does Star Trek? Does J.J. Abrams' Star Trek count as an adaptation or because it takes?
+Does Star Trek? Does J.J. Abrams' Star Trek count as an adaptation or because it takes?
 
 [00:21:21] Norm:  
 I think that's a spiritual remake.
@@ -683,13 +683,13 @@ You think it's a remake?
 Remakes as reboot,
 
 [00:21:25] Adam:  
-but the original Star Trek books.
+But the original Star Trek books.
 
 [00:21:28] Will:  
 No, no, no, no, no. So,
 
 [00:21:29] Norm:  
-what is the?
+What is the?
 
 [00:21:32] Adam:  
 They weren't even written by Alan Dean Foster.
@@ -701,10 +701,10 @@ What is the book that was turned into the movie that was the worst?
 Oh,
 
 [00:21:40] Will:  
-oh, Dune has to be up there. They missed  all of the important -
+Oh, Dune has to be up there. They missed  all of the important -
 
 [00:21:43] Norm:  
-that resonated with you the most.
+That resonated with you the most.
 
 [00:21:46] Will:  
 I loved the book Dune.
@@ -767,7 +767,7 @@ Strange film was right.
 Strange, yes. Wait, but was it? Was by? Wasn't that also partly I, Robot or no? It was Positronic Men?
 
 [00:24:25] Norm:  
-the same universe as I, Robot. Yeah, it's the same universe.
+The same universe as I, Robot. Yeah, it's the same universe.
 
 [00:24:26] Adam:  
 Okay,
@@ -785,13 +785,13 @@ It works on a couple of different levels if you think about it for a minute.
 I, but
 
 [00:24:38] Will:  
-that's one where they took the core concept and just made a whole movie around that. But what they really wanted to make was a robot revolution. They wanted to make Planet of the Apes, but for robots, right? And
+That's one where they took the core concept and just made a whole movie around that. But what they really wanted to make was a robot revolution. They wanted to make Planet of the Apes, but for robots, right? And
 
 [00:24:50] Adam:  
 Oh,
 
 [00:24:50] Will:  
-you know,
+You know,
 
 [00:24:50] Adam:  
 Silence of the Lambs.
@@ -821,10 +821,10 @@ Hold on, not the Manhunter.
 Manhunter is the original William Petersen version of Red Dragon, which is weird and terrible. Although Brian Cox's Brian Cox was the first actor to play Hannibal Lecter
 
 [00:25:25] Will:  
-in Manhunter,
+In Manhunter,
 
 [00:25:26] Adam:  
-and he's terrific.
+And he's terrific.
 
 [00:25:27] Will:  
 Yes,
@@ -869,7 +869,7 @@ Wow!
 Wait, three words. She speaks three words in one scene, and it's mind-blowingly great. And My best friend and I spent years casting Elektra, and then they made this terrible movie with Jennifer Garner, who tried, but she
 
 [00:27:05] Will:  
-she should have. Like, you watch Alias.
+She should have. Like, you watch Alias.
 
 [00:27:09] Adam:  
 Yeah.
@@ -902,7 +902,7 @@ Yes. Yeah, and Daredevil was another one that was terrible. I mean, it just was.
 Frank Miller writing Daredevil. Great,
 
 [00:27:27] Adam:  
-yeah,
+Yeah,
 
 [00:27:27] Norm:  
 John Romita.
@@ -932,7 +932,7 @@ In fact, it's more of an in spirit of Elmore Leonard adaptation than a direct co
 Yeah,
 
 [00:28:06] Adam:  
-and Elmore Leonard has written a million books that got made into great movies. Starting, I mean 52 Pickup with Roy Scheider and Ann-Margret, and then Get Shorty and Be Cool, which is eh.
+And Elmore Leonard has written a million books that got made into great movies. Starting, I mean 52 Pickup with Roy Scheider and Ann-Margret, and then Get Shorty and Be Cool, which is eh.
 
 [00:28:17] Will:  
 But Get Shorty's great,
@@ -947,7 +947,7 @@ That's the J Lo, George Clooney. That was the first movie I saw with George Cloo
 She can totally act. Yeah, she's fantastic.
 
 [00:28:32] Will:  
-even thought of her. It is so good.
+Even thought of her. It is so good.
 
 [00:28:34] Adam:  
 Out of Sight is amazing.
@@ -974,7 +974,7 @@ Nobody writes better dialogue. Nobody writes better dialogue, and even with miss
 Oh,
 
 [00:29:47] Adam:  
-and it is so bad. I mean, it's so bad. It's like it's oh, it's insultingly bad. It doesn't make any sense at all. And Elmore Leonard even said it's a terrible adaptation from my book.
+And it is so bad. I mean, it's so bad. It's like it's oh, it's insultingly bad. It doesn't make any sense at all. And Elmore Leonard even said it's a terrible adaptation from my book.
 
 [00:29:59] Will:  
 Don't watch this one. I mean, I think that's.
@@ -998,10 +998,10 @@ Thank you guys for watching. And as always, if you have feedback, YouTube, iTune
 We love your feedback.
 
 [00:30:39] Will:  
-comments, reviews, likes, all that stuff. We're down with it. So
+Comments, reviews, likes, all that stuff. We're down with it. So
 
 [00:30:42] Adam:  
-we are.
+We are.
 
 [00:30:43] Will:  
 Thank you all for watching, and see you next week.

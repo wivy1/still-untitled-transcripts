@@ -29,7 +29,7 @@ Well, let's let's treat them like guns. People people did also call out in the o
 Now,
 
 [00:00:19] Norm:  
-your finger's on the trigger.
+Your finger's on the trigger.
 
 [00:00:20] Adam:  
 Yes. So, okay, then let me address that very specifically. I do not have. Yeah, there it is. It's pointing to you. Right.
@@ -107,7 +107,7 @@ Interesting.
 Yes,
 
 [00:03:41] Norm:  
-it's really good. Is it the anniversary of Pulp Fiction or something this year?
+It's really good. Is it the anniversary of Pulp Fiction or something this year?
 
 [00:03:46] Will:  
 1993 to yes, 20th anniversary.
@@ -152,7 +152,7 @@ And then we watched it again together because they felt so guilty. They know how
 Oh, for me that was the first time. I mean, I'd seen. I love Star Wars and I love Indiana Jones and all that. But I was a freshman in college that year, and it was an absolute revelation about what film could be for me.
 
 [00:04:47] Adam:  
-so important. Yeah. I mean, you. I walked out of the movie theater just thinking something really important just happened to me.
+So important. Yeah. I mean, you. I walked out of the movie theater just thinking something really important just happened to me.
 
 [00:04:53] Will:  
 Yeah, I don't know what that movie was, but I want to watch it again, and I want to I want more like this.
@@ -299,7 +299,7 @@ The thing we do is we'll play board games, and the background for the board game
 Yeah.
 
 [00:10:42] Will:  
-at least I get to watch Pulp Fiction while she's taking 20 minutes to make her decision. So,
+At least I get to watch Pulp Fiction while she's taking 20 minutes to make her decision. So,
 
 [00:10:47] Norm:  
 So what movie influences?
@@ -311,7 +311,7 @@ Well, first off, we have to do the movie list. We promised this like a year ago 
 We did, and it was silly. So, so because in honor of the Oscars happening somewhere close to this, podcast.
 
 [00:10:58] Will:  
-maybe a week ago, yeah, something like that.
+Maybe a week ago, yeah, something like that.
 
 [00:10:59] Adam:  
 Let's commit to doing it. Let's commit to doing it within the next like two weeks.
@@ -350,7 +350,7 @@ In the in that period of time, and then we can really talk about those influence
 Perfect.
 
 [00:11:25] Norm:  
-movie clubs.
+Movie clubs.
 
 [00:11:25] Will:  
 Yeah.
@@ -455,13 +455,13 @@ It's things that are so relatable in a fantastic way.
 Totally. So going back to the to movie influences,
 
 [00:14:22] Will:  
-we've talked about Raiders a ton.
+We've talked about Raiders a ton.
 
 [00:14:24] Adam:  
 Yeah, we talked about Raiders. Have we talked much about Brazil? I mean,
 
 [00:14:27] Will:  
-you talked about Brazil a little bit. My memories of Brazil are really hazy because there's like so many versions of that movie available now.
+You talked about Brazil a little bit. My memories of Brazil are really hazy because there's like so many versions of that movie available now.
 
 [00:14:34] Adam:  
 Right.
@@ -494,13 +494,13 @@ That's a lot of Brazil. It remains one of the most sort of primordial influences
 Smart about all of his movies,
 
 [00:15:13] Adam:  
-yeah. No, no, no. I know. But this was the one that and I grew up in school loving Time Bandits. Here is the thing about Brazil and the effects; they're all in camera. They're all miniatures and forced perspective. The Jonathan Pryce when he's flying, they built a puppet with a motorized wings that they put lead in the arms of, and then filmed with a high frame rate camera so that when they slowed it down, you could see the momentum of the wings working against the hands. Yeah, that's not stop motion animation. That's all. That's live action shot at high speed.
+Yeah. No, no, no. I know. But this was the one that and I grew up in school loving Time Bandits. Here is the thing about Brazil and the effects; they're all in camera. They're all miniatures and forced perspective. The Jonathan Pryce when he's flying, they built a puppet with a motorized wings that they put lead in the arms of, and then filmed with a high frame rate camera so that when they slowed it down, you could see the momentum of the wings working against the hands. Yeah, that's not stop motion animation. That's all. That's live action shot at high speed.
 
 [00:15:51] Will:  
 They used a lot of weird stuff too, like the lenticular, the refracting screens you used to put in front of your television. Yeah, were kind of all over
 
 [00:15:57] Adam:  
-that kind of. And I
+That kind of. And I
 
 [00:15:58] Will:  
 Think you have one up there somewhere.
@@ -530,7 +530,7 @@ So for me, the composite shots made it feel more like a real place to me than th
 Quality to it,
 
 [00:16:49] Will:  
-yeah. It was it felt more like the what I was expecting, I guess.
+Yeah. It was it felt more like the what I was expecting, I guess.
 
 [00:16:52] Adam:  
 Well, so and this actually segues nicely to what I think of as a key thing about film influence is that you can never predict what your deal breakers are going to be.
@@ -539,7 +539,7 @@ Well, so and this actually segues nicely to what I think of as a key thing about
 Yeah,
 
 [00:17:01] Adam:  
-right. Like you were just before we started, you were talking about the new Total Recall. I never really liked the first Total Recall. I know that's slightly blasphemous, but I never thought much of the first one.
+Right. Like you were just before we started, you were talking about the new Total Recall. I never really liked the first Total Recall. I know that's slightly blasphemous, but I never thought much of the first one.
 
 [00:17:13] Will:  
 Charming.
@@ -551,7 +551,7 @@ It's it is charming, but it's also like it's one of those films
 Where
 
 [00:17:18] Adam:  
-they try and create a whole world and they just don't quite and it doesn't feel quite big enough.
+They try and create a whole world and they just don't quite and it doesn't feel quite big enough.
 
 [00:17:23] Will:  
 If that movie had come out five years later when Arnold wasn't making those kinds of movies, when somebody who wasn't a gigantic muscle guy was making those movies, not that I don't love Arnold, but it was there was a for me there's a weird schism between Arnold Schwarzenegger and a kind of medium smart science fiction movie.
@@ -569,10 +569,10 @@ I mean, so there are things that it's like you said. It's it really is true that
 Any time there's an opportunity to do something smart or something dumb, they go dumb every time. A hole through the center of the planet. It's the dumbest thing in the I've ever heard in my life,
 
 [00:18:03] Adam:  
-and yet. And yet, I will defend that if you watched it in French with English subtitles, or even in French without subtitles, it is a gorgeous-looking movie. In fact,
+And yet. And yet, I will defend that if you watched it in French with English subtitles, or even in French without subtitles, it is a gorgeous-looking movie. In fact,
 
 [00:18:15] Norm:  
-you want to be a Luc Besson movie.
+You want to be a Luc Besson movie.
 
 [00:18:17] Adam:  
 Well, it's in fact, it's a. You just have to stop paying attention to what people are saying because it's so awful.
@@ -581,7 +581,7 @@ Well, it's in fact, it's a. You just have to stop paying attention to what peopl
 Yeah.
 
 [00:18:23] Adam:  
-but from a visual standpoint, it's gorgeous, and the world they create is actually way up there in terms of
+But from a visual standpoint, it's gorgeous, and the world they create is actually way up there in terms of
 
 [00:18:30] Norm:  
 grimy, non-earth,
@@ -590,10 +590,10 @@ grimy, non-earth,
 non-modern. And the production design between Australia and the UK, like it's there's. You never look at that, and you never don't know where they are. It's like they did a really great job with that stuff, but
 
 [00:18:42] Adam:  
-done
+Done
 
 [00:18:43] Norm:  
-with modern technology.
+With modern technology.
 
 [00:18:43] Adam:  
 And you all these background plates and stuff as they're running through the city and the all these cities having kind of grown organically, and everything is like Kowloon City. It's beautiful, beautiful.
@@ -623,10 +623,10 @@ I we had the seats with free, so it worked out.
 No, I
 
 [00:19:11] Will:  
-was just going to say the if you use that standard of visually stunning movies, then you can look at the Cell or Prometheus, and
+Was just going to say the if you use that standard of visually stunning movies, then you can look at the Cell or Prometheus, and
 
 [00:19:20] Adam:  
-so actually, and those are two interesting examples because Prometheus is just genuinely gorgeous.
+So actually, and those are two interesting examples because Prometheus is just genuinely gorgeous.
 
 [00:19:26] Will:  
 Like the scene where David's in the forerunner's the founder spaceship, and the stuff turns on is one of the most gorgeous things I've seen in movies in 3D. It was amazing
@@ -635,7 +635,7 @@ Like the scene where David's in the forerunner's the founder spaceship, and the 
 All the way around.
 
 [00:19:37] Adam:  
-all the way around. It's a stunningly beautiful film. Now the Cell is a lovely film, but none of that shit is theirs. And now let me explain.
+All the way around. It's a stunningly beautiful film. Now the Cell is a lovely film, but none of that shit is theirs. And now let me explain.
 
 [00:19:47] Will:  
 Oh, he cribbed that from everybody, right?
@@ -656,7 +656,7 @@ Yeah.
 So the cell enrages me because I don't feel like
 
 [00:20:34] Norm:  
-which is so funny because then you talk about a movie like Brazil was all practical effects, and then Tarsem's next movie also all practical and much better, The Fall.
+Which is so funny because then you talk about a movie like Brazil was all practical effects, and then Tarsem's next movie also all practical and much better, The Fall.
 
 [00:20:44] Adam:  
 Oh yes, yes, yes, yes, totally.
@@ -689,7 +689,7 @@ So for me, influence has happened in a few different ways. There's a kind of a c
 Oh, okay. I was thinking
 
 [00:21:25] Adam:  
-not High Society with Frank Sinatra.
+Not High Society with Frank Sinatra.
 
 [00:21:30] Will:  
 I always get the Philadelphia
@@ -710,19 +710,19 @@ And not Philadelphia with Tom Hanks, which is terrific.
 Yeah, that's a good movie, Denzel and Tom Hanks. Yeah. And
 
 [00:21:47] Adam:  
-well, so there's movies like that. Then there's for me movies that were aesthetically super important. That and obviously as a maker, aesthetics.
+Well, so there's movies like that. Then there's for me movies that were aesthetically super important. That and obviously as a maker, aesthetics.
 
 [00:21:56] Norm:  
 You know what that means? If you're breaking this down, it means Movie Club needs to be broken down. Also,
 
 [00:22:02] Adam:  
-oh yeah.
+Oh yeah.
 
 [00:22:03] Norm:  
 So if we do two movies, it should be two like aesthetic movies or two.
 
 [00:22:07] Adam:  
-well, so, ah, yeah, that's a good question. Because
+Well, so, ah, yeah, that's a good question. Because
 
 [00:22:10] Will:  
 I think we need to have a whole podcast where we talk about what movie club is.
@@ -734,7 +734,7 @@ Well, because again, there are categories of. Brazil is completely important to 
 Every day for six months.
 
 [00:22:31] Adam:  
-and I've seen all the versions.
+And I've seen all the versions.
 
 [00:22:32] Norm:  
 Yeah.
@@ -758,13 +758,13 @@ I'll tell you that The Master, which I love,
 Yeah.
 
 [00:22:56] Adam:  
-which I really loved, and have seen few things as remarkable as how beautiful the filmmaking is, how incredible Joaquin Phoenix and Philip Seymour Hoffman's performances are, and Amy Adams. And I'm not sure I want to sit through it again.
+Which I really loved, and have seen few things as remarkable as how beautiful the filmmaking is, how incredible Joaquin Phoenix and Philip Seymour Hoffman's performances are, and Amy Adams. And I'm not sure I want to sit through it again.
 
 [00:23:10] Unknown speaker:  
 Well,
 
 [00:23:11] Adam:  
-but I'm not sure I can. Yes. So there are films that are important. They're not necessarily your favorites. There are films that are perfect. Like I said, I think Raiders is a perfect movie. Galaxy Quest is a perfect movie. I don't think Blade Runner is a perfect movie. I think Blade Runner has some significant flaws in it. I think its plot has some clunky chunks in it. Nonetheless, it's crazy important on a whole bunch of other levels. So my top, the reason there's 50 films in my top 10 is because my top 10's broken down to a, into a bunch of categories.
+But I'm not sure I can. Yes. So there are films that are important. They're not necessarily your favorites. There are films that are perfect. Like I said, I think Raiders is a perfect movie. Galaxy Quest is a perfect movie. I don't think Blade Runner is a perfect movie. I think Blade Runner has some significant flaws in it. I think its plot has some clunky chunks in it. Nonetheless, it's crazy important on a whole bunch of other levels. So my top, the reason there's 50 films in my top 10 is because my top 10's broken down to a, into a bunch of categories.
 
 [00:23:43] Norm:  
 Venn diagram.

@@ -14,7 +14,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I’m Adam Savage,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:10] Will:  
 And we have a -
@@ -89,7 +89,7 @@ It’s like an awesome grenade went off in here.
 Yeah, there's a cacophony,
 
 [00:01:48] Frank:  
-and then triggered like a box of awesome dynamite.
+And then triggered like a box of awesome dynamite.
 
 [00:01:51] Will:  
 Well, it's funny because like when you first come in, you think, " Oh my god, this is a cacophony of things," and then when you start looking around and you spend some time. There is. It's a mental palace. It's a mind palace of stuff. That’s what it is. And -
@@ -236,7 +236,7 @@ Yes.
 Norm and I are there,
 
 [00:03:39] Adam:  
-and so am I.
+And so am I.
 
 [00:03:40] Will:  
 Yeah, and you’re on your way.
@@ -248,7 +248,7 @@ I’m on my way. That's right.
 And at this point, you're a veteran of probably what seven or eight Comic Cons,
 
 [00:03:48] Adam:  
-something like that. I can't remember the first one, but yeah, something like that.
+Something like that. I can't remember the first one, but yeah, something like that.
 
 [00:03:51] Will:  
 Norm, you've been to -
@@ -269,7 +269,7 @@ Yeah, I just assumed.
 It is a slog. I mean, I don't mean that in any sort of unpleasurable way, but it is like
 
 [00:04:08] Will:  
-it's hard work having that much fun.
+It's hard work having that much fun.
 
 [00:04:10] Adam:  
 Well, I will say, David Mamet wrote some great books about various things. About there are essays about his process, and one of the first ones, the first two are called " Some Freaks" and " Writing in Restaurants." And I can't remember which one he writes about the process of making " House of Games," his first feature film. But he was astonished by how much work it was, and he described the process as an analogy. He talked about nearly drowning when he was a kid. He was in a stream with some rapids, and he accidentally got pinned under the rapids. And he was conscious that he was pinned under the rapids and couldn't move. And he had this thought: " You know, I'd be fine if I could just turn the water off." He said, " That's what filmmaking is like," and I submit that's also what Comic Con is like. It's like you get up at 7:30 every morning, have your coffee, and you are going until two, three o'clock every morning.
@@ -350,7 +350,7 @@ Like if you wanted to describe Dragon Con, you could point somebody to a YouTube
 montage,
 
 [00:06:54] Frank:  
-that montage of just epic cosplay, and you know that's Dragon Con. Yeah,
+That montage of just epic cosplay, and you know that's Dragon Con. Yeah,
 
 [00:06:57] Will:  
 It’s about cosplay.
@@ -377,7 +377,7 @@ But it’s so sterile.
 Yeah.
 
 [00:07:20] Norm:  
-and it made me think of what would if I was to design exhibit to showcase maybe 100 years. You always have the if I was in crowd, just sleep the Futurama. You became the expert on the 20th century for the 30th century. How would you encapsulate that -
+And it made me think of what would if I was to design exhibit to showcase maybe 100 years. You always have the if I was in crowd, just sleep the Futurama. You became the expert on the 20th century for the 30th century. How would you encapsulate that -
 
 [00:07:35] Adam:  
 culture? Well, so I'll tell you a couple years ago, John Landis took me on a walk through Artist Alley because he was telling me, " You're full of shit. You don't know Comic Con unless you go into Artist Alley." And he took me down Artist Alley and introduced me to some of my favorite comic book artists who are just sitting there signing stuff at the tables, which is how Comic Con began.
@@ -389,7 +389,7 @@ Right. They're still accessible.
 They're still totally accessible, and it is actually the high point of Comic Con to me to walk all the way to the back of the floor to artist alley where the real art is happening, and some of these guys are incredible and they're part of the history of the reason Comic Con is there, and you can actually interact with them. Unlike way out on the floor, if somebody like Nathan Fillion or Robert Downey Jr. comes out to do an appearance, man, you can't get within 1,000 feet of them.
 
 [00:08:25] Will:  
-or you wait in line for three hours and you buy something to sign, and then you walk up, you don't get a hello, you don't get a hi, you put it in front of them, what's your name?
+Or you wait in line for three hours and you buy something to sign, and then you walk up, you don't get a hello, you don't get a hi, you put it in front of them, what's your name?
 
 [00:08:25] Adam:  
 Yes.
@@ -434,7 +434,7 @@ Yeah.
 And you have people who are guest stars who were in that show, and they bring so much joy to like you know the 20, 30 people who are still there who hang out and they are friends, and people go every year,
 
 [00:09:55] Adam:  
-and they make reasonable livings doing it, which is. Also, totally, totally awesome.
+And they make reasonable livings doing it, which is. Also, totally, totally awesome.
 
 [00:09:59] Will:  
 And if you had a show in the '70s before the people realized syndication was a thing, did those people make bunches of money because their contracts didn't include syndication?
@@ -464,7 +464,7 @@ But Comic Con,
 Comic Con. Okay, so
 
 [00:10:16] Frank:  
-you know what? My Comic Con experience is two things. But the biggest thing is the constant hunt to get invited or get ins to parties.
+You know what? My Comic Con experience is two things. But the biggest thing is the constant hunt to get invited or get ins to parties.
 
 [00:10:16] Adam:  
 Yeah.
@@ -488,7 +488,7 @@ Yeah, that’s a unique -
 Ability.
 
 [00:10:48] Adam:  
-that was some hardcore mojo there.
+That was some hardcore mojo there.
 
 [00:10:50] Will:  
 You, I always have when it's time to sneak into the into parties, I go through three phases. I have like the bulletproof. I'm going to just walk up and be like. Motherfucker, I am Will Smith. Let me in the door.
@@ -674,7 +674,7 @@ It also helps to dress up.
 Dress up nice,
 
 [00:17:32] Adam:  
-yes.
+Yes.
 
 [00:17:33] Norm:  
 Before you go to those parties, because they assume that you have some place to be,
@@ -875,7 +875,7 @@ I've been to one of those.
 Yeah, yeah. It was a really fun party. The last year that I had one of those suites, we now go with a slightly smaller suite because we're throw we're throwing the party in a.
 
 [00:22:52] Will:  
-we have a venue. We have a place.
+We have a venue. We have a place.
 
 [00:22:54] Frank:  
 No, but last time you threw it was in a in the restaurant.
@@ -941,7 +941,7 @@ I did it once in the middle of Christ. It was like Minneapolis, two in the morni
 It's like a USB key, thing.
 
 [00:24:41] Will:  
-yeah.
+Yeah.
 
 [00:24:41] Adam:  
 And it’s gonna work. It’s gonna work this next time. Boop, and then the door opens up, and there's this really sleepy dude in his underwear, and he's like, " Oh, it's Buster's." And I went, " Sorry about that." Continue sleeping,  and he was like, “Have a good night.”
@@ -962,7 +962,7 @@ That’s what I ordered. But wait, we're talking about incognito. Incognito. We 
 Yes, and this
 
 [00:25:14] Adam:  
-when this is airing.
+When this is airing.
 
 [00:25:15] Norm:  
 When this is airing, it'll be Tuesday before the party. We're not going to give away all the details of what's going to be at the party, but if people are listening to this, maybe driving down to Comic Con, it's open to the public.
@@ -986,7 +986,7 @@ Yeah,
 It’s gonna be some cool stuff.
 
 [00:25:52] Norm:  
-it's not just hanging out. There's gonna be stuff to see.
+It's not just hanging out. There's gonna be stuff to see.
 
 [00:25:54] Will:  
 You will. You
@@ -1004,10 +1004,10 @@ Yep.
 So we have a selection of costumes that you’ve worn at comic cons
 
 [00:26:02] Adam:  
-and some others
+And some others
 
 [00:26:03] Will:  
-and some some hand props including things like the needler will be there yep
+And some some hand props including things like the needler will be there yep
 
 [00:26:08] Norm:  
 Zoidberg will be there
@@ -1040,7 +1040,7 @@ Winston will be there
 Winston's riding in the car with you he's going to sit in the middle
 
 [00:26:24] Adam:  
-yeah you know sorry I'm going to derail for just a second
+Yeah you know sorry I'm going to derail for just a second
 
 [00:26:27] Will:  
 I can't imagine
@@ -1049,10 +1049,10 @@ I can't imagine
 I was just looking at the at this point we've already announced that Google Street View
 
 [00:26:33] Will:  
-that's been up for two weeks yeah
+That's been up for two weeks yeah
 
 [00:26:34] Adam:  
-right has my shop on it and I was just perusing it and I noticed that it was Winston was the project I had just finished when they came
+Right has my shop on it and I was just perusing it and I noticed that it was Winston was the project I had just finished when they came
 
 [00:26:42] Norm:  
 Wow really was that long ago?
@@ -1100,13 +1100,13 @@ so yeah, come to our party. And even if you can't make it, we're doing a special
 Yeah.
 
 [00:27:21] Will:  
-it's all pixelated out right now, but you can see it next Friday.
+It's all pixelated out right now, but you can see it next Friday.
 
 [00:27:24] Norm:  
-it's the first type of thing you've done, and
+It's the first type of thing you've done, and
 
 [00:27:26] Adam:  
-yeah. So what you should know is that whenever I build something obsessively, which I guess is redundancy, I not only build it, but I have to end up generating all sorts of other material about it to satisfy my obsession. So I'll write about it. I'll open up Evernote and keep notes on my phone and my iPad and my computer, but then I'll also do ancillary materials, like I'll do. Posters that guide you to every part. I'll do informational posters. I'll do drawings just to get it out of my head and onto paper. I've got sketchbooks full of post-build drawings of stuff that I built because I need to keep on sort of.
+Yeah. So what you should know is that whenever I build something obsessively, which I guess is redundancy, I not only build it, but I have to end up generating all sorts of other material about it to satisfy my obsession. So I'll write about it. I'll open up Evernote and keep notes on my phone and my iPad and my computer, but then I'll also do ancillary materials, like I'll do. Posters that guide you to every part. I'll do informational posters. I'll do drawings just to get it out of my head and onto paper. I've got sketchbooks full of post-build drawings of stuff that I built because I need to keep on sort of.
 
 [00:28:06] Will:  
 It’s emptying the memory palace.
@@ -1157,7 +1157,7 @@ Hey, you've been on Face Off now twice.
 Yeah,
 
 [00:28:59] Norm:  
-you could try the walk in the line and waving.
+You could try the walk in the line and waving.
 
 [00:29:01] Adam:  
 Why don't you put make yourself a Tom Cruise mask and just walk the carpet?
@@ -1208,10 +1208,10 @@ If you walked halfway down the line and ripped the first mask off,
 I actually -
 
 [00:29:29] Adam:  
-just do do do do a total recall, and you could show three boobs,
+Just do do do do a total recall, and you could show three boobs,
 
 [00:29:33] Will:  
-or you could Danny DeVito it, and you know
+Or you could Danny DeVito it, and you know
 
 [00:29:33] Frank:  
 I’m too tall for that. he only comes up to here.
@@ -1259,7 +1259,7 @@ but they want he said, " I'll wear the tighty whities, but only if Charlie puts 
 So -
 
 [00:30:26] Adam:  
-like a mindful
+Like a mindful
 
 [00:30:26] Will:  
 Bird. Yeah, no.
@@ -1316,7 +1316,7 @@ Yeah, it was beautiful.
 Yeah, RJ did a good job. It was -
 
 [00:31:08] Will:  
-unbelievable. Yeah,
+Unbelievable. Yeah,
 
 [00:31:09] Frank:  
 If he’s down there, can I bring him to the party? Can I bring RJ?
@@ -1484,7 +1484,7 @@ Probably.
 Yeah. If back in the back dark recesses of your mind, there’s the slightest thought. Yes, you are.
 
 [00:33:55] Adam:  
-exactly, but yeah, it is a theater. It is absolutely a theater, and it's a completely different kind of theater than you've ever experienced.
+Exactly, but yeah, it is a theater. It is absolutely a theater, and it's a completely different kind of theater than you've ever experienced.
 
 [00:34:04] Will:  
 And something I learned from going to Comic Con with you, Norm, is that people who are in costume, if you want a picture, ask them for a picture, and they'll give you their pose. They'll give you an awesome picture. Don't just take a creeper shot from across the room.
@@ -1568,7 +1568,7 @@ So yeah, now that I've said it, I have to actually finish it.
 Yeah,
 
 [00:35:24] Will:  
-there you go.
+There you go.
 
 [00:35:25] Adam:  
 Actually, what it is is it's a graphic of a classic lobster cracker, with the sign " Where is your Messiah now?"
@@ -1604,10 +1604,10 @@ And you'll be doing incognito on probably Friday and Saturday, or Saturday
 One incognito, maybe two.
 
 [00:36:03] Will:  
-yeah, maybe two. Always prepared,
+Yeah, maybe two. Always prepared,
 
 [00:36:05] Adam:  
-always prepared. I'm also going to have a casual walk around costume so that I don't have to overheat.
+Always prepared. I'm also going to have a casual walk around costume so that I don't have to overheat.
 
 [00:36:05] Will:  
 Yes. I know what that is. We will be back next week with another with a post Comic Con -
@@ -1634,4 +1634,4 @@ Yeah, we’ll see you guys next week.
 All right, bye.
 
 [00:36:38] Norm:  
-bye.
+Bye.

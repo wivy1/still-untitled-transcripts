@@ -14,7 +14,7 @@ drawing. Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:00:10] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:11] Will:  
 Oh, you didn't tell me we weren't doing contractions this time, guys.
@@ -62,7 +62,7 @@ That is mighty, mighty dad like.
 Oh, I am gonna cash that one in real soon. Like that's the kind of that's like yeah that's the business that you seriously put that in
 
 [00:00:51] Norm:  
-your wallet for that golden ticket.
+Your wallet for that golden ticket.
 
 [00:00:52] Adam:  
 Good for you.
@@ -122,7 +122,7 @@ Yeah.
 Yeah. Yeah. And Kristin Chenoweth is rad,
 
 [00:02:00] Adam:  
-absolutely, totally rad. So, yes, the Oscars, but Ellen did a lot of crowd work. She did a lot of sort of funny wandering the aisles and talking to people and doing crowd work.
+Absolutely, totally rad. So, yes, the Oscars, but Ellen did a lot of crowd work. She did a lot of sort of funny wandering the aisles and talking to people and doing crowd work.
 
 [00:02:00] Will:  
 How much of that do you think is staged?
@@ -146,7 +146,7 @@ She has good. She has, I mean, the reason she is who she is is because she has a
 She totally does. Right. And actually, you probably yeah,
 
 [00:02:30] Will:  
-she's a great interviewer.
+She's a great interviewer.
 
 [00:02:31] Adam:  
 To a degree, that's almost hard to parse how good her timing actually is.
@@ -158,7 +158,7 @@ So, yeah, it's like I record her show. It's on our TiVo, partly because my wife 
 She's
 
 [00:02:47] Will:  
-like she gets the timing and she gets the pace of the whole thing, and it's good to watch.
+Like she gets the timing and she gets the pace of the whole thing, and it's good to watch.
 
 [00:02:52] Adam:  
 She's smart. She's empathetic. She's really funny. She's got that timing knowledge honed by decades. Decades on the road.
@@ -167,7 +167,7 @@ She's smart. She's empathetic. She's really funny. She's got that timing knowled
 Yep,
 
 [00:02:52] Adam:  
-yeah, she. I really liked the weird crowd work that she did. I thought getting the pizza for everybody in the aisle and like Brad Pitt chowing down on pizza. Her joke to Liza Minnelli, she said, " There's a Liza Minnelli impersonator here tonight who's amazing." That got a laugh, and then she said, " Seriously, excellent work, sir."
+Yeah, she. I really liked the weird crowd work that she did. I thought getting the pizza for everybody in the aisle and like Brad Pitt chowing down on pizza. Her joke to Liza Minnelli, she said, " There's a Liza Minnelli impersonator here tonight who's amazing." That got a laugh, and then she said, " Seriously, excellent work, sir."
 
 [00:03:21] Norm:  
 Yeah.
@@ -188,7 +188,7 @@ I enjoyed the Oscars, and I actually thought that the spread of awards was prett
 Oh yeah. Oh, for Her, yes,
 
 [00:03:37] Adam:  
-that was great. I was really glad to see.
+That was great. I was really glad to see.
 
 [00:03:39] Norm:  
 Wait, Have we talked about Her yet?
@@ -236,7 +236,7 @@ Yeah, I mean, they Gravity won a lot of awards.
 Yeah,
 
 [00:04:27] Will:  
-it also made us swept. I mean, it was a not to put the Grammys argument here, but it also made a lot of money for what it was kind of a risky commercial endeavor.
+It also made us swept. I mean, it was a not to put the Grammys argument here, but it also made a lot of money for what it was kind of a risky commercial endeavor.
 
 [00:04:40] Adam:  
 And on the other front, though, you have Dallas Buyers Club, in which Jared Leto and Matthew McConaughey both won for Best Actor, Best Supporting Actor, and this is my favorite: the makeup department won for makeup.
@@ -257,7 +257,7 @@ Great. I haven't seen Dallas Buyers Club. My Julia. My wife didn't said it's ama
 It's wonderful, yeah.
 
 [00:05:00] Adam:  
-and actually Jared Leto and Matthew McConaughey are both shockingly brilliant.
+And actually Jared Leto and Matthew McConaughey are both shockingly brilliant.
 
 [00:05:09] Norm:  
 So someone told you 10 years ago Matthew McConaughey was going to win an Oscar for acting.
@@ -266,7 +266,7 @@ So someone told you 10 years ago Matthew McConaughey was going to win an Oscar f
 Hold on,
 
 [00:05:15] Norm:  
-before Leonardo DiCaprio,
+Before Leonardo DiCaprio,
 
 [00:05:18] Will:  
 He had some real good early roles.
@@ -275,7 +275,7 @@ He had some real good early roles.
 I think Matthew McConaughey has been great since. McConaughey,
 
 [00:05:24] Adam:  
-no, yeah, I, I, Lone Star,
+No, yeah, I, I, Lone Star,
 
 [00:05:24] Will:  
 Lone Star, that's it.
@@ -284,7 +284,7 @@ Lone Star, that's it.
 Lone Star,
 
 [00:05:26] Will:  
-yeah. He's he's. I think this means I can't since he's won an Oscar. I can't refer to him as Matthew McConaughey anymore.
+Yeah. He's he's. I think this means I can't since he's won an Oscar. I can't refer to him as Matthew McConaughey anymore.
 
 [00:05:33] Norm:  
 I'm not sure.
@@ -305,7 +305,7 @@ Isn't that? Yes, I am right. Yeah. At any rate, the Oscars were lovely.
 Yeah,
 
 [00:05:41] Adam:  
-but I don't have a segue. Just except. Hey, drawing.
+But I don't have a segue. Just except. Hey, drawing.
 
 [00:05:50] Will:  
 Sometimes you know the best animated category.
@@ -317,7 +317,7 @@ Frozen. Frozen won for best, and it's nice. Well,
 Was it a 2D?
 
 [00:05:53] Norm:  
-it's not a 2D.
+It's not a 2D.
 
 [00:06:00] Adam:  
 In a long time that Pixar hasn't had a film.
@@ -335,7 +335,7 @@ Pixar wasn't nominated.
 There’s no Pixar movie this year, is there?
 
 [00:06:07] Norm:  
-and there is no new Pixar movie this year. So it'll be two years in a row. I was a little disappointed that * Wind Rises* didn't win, but I know people love * Frozen*. It's I haven't seen it yet.
+And there is no new Pixar movie this year. So it'll be two years in a row. I was a little disappointed that * Wind Rises* didn't win, but I know people love * Frozen*. It's I haven't seen it yet.
 
 [00:06:07] Adam:  
 Was the Wind Rises actually nominated?
@@ -344,16 +344,16 @@ Was the Wind Rises actually nominated?
 It was nominated. They got it in. And it's always weird with the Oscars in terms of
 
 [00:06:21] Adam:  
-like foreign movies and foreign.
+Like foreign movies and foreign.
 
 [00:06:23] Norm:  
 In terms of what, how many releases you need to get in.
 
 [00:06:23] Will:  
-how many screens do you need to be on before
+How many screens do you need to be on before
 
 [00:06:27] Norm:  
-for the end of the year, and summer movies never get nominated and that kind of stuff. It's all what's in recent memory.
+For the end of the year, and summer movies never get nominated and that kind of stuff. It's all what's in recent memory.
 
 [00:06:33] Adam:  
 Oh well,
@@ -368,7 +368,7 @@ Every year there's a there's controversy about the in memoriam sequence of the p
 Yeah,
 
 [00:06:43] Adam:  
-there were two omissions this year that I was shocked by.
+There were two omissions this year that I was shocked by.
 
 [00:06:45] Will:  
 Who?
@@ -377,7 +377,7 @@ Who?
 Jonathan Winters,
 
 [00:06:49] Will:  
-really?
+Really?
 
 [00:06:49] Adam:  
 Not included.
@@ -479,7 +479,7 @@ Um.
 Anyway,
 
 [00:08:01] Will:  
-that's it. Show's over. We're not doing this podcast anymore.
+That's it. Show's over. We're not doing this podcast anymore.
 
 [00:08:01] Unknown speaker:  
 We will say -
@@ -494,7 +494,7 @@ Animated films.
 Wind Rises, which I
 
 [00:08:07] Will:  
-can't work under these conditions anymore.
+Can't work under these conditions anymore.
 
 [00:08:10] Norm:  
 FYI,
@@ -545,7 +545,7 @@ finishing, yeah,
 photos, screenshots,
 
 [00:09:42] Adam:  
-and so I've I started. Well, I was again. I was inspired by Tom Sachs. I was looking through his book of Space Program when he did the Mars landing at the Gagosian Gallery in L.A.
+And so I've I started. Well, I was again. I was inspired by Tom Sachs. I was looking through his book of Space Program when he did the Mars landing at the Gagosian Gallery in L.A.
 
 [00:09:54] Will:  
 And that was the second space program thing, right? Yeah.
@@ -569,10 +569,10 @@ Right, right.
 I mean that's the, that's a key,
 
 [00:11:07] Adam:  
-right? Yeah, that is totally [unclear: your] -
+Right? Yeah, that is totally [unclear: your] -
 
 [00:11:08] Will:  
-because you're not as intimately familiar with that as you are with the thing that we're not talking about.
+Because you're not as intimately familiar with that as you are with the thing that we're not talking about.
 
 [00:11:11] Adam:  
 I hadn't thought about that, but you're totally right.
@@ -584,7 +584,7 @@ I'm sorry, I just paid for my parking meter. I just apologize using the phone du
 [unclear: stream] - Wow, from the internet,
 
 [00:11:11] Will:  
-it's the future.
+It's the future.
 
 [00:11:18] Adam:  
 So, I started out by drawing, I drawing a part. Okay. And I was like, let me just draw a really beautiful drawing of this part with all the things called out: two twenty screws, brass, flat head. What kind of thing this is? The bevel, every measurement. I wanted to draw a drawing so that someone else could replicate this part from scratch if they had to. And I'm not going to do just straight elevations and plan views. I'm going to do orthographic views, and it's going to be a little bit sloppy.
@@ -599,7 +599,7 @@ Just like looking at it from a perspective standpoint, like a three quarter view
 So stuff closer to you is bigger, and stuff further away is smaller. Yeah,
 
 [00:11:50] Adam:  
-okay. And I drew this one drawing, and I was like, oh, I'm really happy with that. So I drew a second one. I'm like, I'm even happier with that one. And then I just I sat at the Kitchen, a dining room table for six hours and drew like seven or eight drawings. And I've been doing one about every two or three days since then. And it's going to end up. I'm not sure how I'm going to end up with the reveal and the packaging and all of the stuff. But I think we'll try and take a picture of a teaser of one of these sketches to post.
+Okay. And I drew this one drawing, and I was like, oh, I'm really happy with that. So I drew a second one. I'm like, I'm even happier with that one. And then I just I sat at the Kitchen, a dining room table for six hours and drew like seven or eight drawings. And I've been doing one about every two or three days since then. And it's going to end up. I'm not sure how I'm going to end up with the reveal and the packaging and all of the stuff. But I think we'll try and take a picture of a teaser of one of these sketches to post.
 
 [00:12:25] Will:  
 Yes.
@@ -614,7 +614,7 @@ Why don't we show the -
 Talking about the visual element,
 
 [00:12:31] Will:  
-we'll show the page after the page with the drawing, one of the last drawing on it, the most recent one. So when we'll give you just enough light that you can maybe see the shadow of the indentation of the pencil through the paper.
+We'll show the page after the page with the drawing, one of the last drawing on it, the most recent one. So when we'll give you just enough light that you can maybe see the shadow of the indentation of the pencil through the paper.
 
 [00:12:42] Adam:  
 But it has been so to a certain degree. Part of the meditation is the tedium of crawling over every detail.
@@ -632,7 +632,7 @@ Can you talk about the specific process of your drawing?
 The process is yeah. So I’m using these. These mechanical pencils I buy, Papermate makes them, where you twist the pointy bit and the lead comes out the tip. My favorite mechanical pencils of all
 
 [00:13:01] Norm:  
-the ones that are yellow and they look like
+The ones that are yellow and they look like
 
 [00:13:01] Adam:  
 Yep. they look like pencils. Papermate, go get them. They buy them by the dozen. I have hundreds at any given point because I use them constantly.
@@ -680,7 +680,7 @@ Yeah, so I'll do something like okay, let's take R2's front. R2's front is compr
 Mm-hmm.
 
 [00:14:39] Adam:  
-and those each go in a folder by the name of that item. Okay. And so then I'll make compendium drawings where I call out each of those. That's what these are all called. So when I go back in, so often when I'm done with a project, what started out as a single folder for pictures becomes like 75 subfolders of all the subcategories. And there will be drawings because I do like to do drawings. And this project I'm working on involves a lot of cloth and patterns, and those patterns all need to be drawn full scale, and those get put into a book. So I have kept a long book of this of the process of building this, basically a Moleskine graph book, a full 8.5 by 11 Moleskine graph paper book, and I have about a dozen of those for different projects because they're really good for working in. But as far as bridging this gap between making drawings that are illustrations of what I'm doing as well as sort of feeding the beast, the obsession, this is new and it's kind of feels like an awesome. Like as soon as we leave the studio, we're like, oh, this is awesome. I'm going to leave here, I'm going to go home, order some dinner, and sit down.
+And those each go in a folder by the name of that item. Okay. And so then I'll make compendium drawings where I call out each of those. That's what these are all called. So when I go back in, so often when I'm done with a project, what started out as a single folder for pictures becomes like 75 subfolders of all the subcategories. And there will be drawings because I do like to do drawings. And this project I'm working on involves a lot of cloth and patterns, and those patterns all need to be drawn full scale, and those get put into a book. So I have kept a long book of this of the process of building this, basically a Moleskine graph book, a full 8.5 by 11 Moleskine graph paper book, and I have about a dozen of those for different projects because they're really good for working in. But as far as bridging this gap between making drawings that are illustrations of what I'm doing as well as sort of feeding the beast, the obsession, this is new and it's kind of feels like an awesome. Like as soon as we leave the studio, we're like, oh, this is awesome. I'm going to leave here, I'm going to go home, order some dinner, and sit down.
 
 [00:15:58] Norm:  
 Are you using graph paper?
@@ -704,31 +704,31 @@ No, I'm actually not, and that's sort of on purpose. I kind of want the It's not
 It's the intent,
 
 [00:16:03] Adam:  
-the sort of semi shitty,
+The sort of semi shitty,
 
 [00:16:23] Will:  
-not the actuality.
+Not the actuality.
 
 [00:16:24] Norm:  
 What I like is that
 
 [00:16:25] Adam:  
-it makes it accessible to me.
+It makes it accessible to me.
 
 [00:16:26] Will:  
 Yeah,
 
 [00:16:27] Adam:  
-you know, if it's perfect, I mean, I could draw one, take it into Photoshop, skew it, and make five and make them beautiful and do you know, forced perspective and get this, draw guidelines and everything. But that's not exactly what I want out of this. I want a drawing that's like, yeah, I drew that. It's a thing, and it's not perfect, but it's.
+You know, if it's perfect, I mean, I could draw one, take it into Photoshop, skew it, and make five and make them beautiful and do you know, forced perspective and get this, draw guidelines and everything. But that's not exactly what I want out of this. I want a drawing that's like, yeah, I drew that. It's a thing, and it's not perfect, but it's.
 
 [00:16:47] Norm:  
 And also, it's something where if you look at a blueprint, where you just it's very purposeful. On one end of the spectrum, it's beautiful, can be beautiful, and it has very specific purpose. And the other side, if you look at someone who's drawing a blowout diagram for the art's sake, you know, a lot of people like doing those cross sections,
 
 [00:16:47] Adam:  
-yeah,
+Yeah,
 
 [00:16:47] Norm:  
-and look gorgeous. You're somewhere in the middle where you have this purpose, where, like you said, you want to draw something where someone could follow along and recreate the prop that you're working on. But in that, you come out with something that's beautiful.
+And look gorgeous. You're somewhere in the middle where you have this purpose, where, like you said, you want to draw something where someone could follow along and recreate the prop that you're working on. But in that, you come out with something that's beautiful.
 
 [00:17:15] Adam:  
 Well, and it's a difficult problem because you've got all these things going on. You've got information. You've got graphics. My time spent as a graphic designer is really key in this to get a balance of elements. To where do the titles go? Where does how does this communicate what's going on here? Where is the measurement for that?
@@ -782,13 +782,13 @@ So by the end of 2014.
 By the end of 2014.
 
 [00:18:00] Will:  
-for sure.
+For sure.
 
 [00:18:05] Adam:  
 Oh yeah! Oh gosh! Yes,
 
 [00:18:06] Will:  
-for sure.
+For sure.
 
 [00:18:07] Adam:  
 This will be ready by the summer.

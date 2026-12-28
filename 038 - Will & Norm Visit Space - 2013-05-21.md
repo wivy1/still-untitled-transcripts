@@ -320,7 +320,7 @@ Sometimes I pointed out to one of my kids recently. He was talking. I was tellin
 Oh yeah,
 
 [00:07:25] Adam:  
-in the classroom.
+In the classroom.
 
 [00:07:26] Will:  
 Wow. Yeah. When I was in high school, there was a smokers' lounge for seniors who smoked.
@@ -497,13 +497,13 @@ I would love to put on one of those suits.
 I we kind of looked at him, and there wasn't even the opportunity to ask. They didn't give you the opening to ask. Hey, can I try on the suit? We got to see from the diapers on up though. They showed the whole thing. That's cool.
 
 [00:10:37] Adam:  
-you guys got some pictures.
+You guys got some pictures.
 
 [00:10:39] Will:  
 We got pictures, video, the whole thing.
 
 [00:10:41] Norm:  
-but we're there primarily for food.
+But we're there primarily for food.
 
 [00:10:43] Will:  
 Hold on, we got to talk about the space shuttle first.
@@ -515,10 +515,10 @@ Oh, yes. Oh my goodness.
 Because my dream as a small child I had that book that had the fold-out thing in the inside that was the control panel of the space shuttle. Yeah, and I never thought I'd be able to climb up when they retired them all. I thought my opportunity to get in into a cockpit of a spaceship had gone from very very low of a space shuttle had gone from very very small to gone when they retired them all because they're
 
 [00:11:07] Adam:  
-right, but
+Right, but
 
 [00:11:08] Will:  
-they're closed for preservation and stuff.
+They're closed for preservation and stuff.
 
 [00:11:09] Adam:  
 Oh, right. You would think they'd strip out the cockpit.
@@ -530,7 +530,7 @@ Well, before they put those put them in the places, they took in the gigapans an
 But even with a limited access, I mean, you were saying you'll probably never get to space, but I would have to say that you guys in your position as communicators,
 
 [00:11:35] Will:  
-yes,
+Yes,
 
 [00:11:35] Adam:  
 Might be among the 7 billion people on Earth -
@@ -542,13 +542,13 @@ Yes.
 On a shorter list of people who might get to space.
 
 [00:11:42] Will:  
-yes. And I am going to go ahead and tell you right now: if I had $60 million, I would spend fifty million for two weeks, no question.
+Yes. And I am going to go ahead and tell you right now: if I had $60 million, I would spend fifty million for two weeks, no question.
 
 [00:11:50] Adam:  
 So I have to tell you when this. All right, so yeah, this won't mess up the auction right now. There is. Freaking Mercury helmet on eBay,
 
 [00:12:01] Norm:  
-and you collect helmets.
+And you collect helmets.
 
 [00:12:03] Will:  
 An actual Mercury helmet, used, went to space.
@@ -581,7 +581,7 @@ Oh my goodness!
 But I
 
 [00:12:25] Will:  
-oh, that's awesome.
+Oh, that's awesome.
 
 [00:12:25] Adam:  
 Fucking want this.
@@ -689,10 +689,10 @@ Can you imagine if someone's got serious BO?
 Oh, I think you just well, there's no running water. You have sponge baths,
 
 [00:14:32] Norm:  
-wet naps,
+Wet naps,
 
 [00:14:33] Will:  
-wet naps.
+Wet naps.
 
 [00:14:33] Adam:  
 Wow, that's rough.
@@ -764,7 +764,7 @@ Tiny.
 Tiny. I don't understand because the thing I realized after we got out is that when they get into it, it's vertical.
 
 [00:16:07] Adam:  
-right?
+Right?
 
 [00:16:08] Will:  
 So it's on the launch pad, ready to go up. I don't know how you would have climbed into the seats, the launch seats.
@@ -788,7 +788,7 @@ Every switch.
 Now the
 
 [00:16:29] Adam:  
-amazing.
+Amazing.
 
 [00:16:30] Will:  
 The real reason we were there, though - we were there to do actual work instead of just fart around with NASA guys - was food related.
@@ -824,13 +824,13 @@ Every day up there on the space station, to take those ingredients and put toget
 So, but the pitch that we gave to NASA was basically, " Hey, or to the CSA actually, because we were working with them through Commander Hadfield, was that we wanted to do the Apollo 13 thing for space food. This is what you have,
 
 [00:17:36] Adam:  
-right? Yes,
+Right? Yes,
 
 [00:17:36] Norm:  
 make the circle donut fit into the square bread,
 
 [00:17:39] Will:  
-exactly.
+Exactly.
 
 [00:17:40] Adam:  
 And here's the protocol for how to put it all together,
@@ -860,7 +860,7 @@ Although Traci was super excited because apparently the French,
 Alain Ducasse.
 
 [00:18:08] Norm:  
-yes, they had canned food that was made by one of Traci's old employers.
+Yes, they had canned food that was made by one of Traci's old employers.
 
 [00:18:12] Adam:  
 Really?
@@ -884,7 +884,7 @@ I love that pureed celery.
 We got to taste a lot of space food. Like, and
 
 [00:18:32] Adam:  
-what was the best?
+What was the best?
 
 [00:18:33] Will:  
 So the so well, there's two things to know is that there's no refrigeration on the space station.
@@ -911,7 +911,7 @@ Only in the vacuum on the shade side, and there is a module on ISS where you - e
 Right, right, right. So they're running off of like four megawatts or something like that, and with the with all the other stuff that goes on, it's just it was too much of a load. They have a little bit of a chiller that you can put a thing of water in, and it'll make it cool so that after they finish working out, they can drink a cold beverage. But no refrigeration space, so it all has to be shelf stable, which means it has to survive at ambient temperature, ambient room temperature for the length of time it takes to get there, and then 12 months afterwards thereabouts. So
 
 [00:19:30] Adam:  
-that's a rough requirement.
+That's a rough requirement.
 
 [00:19:31] Will:  
 It's basically like MREs -
@@ -1070,7 +1070,7 @@ The thing about the shrimp was it hit your mouth and it kind of exploded into a 
 Traci was telling me about watching all of you guys like,
 
 [00:24:34] Will:  
-yeah, just the loss of moisture and the intensity of the fish food flavor was real bad. It was like a put Tabasco in your mouth to kind of get things going again situation afterwards. So yeah, that and the tofu with hot mustard, which Dave ate on camera, or I think Traci ate that on camera.
+Yeah, just the loss of moisture and the intensity of the fish food flavor was real bad. It was like a put Tabasco in your mouth to kind of get things going again situation afterwards. So yeah, that and the tofu with hot mustard, which Dave ate on camera, or I think Traci ate that on camera.
 
 [00:24:50] Adam:  
 Oh, it was awful.
@@ -1085,7 +1085,7 @@ They're just trying all sorts of. Well, someone works at NASA. They're trying al
 Well, and as the director of the space food services lab, is that right? Maybe not
 
 [00:25:07] Norm:  
-one of those.
+One of those.
 
 [00:25:08] Will:  
 Yeah. She said that once they develop a recipe, then basically it's like they spend a ton of money on it, and it's going to go -
@@ -1166,7 +1166,7 @@ They just go nuts for it.
 And yeah, even so, for the Russian flights, the Russians are in charge of that, so it's a completely different set of fresh foods. For the U.S. flights, basically, what they said is for the two weeks leading up to that, it's all the astronauts ask about is, "What have you put - what have you put in the fresh food basket?" And while the Russians are bringing in like whole onions and raw garlic and stuff like that and just chomping into the raw onion, by the time it gets there, usually even the Americans are like, "Yeah, give me one of those onions. I'll totally take - nom, nom, nom." So, so yeah, we - ton of great stuff coming out of that. I can't wait to see it. We haven't seen it yet. By the time -
 
 [00:27:21] Adam:  
-very exciting. It's I love talking to anyone who works at NASA. We've always had just the best relationship with them. Going down to the NASA Ames, and like I said, I was so jealous. You guys get to go. Oh, it's fantastic. Down to Houston.
+Very exciting. It's I love talking to anyone who works at NASA. We've always had just the best relationship with them. Going down to the NASA Ames, and like I said, I was so jealous. You guys get to go. Oh, it's fantastic. Down to Houston.
 
 [00:27:32] Norm:  
 If, if you, I mean, even if you can't make it, they do tours. If you don't live in Houston or Ames, like people - we saw tour groups walking around and a lot of public areas, but if you know someone who works at NASA, what we found is that everyone we talked to, they could just talk, and they're so into what they do.

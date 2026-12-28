@@ -11,7 +11,7 @@ Thanks, Tribble.
 Oh,
 
 [00:00:00] Norm:  
-that was Tribble.
+That was Tribble.
 
 [00:00:06] Will:  
 Welcome to Still Untitled, the Adam Savage Project. I'm Will.
@@ -20,7 +20,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:09] Will:  
 Uh, Good
@@ -29,10 +29,10 @@ Uh, Good
 morning, or good afternoon,
 
 [00:00:13] Will:  
-or good night, or
+Or good night, or
 
 [00:00:14] Adam:  
-good night.
+Good night.
 
 [00:00:14] Norm:  
 I don't see you later. Good
@@ -62,7 +62,7 @@ The Truman Show?
 No,
 
 [00:00:29] Norm:  
-no. Oh, The podcast.
+No. Oh, The podcast.
 
 [00:00:29] Adam:  
 I'm just talking about the beginning of this podcast.
@@ -80,7 +80,7 @@ Have you guys seen Cosmos?
 I have not seen Cosmos,
 
 [00:00:39] Will:  
-the one with Carl Sagan. Yeah, it was great.
+The one with Carl Sagan. Yeah, it was great.
 
 [00:00:41] Norm:  
 It's on Netflix.
@@ -140,7 +140,7 @@ Yes, and also one of the lead writers and directors is Brannon Braga, producer o
 Oh. He was of Enterprise and later stuff,
 
 [00:01:50] Norm:  
-right? That Star Trek fans don't particularly like. He was one that people said kind of ruined Star Trek. So maybe that was Rick Berman.
+Right? That Star Trek fans don't particularly like. He was one that people said kind of ruined Star Trek. So maybe that was Rick Berman.
 
 [00:01:58] Will:  
 Yeah, that was Rick Berman.
@@ -152,7 +152,7 @@ Controversial, regardless.
 So they get Neil deGrasse Tyson because everybody loves him. To kind of counteract the Seth MacFarlane and Brent Ruggles,
 
 [00:02:07] Norm:  
-no, he's a recognizable face in science and astrophysics. And did you read the story?
+No, he's a recognizable face in science and astrophysics. And did you read the story?
 
 [00:02:13] Adam:  
 But also science communication. Neil deGrasse Tyson is. We have a plethora of great science communicators right now, but he is absolutely at the pinnacle.
@@ -161,10 +161,10 @@ But also science communication. Neil deGrasse Tyson is. We have a plethora of gr
 And he
 
 [00:02:24] Norm:  
-he's an anomaly statistically. Oh
+He's an anomaly statistically. Oh
 
 [00:02:27] Adam:  
-yeah, he's a
+Yeah, he's a
 
 [00:02:27] Norm:  
 black astrophysicist.
@@ -200,7 +200,7 @@ A spaceship of imagination, they call it. He's literally standing on the bridge,
 Sees all of the
 
 [00:03:51] Norm:  
-very contemplative.
+Very contemplative.
 
 [00:03:54] Adam:  
 It sounds like the way you're describing it sounds like you think it's sometimes successful and sometimes misses its mark.
@@ -209,7 +209,7 @@ It sounds like the way you're describing it sounds like you think it's sometimes
 I think it feels a lot like science propaganda. And I'm behind the science of it, but the way they're, the way it's written, and produced...
 
 [00:04:07] Will:  
-you think they tarted it up too much?
+You think they tarted it up too much?
 
 [00:04:09] Norm:  
 Is it you could see the creationist version of this, like if there was a creationist version of Cosmos, yeah, and all the criticism I would have of that of just saying things as if they were fact. Yeah, I understand because of the time constraints. Cosmos suffers from the same thing. He just says things.
@@ -224,7 +224,7 @@ Right.
 Here's here is a layman's intro to the universe in which we live,
 
 [00:04:45] Norm:  
-and very much as a layman's intro.
+And very much as a layman's intro.
 
 [00:04:47] Adam:  
 And I, I, I know my right. That's fascinating. I, do you feel like it's also? I'll, I have to watch it so that the next time we do this podcast, I can talk about it. But do you feel like the tarting up of it makes it feel like? Science isn't interesting enough in and of itself, and therefore we're trying to make it more exciting.
@@ -272,28 +272,28 @@ He's not a writer.
 He's not a writer. One of the original writers of the original Cosmos. She's a writer,
 
 [00:06:16] Adam:  
-but I'm just wondering how much he participated creatively in it because creatively he's an incredible mind,
+But I'm just wondering how much he participated creatively in it because creatively he's an incredible mind,
 
 [00:06:23] Will:  
-and I mean he is, especially like his ability to distill super complex, scary astrophysics and like real confusing, complex, ambiguous stuff,
+And I mean he is, especially like his ability to distill super complex, scary astrophysics and like real confusing, complex, ambiguous stuff,
 
 [00:06:23] Adam:  
-yeah,
+Yeah,
 
 [00:06:23] Will:  
-and make it clear and understandable is what he's phenomenal at,
+And make it clear and understandable is what he's phenomenal at,
 
 [00:06:38] Adam:  
-and also to bring humor and yeah, clarity and his wonderful avuncular attitude to it and make you comfortable. I mean, I just I can't get enough of facts are true whether you believe them or not. There's so he has so many of those.
+And also to bring humor and yeah, clarity and his wonderful avuncular attitude to it and make you comfortable. I mean, I just I can't get enough of facts are true whether you believe them or not. There's so he has so many of those.
 
 [00:06:53] Will:  
 Okay, so our homework, you and me,
 
 [00:06:55] Adam:  
-yes,
+Yes,
 
 [00:06:56] Will:  
-is to go watch Cosmos.
+Is to go watch Cosmos.
 
 [00:06:57] Adam:  
 What did we do? We haven't watched any television lately. We haven't watched any. I've been doing a lot of writing because We have a bunch of stuff to work on and we've been meaning to get to True Detectives, but we haven't.
@@ -338,10 +338,10 @@ I did too. Here's the thing about the finale: it doesn't explain huge chunks of 
 They didn't know. No,
 
 [00:07:48] Adam:  
-it's clear that it wasn't their point. Yeah, no, I understand. I understand that. From I understand that because I know Damon, and I no, I know that. But at the same time, what they decided to do and what they achieved was an incredibly emotionally satisfying ending. If you were invested in the series,
+It's clear that it wasn't their point. Yeah, no, I understand. I understand that. From I understand that because I know Damon, and I no, I know that. But at the same time, what they decided to do and what they achieved was an incredibly emotionally satisfying ending. If you were invested in the series,
 
 [00:07:48] Will:  
-yep.
+Yep.
 
 [00:08:13] Adam:  
 And as someone we were watching this for the first time in years, and each character and they touch the other characters and they see the visions, and they were watching the two time streams come together. And again, there's so much is unexplained, but what is clear is that the show is incredibly cast. Really, the cast is astonishing, and the work that all those actors did is really impressive. The breadth of what they all went through narrative on their, in the arcs of their characters, and they all brought incredible stuff to the show. Evangeline Lilly is an amazing actress. By the end, not to say she wasn't great at the beginning, but I also know that it was like her second acting job.
@@ -392,10 +392,10 @@ No, I was going to say something. I was just, but go ahead. You had a genuine se
 I was just going to say this is like our friend friends telling me the other day that Aladdin is actually set in a post-apocalypse. The Disney movie Aladdin,
 
 [00:10:11] Norm:  
-and that's why,
+And that's why,
 
 [00:10:11] Will:  
-and that's why Robin Williams tells all the jokes because he's from the past time.
+And that's why Robin Williams tells all the jokes because he's from the past time.
 
 [00:10:11] Norm:  
 Oh, wow!
@@ -410,7 +410,7 @@ fascinating.
 I know
 
 [00:10:22] Adam:  
-that's we've talked about Ferris Bueller's Day Off, right?
+That's we've talked about Ferris Bueller's Day Off, right?
 
 [00:10:24] Will:  
 Wait, no.
@@ -455,7 +455,7 @@ Yeah. The end of Ferris Bueller. He has the gun in his mouth, and
 yes,
 
 [00:10:41] Will:  
-so good.
+So good.
 
 [00:11:00] Adam:  
 I'm so sad about Jennifer Grey's nose. Can I just say that? I really am. I have a thing. I really like big noses.
@@ -518,22 +518,22 @@ Yes. What is it?
 We have a the topic is. The wish list, the prop list, the ultimate dream list of props that you because this was inspired last week,
 
 [00:12:01] Adam:  
-right?
+Right?
 
 [00:12:01] Will:  
 When Norm was gently fondling your Captain America shield,
 
 [00:12:04] Adam:  
-if you know what I mean,
+If you know what I mean,
 
 [00:12:06] Will:  
-not that wasn't a euphemism. It's right there. There's a shield right there.
+Not that wasn't a euphemism. It's right there. There's a shield right there.
 
 [00:12:09] Adam:  
 Yes,
 
 [00:12:10] Will:  
-and if it was socially acceptable and didn't block the microphone, he'd probably have it in his lap right now.
+And if it was socially acceptable and didn't block the microphone, he'd probably have it in his lap right now.
 
 [00:12:15] Adam:  
 All right, there we go.
@@ -542,7 +542,7 @@ All right, there we go.
 Um, yeah. So this
 
 [00:12:17] Adam:  
-it's a lovely, lovely piece.
+It's a lovely, lovely piece.
 
 [00:12:18] Will:  
 It is amazing. The inside of it is what makes it gorgeous.
@@ -584,10 +584,10 @@ It's gorgeous.
 Yeah,
 
 [00:12:57] Will:  
-like so. So
+Like so. So
 
 [00:12:58] Adam:  
-we this we had some people commenting that they wanted to hear more about it, but also the prop wish list.
+We this we had some people commenting that they wanted to hear more about it, but also the prop wish list.
 
 [00:13:03] Will:  
 We'll do a. We should do it. At some point, we should do a video with like that and a couple of other small like things that maybe don't have a lot of depth.
@@ -599,7 +599,7 @@ But the idea was that yeah, as I was holding it, we were talking about what are 
 Because this was immediately added to your list when you knew it existed.
 
 [00:13:23] Adam:  
-right?
+Right?
 
 [00:13:23] Norm:  
 Sure. There’s a long list. It’s like asking you know what your favorite movies of all time, and the way I was thinking about it I had to split the dream list into three categories.
@@ -638,7 +638,7 @@ Interesting.
 set props and miniatures.
 
 [00:14:00] Adam:  
-yeah, yeah, or models.
+Yeah, yeah, or models.
 
 [00:14:01] Will:  
 We're surrounded by all of these things, right?
@@ -647,7 +647,7 @@ We're surrounded by all of these things, right?
 Right, exactly. And you have many,
 
 [00:14:05] Adam:  
-and you're right because those are three very good categories.
+And you're right because those are three very good categories.
 
 [00:14:08] Norm:  
 So I have my things on the list.
@@ -767,7 +767,7 @@ It's yeah, the cheap plastic. And when you see the prop in person, though, the w
 Yeah.
 
 [00:15:59] Norm:  
-of it, which looks fantastic. That's my hand prop.
+Of it, which looks fantastic. That's my hand prop.
 
 [00:16:11] Adam:  
 Okay.
@@ -782,10 +782,10 @@ just to be clear, hold on, you already have a DL-44, which is one of
 yes,
 
 [00:16:17] Will:  
-like if you're looking at
+Like if you're looking at
 
 [00:16:19] Adam:  
-that's absolutely at the top of a lot of people's list.
+That's absolutely at the top of a lot of people's list.
 
 [00:16:21] Will:  
 That would be yeah, that's a near the top of the.
@@ -806,7 +806,7 @@ Well, but I mean, part of that part of the being in your shop a lot is that it a
 Yeah,
 
 [00:16:37] Will:  
-and then I see it, I'm like, wow, that is pretty fucking amazing.
+And then I see it, I'm like, wow, that is pretty fucking amazing.
 
 [00:17:10] Adam:  
 Yeah.
@@ -818,7 +818,7 @@ Costume wise, I'd say just the front of the Iron Man mask with the electronics o
 Oh no, that's
 
 [00:17:20] Norm:  
-no, that is a kit.
+No, that is a kit.
 
 [00:17:20] Adam:  
 That is a kit that shows up on the RPF frequently.
@@ -857,7 +857,7 @@ I saw that in person this past weekend.
 Oh! Oh, really? Oh, at the
 
 [00:17:54] Norm:  
-there's an
+There's an
 
 [00:17:54] Adam:  
 exhibit in San Jose.
@@ -887,7 +887,7 @@ I remember seeing the first version of this at Yerba Buena in like 1994?
 Yeah. So I saw it at their first museum in probably 96 or 97. So
 
 [00:18:40] Norm:  
-they kind of repackaged the traveling props.
+They kind of repackaged the traveling props.
 
 [00:18:42] Adam:  
 Yeah.
@@ -899,19 +899,19 @@ And the theme for this exhibit was like, where does real science factor in,
 Right, right, right.
 
 [00:18:47] Norm:  
-or how is science taking inspiration from Star Wars? And this one was done in 2006, and it's been traveling for. Almost eight years now,
+Or how is science taking inspiration from Star Wars? And this one was done in 2006, and it's been traveling for. Almost eight years now,
 
 [00:18:54] Adam:  
-and it originated at the Boston Museum of Science in Boston, which means it's probably really well written. That's a phenomenal museum,
+And it originated at the Boston Museum of Science in Boston, which means it's probably really well written. That's a phenomenal museum,
 
 [00:18:59] Norm:  
-and it’s done the international tour. And in San Jose, it was a final stop, the 20th stop.
+And it’s done the international tour. And in San Jose, it was a final stop, the 20th stop.
 
 [00:18:59] Adam:  
 Oh,
 
 [00:18:59] Norm:  
-and this past weekend was the final weekend of the final stop.
+And this past weekend was the final weekend of the final stop.
 
 [00:19:08] Will:  
 Oh, thanks for telling us, Norm.
@@ -929,7 +929,7 @@ Episode three Vader's helmet, which splits off into three parts, and tying back 
 It's gorgeous,
 
 [00:19:44] Norm:  
-and that X-wing, the full, the big X-wing.
+And that X-wing, the full, the big X-wing.
 
 [00:19:47] Adam:  
 The studio scale X-wing.
@@ -962,7 +962,7 @@ Yeah, I’m saying the about one or two feet wide
 Yeah.
 
 [00:20:08] Norm:  
-for the studio scale for the animation.
+For the studio scale for the animation.
 
 [00:20:11] Adam:  
 Yeah.
@@ -1004,13 +1004,13 @@ Get rid of your coffee table for that.
 Oh, I mean, I, God, I just
 
 [00:20:59] Norm:  
-well, no, you build a coffee table around it, so,
+Well, no, you build a coffee table around it, so,
 
 [00:21:01] Adam:  
 It's clear. and I have to say,
 
 [00:21:01] Norm:  
-so you could, you, it’s always in front of you.
+So you could, you, it’s always in front of you.
 
 [00:21:01] Adam:  
 You can buy a three-foot Millennium Falcon. Master replicas made one, and they're really expensive now. Like they become. I bought one and I traded it for my Stormtrooper costume years ago. So the problem with the three-foot Millennium Falcon that Master Replicas made was that it was made in like plaster, so it weighed a freaking ton.
@@ -1022,7 +1022,7 @@ Oh, that had to be 50 or 60 pounds.
 Oh, that made me so mad when I got it, and it’s the painting job was genuinely terrible.
 
 [00:21:33] Norm:  
-so you couldn’t pick it up and go. Rrrrr.
+So you couldn’t pick it up and go. Rrrrr.
 
 [00:21:35] Adam:  
 Well, even it weighed, yeah, weighed like 20 pounds.
@@ -1046,7 +1046,7 @@ And They'll sell what 5,000 of them at most.
 It’s not enough to amortize the cost. Enterprise D and Millennium Falcon traditionally you'd mold them in resin, but resins they creep over time. They you expose them to heat and light and all sorts of stuff, and they can change their shape. And there's all this stuff about Enterprise D's the original icons, Enterprise D's drooping, and they have to have steel infrastructure. That it's a big problem, and I understand that, and it's expensive to do fiberglassing on a per part basis. And I also know it's really hard to get you know people to paint this stuff really well. So there's like lots of painting tutorials for repainting your Millennium Falcon. The Millennium Falcon, the fiberglass shells that I have will make the one of my dreams with lights in it, and you know the cockpit and getting it all exactly right. So that's
 
 [00:22:52] Norm:  
-how are you painting it?
+How are you painting it?
 
 [00:22:54] Adam:  
 How am I painting it?
@@ -1079,10 +1079,10 @@ I’m going to.
 They are
 
 [00:24:04] Adam:  
-yes, but as a as I’m considering myself bona fide ILM model maker,
+Yes, but as a as I’m considering myself bona fide ILM model maker,
 
 [00:24:10] Norm:  
-yes,
+Yes,
 
 [00:24:10] Adam:  
 I am going to build this Falcon as if I was building it for the seventh movie.
@@ -1103,10 +1103,10 @@ ready to shoot tomorrow. But it's not going to match in every single detail, eve
 Wow. So my question to you is, because you've acquired and you've built so much,
 
 [00:24:37] Adam:  
-yes,
+Yes,
 
 [00:24:38] Norm:  
-does your list change?
+Does your list change?
 
 [00:24:40] Adam:  
 Oh yeah, all the time.
@@ -1151,7 +1151,7 @@ Really?
 Yeah, yeah, yeah. For yeah, it’s absolutely. I’m very excited about that. I also have the electronic kit that Bletchley Park put out. So I, Enigma machines. I always want one. I don’t think I’m ever going to own one because they’re crazy expensive,
 
 [00:25:46] Will:  
-and not many survived, right?
+And not many survived, right?
 
 [00:25:48] Adam:  
 I -
@@ -1160,7 +1160,7 @@ I -
 I mean, I assume
 
 [00:25:49] Adam:  
-there are enough about where, but 10 years ago you could have picked up an Enigma for about $20,000.
+There are enough about where, but 10 years ago you could have picked up an Enigma for about $20,000.
 
 [00:25:55] Will:  
 That actually seems like a it’s expensive
@@ -1178,7 +1178,7 @@ since the Enigma movie came out with Kate Winslet.
 Oh yeah,
 
 [00:26:03] Adam:  
-and then just more interest in that kind of old stuff. They’re more now. I’d say more in the $25,000 to $35,000 range now. Never say never. I might pick find one in a thrift store in Vale someday. Who knows? So that’s objects, right? Like old cray.
+And then just more interest in that kind of old stuff. They’re more now. I’d say more in the $25,000 to $35,000 range now. Never say never. I might pick find one in a thrift store in Vale someday. Who knows? So that’s objects, right? Like old cray.
 
 [00:26:21] Norm:  
 And old -
@@ -1202,13 +1202,13 @@ When you say putting on is the final step.
 I mean, putting on and wearing somewhere,
 
 [00:26:52] Norm:  
-and that then achieves the
+And that then achieves the
 
 [00:26:52] Adam:  
 Absolutely.
 
 [00:26:52] Norm:  
-the checkbox.
+The checkbox.
 
 [00:26:56] Adam:  
 Absolutely,
@@ -1361,13 +1361,13 @@ You get that in the and the stump, right? You put them next to each other in a l
 Kriegsloos.
 
 [00:31:01] Will:  
-right? Exactly. From Middle Earth.
+Right? Exactly. From Middle Earth.
 
 [00:31:05] Adam:  
 Those are costumes. Those are pretty close. Like I said, you know, the costumes, alien, the alien spacesuit. I’m always into Apollo era spacesuits. You know,
 
 [00:31:16] Will:  
-or Mercury gloves for that matter.
+Or Mercury gloves for that matter.
 
 [00:31:17] Adam:  
 Right, Mercury era or even more modern. You know, the fiberglass shell, the stuff that the shuttle, the EMUs, the shuttle astronauts wear.
@@ -1394,7 +1394,7 @@ Well, I don't think I’m going to buy one.
 No, no, no. I mean. But yeah, I would assume that there is a lot of unflown leftovers that will be,
 
 [00:31:36] Adam:  
-yeah, you are probably,
+Yeah, you are probably,
 
 [00:31:50] Will:  
 At some point go out into the world.
@@ -1409,7 +1409,7 @@ Wow.
 But it's I, yeah, I can't even imagine if you go into those archives, yeah,
 
 [00:32:08] Adam:  
-oh yeah, it's great.
+Oh yeah, it's great.
 
 [00:32:09] Will:  
 NASA archives.
@@ -1430,22 +1430,22 @@ pool for the pool
 Yeah.
 
 [00:32:19] Will:  
-that they do all the training in. And he, one of the things we’ve talked to him about is like the archival stuff of the gloves and all that. Like a lot of that stuff just breaks down, and they just don’t know what to do with it.
+That they do all the training in. And he, one of the things we’ve talked to him about is like the archival stuff of the gloves and all that. Like a lot of that stuff just breaks down, and they just don’t know what to do with it.
 
 [00:32:29] Adam:  
 And we talked about this,
 
 [00:32:29] Will:  
-yeah,
+Yeah,
 
 [00:32:29] Adam:  
-because I went to Huntsville, and they have a bin full of old gloves
+Because I went to Huntsville, and they have a bin full of old gloves
 
 [00:32:33] Unknown speaker:  
 Yeah.
 
 [00:32:35] Adam:  
-and all this early NASA hardware is all natural materials that all just rots and deteriorates. So gloves stored like this is just going to be like this for the rest of its life.
+And all this early NASA hardware is all natural materials that all just rots and deteriorates. So gloves stored like this is just going to be like this for the rest of its life.
 
 [00:32:42] Unknown speaker:  
 Yeah.
@@ -1484,7 +1484,7 @@ And I got I bet a lot of the replica the people who build replicas of props have
 Oh, yeah, yeah, yeah.
 
 [00:33:36] Will:  
-that you need to go through and recreate this stuff.
+That you need to go through and recreate this stuff.
 
 [00:33:37] Adam:  
 But There’s a wonderful guy named Tom Spina who has done incredible restorations of some of the original American Werewolf in London props for Bob Burns. And yeah, there’s wonderful restoration projects that happen on the RPF all the time, and that’s exactly the kind of ethos that I’d love to tap into for NASA.
@@ -1496,7 +1496,7 @@ And even if you don't make something that would that could fly in space, which y
 Exactly.
 
 [00:34:06] Will:  
-or an Apollo suit looked like or whatever.
+Or an Apollo suit looked like or whatever.
 
 [00:34:09] Adam:  
 Exactly.
@@ -1532,10 +1532,10 @@ People, there’s a thumbs down on YouTube. No. Who knew? That'll do it for us t
 Thank you for coming.
 
 [00:34:15] Will:  
-and we’ll see you all coming soon. Bye
+And we’ll see you all coming soon. Bye
 
 [00:34:15] Adam:  
-bye.
+Bye.
 
 [00:34:15] Will:  
 Oh, We don’t have to wave because the camera’s off. Oh, sorry, the camera is off. That was my bad. See you guys next week.

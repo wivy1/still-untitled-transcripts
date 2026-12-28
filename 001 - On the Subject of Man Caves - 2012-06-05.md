@@ -410,7 +410,7 @@ I'm kind of disappointed. I'm a little let down now, and I'll be, I'll admit tha
 She was wondering if I had the pinball machine as well.
 
 [00:15:08] Will:  
-so, so yeah. I mean, so the man cave. I think that part of the reaction to man cave is that it has turned into bro-y place where bros go to watch football on Saturday morning and drink beer and -
+So, so yeah. I mean, so the man cave. I think that part of the reaction to man cave is that it has turned into bro-y place where bros go to watch football on Saturday morning and drink beer and -
 
 [00:15:21] Adam:  
 And again, and escape their wives and families. That is the cultural idea of what men want to do, and I don't have an experience of that. I - this is a different kind of space. So if people feel like that's what's being communicated by the word man cave, should know that that's not -

@@ -14,7 +14,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:07] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:09] Will:  
 Hey guys, we're I'm on a couch. This is we haven't done this in a while.
@@ -128,7 +128,7 @@ Yeah, and you would think the broadsword would just smash.
 Well, and it was a whole thing about the difference between the two blades, and we haven't talked about this, but I have a lovely replica of Inigo Montoya's sword from Princess Bride, and I the blade from it, which is sitting right behind Norm there, was a piece of stamped chrome shit. So I sent it to a rapier maker to remake the blade as a real rapier blade, and when I got it back, it terrified me about rapiers because
 
 [00:02:44] Will:  
-it's super sharp and scary.
+It's super sharp and scary.
 
 [00:02:46] Adam:  
 Super sharp, and it's like four feet long, and Like if you were proficient at that, I would go toe to toe against almost anybody with one of these things.
@@ -140,13 +140,13 @@ Pointy end goes into the [unclear].
 Yeah, man.
 
 [00:02:54] Will:  
-but it's also edged too, right?
+But it's also edged too, right?
 
 [00:02:54] Adam:  
 Yeah,
 
 [00:02:54] Will:  
-yeah.
+Yeah.
 
 [00:02:54] Adam:  
 So like it’s very scary what you could do to somebody with something like that.
@@ -173,13 +173,13 @@ Well, I've been trained in kendo and probably get knowing Brian, he probably wen
 Probably.
 
 [00:03:29] Adam:  
-because we found this like really awesome.
+Because we found this like really awesome.
 
 [00:03:30] Will:  
 It's got to be the best guy,
 
 [00:03:31] Adam:  
-right?
+Right?
 
 [00:03:31] Will:  
 Yeah,
@@ -209,7 +209,7 @@ Yes.
 Right,
 
 [00:03:50] Adam:  
-something like that.
+Something like that.
 
 [00:03:50] Will:  
 Something, something you can two hand if you want, but it's a one hand optional.
@@ -242,7 +242,7 @@ I don't think we've ever hit.
 We haven't hit that.
 
 [00:04:12] Adam:  
-as low as twenty.
+As low as twenty.
 
 [00:04:17] Will:  
 We haven't hit that in a while.
@@ -299,7 +299,7 @@ No, it was a watch from the Ministry of Silly Walks, and John Cleese was in the 
 That seems right. Yeah,
 
 [00:05:44] Adam:  
-yeah, they went all okay. Isn't that awesome?
+Yeah, they went all okay. Isn't that awesome?
 
 [00:05:48] Will:  
 John Cleese is awesome in general. I like. I think that Cleese hasn't touched anything except for maybe that last James Bond movie he was in. that wasn't awesome.
@@ -350,7 +350,7 @@ She was on -
 100%. She was in Melrose. Oh,
 
 [00:06:21] Will:  
-she yes. She was also.
+She yes. She was also.
 
 [00:06:22] Adam:  
 Really?
@@ -371,10 +371,10 @@ the view, Costanza. I remember her from Starship Troopers.
 Yeah, and also
 
 [00:06:34] Norm:  
-that's
+That's
 
 [00:06:34] Will:  
-that horrible Neve Campbell movie.
+That horrible Neve Campbell movie.
 
 [00:06:36] Adam:  
 That was a great movie.
@@ -398,25 +398,25 @@ Who knew? What was I saying? Oh, wait. Ministry of Silly Walks. John Cleese. I w
 What?
 
 [00:06:48] Adam:  
-all the way through? I've seen many parts of them, but I haven't sat through a single one.
+All the way through? I've seen many parts of them, but I haven't sat through a single one.
 
 [00:07:03] Norm:  
 What? Goldeneye is great,
 
 [00:07:04] Adam:  
-really.
+Really.
 
 [00:07:05] Will:  
 Goldeneye is amazing,
 
 [00:07:06] Norm:  
-and Goldeneye it's Martin Campbell, the director who also directed Casino Royale.
+And Goldeneye it's Martin Campbell, the director who also directed Casino Royale.
 
 [00:07:10] Adam:  
 Okay,
 
 [00:07:11] Norm:  
-so he directed two reboots of Bond movies.
+So he directed two reboots of Bond movies.
 
 [00:07:14] Will:  
 Hold on, the Casino Royale, the recent one, or the original one with Sean Connery? That was bad.
@@ -425,7 +425,7 @@ Hold on, the Casino Royale, the recent one, or the original one with Sean Conner
 Casino Royale with Daniel Craig.
 
 [00:07:19] Adam:  
-the original one was with Sean Connery. That was with Woody Allen.
+The original one was with Sean Connery. That was with Woody Allen.
 
 [00:07:23] Will:  
 Oh, right. What's the Woody?
@@ -437,13 +437,13 @@ And David Niven.
 What's the Sean Connery? Kim Basinger one
 
 [00:07:28] Adam:  
-that is Never Say Never Again.
+That is Never Say Never Again.
 
 [00:07:29] Norm:  
-never, never, yeah, which is a Thunderball remake and not officially.
+Never, never, yeah, which is a Thunderball remake and not officially.
 
 [00:07:31] Adam:  
-which I enjoyed.
+Which I enjoyed.
 
 [00:07:32] Will:  
 It's terrible.
@@ -455,7 +455,7 @@ I enjoy Klaus Maria Brandauer is a very, very. Here’s your segue. Klaus Maria 
 I don’t know what the segue is.
 
 [00:07:33] Adam:  
-he’s the villain. Oh, I can’t remember what the segue was. Just take us away.
+He’s the villain. Oh, I can’t remember what the segue was. Just take us away.
 
 [00:07:49] Norm:  
 Hey, we take a step back. We can agree Thunderball is fantastic.
@@ -494,7 +494,7 @@ I've only - I know there was a syndicated TV show Beastmaster in the '90s.
 No, no, no. Beastmaster, the movie starring Marc Singer and Tanya Roberts
 
 [00:08:29] Will:  
-from the Seventh Angel.
+From the Seventh Angel.
 
 [00:08:31] Adam:  
 The Seventh Angel.
@@ -536,7 +536,7 @@ No,
 I don't think Will said that seriously. No,
 
 [00:09:07] Adam:  
-because we I eagerly watched the first two episodes, and I have to say, it felt like Girls dropped off a cliff to me.
+Because we I eagerly watched the first two episodes, and I have to say, it felt like Girls dropped off a cliff to me.
 
 [00:09:13] Will:  
 I kind of thought that towards -
@@ -545,7 +545,7 @@ I kind of thought that towards -
 Pedaling in place.
 
 [00:09:15] Will:  
-the end of last season because I like that's not we didn't intend to come here and trash talk Girls.
+The end of last season because I like that's not we didn't intend to come here and trash talk Girls.
 
 [00:09:22] Adam:  
 Don't. I'm not trash talking anything because I love Lena Dunham. It just feels like the first two episodes I watched, I was like, ah, these characters are doing the same things they were last season.
@@ -590,13 +590,13 @@ Nice job, Chan.
 So for example,
 
 [00:10:10] Adam:  
-he’s the only one with his eye on the ball here today.
+He’s the only one with his eye on the ball here today.
 
 [00:10:17] Will:  
 So we're going to talk about,
 
 [00:10:17] Norm:  
-for example, on the American Horror Story is an anthology series.
+For example, on the American Horror Story is an anthology series.
 
 [00:10:23] Will:  
 What does anthology series mean?
@@ -635,13 +635,13 @@ Yes, I watched it last night.
 Ooh, it's great
 
 [00:11:03] Norm:  
-because there was no new episode last night.
+Because there was no new episode last night.
 
 [00:11:05] Will:  
 No,
 
 [00:11:05] Adam:  
-oh, so there’s only one episode.
+Oh, so there’s only one episode.
 
 [00:11:07] Norm:  
 No, there's three episodes, but they skip. They skip the week.
@@ -692,7 +692,7 @@ It's assumed, I guess.
 I think it's
 
 [00:11:42] Will:  
-okay. So True Detective,
+Okay. So True Detective,
 
 [00:11:42] Adam:  
 True Detective,
@@ -719,7 +719,7 @@ He also like to stretch things out.
 Yeah, he does like to stretch things out. So
 
 [00:12:31] Norm:  
-that was really inappropriate.
+That was really inappropriate.
 
 [00:12:32] Will:  
 The long story short is that we were going to watch the next two episodes, and then I said, " Wait, let's see when the one after that's on." And we decided to hold off because we had a week. We watched on Friday.
@@ -728,7 +728,7 @@ The long story short is that we were going to watch the next two episodes, and t
 Okay,
 
 [00:12:45] Will:  
-we're like, " Okay, I'm in. Let's go."
+We're like, " Okay, I'm in. Let's go."
 
 [00:12:47] Norm:  
 So, like all HBO shows, still are right now. It's not the Netflix model. Netflix is the only one that I know so far who releases all the episodes at once. Which is great. You watch them exactly when you want to. You don't have to binge. It has changed internet water cooler culture a little bit.
@@ -773,7 +773,7 @@ Oh, you didn't watch the first episode.
 What
 
 [00:13:54] Will:  
-you watched the second episode?
+You watched the second episode?
 
 [00:13:55] Norm:  
 You watched the third episode.
@@ -827,7 +827,7 @@ Yes.
 Watching -
 
 [00:14:33] Adam:  
-oh, I had no problem jumping in.
+Oh, I had no problem jumping in.
 
 [00:14:36] Norm:  
 Wow, that's good writing.
@@ -872,7 +872,7 @@ Oh yeah.
 Oh man, no, it's
 
 [00:15:16] Will:  
-it's a really good movie.
+It's a really good movie.
 
 [00:15:17] Adam:  
 So
@@ -890,7 +890,7 @@ So in True Detective,
 True Detective,
 
 [00:15:23] Will:  
-did you see Dallas Buyers Club?
+Did you see Dallas Buyers Club?
 
 [00:15:26] Adam:  
 No.
@@ -911,7 +911,7 @@ Take your shirt off.
 And
 
 [00:15:36] Adam:  
-sorry, I'm doing Matt Damon's impression of Matt McConaughey.
+Sorry, I'm doing Matt Damon's impression of Matt McConaughey.
 
 [00:15:40] Will:  
 So it's your impression of Matt, Matt Damon. Okay.
@@ -920,7 +920,7 @@ So it's your impression of Matt, Matt Damon. Okay.
 Plot aside, just the promise of Matthew McConaughey and Woody Harrelson, and a lot of the show is them in the cars,
 
 [00:15:49] Adam:  
-yeah,
+Yeah,
 
 [00:15:49] Norm:  
 driving because it's Louisiana, it's the South. They have to drive everywhere. And just their dialogue in cars and having these massive presences
@@ -929,7 +929,7 @@ driving because it's Louisiana, it's the South. They have to drive everywhere. A
 Yeah.
 
 [00:15:56] Norm:  
-of them. They're both larger than life actors, but to go against each other and then be foils for each other, and for it to work, is what makes the show.
+Of them. They're both larger than life actors, but to go against each other and then be foils for each other, and for it to work, is what makes the show.
 
 [00:16:03] Adam:  
 Yeah. Oh, really wonderful.
@@ -965,13 +965,13 @@ Yeah.
 So that. They first meet in 1995 as to become partners in Louisiana, but the show is also framed in 2012 interviews with where they have become
 
 [00:17:02] Adam:  
-right right
+Right right
 
 [00:17:03] Norm:  
-in 2012, which for
+In 2012, which for
 
 [00:17:05] Adam:  
-at least 2012 detectives never speak.
+At least 2012 detectives never speak.
 
 [00:17:07] Will:  
 No, they do.
@@ -1010,7 +1010,7 @@ So brilliant.
 And he has this moment where you see what's his name from Dazed and Confused come back, like the
 
 [00:17:39] Adam:  
-yeah yeah yeah, which is a - They stay the same age?
+Yeah yeah yeah, which is a - They stay the same age?
 
 [00:17:43] Will:  
 He says it's afternoon on a Thursday, which means it's time for me to start drinking. And he sends him out to get beer, in the police interview. And then you like as that whole episode develops, you realize that there's more to the interview that's happening with them than otherwise. And there's southern corruption and the whole thing. It's really good.
@@ -1067,13 +1067,13 @@ Seven is pop Fincher thriller at his perfect moment. You have to introduce your 
 oh yeah,
 
 [00:19:28] Norm:  
-have digested Fincher,
+Have digested Fincher,
 
 [00:19:29] Adam:  
-yes,
+Yes,
 
 [00:19:29] Norm:  
-but Zodiac is the perfect the movie he wanted to make.
+But Zodiac is the perfect the movie he wanted to make.
 
 [00:19:33] Adam:  
 Oh, it's so good. So I had to turn, I had to leave during part of Seven, and it was during the lust portion. I'd leave because I just didn't even want to think and
@@ -1094,16 +1094,16 @@ The characters are being dumb, and actually, well, also at the end is some reall
 I find my capacity for that has decreased dramatically as I've gotten older,
 
 [00:20:48] Adam:  
-doesn't it?
+Doesn't it?
 
 [00:20:48] Will:  
 Or That yeah
 
 [00:20:48] Adam:  
-no that's I just remember somebody writing to me after Silence of the Lambs came out and they were like no I thought it was fine I just don't know why someone needed to conjure that stuff up and put it down on paper and then on film and I get that sometimes of like I just don't want to think about the things that happened on SVU
+No that's I just remember somebody writing to me after Silence of the Lambs came out and they were like no I thought it was fine I just don't know why someone needed to conjure that stuff up and put it down on paper and then on film and I get that sometimes of like I just don't want to think about the things that happened on SVU
 
 [00:21:09] Will:  
-this sounds
+This sounds
 
 [00:21:09] Norm:  
 oh but way without the filter of network television but you know what
@@ -1130,28 +1130,28 @@ or rape kit
 yeah
 
 [00:21:35] Norm:  
-and I mean that's the premise Special Victims is is the euphemism is the terrible euphemism now
+And I mean that's the premise Special Victims is is the euphemism is the terrible euphemism now
 
 [00:21:35] Adam:  
-yeah
+Yeah
 
 [00:21:35] Norm:  
-but in.
+But in.
 
 [00:21:35] Will:  
-this is why I don't watch procedurals
+This is why I don't watch procedurals
 
 [00:21:35] Adam:  
-wait what's the euphemism?
+Wait what's the euphemism?
 
 [00:21:35] Norm:  
-well Special Victims
+Well Special Victims
 
 [00:21:35] Adam:  
-right yeah
+Right yeah
 
 [00:21:35] Norm:  
-yeah I mean that's yeah. That's how. That's the PG, the Dick Wolf way to talk about that topic. In True Detective, that stuff, I don't think I don't know if it's in the episode you watch, but there was a Fincher-esque montage where you see a lot of photos and stuff.
+Yeah I mean that's yeah. That's how. That's the PG, the Dick Wolf way to talk about that topic. In True Detective, that stuff, I don't think I don't know if it's in the episode you watch, but there was a Fincher-esque montage where you see a lot of photos and stuff.
 
 [00:22:03] Adam:  
 Well, I thought the credits are amazing.
@@ -1199,10 +1199,10 @@ I'll look it up.
 Yeah,
 
 [00:22:38] Norm:  
-but the opening credits, which are incredible composites of faces and the landscape,
+But the opening credits, which are incredible composites of faces and the landscape,
 
 [00:22:44] Adam:  
-it's like silhouettes of their faces with shots of Louisiana against it.
+It's like silhouettes of their faces with shots of Louisiana against it.
 
 [00:22:48] Norm:  
 And there's particularly one shot where you have some character. I don't know who, if they've revealed this character yet in the show, but It's like the highways across his face, and looks like snakes twisting, wrapping around his face. The show is this like like television shows a writer's medium. It's the vision of one writer. He wrote all eight episodes.
@@ -1214,13 +1214,13 @@ Oh, really?
 Only I thought there was 10
 
 [00:23:10] Norm:  
-or 10 episodes of the season. He's the showrunner, lead writer, and so it's not like one of those shows. Like when you talk to Vince Gilligan they did at Writers' Room, they had their plot points and made stuff
+Or 10 episodes of the season. He's the showrunner, lead writer, and so it's not like one of those shows. Like when you talk to Vince Gilligan they did at Writers' Room, they had their plot points and made stuff
 
 [00:23:21] Adam:  
 Eight episodes, oh.
 
 [00:23:21] Norm:  
-on their flashcards, and then sent out the flashcards to writers to flesh the episodes out. It was his from beginning to end, and you can kind of see that in the no no scene in True Detective has been fillers thus far.
+On their flashcards, and then sent out the flashcards to writers to flesh the episodes out. It was his from beginning to end, and you can kind of see that in the no no scene in True Detective has been fillers thus far.
 
 [00:23:36] Adam:  
 Oh gosh,
@@ -1235,13 +1235,13 @@ Well, but that's a part of the framework story mechanism. Usually.
 And I like it. I'll just say, I mean, I've never seen McConaughey better, quieter, more contemplative, more riveting. I mean,
 
 [00:23:58] Will:  
-did you see Mud?
+Did you see Mud?
 
 [00:24:00] Adam:  
 No,
 
 [00:24:00] Will:  
-so I haven't watched Mud yet either. But everybody said Mud was phenomenal, and that was the start of this McConaughey Renaissance.
+So I haven't watched Mud yet either. But everybody said Mud was phenomenal, and that was the start of this McConaughey Renaissance.
 
 [00:24:08] Norm:  
 He and the character, his character in the show, is the most cynical, nihilistic bastard ever, and it is. I can't imagine someone being more fun to write and create.
@@ -1256,7 +1256,7 @@ Mm-hmm.
 Mm-hmm. In the very first episode, he walks out of a car and he looks around Louisiana like this like strip mall, and he talks about how it looks like the memory of a town. This it looks like the memory of how someone will remember a town,
 
 [00:24:43] Will:  
-but the interaction with him and Woody Harrelson when he gets in his darkest places is brilliant.
+But the interaction with him and Woody Harrelson when he gets in his darkest places is brilliant.
 
 [00:24:47] Norm:  
 Right. Um.
@@ -1361,7 +1361,7 @@ Yeah.
 And it was absolutely gorgeous. So
 
 [00:26:52] Adam:  
-okay, I'm totally psyched. I'm totally psyched.
+Okay, I'm totally psyched. I'm totally psyched.
 
 [00:26:54] Will:  
 And I guess that'll do it for us this week. As always, if you want to find out more, we have stuff on tested. dot com. We launched premium memberships a few months ago.

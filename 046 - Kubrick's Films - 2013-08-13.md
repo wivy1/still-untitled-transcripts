@@ -20,7 +20,7 @@ I don't have anything random to talk about today.
 No,
 
 [00:00:08] Will:  
-no. There's a big metal there's a metal frame up here out of camera. I don't know what that is.
+No. There's a big metal there's a metal frame up here out of camera. I don't know what that is.
 
 [00:00:13] Adam:  
 Ah, well, so that was built for a pilot Jamie and I were working on for Discovery.
@@ -89,7 +89,7 @@ Oh yeah.
 Hold on, by the way,
 
 [00:01:26] Will:  
-spoiler alert.
+Spoiler alert.
 
 [00:01:27] Adam:  
 Spoiler alert on the Sixth Sense. And by the way, that chick in the Crying Game is a man.
@@ -110,7 +110,7 @@ And Bruce and John goes, " Ah!"
 Halfway through the movie,
 
 [00:01:50] Adam:  
-the costumer totally saw through the ruse. But the boys had not seen Leon the Professional, and I was just like. That is one of those. There's you can't not love that movie. I really submit.
+The costumer totally saw through the ruse. But the boys had not seen Leon the Professional, and I was just like. That is one of those. There's you can't not love that movie. I really submit.
 
 [00:02:03] Will:  
 It is a, yeah. Everybody should watch that movie.
@@ -173,7 +173,7 @@ Was he in Catch Me If You Can?
 Oh, was he? No, no,
 
 [00:03:03] Norm:  
-no. He wasn't on that.
+No. He wasn't on that.
 
 [00:03:04] Will:  
 These are the two French cop roles I got in my head. It's Taken and Catch Me If You Can.
@@ -281,7 +281,7 @@ Oh yeah.
 Okay, so you were familiar. Yeah,
 
 [00:04:48] Adam:  
-totally familiar with it. But you don't need to be familiar with it to watch it without sound. I mean, even down to like characters are higher than the other characters in frame, and you know the shot angles all tell a story.
+Totally familiar with it. But you don't need to be familiar with it to watch it without sound. I mean, even down to like characters are higher than the other characters in frame, and you know the shot angles all tell a story.
 
 [00:04:58] Norm:  
 It's a fun airplane game to play, also. In those old airplanes.
@@ -308,7 +308,7 @@ I just want to say I am going to ruin the segue by saying that I watched Sex Lie
 Oh wow,
 
 [00:05:24] Will:  
-that movie is not very good without sound, and also as a 12-year-old, a little bit disappointed.
+That movie is not very good without sound, and also as a 12-year-old, a little bit disappointed.
 
 [00:05:30] Adam:  
 I, oh, as a 12-year-old, yeah, I remember I saw it when it came out. I am a little older than you, and so I was like, I guess 18.
@@ -323,7 +323,7 @@ And I loved that movie. I actually was just quoting it the other day because the
 Yeah,
 
 [00:05:51] Adam:  
-and
+And
 
 [00:05:52] Will:  
 she's right.
@@ -335,13 +335,13 @@ She says you are an effing nut job, and he says. Really? Because I look around a
 Oh, the French,
 
 [00:06:09] Adam:  
-which they should totally see, and that becomes my segue into showing them point of no return.
+Which they should totally see, and that becomes my segue into showing them point of no return.
 
 [00:06:16] Will:  
 You know,
 
 [00:06:18] Adam:  
-wait, and what? Letting them see American remakes of classic films, good and bad.
+Wait, and what? Letting them see American remakes of classic films, good and bad.
 
 [00:06:24] Will:  
 Yeah.
@@ -374,7 +374,7 @@ If you show someone Hidden Fortress before Star Wars or all those all the Japane
 Yeah.
 
 [00:06:47] Norm:  
-and how that would mold someone, I guess, to make them kind of a movie snob.
+And how that would mold someone, I guess, to make them kind of a movie snob.
 
 [00:06:50] Adam:  
 So, so John told me a funny story. John Landis. We are the Landis week because we interviewed him on the Talking Room, and he was here last week. So he told me that.
@@ -467,7 +467,7 @@ But so wait, I had that segue was for a point. What was it? City on oh the Japan
 City of Angels is the
 
 [00:09:16] Adam:  
-so Wings of Desire is the Wim Wenders film with Bruno Ganz starring as an angel living in modern day Berlin and he falls in love with a human and he ends up meeting Peter Falk who's a human and playing himself the actor Peter Falk in Berlin.
+So Wings of Desire is the Wim Wenders film with Bruno Ganz starring as an angel living in modern day Berlin and he falls in love with a human and he ends up meeting Peter Falk who's a human and playing himself the actor Peter Falk in Berlin.
 
 [00:09:32] Will:  
 Wow, it's very Malkovich.
@@ -485,13 +485,13 @@ But so oh so Bruno Ganz the angel so it's lots of shots of him sort of sad and s
 Is he like a Clarence in
 
 [00:09:53] Adam:  
-yeah he's a little like Clarence in It's a Wonderful Life. Yeah, so he ends up falling in love with this female circus performer, this beautiful blonde woman. I can't remember her name.
+Yeah he's a little like Clarence in It's a Wonderful Life. Yeah, so he ends up falling in love with this female circus performer, this beautiful blonde woman. I can't remember her name.
 
 [00:10:03] Will:  
 Figures, if she's German,
 
 [00:10:04] Adam:  
-right? And so she's a circus performer. So they remade this film in America called City of Angels, where the angel role is played by Nicolas Cage.
+Right? And so she's a circus performer. So they remade this film in America called City of Angels, where the angel role is played by Nicolas Cage.
 
 [00:10:16] Norm:  
 Yes, okay. So we're on the same page. When you said City of Angels?
@@ -521,7 +521,7 @@ Truly, I am not exaggerating at all.
 When was this made? In the '90s? Yeah,
 
 [00:10:49] Norm:  
-very early '90s. It was in the whole Leaving Las Vegas and that era,
+Very early '90s. It was in the whole Leaving Las Vegas and that era,
 
 [00:10:53] Will:  
 See, when you started talking about this, I thought you were talking about Sea of Love, which is Al Pacino and
@@ -530,7 +530,7 @@ See, when you started talking about this, I thought you were talking about Sea o
 Al Pacino, John Goodman and Ellen Barkin.
 
 [00:10:59] Will:  
-it's actually kind of a good movie,
+It's actually kind of a good movie,
 
 [00:11:00] Adam:  
 fantastic movie.
@@ -539,7 +539,7 @@ fantastic movie.
 Yeah,
 
 [00:11:02] Adam:  
-really good. A good thriller.
+Really good. A good thriller.
 
 [00:11:03] Will:  
 I remember really loving that in like laserdisc years.
@@ -632,7 +632,7 @@ Okay, let's talk about Stanley. So, okay, I'm going to ask a question first. Wha
 Oh my goodness.
 
 [00:13:54] Will:  
-you mean ask Norm first because I'm pretty sure he remembers.
+You mean ask Norm first because I'm pretty sure he remembers.
 
 [00:13:57] Adam:  
 I think it might have been The Shining.
@@ -647,7 +647,7 @@ I think it was The Shining on HBO.
 When you were
 
 [00:14:04] Adam:  
-in the mid-'80s,
+In the mid-'80s,
 
 [00:14:05] Will:  
 Mid-'80s. Oh, Norm, do you remember?
@@ -707,7 +707,7 @@ I mean, whoa!
 Totally, totally. And so my father was a filmmaker among other things, and he told me that he submitted that almost every actor Kubrick cast did their finest work for Kubrick,
 
 [00:15:32] Will:  
-except for Tom Cruise and Nicole Kidman.
+Except for Tom Cruise and Nicole Kidman.
 
 [00:15:34] Adam:  
 See, I actually would submit that Tom Cruise is perfectly cast in that movie. Like that actually, the intersection of the I'm not here to defend Eyes Wide Shut. I haven't seen it since it came out. I remember liking it back then. But it's so it's such a it is a polarizing film. So I'm not here to defend it, but I think that the marriage between Tom and Nicole and the way in which that intersected with Eyes Wide Shut made it far more interesting. And in the same way that Cameron Crowe used the best of Tom Cruise in Jerry Maguire,
@@ -716,7 +716,7 @@ See, I actually would submit that Tom Cruise is perfectly cast in that movie. Li
 Oh, okay.
 
 [00:16:12] Adam:  
-which I think is actually might be Tom's best movie ever.
+Which I think is actually might be Tom's best movie ever.
 
 [00:16:15] Will:  
 I would.
@@ -725,7 +725,7 @@ I would.
 Awareness, the conscious context of who Tom Cruise is and where he is in life, and a relationship that makes the movie better
 
 [00:16:21] Adam:  
-and utilizing all of that.
+And utilizing all of that.
 
 [00:16:22] Will:  
 Oh, and it's a gorgeous movie. I mean, it is a very very like it is one of the prettiest movies he's shot that I, as far as I'm concerned.
@@ -803,10 +803,10 @@ So a lot of Kubrick stuff is about war because he kind of emerged out of that po
 Yeah,
 
 [00:18:40] Norm:  
-that's when he grew up, and the world was in a like. Reading a lot of Kubrick lately, so there's a lot like the world wasn't a place, America was in a place where it was trying to find its own identity,
+That's when he grew up, and the world was in a like. Reading a lot of Kubrick lately, so there's a lot like the world wasn't a place, America was in a place where it was trying to find its own identity,
 
 [00:18:51] Adam:  
-yeah.
+Yeah.
 
 [00:18:51] Norm:  
 And a lot of it was like very constructed. This is what this is the sense of you know anyone can be successful kind of thing, and but there's lingering taste of World War II, and so I think a lot of that stuff does permeate through his early work.
@@ -815,13 +815,13 @@ And a lot of it was like very constructed. This is what this is the sense of you
 Well, I think that living in England as he did, there's a way in which if you spend time in Europe,
 
 [00:19:11] Norm:  
-he did that later in life,
+He did that later in life,
 
 [00:19:13] Adam:  
-yeah,
+Yeah,
 
 [00:19:13] Norm:  
-after Spartacus because he hated the Hollywood system.
+After Spartacus because he hated the Hollywood system.
 
 [00:19:15] Adam:  
 It's true, but I think of him as very essentially European and having a European sensibility because the thing is, is if you spend any time in Europe talking to people about politics, the war comes up because it happened there, and it happened in people's backyards, and the cultural memory is still totally fresh. Here in this country, we have never had a war on our soil, and no one has any real idea.
@@ -875,40 +875,40 @@ It's well, the movie is a weird documentary because it's not about the movie. It
 Right.
 
 [00:20:43] Norm:  
-with The Shining, and it goes through I think five different interpretations of people who have watched The Shining hundreds of times and have their own. Interpretations from a very academic sense. So, yeah, from a filmmaking sense,
+With The Shining, and it goes through I think five different interpretations of people who have watched The Shining hundreds of times and have their own. Interpretations from a very academic sense. So, yeah, from a filmmaking sense,
 
 [00:20:54] Adam:  
-an apology for the Indian apocalypse,
+An apology for the Indian apocalypse,
 
 [00:20:57] Norm:  
-right? And it's all the way to it was his Kubrick's reveal to the world that he faked the moon landing,
+Right? And it's all the way to it was his Kubrick's reveal to the world that he faked the moon landing,
 
 [00:21:02] Adam:  
-right, right,
+Right, right,
 
 [00:21:03] Norm:  
-right, right. And there is the best thing is that okay, the climax or the central focus of the movie is at Room Room Two Three Seven, and there is a shot that goes on the key, and one guy goes, " Well, if you look at the key and the room, it says, you know, R O O M, and if you rearrange the letters, only thing that you could get with those letters is moon, and so that must be proof that it, that Kubrick faked the moon landing
+Right, right. And there is the best thing is that okay, the climax or the central focus of the movie is at Room Room Two Three Seven, and there is a shot that goes on the key, and one guy goes, " Well, if you look at the key and the room, it says, you know, R O O M, and if you rearrange the letters, only thing that you could get with those letters is moon, and so that must be proof that it, that Kubrick faked the moon landing
 
 [00:21:27] Will:  
 these people are really bad at spelling
 
 [00:21:28] Norm:  
-right? No, it's room number with N O,
+Right? No, it's room number with N O,
 
 [00:21:32] Adam:  
 Oh.
 
 [00:21:32] Norm:  
-so R O O M N O. It's like if you take those letters,
+So R O O M N O. It's like if you take those letters,
 
 [00:21:35] Adam:  
-you can spell other words with some of the letters.
+You can spell other words with some of the letters.
 
 [00:21:37] Norm:  
 You can also spell moron with those letters too. That was in a review of that movie, yeah,
 
 [00:21:45] Adam:  
-awesome.
+Awesome.
 
 [00:21:45] Norm:  
 But the subconscious stuff is. He rebuilt that lodge, the Colorado Lodge.
@@ -968,7 +968,7 @@ He's moving around with the axe. You watch him getting ready for the role, and t
 yeah,
 
 [00:23:26] Adam:  
-of the axe coming through and Shelley unhinged and so terrible, awful watching what's happening to her, just the actress having to do this
+Of the axe coming through and Shelley unhinged and so terrible, awful watching what's happening to her, just the actress having to do this
 
 [00:23:34] Will:  
 over and over and over again,
@@ -1013,7 +1013,7 @@ diverge almost instantly.
 And they're both great, but they
 
 [00:25:00] Adam:  
-are both great. But the movie is far better than the book.
+Are both great. But the movie is far better than the book.
 
 [00:25:04] Will:  
 Yeah, I can't. It's been so long since I've seen the read the book that I can't.
@@ -1049,7 +1049,7 @@ Barry Lyndon is also incredible, and again, my dad pointed out Ryan O'Neal will 
 Yeah,
 
 [00:26:09] Adam:  
-and it's a very sad.
+And it's a very sad.
 
 [00:26:11] Norm:  
 It's a technical achievement.
@@ -1064,7 +1064,7 @@ The 0.7 aperture lens.
 Hold on,
 
 [00:26:20] Adam:  
-you know about this?
+You know about this?
 
 [00:26:20] Will:  
 No, I don't know about this. Explain.
@@ -1073,7 +1073,7 @@ No, I don't know about this. Explain.
 So Kubrick found out that NASA had built these very very high speed lenses that were 0.7,
 
 [00:26:28] Norm:  
-the widest ever made. Yeah, they made seven of them.
+The widest ever made. Yeah, they made seven of them.
 
 [00:26:30] Adam:  
 Right, and he managed to get two of them.
@@ -1082,13 +1082,13 @@ Right, and he managed to get two of them.
 Yes,
 
 [00:26:33] Adam:  
-and he bought this old Mitchell from Fox from 20th Century Fox.
+And he bought this old Mitchell from Fox from 20th Century Fox.
 
 [00:26:36] Norm:  
-the camera that
+The camera that
 
 [00:26:37] Adam:  
-yeah this old Mitchell 35 millimeter camera that specifically had the type of gate. So for anyone that doesn't know, a film camera film runs by a gate, and the gate exposes each piece of film as it's going.
+Yeah this old Mitchell 35 millimeter camera that specifically had the type of gate. So for anyone that doesn't know, a film camera film runs by a gate, and the gate exposes each piece of film as it's going.
 
 [00:26:52] Will:  
 So the gate acts like a shutter in a camera.
@@ -1097,10 +1097,10 @@ So the gate acts like a shutter in a camera.
 Yeah, and the lens actually. The camera had to be rebuilt to accommodate the lens, and Kubrick had one crazy machinist who could do it and did it, and built this camera that no one had ever built before that could
 
 [00:27:07] Will:  
-what did NASA use the lens for? Sorry,
+What did NASA use the lens for? Sorry,
 
 [00:27:09] Adam:  
-he used it to film huge portions of Barry Lyndon by candlelight.
+He used it to film huge portions of Barry Lyndon by candlelight.
 
 [00:27:12] Norm:  
 No, that's what Kubrick did. NASA used it.
@@ -1121,7 +1121,7 @@ The depth of field in those shots was maybe an inch.
 Yeah,
 
 [00:27:23] Adam:  
-and the actors had to learn to move laterally to the camera lens rather than
+And the actors had to learn to move laterally to the camera lens rather than
 
 [00:27:29] Norm:  
 forward.
@@ -1136,7 +1136,7 @@ In and out.
 Yeah,
 
 [00:27:31] Norm:  
-but that's why that movie also is so. It's from the pictures I've seen. It's so flat because it's supposed to be like those paintings.
+But that's why that movie also is so. It's from the pictures I've seen. It's so flat because it's supposed to be like those paintings.
 
 [00:27:39] Adam:  
 It does. It does feel quite flat. The two movies from that time, from like the Regency era, that that I think that make me feel the most like it probably felt are that movie, Barry Lyndon, and Peter Greenaway's The Draughtsman's Contract, which is. Wonderful and amazing, but also like gives you an idea about how much those people must have stunk in those clothes that they never bathed in and barely washed.
@@ -1187,7 +1187,7 @@ tons and tons of material. But his Kubrick's wife one day went up to him and han
 So,
 
 [00:29:08] Will:  
-so, so
+So, so
 
 [00:29:08] Adam:  
 that Star Child is the one from 2001, because someone was telling me that the one in the exhibit was from 2010. But Landis maintained, no, no, no, it's absolutely the original one. That exhibit, I spent three and a half hours in it, actually, and I went back a second time to spend another couple of hours. It's an incredible exhibit. If you get a chance to go see it, I personally think I'll fly to Toronto to go see it.
@@ -1211,7 +1211,7 @@ It's like an IKEA.
 Yes, yes,
 
 [00:30:19] Norm:  
-absolutely is.
+Absolutely is.
 
 [00:30:20] Adam:  
 Exactly.
@@ -1238,7 +1238,7 @@ Oh wow!
 So you could read entire scenes from The Shining, and he would like reword things and strikeouts.
 
 [00:30:58] Adam:  
-and you see his notes. I think Jack should be this here and. These were things that ended up in the movie, so you're looking at the moment of creation. He was rewriting all of his movies all the time on the fly.
+And you see his notes. I think Jack should be this here and. These were things that ended up in the movie, so you're looking at the moment of creation. He was rewriting all of his movies all the time on the fly.
 
 [00:31:10] Unknown speaker:  
 Wow!
@@ -1307,7 +1307,7 @@ Yeah.
 So he's one of the like he is he's a director who's famously known for trying testing out different genres and then moving on. Danny Boyle does kind of the same thing. It seems like
 
 [00:33:29] Adam:  
-yes. Oh, sorry. Go ahead.
+Yes. Oh, sorry. Go ahead.
 
 [00:33:29] Will:  
 No, no. Go ahead. I was just going to say. I mean, do you feel like there's something? Like, do you wish that there's something he had gone back and revisited? Do you wish that he had gone? I mean, I know he did 2010.
@@ -1322,10 +1322,10 @@ No, no, he didn't.
 No,
 
 [00:33:39] Will:  
-no,
+No,
 
 [00:33:40] Adam:  
-he had no interest.
+He had no interest.
 
 [00:33:40] Will:  
 Yeah, that's right.
@@ -1337,7 +1337,7 @@ I wish because science fiction is where I kind of associate with him.
 I would have
 
 [00:33:46] Norm:  
-his AI.
+His AI.
 
 [00:33:47] Adam:  
 I worked on AI.
@@ -1355,7 +1355,7 @@ Kubrick's science fiction masterpiece.
 So when in 2000, when I actually got to work on it at Industrial Light and Magic, I could not have been more psyched. I would love to have seen Kubrick's original vision for AI,
 
 [00:34:12] Norm:  
-and you know Spielberg maintains it is Kubrick's vision.
+And you know Spielberg maintains it is Kubrick's vision.
 
 [00:34:15] Adam:  
 I accept that, and I revere Spielberg as a director. But I think there are fundamental differences, and I know that Kubrick revered Spielberg as a director and a friend. I think there are fundamental differences in the way the two filmmakers work.
@@ -1406,7 +1406,7 @@ I promise.
 Do we have a
 
 [00:35:24] Adam:  
-totally?
+Totally?
 
 [00:35:25] Will:  
 Yeah. Okay.
@@ -1442,7 +1442,7 @@ So, so where what was his like? Where was his youth? Did he grow? He grew up in 
 He started out as a photographer for Look magazine
 
 [00:36:48] Norm:  
-at 17 years old.
+At 17 years old.
 
 [00:36:50] Adam:  
 Yeah,
@@ -1457,7 +1457,7 @@ I don't know. He's from Brooklyn.
 Yeah, the thing was,
 
 [00:36:58] Will:  
-so it could have been anything.
+So it could have been anything.
 
 [00:36:59] Norm:  
 He did street photography.
@@ -1496,7 +1496,7 @@ So he first. Then he was always interested in filmmaking, and he raised a little
 Yeah,
 
 [00:38:13] Adam:  
-and then that was the killer.
+And then that was the killer.
 
 [00:38:14] Norm:  
 No, the * Killer's Kiss* was *
@@ -1541,7 +1541,7 @@ There's a whole Blu-ray set.
 Yeah,
 
 [00:39:10] Adam:  
-we should. I'd like to watch that too because honestly, I remember the transfer I saw feeling quite, quite muted.
+We should. I'd like to watch that too because honestly, I remember the transfer I saw feeling quite, quite muted.
 
 [00:39:17] Will:  
 If the one that I have that and I bought that in that first Kubrick box set, the white one with 2001 and all the other, and that move that set was like half good transfers and half really garbage transfers. And Barry Lyndon got the and I think Full Metal Jacket also, which was a Full Metal Jacket was a weird framing as I remember. It's like a full frame. kind of tall
@@ -1550,7 +1550,7 @@ If the one that I have that and I bought that in that first Kubrick box set, the
 There's a endless amount of internet debate about Stanley's preferred aspect ratio for all of his movies.
 
 [00:39:41] Will:  
-because he changed it a lot. Right,
+Because he changed it a lot. Right,
 
 [00:39:43] Adam:  
 He changed it a lot, and he would make compromises knowing that some theaters he was going to show his movies in didn't have the ability to project them in certain aspect ratios. So there's disputes about what aspect ratio various films were, it's
@@ -1559,7 +1559,7 @@ He changed it a lot, and he would make compromises knowing that some theaters he
 Whether films were intended to be matted or not, and
 
 [00:39:58] Adam:  
-if you want to go into a world of debate, that is a Mac versus PC is the Stanley Kubrick aspect ratio debate.
+If you want to go into a world of debate, that is a Mac versus PC is the Stanley Kubrick aspect ratio debate.
 
 [00:40:05] Will:  
 Very good. And I guess on that note, we'll wrap up today. As always, thank you guys for listening. If you like us or don't like us, leave a review on iTunes, post a comment below, give us feedback on YouTube. The whole nine yards. We love getting feedback. It's always good.

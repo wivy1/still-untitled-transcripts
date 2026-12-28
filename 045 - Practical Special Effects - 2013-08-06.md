@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Will:  
 Hey, nice job, guys.
@@ -35,7 +35,7 @@ Something maybe it's about being in my mid to late 40s now, but I no longer get 
 Well, I mean that's a real problem at all ages, depending on...
 
 [00:00:32] Adam:  
-especially when they give you like, would you like to, you know, and it's got like a spigot on it.
+Especially when they give you like, would you like to, you know, and it's got like a spigot on it.
 
 [00:00:35] Will:  
 Well, when I went to see Pacific Rim, I asked for a small, and it wouldn't have been legal for sale in Manhattan six months ago, right? It was enormous. I just want a thimble.
@@ -62,7 +62,7 @@ Yeah, I was like, how do we get from this to that? And I, what size Coke do you 
 So last week we talked about Pacific Rim. We gushed about it, and we actually recorded that today. But we want to expand on that conversation and talk about just creature monsters in general because I think you know we see a lot of trends in movies, and Pacific Rim I think is it's doing well internationally, and Legendary, the production company that financed it, also is doing Godzilla,
 
 [00:01:31] Adam:  
-right?
+Right?
 
 [00:01:31] Norm:  
 The new American Godzilla, and what they revealed at Comic Con was that you know wouldn't be like Roland Emmerich's you know Man versus Godzilla, it'd be Godzilla as almost a hero fighting other monsters.
@@ -71,7 +71,7 @@ The new American Godzilla, and what they revealed at Comic Con was that you know
 A real Japanese version of Godzilla.
 
 [00:01:45] Norm:  
-yeah.
+Yeah.
 
 [00:01:46] Will:  
 So we'll see Mothra and King, King -
@@ -113,7 +113,7 @@ Yeah. Or a Japanese guy in his garage.
 So maybe there's a revival of these giant creature movies,
 
 [00:02:14] Will:  
-or it will all implode and we'll see none ever again for the next 20 years.
+Or it will all implode and we'll see none ever again for the next 20 years.
 
 [00:02:17] Norm:  
 We're hoping for the former.
@@ -143,13 +143,13 @@ Was you know blah blah blah
 Pentecost Marshal Pentecost
 
 [00:02:32] Will:  
-really Pentecost
+Really Pentecost
 
 [00:02:33] Adam:  
 Yeah,
 
 [00:02:34] Will:  
-it's very specific.
+It's very specific.
 
 [00:02:37] Norm:  
 But what were the creature movies that you loved growing up and what about you know the prosthetics and the makeup stuff because you know you work with Frank to do your Ackbar.
@@ -170,7 +170,7 @@ Well, and in the write up for it, you described Ackbar as your second favorite n
 Yes,
 
 [00:03:22] Will:  
-which I thought was like I hadn't really thought about my favorite non human characters. Mine line up pretty much with yours, at least as far as the top two go.
+Which I thought was like I hadn't really thought about my favorite non human characters. Mine line up pretty much with yours, at least as far as the top two go.
 
 [00:03:30] Adam:  
 Chewbacca, man,
@@ -188,7 +188,7 @@ Mm-hmm.
 That that is
 
 [00:04:24] Will:  
-because this one's big.
+Because this one's big.
 
 [00:04:24] Adam:  
 This one's really wide.
@@ -197,7 +197,7 @@ This one's really wide.
 Yeah,
 
 [00:04:26] Adam:  
-and I'd like to make one that's a little more proportionally smaller.
+And I'd like to make one that's a little more proportionally smaller.
 
 [00:04:30] Will:  
 Well, the thing that struck me about walking around with you at Comic Con while you were wearing the Chewbacca costume is that everybody who saw you was like, " Can I have a hug?"
@@ -212,46 +212,46 @@ I mean, which is we were kind of in a hurry, so it was not so good. But like, th
 Yes,
 
 [00:04:48] Will:  
-was like the big
+Was like the big
 
 [00:04:50] Norm:  
-much less huggable,
+Much less huggable,
 
 [00:04:51] Adam:  
-much less huggable, much less interesting as a character, and they also the prequels did without. I think a key element to a good movie is that someone in the movie is making fun of the movie while they're in it,
+Much less huggable, much less interesting as a character, and they also the prequels did without. I think a key element to a good movie is that someone in the movie is making fun of the movie while they're in it,
 
 [00:05:05] Will:  
-especially for that kind of movie.
+Especially for that kind of movie.
 
 [00:05:06] Adam:  
 For that kind of movie, and Harrison Ford, Han Solo, is always making fun of the movies while he's inside.
 
 [00:05:11] Norm:  
-the ridiculousness of the scene.
+The ridiculousness of the scene.
 
 [00:05:12] Will:  
-there was no scoundrel in the prequels,
+There was no scoundrel in the prequels,
 
 [00:05:14] Adam:  
-no scoundrel, nobody to hold the plot up for its own ridicule,
+No scoundrel, nobody to hold the plot up for its own ridicule,
 
 [00:05:18] Will:  
-and the aliens were less approachable, they felt less human,
+And the aliens were less approachable, they felt less human,
 
 [00:05:22] Adam:  
-exactly. So Chewbacca, we should when you know if we're talking about creature effects, Chewbacca was built by one of the early mid-century gods of makeup effects, Stuart Freeborn, who also built Yoda
+Exactly. So Chewbacca, we should when you know if we're talking about creature effects, Chewbacca was built by one of the early mid-century gods of makeup effects, Stuart Freeborn, who also built Yoda
 
 [00:05:36] Will:  
 Mm-hmm.
 
 [00:05:37] Adam:  
-for Empire Strikes Back. He also built Moonwatcher, the ape man costumes from 2001. Tremendous, tremendous genius when it came to adding stuff. Rick Baker is also an expert at this, adding effects into the masks that are hardwired into the actor's movements. So. Chewbacca and Moonwatcher both had a linkage inside, so that when the actor opened their mouth, the lips curl, and you get all this extra extra value out of that. It makes the performance much more believable. Look, I'm getting light over there. That's awesome.
+For Empire Strikes Back. He also built Moonwatcher, the ape man costumes from 2001. Tremendous, tremendous genius when it came to adding stuff. Rick Baker is also an expert at this, adding effects into the masks that are hardwired into the actor's movements. So. Chewbacca and Moonwatcher both had a linkage inside, so that when the actor opened their mouth, the lips curl, and you get all this extra extra value out of that. It makes the performance much more believable. Look, I'm getting light over there. That's awesome.
 
 [00:06:13] Will:  
 Oh yeah, it's worth mentioning. There's a little construction going on in the shop today, so
 
 [00:06:18] Adam:  
-there may be some noise in the background.
+There may be some noise in the background.
 
 [00:06:19] Will:  
 Yeah, we apologize for the noise and dust.
@@ -275,7 +275,7 @@ Who's I mean he is championing him and Andy Serkis to some extent, championing p
 Yeah, absolutely, absolutely. And I when I was in L. A. A few weeks ago and got a tour of Rick Baker's shop, and he was extolling the virtues of actors, of performers he'd worked with, who you put them in a costume and they just did. Unbelievably beautiful things with the costume, and that it really it becomes clear that even for a movie like the Klumps when Rick is dressing up Eddie Murphy, that Eddie's ability to inhabit the costume that Rick has made for him, it is a real collaboration. The amount of humanity that Peter Mayhew brings to Chewbacca,
 
 [00:07:23] Will:  
-it's amazing.
+It's amazing.
 
 [00:07:24] Adam:  
 It's incredible. He's such a fully realized character, as far as I'm concerned.
@@ -311,7 +311,7 @@ Abe
 Sapien's
 
 [00:08:12] Adam:  
-great. Abe Sapien's fantastic.
+Great. Abe Sapien's fantastic.
 
 [00:08:14] Will:  
 Was he in makeup?
@@ -320,7 +320,7 @@ Was he in makeup?
 Oh, that's Doug Jones. Wow, I didn't know that
 
 [00:08:17] Norm:  
-he actually did the voice for the second. one.
+He actually did the voice for the second. one.
 
 [00:08:18] Adam:  
 He did the voice for the second one.
@@ -338,7 +338,7 @@ Do they wear like cool cool shirts underneath?
 They have done that in the past. It is actually it can be quite difficult. I do remember a story about the Imagineers using a cool suit. I think for the costume bear in the Big Blue House, which is a another beautiful creature costume. But you can actually you can give someone hypothermia in a cool vest because
 
 [00:09:13] Will:  
-it can be too cold.
+It can be too cold.
 
 [00:09:14] Adam:  
 It can be too cold. It might feel like you're getting some relief, but I mean, just as you can get hypothermia in 80 degree water because it's below your body temperature without realizing that this is happening, the same thing can happen to the performer. So it's very difficult, and these performers that get suited up like this put up with just really exhausting and intense conditions to get a performance out.
@@ -362,7 +362,7 @@ So we should explain how those work. They were men, obviously men inside the big
 Yes,
 
 [00:10:51] Will:  
-but then the heads were all. Remote-controlled prosthetics, puppets, basically.
+But then the heads were all. Remote-controlled prosthetics, puppets, basically.
 
 [00:10:56] Adam:  
 Not only that, they were controlled by a kind of a really smart system. And over the last decade, a couple of decades, there's been a lot of advancements in this. But these, where the puppeteers were actually moving their hands to make the characters talk, and they were getting extra gesture in the hand, just like a muppet does. You know, Jim Henson moved his hand in a specific way, and Kermit would frown or smile or look nonplussed. All of that is just based on the hand. So they built that functionality into the puppeteer. So just a couple guys could run all these really elaborate facial mechanics and get an impressively wide range of emotion.
@@ -377,7 +377,7 @@ So instead of using like a RC car steering mechanism, which was what they would 
 Well, what they're doing is, I think they're using a similar kind of transmitter, but they've run a custom interface to it so that they can run clusters of servos. Basically, the idea, I think, I haven't programmed one myself,
 
 [00:12:05] Norm:  
-right?
+Right?
 
 [00:12:05] Adam:  
 But from my understanding, it's a thing like, well, if you're smiling, then there's all these other muscles, like the eyes go up, so that's a second pair of servos. So that when a puppeteer goes to a smile movement, these like other six servos are going rather than six different people each controlling a servo, hoping they're getting it right.
@@ -386,7 +386,7 @@ But from my understanding, it's a thing like, well, if you're smiling, then ther
 Right, right, right. Yeah, and a lot of that's translated over to CG, and so that's why you see a lot of creatures. I mean, not to knock the CG because Davy Jones' CG face, and that's the animation on that was fantastic,
 
 [00:12:34] Adam:  
-unbelievable.
+Unbelievable.
 
 [00:12:35] Norm:  
 But we still would love to see werewolves and other creatures.
@@ -395,7 +395,7 @@ But we still would love to see werewolves and other creatures.
 Well, and the other benefit. Oh, sorry. I was just saying the other benefit of having a practical a person in a practical costume is that then the other actors can can act directly to that person,
 
 [00:12:51] Adam:  
-yes,
+Yes,
 
 [00:12:51] Will:  
 rather than to their imagination or a tennis ball on a stick or whatever it ends up being. That's the placeholder.
@@ -428,7 +428,7 @@ Really?
 Yeah. They rigged it up on the old Kerner stages at ILM. It's like a reunion. I got to see all these old friends of mine rigging up the shot, and those effects. I love the old practicals, and I go back and I've said this before, but you watch the first Batman film with Michael Keaton and Jack Nicholson, and you watch Brazil. Both of them came out the same year. I submit that Brazil looks five times as good. There's no matte paintings. Almost all the effects are in camera. It is all the old school effects, the Harryhausen type effects,
 
 [00:15:02] Will:  
-right?
+Right?
 
 [00:15:02] Adam:  
 Forced perspective, miniatures, sped up cameras, very little animation, and it's just nothing looks as good.
@@ -494,7 +494,7 @@ You mean like with the
 Just like a future where like overpopulation and like
 
 [00:17:13] Adam:  
-yeah? I'll point out that in Blade Runner, to me, a couple of the weaker shots are the matte painting shots, like Deckard on his balcony looking at how big the city is, and he's like on the 800th floor kind of thing.
+Yeah? I'll point out that in Blade Runner, to me, a couple of the weaker shots are the matte painting shots, like Deckard on his balcony looking at how big the city is, and he's like on the 800th floor kind of thing.
 
 [00:17:25] Will:  
 Yeah.
@@ -530,7 +530,7 @@ Ah yes, let's call it out.
 It'll still be running. Yeah,
 
 [00:18:00] Adam:  
-let's call it out. So, Cinefex. One of the reasons that I know what I know about special effects. One of the reasons that I have the knowledge that I do is because of this unbelievable magazine which we all read called Cinefex. It's been coming out since 1980, if I remember.
+Let's call it out. So, Cinefex. One of the reasons that I know what I know about special effects. One of the reasons that I have the knowledge that I do is because of this unbelievable magazine which we all read called Cinefex. It's been coming out since 1980, if I remember.
 
 [00:18:15] Will:  
 30 years, basically.
@@ -542,10 +542,10 @@ let's call it out. So, Cinefex. One of the reasons that I know what I know about
 A little more, yeah,
 
 [00:18:22] Adam:  
-yeah, something like that. I have a complete set. I completed my set a few years ago.
+Yeah, something like that. I have a complete set. I completed my set a few years ago.
 
 [00:18:26] Norm:  
-so you didn't you subscribed early, but then you had to fill in the blank. Okay.
+So you didn't you subscribed early, but then you had to fill in the blank. Okay.
 
 [00:18:30] Adam:  
 I had everything from I think 65 on.
@@ -569,10 +569,10 @@ Wow.
 It was one of those like so
 
 [00:18:51] Will:  
-so
+So
 
 [00:18:52] Adam:  
-and so that made me want to go in, and I through eBay and Amazon went and slowly completed the entire.
+And so that made me want to go in, and I through eBay and Amazon went and slowly completed the entire.
 
 [00:18:59] Will:  
 Well, I have bad news for you, Adam.
@@ -623,7 +623,7 @@ I mean, it's one of those things when you like browse Wikipedia and you go to a 
 Yep.
 
 [00:21:55] Norm:  
-right? And you read that's like. A small fraction of the stories that you get from reading these kind of magazines.
+Right? And you read that's like. A small fraction of the stories that you get from reading these kind of magazines.
 
 [00:22:03] Will:  
 I want to go back and read the stuff from there, like the early CG stuff when we when they were starting to do CG characters for the first time, like Lord of the Rings and Harry Potter and episodes one and two. I want to go back and read the conversations that are in there about that time period because that stuff
@@ -632,7 +632,7 @@ I want to go back and read the stuff from there, like the early CG stuff when we
 Oh, yeah.
 
 [00:22:18] Will:  
-is super fascinating. Like very clearly, people were figuring it out as they were going, and the results were real up and down.
+Is super fascinating. Like very clearly, people were figuring it out as they were going, and the results were real up and down.
 
 [00:22:24] Adam:  
 Well, and there's an amazing issue that came out in 2001 about 2001: A Space Odyssey, which of course was made 12 years before Cinefex was started, and they had always wanted to do an issue about it. When they finally did, it's a stunning issue with tremendous amounts of information about the film and how they made it, how they put it together. A crazy bit of scholarship in there. There are specific issues about like Phil Tippett, about Industrial Light and Magic, about Stan Winston,
@@ -671,7 +671,7 @@ So much fun!
 The mask turned out unbelievable,
 
 [00:24:05] Adam:  
-isn't it gorgeous?
+Isn't it gorgeous?
 
 [00:24:06] Will:  
 It is really, really good.
@@ -713,7 +713,7 @@ Yes, and we will do it. We'll do a tour of the upstairs in a couple of weeks.
 Poor poor Joey. Poor Joey. We'll just strap GoPros on everybody's head, so we have to duck even lower. Right. We'll be back next Tuesday with another episode of Still Untitled. Till then,
 
 [00:24:53] Adam:  
-thanks guys.
+Thanks guys.
 
 [00:24:54] Unknown speaker:  
 Bye.

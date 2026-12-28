@@ -20,7 +20,7 @@ We are here again in the Tested office doing something a little different. Secre
 I did,
 
 [00:00:20] Will:  
-and they had questions.
+And they had questions.
 
 [00:00:23] Adam:  
 Well, we've talked, we talked about Etsy a lot.
@@ -62,7 +62,7 @@ Yep.
 And you told him,
 
 [00:00:56] Adam:  
-and I was like,
+And I was like,
 
 [00:00:56] Norm:  
 Like a camera in a car.
@@ -74,7 +74,7 @@ He was like, what? I can't. Why can't I take pictures of every building in New Y
 This was right after playing Quake,
 
 [00:01:08] Adam:  
-probably.
+Probably.
 
 [00:01:09] Will:  
 Yeah.
@@ -164,7 +164,7 @@ Not the speed of the car and the amount of other cars, but - and the velocities.
 I - there's less unpredictable stuff. There's no pedestrians on the freeway. The potential for failure is much lower,
 
 [00:03:42] Adam:  
-right?
+Right?
 
 [00:03:43] Will:  
 And there's much less unpredictability. The worst thing that happens is everybody in front of you stops, or a dog runs across the freeway.
@@ -245,7 +245,7 @@ Octopus.
 My octopus cane and I said, I get stuff on Etsy all the time. We've talked about it many, many times, and the Etsy community was very excited that I was talking about Etsy,
 
 [00:07:24] Will:  
-yeah,
+Yeah,
 
 [00:07:24] Adam:  
 And came up with some questions. 10 questions,
@@ -311,7 +311,7 @@ And thus you got to watch high-speed Chloe on the last episode of the second to 
 But the Etsy questions,
 
 [00:08:24] Will:  
-the Etsy questions are as followed: the most asked question -
+The Etsy questions are as followed: the most asked question -
 
 [00:08:29] Adam:  
 Hold on, wait a second.
@@ -353,7 +353,7 @@ Yeah. Um.
 So sometimes I'll click on things that I see on the homepage. But that's the most common way I go to Etsy, is I do searches for the things that I'm interested in. Sometimes it's movie props. Sometimes it's pieces of British naval hardware. Sometimes it's I'll bounce back and forth between Etsy and eBay. Like I said, I have a set of standard search terms for things that I'm interested in and then often as I'm looking through stuff I'll come across other things that pique my interest, and then I'll use those as a jumping-off point. If I find someone that makes something I like, I will browse their store for a while,
 
 [00:10:37] Will:  
-okay,
+Okay,
 
 [00:10:37] Adam:  
 And then that also may give me. I really like the unexpected leap.
@@ -425,7 +425,7 @@ Grinding just constantly.
 You're grinding constantly and you mixing
 
 [00:13:09] Norm:  
-this giant bowl.
+This giant bowl.
 
 [00:13:10] Adam:  
 A giant bowl and it's very thick. It gets very thick. Traci actually gave us some really good advice about deconstructing the mole for a modern kitchen, so that you mix the ingredients and then get them wet later, and you grind them up in different stages than the recipe often says. But what I sorry, this is all a point to that I wanted to find a large mortar and pestle.
@@ -461,7 +461,7 @@ Makes perfect sense. Who wouldn't want to rob from the French?
 And it was one of the ways in which the British kept their navy really robust was that you know the crew of a ship could share in the spoils of a ship that they captured. So that put their backs really into it because you could absolutely get nice and rich being a naval seaman in the British Navy in around the
 
 [00:15:25] Norm:  
-totally goes well with your master and commander.
+Totally goes well with your master and commander.
 
 [00:15:27] Adam:  
 Yeah, exactly.
@@ -470,10 +470,10 @@ Yeah, exactly.
 Exactly. So the second most asked question,
 
 [00:15:31] Adam:  
-yeah,
+Yeah,
 
 [00:15:31] Will:  
-as asked by Doug and Chelsea Luer have you ever used any Etsy purchases in myth busting stuff?
+As asked by Doug and Chelsea Luer have you ever used any Etsy purchases in myth busting stuff?
 
 [00:15:39] Adam:  
 Um.
@@ -617,7 +617,7 @@ We can help you with this.
 I think that's the first time I've cursed on any of our podcasts. You know,
 
 [00:23:38] Will:  
-there'll also be a list of all the other times you've cursed on our podcast.
+There'll also be a list of all the other times you've cursed on our podcast.
 
 [00:23:42] Adam:  
 Okay, probably. Yeah, but the again, all these things are linked in my brain. But to me, they all come back to the person having control over their own ecosystem of the things that they consume.
@@ -626,7 +626,7 @@ Okay, probably. Yeah, but the again, all these things are linked in my brain. Bu
 And the culture of community. What communities mean.
 
 [00:23:58] Adam:  
-and the culture of community. Absolutely.
+And the culture of community. Absolutely.
 
 [00:24:00] Will:  
 I just think about. I mean, the last time we talked about Etsy on this podcast, we were talking about giving gifts, and I just really the times that I've given a gift that I went to Walmart and picked something out to hand to someone that's exactly the same as in every other Walmart in the country, and the times I've gone out and found something that's unique, whether it's at some place like the Bazaar Bizarre or on Etsy or from a Kickstarter, a business that was started as a Kickstarter, the kind of joy that you get out of those things that are special is so much more, and you reach out to touch the pen that I was that I've been staring at this whole time. It's just about it feels better, and I think that I think as more people do that, as people give gifts that are unique and are special, then that that stuff will only spread.
@@ -647,7 +647,7 @@ Look, let's also be realistic. The Mass production has brought untold benefit to
 Oh yeah.
 
 [00:24:59] Adam:  
-where we have washing machines and durable goods are so much less expensive that everyone can benefit from that. These are remarkable things that have happened in the past two or three generations. Clothing, food. It's unfortunate that when you use a free market to make calories cheaper, they're full of butter and fat, and everyone gets full of butter and fat.
+Where we have washing machines and durable goods are so much less expensive that everyone can benefit from that. These are remarkable things that have happened in the past two or three generations. Clothing, food. It's unfortunate that when you use a free market to make calories cheaper, they're full of butter and fat, and everyone gets full of butter and fat.
 
 [00:25:20] Will:  
 Or they're engineered to make -
@@ -686,13 +686,13 @@ Wow, really?
 Well, we vacuum bag it,
 
 [00:26:18] Will:  
-okay,
+Okay,
 
 [00:26:18] Adam:  
-and then we freeze it, and we've pulled it out of the freezer and thawed it, and thrown it on a frying pan to use in banh mi or other cooking stuff. Up to a year later, it's fantastic. And David Chang confirmed for me that, yeah, it's -
+And then we freeze it, and we've pulled it out of the freezer and thawed it, and thrown it on a frying pan to use in banh mi or other cooking stuff. Up to a year later, it's fantastic. And David Chang confirmed for me that, yeah, it's -
 
 [00:26:32] Will:  
-doesn't.
+Doesn't.
 
 [00:26:33] Adam:  
 Very, very long shelf life in a freezer.
@@ -716,7 +716,7 @@ sexy Etsy question. Gina Garvin says, " What advice would you give kids interest
 Ah.
 
 [00:27:07] Will:  
-and do you think science and the arts can be combined into new fields of study and/or employment?"
+And do you think science and the arts can be combined into new fields of study and/or employment?"
 
 [00:27:12] Adam:  
 I totally do. I totally I. Well, I see. I think that the thing that's happening now, and I think MythBusters has hopefully played a small role in getting people to understand this, is that science is a deeply creative field.
@@ -749,7 +749,7 @@ science and art are both relatively inexpensive hobbies. There's a girl in Berke
 Oh, you're so you so they were. So
 
 [00:29:11] Adam:  
-you'd have you'd see three more minutes, but your parking meter would have already expired.
+You'd have you'd see three more minutes, but your parking meter would have already expired.
 
 [00:29:16] Will:  
 Conspiracy.
@@ -761,13 +761,13 @@ I'm not sure if that's a definition of fascist, but you know,
 parking meter fraud is the is aside from SEC fraud. Well, anyway,
 
 [00:29:26] Norm:  
-you have many things, that lovely Rita.
+You have many things, that lovely Rita.
 
 [00:29:28] Adam:  
 There's a phrase that
 
 [00:29:30] Will:  
-there's
+There's
 
 [00:29:31] Adam:  
 a phrase that Alexander Jason, who has become an honorary MythBuster, he's our ballistics expert. We've used him on about a dozen episodes over the years. He gave me this phrase, and I told him immediately after I heard it, I'm stealing it. I'm going to say it as often as I can. The only difference between science and screwing around is writing down the results in your notebook. And to somebody who's who thinks that they're interested in science, the fact - the moment you start actually gathering data and being able to compare something that you've done to something else that you've done - you're a scientist. That's you are doing science. You are looking at data and you are comparing it to stuff that is, and it's thrilling when you actually do.
@@ -782,13 +782,13 @@ Agreed. You know, the other thing I would say, and here is where being a child i
 22-year-old me was a real idiot.
 
 [00:31:37] Norm:  
-to look forward to.
+To look forward to.
 
 [00:31:38] Adam:  
 And you really need to embrace that. A scientist is willing to change their mind based on new data. You need to be willing to be wrong. You need to be willing to have your mind changed, and you will find that the smartest people that you meet as you move through life are the ones who are willing to ask the most questions and say, " No, I have no idea who that musician you're talking about is. Can you tell me about them?" Instead of, " Oh yeah, I know who that is,"
 
 [00:32:03] Will:  
-and then frantically to Google. Right.
+And then frantically to Google. Right.
 
 [00:32:06] Norm:  
 And life experience also part of that data.
@@ -851,7 +851,7 @@ It's a quick.
 They might not have surface tension, yeah.
 
 [00:33:21] Adam:  
-totally something I want to. It's so total. I don't even know if you could mix up enough mayonnaise that would last long enough to be able to swim in.
+Totally something I want to. It's so total. I don't even know if you could mix up enough mayonnaise that would last long enough to be able to swim in.
 
 [00:33:29] Will:  
 The -
@@ -938,7 +938,7 @@ It's faster than your ability to input information.
 Yeah, there's no oh shit moment. There's just
 
 [00:35:14] Will:  
-well, that's kind of in a grim kind of way. That's comforting at least.
+Well, that's kind of in a grim kind of way. That's comforting at least.
 
 [00:35:18] Adam:  
 But you know it's so that that can be nerve wracking. Making stuff or collecting stuff, really, it goes back and forth. They both light up different pleasure centers in my brain.
@@ -950,7 +950,7 @@ Would you associate collecting stuff with discovering new things that exists in 
 See, there's a see they both come from the same place of wanting an ob. Well, ultimately, they both come from a similar place of wanting an object that I can hold onto that. Gives me satisfaction, right? There's that endorphin release, but the making, I find the problem-solving process of making to be really meditative and really important in my mental health profile. I need to spend a certain amount of time in my shop, like contemplating the cosmos, in order to be like fully ready to go. The collecting stuff, which involves sometimes things I can't make or don't want to take time to make, or sometimes finding things that I didn't know were there and can add to a collection of other things. For instance, I just bought a piece of UNIVAC hardware,
 
 [00:36:26] Will:  
-really
+Really
 
 [00:36:26] Adam:  
 On eBay.
@@ -1022,7 +1022,7 @@ yeah, exactly teaching to the test, right? Which is effectively the foundation o
 We brought the average way down with that. It was yeah,
 
 [00:39:29] Adam:  
-the idea that sorry, the idea that you should punish schools that are doing poorly by giving them less resources is. It's a guaranteed way to concentrate all the energy on a smaller number of schools rather than spreading the. God makes me so mad. Really, in order to learn, in order to inculcate yourself with a new concept, you need to be interested. And in order to be interested, you need to be exercising your brain to the problem, not trying to figure out what you've memorized and where it fits into this multiple choice question. And when you do use your brain to solve a problem based on information you've gleaned empirically, you have really learned something, and you've learned something that you can apply to something else. When all you're doing is memorizing, you all you've got in your head is a topology. Sorry, is a. That's not the word I'm thinking of. A
+The idea that sorry, the idea that you should punish schools that are doing poorly by giving them less resources is. It's a guaranteed way to concentrate all the energy on a smaller number of schools rather than spreading the. God makes me so mad. Really, in order to learn, in order to inculcate yourself with a new concept, you need to be interested. And in order to be interested, you need to be exercising your brain to the problem, not trying to figure out what you've memorized and where it fits into this multiple choice question. And when you do use your brain to solve a problem based on information you've gleaned empirically, you have really learned something, and you've learned something that you can apply to something else. When all you're doing is memorizing, you all you've got in your head is a topology. Sorry, is a. That's not the word I'm thinking of. A
 
 [00:40:26] Will:  
 tautology.

@@ -107,7 +107,7 @@ Yeah, I never seen it before until DragonCon, and you mentioned in last episode 
 Yes,
 
 [00:03:36] Norm:  
-there is actually a show coming up in San Francisco.
+There is actually a show coming up in San Francisco.
 
 [00:03:40] Adam:  
 There is on October 12. We're doing a matinee at two p.m. and a show at eight p.m.
@@ -116,7 +116,7 @@ There is on October 12. We're doing a matinee at two p.m. and a show at eight p.
 Wow, have you ever done that? Two shows in one day?
 
 [00:03:46] Adam:  
-oh yeah, yeah, we've done a whole bunch of those.
+Oh yeah, yeah, we've done a whole bunch of those.
 
 [00:03:47] Norm:  
 So you've been doing it for about a year now,
@@ -125,7 +125,7 @@ So you've been doing it for about a year now,
 A year and a half,
 
 [00:03:50] Norm:  
-and for people who don't know, what does that show consist of?
+And for people who don't know, what does that show consist of?
 
 [00:03:54] Adam:  
 It is a touring live stage show starring Jamie and I, pretty much only Jamie and I, and a whole bunch of members of the audience. It's we labored long and hard at the beginning over how to how the hell are we going to translate what MythBusters is and means to people and to us to a stage performance. We really had no idea except that when we started to think about it, we knew that we wanted to take the irreverent sense of humor that we have and a little bit of the subversion that we have, just by dint of having a weird, dark sense of humor, and put that on stage. And then the place where we really hit pay dirt in terms of understanding the shape of the show was when we realized we wanted to bring lots of people up on stage that we could use the audience as test subjects, and that that was a bonus that they could have fun too. So we bring I think 13 people total up on stage during the course of the show, and we film them on high speed camera. We pit them against each other in feats of strength. We give them tests of character. We change the way they see things, and eventually we shoot somebody.
@@ -164,13 +164,13 @@ Absolutely. So I want to give a shout out to our director. So the show is promot
 Yeah, because you don't know if it's scripted or not,
 
 [00:09:55] Adam:  
-and it's. I mean, I think you don't know if it's scripted, but you can tell something really fun is going on. So it's like you sort of don't know it's scripted, but whether it's scripted, but you really start to suspect that it can't be because this is too cool. This is too fun.
+And it's. I mean, I think you don't know if it's scripted, but you can tell something really fun is going on. So it's like you sort of don't know it's scripted, but whether it's scripted, but you really start to suspect that it can't be because this is too cool. This is too fun.
 
 [00:10:11] Norm:  
 Now, in terms of things that are scripted, it's a little bit of acting on stage,
 
 [00:10:15] Adam:  
-absolutely.
+Absolutely.
 
 [00:10:15] Norm:  
 But you also do improv. Some of your lines, or you workshop it.
@@ -179,10 +179,10 @@ But you also do improv. Some of your lines, or you workshop it.
 So it's um yeah I do a lot I do much of the talking in the show as you'd expect
 
 [00:10:27] Norm:  
-by design
+By design
 
 [00:10:28] Adam:  
-and you know Jamie and I have the marks that we hit in order for transitions and stuff like that but for me it is like an incredible incredible learning experience in the subtleties of performance. I had never done a show where you are effectively doing the same thing every night. That's not to say the show is the same every night because the audience is always different. What they react to is always different. The people that come up on stage are different every time, and what they say and what they want to do is different. So we go with that. And then even more than that, I find the practice of changing up a timing on a joke, dragging it out. Shortening it, tightening it, getting rid of it, coming up with a new joke, coming up with a new way of telling something. There are whole bits where I only know three marks in terms of where I've got to hit, and the rest I wing it every single night. And sometimes I nail it, and sometimes I find myself not nailing it. And I got to pull it out and figure out a way to get it back. That to me is like going to college as a performer, and it's really invigorating. I have a fantastic time doing it.
+And you know Jamie and I have the marks that we hit in order for transitions and stuff like that but for me it is like an incredible incredible learning experience in the subtleties of performance. I had never done a show where you are effectively doing the same thing every night. That's not to say the show is the same every night because the audience is always different. What they react to is always different. The people that come up on stage are different every time, and what they say and what they want to do is different. So we go with that. And then even more than that, I find the practice of changing up a timing on a joke, dragging it out. Shortening it, tightening it, getting rid of it, coming up with a new joke, coming up with a new way of telling something. There are whole bits where I only know three marks in terms of where I've got to hit, and the rest I wing it every single night. And sometimes I nail it, and sometimes I find myself not nailing it. And I got to pull it out and figure out a way to get it back. That to me is like going to college as a performer, and it's really invigorating. I have a fantastic time doing it.
 
 [00:11:41] Norm:  
 Now that brings up a different topic. I didn't even think about this before. I don't think we've ever talked about comedy on this podcast.
@@ -194,7 +194,7 @@ No, I don't think so.
 And that's something when you do something like a w00tstock,
 
 [00:11:51] Adam:  
-yeah,
+Yeah,
 
 [00:11:51] Norm:  
 you do like a bit.
@@ -215,7 +215,7 @@ He milks one story. It could be a story, something that happened or maybe not ha
 So, years ago, I was visiting the set of Big Bang Theory. My friends Steve Molaro and Bill Prady are both writers on that show. Bill created it with Chuck Lorre, and we're hanging out with the writers. And Bill and one of the writers just started a bit. They started doing a bit about a dude, and they were going back and forth. And I asked him about six months later. I was like, " You guys, like you you hadn't done that bit. That was just based on the conversation we were having. So, how did you know how to do that with each other? Like that improv was so tight. And he said, " The thing is, is that a comedian or a joke writer they know what the joke is, and often the audience knows roughly what the joke is going to be,
 
 [00:15:04] Norm:  
-where the end point's going to be.
+Where the end point's going to be.
 
 [00:15:05] Adam:  
 Right. The trick is how much fun can you have getting there, not how long can you take. How much fun can you have getting all the way there? And that is something that I find amazing about standup comedians: of taking a really simple joke, a really simple construction, and having so much fun with it. The latest guy I'm really into right now is Hannibal Buress.
@@ -242,7 +242,7 @@ I don't know. So Hannibal Buress, he's got he's famous for a bit about pickle ju
 So like a phrase that gets.
 
 [00:16:19] Adam:  
-he'll take a simple phrase and the way he keeps repeating it as you're going to use it as a marker towards the punchline makes it funnier and funnier each time he does it. And he's just using language in this sort of beautiful cadence. He's got a great voice.
+He'll take a simple phrase and the way he keeps repeating it as you're going to use it as a marker towards the punchline makes it funnier and funnier each time he does it. And he's just using language in this sort of beautiful cadence. He's got a great voice.
 
 [00:16:33] Norm:  
 Jim Gaffigan does something similar.
@@ -296,7 +296,7 @@ Absolutely.
 And find their audiences. Even things like Twitter. I think I read recently that Twitter is a great way to make comedians work harder because if you have a gut response to a joke, and you look on Twitter, and 50 other people have that same response to like a current event or something,
 
 [00:21:37] Adam:  
-right?
+Right?
 
 [00:21:37] Norm:  
 It's going to make you work harder and not get that more more obvious joke.
@@ -323,13 +323,13 @@ So if there's any takeaway, go see more shows.
 Yes,
 
 [00:25:10] Norm:  
-you know whether it's Behind the Myths or a comedy show.
+You know whether it's Behind the Myths or a comedy show.
 
 [00:25:13] Adam:  
 Absolutely,
 
 [00:25:13] Norm:  
-it's fun to watch stuff on TV or listen to it on MP3. But engage.
+It's fun to watch stuff on TV or listen to it on MP3. But engage.
 
 [00:25:19] Adam:  
 This is a great time for comedy. I know that people say things like San Francisco in the '90s was the early '90s, the late '80s was a great time for comedy, and stuff like that. This time, right now, with the internet and the way people are able to put up their videos, is a really great time to be exposed to lots of awesome comedy. There are amazing people out there, like Louis C.K., who is doing some of the best stuff ever, and people like Patton and Chris Hardwick. I mean, all of these guys I've named are just at the top of their game and doing really, really stunning work. And a lot of their exposure is online exposure. Their fan bases are online. Paul F. Tompkins will go to your town and perform if you can get enough people to agree to go buy tickets to his show. He goes where the love is, and that's great. He's not performing for a hostile crowd in a drunken comedy club. He's looking for the love back from the crowd, and that's totally great. That's a great new model.
@@ -338,7 +338,7 @@ This is a great time for comedy. I know that people say things like San Francisc
 And if you guys have favorite comedians that maybe you think we haven't heard of,
 
 [00:26:14] Adam:  
-yes,
+Yes,
 
 [00:26:14] Norm:  
 please post them in the comments. We'd love to discover more comedians. Podcasts, MP three s, and anything.
@@ -362,7 +362,7 @@ Absolutely. I met her when we did the RiffTrax together with Bill Corbett, Kevin
 impressions, and her mother.
 
 [00:28:01] Adam:  
-she's got an ear for a voice that's. I gasped! I gasped the first time I heard it, and as David Mamet says, you can blackmail an audience into a standing ovation, but you cannot blackmail them into a gasp. There we go. That's a fine way to finish.
+She's got an ear for a voice that's. I gasped! I gasped the first time I heard it, and as David Mamet says, you can blackmail an audience into a standing ovation, but you cannot blackmail them into a gasp. There we go. That's a fine way to finish.
 
 [00:28:18] Norm:  
 That's perfect. We'll see you guys next week on Still Untitled: The Adam Savage Project.

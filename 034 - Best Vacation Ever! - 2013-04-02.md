@@ -14,7 +14,7 @@ I'm Adam.
 And I'm Norm.
 
 [00:00:08] Will:  
-yeah, I know.
+Yeah, I know.
 
 [00:00:08] Adam:  
 We can learn to do that in harmony. I'm Will.
@@ -29,16 +29,16 @@ So I have a present for you guys.
 Oh,
 
 [00:00:19] Adam:  
-so we have talked about the Bourne Bag, the red bag,
+So we have talked about the Bourne Bag, the red bag,
 
 [00:00:21] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:00:21] Adam:  
-the wastebasket. I think it's one of our highest
+The wastebasket. I think it's one of our highest
 
 [00:00:25] Will:  
-people liked
+People liked
 
 [00:00:26] Adam:  
 viewed videos that went all over the place.
@@ -50,7 +50,7 @@ People liked it a lot.
 My friend Indy Magnoli out of Australia, who is a fantastic replica maker, and actually has a website, Magnoli Clothiers. He sells replica props and costume stuff. I sent him all the dimensions and high-res scans and information about the Bourne Bag, and he made a perfect, oh, replica of the
 
 [00:00:48] Unknown speaker:  
-oh my goodness
+Oh my goodness
 
 [00:00:49] Adam:  
 bag. And I've got one for each of you.
@@ -89,10 +89,10 @@ And if I see you on the street wearing this just beware, because I'll go red bag
 Now, you also have a question about that the
 
 [00:01:28] Will:  
-the wastebasket
+The wastebasket
 
 [00:01:29] Norm:  
-the wastebasket, because that's something.
+The wastebasket, because that's something.
 
 [00:01:31] Adam:  
 Okay, so this wastebasket is stainless steel. It's chromed. It has no maker's mark on it.
@@ -101,13 +101,13 @@ Okay, so this wastebasket is stainless steel. It's chromed. It has no maker's ma
 With three, three
 
 [00:01:40] Adam:  
-it's got
+It's got
 
 [00:01:40] Will:  
-three feet,
+Three feet,
 
 [00:01:40] Adam:  
-three pads on the bottom, but they actually don't hit the ground.
+Three pads on the bottom, but they actually don't hit the ground.
 
 [00:01:43] Will:  
 Hmm.
@@ -122,7 +122,7 @@ It looks like they used to have rubber stuff glued on there.
 Yeah, they might have had rubber feet there. And it's got these holes, which are about I'd say five sixteenths or even three eighths holes all the way around,
 
 [00:01:57] Will:  
-and how many of them go? Do you know how many go up?
+And how many of them go? Do you know how many go up?
 
 [00:01:58] Adam:  
 I can. They go one, two, three, four, five, six, seven, eight, nine, 10 up, and they go one, two, three, four, five, six, seven, eight, nine, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26 around.
@@ -140,25 +140,25 @@ Yeah, 10 up, 26 around.
 Yeah,
 
 [00:02:22] Norm:  
-with three feet in the ground.
+With three feet in the ground.
 
 [00:02:23] Adam:  
 If anybody, so it's clearly a manufactured item. They didn't just make this for the movie. So if anyone knows where we can get this movie was shot in. Sorry, tho-those scenes weren't shot in Switzerland. I can't remember where they were exactly filmed,
 
 [00:02:35] Will:  
-but it was shot in like 2000, 2002?
+But it was shot in like 2000, 2002?
 
 [00:02:37] Adam:  
 Something like that. And
 
 [00:02:39] Will:  
-the first Bourne movie.
+The first Bourne movie.
 
 [00:02:39] Adam:  
 You would be looking into Europe. You would be looking to European housewares around the time the Bourne Identity was made. This is probably something someone sent a prop maker out to just go get something. Right,
 
 [00:02:49] Will:  
-they went to the German equivalent of Bed Bath and Beyond.
+They went to the German equivalent of Bed Bath and Beyond.
 
 [00:02:51] Unknown speaker:  
 Exactly.
@@ -212,7 +212,7 @@ Okay.
 My grandmother was born there. My mom grew up going there every summer. We have a house up there with a bunch of other relatives. I think there's three or four families on the point at this point, 15 houses or so, and it's like four or five generations now that have grown up going to this house in the Cape, these houses, this piece of land. So that was a summer. Every summer we did that. My dad was a painter and an animator, so he also had control over his schedule, and we would go for a month every summer, which was kind of magical. You
 
 [00:04:37] Will:  
-that's awesome, yeah.
+That's awesome, yeah.
 
 [00:04:37] Adam:  
 You take your shoes off when you landed, and you really didn't put them back on until it was time to go back to civilization.
@@ -221,7 +221,7 @@ You take your shoes off when you landed, and you really didn't put them back on 
 And was this a place you kind of went to by boat, or is this
 
 [00:04:45] Adam:  
-no? You just drive there.
+No? You just drive there.
 
 [00:04:46] Will:  
 Drive there in the
@@ -269,7 +269,7 @@ Yeah, yeah, yeah.
 But I mean, as a result, we got to go to, like I said Henry Ford, the Dayton Air Show,
 
 [00:07:28] Adam:  
-yeah,
+Yeah,
 
 [00:07:28] Will:  
 The Wright-Patterson Air Force Base Museum, which is one of the great museums of the world. And it and in addition to that, we also went to all these crazy, like apparently a real trendy thing to do at some point in the past was to have a county museum. So like your county,
@@ -299,7 +299,7 @@ Why?
 I
 
 [00:08:25] Will:  
-do you mean amusement parks or roller coasters? Disney and Six Flags and that stuff.
+Do you mean amusement parks or roller coasters? Disney and Six Flags and that stuff.
 
 [00:08:29] Adam:  
 I'm lumping them all together into one group. I am a, I'm, I, I. Here's the thing.
@@ -311,7 +311,7 @@ Because it's packaged entertainment.
 No, not that. I don't have no philosophical problem. It's a direct, visceral problem with riding on eating crappy food and riding on things that makes you throw that crappy food up. Standing on lines on hot days. I don't like
 
 [00:08:48] Norm:  
-the lines. The lines agree.
+The lines. The lines agree.
 
 [00:08:49] Adam:  
 I don't like. Being outside in general, me and the sun have an agreement to disagree.
@@ -332,7 +332,7 @@ you turn kids into little monsters.
 Yeah,
 
 [00:09:30] Adam:  
-it's just it's I have. I see no point. I recognize that people love them, and that's great for them. It's just not for me.
+It's just it's I have. I see no point. I recognize that people love them, and that's great for them. It's just not for me.
 
 [00:09:36] Will:  
 Well, it's one of those things that a premium experience would go a long way. If I could pay a whole lot of extra money and be there on a day that they let a sixteenth of the people in, well, so I just walk right onto the rides.
@@ -443,7 +443,7 @@ Oh, it's fantastic,
 In Portland. Yeah,
 
 [00:13:13] Will:  
-and it's dog friendly too.
+And it's dog friendly too.
 
 [00:13:14] Adam:  
 It's dog friendly.
@@ -458,7 +458,7 @@ Yeah. The decor is all Beetlejuice.
 But yeah, yes,
 
 [00:13:21] Will:  
-yeah. Do you think? I think the dog rooms. They that's it's kind of. I don't know if the dog rooms are as nice as the normal human being rooms.
+Yeah. Do you think? I think the dog rooms. They that's it's kind of. I don't know if the dog rooms are as nice as the normal human being rooms.
 
 [00:13:27] Adam:  
 I having stayed in both, I think they're just fine.
@@ -467,13 +467,13 @@ I having stayed in both, I think they're just fine.
 Okay,
 
 [00:13:31] Adam:  
-we had. They really do it up with the dogs too. Like when you stay and you walk in after you've checked in, there's like we welcome Huxley and Maggie.
+We had. They really do it up with the dogs too. Like when you stay and you walk in after you've checked in, there's like we welcome Huxley and Maggie.
 
 [00:13:37] Will:  
 Yeah,
 
 [00:13:38] Adam:  
-and like names of your dogs up on the bulletin board.
+And like names of your dogs up on the bulletin board.
 
 [00:13:39] Will:  
 And when you take Chloe, when we took Chloe out, then they're like, oh, if you know if you guys want to go do something, we'd be happy to watch her. I was like, you have no idea what a little monster you're inviting into your front desk area.
@@ -488,7 +488,7 @@ I think it was summer. It was a summer before last.
 Yeah. Because we really wanted to do it before. We were thinking we had a limited amount of time before our kids turned into teenagers. Luckily, they're teenagers now and they're great. But we were thinking until they were like, oh,
 
 [00:14:12] Norm:  
-just leave me alone.
+Just leave me alone.
 
 [00:14:14] Adam:  
 We were waiting for that to that ball to drop.
@@ -527,7 +527,7 @@ Do you find that the concierge at the hotels you stay at are helpful? Because th
 Really,
 
 [00:15:19] Will:  
-you have to. So at the Monaco, especially when we were there, I talked to the guys who parked the cars.
+You have to. So at the Monaco, especially when we were there, I talked to the guys who parked the cars.
 
 [00:15:25] Adam:  
 That is a great. That's I totally agree with that, and that's those were our dudes when we rented bikes and we figured out where to go. They directed us all the way to Olympic Provisions.
@@ -545,7 +545,7 @@ Well, so yeah, you have to, but you have to speak the language enough to let the
 touristy
 
 [00:15:43] Will:  
-you don't want the Starbucks, and you can't just say I don't want the tourist thing because everybody always says it. You have to say, oh, I really like this.
+You don't want the Starbucks, and you can't just say I don't want the tourist thing because everybody always says it. You have to say, oh, I really like this.
 
 [00:15:49] Adam:  
 Right.
@@ -557,7 +557,7 @@ Where should I go to get? I really like Kova. Where's a good place that's analog
 Exactly, exactly. I have found concierges to be also hit or miss. Obviously I stay in some nice hotels these days, and in those places, it still can be hit or miss. It is you're totally right to ask the off the beaten track guys, like the valets,
 
 [00:16:19] Will:  
-yeah, the valets and the bellman. The concierges have to play it safe, is the thing I think, because the concierge, if you recommend something bad in your concierge, you're going to be in trouble. If you maybe recommend something challenging, you might be in trouble. But the valets don't give a shit because you know they're like, hey, what's up?
+Yeah, the valets and the bellman. The concierges have to play it safe, is the thing I think, because the concierge, if you recommend something bad in your concierge, you're going to be in trouble. If you maybe recommend something challenging, you might be in trouble. But the valets don't give a shit because you know they're like, hey, what's up?
 
 [00:16:34] Adam:  
 But again, the smartphone. It can't be overstated how many gems you can find, and I swear you absolutely, and I'll state this unequivocally, cannot go wrong eating anywhere that Tony Bourdain has gone. Yeah, I we have had my wife and I some of the best meals of our lives going to places like. The Pied de Cochon in Montreal, which is just a phenomenal meat lover's paradise. Eating the bo ssäm at Momofuku in New York. You know that I - that was the first time I heard of David Chang was from Bourdain.
@@ -611,7 +611,7 @@ I'll tell you, when we were in London, we stayed, we ate at this place called Tr
 Yeah,
 
 [00:18:35] Adam:  
-but that's because things are really busy right now.
+But that's because things are really busy right now.
 
 [00:18:36] Will:  
 You go through a lot of books.
@@ -620,7 +620,7 @@ You go through a lot of books.
 Yeah,
 
 [00:18:38] Will:  
-you watch a lot of TV and movies. Nothing wrong with that.
+You watch a lot of TV and movies. Nothing wrong with that.
 
 [00:18:41] Adam:  
 No, nothing wrong with that at all.
@@ -638,10 +638,10 @@ I'd love to go to Tokyo.
 What one of my dreams is actually to travel the Spice Road or the Silk Road. I've always been fascinated by Istanbul. I've always wanted to go as being one of the most important cities in the world for two millennia, or the better part of two millennia. It's always been one of the most international cities. It's like the proto New York, where all religions and races are represented, and they all get along because they have to because of commerce. That is the greatest argument for the commerce bridging those divides between cultures and religions. They've been at the center of one of the great religious battles of the last couple of millennia: the battle in the Fertile Crescent between Christianity and the Muslim world is and Islam and yet has ridden that quite gracefully. I've so I'm fascinated by that part of the world. I would love to travel around the Mediterranean more and it's something I plan to do when I'm older,
 
 [00:19:58] Will:  
-have you ever been tempted to go recreate like the Raiders of the Lost Ark trip, or
+Have you ever been tempted to go recreate like the Raiders of the Lost Ark trip, or
 
 [00:20:02] Adam:  
-you know the traveling? I know some guys that do a lot of film location travel, and I, I, it's very. I understand the drive, but it's not something that's that interesting to me.
+You know the traveling? I know some guys that do a lot of film location travel, and I, I, it's very. I understand the drive, but it's not something that's that interesting to me.
 
 [00:20:14] Norm:  
 I think you can do a lot of that in the Bay Area, also.
@@ -659,7 +659,7 @@ Well, and when you drove up to Portland, you drove right through the Endor.
 You drove right through Endor, yeah. Muir Woods. You drove. We also drove past Bodega Bay, The Birds. Um, yeah, there's a
 
 [00:20:30] Will:  
-really? That was Bodega Bay?
+Really? That was Bodega Bay?
 
 [00:20:31] Adam:  
 Yeah.
@@ -692,16 +692,16 @@ It's perfect. We'll see you guys next week. YouTube, iTunes, all the normal stuf
 Any questions for Adam, please email us
 
 [00:21:15] Adam:  
-absolutely.
+Absolutely.
 
 [00:21:16] Will:  
 Oh yeah,
 
 [00:21:16] Norm:  
-at tested.com with questions for Adam
+At tested.com with questions for Adam
 
 [00:21:19] Will:  
-in the subject line.
+In the subject line.
 
 [00:21:19] Norm:  
 In the subject line.

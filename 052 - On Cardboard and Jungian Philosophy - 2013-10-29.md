@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Will:  
 We are in an unusual. If you don't watch other tested content, this is a shocking change of place for you.
@@ -62,7 +62,7 @@ Does that require practice, like in a mirror?
 Well, I need. I need that. It's just that it's very specific. Like if someone comes up and wants an autograph, and they've been a little, it's weird. People can be weirdly aggressive in a way that you only get if you're standing next to them. Yeah, There's just a thing that happens that some people can be weirdly aggressive. Even though they're asking you for something,
 
 [00:02:02] Will:  
-they don't mean. I don't.
+They don't mean. I don't.
 
 [00:02:02] Norm:  
 They entered your space, and you entered their space.
@@ -74,7 +74,7 @@ No, I don't think that they mean it as intentional. But there is a way some peop
 Yeah,
 
 [00:02:15] Adam:  
-you can tell that that's in their manner. Now, as soon as I sign every autograph, I have no problem doing it. I take every picture, but when they go away, I am cognizant that someone else might still be watching me, so I don't go, huh, that guy. I mean, I very specifically don't do that, right? So this is a long way of saying that it was very entertaining to sit and talk to you guys. While talking, you guys are gregarious and funny and engaged. But whenever you weren't actively talking or getting ready to talk, all all three of you were like this.
+You can tell that that's in their manner. Now, as soon as I sign every autograph, I have no problem doing it. I take every picture, but when they go away, I am cognizant that someone else might still be watching me, so I don't go, huh, that guy. I mean, I very specifically don't do that, right? So this is a long way of saying that it was very entertaining to sit and talk to you guys. While talking, you guys are gregarious and funny and engaged. But whenever you weren't actively talking or getting ready to talk, all all three of you were like this.
 
 [00:02:48] Norm:  
 Oh, just no muscle control.
@@ -95,13 +95,13 @@ I'm so sorry. from the weekend when we had Veronica on,
 Yeah.
 
 [00:03:06] Norm:  
-and she was talking about books and literature, she's a huge book nerd,
+And she was talking about books and literature, she's a huge book nerd,
 
 [00:03:10] Adam:  
 Yeah.
 
 [00:03:10] Norm:  
-and telling us and like if you watch the video, we're listening, but we're also a little like we're staring at our laptops. We’re staring forward. And she says she describes a genre of literature or a specific book in which there was like samurai, and then she says with Pokemon, and the moment she says with Pokemon, all three of our heads look up as if that's the cue. Like that was something interesting.
+And telling us and like if you watch the video, we're listening, but we're also a little like we're staring at our laptops. We’re staring forward. And she says she describes a genre of literature or a specific book in which there was like samurai, and then she says with Pokemon, and the moment she says with Pokemon, all three of our heads look up as if that's the cue. Like that was something interesting.
 
 [00:03:33] Will:  
 It's like when you watch a meerkat video and there's a predator coming. It's like what?
@@ -161,7 +161,7 @@ I'm feeling better.
 I'm feeling better, but that's an outtake
 
 [00:05:50] Will:  
-that no one will ever see. It's like the Blair Witch Project. It keeps coming down, snot and vomit crusted.
+That no one will ever see. It's like the Blair Witch Project. It keeps coming down, snot and vomit crusted.
 
 [00:05:56] Norm:  
 Nope, nope, nope.
@@ -176,7 +176,7 @@ Nope. Green chunks.
 Hey guys, Cardboard.
 
 [00:06:00] Adam:  
-all in his flavors, all up in his flavor saver,
+All in his flavors, all up in his flavor saver,
 
 [00:06:03] Will:  
 Norm. That's the flavor you don't want to save, Norm. It's time for another perfect segue.
@@ -185,7 +185,7 @@ Norm. That's the flavor you don't want to save, Norm. It's time for another perf
 Hey guys, cardboard. So
 
 [00:06:14] Adam:  
-that's good.
+That's good.
 
 [00:06:16] Will:  
 The Inventern is a thing that's happening right now. The we picked out of the 300 or 250 some submissions, we got 280 something submissions. We got we picked 10 semifinals, which was really really difficult.
@@ -200,7 +200,7 @@ And we sent them a care package with this home challenge. If you haven't been fo
 Yeah,
 
 [00:06:47] Norm:  
-and we ended up with giving them cardboard.
+And we ended up with giving them cardboard.
 
 [00:06:49] Adam:  
 So my thinking on this was one corrugated cardboard was the first material I really sunk my teeth into, so it has a nostalgic thing. Second of all, a lot of submissions we got. I mean, so many of the submissions we got were incredibly creative and detailed and beautiful.
@@ -215,7 +215,7 @@ Yeah, exactly. However, from a standpoint of a finished product, you can see, wo
 Well, or
 
 [00:07:37] Adam:  
-he or she went on. purpose.
+He or she went on. purpose.
 
 [00:07:38] Will:  
 There's something that you can spend hundreds and hundreds of hours on, but that's not practical for the type of projects that you're going to want these people to work on. for the most part.
@@ -224,16 +224,16 @@ There's something that you can spend hundreds and hundreds of hours on, but that
 Exactly, and back when I used to interview people to work for me in special effects, you would very much gravitate towards the people who built something like a '57 Chevy, Chevy, instead of someone who built like their dragon that they designed, because the Chevy, I know what that's supposed to look like, so I know how close you got. So we asked people to build something in their house to replicate something in their house. Out of cardboard
 
 [00:08:09] Will:  
-at a one to one scale.
+At a one to one scale.
 
 [00:08:10] Adam:  
 At a one to one scale,
 
 [00:08:11] Will:  
-something, and it wasn't just something in there. As I think, we wanted a common household item, so it was something that we would be familiar with,
+Something, and it wasn't just something in there. As I think, we wanted a common household item, so it was something that we would be familiar with,
 
 [00:08:16] Adam:  
-right? Right, and that was specifically the reason. But I wanted to go back to cardboard, and the reason, excuse me, that I find it so nostalgic was my two favorite things in high school were the drama club. I was in all the plays and art.
+Right? Right, and that was specifically the reason. But I wanted to go back to cardboard, and the reason, excuse me, that I find it so nostalgic was my two favorite things in high school were the drama club. I was in all the plays and art.
 
 [00:08:32] Will:  
 Shocking,
@@ -242,10 +242,10 @@ Shocking,
 I know,
 
 [00:08:33] Will:  
-by the way,
+By the way,
 
 [00:08:33] Adam:  
-and art, the art classes,
+And art, the art classes,
 
 [00:08:36] Will:  
 also shocking.
@@ -287,7 +287,7 @@ Wow!
 I mean,
 
 [00:10:22] Norm:  
-it's easy to jump into, but then the potential is very high.
+It's easy to jump into, but then the potential is very high.
 
 [00:10:25] Adam:  
 Right. And I started really playing around with all the potential of it, of doing compound curves and really mapping out what I was doing and making it structurally sound. And I ended up for this one assignment making like eight pieces.
@@ -314,7 +314,7 @@ Yeah.
 A whole bunch of razor blades, which are relatively safe and inexpensive,
 
 [00:10:59] Adam:  
-and single edge razor blades were still one of the best tools in my toolbox.
+And single edge razor blades were still one of the best tools in my toolbox.
 
 [00:11:03] Will:  
 Yeah. And then glue.
@@ -359,7 +359,7 @@ I really did. I was that upset about it, and that crushed to lose seven or eight
 But that's terrible.
 
 [00:13:04] Adam:  
-yeah. It was awful. I haven't ever really spoken publicly about this, not by any design. It's just the cardboard brought this kind of streaming back, this terrible occurrence of all of these pieces going away.
+Yeah. It was awful. I haven't ever really spoken publicly about this, not by any design. It's just the cardboard brought this kind of streaming back, this terrible occurrence of all of these pieces going away.
 
 [00:13:16] Norm:  
 It's like the plot of some drama. Like this is your flashback episode.
@@ -419,7 +419,7 @@ I'm also cognizant of that with my kids. Right, and it's like you, it's very tri
 And it's as an adult, you don't see it that way. Like the value that the maker has in what they're making, even if it's something as simple as cardboard, it. You can't get that
 
 [00:15:10] Adam:  
-right.
+Right.
 
 [00:15:10] Norm:  
 You can't understand that
@@ -488,13 +488,13 @@ So sorry. Oh no, it's okay. So the price gun was a thing that took a little. It 
 Oh, right, yeah, this is pre barcode
 
 [00:16:31] Will:  
-right would put that on, set it to a price. He'd dial it on the side
+Right would put that on, set it to a price. He'd dial it on the side
 
 [00:16:35] Adam:  
-two ninety seven,
+Two ninety seven,
 
 [00:16:36] Will:  
-and then he'd look at all the frosted flakes on the shelf and he'd just go, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom. Yeah, and tag them all.
+And then he'd look at all the frosted flakes on the shelf and he'd just go, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom. Yeah, and tag them all.
 
 [00:16:41] Unknown speaker:  
 Tick, tick, tick, tick, tick, tick, tick, tick.
@@ -512,13 +512,13 @@ Was that a problem?
 Like, I assume that I assume that's why they put the labels on
 
 [00:17:01] Norm:  
-like fake pricing.
+Like fake pricing.
 
 [00:17:02] Will:  
 Oh, yeah, yeah. This is the same way. I was going to say
 
 [00:17:03] Adam:  
-actually taking the price from one thing and putting it on another. That that was what was shoplifting.
+Actually taking the price from one thing and putting it on another. That that was what was shoplifting.
 
 [00:17:07] Will:  
 Yeah,
@@ -629,7 +629,7 @@ They should, and they should just know that it's gross when young kids curse.
 Yes,
 
 [00:19:24] Adam:  
-it's gross for adults to watch.
+It's gross for adults to watch.
 
 [00:19:25] Will:  
 There is a time and place for everything.
@@ -665,7 +665,7 @@ They have more than that.
 No, two
 
 [00:19:49] Adam:  
-really two per season. They chose them carefully. They do. They're nicely done. Well, yeah, they're nicely interlaced. Yes, huh? There was a wonderful list on Cracked a few months ago of the you know how R rated
+Really two per season. They chose them carefully. They do. They're nicely done. Well, yeah, they're nicely interlaced. Yes, huh? There was a wonderful list on Cracked a few months ago of the you know how R rated
 
 [00:20:01] Will:  
 sorry
@@ -740,7 +740,7 @@ Well, there you go.
 Yeah,
 
 [00:23:15] Will:  
-that's
+That's
 
 [00:23:17] Norm:  
 lovely.
@@ -782,7 +782,7 @@ I feel like I should have been lying on a couch the whole time.
 We, this, yeah,
 
 [00:24:32] Adam:  
-that was good.
+That was good.
 
 [00:24:32] Will:  
 If you don't enjoy this, that's it. This is what we got.
@@ -797,7 +797,7 @@ We'll see you guys next week.
 See you next week
 
 [00:24:40] Will:  
-with another edition of Still Untitled. Bye.
+With another edition of Still Untitled. Bye.
 
 [00:24:43] Adam:  
 Bye.

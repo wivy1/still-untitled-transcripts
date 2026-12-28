@@ -59,7 +59,7 @@ Transporter buffer.
 Yeah,
 
 [00:00:41] Norm:  
-in a cycling transporter buffer.
+In a cycling transporter buffer.
 
 [00:00:43] Will:  
 That was also the Dyson Sphere episode, wasn't it?
@@ -74,7 +74,7 @@ Oh, Dyson Sphere is such a dumb idea.
 What is the Dyson Sphere? I can't remember. I remember the Scotty episode, but I don't remember this. So
 
 [00:00:51] Norm:  
-the episode called Relics.
+The episode called Relics.
 
 [00:00:52] Will:  
 Yeah, the Dyson Sphere is the idea that you'll take all of the mass in the solar system, and instead of wasting it in planets, you build a sphere. A sphere of loosely connected tiles around one orbit. That all orbits at the same speed and it collects all of the energy from the sun.
@@ -95,10 +95,10 @@ Mm-hmm.
 And if you were to get a tiny fraction of that
 
 [00:01:18] Adam:  
-of its energy,
+Of its energy,
 
 [00:01:19] Norm:  
-of its energy, if you were to cover a solid sphere around that, you'd get all of it.
+Of its energy, if you were to cover a solid sphere around that, you'd get all of it.
 
 [00:01:23] Will:  
 And also, you'd have essentially infinitely more surface volume, livable surface volume.
@@ -116,7 +116,7 @@ Right. Right.
 Unless we made like a aluminum foil thick layer, basically. The other problem is that clearly no one's ever done this because we don't see stars just turn off. So in theory, if we are in an infinite universe, we can look at hundreds and hundreds of thousands of stars. If people were building Dyson spheres out there, and there's any kind of like, and there's other people at the same civilization level or close,
 
 [00:01:53] Adam:  
-right?
+Right?
 
 [00:01:53] Will:  
 There would be stars that would just turn off all the time.
@@ -128,7 +128,7 @@ And that only presupposes that during the very tiny period of like 150 or 300 ye
 Well, it's a massive.
 
 [00:01:55] Adam:  
-is Unlikely.
+Is Unlikely.
 
 [00:02:11] Will:  
 No, it's an exponential process because you build the machines that build the first piece, and then those machines build the next pieces, and you build two machines. I don't know. It's a terrible idea.
@@ -143,7 +143,7 @@ So anyway, Scotty was in the Dyson sphere.
 And they've got James Doohan, right? Yeah,
 
 [00:02:22] Norm:  
-they did before he passed. And the other major transporter episode was where Riker was involved in a transport accident, and he had split into two people.
+They did before he passed. And the other major transporter episode was where Riker was involved in a transport accident, and he had split into two people.
 
 [00:02:31] Will:  
 He double double Riker,
@@ -254,7 +254,7 @@ Probably not.
 Speaking of,
 
 [00:04:25] Adam:  
-yes,
+Yes,
 
 [00:04:25] Will:  
 I think we should talk about speech writing.
@@ -266,7 +266,7 @@ Okay.
 Oh, ah,
 
 [00:04:25] Will:  
-it's a perfect, perfect transition there.
+It's a perfect, perfect transition there.
 
 [00:04:25] Adam:  
 Nice, nice, well done.
@@ -293,10 +293,10 @@ Yes.
 And then afterwards, we sat down and talked about like what the process is for speech writing, and when you are talking to a large crowd of people, because you know it's one of the more like if you look at the list of the most common fears, it's like fear of heights,
 
 [00:04:52] Adam:  
-yeah,
+Yeah,
 
 [00:04:52] Will:  
-and then fear of public speaking are usually tied for one and two.
+And then fear of public speaking are usually tied for one and two.
 
 [00:04:55] Adam:  
 Yeah, and I don't suffer from a fear of public speaking.
@@ -347,7 +347,7 @@ Wow, show reels are the best.
 Yeah,
 
 [00:07:19] Norm:  
-and effects houses.
+And effects houses.
 
 [00:07:22] Adam:  
 Oh, right. So I wasn't nervous doing that.
@@ -374,7 +374,7 @@ I'm just run out of questions.
 Yeah,
 
 [00:07:52] Adam:  
-totally terrified of that.
+Totally terrified of that.
 
 [00:07:53] Will:  
 Because the thing is, no matter how well you prepare for that kind of interview, Norm knows because you just did it.
@@ -383,7 +383,7 @@ Because the thing is, no matter how well you prepare for that kind of interview,
 I know,
 
 [00:07:58] Will:  
-right?
+Right?
 
 [00:07:58] Norm:  
 We'll talk.
@@ -407,7 +407,7 @@ And I am looking at you the whole time. So the video of the interview and your k
 Yeah,
 
 [00:08:26] Norm:  
-they don't exist.
+They don't exist.
 
 [00:08:27] Will:  
 I mean, and that's the thing. You guys had what felt like a very personal. I mean, kind of situation where somebody sits and reads questions from Twitter to the other person.
@@ -419,7 +419,7 @@ I am really glad that some of the stuff we covered on in that Q and A stuff we h
 Right, and I had a good sense of the stuff you had questions you'd answer before, but also trying to bring it to a new audience. But you are right. I after what felt like the longest time, I looked at the timer because there was a clock running down,
 
 [00:08:55] Adam:  
-and you still had like 10, 15 minutes left.
+And you still had like 10, 15 minutes left.
 
 [00:08:57] Norm:  
 30 minutes. You can. You five minutes had gone by.
@@ -440,7 +440,7 @@ Yeah, so I came to that. Okay, I’m going to ask like five questions that I’m
 Yeah,
 
 [00:09:14] Norm:  
-and then, but you're right when you're interviewing someone, your brain power is split.
+And then, but you're right when you're interviewing someone, your brain power is split.
 
 [00:09:18] Adam:  
 Like you're trying to listen, but you're trying to think of what the next question is, and then you're trying to segue. Oh, is this a segue to one of the questions I have prepared? And then half really so much brain power gets used up with this. Oh, that's a great comment. I can use that to segue the thing.
@@ -455,25 +455,25 @@ I will remember that. I'll remember that. Wait, what did you just say? Oh my god
 Or then they keep going, and you lose that opportunity to segue. And
 
 [00:09:40] Adam:  
-totally, totally.
+Totally, totally.
 
 [00:09:42] Will:  
 So it's just I'm going to stop after this, but it's why when you see a talk show and it's a live talk show, and you have you know that they have the earpiece and producers in their ear, I a lot of respect for those people because it's a hard job, but they also have the power of multiple minds behind them, and somebody who has the ability to write stuff down,
 
 [00:10:01] Adam:  
-right?
+Right?
 
 [00:10:02] Will:  
 Which
 
 [00:10:02] Adam:  
-and give follow ups. Yeah,
+And give follow ups. Yeah,
 
 [00:10:03] Will:  
-exactly. Um,
+Exactly. Um,
 
 [00:10:05] Adam:  
-but as far as South by so. That is also. I have given talks that I consider unsuccessful and talks that I consider really.
+But as far as South by so. That is also. I have given talks that I consider unsuccessful and talks that I consider really.
 
 [00:10:13] Will:  
 What's the marker?
@@ -539,16 +539,16 @@ And I did a ton of that on this last tour with the Behind the Myths tour. I had 
 Yeah.
 
 [00:13:08] Adam:  
-a little more robust because I think
+A little more robust because I think
 
 [00:13:54] Will:  
-it's a good topic.
+It's a good topic.
 
 [00:13:55] Adam:  
 I'm Very pleased with the topic. Yeah. I’m very pleased with the message. There's so much material I developed that I didn't put in there. So many pieces of ideas that didn't need to make it in, but now I see there are places where some other stuff could go, some development. You know. More of a deep talking about like what it's like to stand in front of a public and stuff like that.
 
 [00:14:16] Norm:  
-we talk about like performance before and in comedy but it's amazing what the disconnect there is between what resonates universally across audiences nationwide when you go on tour and how unfamiliar you are with that and where that can come from, you don't realize that that is the thing that resonates.
+We talk about like performance before and in comedy but it's amazing what the disconnect there is between what resonates universally across audiences nationwide when you go on tour and how unfamiliar you are with that and where that can come from, you don't realize that that is the thing that resonates.
 
 [00:14:16] Adam:  
 Well, we also don't know what's going to resonate I mean I'm so I'm I've been amazed reading all the tweets since South by of sound bites of things I said either during the talk or during the interview with you or in the blogging room or in interviews after the things that stuck are not things I expected like I'm there on stage with you and we're talking about feeling like a fraud and I said getting notoriety for what you do only increases your feeling like a fraud and I got no response from the audience right I could see I'm like not getting a response and I thought okay let me develop this a second oh only you know how truly lazy you are and that got the response I was looking for and I was like. This is great. I love talking about this in public because everybody who gets notoriety for what they do feels it.
@@ -557,7 +557,7 @@ Well, we also don't know what's going to resonate I mean I'm so I'm I've been am
 Yeah,
 
 [00:14:16] Adam:  
-it is a universal human emotion, and it's almost never ever talked about.
+It is a universal human emotion, and it's almost never ever talked about.
 
 [00:15:22] Will:  
 Well, the thing I told one of my business managers years ago, the guy who ran the business side of something I was doing at the time, was that everybody who creates stuff is maybe not cripplingly insecure, but insecure about what they do. And because he would come in and treat people not intentionally poorly, but as if he was working in a like sales room or something like that. It's like, dude, you can't do this. You are going to break these people. They'll be crippled and unable to continue working for the most part if you come in and swing swing the way you were swinging. So, but that knowing the room is important. That South by crowd is a crowd of people who make stuff. Yeah. And they're going and XO is the same way.
@@ -599,13 +599,13 @@ So Adam, also, I know one thing I noticed: you don't have stage voice.
 Oh, I mean, I don't modulate my voice between being on stage and being off stage. Yeah,
 
 [00:17:05] Norm:  
-it's just Adam voice.
+It's just Adam voice.
 
 [00:17:06] Adam:  
 Yeah,
 
 [00:17:07] Will:  
-yeah, Adam radio, Adam podcast voice, Adam stage voice, Adam sitting in the shop voice are all the same,
+Yeah, Adam radio, Adam podcast voice, Adam stage voice, Adam sitting in the shop voice are all the same,
 
 [00:17:11] Norm:  
 All the same, which is great.
@@ -662,10 +662,10 @@ Yeah, and it's a really powerful thing, and it's neat to see it done when it wor
 I haven't actively been exploring other people's doing of that. But I particularly like that's sort of how I think, and I think I just want to support this with these ideas and these pieces. And
 
 [00:19:34] Will:  
-but it's also really personal because what it's you saying, hey, this is what's in my head when I'm saying this, as opposed to me filling in that that information with your words,
+But it's also really personal because what it's you saying, hey, this is what's in my head when I'm saying this, as opposed to me filling in that that information with your words,
 
 [00:19:44] Adam:  
-right?
+Right?
 
 [00:19:44] Will:  
 So it gives us a glimpse into what you're thinking at that time.
@@ -680,7 +680,7 @@ Yeah.
 And I love that form. I really like also the where the words come and join, so you get these picture jumps for a long periods of time, and then the text shows up, and it's matching what I'm saying, and gives you know. It gives us a sort of follow the bouncing ball sort of effect,
 
 [00:21:08] Will:  
-but it's all about content. I mean, the important thing to note is this isn't PowerPoint tricks. This is all about content, right?
+But it's all about content. I mean, the important thing to note is this isn't PowerPoint tricks. This is all about content, right?
 
 [00:21:08] Adam:  
 Yeah. Oh, yeah.
@@ -719,7 +719,7 @@ They take a gigawatt of power.
 One one point one gigawatts. Hey,
 
 [00:21:21] Adam:  
-sorry.
+Sorry.
 
 [00:21:21] Unknown speaker:  
 I’m -
@@ -737,7 +737,7 @@ Yes, that's a, got a long history.
 Yes, and even though it wasn't the same person, you know, it was a great famous speech, but it's evoking those images a shared sense of imagery.
 
 [00:21:58] Will:  
-or animating them even sometimes.
+Or animating them even sometimes.
 
 [00:21:59] Norm:  
 It becomes collaboration.
@@ -752,10 +752,10 @@ Well, you also, when you're working on the show, you have a very limited amount 
 Yes,
 
 [00:22:38] Will:  
-so you guys want to pack as much stuff in,
+So you guys want to pack as much stuff in,
 
 [00:22:38] Adam:  
-yeah. Required by TV, yeah. Uh, yeah. And on stage, I've been watching tapes of myself on stage, and I realized you can slow down, you can chill out, you don't have to move around so much.
+Yeah. Required by TV, yeah. Uh, yeah. And on stage, I've been watching tapes of myself on stage, and I realized you can slow down, you can chill out, you don't have to move around so much.
 
 [00:22:50] Will:  
 But that might that that that might not be the Adam Savage that people have come to expect.
@@ -776,10 +776,10 @@ Um, well, or you could blow by a joke, or whatever. You don't if you don't give 
 And it's a
 
 [00:23:45] Will:  
-yeah,
+Yeah,
 
 [00:23:45] Adam:  
-it's a brilliant technique. I found in this last tour of Behind the Myths some amazing places where I could slow way down, and the response was twice as much because I was I'm doing something I do every night. I have to remind myself that. It's still thrilling. It's still scary for the audience, and I can let them revel in that fear and that excitement, and draw that moment out and make something out of it instead of just going right past it.
+It's a brilliant technique. I found in this last tour of Behind the Myths some amazing places where I could slow way down, and the response was twice as much because I was I'm doing something I do every night. I have to remind myself that. It's still thrilling. It's still scary for the audience, and I can let them revel in that fear and that excitement, and draw that moment out and make something out of it instead of just going right past it.
 
 [00:24:15] Will:  
 So when you guys wrap up for another season of Behind the Myths, what's the so? This is probably what the third tour, really, kind of three and a half.
@@ -833,7 +833,7 @@ So I want to say something about public speaking that happened to me early on wa
 Yeah,
 
 [00:26:31] Adam:  
-you got more time than you think. And it takes you know that
+You got more time than you think. And it takes you know that
 
 [00:26:34] Norm:  
 time distortions. It's that and also, oh, only five minutes.
@@ -851,7 +851,7 @@ I had built it. No, so it often depends upon how comfortable and familiar I am w
 So you did that, so you know how long you were going to run and kind of find the beats on the slides?
 
 [00:27:36] Adam:  
-yeah, and I just started. I started working through stuff, and it's mostly like polishing off the rough spots. So I am going, going, going, going, going, going, going. That transition felt weird. Okay, let me see what's wrong with that. And I go and I find pictures, or I'll find a rhythm or a cadence or a link that works, and then I okay, start from a little bit back from that. Go go go go go go go until the next one doesn't quite work. And then I go through it again. I start at the beginning and I do the same thing again. And I take little breaks, take five minutes, 10 minutes to you know watch some TV and take a bath, and then come jump back into it. And each time, I'm finding new stuff. Just like editing writing.
+Yeah, and I just started. I started working through stuff, and it's mostly like polishing off the rough spots. So I am going, going, going, going, going, going, going. That transition felt weird. Okay, let me see what's wrong with that. And I go and I find pictures, or I'll find a rhythm or a cadence or a link that works, and then I okay, start from a little bit back from that. Go go go go go go go until the next one doesn't quite work. And then I go through it again. I start at the beginning and I do the same thing again. And I take little breaks, take five minutes, 10 minutes to you know watch some TV and take a bath, and then come jump back into it. And each time, I'm finding new stuff. Just like editing writing.
 
 [00:28:08] Will:  
 Yeah.
@@ -932,7 +932,7 @@ we did shoot premium video.
 Yes, Thanks, Norm.
 
 [00:28:50] Norm:  
-at South by Southwest an interview right after your immediate response, right after the keynote.
+At South by Southwest an interview right after your immediate response, right after the keynote.
 
 [00:28:50] Adam:  
 It was

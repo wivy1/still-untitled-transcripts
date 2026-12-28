@@ -14,7 +14,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:07] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:08] Will:  
 Hey, so just as a minor bit of housekeeping, we did an episode, I think last week, about hearing loss,
@@ -92,7 +92,7 @@ The automatic captioning,
 captioning,
 
 [00:02:04] Will:  
-in theory, yes,
+In theory, yes,
 
 [00:02:04] Adam:  
 That's the promise, yeah.
@@ -119,7 +119,7 @@ Or at least it used to be.
 It's like stenographers
 
 [00:02:21] Norm:  
-for news. I think now, and this is how I would do it. It's got to be a combination where the person's filtering out words.
+For news. I think now, and this is how I would do it. It's got to be a combination where the person's filtering out words.
 
 [00:02:28] Adam:  
 No, actually, I think it is very specifically, having watched a bunch of them, because I kind of get off on that stuff.
@@ -128,22 +128,22 @@ No, actually, I think it is very specifically, having watched a bunch of them, b
 Yeah,
 
 [00:02:28] Adam:  
-is that it is what do you call it? Stenographer type of thing. A court stenographer isn't typing. They're actually
+Is that it is what do you call it? Stenographer type of thing. A court stenographer isn't typing. They're actually
 
 [00:02:28] Will:  
 It's chording.
 
 [00:02:42] Adam:  
-doing a shorthand that uses the word sounds.
+Doing a shorthand that uses the word sounds.
 
 [00:02:46] Will:  
 Right,
 
 [00:02:46] Adam:  
-and I have seen the mistakes that I have seen the syntactical mistakes on the television closed captioning live television is specifically oh you. I have a homonym there,
+And I have seen the mistakes that I have seen the syntactical mistakes on the television closed captioning live television is specifically oh you. I have a homonym there,
 
 [00:02:59] Will:  
-right?
+Right?
 
 [00:03:00] Adam:  
 Because the computer, so the computer is automatically translating what the stenographer is typing.
@@ -152,7 +152,7 @@ Because the computer, so the computer is automatically translating what the sten
 Oh, it's picking the words based on the sounds,
 
 [00:03:04] Adam:  
-right?
+Right?
 
 [00:03:04] Will:  
 So "your, your, your" and "there, there, there" all get mixed up.
@@ -176,7 +176,7 @@ That's the kind of job that I love learning about because like anything else, th
 Right,
 
 [00:03:16] Will:  
-but I wonder where that like where do you send the best live captioner? Like, what is their job? Where do they work?
+But I wonder where that like where do you send the best live captioner? Like, what is their job? Where do they work?
 
 [00:03:45] Adam:  
 Where are they?
@@ -185,7 +185,7 @@ Where are they?
 Yeah,
 
 [00:03:46] Adam:  
-that's a good question.
+That's a good question.
 
 [00:03:46] Norm:  
 Auctioneer?
@@ -200,7 +200,7 @@ I was thinking about garbage men this morning because we were talking about whet
 No,
 
 [00:03:57] Adam:  
-no, right? So
+No, right? So
 
 [00:04:13] Norm:  
 It just stops.
@@ -260,7 +260,7 @@ Is that better?
 Better, better, better, better, better, better, much better,
 
 [00:05:13] Will:  
-much better. I. The thing I want to know is the tropiest of movie tropes: the guy falls off of the ledge. He's hanging on an overhang. It has happened in Return of the Jedi. It happened in the new J. J. Abrams Star Wars. No, how many? How strong someone is in the adrenaline circumstance that they can pull pull them back up? So, like in the new Star Trek, Anton Yelchin pulls up. I can't even remember who it is, but somebody, yeah, two people fall off the ledge, and that little tiny guy hoists up two dudes. I don't think you could do that with one arm.
+Much better. I. The thing I want to know is the tropiest of movie tropes: the guy falls off of the ledge. He's hanging on an overhang. It has happened in Return of the Jedi. It happened in the new J. J. Abrams Star Wars. No, how many? How strong someone is in the adrenaline circumstance that they can pull pull them back up? So, like in the new Star Trek, Anton Yelchin pulls up. I can't even remember who it is, but somebody, yeah, two people fall off the ledge, and that little tiny guy hoists up two dudes. I don't think you could do that with one arm.
 
 [00:05:43] Adam:  
 I don't think you could do it. Actually, you're reminding me. I have something in my bag here. Let's see. Ooh. Where is it? There we go. Norm, look.
@@ -326,22 +326,22 @@ The chevronies.
 They're called chevrons in Trek lore.
 
 [00:06:28] Will:  
-it's the little Trek logo the Enterprise logo on that reminds me when we were at South by last week we went to the Game of Thrones exhibit
+It's the little Trek logo the Enterprise logo on that reminds me when we were at South by last week we went to the Game of Thrones exhibit
 
 [00:06:36] Adam:  
-oh yeah how was that
+Oh yeah how was that
 
 [00:06:36] Will:  
-it was unbelievable
+It was unbelievable
 
 [00:06:38] Norm:  
 There are photos on the website
 
 [00:06:39] Will:  
-there are a ton of photos on the website we went there waited in line went in and you know I was expecting like I've seen the Star Wars prop the original series the original three episodes traveling I saw the Star Trek stuff there for the original series in the TNG and we've talked about it a lot on the cave videos especially but a lot of times the props look kind of shabby in person
+There are a ton of photos on the website we went there waited in line went in and you know I was expecting like I've seen the Star Wars prop the original series the original three episodes traveling I saw the Star Trek stuff there for the original series in the TNG and we've talked about it a lot on the cave videos especially but a lot of times the props look kind of shabby in person
 
 [00:06:39] Adam:  
-yeah yeah.
+Yeah yeah.
 
 [00:06:39] Will:  
 And these do not look shabby in the slightest.
@@ -353,7 +353,7 @@ It’s like Lord of the Rings type props.
 It is
 
 [00:07:06] Adam:  
-really high quality.
+Really high quality.
 
 [00:07:07] Will:  
 Unbelievable.
@@ -572,13 +572,13 @@ right? And so again, just like Comic Con used to be, and Sundance and Telluride 
 because there's audience there,
 
 [00:11:25] Adam:  
-right?
+Right?
 
 [00:11:25] Norm:  
 And
 
 [00:11:27] Adam:  
-and it’s an important audience, and it's important early adopters.
+And it’s an important audience, and it's important early adopters.
 
 [00:11:29] Norm:  
 And they spent decades building up a reputation and a sense of, and it's a lot of parallels to like San Francisco and the housing crisis we have going on, and people saying people, everyone's moving into San Francisco, but no one's giving back, and they're just taking advantage of the, you know, the culture that's been here for a while.
@@ -620,7 +620,7 @@ So I mean, it's just a real weird situation. It's a weird place to live.
 Culturally, I think it makes a lot of sense if you are going to move into a place that's. Has existing culture, whether it's a city or an event like South by, if you can contribute and bring a little to it, and or at least have that mindset,
 
 [00:12:53] Will:  
-yeah.
+Yeah.
 
 [00:12:53] Norm:  
 As opposed to just consume, then that benefits.
@@ -647,7 +647,7 @@ Yes.
 But
 
 [00:13:36] Norm:  
-so you were at South by for basically a day.
+So you were at South by for basically a day.
 
 [00:13:39] Adam:  
 Yeah, like 30 hours.
@@ -671,7 +671,7 @@ And the Driskill is on
 6th Street,
 
 [00:14:10] Adam:  
-yeah. And I was right there. Like I walked out onto my balcony at four p.m. and all the pedicab drivers were like, " Hey, Adam!" and lifting their shirts.
+Yeah. And I was right there. Like I walked out onto my balcony at four p.m. and all the pedicab drivers were like, " Hey, Adam!" and lifting their shirts.
 
 [00:14:19] Will:  
 That's awesome.
@@ -779,7 +779,7 @@ Yeah, so I added lots of sweeteners.
 Okay,
 
 [00:17:24] Adam:  
-that's great. Like that, and it was great. We raised, I think, we raised more money than we'd ever raised before.
+That's great. Like that, and it was great. We raised, I think, we raised more money than we'd ever raised before.
 
 [00:17:30] Will:  
 That's fantastic.
@@ -800,7 +800,7 @@ Wow.
 Yeah,
 
 [00:17:35] Will:  
-like sequins and stuff.
+Like sequins and stuff.
 
 [00:17:36] Adam:  
 Yeah, I bought a sequin coat.
@@ -821,10 +821,10 @@ It was an Amazon thing, so I was like, " Great, $40, I'll buy it."
 Done,
 
 [00:17:56] Adam:  
-and I'll figure it's going to come and it's going to look like a David Byrne sort of like. Wait, it was cut. Beautifully,
+And I'll figure it's going to come and it's going to look like a David Byrne sort of like. Wait, it was cut. Beautifully,
 
 [00:18:01] Will:  
-really,
+Really,
 
 [00:18:02] Adam:  
 Actually, really well cut suit. Who knew? It's just exactly for my form. Got two buttons. Really nice.
@@ -833,7 +833,7 @@ Actually, really well cut suit. Who knew? It's just exactly for my form. Got two
 Maybe you're the epitome of the modern man. Or
 
 [00:18:12] Adam:  
-or I'm the exact same as the designer of the coat.
+Or I'm the exact same as the designer of the coat.
 
 [00:18:14] Will:  
 Right, that's possible. Possible. Well, I guess that'll do it for us today.
@@ -899,7 +899,7 @@ So the Red Vic, I used to go to the Red Vic in the Haight when I lived in the Ha
 Yeah,
 
 [00:19:46] Will:  
-yeah, couches, but kind of like you didn't want to shine a black light in that place.
+Yeah, couches, but kind of like you didn't want to shine a black light in that place.
 
 [00:19:54] Adam:  
 No.
@@ -1007,7 +1007,7 @@ Sense memory. The movie Space Station '76.
 Yes,
 
 [00:21:17] Norm:  
-with all pretty good actors. Total low budget indie film about a life on a space station, as if it was a space station envisioned in the 1976 in the '70s.
+With all pretty good actors. Total low budget indie film about a life on a space station, as if it was a space station envisioned in the 1976 in the '70s.
 
 [00:21:30] Will:  
 So like, is it like a toroid?
@@ -1016,10 +1016,10 @@ So like, is it like a toroid?
 So like, but lifestyle wise,
 
 [00:21:32] Will:  
-okay,
+Okay,
 
 [00:21:32] Norm:  
-like Anchorman in space.
+Like Anchorman in space.
 
 [00:21:37] Will:  
 Comedy, scotch, scotch, scotch, scotch, scotch.
@@ -1058,16 +1058,16 @@ Yeah,
 Frazetta. Yes, and the movie posters and the book covers. And Drew Struzan,
 
 [00:22:21] Adam:  
-yes, who's one of the great, one of the most. Yeah, Guillermo actually owns a couple of original Struzan
+Yes, who's one of the great, one of the most. Yeah, Guillermo actually owns a couple of original Struzan
 
 [00:22:27] Will:  
-really
+Really
 
 [00:22:28] Adam:  
 illustrations. Yeah, because he did Hellboy. He did,
 
 [00:22:30] Norm:  
-and he did the Hellboy that was never released because the studio didn't want a Struzan that Struzan Hellboy to be the Hellboy poster. So it's like a DVD cover or like a limited edition, limited release thing.
+And he did the Hellboy that was never released because the studio didn't want a Struzan that Struzan Hellboy to be the Hellboy poster. So it's like a DVD cover or like a limited edition, limited release thing.
 
 [00:22:41] Will:  
 It's really good that that stuff survived because a lot of stuff from that period of time, the original artwork just was lost, right?
@@ -1094,7 +1094,7 @@ Why are people such bastards?
 It's a really good question. Like, just like there's no reason to be a bastard,
 
 [00:23:18] Adam:  
-right? Like, let's work together. And meanwhile, I'll screw you for 20 years.
+Right? Like, let's work together. And meanwhile, I'll screw you for 20 years.
 
 [00:23:18] Will:  
 Yeah.
@@ -1118,7 +1118,7 @@ He's the painter who paints the movie posters that you know from all the
 For example, classic Star Wars Raiders. There's a famous the first Raiders poster you saw,
 
 [00:23:40] Will:  
-like the one that looks like a watercolor almost or chalk or whatever.
+Like the one that looks like a watercolor almost or chalk or whatever.
 
 [00:23:43] Adam:  
 Harrison Ford's turning, and he's - look, I mean, it's just his his pictures are almost weirdly.
@@ -1172,7 +1172,7 @@ No.
 Speaking of art, there is this beautiful coffee table book out called " Cabinet of Curiosities," which is Guillermo's. Guillermo's,
 
 [00:24:38] Will:  
-it's his book.
+It's his book.
 
 [00:24:39] Adam:  
 Yes.

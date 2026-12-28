@@ -14,7 +14,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:08] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:09] Adam:  
 I have three sizes of Samaritans in front of me.
@@ -32,7 +32,7 @@ That's a it's. I mean, how big are Ron Perlman's hands?
 Ron Perlman. Well,
 
 [00:00:26] Will:  
-does he wear prosthetic hands in those movies?
+Does he wear prosthetic hands in those movies?
 
 [00:00:28] Adam:  
 No, he doesn't wear prosthetic hands. His hands just have makeup on. He has a prosthetic arm piece.
@@ -59,7 +59,7 @@ Yeah, and like many actors, he's got a giant head.
 Right,
 
 [00:00:46] Adam:  
-right. I mean, he's he fills a lot of space.
+Right. I mean, he's he fills a lot of space.
 
 [00:00:53] Norm:  
 What Entourage says, you need the big head.
@@ -71,10 +71,10 @@ Yes,
 All right, Vince had the head,
 
 [00:00:57] Adam:  
-but
+But
 
 [00:00:57] Will:  
-it's film actors have big heads and TV actors have small heads, right?
+It's film actors have big heads and TV actors have small heads, right?
 
 [00:01:01] Adam:  
 I don't know.
@@ -176,10 +176,10 @@ Okay.
 And it was crazy
 
 [00:02:41] Will:  
-where we did the omelet video
+Where we did the omelet video
 
 [00:02:42] Adam:  
-where we did the omelet video. We had eight people cooking.
+Where we did the omelet video. We had eight people cooking.
 
 [00:02:44] Will:  
 Wow.
@@ -203,7 +203,7 @@ Yes, so this year we did it at the school.
 Okay,
 
 [00:02:59] Adam:  
-and I was not one of the chefs this year. I was one of the sous chefs, and it was really so much fun. The chefs are all teachers at the school. The sous chefs positions were auctioned off, and then taster positions were auctioned off, so people could sit there and score the meals. And at the end of four different rounds, the scores were in the eight hundreds, and the difference between the four teams was only like 1 or 2%.
+And I was not one of the chefs this year. I was one of the sous chefs, and it was really so much fun. The chefs are all teachers at the school. The sous chefs positions were auctioned off, and then taster positions were auctioned off, so people could sit there and score the meals. And at the end of four different rounds, the scores were in the eight hundreds, and the difference between the four teams was only like 1 or 2%.
 
 [00:03:25] Will:  
 Wow,
@@ -227,7 +227,7 @@ This is it's for a school, so the trick is to have the goal is to have fun, and 
 And you use heated plates?
 
 [00:03:45] Adam:  
-no, no paper plates.
+No, no paper plates.
 
 [00:03:47] Will:  
 Okay, paper plates.
@@ -239,10 +239,10 @@ On Top Chef, temperature is the judges are told to ignore temperature because th
 Right,
 
 [00:03:48] Adam:  
-with all the camera coverage and everything. Yeah,
+With all the camera coverage and everything. Yeah,
 
 [00:03:57] Will:  
-that's brutal. Like that. That is such a key aspect of the eating.
+That's brutal. Like that. That is such a key aspect of the eating.
 
 [00:04:03] Norm:  
 But what was the joke?
@@ -413,7 +413,7 @@ That's something for the folks at home.
 Yes, let me Google that for you. So,
 
 [00:06:44] Will:  
-we were going to talk about
+We were going to talk about
 
 [00:06:44] Adam:  
 cameras.
@@ -452,7 +452,7 @@ Oh yeah,
 We have two of those,
 
 [00:07:07] Adam:  
-and I bought the second one too.
+And I bought the second one too.
 
 [00:07:07] Norm:  
 I have those.
@@ -476,7 +476,7 @@ No, you can't really do anything with the video because it's really shitty.
 Yes,
 
 [00:07:17] Adam:  
-that's a problem.
+That's a problem.
 
 [00:07:18] Will:  
 They’re good for terrorizing the dog, though.
@@ -527,7 +527,7 @@ Did he buy something off the shelf, or did he put it together himself?
 He put it together himself from multiple components. So he bought the gimbal rig for the camera, which is a stabilizing gimbal rig. Which,
 
 [00:09:05] Norm:  
-yes.
+Yes.
 
 [00:09:05] Adam:  
 So this is all by way of talking about the
@@ -554,13 +554,13 @@ Well, because you know that speaking of the gimbal mounts, this is something tha
 $200 for a two-axis gimbal,
 
 [00:10:12] Adam:  
-for a two-axis gimbal, and it's like $300 for a three-axis gimbal. But they make these all the way up to professional rigs. There is a thing called a Movi M O V I. Yeah, V I.
+For a two-axis gimbal, and it's like $300 for a three-axis gimbal. But they make these all the way up to professional rigs. There is a thing called a Movi M O V I. Yeah, V I.
 
 [00:10:22] Will:  
 We saw it at NAB
 
 [00:10:23] Adam:  
-two years
+Two years
 
 [00:10:24] Will:  
 ago.
@@ -584,10 +584,10 @@ And then some doodle posted thing on Instructables.
 Well, yeah, and you can literally, basically, it almost eliminates the need for a Steadicam because with this thing, you can run down the street, up and down, and the up and down is the only thing that will yeah. You'll see everything else will remain perfectly stable on a very very. Tight vibrational rig. Metric. I mean, when Duncan loads up his octocopter, you can't see any camera shake at all,
 
 [00:10:59] Norm:  
-right? And that's talking about three axis stabilization, translation movement, vertical movement is still there. It's only a matter of time when you get that stabilized,
+Right? And that's talking about three axis stabilization, translation movement, vertical movement is still there. It's only a matter of time when you get that stabilized,
 
 [00:10:59] Adam:  
-yeah.
+Yeah.
 
 [00:10:59] Norm:  
 And so it's going to be steady even if you're walking down a very slight slight incline. It'll be on that one plane. So when we were testing this Phantom, which is the consumer line, it's a $1,300 quadrotor, and it has a 1080p camera that's equivalent of a GoPro 2. We were wondering, you know, what you use and what when you evaluate production cameras for MythBusters, what's important and for the camera person to consider.
@@ -599,13 +599,13 @@ Well, so on MythBusters, because MythBusters is broadcast in HD, we have a contr
 So that means 1080p and the same bit rate
 
 [00:11:42] Adam:  
-yes, but it means that everything we use falls into that category except for the GoPros.
+Yes, but it means that everything we use falls into that category except for the GoPros.
 
 [00:11:42] Will:  
 Okay,
 
 [00:11:42] Adam:  
-the GoPros are 1080p, but they're not quite broadcast quality. So you have to. We have to limit in the edit sometimes the number of GoPro shots we have.
+The GoPros are 1080p, but they're not quite broadcast quality. So you have to. We have to limit in the edit sometimes the number of GoPro shots we have.
 
 [00:11:59] Will:  
 And I assume you guys probably have an exception. Like you probably have an unusual contract because I bet most people aren't allowed to use GoPros. It's just because of the stuff that you do.
@@ -632,10 +632,10 @@ Yeah.
 Well, so what we've done this season that we started filming in January, is we've replaced most of the GoPros with Blackmagics,
 
 [00:12:42] Norm:  
-the pocket Cinema Cam,
+The pocket Cinema Cam,
 
 [00:12:43] Adam:  
-the pocket Cinema Cam. We have three or four of them in some really bulletproof housings that are just covered everywhere with. 1/4-20 and 3/8-16 tapped holes. They're fantastic cameras from broadcast quality standpoint. They're not great in low light, and their audio is terrible. But they're beautiful. Plus they take our they take all of our different lenses. Yes, right. So we have a lens package that all works with those guys.
+The pocket Cinema Cam. We have three or four of them in some really bulletproof housings that are just covered everywhere with. 1/4-20 and 3/8-16 tapped holes. They're fantastic cameras from broadcast quality standpoint. They're not great in low light, and their audio is terrible. But they're beautiful. Plus they take our they take all of our different lenses. Yes, right. So we have a lens package that all works with those guys.
 
 [00:13:09] Norm:  
 Yeah, they're a micro four thirds camera mount. Blackmagic had a Cinema Cam from two years ago, and this is the pocket version, $1,000, and you can shoot in ProRes or RAW, basically.
@@ -653,13 +653,13 @@ Well, the fact is, is that one of the things we're doing this season that you'll
 Yes,
 
 [00:13:24] Adam:  
-the Blackmagic is actually the easiest camera for our editing chain.
+The Blackmagic is actually the easiest camera for our editing chain.
 
 [00:14:06] Will:  
 Yeah, well, because it outputs editor-ready
 
 [00:14:06] Adam:  
-yeah,
+Yeah,
 
 [00:14:06] Will:  
 file formats.
@@ -695,7 +695,7 @@ I’m always yeah. No, I won't tell that joke. It's a great joke.
 So Duncan’s the guy. So, so anyway,
 
 [00:15:05] Adam:  
-so Blackmagics are totally what Duncan flies on the octocopter.
+So Blackmagics are totally what Duncan flies on the octocopter.
 
 [00:15:09] Norm:  
 Okay.
@@ -704,13 +704,13 @@ Okay.
 Oh,
 
 [00:15:10] Adam:  
-he used to have a little plane. We lost that one in Utah in the Monument Valley.
+He used to have a little plane. We lost that one in Utah in the Monument Valley.
 
 [00:15:16] Will:  
 Oh,
 
 [00:15:17] Adam:  
-in the yeah, he was flying it down the river that we were on.
+In the yeah, he was flying it down the river that we were on.
 
 [00:15:21] Will:  
 Yeah.
@@ -719,7 +719,7 @@ Yeah.
 Can you talk us through?
 
 [00:15:22] Will:  
-for the duct tape boat?
+For the duct tape boat?
 
 [00:15:22] Adam:  
 Yeah.
@@ -764,7 +764,7 @@ Right?
 Because I've never seen a cameraman that doesn't just ring the ring around. You know,
 
 [00:16:39] Adam:  
-because zooming isn't something you're interested in doing in doco style.
+Because zooming isn't something you're interested in doing in doco style.
 
 [00:16:42] Will:  
 No, you want it. It is crazy.
@@ -791,7 +791,7 @@ The XL1?
 No, it wasn’t the XL1s at all. It was
 
 [00:17:09] Will:  
-the Sony equivalent of the XL1.
+The Sony equivalent of the XL1.
 
 [00:17:11] Adam:  
 There was a Sony equivalent of the XL1, a three chip Sony, and we had like five of those.
@@ -800,7 +800,7 @@ There was a Sony equivalent of the XL1, a three chip Sony, and we had like five 
 Yeah,
 
 [00:17:11] Adam:  
-and everything was viewed on the little Sony clamshell.
+And everything was viewed on the little Sony clamshell.
 
 [00:17:20] Will:  
 Oh right,
@@ -842,7 +842,7 @@ You go buy them on eBay. They're like they start at $400, and when they were new
 That that stuff has been like yeah. Anyway,
 
 [00:18:14] Adam:  
-so from that, but over the so that was where we shot the pilots on three of those Sony's, and that was just you know moving them around and stuff like that. Then
+So from that, but over the so that was where we shot the pilots on three of those Sony's, and that was just you know moving them around and stuff like that. Then
 
 [00:18:24] Will:  
 Did you have a high speed then or no?
@@ -851,7 +851,7 @@ Did you have a high speed then or no?
 We did have high speed. It was an early, early, early high speed. Took 45 minutes, or literally between 20 and 45 minutes, to save a high speed shot
 
 [00:18:32] Will:  
-for about like 500 frames a second or something.
+For about like 500 frames a second or something.
 
 [00:18:34] Adam:  
 Yeah, it was brutal. Waiting on high speed was like the joke. Waiting on high speed that was the constant refrain.
@@ -872,7 +872,7 @@ And we still use it frequently when we have to record stuff from inside a car wh
 So you guys don't. Oh, and he'll have that just sitting in the back seat on the floor,
 
 [00:19:27] Adam:  
-exactly.
+Exactly.
 
 [00:19:30] Norm:  
 Sync it up.
@@ -941,7 +941,7 @@ Oh, that's cool.
 Yes, yeah, that's why. Anyway,
 
 [00:21:11] Adam:  
-so we got to play with one of the brand new phantoms recently. We shot some shots at 73,000 frames per second.
+So we got to play with one of the brand new phantoms recently. We shot some shots at 73,000 frames per second.
 
 [00:21:17] Will:  
 What?
@@ -965,7 +965,7 @@ Well, we were shooting. We were shooting some guns with the stuff, and we're fil
 Oh, so you wanted bullets coming out of the barrel,
 
 [00:21:49] Adam:  
-and the stuff we saw in it was really heart-stoppingly beautiful.
+And the stuff we saw in it was really heart-stoppingly beautiful.
 
 [00:21:53] Norm:  
 And this is that that frame rate at a broadcast quality resolution.
@@ -1004,7 +1004,7 @@ It’s a postage stamp.
 Yeah,
 
 [00:22:41] Will:  
-it's web video in 1997.
+It's web video in 1997.
 
 [00:22:42] Adam:  
 It is exact, it’s pixel vision.
@@ -1013,7 +1013,7 @@ It is exact, it’s pixel vision.
 Yeah,
 
 [00:22:44] Norm:  
-it's academic purposes.
+It's academic purposes.
 
 [00:22:46] Adam:  
 So the GoPros were that Phantom was a big uptick. The GoPros were, and I think we bought one. And then as soon as we used it and the editors saw it, we bought two more, and then that next season we made a deal with GoPro and we got like 16. And then the Hero Two came out, and Hero Three. I think the Hero Two was the year we got like 16 GoPros, and then the Hero Threes. Again, we use a mix of Hero Twos and Threes. We've broken and destroyed many.
@@ -1025,13 +1025,13 @@ I mean, the neat thing about them,
 They survive so much,
 
 [00:23:14] Will:  
-and they're $300. So
+And they're $300. So
 
 [00:23:14] Adam:  
-right,
+Right,
 
 [00:23:14] Will:  
-like that's a ton of money if you're going snowboarding and that's your only camera.
+Like that's a ton of money if you're going snowboarding and that's your only camera.
 
 [00:23:19] Adam:  
 But it's a lot less than destroying a Sony H C three for six fifteen hundred.
@@ -1079,7 +1079,7 @@ while shooting.
 No, no, no, no. But if your cameraman's hanging out the window and you say, " I want to get go around this scene counterclockwise," he can keep the door pointed at the scene while flying. Complicated maneuvers.
 
 [00:24:32] Will:  
-really hard to do.
+Really hard to do.
 
 [00:24:33] Adam:  
 No, it's mind blowing how good this guy was. I wish I could remember his name. Oh, he's so brilliant. He's got a credit in the second Rocket Car episode of MythBusters. Yeah, we rented helicopters, and I think during Duct Tape Bridge, we had some guys with a actual helicopter, remote control helicopter rig with a camera on it, and they couldn't fly in anything over five mile per hour wind, and that was a pain. In the end, they spent a whole day. And look to their credit, it's hard to start a business. They were trying to; they're doing a freebie for us. Just we're paying their expenses, and after a whole day of shooting, we had one usable shot. Duncan's copter with all that auto stabilization that it does, because that's the big
@@ -1091,16 +1091,16 @@ that's the magic.
 The magic is, is that chips have gotten small enough, computers have gotten small enough, processing power has gotten fast enough, where the copter
 
 [00:25:22] Will:  
-and accelerometers, gyroscopes, GPS,
+And accelerometers, gyroscopes, GPS,
 
 [00:25:24] Adam:  
-yes, can know what it's doing, and the GPS is the Phantom's really remarkable thing because it does. Well, you pushed on the landing gear.
+Yes, can know what it's doing, and the GPS is the Phantom's really remarkable thing because it does. Well, you pushed on the landing gear.
 
 [00:25:33] Norm:  
 You can push. You can pull on it,
 
 [00:25:35] Adam:  
-and it goes back to where you were. But more than that, when it loses.
+And it goes back to where you were. But more than that, when it loses.
 
 [00:25:39] Norm:  
 Reception. If it loses the trans, you can turn off the transmitter when it's 1,000 feet away, and then 800, 700 meters away, and it will come back. Well, so it will hover 20 meters.
@@ -1112,7 +1112,7 @@ It comes back to where it knows you are.
 Yeah,
 
 [00:25:51] Adam:  
-that's freaking cool.
+That's freaking cool.
 
 [00:25:53] Will:  
 The amazing thing about that though is that you know when we posted that video and we posted the article, people immediately came out and said, " Well, you know, the hobbyists, the guys who have been doing this for five years now and have been building their own, like Duncan and I, yeah, we're like, look, this is nothing. This is two years old. You can go out and you can put on a pair of goggles. You can fly 60 kilometers away. You can come back and and get first person video the whole way.
@@ -1148,7 +1148,7 @@ their transmitters they don't use digital transmitters. They use like security c
 900 megahertz,
 
 [00:26:58] Norm:  
-a lot of range. Yeah, and they buy cameras like for like close for security footage, which you can like mount anywhere.
+A lot of range. Yeah, and they buy cameras like for like close for security footage, which you can like mount anywhere.
 
 [00:26:58] Adam:  
 Right.
@@ -1190,16 +1190,16 @@ Not a lot in the cities. A lot of people in Hawaii, for example. There's this gr
 It’s a gray whale like 20 feet away that he couldn't see,
 
 [00:29:32] Norm:  
-and he's in the photo in the kayak, and
+And he's in the photo in the kayak, and
 
 [00:29:34] Adam:  
 Oh my gosh,
 
 [00:29:35] Norm:  
-and the Phantom taking this great photo of a whale,
+And the Phantom taking this great photo of a whale,
 
 [00:29:36] Adam:  
-unbelievable.
+Unbelievable.
 
 [00:29:37] Will:  
 So. Yeah, I mean the interesting.
@@ -1241,7 +1241,7 @@ We'll talk about this after the podcast.
 Yeah,
 
 [00:30:29] Norm:  
-definitely. People have made the jokes.
+Definitely. People have made the jokes.
 
 [00:30:30] Adam:  
 That’s premium content, but the only members are Will and Norm.
@@ -1256,7 +1256,7 @@ We should do an article on Duncan's octocopter.
 I would love to
 
 [00:30:40] Adam:  
-absolutely.
+Absolutely.
 
 [00:30:40] Will:  
 Next time you guys are going to use it, give us a shout, and we'll come out.
@@ -1265,7 +1265,7 @@ Next time you guys are going to use it, give us a shout, and we'll come out.
 I totally will
 
 [00:30:45] Will:  
-if we can. We
+If we can. We
 
 [00:30:47] Adam:  
 He’s even used it indoors.

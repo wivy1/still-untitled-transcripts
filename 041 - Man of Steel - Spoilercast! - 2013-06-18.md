@@ -737,7 +737,7 @@ So yeah, Transformers destroyed Chicago and had these the buildings falling. Yea
 Right.
 
 [00:15:20] Norm:  
-like the Marines inside the buildings as buildings are collapsing. You got a sense of like if you were in a building when it was collapsing, that would be terrifying.
+Like the Marines inside the buildings as buildings are collapsing. You got a sense of like if you were in a building when it was collapsing, that would be terrifying.
 
 [00:15:27] Unknown speaker:  
 It would be the worst.
@@ -806,7 +806,7 @@ Which great finale for that battle.
 Terrific finale.
 
 [00:16:56] Norm:  
-from a character standpoint.
+From a character standpoint.
 
 [00:16:58] Adam:  
 The last couple of scenes felt like tack-ons to me.
@@ -824,7 +824,7 @@ You think they're the, oh, what if we don't get a sequel tack-ons, or you think 
 Were like -
 
 [00:17:16] Adam:  
-they felt like studio notes to me.
+They felt like studio notes to me.
 
 [00:17:18] Will:  
 Oh.
@@ -842,7 +842,7 @@ Or no, hint at Clark, him being Clark Kent, and not just Superman.
 Which is, I mean -
 
 [00:17:29] Will:  
-oh, so he's not Clark Kent in this movie.
+Oh, so he's not Clark Kent in this movie.
 
 [00:17:31] Norm:  
 He's not the reporter. Not until the very end. There's no reporter Clark Kent.
@@ -1013,7 +1013,7 @@ If you're watching a movie and you hear a line, you go, " Hmm, I wish they could
 Yeah, everything they say should be clever,
 
 [00:20:31] Norm:  
-and everything should be like, " Oh, that was." That was really well written, or I got a chill from that
+And everything should be like, " Oh, that was." That was really well written, or I got a chill from that
 
 [00:20:36] Adam:  
 having having you know just having the tiniest limited experience I have with writing stuff and then producing it. I get the feeling sometimes in these movies that early on in the process somebody writes down something thinking we're going to fix that later, we're going to refine that later, and then it doesn't get refined, and you end up feeling like a good chunk, maybe 10% of the script just feels like a first run.
@@ -1088,7 +1088,7 @@ What's wrong with loving Donner? Donner was good.
 Donner was good. Donner was the first superhero movie,
 
 [00:22:28] Will:  
-yeah.
+Yeah.
 
 [00:22:30] Adam:  
 And I thought that the Brandon Routh version was. I thought Brandon Routh was great. I thought that the take on it was great.
@@ -1136,7 +1136,7 @@ Yeah, there you go. Yeah.
 She's not memorable in that, and I like her, but she's not memorable in that. She's not
 
 [00:23:11] Norm:  
-a Pulitzer Prize. That's why Amy Adams. They got someone who you could see being a journalist.
+A Pulitzer Prize. That's why Amy Adams. They got someone who you could see being a journalist.
 
 [00:23:15] Will:  
 chops.
@@ -1163,7 +1163,7 @@ Oh yeah, I know.
 We can listen to albums, and we found this guy, and he had these, and this is literally. I just picked this stack up and bought the whole thing. So,
 
 [00:23:44] Will:  
-is this just walking around in your neighborhood?
+Is this just walking around in your neighborhood?
 
 [00:23:46] Adam:  
 This is just effectively. It's about six blocks from here.
@@ -1181,7 +1181,7 @@ Yes,
 Boston,
 
 [00:24:03] Will:  
-awesome. That is yes.
+Awesome. That is yes.
 
 [00:24:04] Adam:  
 Cat Stevens. This was my first Cat Stevens album.
@@ -1298,7 +1298,7 @@ This was the worst one. This video was so bad. Halfway through, my wife was like
 I love you, honey, but
 
 [00:26:18] Adam:  
-yeah. Rock of the Westies, Elton John, and Chicago.
+Yeah. Rock of the Westies, Elton John, and Chicago.
 
 [00:26:23] Will:  
 That's $15 worth of vinyl.
@@ -1328,10 +1328,10 @@ And I love my kids were like the ones who are most like my kids. Like oh, Boston
 Between that and Glee and Rock Band,
 
 [00:26:46] Adam:  
-yes,
+Yes,
 
 [00:26:46] Will:  
-like Rock Band. Rock Band is one of those things that for me, I hear Rock Band songs now.
+Like Rock Band. Rock Band is one of those things that for me, I hear Rock Band songs now.
 
 [00:26:53] Adam:  
 Yeah,
@@ -1355,13 +1355,13 @@ Superman.
 summer blockbusters
 
 [00:27:14] Will:  
-yes
+Yes
 
 [00:27:14] Adam:  
-because Superman I think we're clear that it's not the greatest movie ever made it's no Avengers
+Because Superman I think we're clear that it's not the greatest movie ever made it's no Avengers
 
 [00:27:21] Norm:  
-yeah
+Yeah
 
 [00:27:22] Adam:  
 But it's really.
@@ -1370,13 +1370,13 @@ But it's really.
 Avengers was directed by a writer and written by a writer yeah
 
 [00:27:26] Adam:  
-so
+So
 
 [00:27:27] Will:  
-but the thing I would say about Avengers. What is Norm? No,
+But the thing I would say about Avengers. What is Norm? No,
 
 [00:27:30] Norm:  
-no, David Goyer, the writer.
+No, David Goyer, the writer.
 
 [00:27:32] Will:  
 Okay,
@@ -1388,7 +1388,7 @@ nicely done.
 It's just one of those movies that even though that final climactic battle is way too long, way longer than it should be
 
 [00:27:41] Adam:  
-in Avengers.
+In Avengers.
 
 [00:27:41] Will:  
 In Avengers, right? I mean, I'm not saying I didn't enjoy it,
@@ -1397,7 +1397,7 @@ In Avengers, right? I mean, I'm not saying I didn't enjoy it,
 Yeah.
 
 [00:27:44] Will:  
-but it goes on for much longer than I would have ever thought you could make a battle go on for. Every all of the summer action movies that have followed have done the same thing, and none of them have done it as well.
+But it goes on for much longer than I would have ever thought you could make a battle go on for. Every all of the summer action movies that have followed have done the same thing, and none of them have done it as well.
 
 [00:27:53] Adam:  
 Right.
@@ -1409,7 +1409,7 @@ So Iron Man three has like a 45 minutes climactic finale
 Really?
 
 [00:27:58] Will:  
-that I could have taken a nap during. At some point, I was like, " Oh yeah, Iron Man, punch some guys."
+That I could have taken a nap during. At some point, I was like, " Oh yeah, Iron Man, punch some guys."
 
 [00:28:03] Adam:  
 I haven't seen Iron Man.
@@ -1439,16 +1439,16 @@ And starring Tom Cruise, as we all know, and the apocryphal story is that in all
 actor,
 
 [00:28:32] Norm:  
-and Tom Cruise, they both. Do a lot of running, in movies.
+And Tom Cruise, they both. Do a lot of running, in movies.
 
 [00:28:35] Will:  
-but here's the thing: you don't know there is a guy in Hollywood who is the running coach for Tom Cruise and Will Smith.
+But here's the thing: you don't know there is a guy in Hollywood who is the running coach for Tom Cruise and Will Smith.
 
 [00:28:40] Norm:  
 Sure,
 
 [00:28:40] Will:  
-and they took Jaden to the running coach.
+And they took Jaden to the running coach.
 
 [00:28:42] Norm:  
 Yeah, really?
@@ -1475,7 +1475,7 @@ where they're in I think Shanghai or - Yeah. Some Asian city. Yeah, and he is ru
 Yeah.
 
 [00:29:07] Norm:  
-and he's running from left to right like it's a long tracking shot. Yeah. Gorgeous, not just your standard slow motion. Someone running towards the screen.
+And he's running from left to right like it's a long tracking shot. Yeah. Gorgeous, not just your standard slow motion. Someone running towards the screen.
 
 [00:29:15] Will:  
 Right. Right. It's reminiscent of the Bond movie. The which one is one that he was in Thailand or Vietnam or something or Hong Kong maybe even.
@@ -1529,7 +1529,7 @@ Totally. Totally wonderful.
 But you look at and you see the original characters, but you don't remember like it's not parody. It's not
 
 [00:30:10] Adam:  
-yeah.
+Yeah.
 
 [00:30:10] Will:  
 It's just they're making them their own.

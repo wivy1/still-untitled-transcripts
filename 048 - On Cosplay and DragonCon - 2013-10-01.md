@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:18] Norm:  
-and I'm Norm again.
+And I'm Norm again.
 
 [00:00:19] Adam:  
 And he's Norm again. We are Will-less tonight.
@@ -41,13 +41,13 @@ Will and I, as we have these past two years, now working with you, is there a we
 It's just that, like every now and then, I look up and I think, " Oh my gosh, a month has passed," and you know, something that like we were at DragonCon what 12 days ago or something, right? Like 14 days ago,
 
 [00:01:01] Norm:  
-about two weeks ago.
+About two weeks ago.
 
 [00:01:03] Adam:  
 Yeah,
 
 [00:01:03] Norm:  
-but it feels like. You get that feeling that even though DragonCon, as an example, was just two weeks ago, it feels like a lifetime ago.
+But it feels like. You get that feeling that even though DragonCon, as an example, was just two weeks ago, it feels like a lifetime ago.
 
 [00:01:11] Adam:  
 It feels at least a month, in terms of what's happened in between,
@@ -59,7 +59,7 @@ Right? But then, and things like ComicCon feel like a year ago.
 Yeah,
 
 [00:01:18] Norm:  
-but there's so much that happened.
+But there's so much that happened.
 
 [00:01:21] Adam:  
 Yeah, it is. It's this happens in my life a lot, where things get really busy for a while, then they get really really chilled for a while, and they get really really busy, and they go back and forth. So we're right now sort of at the tail end of a crazy busy. Well, actually, it's not a tail end. I got stuff going on every weekend now through early November, and then, well, we're going to announce this very soon, but Jamie and I are going to tour the Behind the Myths show around the country again this late fall, in early winter, November and December.
@@ -83,19 +83,19 @@ Amazing, you said you had something to show me.
 I do. So every now and then on eBay, I have my things. I go search for. I might look for Ackbar. I might search Jason Bourne. I might search Colonel Kurtz. Things that I am interested in,
 
 [00:02:16] Norm:  
-and these are just saved searches on eBay.
+And these are just saved searches on eBay.
 
 [00:02:19] Adam:  
 Exactly, and it's when I am bored, when I am on a plane, and it's like a breath I'll take from something else. And one of the things I search for regularly are Strandbeests, which is Theo Jansen's walking. We did a segment on Tested me building one,
 
 [00:02:33] Norm:  
-and actually, we saw a mechanical one at Maker Faire in the Bay Area. The leg movements, the mechanical design, was inspired by a Strandbeest, but this guy also put like a geodesic dome on top,
+And actually, we saw a mechanical one at Maker Faire in the Bay Area. The leg movements, the mechanical design, was inspired by a Strandbeest, but this guy also put like a geodesic dome on top,
 
 [00:02:45] Adam:  
-right? Right,
+Right? Right,
 
 [00:02:45] Norm:  
-and that was very cool.
+And that was very cool.
 
 [00:02:47] Adam:  
 So the models I have of the Strandbeests on my shelf that are my favorites are from this Japanese company that puts out a magazine that also includes a model kit, and they have all sorts of different cool model kits, like a one to one replica of Galileo's first telescope, which I bought and I built, and I love it; it's great.
@@ -167,7 +167,7 @@ But they're very good kits.
 They're beautiful kits,
 
 [00:05:10] Norm:  
-and we recommend anything in the series.
+And we recommend anything in the series.
 
 [00:05:12] Adam:  
 Yes, exactly. Yeah, everything I've bought from them has been fun to put together, and look, they were easy to put together, even when the instructions were all in Japanese.
@@ -176,7 +176,7 @@ Yes, exactly. Yeah, everything I've bought from them has been fun to put togethe
 Very cool. I look forward to building one of these
 
 [00:05:22] Adam:  
-absolutely.
+Absolutely.
 
 [00:05:22] Norm:  
 And thank you again. We want to talk about DragonCon.
@@ -197,7 +197,7 @@ No, we didn't. I know it's. Oh my god! And it's the last time I actually saw you
 I've been there two or three times before,
 
 [00:05:45] Norm:  
-and it's unlike anything I've ever been to. before.
+And it's unlike anything I've ever been to. before.
 
 [00:05:48] Adam:  
 I mean, if you've been to Comic Con, you might think you're ready for DragonCon, but it's a totally different scene.
@@ -215,7 +215,7 @@ Because you have local conventions, whether it's a board game convention or even
 Yes,
 
 [00:06:22] Norm:  
-but it's very commercial.
+But it's very commercial.
 
 [00:06:23] Adam:  
 It's very commercial. So what you end up with is there's a lot of people that go just to watch the other people that are going. There's a lot of people buy day passes for that. There are a lot of people who go in costume, but when I say a lot, I mean Comic Con's attendance is somewhere in the almost 200,000 range.
@@ -227,7 +227,7 @@ Yeah, it's a big convention center,
 It's a giant convention center. So when I say there's a lot of people in costume, maybe that's like 20,000 people in costume. It's not; it's on a percentage basis. It's like 10%,
 
 [00:06:51] Norm:  
-right? And there are definitely more people just there, just gawkers, yeah, or shoppers, or comic book fans, movie fans.
+Right? And there are definitely more people just there, just gawkers, yeah, or shoppers, or comic book fans, movie fans.
 
 [00:06:59] Adam:  
 Probably the lowest, probably the smallest contingent are there to actually meet the artists and get the comic books, which is a sad thing.
@@ -242,7 +242,7 @@ Because Artist's alley is the coolest part of Comic Con.
 It is, and you can just bring a couple hundred bucks in cash and buy prints, and
 
 [00:07:12] Adam:  
-go up and meet your heroes, buy a print directly from them, signed to you. It's totally amazing.
+Go up and meet your heroes, buy a print directly from them, signed to you. It's totally amazing.
 
 [00:07:18] Norm:  
 Get a commission, even.
@@ -260,10 +260,10 @@ Drag queens call Halloween amateur night,
 Yep.
 
 [00:07:41] Adam:  
-and I think that Dragon Con regulars think of Comic Con as amateur night,
+And I think that Dragon Con regulars think of Comic Con as amateur night,
 
 [00:07:46] Norm:  
-or cosplayers in general think of Comic Con maybe as the warm up.
+Or cosplayers in general think of Comic Con maybe as the warm up.
 
 [00:07:49] Adam:  
 Well, it is a warm up certainly certainly because of Comic Con's saturation culturally. People bring their A game. I don't mean to say that the costumes at DragonCon are far better than the ones at ComicCon because they're not. There's just a whole bunch more of them, and at DragonCon, everybody has come to play.
@@ -296,7 +296,7 @@ Right.
 And inside the hotels are these atriums, these massive 47-story hotels,
 
 [00:08:45] Adam:  
-which make it feel kind of like a set of Star Trek.
+Which make it feel kind of like a set of Star Trek.
 
 [00:08:47] Norm:  
 It does. Right. It's a space station.
@@ -317,7 +317,7 @@ It lets you role play mentally.
 Yes,
 
 [00:09:01] Norm:  
-and it's something that goes on for almost all night.
+And it's something that goes on for almost all night.
 
 [00:09:05] Adam:  
 It goes on well, right? That's the other thing is that when you first get there, it starts on Tuesday or
@@ -365,7 +365,7 @@ But what are your go to songs?
 For obvious reasons. I'll tell you the
 
 [00:10:37] Norm:  
-not not to put you on the spot, but you mentioned it.
+Not not to put you on the spot, but you mentioned it.
 
 [00:10:39] Adam:  
 No, I didn't think anyone would ask. That's so funny. I could nail " Round Here" by the Counting Crows.
@@ -383,7 +383,7 @@ And that's as a performer?
 Yeah,
 
 [00:10:56] Norm:  
-right. You've got, you gotta think of it that way.
+Right. You've got, you gotta think of it that way.
 
 [00:10:58] Adam:  
 Oh, and I would rehearse. I would get ready for it. Was Try a Little Tenderness.
@@ -407,7 +407,7 @@ Adam Savage karaoke.
 You're never going to see it. I'm just telling you, you're never going to see it. I will. I will cover songs. I, like I did John Roderick's song. Tim Minchin has given me permission to cover one of his songs, and I, I think I know the one I want to do. I'm just not sure when
 
 [00:12:27] Norm:  
-you sang at DragonCon.
+You sang at DragonCon.
 
 [00:12:29] Adam:  
 I did sing at DragonCon, but at DragonCon I sang as Gollum.
@@ -416,7 +416,7 @@ I did sing at DragonCon, but at DragonCon I sang as Gollum.
 Yeah,
 
 [00:12:36] Adam:  
-the Gollum voices. I figured that's the kind of game I should bring to DragonCon. We didn't do every other year. I've been to DragonCon. My cohorts in w00tstock, Paul and Storm, and also Wil Wheaton have always been at PAX. And this year, Paul and Storm decided to go to DragonCon instead. So we had it wasn't the what was it called the Palooza?
+The Gollum voices. I figured that's the kind of game I should bring to DragonCon. We didn't do every other year. I've been to DragonCon. My cohorts in w00tstock, Paul and Storm, and also Wil Wheaton have always been at PAX. And this year, Paul and Storm decided to go to DragonCon instead. So we had it wasn't the what was it called the Palooza?
 
 [00:12:56] Norm:  
 It was like a Gonzoroo,
@@ -467,7 +467,7 @@ And then the lights go down, and it is people in costume. Like I go there, and I
 Really cut it loose.
 
 [00:14:48] Norm:  
-really, really kind of loose and
+Really, really kind of loose and
 
 [00:14:49] Adam:  
 friendly. It's the ultimate masquerade ball, and it lasts for almost a week.
@@ -482,10 +482,10 @@ So the thing that I loved when I first went to Comic Con was slowly letting it, 
 It is a form of performance art,
 
 [00:16:14] Adam:  
-yeah,
+Yeah,
 
 [00:16:14] Norm:  
-in the entire spectrum of what that word means, that phrase means. Because you have people and expression of creativity. You have people who do weird mashups, and at night I saw this group of cosplayers that had a big flag, and they were dressed as like bros with pop collars, and they were the riders of Brohan, and they would just it would be a dozen of them with you know many polo shirts and glasses standing in a corner holding a big flag like Lord of the Rings Brohan, handing out swag. Wait 15 minutes, and then you moved another part of the room and do the same thing in a different crowd, and then you had people start little dance circles, and
+In the entire spectrum of what that word means, that phrase means. Because you have people and expression of creativity. You have people who do weird mashups, and at night I saw this group of cosplayers that had a big flag, and they were dressed as like bros with pop collars, and they were the riders of Brohan, and they would just it would be a dozen of them with you know many polo shirts and glasses standing in a corner holding a big flag like Lord of the Rings Brohan, handing out swag. Wait 15 minutes, and then you moved another part of the room and do the same thing in a different crowd, and then you had people start little dance circles, and
 
 [00:16:52] Adam:  
 So there's there is. I've been reading some of. I haven't watched Heroes of Cosplay yet.
@@ -515,10 +515,10 @@ That's not to say that cosplayers can't be competitive
 No.
 
 [00:18:24] Norm:  
-because they're entire competitions,
+Because they're entire competitions,
 
 [00:18:25] Adam:  
-absolutely.
+Absolutely.
 
 [00:18:25] Norm:  
 And it's not like the show floor. There's a stage. There's a panel of judges. There's a whole multi hour evaluation period.
@@ -530,13 +530,13 @@ And there's whole things about whether or not your costume was commissioned or w
 But it's not at the expense of other cosplayers. It's more a point of pride,
 
 [00:18:42] Adam:  
-right,
+Right,
 
 [00:18:42] Norm:  
-in their own work,
+In their own work,
 
 [00:18:43] Adam:  
-absolutely.
+Absolutely.
 
 [00:18:44] Norm:  
 And there was a documentary I saw recently about the Atlanta cosplay scene. I think it was the public television station. It's online. I'll link to it in the show notes. But it's wonderful because these there are seamstresses, there are prop makers, and husband wife. Couples who are working together.
@@ -563,7 +563,7 @@ Now, this podcast is coming out beginning of October, okay? And we know at the e
 Yes,
 
 [00:21:08] Norm:  
-a lot of people, when they see cosplayers, whether it's at Comic Con or Dragon Con, they admire that craftsmanship. They maybe don't have those skills yet, and they want to get costumes like that for themselves. A lot of cosplayers, do offer services to make costumes for other people,
+A lot of people, when they see cosplayers, whether it's at Comic Con or Dragon Con, they admire that craftsmanship. They maybe don't have those skills yet, and they want to get costumes like that for themselves. A lot of cosplayers, do offer services to make costumes for other people,
 
 [00:21:24] Adam:  
 Yes, they totally do.
@@ -587,16 +587,16 @@ Yeah, I doubt it.
 This is the busiest time of year. However, and I have done this. You know how sometimes there are people like you know somebody's crazy grandmother who buys all their wrapping paper on December 28 because it's the cheapest then? I actually do lots of eBay costume searches in the month of November
 
 [00:22:39] Norm:  
-because thinking ahead
+Because thinking ahead
 
 [00:22:39] Adam:  
-get great costume parts because people will blow a bunch of dough on something, especially people who aren't serious about it.
+Get great costume parts because people will blow a bunch of dough on something, especially people who aren't serious about it.
 
 [00:22:47] Norm:  
 Right,
 
 [00:22:47] Adam:  
-and then they want to unload it, and you can benefit from their profligacy.
+And then they want to unload it, and you can benefit from their profligacy.
 
 [00:22:52] Norm:  
 Oh, that's a good tip. It's like I'm buying candy on November 1. I should be buying costumes.
@@ -635,7 +635,7 @@ Hotels book up. I think the tickets get more expensive over time if you buy earl
 Yes,
 
 [00:25:59] Norm:  
-then it's only like $50 or something for the whole weekend.
+Then it's only like $50 or something for the whole weekend.
 
 [00:26:02] Adam:  
 I had so much fun this year. I had a really. I think it was my favorite Dragon Con yet.

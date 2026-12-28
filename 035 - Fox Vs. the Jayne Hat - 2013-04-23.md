@@ -143,7 +143,7 @@ Yes. It's called the Brenizer method, and this guy invented it to do wedding pho
 Yeah.
 
 [00:03:33] Norm:  
-a low f number, you can make a, use a small camera like an APS-C size sensor camera and make it look like a large format photo.
+A low f number, you can make a, use a small camera like an APS-C size sensor camera and make it look like a large format photo.
 
 [00:03:40] Will:  
 And there are tools that actually help you do this in a...
@@ -173,10 +173,10 @@ Right, right, right.
 And I understand why they do it, but you're right; it's lame, and you're much better off just taking 10 pictures yourself and like rotating around a point,
 
 [00:04:25] Adam:  
-yeah,
+Yeah,
 
 [00:04:25] Will:  
-than using their goofy thing.
+Than using their goofy thing.
 
 [00:04:27] Adam:  
 That software's gotten so good.
@@ -191,7 +191,7 @@ I've almost never come up against one that. What I did wonder about out there in
 And then stack them?
 
 [00:04:49] Adam:  
-and then actually Photomerge those two together.
+And then actually Photomerge those two together.
 
 [00:04:51] Norm:  
 A little bit of warping, but you could totally image correct.
@@ -278,7 +278,7 @@ There we go. There's been a little bit of a controversy with both Etsy, some, on
 Yes.
 
 [00:07:03] Will:  
-and 20th Century Fox.
+And 20th Century Fox.
 
 [00:07:05] Adam:  
 A large conglomerate.
@@ -293,13 +293,13 @@ No, yeah, yeah. 20th Century Fox.
 About intellectual property stuff,
 
 [00:07:12] Adam:  
-yes,
+Yes,
 
 [00:07:12] Will:  
-as it pertains to what I would consider kind of crafts stuff, which is what's going on Etsy,
+As it pertains to what I would consider kind of crafts stuff, which is what's going on Etsy,
 
 [00:07:18] Adam:  
-right?
+Right?
 
 [00:07:19] Will:  
 So for a long time, people have sold. Get that square. The grid is on there, Adam.
@@ -317,7 +317,7 @@ We totally do.
 Yeah, because Norm and I have some experience with this. There's been a controversy because people for a while have been making the Jayne hats from Firefly, the knitted,
 
 [00:07:42] Adam:  
-right,
+Right,
 
 [00:07:43] Will:  
 red and orange kind of Peruvian looking hat.
@@ -326,7 +326,7 @@ red and orange kind of Peruvian looking hat.
 And this is a famous episode of Firefly where Jayne, who is the warmongering tough guy,
 
 [00:07:51] Will:  
-there's only 13.
+There's only 13.
 
 [00:07:52] Adam:  
 On what?
@@ -371,10 +371,10 @@ This is the problem: is it's the same as Mattel trying to shut down everything t
 Yeah,
 
 [00:09:27] Adam:  
-and, well,
+And, well,
 
 [00:09:29] Will:  
-so part of the, but part of the problem. Sorry, yeah, no, I apologize for interrupting. But part of the problem is that they have to, in order to protect their copyrights, right? Theoretically,
+So part of the, but part of the problem. Sorry, yeah, no, I apologize for interrupting. But part of the problem is that they have to, in order to protect their copyrights, right? Theoretically,
 
 [00:09:40] Adam:  
 On one sense, yes, a copyright isn't a copyright unless you demonstrate that you're willing to protect it.
@@ -383,7 +383,7 @@ On one sense, yes, a copyright isn't a copyright unless you demonstrate that you
 Right,
 
 [00:09:46] Adam:  
-that is one thing, but I think that's only a small part. Of why they're coming after the Jayne hats. I think that for them, there's also this construct within large corporations, which is we control our brand, and the moment somebody does something unauthorized with it, we need to shut that down because brand control is paramount,
+That is one thing, but I think that's only a small part. Of why they're coming after the Jayne hats. I think that for them, there's also this construct within large corporations, which is we control our brand, and the moment somebody does something unauthorized with it, we need to shut that down because brand control is paramount,
 
 [00:10:11] Norm:  
 regardless of whether it's good for the brand or not.
@@ -398,7 +398,7 @@ Which and -
 This is -
 
 [00:10:16] Adam:  
-and MythBusters has run into this many, many, many, many times. We just did an episode. I can't really give too many details away about it, but we used two very commonly used products, and one of them we got a trade out with. That means that they supplied us with a bunch of the material, and we'll mention it and show the logo of the maker on air, and that's fine. The other one, their PR department was totally excited to participate in our episode. Their legal department shut it down completely, and this idea of brand control is a really it's pervasive within corporate culture. And it's nefarious, and it's antithetical. I think it's antithetical to what I think of as proper business practice. And proper business practice is you're dealing with the people that use your product. Yeah. And the idea that you can totally control how everyone uses that product and then you know talks about how they use it in the world is ludicrous.
+And MythBusters has run into this many, many, many, many times. We just did an episode. I can't really give too many details away about it, but we used two very commonly used products, and one of them we got a trade out with. That means that they supplied us with a bunch of the material, and we'll mention it and show the logo of the maker on air, and that's fine. The other one, their PR department was totally excited to participate in our episode. Their legal department shut it down completely, and this idea of brand control is a really it's pervasive within corporate culture. And it's nefarious, and it's antithetical. I think it's antithetical to what I think of as proper business practice. And proper business practice is you're dealing with the people that use your product. Yeah. And the idea that you can totally control how everyone uses that product and then you know talks about how they use it in the world is ludicrous.
 
 [00:11:22] Norm:  
 And in the case of some brands and products like Kleenex or Xerox or Duck Tape, you know, these are brands, but they're also the same words we use to describe those category of products as a whole.
@@ -452,7 +452,7 @@ masters of licensing.
 Yeah,
 
 [00:13:40] Adam:  
-and I think that their approach is very good. There are people on the replica prop forum and other forums that I frequent who've gotten nasty grams from Lucasfilm Limited. But for the most part, they're well regarded by the fans because of this very open attitude towards the fact that understanding that the fans are actually generating more goodwill for the product than they could control if they attempted to shut everybody down.
+And I think that their approach is very good. There are people on the replica prop forum and other forums that I frequent who've gotten nasty grams from Lucasfilm Limited. But for the most part, they're well regarded by the fans because of this very open attitude towards the fact that understanding that the fans are actually generating more goodwill for the product than they could control if they attempted to shut everybody down.
 
 [00:14:09] Will:  
 Well, so the internet rumor mill is that there's one of two potential reasons that Fox could be doing this. One is that they want to control they want Google results for Jayne Hat because they're going to start selling Jayne hats because they look at it as a merchandising opportunity
@@ -509,7 +509,7 @@ So they have unspoken agreement with their publishers because they don't get pai
 Yeah.
 
 [00:16:22] Norm:  
-and that's okay.
+And that's okay.
 
 [00:16:23] Adam:  
 Interesting, yeah, yeah. Maybe what needs to happen is you know that the Jayne hat making community needs to come up with an innocuous code for Jayne hat.
@@ -530,10 +530,10 @@ No, no, no. Something the trick is that you would the phrase itself would also r
 This is like the positive version of Santorum,
 
 [00:17:01] Adam:  
-right? Exactly, exactly. Oh,
+Right? Exactly, exactly. Oh,
 
 [00:17:03] Will:  
-the anti Santorum.
+The anti Santorum.
 
 [00:17:04] Adam:  
 Right.
@@ -548,13 +548,13 @@ Yes. So you need the anti Santorum marker, so that all Jayne anyone looking for 
 This is a well because there's so many apple boxes being made today. And on that note,
 
 [00:17:28] Adam:  
-on that note I think that the to me the lesson is that one you can't ever leave interpretation of fair use to the corporations. That's one.
+On that note I think that the to me the lesson is that one you can't ever leave interpretation of fair use to the corporations. That's one.
 
 [00:17:40] Will:  
 Well, a little late for that, isn't it?
 
 [00:17:42] Adam:  
-well, no, but I mean, this is still something that's being determined. This is still, but I recognize that there's a lot of legal precedent.
+Well, no, but I mean, this is still something that's being determined. This is still, but I recognize that there's a lot of legal precedent.
 
 [00:17:50] Will:  
 But there actually isn't.
@@ -569,7 +569,7 @@ But it's the legal precedent and the definition of fair use is mostly establishe
 Right.
 
 [00:18:12] Will:  
-than to risk making it not vague in a way that's detrimental to their business practices.
+Than to risk making it not vague in a way that's detrimental to their business practices.
 
 [00:18:16] Adam:  
 Well, and the other one is to really make a qualifying assessment of what the best business practices for them are.
@@ -590,7 +590,7 @@ Yes, exactly.
 So, um,
 
 [00:18:51] Adam:  
-so wake up, legal departments. We know that you guys work hard and that you're smart people,
+So wake up, legal departments. We know that you guys work hard and that you're smart people,
 
 [00:18:56] Will:  
 Yeah.
@@ -656,13 +656,13 @@ Oh, okay, cool. That's that'll be for the next cast.
 Yeah.
 
 [00:20:02] Will:  
-and that'll do it for us today. We're back next week with another edition of Still Untitled. As always, reviews, iTunes, comments, all that stuff we love, we read them all.
+And that'll do it for us today. We're back next week with another edition of Still Untitled. As always, reviews, iTunes, comments, all that stuff we love, we read them all.
 
 [00:20:12] Adam:  
 And questions that you have,
 
 [00:20:13] Will:  
-yes,
+Yes,
 
 [00:20:14] Adam:  
 questions that you have, we will answer them periodically every month or two.

@@ -68,7 +68,7 @@ He was in Saved. He was terrific in that.
 And -
 
 [00:00:45] Adam:  
-who knows? He may show up in a couple of years, like the About a Boy boy just showed up in -
+Who knows? He may show up in a couple of years, like the About a Boy boy just showed up in -
 
 [00:00:49] Norm:  
 He's in everything. Bryan Singer.

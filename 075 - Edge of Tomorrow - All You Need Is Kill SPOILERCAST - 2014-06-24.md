@@ -11,7 +11,7 @@ But that's why we call you the Velvet Frog. Welcome to Still Untitled: The Adam 
 I'm Adam,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:10] Adam:  
 Sorry, we haven't been around a little while.
@@ -32,7 +32,7 @@ There's a whole there's a book about time management that's like you should neve
 Yeah,
 
 [00:00:54] Will:  
-yeah.
+Yeah.
 
 [00:00:54] Adam:  
 Well, I came to that on my own, and the other one I heard was. A Buddhist that I had breakfast with recently said, "
@@ -71,13 +71,13 @@ Yeah, no, but it's like that part of the problem with the smartphone connected w
 Yes,
 
 [00:02:38] Will:  
-is that nobody has nobody. You don't have the zero time.
+Is that nobody has nobody. You don't have the zero time.
 
 [00:02:42] Adam:  
 Yeah,
 
 [00:02:43] Will:  
-that whether it was when you used to mow the lawn, now I have a podcast on.
+That whether it was when you used to mow the lawn, now I have a podcast on.
 
 [00:02:46] Adam:  
 Well, can we link after this to that beautiful Louis C.K. bit he does about using the phone for buying a phone for his daughter?
@@ -95,7 +95,7 @@ Like being in the elevator, yeah, with other people.
 It’s a little serotonin machine. We all like them,
 
 [00:03:10] Adam:  
-right?
+Right?
 
 [00:03:12] Norm:  
 And soon they'll be on our wrists, and they'll be like handcuffs for our attention.
@@ -107,7 +107,7 @@ No, it's
 gonna, as soon as
 
 [00:03:18] Adam:  
-it's an iris scanner, then we're all screwed because everyone's gonna have wandering eye, and you're wondering what they're surfing while you're talking to them.
+It's an iris scanner, then we're all screwed because everyone's gonna have wandering eye, and you're wondering what they're surfing while you're talking to them.
 
 [00:03:23] Will:  
 That's when the lazy eye becomes a you know a pro instead of a con on the evolutionary hierarchy.
@@ -158,7 +158,7 @@ Yes, I saw Edge of Tomorrow the day it came out. I was in New York with my buddy
 Oh,
 
 [00:03:54] Adam:  
-it was like you went past a security desk, and he didn't say anything. And then you made a left before the elevator, and downstairs was this fantastic Japanese.
+It was like you went past a security desk, and he didn't say anything. And then you made a left before the elevator, and downstairs was this fantastic Japanese.
 
 [00:03:54] Unknown speaker:  
 So, Blade Runner.
@@ -185,7 +185,7 @@ Yeah, I saw it.
 I’ve seen it,
 
 [00:04:36] Adam:  
-but Will -
+But Will -
 
 [00:04:36] Norm:  
 Will has not seen it.
@@ -248,7 +248,7 @@ Yes, but let's talk about Edge of Tomorrow, the movie.
 Okay,
 
 [00:05:39] Adam:  
-we’re gonna spoil it.
+We’re gonna spoil it.
 
 [00:05:39] Will:  
 That’s fine. I feel like I understand the high points of the plot.
@@ -257,10 +257,10 @@ That’s fine. I feel like I understand the high points of the plot.
 Neither of us have read the book,
 
 [00:05:44] Will:  
-no,
+No,
 
 [00:05:44] Norm:  
-or read the manga, so Will can fill in how it might differ from a source material. This is a blacklist movie.
+Or read the manga, so Will can fill in how it might differ from a source material. This is a blacklist movie.
 
 [00:05:51] Adam:  
 What do you mean, a blacklist movie?
@@ -299,7 +299,7 @@ Yeah.
 Who has survived more campaigns than anyone else except for -
 
 [00:06:17] Adam:  
-oh no, well he's the one that first meets Tom Cruise when he wakes up in the morning and he's like you know I'm going to send you to the squad.
+Oh no, well he's the one that first meets Tom Cruise when he wakes up in the morning and he's like you know I'm going to send you to the squad.
 
 [00:06:17] Will:  
 Yeah.
@@ -308,7 +308,7 @@ Yeah.
 So he’s in command of all the squads,
 
 [00:06:28] Norm:  
-and he monologues,
+And he monologues,
 
 [00:06:29] Adam:  
 and he monologues constantly, and so fun. I mean, you could just tell. I met Bill Paxton last year at Comic Con, and he's a sweetheart. But he talked about movie roles as like I had so much fun on that one, and I mean, you could just tell he is absolutely having a blast every day. He's showing up; he's having fun with these lines. And
@@ -326,7 +326,7 @@ No, not Hicks.
 Hudson. Sorry,
 
 [00:06:53] Adam:  
-sorry, Hudson.
+Sorry, Hudson.
 
 [00:06:54] Will:  
 Jesus, we just had the whole conversation.
@@ -398,7 +398,7 @@ Right.
 Not -
 
 [00:07:58] Adam:  
-oh, okay. So in the movie, it just wakes up and it's Groundhog Day every day. So Tom Cruise gets this ability when he kills a slightly higher up alien, and it bleeds on him as he dies. The
+Oh, okay. So in the movie, it just wakes up and it's Groundhog Day every day. So Tom Cruise gets this ability when he kills a slightly higher up alien, and it bleeds on him as he dies. The
 
 [00:08:09] Will:  
 bleeding didn't happen, but everything else. And the
@@ -428,7 +428,7 @@ Well, no, it doesn't.
 It was the first place
 
 [00:08:53] Will:  
-he went. I got this one, Norm.
+He went. I got this one, Norm.
 
 [00:08:55] Norm:  
 Okay, all right.
@@ -452,7 +452,7 @@ Hold on, does the movie end with him killing her?
 No,
 
 [00:09:18] Will:  
-no. Oh, because the book. Oh, by the way, spoiler in the book too.
+No. Oh, because the book. Oh, by the way, spoiler in the book too.
 
 [00:09:23] Norm:  
 Okay, well, we’ll get to the ending, and yeah, that’s a point of weakness of the movie. She’s -
@@ -509,10 +509,10 @@ The Devil Wears Prada. I’m -
 I’m not gonna say resting bitch face, but like she has a she -
 
 [00:10:59] Adam:  
-does have bitchy resting face. Totally,
+Does have bitchy resting face. Totally,
 
 [00:11:02] Norm:  
-she can grimace.
+She can grimace.
 
 [00:11:03] Will:  
 Resting bitch face, Norm.
@@ -557,7 +557,7 @@ Gulliver’s Travels. Oh, that terrible Jason Segel, yeah, Jack Black movie. Als
 I think Scarlett Johansson's great, and I mean, she doesn't do much in Iron Man 2, but Scarlett Johansson's fantastic in
 
 [00:11:45] Will:  
-the new Captain America. Yeah,
+The new Captain America. Yeah,
 
 [00:11:46] Adam:  
 Yes. wonderful. She does some really great. And was good in Avengers too.
@@ -680,7 +680,7 @@ To your point that she doesn’t get to show off those abilities, I think there 
 Well, but right, but that's problematic, right? It is slightly problematic. I just. I recognize you can talk. One can talk their way out of that, but I also you know it is a classic Hollywood thing
 
 [00:15:00] Norm:  
-to not make them equal.
+To not make them equal.
 
 [00:15:01] Will:  
 What’s on film, right? That’s where you get end up.
@@ -722,7 +722,7 @@ Yeah. Yeah.
 Which you get that sense in this movie because they
 
 [00:15:31] Adam:  
-definitely do a good job at allowing you to feel like the resets are happening much more rapidly than you're seeing,
+Definitely do a good job at allowing you to feel like the resets are happening much more rapidly than you're seeing,
 
 [00:15:36] Norm:  
 And that he’s gone through trial and error hundreds of times.
@@ -770,16 +770,16 @@ And it's kind of like kind of pop fiction is what I assume. Is it's not somethin
 Well, I also think the film does well with the twist
 
 [00:17:40] Norm:  
-at the end.
+At the end.
 
 [00:17:40] Adam:  
 With the twist, not at the yeah, no, not at the very end, but the twist when he thinks he's gotten to them and he hasn't because oh
 
 [00:17:46] Norm:  
-yeah yeah they've
+Yeah yeah they've
 
 [00:17:47] Adam:  
-actually been tricking him.
+Actually been tricking him.
 
 [00:17:48] Will:  
 Okay, this is spoiler cast.
@@ -938,7 +938,7 @@ Like frogs? Would you describe as a squishy frog?
 You know how Keanu looks when his mouth is sealed in the Matrix and he tries to open it. Now picture his face looks sort of like a gargoyle, and it's white, and he's got tentacles and stuff, and it's almost like there's like heat haze distortion in front of his face, and he's blowing blue smoke out of his mouth. Sort of like that,
 
 [00:21:46] Norm:  
-and then also moving really fast.
+And then also moving really fast.
 
 [00:21:47] Adam:  
 Oh, also moving very fast. So it's with like millions of tentacles. Yeah, and
@@ -1043,7 +1043,7 @@ Oblivion was beautiful.
 Just so beautiful.
 
 [00:24:55] Will:  
-absolutely gorgeous,
+Absolutely gorgeous,
 
 [00:24:56] Norm:  
 And ripe for prop making and ripe for -
@@ -1088,7 +1088,7 @@ Yes.
 Wow! Oh man,
 
 [00:25:52] Will:  
-is it a Nicholas Sparks book?
+Is it a Nicholas Sparks book?
 
 [00:25:53] Norm:  
 No, it’s the John Green book.
@@ -1100,13 +1100,13 @@ Oh, okay.
 YA.
 
 [00:25:58] Adam:  
-but anyway, so I think the girl in Oblivion was fantastic and really lovely.
+But anyway, so I think the girl in Oblivion was fantastic and really lovely.
 
 [00:26:02] Norm:  
 And she's a Bond girl,
 
 [00:26:04] Adam:  
-is she? Oh, the new one. She's the new Bond girl.
+Is she? Oh, the new one. She's the new Bond girl.
 
 [00:26:06] Norm:  
 No, no, no. She was in the bad Bond movie

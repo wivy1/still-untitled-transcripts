@@ -11,7 +11,7 @@ Chloe's mortal nemesis is the tribble. Welcome to Still Untitled, the Adam Savag
 I am Adam,
 
 [00:00:08] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:09] Will:  
 Uh, exercise.
@@ -71,7 +71,7 @@ I knew he was Buck Rogers.
 Oh,
 
 [00:01:02] Norm:  
-no one cared.
+No one cared.
 
 [00:01:04] Will:  
 Sorry, sorry, Gil.
@@ -92,10 +92,10 @@ That's great.
 I actually got an autograph from her for a friend a few years ago through another friend
 
 [00:01:24] Will:  
-for a friend
+For a friend
 
 [00:01:26] Adam:  
-for a friend named John.
+For a friend named John.
 
 [00:01:26] Will:  
 Okay, Just make this one out to eBay, please. That show was like for cheesy science fiction. I haven't watched it as an adult.
@@ -107,7 +107,7 @@ I have not either.
 Right, and I'm kind of not intentionally
 
 [00:01:40] Norm:  
-some in our audience. I'm asking for a friend who might not know the premise of the show. I know the premise.
+Some in our audience. I'm asking for a friend who might not know the premise of the show. I know the premise.
 
 [00:01:45] Will:  
 Okay, so since Norm, you know the premise. We'll let you explain it.
@@ -128,7 +128,7 @@ He is an astronaut, much like Steve Austin, but his accident when he goes into s
 You mean the wrestler,
 
 [00:01:57] Adam:  
-or more like Charles -
+Or more like Charles -
 
 [00:01:58] Will:  
 No, the -
@@ -137,13 +137,13 @@ No, the -
 Charles, or
 
 [00:01:59] Adam:  
-the more like Charles - Charlton Heston. Yeah,
+The more like Charles - Charlton Heston. Yeah,
 
 [00:02:01] Will:  
-okay, kind of like Charlton Heston. He gets sucked forward into time, but when he lands, the planet's not filled of damn dirty apes. It's a advanced civilization. We've had some apparently it seems like some bad things had happened. Oh, in the interval,
+Okay, kind of like Charlton Heston. He gets sucked forward into time, but when he lands, the planet's not filled of damn dirty apes. It's a advanced civilization. We've had some apparently it seems like some bad things had happened. Oh, in the interval,
 
 [00:02:14] Adam:  
-yes, yes,
+Yes, yes,
 
 [00:02:15] Will:  
 and but then everything turned out okay.
@@ -164,7 +164,7 @@ They talked like the one thing that I remember is when he got sent to the prison
 Right,
 
 [00:02:28] Will:  
-that's the one I remember.
+That's the one I remember.
 
 [00:02:38] Adam:  
 I will also tell you. Do you remember who did the voice of Twiggy?
@@ -191,7 +191,7 @@ So it was an optimistic version of the future?
 also the voice of Tweety
 
 [00:02:54] Norm:  
-as envisioned in the '70s.
+As envisioned in the '70s.
 
 [00:02:55] Will:  
 Yeah, it was basically like Battlestar Galactica. But it was. It was very serialized. As I,
@@ -233,7 +233,7 @@ Wow. What if there's? Never mind.
 How many? Anyway
 
 [00:03:40] Norm:  
-so but it's a fascinating thing. What anthropological experiment to look at as how the '70s envisioned the far future?
+So but it's a fascinating thing. What anthropological experiment to look at as how the '70s envisioned the far future?
 
 [00:03:48] Adam:  
 Right, right. It was very optimistic.
@@ -260,7 +260,7 @@ Well, so Bill Prady, who's the creator of Big Bang Theory, is a friend, and he, 
 It's amazing.
 
 [00:04:16] Adam:  
-it grabs you by the throat and shakes you for two seconds. It's totally riveting.
+It grabs you by the throat and shakes you for two seconds. It's totally riveting.
 
 [00:04:42] Will:  
 And I would even extend it to the first episode.
@@ -374,16 +374,16 @@ Ambiguity is the flavor of the day. I don't know much more beyond that. I haven'
 The trailer looks good, and it was. The trailer does not clearly say "Raptured,"
 
 [00:07:02] Adam:  
-yeah,
+Yeah,
 
 [00:07:02] Norm:  
-but it’s, it does pose that 2 million people disappeared.
+But it’s, it does pose that 2 million people disappeared.
 
 [00:07:09] Adam:  
 It's very exciting about.
 
 [00:07:11] Norm:  
-or 2%
+Or 2%
 
 [00:07:11] Adam:  
 Peter Berg. I mean, really, the incredible powerhouse of Damon writing and Peter Berg directing is
@@ -398,7 +398,7 @@ Yeah, Friday Night Lights creator, showrunner.
 That show is so good,
 
 [00:07:24] Adam:  
-so good. It's very exciting, but we were going to talk about extravaganza - exercise. Yes. I don't know why the original television thing. You just want.
+So good. It's very exciting, but we were going to talk about extravaganza - exercise. Yes. I don't know why the original television thing. You just want.
 
 [00:07:32] Will:  
 I stuttered and I thought Tweety. Beep beep beep beep. That's where it came from.
@@ -410,7 +410,7 @@ Reverse segue.
 A little
 
 [00:07:39] Will:  
-a little
+A little
 
 [00:07:40] Adam:  
 glimpse into Will's brain.
@@ -425,13 +425,13 @@ Well, so recently my friend. My friend Max Landis, whose Twitter handle is up to
 Okay. Um.
 
 [00:08:02] Norm:  
-you can only imagine.
+You can only imagine.
 
 [00:08:02] Will:  
 Okay,
 
 [00:08:05] Adam:  
-he wrote Chronicle.
+He wrote Chronicle.
 
 [00:08:07] Will:  
 Yes. Uh,
@@ -512,7 +512,7 @@ Yeah. Yeah.
 And so that didn't work, and I found that it didn't make any difference if I had a light lunch. So I started doing things like soup for lunch, just a simple salad for lunch. Even a restaurant soup, a cup of it instead of a bowl. Probably
 
 [00:10:50] Will:  
-not something creamy or cheesy.
+Not something creamy or cheesy.
 
 [00:10:52] Adam:  
 I don't try and make those distinctions. The fact is, for me. The meal that I was talking. I was talking to someone yesterday, who his big meal is lunch because that's where he does his business. My big meal is dinner. It's the centerpiece of my social life. My wife and I love to cook. We love to eat. We know a lot of restaurateurs and chefs, and we're omnivores. And dinner is just not something where I'm going to want to limit the kind of food I eat.
@@ -563,13 +563,13 @@ And you know where it goes?
 Just from respirating. Yeah,
 
 [00:12:50] Norm:  
-it's. All in your sheets? Ah,
+It's. All in your sheets? Ah,
 
 [00:12:52] Adam:  
-not quite. Bang Goes the Theory was faking it when they did that dehumidifier sucking up like a pint of water out of your body every. Anyway, you respirate a lot. So, the light lunches. Wait, what was the last thing I was going
+Not quite. Bang Goes the Theory was faking it when they did that dehumidifier sucking up like a pint of water out of your body every. Anyway, you respirate a lot. So, the light lunches. Wait, what was the last thing I was going
 
 [00:13:07] Will:  
-to say? Light lunches, the snack before dinner.
+To say? Light lunches, the snack before dinner.
 
 [00:13:09] Adam:  
 The snack before dinner. I've also become mostly a vegetarian up until dinner time, and Thomas Keller actually calls this VB six vegetarian before six as a bit of his sort of food movement of eating lighter and more sensibly. So that you are not basically so famished by the time you get to dinner, you consume everybody's plate.
@@ -593,10 +593,10 @@ secret ingredient, always butter,
 always butter,
 
 [00:14:34] Will:  
-but -
+But -
 
 [00:14:34] Adam:  
-and salt, which makes you retain water.
+And salt, which makes you retain water.
 
 [00:14:38] Will:  
 But what you can do is if you are making your own food, which you should be doing, and you should be shopping around the edge of the grocery store. Like that that's phase one of not being fat is -
@@ -611,7 +611,7 @@ No, it's actually a lot more expensive.
 It is
 
 [00:14:50] Will:  
-so. It's way more expensive.
+So. It's way more expensive.
 
 [00:14:52] Adam:  
 Yeah, it's just really it’s just a.
@@ -716,7 +716,7 @@ Totally, yeah. And I've actually started to add some non-alcoholic beers like Cl
 So -
 
 [00:19:46] Norm:  
-you can still enjoy the social aspect.
+You can still enjoy the social aspect.
 
 [00:19:47] Adam:  
 I do enjoy the social aspect, but I specifically notice. Even having like three beers in a week, I can feel the difference. I can feel the difference in what it's doing to my caloric intake because of those empty calories. Because for the most part, sorry, again, I buried another lead. One of the other things I did besides quit drinking is I drink almost nothing but water.
@@ -821,7 +821,7 @@ I don't sleep a lot to keep you know to even out the playing field.
 It's
 
 [00:23:18] Will:  
-nice to handicap yourself.
+Nice to handicap yourself.
 
 [00:23:20] Adam:  
 There is a Mythbusters meme that people, longtime viewers, may remember that it's this joke that around four in the afternoon, Adam needs a cookie or he gets cranky. Since I went with the light lunches, I no longer have the afternoon slump, which I realized was a caloric slump. The light lunches means that I am at the same level all day long, and that's also really, really nice.
@@ -830,13 +830,13 @@ There is a Mythbusters meme that people, longtime viewers, may remember that it'
 Yeah,
 
 [00:23:44] Adam:  
-because I genuinely did get cranky around four o'clock.
+Because I genuinely did get cranky around four o'clock.
 
 [00:23:44] Will:  
 All right,
 
 [00:23:44] Norm:  
-we want to hear what your experience.
+We want to hear what your experience.
 
 [00:23:51] Will:  
 Yeah, if you have questions,
@@ -848,7 +848,7 @@ I do also ascribe to Tim Ferriss's rule of one day a week you can just forget ev
 Well, because the thing is,
 
 [00:24:01] Adam:  
-you can throw it to the wind way a day a week, and your body will adjust.
+You can throw it to the wind way a day a week, and your body will adjust.
 
 [00:24:04] Will:  
 Most of it just goes through.
@@ -857,7 +857,7 @@ Most of it just goes through.
 Yeah,
 
 [00:24:04] Will:  
-you know.
+You know.
 
 [00:24:04] Adam:  
 Yeah, you have an 8,000 calorie dinner. Your body's only going to store however many it's used to storing just from that.
@@ -911,7 +911,7 @@ I flush the toilet a whole bunch more times while plunging.
 And just just spin it around. Okay, spin
 
 [00:25:03] Adam:  
-it around. Yeah, And you can rub the Clorox all over that. And I taste it to make sure it's clean.
+It around. Yeah, And you can rub the Clorox all over that. And I taste it to make sure it's clean.
 
 [00:25:07] Will:  
 You lick it.

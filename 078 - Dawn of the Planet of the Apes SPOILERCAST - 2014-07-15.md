@@ -14,7 +14,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I am Adam Savage,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:10] Will:  
 I'm Will Smith.
@@ -95,16 +95,16 @@ No, we Norm and I talked about it on our on the other podcast.
 Right, right,
 
 [00:01:17] Will:  
-right. But yeah, it's like the fact that the traditionally very untechnologically savvy Supreme Court came down and said, " Yes, look, this thing is not just a phone. It's not like it's an extension of a wired phone that came out of your wall. It is a combination of a fax machine, a Rolodex, an eight-track player."
+Right. But yeah, it's like the fact that the traditionally very untechnologically savvy Supreme Court came down and said, " Yes, look, this thing is not just a phone. It's not like it's an extension of a wired phone that came out of your wall. It is a combination of a fax machine, a Rolodex, an eight-track player."
 
 [00:01:35] Adam:  
 On the tail end of their semi-strange opinion about whether a concept is patentable,
 
 [00:01:44] Will:  
-that was a yeah
+That was a yeah
 
 [00:01:45] Adam:  
-right. The algorithm, whether the
+Right. The algorithm, whether the
 
 [00:01:48] Will:  
 whether math
@@ -122,7 +122,7 @@ So it makes one very afraid for the future. When your courts don't have the tech
 I feel like that is self-correcting over a period of half centuries.
 
 [00:02:10] Adam:  
-but there's been so many decisions in which appellate courts and circuit courts make decisions that are based on such a limited knowledge of what a website is and what hyperlinking is that for the Supreme Court to define a phone as something that's deeply embedded across your entire life with data in the cloud, so that the phone is not even merely a storage device but an access point, therefore it has much broader protections that the founders would have absolutely given it. Made me so happy to read.
+But there's been so many decisions in which appellate courts and circuit courts make decisions that are based on such a limited knowledge of what a website is and what hyperlinking is that for the Supreme Court to define a phone as something that's deeply embedded across your entire life with data in the cloud, so that the phone is not even merely a storage device but an access point, therefore it has much broader protections that the founders would have absolutely given it. Made me so happy to read.
 
 [00:02:41] Will:  
 Well, the that would there were a couple of interesting technology judgments that came down last week because the Aereo decision came down at the same time.
@@ -137,13 +137,13 @@ And then if you don't know what that is, they are a company that was basically s
 the reason is is because you can get a broadcast television signal. As long as you have an antenna that can receive it,
 
 [00:02:57] Will:  
-right?
+Right?
 
 [00:02:57] Adam:  
 So Aereo was streaming a television signal to you via the interwebs
 
 [00:03:10] Norm:  
-and saving it and then cloud services.
+And saving it and then cloud services.
 
 [00:03:12] Adam:  
 But their assertion was that they had an antenna in their building with your name on it, and that was your antenna you were renting to them.
@@ -155,7 +155,7 @@ So the phone thing was a unanimous decision, right?
 Nine to zero,
 
 [00:03:21] Will:  
-right? There was no dissent. The Aereo thing, there was a dissent. It was a four five split, I think. And the majority basically said, " Hey, this is just some bullshit you guys came up with to bypass copyright restrictions and not have to pay the networks."
+Right? There was no dissent. The Aereo thing, there was a dissent. It was a four five split, I think. And the majority basically said, " Hey, this is just some bullshit you guys came up with to bypass copyright restrictions and not have to pay the networks."
 
 [00:03:40] Adam:  
 Was that Robert Scalia Thomas?
@@ -167,7 +167,7 @@ I think Thomas was on the other side. I can't remember. Okay, I don't remember w
 Right.
 
 [00:03:44] Will:  
-not about cloud services related to copyrighted material, so they came out and were very explicit.
+Not about cloud services related to copyrighted material, so they came out and were very explicit.
 
 [00:04:07] Adam:  
 They tried to Limit their decision.
@@ -188,7 +188,7 @@ Oh, Click and Clack do this all the time. The end of every Car Talk episode. It'
 I bet they get a lot of funny names.
 
 [00:04:34] Norm:  
-one NPR show. I don't like.
+One NPR show. I don't like.
 
 [00:04:36] Adam:  
 Oh,
@@ -242,7 +242,7 @@ I'll bet the split was quite interesting there.
 It was as I remember it was a as a completely uninformed outsider. It was an interesting like because I think the strict constructionists were on the dissent rather than the majority.
 
 [00:05:47] Adam:  
-right. So that would be yeah interesting.
+Right. So that would be yeah interesting.
 
 [00:05:50] Will:  
 Anyway, so where's your segue now, Chan? You saw a movie about apes.
@@ -278,7 +278,7 @@ Dawn comes before Rise. Well.
 No, Rise
 
 [00:06:23] Norm:  
-is Rise before Dawn.
+Is Rise before Dawn.
 
 [00:06:24] Will:  
 Rise is when Ricardo Montalban brings the ape out of the circus.
@@ -332,7 +332,7 @@ This is making for great radio.
 I'm gonna say,
 
 [00:07:01] Will:  
-oh, unanimous decision.
+Oh, unanimous decision.
 
 [00:07:01] Adam:  
 Really?
@@ -368,7 +368,7 @@ I don't remember anything about the first one.
 I would have expected you to.
 
 [00:07:14] Norm:  
-but I enjoyed the first one.
+But I enjoyed the first one.
 
 [00:07:14] Adam:  
 What?
@@ -383,7 +383,7 @@ Yeah, I did too. I thought the performances were terrific. Yeah.
 What's the gist of the first one? Is the ape
 
 [00:07:22] Adam:  
-the gist of the first one? Is that?
+The gist of the first one? Is that?
 
 [00:07:24] Will:  
 Yeah, this should be a spoiler cast.
@@ -416,7 +416,7 @@ rise of the planet of the apes is about the experimentation that leads to the hy
 Yeah. Well,
 
 [00:08:05] Will:  
-that's kind of a, it's like.
+That's kind of a, it's like.
 
 [00:08:06] Norm:  
 Have we talked about Planet of the Apes the franchise on this podcast?
@@ -425,7 +425,7 @@ Have we talked about Planet of the Apes the franchise on this podcast?
 We've never have. No,
 
 [00:08:10] Norm:  
-it's a storied franchise. I mean, this is the second
+It's a storied franchise. I mean, this is the second
 
 [00:08:10] Adam:  
 This is its third reboot.
@@ -470,13 +470,13 @@ It has two things, yeah, that are totally amazing in it. One. All of Rick Baker'
 Tim Roth is really good,
 
 [00:08:57] Adam:  
-unbelievable. And I will tell you that they. So Rick Baker told me. Rick Baker told me,
+Unbelievable. And I will tell you that they. So Rick Baker told me. Rick Baker told me,
 
 [00:09:03] Will:  
-that's a yeah
+That's a yeah
 
 [00:09:04] Adam:  
-okay. How about that? I could start a story like that. Rick Baker told me that they showed him a list of actors they were thinking about casting for Apes for Planet of the Apes, and he said, " All these guys are fine. Please, please, please, for the love of God, do not cast Tim Roth. His nose is too big, and I won't be able to deal with it in ape makeup. Boom! They cast him as the lead ape. And actually, uh, uh, that makeup is amazing. The way it moves on his face is incredible.
+Okay. How about that? I could start a story like that. Rick Baker told me that they showed him a list of actors they were thinking about casting for Apes for Planet of the Apes, and he said, " All these guys are fine. Please, please, please, for the love of God, do not cast Tim Roth. His nose is too big, and I won't be able to deal with it in ape makeup. Boom! They cast him as the lead ape. And actually, uh, uh, that makeup is amazing. The way it moves on his face is incredible.
 
 [00:09:33] Will:  
 That movie has the best supporting materials because when you go and watch the DVD for that movie, which I own, yeah it goes through the whole ape school that they sent everybody to. Tim Roth and Hella, they all learned how to move like the appropriate kind of apes, and the movie was still really bad.
@@ -485,7 +485,7 @@ That movie has the best supporting materials because when you go and watch the D
 Yeah,
 
 [00:09:53] Norm:  
-so
+So
 
 [00:09:54] Will:  
 phenomenally awful.
@@ -494,7 +494,7 @@ phenomenally awful.
 Okay,
 
 [00:09:55] Norm:  
-but
+But
 
 [00:09:55] Will:  
 Marky Mark doesn't like to be called Marky Mark. Also,
@@ -536,13 +536,13 @@ He is acting.
 Lobbying for the longest time.
 
 [00:10:43] Adam:  
-but Hollywood still. But they're still. They still call them motion capture performers.
+But Hollywood still. But they're still. They still call them motion capture performers.
 
 [00:10:46] Will:  
 He's not a puppeteer,
 
 [00:10:48] Norm:  
-right? Right.
+Right? Right.
 
 [00:10:48] Adam:  
 No, he's not, and he's giving a full performance. And he did this for Gollum, and then he did it for King Kong, and he did it for Planet of the Apes, the first one, and for this one.
@@ -551,16 +551,16 @@ No, he's not, and he's giving a full performance. And he did this for Gollum, an
 And movies like Tintin he was in that, and those movies, and this movie, when they're doing the motion capture, they're also doing the voices,
 
 [00:10:56] Adam:  
-the voice, the vocal performance, right?
+The voice, the vocal performance, right?
 
 [00:10:56] Norm:  
 It's the full stuff, just like you could say, like Avatar, it was motion capture and the voice performance. And CG artists will say you can still see the touch of the animator, what the animator brings to it,
 
 [00:11:17] Adam:  
-of course.
+Of course.
 
 [00:11:17] Norm:  
-and what they're going to tweak to it. But with the face stuff, because these motion capture rigs are dots on faces plus cameras
+And what they're going to tweak to it. But with the face stuff, because these motion capture rigs are dots on faces plus cameras
 
 [00:11:24] Adam:  
 Yeah.
@@ -572,7 +572,7 @@ pointing at their faces,
 Yeah.
 
 [00:11:25] Norm:  
-it's mostly the actor.
+It's mostly the actor.
 
 [00:11:27] Adam:  
 When James Cameron visited MythBusters, we talked a bunch about that, and he said, frankly, it's true. Actors have trouble acting in empty sets with no props around them. At the same time, there are also a lot of actors that really love the freedom of. It's only the performance.
@@ -584,28 +584,28 @@ It's like acting in front of a mirror.
 It's like a black box theater,
 
 [00:11:50] Adam:  
-right? And it's just it's really pure. And they can, because you don't have 75 people around holding shit up so that everything can happen perfectly. The actors can really concentrate and watch the performances and say, " I want to tweak this one, want to get this better, I want to do this right." And he said that you know that from a collaboration process, the actors found that really liberating.
+Right? And it's just it's really pure. And they can, because you don't have 75 people around holding shit up so that everything can happen perfectly. The actors can really concentrate and watch the performances and say, " I want to tweak this one, want to get this better, I want to do this right." And he said that you know that from a collaboration process, the actors found that really liberating.
 
 [00:12:11] Will:  
 So I mean, the argument for me in favor of making Andy what Andy Serkis does just and just go ahead and calling it acting,
 
 [00:12:11] Adam:  
-yeah,
+Yeah,
 
 [00:12:11] Will:  
-is that he's the only person that's performing at that level.
+Is that he's the only person that's performing at that level.
 
 [00:12:11] Adam:  
 Well, in that constraint that we've seen now, he's right now one of the masters of it. I mean, there are other people who are great physical performers, like Doug Jones, who has been in countless movies. If you look at his IMDb, he's been your favorite monster in every movie
 
 [00:12:35] Norm:  
-in video games. Nolan North
+In video games. Nolan North
 
 [00:12:35] Adam:  
 Mm-hmm. but also in this in Dawn of Planet of the Apes they have. Judy Greer plays one of the apes,
 
 [00:12:43] Norm:  
-and you would, who's Judy Greer?
+And you would, who's Judy Greer?
 
 [00:12:44] Adam:  
 Great Judy Greer is a as a actress who is a wonderful actress. She was on Californication, but she's been oh she played the
@@ -641,7 +641,7 @@ Judy Greer is a great unsung actress that like is amazing and always makes movie
 Okay,
 
 [00:13:21] Norm:  
-you're talking about the plot of the first.
+You're talking about the plot of the first.
 
 [00:13:22] Adam:  
 That might have been hyperbole that I just indulged in.
@@ -668,13 +668,13 @@ You were talking about the plot of the this last. The prequel to this Rise of th
 Yeah.
 
 [00:13:38] Norm:  
-which is the character from the
+Which is the character from the
 
 [00:13:49] Adam:  
 lead ape,
 
 [00:13:49] Norm:  
-right? And it's if you remember the original five Planet of the Apes movies, it was time travel. It was time paradox that brought it - about the Planet of the Apes.
+Right? And it's if you remember the original five Planet of the Apes movies, it was time travel. It was time paradox that brought it - about the Planet of the Apes.
 
 [00:14:02] Will:  
 Charlton Heston goes forward in time to a world that shouldn't exist because it hasn't been created yet. Because he had to bring the apes back in order to make the world exist. Spoilers.
@@ -701,7 +701,7 @@ Right.
 They condense that in this reboot, this 20th Century Fox reboot into two movies, basically. The Rise, which is Caesar's origins, which I think,
 
 [00:14:34] Will:  
-but there's no time travel.
+But there's no time travel.
 
 [00:14:36] Norm:  
 There's no time travel whatsoever.
@@ -716,13 +716,13 @@ No time travel whatsoever. The Rise of the Planet of the Apes movie is, I though
 Absolutely, and that that that tension between who you root for and the amount of empathy they manage to bring to the situation of a non-human entity on Earth,
 
 [00:15:05] Norm:  
-which is something that is throughout this entire second movie. There are two factions: it's the Apes who are now in a who have built up a colony and their own home, and the surviving humans, one out of every 500 who survived the simian flu. We as humans want to root for the humans, but also
+Which is something that is throughout this entire second movie. There are two factions: it's the Apes who are now in a who have built up a colony and their own home, and the surviving humans, one out of every 500 who survived the simian flu. We as humans want to root for the humans, but also
 
 [00:15:21] Adam:  
 You spend the whole movie wondering who you should be rooting for, or feeling like I want to root for them. Oh, now they're together. Oh, I don't know who to root for, and you. It's that tension is very real in the film
 
 [00:15:31] Norm:  
-because we're spoiling the very end of the movie. You realize the humans are peripheral. To the story of the movie, it is not a story about human survival.
+Because we're spoiling the very end of the movie. You realize the humans are peripheral. To the story of the movie, it is not a story about human survival.
 
 [00:15:40] Adam:  
 No, we all know where the story is going.
@@ -740,13 +740,13 @@ The main human characters, Jason Clarke and Keri Russell, and they just you. The
 They do. They literally leave a legacy with Caesar,
 
 [00:15:57] Norm:  
-and they teach him. It's more about informing him, right? And then about the apes learning about themselves,
+And they teach him. It's more about informing him, right? And then about the apes learning about themselves,
 
 [00:15:57] Adam:  
-yes,
+Yes,
 
 [00:15:57] Norm:  
-and how they build their society.
+And how they build their society.
 
 [00:16:04] Will:  
 So the concept, like the science fiction concept of we are not the first main self aware civilization on the planet, is one of my absolute favorites. Like the doing archaeology and realizing that there's oh hey wait there's whole other civilizations that came before us. And I'm not talking about like the Romans, but I'm talking about you know the giant cricket overlords or you know whatever. So do they explore that at all with this, or is that presumably there's another movie coming? Right? There's a third movie coming.
@@ -758,7 +758,7 @@ They have others.
 Oh yeah,
 
 [00:16:34] Adam:  
-they have others in the pipeline. They're planning to do more. I think this one's going to do great business.
+They have others in the pipeline. They're planning to do more. I think this one's going to do great business.
 
 [00:16:39] Norm:  
 Yes, I think it's a seven, and we both gave it a seven because it's spectacular. But unlike, for example, we did a spoiler cast for Edge of Tomorrow, a Tom Cruise movie, which I think is just a more fun film.
@@ -767,7 +767,7 @@ Yes, I think it's a seven, and we both gave it a seven because it's spectacular.
 Yeah,
 
 [00:16:39] Norm:  
-this movie I didn't feel it was tense and suspenseful and beautiful, but it didn't have the fun.
+This movie I didn't feel it was tense and suspenseful and beautiful, but it didn't have the fun.
 
 [00:16:59] Will:  
 Is it? Is it?
@@ -794,7 +794,7 @@ Can we do a little detour about the experience of watching the movie?
 Yeah, so this is
 
 [00:18:24] Adam:  
-this is a world premiere.
+This is a world premiere.
 
 [00:18:25] Will:  
 This is the first time you've been to a world premiere.
@@ -839,10 +839,10 @@ But it was set here.
 Oh, was
 
 [00:18:57] Will:  
-yeah. Wait,
+Yeah. Wait,
 
 [00:18:59] Adam:  
-no, wait a minute.
+No, wait a minute.
 
 [00:19:00] Will:  
 Yeah, they go on a date to Dolores Park and watch a movie.
@@ -896,7 +896,7 @@ You gotta go all the way back.
 You could go to the Birds if you wanted, but
 
 [00:19:25] Adam:  
-that's Bodega Bay. That's not San Francisco.
+That's Bodega Bay. That's not San Francisco.
 
 [00:19:26] Will:  
 Okay. Um.
@@ -917,22 +917,22 @@ Set here, or - and so the premiere is here. And when we say it's a world premier
 Yeah, they were all there
 
 [00:19:38] Norm:  
-for actors. They watch the movie possibly for the first time, unless they're heavily involved with the producing or the editing. In the world premiere, so someone who like Judy Greer, who is she's an ape in the movie, but she's not a main character. She's a supporting character. Doesn't have lines really at all.
+For actors. They watch the movie possibly for the first time, unless they're heavily involved with the producing or the editing. In the world premiere, so someone who like Judy Greer, who is she's an ape in the movie, but she's not a main character. She's a supporting character. Doesn't have lines really at all.
 
 [00:19:54] Will:  
 And I mean, I assume a lot of times they're just working on the movie and they're working on a green screen or in a mocap suit, yeah. And then they go away and come back and they see themselves as apes,
 
 [00:20:01] Norm:  
-yeah. So they get to watch it here, and it was at the Palace of Fine Arts, a lovely theater. It's one of the buildings that was made for the World's Fair,
+Yeah. So they get to watch it here, and it was at the Palace of Fine Arts, a lovely theater. It's one of the buildings that was made for the World's Fair,
 
 [00:20:01] Will:  
-yeah,
+Yeah,
 
 [00:20:01] Norm:  
 The first World's Fair here in San Francisco,
 
 [00:20:10] Adam:  
-and the home of the old Exploratorium.
+And the home of the old Exploratorium.
 
 [00:20:12] Norm:  
 Yes, exactly. A lovely theater done in 3D. And when I got there first of all, I decided what to wear to a premiere because I got to come. It's a world premiere. I got to wear a suit.
@@ -1004,7 +1004,7 @@ The fillet
 cut exactly. But because they can't get 800 people or pay for 800 people from production to watch the movie, I'm sure it would be nice if all the camera people who made the movie got to watch at the premiere. They have to fill the seats with the press people and also
 
 [00:21:23] Will:  
-people who win the radio shows.
+People who win the radio shows.
 
 [00:21:25] Norm:  
 Exactly. There were plenty of people there who won the radio shows, and they tell you to get there early. They park. Also, they had a full security detail there, telling people where to go, and a whole fleet of like black suburban SUVs, tinted windows in the back.
@@ -1016,7 +1016,7 @@ Yes, and I would I want to just tell you is yeah I'll let you continue, but I wi
 Yeah,
 
 [00:21:37] Adam:  
-and I was like, " Is this how I get out?" And the guy goes, " For you, it is." And then he opened the door for me and let me out. Sorry, go ahead.
+And I was like, " Is this how I get out?" And the guy goes, " For you, it is." And then he opened the door for me and let me out. Sorry, go ahead.
 
 [00:22:31] Norm:  
 Walked in, and they don't, like. We get the normal people get to sit in the back three rows and the front three rows. I'm more than happy to sit in one of those rows. You want to sit, obviously, in the center in the back. The other premiere I've been to was in the same place for the Game of Thrones premiere. So what they do is let the normal people. So I was surrounded by some journalists. This like some father and daughter who won a radio show contest were sitting next to me. Yeah. Okay. Totally fine. And then the middle like six rows were they put the actors in the center of those and buffer them.
@@ -1067,7 +1067,7 @@ Entertainment presented the movie. Said fewer than 10 people had seen that cut. 
 Okay.
 
 [00:23:44] Norm:  
-the director Matt Reeves
+The director Matt Reeves
 
 [00:23:45] Adam:  
 He came out and talked about the making the film.
@@ -1118,7 +1118,7 @@ I never heard back from him. I mean, look, he's a busy guy. He was directing * L
 She was so good in Mission Impossible Three,
 
 [00:25:00] Adam:  
-dude. Totally.
+Dude. Totally.
 
 [00:25:00] Will:  
 I was so bummed that like it was a key part. It's a Small
@@ -1145,7 +1145,7 @@ Yeah, man. I mean, that is just. He's born to play those roles.
 I'm going to go ahead and tell you
 
 [00:25:46] Adam:  
-for the love of the game.
+For the love of the game.
 
 [00:25:47] Will:  
 Right there is every spring in my house. We sit down, we load up Bull Durham. We watch Bull Durham. It is a phenomenal movie.
@@ -1184,13 +1184,13 @@ Ape parts.
 Yeah,
 
 [00:26:17] Norm:  
-right.  So to tie it back to when we talked about Tim Burton movie, those were actors in costumes and Rick Baker makeup. Here it's all motion capture.
+Right.  So to tie it back to when we talked about Tim Burton movie, those were actors in costumes and Rick Baker makeup. Here it's all motion capture.
 
 [00:26:24] Adam:  
 Yeah,
 
 [00:26:24] Norm:  
-and you, I think I don't know if it's with you. I spent the first 20% of the movie because apes are on screen a lot. It's all but mostly about the apes.
+And you, I think I don't know if it's with you. I spent the first 20% of the movie because apes are on screen a lot. It's all but mostly about the apes.
 
 [00:26:33] Adam:  
 Well, I spent half the movie.
@@ -1211,7 +1211,7 @@ back three rows. Okay,
 And then the rest of the movie,
 
 [00:26:47] Adam:  
-you were just on.
+You were just on.
 
 [00:26:48] Norm:  
 I was it was the suspension of disbelief.
@@ -1232,16 +1232,16 @@ Look at the history of fur and start with. I mean, it didn't start getting good 
 And that's a long time after Mighty Joe Young,
 
 [00:27:08] Will:  
-yeah,
+Yeah,
 
 [00:27:08] Adam:  
-which was also
+Which was also
 
 [00:27:11] Will:  
-that was pretty good,
+That was pretty good,
 
 [00:27:11] Adam:  
-yeah, yeah, pretty good. But so the fur was amazing. They played around a lot with bokeh with depth of field to make stuff really feel like you were looking at film of ape hands, and then the sound design of the rough hands touching, which was a key element in the film, was terrific. I thought that some of the animation of the apes swinging and landing.
+Yeah, yeah, pretty good. But so the fur was amazing. They played around a lot with bokeh with depth of field to make stuff really feel like you were looking at film of ape hands, and then the sound design of the rough hands touching, which was a key element in the film, was terrific. I thought that some of the animation of the apes swinging and landing.
 
 [00:27:37] Norm:  
 Didn't have weight?
@@ -1265,7 +1265,7 @@ Yeah, with the blood in his teeth.
 Oh my goodness, that was amazing.
 
 [00:28:24] Adam:  
-the best CG I've ever seen. Full stop, and everything in the frame is CG. By the way one of our builders on the on MythBusters, Joe worked on Iron Man one and two and a bunch of other Hollywood films, and he visited the set. All the exteriors were shot in Louisiana, and he visited the set, which was basically in this parking lot of the Ape Village.
+The best CG I've ever seen. Full stop, and everything in the frame is CG. By the way one of our builders on the on MythBusters, Joe worked on Iron Man one and two and a bunch of other Hollywood films, and he visited the set. All the exteriors were shot in Louisiana, and he visited the set, which was basically in this parking lot of the Ape Village.
 
 [00:28:48] Norm:  
 Oh, cool!
@@ -1277,7 +1277,7 @@ It's one of the most impressive sets he has ever seen in his life. That Caesar's
 full scale. They built
 
 [00:28:58] Adam:  
-wow full scale. The whole Ape Village was built full scale for all those shots, and they had actors moving among them, and they were placing them and everything. Yeah, it was very cool.
+Wow full scale. The whole Ape Village was built full scale for all those shots, and they had actors moving among them, and they were placing them and everything. Yeah, it was very cool.
 
 [00:29:07] Norm:  
 Yeah, the CG was fantastic. Of course, the final shot of the movie is up close, like looking into the camera,
@@ -1289,16 +1289,16 @@ looking, see, looking into Caesar's eyes.
 So, is this
 
 [00:29:17] Adam:  
-which is the opening shot too?
+Which is the opening shot too?
 
 [00:29:17] Will:  
 Is this the movie where Caesar loses control of the ape revolution and it starts to take a dark turn,
 
 [00:29:23] Norm:  
-and then kind of
+And then kind of
 
 [00:29:23] Will:  
-and they start hunting humans or not so much?
+And they start hunting humans or not so much?
 
 [00:29:26] Adam:  
 Yeah, we can leave a couple of things for.
@@ -1307,7 +1307,7 @@ Yeah, we can leave a couple of things for.
 Yeah, okay,
 
 [00:29:29] Adam:  
-but this is where the ball starts rolling. Let's put it that way.
+But this is where the ball starts rolling. Let's put it that way.
 
 [00:29:33] Will:  
 toward the human genocide.
@@ -1334,13 +1334,13 @@ And you're hearing news direct connections to the end of the last movie, the end
 Yeah,
 
 [00:30:36] Norm:  
-yeah, a very different movie from that. The rise of the planet of the apes.
+Yeah, a very different movie from that. The rise of the planet of the apes.
 
 [00:30:39] Adam:  
 Yeah,
 
 [00:30:40] Norm:  
-the story that they wanted to tell. Caesar. It's 10 years later.
+The story that they wanted to tell. Caesar. It's 10 years later.
 
 [00:30:43] Adam:  
 Yeah. Uh.
@@ -1352,16 +1352,16 @@ First of all, so Caesar's an old man. He's an old ape. It's generations have com
 He's beautiful. He's a beautiful characterization, and I love the way he stands. I love the way. Yeah, there is this beautiful way in which each of the apes has its own lope and its own carriage, and they really, really hold to it. So you just forget that you are. You forget that you are watching a tremendous amount of effort in special effects, and
 
 [00:31:10] Will:  
-that's the best thing you can say about effects. Yeah,
+That's the best thing you can say about effects. Yeah,
 
 [00:31:13] Norm:  
-exactly. And you believe that this is a world that can exist where apes can talk.
+Exactly. And you believe that this is a world that can exist where apes can talk.
 
 [00:31:16] Adam:  
 Totally
 
 [00:31:16] Norm:  
-right. It's not like oh, this is silly. Apes are talking. Like they acknowledge, oh my god, it's crazy. Apes are talking, but then you fall right into it. I like when we talked to Damon Lindelof when you interviewed him.
+Right. It's not like oh, this is silly. Apes are talking. Like they acknowledge, oh my god, it's crazy. Apes are talking, but then you fall right into it. I like when we talked to Damon Lindelof when you interviewed him.
 
 [00:31:26] Adam:  
 Yeah.
@@ -1391,7 +1391,7 @@ Yeah, it's an exercise in.
 Interesting. Well, I mean, trailers misleading you don't say
 
 [00:31:58] Norm:  
-exactly.
+Exactly.
 
 [00:31:58] Will:  
 They're trying to beat Transformers, right? It comes out next week, or for us next week?
@@ -1457,7 +1457,7 @@ I think so.
 I,
 
 [00:33:00] Norm:  
-so
+So
 
 [00:33:00] Will:  
 I just don't. I don't. I'm done with spoilers.
@@ -1487,7 +1487,7 @@ Yes, you can.
 Friendster,
 
 [00:33:31] Adam:  
-all of that.
+All of that.
 
 [00:33:32] Will:  
 The Live Journal, and all of these places. We are Pinterest. Pin us on Pinterest. We'd love that.
@@ -1502,7 +1502,7 @@ Yeah, yeah. We'll be back next week with another episode of Still Untitled. We'l
 Thanks, everybody. Bye,
 
 [00:33:42] Norm:  
-bye,
+Bye,
 
 [00:33:42] Will:  
-bye.
+Bye.

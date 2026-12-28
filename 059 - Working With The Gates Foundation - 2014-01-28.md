@@ -23,10 +23,10 @@ Norm, you just bought concert tickets.
 I know. I was in between podcasts.
 
 [00:00:11] Adam:  
-really
+Really
 
 [00:00:11] Will:  
-just a second.
+Just a second.
 
 [00:00:11] Norm:  
 Just as between podcasts.
@@ -74,7 +74,7 @@ he's an artist, designer, and the cool thing is they can program it so they know
 Oh,
 
 [00:00:49] Norm:  
-and they can target very specific people, and he can design it and just shoo it in.
+And they can target very specific people, and he can design it and just shoo it in.
 
 [00:00:53] Will:  
 I don't like that. I like my machines dumb and unfriendly. Like the worst, one of my least favorite things of the last year is when you buy a new piece of consumer electronics and instead of like saying, " Here is the EULA," it's all written in horrible lawyerese, and then it says, " This, this here is what this means." It means that if you don't like what we do, instead of suing us, you have to go to talk to a special man about how we disagree.
@@ -98,7 +98,7 @@ Yes,
 I've put in my yeah. At any rate,
 
 [00:01:40] Will:  
-yeah.
+Yeah.
 
 [00:01:41] Norm:  
 User interface.
@@ -116,7 +116,7 @@ What? What Neutral Milk Hotel.
 Ooh,
 
 [00:01:46] Adam:  
-what is that?
+What is that?
 
 [00:01:47] Norm:  
 Oh,
@@ -146,16 +146,16 @@ Oh, all right.
 They were
 
 [00:02:02] Will:  
-what, like mid 2000s, early
+What, like mid 2000s, early
 
 [00:02:04] Norm:  
 early 2000s,
 
 [00:02:05] Adam:  
-yes,
+Yes,
 
 [00:02:05] Norm:  
-yeah.
+Yeah.
 
 [00:02:06] Adam:  
 All right,
@@ -167,7 +167,7 @@ You had an interesting day yesterday, as I understand it,
 I had.
 
 [00:02:10] Will:  
-or well, for us it was yesterday. For people listening, it was like a week and a day ago.
+Or well, for us it was yesterday. For people listening, it was like a week and a day ago.
 
 [00:02:14] Norm:  
 I want to talk about technology. Was the [unclear: same].
@@ -182,7 +182,7 @@ the makers of mosquito nets and
 cures of malaria, and I mean, really, it is that they have given away, they've put more money into helping people than any other foundation in history,
 
 [00:02:41] Will:  
-and I love the approach that they take because they've taken a really data driven approach and said how many people can we help per dollar spent, and that's what they're like that that seems to be a large, and it's not ephemeral help.
+And I love the approach that they take because they've taken a really data driven approach and said how many people can we help per dollar spent, and that's what they're like that that seems to be a large, and it's not ephemeral help.
 
 [00:02:54] Adam:  
 No, it's not ephemeral help, and it's really basically that you know Bill Gates, the richest man in the world, has.
@@ -209,13 +209,13 @@ And applied that towards philanthropy. And Jamie and I are huge believers in the
 Oh yeah, you guys do do that,
 
 [00:03:49] Norm:  
-right? You don't have $1 billion to donate to charity,
+Right? You don't have $1 billion to donate to charity,
 
 [00:03:52] Adam:  
-right? But we do. We do have some science and some humor to bear. And just to briefly explain the myths that they wanted to dispel, a lot of people, and these aren't just things that the general public believes. Like Bill says that he gets. buttonholed by world leaders who believe this sometimes, which is things like giving money to a third world country is just pouring it into the hands of corrupt officials. That's one. Another is that
+Right? But we do. We do have some science and some humor to bear. And just to briefly explain the myths that they wanted to dispel, a lot of people, and these aren't just things that the general public believes. Like Bill says that he gets. buttonholed by world leaders who believe this sometimes, which is things like giving money to a third world country is just pouring it into the hands of corrupt officials. That's one. Another is that
 
 [00:04:16] Will:  
-that's true, right?
+That's true, right?
 
 [00:04:17] Adam:  
 No, oh, not at all. Okay, not even a little bit. In fact, the Gates Foundation takes it very seriously about making sure that they are actually getting value for the money they're putting in, and learning how to do that in the different places that they go.
@@ -269,7 +269,7 @@ Describe it.
 It's, uh -
 
 [00:06:14] Norm:  
-where in Seattle?
+Where in Seattle?
 
 [00:06:14] Will:  
 Is it glass?
@@ -299,7 +299,7 @@ I did not know that.
 Yeah,
 
 [00:06:33] Adam:  
-there's a monorail.
+There's a monorail.
 
 [00:06:35] Will:  
 It's one of the only functional monorails outside of Disney World in the world.
@@ -317,10 +317,10 @@ I don't know. I - it’s one of the greenest buildings in Washington, if not the
 Not difficult for Seattle, and yeah,
 
 [00:07:05] Will:  
-yeah. Well, Seattle's very green,
+Yeah. Well, Seattle's very green,
 
 [00:07:06] Adam:  
-right? But how do I put this? It felt the closest analog I have is having worked up at the ranch at the Lucasfilm ranch. It's like you're sitting there having lunch on the lawn at the ranch, and you look around and you realize I'm in the middle of a project generated by a very big thinker.
+Right? But how do I put this? It felt the closest analog I have is having worked up at the ranch at the Lucasfilm ranch. It's like you're sitting there having lunch on the lawn at the ranch, and you look around and you realize I'm in the middle of a project generated by a very big thinker.
 
 [00:07:26] Will:  
 Yeah.
@@ -332,13 +332,13 @@ Say what you will about George,
 Yeah.
 
 [00:07:28] Adam:  
-and I've said lots of things about him.
+And I've said lots of things about him.
 
 [00:07:30] Will:  
-you've talked a lot of smack about George,
+You've talked a lot of smack about George,
 
 [00:07:31] Adam:  
-but he is a giant thinker, and his projects are beautiful. It can be the ranch is a magnificent thing. Something like 800 people work up there, and you can't see any of their cars, and you can't see any of the buildings from any of the other buildings, and it feels like a beautiful, idyllic place. And he's built it to be a respite. The Bill and Melinda Gates Foundation feels like a similar level of really big thinking of how to build an organization that I mean the type of advanced humanitarian and philanthropic stuff that they do there is incredible. And the environment that they've created for what something like 1,200 people to do it in is also incredible, and that is a great confluence because it's self-generating in terms of the energy.
+But he is a giant thinker, and his projects are beautiful. It can be the ranch is a magnificent thing. Something like 800 people work up there, and you can't see any of their cars, and you can't see any of the buildings from any of the other buildings, and it feels like a beautiful, idyllic place. And he's built it to be a respite. The Bill and Melinda Gates Foundation feels like a similar level of really big thinking of how to build an organization that I mean the type of advanced humanitarian and philanthropic stuff that they do there is incredible. And the environment that they've created for what something like 1,200 people to do it in is also incredible, and that is a great confluence because it's self-generating in terms of the energy.
 
 [00:08:19] Will:  
 And like the thing that you notice when you go to Microsoft or Google or any of the kind of these places that tend to absorb the smart people is and it's unusual at least I feel like it's unusual for me. But you walk into one of these rooms and you realize that you're far from the smartest person in the room. Which I that kind of came out wrong, but the upshot is by building these environments for people to come work in, they are able to get people who are much more interested and are contributing at a much higher level.
@@ -347,7 +347,7 @@ And like the thing that you notice when you go to Microsoft or Google or any of 
 Absolutely,
 
 [00:08:49] Will:  
-are really really engaged, and it's a it is a like walking around Microsoft in the early 2000s, you had a very specific vibe that I don't think I've really felt other places, maybe Apple.
+Are really really engaged, and it's a it is a like walking around Microsoft in the early 2000s, you had a very specific vibe that I don't think I've really felt other places, maybe Apple.
 
 [00:09:00] Adam:  
 Right. Right. Right. So I will also say one of the things I noticed walking around, and we were walking around for a while with this wonderful guy who is Melinda's chief of staff and his kids. And I was saying, I, first of all, I noticed, " Wow, is that a genuine Banksy over there?" And he said, " Yeah." And I said, " I noticed something unusual about the art all over the walls here." And he said, " What?" And I said, " It's actually good. This is this is something." And he said, " That's really driven by Melinda, but that, you know, the - I normally hate public art, and I love art, but I think that most public art is total shit."
@@ -368,7 +368,7 @@ It's inoffensive and not interesting. And all of the art was genuinely challengi
 Well, the interesting thing about the Gates Foundation is the thing that is the problem for most people is not a problem for them,
 
 [00:10:16] Adam:  
-right?
+Right?
 
 [00:10:16] Will:  
 Like they don't getting the money isn't a problem.
@@ -383,10 +383,10 @@ How much time they have?
 They're cool,
 
 [00:10:20] Norm:  
-right? And be efficient with the money
+Right? And be efficient with the money
 
 [00:10:22] Will:  
-and where they can get the biggest impact. So, so did you get to spend time with Bill and Melinda?
+And where they can get the biggest impact. So, so did you get to spend time with Bill and Melinda?
 
 [00:10:27] Adam:  
 A little bit of time. They are obviously they are incredibly busy in a way that I don't think any of us will ever.
@@ -395,10 +395,10 @@ A little bit of time. They are obviously they are incredibly busy in a way that 
 For you to say that,
 
 [00:10:34] Adam:  
-right? So yeah, no, no, no. I mean, we you're
+Right? So yeah, no, no, no. I mean, we you're
 
 [00:10:37] Will:  
-right. Just to be clear, I thought I was busy, and then we met you and Jamie, and that's a level of busy that I didn't think existed. So like we're talking orders of magnitude.
+Right. Just to be clear, I thought I was busy, and then we met you and Jamie, and that's a level of busy that I didn't think existed. So like we're talking orders of magnitude.
 
 [00:10:49] Adam:  
 We are talking orders of magnitude. I mean, when we contacted them, their best day was actually tomorrow this week to get together, and I'm having surgery tomorrow, a minor surgery, but I'm having surgery, so I absolutely couldn't reschedule that. And they said, well, they could get together for 30 minutes on Tuesday, like. That's how busy they are.
@@ -431,7 +431,7 @@ He's moved all the no. He's moved much farther towards sainthood than Nixon coul
 Oh,
 
 [00:12:42] Norm:  
-the answer is always yes.
+The answer is always yes.
 
 [00:12:43] Will:  
 And just hold on, but just to be clear, the Bill Gates pitch is through all of technology one of the scariest because he has a reputation for taking a pitch, knowing more about the thing that you're pitching than you do when you take it, and then dismantling people. Well, so like people came out of his office broken after pitching products that didn't go well.
@@ -440,22 +440,22 @@ And just hold on, but just to be clear, the Bill Gates pitch is through all of t
 And. One of the things that they wanted, I felt here's where I got a little bit of confidence. One of the things they wanted us to participate in this for was to hopefully get the video to have more reach, to quote unquote,
 
 [00:13:16] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:13:16] Adam:  
-go more viral, and that is something that Jamie and I, I think, have a handle on in terms of what about our brand will make someone call up their friend and said, " Dude, go to YouTube and check this thing out."
+Go more viral, and that is something that Jamie and I, I think, have a handle on in terms of what about our brand will make someone call up their friend and said, " Dude, go to YouTube and check this thing out."
 
 [00:13:25] Unknown speaker:  
 Yeah,
 
 [00:13:25] Adam:  
-that's the trick. What is the thing that will make it be talked about rather than just be earnest or kind of funny?
+That's the trick. What is the thing that will make it be talked about rather than just be earnest or kind of funny?
 
 [00:13:32] Will:  
 Yeah,
 
 [00:13:32] Adam:  
-and that's where this joke fell, and I felt confident that I was pitching a joke that would achieve their ultimate goal.
+And that's where this joke fell, and I felt confident that I was pitching a joke that would achieve their ultimate goal.
 
 [00:13:38] Will:  
 And he's not a humorless guy. He is a funny guy.
@@ -470,13 +470,13 @@ Absolutely right. Right. That was yeah, totally, totally.
 But even more than that, the Jerry Seinfeld commercials that they did,
 
 [00:13:51] Adam:  
-yes,
+Yes,
 
 [00:13:51] Will:  
-which were absolutely just
+Which were absolutely just
 
 [00:13:52] Adam:  
-those were bizarre and amazing.
+Those were bizarre and amazing.
 
 [00:13:54] Will:  
 They are wonderful.
@@ -491,7 +491,7 @@ Full of whimsy.
 So we're almost done shooting, and the director says, Adam. Do you want to tell Bill the ideas you have? And I did, and he and Melinda conferred with each other through, you know, a secret language of eye contact. Obviously they've got to be quick on their feet, and they agreed to do them, and we shot it all three different ways, and all three of them are great. So I'm really looking forward to seeing what makes it. And I hope they go with all three because we had a great time. the staff up there that we worked with, both the social media and the video crews, the directors, everyone was fantastic. Like,
 
 [00:14:38] Will:  
-well, they had only the best people.
+Well, they had only the best people.
 
 [00:14:39] Adam:  
 I know that you could be listening to this and thinking, " Well, Adam has to say that because this is a public outreach thing, and he believes in the mission, and he would have to say that." But it's totally freaking true. These were great people to work with. It is really rare that we get pitched something that we instantly want to do. Number one, that we have time to do. Number two, and that the people we're working with get us, we get them, and doing it is really easy and fun. Number three, and this Fulfilled all of that.
@@ -512,10 +512,10 @@ Oh, it was so great.
 What was his presence like? Like when he,
 
 [00:15:08] Adam:  
-you know,
+You know,
 
 [00:15:10] Will:  
-is he tall?
+Is he tall?
 
 [00:15:10] Adam:  
 I no, he's not tall.
@@ -524,7 +524,7 @@ I no, he's not tall.
 I've only seen him on stage. So it’s tough to say.
 
 [00:15:13] Adam:  
-no, he's a little shorter than me.
+No, he's a little shorter than me.
 
 [00:15:15] Will:  
 Okay.
@@ -539,19 +539,19 @@ Wait, was he wearing heels?
 You know, how he interacted with people
 
 [00:15:23] Adam:  
-and it was look, I have some insight into this. I know what it's like to walk into a room and know that everyone in that room has been waiting for me and has they have some expectation about what it's going to be like to meet me. There's a lot of pressure,
+And it was look, I have some insight into this. I know what it's like to walk into a room and know that everyone in that room has been waiting for me and has they have some expectation about what it's going to be like to meet me. There's a lot of pressure,
 
 [00:15:40] Will:  
-yeah,
+Yeah,
 
 [00:15:40] Adam:  
 being in that position, and I know enough to know that it's 10 times that for Bill and Melinda that they get out of their car and they go and do something and they got to put a face on to meet the faces that they'll meet. They got to deal with this thing and they got to deal with the fact that everyone in the room is thinking about the fact that they're there and
 
 [00:15:56] Will:  
-they all want something. Like yeah,
+They all want something. Like yeah,
 
 [00:15:58] Adam:  
-even if you know, even if what they want is to not upset. Them or to make things easy for them, that is still a pressure on the person that it's happening to. So I'm very sensitive to that. So I, for one I seek to make the greeting really quick and bulleted so that we can get out and not to be standing around and staring at them. You know, that's so. It's all a long way of saying that Bill and Melinda showed up. They're among their staff that they've worked with a long time, and I just saw it, and we all saw it. Jamie and I were up there. We brought our executive producer for MythBusters, Dan Tapster, who’s great at helping us. Did that reading go well, or could we add something to that? And we did a couple more takes because of Dan's input, which was awesome. And we also brought Kristen Lomasney, our social media person, who was working with Bill and Melinda's social media person to make sure we get enough outreach for this. So we all made sure that we weren't just standing around staring at Bill and Melinda. But the ultimate goal was to get them in and out quickly. Yeah. Like I said, they're really busy, so it wasn't like we got to spend time hanging out or talking about stuff. It was this was all business. Okay.
+Even if you know, even if what they want is to not upset. Them or to make things easy for them, that is still a pressure on the person that it's happening to. So I'm very sensitive to that. So I, for one I seek to make the greeting really quick and bulleted so that we can get out and not to be standing around and staring at them. You know, that's so. It's all a long way of saying that Bill and Melinda showed up. They're among their staff that they've worked with a long time, and I just saw it, and we all saw it. Jamie and I were up there. We brought our executive producer for MythBusters, Dan Tapster, who’s great at helping us. Did that reading go well, or could we add something to that? And we did a couple more takes because of Dan's input, which was awesome. And we also brought Kristen Lomasney, our social media person, who was working with Bill and Melinda's social media person to make sure we get enough outreach for this. So we all made sure that we weren't just standing around staring at Bill and Melinda. But the ultimate goal was to get them in and out quickly. Yeah. Like I said, they're really busy, so it wasn't like we got to spend time hanging out or talking about stuff. It was this was all business. Okay.
 
 [00:17:04] Norm:  
 If I was meeting Bill Gates, it would be. The meter of like how much money this is costing them. Like when we hang out with you, Adam, the meter moves. Maybe not as fast as with Bill Gates.
@@ -569,13 +569,13 @@ I'm sure he hates hearing all that stuff.
 It's I mean clearly he wanted to be remembered something other than that,
 
 [00:17:38] Adam:  
-and boy, he has really done that. I told his staff about that great poster of all the lives that the foundation has saved, and at the bottom it says, " Suck it, Batman! This is what a billionaire does to help people." Like they've actually figured out that over all of the comic books and movies, Batman has helped something like 800 people.
+And boy, he has really done that. I told his staff about that great poster of all the lives that the foundation has saved, and at the bottom it says, " Suck it, Batman! This is what a billionaire does to help people." Like they've actually figured out that over all of the comic books and movies, Batman has helped something like 800 people.
 
 [00:17:57] Norm:  
 Superheroes
 
 [00:17:57] Adam:  
-and Bill is Bill and Melinda have like saved 6.1 million lives.
+And Bill is Bill and Melinda have like saved 6.1 million lives.
 
 [00:18:03] Will:  
 That's amazing.
@@ -605,16 +605,16 @@ They're making something. They're making it on a gigantic scale on terms that ar
 So I have one last question,
 
 [00:18:49] Adam:  
-yeah,
+Yeah,
 
 [00:18:49] Will:  
-and then we'll roll on to some other stuff. But when you usually when you shake someone's hand and when I shake someone's hand whose work I admire I kind of you kind of want to say, man, I really love X. What is X? What like? What's the? What's? Is it just? Oh, it's so nice to meet you. When you're introduced to Bill,
+And then we'll roll on to some other stuff. But when you usually when you shake someone's hand and when I shake someone's hand whose work I admire I kind of you kind of want to say, man, I really love X. What is X? What like? What's the? What's? Is it just? Oh, it's so nice to meet you. When you're introduced to Bill,
 
 [00:19:07] Adam:  
-what did I say? I said I shook his hand and I said it's really a pleasure to meet you. I'm a really big fan of your work. I'm that's
+What did I say? I said I shook his hand and I said it's really a pleasure to meet you. I'm a really big fan of your work. I'm that's
 
 [00:19:14] Will:  
-that's always a good way to go.
+That's always a good way to go.
 
 [00:19:15] Adam:  
 Very in and out with that. I appreciate personally, and I'll tell you this: if you meet me and you're wondering whether to play it cool or just to tell me that you're a fan, I prefer it if you tell me you're a fan.
@@ -638,28 +638,28 @@ You don't mind?
 No, and you know when I'm busy, if someone Is gonna just be quick about it. That's also great. Tell me that you're a fan, and we can move on. So that's my goal. We're meeting someone on that level of Bill and Melinda. I just wanted to be like, I'm a big fan of your work, and if we get to talk further, all of that is gravy. But I am not going to seek it out. Yeah, it's like I met Peter Gabriel years and years ago, and I always go back to this in my mind because I met him. I got to art direct a set that he was playing on, and then I got to hear him do a sound check of the song " Here Comes the Flood," which is one of my all time favorite Peter Gabriel songs. And then I went up to him afterwards, and I could see him see me coming, and I could see him while he was talking to someone seek to be generous and shake my hand. Available,
 
 [00:20:44] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:20:44] Adam:  
 available. But I could also see that it made him nervous because he's Peter Gabriel, and he's been meeting people he doesn't know for decades. And I remember every aspect of meeting him because he's so important to me. I remember that. Look on his face and my response to it when I meet people who I know that I represent something to them. However, on whatever level and whatever scale I represent, I recognize that I'm representing something to them, and it's just it's made me more bold and more reserved when I meet people that I admire. And I it's a fascinating thing because these people do stuff you admire. They're really busy. They're also
 
 [00:21:26] Will:  
-it's an awkward transaction for everyone involved. I mean, just to be clear,
+It's an awkward transaction for everyone involved. I mean, just to be clear,
 
 [00:21:29] Adam:  
-it is you're absolutely right. It's not just what it is.
+It is you're absolutely right. It's not just what it is.
 
 [00:21:30] Will:  
 When I walk up to somebody who I really admire and I want to introduce myself and say hi, it is awkward for me. I've been on the other side of that. It is also awkward on the other side,
 
 [00:21:41] Adam:  
-yeah,
+Yeah,
 
 [00:21:41] Will:  
-because you want to make the other person feel at ease, and sometimes it's you know it's a tough transaction
+Because you want to make the other person feel at ease, and sometimes it's you know it's a tough transaction
 
 [00:21:47] Adam:  
-that turns out to be the way.
+That turns out to be the way.
 
 [00:21:48] Will:  
 Let's come up.
@@ -695,7 +695,7 @@ Specifically at midnight was how to keep it as short as possible.
 That's true, right? That's absolutely true.
 
 [00:22:51] Adam:  
-because we're not going to be walking in the same direction, chatting about shit. I just wanted to get. I was on a bicycle.
+Because we're not going to be walking in the same direction, chatting about shit. I just wanted to get. I was on a bicycle.
 
 [00:22:56] Will:  
 Yeah. Yeah. Oh my God! She's scared shitless at that point. This crazy guy walked up to me and said he loved me, and then ran off.
@@ -704,7 +704,7 @@ Yeah. Yeah. Oh my God! She's scared shitless at that point. This crazy guy walke
 Crazy little white boy,
 
 [00:23:05] Will:  
-little ginger. On that note, yeah, I think that'll do it. We'll be back next week with another episode of Still Untitled: The Adam Savage Project.
+Little ginger. On that note, yeah, I think that'll do it. We'll be back next week with another episode of Still Untitled: The Adam Savage Project.
 
 [00:23:13] Adam:  
 Absolutely. Oh, we're going to link here to the Bill and Melinda Gates.
@@ -734,7 +734,7 @@ Bill Gates loves churros.
 Oh,
 
 [00:23:36] Norm:  
-from the Seinfeld thing.
+From the Seinfeld thing.
 
 [00:23:37] Will:  
 From the Seinfeld.

@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:20] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:20] Will:  
 Hey, welcome back, guys.
@@ -44,7 +44,7 @@ The one when we talk about stuff.
 Yeah,
 
 [00:00:35] Norm:  
-and things.
+And things.
 
 [00:00:36] Will:  
 Oh, okay, the stuff and things one.
@@ -155,7 +155,7 @@ Wow.
 That.
 
 [00:02:30] Will:  
-that that makes perfect sense, doesn't it?
+That that makes perfect sense, doesn't it?
 
 [00:02:32] Norm:  
 He determines the cadence of the way he talks, not the script.
@@ -185,10 +185,10 @@ We've been wanting to talk about Hunter Thompson.
 I so I bet we. My guess is that we've all come at Hunter Thompson from different places,
 
 [00:03:03] Adam:  
-yeah,
+Yeah,
 
 [00:03:03] Will:  
-because of slight differences in age and things like that. But I had a high school teacher hand me a copy of my high school English teacher my senior year after really loving On the Road and I want to say Electric Kool-Aid Acid Test, but it must have been the Right Stuff, is probably what they gave us, because I can't imagine she would have given us Electric Kool-Aid Acid Test in a small high school in the South.
+Because of slight differences in age and things like that. But I had a high school teacher hand me a copy of my high school English teacher my senior year after really loving On the Road and I want to say Electric Kool-Aid Acid Test, but it must have been the Right Stuff, is probably what they gave us, because I can't imagine she would have given us Electric Kool-Aid Acid Test in a small high school in the South.
 
 [00:03:22] Adam:  
 Bauhaus to Our House.
@@ -197,7 +197,7 @@ Bauhaus to Our House.
 Well, it was another Tom Wolfe. Yeah,
 
 [00:03:26] Adam:  
-yeah, that's another.
+Yeah, that's another.
 
 [00:03:26] Will:  
 It could have been Bauhaus to Our House, yeah, but I think it was probably Right Stuff. Okay, and then she said, " Hey, I'm not going to give you this officially. If your parents complain, I'm going to deny everything."
@@ -209,10 +209,10 @@ Brilliant. I like her already.
 You should read this. It's really good. And
 
 [00:03:39] Adam:  
-it was Fear
+It was Fear
 
 [00:03:40] Will:  
-and Loathing, in Las Vegas, not on the...
+And Loathing, in Las Vegas, not on the...
 
 [00:03:41] Adam:  
 Yeah, yeah, yeah.
@@ -251,16 +251,16 @@ It is not a property that would translate well to movie.
 Yeah. Yeah. As much as I love Gilliam and Depp, I thought that also Fear and Loathing in Las Vegas was in some places perfect and brilliant. Like Benicio del Toro is the perfect,
 
 [00:04:21] Will:  
-so good,
+So good,
 
 [00:04:21] Adam:  
 perfect lawyer. And I'm including that. I think Peter Boyle in the original, Where the Buffalo Roam,
 
 [00:04:29] Will:  
-with Bill Murray,
+With Bill Murray,
 
 [00:04:29] Adam:  
-with Bill Murray, is also a terrific lawyer.
+With Bill Murray, is also a terrific lawyer.
 
 [00:04:33] Will:  
 I think Where the Buffalo Roam is a better Hunter Thompson movie.
@@ -305,16 +305,16 @@ right?
 But it was it's terrifying now. I stayed there the first time I went to Vegas because it was all we could afford,
 
 [00:05:31] Adam:  
-right? Right,
+Right? Right,
 
 [00:05:31] Will:  
-and we didn't even stay in the actual hotel. We stayed in the cinderblock buildings out back.
+And we didn't even stay in the actual hotel. We stayed in the cinderblock buildings out back.
 
 [00:05:36] Adam:  
 Oh,
 
 [00:05:36] Will:  
-but just walking through the casino, through the circus thing, and the big it's nightmarish.
+But just walking through the casino, through the circus thing, and the big it's nightmarish.
 
 [00:05:40] Adam:  
 It's crazy.
@@ -338,10 +338,10 @@ It's I think it's a collection of the essays in a less condensed form than appea
 Yes,
 
 [00:06:29] Will:  
-because he was on he covered McGovern. I think
+Because he was on he covered McGovern. I think
 
 [00:06:31] Adam:  
-right.
+Right.
 
 [00:06:31] Will:  
 It's been a long time since I read those.
@@ -368,25 +368,25 @@ Because there's like four of those that end with.
 I'm trying to remember which one. At any rate, he was a huge fan of Jimmy Carter's, and it was amazing to read. Thompson actually loving a politician
 
 [00:06:58] Will:  
-because even the even when he was following McGovern he didn't he really didn't like what Humphrey Hoover
+Because even the even when he was following McGovern he didn't he really didn't like what Humphrey Hoover
 
 [00:07:04] Adam:  
-yeah no Humphrey Humphrey
+Yeah no Humphrey Humphrey
 
 [00:07:06] Will:  
 Herbert Humphrey
 
 [00:07:07] Adam:  
-yeah
+Yeah
 
 [00:07:07] Will:  
-yeah he detested him
+Yeah he detested him
 
 [00:07:09] Adam:  
 Hubert Humphrey
 
 [00:07:10] Will:  
-he sounds like a fake name
+He sounds like a fake name
 
 [00:07:11] Adam:  
 I know, no.
@@ -398,16 +398,16 @@ I can't believe we're talking about the esoterica of early '70s politics
 sorry
 
 [00:07:16] Will:  
-but no I mean his the descriptions of politicians and his unflinching way of calling bullshit on things that he thought were bullshit made him I mean at the time it was revolutionary now now everything that's come since has kind of reflected that I think
+But no I mean his the descriptions of politicians and his unflinching way of calling bullshit on things that he thought were bullshit made him I mean at the time it was revolutionary now now everything that's come since has kind of reflected that I think
 
 [00:07:33] Adam:  
-well and we should be clear that along with Tom Wolfe Hunter Thompson the two of them are absolutely described the two poles of what was in the mid '60s and early '70s referred to as the new journalism
+Well and we should be clear that along with Tom Wolfe Hunter Thompson the two of them are absolutely described the two poles of what was in the mid '60s and early '70s referred to as the new journalism
 
 [00:07:46] Will:  
-right
+Right
 
 [00:07:46] Adam:  
-and Thompson described it as gonzo journalism but the key difference between it and everything that came before it was that in their stories the journalist was Part of the story, they were not a fly on the wall. They were actively participating in the story. And Hell's Angels is a hilarious example. He even gets his ass kicked and stomped by a bunch of Hell's Angels in the middle of this book.
+And Thompson described it as gonzo journalism but the key difference between it and everything that came before it was that in their stories the journalist was Part of the story, they were not a fly on the wall. They were actively participating in the story. And Hell's Angels is a hilarious example. He even gets his ass kicked and stomped by a bunch of Hell's Angels in the middle of this book.
 
 [00:08:06] Will:  
 And in the middle of Hell's Angels and the Electric Kool Aid Acid Test, those two books cross paths.
@@ -422,7 +422,7 @@ because Ken Kesey's Merry Pranksters, who are on the hip of the yeah on the peak
 I forgot about that.
 
 [00:08:24] Will:  
-and also acid at the compound out in San Bernardino, wherever the hell that ended up being. So there's a point where Hunter Thompson appears in Tom Wolfe's book, and Tom Wolfe appears in Hunter Thompson's book.
+And also acid at the compound out in San Bernardino, wherever the hell that ended up being. So there's a point where Hunter Thompson appears in Tom Wolfe's book, and Tom Wolfe appears in Hunter Thompson's book.
 
 [00:08:34] Adam:  
 I totally did not realize at the time.
@@ -446,7 +446,7 @@ Well, it's it shaped my view on our entire political system,
 absolutely,
 
 [00:09:23] Will:  
-probably in a negative way.
+Probably in a negative way.
 
 [00:09:25] Adam:  
 There's there's in one of his books he actually has, and I always love this when an author does this. And I'm going to go off on a tiny tangent and say, from everything I've heard from people who knew him, being around Hunter was worse than he describes in his books.
@@ -464,7 +464,7 @@ because I mean, just to be clear, he had a reputation as being a prolific drug a
 Yeah,
 
 [00:10:09] Will:  
-all varieties, all shapes, all sizes, and usually mixed together. So the idea that he could turn in a linear manuscript is pretty like it's a testament to the level of interesting that he was.
+All varieties, all shapes, all sizes, and usually mixed together. So the idea that he could turn in a linear manuscript is pretty like it's a testament to the level of interesting that he was.
 
 [00:10:22] Adam:  
 Well, he's a real writer.
@@ -479,13 +479,13 @@ I mean, he's a genuinely real writer. I mean, I love this two things about him b
 I never saw, I never read that,
 
 [00:10:36] Adam:  
-and he reviews it from the standpoint of what he set out to do, and he considers it an abject failure, considering what he set out to do.
+And he reviews it from the standpoint of what he set out to do, and he considers it an abject failure, considering what he set out to do.
 
 [00:10:44] Will:  
 He went out,
 
 [00:10:44] Adam:  
-but a total success in a completely different realm and opened up to him whole new vistas of what he could do.
+But a total success in a completely different realm and opened up to him whole new vistas of what he could do.
 
 [00:10:49] Norm:  
 What was the difference?
@@ -500,7 +500,7 @@ It's one of the great books of the 20th century.
 Totally, I you laugh all the way through it is horrifying and amazing and just it's brilliantly written. The other one I remember and this stuck with me forever was he was reviewing newspaper writing in general, which he had very little patience for, and he said,
 
 [00:11:26] Will:  
-and he was a former newspaperman.
+And he was a former newspaperman.
 
 [00:11:27] Adam:  
 Yeah, yeah.
@@ -524,10 +524,10 @@ So, and I don't know if kids in these days are actually inculcated with this, bu
 Okay,
 
 [00:11:57] Adam:  
-the inverse pyramid form, in which you started out with the broadest piece of information, and you slowly, through the course of the story, got more and more specific as you went. And I remembered that from grade school and laughed when he wrote, " The world is packed with reporters who have, you know, stolen hundreds of thousands of dollars, abusing the reverse pyramid form." His analysis of other writers, I think he also had great respect and also interesting critique for Tom Wolfe's style of writing. And
+The inverse pyramid form, in which you started out with the broadest piece of information, and you slowly, through the course of the story, got more and more specific as you went. And I remembered that from grade school and laughed when he wrote, " The world is packed with reporters who have, you know, stolen hundreds of thousands of dollars, abusing the reverse pyramid form." His analysis of other writers, I think he also had great respect and also interesting critique for Tom Wolfe's style of writing. And
 
 [00:12:28] Will:  
-well, to be clear, Tom Wolfe and Hunter Thompson and Tom Wolfe are kind of you said they're polar opposites of the new journalism, but they're also one axis off of each other.
+Well, to be clear, Tom Wolfe and Hunter Thompson and Tom Wolfe are kind of you said they're polar opposites of the new journalism, but they're also one axis off of each other.
 
 [00:12:36] Adam:  
 Absolutely.
@@ -545,7 +545,7 @@ I've read this one, but I don't remember this one.
 So he,
 
 [00:13:16] Will:  
-and this is in the '60s. Is he Muhammad Ali?
+And this is in the '60s. Is he Muhammad Ali?
 
 [00:13:19] Adam:  
 This is I think in the early '70s. Okay, Muhammad Ali is at his peak, and he is Muhammad Ali. He's no longer Cassius Clay. He's a clean living Muslim man, and he's got his entourage, and his entourage doesn't want him to have anything to do with filthy drug add drug-addled Hunter Thompson. Yeah, and he's in town, and he somehow manages to arrange a late night interview while Ali's manager isn't there.
@@ -554,7 +554,7 @@ This is I think in the early '70s. Okay, Muhammad Ali is at his peak, and he is 
 That's gold,
 
 [00:13:46] Adam:  
-right? Yeah. So they get into the same room, and it's like you know midnight, and Ali shouldn't even be awake according to his training schedule. And he and Thompson start talking, and they're having a great time. They totally get along great. And Thompson is giving him advice for how he should like big up his image, and he says, " Wait a minute, I've got it. I've got it in my room. I'm going to bring it back." And he goes into his room, and he's got some of his people there, right? He goes into his room, and he comes back in a gorilla mask.
+Right? Yeah. So they get into the same room, and it's like you know midnight, and Ali shouldn't even be awake according to his training schedule. And he and Thompson start talking, and they're having a great time. They totally get along great. And Thompson is giving him advice for how he should like big up his image, and he says, " Wait a minute, I've got it. I've got it in my room. I'm going to bring it back." And he goes into his room, and he's got some of his people there, right? He goes into his room, and he comes back in a gorilla mask.
 
 [00:14:21] Will:  
 Hunter Thompson.
@@ -587,7 +587,7 @@ When he was on the campaign trail and was he was on the buses and planes with th
 Yeah, yeah,
 
 [00:15:08] Will:  
-and the people from New York Times and the Washington Post and all the real newspapers,
+And the people from New York Times and the Washington Post and all the real newspapers,
 
 [00:15:14] Adam:  
 yeah,
@@ -599,7 +599,7 @@ like what the fuck is this drug-addled asshole doing on the plane with us? Becau
 yeah,
 
 [00:15:31] Will:  
-which I want to say was called Fear and Loathing in Kentucky Derby, but I don't think that was it.
+Which I want to say was called Fear and Loathing in Kentucky Derby, but I don't think that was it.
 
 [00:15:36] Adam:  
 Yeah, I don't think that was it. And he goes there with Steadman, right?
@@ -614,7 +614,7 @@ Yeah, he picks up because if I remember correctly, Ralph Steadman at the end of 
 That's right,
 
 [00:15:48] Adam:  
-with not enough money to get a...
+With not enough money to get a...
 
 [00:15:50] Will:  
 Right, no no wallet, no ID, no money, no shoes. And Steadman is the illustrator who did the. Ink drawings
@@ -623,7 +623,7 @@ Right, no no wallet, no ID, no money, no shoes. And Steadman is the illustrator 
 Yes.
 
 [00:15:58] Will:  
-that everybody associates with us.
+That everybody associates with us.
 
 [00:15:59] Adam:  
 So when you look at the cover that you're thinking of in your head of Fear and Loathing in Las Vegas, that's Ralph Steadman.
@@ -650,7 +650,7 @@ Yeah.
 And it's definitely if you like Hunter Thompson, you should go read the seven things. Gives you a completely different perspective on what it was like being on the inside, but still the outside of that level of manic
 
 [00:16:49] Adam:  
-yeah
+Yeah
 
 [00:16:49] Will:  
 insanity.
@@ -659,7 +659,7 @@ insanity.
 So when Hunter killed himself and the funeral was happening in Aspen. The T-shirts - they printed up some memorial T-shirts for him, which was his sign, which is a little fist inside holding a peyote button
 
 [00:17:07] Will:  
-with a knife out of the top.
+With a knife out of the top.
 
 [00:17:08] Adam:  
 Yeah, and I wore - I somebody gave me one of those shirts very graciously, and I wore it on the show on MythBusters. And I got a lovely, lovely letter from Hunter's widow.
@@ -740,10 +740,10 @@ filtered through Bill Murray.
 Filtered through Bill Murray, and then Adam Savage, third generation quote. So the casting's a little smaller,
 
 [00:19:07] Will:  
-right? And probably we got a word or two wrong,
+Right? And probably we got a word or two wrong,
 
 [00:19:09] Adam:  
-right? Exactly.
+Right? Exactly.
 
 [00:19:09] Norm:  
 What's the recommended reading outside of Fear and Loathing?
@@ -758,7 +758,7 @@ It's dessert.
 It is. I would start with Hell's Angels. Hell's Angels is a short little book. It's
 
 [00:19:33] Will:  
-oh no, it's big.
+Oh no, it's big.
 
 [00:19:33] Adam:  
 Is it?
@@ -833,7 +833,7 @@ and he. So some of the other stuff that he's he wrote later on, I think it was i
 Yeah,
 
 [00:21:11] Will:  
-and Hunter Thompson was there on the other side of that. He gloated through Watergate.
+And Hunter Thompson was there on the other side of that. He gloated through Watergate.
 
 [00:21:16] Adam:  
 Oh yeah,
@@ -899,13 +899,13 @@ Yes, right next to the Great American Music Hall. Yes, he worked as the night gu
 Wow.
 
 [00:22:47] Will:  
-the essays are the most interesting. Like the essays, Fear and Loathing is a wonderful novel. The essays are fascinating because they kind of give you a glimpse into what at the time seemed like a radicalized version of American journalism, and today is just what's on Gawker or Jezebel,
+The essays are the most interesting. Like the essays, Fear and Loathing is a wonderful novel. The essays are fascinating because they kind of give you a glimpse into what at the time seemed like a radicalized version of American journalism, and today is just what's on Gawker or Jezebel,
 
 [00:23:02] Adam:  
-yeah,
+Yeah,
 
 [00:23:03] Norm:  
-and overdone and kind of perverted in some ways.
+And overdone and kind of perverted in some ways.
 
 [00:23:08] Will:  
 Well, no one has that. The voice is a very unique thing, and he had a very unique voice.

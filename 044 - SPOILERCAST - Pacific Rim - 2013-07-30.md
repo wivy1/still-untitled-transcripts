@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Adam:  
 Sorry about that. I was texting.
@@ -23,7 +23,7 @@ Bad form. Okay, so before we even start, I'm going to warn people that upstairs 
 Yes,
 
 [00:00:17] Will:  
-they're adding lights to your attic. Not a euphemism.
+They're adding lights to your attic. Not a euphemism.
 
 [00:00:19] Adam:  
 My loft space, yes, my loft space is getting some fluorescent light to become a more viable storage place, and we'll take a tour up there at some. point.
@@ -77,10 +77,10 @@ In addition to having written most of the episodes of Kojak, my mom's ex-husband
 This is a conversation for another day. My dad lived in the attic when he was a kid, so he had like his room in this rambling split-level farmhouse was the was upstairs. So there was only a space about three feet wide in the middle that he could actually stand up in. By the time he was like 12,
 
 [00:02:24] Adam:  
-like Greg Brady's room,
+Like Greg Brady's room,
 
 [00:02:25] Will:  
-kind of like Greg Brady's room, yeah. But it was all dormer edges, and you went out to the edge, and there were.
+Kind of like Greg Brady's room, yeah. But it was all dormer edges, and you went out to the edge, and there were.
 
 [00:02:30] Norm:  
 I watched that show.
@@ -170,7 +170,7 @@ I'm I, Why am I not surprised?
 Well, if we're talking about things that are scaled big and small,
 
 [00:04:21] Will:  
-oh wow,
+Oh wow,
 
 [00:04:21] Norm:  
 Ah, that was a stretch.
@@ -251,7 +251,7 @@ I haven't seen a movie this widely reviewed in a while.
 Yeah there are some people like, ah, what a ridiculous, stupid movie. But for the most part, it seems to me. I mean, and
 
 [00:05:57] Will:  
-just to be clear, I came out and said, " What a ridiculous, stupid movie!"
+Just to be clear, I came out and said, " What a ridiculous, stupid movie!"
 
 [00:05:58] Adam:  
 Well, I mean, it's. I'm called back to a memory I had at a cocktail party years and years ago. Con Air had just come out. I went to see it and enjoyed the spit out of it.
@@ -266,7 +266,7 @@ Con Air is inexorably what it is, right?
 This is Wesley Snipes, and
 
 [00:06:16] Adam:  
-no, no, this is Nicolas Cage, Steve Buscemi, John.
+No, no, this is Nicolas Cage, Steve Buscemi, John.
 
 [00:06:21] Will:  
 I'm thinking of Passengers.
@@ -275,7 +275,7 @@ I'm thinking of Passengers.
 It's a Bruckheimer film.
 
 [00:06:22] Adam:  
-yeah, it's a Bruckheimer film. So John Malkovich, it's a great movie.
+Yeah, it's a Bruckheimer film. So John Malkovich, it's a great movie.
 
 [00:06:26] Norm:  
 The plane crashes in Vegas.
@@ -314,22 +314,22 @@ right? Right.
 And they had a room that had a vault behind like bars of just stacks of it must have been several hundred million dollars in fake money wrapped in perfect. And it was just like
 
 [00:07:32] Unknown speaker:  
-the Dark Knight Rises.
+The Dark Knight Rises.
 
 [00:07:33] Will:  
-it was like the back of a of an armored car not like duffel bags that was amazing
+It was like the back of a of an armored car not like duffel bags that was amazing
 
 [00:07:39] Adam:  
-awesome so anyway Con Air back to this Con Air just come out
+Awesome so anyway Con Air back to this Con Air just come out
 
 [00:07:42] Will:  
-we're in a segue for yeah
+We're in a segue for yeah
 
 [00:07:44] Adam:  
-we're in a segue to a segue
+We're in a segue to a segue
 
 [00:07:46] Will:  
-yeah
+Yeah
 
 [00:07:46] Adam:  
 I am at a cocktail party and there's a guy there going ah Con Air no again I remind you it had just come out like three days before. What a piece of shit that movie was! God, I hated it. And I, it occurred to me, and I asked, " You have to tell me what you were expecting."
@@ -341,7 +341,7 @@ Yeah,
 because I got precisely what I paid my $10 for. Con Air was exactly as advertised, and Pacific Rim is exactly as advertised. It is a genre film. The plot is an arrow. It is, and it is a just a beautiful ride. I've loved it each time that I've seen it. I love that Guillermo writes strong female characters. Mako is a terrific character
 
 [00:08:31] Norm:  
-and great casting.
+And great casting.
 
 [00:08:32] Will:  
 It's but it's if you if it's not like the trailers for this movie depicted a touching love story and a tale of personal growth and development over a tragic setting of a war against some sort of undisclosed monsters. This is a movie about giant robots beating the shit out of giant monsters.
@@ -353,7 +353,7 @@ Yes, yes. In interesting ways,
 Yeah, totally interesting ways. The boat is such a great bit
 
 [00:08:54] Will:  
-when he picks up the yeah,
+When he picks up the yeah,
 
 [00:08:55] Adam:  
 picks up the boat and uses it as a club.
@@ -374,7 +374,7 @@ Right, right. I also point out that wait, I lost the thread.
 Cult hit
 
 [00:09:16] Norm:  
-the boat the way interesting ways.
+The boat the way interesting ways.
 
 [00:09:18] Adam:  
 Oh, right. Sorry. Is that unlike let's say a Michael Bay film? Guillermo doesn't abandon you during the action sequences, and I mean this. Michael Bay's films, and it's terrifically used in a movie like The Rock, where in the action sequence things are cutting so fast and furious that you kind of lose track of where you are. Now, I would defend The Rock as just one of the best.
@@ -425,7 +425,7 @@ But I think is that part of that is because as older viewers, like I, if I was 1
 It could be
 
 [00:10:57] Will:  
-because I don't have connections with robots.
+Because I don't have connections with robots.
 
 [00:10:59] Adam:  
 I still think of it as a really crucial. And to me, it's a sign of a great director that I'm never abandoned in the physical space, even in small scenes, even in rooms. There are some directors who just don't know how to tell you where you are in the room, and you cutting back to a reverse angle. You're like, what is that shot?
@@ -440,7 +440,7 @@ Sunset behind it, and the stream running through. Yeah, I really I enjoyed the s
 Well, the bioluminescence stuff, like very clearly, these are monsters that came from the bottom of the ocean. Even if they came from some parallel dimension or through some sort of horrible wormhole or something like that, like these are deep sea monsters. It had it's funny because it made me think of the sequence in Episode One when they go through the center of Naboo,
 
 [00:11:55] Adam:  
-right?
+Right?
 
 [00:11:56] Will:  
 And it's like to me that was my least favorite part of that movie, which I know is you know I don't mean to dig up old stuff.
@@ -452,7 +452,7 @@ That's a high bar, by the way.
 Least favorite part of Episode One, but those monsters didn't feel real. It felt like oh, we need to have the joke about there's always a bigger fish,
 
 [00:12:11] Adam:  
-right?
+Right?
 
 [00:12:11] Will:  
 And we got to have a small fish and a medium fish and a big fish,
@@ -494,7 +494,7 @@ Well, you've also read about how how like in order for that giant robot to move 
 Of course,
 
 [00:13:09] Norm:  
-right? Yeah. One of our friends said, you know, it was a missed opportunity. The robot should have high-fived or fist bumped after beating up a monster together. That would have been a big
+Right? Yeah. One of our friends said, you know, it was a missed opportunity. The robot should have high-fived or fist bumped after beating up a monster together. That would have been a big
 
 [00:13:18] Adam:  
 That's hilarious.
@@ -509,19 +509,19 @@ I also really sorry. Go ahead.
 Oh, in terms of the creature design, when they were designing the monsters, because you only see four or five monsters,
 
 [00:13:29] Adam:  
-yeah,
+Yeah,
 
 [00:13:29] Norm:  
-but they designed hundreds of them in preparation for the movie, and they had like an internal battle royale where they you know picked chose two and they
+But they designed hundreds of them in preparation for the movie, and they had like an internal battle royale where they you know picked chose two and they
 
 [00:13:39] Will:  
-you mean they had like drawings on the sketchboard? Yeah. Like, do you like this one or this one better?
+You mean they had like drawings on the sketchboard? Yeah. Like, do you like this one or this one better?
 
 [00:13:42] Adam:  
 Wow,
 
 [00:13:43] Norm:  
-right?
+Right?
 
 [00:13:43] Will:  
 That's awesome.
@@ -539,19 +539,19 @@ That is not a question. I know the answer to.
 Okay, because I know that
 
 [00:14:07] Adam:  
-they did the robots.
+They did the robots.
 
 [00:14:07] Will:  
 I know that Legacy did the suits, the armor for the pilots,
 
 [00:14:10] Adam:  
-the exosuits.
+The exosuits.
 
 [00:14:11] Will:  
 The exosuits
 
 [00:14:13] Adam:  
-and a bunch of props. I know that Mike Elizalde over at Spectral Motion did things like the ticks that were on the
+And a bunch of props. I know that Mike Elizalde over at Spectral Motion did things like the ticks that were on the
 
 [00:14:20] Will:  
 Okay.
@@ -563,13 +563,13 @@ Those moving ticks and stuff like that.
 The other stuff, the fleas, yeah,
 
 [00:14:24] Adam:  
-yeah. You know, a film like this probably has reached out to half a dozen effects companies
+Yeah. You know, a film like this probably has reached out to half a dozen effects companies
 
 [00:14:30] Will:  
 I got it, yeah.
 
 [00:14:30] Adam:  
-to do finishing work and stuff like that. But
+To do finishing work and stuff like that. But
 
 [00:14:33] Norm:  
 and those clawing ticks, what a great little concept! They have parasites and a great like. Let's not do what Godzilla 1998, Roland Emmerich Godzilla did when have you know she's pregnant and have like the Jurassic Park you know. homage.
@@ -584,10 +584,10 @@ Oh, did it really? Oh, right.
 Yeah, because Cloverfield had
 
 [00:14:51] Adam:  
-all
+All
 
 [00:14:51] Will:  
-the things. Yeah.
+The things. Yeah.
 
 [00:14:53] Adam:  
 I also loved. There's a scene where Mako and Charlie Hunnam are talking, and in the background, Gipsy Danger - it's a great name - is having its chest reattached, and you see the backside of it. From an engineering perspective, they really worked hard to create a narrative of construction and design on the thing that would hold up to some scrutiny.
@@ -599,10 +599,10 @@ Well, they felt like real things that would actually work in the real world, eve
 Yeah.
 
 [00:15:29] Will:  
-probably impractical,
+Probably impractical,
 
 [00:15:30] Adam:  
-right? But I mean, they put them on gantries that are similar to what they transport the space shuttle on and the Jupiter rockets on.
+Right? But I mean, they put them on gantries that are similar to what they transport the space shuttle on and the Jupiter rockets on.
 
 [00:15:39] Norm:  
 Yeah, people are like looking at the helicopters that would drop them. Oh, the load capacity of that helicopter is 100 tons. Yeah, exactly. You need X number to actually carry that. They did some math.
@@ -614,16 +614,16 @@ If you're doing math, I'd say you know you're thinking, look. It's just, it is a
 So then, to loop back around,
 
 [00:16:00] Adam:  
-yeah,
+Yeah,
 
 [00:16:00] Will:  
-there was a lot of nitpicking. Like it was a film that critics came out and were like, " Well, you know, blah blah blah," didn't have character development. Why were they building the wall? Blah blah. There was a lot of stuff as with any giant action movie that hundreds of people touch. There is some stuff that doesn't make sense.
+There was a lot of nitpicking. Like it was a film that critics came out and were like, " Well, you know, blah blah blah," didn't have character development. Why were they building the wall? Blah blah. There was a lot of stuff as with any giant action movie that hundreds of people touch. There is some stuff that doesn't make sense.
 
 [00:16:16] Adam:  
 Yeah,
 
 [00:16:16] Will:  
-like why are they building the big walls when the monsters can mow through them in, let's say, 30 minutes, an hour?
+Like why are they building the big walls when the monsters can mow through them in, let's say, 30 minutes, an hour?
 
 [00:16:20] Adam:  
 They discover that during the course of the film, I suppose.
@@ -641,7 +641,7 @@ Well, and also, Guillermo was very specific about not wanting it to be a militar
 I love that each of the. I mean, I wish that the Russian robot and the Asian one, the Chinese one, had had more got more screen time and we're just
 
 [00:16:59] Adam:  
-and I love the design of those. I love the idea that triplets could control three arms. Right.
+And I love the design of those. I love the idea that triplets could control three arms. Right.
 
 [00:17:03] Norm:  
 Yeah. And the Russian one was like very like heavy and built. and that one was sturdy and had this headbutt.
@@ -671,7 +671,7 @@ Yeah.
 Right. So they have a Tremendous amount of intellectual understanding of how to clothe people in armor in ways where the actors don't like start to freak out after a couple of hours, and keep them light, keep them easy to make. The Russian suits - I don't know if you remember in the film, this thing comes down, so the actors. There were two helmets, one that that active actively moved on, and then as soon as that shot was done, they gave the actors actual video goggles so they could see what was going on. At Comic Con, I ran into the guy that played Charlie's brother in the opening scene, the one who gets plucked out, and he was telling me that those that gimbal rig that they were riding on,
 
 [00:18:35] Will:  
-and all of that
+And all of that
 
 [00:18:37] Norm:  
 Was that practical?
@@ -692,10 +692,10 @@ He told me that that gimbal that they were riding on was an absolutely terrifyin
 I have to imagine you were in there just flailing around like. Well, like a
 
 [00:18:53] Adam:  
-well, your feet are bolted into this elliptical machine,
+Well, your feet are bolted into this elliptical machine,
 
 [00:18:55] Will:  
-yeah.
+Yeah.
 
 [00:18:55] Adam:  
 Effective, right? And then your arms are bolted to these things that look like they're helping you move, but they're just allowing you full full motion. He said the guys playing in the Russian ship that got flooded with water were just beat to hell. I mean, and I mean, the actors had so much fun in it.
@@ -731,7 +731,7 @@ with the credit sequence. Theres like one theme that's every time they get into 
 Right.
 
 [00:19:54] Norm:  
-but when they transition to the Russians, it changed like a more Russian anthem theme. So like they really personalized that.
+But when they transition to the Russians, it changed like a more Russian anthem theme. So like they really personalized that.
 
 [00:20:02] Adam:  
 I also loved the fact that most of the master shots felt. You know how when you look at Star Wars and then you go look at the Ralph McQuarrie drawings, you can see where they started and where they ended, right? And actually, I think that the advent of CG, one of the things that has we have benefited from, and if you look at the difference between Episode One Star Wars and Episode Two. Episode Two is not much better, but visually it's stunning. I defend that Episode Two is gorgeous if you watch it with the sound off, and it's stunning because the master shots all really do look like production paintings, where it's not too much going on in each frame. You really your eye is going where it needs to go, but there's a huge amount of detail. And Pacific Rim and Every master shot feels like a beautiful production painting. Tokyo in the distance, the monsters, the water, the rain. ,
@@ -740,13 +740,13 @@ I also loved the fact that most of the master shots felt. You know how when you 
 Oh even even the sets. The sets are decorated so nicely. You like you can tell. The one of the things I love about a movie like that is that, and this was something that was lacking in Prometheus, is when you're in a different person's cabin, you know whose cabin you're in based on the effects in the room, and it's something I didn't really appreciate until we started talking to you about movies, and it's kind of shifted the way I watch movies. Like I was watching Pacific Rim during the flashback scene where Mako meets Idris Elba. I'm looking at the coat on those close ups, and there's just this gorgeous cross stitch on the edge of the blue coat. I was like, this is very very clearly a young girl's coat in Japan.
 
 [00:21:32] Adam:  
-and that girl,
+And that girl,
 
 [00:21:32] Will:  
-yeah,
+Yeah,
 
 [00:21:33] Adam:  
-that girl. So actually, we should call out that sequence. And again, spoiler alert on this, but the scene where you see Mako as a little girl is one of the most beautiful scenes I've seen in the middle of an action movie ever. It is. It feels right out of a comic book.
+That girl. So actually, we should call out that sequence. And again, spoiler alert on this, but the scene where you see Mako as a little girl is one of the most beautiful scenes I've seen in the middle of an action movie ever. It is. It feels right out of a comic book.
 
 [00:21:48] Will:  
 People were crying.
@@ -764,7 +764,7 @@ He has a history. It is that scene really sets the tone for, I think, just what 
 And then her turn, when she sees Idris Elba climb out of the helmet and it's like the radiant light behind him,
 
 [00:22:16] Adam:  
-yeah,
+Yeah,
 
 [00:22:16] Norm:  
 that hero scene. Yeah.
@@ -803,10 +803,10 @@ The white ones are gorgeous.
 And the fact that the water filling up.
 
 [00:22:52] Adam:  
-the fluid. Yeah, that was neat. The double visor - I love that bit. The weird yellow water coming down -
+The fluid. Yeah, that was neat. The double visor - I love that bit. The weird yellow water coming down -
 
 [00:22:58] Will:  
-it was supposed to be some sort of like. It doesn't even matter. It just looked cool.
+It was supposed to be some sort of like. It doesn't even matter. It just looked cool.
 
 [00:23:00] Adam:  
 I have no idea.
@@ -839,7 +839,7 @@ Right, right.
 Because
 
 [00:24:21] Adam:  
-well, do you remember in the original? It's funny. I was thinking about this. Sorry, go ahead.
+Well, do you remember in the original? It's funny. I was thinking about this. Sorry, go ahead.
 
 [00:24:24] Will:  
 No, no, no. That's it. That was it.
@@ -875,7 +875,7 @@ Nuclear war, yeah,
 yeah,
 
 [00:25:09] Norm:  
-and it evokes all that stuff, but its celebrated now, and we have all this you know like 9/11 imagery when we talk about Superman and
+And it evokes all that stuff, but its celebrated now, and we have all this you know like 9/11 imagery when we talk about Superman and
 
 [00:25:16] Adam:  
 Superman, yeah, the Man of Steel.
@@ -977,7 +977,7 @@ At the Premiere. He got a very grateful round of applause. Everyone was like, " 
 Oh, and well, yeah, and then the post credit thing was where's my other shoe? It's so good. So good. So dumb.
 
 [00:27:29] Norm:  
-and what I hope is that people, if they watch Pacific Rim and like it, they go back and watch Hellboy again and Hellboy one and two.
+And what I hope is that people, if they watch Pacific Rim and like it, they go back and watch Hellboy again and Hellboy one and two.
 
 [00:27:36] Adam:  
 It's funny because film critics, when they start talking about it, they always bring up Pan's Labyrinth. They say Guillermo del Toro directed Pan's Labyrinth, and then they say. And the Hellboy movies, and then I've heard at least three different critics go, which are really much better than you think they are. If you should go back and take a look at them, which is, I mean, I love that was, I love Hellboy, I love the Hellboy movies, absolute unadulterated affection for those movies.
@@ -1013,10 +1013,10 @@ What?
 There's a subwoofer in the seats, and they're all on little actuators, and they kind of
 
 [00:28:31] Norm:  
-and it's programmed. So someone watches the movie, and so for a movie like Fast Furious or Fast Five, it's moving as
+And it's programmed. So someone watches the movie, and so for a movie like Fast Furious or Fast Five, it's moving as
 
 [00:28:39] Will:  
-you leave.
+You leave.
 
 [00:28:39] Adam:  
 Yeah, No way! This is like the Tingler.
@@ -1025,7 +1025,7 @@ Yeah, No way! This is like the Tingler.
 I
 
 [00:28:42] Norm:  
-yeah yes yeah oh
+Yeah yes yeah oh
 
 [00:28:43] Will:  
 I think it's a little different than the Tingler. I think the D box guys might be you know. I think they would probably disagree with the. It's like the Tingler, but yes, it's like the Tingler.
@@ -1055,7 +1055,7 @@ Let me know how that is.
 Yeah, it's apparently it's not like the whole theater is D box. It's just like a row or two of seats.
 
 [00:29:14] Unknown speaker:  
-in their D-Box.
+In their D-Box.
 
 [00:29:16] Norm:  
 Those people are having a lot more fun than us.
@@ -1076,4 +1076,4 @@ Next Tuesday with another episode of Still Untitled. bye,
 Bye,
 
 [00:29:53] Adam:  
-bye.
+Bye.
