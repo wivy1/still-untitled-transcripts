@@ -1247,7 +1247,7 @@ And do the audio tour.
 Do okay.
 
 [00:33:44] Will:  
-Yeah, put by pay the money for the audio tour. Because it's narrated by former guards and inmates, they recorded them while they were still alive.
+Yeah, but buy, pay the money for the audio tour. Because it's narrated by former guards and inmates, they recorded them while they were still alive.
 
 [00:33:51] Adam:  
 Amazing!

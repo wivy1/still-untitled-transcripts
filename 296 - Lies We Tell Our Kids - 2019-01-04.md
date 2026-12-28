@@ -653,7 +653,7 @@ And you called it excellence. And in his TED talk, he talks about the exact same
 Right,
 
 [00:19:43] Norm:  
-They're exactly the same thing because he talks about how he climbed before he did El Cap, years before he did Half Dome, and he wasn't satisfied with that because he felt like he got lucky with one of the holds. It wasn't a mastering of it, and so he actually didn't do free soloing. He said for over a year after that because he didn't want to then fall into the trap of relying on getting lucky.
+And they're exactly the same thing because he talks about how he climbed before he did El Cap, years before he did Half Dome, and he wasn't satisfied with that because he felt like he got lucky with one of the holds. It wasn't a mastering of it, and so he actually didn't do free soloing. He said for over a year after that because he didn't want to then fall into the trap of relying on getting lucky.
 
 [00:20:06] Will:  
 Right.
