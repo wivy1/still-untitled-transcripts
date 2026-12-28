@@ -88,8 +88,8 @@ They saw the title of this podcast. They're sticking around.
 [00:00:39] Adam:  
 Yes.
 
-[00:00:39] Norm:  
-The flubbing over the first minute and a half isn't going to stop them from listening.
+[00:00:40] Norm:  
+The flubbing over the first minute and a half isn't going to stop them.
 
 [00:00:43] Will:  
 Okay.
@@ -1832,7 +1832,7 @@ It so annoys me that she got nothing to do in those movies.
 Rene Russo is a national treasure.
 
 [00:42:35] Will:  
-Right, she's amazing. Love her. She's amazing. She's like got five scenes. She's amazing.
+Right, she's amazing. I love her. She's amazing. She's like got five scenes. She's amazing.
 
 [00:42:39] Adam:  
 And then Get Shorty and the Thomas Crown Affair. She's oh my god, no, she's an amazing actress. And you're right.

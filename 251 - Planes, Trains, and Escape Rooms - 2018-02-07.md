@@ -334,8 +334,11 @@ There is an article about it, and they still didn't conclude why?
 [00:07:25] Norm:  
 They don't conclude why.
 
-[00:07:26] Adam:  
-That's a bad article. That's a standard internet article. It's two paragraphs long, and it felt like it was the middle, but it was the end.
+[00:07:26] Will:  
+That's a bad article.
+
+[00:07:27] Adam:  
+That's a standard internet article. It's two paragraphs long, and it felt like it was the middle, but it was the end.
 
 [00:07:32] Norm:  
 It could have been a tweet.

@@ -407,7 +407,7 @@ That's comes down, that shuttle that has spider legs.
 Lands in the Naboo city. The -
 
 [00:08:05] Adam:  
-Yeah, so I think Michael Steffe designed the mechanics for the legs as they sat. Those laser-cut files, and my job was the la- the loading bay. So I got to design the whole interior of the loading bay. I mean, I had sketches from Doug Chiang beautiful and amazing sketches, and I had to make them all practical and make them work. Layers of lattice work, and then I did the lighting, and then I also got to do the painting -
+Yeah, so I think Michael Steffe designed the mechanics for the legs as they sat, those laser-cut files, and my job was the loading bay. So I got to design the whole interior of the loading bay. I mean, I had sketches from Doug Chiang beautiful and amazing sketches, and I had to make them all practical and make them work. Layers of lattice work, and then I did the lighting, and then I also got to do the painting -
 
 [00:08:29] Will:  
 Cool.

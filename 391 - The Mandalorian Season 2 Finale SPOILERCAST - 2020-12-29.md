@@ -416,13 +416,10 @@ Yeah.
 And potentially come back in. And so, it totally paid off.
 
 [00:20:11] Joey:  
-I mean, after that, they were just making money rain on the screen with what they were showing. Oh, this looks
+I mean, after that, they were just making money rain on the screen with what they were showing. I think it's very expensive looking.
 
-[00:20:17] Joey or Norm (uncertain):  
+[00:20:17] Norm:  
 Nice.
-
-[00:20:17] Joey:  
-It's very expensive looking.
 
 [00:20:17] Norm:  
 It's nice, expensive episode.

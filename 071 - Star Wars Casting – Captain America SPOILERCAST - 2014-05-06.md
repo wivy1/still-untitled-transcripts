@@ -1304,7 +1304,7 @@ How did they get the actor to let him cut their cut his arm off? That's the ques
 And letting great people helm the stuff, like letting Joss Whedon run the Marvel universe, and putting great directors in charge of the individual films.
 
 [00:33:24] Will:  
-Well, and but also very being. I mean, let's be clear. They are doing this so they make a shitload of money on it. There is no doubt, but they. It seems like someone at least appreciates that the best way to make a lot of money with that and make it last forever
+Well, and but also very being. I mean, let's be clear. They are doing this so they make a shitload of money on it. There is no doubt, but it seems like someone at least appreciates that the best way to make a lot of money with that and make it last forever
 
 [00:33:39] Adam:  
 Yes.

@@ -622,8 +622,11 @@ Whatever. But they were doing it for. Look, I mean, all all prop collecting. Whe
 [00:22:01] Will:  
 Yeah, it's all all stolen goods, Adam.
 
-[00:22:04] Adam:  
-I believe all the parent companies have gotten their pound of flesh from me over the years.
+[00:22:04] Will:  
+I believe all the parent companies have
+
+[00:22:07] Adam:  
+Gotten their pound of flesh from me over the years.
 
 [00:22:09] Will:  
 Probably.
