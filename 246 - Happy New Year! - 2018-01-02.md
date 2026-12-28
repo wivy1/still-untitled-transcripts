@@ -565,7 +565,7 @@ this year that you gave this year.
 [00:13:20] Will:  
 I put together a Barbie Dream House, Norm.
 
-[00:13:23] Unknown speaker (Norm or Adam):  
+[00:13:23] Adam:  
 Oh my goodness!
 
 [00:13:23] Will:  

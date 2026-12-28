@@ -2192,13 +2192,13 @@ yeah, and that was discomforting. The music in that one, the screech almost as i
 want to make one of those. Eyes that he's looking at while he's having the baseline test.
 
 [01:04:57] Norm:  
-Also, like the voice that comes out from behind the eye, it's very casual. Is
+Also, like the voice that comes out from behind the eye, it's very casual.
 
 [01:05:00] Will:  
-it a big spherical eye? I can't remember. I don’t remember this. Small
+Is it a big spherical eye? I can't remember. I don’t remember this.
 
 [01:05:02] Adam:  
-spherical eye built into this sort of white, almost Star Wars universe white sort of wall panel with a long slot and a couple little grates and stuff on it.
+Small spherical eye built into this sort of white, almost Star Wars universe white sort of wall panel with a long slot and a couple little grates and stuff on it.
 
 [01:05:12] Norm:  
 Yeah. God, I'm trying to think of what else.
