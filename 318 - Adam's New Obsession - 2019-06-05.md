@@ -262,9 +262,6 @@ you didn't do any rodeo myths over the years.
 [00:06:21] Adam:  
 We never did.
 
-[00:06:21] Unknown speaker:  
-We never did.
-
 [00:06:22] Adam:  
 But then I told the story about Jamie Hyneman rode horses as a kid and as a teenager because he would patrol the pick-your-own apple farm that his family owned and grew up on horseback.
 
