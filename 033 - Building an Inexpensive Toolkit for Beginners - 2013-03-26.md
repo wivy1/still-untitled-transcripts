@@ -239,7 +239,7 @@ And you're just starting out. Well, what do you buy?
 Yeah. First off, I, for some reason, this is in my head, and I want to get it out, which is that don't buy that set of 12 freaking screwdrivers.
 
 [00:05:54] Will:  
-Like you mean the one that you're buying, you roll out and it has like six different size heads and it has -
+Like you mean the one that you roll out and it has like six different size heads and it has -
 
 [00:05:58] Adam:  
 No no no no. There's like in every hardware area of every big box store or in every hardware store, they always have like the 12 screwdrivers. Truth be told, you need four. You need a big Phillips, a small Phillips, a big flathead, and a small flathead. And really, you could then also invest in some Wiha, W I H A, jeweler's screwdrivers, which are really nice. But again, you only need like a couple.

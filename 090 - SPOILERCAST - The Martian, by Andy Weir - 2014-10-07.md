@@ -880,10 +880,10 @@ So you're a bad person. We don't like you anymore. I'm sorry.
 [00:22:26] Adam:  
 There's a point at which there's a dust storm coming towards him. He doesn't know it's there because he's lost contact with NASA. They can see it's coming. Everyone's freaking out, and then there's a certain point he climbs to the edge of a crater and looks out, and he's like, " It's hazier over there than over there." Ah, shit!
 
-[00:22:26] Will:  
+[00:22:41] Will:  
 Yeah.
 
-[00:22:26] Adam:  
+[00:22:41] Adam:  
 Yeah. And then he realizes dust storm. Now I've got to figure out where the dust storm is, and he knows it's moving east to west, but he needs to know whether it's moving north to south, or vice versa.
 
 [00:22:48] Will:  
