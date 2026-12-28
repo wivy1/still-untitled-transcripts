@@ -1424,7 +1424,7 @@ I would do a podcast where you just do imitations of all the Mad Men characters.
 Pretty Damn good.
 
 [00:35:41] Adam:  
-Really good. Actually, I got a genuine guffaw of Rich Sommer, who played Harry, the TV guy on Mad Men, by doing that.
+Really good. Actually, I got a genuine guffaw out of Rich Sommer, who played Harry, the TV guy on Mad Men, by doing that.
 
 [00:35:49] Will:  
 Rich also is great.

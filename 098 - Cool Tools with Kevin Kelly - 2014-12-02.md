@@ -1037,7 +1037,7 @@ Yeah, exactly. So another couple, another something I would put on this indispen
 Like compressing.
 
 [00:36:59] Kevin:  
-Yes, okay, and it grips upon itself too. So it's like if you're doing like a repair on a hose or something, you use this kind of tape, and it. It's not sticky on the. I mean, it's not adhesive. It's actually sticking to itself, and as you wind it up, it actually compresses. So it's very, very.
+Yes, okay, and it grips upon itself too. So it's like if you're doing like a repair on a hose or something, you use this kind of tape, and it. It's not sticky on the. I mean, it's not adhesive. It's actually sticking to itself, and as you wind it up, it actually compresses. So it's very, very tight.
 
 [00:37:17] Will:  
 So it's almost like lashing something with rope, but tape, and it'll seal.
@@ -1063,11 +1063,11 @@ No adhesive. Okay.
 [00:37:28] Kevin:  
 Right, and so it's really big in the marine community and stuff because it's silicone, so it has it lasts a long time, is impervious to salt water, and that adhesive isn't being affected by the salt water.
 
-[00:37:28] Adam:  
+[00:37:41] Adam:  
 Right, right, right.
 
 [00:37:42] Will:  
-That I want to try that out.
+I'll have to get some of that. I want to try that out.
 
 [00:37:43] Kevin:  
 Yeah. Another one is cordless Dremel. We all know Dremels. Now that they're cordless, is like, why do why would you buy one that wasn't?

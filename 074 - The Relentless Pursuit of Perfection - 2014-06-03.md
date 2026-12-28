@@ -680,7 +680,7 @@ Yeah.
 But you've done that for like Blade Runner Gun. So is that difficult to build the thing you want and then find the motivation again to rebuild it, having all that experience?
 
 [00:24:38] Adam:  
-Sometimes yes, and sometimes no. It depends upon. So one of my main techniques for making stuff is I almost never make a single one of anything anymore. I always make two or five or 10. It's not that much harder, and it allows me enough parts. Like if I want to make if I want to make three of something, I'll buy enough parts to make five, because I guarantee I will screw up in some way enough that I'll be wanting for parts at Sunday at six a.m. or something like that. And it also allows me to solve problems on a throwaway piece that I can fix on the final piece.
+Sometimes yes, and sometimes no. It depends upon. So one of my main techniques for making stuff is I almost never make a single one of anything anymore. I always make two or five or 10. It's not that much harder, and it allows me enough parts. Like if I want to make three of something, I'll buy enough parts to make five, because I guarantee I will screw up in some way enough that I'll be wanting for parts at Sunday at six a.m. or something like that. And it also allows me to solve problems on a throwaway piece that I can fix on the final piece.
 
 [00:25:16] Will:  
 Or more importantly, it takes the risk out of that first piece.

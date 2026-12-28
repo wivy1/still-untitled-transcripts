@@ -1136,7 +1136,7 @@ Okay, because yeah.
 Well, what's oh god?
 
 [00:31:04] Adam:  
-What else is even? I feel like it's waiting on line the movies.
+What else is '85? I feel like it's waiting on line the movies.
 
 [00:31:07] Tom Spina:  
 Yeah.
