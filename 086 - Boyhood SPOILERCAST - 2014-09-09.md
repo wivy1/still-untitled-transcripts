@@ -368,7 +368,7 @@ When they're illuminated, when you put them on the bus stops, it needs to be dou
 Right. I mean, wash them out, but they're absolutely gorgeous in person a lot of times.
 
 [00:07:49] Adam:  
-Oh yeah, so I bought Julia. I bought Julia a first. So in movie posters, you can pay $5 for a movie poster, or you can buy one from the year the film came out in the country that it was first released and made in, and that's going to be the most. Expensive one. That's always going to,
+Oh yeah, so I bought Julia. I bought Julia a first. So in movie posters, you can pay $5 for a movie poster, or you can buy one from the year the film came out in the country that it was first released and made in, and that's going to be the most expensive one. That's always going to,
 
 [00:08:05] Norm:  
 And that's the bigger than when people buy posters. When you go to the local college art store, it's 24 by 36 is the reprint, but movie posters are bigger. They're 47. tall.
@@ -1136,7 +1136,7 @@ The boy, the last third, he gets very mired in being existential as young men ar
 That’s the right thing to happen when you're 17.
 
 [00:29:41] Norm:  
-It is. It is. I mean, the first breakup. It is. His dialogue becomes very like 12th grade. Philosophy.
+It is. It is. I mean, the first breakup. It is. His dialogue becomes very like 12th grade philosophy.
 
 [00:29:51] Will:  
 Was the boy involved with writing stuff too, or was

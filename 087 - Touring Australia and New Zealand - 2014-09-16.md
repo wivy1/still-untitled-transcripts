@@ -581,7 +581,7 @@ Yeah, it was just just under 10 miles, and we were beat at the end of the day. W
 Now that grammar joke's gone.
 
 [00:15:54] Adam:  
-Spent a nice night there, and then drove. Back to Perth the next morning, and it was a lovely way to kind of. We love road trips. We love driving, even if it's on the other side of the road.
+Spent a nice night there, and then drove back to Perth the next morning, and it was a lovely way to kind of. We love road trips. We love driving, even if it's on the other side of the road.
 
 [00:16:07] Will:  
 That's a fun adjustment if you're not used to it.

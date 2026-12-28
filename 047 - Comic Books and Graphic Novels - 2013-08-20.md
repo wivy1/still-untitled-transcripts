@@ -527,7 +527,7 @@ Yeah,
 I mean, it is all character
 
 [00:13:17] Norm:  
-And no plot. One writer said. All that matters is the first page and the last page of a comic book.
+And no plot. One writer said: All that matters is the first page and the last page of a comic book.
 
 [00:13:22] Adam:  
 Really?

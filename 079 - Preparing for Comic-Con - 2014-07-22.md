@@ -434,7 +434,7 @@ Yeah.
 And you have people who are guest stars who were in that show, and they bring so much joy to like you know the 20, 30 people who are still there who hang out and they are friends, and people go every year,
 
 [00:09:55] Adam:  
-And they make reasonable livings doing it, which is. Also, totally, totally awesome.
+And they make reasonable livings doing it, which is also totally, totally awesome.
 
 [00:09:59] Will:  
 And if you had a show in the '70s before the people realized syndication was a thing, did those people make bunches of money because their contracts didn't include syndication?

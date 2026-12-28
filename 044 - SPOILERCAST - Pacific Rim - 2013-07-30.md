@@ -479,7 +479,7 @@ Put that on the title.
 I'll put it in the title again.
 
 [00:12:26] Adam:  
-Yeah and you're totally right. I will say in IMAX, one of the things that you get to see really clearly, and I think the guys from ILM are all quite proud of this, and they should be, is the water pouring off the bots when the hands come together like that. And you watch the rain splatter off in scale. It is. Stunning, in IMAX.
+Yeah and you're totally right. I will say in IMAX, one of the things that you get to see really clearly, and I think the guys from ILM are all quite proud of this, and they should be, is the water pouring off the bots when the hands come together like that. And you watch the rain splatter off in scale. It is stunning, in IMAX.
 
 [00:12:47] Norm:  
 Oh, yeah, and you mentioned that when he does that like that move, that is a perfect example of something that's impractical. A giant robot should never do that. But the fact there's this awesome you know fist bumping yourself kind of thing.

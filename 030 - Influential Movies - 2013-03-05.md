@@ -641,7 +641,7 @@ All the way around. It's a stunningly beautiful film. Now the Cell is a lovely f
 Oh, he cribbed that from everybody, right?
 
 [00:19:49] Adam:  
-They cribbed it from everybody, mostly from Matthew Barney. Mostly, I can't remember if I should call him a sculptor or a video artist because he's a film. He's a filmmaker. He's an art filmmaker whose films play in museums. The Cremaster series, they are. Opaque. They are often quite anti audience, anti narrative. They are weird, and they make you feel funny, and they're
+They cribbed it from everybody, mostly from Matthew Barney. Mostly, I can't remember if I should call him a sculptor or a video artist because he's a film. He's a filmmaker. He's an art filmmaker whose films play in museums. The Cremaster series, they are opaque. They are often quite anti audience, anti narrative. They are weird, and they make you feel funny, and they're
 
 [00:20:17] Will:  
 Uncomfortable,

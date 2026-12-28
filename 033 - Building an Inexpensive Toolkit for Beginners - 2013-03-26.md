@@ -1073,7 +1073,7 @@ Yeah.
 But that's a real specific thing. Don't buy that unless you're planning on doing
 
 [00:32:05] Adam:  
-Totally. And by the time you're getting breadboards, you already have. Purchased a multimeter,
+Totally. And by the time you're getting breadboards, you already have purchased a multimeter,
 
 [00:32:09] Will:  
 Yeah,

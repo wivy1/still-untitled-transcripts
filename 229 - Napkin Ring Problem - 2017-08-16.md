@@ -449,10 +449,10 @@ And like you look at what like Deborah Landis did, Nadoolman Landis did at the L
 It was not LACMA. It was not LACMA. It was actually the Academy. Was next door to LACMA, but anyway,
 
 [00:12:41] Will:  
-Okay. Anyway, but what they did with mannequins there was
+Okay. Anyway, but what they did with mannequins there was unbelievable.
 
 [00:12:44] Adam:  
-unbelievable. Every single one of those mannequins was custom built to the dimensions of the actor that wore the costume. The mannequin was holding up
+Every single one of those mannequins was custom built to the dimensions of the actor that wore the costume. The mannequin was holding up
 
 [00:12:52] Will:  
 and featured like representations of key props and stuff like that, too.

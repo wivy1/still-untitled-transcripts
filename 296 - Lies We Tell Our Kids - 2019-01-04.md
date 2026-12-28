@@ -1031,7 +1031,7 @@ I there's a specific showdown between two of the characters who have been secret
 It's a very Breaking Bad situation
 
 [00:31:02] Adam:  
-in a lot of ways. But there's so many ways in which the series tied itself up that I thought left way too much un un said.
+in a lot of ways. But there's so many ways in which the series tied itself up that I thought left way too much unsaid.
 
 [00:31:11] Norm:  
 Ah, they probably left themselves an opening for just like Breaking Bad.

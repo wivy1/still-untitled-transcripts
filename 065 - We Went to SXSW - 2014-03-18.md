@@ -1079,7 +1079,7 @@ Well, not only that, Struzan worked for, and this is there's a documentary on Ne
 Yeah, I haven't seen it. I've been wanting to see it.
 
 [00:22:53] Norm:  
-Guillermo's in it. They interview him, but his artwork was. Stolen by the guy who the middleman he was working with was just like in the contract, just took it all. And then when that guy passed away, it all resurfaced, and he had a legal battle and reclaimed all his artwork.
+Guillermo's in it. They interview him, but his artwork was stolen by the guy who the middleman he was working with was just like in the contract, just took it all. And then when that guy passed away, it all resurfaced, and he had a legal battle and reclaimed all his artwork.
 
 [00:22:53] Adam:  
 Oh, that's great!

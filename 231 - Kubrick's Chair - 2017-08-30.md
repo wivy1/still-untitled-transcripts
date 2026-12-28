@@ -233,13 +233,7 @@ I we just were talking about how what a violent question. What are you doing tom
 Yeah, it's unkind.
 
 [00:06:15] Adam:  
-No, yeah,
-
-[00:06:15] Norm:  
-That's not the
-
-[00:06:15] Adam:  
-question. The question is, would you like to do something tomorrow with me? Here is the plan I have. Let me know if this appeals to you. But what are you doing tomorrow? It's like fuck you. What do you got?
+No, yeah, that's not the question. The question is, would you like to do something tomorrow with me? Here is the plan I have. Let me know if this appeals to you. But what are you doing tomorrow? It's like fuck you. What do you got?
 
 [00:06:25] Norm:  
 The power dynamic. Every conversation is a power dynamic.

@@ -107,7 +107,7 @@ Right. So wow,
 That's an adventure. That's the definition.
 
 [00:02:40] Adam:  
-That is the very definition. You're absolutely right. Under adventure, that's what it says. When Iceland calls, you go.
+That is the very definition. You're absolutely right. Under adventure, that's what it says: When Iceland calls, you go.
 
 [00:02:46] Eric Cheng:  
 Yeah. And luckily, I've been so busy, I was still pretty much packed from the last adventure. So we were using these things at Burning Man with Lightbridge to do live HD,

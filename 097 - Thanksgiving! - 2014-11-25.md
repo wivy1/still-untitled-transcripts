@@ -737,7 +737,7 @@ Alton Brown does a good maple syrup pecan pie that is delightful.
 I also love pumpkin pie.
 
 [00:16:49] Will:  
-Pumpkin pie is. Pretty amazing.
+Pumpkin pie is pretty amazing.
 
 [00:16:51] Adam:  
 I love pumpkin pie, and my - I have a relative who makes a phenomenal apple pie.

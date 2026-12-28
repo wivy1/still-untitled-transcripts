@@ -326,7 +326,7 @@ I wrote to Dick Smith. I got the course when I was in high school, I believe.
 Can you explain what the course is for people who don't know?
 
 [00:07:52] Frank:  
-Yeah. The Dick Smith course is. Basically, like a telephone book size, how to how to do everything, and it's a little bit on the advanced side. So you would have to write into Dick Smith and show him photos of your work. And when he thought that you kind of did enough that you can comprehend this course,
+Yeah. The Dick Smith course is basically, like a telephone book size, how to how to do everything, and it's a little bit on the advanced side. So you would have to write into Dick Smith and show him photos of your work. And when he thought that you kind of did enough that you can comprehend this course,
 
 [00:08:07] Adam:  
 then he would actually sell it to you?
@@ -386,7 +386,7 @@ And like let everybody know. Because just because I tell you how I make a mold o
 Right.
 
 [00:09:46] Frank:  
-Some people are secretive, and that usually comes from insecurity, and artists are. Always insecure. So there's
+Some people are secretive, and that usually comes from insecurity, and artists are always insecure. So there's
 
 [00:09:51] Adam:  
 And the whole time at ILM, I only ran into a couple of people who were like that.

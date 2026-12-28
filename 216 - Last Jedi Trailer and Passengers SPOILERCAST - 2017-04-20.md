@@ -1061,10 +1061,10 @@ Stockholm syndrome is what that’s called
 yeah exactly it's like now she has a choice I would have been happier with her and him switching off and going to sleep one year at a time
 
 [00:27:14] Will:  
-That's a cop out though. And
+That's a cop out though.
 
 [00:27:14] Norm:  
-they have one day with each other every every every year and so by the end of the film
+And they have one day with each other every every every year and so by the end of the film
 
 [00:27:19] Adam:  
 [unclear: 90 / You romantic, I love that]

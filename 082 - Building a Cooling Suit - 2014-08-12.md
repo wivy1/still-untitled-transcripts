@@ -473,7 +473,7 @@ Right.
 And that is, it's absolutely something that I agree with. Yes, that is a total problem, and it's I'm not sure how to address that from a my going cosplaying, but I'd like to figure out a way to draw attention to that because it should feel safe for everybody, for Christ's sake.
 
 [00:17:11] Will:  
-So yeah. So and I mean the cosplay does not equal consent thing. This is something I didn't. It's on the outside. You I didn't understand. Like, but when Norm started taking pictures for the cosplay galleries at Comic Con, I walked around with him the first time. I was like, Hey, why are you asking everybody to take a picture? And he said. Look, a it's polite. B they're going to give you a much better pose if you ask for a picture. And C just because you're in a costume doesn't mean if you're eating a hot dog on the side of the thing you want to have your picture taken at that moment.
+So yeah. So and I mean the cosplay does not equal consent thing. This is something I didn't. It's on the outside. You I didn't understand. Like, but when Norm started taking pictures for the cosplay galleries at Comic Con, I walked around with him the first time. I was like, Hey, why are you asking everybody to take a picture? And he said: Look, a it's polite. B they're going to give you a much better pose if you ask for a picture. And C just because you're in a costume doesn't mean if you're eating a hot dog on the side of the thing you want to have your picture taken at that moment.
 
 [00:18:19] Adam:  
 And it doesn't help. I love Jimmy Kimmel, but it doesn't help when Kimmel sends a producer down there to ask all these women, " Have you had sex in your costume?"

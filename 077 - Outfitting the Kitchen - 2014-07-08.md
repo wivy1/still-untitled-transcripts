@@ -176,7 +176,7 @@ The kind of oval square.
 So when you were looking for them, was it because of the lid had that certain?
 
 [00:04:49] Adam:  
-It was a combination of the rectangular, tall, clear. Here we go, so people can see it. Clear plastic container with the framed white lid in top, and this is you look at Alien, and there they are. They're all pouring themselves cereal. And stuff right out of stuff like this.
+It was a combination of the rectangular, tall, clear. Here we go, so people can see it. Clear plastic container with the framed white lid in top, and this is you look at Alien, and there they are. They're all pouring themselves cereal and stuff right out of stuff like this.
 
 [00:05:06] Norm:  
 You two can have breakfast like a space trucker.

@@ -1001,7 +1001,7 @@ Yeah. So there's another great bit where you're walking behind the scenes and th
 Yeah. That's another uncomfortable movie to watch.
 
 [00:24:39] Adam:  
-Yeah, you know what? Someone was telling me to watch it again recently. I watched it right after I read Lolita when I was like 19, and I remember being like, " This isn't this book at all," and not being happy with it. So someone recently said. You need to give it another chance and watch it as an adult.
+Yeah, you know what? Someone was telling me to watch it again recently. I watched it right after I read Lolita when I was like 19, and I remember being like, " This isn't this book at all," and not being happy with it. So someone recently said: You need to give it another chance and watch it as an adult.
 
 [00:24:52] Will:  
 If you read The Shining, it's the same thing. I mean, the book and the I can't remember specifically, but they diverge and they
@@ -1139,7 +1139,7 @@ Yeah,
 But that's why that movie also is so. It's from the pictures I've seen. It's so flat because it's supposed to be like those paintings.
 
 [00:27:39] Adam:  
-It does. It does feel quite flat. The two movies from that time, from like the Regency era, that that I think that make me feel the most like it probably felt are that movie, Barry Lyndon, and Peter Greenaway's The Draughtsman's Contract, which is. Wonderful and amazing, but also like gives you an idea about how much those people must have stunk in those clothes that they never bathed in and barely washed.
+It does. It does feel quite flat. The two movies from that time, from like the Regency era, that that I think that make me feel the most like it probably felt are that movie, Barry Lyndon, and Peter Greenaway's The Draughtsman's Contract, which is wonderful and amazing, but also like gives you an idea about how much those people must have stunk in those clothes that they never bathed in and barely washed.
 
 [00:28:02] Will:  
 Can only imagine.

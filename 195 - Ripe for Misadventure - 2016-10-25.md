@@ -866,10 +866,10 @@ His AMA delivered far beyond his own expectations.
 I know Snoop Dogg was number one comment, and then the number two comment behind that was, " Wow, Snoop Dogg, Snoop Dogg, and Ken Bone need to do a television show called 'Give a Dog a Bone.'
 
 [00:22:43] Will:  
-I would totally watch that. I would be
+I would totally watch that.
 
 [00:22:44] Norm:  
-traveling detectives.
+And be traveling detectives.
 
 [00:22:45] Will:  
 I would

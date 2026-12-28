@@ -65,7 +65,7 @@ That's something, hmm, because people can buy the sword online.
 Yeah,
 
 [00:01:57] Norm:  
-I'm sure they would want to know how they could. Augment their own.
+I'm sure they would want to know how they could augment their own.
 
 [00:02:01] Adam:  
 Absolutely. Oh, maybe I should do that as a build.
@@ -146,7 +146,7 @@ It is fantastic for kids, and that's not to say that it's not great for adults t
 I'm a terrible person because I have all these biases.
 
 [00:06:33] Adam:  
-Oh, I do that too. Every one you read, you're like, oh, I totally do that. Oh my god, I do that too. So, sorry, that was a long way around of saying that the enemy of science is bias. And another way of thinking about bias is looking at something from the wrong angle, looking at it through the wrong lens. And perception is all about changing your vantage point. And Jamie and I like to say that we don't get along necessarily as friends, but we get along great as partners because the difference that we have creatively, experimentally, and from an engineering standpoint, gives us a kind of a binocular vision to apply to any specific. Problem that we've got to solve, and that binocular vision allows us two different vantage points on a problem, and it illuminates all sorts of things that wouldn't have happened if we were looking at it from a single vantage point. And so we try and play around with the audience a little bit on stage to demonstrate that like science is really about trying to look at something until you understand it, and also having a lot of fun. Fun is a key part of both science and our show.
+Oh, I do that too. Every one you read, you're like, oh, I totally do that. Oh my god, I do that too. So, sorry, that was a long way around of saying that the enemy of science is bias. And another way of thinking about bias is looking at something from the wrong angle, looking at it through the wrong lens. And perception is all about changing your vantage point. And Jamie and I like to say that we don't get along necessarily as friends, but we get along great as partners because the difference that we have creatively, experimentally, and from an engineering standpoint, gives us a kind of a binocular vision to apply to any specific problem that we've got to solve, and that binocular vision allows us two different vantage points on a problem, and it illuminates all sorts of things that wouldn't have happened if we were looking at it from a single vantage point. And so we try and play around with the audience a little bit on stage to demonstrate that like science is really about trying to look at something until you understand it, and also having a lot of fun. Fun is a key part of both science and our show.
 
 [00:07:40] Norm:  
 Binocular vision. Are you the one that's always right?

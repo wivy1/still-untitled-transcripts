@@ -581,7 +581,7 @@ So, so it's actually a little hard to find. Most hardware stores don't sell it, 
 It's great.
 
 [00:23:55] Kevin:  
-Yeah, so another thing that I would add to this box is. Cutting mats, or even a magnetic cutting mat. So cutting mats are things that it's like a kind of a plastic mat that they call it self healing. Is you can cut on it with a razor blade or an X-Acto knife, and it doesn't leave a groove in it like you would if on a cutting on a table or a piece of wood that then interrupts your cutting the next time.
+Yeah, so another thing that I would add to this box is cutting mats, or even a magnetic cutting mat. So cutting mats are things that it's like a kind of a plastic mat that they call it self healing. Is you can cut on it with a razor blade or an X-Acto knife, and it doesn't leave a groove in it like you would if on a cutting on a table or a piece of wood that then interrupts your cutting the next time.
 
 [00:24:24] Will:  
 I got a huge cutting mat for my work desk at home, and it was one of the best things I've ever bought.
@@ -1280,7 +1280,7 @@ I can do that
 No
 
 [00:44:08] Adam:  
-It doesn't work for me. well and also it's the what the six holes in a row
+It doesn't work for me. Well, and also it's the what the six holes in a row
 
 [00:44:12] Kevin:  
 Yeah

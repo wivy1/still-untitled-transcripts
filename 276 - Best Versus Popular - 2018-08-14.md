@@ -854,10 +854,10 @@ So here is the thing: a lot of the criticism of a popular movie category are the
 Mm-hmm.
 
 [00:23:01] Will:  
-Like the nominations are always at least thoughtful. I think they've had a couple of kind of crappy movies nominated over the years, but as a general rule, the right movie wins that category, and
+Like the nominations are always at least thoughtful. I think they've had a couple of kind of crappy movies nominated over the years, but as a general rule, the right movie wins that category.
 
 [00:23:25] Norm:  
-it's an implicit acknowledgement that what they would nominate for Best Picture could not be a popular film.
+And it's an implicit acknowledgement that what they would nominate for Best Picture could not be a popular film.
 
 [00:23:34] Will:  
 But I mean, but that's bunk because a lot of incredibly popular films have won Best Picture.
