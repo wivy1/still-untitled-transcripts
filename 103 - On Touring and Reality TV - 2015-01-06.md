@@ -1142,7 +1142,7 @@ Yes. Well, I don't think they can do that with eight-year-olds. Or
 the next day. But you're still you're doing the same thing for 12, 15 hours a day for 25 straight days or some insane schedule, and they put these kids in a room. Now they can only have these kids for six hours a day or whatever the legal limit is, but they're still tired. And then the producer says, " What special skills do you bring to this?" And the kid says, " Well, I cook for my parents." Okay, can you say the special skills I bring to this are I cook for my parents? And how do you think you're going to do? I think I'm going to do this. I think I'm going to do really good. Here, could you put that another way? I think I'm going to be the next top chef, right? And then these kids have to watch this program where they say these things that sound like overly ballsy. I think I'm going to be awesome, and then of course you know that pride goes before a fall, and they're editing it for drama. And that's what the kids will feel like when they watch the shows is what makes me nervous.
 
 [00:31:26] Frank Ippolito:  
-Yeah, if you're not savvy on how to watch what the producers are asking you to say, like I did that a lot on Face Off, like
+Yeah, if you're not savvy on how to watch what the producers are asking you to say, like I did that a lot on Face Off, like...
 
 [00:31:32] Will:  
 The first season, right?
@@ -1211,7 +1211,7 @@ Well, on for Face Off when we had to do our interview days, they had us wear the
 Yep.
 
 [00:34:00] Frank Ippolito:  
-Things from any of the you know
+Things from any of the, you know...
 
 [00:34:02] Will:  
 One outfit for the entire time.

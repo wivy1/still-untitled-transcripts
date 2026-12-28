@@ -1109,7 +1109,13 @@ Matthew Vaughn's director of Kingsman, is Matthew Vaughn. He was mentored by Guy
 Days of Future Past
 
 [00:32:42] Norm:  
-First Class. First class, and um, and so, but he's a British director. But he was under the Guy Ritchie School of directing. Guy Ritchie, who did also the Sherlock Holmes movies, and of course
+First Class.
+
+[00:32:42] Will:  
+First Class.
+
+[00:32:43] Norm:  
+And um, and so, but he's a British director. But he was under the Guy Ritchie School of directing. Guy Ritchie, who did also the Sherlock Holmes movies, and of course
 
 [00:32:53] Unknown:  
 [unclear sequence: Norm: Lock Stock and; Adam: Barrel and Snatch,/Will: Lock, Stock and Snatch. Adam: And Snatch.]
