@@ -280,7 +280,7 @@ Oh wow! Okay.
 [00:06:14] Adam:  
 And we were up there talking about nerds, and the question was
 
-[00:06:14] Will:  
+[00:06:18] Will:  
 Like being nerds or just discussing? Look at that guy with that belt pulled up too high.
 
 [00:06:22] Adam:  

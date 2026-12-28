@@ -214,10 +214,10 @@ I mean, it. You know, the middle still has that part with right. You still you m
 [00:04:32] Will:  
 The voiceover rampage. Yeah,
 
-[00:04:32] Adam:  
+[00:04:34] Adam:  
 Yeah, yes.
 
-[00:04:32] Will:  
+[00:04:35] Will:  
 The thing from the trailer is how I always think of this. Yeah,
 
 [00:04:38] Adam:  
