@@ -1157,7 +1157,7 @@ That that is what he has to do, and she's so mad about it. I thought that was a 
 It was really good.
 
 [00:27:23] Adam:  
-That that that dichotomy she has to deal with.
+That dichotomy she has to deal with.
 
 [00:27:25] Norm:  
 Someone we've all talked about the time machine scenario. Like, when would you take the time machine, and when would you not take the time machine?

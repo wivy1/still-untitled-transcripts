@@ -464,7 +464,7 @@ It's all about being okay with uncertainty. Yeah.
 Which is so awful.
 
 [00:33:53] Simone:  
-It is. I know, and that's the thing where you're like, why didn't I enjoy that step more? And you're like. Because I wasn't sure if it was going to work out or not, and especially doing like difficult things, you never know if it's going to go to hell. I'm trying to be better about that, and especially like quarantine is the perfect time to try to come become friends with uncertainty because all this stuff is out of our control, man.
+It is. I know, and that's the thing where you're like, why didn't I enjoy that step more? And you're like, because I wasn't sure if it was going to work out or not, and especially doing like difficult things, you never know if it's going to go to hell. I'm trying to be better about that, and especially like quarantine is the perfect time to try to come become friends with uncertainty because all this stuff is out of our control, man.
 
 [00:34:18] Adam:  
 Yeah, it turns out to be a lot more tenuous than we thought.

@@ -398,7 +398,7 @@ Yeah, the yeah, I'd have to get we'd have to get technical and probably get in t
 Okay.
 
 [00:15:34] Greg:  
-Because it probably should be a PR person off camera. That's something I should say. There are PR people back at GDC, and they don't know I'm here. They should probably be sitting off there, and they would rat me if I said anything naughty that I wasn't supposed to say. But yeah, like so. One of the things that Magic Leap is doing is obviously having the light field, which definitely helps to solve that problem. But I think there's still a ways to go.
+Because it probably should be a PR person off camera. That's something I should say. There are PR people back at GDC, and they don't know I'm here. They should probably be sitting off there, and they would rat me if I said anything naughty that I wasn't supposed to say. But yeah, like so, one of the things that Magic Leap is doing is obviously having the light field, which definitely helps to solve that problem. But I think there's still a ways to go.
 
 [00:15:53] Will:  
 Yeah,

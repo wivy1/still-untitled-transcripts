@@ -743,7 +743,7 @@ Well, I mean, they'd have to.
 Yeah, but every single shot, every single beat, every single line, they pre-visualized to a degree that they effectively shot and edited the movie before they even started principal photography.
 
 [00:18:46] Will:  
-So the amazing thing to me about that movie, though, it's an effects movie, but I think you could probably make a two person play do it on stage with two people and lighting and projectors and some
+So the amazing thing to me about that movie, though, it's an effects movie, but I think you could probably make a two-person play - do it on stage with two people and lighting and projectors and some
 
 [00:18:58] Adam:  
 That would be amazing.

@@ -611,7 +611,7 @@ What's that?
 What were the signs?
 
 [00:14:18] Adam:  
-So one of them was in the West Village of New York on West 4th Street, right near right near God, what is the name of the place? Anyway, on West 4th Street in the village in New York, there used to be this poster store that sold all these movie posters,
+So one of them was in the West Village of New York on West 4th Street, right near - God, what is the name of the place? Anyway, on West 4th Street in the village in New York, there used to be this poster store that sold all these movie posters,
 
 [00:14:38] Will:  
 Like the kind of stuff that people get at college. On your first day of school?

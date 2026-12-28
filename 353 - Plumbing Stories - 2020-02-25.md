@@ -893,7 +893,7 @@ Yes,
 and lining them up. So, but there is always something you don't expect. Like you'll turn off the water, and you think it's only going to be for 10 minutes. But as you are trying to undo the spigot that you are about to replace on the system, the nipple holding it on cracks, and all of a sudden you have to pull out the welder and weld the thing to that, and then spray some Kroil on there and let it soak for an hour, and then you can hit it with a mallet and slowly you start to like I've been there with all of that stuff, and that's what you pay an expert for. They can see those mistakes before you cause them, and they also go to the hardware store once, whereas every home plumber goes to the hardware store like seven times for any repair, no matter how small.
 
 [00:20:09] Will:  
-Well, so my all-time worst - I've made a bad mistake plumbing error was the night before Thanksgiving. We had. I think 20 people coming that year, so we had a table set up in the backyard for a bazillion people, and we, an unnamed person in our family, ran a bunch of potato peels down the garbage disposal, and the potato.
+Well, so my all-time worst - I've made a bad mistake plumbing error was the night before Thanksgiving. We had, I think, 20 people coming that year, so we had a table set up in the backyard for a bazillion people, and we, an unnamed person in our family, ran a bunch of potato peels down the garbage disposal, and the potato.
 
 [00:20:30] Adam:  
 Is that bad?
@@ -1367,7 +1367,7 @@ Yeah. She spent a lot of time just hanging out on my lap, and yeah.
 Well, what's going on new in your world?
 
 [00:33:47] Will:  
-New episode of Tech Pod is out this week. It's a Q and A episode. We've done we made a ranking of Windowses over the last two weeks. Windowses. We started with Windows 3.0, maybe 3.1, and went all and like talked through like it's it was interesting to go through and talk through 25 30 years of you know what was the dominant operating system for a really long time, still is,
+New episode of Tech Pod is out this week. It's a Q and A episode. We've done we made a ranking of Windowses over the last two weeks. Windowses. We started with Windows 3.0, maybe 3.1, and went all and like talked through like it was interesting to go through and talk through 25 30 years of you know what was the dominant operating system for a really long time, still is,
 
 [00:34:09] Norm:  
 Yeah,
