@@ -50,7 +50,7 @@ Origin Stories.
 Origin Syfy 25 Origin Stories. So
 
 [00:00:43] Will:  
-you had Neil Gaiman, Chris Hardwick. I've listened to a bunch of them so far.
+You had Neil Gaiman, Chris Hardwick. I've listened to a bunch of them so far.
 
 [00:00:47] Adam:  
 Nnedi Okorafor, D.C. Fontana, Ron Moore
@@ -140,7 +140,7 @@ It's interesting because for some of this 15 interviews that you did, many of th
 Completely, no, no, no. So, I said this in a lot of the press, but Syfy didn't Syfy came to the first meeting with me about this podcast without a list of people they were hoping I'd interview. Well,
 
 [00:03:38] Will:  
-they want, I mean, I hope I would hope with your network of people they would come in and say, pick your 25 favorite science fiction people, right?
+They want, I mean, I hope I would hope with your network of people they would come in and say, pick your 25 favorite science fiction people, right?
 
 [00:03:46] Adam:  
 It wasn't even like that. They were just like, we don't have, we don't want to impose any. Outside thing on this, we want to work it out with you, and so I called up the people that I knew, people like Jonathan Frakes and Neil Gaiman, and you know the guys at ILM, Doug Chiang, John Knoll,
@@ -197,7 +197,7 @@ Right, right,
 and it's really well done. Like it's really well done. Animation's a little janky by modern standards, but
 
 [00:06:17] Adam:  
-I loved the creator being so proud of the creation and like as soon as she said that, I'm never gonna let that one slide. Like that, it totally belongs within that. Canon.
+I loved the creator being so proud of the creation and like as soon as she said that, I'm never gonna let that one slide. Like that, it totally belongs within that canon.
 
 [00:06:26] Norm:  
 And that's a perspective that you're gonna get from the writer in the writer's room and the fact that this was a selection of people who were writers, actors, creators, directors,
@@ -260,7 +260,7 @@ and it was a bunch of those. Yeah, there was a bunch of interviews we weren't ab
 So when I prep like an episode of the Foo Show, and I need to talk to a game developer whose work I'm familiar with, but I want to know more about that, and kind of like my goal, one of my goals is always, and this was one of our goals on the Talking Room too, is to kind of find the questions that people haven't asked them a million times, and kind of you know everybody knows like when you talk to Jason Reitman, then you know we talked about all sorts of stuff that I'd never heard in an interview before,
 
 [00:07:50] Adam:  
-right?
+Right?
 
 [00:07:50] Will:  
 What like what's your like I go through and listen to podcasts that they do with other people because it's always like if you do a 40 minute podcast with somebody, you're going to get past the first five minutes of interview questions. I'm kind of curious what your prep process is for a show like that.
@@ -302,7 +302,7 @@ Well, it's both a comfort in that if you have a lull and you don't know where to
 But like -
 
 [00:10:05] Adam:  
-oh my god, the lull! I spend all the time interviewing, just absolutely fucking terrified. I'm gonna run. I'm gonna have nothing to fill the next space.
+Oh my god, the lull! I spend all the time interviewing, just absolutely fucking terrified. I'm gonna run. I'm gonna have nothing to fill the next space.
 
 [00:10:12] Norm:  
 But it doesn't. It doesn't happen.
@@ -314,7 +314,7 @@ No, I know. But I never. Nonetheless, it is like it is my. I have a test that I 
 Well, but and sometimes having the giving the room that moment like gives the person you're talking to, you know, it's uncomfortable for people on both sides, right? So you have that that gives them an opportunity to kind of jump in if they've had something they wanted to hit that you haven't given them an opportunity to get to, and sometimes that's the best stuff, right? Like
 
 [00:10:38] Adam:  
-this is true. This is totally true. And it's different if they're on the phone and I'm sitting there and I'm like doodling, which is kind of one of the ways I listen. I'll sit there and doodle and I'll like mark off which questions I've asked to kind of give myself a sense of the landscape. And I can see questions coming because I can look down. But if I'm in person with someone, I don't want to take that pause and go. That's great. Hey, so what about that thing that time? So I'm very sensitive to the actual conversational dynamic of two people in a room together. And I like you know it's
+This is true. This is totally true. And it's different if they're on the phone and I'm sitting there and I'm like doodling, which is kind of one of the ways I listen. I'll sit there and doodle and I'll like mark off which questions I've asked to kind of give myself a sense of the landscape. And I can see questions coming because I can look down. But if I'm in person with someone, I don't want to take that pause and go. That's great. Hey, so what about that thing that time? So I'm very sensitive to the actual conversational dynamic of two people in a room together. And I like you know it's
 
 [00:11:12] Norm:  
 and it's okay to go
@@ -377,7 +377,7 @@ It's actually also my anniversary today.
 Oh, I didn't know that.
 
 [00:12:08] Will:  
-you got married.
+You got married.
 
 [00:12:09] Adam:  
 I got married. Well, so I met my wife, Misses. Don't try this. Her name is Julia. She's wonderful, an amazing human.
@@ -395,7 +395,7 @@ Hold on, Match dot com.
 No, oh
 
 [00:12:25] Will:  
-no, Nerve, Nerve.
+No, Nerve, Nerve.
 
 [00:12:26] Adam:  
 I was on Nerve. I was on Nerve. She was on.
@@ -497,7 +497,7 @@ So a second's still a second.
 So the base unit is still derived from our orbit around the sun, but
 
 [00:15:28] Will:  
-well, but I think that there's actually an SI measurement for a second that has to do with the number of vibrations of a cesium atom or something like that, right?
+Well, but I think that there's actually an SI measurement for a second that has to do with the number of vibrations of a cesium atom or something like that, right?
 
 [00:15:34] Norm:  
 And it's similar enough to our second.
@@ -608,7 +608,7 @@ Ah, it is New Hope.
 Yeah. So these came from a replica props forum run. Oh,
 
 [00:17:43] Norm:  
-okay. And they're milled.
+Okay. And they're milled.
 
 [00:17:44] Adam:  
 They're milled. I sanded them, stained them, and then lacquered them. But the aluminum Mauser came with the front shroud that is pre-blacked and a scope, which while it does not have the letters etched on it,
@@ -659,7 +659,7 @@ Look, there's a way.
 Yeah,
 
 [00:18:40] Norm:  
-there's a way to bet money on it.
+There's a way to bet money on it.
 
 [00:18:41] Adam:  
 Quaternary factor.
@@ -839,7 +839,7 @@ but the reviewers will say you know $0.10 a piece, but 200 of these pieces are l
 Yeah,
 
 [00:21:40] Norm:  
-we are definitely aware of it. We're hoping to build it at some point in the future.
+We are definitely aware of it. We're hoping to build it at some point in the future.
 
 [00:21:44] Adam:  
 Yeah.
@@ -893,7 +893,7 @@ I saw it on television.
 I know. And
 
 [00:22:21] Norm:  
-yes, Will made that ad.
+Yes, Will made that ad.
 
 [00:22:23] Will:  
 Yeah, you could tell from the animation, right? It's very Foo esque.
@@ -929,7 +929,7 @@ Yeah.
 Because we're doing some weird experimental VR animation, and it worked. It worked like everything worked really well. We've done two more shoots since then. We've shot four or five spots, and
 
 [00:22:53] Adam:  
-amazing,
+Amazing,
 
 [00:22:53] Will:  
 like the complexity of what we're doing with each shoot gets higher and higher. The actors who are playing the guys in the commercials are getting more and more comfortable. Like they're finding the roles, and it's becoming like we're beginning to kind of appreciate the absurdist nature of putting these you know cartoon essentially cartoon guys into these weird. Anyway, it's been really it's been a great learning experience. It's been really fun.
@@ -1070,7 +1070,7 @@ The invisible blower.
 Yeah,
 
 [00:27:03] Norm:  
-yeah. I have one of those. I lost the remote. I can't increase the power.
+Yeah. I have one of those. I lost the remote. I can't increase the power.
 
 [00:27:07] Adam:  
 I didn't know there was a remote. Mine is all dials.
@@ -1157,7 +1157,7 @@ Right, I know. Yeah, and Florida is drowning, and the West is on fire. Canada an
 Yeah.
 
 [00:28:34] Adam:  
-we had an interaction this weekend. And
+We had an interaction this weekend. And
 
 [00:28:42] Will:  
 Houston's still bone too, just for the record.
@@ -1220,7 +1220,7 @@ Ceramic coasters wicking away the heat.
 Yeah,
 
 [00:30:25] Norm:  
-yeah.
+Yeah.
 
 [00:30:25] Adam:  
 Oh man,
@@ -1292,7 +1292,7 @@ If I can afford those things, I can afford donate.
 Yeah,
 
 [00:31:57] Adam:  
-that is really cool.
+That is really cool.
 
 [00:31:58] Will:  
 Yeah. So he specifically that post. You should post that link in the show notes because it was a great post. He explained how he was there, I think, on Hurricane Hugo when he was a 13 year old, and like how the first few weeks are the most important, especially on those islands where there aren't like where it's difficult to get things, where there's no resources, where they expect power to be out for six months in some cases.
@@ -1346,7 +1346,7 @@ Just wash your car beforehand. Absolutely, do your car wash before they get back
 Oh yeah, right. All the car washes are just nothing but
 
 [00:33:54] Will:  
-yeah, decimated
+Yeah, decimated
 
 [00:33:55] Adam:  
 black rock dust.
@@ -1355,7 +1355,7 @@ black rock dust.
 A bunch of stuff going on this week. I think we have a build going up this week. Adam did a infrastructure build in the cave in a place you've never seen before.
 
 [00:34:06] Will:  
-Oh, oh, yeah. this is nice work.
+Oh, oh, yeah. This is nice work.
 
 [00:34:08] Adam:  
 That was really
@@ -1400,7 +1400,7 @@ That's awesome.
 Yeah, and I think that's it. Let's get out. Yeah,
 
 [00:35:26] Adam:  
-there was a lot. There was a lot. Lovely day, gentlemen. Stay cool.
+There was a lot. There was a lot. Lovely day, gentlemen. Stay cool.
 
 [00:35:29] Norm:  
 Happy anniversary.
@@ -1421,7 +1421,7 @@ Can we link to it? I'll give you a link.
 We'll make a link. Okay,
 
 [00:35:40] Will:  
-thanks, guys. Thanks, guys. Welcome to Still Entitled to the Savage Project.
+Thanks, guys. Thanks, guys. Welcome to Still Entitled to the Savage Project.
 
 [00:35:51] Adam:  
 Ah, let's try again.

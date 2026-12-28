@@ -131,7 +131,7 @@ No, no, we had nine people staying in the house. Yeah,
 Did you call Griswold?
 
 [00:01:18] Adam:  
-every horizontal surface had a human on it.
+Every horizontal surface had a human on it.
 
 [00:01:20] Will:  
 Did you put lights on the house? Make everybody come out? You go a little crazy.
@@ -857,10 +857,7 @@ Oh, Adam Sandler is Oscar
 latest one from the Sandler verse.
 
 [00:20:09] Adam:  
-So it's not the Sandler verse. It is. This is his. If he doesn't get an Oscar nomination for this. There's no justice
-
-[00:20:15] Adam:  
-because it's an unbelievable lifetime performance what he does in this film, and it's super. Basically, I love the movie. You should go see it. I never want to sit through it again.
+So it's not the Sandler verse. It is. This is his. If he doesn't get an Oscar nomination for this, there's no justice because it's an unbelievable lifetime performance what he does in this film, and it's super. Basically, I love the movie. You should go see it. I never want to sit through it again.
 
 [00:20:27] Will:  
 It's like Punch-Drunk Love.
@@ -935,7 +932,7 @@ Yeah. Oh, really?
 Yeah, and it's probably Taika Waititi's most serious film, even though
 
 [00:22:20] Will:  
-I mean I don't think that's hard to. Say
+I mean I don't think that's hard to say
 
 [00:22:23] Norm:  
 well, yes, because of the subject matter.
@@ -1283,7 +1280,7 @@ He did Spectre and Skyfall.
 Oh, that's right. I'm sorry. Yes,
 
 [00:28:14] Norm:  
-and this is him reuniting with. Roger Deakins, who also DP’d Skyfall,
+and this is him reuniting with Roger Deakins, who also DP’d Skyfall,
 
 [00:28:20] Will:  
 And a million [unclear: fans].

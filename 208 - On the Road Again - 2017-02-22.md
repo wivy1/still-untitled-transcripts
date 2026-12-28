@@ -107,7 +107,7 @@ Norm, you and I worked together almost as long as Jamie and Adam did. I guess we
 I think so. Yeah, if we had to set up an event and were put in a room and had to dance, perform, I think we could fall into rhythm. Just
 
 [00:04:45] Will:  
-well, I mean, like when we did the live show in October, we kind of rolled right back into it. Like it's when you work with somebody for a long time. I see that like it makes sense, right?
+Well, I mean, like when we did the live show in October, we kind of rolled right back into it. Like it's when you work with somebody for a long time. I see that like it makes sense, right?
 
 [00:04:54] Adam:  
 Yeah, no, you get used to their patterns, and that's so that's actually a nice segue into the fact that I'm doing this tour without Jamie. He doesn't want to tour anymore, and so my partner on stage and collaborator in content for Brain Candy is Michael Stevens from Vsauce, and tested viewers know this. And our director is a good friend of mine, Michael Weber, who's an amazing magician, magic designer, and director. And so I left Reno from the snowmobile gig on Thursday. Got to Fayetteville on Friday, and we spent really like 12 hours, 14 hours on Friday, Saturday, Sunday, and Monday, just finishing the builds and doing some builds and choreographing and refining and writing and getting our way into this show, and we had our first performance last night.
@@ -128,7 +128,7 @@ Yeah, that was so. When you want to rehearse your show, sometimes renting out a 
 And do all the blocking and before this, you hadn't done any rehearsals with Michael, right? It was
 
 [00:07:42] Adam:  
-no, no. Yeah, Michael’s and my sole amount of work together had been pretty much all the videos you've seen on Tested and on Vsauce. That was like four days of us playing around together. But one of the things we discovered really immediately upon working with each other is that we have very different yet super overlapping sensibilities in terms of humor. Where we yeah, so I mean it just it's very simpatico and it's very easy and it's lovely. I mean I really I'm enjoying this collaboration in a way that I find super invigorating. I also discovered something about Michael Stevens that I didn't realize until I was on the bus last night talking to Michael Weber about it, and I realized oh my god, Michael Stevens somehow never mansplains.
+No, no. Yeah, Michael’s and my sole amount of work together had been pretty much all the videos you've seen on Tested and on Vsauce. That was like four days of us playing around together. But one of the things we discovered really immediately upon working with each other is that we have very different yet super overlapping sensibilities in terms of humor. Where we yeah, so I mean it just it's very simpatico and it's very easy and it's lovely. I mean I really I'm enjoying this collaboration in a way that I find super invigorating. I also discovered something about Michael Stevens that I didn't realize until I was on the bus last night talking to Michael Weber about it, and I realized oh my god, Michael Stevens somehow never mansplains.
 
 [00:08:36] Will:  
 Wow, really?
@@ -143,7 +143,7 @@ huh?
 Or that audience, he gives the audience the benefit of the doubt, and
 
 [00:09:02] Adam:  
-yes,
+Yes,
 
 [00:09:02] Norm:  
 they have it.
@@ -296,10 +296,10 @@ Yeah, that's a really good question. I was thinking about that. Yeah, MythBuster
 Yeah, so I mean I'm thinking like I think the first time you went on tour you kind of did some paper craft and like you rode a bicycle or like you kind of treated it almost like a vacation where you were on a cruise that just happened to be on land and you had to work right
 
 [00:17:50] Adam:  
-yeah exactly and this time yeah I have I've had a lot more mental space Michael Weber Michael Stevens and I started collaborating on this God 8 or 10 months ago and we've been meeting fairly regularly either in Los Angeles where they live or San Francisco to refine but there has been a lot more space to deal with the tour which means that once I'm out on tour it's not like I just want to veg on the bus all day long
+Yeah exactly and this time yeah I have I've had a lot more mental space Michael Weber Michael Stevens and I started collaborating on this God 8 or 10 months ago and we've been meeting fairly regularly either in Los Angeles where they live or San Francisco to refine but there has been a lot more space to deal with the tour which means that once I'm out on tour it's not like I just want to veg on the bus all day long
 
 [00:18:22] Will:  
-yeah
+Yeah
 
 [00:18:22] Adam:  
 you know that was the other thing is that MythBusters was so we like we shot that show full time all year round so when I had a break I really needed it you know those days out on tour like my recuperation but out here it's it feels like it's a totally new world, right? Like I just don't have the same - I don't have the same demands upon my energy. They're probably just as vigorous, but they're differently spaced.
@@ -386,7 +386,7 @@ Yes.
 Oh yes, the other guy,
 
 [00:24:36] Norm:  
-yeah, the guy who plays Tarzan from True Blood.
+Yeah, the guy who plays Tarzan from True Blood.
 
 [00:24:40] Adam:  
 Yes,
@@ -395,7 +395,7 @@ Yes,
 Starsky. Yeah, he's. I think he's fantastic. I think he plays the character really well, but that's a mess of a movie,
 
 [00:24:48] Adam:  
-dude. That movie is a surrealist masterpiece. I mean, the last 40 minutes are indecipherable. There are shots where I feel like you are just cutting in stuff from other movies, and I feel like nothing makes any sense. And I felt so sorry for the actors in having to deliver some of the stuff they were doing. It was crazy, and every shot looked like it was from a trailer. It felt like a trailer that I watched for an hour.
+Dude. That movie is a surrealist masterpiece. I mean, the last 40 minutes are indecipherable. There are shots where I feel like you are just cutting in stuff from other movies, and I feel like nothing makes any sense. And I felt so sorry for the actors in having to deliver some of the stuff they were doing. It was crazy, and every shot looked like it was from a trailer. It felt like a trailer that I watched for an hour.
 
 [00:25:18] Will:  
 So, I watched. Speaking of movies that you shouldn't watch, I watched Now You See Me two the other day.
@@ -416,7 +416,7 @@ Oh my God, poor Jesse Eisenberg!
 I feel bad for that. But yeah, it was I had HBO go in a hotel room, and I was like, I don't want to. I want to watch a movie tonight, and that movie's not good. It should no, it's in fact actually it's so far from not good that it's it. You would think I thought it might roll over. I thought it might be a bad movie that was entertaining, and it's just a bad movie. So
 
 [00:26:06] Adam:  
-well, so again, I think that's what Tarzan is. Tarzan is a movie that's so bad it's showgirls bad, and it's almost worth watching, but not alone. If you're alone, you'll just want to like carve your initials into your arm. You should watch it with other people so that you can laugh and taunt its ludicrousness.
+Well, so again, I think that's what Tarzan is. Tarzan is a movie that's so bad it's showgirls bad, and it's almost worth watching, but not alone. If you're alone, you'll just want to like carve your initials into your arm. You should watch it with other people so that you can laugh and taunt its ludicrousness.
 
 [00:26:24] Will:  
 Did you watch John Carpenter of Mars?
@@ -512,7 +512,7 @@ Yeah, for sure.
 So I have been i i my mental state on those has gone from well, this is weird. Why are they making shot for shot remakes of these classic animated movies? That doesn't seem very good. To watching, I took my daughter to see Lego Batman this weekend. Yeah, and they had a Sleeping Beauty, not Sleeping Beauty, Beauty and the Beast trailer before. And the trailer with Emma Watson is captivating. Like it is
 
 [00:29:32] Adam:  
-really,
+Really,
 
 [00:29:32] Will:  
 it is like if it is, it literally looks like they're making a shot for shot live action remake of the movie. They have the scene with Gaston jumping up on the table and you know flipping the table over on his little on his buddy, and they have the dance scene with the Angela Lansbury song and the whole thing, and like on one hand, it's it seems creatively bankrupt, and I'm really cynical about it. But on the other hand, it looks like an amazing piece of filmmaking.
@@ -539,7 +539,7 @@ Because I don't want to see some live action thing before she sees the real movi
 I think it's a good exercise. I think
 
 [00:30:54] Adam:  
-really.
+Really.
 
 [00:30:54] Norm:  
 I think remember when Annie Leibovitz did those ad campaigns, and she put celebrities in the roles of Disney characters, like Scarlett Johansson was Cinderella, and then they're these beautiful photographs. I feel like it's that type of exercise brought to filmmaking, and it's for a new generation. And I mean, yeah, you can say it's a money making grab, and it is, but it's. I think there are still interesting films.
@@ -563,7 +563,7 @@ Some poor bastard.
 You can film that. You can film that in a couple of fish tanks if you had all the sets.
 
 [00:32:25] Will:  
-I so I'm not so actually, I just googled this and Vox is saying it's a carefully edited remake of the 1991 trailer the one that I just saw, the one that's on the it's the Beauty and the Beast final trailer. Yeah. But it seems like the movie is. Maybe not a shot-for-shot remake. It's unclear.
+I so I'm not so actually, I just googled this and Vox is saying it's a carefully edited remake of the 1991 trailer the one that I just saw, the one that's on the it's the Beauty and the Beast final trailer. Yeah. But it seems like the movie is maybe not a shot-for-shot remake. It's unclear.
 
 [00:32:48] Adam:  
 Oh, okay.
@@ -674,7 +674,7 @@ And yeah, go ahead. Sorry.
 Like no no, I was just I was going to give a shout out to it here because I had tweeted about it and I had forgotten. Like I watched that probably two years ago now and had completely forgotten about it. But it is full of a lot of cinematic truths about things like American action cutting right before the hit so that you don't see it and Hong Kong action showing the hit from multiple multiple shots and
 
 [00:36:36] Adam:  
-yeah,
+Yeah,
 
 [00:36:36] Will:  
 Giving you a much better sense of the flow of the scene.
@@ -725,13 +725,13 @@ Yeah, no, that movie is so gorgeous and so beautiful, and there was a featurette
 Yeah. Well, cool. Okay. Well, I guess that's as good a place as any to wrap up. So,
 
 [00:38:51] Adam:  
-yeah. Like again, I wanted to say I'm sorry we don't have video this week. We're going to try and have it next week, but we are definitely going to keep the podcasts going while out on tour, so you guys won't have to wait for a few weeks before the next one.
+Yeah. Like again, I wanted to say I'm sorry we don't have video this week. We're going to try and have it next week, but we are definitely going to keep the podcasts going while out on tour, so you guys won't have to wait for a few weeks before the next one.
 
 [00:39:04] Will:  
 This is this whole like just walk to my living room to my office and sit in front of the microphone. Pretty good setup for podcasting, I got to say. There's something to be said about this. I have heat here and everything. It's very
 
 [00:39:16] Adam:  
-well next. Sorry, next week you're going to have to comb your hair, Will, because I want some video. Okay.
+Well next. Sorry, next week you're going to have to comb your hair, Will, because I want some video. Okay.
 
 [00:39:20] Will:  
 Okay. Well, I'll see what I can do.

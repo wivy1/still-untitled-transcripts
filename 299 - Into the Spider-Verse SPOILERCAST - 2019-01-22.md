@@ -1505,7 +1505,7 @@ I mean, it’s testament to the animation, the animators.
 Yeah.
 
 [00:35:34] Norm:  
-Specifically about that dorm room scene, I think the animator who worked on that scene specifically shared some storyboards of what that scene looked like when it was presented to him, and originally they were not grouped together like they are in the final scene. And it was working with the animation supervisor that they decided, hey, it would be really cool to group them together, so they look like a. Spider, like together, the silhouette of a spider, and then that scene took you know weeks or months to
+Specifically about that dorm room scene, I think the animator who worked on that scene specifically shared some storyboards of what that scene looked like when it was presented to him, and originally they were not grouped together like they are in the final scene. And it was working with the animation supervisor that they decided, hey, it would be really cool to group them together, so they look like a spider, like together, the silhouette of a spider, and then that scene took you know weeks or months to
 
 [00:36:03] Ben:  
 animate. And it was Mary Tyler Moore ending, right? They all hug and then

@@ -128,7 +128,7 @@ Secrets out! Secrets out!
 It's because they're based in the UK. They can get away with it. Maybe I don't know. But even when you look at the art books, you know the story of how films get made. We sometimes get behind the scenes stories with directors' interviews, commentary. But sometimes the authors, like the journalists at Cinefex or the people writing the art books, the exposure they get to the film is in that moment of time, and it may be different. Like they'll show, tell stories of scenes that we never see,
 
 [00:05:32] Adam:  
-right?
+Right?
 
 [00:05:32] Norm:  
 Because they were deleted scenes or characters that you know they saw an effect that was being worked on that never made the film. So you get wonderful like movies, stories behind the movies as well.
@@ -242,7 +242,7 @@ Way back before I was doing television, I worked for Lucasfilm, and they started
 Yeah,
 
 [00:10:33] Kayte Sabicer:  
-you were their guide through the process.
+You were their guide through the process.
 
 [00:10:35] Adam:  
 I was really surprised how much Cinefex prepared me for being able to talk about that.
@@ -530,7 +530,7 @@ Critical mass, all right, it gets its own category.
 Drawers, toolboxes,
 
 [00:24:19] Adam:  
-yes, yes, exactly. So, part we should do a tested piece on this one toolbox because my solution to drawers is to make them all clear so you can see everything inside of them.
+Yes, yes, exactly. So, part we should do a tested piece on this one toolbox because my solution to drawers is to make them all clear so you can see everything inside of them.
 
 [00:24:28] Kayte Sabicer:  
 And I love it. I love it. It changed my life. I never thought about it.
@@ -545,7 +545,7 @@ I'm not quite sure I understand why that is, because then it just looks like a m
 But for modelers, that’s fantastic, yeah.
 
 [00:25:03] Norm:  
-you don't lose X-ray vision.
+You don't lose X-ray vision.
 
 [00:25:05] Kayte Sabicer:  
 Yeah. And the thing about freezer drawers, like that's a great thing. We have a local place called Urban Ore, which is great. It's essentially old junk. You can get piles of used windows and old appliances, and so I just imagine you could go there and get freezer drawers that everybody else is grossed out by. You're like, I know what I can do with this.
@@ -575,7 +575,7 @@ And so for model making, it can be just transferring something from this to a wa
 I've done that many times. It's so helpful.
 
 [00:25:59] Adam:  
-So opaque projectors are. Expensive used ones start at like $150, and you know they're dumbly expensive.
+So opaque projectors are expensive used ones start at like $150, and you know they're dumbly expensive.
 
 [00:26:06] Kayte Sabicer:  
 They are.
@@ -758,13 +758,13 @@ Well, that's what it feels like to walk through the halls of Weta.
 Actually,
 
 [00:31:59] Norm:  
-yeah, and this is like their 10% time. This is like their stuff. He's not even doing for work. Right, he's just doing on his own. Yeah, amazing stuff. And I think we have a one-day build coming out with a you and Laura Kampf.
+Yeah, and this is like their 10% time. This is like their stuff. He's not even doing for work. Right, he's just doing on his own. Yeah, amazing stuff. And I think we have a one-day build coming out with a you and Laura Kampf.
 
 [00:32:11] Adam:  
 Oh
 
 [00:32:11] Norm:  
-yes, she was over here back.
+Yes, she was over here back.
 
 [00:32:15] Adam:  
 That has I didn't realize that hadn't come out yet.
@@ -794,7 +794,7 @@ Darrell.
 and his first project was 3D printing and a helmet for you, Adam. And he goes through all. I mean, it's 100 plus hours of printing. So it's
 
 [00:32:50] Adam:  
-he's been sending me updates, and yeah, I'm so glad that Darrell is on the team because he's so prolific. I said this in the tweet. He makes me a little jealous of how much he turns around.
+He's been sending me updates, and yeah, I'm so glad that Darrell is on the team because he's so prolific. I said this in the tweet. He makes me a little jealous of how much he turns around.
 
 [00:33:03] Kayte Sabicer:  
 Right, his helmets and masks are mind blowing. Yeah, I just can't believe it, and they're so complex. And have you seen when he posts something where it's like. Oh, I got 50 hours in, and then it failed.
@@ -809,7 +809,7 @@ and you're like, no,
 [unclear: no, yeah / Yeah],
 
 [00:33:16] Adam:  
-exactly.
+Exactly.
 
 [00:33:17] Kayte Sabicer:  
 I wasn't even involved, but I'm very upset right now.
@@ -836,7 +836,7 @@ It's an impressive weird because you wake up in the middle of the night, like I 
 Yeah,
 
 [00:34:02] Norm:  
-it's a foley artist's dream.
+It's a foley artist's dream.
 
 [00:34:04] Kayte Sabicer:  
 It sounds,

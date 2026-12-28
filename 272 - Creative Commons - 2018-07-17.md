@@ -125,7 +125,7 @@ Every time I hit the road, there was a cop having pulled someone over, so yeah, 
 I can't imagine. Well, and also like if there's not enough people to fill the roads, like here you can't really speed because there's too many people,
 
 [00:05:01] Adam:  
-right?
+Right?
 
 [00:05:01] Will:  
 So it's not a problem so much.
@@ -173,7 +173,7 @@ We got a lot done, and it was really really fun. And so Tom and his family and I
 the yeah, yeah, at Berthoud Pass,
 
 [00:05:55] Adam:  
-absolutely beautiful.
+Absolutely beautiful.
 
 [00:05:56] Will:  
 Yeah,
@@ -230,7 +230,7 @@ The one that Stephen King was the one he signed off on because he hated the movi
 That thing with the movie and the author of the book not agreeing with each other,
 
 [00:06:54] Adam:  
-totally fine.
+Totally fine.
 
 [00:06:54] Will:  
 Yeah, it's totally fine. Like it happened with 2001. I mean, even though that was a co-written product, Arthur C. Clarke always said he preferred the book. I believe after after
@@ -242,7 +242,7 @@ Interesting. Different mediums.
 Yeah, it's a little bit different story, even. Yeah, and the book Shining is very different from the movie Shining, but yeah, they're both
 
 [00:07:11] Adam:  
-oh yeah,
+Oh yeah,
 
 [00:07:11] Will:  
 they both stand on their own.
@@ -365,7 +365,7 @@ No, still there, still wonderful, even though you know everyone and their brothe
 Well, and there's still like museum collections and stuff on there too, yeah, NASA stuff. Which is really
 
 [00:10:17] Norm:  
-yeah, a lot of government stuff.
+Yeah, a lot of government stuff.
 
 [00:10:18] Adam:  
 Yeah, that's this. That's where I really get use out of Flickr is looking for people's close-up photos of museum exhibit stuff at high resolution.
@@ -404,7 +404,7 @@ by an Australian comedian named Hannah Gadsby.
 Yes.
 
 [00:10:55] Will:  
-it's very divisive.
+It's very divisive.
 
 [00:10:55] Adam:  
 I've heard that it's divisive. That's fascinating to me.
@@ -431,7 +431,7 @@ And it's incendiary. And I watched it twice in two days.
 So some of my comic friends were talking about this in a Discord or a Slack or something I'm in the other day, and one of them said, " Look, the problem people have with it is they put it in the stand up comedy section. It should be like a one woman show,
 
 [00:12:04] Adam:  
-yeah
+Yeah
 
 [00:12:04] Will:  
 rather than that.
@@ -479,7 +479,7 @@ Yeah.
 Um,
 
 [00:13:21] Adam:  
-it's funny, Norm and I were just talking about it last night.
+It's funny, Norm and I were just talking about it last night.
 
 [00:13:23] Will:  
 Like the character design of the avatars skeezes me out at an incredibly high level.
@@ -572,7 +572,7 @@ So important for two so totally different reasons.
 But kind of the same reason because they like it was a when you go back and look at them now it shows you can make a serious film in animation
 
 [00:16:35] Adam:  
-absolutely
+Absolutely
 
 [00:16:35] Will:  
 that isn't a kids film necessarily. Yeah, I mean Totoro is a kids film, but it also is very much not a kids film.
@@ -584,7 +584,7 @@ Completely, it's not like it plays on multiple levels. It plays on this level th
 Yeah.
 
 [00:16:47] Norm:  
-and people today can't appreciate how foreign, literally, those films were because we didn't have the internet, Netflix.
+And people today can't appreciate how foreign, literally, those films were because we didn't have the internet, Netflix.
 
 [00:16:58] Adam:  
 No, so when I saw Akira -
@@ -617,7 +617,7 @@ super early. But they had a screening room, and so Rick would have screenings fo
 Wow,
 
 [00:17:28] Adam:  
-wow, which is just you know the nearly pornographic Muppet movie that got Peter Jackson to Cannes Film Festival. And I saw Akira. We had a screening of Akira, and that was the first time I saw it. And holy hell!
+Wow, which is just you know the nearly pornographic Muppet movie that got Peter Jackson to Cannes Film Festival. And I saw Akira. We had a screening of Akira, and that was the first time I saw it. And holy hell!
 
 [00:17:43] Norm:  
 So how was it sold to you or both of you back then? 30 years ago, as like go watch this.
@@ -662,7 +662,7 @@ I was like, I'm getting chills just describing it. I didn't. I was like, oh man,
 like that. That was the moment that was like those those like the motorcycle chase, the first motorcycle motorcycle chase. I was like, this is I've never seen this in a live action film before. Oh yeah,
 
 [00:19:31] Adam:  
-yeah. The sound
+Yeah. The sound
 
 [00:19:32] Will:  
 that's and like people, it was a theater full of college kids. People were gasping, people were screaming. A couple of people left when you got to the gory bits because I think they were expecting not gory bits in an animated film, and I was like, oh right, okay. This can be a medium for grownups too, and then like a couple of years later, Beavis and Butthead, Ren and Stimpy, I think was already on at that point.
@@ -701,10 +701,10 @@ Oh, cool.
 Yeah,
 
 [00:20:37] Norm:  
-that's the beauty about animation, whether it's the hand-drawn or even CG stuff. Now, even the CG stuff now, Pixar prides itself in. All being hand done. It's not simulations in terms of like
+That's the beauty about animation, whether it's the hand-drawn or even CG stuff. Now, even the CG stuff now, Pixar prides itself in all being hand done. It's not simulations in terms of like
 
 [00:20:48] Adam:  
-right. They're not doing physics simulations.
+Right. They're not doing physics simulations.
 
 [00:20:50] Norm:  
 They're hand animating everything. Like they're not. They're not putting markers on people to animate the faces.
@@ -875,7 +875,7 @@ and I want to see what people do with it, and I want to provide the opportunity 
 Yeah, and I think of the requests you're getting, they're coming from a lot of different sides. I mean, there are definitely probably some people who are on the other side of the world, for which shipping is probably more than. Well,
 
 [00:27:53] Adam:  
-that's we've had this shipping issue with Shopify because Shopify doesn't necessarily allow you to isolate certain items and ship. So, some of the shipping international shipping charges on these plans have been ludicrous, and we're working on that.
+That's we've had this shipping issue with Shopify because Shopify doesn't necessarily allow you to isolate certain items and ship. So, some of the shipping international shipping charges on these plans have been ludicrous, and we're working on that.
 
 [00:28:05] Unknown speaker (Norm, Will or Adam carry):  
 Yeah,
@@ -890,7 +890,7 @@ Purely logistical.
 Yeah.
 
 [00:28:10] Adam:  
-that's a logistical issue, and it kicked our butt. But we're solved. We're going to solve that.
+That's a logistical issue, and it kicked our butt. But we're solved. We're going to solve that.
 
 [00:28:14] Will:  
 International shipping's hard.
@@ -899,7 +899,7 @@ International shipping's hard.
 Yeah,
 
 [00:28:15] Will:  
-totally.
+Totally.
 
 [00:28:15] Adam:  
 I mean, there were cases in which people were being charged like $50 to get a $15 set of plans.
@@ -956,7 +956,7 @@ Second question.
 And just to be clear, even if he didn't put those books up there if you want to pirate eBooks,
 
 [00:29:46] Adam:  
-yeah.
+Yeah.
 
 [00:29:46] Will:  
 Not hard to do. Like his point is, people are going to do it anyway. At least now I have a relationship with these people, and they sign up for my mailing list or whatever.
@@ -992,7 +992,7 @@ Less than a standard retail split for that in order because 15 was the number I 
 Yeah. Okay. So then in that case, like that seems like a fair price. I would say. I mean, there's a bunch of ways you could do the plans. You could put the plans up and just say, " Hey, you know, we're going to charge you five, 10, whatever,
 
 [00:30:48] Adam:  
-right?
+Right?
 
 [00:30:48] Will:  
 Or hell, charge $15 and you don't have to pay shipping if you're someplace far away. Maybe that's the solution.
@@ -1085,7 +1085,7 @@ Absolutely. Yeah, the same exact thing.
 Yeah, you know what? Some people, if you want to take the, you know, something from the playbook of Etsy, people sell kits, right? If there's an opportunity to sell the fabric,
 
 [00:34:55] Adam:  
-ah, interesting. I hadn't even considered that.
+Ah, interesting. I hadn't even considered that.
 
 [00:34:57] Will:  
 Like the cut fabric?
@@ -1121,10 +1121,10 @@ A kit is really interesting. I'm gonna, I'm really gonna think about that. Okay,
 Ooh,
 
 [00:35:31] Adam:  
-yeah,
+Yeah,
 
 [00:35:32] Norm:  
-that was great. You guys both made a kind of an animal sound.
+That was great. You guys both made a kind of an animal sound.
 
 [00:35:35] Will:  
 What a perfect segue.
@@ -1175,7 +1175,7 @@ I want to say a collective noun for Totoros is an embrace of Totoros.
 I like that,
 
 [00:36:23] Adam:  
-right? Because you just
+Right? Because you just
 
 [00:36:25] Will:  
 a waddle of Totoro, Totoro. Yeah,
@@ -1187,7 +1187,7 @@ but that doesn't include the emotional aspect of what it means to see. When I wa
 Oh, I can't. I. I would love on Halloween or something like when they're doing the they're doing a screening of Totoro at they do it every summer
 
 [00:36:49] Adam:  
-yeah
+Yeah
 
 [00:36:49] Will:  
 I like I I want you to just walk down there and I want to go watch people's reaction
@@ -1196,7 +1196,7 @@ I like I I want you to just walk down there and I want to go watch people's reac
 I will totally do that we can cover it on tested I would love that
 
 [00:36:56] Unknown speaker (Will or Norm):  
-yeah
+Yeah
 
 [00:36:56] Norm:  
 got the camera
@@ -1205,7 +1205,7 @@ got the camera
 So we thought we were getting like two or three Totoros
 
 [00:37:00] Unknown speaker (Norm or Adam):  
-yeah
+Yeah
 
 [00:37:00] Adam:  
 maybe maybe three or four, tops.
@@ -1223,13 +1223,13 @@ we think it's going to be like a dozen
 can you imagine
 
 [00:37:08] Norm:  
-yeah
+Yeah
 
 [00:37:09] Will:  
 I would squeeze.
 
 [00:37:10] Adam:  
-we're not walking the floor at Comic Con a dozen Totoros is not what anyone needs on the crowded floor of the San Diego Convention Center but Comic Con takes over all of the Gaslamp District of San Diego and the Totoros will be do we tell them where we're meeting
+We're not walking the floor at Comic Con a dozen Totoros is not what anyone needs on the crowded floor of the San Diego Convention Center but Comic Con takes over all of the Gaslamp District of San Diego and the Totoros will be do we tell them where we're meeting
 
 [00:37:27] Norm:  
 No, no we will
@@ -1238,7 +1238,7 @@ No, no we will
 the herd of Totoros the herding of the Totoros is the new remember Norm do you remember the year we were at Comic Con it was one of the first years I went and we got stuck in that zombie mob the zombie flash mob
 
 [00:37:37] Norm:  
-yeah
+Yeah
 
 [00:37:37] Will:  
 and it was fucking terrifying
@@ -1256,7 +1256,7 @@ because he was like, right in traffic.
 We were walking down 6th Street, and just all of a sudden, I was like, " What's that weird sound?" And then all of a sudden, millions of them rambling by,
 
 [00:37:56] Adam:  
-amazing.
+Amazing.
 
 [00:37:56] Will:  
 But imagine the herding of the Totoros right down the middle of the running of the Totoros.
@@ -1277,7 +1277,7 @@ Yes, there's a post on the front page of Tested.com, and will be there for this 
 Somebody will reach out. Okay,
 
 [00:38:24] Norm:  
-yes.
+Yes.
 
 [00:38:25] Adam:  
 Um. Okay, so uh, yeah, MythBusters Junior. I will also be unveiling a project we did earlier this year.
@@ -1292,7 +1292,7 @@ Wow!
 Yeah, I'm so excited. This was a big trip.
 
 [00:38:40] Adam:  
-that I and Tested made earlier this year to a magical place, and we. Achieved a fairly magical narrative version of Stone Soup.
+That I and Tested made earlier this year to a magical place, and we. Achieved a fairly magical narrative version of Stone Soup.
 
 [00:38:52] Norm:  
 Remember, yes, yes, yes.

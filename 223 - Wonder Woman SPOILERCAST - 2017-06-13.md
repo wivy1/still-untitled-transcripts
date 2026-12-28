@@ -119,7 +119,7 @@ Yeah. No, we totally did that with houseboats and with the houses. It's all cana
 Oh, so incredible!
 
 [00:02:55] Danica:  
-Absolutely beautiful. But Prague was interesting. It is very centralized in the tourist area, which is where a lot of the old stuff is, which is really cool. So we had this. Amazing Airbnb that was like one block off of like Old Town Center, which has like the astronomical clock and all these other things. But we were in walking distance to Prague Castle, which was great because that's where they keep more old stuff. That's really cool. So we spent a day there.
+Absolutely beautiful. But Prague was interesting. It is very centralized in the tourist area, which is where a lot of the old stuff is, which is really cool. So we had this Amazing Airbnb that was like one block off of like Old Town Center, which has like the astronomical clock and all these other things. But we were in walking distance to Prague Castle, which was great because that's where they keep more old stuff. That's really cool. So we spent a day there.
 
 [00:03:20] Adam:  
 You did museums in every city.
@@ -185,7 +185,7 @@ Yeah, so
 in London there is a film museum, and we did go to there. I, it was okay. Yeah. They currently have an exhibit on James Bond cars. Oh. Which is like a whole the whole collection and
 
 [00:07:29] Danica:  
-yeah,
+Yeah,
 
 [00:07:30] Norm:  
 and that was I.
@@ -218,13 +218,13 @@ I tweeted out just a small selection. It is a giant collection. It was amazing. 
 But I think to answer your question, that was at the Barbican Center for this special exhibit, which I knew having read about it online. I would want to bring a DSLR. For the first half of the trip, I didn't bring the DSLR around and walking around because it's a little heavy. It's five pounds, and we want to do a lot of walking. And I just had the iPhone, and I wasn't happy with those photos. Yeah,
 
 [00:09:09] Adam:  
-really,
+Really,
 
 [00:09:09] Norm:  
 I just like I felt the missed opportunity, like the photos. Turned out okay,
 
 [00:09:14] Adam:  
-yeah, yeah, yeah.
+Yeah, yeah, yeah.
 
 [00:09:14] Norm:  
 But they're not like close-ups, and you don't get different focal lengths, and you get only so much perspective, and it's complete. I don't know the phrase for FOMO, for not having your best gear to capture the experience the best way possible.
@@ -236,7 +236,7 @@ Yeah.
 But it definitely changes when you have a DSLR, and we're in exhibit. Like I'm spending three times as much time at each item object to photograph, then to absorb, and then to rephotograph, and then to move on.
 
 [00:09:44] Adam:  
-Do you think that there's a reticence to spend that amount of time with just an iPhone at the same place? Because I personally, I feel like if I'm on a random street, like I was in the place we are staying now, I was walking back from dinner last night, and I just taking pictures down each of the streets. But I also thought, I would love to have my DSLR right now because I would spend more time really. Sculpting these shots, whereas with an iPhone, I feel like a little bit like an asshole.
+Do you think that there's a reticence to spend that amount of time with just an iPhone at the same place? Because I personally, I feel like if I'm on a random street, like I was in the place we are staying now, I was walking back from dinner last night, and I just taking pictures down each of the streets. But I also thought, I would love to have my DSLR right now because I would spend more time really sculpting these shots, whereas with an iPhone, I feel like a little bit like an asshole.
 
 [00:10:13] Danica:  
 You can't not look like an asshole.
@@ -272,7 +272,7 @@ But I mean, it's a choice you make to either be more present in what's happening
 That gear is. I've come back from trips to Europe with a bad shoulder that required a couple of weeks to recover because I had the camera gear bag over it for the whole time.
 
 [00:11:06] Danica:  
-In no time were we not surrounded by something extraordinary, where the camera would have been. Handy, yeah, but it was still the better option to be present during your honeymoon.
+In no time were we not surrounded by something extraordinary, where the camera would have been handy, yeah, but it was still the better option to be present during your honeymoon.
 
 [00:11:18] Norm:  
 No, that's I totally agree.
@@ -293,7 +293,7 @@ Yeah,
 the movie came out I think June 1. First, I want to say in the states, and the ramp up, the contextual ramp up, like the buzz for this film was building. The reviews had come out. Rotten Tomatoes, 95%, glowing reviews everywhere. Studios were reevaluating how much money you think it was going to make. I think they initially estimated 75 million at most. Comparing it to Thor and Captain America,
 
 [00:12:05] Adam:  
-they thought that globally or U S.
+They thought that globally or U S.
 
 [00:12:07] Norm:  
 U S. First weekend,
@@ -308,7 +308,7 @@ so it exceeded their expectations by 25%,
 Yeah. And this is what we've been looking forward to. I mean,
 
 [00:12:23] Adam:  
-yeah,
+Yeah,
 
 [00:12:23] Danica:  
 forever.
@@ -401,7 +401,7 @@ A wonderful choice to do it too. Yeah. I mean, he has always been wonderfully pr
 Yeah, and then but Patty Jenkins was
 
 [00:15:44] Adam:  
-totally slayed it.
+Totally slayed it.
 
 [00:15:45] Norm:  
 Really, really great choice. What did you think?
@@ -428,7 +428,7 @@ see that, she never suffers for her naivete, and the film doesn't give her any c
 Oh, as Kirk. That was hired. I mean that that that character is a learer.
 
 [00:17:39] Adam:  
-Right, and that scene between the two of them is this remarkable, very careful movement of two people towards each other, rather than one person being the leader. It is this really wonderful dance, and she has. All the agency in this scene.
+Right, and that scene between the two of them is this remarkable, very careful movement of two people towards each other, rather than one person being the leader. It is this really wonderful dance, and she has all the agency in this scene.
 
 [00:18:00] Danica:  
 Yes, he looks like what's going on. I don't know what's going to go on. She's like, " You are mine."
@@ -440,13 +440,13 @@ It's great. It's just,
 and he is fantastic. I think he is given so much to work with, and it's been made a point now. I think that if he in the role of this film is the quote unquote superhero girlfriend,
 
 [00:18:21] Adam:  
-yeah,
+Yeah,
 
 [00:18:21] Norm:  
 which you know he is the analog to in Thor to Natalie Portman's character, and to Lois Lane, right? Like, if you compare those roles,
 
 [00:18:32] Adam:  
-indeed,
+Indeed,
 
 [00:18:33] Norm:  
 like you talk that that shows you how little the Natalie Portman character, who is supposed to be the physicist or the astrophysicist, is given in Thor.
@@ -557,7 +557,7 @@ And not just for her character, but all the Amazons.
 The fight sequence with the Amazons with
 
 [00:24:10] Norm:  
-well, let's we got to end our story.
+Well, let's we got to end our story.
 
 [00:24:10] Adam:  
 Yeah, let's okay.
@@ -593,7 +593,7 @@ Yes, and it is the cast is Connie Nielsen who plays her Hippolyta, right?
 And Connie Nielsen played the love interest in Gladiator,
 
 [00:24:41] Norm:  
-right?
+Right?
 
 [00:24:42] Adam:  
 Right. She played Commodus's sister.
@@ -632,10 +632,10 @@ Is fierce, and the casting of the young Wonder Woman was also a beautiful bit of
 Both, both,
 
 [00:25:16] Danica:  
-yeah,
+Yeah,
 
 [00:25:18] Adam:  
-right, right, right.
+Right, right, right.
 
 [00:25:19] Norm:  
 The kid, the
@@ -731,7 +731,7 @@ Oh, really?
 In their armor, just and it's just it just
 
 [00:27:28] Adam:  
-you can tell it's ah oh that must have been awesome. So there's this one thing that I caught in an early trailer and thought, are they really going to do this? But the scene in the movie where the fully mature Diana is fighting
+You can tell it's ah oh that must have been awesome. So there's this one thing that I caught in an early trailer and thought, are they really going to do this? But the scene in the movie where the fully mature Diana is fighting
 
 [00:27:46] Norm:  
 Antiope.
@@ -743,7 +743,7 @@ Anti- anti- anti-OP. And brings the gauntlets of I don't know what they're calle
 It's bullets and bracelets,
 
 [00:27:56] Adam:  
-right? What she brings them and sets out that shock wave, right? And she starts to realize her true power, and then feeling complicated feelings about her true power, she goes off to think by herself, and at that moment the plane crashes and like World War One reaches Themyscira. I was like, really? You are going to go? It's just going to happen by happenstance, right? That's the one plot point that bothered.
+Right? What she brings them and sets out that shock wave, right? And she starts to realize her true power, and then feeling complicated feelings about her true power, she goes off to think by herself, and at that moment the plane crashes and like World War One reaches Themyscira. I was like, really? You are going to go? It's just going to happen by happenstance, right? That's the one plot point that bothered.
 
 [00:28:22] Norm:  
 Which in my head, as I rewrite it, I think of as she is her power is awakening, and I love that, like the scene where she jumps and retrieves the armor, like that discovery of power when she's breaking, yes, slamming her hands into the side of the wall and feeling the delight, the joy on her face, right? Like I feel like as she her power awakened, it's like it was a mythological thing where then. Then that was Ares bringing the war.
@@ -782,7 +782,7 @@ chief,
 yeah, chief, whatever he's
 
 [00:30:17] Norm:  
-right.
+Right.
 
 [00:30:18] Adam:  
 What was I don't know what the language he spoke was. I don't.
@@ -797,7 +797,7 @@ I don't know if they listed in the film.
 When we saw it, it was funny because we saw it with Czech subtitles,
 
 [00:30:26] Adam:  
-right?
+Right?
 
 [00:30:27] Norm:  
 And they did not subtitle the languages in English.
@@ -1070,7 +1070,7 @@ Interstellar,
 Interstellar.
 
 [00:38:48] Adam:  
-it's this big surprise. Whoa!
+It's this big surprise. Whoa!
 
 [00:38:49] Danica:  
 It's only surprised for so long when
@@ -1100,7 +1100,7 @@ this one we figured out? Was it?
 Is it the character actor that's like in Minority Report and? Ah,
 
 [00:39:45] Adam:  
-he's like a Russian. He always has these kind of yeah.
+He's like a Russian. He always has these kind of yeah.
 
 [00:39:50] Danica:  
 Oh, from the Saint.
@@ -1145,7 +1145,7 @@ I don't think the villain's the same villain though.
 I. Anyway,
 
 [00:40:10] Norm:  
-yeah, yeah, yeah.
+Yeah, yeah, yeah.
 
 [00:40:11] Adam:  
 Go ahead and tell us in the comments.
@@ -1232,7 +1232,7 @@ I really look forward to seeing what she does with this because, as far as I'm c
 And she's created room to run. They should let her run. Hmm. I I feel like with the way they portrayed the Germans, which standing for Nazis, that that probably is going to preclude them doing a World War II episode with her. I wish they would, but I think that they kind of because Patty Jenkins wanted to do World War II, and it was an idea that you know she ended up trading it
 
 [00:43:29] Adam:  
-right
+Right
 
 [00:43:29] Danica:  
 for World War One. Like the Germans are the Nazis.

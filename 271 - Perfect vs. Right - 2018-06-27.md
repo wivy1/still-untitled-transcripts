@@ -47,7 +47,7 @@ It's all dad jokes. It's like when you start working with someone new. Like you 
 No,
 
 [00:01:17] Adam:  
-we were telling. I was telling stories on the MythBusters Junior set, and one of the young MythBusters said, " Boy, you certainly have a lot of stories, Mister Adam." And I was like, in my head, I was like, " I am not sure how to take that."
+We were telling. I was telling stories on the MythBusters Junior set, and one of the young MythBusters said, " Boy, you certainly have a lot of stories, Mister Adam." And I was like, in my head, I was like, " I am not sure how to take that."
 
 [00:01:29] Kishore:  
 Are they calling you Sir as well?
@@ -128,13 +128,13 @@ I will tell you one secret of watching Raiders: when Adam heckles you when you'r
 I think he probably knows the film a little better than
 
 [00:04:16] Kishore:  
-yeah. Oh yeah, that came true.
+Yeah. Oh yeah, that came true.
 
 [00:04:18] Adam:  
 It is so. I remember seeing. I remember seeing Raiders when it came out, '81. Right, same year as Octopussy, and that was the summer. So we were up at the summer. We go. We have a summer house in Cape Cod, and I was there with my cousins. And we had been seeing. Look up a list of the movies that came out in 1981. It will blow your freaking mind. Actually, you know what? Sorry, this is worth doing. And maybe if you have,
 
 [00:04:41] Norm:  
-yeah, yeah, no, that's okay. Adam's going to look. While he mentions that. The reason I brought it up is because when we talked about it last, Will was here and he was saying that every time you watch Raiders, you see something new because there's something new to discover. And I wasn't at that screening, so I hadn't seen it for a while. But I went to my copy of it last night and revisited because there was a Twitter thread revealing some things that I did not know were goofs and gaffes and things.
+Yeah, yeah, no, that's okay. Adam's going to look. While he mentions that. The reason I brought it up is because when we talked about it last, Will was here and he was saying that every time you watch Raiders, you see something new because there's something new to discover. And I wasn't at that screening, so I hadn't seen it for a while. But I went to my copy of it last night and revisited because there was a Twitter thread revealing some things that I did not know were goofs and gaffes and things.
 
 [00:05:08] Kishore:  
 I think I saw this thread. It's mind blowing.
@@ -272,7 +272,7 @@ Yeah.
 That's that one broke me. I was like.
 
 [00:09:21] Adam:  
-that I'd never seen before.
+That I'd never seen before.
 
 [00:09:22] Kishore:  
 There's a whole not character here.
@@ -293,7 +293,7 @@ Maybe it's maybe it shares the same universe as Roger Rabbit, and it's Christoph
 Now the third one is a genuine like character change development. So when you first meet Marion,
 
 [00:09:51] Adam:  
-right,
+Right,
 
 [00:09:51] Norm:  
 she's in the bar, right, and you see that that beautiful shot of the shadow of Indiana Jones walking through the doors, right. What is she doing at that moment? She's stressed,
@@ -365,7 +365,7 @@ No, she's not even hung over. She's like superiorly drunk.
 Yeah,
 
 [00:11:16] Adam:  
-right.
+Right.
 
 [00:11:18] Kishore:  
 I'm going to try that next time.
@@ -464,7 +464,7 @@ Brooklyn Museum is wonderful. I was there a couple times ago, and I was there.
 There's a V and A exhibit that's a traveling V and A exhibit that's there right now for Bowie. Actually,
 
 [00:13:21] Adam:  
-oh right, right.
+Oh right, right.
 
 [00:13:21] Norm:  
 So I'll be very excited to see that.
@@ -488,7 +488,7 @@ it's effectively a scale miniature. I can't remember what scale,
 but you rode over it. Well, was in the World's Fair. You like you were on it. It was a ride,
 
 [00:14:00] Adam:  
-right?
+Right?
 
 [00:14:00] Norm:  
 Oh, okay. You got to see the future.
@@ -512,7 +512,7 @@ Yeah, so it should be updated.
 Oh, that's great. So even the Freedom Tower, which is relatively new,
 
 [00:14:32] Adam:  
-yeah, yeah, and so there is also there is little wires for planes that take off at LaGuardia and land at Kennedy on little strings. It's it's. Gobsmacking to see it's something like 100 some 150,000 buildings.
+Yeah, yeah, and so there is also there is little wires for planes that take off at LaGuardia and land at Kennedy on little strings. It's it's. Gobsmacking to see it's something like 100 some 150,000 buildings.
 
 [00:14:47] Kishore:  
 I've never seen this.
@@ -566,7 +566,7 @@ Okay.
 Yeah,
 
 [00:15:41] Adam:  
-yeah. Things like the cloisters will be easier on a weekday than a weekend.
+Yeah. Things like the cloisters will be easier on a weekday than a weekend.
 
 [00:15:45] Norm:  
 Got it.
@@ -671,7 +671,7 @@ No, 100,
 Wow,
 
 [00:19:12] Adam:  
-yeah, it's very small. It's it is. You're absolutely right. The show is a crucible, and it's a it's an autobiographical crucible that Derek Delgaudio walks through. It is also it's still very private. He still keeps a lot to himself as much as he reveals, and he does not tell a lie for the entirety of the show. I believe that's the case. I've seen it four or five times now. I saw it at the Geffen when it first opened, and I think two other times in L. A. , and I've seen it twice in New York.
+Yeah, it's very small. It's it is. You're absolutely right. The show is a crucible, and it's a it's an autobiographical crucible that Derek Delgaudio walks through. It is also it's still very private. He still keeps a lot to himself as much as he reveals, and he does not tell a lie for the entirety of the show. I believe that's the case. I've seen it four or five times now. I saw it at the Geffen when it first opened, and I think two other times in L. A. , and I've seen it twice in New York.
 
 [00:19:47] Norm:  
 Yeah, it's closing in August, so
@@ -725,7 +725,7 @@ So can that transfer through the plane of the television, and is that as effecti
 I was blown away by it, and it wasn't so much that I was blown away by the tricks. Again, it was reminiscent of what, in and of itself, did, which was take these magic tricks and surround it by this sort of wrapper of a story that enveloped the crowd. And basically, the conceit of the show, and this isn't spoiling anything, is he gets up there and says, " I'm going to lie to you,
 
 [00:22:15] Adam:  
-right?
+Right?
 
 [00:22:15] Kishore:  
 And you're going to believe me, and you're going to be totally bought in. And he doesn't reveal the tricks, but he tells people what they're getting into, and they still fall into that trap just because of who we are.
@@ -761,7 +761,7 @@ Okay.
 He says that you know people. Do faith healing around the world, and he's a complete skeptic, and he doesn't. He knows it's not true, but he tells the audience, " I'm going to do these examples that you would have seen by faith healers, and tell you up front, and then he does it anyway, and they totally, without being plants, they fall into what he does,
 
 [00:25:56] Adam:  
-right?
+Right?
 
 [00:25:56] Norm:  
 Which that's powerful,
@@ -770,10 +770,10 @@ Which that's powerful,
 which I think is totally powerful. I think the one and this is going to be a mild spoiler for those who haven't seen it is he does this bit with a woman where he smashes a light bulb and then eats it,
 
 [00:26:12] Adam:  
-right,
+Right,
 
 [00:26:12] Kishore:  
-and then convinces a woman across the table from him, who's from the audience, to eat it as well, and she is full palpably of fear as you would be if you're trying to eat a glass bulb, and walks her through it so carefully and sweetly, but really what he's doing is having her believe that she can. Do this thing while establishing some safety around her, and I think that's what was magical. It wasn't the trick itself; I've seen that trick before, but it was the story around it, which was you can do amazing things if you believe. But the people that peddle that to you as a story are oftentimes not in it for your best interest.
+and then convinces a woman across the table from him, who's from the audience, to eat it as well, and she is full palpably of fear as you would be if you're trying to eat a glass bulb, and walks her through it so carefully and sweetly, but really what he's doing is having her believe that she can do this thing while establishing some safety around her, and I think that's what was magical. It wasn't the trick itself; I've seen that trick before, but it was the story around it, which was you can do amazing things if you believe. But the people that peddle that to you as a story are oftentimes not in it for your best interest.
 
 [00:26:57] Adam:  
 That is totally true, and I really appreciate Derren Brown being part of a long legacy from James Randi and Penn and Teller, and a lot of other amazing magicians who are clear that these are tricks. But there's a thing about what you're describing that is something I realized about magicians that is also became clear to me why I would never be a good magician, and it is that a magician doing a trick well involves taking an audience member, whether it's a close-up magic or a full audience, and holding them in a slightly uncomfortable place. Because something unexplainable is going to happen, and that's that is inherently a slightly dangerous place. I always think of it like the bodyguard holding Michael Douglas out over the driving range shelf in the movie Black Rain. It's like the magician's holding you in this slightly unsafe space, but they're holding onto you really tight, and they're managing your attention and the narrative that you are receiving and remembering in order to give you this experience that they would love. They would love to be fooled, as Julia Sweeney says, " Magic is all atheists have left in the world." And I, as a the type of pleaser and cooperator that I am, I don't feel comfortable holding people in that space. I don't feel comfortable lying to them in order to create this experience.
@@ -854,7 +854,7 @@ Yeah, it's pretty different.
 Yeah,
 
 [00:31:30] Adam:  
-I mean, okay. So there's this. There's this thing that's happening, which is fascinating, right? I'm going through. I have all of these images of the Falcon. I've printed them all up full size, and I'm using calipers to measure distances and make sure that all of my topology is topography is correct. And yet, I can't quite get all the way there. That's just the way that is. This is an imperfect art. What I am doing, as tight as I can get, I'm. If you could grid the real one onto what I'm making, they won't match because they will never match because this is an imperfect art. And so there is this point at which I stop worrying. There's a point of detail which I stop worrying about the detail being perfect, and I start worrying about it being right. And I am almost at the point with this Falcon. I've got all the topographical details in every detent, every feather line. But now it's time to tie it together so it feels like a cohesive whole, and that. Involves going sort of away from the perfection of getting every little detail right and making sure that the sculpture itself feels exactly like it should feel.
+I mean, okay. So there's this. There's this thing that's happening, which is fascinating, right? I'm going through. I have all of these images of the Falcon. I've printed them all up full size, and I'm using calipers to measure distances and make sure that all of my topology is topography is correct. And yet, I can't quite get all the way there. That's just the way that is. This is an imperfect art. What I am doing, as tight as I can get, I'm. If you could grid the real one onto what I'm making, they won't match because they will never match because this is an imperfect art. And so there is this point at which I stop worrying. There's a point of detail which I stop worrying about the detail being perfect, and I start worrying about it being right. And I am almost at the point with this Falcon. I've got all the topographical details in every detent, every feather line. But now it's time to tie it together so it feels like a cohesive whole, and that involves going sort of away from the perfection of getting every little detail right and making sure that the sculpture itself feels exactly like it should feel.
 
 [00:32:44] Kishore:  
 I think you just described like the struggle with any maker, like finishing a project. Like, what does it feel like when it's right?
@@ -866,7 +866,7 @@ Well, specifically a replica. When you're talking about detail by detail, is lit
 Well, so and there's a difference between me and a certain level of prop replicator. There's on the RPF now the replication of Han Solo's DL44 his sidearm in Star Wars is at such a high level that you can buy a stencil that replicates all the chipped aluminum perfectly to screen matched. Perfection,
 
 [00:33:29] Norm:  
-right?
+Right?
 
 [00:33:29] Adam:  
 And I so appreciate that someone did that, and it doesn't interest me as a replicator to nail that because if I was hired to make a new DL44 for the movie, I wouldn't be doing that. I would be making it work for itself. Right. That's just my personal thing. That I really appreciate someone who wants one that is in every way screen accurate to the mote of dust and speck of.
@@ -953,10 +953,10 @@ Wow! Please tell me it's like a James Bond villain aluminum case.
 It's totally a pressurized military case with multiple butterfly closures in it. Yeah,
 
 [00:38:04] Kishore:  
-yeah,
+Yeah,
 
 [00:38:05] Adam:  
-yeah, totally.
+Yeah, totally.
 
 [00:38:06] Kishore:  
 Perfect.
@@ -971,7 +971,7 @@ Well, then you have to handcuff yourself to it.
 Right, exactly,
 
 [00:38:16] Norm:  
-exactly. 35 pounds. Wow, that's gonna be the weight limit. The whole thing
+Exactly. 35 pounds. Wow, that's gonna be the weight limit. The whole thing
 
 [00:38:21] Adam:  
 for a carry-on
@@ -1016,7 +1016,7 @@ not like in the park, they're you're requesting people.
 Yeah. Well, you know.
 
 [00:39:12] Adam:  
-it's a very it's a larping version of Pokemon Go, except with Totoro.
+It's a very it's a larping version of Pokemon Go, except with Totoro.
 
 [00:39:16] Norm:  
 We want the Totoro meet cutes. Yeah. If you're going to San Diego Comic Con and you built a Totoro, maybe it was inspired by the build that you did, Adam, or maybe you just built a Totoro. We would love to meet up and put a comment on the website, not YouTube, on the website, and we'll reach out or tweet at us, and we'll reach out and coordinate something.
@@ -1028,7 +1028,7 @@ Yeah, it's going to be Studio Ghibli Love Fest.
 Oh, that that is going to be the single most happy moment of the con. See a march of Totoros,
 
 [00:39:49] Adam:  
-dude. What is the collective noun for Totoros? I think. I mean, I want to say a love of Totoros, a hug, an embrace of Totoros. There you go.
+Dude. What is the collective noun for Totoros? I think. I mean, I want to say a love of Totoros, a hug, an embrace of Totoros. There you go.
 
 [00:39:58] Norm:  
 A snuggle of Totoro.

@@ -131,7 +131,7 @@ I got to attend. Thank you. I got to attend the interview that recording session
 That was so. House Industries just released a 25 year retrospective book. That's a magnificent tome, and it's called " The Process Is the Inspiration." That's
 
 [00:03:48] Norm:  
-right. Yeah.
+Right. Yeah.
 
 [00:03:49] Adam:  
 And there are few phrases that I could sink my teeth into deeper than that one because my whole life is based upon that principle and that understanding.
@@ -209,13 +209,13 @@ Look, I have an interesting theory about why he said one and done. Because I thi
 Yeah,
 
 [00:09:15] Norm:  
-yeah, and even the original trilogy, they were all directed by three different people.
+Yeah, and even the original trilogy, they were all directed by three different people.
 
 [00:09:15] Adam:  
 Yes,
 
 [00:09:15] Norm:  
-right. I think George Lucas had to learn the hard way when he came back and did the original trilogy or the prequels. You know that maybe to let it go, and he did let it go eventually. But yeah, the audience member did bring up the question. I thought very very gracefully too in asking about lessons learned. What lessons would you take from seven to nine?
+Right. I think George Lucas had to learn the hard way when he came back and did the original trilogy or the prequels. You know that maybe to let it go, and he did let it go eventually. But yeah, the audience member did bring up the question. I thought very very gracefully too in asking about lessons learned. What lessons would you take from seven to nine?
 
 [00:09:38] Adam:  
 So don't get me wrong. There's Part of me that actually, I absolutely would love to know the inner machinations. I just read about the fact that Luke, that Lucasfilm and Disney had to pay Paramount a large sum to get JJ out of his $10 million a year contract with Paramount
@@ -242,7 +242,7 @@ Yeah.
 because we haven't talked about this yet. Last week,
 
 [00:10:29] Adam:  
-we got some insulting tweets about that.
+We got some insulting tweets about that.
 
 [00:10:30] Norm:  
 I don't know why was that the case. So we were hooked up with a fan of the site, Tommy Williamson, who runs website BrickNerd dot com, and. The Lego community - they're ravenous. They're like - they're obsessed. They're in the best way possible. And this guy Tommy came up to our office, to our shop, and we - he had one of the, I think, the dozen only Millennium Falcon UCS. This is the Lego set with 7,500 pieces, $800. People can buy it in the states at the end of the month. He got a review unit, and we helped him build it, and it was like a two-day,
@@ -257,7 +257,7 @@ half a dozen people at any given time.
 The box is literally so big that if you buy it at retail, I'm told,
 
 [00:11:12] Norm:  
-yes,
+Yes,
 
 [00:11:12] Jeremy Williams:  
 it comes with its own dolly,
@@ -308,7 +308,7 @@ the pithy pedantic.
 The pithy pedantic. The pithy pedantic. It’s a new children’s book.
 
 [00:12:28] Norm:  
-I'm more than happy to watch, and other people who have since bought the set because I think you can buy it overseas now. I enjoy watching their videos too of them building. There's some really really great ones out there. People are like just meticulous in how they made like they've done stop motion videos really. Beautiful, like it's relaxing to watch people assemble Lego.
+I'm more than happy to watch, and other people who have since bought the set because I think you can buy it overseas now. I enjoy watching their videos too of them building. There's some really really great ones out there. People are like just meticulous in how they made like they've done stop motion videos really beautiful, like it's relaxing to watch people assemble Lego.
 
 [00:12:50] Adam:  
 And finishing that beautiful, it was about 33 inches long. It's a large, yeah, it's a large model. Got me to pull down my DeAgostini Falcon. I've been a subscriber to the DeAgostini Millennium Falcon. It's 100 separate steps, a separate issues. You get four per month for two years, and it's $50 a month. So I guess I paid just under $1,000 for this thing, which is honestly for a 32 inch model kit of the Millennium Falcon, which is the size of the studio scale one for Empire Strikes Back. It's pretty damn good deal.
@@ -332,7 +332,7 @@ the five foot model was for Star Wars, and that is full stop one of the most bea
 and that's not to say because viewers have to know that Will and I started our own DeAgostini almost a year and a half now we're gonna continue working on that we have the boxes but Adam I mean these are this is one of your like projects that you just when you find yourself in the shop you're just working on
 
 [00:14:08] Adam:  
-yeah I actually built a large foam core drawer that sits up in my loft that houses it in whatever state it was in and so I would pull it down every probably five or six months four or five months and knock out 20 issues of instructions it's a beautiful kit it's got a metal superstructure on the inside so it's hollow I was able to actually machine a better mount for it so I could put it upright for painting I'm not sure how I'm going to display it but that mount will help me immensely
+Yeah I actually built a large foam core drawer that sits up in my loft that houses it in whatever state it was in and so I would pull it down every probably five or six months four or five months and knock out 20 issues of instructions it's a beautiful kit it's got a metal superstructure on the inside so it's hollow I was able to actually machine a better mount for it so I could put it upright for painting I'm not sure how I'm going to display it but that mount will help me immensely
 
 [00:14:39] Norm:  
 your customizations are awesome and yeah we'll document this I know like we're on a streak of talking about projects we haven't shown on camera yet, but it's trust me, it's amazing. You found some
@@ -347,7 +347,7 @@ custom parts too.
 There's a ton of there's a whole cottage industry of custom ass brass etched and 3D printed aftermarket parts for the DeAgostini Falcon.
 
 [00:15:03] Jeremy Williams:  
-So, speaking of process, how do those makers make these parts? Do they wait for the parts to arrive in the mail? and then?
+So, speaking of process, how do those makers make these parts? Do they wait for the parts to arrive in the mail? And then?
 
 [00:15:09] Adam:  
 Sometimes they do, and sometimes they don't. Fascinatingly, there was a guy selling. What do you call the vents? There's six vents
@@ -365,7 +365,7 @@ There was a guy selling aftermarket 3D printed and acid etched kits for those ve
 And the right size,
 
 [00:15:39] Norm:  
-they know the scale. Right? Yeah. They're selling this for scale. It's the same with like the Bandai kits 140. One four 1:144 or 1:72. Like people are selling photo etch things because you get a lot of transparency and translucency and depth from these custom parts.
+They know the scale. Right? Yeah. They're selling this for scale. It's the same with like the Bandai kits 140. One four 1:144 or 1:72. Like people are selling photo etch things because you get a lot of transparency and translucency and depth from these custom parts.
 
 [00:15:55] Adam:  
 And you can go as deep as you want. There are kits for the all the interiors, all the floors, all the lighting, which actually isn't in the interior sets of the. That's the other part of the DeAgostini Falcon is you can pull panels off and see the interior with the Dejarik table, the gun pods on top and bottom, the hallway to the cockpit. It's all there. That's really amazing.
@@ -422,13 +422,13 @@ It is like knolling Lego.
 [unclear: Plus / And feeding the pieces], yeah,
 
 [00:18:37] Adam:  
-you can line up your full stack of 100 issues. You can set out a little foam core drawer of all the 100 kits so that everyone is ready and you can just get started at any time.
+You can line up your full stack of 100 issues. You can set out a little foam core drawer of all the 100 kits so that everyone is ready and you can just get started at any time.
 
 [00:18:48] Norm:  
 That is satisfying too. Yeah, the sorting and
 
 [00:18:48] Adam:  
-yes,
+Yes,
 
 [00:18:48] Norm:  
 the organization. Because I know they ship it one month at a time, but having it all there, having it all laid before you.
@@ -530,7 +530,7 @@ Alcon, the company that that owns Blade has the rights to Blade Runner and funde
 Yes, we can say that the videos. We can't say what's in the videos. Some of the stuff to come on after the movie release, but. We did. I wasn't there, but you and Joey got to visit. And
 
 [00:22:57] Adam:  
-well, so here is the thing: is I, they said, " What do you want to cover?" I said, "Well, I want to cover the artisans. I want to talk to the craftspeople making this film. I want to talk to the scenic painters and the stunt people. And it's best if you can really immerse me in this." And they said, " Well, what do you mean?" And I said, " Well, I heard you guys have like the biggest water tank in Budapest." Yes, they built a 1 million gallon water tank for key sequences of this movie. And by the way, I still have no idea what the plot of Blade Runner is. Like none of that was revealed to me even on set. But they had this 1 million gallon water tank, and I was like, " So you can dump large amounts of water." So put me in a wetsuit and let's dump some water on me. And they're like, " Okay." So they did. Then, unbeknownst to me, they said, " Tomorrow, you are going to put on makeup, and we're going to put you in a scene behind Dave Bautista." And I am in. I am in this shot where Dave Bautista is selling nematode worms to this guy named the Sultan, and I’m I’m behind him, also trying to sell stuff to the Sultan, and a. A bunch of extras. There's this very sweet moment after about 45 minutes. I'm standing behind the man mountain that is Dave Bautista, and he turns to me and he goes" You look familiar. Are you a writer or something?" Which I don't know what that code means, right? Like you're clearly not handsome enough to be an actor, but maybe you're a writer. You have a face for writing. And I said, " No, I, Dave, I used to host MythBusters." And he smiled. He did this deep, sort of sweet, like ah, smile, and then he reached out this bunch of bananas that he calls a hand and shook my hand and said, " My wife is a huge geek, and we love your show. We watched it. We watched it a ton, and I'm a huge fan. And I got to say, I spent two days with Bautista, and a nicer human I have rarely come across. Like a big, gentle, amazing guy who is also a phenomenal actor. Like really, really listens and works hard, and is like he's fantastic. I, it was a delight to get to know him on that set."
+Well, so here is the thing: is I, they said, " What do you want to cover?" I said, "Well, I want to cover the artisans. I want to talk to the craftspeople making this film. I want to talk to the scenic painters and the stunt people. And it's best if you can really immerse me in this." And they said, " Well, what do you mean?" And I said, " Well, I heard you guys have like the biggest water tank in Budapest." Yes, they built a 1 million gallon water tank for key sequences of this movie. And by the way, I still have no idea what the plot of Blade Runner is. Like none of that was revealed to me even on set. But they had this 1 million gallon water tank, and I was like, " So you can dump large amounts of water." So put me in a wetsuit and let's dump some water on me. And they're like, " Okay." So they did. Then, unbeknownst to me, they said, " Tomorrow, you are going to put on makeup, and we're going to put you in a scene behind Dave Bautista." And I am in. I am in this shot where Dave Bautista is selling nematode worms to this guy named the Sultan, and I’m I’m behind him, also trying to sell stuff to the Sultan, and a. A bunch of extras. There's this very sweet moment after about 45 minutes. I'm standing behind the man mountain that is Dave Bautista, and he turns to me and he goes" You look familiar. Are you a writer or something?" Which I don't know what that code means, right? Like you're clearly not handsome enough to be an actor, but maybe you're a writer. You have a face for writing. And I said, " No, I, Dave, I used to host MythBusters." And he smiled. He did this deep, sort of sweet, like ah, smile, and then he reached out this bunch of bananas that he calls a hand and shook my hand and said, " My wife is a huge geek, and we love your show. We watched it. We watched it a ton, and I'm a huge fan. And I got to say, I spent two days with Bautista, and a nicer human I have rarely come across. Like a big, gentle, amazing guy who is also a phenomenal actor. Like really, really listens and works hard, and is like he's fantastic. I, it was a delight to get to know him on that set."
 
 [00:24:55] Norm:  
 That's awesome, and you can watch. That's a short that I think Luke Scott directed.
@@ -671,7 +671,7 @@ a platform,
 a platform that doesn't look like the car you're selling, but you can adjust the wheelbase and the camber and all of these things about it, and then they CG a car on top of that. So it's effectively a tracking device for a CG car, but a real driver is doing all of those stunts. And the problem with modern cars is that you need a computer programmer to hack the computers of modern cars to allow them to do things like power slides and skids and stuff, because they are all geared to not do that. So the things you can do in a like a 1989 Mitsubishi, you can't do in a modern Porsche,
 
 [00:30:28] Unknown speaker (Adam or Jeremy):  
-right?
+Right?
 
 [00:30:29] Adam:  
 Because it just won't allow you to do. I'm sorry, I could be wrong about the Porsche. I'm sorry if I got that wrong, but
@@ -740,7 +740,7 @@ It's funny. My kids are big fans of Wes Anderson, so I showed them Rushmore, and
 That’s my favorite Wes Anderson film.
 
 [00:31:47] Adam:  
-my favorite. Wes Anderson movie, too.
+My favorite. Wes Anderson movie, too.
 
 [00:31:48] Jeremy Williams:  
 Oh, wow,
@@ -752,7 +752,7 @@ but they get
 the jokes are slower in that movie,
 
 [00:31:51] Jeremy Williams:  
-right? Exactly.
+Right? Exactly.
 
 [00:31:52] Adam:  
 And the mood is weirder, and it's harder. Like that's one of the things that makes it so great. It's not leading you by the hand as much as many of his later films.

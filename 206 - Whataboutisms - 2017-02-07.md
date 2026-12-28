@@ -305,7 +305,7 @@ just really. And people take it the wrong way.
 And
 
 [00:10:42] Simone:  
-yeah,
+Yeah,
 
 [00:10:43] Adam:  
 I take it on faith that the majority of people who disagree with me still have the same impulses that I do, which is that they want the world to be better for their kids than it was for them. That they want a good future for their kids and for the people they love around them. I really believe that most people want that. Even if we disagree as to the methods to achieve that, now if someone out there is just a racist and they think they're better than other folks for some ridiculous reason of the lottery of their birth, I have no use for that, and I am not even going to engage with arguing about that because I it's not even wrong. So I just let that one go.
@@ -338,7 +338,7 @@ Well, and that's like to that point, I read the comments on Tested, and I know t
 It's I don't know. It's just difficult to know what actually makes a difference. Like I was at SFO and protesting, and it's also like it's not like people are going to be like, " Oh wow, that Swedish girl came there. Now we finally have to listen." Like
 
 [00:13:19] Adam:  
-yes, but and that so there's a Gandhi quote which I love, which is, " It may feel that what you're doing is insignificant, but it's vital that you do it." And those numbers of people respectfully protesting, lending their voice, nonviolent noncooperation, and I recognize even there are liberal voices that totally disagree with me on this, but to me that has a real weight to it. And the protests around the country in airports, the lawyer pools working together to make sure that we are still a country of laws where people have the rights enshrined in our constitution is really vital. And I I really appreciated watching how that those protests. Played out around the country,
+Yes, but and that so there's a Gandhi quote which I love, which is, " It may feel that what you're doing is insignificant, but it's vital that you do it." And those numbers of people respectfully protesting, lending their voice, nonviolent noncooperation, and I recognize even there are liberal voices that totally disagree with me on this, but to me that has a real weight to it. And the protests around the country in airports, the lawyer pools working together to make sure that we are still a country of laws where people have the rights enshrined in our constitution is really vital. And I I really appreciated watching how that those protests. Played out around the country,
 
 [00:14:03] Norm:  
 and it motivates me to be more informed, to be better informed, and to support the institutions like news, like journalism that we have maybe taken for granted over the past couple of cycles.
@@ -443,7 +443,7 @@ I'm not selling it. No, no, no.
 Like the article that I read about entrepreneurs who look for kickstarters that have a lot of backing and then jump before,
 
 [00:18:14] Norm:  
-yeah,
+Yeah,
 
 [00:18:16] Adam:  
 jump in before. That's the worst. That makes me really angry.
@@ -536,7 +536,7 @@ I agree. I thought the yeah, I loved his coat.
 The costume around,
 
 [00:20:32] Adam:  
-yeah.
+Yeah.
 
 [00:20:33] Simone:  
 I did not like the asymmetric cut on his coat or like on his cloak. That really put me off because it just looked like it was like sewn a little bit wrong.
@@ -635,10 +635,10 @@ and it was it's a pretty big. Like they built the bed like a fucking house. Like
 I do the same thing. I had I used to have a benchtop Enco Mill here. It weighs 600 pounds, and I got it onto its stand myself alone here. And I did it carefully. Don't worry. But I love doing stuff like that. I'm like you. I'm not gonna call people on a Sunday. I'm just gonna be like, let's just work through this problem.
 
 [00:23:42] Simone:  
-Yeah, it's also like it is. Extra satisfying because you're like, no, I did it myself. Yeah, I just like lowered it. You figure it out how to do it. I mean, it's a sweaty process because I got these really strong. What are those like cable? No,
+Yeah, it's also like it is extra satisfying because you're like, no, I did it myself. Yeah, I just like lowered it. You figure it out how to do it. I mean, it's a sweaty process because I got these really strong. What are those like cable? No,
 
 [00:24:17] Adam:  
-yeah, straps,
+Yeah, straps,
 
 [00:24:18] Simone:  
 straps. Yeah, that you have for cars. So I got to find a few of those and like threw them over one of the ribs in my house and lower it. It was really sweaty when I did it and kind of nerve wracking because I was like, this thing could just like fall straight down the staircase, but it worked out fine. But yeah, it's stupid. You should just call people because you can also like break your back. Nobody would notice.
@@ -677,7 +677,7 @@ It's funny; it's a slippery slope. You start with like the tiniest like ukulele,
 I was told by my son's music teacher at his old school that the biggest secret in music is that the standup bass is by far the most fun instrument to play physically. That if you get good at it is just super. She's like, " Oh my god, there is nothing better." No, I can believe that. I mean, if you go and see Penn and Teller's stage show in Vegas, Penn and Jonesy is their musical director and plays beautiful, amazing jazz piano as the audience is coming in, and Penn is often playing with him on the standup bass,
 
 [00:26:27] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:26:27] Adam:  
 which is it's the bass is almost as tall as Penn.
@@ -701,13 +701,7 @@ Yeah,
 I'll look into it.
 
 [00:27:04] Simone:  
-Yeah, I okay. So I got really disappointed and sad because I have a very active bucket list, and I always looking for new things to put in there because I always do stuff, and I'm like, fuck it, I forgot to put that on my bucket list, and now I can't cross it off and feel accomplished. But one of the things was I'd really want to do a voiceover for Adventure Time, which is one of my favorite cartoons of all time. And then I realized they're
-
-[00:27:29] Norm:  
-discontinuing the show. They just recorded,
-
-[00:27:30] Simone:  
-yeah, they just recorded the last episode, so I totally missed that one.
+Yeah, I okay. So I got really disappointed and sad because I have a very active bucket list, and I always looking for new things to put in there because I always do stuff, and I'm like, fuck it, I forgot to put that on my bucket list, and now I can't cross it off and feel accomplished. But one of the things was I'd really want to do a voiceover for Adventure Time, which is one of my favorite cartoons of all time. And then I realized they're discontinuing the show. They just recorded, yeah, they just recorded the last episode, so I totally missed that one.
 
 [00:27:34] Adam:  
 You could take an old episode and redub your voice on top.
@@ -812,7 +806,7 @@ and I mean, I'm surprised you guys didn't talk about voiceover animation. We got
 Yeah, okay, yeah.
 
 [00:30:01] Adam:  
-it's totally true.
+It's totally true.
 
 [00:30:03] Simone:  
 Gotta get him back.
@@ -935,7 +929,7 @@ Yeah, it's any kind of disco fog machine or theater fog.
 But I am wondering, couldn't you make that as a part of like your home automation? So your home knows like when you are about to come home, so
 
 [00:33:22] Adam:  
-it could just throw a little atmosphere.
+It could just throw a little atmosphere.
 
 [00:33:23] Simone:  
 You come walk out. Like walk in a cloud of smoke, and you just appear.
@@ -953,7 +947,7 @@ That's totally possible. You could completely do that. You'd need a proximity se
 Alexa,
 
 [00:33:44] Adam:  
-yeah,
+Yeah,
 
 [00:33:44] Simone:  
 Alexa.
@@ -1046,7 +1040,7 @@ What's the closest show to San Francisco you're gonna have?
 I believe we're playing in San Jose,
 
 [00:36:27] Simone:  
-yeah,
+Yeah,
 
 [00:36:27] Adam:  
 and also in Santa Rosa. Am I wrong?

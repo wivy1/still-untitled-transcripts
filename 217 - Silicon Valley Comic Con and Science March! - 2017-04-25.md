@@ -47,13 +47,13 @@ The science march was absolutely incredible. It was. So that was how I began yes
 Pretty much all of them. Yeah, we got up to 610 marches globally, and I was in charge of all the satellite marches, so everything but not DC, which you know I'm pretty happy with not being involved with DC march. But it was amazing. I had stayed up pretty much consecutively when the first march started in New Zealand, through to the San Francisco one, so I could just see what was coming in, and I was speechless in a lot of ways. It was just it beyond words seeing thousands, if not millions, of people worldwide march for something, march for truth, march for evidence, march for something bigger. What was your experience being out in front of that crowd yesterday in San Francisco, which stretched 10 blocks by the time it was done. What by the time March got going,
 
 [00:03:03] Adam:  
-it was beautiful. I have I've done a lot of public speaking, but I have not spoken at many rallies, and it is a very different type of interaction with the crowd. It is much more immediate. We are all there together and looking out over the plaza where you literally couldn't see spots of the street. You were just looking at a sea of people. The energy was so high. I was wondering what the science march's version of the pussy hat was going to be, and it turned out to be puns and clever signs.
+It was beautiful. I have I've done a lot of public speaking, but I have not spoken at many rallies, and it is a very different type of interaction with the crowd. It is much more immediate. We are all there together and looking out over the plaza where you literally couldn't see spots of the street. You were just looking at a sea of people. The energy was so high. I was wondering what the science march's version of the pussy hat was going to be, and it turned out to be puns and clever signs.
 
 [00:03:38] Kishore:  
 Well, there were the resistor hats where they literally
 
 [00:03:41] Adam:  
-yes
+Yes
 
 [00:03:41] Kishore:  
 made knit hats with resistor diagrams on them, which were pretty funny.
@@ -125,7 +125,7 @@ Yes,
 absolutely. I do want to call out one other thing that was just spectacular. We had a special guest speaker that just showed up the last minute with Baratunde Thurston,
 
 [00:10:53] Adam:  
-dude,
+Dude,
 
 [00:10:53] Kishore:  
 producer of The Daily Show from The Onion.
@@ -224,7 +224,7 @@ I could build. I could build a robot that punched you in the face. So if you dec
 Yeah,
 
 [00:14:32] Adam:  
-yeah. We'll get just to automate the process.
+Yeah. We'll get just to automate the process.
 
 [00:14:41] Norm:  
 Try to get that in touch, Adam. You did a couple incognitos.
@@ -419,7 +419,7 @@ I haven't spoken to her since she did that. How did she find her first experienc
 Great. It was like it wasn't intentionally in incognito, but it ended up being so because the computer blocks the sides of her face, and so people can't recognize her from the peripheral, even looking straight on, because she's wearing makeup. There were many occasions she's not hiding. Many people. Cases where people walked up, took a photo, and then realized who she was,
 
 [00:21:42] Adam:  
-yeah,
+Yeah,
 
 [00:21:42] Norm:  
 and got really excited, and that was very pleasant.
@@ -488,7 +488,7 @@ totally. And the one that we covered recently on tested that you saw at Frank's 
 I'm not sure, but I think so. Yeah, where every one of your motions, your hands and your legs -
 
 [00:26:17] Adam:  
-it's the same way threePO was done for the prequel for the for Episode One.
+It's the same way threePO was done for the prequel for the for Episode One.
 
 [00:26:21] Norm:  
 And it's how a lot of people do General Grievous, and actually, we saw an Ed 209 here at the show done the same way as well.
@@ -542,7 +542,7 @@ Awesome, and we'll hope to see you guys at future conventions where we'll hope t
 Absolutely,
 
 [00:28:01] Norm:  
-we'll be absolutely doing that. We have a lot of cool stuff on tested this week. People are listening to this on Tuesday, Wednesday is. Four two six, which is Alien Day.
+we'll be absolutely doing that. We have a lot of cool stuff on tested this week. People are listening to this on Tuesday, Wednesday is four two six, which is Alien Day.
 
 [00:28:10] Kishore:  
 No, no, Norm. No, we're not letting this be a thing.

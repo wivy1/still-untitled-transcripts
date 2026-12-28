@@ -134,13 +134,13 @@ Oh, cool! Yeah,
 I put it in a helmet up there on the set. I mean, we're not filming yet. We're in pre production, but it's definitely a key part of the set.
 
 [00:02:22] Norm:  
-That's awesome. so those two suits and your interest in things like Gemini and even Shuttle not as much, but now.
+That's awesome. So those two suits and your interest in things like Gemini and even Shuttle not as much, but now.
 
 [00:02:30] Adam:  
 But now I'm like I said, I never know where the inspiration is going to come. But now that I've obtained Gemini suit there that's behind us, and I bought that. It's probably off camera, but there's a NASA EMU over there that I've been working on. It actually came from NASA, not not a real suit, but it was built for NASA's education department back in the late '80s, from the best I can determine. And I've been accuratising it and altering it and having a lot of [unclear: fun]
 
 [00:02:57] Will:  
-well. And it's interesting because the two that you didn't have the AL seven. I mean, the A seven and the Mercury suit. were fairly standard throughout the run of the program, but the Gemini suit evolved from the Mercury suit into what became the Apollo suit over the what five years the Gemini three three years the Gemini ran.
+Well. And it's interesting because the two that you didn't have the AL seven. I mean, the A seven and the Mercury suit. were fairly standard throughout the run of the program, but the Gemini suit evolved from the Mercury suit into what became the Apollo suit over the what five years the Gemini three three years the Gemini ran.
 
 [00:03:13] Adam:  
 But the Gemini's are still very they're almost featureless in a way compared to the Mercury and the Apollo era suits, and that's kind of that's always been the thing that I found less fascinating about them. But now I've been starting to just I'm reading through Dressing for Altitude, that wonderful book. It's a book that's super expensive if you buy a print copy, which I did a few years ago. But you can also download a PDF of the entire book. It's for free.
@@ -167,7 +167,7 @@ Yeah, I was going to ask if you thought about buying actual because all yours ar
 All of mine are costumes. I have. I actually auctions come up all the time for space artifacts. Big full suit pieces are very rare, and they go for incredibly large prices.
 
 [00:04:54] Will:  
-The I know that for a while, the like as the Soviet Union was collapsing, the Russian hardware was available at. Fire sale prices, but that was, I think, when I was in college. For the most part, I
+The I know that for a while, the like as the Soviet Union was collapsing, the Russian hardware was available at fire sale prices, but that was, I think, when I was in college. For the most part, I
 
 [00:05:03] Adam:  
 think a while back, a few years ago, you could still buy a so-called Russian suit for about $20,000, but no longer.
@@ -230,7 +230,7 @@ I don't think you can buy a orbiter.
 probably not. Might be frowned upon. Hey, speaking of space, Norm,
 
 [00:06:29] Norm:  
-yeah,
+Yeah,
 
 [00:06:29] Will:  
 you did some space stuff.
@@ -341,7 +341,7 @@ Or yeah, you have a bigger dining room than me.
 I'm trying not to be classist about it. Well,
 
 [00:08:39] Will:  
-it's the length of your car.
+It's the length of your car.
 
 [00:08:40] Adam:  
 It's the length of your car. Yes, if you have a relatively short car.
@@ -383,10 +383,10 @@ Because it's easier out on the east coast in Florida. The way you fly into the o
 Lower latitude makes it less acceleration, right?
 
 [00:09:14] Norm:  
-it's closer closer to equator,
+It's closer closer to equator,
 
 [00:09:14] Will:  
-yeah,
+Yeah,
 
 [00:09:14] Norm:  
 and also the direction which the planet's moving. You get advantages for speed for that. So you're flying toward the ocean, basically.
@@ -425,7 +425,7 @@ Kate Hudson and Donald Glover as.
 Has eight days before the window closes.
 
 [00:10:01] Norm:  
-and then 26 months later. And then this was an opportunity that was scrubbed in 2016.
+And then 26 months later. And then this was an opportunity that was scrubbed in 2016.
 
 [00:10:09] Will:  
 Oh, so they missed it.
@@ -632,7 +632,7 @@ No, didn't get to drive that far up.
 Okay,
 
 [00:14:11] Norm:  
-yeah, but it was awesome. It was a great experience.
+Yeah, but it was awesome. It was a great experience.
 
 [00:14:14] Adam:  
 That is awesome.
@@ -650,7 +650,7 @@ which is not good, and everyone's freaking out like, are they going to scrub it?
 Yeah.
 
 [00:14:36] Norm:  
-But all that means is that you know of many many checks and redundancies that they have. Seeing it as a safety is you know probably not possible, but everything was 98% optimal. So everyone, but everyone saw their gear set up. Hundreds of thousands of dollars worth of gear, long lenses. Everyone with the tripods, media, local media, national media, all set up on this gravel ridge, essentially, and we all saw the same thing. We were waiting there for like an hour and a half, and it was me. Ariel Waldman and my buddy Trace from Seeker, and we're just like, oh, we got an hour. It's really cold. We bought some beef jerky. Let's just put every camera, everything that we have with a camera that can take a picture, video on a tripod, and it's gaff tape. So we had 14 cameras set up, and
+But all that means is that you know of many many checks and redundancies that they have seeing it as a safety is you know probably not possible, but everything was 98% optimal. So everyone, but everyone saw their gear set up. Hundreds of thousands of dollars worth of gear, long lenses. Everyone with the tripods, media, local media, national media, all set up on this gravel ridge, essentially, and we all saw the same thing. We were waiting there for like an hour and a half, and it was me. Ariel Waldman and my buddy Trace from Seeker, and we're just like, oh, we got an hour. It's really cold. We bought some beef jerky. Let's just put every camera, everything that we have with a camera that can take a picture, video on a tripod, and it's gaff tape. So we had 14 cameras set up, and
 
 [00:15:20] Unknown speaker (Adam or Will):  
 Nice.
@@ -674,13 +674,13 @@ Oh, there's some people there who like it's a if you live in that area, whether 
 Even like they have a program where people who have like social media accounts that are act like they're not looking for people with 100,000 followers, they're looking for people who are active. An interesting tweet about space a lot,
 
 [00:16:06] Norm:  
-yeah,
+Yeah,
 
 [00:16:06] Will:  
 and like they'll give you VIP passes to the launches in Florida or Vandenberg or wherever it happens to be,
 
 [00:16:11] Norm:  
-yeah.
+Yeah.
 
 [00:16:12] Will:  
 It's very cool, highly recommended.
@@ -698,7 +698,7 @@ I want to try. I have not yet been to a large rocket launch.
 [Will] Oh, see. [Norm] Well, twenty, twenty, twenty.
 
 [00:16:23] Adam:  
-this one, and so well 2020 is definitely.
+This one, and so well 2020 is definitely.
 
 [00:16:25] Norm:  
 I think that's the one. I mean, well, there's also SpaceX launches all the time.
@@ -761,7 +761,7 @@ and as always, it is a it's a gamble.
 [Will] Yeah. [Norm] You, it's. [Adam] Right. Yeah.
 
 [00:17:53] Norm:  
-you are there to hopefully be on. To not have a scrub, not have any delays. People drove out, like when we were being driven bus to inside the base from the parking lot. There were lines of cars off the side of the freeway. People camping out.
+You are there to hopefully be on. To not have a scrub, not have any delays. People drove out, like when we were being driven bus to inside the base from the parking lot. There were lines of cars off the side of the freeway. People camping out.
 
 [00:18:07] Will:  
 Yeah.
@@ -845,7 +845,7 @@ Well, the thing I found is that I was so distracted by watching him dance that I
 Single-handedly saving the solo movie,
 
 [00:20:20] Will:  
-yeah,
+Yeah,
 
 [00:20:20] Norm:  
 or making it interesting.
@@ -914,7 +914,7 @@ Look, the core is always right in the front of my head.
 Lost in Space, back in space.
 
 [00:21:39] Will:  
-it has unobtainium. So the robot is great. The science is really dumb. I haven't watched enough of it to know if it's intentionally dumb or just bad. I usually don't care about the science in science fiction, but like they go just far enough that you're like, man, somebody took care to learn about the super cooling of water, and then they just just missed it by that much, right?
+It has unobtainium. So the robot is great. The science is really dumb. I haven't watched enough of it to know if it's intentionally dumb or just bad. I usually don't care about the science in science fiction, but like they go just far enough that you're like, man, somebody took care to learn about the super cooling of water, and then they just just missed it by that much, right?
 
 [00:22:04] Adam:  
 Yeah, that'll get me.
@@ -947,7 +947,7 @@ this is yeah.
 And one new one that I've been trying out is it's called Filmstruck, and it's the Criterion Collection plus I think TCM, but it's like
 
 [00:22:53] Will:  
-okay,
+Okay,
 
 [00:22:53] Unknown speaker (Adam or Norm):  
 Oh, nice.
@@ -959,7 +959,7 @@ It’s the only place I can find.
 [unclear: movies from the '40s, movies from the '30s / Will “So you can get Armageddon and The Rock there?” / movies in the '30s].
 
 [00:23:00] Norm:  
-and movies that are in the Criterion Collection.
+And movies that are in the Criterion Collection.
 
 [00:23:02] Adam:  
 Did you see someone on Reddit posted recently, or maybe it was Twitter, that they said that? Amazon's movie collection looks like they are perusing a random gar garage sale of VHS tapes.
@@ -1028,10 +1028,10 @@ Minuscule.
 Okay,
 
 [00:24:16] Norm:  
-yeah,
+Yeah,
 
 [00:24:16] Adam:  
-awesome.
+Awesome.
 
 [00:24:17] Norm:  
 And then one thing I also wanted to talk about stuff that you can find on Tested is we just released the first episode of a little mini series we did, which is a project that we brought back from 2016.

@@ -101,7 +101,7 @@ cover of Time Magazine multiple times. They broadcast on network television the 
 Yeah, it was quite popular,
 
 [00:02:11] Norm:  
-right? Yeah,
+Right? Yeah,
 
 [00:02:12] Ryan:  
 very, very popular.
@@ -173,10 +173,10 @@ I have to admit, even though it's no secret, sci-fi is not my highest on my list
 Not my jam,
 
 [00:06:10] Ryan:  
-Not my jam. but I definitely actually I remember going to that a couple times actually because whenever people came in town,
+Not my jam. But I definitely actually I remember going to that a couple times actually because whenever people came in town,
 
 [00:06:17] Adam:  
-yeah, someone to take them to.
+Yeah, someone to take them to.
 
 [00:06:18] Ryan:  
 Oh yeah, had to go. Yeah, had to go. But I never realized that there was two actual bridges.
@@ -497,7 +497,7 @@ totally awesome. I'm super excited.
 Visually, so in terms of the Disney World, somebody did over the weekend. I was a quick shout out. We have in San Francisco the Walt Disney Family Museum, which is I think it's a hidden gem,
 
 [00:19:14] Adam:  
-amazing museum,
+Amazing museum,
 
 [00:19:15] Norm:  
 a great museum. If you're any a fan of Anything related to Disney culture or just history of animation in general, and it's kind of secluded. It's in the Presidio, but they also do special exhibitions. So you know the history of like Snow White and Seven Dwarfs or Pinocchio, and most recently one of their what's going ongoing exhibition right now until January is the work of an artist named Eyvind, Eyvind Earle. It's a weird like old timey 1920 name E I W or E Y V I N D. But he was the lead concept artist for Sleeping Beauty. So when you think of Sleeping Beauty and all that gothic pastel like and all the trees looking very square, like that was all him. And it's his entire breadth of work because he worked until he died in 2000. And I just went to see the exhibit, and it was really breathtaking.
@@ -548,7 +548,7 @@ Did not know,
 and they get it right, like most of the time on the first or second try, and that when you think about a 95-piece orchestra is like,
 
 [00:22:33] Norm:  
-well, that's
+Well, that's
 
 [00:22:33] Adam:  
 mind-blowing.
@@ -617,10 +617,10 @@ It's really I love it when this place when our co offices become hives of activi
 Us too,
 
 [00:25:33] Adam:  
-yeah,
+Yeah,
 
 [00:25:33] Norm:  
-yeah,
+Yeah,
 
 [00:25:34] Norm:  
 it's very exciting.

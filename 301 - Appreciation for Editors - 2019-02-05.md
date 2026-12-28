@@ -98,7 +98,7 @@ I've stayed there.
 It was a terrific hotel.
 
 [00:02:42] Will:  
-fabulous. If you ever go to the Captain Cook again, there’s a fabulous breakfast that they do there.
+Fabulous. If you ever go to the Captain Cook again, there’s a fabulous breakfast that they do there.
 
 [00:02:47] Adam:  
 Oh no, we ate the breakfast there. It was fantastic.
@@ -641,7 +641,7 @@ Great there!!
 Don't watch it in English. The script will make you want to cut yourself." He said, " Watch it." He said, " Try and get a Japanese DVD and watch it in Japanese with English subtitles. It'll feel totally awesome." And he was completely right.
 
 [00:25:20] Norm:  
-But the English subtitles is the dialogue from. The script, the English version, it's not like a relocalization, right?
+But the English subtitles is the dialogue from the script, the English version, it's not like a relocalization, right?
 
 [00:25:27] Adam:  
 No, the dialogue's still terrible. It's just less terrible when you can kind of put it in your own head. You're not listening to people.
@@ -728,7 +728,7 @@ I just like I know enough about editing from editing videos on the internet to k
 Mm-hmm.
 
 [00:27:21] Will:  
-But there's a big difference between that and making something that. Just evokes emotion with your cuts
+But there's a big difference between that and making something that just evokes emotion with your cuts
 
 [00:27:28] Adam:  
 Yes.

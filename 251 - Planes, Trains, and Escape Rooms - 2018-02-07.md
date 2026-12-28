@@ -56,7 +56,7 @@ purely cost savings..
 You mean just because it's still so cheap to make that?
 
 [00:01:22] Norm:  
-that type of buckle, as opposed, and we could have much better buckles, but
+That type of buckle, as opposed, and we could have much better buckles, but
 
 [00:01:28] Adam:  
 what would make them better? Like I don't have any problem with airplane buckles.
@@ -83,7 +83,7 @@ I have a problem with cars. That's me doing Andy Rooney, which no one remembers.
 Oh, in the back seat,
 
 [00:02:03] Adam:  
-yeah. Right, they make them. They polarize them, as it were. So you can only clip the middle seat belt into the middle seat belt receiver, and the window seat belt into the window seat belt receiver. I understand why they do that.
+Yeah. Right, they make them. They polarize them, as it were. So you can only clip the middle seat belt into the middle seat belt receiver, and the window seat belt into the window seat belt receiver. I understand why they do that.
 
 [00:02:15] Will:  
 Yeah.
@@ -122,7 +122,7 @@ I need you to be safe.
 It's one of those like you've made a modification that I don't think is necessary for a problem that rarely exists, that almost never exists. I mean, I guess you know what? Actually, now that I am thinking about it,
 
 [00:02:52] Will:  
-yeah,
+Yeah,
 
 [00:02:53] Adam:  
 perhaps mechanically there is a safety difference. In terms of the polarity and where that one is facing, and the amount of force that goes upon the female,
@@ -329,7 +329,7 @@ I don't know.
 Don't don't. harass.
 
 [00:07:23] Adam:  
-there is an article about it, and they still didn't conclude why?
+There is an article about it, and they still didn't conclude why?
 
 [00:07:25] Norm:  
 They don't conclude why.
@@ -455,7 +455,7 @@ Why did it take so? Did you stop at every town?
 Yeah, was that
 
 [00:09:27] Norm:  
-no? That's the standard route.
+No? That's the standard route.
 
 [00:09:29] Adam:  
 That's it takes 12 hours.
@@ -473,7 +473,7 @@ There's we did not want the express.
 No, okay,
 
 [00:09:35] Will:  
-okay,
+Okay,
 
 [00:09:35] Norm:  
 and I don't know if there. I don't believe there is.
@@ -485,13 +485,13 @@ Is it a lovely ride?
 So the reason we did it is because Amtrak, and I know there's been a lot of Amtrak in the news recently because of the recent collisions, and there was actually a collision this past weekend on the East Coast. Amtrak was one of their most prized lines because Amtrak is a combination of all the past railroads and rail world companies which built their own lines, had their own cars, had their own engines, and on the West Coast, the one that goes. Up and down the West Coast is the Coast Starlight,
 
 [00:10:06] Adam:  
-right?
+Right?
 
 [00:10:06] Norm:  
 And Boing Boing actually had a really wonderful article in 2014. They retired one of the cars, the Parlor car,
 
 [00:10:15] Adam:  
-right,
+Right,
 
 [00:10:15] Norm:  
 which was the flagship standout car in the Coast Starlight.
@@ -533,7 +533,7 @@ Did you play like? Cribbage with some of your co.
 We made a puzzle. We put together a puzzle,
 
 [00:11:11] Adam:  
-okay,
+Okay,
 
 [00:11:11] Norm:  
 a 300 piece puzzle, and had cocktails, wine tasting with some of the train enthusiasts.
@@ -566,7 +566,7 @@ when you think of trains, because people, of course, Amtrak is fine way to commu
 Yeah.
 
 [00:11:57] Norm:  
-this with no purpose. Like we weren't going to LA. We were on the train.
+This with no purpose. Like we weren't going to LA. We were on the train.
 
 [00:12:02] Will:  
 You are taking the train.
@@ -593,7 +593,7 @@ So my Julie and I have taken a train from. Yeah, we've taken the train from New 
 Oh, that's awesome! Oh God,
 
 [00:12:41] Adam:  
-yeah, it's absolutely gorgeous. We've taken the train from New York to Montreal, from San Francisco to Seattle, and from San Francisco to Chicago.
+Yeah, it's absolutely gorgeous. We've taken the train from New York to Montreal, from San Francisco to Seattle, and from San Francisco to Chicago.
 
 [00:12:49] Norm:  
 So San Francisco to Seattle is the same one, the Coast Starlight.
@@ -611,7 +611,7 @@ and that's thrilling to me. That feels like an incredible way to see America and
 Could not recommend it enough. Even with this car leaving the service, it's still a wonderful journey. And the train enthusiasts we talked to - they said this car made it this route. This parlor car made this route the best, the favorite route. But second, if you're going for the views, it is what you're talking about - the Rockies and San Francisco to Denver, then to Chicago - is the California Zephyr. It's two and a half days. If you just want to do, because it gets expensive if you want to do the sleeper car. Just from San Francisco to Denver, or actually from Denver to San Francisco,
 
 [00:14:08] Adam:  
-yeah,
+Yeah,
 
 [00:14:09] Norm:  
 because of when you wake up and when the sun sets and where the sun sets and the increasing majesty of the canyons going westbound and you know the journey west, yeah, that is the recommended line.
@@ -674,7 +674,7 @@ How many people?
 Across 20 people, that's $500.
 
 [00:16:05] Norm:  
-They do tour groups and charter groups. I think they can. Pack like 70 people on a car.
+They do tour groups and charter groups. I think they can pack like 70 people on a car.
 
 [00:16:10] Adam:  
 If you brought like 30 close friends and you're just all together, that could be amazing.
@@ -746,7 +746,7 @@ Oh Saturday night!
 Oh Saturday night! Because we had a party. We
 
 [00:18:05] Norm:  
-oh no, it's all right.
+Oh no, it's all right.
 
 [00:18:06] Adam:  
 We went down and spent the weekend in L.A. threw a little party in our room for our local L.A. friends and got to see a bunch of folks that I love.
@@ -758,7 +758,7 @@ That's awesome.
 A friend of Tested, Ben Acker,
 
 [00:18:17] Norm:  
-yes,
+Yes,
 
 [00:18:18] Adam:  
 Acker and Blacker, writers of the thrilling Adventure Hour, came and he was at the very tail end of the norovirus and had no voice.
@@ -773,7 +773,7 @@ and so a friend of mine started asking him questions about himself, and he was a
 So interactive,
 
 [00:18:46] Will:  
-it's all it becomes a game.
+It's all it becomes a game.
 
 [00:18:47] Adam:  
 Well, and he's a comedy writer, so by definition, he's an amazing charades player. And this was that was really fun.
@@ -833,7 +833,7 @@ Yes, that happened this week.
 That did happen this weekend. And in terms of the media world, very interesting. There were the commercials, of course. Yeah,
 
 [00:19:46] Will:  
-yeah. Netflix ran a $5 million ad for a direct to video movie.
+Yeah. Netflix ran a $5 million ad for a direct to video movie.
 
 [00:19:50] Norm:  
 That's right. That was a crazy thing.
@@ -854,19 +854,19 @@ What a fascinating world where they can drop a. Big quote unquote big budget mov
 Wow yep
 
 [00:20:12] Will:  
-yeah Tide pods lots of Tide pod ads or something I don't know I didn't watch that. I was making food.
+Yeah Tide pods lots of Tide pod ads or something I don't know I didn't watch that. I was making food.
 
 [00:20:18] Norm:  
 So I'll tell you this yeah even if you in terms of the ingenuity of commercials the big winner I think was Tide
 
 [00:20:24] Will:  
-yeah
+Yeah
 
 [00:20:25] Norm:  
 right because Tide had the series of commercials with David Harbour from Stranger Things
 
 [00:20:29] Will:  
-yeah yeah
+Yeah yeah
 
 [00:20:29] Norm:  
 and he started off by faking psyching out you out with commercial like things that look like beer commercials or car commercials and then he'd go but I'm wearing a clean shirt so guess what it's actually a Tide ad
@@ -884,7 +884,7 @@ Right, right, right
 except psych it's clean
 
 [00:20:53] Adam:  
-yes it's
+Yes it's
 
 [00:20:53] Norm:  
 a Tide ad and it works out because Procter and Gamble owns both and so you get them thinking about both and basically every commercial which every commercial has clear clean clothes
@@ -932,10 +932,10 @@ We don't have to wait until December.
 Yeah,
 
 [00:21:51] Will:  
-yeah. I thought
+Yeah. I thought
 
 [00:21:51] Adam:  
-it's very late for them to be releasing a trailer.
+It's very late for them to be releasing a trailer.
 
 [00:21:53] Norm:  
 It is. I think people.
@@ -974,13 +974,13 @@ Can I be Black Widow?
 You got the costumes right there. Yeah,
 
 [00:22:32] Adam:  
-you can't be Black Widow.
+You can't be Black Widow.
 
 [00:22:34] Will:  
 Come on,
 
 [00:22:36] Norm:  
-you could be Thor.
+You could be Thor.
 
 [00:22:36] Adam:  
 Of course you can. You can let your freak flag fly. Whatever you want to.
@@ -995,16 +995,16 @@ What else? What else happened this week? Um, right, there was the superb owl com
 Yes,
 
 [00:22:51] Norm:  
-that's pretty good.
+That's pretty good.
 
 [00:22:52] Will:  
 The best part about the superb owl is everybody, everybody just rolls right on, and then like four seconds later oh,
 
 [00:22:59] Norm:  
-that's really good,
+That's really good,
 
 [00:22:59] Adam:  
-right? I saw Tom Sachs this weekend. He's down in Los Angeles. We were hanging out. That was lovely. Haven't seen him in a few months.
+Right? I saw Tom Sachs this weekend. He's down in Los Angeles. We were hanging out. That was lovely. Haven't seen him in a few months.
 
 [00:23:11] Norm:  
 Are there any projects you're working on that you can talk about in the shop? Just like small projects here. That you know what? While you think about that, I'm going to share with people.
@@ -1046,7 +1046,7 @@ Yeah. Yes. Two. It's like four 3D printed parts, including this outer layer. Thi
 It looks like it's glued. So it's two rings. This outer ring, and then yeah,
 
 [00:23:56] Adam:  
-it's a zoetrope. It's a zoetrope. It's a little yeah zoetrope that shows an animation through the slot slits when you look at it. And he included several other. He included an envelope with some other things that we could slip in there for frames.
+It's a zoetrope. It's a zoetrope. It's a little yeah zoetrope that shows an animation through the slot slits when you look at it. And he included several other. He included an envelope with some other things that we could slip in there for frames.
 
 [00:24:10] Will:  
 It's clever in that. Oh, I can't believe nobody thought of this before. Like, right? Like, you look and you're like, " Oh, right, yeah these these are all things that work together."
@@ -1055,7 +1055,7 @@ It's clever in that. Oh, I can't believe nobody thought of this before. Like, ri
 But there have been a lot of play with fidget spinners and animation, both 3D printed animation and flat 2D art animation. And we've been talking about me doing some more 3D drawing because I have not yet delved into the into
 
 [00:24:33] Will:  
-oh, like tilt brush and stuff like that.
+Oh, like tilt brush and stuff like that.
 
 [00:24:34] Norm:  
 No, no, just like CAD.
@@ -1121,7 +1121,7 @@ and the people that I know that have seen them have said that they are by far am
 That's exactly it. The production value, the theming,
 
 [00:26:48] Will:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:26:49] Norm:  
 So maybe we'll put a group together and we'll do one of those. But you've done plenty of escape rooms, Bill, right?
@@ -1133,10 +1133,10 @@ Done a ton, yeah.
 And they vary from a box you get to a one room you're in, and
 
 [00:26:59] Will:  
-yes so the common theme is usually that you have a sequence of puzzles to solve,
+Yes so the common theme is usually that you have a sequence of puzzles to solve,
 
 [00:27:06] Norm:  
-right?
+Right?
 
 [00:27:06] Will:  
 But they require usually they require. Some kind of divide and conquering. So often you'll solve an opening puzzle, and then that will open up 10 threads that you then have to unravel each thread.
@@ -1187,7 +1187,7 @@ There's a lot of stuff.
 Yeah, my brain is occupied on other things. I apologize if I'm a
 
 [00:28:36] Will:  
-well. I mean, sometimes it's nice to have a potpourri, right?
+Well. I mean, sometimes it's nice to have a potpourri, right?
 
 [00:28:38] Norm:  
 Hey, after you listen to this podcast or watch this video, I highly recommend you go on the site or YouTube channel and watch our ongoing series right now on Aardman Animation.
@@ -1259,7 +1259,7 @@ But still, what I keep on noticing when I visit these companies is that even tho
 Well, when you're one of what the three or four studios in the world that still does stop motion at that scale,
 
 [00:31:22] Adam:  
-yeah.
+Yeah.
 
 [00:31:22] Will:  
 I mean, it's not like Adobe's making stop motion animator 2017.
@@ -1277,13 +1277,13 @@ Every single one.
 Yeah,
 
 [00:31:47] Norm:  
-awesome. Well, that does it this week for Still Untitled.
+Awesome. Well, that does it this week for Still Untitled.
 
 [00:31:50] Will:  
 Yeah.
 
 [00:31:50] Norm:  
-we'll be back next week, and we're filming a bunch of stuff this week. So yeah, yeah, you guys will see some stuff of that on the site.
+We'll be back next week, and we're filming a bunch of stuff this week. So yeah, yeah, you guys will see some stuff of that on the site.
 
 [00:31:57] Adam:  
 Thanks, guys.

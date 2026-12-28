@@ -170,7 +170,7 @@ Do you know who you're dealing with?
 I well, they did, but they have to go through these questions, and then she felt this arm,
 
 [00:03:33] Will:  
-yeah,
+Yeah,
 
 [00:03:33] Adam:  
 and then she felt this arm, and then she had me do things with this arm and do things with this arm, and then when she like it was about six or seven minutes, and she's like, " Yeah, you got tennis elbow."
@@ -272,7 +272,7 @@ That's you've got the old.
 My wife needed glasses, and the guy was the doctor was like, yeah, you need glasses, and she's like, I've never needed glasses before, and he's like, how old are you? 42, and she's like
 
 [00:05:52] Will:  
-yeah. Like
+Yeah. Like
 
 [00:05:55] Adam:  
 right on schedule.
@@ -296,7 +296,7 @@ One day. Yeah. One day these won't be fake.
 Yeah,
 
 [00:05:58] Norm:  
-yeah. One day,
+Yeah. One day,
 
 [00:06:02] Will:  
 your decorative glasses.
@@ -365,7 +365,7 @@ Yeah.
 Wow,
 
 [00:08:07] Adam:  
-totally amazing.
+Totally amazing.
 
 [00:08:52] Will:  
 Sorry, Antarctica.
@@ -386,16 +386,16 @@ The project which is run by the Build Project specifically run by We the Builder
 We the Builders which is a Todd Blatt and Jen Schachter
 
 [00:09:11] Norm:  
-they've done sculptures in the past but I don't think anything of the scale
+They've done sculptures in the past but I don't think anything of the scale
 
 [00:09:14] Adam:  
-no this is definitely the biggest
+No this is definitely the biggest
 
 [00:09:15] Norm:  
 and I understand from a structural standpoint like it was a sculpture that Jen did of Rosie the Riveter the external shell of that it makes sense right you piece together it's a puzzle right but 2600 piece puzzle that's three dimensional I couldn't wrap my head around the logistics of piecing the internal pieces and how everything fit together
 
 [00:09:36] Adam:  
-well so it was in I think like 20 some odd layers
+Well so it was in I think like 20 some odd layers
 
 [00:09:36] Norm:  
 Uh-huh.
@@ -410,7 +410,7 @@ Oh.
 and so everyone who got a piece put the number of the piece on it its orientation was something that I'm gonna I want to say we figured out but frankly I showed up on the second day of building and did a lot of the glory help the actual legwork was done by a whole team of people and under Jen and Todd's Incredible stewardship, and there was lots of. Wait, does this one go? There's eight positions for every,
 
 [00:10:11] Will:  
-yeah,
+Yeah,
 
 [00:10:11] Adam:  
 yeah, six positions, yeah. It's a whole thing
@@ -422,7 +422,7 @@ world's most nightmarish survivor puzzle.
 It was really fun,
 
 [00:10:15] Will:  
-yeah,
+Yeah,
 
 [00:10:15] Adam:  
 and deeply satisfying to figure it, shunk shunk shunk, and figure it out, and then gluing it all together with caulk
@@ -464,7 +464,7 @@ They basically, Jen also looked at this spectrum online, did a bunch of color sp
 Stuff you can, okay,
 
 [00:11:14] Norm:  
-yeah.
+Yeah.
 
 [00:11:14] Adam:  
 But people were doing all this wonderful stuff to personalize their bricks too. Somebody actually put rivets in the print as it was printing.
@@ -518,7 +518,7 @@ Oh no, no, it would be totally possible.
 Okay,
 
 [00:12:14] Will:  
-it would be a little loud.
+It would be a little loud.
 
 [00:12:15] Adam:  
 It would be a little loud, but the real trick would be get enough people where you can get your own car, right? And you can attach it to the train, or you just take over the whole thing, and it's all just you and your folks. That would be amazing.
@@ -566,13 +566,13 @@ Oh my God, that's so good!
 And it's not to. This isn't the goal. Isn't to build stuff on people's wheelchairs. It's to actively collaborate with them to find the thing that they want to dress up as and help find a shop to help them and tested. Being part of oh
 
 [00:15:02] Will:  
-that's so good
+That's so good
 
 [00:15:03] Adam:  
 we went there last year at San Diego Comic Con there was a beautiful unveiling of all DC universe
 
 [00:15:07] Norm:  
-yeah Justice League
+Yeah Justice League
 
 [00:15:08] Adam:  
 Justice League
@@ -602,7 +602,7 @@ Oh man.
 Oh that sounds awesome
 
 [00:15:49] Adam:  
-yeah
+Yeah
 
 [00:15:49] Norm:  
 and then this year for San Diego it's gonna be Star Wars themed
@@ -617,13 +617,13 @@ Yes yes
 that's awesome
 
 [00:15:59] Adam:  
-we're gonna cover it
+We're gonna cover it
 
 [00:15:59] Norm:  
-yeah a lot of our familiar friends who we've worked In the past, and Tom Spina, Fon Davis, they're all having teams. So,
+Yeah a lot of our familiar friends who we've worked In the past, and Tom Spina, Fon Davis, they're all having teams. So,
 
 [00:16:05] Will:  
-oh man, that's so good!
+Oh man, that's so good!
 
 [00:16:06] Adam:  
 Yeah, super inspiring.
@@ -638,7 +638,7 @@ No, it's really feel good all the way down.
 Oh, that's like I, you see little kids looking at cosplay and engaging in cosplay at Maker Faire at Comic Con wherever it is, and it's such it's like my daughter went to we went to the Incredibles. My daughter put on we made a Violet costume for her,
 
 [00:16:12] Adam:  
-yeah,
+Yeah,
 
 [00:16:12] Will:  
 because she wanted to dress up like an Incredible.
@@ -686,7 +686,7 @@ Yeah, no, Make came around in 2004.
 Yeah, so we're coming up on 16, 14, 15 years next year. I guess
 
 [00:17:44] Adam:  
-it's the thing that I kept saying is that it was felt so lucky that MythBusters came of age of alongside the whole maker movement and got to like hand in hand to a certain extent to be part of that. It felt like the most ideal time for that.
+It's the thing that I kept saying is that it was felt so lucky that MythBusters came of age of alongside the whole maker movement and got to like hand in hand to a certain extent to be part of that. It felt like the most ideal time for that.
 
 [00:17:57] Will:  
 I mean, there there was a reason it resonated so well. Yeah, at that moment, right? And that I think that had a lot to do with it.
@@ -695,7 +695,7 @@ I mean, there there was a reason it resonated so well. Yeah, at that moment, rig
 That’s so bizarre in my mind. Like growing up with that, like I grew up with that, and there are now kids who grew up. And like kids who had first robotics and don't know a world without
 
 [00:18:04] Adam:  
-right
+Right
 
 [00:18:04] Norm:  
 those organizations
@@ -707,13 +707,13 @@ Right, right, right.
 Right it's the thing I always say about Maker Faire which is I love that by the time a kid is walking around Maker Faire for four hours they're so tired of seeing robots they're like no dad I don't need to see another robot you know let's like what those kids that saw enough robots by like at age five I could have never gotten tired of seeing robots
 
 [00:18:16] Adam:  
-right right right
+Right right right
 
 [00:18:16] Will:  
 right I like the fact that stuff that those kids are going to build is astounding
 
 [00:18:16] Norm:  
-yeah yeah
+Yeah yeah
 
 [00:18:16] Will:  
 and just the world they live in is really cool
@@ -722,10 +722,10 @@ and just the world they live in is really cool
 We I'm I was working on something this morning when you arrived Norm
 
 [00:18:48] Norm:  
-this is so funny because I know you're on set so to give people a little bit of context you're on, Adam, you're on set like multiple days a week now it very much is like when Will and I were working with you when you were filming MythBusters and even back then you know we would come in to the cave here and you would have projects new projects that you had done very early in the morning very very early in the morning or very very late at night
+This is so funny because I know you're on set so to give people a little bit of context you're on, Adam, you're on set like multiple days a week now it very much is like when Will and I were working with you when you were filming MythBusters and even back then you know we would come in to the cave here and you would have projects new projects that you had done very early in the morning very very early in the morning or very very late at night
 
 [00:18:48] Adam:  
-yeah
+Yeah
 
 [00:18:48] Norm:  
 And I think we got a little spoiled in the maybe the past two years when you were on hiatus between filming because we would get to watch you build a lot of this stuff. And now we're back in that world where I'm coming into the cave and you have something cool to show. Like, when did you build this? How did you find the time?
@@ -1004,10 +1004,10 @@ for like several minutes with a motorboat chasing him.
 Yeah,
 
 [00:28:40] Norm:  
-yeah,
+Yeah,
 
 [00:28:40] Adam:  
-totally amazing.
+Totally amazing.
 
 [00:28:41] Norm:  
 Real stakes.
@@ -1022,7 +1022,7 @@ Don't want to fall in the water there.
 No,
 
 [00:28:44] Adam:  
-no, that would hurt. He was going at real speed.
+No, that would hurt. He was going at real speed.
 
 [00:28:46] Will:  
 He would sink.
@@ -1055,7 +1055,7 @@ It hurts like hitting landing on dirt.
 Yeah,
 
 [00:28:58] Will:  
-exactly the same.
+Exactly the same.
 
 [00:28:58] Adam:  
 Yeah.
@@ -1109,10 +1109,10 @@ No.
 Adrien Brody
 
 [00:29:38] Will:  
-no, but so the setup for the movie is that like the predators from the predator movie
+No, but so the setup for the movie is that like the predators from the predator movie
 
 [00:29:44] Adam:  
-yeah
+Yeah
 
 [00:29:45] Will:  
 capture humans and dump them on this island
@@ -1127,7 +1127,7 @@ okay
 and then they hunt them
 
 [00:29:50] Norm:  
-yes
+Yes
 
 [00:29:50] Will:  
 and like it's it is not a it's not a good movie but it's exceptional
@@ -1136,25 +1136,25 @@ and like it's it is not a it's not a good movie but it's exceptional
 it sets they capture the world's most deadliest killers right
 
 [00:30:00] Adam:  
-right right right okay
+Right right right okay
 
 [00:30:01] Norm:  
 and then one of them is yakuza
 
 [00:30:01] Adam:  
-oh
+Oh
 
 [00:30:01] Norm:  
 and who doesn't speak English and
 
 [00:30:01] Will:  
-yeah
+Yeah
 
 [00:30:01] Norm:  
 the whole movie just builds up to the one scene where they're all like they all get killed one at a time
 
 [00:30:11] Adam:  
-yeah yeah
+Yeah yeah
 
 [00:30:12] Norm:  
 the yakuza guy he has a sword and there's one scene where they've all bonded. They run off. He tells them to run off, and you have the predator.
@@ -1199,7 +1199,7 @@ I don't know.
 Somebody who I didn't know. Yeah. It's and the kid from that '70s show is in it. Topher Grace,
 
 [00:30:41] Adam:  
-right? You know the Predator franchise has my favorite tagline of any movie ever, which is Predator Two, where Predator visits New York City, and the tagline is, " He's in town with a few days to kill."
+Right? You know the Predator franchise has my favorite tagline of any movie ever, which is Predator Two, where Predator visits New York City, and the tagline is, " He's in town with a few days to kill."
 
 [00:30:57] Will:  
 Oh, that's so good. So, yeah, like
@@ -1301,7 +1301,7 @@ Okay, so you've watched Mad Men,
 of course. Yeah,
 
 [00:32:28] Will:  
-yeah, all the way through twice.
+Yeah, all the way through twice.
 
 [00:32:29] Adam:  
 I will tell you. So you watched it a second time.
@@ -1367,7 +1367,7 @@ John Slattery, man.
 Oh man, like all of them. The guy who played Cooper Bert Cooper,
 
 [00:34:14] Adam:  
-yeah.
+Yeah.
 
 [00:34:15] Will:  
 It's like you could make you could have made a show about any of those characters. That went on for as long as Mad Men did. That was like a Mary Tyler Moore style. Hey, here's here's here's a gal in the city. Here's Jon Hamm, an old bastard in the city, And I like that.
@@ -1460,7 +1460,7 @@ because television was nascent. We were all sort of figuring it out as we went a
 It's like being a webmaster in the late '90s,
 
 [00:36:38] Adam:  
-right? Exactly.
+Right? Exactly.
 
 [00:36:41] Will:  
 Yeah.
@@ -1517,10 +1517,10 @@ No, no, you're talking about the one, the '50s one.
 Oh, oh, the Sinatra,
 
 [00:37:23] Will:  
-The one with Sinatra. yes,
+The one with Sinatra. Yes,
 
 [00:37:25] Norm:  
-that's the original.
+That's the original.
 
 [00:37:26] Adam:  
 Yeah, I couldn't get more than an hour into it.
@@ -1529,7 +1529,7 @@ Yeah, I couldn't get more than an hour into it.
 It is.
 
 [00:37:28] Will:  
-it's hard
+It's hard
 
 [00:37:29] Norm:  
 watching it is an amazing exercise in understanding why Steven Soderbergh wanted to remake it because he saw the chemistry, he saw something there. The movies are way too long, two and a half hours long, and they don't even get to the point of the heist until halfway through.
@@ -1559,7 +1559,7 @@ Did you see it, Norm?
 Yep, I saw it.
 
 [00:38:17] Will:  
-What'd you like? we’re not gonna spoil.
+What'd you like? We’re not gonna spoil.
 
 [00:38:21] Norm:  
 I don’t wanna spoil it. I don’t want to say anything.
@@ -1682,7 +1682,7 @@ You had very different personalities,
 and we had not put on the suits until that morning. Right. And you immediately...
 
 [00:41:09] Will:  
-is that the first time?
+Is that the first time?
 
 [00:41:10] Norm:  
 found a personality within your dinosaur.

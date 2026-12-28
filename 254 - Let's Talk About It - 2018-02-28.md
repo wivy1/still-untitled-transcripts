@@ -89,7 +89,7 @@ I don't think it's a movie about redemption.
 No,
 
 [00:02:53] Norm:  
-no one is redeemed. So it’s not about that. But it is satisfactory.
+No one is redeemed. So it’s not about that. But it is satisfactory.
 
 [00:02:59] Will:  
 I think everything is earned, is what I would say.
@@ -104,13 +104,13 @@ fascinating.
 Yeah,
 
 [00:03:02] Unknown speaker (Adam or Will):  
-okay.
+Okay.
 
 [00:03:02] Will:  
 I found it. It was. I'm often sensitive to movies that are hard to watch, in the same way that you are. I didn't. I had there are definitely characters in that film that I profoundly dislike. Maybe almost all of them, and I really I think it's a it made me feel a way that I movies generally don't make me feel
 
 [00:03:24] Adam:  
-okay.
+Okay.
 
 [00:03:25] Norm:  
 But something that we have haven't really talked about in the podcast, and we're not a political podcast, but you know there are things going on in the world right now that actually kind of tangentially affect us. You posted something on Twitter the other day, reposted someone's a build of someone that someone did, you know, of a prop replica, and people got
@@ -350,7 +350,7 @@ So, so I don't care how someone gets interested in the need to make something. I
 Well, what I mean, not to circle back, but to circle back to the Blade Runner blaster,
 
 [00:17:36] Adam:  
-yeah,
+Yeah,
 
 [00:17:36] Will:  
 It is an incredible piece of design that was born of the objects that it's created from. Like it's almost like a found object that that is that was munged together from the available pieces that clearly somebody walked into a shop someplace was like, okay, let's take this one and they made something that was much greater than the sum of the parts. Yeah, and. And to me, like the appreciation of that design, like if you think about the time and mental energy that goes into the work creating props for films or TV or whatever it is, like it's one of the great artworks of our time, and to, you know, you don't ask should there be guns in movies, right? We do. We have thankfully as a culture backed away from putting a bunch of horrific violence in movie in art that's created for entertainment. It's created for kids, little kids especially. To the point that I was shocked when we were watching, oh, we watched something with punching. And my daughter was like, " This is really scary, Dad. They're hitting each other." I was like, " Oh, she's five, and I would have not thought anything because I'd been watching cartoons for three years by that point, where people beat the shit out of each other."
@@ -440,7 +440,7 @@ Oh, that makes sense.
 [unclear: Battle thing], so.
 
 [00:20:13] Adam:  
-do you know that? I know Mr. Rogers' weight because it was important to him. He weighed 143 pounds for his whole life.
+Do you know that? I know Mr. Rogers' weight because it was important to him. He weighed 143 pounds for his whole life.
 
 [00:20:13] Will:  
 Wow.
@@ -515,7 +515,7 @@ Yes, they did. They did. They are the two leads of the show, and they, with thei
 Yeah,
 
 [00:21:52] Norm:  
-yeah, and like there's a second episode about tacos, and the thing that I love the show so much. I've binged it all, and it's one of those shows that after you watch it, I wish I could buy like the Criterion Edition box set of the show
+Yeah, and like there's a second episode about tacos, and the thing that I love the show so much. I've binged it all, and it's one of those shows that after you watch it, I wish I could buy like the Criterion Edition box set of the show
 
 [00:22:30] Will:  
 with all the supplemental materials.
@@ -527,13 +527,13 @@ This is an important show.
 Yeah, yeah, yeah. That you want all the parts and bits and bobs.
 
 [00:22:35] Norm:  
-and I want I could replay, watch again. And he talks about you read some of the interviews that Dave Chang talks about. He says that food is one of the last bastions of really passive racism. In how people think about food, I'll just talk about like Chinese food, for example. Like we have fancy. Yeah, in the high echelon of cooking, when you read a New Yorker review for restaurant, you're going to look at French restaurants and Italian restaurants, but you'll never see like a Chinese restaurant get more than two stars. And why is that?
+And I want I could replay, watch again. And he talks about you read some of the interviews that Dave Chang talks about. He says that food is one of the last bastions of really passive racism. In how people think about food, I'll just talk about like Chinese food, for example. Like we have fancy. Yeah, in the high echelon of cooking, when you read a New Yorker review for restaurant, you're going to look at French restaurants and Italian restaurants, but you'll never see like a Chinese restaurant get more than two stars. And why is that?
 
 [00:23:12] Will:  
 Well, except for Mission Chinese,
 
 [00:23:15] Norm:  
-right? Right. But then it's only if a white, it's only if it's Americanized.
+Right? Right. But then it's only if a white, it's only if it's Americanized.
 
 [00:23:18] Will:  
 Oh, that's true.
@@ -551,7 +551,7 @@ Same. Yeah. MSG, exactly the same thing.
 Right. Because MSG became a sign of like no MSG became a sign of hey like you want MSG in your food. When you
 
 [00:23:40] Norm:  
-it's in all of your foods. Yeah. It's in your potato chips. It's in when you all your snacks.
+It's in all of your foods. Yeah. It's in your potato chips. It's in when you all your snacks.
 
 [00:23:44] Will:  
 When you dry age beef, you're paying more for meat that has you know naturally created MSG in the outer edges.
@@ -566,7 +566,7 @@ And most of the his his contention was that most of the like no MSG panic of the
 When he talks about growing up, he's Korean American,
 
 [00:24:17] Will:  
-right?
+Right?
 
 [00:24:17] Norm:  
 Growing up and how he brought his family's food to schools, and that's not the food that looked appealing because it looked different. And I think I could relate to that. Growing up, I wanted Lunchables, right?
@@ -623,7 +623,7 @@ It takes a week to get to you?
 Then what has it done? Yeah, that's is that really authentic? Right. You're using the same ingredients, but the idea of using fresh food isn't there. So he actually contends like the best, the most authentic pizza made right now is like in Japan because it's some of the people who are taking the philosophies of pizza making and then doing that stuff using the ingredients and using it their way and with what they have and with to their taste.
 
 [00:26:34] Adam:  
-That's really. Cool.
+That's really cool.
 
 [00:26:35] Will:  
 Did either of you watch Ants on a Shrimp yet?
@@ -665,7 +665,7 @@ when we took David Chang and
 to a terrible restaurant,
 
 [00:27:22] Will:  
-there's a problem with Yelp.
+There's a problem with Yelp.
 
 [00:27:24] Norm:  
 Barb, no, no, no. It was a friend recommendation.
@@ -686,7 +686,7 @@ I never imagined.
 So the problem with Yelp is that in some markets Yelp is a measure of quality, and in some markets Yelp is a measure of quantity, and in Southern Texas,
 
 [00:27:40] Norm:  
-it's a quantity.
+It's a quantity.
 
 [00:27:40] Will:  
 It's a quantity. It's a calories per dollar evaluation.
@@ -710,7 +710,7 @@ And we had been there like a day already in Houston. Houston actually is a hotbe
 But where Johnson Space Center is, it's a little bit of a food desert because it's way on the south end of town,
 
 [00:28:17] Norm:  
-yeah,
+Yeah,
 
 [00:28:17] Will:  
 away from.

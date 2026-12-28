@@ -86,13 +86,13 @@ I have. I have in Peter Jackson's collection. He has a complete shooting model, 
 Yeah, there's there. I think. Like fully articulated ones, they're essentially one-sixth scale. There was anywhere from like 7 to 11 of them, or something like that. But in different various stages of decay and
 
 [00:01:59] Adam:  
-right, right. So for different shots and scenes,
+Right, right. So for different shots and scenes,
 
 [00:02:16] Norm:  
 and taking that apart, having an intimate relationship with that piece of movie history, something you enjoyed because we're all cut from the same cloth. You a huge fan of not just RoboCop,
 
 [00:02:26] Mark:  
-yeah.
+Yeah.
 
 [00:02:27] Adam:  
 Well, speaking of taking it apart and enjoying a little piece of movie history,
@@ -122,7 +122,7 @@ I
 cover my heart.
 
 [00:02:54] Adam:  
-No, I am under. I am actually under a specific embargo, and I will. Discuss nothing about characters, nothing about plot, nothing about really nothing about the substance of the film in this podcast. So to talk about, there is like not even going to be remote spoilers.
+No, I am under. I am actually under a specific embargo, and I will discuss nothing about characters, nothing about plot, nothing about really nothing about the substance of the film in this podcast. So to talk about, there is like not even going to be remote spoilers.
 
 [00:03:13] Norm:  
 Yes, this is a spoiler-free cast.
@@ -179,7 +179,7 @@ and so
 I was going to say, if she was French, she'd be like, ah, Who cares?
 
 [00:04:37] Mark:  
-she's just sitting in the corner with the Gauloises. Whatever, he'll get over it.
+She's just sitting in the corner with the Gauloises. Whatever, he'll get over it.
 
 [00:04:45] Adam:  
 It is the pain of life. Better to happen now than later.
@@ -248,7 +248,7 @@ Yeah.
 who we all, I mean, legendary. Director of photography, cinematographer, but recently with movies like Skyfall and Sicario and the things we've seen in the trailers at least,
 
 [00:07:12] Mark:  
-yeah,
+Yeah,
 
 [00:07:13] Norm:  
 over on this side of the table,
@@ -302,7 +302,7 @@ Yeah,
 and so
 
 [00:11:15] Mark:  
-yeah. Well, I was going to say you always obviously would fall into you, especially with Blade Runner, you fall into that " been there, done that" kind of thing. But I heard, and correct me if I'm wrong, that there was a provision in the contract that they could not reboot it and they could not remake the original one. They had that was an untouchable tenet, and they could do a series, they could do a sequel, they could do anything, but go back and try to redo the first film.
+Yeah. Well, I was going to say you always obviously would fall into you, especially with Blade Runner, you fall into that " been there, done that" kind of thing. But I heard, and correct me if I'm wrong, that there was a provision in the contract that they could not reboot it and they could not remake the original one. They had that was an untouchable tenet, and they could do a series, they could do a sequel, they could do anything, but go back and try to redo the first film.
 
 [00:11:39] Adam:  
 Well, that's brilliant because the first film is on so many people's top 10 lists, on most people's top five lists. It's in my top three, and there's only 9 or 10 films in my top three.
@@ -317,7 +317,7 @@ You know, it. This movie, I've seen the original Blade Runner probably 75 times.
 I may have seen. I think I've seen it about 130 times. But it's and I will count the fact that as an artist, sometimes you'll put it on in the background, and then during the quiet periods, you kind of you play the imagery in your head, even though you just hear it, and then when the stuff comes up that you really, really want to look at, you just kind of like turn to it, and so and I know a lot of people have films like that, like Ghostbusters, is one of those films people just put on in the background, future, yeah, definitely.
 
 [00:12:54] Adam:  
-And I realize I tell a lie. I don't think I've seen it a dozen times in the theaters. I think it's maybe even twice as much as that because I've seen most. Of the interim new versions as they've come out, starting in 1992 with that first weird work release, like compromise cut that was not Ridley Scott's director's cut, but it was advertised as such. And then Ridley Scott launched his director's cut, but then that was 1997, and then 10 years later came back to do the definitive director's. I mean, there's at least five theatrical versions that are in the Super DVD set, and I think I saw four of them in the theater.
+And I realize I tell a lie. I don't think I've seen it a dozen times in the theaters. I think it's maybe even twice as much as that because I've seen most of the interim new versions as they've come out, starting in 1992 with that first weird work release, like compromise cut that was not Ridley Scott's director's cut, but it was advertised as such. And then Ridley Scott launched his director's cut, but then that was 1997, and then 10 years later came back to do the definitive director's. I mean, there's at least five theatrical versions that are in the Super DVD set, and I think I saw four of them in the theater.
 
 [00:13:28] Mark:  
 Oh my god! Well, you're lucky. You actually saw the Blade Runner equivalent of seeing the Beatles on Ed Sullivan show by seeing that original work print because I heard that after that came out, it essentially got like almost confiscated by the studio and has not been released.
@@ -338,7 +338,7 @@ Until then.
 No,
 
 [00:13:50] Adam:  
-like it was fascinating because I knew the film even in 1992. I knew the film so intimately. The title sequence is different. The music is all scratch music. Vangelis's music hadn't been written yet, most of it. I mean, radical scenes that aren't in this. Final in what we've seen, different versions of scenes,
+like it was fascinating because I knew the film even in 1992. I knew the film so intimately. The title sequence is different. The music is all scratch music. Vangelis's music hadn't been written yet, most of it. I mean, radical scenes that aren't in this final in what we've seen, different versions of scenes,
 
 [00:14:08] Mark:  
 and a lot of that actually made it into the European cut. There's one shot that I know that I'm watching the European cut is when they're in the noodle shop and you see the plate of food hit the table.
@@ -365,7 +365,7 @@ Yeah, seriously.
 Um. So
 
 [00:14:37] Norm:  
-yeah, so how can we ask you or have you talk about this film without giving away the content?
+Yeah, so how can we ask you or have you talk about this film without giving away the content?
 
 [00:14:43] Adam:  
 I'm gonna try. I've done some work with Alcon over the past year.
@@ -374,7 +374,7 @@ I'm gonna try. I've done some work with Alcon over the past year.
 Yeah, we have to be upfront about that.
 
 [00:14:49] Adam:  
-We did this. I, so Alcon graciously sent me as and Joey as representatives of Tested dot com to the set in Budapest last fall. We spent about a week on the set, and they really they rolled out the red carpet for us, and some and this. Stuff we shot. I think
+We did this. I, so Alcon graciously sent me as and Joey as representatives of Tested dot com to the set in Budapest last fall. We spent about a week on the set, and they really they rolled out the red carpet for us, and some and this stuff we shot. I think
 
 [00:15:07] Norm:  
 next week we're hoping to release some of the stuff, and some
@@ -386,7 +386,7 @@ of it will be released next week. Some of it post release. Behind the scenes sho
 If I had hair, it would be standing on end.
 
 [00:16:31] Adam:  
-Just watching how they shot that scene, I thought, oh, this film is in good hands. They, I could see, just in the lighting of that scene, I could see at least two different bits from the original that they were calling back to with the lighting and how the lighting moved, and that was me on set one day, like watching them filming the key movie in just a few hours, and everything I've seen since then has. Continued to convince me that this film is in the right hands. The trailers - I didn't watch the second trailer until after I'd seen the film. I've been really good about trailers for movies I'm eagerly anticipating. I'll watch the very first teaser, and then I won't watch anything else.
+Just watching how they shot that scene, I thought, oh, this film is in good hands. They, I could see, just in the lighting of that scene, I could see at least two different bits from the original that they were calling back to with the lighting and how the lighting moved, and that was me on set one day, like watching them filming the key movie in just a few hours, and everything I've seen since then has continued to convince me that this film is in the right hands. The trailers - I didn't watch the second trailer until after I'd seen the film. I've been really good about trailers for movies I'm eagerly anticipating. I'll watch the very first teaser, and then I won't watch anything else.
 
 [00:17:19] Norm:  
 And the short films.
@@ -413,7 +413,7 @@ Yes,
 it was directed by Luke Scott, Ridley Scott's son, a filmmaker in his own right, and Luke Scott is famous to me because
 
 [00:18:04] Norm:  
-yes.
+Yes.
 
 [00:18:05] Adam:  
 In the scene in Alien, when the astronauts enter the chamber with the space jockey and they look like they're dwarfed by it, it's because they are. It's because the astronauts are three-quarter sized. They are Luke Scott, Charley Boorman, and I can't remember who the third one is. All at the age of 12 and 13 years old, putting on three-quarter size alien spacesuits to make the space jockey look extra big. So Luke Scott is pretty much exactly my age, and I said, " Do I do I have a picture of you in my computer in an alien spacesuit?" He's like, " Yes, you do. I still own that suit.
@@ -446,7 +446,7 @@ Wow.
 In the granite caverns, in which they shot the Troll Market from Hellboy,
 
 [00:19:11] Mark:  
-ah, you must have been in heaven.
+Ah, you must have been in heaven.
 
 [00:19:13] Adam:  
 I was in heaven, and many of the seasoned film crew there in Budapest worked on Guillermo's films, and so we had lots to talk about. But they took all of these set elements that they'd been using in other sets for Blade Runner to build this completely new city set, which is where that Sapper film takes place. And just walking through it was thrilling. I mean, they have smoke everywhere, they have water dripping and rain, and the wet granite, and it smells funky, and everyone's dressed in the rainy clothes. Like it was fantasy camp day. There's a picture of me standing on the set in my costume, and like you could just see the joy on my face.
@@ -482,7 +482,7 @@ And good things have been said about like his. I mean, I've heard things in adva
 If I was a working film director today, I would be looking for a weird, non-standard role for Bautista to play in a like romantic comedy. I mean, I because I think he's a really fine actor, and I think that as he goes, we'll get to see more and more of the breadth of what he can do because it's really it's real. He's a genuine performer,
 
 [00:23:37] Norm:  
-right? And Spectre he had the menacing presence, but maybe not the depth in the front role,
+Right? And Spectre he had the menacing presence, but maybe not the depth in the front role,
 
 [00:23:42] Adam:  
 Right. Right. I mean, so people keep casting him as the big heavy, yeah. And the fact is, I think he can do a lot more. And it was lovely to meet him and talk to him, and he's very familiar with San Francisco. We had lots to talk about.
@@ -494,7 +494,7 @@ Oh, lovely, great.
 So Blade Runner 2049. All right,
 
 [00:23:57] Mark:  
-okay,
+Okay,
 
 [00:23:57] Adam:  
 it's.
@@ -632,13 +632,13 @@ It could be, but I really don't know. Budapest, by the way, absolutely beautiful
 Really, like art directors and CG supervisors' relationship with the technologies now, both in sounds like in this film and also you know most recently films like Rogue One have now found this really happy balance of recreating how you remember and how you what you the things you loved about a film made 20 30 years ago, but using technologies today. Yes, a lot of it's tangible, a lot of it's physical, but sounds like even You know the cityscape shots, right? The stuff that were miniatures in the original film, the actual miniatures themselves. You know, it doesn't stand out as that's an effect. That's a CG effect,
 
 [00:32:25] Adam:  
-right? And the other thing, I guess, the last thing I would say, non spoilery at all, is that in the same way that the film does wonderful tips of the hat to the to its predecessor, they don't tip the hat in any of the obvious ways that you would like. If you made a list of the five dumb ways you could reference Blade Runner if you were making its sequel, they don't do any of those.
+Right? And the other thing, I guess, the last thing I would say, non spoilery at all, is that in the same way that the film does wonderful tips of the hat to the to its predecessor, they don't tip the hat in any of the obvious ways that you would like. If you made a list of the five dumb ways you could reference Blade Runner if you were making its sequel, they don't do any of those.
 
 [00:32:50] Unknown speaker (Mark or Norm):  
 Oh, okay,
 
 [00:32:50] Adam:  
-no, don't do a single one.
+No, don't do a single one.
 
 [00:32:52] Unknown speaker (Mark or Norm):  
 No owl shot.
@@ -701,7 +701,7 @@ Ah. And it’s
 Has the bellows. Yeah. Has something for the eye. Yeah.
 
 [00:36:59] Adam:  
-it's wonderful
+It's wonderful
 
 [00:37:00] Mark:  
 I know a lot of us have our eyes on Luv's weapon it looks really it looks like that next plausible step from Harrison Ford gun to you know the future

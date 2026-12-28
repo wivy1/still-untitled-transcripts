@@ -59,7 +59,7 @@ Bye, Adam's mom. I'm sorry I didn't see you this time.
 And my mom's on the same plane as Kristen. Oh,
 
 [00:00:48] Will:  
-she's doing it?
+She's doing it?
 
 [00:00:48] Adam:  
 Hello. Yeah.
@@ -92,7 +92,7 @@ No, it's really bad. But they're on the plane back to New York.
 That's right to New York because
 
 [00:01:18] Adam:  
-well, we're headed off too. Kristen's on her way to come to New York because she's going to meet us there at Comic Con in New York this week. This
+Well, we're headed off too. Kristen's on her way to come to New York because she's going to meet us there at Comic Con in New York this week. This
 
 [00:01:25] Will:  
 is two trips to New York and like in the same month basically. That's very lucky.
@@ -146,7 +146,7 @@ It's actually if you if you look at the list of of defendants, yeah, it is liter
 And this started in the last administration, so this is not a partisan issue. No,
 
 [00:02:51] Adam:  
-no, no, no. The Obama administration fought this tooth and nail.
+No, no, no. The Obama administration fought this tooth and nail.
 
 [00:02:51] Will:  
 Yeah,
@@ -197,7 +197,7 @@ So we are all in a tizzy here just to get ready for the con. This is the last co
 For a while,
 
 [00:04:48] Adam:  
-yeah. I’m going into production. There's a lot of stuff going on. Silicon Valley Comic Con has moved next year from the spring to August.
+Yeah. I’m going into production. There's a lot of stuff going on. Silicon Valley Comic Con has moved next year from the spring to August.
 
 [00:04:56] Will:  
 I thought you were going to say it was moved to Anaheim. No, that's what happens at the
@@ -317,7 +317,7 @@ Cost plus labor. Yeah,
 because they now know how to have the patterns,
 
 [00:07:02] Unknown speaker (Norm or Will):  
-right?
+Right?
 
 [00:07:02] Unknown speaker (Norm or Will):  
 right.
@@ -341,7 +341,7 @@ the cut and sew, and the sheer rank, the wrangling of the sheer number of pieces
 looking like looking at that film, even just like the little boom that they hung the GoPros on the shoulders is like six different pieces,
 
 [00:07:35] Adam:  
-yeah,
+Yeah,
 
 [00:07:35] Will:  
 and it's all articulated. I think too, yeah,
@@ -374,7 +374,7 @@ that are the
 The textile, the number of different so the thing one of the things that FBFX does so well in the spacesuits that they build, and again, we've covered them on Tested. They made all the suits for the Martian, including the EVA suits. They did Covenant, Prometheus. Is they do so much deep, detailed world building with their costumes. So it's not just that there's a dome and then there's these complex little parts, but as you look closer at the textile dot patterns and halftone patterns on the suit, they're mirrored on the helmet, and those are all slip transfers. And then you look a little further, and there's little stickers. Of tiny language things like do this before this, and there actually there's words that they came up with, and then you look even deeper, and there's all these little bits of etched brass badges on stuff, and that even the cobra buckles that are used to hold this have custom riveted etched brass signage on them. I mean, they really
 
 [00:09:18] Norm:  
-wow.
+Wow.
 
 [00:09:18] Adam:  
 The storytelling goes all the way down.
@@ -398,7 +398,7 @@ But do they do it for like signage? I would love just like decal sheets.
 Decal sheets. So it's a good question. I haven't gone and looked for decal sheets specifically on Etsy, but that would be really you know
 
 [00:10:52] Norm:  
-yeah just like warning signs of all scales
+Yeah just like warning signs of all scales
 
 [00:10:52] Adam:  
 Mm-hmm.
@@ -407,7 +407,7 @@ Mm-hmm.
 that I could because printing those and getting them on water slides that's a cost.
 
 [00:10:59] Adam:  
-It's a cost. and it’s a pain in the butt.
+It's a cost, and it’s a pain in the butt.
 
 [00:11:01] Will:  
 Can you do decal sheets like that at home?
@@ -446,7 +446,7 @@ Yeah.
 I but I am seriously looking forward. To New York Comic Con,
 
 [00:12:03] Will:  
-yeah, you are going to be wearing the Martian suit. It's going to be really great. People are going to be really excited.
+Yeah, you are going to be wearing the Martian suit. It's going to be really great. People are going to be really excited.
 
 [00:12:08] Adam:  
 It's not the Martian suit. We're not done. We just started.
@@ -467,7 +467,7 @@ That's the other part is that, and what to be clear, because you guys have been 
 the coolest thing we didn't mention last week is as his shop grows and as he gets new toys, the tools to work with,
 
 [00:12:51] Adam:  
-yeah,
+Yeah,
 
 [00:12:51] Norm:  
 he thinks of in terms of what can I use this to do to add to the suit?
@@ -476,7 +476,7 @@ he thinks of in terms of what can I use this to do to add to the suit?
 Yeah,
 
 [00:12:57] Norm:  
-well, now I have a new supplier who can screen print this type of you know neoprene substitute. Well. That's going to be really cool for the Martian suit.
+Well, now I have a new supplier who can screen print this type of you know neoprene substitute. Well. That's going to be really cool for the Martian suit.
 
 [00:13:04] Adam:  
 Absolutely.
@@ -497,7 +497,7 @@ Yeah.
 And then they get that print made over like a 24 hour. I mean, it's television 24 hours, so who knows how long it actually takes,
 
 [00:13:28] Adam:  
-right?
+Right?
 
 [00:13:28] Will:  
 But I wondered if that stuff can apply to things like the custom textiles and stuff like that.
@@ -524,7 +524,7 @@ soon to be
 my favorite. And the thing about it turns out about superhero movies is one of the large costs that production must bear is getting its actors. Out of their costume so they can eat lunch, and back in their costume so that they can keep shooting. This can take up hours per day. But to get in the costume in the morning, get out of it for lunch because it's uncomfortable. No one wants to wear Iron Man suit all day. I mean, except cosplayers,
 
 [00:14:22] Norm:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:14:24] Adam:  
 And so, what they did, what the costume designer did, and I believe Winter Soldier was the first one, was screen printed four way stretch dance fabric with a screen printed texture that was dimensional and made it look like Cordura.
@@ -578,7 +578,7 @@ All of the transitions to his face and his head.
 like the seamless cloak and all that stuff. Yeah,
 
 [00:16:34] Adam:  
-it was crazy.
+It was crazy.
 
 [00:16:35] Will:  
 I wonder like, and you also wonder like you see the bits about like the suits that are virtual, right?
@@ -659,7 +659,7 @@ Excited to talk about the new show that I am about to start producing, and again
 Yeah, I think. Yeah,
 
 [00:17:49] Will:  
-yeah, yeah. I saw clips from your talk with the MythBusters Junior kids
+Yeah, yeah. I saw clips from your talk with the MythBusters Junior kids
 
 [00:17:49] Adam:  
 at Maker World Maker Faire
@@ -737,7 +737,7 @@ Okay.
 And one of my favorite garage kit designers, the
 
 [00:19:31] Norm:  
-yes at Industria Mechanika,
+Yes at Industria Mechanika,
 
 [00:19:34] Adam:  
 they famously did the dystopic astronaut that Norm and I built about three years ago.
@@ -776,7 +776,7 @@ I mean, we talked about this a couple weeks ago, and this is exactly the kind of
 Yeah, go, but support the small builders of the world. Support those small companies working hard to all that. All Industria Mechanika wants to do is put cooler kits in the hands of more people. That's Their life goal,
 
 [00:21:56] Will:  
-yep. And the thing that they do, pairing the artists with the people who can turn those you know 2D flats into 3D objects in the real world, is well, it's just beautiful.
+Yep. And the thing that they do, pairing the artists with the people who can turn those you know 2D flats into 3D objects in the real world, is well, it's just beautiful.
 
 [00:22:06] Norm:  
 Yeah, that's where so much of that cost is is figuring that out, and it's all original IP, right? It's all stuff that just hits our buttons for like this is the coolest thing ever.
@@ -827,7 +827,7 @@ Oh, can't wait!
 Like our friend Jason Freeny recently posted on his Instagram. He has a very iconic look to his style of his anatomical figures and toys. But there are other companies who have even companies he's worked with before who have taken that idea and riffed on it, and people assume on social media that it's. Credit to him,
 
 [00:24:24] Will:  
-yeah,
+Yeah,
 
 [00:24:54] Norm:  
 and he'll have to take an active stance. Say, you know, this, these four things that you saw just went on sale. I had nothing to do with it. I see no money from this, and the retailers he's worked with are now pulling those toys off of their lines and giving refunds to people who've bought them because you know
@@ -839,7 +839,7 @@ because they thought that they
 were shady practice. Oh,
 
 [00:25:11] Unknown speaker (Adam or Will):  
-nice.
+Nice.
 
 [00:25:11] Will:  
 Yeah, I mean, like it's a fine line between hey, your work inspired me. You know, if you if you look at the people that followed, say Olly Moss, right? Olly started releasing movie posters, but about 10 years ago now, almost, and he informed an entire generation of designers with this kind of minimalist, hidden silhouette stuff that that he started out doing. But if you look at what Olly's doing now versus what he was doing eight years ago, he's continued to evolve and continue to grow. So the people who are knocking off the posters that are on Norm's living room wall are very much like they're eight years behind.
@@ -848,7 +848,7 @@ Yeah, I mean, like it's a fine line between hey, your work inspired me. You know
 Yeah,
 
 [00:25:45] Will:  
-yeah. So you have to keep evolving and keep doing new stuff as an artist at the same time. A vendor that's knocking off somebody's designs that they've sold before to sell more like that that's shady
+Yeah. So you have to keep evolving and keep doing new stuff as an artist at the same time. A vendor that's knocking off somebody's designs that they've sold before to sell more like that that's shady
 
 [00:25:56] Adam:  
 and there's
@@ -869,7 +869,7 @@ Exactly, that $60 makes a big difference to that person as well.
 That's the ability to make one or two more kits
 
 [00:26:41] Adam:  
-exactly.
+Exactly.
 
 [00:27:50] Will:  
 Okay, Norm. You promised something last week that we need to address.
@@ -980,13 +980,13 @@ Exactly. Like, let's talk about in the ranking of Captain America movies. The oh
 Yeah, I think that's the right order,
 
 [00:29:12] Norm:  
-right?
+Right?
 
 [00:29:12] Will:  
 Yeah,
 
 [00:29:12] Adam:  
-absolutely.
+Absolutely.
 
 [00:29:12] Norm:  
 Right, there you go, right? Thor. Thor. Now let's have the discussion. Ragnarok.
@@ -1067,7 +1067,7 @@ Okay, wait. Can we move on from Thor?
 No, no,
 
 [00:30:13] Will:  
-no.
+No.
 
 [00:30:14] Norm:  
 This is
@@ -1103,7 +1103,7 @@ Thor, yeah, Thor. The one thing that Thor two has going for it, devil's advocati
 It’s set more Asgard,
 
 [00:30:54] Will:  
-yeah. But you get Lady Kiff and,
+Yeah. But you get Lady Kiff and,
 
 [00:30:56] Norm:  
 Sif, yep,
@@ -1178,7 +1178,7 @@ Oh right, right, right.
 Favreau two is the one was written during a writer's strike. I think when there's no actual plotter,
 
 [00:31:41] Adam:  
-right? Genndy Tartakovsky plotted the battle sequence at the end of two.
+Right? Genndy Tartakovsky plotted the battle sequence at the end of two.
 
 [00:31:46] Norm:  
 So two, I think we agree, is the worst one. Unfortunately.
@@ -1196,7 +1196,7 @@ I think
 one effectively kickstarted the, not effectively, one kickstarted the MCU
 
 [00:31:56] Will:  
-we wouldn't have 21 of these movies if the first one wasn't
+We wouldn't have 21 of these movies if the first one wasn't
 
 [00:31:59] Adam:  
 if the first one wasn't so great.
@@ -1376,7 +1376,7 @@ that the only one? The only standalone one.
 Well, Incredible Hulk was. It's technically part of it, but
 
 [00:35:52] Will:  
-oh man, Incredible Hulk. It might not be bookended by Thor's.
+Oh man, Incredible Hulk. It might not be bookended by Thor's.
 
 [00:35:55] Norm:  
 Edward Norton, Incredible Hulk.
@@ -1451,7 +1451,7 @@ He's totally right. That is one of the most complicated things you could do to g
 his methods,
 
 [00:37:32] Adam:  
-no, but his,
+No, but his,
 
 [00:37:33] Norm:  
 motives, yes.
@@ -1487,7 +1487,7 @@ I like Spider Man. Okay, I'm bummed that they wasted Michael Keaton on a one off
 Oh, he survives.
 
 [00:38:37] Adam:  
-Sorry, Erik Singer is his name, and he's a Hollywood dialect coach, and he's really wonderful, and he has. Three long, like half-hour YouTube videos breaking down movie accents, successes and failures, and they are all three really, really fun to watch. He is very gracious, even when he is lambasting Brad Pitt for his terrible Southern accent in * Inglorious Bastards*.
+Sorry, Erik Singer is his name, and he's a Hollywood dialect coach, and he's really wonderful, and he has three long, like half-hour YouTube videos breaking down movie accents, successes and failures, and they are all three really, really fun to watch. He is very gracious, even when he is lambasting Brad Pitt for his terrible Southern accent in * Inglorious Bastards*.
 
 [00:39:00] Norm:  
 Another movie you could just put on and watch all the way through.
@@ -1520,7 +1520,7 @@ Queens
 American,
 
 [00:39:31] Adam:  
-yeah.
+Yeah.
 
 [00:39:31] Norm:  
 New York accent.
@@ -1616,7 +1616,7 @@ all right, yeah.
 I think it's harder to
 
 [00:40:56] Adam:  
-yeah
+Yeah
 
 [00:40:56] Norm:  
 pick the like the bottom.
@@ -1721,7 +1721,7 @@ Yeah, I think so.
 Okay,
 
 [00:42:40] Adam:  
-we've had a couple false endings already.
+We've had a couple false endings already.
 
 [00:42:41] Will:  
 You gotta go finish the Martian costume for Comic Con. We'll see you guys next week.

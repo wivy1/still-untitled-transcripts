@@ -218,7 +218,7 @@ I love both of his wives.
 Yes,
 
 [00:07:13] Adam:  
-awesome guys.
+Awesome guys.
 
 [00:07:14] Andy:  
 Yes, both of his incarnations. Yes, they're like avatars of James S. A. Corey.
@@ -227,7 +227,7 @@ Yes, both of his incarnations. Yes, they're like avatars of James S. A. Corey.
 Right, right, right,
 
 [00:07:21] Andy:  
-yeah. I mean, the expanse is great, but they're science fiction, in my opinion. And I'm a grumpy little cave troll, so take it for what it is. But I'm really annoyed that science fiction seems to have been like hijacked by dystopian miseryscapes of the future, where everything's got to be like you know plucky teens versus a fascist government. And I'm like, okay, there's a place for those stories.
+Yeah. I mean, the expanse is great, but they're science fiction, in my opinion. And I'm a grumpy little cave troll, so take it for what it is. But I'm really annoyed that science fiction seems to have been like hijacked by dystopian miseryscapes of the future, where everything's got to be like you know plucky teens versus a fascist government. And I'm like, okay, there's a place for those stories.
 
 [00:07:44] Unknown speaker (Adam or Andy):  
 Are you talking about Ready Player One?
@@ -440,7 +440,7 @@ Yeah, oh, absolutely.
 Oh,
 
 [00:12:38] Andy:  
-yes.
+Yes.
 
 [00:12:39] Adam:  
 That's exciting.
@@ -500,7 +500,7 @@ Well, he was a co-writer too.
 Yeah, but I mean,
 
 [00:16:17] Norm:  
-right, right. They had only had the two and a half hours or two hours.
+Right, right. They had only had the two and a half hours or two hours.
 
 [00:16:19] Andy:  
 Yeah. I can tell you that as the novelist, your main job on a film is to cash the check. I mean, it's you get it published. You have no say.
@@ -509,7 +509,7 @@ Yeah. I can tell you that as the novelist, your main job on a film is to cash th
 Yeah,
 
 [00:16:28] Unknown speaker (Andy or Norm or Adam):  
-yeah.
+Yeah.
 
 [00:16:28] Norm:  
 Well, with something like the Expanse it's television show; it's longer form.
@@ -587,10 +587,10 @@ To keep breaking
 to keep breaking it that way. If you have like you know there was I remember there was one episode of classic Trek where for whatever reason they went from the planet Mercury to the planet Earth like with the Enterprise and it took them a while and I'm like what you can go lots and lots of times the speed of light it does not take a while to get from Mercury to Earth
 
 [00:19:19] Norm:  
-they're going half impulse
+They're going half impulse
 
 [00:19:20] Unknown speaker (Adam or Andy):  
-yeah right exactly
+Yeah right exactly
 
 [00:19:20] Adam:  
 they basically put the Enterprise in drive and took their foot off the gas and let it sort of drag them there
@@ -614,7 +614,7 @@ Impulse is half C.
 No, I thought impulse was one c
 
 [00:19:36] Norm:  
-no warp one is one c impulse is quarter c I read recently that the way it works
+No warp one is one c impulse is quarter c I read recently that the way it works
 
 [00:19:41] Adam:  
 ladies where are you going ladies
@@ -626,7 +626,7 @@ oh Impulse is non-warp.
 Adam there were no ladies here
 
 [00:19:44] Unknown speaker (Adam or Andy):  
-there is a couple
+There is a couple
 
 [00:19:50] Norm:  
 impulse is I believe quarter c and it is not warping space so the effects of time dilation happens and that's why full impulse is Starfleet regulated at quarter c to limit time dilation So that you don't have to readjust your clocks.
@@ -644,10 +644,10 @@ I always liked how the transporter is so complicated because it has like three l
 We
 
 [00:20:48] Norm:  
-there's some micro movements there. Yeah,
+There's some micro movements there. Yeah,
 
 [00:20:50] Andy:  
-yeah, details.
+Yeah, details.
 
 [00:20:51] Adam:  
 We just did an unauthorized commentary of Galaxy Quest, which encompasses all of that in the scene where Tony Shalhoub has to figure out how to use the thing. Yeah. What did you say? Inside Out.
@@ -746,7 +746,7 @@ I never know the dang schedules. Well, the solo movie coming out. What else we g
 I think it's in a little while out, a little further out. Yeah, so
 
 [00:23:35] Adam:  
-we have the Avengers coming up.
+We have the Avengers coming up.
 
 [00:23:36] Andy:  
 Of course, Infinity War. What else? I always pull a blank when I think of upcoming movies.
@@ -794,13 +794,7 @@ Norm, this is just a totally aside, but could you hand me your glasses, please? 
 And I didn't have to put on the costume this morning.
 
 [00:24:11] Adam:  
-Really upsetting. Yeah, I just think like it's like you're looking through the back window of a
-
-[00:24:16] Adam:  
-VW bus or
-
-[00:24:17] Adam:  
-something.
+Really upsetting. Yeah, I just think like it's like you're looking through the back window of a VW bus or something.
 
 [00:24:19] Norm:  
 Cool. Well, Andy,
@@ -830,7 +824,7 @@ I'm just saying for the public.
 Oh,
 
 [00:24:31] Norm:  
-well, we'll find you on tested.
+Well, we'll find you on tested.
 
 [00:24:35] Andy:  
 Yeah, we'll be eating unicorn at the famous people's party that no one knows about. Right.

@@ -50,7 +50,7 @@ Yep.
 And then you were gone.
 
 [00:01:38] Norm:  
-we did something at Comic Con, and then
+We did something at Comic Con, and then
 
 [00:01:38] Will:  
 I was gone.
@@ -116,7 +116,7 @@ Yeah.
 They went to Europe session on the site, and
 
 [00:02:45] Will:  
-yeah. So it happened, and I said, " Hey, that's me," out loud. It's like room of 20 people while this guy's giving his talk, and he
+Yeah. So it happened, and I said, " Hey, that's me," out loud. It's like room of 20 people while this guy's giving his talk, and he
 
 [00:02:54] Adam:  
 did they laugh? Did he get a laugh?
@@ -125,7 +125,7 @@ did they laugh? Did he get a laugh?
 He stopped. Well, we had to talk through it. Like we had to go through the whole thing, and I had to explain it. And then we talked about Birdly because everybody was curious about what that thing was,
 
 [00:03:02] Adam:  
-right?
+Right?
 
 [00:03:02] Will:  
 Which is still one of my all-time favorite VR experiences.
@@ -161,7 +161,7 @@ An amazing full-size Oogie Boogie. Oogie Boogie is the villain from Nightmare Be
 Oh,
 
 [00:03:42] Norm:  
-okay. And so he sent over some photos after the fact, and so we have on the site a gallery of his build progress, how he had built the interior wiring, the resourcing, the canvas.
+Okay. And so he sent over some photos after the fact, and so we have on the site a gallery of his build progress, how he had built the interior wiring, the resourcing, the canvas.
 
 [00:03:42] Adam:  
 He was inspired by my Totoro build.
@@ -194,7 +194,7 @@ And one makerspace you visited was actually a factory of sorts. It's a record fa
 Adam,
 
 [00:04:15] Adam:  
-yeah. Sorry,
+Yeah. Sorry,
 
 [00:04:15] Will:  
 I've seen this person perform live 10 or 12 times at this point. Yeah. Christmas Christmas shows. Yeah. At the Greek, a bunch.
@@ -212,7 +212,7 @@ that that the whole idea that there was nothing digital between me and the needl
 So I think with Jack, the way he explained it, he did it was he did in his very a very Jack White way. But the way he talked about how digital is zeros and ones, and as even as fine and as packed as you can get,
 
 [00:05:18] Adam:  
-yeah,
+Yeah,
 
 [00:05:18] Norm:  
 there is still going to be that gap.
@@ -224,10 +224,10 @@ Yeah, the DAC still does, or the ADC still does something. And he
 And he had you know the jury's out on how much that affects us. I totally you know everyone audio people have their own particular interpretation.
 
 [00:05:44] Norm:  
-but it was less about the listening,
+But it was less about the listening,
 
 [00:05:44] Adam:  
-yeah,
+Yeah,
 
 [00:05:44] Norm:  
 and it was more about the recording.
@@ -245,7 +245,7 @@ Oh, you [unclear: can walk / can’t do]. Nothing ever hits the ground.
 Nothing ever hits the ground.
 
 [00:06:11] Adam:  
-it has to go half the distance,
+It has to go half the distance,
 
 [00:06:12] Will:  
 Halfway, halfway, halfway.
@@ -293,13 +293,13 @@ Wow.
 And by the way,
 
 [00:07:16] Will:  
-wow,
+Wow,
 
 [00:07:16] Adam:  
 the brain candy song is the first song to be recorded on their stage that is also being produced in the plant.
 
 [00:07:29] Norm:  
-Oh. They have a Excuse me. they have what looks like a I guess they call like a photo booth for music.
+Oh. They have a Excuse me. They have what looks like a I guess they call like a photo booth for music.
 
 [00:07:35] Adam:  
 Yes, they have this old '40s photo booth that cut a record on acetate for three minutes.
@@ -449,7 +449,7 @@ And like you look at what like Deborah Landis did, Nadoolman Landis did at the L
 It was not LACMA. It was not LACMA. It was actually the Academy. Was next door to LACMA, but anyway,
 
 [00:12:41] Will:  
-okay. Anyway, but what they did with mannequins there was
+Okay. Anyway, but what they did with mannequins there was
 
 [00:12:44] Adam:  
 unbelievable. Every single one of those mannequins was custom built to the dimensions of the actor that wore the costume. The mannequin was holding up
@@ -482,7 +482,7 @@ Right. That okay. This is super, super, super cool.
 Was it just so they could track it?
 
 [00:14:11] Adam:  
-No, Okay. it was so that they could track how well it was doing. Here's the thing about Sputnik: is in order to send its radio signals, it used tube technology, right?
+No, Okay. It was so that they could track how well it was doing. Here's the thing about Sputnik: is in order to send its radio signals, it used tube technology, right?
 
 [00:14:11] Norm:  
 Oh, radio tubes. Yeah.
@@ -566,7 +566,7 @@ Yeah.
 Or that,
 
 [00:16:08] Norm:  
-right,
+Right,
 
 [00:16:08] Will:  
 or that it has lights in the faceplate that illuminate your face.
@@ -641,13 +641,13 @@ and it is a full complete hard suit that you can put on like NASA's hard suit in
 Yep,
 
 [00:17:18] Will:  
-really?
+Really?
 
 [00:17:18] Adam:  
 Uh huh. 3D printed races with phenolic balls and a 3D printed bearing race that holds those balls in orientation, and it
 
 [00:17:26] Will:  
-wow,
+Wow,
 
 [00:17:26] Adam:  
 it worked.
@@ -701,7 +701,7 @@ These are big pieces.
 Yeah. Yeah. So they put on a big Rostock or something. Yeah. And wow,
 
 [00:18:27] Norm:  
-that's something that's also funny because we have that video where you walked in the FBFX suit from Covenant, right?
+That's something that's also funny because we have that video where you walked in the FBFX suit from Covenant, right?
 
 [00:18:27] Adam:  
 Yeah.
@@ -722,7 +722,7 @@ Yeah.
 displays in the backpacks, and being able to go inside, we could see the source of those displays. Some of them are like their iPod Nanos, 
 
 [00:18:49] Adam:  
-right?
+Right?
 
 [00:18:50] Norm:  
 iPod Nanos,
@@ -749,7 +749,7 @@ and you can buy little kits that are like three-inch LCD or OLED screens. The
 little display on my captain's chair,
 
 [00:19:10] Will:  
-yeah,
+Yeah,
 
 [00:19:10] Adam:  
 that's a that was like $25.
@@ -758,7 +758,7 @@ that's a that was like $25.
 Yeah,
 
 [00:19:10] Adam:  
-yeah,
+Yeah,
 
 [00:19:16] Will:  
 bonkers.
@@ -779,7 +779,7 @@ Um,
 another video we also put up, and this one people have to watch is your build with. Speaking of brain candy, with Michael Stevens,
 
 [00:19:38] Adam:  
-that was so. I built a kendama with kendama, right?
+That was so. I built a kendama with kendama, right?
 
 [00:19:38] Norm:  
 Yes, yes. It’s
@@ -860,7 +860,7 @@ Right. Right.
 Yeah. Yeah. Where the interior of the ring is smooth. It’s, it’s
 
 [00:21:11] Adam:  
-yeah. So we're thinking of the tennis ball as a solid.
+Yeah. So we're thinking of the tennis ball as a solid.
 
 [00:21:13] Will:  
 You’re talking about a torus at this point.
@@ -896,7 +896,7 @@ You mean?
 And you core.
 
 [00:21:45] Will:  
-Wait. Wait. Wait. Wait. Wait. Hold on a sec. So you need a bigger core. why do both rings have the same volume because the diameter is much bigger.
+Wait. Wait. Wait. Wait. Wait. Hold on a sec. So you need a bigger core. Why do both rings have the same volume because the diameter is much bigger.
 
 [00:21:52] Adam:  
 The diameter is bigger. The diameter is bigger, but the thickness is much less, and if their height is the same, their volume is the same.
@@ -1166,7 +1166,7 @@ Wow. Wow.
 Anyway,
 
 [00:25:35] Norm:  
-yeah, the video that build video is full of anecdotes. I
+Yeah, the video that build video is full of anecdotes. I
 
 [00:25:38] Adam:  
 watched the whole thing. Look, I don't watch all the videos that we produce all in their entirety.
@@ -1307,13 +1307,13 @@ Wow, This was. I gave mine to my kid's school to fix. [unclear: that didn’t / 
 Yeah,
 
 [00:28:40] Norm:  
-yeah, a four by eight, which like you can put in a big four by eight sheet of ply right on top of the machine. They took one day for physical construction, one day for electronics.
+Yeah, a four by eight, which like you can put in a big four by eight sheet of ply right on top of the machine. They took one day for physical construction, one day for electronics.
 
 [00:28:40] Will:  
 Wow,
 
 [00:28:40] Norm:  
-yeah,
+Yeah,
 
 [00:28:49] Unknown speaker:  
 Not bad.

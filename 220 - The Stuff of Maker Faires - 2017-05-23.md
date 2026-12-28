@@ -32,7 +32,7 @@ I like hanging out in makerspaces, and helping organize them is is something tha
 So he's a connector. Maker Effect Foundation is effectively a very similar organization to what Nation of Makers hopes to be on a similar but larger scale.
 
 [00:00:42] Ian:  
-Yeah, we really started in Central Florida and seeing the opportunity to take the skills that we had and help the makerspaces to you know to grow and work together in a very sort of collaborative way. We did the we started producing the Maker Faire there, and that. Led to us being in that sort of connector role and knowing everyone and one thing led to another.
+Yeah, we really started in Central Florida and seeing the opportunity to take the skills that we had and help the makerspaces to you know to grow and work together in a very sort of collaborative way. We did the we started producing the Maker Faire there, and that led to us being in that sort of connector role and knowing everyone and one thing led to another.
 
 [00:01:06] Norm:  
 Organizationally, for Nation of Makers, since you're based in Florida and your network of makerspaces there, I'm sure has its own distinct culture. Is it that the board is kind of spread geographically around to bring what works in those parts geographically?
@@ -50,7 +50,7 @@ Absolutely,
 But I visited a space called Incite Focus in Detroit just last week. Again, every time you visit a makerspace, it's like a whole other philosophy about what's possible. Incite Focus is geared towards getting people in Detroit who need housing to put in sweat equity and build houses out of the makerspace. They're using a shopbot to basically groove studs to build inexpensive small houses. To code working with the city of Detroit,
 
 [00:02:13] Ian:  
-wow,
+Wow,
 
 [00:02:13] Adam:  
 who's giving them hundreds of acres in the middle of the city to develop sustainable housing that's being built by its residents?
@@ -125,7 +125,7 @@ Amazing.
 They put it in there because nobody in the office, full of these smart smart Cooking people with you know thousands and thousands of cooking books on hand, they don't know what it is. They post it, and then people figure it out. And it turns out you know three years later, you can buy it with Williams Sonoma. Yeah,
 
 [00:05:11] Ian:  
-there's a whole subreddit for taking pictures of things and saying what the hell is it?
+There's a whole subreddit for taking pictures of things and saying what the hell is it?
 
 [00:05:15] Will:  
 I didn't, I don't know about that one.
@@ -167,7 +167,7 @@ I am,
 and I just I think we should talk about Maker Faire because like
 
 [00:05:45] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:05:45] Will:  
 we haven't talked about this stuff and. We don't talk about this enough, and it's important.
@@ -239,7 +239,7 @@ Oh.
 Right. There's a podcast about that actually, Norm. You know,
 
 [00:07:44] Norm:  
-yeah, shipping. Yeah, for shipping. They have actually a great art book they had there of sketches because to get to that stage, it's dozens and dozens of different mechanical sketches.
+Yeah, shipping. Yeah, for shipping. They have actually a great art book they had there of sketches because to get to that stage, it's dozens and dozens of different mechanical sketches.
 
 [00:07:53] Adam:  
 And I was fascinated that the legs, which are literally made of wood, carved out of wood with metal in, infrastructure, endoskeleton. I was like, how are they making these neutrally balanced? And it's big weights on the other end, giant stacks of half-inch plates of steel with an eye bolt through it, painted black, just at the other end of the leg, and everything's balanced.
@@ -284,16 +284,16 @@ because I love it.
 of course you have
 
 [00:09:13] Adam:  
-right
+Right
 
 [00:09:14] Will:  
-yeah
+Yeah
 
 [00:09:14] Adam:  
 And my drawing is very similar to their construction I mean it's you know obviously there's like you're there's not a lot of ways to skin this cat but I showed Francois the guy one of the two guys who founded La Machine my sketch and he laughed because it’s like oh yeah no no this is exactly what we're doing all day long every day and it's like I can't wait to sink my teeth into more of their work
 
 [00:09:36] Will:  
-oh that's so cool so Norm I I well I'd say you guys I and you and Norm probably spent more time walking around. So like chasing four year olds talking to people and then not being able to walk around the crowd so much what was the kind of what was the best what got you the most excited and what like my favorite thing is walking around and kind of getting inspiration from other people and seeing the projects that they're doing and putting [unclear: out / out there] how they're putting that stuff together I'm curious what you guys liked.
+Oh that's so cool so Norm I I well I'd say you guys I and you and Norm probably spent more time walking around. So like chasing four year olds talking to people and then not being able to walk around the crowd so much what was the kind of what was the best what got you the most excited and what like my favorite thing is walking around and kind of getting inspiration from other people and seeing the projects that they're doing and putting [unclear: out / out there] how they're putting that stuff together I'm curious what you guys liked.
 
 [00:09:59] Ian:  
 I view Maker Faire now from two lenses. We're the entity that produces Maker Faire Orlando, so I'm looking at everything from the signage to potential content that we could invite to, you know, production value. How do they do it? The other side of me is still geeking out and you know thinking about how just you know how is it made and the joy of creation. One of the things I loved and it's very straightforward, but there's a group that takes pinball assemblies. I love pinball machines, and they take pinball assemblies and they basically put them on small mounted pieces and show you how a pop bumper works or how a flipper works, and they turn them into all these little interactive. And they must have I don't know 30 or 40 of them, and so it's a really interesting hands-on way to get kids excited about pinball. When most kids see a pinball machine today, and they're like, eh. But sort of showing them how they and they had a pop bumper that not only worked at full speed, but then the one next to it. Had the ball on a rod and was sort of animating how it worked in slow motion, and I've got some friends back in Orlando that run a local pinball and arcade show, and so I was sending them photos like, " We've got to build these. We've got to."
@@ -341,7 +341,7 @@ Did they fire? They fired them. They were.
 Was that? Yeah. Was that Greg Leyh doing those?
 
 [00:12:55] Ian:  
-I don't remember the name, but they're they were built for Burning Man, and what he explained is that normally Tesla coils are designed to be grounded, and this design is. Specifically made so he can roll in, set it up anywhere, and not have to have that deep driven earth ground.
+I don't remember the name, but they're they were built for Burning Man, and what he explained is that normally Tesla coils are designed to be grounded, and this design is specifically made so he can roll in, set it up anywhere, and not have to have that deep driven earth ground.
 
 [00:12:55] Unknown speaker:  
 Wow.
@@ -350,7 +350,7 @@ Wow.
 But they're they've got to be what
 
 [00:13:11] Will:  
-they were 30 feet high.
+They were 30 feet high.
 
 [00:13:12] Ian:  
 Yeah, they're massive.
@@ -365,7 +365,7 @@ There I'm really interested in mobile makerspaces right now. So we've you know w
 Norm. You and I talked to some folks years ago who run a bicycle company. They make carbon fiber bicycles out of Santa Cruz, and then a couple of months a year they ship mobile makerspaces in shipping containers. And they basically bring like it's just it's the bicycle equivalent of a hardware the hardware burrito for a RepRap, but they ship enough of those that they can make hundreds of bikes and they bring a flat table and all the epoxy and the bike hardware they need and then they take bamboo and I think baobab bark that they wrap in a that they use in place of so they normally make carbon fiber bikes and they use the tree bark with the epoxy to make the bamboo bikes and they're these incredibly high end bikes and they're you know they're perfectly true and all like it was really fascinating and they did it all out of like two shipping containers or something like that and spend two months building but teaching people how to build bikes and then leave the hardware behind when they're done
 
 [00:14:47] Ian:  
-yeah I think when you can leave a skill and you know that I think that's a lot of what happens in the maker community is we're giving people these little intro experiences that let them you know whether it's learn to solder or you know teaching how to make a t shirt or whatnot you know you just kind of get them started you give them enough you teach them that they can. And then they go from there.
+Yeah I think when you can leave a skill and you know that I think that's a lot of what happens in the maker community is we're giving people these little intro experiences that let them you know whether it's learn to solder or you know teaching how to make a t shirt or whatnot you know you just kind of get them started you give them enough you teach them that they can. And then they go from there.
 
 [00:15:07] Norm:  
 Yeah, some of the more spectacular things. They're in the big expo hall. There's a guy Eric Harrell who replicates engines.
@@ -518,7 +518,7 @@ Does Make have demographic information about who travels in? Because the first c
 Well, certainly is now. With the number of people arriving,
 
 [00:19:15] Norm:  
-yeah.
+Yeah.
 
 [00:19:15] Adam:  
 But it was curious to me on those on that regard to compare Maker Faires to Comic Cons. We were thinking along same lines, I guess, because San Diego Comic Con, where we've been going for 10 years now, is amazing. But when we went to New York Comic Con last year for the very first time, I was astonished at the level of diversity of the New York Comic Con. Put every other con I've ever been to shame, and I real and talking to one of the organizers, they're like, because most of the New York Comic Con is coming from the five boroughs. It's coming from one of the most diverse cities in the world, right? So this is they have the large number of locals to draw from, and that's great that New York pulls that, but it's quite a unique. Neat place and yeah, I'm I was looking around the crowd and thinking about how far and wide this group had come from.
@@ -587,7 +587,7 @@ when you're chatting with someone
 even when you're talking to the you know
 
 [00:23:11] Unknown speaker:  
-yeah yeah
+Yeah yeah
 
 [00:23:11] Adam:  
 people
@@ -599,7 +599,7 @@ and sometimes I want to buy the thing but no they're not selling it they just ma
 I also want to give a shout out to Dale Dougherty and Sherry Huss
 
 [00:23:18] Ian:  
-yeah absolutely
+Yeah absolutely
 
 [00:23:18] Adam:  
 And the whole crew that puts on the Bay Area Maker Faire. I've known Sherry now for a decade or more than a decade and her level of calm given what I know is going through her brain
@@ -650,7 +650,7 @@ Yes.
 Or think about
 
 [00:26:27] Adam:  
-right, and a super critical one.
+Right, and a super critical one.
 
 [00:26:29] Will:  
 Yeah. Well, cool.
@@ -695,10 +695,10 @@ I was going to say I tweeted last night some pictures of like my adventure at Ma
 Hundreds, yeah,
 
 [00:27:12] Will:  
-yeah, like everywhere. There's even one in Oakland in the fall, so like you can right,
+Yeah, like everywhere. There's even one in Oakland in the fall, so like you can right,
 
 [00:27:33] Ian:  
-yeah, and they're not small.
+Yeah, and they're not small.
 
 [00:27:33] Will:  
 No,
@@ -719,7 +719,7 @@ Exactly.
 It's like we went to the one in Portland years ago, and we're blown away by what they had at the Science Museum out in Portland. So yeah, everybody should go. Go
 
 [00:27:53] Adam:  
-absolutely.
+Absolutely.
 
 [00:27:53] Will:  
 Find them. Take your kids.

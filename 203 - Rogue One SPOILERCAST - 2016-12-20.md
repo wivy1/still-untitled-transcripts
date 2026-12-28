@@ -26,13 +26,13 @@ We're back in the morning. We're very close to the holidays.
 It's freezing cold in here. By California standards,
 
 [00:00:58] Norm:  
-this is actually it may be our final new episode of this year.
+This is actually it may be our final new episode of this year.
 
 [00:01:01] Adam:  
 Of this year, yes. Well.
 
 [00:01:03] Will:  
-you guys aren't going to come out on Boxing Day and bang one out next week.
+You guys aren't going to come out on Boxing Day and bang one out next week.
 
 [00:01:05] Adam:  
 I'll be in Portland.
@@ -140,7 +140,7 @@ The Expanse is. I'm so glad to hear that. I didn't know that. That's awesome.
 It's
 
 [00:03:41] Will:  
-it's. I can't find. Does it stream anywhere?
+It's. I can't find. Does it stream anywhere?
 
 [00:03:45] Norm:  
 Syfy has some episodes online. Like they did the first episode online.
@@ -167,7 +167,7 @@ it's on there.
 Anyway,
 
 [00:04:04] Adam:  
-it's yeah. I'm glad they said that season two is going to be even better,
+It's yeah. I'm glad they said that season two is going to be even better,
 
 [00:04:08] Norm:  
 and we can also reveal that you got to be on set because you hosted the special.
@@ -218,13 +218,13 @@ Can't say anything more than that.
 How are they just hewing to the books? Because that's a pretty deep series of books at this point. Or do you know
 
 [00:05:28] Adam:  
-it is? Yeah, they're moving around some of the dramatic elements for television. So some characters are showing up earlier than you'd expect, etc. But for the most part, their goal is to maintain rigidly with real science and holding to the books. And I was there with my you know with the production team, and their goal is to satisfy you as the reader and the watcher.
+It is? Yeah, they're moving around some of the dramatic elements for television. So some characters are showing up earlier than you'd expect, etc. But for the most part, their goal is to maintain rigidly with real science and holding to the books. And I was there with my you know with the production team, and their goal is to satisfy you as the reader and the watcher.
 
 [00:05:55] Will:  
 So, speaking of real science in outer space,
 
 [00:05:57] Norm:  
-oh god, there’s more before we get to the segue. [unclear: Uh, there’s / …].
+Oh god, there’s more before we get to the segue. [unclear: Uh, there’s / …].
 
 [00:06:00] Will:  
 [unclear: That was such a part / That was such a].
@@ -299,7 +299,7 @@ Yeah, they look like movie stars.
 I'm always fascinated when a screenwriter, right, paints themselves into a writing corner where, oh, in order for me to really, really connect with this character at this moment, she needs to show me the audience that she is truly brilliant at what she does. And then you hire an actress, and you hope, boy, I hope she can sell this. And Emma Stone,
 
 [00:07:30] Will:  
-she’s a safe bet at this point.
+She’s a safe bet at this point.
 
 [00:07:31] Adam:  
 with her eyes the size of billiard balls. She is really incredible, and also Ryan Gosling. I found myself. I keep on meaning to look this up. He's a piano player, and she's an actress. He's a jazz pianist, and she's an actress. John Legend has a large cameo in the film, and he's wonderful.
@@ -344,13 +344,13 @@ No, no, no. So I will say I did have one bone to pick with the film, which is in
 You think that was the theater you were in? Maybe
 
 [00:09:05] Adam:  
-it could have been the theater I was in.
+It could have been the theater I was in.
 
 [00:09:06] Norm:  
 And the rule for musicals when they were brought to screen is usually it's all ADR after the fact. I think Les Mis is one of those very few,
 
 [00:09:12] Adam:  
-right? Unlike Les Mis, which they did all live on camera, this was absolutely post produced, and some of the lip syncing was not so perfect. Right, but honestly, the emotion.
+Right? Unlike Les Mis, which they did all live on camera, this was absolutely post produced, and some of the lip syncing was not so perfect. Right, but honestly, the emotion.
 
 [00:09:24] Norm:  
 But you're talking about the directorial decision of whether the you're breaking the song out of the reality of where the characters exist.
@@ -455,7 +455,7 @@ Holy hell!
 Yeah, man. So
 
 [00:11:19] Will:  
-okay,
+Okay,
 
 [00:11:19] Adam:  
 actually,
@@ -542,7 +542,7 @@ because it's usually very doesn't give you a lot to go on. But as on sites like 
 There's usually teaser one, then trailer one, theatrical trailer two, under two minutes and 30 seconds.
 
 [00:13:28] Will:  
-and then some TV trailers and stuff like that too
+And then some TV trailers and stuff like that too
 
 [00:13:29] Norm:  
 TV stuff and international stuff.
@@ -551,7 +551,7 @@ TV stuff and international stuff.
 Internationals where a lot of the
 
 [00:13:32] Norm:  
-exactly
+Exactly
 
 [00:13:33] Unknown speaker:  
 interesting
@@ -617,7 +617,7 @@ It was in Dark Forces. It was the video game. Was the main representation of thi
 And this was an idea that John Knoll, creative director at ILM and special effects director of many films, including Oscar winner for Pirates of the Caribbean, Dead Man's Chest,
 
 [00:14:36] Will:  
-and the Minority Report hands. right?
+and the Minority Report hands. Right?
 
 [00:14:38] Adam:  
 Minority Report hands. Yeah, John Knoll, good friend of mine, friend of tested.
@@ -644,7 +644,7 @@ It's so first and foremost, I really enjoyed it.
 Yeah,
 
 [00:15:37] Will:  
-it's my favorite Star Wars movie that's come out since 1983.
+It's my favorite Star Wars movie that's come out since 1983.
 
 [00:15:40] Adam:  
 It's really, really great. I enjoyed the spit out of it. I enjoyed how much it subverted some of my expectations. I enjoyed how much.
@@ -653,7 +653,7 @@ It's really, really great. I enjoyed the spit out of it. I enjoyed how much it s
 So that's an interesting point about expectations because this is the first film in the first Star Wars film that's not a Star Wars film,
 
 [00:15:57] Adam:  
-right? That has none of the characters you've ever met.
+Right? That has none of the characters you've ever met.
 
 [00:15:59] Will:  
 It doesn't have a crawl.
@@ -668,7 +668,7 @@ That's right. It's a Star Wars story and it's set in that universe, but it is no
 Well, so I'm going to make an admission here, and even though I said I try not to watch the trailers, and I didn't watch any Rogue One trailers for the last eight month and a half, I did give in, and I on Wednesday it said, " What are the reviewers saying about Rogue One?" And I just wanted to see those one paragraph encapsulations,
 
 [00:16:27] Norm:  
-yeah, like the Rotten Tomatoes,
+Yeah, like the Rotten Tomatoes,
 
 [00:16:28] Adam:  
 and they were so different, each one that I was like, " Oh, I'm fascinated to see this," because clearly, what I’m seeing, when often when I see reviewers widely disagreeing with each other about how they felt about a movie, I feel like what that tells me is that a lot of people are going in with very specific expectations. It's less about the quality of the movie than the quality of the expectations of the review,
@@ -704,7 +704,7 @@ you were in a you in a world you were in a world
 So other departures it was the first Star Wars that doesn't have a John Williams score
 
 [00:18:21] Adam:  
-yes Michael Giacchino
+Yes Michael Giacchino
 
 [00:18:23] Will:  
 oh my god it's so good
@@ -713,7 +713,7 @@ oh my god it's so good
 Michael Giacchino so I will admit to you that Michael Michael revealed to me a couple of movements before the film came out and the score is beautiful and has all these wonderful little tips of the hat to Williams scores
 
 [00:18:40] Will:  
-yeah well and like they drop he and he manages to use the Williams references without feeling like he's hitting a soundboard he's like okay Darth Vader's on screen play the Imperial March He does it once.
+Yeah well and like they drop he and he manages to use the Williams references without feeling like he's hitting a soundboard he's like okay Darth Vader's on screen play the Imperial March He does it once.
 
 [00:18:51] Adam:  
 Yep,
@@ -794,7 +794,7 @@ Okay, I mean, yeah.
 Holy shit!
 
 [00:19:44] Adam:  
-Holy shit! Grand Moff Tarkin was. Terrible.
+Holy shit! Grand Moff Tarkin was terrible.
 
 [00:19:46] Will:  
 Terrible. So,
@@ -815,7 +815,7 @@ Understood. Yeah,
 like Vader and Tarkin. And it wasn't bad.
 
 [00:20:10] Adam:  
-this film did this very bold thing that hasn't been revealed in the press up till very recently, which is they brought Peter Cushing back from the dead and make him a actually major character in this movie.
+This film did this very bold thing that hasn't been revealed in the press up till very recently, which is they brought Peter Cushing back from the dead and make him a actually major character in this movie.
 
 [00:20:19] Norm:  
 major character,
@@ -854,7 +854,7 @@ I watched 3D,
 so I watched 2D,
 
 [00:21:08] Adam:  
-yeah.
+Yeah.
 
 [00:21:08] Will:  
 And I didn't think there were places that it definitely leapt out at me,
@@ -899,7 +899,7 @@ I totally agree with you on that.
 Even if the effect is kind of janky,
 
 [00:22:00] Adam:  
-you're absolutely right.
+You're absolutely right.
 
 [00:22:01] Norm:  
 [unclear: You’re absolutely right / And I bet / …]. It’s better than if they recast it, and it's better than if they had just done ma… heavy makeup, which may have looked more practical, but it comes across as okay. It's Tarkin.
@@ -947,7 +947,7 @@ Really?
 I love….
 
 [00:23:08] Will:  
-but I had just watched the movie the night before.
+But I had just watched the movie the night before.
 
 [00:23:10] Norm:  
 Leia, I mean, because she's only there at the very end. I thought it was much better.
@@ -1154,7 +1154,7 @@ and not just
 [unclear: a dry sassy robot, but / But a dry, sassy robot, but].
 
 [00:27:56] Adam:  
-and not only was the writing great, like that character was funny just on paper, and then Alan Tudyk got a hold of it and shook a whole bunch of extra crap out of it.
+And not only was the writing great, like that character was funny just on paper, and then Alan Tudyk got a hold of it and shook a whole bunch of extra crap out of it.
 
 [00:28:07] Will:  
 Oh yeah,
@@ -1193,7 +1193,7 @@ Oh yeah, he's the first one.
 When you first realized
 
 [00:28:37] Adam:  
-that was really intense. Well, too, by the way,
+That was really intense. Well, too, by the way,
 
 [00:28:39] Norm:  
 whoa.
@@ -1223,10 +1223,10 @@ look, I've been to a few movies. Adam, I know how this works.
 But also, it's a Disney film, so I think, yeah, I expected people to die. But even though my brain knew it was gonna happen, I still wanted okay, maybe, maybe it can happen. Maybe one will survive. Well, and it one by one to the very end when they're watching the explosion, I'm like, oh, it's really gonna happen. Yeah,
 
 [00:29:14] Will:  
-they don't have to make sequels.
+They don't have to make sequels.
 
 [00:29:15] Adam:  
-they kill everybody off.
+They kill everybody off.
 
 [00:29:16] Will:  
 They don't have to make a sequel for this because it's already you know it's already done. They're gonna re-release the original trilogy as they were originally intended to be seen and like it was it's amazing to watch a $100 million-plus movie, $150 million movie, whatever it is that there's no cliffhanger that there's no to be continued.
@@ -1289,7 +1289,7 @@ She was also Mon Mothma in episode three, deleted scene.
 Oh shit
 
 [00:31:01] Norm:  
-yeah. So and she had aged appropriately since they shot episode three.
+Yeah. So and she had aged appropriately since they shot episode three.
 
 [00:31:04] Will:  
 As had Jimmy Smits.
@@ -1316,7 +1316,7 @@ Saw Gerrera is such a good character, though.
 Yes, but not really. Like,
 
 [00:31:53] Unknown speaker:  
-yeah.
+Yeah.
 
 [00:31:55] Norm:  
 But regardless of that, I think one of the reasons people walk out of this movie feeling so strongly about it is because it ended on such a great note with the Vader fight. And
@@ -1361,7 +1361,7 @@ I remember watching that in theaters and people going crazy when Yoda cheered wh
 ping pong Yoda,
 
 [00:32:42] Unknown speaker:  
-right?
+Right?
 
 [00:32:42] Norm:  
 And it was, but in retrospect, yeah, they didn't need Yoda to go crazy, and they did it because they had CG. Here, it's measured, and I think. They had that in the rearview mirror.
@@ -1394,7 +1394,7 @@ It was Mustafar.
 Is like the fact that he goes back to where he was born,
 
 [00:33:21] Adam:  
-right?
+Right?
 
 [00:33:21] Norm:  
 Yeah.
@@ -1544,7 +1544,7 @@ You get it to the end, just when their relationship.
 Well, that's it, and it's another place that they use to highlight the uncertainty of the time. Is Darth Vader a real thing? The people don't kind of know yet,
 
 [00:36:34] Unknown speaker:  
-right, right, right.
+Right, right, right.
 
 [00:36:34] Will:  
 Is the Force still a real thing, or is it just some religion that people focus? Because it's been 20 years, and we know how quickly you can forget things in 20 years.
@@ -1646,7 +1646,7 @@ They it was really it was neat the street ambushes and all that stuff worked rea
 Fallen giant mountain giant statues that were the landscape
 
 [00:38:30] Adam:  
-that was really cool.
+That was really cool.
 
 [00:38:30] Will:  
 Well, and it also had the tense because of the score. I think a lot of it had the kind of the tense feeling that I would expect an occupied city to have.
@@ -1694,13 +1694,13 @@ The way they paced it, where Jyn ErsO, she's not a devoted rebellion fighter, ri
 in the same way Han Solo was in the beginning, yeah. The first movie.
 
 [00:40:10] Norm:  
-her mission and Luke, her mission is not clear to her, and so their environment reflects that, where she's kind of like wandering through the Jedha and like, what am I doing here? And then like in the murky, the rainy Eadu, and then it becomes this bright, lush war zone. So you have the classic three things going on in the finale with the sky battle a war, and then the infiltration, just like in Jedi,
+Her mission and Luke, her mission is not clear to her, and so their environment reflects that, where she's kind of like wandering through the Jedha and like, what am I doing here? And then like in the murky, the rainy Eadu, and then it becomes this bright, lush war zone. So you have the classic three things going on in the finale with the sky battle a war, and then the infiltration, just like in Jedi,
 
 [00:40:41] Will:  
-yeah,
+Yeah,
 
 [00:40:41] Adam:  
-yeah,
+Yeah,
 
 [00:40:42] Unknown speaker:  
 that, that thing, but it was executed better than anything else we’ve seen
@@ -1733,7 +1733,7 @@ Mm-hmm.
 and that was when I was like oh right the balance of action in this has been really really good like it doesn't have that Marvel thing where you're like you know there's going to be a big scene in the open and then there's going to be a fight that they lose and then there's going to be them talking about how to win and then they're going to win. This felt much more organic and much more real and the moment in the theater for me when K two S O like people sighed in the theater like oh okay somebody's dead we're cool now right
 
 [00:41:28] Norm:  
-yeah
+Yeah
 
 [00:41:28] Will:  
 and then it just went worse and worse as it progressed.
@@ -1748,7 +1748,7 @@ Well we haven't seen
 And Cassian when he hears K two S O die you feel it too he is K two S O is his Chewie
 
 [00:41:53] Adam:  
-yeah.
+Yeah.
 
 [00:41:54] Norm:  
 Right, and you get that in one film.
@@ -1763,7 +1763,7 @@ a character introduced less than 90 minutes ago.
 Cassian, the other the Cassian, the intro to Cassian when he's meeting that informant,
 
 [00:42:04] Norm:  
-right?
+Right?
 
 [00:42:04] Will:  
 And he's like, they have to run. The stormtroopers are coming. He's like, well, I got to kill this guy because I got no choice. He's gonna rat me out.
@@ -1775,7 +1775,7 @@ Yes.
 Like, the pause,
 
 [00:42:12] Adam:  
-yes, very intense.
+Yes, very intense.
 
 [00:42:13] Will:  
 Like, yeah, right. That was more morally ambiguous than anything Han Solo's ever done.
@@ -1793,7 +1793,7 @@ Yeah, no, it's totally true.
 But it's in the facial expression,
 
 [00:42:24] Will:  
-right?
+Right?
 
 [00:42:24] Norm:  
 When he says, " You know, they are spies, saboteurs, and assassins," and that's
@@ -1814,10 +1814,10 @@ and and then the speech that he gives when they're when the rebellion looks like
 Right, right, right,
 
 [00:42:51] Will:  
-yeah, and like
+Yeah, and like
 
 [00:42:52] Adam:  
-totally true,
+Totally true,
 
 [00:42:52] Will:  
 like that that to me totally recovered the Jyn Erso scene at the council. In a way that I kind of wasn't expecting quite so quick. It's like, oh man, that's a yeah. Okay,
@@ -1856,7 +1856,7 @@ Yeah.
 As this is just that will make this movie feel heavily laden, and this one felt very light on its feet.
 
 [00:43:56] Norm:  
-And one last thing I want to end with is, as I was watching this film, I would. Think back to episode four, and this is why you should watch episode four. And you think back at Luke's trench run, and in Luke's trench run, he's doing it for himself; it's his hero's journey. But having this film exist now, Rogue One, his trench run
+And one last thing I want to end with is, as I was watching this film, I would think back to episode four, and this is why you should watch episode four. And you think back at Luke's trench run, and in Luke's trench run, he's doing it for himself; it's his hero's journey. But having this film exist now, Rogue One, his trench run
 
 [00:44:15] Adam:  
 It puts it in context,
@@ -1868,7 +1868,7 @@ it puts it in context. It makes it so much more meaningful.
 Yeah, it really does. Yeah,
 
 [00:44:21] Will:  
-yeah, awesome. I somebody, somebody said, I don't know why you need to have a whole movie to see to find out where the hole on the spaceship is. It's at the end of the trench. You just find the trench and fly to the end. I was like, well, yeah, maybe, but if you dig a three foot hole in the middle of the median on I-40, and you're like, well, go find it. It's there somewhere. Well, also, we're going to be shooting at you the whole time.
+Yeah, awesome. I somebody, somebody said, I don't know why you need to have a whole movie to see to find out where the hole on the spaceship is. It's at the end of the trench. You just find the trench and fly to the end. I was like, well, yeah, maybe, but if you dig a three foot hole in the middle of the median on I-40, and you're like, well, go find it. It's there somewhere. Well, also, we're going to be shooting at you the whole time.
 
 [00:44:42] Adam:  
 It answers the question and asked in Thumb Wars, which was fortunately they included a button that blows the whole thing up. Why would they do that? I don't know. Beats me. I would have left that part out.
@@ -1877,7 +1877,7 @@ It answers the question and asked in Thumb Wars, which was fortunately they incl
 Yeah,
 
 [00:44:52] Norm:  
-it was an inside job all along.
+It was an inside job all along.
 
 [00:44:54] Will:  
 I. I yeah I I was
@@ -1895,22 +1895,22 @@ I love this new Star Wars universe and I don't just mean the standalone films bu
 and it doesn't feel gratuitous
 
 [00:45:27] Adam:  
-no no no
+No no no
 
 [00:45:28] Will:  
-cool
+Cool
 
 [00:45:29] Adam:  
 I think that's as good a place to leave it as any.
 
 [00:45:29] Will:  
-we're not going to do any better than that we'll see you guys after the new year.
+We're not going to do any better than that we'll see you guys after the new year.
 
 [00:45:32] Adam:  
 Merry Christmas Happy Hanukkah Happy New Year Happy Festivus
 
 [00:45:35] Will:  
-it's the it's for the rest of us.
+It's the it's for the rest of us.
 
 [00:45:37] Adam:  
 the airing of grievances and the feats of strength
@@ -1925,10 +1925,10 @@ That comes next week, yeah
 I think so
 
 [00:45:42] Will:  
-it's just an hour and a half of Norm
+It's just an hour and a half of Norm
 
 [00:45:44] Adam:  
-absolutely
+Absolutely
 
 [00:45:44] Will:  
 flexing um okay Norm anything what should people look for What are you doing?

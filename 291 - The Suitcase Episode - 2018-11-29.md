@@ -53,7 +53,7 @@ There were like a million tweets and Reddit posts leading up to Thanksgiving, wh
 Well, so yeah, I had a really good interaction with one of the people who's working my Safeway because like
 
 [00:01:51] Adam:  
-yeah, you always need something.
+Yeah, you always need something.
 
 [00:01:52] Will:  
 Having the grocery store open on Safeway on Thanksgiving saved Thanksgiving multiple times for us. And I was like, " Hey, I'm I'm sorry you have to work here today, but thank you so much for being here." I was like, " Hey, man, don't." Don't you don't have to apologize to me because I am getting paid for like three days' worth of work for being here.
@@ -110,7 +110,7 @@ Well did you listen to the daily episode or the read the New York Times story? B
 Oh right,
 
 [00:03:14] Norm:  
-right, because Amazon.
+Right, because Amazon.
 
 [00:03:33] Adam:  
 Everyone expects everything to show up in two days for free.
@@ -137,7 +137,7 @@ the fishbone doors,
 Wow.
 
 [00:03:51] Will:  
-and there's metal detectors. Like they scan your stuff. You have to check your phone. I think it looked like there was like lock boxes for personal possessions. And then once you get in, it's just all of the stuff that's for sale at Amazon and all the places that. FedEx does fulfillment,
+and there's metal detectors. Like they scan your stuff. You have to check your phone. I think it looked like there was like lock boxes for personal possessions. And then once you get in, it's just all of the stuff that's for sale at Amazon and all the places that FedEx does fulfillment,
 
 [00:04:05] Norm:  
 but like Verizon, Nike they don't have the infrastructure, or they're not going to pay for what Amazon has built up and wholly owned. So they pay logistics companies. They're now $1 billion companies that own nondescript warehouses in places like Tennessee, and that's why when you get FedEx from your phones, they come from Kentucky and
@@ -167,7 +167,7 @@ I, you know, that's one of those things that when you talk to the robot people, 
 Well, that's one where drones are radically changing everything. Because as you know, if you have an apple orchard, you don't know what your harvest is until you harvest it,
 
 [00:04:56] Will:  
-right?
+Right?
 
 [00:04:56] Adam:  
 But with drones and imaging technology now, you can do a flyby and get a complete picture of what your crop is, with any crop you want.
@@ -560,13 +560,13 @@ Because I went with Alan Eustace.
 Oh, awesome! Yeah. Who did the jump, the world record breaking? So we watched this via streaming, and I think NASA does a fantastic job with their mixing of produce or their video production of Communicating what's going on in this event because a lot of the awareness for this and they had over 0.5 million people watching is in those like few days right like most of people don't know didn't know what insight was or maybe they followed it a couple months ago but like now they're getting reinvigorated and they did a fantastic job with the commentary with building up the anticipation and I was really curious what it was like did they have that commentary in the same room you were in
 
 [00:14:11] Adam:  
-yes so so we were getting that same feed and then above the control room they had the you can see here they had the list of things that it was doing and a timeline moving past them that was intensely accurate
+Yes so so we were getting that same feed and then above the control room they had the you can see here they had the list of things that it was doing and a timeline moving past them that was intensely accurate
 
 [00:15:01] Will:  
-oh it's like all the graphics they were cutting between
+Oh it's like all the graphics they were cutting between
 
 [00:15:01] Adam:  
-Mm-hmm. and then they had a CG model of the insight lander as it was hitting the atmosphere as it was entering it wasn't perfectly timed to the launch as you could imagine that's difficult to nail but it still was super instructive
+Mm-hmm. And then they had a CG model of the insight lander as it was hitting the atmosphere as it was entering it wasn't perfectly timed to the launch as you could imagine that's difficult to nail but it still was super instructive
 
 [00:15:16] Will:  
 the JPL mission control looks so much cooler than the ones in Houston dude like they had the purple lights it looks like a movie set LA movie magic
@@ -584,7 +584,7 @@ Love to.
 It was really really neat. I was also honestly, I just love to point out a lot of women in Mission Control at JPL. That was delightful to see. The folks there. I know a few people at JPL. Obviously Bobak is a friend of the a friend of Tested. Adam Steltzner, Kevin Hand, and they just, they all. So, again, I love saying this like every scientist I know loves their jobs and the folks that I know at JPL man they love their jobs so hard it's just great and we got to see them walking around talking to people at the launch at the landing sorry
 
 [00:16:03] Will:  
-it has to be a little like I mean there's a I have to imagine there's a lot of tension that is then followed up by a like a minor celebration which is then followed up by okay time to get to work kind of
+It has to be a little like I mean there's a I have to imagine there's a lot of tension that is then followed up by a like a minor celebration which is then followed up by okay time to get to work kind of
 
 [00:16:15] Adam:  
 I think you're exactly right and then I mean as a gentleman engineer I guess I woke up that morning stressed stressed on behalf of all the engineers because as one of them said. 10,000 separate things have to go right for this to work, and only one of them has to go wrong.
@@ -761,7 +761,7 @@ He is not American.
 Not American. He's got this,
 
 [00:22:18] Adam:  
-yeah,
+Yeah,
 
 [00:22:20] Norm:  
 much like Andrew Lincoln on Walking Dead.
@@ -785,7 +785,7 @@ in a non-spoiler perspective. The setup is that they are Russian deep. Deep cove
 Right, yep.
 
 [00:22:31] Will:  
-they have an FBI agent who is like their
+They have an FBI agent who is like their
 
 [00:22:47] Adam:  
 best friend and next door neighbor,
@@ -1097,7 +1097,7 @@ I also think it's worth pointing out how great the Russians are in that show. Th
 It's the whole thing is it's. It's just a real. I would say it's a pleasure to watch, but it's really hard for me to watch. Usually,
 
 [00:33:39] Adam:  
-totally true.
+Totally true.
 
 [00:33:39] Will:  
 Yeah, like it's a really it's an it's. I mean, it reminds me a lot of Mad Men, and in the attention that's given to the period and all that stuff, but it is intensely difficult to watch. I think the most we ever watched was like two episodes in a night, and I we often would do like hey let's watch oh
@@ -1199,7 +1199,7 @@ It's an anthology, so it's a six short stories packaged in two hours on
 just two hours total. Yeah,
 
 [00:36:45] Norm:  
-yeah, yeah. So
+Yeah, yeah. So
 
 [00:36:45] Adam:  
 it's a movie.
@@ -1226,7 +1226,7 @@ and I remember running to my parents because all the ads would say this, and we 
 There's a there's a beautiful thing that kids at that at like that are like five or six do that is just like they'll take a thing that they hear and they'll repeat it and they'll say it's it's a limited time only, Dad. We've got to go right now. Yeah, it's yeah
 
 [00:37:28] Adam:  
-exactly.
+Exactly.
 
 [00:37:28] Will:  
 Advertising works on small children. It turns out
@@ -1304,7 +1304,7 @@ liked Punchy Norm.
 That's awesome. If you did not want,
 
 [00:39:54] Will:  
-yeah.
+Yeah.
 
 [00:39:54] Norm:  
 If you did not know, want.
@@ -1316,7 +1316,7 @@ I'm still pissed I never got an AT-AT, a Kenner AT-AT when I was a kid. I could 
 the thing I really? I mean, my parents weren't very wealthy growing up, so I remember the very first time I got something that I wanted. Like I remember,
 
 [00:40:13] Will:  
-yeah, the first the that I I got a Millennium Falcon when I was five, and it was a life changing toy for me.
+Yeah, the first the that I I got a Millennium Falcon when I was five, and it was a life changing toy for me.
 
 [00:40:17] Adam:  
 It was a Fisher Price airport for me. That was the yeah, that was the first time
@@ -1355,7 +1355,7 @@ Norm never forgets.
 No,
 
 [00:40:49] Norm:  
-yeah, this Saturday, our friends at Prop Store actually came by the office this week. To show us some of these props,
+Yeah, this Saturday, our friends at Prop Store actually came by the office this week. To show us some of these props,
 
 [00:40:56] Adam:  
 holy hell! What they brought to us
@@ -1508,7 +1508,7 @@ Heroes. Heroes. Yeah. And then there's stuff from Lost here. Oh my god! I mean, 
 And outside of museum exhibits, which have great catalogs of their own you're not going to find a lot of institutions that are set up to keep these, right? Mopop or Museum Pop Culture in Seattle, Museum of Moving Image in New York, maybe the Academy Museum when that opens up. But those are very expensive,
 
 [00:44:19] Adam:  
-yeah,
+Yeah,
 
 [00:44:19] Norm:  
 to run. And so this is one of the few chances to actually see these out in the open, and have it

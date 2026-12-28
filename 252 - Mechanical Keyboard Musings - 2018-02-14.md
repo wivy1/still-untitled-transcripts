@@ -71,7 +71,7 @@ Really?
 Yeah. One Virgin America's frequent flyer program is no more,
 
 [00:01:40] Adam:  
-yeah,
+Yeah,
 
 [00:01:40] Will:  
 and because of some confusion with me when they did the automatic transfer, it didn't work, and I had to call Alaska and get them to like reinstate my status and all that stuff. And like, I haven't talked to people. I haven't had to talk to customer service on the phone lately because I usually do the chat if that's an option. And I had a lovely conversation with the person who was on the other end of the line. Mm-hmm. Like I didn't have to. She didn't treat me like I was a two year old, which is the thing that makes me crazy when I deal with customer service because their scripts are bad.
@@ -215,7 +215,7 @@ I the other customer service thing I had the other day was my Microsoft keyboard
 But here's a question. Now I'm going to
 
 [00:06:38] Will:  
-yeah, don't look yeah
+Yeah, don't look yeah
 
 [00:06:39] Adam:  
 tangential. I'm looking. Sorry everyone, that's my compressor.
@@ -254,7 +254,7 @@ Butterfly switches.
 I haven't had that happen yet, but yeah,
 
 [00:07:13] Will:  
-yeah.
+Yeah.
 
 [00:07:13] Adam:  
 And then it's like almost a complete. It's like it's the you know the joke about like changing the oil in a Jaguar requires you to remove the engine. Mac is now Apple is now doing this. So I want a mechanical Bluetooth keyboard I want a mechanical keyboard for
@@ -266,7 +266,7 @@ your laptop,
 For my laptop,
 
 [00:07:32] Norm:  
-yeah,
+Yeah,
 
 [00:07:32] Adam:  
 and I'm having trouble with signal to noise ratio online for what is going to be the thing that satisfies.
@@ -311,7 +311,7 @@ So for me, of course, it's USB C,
 and so you need an adapter, right, or a hub, and that makes a laptop not really a laptop,
 
 [00:08:00] Will:  
-right?
+Right?
 
 [00:08:00] Norm:  
 So you want a Bluetooth one, and you want one that works with Mac, I know. where it has a Mac icon and it's not a Windows icon.
@@ -329,7 +329,7 @@ God, I would love to have. That might be my next project. Just take all my keyca
 Or you know, my Trotec laser will etch,
 
 [00:08:30] Norm:  
-yeah, absolutely.
+Yeah, absolutely.
 
 [00:08:30] Adam:  
 You could set it up and etch on there.
@@ -338,7 +338,7 @@ You could set it up and etch on there.
 I like the idea of like a completely like a Tom Sachs you know box or
 
 [00:08:32] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:08:32] Will:  
 just like hand drawn badly.
@@ -374,7 +374,7 @@ He gave me one,
 and it's 3D printed, and now he's upgrading it with laser cut parts, so the panels are all laser cut acrylic, It’s super nice. But to go back to your keyboard problem,
 
 [00:09:25] Adam:  
-yeah,
+Yeah,
 
 [00:09:26] Norm:  
 one other fundamental question I have is: Do you want to, do you use the function keys in a numpad?
@@ -419,7 +419,7 @@ If you if yeah if you go
 if it doesn't have the final right hand data entry
 
 [00:09:51] Will:  
-Right. It doesn’t have the numpad. it doesn't have the surrounding keys around that, but it has home end insert and just scroll lock
+Right. It doesn’t have the numpad. It doesn't have the surrounding keys around that, but it has home end insert and just scroll lock
 
 [00:09:58] Adam:  
 and all that stuff. Command, escape, backspace, and
@@ -428,7 +428,7 @@ and all that stuff. Command, escape, backspace, and
 and your number, numerical,
 
 [00:10:02] Adam:  
-yeah, numerical, yeah.
+Yeah, numerical, yeah.
 
 [00:10:03] Will:  
 I'll have to look. I'm on a couple. I'm on some mechanical keyboard forums.
@@ -446,7 +446,7 @@ I'm on a couple.
 There's a hole. There's a hole that once you go down, It started when Norm and I built. The I got him completely blanking on the name. The columnar. You want a normal QWERTY layout too? That's the thing
 
 [00:10:27] Adam:  
-yeah. I don’t need the Dvorak.
+Yeah. I don’t need the Dvorak.
 
 [00:10:28] Will:  
 No, no, no. But so you can get keyboards that are that the keys are just arrayed vertically without the stagger. Now
@@ -467,7 +467,7 @@ it also makes it incredibly difficult to type if you're used to touch typing.
 Yeah, no, I don't need to make it difficult.
 
 [00:10:43] Will:  
-Okay, Thanks. we can look. Ergodox is the keyboard that Norm and I built on A Tested show years ago.
+Okay, Thanks. We can look. Ergodox is the keyboard that Norm and I built on A Tested show years ago.
 
 [00:10:49] Norm:  
 where it's more right hand left hand.
@@ -512,25 +512,25 @@ I wanted to feel like an IBM Selectric. That's my favorite. Keyboard.
 We can make that happen. Yeah. I used so when I was at ord when I was at ord camp one of the attendees does he's like a keyboard archivist he has all of the keyboards and has done history of the typewriter and has done this he did this amazing presentation about how the keyboard evolved like to figure out why nobody knows why we use QWERTY other than that was the keyboard on early typewriters that became popular
 
 [00:11:40] Adam:  
-no no no there's a okay
+No no no there's a okay
 
 [00:11:41] Will:  
 that's that is apparently apocryphal
 
 [00:11:44] Adam:  
-really
+Really
 
 [00:11:44] Will:  
 or unconfirmable
 
 [00:11:45] Adam:  
-oh wow
+Oh wow
 
 [00:11:46] Will:  
 because by the time QWERTY came into existence jamming keys like that wasn't really that much of a problem
 
 [00:11:52] Norm:  
-oh wow anyway everything I know is wrong
+Oh wow anyway everything I know is wrong
 
 [00:11:54] Adam:  
 I have a friend who collects typewriters I'm gonna ask them
@@ -758,7 +758,7 @@ Well, mid airing of the competition, right?
 So you don't have to consume it in any traditional way, but it's the traditional method that's the ritual,
 
 [00:17:29] Will:  
-right?
+Right?
 
 [00:17:29] Norm:  
 That builds interest and builds hype for it.
@@ -791,7 +791,7 @@ And it really resonated with me because, of course, as a Person who gets intervi
 Yeah,
 
 [00:19:14] Adam:  
-okay, I have some, but I am inclined to answer those questions. And hearing him say that, I was like, you know what? He's totally right. And I love the honest approach to that, which is I can speak to the thing that I have devoted my life to extemporaneously for hours. But if you're going to ask me about something else, I'm going to let you know my level of ignorance, and that is a lovely, graceful thing to give to the audience.
+Okay, I have some, but I am inclined to answer those questions. And hearing him say that, I was like, you know what? He's totally right. And I love the honest approach to that, which is I can speak to the thing that I have devoted my life to extemporaneously for hours. But if you're going to ask me about something else, I'm going to let you know my level of ignorance, and that is a lovely, graceful thing to give to the audience.
 
 [00:19:37] Norm:  
 And while that may be interesting, even for the audience member to know as a personal side or as that platform that you're on, the stage then allows it to be taken out of context and amplified.
@@ -920,7 +920,7 @@ Spook country, and those three. Those are my favorites. The Cayce Pollard ones a
 There is a device in that trilogy,
 
 [00:22:30] Will:  
-yes,
+Yes,
 
 [00:22:31] Adam:  
 where two people meet in a warehouse, and one of them pulls out a pelican case and turns a switch, and the other one says, " What's that?" He says, " That's our cone of silence." I'm not getting the dialogue correct, but effectively, it's a box that jams everything from VHF all the way up to short wave.
@@ -1136,7 +1136,7 @@ pretty dense
 pines,
 
 [00:27:27] Norm:  
-yeah,
+Yeah,
 
 [00:27:27] Will:  
 like near gold. It looked like it was Golden Gate Park. I don’t think
@@ -1178,7 +1178,7 @@ and Ted Danson, and the premise when they launched it was a very simple premise:
 She's
 
 [00:28:13] Will:  
-it's a clerical mistake. Look, my name's Will Smith. They got the wrong Will Smith. Yeah.
+It's a clerical mistake. Look, my name's Will Smith. They got the wrong Will Smith. Yeah.
 
 [00:28:17] Norm:  
 There you go.
@@ -1223,7 +1223,7 @@ This really is
 because Adam and I both we both binged it
 
 [00:29:48] Adam:  
-we've been to the other side of the looking glass.
+We've been to the other side of the looking glass.
 
 [00:29:50] Will:  
 Yeah, so I have a theory,
@@ -1307,7 +1307,7 @@ Okay. All right, and for people out there, same deal with you.
 Yeah,
 
 [00:31:53] Adam:  
-we're about to spoil.
+We're about to spoil.
 
 [00:31:53] Norm:  
 Know that Will's guess about this show.
@@ -1343,7 +1343,7 @@ we don't know.
 We don't know. Yeah,
 
 [00:32:17] Adam:  
-yeah. I've spent the first half of the season wondering how they're going to get from here to where I know they're getting. And I spent the second season wondering how's I going to get a whole second season out of this?
+Yeah. I've spent the first half of the season wondering how they're going to get from here to where I know they're getting. And I spent the second season wondering how's I going to get a whole second season out of this?
 
 [00:32:25] Will:  
 I mean, so like the first 10 minutes of the first episode was like I don't know how this show lasts at all
@@ -1550,7 +1550,7 @@ of the sandbenders
 and yeah, the sandbenders. I like. Can we make a sandbender sometime? I would love to make a sandbender
 
 [00:37:29] Adam:  
-totally
+Totally
 
 [00:37:29] Will:  
 because we could put in a

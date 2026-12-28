@@ -230,7 +230,7 @@ with the cotton swab heads,
 the monster arena at the end of the movie,
 
 [00:05:26] Adam:  
-exactly.
+Exactly.
 
 [00:05:26] Norm:  
 Oh, I was thinking the racers, the podracers.
@@ -275,7 +275,7 @@ the same camera, but it fit in an Altoid tin.
 Oh yeah,
 
 [00:06:21] Will:  
-yeah, and yeah.
+Yeah, and yeah.
 
 [00:06:21] Adam:  
 So I was experimenting with panoramic photos back then because I was really into them. So I made a little laser cut pano rig, and for ILM, I shot a pano of the arena.
@@ -311,16 +311,16 @@ One of the things that I did that I'm really happy with is I went through all of
 [unclear: All your PDF / All your TPH] downloads.
 
 [00:07:10] Will:  
-Hey, mm hmm. Yeah. no, I didn't do that special folder, Norm. But yeah, it's amazing because it Google Photos pulls the EXIF data,
+Hey, mm hmm. Yeah. No, I didn't do that special folder, Norm. But yeah, it's amazing because it Google Photos pulls the EXIF data,
 
 [00:07:12] Adam:  
-right?
+Right?
 
 [00:07:12] Will:  
 So it knows what's photos and knows what's not photos, and like it kind of breaks down with scans. But for the most part, I found a ton of stuff from like that era, the time when digital photos were kind of like transitory. Like yeah, the quality was bad enough that you kind of didn't keep them. Probably
 
 [00:07:39] Adam:  
-oh, I kept them all.
+Oh, I kept them all.
 
 [00:07:40] Will:  
 Well, I mean, but like they weren't good enough to keep. If that you know what I mean?
@@ -350,7 +350,7 @@ So I just I was in L. A. Last week.
 Yeah,
 
 [00:07:58] Norm:  
-you were there Thursday, Friday.
+You were there Thursday, Friday.
 
 [00:07:59] Adam:  
 I went down there to participate in the TCA's Television Critics Association. So in April in New York is the upfronts. That's where networks trot out their upcoming stuff to the advertisers. And in July, in the mid in mid year, in Los Angeles, and maybe it's in other places, but there's a TCA where we do it for the television critics. And so the young, the six young MythBusters, and I traveled down to L. A. And did the dog and pony show for MythBusters Junior. But this was the first unveiling of them to the world.
@@ -497,7 +497,7 @@ No,
 I hate it. I hate it on American. I hated it on American Idol when Simon Cowell would go. Your whole life comes down to this moment,
 
 [00:12:00] Norm:  
-right?
+Right?
 
 [00:12:00] Adam:  
 And it's like, oh yeah, no, it doesn't. It doesn't. It doesn't come down to this moment
@@ -518,7 +518,7 @@ it's a fork in the road.
 Well, there are decisions,
 
 [00:12:45] Adam:  
-sure,
+Sure,
 
 [00:12:45] Will:  
 but it's not. Rarely are the moments those moments.
@@ -629,7 +629,7 @@ Yeah,
 and we, I mean, we don't have that anymore because there's what TCA's this year probably had 120 shows,
 
 [00:17:19] Adam:  
-right? Right.
+Right? Right.
 
 [00:17:19] Will:  
 During and back then it would have been 30 or 40 probably.
@@ -707,13 +707,13 @@ It's where the Oscars are.
 Yeah, no,
 
 [00:18:44] Will:  
-no. The Oscars are at Highland and West at the Kodak Theater.
+No. The Oscars are at Highland and West at the Kodak Theater.
 
 [00:18:49] Norm:  
 Oh, Kodak Theater. Okay,
 
 [00:18:50] Will:  
-yeah. The Nokia is where we went to your show. You were you performed there.
+Yeah. The Nokia is where we went to your show. You were you performed there.
 
 [00:18:52] Adam:  
 Yeah, but they blocked off a good portion of it, so we didn't have to fill 8,000 seats. Thank you, that was very very nice of them. So we're at the Biltmore and we're hanging out, and the afternoon comes, and the finale doesn't air for two hours, so we're just walking downtown looking for shoes for thing one.
@@ -749,7 +749,7 @@ Oh, that's so good.
 Scheming for good cause,
 
 [00:19:51] Adam:  
-yeah,
+Yeah,
 
 [00:19:51] Norm:  
 to make some other person happy is one of the best things you can do.
@@ -785,13 +785,13 @@ There is, yes.
 I mean, it has to be right.
 
 [00:20:18] Norm:  
-So, what I'm talking about is I got obsessed yesterday with this list the Ringer put out, where their editorial team compiled the best 100 episodes of television, most important episodes of television, for one reason or another. And you can qualify those in all sorts of ways, from favorite to greatest to impactful in the history of television. Right, television being at this. Point
+So, what I'm talking about is I got obsessed yesterday with this list the Ringer put out, where their editorial team compiled the best 100 episodes of television, most important episodes of television, for one reason or another. And you can qualify those in all sorts of ways, from favorite to greatest to impactful in the history of television. Right, television being at this point
 
 [00:20:40] Will:  
 like the one, the most watched episode, or yeah,
 
 [00:20:42] Norm:  
-right, right, over six years old.
+Right, right, over six years old.
 
 [00:20:46] Adam:  
 That's a lot of controversy on this list, I'm sure.
@@ -902,7 +902,7 @@ That was the loveliest thing about becoming friends with Hodgman was I remember 
 Wow. Well, so then you also need somebody who's willing to stir the pot. You need somebody who's going to be kind of a pain in the ass and who's going to make the principal decision. Yeah,
 
 [00:23:05] Adam:  
-you need a couple of you. I think you'd want a couple of like really professional critics.
+You need a couple of you. I think you'd want a couple of like really professional critics.
 
 [00:23:05] Norm:  
 Yeah,
@@ -938,7 +938,7 @@ Okay, so okay, what's the list?
 All right, top 10 list. Number one, and
 
 [00:23:41] Will:  
-oh, should we guess what the first one is first?
+Oh, should we guess what the first one is first?
 
 [00:23:43] Adam:  
 Let's do 10 down to 1.
@@ -977,7 +977,7 @@ it is the big
 along with Felina the ending the moment of Hank dying is the most upsetting difficult moment of the show. Well, Jesse's girlfriend getting it too. That was
 
 [00:24:26] Norm:  
-ah, she came to Jessica Jones later. Yes, yeah, those are both extremely upsetting moments because, but I think the inevitability. Hank verbalizing it
+Ah, she came to Jessica Jones later. Yes, yeah, those are both extremely upsetting moments because, but I think the inevitability. Hank verbalizing it
 
 [00:24:36] Adam:  
 and then cutting him off,
@@ -986,7 +986,7 @@ and then cutting him off,
 the negotiating, like him,
 
 [00:24:40] Adam:  
-yeah,
+Yeah,
 
 [00:24:40] Norm:  
 Walter White trying to play both sides in that moment, and everyone knows
@@ -1001,7 +1001,7 @@ One way it's going to end.
 Yep.
 
 [00:24:46] Norm:  
-we're what we feel that, yeah.
+We're what we feel that, yeah.
 
 [00:24:51] Adam:  
 Walter's the smartest man I ever met, and you don't realize that he decided to kill me five minutes. Bang.
@@ -1055,7 +1055,7 @@ was the second breath of the BH niner, Melrose Place.
 Yeah,
 
 [00:25:41] Adam:  
-right. Like that was
+Right. Like that was
 
 [00:25:45] Will:  
 it's the Aaron Spelling teen drama. But they didn't do it. It wasn't saccharin. They did really good music, like shockingly good music for the time.
@@ -1121,7 +1121,7 @@ like felt like a Coen Brothers episode.
 Yeah,
 
 [00:26:32] Adam:  
-yeah. Why do I gotta be Mister Pink?
+Yeah. Why do I gotta be Mister Pink?
 
 [00:26:34] Norm:  
 Yeah, very interesting how like they ended up on that one as a representative one. And you are right; like, the Sopranos finale is important television, but they chose another device. They chose the finale for Battlestar Galactica as the most like unsettling, unsatisfactory, potentially series finale.
@@ -1211,7 +1211,7 @@ Season finale.
 Yeah,
 
 [00:28:06] Will:  
-yeah. That moment when, what’s her name?
+Yeah. That moment when, what’s her name?
 
 [00:28:06] Adam:  
 Richard Hatch.
@@ -1241,7 +1241,7 @@ that's Sue.
 She says that to him.
 
 [00:28:27] Norm:  
-and she they. They transcribe out the Sue Hawk speech, the monologue she gives, and I remember watching this on television and reading it gave me chills because this was live. It's a guy on the campfire, yeah, and she does this intense bitter monologue against Richard Hatch
+And she they. They transcribe out the Sue Hawk speech, the monologue she gives, and I remember watching this on television and reading it gave me chills because this was live. It's a guy on the campfire, yeah, and she does this intense bitter monologue against Richard Hatch
 
 [00:28:44] Adam:  
 about how he double crossed her,
@@ -1418,7 +1418,7 @@ This is real, real skewed toward the last 15 years.
 And I think their argument for this is that this was the moment you felt like TV could be better, TV could be movies,
 
 [00:32:39] Adam:  
-right? Right.
+Right? Right.
 
 [00:32:40] Norm:  
 The line between TV and movies really disappeared with something like that.
@@ -1460,7 +1460,7 @@ Yeah.
 Is
 
 [00:33:21] Norm:  
-yeah. I'll tell you. Number three is Game of Thrones. And I know you haven't watched it.
+Yeah. I'll tell you. Number three is Game of Thrones. And I know you haven't watched it.
 
 [00:33:25] Will:  
 It's when
@@ -1505,7 +1505,7 @@ Number two is Mad Men. So, Adam, do you want to guess which episode? Which one w
 Let's just say if it's not the finale,
 
 [00:34:12] Norm:  
-it's not the finale. I don't think the finale earns its place as the best.
+It's not the finale. I don't think the finale earns its place as the best.
 
 [00:34:17] Will:  
 Is it when Sterling has a heart attack?
@@ -1535,7 +1535,7 @@ you never thank me. That's what the money's for.
 Yeah. That one,
 
 [00:34:46] Norm:  
-that's it. That's the suitcase.
+That's it. That's the suitcase.
 
 [00:34:47] Will:  
 Nice.
@@ -1586,7 +1586,7 @@ the episode when she's negotiating the transaction with was it the car dealer wh
 brutal. Oh yeah,
 
 [00:36:24] Will:  
-right.
+Right.
 
 [00:36:24] Adam:  
 Absolutely
@@ -1601,7 +1601,7 @@ she. Yeah,
 that that that freshly made me angry. Oh my god, that whole business. Joan really, and I was sad that Bruce Greenwood didn't understand Joan's need to make her own way. I thought he was a shitbird for leaving at the end. Spoiler,
 
 [00:36:41] Will:  
-yeah.
+Yeah.
 
 [00:36:42] Norm:  
 Yep.
@@ -1724,7 +1724,7 @@ Oh yeah, yeah, yeah. Let me find that list. It's on The Ringer. The great thing 
 Oh nice
 
 [00:38:43] Norm:  
-of like the moments in that. Master of None Thanksgiving is is in
+of like the moments in that Master of None Thanksgiving is is in
 
 [00:38:49] Will:  
 there. Yeah,
@@ -1814,13 +1814,13 @@ And you know what? I'm sorry, it was in the title thing all along. My mind alway
 Oh,
 
 [00:40:13] Norm:  
-yeah. So which really narrows.
+Yeah. So which really narrows.
 
 [00:40:23] Will:  
 Oh, well, that narrows the scope. So then there's your lead. It's the history of television. You got to do them all. Yeah. There
 
 [00:40:30] Norm:  
-you go. Yeah. Now, now we have the challenge.
+You go. Yeah. Now, now we have the challenge.
 
 [00:40:31] Adam:  
 Now it's bound.
@@ -1880,7 +1880,7 @@ You sent somebody to Costco.
 We had to. You all? Did you really? Yeah. Oh,
 
 [00:42:01] Will:  
-it was more than 100. It was six hundred.
+It was more than 100. It was six hundred.
 
 [00:42:03] Norm:  
 It was 250 pizzas from Costco. Wow.
@@ -1964,7 +1964,7 @@ No, that's Tim Robbins. No, for Bill Pullman, you've got while you were sleeping
 Oh right,
 
 [00:43:42] Adam:  
-right.
+Right.
 
 [00:43:42] Norm:  
 I would consider Casper. Casper
@@ -2006,7 +2006,7 @@ Totally.
 And on the meta level of who directed, yeah,
 
 [00:44:27] Adam:  
-they were married to each other,
+They were married to each other,
 
 [00:44:28] Norm:  
 and they were kind of about each other.

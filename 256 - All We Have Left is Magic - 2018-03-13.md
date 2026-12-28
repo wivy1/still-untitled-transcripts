@@ -47,7 +47,7 @@ It is. I watched it again to make sure.
 Okay.
 
 [00:01:04] Will:  
-I saw it in theaters, and it came out on video the other day. and I watched it again.
+I saw it in theaters, and it came out on video the other day, and I watched it again.
 
 [00:01:08] Adam:  
 All right.
@@ -224,7 +224,7 @@ The machinists that put this together, it was months and months of work for a te
 We saw it on the shelf. Yeah, yeah.
 
 [00:04:43] Will:  
-it's cool.
+It's cool.
 
 [00:04:45] Adam:  
 Yeah, and I have to tell you to actually handle it and move the real thing - if you've never held an armature, this is instructive. If you've never held an animation armature, the thing is, is it's meant to have a Kind of a perfect amount of resistance, without any bounce back, so that the animator can sensitively place each joint in place. Which means that a well-tuned animation armature feels like this real joy to manipulate. And Cain is like off the charts.
@@ -236,7 +236,7 @@ Well, and they have to be tuned regularly because you
 tuned to each animator,
 
 [00:05:18] Norm:  
-right,
+Right,
 
 [00:05:18] Adam:  
 right, right. I mean, not just tuned on set so that they make sure the joints don't drift or droop, but each animator has a feel that they prefer. And so you could, could you? I can't even imagine how many Allen wrenches an animator on set would need to make sure this thing maintains its perfect.
@@ -275,7 +275,7 @@ been doing for like 20 years. It's amazing
 from his mind,
 
 [00:06:56] Adam:  
-yeah.
+Yeah.
 
 [00:06:56] Norm:  
 And he was working on armatures. He was taking apart armatures from these sixth scale dolls he had bought from China, where it's not like the hot toys where they're like ball joints on plastic, yeah, yeah, but it was like silicone dolls with metal armatures
@@ -305,7 +305,7 @@ like scaffold rusted scaffoldings. And yeah,
 exactly. I finally, I because I don't know, I was an idiot, I couldn't get around to it, but I finally watched the last two episodes of the Good Place,
 
 [00:08:40] Will:  
-oh,
+Oh,
 
 [00:08:40] Adam:  
 season two.
@@ -422,7 +422,7 @@ Well, I'm not sure if I'm correct in saying this, but he's a magician that hates
 I think… hates the routines, or hates the…
 
 [00:11:41] Adam:  
-he doesn't like the. He wants magic to be something. More essential and more pure, and that sounds like a terrible lead-in to something that's going to be pretentious. But
+He doesn't like the. He wants magic to be something. More essential and more pure, and that sounds like a terrible lead-in to something that's going to be pretentious. But
 
 [00:11:53] Will:  
 Penn and Teller hate love magic, but hate magicians. I think
@@ -542,7 +542,7 @@ it's on all the marketing.
 It telegraphs. Yeah, somebody at South by, and it probably was one of these things where someone said, " You got to figure out something great by tomorrow," and
 
 [00:14:57] Will:  
-yeah,
+Yeah,
 
 [00:14:57] Adam:  
 some young intern who really didn't know better. I am really giving them the benefit of the doubt because it was such an obvious lift,
@@ -572,7 +572,7 @@ So I was going to say, like when we saw Penn and Teller's show in Vegas, which i
 maybe a little more than that. Yeah,
 
 [00:16:03] Will:  
-yeah. It's not. It's not. It isn't that much,
+Yeah. It's not. It's not. It isn't that much,
 
 [00:16:06] Norm:  
 but the story behind each trick, as they're executing as they're communicating with the audience, that's the fun part.
@@ -602,7 +602,7 @@ but within card magic, most of all the tricks in card magic went started their l
 How in the hell does he?
 
 [00:17:34] Adam:  
-Okay, I’ve I’ve seen him do it right in front of me, and it's mind-bending. and He's a he's truly a beautiful card mechanic, as well as. A deeply thoughtful storyteller, and so the DelGaudio Shuffle is something you can see on YouTube. You can see people doing it. You can see how remarkable it really is. You can purchase, I think, a guide on how to do it. I don't want to know how it's done. And he had another previous run at the Geffen, which was another kind of unmagic show. But Derek is a major. Like, he’s a disclosure. He's a friend of mine. Went out to dinner last time I was in New York and saw the show along with a Carbonaro from the Carbonaro Effect. Okay. And like, it's just it's such a refreshing bit of theater that's totally unique. Let's just say that it's a refreshing bit of theater that's completely unique.
+Okay, I’ve I’ve seen him do it right in front of me, and it's mind-bending, and He's a he's truly a beautiful card mechanic, as well as. A deeply thoughtful storyteller, and so the DelGaudio Shuffle is something you can see on YouTube. You can see people doing it. You can see how remarkable it really is. You can purchase, I think, a guide on how to do it. I don't want to know how it's done. And he had another previous run at the Geffen, which was another kind of unmagic show. But Derek is a major. Like, he’s a disclosure. He's a friend of mine. Went out to dinner last time I was in New York and saw the show along with a Carbonaro from the Carbonaro Effect. Okay. And like, it's just it's such a refreshing bit of theater that's totally unique. Let's just say that it's a refreshing bit of theater that's completely unique.
 
 [00:18:28] Will:  
 Currently scheduled to end in August.
@@ -692,7 +692,7 @@ They found a ghost town, I guess, outside of Austin and bus people there, hundre
 Okay, so I did an escape room in LA that was an off brand knockoff Westworld escape room, yeah, and having real actors behaving like the robots do in Westworld, I found to be profoundly disturbing. Like
 
 [00:19:50] Norm:  
-yes, because you as a person know that they’re real actors.
+Yes, because you as a person know that they’re real actors.
 
 [00:19:52] Will:  
 I know that they're a real person,
@@ -710,7 +710,7 @@ because you have empathy.
 That sounds really upsetting,
 
 [00:20:01] Will:  
-yeah. I I didn't like like there were women behaving in like it was very uncomfortable. Like I'm I'm all it's it's all of the things that I don't like about interactive.
+Yeah. I I didn't like like there were women behaving in like it was very uncomfortable. Like I'm I'm all it's it's all of the things that I don't like about interactive.
 
 [00:20:10] Norm:  
 The question is, would you have behaved behaved differently if it was if you knew that it was a robot, if it was not a real person?
@@ -725,7 +725,7 @@ No, I don't think. I mean, look, I don't think I'm going to go to Westworld. Rig
 Ah,
 
 [00:20:27] Norm:  
-you don't know. You don't know
+You don't know. You don't know
 
 [00:20:27] Adam:  
 that. It creeps me the hell out.
@@ -743,7 +743,7 @@ Yeah.
 Oh, so look, I love the show. I love the show. I watched it. I watched it all the way through, and there is some. There's some. There's some chaff in that wheat. Like I felt like at the end of the second season, I felt like there was
 
 [00:20:50] Norm:  
-yeah, and then a first season.
+Yeah, and then a first season.
 
 [00:20:51] Adam:  
 There was some slow. Oh, sorry, first season. There was
@@ -824,7 +824,7 @@ serialized,
 serialized Yeah. the week, the wait,
 
 [00:22:46] Will:  
-right? Well, you need to think about it, right? Like if you think about if they had dropped 23 episodes of Lost at one time, you wouldn't have had that week. To digest and think about and run through all the potential outcomes.
+Right? Well, you need to think about it, right? Like if you think about if they had dropped 23 episodes of Lost at one time, you wouldn't have had that week. To digest and think about and run through all the potential outcomes.
 
 [00:22:58] Adam:  
 You’ve talked about this. Yeah, you have held to watching shows like that one night, one in.
@@ -881,7 +881,7 @@ because you know they're savvy with the internet and the community.
 Indeed,
 
 [00:24:10] Will:  
-it seems like two decades ago that Westworld came out.
+It seems like two decades ago that Westworld came out.
 
 [00:24:10] Adam:  
 Yeah, I know,

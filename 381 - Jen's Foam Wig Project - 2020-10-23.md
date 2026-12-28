@@ -80,7 +80,7 @@ Ah, was there a point in which you decided on the size where you were like, I'm 
 Yeah, I started off huge, like ridiculous, enormous, and I took some pictures, which I learned that from you. Like you want to see the thing, but you also want to see how it looks on camera. So I took some pictures. I looked at those. I ended up scaling it down a little bit, which is like it was even bigger than this. But, um, yeah, I went back and forth with the size a little bit. And what where does it feel like cartoony, but not ridiculous? Like I can't move in it. So
 
 [00:06:00] Norm:  
-you mentioned political - or political cartoons, and it really. Immediately evokes like just like the hand drawn like line drawings because of you know the way the curls are and you I think you talked about the balance as a fabricator and as a sculptor of something that can go way toward realism like people we know work in foam can make things look like other materials really try to hide the fact that it's foam but it's like it you going for the style leans into its materials and it's cartoonish
+You mentioned political - or political cartoons, and it really immediately evokes like just like the hand drawn like line drawings because of you know the way the curls are and you I think you talked about the balance as a fabricator and as a sculptor of something that can go way toward realism like people we know work in foam can make things look like other materials really try to hide the fact that it's foam but it's like it you going for the style leans into its materials and it's cartoonish
 
 [00:06:33] Jen:  
 yeah I think I felt like instead of trying to mimic hair and like individual strands I was like I'm gonna do a more gestural more kind of cartoony thing and it's funny because in person like I can see there's all this texture where I sand it in but it doesn't read as much on camera so I actually like seeing it now and seeing the footage I'm like ah it needs more paint it needs more detail because it's not it doesn't have the texture and the dimension that it does in person it reads differently in Video,
@@ -311,7 +311,7 @@ Slingshots for the candy?
 Yeah, I don't know. Yeah, yeah, a big a pail to lower with string. Yeah, I don't know what's going to be like. It's weird. It's very weird. Yeah.
 
 [00:20:58] Jen:  
-And Adam, for you, Halloween is like year round. Like you get to. Do this all the time.
+And Adam, for you, Halloween is like year round. Like you get to do this all the time.
 
 [00:21:03] Adam:  
 It is. I've been. I. I. I feel like if I was going to move around the neighborhood, I might put on. I might put on Totoro.
@@ -455,7 +455,7 @@ Indeed. Indeed.
 So a little bit of housekeeping. We have that video on the site, and we have other projects. Kayte has some projects. Kayte Sabicer. We did film some projects with her as well, which will be rolling out all kind of Halloween themed. As your costume was for Halloween, and also we have a new website. So I want to give a big shout out to the team working on the new website, which just launched today as we're recording this. So Kristen, of course, and Nick from our product team shepherded that through, and it looks beautiful. So I hope you all enjoy it and I'd love to know your thoughts. Send tweets.
 
 [00:31:40] Adam:  
-the new site looks absolutely gorgeous. I'm super excited about it. I can't wait to actually start to navigate it when I get home.
+The new site looks absolutely gorgeous. I'm super excited about it. I can't wait to actually start to navigate it when I get home.
 
 [00:31:47] Jen:  
 Yeah, it's awesome. It's very streamlined. It's very modern. It feels like ah, we're here now. Okay, we're in this time period.

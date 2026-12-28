@@ -53,7 +53,7 @@ the 501st was in strong display, and a whole bunch of cosplay was going on. Offi
 I saw the Mandalorians,
 
 [00:01:20] Adam:  
-yes, yes,
+Yes, yes,
 
 [00:01:20] Will:  
 as well, which I hadn't seen in a con in ages, so that was cool.
@@ -71,7 +71,7 @@ a Vallejo contingent that has an annual like Vallejo parade. These guys were awe
 Really, why are the engine nacelles hard?
 
 [00:01:47] Adam:  
-they're just they're a pain in the butt to model, right? Everything else you could kind of do with plywood, but those you can't quite. The Vallejo Mercs came up with this. I don't know if it was Vallejo Mercs, but the guy driving it came up with a great solution for both. The bubble window was a skylight he cut up.
+They're just they're a pain in the butt to model, right? Everything else you could kind of do with plywood, but those you can't quite. The Vallejo Mercs came up with this. I don't know if it was Vallejo Mercs, but the guy driving it came up with a great solution for both. The bubble window was a skylight he cut up.
 
 [00:02:04] Will:  
 Oh man, that's super smart.
@@ -80,7 +80,7 @@ Oh man, that's super smart.
 I know. And the engines were old conga drums. They were the perfect. Oh man,
 
 [00:02:11] Norm:  
-they're long and
+They're long and
 
 [00:02:13] Adam:  
 they're fatter at the front than they are at the end, and they cut them up and put some details on the sides, and they were.
@@ -92,7 +92,7 @@ Was this the gray one?
 Industrious,
 
 [00:02:21] Adam:  
-yeah, the gray one,
+Yeah, the gray one,
 
 [00:02:22] Will:  
 kind of grayish. Yeah, my I saw that one. I was blown away.
@@ -122,7 +122,7 @@ Oh, did he do that?
 Well, he also he works for Google. Also, did
 
 [00:02:44] Adam:  
-he do the Tyridium shuttle that I saw recently?
+He do the Tyridium shuttle that I saw recently?
 
 [00:02:47] Norm:  
 Is that yeah the Imperial shuttle? Yeah, yeah. Yeah. So he said that one. So the Imperial shuttle that not only does it fly, but also the wings go up and down.
@@ -134,7 +134,7 @@ No, it's so
 Good. What? What? It's really light foam.
 
 [00:02:59] Adam:  
-but because you can't see the rotors that are basically at the four corners of it, it's. Uncanny,
+But because you can't see the rotors that are basically at the four corners of it, it's. Uncanny,
 
 [00:03:05] Norm:  
 and he said that thing outdoors sucks because all the light
@@ -146,7 +146,7 @@ Oh, it's all just big sail.
 But because he was flying it indoors at Maker Faire in their cage, it was perfect, perfect. And he's done a he's done you know a Slave One which flies upright. He's done an Imperial Droid which goes, and he's an X-wing that goes a VTOL. Oh,
 
 [00:03:23] Adam:  
-he does an Imperial droid?
+He does an Imperial droid?
 
 [00:03:25] Norm:  
 [unclear: exactly, yeah / Yeah, exactly / exactly]. But for the land speeder, what he did was he took the radio flyer. The radio flyer has a kid's land speeder
@@ -227,7 +227,7 @@ And yeah, and it's just taking apart the land speeder, putting it on top, and do
 I think instead of building one, I think you should build two. You're
 
 [00:04:37] Unknown speaker (Adam or Norm):  
-totally right.
+Totally right.
 
 [00:04:38] Will:  
 Because why build one when you can buy two for twice the price?
@@ -248,7 +248,7 @@ Yeah, absolutely.
 Yeah,
 
 [00:04:42] Will:  
-we can take them out to the polo field and go around the track, see who wins.
+We can take them out to the polo field and go around the track, see who wins.
 
 [00:04:42] Adam:  
 Oh,
@@ -272,7 +272,7 @@ Well, it's such a Big area, and I know New York is even bigger, but there's so m
 Yeah, yeah, or like like I I went we I was there with my daughter mostly, so we were exploring and and doing like just kind of going where she wanted to go and looking at what she wanted to see. And
 
 [00:05:45] Adam:  
-hey, bubbles!
+Hey, bubbles!
 
 [00:05:46] Will:  
 Yeah, man, let me tell you, the guy's making those helium foam bubbles. I don't know if you saw them.
@@ -326,16 +326,16 @@ and different. Like I went in and talked about virtual reality and mixed reality
 And that has a rabid and dedicated fandom and ecosystem. Yeah,
 
 [00:07:52] Will:  
-well, and in a way that like video games are more egalitarian now than they have been since the '80s or '90s. But it's still you know depending on the type of game you want, it's a big investment to make a game. A board game is something that you can take dice and paper and cards,
+Well, and in a way that like video games are more egalitarian now than they have been since the '80s or '90s. But it's still you know depending on the type of game you want, it's a big investment to make a game. A board game is something that you can take dice and paper and cards,
 
 [00:08:09] Adam:  
-yeah,
+Yeah,
 
 [00:08:09] Will:  
 and you know do your basic design for practically nothing,
 
 [00:08:14] Adam:  
-totally,
+Totally,
 
 [00:08:14] Will:  
 and just you know practice and figure out what your game is. So yeah, it's good stuff.
@@ -437,10 +437,10 @@ collaboration with both those people.
 Yeah. Yeah.
 
 [00:15:00] Norm:  
-this week
+This week
 
 [00:15:02] Adam:  
-that'll go up on the site on last Thursday because a lot of people come from all over the country who are working hard to bring making and maker culture to the most marginalized communities that really need it. A couple of my fellow board members from Nation of Makers and I held an event for 40 people here in the cave. That was just a long conversation. With some of the old people from Obama's Office of Science and Technology Policy, some people I knew, many people that I didn't - a really, really fruitful conversation - and all of that - and kind of engendered by the fact that they're all here for Maker Faire.
+That'll go up on the site on last Thursday because a lot of people come from all over the country who are working hard to bring making and maker culture to the most marginalized communities that really need it. A couple of my fellow board members from Nation of Makers and I held an event for 40 people here in the cave. That was just a long conversation. With some of the old people from Obama's Office of Science and Technology Policy, some people I knew, many people that I didn't - a really, really fruitful conversation - and all of that - and kind of engendered by the fact that they're all here for Maker Faire.
 
 [00:15:43] Will:  
 It's, it's. I mean, they call it the world's greatest show and tell, but I think that really undersells what you get out of coming to this event.
@@ -449,7 +449,7 @@ It's, it's. I mean, they call it the world's greatest show and tell, but I think
 To share in person,
 
 [00:15:53] Will:  
-yeah. Well, and it's on all scales, so it's like the guys who made the Mondo Spider that we saw years ago brought their latest creation, which is like a quadrupedal
+Yeah. Well, and it's on all scales, so it's like the guys who made the Mondo Spider that we saw years ago brought their latest creation, which is like a quadrupedal
 
 [00:16:01] Norm:  
 prosthesis.
@@ -530,25 +530,25 @@ There’s a lot of Strandbeests there that have wheels as a backup, not this one
 Yeah. So, and it's not just the big scale stuff. It's not the stuff that somebody spends 1,000 hours on some enormous project or 200,000 hours on a huge enormous project like the prosthesis. There were people there was a team that 3D prints marble mazes like little fidget mazes where the marbles go through and they built a bunch of incredible designs they were in a little booth in one of the big big big rooms but they had designed a Sisyphus climber
 
 [00:17:21] Adam:  
-oh
+Oh
 
 [00:17:21] Will:  
 that used an incredibly clever magnetic link like magnetic armature to kind of like so okay it's a cork it's a screw like a screw on the outside the marble rides the screw down when it gets to the top
 
 [00:17:21] Norm:  
-yeah
+Yeah
 
 [00:17:21] Will:  
 and then there's a magnet that just rotates around the inside of a cylinder on the inside of the screw that rides it back up to the top of the thing and they designed it they worked on it enough so that like it's 3D printed the angle of the slope was right so that the magnet wouldn't catch the ball on the way down
 
 [00:17:21] Norm:  
-right
+Right
 
 [00:17:21] Will:  
 but it was obviously strong enough to hold it on the way up
 
 [00:17:21] Norm:  
-wow
+Wow
 
 [00:17:21] Will:  
 and it was it's like it's just somebody was like I want to make this thing I think it's going to be really cool and then they spent the time to figure it out and like they solved it's a problem that didn't. exist. There's no obvious Like it's not a, it's not, it's neat, right?
@@ -584,7 +584,7 @@ Comic Con’s July,
 July, yeah, two months,
 
 [00:19:08] Will:  
-really early.
+Really early.
 
 [00:19:09] Adam:  
 I'm just making sure I don't get caught out. I also have before Comic Con, I'm also heading to do a to an artist colony to do some construction of a special project I'm working on. And so that too is also something that I have to get up and running, and I might be using photogrammetry of some old data that I gathered in order to make this other project work.
@@ -653,7 +653,7 @@ There's no such thing as clean coal, Norm.
 I know. I know the cleanest you could have it. The most sanctioned. coal.
 
 [00:21:15] Will:  
-there you go. The pieces of coal that they use are about this big. They're about about a half an inch
+There you go. The pieces of coal that they use are about this big. They're about about a half an inch
 
 [00:21:20] Norm:  
 square. The engineers are scooping the coal into the burners and explaining how at that small scale they have to run. They have to tune their engine, make sure the cooling's there, the they self lubricate, and they run around the track. And because there's no engineer on the train. They have to make sure it all works because if you run a train, you got to change the power for elevation and braking.
@@ -698,7 +698,7 @@ Because it's meant for making sure the pool table is level across its entire wid
 Well, so the tables are rigid metal, and they just have the bubble levels on each end of each segment,
 
 [00:23:02] Adam:  
-right?
+Right?
 
 [00:23:02] Will:  
 So it's the same thing, basically. As long as two bubbles are level,
@@ -722,7 +722,7 @@ and then the second train group, I just fell in love with. This is the European 
 Oh,
 
 [00:23:20] Norm:  
-yeah, and they have this. Massive train set made of 28 different segments. Each segment's about like a yard long,
+yeah, and they have this massive train set made of 28 different segments. Each segment's about like a yard long,
 
 [00:23:20] Unknown speaker:  
 Oh, man.
@@ -746,7 +746,7 @@ That's exceptional.
 That’s really cool.
 
 [00:24:10] Norm:  
-and it takes them two hours to set the whole thing up. And it's a segment can one of the segments was made 25 years ago, and one was made two years ago, and they all electronically work.
+And it takes them two hours to set the whole thing up. And it's a segment can one of the segments was made 25 years ago, and one was made two years ago, and they all electronically work.
 
 [00:24:18] Will:  
 That's super clever.
@@ -767,7 +767,7 @@ They are,
 and the thing that they do is magic. Like if you want to smile a lot, I have. This is the closest I've ever felt to being inside your Chewbacca costume. But if you walk around and follow some people driving R2's,
 
 [00:24:39] Adam:  
-yeah.
+Yeah.
 
 [00:24:40] Will:  
 And then, then like the hit that they get from kids and adults too, but mostly kids.
@@ -785,7 +785,7 @@ like what could be? When I built the R2, my best friend was like, " Dude, you're
 And that's exactly it. Like like they're little kids and they see him and they're shy at first and they kind of look and then they're like, and then they walk up to him, look at him. He turns and looks and beeps at them and they're like, " Yeah, exactly." It's it is
 
 [00:24:56] Adam:  
-awesome.
+Awesome.
 
 [00:24:56] Will:  
 It is the best. And like those those people spend thousands of hours building these robots. They take them out. They drive them out into the crowd of people at Maker Faire, and it's got to be scary and exciting and all the all of the things. But it's one of my favorite things.
@@ -950,7 +950,7 @@ Straight through to what Andy Serkis does.
 Andy Serkis and Josh Brolin and
 
 [00:28:04] Will:  
-exactly how that's never been really recognized as a separate as a like for a long time the guys in the suits were not given serious performer credit.
+Exactly how that's never been really recognized as a separate as a like for a long time the guys in the suits were not given serious performer credit.
 
 [00:28:04] Adam:  
 Right. Right. Right.
@@ -965,7 +965,7 @@ Terry Notary and yeah,
 but yeah, but it's still it's they're kind of too
 
 [00:28:23] Adam:  
-yeah, it’s still in this nether region of acting
+Yeah, it’s still in this nether region of acting
 
 [00:28:23] Will:  
 Yeah.

@@ -125,13 +125,13 @@ it has given us it gives both of us in our surroundings and our environments a l
 It maintains that sense of curiosity and everything.
 
 [00:05:00] Adam:  
-you're selling that experience with Regal Robot.
+You're selling that experience with Regal Robot.
 
 [00:05:00] Tom Spina:  
 Yeah, absolutely.
 
 [00:05:03] Norm:  
-it's not a prop. It's not a prop replica.
+It's not a prop. It's not a prop replica.
 
 [00:05:03] Tom Spina:  
 No,
@@ -191,7 +191,7 @@ Ah, okay. So yeah, but it just seems there's always gremlins in the shop.
 Multiplying,
 
 [00:07:11] Tom Spina:  
-yeah, right. Somebody got one of them wet, and now. But between the first movie ones, which we've restored a handful of, and certainly the Rick Baker stuff, which went through you know the big prop store auction, obviously, which we worked on with Rick and prop store to restore a bunch of stuff for it. But after that, when all of those gremlins got out there into the public, you know, a lot of them made their way to us to fix them up or display them or even just conserve them.
+Yeah, right. Somebody got one of them wet, and now. But between the first movie ones, which we've restored a handful of, and certainly the Rick Baker stuff, which went through you know the big prop store auction, obviously, which we worked on with Rick and prop store to restore a bunch of stuff for it. But after that, when all of those gremlins got out there into the public, you know, a lot of them made their way to us to fix them up or display them or even just conserve them.
 
 [00:07:44] Adam:  
 You're building that institutional knowledge too of the color because these are parts that I'm blown away by what I watched your folks do because
@@ -332,7 +332,7 @@ Oh. So that's
 why he remembers that
 
 [00:13:26] Tom Spina:  
-exactly. Yeah, and just that's like there's no way to get that latex off with that. That's like a wax job.
+Exactly. Yeah, and just that's like there's no way to get that latex off with that. That's like a wax job.
 
 [00:13:33] Adam:  
 No, I've done that.
@@ -455,7 +455,7 @@ The dead cat was actually the most upsetting and really well done bit. I watched
 When he walks up to it,
 
 [00:15:20] Tom Spina:  
-yeah,
+Yeah,
 
 [00:15:20] Norm:  
 and. The kid is not as terrified as I thought he should have been.
@@ -500,7 +500,7 @@ I'm loving it.
 It's great. It was very satisfying. I'm very happy with what happened and how it happened. The one. Note that I had a problem with was I kept seeing significant like contrast issues between the CG dart and the Demogorgon and the real stuff. Now I'd expect to see that in like a bad transfer,
 
 [00:16:41] Tom Spina:  
-right?
+Right?
 
 [00:16:41] Adam:  
 But not on a Netflix that I'm watching on my computer.
@@ -563,7 +563,7 @@ Right, exactly. It's so perfect. That actor, you're totally right.
 He has the what is the best line he says to the two kids. When he talks about oh to know everything or like there's one thing he says
 
 [00:18:28] Adam:  
-oh it's a burden seeing things as clearly as I do, right? you've told me a lot of whoppers tonight but that's the first lie yeah that was great interaction so what's going on with Hop right now in oh
+Oh it's a burden seeing things as clearly as I do, right? You've told me a lot of whoppers tonight but that's the first lie yeah that was great interaction so what's going on with Hop right now in oh
 
 [00:18:40] Tom Spina:  
 so he they just saved him from the right the tunnels
@@ -572,7 +572,7 @@ so he they just saved him from the right the tunnels
 so that the yep that that episode and it's
 
 [00:18:46] Norm:  
-it's right before
+It's right before
 
 [00:18:47] Adam:  
 those are this episode and the next episode are the two that Andrew Stanton director of John Carter and Finding Dory and WALL-E
@@ -581,7 +581,7 @@ those are this episode and the next episode are the two that Andrew Stanton dire
 not Wally just finding Finding Nemo Finding Dory and John Carter
 
 [00:18:59] Adam:  
-right he directed these two episodes I had dinner with him a couple weeks ago and asked what it was like and he said it's so the whole cast and crew of Stranger Things is so surprised to be in the middle of this wonderful maelstrom that they're in they're all so great and it is a deeply like loving family he said it was Absolutely amazing to spend a couple of episodes.
+Right he directed these two episodes I had dinner with him a couple weeks ago and asked what it was like and he said it's so the whole cast and crew of Stranger Things is so surprised to be in the middle of this wonderful maelstrom that they're in they're all so great and it is a deeply like loving family he said it was Absolutely amazing to spend a couple of episodes.
 
 [00:19:22] Tom Spina:  
 So good to hear that. Yeah isn't it?
@@ -590,7 +590,7 @@ So good to hear that. Yeah isn't it?
 I love it. Opens up with the arcade. Like the arcade is a staple of the '80s. Oh my god! I don't know. I didn't grow up going to arcades like that, but I could imagine in the Midwest. Like,
 
 [00:19:35] Adam:  
-oh no, I grew that my
+Oh no, I grew that my
 
 [00:19:37] Tom Spina:  
 mine were in malls,
@@ -686,7 +686,7 @@ And it's not. They didn't just plug her into the group. There's friction. There'
 Oh, his hairband, his white snake hairband. Yeah, yeah,
 
 [00:21:58] Tom Spina:  
-yeah. I mean, we all had it back then, but I'm just it's.
+Yeah. I mean, we all had it back then, but I'm just it's.
 
 [00:22:00] Adam:  
 I just all I wanted back then was a please leave me the hell alone haircut. I never could find it.
@@ -884,13 +884,13 @@ I'm sorry. Go on.
 No, no. Going back, I want to say also, I'd be remiss in the first five episodes not to talk about Paul Reiser and Sean Astin, who I didn't even know were in the show. Right. And when they appeared on screen,
 
 [00:27:04] Tom Spina:  
-wow,
+Wow,
 
 [00:27:04] Adam:  
 so good,
 
 [00:27:06] Norm:  
-great casting.
+Great casting.
 
 [00:27:06] Adam:  
 Yeah. And Paul Reiser, you know, my wife and I still, on a randomly daily basis, will go. It was look, it was a bad call, Ripley. We will say that Burke is so intrinsic to science fiction history, and then. There was the half decade or so of Mad About You.
@@ -917,7 +917,7 @@ Harold Ramis.
 Harold Ramis. Sorry, right, right,
 
 [00:27:36] Norm:  
-right. If he was, he would have been great for that role.
+Right. If he was, he would have been great for that role.
 
 [00:27:38] Tom Spina:  
 Sure.
@@ -974,7 +974,7 @@ being a spy.
 Yeah,
 
 [00:28:05] Adam:  
-yeah. I thought, oh no,
+Yeah. I thought, oh no,
 
 [00:28:07] Tom Spina:  
 he's totally. This is.
@@ -1004,7 +1004,7 @@ Yeah. No, I could have used more eleven in the first five episodes. That's the. 
 I think that's the right amount of tension. Eleven's so intrinsic to the first series,
 
 [00:28:30] Tom Spina:  
-right?
+Right?
 
 [00:28:30] Adam:  
 I liked the tension of, and the release of Eleven showing up.
@@ -1055,7 +1055,7 @@ Sorry, I just was like, that is a non. Oh, right, yeah. This is. I'm going to pu
 Do you feel like there was a moment in the first season? The thing, the hook was the first scene playing D and D,
 
 [00:29:36] Tom Spina:  
-right?
+Right?
 
 [00:29:36] Norm:  
 Do you feel like there was a hook like that? I think that they encapsulated perfectly from the '80s.
@@ -1079,7 +1079,7 @@ all of that, completely. I thought that was exactly the right way to go.
 I felt like the stuff in the school. It's not one event, but The feeling of being an outsider,
 
 [00:30:21] Tom Spina:  
-yeah,
+Yeah,
 
 [00:30:21] Norm:  
 was better this season in school, especially with Will coming back and being [unclear: the free].
@@ -1088,7 +1088,7 @@ was better this season in school, especially with Will coming back and being [un
 Oh, yeah,
 
 [00:30:33] Adam:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:30:34] Tom Spina:  
 yeah. Well, which you would be. I mean,
@@ -1148,28 +1148,28 @@ Is it? Hey guys, if you want to know, I am happy to step into the writers' room 
 Ghostbusters was this year. Jump in, yeah. Ghostbusters was their big pop culture movie anchor point this year. Oh yeah, the Polaroids of the moms when they got the costumes,
 
 [00:31:12] Tom Spina:  
-right?
+Right?
 
 [00:31:12] Norm:  
 That was also
 
 [00:31:22] Tom Spina:  
-yeah, that was a great moment. You are going from family to family.
+Yeah, that was a great moment. You are going from family to family.
 
 [00:31:22] Adam:  
 Yes. Absolutely,
 
 [00:31:27] Norm:  
-yeah. So, yeah, can't wait. There's a weird thing on Netflix. They're doing an after show, so there's actually a lot of
+Yeah. So, yeah, can't wait. There's a weird thing on Netflix. They're doing an after show, so there's actually a lot of
 
 [00:31:33] Adam:  
-yes beyond, and I haven't even gone near it yet.
+Yes beyond, and I haven't even gone near it yet.
 
 [00:31:33] Tom Spina:  
 Yeah,
 
 [00:31:36] Norm:  
-yeah, it's really good. It's like they filmed it all in one day, but it's you know totally worth watching after you watch the entire show.
+Yeah, it's really good. It's like they filmed it all in one day, but it's you know totally worth watching after you watch the entire show.
 
 [00:31:36] Adam:  
 I love.
@@ -1184,13 +1184,13 @@ There's a way in which it feels culturally like I'm getting to watch a movie lik
 Yeah,
 
 [00:31:53] Adam:  
-right. Like good drama with some aspects that are dated, but in the right way that are more like nostalgia than oh that didn't work that doesn't work anymore.
+Right. Like good drama with some aspects that are dated, but in the right way that are more like nostalgia than oh that didn't work that doesn't work anymore.
 
 [00:32:03] Tom Spina:  
 It's not even there's something about the first series that felt like you discovered something that had like you just forgot to watch
 
 [00:32:13] Adam:  
-right right
+Right right
 
 [00:32:14] Tom Spina:  
 you know it didn't

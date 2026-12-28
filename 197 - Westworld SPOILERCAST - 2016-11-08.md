@@ -272,7 +272,7 @@ and Norm watched it. I have not, so I am up to episode five. You've watched epis
 Yeah,
 
 [00:06:18] Norm:  
-yes. Let's set up the premise. Let's set up the context of what this show is. Why people are excited about it.
+Yes. Let's set up the premise. Let's set up the context of what this show is. Why people are excited about it.
 
 [00:06:24] Adam:  
 It is based on a legendary film, written, and directed by author Michael Crichton, one of two films he ever directed.
@@ -374,7 +374,7 @@ and he’s the co-writer of most of Christopher Nolan’s projects,
 the good ones,
 
 [00:09:42] Adam:  
-yeah, right,
+Yeah, right,
 
 [00:09:42] Norm:  
 the ones he didn't wholly write on his own, and Christopher Nolan, and also the one without the accent. He doesn't have the British accent.
@@ -500,10 +500,10 @@ Right. It’s physically incapable.
 The hosts aren’t physically programmed
 
 [00:13:56] Unknown speaker:  
-right. Yeah,
+Right. Yeah,
 
 [00:13:57] Will:  
-and presumably. you’re they say you are not able to hurt anybody. You are not supposed to, right?
+and presumably. You’re they say you are not able to hurt anybody. You are not supposed to, right?
 
 [00:13:57] Adam:  
 Yeah,
@@ -548,7 +548,7 @@ We're moving into spoiler territory as we talk about that character, but you're 
 To be clear, when you're playing a game like Grand Theft Auto,
 
 [00:15:49] Adam:  
-right?
+Right?
 
 [00:15:49] Will:  
 You walk around. It's probably a bad example because I don't think they actually do this in GTA, but in a lot of open world games, the non-player characters will have loops that they run through.
@@ -563,7 +563,7 @@ So they have a series of activities that they do every day. They have dialogue i
 Right. They and you can interrupt these loops and join in, and
 
 [00:16:07] Will:  
-yeah, they can trigger quests. They can approach you and try to get you to trigger a quest. And literally, the only difference between GTA and Westworld in that at that level of conception is that you know GTA happens in 2D on a screen, and Westworld is happens in the real world with robots.
+Yeah, they can trigger quests. They can approach you and try to get you to trigger a quest. And literally, the only difference between GTA and Westworld in that at that level of conception is that you know GTA happens in 2D on a screen, and Westworld is happens in the real world with robots.
 
 [00:16:07] Adam:  
 Yep.
@@ -671,7 +671,7 @@ This does nudity without sexualizing it, and it's not sexy, and that's dis, and 
 All the well,
 
 [00:20:38] Norm:  
-it's dehumanizing, but that's the point.
+It's dehumanizing, but that's the point.
 
 [00:20:40] Adam:  
 Yes, the
@@ -707,7 +707,7 @@ William and Logan are the names. Sorry,
 Sorry. But between that and in the first episode, the the there is a rape presumed rape scene with Ed Harris and Rachel Wood. And like at that point, I wasn't sure whether I was watching a show that was about the sexualization of violence in media, which is what it seems like it's probably going to be,
 
 [00:21:02] Adam:  
-right?
+Right?
 
 [00:21:02] Will:  
 Or if it was using it was a show that was using the conversation about sexualization of violence in media to show sexualization and violence in the media.
@@ -788,7 +788,7 @@ so this is a capsule
 encapsulated thing,
 
 [00:23:51] Will:  
-yeah.
+Yeah.
 
 [00:23:51] Norm:  
 And HBO did come in and stop production a year and a half ago at around episode six, so they did reshoots, but everything after episode six has their renewed focus in their story.
@@ -812,7 +812,7 @@ the piano playing robot, the player piano that plays without a program. I mean, 
 That's the incredible acting [unclear: chat]. Like, how does Evan Rachel Wood bump into the drop the can? At the same place in the same time. I mean,
 
 [00:25:02] Adam:  
-oh, so let me actually. I'll give you one that's going to be a little bit of a spoiler for you, but with Thandie Newton, there's a sequence later on. I think it's episode three or
+Oh, so let me actually. I'll give you one that's going to be a little bit of a spoiler for you, but with Thandie Newton, there's a sequence later on. I think it's episode three or
 
 [00:25:02] Unknown:  
 four. Four,
@@ -893,7 +893,7 @@ and then she realizes that you know it's futile. because like.
 I’ve been here before. So I mean, the, like at the core of it, this is about dehumanizing people and free will, right? The humans are clearly the monsters,
 
 [00:27:06] Adam:  
-right?
+Right?
 
 [00:27:08] Will:  
 They're dehumanizing repeatedly, repeatedly,
@@ -923,7 +923,7 @@ With anyone else, with any other production side, I would say, yeah, that's abso
 Absolutely. Now, so there's something else that happened when I started watching this. This weekend, a second time with Julia is, and I had this too with Breaking Bad. Watching episode one of Westworld, I was astounded by how much storytelling they get done in that first episode. So I sort of binged and watched the whole thing. I watched the first five episodes while I was traveling this week in New York and Connecticut and Boston and everywhere else. And
 
 [00:28:24] Will:  
-oh, were you traveling? I hadn't heard.
+Oh, were you traveling? I hadn't heard.
 
 [00:28:25] Adam:  
 And I so you know you finish five episodes, you've got this sort of whole melange in your head of what happened, and then you re I rewatched the first episode and I was like, holy cow! I can't believe how much territory they cover in this one 58 minute episode,
@@ -938,13 +938,13 @@ and it doesn't feel like they're shoveling a lot of narrative past you and givin
 The best part is they also do it without going the logical way of telling you the guest perspective. They save that for episode two,
 
 [00:28:55] Adam:  
-right?
+Right?
 
 [00:28:55] Norm:  
 When they walking through the guest orientation process, the way that you can just onboard information,
 
 [00:29:01] Adam:  
-yeah.
+Yeah.
 
 [00:29:01] Norm:  
 That's not in the first episode,
@@ -971,7 +971,7 @@ Episodes I haven’t seen yet?
 No, no, no. Even so
 
 [00:29:18] Adam:  
-there's a fan theory. Well,
+There's a fan theory. Well,
 
 [00:29:20] Norm:  
 before we spoil, Will, you get the choice here. You get to make a choice. Neo, get like Neo. You get to.
@@ -1043,7 +1043,7 @@ That's great.
 So. So it's he has he pulls Evan Rachel Wood off by herself and something like clearly foreshadows that something is up with what's happening with her and what he's done
 
 [00:31:13] Adam:  
-oh Jeffrey Wright yeah
+Oh Jeffrey Wright yeah
 
 [00:31:14] Will:  
 yeah is it Jeffrey Wright Bernard yeah yeah
@@ -1061,7 +1061,7 @@ Yep.
 she has her clothes on so you know something's weird
 
 [00:31:23] Norm:  
-yeah
+Yeah
 
 [00:31:24] Will:  
 and at the end he tells her to erase all memory of that conversation
@@ -1121,7 +1121,7 @@ Yeah,
 please, please do,
 
 [00:32:17] Adam:  
-yes, vote,
+Yes, vote,
 
 [00:32:17] Will:  
 for the love of God, go vote,
@@ -1214,7 +1214,7 @@ Yeah.
 Even though I still don't want this to be true, it would posit that his so William's friend Logan is really the asshole. He is the he is. I guess
 
 [00:33:58] Will:  
-he's the troll. He’s the online troll.
+He's the troll. He’s the online troll.
 
 [00:33:59] Adam:  
 They describe to you. They describe to you the two the two polar ends of the visitor's morality. William is the one who has a moral compass and doesn't want to just. Rape or kill everything. Logan is the one who does and actively does kill lots and like screws every guy.
@@ -1274,7 +1274,7 @@ kind of.
 So they own your
 
 [00:36:01] Will:  
-well half of it. at least.
+Well half of it. at least.
 
 [00:36:02] Norm:  
 They own your DNA.
@@ -1298,7 +1298,7 @@ And you have Rodrigo Santoro, who's a host robot. He's the bandit.
 Mm-hmm.
 
 [00:36:12] Norm:  
-he looks a lot like Logan.
+He looks a lot like Logan.
 
 [00:36:21] Will:  
 I think that's a stretch.
@@ -1379,13 +1379,13 @@ Yeah. Bernard. Okay.
 And nerd writer did a wonderful, wonderful video on YouTube, which I've watched twice now, of a detailed breakdown of the scene from episode four of Hopkins' acting. And they really take you through how a great actor layers in narrative to lines, and they show how Hopkins, with these incredibly long pauses, runs through multiple emotional arcs, multiple decision trees in his head to add a level of narrative complexity and malevolence and fascinating storyline to the to what is still a wonderfully written scene. But Hopkins deepens it times five. Yeah,
 
 [00:37:51] Norm:  
-absolutely.
+Absolutely.
 
 [00:37:52] Will:  
 So the other thing from the second episode that I wanted to go back and watch again is the scene with Anthony Hopkins and the young boy,
 
 [00:37:52] Norm:  
-yeah,
+Yeah,
 
 [00:37:52] Will:  
 who's a visitor,
@@ -1406,7 +1406,7 @@ And that’s a perfect guess.
 You think he's a host? I assumed he was a visitor.
 
 [00:38:11] Norm:  
-No, no, no. it's revealed in episode six that he is. He is Anthony Hopkins as young boy created by his partner as a gift to him, and the face opens up and everything.
+No, no, no. It's revealed in episode six that he is. He is Anthony Hopkins as young boy created by his partner as a gift to him, and the face opens up and everything.
 
 [00:38:20] Will:  
 Oh, it’s pretty fucked up.
@@ -1556,7 +1556,7 @@ Yeah we have some footage finally from our trip to Australia. I think we can say
 Peter Jackson has one of the world's most impressive collection of movie props and memorabilia, and we got to look at a few. Really amazing pieces. Yeah,
 
 [00:42:18] Norm:  
-yeah.
+Yeah.
 
 [00:42:18] Will:  
 Cool. Okay. See you guys next week.

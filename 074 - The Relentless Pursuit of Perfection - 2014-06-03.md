@@ -116,7 +116,7 @@ We're talking about late '70s, before ET.
 This is before ET, and it's pretty clear the design of one of his final cute aliens. If you just chop off the head a little, chop off a little part of the head, it's like almost exactly ET,
 
 [00:02:29] Norm:  
-glowing fingers and everything.
+Glowing fingers and everything.
 
 [00:02:31] Adam:  
 And it's just Baker's Twitter account is phenomenal.
@@ -200,7 +200,7 @@ Got gotta visit his shop.
 Yes,
 
 [00:04:53] Norm:  
-gotta visit his shop.
+Gotta visit his shop.
 
 [00:04:54] Adam:  
 Yeah, What you gotta do is visit the Frankenstein lab in his house.
@@ -788,7 +788,7 @@ As long as it's constructive, constructive feedback is good,
 Right.
 
 [00:29:37] Will:  
-negative or positive.
+Negative or positive.
 
 [00:29:38] Adam:  
 So, 15 year olds need not apply with their internet anger and vitriol.

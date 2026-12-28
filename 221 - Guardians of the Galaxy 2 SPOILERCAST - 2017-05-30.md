@@ -71,10 +71,10 @@ forest in San Francisco
 Yeah,
 
 [00:01:36] Will:  
-well, so
+Well, so
 
 [00:01:37] Adam:  
-that got dark in a hurry. Sorry about that.
+That got dark in a hurry. Sorry about that.
 
 [00:01:38] Norm:  
 Sneak into a golf course.
@@ -113,13 +113,13 @@ They teach them tricks.
 Yeah,
 
 [00:02:16] Adam:  
-exactly. That's the best.
+Exactly. That's the best.
 
 [00:02:16] Will:  
 So speaking of tricks,
 
 [00:02:16] Adam:  
-yeah,
+Yeah,
 
 [00:02:16] Will:  
 I think we've finally all seen
@@ -194,7 +194,7 @@ Yes, Monday morning.
 Norm, you saw it a couple weeks ago, and it came out.
 
 [00:03:12] Norm:  
-it's been a couple weeks ago. Yeah, only the once though.
+It's been a couple weeks ago. Yeah, only the once though.
 
 [00:03:14] Will:  
 I joked at the end of the last episode that I hated it, but I absolutely - that's absolutely untrue.
@@ -218,7 +218,7 @@ Yes.
 And you end up with a little bit of a dissonance on the sequel sometimes, and this movie had none of that. Like I felt like they really nailed every part of what I liked about the original, and kind of just amped it up a little bit,
 
 [00:03:59] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:03:59] Norm:  
 and then gave it some heart and. And didn't let secondary characters fall by the wayside.
@@ -254,7 +254,7 @@ Well, they're character pieces.
 Yeah, I think in many ways it's a really small story. I think some of the complaints, if there are any, that I've read, is that there is it plods and that there's not big things happening. But I'm totally fine with it. They exist in such a fantastical universe, even for they go to a place, they leave a place. That is essentially the plot of the story,
 
 [00:05:01] Adam:  
-right?
+Right?
 
 [00:05:01] Norm:  
 And so there's so much creativity and so much artistry to see and so many fantastical characters that they get to bring just in that simple plot that it can take its time.
@@ -263,7 +263,7 @@ And so there's so much creativity and so much artistry to see and so many fantas
 Yeah, and the and actually, you said that take its time. That's another thing that I really appreciated. I kept on noticing these moments of sort of aesthetic transcendence is the way I'll describe it. There be moments in which all this shit is happening, and James Gunn is the director. Yeah, James Gunn will cut to a character just standing there, realizing something, dealing with something quiet, and it'll take this moment that movies so that like. Let's just say, Bayhem would does not take
 
 [00:05:31] Will:  
-well, right? And yeah,
+Well, right? And yeah,
 
 [00:05:31] Adam:  
 it's such a peaceful, lovely respite, and that's a repeated refrain within the film. This kind of silent part.
@@ -317,7 +317,7 @@ Do you wonder if like the editors of the trailers know that they have? Well, the
 So they cast somebody that looks like Megan Fox five years ago, and they cast somebody that's gonna look like Megan Fox in like eight years. Like I just
 
 [00:08:27] Adam:  
-oh. The thing about the Transformers trailer, I know we're driving off the road here, but the thing about the Transformers trailer I find hilarious is all these shots of Marky Mark like rolling out of the way while giant building size monsters roll around him, and somehow it's basically. I was thinking, oh, this is the kind of movie ants would tell themselves living around humans. It's like every time an ant escapes, it's like I escape because I'm the chosen.
+Oh. The thing about the Transformers trailer, I know we're driving off the road here, but the thing about the Transformers trailer I find hilarious is all these shots of Marky Mark like rolling out of the way while giant building size monsters roll around him, and somehow it's basically. I was thinking, oh, this is the kind of movie ants would tell themselves living around humans. It's like every time an ant escapes, it's like I escape because I'm the chosen.
 
 [00:08:52] Will:  
 And the other thing, the plot that they set up in that trailer is literally the same exact plot from I think. All four pre-existing Transformers movies.
@@ -386,7 +386,7 @@ she was just the bad kid.
 Yeah, the bad kid.
 
 [00:11:25] Will:  
-it was a good, good, good kid, bad kid.
+It was a good, good, good kid, bad kid.
 
 [00:11:28] Adam:  
 And then, so Gamora is going after Nebula, and Nebula responds with, " Here's how shitty my childhood was."
@@ -398,7 +398,7 @@ Yeah.
 And I turned on a dime.
 
 [00:11:36] Norm:  
-you just wanted to win
+You just wanted to win
 
 [00:11:37] Adam:  
 I love it when movies give you that kind of turn of like, " Oh, I'm seeing this is how I see things," and then someone says one thing, and you're like, "oh.
@@ -410,7 +410,7 @@ There's no way you could have related to that at all, Adam."
 Well, but like it was one of those things in the trailer. I saw. Okay, they have Yondu is going to be part of the. They're bringing everybody from the first movie into the team. I was like, oh, this isn't. This is I don't want the bad guys to be the good guys now that's a bad trope and then they totally earned it like that that whole I had the same reaction I saw that I was like oh this was a fucked up childhood for both of them in a really specific like relatable way
 
 [00:11:48] Adam:  
-right
+Right
 
 [00:11:48] Will:  
 that retconned both of those performances in the first movie and made them better as a result of this movie
@@ -419,25 +419,25 @@ that retconned both of those performances in the first movie and made them bette
 and set up the villain like the villain what's gonna involve us in the villain oh he wants to destroy the universe that's not as involving for us as the audience as he was a really screwed up dad
 
 [00:12:18] Will:  
-yeah yeah
+Yeah yeah
 
 [00:12:18] Adam:  
 right that's the one that makes us like hate him that's what makes him the worst villain when he comes up in the future movie also the whole rocket Yondu
 
 [00:12:42] Will:  
-oh that was amazing
+Oh that was amazing
 
 [00:12:42] Adam:  
 mind blowing.
 
 [00:12:43] Norm:  
-they're the same person
+They're the same person
 
 [00:12:43] Will:  
-yeah
+Yeah
 
 [00:12:43] Norm:  
-yeah
+Yeah
 
 [00:12:43] Adam:  
 what's that
@@ -446,10 +446,10 @@ what's that
 they're the same
 
 [00:12:43] Adam:  
-right
+Right
 
 [00:12:43] Norm:  
-yes
+Yes
 
 [00:12:47] Adam:  
 that that yeah I mean
@@ -506,7 +506,7 @@ Also in Fast and the Furious for the record.
 Oh really?
 
 [00:13:53] Norm:  
-Yeah, I guess. he is, yeah.
+Yeah, I guess. He is, yeah.
 
 [00:13:54] Adam:  
 Can we just talk about Kurt Russell for a second?
@@ -575,7 +575,7 @@ Yeah, wow. He's the guy in the twenty second Jump Street, the football player.
 Oh,
 
 [00:15:10] Norm:  
-yeah.
+Yeah.
 
 [00:15:16] Will:  
 Oh, yeah. He does look just like him.
@@ -605,7 +605,7 @@ Companies come in as part of the process.
 This isn't a conspiracy theory. It's totally true. Right. But what the shot? So the shot we're talking about is you get to see young Kurt Russell before he has conceived Chris Pratt's character,
 
 [00:15:58] Norm:  
-yes, Peter Quill,
+Yes, Peter Quill,
 
 [00:15:59] Unknown speaker:  
 Star Lord,
@@ -710,7 +710,7 @@ I loved. Hold on.
 Gesundheit.
 
 [00:19:37] Adam:  
-Excuse me. I loved the fact that Drax laughed so much. This is something I've talked about before. People don't laugh in movies or television or media. In fact, I submit, as I have before, Julia Louis-Dreyfus is one of the few actresses that openly, ha, ha, ha, ha, laughs in Seinfeld, at New Adventures of Old Christine. Veep. She laughs, and to see Bautista getting, I got to meet him last year and spend a day with him, and I found him to be one of the nicest, most. Gentle, intelligent, amazing actors I've spent time with, and then to watch this film and watch how much he got to play with and do in the film - absolutely delightful. I actually I didn't mind that there wasn't a super badass in the group because I was so emotionally invested in each of the characters.
+Excuse me. I loved the fact that Drax laughed so much. This is something I've talked about before. People don't laugh in movies or television or media. In fact, I submit, as I have before, Julia Louis-Dreyfus is one of the few actresses that openly, ha, ha, ha, ha, laughs in Seinfeld, at New Adventures of Old Christine. Veep. She laughs, and to see Bautista getting, I got to meet him last year and spend a day with him, and I found him to be one of the nicest, most gentle, intelligent, amazing actors I've spent time with, and then to watch this film and watch how much he got to play with and do in the film - absolutely delightful. I actually I didn't mind that there wasn't a super badass in the group because I was so emotionally invested in each of the characters.
 
 [00:20:31] Will:  
 Yeah, I mean that's the thing.
@@ -719,7 +719,7 @@ Yeah, I mean that's the thing.
 Well, I think the character that ended up being the surprise revelation was Yondu, like the one that had the biggest turn
 
 [00:20:33] Adam:  
-right
+Right
 
 [00:20:33] Norm:  
 by the end of the film.
@@ -749,7 +749,7 @@ Oh God, Sly Stallone.
 Like I want to see more Ravagers. Yeah,
 
 [00:21:11] Norm:  
-that's a great cameo.
+That's a great cameo.
 
 [00:21:12] Adam:  
 Great cameo and showing up to show everyone how it's done, right?
@@ -770,7 +770,7 @@ An amazing film in which Stallone completely holds his own as an actor, equal to
 Yeah,
 
 [00:21:41] Norm:  
-yeah.
+Yeah.
 
 [00:21:43] Will:  
 The rocket, the whole like each character had a unique like the interesting thing. I bet if you, I want to kind of see the plot because they break, they split up for a while.
@@ -800,7 +800,7 @@ Yeah." Do whatever you want to me.
 to do whatever you want to me, yeah. And that like for a character that is in of every other way so incessantly self like this whole thing kicks off with him stealing something that he shouldn't have stolen. They were being hired to protect, and that it's a it's an interesting arc for him through that through his meeting with Yondu through the time in the prison with Yondu and deciding that oh right okay it's okay to love
 
 [00:22:37] Adam:  
-yes
+Yes
 
 [00:22:38] Will:  
 they taught the and the trash panda joke was also a real high point
@@ -815,13 +815,13 @@ Mary Poppins
 I also loved it when he stole the batteries from the planet of golden Tilda Swintons
 
 [00:22:44] Will:  
-yes
+Yes
 
 [00:22:44] Adam:  
 I know Tilda Swinton isn't in this movie but she, that was a planet
 
 [00:22:51] Will:  
-she's already in the Marvel universe
+She's already in the Marvel universe
 
 [00:22:52] Norm:  
 and bad wigs
@@ -830,7 +830,7 @@ and bad wigs
 and bad wigs
 
 [00:22:54] Norm:  
-yeah
+Yeah
 
 [00:22:55] Will:  
 I like the I loved the video game as Planet Defense thing that was pretty that was the right kind of dumb.
@@ -839,7 +839,7 @@ I like the I loved the video game as Planet Defense thing that was pretty that w
 Really well done
 
 [00:23:01] Will:  
-yeah
+Yeah
 
 [00:23:01] Adam:  
 really like again the other thing that I and look I'm an unqualified fan of this film you know I think if I watched again I might spot some things that I thought were clunky but I just enjoyed sitting through it and Being a passenger along for the ride,
@@ -902,7 +902,7 @@ I cannot wait for that film.
 Wow, I think that comes out like when this comes out this Friday. No, it's this, yeah
 
 [00:24:54] Adam:  
-dude, dude, I am so there.
+Dude, dude, I am so there.
 
 [00:24:54] Norm:  
 Yeah,
@@ -1031,7 +1031,7 @@ Yeah that movie that movie's okay. People should go see it.
 Go see that movie. I think that's a
 
 [00:26:49] Norm:  
-yeah. Any other recommendations for things you guys been watching? I got to give a shout out to Master of None season two.
+Yeah. Any other recommendations for things you guys been watching? I got to give a shout out to Master of None season two.
 
 [00:26:55] Will:  
 That it's really good.
@@ -1043,13 +1043,13 @@ Um,
 I've only watched one episode from season two, but it's New York, I love you.
 
 [00:27:01] Norm:  
-Oh my! you jump right in the…
+Oh my! You jump right in the…
 
 [00:27:02] Adam:  
 [unclear: The Buñuel]-style vignettes,
 
 [00:27:02] Norm:  
-yes,
+Yes,
 
 [00:27:02] Adam:  
 unbelievable, and we have this other one. Julia's been telling me I've got to watch the this dinner party one.
@@ -1091,7 +1091,7 @@ and it's it is astounding.
 Oh, okay.
 
 [00:27:47] Will:  
-it's another theme season. They go into a. They take the team and they go do something that's spy adjacent, and hijinks ensue. It's really good.
+It's another theme season. They go into a. They take the team and they go do something that's spy adjacent, and hijinks ensue. It's really good.
 
 [00:27:57] Adam:  
 Excellent.

@@ -41,7 +41,7 @@ I mean, I feel like when I was just complaining about how much I spent on my lap
 Well, so, oh, go ahead,
 
 [00:02:37] Norm:  
-you don't hate the idea of talking on the phone, like
+You don't hate the idea of talking on the phone, like
 
 [00:02:40] Adam:  
 No, I hate the latency and the lag and the bullshit of the modern phone.
@@ -80,13 +80,13 @@ There's always by trade-offs and stuff like that, and yeah, it is about what wor
 Well, so most -
 
 [00:05:22] Norm:  
-it's the business model.
+It's the business model.
 
 [00:05:23] Will:  
 Most of the problems with their stuff, though, having been on Android recently, just come back, are that they insist on being the defaults for like key pieces of functionality. The fact that I can't say I want Amazon Music or Spotify or random player X to be the default music player and never see your bullshit bad thing again is is is that's on them, and that's a choice that they make, and they do it for business reasons, and it's bad. Anyway,
 
 [00:05:50] Norm:  
-yeah.
+Yeah.
 
 [00:05:50] Will:  
 How's the tour, Adam? You having fun?
@@ -272,10 +272,10 @@ Oh, that sounds really good.
 For me, it's the pies. Like I love the pies. The pumpkin pie is the most Thanksgiving thing in the world, and I usually make two or three of them because like they go. Pumpkin pie moves on Thanksgiving, man. But yeah, that's another one for me. I for always always used to be the can recipe for me, and then maybe 10 or 12 years ago, I started using the America's Test Kitchen one, which is a like it is an exceptional pie recipe, highly recommended. So
 
 [00:17:18] Adam:  
-that's really cool.
+That's really cool.
 
 [00:17:18] Norm:  
-One of the great things that I got to do over Thanksgiving is on one of our free days, we went to visit an antique market, indoor antique market. So it's like a flea market, and I'd never been to one of these before, but a three story building where it's like there are basically stalls, but it's not as it all looks like one really set decorated space, but essentially the like 10 by 10 cubicles of people who bring all their stuff and everything is tagged, and I you know spend like two hours in there just wandering, and everything has every stall has almost its own theme because whatever that collector or whatever that person has accumulated, whatever their specialty is at, and it was. Basically empty the day after Thanksgiving and wandering through that was
+One of the great things that I got to do over Thanksgiving is on one of our free days, we went to visit an antique market, indoor antique market. So it's like a flea market, and I'd never been to one of these before, but a three story building where it's like there are basically stalls, but it's not as it all looks like one really set decorated space, but essentially the like 10 by 10 cubicles of people who bring all their stuff and everything is tagged, and I you know spend like two hours in there just wandering, and everything has every stall has almost its own theme because whatever that collector or whatever that person has accumulated, whatever their specialty is at, and it was basically empty the day after Thanksgiving and wandering through that was
 
 [00:18:08] Will:  
 Oh, yeah.
@@ -335,7 +335,7 @@ Well, I got to enjoy some poutine in Toronto again.
 Squeaky curds?
 
 [00:22:21] Adam:  
-amazing! Such delicious food. Yeah I have not been exploring as much on this tour. There’s been a lot of stuff going on behind the scenes. The Savage EDC One bag the first bunch shipped yesterday. More are shipping out this week, so I've had a tremendous amount to do to get ready for that. There’s been a bunch of other projects that are on the back not the back burner, but again behind the scenes that I've been working on and dealing with. So it's been a very, very work heavy tour. And haven't done a lot of exploring or eating out. I am enjoying the post show meal of like local pizza. Or actually, a couple of nights ago, jeezum crow, where were we? We were.
+Amazing! Such delicious food. Yeah I have not been exploring as much on this tour. There’s been a lot of stuff going on behind the scenes. The Savage EDC One bag the first bunch shipped yesterday. More are shipping out this week, so I've had a tremendous amount to do to get ready for that. There’s been a bunch of other projects that are on the back not the back burner, but again behind the scenes that I've been working on and dealing with. So it's been a very, very work heavy tour. And haven't done a lot of exploring or eating out. I am enjoying the post show meal of like local pizza. Or actually, a couple of nights ago, jeezum crow, where were we? We were.
 
 [00:23:13] Will:  
 You got to look at the back of the guitar, Adam.
@@ -344,7 +344,7 @@ You got to look at the back of the guitar, Adam.
 Yeah, I know it's ridiculous. We were in a place where there was a Chinese restaurant slash pizza joint that had
 
 [00:23:23] Will:  
-oh boy
+Oh boy
 
 [00:23:23] Adam:  
 pizza that was we had a General Tso’s pizza and a crab rangoon pizza and they were unbelievably delicious, like ridiculously good. They served mozzarella sticks deep fried in egg roll dough.

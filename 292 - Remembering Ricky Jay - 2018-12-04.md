@@ -110,7 +110,7 @@ Don't say that.
 I'm sorry.
 
 [00:02:15] Norm:  
-Danica can't know. that.
+Danica can't know that.
 
 [00:02:17] Jeremy:  
 We all know it's true.
@@ -140,10 +140,10 @@ have you guys decided who is going to hold the rules and lay down the law in you
 or is that an organic thing that's already known
 
 [00:03:58] Norm:  
-that's going to be a partnership
+That's going to be a partnership
 
 [00:04:00] Jeremy:  
-it's a partnership
+It's a partnership
 
 [00:04:00] Norm:  
 I think it’s going to be a partnership.
@@ -287,7 +287,7 @@ Yeah, wouldn't I would have a hard time watching that movie not seeing Jim Halpe
 I mean, he's in a bunch of movies now, right?
 
 [00:08:01] Adam:  
-Oh, not seeing Jim Halpert. right?  I see what you're saying.
+Oh, not seeing Jim Halpert. Right?  I see what you're saying.
 
 [00:08:03] Jeremy:  
 Yeah, I mean, he's doing the Bourne thing on Amazon, right?
@@ -341,7 +341,7 @@ The Way of the Gun*.
 Yeah.
 
 [00:08:49] Adam:  
-Oh my God! I really should have known that those two were linked. That is. Awesome,
+Oh my God! I really should have known that those two were linked. That is awesome,
 
 [00:08:55] Norm:  
 but isn’t Jack Reacher?
@@ -488,7 +488,7 @@ Exactly, and that was mostly a practical effect because CG was expensive. And th
 Practical magic effects for the screen,
 
 [00:15:17] Adam:  
-exactly.
+Exactly.
 
 [00:15:18] Jeremy:  
 Wow.
@@ -539,16 +539,16 @@ Really,
 if you once want to know about his  story.
 
 [00:16:38] Adam:  
-and then there's a there's an early '80s there's sorry there's a '90s HBO documentary of a stage show he did called Ricky Jay and His 52 Assistants, which is absolutely worth watching. I mean, the thing that he would do with his card magic, he really appreci-. You know. Ricky Jay, one of his mentors was Dai Vernon, this really important 20th century magician who really advocated a naturalistic style, not a David Copperfield kind of whoa things are happening, but much more of a you know learned from [unclear: card cheats]. So you know these are the magicians that are like you don't move a coin from one hand to the other. Nobody nobody does that. You do the natural things, the things that don't draw your attention, and so that people like Derek DelGaudio, who's also are adepts of that style. When you watch them do stuff, it's twice as mysterious because it just feels you don't see any flourishes of cards like you know doing incredible things. You're just watching the impossible happen by what seems like someone just naturally shuffling cards,
+And then there's a there's an early '80s there's sorry there's a '90s HBO documentary of a stage show he did called Ricky Jay and His 52 Assistants, which is absolutely worth watching. I mean, the thing that he would do with his card magic, he really appreci-. You know. Ricky Jay, one of his mentors was Dai Vernon, this really important 20th century magician who really advocated a naturalistic style, not a David Copperfield kind of whoa things are happening, but much more of a you know learned from [unclear: card cheats]. So you know these are the magicians that are like you don't move a coin from one hand to the other. Nobody nobody does that. You do the natural things, the things that don't draw your attention, and so that people like Derek DelGaudio, who's also are adepts of that style. When you watch them do stuff, it's twice as mysterious because it just feels you don't see any flourishes of cards like you know doing incredible things. You're just watching the impossible happen by what seems like someone just naturally shuffling cards,
 
 [00:17:40] Jeremy:  
-right? Which took 10,000 hours of practice,
+Right? Which took 10,000 hours of practice,
 
 [00:17:42] Adam:  
 precisely. And Ricky Jay and his 52 assistants is that kind of magic interspersed with just the best storytelling about the history of magic. He's an incredible raconteur. He was an incredible raconteur. There's a somebody online who tweets as God,
 
 [00:17:57] Norm, possibly Jeremy:  
-yes.
+Yes.
 
 [00:17:57] Adam:  
 And I love them.
@@ -623,7 +623,7 @@ And the sticker is the antenna. Right.
 No, no, no. The sticker is its own chip with its own coil inside, and it gets a charge by the magnetic field of the active device, like your phone or
 
 [00:21:28] Unknown, possibly Adam or Norm:  
-okay,
+Okay,
 
 [00:21:28] Jeremy:  
 whatever, like your Arduino.
@@ -743,7 +743,7 @@ Right.
 So people like Jeff Koons and Banksy and the auction houses that deal in that art and what it really means to price something
 
 [00:24:46] Unknown speaker (Norm or Jeremy):  
-right
+Right
 
 [00:24:46] Norm:  
 at you know $5 million.
@@ -764,7 +764,7 @@ Because it's absurd. Because you can't, no one watching this could relate. To th
 spending $3 million, $5 million, $10 million, Yes.
 
 [00:25:03] Norm:  
-and the people hawking and the artists who think their work is worth that much, I mean, there's this one plot point I'll talk about in which one of the auctioneers talks, or one of the Sotheby's people says that around Central Park there's high rises, and in these apartment buildings they know for sure that on certain floors there are multiple floors with exact same piece of artwork, like a limited run on the exact same wall$5 million, $10 million each on each floor, because that's what these people barter in. Like, it's what my neighbor has three stories below me because I am in a $50 million apartment building. Well, I got to have that same vase or the same painting.
+And the people hawking and the artists who think their work is worth that much, I mean, there's this one plot point I'll talk about in which one of the auctioneers talks, or one of the Sotheby's people says that around Central Park there's high rises, and in these apartment buildings they know for sure that on certain floors there are multiple floors with exact same piece of artwork, like a limited run on the exact same wall$5 million, $10 million each on each floor, because that's what these people barter in. Like, it's what my neighbor has three stories below me because I am in a $50 million apartment building. Well, I got to have that same vase or the same painting.
 
 [00:25:41] Adam:  
 Seriously,
@@ -890,7 +890,7 @@ Yep.
 Yeah,
 
 [00:30:55] Norm:  
-there are a lot.
+There are a lot.
 
 [00:30:56] Adam:  
 I’ve got space gloves. I've got yeah, I've got early gauntlets that I made when I was. 25. Yeah,
@@ -911,7 +911,7 @@ and.
 Oh.
 
 [00:31:14] Adam:  
-we will have another.
+We will have another.
 
 [00:31:15] Norm:  
 All right, we'll have another episode.

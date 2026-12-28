@@ -89,7 +89,7 @@ challenge extended?
 Okay,
 
 [00:04:02] Adam:  
-yeah, I accept that I am working on two right now.
+Yeah, I accept that I am working on two right now.
 
 [00:04:06] Norm:  
 Yeah, I didn't believe you [unclear: for a second / for a second, for a moment].
@@ -200,7 +200,7 @@ I think it's less actual floor space than San Diego Convention Center, but same 
 And Javits is a gigantic convention center, but a Comic Con stretches it to its absolute limit.
 
 [00:09:50] Kishore:  
-But I tell you, the best part is I've made some. Poor choices as exiting San Diego Comic Con over the years, where it's like, am I going to go to that theme bar and get the twenty-dollar nachos that are like Firefly themed for no reason? But now, when you spill out of this con, you're in New York.
+But I tell you, the best part is I've made some poor choices as exiting San Diego Comic Con over the years, where it's like, am I going to go to that theme bar and get the twenty-dollar nachos that are like Firefly themed for no reason? But now, when you spill out of this con, you're in New York.
 
 [00:10:07] Adam:  
 Yeah, yeah, it’s totally true.
@@ -338,7 +338,7 @@ and it's something that I wasn’t, I mean, I've seen it before in past years, b
 The walk up is fun when you're like walking up to the entrance, especially at the beginning of the day. You're with those people because you're all walking in the New York cadence of walking, as appropriate for New York. But then you're at Constantly at the same stages of light, so I would start talking to people that were in costume walking up. It was so fascinating because they would just spill out all the stories, and like some people like had traveled a long way. Some people had. When you say New York, all the people that are coming from New York Comic Con are coming from all parts of New York. Yeah, I met people from like way out in Long Island to, you know deep. Like I took three or four trains to get here, New Jersey. You know,
 
 [00:19:32] Adam:  
-yeah.
+Yeah.
 
 [00:19:32] Kishore:  
 So I thought it was sort of fascinating the diversity, both geography and in the kinds of people you see there, was absolutely fascinating.
@@ -350,7 +350,7 @@ Yeah, I'm digging. I'm trying to dig up the Instagrams of some of the cosplayers
 Oh, really? Oh, with the
 
 [00:21:01] Norm:  
-yeah, with the horns,
+Yeah, with the horns,
 
 [00:21:02] Kishore:  
 the tribal mask.
@@ -611,7 +611,7 @@ because on the day that I have free, I know the thing that I’m going to gravit
 Well, I also really appreciate that at every con, that the culture of the people that are there is radically different. That these aren't all of a piece. They are each one of them exemplifying different subgroups and different subcultures that are finding each other, and they have such different energy. I thought that the first year we did Crunchyroll,
 
 [00:31:05] Norm:  
-yeah, Expo, yeah, yeah,
+Yeah, Expo, yeah, yeah,
 
 [00:31:06] Adam:  
 Expo, because I had only been to big cons before that, and I thought the little one was just this little con was a beautiful jewel of all these different subgenres. I had no idea.
@@ -620,7 +620,7 @@ Expo, because I had only been to big cons before that, and I thought the little 
 I love the subtle ways they iterate forward too. So I have a number of cosplay friends that would talk about New York Comic Con being tough because people are taking trains in, and like, where do you get into your costume
 
 [00:31:27] Adam:  
-right
+Right
 
 [00:31:27] Kishore:  
 when you're in New York Comic Con?
@@ -683,13 +683,13 @@ Yeah.
 started his Kickstarter. So I want to give a shout out. If you Google a Hagglethorn Hollow,
 
 [00:33:34] Adam:  
-dude, we covered this on Tested, and it's mind blowing.
+Dude, we covered this on Tested, and it's mind blowing.
 
 [00:33:36] Norm:  
 These are this is the height the detailed scenery for tabletop gaming, and they've met their goal. And but they're 17 days to go, and if you want to get in on the first run of sets,
 
 [00:33:47] Adam:  
-you want to get in on this run.
+You want to get in on this run.
 
 [00:33:49] Norm:  
 You should check out.

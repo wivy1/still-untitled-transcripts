@@ -119,13 +119,7 @@ Wow,
 it's very enjoyable.
 
 [00:02:34] Norm:  
-But in terms of things that happened
-
-[00:02:34] Adam:  
-at Comic Con,
-
-[00:02:34] Norm:  
-oh, so when we last recorded podcast, it was a Saturday morning at Comic Con, and after we did the podcast, you did a third incognito walk.
+But in terms of things that happened at Comic Con, oh, so when we last recorded podcast, it was a Saturday morning at Comic Con, and after we did the podcast, you did a third incognito walk.
 
 [00:02:47] Adam:  
 I did.
@@ -149,7 +143,7 @@ Which out of the costumes was the sweatiest one for you?
 Oh, that's a good question. It was definitely that one. It was definitely the spacesuit was the sweatiest by far because the suit of armor was fairly breathable. Chewie is also fairly breathable, yes, but the
 
 [00:03:16] Simone:  
-really is that breathable?
+Really is that breathable?
 
 [00:03:18] Adam:  
 Yeah, it's lightweight. The whole thing weighs like 18 or 19 pounds. It's not that.
@@ -206,7 +200,7 @@ Were they were
 That is a talent.
 
 [00:05:24] Norm:  
-they and then sitting next to her? And by the end of half an hour,
+They and then sitting next to her? And by the end of half an hour,
 
 [00:05:27] Adam:  
 running their fingers through her hair after an hour,
@@ -401,13 +395,13 @@ If anyone, yeah, exactly. Here's the proof.
 But like of of things that shoot stuff at you in, in restrooms. My worst experience - I think it was actually it was at a hacker space here in San Francisco. It was called like Noisebridge, and they had one of those Japanese toilets that yeah,
 
 [00:12:01] Adam:  
-oh bidets
+Oh bidets
 
 [00:12:02] Norm:  
 That.
 
 [00:12:02] Simone:  
-that yeah, that like not a bidet but like one of those that that shoots water up your butt. And I pressed the button and it didn't start, so I was like, " What's what's wrong with it?" Stood up, turned around, and then just like right at my stomach, it just shoots toilet water at me.
+That yeah, that like not a bidet but like one of those that that shoots water up your butt. And I pressed the button and it didn't start, so I was like, " What's what's wrong with it?" Stood up, turned around, and then just like right at my stomach, it just shoots toilet water at me.
 
 [00:12:19] Adam:  
 It's not toilet water. That's already filtered water.
@@ -449,10 +443,10 @@ But I was actually thinking that was one of the ideas that we have for the Swedi
 Yeah,
 
 [00:13:19] Simone:  
-yeah, like a prank. It’s like a petty prank.
+Yeah, like a prank. It’s like a petty prank.
 
 [00:13:22] Adam:  
-What would be funny? Is if you go the water is one, and so is the paper towel dispenser, right? So you set up a paper towel dispenser, so it sits there inconspicuously, and then you go meow. and it starts to put out, and you tear it, and then it starts to just feed more, and you reach out, and when you put your hand under it stops, but when you take your hand away, it still spills paper towels out, and it means that that person probably end up staying in the bathroom. Yeah, it depends upon them. I hate all of the automatic sensor faucets because one, they don't work; two, they all require different amounts of proximity and movement; three, they make me look like I'm an idiot when I go to any sink that doesn't have them because I go and I wave my hands under the faucet and nothing happens, and I realize I've been conditioned against using faucets. This is the modern age where turning on a light bulb has been made more complicated by the Internet of Things, and so has using a faucet.
+What would be funny? Is if you go the water is one, and so is the paper towel dispenser, right? So you set up a paper towel dispenser, so it sits there inconspicuously, and then you go meow, and it starts to put out, and you tear it, and then it starts to just feed more, and you reach out, and when you put your hand under it stops, but when you take your hand away, it still spills paper towels out, and it means that that person probably end up staying in the bathroom. Yeah, it depends upon them. I hate all of the automatic sensor faucets because one, they don't work; two, they all require different amounts of proximity and movement; three, they make me look like I'm an idiot when I go to any sink that doesn't have them because I go and I wave my hands under the faucet and nothing happens, and I realize I've been conditioned against using faucets. This is the modern age where turning on a light bulb has been made more complicated by the Internet of Things, and so has using a faucet.
 
 [00:14:22] Simone:  
 Yes, so now there's an app for you to turn on the water in your faucet.
@@ -560,7 +554,7 @@ or I didn't have enough materials for things, and it's just this really because 
 Yeah,
 
 [00:18:15] Simone:  
-yeah.
+Yeah.
 
 [00:18:16] Norm:  
 I like that you're measuring something to better know it, and also
@@ -596,7 +590,7 @@ Wonder Woman was the costume at Comic Con. All versions of Wonder Woman.
 We walked around for might have been three hours trying to look for every single Wonder Woman toy on display, and then critiquing it between ourselves. Oh,
 
 [00:19:14] Adam:  
-nice.
+Nice.
 
 [00:19:14] Unknown:  
 Yeah.
@@ -704,7 +698,7 @@ The chairs will move.
 They'll take old roller coasters and sync up a VR experience with it,
 
 [00:22:32] Adam:  
-right, right,
+Right, right,
 
 [00:22:32] Norm:  
 right, and enhance it to make it feel like you're riding a dragon or on some type of crazy adventure. Yeah, it's revitalizing.
@@ -773,7 +767,7 @@ So many things I need to watch.
 Oh yeah,
 
 [00:24:23] Simone:  
-yeah. I mean, like even just when I was at Silicon Valley Comic Con and on stage with William Shatner, and I haven't seen Star Trek.
+Yeah. I mean, like even just when I was at Silicon Valley Comic Con and on stage with William Shatner, and I haven't seen Star Trek.
 
 [00:24:32] Adam:  
 There is a lot of Star Trek.
@@ -785,7 +779,7 @@ Yeah, there was a lot of Star Trek people in the audience, and they asked me lik
 Understandable,
 
 [00:24:47] Norm:  
-yeah, and we'll help.
+Yeah, and we'll help.
 
 [00:24:47] Adam:  
 We will help with some unauthorized commentary.
@@ -854,7 +848,7 @@ Okay, okay, I'll stick in there.
 Yeah,
 
 [00:26:56] Norm:  
-it's very heartwarming. There's a lot of heart in that series.
+It's very heartwarming. There's a lot of heart in that series.
 
 [00:26:57] Adam:  
 Yeah, there really is. What's coming up on Tested this week?
@@ -920,7 +914,7 @@ Welcome back to the country you don't come from.
 Yeah,
 
 [00:28:09] Adam:  
-no, it's not like welcome home because you were home. But now you're.
+No, it's not like welcome home because you were home. But now you're.
 
 [00:28:12] Simone:  
 I call both home.

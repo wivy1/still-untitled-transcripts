@@ -113,7 +113,7 @@ But I feel that considering or like I feel that the music I’m listening to is 
 Well, I know. Sure, it doesn't occur to me that that should be something that's that that I feel strongly about being private. But I mean, at the same time, also all sorts of things happens. Like for a few months, my Hamilton album was censored, so every time someone said shit, I heard like a blank spot in the recording. And now, iTunes thinks that I have two copies of Hamilton, and some songs are on one copy, and some songs are in another. So for the last few weeks, it's been impossible for me to listen to Hamilton. In order,
 
 [00:07:07] Norm:  
-oh, because they stack them right. They combine or take out songs, and That’s no good.
+Oh, because they stack them right. They combine or take out songs, and That’s no good.
 
 [00:07:11] Adam:  
 I have no idea what the hell is going on. The fact is, is that I think that I'm relatively smart. I am not a digital native, you know. That's not my generation. But I having used Macs, having been an Apple guy since the early '90s, I really feel like it shouldn't be this difficult for a user like me to figure out how to put music on his effing phone.
@@ -170,7 +170,7 @@ And the staging - I mean, you've seen it. The staging is just incredible. The bl
 Hurricane. I don't ever want to spoil it for anyone, but the staging and you know I've also said this on the podcast. I listened to the album so much before I saw it. I'd worked out most of the blocking in my head,
 
 [00:09:31] Norm:  
-right?
+Right?
 
 [00:09:31] Adam:  
 But the staging of Hurricane is one of the loveliest bits of theater choreography that I have ever seen.
@@ -191,7 +191,7 @@ It's so it's like an opera. So every word of the musical is on the cast recordin
 The other thing is that the actor who plays Hamilton in the tour is frankly a better singer than Lin Manuel Miranda. It's not Lin Manuel Miranda's voice, but
 
 [00:10:26] Adam:  
-right, right, right.
+Right, right, right.
 
 [00:10:27] Norm:  
 Very, it's a very talented singer, and brought more to I think the role than I expected.
@@ -305,7 +305,7 @@ Did you get lost in the moment, or I mean?
 No, I think it was rougher for my camera guy. But I mean, we did parabolas where he just got to play around as well. But it was I mean it was a shoot where we were just supposed to document my experience rather than do something fancy. So I think it was just me having a having an open experience, but it was such a wild feeling. Like in part because it feels like nothing you've ever felt before. Obviously, you're just like so you're laying down in the airplane. At first, you get heavier and heavier when you're going up, and then you just get lighter and you kind of just float up. And what blew my mind was that it felt like, It feels like nothing you’ve ever felt before, but at the same time, it felt really natural. I was like, " Yeah, of course, this is a thing we do. We just like float around." Wow. And it just it actually made me a little bit sad because it was just like, " Yeah, but this is a part of what it's like being human." And then it really isn't.
 
 [00:15:23] Norm:  
-then once gravity hit, then we're bound
+Then once gravity hit, then we're bound
 
 [00:15:27] Simone:  
 by gravity pretty much all the time. Oh yeah. What about you? Adam?
@@ -389,7 +389,7 @@ But I mean it's the same like people when you work a lot and then as soon as you
 Right,
 
 [00:19:47] Adam:  
-indeed. I recently received something in the mail that I want to do a tested video on Norm.
+Indeed. I recently received something in the mail that I want to do a tested video on Norm.
 
 [00:19:55] Norm:  
 Okay.
@@ -419,7 +419,7 @@ This is they call it paper sculpting, and it is I believe a combination of print
 Oh, that's cool. I mean, I want to know about how they got the reference for that, and also how they age the paper. They're making multiple copies. It also makes me think about. Do you remember that story with the replica prop maker who made the Indiana Jones notebook? And mailed it, and then it fell out of the package, and then it went to the university that he worked at, and there, and because that was what the package was labeled, like
 
 [00:20:55] Adam:  
-yes,
+Yes,
 
 [00:20:55] Norm:  
 his fictional university. Yeah,
@@ -509,7 +509,7 @@ I didn't realize when you visit an airplane boneyard, you can. They have like a 
 Sometimes. Sometimes, some not always, and the big boneyard in Tucson actually is where the military parks its old stuff. So no, there is no outlet. They auction stuff off occasionally, and there are some local places that buy that stuff and sell it. But those were all closed over the weekend.
 
 [00:25:11] Norm:  
-Ah, and a lot of those local places. I've walked in a lot of shops that. Repurpose a lot of airplane parts, but they always turn them into like furniture, like propellers that become coffee tables. There's a great one that Kishore and I actually saw, walked into Paris. Ends up being really expensive too when you buy something that's then been turned into a piece of art or furniture.
+Ah, and a lot of those local places. I've walked in a lot of shops that repurpose a lot of airplane parts, but they always turn them into like furniture, like propellers that become coffee tables. There's a great one that Kishore and I actually saw, walked into Paris. Ends up being really expensive too when you buy something that's then been turned into a piece of art or furniture.
 
 [00:25:31] Adam:  
 Yeah. Yeah, but it's beautiful. Like, yeah, it's beautiful stuff. Was when you hold up a piece of an airplane wing, it's always shocking how lightweight it is. I mean, obviously they built optimized for strength and weight, but it's still intense on a physical level to touch it. What's that?
@@ -548,7 +548,7 @@ Does that adult have to be above the age of 21? Am I correct about that?
 I think so. I'm not sure if I have any friends that are below the age of 21.
 
 [00:26:40] Adam:  
-because honestly thing thing thing two, my son, he's a really excellent driver. I'm sure he'd be happy to teach you.
+Because honestly thing thing thing two, my son, he's a really excellent driver. I'm sure he'd be happy to teach you.
 
 [00:26:47] Simone:  
 I don't know if my dignity can do that. I mean, as much as I your kids I mean, yeah, maybe. I had so many friends who were like really sweet and Simone. Like, if you want to practice driving, I'll take you. And I don't know. I just need to get it over with. I'm 26. It's about time.
@@ -644,7 +644,7 @@ Yeah.
 Yes,
 
 [00:30:50] Norm:  
-we feel your proximity
+We feel your proximity
 
 [00:30:51] Simone:  
 and can't wait to see Brain Candy.

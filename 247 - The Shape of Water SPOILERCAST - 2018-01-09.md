@@ -122,7 +122,7 @@ You mean like riding a bus and looking at the rain swirling around the glass?
 Well done, Norm. Norm has done a segue. Wow, it took me. It was the dramatic. Pause you took after to made me look to you and see that smile on your face that I just stole some apple pie Jeff Sessions little glint in your eye
 
 [00:03:07] Will:  
-oh how dare you
+Oh how dare you
 
 [00:03:08] Adam:  
 I'm just a little possum
@@ -131,10 +131,10 @@ I'm just a little possum
 that is not nice I'm going to turn you down.
 
 [00:03:13] Adam:  
-we went down a rabbit hole of watching a lot of Kate McKinnon this weekend watching her Jeff Sessions impression watching her Gal Gadot impression
+We went down a rabbit hole of watching a lot of Kate McKinnon this weekend watching her Jeff Sessions impression watching her Gal Gadot impression
 
 [00:03:20] Will:  
-oh it's great
+Oh it's great
 
 [00:03:21] Adam:  
 I can't get enough of Kate McKinnon
@@ -143,13 +143,13 @@ I can't get enough of Kate McKinnon
 she so she's we my daughter has been sick now for like a week and a half so we've watched a lot of children's TV in the Smith household and she's the voice of the new Miss Frizzle on Magic School Bus
 
 [00:03:23] Adam:  
-yeah
+Yeah
 
 [00:03:23] Will:  
 on the Netflix Magic School Bus and that show is a delight I know there was controversy about them sexing up Miss Frizzle for whatever reason
 
 [00:03:41] Adam:  
-yeah
+Yeah
 
 [00:03:41] Will:  
 and
@@ -167,7 +167,7 @@ oh that's awesome yeah I love hearing that
 good good science and like my daughter loves it she doesn't care that she's learning stuff she's really it's really good
 
 [00:03:51] Norm:  
-well have you watched that Black Mirror episode about child rearing
+Well have you watched that Black Mirror episode about child rearing
 
 [00:03:55] Will:  
 No,
@@ -176,7 +176,7 @@ No,
 Oh, which?
 
 [00:03:56] Norm:  
-there's a new one this season.
+There's a new one this season.
 
 [00:03:56] Will:  
 Norm,
@@ -266,7 +266,7 @@ Robert Patrick,
 Robert Pattinson is sparkly, sparkly Terminator.
 
 [00:05:58] Adam:  
-I don't think Cedric Diggory is. Going to make a good Terminator,
+I don't think Cedric Diggory is going to make a good Terminator,
 
 [00:06:00] Will:  
 but he's running and it's such a mechanical, like the mechanism is repeated in a way that humans don't do when they run.
@@ -278,7 +278,7 @@ It really is about that that weird gap between Uncanny Valley, and they went way
 Also, the season opener for this year's Black Mirror, which is a Star Trek,
 
 [00:06:35] Norm:  
-yes,
+Yes,
 
 [00:06:36] Adam:  
 starring Meth Damon. What's his name?
@@ -296,7 +296,7 @@ The poor guy.
 He was just in Breaking Bad, just that one season. Yeah, Neo-Nazi.
 
 [00:06:46] Adam:  
-he was amazing in Breaking Bad.
+He was amazing in Breaking Bad.
 
 [00:06:48] Norm:  
 and Fargo season two.
@@ -335,10 +335,10 @@ No, I mean, look, it's the way Black Mirror works is you're watching episodes, a
 Yeah,
 
 [00:07:23] Will:  
-yeah. If you need that in your life right now,
+Yeah. If you need that in your life right now,
 
 [00:07:43] Norm:  
-well, the reason I bring it up,
+Well, the reason I bring it up,
 
 [00:07:45] Adam:  
 The very first season, this the first episode has a very it's a very positive.
@@ -347,7 +347,7 @@ The very first season, this the first episode has a very it's a very positive.
 It ends in a great great note. Ends in a really
 
 [00:07:49] Adam:  
-amazing.
+Amazing.
 
 [00:07:49] Norm:  
 They've called it like. A great pilot for a potential television show because it has an idea that you haven't really seen.
@@ -368,10 +368,10 @@ Used to be you had to go to BBCA or something like that.
 Netflix is paying for them. So the reason I bring up that one episode about raising a child,
 
 [00:08:09] Adam:  
-oh yeah,
+Oh yeah,
 
 [00:08:09] Will:  
-yeah,
+Yeah,
 
 [00:08:10] Adam:  
 I haven't seen that,
@@ -431,7 +431,7 @@ They would have to have all the agency in the implementation of that technology.
 Like we turned off. Like, Gina and I had a big conversation about this because when our daughter turned, when she started expressing desires, right? That that to me, that's when I stopped doing a bunch of dads because it felt creepy, like I was telling somebody else's stories instead of telling mine, right? And it's when we turned off the nursery camera, we took the nursery camera out because it felt like,
 
 [00:09:03] Norm:  
-yeah,
+Yeah,
 
 [00:09:03] Will:  
 yeah, it felt like she a she wasn't likely to suffocate in her sleep from laying the wrong way in the bed, but b she was a person and she deserves that privacy.
@@ -494,7 +494,7 @@ Really? Oh, it's been great for us.
 Yeah, and Drew Curtis has a practice in which whenever he and I have a meeting in a different in a city,
 
 [00:11:18] Will:  
-yeah,
+Yeah,
 
 [00:11:18] Adam:  
 that morning he'll text me his loca he'll share with me his location.
@@ -518,7 +518,7 @@ Yeah, I don't.
 I always feel like when I get picked up at the airport,
 
 [00:11:43] Will:  
-you got stuff to hide, Norm.
+You got stuff to hide, Norm.
 
 [00:11:45] Norm:  
 No, I'm picked up at the airport. Well,
@@ -581,7 +581,7 @@ Yeah, that's not the movie we're talking about.
 Okay,
 
 [00:12:30] Adam:  
-no, we talking about Shape of Water.
+No, we talking about Shape of Water.
 
 [00:12:32] Will:  
 I said I was going to go see it last weekend, and then I canceled because I'm a lame person. So let's talk about this.
@@ -692,7 +692,7 @@ Well, let's do a couple minutes of non-spoilery talk. It's been so the backgroun
 He said it to me. It was his version of Creature from the Black Lagoon,
 
 [00:14:56] Norm:  
-right? And that movie and that creature is probably one of the most influential creatures for special effects artists and horror directors. It's
+Right? And that movie and that creature is probably one of the most influential creatures for special effects artists and horror directors. It's
 
 [00:15:04] Will:  
 Creature from the Black Lagoon, the thing that Alan Moore did the comic for in the '90s, early 2000s.
@@ -791,7 +791,7 @@ Mm hmm.
 But like I saw Hellboy in the theater. I saw Hellboy, and I was like, " This is this is an amazing filmmaker." Pan's Labyrinth was like I walked out of that movie just wrecked,
 
 [00:17:04] Adam:  
-yeah.
+Yeah.
 
 [00:17:04] Will:  
 And you kind of never know what you're. It's like Danny Boyle; you never know you're going to get when you go see a Guillermo film.
@@ -824,7 +824,7 @@ I mean, if you yeah, if you think about like Pans, there is a child looking for 
 looking to also make sense out of a senseless war world out of nonsense and fairy tales,
 
 [00:18:59] Will:  
-yeah.
+Yeah.
 
 [00:18:59] Adam:  
 You know the little girl. I think of the little girl holding the red shoe in Pacific Rim as the centerpiece of that movie.
@@ -893,7 +893,7 @@ Last year, yeah, just last year.
 Okay,
 
 [00:20:24] Norm:  
-yeah,
+Yeah,
 
 [00:20:26] Adam:  
 yeah, yeah, because it didn't win anything last night, and it's an amazing movie.
@@ -914,7 +914,7 @@ it's a masterpiece. Holy cow, is that movie great? And a significant portion of 
 He plays Caesar still,
 
 [00:20:42] Adam:  
-yeah, yeah. And he's played Caesar for the all three of those movies. He also famously played King Kong. He played Snoke in the Last Jedi. Played Gollum in the Lord of the Rings, and the industry and the culture is still trying to figure out how to award people. Right, he hasn't been nominated for anything, even though he's recognized as a great actor. Doug Jones, too. Has been a muse for Guillermo since the beginning of his career. He's played many of the big monsters in his films, and he's an incredible physical performer. So much so that it's actually his voice that it's his voice in Hellboy too, not David Hyde Pierce.
+Yeah, yeah. And he's played Caesar for the all three of those movies. He also famously played King Kong. He played Snoke in the Last Jedi. Played Gollum in the Lord of the Rings, and the industry and the culture is still trying to figure out how to award people. Right, he hasn't been nominated for anything, even though he's recognized as a great actor. Doug Jones, too. Has been a muse for Guillermo since the beginning of his career. He's played many of the big monsters in his films, and he's an incredible physical performer. So much so that it's actually his voice that it's his voice in Hellboy too, not David Hyde Pierce.
 
 [00:20:42] Will:  
 Right.
@@ -989,7 +989,7 @@ Oh.
 It was written for her, and whereas Guillermo in one of his filmmaking processes writes biographies for all of his characters, like full stats, like what people think of them, what their favorite thing is, here is their life story as dossiers to give to the actors, he didn't do it. For this character, for Sally Hawkins, because he knew that Sally, because it was her,
 
 [00:24:08] Will:  
-she would get the character,
+She would get the character,
 
 [00:24:09] Norm:  
 she would get it, and she would bring more to it than he could ever write out for her.
@@ -1001,7 +1001,7 @@ So there is this great moment. Now we're getting to spoilers.
 Yeah,
 
 [00:24:19] Will:  
-yeah. So if you don't want to get spoiled, like I am about to get spoiled,
+Yeah. So if you don't want to get spoiled, like I am about to get spoiled,
 
 [00:24:21] Adam:  
 stop now. But Will is gonna get spoiled.
@@ -1112,7 +1112,7 @@ what's that?
 In some of the quirk,
 
 [00:27:13] Adam:  
-yeah, yeah, and the aesthetics feel a little like.
+Yeah, yeah, and the aesthetics feel a little like.
 
 [00:27:18] Will:  
 Who shot this? Who is the DP?
@@ -1196,7 +1196,7 @@ Oh.
 And it's all cracked, and the production designer painted it on the wall, and it's all falling apart. But that's just. There,
 
 [00:29:57] Adam:  
-awesome.
+Awesome.
 
 [00:29:57] Norm:  
 Yeah.
@@ -1211,7 +1211,7 @@ Yes.
 Remember
 
 [00:30:28] Will:  
-they have the two opposites. They pull it back and forth.
+They have the two opposites. They pull it back and forth.
 
 [00:30:28] Unknown speaker:  
 Yes.
@@ -1307,10 +1307,10 @@ Michael Shannon. Are you Michael Shannon from Walking Dead and
 from Man of Steel, Boardwalk Empire? Yeah,
 
 [00:33:15] Will:  
-yeah,
+Yeah,
 
 [00:33:15] Adam:  
-yeah. So go see Shape of Water.
+Yeah. So go see Shape of Water.
 
 [00:33:15] Norm:  
 Yeah.

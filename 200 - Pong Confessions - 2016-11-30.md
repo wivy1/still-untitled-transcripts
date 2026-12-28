@@ -128,13 +128,13 @@ some moves.
 I have some moves, but no, I'm definitely not. I mean, I'm not a great ping pong player in any way. He was pretty great, and but it was just like he just like crushed me in a way that I felt when I was a kid and I lost in a game, and it was just like not fun because usually I'm a pretty good loser. But
 
 [00:05:27] Adam:  
-no, there's different kinds of players. Willie Mosconi is a famous pool player from the early part of the 20th century, and one of the things he said was, " Um, it's not about winning; it's about breaking your opponent's spirit."
+No, there's different kinds of players. Willie Mosconi is a famous pool player from the early part of the 20th century, and one of the things he said was, " Um, it's not about winning; it's about breaking your opponent's spirit."
 
 [00:05:37] Simone:  
 No,
 
 [00:05:37] Norm:  
-yes,
+Yes,
 
 [00:05:40] Simone:  
 the meanest thing I’ve ever heard.
@@ -161,7 +161,7 @@ Right. No, that's what he's talking about.
 Wow. I mean, that's in that scenario, you're playing 49. You're gonna sink 49 of the balls, right? And so it's about the it's not about winning. It's about the duration.
 
 [00:06:34] Adam:  
-It's the duration. Yeah. No, it's waiting for. Yeah. No. it This is why. This is why. I was never ever going to be a truly great pool player. I just…
+It's the duration. Yeah. No, it's waiting for. Yeah. No. It This is why. This is why. I was never ever going to be a truly great pool player. I just…
 
 [00:06:43] Simone:  
 because you're too nice.
@@ -179,7 +179,7 @@ I have been in the past and not a great loser. I am a much better loser now.
 Yeah,
 
 [00:06:55] Adam:  
-yeah.
+Yeah.
 
 [00:06:56] Norm:  
 Didn't answer the question.
@@ -275,7 +275,7 @@ level spin. Yeah, we had the Summer Olympics this year, I believe, and one of th
 I can't get enough of those photos of tennis players in the middle of hits, their faces all contorted,
 
 [00:10:35] Norm:  
-oh yeah,
+Oh yeah,
 
 [00:10:36] Adam:  
 and the text is something like blah, blah, blah.
@@ -323,7 +323,7 @@ It uses the nature of the electronics that construct the game to initiate the be
 It's like when computer scientists made it out of oscilloscopes like games out of
 
 [00:11:43] Adam:  
-right
+Right
 
 [00:11:43] Norm:  
 scientific equipment. Yeah.
@@ -530,7 +530,7 @@ Beautiful sculptures from Mike Hill. Yeah, these are all from his man cave, whic
 I just think it's such a different level when you exhibit your own art collection at a museum. That’s just like you've made it. You haven't only made it. You've made it. Like you're way ahead of all of us. Yeah,
 
 [00:18:11] Norm:  
-it's like you're a guest curator, but it's all your stuff.
+It's like you're a guest curator, but it's all your stuff.
 
 [00:18:14] Simone:  
 It's all your stuff. Yeah, I'm just going to open up my living room and make that into an art exhibit.
@@ -578,10 +578,10 @@ Listen, L. A. isn't a city that has a kind of, it doesn't have an architectural 
 I will say that. I mean, every time I've been in L. A. I've had a lot of fun. Like it's a really fun city to be in. But
 
 [00:20:22] Adam:  
-yeah,
+Yeah,
 
 [00:20:23] Norm:  
-it's not about living there.
+It's not about living there.
 
 [00:20:24] Simone:  
 Yeah, I just wouldn't want to live there.
@@ -593,7 +593,7 @@ Oh no, I will at some point.
 Yeah,
 
 [00:20:28] Adam:  
-totally. Absolutely.
+Totally. Absolutely.
 
 [00:20:29] Simone:  
 No, don't leave us, Adam.
@@ -917,13 +917,13 @@ this year this is the most how how what's the
 circumference of the earth
 
 [00:29:10] Adam:  
-yeah thanks every from Budapest London all through the United States and to New Zealand and Australia so
+Yeah thanks every from Budapest London all through the United States and to New Zealand and Australia so
 
 [00:29:18] Norm:  
 I think it's more than the circumference of the earth
 
 [00:29:20] Simone:  
-yeah yeah yeah yeah I wonder how many times
+Yeah yeah yeah yeah I wonder how many times
 
 [00:29:23] Adam:  
 the diameter this the circumference of the earth is about 22,000 miles okay yeah so
@@ -953,7 +953,7 @@ I organize. Do you? I did. Yeah, even though I haven't been home for like a week
 Yeah,
 
 [00:30:05] Simone:  
-yeah,
+Yeah,
 
 [00:30:06] Norm:  
 I love reorganizing.
@@ -965,7 +965,7 @@ Pulling everything out, putting it back in.
 Yep,
 
 [00:30:09] Adam:  
-yeah. I did this in the shop yesterday. I built a new back wall shelf that and that supplies all my sanders with what they need.
+Yeah. I did this in the shop yesterday. I built a new back wall shelf that and that supplies all my sanders with what they need.
 
 [00:30:16] Simone:  
 Yeah, good job.
@@ -1025,10 +1025,10 @@ Yeah, man.
 Never knew they were front yards bigger than the square space, square footage of the actual house itself. Like,
 
 [00:30:59] Adam:  
-yeah,
+Yeah,
 
 [00:30:59] Norm:  
-um, incredible.
+Um, incredible.
 
 [00:31:02] Adam:  
 Yeah.
@@ -1049,7 +1049,7 @@ Everywhere I go. Could I live here?
 Yeah.
 
 [00:31:14] Norm:  
-And then I love walking through downtown, and there's like real estate companies. I always look at the windows and take you know and look at oh prices of houses. what can you get what? That's how much that costs here.
+And then I love walking through downtown, and there's like real estate companies. I always look at the windows and take you know and look at oh prices of houses. What can you get what? That's how much that costs here.
 
 [00:31:24] Simone:  
 Such a grownup.
@@ -1136,7 +1136,7 @@ He does. Yeah, he does. I've had figures that stand in the living room that, yea
 Hmm, it's good.
 
 [00:32:49] Adam:  
-it's really good.
+It's really good.
 
 [00:32:52] Simone:  
 Yeah. Do you store a lot of your things at home?
@@ -1184,7 +1184,7 @@ Sometimes, like oh, could you know, where can we get a fake butt?
 Yeah,
 
 [00:33:57] Adam:  
-yeah. You should talk to me about that because I. You should talk to me because number one, I'm actually, like Alamo Drafthouse reached out to me the other day and said, " Do you have a mannequin we could borrow?" And I said, " I've got a mannequin you can have." I hate mannequins.
+Yeah. You should talk to me about that because I. You should talk to me because number one, I'm actually, like Alamo Drafthouse reached out to me the other day and said, " Do you have a mannequin we could borrow?" And I said, " I've got a mannequin you can have." I hate mannequins.
 
 [00:34:08] Simone:  
 Yeah, they're kind of terrifying.
@@ -1298,7 +1298,7 @@ No, we don't mean to alienate you. It's been very lovely to have you on the podc
 [unclear: Yeah / No],
 
 [00:36:40] Norm:  
-exactly.
+Exactly.
 
 [00:36:41] Simone:  
 Yeah.

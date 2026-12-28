@@ -137,7 +137,7 @@ Yeah.
 J.J. Abrams,
 
 [00:03:58] Adam:  
-right? And You know, a lot of there's a lot of press about what it's like to make these movies. There's a lot more sort of inside baseball discussion within the like the standard pop culture about what it's like for Joss Whedon to have to direct a Marvel film and put an action sequence every 20 minutes, 14 characters, eight films to tease, et cetera. All these difficulties that directors have to do, and none of us, I think, what nobody can possibly imagine the pressures on a director. So I went into this thinking, I wonder how this is going to go.
+Right? And You know, a lot of there's a lot of press about what it's like to make these movies. There's a lot more sort of inside baseball discussion within the like the standard pop culture about what it's like for Joss Whedon to have to direct a Marvel film and put an action sequence every 20 minutes, 14 characters, eight films to tease, et cetera. All these difficulties that directors have to do, and none of us, I think, what nobody can possibly imagine the pressures on a director. So I went into this thinking, I wonder how this is going to go.
 
 [00:04:30] Will:  
 Well, so
@@ -161,19 +161,19 @@ Yeah, so like there's all the threads are dangling from the end of Force Awakens
 and within the two years since Force Awakens, it's two years,
 
 [00:04:59] Norm:  
-yeah,
+Yeah,
 
 [00:04:59] Adam:  
 since Force Awakens came out. In the intervening time, it has been really sort of, I think, culturally accepted that JJ made a very original trilogy continuation, as opposed to the direction Lucas goes in the prequels. Right, he stays within both the narrative confines and the aesthetic confines and even the special effects confines. It feels like a very authentic film to the first three films, and that was, I think, for me, a terrific bit of fan service. And that's exactly right the way he did that.
 
 [00:05:35] Norm:  
-and not easy to achieve. You can call it a fresh coat of paint, but painting something the way we remember it in our head, the thing that most people love more than many things in the world, was difficult. So for all its criticisms of being very similar to a New Hope, maybe structurally, even plot point wise, it felt fresh and it was exciting and reassuring.
+And not easy to achieve. You can call it a fresh coat of paint, but painting something the way we remember it in our head, the thing that most people love more than many things in the world, was difficult. So for all its criticisms of being very similar to a New Hope, maybe structurally, even plot point wise, it felt fresh and it was exciting and reassuring.
 
 [00:05:56] Adam:  
 And yeah, absolutely. And so to follow that act,
 
 [00:06:00] Norm:  
-yes,
+Yes,
 
 [00:06:00] Adam:  
 is again another pressure, a really difficult thing. So how do you take these Characters, these stories, and do something interesting with them. And again, when you're representing a giant tentpole for one of the biggest franchises in history,
@@ -197,7 +197,7 @@ in a minute,
 it became really clear to me that Rian Johnson loves Star Wars more than anybody else I've ever met, including like I love Star Wars. I grew up playing like my fifth birthday, I got a Millennium Falcon. I played with Star Wars every day for five, six, seven years. I don't know how I can't remember how I stopped playing with Star Wars stuff, but it was a large portion of my childhood. And I watched those movies so many times. I know all the beats. I know,
 
 [00:06:55] Norm:  
-yep,
+Yep,
 
 [00:06:55] Will:  
 I can recite Empire and A New Hope.
@@ -356,13 +356,13 @@ and so I would actually of those three movies, Brothers Bloom is the one that is
 I would like to say you know I can't stand it when I read some random commentary where they're like oh you know Meryl Streep really brought her A game and you're like oh you understand what you're talking about and so like again I'm not a film director and so it sounds like I'm an asshole to say Rian Johnson's earlier work didn't make me prepared for how amazingly competent this was because that's not what I'm saying I guess I'm a it is just it's a beautifully made jewel of a film
 
 [00:16:03] Norm:  
-it's more than competent it's confident
+It's more than competent it's confident
 
 [00:16:05] Adam:  
 it is it's really confident and deservedly it's yeah it's fabulous.
 
 [00:16:09] Will:  
-it blew away my expectations were
+It blew away my expectations were
 
 [00:16:12] Norm:  
 which is like all you can hope for.
@@ -377,7 +377,7 @@ my expectations
 like the dark middle chapter yeah of a new trilogy featuring these new three kids with some good cameos from old friends
 
 [00:16:22] Norm:  
-yep
+Yep
 
 [00:16:22] Will:  
 and I think we're getting. We should get into spoiler territory now.
@@ -392,7 +392,7 @@ It doesn't matter. It's fine.
 Is the character that taught me in a movie universe as absurd as Star Wars, and it is absurd. Like it's indefensibly absurd. Of course, it is. It's fantasy in a movie universe as absurd as a place like Star Wars. You need a character who makes fun of exactly what's going on in that universe, and that's what Han Solo did, and that's what Poe Dameron does in this movie. And I liked Poe Dameron for the kind of it's not quite the full on meta making fun of the film, but Poe Dameron fulfills what's the actor's name, Oscar Isaac.
 
 [00:17:13] Will:  
-Oscar Isaac. yeah.
+Oscar Isaac. Yeah.
 
 [00:17:13] Adam:  
 Oscar Isaac fulfills that kind of Han Solo slot within this film.  I think.
@@ -422,7 +422,7 @@ John Boyega is a little bit of Luke and a little bit of Han Solo, and Rey, we'll
 And Daisy Ridley. So I had last year at Silicon Valley Comic Con, I had a lovely dinner with Peter Mayhew, who's a friend, and he said it was such a delight to be on The Force Awakens and watch Daisy Ridley develop from effectively a neophyte actress into a really confident actress. And he said I just think that the next movie she's going to be amazing. And
 
 [00:18:11] Will:  
-yeah,
+Yeah,
 
 [00:18:12] Adam:  
 totally, totally right. She's incredible in this movie and an amazing heroine.
@@ -452,7 +452,7 @@ It feels like a John Williams score.
 Yeah,
 
 [00:18:40] Adam:  
-totally. Okay, spoilers.
+Totally. Okay, spoilers.
 
 [00:18:41] Will:  
 Here we go. Turn it off. Go see the movie, please.
@@ -626,16 +626,16 @@ Right, right.
 So John Scalzi wrote a piece on his blog, his impressions of the film, and he says like he doesn't care about plot holes and nitpicking, and there was plenty of nitpicking for friends that we have. Some people thrive on it. It's entire. I mean, if you treat Star Wars like a religion, you're going to do that. Like Star Wars is a myth, right? And you can view this film as this is a story from a long time ago, far far away, as told by. Now it's stories passed down, and even if you watch it through the lens of this is all told by C-3PO or R2 at the end of it all,
 
 [00:23:50] Adam:  
-right,
+Right,
 
 [00:23:50] Norm:  
 right. Then you can say it's all about the characters and the big events. It's not about the little things like oh, what was this person doing during that event, or was this, why was,
 
 [00:23:59] Adam:  
-no, and
+No, and
 
 [00:23:59] Norm:  
-yeah,
+Yeah,
 
 [00:24:00] Adam:  
 and the conflict between the main between Rey and Kylo or Ben was really really lovely.
@@ -665,7 +665,7 @@ Also, yes,
 Luke's lesson number one. I mean, if you don't listen to that monologue and see that Rian Johnson understands Star Wars and the Force,
 
 [00:25:00] Adam:  
-yeah,
+Yeah,
 
 [00:25:00] Norm:  
 then it's not. I mean, then you've misunderstood it. I think.
@@ -734,7 +734,7 @@ Cloth. Maybe it's cloth.
 Can we talk about? Well, okay,
 
 [00:25:42] Adam:  
-okay. let’s say it’s linen
+Okay. let’s say it’s linen
 
 [00:25:44] Will:  
 I'm going to smack you.
@@ -791,7 +791,7 @@ Yeah,
 at the in the casino scene when Finn's like, " We got him," and we took we punched that city in the face, and she and then she lets the and now she
 
 [00:27:23] Adam:  
-yes yes so Rian Johnson's partner Karina Longworth, whose podcast You Must Remember This is one of my favorite podcasts. Clearly, obviously, he's enmeshed and embedded and infused with film history. I saw one shot that I think comes from a 1927 silent movie called Wings, which has one of the earliest super advanced tracking shots through this bar, where you're going over tables, past characters, and it's completely mirrored in the casino in the opening shot of the casino. Right. As you're going past all the characters,
+Yes yes so Rian Johnson's partner Karina Longworth, whose podcast You Must Remember This is one of my favorite podcasts. Clearly, obviously, he's enmeshed and embedded and infused with film history. I saw one shot that I think comes from a 1927 silent movie called Wings, which has one of the earliest super advanced tracking shots through this bar, where you're going over tables, past characters, and it's completely mirrored in the casino in the opening shot of the casino. Right. As you're going past all the characters,
 
 [00:27:58] Will:  
 that's fascinating.
@@ -887,10 +887,10 @@ And so also Luke throwing the lightsaber over his shoulder. Guess what? He threw
 Oh, right,
 
 [00:29:58] Norm:  
-right,
+Right,
 
 [00:29:59] Adam:  
-right.
+Right.
 
 [00:29:59] Norm:  
 So he's done that before.
@@ -905,7 +905,7 @@ the expectation of Kylo Ren becoming good. Yeah, I think a lot of people had tha
 I got it. So this is the thing that I was really interested in, in terms of disturbing expectations. All of the Star Warses, except for Rogue One, have at this point been about Skywalkers,
 
 [00:30:29] Adam:  
-right, right,
+Right, right,
 
 [00:30:29] Will:  
 right. And one of the main subtexts of this movie is Rey’s a nobody, Finn's a nobody, Poe’s presumably nobody. We don't know. Kylo Ren comes out and tells Rey, " You're you're nobody." In that final sequence, yeah,
@@ -929,7 +929,7 @@ They say, " Well, that's what he said. " Great Skywalker blood, yeah, sarcastica
 Everyone who mentions the Skywalker blood is mentioning it because it didn't do what they expected it to do,
 
 [00:31:04] Will:  
-right? Yeah, yeah, yeah. But and that Snoke sequence with the Snoke fight. I mean, a he Rian Johnson telegraphs it perfectly. You see the lightsaber moving. You know Snoke describes his own demise. It's beautiful.
+Right? Yeah, yeah, yeah. But and that Snoke sequence with the Snoke fight. I mean, a he Rian Johnson telegraphs it perfectly. You see the lightsaber moving. You know Snoke describes his own demise. It's beautiful.
 
 [00:31:17] Adam:  
 It's really beautiful. What a great little twist that we get to see that we get to understand Kylo's villainy. What we think is his heroism that turns out to be the extra layer of his villainy.
@@ -974,7 +974,7 @@ The Technicolor dance.
 Ah,
 
 [00:32:37] Norm:  
-yeah.
+Yeah.
 
 [00:32:38] Adam:  
 I mean, it was like a Vincent Minnelli. Dance number, and I mean that in the best, highest, complimentary fashion.
@@ -1031,7 +1031,7 @@ taking credit for connecting them.
 Taking credit for connecting, there they were connecting with each other and having this movie-long conversation about good versus evil and literally finding their place in the world. I found it an amazingly wonderful choice that Johnson didn't do any special effect for that conversation. There was no " I'm looking at a ghostly apparition." It literally was reverse angles. I am in this space; you are in that space. The audience knows we're talking because of film language that we all understand. And there's nothing that needs to be done to make this better because it's an emotional, not visual, moment.
 
 [00:34:27] Norm:  
-and it made the impact of when they touch and they're in the room together that much more. Where you have
+And it made the impact of when they touch and they're in the room together that much more. Where you have
 
 [00:34:32] Adam:  
 sorry for hitting you,
@@ -1040,10 +1040,10 @@ sorry for hitting you,
 and when Luke walks in, walks into the bedroom and sees like that's another like
 
 [00:34:39] Will:  
-yeah
+Yeah
 
 [00:34:40] Adam:  
-yeah
+Yeah
 
 [00:34:40] Norm:  
 caught the kids
@@ -1052,7 +1052,7 @@ caught the kids
 Caught Han kissing Leia.
 
 [00:34:41] Norm:  
-but you’re the point is made that. Even after Snoke dies, they have the connection. Mm-hmm. They see each other when she’s there. and so they may be connected, which leads maybe his
+but you’re the point is made that. Even after Snoke dies, they have the connection. Mm-hmm. They see each other when she’s there. And so they may be connected, which leads maybe his
 
 [00:34:52] Adam:  
 to an interesting conversation.
@@ -1079,7 +1079,7 @@ Jakku.
 Jakku. Okay, that is kind of the middle of nowhere. That was great.
 
 [00:35:10] Will:  
-that was great. Yeah, Look Mark Hamill had the good lines. Yep, totally. The other thing that I loved was Adam Driver breaking fourth wall, like representing the viewer. Hey, what can you see where I am? I can. I can't see where you are. I can just see you, right?
+That was great. Yeah, Look Mark Hamill had the good lines. Yep, totally. The other thing that I loved was Adam Driver breaking fourth wall, like representing the viewer. Hey, what can you see where I am? I can. I can't see where you are. I can just see you, right?
 
 [00:35:24] Adam:  
 Can you put on a shirt.
@@ -1388,7 +1388,7 @@ This is what the last Jedi means: is that this is the Force's ability to be used
 It's a diaspora of the Force,
 
 [00:43:10] Adam:  
-right?
+Right?
 
 [00:43:10] Will:  
 I wonder if they're gonna if it's the last Jedi because now they're gonna do the silent J and it's gonna be a Yeti situation going forward.
@@ -1457,7 +1457,7 @@ I think it's a denser movie than most people. who.
 I mean, the only thing that kind of like I didn't, I thought that they did a really good job giving the three core or four core characters of the new franchise arcs, but the Finn and Rose arc through the casino. I guess it's important because you have to set the stage for the slave kids and all that stuff, but it that that one that was the part that felt like maybe
 
 [00:45:27] Adam:  
-there's it's funny when she says I want to do something to this terrible beautiful place yeah right that I felt like again there's so much quoting of Casablanca in those scenes. There's like there's easily half a dozen Casablanca references.
+There's it's funny when she says I want to do something to this terrible beautiful place yeah right that I felt like again there's so much quoting of Casablanca in those scenes. There's like there's easily half a dozen Casablanca references.
 
 [00:45:48] Will:  
 That's absolutely right.
@@ -1478,7 +1478,7 @@ Pick things most interesting. Yeah, absolutely. Because again, just I'll finish 
 God, you didn't talk about Benicio.
 
 [00:46:24] Adam:  
-Oh my gosh! Right, you were saying in the cab on the way back that Benicio del Toro gets the two best cameos within franchise films. this year.
+Oh my gosh! Right, you were saying in the cab on the way back that Benicio del Toro gets the two best cameos within franchise films this year.
 
 [00:46:32] Will:  
 I mean, look, he's the collector, and he's like an unnamed smuggler, gambler, thief, hacker. He’s really good. I think Yeah.

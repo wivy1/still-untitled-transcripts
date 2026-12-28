@@ -209,7 +209,7 @@ I had no idea.
 That’s the best.
 
 [00:07:59] Kishore:  
-she was laughing.
+She was laughing.
 
 [00:07:59] Adam:  
 Oh no, she's yeah.
@@ -239,7 +239,7 @@ Quarter inch.
 The solution. To your problem would have been a longer barrel. Like if you had gone with a barrel like three times as long, you would have gotten some real speed. Because again, it's just build up behind,
 
 [00:08:58] Norm:  
-right?
+Right?
 
 [00:08:58] Adam:  
 But one of those things that it's almost like I know too innately how to make an air cannon to diagram it out. I just have to look at it and be like, oh, I forgot the accumulator, boop, and just put that in.
@@ -290,7 +290,7 @@ Have you ever seen the movie Thief with James Caan?
 No,
 
 [00:11:27] Kishore:  
-no.
+No.
 
 [00:11:28] Adam:  
 Terrific movie, really weird, the kind of weirdo movie that they made in the '70s, late '70s, I think. Anyway, there's a whole bank robbing scene where he his. I think the task is it's the hardest safe you've ever cracked. Make go and do it. And he
@@ -350,7 +350,7 @@ Wow, I was a little wee optimistic there.
 Yes,
 
 [00:13:22] Norm:  
-yeah. So we came up with this the Thor hammer and putting you know two giant capacitors in a plastic toy hammer didn't even come into conception until like the Wednesday before the show.
+Yeah. So we came up with this the Thor hammer and putting you know two giant capacitors in a plastic toy hammer didn't even come into conception until like the Wednesday before the show.
 
 [00:13:35] Adam:  
 Wow, really? That's impressive that he did all that in a day, couple days.
@@ -362,7 +362,7 @@ Incredible! And then Norm sacrificed the Captain America shield for its purpose.
 Norm got some genuine weathering. You now have a story
 
 [00:13:47] Norm:  
-exactly
+Exactly
 
 [00:13:47] Adam:  
 built into the surface of your shield.
@@ -410,7 +410,7 @@ Well, it's with an audience like that too, with that much love coming from the a
 Yeah,
 
 [00:15:27] Kishore:  
-it was incredible. It was incredible experience, and it was only one sliver of my science festival experience. so far
+It was incredible. It was incredible experience, and it was only one sliver of my science festival experience so far
 
 [00:15:32] Adam:  
 I was thinking, when we’re there, I’m like, He seems pretty chill, but I'll bet you have like two or three other events happening simultaneously.
@@ -494,7 +494,7 @@ and I think most people know.
 [unclear: The Saturday of that morning / The Saturday of our, of Tesla].
 
 [00:18:20] Kishore:  
-that's where my morning started. I think many people know about the North Bay fires and all the victims up there, and we held it at the Sonoma County Fairgrounds. We've been holding it there for six years, which was the hub of the fire response in the North Bay.
+That's where my morning started. I think many people know about the North Bay fires and all the victims up there, and we held it at the Sonoma County Fairgrounds. We've been holding it there for six years, which was the hub of the fire response in the North Bay.
 
 [00:18:20] Adam:  
 Yeah,
@@ -503,7 +503,7 @@ Yeah,
 and I went to cancel that event, and firefighters and community members said, " No, you gotta, you just gotta do this." And I met a mom and her kids like walking in, and she started crying. She like needed a place just to go with her kids. So I went from that to like shooting sausage at a Captain America shields, and then the next night, this is the I don't think I should be working in the field event that I ran. I ran a mashup with this event called Hood Slam, which is an underground wrestling event,
 
 [00:19:05] Adam:  
-amazing,
+Amazing,
 
 [00:19:06] Kishore:  
 and a science theme version where we. Got wrestlers to play act as famous scientific figures and have it out. So we had like Tyson versus Nye, Edison versus Tesla, where we built a cage
@@ -551,7 +551,7 @@ That's the best. That's the best.
 Yeah,
 
 [00:20:24] Kishore:  
-it was the best. I totally lost my voice doing it, but it was all I said afterwards was like that was worth it.
+It was the best. I totally lost my voice doing it, but it was all I said afterwards was like that was worth it.
 
 [00:20:30] Kishore:  
 It was worth it just to see that happen.
@@ -587,7 +587,7 @@ It really was, and the guy who won was head and shoulders in terms of his abilit
 Nice,
 
 [00:22:06] Adam:  
-right? So that was a little absurd, but it. And he was a scientist and a stand-up comedian, so. A real ringer,
+Right? So that was a little absurd, but it. And he was a scientist and a stand-up comedian, so. A real ringer,
 
 [00:22:14] Kishore:  
 and he's a ringer.
@@ -596,16 +596,16 @@ and he's a ringer.
 He's won before,
 
 [00:22:16] Kishore:  
-yeah.
+Yeah.
 
 [00:22:17] Adam:  
 But when it came time for the questioning, was when he really shined because they would ask these technical questions that you could tell from long experience of seeing this process and understanding it deeply. And this is a crowd that was laughing at like p-value jokes,
 
 [00:22:17] Kishore:  
-yeah,
+Yeah,
 
 [00:22:17] Adam:  
-right.
+Right.
 
 [00:22:32] Kishore:  
 This is the most in-science crowd you are going to get,
@@ -692,7 +692,7 @@ No, of course you need all the authority that you can muster.
 How about you guys? No,
 
 [00:25:48] Norm:  
-we're. I mean, now that the live show is over, I get to watch Stranger Things season two.
+We're. I mean, now that the live show is over, I get to watch Stranger Things season two.
 
 [00:25:54] Adam:  
 Yes, I'm now four episodes in,
@@ -701,7 +701,7 @@ Yes, I'm now four episodes in,
 three episodes in. So
 
 [00:25:55] Kishore:  
-wow,
+Wow,
 
 [00:25:55] Norm:  
 yeah, this is. I'm sorry, Kishore, you have a science festival.
@@ -875,7 +875,7 @@ I struggle with this. There's so many artists that I'm like, I hope they're happ
 We'll get there. All right, thank you so much, Kishore, for joining us.
 
 [00:31:38] Adam:  
-we had to do a little bit of a down note, but I'm cool with that.
+We had to do a little bit of a down note, but I'm cool with that.
 
 [00:31:38] Norm:  
 Yeah,
@@ -932,7 +932,7 @@ Yeah, I love it over there. I love it.
 And if you haven't watched the video with Adam and Michael Stevens, just talking about their watches, you should watch it because It’s really funny.
 
 [00:32:41] Adam:  
-we're going to do another one of those. We're clearly, clearly that that one has really resonated. So we're going to definitely do one more.
+We're going to do another one of those. We're clearly, clearly that that one has really resonated. So we're going to definitely do one more.
 
 [00:32:47] Norm:  
 I’ll get some close-up shots of those watches too. All right, guys. Thank you so much. We'll see you next time.

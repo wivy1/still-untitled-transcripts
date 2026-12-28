@@ -122,7 +122,7 @@ It's not even as something is like I take pictures. Like if I make a note on som
 It's part of your memory palace,
 
 [00:03:15] Will:  
-yeah, it is part of the memory palace. That's absolutely right. So you look a little cowed, you look a little subdued. You okay? Do you need a hug?
+Yeah, it is part of the memory palace. That's absolutely right. So you look a little cowed, you look a little subdued. You okay? Do you need a hug?
 
 [00:03:22] Adam:  
 So one, I'm not happy because I don't have my phone with me. Two, I'm not happy about not being happy because I don’t have my phone with me.
@@ -155,7 +155,7 @@ so it's like years ago. I worked for a machine artist in San Francisco named Chi
 Like there’s no idle space. There’s no couch?
 
 [00:05:13] Adam:  
-there was no couch. Yeah. There was no place to sit and have a coffee or a table around which to have a meeting with anyone. It was like get out of the bed, which was a modified shipping crate, and go work at the welder, or get the hell out. And to a smaller extent, my shop engenders in me not being online, being actually with my hands engaged.
+There was no couch. Yeah. There was no place to sit and have a coffee or a table around which to have a meeting with anyone. It was like get out of the bed, which was a modified shipping crate, and go work at the welder, or get the hell out. And to a smaller extent, my shop engenders in me not being online, being actually with my hands engaged.
 
 [00:05:34] Will:  
 Well, so when I was setting up my office at home, I was like, I should put a recliner in here so I can just kind of sit back lean back. When I need to answer some emails, I can recline in the phone and get a different posture. I was like, wait, this is a terrible idea, because what's going to end up happening is I'll stop working in my comfortable ergonomic, well apportioned desktop setup.
@@ -260,7 +260,7 @@ My mom's phone number is like Pong; it can't be replicated digitally because it'
 Well, yeah, the thing is, your fingers just know how to dial, you don't even have to look at them? Probably right, but yeah, like I don't think there is anything wrong with you being distressed that you don't have access to this information that you have outsourced to a machine,
 
 [00:08:34] Adam:  
-right?
+Right?
 
 [00:08:34] Will:  
 And like I think phones are a superpower, right?
@@ -551,7 +551,7 @@ one that was on MythBusters all those times?
 Yeah,
 
 [00:14:24] Norm:  
-yeah, cool. Tangent. Speaking of those vehicles, this past weekend we went on a film shoot. Adam,
+Yeah, cool. Tangent. Speaking of those vehicles, this past weekend we went on a film shoot. Adam,
 
 [00:14:24] Adam:  
 we did.
@@ -569,7 +569,7 @@ You will absolutely,
 and it will be awesome. And we don't want to,
 
 [00:14:39] Norm:  
-yes, yeah, spoil it right now. But it was a lot of downtime. We were in the desert, and during that downtime, almost everyone learned a little bit of riding the Onewheel.
+Yes, yeah, spoil it right now. But it was a lot of downtime. We were in the desert, and during that downtime, almost everyone learned a little bit of riding the Onewheel.
 
 [00:14:51] Adam:  
 Yeah, I brought my Onewheel, and Margie,
@@ -590,7 +590,7 @@ Did you do races and stuff.
 No,
 
 [00:15:04] Norm:  
-well,
+Well,
 
 [00:15:05] Adam:  
 did you?
@@ -608,7 +608,7 @@ off in the distance.
 Okay,
 
 [00:15:11] Norm:  
-yeah, and
+Yeah, and
 
 [00:15:12] Adam:  
 I didn't know about this.
@@ -671,7 +671,7 @@ Wow. Hold on. While you're doing that, I'm going to grab it.
 Wow,
 
 [00:17:01] Norm:  
-that's what I had in mind. So let's talk about 2001.
+That's what I had in mind. So let's talk about 2001.
 
 [00:17:05] Will:  
 Yeah, I saw 2001 when I was in college. I think most people my age probably did. Like I saw it in the university theater. And
@@ -779,7 +779,7 @@ and that was.
 I mean, it's
 
 [00:19:26] Adam:  
-amazing.
+Amazing.
 
 [00:19:27] Will:  
 It is probably the first film that I saw that I was like, oh right, you have to see this. It's like that, and Lawrence of Arabia, and those kind of like '60s huge epic cinema scope.
@@ -827,10 +827,10 @@ for the Jupiter shots and all that stuff.
 I actually don’t remember. I don’t know. This is not something. I do.
 
 [00:20:42] Will:  
-I'll look that up on my pocket internet device. and just decide.
+I'll look that up on my pocket internet device and just decide.
 
 [00:20:45] Adam:  
-but the internet fervor over the 50th anniversary has yielded a brand new not conspiracy theory, but idea.
+But the internet fervor over the 50th anniversary has yielded a brand new not conspiracy theory, but idea.
 
 [00:20:51] Norm:  
 interpretation
@@ -860,7 +860,7 @@ The ham sandwiches that Floyd Heywood Floyd eats with his crew on the way to Tyc
 like, look! If you look at, it's fascinating to look at like late '60s science fiction, including 2001, the Charlton Heston trio with Planet of the Apes and Omega Man and Soylent Green, and see which of the tiny bits of these films they got right, right? Like, there's they're real close on a lot of stuff, but just you know, the AT and T video phone terminal in the airport,
 
 [00:21:28] Adam:  
-yeah,
+Yeah,
 
 [00:21:28] Will:  
 you're like you're a solid 80% of the way there, guys.
@@ -893,7 +893,7 @@ Oh,
 on the computer screen, like in high con,
 
 [00:22:37] Norm:  
-sure,
+Sure,
 
 [00:22:37] Adam:  
 high contrast. And IBM had told Kubrick's people that this would be possible. We'll be able to make an object in 3D in the computer, but they couldn't quite do it yet. So that wireframe graphic on that computer screen, and the computer screen, by the way, is a 16 millimeter projector on a loop projecting at a back rear projection screen. That wireframe is a model of the antenna built in wire.
@@ -1022,7 +1022,7 @@ part of it's hard to watch?
 It's very slow. Like
 
 [00:27:44] Adam:  
-it is very slow, but I really love it.
+It is very slow, but I really love it.
 
 [00:27:44] Norm:  
 It’s a movie of a different era.
@@ -1049,7 +1049,7 @@ So I have a whole library of books on 2001, as having been obsessed with it for 
 Well, that used to happen more often too for kind of big, yes,
 
 [00:28:40] Adam:  
-it's true. Like a movie like Jaws would stick around in theaters for 6 to 10 months. Yeah. But. I will tell
+It's true. Like a movie like Jaws would stick around in theaters for 6 to 10 months. Yeah. But. I will tell
 
 [00:28:48] Adam:  
 the book,
@@ -1121,13 +1121,13 @@ Does it feel like a fan film?
 No,
 
 [00:30:38] Adam:  
-no. You so you actually discover this is funny that Hal killed the astronauts because he was given conflicting orders and he couldn’t resolve them.
+No. You so you actually discover this is funny that Hal killed the astronauts because he was given conflicting orders and he couldn’t resolve them.
 
 [00:30:48] Will:  
-it's the Robocop problem,
+It's the Robocop problem,
 
 [00:30:48] Adam:  
-right?
+Right?
 
 [00:30:49] Norm:  
 I don't want to know that.
@@ -1142,7 +1142,7 @@ That's actually one of the more realistic reasons that an AI could.
 It's that it's funny because that's something that's really established in the 2001 book and is just hinted at through the movie. And it's like you're watching the movie, then you know,
 
 [00:31:05] Adam:  
-right?
+Right?
 
 [00:31:06] Will:  
 But if you're if you watch the movie after you read the book, then you know. But if you don't, then it's not there, and you completely have no idea.
@@ -1184,7 +1184,7 @@ Yeah.
 And his director commentaries are usually very interesting and definitely worth listening to, so I’m excited.
 
 [00:31:53] Norm:  
-he should record those in binaural audio, so it sounds like he's sitting next to you.
+He should record those in binaural audio, so it sounds like he's sitting next to you.
 
 [00:31:58] Will:  
 Oh, it would be nice if he just
@@ -1193,10 +1193,10 @@ Oh, it would be nice if he just
 sat there. as opposed to in your head. Yeah,
 
 [00:31:58] Will:  
-yeah,
+Yeah,
 
 [00:32:01] Unknown speaker (Adam or Norm):  
-that'd be cool.
+That'd be cool.
 
 [00:32:01] Adam:  
 Every now and then,

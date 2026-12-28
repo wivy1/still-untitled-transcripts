@@ -305,10 +305,7 @@ but his timing was perfect.
 Timing was perfect.
 
 [00:08:06] Will:  
-Just to be clear. We were watching a screen, and he was just perfectly synced with
-
-[00:08:06] Adam:  
-miming that screen.
+Just to be clear. We were watching a screen, and he was just perfectly synced with miming that screen.
 
 [00:08:06] Will:  
 It was unbelievable,
@@ -797,7 +794,7 @@ Who won best director.
 It was Iñárritu.
 
 [00:18:25] Adam:  
-Oh, Iñárritu. Iñárritu, and I am sad about that because. Boyhood was my favorite movie this year. It really, I mean, it was the most moving, the most powerful, the most remarkable with Ethan Hawke. I am really happy J.K. Simmons won. I am really sad that it had to be at the expense of Ethan Hawke because I thought his performance was phenomenal. And there’s been times in his career I felt like yeah, that one didn't quite hit, but I've always really liked him. I mean, I think we're almost exactly the same age. So it feels like I feel simpatico for him, and I wanted him to win for this.
+Oh, Iñárritu. Iñárritu, and I am sad about that because Boyhood was my favorite movie this year. It really, I mean, it was the most moving, the most powerful, the most remarkable with Ethan Hawke. I am really happy J.K. Simmons won. I am really sad that it had to be at the expense of Ethan Hawke because I thought his performance was phenomenal. And there’s been times in his career I felt like yeah, that one didn't quite hit, but I've always really liked him. I mean, I think we're almost exactly the same age. So it feels like I feel simpatico for him, and I wanted him to win for this.
 
 [00:19:00] Will:  
 You watched Reality Bites, and it spoke to you at a deep and core level.

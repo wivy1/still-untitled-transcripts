@@ -89,7 +89,7 @@ I've done it a bunch of times.
 Yeah, and they like I wrote a squirt gun review one time and I spent four hours on the phone, literally dismantling the squirt gun and taking pictures of the insides of it to validate that hey the way I said this thing works is the way it actually works and as a result like the most aggressively fact checked content anywhere is going to be in a print public a print magazine right with a reputable
 
 [00:02:32] Unknown speaker:  
-yeah
+Yeah
 
 [00:02:32] Will:  
 and it's a completely different thing.
@@ -242,13 +242,13 @@ He was big. He's a big Star Trek fan, and that's a convention I think he would h
 Was anything important happen this weekend at Star Trek convention? Oh
 
 [00:08:00] Norm:  
-yeah, of course.
+Yeah, of course.
 
 [00:08:01] Adam:  
 [unclear: I don’t know / I know] That was. Yes,
 
 [00:08:03] Norm:  
-he knew. Yes.
+He knew. Yes.
 
 [00:08:04] Will:  
 Oh, did something happen?
@@ -362,13 +362,13 @@ Yeah,
 like it was. You lose something when you don't have like. I know.
 
 [00:10:27] Adam:  
-you would go back and
+You would go back and
 
 [00:10:33] Will:  
 Now you go back and watch the last season again, right? Yeah. But then
 
 [00:10:38] Adam:  
-you couldn't do that.
+You couldn't do that.
 
 [00:10:39] Will:  
 Like they would run like 10 episodes of the season, and then the new season would start. It was a dark time for TV watching.
@@ -398,7 +398,7 @@ It's brutal at times.
 It is very super uncomfortable to watch. Some really intense stuff. I find there’s a couple of episodes in which the writing is not great. Most of them, it's phenomenal. Tommy Schlamme, famously Aaron Sorkin's co producer on Sports Night and The West Wing, and an amazing Christine Lahti’s husband and an amazing television director and producer directed a few of the episodes. The quality of the acting that Jonathan [unclear: Rice / Rhais / Reyes] and Keri Russell
 
 [00:11:43] Will:  
-yeah
+Yeah
 
 [00:11:44] Adam:  
 just so incredible.
@@ -407,16 +407,16 @@ just so incredible.
 Well, and the FBI agent across the street Noah yeah is is
 
 [00:11:45] Norm:  
-yeah the sort of best friend from Truman Show
+Yeah the sort of best friend from Truman Show
 
 [00:11:50] Will:  
-yeah
+Yeah
 
 [00:11:50] Adam:  
-oh that's where he was
+Oh that's where he was
 
 [00:11:50] Will:  
-right I kept.
+Right I kept.
 
 [00:11:52] Adam:  
 you know what
@@ -428,13 +428,13 @@ I kept thinking he was Biff Tanner
 that's it that’s all my scanners like Biff Tanner no it's not Biff Tanner no it's not I am like going to be Biff Tanner
 
 [00:11:59] Norm:  
-no he brings back Truman
+No he brings back Truman
 
 [00:12:01] Adam:  
 I keep on with the six pack
 
 [00:12:04] Will:  
-yeah
+Yeah
 
 [00:12:04] Norm:  
 the six pack that's right he has a great speech
@@ -515,7 +515,7 @@ Right. Exactly.
 It seems really bad Speaking of spy stuff. I know you guys haven't watched it here. I'm going to give the recommendation again for Mission Impossible, the new one. Oh, yeah,
 
 [00:14:01] Adam:  
-yeah. I'm totally psyched to see it. I just
+Yeah. I'm totally psyched to see it. I just
 
 [00:14:03] Norm:  
 if you can find the time. Henry Cavill is in it. Tom Cruise does amazing stunts.
@@ -614,7 +614,7 @@ Writer,
 Usual Suspects. So he did from that collaboration with Bryan Singer, and then Bryan Singer did Valkyrie, and then he came onto his own. Empire Magazine. He talks about how they conceived of this film from the stunts. The two stunts you see in the trailer, the helicopter chase scene where Tom Cruise is actually flying a helicopter,
 
 [00:15:38] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:15:38] Norm:  
 and also him doing a halo jump, jumping out of a back of a
@@ -689,7 +689,7 @@ This is a terrible idea. And by the way, and someone tweeted this, and I totally
 Yeah,
 
 [00:19:14] Will:  
-yeah. I mean, Globes it.
+Yeah. I mean, Globes it.
 
 [00:19:15] Norm:  
 Let's break this down in terms of like
@@ -776,13 +776,13 @@ But if you look at like a film like The Big Sick that came out at the end of las
 But that's not a $1 billion movie. No,
 
 [00:21:51] Adam:  
-no, it can't just be money. It
+No, it can't just be money. It
 
 [00:21:52] Will:  
 can't. Well, I mean, it can. Let's how the Grammys work,
 
 [00:21:55] Adam:  
-right?
+Right?
 
 [00:21:56] Norm:  
 Well received.
@@ -911,7 +911,7 @@ No, It's 2020. Yeah,
 that's what. Yeah,
 
 [00:24:25] Norm:  
-really.
+Really.
 
 [00:24:25] Adam:  
 They're
@@ -956,7 +956,7 @@ So I always loved that scene, and then I read an interview with Tobey Maguire wh
 Yeah. And it was like it was cold,
 
 [00:25:04] Adam:  
-right?
+Right?
 
 [00:25:05] Will:  
 Yeah. Also, when you go back and watch those movies now, if you go back and watch the OG Spider-Man movies,
@@ -980,7 +980,7 @@ is funny having been to the been to most of the like New York sets in L.A. It's 
 Well, it's like we've talked about this before, but in Batman Returns, Tim Burton shoots a lot of those fights like down with these Dutch angles,
 
 [00:25:34] Adam:  
-right?
+Right?
 
 [00:25:34] Will:  
 And the Dutch angles are because they had to clip out the parts of the set that aren't that don't like yeah. Meanwhile, what blew
@@ -1001,13 +1001,13 @@ A lot of second unit.
 Yeah,
 
 [00:26:15] Will:  
-yeah.
+Yeah.
 
 [00:26:16] Norm:  
 I mean, Hell's Kitchen's not. That big,
 
 [00:26:16] Unknown speaker:  
-no.
+No.
 
 [00:26:16] Will:  
 That's true.
@@ -1049,7 +1049,7 @@ No, no, but of the five, let's say Last Jedi, Wonder Woman, Thor Ragnarok, it, a
 So I didn't see it, but I saw the rest of them. Oh
 
 [00:26:55] Adam:  
-wow!
+Wow!
 
 [00:26:56] Will:  
 Ragnarok is my pick.
@@ -1115,7 +1115,7 @@ Uh, not number eight, but it made more way more than Coco. Okay. Coco is number 
 Coco came out at the end of the year, though.
 
 [00:28:12] Adam:  
-you have seen Coco. You've both seen Coco. Yeah, yeah. It's astounding. If you haven’t seen Coco, See Coco. It will just make your month.
+You have seen Coco. You've both seen Coco. Yeah, yeah. It's astounding. If you haven’t seen Coco, See Coco. It will just make your month.
 
 [00:28:19] Will:  
 Coco, man, I might actually Coco. If you look at the film, it's going to stand the test of time. Like a lot of what, a lot of why Thor Ragnarok is good is because a most of us had never seen a Taika Waititi movie at that point.
@@ -1361,7 +1361,7 @@ especially animated.
 That's astounding. Right,
 
 [00:32:11] Norm:  
-exactly. You can do it.
+Exactly. You can do it.
 
 [00:32:11] Unknown speaker:  
 Forget about it.
@@ -1490,7 +1490,7 @@ Both Metacritic and Rotten Tomatoes have a fan rating section.
 Okay. Right. Because that might be one of their metrics. They might aggregate fan ratings. For films,
 
 [00:34:11] Will:  
-that's a terrible idea. Look, ask the
+That's a terrible idea. Look, ask the
 
 [00:34:15] Adam:  
 world con
@@ -1604,16 +1604,16 @@ No, no,
 We haven't.
 
 [00:36:20] Will:  
-because that happens. Return of the King, Titanic,
+Because that happens. Return of the King, Titanic,
 
 [00:36:20] Norm:  
-yeah.
+Yeah.
 
 [00:36:20] Will:  
 Return of the Jedi,
 
 [00:36:20] Norm:  
-right? You know, right.
+Right? You know, right.
 
 [00:36:20] Unknown speaker:  
 And it happens.
@@ -1652,10 +1652,10 @@ definitely not a popular film.
 Already Four years ago,
 
 [00:36:43] Norm:  
-yeah. And now this is the year where I think it's going to be easy for us to pick. You got Hunger Games, yeah. The last one, Mockingjay. You got Guardians of the Galaxy,
+Yeah. And now this is the year where I think it's going to be easy for us to pick. You got Hunger Games, yeah. The last one, Mockingjay. You got Guardians of the Galaxy,
 
 [00:36:51] Adam:  
-yeah.
+Yeah.
 
 [00:36:52] Norm:  
 You have Transformers, Age of Extinction is
@@ -1664,7 +1664,7 @@ You have Transformers, Age of Extinction is
 Hold on.
 
 [00:36:57] Will:  
-that the one with the dinosaurs or the swords?
+That the one with the dinosaurs or the swords?
 
 [00:36:58] Norm:  
 I don't know.
@@ -1736,7 +1736,7 @@ Remember when Cap when he's in the elevator and he says, " We want to do this no
 Yeah,
 
 [00:37:56] Will:  
-yeah. That's the best scene.
+Yeah. That's the best scene.
 
 [00:37:56] Adam:  
 No, I'm right there with you. Look, I, This is a movie I've watched. It's one of my regular, like I just need to go to my happy place. Let me watch Winter Soldier.
@@ -1829,7 +1829,7 @@ by the engagement
 of discussion?
 
 [00:40:02] Will:  
-One of the critics I follow also pointed out that this airs on ABC, which is. Owned by the company that is most likely to benefit from this change,
+One of the critics I follow also pointed out that this airs on ABC, which is owned by the company that is most likely to benefit from this change,
 
 [00:40:10] Norm:  
 which has 40% of the domestic gross on films.

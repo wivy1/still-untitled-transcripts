@@ -41,7 +41,7 @@ It is 77 degrees in San Francisco.
 It is lovely out there. Let me tell you,
 
 [00:00:55] Adam:  
-it's a really civilized temperature.
+It's a really civilized temperature.
 
 [00:00:57] Will:  
 We like, I was walking down the street on the way here today, and I was like, man. This is like the first day of spring, except for it's really like it's been like this all week.
@@ -146,7 +146,7 @@ Oh, really?
 I think conceptually, I think these ideas are all great. That latency, even like when you're just asking a question or having to transcribe it,
 
 [00:03:34] Adam:  
-it's just so much better than Siri.
+It's just so much better than Siri.
 
 [00:03:36] Will:  
 Well, what I'm saying, Siri is the low bar.
@@ -188,7 +188,7 @@ Google Home yeah
 Google Home to learn Chinese words for things oh so he's like hey Google and Eric's like you have to wait and he's like I don't have to wait
 
 [00:04:27] Will:  
-oh my
+Oh my
 
 [00:04:28] Adam:  
 It's so it's the most delightful video to watch We watched a couple times I'll admit
@@ -197,7 +197,7 @@ It's so it's the most delightful video to watch We watched a couple times I'll a
 my daughter will like she plays she knows all the tricks for the Alexa she'll be like Alexa you know what's what's happening today and it goes through and like Alexa, sing me a song
 
 [00:04:42] Adam:  
-oh nice
+Oh nice
 
 [00:04:42] Will:  
 She asks for the
@@ -206,10 +206,10 @@ She asks for the
 What kind of songs does she sing?
 
 [00:04:45] Will:  
-she sings songs that are designed to make people excited about buying things from Amazon I'm not even kidding
+She sings songs that are designed to make people excited about buying things from Amazon I'm not even kidding
 
 [00:04:53] Adam:  
-really
+Really
 
 [00:04:53] Will:  
 it's a
@@ -458,7 +458,7 @@ Yeah, I was down in L.A. for a WonderCon.
 Ah, right, right, right.
 
 [00:09:40] Norm:  
-Yeah, so we got. To see some friends there.
+Yeah, so we got to see some friends there.
 
 [00:09:43] Adam:  
 How was WonderCon?
@@ -476,10 +476,10 @@ and I love conventions less so for the show floor these days and what's on the f
 People that you like, people that you admire
 
 [00:10:10] Norm:  
-exactly. And whether they're droid builders or cosplayers or just people who I've met at conventions, that ends up being most of what I do at these conventions because the floor, honestly, it's a lot of the same stuff, and I'm really interested to see as people are organizing conventions how they're going to shift from you know just a lot of the Funko toys or these mystery loot boxes that people are selling and. And what? When do we hit peak convention? I don't know what it is. Yeah,
+Exactly. And whether they're droid builders or cosplayers or just people who I've met at conventions, that ends up being most of what I do at these conventions because the floor, honestly, it's a lot of the same stuff, and I'm really interested to see as people are organizing conventions how they're going to shift from you know just a lot of the Funko toys or these mystery loot boxes that people are selling and. And what? When do we hit peak convention? I don't know what it is. Yeah,
 
 [00:10:42] Adam:  
-that's a good question.
+That's a good question.
 
 [00:10:45] Will:  
 I mean, because you assume eventually that all of the people that want to buy out of print Funko Pops are going to find a place to do that, right?
@@ -506,7 +506,7 @@ The Hyatt, probably.
 I think so. Yeah, and everyone it was like a set from Star Trek, and everyone's walking around in Star Trek uniforms, and it was unbelievable.
 
 [00:12:30] Will:  
-you're like nerds. These are my people. Yeah,
+You're like nerds. These are my people. Yeah,
 
 [00:12:33] Adam:  
 And it was the first time I was able to purchase one of the. What are these? The badges that did that that was next generation those first electronic badges that came out, but you couldn't get them at the toy store. You could get them at the con.
@@ -779,10 +779,10 @@ Yeah.
 I mean, well, it's kind of what started with Ang Lee with Crouching Tiger, Hidden Dragon, right? Like he made a. An Asian film for American audiences
 
 [00:19:41] Adam:  
-that was not in English,
+That was not in English,
 
 [00:19:42] Will:  
-and it was not in English. Yeah, yeah, and it was lovely. and it made a lot of money.
+and it was not in English. Yeah, yeah, and it was lovely, and it made a lot of money.
 
 [00:19:46] Adam:  
 And by the way, the dubbed version of * Crouching Tiger* is phenomenally well dubbed.
@@ -812,7 +812,7 @@ more robots. It's more robots and monsters.
 Look,
 
 [00:20:07] Norm:  
-yeah,
+Yeah,
 
 [00:20:07] Will:  
 as long as something the size of a building punches something else the size of a building, I'm going to walk away satisfied.
@@ -899,7 +899,7 @@ Yeah, be there on that Sunday, giving my standard Sunday talk. I am looking forw
 Cool. Excellent. There's good stuff this year. They're doing new sections. If you haven't been before, like they're doing sections devoted to new stuff that has never been at Maker Faire before. That I don't think I can talk about yet, but
 
 [00:21:08] Adam:  
-yeah,
+Yeah,
 
 [00:21:08] Will:  
 it's going to be very cool.

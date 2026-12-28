@@ -104,7 +104,7 @@ in a cathedral. [unclear: Yeah, yeah, in the Cologne / you came up with this, I 
 Cathedral. Yeah, it was really, yeah, it was a really cool moment. Yeah,
 
 [00:03:50] Simone:  
-it was very divine. It was very divine. We were like, oh, we need a strap-on harness and a fisting.
+It was very divine. It was very divine. We were like, oh, we need a strap-on harness and a fisting.
 
 [00:03:57] Laura Kampf:  
 I know a place we can get a rubber hand.
@@ -164,7 +164,7 @@ Yeah,
 and even though we can't search them and parse them, and they're produced differently than writing 1,000 words in an article, it is the same thing. It's really interesting topic because the three of you guys make videos all differently with different production processes, and doing it for different amounts of times. Like we've been making videos one day builds with Adam for years now. We've developed a workflow. We have the support of you know editor and shooter,
 
 [00:06:53] Adam:  
-and we've developed a language. We've understood like Joey and I have talked extensively about how much silence to put in the videos, and both of us have. Improved and deepened our understanding of the kind of narratives we're interested in telling, just in the process of collaborating. And I know that you guys have gone through probably a similar process.
+and we've developed a language. We've understood like Joey and I have talked extensively about how much silence to put in the videos, and both of us have improved and deepened our understanding of the kind of narratives we're interested in telling, just in the process of collaborating. And I know that you guys have gone through probably a similar process.
 
 [00:07:12] Laura Kampf:  
 Yeah, yeah.
@@ -206,7 +206,7 @@ But at the same time it's like I'm fully cognizant that I could probably grow my
 Yeah,
 
 [00:10:44] Simone:  
-yeah, but that's also when you get lured into putting out stuff that you don't really like yourself. Yeah, like it's just like I don't want to water it down with making like. Oh, this is what I have for breakfast type videos, or whatever. Like, it's. I want to keep a certain standard, and you can't. I mean, a standard that's my standard, which is terrible, but still you want to stay stick to that, and it's really hard to do that when other things happen in your life, and you have other things taking your time.
+Yeah, but that's also when you get lured into putting out stuff that you don't really like yourself. Yeah, like it's just like I don't want to water it down with making like. Oh, this is what I have for breakfast type videos, or whatever. Like, it's. I want to keep a certain standard, and you can't. I mean, a standard that's my standard, which is terrible, but still you want to stay stick to that, and it's really hard to do that when other things happen in your life, and you have other things taking your time.
 
 [00:11:14] Laura Kampf:  
 Yeah, for sure.
@@ -221,7 +221,7 @@ Yep, absolutely.
 Like we filmed the Onewheel
 
 [00:11:19] Norm:  
-yep
+Yep
 
 [00:11:19] Adam:  
 stop video for a couple of hours, and then we got back, and a few days later, we were like, " Let's just."
@@ -338,7 +338,7 @@ I think that it's the shared pool, right? Like, I don't think that you can gatew
 No,
 
 [00:17:04] Laura Kampf:  
-no, but I mean, thinking about it, I think I have less offensive comments in German.
+No, but I mean, thinking about it, I think I have less offensive comments in German.
 
 [00:17:10] Adam:  
 Do you? Do you read them?
@@ -362,7 +362,7 @@ and I get the feedback on my videos, so I wake up and then you lie in bed and yo
 See, early on, bad habits,
 
 [00:17:45] Adam:  
-yeah. And Simone, you had, I mean, you were telling me that after Pussy Grabs Back, you were really kind of shocked by the response.
+Yeah. And Simone, you had, I mean, you were telling me that after Pussy Grabs Back, you were really kind of shocked by the response.
 
 [00:17:54] Simone:  
 I was I wasn't so shocked, but it was definitely yeah things got a lot harsher. But that's as soon as you express any opinion, like if I in any way voice like that I'm a feminist or that I'm a vegetarian, people are like, stop rubbing it in our faces.
@@ -404,7 +404,7 @@ that comment.
 effing comment,
 
 [00:19:24] Norm:  
-right?
+Right?
 
 [00:19:24] Adam:  
 And that's why I can't read that stuff because to me, I don't need to have. I need to not have that dialogue with some random randos in my head. If I'm going to be honest about the output, I want to not have it be sullied by that. I read all the tested comments because our tested community is really, even when we disagree, incredibly well spoken and civil, and that's really important.
@@ -413,16 +413,16 @@ And that's why I can't read that stuff because to me, I don't need to have. I ne
 I think that's. Too like to me like I what I've come to realize is that I care about the comments from the people that like what I do and not so much of the comments of people who don't like what I do because it's like oh you don't like it just like don't watch it
 
 [00:19:48] Laura Kampf:  
-yeah
+Yeah
 
 [00:19:48] Simone:  
 for example on like my Patreon page there I like really try and listen to what they want to see and what they like and what they don't like because it's like oh these are people who actually are into what you do and who want to see it grow and do well and who don't just want to push you down
 
 [00:20:17] Norm:  
-right
+Right
 
 [00:20:17] Laura Kampf:  
-yeah
+Yeah
 
 [00:20:17] Norm:  
 in many cases those people aren't there's no way to show that they are actual subscriber or they actually watch the video I mean people troll, that's the definition of trolling right they just go and post the comment even if they have not actually connected with it
@@ -431,13 +431,13 @@ in many cases those people aren't there's no way to show that they are actual su
 and the real question as a creator is is this comment geared to help me
 
 [00:20:32] Norm:  
-yeah
+Yeah
 
 [00:20:32] Adam:  
 or is it just to yeah you know put me down or to make me stop doing what I'm doing
 
 [00:20:41] Laura Kampf:  
-yeah yeah and also especially those negative comments I always think if you have a problem with a girl working in a shop, you know that says so much more about you than it says about me. Because I just showed you my video, like that. That's just the work that I do, and you being offended by this, I don't know. There's nothing I can do about it.
+Yeah yeah and also especially those negative comments I always think if you have a problem with a girl working in a shop, you know that says so much more about you than it says about me. Because I just showed you my video, like that. That's just the work that I do, and you being offended by this, I don't know. There's nothing I can do about it.
 
 [00:21:00] Adam:  
 No, there's nothing.
@@ -503,7 +503,7 @@ Yeah,
 with the kids,
 
 [00:25:59] Norm:  
-awesome. That's
+Awesome. That's
 
 [00:26:00] Adam:  
 I love that show. I haven't even seen it.
@@ -572,7 +572,7 @@ Yeah, I know exactly what you mean. It is just that the point isn't the final ob
 But the thing is, I made it myself, and I can reproduce it if yeah if I want to. So the product itself doesn't mean that much. I could if I really need it again, I could build it again, but. I'm more interested in building something else that I haven't built, so
 
 [00:29:39] Adam:  
-yeah. Building a skill,
+Yeah. Building a skill,
 
 [00:29:40] Simone:  
 isn't there? Yeah, I feel like recently there's been this like irony for me personally where it's like the thing I did on YouTube where it started off from building a lot of stuff and the busier and busier I get and the more and more it's grown, the less time I have to build. And now when I'm shooting a TV show, even though it's a build show, we have a build team who make a lot of the machines and stuff like that. And it's like today we built a Rube Goldberg machine, so I've been like roaming around with a glue gun. But other than that, it's like I've now I have like no time to build stuff, and it really pains me because that's like at the core of why I love doing what I do.
@@ -671,7 +671,7 @@ So Laura, you're in town for a couple weeks. What are the things that you want t
 I think there's a good flea market at the weekend in
 
 [00:34:30] Norm:  
-yes
+Yes
 
 [00:34:31] Laura Kampf:  
 Oakland. Was it Oakland?
@@ -710,7 +710,7 @@ Which is perfect because usually on vacations I always get bored so quick, and n
 Yeah,
 
 [00:35:24] Laura Kampf:  
-yeah, it's perfect.
+Yeah, it's perfect.
 
 [00:35:25] Adam:  
 I recommend the Exploratorium.
@@ -764,10 +764,10 @@ Welcome,
 and thank you, Simone, for connecting us. This is
 
 [00:36:28] Simone:  
-yeah, of course, big, of course,
+Yeah, of course, big, of course,
 
 [00:36:33] Laura Kampf:  
-cool.
+Cool.
 
 [00:36:33] Simone:  
 Build something super cool and. In my honor,

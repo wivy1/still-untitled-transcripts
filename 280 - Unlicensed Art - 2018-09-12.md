@@ -80,7 +80,7 @@ Yeah, and I, I, so 2003, I was in the middle of the first season of MythBusters,
 Okay,
 
 [00:02:06] Adam:  
-right. So, she had found me because I had mentioned Raymond Chandler in my among the other things.
+Right. So, she had found me because I had mentioned Raymond Chandler in my among the other things.
 
 [00:02:12] Norm:  
 Classy.
@@ -185,7 +185,7 @@ We've all taken naps under the table there while we're waiting for the food to c
 Exactly. So
 
 [00:06:05] Will:  
-yeah.
+Yeah.
 
 [00:06:05] Adam:  
 14 years,
@@ -317,7 +317,7 @@ Adam, I got bad news for you. I don't know. I don't know if that's it. Might be 
 I'm not a fan of the material. The material, just in general,
 
 [00:09:07] Will:  
-no. I find thoughtful is better than material.
+No. I find thoughtful is better than material.
 
 [00:09:09] Adam:  
 The 10th anniversary material is tin.
@@ -359,7 +359,7 @@ Etsy and eBay.
 Yeah,
 
 [00:10:13] Adam:  
-there is a Twitter Twitter account that I follow called For Exposure.
+There is a Twitter Twitter account that I follow called For Exposure.
 
 [00:10:17] Will:  
 Oh yeah, that's
@@ -371,7 +371,7 @@ I and it's basically all the shitty, awful messages people get from people who a
 The Mark Frauenfelder posted a great one the other day that was like the whole dialogue from, " Hey, I'd like to commission a print." To fuck you, no, $250 is too much. It's for my kid dying of cancer, and he's like, " Okay, well, if your kid's dying of cancer, I'll do it. I'll do it for $200." He's like, " No, your work's not worth that." I was like, " You're the one who reached out to me because you wanted to commission me." Yeah, anyway,
 
 [00:10:59] Norm:  
-yeah, and it's not just for prints. It's all anything, anything anyone makes.
+Yeah, and it's not just for prints. It's all anything, anything anyone makes.
 
 [00:11:02] Will:  
 It turns out you can't eat exposure. Yeah, the end of the day, exposure won't pay your rent.
@@ -383,7 +383,7 @@ I remember a musician friend of mine going, " If one more person calls me from C
 It's gone, isn't it?
 
 [00:11:18] Adam:  
-No, it's Back, Oh, okay. but it's now like a there's like it's separated into multiple rooms.
+No, it's Back, Oh, okay. But it's now like a there's like it's separated into multiple rooms.
 
 [00:11:22] Will:  
 Do they have a juice bar down there or something?
@@ -443,7 +443,7 @@ and it's different for every company. Clearly, for Mattel, just saying the word 
 Yeah,
 
 [00:13:31] Adam:  
-right. But Lucasfilm has actually been really terrific about letting its fandom explore itself without without molestation. Now they do send C and Ds all the time, but they send them to people who they can tell are attempting to make a real dime on their IP.
+Right. But Lucasfilm has actually been really terrific about letting its fandom explore itself without without molestation. Now they do send C and Ds all the time, but they send them to people who they can tell are attempting to make a real dime on their IP.
 
 [00:13:50] Norm:  
 Well, or sometimes when the thing that they're making dime on is in direct conflict with a license that they have a contractual relationship
@@ -500,13 +500,13 @@ I look. I'm going to ignore that comment and move forward. Look, your question s
 Tumblr is good at that too. It turns out, yeah,
 
 [00:15:41] Adam:  
-exactly,
+Exactly,
 
 [00:15:42] Norm:  
 and that's how you get to a place where you can create your own stuff. Like that's the pathway,
 
 [00:15:48] Adam:  
-sure, right? Yeah,
+Sure, right? Yeah,
 
 [00:15:49] Norm:  
 you make what you can't not make because you are a fan of these things, and then you can, after doing that, maybe get bored of it, and maybe that's you start making derivatives, and then becomes original.
@@ -533,7 +533,7 @@ But I mean, it's absolutely the problem with the infrastructure.
 It is, but I mean, people, people, shitty people are going to be shitty,
 
 [00:17:05] Will:  
-right? I mean, you're never going to beat the assholes.
+Right? I mean, you're never going to beat the assholes.
 
 [00:17:07] Adam:  
 Yeah,
@@ -542,7 +542,7 @@ Yeah,
 and like even YouTube, which has massive content ID, like this,
 
 [00:17:12] Norm:  
-that's the flip side of it.
+That's the flip side of it.
 
 [00:17:13] Will:  
 Terrible technology.
@@ -785,7 +785,7 @@ Also, it doesn't fit.
 The best part of these, auctions.
 
 [00:25:27] Adam:  
-actually, Harrison Ford's head. I happen to know it's 58 centimeters precisely, the size of my. head.
+Actually, Harrison Ford's head. I happen to know it's 58 centimeters precisely, the size of my. head.
 
 [00:25:33] Will:  
 Yeah, my head is a lot bigger. than that.
@@ -866,13 +866,13 @@ Yeah.
 in the you know in the collectible market. But the reason to make garage kits and the reason to buy garage kits is because they, for the most part, offer something that you can't buy from the store, which is an opportunity to make it your own. Mm-hmm. Like you are not buying a finished thing; you are buying the potential to turn it into something your own. And unless I can buy that readily and easily from you know from Target, from Toys R Us, which doesn't exist anymore, I am still going to buy the kit.
 
 [00:29:02] Adam:  
-And you know, if you want, like many years ago, before I did MythBusters, I when I was working at Lucasfilm, I decided to replicate Henry Jones' Grail Diary from the third Raiders film, and I actually made an edition of 10, and I sold them, and I traded the others away. And like I've always said, it's not much harder to make 10 of something than it is to make one of something. Although I sat there sewing book signatures and printing it all out, and it no double sided Xerox machine actually has. Correct alignment. So I had to hand the alignment of two-sided printing is absolutely terrible when you need it to be mission critical. Like you need marks to line up. It's amazing how far I had to hand feed every single page of 10 of 2,000 pages. Yeah, it was a lot of work. But I look to me that was an endeavor of love, and I didn't consider myself legally exposed to any part of that process because it's such an esoteric piece, and no company is ever going to make dough trying to make one of those accurately.
+And you know, if you want, like many years ago, before I did MythBusters, I when I was working at Lucasfilm, I decided to replicate Henry Jones' Grail Diary from the third Raiders film, and I actually made an edition of 10, and I sold them, and I traded the others away. And like I've always said, it's not much harder to make 10 of something than it is to make one of something. Although I sat there sewing book signatures and printing it all out, and it no double sided Xerox machine actually has correct alignment. So I had to hand the alignment of two-sided printing is absolutely terrible when you need it to be mission critical. Like you need marks to line up. It's amazing how far I had to hand feed every single page of 10 of 2,000 pages. Yeah, it was a lot of work. But I look to me that was an endeavor of love, and I didn't consider myself legally exposed to any part of that process because it's such an esoteric piece, and no company is ever going to make dough trying to make one of those accurately.
 
 [00:30:05] Will:  
 Time to even send you a cease and desist for 10
 
 [00:30:08] Adam:  
-exactly.
+Exactly.
 
 [00:30:08] Will:  
 Yeah.
@@ -899,13 +899,13 @@ because the fact is, is that while the corporation itself may be like you should
 It's funny because Lego has actually made this a part of their business,
 
 [00:30:52] Adam:  
-right?
+Right?
 
 [00:30:52] Will:  
 Because that their whole CUUSOO slash ideas line,
 
 [00:30:55] Adam:  
-yeah,
+Yeah,
 
 [00:30:55] Will:  
 is stuff that came out of the community that were community fan builds,
@@ -938,7 +938,7 @@ Right. I mean, Lego did that for a long time.
 Frozen Guardians of the Galaxy mashup
 
 [00:31:23] Norm:  
-exactly.
+Exactly.
 
 [00:31:25] Will:  
 Well, Princess Leia is a Disney princess.
@@ -1205,7 +1205,7 @@ then sorry, never dry them in a tumble dryer under heat.
 But then I then
 
 [00:35:08] Norm:  
-cool dry.
+Cool dry.
 
 [00:35:08] Adam:  
 Yeah, or hang dry.
@@ -1235,7 +1235,7 @@ Dryer balls.
 What are like they dangle off the bottom of the dryer? It's like for your truck. Like truck,
 
 [00:35:26] Norm:  
-they're essentially like truck nuts, but you put them in the dryer.
+They're essentially like truck nuts, but you put them in the dryer.
 
 [00:35:29] Will:  
 What

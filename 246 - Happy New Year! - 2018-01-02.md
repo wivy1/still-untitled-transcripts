@@ -29,7 +29,7 @@ Happy New Year.
 When you were a kid, way back in the last century,
 
 [00:00:16] Norm:  
-yeah,
+Yeah,
 
 [00:00:16] Will:  
 last millennia even, what did you think 2018 was going to be like?
@@ -104,7 +104,7 @@ Oh, yeah.
 in which Tom Cruise bursts in a jetpack into someone's apartment and they're like videotaping their Roomba annoying their cat, or
 
 [00:01:33] Will:  
-yeah, or the entire movie is just a series of selfies from posted Instagram.
+Yeah, or the entire movie is just a series of selfies from posted Instagram.
 
 [00:01:38] Norm:  
 mundane Black Mirror.
@@ -209,7 +209,7 @@ really dark for in my head for a second.
 Um, yeah. So no, she's fine now. She just you know they get sick. They're bad for like 36 hours, and now everything's cool again. Yeah,
 
 [00:03:43] Adam:  
-yeah. So we had a lovely New Year's. We sent 2017 packing. There was it was a very we throw this party every year pretty much, and it was a very emotional party more than most, and it wasn't like people were weeping or anything. It was just like you know, this is one of the key ways in which we engage with our friends. And we have lovely gatherings. We see them socially, and this one particular, in particular, I felt like every goodbye was a real heartfelt and partially we got to stick together, sort of goodbye at the end of the party. And it was lovely. It was, we had some fantastic non alcoholic drinks going.
+Yeah. So we had a lovely New Year's. We sent 2017 packing. There was it was a very we throw this party every year pretty much, and it was a very emotional party more than most, and it wasn't like people were weeping or anything. It was just like you know, this is one of the key ways in which we engage with our friends. And we have lovely gatherings. We see them socially, and this one particular, in particular, I felt like every goodbye was a real heartfelt and partially we got to stick together, sort of goodbye at the end of the party. And it was lovely. It was, we had some fantastic non alcoholic drinks going.
 
 [00:03:43] Will:  
 Ooh.
@@ -317,7 +317,7 @@ Did you do down 101, or did you do down 5?
 We did down 101 this time. So we took from Portland. We went due west and then south down to Gold Beach. Oh man! We stayed that night in Gold Beach, and then we thought. We would have a choice about how to get home, but from Gold Beach,
 
 [00:07:51] Will:  
-nope,
+Nope,
 
 [00:07:51] Adam:  
 the fastest way is 101, and we were like, " Wow, I guess we got seven and a half hours of driving ahead of us."
@@ -449,7 +449,7 @@ This is the Tesla autopilot death scenario.
 Well, and I'm in the you know I've got like. Kids and dogs and in-laws in the car, driving them all over Portland at this like four miles per hour, [unclear: and my my sons / and my my son] started to make fun of how slow I was going. And my wife.
 
 [00:11:16] Will:  
-they're from they
+They're from they
 
 [00:11:17] Norm:  
 Backseat driving is not what you need.
@@ -458,7 +458,7 @@ Backseat driving is not what you need.
 They're from California. They don't. They don't. This
 
 [00:11:21] Adam:  
-really can be
+Really can be
 
 [00:11:22] Will:  
 no. Like the black ice thing,
@@ -479,7 +479,7 @@ If you hit a patch of real ice, there's not a lot you can do, right?
 There’s not a lot you like momentum. This is the thing: is you have to drive expecting at any second your car is about to careen out of control. So you need to be going at a Speed and at a trajectory that you can have options from. So it's always pumping the brakes, always like adjusting your. I mean, yeah, it was
 
 [00:12:09] Will:  
-okay, Dad. Whatever, combat driving through Portland,
+Okay, Dad. Whatever, combat driving through Portland,
 
 [00:12:12] Norm:  
 not driving with your knees.
@@ -488,7 +488,7 @@ not driving with your knees.
 Yeah,
 
 [00:12:14] Adam:  
-no.
+No.
 
 [00:12:14] Will:  
 Norm, what'd you do?
@@ -614,16 +614,16 @@ And that was great thinking about watches that were specific to them and I gave 
 The I was going to say the socks. Dumbledore says it in one of the Harry Potter movies that he wants socks for Christmas,
 
 [00:14:54] Adam:  
-dude. I got socks for Christmas, and I'm so my like my family knows. Get me some Paul Smith socks, and I'm the happiest man alive.
+Dude. I got socks for Christmas, and I'm so my like my family knows. Get me some Paul Smith socks, and I'm the happiest man alive.
 
 [00:15:01] Will:  
 I want like warm, thick, wooly, fuzzy socks. I'll be really happy. Yeah,
 
 [00:15:05] Norm:  
-yeah, those aren't cheap either. Those are
+Yeah, those aren't cheap either. Those are
 
 [00:15:07] Adam:  
-no, no, they're not.
+No, no, they're not.
 
 [00:15:08] Norm:  
 Fantastic gifts.
@@ -671,7 +671,7 @@ Oh, I love that.
 So
 
 [00:16:07] Unknown speaker (Adam or Norm):  
-yeah,
+Yeah,
 
 [00:16:07] Adam:  
 it is a very different movie than you expect. It's an Alexander Payne movie, so it's if you're familiar with Alexander Payne's oeuvre, you should be able to assess what you can emotionally expect. But again, characters there are characters in this movie, and I don't want to overspoil it that you just you haven't met characters like them before. You really haven't. That's how unique and cool it is.
@@ -749,7 +749,7 @@ Mm-hmm.
 Niander Wallace,
 
 [00:18:08] Will:  
-yeah, Niander Wallace's office from Blade Runner, like some gorgeous, gorgeous lighting on those places. The thing that struck me the second time on Star Wars was that Luke basically tells you the entirety of what's going to happen in every line of dialogue, like he narrates the movie in dialogue to Rey.
+Yeah, Niander Wallace's office from Blade Runner, like some gorgeous, gorgeous lighting on those places. The thing that struck me the second time on Star Wars was that Luke basically tells you the entirety of what's going to happen in every line of dialogue, like he narrates the movie in dialogue to Rey.
 
 [00:18:08] Adam:  
 Yeah,
@@ -818,10 +818,10 @@ on a cliffside.
 On a cliffside,
 
 [00:19:37] Norm:  
-yeah,
+Yeah,
 
 [00:19:37] Will:  
-it's a bad job.
+It's a bad job.
 
 [00:19:40] Norm:  
 And then having acting wiping that milk off your face, off your beard, that Mark Hamill does.
@@ -869,7 +869,7 @@ and like Mike is a master sculptor who's done some of the large, beautiful piece
 unveils something new at a Monsterpalooza every year, and he understands creature anatomy,
 
 [00:20:49] Adam:  
-yeah,
+Yeah,
 
 [00:20:49] Norm:  
 like in a very tangible way. So like one of those really hand sculpted creatures.
@@ -887,7 +887,7 @@ but he does not necessarily. It's always at a different service. The Shape of Wa
 I'm going to go see it this week. I like. We'll bust out.
 
 [00:21:50] Norm:  
-that's not a full spoiler cast. We'll
+That's not a full spoiler cast. We'll
 
 [00:21:51] Adam:  
 talk about it because it's a beautiful fairy tale and. I love that it's getting so much critical acclaim. That it's doing so well. It's doing well in the box office, right?
@@ -956,7 +956,7 @@ Wow, do you have to down crank its resolution to watch older movies? Because I f
 they oh the upscaling's been okay. I mean, because the graininess I you sometimes see, but it's fine.
 
 [00:23:33] Adam:  
-A friend of mine was teaching a film class at SF State, and he knows Walter Murch and brought Walter Murch in to give a lecture to the students. If you don't know who Walter Murch is, look him up. He's an absolute legend and a genius. And Walter Murch came in, and they the college's video projector. Walter Murch looked at it and was like. No, we can't show my movie on this. He's like, it's upscaled and it's making my movie look like a soap opera. It's over sharpening it, and unless we can down crank it. there's no reason to watch an old movie on this this terrible upscaling projector.
+A friend of mine was teaching a film class at SF State, and he knows Walter Murch and brought Walter Murch in to give a lecture to the students. If you don't know who Walter Murch is, look him up. He's an absolute legend and a genius. And Walter Murch came in, and they the college's video projector. Walter Murch looked at it and was like. No, we can't show my movie on this. He's like, it's upscaled and it's making my movie look like a soap opera. It's over sharpening it, and unless we can down crank it, there's no reason to watch an old movie on this this terrible upscaling projector.
 
 [00:24:07] Norm:  
 Yeah, you don't. You only need to tweak and tune, and that's part of the joy of like buying. It's part of the frustration and joy. Like people are spending money on these TVs these days. I'm sure a significant portion of those people don't even have the HDR enabled or something, right?
@@ -980,10 +980,10 @@ I, the one joy, the one great joy of not going home at the holidays is that I do
 Oh God, yeah,
 
 [00:24:39] Adam:  
-right,
+Right,
 
 [00:24:40] Will:  
-right, because you're sitting and you're like, why does this look so vibrant and terrible? What's going on here?
+Right, because you're sitting and you're like, why does this look so vibrant and terrible? What's going on here?
 
 [00:24:46] Adam:  
 No, it's everything looks like a Basketball game.
@@ -1082,7 +1082,7 @@ Mike is a master, and he's wonderful, and he's been a good friend for a long tim
 Well, I mean, but it's a hard thing, especially when you're starting out, to get to a point where you're like, I don't think I'm very good at this. Is my time seems like it should be worth zero because that's what I think it's worth in my head,
 
 [00:28:09] Adam:  
-right?
+Right?
 
 [00:28:09] Will:  
 And like the thing that he does on his blog, I can't is it on the Mule Designs blog or is it on his Medium blog? That's
@@ -1121,7 +1121,7 @@ It’s okay to get paid.
 [unclear: the Mule Design, Isaac / Isaac] is very fast, and as Mike points out, time and materials does nothing but screw the maker,
 
 [00:28:54] Will:  
-yeah.
+Yeah.
 
 [00:28:54] Adam:  
 Just charging for time and materials because it punishes you for being fast. You have to. There's an industry standard for what you pay for X with this amount of rights, and that's what that should encompass. And you know that it was delightful on both halves of the equation.

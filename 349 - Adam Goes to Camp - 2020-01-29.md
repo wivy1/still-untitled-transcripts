@@ -245,10 +245,7 @@ And Don emailed me or texted me a couple of weeks before and said, " Are you bri
 Which one,
 
 [00:07:02] Adam:  
-Spaceman Don? I brought the A7L. And then when it came time to put up talks, I literally wrote, " I brought a spacesuit." And 60 people showed up. I helped five, four or five people try on the spacesuit in the course of an hour. Kjell and Don both came, and
-
-[00:07:17] Adam:  
-actually did a significant amount of talking about what it's like to wear spacesuits.
+Spaceman Don? I brought the A7L. And then when it came time to put up talks, I literally wrote, " I brought a spacesuit." And 60 people showed up. I helped five, four or five people try on the spacesuit in the course of an hour. Kjell and Don both came, and actually did a significant amount of talking about what it's like to wear spacesuits.
 
 [00:07:24] Will:  
 Well, so this is the beautiful thing: is often you'll put something up that you're like moderately interested in, or you know a little bit about, and somebody with true expertise will be there and be like, " Okay, well," and then you just do the session together, right? So it's like a total communal grow-your-own conference.

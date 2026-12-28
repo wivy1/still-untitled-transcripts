@@ -122,7 +122,7 @@ but it's also it would be a captain's chair.
 Yeah.
 
 [00:02:09] Adam:  
-he has a captain's chair already.
+He has a captain's chair already.
 
 [00:02:10] Jeremy:  
 They want to build one, and they based on your build. Yeah.
@@ -149,7 +149,7 @@ That's right. Yeah. Well, that was the beauty of that show. I think is that it d
 There are multiple components. The component you're talking about, this guy asking you about, is the cards. So,
 
 [00:02:53] Adam:  
-oh, is that what he wants to do?
+Oh, is that what he wants to do?
 
 [00:02:53] Jeremy:  
 The whole thing, but yeah.
@@ -179,7 +179,7 @@ Depends on how small the magnet is. I mean, really,
 so you can do pretty small.
 
 [00:03:45] Adam:  
-Yeah, what I've got on well, these cards are specific size; they're Canon to Star Trek, and I've I machined three grooves in each one, and in some I have a magnet in one, and some I have a magnet in. One of three places, and then I have a couple with two magnets. I can't even remember.
+Yeah, what I've got on well, these cards are specific size; they're Canon to Star Trek, and I've I machined three grooves in each one, and in some I have a magnet in one, and some I have a magnet in one of three places, and then I have a couple with two magnets. I can't even remember.
 
 [00:04:01] Jeremy:  
 Yeah, I thought there were three, and so there was a lot of configurations. I think there were more possibilities than we had cards to use.
@@ -188,7 +188,7 @@ Yeah, I thought there were three, and so there was a lot of configurations. I th
 Yeah, yeah
 
 [00:04:08] Norm:  
-right. I mean, if someone wanted to make a you know a very bootstrap low end type of electronic prop or something where you put a card in a door opens or some animatronic thing happens, they could use this without having to program.
+Right. I mean, if someone wanted to make a you know a very bootstrap low end type of electronic prop or something where you put a card in a door opens or some animatronic thing happens, they could use this without having to program.
 
 [00:04:22] Jeremy:  
 No, the beauty is it looks like a regular switch. I mean, I'd never used those switches before. That was Adam's idea.
@@ -203,7 +203,7 @@ now the beautiful thing is, like nowadays, anybody can make Arduino code because
 I have an idea for your Adventure Time chair build. Is we could try doing it with something like LittleBits. Which really ought to be able to handle,
 
 [00:05:00] Jeremy:  
-yeah,
+Yeah,
 
 [00:05:00] Adam:  
 It's just relatively simple things. It was like 19 switches or something like that. 16 switches total.
@@ -221,7 +221,7 @@ It really is
 plug and play. Yeah, take something off the shelf, adapt it. It's all hidden behind the prop anyway. Doesn't matter what's behind there. Yeah,
 
 [00:05:17] Adam:  
-we could just put a laptop back there.
+We could just put a laptop back there.
 
 [00:05:19] Norm:  
 Now that's the real old school brute force method. Putting a laptop behind everything. Oh, I have an old laptop, and then that's just a waste of power.
@@ -230,7 +230,7 @@ Now that's the real old school brute force method. Putting a laptop behind every
 Well, I mean, so one of my dream props is the Voight-Kampff machine from Blade Runner, and if you can see some of the behind the scenes photos of the crafts people and tech people working on the Voight-Kampff machine, which had three different monitors, which in the 1979, 1980, these were done with tiny CRT monitors,
 
 [00:05:48] Norm:  
-right?
+Right?
 
 [00:05:49] Adam:  
 Which required all the signal input and all these electronics in order to be able to take that signal and turn it into an image.
@@ -245,7 +245,7 @@ Mm hmm.
 Right, the proximity scanner,
 
 [00:06:02] Adam:  
-yeah. Which I don't know if at ever am I right about this? Did it not ever quite work practically?
+Yeah. Which I don't know if at ever am I right about this? Did it not ever quite work practically?
 
 [00:06:09] Norm:  
 It was always the electronics went away from it, and it was like a separate unit.
@@ -257,7 +257,7 @@ Right, so you were looking at a close-up special second unit version with the.
 It couldn't be that small,
 
 [00:06:19] Adam:  
-right? But now it can.
+Right? But now it can.
 
 [00:06:20] Jeremy:  
 That's funny.
@@ -380,7 +380,7 @@ You've been referring to this recently. Can you refresh my memory? What is the M
 So I believe culturally, it's attributed to the fact that many people, in their collective memory, thought Nelson. There was a news report that Nelson Mandela died. No,
 
 [00:10:15] Adam:  
-no, yes. There's a large number of people who believe they distinctly remember when they heard that Nelson Mandela died on Baffin Island, where he was in prison for 27 years.
+No, yes. There's a large number of people who believe they distinctly remember when they heard that Nelson Mandela died on Baffin Island, where he was in prison for 27 years.
 
 [00:10:26] Norm:  
 Right. When, of course, he didn't.
@@ -449,7 +449,7 @@ Exactly. Exactly. So I and I remember reading about the Bernstein Bears as a thi
 And you can Google all of these, like this list of things. Most famously, recently, of course, was the Sinbad, the comedian, and people believing that there were there was a movie he starred in '90 called Kazam.
 
 [00:11:45] Adam:  
-But they're mistaking that for the Shaq movie. where Shaq played a genie called
+But they're mistaking that for the Shaq movie where Shaq played a genie called
 
 [00:11:49] Norm:  
 Shazam. That's right. And they found the source of this this collective memory, which was that Sinbad at one point hosted a TV marathon of movies, and he was dressed like a genie.
@@ -467,7 +467,7 @@ It wasn’t purely invented.
 And also, people deduce like his name is Sinbad, and so it's evoking, yeah, Sinbad and the voyage of the seven seas, and there, that's the clothing could be very genie-like,
 
 [00:12:09] Jeremy:  
-right, right, right, right
+Right, right, right, right
 
 [00:12:09] Norm:  
 So, but the reason it ties to this podcast is, did we talk about it last week? No, the video we released. So I broke my camera lens filter again. And Adam, we shot a video.
@@ -563,7 +563,7 @@ such are my powers of storytelling.
 It's amazing. People are absolutely convinced, and I think some one way they tried to justify it was they think that there was a similar reaction that Michael Stevens had when you did the video with him when you tweaked his glasses to put the microphone in. Oh,
 
 [00:16:23] Adam:  
-that was dremeling, and people found it awful to watch me Dremel close to glasses lenses.
+That was dremeling, and people found it awful to watch me Dremel close to glasses lenses.
 
 [00:16:27] Norm:  
 Exactly. Yeah,
@@ -590,7 +590,7 @@ I mean, but you don't want to hit the lens, so you go through enough metal. Is t
 No, no, no, no. All I need to do, all I need mechanically, is a notch. Two notches on the lens, 180 degrees opposite each other, thick enough for a piece of aluminum that's like
 
 [00:16:54] Jeremy:  
-right
+Right
 
 [00:16:54] Adam:  
 that's like probably 80 thou.
@@ -599,7 +599,7 @@ that's like probably 80 thou.
 I got it
 
 [00:17:10] Adam:  
-right, and so then I know that aluminum is strong enough to use as a wrench, and I needed a material on either side of the fully hardened alloy. What do you call it? Ring of the filter that is also anodized, so it's very rigid. And if I'm 180 degrees offset, I'm balancing the load. So then it's just a matter of holding on to the lens carefully, which is better with hands than any vise. So yeah, I if you saw, I didn't come. There wasn't zero margin of error. There literally was like the thickness of a paper match, which from a machining standpoint is like scads. And I I can go very.
+Right, and so then I know that aluminum is strong enough to use as a wrench, and I needed a material on either side of the fully hardened alloy. What do you call it? Ring of the filter that is also anodized, so it's very rigid. And if I'm 180 degrees offset, I'm balancing the load. So then it's just a matter of holding on to the lens carefully, which is better with hands than any vise. So yeah, I if you saw, I didn't come. There wasn't zero margin of error. There literally was like the thickness of a paper match, which from a machining standpoint is like scads. And I I can go very.
 
 [00:17:54] Jeremy:  
 I'd forgotten. So I was imagining you were actually cutting it off.
@@ -626,7 +626,7 @@ Got it.
 Yeah,
 
 [00:18:06] Norm:  
-yeah.
+Yeah.
 
 [00:18:07] Adam:  
 So I'm pulling it off like a scope ring, or any other. These watches use this type of wrench. But there is a much more exciting explanation than cultural false memory for the Mandela effect,
@@ -656,7 +656,7 @@ If this is true, it must be happening all the time, but only with significant ev
 But we only notice what’s significant,
 
 [00:19:30] Norm:  
-right? Exactly.
+Right? Exactly.
 
 [00:19:32] Jeremy:  
 and your lens.
@@ -665,7 +665,7 @@ and your lens.
 It could just be my dad misplaced his glasses, and then
 
 [00:19:36] Norm:  
-it’s the origin
+It’s the origin
 
 [00:19:37] Adam:  
 Hadron Collider.
@@ -767,7 +767,7 @@ But this is oh sorry go ahead.
 This movie was made for the Chinese audience. Do you think
 
 [00:23:43] Norm:  
-it was made for both? So I think it was done within the Chinese film industry. It had almost 99% Asian actors, Chinese actors, but they spoke a mixture of Mandarin and English, not dubbed. So it was.
+It was made for both? So I think it was done within the Chinese film industry. It had almost 99% Asian actors, Chinese actors, but they spoke a mixture of Mandarin and English, not dubbed. So it was.
 
 [00:23:59] Adam:  
 It's a peculiar movie,
@@ -830,7 +830,7 @@ terrible. Everyone in it's earnest. Everyone in it's working really hard. And I 
 No, okay, yes,
 
 [00:26:34] Adam:  
-okay. Wait a minute. You mentioned Crouching Tiger. I wanted to derail for a second and talk about the sequel to Crouching Tiger,
+Okay. Wait a minute. You mentioned Crouching Tiger. I wanted to derail for a second and talk about the sequel to Crouching Tiger,
 
 [00:26:45] Norm:  
 which is another example of that very thing happening.
@@ -953,7 +953,7 @@ Oh, and they show it. They show the full fight, but the story is that it happens
 It's so well done. It's so beautiful.
 
 [00:30:18] Norm:  
-that's my recommendation. If you haven't seen it, if you're looking
+That's my recommendation. If you haven't seen it, if you're looking
 
 [00:30:24] Adam:  
 for an intro into Chinese cinema, so is it? Yeah, all of that director's films and Hero is not the first one.
@@ -1064,7 +1064,7 @@ Yeah. No, I think of Jackie Chan as Buster Keaton level comedy type fighting.
 Exactly. And Apparently, this is really serious and dark. Perfectly said. I mean,
 
 [00:32:53] Norm:  
-If you watched the trailer. The brief for the scriptwriter was like, write me a movie in which. Jackie Chan is sad and never smiles. Entire movie.
+If you watched the trailer. The brief for the scriptwriter was like, write me a movie in which Jackie Chan is sad and never smiles. Entire movie.
 
 [00:33:01] Jeremy:  
 And the dude was too old to do his own stunts 15 years ago, and he's still doing them like a champion.
@@ -1094,7 +1094,7 @@ Yeah. So I caught a little. I caught part of that trailer and I stopped because 
 And it is the director of Casino Royale, who's in that one,
 
 [00:33:33] Adam:  
-right?
+Right?
 
 [00:33:34] Norm:  
 Yeah.
@@ -1169,7 +1169,7 @@ Doctor. No. No. No. No. I mean, no. Don’t start with those movies?
 I mean, if you want to teach your kids some really good sexist, semi-rapey,
 
 [00:35:17] Jeremy:  
-okay,
+Okay,
 
 [00:35:17] Adam:  
 male-female relationships, which is the movie in which Sean Connery does the whole " Yersh" and the woman's like " No," and he's like " Yersh."
@@ -1184,7 +1184,7 @@ It's a horrifying.
 Yeah. So the question is, how early do you want? I think the answer is if you want them, if you want to introduce Bond to them as early as possible, as young as possible,
 
 [00:35:41] Jeremy:  
-right? You gotta go later.
+Right? You gotta go later.
 
 [00:35:42] Norm:  
 Later, you do more the more Goldeneye type ones.
@@ -1238,16 +1238,16 @@ Does he really?
 In the opening scene, he chases a woman down the beach. She gets she rejects him, and he turns to the camera. He goes, " Well, that didn't happen to the other guy. That never happens to the other guy." Like a full-on acknowledgement that he was a new Bond, and that one had an amazing production design. Oh my God! From the guy who did * Strangelove*, and
 
 [00:37:06] Adam:  
-yes, Ken Adams.
+Yes, Ken Adams.
 
 [00:37:08] Norm:  
 Yes, Ken Adam. Thank you. Yes,
 
 [00:37:10] Adam:  
-yes. Did Doctor Strangelove did so many important Bond films, including Moonraker and yeah. Yeah, Ken Adams is a is an absolute giant, and those big sets, like the War Room with its strangely slanted ceiling, that is all Ken Adam's brilliance. And there's a wonderful large coffee table book of Ken Adam's production design, and it's really worth seeing because it's astounding to see how much what
+Yes. Did Doctor Strangelove did so many important Bond films, including Moonraker and yeah. Yeah, Ken Adams is a is an absolute giant, and those big sets, like the War Room with its strangely slanted ceiling, that is all Ken Adam's brilliance. And there's a wonderful large coffee table book of Ken Adam's production design, and it's really worth seeing because it's astounding to see how much what
 
 [00:37:36] Norm:  
-it's out of print
+It's out of print
 
 [00:37:36] Adam:  
 is it really?
@@ -1331,7 +1331,7 @@ The movie works on so many levels. I remember watching as a kid in middle school
 Yeah,
 
 [00:40:08] Adam:  
-yeah. No, it really is. It really is. Where did we have one other topic we wanted to cover here?
+Yeah. No, it really is. It really is. Where did we have one other topic we wanted to cover here?
 
 [00:40:13] Norm:  
 I don't know. We've covered.
@@ -1376,7 +1376,7 @@ Yeah,
 and that's where we had to turn it off. Oh,
 
 [00:41:26] Jeremy:  
-you didn't make it.
+You didn't make it.
 
 [00:41:26] Adam:  
 We, my boys, have still not watched American Werewolf,
@@ -1430,7 +1430,7 @@ We went wide ranging there.
 Love to hear your guys' thoughts on the proper way to introduce a 10-year-old to the James Bond canon and the ways in which to give them the widest cultural scope. Because Bond is important to us culturally,
 
 [00:42:22] Jeremy:  
-indeed,
+Indeed,
 
 [00:42:23] Adam:  
 not necessarily for all the right reasons, not necessarily for the reasons they intended even at the time. But it's it should be understood.
@@ -1442,7 +1442,7 @@ It's it opens up the entire spy movie genre.
 That's right,
 
 [00:42:35] Adam:  
-absolutely,
+Absolutely,
 
 [00:42:35] Jeremy:  
 and video games.

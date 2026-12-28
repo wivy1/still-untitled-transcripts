@@ -131,7 +131,7 @@ Yeah. Anyway, sorry. Yeah, you got a jacket.
 Uh, yeah, I bought a Canada Goose jacket. Should arrive today. Actually,
 
 [00:01:50] Will:  
-well, it'd be really useful right now because it's cold.
+Well, it'd be really useful right now because it's cold.
 
 [00:01:53] Norm:  
 You’re saying you didn't get one for Christmas?
@@ -185,7 +185,7 @@ and now you are in a much more reasonable price frame for that,
 and we're not Nespresso people. We're not
 
 [00:03:01] Will:  
-no, we're not pod people.
+No, we're not pod people.
 
 [00:03:02] Norm:  
 We're not pod people. No pods.
@@ -197,7 +197,7 @@ So we bought the house in 2010. It had this beautiful chrome Elektra machine plu
 That's a it's a hard machine. Just to be clear,
 
 [00:03:15] Adam:  
-well, it's not. It's actually not. But it there's many pieces and parts to it. And if you search the internet for how to make the right cup of coffee, the noise to signal ratio on coffee is one.
+Well, it's not. It's actually not. But it there's many pieces and parts to it. And if you search the internet for how to make the right cup of coffee, the noise to signal ratio on coffee is one.
 
 [00:03:15] Will:  
 Yeah,
@@ -206,10 +206,10 @@ Yeah,
 I mean, it's just everyone feels that there's only one method, and everybody else is an idiot. So there's no way to Venn or overlap advice in the coffee realm. as far as I can tell,
 
 [00:03:39] Will:  
-it's also complicated by the fact that a lot of times what people like in terms of coffee is what they grew up with. So if you grew up in a house where somebody had a percolator, then you're going to prefer horrible, nasty, burned percolator coffee. If you grew up in a house where somebody's making espresso in Australia, then you're going to be into espresso and
+It's also complicated by the fact that a lot of times what people like in terms of coffee is what they grew up with. So if you grew up in a house where somebody had a percolator, then you're going to prefer horrible, nasty, burned percolator coffee. If you grew up in a house where somebody's making espresso in Australia, then you're going to be into espresso and
 
 [00:03:39] Adam:  
-yeah,
+Yeah,
 
 [00:03:39] Will:  
 all like there's a local anyway.
@@ -278,7 +278,7 @@ So I got the... I totally lost my train of the Barista Express. I am this is I'm
 Upgrade. Why would you not?
 
 [00:05:51] Adam:  
-Which is why I bought the knockbox opener so I can put a drawer in. I also purchased. Wait, you'll love this. You know how in the coffee shops they clean the milk jars with that. Thing that sprays.
+Which is why I bought the knockbox opener so I can put a drawer in. I also purchased. Wait, you'll love this. You know how in the coffee shops they clean the milk jars with that thing that sprays.
 
 [00:06:03] Will:  
 Oh, yeah, yeah, the upside down sprayer.
@@ -323,7 +323,7 @@ It's a little bit mineraly. You are going to have to descale that thing.
 New Year's,
 
 [00:06:46] Will:  
-yeah, Happy New Year!
+Yeah, Happy New Year!
 
 [00:06:47] Adam:  
 Happy New Year!
@@ -362,7 +362,7 @@ I think the last one was two years ago.
 Two years ago was the last big one,
 
 [00:07:22] Adam:  
-yeah. And that one got fatter in the middle, but was much lighter at midnight. And this one was, I think, ours reached a peak at like eight p.m. and then reached its stasis at like ten and stayed that way until about 12:30.
+Yeah. And that one got fatter in the middle, but was much lighter at midnight. And this one was, I think, ours reached a peak at like eight p.m. and then reached its stasis at like ten and stayed that way until about 12:30.
 
 [00:07:39] Will:  
 Gina and I showed up at ten, and it was like a really nice size. There were people there. Everybody, I knew a ton of people that I could talk to. I met a bunch of interesting new people. Yeah, lovely party.
@@ -440,7 +440,7 @@ Industrious.
 But I love that he says he's like he said I've been wanting to tell you this for years. Like I knew
 
 [00:09:13] Will:  
-that's a slow burn.
+That's a slow burn.
 
 [00:09:15] Adam:  
 Yeah, totally. He's like you were always the first one to respond whenever I put a lightsaber up for sale, and I was like, well, this one lost three of the horns. I need to send it back to you to get them replaced.
@@ -518,10 +518,10 @@ But yeah, so so she said, I really love it, and it looks, it sounds, but why do 
 So,
 
 [00:11:10] Adam:  
-well, so she came. This is one of those situations where we're driving in the car, and my mom goes, " um, is it possible to do your podcast with those those microphones right in front of your face?" And it's one of those things where someone asks you a question, you realize is they're not actually asking you the root question; they're asking you a question that's halfway to the solution they've come up with in their heads. Yes, and it's I am always flummoxed by that kind of question because I can hear the problem halfway being solved, but I also am aware that I haven't heard the original problem.
+Well, so she came. This is one of those situations where we're driving in the car, and my mom goes, " um, is it possible to do your podcast with those those microphones right in front of your face?" And it's one of those things where someone asks you a question, you realize is they're not actually asking you the root question; they're asking you a question that's halfway to the solution they've come up with in their heads. Yes, and it's I am always flummoxed by that kind of question because I can hear the problem halfway being solved, but I also am aware that I haven't heard the original problem.
 
 [00:11:10] Will:  
-Yeah. So this is one of those things. that took me a really really long time to realize when I was working with people who are I am going to say creatives, but. Like people who do creative work for a living, right? When I was working at the magazine, it took me two or three years to realize you don't say, " Hey, I think we should change this typeface to be a little bit bigger, or the lettering needs to change on this headline."
+Yeah. So this is one of those things that took me a really really long time to realize when I was working with people who are I am going to say creatives, but. Like people who do creative work for a living, right? When I was working at the magazine, it took me two or three years to realize you don't say, " Hey, I think we should change this typeface to be a little bit bigger, or the lettering needs to change on this headline."
 
 [00:12:03] Norm:  
 What do you think about that typeface?
@@ -539,7 +539,7 @@ like that is if you want a piece of advice and you have to work with people who 
 Well, and as a problem solver, if you come to me with a base problem, there's nothing I love more than being like, " Oh, great,
 
 [00:12:26] Will:  
-yeah."
+Yeah."
 
 [00:12:26] Adam:  
 But if you come to me halfway to a solution, the silence you'll hear from me will be that I'm trying to use your question to figure out what problem you're attempting to solve
@@ -608,7 +608,7 @@ and that you can hear the sound changes as you move away from the mic.
 Yes. So the other question we get about this stuff when your mom didn't ask this one is why do we wear headphones? And it's specifically so that you if you’re, if you turn to talk to Norm you learn and you learn which way to aim to
 
 [00:14:02] Adam:  
-yeah
+Yeah
 
 [00:14:02] Will:  
 turn your head.
@@ -626,7 +626,7 @@ I, to me, it's a very intimate way to have a discussion, and I just I really dig
 Well, and when you do a podcast like this where there's no actual off camera producer listening to audio and stuff, making sure we're not picking up road noise or something, one of us has to wear headphones. So then everybody looks real weird if the other if like two people aren't one person is and
 
 [00:14:35] Adam:  
-indeed
+Indeed
 
 [00:14:35] Will:  
 mistakes are made. So yeah, behind the sausage making from courtesy of your mom.
@@ -710,7 +710,7 @@ For people who want to watch it as their favorite show of 2016,
 and it's made in America, not the people versus OJ Simpson.
 
 [00:15:51] Adam:  
-That's correct. It's which is. Also amazing, Ryan Murphy's * The People vs. O.J. Simpson* is astounding, and if you and as a companion piece to * Made in America*, you get to really see how unbelievable the cast of * The People vs. O.J. Simpson* really is. And I want to call out Sarah Paulson's Marsha Clark.
+That's correct. It's which is also amazing, Ryan Murphy's * The People vs. O.J. Simpson* is astounding, and if you and as a companion piece to * Made in America*, you get to really see how unbelievable the cast of * The People vs. O.J. Simpson* really is. And I want to call out Sarah Paulson's Marsha Clark.
 
 [00:16:14] Will:  
 Oh, she's awesome, though!
@@ -743,7 +743,7 @@ over three like three hour episodes,
 and it's confusing because it says part one, part two,
 
 [00:16:37] Norm:  
-yeah,
+Yeah,
 
 [00:16:37] Adam:  
 three, but each part has like interior parts, chapters. So it's very. We actually screwed up, my wife and I, and we watched the last three hours first.
@@ -770,7 +770,7 @@ We watched. So we watched like hours six and seven, but not eight.
 Oh, you did the machete order,
 
 [00:17:20] Adam:  
-right? And then we watched one, two, three, four, five, and then we watched the last that last part again
+Right? And then we watched one, two, three, four, five, and then we watched the last that last part again
 
 [00:17:20] Norm:  
 Yeah.
@@ -797,7 +797,7 @@ I’m on the tail end
 like eight when O.J. murdered
 
 [00:18:33] Norm:  
-yeah I mean
+Yeah I mean
 
 [00:18:34] Will:  
 O.J.’s wife was murdered
@@ -851,7 +851,7 @@ the other one, the older woman,
 they'll both. Yeah,
 
 [00:20:40] Adam:  
-yeah,
+Yeah,
 
 [00:20:40] Norm:  
 it's yeah, it's
@@ -890,7 +890,7 @@ Right.
 come in because you normally don't get that,
 
 [00:21:13] Adam:  
-right? And he says, 260 days. How the hell can you come to a conclusion in three hours? And she said, how many days was it? And he says, two hundred sixty-three. And she says,
+Right? And he says, 260 days. How the hell can you come to a conclusion in three hours? And she said, how many days was it? And he says, two hundred sixty-three. And she says,
 
 [00:21:22] Norm:  
 two hundred sixty-two nights alone, going back to the hotel room,
@@ -923,7 +923,7 @@ No, no. In that it's like. I was trying to think what celebrity, what person, wh
 Well, it's like the Lindbergh baby or the Manson killings, or something like that? There's you know,
 
 [00:23:14] Adam:  
-right. It's what the thing uncovers about us helps us see about ourselves. There, there’s three ways in which they used to tell the story. They do news archival footage, which is by far the bulk of this production. Um, not, no, no almost no narration.
+Right. It's what the thing uncovers about us helps us see about ourselves. There, there’s three ways in which they used to tell the story. They do news archival footage, which is by far the bulk of this production. Um, not, no, no almost no narration.
 
 [00:23:30] Norm:  
 No, no, I was trying to think about it because like no, it is
@@ -941,7 +941,7 @@ Right.
 so they can pick pieces apart to tell the story. Here. It wasn’t that because everyone told their point, but you had like even you had Mark Fuhrman before he talked about his involvement. You had him talking about the police,
 
 [00:24:02] Adam:  
-right?
+Right?
 
 [00:24:02] Norm:  
 And so they had input into the earlier parts of the story that were valuable, that then led to their involvement and gave you all the context you needed. And the story was completely without narration, a full story.
@@ -965,7 +965,7 @@ Yeah, I really also liked that at the end of the documentary, they didn't go and
 No, they don't. And in fact, post the denouement of OJ's final conviction for armed robbery and kidnapping,
 
 [00:26:16] Will:  
-this is the thing that happened years later in Vegas.
+This is the thing that happened years later in Vegas.
 
 [00:26:18] Norm:  
 Yeah, surreal.
@@ -1025,7 +1025,7 @@ Oh, lovely.
 So we literally rolled from Alamo and then walked over, and yeah, like
 
 [00:27:49] Adam:  
-oh, that's so cool.
+Oh, that's so cool.
 
 [00:27:50] Will:  
 It was. It was. We had like a nice dinner beforehand, and then it was awesome. And that movie. I realized some things about myself in musicals that I hadn't understood before. So we talked about it a little bit last week, right? I thought it was a phenomenal, lovely, lovely. It's not phenomenal; it's a lovely movie, right?
@@ -1037,7 +1037,7 @@ I thought it was phenomenal. I really blew my mind.
 I didn't think you could make that kind of movie anymore. And I realized that I don’t like [unclear: it, it’s / it’s] It's much more of a '60s style musical, wherein there's a plot and there's things that happen, and then there just happens to be musical numbers interspersed throughout. Than the more modern Moulin Rouge or Les Mis, Broadway musical jammed onto a film,
 
 [00:28:08] Adam:  
-right?
+Right?
 
 [00:28:28] Will:  
 And I definitely like the former more than the latter, and I never realized that before.
@@ -1133,7 +1133,7 @@ So the thing, there's a couple of things that I loved. I loved the cinematograph
 Yeah, they had a few like you know
 
 [00:30:32] Will:  
-there were places they could cheat a cut.
+There were places they could cheat a cut.
 
 [00:30:34] Norm:  
 Yes, exactly.
@@ -1142,7 +1142,7 @@ Yes, exactly.
 It was supposed to be one
 
 [00:30:36] Norm:  
-right, right, right.
+Right, right, right.
 
 [00:30:36] Adam:  
 It felt like a long take.
@@ -1169,7 +1169,7 @@ thirty million is almost for free in Hollywood. Well, it’s not quite, but it's
 Well, it’s but John Waters years ago wrote an essay about how it's impossible to get an $8 million movie made today. Yeah. The thing that I realized is that the meta awareness of the people that created that film of what audiences expect at specific moments and because of specific setups and as our as the audiences
 
 [00:31:35] Norm:  
-you mean narratively
+You mean narratively
 
 [00:31:35] Will:  
 Yeah, maturity, well even cinematically too. So let's see, there was the shot where they both walked out of the club and one here's a perfect example.
@@ -1460,7 +1460,7 @@ Yep.
 Eminently rewatchable. One of those intense sequences ever, both in the cold open and also in like first third of the movie,
 
 [00:38:47] Adam:  
-dude. That that is unbelievable.
+Dude. That that is unbelievable.
 
 [00:38:50] Norm:  
 The car.
@@ -1490,7 +1490,7 @@ and the team that he had for Sicario, Roger Deakins, cinematographer. And also t
 The score is really incredible, and he uses this musical motif in Sicario of this like bump, bump, bump. I mean,
 
 [00:40:27] Will:  
-it's like the Inception thing, or like just a underlying massive amount of bass.
+It's like the Inception thing, or like just a underlying massive amount of bass.
 
 [00:40:31] Adam:  
 It’s no, it's actually it's the main theme during a bunch of this stuff, and it feels like a heartbeat, and it feels like an earthquake, and it's this. You it, there’s not much to it. It's just this driving force that pushes the narrative.

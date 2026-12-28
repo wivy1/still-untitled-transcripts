@@ -38,7 +38,7 @@ We're like, We're peeling back the curtain,
 and that's just because Will had a hard out, but also because this is our last day with you, Adam, essentially for this year. You're traveling,
 
 [00:00:30] Adam:  
-yeah, absolutely. My wife and I are going on a Christmas trip starting early next week. Where we're going is my business. We’re gonna - this is a family trip, but yeah, today is crowded. We've just shot some of my favorite things for the year, and the reason Kayte is here is because you're shooting your favorite things, and we did a compend a video. It's a shame we didn't cover this entire build, but we're gonna. We have a bunch of shots. We have a ton of build photos of this incredible thing which you just completed. The blimp from Blade Runner, a nearly irreplicable. Is that a word? Irreplicable. A nearly irreplicable prop that we replicated with help from incredible model maker extraordinaire Jason Eaton. He put together this kit. I bought it from him a couple of years ago, and then you and I were talking earlier this year, and I realized, Kayte, do you want to do this put together the blimp?
+Yeah, absolutely. My wife and I are going on a Christmas trip starting early next week. Where we're going is my business. We’re gonna - this is a family trip, but yeah, today is crowded. We've just shot some of my favorite things for the year, and the reason Kayte is here is because you're shooting your favorite things, and we did a compend a video. It's a shame we didn't cover this entire build, but we're gonna. We have a bunch of shots. We have a ton of build photos of this incredible thing which you just completed. The blimp from Blade Runner, a nearly irreplicable. Is that a word? Irreplicable. A nearly irreplicable prop that we replicated with help from incredible model maker extraordinaire Jason Eaton. He put together this kit. I bought it from him a couple of years ago, and then you and I were talking earlier this year, and I realized, Kayte, do you want to do this put together the blimp?
 
 [00:01:27] Norm:  
 I mean, you both had just finished the Star Child from 2001: Space Odyssey, and you guys had so much fun. I could tell working on that. That this, and I had seen this sitting on your shelf, Adam, for years, taunting, kind of taunting you,
@@ -101,7 +101,7 @@ Yes.
 Otherwise, there's something about my brain I can't wrap my head around it unless I can see everything at once and know the context.
 
 [00:04:55] Adam:  
-Well, so this is I think what makes you. I'm going to pay you a compliment. This is what makes you a wonderful model maker is that you are always paying attention to that. Big picture while you're working on the small picture, and that's not easy to find in this industry. There's a lot of people who I've worked with who are excellent at one thing, they don't care about the big picture at all, and that's fine. That's their prerogative. I prefer to know, and so do you.
+Well, so this is I think what makes you. I'm going to pay you a compliment. This is what makes you a wonderful model maker is that you are always paying attention to that big picture while you're working on the small picture, and that's not easy to find in this industry. There's a lot of people who I've worked with who are excellent at one thing, they don't care about the big picture at all, and that's fine. That's their prerogative. I prefer to know, and so do you.
 
 [00:05:16] Kayte:  
 Yes,
@@ -146,7 +146,7 @@ Oh, I love it.
 Yeah. Yeah. We just did a build of a sword scabbard, and I took some reference photos that I found online and blew it up to actual scale, and that made the work so much easier. By the way, a note, a teaser note about that sword scabbard video. I discovered that I got a central thing about it wrong, and so I want to in the new year,
 
 [00:06:31] Norm:  
-yeah,
+Yeah,
 
 [00:06:31] Adam:  
 shoot a second, one day build where I tear this thing apart and put it back together correctly.
@@ -242,7 +242,7 @@ He's got a painting in the attic. That's totally clear. But so the original blim
 A multiple exposures,
 
 [00:11:18] Adam:  
-yeah, multiple. Each time they're rewinding the film and re-exposing on the same piece of film. This allows them to make sure that the lights are all balanced to each other, and it means that I actually, you know, the fiber optics that go around the picture frames don't light up in person, and it's because they probably didn't on the real one.
+Yeah, multiple. Each time they're rewinding the film and re-exposing on the same piece of film. This allows them to make sure that the lights are all balanced to each other, and it means that I actually, you know, the fiber optics that go around the picture frames don't light up in person, and it's because they probably didn't on the real one.
 
 [00:11:34] Kayte:  
 Right.
@@ -257,7 +257,7 @@ Oh, you think it was like a stop sign? That perfect reflection.
 It might have been three M material. It might have just been a white card. Frankly, a good DP could work with either.
 
 [00:12:06] Kayte:  
-When you see the photos of the original model, you can tell that they actually have this really. Great fine mesh as your screen that's right on there, and I love that texture and that look.
+When you see the photos of the original model, you can tell that they actually have this really great fine mesh as your screen that's right on there, and I love that texture and that look.
 
 [00:12:15] Adam:  
 That mesh is something that I want to have done in etched brass and put over ours. That’s the last finishing touch to make our screen look more pixelated.
@@ -269,7 +269,7 @@ Yes, I think that'll look really good. It'll add this like warmth and this grit 
 absolutely. Again, not a thing I ever thought I would have in my house. I really just when I first saw the kit, I was like, oh, this is gonna take. When am I gonna have? I thought to myself, when am I gonna have two or three months to work on this? And the answer is not soon. But luckily enough, you did, and the work you did on it, I loved when I went in and found you on the first day. You were weathering after all of the preliminary work. It was like two months of labor and then a month of painting.
 
 [00:13:00] Kayte:  
-Yes, yes, and that was honestly what I was looking forward to the entire time. I was like, I just need to get it all together so I can. Paint it so I can put the ads on, so I can weather it, and it'll look like I need it to. And also because you get to a point on models sometimes when you're so deep in it that maybe a month goes by and it doesn't actually look different,
+Yes, yes, and that was honestly what I was looking forward to the entire time. I was like, I just need to get it all together so I can paint it so I can put the ads on, so I can weather it, and it'll look like I need it to. And also because you get to a point on models sometimes when you're so deep in it that maybe a month goes by and it doesn't actually look different,
 
 [00:13:22] Adam:  
 like you've made any progress, right?
@@ -302,7 +302,7 @@ That's where you find a high voltage slip ring.
 Yeah, yeah, you have to make your own. I keep these these Rockler makes some beautiful heavy duty bearings every every size from like six inches up to 24 inches. One of them's in the neck of my R2D2, but they're very very rigid. And as long as you engineer them correctly, they can be a really really robust. Lazy Susan with a big fat hole in the middle, so this thing doesn't rock or rattle or anything. Yeah, no, it's always an ongoing process to figure out how to. Once it's done, you want to see it, and I was surprised how much how disappointing it was for us when it was first completed on the table that it was hard to turn it around,
 
 [00:16:22] Kayte:  
-right?
+Right?
 
 [00:16:22] Adam:  
 And that just that drove me. So this weekend, Mel was in the shop doing some final programming on it, and while Mel was here, I was like, I'm going to make the slip ring.
@@ -332,7 +332,7 @@ Oh right, because it is quite tall as well.
 I might have to just physically walk it. home.
 
 [00:17:02] Norm:  
-Oh, gosh. wow! The ring of protection around you.
+Oh, gosh. Wow! The ring of protection around you.
 
 [00:17:06] Adam:  
 Right. What are you going to do? I can't even cover it with a sheet. It's too delicate.
@@ -566,7 +566,7 @@ absolutely, and that's a delightful place to go. And I love the idea. I've talke
 Definitely,
 
 [00:28:01] Norm:  
-it's a wonderful way to end.
+It's a wonderful way to end.
 
 [00:28:02] Adam:  
 I think so.
@@ -593,7 +593,7 @@ Thank you for all the joining that you've done on the podcast this year. Happy h
 Yes,
 
 [00:28:34] Norm:  
-we'll see you in 2019.
+We'll see you in 2019.
 
 [00:28:35] Adam:  
 See you in 2019. Bye, guys.

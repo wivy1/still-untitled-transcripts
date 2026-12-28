@@ -110,7 +110,7 @@ Yeah,
 [unclear: I’m like / It’s not like],
 
 [00:03:42] Adam:  
-that’s not smoking, that’s illness.
+That’s not smoking, that’s illness.
 
 [00:03:44] Will:  
 Yeah, yeah, you don't sound like Katharine Hepburn.
@@ -125,7 +125,7 @@ do usually enjoy when my voice gets deeper with a cold because I have like a nor
 So hello, everybody.
 
 [00:03:58] Will:  
-it's Thanksgiving week.
+It's Thanksgiving week.
 
 [00:03:59] Adam:  
 It is Thanksgiving week. At as this is being played, we're recording this a week early. But as this is being played, my wife and I are in Vienna. Yeah, so we are going to participate in a couple of events, but we're also going to do a bunch of sightseeing, and I think there's going to be some trains involved, and absolutely lots of really great food.
@@ -143,7 +143,7 @@ No, so we are gonna, yeah, we're gonna miss the turkey dinner. Maybe we'll do it
 Yeah, I mean, nothing says it has to be on the day,
 
 [00:04:31] Kayte:  
-right?
+Right?
 
 [00:04:31] Will:  
 It's not like the pilgrim day,
@@ -302,7 +302,7 @@ or unofficial?
 We charged people. There was there were cash transactions. We did have an occasional person try to drive up and steal a tree late at night. We usually just gave it to him because you know if you're Desperate enough to steal a Christmas tree, probably you could use the $10 Christmas tree. But it was interesting living on a farm that people came to like to harvest something,
 
 [00:08:09] Adam:  
-right?
+Right?
 
 [00:08:09] Will:  
 Because they just show up at like six o'clock in the morning, ready to cut a tree, and then they get about halfway through cutting down a tree I don't want to cut a tree. Is there anybody here who can cut a tree for me? And that was where I came in. Nice, it was a good time.
@@ -314,7 +314,7 @@ It's a good job for a kid.
 It is
 
 [00:08:41] Adam:  
-right. Your bones are all made of plastic. You recover from injuries quickly.
+Right. Your bones are all made of plastic. You recover from injuries quickly.
 
 [00:08:46] Will:  
 true, Like fingers still grow back at that age.
@@ -359,7 +359,7 @@ Have you ever watched those guys work in practice? Like we had a we had an 80 fo
 Genuine tree work. Watching it being done by professionals is an unalloyed pleasure, and it's like going to the freaking circus. Yeah,
 
 [00:09:31] Kayte:  
-it's like a ballet.
+It's like a ballet.
 
 [00:09:32] Will:  
 Yeah. If I didn't feel like a jerk, I would have put a lawn chair out in the backyard, just propped up, so I could watch them the whole time.
@@ -377,7 +377,7 @@ He put on a full ninja costume.
 Yeah. And dude, he was 60 feet up in that tree before you blinked. Like I went inside to get a flashlight because it was at nine o'clock at night, and he was like, " I'll be right back," and he's just up the tree, boom, like nothing. Wow. And this was a it was a 14 foot diameter stump when it came down, and it had cracked at the base. So it was there was nothing we could do to save the tree, but they took it down in like three days, and it was it's on a property line there where it could hit four or five houses if it had fallen
 
 [00:09:57] Unknown speaker (Will or Adam):  
-right,
+Right,
 
 [00:09:57] Will:  
 and they took it down in just 10 10 foot segments, and they you know tie it off on the bottom and the top, and then cut it, and it would swing, and then they lower it down,
@@ -389,7 +389,7 @@ and all of that knowledge that they have, I mean the thing about what I was talk
 it's amazing
 
 [00:11:07] Adam:  
-yeah
+Yeah
 
 [00:11:07] Will:  
 yeah these these guys one of the things that they have that I'd never seen before Is a giant belt that goes around the base of the tree. It's like a nylon webbing that was like a foot foot wide, and then it has maybe an 18 inch diameter. But looks like a tire, a wheel hub on a car that they wrap around, and they use that as the brake on the belay, so that one guy can lower 400 pounds of log without having to use like a block and tackle or something off just a single pulley. And it's amazing, like it's so much like. And they don't go to arborist school for this. Like these guys go on, and the guy who's the 80 year old was like, " Yeah, I apprenticed when I was 14 years old, and I worked for the city for a long time, and I've just been cutting down big trees in Northern California my entire life. It's what I do. Wow, very cool.
@@ -530,7 +530,7 @@ so exciting. I loved seeing. Look, Norm is a force of nature who works so incred
 So we we went, Gina and I went to see them when they were in the hospital still, and then Gina went back to help, like just give an extra pair of hands the next day. And she said after she'd been there for a few hours, she's like Norm. Norm said, " Hey, so when when do you get to sleep again?" And and Gina said, " Oh, well, I mean, my our daughter is six almost, and not yet. So you know,
 
 [00:16:55] Adam:  
-yeah, there's a point at which they start to be able to. Well, so we went through this thing, right? They get to about, at about six or seven, about this age, you start to be able to like tell them you can go turn on cartoons on Saturday morning, so mom and dad can sleep in. If you have two kids, that just means you can go spend five minutes pretending to watch TV before you start to fight, and I have to get up and take care of it. She could
+Yeah, there's a point at which they start to be able to. Well, so we went through this thing, right? They get to about, at about six or seven, about this age, you start to be able to like tell them you can go turn on cartoons on Saturday morning, so mom and dad can sleep in. If you have two kids, that just means you can go spend five minutes pretending to watch TV before you start to fight, and I have to get up and take care of it. She could
 
 [00:17:18] Will:  
 get two TVs.
@@ -731,13 +731,13 @@ Wow,
 and like they don't chain 12 of them together,
 
 [00:26:22] Adam:  
-right?
+Right?
 
 [00:26:22] Will:  
 But like the some of the older kids do the wall where you chin up up one side the triangle inside the pyramid down the other side and stuff like that, and it's incredible. And it's the thing that's most fascinating to me about it is how the how chill the kids are about the competition while also being really intense about the competition, like
 
 [00:26:42] Kayte:  
-right,
+Right,
 
 [00:26:43] Will:  
 like they they'll they're going as hard as they can until they either wipe out or get to the end, and then they're they like they hug the competitor at the end, and it's like it's really positive and good and awesome.
@@ -842,7 +842,7 @@ Yeah.
 Of course. It's fun, like the thing that I like about that show is it's relentlessly, like it's so positive. They don't do the thing where they try to keep people up for 36 hours,
 
 [00:28:27] Kayte:  
-right, right,
+Right, right,
 
 [00:28:27] Will:  
 and break them. They actually send them home with the challenge at the end of one episode,
@@ -875,7 +875,7 @@ Top Chef,
 Top Chef Masters, and how grueling that shoot really is, and how disconnected you end up getting from reality because it's like [unclear: 16 solid days / 16 hours, 16 solid days] and incredibly long. And when you're done with all the cooking, it's like hours and hours of videotaped interviews at the end of every day. It's just
 
 [00:29:18] Will:  
-well, they. Stick you in the room with infinite wine, hoping that people are going to get loaded and dish.
+Well, they. Stick you in the room with infinite wine, hoping that people are going to get loaded and dish.
 
 [00:29:23] Adam:  
 She and Mary Sue Milliken have. I've heard some really great toe curling stories from them. Oh
@@ -914,7 +914,7 @@ But it always seems fast. Like, it always seems fascinating. I am sure that the 
 Yeah, that’s got to. be really intense too.
 
 [00:30:44] Will:  
-But I think it's got to be super intense. Like, it's always fun. One of the things when we used to go to the coffee convention, the Specialty Coffee Convention of America, where you have like the world's best baristas making coffee, is the most interesting coffee I've ever had. Is when baristas are showing off for their peers, right?
+But I think it's got to be super intense. Like, it's always fun. One of the things when we used to go to the coffee convention, the Specialty Coffee Convention of America, where you have like the world's best baristas making coffee, is the most interesting coffee I've ever had is when baristas are showing off for their peers, right?
 
 [00:31:01] Adam:  
 Yeah, yeah.
@@ -929,7 +929,7 @@ Right.
 And I have to imagine when you see people that are in like the heat of this competition, they're going to leave nothing on the table, and it's either going to be amazing or terrible,
 
 [00:31:12] Adam:  
-right? But it's going to be all, yeah,
+Right? But it's going to be all, yeah,
 
 [00:31:14] Will:  
 memorable for sure.
@@ -953,7 +953,7 @@ No, so I said this back when I first saw. I watched the whole season a couple ye
 I mean, that's it. [unclear: Yeah / Yeah, yeah],
 
 [00:32:00] Kayte:  
-yes,
+Yes,
 
 [00:32:00] Will:  
 it's when you watch Big Brother, Survivor, or something like that. And I love Survivor, just to be clear. I like Big Brother. Like, I think the best job in the world is to design puzzles for Big Brother Survivor because it seems like a blast.
@@ -1040,7 +1040,7 @@ It's, I mean, that that kind of stuff is it's great. Yeah, it's like that's what
 I also met I also have a friend who worked with Ramsay recently and told me, " Oh no, no, he his team loves him. He is he is the real deal. He's really great. He's awesome, and you'd love it."
 
 [00:35:10] Will:  
-Well, it's funny because it's one of those things we talked about. I think with you talked about with Dave Chang during the talking room, maybe about how the culture of kitchens has changed, and that kind of screaming and yelling behavior was. If not tacitly approved, but kind of expected in a lot of cases, and it seems like that's maybe not as much the case anymore, at least in most kitchens.
+Well, it's funny because it's one of those things we talked about. I think with you talked about with Dave Chang during the talking room, maybe about how the culture of kitchens has changed, and that kind of screaming and yelling behavior was if not tacitly approved, but kind of expected in a lot of cases, and it seems like that's maybe not as much the case anymore, at least in most kitchens.
 
 [00:35:32] Adam:  
 Well, and I think there's there are many, there are out, there are wonderful outposts that have been around for years. Like Traci Des Jardins raised like two or three generations. It's a shorter generation within chef world of San Francisco chefs out of a totally different kind of a kitchen, a much more still a rigorous working environment that will kick your ass and leave you a wet rag, and yet with love instead of abuse.
@@ -1073,7 +1073,7 @@ Yeah.
 and that like that kind of approach you can apply to so much more than just you know just just your restaurant thing. How often do we finish something and then just
 
 [00:36:46] Adam:  
-really assess it.
+Really assess it.
 
 [00:36:46] Will:  
 move on to the next thing before even thinking about what we did right, what we did wrong, all that?

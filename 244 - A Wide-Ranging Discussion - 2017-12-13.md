@@ -86,7 +86,7 @@ We are tired.
 Yeah, I can imagine.
 
 [00:02:14] Adam:  
-my crew. I will tell you, this was the gold standard crew I have ever toured with people, most of them have been with me on and off since 2012.
+My crew. I will tell you, this was the gold standard crew I have ever toured with people, most of them have been with me on and off since 2012.
 
 [00:02:14] Unknown speaker:  
 Wow.
@@ -143,7 +143,7 @@ It's like when it snows here, except for there, it sometimes gets cold enough to
 Yeah,
 
 [00:03:33] Norm:  
-right. We get one or two snowflakes.
+Right. We get one or two snowflakes.
 
 [00:03:33] Will:  
 Yeah,
@@ -164,7 +164,7 @@ Yeah,
 Yeah, that was if that if that's when I remember it's when I lived in the inner sunset. I lived there for one year, so it would have been like 2006 in the winter time. Yeah. Early January 2007, and it wasn't snowing at the park. But by the time I got four blocks up the hill to like Lawton and Funston where I lived,
 
 [00:04:07] Adam:  
-yeah,
+Yeah,
 
 [00:04:07] Will:  
 there was snow and it was sticking on cars. We did the same thing, like we scraped it off the hoods of people's cars.
@@ -221,13 +221,13 @@ That continued. It's really incredible. And people kept on saying, " Well, you s
 Maybe people were looking for an excuse to get a big camera.
 
 [00:06:04] Adam:  
-I it's fascinating to me. I mean, obviously, sorry, not obviously. I will say the point and shoots outnumbered the DSLRs two or three to one, and it renewed my hatred of digital cameras of dedicated digital photography equipment because it's like hold that button down. and then somebody turns a crank and there's like a monkey that hits a hammer and something happens eventually and there's no feedback and it's like we've had a 200 170 years with cameras can't we just make this the same thing for everybody
+I it's fascinating to me. I mean, obviously, sorry, not obviously. I will say the point and shoots outnumbered the DSLRs two or three to one, and it renewed my hatred of digital cameras of dedicated digital photography equipment because it's like hold that button down, and then somebody turns a crank and there's like a monkey that hits a hammer and something happens eventually and there's no feedback and it's like we've had a 200 170 years with cameras can't we just make this the same thing for everybody
 
 [00:06:41] Will:  
 the Nikon what FT seven or whatever the manual with the light meter
 
 [00:06:41] Adam:  
-yeah
+Yeah
 
 [00:06:41] Will:  
 like film camera manual exposure manual focus this is a pinnacle that's a high watermark sorry Norm a lot of people in chat in the comments thought that when you said hey bring a camera and no selfies I think they thought that that meant Don't bring your cell phone. Bring a real camera.
@@ -248,7 +248,7 @@ here's how bad cell phone battery life is. Every single meet and greet, somebody
 That's great. It's end of day,
 
 [00:07:29] Adam:  
-right? Yep, end of day, and this mostly affects the youth, so that most anybody under 16, their phone is set on the dimmest possible setting.
+Right? Yep, end of day, and this mostly affects the youth, so that most anybody under 16, their phone is set on the dimmest possible setting.
 
 [00:07:41] Will:  
 That's what I do
@@ -266,7 +266,7 @@ Some of these phones, really, it looks like it's just off until you look at it i
 Well, well, I mean, over the last so so I when my kid was born, I bought a mirrorless camera,
 
 [00:07:56] Adam:  
-yeah,
+Yeah,
 
 [00:07:56] Will:  
 and I used it a ton the first year, and then she got faster. Like once she started running, then she was faster than the shitty autofocus in that camera could keep up with.
@@ -275,7 +275,7 @@ and I used it a ton the first year, and then she got faster. Like once she start
 That's why I bought my first DSLR,
 
 [00:08:11] Will:  
-yeah,
+Yeah,
 
 [00:08:11] Adam:  
 because I couldn't deal, especially also with the kids.
@@ -353,7 +353,7 @@ By repealing the Obama era
 Title II delineation of it as a public utility,
 
 [00:10:13] Will:  
-yeah,
+Yeah,
 
 [00:10:13] Adam:  
 and. This is, I'm assuming, this is a terrible thing.
@@ -368,7 +368,7 @@ And to be clear, they're already getting paid by both sides of the equation.
 Yes, absolutely.
 
 [00:10:51] Adam:  
-they're getting paid by the companies hosting their service, and they're getting paid by the customers using those pipes. So they're just looking for they're looking for more money in a country where we have some of the slowest broadband in the industrialized world.
+They're getting paid by the companies hosting their service, and they're getting paid by the customers using those pipes. So they're just looking for they're looking for more money in a country where we have some of the slowest broadband in the industrialized world.
 
 [00:11:03] Will:  
 Well, and more importantly than that you could say you could safely say that in a competitive environment. It would be okay if they repeal that because then one of the providers in your area will say, " Look, we're the guys who aren't going to prioritize you. You can do whatever you want." But since most of us, in reality, have, if we're lucky, one provider for actual high speed internet, something faster than 200 mega, 100 megabits,
@@ -383,7 +383,7 @@ I literally just got a second provider that was faster that was cable modem spee
 And if you think you hate your cable provider right now,
 
 [00:11:40] Will:  
-well, right. So the upshot, the fear of repealing the Title II protections is that we'll end up with a cable TV type situation for the ISPs, where instead of just paying $80 a month or $100 a month or whatever you're paying to your ISP now, you pay $80 a month and then you upgrade to the YouTube package or the Netflix package or the Hulu package or the video game package.
+Well, right. So the upshot, the fear of repealing the Title II protections is that we'll end up with a cable TV type situation for the ISPs, where instead of just paying $80 a month or $100 a month or whatever you're paying to your ISP now, you pay $80 a month and then you upgrade to the YouTube package or the Netflix package or the Hulu package or the video game package.
 
 [00:12:01] Adam:  
 And what that means is that your favorite, you know, your favorite website would puts up video is going to get screwed.
@@ -461,7 +461,7 @@ And many of the things that they promised they wouldn't be doing, they did befor
 Yeah,
 
 [00:14:36] Will:  
-yeah. So, so yeah, call your representatives, call your senators, call the FCC chair's office, and yeah, don't.
+Yeah. So, so yeah, call your representatives, call your senators, call the FCC chair's office, and yeah, don't.
 
 [00:14:45] Adam:  
 I just wanted to get that out there.
@@ -554,7 +554,7 @@ spoilers.
 Who could I give it to? That's listening to this. Now, well,
 
 [00:17:36] Will:  
-there was a there was an excerpt posted someplace, and I was like, oh, I read this and because I took ancient Greek in college because I was that kind of nerd and it was you know you translate bits and pieces and I flipped it open and I read it and I was like, oh, wow, this is a really completely different. And I got to the end, I was like, oh, the Emily Wilson blah blah blah translated this and this is it's like I don't I think that I think I and I could be wrong. I think this is one of the first major published translations of the Odyssey that was done by an actual woman.
+There was a there was an excerpt posted someplace, and I was like, oh, I read this and because I took ancient Greek in college because I was that kind of nerd and it was you know you translate bits and pieces and I flipped it open and I read it and I was like, oh, wow, this is a really completely different. And I got to the end, I was like, oh, the Emily Wilson blah blah blah translated this and this is it's like I don't I think that I think I and I could be wrong. I think this is one of the first major published translations of the Odyssey that was done by an actual woman.
 
 [00:18:03] Adam:  
 Absolutely yes,
@@ -563,13 +563,13 @@ Absolutely yes,
 as opposed to the litany of bullfinches and you know all the other folks that have done
 
 [00:18:04] Adam:  
-exactly yeah
+Exactly yeah
 
 [00:18:04] Will:  
 Odyssey translations.
 
 [00:18:10] Adam:  
-It is and it's noteworthy for that and for being. Absolutely gorgeous. Yeah. So yeah, I've been doing. I picked up a whole bunch of stuff on tour that we'll get seeded out. Little little lovely things. Some there's a lot of Studio Ghibli in my Christmas list. Yeah, I love giving
+It is and it's noteworthy for that and for being absolutely gorgeous. Yeah. So yeah, I've been doing. I picked up a whole bunch of stuff on tour that we'll get seeded out. Little little lovely things. Some there's a lot of Studio Ghibli in my Christmas list. Yeah, I love giving
 
 [00:18:29] Will:  
 Seems apropos.
@@ -743,7 +743,7 @@ Yeah, it's in the weird, like low ceiling.
 in the
 
 [00:21:43] Norm:  
-right, right. It's like this
+Right, right. It's like this
 
 [00:21:45] Adam:  
 where they have the gun shows.
@@ -836,7 +836,7 @@ Oh.
 Like the
 
 [00:22:49] Unknown speaker:  
-wow,
+Wow,
 
 [00:22:49] Will:  
 like it was. It seemed like I - I would guess it is the San Francisco Parks and Rec Department, which is an awesome, awesome, awesome Parks and Rec Department. It seems like it may be one of their showcase events for the year because they were all there. Everybody was really excited. Everything was free. I mean, I guess they charge for food, but there were food trucks and stuff. And they had like Ferris wheels and big, giant fiberglass slides and trains, and it was a great family activity. So highly recommended if you see it next year. We'll be going next year again. It was fun.
@@ -926,7 +926,7 @@ Yeah, yeah, that was what I thought.
 Hey, speaking of herpes,
 
 [00:26:16] Will:  
-yeah.
+Yeah.
 
 [00:26:16] Norm:  
 Well,
@@ -1043,7 +1043,7 @@ No, no, no, no.
 Yeah, he plays Mr. Bean in the movie. He does this long drawn up bit when Alan Rickman is going to buy the necklace for his mistress,
 
 [00:28:48] Adam:  
-right?
+Right?
 
 [00:28:48] Will:  
 While his wife is in the department store with him.
@@ -1055,7 +1055,7 @@ Yeah.
 And the bit basically said, " Look, Rowan Atkinson originally in the script was playing an angel, and he was trying to keep Alan Rickman from doing this bad thing that was going to result in him having an extramarital affair." And I was like, " Oh, that's that's context. It makes that scene that never made sense to me before make a ton of sense,
 
 [00:29:08] Adam:  
-right?
+Right?
 
 [00:29:08] Will:  
 But also would have completely ruined the movie if they made it really explicit and clear in the telling of the film. So anyway." So I watched Love Actually for the first time. I was entertained.
@@ -1328,7 +1328,7 @@ The room is one of those things that if you want, it's not going to be against y
 [unclear: about yourself at the end of / at the end of]
 
 [00:33:47] Will:  
-yeah. Like Rocky Horror should never had home release because no, like you shouldn't watch that in a room by yourself. It's just going to be sad.
+Yeah. Like Rocky Horror should never had home release because no, like you shouldn't watch that in a room by yourself. It's just going to be sad.
 
 [00:33:47] Adam:  
 Totally.
@@ -1400,7 +1400,7 @@ Ah, wow.
 Oh my good,
 
 [00:35:37] Adam:  
-yeah. Batman Returns is just solid movie. In fact, I think it's better than the original than the first Batman film.
+Yeah. Batman Returns is just solid movie. In fact, I think it's better than the original than the first Batman film.
 
 [00:35:43] Will:  
 I. I think the performances are definitely better.
@@ -1442,7 +1442,7 @@ You know, we've talked about this before, but it's like there are actors you put
 Oh, he's what's her name's
 
 [00:37:12] Adam:  
-yeah henchman.
+Yeah henchman.
 
 [00:37:13] Will:  
 Man, I thought that was Sean Bean.
@@ -1454,10 +1454,10 @@ No, You're mistaking me. Sean Bean, Aaron Eckhart is another one.
 Wow,
 
 [00:37:22] Will:  
-right? Aaron Eckhart's great in everything,
+Right? Aaron Eckhart's great in everything,
 
 [00:37:23] Adam:  
-right? But always like generally a supporting player that makes the movie better by their calm presence. William Fichtner, another one.
+Right? But always like generally a supporting player that makes the movie better by their calm presence. William Fichtner, another one.
 
 [00:37:31] Norm:  
 Yeah, character actors. Yeah, yes.
@@ -1484,7 +1484,7 @@ William H. Macy is another one.
 Bill Macy, totally, completely. Yep. Yeah. Gene Hackman's always been that like but Gene Hackman I think is more in the Don Cheadle like he can open a movie, but he's also going to be an amazing amazing supporting player.
 
 [00:37:58] Will:  
-if he plays a supporting role it's going to be a banger.
+If he plays a supporting role it's going to be a banger.
 
 [00:38:00] Adam:  
 Did we finish talking at all about Mind Hunter, or did I just talk about watching the first?
@@ -1496,13 +1496,13 @@ I don't think I haven't still haven't seen it yet. No, there were a couple of sh
 So we started watching The Americans finally,
 
 [00:38:23] Adam:  
-yeah,
+Yeah,
 
 [00:38:23] Will:  
 which I had not seen before,
 
 [00:38:25] Adam:  
-yeah.
+Yeah.
 
 [00:38:25] Will:  
 And the first like three episodes of that are unbelievable.
@@ -1526,7 +1526,7 @@ Yeah, I'm waiting to see if they stick the landing.
 My wife and I are both early Felicity fans. One of J. J.'s very first shows, and Damon Lindelof.
 
 [00:39:05] Norm:  
-So, sorry, Mindhunter. you're watching, you finished it?
+So, sorry, Mindhunter. You're watching, you finished it?
 
 [00:39:07] Adam:  
 I finished Mindhunter. It was a little disappointing, I'll admit.
@@ -1586,7 +1586,7 @@ Yeah.
 If you watch the Runaways,
 
 [00:40:21] Norm:  
-no, I heard that's good on Hulu. Yeah.
+No, I heard that's good on Hulu. Yeah.
 
 [00:40:21] Will:  
 So the first adaptation.
@@ -1613,7 +1613,7 @@ Filler is totally tough.
 Well, yeah. I mean, you gotta have. I mean,
 
 [00:40:52] Norm:  
-no, you don't.
+No, you don't.
 
 [00:40:52] Will:  
 But I mean, today you don't. It depends. A lot of these shows are written though. I think for and they don't know where they're going to end up when they write them. So if you're writing something for a network and it needs 13 episodes, but then it gets bought by Netflix and they only need eight, then who knows what happens?
@@ -1724,7 +1724,7 @@ super debilitated by how weirdly unstable everything seems, and it feels like a 
 Is that the one that Hunter Thompson wrote about the McGovern? That's the McGovern. That's the Nixon one. That's the first Nixon. Yeah,
 
 [00:43:39] Adam:  
-yeah. Fear and Loathing on the Campaign Trail.
+Yeah. Fear and Loathing on the Campaign Trail.
 
 [00:43:40] Will:  
 The campaign trail was '72.
@@ -1871,7 +1871,7 @@ Yep. My sixth grade. Class got to go to the Metropolitan Museum of Art with a co
 Wow,
 
 [00:46:16] Adam:  
-yeah, that was a really shameful moment. We all got lectured when we got home.
+Yeah, that was a really shameful moment. We all got lectured when we got home.
 
 [00:46:16] Will:  
 Sure,
@@ -1883,7 +1883,7 @@ it wasn't our class though.
 Yeah, your kids, your friends were all good. I'm sure
 
 [00:47:14] Adam:  
-it wasn't Sleepy Hollow. No,
+It wasn't Sleepy Hollow. No,
 
 [00:47:15] Will:  
 you guys were all okay.
@@ -1964,7 +1964,7 @@ No.
 Oh my god, it's the it is the best thing. Basically, the upshot is that Kumail took a job interviewing people on the red carpet at Comic Con in like 10 years ago, before Silicon Valley, before all of his other stuff. And he interview he was introduced to Rian Johnson. He interviewed Rian Johnson on the Looper slash Total Recall remake thing. He recognized him. He knew he was, and he said, " Oh, I'm so excited to see how Total Recall turned out." Introduced him like he started an interview him as the director of Total Recall, the Total Recall remake. And Rian Johnson was cool about it and laughed and was like, " Oh no, that that would be awesome, but that's not me. I made Looper." Blah blah blah blah blah. And they laughed about it. And he you know Kumail had had a whole day of people being shitty to him on the red carpet, and he remembered Rian Johnson being kind despite of pretty big faux pas,
 
 [00:48:22] Adam:  
-yeah, yeah, yeah.
+Yeah, yeah, yeah.
 
 [00:48:22] Will:  
 And then they like they laughed about it 10 years later after Silicon Valley or something like that. It's a great thread. I'll send you the links we can post.
@@ -2024,7 +2024,7 @@ every frame of painting
 officially retired from making everything
 
 [00:50:31] Will:  
-he had a co creator
+He had a co creator
 
 [00:50:32] Norm:  
 with his wife
@@ -2051,19 +2051,19 @@ it was lovely so
 and it's a you know I look Tony's going to keep on producing content he's doing it now for Criterion and the world is better
 
 [00:50:54] Will:  
-there's no better place yeah
+There's no better place yeah
 
 [00:50:55] Adam:  
 no and look I've become really addicted to places like Nerdwriter and other that long form that I mentioned that breaks down like Fincher over seven and a half hours but Tony's are just the best and every frame of painting if you haven't watched it it's a great like five or six hours of your time to go through them all
 
 [00:51:14] Will:  
-yeah like start
+Yeah like start
 
 [00:51:15] Norm:  
-read the medium posts because it's not even just about his process. it's about creative process in general.
+read the medium posts because it's not even just about his process. It's about creative process in general.
 
 [00:51:18] Will:  
-it's about their process and how they did. Why they did it and why it was good? I think. I mean, I read that and I understood more about why it was good than watching 10 hours of those videos.
+It's about their process and how they did. Why they did it and why it was good? I think. I mean, I read that and I understood more about why it was good than watching 10 hours of those videos.
 
 [00:51:27] Adam:  
 I also really appreciated his field testing, his failure testing of YouTube's algorithms for how to put clips of movies into your video essay without getting the DMCA takedown.

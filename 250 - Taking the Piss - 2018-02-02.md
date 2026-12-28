@@ -179,7 +179,7 @@ Oh, but this is the extended edition.
 But in the extended, they add all the extra. Yeah,
 
 [00:04:31] Norm:  
-yeah. And I know everyone says like the extendeds are four hours long. They're not really four hours long. If you
+Yeah. And I know everyone says like the extendeds are four hours long. They're not really four hours long. If you
 
 [00:04:31] Adam:  
 Three and a half hours.
@@ -347,7 +347,7 @@ of the soldiers
 inspections
 
 [00:10:09] Norm:  
-and what they were doing. Like it was. Documenting the faces of the people for their families.
+and what they were doing. Like it was documenting the faces of the people for their families.
 
 [00:10:14] Adam:  
 Yeah.
@@ -389,7 +389,7 @@ Because I is he well, I don't want to ask questions that might we might. Get in 
 There's a story I'll put in the show notes where he has done a video introducing this this documentary concept and as his next project. And I think what he's doing is after he makes it, he's going to make sure every school,
 
 [00:10:58] Adam:  
-yeah,
+Yeah,
 
 [00:10:58] Norm:  
 Has a copy of it so they can show it.
@@ -422,7 +422,7 @@ Oh right, you told me about this last time we were there.
 It's
 
 [00:11:51] Will:  
-yeah.
+Yeah.
 
 [00:11:51] Adam:  
 It's life altering to see this. It is literally worth traveling to Wellington to see this at the Te Papa Museum.
@@ -440,7 +440,7 @@ fascinating. And we got to meet some great artists. I don't think we mentioned, 
 Gino has an enviable. Man cave,
 
 [00:12:15] Norm:  
-yeah,
+Yeah,
 
 [00:12:15] Adam:  
 okay, full of some incredible stuff. I mean, I walked in. He's got a photo wall, and I saw some photos of some films he's obsessed with, and I realized I have never seen these behind the scenes shots before. And he's like, " Yeah, I mean," and we both. He told me where he got them. I knew that person. I mean, it was like this very small, rarified world that he collects in. And man, his collection is incredible.
@@ -752,7 +752,7 @@ Don't even get me started. I watched Dave. I've watched Dave Goelz perform a cou
 I had no. Oh gosh, the documentary series. Yeah,
 
 [00:24:36] Adam:  
-yeah. And it's very fun to hear Muppeteers joke about each other's different proclivities because they all have different styles.
+Yeah. And it's very fun to hear Muppeteers joke about each other's different proclivities because they all have different styles.
 
 [00:24:36] Unknown speaker:  
 Oh yeah,

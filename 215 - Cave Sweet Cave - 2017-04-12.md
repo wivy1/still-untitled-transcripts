@@ -140,7 +140,7 @@ And the going to dog parks is funny because when we go to a dog park that Chloe 
 And just in the same way that there are dream diaries, which, by the way, I don't ascribe to as like perfect purveyors of information, but dream diaries where they or dream deciphering books where they'd be like, oh, you dreamt about water, that means you have debt. Well,
 
 [00:05:21] Norm:  
-you know what they say about dreams.
+You know what they say about dreams.
 
 [00:05:21] Adam:  
 What's that?
@@ -188,7 +188,7 @@ I thought you were going to say ASMR dog videos.
 Oh. But I think it's ripe for taking that gallop and blue screening it and you know
 
 [00:06:10] Norm:  
-yes
+Yes
 
 [00:06:10] Adam:  
 matting them into a landscape.
@@ -245,7 +245,7 @@ Yes.
 We know that. I also had a lot of sorting to do. This shop had. I mean, I was doing a ton of production for Brain Candy before I left, so it was a real crap hole. So I did a couple of hours of cleaning yesterday, and then went back home and chilled out with my wife. And this morning I came in for another couple of hours, and then I just went with my wife, my sister in law, my niece. We got manicure. Pedicures,
 
 [00:07:59] Will:  
-nice.
+Nice.
 
 [00:08:00] Adam:  
 Yeah,
@@ -371,7 +371,7 @@ I know Simone and Kishore went to see your show in San Jose this past weekend.
 By the way, Kishore's son,
 
 [00:11:13] Norm:  
-yes,
+Yes,
 
 [00:11:14] Adam:  
 freaking adorable,
@@ -440,7 +440,7 @@ Yeah, it's such a nice town. I mean, one of them like an oasis in L.A.
 We actually did some research to see if you could live in out in Pasadena and work in L.A. And I know a lot of people do it, but that commute is a Killer,
 
 [00:13:02] Will:  
-oh, it would be like I, yeah.
+Oh, it would be like I, yeah.
 
 [00:13:04] Adam:  
 Is it the 10? Is it the 10 that's that really old freeway that goes between the two?
@@ -461,16 +461,16 @@ But every time I think I should, like, I could probably move to LA. It's okay, a
 But so so
 
 [00:13:32] Norm:  
-yes yes so very well attended super well attended we're gonna have videos all throughout this week on the site about it but I'm gonna call it some highlights we met up with a sculptor named Andrew Freeman who runs Immortal Masks
+Yes yes so very well attended super well attended we're gonna have videos all throughout this week on the site about it but I'm gonna call it some highlights we met up with a sculptor named Andrew Freeman who runs Immortal Masks
 
 [00:13:34] Unknown speaker:  
-oh yeah
+Oh yeah
 
 [00:13:45] Norm:  
 they make the silicone masks and he did a incredibly surreal rendition of Ren and Stimpy
 
 [00:13:51] Adam:  
-oh really I saw that yeah it's nightmare fuel
+Oh really I saw that yeah it's nightmare fuel
 
 [00:13:53] Norm:  
 nightmare he did it in one week
@@ -497,7 +497,7 @@ Is it like the skin, like the Lego, like the creepy Lego minifig?
 But they're his version of that. There is a sculptor named Nick Marra, and he did that. I don't know if you saw the Yul Brynner from Westworld,
 
 [00:14:12] Will:  
-oh yeah,
+Oh yeah,
 
 [00:14:12] Norm:  
 robotic robot a couple years ago, where the face actually came off. And if you saw the show Westworld, the new show HBO show, that figure, that portrait actually made an appearance as an Easter egg.
@@ -512,7 +512,7 @@ Oh, nice. Oh, that's awesome.
 But he brought to this show a Robert Shaw Quint from Jaws that he'd been working on, and it is a incredible showpiece. It's him lounging in his chair with the fishing rod, crushing the beer can, one hand in pocket with a bucket of chum,
 
 [00:14:54] Adam:  
-oh man,
+Oh man,
 
 [00:14:55] Norm:  
 and piece of orca, and in talking them, yeah, like you can be a fantastic sculptor, like Mike Hill, fantastic sculptor, but you. Dressing up your portraits, your characters, and that's tough. And there's research, just as much obsession and research as you or a prop maker going into making a hand prop as there is in making a portrait
@@ -590,7 +590,7 @@ Yeah,
 and then there are some companies up now that take ZBrush sculptures and then they turn them into 3D printed
 
 [00:16:33] Adam:  
-oh wow
+Oh wow
 
 [00:16:34] Norm:  
 kits that you can buy and make castings of those.
@@ -662,7 +662,7 @@ Yes, we'll figure it out.
 Do they do that twice a year? Is the thing
 
 [00:18:42] Norm:  
-there is twice a year? There's a smaller one the fall,
+There is twice a year? There's a smaller one the fall,
 
 [00:18:45] Will:  
 like that's on Halloween weekend or something. Usually, is that something else?
@@ -671,7 +671,7 @@ like that's on Halloween weekend or something. Usually, is that something else?
 Some sometime in the fall. I want to make sure exactly. Son of Monsterpalooza. But the other thing I want to talk about because I drove down LA,
 
 [00:18:47] Adam:  
-yeah,
+Yeah,
 
 [00:18:47] Norm:  
 and I drove back on the drive back. A little late to this, but I listened to the audio book. Of between the world and me.
@@ -740,7 +740,7 @@ No,
 the way he's talking about it, the way it's meant to be understood,
 
 [00:20:59] Will:  
-they won't be ingrained into your personality.
+They won't be ingrained into your personality.
 
 [00:21:02] Adam:  
 I mean, it's really amazing that he exposed and he opened up that family talk for us to witness.
@@ -752,7 +752,7 @@ It's. I'm always hesitant to talk about this book because I like the cliche of t
 Well, I feel the same way, I mean, you can say the same thing about like the movie Get Out, right? Like,
 
 [00:21:17] Will:  
-yeah,
+Yeah,
 
 [00:21:17] Norm:  
 like the what was someone tweeted? The it's funny that people raving about Get Out are the people in the movie Get Out are the same people who would have raved about the movie Get Out.
@@ -767,13 +767,13 @@ There's a -
 it's very true. Yeah,
 
 [00:21:33] Norm:  
-yeah.
+Yeah.
 
 [00:21:34] Will:  
 When I was in Chicago a few months ago, I saw a standup who did a really extended bit about kind of the soccer mom, the suddenly woke soccer soccer mom, that was just, it was just absolutely just devastating and brutal. It's like she's talking about me. I'm pretty sure she's talking about me. I'm not a soccer mom, but yeah, okay, and like. But all of that stuff helps because if you if it makes you understand when one of my friends says hey every time I pull get pulled over by a police officer I was thinking man how often do you get pulled I haven't been pulled over by a cop in 10 years 20 years and he's like every time I do that I take my wallet out and I put on the dashboard I put my hands out the window and I was like well that's fucking crazy why would you do that and then I realized that this is just I learned about that I learned about things like the little green book there was a great episode of 99 pi about that and like all of these cultural institutions that have come up in minority and especially black communities to deal with institutional racism and yeah as survival mechanisms really
 
 [00:22:38] Adam:  
-right well you realize that the great migration from the south to Chicago and New York and other midwestern and northern cities in the earlier part of the century was also a dangerous journey to take because you might run out of gas because you couldn't find a gas station to fill up your car anyway. That's I. I didn't know there was an audio book of Coates reading it. I'm dying to listen to that now.
+Right well you realize that the great migration from the south to Chicago and New York and other midwestern and northern cities in the earlier part of the century was also a dangerous journey to take because you might run out of gas because you couldn't find a gas station to fill up your car anyway. That's I. I didn't know there was an audio book of Coates reading it. I'm dying to listen to that now.
 
 [00:22:59] Will:  
 Yeah.
@@ -884,7 +884,7 @@ Colossal.
 Yeah,
 
 [00:25:37] Adam:  
-yeah. No, I'm really looking forward to it.
+Yeah. No, I'm really looking forward to it.
 
 [00:25:40] Will:  
 Before we talked about Arrival last time I was on a couple weeks ago,
@@ -908,7 +908,7 @@ So viewers out there and listeners out there can go back and find that podcast a
 I think I like well. The thing that was fun watching a second time is like the first time I was entirely on the surface,
 
 [00:26:08] Adam:  
-yeah.
+Yeah.
 
 [00:26:08] Will:  
 And the second time I was paying attention to the structure of the film, and I'm not going to spoil it. I'm not going to spoil anything, but that is a film that very much rewards second viewings. I'm going to go back and watch Sicario again.
@@ -1079,7 +1079,7 @@ Major Scarlett Johansson, the main character, has memories and goes and finds he
 So she's Asian in a white person's body,
 
 [00:30:14] Adam:  
-right? In a white robot's body, but it gets even worse than that. And this is where I was like, I just lose everything for you guys. Is that the Japanese woman playing her mother? The first time they meet, it's because the cat, of course, comes over to Major, and the cat's like meow meow, and the Japanese woman says, " Oh, he likes you," but in a terribly accented, broken English. So you have one Japanese person speaking Japanese in a setting that doesn't make sense, and yet you totally buy it because oh, cool, it's stylistic. Then you have a Japanese woman who speaks broken English. With no need to,
+Right? In a white robot's body, but it gets even worse than that. And this is where I was like, I just lose everything for you guys. Is that the Japanese woman playing her mother? The first time they meet, it's because the cat, of course, comes over to Major, and the cat's like meow meow, and the Japanese woman says, " Oh, he likes you," but in a terribly accented, broken English. So you have one Japanese person speaking Japanese in a setting that doesn't make sense, and yet you totally buy it because oh, cool, it's stylistic. Then you have a Japanese woman who speaks broken English. With no need to,
 
 [00:30:14] Norm:  
 Yep.
@@ -1091,7 +1091,7 @@ because she's in Japan. Why would she start speaking broken English to this rand
 And that's a perfectly that's a rational like plot hole,
 
 [00:31:09] Adam:  
-right?
+Right?
 
 [00:31:10] Norm:  
 But that's thematically that's not even the biggest problem. The biggest problem is, and I don't disagree with their if they were trying to say something about like whitewashing and building this story and have it be a you know like the character be Japanese and then put in this this body that's not hers.
@@ -1247,7 +1247,7 @@ Right. Okay.
 Right. Like they didn't try to drop the white people into Japanese culture. It just was like all of a sudden instead of it being the Japanese family that races cars, it's John Goodman and the kid from
 
 [00:34:37] Adam:  
-yeah yeah
+Yeah yeah
 
 [00:34:38] Will:  
 anyway it doesn't matter
@@ -1262,13 +1262,13 @@ Emile Hirsch yeah
 I mean it felt like Paramount and the writers more than the studio could have went two directions with this they could have not made that story about the identity and cultural identity right an ethnic identity
 
 [00:34:42] Will:  
-sure
+Sure
 
 [00:34:42] Norm:  
 and they could have told about Like what it means and more about the what the anime was about. And
 
 [00:34:59] Will:  
-well, it should have been about what it means to be a robot, a human in a robot body, right?
+Well, it should have been about what it means to be a robot, a human in a robot body, right?
 
 [00:35:02] Adam:  
 The other thing is, is that what they show of Japan is all like this is. It's basically what white people think Japan is like without having gone there, right? It's like it's like oh, it's the mysterious. Like, why not do it about Cleveland in 2600
@@ -1277,7 +1277,7 @@ The other thing is, is that what they show of Japan is all like this is. It's ba
 like Cyberpunk Cleveland,
 
 [00:35:17] Adam:  
-right?
+Right?
 
 [00:35:17] Will:  
 Yeah.
@@ -1337,7 +1337,7 @@ It's tanking. It's tanking.
 But What is the studio head, or what is the person who signs the green lights the next film, going to take away? They're going to take away. Well, Scarlett Johansson, no Black Widow movie. They're going to take away. Well, no more sci-fi for next 10 years. Let's not adapt these classics. Like,
 
 [00:38:13] Adam:  
-hey, I'm happy if they stop adapting classics and start coming up with their own stuff. I'm, you know, that's
+Hey, I'm happy if they stop adapting classics and start coming up with their own stuff. I'm, you know, that's
 
 [00:38:18] Will:  
 Arrival.
@@ -1361,7 +1361,7 @@ And yeah.
 Yeah.
 
 [00:38:22] Will:  
-probably an original property and something they spent a lot of money on that was a had to be a nightmare pitch.
+Probably an original property and something they spent a lot of money on that was a had to be a nightmare pitch.
 
 [00:38:28] Adam:  
 Well, and here's hoping the
@@ -1436,7 +1436,7 @@ Jeremy Renner
 Jeremy Renner drive out to the spaceship and they're in the bunny suits and they're all freaking out. You have a palpable sense of dread. It's literally a shot of a valley in Montana with some cars driving through it,
 
 [00:39:51] Adam:  
-yes.
+Yes.
 
 [00:39:51] Will:  
 And then a thing, an oval that they CG'd into the scene, and it's incredibly affecting.
@@ -1451,7 +1451,7 @@ Like you don't need to spend. I bet they developed those cityscapes. Programmati
 it certainly could be. It certainly could be. It's just look. Here's the thing. I look at stuff like that, and I think I choose my words carefully, and I do this because I've actually gotten contacted by effects directors whose movies I've said, " Oh, this was not great," and they've actually said, " Look, I'm a fan of your work, but if you did if you had a problem with my work, I'd love to talk about it specifically." And I was like, " Holy crap!" Right? I take responsibility because I you know I recognize that hundreds and hundreds of people worked really hard to make these things look great, and I totally respect that work. I'm just talking about the question at the top of the pyramid: How does this move our characters through this plot in a way that the audience will emotionally connect with? So yeah,
 
 [00:40:44] Will:  
-well, and it's I mean nobody's setting out to make a bad racist movie when they start making this film.
+Well, and it's I mean nobody's setting out to make a bad racist movie when they start making this film.
 
 [00:40:50] Adam:  
 Right? Yes, Angus MacLane from Pixar said to me, he goes, " Oh no, the axiom is your film wants to be bad."
@@ -1460,13 +1460,13 @@ Right? Yes, Angus MacLane from Pixar said to me, he goes, " Oh no, the axiom is 
 Yeah,
 
 [00:40:50] Adam:  
-your film is. Trying to be bad, and your goal as a director is to stop it. You're trying to run it off its own track, and its track is oh, I want to be terrible.
+your film is trying to be bad, and your goal as a director is to stop it. You're trying to run it off its own track, and its track is oh, I want to be terrible.
 
 [00:41:08] Will:  
 Yeah, I mean,
 
 [00:41:09] Norm:  
-oh, the machine.
+Oh, the machine.
 
 [00:41:11] Will:  
 It's a high stress job.
@@ -1523,13 +1523,13 @@ It's a huge bummer.
 Adaptations, even reboots, what like the thinking is that they the movie will find success, the machine will find success because of the recognizability, the fandom, and without understanding of
 
 [00:42:48] Adam:  
-right
+Right
 
 [00:42:49] Norm:  
 what that is,
 
 [00:42:50] Will:  
-yeah. If you're Marvel, you can get away with that now, I think, but I don't think anybody else has that kind of lift.
+Yeah. If you're Marvel, you can get away with that now, I think, but I don't think anybody else has that kind of lift.
 
 [00:42:57] Adam:  
 Well, I mean, but Marvel's earned that.

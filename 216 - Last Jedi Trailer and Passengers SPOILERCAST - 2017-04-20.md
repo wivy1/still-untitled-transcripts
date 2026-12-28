@@ -77,7 +77,7 @@ And they were about the same size.
 There was like the guy pushing the ice cream cart looked at it and was like shook his head. Wow,
 
 [00:01:44] Norm:  
-that's like a scene out of what dystopian choose your dystopian future movie Looper or something.
+That's like a scene out of what dystopian choose your dystopian future movie Looper or something.
 
 [00:01:49] Will:  
 It's like a curb your I mean it's a curb your enthusiasm moment, but for the robot.
@@ -86,7 +86,7 @@ It's like a curb your I mean it's a curb your enthusiasm moment, but for the rob
 Right,
 
 [00:01:49] Will:  
-right. The robots fail.
+Right. The robots fail.
 
 [00:01:55] Adam:  
 You know what your robot needs? Your robot needs a handle.
@@ -116,7 +116,7 @@ Yeah, I know.
 It's not often I feel so much older.
 
 [00:02:17] Unknown speaker:  
-but today it’s happening.
+But today it’s happening.
 
 [00:02:18] Will:  
 That was well. I mean the gap between us, you and I have, and Norm and I have the same gap.
@@ -140,7 +140,7 @@ It was, it's a surrealist masterpiece. The Pink Panther cartoons are fantastic.
 It didn't fly for eight-year-old Northeast Tennessee. Will
 
 [00:02:44] Adam:  
-he would like pull a picture off the wall, throw it on the floor. It would be a trap door, and he'd run down some stairs. That kind of thing.
+He would like pull a picture off the wall, throw it on the floor. It would be a trap door, and he'd run down some stairs. That kind of thing.
 
 [00:02:50] Will:  
 I need. This is so. This is one of those things where your parents' influence when you're in the age where your parents' influence still shapes you.
@@ -158,7 +158,7 @@ Understood.
 Yeah,
 
 [00:03:04] Adam:  
-yeah.
+Yeah.
 
 [00:03:04] Will:  
 I think probably you growing up with somebody who was an illustrator.
@@ -248,7 +248,7 @@ that's in your wheelhouse,
 right? 10 years ago,
 
 [00:04:42] Will:  
-yeah.
+Yeah.
 
 [00:04:42] Adam:  
 So, so Pete Seeger was an is an American folk singer and an icon of the stripe of Woody Guthrie, and that important. Where Woody Guthrie is early part of the century, stumping for miners and unionization in early part of the 20th century. Pete Seeger is definitely the mid century, famous for touring with a group called the Weavers, and singing and writing beautiful protest songs. Was right there with Martin Luther King and the civil rights movement. Part of the Hollywood blacklist, absolutely was blackballed out of the entertainment industry for decades because of his communist leanings. I don't even think they were leanings. I think he was right in the middle.
@@ -311,7 +311,7 @@ What? I it might I will tell you, I enjoyed watching it, but the degree to which
 Yeah, that's what I wanted. a teaser though.
 
 [00:06:23] Adam:  
-that's exactly what I want, and I was happy about that. And I think that might be the last trailer I watch.
+That's exactly what I want, and I was happy about that. And I think that might be the last trailer I watch.
 
 [00:06:27] Will:  
 That's definitely the last trailer I'm watching.
@@ -326,7 +326,7 @@ I’m sure, that's what their primary concern is. Can we get Norm there?
 And Adam. But they unveiled this trailer, two minute trailer. Teaser, you gotta call it a teaser. But unlike the Force Awakens' first teaser, where we saw all the new characters for the first time and the Falcon finally flying after you know decades, and BB-8 and all these new characters, this was just letting you know the story's continuing and a gentle reminder. Here are the breadcrumbs for the main course. Come December,
 
 [00:07:07] Adam:  
-you know that the trailer opens as you are sure the movie does with the training sequence between Luke and Rey. You don't know what Luke means at the end of the trailer when he says the Jedi must go. Must go, and
+You know that the trailer opens as you are sure the movie does with the training sequence between Luke and Rey. You don't know what Luke means at the end of the trailer when he says the Jedi must go. Must go, and
 
 [00:07:18] Unknown speaker:  
 [unclear: Jedi / The end / last]
@@ -356,10 +356,10 @@ Like, none of us are
 I think if you are aware that there's a new Star Wars,
 
 [00:08:05] Norm:  
-right? I mean, they did they live stream and debuted at Celebration,
+Right? I mean, they did they live stream and debuted at Celebration,
 
 [00:08:05] Adam:  
-yeah.
+Yeah.
 
 [00:08:05] Norm:  
 And it needs to be for everyone, but serve all the purposes.
@@ -368,7 +368,7 @@ And it needs to be for everyone, but serve all the purposes.
 But the point of this trail, the trailers for these Star Wars movies, aren't to let people know, hey, there's a Star Wars movie coming out. That's probably taken care of now,
 
 [00:08:22] Adam:  
-right? Or that's a smaller percentage of their ultimate goal. I also watched this week the Honest trailer of Rogue One. Oh,
+Right? Or that's a smaller percentage of their ultimate goal. I also watched this week the Honest trailer of Rogue One. Oh,
 
 [00:08:30] Will:  
 is that the one with the split of the Force Awakens and the?
@@ -395,7 +395,7 @@ the trailer form factor. The 90 second now two and a half minute trailer is just
 Yeah,
 
 [00:09:18] Norm:  
-a part of the marketing process, the production process. Rogue One, especially part of the production process, is an artifact of that. Film being made,
+a part of the marketing process, the production process. Rogue One, especially part of the production process, is an artifact of that film being made,
 
 [00:09:36] Adam:  
 and so there's a, and there's also now a full culture that grows up each time a trailer comes out. Gizmodo and other sites, IO9, start doing articles about like, here's all the things we know. Putting it together, they build flow charts and they start looking at plot lines. And I'm never interested in that kind of discussion, so because I, it just doesn't, it doesn't enhance my movie making, movie going experience.
@@ -470,7 +470,7 @@ No, no, no, with a Smashing Pumpkins.
 [unclear: Yes, yeah / Yes. Yeah, yeah / That's it]
 
 [00:12:11] Norm:  
-yes, and there are just feats of editing. And sometimes, even if the film ends up not being great, to have just that moment in time where you were excited about the movie for the trailer and that told the story, that glimpse of it is totally fine. I'm happy to have that.
+Yes, and there are just feats of editing. And sometimes, even if the film ends up not being great, to have just that moment in time where you were excited about the movie for the trailer and that told the story, that glimpse of it is totally fine. I'm happy to have that.
 
 [00:12:26] Adam:  
 So, speaking of trailers that were way better than the movie, I watched a thing just this morning, Nerdwriter's piece on how passengers would be far more watchable. If you watched it in a complete, if they cut it in a totally different order,
@@ -497,7 +497,7 @@ Okay, so then I'd love, and you, I'd love to.
 Okay, we have to enter spoiler cast territory. Which like this is not real big warning because I don't think people are out there waiting to watch passengers and then listen to this podcast. I don't think they ever wanted a passenger spoiler cast. If we're going to get it,
 
 [00:13:02] Adam:  
-no, and if you were waiting for passengers, really don't.
+No, and if you were waiting for passengers, really don't.
 
 [00:13:06] Will:  
 Well, so hold on.
@@ -506,7 +506,7 @@ Well, so hold on.
 I was
 
 [00:13:09] Will:  
-the visual like I read this. This is a script that I read years ago because Jon Spaihts has done. He wrote Doctor Strange last year. it’s a really good script,
+the visual like I read this. This is a script that I read years ago because Jon Spaihts has done. He wrote Doctor Strange last year. It’s a really good script,
 
 [00:13:16] Adam:  
 you read the script that Keanu Reeves had been developing for 10 years. Yeah, I want to read that.
@@ -515,7 +515,7 @@ you read the script that Keanu Reeves had been developing for 10 years. Yeah, I 
 Yeah, I have that
 
 [00:13:20] Adam:  
-okay. I'd really like to read that.
+Okay. I'd really like to read that.
 
 [00:13:22] Will:  
 So,
@@ -593,7 +593,7 @@ Right. And Chris Pratt plays,
 and it's a luxury cruise ship version of traveling to a new planet.
 
 [00:15:13] Will:  
-but with all of the things that a old ocean old style ocean liner. Yeah. There's multiple classes of passengers. There's a whole different. There's a whole thing going on.
+But with all of the things that a old ocean old style ocean liner. Yeah. There's multiple classes of passengers. There's a whole different. There's a whole thing going on.
 
 [00:15:20] Adam:  
 Julie's doing shuffleboard on the Lido deck, etc.
@@ -662,7 +662,7 @@ His the malfunction that woke his pod up would have killed everyone on the ship 
 And together they save the ship. And she decides in the film to not go back to cryosleep because only one of them can. They have this magic MacGuffin space pod, and she decides to stay with him. And the moral of the story is that their love conquers all, which was not well received and poorly implemented.
 
 [00:16:53] Adam:  
-because it's fucking. Excuse me for cursing, but it's fucking creepy.
+Because it's fucking. Excuse me for cursing, but it's fucking creepy.
 
 [00:16:56] Norm:  
 Yeah, it is. And the sense that conflict of the film of how do you one do you redeem the character Chris Pratt plays, and two, if you choose, if the director and the storyteller chooses to make redemption part of the story, can that even be achieved?
@@ -707,7 +707,7 @@ right?
 And then she comes out and saves him at the end because, like her, his choice when he wakes her up is madness versus versus waking waking her up and killing her essentially,
 
 [00:17:28] Adam:  
-yeah.
+Yeah.
 
 [00:17:28] Will:  
 And her choice at the end is madness versus waking him up and right and you know and doing the whole thing again. So like there's mirror image choices
@@ -752,7 +752,7 @@ But in the script, it's he's totally off the.
 In the script, you get like from his conversations with the bartender, from the things that he's doing around the ship,
 
 [00:19:14] Adam:  
-right?
+Right?
 
 [00:19:14] Will:  
 Like
@@ -764,13 +764,13 @@ so, he's like smearing his own poo on the wall.
 It's not quite that bad, but like the scene specifically, the scene where he's working on the outside of the door and like he
 
 [00:19:28] Adam:  
-that was the most that was really amazing to me because that's precisely what I would be doing. Yeah,
+That was the most that was really amazing to me because that's precisely what I would be doing. Yeah,
 
 [00:19:32] Norm:  
-well, there’s a working the problem. Right. I think what Jon Spaihts wanted to do. He said this before. Is Put a put you in the mind of what would you do,
+Well, there’s a working the problem. Right. I think what Jon Spaihts wanted to do. He said this before. Is Put a put you in the mind of what would you do,
 
 [00:19:32] Adam:  
-right?
+Right?
 
 [00:19:32] Norm:  
 And put a normal person in a fantastical scenario and let it unravel. And the director, they just however they edited, they just didn't earn that.
@@ -839,7 +839,7 @@ I guess that they cut out the reveal about him waking her up. They keep that mys
 Opposite,
 
 [00:21:32] Adam:  
-no,
+No,
 
 [00:21:33] Will:  
 [unclear: it's really open / Really?]
@@ -848,7 +848,7 @@ no,
 In fact, wait, wait, wait. What they talk about is the problem with the film is that you're Chris Pratt. He's your protagonist, and because he's his behavior is so questionable, you're complicit. This is the problem with the with him waking her up. You're complicit because that's your main character,
 
 [00:21:34] Will:  
-right?
+Right?
 
 [00:21:34] Adam:  
 And so what they did, what they posit is she's your protagonist. Open the film with her waking up as if the whole way the progression happened with him waking up and not being sure what's going on. Do that with her instead. So open up 30 minutes into the film as she's waking up, and now his motivations seem really creepy and weird. You don't know if he's a good guy or a bad guy.
@@ -866,7 +866,7 @@ or eight years. [unclear: Like really, like / like a really like / Right, right,
 so he has the mind of a child and been alone, and it's really the deep end.
 
 [00:23:05] Adam:  
-that's cool. That's messed up, and I mean that that takes me a long way towards understanding. But then I would imagine that,
+That's cool. That's messed up, and I mean that that takes me a long way towards understanding. But then I would imagine that,
 
 [00:23:16] Norm:  
 and two,
@@ -905,7 +905,7 @@ Yeah, like if they were if it was Keanu Reeves and Michelle Monaghan, it would b
 Yeah,
 
 [00:23:58] Adam:  
-yeah, I agree.
+Yeah, I agree.
 
 [00:24:00] Norm:  
 The other way that people have thought about how it could end, I completely agree, is one way to end. So there's the MacGuffin pod, right?
@@ -980,7 +980,7 @@ You're never gonna see another person. You're gonna die,
 and you had the Martian. The same thing of him trying to work the problem, going through all the different. Possible solutions,
 
 [00:25:31] Will:  
-right?
+Right?
 
 [00:25:31] Norm:  
 Which they touch on in the film.
@@ -1028,10 +1028,10 @@ Well, I mean, presumably there's other people already on the planet.
 It's just like Seveneves where you have like the eggs in storage and you [unclear: you know you gotta / you know, use IVF]
 
 [00:26:41] Will:  
-yeah harvest the skin cells out of the busted busted yeah
+Yeah harvest the skin cells out of the busted busted yeah
 
 [00:26:41] Adam:  
-right right right We’re going to have to scrape the fingernails of
+Right right right We’re going to have to scrape the fingernails of
 
 [00:26:47] Norm:  
 the other solution that I have and this is what I'm most happy with
@@ -1043,13 +1043,13 @@ we gotta move on from this
 I know this is my last thing and I think it's the best possible solution is the end of the film she's given a choice to go back to sleep
 
 [00:26:59] Adam:  
-yeah
+Yeah
 
 [00:27:00] Norm:  
 and she chooses not to
 
 [00:27:00] Will:  
-yeah
+Yeah
 
 [00:27:00] Norm:  
 and this is the director and the writer's way of saying
@@ -1061,7 +1061,7 @@ Stockholm syndrome is what that’s called
 yeah exactly it's like now she has a choice I would have been happier with her and him switching off and going to sleep one year at a time
 
 [00:27:14] Will:  
-that's a cop out though. And
+That's a cop out though. And
 
 [00:27:14] Norm:  
 they have one day with each other every every every year and so by the end of the film
@@ -1079,7 +1079,7 @@ married last year.
 they are 90 years old they get to see the landing of the ship
 
 [00:27:23] Adam:  
-yeah
+Yeah
 
 [00:27:23] Norm:  
 and everyone wakes up and they are two old people because they've each have the time they needed the 45 years and they say spend one day with each other
@@ -1100,7 +1100,7 @@ I kind of dig that. I kind of dig that. That's kind of nice.
 That's a total Deus ex machina,
 
 [00:27:46] Adam:  
-totally
+Totally
 
 [00:27:46] Will:  
 technological MacGuffin.
@@ -1109,7 +1109,7 @@ technological MacGuffin.
 All right,
 
 [00:27:50] Will:  
-okay.
+Okay.
 
 [00:27:50] Adam:  
 I think we have spent as much time as we ought to on passengers.
@@ -1124,7 +1124,7 @@ Really, spacesuits
 and like all the science, all the space. Like they even did the they did the conservation momentum right with him. Like he's untethered, flying away into space, and the way he gets going in the direction he needs to go is by throwing something the direction he doesn't want to go. Yeah,
 
 [00:28:21] Adam:  
-yeah, it's great. It's yeah. I.
+Yeah, it's great. It's yeah. I.
 
 [00:28:23] Will:  
 Oh, it's so frustrating.
@@ -1157,7 +1157,7 @@ Yeah, so probably one close to where you live.
 I am the keynote speaker in our hometown here of San Francisco. Yes,
 
 [00:28:45] Will:  
-cool.
+Cool.
 
 [00:28:45] Adam:  
 I'm going to sing a Spice Girls song. No, I'm kidding.
@@ -1211,10 +1211,10 @@ This is one of the things that you talked about when we first went to Comic Con 
 How much I love the fact that people run around being mobile repair stations, and cons have repair stations. I wanted to do the same. thing.
 
 [00:29:59] Will:  
-that's awesome! I'm so excited that it's finally happening. So
+That's awesome! I'm so excited that it's finally happening. So
 
 [00:30:01] Adam:  
-it's a wonderful idea, and it's you know it's about also giving back to this amazing community that has given me so much and given us so much. It's the egalitarianism and the sharing of information, techniques, enthusiasm, inspiration. It's a thrilling and lovely community.
+It's a wonderful idea, and it's you know it's about also giving back to this amazing community that has given me so much and given us so much. It's the egalitarianism and the sharing of information, techniques, enthusiasm, inspiration. It's a thrilling and lovely community.
 
 [00:30:21] Will:  
 That's awesome.
@@ -1229,13 +1229,13 @@ I think is anything else to tease on Tested?
 We were at the replica prop forums annual showcase and party. We save that, talk about that for another time. But videos are on the site, and it was great to see a lot of familiar faces, meet some new people, see their projects up close. Wonderful K2SO.
 
 [00:30:39] Adam:  
-Oh, really? yeah, a full size puppeted one.
+Oh, really? Yeah, a full size puppeted one.
 
 [00:30:42] Norm:  
 Yeah,
 
 [00:30:42] Adam:  
-wow, yeah.
+Wow, yeah.
 
 [00:30:43] Norm:  
 But those videos are on the site
@@ -1301,10 +1301,10 @@ Hi.
 My mom doesn't listen to the podcast. I hope. I don't know. She's never said it. If she does,
 
 [00:32:22] Adam:  
-well, when I talk to her,
+Well, when I talk to her,
 
 [00:32:22] Will:  
-yes.
+Yes.
 
 [00:32:22] Adam:  
 No, I'm kidding.

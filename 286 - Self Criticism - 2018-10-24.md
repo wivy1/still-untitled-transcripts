@@ -83,7 +83,7 @@ And then once you have that thing, you have to make sure that you've covered aro
 I always think of it as a building a puzzle, like except you're also making the pieces, and right. This is an analogy I use. You can make a 1,000 piece puzzle, or you can make a 100 piece puzzle, and if you're ambitious, you can make a 1,000 piece puzzle and have that much more detail or a bigger canvas. But as you're making it, do you make just the border,
 
 [00:03:33] Adam:  
-right,
+Right,
 
 [00:03:33] Norm:  
 or are you making all And as you're piecing it together at the end, you may find out you're missing the pieces.
@@ -95,7 +95,7 @@ When you don't find
 [unclear: you incomplete / you’re a complete / you’re in complete] set,
 
 [00:04:03] Will:  
-you don't find out what the picture is until it's all done.
+You don't find out what the picture is until it's all done.
 
 [00:04:05] Norm:  
 And that's exactly it.
@@ -122,7 +122,7 @@ You always wish that you could do it again, knowing what you know after wrapping
 Right, right, right. Yeah,
 
 [00:05:26] Norm:  
-yeah, yeah. And this is the midst of a one-day build that you've sandwiched all your production meetings in between. You started a one-day build.
+Yeah, yeah. And this is the midst of a one-day build that you've sandwiched all your production meetings in between. You started a one-day build.
 
 [00:05:36] Adam:  
 We shot a one-day build on Friday.
@@ -185,7 +185,7 @@ But yeah I was pissed at the end of that day, and I was like it's I was just mad
 frustrating.
 
 [00:07:45] Adam:  
-Yeah, it was frustrating. I didn't want this not to work. but
+Yeah, it was frustrating. I didn't want this not to work, but
 
 [00:07:48] Norm:  
 Guess what, Adam? That makes good video. It's all right because it's gonna you saw we can talk about it now because you came to the realization. Yeah. And even though cross our fingers, we haven't you know it'll actually finish when we shoot it a couple days from now and wrap it up. You've already come on over the hump.
@@ -215,7 +215,7 @@ Well, I mean, but like that cleaning the shop is a key thing there, right? Like 
 When you have get it done itis,
 
 [00:09:58] Will:  
-yeah,
+Yeah,
 
 [00:09:58] Adam:  
 and you want to achieve a thing by a time, yeah, that sucks.
@@ -248,7 +248,7 @@ Yeah. Culturally, it's really important to say you know that that we all suffer 
 I'd never heard about until I went to XO the first the year that you spoke the first year in 2012. That was my first. They did a whole conference about imposter syndrome. So
 
 [00:12:27] Adam:  
-great.
+Great.
 
 [00:12:27] Will:  
 And if you don't know what imposter syndrome is, it's the idea that when you're in a group of people and when you're doing some work, you feel like you're not capable or eligible or qualified to be in that group or doing that work or whatever.
@@ -281,7 +281,7 @@ a little bit.
 I don't trust people that don't feel like a fraud.
 
 [00:13:02] Will:  
-Well, I mean it's one of those things. It's kind of a Dunning Kruger thing, right? It's the opposite of that, where as you learn more. About any particular field, the thing that becomes more clear to you is how much more there is to know.
+Well, I mean it's one of those things. It's kind of a Dunning Kruger thing, right? It's the opposite of that, where as you learn more about any particular field, the thing that becomes more clear to you is how much more there is to know.
 
 [00:13:15] Adam:  
 Yeah. So, speaking on that front, there's a talk which I've been meaning to for us to put up on Tested, and right after this, I'll send it to you so that we can put it up. My friend Sacha Judd is a wonderful speaker, and she gave this talk last time she was in San Francisco about diverse working in diverse groups. And she was really her talk was sort of a meta analysis of different studies about diverse groups, and the three universals she found about working with diversity in groups is that on average diverse more diverse groups produce better work. On average, that is just a truth. Diverse groups are less confident in their results than homogenous groups, which would also follow. It is deeply scientific to be skeptical of your own results, to have lower confidence. Right. Too much confidence is a danger sign, and third, it's harder. To work in diverse groups, there is no magic bullet. There's no way to make it easier. The fact is, you will do better work, and while you'll have less confidence in that work, that's a good place to go because you're being rigorous, and that rigor requires effort, and the effort can't be made simpler. And yet again, diversity produces better results.
@@ -338,7 +338,7 @@ Oh, my gosh,
 Jude and Dan were Dan mostly sang he played a little bit of guitar. Jude plays keyboards and sings a little bit for a couple of the songs. He's not a Comfortable singer, but he did his Darth Vader parts, and oh my god, it was like it was one of those times where you know when you see somebody performing and they're performing in front of a big crowd and the crowd gets excited and that feeds the performer and then the performer gets excited and that feeds the crowd and it just has this great positive feedback loop.
 
 [00:19:35] Adam:  
-amazing moments in time. Yeah, get to witness that,
+Amazing moments in time. Yeah, get to witness that,
 
 [00:19:37] Will:  
 and it was one of those. So because it's obviously content that is copyrighted on two or three different fronts, they did the concert for charity and basically you know took out enough money to cover the venue and then you know everything else went to I think a charity that Carrie Fisher backed, but I can't remember. And it was great. It was a lovely show. Highly recommended. I think they're going to post MP3s at some point of that. But if you want to hear the album, you can just go to Palette Swap Ninja. Just search for Princess Leia's stolen Death Star plans.
@@ -368,7 +368,7 @@ Oh no, it's absolutely incredible what orchestras do and can't do.
 Yeah,
 
 [00:21:08] Adam:  
-well, yeah.
+Well, yeah.
 
 [00:21:14] Will:  
 And this was fun because the orchestra had rehearsed the songs that they played on, but on * Sgt. Pepper*, that's only like four of the 12 songs or 13 songs. So most of the album, they were hearing it for the very first time, and like watching the orchestra come around was very cool.
@@ -503,7 +503,7 @@ Um,
 but it like he chats with you know I think the first episode is about zombies and there's just a great from you know George George Romero's zombies all the way to you know what Greg Nicotero is doing right now on Walking Dead and social implications and why that's the talk of why people like zombies
 
 [00:24:40] Adam:  
-right and
+Right and
 
 [00:24:40] Norm:  
 Max Brooks talking about zombies because you know right World War Z and all that stuff yeah yeah yeah it's
@@ -515,7 +515,7 @@ aren't they there's a sequel coming out right
 David Fincher is making that sequel
 
 [00:25:07] Unknown speaker (Adam or Will):  
-really
+Really
 
 [00:25:08] Adam:  
 Fincher is
@@ -653,7 +653,7 @@ How great is Maya Rudolph?
 Maya Rudolph is look. I don't think I've ever seen Maya Rudolph in anything that I didn't like. Maya Rudolph, maybe in Sisters, she was pretty good in that too. Oh
 
 [00:28:32] Adam:  
-no, she's fine in that. She's terrific. She's
+No, she's fine in that. She's terrific. She's
 
 [00:28:34] Will:  
 a bad character. I don't like the character, but I like Maya. I like Maya Rudolph. Yeah that movie. Like she's fantastic in Good Place. Yeah, it's really, really good.
@@ -812,7 +812,7 @@ so that they can hear him. But it's how he interviewed Robert McNamara for Fog o
 Yeah,
 
 [00:33:44] Unknown speaker (Will or Norm):  
-yeah.
+Yeah.
 
 [00:33:45] Will:  
 Have you watched American Vandal yet?
@@ -848,7 +848,7 @@ Hey, I saw A Star Is Born on Sunday. We went to a matinee.
 Oh yeah,
 
 [00:34:08] Adam:  
-yeah, it's terrific. It's
+Yeah, it's terrific. It's
 
 [00:34:13] Will:  
 good, right?
@@ -875,7 +875,7 @@ I saw that one probably 20 years ago. I haven't seen it since then. But this was
 I think this is as good,
 
 [00:34:47] Unknown speaker:  
-okay,
+Okay,
 
 [00:34:47] Adam:  
 as that film. I think Lady Gaga is amazing. I'm a big fan.
@@ -938,7 +938,7 @@ Chris DiBona reached out and said, " Hey, I'm going to go see Scalzi read. "
 Ah. There you go. And if you are doing something fun for Halloween or have a costume you are in the process of making,
 
 [00:35:47] Adam:  
-oh, we totally want to know about it.
+Oh, we totally want to know about it.
 
 [00:35:47] Norm:  
 Share images.
@@ -986,7 +986,7 @@ Yeah.
 Depends on how ripped I want to look. Well, I'm looking for overalls that are the right kind of overalls, but yeah, I'm thinking, and I don't know if I want to walk around barefoot. Well, at the zoo on Sunday,
 
 [00:36:30] Norm:  
-you can buy some hobbit feet.
+You can buy some hobbit feet.
 
 [00:36:31] Adam:  
 Buy some hobbit feet. There you go.
@@ -1091,7 +1091,7 @@ Yeah.
 For this week. Yes.
 
 [00:38:02] Adam:  
-this is an easy.
+This is an easy.
 
 [00:38:03] Will:  
 This might be it for a bit for you, huh?

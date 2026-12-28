@@ -38,7 +38,7 @@ We got no, no preamble.
 I didn't. I didn't
 
 [00:00:26] Adam:  
-talk about this. We could talk about the fact that the Oscars were this weekend.
+Talk about this. We could talk about the fact that the Oscars were this weekend.
 
 [00:00:29] Will:  
 That is a thing that happened.
@@ -221,10 +221,10 @@ So I didn't see Twelve Years a Slave, but I watched Gravity again on Saturday ni
 Yeah, it's. And
 
 [00:03:56] Norm:  
-whether that's on IMAX, Or not on IMAX.
+Whether that's on IMAX, Or not on IMAX.
 
 [00:04:09] Will:  
-whether that's an IMAX thing, I think it's actually that it's story beats that I wasn't expecting going in.
+Whether that's an IMAX thing, I think it's actually that it's story beats that I wasn't expecting going in.
 
 [00:04:13] Adam:  
 That's also true, but there's also the fact that it's hard to ignore how much innovation that film just instantly in one swath brought to filmmaking, and I think that's one of the reasons that it was such a standout last night.
@@ -323,7 +323,7 @@ It's not a 2D.
 In a long time that Pixar hasn't had a film.
 
 [00:06:02] Will:  
-since Cars Two, I think. Sorry, Pixar.
+Since Cars Two, I think. Sorry, Pixar.
 
 [00:06:02] Unknown speaker:  
 Yeah.
@@ -539,10 +539,10 @@ It's breathtaking. I mean, both the diagrams and sketches and the plans, as well
 Not quite. So as you accumulate,
 
 [00:09:39] Will:  
-finishing, yeah,
+Finishing, yeah,
 
 [00:09:40] Norm:  
-photos, screenshots,
+Photos, screenshots,
 
 [00:09:42] Adam:  
 And so I've I started. Well, I was again. I was inspired by Tom Sachs. I was looking through his book of Space Program when he did the Mars landing at the Gagosian Gallery in L.A.
@@ -653,10 +653,7 @@ Staedtler is one. And I got another. I am still playing around with what brand I
 I'm partial to the Uniball, but they’re only they’re 0.3 - two eight or 0.38.
 
 [00:13:57] Adam:  
-Yeah, so I am going. I am going so crazy
-
-[00:13:57] Adam:  
-small with some of these details. I am literally like taking off my glasses and like. And I'm going to eventually scan these and also add to them digitally. I've got places where you know I've got an exploded diagram where I want to do the screw paths in red, so that you see where everything goes all over.
+Yeah, so I am going. I am going so crazy small with some of these details. I am literally like taking off my glasses and like. And I'm going to eventually scan these and also add to them digitally. I've got places where you know I've got an exploded diagram where I want to do the screw paths in red, so that you see where everything goes all over.
 
 [00:14:17] Will:  
 Is this something you've done before? Sorry, Norm.
@@ -773,7 +770,7 @@ And this will be revealed. We have plans for revealing this build because it's b
 Should we say in the next? Nine months,
 
 [00:18:00] Adam:  
-perhaps at the most. I'd say in the next six months.
+Perhaps at the most. I'd say in the next six months.
 
 [00:18:00] Will:  
 So by the end of 2014.

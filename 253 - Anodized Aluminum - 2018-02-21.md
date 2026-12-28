@@ -41,7 +41,7 @@ We can’t talk about the cold.
 just in case. Look,
 
 [00:00:56] Adam:  
-it's not really cold. Yeah,
+It's not really cold. Yeah,
 
 [00:00:57] Will:  
 San Francisco cold.
@@ -53,7 +53,7 @@ San Francisco. It's in the 40s, and everyone's losing their minds.
 Look, I saw a little tiny bit of frost in my backyard this morning. Well,
 
 [00:01:04] Adam:  
-you're down there, so yeah,
+You're down there, so yeah,
 
 [00:01:06] Will:  
 it's colder even. I saw one of my friends in Chicago posted a picture of like 6 inches or 12 inches of snow on top of her car this morning.
@@ -62,7 +62,7 @@ it's colder even. I saw one of my friends in Chicago posted a picture of like 6 
 Yeah.
 
 [00:01:15] Adam:  
-it's not real. It's not real cold.
+It's not real. It's not real cold.
 
 [00:01:17] Will:  
 It's only cold because our houses aren't built very well.
@@ -89,7 +89,7 @@ it's like this is 80 is totally tolerable and very comfortable.
 Completely,
 
 [00:02:10] Will:  
-yeah.
+Yeah.
 
 [00:02:10] Adam:  
 So this isn't real cold, just as 80 degrees isn't real hot.
@@ -98,7 +98,7 @@ So this isn't real cold, just as 80 degrees isn't real hot.
 No,
 
 [00:02:15] Norm:  
-you know what's real hot? The thing you are holding right now in your hand.
+You know what's real hot? The thing you are holding right now in your hand.
 
 [00:02:18] Unknown speaker (Adam or Norm):  
 Yes, yes.
@@ -122,7 +122,7 @@ not because it was a build; it's something you had already built, but because yo
 And so we did. So many times on the podcast before, if you watch the podcast, which I think most people do,
 
 [00:02:42] Norm:  
-yeah,
+Yeah,
 
 [00:02:42] Adam:  
 I actually don’t know.
@@ -170,7 +170,7 @@ Wow.
 and here is one of them. And here's the thing: I sent it out to be anodized, and this is the first time I've been machining stuff for like 25 years. But this is the first time I've ever sent something to an anodizer to be really for real anodized, and it's so much fun,
 
 [00:04:18] Will:  
-it's so cool.
+It's so cool.
 
 [00:04:19] Adam:  
 Oh my god, I'm like super, super psyched about this.
@@ -266,7 +266,7 @@ I lost a lot of time double and triple checking everything. Yeah. This is where 
 So this one, this one's still not functional, right? This is just.
 
 [00:08:38] Adam:  
-these don't function as actual couplers. So no, these these these parts aren't mechanically attached. I just JB welded them into there, and then these screws that are on the side are accurate, but they don't do anything on this one. The O ring also doesn't do anything. Yeah. But I have found some anodized auto industry racing connectors that look very similar to the blue anodized Apollo connectors.
+These don't function as actual couplers. So no, these these these parts aren't mechanically attached. I just JB welded them into there, and then these screws that are on the side are accurate, but they don't do anything on this one. The O ring also doesn't do anything. Yeah. But I have found some anodized auto industry racing connectors that look very similar to the blue anodized Apollo connectors.
 
 [00:08:38] Unknown speaker:  
 Very cool.
@@ -335,7 +335,7 @@ the real one isn't anodized. The real one is done precisely the way I did it.
 That makes more sense given that it's a prop. Yeah,
 
 [00:10:10] Adam:  
-exactly, exactly. Yeah. So that's that was my morning.
+Exactly, exactly. Yeah. So that's that was my morning.
 
 [00:10:14] Will:  
 Hey, Norm, can we talk about the thing that you showed me last week when I was here, right before we did the podcast?
@@ -500,7 +500,7 @@ At most no machining, right? No metal parts.
 Yeah,
 
 [00:14:38] Norm:  
-yeah. And the fact that he could prototype by having everything down, so you know, his boat's made out of quarter-inch ply, but then he could take eighth-inch ply and make a half-scale of this boat, and where the holes are perfect because the zip ties you can find half-size zip ties as well, and so everything could be prototyped.
+Yeah. And the fact that he could prototype by having everything down, so you know, his boat's made out of quarter-inch ply, but then he could take eighth-inch ply and make a half-scale of this boat, and where the holes are perfect because the zip ties you can find half-size zip ties as well, and so everything could be prototyped.
 
 [00:14:56] Will:  
 So, were they using like those big fat half-inch zip ties, or just normal small ones?
@@ -527,7 +527,7 @@ Like it's way easier to make. [unclear: Use Ripley / use zipper ties].
 Yeah. Oh,
 
 [00:15:09] Will:  
-oh, a Ripley boat, RC Ripley boat. You could. I thought Jeremy would do your.
+Oh, a Ripley boat, RC Ripley boat. You could. I thought Jeremy would do your.
 
 [00:15:18] Adam:  
 That was my impression of Ripley trying to lick anything.
@@ -611,7 +611,7 @@ Scarlett Johansson, Black Widow.
 Black Widow. That's right. which Scarlett Johansson is blocking them, and he says something like, " As much as I would love to see this play out, today's not the time." You get the sense of like these are badass,
 
 [00:16:42] Adam:  
-right?
+Right?
 
 [00:16:43] Norm:  
 The whole movie is like that.
@@ -662,7 +662,7 @@ What?
 Well, that’s the retail price.
 
 [00:17:30] Norm:  
-they had originally put them on sale.
+They had originally put them on sale.
 
 [00:17:32] Adam:  
 Sweet merciful Jesus,
@@ -704,7 +704,7 @@ It is yes, it is that and the Fab Five, as they call themselves, are an excellen
 Great,
 
 [00:18:02] Adam:  
-right? I mean, it's kind of intense.
+Right? I mean, it's kind of intense.
 
 [00:18:28] Norm:  
 So, what are these
@@ -734,7 +734,7 @@ was controversial.
 The premise takes advantage of preconceptions you have,
 
 [00:19:27] Unknown speaker (Adam or Norm):  
-right? Yeah,
+Right? Yeah,
 
 [00:19:27] Norm:  
 that. But the whole the show isn't leaning into those.
@@ -758,7 +758,7 @@ This is a little less breaking. Well, they also begin the very first episode say
 you're talking about the subject that they,
 
 [00:21:21] Adam:  
-yeah,
+Yeah,
 
 [00:21:21] Norm:  
 that they're working on
@@ -776,7 +776,7 @@ Oh yes! Wow, within a week, well done.
 Look, it goes once you get it going; it goes. Yeah,
 
 [00:21:41] Adam:  
-they're little nuggets. Yeah, they are 20, like
+They're little nuggets. Yeah, they are 20, like
 
 [00:21:44] Will:  
 23 minutes. Yeah, that knowing the big spoiler, we're not going to spoil it again. But if you didn't listen to the back half of last week because you didn't want to spoil the show, you're probably okay. Like I can safely say, I think that I'm really enjoying watching this show, knowing what's coming.
@@ -788,7 +788,7 @@ they're little nuggets. Yeah, they are 20, like
 They did a phenomenal job with foreshadowing,
 
 [00:22:05] Adam:  
-right?
+Right?
 
 [00:22:06] Will:  
 Like the thing that I had picked up on last week, I was off by one, basically. Right? Like, I knew something was up, but I took the wrong fork in the path, and it's very good.
@@ -974,7 +974,7 @@ I was going to say we. My daughter got tired of listening to music in the car, a
 Wow!
 
 [00:26:33] Will:  
-So I've been delving into the whole world of podcasts. that are for kids.
+So I've been delving into the whole world of podcasts that are for kids.
 
 [00:26:44] Adam:  
 Did you make her listen to S-Town?
@@ -1034,7 +1034,7 @@ Wait, there was something else I was going to mention.
 Podcast wise,
 
 [00:27:56] Adam:  
-no
+No
 
 [00:27:57] Will:  
 book,
@@ -1073,7 +1073,7 @@ Amazing, yeah. I can't wait to jump in. I am still reading the Silk Roads, a new
 Okay, so like the time when the Roman Empire was the prime force in the world,
 
 [00:28:38] Adam:  
-right?
+Right?
 
 [00:28:38] Will:  
 After the Greeks had fallen,
@@ -1109,7 +1109,7 @@ Yeah. Really, really. And recommendable.
 Awesome. Oh, this week on Netflix, Duncan Jones' new film got picked up by Netflix. Ooh,
 
 [00:30:19] Will:  
-really?
+Really?
 
 [00:30:20] Norm:  
 I'm looking forward.
@@ -1139,7 +1139,7 @@ I don't think Source Codes in the
 same world. Source Code is just a one train ride away, right? Ah,
 
 [00:30:37] Adam:  
-that was a good movie.
+That was a good movie.
 
 [00:30:38] Will:  
 I love.
@@ -1166,10 +1166,10 @@ Yeah, I would watch, mean yeah I'll watch his movies anytime.
 Banks,
 
 [00:30:57] Norm:  
-no
+No
 
 [00:30:57] Will:  
-no it's
+No it's
 
 [00:30:59] Norm:  
 Michelle Monaghan
@@ -1208,7 +1208,7 @@ This is the first time they've had a one recurring director.
 He wrote it and came back. It is the culmination. It may be the last one. I would say one reason to watch the trailer though,
 
 [00:31:33] Adam:  
-yeah,
+Yeah,
 
 [00:31:34] Norm:  
 is Tom Cruise broke his ankle on a stunt,
@@ -1220,7 +1220,7 @@ and they showed that
 [unclear speaker: Norm or Adam carry] And that is the take they use in the trailer. Oh
 
 [00:31:41] Will:  
-wow, really?
+Wow, really?
 
 [00:31:42] Norm:  
 Yes, and you can see if you freeze frame it looks painful.
@@ -1295,7 +1295,7 @@ I think you freak out a little bit. You know, your life has radically changed be
 I mean one of the things game developers are kind of on the same time frame a lot of times because they're anywhere from like 18 months to four or five years sometimes. And usually when you ask them what they want to get out of the thing that they're making right then, they tell you they say, look, we just want to sell enough of these that we get to do this again,
 
 [00:33:32] Adam:  
-right?
+Right?
 
 [00:33:32] Will:  
 Right? We want to sell enough copies of this game that we can keep doing this, and that this is the we don't have to go get straight jobs someplace else.
@@ -1316,7 +1316,7 @@ I disagree. Also, we're totally screwing up people's pacing of what they think t
 Yeah,
 
 [00:34:16] Adam:  
-yeah,
+Yeah,
 
 [00:34:16] Will:  
 Yeah. So that diet Snapple, huh? It's pretty good. Got that lemon tea flavor.

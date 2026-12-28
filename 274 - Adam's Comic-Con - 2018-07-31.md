@@ -83,7 +83,7 @@ Robyn Gatens said something great this morning. She said, " If we had tried to g
 We would have killed people,
 
 [00:02:55] Adam:  
-right?
+Right?
 
 [00:02:55] Will:  
 Yeah,
@@ -284,7 +284,7 @@ Yes, exactly.
 Mario movie was a theme. Do you see Ezra Miller from The Flash from the Justice League? He went into his panel as a toadette. Oh,
 
 [00:08:47] Will:  
-that's a good one.
+That's a good one.
 
 [00:08:48] Adam:  
 Nice, nice. Did you see Mark Hamill's costume?
@@ -326,7 +326,7 @@ Yes, yes, yeah. At the prop store booth,
 I am at the prop store booth and I am looking at this full size Terminator from the movie, and I am leaning in because my glasses all foggy. I am leaning in to see it, and I bumped my head against the glass, and the guy next to me looks over and goes, "Adam."
 
 [00:09:35] Will:  
-you need to start making your costumes for the incognito a little bit less good.
+You need to start making your costumes for the incognito a little bit less good.
 
 [00:09:39] Adam:  
 I was thinking of doing a well, yeah, yeah. I think you are right. I was toying also with the idea of doing a bad Adam cosplay.
@@ -338,10 +338,10 @@ Oh, okay,
 That third person cosplay is a weird thing to try. I mean, Johnny Depp could do it,
 
 [00:09:51] Norm:  
-right? Or like you know, when for Breaking Bad, when he wore,
+Right? Or like you know, when for Breaking Bad, when he wore,
 
 [00:09:56] Adam:  
-yeah, when Bryan the Bryan Cranston mask
+Yeah, when Bryan the Bryan Cranston mask
 
 [00:09:59] Norm:  
 the hyper realistic mask. Now you also came back about five to six pounds heavier because you have a new appendage.
@@ -350,7 +350,7 @@ the hyper realistic mask. Now you also came back about five to six pounds heavie
 Yeah,
 
 [00:10:05] Will:  
-yeah,
+Yeah,
 
 [00:10:05] Adam:  
 I can't let go of this. I am holding a spring steel, battle ready, full tang, a Boromir sword, hand built by the amazing and incomparable Peter Lyon, sword master at Weta Workshop, and this was effectively Weta Workshop's birthday present to me.
@@ -488,7 +488,7 @@ My whole family squeed.
 I know
 
 [00:13:46] Norm:  
-that was, I think, the most magical part of Comic Con.
+That was, I think, the most magical part of Comic Con.
 
 [00:13:48] Adam:  
 I totally agree.
@@ -497,7 +497,7 @@ I totally agree.
 Watching the people, and it was when I landed in San Diego. One of the people, they're all in costume, walked up and said, " I'm one of the Totoros." I met multiple people say, " I'm one of the Totoros." Oh,
 
 [00:14:00] Will:  
-okay,
+Okay,
 
 [00:14:01] Norm:  
 okay. And then that was the only time I saw their face because when they got in, they came as Totoros.
@@ -509,7 +509,7 @@ Oh, they walked down the street as Totoros?
 Walked down the street as Totoros and came in, and some came in pairs, the whole family of them,
 
 [00:14:13] Will:  
-amazing,
+Amazing,
 
 [00:14:13] Norm:  
 just different takes on them.
@@ -542,10 +542,10 @@ Did you guys come? Did you do a video where you kind of compared building notes?
 I can't wait to see that. Yeah, yeah. Oh yeah. Adam interviewed everyone,
 
 [00:15:11] Will:  
-awesome,
+Awesome,
 
 [00:15:12] Adam:  
-and the hospitality of Nerdist is. To be shouted out because Nerdist gave us a space to go have this meetup. Kyle Hill was fantastic.
+and the hospitality of Nerdist is to be shouted out because Nerdist gave us a space to go have this meetup. Kyle Hill was fantastic.
 
 [00:15:22] Norm:  
 An Air conditioned space
@@ -566,10 +566,10 @@ A lot of our friends in the builder community from Mike McMaster, Tom Spina,
 Gordon Tarpley,
 
 [00:15:53] Norm:  
-yep, exactly,
+Yep, exactly,
 
 [00:15:54] Adam:  
-yeah,
+Yeah,
 
 [00:15:55] Norm:  
 and really creative takes. Like when we think, okay, we're going to build a costume essentially for a kid who's in a wheelchair and it's Star Wars theme. Like we all jumped to X wing and Tie fighter
@@ -578,7 +578,7 @@ and really creative takes. Like when we think, okay, we're going to build a cost
 Millennium Falcon, yeah,
 
 [00:16:09] Norm:  
-and there were there was an X wing and there was a Tie fighter, and those were incredible. The X wing was. Completely 3D printed the whole thing, a giant 3D print,
+and there were there was an X wing and there was a Tie fighter, and those were incredible. The X wing was completely 3D printed the whole thing, a giant 3D print,
 
 [00:16:17] Will:  
 beautiful,
@@ -587,7 +587,7 @@ beautiful,
 modeled in ZBrush. But then there were some really creative takes on them. One was a porg island, like
 
 [00:16:24] Adam:  
-oh my god, with animatronic porgs that like yelled. And then one that was facing you, and you were like, " What happens to that porg?" And he turns all the way around, and it's a roasted porg.
+Oh my god, with animatronic porgs that like yelled. And then one that was facing you, and you were like, " What happens to that porg?" And he turns all the way around, and it's a roasted porg.
 
 [00:16:33] Norm:  
 Yeah.
@@ -596,7 +596,7 @@ Yeah.
 Oh.
 
 [00:16:35] Adam:  
-Brilliant, brilliant. Yeah. And like to be really, really clear, the distinction was made for me by my friend Christine from Magic Wheelchair, and I really, I, I take this. These weren't aesthetic things to bolt onto wheelchairs. They were built in conjunction with each kid based on what they wanted their experience of going to Comic Con to be. They participated actively in each of these builds, and that distinction makes a difference because it's not like we're like. It's not like we're somehow going to somebody whose experience is less than ours and making it slightly better. We are. Inviting them to participate in Comic Con with us, and they're joining us on what we love about Comic Con.
+Brilliant, brilliant. Yeah. And like to be really, really clear, the distinction was made for me by my friend Christine from Magic Wheelchair, and I really, I, I take this. These weren't aesthetic things to bolt onto wheelchairs. They were built in conjunction with each kid based on what they wanted their experience of going to Comic Con to be. They participated actively in each of these builds, and that distinction makes a difference because it's not like we're like. It's not like we're somehow going to somebody whose experience is less than ours and making it slightly better. We are inviting them to participate in Comic Con with us, and they're joining us on what we love about Comic Con.
 
 [00:17:18] Will:  
 That's awesome.
@@ -809,10 +809,10 @@ Yeah four or five feet long wow they're beautiful and
 really hard to make those dimensionally stable as products
 
 [00:21:27] Will:  
-yeah
+Yeah
 
 [00:21:27] Adam:  
-no matter how
+No matter how
 
 [00:21:28] Norm:  
 cutaways yeah
@@ -821,16 +821,16 @@ cutaways yeah
 I remember when they did the QMx what Enterprise D I guess
 
 [00:21:34] Norm:  
-yeah
+Yeah
 
 [00:21:34] Will:  
 we like that was the conversation was how do you make those those those narrow nacelles
 
 [00:21:40] Norm:  
-yeah totally Weta is doing resin kits oh man when we visited them in January they said this is a direct credit to you Adam but you had a conversation with their collectibles and model making team David Tremont Leonard and Jules and about a Chappie
+Yeah totally Weta is doing resin kits oh man when we visited them in January they said this is a direct credit to you Adam but you had a conversation with their collectibles and model making team David Tremont Leonard and Jules and about a Chappie
 
 [00:21:59] Adam:  
-yeah, yeah
+Yeah, yeah
 
 [00:21:59] Norm:  
 moose from Chappie and this was a miniature that was in the film right so there was a full giant robot in Chappie there's also on the desktop the maquette so it's a prop replica of that but they want to turn into a product and they didn't want to do a full polystone thing and you guys discussed how could you turn into a kit. And they said they ran with it. They were really inspired by that conversation, and now it's going to be the first of like a line of six
@@ -887,7 +887,7 @@ oh my god so gorgeous
 that's amazing
 
 [00:23:19] Norm:  
-you can walk all the way around it
+You can walk all the way around it
 
 [00:23:20] Adam:  
 and we saw Luke. Luke, who played the soldier that gets killed in the beginning of * Farewell to Arms*, a little film.
@@ -1001,7 +1001,7 @@ But it feels like about three times as big as that movie.
 And this one is in the same universe as the Skull Island, yes. So presumably,
 
 [00:26:27] Norm:  
-they're building towards something,
+They're building towards something,
 
 [00:26:28] Will:  
 building a monster universe.
@@ -1010,13 +1010,13 @@ building a monster universe.
 I met the director of Godzilla, and he was introduced to me by Jordan Vogt Roberts who directs Skull Island.
 
 [00:26:33] Norm:  
-they're that big monster shared universe by WB.
+They're that big monster shared universe by WB.
 
 [00:26:37] Will:  
 Yeah,
 
 [00:26:38] Adam:  
-that was cool. Cool. Did you get any dancing in? Because I did some dancing on Saturday night.
+That was cool. Cool. Did you get any dancing in? Because I did some dancing on Saturday night.
 
 [00:26:44] Norm:  
 I got a little sick on that Friday night as well.

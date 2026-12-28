@@ -233,7 +233,7 @@ take a step back.
 Look, sir. No, I mean, look,
 
 [00:05:44] Norm:  
-Exactly to your point, Adam, in a in an age in the past couple years where the Oscars have been criticized for. Being archaic as an institution,
+Exactly to your point, Adam, in a in an age in the past couple years where the Oscars have been criticized for being archaic as an institution,
 
 [00:05:54] Adam:  
 the criticism is warranted and completely correct.
@@ -557,10 +557,7 @@ stream. Annihilation.
 Yeah,
 
 [00:15:31] Will:  
-I mean that came out of theaters first,
-
-[00:15:33] Will:  
-but in other regions it was
+I mean that came out of theaters first, but in other regions it was
 
 [00:15:35] Norm:  
 it was exactly. And I think the convenience of Netflix. I think that turned me away from watching theaters.

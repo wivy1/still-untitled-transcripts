@@ -71,7 +71,7 @@ I'm not prepared to talk about that just yet.
 Oh man,
 
 [00:01:09] Will:  
-yeah,
+Yeah,
 
 [00:01:09] Adam:  
 but it's another show for the Discovery family of networks.
@@ -158,7 +158,7 @@ what else is going on?
 So,
 
 [00:03:24] Norm:  
-well, yeah, I was about to say,
+Well, yeah, I was about to say,
 
 [00:03:27] Adam:  
 go for the segue.
@@ -170,7 +170,7 @@ You're returning here, but also
 one,
 
 [00:03:29] Norm:  
-yeah.
+Yeah.
 
 [00:03:29] Unknown speaker:  
 Go.
@@ -197,7 +197,7 @@ It's really been a couple of wild weeks since you've been in the cave.
 I mean, it's been a couple of weeks. Yeah,
 
 [00:04:14] Norm:  
-no, Loki's been there for a while.
+No, Loki's been there for a while.
 
 [00:04:15] Adam:  
 So yeah, and then there's got it. We got to sift through all this stuff. I saved some of my favorite objects from the production. We made some really cool, weird things.
@@ -227,7 +227,7 @@ There’s a spoiler.
 Something that's interesting is also when you started the original show. That set, like the blueprint room and everything that was an M five,
 
 [00:05:06] Adam:  
-yeah,
+Yeah,
 
 [00:05:06] Norm:  
 you didn't have this cave, obviously.
@@ -275,7 +275,7 @@ Like the end of my freshman year in college, I remember loading what seemed like
 Totally. And for fans of Tested, I do. I did recognize a few things here and there that were born out of things that you're done on Tested. So
 
 [00:06:36] Adam:  
-yes,
+Yes,
 
 [00:06:36] Norm:  
 that will be fun for
@@ -323,7 +323,7 @@ Yeah. So it's great that Wednesday was such a slow news day.
 Look, the thing I want to say was Patton Oswalt, but it probably wasn't. Whoever came up with the remember when you woke up this morning that was three years ago thing. Right. Never been more true. Like the last 10 days have been bananas for news.
 
 [00:07:38] Adam:  
-my personal favorite. Hold on, I got to find this
+My personal favorite. Hold on, I got to find this
 
 [00:07:38] Will:  
 treason.
@@ -470,7 +470,7 @@ Kafka is different than Schizopolis.
 Kafka and Schizopolis are different. And then,
 
 [00:11:22] Adam:  
-wow,
+Wow,
 
 [00:11:22] Will:  
 he did Gray's Anatomy. A movie
@@ -596,7 +596,7 @@ Oh, at the very end. Okay.
 They cleaned out the sorry spoilers for a 20 year old movie. They cleaned out the casino
 
 [00:14:15] Adam:  
-yeah
+Yeah
 
 [00:14:15] Will:  
 before days before the actual
@@ -617,13 +617,13 @@ got it
 right so you get to see all the ways so there's a whole hidden subplot
 
 [00:14:28] Norm:  
-yeah
+Yeah
 
 [00:14:28] Adam:  
 of the heist in Ocean's Eleven that you don't get to see until after the real heist
 
 [00:14:28] Norm:  
-right
+Right
 
 [00:14:28] Adam:  
 Ocean's Eight follows the exact same
@@ -632,10 +632,10 @@ Ocean's Eight follows the exact same
 yes it's wonderful the heist you didn't see
 
 [00:14:43] Adam:  
-yeah well so to be honest I look I want to talk about Ocean's Eight for a sec
+Yeah well so to be honest I look I want to talk about Ocean's Eight for a sec
 
 [00:14:48] Will:  
-okay he did that in Logan Lucky too which I think we talked about last year
+Okay he did that in Logan Lucky too which I think we talked about last year
 
 [00:14:51] Adam:  
 Logan Lucky is wonderful I really enjoyed it
@@ -680,7 +680,7 @@ super enjoyable.
 Yes,
 
 [00:15:20] Will:  
-it's the eighth movie in the Ocean's franchise.
+It's the eighth movie in the Ocean's franchise.
 
 [00:15:25] Adam:  
 There's a bunch of gaps.
@@ -758,7 +758,7 @@ Yeah,
 that's what I had a problem with the Twelve.
 
 [00:16:49] Norm:  
-Right, right, and the best ones are the ones where the monetary stakes are what is the apparent stakes, the apparent gravitas stakes are. In contrast to the real stakes, their emotional stakes. As him and Julia Roberts in the first one.
+Right, right, and the best ones are the ones where the monetary stakes are what is the apparent stakes, the apparent gravitas stakes are in contrast to the real stakes, their emotional stakes. As him and Julia Roberts in the first one.
 
 [00:16:49] Will:  
 Yeah.
@@ -842,7 +842,7 @@ Yeah, she's great in Crazy Rich Asians.
 Also, just chews the scenery, but like * Hells Bells*, I would hire Rihanna to chew the scenery anywhere. She's super compelling.
 
 [00:18:47] Norm:  
-one of the best things I love about those films is a lot of like the tech conceit and like they have more money than they stole to do these heists. So much of it's like the woman who made the dress. Is in on the heist, like these public figures? But it's about outsmarting. It's outsmarting the viewer and letting the viewer feel like they're catching up to the story, and then saying, " We let you do that. That was on purpose."
+One of the best things I love about those films is a lot of like the tech conceit and like they have more money than they stole to do these heists. So much of it's like the woman who made the dress. Is in on the heist, like these public figures? But it's about outsmarting. It's outsmarting the viewer and letting the viewer feel like they're catching up to the story, and then saying, " We let you do that. That was on purpose."
 
 [00:19:10] Adam:  
 Yeah. And I would love to retire the " I put a film of the camera in front of the camera so that you were looking at the wrong feed." I'm so tired of that one. It’s,
@@ -857,7 +857,7 @@ that's. I remember that from the Six Million Dollar Man. He did that in one of t
 Do you have like a projector and just
 
 [00:19:27] Adam:  
-no, no, no? Just look like a Polaroid in a snap frame.
+No, no, no? Just look like a Polaroid in a snap frame.
 
 [00:19:30] Norm:  
 What about alligator clips on the cables? And now I've tapped into your security feeds. Right,
@@ -1127,7 +1127,7 @@ It's a deep cut, Norm.
 That is, I'm really impressed.
 
 [00:27:04] Norm:  
-this is why I go on the wikis after watching everything.
+This is why I go on the wikis after watching everything.
 
 [00:27:07] Will:  
 Hold on, I thought you're not talking about the guy who played the alien host in the first one.
@@ -1202,7 +1202,7 @@ So, I watched that Jack Ryan thing on Amazon the other day.
 John Krasinski,
 
 [00:29:30] Will:  
-yeah, the Jim from the Office as Jack Ryan, which I think is the best casting they've ever done on Jack Ryan.
+Yeah, the Jim from the Office as Jack Ryan, which I think is the best casting they've ever done on Jack Ryan.
 
 [00:29:36] Norm:  
 No, no, no,
@@ -1277,7 +1277,7 @@ he is the reverse engineer. His job is to buy consumer electronics devices, figu
 And it's based on a short story or a book by the runner and
 
 [00:30:39] Will:  
-yeah, Philip K. Dick.
+Yeah, Philip K. Dick.
 
 [00:30:41] Norm:  
 Philip K. Dick. Yes, yes, yes.
@@ -1286,7 +1286,7 @@ Philip K. Dick. Yes, yes, yes.
 I remember
 
 [00:30:42] Will:  
-really, really bad.
+Really, really bad.
 
 [00:30:44] Adam:  
 I remember reading about John Woo's account of making his first American movie, Hard Target.
@@ -1340,10 +1340,10 @@ Here is why I like it: Keira Knightley, who I just think is
 always is good,
 
 [00:31:56] Adam:  
-awesome,
+Awesome,
 
 [00:31:56] Will:  
-yeah.
+Yeah.
 
 [00:31:58] Adam:  
 Keira Knightley is the heroine. Kenneth Branagh getting a full meal of the scenery.
@@ -1367,7 +1367,7 @@ and it's also a zero-stake story.
 Sure,
 
 [00:32:18] Will:  
-that's nice occasionally.
+That's nice occasionally.
 
 [00:32:19] Adam:  
 But what I like about it is the relationship between the couple. She finds out that he's been doing secret stuff; that he's been a secret agent, and the way that they deal with that as a couple, I found more realistic than most movies.
@@ -1454,7 +1454,7 @@ No, she's totally not a Mary Sue. Yeah. Although she is pretty good at everythin
 she's wonderful.
 
 [00:33:43] Adam:  
-The person who had purchased the fundraiser, we were talking about Jack Reacher because I was finishing a Jack Reacher novel, and they said, " Oh, there's a Jack Reacher television series coming up," and I was like, " Oh my god, that sounds amazing!" And we went down this long garden path before I looked it up on my phone and realized it was. Jack Ryan, not Jack Reacher.
+The person who had purchased the fundraiser, we were talking about Jack Reacher because I was finishing a Jack Reacher novel, and they said, " Oh, there's a Jack Reacher television series coming up," and I was like, " Oh my god, that sounds amazing!" And we went down this long garden path before I looked it up on my phone and realized it was Jack Ryan, not Jack Reacher.
 
 [00:34:01] Will:  
 Have I told you that I found the ultimate page on the internet, like the all-time greatest page on the internet ever?
@@ -1658,7 +1658,7 @@ is really well done.
 Did he direct it, or
 
 [00:39:35] Norm:  
-no, no, no? He stars in it. Sorry, he starred in it.
+No, no, no? He stars in it. Sorry, he starred in it.
 
 [00:39:35] Adam:  
 Very cool.

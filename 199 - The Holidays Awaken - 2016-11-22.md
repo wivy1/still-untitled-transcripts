@@ -44,7 +44,7 @@ Yeah, the camera shoved down your throat last time.
 That was a while ago. Yeah,
 
 [00:01:40] Adam:  
-that was a horror show. I showed that to some people.
+That was a horror show. I showed that to some people.
 
 [00:01:43] Will:  
 Yeah, it's my favorite party trick now. It's like, hey, you want to see? You want to see with vocal cords?
@@ -65,7 +65,7 @@ You showed right before we recorded the podcast. You showed Adam a photo of your
 It’s very Giger esque, right? It's like
 
 [00:01:56] Adam:  
-it's something. It's more like Eraserhead than Giger.
+It's something. It's more like Eraserhead than Giger.
 
 [00:01:59] Will:  
 Well but the way the vocal cords. Like fold out into the triangle, and you can look down the trachea, and it's yeah,
@@ -80,7 +80,7 @@ It's fleshy, and there's mucus everywhere, and they're slightly inflamed.
 Yeah,
 
 [00:02:11] Will:  
-yeah.
+Yeah.
 
 [00:02:11] Norm:  
 I hope people are listening to this on Thanksgiving Day.
@@ -140,7 +140,7 @@ it's a lot of work, and as a therapist of mine once said, " Your family aren't p
 Yeah,
 
 [00:04:06] Adam:  
-and you know emotions are going to run high because they're already running high. And I guess I want to exhort anyone listening to just realize that you know the person across from you might disagree with them vehemently, but they're just a person and they have the they suffer just like we all do. And ultimately we do want. To have a better world for our kids, and many of us just have we have varying, widely different ways of how we think that's going to be possible.
+and you know emotions are going to run high because they're already running high. And I guess I want to exhort anyone listening to just realize that you know the person across from you might disagree with them vehemently, but they're just a person and they have the they suffer just like we all do. And ultimately we do want to have a better world for our kids, and many of us just have we have varying, widely different ways of how we think that's going to be possible.
 
 [00:04:37] Will:  
 Some people it would be really nice if it's a lot warmer, and we all have water wings and gills. But other people want to elect a fascist. So it’s all good.
@@ -167,7 +167,7 @@ I'm going to see my sister down in Los Angeles and her family on Thanksgiving, a
 Ah,
 
 [00:04:57] Adam:  
-yeah.
+Yeah.
 
 [00:05:09] Norm:  
 I'm going over to Indiana tonight.
@@ -209,7 +209,7 @@ I'm from the south.
 Who say soda? Who say soda pop?
 
 [00:06:02] Will:  
-you mean Pepsi?
+You mean Pepsi?
 
 [00:06:03] Norm:  
 Right,
@@ -302,7 +302,7 @@ No. It was. What got me was the metal Russian guy with I thought some of the mos
 Well, so
 
 [00:07:36] Adam:  
-it was comic booky. I mean, it was very. Yeah, they were. Look, they were supplying a very specific genre. It's just one in which the suspension of disbelief was so far from anything for me, I couldn't really get into it. I get why it's funny, and I laughed out loud a few times. And Ryan Reynolds is. Perfect casting for that.
+it was comic booky. I mean, it was very. Yeah, they were. Look, they were supplying a very specific genre. It's just one in which the suspension of disbelief was so far from anything for me, I couldn't really get into it. I get why it's funny, and I laughed out loud a few times. And Ryan Reynolds is perfect casting for that.
 
 [00:07:54] Norm:  
 8 out of 10.
@@ -365,7 +365,7 @@ So we usually go visit.
 Sometimes the right props are good props. What?
 
 [00:08:46] Will:  
-we usually go visit family on Friday.
+We usually go visit family on Friday.
 
 [00:08:46] Adam:  
 Yeah,
@@ -398,7 +398,7 @@ Whoa!
 So
 
 [00:09:12] Norm:  
-yes, sure, yes.
+Yes, sure, yes.
 
 [00:09:15] Will:  
 I took my
@@ -464,7 +464,7 @@ Really,
 she was like, " This is it's it's like a four hour long movie," and she had no idea what was going on through the entire thing. Every time she would lean over to ask, it was a totally full theater, so she, shh, and she was just like, I had to sit there and wait, and I couldn't like go out to the car because it was 10 degrees outside. So yeah, so she's I think and I think rightfully I think that was
 
 [00:10:57] Adam:  
-totally reasonable.
+Totally reasonable.
 
 [00:10:57] Will:  
 My bad.
@@ -503,7 +503,7 @@ I think so.
 In the Sherilyn Fenn role,
 
 [00:11:43] Adam:  
-yeah. And it was directed by David Lynch's daughter with his entire crew. So this is what I remember. I could be wrong, but I remember it's like Lynch's art director and his you know DP and production designer and all that. So it looks good, and it's about a guy who falls in love with the girl, and he becomes obsessed with her, and slowly starts. Chopping parts of her body off because he's a doctor.
+Yeah. And it was directed by David Lynch's daughter with his entire crew. So this is what I remember. I could be wrong, but I remember it's like Lynch's art director and his you know DP and production designer and all that. So it looks good, and it's about a guy who falls in love with the girl, and he becomes obsessed with her, and slowly starts. Chopping parts of her body off because he's a doctor.
 
 [00:12:05] Will:  
 Well, he has to do the legs first because of medical reasons, and then the arms. he just does because she hits him. It's real dark.
@@ -566,7 +566,7 @@ Yeah,
 that was like
 
 [00:12:57] Norm:  
-that's worth it. Worth it.
+That's worth it. Worth it.
 
 [00:12:58] Will:  
 That's disqualifying.
@@ -680,7 +680,7 @@ Where are they?
 There. I.
 
 [00:14:57] Adam:  
-they seem to have disappeared.
+They seem to have disappeared.
 
 [00:14:58] Norm:  
 They're on TV.
@@ -860,13 +860,13 @@ Yeah.
 Yeah, we
 
 [00:17:11] Adam:  
-okay.
+Okay.
 
 [00:17:11] Will:  
 I we're all the way through season five of West Wing now,
 
 [00:17:15] Unknown speaker:  
-um,
+Um,
 
 [00:17:15] Will:  
 and it's bad, but it's still better than almost anything else.
@@ -926,13 +926,13 @@ All you ever get is marshmallows from cereal.
 Wow, wow.
 
 [00:18:29] Norm:  
-it's the best. What I need is a web browser plugin that for sites that track anytime a link goes to there, it opens an incognito window, so it doesn't tie to your cookies.
+It's the best. What I need is a web browser plugin that for sites that track anytime a link goes to there, it opens an incognito window, so it doesn't tie to your cookies.
 
 [00:18:38] Will:  
 Well, That would be smart,
 
 [00:18:39] Norm:  
-right? And then if you want it to curate, you want to curate your what Google thinks of you, then you can hit it.
+Right? And then if you want it to curate, you want to curate your what Google thinks of you, then you can hit it.
 
 [00:18:44] Will:  
 I don't want to curate anything.
@@ -953,7 +953,7 @@ Do people give gifts on Thanksgiving.
 No, but it's. I use
 
 [00:19:02] Will:  
-you get the gift of my presence on Thanksgiving if you're lucky.
+You get the gift of my presence on Thanksgiving if you're lucky.
 
 [00:19:06] Norm:  
 I you I mean after Thanksgiving Black Friday is when people buy stuff and I buy use that as a time to buy gifts.
@@ -1013,7 +1013,7 @@ bought the farm
 but we didn't die but we literally bought a farm and the forest service would give you garbage bags full of pine trees if you would plant them it was just a thing that the forest service does and they were about the size of a pencil so you would take a pry bar jam it in the ground wedge it back and forth. Put the seedling in, the sapling in, and then push it closed with your foot. We did this for a grid of 80 by 8, two 80 by 80 grids of trees. I think
 
 [00:20:16] Adam:  
-that's a lot.
+That's a lot.
 
 [00:20:17] Will:  
 So it's a ton of trees. And he thought, well, this is how I'm going to pay for college for the kids. Problem solved.
@@ -1112,7 +1112,7 @@ No, is that the rules of time travel?
 This was 1999.
 
 [00:22:08] Norm:  
-you can't teleport back to before you were born.
+You can't teleport back to before you were born.
 
 [00:22:10] Will:  
 I was born 1991. You were born.
@@ -1151,7 +1151,7 @@ No, I didn't know what hentai was then. There was no internet.
 Yeah, but
 
 [00:22:26] Will:  
-thanks. I look back on those days with fondness.
+Thanks. I look back on those days with fondness.
 
 [00:22:28] Adam:  
 Hilarious.
@@ -1232,13 +1232,13 @@ important stuff.
 Love would love to know where people find unique gifts because it's a point of pride, and we talk about every year of not only of finding the gifts that are going to be perfect for your friends or the specific person, but also finding things that aren't just widely available. You know,
 
 [00:23:26] Adam:  
-right?
+Right?
 
 [00:23:44] Will:  
 So avoid Amazon.
 
 [00:23:46] Adam:  
-Well, you don't have to avoid Amazon, but you do want to avoid something like it's like if there's someone you're buying a very specific thing for, maybe you're going to get it at Best Buy, but that's not where you're going to browse for the right gift for somebody. Now, I have a teaser for the teaser. I'm not sure the word I'm thinking of, but San Francisco is. Lucky to have several really great stores, and there's two that I'm thinking of right now that are my go-to gift stores because everything they have is cool. It's really different. You can't get almost everything they have. You can't get it anywhere else, and the prices are quite reasonable. So one is Paxton Gate.
+Well, you don't have to avoid Amazon, but you do want to avoid something like it's like if there's someone you're buying a very specific thing for, maybe you're going to get it at Best Buy, but that's not where you're going to browse for the right gift for somebody. Now, I have a teaser for the teaser. I'm not sure the word I'm thinking of, but San Francisco is lucky to have several really great stores, and there's two that I'm thinking of right now that are my go-to gift stores because everything they have is cool. It's really different. You can't get almost everything they have. You can't get it anywhere else, and the prices are quite reasonable. So one is Paxton Gate.
 
 [00:23:46] Will:  
 Yeah,
@@ -1265,7 +1265,7 @@ they have like all sorts of.
 It's almost Japanese, like plate. Is it the plates and cups and
 
 [00:24:58] Adam:  
-right? But it's not just Japanese. They have some that are also like East Coast kind of you know waspy gifts. They've got.
+Right? But it's not just Japanese. They have some that are also like East Coast kind of you know waspy gifts. They've got.
 
 [00:25:05] Will:  
 They have a nice paper.
@@ -1418,7 +1418,7 @@ are
 absolutely books are one of my favorite gifts to give when I can find a book that matches the person I'm thinking about that like you know that it's a book they wouldn't go buy like the MoMA did a beautiful retrospective of Diane Arbus about 10 years ago that is one of the most beautiful exhibits I've ever seen and the book is amazing from it and if you know someone photography that's a great gift
 
 [00:28:35] Norm:  
-yeah
+Yeah
 
 [00:28:35] Will:  
 the two things we always talk about Etsy Etsy's great
@@ -1430,13 +1430,13 @@ Etsy's amazing
 it's early enough now that you can still get Etsy stuff shipped in time for Christmas if you start looking now the other thing I like is going to rummage shops and looking for things that like you can turn into lamps and table you know
 
 [00:28:50] Adam:  
-sure
+Sure
 
 [00:28:50] Will:  
 like that stuff is really easy to do it's easy to buy a lamp kit drill a hole if you can run a cord down through it and then put the end on
 
 [00:28:57] Adam:  
-yeah
+Yeah
 
 [00:28:57] Will:  
 like it's a super easy thing to do it doesn't cost a ton of money and it's like something you make for somebody which is nice.
@@ -1445,7 +1445,7 @@ like it's a super easy thing to do it doesn't cost a ton of money and it's like 
 a great idea and we'd love your suggestions in the comments
 
 [00:29:06] Norm:  
-yes
+Yes
 
 [00:29:06] Adam:  
 especially if you know Dandelion in San Francisco. And you know other stores like that in other big cities. Flax, great. We just lost Flax here.

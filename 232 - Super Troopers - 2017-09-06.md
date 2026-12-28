@@ -32,7 +32,7 @@ For those of you who don't know, Ryan Kiser is a key member of the Tested team a
 Yes, um.
 
 [00:00:26] Adam:  
-you are the production manager. You keep all the elements of Tested - the editors and the shooters and the talent and the folks and the details - running smoothly.
+You are the production manager. You keep all the elements of Tested - the editors and the shooters and the talent and the folks and the details - running smoothly.
 
 [00:00:35] Norm:  
 Talent is the most difficult.
@@ -47,7 +47,7 @@ We are bunch of rough motherfuckers. That's totally to be
 sure. But you guys work together also on MythBusters.
 
 [00:00:46] Ryan Kiser:  
-Yeah, yeah. it's a lot of fun.
+Yeah, yeah. It's a lot of fun.
 
 [00:00:48] Adam:  
 You did about the same thing on MythBusters.
@@ -83,7 +83,7 @@ Yes. I always tell like young PAs at any time any production, it's just like you
 Yeah,
 
 [00:01:42] Adam:  
-this is totally true. And in film, a screw up is just a temporary setback. Definitely. And if you don't take it on the chin and you keep your nose to the grindstone, most people will forget that you head out headed out to the location with keys to another car in your pocket. I did that on my second job as a PA.
+This is totally true. And in film, a screw up is just a temporary setback. Definitely. And if you don't take it on the chin and you keep your nose to the grindstone, most people will forget that you head out headed out to the location with keys to another car in your pocket. I did that on my second job as a PA.
 
 [00:02:00] Ryan Kiser:  
 For a second, I thought I was like, " Wait, did I do that?"
@@ -116,10 +116,10 @@ It was absolutely. I'm not saying that my beautiful restoration hardware brass t
 It's hot,
 
 [00:03:25] Norm:  
-yeah, and most people, included myself, do not have AC. I don't understand what that is. There's never needed to be. Yeah,
+Yeah, and most people, included myself, do not have AC. I don't understand what that is. There's never needed to be. Yeah,
 
 [00:03:33] Adam:  
-there's almost no air conditioning in San Francisco.
+There's almost no air conditioning in San Francisco.
 
 [00:03:33] Norm:  
 At all,
@@ -218,7 +218,7 @@ Absolutely, I'm sure cats are easy to shave.
 One of the fun things about working with Ryan at Tested is everyone assumes people who work with us is a super nerd,
 
 [00:07:10] Adam:  
-right?
+Right?
 
 [00:07:10] Norm:  
 Right, like they are.
@@ -365,7 +365,7 @@ Yeah. Definitely. Right.
 About like, oh, let's put something together. Right, and that is precisely like. This is a relationship that we have,
 
 [00:11:00] Ryan Kiser:  
-absolutely,
+Absolutely,
 
 [00:11:01] Adam:  
 and it feels like we're guardians of something really special,
@@ -374,7 +374,7 @@ and it feels like we're guardians of something really special,
 absolutely. And like you're talking about the expo and we're kind of in this, you know, this box. We make stuff, we put it out, and we read comments. But you get somebody that comes up, and we had all these props set up, and people like, I remember that video, I remember this video, and there's just the again, it's the genuine just love of just like, wow, I learned how to do this because of this, and like that's like priceless. Yeah. There's, I mean, the worst day in the world turned around after you know 10 minutes with somebody from college. You know,
 
 [00:11:32] Adam:  
-100%. I was it was a little rough having Totoro out of my house for a whole weekend. The weekend of the Crunchyroll Expo, I am really glad that like hundreds and hundreds of people got pictures with Totoro. This Friday, my friend Stephen's band, the Morning Line, played a show at the Makeout Room, and was that Friday or Saturday? I'm thinking I can't honestly remember. It was one of those two days. Anyway, the Morning Line was. Fabulous! It was a great show. It was all our friends at the makeout room. We brought them all back to the house because, again, it was still 80 on the deck.
+100%. I was it was a little rough having Totoro out of my house for a whole weekend. The weekend of the Crunchyroll Expo, I am really glad that like hundreds and hundreds of people got pictures with Totoro. This Friday, my friend Stephen's band, the Morning Line, played a show at the Makeout Room, and was that Friday or Saturday? I'm thinking I can't honestly remember. It was one of those two days. Anyway, the Morning Line was Fabulous! It was a great show. It was all our friends at the makeout room. We brought them all back to the house because, again, it was still 80 on the deck.
 
 [00:12:07] Norm:  
 Right.
@@ -395,7 +395,7 @@ Yeah,
 it just does something to people
 
 [00:12:40] Adam:  
-totally.
+Totally.
 
 [00:12:41] Norm:  
 There was also Dragon Con this past weekend.
@@ -461,7 +461,7 @@ and it's a different type of structure.
 Downtown Atlanta,
 
 [00:14:00] Norm:  
-right? It is. Open ballrooms, open atriums of interconnected hotels, as opposed to an exhibit floor with booths to buy stuff. This is a three-day long, 72-hour party.
+right? It is open ballrooms, open atriums of interconnected hotels, as opposed to an exhibit floor with booths to buy stuff. This is a three-day long, 72-hour party.
 
 [00:14:00] Adam:  
 Yeah,
@@ -509,7 +509,7 @@ Can I just say, like that's the thing about the cons that just like my heart jus
 But we have a friend of tested
 
 [00:15:32] Norm:  
-yes
+Yes
 
 [00:15:32] Adam:  
 who dressed up as a camo army man and had pictures of himself taken that went super viral in the camo, and he got a cease and desist order from the designer of the fucking carpet.
@@ -542,10 +542,10 @@ is there a group?
 Wow, is there a tribe? [unclear: No, the literally / The debt, literally]
 
 [00:16:23] Norm:  
-yeah. What's like in Portland? People love the PDX airport carpet. Like there are certain like it's a weird thing because you don't think about it. Who designs? Who chooses the carpet for public buildings? for hotels.
+Yeah. What's like in Portland? People love the PDX airport carpet. Like there are certain like it's a weird thing because you don't think about it. Who designs? Who chooses the carpet for public buildings? for hotels.
 
 [00:16:34] Adam:  
-is that the Portland? What's
+Is that the Portland? What's
 
 [00:16:35] Norm:  
 PDX? Yeah, Portland. Yeah,
@@ -569,10 +569,10 @@ the stuff you have to chase down and the people you've got to communicate and th
 Every single day. I mean just when he thinks people like, well, again, what's a day like for you? And I'm like, who knows? Who knows? I'm like, depends on if Adams in or not, because that's going to change. You don't know who's going to be able to walk in. You don't know what you're building. You know what I mean? Like, it's we have no clue what's going to happen. And you know, the way we work is we have most of everything we do is a front-attested. So a lot of things are like, hey, tomorrow, can we find out two hours? We kill two hours to go like do something, and we figure that out, and that it's really exciting. And but yes, people ask all the time. They're like, what do you? I don't know. I don't know. Sometime in the morning we get there. Sometime in the afternoon there's a lot that happens. It's
 
 [00:17:12] Adam:  
-yeah quite interesting.
+Yeah quite interesting.
 
 [00:17:53] Norm:  
-Now I also wanted to talk about something was. On the internet recently, we talk about movies a lot on the podcast. Ah, yes. Sometimes are critical of movies. We love movies. There's, for example, can't wait for Shape of Water. Have you seen the reviews for that?
+Now I also wanted to talk about something was on the internet recently, we talk about movies a lot on the podcast. Ah, yes. Sometimes are critical of movies. We love movies. There's, for example, can't wait for Shape of Water. Have you seen the reviews for that?
 
 [00:18:07] Adam:  
 Totally. I'm actually not watching any trailers or any reviews of it right now.
@@ -608,13 +608,13 @@ and doing so maybe. Nitpicking in the most un maybe not the most kind ways,
 and I mean like you know again shocker shocker the internet can be unkind
 
 [00:19:00] Norm:  
-right
+Right
 
 [00:19:00] Adam:  
 but this is not to say that Jordan Vogt Roberts cannot brook any criticism
 
 [00:19:05] Norm:  
-right
+Right
 
 [00:19:05] Adam:  
 he is a friend acquaintance of mine I know him and I know I'm close with a couple of people who are close with him and he's a delightful person who's like deeply introspective and is totally happy to make fun of himself
@@ -635,7 +635,7 @@ I love Honest Trailers
 it’s great and he actually Honest Trailers wasn't the one he had any problem with he actually did a video with them to critique his own film and poke fun of it yes like and he said out front the director is always going to be the harshest critic themselves
 
 [00:19:29] Adam:  
-right
+Right
 
 [00:19:29] Norm:  
 the director doesn't need Millions of people, or a big website, or a big podcast, or a big series, telling him or her what they did might have done wrong. They know all these things. Like movies, the only thing they can do is try to make a movie not bad. As no one makes a perfect, you can’t make a perfect film.
@@ -665,13 +665,13 @@ Tom Hiddleston,
 Tom Hiddleston,
 
 [00:20:34] Norm:  
-yeah,
+Yeah,
 
 [00:20:35] Ryan Kiser:  
 came out just in the last few months, right?
 
 [00:20:36] Norm:  
-Yeah, a couple. yeah, yeah, yeah. I thought it was great. It's
+Yeah, a couple. Yeah, yeah, yeah. I thought it was great. It's
 
 [00:20:39] Adam:  
 also starring Marc Evan Jackson. In case anyone didn't know that,
@@ -794,13 +794,13 @@ And they do,
 and they do. And the other reason I wanted to bring this up was because over the weekend there was the announcement of the Joker film, right? Warner Brothers is talking about developing a Joker standalone movie as a spinoff from Suicide Squad, the Batman films, and likely being led by Jared Leto. And there was a lot of resistance, to put it mildly, on the internet. And really, one of our screenwriter friends initially tweeted something like, " I don't think this this this is a terrible idea," and then took it back and said he regretted messaging that because as a As someone who works in the creative process,
 
 [00:25:52] Adam:  
-there's no information.
+There's no information.
 
 [00:25:52] Norm:  
 There's no information. All you have is this announcement, and to just poo-poo an idea at the inception of it,
 
 [00:25:58] Adam:  
-yeah,
+Yeah,
 
 [00:25:58] Norm:  
 without seeing how it can be developed.
@@ -815,7 +815,7 @@ Right, right.
 And it was like, and this was the moment that fact became noted,
 
 [00:26:15] Norm:  
-yeah.
+Yeah.
 
 [00:26:15] Adam:  
 Like before anyone had seen any pictures of anything, and someone's like, " Well, I need to spend 1,000 words telling you why this should never happen, and this film will fail."
@@ -884,7 +884,7 @@ It is like you might as it's just like crawling on broken glass.
 Yeah,
 
 [00:28:26] Adam:  
-right. It's like the end of Die Hard. Shoots the glass
+Right. It's like the end of Die Hard. Shoots the glass
 
 [00:28:35] Norm:  
 Adam, what have you been working on lately? I know last week we talked about the chair project that, and we'll be doing more coverage of that. But you've been working on some other stuff too, right?

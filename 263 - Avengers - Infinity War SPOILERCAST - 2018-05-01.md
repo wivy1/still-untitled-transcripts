@@ -44,7 +44,7 @@ How's everyone doing?
 Fantastic,
 
 [00:01:30] Will:  
-yeah. I mean, we've been yeah been doing great.
+Yeah. I mean, we've been yeah been doing great.
 
 [00:01:33] Adam:  
 My favorite, sorry, I just before I wanted to say, I don't know if I said this before, but my favorite star sighting at SVCC was David Tennant.
@@ -86,7 +86,7 @@ Yeah. Well you should stop this and go watch her video right now on her channel.
 Indeed.
 
 [00:03:12] Will:  
-she explains it better than we're going to.
+She explains it better than we're going to.
 
 [00:03:14] Adam:  
 She really does, and she's. I mean, I'm really impressed that she released the video to talk to her fans, and she really. I mean, that's one the reason that she did it, and she states that outright.
@@ -119,7 +119,7 @@ that hurts every time I see that
 and I was like the incredible like who posts this like it's such a good video and we would have had an extended conversation about whether we should post that and she just put it out there it's like hey let it rip it's this is funny and it's good and she owned it and you know she said in her video this morning that she really loves her brain I think a lot of us do I think we all you know she she's got a good brain
 
 [00:04:46] Adam:  
-yeah
+Yeah
 
 [00:04:46] Will:  
 I'm glad that she's where she's gonna get good care taken of it and
@@ -128,7 +128,7 @@ I'm glad that she's where she's gonna get good care taken of it and
 she has an amazing group of support around her and. You know she is a she's really I'm I'm not articulate about this I'm still like as we watched the video this morning my mom and my wife and my friend we all were passing around a box of Kleenex because it's an intense thing to go to see your friend go through
 
 [00:05:11] Will:  
-yeah
+Yeah
 
 [00:05:12] Adam:  
 yeah but all of our support is for Simone and your good wishes are appreciated
@@ -146,7 +146,7 @@ I hope we've all worked to get tumor humor trending
 anytime someone says tumor I always go it's not a tumor which is from kindergarten cop if I'm not correct
 
 [00:05:32] Will:  
-yeah kindergarten cop.
+Yeah kindergarten cop.
 
 [00:05:32] Adam:  
 kindergarten cop maybe it's a tumor it's not a tumor get to the chopper
@@ -164,7 +164,7 @@ and hopefully good at following doctors' instructions.
 I believe she will be. And she's one of the best cities in the planet to get operated on,
 
 [00:06:13] Will:  
-right? Yeah. I mean, you don't go to like the local regional medical center for brain surgery. No. Go to Baltimore or Dallas or Houston or San Francisco.
+Right? Yeah. I mean, you don't go to like the local regional medical center for brain surgery. No. Go to Baltimore or Dallas or Houston or San Francisco.
 
 [00:06:21] Adam:  
 Indeed, and she's already working up designs for eye patches in case her eye doesn't work when she wakes up.
@@ -230,7 +230,7 @@ Good.
 We are celebrating collaboration, cooperation, methodological rigor, rigor, fun, entertainment, color, explanation. I
 
 [00:08:29] Will:  
-awesome.
+Awesome.
 
 [00:08:29] Adam:  
 I literally spent all day today in a production meeting, and it's so exciting. Brought back a huge portion of the original MythBusters crew. We are filming it. We're filming it at the old Industrial Light and Magic model shop where I worked 20 years ago.
@@ -248,7 +248,7 @@ worlds are colliding. Wow.
 Oh, that's wonderful.
 
 [00:08:49] Adam:  
-It's great. So we're in pre-production right now. We're going to start shooting quite soon, and you should see episodes of this. Before the end of the year, obviously we will keep you deeply posted
+It's great. So we're in pre-production right now. We're going to start shooting quite soon, and you should see episodes of this before the end of the year, obviously we will keep you deeply posted
 
 [00:08:58] Unknown speaker:  
 Yeah.
@@ -332,13 +332,13 @@ The blockers thing. There's a chicken, and then there's blockers after. I don't 
 Yeah, I, I
 
 [00:11:12] Will:  
-oh, oh, no, no, you're talking about the most ambitious crossover of all time.
+Oh, oh, no, no, you're talking about the most ambitious crossover of all time.
 
 [00:11:16] Adam:  
 Yes,
 
 [00:11:16] Will:  
-yes. Norm's dying.
+Yes. Norm's dying.
 
 [00:11:18] Norm:  
 We're talking about. We're let's talk about Avengers: Infinity War.
@@ -512,7 +512,7 @@ Gina and I literally walked left the IMAX for that and turned around and went an
 and this so I really enjoyed the spit out of watching this movie like sitting through it as a viewer holy hell it does not let up it is a rare case where it really is significant that you know what's what has gone before it
 
 [00:15:37] Norm:  
-yeah and I think
+Yeah and I think
 
 [00:15:38] Adam:  
 a lot of big franchise movies really try and stand alone and it's often one of the difficulties with their plots is that there's all this like people explaining shit that you should already know in the film and the expositional requirements of releasing a tentpole film that newbies can go to are often as onerous as they can be this movie does not waste much time with any of that
@@ -656,7 +656,7 @@ He would've been such a great Batman.
 So,
 
 [00:19:41] Adam:  
-oh my God, was he considered at one point
+Oh my God, was he considered at one point
 
 [00:19:43] Norm:  
 in my head
@@ -668,7 +668,7 @@ in Norm's film studio, in his head?
 Yeah.
 
 [00:19:49] Will:  
-So the thing, the big. Usually, I see a movie like I watched Blade Runner, which was a fantastic film last year, and I kind of was able to take in. Plot and set design and props and characters and the whole thing all in one pass. And this movie was just so so relentless and overwhelming without being tiring.
+So the thing, the big. Usually, I see a movie like I watched Blade Runner, which was a fantastic film last year, and I kind of was able to take in plot and set design and props and characters and the whole thing all in one pass. And this movie was just so so relentless and overwhelming without being tiring.
 
 [00:20:05] Adam:  
 I agree.
@@ -707,7 +707,7 @@ Cobie
 Smulders,
 
 [00:21:46] Will:  
-right? Cobie Smulders. She has a moment where she meets somebody. She's like she get in the. Oh, it's when she meets Sam in. Winter Soldier, the Falcon.
+Right? Cobie Smulders. She has a moment where she meets somebody. She's like she get in the. Oh, it's when she meets Sam in. Winter Soldier, the Falcon.
 
 [00:21:57] Adam:  
 Right.
@@ -743,7 +743,7 @@ it's the very same thing that happens, and I mean, a lot of what you're paying f
 And that's the good, like that's a lot of what's good about these big mashup movies, right? Is when you see it started with The Incredibles for me, really, when the two kids realize that they can make the force field hamster ball in The Incredibles and like go super fast and get away, and like they're stronger together. It happened again in The Avengers when Thor and Captain America and Iron Man are fighting, and Thor whacks Captain America's shield and like the forest levels,
 
 [00:23:40] Adam:  
-yeah.
+Yeah.
 
 [00:23:40] Will:  
 Captain America gets laser beamed, but like it's such an amazing moment, and they do it so well in this movie all the way through. Like I just had the feels all the way through this film, and I wasn't expecting it.
@@ -833,7 +833,7 @@ That was amazing. That was so good.
 The first person who disappears is, is Bucky, and when he disappears, like people, and then you realize it would be more,
 
 [00:25:34] Adam:  
-yeah, more
+Yeah, more
 
 [00:25:34] Will:  
 like half, and more, and
@@ -842,7 +842,7 @@ like half, and more, and
 more, even more than half. Well, but
 
 [00:25:37] Norm:  
-yeah, it is, and with Iron Man on Titan, it's like five out of seven. He's left there with Mantis, and
+Yeah, it is, and with Iron Man on Titan, it's like five out of seven. He's left there with Mantis, and
 
 [00:25:48] Will:  
 that's it, right?
@@ -869,7 +869,7 @@ Oh wow!
 Yeah, where people are like, oh, that's it for Iron Man. That's it for right. Where it's a one-two punch is the way I describe it. One punch is at the end of this movie. Everyone you didn't expect,
 
 [00:26:18] Will:  
-right?
+Right?
 
 [00:26:18] Norm:  
 Spider Man, that heartfelt. What's going on? Mr. Stark.? All the
@@ -1103,13 +1103,13 @@ Ruffalo really
 So I watched I read that long oral history of Avengers
 
 [00:30:31] Norm:  
-yeah
+Yeah
 
 [00:30:31] Adam:  
 with Joss Whedon and a bunch of the folks and one of the things I really appreciated and changed the way I watched some of this movie was Whedon says um well if we had any plot difficulties we would just put Robert Downey Jr in the heads up display to give some linking exposition between one scene and the next and he says and the best part about it is Downey is such an amazing actor. You can literally show up at his house, put a black curtain behind him, film him in close up, and he can do any emotion you want instantly, and just allows you to link some more shit into your movie. So
 
 [00:31:02] Will:  
-that's why Robert Downey Jr. has the Tony Stark mustache and beard all the time now.
+That's why Robert Downey Jr. has the Tony Stark mustache and beard all the time now.
 
 [00:31:07] Adam:  
 Wow, isn't that awesome?
@@ -1133,7 +1133,7 @@ And they didn't. So I can feel what you mean, Adam, by wanting that Hulk busting
 Also, I for some reason, the one of my all time favorite Marvel moments is Hulk and Thor post fight in Ragnarok, where Hulk is like, " Yeah, but you don't like fire like Hulk like Hulk like real fire,
 
 [00:32:14] Norm:  
-yeah, real personality.
+Yeah, real personality.
 
 [00:32:16] Adam:  
 You totally.
@@ -1151,7 +1151,7 @@ Mother. No, you've stolen her drapes.
 It is exceptional, and it plays so well in this movie. And so much of this movie is driven by actually, but like half of the plot is driven by Thor,
 
 [00:32:40] Adam:  
-yeah,
+Yeah,
 
 [00:32:40] Will:  
 and his journey to get the God Killer Storm Wage or whatever the hell
@@ -1175,7 +1175,7 @@ Norm has...
 My one complaint is that it's you can't separate Peter Dinklage from his role in Game of Thrones. And when he does the same fantasy,
 
 [00:33:04] Adam:  
-yes, you can.
+Yes, you can.
 
 [00:33:05] Norm:  
 Fantasy accent.
@@ -1241,13 +1241,13 @@ but the Gamora Nebula fight, I wanted a sister. That's in the first Guardians, r
 Second,
 
 [00:34:38] Adam:  
-okay, yeah, yeah, because that's one of my favorite fight reveal emotional cores in any of the film,
+Okay, yeah, yeah, because that's one of my favorite fight reveal emotional cores in any of the film,
 
 [00:34:44] Norm:  
 and you see that their bitter relationship. Being an abusive one from their father, that coming to fulfillment with Thanos,
 
 [00:34:52] Will:  
-yeah, and it makes both Thanos more scary and Gamora more compelling character. So that when they kill her off midway through the movie, it's also much more effective
+Yeah, and it makes both Thanos more scary and Gamora more compelling character. So that when they kill her off midway through the movie, it's also much more effective
 
 [00:34:59] Adam:  
 Red Skull shows up.
@@ -1295,7 +1295,7 @@ But more discrete, those are more discrete franchises.
 Well, I'm saying that in terms of the big event being like a two parter Harry Potter Part One,
 
 [00:36:35] Adam:  
-sure, sure,
+Sure, sure,
 
 [00:36:35] Norm:  
 Part One, Part Two.
@@ -1307,7 +1307,7 @@ You're saying this is like when Kiss came on Scooby Doo.
 Well,
 
 [00:36:45] Adam:  
-yeah, exactly like that.
+Yeah, exactly like that.
 
 [00:36:46] Norm:  
 I read on Twitter someone said, and I really agree with this analogy, and it's not a judgment on the film, but it really is like wrestling. It's you're watching for the spectacle. There's going to be ups and downs. No one really goes away, but you're just waiting to see who comes out with the belt at the end.
@@ -1391,7 +1391,7 @@ Well,
 that that that that was like really, really. I come on, I give up my, I give at this point. So,
 
 [00:39:24] Will:  
-well, but that's the theme of the movie, right? The theme of the movie is: Would you sacrifice somebody you love?
+Well, but that's the theme of the movie, right? The theme of the movie is: Would you sacrifice somebody you love?
 
 [00:39:28] Norm:  
 We don't trade lives.
@@ -1523,7 +1523,7 @@ No, I am so excited.
 He's dead. So
 
 [00:42:16] Adam:  
-yeah, what? Yeah, I don't disagree with you. I thought that the emotional aspects of the Black Panther fight, like the horror of the Wakanda general realizing they're just killing themselves to get through the barrier, that those little moments this film delivers in spades to help sink into you. The gravity of what's happening.
+Yeah, what? Yeah, I don't disagree with you. I thought that the emotional aspects of the Black Panther fight, like the horror of the Wakanda general realizing they're just killing themselves to get through the barrier, that those little moments this film delivers in spades to help sink into you. The gravity of what's happening.
 
 [00:42:39] Norm:  
 Well, it's also a problem that I think directors face when you have characters of vastly different power scales, right? The Russo brothers, who did Winter Soldier and Civil War, a lot of that, like the best fight, is in Winter Soldier when they're running across the freeway and Bucky with a knife fighting Captain America. That great fast pace action choreography,
@@ -1550,7 +1550,7 @@ But they don't. They did a good job escalating. Like if they had started that fi
 actually also I loved Thanos hurling around Hulk, that was intense, and like what can not I know Hulk can't be killed, but wow you can knock him out it turns out, and I was reading that oral history of Avengers and Whedon was talking about how I think if I remember correctly he was talking it was tough to sell the studio, on the ragdoll Loki
 
 [00:44:08] Norm:  
-yeah
+Yeah
 
 [00:44:09] Adam:  
 bit because they thought it was trivializing of the character, and John Knoll I think was talked about in another interview I read a couple years ago how difficult that scene was to get correct to make it feel like it had the right amount of weight and it didn't go too much into cartoon land
@@ -1562,7 +1562,7 @@ one of the biggest applause
 Oh, it landed better than anything else in that movie
 
 [00:44:29] Adam:  
-totally puny god
+Totally puny god
 
 [00:44:31] Will:  
 the the That in the and the Thor, I mean, the callback to that. This is again, seeds. These seeds are planted for years. The callback to that in Thor, when Loki starts cheering, when Thor gets gets the the rag doll done to him.
@@ -1784,7 +1784,7 @@ No magnets. I will put magnets on that.
 Yeah.
 
 [00:51:14] Will:  
-you need Norm to cosplay as Vision.
+You need Norm to cosplay as Vision.
 
 [00:51:16] Adam:  
 I.
@@ -1802,7 +1802,7 @@ Yeah.
 All right. On that note,
 
 [00:51:25] Adam:  
-that was our spoiler cast.
+That was our spoiler cast.
 
 [00:51:26] Norm:  
 Yes,
@@ -1823,7 +1823,7 @@ what you're saying.
 We'll see you next year. For part two,
 
 [00:51:32] Will:  
-yeah, that was my first reaction. Is holy crap! I gotta wait until next May.
+Yeah, that was my first reaction. Is holy crap! I gotta wait until next May.
 
 [00:51:35] Adam:  
 I that's not so bad.

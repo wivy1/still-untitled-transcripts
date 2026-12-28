@@ -392,7 +392,7 @@ Yeah, Jenny Slate's in it.
 I didn’t get far, that far,
 
 [00:09:16] Will:  
-yeah, it's and it's just it almost could be a play. It's one of those. It's one of those kind of like this could have been like a four set play. big big production.
+Yeah, it's and it's just it almost could be a play. It's one of those. It's one of those kind of like this could have been like a four set play. big big production.
 
 [00:09:26] Adam:  
 As she bounces between the rooms,
@@ -560,10 +560,10 @@ Oh, that's just what I want to see.
 And I think
 
 [00:13:18] Adam:  
-it wasn't Pink supposed to be the Star is Born or
+It wasn't Pink supposed to be the Star is Born or
 
 [00:13:20] Norm:  
-no? Beyonce Beyonce was supposed to be
+No? Beyonce Beyonce was supposed to be
 
 [00:13:22] Adam:  
 That tracks.
@@ -584,7 +584,7 @@ So what they did was they managed to grab five to seven minute slots between ban
 Yeah,
 
 [00:13:59] Adam:  
-right. Brilliant, brilliant, brilliant. But even more than that, apparently the sound ops were running like 30 separate signals all at once, mixing, grabbing all the ambient sound, and they had a way that they had. You know how in CG, John Knoll I think pioneered this technique of bringing out the silver ball that they put in the middle of the set, and that allows them to extrapolate.
+Right. Brilliant, brilliant, brilliant. But even more than that, apparently the sound ops were running like 30 separate signals all at once, mixing, grabbing all the ambient sound, and they had a way that they had. You know how in CG, John Knoll I think pioneered this technique of bringing out the silver ball that they put in the middle of the set, and that allows them to extrapolate.
 
 [00:14:42] Norm:  
 It’s called
@@ -701,7 +701,7 @@ That that that this when the shuttle leaves the Enterprise and it goes silent an
 As she screams in labor,
 
 [00:17:13] Will:  
-yeah, it's it is. I like I got yeah I got armchills
+Yeah, it's it is. I like I got yeah I got armchills
 
 [00:17:16] Adam:  
 and Giacchino's score is yeah phenomenal. Okay, but we're not talking about that kind of space. We're talking not we're talking nonfiction.
@@ -728,7 +728,7 @@ What?
 Yeah, it's
 
 [00:17:56] Adam:  
-oh that's okay. I saw that on somebody else's. Was watching that on the plane, so it's on from a distance.
+Oh that's okay. I saw that on somebody else's. Was watching that on the plane, so it's on from a distance.
 
 [00:18:02] Norm:  
 It's a movie that lets him be as badass as the most badass in the ensemble, as opposed to when he's Hawkeye and he's like the least powered.
@@ -758,7 +758,7 @@ It was the chair one when he climbed up the 30 chairs.
 You know when you stack chairs and they're wobbly and he's on top and then
 
 [00:18:25] Will:  
-yeah
+Yeah
 
 [00:18:25] Norm:  
 he did a whole sliding thing where he was
@@ -767,16 +767,16 @@ he did a whole sliding thing where he was
 he did it again after he broke his arms because he didn’t realize he’d broken them. Oh my gosh. It's so that movie the first I thought the first like act and a half were really really interesting and then I completely got bored by the end but the stunt work and the effects are pretty good in the beginning
 
 [00:18:44] Adam:  
-it looks terrible
+It looks terrible
 
 [00:18:45] Will:  
 it's very dumb so it's extraordinarily dumb
 
 [00:18:47] Norm:  
-okay it's one of those films where it's based on a true story right
+Okay it's one of those films where it's based on a true story right
 
 [00:18:47] Adam:  
-yeah yeah no I know and I know the story
+Yeah yeah no I know and I know the story
 
 [00:18:52] Norm:  
 and the pitch is that they
@@ -830,7 +830,7 @@ Jake Johnson.
 Ed Helms,
 
 [00:20:05] Will:  
-yeah, and I can't remember the other guy.
+Yeah, and I can't remember the other guy.
 
 [00:20:05] Unknown speaker (Norm or Will):  
 Hannibal Buress,
@@ -857,7 +857,7 @@ All right,
 and you know, yeah,
 
 [00:20:24] Adam:  
-okay,
+Okay,
 
 [00:20:25] Will:  
 and yeah,
@@ -869,7 +869,7 @@ but another movie came out this last week.
 Yeah,
 
 [00:20:27] Norm:  
-yeah, Damien Chazelle's third film. How is it that he's only made three films,
+Yeah, Damien Chazelle's third film. How is it that he's only made three films,
 
 [00:20:33] Adam:  
 and he's like in his 30s.
@@ -878,7 +878,7 @@ and he's like in his 30s.
 Yeah,
 
 [00:20:33] Adam:  
-really, he's annoyingly competent,
+Really, he's annoyingly competent,
 
 [00:20:37] Norm:  
 and you have to be that competent to make this film.
@@ -1121,7 +1121,7 @@ Jason Edgerton.
 Jason,
 
 [00:27:05] Norm:  
-no, is that right?
+No, is that right?
 
 [00:27:06] Adam:  
 No.
@@ -1226,7 +1226,7 @@ I will have to tell you in a tiny way in which I've been lucky enough in my life
 Yeah,
 
 [00:28:46] Adam:  
-right. I've been there where he and I are the oh yeah, let's go.
+Right. I've been there where he and I are the oh yeah, let's go.
 
 [00:29:19] Norm:  
 This is far out.
@@ -1241,7 +1241,7 @@ Well, so I was like, one of the things that struck me not not to skip around, bu
 And the way in which again Chazelle makes you realize that these we were recently working on some pieces of Mercury hardware here in the shop, and one of the things that's shocking when you lay that out, and you guys both had this experience, is oh my god, this thing was a tin can. Oh
 
 [00:30:04] Will:  
-well. And they capture that perfectly.
+Well. And they capture that perfectly.
 
 [00:30:05] Adam:  
 Yes, like that's the thing. The film constantly shows you just how tenuous the barriers between them and total destruction.
@@ -1256,7 +1256,7 @@ rickety. It sounds rickety. Yeah, looks rickety.
 They work really hard to show that, and
 
 [00:30:53] Will:  
-well, you see the close ups of the dials, and when you know I don't know if this came across, but the screen shake, like the camera was moving constantly, giving a ton of motion. On those dials, and so it's a, it's when you see it in the theater, it's a 20 foot tall, three inch dial that's blowing from left to right across a wide screen, and it's a little hard to watch. Like it was challenging.
+Well, you see the close ups of the dials, and when you know I don't know if this came across, but the screen shake, like the camera was moving constantly, giving a ton of motion. On those dials, and so it's a, it's when you see it in the theater, it's a 20 foot tall, three inch dial that's blowing from left to right across a wide screen, and it's a little hard to watch. Like it was challenging.
 
 [00:30:53] Adam:  
 Yeah.
@@ -1265,7 +1265,7 @@ Yeah.
 But I like as the only person I know that's been in a fighter jet that's gone faster than the speed of sound, like is that what it's like when you're under G load? Like all you can look at is
 
 [00:31:24] Adam:  
-no, no, no, no. I'm a TV personality. They wouldn't subject me to that.
+No, no, no, no. I'm a TV personality. They wouldn't subject me to that.
 
 [00:31:27] Will:  
 Oh, they didn’t put you under.
@@ -1373,7 +1373,7 @@ It feels like it was for people who are really into space.
 But I'm not so sure. I find myself very curious about the next about the rest of Chazelle's career. This is a really interesting place to go after the success of La La Land, and I feel like I really appreciate the fact that it's not in the same line at all. It feels like these feel like
 
 [00:35:44] Norm:  
-well, there's a thread. There's one thread thematically from Whiplash to La La Land to First Man, and it's that these professions and these accomplishments that are glamorized in public. He pulls the curtain back. A little bit on that, whether it's from musicians to acting Hollywood to the heroes in our space history, he does he definitely pulls that curtain a little back.
+Well, there's a thread. There's one thread thematically from Whiplash to La La Land to First Man, and it's that these professions and these accomplishments that are glamorized in public. He pulls the curtain back. A little bit on that, whether it's from musicians to acting Hollywood to the heroes in our space history, he does he definitely pulls that curtain a little back.
 
 [00:36:06] Will:  
 I mean, it's definitely not like the thing. The thing Gina said after we saw this was that it seemed like the kind of movie that couldn't be made until now, right? It's a more honest, raw look at this time in history. It was now 40, 50 years ago than we maybe were capable of it when we were kids. And I'm I kind of feel like Chazelle's taking a like the Danny Boyle path, right? Like instead of getting bogged down in one genre and becoming a genre director, he seems to be kind of like spreading his wings and trying a little bit of everything, which I really appreciate.
@@ -1403,7 +1403,7 @@ Night at the movies.
 I would say that the theme of Chazelle's work is probably obsession, because if you look at Whiplash and La La Land, these are all obsessed people
 
 [00:37:13] Norm:  
-well dedicated, determined, absolutely people, and the toll that takes.
+Well dedicated, determined, absolutely people, and the toll that takes.
 
 [00:37:20] Will:  
 I really, I walked away from the screening. It was a really unkind portrait of probably honest, but he did not paint a wonderful picture. He painted Neil Armstrong as a bad dad, well a good dad, and also a bad dad at the same time, which is, I think, how most dads probably feel like they are at the end of the day.
@@ -1421,10 +1421,10 @@ so one thing I am curious about, I want to get your thoughts on, and I want to s
 I had never heard of this before.
 
 [00:38:02] Will:  
-I went back and did some. Fairly extensive internet research. There was literally the only thing I was able to find were people who had seen the screener first showing,
+I went back and did some fairly extensive internet research. There was literally the only thing I was able to find were people who had seen the screener first showing,
 
 [00:38:02] Adam:  
-yeah,
+Yeah,
 
 [00:38:02] Will:  
 and were asking the same question.
@@ -1490,7 +1490,7 @@ Costume work and again, Ryan Nagata built a bunch of those parts, but the bulk o
 Yeah,
 
 [00:40:13] Will:  
-you get to see a lot of connectors going on.
+You get to see a lot of connectors going on.
 
 [00:40:15] Adam:  
 Excuse me. Yeah, so delightful.

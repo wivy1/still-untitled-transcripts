@@ -215,7 +215,7 @@ The stairs that he's - that's the Mission Dolores.
 Oh wow, that puts a totally new perspective on that movie. I'll have to go back and watch it again.
 
 [00:07:58] Adam:  
-And Midge's apartment is in a. Fictitious building over in North Beach. There's also an entire history of fake apartments and fake buildings that aren't in San Francisco, like Sigourney Weaver's apartment in the movie Black Widow.
+And Midge's apartment is in a fictitious building over in North Beach. There's also an entire history of fake apartments and fake buildings that aren't in San Francisco, like Sigourney Weaver's apartment in the movie Black Widow.
 
 [00:08:13] Norm:  
 Okay,
@@ -512,7 +512,7 @@ Right.
 And when you develop a game show like Ninja Warrior, you want to be able to put it up in other countries. Apparently, they're now not waiting; they're just setting it up in one place and bringing in other countries of competitors and filming all at once.
 
 [00:19:02] Norm:  
-Oh, so it's not even the localization just for the. Presentation, the hosting, even the competitors are different.
+Oh, so it's not even the localization just for the presentation, the hosting, even the competitors are different.
 
 [00:19:08] Adam:  
 I'm not sure exactly about that.
@@ -638,7 +638,7 @@ I've just been going to the place that's really close by, that's like walking di
 Yeah.
 
 [00:23:20] Jen:  
-time is very limited, so I get what's convenient. But uh, yeah, I mean, I'm open to recommendations for what I should check out.
+Time is very limited, so I get what's convenient. But uh, yeah, I mean, I'm open to recommendations for what I should check out.
 
 [00:23:35] Norm:  
 We will give you recommendations.

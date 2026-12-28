@@ -401,7 +401,7 @@ Is Holy Roman what became Austrian Hungary?
 I think so.
 
 [00:10:11] Will:  
-after that, or is that the Turkish Ottoman side?
+After that, or is that the Turkish Ottoman side?
 
 [00:10:14] Adam:  
 European history is really foggy.
@@ -938,10 +938,7 @@ Yeah.
 They got right down to it.
 
 [00:24:22] Adam:  
-It was really, I was almost annoyed,
-
-[00:24:25] Adam:  
-but really more than that , I'm thrilled and astounded.
+It was really, I was almost annoyed, but really more than that, I'm thrilled and astounded.
 
 [00:24:28] Will:  
 It's a problem with having a smart audience and fan base.

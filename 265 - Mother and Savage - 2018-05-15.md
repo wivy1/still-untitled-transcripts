@@ -68,7 +68,7 @@ I am very much a watcher of the podcast. I absolutely am.
 I mentioned on the podcast recently because Mom doesn't like it when I hide my face behind the microphone in order to talk. She says, " Could you make your beautiful face visible." And I'm like, maybe
 
 [00:01:54] Norm:  
-it's the best way to get the right audio.
+It's the best way to get the right audio.
 
 [00:01:56] Karen Savage:  
 Aren't mothers always saying that to their children? Take your hair out of your face. Let us see your beautiful face.
@@ -377,10 +377,10 @@ Yeah. No, there was no pushing on an agenda. And I've said many times in talks t
 Absolutely
 
 [00:18:57] Karen Savage:  
-yes
+Yes
 
 [00:18:58] Adam:  
-every single weekend, and then that was my first job was. Working as a page and book sorter at the library, which, if you want to know what the good, sexy books are, is the best way to figure out.
+every single weekend, and then that was my first job was working as a page and book sorter at the library, which, if you want to know what the good, sexy books are, is the best way to figure out.
 
 [00:19:12] Norm:  
 In the vein of rebellion, what were the ways in which Adam rebelled? I want to hear about that.
@@ -479,7 +479,7 @@ It is, you know, it the degree to which your kids open up your own vulnerability
 Yeah, it's like what Mister Rogers said. You know, the greatest thing you can do is let someone know. That they can be loved and that they have the capacity for love,
 
 [00:26:02] Adam:  
-dude. Watching the trailer for Mister Won't You Be My Neighbor? Mister Rogers documentary. We saw that at Infinity War. There was not a dry eye in the house. And we're as soon as we're done with this podcast, we'll go home and I'll show you the trailer because holy cow, it just Mister Rogers is a goddamn hero.
+Dude. Watching the trailer for Mister Won't You Be My Neighbor? Mister Rogers documentary. We saw that at Infinity War. There was not a dry eye in the house. And we're as soon as we're done with this podcast, we'll go home and I'll show you the trailer because holy cow, it just Mister Rogers is a goddamn hero.
 
 [00:26:18] Karen Savage:  
 I want you also to say that thing you said yesterday about parenting about about disappointing.

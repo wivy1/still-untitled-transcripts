@@ -104,7 +104,7 @@ What was the mashup?
 Well, so we were like, we were sitting there, and we were like, what are they? What are they going to top? Let's go crazy with because we're all like soaked all the way through, and we're disgusting, and we want something else. But of course, what could they possibly follow?
 
 [00:03:35] Danica:  
-that was the perfect end.
+That was the perfect end.
 
 [00:03:36] Adam:  
 Yeah, it was perfect.
@@ -137,7 +137,7 @@ through the whole thing. It was so awesome.
 It was dramatic interpretation,
 
 [00:04:11] Adam:  
-exactly.
+Exactly.
 
 [00:04:11] Danica:  
 Which that whole scene called for.
@@ -209,7 +209,7 @@ It was an array of cameras, DSLRs, all set up not to capture a animation, but a 
 A single moment, but so what they had was I think it was a dozen,
 
 [00:05:48] Norm:  
-yes,
+Yes,
 
 [00:05:49] Adam:  
 dozen DSLR cameras set up in a line that was about five feet wide, and you'd get in a pose, and they'd take a shot with all of them and make a gif out of it, in which the cameras seemed to be panning
@@ -407,7 +407,7 @@ You feel this, like yeah, he's lovely, and so we talked a little bit. We talked 
 This is true.
 
 [00:12:10] Danica:  
-Aaron Douglas's comment about the shoes - that he had in his closet for. Eight years or whatever, he pulls them out and he's right back in that same character.
+Aaron Douglas's comment about the shoes - that he had in his closet for eight years or whatever, he pulls them out and he's right back in that same character.
 
 [00:12:19] Adam:  
 Totally,
@@ -464,7 +464,7 @@ The questions from the audience were some of the best questions we've ever had, 
 And then the other shout I want to give is to the guy who wore the Mandalorian armor,
 
 [00:14:13] Adam:  
-yes,
+Yes,
 
 [00:14:13] Norm:  
 made out of steel,
@@ -569,7 +569,7 @@ in his very first time doing cosplay.
 At the and at the mothership, he's never been to San Diego. I thought,
 
 [00:17:44] Adam:  
-no, he has not.
+No, he has not.
 
 [00:17:45] Danica:  
 Yeah,
@@ -605,7 +605,7 @@ Yeah, yeah. Sean Calhoun and Anovos are about to release a licensed Chewbacca co
 Yeah,
 
 [00:20:14] Danica:  
-yeah. When you guys started taking it all off. I was asking, was do you just like hate Adam and nerds and everything nerds like now? And he was just like, no, we're bonded now for life, like forged in sweat.
+Yeah. When you guys started taking it all off. I was asking, was do you just like hate Adam and nerds and everything nerds like now? And he was just like, no, we're bonded now for life, like forged in sweat.
 
 [00:20:30] Adam:  
 And he pulled off the mask like this in the car, and I think Gunther was shooting. Yeah, and we got this. He pulled it off. I was like, how's that? He's like, that was great.
@@ -638,7 +638,7 @@ No.
 But it's been exciting, and then we get to go home and actually read about Comic Con,
 
 [00:21:02] Adam:  
-right? And read about well, what got revealed? What happened? What happened at
+Right? And read about well, what got revealed? What happened? What happened at
 
 [00:21:04] Norm:  
 Comic Con?
@@ -1019,7 +1019,7 @@ Yeah, it's really worth doing.
 It's a giant tent.
 
 [00:28:05] Adam:  
-It's a giant tent. It's behind the Children's Museum, and it's really, really. Awesome. There's a VR experience that's very cool and worked really well on me, even though I have a weak VR stomach.
+It's a giant tent. It's behind the Children's Museum, and it's really, really awesome. There's a VR experience that's very cool and worked really well on me, even though I have a weak VR stomach.
 
 [00:28:17] Norm:  
 Okay.
@@ -1040,7 +1040,7 @@ I think I know someone working in VR there. Then.
 And then there are some actual props on display, including a pistol that I had not seen before in any of the research that I've done. It was a there's a hold on, there was a there's the Blade Runner blaster that is well known and that a bunch of people have seen, but you see on the table in that famous shot of Ryan Gosling, Ridley Scott, Harrison Ford, and Denis Villeneuve, but then. There's this thing with the two barrels that harkens deeply to the original blaster. That's kind of an over-under, large Derringer kind of thing. We posted this photo,
 
 [00:28:42] Norm:  
-yeah, that's cool.
+Yeah, that's cool.
 
 [00:29:22] Adam:  
 And I look at that. I'm like, that's what I gotta make. Look at that. That is. This is. That's a nice, nice piece.
@@ -1073,7 +1073,7 @@ It's about this big.
 Okay, so it’s like a giant swatch phone.
 
 [00:30:20] Adam:  
-it's one of those like [unclear: send media air help / send the media there, help]!
+It's one of those like [unclear: send media air help / send the media there, help]!
 
 [00:30:23] Danica:  
 This giant antenna.
@@ -1139,7 +1139,7 @@ Yes, indeed.
 So, before we go,
 
 [00:31:50] Norm:  
-yeah,
+Yeah,
 
 [00:31:50] Adam:  
 we should talk a little bit about * Planet of the Apes*.
@@ -1202,13 +1202,13 @@ Yeah, the subtlety in those performances that are so present, it really is somet
 And that's not necessarily a credit to. It is a credit to the technology partly, but the technology can be used. They could use the same technology, and if an animation director or a CG director said, " Performance is great, but let's do it this way,"
 
 [00:34:58] Adam:  
-right,
+Right,
 
 [00:34:58] Norm:  
 it could end it differently. So it's a credit to the team, the collaboration that they trusted the performances,
 
 [00:35:03] Adam:  
-yes,
+Yes,
 
 [00:35:03] Norm:  
 and then allowed the animators to use them honestly. Yeah, yeah, they tweak it, of course, and it is really the animators and the performance artists and the actors collaborating, even though they may never meet.
@@ -1226,7 +1226,7 @@ Oh my goodness! But before I even went to see it, Danica, you had told me you we
 The score to this film is so special. It is there's it's this is a much quieter movie, like it breathes a lot the way that the pacing goes, the general feel of it, and it's really beautiful. But Michael Giacchino's score is so gorgeous,
 
 [00:35:57] Adam:  
-yeah,
+Yeah,
 
 [00:35:57] Danica:  
 and you notice it in ways like it's not like this film needs that score, and the fact that it has this very special piece is something that just I don’t know, You start going through it, and you realize how subtle it is, and how beautiful, and like semi-militant, and like this gorgeous, like staccato stuff is happening, and then this muted marimba and these earworm, the da da da da da da, amazing.
@@ -1298,13 +1298,13 @@ Wow. It's an amazing film. It blew me away. Even though I'll admit I thought som
 Mm-hmm.
 
 [00:37:59] Adam:  
-Not even clunky. I just thought the middle was. Weirdly shaped as a narrative, it doesn't matter. I was so moved, and I was so involved. And Caesar's an amazing character, and Maurice. Maurice, don't you just want Maurice like for counsel?
+Not even clunky. I just thought the middle was weirdly shaped as a narrative, it doesn't matter. I was so moved, and I was so involved. And Caesar's an amazing character, and Maurice. Maurice, don't you just want Maurice like for counsel?
 
 [00:37:59] Norm:  
 Yes,
 
 [00:37:59] Adam:  
-right. Yes.
+Right. Yes.
 
 [00:38:18] Danica:  
 Oh, you were talking about what it is to trust your actors. When I was talking to Michael about it, because I had to at w00tstock, I had to gush a little bit at least about it because it was such a nice, experience.
@@ -1331,7 +1331,7 @@ Yeah.
 that that has over 80% on Rotten Tomatoes. I'm like, I didn't even hear about this movie. 80%, and it's got all this great military hardware built by Weta. We got to watch that,
 
 [00:39:16] Norm:  
-right? Exactly. It's like there's no way. I think our reviewers supposed to be jaded, but if the movies are good,
+Right? Exactly. It's like there's no way. I think our reviewers supposed to be jaded, but if the movies are good,
 
 [00:39:22] Adam:  
 Spider-Man: Homecoming,

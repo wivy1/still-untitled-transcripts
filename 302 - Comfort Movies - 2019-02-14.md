@@ -650,7 +650,7 @@ Yeah. The so Anna Kendrick plays like a mommy blogger, and everybody has a lot o
 I love Anna Kendrick. I think she’s amazing.
 
 [00:19:20] Will:  
-very funny. I think she's great. She's the best. Yeah.
+Very funny. I think she's great. She's the best. Yeah.
 
 [00:19:23] Adam:  
 I also have been watching Russian Doll.
@@ -695,7 +695,7 @@ Yeah, it is a dark Groundhog Day, and it's much deeper than that.
 Okay,
 
 [00:19:50] Adam:  
-like it goes to other places. I was. Talking to Tested’s own [unclear: Kaylo / Kelo] yesterday on the phone, and she was pointing out that Natasha Lyonne's character is basically a man. Like she has all these male. When you watch it, you'll see she has all these male attributes. She drinks too much. She sleeps around. Like you could easily portray
+like it goes to other places. I was talking to Tested’s own [unclear: Kaylo / Kelo] yesterday on the phone, and she was pointing out that Natasha Lyonne's character is basically a man. Like she has all these male. When you watch it, you'll see she has all these male attributes. She drinks too much. She sleeps around. Like you could easily portray
 
 [00:20:19] Will:  
 traditionally male. Yeah,
@@ -932,7 +932,7 @@ perfect casting.
 Yeah, very good.
 
 [00:27:29] Adam:  
-perfect casting. Really dark and sweet and beautiful, and they didn't have a script. I remember talking to someone who worked deeply on the production, and they were as shocked as I was that the movie was great.
+Perfect casting. Really dark and sweet and beautiful, and they didn't have a script. I remember talking to someone who worked deeply on the production, and they were as shocked as I was that the movie was great.
 
 [00:27:38] Norm:  
 It nailed the landing, and it made the relationship. If you rewatch the first two films, made it stronger.

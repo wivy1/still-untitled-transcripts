@@ -107,7 +107,7 @@ And those can be crippling when you are doing your own thing. When you are on th
 Yeah,
 
 [00:02:50] Adam:  
-right. And you and I were both there, and we both had a very, I think, calm reaction to it because we've been there so many times. Like, okay, time to put the last clear coat on. Ah, we screwed it up totally. Like we've been there so many times that it's like, eh, here is what you do: do this, and then you can hide the crimes with some oil paint. And he got totally into this.
+Right. And you and I were both there, and we both had a very, I think, calm reaction to it because we've been there so many times. Like, okay, time to put the last clear coat on. Ah, we screwed it up totally. Like we've been there so many times that it's like, eh, here is what you do: do this, and then you can hide the crimes with some oil paint. And he got totally into this.
 
 [00:03:10] Kayte:  
 He did.
@@ -284,7 +284,7 @@ Yeah, that's real.
 but man, I know what I'm doing as soon as I leave here. And B like they feel like you know how you get a new pair of gloves and like your fingers have to work for a while
 
 [00:08:15] Kayte:  
-right
+Right
 
 [00:08:15] Will:  
 there's none of that no they're really nice
@@ -302,7 +302,7 @@ it's me it's all me because I've been in the first week in production on Mythbus
 heck yeah
 
 [00:08:29] Adam:  
-wow
+Wow
 
 [00:08:31] Will:  
 you still have all the kids
@@ -317,7 +317,7 @@ so well done
 it's really great it's going really really great
 
 [00:08:38] Will:  
-it's really cool
+It's really cool
 
 [00:08:39] Adam:  
 You know, every new show is its own entity just like every film you work on has its own culture and everything this one feels like we're up and running at full bore right away which is super cool
@@ -326,7 +326,7 @@ You know, every new show is its own entity just like every film you work on has 
 and well you have a lot of the same team from before
 
 [00:08:57] Adam:  
-Mm-hmm. we got the band back together
+Mm-hmm. We got the band back together
 
 [00:08:58] Will:  
 I bumped into someone walking around Maker Faire and I was like oh hey I wonder what you guys are doing.
@@ -335,7 +335,7 @@ I bumped into someone walking around Maker Faire and I was like oh hey I wonder 
 So it feels like you're just slipping right back into your old routine
 
 [00:09:07] Adam:  
-no not the old routine there's a lot about that that's familiar but it's a totally different show so we're trying to find out to let this show reveal itself to us. You look at it on the granular level of each build of each piece to camera of each story beat of the desires of each kid of what they're interested in of each of the new MythBusters. It's this whole alchemy, and we're all sort of on the same page and the production team about like getting together at the end of each day and being like, " That worked. That one, we we need to figure out better ways to think about that one." And you know,
+No not the old routine there's a lot about that that's familiar but it's a totally different show so we're trying to find out to let this show reveal itself to us. You look at it on the granular level of each build of each piece to camera of each story beat of the desires of each kid of what they're interested in of each of the new MythBusters. It's this whole alchemy, and we're all sort of on the same page and the production team about like getting together at the end of each day and being like, " That worked. That one, we we need to figure out better ways to think about that one." And you know,
 
 [00:09:46] Will:  
 do you sit down with the kids for that stuff too?
@@ -380,7 +380,7 @@ Cool.
 Super excited.
 
 [00:11:46] Kayte:  
-And if I remember correctly, you're taking a very traditional way to get there. right?
+And if I remember correctly, you're taking a very traditional way to get there. Right?
 
 [00:11:50] Adam:  
 I'm flying to Los Angeles, and we're getting on a train.
@@ -533,13 +533,13 @@ the morning, right back
 three or four hours. Yeah. You get up early in the morning. You get breakfast, and they serve cocktails on the train. Like they have the open air viewing car, so you can like yeah you can see the whole thing
 
 [00:16:23] Adam:  
-yeah.
+Yeah.
 
 [00:16:23] Will:  
 And like I as I was riding, I was like, oh man, like not only am I seeing stuff that hasn't changed in 100 years, but also I'm seeing stuff that you're never going to be able to see from the road. Right. And I somehow was in a vehicle that was moving for four hours without seeing McDonald's, which is also has its own special appeal. Like it felt like you were someplace that you don't normally get to see,
 
 [00:16:45] Kayte:  
-right?
+Right?
 
 [00:16:45] Will:  
 Which is the thing that was special, I think.
@@ -779,7 +779,7 @@ I've not. I've kind of been afraid to watch it. I'll be honest. I downloaded tha
 I noticed something this time watching Raiders that I had not seen before,
 
 [00:21:24] Will:  
-really,
+Really,
 
 [00:21:24] Adam:  
 which was when they get to the well of souls and they really start uncovering it, and the lightning's happening, and it's very dramatic up there on that little hilly top. They cut several times to Harrison Ford in the throes of zeal. That's the best way to describe it, like this. Just the close up on his face where he's like, " Ah, I'm getting the thing I always wanted," and it's a. I want to watch it again because Spielberg cuts to this shot for many of the characters. Belloq gets that look just before he dies, and so do the other two Nazis Toht, and the other guy whose name never gets told. But it happens to Ford. Too, so you get to see his
@@ -818,7 +818,7 @@ Right.
 and in the Marion shot of the snake, it's there's like all this reflection that you can see, and you just once you see it with the DLP projector, like once you realize you can slide your eyes across and see that rainbow RGB rainbow,
 
 [00:23:36] Will:  
-yeah,
+Yeah,
 
 [00:23:36] Adam:  
 and you can never not see it again. Yeah. I don't. I have.
@@ -878,7 +878,7 @@ Yeah, that that every time I watch that movie, I see the last time I watched, I 
 Yeah,
 
 [00:25:51] Will:  
-yeah, like it's there's something new every time. It's a spectacular film.
+Yeah, like it's there's something new every time. It's a spectacular film.
 
 [00:25:54] Adam:  
 The one that I always notice is my favorite might be one of my favorite double takes in film, and it's when the Nazi has the gun drawn on Indy in the Ravenwood bar, and you hear a gunshot, but it's Marion shooting the guy.
@@ -893,7 +893,7 @@ and Harrison Ford goes like this. He literally jumps and looks for the bullet ho
 Yeah,
 
 [00:26:31] Adam:  
-amazing.
+Amazing.
 
 [00:26:32] Will:  
 Yes, and then he gets it faster with more intensity from George Lucas on Empire. Um, yeah, yeah. Well, I mean, I feel like that's as good as place as any to wrap it up.
@@ -902,7 +902,7 @@ Yes, and then he gets it faster with more intensity from George Lucas on Empire.
 I did want to say one thing. I my wife and I are big fans of this romantic comedy called The Jane Austen Book Club. Weirdly, we've shown it to several different people over the years because we really enjoy it. It's a great script. It's an amazing cast of Amy Brenneman and Maria Bello and Kathy Baker. I mean, Jimmy Smits. It's a phenomenal cast. It's a really good script, and in it, one of the characters suggests to another, " Oh, you should read," because they're all reading Jane Austen. He suggests to a woman that brought him into the Jane Austen book club, " You should read Ursula Le Guin. I think you'd really like her." And it had been so long since I've read I think one or two Ursula Le Guin books when I was 18 or 19. So I picked up Left Hand of Darkness, and it has been rocking my world,
 
 [00:27:35] Will:  
-really
+Really
 
 [00:27:37] Adam:  
 blowing my mind. Huh? The idea is that humanity has at this point in the future spread out to you know dozens of not like something like 80 planets. It's been going for thousands of years, tens of thousands of years, and there's kind of a benevolent group of planets that sort of manage themselves. It's not a government. There are no rules. There's no enforcement. What's that?
@@ -1001,7 +1001,7 @@ Is this the thing? Am I able to see what you're working on from right here?
 No,
 
 [00:31:10] Adam:  
-no.
+No.
 
 [00:31:10] Will:  
 Okay, it's not that one.
@@ -1052,7 +1052,7 @@ Isn't it awesome?
 It's very good. I have never been happier than when for a person that I've been watching just a video on YouTube or on the internet of. Like when Zoe got that first drift, and she was like, the first time she felt it, and was like, " I was like, yeah,
 
 [00:32:02] Adam:  
-oh, oh,
+Oh, oh,
 
 [00:32:02] Will:  
 this feels, yes.
@@ -1109,7 +1109,7 @@ Yeah,
 great. Yeah, and I guess we'll be back next week with more. Kayte, where can people find you if they? Your Instagram or
 
 [00:33:06] Kayte:  
-yeah, Instagram is the thing I use the most. I post a lot of like progress shots of everything I'm working on. So it's just my name, which is spelled weird. So K A Y T E S A B I C E R.
+Yeah, Instagram is the thing I use the most. I post a lot of like progress shots of everything I'm working on. So it's just my name, which is spelled weird. So K A Y T E S A B I C E R.
 
 [00:33:16] Adam:  
 Sabicer. Sabicer.

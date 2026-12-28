@@ -17,7 +17,7 @@ and I'm Norm.
 Hey,
 
 [00:01:27] Will:  
-hey guys!
+Hey guys!
 
 [00:01:28] Adam:  
 Let's not talk politics today.
@@ -59,7 +59,7 @@ Yeah, so it's for the first season of the Foo Show.
 Yep.
 
 [00:01:52] Will:  
-Which is five episodes at least of us talking to people who make interesting things that are three dimensional and you know ethereal inside their creations. Which is appealing. it seems to be appealing from what people have told us. We think it's cool, but it seemed like the early reaction to the preview episode we released this year was well received. And there's a wide range of things that you can do to help us make this season. We're basically just doing a presale on the actual episodes, so they'll be out basically as soon as the Kickstarter closes and we collect money from people so that we can send them code so that the Kickstarter backers get access to the show first.
+Which is five episodes at least of us talking to people who make interesting things that are three dimensional and you know ethereal inside their creations. Which is appealing. It seems to be appealing from what people have told us. We think it's cool, but it seemed like the early reaction to the preview episode we released this year was well received. And there's a wide range of things that you can do to help us make this season. We're basically just doing a presale on the actual episodes, so they'll be out basically as soon as the Kickstarter closes and we collect money from people so that we can send them code so that the Kickstarter backers get access to the show first.
 
 [00:02:32] Norm:  
 And this experience in virtual reality and also outside of virtual reality.
@@ -137,7 +137,7 @@ We have some more to come, and it's not all video game stuff. There is some cool
 Great,
 
 [00:05:15] Adam:  
-that's fabulous. Cool, dude.
+That's fabulous. Cool, dude.
 
 [00:05:17] Norm:  
 By making your own thing, you are joining a bigger community.
@@ -425,7 +425,7 @@ Yeah. Okay.
 So like I was like
 
 [00:11:10] Norm:  
-that's how you stay centered.
+That's how you stay centered.
 
 [00:11:12] Adam:  
 Yeah.
@@ -515,7 +515,7 @@ Yeah.
 meeting someone who's not you,
 
 [00:12:55] Adam:  
-right?
+Right?
 
 [00:12:55] Will:  
 Like that. I'm sure that doesn't happen to you very much.
@@ -566,7 +566,7 @@ But it was all packaged in a suitcase.
 Yeah,
 
 [00:14:36] Norm:  
-yeah.
+Yeah.
 
 [00:14:36] Will:  
 It's your traveling. I'm a traveling salesman. What do you sell? Oh RoboCop.
@@ -578,7 +578,7 @@ Adam, you've heard of Joey's story of his costuming days when he was younger, hi
 No,
 
 [00:14:45] Will:  
-oh, you didn't know this.
+Oh, you didn't know this.
 
 [00:14:46] Norm:  
 Part of me wants to let him tell you, but I'm going to tell you anyway for the sake of people listening out there. When he was a teenager, he and his buddies, for as their part-time job, would go to birthday parties as the Power Rangers. Now all his buddies were guys, and so they all had to draw straws before every birthday to be who would be the Pink Ranger.
@@ -629,7 +629,7 @@ of the girls in her class and the kids in her class freaking
 Oh, oh, that's so. Oh my goodness,
 
 [00:15:49] Will:  
-you had people scared at No Face, right?
+You had people scared at No Face, right?
 
 [00:15:51] Adam:  
 I had them giving me coins back because it's bad luck to take gold from No Face. Yeah, that was the most intense part.
@@ -647,7 +647,7 @@ let’s Inception back up.
 Okay.
 
 [00:16:00] Adam:  
-we Inception back up. Norm gave me a segue, and I was slightly distracted. A. But I have an announcement, which is just went live this morning, announced by the White House. The announcement is a Nation of Makers. It is a nonprofit that we just released a press release today. A nonprofit that hopes to provide a structure by which makerspaces all over the country can communicate with each other and share ideas, material, playbooks, inspiration, and energy.
+We Inception back up. Norm gave me a segue, and I was slightly distracted. A. But I have an announcement, which is just went live this morning, announced by the White House. The announcement is a Nation of Makers. It is a nonprofit that we just released a press release today. A nonprofit that hopes to provide a structure by which makerspaces all over the country can communicate with each other and share ideas, material, playbooks, inspiration, and energy.
 
 [00:16:33] Will:  
 Oh man, that is so cool!
@@ -764,7 +764,7 @@ that's incredible. He like tipped a switch in my brain and I didn't even know it
 Yeah, on the Generator Arctic trip, yeah, Tom Scott and I believe Vivienne Gucwa, photographer from New York and YouTuber, yeah, they were there. I don't know about the other presenters. Can you tell us about some of their presentations or some?
 
 [00:23:16] Adam:  
-We had a wonderful. We had this wonderful autistic comedian who was really brilliant. He was. Hilarious! We had an appearance from the Lucky Iron Fish Company, a local entrepreneur who built a lucky iron fish. He sells for dirt cheap, and you throw it in your pot and you boil your stew, and it gives you all your [speaker unclear: Norm / Adam] daily dose of [speaker unclear: Norm / Adam] iron.
+We had a wonderful. We had this wonderful autistic comedian who was really brilliant. He was hilarious! We had an appearance from the Lucky Iron Fish Company, a local entrepreneur who built a lucky iron fish. He sells for dirt cheap, and you throw it in your pot and you boil your stew, and it gives you all your [speaker unclear: Norm / Adam] daily dose of [speaker unclear: Norm / Adam] iron.
 
 [00:23:37] Norm:  
 Amazing, amazing story!
@@ -776,7 +776,7 @@ He's yes
 about changing the world with a simple idea,
 
 [00:23:42] Adam:  
-right?
+Right?
 
 [00:23:42] Norm:  
 And yeah, I think I forget their name.
@@ -803,10 +803,10 @@ So you literally put a piece of metal in the [speaker unclear: Adam / Will] food
 So we don't have much of a problem with anemia. A lot of the reason is because we many people cook in cast iron pots, and you get iron in your food just from that. So this entrepreneur came up with this cast iron fish this big, and really,
 
 [00:24:16] Norm:  
-it's a cultural thing,
+It's a cultural thing,
 
 [00:24:17] Adam:  
-right?
+Right?
 
 [00:24:18] Will:  
 Oh, yeah.
@@ -824,13 +824,13 @@ Like in the space they put it in, bang, it's gone. They've got several other pro
 I mean, it's that's right up there with the here's here's a dime mosquito nets that cost a dime,
 
 [00:24:45] Adam:  
-right,
+Right,
 
 [00:24:45] Will:  
-right,
+Right,
 
 [00:24:45] Adam:  
-right.
+Right.
 
 [00:24:45] Will:  
 Like in terms of something that costs so little and takes so little effort to change people's lives in a really positive way.
@@ -953,7 +953,7 @@ The buildup is really good, and you
 And that you can follow them, I assume,
 
 [00:28:38] Adam:  
-yeah, and it's not like jump cuts. Everything is really, really, really clear
+Yeah, and it's not like jump cuts. Everything is really, really, really clear
 
 [00:28:44] Will:  
 Hmm.
@@ -1001,7 +1001,7 @@ I left it in the seat pocket for the next person.
 I read
 
 [00:30:05] Adam:  
-awesome.
+Awesome.
 
 [00:30:05] Will:  
 I guess pattern recognition, maybe the first of the new
@@ -1043,7 +1043,7 @@ So it’s more like guaranteed speeds.
 I have spent a lot of time in hotels in the last year, and I have spent a lot of time working in hotels with last year, which when I am transferring gigabyte files
 
 [00:31:11] Adam:  
-yeah
+Yeah
 
 [00:31:11] Will:  
 back and forth with people in other places. I need fast internet. The things I've learned are to avoid Hilton properties at all costs.
@@ -1121,7 +1121,7 @@ Okay, so hell with Hilton.
 Hyatts are okay. It seems like
 
 [00:32:43] Norm:  
-yeah,
+Yeah,
 
 [00:32:43] Will:  
 I don't know. Best Westerns nice. Only in Europe and Canada. You know about that, right?
@@ -1154,7 +1154,7 @@ They almost always let you bring dogs.
 [unclear: Adam: “Yeah, absolutely. It’s one of the reasons I’ve stayed at several” / Adam: “Yeah, absolutely” - Will: “It’s one” - Adam: “of the reasons I’ve stayed at several”].
 
 [00:33:12] Will:  
-The one in Whistler has the best wine cellar I have. Ever seen in my life in the restaurant. So you know.
+The one in Whistler has the best wine cellar I have ever seen in my life in the restaurant. So you know.
 
 [00:33:19] Norm:  
 Oh, I'm staying at Hilton this weekend.
@@ -1163,13 +1163,13 @@ Oh, I'm staying at Hilton this weekend.
 You are,
 
 [00:33:21] Norm:  
-yeah.
+Yeah.
 
 [00:33:21] Adam:  
 Oh, you're going down to
 
 [00:33:23] Norm:  
-yeah. There's DesignerCon this weekend.
+Yeah. There's DesignerCon this weekend.
 
 [00:33:25] Will:  
 Good luck.
@@ -1223,7 +1223,7 @@ I think they look like the granny. It’s a for granny.
 Stop it! Stop it right now! [speaker unclear: Will / Adam] Stop it! They they're probably some sort of protection, protective padding. But I don't know where on your body they would strap to. So
 
 [00:34:37] Norm:  
-it's not when you're horseback riding. It's what gives you the pop up of your legs, your pants.
+It's not when you're horseback riding. It's what gives you the pop up of your legs, your pants.
 
 [00:34:40] Adam:  
 So Norm will take some pictures. We'll also put up a little post about these and find out what they are.
@@ -1352,7 +1352,7 @@ Of course.
 Yeah.
 
 [00:36:34] Will:  
-Yeah. we, I can totally do that. We have your.
+Yeah. We, I can totally do that. We have your.
 
 [00:36:35] Norm:  
 Oh yeah. We have our. Oh, I want one too.
