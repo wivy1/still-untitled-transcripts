@@ -563,7 +563,7 @@ Magic Wheelchair is a organization whose goal is to help kids who are in wheelch
 Oh my God, that's so good!
 
 [00:14:49] Adam:  
-And it's not to. This isn't the goal. Isn't to build stuff on people's wheelchairs. It's to actively collaborate with them to find the thing that they want to dress up as and help find a shop to help them and tested. Being part of oh
+And it's not to, this isn't, the goal isn't to build stuff on people's wheelchairs. It's to actively collaborate with them to find the thing that they want to dress up as and help find a shop to help them and tested. Being part of oh
 
 [00:15:02] Will:  
 That's so good
