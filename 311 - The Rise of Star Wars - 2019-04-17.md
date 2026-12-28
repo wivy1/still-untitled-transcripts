@@ -551,7 +551,7 @@ That behind the scenes, making up, getting people excited. This
 one was just for the fans.
 
 [00:10:49] Norm:  
-This is the first time, and people weren't even sure they're going to show any. Footage. I think people suspected that we were going to get a name.
+This is the first time, and people weren't even sure they're going to show any footage. I think people suspected that we were going to get a name.
 
 [00:10:56] Will:  
 This movie is coming out this Christmas, right?

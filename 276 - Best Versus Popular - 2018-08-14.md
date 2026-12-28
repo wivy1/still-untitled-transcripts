@@ -983,10 +983,10 @@ Well, it's like we've talked about this before, but in Batman Returns, Tim Burto
 Right?
 
 [00:25:34] Will:  
-And the Dutch angles are because they had to clip out the parts of the set that aren't that don't like yeah. Meanwhile, what blew
+And the Dutch angles are because they had to clip out the parts of the set that aren't that don't like yeah.
 
 [00:25:47] Adam:  
-me away about and I think I mentioned this when we were talking about it when it happened at the time, but the season one of Jessica Jones, what blew me away was that they would be like, oh, I'm on the corner of 18th and 6th Avenue, and I, being a New Yorker, knew that they were actually on the corner of 18th and 6th. Every location they mention that they're in that show seems to be the actual location.
+Meanwhile, what blew me away about and I think I mentioned this when we were talking about it when it happened at the time, but the season one of Jessica Jones, what blew me away was that they would be like, oh, I'm on the corner of 18th and 6th Avenue, and I, being a New Yorker, knew that they were actually on the corner of 18th and 6th. Every location they mention that they're in that show seems to be the actual location.
 
 [00:26:08] Will:  
 Do you think they shut it all down? You think they just cheated, like went out with small handhelds?
@@ -1393,8 +1393,11 @@ I would hope.
 [00:32:24] Adam:  
 Did Finding Dory beat it?
 
-[00:32:25] Will:  
-I don't think Finding Dory must have beat it. No, Finding Dory. Finding Dory. I love Finding Dory. I enjoyed it a lot.
+[00:32:25] Norm:  
+I don't think Finding Dory must have beat it.
+
+[00:32:27] Will:  
+No, Finding Dory. Finding Dory. I love Finding Dory. I enjoyed it a lot.
 
 [00:32:31] Adam:  
 Did you guys like listening to us not know a fact that you know?

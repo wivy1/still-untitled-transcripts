@@ -560,10 +560,7 @@ glasses.
 Oh yeah.
 
 [00:10:38] Will:  
-I have watched so much Archer at this point that I can't tell if Cobra is good,
-
-[00:10:46] Will:  
-right?
+I have watched so much Archer at this point that I can't tell if Cobra is good, right?
 
 [00:10:46] Adam:  
 I can't remember.
@@ -1193,7 +1190,7 @@ We, at some point, we should do an episode about pieces of art that exist becaus
 Yeah.
 
 [00:25:28] Will:  
-People, the question, the most common question that I get is, " What are the limitations of the thing that I'm doing for them?" Because they get excited about that. It gives them a different set of constraints than they're accustomed to, and it forces them to approach things in different ways. Which is something that I had always understood, like conceptually,
+People, the question, the most common question that I get is, " What are the limitations of the thing that I'm doing for them?" Because they get excited about that. It gives them a different set of constraints than they're accustomed to, and it forces them to approach things in different ways, which is something that I had always understood, like conceptually,
 
 [00:25:47] Adam:  
 Yeah,

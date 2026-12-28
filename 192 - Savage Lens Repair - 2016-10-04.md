@@ -350,7 +350,7 @@ Oh. So one of the things you said is about watching yourself on camera. People a
 You see everything, every mistake that you make.
 
 [00:10:03] Adam:  
-But you do get better. At being able to witness what you do on camera, and you get to see your proclivities, and you get to adjust them. And at a certain point, I promise you, if you are interested in a career in communication, there is a point at which you actually separate from that character, and you understand. You guys have both gone through it. You see, oh, right, this is the norm that's on camera. This is the will that's on camera. And I've gotten so much out of understanding things like " don't touch your face" on camera. It looks like you have scabies.
+But you do get better at being able to witness what you do on camera, and you get to see your proclivities, and you get to adjust them. And at a certain point, I promise you, if you are interested in a career in communication, there is a point at which you actually separate from that character, and you understand. You guys have both gone through it. You see, oh, right, this is the norm that's on camera. This is the will that's on camera. And I've gotten so much out of understanding things like " don't touch your face" on camera. It looks like you have scabies.
 
 [00:10:34] Will:  
 Always, oh, you told us that. You told us that maybe the second week we were over here,
@@ -509,7 +509,7 @@ So what I did was I grabbed you know the filter only gives you about half a cent
 [speaker unclear: Will / Norm] Yeah,
 
 [00:13:57] Adam:  
-and so I grabbed a chain clamp. Which is an adjustable clamp for oil filters.
+and so I grabbed a chain clamp, which is an adjustable clamp for oil filters.
 
 [00:14:02] Will:  
 It’s like, it’s also what you use for like opening jar lids that are tight. Yeah,

@@ -20,10 +20,7 @@ Gentlemen, it is a lovely morning. There is a new Star Wars trailer this morning
 In the past.
 
 [00:00:56] Adam:  
-Yes, it's old news to all of you, but to us,
-
-[00:00:59] Adam:  
-it just happened this morning. That the Force Awakens Japanese international trailer came out this morning with all sorts of extra new footage.
+Yes, it's old news to all of you, but to us, it just happened this morning, that the Force Awakens Japanese international trailer came out this morning with all sorts of extra new footage.
 
 [00:01:07] Adam:  
 But it's such a

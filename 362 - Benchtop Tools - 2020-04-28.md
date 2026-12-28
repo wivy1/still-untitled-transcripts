@@ -482,7 +482,7 @@ What's that?
 Do they change each season?
 
 [00:23:37] Adam:  
-They do change somewhat. I think there's some. Shots that carry over, but there's some different iconography, and I feel like, and I haven't fully down and unpacked it. I feel like who the player piano represents is actually changing season to season.
+They do change somewhat. I think there's some shots that carry over, but there's some different iconography, and I feel like, and I haven't fully down and unpacked it. I feel like who the player piano represents is actually changing season to season.
 
 [00:23:51] Will:  
 Oh, interesting. I assume there's perspective characters on each episode, and then you get different perspectives. I assume on the season as we as because it seems like something big is about to happen. I don't know. End of the season, whatever. Who knows?

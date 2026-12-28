@@ -629,7 +629,7 @@ And then someone writing the novelization had to write. Okay, I guess that was m
 Right, exactly.
 
 [00:16:43] John Scalzi:  
-I have a t. I have a t-shirt that I made specific, which says, " I am here to usurp your narrative." And the reason that I have that t-shirt is it is a tribute to the minor characters that once you start writing them, they. Take over and have a life of their own, because when I'm writing my books, I will find characters that I just need somebody there.
+I have a t. I have a t-shirt that I made specific, which says, " I am here to usurp your narrative." And the reason that I have that t-shirt is it is a tribute to the minor characters that once you start writing them, they take over and have a life of their own, because when I'm writing my books, I will find characters that I just need somebody there.
 
 [00:17:06] Adam:  
 Right.

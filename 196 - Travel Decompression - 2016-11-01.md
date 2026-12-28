@@ -236,7 +236,7 @@ like element, but architecturally it was just gorgeous.
 There's tons of Art Nouveau architecture. People were like, " Those melting windows," and I'm like, " I know what you mean." The hotel we were in, the Four Seasons, is just right by the Danube, right by the oldest bridge in Budapest, the Chain Bridge. Gorgeous. There's several pictures you've seen in my Twitter feed this week were from my hotel window, looking right out over, and the Four Seasons itself, absolutely stunning building.
 
 [00:09:00] Joey Fameli:  
-So I was there three days before you, and I was at an Airbnb over. In the like the downtown area.
+So I was there three days before you, and I was at an Airbnb over in the like the downtown area.
 
 [00:09:06] Adam:  
 Were you in Buda side or Pest side?
@@ -437,7 +437,7 @@ Yeah, I got nothing. No, I had these big two months ago. I had these big ideas f
 Yeah, I might have one you could borrow, Joey.
 
 [00:15:26] Norm:  
-Yeah, there you go. Yeah, I mean, there's so much travel going on. I mean, there's. I know you're doing a little bit more traveling this week, Adam. Which is why we're recording today.
+Yeah, there you go. Yeah, I mean, there's so much travel going on. I mean, there's. I know you're doing a little bit more traveling this week, Adam, which is why we're recording today.
 
 [00:15:35] Adam:  
 I am. I'm leaving tomorrow for another five days for three different projects. Yeah, I'm going to the East Coast. I'm shooting some stuff for a client. I am getting an award.

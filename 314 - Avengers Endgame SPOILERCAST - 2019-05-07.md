@@ -1637,7 +1637,7 @@ it doesn't matter what you do as long as the stones are in place. If the stones 
 I love that they say Back to the Future rules are bullshit, and then they completely do the Back to the Future thing and put all the people in their pasts where they have to like avoid interacting with their past selves. It's absolutely lovely.
 
 [00:38:53] Adam:  
-I thought it was hilarious. Again, this is part of what we were talking about - the walk down memory lane of all the Marvel films. I thought it was hilarious to go spend so much time with. Cap in what I think is my least favorite of Captain America's uniforms, the Avengers uniform,
+I thought it was hilarious. Again, this is part of what we were talking about - the walk down memory lane of all the Marvel films. I thought it was hilarious to go spend so much time with Cap in what I think is my least favorite of Captain America's uniforms, the Avengers uniform,
 
 [00:39:06] Norm:  
 Yeah,

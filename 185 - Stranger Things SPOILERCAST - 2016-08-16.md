@@ -608,7 +608,7 @@ Yeah.
 And I was, and we watched it for another 10 minutes, and I was like, " It's because it looks to me like plot-wise they decided we got to get everyone on the same side by the end of this episode, so whatever it takes."
 
 [00:15:28] Norm:  
-Exactly. Which is supposed to be a real moment of gratification when everyone stops downing each other, but then it is. Difficult to get everyone that it's early. Yeah, halfway through.
+Exactly. Which is supposed to be a real moment of gratification when everyone stops downing each other, but then it is difficult to get everyone that it's early. Yeah, halfway through.
 
 [00:15:37] Adam:  
 And your thing about if everyone would just be honest with each other, I, there is a whole. My wife laughs at me because there's this whole subsection of sitcom plot, which is based on the oh, I'm not going to tell you about my new nails if you don't tell me about your new shoes.

@@ -227,7 +227,7 @@ Yeah. And I went back, and I'm like, hey, I went to high school here 25 years ag
 So did a lot of other kids.
 
 [00:06:05] Adam:  
-Yeah. Wow. But also imagine. That if he was still there in 2006, and he was teaching me in 1985, it
+Yeah. Wow. But also imagine that if he was still there in 2006, and he was teaching me in 1985, it
 
 [00:06:13] Will:  
 Was a completely different science back then.

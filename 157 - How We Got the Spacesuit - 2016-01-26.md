@@ -143,7 +143,7 @@ Oh okay
 specifically restaurant customers not like Airplane passengers.
 
 [00:04:08] Adam:  
-Well, so I'm a big fan of the Tumblr of passengershaming. Com of the flight attendants looking at people's nasty, uncut toenails sitting on the seat in front of them, and oh, it gets so much worse. Than that.
+Well, so I'm a big fan of the Tumblr of passengershaming. Com of the flight attendants looking at people's nasty, uncut toenails sitting on the seat in front of them, and oh, it gets so much worse than that.
 
 [00:04:20] Will:  
 I had a guy who had to go change a poopy diaper on the seat one time, and the flight attendant came over was like, " Look, this isn't sanitary. There's changing tables in the bathroom. Do it in there."

@@ -137,7 +137,7 @@ Right. It's like you're figuring out a way to communicate to your own eye the st
 Yeah, 100%. And it's funny how much that translates across so many different design processes. It's like it applies for a sculpture. It applies for a logo. Anything you're making, like it's like when you design something in black and white before you do it in color because you want to see that the form reads as what it's supposed to read as. Yeah, I learned a ton, and also, I mean, I'm sure you can both relate to this, but like learning a new process and a new material on camera while trying to tell a cohesive story was like ah.
 
 [00:12:04] Norm:  
-I was gonna say yeah, as someone who's gone through footage of. Both of you who filmed yourselves
+I was gonna say yeah, as someone who's gone through footage of both of you who filmed yourselves
 
 [00:12:11] Adam:  
 Yeah.

@@ -245,7 +245,7 @@ Oh is there a signal signal
 we should really get a light starts flashing when it's time for Norm to segue
 
 [00:05:57] Norm:  
-It's the the sentiment that the Earth is flat. Which apparently people still believe.
+It's the the sentiment that the Earth is flat, which apparently people still believe.
 
 [00:06:03] Will:  
 Wait, what?
@@ -632,7 +632,7 @@ Yeah.
 And Chris was a little bit pissed off, but he heard this and he realized, no, this is the deepest scientific way of approaching the thing. He does carry a tremendous amount of authority with what he says, and that shouldn't sway you.
 
 [00:16:43] Will:  
-If you want to see a perfect example of this, play a game like Werewolf or The Resistance or Secret Hitler or one of the they're basically party games about figuring out the state of a room based on imperfect knowledge. And I think it's a so I played one of these games a few weeks ago. I made an assumption based on the fact that two people seemed to be working together, which indicated that they had knowledge the rest of the room wouldn't. Which then made me think, oh, they're the bad guys, and I wasn't able to let go of it.
+If you want to see a perfect example of this, play a game like Werewolf or The Resistance or Secret Hitler or one of the they're basically party games about figuring out the state of a room based on imperfect knowledge. And I think it's a so I played one of these games a few weeks ago. I made an assumption based on the fact that two people seemed to be working together, which indicated that they had knowledge the rest of the room wouldn't, which then made me think, oh, they're the bad guys, and I wasn't able to let go of it.
 
 [00:17:10] Adam:  
 Yeah,

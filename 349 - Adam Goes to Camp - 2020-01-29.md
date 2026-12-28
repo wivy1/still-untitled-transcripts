@@ -191,7 +191,7 @@ Physical space.
 Yeah. So basically, it's like you can see people moving towards you. You, as that happens, you open the circle, and you let them come in.
 
 [00:04:59] Will:  
-And it's a wonderful practice that benefits in. Daily walks of life, all the time.
+And it's a wonderful practice that benefits in daily walks of life, all the time.
 
 [00:05:05] Adam:  
 Truly,

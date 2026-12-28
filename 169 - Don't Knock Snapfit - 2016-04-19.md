@@ -815,7 +815,7 @@ that go like this.
 That's just the back doors, though, right?
 
 [00:15:44] Norm:  
-It's just the passenger doors, the not the front doors, but it also has Tesla's autopilot. Which is a feature they started putting in their cars last year. It's an optional feature.
+It's just the passenger doors, the not the front doors, but it also has Tesla's autopilot, which is a feature they started putting in their cars last year. It's an optional feature.
 
 [00:15:58] Will:  
 Yeah. Well, no, there's some sensors. Okay. and stuff.

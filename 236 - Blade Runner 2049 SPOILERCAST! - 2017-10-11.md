@@ -641,10 +641,10 @@ Oh, that sucks.
 That was, it really sucked, and it was it's unforgivable. It's
 
 [00:18:41] Norm:  
-giant, and then we don't have it in San Francisco, so it was the first time I experienced this. These are wall size, bright. LED IMAX logos that I suppose are supposed to be turned on during the credits, which some would argue that's unconscionable too. But I could
+giant, and then we don't have it in San Francisco, so it was the first time I experienced this. These are wall size, bright. LED IMAX logos that I suppose are supposed to be turned on during the credits, which some would argue that's unconscionable too.
 
 [00:18:56] Adam:  
-deal with that. I could deal with that on the credits,
+But I could deal with that. I could deal with that on the credits,
 
 [00:18:59] Norm:  
 but to do it to tell you the movie is going to be over, where the emotional climax is going to be, with that,

@@ -218,7 +218,7 @@ Something with a misspelled name. A ripoff product.
 I like Adam's call on the fake iPhone is is really good. I would say if you see something that, like you've been to BangGood, you've looked at you've browsed the rolls of so BangGood is like Amazon, but they go and source products from the from those electronic markets. Okay. So I mean, they're obviously looking for things that they can actually sell rather than the weird stuff. But yeah, just kind of used it. You know where I stand on weird things. From China,
 
 [00:03:54] Norm:  
-I wish I was going. To Japan.
+I wish I was going to Japan.
 
 [00:03:55] Will:  
 Panda would be really cool
@@ -350,7 +350,7 @@ Yeah,
 or because they like director, or they want they're in the mood for comedy, and when they get mixed, emotions are hard.
 
 [00:06:30] Adam:  
-I you know and it leads me to want more than just a Rotten Tomatoes rating. Which I find to be a very reliable rating for movies I will like, except in cases where movies are like this, I think that they it goes way off the rail.
+I you know and it leads me to want more than just a Rotten Tomatoes rating, which I find to be a very reliable rating for movies I will like, except in cases where movies are like this, I think that they it goes way off the rail.
 
 [00:06:45] Will:  
 I mean, that's one of those things. It's like Yelp. In some cities, Yelp is a measure of how the volume of food you're going to get.

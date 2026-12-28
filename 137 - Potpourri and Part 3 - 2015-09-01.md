@@ -113,7 +113,7 @@ Yes,
 So it's a weird weird business.
 
 [00:04:45] Adam:  
-It is, and actually. A wonderful, wonderful book. Which neither of you have read, The Goldfinch,
+It is, and actually a wonderful, wonderful book, which neither of you have read, The Goldfinch,
 
 [00:04:45] Norm:  
 No.
@@ -224,7 +224,7 @@ They're terrifying
 and much more like a wakeboard or a snowboard, where you're kind of gently carving because the wheel's a little bit underinflated, maybe, and you kind of rock from side to side.
 
 [00:07:37] Adam:  
-It also means that this giant wheel also means that it. Takes obstacles beautifully. Like I've ridden over stones and pieces of wood and short curbs like an inch. And it you just don't even feel. it.
+It also means that this giant wheel also means that it takes obstacles beautifully. Like I've ridden over stones and pieces of wood and short curbs like an inch. And it you just don't even feel. it.
 
 [00:07:48] Will:  
 I assume those handicap ramps with like the texturing stuff, the [unclear: bum bum bum bum bum/bum bum bum bum/bump bump bump bump], that if you hit on a skateboard would be unpleasant. But okay with this,

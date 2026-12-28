@@ -203,7 +203,7 @@ It’s based in some, there are some stretches of what is possible and what woul
 And it's the most interesting singularity I've ever I've read. So I'm not gonna. Yeah,
 
 [00:07:05] Adam:  
-Yeah. I'm just gonna say that there's this point at which a central theme of the book becomes clear. That both Will and I, in our respective places, were reading it, just spontaneously burst into tears.
+Yeah. I'm just gonna say that there's this point at which a central theme of the book becomes clear, that both Will and I, in our respective places, were reading it, just spontaneously burst into tears.
 
 [00:07:15] Will:  
 It's not a good idea to burst into tears on an airplane out of nowhere. People act real weird. Flight attendants come over. You all right, sir? It's not what you're looking for.

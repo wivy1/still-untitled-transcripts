@@ -1415,7 +1415,7 @@ And I remember very specifically, I was probably like six years old, and we had 
 Oh, we so those things were good for usually one year because they get crunchy after that.
 
 [00:40:23] Adam:  
-Totally, or you turn them over, and then the next year it's a. Spider Paradise.
+Totally, or you turn them over, and then the next year it's a spider paradise.
 
 [00:40:28] Will:  
 We used them as sleds in the winter time. You usually had like four, maybe five good rides.

@@ -824,7 +824,7 @@ Yeah, and I. I used that stuff endlessly in the '90s for theater props and film 
 Yeah.
 
 [00:26:10] Adam:  
-It's lighter than air. It's affected by static. You end up covered in it. Everything in your life ends up covered in it, and I don't love it unless you have tons of. Dust mitigation, and the Dow foam was much better on that front. So I bought a bunch. It was one inch thick. I had to laminate a ton, and the build worked out great. But I was sad that the material that I had counted on for so long was no longer.
+It's lighter than air. It's affected by static. You end up covered in it. Everything in your life ends up covered in it, and I don't love it unless you have tons of dust mitigation, and the Dow foam was much better on that front. So I bought a bunch. It was one inch thick. I had to laminate a ton, and the build worked out great. But I was sad that the material that I had counted on for so long was no longer.
 
 [00:26:38] Will:  
 Wow.

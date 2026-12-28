@@ -344,7 +344,7 @@ Does he never say? He never says a word.
 He says one word. It was just a wasted.
 
 [00:09:56] Adam:  
-Oh, Okay, so we live. We leave that out. I'm going to do one spoiler. Tiny spoiler. Tiny spoiler. So the movie makes extensive use of mirrors and split images as a visual iconography to play with within the film, and to some great effect, and to some kind of like yeah, I get it effect. But perhaps its best moment, and it's so weird, I'm not even sure that the producers saw what Sam Mendes was doing. When Bond hooks up with Monica Bellucci, the scene in which they hook up is in a very elaborate room and they are macking. They're making out against a large door that is a mirror. And as they're doing their thing face to face, she's moving her hands, he's moving his hands together. Now, this is actually an improv game called the Mirror Game. Which is in and of itself fascinating.
+Oh, Okay, so we live. We leave that out. I'm going to do one spoiler. Tiny spoiler. Tiny spoiler. So the movie makes extensive use of mirrors and split images as a visual iconography to play with within the film, and to some great effect, and to some kind of like yeah, I get it effect. But perhaps its best moment, and it's so weird, I'm not even sure that the producers saw what Sam Mendes was doing. When Bond hooks up with Monica Bellucci, the scene in which they hook up is in a very elaborate room and they are macking. They're making out against a large door that is a mirror. And as they're doing their thing face to face, she's moving her hands, he's moving his hands together. Now, this is actually an improv game called the Mirror Game, which is in and of itself fascinating.
 
 [00:11:03] Unknown speaker:  
 Yeah.
@@ -542,7 +542,7 @@ Well, and. Frankly, you know the central message of the movie, which has to do w
 Yeah, it's the capsule episode.
 
 [00:15:28] Adam:  
-Now, I did watch a movie that blew me away. In fact, loved it so much. We watched about the first half again last a day later.
+Now, I did watch a movie that blew me away. In fact, loved it so much, we watched about the first half again last a day later.
 
 [00:15:36] Adam:  
 The obvious child with Jenny Slate. It is a small movie about a young woman, a young comedian played by Jenny Slate.

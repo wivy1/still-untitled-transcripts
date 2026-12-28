@@ -101,7 +101,7 @@ And I would almost say that watching it on Disney Plus, the film version is is n
 Oh, of course.
 
 [00:05:45] Norm:  
-Experience of listening to the car or the shower, and so it is fundamentally a. Different,
+Experience of listening to the car or the shower, and so it is fundamentally a different,
 
 [00:05:51] Adam:  
 Absolutely.

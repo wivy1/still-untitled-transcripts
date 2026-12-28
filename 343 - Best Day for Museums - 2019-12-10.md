@@ -338,7 +338,7 @@ Yeah,
 Okay.
 
 [00:07:03] Adam:  
-And it is, yeah, it's a retelling of how the film got made. Often talking to the producers, talking to people that worked on the film. Here is who you are never talking to. Any of the people who are in the film,
+And it is, yeah, it's a retelling of how the film got made. Often talking to the producers, talking to people that worked on the film. Here is who you are never talking to: any of the people who are in the film,
 
 [00:07:14] Norm:  
 really?

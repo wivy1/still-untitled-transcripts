@@ -257,7 +257,7 @@ Yeah, we lick.
 You lick the rocks, right?
 
 [00:19:03] Sarah:  
-And the bones. Yeah, yeah, we lick everything. Why do you? That's another conversation for another. Podcast clearly,
+And the bones. Yeah, yeah, we lick everything. Why do you? That's another conversation for another podcast clearly,
 
 [00:19:09] Will:  
 Okay.

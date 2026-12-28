@@ -53,10 +53,10 @@ San Francisco. It's in the 40s, and everyone's losing their minds.
 Look, I saw a little tiny bit of frost in my backyard this morning. Well,
 
 [00:01:04] Adam:  
-You're down there, so yeah,
+You're down there, so yeah, it's colder even.
 
 [00:01:06] Will:  
-it's colder even. I saw one of my friends in Chicago posted a picture of like 6 inches or 12 inches of snow on top of her car this morning.
+I saw one of my friends in Chicago posted a picture of like 6 inches or 12 inches of snow on top of her car this morning.
 
 [00:01:06] Unknown speaker (Will or Adam):  
 Yeah.

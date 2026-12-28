@@ -830,10 +830,10 @@ Did it talk about how it changed public opinion?
 Yes, well, 100%.
 
 [00:28:15] Adam:  
-That also dovetails really with the " They Shall Not Grow Old" coming out
+That also dovetails really with the " They Shall Not Grow Old" coming out in mid-December.
 
 [00:28:21] Norm:  
-in mid-December, Totally, no, absolutely.
+Totally, no, absolutely.
 
 [00:28:23] Adam:  
 Peter Jackson's World War One restored footage film,

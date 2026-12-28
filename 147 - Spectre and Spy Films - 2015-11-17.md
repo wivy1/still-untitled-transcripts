@@ -392,7 +392,7 @@ and so James Bond has like his own abandonment issues, and
 How does this apply to Spectre?
 
 [00:10:00] Norm:  
-So in Spectre, they. Try to tie everything together,
+So in Spectre, they try to tie everything together,
 
 [00:10:03] Adam:  
 Inspector. You said Inspector.

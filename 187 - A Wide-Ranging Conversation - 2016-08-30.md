@@ -173,10 +173,7 @@ Yeah, I mean, look, anybody who's done some amateur plumbing can watch that vide
 No one can.
 
 [00:10:24] Will:  
-I'm saying, as an amateur plumber
-
-[00:10:24] Will:  
-myself, you know the joy of finally getting that, making that right turn, and getting it where you need it to be. It's amazing.
+I'm saying, as an amateur plumber myself, you know the joy of finally getting that, making that right turn, and getting it where you need it to be. It's amazing.
 
 [00:10:33] Tom:  
 But I would say that

@@ -422,7 +422,7 @@ If I get what you're saying is that you think that what Abrams did here is what 
 But also follow. I mean, the structure of you know you find some waif, some orphaned waif on a desert planet, and inject them into a resistance where they meet a big baddie, and some father figure is going to die. Boom! It's pretty much Star Wars.
 
 [00:09:21] Norm:  
-So where I disagree, and I'm interested to hear what Will says about this. Is I think he does the first part right, but he in no way makes it his own the same way that Cameron made Aliens his own.
+So where I disagree, and I'm interested to hear what Will says about this, is I think he does the first part right, but he in no way makes it his own the same way that Cameron made Aliens his own.
 
 [00:09:34] Will:  
 Well.
@@ -464,7 +464,7 @@ Eight is to me, you know, it is. He's bottle fed on Spielberg, and he takes that
 Well, that had the twist. That had enough. That had more of a twist on the ET formula than this does on the Star Wars formula. And I think part of the problem with taking the theme and the structure of Star Wars and updating it is that it's the core theme that's shaped cinema, this type of cinema for the last 30 40 years, which is you know it's a it's the hero's journey, right? It's the unknown comes up, goes blah blah blah all the way through, saves the universe.
 
 [00:10:43] Norm:  
-You talk about the two most successful per movie franchises in cinema history. It's Star Wars and Harry Potter, and both of those. Are the same story,
+You talk about the two most successful per movie franchises in cinema history. It's Star Wars and Harry Potter, and both of those are the same story,
 
 [00:10:43] Will:  
 Right?
@@ -1247,7 +1247,7 @@ there was no we're going to be in light speed for an hour and have a conversatio
 or three days like to get from Tatooine to Alderaan.
 
 [00:32:58] Adam:  
-It's like there's that. It's like that bit in I think it's Empire when Leia said they don't happen often, but you have your moments, and she gives him a kiss on the cheek, and that's this moment of peace while they're waiting to get from one place to another. Which helps with that geography. That being said, Abrams takes a lot of moments in Force Awakens, and I really appreciated this to have moments of quiet, which I thought was great.
+It's like there's that. It's like that bit in I think it's Empire when Leia said they don't happen often, but you have your moments, and she gives him a kiss on the cheek, and that's this moment of peace while they're waiting to get from one place to another, which helps with that geography. That being said, Abrams takes a lot of moments in Force Awakens, and I really appreciated this to have moments of quiet, which I thought was great.
 
 [00:33:23] Will:  
 It was the kind of up and down. It was a really nice sine wave that built gradually over the whole movie.

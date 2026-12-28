@@ -182,7 +182,7 @@ No.
 And we have so much stuff going on that it's tough to get a sense of maybe like even 10% of what goes on at Comic Con. It is. It's still going on right now as we're recording this. Have you guys read online, seen what news has come out, or what? What are the big things?
 
 [00:04:01] Will:  
-Affleck is directing a Batman movie. Which, like 10 years ago, would have been the worst news ever, and now it's the only hope for the franchise.
+Affleck is directing a Batman movie, which, like 10 years ago, would have been the worst news ever, and now it's the only hope for the franchise.
 
 [00:04:06] Adam:  
 I think the town is a wonderful movie. He's a terrific director. He's great. J. J. Abrams took 6,500 people out of a panel and showed them a concert of Star Wars music.
@@ -542,7 +542,7 @@ Right. Yeah, it's got a heck of a set of brakes on it for sure. Yeah.
 So, your first Comic Con, what are your anticipations for the floor? What is? How has Adam prepped you?
 
 [00:17:39] Chris Hadfield:  
-I was thinking about it, and I was originally inspired to become an astronaut by the fantasy of science fiction, my own imagination, the stuff I read, and then Star Trek, and then 2001, A Space Odyssey. All those things ganged up on me to kind of open my mind wide enough to then blend that with the reality of actual spaceflight to make me want to turn myself into an astronaut. So, for me, this is sort of now coming back at it. This is the fantasy made real. This is all of those images that that help people. Imagine things that otherwise don't exist, that then push the reality. To me, this is a chance to see all that process. So I'm really delighted on that side, and the other is to see what Adam has come up with to mimic some of the reality that I've experienced as well.
+I was thinking about it, and I was originally inspired to become an astronaut by the fantasy of science fiction, my own imagination, the stuff I read, and then Star Trek, and then 2001, A Space Odyssey. All those things ganged up on me to kind of open my mind wide enough to then blend that with the reality of actual spaceflight to make me want to turn myself into an astronaut. So, for me, this is sort of now coming back at it. This is the fantasy made real. This is all of those images that that help people imagine things that otherwise don't exist, that then push the reality. To me, this is a chance to see all that process. So I'm really delighted on that side, and the other is to see what Adam has come up with to mimic some of the reality that I've experienced as well.
 
 [00:18:33] Adam:  
 Well, so yeah, the costume that we've got is the Clavius based silver spacesuit from 2001. And apropos of my spacesuit walk last year, which was in the alien spacesuit where I almost got heatstroke, these costumes have a fully integrated recirculating cooling system of a shirt. What do you call that shirt?

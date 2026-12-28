@@ -170,10 +170,10 @@ total cost for ownership is complicated on simple stuff. So,
 so what you're sorry to interrupt, but you're reminding me years ago, Spy Magazine, one of the great satirical monthlies ever produced. Spy Magazine did a long article on how many lives you're taking just by moving through your day, and it'd be like I wake up and I go into the bathroom. The ceramics industry that provided the tile for my bathroom, on average, about you know 28 people a year die mining these chemicals. And at the end, he figured out at the end of his day that he was. Personally responsible every single day for something like 0.00018 deaths.
 
 [00:04:08] Will:  
-So, you guys have a special special version of this as well. I think Hank Green maybe at XOXO a few years ago did a talk. Oh yes, I
+So, you guys have a special special version of this as well. I think Hank Green maybe at XOXO a few years ago did a talk.
 
 [00:04:17] Adam:  
-remember this.
+Oh yes, I remember this.
 
 [00:04:17] Will:  
 He looked at the minutes watched for his YouTube channel and then divided that by the number of minutes in an average 72 year life and realized that he'd murdered several dozen people. Nice. Like he’d wasted enough time for several whole human lives.

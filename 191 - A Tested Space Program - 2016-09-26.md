@@ -764,7 +764,7 @@ And when you do,
 Yeah,
 
 [00:30:54] Adam:  
-you'll be astounded at how difficult their view was because that's real. Those are that's everything about the topography in this. Is actual.
+you'll be astounded at how difficult their view was because that's real. Those are that's everything about the topography in this is actual.
 
 [00:31:05] Will:  
 Well, this is a thing we’re never gonna like you're never gonna get to go inside one of the LEM trainers, right? Right. Like Norm and I got to go inside the shuttle trainer when we were in Houston, and it was a highlight of my life because like we're sitting there, it's the actual real cockpit. We're greased up in the seats, and like that is the closest I'm gonna get to being a real astronaut.

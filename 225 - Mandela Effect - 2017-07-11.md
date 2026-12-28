@@ -953,10 +953,10 @@ Oh, and they show it. They show the full fight, but the story is that it happens
 It's so well done. It's so beautiful.
 
 [00:30:18] Norm:  
-That's my recommendation. If you haven't seen it, if you're looking
+That's my recommendation. If you haven't seen it.
 
 [00:30:24] Adam:  
-for an intro into Chinese cinema, so is it? Yeah, all of that director's films and Hero is not the first one.
+If you're looking for an intro into Chinese cinema, so is it? Yeah, all of that director's films and Hero is not the first one.
 
 [00:30:34] Norm:  
 I'm digging it up right now.

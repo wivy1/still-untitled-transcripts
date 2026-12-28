@@ -449,7 +449,7 @@ But I can write short stories and stuff like that.
 Get feedback, and yeah,
 
 [00:18:09] Andy Weir:  
-Exactly. And so I did that for like 10 years, just writing things, posting it up there, and slowly accumulating an audience. And so I had thousands of regular readers by the time I started writing The Martian. Which helps a lot because that started this word of mouth thing.
+Exactly. And so I did that for like 10 years, just writing things, posting it up there, and slowly accumulating an audience. And so I had thousands of regular readers by the time I started writing The Martian, which helps a lot because that started this word of mouth thing.
 
 [00:18:23] Adam:  
 These readers, they come back to your site and see updates. You were serializing the writing process.

@@ -800,7 +800,7 @@ I know what you mean.
 It's. It happened shortly after she betrayed the entire human race. The betraying the human race was not a particularly impactful moment for me. The moment when she makes the decision to kill her husband because she has to kill her boss was incredibly moving to me. And I don't know. I thought I. It was a lovely translation of what I assume is a really good book. I didn't read the original, and
 
 [00:26:45] Norm:  
-I want to go back again to the Sophons and the presentation and the explanation of the Sophons, which I think is a chapter in itself. If you. Have no interest in reading the book, but you want to get what Adam is getting at in terms of how impressive that explanation is. Just read that one chapter where the Trisolarans - it's explained how the Trisolarans develop the computer, the proton
+I want to go back again to the Sophons and the presentation and the explanation of the Sophons, which I think is a chapter in itself. If you have no interest in reading the book, but you want to get what Adam is getting at in terms of how impressive that explanation is. Just read that one chapter where the Trisolarans - it's explained how the Trisolarans develop the computer, the proton
 
 [00:27:06] Adam:  
 It’s beautiful. It’s such a thrilling chapter.
@@ -833,7 +833,7 @@ Right, gates,
 amazing totally amazing.
 
 [00:27:48] Norm:  
-Yeah, and that. Is an analog to the machine of the Cultural Revolution of all these independent, a less organized computer. But it is a in mass over history, when you have millions of people uniting to do one thing, they get a result. And he says that in the beginning, like it's like a CPU, what the soldiers were doing.
+Yeah, and that is an analog to the machine of the Cultural Revolution of all these independent, a less organized computer. But it is a in mass over history, when you have millions of people uniting to do one thing, they get a result. And he says that in the beginning, like it's like a CPU, what the soldiers were doing.
 
 [00:28:07] Will:  
 It's the thing that was neat about this was it was very similar to, and I can't remember the movie. There's a movie where a guy has to go back in time. Oh, it's the 11.22.63.

@@ -1208,7 +1208,7 @@ All of his movies. And a look at her work, how she became a costume designer. Th
 Nothing I like more than watching famous people eat.
 
 [00:39:11] Norm:  
-Seth Rogen Kate McKinnon, some. Awesome stuff there. Movie recommendations: a lot of great stuff coming out toward the end of the year. I know you're seeing Jojo Rabbit.
+Seth Rogen Kate McKinnon, some awesome stuff there. Movie recommendations: a lot of great stuff coming out toward the end of the year. I know you're seeing Jojo Rabbit.
 
 [00:39:19] Adam:  
 I'm seeing Jojo Rabbit this weekend.
