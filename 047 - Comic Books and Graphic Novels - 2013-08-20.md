@@ -710,7 +710,7 @@ Wow
 It to come out, come out and the idea is that it's set in this like a universe that where other superheroes live
 
 [00:19:33] Will:  
-it's a meta, metaverse kind of yeah
+It's a meta, metaverse kind of yeah
 
 [00:19:35] Norm:  
 It's about people who are archaeologists of pop culture of the 20th century so a secret organization and they study artifacts like Godzilla and they the myths of like Hong Kong revenge dramas I think you really like it.
@@ -1376,7 +1376,7 @@ Yeah, Mary Tyler Moore
 Was just slightly
 
 [00:34:12] Adam:  
-before my time. So not slightly, Petticoat Junction was definitely before my time. Okay. I grew up on Happy Days, Mary Tyler Moore. Bob Newhart was a little bit old for me when I was a young kid.
+Before my time. So not slightly, Petticoat Junction was definitely before my time. Okay. I grew up on Happy Days, Mary Tyler Moore. Bob Newhart was a little bit old for me when I was a young kid.
 
 [00:34:22] Will:  
 The '70s, Bob Newhart, not the not Newhart.

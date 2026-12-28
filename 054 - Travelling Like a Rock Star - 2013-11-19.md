@@ -791,7 +791,7 @@ serial computing, and we decided to do it by making a robot that painted a pictu
 That was a it was at one of their GPU conferences. Yes, yes, right. So it was a tough crowd because it was probably a lot of like journalists too,
 
 [00:21:09] Adam:  
-and a lot of those. Kids have been up all night doing gaming competitions and stuff like that. We passed a bunch of people.
+And a lot of those. Kids have been up all night doing gaming competitions and stuff like that. We passed a bunch of people.
 
 [00:21:15] Will:  
 Yeah, a lot of people. Yeah, and hopped up on Red Bull and

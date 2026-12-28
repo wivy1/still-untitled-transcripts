@@ -368,7 +368,7 @@ Yeah.
 So that's always interesting because that's like that's one of my favorite musical tropes is the you know the old Rodgers and Hammerstein style. All of a sudden, oh, it’s time for the musical number! Everybody just starts dancing,
 
 [00:10:09] Adam:  
-and that that happens in this. It's just great. I mean, really, look, I'm a I'm one of the people that thinks that Singing in the Rain is one of the best movies ever made.
+And that that happens in this. It's just great. I mean, really, look, I'm a I'm one of the people that thinks that Singing in the Rain is one of the best movies ever made.
 
 [00:10:18] Will:  
 Yeah.

@@ -917,7 +917,7 @@ All while being perfectly silent.
 I'm trying to think out here. I did have one really, really terrible job out here. I thought it would be fun to be a bicycle messenger, so I answered an ad to be a bicycle messenger, and I got hired by this firm that sold books of coupons. And when they pushed sold books of coupons, immediately a bicycle messenger would take a book of coupons to the consumer and exchange it for money. So the telemarketers would sell the book, and then I would take the book to the house,
 
 [00:24:03] Norm:  
-locally, immediately.
+Locally, immediately.
 
 [00:24:04] Will:  
 Wow, that is a weird business model.

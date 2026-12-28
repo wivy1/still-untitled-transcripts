@@ -422,10 +422,10 @@ well? So I so so gun James Gunn who's back in directing Guardians three has said
 yeah
 
 [00:10:51] Adam:  
-because frankly and look we're now going to talk some spoilers like when Rocket and Nebula hold hands in Endgame it affected me that might be one of the most affecting bits and Gunn was saying that Rocket is him that the misfit that Rocket is is the character Gunn most identifies with
+Because frankly and look we're now going to talk some spoilers like when Rocket and Nebula hold hands in Endgame it affected me that might be one of the most affecting bits and Gunn was saying that Rocket is him that the misfit that Rocket is is the character Gunn most identifies with
 
 [00:11:21] Will:  
-he's he he's a misanthrope who becomes a whatever an anthrop I don't know what the opposite misanthrope is
+He's he he's a misanthrope who becomes a whatever an anthrop I don't know what the opposite misanthrope is
 
 [00:11:29] Norm:  
 But in terms of escalation right if there if we spent 10 years in 22 films building up to this
@@ -647,7 +647,7 @@ So they bring in like they broke in the movie in these little tiny bits,
 And they've made a podcast and
 
 [00:16:57] Will:  
-they've made a podcast series out of it. It's a very good.
+They've made a podcast series out of it. It's a very good.
 
 [00:16:59] Norm:  
 What's the name for that type of podcast? It's like when they did the Hamilton one song every episode.
@@ -815,7 +815,7 @@ Well, I didn't tell people I was hitting the floor. I brought a costume. I broug
 Oh, nice. Okay,
 
 [00:24:10] Adam:  
-and. Hold on, just a second. I'm looking. Sorry. Yeah. My costume was a Captain America Civil War suit built by Robert Fitch and Kevin Gossett.
+And. Hold on, just a second. I'm looking. Sorry. Yeah. My costume was a Captain America Civil War suit built by Robert Fitch and Kevin Gossett.
 
 [00:24:10] Will:  
 Okay.

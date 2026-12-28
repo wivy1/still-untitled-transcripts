@@ -197,7 +197,7 @@ And that's something when you do something like a w00tstock,
 Yeah,
 
 [00:11:51] Norm:  
-you do like a bit.
+You do like a bit.
 
 [00:11:53] Adam:  
 I do a little bit of something that could be classified as stand-up. I think of it more as storytelling, and I think of it more as storytelling specifically because I have friends, good friends, who are truly great stand-up comedians. People like Chris Hardwick, Paul Provenza, Paul F. Tompkins, John Hodgman. These guys are the real deal, and I would not presume to class myself among them. I am much more of a storyteller than I am a standup comedian.

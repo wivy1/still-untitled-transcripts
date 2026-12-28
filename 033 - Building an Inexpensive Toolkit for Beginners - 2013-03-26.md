@@ -932,7 +932,7 @@ They're chunky.
 They're kind of chunky,
 
 [00:28:09] Will:  
-but maybe a little grip on the end, so you can actually pick up like a big screw with it.
+But maybe a little grip on the end, so you can actually pick up like a big screw with it.
 
 [00:28:12] Adam:  
 Right. Then there are super fine, like needle sharp tweezers, which they sell at the beauty store. Tweezerman is the name of the brand that I use.
@@ -986,7 +986,7 @@ Yeah,
 Those all in ones tend to work for things that are out in the middle of nowhere, but where you're doing close quarter assembly and you've got to get a wrench in tightly, don't use the all in one pocket knife Allen wrench. It's a good thing to have in the car in an emergency, but it's not a regular everyday use tool as far as
 
 [00:29:41] Will:  
-my all time favorite Allen wrenches were these Japanese T Allen wrenches that we got with an embroidery machine when I was a kid.
+My all time favorite Allen wrenches were these Japanese T Allen wrenches that we got with an embroidery machine when I was a kid.
 
 [00:29:47] Adam:  
 I use these Bondhus serious welded steel T handled Allen wrenches, and I love them. I love them. They're expensive, but again, Allen wrenches. You could buy a full set of Allen wrenches in a holder that are separate. $10.
@@ -1265,7 +1265,7 @@ And then si- crazy glue, cyanoacrylate
 Glue, which
 
 [00:37:31] Adam:  
-every hardware store carries, every hobby store carries, and is super useful.
+Every hardware store carries, every hobby store carries, and is super useful.
 
 [00:37:35] Will:  
 And then you have a secret on that too.

@@ -134,7 +134,7 @@ Yes,
 And then if you don't know what that is, they are a company that was basically sharing. They were selling time. They were selling antennas across the internet. So they were saying
 
 [00:02:57] Adam:  
-the reason is is because you can get a broadcast television signal. As long as you have an antenna that can receive it,
+The reason is is because you can get a broadcast television signal. As long as you have an antenna that can receive it,
 
 [00:02:57] Will:  
 Right?
@@ -506,7 +506,7 @@ Mentioning that movie because that, that was the last Planet of the Apes movie w
 To Andy Serkis, but in real life,
 
 [00:10:12] Norm:  
-and this movie and the Rise of Planet Apes, the Franco one, was all CG apes, combinations of CG and some practical stuff.
+And this movie and the Rise of Planet Apes, the Franco one, was all CG apes, combinations of CG and some practical stuff.
 
 [00:10:18] Adam:  
 But they hired. Excuse me.
@@ -803,7 +803,7 @@ This is the first time you've been to a world premiere.
 First time, and I got through just like not the way you got through? You got through contact a friend, and I was there with the press people. It was in San Francisco. The movie is set in San Francisco, just like the Rise of the Planet of the Apes, the James Franco one,
 
 [00:18:40] Adam:  
-and they shot some of it here and
+And they shot some of it here and
 
 [00:18:41] Norm:  
 they did shoot some of it here.
@@ -1028,13 +1028,13 @@ Yeah.
 With their friends and family and their special guests,
 
 [00:23:04] Adam:  
-so they're hard to get to.
+So they're hard to get to.
 
 [00:23:04] Norm:  
 Producers, family,
 
 [00:23:05] Adam:  
-and it's continental seating. So there's no aisles. It's you enter from the side.
+And it's continental seating. So there's no aisles. It's you enter from the side.
 
 [00:23:09] Will:  
 Oh yeah. Okay. Is that what that's called? I didn't know that.

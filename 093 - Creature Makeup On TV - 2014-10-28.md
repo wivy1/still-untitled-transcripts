@@ -134,10 +134,10 @@ Yeah, yeah, pretty much. Like a lot of times, you have to be more frugal. Like I
 Ah. Whereas in the movies, they -
 
 [00:02:44] Frank:  
-just use a
+Just use a
 
 [00:02:44] Adam:  
-different one every day of shooting.
+Different one every day of shooting.
 
 [00:02:45] Frank:  
 It's a lot of times, yeah. So it gets technically hard sometimes. You have to be creative on how you kind of design makeups to.
@@ -329,7 +329,7 @@ Can you explain what the course is for people who don't know?
 Yeah. The Dick Smith course is basically, like a telephone book size, how to how to do everything, and it's a little bit on the advanced side. So you would have to write into Dick Smith and show him photos of your work. And when he thought that you kind of did enough that you can comprehend this course,
 
 [00:08:07] Adam:  
-then he would actually sell it to you?
+Then he would actually sell it to you?
 
 [00:08:08] Frank:  
 Then you would be allowed to buy it.
@@ -578,7 +578,7 @@ A bunch of different.
 Really, there's so many different ways to do it, but it's like really expensive to get good wigs, like really expensive,
 
 [00:15:19] Adam:  
-and they really are. Like when they're bad, they are bad.
+And they really are. Like when they're bad, they are bad.
 
 [00:15:23] Frank:  
 Yeah, they make or break a makeup.

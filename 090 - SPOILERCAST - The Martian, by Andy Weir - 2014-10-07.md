@@ -62,7 +62,7 @@ Isopods, and they're not nearly as cool looking as this. They, I think, they get
 You play one on TV,
 
 [00:01:02] Adam:  
-and my brain is old. So, if I remember correctly, they grow really large down by Antarctica, like this large. They do not have eyes like these. They look more like roly polies, and they do not have such beautiful detailed legs. They're more like horseshoe crab kind of legs.
+And my brain is old. So, if I remember correctly, they grow really large down by Antarctica, like this large. They do not have eyes like these. They look more like roly polies, and they do not have such beautiful detailed legs. They're more like horseshoe crab kind of legs.
 
 [00:01:20] Norm:  
 But the cool thing is that because they're of interest to scientists and like science museums, companies sell plush versions of those. And I've seen, for example,
@@ -488,7 +488,7 @@ Well, it's fine.
 I thought I actually like that. I the bit when he finds when he's when he because he part of it is he has a lot of dead time too. Like he does a lot of hard work and then has a lot of time where he has to just wait for stuff to happen. Right,
 
 [00:12:49] Adam:  
-and sit for 12 hours waiting for his batteries to charge.
+And sit for 12 hours waiting for his batteries to charge.
 
 [00:12:52] Will:  
 Oh yeah,
@@ -1070,7 +1070,7 @@ And then they're going to have to blast bye-bye.
 then they go, " We have to come back." And then goodbye for another two years,
 
 [00:27:52] Adam:  
-right? And home again means that they can actually talk to their family with only like a six-second delay.
+Right? And home again means that they can actually talk to their family with only like a six-second delay.
 
 [00:27:56] Norm:  
 It's looking at the Earth shot. They never get that overview shot because it's a book. But I can imagine the movie. You know, the crew of the ship.

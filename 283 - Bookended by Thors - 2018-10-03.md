@@ -320,7 +320,7 @@ Because they now know how to have the patterns,
 Right?
 
 [00:07:02] Unknown speaker (Norm or Will):  
-right.
+Right.
 
 [00:07:02] Adam:  
 That’s actually the case. I'm in the process of making a third one.
@@ -521,7 +521,7 @@ I
 Soon to be
 
 [00:13:55] Adam:  
-my favorite. And the thing about it turns out about superhero movies is one of the large costs that production must bear is getting its actors. Out of their costume so they can eat lunch, and back in their costume so that they can keep shooting. This can take up hours per day. But to get in the costume in the morning, get out of it for lunch because it's uncomfortable. No one wants to wear Iron Man suit all day. I mean, except cosplayers,
+My favorite. And the thing about it turns out about superhero movies is one of the large costs that production must bear is getting its actors. Out of their costume so they can eat lunch, and back in their costume so that they can keep shooting. This can take up hours per day. But to get in the costume in the morning, get out of it for lunch because it's uncomfortable. No one wants to wear Iron Man suit all day. I mean, except cosplayers,
 
 [00:14:22] Norm:  
 Yeah, yeah.

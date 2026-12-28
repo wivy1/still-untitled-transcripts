@@ -92,7 +92,7 @@ And you couldn't get a credit on it unless you'd worked on it for a certain numb
 So,
 
 [00:01:47] Adam:  
-and I actually made the first six cuts, but they finally made it like a 16-week credit minimum, and I had worked 15 weeks on episode one.
+And I actually made the first six cuts, but they finally made it like a 16-week credit minimum, and I had worked 15 weeks on episode one.
 
 [00:01:57] Will:  
 Joseph Helleresque is John Williams getting paid by the minute for that closing song? Is that what happens?
@@ -164,7 +164,7 @@ Gravity. I don't know. Good thing we all saw it.
 Yeah, finally. I snuck out of work early one day to go see it in IMAX before it went away,
 
 [00:02:51] Adam:  
-and I saw your text to me. He just wrote, " That is one hell of a movie. It's exhausting."
+And I saw your text to me. He just wrote, " That is one hell of a movie. It's exhausting."
 
 [00:02:58] Will:  
 So, okay, it is. It is a hard science fiction movie on a scale you don't normally see hard science fiction movies made at.
@@ -221,10 +221,10 @@ I think so, maybe.
 So Alfonso Cuarón, who directed Gravity, and his first movie after Children of Men, he is known for long shots,
 
 [00:04:08] Adam:  
-elaborate long, yeah. And
+Elaborate long, yeah. And
 
 [00:04:10] Norm:  
-but previously practical.
+But previously practical.
 
 [00:04:12] Adam:  
 Yes, entire well, he is no, he has no fear of the technology. So, in * Children of Men*, there's a couple of protracted sequences. The most famous one is when Clive Owen and Julianne Moore are trying to escape, and this band of tree dwellers trying to rob them.
@@ -260,7 +260,7 @@ Wow,
 I mean, it's a tremendous amount of work into that thing. And the only way you get the full picture of how they did it is it's a combination of looking at the extra materials on the DVD, which don't give you the total full picture because they make it seem like it's all practical, and then you read the full Cinefex article about it, which tells you about how much compositing and CG there actually was to make it work together.
 
 [00:05:34] Will:  
-always reading the full Cinefex article is always the secret, right?
+Always reading the full Cinefex article is always the secret, right?
 
 [00:05:37] Unknown speaker:  
 It is.
@@ -1214,7 +1214,7 @@ The difference between that and Cliffhanger. No!
 The buckle that
 
 [00:33:42] Will:  
-buckle took 12 minutes to break.
+Buckle took 12 minutes to break.
 
 [00:33:44] Adam:  
 I also really loved the animation of the Soyuz parachute and all the cords.
@@ -1286,7 +1286,7 @@ And it had come around and practically blinded him during the spacewalk.
 Yeah,
 
 [00:35:32] Adam:  
-and I mean, they spent weeks troubleshooting what had happened on this.
+And I mean, they spent weeks troubleshooting what had happened on this.
 
 [00:35:36] Will:  
 And it's a yeah, it's a thing you don't ever consider, and I mean, I don't know how you would sell it in the movie. So I'm not. It's not a criticism, but it is. I feel like space was much safer feeling. I felt like safe was much safer, safer feeling after watching Gravity than I did after talking to the spacesuit people.
@@ -1514,7 +1514,7 @@ Don't use my own catchphrases against me. I actually had to say that to my mom. 
 And I know
 
 [00:41:52] Adam:  
-it's not my catchphrase. I know it comes from the Dungeon Master.
+It's not my catchphrase. I know it comes from the Dungeon Master.
 
 [00:41:54] Will:  
 If you haven't seen this movie, you should go see it.
@@ -1637,7 +1637,7 @@ Um, Well, I know for one thing that Alfonso Cuarón will get to do whatever he w
 That's great,
 
 [00:44:08] Adam:  
-and I think that's fantastic. Well, I mean, look, that may not be. You know, the studios. This film was a hard sell, and you can see why it was a hard sell. And the fact that he succeeded in making a hit movie out of it, you know, it might not engineer a sea change about how the studios look at his next project because you know Hollywood is littered with directors who had a monster $1 billion franchise and couldn't get their next passion project made. But he has such an incredible track record now that I'm really looking forward to seeing what he's interested in doing. next.
+And I think that's fantastic. Well, I mean, look, that may not be. You know, the studios. This film was a hard sell, and you can see why it was a hard sell. And the fact that he succeeded in making a hit movie out of it, you know, it might not engineer a sea change about how the studios look at his next project because you know Hollywood is littered with directors who had a monster $1 billion franchise and couldn't get their next passion project made. But he has such an incredible track record now that I'm really looking forward to seeing what he's interested in doing. next.
 
 [00:44:42] Norm:  
 And I can really see in studio pitch rooms using Gravity as an anchor point to pitch a movie. It's like Gravity, but
@@ -1763,7 +1763,7 @@ If you have other movies you'd like to see us spoiler cast, let us know. Comment
 I think maybe we should next time maybe go to the movies together. Go see a new
 
 [00:47:42] Will:  
-movie together and come back and
+Movie together and come back and
 
 [00:47:44] Adam:  
 Spoiler cast it right away.

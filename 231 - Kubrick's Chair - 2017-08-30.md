@@ -29,7 +29,7 @@ Oh wow!
 Yeah,
 
 [00:00:28] Adam:  
-you know that is a role where when you're listening to the libretto of Hamilton, the King George stuff gets a little tiring because it's the same song three times.
+You know that is a role where when you're listening to the libretto of Hamilton, the King George stuff gets a little tiring because it's the same song three times.
 
 [00:00:43] Will:  
 He's only twice on the score on the soundtrack.

@@ -422,7 +422,7 @@ And set up the villain like the villain what's gonna involve us in the villain o
 Yeah yeah
 
 [00:12:18] Adam:  
-right that's the one that makes us like hate him that's what makes him the worst villain when he comes up in the future movie also the whole rocket Yondu
+Right that's the one that makes us like hate him that's what makes him the worst villain when he comes up in the future movie also the whole rocket Yondu
 
 [00:12:42] Will:  
 Oh that was amazing

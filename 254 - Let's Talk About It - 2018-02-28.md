@@ -338,7 +338,7 @@ Absolutely, and to me, I have spoken to some people who are completely brilliant
 Yeah.
 
 [00:16:36] Adam:  
-and they think less of me for this. That's fine. They totally, you know, that that is. There are people who invent everything out of whole cloth, and I like my hats off to them. This is part of how this is how I breathe in my culture, and I am agnostic as to how someone comes to making. And again, remember when I say making, we mean everything: we mean storytelling, we mean filmmaking, we mean recording, Music.
+And they think less of me for this. That's fine. They totally, you know, that that is. There are people who invent everything out of whole cloth, and I like my hats off to them. This is part of how this is how I breathe in my culture, and I am agnostic as to how someone comes to making. And again, remember when I say making, we mean everything: we mean storytelling, we mean filmmaking, we mean recording, Music.
 
 [00:17:14] Will:  
 Programming, 3D art, programming, yeah, sewing the whole thing.

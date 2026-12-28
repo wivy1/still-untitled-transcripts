@@ -1505,7 +1505,7 @@ I mean, if the Death Star was orbiting the forest moon and it blows up, it's goi
 What I love about
 
 [00:29:02] Will:  
-that's how gravity works,
+That's how gravity works,
 
 [00:29:03] Norm:  
 Star Wars, and specifically this teaser is in contrast to Disney's other big franchise, the Marvel films, like Infinity War. This being a space epic, you go to different planets, and it actually feels like real locations. Desert planets feel like desert planets. These this wheat wheat field filled whatever moon of Endor that they may be on, feels like a real location, as opposed to in Avengers Infinity War when they're on Titan and it just looks like they're in some soundstage with green screens.

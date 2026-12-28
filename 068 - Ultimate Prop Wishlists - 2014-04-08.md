@@ -125,7 +125,7 @@ Okay.
 Of Family Guy
 
 [00:01:24] Adam:  
-and Ted.
+And Ted.
 
 [00:01:24] Norm:  
 Yes.
@@ -254,10 +254,10 @@ Yeah, it really feels like they're afraid people are going to get bored and turn
 Right.
 
 [00:06:03] Norm:  
-for kids to watch
+For kids to watch
 
 [00:06:04] Will:  
-for like what age kids? So like third graders or middle school?
+For like what age kids? So like third graders or middle school?
 
 [00:06:07] Adam:  
 Okay. Tyson's credited as a writer, right?

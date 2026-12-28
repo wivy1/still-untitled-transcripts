@@ -212,10 +212,10 @@ You are a professional interviewer. You've done it on stage. You've done it for 
 You've interviewed Nate Mitchell a dozen times at this point,
 
 [00:06:08] Norm:  
-and then check in a year later. It's like Dancing with someone, a familiar dance with maybe new steps or new song, but there are beats to it. There definitely there is give and take,
+And then check in a year later. It's like Dancing with someone, a familiar dance with maybe new steps or new song, but there are beats to it. There definitely there is give and take,
 
 [00:06:19] Adam:  
-and just like a dance, there’s got to be some improvisation.
+And just like a dance, there’s got to be some improvisation.
 
 [00:06:19] Unknown speaker:  
 Yeah.
@@ -239,7 +239,7 @@ Interviewing other people professionally is real. Interviewing other people is h
 Well but at the same time, it's really fun to prepare for those interviews. Like when you were doing Talking Room, and Norm and I would help you were still shooting MythBusters, you didn't have time to go back and watch six movies or you know read every interview with Jason Reitman that had been published in the last five years, so you could figure out what people had asked and what they hadn't, where they hadn't gotten to, and it was really, really fun. Like normally, the stuff that Norm and I were doing, we would know, we would have the background information, and then we would ask some questions of the PR people or the technical people or whatever before we do an interview. But it was really, really fun. But kind of there wasn't a lot of time to do deep prep,
 
 [00:07:23] Adam:  
-right?
+Right?
 
 [00:07:23] Will:  
 And getting to do deep prep, like they do on a show like Fresh Air, is super duper fun.
@@ -1307,7 +1307,7 @@ Last night, late, yeah.
 Called Yesterday,
 
 [00:33:40] Adam:  
-which is the greatest. I was just watching the trailer this morning while you were setting up the gear. This is one of my favorite premises I've ever heard, and it reminded me of Squid and the Whale when Jesse Eisenberg plays the Pink Floyd song that no one in his high school knows is Pink Floyd because no one knows Pink Floyd, and he passes it off as his own. So the premise of Yesterday is genius.
+Which is the greatest. I was just watching the trailer this morning while you were setting up the gear. This is one of my favorite premises I've ever heard, and it reminded me of Squid and the Whale when Jesse Eisenberg plays the Pink Floyd song that no one in his high school knows is Pink Floyd because no one knows Pink Floyd, and he passes it off as his own. So the premise of Yesterday is genius.
 
 [00:34:04] Unknown speaker (Norm or Will):  
 Yeah,
@@ -1361,7 +1361,7 @@ Hey, dude.
 But I think what resonates with this trailer one, it's the Beatles, right? Like the songs. Oh no, it's are yeah the soundtrack for this movie is going to be awesome because it's just going to be the Beatles' greatest hits album
 
 [00:35:18] Will:  
-sung by somebody else. Yeah,
+Sung by somebody else. Yeah,
 
 [00:35:20] Norm:  
 Yeah, and which totally fine. Yeah. It's wish fulfillment. We've all had this kind of fantasy of like, you know, what it would be like to put that shit. And it also just shows the enduring power of those songs. Yeah. To put them in a modern context,
@@ -1370,10 +1370,10 @@ Yeah, and which totally fine. Yeah. It's wish fulfillment. We've all had this ki
 I listen. So someone asked, I saw Jeff Tweedy speak at City Arts and Lectures a couple weeks ago, and someone said, " Who's your favorite band?" And his response was so amazing. He said, " I don't know." Is it possible to have another favorite band besides the Beatles? I mean, they sort of invented the whole concept of having a favorite band, and I'm like,
 
 [00:35:52] Will:  
-wow, that's so true,
+Wow, that's so true,
 
 [00:35:53] Adam:  
-totally true. Speaking of music, a couple things happened. The Super Bowl happened since the last we talked to each other.
+Totally true. Speaking of music, a couple things happened. The Super Bowl happened since the last we talked to each other.
 
 [00:36:00] Will:  
 Oh gosh, yeah,

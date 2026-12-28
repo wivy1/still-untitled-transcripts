@@ -164,7 +164,7 @@ Your wife and my wife very similar because that is exactly Gina's like. The firs
 Infinity War,
 
 [00:02:51] Will:  
-and that was those were the three. After I went through and watched a bunch more because I'm a huge nerd,
+And that was those were the three. After I went through and watched a bunch more because I'm a huge nerd,
 
 [00:02:57] Norm:  
 Right?
@@ -203,7 +203,7 @@ And I mean, they were shot back to back.
 They were shot back to back,
 
 [00:04:38] Adam:  
-and it feels like a substantively different movie. There's a lot more. I like this movie. First up, my first impression, I liked it better than Infinity War.
+And it feels like a substantively different movie. There's a lot more. I like this movie. First up, my first impression, I liked it better than Infinity War.
 
 [00:04:45] Norm:  
 Yeah.
@@ -260,7 +260,7 @@ There were culminations. They were earned.
 Yeah, we were getting full arcs,
 
 [00:05:55] Will:  
-and the fan service felt entirely earned and was lovely and felt impactful in a way that it often. Doesn't
+And the fan service felt entirely earned and was lovely and felt impactful in a way that it often. Doesn't
 
 [00:06:04] Adam:  
 I also? This was the first time I cosplayed to a film screening. I put on my Civil War Captain America suit.
@@ -851,7 +851,7 @@ And Tony's really pissed at Cap. And I thought that that denouement that that di
 Yeah, I mean, it's well that's resolving the stuff that started with Civil War, right? Yeah, with the Sokovia business
 
 [00:21:14] Norm:  
-and Ultron
+And Ultron
 
 [00:21:14] Will:  
 And Ultron. Yeah,
@@ -2045,7 +2045,7 @@ And they're almost like ghostly, and it's almost like this is it a vision or som
 Right, but in that
 
 [00:46:58] Norm:  
-it's the reinforcement.
+It's the reinforcement.
 
 [00:47:00] Adam:  
 It's you realize that Doctor Strange has been brought back. He understands exactly what's necessary.

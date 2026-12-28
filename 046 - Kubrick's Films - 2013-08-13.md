@@ -1190,7 +1190,7 @@ So,
 So, so
 
 [00:29:08] Adam:  
-that Star Child is the one from 2001, because someone was telling me that the one in the exhibit was from 2010. But Landis maintained, no, no, no, it's absolutely the original one. That exhibit, I spent three and a half hours in it, actually, and I went back a second time to spend another couple of hours. It's an incredible exhibit. If you get a chance to go see it, I personally think I'll fly to Toronto to go see it.
+That Star Child is the one from 2001, because someone was telling me that the one in the exhibit was from 2010. But Landis maintained, no, no, no, it's absolutely the original one. That exhibit, I spent three and a half hours in it, actually, and I went back a second time to spend another couple of hours. It's an incredible exhibit. If you get a chance to go see it, I personally think I'll fly to Toronto to go see it.
 
 [00:29:30] Norm:  
 And you know why it's worth doing that? If you see photos of it being exhibited in Frankfurt, Berlin, and in Sydney, the museum curators they all arrange it and present the material in very, very different ways and very unique ways.

@@ -83,7 +83,7 @@ I am not wearing a spacesuit to the next con.
 What?
 
 [00:04:01] Kishore:  
-challenge extended?
+Challenge extended?
 
 [00:04:02] Norm:  
 Okay,

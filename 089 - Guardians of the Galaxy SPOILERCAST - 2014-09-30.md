@@ -1055,10 +1055,10 @@ Gamora.
 Gamora says that, and I was like, I was actually like, I'm a little mad. I haven't heard that line before. It's a great line. Of course, it's a beautiful. This is where the movie kicks into Act Three moment.
 
 [00:26:47] Norm:  
-and then Nebula from Doctor Who. Karen
+And then Nebula from Doctor Who. Karen
 
 [00:26:51] Will:  
-plays Amy Pond, right?
+Plays Amy Pond, right?
 
 [00:26:52] Norm:  
 Yes.
@@ -1079,7 +1079,7 @@ Yeah, the blue Gamora.
 That's terrifying. Yeah,
 
 [00:26:59] Norm:  
-and she's from Doctor Who, the redhead.
+And she's from Doctor Who, the redhead.
 
 [00:27:01] Adam:  
 Oh wow!

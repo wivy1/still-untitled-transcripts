@@ -635,10 +635,10 @@ Oh my! What a revelation!
 Yeah, wow, really amazing. And they filmed a family, a divorced family,
 
 [00:14:16] Will:  
-a family story,
+A family story,
 
 [00:14:16] Adam:  
-a family story every year for 12 years, and so you get to watch this kid grow up.
+A family story every year for 12 years, and so you get to watch this kid grow up.
 
 [00:14:30] Norm:  
 And the amazing thing is,
@@ -692,7 +692,7 @@ So here's the thing that
 I haven't seen it yet. Yeah. Full disclosure, you guys have.
 
 [00:15:21] Adam:  
-and you will. And I don't think there's anything we could say actually about its structure or its plot that would genuinely ruin the experience of watching it because it's not like any other film. He's done something really sort of really radical. One in the shooting over 12 years. That's incredible. And I remember hearing about an idea like this early on. Apparently, Kubrick was thinking about doing something similar for AI.
+And you will. And I don't think there's anything we could say actually about its structure or its plot that would genuinely ruin the experience of watching it because it's not like any other film. He's done something really sort of really radical. One in the shooting over 12 years. That's incredible. And I remember hearing about an idea like this early on. Apparently, Kubrick was thinking about doing something similar for AI.
 
 [00:15:50] Norm:  
 Oh.
@@ -734,7 +734,7 @@ But when you think about the actual. How you? Sorry, how do I put this? The rema
 Like the movies that are family dramas that I like the most almost always that's that you walk away feeling like you're a part of the family and you just left the family reunion or whatever
 
 [00:16:47] Adam:  
-exactly
+Exactly
 
 [00:16:47] Will:  
 The dramatic set pieces. So the fact that this takes place over 12 years is super interesting to me.
@@ -746,7 +746,7 @@ It is, and it's in the end. Have you ever read A Hundred Years of Solitude?
 No,
 
 [00:17:05] Adam:  
-it's totally worth reading. Worth reading is the shittiest encomium I could possibly give. It's an amazing book, but one of the things I love most about it, and I've read it twice, is that when you're done with it, there's so much that happens in the book you don't remember it all. It feels like a memory inside you, like the stories your family has.
+It's totally worth reading. Worth reading is the shittiest encomium I could possibly give. It's an amazing book, but one of the things I love most about it, and I've read it twice, is that when you're done with it, there's so much that happens in the book you don't remember it all. It feels like a memory inside you, like the stories your family has.
 
 [00:17:29] Will:  
 You internalize.
@@ -758,19 +758,19 @@ You internalize it, and Boyhood feels very similar. I think that Boyhood. I thin
 That's amazing. Like if you look at people who like who've successfully cast at six years old to go across a long period of time, the only other time I can think of somebody doing that successfully was like Harry Potter. You look at Chris Columbus
 
 [00:18:05] Adam:  
-yeah that was for all three of them that was incredible casting.
+Yeah that was for all three of them that was incredible casting.
 
 [00:18:07] Will:  
-cast yeah like even all the even the supporting kids all turned out perfect like it worked out who knew
+Cast yeah like even all the even the supporting kids all turned out perfect like it worked out who knew
 
 [00:18:13] Norm:  
 Yeah.
 
 [00:18:13] Will:  
-but yeah but this is a much more challenging thing I think than that because this kid essentially is carrying the movie right
+But yeah but this is a much more challenging thing I think than that because this kid essentially is carrying the movie right
 
 [00:18:20] Norm:  
-the family carries the movie. There have been other like documentaries, for example, have tracked.
+The family carries the movie. There have been other like documentaries, for example, have tracked.
 
 [00:18:26] Will:  
 There is a lives
@@ -842,10 +842,10 @@ Right.
 The whole film could have been written like a traditionally and shot traditionally. That story could have been told, and it could have been cast with multiple parts for the kid,
 
 [00:21:18] Adam:  
-right,
+Right,
 
 [00:21:18] Norm:  
-and then with makeup for the family. But this meta awareness of as you watch it, you realize that these are actors that have done things with their lives, and then also come back and to have the role right into it and to embody those characters immediately. Again,
+And then with makeup for the family. But this meta awareness of as you watch it, you realize that these are actors that have done things with their lives, and then also come back and to have the role right into it and to embody those characters immediately. Again,
 
 [00:21:32] Adam:  
 well, I mean, and Patricia Arquette said that was the easy part. She said they understood these characters so deeply, just getting right into them. Plus, watching their bodies and faces change over a you know over a decade, Ethan Hawke does so well at playing cool dad at the beginning and sort of not cool dad anymore at the end.
@@ -938,7 +938,7 @@ Yeah.
 And
 
 [00:23:14] Adam:  
-and you see him. You see him settle into this this really lovely adult, this this graceful person whose family is informed by mostly by loving each other, and you know that
+And you see him. You see him settle into this this really lovely adult, this this graceful person whose family is informed by mostly by loving each other, and you know that
 
 [00:23:25] Norm:  
 Oh, my God.
@@ -950,7 +950,7 @@ Patricia Arquette is such an undersung actress. I actually. I don't believe in p
 No,
 
 [00:23:38] Adam:  
-but Medium was a phenomenal show, specifically because of the acting of her and her husband and their family. That was an amazing show. Patricia Arquette is incredible.
+But Medium was a phenomenal show, specifically because of the acting of her and her husband and their family. That was an amazing show. Patricia Arquette is incredible.
 
 [00:23:50] Will:  
 She’s always good.
@@ -1076,7 +1076,7 @@ Right? And then it resonates now, and so to be able to capture all of that, I me
 I also have to remember, imagine just from a creator from the standpoint of the people who are working on it, that it's almost like summer camp, right? Like every year you come back for two weeks, you see these people that you only see once a year, you get together, you work out what you're going to do, you go out and shoot it. And then you go away, and you come back, and you catch up again this next next year around the same time,
 
 [00:27:14] Adam:  
-right?
+Right?
 
 [00:27:36] Will:  
 And I have to imagine that's like that's very unlike most filmmaking.
@@ -1088,7 +1088,7 @@ Patricia Arquette said that that was that last shoot was the hardest one because
 Yeah,
 
 [00:27:39] Adam:  
-they used the same crew. They shot on 35 millimeter film, which for most of the crew, for the last five years, was the only time anyone was using 35 millimeter film. It was all the same grips and everybody, and on the last two scenes take place about eight hours apart in Texas, and so they piled the entire crew into a bus and drove them to the last location for the last scene.
+They used the same crew. They shot on 35 millimeter film, which for most of the crew, for the last five years, was the only time anyone was using 35 millimeter film. It was all the same grips and everybody, and on the last two scenes take place about eight hours apart in Texas, and so they piled the entire crew into a bus and drove them to the last location for the last scene.
 
 [00:28:14] Will:  
 They shoot it contiguously. I mean, I know obviously they shot the years.

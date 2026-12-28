@@ -98,7 +98,7 @@ You were on that episode, and I remember watching that. Was I didn't really know
 It was crazy
 
 [00:02:59] Will:  
-before like the show was over.
+Before like the show was over.
 
 [00:03:00] Max:  
 It was. It was a huge break for us. And then I became friends with Ryan because I reached out and I was like, " Thank you for doing that." And Ryan was. Did you know Ryan?

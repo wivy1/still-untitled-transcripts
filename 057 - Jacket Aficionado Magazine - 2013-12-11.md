@@ -218,7 +218,7 @@ For your New Year's party last year.
 Yeah,
 
 [00:08:40] Will:  
-do you? I guess I figured I should give context for the folks at home.
+Do you? I guess I figured I should give context for the folks at home.
 
 [00:08:44] Adam:  
 Yes.

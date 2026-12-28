@@ -587,7 +587,7 @@ Solid stinging loss when you have to buy in three or four times.
 The weight on these
 
 [00:12:42] Norm:  
-rebuy?
+Rebuy?
 
 [00:12:43] Adam:  
 What's that?

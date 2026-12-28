@@ -1538,7 +1538,7 @@ Yeah.
 Interesting,
 
 [00:35:58] Unknown speaker:  
-huh?
+Huh?
 
 [00:35:58] Adam:  
 Yeah, totally amazing.

@@ -998,10 +998,10 @@ In negative two degree water,
 Two degree
 
 [00:22:17] Norm:  
-negative two,
+Negative two,
 
 [00:22:18] Adam:  
-negative two,
+Negative two,
 
 [00:22:18] Will:  
 Two negative two Celsius or Fahrenheit? Must be Celsius.
@@ -1010,7 +1010,7 @@ Two negative two Celsius or Fahrenheit? Must be Celsius.
 Yeah, Celsius. Right below
 
 [00:22:23] Will:  
-negative two Fahrenheit would freeze.
+Negative two Fahrenheit would freeze.
 
 [00:22:23] Adam:  
 Yeah, no, it's negative two because it’s salt water.

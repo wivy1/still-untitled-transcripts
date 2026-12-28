@@ -509,7 +509,7 @@ No, no, it's there, but it's
 In Disneyland, but not in Disney World anymore,
 
 [00:12:55] Norm:  
-and it's a crappy ride.
+And it's a crappy ride.
 
 [00:12:55] Adam:  
 Oh, you just shit on his childhood.
@@ -1151,7 +1151,7 @@ Well, because you did Halloween at school.
 Halloween at school. See, they would take all the kids out and do a parade, which is like everyone walks in one line around the courtyard.
 
 [00:27:02] Adam:  
-but if you didn't have a costume, what were you? You just were on the sidelines, or you had to walk as I am Joe Smith.
+But if you didn't have a costume, what were you? You just were on the sidelines, or you had to walk as I am Joe Smith.
 
 [00:27:07] Norm:  
 I am a hobo. You didn't get to walk, and all the kids like you had to have some costume.

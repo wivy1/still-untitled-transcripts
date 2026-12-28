@@ -494,7 +494,7 @@ For sure, I just filmed the TV show in Germany where we took kids to a junkyard 
 While you were helping,
 
 [00:25:29] Laura Kampf:  
-while yeah, yeah, I was helping them, and they were just okay. We just need hot glue. We're fine, and no, you actually need. I can help you with that. Yeah, it was really interesting, and then. They were shooting a. They were doing a challenge against each other, which soapbox car is the fastest, or which is the best build, and yeah, it was very interesting and it was very successful. It was only four episodes, but they talking about to do another season of it because it was really successful.
+While yeah, yeah, I was helping them, and they were just okay. We just need hot glue. We're fine, and no, you actually need. I can help you with that. Yeah, it was really interesting, and then. They were shooting a. They were doing a challenge against each other, which soapbox car is the fastest, or which is the best build, and yeah, it was very interesting and it was very successful. It was only four episodes, but they talking about to do another season of it because it was really successful.
 
 [00:25:31] Adam:  
 Yeah,

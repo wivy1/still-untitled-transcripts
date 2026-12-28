@@ -308,7 +308,7 @@ these are like pieces of art, technically,
 Yeah,
 
 [00:08:45] Norm:  
-that have a commercial purpose and a business purpose.
+That have a commercial purpose and a business purpose.
 
 [00:08:48] Will:  
 Well, it's definitely design, right? Like it's what's like the genre. It's like executive walk-on music. You know about this, right?
@@ -317,7 +317,7 @@ Well, it's definitely design, right? Like it's what's like the genre. It's like 
 Yeah,
 
 [00:08:48] Will:  
-like pop songs that are designed specifically so that executives have something hyped up to walk on to when they're at a big conference. So U2's Vertigo, pretty much everything by the Black Eyed Peas, right? Like it's hype up music for a crowd.
+Like pop songs that are designed specifically so that executives have something hyped up to walk on to when they're at a big conference. So U2's Vertigo, pretty much everything by the Black Eyed Peas, right? Like it's hype up music for a crowd.
 
 [00:09:09] Adam:  
 Yeah, Jamie and I did a whole stage tour where it was back in black.
@@ -329,7 +329,7 @@ Yeah, that's a perfect one. I mean, that's only for cool executives.
 So that's a classic music piece for this was an Iron Man for coming like for in the second act, but right before third act, when the hero rebuilds themselves after the downfall. Yeah,
 
 [00:09:31] Will:  
-after the downfall.
+After the downfall.
 
 [00:09:31] Adam:  
 Did you ever hear about Mickey Rourke on Iron Man Two? That for the scene in which he shows up at the racetrack in Iron Man Two, I know it's hard to remember such a terrible movie.
@@ -686,16 +686,16 @@ Is that Don't Stop Believin'?
 I think so. He also did Step Up. One of
 
 [00:24:00] Will:  
-the okay,
+The okay,
 
 [00:24:00] Adam:  
-okay. So it is the transitions all. There is so many ways in which I can see him using Stanley Donen color palettes as inspiration, and. You really feel at any moment in Crazy Rich Asians that someone's about to break into song,
+Okay. So it is the transitions all. There is so many ways in which I can see him using Stanley Donen color palettes as inspiration, and. You really feel at any moment in Crazy Rich Asians that someone's about to break into song,
 
 [00:24:16] Norm:  
 Break into song and tap dance.
 
 [00:24:17] Adam:  
-exactly.
+Exactly.
 
 [00:24:17] Norm:  
 Yeah,
@@ -740,7 +740,7 @@ So a lot of the shooting was unbelievably constrained by time. So they have like
 Oh, wow.
 
 [00:24:53] Will:  
-and when the money for the security guy for that set of $500,000 earrings ran out, that shoot was over, and they had to do the rest of that.
+And when the money for the security guy for that set of $500,000 earrings ran out, that shoot was over, and they had to do the rest of that.
 
 [00:25:00] Adam:  
 Those were in two scenes; they had to shoot those two scenes back to back.

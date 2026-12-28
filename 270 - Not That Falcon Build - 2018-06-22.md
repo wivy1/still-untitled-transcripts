@@ -608,7 +608,7 @@ Yeah
 And then this year for San Diego it's gonna be Star Wars themed
 
 [00:15:54] Adam:  
-ooh yeah yeah and we are helping test as part of this.
+Ooh yeah yeah and we are helping test as part of this.
 
 [00:15:57] Norm:  
 Yes yes

@@ -1064,7 +1064,7 @@ Yeah,
 Right. Like that was
 
 [00:25:45] Will:  
-it's the Aaron Spelling teen drama. But they didn't do it. It wasn't saccharin. They did really good music, like shockingly good music for the time.
+It's the Aaron Spelling teen drama. But they didn't do it. It wasn't saccharin. They did really good music, like shockingly good music for the time.
 
 [00:25:56] Norm:  
 And I think it was one of the first that had those the music highly integrated, the pop music.
@@ -1604,7 +1604,7 @@ Brutal. Yeah,
 She. Yeah,
 
 [00:36:26] Adam:  
-that that that freshly made me angry.
+That that that freshly made me angry.
 
 [00:36:29] Will:  
 Oh my god.

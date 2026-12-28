@@ -230,7 +230,7 @@ Yes. To be honest, the art direction of the cities in Total Recall is magnificen
 Yeah,
 
 [00:06:23] Adam:  
-it's just in the service Of a terrible plot and like unwatchable movie. Ghost in the Shell, a better movie, still super flawed. But again, my problem with that was like all the cityscapes clearly inspired and influenced by Blade Runner, and yet to no end. Like there was no way that the cityscape shots really pushed the plot forward. Whereas when Denis Villeneuve was shooting Juarez, I'm that plot is moving forward. I'm learning things about this culture in that cityscape shot.
+It's just in the service Of a terrible plot and like unwatchable movie. Ghost in the Shell, a better movie, still super flawed. But again, my problem with that was like all the cityscapes clearly inspired and influenced by Blade Runner, and yet to no end. Like there was no way that the cityscape shots really pushed the plot forward. Whereas when Denis Villeneuve was shooting Juarez, I'm that plot is moving forward. I'm learning things about this culture in that cityscape shot.
 
 [00:06:55] Mark:  
 It's a character,
@@ -338,7 +338,7 @@ Until then.
 No,
 
 [00:13:50] Adam:  
-like it was fascinating because I knew the film even in 1992. I knew the film so intimately. The title sequence is different. The music is all scratch music. Vangelis's music hadn't been written yet, most of it. I mean, radical scenes that aren't in this final in what we've seen, different versions of scenes,
+Like it was fascinating because I knew the film even in 1992. I knew the film so intimately. The title sequence is different. The music is all scratch music. Vangelis's music hadn't been written yet, most of it. I mean, radical scenes that aren't in this final in what we've seen, different versions of scenes,
 
 [00:14:08] Mark:  
 And a lot of that actually made it into the European cut. There's one shot that I know that I'm watching the European cut is when they're in the noodle shop and you see the plate of food hit the table.

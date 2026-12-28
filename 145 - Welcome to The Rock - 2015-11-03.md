@@ -83,7 +83,7 @@ Okay.
 I personally have never ridden a trolley car,
 
 [00:02:07] Norm:  
-cable car. Yeah.
+Cable car. Yeah.
 
 [00:02:08] Will:  
 I don't think I've ever ridden a street a cable car.

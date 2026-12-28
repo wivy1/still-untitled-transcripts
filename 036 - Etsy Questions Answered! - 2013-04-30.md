@@ -287,7 +287,7 @@ Still Untitled, and that has a hardcoded 30-minute video.
 All DSLRs and all all cameras, photo - cameras that shoot video,
 
 [00:07:59] Will:  
-thanks Germany.
+Thanks Germany.
 
 [00:08:00] Norm:  
 Yes.
@@ -728,13 +728,13 @@ Mm-hmm.
 And culturally, when I was a kid, science was the field that you would refer to talk about the opposite of creativity. It was just people making lists and stuff like that. But I think that people are understanding now, with the communities that the web engenders, that science is both is very creative. You also have Sorry, I just lost my train of thought. I started thinking about communities of scientists doing art. I mean, that's the other one is you have a lot of wonderful art over the past 20 years, based deeply and in embedded deeply in science
 
 [00:28:09] Will:  
-and math. Yeah,
+And math. Yeah,
 
 [00:28:09] Adam:  
-and mathematics and you know a kid getting kids. It was a question was getting kids interested or advice. No,
+And mathematics and you know a kid getting kids. It was a question was getting kids interested or advice. No,
 
 [00:28:17] Will:  
-no advice. Would you have for kids who are interested in pursuing science in the arts?
+No advice. Would you have for kids who are interested in pursuing science in the arts?
 
 [00:28:21] Adam:  
 I think that the I don't know. I mean, I you know I just kept on following the things I was interested in. I'd say more to the parents of kids who are interested in science in the arts. Neither costs a lot to support at its most basic level.

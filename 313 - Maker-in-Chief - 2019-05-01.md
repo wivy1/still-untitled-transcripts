@@ -680,7 +680,7 @@ Yeah, exactly. It's a non circuitous
 Yeah
 
 [00:25:13] Steph:  
-route, right?
+Route, right?
 
 [00:25:17] Adam:  
 And I really appreciate that. Nick had another way when we started our interview. We were just shooting the breeze and kind of warming up, and he said, " What have you made lately?" And I said, " Oh, actually, this last weekend, I..." Came into my shop. There's this big under the sink cabinet in the island in my kitchen, and it was with these terrible sort of container store upright metal racks.

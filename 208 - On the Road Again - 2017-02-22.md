@@ -137,7 +137,7 @@ Wow, really?
 Right. No, he never does. And this is look, I'm a guilty mansplainer. It's a problem I have to work on. I have to watch it. But Michael, no matter what he's explaining, no matter how deep he's explaining it, he's never pretending ever to even slightly more knowledge than he has,
 
 [00:08:57] Unknown speaker:  
-huh?
+Huh?
 
 [00:08:57] Norm:  
 Or that audience, he gives the audience the benefit of the doubt, and
@@ -515,7 +515,7 @@ So I have been i i my mental state on those has gone from well, this is weird. W
 Really,
 
 [00:29:32] Will:  
-it is like if it is, it literally looks like they're making a shot for shot live action remake of the movie. They have the scene with Gaston jumping up on the table and you know flipping the table over on his little on his buddy, and they have the dance scene with the Angela Lansbury song and the whole thing, and like on one hand, it's it seems creatively bankrupt, and I'm really cynical about it. But on the other hand, it looks like an amazing piece of filmmaking.
+It is like if it is, it literally looks like they're making a shot for shot live action remake of the movie. They have the scene with Gaston jumping up on the table and you know flipping the table over on his little on his buddy, and they have the dance scene with the Angela Lansbury song and the whole thing, and like on one hand, it's it seems creatively bankrupt, and I'm really cynical about it. But on the other hand, it looks like an amazing piece of filmmaking.
 
 [00:30:01] Adam:  
 Oh, okay. I have not watched any of those trailers because I've been too afraid that it would just horrify me in the Uncanny Valley.

@@ -338,7 +338,7 @@ I am at a cocktail party and there's a guy there going ah Con Air no again I rem
 Yeah,
 
 [00:08:03] Adam:  
-because I got precisely what I paid my $10 for. Con Air was exactly as advertised, and Pacific Rim is exactly as advertised. It is a genre film. The plot is an arrow. It is, and it is a just a beautiful ride. I've loved it each time that I've seen it. I love that Guillermo writes strong female characters. Mako is a terrific character
+Because I got precisely what I paid my $10 for. Con Air was exactly as advertised, and Pacific Rim is exactly as advertised. It is a genre film. The plot is an arrow. It is, and it is a just a beautiful ride. I've loved it each time that I've seen it. I love that Guillermo writes strong female characters. Mako is a terrific character
 
 [00:08:31] Norm:  
 And great casting.

@@ -260,7 +260,7 @@ And I told my dad that was my assignment, and he literally like turned the car a
 A lot of cardboard,
 
 [00:09:28] Adam:  
-just a big fat stack. And I got so inspired, I built like I started out with the MTV logo. This would be 1984 when MTV's absolutely the only thing worth watching on TV.
+Just a big fat stack. And I got so inspired, I built like I started out with the MTV logo. This would be 1984 when MTV's absolutely the only thing worth watching on TV.
 
 [00:09:40] Will:  
 They still had music.

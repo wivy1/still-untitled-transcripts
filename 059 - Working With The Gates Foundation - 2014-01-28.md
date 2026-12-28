@@ -44,10 +44,10 @@ Imagine a world.
 It went on sale 10 minutes ago, and I had
 
 [00:00:16] Adam:  
-imagine a world
+Imagine a world
 
 [00:00:17] Will:  
-where you can buy concert tickets from an ATM.
+Where you can buy concert tickets from an ATM.
 
 [00:00:21] Adam:  
 Right, and $20 concert tickets are only $59.95 after the convenience fees.

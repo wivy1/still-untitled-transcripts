@@ -1106,7 +1106,7 @@ It is a great San Francisco is a great gift city, and I will tell you there is a
 You turned us on to this
 
 [00:23:17] Adam:  
-dandelion.
+Dandelion.
 
 [00:23:18] Will:  
 Dandelion is wonderful.

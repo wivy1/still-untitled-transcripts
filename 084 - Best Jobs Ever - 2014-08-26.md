@@ -281,7 +281,7 @@ Okay,
 Totally.  So he had a tremendous amount of contacts. When I was 18 and dropped out of 18 19, dropped out of college and wanted to get some work, he we opened up the real directory, and he was like, " Okay, that guy used to be my assistant. That guy's an old friend. That guy's and I just started calling them, and I called a bunch of different guys, and several of them gave me work. Like,
 
 [00:07:40] Will:  
-and this is when you were this is when you learned to be a graphic designer.
+And this is when you were this is when you learned to be a graphic designer.
 
 [00:07:43] Adam:  
 This is before I started. getting, This is before I got hired as a graphic designer. So about a year and a half, two years, and one of them was a guy named Bob Blechman. Now, back when we were kids, there were these commercials for Perrier. That was all these squiggly line animated commercials where this guy ran up and put a straw in the ground and drank the Perrier. That wow!
@@ -653,7 +653,7 @@ Yeah yeah we have very low turnover. Yeah okay. Very very low. I so I couldn't p
 More often than not, they're going to say, " That's great. Here's what what what are you what are you interested in? What can we do to make?" Because they want to keep you happy
 
 [00:21:24] Adam:  
-as an employer. Yeah, as an employer, when I have an employee who's interested, I know they're going to do really well. They're going to have a leg up, right? The other one is you got to tell people what you're doing. Like you got to crow a little bit about what you're doing, and I don't mean brag about it, but I just mean when you're doing something cool, you got to talk about it so that people understand you're the only one out there selling your value.
+As an employer. Yeah, as an employer, when I have an employee who's interested, I know they're going to do really well. They're going to have a leg up, right? The other one is you got to tell people what you're doing. Like you got to crow a little bit about what you're doing, and I don't mean brag about it, but I just mean when you're doing something cool, you got to talk about it so that people understand you're the only one out there selling your value.
 
 [00:21:50] Will:  
 But the other benefit of talking about stuff with people, especially when you're in a great work environment,

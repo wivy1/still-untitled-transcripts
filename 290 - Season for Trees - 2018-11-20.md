@@ -407,7 +407,7 @@ Apply their trade. Right, what was that?
 Nothing. Don't worry about it. It's probably fine. I
 
 [00:12:08] Kayte:  
-had I recently had a few trees cut down that are actually quite large, and I asked the tree service to leave the logs. Because I desperately want to make things out of them and have it be part of my house or furniture or outside, something like that. And now I've been falling into these YouTube holes of like, okay, what if I try to somewhat mill it to start with? Because I am having a hard time actually finding mills that will come get it, transport it, work with it. And I do find that I am just mesmerized. Like it's the you know crappiest quality videos and like cheesy music on top of it because it's just some guy who did it and his wife like uploaded it.
+Had I recently had a few trees cut down that are actually quite large, and I asked the tree service to leave the logs. Because I desperately want to make things out of them and have it be part of my house or furniture or outside, something like that. And now I've been falling into these YouTube holes of like, okay, what if I try to somewhat mill it to start with? Because I am having a hard time actually finding mills that will come get it, transport it, work with it. And I do find that I am just mesmerized. Like it's the you know crappiest quality videos and like cheesy music on top of it because it's just some guy who did it and his wife like uploaded it.
 
 [00:12:46] Adam:  
 Oh yeah, people with their like they've bolted a chainsaw onto some arrangement of old farm equipment they had and they're like pulling logs through it. Yep. Speaking of which I really could use a like 18-inch diameter, three-foot-high stump in the shop.

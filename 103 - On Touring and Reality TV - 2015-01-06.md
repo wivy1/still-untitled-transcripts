@@ -947,7 +947,7 @@ Are you gonna do one in Europe ever?
 We are looking at Europe. It's expensive to take all of our gear across an ocean, and so those costs have to be figured out. But eventually, yes, we do want to do the UK, for which there's a bunch of demand, and Europe, especially Northern Europe, Netherlands, Norway. Big lots of
 
 [00:24:33] Will:  
-tested's real big in Scandinavia for some reason. I don't
+Tested's real big in Scandinavia for some reason. I don't
 
 [00:24:36] Frank Ippolito:  
 Know. Should piggyback with like Penn and Teller when they do their European tours. They just did one.

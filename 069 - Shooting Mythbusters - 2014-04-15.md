@@ -812,7 +812,7 @@ Recording deck.
 Oh yeah,
 
 [00:17:23] Adam:  
-which had this wonderful feature that if you brought the metadata onto the screen to see things and you didn't remove it, it recorded on a fucking tape.
+Which had this wonderful feature that if you brought the metadata onto the screen to see things and you didn't remove it, it recorded on a fucking tape.
 
 [00:17:33] Will:  
 So I'll tell you a secret about those little clamshell recorders.

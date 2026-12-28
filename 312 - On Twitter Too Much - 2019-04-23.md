@@ -521,7 +521,7 @@ It is rare, and he's just lovely. He's just one of the nicest people. And
 I remember Richard LaGravenese talks about how surprised he was that Gilliam brought him into Fisher King, the whole process of shooting,
 
 [00:21:25] Michael Green:  
-right? Some and no, but what was an interesting thing for me? So Denis and I got on very well, very hand in glove throughout writing and for a good year of development, and then came out and did some stuff for them during prep. But then time came for shooting, and the first few days of shooting, like my experiences are usually. Again, staying hand in glove, but and it was this was a new one because it was a very positive moment where I realized, ah, he's moved past needing me, and I realized every time I would be talking with him, he was being polite, like he was being very nice and chatty. But I could tell oh, he does, he's done.
+Right? Some and no, but what was an interesting thing for me? So Denis and I got on very well, very hand in glove throughout writing and for a good year of development, and then came out and did some stuff for them during prep. But then time came for shooting, and the first few days of shooting, like my experiences are usually. Again, staying hand in glove, but and it was this was a new one because it was a very positive moment where I realized, ah, he's moved past needing me, and I realized every time I would be talking with him, he was being polite, like he was being very nice and chatty. But I could tell oh, he does, he's done.
 
 [00:21:56] Adam:  
 Wow.

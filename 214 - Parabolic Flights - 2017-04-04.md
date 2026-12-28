@@ -80,7 +80,7 @@ Actually, on that front, using Apple Share between my phone and my computer, one
 Yeah, I just AirDrop
 
 [00:04:07] Adam:  
-from a phone to a Mac is is is lovely. But iTunes itself is like okay. Let me just like I recognize there are all sorts of people will watch this and be like oh I didn't have the same problem. But I just want to point out when I'm listening to a song on my phone and then I turn that phone off, or I'm listening to a podcast or an iBook and I turn my phone off and then I open it up the next day. Why do I have to re navigate through all the menus to get back to the thing I was listening to yesterday?
+From a phone to a Mac is is is lovely. But iTunes itself is like okay. Let me just like I recognize there are all sorts of people will watch this and be like oh I didn't have the same problem. But I just want to point out when I'm listening to a song on my phone and then I turn that phone off, or I'm listening to a podcast or an iBook and I turn my phone off and then I open it up the next day. Why do I have to re navigate through all the menus to get back to the thing I was listening to yesterday?
 
 [00:04:42] Norm:  
 Yep.

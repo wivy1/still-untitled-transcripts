@@ -1130,7 +1130,7 @@ Whether you're with your family or not, and whatever you think, and I agree with
 On the other side, Thanksgiving is also the harvest festival, and like,
 
 [00:26:22] Adam:  
-and then they're spending time with your family, which is a different tradition and doesn't have to be linked to.
+And then they're spending time with your family, which is a different tradition and doesn't have to be linked to.
 
 [00:26:27] Norm:  
 Take it back.

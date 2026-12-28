@@ -962,7 +962,7 @@ Wow! Yeah.
 And he's like, but the book's good. I like it. But that was cool. One of the earliest feedbacks I got was from Commander Hadfield because they had sent out a an
 
 [00:39:19] Adam:  
-advance copy
+Advance copy
 
 [00:39:20] Andy Weir:  
 An ARC to lots of people, and Hadfield came back with a pull quote right away.

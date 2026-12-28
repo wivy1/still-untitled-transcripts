@@ -401,10 +401,10 @@ Right. Well, eBay started this. Right. Yeah. eBay started this in the late '90s,
 Oh man,
 
 [00:10:38] Will:  
-there are there is a market full of other people that are into collecting that exact same thing. And
+There are there is a market full of other people that are into collecting that exact same thing. And
 
 [00:10:55] Adam:  
-you can go and find the six million dollar man of your childhood dreams.
+You can go and find the six million dollar man of your childhood dreams.
 
 [00:10:58] Will:  
 Yeah.

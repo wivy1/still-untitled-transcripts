@@ -1106,7 +1106,7 @@ Yeah.
 Like he's been gone for a while, and now he comes back. It's strange, but
 
 [00:22:47] Will:  
-we've seen so many origin stories at this point. Well, and the problem with that movie was the kid too. The kid was the whole bit with the kid. Is he Superman's kid? Is he not Superman's kid? Yeah.
+We've seen so many origin stories at this point. Well, and the problem with that movie was the kid too. The kid was the whole bit with the kid. Is he Superman's kid? Is he not Superman's kid? Yeah.
 
 [00:22:55] Adam:  
 Oh, right, right, right.

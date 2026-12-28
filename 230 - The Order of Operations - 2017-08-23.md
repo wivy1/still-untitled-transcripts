@@ -896,7 +896,7 @@ I think that's it. On the site.
 What's on the site? Yes
 
 [00:27:46] Norm:  
-on the site this week. There's a couple things unboxings and things that we're going to be showing from the cave that we're shooting actually today. We have pending an approval for an edit. A video from our visit to CERN is going to go up this week.
+On the site this week. There's a couple things unboxings and things that we're going to be showing from the cave that we're shooting actually today. We have pending an approval for an edit. A video from our visit to CERN is going to go up this week.
 
 [00:28:03] Adam:  
 Very exciting,

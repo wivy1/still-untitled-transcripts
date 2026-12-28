@@ -287,7 +287,7 @@ And there are close ups of Chewbacca's face, which is the real testament to the 
 Yeah,
 
 [00:07:34] Will:  
-like there are close ups of Chewbacca reacting to stuff. He feels like when I was a kid and was watching Star Wars because I am a little bit younger than you were, so I saw Star Wars probably when I was six, if I had to guess, and like I thought Chewbacca, I expected to go out in the world and one day see real Chewbacca's at that point in my life.
+Like there are close ups of Chewbacca reacting to stuff. He feels like when I was a kid and was watching Star Wars because I am a little bit younger than you were, so I saw Star Wars probably when I was six, if I had to guess, and like I thought Chewbacca, I expected to go out in the world and one day see real Chewbacca's at that point in my life.
 
 [00:07:51] Adam:  
 Right.
@@ -647,7 +647,7 @@ Harryhausen, yeah, it is. Like I can't gush enough about what an amazing magazin
 It seems expensive if you don't understand what you're getting,
 
 [00:23:11] Adam:  
-right? And but all you need to do is go and look and see that like issue one, issue seven, the Blade Runner issue might sell on eBay for like $150 or more in good condition. That trying to get this information in any other way would cost thousands and thousands of dollars.
+Right? And but all you need to do is go and look and see that like issue one, issue seven, the Blade Runner issue might sell on eBay for like $150 or more in good condition. That trying to get this information in any other way would cost thousands and thousands of dollars.
 
 [00:23:28] Will:  
 Well, and the neat thing is they're putting them out as PDFs too. I think so. So you'll be able to they're OCR'd, so you'll be able to go through and search for specific things that you're looking for. So you can find references to key set pieces and props and stuff like that. I'm really excited about it, and I mean, it seems to be going well for them.

@@ -461,7 +461,7 @@ This. It's what it's why we built the animation studio that we built with Foo.
 Right,
 
 [00:13:18] Will:  
-is so that you can instead of you know spending you know six months pre-production on a TV show and then shipping it off for 50 weeks to Southeast Asia or Africa to be animated,
+Is so that you can instead of you know spending you know six months pre-production on a TV show and then shipping it off for 50 weeks to Southeast Asia or Africa to be animated,
 
 [00:13:18] Adam:  
 Yeah.

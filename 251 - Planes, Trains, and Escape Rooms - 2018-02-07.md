@@ -647,7 +647,7 @@ And for those train ride enthusiasts, because there are like the railroads are l
 Oh, for routes that
 
 [00:15:32] Norm:  
-aren't often taken, so they can see those views by train, and then so they'll retire cars, and they've actually Amtrak has sold some of old cars to private owners.
+Aren't often taken, so they can see those views by train, and then so they'll retire cars, and they've actually Amtrak has sold some of old cars to private owners.
 
 [00:15:42] Adam:  
 What do they do with them?

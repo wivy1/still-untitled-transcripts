@@ -695,13 +695,13 @@ It made me so upset.
 But so there's two things that they were clearly they clearly knew this was going to be a problem,
 
 [00:17:28] Adam:  
-right?
+Right?
 
 [00:17:28] Will:  
 Because they make the final conflict require both of them working separately together to same purposes. Chris Pratt has to risk his life to do the part that he has to do,
 
 [00:17:28] Adam:  
-right?
+Right?
 
 [00:17:28] Will:  
 And then she comes out and saves him at the end because, like her, his choice when he wakes her up is madness versus versus waking waking her up and killing her essentially,

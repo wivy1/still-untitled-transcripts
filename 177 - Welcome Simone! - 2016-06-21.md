@@ -755,7 +755,7 @@ Yeah,
 And so yeah, you do develop those
 
 [00:23:19] Simone:  
-mechanisms,
+Mechanisms,
 
 [00:23:20] Adam:  
 Those mechanisms, and

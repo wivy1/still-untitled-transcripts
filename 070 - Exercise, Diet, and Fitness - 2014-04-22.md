@@ -29,10 +29,10 @@ No, we want the first third of the podcast.
 Okay,
 
 [00:00:20] Adam:  
-no, no,
+No, no,
 
 [00:00:21] Will:  
-what do you think about Buck Rogers, the '70s version with Erin Gray and the robot and the doctor on the disk on the robot? Is this something?
+What do you think about Buck Rogers, the '70s version with Erin Gray and the robot and the doctor on the disk on the robot? Is this something?
 
 [00:00:29] Adam:  
 Dr. Theopolis?

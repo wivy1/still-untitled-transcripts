@@ -776,7 +776,7 @@ Right? Yeah, yeah, yeah, because you're going to buy a bunch of, because
 You're going to buy a bunch of them, you're going to have more than one battery, and it's a modular system. It'll fit into the saw, the sawzall. You know,
 
 [00:30:35] Adam:  
-there are also companies with multiple battery types and multiple. Most companies have like a low end 12 volt, a high end 18 or 24, and then a lot of. I particularly like DeWalt because they go backwards compatible on their batteries, so you can buy a brand new lithium ion battery that will fit my old 18 volt.
+There are also companies with multiple battery types and multiple. Most companies have like a low end 12 volt, a high end 18 or 24, and then a lot of. I particularly like DeWalt because they go backwards compatible on their batteries, so you can buy a brand new lithium ion battery that will fit my old 18 volt.
 
 [00:30:54] Will:  
 Oh, really?
@@ -1880,7 +1880,7 @@ And this is still available, right?
 It is available, and this
 
 [00:59:30] Adam:  
-is a literally dozens of hours of oogling and drooling and making plans to purchase. And actually, it's one of the ultimate bathroom books.
+Is a literally dozens of hours of oogling and drooling and making plans to purchase. And actually, it's one of the ultimate bathroom books.
 
 [00:59:41] Kevin:  
 It is.
