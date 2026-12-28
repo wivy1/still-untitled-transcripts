@@ -80,7 +80,7 @@ Yeah, yeah. So you know that at that point, I think the Muppet Show was one of t
 Are you kidding?
 
 [00:05:29] Adam:  
-No, not at all.
+No, I’m not kidding.
 
 [00:05:30] Will:  
 Holy hell, dude! It looks like something we could put together in a basement someplace. Okay, not not the end. Like by the time they get to the third and fourth seasons, then it they're clearly spending a ton of money. But like in that first season, when it's when the guests are all people that you haven't heard about heard of, and then like Edgar Bergen shows up toward the end.

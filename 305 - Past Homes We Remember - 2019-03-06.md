@@ -143,7 +143,7 @@ We talked about it.
 Yeah, yeah, yeah.
 
 [00:02:42] Adam:  
-We specifically [unclear: waited till you were gone / We waited until you were gone].
+We specifically waited until you were gone.
 
 [00:02:44] Norm:  
 Do you have thoughts?

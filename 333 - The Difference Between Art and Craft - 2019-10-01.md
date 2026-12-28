@@ -986,7 +986,7 @@ I am gonna give it a shot. I am gonna give it a shot. I might go to an early mor
 I love an early morning matinee.
 
 [00:33:35] Adam:  
-Yeah, no, they're very straight. Coming out of one of those is very like, [unclear: bling, bling / boink, boink].
+Yeah, no, they're very straight. Coming out of one of those is very like, boink, boink.
 
 [00:33:38] Will:  
 Yeah, it's like I am good, ready for dinner now. Oh, it's 11:30. So probably no podcast next week then, because you are going straight from Comic Con on.

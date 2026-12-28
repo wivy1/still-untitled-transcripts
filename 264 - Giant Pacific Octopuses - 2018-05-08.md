@@ -1286,7 +1286,7 @@ Yes, and also, oh, two tips for Maker Faire: if you're going for the first time,
 Over 100,000 people are attending.
 
 [00:32:03] Will:  
-It's madness,
+It's a madness,
 
 [00:32:04] Adam:  
 And they are actually they have thought through this problem. If you go without doing any research, you're actually contributing to the problem, but if you do just a little research, it's going to be so much smoother for you, and it's not going to be nearly the traffic nightmare that it can often be.
