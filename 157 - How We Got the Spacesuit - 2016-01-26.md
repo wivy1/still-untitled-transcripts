@@ -370,7 +370,7 @@ Was it the type of art gallery that feels a little intimidating to go into, or k
 [00:14:11] Adam:  
 No, no, no, no, no. There's it's not intimidating. It's not like a big white space like you run into at 49 Geary, where the big established art galleries in San Francisco tend to be housed. This is a small space. I'd say it's not much bigger than about 800 square feet.
 
-[00:14:11] Norm:  
+[00:14:25] Norm:  
 Okay.
 
 [00:14:26] Will:  

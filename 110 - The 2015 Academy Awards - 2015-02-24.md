@@ -895,7 +895,7 @@ Shocking.
 [00:21:14] Will:  
 Yeah, like over the cable box.
 
-[00:21:14] Adam:  
+[00:21:17] Adam:  
 Wow,
 
 [00:21:17] Will:  
@@ -1018,7 +1018,7 @@ And no Lego movie. That was perhaps the biggest.
 [00:24:51] Will:  
 I can see that. I mean, well, the entire third act is not animated. A -
 
-[00:24:51] Adam:  
+[00:24:55] Adam:  
 Right.
 
 [00:24:56] Will:  

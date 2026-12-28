@@ -136,7 +136,7 @@ He needed to do it,
 [00:03:03] Norm:  
 And of course, his presence in movies from Labyrinth all the way to The Prestige, playing Nikola Tesla.
 
-[00:03:03] Adam:  
+[00:03:11] Adam:  
 Yeah,
 
 [00:03:11] Rebecca:  

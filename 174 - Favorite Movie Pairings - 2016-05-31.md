@@ -856,10 +856,10 @@ And yeah, the story of how he came up with them is fascinating because he was a 
 [00:16:06] Adam:  
 Building computer algorithms to take a look at walking.
 
-[00:16:06] Will:  
+[00:16:10] Will:  
 Wow.
 
-[00:16:06] Adam:  
+[00:16:11] Adam:  
 Yeah,
 
 [00:16:11] Norm:  

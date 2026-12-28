@@ -232,10 +232,10 @@ Okay,
 [00:05:06] Adam:  
 Okay. And Liev Schreiber has for years. He's Naomi Watts's husband. He's for years been one of my favorite actors. He's in Ray Donovan. He's Ray Donovan and he's phenomenal. Give him anything to do, action hero movie. Give him a. He's the villain in Salt, right?
 
-[00:05:06] Norm:  
+[00:05:21] Norm:  
 Yes.
 
-[00:05:06] Adam:  
+[00:05:21] Adam:  
 Oh,
 
 [00:05:21] Norm:  

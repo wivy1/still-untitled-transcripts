@@ -952,7 +952,7 @@ right. And I really believe, and when I say theater, I don't mean putting on ful
 [00:28:10] Norm:  
 And how storytelling informs the culture,
 
-[00:28:10] Adam:  
+[00:28:13] Adam:  
 Exactly.
 
 [00:28:14] Norm:  

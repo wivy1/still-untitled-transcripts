@@ -295,7 +295,7 @@ Walk outside, you're
 [00:11:13] Adam:  
 So. Have you ever been in a restaurant where you've got the heat lamp on and you stand up to put your coat on and you realize I'm standing too close to the heater?
 
-[00:11:13] Will:  
+[00:11:21] Will:  
 Yeah,
 
 [00:11:21] Adam:  

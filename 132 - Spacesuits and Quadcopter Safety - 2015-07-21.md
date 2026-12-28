@@ -580,7 +580,7 @@ Exactly.
 [00:16:55] Norm:  
 Speaking of that voice, did you get a chance to watch any of the trailers that came out of Comic Con? Because that's the thing when you are at Comic Con, you see so little of it.
 
-[00:16:55] Adam:  
+[00:17:03] Adam:  
 Right,
 
 [00:17:04] Norm:  

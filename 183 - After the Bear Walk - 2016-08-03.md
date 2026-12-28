@@ -289,7 +289,7 @@ Well, so the bear it's been in the shop for five months while you're working on 
 [00:07:25] Adam:  
 Was two things going on. One is it's a visual pun, but that's secondarily. Primarily, it's a character, and I drew him before I built him.
 
-[00:07:25] Norm:  
+[00:07:32] Norm:  
 That's right.
 
 [00:07:32] Adam:  

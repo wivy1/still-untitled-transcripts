@@ -238,7 +238,7 @@ Is unique because of the internet, and leading up to Thursday night seven p.m. O
 [00:05:11] Adam:  
 I managed, despite the best efforts of idiots and jerk faces out in the world, I managed to not see any spoilers.
 
-[00:05:11] Norm:  
+[00:05:19] Norm:  
 Good.
 
 [00:05:20] Adam:  
@@ -478,7 +478,7 @@ Yes, and I think that's exactly. I don't. I can't say that I wanted more than th
 [00:11:26] Will:  
 But. Okay, so the droid comes to the desert planet, finds the unknown person who happens to be the force sensitive.
 
-[00:11:26] Adam:  
+[00:11:33] Adam:  
 Yeah,
 
 [00:11:34] Will:  

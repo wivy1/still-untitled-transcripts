@@ -712,13 +712,13 @@ worth both VHS tapes
 [00:19:33] Will:  
 Yeah it was a two VHS tape
 
-[00:19:33] Adam:  
+[00:19:35] Adam:  
 Really
 
-[00:19:33] Will:  
+[00:19:36] Will:  
 Yeah
 
-[00:19:33] Adam:  
+[00:19:37] Adam:  
 Wow
 
 [00:19:37] Will:  

@@ -649,7 +649,7 @@ I thought it was super good.
 [00:17:56] Norm:  
 Yeah, not as good as Days of Future Past, but Bryan Singer unabashedly goes full '90s X Men writing, like the way the comics were written back then.
 
-[00:17:56] Adam:  
+[00:18:06] Adam:  
 Oh,
 
 [00:18:06] Norm:  

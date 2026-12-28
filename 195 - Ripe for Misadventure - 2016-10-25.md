@@ -418,7 +418,7 @@ I'm not positive about that, but he is committed and like overall, he's awesome.
 [00:13:00] Will:  
 Oh no! I was thinking about The Rock and like the Rock and Face Off, right? Which kind of go together in my head,
 
-[00:13:00] Adam:  
+[00:13:08] Adam:  
 Yeah.
 
 [00:13:09] Will:  

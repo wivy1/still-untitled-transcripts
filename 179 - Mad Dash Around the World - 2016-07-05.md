@@ -268,7 +268,7 @@ Yeah, and it's difficult because, like Norm is saying, here the work is very cat
 [00:07:33] Will:  
 Well, there's busy for you, and then there's busy for a team of people you employ,
 
-[00:07:33] Adam:  
+[00:07:39] Adam:  
 Right?
 
 [00:07:40] Will:  

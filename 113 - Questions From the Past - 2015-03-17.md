@@ -169,7 +169,7 @@ And that's it. And then you have to go back to being yourself.
 [00:09:25] Will:  
 You can watch the moment in some of our interviews where they're like, and this is the end of what the local TV people usually ask,
 
-[00:09:25] Adam:  
+[00:09:31] Adam:  
 Right?
 
 [00:09:31] Will:  

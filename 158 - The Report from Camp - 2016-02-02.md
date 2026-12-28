@@ -274,7 +274,7 @@ You're both terrible at it.
 [00:06:23] Will:  
 We've talked about the defining characteristic podcast, right? Is that you have to call out the segue.
 
-[00:06:23] Adam:  
+[00:06:28] Adam:  
 Yeah.
 
 [00:06:29] Will:  

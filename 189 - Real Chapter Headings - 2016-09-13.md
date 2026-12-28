@@ -1099,7 +1099,7 @@ Yeah,
 [00:28:30] Adam:  
 And then I ended up in Toronto, hanging out with my friends on the Expanse, the sci-fi show whose panel I did at Comic Con.
 
-[00:28:30] Will:  
+[00:28:38] Will:  
 Oh, awesome!
 
 [00:28:38] Adam:  

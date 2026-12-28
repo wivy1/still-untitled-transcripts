@@ -1072,7 +1072,7 @@ Birdman totally worth seeing.
 [00:27:49] Will:  
 Here's the list of movies that we should all watch between now and whenever we want to talk about them. Let's see. We have Birdman. That's for me. Infinite Man. Is that it?
 
-[00:27:49] Norm:  
+[00:27:59] Norm:  
 The Infinite Man.
 
 [00:28:00] Will:  

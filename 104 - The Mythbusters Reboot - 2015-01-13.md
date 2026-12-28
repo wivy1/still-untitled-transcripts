@@ -217,7 +217,7 @@ Yes, our season premiere, the Simpsons episode,
 [00:06:38] Will:  
 And I think this is probably going to go up not tomorrow but Tuesday following.
 
-[00:06:38] Adam:  
+[00:06:42] Adam:  
 Okay.
 
 [00:06:42] Will:  

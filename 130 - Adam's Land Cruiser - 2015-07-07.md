@@ -100,10 +100,10 @@ What a mess. We just wanted to talk about it briefly before we got to the real t
 [00:02:54] Will:  
 Here's the thing. I love it.
 
-[00:02:54] Adam:  
+[00:02:57] Adam:  
 You do.
 
-[00:02:54] Will:  
+[00:02:57] Will:  
 Yeah.
 
 [00:02:58] Adam:  

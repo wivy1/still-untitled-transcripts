@@ -814,7 +814,7 @@ Yeah, I think, but he could have done it in a more. He could have done it to be 
 [00:21:04] Will:  
 Should he? If he had prefaced it by saying " dad joke:" colon, and then
 
-[00:21:04] Adam:  
+[00:21:07] Adam:  
 absolutely,
 
 [00:21:08] Norm:  

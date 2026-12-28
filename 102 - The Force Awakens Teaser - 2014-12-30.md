@@ -430,7 +430,7 @@ Okay, but I thought it was a I thought it was a, actual car chassis.
 [00:07:07] Adam:  
 It might have been built on a car chassis a Pinto or a Volkswagen or something like that.
 
-[00:07:07] Will:  
+[00:07:11] Will:  
 Yeah,
 
 [00:07:11] Adam:  

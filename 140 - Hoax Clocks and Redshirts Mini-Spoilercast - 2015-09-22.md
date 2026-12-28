@@ -847,7 +847,7 @@ Yeah, the magic box.
 [00:21:45] Adam:  
 The main character works in is it in engineering
 
-[00:21:45] Will:  
+[00:21:49] Will:  
 Science?
 
 [00:21:49] Adam:  

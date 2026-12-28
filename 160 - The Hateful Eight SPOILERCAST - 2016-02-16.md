@@ -679,7 +679,7 @@ The movie was very brunt in the dialogue, and also I mean it felt cold. Also.
 [00:12:30] Unknown speaker:  
 It did feel cold,
 
-[00:12:30] Norm:  
+[00:12:38] Norm:  
 Super, super cold.
 
 [00:12:39] Adam:  

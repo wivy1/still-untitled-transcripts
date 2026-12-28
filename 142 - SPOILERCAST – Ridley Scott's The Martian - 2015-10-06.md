@@ -862,7 +862,7 @@ Yeah,
 [00:27:55] Norm:  
 You get space pirate, which is nice and great, and funny and also communicates how long he's been away from Earth.
 
-[00:27:55] Will:  
+[00:28:03] Will:  
 Yeah,
 
 [00:28:03] Norm:  
@@ -1030,7 +1030,7 @@ Post disaster,
 [00:33:49] Norm:  
 Which was also that was a great place to put the title card, The Martian.
 
-[00:33:49] Adam:  
+[00:33:53] Adam:  
 Yeah,
 
 [00:33:53] Norm:  
