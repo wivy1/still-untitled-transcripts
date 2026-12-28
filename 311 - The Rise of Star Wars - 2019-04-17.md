@@ -835,7 +835,7 @@ And this teaser opens with the same text as the Force Awakens, or the Episode On
 [00:15:47] Norm:  
 Yeah, yeah. So it's Rey in some planet, some desert planet.
 
-[00:15:47] Will:  
+[00:15:52] Will:  
 Okay.
 
 [00:15:52] Norm:  

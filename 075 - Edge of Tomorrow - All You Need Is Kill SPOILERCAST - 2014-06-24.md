@@ -343,7 +343,7 @@ Game over man,
 [00:07:03] Norm:  
 Insubordinate. Why did you put her in charge? Yeah.
 
-[00:07:03] Adam:  
+[00:07:05] Adam:  
 Send the android.
 
 [00:07:06] Norm:  

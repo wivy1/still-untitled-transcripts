@@ -1205,7 +1205,7 @@ And that's not necessarily a credit to. It is a credit to the technology partly,
 Right,
 
 [00:34:58] Norm:  
-It could end it differently. So it's a credit to the team, the collaboration that they trusted the performances,
+It could have ended differently. So it's a credit to the team, the collaboration that they trusted the performances,
 
 [00:35:03] Adam:  
 Yes,

@@ -664,7 +664,7 @@ He is. I've spent an afternoon with him once.
 [00:18:17] Will:  
 Oh, cool!
 
-[00:18:17] Adam:  
+[00:18:19] Adam:  
 With him, Padma Lakshmi and Heidi Klum.
 
 [00:18:23] Will:  

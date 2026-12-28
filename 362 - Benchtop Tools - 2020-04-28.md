@@ -584,7 +584,7 @@ Yeah. Oh. Like. I mean. It's the thing Norman and I said after we saw the Game o
 Yeah.
 
 [00:29:50] Will:  
-When in a lot of cases they're on. I mean, Westworld's different because they're on. They wear the same clothes most of the time.
+When in a lot of cases they're on screen. I mean, Westworld's different because they're on. They wear the same clothes most of the time.
 
 [00:29:55] Adam:  
 Yeah.

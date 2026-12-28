@@ -784,7 +784,7 @@ We, this, yeah,
 [00:24:32] Adam:  
 That was good.
 
-[00:24:32] Will:  
+[00:24:33] Will:  
 If you don't enjoy this, that's it. This is what we got.
 
 [00:24:37] Adam:  

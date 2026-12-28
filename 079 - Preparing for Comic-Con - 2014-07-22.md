@@ -241,7 +241,7 @@ And so am I.
 [00:03:40] Will:  
 Yeah, and you’re on your way.
 
-[00:03:40] Adam:  
+[00:03:42] Adam:  
 I’m on my way. That's right.
 
 [00:03:43] Will:  

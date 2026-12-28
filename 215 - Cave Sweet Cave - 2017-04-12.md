@@ -515,7 +515,7 @@ But he brought to this show a Robert Shaw Quint from Jaws that he'd been working
 Oh man,
 
 [00:14:55] Norm:  
-And piece of orca, and in talking them, yeah, like you can be a fantastic sculptor, like Mike Hill, fantastic sculptor, but you. Dressing up your portraits, your characters, and that's tough. And there's research, just as much obsession and research as you or a prop maker going into making a hand prop as there is in making a portrait
+And piece of orca, and in talking to him, yeah, like you can be a fantastic sculptor, like Mike Hill, fantastic sculptor, but you. Dressing up your portraits, your characters, and that's tough. And there's research, just as much obsession and research as you or a prop maker going into making a hand prop as there is in making a portrait
 
 [00:15:16] Adam:  
 Right. to make sure the cloth is right and it sits right.

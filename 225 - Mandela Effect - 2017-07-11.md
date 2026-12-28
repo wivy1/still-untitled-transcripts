@@ -46,10 +46,10 @@ Does that that feel weird? That sounds weird to me.
 [00:01:03] Adam:  
 Totally seems. I'm having like -
 
-[00:01:03] Norm:  
+[00:01:06] Norm:  
 A strong sense memory.
 
-[00:01:03] Adam:  
+[00:01:07] Adam:  
 Strong sense that Jeremy must have sat through.
 
 [00:01:09] Jeremy:  
