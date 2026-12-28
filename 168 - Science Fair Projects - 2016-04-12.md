@@ -545,10 +545,10 @@ Okay,
 I mean, at first they started asking about things in the talk, and then it branched out really quickly.
 
 [00:14:52] Adam:  
-I mean, securing the Internet of Things is it's particularly getting me because I have lots of things that work like that. And you know they work great most of the time.
+I mean, securing the Internet of Things, it's particularly getting me because I have lots of things that work like that. And you know they work great most of the time.
 
 [00:15:03] Will:  
-Well, we used it as an opportunity. I used it as an opportunity to talk about encryption and the value of encryption and and the value of things that are secured from the ground up from the get go versus things like Windows where they tack on internet security 20 years into the product's lifecycle.
+Well, we used it as an opportunity. I used it as an opportunity to talk about encryption and the value of encryption and the value of things that are secured from the ground up from the get go versus things like Windows where they tack on internet security 20 years into the product's lifecycle.
 
 [00:15:18] Adam:  
 But and it's also it's a philosophy of security.

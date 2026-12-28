@@ -347,7 +347,7 @@ Right?
 And there's hundreds of people working on it.
 
 [00:08:46] Adam:  
-But there's a way in which Blade Runner was made that shockingly very few other movies were made in this way. So in order to define, in order to start this discussion, I wanted to define a few terms. When we see movies and we see an effect like somebody running against a field of giant futuristic buildings. Or you look at a cityscape, right? That can be generated in one of a whole number of ways. In the old days, they could build a scale model.
+But there's a way in which Blade Runner was made that shockingly very few other movies were made in this way. So in order to define, in order to start this discussion, I wanted to define a few terms. When we see movies and we see an effect like somebody running against a field of giant futuristic buildings, or you look at a cityscape, right? That can be generated in one of a whole number of ways. In the old days, they could build a scale model.
 
 [00:09:18] Unknown speaker:  
 Mm-hmm.

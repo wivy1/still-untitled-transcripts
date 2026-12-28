@@ -968,7 +968,7 @@ And he talks to the doorman, who's clearly somebody he has a previously existing
 That is the very save the cat moment.
 
 [00:23:09] Adam:  
-And you're right. You're very. You're absolutely right. That's the save the cat moment. Is let the giant doorman go. Yeah.
+And you're right. You're very. You're absolutely right. That's the save the cat moment, is let the giant doorman go. Yeah.
 
 [00:23:14] Norm:  
 Yes.

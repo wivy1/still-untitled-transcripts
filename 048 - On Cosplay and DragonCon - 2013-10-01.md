@@ -467,10 +467,10 @@ And then the lights go down, and it is people in costume. Like I go there, and I
 Really cut it loose.
 
 [00:14:48] Norm:  
-Really, really kind of loose and
+Really, really kind of loose and friendly.
 
-[00:14:49] Adam:  
-Friendly. It's the ultimate masquerade ball, and it lasts for almost a week.
+[00:14:50] Adam:  
+It's the ultimate masquerade ball, and it lasts for almost a week.
 
 [00:14:53] Norm:  
 It's a party. It's like a Halloween party, but nonstop.

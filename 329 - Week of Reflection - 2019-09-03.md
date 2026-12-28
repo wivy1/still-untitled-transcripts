@@ -1163,10 +1163,10 @@ Ooh. I'm excited to see.
 Yeah. I know because you didn't go to Comic Con, San Diego Comic Con this year. It feels like you have a lot of.
 
 [00:30:43] Adam:  
-This feels like the big show.
+This feels like the big show. It's very exciting.
 
 [00:30:46] Norm:  
-Very exciting. Okay. Yes.
+Okay. Yes.
 
 [00:30:47] Adam:  
 Anything up on the site this week?

@@ -194,7 +194,7 @@ Right? And so you have these the big dome, and so they look you know from one se
 Although the EVA suits,
 
 [00:04:55] Norm:  
-Which exactly. So the point is that you know it makes sense for a mission on Mars to have different suits that you would have for EVA mission. And that you would have for on the land mission, mobility is different because you have different pressures, different atmosphere, different gravity. You actually have gravity,
+Which exactly. So the point is that you know it makes sense for a mission on Mars to have different suits that you would have for EVA mission. And that you would have for on the land mission. Mobility is different because you have different pressures, different atmosphere, different gravity. You actually have gravity,
 
 [00:05:12] Adam:  
 And you actually have a minor atmosphere, which means you are, I believe, more protected from micrometeorites, which is one of the reasons for all the layers, many, many, many layers of beta cloth on the EMU suit.

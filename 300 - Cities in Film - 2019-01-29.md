@@ -1118,7 +1118,7 @@ I think that's a reasonable place to stop.
 Yes,
 
 [00:35:32] Adam:  
-Jen and I got to go get some coffee
+Jen and I've got to go get some coffee
 
 [00:35:33] Norm:  
 Yes
@@ -1133,7 +1133,7 @@ Same here. Thank you guys. Thank you, Jen, so much for coming in this early and 
 Yes, welcome.
 
 [00:35:42] Norm:  
-Hope to have you in the podcast in the future.
+I hope to have you in the podcast in the future.
 
 [00:35:44] Adam:  
 We'd love to see some of your local cuisine recommendations in the comments for Jen to enjoy.

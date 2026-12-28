@@ -1304,7 +1304,7 @@ Like the title card at the beginning, where they list all the studios that worke
 wandering, wandering Earth.
 
 [00:31:40] Will:  
-Yeah, wandering, wandering Earth is not a figurative statement. It is a literal, trans literal description of what happens in the thing. Wow. It's uh, yeah, it's messy, but it's neat. I enjoyed it. I would if you like science if you have an affinity for especially kind of maybe questionable science fiction, I would say go for it.
+Yeah, Wandering Earth is not a figurative statement. It is a literal, trans literal description of what happens in the thing. Wow. It's uh, yeah, it's messy, but it's neat. I enjoyed it. I would if you like science if you have an affinity for especially kind of maybe questionable science fiction, I would say go for it.
 
 [00:31:58] Adam:  
 Okay.

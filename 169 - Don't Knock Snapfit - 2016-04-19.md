@@ -308,7 +308,7 @@ Oh, yeah, so if she had Oscar Goldman, she had Maskatron.
 I assume so.
 
 [00:06:02] Adam:  
-I think the only time Oscar Goldman was released is the Six Million Dollar Troy. Toy was with Maskatron, which was a specific villain from the Six Million Dollar Man, and you could change Maskatron from Oscar Goldman to Michael Ironsides to Steve Austin.
+I think the only time Oscar Goldman was released as a Six Million Dollar toy was with Maskatron, which was a specific villain from the Six Million Dollar Man, and you could change Maskatron from Oscar Goldman to Michael Ironsides to Steve Austin.
 
 [00:06:17] Will:  
 Why would you ever take him off Michael Ironsides?
