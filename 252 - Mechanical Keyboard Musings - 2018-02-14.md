@@ -92,7 +92,7 @@ Yeah, and it was like took six minutes. I was done. Like the delivery on the is 
 I know what you mean.
 
 [00:02:32] Will:  
-But if it's like if it's genuine, if it's like, hey, is there anything else I can do to help you today? Before before you go, then like I'm all, That's great.
+But if it's like if it's genuine, if it's like, hey, is there anything else I can do to help you today? Before you go, then like I'm all, That's great.
 
 [00:02:39] Adam:  
 Yeah.

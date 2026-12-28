@@ -371,7 +371,7 @@ Yes, absolutely.
 they're getting paid by the companies hosting their service, and they're getting paid by the customers using those pipes. So they're just looking for they're looking for more money in a country where we have some of the slowest broadband in the industrialized world.
 
 [00:11:03] Will:  
-Well, and more importantly than that you could say you could safely say that in a competitive environment. It would be okay if they repeal that because then one of the providers in your area will say, " Look, we're the guys who aren't going to prioritize you. You can do whatever you want." But since most of us, in reality, have, if we're lucky, one provider for actual high speed internet, something faster than 200 megahundred megabits,
+Well, and more importantly than that you could say you could safely say that in a competitive environment. It would be okay if they repeal that because then one of the providers in your area will say, " Look, we're the guys who aren't going to prioritize you. You can do whatever you want." But since most of us, in reality, have, if we're lucky, one provider for actual high speed internet, something faster than 200 mega, 100 megabits,
 
 [00:11:26] Adam:  
 and we're in San Francisco. If you're rural, you maybe have one provider.
@@ -383,7 +383,7 @@ I literally just got a second provider that was faster that was cable modem spee
 And if you think you hate your cable provider right now,
 
 [00:11:40] Will:  
-well, right. So, so the upshot, the fear of repealing the Title II protections is that we'll end up with a cable cable TV type situation for the ISPs, where instead of just paying $80 a month or $100 a month or whatever you're paying to your ISP now, you pay $80 a month and then you upgrade to the YouTube package or the Netflix package or the Hulu package or the video game package.
+well, right. So the upshot, the fear of repealing the Title II protections is that we'll end up with a cable TV type situation for the ISPs, where instead of just paying $80 a month or $100 a month or whatever you're paying to your ISP now, you pay $80 a month and then you upgrade to the YouTube package or the Netflix package or the Hulu package or the video game package.
 
 [00:12:01] Adam:  
 And what that means is that your favorite, you know, your favorite website would puts up video is going to get screwed.
@@ -392,7 +392,7 @@ And what that means is that your favorite, you know, your favorite website would
 Yeah, so
 
 [00:12:07] Adam:  
-because if they're not on one of those.
+because if they're not on one of those programs.
 
 [00:12:10] Will:  
 So, so already we're in a situation where the big five company - I can't remember. There's a funny acronym that people use for them, but it's Apple, Amazon, Microsoft, Google, and Facebook, or FANGs - is what they call them. Are controlling a terrifying amount of the internet now, right? Like in terms of advertising revenue, time spent online, stuff like that between Facebook and Google and YouTube and all of these places. You know, the fact that people buy most of their stuff from Amazon now is is like it's becoming problematic.
