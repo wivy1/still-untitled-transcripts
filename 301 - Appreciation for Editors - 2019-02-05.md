@@ -173,7 +173,7 @@ We're bundled. Oh yeah! Angry and these like girls are getting out in miniskirts
 Um,
 
 [00:04:08] Norm:  
-Did you see that video on social media? Was it Greenland? The airport that's that runway that's basically on a strip of ice, and it's a POV video from the cockpit of the airplane. Oh boy! Adds approaching, and it's beautiful because it's like persistent golden hour at that time of year or something. But it's basically ice on water, and you see this landing strip and the lights lining it, and it's like science fiction. Wow! And it lands on
+Did you see that video on social media? Was it Greenland? The airport that's that runway that's basically on a strip of ice, and it's a POV video from the cockpit of the airplane. Oh boy! As it's approaching, and it's beautiful because it's like persistent golden hour at that time of year or something. But it's basically ice on water, and you see this landing strip and the lights lining it, and it's like science fiction. Wow! And it lands on
 
 [00:04:33] Adam:  
 amazing. You just you kind of you don't stop. You just skid until you are no longer skidding.

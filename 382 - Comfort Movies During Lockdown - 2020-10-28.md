@@ -590,7 +590,7 @@ yeah, it's so good. So I have an idea for a podcast that someone should take up,
 Oh my gosh! Okay.
 
 [00:37:47] Adam:  
-So, what it is? It's an interview with parents whose kids are now past the age where they watch the same movies every day. So, like seven or eight year olds, and talking to the parents like watching a movie that they had to watch a million times and going through it with a parent. Because for me, it's Willy Wonka, the original Willy Wonka. It's Teletubbies. It's a whole bunch of Miyazaki. But seriously, I think Willy Wonka. We probably watched every morning for a year. I mean, it was just unrelenting, and I'll never watch that movie again. But if you walked me through it, I'd have some choice things to say about certain scenes, like oh, this scene, oh my god, don't get me started.
+So, what it is? It's an interview with parents whose kids are now past the age where they watch the same movies every day. So, like seven or eight year olds, and talking to the parents like watching a movie that they had to watch a million times and going through it with a parent. Because for me, it's Willy Wonka, the original Willy Wonka. It's Teletubbies. It's a whole bunch of Miyazaki. But seriously, I think Willy Wonka, we probably watched every morning for a year. I mean, it was just unrelenting, and I'll never watch that movie again. But if you walked me through it, I'd have some choice things to say about certain scenes, like oh, this scene, oh my god, don't get me started.
 
 [00:38:27] Norm:  
 And the emotions it evokes in your kids as you watch them.

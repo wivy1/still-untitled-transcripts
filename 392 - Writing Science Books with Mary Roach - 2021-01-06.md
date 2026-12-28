@@ -308,7 +308,7 @@ Yeah, that's yeah. I love, loved the sound effects, the sounds of the clock when
 I know, and you didn't have to know anything about chess to still find it riveting.
 
 [00:20:22] Mary Roach:  
-No, and you also they inspired a whole new generation of kids to play chess. My granddaughter’s six, and we were going to find get her a chess board because she she's real she's smart. She loves you know she's a analytical thinker. We could not find. We went to the toy store on Lakeshore. No chess games left. They're completely sold out. Yeah.
+No, and you also they inspired a whole new generation of kids to play chess. My granddaughter’s six, and we were going to find get her a chess board because she she's real she's smart. She loves you know she's a analytical thinker. We could not find. We went to the toy store on Lakeshore. No chess games left. They had completely sold out. Yeah.
 
 [00:20:42] Adam:  
 It was. It turned out to be beneficial that I’d read the book because I was watching it with Julia, and when the little girl is about to go downstairs into the janitor's area in the orphanage, my wife was like, " I don't think I can watch this show," and I'm like, " It's not going to turn out the way you think it's going to."

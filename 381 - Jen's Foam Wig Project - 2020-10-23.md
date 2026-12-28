@@ -56,7 +56,7 @@ and it's also wearable without ruining your neck.
 Yeah, yes, that that too. You'll see in the video. It's it's I don't know. It's quite challenging. Luckily, I'm not going to any dance parties this year wearing this. So
 
 [00:03:24] Adam:  
-I will tell you that in the early '90s, I worked at a San Francisco institution that went for almost 40 years called Beach Blanket Babylon, and Beach Blanket Babylon was famous for its ridiculously huge wigs. And I will tell you that making that show was working on that show was so hard. A chiropractor was our general practitioner because everyone needed tweaks all the time. And the big wigs were actually frequently supported on aluminum back braces that the actresses wore with upright pieces of aluminum that held the wig up so they weren't balancing it on their neck.
+I will tell you that in the early '90s, I worked at a San Francisco institution that went for almost 40 years called Beach Blanket Babylon, and Beach Blanket Babylon was famous for its ridiculously huge wigs. And I will tell you that working on that show was so hard. A chiropractor was our general practitioner because everyone needed tweaks all the time. And the big wigs were actually frequently supported on aluminum back braces that the actresses wore with upright pieces of aluminum that held the wig up so they weren't balancing it on their neck.
 
 [00:04:04] Jen:  
 That's crazy, and they would disguise that underneath of the hair and stuff.
@@ -452,7 +452,7 @@ Well, we'll see how it does. We'll see how the video is received.
 Indeed. Indeed.
 
 [00:31:05] Norm:  
-So a little bit of housekeeping. We have that video on the site, and we have other projects. Kayte has some projects. Kayte Sabicer. We did film some projects with her as well, which will be rolling out all kind of Halloween themed. As your costume was for Halloween, and also we have a new website. So I want to give a big shout out to the team working on the new website, which just launched today as we're recording this. So Kristen, of course, and Nick from our product team shepherded that through, and it looks beautiful. So I hope you all enjoy it and I'd love to know your thoughts. Send tweets.
+So a little bit of housekeeping. We have that video on the site, and we have other projects. Kayte has some projects. Kayte Sabicer. We did film some projects with her as well, which will be rolling out all kind of Halloween themed, as your costume was for Halloween. And also we have a new website. So I want to give a big shout out to the team working on the new website, which just launched today as we're recording this. So Kristen, of course, and Nick from our product team shepherded that through, and it looks beautiful. So I hope you all enjoy it and I'd love to know your thoughts. Send tweets.
 
 [00:31:40] Adam:  
 The new site looks absolutely gorgeous. I'm super excited about it. I can't wait to actually start to navigate it when I get home.

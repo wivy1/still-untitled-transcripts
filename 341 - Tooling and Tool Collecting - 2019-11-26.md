@@ -1100,7 +1100,7 @@ Nice move.
 Well, good luck to everyone traveling this holiday.
 
 [00:34:56] Adam:  
-I will say that the travel, the holiday travel, seems to have started early because San Francisco was. Empty this weekend. Last night at Delfina Pizza, there was like four people in the joint, and I've never seen it less than with a waiting list. And I live around the corner. I we eat there like twice a week.
+I will say that the travel, the holiday travel, seems to have started early because San Francisco was empty this weekend. Last night at Delfina Pizza, there was like four people in the joint, and I've never seen it less than with a waiting list. And I live around the corner. I we eat there like twice a week.
 
 [00:35:15] Zach:  
 That that and Burning Man

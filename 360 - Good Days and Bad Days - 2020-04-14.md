@@ -122,7 +122,7 @@ You got to work on your smiling, Norm. That's the secret.
 At the same time, I'm finding when I walk, look, we can talk about how well San Francisco is dealing with social distancing. But when I'm walking past the mask wearers and the careful in the Mission District, and we're like, we see each other walking, we both adjust to walk wider circles around each other, often out into the street, so you can be far from two parents, their kid, etc. I'm doing a lot of " Hey, how you doing?" and I'm finding a lot of return of that. And in in a way, this has made me closer to my neighbors than I ever have been.
 
 [00:10:45] Will:  
-the thing we, the thing I've noticed going on walks and bike rides and stuff, is that people you cross, a, there's a lot more foot traffic than there normally is, but b, there's a much, there's much more. Hey, how you doing? Hope everything's going. I hope you're staying safe. Yada yada, like friendly, small. Talk with people that we've never met before. Obviously,
+the thing we, the thing I've noticed going on walks and bike rides and stuff, is that people you cross, a, there's a lot more foot traffic than there normally is, but b, there's a much, there's much more. Hey, how you doing? Hope everything's going. I hope you're staying safe. Yada yada, like friendly, small talk with people that we've never met before. Obviously,
 
 [00:11:03] Adam:  
 I had some. I had nice. Yeah, it is. I had that conversation with three dudes smoking a joint in front of my shop the other day. Not, not the dudes I would have spoken to on a normal daily basis. But screw it, we are all the we're all citizens of the world, right?
