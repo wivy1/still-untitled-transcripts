@@ -71,10 +71,10 @@ So good. So I'm going to jump right in and tell you, I had a fantasy camp day la
 We touched on it a little bit last week, but we didn't get into specifics.
 
 [00:02:32] Adam:  
-Well, oh no, actually, a second fantasy camp day. Every
+Well, oh no, actually, a second fantasy camp day.
 
 [00:02:36] Will:  
-day is a fantasy camp day in some way.
+Every day is a fantasy camp day in some way.
 
 [00:02:38] Adam:  
 So we talked about what we talked about was the fact that tested was at the Paramount fan event for Star Trek Beyond. We saw Karl Urban, Chris Pine, Zachary Quinto, Justin Lin, J. J. Abrams talking about the film, and then from that, I went to a. It's a secret. It's a secret conclave of nerds. I met up with a secret conclave of nerds. The
