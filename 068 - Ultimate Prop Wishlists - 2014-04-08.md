@@ -334,10 +334,10 @@ I like it. I like it now.
 [00:07:48] Adam:  
 I did too. Here's the thing about the finale: it doesn't explain huge chunks of what happened on Lost. But that was never.
 
-[00:07:48] Will:  
+[00:07:56] Will:  
 They didn't know. No,
 
-[00:07:48] Adam:  
+[00:07:57] Adam:  
 It's clear that it wasn't their point. Yeah, no, I understand. I understand that. From I understand that because I know Damon, and I no, I know that. But at the same time, what they decided to do and what they achieved was an incredibly emotionally satisfying ending. If you were invested in the series,
 
 [00:08:12] Will:  
