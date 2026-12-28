@@ -536,16 +536,22 @@ Homework.
 also, you know, when we talk about Blade Runner two, I get so nervous because you know it's going to such a deeply important part of history, and yet it was so lovely watching Harrison Ford totally deliver an ancient character for him. He hasn't played that character in decades, and just right there at the tip of his fingers, I'm looking at Han again.
 
 [00:15:27] Will:  
-Well, it was fun watching. So I watched Rogue Nation over the break, the fifth Mission Impossible movie. Right,
+Well, it was fun watching. So I watched Rogue Nation over the break, the fifth Mission Impossible movie.
 
 [00:15:34] Adam:  
-right, right. Oh, isn't it wonderful?
+Right, right, right. Oh, isn't it wonderful?
 
-[00:15:36] Unknown speaker:  
-No, I.
+[00:15:36] Norm:  
+No, I love it.
 
-[00:15:36] Will:  
-love it. I'm of two minds. I thought it was really good. Like I walked, I was finished that movie. I was like, that movie was great. Yeah. And then I thought about it. I was like, man, they just have a series of cards on a whiteboard that say car chase, heist. Death-defying stunt and they just kind of rearrange it. I am kind of okay with that. It turns out
+[00:15:37] Will:  
+I'm of two minds. I thought it was really good. Like I walked, I was finished that movie. I was like, that movie was great.
+
+[00:15:41] Adam:  
+Yeah.
+
+[00:15:41] Will:  
+And then I thought about it. I was like, man, they just have a series of cards on a whiteboard that say car chase, heist. Death-defying stunt and they just kind of rearrange it. I am kind of okay with that. It turns out
 
 [00:15:55] Norm:  
 that's great. I liked it more than the Bond movie.

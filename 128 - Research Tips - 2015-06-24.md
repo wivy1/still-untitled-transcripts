@@ -257,10 +257,10 @@ On in addition to the place that it ended up being published behind a paywall, s
 Abstract
 
 [00:09:12] Will:  
-yeah how can you find the forum post where some somebody who didn't know better copy and pasted out.
+Yeah, how can you find the forum post where somebody who didn't know better copy and pasted out?
 
 [00:09:16] Adam:  
-forum post is one of the sea changes my son thing two had when he was trying to find so he was like I can't make this piece of electronics work and I said okay what you're going to do is you're going to search how do I make the pause button stop doing the wrong thing and then add the word forum
+Forum post is one of the sea changes my son Thing Two had when he was trying to find so he was like I can't make this piece of electronics work and I said okay what you're going to do is you're going to search how do I make the pause button stop doing the wrong thing and then add the word forum
 
 [00:09:33] Will:  
 yeah the game I like to play is what would my dad ask right like how do I phrase the question the way my dad would type it in the computer my thing doesn't work right and it's an Apple

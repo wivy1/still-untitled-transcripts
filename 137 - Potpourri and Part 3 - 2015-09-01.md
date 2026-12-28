@@ -799,11 +799,11 @@ right of throwing up
 [00:21:48] Norm:  
 of throwing up the capsules and humanity basically uniting all the engineers and all the scientists, all the private companies, all these lucky things happening.
 
-[00:21:48] Adam:  
-Yeah,
+[00:21:56] Adam:  
+Yeah.
 
-[00:21:48] Norm:  
-I, we're not at a point in real life where if that was happening, if the moon blew up and we had two years ago, I don't think we could do it.
+[00:21:57] Norm:  
+We're not at a point in real life where if that was happening, if the moon blew up and we had two years ago, I don't think we could do it.
 
 [00:22:04] Will:  
 We talked about it a little bit. I don't know if you listened to the podcast, but did you feel like I really left the end of part one thinking that the effort to build the ark, the cloud ark, was a panacea to keep the people on the ground [unclear: um,/-] from revolting from to keep chaos at bay as long as possible.

@@ -617,19 +617,19 @@ Match Point, Sam Jackson,
 Strong, Mark Strong,
 
 [00:20:40] Adam:  
-Mark Strong. He's wonderful actor. He's he is a little like a William Fichtner or Aaron Aaron Eckhart.
+Mark Strong. He's wonderful actor. He's he is a little like a William Fichtner or Aaron Eckhart.
 
-[00:20:40] Will:  
-Okay,
+[00:20:47] Will:  
+Okay.
 
-[00:20:40] Adam:  
-a supporting player who you've seen in many movies who never doesn't steal the scenes. He’s in.
+[00:20:48] Adam:  
+A supporting player who you've seen in many movies who never doesn't steal the scenes he’s in.
 
 [00:20:53] Norm:  
-a Guy Ritchie Staple. Yeah,
+A Guy Ritchie staple. Yeah,
 
 [00:20:54] Adam:  
-Yeah, he's a wonderful actor, and the casting is is great, and the action scenes are done in a sort of I would describe them as a. Almost more sophisticated, Guy Ritchie,
+Yeah, he's a wonderful actor, and the casting is great, and the action scenes are done in a sort of - I would describe them as a almost more sophisticated Guy Ritchie,
 
 [00:21:07] Norm:  
 Oh, I mean,

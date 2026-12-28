@@ -1466,16 +1466,22 @@ Karl Urban is, and if you don't know who Karl Urban is, he played Judge Dredd wi
 Was he in Terminator or something too?
 
 [00:39:46] Adam:  
-He might have hadn't seen Terminator Salvation. Yeah, one of those. I haven't seen  that yet.
+He might have. I hadn't seen - Terminator Salvation?
 
 [00:39:48] Will:  
-It was something around that time.
+Yeah, one of those.
 
-[00:39:50] Adam:  
-I want to see it.
+[00:39:48] Adam:  
+I haven't seen that yet.
+
+[00:39:49] Will:  
+No. It was something around that time.
+
+[00:39:49] Adam:  
+I heard it was so bad I didn't want to see it.
 
 [00:39:51] Will:  
-Anyway.
+Anyway. He's great.
 
 [00:39:51] Adam:  
 But Urban is one of those actors who you've seen him in everything. You didn't realize he's that good and that versatile.

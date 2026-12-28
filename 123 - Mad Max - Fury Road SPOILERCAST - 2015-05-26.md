@@ -689,7 +689,7 @@ Brouhaha.
 Kerfuffle.
 
 [00:17:31] Adam:  
-Kerfuffle. About whether or not Mad Mad Max Fury Road is a feminist masterpiece, an anti male diatribe. Blah blah blah. There is a lot of stuff about the movie's feminism or lack thereof, and There are people on both sides, from MRA to feminists, who have argued both sides of this coin.
+Kerfuffle. About whether or not Mad Max: Fury Road is a feminist masterpiece, an anti-male diatribe. Blah blah blah. There is a lot of stuff about the movie's feminism or lack thereof, and there are people on both sides, from MRA to feminists, who have argued both sides of this coin.
 
 [00:17:52] Will:  
 People are really upset about this movie.
