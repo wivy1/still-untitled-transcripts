@@ -476,7 +476,7 @@ Yeah.
 Gravitational effects on each other - it's that's what the three-body problem is. How do you calculate these effects?
 
 [00:17:04] Will:  
-And more importantly, though, the video game that he's interacting with has these, this, these people that
+And more importantly, though, the video game that he's interacting with has these people that
 
 [00:17:16] Adam:  
 The trisolarans.

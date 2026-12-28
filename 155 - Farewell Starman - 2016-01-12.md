@@ -515,10 +515,10 @@ which is gray actually.
 Very gray, yes.
 
 [00:20:52] Rebecca:  
-And I like that it's left gray. You. There are times when you sympathize with him deeply, and then there are times where you're like, " Wait, was he lying about that? Did he?"
+And I like that it's left gray. There are times when you sympathize with him deeply, and then there are times where you're like, " Wait, was he lying about that? Did he?"
 
 [00:21:03] Adam:  
-So this whole thing, I really want to give. Props! Like it's a great time to love superhero movies because not only are the movies themselves great, but the people that they're casting from - Chris Evans, Robert Downey Jr., even the Hemsworths, especially the Hemsworths,
+So this whole thing, I really want to give props. Like it's a great time to love superhero movies because not only are the movies themselves great, but the people that they're casting from - Chris Evans, Robert Downey Jr., even the Hemsworths, especially the Hemsworths,
 
 [00:21:19] Unknown speaker (Rebecca or Adam):  
 not even the Hemsworths. Especially the

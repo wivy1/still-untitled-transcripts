@@ -269,7 +269,7 @@ Yeah. So yeah, your chin. I sent Steve a casting of my head.
 Okay.
 
 [00:06:33] Adam:  
-He built the mask off of my head, so when I open my mouth,
+And he built the mask off of my head, so when I open my mouth,
 
 [00:06:39] Will:  
 That is too cool.

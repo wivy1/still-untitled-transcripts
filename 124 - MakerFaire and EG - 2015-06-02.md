@@ -1010,7 +1010,7 @@ So you drew. You have these toolboxes.
 I have these toolboxes that I used professionally when I worked at Industrial Light and Magic. They were the end result of seven years of working as a model maker, year round, and honing and refining the tools that I needed to be able to work as fast and efficiently as humanly possible, so that I could be completely autonomous when I sat down at a table and I could have access to these tools as quickly as possible. These toolboxes are the zenith of my engineering of how to be the fastest possible model maker. I drew an elaborate drawing of both of my toolboxes, A and B, and included a list of every single tool and part and piece that was in all of them. I think at one point I tallied it up, and it was in the it was over $10,000 worth of tools in terms of The retail cost of each one new,
 
 [00:28:54] Will:  
-And those toolboxes are so heavy. You put them on screw jacks.
+And those toolboxes are so heavy. You put them on screw jacks?
 
 [00:28:57] Adam:  
 I put them on dollies, and they weren't on screw jacks. They were on scissor lifts that you could lift up, and then a leaf lock into place.

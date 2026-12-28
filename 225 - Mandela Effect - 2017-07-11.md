@@ -425,7 +425,7 @@ Does Does Kit Kat have a hyphen?
 Visualize a Kit Kat bar.
 
 [00:11:04] Adam:  
-If I'm having to Type it out. I'm going to type it with a hyphen.
+If I'm having to type it out, I'm going to type it with a hyphen.
 
 [00:11:07] Jeremy:  
 Exactly.

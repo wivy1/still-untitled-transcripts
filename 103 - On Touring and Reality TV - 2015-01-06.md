@@ -911,7 +911,7 @@ So then you have copious free time to spend as you please.
 Yeah.
 
 [00:23:33] Will:  
-And if you happen to be someplace that that somebody you don't see as often as you'd like is, then why not go visit?
+And if you happen to be someplace that somebody you don't see as often as you'd like is, then why not go visit?
 
 [00:23:37] Adam:  
 And when I go through cities like New York and L. A. , this time in L. A. , I threw a big party at the Beer Garden at the Standard Hotel across about a mile away from the venue. In New York, I do the same thing every time I come through New York because it allows me to bring everyone I know into the same place.

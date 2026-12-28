@@ -431,7 +431,7 @@ My son is going to Oakland School for the Arts, and one of his teachers is a gre
 I think that says
 
 [00:16:58] Adam:  
-Why spend all that money. Getting your entry level requirements out of the way,
+Why spend all that money getting your entry level requirements out of the way?
 
 [00:17:03] Norm:  
 It means nothing.
