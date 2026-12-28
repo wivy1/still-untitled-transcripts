@@ -41,7 +41,7 @@ We are. We are working on a secret project. It was a good meeting this morning.
 Yeah, it was very good. It was a little bit unusual, but good. Yeah. So we've been off for a couple of weeks. You guys were off doing some other secret projects,
 
 [00:00:33] Adam:  
-right? Yes, yes, yes. I tweeted a picture the other day of me, and I warned people that it has nothing to do, that nothing in the picture had anything to do with the episode we were shooting. It was me at the edge of one of the canyons in Monument Valley, wearing a tuxedo, holding a golf club.
+Right? Yes, yes, yes. I tweeted a picture the other day of me, and I warned people that it has nothing to do, that nothing in the picture had anything to do with the episode we were shooting. It was me at the edge of one of the canyons in Monument Valley, wearing a tuxedo, holding a golf club.
 
 [00:00:50] Norm:  
 Did you just have the tuxedo? Like, use?
@@ -593,7 +593,7 @@ So wake up, legal departments. We know that you guys work hard and that you're s
 Yeah.
 
 [00:18:56] Adam:  
-but you need to understand a little bit more. About this before you start sending these nasty grams.
+but you need to understand a little bit more about this before you start sending these nasty grams.
 
 [00:19:03] Will:  
 It's not like people were selling stormtrooper head.

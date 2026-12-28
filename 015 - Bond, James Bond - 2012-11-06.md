@@ -830,7 +830,7 @@ So I think the villain - Bond movies live and die on the villains being scary. I
 Okay.
 
 [00:14:30] Adam:  
-I think the guy from - I think the guy from Casino Royale, very scary. I think the French dude from The Diving Bell and the Butterfly, not scary at all.
+I think the guy from Casino Royale, very scary. I think the French dude from The Diving Bell and the Butterfly, not scary at all.
 
 [00:14:41] Norm:  
 No, not scary at all. No, no, no, in Quantum of Solace - in Casino Royale, he was scary, but it was great that he was not like - he was still a minion. He was still a lackey at the end.

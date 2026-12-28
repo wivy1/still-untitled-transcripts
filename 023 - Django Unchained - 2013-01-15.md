@@ -494,7 +494,7 @@ Why that scar is there? I think the popular belief is that he was hanged by the 
 Oh.
 
 [00:16:10] Norm:  
-He was fighting against the Klan in the South.
+Because he was fighting against the Klan in the South.
 
 [00:16:12] Adam:  
 Oh, really?

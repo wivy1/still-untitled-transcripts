@@ -272,7 +272,7 @@ Because he's now flying, uh, maybe like 40 feet back and over to the side from t
 Uh-huh.
 
 [00:08:20] Adam:  
-And he's saying things like, "Okay, now you see the you see the bumblebee on the side of the oh see the hornet on the side? There's a hornet logo right."
+And he's saying things like, "Okay, now you see the bumblebee on the side of the - oh, see the hornet on the side? There's a hornet logo right."
 
 [00:08:28] Will:  
 Because it's the F/A-18 hornet.

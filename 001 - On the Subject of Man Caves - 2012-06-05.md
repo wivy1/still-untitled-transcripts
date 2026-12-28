@@ -398,10 +398,10 @@ That's a deep pull, man.
 She's going for the darkest possible joke, and I so respect her for that.
 
 [00:14:57] Will:  
-Oh, that's good.
+Oh, that's good. That's good.
 
-[00:14:58] Adam:  
-That's good. And by the way, it is not the hand chalk from The Accused.
+[00:14:59] Adam:  
+And by the way, it is not the hand chalk from The Accused.
 
 [00:15:01] Will:  
 I'm kind of disappointed. I'm a little let down now, and I'll be, I'll admit that.

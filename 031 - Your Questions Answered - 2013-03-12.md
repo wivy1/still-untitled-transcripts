@@ -335,7 +335,7 @@ It's the other. I refer to it in my head as the other, and it's a lovely thing b
 Well, and then the other, the third category is the stuff that the equipment to do would be prohibitively expensive or unattainable. So, like painting or vacuum metallization or stuff like that, you don't necessarily do because yeah,
 
 [00:11:10] Adam:  
-yeah, absolutely. All right, next question.
+Yeah, absolutely. All right, next question.
 
 [00:11:13] Will:  
 Eli wants to know where you stand on the phrase " work smart, not hard." He's a farmer and was often told by his dad to ignore that because it's hooey. What do we think?
@@ -382,17 +382,17 @@ What?
 [00:11:57] Will:  
 Like he is very smart about how he applies his time.
 
-[00:11:59] Unknown speaker:  
+[00:11:59] Norm:  
 No, but he works hard.
 
 [00:12:00] Will:  
 He works very hard.
 
 [00:12:01] Norm:  
-Well, there. But
+Well, there you go.
 
-[00:12:02] Will:  
-In a limited, in a smart way, so that he has a lot of freedom to do other stuff.
+[00:12:01] Will:  
+But in a limited, in a smart way, so that he has a lot of freedom to do other stuff.
 
 [00:12:04] Adam:  
 I like to think that I do the same thing. I think about things for a while and then I jump in and I tackle them, and I, I. I don't get upset about procrastinating if I'm thinking that I know I'm going to tackle this. I know I'm gestating this. The there's not enough people out there who work hard. We've talked about this. We talked about work ethic. So working hard is really great, and working hard, work like busting your ass, really has its place and its main place is at the beginning of your career in doing anything. Like you should just be killing yourself.

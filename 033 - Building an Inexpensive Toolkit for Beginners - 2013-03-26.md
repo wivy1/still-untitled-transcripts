@@ -1199,7 +1199,7 @@ Yeah, I mean, I've got some fairly specialized ones. I'll tell you for making as
 Okay,
 
 [00:35:33] Adam:  
-Is phenomenal for like when you're making early props and you want to make something look metal. It's basically a sticky aluminum foil, and you can cover it, and you can cover it in multiple pieces, and you burnish it down, weather it down with a little black, and no one will know that the thing that you covered is not metal. It will look and feel like metal. It'll be cold to the touch. It'll be awesome.
+Is phenomenal for like when you're making early props and you want to make something look metal. It's basically a sticky aluminum foil, and you can cover it in multiple pieces, and you burnish it down, weather it down with a little black, and no one will know that the thing that you covered is not metal. It will look and feel like metal. It'll be cold to the touch. It'll be awesome.
 
 [00:35:54] Norm:  
 Is it conductive?

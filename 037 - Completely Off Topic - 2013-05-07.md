@@ -53,7 +53,7 @@ Yeah.
 What's going to happen?
 
 [00:00:25] Will:  
-Is this about that? Is this about that Cameron Crowe movie with the kid that nobody ever saw again, and what's her name? No. Because you know Almost Famous, the original -
+Is this about that Cameron Crowe movie with the kid that nobody ever saw again, and what's her name? No. Because you know Almost Famous, the original -
 
 [00:00:33] Adam:  
 Oh, Fugit, Patrick Fugit.
@@ -371,15 +371,27 @@ It is a weird combination. It is a - it feels like a who's-in-town-this-weekend 
 Was it? Was it -
 
 [00:07:36] Norm:  
-We couldn't get the brothers or the siblings. Right. We couldn't get Keanu Reeves or Morris Fishburne.
+We couldn't get the brothers or the siblings.
+
+[00:07:38] Adam:  
+Right.
+
+[00:07:38] Norm:  
+We couldn't get Keanu Reeves or Morris Fishburne.
 
 [00:07:40] Will:  
-So was it - they were all in the room at the same time, talking to each other? Yeah. It's not like the one where they - one person talks and they're - the other person talks. They're watching completely different screenings.
+So was it - they were all in the room at the same time, talking to each other?
+
+[00:07:42] Adam:  
+Yeah.
+
+[00:07:42] Will:  
+It's not like the one where they - one person talks and they're - the other person talks. They're watching completely different screenings.
 
 [00:07:46] Adam:  
 No, no, no. They're talking to each other -
 
-[00:07:46] Unknown speaker:  
+[00:07:46] Will:  
 Okay.
 
 [00:07:46] Adam:  

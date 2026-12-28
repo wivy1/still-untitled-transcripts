@@ -392,7 +392,7 @@ That's the scenic route. We took 101 all the way up. We took 101 from here to Eu
 There's a really nice Italian restaurant.
 
 [00:11:28] Adam:  
-We stayed at this. We stayed at this murder hotel that was.
+We stayed at this murder hotel that was.
 
 [00:11:32] Will:  
 Oh, you gotta always stay at the Best Western.
