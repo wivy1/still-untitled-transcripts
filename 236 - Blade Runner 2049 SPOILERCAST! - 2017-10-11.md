@@ -404,7 +404,7 @@ Yeah.
 No. Totally.
 
 [00:08:47] Will:  
-Did you like what's the what like what's the donning process for stormtrooper armor for first order armor?
+What's the donning process for stormtrooper armor for first order armor?
 
 [00:08:53] Adam:  
 It's the limiting factor. Do

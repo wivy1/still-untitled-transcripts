@@ -263,7 +263,7 @@ Okay, that's incredible.
 Fascinating.
 
 [00:08:31] Adam:  
-Yeah, absolutely gorgeous. Those guys, I, I, they have an entire like facility where they do their performances and they build these things. And I met the two guys yesterday, not for the last time. I want to go to France.
+Yeah, absolutely gorgeous. Those guys, they have an entire like facility where they do their performances and they build these things. And I met the two guys yesterday, not for the last time. I want to go to France.
 
 [00:08:45] Unknown speaker:  
 You want to go?

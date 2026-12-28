@@ -908,7 +908,10 @@ I felt like if they had not cast him, if Harold Ramis was alive, it would have b
 Who was that?
 
 [00:27:32] Norm:  
-Harold Ramis. Harold Ramis.
+Harold Ramis.
+
+[00:27:34] Tom Spina:  
+Harold Ramis.
 
 [00:27:35] Adam:  
 Harold Ramis. Sorry, right, right,
