@@ -881,7 +881,7 @@ Fucking great. It is a great ending. And Norm came in was talking about how the 
 The ending is hilariously Hollywood.
 
 [00:20:16] Norm:  
-yeah, right. And then he has the biggest plot hole in the movie where when he dies at the end of the movie, he the conceit where he gets the Omega's blood and somehow he's jumped not to the last time to the base.
+Yeah, right. And then he has the biggest plot hole in the movie where when he dies at the end of the movie, he the conceit where he gets the Omega's blood and somehow he's jumped not to the last time to the base.
 
 [00:20:28] Adam:  
 So my guess was that that was the ending, and then they're like, " Yeah, let's have him meet the girl."

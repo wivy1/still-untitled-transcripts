@@ -776,7 +776,7 @@ Okay.
 The costume.
 
 [00:16:12] Will:  
-just to be clear, hold on, you already have a DL-44, which is one of
+Just to be clear, hold on, you already have a DL-44, which is one of
 
 [00:16:17] Norm:  
 yes,
@@ -1126,7 +1126,7 @@ We didn’t do the Curta, but we did your microscope.
 [00:25:06] Adam:  
 Right. So we should talk about the Curta at some point on the video.
 
-[00:25:06] Unknown speaker:  
+[00:25:06] Will:  
 We did the IBM tubes. We should definitely do the Curta.
 
 [00:25:10] Adam:  

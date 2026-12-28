@@ -767,7 +767,7 @@ So on YouTube and on the site. So that'll do it for us today.
 Thanks for joining us.
 
 [00:29:19] Will:  
-Um, Yeah, we'll be back next Tuesday most likely with another episode. of Still Untitled. If you like us, leave a review or don't like us, whatever. Leave a review on iTunes. Post feedback on YouTube. Leave a comment on the site.
+Um, Yeah, we'll be back next Tuesday most likely with another episode of Still Untitled. If you like us, leave a review or don't like us, whatever. Leave a review on iTunes. Post feedback on YouTube. Leave a comment on the site.
 
 [00:29:30] Adam:  
 We are less thrilled if you leave a negative review.

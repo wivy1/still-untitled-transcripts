@@ -146,7 +146,7 @@ Let's bring it back.
 Oh,
 
 [00:02:00] Norm:  
-you said you had a joke to tell us.
+You said you had a joke to tell us.
 
 [00:02:03] Adam:  
 I do. So I participated in a Top Chef-style competition this weekend for my kids' school.
@@ -1085,7 +1085,7 @@ Really hard to do.
 No, it's mind blowing how good this guy was. I wish I could remember his name. Oh, he's so brilliant. He's got a credit in the second Rocket Car episode of MythBusters. Yeah, we rented helicopters, and I think during Duct Tape Bridge, we had some guys with a actual helicopter, remote control helicopter rig with a camera on it, and they couldn't fly in anything over five mile per hour wind, and that was a pain. In the end, they spent a whole day. And look to their credit, it's hard to start a business. They were trying to; they're doing a freebie for us. Just we're paying their expenses, and after a whole day of shooting, we had one usable shot. Duncan's copter with all that auto stabilization that it does, because that's the big
 
 [00:25:15] Will:  
-that's the magic.
+That's the magic.
 
 [00:25:15] Adam:  
 The magic is, is that chips have gotten small enough, computers have gotten small enough, processing power has gotten fast enough, where the copter

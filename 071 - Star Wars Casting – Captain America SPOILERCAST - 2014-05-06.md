@@ -605,7 +605,7 @@ Last year we got we usually get there a couple hours early so that we can becaus
 Crazy.
 
 [00:14:22] Will:  
-it's a great event if you're anywhere near the Bay Area I think it's like $30 a person kids get in cheaper
+It's a great event. If you're anywhere near the Bay Area, I think it's like $30 a person. Kids get in cheaper.
 
 [00:14:47] Adam:  
 and I ran into someone recently who asked me oh is it good for my seven or nine year old

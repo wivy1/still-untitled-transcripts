@@ -503,7 +503,7 @@ And so, frankly, I think that my keynote address at XOXO conference a couple of 
 it's on the site, by the way. If you want to check it out,
 
 [00:11:13] Adam:  
-yeah, no, I've watched it a couple of times. I think the South by One, while I went through it a little quick, and I think that there are there’s a couple of good reasons for that. One is that halls like that are really dead, and I mean, sound wise, I can't hear the audience at all.
+Yeah, no, I've watched it a couple of times. I think the South by One, while I went through it a little quick, and I think that there are there’s a couple of good reasons for that. One is that halls like that are really dead, and I mean, sound wise, I can't hear the audience at all.
 
 [00:11:28] Will:  
 You don't get feedback.
@@ -767,7 +767,7 @@ Look the performer in me has always reviewed old material and sort of augmented 
 Yeah,
 
 [00:22:54] Adam:  
-that's one thing I learned on TV. Don't ever touch your face on camera. It looks like you have scabies. It’s like, ah, like Toshiro Mifune.
+That's one thing I learned on TV. Don't ever touch your face on camera. It looks like you have scabies. It’s like, ah, like Toshiro Mifune.
 
 [00:23:31] Will:  
 Um, well, or you could blow by a joke, or whatever. You don't if you don't give the audience the time to laugh. I mean, Steve Martin does that. Is famous for doing that, right? Yeah. Never giving the audience time for release until they just explode.

@@ -524,7 +524,7 @@ That's right.
 Oh boy, poor Gray Davis.
 
 [00:09:40] Norm:  
-let's get political.
+Let's get political.
 
 [00:09:41] Adam:  
 Let's

@@ -944,7 +944,7 @@ I gotta first. Can't believe I haven't watched. Oh my god! I watched the wrong o
 It's so good. He, I yeah. I don't want to spoil that, but
 
 [00:16:15] Norm:  
-well, we can spoil. Yeah, the premise. The premise, as we'll talk about, is Louisiana State Detectives, but the murder mystery that you were watching them solve for the main plot of the story is 1995.
+Well, we can spoil. Yeah, the premise. The premise, as we'll talk about, is Louisiana State Detectives, but the murder mystery that you were watching them solve for the main plot of the story is 1995.
 
 [00:16:25] Adam:  
 Right.
@@ -1103,22 +1103,28 @@ Or That yeah
 No that's I just remember somebody writing to me after Silence of the Lambs came out and they were like no I thought it was fine I just don't know why someone needed to conjure that stuff up and put it down on paper and then on film and I get that sometimes of like I just don't want to think about the things that happened on SVU
 
 [00:21:09] Will:  
-This sounds
+This sounds -
 
 [00:21:09] Norm:  
-oh but way without the filter of network television but you know what
+Oh, but way - without the filter of network television.
+
+[00:21:10] Adam:  
+But way worse and more graphic.
+
+[00:21:13] Norm:  
+But you know what?
 
 [00:21:14] Adam:  
-well my wife and I have a joke that within every episode it was like you know in the House someone has to cough up blood by the end of Act Four
+Well, my wife and I have a joke that within every episode - it was like, you know, in House, someone has to cough up blood by the end of Act Four.
 
-[00:21:14] Will:  
-yeah
+[00:21:21] Will:  
+Yeah.
 
-[00:21:14] Adam:  
-someone's spitting up blood at Act Four
+[00:21:21] Adam:  
+Someone's spitting up blood at Act Four.
 
-[00:21:14] Will:  
-check off bloody mucus
+[00:21:24] Will:  
+Chekhov's bloody mucus.
 
 [00:21:26] Adam:  
 not a single episode of Law and Order SVU occurs without the words vaginal tearing I'm really convinced that they occur in every single episode.
@@ -1364,7 +1370,7 @@ And it was absolutely gorgeous. So
 Okay, I'm totally psyched. I'm totally psyched.
 
 [00:26:54] Will:  
-And I guess that'll do it for us this week. As always, if you want to find out more, we have stuff on tested. dot com. We launched premium memberships a few months ago.
+And I guess that'll do it for us this week. As always, if you want to find out more, we have stuff on tested dot com. We launched premium memberships a few months ago.
 
 [00:27:03] Adam:  
 Yes.
@@ -1406,7 +1412,7 @@ We'll we'll. I think we should watch that after this podcast before we do the ne
 Okay.
 
 [00:27:36] Will:  
-And that'll do it for us this week. If you want to find out about that stuff, go to tested. dot com slash premium. I think is the URL. Anyway, see you guys later.
+And that'll do it for us this week. If you want to find out about that stuff, go to tested dot com slash premium, I think is the URL. Anyway, see you guys later.
 
 [00:27:50] Norm:  
 Podcast was too short.
