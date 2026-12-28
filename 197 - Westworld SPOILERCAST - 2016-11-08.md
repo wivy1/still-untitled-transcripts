@@ -1133,7 +1133,7 @@ Go vote.
 Speaking of 46, 43,
 
 [00:32:21] Norm:  
-Is that the storyline that you just got introduced to? William and Logan is actually set 30 years ago, and their interactions with Dolores are in the past, and that one of them becomes the Man in Black.
+Is that the storyline that you just got introduced to, William and Logan, is actually set 30 years ago, and their interactions with Dolores are in the past, and that one of them becomes the Man in Black.
 
 [00:32:36] Will:  
 That’s -
