@@ -254,7 +254,7 @@ You have to pay your dues just like any job.
 Yeah.
 
 [00:09:42] Adam:  
-But I am by placing myself outside my by, excuse me, by placing myself outside my comfort zone in that field. I do. I am able to learn something about it that's useful to me in the other things that I do. And that's what I'm interested in. With every there are two types of ways of learning a skill. There's an a real - there's learning the skill as a real craftsman, which takes your standard thousands of hours of training and real mentorship and apprenticeship in order to secure that. And then there's learning things on a DIY, I would like to do this kind of project level.
+But I am by placing myself outside my by, excuse me, by placing myself outside my comfort zone in that field. I do. I am able to learn something about it that's useful to me in the other things that I do. And that's what I'm interested in. There are two types of ways of learning a skill. There's learning the skill as a real craftsman, which takes your standard thousands of hours of training and real mentorship and apprenticeship in order to secure that. And then there's learning things on a DIY, I would like to do this kind of project level.
 
 [00:10:20] Will:  
 I don't want to say faking it because you're not faking it.

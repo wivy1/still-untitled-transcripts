@@ -206,7 +206,7 @@ But I'm not an editor. Like I really like I have.
 But you want to?
 
 [00:05:06] Adam:  
-I've had the pleasure of taking a bunch of stuff that I've shot and storyboarded and then shot and then assembling it and learning how precise the timing needs to be for a moment to feel like you don't see what's happening, like you don't see the editing telling you the story; it's just being told. And I did that enough to know, no, this is not the gene pool that I'm in. Editors are very specific. They really they I, my hat is off to them because I don't understand.
+I've had the pleasure of taking a bunch of stuff that I've shot and storyboarded and then shot and then assembling it and learning how precise the timing needs to be for a moment to feel like you don't see what's happening, like you don't see the editing telling you the story; it's just being told. And I did that enough to know, no, this is not the gene pool that I'm in. Editors are very specific. My hat is off to them because I don't understand.
 
 [00:05:34] Norm:  
 Their brains are wired.
