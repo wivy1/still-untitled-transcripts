@@ -916,10 +916,10 @@ And that and that's hard. And like we buy, this is a guy who cares so passionate
 [00:19:54] Norm:  
 I laughed out loud when they had Venom's motivation.
 
-[00:19:54] Ben:  
+[00:19:56] Ben:  
 What?
 
-[00:19:54] Norm:  
+[00:19:57] Norm:  
 Venom's motivation on screen. Oh, there is a moment. I am going to go Spider Verse spoilers. Spider Man in general spoilers. Venom is a symbiote, and they have a you know relationship, right? As a character, and you try to define Venom as having its own personality in conflict with Eddie Brock having personality, and so it gets to a point of why does this Venom character care? Why does Venom character become an antihero in this world? And Venom literally says, " Because I am a loser, like you."
 
 [00:20:29] Ben:  

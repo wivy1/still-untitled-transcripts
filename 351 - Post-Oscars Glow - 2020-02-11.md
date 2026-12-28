@@ -1021,10 +1021,10 @@ I we recorded a new TechPod last week, and we plan to sit down and rank Windowse
 [00:27:01] Adam:  
 I finished a book yesterday, Walter Isaacson's biography of the Wright brothers.
 
-[00:27:01] Unknown speaker:  
+[00:27:07] Will:  
 Ooh!
 
-[00:27:01] Adam:  
+[00:27:09] Adam:  
 Which, if you like making stuff, when I am assuming you are listening to this podcast, because you do read about the Wright brothers, because holy hell, there's so many facts about the Wright brothers that are so much better than anything I had ever learned before. Like,
 
 [00:27:25] Will:  
