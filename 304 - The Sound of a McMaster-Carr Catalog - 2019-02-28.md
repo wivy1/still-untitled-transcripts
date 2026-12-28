@@ -332,7 +332,7 @@ Yes.
 Did you watch the Oscars?
 
 [00:11:41] Adam:  
-I did not. Ah, this is the first year I haven't watched them in decades. I felt sick, and some good friends of mine who live a couple of blocks from us had a little Oscar gathering, and instead of going, I stayed home. This is something that almost never happens. Me to stay home is just it's a it just almost never occurs.
+I did not. Ah, this is the first year I haven't watched them in decades. I felt sick, and some good friends of mine who live a couple of blocks from us had a little Oscar gathering, and instead of going, I stayed home. This is something that almost never happens. Me to stay home is just, it just almost never occurs.
 
 [00:12:03] Joey:  
 What are your guys's like? Do you guys have Oscar things you do? Like everyone I talked to kind of does something different, parties or.

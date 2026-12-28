@@ -761,7 +761,7 @@ And we covered this when we did the build, but it's really important to call out
 All the keying is right. The where the seams are placed, it's and it's so much detail.
 
 [00:20:29] Adam:  
-If you build a lot of garage kits, there's a wide variance of quality in what people turn out, and some of it is just because some people have slightly lower shop standards than others, and that's fine. Garage doing garage kits means you're doing a lot of cleanup. But when you come across a company like these guys that do such great work, the thing is, is that I bought this new kit, and it came with a note in it, and the note was from the owner of the company, and he said, " I'm so glad you bought another one of our kits. When you did the build on tested of the one three years ago, It kind of saved our company
+If you build a lot of garage kits, there's a wide variance of quality in what people turn out, and some of it is just because some people have slightly lower shop standards than others, and that's fine. Doing garage kits means you're doing a lot of cleanup. But when you come across a company like these guys that do such great work, the thing is, is that I bought this new kit, and it came with a note in it, and the note was from the owner of the company, and he said, " I'm so glad you bought another one of our kits. When you did the build on tested of the one three years ago, It kind of saved our company
 
 [00:20:29] Norm:  
 Oh, wow.
