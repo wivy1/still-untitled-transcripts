@@ -1442,7 +1442,7 @@ I want a Groot.
 It's almost like we need that. What was that? Well, I was dancing robot, the yellow one.
 
 [00:35:23] Adam:  
-Yeah. So I was thinking that you could do it where it was flexible material, and you put a just a sort of a bent rod on a motor, a slow motor, so that as the rod moved, he'd kind of do his he'd kind of do his thing.
+Yeah. So I was thinking that you could do it where it was flexible material, and you put a just a sort of a bent rod on a motor, a slow motor, so that as the rod moved, he'd kind of do his thing.
 
 [00:35:38] Will:  
 We saw somebody who had done a 3D printed mechanism to curl, and you could put those in different and like just a

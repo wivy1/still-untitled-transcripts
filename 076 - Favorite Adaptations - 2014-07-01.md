@@ -83,7 +83,7 @@ I wanted to name both of my kids George Foreman.
 I think that would have been amazing. The seventh and eighth,
 
 [00:01:01] Adam:  
-yeah, exactly. It's good enough for George.
+Yeah, exactly. It's good enough for George.
 
 [00:01:06] Will:  
 It's you know the naming a kid thing. I think we've talked about this before, but it was intense.
@@ -446,10 +446,10 @@ I mean, some of the Chandler adaptations basically just took the character and d
 Yeah, and actually, and very specifically speaking of Chandler. I don't feel like his hero Philip Marlowe has truly been represented on film. Like
 
 [00:15:04] Norm:  
-Only Elliot Gould that captures.
+Only Elliott Gould that captures.
 
 [00:15:06] Adam:  
-Actually, actually, I will tell you that Elliot Gould gets closer than almost anybody else.
+Actually, actually, I will tell you that Elliott Gould gets closer than almost anybody else.
 
 [00:15:11] Norm:  
 Yeah.

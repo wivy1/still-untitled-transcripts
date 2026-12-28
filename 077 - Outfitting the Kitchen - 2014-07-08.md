@@ -1085,7 +1085,7 @@ You can't go wrong with America's Test Kitchen back issues of Cook's Illustrated
 subscribe to their website. They have a website that you can pay like $10 a month and get all the recipes for
 
 [00:30:07] Adam:  
-so good.
+So good.
 
 [00:30:07] Will:  
 That that stuff. Like, if you want staples, if you want to know how to make meatloaf and spaghetti, and even like hamburgers and stuff like that. They'll kind of walk you through that, and they do it with without a lot of lingo, which I think is really helpful.

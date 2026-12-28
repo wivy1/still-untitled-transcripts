@@ -179,7 +179,7 @@ Through the - sounds like a good challenge.
 Through the deserted part, you actually have to bring extra fuel.
 
 [00:03:48] Will:  
-we should go do that. Wow, I keep turning Norm up, thinking it's me. Was that you?
+We should go do that. Wow, I keep turning Norm up, thinking it's me. Was that you?
 
 [00:03:55] Adam:  
 Let me say from the get go that. And I told the Australians I would keep their secret, but I'm blowing it right now. Australia is a beautiful country.
@@ -1262,7 +1262,7 @@ Way to bury all the leads.
 Yeah, and
 
 [00:39:47] Will:  
-you met Elvis after that, right? Jesus.
+You met Elvis after that, right? Jesus.
 
 [00:39:50] Adam:  
 And Hadfield's Hadfield said, " You got to listen to it." Hadfield's wife, sorry, Helena, said, " You have to listen to it." The reading of it,
@@ -1406,7 +1406,7 @@ Guardians of the Galaxy spoiler cast. Spoiler cast. We should totally do that.
 It could be Australia. I kind of want to go see it again before we talk about it. So,
 
 [00:42:49] Adam:  
-you want to do that tonight? I'm sure my kids would be willing.
+You want to do that tonight? I'm sure my kids would be willing.
 
 [00:42:55] Will:  
 We’ll see you guys next week.

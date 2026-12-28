@@ -806,7 +806,7 @@ First time, and I got through just like not the way you got through? You got thr
 And they shot some of it here and
 
 [00:18:41] Norm:  
-they did shoot some of it here.
+They did shoot some of it here.
 
 [00:18:44] Will:  
 So you know the wedding planner was here too.

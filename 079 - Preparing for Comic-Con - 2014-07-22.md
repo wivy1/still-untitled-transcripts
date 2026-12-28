@@ -470,7 +470,7 @@ You know what? My Comic Con experience is two things. But the biggest thing is t
 Yeah.
 
 [00:10:16] Frank:  
-it doesn't matter what it is. It's a giant like Easter egg hunt to try and find somebody that knows somebody that can get you on a list for something else, and then at the end of the night, you just get really drunk and try and sneak into some place. Which is how I got into a couple of parties. That's where I saw you last year.
+It doesn't matter what it is. It's a giant like Easter egg hunt to try and find somebody that knows somebody that can get you on a list for something else, and then at the end of the night, you just get really drunk and try and sneak into some place. Which is how I got into a couple of parties. That's where I saw you last year.
 
 [00:10:39] Adam:  
 He got into the EW party. I couldn’t get -

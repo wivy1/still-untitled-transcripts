@@ -515,7 +515,7 @@ Oh, yeah.
 That’s it. Is like a self selecting group,
 
 [00:11:50] Norm:  
-yeah. And they are the people that vote.
+Yeah. And they are the people that vote.
 
 [00:11:52] Adam:  
 They are the people that vote too. They vote their fear and the Fox News. Anyway, sorry,

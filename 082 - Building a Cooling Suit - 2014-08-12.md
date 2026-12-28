@@ -461,7 +461,7 @@ And actually, there were some incidents this year.
 Yeah,
 
 [00:17:11] Will:  
-yeah.
+Yeah.
 
 [00:17:11] Adam:  
 And there was the hashtag campaign. Cosplay does not equal consent, because women put on costumes that are that they look attractive in, and people feel like somehow because it's Comic Con, I don't know that they can go and harass them.

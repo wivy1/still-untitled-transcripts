@@ -614,7 +614,7 @@ Absolutely. But in the early days, I just kept on looking around Jamie's shop an
 Oh, It's an investment,
 
 [00:19:49] Adam:  
-yeah.
+Yeah.
 
 [00:19:51] Will:  
 And there's also a wonderful time when you're in your early 20s, you don't have a family, you're probably not married yet, where if you if it's Tuesday night and you don't have something better to do and you're enjoying what you're doing at work, then you'll just sit there and keep working at it until you get it done.
@@ -725,7 +725,7 @@ I had the luxury. As I said last week, I had the luxury of being able to take a 
 But even that even so, before you have massive expenses of family in the home,
 
 [00:24:37] Adam:  
-that's absolutely true.
+That's absolutely true.
 
 [00:24:39] Will:  
 Then you should a this is a lesson that our friend Brian taught me much too late to do me any good. But you should keep your expenses as low as possible.
@@ -926,7 +926,7 @@ Pager was the late '90s sign of a serious job,
 or middle schooler,
 
 [00:29:17] Adam:  
-yeah, or drug dealer.
+Yeah, or drug dealer.
 
 [00:29:18] Will:  
 Alternately,

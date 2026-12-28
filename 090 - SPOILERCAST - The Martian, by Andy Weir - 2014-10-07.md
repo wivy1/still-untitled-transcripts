@@ -1163,7 +1163,7 @@ End, I frankly just  really finish -
 Yeah,
 
 [00:30:50] Adam:  
-no, of course. I feel like it's going to end up feeling a little like touching the void, like almost, almost abusive in terms of like, Jesus, can anything else happen to this guy? But there's nothing unrealistic about what happens to him.
+No, of course. I feel like it's going to end up feeling a little like touching the void, like almost, almost abusive in terms of like, Jesus, can anything else happen to this guy? But there's nothing unrealistic about what happens to him.
 
 [00:31:02] Will:  
 I think. I mean, in fact, actually, the narrative structure is more than that. It's here's what I'm going to do, and then time passes, and then well, that doesn't work, right? Like it's so there's a lot of replication in the book from one section to the next that that I think can be that will be condensed nicely.

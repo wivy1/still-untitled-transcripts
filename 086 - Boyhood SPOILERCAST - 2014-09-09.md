@@ -416,7 +416,7 @@ I don’t know.
 don't know. What?
 
 [00:09:06] Adam:  
-freaky cops. It says freaky cops.
+Freaky cops. It says freaky cops.
 
 [00:09:06] Will:  
 Turtlenecks. We need turtlenecks back. It's time for the fucking turtlenecks to come back.
@@ -428,7 +428,7 @@ Can I? Will tell you. Can I? Will tell you.
 Yes. Can you? Will you can?
 
 [00:09:16] Adam:  
-Can I? And I will. I've been looking for the Bullitt turtleneck. Now there's a company that sells what they call the Bullitt turtleneck, but it's a little too thick. And nobody makes a perfect. Actually, I did find a Bullitt turtleneck that I thought was perfect, except that it's printed with the Bullitt holster and gun on it, which is.  I can't really wear that. around.
+Can I? And I will. I've been looking for the Bullitt turtleneck. Now there's a company that sells what they call the Bullitt turtleneck, but it's a little too thick. And nobody makes a perfect. Actually, I did find a Bullitt turtleneck that I thought was perfect, except that it's printed with the Bullitt holster and gun on it, which is.  I can't really wear that around.
 
 [00:09:41] Norm:  
 Might have to be a commission.
@@ -854,7 +854,7 @@ well, I mean, and Patricia Arquette said that was the easy part. She said they u
 Like Dirtbag being a dad.
 
 [00:21:53] Norm:  
-no, no, no, no, no. The movie isn't cynical. You're waiting.
+No, no, no, no, no. The movie isn't cynical. You're waiting.
 
 [00:21:57] Adam:  
 He's not cynical, and you love him even though he's totally flawed, right?

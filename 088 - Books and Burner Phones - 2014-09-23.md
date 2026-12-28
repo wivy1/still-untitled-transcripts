@@ -776,7 +776,7 @@ Yeah, I don't understand that either.
 But I am I'm continuing to be sad about the state of Telecoms in the U.S. So, okay,
 
 [00:17:55] Adam:  
-it is a sad situation.
+It is a sad situation.
 
 [00:17:56] Will:  
 So, you have your burner phone, like a common drug dealer,

@@ -841,26 +841,35 @@ Hope that it heals my throat just a little bit.
 [00:25:10] Will:  
 Good luck. Norm, it’s ten o’clock on Saturday morning. How many pictures have you taken?
 
-[00:25:25] Unknown speaker:  
+[00:25:25] Norm:  
 I’m getting very antsy.
 
-[00:25:25] Will:  
-How many cosplay pictures? How far in are you?
+[00:25:26] Will:  
+How many cosplay pictures? How far in are you? Oh, okay.
 
-[00:25:25] Norm:  
-Oh, okay. Yeah, the best one I've seen so far, and the most elaborate one I've seen so far. Well, they're two separate, but most elaborate was a dwarf, and he was standing on two kegs,
+[00:25:29] Adam:  
+I can’t wait.
 
-[00:25:25] Will:  
-They’re little people.
+[00:25:30] Norm:  
+Yeah, the best one I've seen so far, and the most elaborate one I've seen so far - well, they're two separate, but most elaborate was a dwarf, and he was standing on two kegs,
 
-[00:25:25] Norm:  
-Two little kegs, and he was drunk, and he it was so elaborate, and he had a big axe and a shotgun, and he was drinking, and he it looked like his feet were tied to two wooden barrels.
+[00:25:40] Will:  
+They’re little people, Norm.
+
+[00:25:40] Norm:  
+Two little kegs, and he was drunk, and it was so elaborate, and he had a big axe and a shotgun, and he was drinking, and it looked like his feet were tied to two wooden barrels.
 
 [00:25:52] Will:  
 I saw two Jawas that were standing on each other's shoulders to try to get in, like to not be short.
 
-[00:25:52] Adam:  
-Oh, that's great! It was pretty funny. There was a six and a half foot tall Jawa walking around yesterday.
+[00:25:58] Adam:  
+Oh, that's great!
+
+[00:25:59] Will:  
+It was pretty funny.
+
+[00:25:59] Adam:  
+There was a six and a half foot tall Jawa walking around yesterday.
 
 [00:26:03] Will:  
 Really?
