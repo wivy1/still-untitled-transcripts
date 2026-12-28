@@ -428,7 +428,7 @@ Yeah.
 It's so not worth your time unless you're really into it to go do it. Like eclairs, eclairs are great, but your eclair at home is not even going to be close to even the crappy eclair you can buy at the store. It's going to take you days.
 
 [00:11:50] Will:  
-Once once once I learned the sous vide custard trick [unclear: at home / Adam / out].
+Once I learned the sous vide custard trick, Adam.
 
 [00:11:53] Adam:  
 Oh yeah yeah.

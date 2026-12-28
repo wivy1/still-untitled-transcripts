@@ -74,7 +74,7 @@ Real saturation.
 Can you tell that story for people who might not know?
 
 [00:01:22] Eric Cheng:  
-Yeah, so I about what maybe 10 days ago, I had a thought that maybe we should fly these phantoms into the volcano, and I thought about this because I kept seeing these amazing volcano pictures coming over my social feeds in Iceland from Iceland because I have some friends who are there shooting, and it just seemed like nobody had gotten that close with a camera to shoot really wide angle shots of a volcano. So I sent literally a one line email that said, " Hey, do you think we could fly a phantom into the into the volcano?" And a guy said, " Yeah, I sure. I think we could do it." And but then after like a week passed, and I didn't hear anything. [unclear: And then I was like, oh, I think we could do it.] And then one day I got a call. Or an email, and it said a Saturday. The problem is, it was Thursday when I got the message.
+Yeah, so I about what maybe 10 days ago, I had a thought that maybe we should fly these phantoms into the volcano, and I thought about this because I kept seeing these amazing volcano pictures coming over my social feeds in Iceland from Iceland because I have some friends who are there shooting, and it just seemed like nobody had gotten that close with a camera to shoot really wide angle shots of a volcano. So I sent literally a one line email that said, " Hey, do you think we could fly a phantom into the into the volcano?" And a guy said, " Yeah, I sure. I think we could do it." And but then after like a week passed, and I didn't hear anything. And then one day I got a call. Or an email, and it said a Saturday. The problem is, it was Thursday when I got the message.
 
 [00:01:22] Adam:  
 Oh my god!

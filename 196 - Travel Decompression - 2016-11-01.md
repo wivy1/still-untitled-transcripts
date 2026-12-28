@@ -140,7 +140,7 @@ They would take out the containers,
 Take out all the containers, swab them all, put them all through the gas chromatograph or whatever it was,
 
 [00:05:13] Unknown speaker:  
-[unclear: and then put them all back / Check the volume].
+And then put them all back.
 
 [00:05:19] Adam:  
 Yeah, all that, everything. And then this one woman had Heathrow's requirement was that all your toiletries, all your liquids, fit in a single eight by eight inch Ziploc baggie,

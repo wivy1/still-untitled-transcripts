@@ -230,7 +230,7 @@ And I was thinking about the crew, right? Because they have rain on stage. I've 
 Yeah, because you have like you have the water, but you also have thousands of
 
 [00:04:23] Adam:  
-thousands of amps, [unclear: two hundred / of] giant lights everywhere.
+thousands of amps of giant lights everywhere.
 
 [00:04:26] Will:  
 It's a good way to electrocute a really expensive performer.

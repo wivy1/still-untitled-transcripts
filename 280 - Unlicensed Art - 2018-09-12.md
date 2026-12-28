@@ -857,7 +857,7 @@ And people creating
 The film that established licensing.
 
 [00:28:32] Norm:  
-Right, the product that is the film. Wasn't the product anymore? It was the greater world beyond that,
+Right, the product that is the film wasn't the product anymore. It was the greater world beyond that,
 
 [00:28:36] Adam:  
 Yeah.
