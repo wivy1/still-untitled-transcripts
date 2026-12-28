@@ -400,22 +400,22 @@ And so when I tweet about you know Mythbusters Junior airing in the U.S. and I c
 [00:10:44] Will:  
 Well, so there's. There's the thing that they did is you know half of a but of if a movie costs $100 million to make often the studio will spend another $75 million or $100 million marketing it.
 
-[00:10:44] Adam:  
+[00:10:54] Adam:  
 Jesus Christ!
 
-[00:10:44] Will:  
+[00:10:55] Will:  
 So, so right, it's a spectacular amount of money. This is what Spielberg is talking about.
 
-[00:10:44] Adam:  
+[00:11:00] Adam:  
 Right,
 
-[00:10:44] Will:  
+[00:11:00] Will:  
 he's not talking about like sending tapes to discs to movie theaters. He's talking about paying for marketing and advertising.
 
-[00:10:44] Adam:  
+[00:11:08] Adam:  
 Understood.
 
-[00:10:44] Will:  
+[00:11:08] Will:  
 And Netflix bypasses that because everybody turns on the TV and I go straight to the Netflix menu and plays menu here for 10 minutes.
 
 [00:11:12] Norm:  
