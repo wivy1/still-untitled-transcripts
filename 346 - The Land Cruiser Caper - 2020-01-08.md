@@ -1514,7 +1514,7 @@ Ah, yeah. How did you like it?
 I thought it was very cool, much like Ad Astra. Like looking at Brad Pitt is very it's very satisfying.
 
 [00:36:04] Adam:  
-It's very relaxing. I think we all can agree.
+It's very relaxing. I think we all can agree on that.
 
 [00:36:08] Will:  
 Just like man, he looks a little bit older, but wow, it's like he's Clooneying at a really high level. He's so pretty. So, but I don't. Like it feels like a really odd story to do the Inglourious Basterds treatment on, and alt history, a thing that happened. Like I don't understand why that story had to be. I knew I love that Tarantino went and made a movie set in the '70s that he shot like a movie made in the '70s.

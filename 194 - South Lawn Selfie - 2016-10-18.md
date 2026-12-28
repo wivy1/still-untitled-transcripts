@@ -29,7 +29,7 @@ It's another month of trips.
 It is
 
 [00:01:15] Will:  
-You. When you quit MythBusters,
+When you quit MythBusters,
 
 [00:01:21] Adam:  
 Yeah,

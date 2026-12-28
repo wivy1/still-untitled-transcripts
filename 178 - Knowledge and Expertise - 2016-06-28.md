@@ -292,11 +292,8 @@ And all the smartest people that I've ever met, the most common phrase that come
 [00:09:24] Simone:  
 Yeah, yeah. So good philosophy here.
 
-[00:09:27] Unknown speaker (Norm or Adam):  
-Good philosophy.
-
 [00:09:27] Norm:  
-We're going to watch Blade Runner.
+Good philosophy. We're going to watch Blade Runner.
 
 [00:09:29] Adam:  
 Okay. So, did you buy anything in Shenzhen that you came home with that you wouldn't have been able to get anywhere else?
