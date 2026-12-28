@@ -344,7 +344,7 @@ Right,
 a serious actor, and wants to, and now they want to cast him in the dude getting his revenge, who's expert at killing.
 
 [00:06:27] Adam:  
-This is how I this is my fantasy. If I could like you know upload into the Matrix and choose my future, that would be it. I'd love to.
+This is my fantasy. If I could like you know upload into the Matrix and choose my future, that would be it. I'd love to.
 
 [00:06:35] Norm:  
 That's what I am saying.

@@ -149,7 +149,7 @@ Yeah.
 Right? That just doesn't happen anymore. And so he's like, he's done many commercials where it was like the agency wasn't super on him. They kind of let him do what he wanted to do. He did a great commercial, and they're like, " We got to do that again." And they went and did it again. The second one always terrible.
 
 [00:05:34] Will:  
-Have, having done a handful of commercial shoots, some of which you guys know about, some which we haven't, we can't talk about. Like the difference, a lot of it is on the agency partner and how, like how much they trust the creative team and also kind of how much they keep the creative team in check. Because sometimes, sometimes people on our side get a lot of control.
+Have, having done a handful of commercial shoots, some of which you guys know about, some which we haven't, we can't talk about. Like the difference, a lot of it is on the agency partner and how, like how much they trust the creative team and also kind of how much they keep the creative team in check. Because sometimes, sometimes people on our side get a lot out of control.
 
 [00:05:55] Adam:  
 And yeah, that's absolutely right. I want to make sure I'm not advocating that you have to always leave the creatives alone because you can't and you shouldn't. I mean. You're spending money. You should be monitoring your money, and you want to know that you're getting value for it. That's totally reasonable.
