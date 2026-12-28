@@ -1424,7 +1424,7 @@ Now, I saw that. I saw some footage of that, and it looked like air pressure.
 It was air.
 
 [00:28:23] Will:  
-No, no, it's a memory gel. So when you apply a current to it kind of poofs up.
+No, no, it's a memory gel. So when you apply a current to it, it kind of poofs up.
 
 [00:28:29] Adam:  
 It was a pretty significant poofing up.

@@ -185,7 +185,7 @@ This is a great place. We should be linking to them right after this podcast. Am
 I love this. I love that stuff because then somebody and then there’s a puzzle there too, right? Because you get to figure out what it was for. And that's fantastic.
 
 [00:07:05] Adam:  
-So they'll sell they sell all kinds of great switches for. I mean there are certain kinds of switches like micro switches which are really quite expensive, about $12 if you bought them from DigiKey, whereas from American Science and Surplus they may be only $2 or $3, and that makes a big difference.
+So they sell all kinds of great switches for. I mean there are certain kinds of switches like micro switches which are really quite expensive, about $12 if you bought them from DigiKey, whereas from American Science and Surplus they may be only $2 or $3, and that makes a big difference.
 
 [00:07:19] Will:  
 Oh yeah.
