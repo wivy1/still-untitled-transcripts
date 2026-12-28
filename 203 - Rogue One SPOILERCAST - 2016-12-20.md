@@ -1357,7 +1357,7 @@ Yeah.
 [00:32:36] Norm:  
 I remember watching that in theaters and people going crazy when Yoda cheered when Yoda brought out a lightsaber,
 
-[00:32:41] Unknown speaker:  
+[00:32:41] Will:  
 ping pong Yoda,
 
 [00:32:42] Unknown speaker:  
