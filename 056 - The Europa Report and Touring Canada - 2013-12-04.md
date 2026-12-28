@@ -23,7 +23,7 @@ Yes, that's because we're in two different locations.
 Yes, this is the first time we've ever done this. I think, Adam, you're still touring, so you're in Wisconsin today. Is that right?
 
 [00:00:37] Adam:  
-I am in. I know I'm in Minneapolis, Minnesota.
+I know I'm in Minneapolis, Minnesota.
 
 [00:00:41] Will:  
 So, so Neil Gaiman country.
