@@ -1060,8 +1060,11 @@ The second time? No, no, no, neither side.
 [00:24:45] Will:  
 Or the time you went to Budapest and saw the Blade Runner being shot.
 
-[00:24:45] Norm / Adam:  
-[Norm] No, no, no. [Adam] That was another time.
+[00:24:50] Norm:  
+No, no, no.
+
+[00:24:50] Adam:  
+That was another time.
 
 [00:24:50] Will:  
 Or the time you went to the UK and made a suit of armor. Yeah, I mean, but it was really cool that we got to go to Portland a couple of times. We tested when I was here. Thanks, guys.
