@@ -1130,7 +1130,7 @@ Okay. I think that I have these like really kind of weird like PTSD flashbacks w
 And very specifically, the part that makes me nervous on that front is all of these reality shows cut to the participants'
 
 [00:30:27] Will:  
-confessional
+Confessional
 
 [00:30:28] Adam:  
 Talk about what's happening on camera. So you know that right after you know something happened, they sit in a room with the producer, and this is at the end of a 15-hour day.

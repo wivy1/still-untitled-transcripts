@@ -848,10 +848,10 @@ Yeah.
 I'm one of the people who is like gathered up in Times Square watching the things play out. So you can really feel like you're part of it.
 
 [00:35:09] Adam:  
-Yeah. Okay. So you write this book. It gets published. It's doing really really well. You must have. Let's go back to the first time a NASA engineer writes to you. It's probably before the book is published, right? Huh. Was there somebody who worked at NASA that sort of came across the book?
+Yeah. Okay. So you write this book. It gets published. It's doing really really well. You must have. Let's go back to the first time a NASA engineer writes to you. It's probably before the book is published, right? Huh. Was there somebody who'd worked at NASA that sort of came across the book?
 
 [00:35:25] Andy Weir:  
-Yeah. I mean, I had I yeah people who are like engineers, scientists, and people who work for NASA or JPL would send me email with you know either critiques or like hey. This is, or just like, hey, good job.
+Yeah. I mean, I had, yeah, people who are like engineers, scientists, and people who work for NASA or JPL would send me email with you know either critiques or like hey. This is, or just like, hey, good job.
 
 [00:35:38] Adam:  
 Yeah.
