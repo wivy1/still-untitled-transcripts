@@ -773,7 +773,7 @@ And so I took a ton of photos and sent them to a friend at Autodesk, and we'll c
 Sculptural detail.
 
 [00:21:18] Adam:  
-All the topography, and it's an ass kicker, man. I'm not a sculptor. It is. I'm just like going at it about an hour a day, just you know. Let me work on this feather. Let me work on that feather.
+All the topography, and it's an ass kicker, man. I'm not a sculptor. It is. I'm just like going at it about an hour a day, just you know, let me work on this feather. Let me work on that feather.
 
 [00:21:28] Will:  
 The you sculpting equivalent of writing 1,000 words a day or whatever.

@@ -1211,7 +1211,7 @@ And they play a brief clip of what happens to the people who aren't in the good 
 Yeah,
 
 [00:29:32] Will:  
-And so she's pretty committed to not getting kicked out of this place in the beginning. And it became it's really clear that there’s going to be a brinksmanship thing that goes on as the show. I watched two. Episodes.
+And so she's pretty committed to not getting kicked out of this place in the beginning. And it became it's really clear that there’s going to be a brinksmanship thing that goes on as the show. I watched two episodes.
 
 [00:29:43] Norm:  
 So will next that is this is so fascinating.

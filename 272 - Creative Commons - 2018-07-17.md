@@ -542,7 +542,7 @@ If you are interested, you did a conversation with him at the Exploratorium.
 I did
 
 [00:15:35] Norm:  
-Last year, and that video is on their site, and I. Believe on our site as well, so you can Google that.
+Last year, and that video is on their site, and I believe on our site as well, so you can Google that.
 
 [00:15:42] Adam:  
 It won't be the last time that Nicholas and I have a public conversation. We had dinner a couple of weeks ago. And there's a lot to go over. It's a really fun, it's a really lovely subject to talk about that that protection. I'm obviously I'm totally obsessed.
@@ -749,7 +749,7 @@ Oh, so you know.
 What's Sorry to bother you.
 
 [00:21:51] Adam:  
-Sorry to bother you. Is Boots Riley's film starring Lakeith Stanfield from Atlanta and from Get Out? It's apparent. I have been steadfastly not learning anything about it because I've been hearing it's so amazing. Actually, at Sketchfest about three or four years ago, Boots Riley was here in the cave telling me about his screenplay for this movie and telling me that he had shown it to Dave Eggers, who said it was the best screenplay he'd ever seen, and then published it. Wow! And now it is out, and I like I. I've been a little busy, but I cannot wait to see it. Everyone I know who's seen it says it is completely astounding - an experience.
+Sorry to bother you is Boots Riley's film starring Lakeith Stanfield from Atlanta and from Get Out? It's apparent. I have been steadfastly not learning anything about it because I've been hearing it's so amazing. Actually, at Sketchfest about three or four years ago, Boots Riley was here in the cave telling me about his screenplay for this movie and telling me that he had shown it to Dave Eggers, who said it was the best screenplay he'd ever seen, and then published it. Wow! And now it is out, and I like I. I've been a little busy, but I cannot wait to see it. Everyone I know who's seen it says it is completely astounding - an experience.
 
 [00:22:34] Norm:  
 Shot in the Bay Area, shot in Oakland, set in Oakland.
@@ -908,7 +908,7 @@ I mean, there were cases in which people were being charged like $50 to get a $1
 Of course, you are right. Yeah,
 
 [00:28:22] Adam:  
-And that was because, and that was because we wanted to send everything insured, so that if something didn't arrive, we could resend it. Because we ran into some trouble early on with bags that didn't get where they were going. Yeah.
+And that was because, and that was because we wanted to send everything insured, so that if something didn't arrive, we could resend it because we ran into some trouble early on with bags that didn't get where they were going. Yeah.
 
 [00:28:32] Norm:  
 I mean, the ideal situation is that the person over there is you're able to send off whatever file to a local printer, and they pick up the plans at a local printer. Like then, it's still the physical object.

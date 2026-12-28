@@ -110,7 +110,7 @@ Yes.
 So some of the movies it's covering have already come out. Some of them are about to come out, and some of them are maybe a month or more away from coming out. That's fairly regular. And the movies it covers are often some of the biggest effects-driven movies, which means it's the tentpole films of those studios. And those tentpole films, as you and I have talked about on the podcast many times, have a whole mini industries until the films come out, analyzing the trailers and what the plot will be, and what the points will be, and who the villain is, and what these scenes will be. And yet, Cinefex comes out and chronicles the entire plot of the movies that it covers. The spoilers in Cinefex are so egregious. It literally, I can't believe that. Well, now I'm saying it for the first time. Websites that are interested in film spoilers of upcoming tentpole blockbusters, go get yourself some Cinefex because they're all there.
 
 [00:04:56] Norm:  
-Right, right. It's like I don't know how it gets past. The marketing, but good for them. And same with some of the art books.
+Right, right. It's like I don't know how it gets past the marketing, but good for them. And same with some of the art books.
 
 [00:05:02] Adam:  
 Maybe we've just ruined it.
@@ -170,7 +170,7 @@ Yeah, exactly.
 The most as specific as you can possibly imagine - that's where Cinefex goes.
 
 [00:06:59] Kayte Sabicer:  
-Well, and I've encountered a lot of people in the industry who treat things like trade secrets too. So sometimes you'll work with people. Who have great knowledge and insight, but you don't get access to any of that because they don't want to share it. So sometimes this is a way of like getting in there and feeling like you're hearing the secrets.
+Well, and I've encountered a lot of people in the industry who treat things like trade secrets too. So sometimes you'll work with people who have great knowledge and insight, but you don't get access to any of that because they don't want to share it. So sometimes this is a way of like getting in there and feeling like you're hearing the secrets.
 
 [00:07:17] Unknown speaker (Adam or Norm):  
 Exactly,

@@ -290,7 +290,7 @@ To meet each other. I mean, Mike McMaster, who built the giant WALL-E robot, was
 Matt Winston and a bunch of folks from Legacy were there.
 
 [00:09:46] Norm:  
-Yeah, so it's all these people that. Individually, we had met separately and had seen their projects. They were interacting with each other and just hanging out.
+Yeah, so it's all these people that, individually, we had met separately and had seen their projects. They were interacting with each other and just hanging out.
 
 [00:09:54] Will:  
 And one,

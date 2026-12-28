@@ -1502,7 +1502,7 @@ I think this is Heroes.
 Yeah,
 
 [00:43:43] Adam:  
-Heroes. Heroes. Yeah. And then there's stuff from Lost here. Oh my god! I mean, so it's this is literally the entire history of television from Star Trek: The Original Series stuff. Going way, way, way back, Mork and Mindy, Elvira wig, yeah, this thing is insane.
+Heroes. Heroes. Yeah. And then there's stuff from Lost here. Oh my god! I mean, so it's this is literally the entire history of television from Star Trek: The Original Series stuff going way, way, way back, Mork and Mindy, Elvira wig, yeah, this thing is insane.
 
 [00:44:03] Norm:  
 And outside of museum exhibits, which have great catalogs of their own you're not going to find a lot of institutions that are set up to keep these, right? Mopop or Museum Pop Culture in Seattle, Museum of Moving Image in New York, maybe the Academy Museum when that opens up. But those are very expensive,

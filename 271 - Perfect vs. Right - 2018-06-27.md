@@ -188,7 +188,7 @@ So I kept on thinking, " Wow, we're already at this part." That was the thing I 
 It moves. It, yeah, really moves
 
 [00:07:25] Adam:  
-As well as I know that movie. I'm always surprised how quickly they reach the well of.
+As well as I know that movie, i'm always surprised how quickly they reach the well of.
 
 [00:07:29] Kishore:  
 So let's see if Adam actually knows this fact.
@@ -713,7 +713,7 @@ He's a
 British magician,
 
 [00:21:22] Norm:  
-Yes, exactly, and he does a show called Miracle. I guess he did in London 2015 2016. That's now on Netflix. And watching it, I am like, do I want to watch a magic show on the television? Because yeah, when you are in an audience, and he does it for audience of 2,000 people, like you have a buy in. Already, you have a suspicion that you are the energy of the room. The reality distortion field is there.
+Yes, exactly, and he does a show called Miracle. I guess he did in London 2015 2016. That's now on Netflix. And watching it, I am like, do I want to watch a magic show on the television? Because yeah, when you are in an audience, and he does it for audience of 2,000 people, like you have a buy in already, you have a suspicion that you are the energy of the room. The reality distortion field is there.
 
 [00:21:45] Adam:  
 Yeah.
@@ -860,7 +860,7 @@ I mean, okay. So there's this. There's this thing that's happening, which is fas
 I think you just described like the struggle with any maker, like finishing a project. Like, what does it feel like when it's right?
 
 [00:32:52] Norm:  
-Well, specifically a replica. When you're talking about detail by detail, is literally grid by grid line. Start this mark and this mark, but the step back.
+Well, specifically a replica, when you're talking about detail by detail, is literally grid by grid line. Start this mark and this mark, but the step back.
 
 [00:33:02] Adam:  
 Well, so and there's a difference between me and a certain level of prop replicator. There's on the RPF now the replication of Han Solo's DL44 his sidearm in Star Wars is at such a high level that you can buy a stencil that replicates all the chipped aluminum perfectly to screen matched. Perfection,

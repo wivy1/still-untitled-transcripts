@@ -338,7 +338,7 @@ Yeah.
 I love. I love how different in tenor and tone. New York Maker Faire is from Bay Area Maker Faire,
 
 [00:06:00] Adam:  
-And I totally agree with that, and by the same token, how New York Comic Con is radically different from San Diego Comic Con. I mean, it's great to you know to know a thing right. Like we know the San Mateo Maker Faire really well. I know that fair. It's the same way that I know San Diego Comic Con, and then you go to a place where it happens, and it's very culturally different. Is a real eye opener because it shows you just how how how much more scope there can be to any given thing.
+And I totally agree with that, and by the same token, how New York Comic Con is radically different from San Diego Comic Con. I mean, it's great to you know to know a thing right. Like we know the San Mateo Maker Faire really well. I know that fair. It's the same way that I know San Diego Comic Con, and then you go to a place where it happens, and it's very culturally different is a real eye opener because it shows you just how how how much more scope there can be to any given thing.
 
 [00:06:31] Norm:  
 It's geographically different. The layout of the you know the grounds is different. Much bigger area because it's in Flushing. It's where the World's Fair was.
@@ -461,10 +461,10 @@ Well, so that's actually something that I I don't want to talk about because I t
 You should take cameras there.
 
 [00:10:49] Adam:  
-Yeah, it's actually pretty cool and pretty amazing. The setup that that she has,
+Yeah, it's actually pretty cool and pretty amazing, the setup that that she has,
 
 [00:10:53] Norm:  
-We'll have a chance to go back to New York to check it out. Maybe in like a week and a half.
+We'll have a chance to go back to New York to check it out maybe in like a week and a half.
 
 [00:10:57] Will:  
 I was going to say one of my favorite places that we visited when I was at Tested was NYC Resistor, which was one of the first maker spaces. And I think that that was one of the ones that some some friends were like, " Man, I really want a laser cutter, but it's $25,000. What if we all put in like $3,000 and and you know we

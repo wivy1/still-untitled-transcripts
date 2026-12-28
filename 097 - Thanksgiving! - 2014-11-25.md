@@ -905,7 +905,7 @@ Thanksgiving in Montreal, and let me just say that Montreal - we've done the Beh
 Really
 
 [00:20:10] Adam:  
-Full stop. And we have some wonderful crowds, but Montreal pushed it over the edge by clapping so long. We did a curtain call, the only one in the Behind the Myths tour history.
+Full stop. And we have some wonderful crowds, but Montreal pushed it over the edge by clapping so long we did a curtain call, the only one in the Behind the Myths tour history.
 
 [00:20:21] Will:  
 Wow.

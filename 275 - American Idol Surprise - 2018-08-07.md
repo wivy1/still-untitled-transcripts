@@ -323,7 +323,7 @@ So it knows what's photos and knows what's not photos, and like it kind of break
 Oh, I kept them all.
 
 [00:07:40] Will:  
-Well, I mean, but like they weren't good enough to keep. If that you know what I mean?
+Well, I mean, but like they weren't good enough to keep, if that you know what I mean?
 
 [00:07:40] Adam:  
 Yeah, no, I know.
@@ -416,7 +416,7 @@ Oh wow!
 Oh wow!
 
 [00:09:57] Adam:  
-That's how up to the minute this was and several reporters asked questions of each kid. Like, okay, down the line, telling you this, and again, they were fantastic. They spoke in sound bites.
+That's how up to the minute this was and several reporters asked questions of each kid. Like, okay, down the line, tell me this, this, this, and again, they were fantastic. They spoke in sound bites. They killed.
 
 [00:10:10] Unknown speaker (Will or Adam):  
 Oh, that’s so good.

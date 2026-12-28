@@ -563,13 +563,13 @@ Oh yeah.
 I have watched so much Archer at this point that I can't tell if Cobra is good, right?
 
 [00:10:46] Adam:  
-I can't remember.
+I can't remember. I don't think it's -
 
-[00:10:47] Will:  
-I don't think it's.
+[00:10:48] Will:  
+I don't think it's good, but he has a really huge like Clint Eastwood. You can watch Dirty Harry.
 
-[00:10:48] Adam:  
-I don't think it's good, but he has a really huge like Clint Eastwood. You can watch Dirty Harry. Do you want to know what peak Stallone is? This has to be over the top.
+[00:10:52] Adam:  
+Do you want to know what peak Stallone is? This has to be over the top.
 
 [00:10:56] Will:  
 The climbing movie, no cliffhanger.

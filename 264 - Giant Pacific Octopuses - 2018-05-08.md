@@ -140,7 +140,7 @@ That's awesome. So those two suits and your interest in things like Gemini and e
 But now I'm like I said, I never know where the inspiration is going to come. But now that I've obtained Gemini suit there that's behind us, and I bought that. It's probably off camera, but there's a NASA EMU over there that I've been working on. It actually came from NASA, not not a real suit, but it was built for NASA's education department back in the late '80s, from the best I can determine. And I've been accuratising it and altering it and having a lot of [unclear: fun]
 
 [00:02:57] Will:  
-Well. And it's interesting because the two that you didn't have the AL seven. I mean, the A seven and the Mercury suit. were fairly standard throughout the run of the program, but the Gemini suit evolved from the Mercury suit into what became the Apollo suit over the what five years the Gemini three three years the Gemini ran.
+Well. And it's interesting because the two that you didn't have the AL seven. I mean, the A seven and the Mercury suit were fairly standard throughout the run of the program, but the Gemini suit evolved from the Mercury suit into what became the Apollo suit over the what five years the Gemini three three years the Gemini ran.
 
 [00:03:13] Adam:  
 But the Gemini's are still very they're almost featureless in a way compared to the Mercury and the Apollo era suits, and that's kind of that's always been the thing that I found less fascinating about them. But now I've been starting to just I'm reading through Dressing for Altitude, that wonderful book. It's a book that's super expensive if you buy a print copy, which I did a few years ago. But you can also download a PDF of the entire book. It's for free.

@@ -341,7 +341,7 @@ Dots over a map.
 Yes, I like. How does he know not to look at the thing?
 
 [00:10:31] Will:  
-Don’t look at it, Marion. That was my favorite. That was my favorite joke from the new Muppet movie. Was that we're going to travel by map? It's much faster than any other way you go.
+Don’t look at it, Marion. That was my favorite. That was my favorite joke from the new Muppet movie was that we're going to travel by map? It's much faster than any other way you go.
 
 [00:10:39] Norm:  
 And the face melting, and yeah, special effects. Yeah.

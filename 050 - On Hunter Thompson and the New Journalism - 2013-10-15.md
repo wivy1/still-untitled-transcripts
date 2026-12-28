@@ -491,7 +491,7 @@ But a total success in a completely different realm and opened up to him whole n
 What was the difference?
 
 [00:10:51] Adam:  
-If I remember correctly, he wanted it to be a much more surrealistic journey. And I think he was looking. I can't even remember what he said. He was originally attempting to capture, but he didn't get it. But I mean, by any metric, Fear and Loathing is. I think it's his best book.
+If I remember correctly, he wanted it to be a much more surrealistic journey. And I think he was looking. I can't even remember what he said he was originally attempting to capture, but he didn't get it. But I mean, by any metric, Fear and Loathing is. I think it's his best book.
 
 [00:11:10] Will:  
 It's one of the great books of the 20th century.

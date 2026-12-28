@@ -317,7 +317,7 @@ And they pull them out and form with them, and that works just fine.
 It could make your oven smell a little funky.
 
 [00:10:48] Adam:  
-It - no, actually, the plastic doesn't off gas that badly. Thermoplastics are a pretty innocuous thing to work with. They’re, they’re wonderful, and there's tons of tutorials online for people who've made their own vacuum formers. But this one method was beautiful because most vacuum formers. Involve a heating element that's up high, a frame that can go up to the heating element, and then a vacuum platen where you put your buck. So it's all a one-stop operation. And my, I have two. They both work the same way. I heat the plastic up, it droops down. I can see it drooping. I can feel it getting soft. I put it, pull it down over the form. Turn off the heater. Turn on the vacuum. It sucks to the form, and I've made spaceships. I've made armor. I've made all sorts of things.
+It - no, actually, the plastic doesn't off gas that badly. Thermoplastics are a pretty innocuous thing to work with. They’re, they’re wonderful, and there's tons of tutorials online for people who've made their own vacuum formers. But this one method was beautiful because most vacuum formers involve a heating element that's up high, a frame that can go up to the heating element, and then a vacuum platen where you put your buck. So it's all a one-stop operation. And my, I have two. They both work the same way. I heat the plastic up, it droops down. I can see it drooping. I can feel it getting soft. I put it, pull it down over the form. Turn off the heater. Turn on the vacuum. It sucks to the form, and I've made spaceships. I've made armor. I've made all sorts of things.
 
 [00:11:23] Norm:  
 The strength of the vacuum determines the fidelity of the form.
@@ -452,7 +452,7 @@ There are hacker spaces and things like that, in most major cities now, at least
 Yeah.
 
 [00:17:51] Will:  
-That I'm aware of, where you can join, become a member. Whether it's something like TechShop, that's a real business, or just a maker space.
+That I'm aware of, where you can join, become a member, whether it's something like TechShop, that's a real business, or just a maker space.
 
 [00:17:58] Adam:  
 And there was nothing like that when I was starting out. Yeah, I mean, we were just looking for garbage day in various neighborhoods and going to trash pick other people's electronics, hardware.

@@ -332,7 +332,7 @@ You bump your head.
 A lot.
 
 [00:10:27] Andy:  
-Goes around corners by going kind of running up the walls and stuff. When she's in a hurry.
+Goes around corners by going kind of running up the walls and stuff when she's in a hurry.
 
 [00:10:31] Adam:  
 Like Trinity.
@@ -458,7 +458,7 @@ Yes. So Artemis has a full meter of crushed lunar regolith. It serves like kind 
 Which means you don't have the choice that it's got lava tubes.
 
 [00:14:38] Andy:  
-Yeah, you don't have lava tubes, but yes, the moon does have skylights, as they call them. That's how we identify lava tubes. Is you see what appears to be a crater, but underneath you see the shadow of the crater is shifted, which means that it's a crater that leads into a larger area, and then the sunlight's going down and hitting the bottom. And it's really cool.
+Yeah, you don't have lava tubes, but yes, the moon does have skylights, as they call them. That's how we identify lava tubes is you see what appears to be a crater, but underneath you see the shadow of the crater is shifted, which means that it's a crater that leads into a larger area, and then the sunlight's going down and hitting the bottom. And it's really cool.
 
 [00:14:59] Adam:  
 I want to tell you after having spent many dozens of hours in Andy's company that hanging out with him is precisely like this.

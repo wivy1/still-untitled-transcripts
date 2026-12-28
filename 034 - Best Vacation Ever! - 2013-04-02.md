@@ -251,7 +251,7 @@ And I, on the Upper Hudson, about 35 miles north of New York City, 30 miles nort
 so he used it as a point of reference, and then could kind of back into where the paintings were made. That's awesome.
 
 [00:06:38] Adam:  
-But when he was first making the Jasper Cropsey film, before he made the Hudson River Artist School film we took a road trip up. To the source of the Hudson, and we traveled up through New York to the Finger Lakes and to a place called Garnet Lake and Big Moose Lake, and we stayed. I can't even remember. I think it was like a two-week trip. Tons of driving, tons of staying in weird little lodges in the middle of nowhere, and I just remember it being really magical and really an amazing time.
+But when he was first making the Jasper Cropsey film, before he made the Hudson River Artist School film we took a road trip up to the source of the Hudson, and we traveled up through New York to the Finger Lakes and to a place called Garnet Lake and Big Moose Lake, and we stayed. I can't even remember. I think it was like a two-week trip. Tons of driving, tons of staying in weird little lodges in the middle of nowhere, and I just remember it being really magical and really an amazing time.
 
 [00:07:04] Will:  
 Like those, those the road trip is the great American. You know, the road trip is a great American thing, right?

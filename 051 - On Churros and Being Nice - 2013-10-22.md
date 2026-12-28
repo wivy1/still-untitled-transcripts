@@ -329,7 +329,7 @@ Except that it doesn't, because that's not what the study says at all.
 Right. That's the - This is the where it all breaks down.
 
 [00:06:46] Adam:  
-So after I tweeted the article that I'd found about PopSci, I tweeted the rebuttal that the article doesn't say that, but. After reading their analysis, I'm not convinced. Well, first of all,
+So after I tweeted the article that I'd found about PopSci, I tweeted the rebuttal that the article doesn't say that, but after reading their analysis, I'm not convinced. Well, first of all,
 
 [00:06:58] Norm:  
 Well, let's say what the study said.
@@ -695,7 +695,7 @@ Like all of the great meta moderation stuff that shows up on Facebook and Twitte
 Oh right.
 
 [00:17:45] Will:  
-So comments are just a flat threaded file. Of the most recent thing at the top,
+So comments are just a flat threaded file of the most recent thing at the top,
 
 [00:17:50] Adam:  
 Right?

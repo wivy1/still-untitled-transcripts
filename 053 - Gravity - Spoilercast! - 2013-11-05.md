@@ -173,7 +173,7 @@ So, okay, it is. It is a hard science fiction movie on a scale you don't normall
 Yep.
 
 [00:03:06] Will:  
-You know the last. Thing that I saw that was of a similar kind of tone was probably Moon,
+You know the last thing that I saw that was of a similar kind of tone was probably Moon,
 
 [00:03:14] Adam:  
 Right?
@@ -818,7 +818,7 @@ What's that?
 A giant, giant dude-in-a-robot-suit movie,
 
 [00:22:16] Adam:  
-Right? Right, right. But I also think that I mean, given how little ability to stretch out the actors had, it is a testament to the fact that both Clooney and Bullock are the highest caliber actors. That it doesn't feel like they're pushed into a tight boundary.
+Right? Right, right. But I also think that I mean, given how little ability to stretch out the actors had, it is a testament to the fact that both Clooney and Bullock are the highest caliber actors that it doesn't feel like they're pushed into a tight boundary.
 
 [00:22:34] Will:  
 I never would have known that they weren't making eye contact when they were making eye contact in that movie.

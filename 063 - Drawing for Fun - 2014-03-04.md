@@ -284,7 +284,7 @@ Lone Star, that's it.
 Lone Star,
 
 [00:05:26] Will:  
-Yeah. He's he's. I think this means I can't since he's won an Oscar. I can't refer to him as Matthew McConaughey anymore.
+Yeah. He's he's. I think this means I can't since he's won an Oscar, I can't refer to him as Matthew McConaughey anymore.
 
 [00:05:33] Norm:  
 I'm not sure.

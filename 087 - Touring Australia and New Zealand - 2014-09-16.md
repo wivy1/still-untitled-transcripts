@@ -1241,7 +1241,7 @@ No, I think so. Oh wait, I want to mention. I read a crap ton of books while I w
 Can we do a podcast about it?
 
 [00:39:18] Adam:  
-We can totally do a podcast about it. But I just want to tell everyone right now after this podcast. Go read The Martian,
+We can totally do a podcast about it. But I just want to tell everyone right now after this podcast: go read The Martian,
 
 [00:39:23] Will:  
 Dude, I told you to do that six months ago. It's really good.

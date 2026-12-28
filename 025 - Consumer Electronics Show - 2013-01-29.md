@@ -950,7 +950,7 @@ It's totally amazing.
 So, and they're taking advantage of a lot of the research that's happened in that stuff to build these in a more intelligent way, so you don't have like nausea effects and headaches and things like that.
 
 [00:18:20] Norm:  
-And they're sampling so much data from your head movement, even though you're only getting 60 hertz of information in your eyes. That they're using predictive informations, so they can think ahead and show you images to where it thinks your head is moving.
+And they're sampling so much data from your head movement, even though you're only getting 60 hertz of information in your eyes that they're using predictive informations, so they can think ahead and show you images to where it thinks your head is moving.
 
 [00:18:33] Will:  
 So, um.

@@ -722,7 +722,7 @@ Well, and this movie has got like at least 10 of those moments.
 So I like that, but I would also say it's a little bit of a crutch, right? I mean, it's fine. I mean, I enjoy it, but it is a it's a thing that the directors and the writers know they have in their arsenal to say we're going to be instant easy win, easy laugh, easy satisfaction.
 
 [00:22:28] Adam:  
-This isn't too much of a spoiler because you know that they all end up meeting each other at some point, but there's a point in which one of the characters says to another, " Wait, you know Thor?" And for me, the point of that is, oh, maybe shit is not as bad as I thought it was if I'm traveling in a group where these connections have already been made. Like I felt a little more cradled by positivity at that moment. You know what I mean?
+This isn't too much of a spoiler because you know that they all end up meeting each other at some point, but there's a point in which one of the characters says to another, " Wait, you know Thor?" And for me, the point of that is, oh, maybe shit is not as bad as I thought it was if I'm traveling in a group where these connections have already been made, like I felt a little more cradled by positivity at that moment. You know what I mean?
 
 [00:22:54] Norm:  
 In the same way, I mean, it's a big universe,

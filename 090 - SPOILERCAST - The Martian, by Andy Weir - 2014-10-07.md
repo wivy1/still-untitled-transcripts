@@ -152,7 +152,7 @@ Let's start from the beginning.
 Yeah, it reminds me a lot of if you ever read The Hunt for Red October, which was Tom Clancy's first book, and it was something he had spent like 12 years or something researching and figuring out how submarines work. And he wrote these incredibly detailed, long narrative sequences about interesting failures inside machines, complex machinery. Like that's the thing that stands out to me about about it's a spy book, but that's interesting to me. Andy Weir does a lot of the same kind of stuff with The Martian, but it's told mostly from the first person.
 
 [00:03:45] Adam:  
-It's mostly from the first person, and the thing that's remarkable about it is on the broadest overview. And I haven't been able to really talk to anyone about it because I keep. Just telling people to read it, and then I make sure I tell them nothing because the less you know, the better.
+It's mostly from the first person, and the thing that's remarkable about it is on the broadest overview. And I haven't been able to really talk to anyone about it because I keep just telling people to read it, and then I make sure I tell them nothing because the less you know, the better.
 
 [00:03:58] Will:  
 So, if you haven't read the book,
@@ -1694,7 +1694,7 @@ Yes.
 A very strong female character.
 
 [00:42:41] Norm:  
-I kept imagining, and this is me being unimaginative. The captain from Starship Troopers.
+I kept imagining, and this is me being unimaginative, the captain from Starship Troopers.
 
 [00:42:46] Will:  
 Oh, see, I was thinking about like Christine

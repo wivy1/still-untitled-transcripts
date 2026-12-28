@@ -350,7 +350,7 @@ And as someone we were watching this for the first time in years, and each chara
 Yeah.
 
 [00:08:56] Adam:  
-And it also gave you a bit of the scope of how far the show had traveled. It's easy to forget in the second to last season how far it took us to get to there. How alien the others seemed in the first two seasons, that kind of stuff. So I found the ending just as satisfying as I did the first time, and I really enjoyed it.
+And it also gave you a bit of the scope of how far the show had traveled. It's easy to forget in the second to last season how far it took us to get to there, how alien the others seemed in the first two seasons, that kind of stuff. So I found the ending just as satisfying as I did the first time, and I really enjoyed it.
 
 [00:09:17] Norm:  
 There's a wonderful DVD extra after the finale where they kind of poke fun at the unanswered questions.

@@ -155,7 +155,7 @@ Yeah. Photoshop can do it, yeah.
 But also like frames for the lenses and stuff too, right?
 
 [00:03:48] Adam:  
-And this is something that I actually find really lacking in the NEX cameras. Is their panorama mode, which, while you move the camera, it's a great idea. Except I was appalled when I opened it up; how low resolution.
+And this is something that I actually find really lacking in the NEX cameras is their panorama mode, which, while you move the camera, it's a great idea. Except I was appalled when I opened it up; how low resolution.
 
 [00:04:04] Norm:  
 It's because of the processor and the memory buffer inside.

@@ -1064,7 +1064,7 @@ She’s Adam Driver’s daughter.
 No, well, she maybe her parents aren't really nobodies. Maybe the negging was.
 
 [00:34:58] Adam:  
-I think her parents are nobodies, and I don't think it matters. I think that’s the whole. point.
+I think her parents are nobodies, and I don't think it matters. I think that’s the whole point.
 
 [00:35:02] Will:  
 Her parents are nobodies.

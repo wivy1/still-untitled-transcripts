@@ -845,7 +845,7 @@ Yeah, it's a carpenter thing, and it's if you are doing home repair stuff. But i
 Yeah.
 
 [00:25:32] Adam:  
-There is nothing worse than working on a project in one part of your house and then another part of your house, and then wondering where the hell the screwdriver is because it's the only thing you need. Three weeks later, when you've totally forgotten where you put everything.
+There is nothing worse than working on a project in one part of your house and then another part of your house, and then wondering where the hell the screwdriver is because it's the only thing you need three weeks later, when you've totally forgotten where you put everything.
 
 [00:25:43] Will:  
 It's like the thing where you take the DVD out and you put the DVD in the box for the thing you are watching now.

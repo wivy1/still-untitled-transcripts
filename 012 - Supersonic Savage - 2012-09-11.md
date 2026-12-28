@@ -44,7 +44,7 @@ Well, so I often stage things on this table. It's usually like just cluttered wi
 And then you have filled in here memorabilia from over the years.
 
 [00:00:54] Adam:  
-I do. I save a lot of the key MythBusters memorabilia in my IKEA bookcase over here. Occasionally, I do sketches of stuff when I'm trying to work them out. And that's my five-month calendar. Which, when things get really, really brutal, I start trying to see things three or four or five months at a time.
+I do. I save a lot of the key MythBusters memorabilia in my IKEA bookcase over here. Occasionally, I do sketches of stuff when I'm trying to work them out. And that's my five-month calendar, which, when things get really, really brutal, I start trying to see things three or four or five months at a time.
 
 [00:01:13] Norm:  
 Wow. Definitely helps.

@@ -743,7 +743,7 @@ I think that the I don't know. I mean, I you know I just kept on following the t
 Yeah,
 
 [00:28:39] Adam:  
-Science and art are both relatively inexpensive hobbies. There's a girl in Berkeley 10 or 15 years ago who, as her science fair project. Decided to find out how accurate the mechanical timers in Berkeley's parking meters were. Now Berkeley had rejected actually testing this themselves, saying the study would cost them umpteen hundreds of thousands of dollars. And she actually did it herself in a few weeks and showed that the mechanical timers in Berkeley's parking meters were all set slightly too fast. So
+Science and art are both relatively inexpensive hobbies. There's a girl in Berkeley 10 or 15 years ago who, as her science fair project, decided to find out how accurate the mechanical timers in Berkeley's parking meters were. Now Berkeley had rejected actually testing this themselves, saying the study would cost them umpteen hundreds of thousands of dollars. And she actually did it herself in a few weeks and showed that the mechanical timers in Berkeley's parking meters were all set slightly too fast. So
 
 [00:29:10] Will:  
 Oh, you're so you so they were. So

@@ -1208,7 +1208,7 @@ Yeah, it's really, really. cool.
 This is one of the things that you talked about when we first went to Comic Con with you in 2012.
 
 [00:29:53] Adam:  
-How much I love the fact that people run around being mobile repair stations, and cons have repair stations. I wanted to do the same. thing.
+How much I love the fact that people run around being mobile repair stations, and cons have repair stations. I wanted to do the same thing.
 
 [00:29:59] Will:  
 That's awesome! I'm so excited that it's finally happening. So

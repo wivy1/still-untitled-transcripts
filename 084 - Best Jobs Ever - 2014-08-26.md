@@ -896,7 +896,7 @@ Yeah,
 Applied to other jobs, and they all feed each other.
 
 [00:27:55] Adam:  
-Absolutely for a while in the early '90s, actually for a long time, for two and a half years, I worked as a backstage tech for Beach Blanket Babylon in North Beach. Now I was an understudy tech, which is an exhausting job because. Every position in Beach Blanket Babylon, which is this San Francisco institution that's been going for like 35 years or more, 40 years maybe,
+Absolutely for a while in the early '90s, actually for a long time, for two and a half years, I worked as a backstage tech for Beach Blanket Babylon in North Beach. Now I was an understudy tech, which is an exhausting job because every position in Beach Blanket Babylon, which is this San Francisco institution that's been going for like 35 years or more, 40 years maybe,
 
 [00:28:16] Norm:  
 Had such a big anniversary?
@@ -974,7 +974,7 @@ This is the bad thing. I think that's as good a place to wrap it up as any.
 That is, I look forward to reading the comments section this time about great jobs.
 
 [00:30:57] Will:  
-And just to be clear, we recorded this well before the bad jobs episode was posted, so. We haven't taken any of your feedback from the last episode at all.
+And just to be clear, we recorded this well before the bad jobs episode was posted, so we haven't taken any of your feedback from the last episode at all.
 
 [00:31:05] Adam:  
 It's absolutely true.

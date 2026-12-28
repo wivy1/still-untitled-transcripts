@@ -1538,7 +1538,7 @@ huh?
 Yeah, totally amazing.
 
 [00:35:59] Will:  
-So I didn't. I haven't read the Jack Reacher book yet because I've been tearing through novels. Over the last couple of weeks,
+So I didn't. I haven't read the Jack Reacher book yet because I've been tearing through novels over the last couple of weeks,
 
 [00:35:59] Adam:  
 What which novels?

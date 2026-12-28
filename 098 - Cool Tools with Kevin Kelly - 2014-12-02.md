@@ -1586,7 +1586,7 @@ Has dimmable. The thing. The reason I bought that one, it was a little bit more 
 Okay.
 
 [00:51:52] Will:  
-So like normally on the lower end models, the it's a four battery four AAA light, I think. And the red light was bright enough that I could see in the dark when I was walking. Not just when I was like sitting at camp looking at my hands.
+So like normally on the lower end models, the it's a four battery four AAA light, I think. And the red light was bright enough that I could see in the dark when I was walking, not just when I was like sitting at camp looking at my hands.
 
 [00:52:06] Kevin:  
 Okay, great. So, so you can use for camping as well?

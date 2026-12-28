@@ -899,7 +899,7 @@ You can help a lot more people. Our goal is to help people have that experience 
 Can't even imagine.
 
 [00:28:00] Bill:  
-But you know what's better? When someone walks up to you in an astonishing costume and they say. This is my first costume, and I learned it from your videos.
+But you know what's better? When someone walks up to you in an astonishing costume and they say: This is my first costume, and I learned it from your videos.
 
 [00:28:07] Adam:  
 Yep.
@@ -1181,7 +1181,7 @@ Isn't it awesome?
 Yeah,
 
 [00:37:08] Norm:  
-I'm gonna watch it for my third. time.
+I'm gonna watch it for my third time.
 
 [00:37:09] Adam:  
 Henry Cavill is hilarious.

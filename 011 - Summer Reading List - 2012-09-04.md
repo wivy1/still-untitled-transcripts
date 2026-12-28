@@ -224,7 +224,7 @@ Yes.
 To end up with those books the way they were, I'm really excited about the Chabon book coming out. I think it's this fall.
 
 [00:09:53] Adam:  
-You know what I've been thinking about doing recently? I've been thinking about going back to my bookshelf and pulling out all the last six Gibson books and reading them. Back to back, because I read them all as they come out.
+You know what I've been thinking about doing recently? I've been thinking about going back to my bookshelf and pulling out all the last six Gibson books and reading them back to back, because I read them all as they come out.
 
 [00:10:03] Will:  
 Yeah.

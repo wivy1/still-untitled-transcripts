@@ -404,7 +404,7 @@ As she bounces between the rooms.
 Oh, interesting.
 
 [00:09:29] Will:  
-And I was thoroughly charmed by it. Oh, I couldn't sleep the other night. Like it's not a great movie, but it's a movie that I will definitely go back and watch again. Just because the set design in the world is exceptional.
+And I was thoroughly charmed by it. Oh, I couldn't sleep the other night. Like it's not a great movie, but it's a movie that I will definitely go back and watch again just because the set design in the world is exceptional.
 
 [00:09:40] Norm:  
 You know what you said about everything you said about that movie, including. That it's ensemble cast, bouncing between rooms, set design could apply also to Bad Times at El Royale.
@@ -464,7 +464,7 @@ And it felt like a mix. It felt like I was watching an updated Two Days in the V
 Yeah. I love that movie. So at some point, we have to rank. Like, this is actually a good accidental film festival. Is all of the bad Pulp Fiction knockoffs? Yeah, it's like Two Days in the Valley. Go and anyway, yeah, it's great.
 
 [00:10:46] Norm:  
-It feels a little bit like that. Kind of Tarantino knockoff in that if you're going to have a story,
+It feels a little bit like that kind of Tarantino knockoff in that if you're going to have a story,
 
 [00:10:46] Unknown speaker (Adam or Will):  
 Albino Alligator?

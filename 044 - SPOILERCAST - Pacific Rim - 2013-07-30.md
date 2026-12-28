@@ -533,7 +533,7 @@ And so there is, I presume, in the art book, dozens more creations and. And even
 So, did ILM do both the robot robots and the creatures, or just the creatures?
 
 [00:14:04] Adam:  
-That is not a question. I know the answer to.
+That is not a question I know the answer to.
 
 [00:14:05] Will:  
 Okay, because I know that

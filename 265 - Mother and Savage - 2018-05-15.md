@@ -236,7 +236,7 @@ It was quite beautiful. It was always surprising to me because Adam, from his fi
 The cardboard man that sat on the front steps.
 
 [00:09:59] Karen Savage:  
-Cardboard man sat on our front. Porch for years and years and years and used to scare absolutely everybody. George looked extremely real.
+Cardboard man sat on our front porch for years and years and years and used to scare absolutely everybody. George looked extremely real.
 
 [00:10:06] Adam:  
 I wrote an article for Wired a few years ago about George, but I don't know if you remember. There's this moment building George. I think I was about 15. No, I was younger than that.

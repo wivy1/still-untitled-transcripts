@@ -1016,7 +1016,7 @@ Oh, okay.
 Did the Americans win?
 
 [00:30:28] Norm:  
-Stick the landing. Don't. I want to see. All I want to know is, does it stick the landing?
+Does it stick the landing? Don't. I want to see. All I want to know is, does it stick the landing?
 
 [00:30:32] Adam:  
 It's an interesting thing. I can't say that it doesn't stick the landing, but I think they left money on the table.

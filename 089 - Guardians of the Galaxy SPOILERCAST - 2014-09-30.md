@@ -521,7 +521,7 @@ Never would have known it was Bradley Cooper if I didn't know it was Bradley Coo
 And it was I just I loved and the connection between him and Groot. The all of everything about his characterization was subtle and lovely, and also bold and you know hit you over the head, but really, in I was very involved.
 
 [00:14:01] Will:  
-And he was animated so well. That within two seconds of his first appearance on screen, probably I had forgotten that he was animated.
+And he was animated so well that within two seconds of his first appearance on screen, probably I had forgotten that he was animated.
 
 [00:14:01] Adam:  
 Yeah.
@@ -1406,7 +1406,7 @@ Oh, that's good.
 It's Vin Diesel's voice.
 
 [00:34:13] Adam:  
-Oh, meister Groot, that's good. I remember seeing this thing where Eddie Izzard complained that he spent all this. He was going to do a bunch of shows in France, and so he worked very hard on his Sean Connery impression, speaking French. Only to realize that French people have never heard Sean Connery speak. So, speaking French as Sean Connery just no fun at all.
+Oh, meister Groot, that's good. I remember seeing this thing where Eddie Izzard complained that he spent all this. He was going to do a bunch of shows in France, and so he worked very hard on his Sean Connery impression, speaking French, only to realize that French people have never heard Sean Connery speak. So, speaking French as Sean Connery just no fun at all.
 
 [00:34:33] Will:  
 Well, it's hard. Like that's a tough character. He has one line, right? And this was like you. They delivered the line both with comedic. It was used for comedic and dramatic, and and a

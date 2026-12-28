@@ -734,7 +734,7 @@ A JIF.
 Oh, it's so creepy. For people who are not watching the video, Adam was holding his star child replica that he's working on, which has a mechanized eye, an eye mech that moves left and right.
 
 [00:18:08] Adam:  
-And this sculpt is by my friend Steve Neill, who did, as we said last week, the beautiful Moonwatcher mask with the Stuart Freeborn correct mechanics in it. This is such a beautiful object, and I have so coveted one of these since I saw the full size one at the Kubrick exhibit. And I had so much reference material, really helped Steve be able to see this from every angle. Because in one of the places I saw the Kubrick exhibit, I had access to the full round of the figure, and so I took photos at like every 20 degrees all the way around.
+And this sculpt is by my friend Steve Neill, who did, as we said last week, the beautiful Moonwatcher mask with the Stuart Freeborn correct mechanics in it. This is such a beautiful object, and I have so coveted one of these since I saw the full size one at the Kubrick exhibit. And I had so much reference material, really helped Steve be able to see this from every angle because in one of the places I saw the Kubrick exhibit, I had access to the full round of the figure, and so I took photos at like every 20 degrees all the way around.
 
 [00:18:08] Unknown speaker:  
 Oh, man.
@@ -890,7 +890,7 @@ Yeah. My favorite. Have I told the story about the wireframe? I have on the.
 I don’t think so.
 
 [00:22:23] Adam:  
-Oh no! So when the antenna breaks. And they put the antenna on the table. You actually see behind it. There's a computer screen, and you can see a wireframe of the antenna spinning.
+Oh no! So when the antenna breaks and they put the antenna on the table, you actually see behind it. There's a computer screen, and you can see a wireframe of the antenna spinning.
 
 [00:22:34] Norm:  
 Oh,

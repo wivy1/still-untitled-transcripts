@@ -110,7 +110,7 @@ Right, and I'm kind of not intentionally
 Some in our audience. I'm asking for a friend who might not know the premise of the show. I know the premise.
 
 [00:01:45] Will:  
-Okay, so since Norm, you know the premise. We'll let you explain it.
+Okay, so since Norm, you know the premise, we'll let you explain it.
 
 [00:01:49] Adam:  
 I think the official title is Buck Rogers in the 25th Century.

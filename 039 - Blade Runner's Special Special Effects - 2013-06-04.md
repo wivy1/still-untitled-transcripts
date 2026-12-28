@@ -431,7 +431,7 @@ Rear projector. That's a rear projection, and that's - that also has a generatio
 Right.
 
 [00:13:04] Adam:  
-Stanley Kubrick actually solved that with front projection on 2001, but that's a whole other story about how brilliant that process is, and really we should spend some time talking about it because it's amazing. Suffice to say. All of the shots of the ape men in 2001 were shot on a soundstage.
+Stanley Kubrick actually solved that with front projection on 2001, but that's a whole other story about how brilliant that process is, and really we should spend some time talking about it because it's amazing. Suffice to say all of the shots of the ape men in 2001 were shot on a soundstage.
 
 [00:13:23] Will:  
 Is it - but didn't he just build the frames of the rocks up around the ape men so you couldn't see the walls of the soundstage?
