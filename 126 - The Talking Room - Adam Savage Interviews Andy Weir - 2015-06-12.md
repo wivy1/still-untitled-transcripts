@@ -416,7 +416,7 @@ Right.
 So I figured it out basically how to get that trajectory, and then I can kind of rotate both Earth and Mars around in their orbits such that their angle difference is the same, and then I can adjust it a little bit as needed to deal with the eccentricity problems. And so I found out, okay, like when are Earth and Mars this angle distance apart? And I had this list of candidates, and so I I'm like, okay, well that one would not put them there on Thanksgiving. That one does put them there on Thanksgiving, but it's not for 200 years. Okay, this one, and so on, and I finally found one.
 
 [00:16:02] Adam:  
-Okay, so you first wrote this book, and you just put it up on your website.
+Okay, so you first wrote this book, and you just put it up on your website?
 
 [00:16:06] Andy Weir:  
 Yep,

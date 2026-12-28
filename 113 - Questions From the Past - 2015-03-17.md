@@ -551,10 +551,10 @@ So this is a. I thought this is a fabulous question. This is from Dave Tavrez. H
 Fascinating. My first thought would be plaster.
 
 [00:21:57] Will:  
-Just, just put just pour wet plaster,
+Just pour wet plaster,
 
 [00:21:59] Adam:  
-Pour wet plaster into the bottom. That would be my first thought. Now, if you want to drill small holes in the bottom, you're going to have to kind of inject it. Which for a can, that's going to be kind of a thing. They don't make 500 milliliter syringes for plaster. You could certainly build such a thing. You could also make a container with a tube coming down. And if you do the shake and bake mixture on plaster,
+Pour wet plaster into the bottom. That would be my first thought. Now, if you want to drill small holes in the bottom, you're going to have to kind of inject it, which for a can, that's going to be kind of a thing. They don't make 500 milliliter syringes for plaster. You could certainly build such a thing. You could also make a container with a tube coming down. And if you do the shake and bake mixture on plaster,
 
 [00:22:30] Will:  
 What's the shake and bake mixture on plaster?
