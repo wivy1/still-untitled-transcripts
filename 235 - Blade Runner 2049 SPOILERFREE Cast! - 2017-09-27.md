@@ -623,7 +623,7 @@ Yeah,
 They. I really don't know
 
 [00:31:21] Mark:  
-Because you know when they announced that they were going to do it in Budapest, which I think like actually happened. They had planned to do it somewhere else, and then they switched gears or whatever it was. A lot of people thought it would had to do with the fact that you have all these like you know old parts of town that have these old buildings that have a lot of weathering and whatnot to them, and it would might make it easier for them to make a lived in look.
+Because you know when they announced that they were going to do it in Budapest, which I think like actually happened. They had planned to do it somewhere else, and then they switched gears or whatever it was. A lot of people thought it had to do with the fact that you have all these like you know old parts of town that have these old buildings that have a lot of weathering and whatnot to them, and it would might make it easier for them to make a lived in look.
 
 [00:31:42] Adam:  
 It could be, but I really don't know. Budapest, by the way, absolutely beautiful city. One of the loveliest cities I have ever been to.

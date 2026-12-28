@@ -503,7 +503,7 @@ What?
 [unclear: What did signage you? / What did signage change? You signage assume].
 
 [00:18:15] Adam:  
-I'm not sure exactly how you. So, look when you make when you develop a TV show, one of the things that everyone hopes for is that your show gets syndicated. That's mostly in network television because you can make residuals. Another thing is to franchise your show. So Ricky Gervais came up with The Office in England. It ran in the United States, but it also runs in like I don't know eight or nine other countries. And Ricky gets paid an executive producer fee for every single episode in every single one of those countries. This is like how people like Dick Wolf have unbelievable gobs of money.
+I'm not sure exactly how you would. So, look when you make when you develop a TV show, one of the things that everyone hopes for is that your show gets syndicated. That's mostly in network television because you can make residuals. Another thing is to franchise your show. So Ricky Gervais came up with The Office in England. It ran in the United States, but it also runs in like I don't know eight or nine other countries. And Ricky gets paid an executive producer fee for every single episode in every single one of those countries. This is like how people like Dick Wolf have unbelievable gobs of money.
 
 [00:18:46] Norm:  
 Right.

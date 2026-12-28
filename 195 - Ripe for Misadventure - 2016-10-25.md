@@ -1124,7 +1124,7 @@ Yeah, yeah, yeah.
 12 months a year.
 
 [00:27:41] Will:  
-There's a lot of like local stage people that fund their entire year off of their Halloween. haunt.
+There's a lot of like local stage people that fund their entire year off of their Halloween haunt.
 
 [00:27:45] Norm:  
 I was talking to Frank and Len on their podcast about it, and I think Len did one that was in the building they filmed Shawshank Redemption in.

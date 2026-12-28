@@ -758,7 +758,7 @@ Had great conversations with them. They brought their teammates. Wonderful becau
 Right.
 
 [00:29:36] Norm:  
-From different departments. And so Luke, who was the builder and the actor inside I Am Mother, he was there. Got to catch up with him. Some of our friends from the model shop, Leonard, was also first time in the states. So it's always great to see like their first time. And of course, they get to be surrounded by people who love their work.
+From different departments. And so Luke, who was the builder and the actor inside I Am Mother, he was there. Got to catch up with him. Some of our friends from the model shop, Leonard, was also his first time in the states. So it's always great to see like their first time. And of course, they get to be surrounded by people who love their work.
 
 [00:29:36] Unknown speaker:  
 Yeah, cool.

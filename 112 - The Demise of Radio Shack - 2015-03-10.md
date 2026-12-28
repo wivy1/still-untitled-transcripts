@@ -362,7 +362,7 @@ Yeah,
 It's a place where people go to learn.
 
 [00:18:20] Adam:  
-It's that's the trick. Is that it is a brand that is still pretty strong. I would have loved to have helped them out in some way. You know, it strikes me as the Adam Savage brand, the Adam and Jamie brand, the Tested brand are all brands that would dovetail nicely with Radio Shack's you know their perception, their curating, whatever that is, the public's idea.
+That's the trick, is that it is a brand that is still pretty strong. I would have loved to have helped them out in some way. You know, it strikes me as the Adam Savage brand, the Adam and Jamie brand, the Tested brand are all brands that would dovetail nicely with Radio Shack's you know their perception, their curating, whatever that is, the public's idea.
 
 [00:18:45] Will:  
 Their original thing.

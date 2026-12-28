@@ -845,7 +845,7 @@ With me,
 But yeah. So yeah. When they cut from the shot of Lily Tomlin and then you see Toby and CJ walking down the hall, you are like, oh, okay, this is a pretty amazing show. But I watched Atlanta, which is Donald Glover's, I guess, newish thing on FX. I don't know how new it is.
 
 [00:21:35] Adam:  
-Very new. Okay, it's only like a month old. The episodes are still airing every week.
+It's very new. Okay, it's only like a month old. The episodes are still airing every week.
 
 [00:21:38] Will:  
 Okay, so I am still.

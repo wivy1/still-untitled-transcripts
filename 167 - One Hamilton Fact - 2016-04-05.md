@@ -482,10 +482,10 @@ Right?
 Just because it was moving like I expected a person to move,
 
 [00:11:34] Adam:  
-And that incontrovertible human. movement.
+And that incontrovertible human movement.
 
 [00:11:37] Norm:  
-It's I see eyes on cars all the time. Yeah. Faces on cars. Yeah.
+I see eyes on cars all the time. Yeah. Faces on cars. Yeah.
 
 [00:11:42] Will:  
 Yeah. It's the opposite of the uncanny valley, right?
