@@ -125,7 +125,7 @@ Are you staying downtown in one of the big DragonCon hotels
 I plausibly am
 
 [00:02:28] Norm:  
-Oh that's the weirdest thing to be in a hotel that hotel when DragonCon's not happening I don't know maybe it's weirder than San Diego
+Oh, that's the weirdest thing to be in a hotel, that hotel, when DragonCon's not happening. I don't know, maybe it's weirder than San Diego.
 
 [00:02:36] Adam:  
 Because that's yeah

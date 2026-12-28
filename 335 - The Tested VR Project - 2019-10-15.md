@@ -296,7 +296,7 @@ Because they get to experience their old space, which then they may have photos 
 And the tiniest way, it's that for me too, because depending on the detritus that's sitting on the shelves behind me, I can tell almost to the week of when what project I was working on.
 
 [00:22:31] Eric Cheng:  
-Actually, I don't. I remember I came in here with a high resolution 360 pano rig, and it was just sort of a random test one day. And you said, " Yeah, come over and shoot it." And I shot all these pictures, which are like hundreds of. Megapixels, maybe even a gigapixel. And I remember one day you used it to zoom in on text on one of those drawers to tell somebody where to find something.
+Actually, I don't. I remember I came in here with a high resolution 360 pano rig, and it was just sort of a random test one day. And you said, " Yeah, come over and shoot it." And I shot all these pictures, which are like hundreds of megapixels, maybe even a gigapixel. And I remember one day you used it to zoom in on text on one of those drawers to tell somebody where to find something.
 
 [00:22:52] Adam:  
 Did you really?
