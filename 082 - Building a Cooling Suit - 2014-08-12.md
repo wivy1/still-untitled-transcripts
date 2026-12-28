@@ -683,7 +683,7 @@ It was crazy.
 Oh my god, it was -
 
 [00:26:01] Adam:  
-Amazing! The amount of reference material there for cosplayers with all the bat suits and all the beautiful custom done art bat suits and the Joker masks was that was insane. I took a couple hundred photos of all that stuff.
+Amazing! The amount of reference material there for cosplayers with all the bat suits and all the beautiful custom done art bat suits and the Joker masks - that was insane. I took a couple hundred photos of all that stuff.
 
 [00:26:15] Will:  
 Well, Marvel had good. I mean, they had stuff from Guardians of the Galaxy, but they had other good stuff as well. I mean, it was a good oh walk around and look at stuff on the floor here.

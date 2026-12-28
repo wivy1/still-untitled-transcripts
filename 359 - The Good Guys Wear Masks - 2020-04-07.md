@@ -116,7 +116,7 @@ PTEG, yeah.
 PTEG.
 
 [00:07:19] Adam:  
-No, PTG is the is my favorite vacuum formed plastic.
+No, PTG is my favorite vacuum formed plastic.
 
 [00:07:23] Will:  
 That's the soda bottle stuff, right?

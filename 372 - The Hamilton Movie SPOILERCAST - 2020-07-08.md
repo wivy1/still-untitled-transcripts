@@ -35,7 +35,7 @@ Our bona fides. Yes,
 Yeah, I saw Hamilton on Broadway with the original cast in April of 2016.
 
 [00:00:48] Norm:  
-And for people who have been listening to this podcast, old time listeners, long time listeners, it was something I remember the first time. I heard about it from you. I think,
+And for people who had been listening to this podcast, old time listeners, long time listeners, it was something I remember the first time I heard about it from you. I think,
 
 [00:01:00] Adam:  
 Well, and...

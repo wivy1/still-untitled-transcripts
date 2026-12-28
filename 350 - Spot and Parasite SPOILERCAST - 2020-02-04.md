@@ -1454,7 +1454,7 @@ And what emerges are his eyes.
 And the thing about this shot is that you've met this guy. You know he looks weird, and he's got an intense face, and his eyes are really upsetting. And still, that does not. Even though you've spent time with this character, this flashback, you're not prepared for how terrifying his eyes are.
 
 [00:39:17] Norm:  
-You know what it's like.
+You know what it's like?
 
 [00:39:18] Adam:  
 They come above the stairwell.
@@ -1463,10 +1463,10 @@ They come above the stairwell.
 It's one of the scariest moments. It's a David Lynch film. It's
 
 [00:39:22] Adam:  
-The man behind the cafe in
+The man behind the
 
 [00:39:23] Norm:  
-Man behind the
+Man behind the cafe in
 
 [00:39:24] Adam:  
 Mulholland Drive.

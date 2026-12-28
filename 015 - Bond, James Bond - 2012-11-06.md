@@ -110,7 +110,7 @@ But, and I think that Connery is and was better than everybody else until -
 Daniel Craig.
 
 [00:01:47] Adam:  
-Until Daniel Craig. Well, I think Daniel Craig is the best Bond there - that has been.
+Until Daniel Craig. I think Daniel Craig is the best Bond there - that has been.
 
 [00:01:50] Norm:  
 Well, Connery, everything Connery did until he stopped doing Bond and then came back was better.

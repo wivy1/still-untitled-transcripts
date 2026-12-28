@@ -107,7 +107,7 @@ Whoever it is that cuts those heads off.
 Yeah, exactly. So, yeah, a little update, epilogue, sort of bringing stuff up to date for Stiff. So, I had things to do to keep myself busy because I don't have hobbies. I don't have a like. I'm not like you. I don't have a cave and a like Ed's got a studio in the backyard, the basement, the he's got a workshop. He's just my husband Ed can occupy himself easily. He likes to cook, whereas I'm just I'm a one burner gal. I don't have four burners ever going. So it's good that I had something to do.
 
 [00:05:40] Adam:  
-I do so the - given the oscillation of projects, lots of research and travel, then the hunkering down to write. Does this mean that there's a new book coming out?
+I do. So, given the oscillation of projects, lots of research and travel, then the hunkering down to write, does this mean that there's a new book coming out?
 
 [00:05:49] Mary Roach:  
 It does.

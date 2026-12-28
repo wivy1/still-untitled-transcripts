@@ -716,7 +716,7 @@ This is yeah. I am just going to pause to derail this for a minute. This is call
 Yeah.
 
 [00:15:20] Adam:  
-All these operations. However, you can factor out like two -
+All these operations. However, you can factor out like to -
 
 [00:15:25] Will:  
 It's -

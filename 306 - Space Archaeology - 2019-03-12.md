@@ -4,7 +4,7 @@
 **Duration:** 40m 1s  
 Episode URL: https://www.youtube.com/watch?v=Eg9s6wRrzzI
 
-[00:00:25] Will:  
+[00:00:27] Will:  
 Welcome to Still Untitled the Adam Savage Project. I’m Will.
 
 [00:00:29] Adam:  
