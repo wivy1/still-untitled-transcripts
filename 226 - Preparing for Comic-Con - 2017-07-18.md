@@ -143,7 +143,7 @@ It was a lot of fun.
 Yeah, I hit three out of five in my first try. That's I mean, I skeet shot for the show a couple, a few years back.
 
 [00:03:10] Norm:  
-[unclear: I enjoy / I don’t enjoy] the aerial skeet. I like the ranges that have like the rabbits that roll down the hill.
+I enjoy the aerial skeet. I like the ranges that have like the rabbits that roll down the hill.
 
 [00:03:19] Will:  
 Like moving targets on the ground,
