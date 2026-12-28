@@ -362,7 +362,7 @@ Yeah. So that was just my Onewheel adventures.
 Then we, before even going to New York Comic Con, we hit two places. One was the Met,
 
 [00:08:40] Adam:  
-dude. Dude. So in 1981, when I saw Excalibur with my dad and said I became obsessed with armor, my dad was like, " Well, we should go see the armor at the Metropolitan Museum of Art." And I'm like, " Suddenly, museums are interesting to me." Are you serious, Father? They have armor there, and he's like, " Yeah, they have a room with armor," and I didn't know what I pictured, but if you walk into the armor room at the Met and you see those four mounted on horseback knights with mount with horses also wearing armor,
+dude. Dude. So in 1981, when I saw Excalibur with my dad and said I became obsessed with armor, my dad was like, " Well, we should go see the armor at the Metropolitan Museum of Art." And I'm like, " Suddenly, museums are interesting to me." Are you serious, Father? They have armor there, and he's like, " Yeah, they have a room with armor," and I didn't know what I pictured, but if you walk into the armor room at the Met and you see those four mounted on horseback knights with horses also wearing armor,
 
 [00:09:12] Will:  
 Wow!

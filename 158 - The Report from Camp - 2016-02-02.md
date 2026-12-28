@@ -203,7 +203,7 @@ Flashlight.
 Right. Like, look, I'm, I am the worst. Like, I put all the smart bulbs and all that stuff in my house last year, and when the smart bulbs stop talking to my hub in December, basically, I wasn't able to turn on lights. I wasn't able to control the lights in my kids' room because I'd taken her agency away.
 
 [00:04:51] Adam:  
-So mad. I got the hue and I got the puck, and I pretty much only use that lamp in my living room when I have a party, which is whatever. It's not every weekend, so every single time I want to turn on this goddamn lamp, someone has to go to the basement and push a. Button makes me so mad.
+So mad. I got the hue and I got the puck, and I pretty much only use that lamp in my living room when I have a party, which is whatever. It's not every weekend, so every single time I want to turn on this goddamn lamp, someone has to go to the basement and push a button. Makes me so mad.
 
 [00:05:09] Norm:  
 It's a great social experiment.

@@ -395,7 +395,7 @@ Exactly. So there's industrial design. There's art. You know, again, people migh
 And take a while to get there.
 
 [00:15:20] Adam:  
-Absolutely. So the idea that you might be wasting your money in degree - that's your own choice to make. But I think there are plenty of community colleges with fantastic wood shops, metal shops, building shops. Three 3D printers are cheap enough now, and so are laser cutters. That I'll bet a lot of schools have them.
+Absolutely. So the idea that you might be wasting your money in degree - that's your own choice to make. But I think there are plenty of community colleges with fantastic wood shops, metal shops, building shops. 3D printers are cheap enough now, and so are laser cutters, that I'll bet a lot of schools have them.
 
 [00:15:38] Will:  
 High school labs should be putting 3D printers in now.

@@ -290,7 +290,7 @@ Yeah,
 And then got a big release in the U.S. and then they made a third one Hollywood style, and it's kind of eh. I'd rather have the original.
 
 [00:08:18] Adam:  
-These movies made Mel Gibson, and they deserved to because Mel is amazing in them. He is an incredible. He is such an incredible action hero and a brand new kind of one.
+These movies made Mel Gibson, and they deserved to because Mel is amazing in them. He is such an incredible action hero and a brand new kind of one.
 
 [00:08:28] Will:  
 But the neat thing about Mad Max has always been that it's not like I guess in the first one the story is about him and his journey, but the second and third movies are very much he's just kind of the camera. He's a framing story.

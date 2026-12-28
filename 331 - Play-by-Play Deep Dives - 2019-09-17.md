@@ -263,13 +263,13 @@ Right, right.
 You kind of get a hint of what you are going to do next, but you never can really predict your opponent. And playing German games, Norm and I have played a lot of starting with Catan, like everybody does, and going through all the other stuff. You eventually get to the point with the games that you play enough that you can see that stuff, and it's fascinating when it happens because it's a real weird brain feel.
 
 [00:06:34] Adam:  
-So the thing that hooked me on this YouTube channel, the chess website, is this Bobby Fischer game called that Bobby Fischer played when he was, I think, 13. And he, I am sorry if I get this wrong because I watched a whole bunch of them, but I think in this is the specific game I was watching in which he sacrifices his queen. Without a return on his investment,
+So the thing that hooked me on this YouTube channel, the chess website, is this Bobby Fischer game called that Bobby Fischer played when he was, I think, 13. And he, I am sorry if I get this wrong because I watched a whole bunch of them, but I think in this is the specific game I was watching in which he sacrifices his queen without a return on his investment,
 
 [00:07:02] Will:  
 Because he sees the return in five.
 
 [00:07:03] Adam:  
-Because what he sees is. The opponent's queen is in such an inconvenient position that they will never have time to mobilize it before Fischer wins. But it's like so far in advance that the queen sacrifice looks to you like the worst move ever, and it's the best. It's an unbelievable move, what he's able to do by doing it. And each of these deep dives is really really thrilling. And having someone who is a high level chess player walk you through these choices and stratagems and alternate ways that it could have been done, and ways in which it's considered within the chess, is really enjoyable. And they're not too long. They're, none of these games are hugely like extensive games either. So it's a nice bulleted sort of an intellectual deep dive into something that's only 15 minutes long. So it's kind of a great like
+Because what he sees is the opponent's queen is in such an inconvenient position that they will never have time to mobilize it before Fischer wins. But it's like so far in advance that the queen sacrifice looks to you like the worst move ever, and it's the best. It's an unbelievable move, what he's able to do by doing it. And each of these deep dives is really really thrilling. And having someone who is a high level chess player walk you through these choices and stratagems and alternate ways that it could have been done, and ways in which it's considered within the chess, is really enjoyable. And they're not too long. They're, none of these games are hugely like extensive games either. So it's a nice bulleted sort of an intellectual deep dive into something that's only 15 minutes long. So it's kind of a great like
 
 [00:07:56] Norm:  
 what's the best play by play?

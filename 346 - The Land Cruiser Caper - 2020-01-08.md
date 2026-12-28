@@ -869,7 +869,7 @@ It's super stressful.
 Yeah,
 
 [00:20:30] Adam:  
-It's super stressful all the way through. It is a almost a fever dream. The movie takes place over like three days as you're watching a New York diamond merchant's life kind of falling apart. There's tons of non actors in the movie who you don't realize are non actors. Several of the main characters have never been on camera before. Eric Bogosian plays the villain. He's terrifying.
+It's super stressful all the way through. It is almost a fever dream. The movie takes place over like three days as you're watching a New York diamond merchant's life kind of falling apart. There's tons of non actors in the movie who you don't realize are non actors. Several of the main characters have never been on camera before. Eric Bogosian plays the villain. He's terrifying.
 
 [00:20:55] Norm:  
 And the premise is that he works in like New York diamond trade,
