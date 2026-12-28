@@ -575,7 +575,7 @@ And so for model making, it can be just transferring something from this to a wa
 I've done that many times. It's so helpful.
 
 [00:25:59] Adam:  
-So opaque projectors are expensive used ones start at like $150, and you know they're dumbly expensive.
+So opaque projectors are expensive. Used ones start at like $150, and you know they're dumbly expensive.
 
 [00:26:06] Kayte Sabicer:  
 They are.

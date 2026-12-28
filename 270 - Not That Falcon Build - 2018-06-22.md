@@ -760,7 +760,7 @@ And they asked me of a project that I wanted to do, and I said, you know, this i
 [00:19:43] Will:  
 Wow.
 
-[00:19:43] Adam:  
+[00:20:12] Adam:  
 If you if you're familiar with my TED talk about the Maltese Falcon, it's my problem with it was that I spent all this time building it, molding and casting, and multiple multiple iterations of molding and casting until my Maltese Falcon was perfect but too short, by like an inch and a half, a significant degree. And so I what I did was I gathered together all these hundreds of photos that I've gathered, but also taken. I got an audience with a first generation casting off a Maltese Falcon. I can't tell whose it was. That's it's a secret. But I got an audience with this.
 
 [00:20:47] Will:  

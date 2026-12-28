@@ -197,7 +197,7 @@ Right.
 So he actually shipped in a television box.
 
 [00:04:45] John Scalzi:  
-Wow. I did have somebody ask me if you were going to cosplay as me on the floor, and I was like, No, I don't think that one's going to work very well. You'd have to shave a tonsure up here for one thing.
+Wow. I did have somebody ask me if you were going to cosplay as me on the floor. And I was like, No, I don't think that one's going to work very well. You'd have to shave a tonsure up here for one thing.
 
 [00:04:59] Adam:  
 It's true.

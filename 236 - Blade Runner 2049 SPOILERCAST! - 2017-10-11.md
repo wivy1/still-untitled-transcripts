@@ -1298,7 +1298,13 @@ She's a Robin Wright.
 She's a Robin Wright. Every moment she’s on the scene.
 
 [00:37:09] Norm:  
-Let’s just say that. Incredible. I love her when she’s in, I, I, the scene when she's in K's apartment.
+Let’s just say that.
+
+[00:37:10] Adam:  
+Incredible. I love her.
+
+[00:37:11] Norm:  
+When she’s in, I, I, the scene when she's in K's apartment.
 
 [00:37:15] Will:  
 Yeah,
@@ -2176,7 +2182,7 @@ And his lieutenant says, " I can get you out of this building alive, but you've 
 [01:03:42] Will:  
 Jeez.
 
-[01:03:42] Adam:  
+[01:04:18] Adam:  
 To unpack an acting exercise in which you take key words from a scene and repeat words and phrases with your acting partner from a scene until the words become the super abstraction. And it's a very difficult and intense kind of way to workshop your way through a dialogue. And Gosling built that into the baseline test, and I think it's incredibly complex and beautiful because of that extra work.
 
 [01:04:44] Will:  

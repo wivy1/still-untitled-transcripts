@@ -970,7 +970,7 @@ Exactly. It only takes a little more work to do two of something. So I built a s
 [00:25:57] Will:  
 I know.
 
-[00:25:57] Adam:  
+[00:26:18] Adam:  
 And then I didn't get to my satisfaction. But when FBFX, we just put this video up yesterday about me getting carved out of foam, and there's my foam cutout, right?
 
 [00:26:29] Will:  

@@ -1388,7 +1388,7 @@ I mean, I love John Lithgow.
 So it's Peter Morgan.
 
 [00:37:28] Will:  
-You know, when you said John Lithgow, in my head I was thinking John Cleese, and I was like, that's incredible.
+You know, when you said John Lithgow, in my head I was thinking John Cleese. And I was like, that's incredible.
 
 [00:37:33] Norm:  
 No, John Lithgow is even more incredible. He’s, Third Rock from the Sun.

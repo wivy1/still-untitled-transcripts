@@ -1175,10 +1175,10 @@ Kristen Bell
 And Ted Danson, and the premise when they launched it was a very simple premise: a woman, Kristen Bell, dies and goes to Heaven, aka the good place, but she doesn't belong there.
 
 [00:28:12] Adam:  
-She's
+She's, it's a clerical mistake.
 
-[00:28:13] Will:  
-It's a clerical mistake. Look, my name's Will Smith. They got the wrong Will Smith. Yeah.
+[00:28:14] Will:  
+Look, my name's Will Smith. They got the wrong Will Smith. Yeah.
 
 [00:28:17] Norm:  
 There you go.

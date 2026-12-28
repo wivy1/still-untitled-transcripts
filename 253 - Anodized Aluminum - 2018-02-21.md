@@ -187,7 +187,7 @@ It's not a dimensional. Electroplating is a dimensional process where coating ge
 [00:04:27] Unknown speaker (Will, Norm or Adam):  
 Oh, okay.
 
-[00:04:27] Adam:  
+[00:04:51] Adam:  
 And because aluminum oxide is one of the hardest substances on the planet, this is why camera equipment when it's Black and aluminum still doesn't scratch like aluminum does because it's been coated with a super hard coating, and when you're doing that coating, you can introduce a dye to the process, and that dye will dictate the color of the part, which is why you see so many different colors of anodization.
 
 [00:05:15] Will:  
@@ -271,7 +271,7 @@ These don't function as actual couplers. So no, these these these parts aren't m
 [00:08:38] Unknown speaker:  
 Very cool.
 
-[00:08:38] Adam:  
+[00:09:01] Adam:  
 I know you guys are very excited about that,
 
 [00:09:03] Will:  

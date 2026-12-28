@@ -125,7 +125,7 @@ Yeah. So what these guys do is they, yeah, they find old archived films of instr
 We should do this also.
 
 [00:03:17] Will:  
-Have you ever gone down? Have you ever gone down the Prelinger hole?
+Have you ever gone down? Have you ever gone down the Prelinger hole before?
 
 [00:03:20] Adam:  
 I have gone down the Prelinger hole a couple of times.

@@ -550,7 +550,7 @@ It looks like the most exciting animation I've seen in a long time. Like the stu
 [00:20:07] Adam:  
 Oh, right.
 
-[00:20:07] Will:  
+[00:20:34] Will:  
 And how they wanted to be very realistic and very and it seems like the Spider Verse is doing the thing that they didn't want to do to incredible effect where like Miles Morales his limbs seem to be a little bit more fluid than they should be, but it makes him look like he's running at like 120 frames a second and not a soap opera way, but just in an awesome way.
 
 [00:20:54] Adam:  

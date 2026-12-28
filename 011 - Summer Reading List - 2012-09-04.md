@@ -467,7 +467,7 @@ Wow, really?
 It was a little fast. We can keep talking. Kind of, we hit a stopping point here.
 
 [00:16:11] Adam:  
-No, I. So I would just say that you know it's one of the things Jamie and I talk about when people ask like you know what do you guys do in your spare time and one of the things that unites both of us there's an interesting thing that unites us is that we have a lot of the same early reading history. We both read all of Castaneda in our early 20s, Carlos Castaneda.
+No, I. So I would just say that you know it's one of the things Jamie and I talk about when people ask like you know what do you guys do in your spare time? And one of the things that unites both of us there's an interesting thing that unites us is that we have a lot of the same early reading history. We both read all of Castaneda in our early 20s, Carlos Castaneda.
 
 [00:16:31] Will:  
 Okay.

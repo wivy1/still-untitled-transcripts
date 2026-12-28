@@ -620,7 +620,7 @@ I want to learn about your storytelling process
 Exactly,
 
 [00:21:43] Norm:  
-Right? Because you tell a story in a specific format, number of panels, beginning to end, and can you just talk a little bit about you know what goes into a comic?
+Right? Because you tell a story in a specific format, number of panels, beginning to end. And can you just talk a little bit about you know what goes into a comic?
 
 [00:21:51] Adam:  
 You’ve been doing it every week for

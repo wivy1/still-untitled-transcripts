@@ -260,7 +260,7 @@ I want to talk about what it's not.
 Which will spoil it a little bit.
 
 [00:06:46] Will:  
-I don't. I just don't know how you make Spectre in a post Austin Powers world, like that's the problem with that kind of over the top supervillain.
+I don't. I just don't know how you make Spectre in a post Austin Powers world. Like that's the problem with that kind of over the top supervillain.
 
 [00:06:54] Norm:  
 Right. So

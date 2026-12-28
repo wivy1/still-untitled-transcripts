@@ -1172,7 +1172,13 @@ Yeah, I'd watch it. Yeah, and Burgess Meredith if he was undead. How are the Bos
 They're very enjoyable. It's an LA police homicide detective. Lots of procedural stuff. Well written, clearly. Look, he's totally inspired by Chandler. He mentions him in all three books I've read thus far, and I'm getting the reference. Like it's not just referencing Chandler, but also referencing specific books and specific frameworks.
 
 [00:27:58] Norm:  
-So this is how I imagine a lot of these shows get made, right? Like people are obsessed about characters that they've Built in their heads from book series, right? Whether it's Jack Ryan, which is now a show or Bosch, or and the showrunners there with the creators are very passionate, but a lot of that can get either lost in translation on the screen, or it's just not the right medium.
+So this is how I imagine a lot of these shows get made, right? Like people are obsessed about characters that they've Built in their heads from book series.
+
+[00:28:05] Adam:  
+Right?
+
+[00:28:05] Norm:  
+Whether it's Jack Ryan, which is now a show or Bosch, or and the showrunners there with the creators are very passionate, but a lot of that can get either lost in translation on the screen, or it's just not the right medium.
 
 [00:28:19] Adam:  
 Well, and you can't ever like casting one of those characters that someone spent hundreds of hours living inside of is always going to disappoint. And as reference, I'll point out nobody thinks Tom Cruise's Jack Reacher is correct casting, even though the first Jack Reacher movie is fantastic.

@@ -251,10 +251,10 @@ All the Muppet performers are they're. They're all treasures. And again, also a 
 Muppet Guys Talking.
 
 [00:05:14] Norm:  
-Guys talking. Yeah,
+Guys talking. Yeah, that is
 
 [00:05:15] Adam:  
-that is super super fun. And having hung out with most of those Muppet guys at various different things, hanging out with them is exactly like that. They are incredibly smart, incredibly sweet. They are constantly insulting each other in the most hilariously sweet, egregious way.
+Super super fun. And having hung out with most of those Muppet guys at various different things, hanging out with them is exactly like that. They are incredibly smart, incredibly sweet. They are constantly insulting each other in the most hilariously sweet, egregious way.
 
 [00:05:36] Norm:  
 Oh boy! I will say, I know you haven't seen Knives Out yet.

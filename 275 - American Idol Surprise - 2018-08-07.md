@@ -1604,7 +1604,13 @@ Brutal. Yeah,
 She. Yeah,
 
 [00:36:26] Adam:  
-that that that freshly made me angry. Oh my god, that whole business. Joan really, and I was sad that Bruce Greenwood didn't understand Joan's need to make her own way. I thought he was a shitbird for leaving at the end. Spoiler,
+that that that freshly made me angry.
+
+[00:36:29] Will:  
+Oh my god.
+
+[00:36:30] Adam:  
+That whole business. Joan really, and I was sad that Bruce Greenwood didn't understand Joan's need to make her own way. I thought he was a shitbird for leaving at the end. Spoiler,
 
 [00:36:41] Will:  
 Yeah.
@@ -1805,7 +1811,13 @@ That's the Twilight Zone episode of the man being hanged.
 Oh, I don't know if I've ever seen that one.
 
 [00:40:02] Adam:  
-Oh, I will not spoil it for you. Okay, okay. It is called an occurrence at Owl Creek Ridge, and it is.
+Oh, I will not spoil it for you.
+
+[00:40:04] Will:  
+Okay, okay.
+
+[00:40:05] Adam:  
+It is called an occurrence at Owl Creek Ridge, and it is.
 
 [00:40:08] Will:  
 You got bumps.
@@ -1853,7 +1865,13 @@ And that would be part of the cool thing is both listening to them and shutting 
 Done that kind of list before, at the end of it, even when you think you've placed everything, you take one step back and you realize, uh oh, it's just backwards. Something's wrong.
 
 [00:41:13] Will:  
-I still stand by USB is the number one most important technology of all time. Oh boy. You know what you need to do? You need to rent out the Castro for the day. Yeah. Come in at noon. Stay until it's done.
+I still stand by USB is the number one most important technology of all time. Oh boy. You know what you need to do? You need to rent out the Castro for the day.
+
+[00:41:21] Adam:  
+Yeah.
+
+[00:41:22] Will:  
+Come in at noon. Stay until it's done.
 
 [00:41:26] Norm:  
 Stay until it's done.

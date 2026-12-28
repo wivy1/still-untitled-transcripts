@@ -620,7 +620,13 @@ Champagne style. You can't call it champagne unless it's from the area. But ther
 It takes a week to get to you?
 
 [00:26:10] Norm:  
-Then what has it done? Yeah, that's is that really authentic? Right. You're using the same ingredients, but the idea of using fresh food isn't there. So he actually contends like the best, the most authentic pizza made right now is like in Japan because it's some of the people who are taking the philosophies of pizza making and then doing that stuff using the ingredients and using it their way and with what they have and with to their taste.
+Then what has it done? Yeah, that's is that really authentic?
+
+[00:26:14] Adam:  
+Right.
+
+[00:26:14] Norm:  
+You're using the same ingredients, but the idea of using fresh food isn't there. So he actually contends like the best, the most authentic pizza made right now is like in Japan because it's some of the people who are taking the philosophies of pizza making and then doing that stuff using the ingredients and using it their way and with what they have and with to their taste.
 
 [00:26:34] Adam:  
 That's really cool.

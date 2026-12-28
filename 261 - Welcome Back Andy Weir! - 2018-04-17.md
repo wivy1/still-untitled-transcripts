@@ -614,7 +614,7 @@ Impulse is half C.
 No, I thought impulse was one c
 
 [00:19:36] Norm:  
-No warp one is one c impulse is quarter c I read recently that the way it works
+No warp one is one c. Impulse is quarter c I read recently that the way it works
 
 [00:19:41] Adam:  
 Ladies where are you going ladies

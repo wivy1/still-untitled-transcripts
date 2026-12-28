@@ -836,7 +836,13 @@ the that the it's the Leading up to the, it's when they murdered. It's when they
 Mostly, it's true.
 
 [00:21:18] Will:  
-Walk with me, but yeah. So yeah. When they cut from the shot of Lily Tomlin and then you see Toby and CJ walking down the hall, you are like, oh, okay, this is a pretty amazing show. But I watched Atlanta, which is Donald Glover's, I guess, newish thing on FX. I don't know how new it is.
+Walk
+
+[00:21:18] Adam:  
+With me,
+
+[00:21:18] Will:  
+But yeah. So yeah. When they cut from the shot of Lily Tomlin and then you see Toby and CJ walking down the hall, you are like, oh, okay, this is a pretty amazing show. But I watched Atlanta, which is Donald Glover's, I guess, newish thing on FX. I don't know how new it is.
 
 [00:21:35] Adam:  
 Very new. Okay, it's only like a month old. The episodes are still airing every week.

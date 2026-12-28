@@ -1522,7 +1522,7 @@ We're also I don't know, I probably we might have some special Thanksgiving stuf
 [00:29:51] Adam:  
 Brilliant.
 
-[00:29:51] Will:  
+[00:30:12] Will:  
 Wednesday, Wednesday, or Wednesday sometime probably. If it works, we'll see. I don't know. If it doesn't, then forget that you heard this.
 
 [00:30:17] Adam:  

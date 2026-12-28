@@ -232,7 +232,7 @@ So I've just been, yeah, kind of on the streets. But no, I haven't. I mean, but 
 [00:06:15] Unknown speaker:  
 Right.
 
-[00:06:15] Simone:  
+[00:06:37] Simone:  
 I'm not really. This is not my typical flavor of geek. I appreciate it so much when other people do it, but I'm not like, oh my god,
 
 [00:06:43] Adam:  
@@ -424,10 +424,10 @@ With a one eye.
 [00:10:27] Adam:  
 And he could yeah at a one eye and he could adjust the temperature because he had two air feeds into his helmet, one directly from the outside, so that was kind of cold, and then another that was wrapped around one of the parts of the engine, so he could heat the air with a needle valve.
 
-[00:10:27] Norm:  
+[00:11:52] Norm:  
 Wow.
 
-[00:10:27] Adam:  
+[00:11:52] Adam:  
 Yeah, the guy was totally badass, and all this is 1934.
 
 [00:11:56] Norm:  

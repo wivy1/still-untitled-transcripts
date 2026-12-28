@@ -265,7 +265,7 @@ Yeah, and the and actually, you said that take its time. That's another thing th
 [00:05:31] Will:  
 Well, right? And yeah,
 
-[00:05:31] Adam:  
+[00:06:08] Adam:  
 It's such a peaceful, lovely respite, and that's a repeated refrain within the film. This kind of silent part.
 
 [00:06:15] Will:  

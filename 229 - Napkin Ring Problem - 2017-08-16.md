@@ -890,7 +890,7 @@ You mean?
 And you core.
 
 [00:21:45] Will:  
-Wait. Wait. Wait. Wait. Wait. Hold on a sec. So you need a bigger core. Why do both rings have the same volume because the diameter is much bigger.
+Wait. Wait. Wait. Wait. Wait. Hold on a sec. So you need a bigger core. Why do both rings have the same volume? Because the diameter is much bigger.
 
 [00:21:52] Adam:  
 The diameter is bigger. The diameter is bigger, but the thickness is much less, and if their height is the same, their volume is the same.
