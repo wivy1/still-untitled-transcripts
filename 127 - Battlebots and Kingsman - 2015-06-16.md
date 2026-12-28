@@ -902,7 +902,7 @@ And it. I agree. That almost sorry, it was terrible to a point of I cannot. I wo
 Well, and you knew they had to test that, right?
 
 [00:28:42] Norm:  
-[unclear: No, no, no./No, no, no, no.] It wasn't. It was the director who said explicitly. You know, why are you getting bothered? The scene. This is our take on the James Bond. Every James Bond movie ends with some
+No, no, no, no. It wasn't. It was the director who said explicitly. You know, why are you getting bothered? The scene. This is our take on the James Bond. Every James Bond movie ends with some
 
 [00:28:51] Will:  
 well, that's true,
