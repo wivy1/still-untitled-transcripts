@@ -400,7 +400,7 @@ Cool.
 [00:19:52] Adam:  
 Yeah.
 
-[00:19:52] Norm:  
+[00:19:52] Will:  
 That's awesome.
 
 [00:19:54] Adam:  

@@ -329,7 +329,7 @@ But I'm like that's the crappy thing about that distinction,
 Yeah, ridiculous gendering of the practice
 
 [00:13:41] Norm:  
-Exactly. And I think cosplay, in specifically going back to the video game world, has done something interesting in that people. Doing cosplay and embodying their characters has then led to the companies diversifying the type of characters they put in the game.
+Exactly. And I think cosplay, in specifically going back to the video game world, has done something interesting in that people doing cosplay and embodying their characters has then led to the companies diversifying the type of characters they put in the game.
 
 [00:13:55] Will:  
 Oh, absolutely!
