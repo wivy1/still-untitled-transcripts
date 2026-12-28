@@ -188,7 +188,7 @@ We thanked everybody. Like we, I'm talking to security guards, and they're like,
 Oh, yes.
 
 [00:03:51] Will:  
-But the thing we noticed was in the afternoon, like a lot of people that live in DC. Rather than sit around and watch football on the TV, it seemed like they would come down to the museums because they were not full, but they were more people there in the afternoon.
+But the thing we noticed was in the afternoon, like a lot of people that live in DC, rather than sit around and watch football on the TV, it seemed like they would come down to the museums because they were not full, but they were more people there in the afternoon.
 
 [00:04:03] Adam:  
 Amazing!

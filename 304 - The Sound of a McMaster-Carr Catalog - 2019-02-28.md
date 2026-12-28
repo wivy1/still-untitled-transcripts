@@ -793,7 +793,7 @@ Yep.
 [00:29:44] Norm:  
 Thank you so much for joining us this week.
 
-[00:29:44] Unknown speaker (Norm or Joey):  
+[00:29:44] Norm:  
 Good seeing you
 
 [00:29:44] Unknown speaker (Adam or Joey):  
