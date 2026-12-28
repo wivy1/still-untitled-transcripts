@@ -187,10 +187,10 @@ Jamie Hyneman worked on. Oh no, that's before his time. It turns out Gremlins is
 [00:07:11] Tom Spina:  
 Ah, okay. So yeah, but it just seems there's always gremlins in the shop.
 
-[00:07:11] Norm:  
+[00:07:18] Norm:  
 Multiplying,
 
-[00:07:11] Tom Spina:  
+[00:07:18] Tom Spina:  
 Yeah, right. Somebody got one of them wet, and now. But between the first movie ones, which we've restored a handful of, and certainly the Rick Baker stuff, which went through you know the big prop store auction, obviously, which we worked on with Rick and prop store to restore a bunch of stuff for it. But after that, when all of those gremlins got out there into the public, you know, a lot of them made their way to us to fix them up or display them or even just conserve them.
 
 [00:07:44] Adam:  
@@ -1063,10 +1063,10 @@ Do you feel like there was a hook like that? I think that they encapsulated perf
 [00:29:47] Adam:  
 I love that you asked that because I thought that the D and D scene, which I recently read, they wrote in like as long as it took for it to be performed. They wrote that scene almost like bang, like that, and I thought it was a great challenge.
 
-[00:29:47] Tom Spina:  
+[00:30:02] Tom Spina:  
 Yeah,
 
-[00:29:47] Adam:  
+[00:30:02] Adam:  
 Tell me everything that's great about D and D in two minutes flat. Tell me everything that's formative about it, and they really did. Yeah, they nailed. I felt like jumping to the arcade and the social aspect of the arcade and the games and the who's got the high scores.
 
 [00:30:16] Tom Spina:  

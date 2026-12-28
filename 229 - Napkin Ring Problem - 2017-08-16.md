@@ -313,10 +313,10 @@ What?
 [00:07:42] Will:  
 Okay, I want to go. There was something we glossed over this, and I want to go back to it.
 
-[00:07:42] Adam:  
+[00:07:46] Adam:  
 Okay,
 
-[00:07:42] Will:  
+[00:07:46] Will:  
 You said that they're the first brand new record pressing plant, and they're using brand new record pressing machines.
 
 [00:07:51] Adam:  

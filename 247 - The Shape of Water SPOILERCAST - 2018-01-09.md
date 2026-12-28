@@ -736,10 +736,10 @@ Okay. Okay. Monster. Good. Good. Good. Thank you.
 [00:15:33] Norm:  
 And Guillermo del Toro has done as you see in Hellboy, Abe Sapien, which you know he didn't create, but is an underwater character, and he has said that he loves Abe Sapien, but that is not a monster creature.
 
-[00:15:33] Will:  
+[00:15:47] Will:  
 No.
 
-[00:15:33] Norm:  
+[00:15:47] Norm:  
 He wanted to do a monster movie.
 
 [00:15:49] Will:  

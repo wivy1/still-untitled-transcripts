@@ -523,10 +523,10 @@ Interesting.
 [00:15:49] Will:  
 So anyway, kiloseconds, here’s some more. Yeah.
 
-[00:15:49] Adam:  
+[00:15:51] Adam:  
 All right.
 
-[00:15:49] Will:  
+[00:15:51] Will:  
 You should get Charlie Stross. If you get to do this again, you need to get Charlie Stross because he is a fascinating interview.
 
 [00:15:55] Adam:  

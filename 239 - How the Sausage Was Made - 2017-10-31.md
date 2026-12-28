@@ -571,10 +571,10 @@ My and someone I'm a huge fan of Maggie Koerth-Baker, and she I'm actually she's
 [00:21:32] Kishore:  
 It was so they have to face a Q and A, and it's like a deadpan scientific seminar.
 
-[00:21:32] Adam:  
+[00:21:36] Adam:  
 Totally,
 
-[00:21:32] Kishore:  
+[00:21:37] Kishore:  
 And so they ask like the most obscure, bizarre questions back to you, just like how scientists have to deal with their. Oh my gosh! It's like if you're defending your thesis, like somebody will ask something that is just ridiculous question.
 
 [00:21:51] Norm:  
