@@ -593,7 +593,7 @@ The unpacking, especially with it being so drawn out, with it being so layered, 
 Could it be?
 
 [00:27:13] Norm:  
-Who could it be? Like you, they draw that out, and you know they drop the clues at exactly the right moments. Where you see the glimpse of the hilt, you see the gloved hand, and then you see you know the silhouette that mirrors the Vader silhouette in Rogue One, right? Like all of that is so nice, where you feel like it's just barely a step ahead, and you're screaming at the screen. Like that's the satisfaction. I'm sorry, you're deprived of that.
+Who could it be? Like you, they draw that out, and you know they drop the clues at exactly the right moments where you see the glimpse of the hilt, you see the gloved hand, and then you see you know the silhouette that mirrors the Vader silhouette in Rogue One, right? Like all of that is so nice, where you feel like it's just barely a step ahead, and you're screaming at the screen. Like that's the satisfaction. I'm sorry, you're deprived of that.
 
 [00:27:38] Adam:  
 I was deprived of that. I will say the cloak reveal still made me laugh out loud, like with great satisfaction.

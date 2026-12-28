@@ -1115,7 +1115,7 @@ where they're you know they're stealing Wi-Fi.
 There's a moment in the beginning when he says the street fumigator guys coming around, and they're like, " Hey, the fumigator guys coming. Should we shut the windows?" And the father says, " No, we'll get free fumigation if we leave the windows open." And they're folding pizza boxes and coughing and holding their breath, and it is it's horrifying.
 
 [00:31:26] Adam:  
-It is maybe some of the I was five minutes into the movie and I thought this is some of the most efficient character building I have ever seen. A friend of mine who's a screenwriter, he his favorite character building sequence. Is the scene in Grosse Pointe Blank when John Cusack goes to his father's grave and empties a bottle of scotch on it.
+It is maybe some of the I was five minutes into the movie and I thought this is some of the most efficient character building I have ever seen. A friend of mine who's a screenwriter, he his favorite character building sequence is the scene in Grosse Pointe Blank when John Cusack goes to his father's grave and empties a bottle of scotch on it.
 
 [00:31:46] Will:  
 It's so good, yes.

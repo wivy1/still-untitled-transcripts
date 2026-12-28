@@ -911,7 +911,7 @@ Okay, so what I'm holding in my hand is a what looks like a sort of a divan or l
 There are children present, Adam.
 
 [00:44:39] Adam:  
-Oh, it's nothing bad.
+Oh, it's not that bad.
 
 [00:44:40] Sam Farrell:  
 Do I know what this is?

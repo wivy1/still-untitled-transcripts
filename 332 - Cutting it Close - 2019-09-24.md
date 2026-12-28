@@ -140,7 +140,7 @@ This is
 Forum on local KQED. Yeah,
 
 [00:04:04] Will:  
-but it's also available. I mean, you can get it as a podcast. Yeah, everywhere.
+but it's also available. I mean, you can get it as a podcast. You can get it everywhere.
 
 [00:04:07] Adam:  
 So my wife actually came to that podcast because she had taken a class from him.
