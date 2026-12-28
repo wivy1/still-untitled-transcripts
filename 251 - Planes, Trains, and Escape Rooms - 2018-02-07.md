@@ -23,10 +23,10 @@ It's meant to be comfortable. It minimizes the secondary impact when you eject.
 It's for people that are about three inches shorter than me.
 
 [00:00:52] Adam:  
-There, yeah they really are. Like, I think there's height requirements in the in flying fighter jets. What are the
+There, yeah they really are. Like, I think there's height requirements in flying fighter jets.
 
 [00:00:58] Norm:  
-Buckles on that like? The seat belt buckles.
+What are the buckles on that like? The seat belt buckles.
 
 [00:01:01] Will:  
 It's a five-point, right?
@@ -40,8 +40,8 @@ Oh, that was great.
 [00:01:13] Norm:  
 For 40 years.
 
-[00:01:14] Adam:  
-I haven't heard about this. What's the reason?
+[00:01:13] Adam:  
+Oh no, I haven't heard about this. What's the reason?
 
 [00:01:15] Norm:  
 It's purely cost savings.
@@ -59,7 +59,7 @@ You mean just because it's still so cheap to make that?
 That type of buckle, as opposed, and we could have much better buckles, but
 
 [00:01:28] Adam:  
-What would make them better? Like I don't have any problem with airplane buckles.
+What would make them better? Like I don't have any problem with airplane buckles per se.
 
 [00:01:31] Norm:  
 Well, you think about what we have in cars, right? The cars are the buttons, and
@@ -77,7 +77,13 @@ You know what gets me in cars?
 What's the deal with cars?
 
 [00:01:47] Adam:  
-I have a problem with cars. That's me doing Andy Rooney, which no one remembers. No, is when the window seatbelt. Won't connect into the middle seat belt female receiver.
+I have a problem with cars. That's me doing Andy Rooney, which no one remembers.
+
+[00:01:50] Will:  
+Pretty good. No.
+
+[00:01:53] Adam:  
+Is when the window seatbelt won't connect into the middle seat belt female receiver.
 
 [00:02:02] Will:  
 Oh, in the back seat,
