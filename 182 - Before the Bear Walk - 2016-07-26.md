@@ -191,7 +191,7 @@ Yes,
 Because these women and girls are getting groped and or their photos taken creepily. The ethic here is that you ask someone to take their photo, you let them pose for you take the photo, you don't just creep out and take lots of them.
 
 [00:07:04] Norm:  
-Yeah, we walked around. Simone and I walked around and did a little tour of the show, and we saw like. Just in like the statues and figurines. This is the most impractical costume.
+Yeah, we walked around. Simone and I walked around and did a little tour of the show, and we saw like, just in like the statues and figurines, those impractical costumes.
 
 [00:07:14] Adam:  
 Impractical is a -

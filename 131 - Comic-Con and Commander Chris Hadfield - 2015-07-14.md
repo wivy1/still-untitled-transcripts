@@ -539,7 +539,7 @@ That's
 Right. Yeah, it's got a heck of a set of brakes on it for sure. Yeah.
 
 [00:17:32] Norm:  
-So, your first Comic Con, what are your anticipations for the floor? What is? How has Adam prepped you?
+So, your first Comic Con, what are your anticipations for the floor? How has Adam prepped you?
 
 [00:17:39] Chris Hadfield:  
 I was thinking about it, and I was originally inspired to become an astronaut by the fantasy of science fiction, my own imagination, the stuff I read, and then Star Trek, and then 2001, A Space Odyssey. All those things ganged up on me to kind of open my mind wide enough to then blend that with the reality of actual spaceflight to make me want to turn myself into an astronaut. So, for me, this is sort of now coming back at it. This is the fantasy made real. This is all of those images that that help people imagine things that otherwise don't exist, that then push the reality. To me, this is a chance to see all that process. So I'm really delighted on that side, and the other is to see what Adam has come up with to mimic some of the reality that I've experienced as well.

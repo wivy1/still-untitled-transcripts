@@ -212,7 +212,7 @@ Right. Okay.
 And so we could scale it up. There are a couple of hand wavy. Places in the book where I sacrifice scientific accuracy for narrative
 
 [00:09:13] Adam:  
-Is one of them. The spacesuits themselves, because I felt like the spacesuit technology.
+Is one of them the spacesuits themselves? Because I felt like the spacesuit technology.
 
 [00:09:17] Andy Weir:  
 You're a spacesuit guy.

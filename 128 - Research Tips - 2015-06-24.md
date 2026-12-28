@@ -35,7 +35,7 @@ Oh, lovely!
 Yeah,
 
 [00:01:15] Adam:  
-You saw Art and the gang,
+You saw Art and the gang?
 
 [00:01:16] Norm:  
 Yes, and yeah, and Brad Fyfe, and so the RPF, which we talk about extensively, the Replica Prop Forum. Every once in a while, they get members together, regional. So this is their Southern California meetup, and it was actually held at Frank Ippolito's shop.

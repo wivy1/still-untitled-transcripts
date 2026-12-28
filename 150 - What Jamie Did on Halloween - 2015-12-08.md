@@ -296,7 +296,7 @@ David Mamet. It's not a Mamet film. I don't think so.
 It sounds like it would be a Mamet film from the title.
 
 [00:06:39] Norm:  
-Well, Tarantino writes stage plays, basically. Yeah. So it's perfect setting, and also comes out this year. Hey, we can't ignore that on the table. You got two stormtrooper helmets.
+Well, Tarantino writes stage plays, basically. Yeah. So it's perfect setting, and that also comes out this year. Hey, we can't ignore that on the table. You got two stormtrooper helmets.
 
 [00:06:48] Will:  
 Oh yes. Product placement.

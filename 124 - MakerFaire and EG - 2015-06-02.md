@@ -29,7 +29,7 @@ Norm and Chan. Um, okay, so we did this a few episodes ago. I know.
 Yes.
 
 [00:01:57] Will:  
-When you were on tour, we had a little catch up about what we'd been doing, what you could, you'd been doing. But you've been gone again.
+When you were on tour, we had a little catch up about what we'd been doing, what you'd been doing. But you've been gone again.
 
 [00:02:03] Adam:  
 I have,
@@ -287,10 +287,10 @@ Stephen Tobolowsky, Ned the Head, Needle Hosed Ned. Right, yes. Watch out for th
 He has become he's become a friend acquaintance over the years at EG, and he's a wonderful public speaker and an incredible raconteur.
 
 [00:10:40] Will:  
-He popped up someplace in something I was watching. Completely, was it Daredevil? Does he pop up in Daredevil or maybe the Avengers? He popped up in something that I watched recently, and I was like, " Oh,
+He popped up someplace in something I was watching. Completely, was it Daredevil? Does he pop up in Daredevil or maybe the Avengers? He popped up in something that I watched recently, and I was like, "Oh..."
 
 [00:10:51] Adam:  
-Tobolowsky is a he's got a long tail. He's got many, many hidden depths, and he's he is." I'm not going to say remarkably intelligent because all sorts of people are intelligent, but he's wonderful to talk to and an incredible, incredible dinner companion. If you ever get a chance,
+Tobolowsky is a he's got a long tail. He's got many, many hidden depths, and he's he is. I'm not going to say remarkably intelligent because all sorts of people are intelligent, but he's wonderful to talk to and an incredible, incredible dinner companion. If you ever get a chance,
 
 [00:11:07] Will:  
 We'll put him on the list. He's on the good list.
