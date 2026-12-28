@@ -866,7 +866,7 @@ The freaking dwarf on barrels.
 Oh, it was so good.
 
 [00:29:37] Adam:  
-Just insane.
+Was just insane.
 
 [00:29:38] Will:  
 What was is that? Is that from something? I just don't know.
