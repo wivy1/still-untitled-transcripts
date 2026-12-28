@@ -338,10 +338,10 @@ and they start flying resources up so at one point the Neil deGrasse Tyson chara
 Pods?
 
 [00:10:50] Adam:  
-Yeah, but they the material when they send up all the good like all the
+Yeah, but they... the material when they send up all the good like all the...
 
 [00:10:53] Will:  
-Oh vitamins
+Oh, vitamins.
 
 [00:10:54] Adam:  
 Vitamins

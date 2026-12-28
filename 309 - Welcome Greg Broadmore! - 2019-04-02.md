@@ -694,13 +694,13 @@ I really respect and love how how proud the team is of their work and how much t
 [00:31:49] Greg:  
 That's where the workshop. It is a big family. Yeah, it's felt like a family since the start. It's not entirely. There's dysfunctional elements like every family.
 
-[00:31:49] Adam:  
+[00:31:58] Adam:  
 Sure.
 
-[00:31:49] Greg:  
+[00:31:58] Greg:  
 But like it's there's a lot of love. People keep on coming back. There's always familiar faces, and you don't feel like you're going into a business. You feel like you're coming to a place with a lot of like-minded souls to make art together.
 
-[00:31:49] Unknown (Adam or Greg):  
+[00:32:09] Unknown (Adam or Greg):  
 Yeah.
 
 [00:32:09] Greg:  
@@ -709,10 +709,10 @@ Even though that art is commercial, doesn't matter, it's like, and there's a tea
 [00:32:18] Adam:  
 Well, a year or two ago, and I actually can't remember whether it's one or two years ago, when we came to shoot the farewell to arms, the King Arthur thing with all the different Weta crafts people, there was a point they gave us as our little home base that little conference room next to Richard's office in the main building, and that's sort of where we camped out. And then after we'd been filming for like four days, and there was just this afternoon in which Joey was off filming B-roll of something, and I didn't have anything to do, and so I lay down on the couch and I took a nap.
 
-[00:32:18] Unknown (Adam or Greg):  
+[00:32:51] Unknown (Adam or Greg):  
 Yeah.
 
-[00:32:18] Adam:  
+[00:32:52] Adam:  
 And from like three to four p.m., I took this nap, and I could hear. I could hear the whole place happening around me. I could hear Richard talking to Reed. I could hear people coming through, and that's the point at which I've I've always felt so welcome by the family. That was the point at which I felt like I was a member of.
 
 [00:33:11] Greg:  

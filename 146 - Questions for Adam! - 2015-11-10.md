@@ -707,7 +707,7 @@ No no no this isn't second unit this is we're gonna cover this Sauce is gonna co
 Of course,
 
 [00:25:42] Adam:  
-The Blackmagics are great for the depth of field, GoPros for the stuff where they might get destroyed, and you know we only have three cameramen. There's Scott, there's Duncan, and there's Willie, and those guys will set up 16 cameras that all have to be set rolling.
+The Blackmagics are great for the depth of field, GoPros for the stuff where they might get destroyed, and you know we only have three cameramen. There's Scott, there's Duncan, and there's Willie, and those guys will set up 16 cameras that all have to be set rolling...
 
 [00:25:57] Will:  
 Wow!

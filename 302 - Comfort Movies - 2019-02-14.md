@@ -851,13 +851,13 @@ Yeah, yeah. There's Twilight Zone eeriness to it.
 It seemed like it was kind of Steven Spielberg's dad phase, like when he when he was like when he was working the dad feels real hard.
 
 [00:23:36] Adam:  
-Listen, I'm a huge Tom Cruise apologist. Like, I love Tom Cruise. I think he commits to a deep degree and makes me enjoy his movies. And in that role. Is weirdly nondescript to me. Like he's not. He's he plays a character who's out of touch with his family, and yet I don't even get a sense of family from him in the film.
+Listen, I'm a huge Tom Cruise apologist. Like, I love Tom Cruise. I think he commits to a deep degree and makes me enjoy his movies. And that role is weirdly nondescript to me. Like he's not. He's he plays a character who's out of touch with his family, and yet I don't even get a sense of family from him in the film.
 
-[00:23:36] Will:  
+[00:23:55] Will:  
 Yeah,
 
-[00:23:36] Adam:  
-and yet still love that movie.
+[00:23:56] Adam:  
+And yet still love that movie.
 
 [00:23:58] Norm:  
 One one Dakota Fanning screams a lot.

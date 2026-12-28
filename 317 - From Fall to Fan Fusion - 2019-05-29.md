@@ -190,14 +190,14 @@ Put more weight into it.
 [00:05:36] Will:  
 I just I feel like if you look at Thor as the example, right? It opens it opens. I mean, we were talking about this before the show. It opens a little bit slow. It's not. It isn't just an absolute barn burner. It isn't like the opening of Guardians two,
 
-[00:05:36] Adam:  
+[00:05:48] Adam:  
 Yeah,
 
-[00:05:36] Will:  
-when they had this incredible fight, and it's like all it picks up right where it left off before.
+[00:05:48] Will:  
+When they had this incredible fight, and it's like all it picks up right where it left off before.
 
 [00:05:52] Adam:  
-And rewatching Guardians one and two and Ragnarok. Which I had kind of put all under the same heading in my head. They're radically different films, and Guardians One and Two are just an unfettered, super fun romp all the way through.
+And rewatching Guardians one and two and Ragnarok, which I had kind of put all under the same heading in my head. They're radically different films, and Guardians One and Two are just an unfettered, super fun romp all the way through.
 
 [00:06:04] Norm:  
 I mean, Ragnarok opens with the " How did I get here?"
@@ -418,10 +418,10 @@ If that becomes, if that Is the film like
 [00:10:51] Adam:  
 well? So I so so gun James Gunn who's back in directing Guardians three has said that Guardians three will deal a lot more with Rocket's backstory and I'm super excited
 
-[00:10:51] Norm:  
-yeah
+[00:11:04] Norm:  
+Yeah.
 
-[00:10:51] Adam:  
+[00:11:04] Adam:  
 Because frankly and look we're now going to talk some spoilers like when Rocket and Nebula hold hands in Endgame it affected me that might be one of the most affecting bits and Gunn was saying that Rocket is him that the misfit that Rocket is is the character Gunn most identifies with
 
 [00:11:21] Will:  

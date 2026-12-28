@@ -905,7 +905,7 @@ and he's like, and you told me how long it took him to reduce all this hydrogen,
 Right.
 
 [00:37:05] Andy Weir:  
-Like I could say he does it slower over time. He brings he could just bring boulders in from outside and they're just they're giant heat sinks.
+Like I could say he does it slower over time. He brings - he could just bring boulders in from outside and they're just giant heat sinks.
 
 [00:37:14] Adam:  
 Yeah, right.
