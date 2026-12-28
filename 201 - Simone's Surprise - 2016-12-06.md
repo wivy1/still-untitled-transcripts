@@ -314,7 +314,7 @@ No, that too. But okay. But so prior to coming to Tested and actually starting l
 Nice job.
 
 [00:09:24] Simone:  
-And I almost started crying because my friend Tobias and I walked down the street here in the Mission, and we passed you, and I didn't see you. And he was like, Simone, did you see who that was? And I was like, What? What who? It was like, One of the MythBusters guys. And I was like, Which one? Which one? He's like, I don't know, [unclear: one of them / Wasn’t one of them] And I was like, [unclear: Was it Adam / Was it Adam? Was it Adam] I got so upset, but I did. Yeah, so I was a huge. Huge fan girl, and I applied to be a volunteer on the show three times, and that was one of the things that I was excited about moving to the Bay Area. That I was going to be on MythBusters.
+And I almost started crying because my friend Tobias and I walked down the street here in the Mission, and we passed you, and I didn't see you. And he was like, Simone, did you see who that was? And I was like, What? What who? It was like, One of the MythBusters guys. And I was like, Which one? Which one? He's like, I don't know, one of them. And I was like, [unclear: Was it Adam / Was it Adam? Was it Adam] I got so upset, but I did. Yeah, so I was a huge. Huge fan girl, and I applied to be a volunteer on the show three times, and that was one of the things that I was excited about moving to the Bay Area. That I was going to be on MythBusters.
 
 [00:09:56] Unknown speaker:  
 Wow!

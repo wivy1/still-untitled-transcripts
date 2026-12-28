@@ -848,7 +848,7 @@ All right, and it's big and deep, and 10 episodes. Yeah, enjoyed it.
 Are they hour episodes or 30 minute episodes?
 
 [00:25:17] Norm:  
-Hour
+Hour episodes.
 
 [00:25:18] Will:  
 Wow, okay,
