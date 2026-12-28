@@ -758,7 +758,7 @@ So, what, when if you go to a comic book store and you're looking for recommenda
 I, well I said I, so I go to I shop at Comix Experience on Divisadero as I have for freaking 25 years. I love those guys and I will go and see what's new for Frank Miller. I really like I look for artists that I really like. I'm a huge fan of Chris Ware. I have a ton of his stuff. I'm a huge fan of Dan Clowes. I think, well, Dan's local. Dan's in, over in Oakland.
 
 [00:21:09] Norm:  
-I think he pops up at Ape very pretty frequently. the Alternative Press Expo.
+I think he pops up at Ape very pretty frequently, the Alternative Press Expo.
 
 [00:21:12] Adam:  
 Yeah. And

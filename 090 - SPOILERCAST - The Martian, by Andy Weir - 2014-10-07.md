@@ -1775,7 +1775,7 @@ I don't know about that. Well, they maybe. Who knows?
 The internet.
 
 [00:43:45] Will:  
-Yeah, it's all out there. And that'll do it for us today, I suppose. I think we've talked about this. we’ve talked about this.
+Yeah, it's all out there. And that'll do it for us today, I suppose. I think we've talked about this. We’ve talked about this.
 
 [00:43:52] Adam:  
 I really think we've talked about it  enough.

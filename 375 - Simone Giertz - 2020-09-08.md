@@ -131,7 +131,7 @@ I got a version of this when I quit smoking about 10 years ago. I quit smoking s
 Yeah,
 
 [00:07:10] Adam:  
-and I thought, oh, it actually would be a really nice oscillation of anybody's day to say, I'm just going to step outside for five minutes and contemplate shit, as opposed to I'm going to step out for a smoke. But that's what happens.
+And I thought, oh, it actually would be a really nice oscillation of anybody's day to say, I'm just going to step outside for five minutes and contemplate shit, as opposed to I'm going to step out for a smoke. But that's what happens.
 
 [00:07:22] Simone:  
 Yeah. Well, get a puppy that's not housebroken, and you'll have to leave the house all the time, or you have to clean up pee. Also, I feel like it's a really good cue that it's time to clean your house when your puppy is very intently licking the kitchen counter. What is it that you're? I thought I wiped them down, but yeah.
@@ -308,7 +308,7 @@ I'm really trying to refine so that when I have to actually do that move, it's m
 Yeah,
 
 [00:26:12] Adam:  
-and you know, a million boxes for nine hundred thousand categories of things. I'm trying to break it down to like 75 boxes.
+And you know, a million boxes for nine hundred thousand categories of things. I'm trying to break it down to like 75 boxes.
 
 [00:26:20] Simone:  
 Yeah, I feel like it must be even harder because for me, like most of the stuff in my shop is just junk, but like all of the stuff in the cave just feels so valuable.

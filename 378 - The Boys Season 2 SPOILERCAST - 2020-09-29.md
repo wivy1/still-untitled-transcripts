@@ -434,7 +434,7 @@ I mean, so let's talk about. There's a specific scene in which Kimiko starts tak
 Yeah,
 
 [00:28:51] Norm:  
-it's also one of those things. I think that was taken from the graphic novel, the comic book.
+It's also one of those things. I think that was taken from the graphic novel, the comic book.
 
 [00:28:56] Adam:  
 Yeah,

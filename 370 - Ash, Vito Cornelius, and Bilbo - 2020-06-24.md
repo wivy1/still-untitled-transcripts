@@ -59,7 +59,7 @@ It's a pretty. I mean, it's an easy uniform, right?
 Yeah,
 
 [00:01:25] Adam:  
-that's really nice that way.
+That's really nice that way.
 
 [00:01:28] Will:  
 How are you guys doing? How’s stuff?
@@ -188,7 +188,7 @@ Oh, interesting. Okay.
 Yeah,
 
 [00:05:29] Will:  
-and it's got the woodwinds.
+And it's got the woodwinds.
 
 [00:05:32] Norm:  
 The score is by what's his name,
@@ -665,7 +665,7 @@ And Oliver Platt again. Oliver Platt, I think, is also in that. He plays one of 
 Yeah,
 
 [00:21:11] Adam:  
-is that Sandra Bullock? Is she also in that?
+Is that Sandra Bullock? Is she also in that?
 
 [00:21:14] Will:  
 I, you know what
@@ -998,7 +998,7 @@ That's exciting.
 Yeah,
 
 [00:30:32] Norm:  
-it's a really fascinating looking apparatus.
+It's a really fascinating looking apparatus.
 
 [00:30:34] Adam:  
 Yeah, it's come in so much handy, man. I'm using it all the time.

@@ -815,7 +815,7 @@ Somewhere, John Cleese went. Oh, should have been mine.
 Oh, okay.
 
 [00:21:55] Adam:  
-Yeah. that was a stopper.
+Yeah. That was a stopper.
 
 [00:21:59] Norm:  
 You mentioned the party.
@@ -827,7 +827,7 @@ Yeah.
 Oh right. So incognito. So this is a party that started out in my hotel room. And Discovery would rent me the one of the hospitality suites. Actually, I've got a fun story about that. So in the it's the Marriott where we stay, right?
 
 [00:22:00] Will:  
-Yeah. the Marriott.
+Yeah. The Marriott.
 
 [00:22:14] Adam:  
 So as a good -
@@ -1214,7 +1214,7 @@ Just do do do do a total recall, and you could show three boobs,
 Or you could Danny DeVito it, and you know
 
 [00:29:33] Frank:  
-I’m too tall for that. he only comes up to here.
+I’m too tall for that. He only comes up to here.
 
 [00:29:38] Will:  
 Nobody knows that. Everybody everybody thinks everybody on TV is taller than they are.

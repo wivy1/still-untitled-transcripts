@@ -509,7 +509,7 @@ Well, just also poetic writing because they mean so many different. They mean co
 Yeah,
 
 [00:24:13] Norm:  
-and it underscores that emotional connection.
+And it underscores that emotional connection.
 
 [00:24:16] Joey:  
 Yeah, it speaks to how like personal this has become for him, and how important it is.
@@ -863,7 +863,7 @@ And you got to believe also that institutional knowledge; they're not going to l
 No,
 
 [00:43:31] Norm:  
-there's too much money in Grogu for Grogu not to be in the show.
+There's too much money in Grogu for Grogu not to be in the show.
 
 [00:43:35] Adam:  
 Maybe the next season is we open on Grogu being able to speak, having been trained, and now he wants to go find his dad again.

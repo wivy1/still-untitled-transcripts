@@ -428,7 +428,7 @@ Just another word.
 But at the same time,
 
 [00:12:09] Will:  
-Well, but. oh, go ahead.
+Well, but - oh, go ahead.
 
 [00:12:10] Adam:  
 I guess my thing is is that the idea of 20th century Fox coming in and shutting down these sites that make Jayne hats is it's a great example of where to start talking about fair use and fan outreach. And one of the examples I'll give is Lucasfilm. Lucasfilm is a fantastic example of a company that really does understand its brand and its fans. They support the Artoo D2 Builders Group and the Stormtrooper, the 501st Legions. They don't support them by giving them things, but they understand that they're out there and they don't stop them from doing what they're doing.

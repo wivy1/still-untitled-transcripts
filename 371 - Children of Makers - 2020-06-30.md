@@ -281,7 +281,7 @@ They're going to switch interests.
 Yeah,
 
 [00:16:18] Will:  
-they're going to. Yeah. Yeah.
+They're going to. Yeah. Yeah.
 
 [00:16:20] Adam:  
 Also, those friends of yours whose kids seem to be really excelling and why isn't your kid being that creative? That's just your perception from over here.

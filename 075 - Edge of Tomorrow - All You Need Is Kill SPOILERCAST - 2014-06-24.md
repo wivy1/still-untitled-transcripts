@@ -560,7 +560,7 @@ I think Scarlett Johansson's great, and I mean, she doesn't do much in Iron Man 
 The new Captain America. Yeah,
 
 [00:11:46] Adam:  
-Yes. wonderful. She does some really great. And was good in Avengers too.
+Yes. Wonderful. She does some really great. And was good in Avengers too.
 
 [00:11:50] Norm:  
 My point being that she had not done a big action movie like this before. Up until this.
@@ -761,7 +761,7 @@ They do. They do a very - good job at letting you know you're seeing the same da
 Like the book was like one of the things I love. So I love kind of like I don't know enough about where this book falls in Japanese fiction, but I kind of assume it's in the same place as like the battle royale novel, which if you've never read, you've only seen the movie is is a fascinating exercise in how do you make a kind of shitty movie off of a an amazing book
 
 [00:16:59] Adam:  
-Right. interesting.
+Right. Interesting.
 
 [00:17:22] Will:  
 And it's kind of like kind of pop fiction is what I assume. Is it's not something that's it's not like Murakami where you know you're reading this and you're feeling enlightened. This is just a trashy action novel.

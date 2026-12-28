@@ -698,7 +698,7 @@ Like I think that those are amazing artifacts, and they're yeah, just they have 
 I appreciate that technology that's only good for one person in one place.
 
 [00:15:29] Will:  
-Yeah. that's great, but the swatch internet time is that for everyone.
+Yeah. That's great, but the swatch internet time is that for everyone.
 
 [00:15:36] Adam:  
 So at any rate, we it was weird not being able to look stuff up on the internet
@@ -1166,7 +1166,7 @@ It’s a different.
 If you hike with somebody else, boy, does the weight become nicer distributed.
 
 [00:29:47] Will:  
-Yeah. well, if you carry a tent, for sure.
+Yeah. Well, if you carry a tent, for sure.
 
 [00:29:53] Adam:  
 Right. So I also read No Place to Hide by Glenn Greenwald about his interactions with Eds with Snowden, which is fantastic and really riveting. Greenwald, I know, is a polarizing figure, and that's exactly where he wants to be. And good on him. I think he's actually raising the right questions. But whatever you think about his politics, he's a phenomenal writer. He's a really, really good writer. Complex topics explained really clearly.

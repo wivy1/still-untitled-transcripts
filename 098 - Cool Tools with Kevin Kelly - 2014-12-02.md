@@ -740,7 +740,7 @@ So you have the calipers for small measurements less than a foot, and the tape m
 Another one is screwdrivers. If you are gonna have a screwdriver, have a ratcheting screwdriver. It's like you know.
 
 [00:29:00] Will:  
-Now I have to talk about this. Okay, my favorite screwdriver in the world, like my 99% of the time screwdriver is the cheap four head, big Phillips, small Phillips, big flat, small flat from Ace. Okay you flip the handle around, pop it out. it goes back in.
+Now I have to talk about this. Okay, my favorite screwdriver in the world, like my 99% of the time screwdriver is the cheap four head, big Phillips, small Phillips, big flat, small flat from Ace. Okay you flip the handle around, pop it out. It goes back in.
 
 [00:29:16] Adam:  
 When you pull the bits out, it's perfect for hose clamps.

@@ -290,7 +290,7 @@ I think a lot of that started like back with Dick Smith.
 He was legendarily generous.
 
 [00:07:11] Frank:  
-He shared everything. there was no secrets.
+He shared everything. There was no secrets.
 
 [00:07:13] Norm:  
 The famous book, the Dick Smith books.

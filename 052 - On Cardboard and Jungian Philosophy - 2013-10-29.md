@@ -770,7 +770,7 @@ And Jung ended up inspiring Joseph Campbell, who wrote Hero of a Thousand Faces,
 So it all comes back around to Star Wars.
 
 [00:24:17] Adam:  
-All comes back to Star Wars. Everything redounds. to...
+All comes back to Star Wars. Everything redounds to...
 
 [00:24:19] Will:  
 This is an amazing podcast. We have everything: we have drama, we have origin stories, we have readily accessible building materials, we have Jungian philosophy.

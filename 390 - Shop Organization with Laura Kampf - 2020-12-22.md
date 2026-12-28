@@ -179,7 +179,7 @@ I totally get that, and there's a way in which for us as makers, figuring out yo
 Yes,
 
 [00:10:53] Adam:  
-that's why it's always sucked.
+That's why it's always sucked.
 
 [00:10:55] Laura:  
 Yeah,

@@ -602,7 +602,7 @@ I could watch just the background
 Totally.
 
 [00:14:12] Will:  
-I mean, it's IMAX. I remember going to see IMAX movies of the Earth, and you know. I can't remember what it was called. but it was at the National Air and Space Museum? It was amazing,
+I mean, it's IMAX. I remember going to see IMAX movies of the Earth, and you know. I can't remember what it was called. But it was at the National Air and Space Museum? It was amazing,
 
 [00:14:19] Adam:  
 Totally incredible. You still haven't reset your clocks here.
@@ -1121,7 +1121,7 @@ There's no up and down, yeah.
 Yeah. I really liked the. How they never in the abyss as they're moving from outside to inside. There's lots of just like here I am at the door and now I'm inside taking off my suit. They never did that in gravity. It was always I am going to unwind the thing that opens the hatch and I might burst out on me and now I climb into safety. I mean, all of that stuff was done and made it so excruciating.
 
 [00:31:46] Norm:  
-And Wait for the pressurization in the air. yeah.
+And Wait for the pressurization in the air. Yeah.
 
 [00:31:48] Will:  
 The bursting out they did I think one too many times. The flap on the hatch.
@@ -1193,7 +1193,7 @@ You know?
 That's true. Yeah, it's very exhausting to move those gloves around.
 
 [00:33:06] Will:  
-Just to close your hand and the grips that you know the flying by at massive speeds and all that. that stuff is a little...
+Just to close your hand and the grips that you know the flying by at massive speeds and all that. That stuff is a little...
 
 [00:33:11] Norm:  
 I'll never let go, George Clooney.

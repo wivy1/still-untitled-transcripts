@@ -500,7 +500,7 @@ I love that guy.
 Yeah,
 
 [00:27:01] Adam:  
-he's always great.
+He's always great.
 
 [00:27:01] Will:  
 Yeah, really funny.

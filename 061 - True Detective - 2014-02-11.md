@@ -302,7 +302,7 @@ That seems right. Yeah,
 Yeah, they went all okay. Isn't that awesome?
 
 [00:05:48] Will:  
-John Cleese is awesome in general. I like. I think that Cleese hasn't touched anything except for maybe that last James Bond movie he was in. that wasn't awesome.
+John Cleese is awesome in general. I like. I think that Cleese hasn't touched anything except for maybe that last James Bond movie he was in. That wasn't awesome.
 
 [00:05:53] Adam:  
 When he played Q.

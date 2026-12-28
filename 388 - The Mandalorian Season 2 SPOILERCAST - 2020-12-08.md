@@ -158,7 +158,7 @@ Oh, oh no! I wonder if Joey's power went out.
 Oh,
 
 [00:10:46] Norm:  
-we have a frozen shot of Joey.
+We have a frozen shot of Joey.
 
 [00:10:48] Adam:  
 Inside baseball. Joey is. They might be having rolling blackouts where Joey is, so we might have to pause the podcast here and come back for the rest of the discussion.

@@ -341,7 +341,7 @@ and in that one of the most immediate transformations is of Nate, who is effecti
 Yeah,
 
 [00:26:01] Norm:  
-it's the formula to their success.
+It's the formula to their success.
 
 [00:26:03] Joey:  
 Right, right. Why they were probably successful in their fictional history of being football coaches in America?
@@ -491,7 +491,7 @@ If you find yourself tonight listening to this podcast, feeling anxious. And may
 Absolutely,
 
 [00:38:22] Norm:  
-that's a great way to spend your evening.
+That's a great way to spend your evening.
 
 [00:38:25] Adam:  
 And then

@@ -257,7 +257,7 @@ And that stays in the movie.
 Yeah, that stays in the movie, and Tarantino's brilliance is understanding that's all that all he needed to communicate all the rest of that conversation.
 
 [00:08:39] Will:  
-Yeah, it's like a compressed version of that 10 minute conversation. the thing about movies to me is that a movie like Pulp Fiction, especially, I come back to at different times in my life, and I take away completely different things.
+Yeah, it's like a compressed version of that 10 minute conversation. The thing about movies to me is that a movie like Pulp Fiction, especially, I come back to at different times in my life, and I take away completely different things.
 
 [00:08:56] Adam:  
 Yep.

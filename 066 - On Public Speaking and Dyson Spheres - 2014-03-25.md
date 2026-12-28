@@ -938,7 +938,7 @@ At South by Southwest an interview right after your immediate response, right af
 It was
 
 [00:28:50] Will:  
-very cool. raw reactions.
+very cool. Raw reactions.
 
 [00:29:06] Norm:  
 Raw reactions. It's on the site right now. Just click the link below or in the annotations.

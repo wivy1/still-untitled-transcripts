@@ -920,7 +920,7 @@ Is it like Chris Evans' Captain America?
 No, no, no, no, no. He is like -
 
 [00:18:23] Adam:  
-Oh, no, no. it's more than Chris Evans' Captain America body.
+Oh, no, no. It's more than Chris Evans' Captain America body.
 
 [00:18:27] Norm:  
 He is a -

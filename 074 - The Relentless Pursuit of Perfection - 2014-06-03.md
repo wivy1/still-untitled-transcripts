@@ -512,7 +512,7 @@ What?
 Sorry, the room is still dusty, by the way.
 
 [00:15:59] Adam:  
-Oh no, no, no! I don't care. the thing I was going to say is this: all I'm sure there are some people at the beginning of this podcast who are like, " Oh, I can't wait for some hints about how to hide crimes." And it's like it's too big a subject. I can't even go near. Like, what do you do with plywood? What do you do with plastic? What do you do with styrene? You learn that there are materials that are really forgiving. For instance, styrene. Is super forgiving where acrylic is not.
+Oh no, no, no! I don't care. The thing I was going to say is this: all I'm sure there are some people at the beginning of this podcast who are like, " Oh, I can't wait for some hints about how to hide crimes." And it's like it's too big a subject. I can't even go near. Like, what do you do with plywood? What do you do with plastic? What do you do with styrene? You learn that there are materials that are really forgiving. For instance, styrene. Is super forgiving where acrylic is not.
 
 [00:16:23] Will:  
 What's styrene?
@@ -539,7 +539,7 @@ Yeah.
 I knew kind of what I was going to learn going into it, but I wasn't really sure.
 
 [00:17:32] Adam:  
-No, I totally did. I totally did that. Okay. I did a lot of that. I also I was lucky enough. When you're working in special effects, you're always around people. you're always around people who know tons of crap that you don't know, and you get to watch them go, and it's really, really thrilling and an incredible education.
+No, I totally did. I totally did that. Okay. I did a lot of that. I also I was lucky enough. When you're working in special effects, you're always around people. You're always around people who know tons of crap that you don't know, and you get to watch them go, and it's really, really thrilling and an incredible education.
 
 [00:17:47] Will:  
 I mean, getting spending time watching someone in the shop, whether it's, I mean, we do videos where we get to watch you in the shop all the time. Yeah, that you learn something every time there. But going and standing and hey, can I help you in your shop? Is there anything I can do to help? And then just watching and absorbing and learning is a wonderful way to learn new stuff.
@@ -551,10 +551,7 @@ So I'll tell you a story from Industrial Light and Magic because one of the grea
 R2's periscope one,
 
 [00:18:37] Adam:  
-Yeah, sort of like that, but even more complicated given the art director's drawing, and I tried something that hadn't been done before, which was I laser cut something, and then I thermoformed a laser cut thing, and I'm I so what I did was I laser cut this elaborate sort of lattice structure as a flat piece of sixteenth inch plex, and then I knew the bowl that I wanted, so I lathed the bowl in a modeling plastic called RenShape, a modeling urethane,
-
-[00:19:09] Adam:  
-And I lathed both sides of the bowl. I lathed the negative concave and a convex. Okay, then I put the concave underneath a vacuum form heater, and I laid the acrylic on top of it, and then once it was soft, I pressed the top on. Now the moment I'm doing this. Lorne Peterson comes over. Lorne Peterson, one of the gods of model making. Lorne Peterson is the guy that found cyanoacrylate glue at Eastman Kodak, bought it in this large brown bottle, and introduced crazy glue to model making,
+Yeah, sort of like that, but even more complicated given the art director's drawing, and I tried something that hadn't been done before, which was I laser cut something, and then I thermoformed a laser cut thing, and I'm I so what I did was I laser cut this elaborate sort of lattice structure as a flat piece of sixteenth inch plex, and then I knew the bowl that I wanted, so I lathed the bowl in a modeling plastic called RenShape, a modeling urethane, and I lathed both sides of the bowl. I lathed the negative concave and a convex. Okay, then I put the concave underneath a vacuum form heater, and I laid the acrylic on top of it, and then once it was soft, I pressed the top on. Now the moment I'm doing this. Lorne Peterson comes over. Lorne Peterson, one of the gods of model making. Lorne Peterson is the guy that found cyanoacrylate glue at Eastman Kodak, bought it in this large brown bottle, and introduced crazy glue to model making,
 
 [00:19:39] Unknown speaker:  
 Mm-hmm.

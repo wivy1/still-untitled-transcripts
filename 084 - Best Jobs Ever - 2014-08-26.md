@@ -551,7 +551,7 @@ I don't mean to make it sound like that would be an easy job. No, doing that rig
 Yeah, but very Jesse Pinkman.
 
 [00:16:32] Will:  
-He worked. yeah exactly.
+He worked. Yeah, exactly.
 
 [00:16:35] Adam:  
 Oh, you break my heart.

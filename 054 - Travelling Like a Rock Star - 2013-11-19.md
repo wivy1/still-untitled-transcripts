@@ -863,7 +863,7 @@ So that's your next. 37 days.
 That's my holiday season. Oh, we are going to. There is a question of what do you do over Thanksgiving? We're going to Canada, where they don't care about
 
 [00:23:55] Will:  
-Thanksgiving. eh? And that was in July.
+Thanksgiving, eh? And that was in July.
 
 [00:23:57] Norm:  
 They must care about.

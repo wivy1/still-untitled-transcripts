@@ -152,7 +152,7 @@ I'm curious. Years ago, I saw Tarantino in an interview talking about writing Ja
 Yeah.
 
 [00:20:38] Adam:  
-and he said there was this point in which he was writing the screenplay that Jackie started saying different stuff than she was saying in the book, and he was letting it happen. He was like, " I was surprised she kept telling Ordell everything that was going on," and so he called up Elmore Leonard and said, " Is this okay?" And Elmore Leonard said, " This is your story now. You do what you want." And I know that as a journalist and a critic, you probably wrote stories that ended up in very different places than you expected them to end up when you started writing them. And I'm curious about the difference or the commonality between that kind of writing and the creative narrative writing you're doing right now.
+And he said there was this point in which he was writing the screenplay that Jackie started saying different stuff than she was saying in the book, and he was letting it happen. He was like, " I was surprised she kept telling Ordell everything that was going on," and so he called up Elmore Leonard and said, " Is this okay?" And Elmore Leonard said, " This is your story now. You do what you want." And I know that as a journalist and a critic, you probably wrote stories that ended up in very different places than you expected them to end up when you started writing them. And I'm curious about the difference or the commonality between that kind of writing and the creative narrative writing you're doing right now.
 
 [00:21:12] Evan Narcisse:  
 Yeah, so that's a good point. Look, as a journalist and critic, you know what the commonality between all those disciplines is storytelling, right?

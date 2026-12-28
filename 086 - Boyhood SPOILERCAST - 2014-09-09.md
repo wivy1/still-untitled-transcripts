@@ -593,7 +593,7 @@ Boyhood, as a film nerd
 For film nerds. So, Boyhood, that's nice.
 
 [00:13:26] Will:  
-We should explain. Yeah, like I said, it's a soft segue. but we’ll allow it.
+We should explain. Yeah, like I said, it's a soft segue. But we’ll allow it.
 
 [00:13:28] Adam:  
 Soft segue. So, Richard Linklater has just released a film in limited release and then wider release. And by the time this podcast airs,

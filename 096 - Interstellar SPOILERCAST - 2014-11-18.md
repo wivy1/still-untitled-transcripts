@@ -155,7 +155,7 @@ And Inception.
 And Inception,
 
 [00:02:22] Norm:  
-Yeah. Yes. and very peculiar. This is the first Chris Nolan movie not a long time without his cinematographer Wally Pfister, who did Transcendence? And I think they should get back together and put each other back in line.
+Yeah. Yes. And very peculiar. This is the first Chris Nolan movie not a long time without his cinematographer Wally Pfister, who did Transcendence? And I think they should get back together and put each other back in line.
 
 [00:02:36] Adam:  
 I actually I thought this film was beautiful to look at. I really thought it was gorgeous, specifically the space stuff.
@@ -350,7 +350,7 @@ But I saw it coming from six. I saw it coming from the moment he started talking
 And I love that he monologues because he's been isolation for 10 years. It was that's psychology.
 
 [00:06:24] Adam:  
-Well, I don’t know. I get what you're saying. It was hilarious. and I actually that that puts a layer on it, which gives me more respect for it because I see the point of why he would be doing that. I just but at that point I was not along for the ride. Sorry,
+Well, I don’t know. I get what you're saying. It was hilarious. And I actually that that puts a layer on it, which gives me more respect for it because I see the point of why he would be doing that. I just but at that point I was not along for the ride. Sorry,
 
 [00:06:38] Will:  
 It was so heavy handed though, and it was like the moment he's like don't don't fix the robot, whatever you do, don't touch the memory banks. You're like well that name is going to go on a murdering spree. The point that it broke was when Anne Hathaway makes the pitch to go to her boyfriend's planet, and it’s like I don’t have science behind trying to save the whole human race. I just like love. And you’re just like, well, fuck right off.

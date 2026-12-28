@@ -635,7 +635,7 @@ The process is yeah. So I’m using these. These mechanical pencils I buy, Paper
 The ones that are yellow and they look like
 
 [00:13:01] Adam:  
-Yep. they look like pencils. Papermate, go get them. They buy them by the dozen. I have hundreds at any given point because I use them constantly.
+Yep. They look like pencils. Papermate, go get them. They buy them by the dozen. I have hundreds at any given point because I use them constantly.
 
 [00:13:22] Will:  
 There is always one in hand.

@@ -89,7 +89,7 @@ So we took over a bar in the corner of the Gaslamp.
 A terrific bar called Sidebar.
 
 [00:01:53] Will:  
-Wonderful bar. great, great. The people there were unbelievable. Super helpful.
+Wonderful bar. Great, great. The people there were unbelievable. Super helpful.
 
 [00:01:58] Adam:  
 That is actually that is yeah I want to just single that out because the staff at Sidebar could not have been more professional more on it. There was at no point was did I feel in any way like it was difficult to talk to the house. Fire marshal came through. They took care of stuff in an instant.

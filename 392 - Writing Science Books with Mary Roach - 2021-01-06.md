@@ -776,7 +776,7 @@ If you're pissing really hard, would that do it? And so was just I thought about
 Yes,
 
 [00:45:42] Mary Roach:  
-that's how we met. I wrote to you. I emailed you out of the blue.
+That's how we met. I wrote to you. I emailed you out of the blue.
 
 [00:45:47] Adam:  
 We Jamie and I took you out to lunch at Serpentine. Here on around the corner from the cave, and you, yeah, you told us that, and we, well, we ended up pitching it to Chris Hadfield
