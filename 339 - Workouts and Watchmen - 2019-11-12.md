@@ -359,19 +359,19 @@ Well, so that's basically what the Vive wireless is. It's like a big USB pack th
 Just not PSVR yet
 
 [00:08:02] Will:  
-yeah it'll come to PSVR and then also the Beat Saber 360 pack is supposed to hit sometime between now and December so
+Yeah it'll come to PSVR and then also the Beat Saber 360 pack is supposed to hit sometime between now and December so
 
 [00:08:09] Adam:  
-there is a brand new music pack for Beat Saber
+There is a brand new music pack for Beat Saber
 
 [00:08:11] Will:  
-yeah it's Rocket League sound Rocket League music it's good I don't know Monstercat
+Yeah it's Rocket League sound Rocket League music it's good I don't know Monstercat
 
 [00:08:15] Adam:  
 I played a couple of those that were really really fun
 
 [00:08:18] Norm:  
-this is the interesting thing like is EDM yours guys music
+This is the interesting thing like is EDM yours guys music
 
 [00:08:22] Will:  
 I like EDM but it's not something I listen to it's
@@ -821,7 +821,7 @@ Yeah, but he's having a lot of fun.
 Okay, so speaking of Doctor Manhattan,
 
 [00:22:11] Norm:  
-yeah,
+Yeah,
 
 [00:22:11] Adam:  
 I want to talk about the morning show with Reese Witherspoon and Jennifer Aniston.
@@ -833,10 +833,10 @@ Oh yeah,
 Because
 
 [00:22:17] Will:  
-and Steve Carell
+And Steve Carell
 
 [00:22:18] Adam:  
-and Steve Carell, but also Billy Crudup, who plays Doctor Manhattan in the Watchmen film.
+And Steve Carell, but also Billy Crudup, who plays Doctor Manhattan in the Watchmen film.
 
 [00:22:23] Will:  
 Oh, I didn't know he was in that. I haven't watched it yet.
@@ -1235,13 +1235,13 @@ Very frequently we get questions asked of us of what are the things to do and se
 You know what? I could do a two minute little quick rundown of a couple things that that are real highlights,
 
 [00:33:29] Norm:  
-and then we'll expand it next week.
+And then we'll expand it next week.
 
 [00:33:31] Adam:  
 My highlights are in advance. Got to book your tickets. Go to Alcatraz as advertised. It is one of the best half days you can spend visiting a historical site.
 
 [00:33:43] Will:  
-and do the audio tour.
+And do the audio tour.
 
 [00:33:44] Adam:  
 Do okay.

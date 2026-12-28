@@ -671,7 +671,7 @@ And that was the scene. Seven minutes of that scene. And Cameron Crowe, he said 
 Yeah,
 
 [00:44:11] Adam:  
-and getting rid of it was one of the hardest things he did. But in the DVD of Almost Famous, he includes the scene. But of course, he doesn't have the rights to put Stairway to Heaven on the DVD. So what they tell you to do is line up your CD player and press play right here, and you get to watch the scene play out with you supplying the music, and it is it's wonderful. And you also get why it doesn't work in the film.
+And getting rid of it was one of the hardest things he did. But in the DVD of Almost Famous, he includes the scene. But of course, he doesn't have the rights to put Stairway to Heaven on the DVD. So what they tell you to do is line up your CD player and press play right here, and you get to watch the scene play out with you supplying the music, and it is it's wonderful. And you also get why it doesn't work in the film.
 
 [00:44:38] Will:  
 Wow!

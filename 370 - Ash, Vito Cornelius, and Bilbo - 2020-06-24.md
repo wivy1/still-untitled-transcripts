@@ -557,7 +557,7 @@ I get that. I just can't watch it, but I also like. Schumacher's two Batman film
 Yeah. And I love the movie.
 
 [00:17:19] Adam:  
-just, by the way, one thing I love is that right after the second Batman film, Schumacher decided to go back to his roots and shoot a low-budget film with a then unknown actor named Colin Farrell.
+Just, by the way, one thing I love is that right after the second Batman film, Schumacher decided to go back to his roots and shoot a low-budget film with a then unknown actor named Colin Farrell.
 
 [00:17:31] Will:  
 I was going to, yeah.

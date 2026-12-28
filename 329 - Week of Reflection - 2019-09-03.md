@@ -497,7 +497,7 @@ Two level S's?
 Wow,
 
 [00:13:19] Adam:  
-on expert, which means I did not miss a single.
+On expert, which means I did not miss a single.
 
 [00:13:22] Will:  
 I can expert hundred dollar bills and whatever the second song is, and that's it.
@@ -539,7 +539,7 @@ I think that's a really neat little
 Subconsciously
 
 [00:14:29] Adam:  
-going on because they'll basically you'll always get to it the 20% mark. You'll always get to this crap that's too hard, and then it slows down and it kind of shows you how to do the crap that's too hard, so that when the crap comes up again, now you're ready with the ba ba ba ba ba ba ba.
+Going on because they'll basically you'll always get to it the 20% mark. You'll always get to this crap that's too hard, and then it slows down and it kind of shows you how to do the crap that's too hard, so that when the crap comes up again, now you're ready with the ba ba ba ba ba ba ba.
 
 [00:14:45] Will:  
 And that's the thing that it does too, as it progresses through the tracks on one difficulty level, especially with the first soundtrack.

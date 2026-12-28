@@ -311,7 +311,7 @@ Right. Murderers' row. That's a brilliant expression. We should keep that. We ha
 70 70. Well, that explains a lot,
 
 [00:10:46] Sam Farrell:  
-right? And then we cover the whole you know gamut from you know folk art, books, furniture, musical instruments, posters, paintings, movie props, and so there's that that sort of puzzle. Putting that puzzle together is one of the most fun. Other than the actual shoot day, that's one of the most fun days there is.
+Right? And then we cover the whole you know gamut from you know folk art, books, furniture, musical instruments, posters, paintings, movie props, and so there's that that sort of puzzle. Putting that puzzle together is one of the most fun. Other than the actual shoot day, that's one of the most fun days there is.
 
 [00:11:06] Norm:  
 And then when it comes to the shoot day, what does the layout of the space look like? We get glimpses of that in the show.
@@ -326,7 +326,7 @@ Oh wow!
 We're shooting museums, certainly. Mansions,
 
 [00:12:02] Adam:  
-houses of note.
+Houses of note.
 
 [00:12:02] Sam Farrell:  
 Yeah, houses of note. We went to a racetrack. We went to Churchill Downs, which was a lot of fun.
@@ -503,7 +503,7 @@ Yeah, and it's unbelievable. And if you can't get people to confess if they're b
 Well, so per your thing of being quiet, I interviewed Aasif Mandvi a couple years ago on stage, and he was talking about doing the away shoots for the Daily Show, which were was a format invented by Stephen Colbert, and so each time a new comedian producer would go off to do an away shoot for the first time, Stephen would sit them down and tell them the two important rules about doing that, and one is everyone loses 15 IQ points when you point a camera at them, and the other one was shut up and let them bury themselves. You just be quiet, as you can, and they will fill in the gaps. And then the last thing I remember, years ago, a friend of mine was owed money by a film company for writing a script, and they were like 10 months late in paying him. And his agent said, " Here's what you do: call the guy whose number you have and say, 'I'm wondering where my check is,' and then don't say another word in the phone call until he said something substantive. " And so my friend was like, " Oh, it's a violation of all the social norms." He was like, " Hey, Doug, I'm just wondering where my check is." And then there's this pause. It's like 10, 15 seconds long, and the Doug starts going, " I, I, I, I," and then
 
 [00:25:01] Norm:  
-because he can't hang up. Yeah, it's like a telemarketing thing.
+Because he can't hang up. Yeah, it's like a telemarketing thing.
 
 [00:25:03] Adam:  
 Totally amazing how effective that is.

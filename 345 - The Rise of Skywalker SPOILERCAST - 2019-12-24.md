@@ -287,7 +287,7 @@ So, I have no idea what they filmed with Carrie Fisher and how they were able to
 True.
 
 [00:05:22] Adam:  
-and how well that felt. All the performances were stunning. The music is actually some of the - it's like maybe my favorite Star Wars score ever.
+And how well that felt. All the performances were stunning. The music is actually some of the - it's like maybe my favorite Star Wars score ever.
 
 [00:05:30] Will:  
 It wraps up all of the best themes from all of the Star Wars movies. Like there's Duel of the Fates, there's Leia's theme, there's Luke's theme, there's the Imperial March. It's A plus. Like John if John Williams is

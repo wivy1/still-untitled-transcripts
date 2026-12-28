@@ -644,7 +644,7 @@ Clearly, whether that was the extant intention of Lindelof and his creative team
 Laurie Blake, doing a confessional, essentially
 
 [00:18:48] Adam:  
-doing a confessional from one of the Doctor Manhattan phone booths, and really giving you this top level monologue to frame the entire episode. It felt like an original Watchmen comic.
+Doing a confessional from one of the Doctor Manhattan phone booths, and really giving you this top level monologue to frame the entire episode. It felt like an original Watchmen comic.
 
 [00:18:59] Norm:  
 And as a as the joke, the comedian joke for that, the punchline happens in the finale.
@@ -1421,7 +1421,7 @@ I can't imagine the conversations on Dong Approval Day.
 Well, the actor
 
 [00:42:58] Will:  
-comes and opens a case, and he's like, " Okay, what do you think? What do you think, Mark Wahlberg?"
+Comes and opens a case, and he's like, " Okay, what do you think? What do you think, Mark Wahlberg?"
 
 [00:43:04] Adam:  
 It brings up a lot of questions, doesn't it? But yes, what is the actor's name that played Cal and Doctor?
@@ -1586,7 +1586,7 @@ How long are the spacesuits at MoMA at SF MoMA?
 It's through January, late January,
 
 [00:47:45] Will:  
-late January. Okay. So you still have time to take go over your holiday break. Check it out.
+Late January. Okay. So you still have time to take go over your holiday break. Check it out.
 
 [00:47:49] Adam:  
 The new wing of the San Francisco Museum of Modern Art is fantastic. There's some giant, magnificent Anselm Kiefer's in a room real near that. You'll get you get to see an entire Tom Sachs suit construction, all of the parts.

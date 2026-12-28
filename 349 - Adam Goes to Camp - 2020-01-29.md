@@ -341,10 +341,10 @@ And got on the first try.
 And we're she had a lot of patience with me. I was passing clubs with her after about 10 minutes, and I like there's I haven't talked about passing clubs on the podcast before. Okay, when you first get obsessed with juggling, you juggle three balls, and then you matriculate to clubs. Like learning anything, there's diminishing returns to the skill acquisition, right? The better you get, the slower your progress gets because
 
 [00:11:25] Will:  
-there's kind of plateaus, right? You get to mastery, and then you learn the new thing,
+There's kind of plateaus, right? You get to mastery, and then you learn the new thing,
 
 [00:11:28] Adam:  
-but then you bring in clubs, and it feels like this big leap ahead because your body takes it in, and you feel it, right? And then someone introduces you to passing, and the first time you pass a club, which is you throw it out of your formation away from you towards someone else, and you put your hand up, and a club lands in that hand. There's this way in which it feels you've already spent like years. Getting your body to understand these objects that are flying and kind of that presence of mind, and to have you break your formation and find a piece from outside your formation into it, it's like it's intoxicating. And it was beautiful. We sat there juggling in a crowded hallway for hours.
+But then you bring in clubs, and it feels like this big leap ahead because your body takes it in, and you feel it, right? And then someone introduces you to passing, and the first time you pass a club, which is you throw it out of your formation away from you towards someone else, and you put your hand up, and a club lands in that hand. There's this way in which it feels you've already spent like years. Getting your body to understand these objects that are flying and kind of that presence of mind, and to have you break your formation and find a piece from outside your formation into it, it's like it's intoxicating. And it was beautiful. We sat there juggling in a crowded hallway for hours.
 
 [00:12:07] Will:  
 There were four or five people at one time juggling and passing, and at one point there was like a three-way passing circle where like
@@ -737,10 +737,10 @@ I wanted. I just want to take it apart.
 It's literally like an eight track tape, but when you look at the tape, it's dimensional and it's
 
 [00:22:37] Will:  
-it's
+It's
 
 [00:22:38] Adam:  
-it's grooved and a needle reads a song signal off of it.
+It's grooved and a needle reads a song signal off of it.
 
 [00:22:41] Will:  
 Wow. So it's like a record but a tape.

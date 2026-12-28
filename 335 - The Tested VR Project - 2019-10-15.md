@@ -158,7 +158,7 @@ And you don't think about you don't have to worry about comfort.
 No, yeah,
 
 [00:11:25] Norm:  
-but we did that. We also put cameras on the other side of a lathe, right, where the person could never stand because it was it's floating above the lathe. But I think viewing it, your brain acclimates very well.
+But we did that. We also put cameras on the other side of a lathe, right, where the person could never stand because it was it's floating above the lathe. But I think viewing it, your brain acclimates very well.
 
 [00:11:38] Adam:  
 I agree. It totally does. The resolution of the current Iteration of VR does not allow for hyper; it's just not good enough for like super fine. Like I couldn't do a kit bashing video right now. It just it would be very hard for you to see the tips of my fingers and the little things I'm working on, and that required us for our builds to shoot some close-ups, and that engendered the question: How do you shoot a close-up in VR? What just do you blink and suddenly go closer? What is the language? So you put cameras around, and you also had a handheld to do punch-ins, knowing that maybe we could somehow use those. And I know that you ended up with the solution that you ended up with in the videos, which is just sort of fly in a card. But I'd love you guys to speak to the kind of the development of how the close-up works because I know it went through a bunch of different iterations.
@@ -218,7 +218,7 @@ Everything is shot essentially at chin level on a medium height person, and I th
 Adjusting their height down,
 
 [00:16:10] Norm:  
-which I don't know if that's true, but it's. No lateral movement either. But it's kind of just tilting down. But as long as the subject and as we're traveling around, like the one thing we told all the makers to do is please talk to the camera as if that's the person you're talking to. That helped really connect them, the viewer, to the content.
+Which I don't know if that's true, but it's. No lateral movement either. But it's kind of just tilting down. But as long as the subject and as we're traveling around, like the one thing we told all the makers to do is please talk to the camera as if that's the person you're talking to. That helped really connect them, the viewer, to the content.
 
 [00:16:29] Adam:  
 So this I'm going to drift quite far afield and get abstract here for a second, but I think it's important for young makers or filmmakers or listeners to the podcast who listen to this, who've seen our content. It's easy to look at the output of something that's polished and professional, which I feel like our videos really are, and think, oh well, that's how someone does that sort of thing. And the answer is, we figured it out on the fly. And truth be told, while there are brilliant people all around the world playing in this exact space and trying all sorts of different amazing things, all of us collectively are out at this precipice. And one of the things I said at the Oculus party was, I remember in film school we studied the Potemkin steps from Sergei Eisenstein's Battleship Potemkin, and we study that because it's the first time in film history, arguably, but that a filmmaker did a jump cut to explain action. You cut from these stairs to a woman with a bullet hole in her glasses, and you knew you saw a soldier shoot. You saw the bullet hole, and you knew she'd been shot. And that was the first time anyone figured that out in film that you could juxtapose these things, and your brain would fill in the rest. And here we are making these films, and you guys are doing the same kind of thing, like the card flying in. That may be something we're doing in 20 years. That it's just standard, or maybe there's a much better solution. This is this field we're in. So you know, if you're a maker and you're wondering what you can contribute to the world with your making, and you're thinking, " Well, everything's already been discovered, and everyone's really smart," it's like there's so many places to jump in and sort of like figure something out and tell a story in a different way that may radically give people a brand new way of looking at stuff.
@@ -353,7 +353,7 @@ Yeah,
 Field of view, and finally a way to display things that breaks borders. You know, that's the rectilinear framing that that we've been working with for so long. I mean, I think visual storytelling has almost always been framed. In theater, it's framed by
 
 [00:26:48] Adam:  
-the proscenium.
+The proscenium.
 
 [00:26:48] Eric Cheng:  
 Yeah, proscenium. So that concept is really well understood, and I think. Part of, you know, this development of storytelling in a new medium is about understanding what happens when you break through that frame framing.
@@ -560,7 +560,7 @@ But Eric, like you brought some of the cameras here,
 I did,
 
 [00:38:54] Norm:  
-and like I recognize some that I've used, but like, what are some of your experiences?
+And like I recognize some that I've used, but like, what are some of your experiences?
 
 [00:38:59] Eric Cheng:  
 But Joey, do you want to show the camera that was used to shoot Tested VR?
@@ -635,7 +635,7 @@ Yeah, and I think that's one of the things that we're looking forward to going f
 Right.
 
 [00:41:13] Eric Cheng:  
-and we are the sensors are just being integrated at a slower pace in this in this smaller area. But the newer cameras we're seeing are very good in low light, and they're also shooting at 60 frames a second. So we may not want to get into motion and 30 frames a second, 60 you know headset refresh rates in this discussion. But motion is another one of these issues, not just camera motion, but the subject motion. You know, if you're shooting at 30 frames a second and you walk across, the you know the walk next to the camera very close, people will see that as a stutter, and that's something that 60 frames a second helps with a lot.
+And we are the sensors are just being integrated at a slower pace in this in this smaller area. But the newer cameras we're seeing are very good in low light, and they're also shooting at 60 frames a second. So we may not want to get into motion and 30 frames a second, 60 you know headset refresh rates in this discussion. But motion is another one of these issues, not just camera motion, but the subject motion. You know, if you're shooting at 30 frames a second and you walk across, the you know the walk next to the camera very close, people will see that as a stutter, and that's something that 60 frames a second helps with a lot.
 
 [00:41:49] Norm:  
 Especially if we can't adjust the shutter, because we had no ND on.

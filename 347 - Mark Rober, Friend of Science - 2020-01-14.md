@@ -542,7 +542,7 @@ So the biggest advantage you have is that you've self produced all your stuff, r
 Yeah,
 
 [00:17:16] Adam:  
-because I've fixed. This authenticity problem in countless videos over the years. Here, let me do a piece of voiceover. We'll shoot one more stinger for this thing, and then we'll use this from the first cut, and it'll make it sing.
+Because I've fixed. This authenticity problem in countless videos over the years. Here, let me do a piece of voiceover. We'll shoot one more stinger for this thing, and then we'll use this from the first cut, and it'll make it sing.
 
 [00:17:25] Mark Rober:  
 Okay, good.

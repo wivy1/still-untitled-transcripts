@@ -494,16 +494,16 @@ Yeah, I mean. I've had bad cameramen who didn't care about, and by bad, I only m
 Yeah,
 
 [00:21:15] Adam:  
-and that's not they don't have to. That's not the job requirement, but man, it makes the product so much better when it's there.
+And that's not they don't have to. That's not the job requirement, but man, it makes the product so much better when it's there.
 
 [00:21:20] Will:  
 Well, I mean, and having somebody who shoots and edits makes a big difference. Even if they're not going to be the editor,
 
 [00:21:20] Adam:  
-no,
+No,
 
 [00:21:27] Will:  
-but having them think about how the edit's going to go together as they're shooting
+But having them think about how the edit's going to go together as they're shooting
 
 [00:21:29] Adam:  
 Yes.

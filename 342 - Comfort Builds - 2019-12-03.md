@@ -509,10 +509,10 @@ Is the final season. I think this is season six.
 Jesus,
 
 [00:16:04] Jen Schachter:  
-they get because they break it into parts, so it'll be like part five A and B. So I'm not sure if this is five B or six, but
+They get because they break it into parts, so it'll be like part five A and B. So I'm not sure if this is five B or six, but
 
 [00:16:09] Adam:  
-got it.
+Got it.
 
 [00:16:09] Jen Schachter:  
 Yeah, check it out from the beginning if you haven't watched it yet.
@@ -965,7 +965,7 @@ Could be.
 I don't think you need a cover at all. It's so inviting. The Cricut sits. The machine sits on top of this cart. It nestles in, and you have these handles on the side, and it unfolds because the way it works is like you flip open the lid, and you then put on your vinyl sheet, 12 by up to 12 by 24, and it's inviting to use the way it's set up. Yeah,
 
 [00:32:17] Adam:  
-we're gonna do a video on it. We're gonna have you walk through and do a little project because yeah, it's a great cart. It's just fabulous.
+We're gonna do a video on it. We're gonna have you walk through and do a little project because yeah, it's a great cart. It's just fabulous.
 
 [00:32:23] Norm:  
 And Adam, last week while we were out on Thanksgiving break, you spent some time in the shop, and we'll again have a video on this. But you were delighted by a little project you made, a lantern project.

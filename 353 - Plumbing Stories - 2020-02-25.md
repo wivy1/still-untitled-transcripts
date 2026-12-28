@@ -1373,7 +1373,7 @@ New episode of Tech Pod is out this week. It's a Q and A episode. We've done we 
 Yeah,
 
 [00:34:09] Will:  
-and how things have changed and watch what's gotten better and what's gotten worse. As Microsoft went from selling a packaged good that you can install on your computer to shipping a software as a service that is maybe not as awesome as just buying a thing and maybe not being the customer. So anyway, you can find that at techpod.content.town.
+And how things have changed and watch what's gotten better and what's gotten worse. As Microsoft went from selling a packaged good that you can install on your computer to shipping a software as a service that is maybe not as awesome as just buying a thing and maybe not being the customer. So anyway, you can find that at techpod.content.town.
 
 [00:34:28] Norm:  
 Cool. All right, we'll be back next week. Thanks for listening.

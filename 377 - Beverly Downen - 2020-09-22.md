@@ -290,7 +290,7 @@ Yeah. The hero photo pose that comes out of those of that experimentation,
 Yeah,
 
 [00:25:09] Beverly:  
-yeah.
+Yeah.
 
 [00:25:09] Norm:  
 And that's part of the energy of it all. That tension of like we have this much time to shoot. The costume is only going to hold up for this long.

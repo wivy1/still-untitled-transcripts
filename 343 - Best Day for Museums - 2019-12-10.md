@@ -365,7 +365,7 @@ And they've done it. They've done it. I mean, these movies are.
 Bruce Willis is tired of talking about Die Hard,
 
 [00:07:35] Adam:  
-and they rely. It's a very behind the music kind of format. The narrator redounds to like puns repeatedly, which is fine.
+And they rely. It's a very behind the music kind of format. The narrator redounds to like puns repeatedly, which is fine.
 
 [00:07:47] Norm:  
 It's I love the '80s. It's like that when VH1 used to do those shows. It's like that produced by Netflix. It gives you like now more so than ever, gives great like contextual awareness of what. The public perceptions of those films were like.
@@ -530,7 +530,7 @@ Yes, it's going to come to me. I thought that was exactly five minutes from now.
 Five minutes after we start recording,
 
 [00:11:25] Norm:  
-right? Right. Doctor Manhattan. This
+Right? Right. Doctor Manhattan. This
 
 [00:11:27] Adam:  
 I did watch. I did watch the latest Watchmen.
@@ -776,7 +776,7 @@ But still, this city official was so difficult to deal with. They were like, " Y
 Yeah.
 
 [00:18:23] Adam:  
-to shoot on a street," and they kept raising the number. It was clear that they didn't want us to film, and we kept on our producing production team. Mythbusters were so good; we kept getting
+To shoot on a street," and they kept raising the number. It was clear that they didn't want us to film, and we kept on our producing production team. Mythbusters were so good; we kept getting
 
 [00:18:33] Will:  
 All the permissions.

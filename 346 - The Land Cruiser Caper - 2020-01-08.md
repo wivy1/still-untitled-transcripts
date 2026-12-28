@@ -758,10 +758,10 @@ It's a remarkable piece of choreography on its whole, and also when you get into
 I love it.
 
 [00:17:32] Adam:  
-all three times he sings, it's effectively the same. It's
+All three times he sings, it's effectively the same. It's
 
 [00:17:35] Will:  
-the same song, yeah.
+The same song, yeah.
 
 [00:17:36] Adam:  
 But when you see it on stage, what King George does with those songs is thrilling and hilarious and disturbing and amazing.
@@ -1880,7 +1880,7 @@ That's a lot of catch up.
 Yeah, no, it's there's been a lot going on,
 
 [00:48:39] Norm:  
-and there's a lot going on. We filmed a bunch of stuff, so already we kicked off the year with the One Day Build. We'll grab another one next week, and the project that we've been hinting at that I think we're going to be unveiling that in like two weeks time.
+And there's a lot going on. We filmed a bunch of stuff, so already we kicked off the year with the One Day Build. We'll grab another one next week, and the project that we've been hinting at that I think we're going to be unveiling that in like two weeks time.
 
 [00:48:53] Adam:  
 Ooh. Also, we are going to start putting up more videos about tips and tricks I have about stuff that I use in the shop. If there are tools. Or items, or objects, or even processes that you've seen, on Tested, that you're curious about, and you'd like me to do a small video explainer, let us know in the comments. Because yeah, I'm having a lot of fun. We're shooting a whole bunch of these this, over the next few months.

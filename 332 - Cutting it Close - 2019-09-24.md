@@ -188,7 +188,7 @@ And it's recorded live.
 Yeah,
 
 [00:05:40] Will:  
-just unlike, yeah, unlike Terry Gross's show, which is recorded and then edited over, I assume, a period of days or weeks. He shoots it live, so it's a high wire, and it's. I think it's like I love a live interview. It's really exciting and really, really.
+Just unlike, yeah, unlike Terry Gross's show, which is recorded and then edited over, I assume, a period of days or weeks. He shoots it live, so it's a high wire, and it's. I think it's like I love a live interview. It's really exciting and really, really.
 
 [00:05:52] Adam:  
 For anybody that's and to talk about the live, it's live to tape.
@@ -1013,7 +1013,7 @@ Yeah,
 Yeah. Because like all of the other places he's played, like I can't remember the name of that movie that was he was the sinister suburb suburbs guy. War
 
 [00:27:00] Norm:  
-of the Worlds.
+Of the Worlds.
 
 [00:27:01] Will:  
 No, no, no, no. It was like a taut psychological thriller.
@@ -1031,7 +1031,7 @@ Yeah.
 He's played
 
 [00:27:09] Adam:  
-especially in War of the Worlds. He's terrifying.
+Especially in War of the Worlds. He's terrifying.
 
 [00:27:11] Will:  
 Yeah. And he's just such a. Feckless goofball,

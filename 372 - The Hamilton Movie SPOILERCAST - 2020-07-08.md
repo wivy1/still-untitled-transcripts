@@ -191,7 +191,7 @@ And that's where they can actually, when you see some more dynamic camera moveme
 Dude.
 
 [00:09:52] Norm:  
-jazzy song. And so you get some more, you know, a dance with the camera person and Leslie Odom Jr. That was a great use of that. One thing.
+Jazzy song. And so you get some more, you know, a dance with the camera person and Leslie Odom Jr. That was a great use of that. One thing.
 
 [00:10:02] Adam:  
 Go ahead. Sorry,
@@ -287,10 +287,10 @@ And that was wonderful. And then in addition to that for people who got to see t
 Yes.
 
 [00:13:34] Norm:  
-version of that song versus the like the resilience and
+Version of that song versus the like the resilience and
 
 [00:13:39] Adam:  
-absolutely
+Absolutely
 
 [00:13:39] Norm:  
 Right. And
@@ -674,7 +674,7 @@ and help inform the way that they were playing it to the camera, and in Once Upo
 No, oh my God, we'll have to save that for a future podcast. I love that one too. Jill getting off the train and that long shot where she sees the furniture off the side of the tracks, goes through the building, and the camera goes up. It's like that is a bit what a reveal, and the music. Perfect for that. Yeah,
 
 [00:35:29] Adam:  
-you know who was a stuntman on? I probably said this the last time we talked about this. John Landis was a stuntman on that film.
+You know who was a stuntman on? I probably said this the last time we talked about this. John Landis was a stuntman on that film.
 
 [00:35:36] Norm:  
 I think he mentioned that. Yes. Yeah, I think his scene was cut out of the movie. I want to say, but he is like there very briefly, or he's actually a title. He's a credit.
@@ -713,7 +713,7 @@ Wow! All right, we'll include that link also.
 Absolutely
 
 [00:37:52] Norm:  
-below, but yeah, let us know what you thought of the Hamilton film. Go watch Once Upon a Time in the West.
+Below, but yeah, let us know what you thought of the Hamilton film. Go watch Once Upon a Time in the West.
 
 [00:38:00] Adam:  
 Go just watch it and say thank you in the comments because it's really a masterwork. It's truly amazing. And yeah, we'd love to hear what your favorite Ennio Morricone song or piece of music is, especially if it's not, if it's something that most people don't know about. We'd love to expand our Morricone horizons.
