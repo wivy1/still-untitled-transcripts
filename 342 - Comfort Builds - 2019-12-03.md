@@ -1076,13 +1076,13 @@ what I did here on my neck. Yeah.
 So yeah, like Eastern Promises is a great movie that plays with that iconography a lot. I still need some. I have some work to do to get this box.
 
 [00:39:16] Norm:  
-I also like that you've appropriately teased it, where you haven't actually described the box. I'm really curious for listeners out there what they think your interpretation of that box.
+I also like that you've appropriately teased it, where you haven't actually described the box. I'm really curious for listeners out there what they think your interpretation of that box—
 
 [00:39:25] Adam:  
 Yeah,
 
 [00:39:25] Norm:  
-Looks like
+Looks like.
 
 [00:39:26] Adam:  
 I am curious too.

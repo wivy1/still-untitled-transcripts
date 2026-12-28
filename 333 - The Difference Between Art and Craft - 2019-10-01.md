@@ -377,7 +377,7 @@ Yeah.
 Well, and in a film, if you have a glove with mechanics in it, they're going to have a special glove for that close up, and a cosplayer has to wear that thing all day long. They like, yeah.
 
 [00:16:40] Will:  
-It's funny because it's it started to go the other way now too. Like when you go and look at if you ever get a chance to go and look at one of the Game of Thrones. Costume exhibitions, absolutely go do it because when the work that they put into those clothes
+It's funny because it's it started to go the other way now too. Like when you go and look at if you ever get a chance to go and look at one of the Game of Thrones costume exhibitions, absolutely go do it because when the work that they put into those clothes
 
 [00:16:52] Adam:  
 Yeah.

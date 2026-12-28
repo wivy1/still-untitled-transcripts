@@ -431,7 +431,7 @@ Ballet,
 Ballet, and real dancing. But he blew out his knee playing football in high school, and so he doesn't like to dance. So there's a lot of coverage of the fact that he was like in serious pain for a good portion of filming.
 
 [00:10:12] Will:  
-Was that Patrick Patrick Swayze's breakout?
+Was that Patrick Swayze's breakout?
 
 [00:10:15] Adam:  
 No, that's post Roadhouse. Isn't it?

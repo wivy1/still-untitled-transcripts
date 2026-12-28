@@ -419,7 +419,7 @@ I was thinking, when we’re there, I’m like, He seems pretty chill, but I'll 
 Like we should have my wife on the podcast. She's like, " This is what he's really like during this week, where I am not chill. I'm not chill. I'm just like curled up, curled up in fetal position. No, but I've had an exceptional thing. I'll just tell you how how I've I bounded back and forth really briefly. So, opening event of the festival was I interviewed Walter Isaacson, who wrote the Steve Jobs autobiography. I interviewed him about his new book about Da Vinci.
 
 [00:16:03] Adam:  
-Didn’t he write the Benjamin Franklin biography a long time ago.
+Didn’t he write the Benjamin Franklin biography a long time ago?
 
 [00:16:05] Kishore:  
 Yeah, Ben Franklin, Henry Kissinger. He wrote one on Einstein. He's so he's like. Clearly, he has a slight theme going on.

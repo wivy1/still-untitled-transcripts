@@ -611,7 +611,7 @@ No,
 Okay.
 
 [00:13:06] Norm:  
-But sounds like a name of the actor.
+But sounds like a name of an actor.
 
 [00:13:09] Adam:  
 He's. It's beautifully directed. It's really, really fun, and it's it like yeah.

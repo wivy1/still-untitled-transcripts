@@ -383,7 +383,7 @@ You're doing a writer's version of what everyone in LA does because no one in LA
 Exactly. And you spend two years on a book. Well, some people spend two years on a book or more or less, whatever you spent, however it came out. He was just a big chunk of you there, and then somebody comes and shits on it. You're like, oh, really? Did you need to do that? That wasn't nice.
 
 [00:26:03] Norm:  
-Then you're asked to take out to condense it into one fourth the length. Right?
+And then you're asked to take out, to condense it into one fourth the length, right?
 
 [00:26:07] Mary Roach:  
 That's right. Exactly.
