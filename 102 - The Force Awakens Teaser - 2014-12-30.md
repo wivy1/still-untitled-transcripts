@@ -110,7 +110,7 @@ Uh, no, it's on Lake Erie.
 Lake Erie.
 
 [00:01:18] Norm:  
-Oh, it's even better. It’s, yeah, it definitely feels like a coastal city. You're one of the greats.
+Oh, it's even better. It’s, yeah, it definitely feels like a coastal city, and one of the greats.
 
 [00:01:22] Frank:  
 Right across the lake is Canada, Canadia,
