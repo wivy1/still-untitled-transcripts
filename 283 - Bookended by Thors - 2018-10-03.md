@@ -899,7 +899,7 @@ Are you going to? Are you just going to list them?
 We're gonna.
 
 [00:28:04] Adam:  
-And then we're going to rank them out later?
+And then we can argue them out later?
 
 [00:28:05] Norm:  
 Oh no, no, no, no.
