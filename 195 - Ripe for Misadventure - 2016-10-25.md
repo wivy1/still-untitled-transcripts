@@ -488,12 +488,12 @@ I don't think it was quite that far back ago, Norm. I mean, I think it was '90s.
 Yeah, Norm doesn't remember. Norm doesn't remember the '90s. I don't remember. It's for me like if your expectation if you go if you watch a trailer for Con Air and you think oh man that looks like it's going to be a really You know, a heavy think piece with a lot of character development, and we're going to go on a spiritual journey with Nick Cage through the Con Air. Then you're going to be disappointed. Yeah,
 
 [00:15:01] Adam:  
-It's not high art, but it's wonderful. There's somebody did a beautiful article defending the acting of Nicolas Cage, and they it might have been a BuzzFeed article.
+It's not high art, but it's wonderful. There's somebody did a beautiful article defending the acting of Nicolas Cage, and it might have been a BuzzFeed article.
 
-[00:15:01] Norm:  
+[00:15:10] Norm:  
 Okay.
 
-[00:15:01] Adam:  
+[00:15:11] Adam:  
 Looking back at his whole oeuvre, and one movie they singled out was a movie actually some friends of mine worked on in New York back in the '80s was the vampire pick, Vampire’s Kiss.
 
 [00:15:26] Norm:  

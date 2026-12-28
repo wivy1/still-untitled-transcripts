@@ -956,7 +956,7 @@ Oh god, it's so nice when things work the way they're supposed to.
 It is. It is absolutely.
 
 [00:32:24] Norm:  
-There is Black Friday coming up, and Thanksgiving. It's the holidays. Are you guys doing your shopping for yourself, or are things, or things that you've eyed this year, things that you're going to look forward to getting for people?
+There is Black Friday coming up, and Thanksgiving. It's the holidays. Are you guys doing shopping for yourself, or are things, or things that you've eyed this year, things that you're going to look forward to getting for people?
 
 [00:32:34] Adam:  
 Ah, that is a really good question. I haven't even engaged with Christmas yet.

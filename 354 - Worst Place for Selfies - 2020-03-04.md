@@ -38,7 +38,7 @@ Can I tell you that 99pi in the last couple of weeks has had some freaking pheno
 This is the podcast 99% Invisible,
 
 [00:00:57] Adam:  
-Hosted by our friend Roman Mars, a super important podcast. If you don't know about it, and you're Like interested in podcasts that are variegated with tons of interesting content and just they don't overstay their welcome one minute. It's just there as long as they need to be.
+Hosted by our friend Roman Mars, a super important podcast. If you don't know about it, and you're like interested in podcasts that are variegated with tons of interesting content and just they don't overstay their welcome one minute. It's just there as long as they need to be.
 
 [00:01:12] Will:  
 The perfect level of tightness.

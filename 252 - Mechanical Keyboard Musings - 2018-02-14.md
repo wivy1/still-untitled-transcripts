@@ -269,7 +269,7 @@ For my laptop,
 Yeah,
 
 [00:07:32] Adam:  
-And I'm having trouble with signal to noise ratio online for what is going to be the thing that satisfies.
+And I'm having trouble with the signal to noise ratio online for what is going to be the thing that satisfies.
 
 [00:07:39] Norm:  
 Yep,

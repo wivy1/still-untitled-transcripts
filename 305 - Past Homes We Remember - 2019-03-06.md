@@ -1201,10 +1201,10 @@ Yeah,
 [00:33:10] Will:  
 There's a half of the lake that there's no motorboats and there's not really accessible by land, so you can load up a canoe with your stuff and kayak back there. It's super easy and really nice, and you don't have to deal with waves and salt water and stuff.
 
-[00:33:10] Norm:  
+[00:33:27] Norm:  
 Oh, lovely.
 
-[00:33:10] Will:  
+[00:33:28] Will:  
 Yeah,
 
 [00:33:28] Adam:  

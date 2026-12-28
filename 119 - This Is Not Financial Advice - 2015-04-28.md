@@ -94,7 +94,7 @@ But then, so then the thing that gets me is golf courses.
 [00:01:31] Norm:  
 Yeah.
 
-[00:01:31] Adam:  
+[00:01:32] Adam:  
 Right, like they're still going.
 
 [00:01:34] Norm:  
@@ -296,13 +296,13 @@ I learned that in Boy Scouts.
 What insurance?
 
 [00:06:39] Norm:  
-No, the personal finance.
+No, in a personal finance.
 
 [00:06:41] Adam:  
 True that.
 
 [00:06:42] Norm:  
-No, there was a. One of the merit badges.,
+No, there was a... One of the merit badges.
 
 [00:06:43] Will:  
 We had the management badge.

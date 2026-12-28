@@ -1562,7 +1562,7 @@ It's fabulous. It is a parable for it's in the same way that Seveneves and Auror
 I've never, I haven't read Aurora.
 
 [00:36:22] Will:  
-Okay, so Aurora is notable because it's basically the Kim Stanley Robinson is a noted environmentalist. Writes a lot of science fiction based on hey, we need to take care of our stuff because we get one chance at this.
+Okay, so Aurora is notable because it's basically the Kim Stanley Robinson is a noted environmentalist, writes a lot of science fiction based on hey, we need to take care of our stuff because we get one chance at this.
 
 [00:36:33] Adam:  
 By the way,

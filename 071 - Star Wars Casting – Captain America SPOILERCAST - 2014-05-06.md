@@ -697,10 +697,10 @@ He is probably the villain.
 [00:16:23] Adam:  
 Including R2-D2 in the crate, and I have personally packed R2-D2 into that crate.
 
-[00:16:23] Will:  
+[00:16:28] Will:  
 Wow.
 
-[00:16:23] Adam:  
+[00:16:29] Adam:  
 That is the -
 
 [00:16:29] Will:  

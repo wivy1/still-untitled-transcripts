@@ -85,7 +85,7 @@ Wow. Wow.
 [00:01:33] Adam:  
 Yeah.
 
-[00:01:33] Will:  
+[00:01:34] Will:  
 Those back and forth days are kind of terrible in my experience, but also if you just stay on Pacific time and it kind of doesn't matter. It's just a lot of time in the airplane.
 
 [00:01:42] Adam:  

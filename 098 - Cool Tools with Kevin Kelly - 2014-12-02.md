@@ -1352,7 +1352,7 @@ You can get them at any beauty store.
 Really?
 
 [00:45:34] Kevin:  
-Yeah. Yeah. And they have a little bit of a grip at the end, and they're very very sharp. Meaning, I mean, that they're very very fine, so so you can pick up things with great precision.
+Yeah. Yeah. And they have a little bit of a grip at the end, and they're very very sharp. Meaning, I mean, that they're very very fine, so you can pick up things with great precision.
 
 [00:45:47] Adam:  
 You can pull out the smallest splinters,

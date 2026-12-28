@@ -1055,7 +1055,7 @@ Managing stuff like that with large clear bins from the container store, really,
 Oh yeah. Sorting.
 
 [00:37:21] Adam:  
-Sorting with clear bins. I can't stress enough how much better clear bins, clear stacking bins, while a little you know lightweight and can be damaged easily, right? Because that stuff shatters, is a phenomenal way to keep projects current. Because when you put them in a, everything that goes into a file box disappears.
+Sorting with clear bins. I can't stress enough how much better clear bins, clear stacking bins, while a little you know lightweight and can be damaged easily, right? Because that stuff shatters, is a phenomenal way to keep projects current. Because everything that goes into a file box disappears.
 
 [00:37:39] Will:  
 Yeah.

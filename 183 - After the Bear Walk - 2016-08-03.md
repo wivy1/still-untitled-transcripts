@@ -797,7 +797,7 @@ Yeah.
 There's one that's a war soldier soldiers war thing, and the Expanse. I get the feeling that that's the direction they're going with the Expanse because like there's a colonist one, there's a there's the fighting the well there's the first season.
 
 [00:19:27] Adam:  
-Well, there's so much science fiction DNA in the show. They quote Blade Runner all the time. Of course, BSG is is deep embedded in that. But the thing that's really wonderful is the physics are really tight.
+Well, there's so much science fiction DNA in the show. They quote Blade Runner all the time. Of course, BSG is deep embedded in that. But the thing that's really wonderful is the physics are really tight.
 
 [00:19:39] Will:  
 It's dirty hard sci. It's really really hard sci-fi in a dirty universe.
