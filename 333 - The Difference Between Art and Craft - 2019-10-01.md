@@ -353,7 +353,7 @@ Well, it's funny because it's like even as even when we started Tested, I rememb
 Mass Effect rifles.
 
 [00:14:54] Will:  
-Mass Effect rifles, yeah. And I was like, I don't know about this cosplay stuff. This seems a little weird. And that was in 2010, probably. And then you started going around and it's just been a wave over the last nine years that's grown and grown until like you know my parents know what cosplay is and are like sending me pictures of cosplay stuff.
+Mass Effect rifles, yeah. And I was like, I don't know about this cosplay stuff. This seems a little weird. And that was in 2010, probably. And then you started going around and it's just been a wave over the last nine years that's grown and grown and grown until like you know my parents know what cosplay is and are like sending me pictures of cosplay stuff.
 
 [00:15:13] Adam:  
 And more than like at one point, one of the costumes was a beautiful mermaid costume, really really gorgeous with silicone scales,

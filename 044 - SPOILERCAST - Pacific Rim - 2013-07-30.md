@@ -980,7 +980,7 @@ Oh, and well, yeah, and then the post credit thing was where's my other shoe? It
 And what I hope is that people, if they watch Pacific Rim and like it, they go back and watch Hellboy again and Hellboy one and two.
 
 [00:27:36] Adam:  
-It's funny because film critics, when they start talking about it, they always bring up Pan's Labyrinth. They say Guillermo del Toro directed Pan's Labyrinth, and then they say. And the Hellboy movies, and then I've heard at least three different critics go, which are really much better than you think they are. If you should go back and take a look at them, which is, I mean, I love that was, I love Hellboy, I love the Hellboy movies, absolute unadulterated affection for those movies.
+It's funny because film critics, when they start talking about it, they always bring up Pan's Labyrinth. They say Guillermo del Toro directed Pan's Labyrinth, and then they say, "And the Hellboy movies," and then I've heard at least three different critics go, which are really much better than you think they are. If you should go back and take a look at them, which is, I mean, I love that was, I love Hellboy, I love the Hellboy movies, absolute unadulterated affection for those movies.
 
 [00:28:03] Will:  
 I guess that's it.

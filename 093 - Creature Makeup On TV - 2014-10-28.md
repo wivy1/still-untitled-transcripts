@@ -410,7 +410,7 @@ How do you?
 I had to applaud his honesty instead of being because on the other front, there was another guy I ran into who was just shitty when you draped drifted into his territory. I won't say anything more than that because it was really these are outliers, right? Yeah. But he had a thing. He got hired for a lot, and if you did anything approaching that material, he'd be really uncomfortable about it.
 
 [00:10:43] Will:  
-But I mean, that seemed like the kind of the status quo for the effects industry for a long time up until. Fairly recently, right? Like people, like if somebody figured out a new way to make the foam look shiny and metallic, then they would not they wouldn't share that because that's a competitive advantage.
+But I mean, that seemed like the kind of the status quo for the effects industry for a long time up until fairly recently, right? Like people, like if somebody figured out a new way to make the foam look shiny and metallic, then they would not they wouldn't share that because that's a competitive advantage.
 
 [00:11:02] Adam:  
 There are still some secretive techniques. I know of people who work at some big shops and there are technologies that I know about that even the people within those shops have specifically signed a piece of paper saying we can't talk about the fact that we use that technology.

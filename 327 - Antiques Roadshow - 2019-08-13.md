@@ -299,7 +299,7 @@ Wow!
 And this is not even something that appeared on camera.
 
 [00:09:19] Adam:  
-Yeah, no, that doesn't sound unreasonable. Given props from Raiders, command a really high price on the prop market, and something like that, if it had a unbroken provenance, then absolutely, it would be a amazing piece to have collected.
+Yeah, no, that doesn't sound unreasonable. Given that props from Raiders command a really high price on the prop market, and something like that, if it had a unbroken provenance, then absolutely, it would be a amazing piece to have collected.
 
 [00:09:34] Will:  
 How? What? I mean, one of the things always amazes me about about Roadshow is that you all always have like the breadth of knowledge of the experts that you have evaluating pieces is just astounding. Like, do you bring different? I mean, since you can get anything anywhere, I guess you have to bring just a general group of folks everywhere you go, right?
