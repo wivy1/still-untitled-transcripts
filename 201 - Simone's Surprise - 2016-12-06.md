@@ -299,10 +299,10 @@ So there was a segue in there somewhere.
 We promised. We promised last week that Simone would tell a story, and let me just preface this story by saying I found Simone's amazing videos online, and then we started corresponding, and you became part of the tested family, and then you moved to San Francisco, and you were here for like two months before you revealed to me this story. Which I found astounding that you could keep it to yourself for that long.
 
 [00:09:16] Simone:  
-I was worried I was going to insult you. You
+I was worried I was going to insult you.
 
 [00:09:19] Adam:  
-Never know.
+You never know.
 
 [00:09:21] Will:  
 Were you like following him down the mission one day or something?

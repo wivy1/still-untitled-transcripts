@@ -296,7 +296,7 @@ So for each recipe, there is two things going on. On one. There's just the recip
 We tried starting at a high temperature and coming down to a low to finish. We tried low the whole way through. They go through. They go through not just what they ended up with, but their whole testing process. So you understand, and they explain the science of what they found
 
 [00:08:26] Adam:  
-In terms of both the technique, the texture, and the taste. So you can look cooking on one level can be quite easy. It can be like baking. You just follow a recipe and do what the recipe say. And different cookbooks are better and worse at writing a recipe that's easy to follow and delivers a result.
+In terms of both the technique, the texture, and the taste. So, look, cooking on one level can be quite easy. It can be like baking. You just follow a recipe and do what the recipes say. And different cookbooks are better and worse at writing a recipe that's easy to follow and delivers a result.
 
 [00:08:42] Will:  
 Well, at that level, the difficulty comes in understanding decoding the lingo. So knowing that a julienne is a thin sliced chop of whatever,

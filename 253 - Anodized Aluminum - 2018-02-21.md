@@ -371,7 +371,7 @@ Like especially the promises, like all these amazing technologies, or like here'
 Here's a cooler with a blender and a chill pad,
 
 [00:11:00] Norm:  
-Like a new cassette tape player that's going to you know bring back analog or something. Like the things that people typically share are sometimes too. Too good to be true. Many, many times
+Or like a new cassette tape player that's going to you know bring back analog or something. Like the things that people typically share are sometimes too. Too good to be true. Many, many times
 
 [00:11:10] Will:  
 It turns out in this country we might have a problem with people and their understanding of media and their critical analysis of media. Who knew?

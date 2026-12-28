@@ -101,7 +101,7 @@ So the blog post is a good good you mentioned that they're up pretty much every 
 Yeah. My mom. My mom reminded me after reading that that my dad actually drove a tank when he was stationed in the Army in Germany in the late '40s, early '50s, and he loved driving a tank.
 
 [00:04:49] Norm:  
-And you've been going to thrift stores. There've been flea markets. Some places have been more fruitful than others. Since we've seen you last, have there been places that you really surprised you, or things that you've seen that you didn't really expect to see on the road that you really enjoyed?
+And you've been going to thrift stores. There've been flea markets. Some places have been more fruitful than others. Since we've seen you last, have there been places that really surprised you, or things that you've seen that you didn't really expect to see on the road that you really enjoyed?
 
 [00:05:06] Adam:  
 Well, since you've seen me last, Thanksgiving happened, and Thanksgiving. Since there was some travel both before and after by plane, we went into Canada for most of the Thanksgiving week, and in Canada it was freezing, freezing cold. And with Thanksgiving and the hotel stuff that we're doing, I didn't get out very much. So now we just came back last night on the plane from Regina to Minneapolis. Though our flight was delayed a little bit, I woke up nice and early this morning, so I've actually been able to get some time out today. I went and bought some books for Christmas presents.
