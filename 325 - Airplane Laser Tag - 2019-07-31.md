@@ -226,7 +226,7 @@ This is a van that was a London bus that was turned into a transport vehicle, bu
 [00:10:11] Adam:  
 And he did the trans. He did the transformation. So he took a London bus and then painted it the correct color and then overpainted it olive green so that the original bus color was showing through.
 
-[00:10:20] Unknown speaker (Norm or Zach):  
+[00:10:20] Zach:  
 I mean, it's all about the experience. Yes. That's the whole thing. It's from the moment you walk in that door,
 
 [00:10:25] Adam:  

@@ -319,7 +319,7 @@ And that's the thing. It's not what the circumstance is. It's the duration of th
 [00:19:46] Unknown speaker (Adam or Will):  
 You know, we're
 
-[00:19:47] Unknown speaker (Will or Norm):  
+[00:19:47] Will:  
 noticing. Oh, go ahead, Adam.
 
 [00:19:49] Adam:  

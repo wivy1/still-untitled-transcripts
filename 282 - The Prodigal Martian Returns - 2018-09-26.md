@@ -352,11 +352,11 @@ That's right,
 [00:06:43] Adam:  
 and it's where Tony Stark's dad did a lot of work.
 
-[00:06:46] Unknown speaker:  
-Yeah, yeah, the Stark Expo. Stark Expo
+[00:06:46] Norm:  
+Yeah, yeah, the Stark Expo.
 
 [00:06:48] Will:  
-happened there way back in '56.
+Stark Expo happened there way back in '56.
 
 [00:06:50] Norm:  
 But while like New York Comic Con and San Diego Comic Con. Are also widely different because they're just different organizations. Maker Faire thinks of these as different flagships. Also, New York is World Maker Faire, while the San Mateo one is the home base. And one, it's they curate different types of projects that are shown. It's not it's different different place, different projects, and different people. And so it's a whole different flavor.
