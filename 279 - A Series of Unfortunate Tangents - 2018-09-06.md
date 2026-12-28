@@ -1193,7 +1193,7 @@ It's just a better movie than it is a Jack Reacher.
 Chris McQuarrie talks about how the fan service he did in that movie goes completely unappreciated. Like, there's a scene where Tom Cruise has changed out of his clothes, and every scar is a from a scar from an old Jack Reacher book.
 
 [00:28:51] Adam:  
-And by the way, I just read the Reacher book that the first Jack Reacher movie is from, and it is an incredibly faithful adaptation. Of that book, including dialogue and story beats, they compress a few characters for brevity's sake. That all makes it's actually a wonderful class in how to take a book and turn it into a movie, and the kind of efficiencies that you need to achieve.
+And by the way, I just read the Reacher book that the first Jack Reacher movie is from, and it is an incredibly faithful adaptation of that book, including dialogue and story beats. They compress a few characters for brevity's sake. That all makes it's actually a wonderful class in how to take a book and turn it into a movie, and the kind of efficiencies that you need to achieve.
 
 [00:29:13] Norm:  
 And all people focus on is Tom Cruise isn't you know six foot five or something.

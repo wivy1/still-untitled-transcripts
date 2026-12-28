@@ -70,7 +70,7 @@ Good for you.
 [00:00:52] Norm:  
 It was a good Oscars.
 
-[00:00:52] Will:  
+[00:00:56] Will:  
 I like Ellen.
 
 [00:00:57] Adam:  

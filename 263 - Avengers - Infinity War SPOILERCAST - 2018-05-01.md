@@ -287,7 +287,7 @@ It has all led to this. I well, so I will say that the announcement for this wen
 Oh, right.
 
 [00:10:26] Adam:  
-The room. It was amazing. Room and more than that, it was hilarious to realize as I was like sort of working around the room and talking to people. Oh my gosh, I'm almost I'm like a I'm like an elder statesman here.
+The room. It was amazing room, and more than that, it was hilarious to realize as I was like sort of working around the room and talking to people. Oh my gosh, I'm almost I'm like a I'm like an elder statesman here.
 
 [00:10:38] Will:  
 Yeah, yeah.

@@ -487,10 +487,10 @@ Good grief.
 [00:13:40] Adam:  
 Nobody knew which was number one until she went to the archives and she said, as the mother. Of this costume looked and remembered, oh, it was this kind of D ring and this kind of zipper, and it could only be this. And the young me who did this movie never would have written that inside the hat, so it can't be this hat. Oh, it's this one. It has to be.
 
-[00:13:40] Will:  
+[00:14:01] Will:  
 Wow.
 
-[00:13:40] Adam:  
+[00:14:02] Adam:  
 And she said, as the mother who knows every stitch of her costume, she says, " I see the passion in these, and I really appreciate what you have on display."
 
 [00:14:11] Will:  

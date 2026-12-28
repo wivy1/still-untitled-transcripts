@@ -32,7 +32,7 @@ Welcome back to Tested.
 Yay! It's good to be back. Thanks for having me again.
 
 [00:00:49] Norm:  
-I think the last time we saw you, Andy, was maybe on Tested, at least at Comic Con. Two and a half years ago,
+I think the last time we saw you, Andy, was maybe on Tested, at least at Comic Con two and a half years ago?
 
 [00:00:56] Andy:  
 Something like that. Yeah, it's been a while.

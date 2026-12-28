@@ -467,7 +467,7 @@ The puppets are disassembled but they are diagrams, and the apparatus that the p
 Cool,
 
 [00:26:22] Norm:  
-Totally worth visiting. The other thing I want to give a shout out to that's on the site this week is our final video from Adam. Your visit to the Blade Runner set, where you were honorary stuntmen in the second biggest water tank in Europe. It's a it was truly astounding to see those waves crash into you.
+Totally worth visiting. The other thing I want to give a shout out to that's on the site this week is our final video from Adam, your visit to the Blade Runner set, where you were honorary stuntman in the second biggest water tank in Europe. It's a it was truly astounding to see those waves crash into you.
 
 [00:26:41] Adam:  
 It really was. 1 million gallons, and the dive crew for Blade Runner was super awesome, super professional. They were fabulous about putting me in their rig and letting me receive the full force of it afterwards. They gave me a dive crew T shirt. They made me an honorary member of their crew. They just they welcomed me like family.

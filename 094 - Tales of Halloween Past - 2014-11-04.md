@@ -73,10 +73,10 @@ I know. I just need to engineer a rigid foam mannequin that's posable that freak
 [00:01:12] Will:  
 The problem is that humans only have two legs.
 
-[00:01:12] Adam:  
+[00:01:15] Adam:  
 I know.
 
-[00:01:12] Will:  
+[00:01:15] Will:  
 It's hard.
 
 [00:01:16] Adam:  
