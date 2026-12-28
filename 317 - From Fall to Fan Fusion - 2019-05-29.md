@@ -1033,7 +1033,7 @@ I think so. woman came up dressed as that and said that actually she got into co
 [00:28:40] Will:  
 That's rad.
 
-[00:28:41] Adam:  
+[00:28:43] Adam:  
 The fan love was real and abiding and really made me glow. It was delightful.
 
 [00:28:49] Will:  

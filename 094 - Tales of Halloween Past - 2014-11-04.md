@@ -406,10 +406,10 @@ All of that is really really impressive, really like to be you know astonished b
 [00:10:43] Will:  
 Well, but it is. I mean, so the problem that it tries to solve, which is the it's hard to get from your house to public transit, right?
 
-[00:10:43] Adam:  
+[00:10:51] Adam:  
 Yeah,
 
-[00:10:43] Will:  
+[00:10:52] Will:  
 Is not solved because it's too big to take on public transit.
 
 [00:10:55] Adam:  

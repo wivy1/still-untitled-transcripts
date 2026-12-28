@@ -763,7 +763,7 @@ That's a really long time for you.
 [00:34:48] Adam:  
 Yeah.
 
-[00:34:49] Norm:  
+[00:34:51] Norm:  
 Well, it's good to see you guys.
 
 [00:34:52] Will:  

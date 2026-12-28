@@ -37,10 +37,10 @@ Don't you know that we come in six packs now? It's like lines from Zaphod Beeble
 [00:00:41] Adam:  
 You can buy right now at Prop Store of London on their website. You can buy Sam Rockwell's second head for Zaphod Beeblebrox's second head. It's not that much
 
-[00:00:41] Will:  
+[00:00:52] Will:  
 From the movie.
 
-[00:00:41] Norm:  
+[00:00:52] Norm:  
 Not that much. What do you mean when not that much?
 
 [00:00:54] Adam:  
