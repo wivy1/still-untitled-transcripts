@@ -53,7 +53,7 @@ Well,
 which only works because for people who know Space Cowboy,
 
 [00:01:22] Adam:  
-yeah, come on, Space Cowboy is huge.
+Yeah, come on, Space Cowboy is huge.
 
 [00:01:27] Norm:  
 You worked on it, so you can say it.
@@ -173,13 +173,13 @@ Yeah.
 spending so much money. Netflix to promote a movie Roma when they don't have to do what the studio system does, which is this spend money on distribution because they own a distribution channel,
 
 [00:02:56] Adam:  
-right?
+Right?
 
 [00:02:56] Norm:  
 And so,
 
 [00:03:18] Will:  
-oh man,
+Oh man,
 
 [00:03:19] Norm:  
 It's been spun as a story about him trying to oust Netflix from contention for the Academy Awards. And I’d love to hear your thoughts on it.
@@ -188,7 +188,7 @@ It's been spun as a story about him trying to oust Netflix from contention for t
 It's a poor, it is poor optics to do it after a film like Roma, which so celebrates a non-white perspective, a non-American, a non-United States, non-white perspective upon the world. That's the linchpin that starts the ball rolling. Against Netflix, I don't disagree that, obviously, there are disparities in what they can spend, but hell’s bells like it's nothing but good that Roma got made in the way that it did, and the you know the ethos behind it, and that the whole world gets to see it. I'm like, yeah, I mean, I've been following this debate on Twitter a lot,
 
 [00:04:16] Norm:  
-right? Like that Spielberg, whatever the end goal is, or whatever the way he's going about it, but his end goal is to trying to preserve and celebrate the theatrical experience, which unfortunately has been diminishing over the years because of the way.
+Right? Like that Spielberg, whatever the end goal is, or whatever the way he's going about it, but his end goal is to trying to preserve and celebrate the theatrical experience, which unfortunately has been diminishing over the years because of the way.
 
 [00:04:33] Adam:  
 Actually, it's been raising in the last couple of years, hasn't it? I think overall movie tickets down, money's are up. Okay, all right, that's what's going on.
@@ -200,7 +200,7 @@ Yeah, I mean, it's still around, and I think the goal of getting people in the s
 I mean, it's not a people in a tent with a hand projector,
 
 [00:04:55] Norm:  
-yeah, right, right,
+Yeah, right, right,
 
 [00:04:58] Will:  
 and an accordion.
@@ -278,7 +278,7 @@ Oh, so it's a terrific movie. But what's really surprising is it's a wholesome r
 [unclear: ∅ / Yeah].
 
 [00:07:43] Adam:  
-that's a sweet romantic comedy at the same time, and that doesn't exist right now.
+That's a sweet romantic comedy at the same time, and that doesn't exist right now.
 
 [00:07:59] Will:  
 I think it does actually.
@@ -428,13 +428,13 @@ Yeah, but that stuff is nothing compared to the ads.
 It's still, I mean, it's not compared to the ads. Yes,
 
 [00:11:19] Will:  
-yeah,
+Yeah,
 
 [00:11:19] Norm:  
-yes, but that that's still a big part of that's why independent films who aren't picked up by Netflix have very tough time in the awards because they don't get distribution. Yeah, in the same way, but just in the format of film, we can all agree that that 90 minute to two hour story, it's the same. Roma. And Avengers: Infinity War are both films, are both movies,
+Yes, but that that's still a big part of that's why independent films who aren't picked up by Netflix have very tough time in the awards because they don't get distribution. Yeah, in the same way, but just in the format of film, we can all agree that that 90 minute to two hour story, it's the same. Roma. And Avengers: Infinity War are both films, are both movies,
 
 [00:11:46] Adam:  
-absolutely, absolutely.
+Absolutely, absolutely.
 
 [00:11:47] Norm:  
 And the Academy is about celebrating that form.
@@ -806,7 +806,7 @@ Yeah, I had the
 the NEX-6,
 
 [00:23:05] Norm:  
-yes, seven, yeah, one of the high end one that was amazing. The very
+Yes, seven, yeah, one of the high end one that was amazing. The very
 
 [00:23:11] Adam:  
 first one with configurable buttons with no labeling on them.
@@ -875,7 +875,7 @@ Keep your entire shot in focus.
 Well, they weren't posting to Instagram, were they?
 
 [00:25:27] Will:  
-right? I mean, it's just It’s talking about taste changing over 40 years. and yeah.
+Right? I mean, it's just It’s talking about taste changing over 40 years. And yeah.
 
 [00:25:33] Norm:  
 The only recommendation I would say is that the 5D, which is now about two years old, does not have a flip out screen.
@@ -974,7 +974,7 @@ Nice,
 And it's just giant castle.
 
 [00:29:11] Norm:  
-can be yours for the bargain price,
+Can be yours for the bargain price,
 
 [00:29:12] Adam:  
 $5 million. Um, yeah, that was a weird trip down memory lane. I didn't expect.
@@ -983,7 +983,7 @@ $5 million. Um, yeah, that was a weird trip down memory lane. I didn't expect.
 Did I tell you about the time I was on r/architecture, and they're like, " What the hell were they thinking?" Thread of that day featured my old apartment.
 
 [00:29:23] Norm:  
-Yes, I saw you. tweet that. Really, your old apartment in San Francisco. Yeah,
+Yes, I saw you tweet that. Really, your old apartment in San Francisco. Yeah,
 
 [00:29:27] Will:  
 you've been there.
@@ -1091,7 +1091,7 @@ Yeah,
 that's like 1,000 acres for only $13 million right now. So if anybody wants to, you know, get a farm up on Westeroma,
 
 [00:31:31] Adam:  
-oh well I'm sure some billionaire would like to buy it and limit beach access like a douchebag.
+Oh well I'm sure some billionaire would like to buy it and limit beach access like a douchebag.
 
 [00:31:37] Will:  
 Can't develop it.
@@ -1133,7 +1133,7 @@ You're making me think of this. There's a whole genre of real estate reality sho
 Yeah,
 
 [00:32:18] Norm:  
-right. Very popular on HGTV and stuff.
+Right. Very popular on HGTV and stuff.
 
 [00:32:18] Will:  
 [unclear: ∅ / Yeah].
@@ -1145,10 +1145,10 @@ And I confess, we've been watching a lot of those with the baby in the house.
 Capital gains,
 
 [00:32:31] Norm:  
-exactly. And then there's one that's just lakeside properties,
+Exactly. And then there's one that's just lakeside properties,
 
 [00:32:31] Will:  
-right?
+Right?
 
 [00:32:31] Norm:  
 And like. How many lakeside properties are there?

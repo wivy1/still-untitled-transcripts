@@ -26,7 +26,7 @@ I feel like space archaeologist. You really need to hit that one. Like that's co
 Space archaeologist,
 
 [00:00:45] Sarah:  
-yes, yes, yes, yes. And it's good because I'm sitting in the eject seat, so that seems about right.
+Yes, yes, yes, yes. And it's good because I'm sitting in the eject seat, so that seems about right.
 
 [00:00:50] Adam:  
 Exactly. The only this ejection seat, by the way, has the full survival kit in the seat underneath you. The parachute is fully loaded. The only thing it doesn't have is the rocket in the back to get you out of the plane. But we could add that if we needed to
@@ -215,10 +215,10 @@ Oh, speaking of being sucked into a Stargate, I saw Captain Marvel yesterday.
 Oh,
 
 [00:18:11] Will:  
-wow! We've all seen the movie,
+Wow! We've all seen the movie,
 
 [00:18:12] Norm:  
-yes. Will and I saw it at the same time.
+Yes. Will and I saw it at the same time.
 
 [00:18:13] Adam:  
 Oh, do you mind if we talk a little bit about?
@@ -260,7 +260,7 @@ You lick the rocks, right?
 And the bones. Yeah, yeah, we lick everything. Why do you? That's another conversation for another. Podcast clearly,
 
 [00:19:09] Will:  
-okay.
+Okay.
 
 [00:19:09] Sarah:  
 But so so when we when yes so when we're digging so it's this it's so magical and otherworldly because I I sort of I have to fight right I'm a dorky scientist I'm very grounded in years and years of method and theory and there's a way to dig correctly right and it's like 12 science experiments are going on all at once and you really have to make sure that your work crew's doing what they need to do and everything's being recorded because to dig is to destroy but then like it's insane because you're digging up things from thousands of years ago and whoever gets to do this and I wanted to do this ever since I was five and I read National Geographic and I saw Indiana Jones for the first time so I'm like constantly tempering this inner five year old inside me and because you never ever know what is going to come up and you could go for days and you know it's Pretty standard. You're uncovering things. You have to have a lot of patience, and then there's this moment where there's a flip on the site, and there's a change in the energy, and everyone comes running because a thing has been found, whatever that thing is. It could be something really tiny. It could be a little amulet. It could be something that you've missed because you send all your buckets of earth to be sieved, and it's really easy to miss things. It could be that you know the thing you hope would be there wasn't. So I work at a site about two hours south of Cairo called Lisht, and it was Egypt's Middle Kingdom capital city called Itjtawy. It's an extraordinary site, and you have two pyramids there from Amenemhet the First and Senwosret the First, who are the founders of Dynasty 12, sort of the high point of Egypt's Great Renaissance period. And there are thousands upon thousands of tombs there from the people who lived and worked at Itjtawy. And the season that we were there, so this was 2015, we were excavating the tomb was. Partly looted, and then we came across a two-meter-tall inscribed stele.
@@ -428,7 +428,7 @@ face syringes they have.
 Oh yeah. Yeah.
 
 [00:25:21] Sarah:  
-yeah. I know it’s, they’re really scary looking.
+Yeah. I know it’s, they’re really scary looking.
 
 [00:25:23] Will:  
 Yeah.
@@ -533,7 +533,7 @@ Wow! Wow!
 Spare the rod,
 
 [00:32:24] Sarah:  
-yes.
+Yes.
 
 [00:32:25] Will:  
 Before we go talk about Captain Marvel, in case sometimes people bail out when we start talking about movies they haven't seen yet. So, where can people find out more about you and Open Explorer, Sarah?
@@ -668,19 +668,19 @@ First Man doesn’t get into the like they had three seconds left when they fina
 both that and also the return home yeah so the only thing I'll say it is it starts off like three hours before launch as they're suiting up and is a linear story with some parts sped up to when they return
 
 [00:36:46] Will:  
-oh and is it in like both in cockpit you know in the capsule and in mission control, the whole thing?
+Oh and is it in like both in cockpit you know in the capsule and in mission control, the whole thing?
 
 [00:36:49] Norm:  
-it is all the footage as much footage as they filmed in the cockpit the two cameras their film cameras the broadcast cameras they're put side by side and so it’s really nice
+It is all the footage as much footage as they filmed in the cockpit the two cameras their film cameras the broadcast cameras they're put side by side and so it’s really nice
 
 [00:36:59] Adam:  
 Oh, wow.
 
 [00:37:01] Will:  
-did you see it in IMAX
+Did you see it in IMAX
 
 [00:37:03] Norm:  
-yeah it's worth it
+Yeah it's worth it
 
 [00:37:04] Adam:  
 at the Metreon
@@ -698,7 +698,7 @@ Yeah.
 Cool.
 
 [00:37:08] Adam:  
-oh gotta see that I'm super super excited about that there's so much to go over but I can't tell you about any of it because I've just had a couple of mind blowing weeks of filming the new show and again an announcement about what it's named and when it's going to air is going to happen very soon but I still can't reveal any details. Yeah, that's most of the non-information I have.
+Oh gotta see that I'm super super excited about that there's so much to go over but I can't tell you about any of it because I've just had a couple of mind blowing weeks of filming the new show and again an announcement about what it's named and when it's going to air is going to happen very soon but I still can't reveal any details. Yeah, that's most of the non-information I have.
 
 [00:37:29] Will:  
 Cool story, yeah. Nice work. Really nailed that one.

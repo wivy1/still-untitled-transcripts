@@ -62,7 +62,7 @@ work the beard. He did. He did the first w00tstock. I went. He read from his chi
 What did you do?
 
 [00:01:45] Will:  
-I just walked up to him. I was like, I I really love like your book is really good. It's the only fantasy I'm not. embarrassed to recommend to my friends, and then I just walked away because I was like, " Well, that's done. I can never speak to him again."
+I just walked up to him. I was like, I I really love like your book is really good. It's the only fantasy I'm not embarrassed to recommend to my friends, and then I just walked away because I was like, " Well, that's done. I can never speak to him again."
 
 [00:01:59] Adam:  
 Well, that ought to do it.
@@ -227,7 +227,7 @@ dude
 like you see there's a level of preparation. Like I I worked on the Hill for two summers when I was in college, right? I went to a lot of committee hearings,
 
 [00:07:44] Adam:  
-right?
+Right?
 
 [00:07:44] Will:  
 And the old white men who typically are asking questions in those places are like two thirds grandstanding for C-SPAN and then one third trying to remember the question that they were supposed to ask by their their aides told them to ask. Yeah, and and she comes in. And she sits down with four questions and gets exactly the information that out that she wants. It's going to kick off a hearing, sorry, an investigation in you know where whatever jurisdiction the person she's talking about.
@@ -239,7 +239,7 @@ Well, the other thing that I can tell you why that is, and the reason is when yo
 I’m familiar with Greek or Roman, right?
 
 [00:08:15] Max:  
-you know the idea of kayfabe
+You know the idea of kayfabe
 
 [00:08:19] Unknown (Adam, Max or Will):  
 Olympic sport, no
@@ -275,7 +275,7 @@ Okay.
 Talking about how he's like nobody's suffering any of this illusion. It is pure and wonderful theater.
 
 [00:09:06] Will:  
-It's a soap opera that has sports as the. framework.
+It's a soap opera that has sports as the framework.
 
 [00:09:08] Adam:  
 So kayfabe is the name, the term of art.
@@ -506,7 +506,7 @@ As your AV guy.
 I completely forgot about that.
 
 [00:16:49] Adam:  
-Yeah, it was an amazing conference. So last night we wrapped it out. I interviewed Daniel Abraham and Ty Franck, the writers of The Expanse, on stage. The previous night was Dennis. Previous night, Dennis Muren and John Knoll were interviewed on stage, and then after that was Mark Hamill. I didn't do that. interview.
+Yeah, it was an amazing conference. So last night we wrapped it out. I interviewed Daniel Abraham and Ty Franck, the writers of The Expanse, on stage. The previous night was Dennis. Previous night, Dennis Muren and John Knoll were interviewed on stage, and then after that was Mark Hamill. I didn't do that interview.
 
 [00:17:06] Max:  
 Were there real scientists there too?
@@ -545,10 +545,10 @@ What can we do? Right, so Star Trek in this from the '60s through the '90s was t
 utopic vision,
 
 [00:18:00] Max:  
-yeah, and we imagined another way that we could be in the universe and we could relate to each other. And I really think like every all sci-fi is dystopian now. It's easy for it's easier for us to imagine the end of the world than the end of capitalism.
+Yeah, and we imagined another way that we could be in the universe and we could relate to each other. And I really think like every all sci-fi is dystopian now. It's easy for it's easier for us to imagine the end of the world than the end of capitalism.
 
 [00:18:14] Adam:  
-Counterpoint. Seveneves is super optimistic about human beings. and their potential.
+Counterpoint. Seveneves is super optimistic about human beings and their potential.
 
 [00:18:20] Max:  
 I don't really.
@@ -704,7 +704,7 @@ the birth of Kirk.
 Yeah,
 
 [00:21:22] Will:  
-yeah. The birth of Kirk, the volcano, the Spock volcano.
+Yeah. The birth of Kirk, the volcano, the Spock volcano.
 
 [00:21:26] Max:  
 Yep.
@@ -809,10 +809,10 @@ I'd actually counter that. I think that the thrust at the end of season three is
 I haven’t watched all of season three.
 
 [00:23:54] Adam:  
-that. There are some bad eggs,
+That. There are some bad eggs,
 
 [00:23:56] Will:  
-okay,
+Okay,
 
 [00:23:56] Adam:  
 but that ultimately people will figure out a way to do the right thing, and it's not always in the hands solely of the hero. So, they really do like collective action helps save the day at the end of season three. Spoilers.
@@ -944,19 +944,19 @@ Ooh!
 So we went and saw. We talked about this on a podcast last week. We went and saw Captain Marvel,
 
 [00:27:16] Will:  
-okay,
+Okay,
 
 [00:27:16] Adam:  
 and we liked it so much we came right home and watched Guardians,
 
 [00:27:19] Will:  
-okay,
+Okay,
 
 [00:27:19] Adam:  
 and then the next night we watched Guardians Two, and the night after that we watched Ragnarok. And for us to watch four movies in three days, that's
 
 [00:27:27] Will:  
-wow,
+Wow,
 
 [00:27:27] Adam:  
 actually unparalleled for the past. Five years, and it's been feeling really nice to sit down and enjoy some long-form content because everything's been half an hour or an hour increments.
@@ -1094,7 +1094,7 @@ The unfinished. The unfinished business is something I get questions about a lot
 Yeah.
 
 [00:31:50] Adam:  
-But I've also been building a larger infrastructure here with shop assistants and getting more projects done. the Mercury Cockpit over there is one of them. The Blade Runner Blimp is another one, made possible by me asking for hiring and supervising help to complete things. But there's so much to do.
+But I've also been building a larger infrastructure here with shop assistants and getting more projects done. The Mercury Cockpit over there is one of them. The Blade Runner Blimp is another one, made possible by me asking for hiring and supervising help to complete things. But there's so much to do.
 
 [00:32:11] Will:  
 I think.
@@ -1157,7 +1157,7 @@ a linotype.
 Yeah,
 
 [00:36:35] Max:  
-yeah.
+Yeah.
 
 [00:36:37] Adam:  
 I was a type speccer.
@@ -1172,13 +1172,13 @@ And at one point, a teacher at School of Visual Arts said, " It doesn't matter w
 this one's terrible. Yeah, throw it out. Yeah,
 
 [00:37:20] Adam:  
-yeah, and it's lots of sketching and lots of iteration, and yeah, living inside that tension. I mean, one of the things I have always talked about is that there wasn't a single build in the five years I worked at Industrial Light and Magic. There wasn't a single build I did in which, at some point, I was I didn't have the, sorry. On every build I did, at some point during the build, I was sure someone was going to come up and tap me on the shoulder and go, " It's time for you to go." Clearly, you don't know what you're doing.
+Yeah, and it's lots of sketching and lots of iteration, and yeah, living inside that tension. I mean, one of the things I have always talked about is that there wasn't a single build in the five years I worked at Industrial Light and Magic. There wasn't a single build I did in which, at some point, I was I didn't have the, sorry. On every build I did, at some point during the build, I was sure someone was going to come up and tap me on the shoulder and go, " It's time for you to go." Clearly, you don't know what you're doing.
 
 [00:37:49] Will:  
 Five years,
 
 [00:37:50] Adam:  
-yeah,
+Yeah,
 
 [00:37:50] Unknown (Max or Will):  
 yeah.
@@ -1328,7 +1328,7 @@ I think Adobe Bridge is one of the greatest pieces of software. Do you remember 
 Yeah,
 
 [00:42:26] Adam:  
-yeah. Right, the Canon Power Shot.
+Yeah. Right, the Canon Power Shot.
 
 [00:42:27] Will:  
 It was their first like.
@@ -1370,7 +1370,7 @@ I certainly could share it to Dropbox, and I've done screen sharing sometimes, b
 I something I really like about this organization of the photos, like I I am a procrastinator and I'm a pretty lazy person like and so I a lot of times like if I have a project that needs to get done, I'm kind of Waiting for the spirit to strike, of like, I kind of need to be into it to work on it, and then sometimes I am just like, boy, I hope I feel like working on this before the deadline. And then when that, when the muse strikes, I am like, here we go, it's we're off, I am doing it. I don't want to not be able to find my pen,
 
 [00:43:48] Adam:  
-right?
+Right?
 
 [00:43:48] Max:  
 Because that will be an excuse for me to be like, I wonder if Will's playing PUBG right now. It's like any little thing will sort of knock me off my horse, and I am very particular of like teeing myself up, right? So having your reference photos, like when you are ready to go, it is such a gift to yourself to have all the reference folders cataloged and be like, okay, I've helped myself here by organizing a little bit,
@@ -1604,7 +1604,7 @@ You need other opinions. You need to defend yours. It's a really important and d
 Isn't it a great feeling to collaborate with people too who are all in the service of the larger idea and the project? And instead of a defensive kind of crouch,
 
 [00:52:02] Adam:  
-yeah, the most boring argument to have in the world is an argument with someone who just wants their idea to be the one you use.
+Yeah, the most boring argument to have in the world is an argument with someone who just wants their idea to be the one you use.
 
 [00:52:09] Max:  
 Yeah, yeah, what a good feeling! What a wonderful feeling that is to have that that collaboration with someone. I really value that.
@@ -1664,7 +1664,7 @@ That's awesome. That's very nice to say.
 And Cards Against Humanity, you can find at Target probably
 
 [00:53:20] Max:  
-right now. I don’t care. Don’t worry about it.
+Right now. I don’t care. Don’t worry about it.
 
 [00:53:22] Unknown (Adam, Max or Will):  
 Thank you for being on.

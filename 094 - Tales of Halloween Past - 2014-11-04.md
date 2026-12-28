@@ -17,7 +17,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I’m Adam,
 
 [00:00:07] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Will:  
 Good morning, gentlemen.
@@ -41,10 +41,10 @@ I'm actually staring at poor Ackbar there, who looks like a detainee with a bubb
 Yeah,
 
 [00:00:43] Norm:  
-there you go. There's some
+There you go. There's some
 
 [00:00:45] Adam:  
-with bubble wrap around his head and tape holding it down.
+With bubble wrap around his head and tape holding it down.
 
 [00:00:45] Norm:  
 Yeah.
@@ -53,7 +53,7 @@ Yeah.
 To release him so he can breathe,
 
 [00:00:50] Norm:  
-and enhanced measures were taken on him.
+And enhanced measures were taken on him.
 
 [00:00:52] Adam:  
 Can I just say that I've had it with mannequins?
@@ -77,7 +77,7 @@ The problem is that humans only have two legs.
 I know.
 
 [00:01:12] Will:  
-it's hard.
+It's hard.
 
 [00:01:16] Adam:  
 I know. I know.
@@ -107,7 +107,7 @@ Wow, this is a Kickstarter idea.
 It could be
 
 [00:01:37] Norm:  
-a cosplayer's mannequin.
+A cosplayer's mannequin.
 
 [00:01:38] Adam:  
 The problem is, is that really, really good mannequins, like the kind they use in museums, those are $1,000 a piece.
@@ -149,7 +149,7 @@ Robots don't wear clothes, Norm.
 Barely,
 
 [00:03:41] Adam:  
-yeah. Also, they can't change diapers. Can you imagine when a robot makes a mistake changing a diaper?
+Yeah. Also, they can't change diapers. Can you imagine when a robot makes a mistake changing a diaper?
 
 [00:03:45] Will:  
 It's bad enough when a human makes a mistake changing a diaper. The diaper changing robot. If you'd asked me two years ago if I would have paid for that, I would have been the first person in line prior to the birth of the child. But now it's
@@ -170,10 +170,10 @@ Like you can do it asleep. You can do it standing.
 And you have
 
 [00:04:07] Will:  
-a few thousand practices. It's a piece of cake. Like there's when Gina and I are like doing the negotiation over which, well, I'll change the diaper if you do the dishes. I'll do the diaper every day. Yeah,
+A few thousand practices. It's a piece of cake. Like there's when Gina and I are like doing the negotiation over which, well, I'll change the diaper if you do the dishes. I'll do the diaper every day. Yeah,
 
 [00:04:21] Norm:  
-you're well on your way to 10,000 hours.
+You're well on your way to 10,000 hours.
 
 [00:04:23] Adam:  
 There's also this thing, well, the way that comes in is that you realize instantly something important about your parents, which is once you've wiped somebody's ass several thousand times, you can never fully take them seriously. There's always going to be part of you that's like you're a helpless vegetable bean.
@@ -182,7 +182,7 @@ There's also this thing, well, the way that comes in is that you realize instant
 You pooped up your back once, twice,
 
 [00:04:45] Will:  
-just once. What a luxury!
+Just once. What a luxury!
 
 [00:04:47] Norm:  
 Did you guys see the OK Go video?
@@ -191,19 +191,19 @@ Did you guys see the OK Go video?
 Yes,
 
 [00:04:50] Will:  
-yes, watching it.
+Yes, watching it.
 
 [00:04:51] Adam:  
 Oh, it's you know they continue. Damian Kulash was on one of the morning shows with his drummer, and they continue to be crazy, charming, and sweet. But to surprise, and what he says is, they got an, a request from Honda to work with these things and go to Japan, and he said they showed up with an idea, and then they work with these collaborators
 
 [00:05:17] Norm:  
-with the director, the famous Japanese director,
+With the director, the famous Japanese director,
 
 [00:05:20] Adam:  
-and then they spent a month choreographing that. And frankly, at the end, I actually got I got a little weepy because it was so beautiful. Now, Julia says, really on the spectrum of important things, things that you get weepy at is pretty much in the middle,
+And then they spent a month choreographing that. And frankly, at the end, I actually got I got a little weepy because it was so beautiful. Now, Julia says, really on the spectrum of important things, things that you get weepy at is pretty much in the middle,
 
 [00:05:34] Norm:  
-right in the middle.
+Right in the middle.
 
 [00:05:34] Adam:  
 I mean, it’s like drop a hat.
@@ -218,7 +218,7 @@ Yeah, I mean, it started with the treadmill, and then the dominoes.
 Yes,
 
 [00:05:53] Will:  
-they did a Rube Goldberg domino years ago. It was amazing.
+They did a Rube Goldberg domino years ago. It was amazing.
 
 [00:06:01] Adam:  
 The thing that Damian said that I really like is that they don't really make a distinction between the making of the music and the making of the. Thing about the music,
@@ -254,13 +254,13 @@ It’s the one with the wavy lines and the kind of noise. over, right?
 Heads turn into fish and all sorts. It's like clip art music video. And Yes did like 17 music videos. That was just the total of them. I don't know, five or six or seven standing there. While like video editors like flip them upside down and squish them and stretch them and
 
 [00:07:17] Will:  
-oh boy and just think if you wanted to do something amazing today you could recreate that using iMovie on your laptop
+Oh boy and just think if you wanted to do something amazing today you could recreate that using iMovie on your laptop
 
 [00:07:17] Adam:  
-on your phone
+On your phone
 
 [00:07:17] Will:  
-probably on your tablet yeah but
+Probably on your tablet yeah but
 
 [00:07:26] Adam:  
 suffice to say the Ok Go's newest video is shockingly great
@@ -281,28 +281,28 @@ They’re not available.
 Not available
 
 [00:07:43] Will:  
-don't buy a scooter
+Don't buy a scooter
 
 [00:07:43] Norm:  
-and then two I thought wait a minute this is WALL-E like this is this this is
+And then two I thought wait a minute this is WALL-E like this is this this is
 
 [00:07:48] Adam:  
-how we all get fat and stupid.
+How we all get fat and stupid.
 
 [00:07:49] Norm:  
-this is exactly this is the hover chair it's gonna be blue next year like it's the laziest thing ever
+This is exactly this is the hover chair it's gonna be blue next year like it's the laziest thing ever
 
 [00:07:56] Adam:  
-it well that's the thing about you know I own a Segway and as you ride it you can feel your ass getting
+It well that's the thing about you know I own a Segway and as you ride it you can feel your ass getting
 
 [00:08:01] Norm:  
-and then you're standing with that one yeah the Honda one you're
+And then you're standing with that one yeah the Honda one you're
 
 [00:08:05] Adam:  
 sitting I think it's very fascinating that they rent Segways to go through amusement parks with
 
 [00:08:10] Norm:  
-oh no
+Oh no
 
 [00:08:10] Will:  
 There's a fabulous Segway tour through my new town, Pacifica.
@@ -320,7 +320,7 @@ That's where I bought my Segway from
 Segway of San Francisco,
 
 [00:08:20] Adam:  
-which is in Pacifica.
+Which is in Pacifica.
 
 [00:08:21] Norm:  
 Yes, yes. If you want to go, if you're in San Francisco, that's the place where you get a tour of the beach.
@@ -401,7 +401,7 @@ Right. The compass renders it obsolete, and then it becomes a ludicrously Ornate
 recharging, all that,
 
 [00:10:33] Adam:  
-all of that is really really impressive, really like to be you know astonished by. But it solves a problem that wasn't really a problem.
+All of that is really really impressive, really like to be you know astonished by. But it solves a problem that wasn't really a problem.
 
 [00:10:43] Will:  
 Well, but it is. I mean, so the problem that it tries to solve, which is the it's hard to get from your house to public transit, right?
@@ -410,7 +410,7 @@ Well, but it is. I mean, so the problem that it tries to solve, which is the it'
 Yeah,
 
 [00:10:43] Will:  
-is not solved because it's too big to take on public transit.
+Is not solved because it's too big to take on public transit.
 
 [00:10:55] Adam:  
 Yeah, it's true and too heavy. Oh, and by the way, if you want, you could pause the podcast right here and just spend five minutes going and Googling or YouTubing Segway fail.
@@ -434,7 +434,7 @@ Oh yeah.
 Lean into and actually
 
 [00:11:31] Adam:  
-a little like kayaking?
+A little like kayaking?
 
 [00:11:31] Norm:  
 Yeah, kind of.
@@ -443,7 +443,7 @@ Yeah, kind of.
 Kayaking requires a sort of a balance of your a center of mass that becomes second nature almost instantly. The Segway is a very,
 
 [00:11:42] Norm:  
-but yeah, I do want to try the Honda thing.
+But yeah, I do want to try the Honda thing.
 
 [00:11:42] Adam:  
 No, totally.
@@ -503,10 +503,10 @@ There, I think the kids are happy.
 I had a good time. I like. I have very fond memories of Mister Toad's Wild Ride, okay, which is now no longer exists. I think
 
 [00:12:53] Norm:  
-no, no, it's there, but it's
+No, no, it's there, but it's
 
 [00:12:54] Will:  
-in Disneyland, but not in Disney World anymore,
+In Disneyland, but not in Disney World anymore,
 
 [00:12:55] Norm:  
 and it's a crappy ride.
@@ -572,7 +572,7 @@ So like at parade time and at fireworks time, you go get and pretty much walk ri
 Yeah, yeah, yeah. That's good. I just doesn't
 
 [00:14:02] Norm:  
-the infrastructure fascinates me.
+The infrastructure fascinates me.
 
 [00:14:04] Will:  
 Like as a design challenge, Disney World and Disneyland are fascinating.
@@ -692,7 +692,7 @@ Dave Goldberg is an Imagineer.
 Dave, yes,
 
 [00:16:35] Norm:  
-yeah, the guy who made the your Blade Runner stumos kit.
+Yeah, the guy who made the your Blade Runner stumos kit.
 
 [00:16:39] Adam:  
 Yeah, no, dude, it's beautiful, beautiful stuff, and beautiful design challenges that they that they confront. And I would love to go work with those guys in a heartbeat.
@@ -707,7 +707,7 @@ And you're right, actually, the engineering challenges that Disney World and Dis
 Oh, Cory Doctorow,
 
 [00:17:14] Will:  
-yeah, Cory’s been in. Well he wrote a book.
+Yeah, Cory’s been in. Well he wrote a book.
 
 [00:17:16] Adam:  
 Yes.
@@ -716,13 +716,13 @@ Yes.
 Yeah,
 
 [00:17:17] Adam:  
-that's awesome.
+That's awesome.
 
 [00:17:18] Will:  
 It's yeah,
 
 [00:17:19] Norm:  
-yeah, the haunted mansion
+Yeah, the haunted mansion
 
 [00:17:20] Will:  
 about the haunted mansion. Yeah, it's funny because the haunted mansion is one of those things that I didn't appreciate as a kid at all. Like we went through the haunted mansion, despite my parents' misgivings that it was going to give everybody involved nightmares. And when I went back and saw that as like a 24, 25 year old, I was like, " This is an incredible thing, considering that was built in like 1962."
@@ -731,7 +731,7 @@ about the haunted mansion. Yeah, it's funny because the haunted mansion is one o
 Yeah,
 
 [00:17:20] Will:  
-and is essentially, I mean, they've added and removed stuff, obviously, but like the core technologies that they use are unchanged.
+And is essentially, I mean, they've added and removed stuff, obviously, but like the core technologies that they use are unchanged.
 
 [00:17:47] Adam:  
 Literally, smoke and mirrors.
@@ -746,7 +746,7 @@ Yeah, absolutely.
 Anyway, that and that is another segue.
 
 [00:17:53] Norm:  
-and that is a hugely popular attraction this time of year.
+And that is a hugely popular attraction this time of year.
 
 [00:17:57] Adam:  
 Oh yeah, well,
@@ -785,7 +785,7 @@ And it's got a bas-relief in gold foam core of me shooting Jamie with arrows. Oh
 Oh wow! Yeah, yeah. Or stick a little,
 
 [00:19:03] Adam:  
-little, little ash black on your cheek with a bandana on the end of a stick, and like just took some old jeans.
+Little, little ash black on your cheek with a bandana on the end of a stick, and like just took some old jeans.
 
 [00:19:10] Will:  
 red up your nose a little bit if you want to be a wino.
@@ -818,10 +818,10 @@ It's amazing. Sorry, I didn’t mean to.
 We broke Adam.
 
 [00:19:35] Adam:  
-to recover. That is the very essence of the whole thing. All right, so I said, " Oh my god, I love you guys!" By you guys, I mean the Simpsons writing room, writing room,
+To recover. That is the very essence of the whole thing. All right, so I said, " Oh my god, I love you guys!" By you guys, I mean the Simpsons writing room, writing room,
 
 [00:19:55] Will:  
-except for Conan O'Brien.
+Except for Conan O'Brien.
 
 [00:19:56] Adam:  
 No, him too.
@@ -914,7 +914,7 @@ Oh boy!
 Which is, I mean,
 
 [00:21:32] Norm:  
-was it like the big shark over your head, like you're coming?
+Was it like the big shark over your head, like you're coming?
 
 [00:21:35] Adam:  
 You are so optimistic.
@@ -1019,7 +1019,7 @@ Really?
 He was a little bit of a little little bit of a
 
 [00:24:10] Adam:  
-little bit of a con man.
+Little bit of a con man.
 
 [00:24:11] Will:  
 Little bit, not a con man, but he always he was a on the genius scale where Fred Flintstone is at one end with crazy ideas and Sergey Brin is at the other. He was more on the Fred Flintstone side, I would say.
@@ -1034,7 +1034,7 @@ Okay, so then he's definitely not a shyster. He never tried to cheat people.
 Okay,
 
 [00:24:25] Will:  
-but he always was trying to
+But he always was trying to
 
 [00:24:30] Adam:  
 Like, you can feed mayonnaise to tuna fish like that.
@@ -1064,7 +1064,7 @@ It turns out that it's actually purchased by lonely people. Strokes your head. I
 I like
 
 [00:25:08] Adam:  
-with the Fabio printed on one side.
+With the Fabio printed on one side.
 
 [00:25:10] Will:  
 I like the robot prairie dogs that dig for gold.
@@ -1130,7 +1130,7 @@ Okay.
 At any rate,
 
 [00:26:41] Norm:  
-yeah. So I think I at least remember all the costumes had in elementary school because if you didn't have a costume, that's it.
+Yeah. So I think I at least remember all the costumes had in elementary school because if you didn't have a costume, that's it.
 
 [00:26:49] Adam:  
 Oh, really?
@@ -1220,7 +1220,7 @@ Oh, yeah.
 Oh boy,
 
 [00:28:34] Adam:  
-this is like a close fitting roofing aluminum metal skin.
+This is like a close fitting roofing aluminum metal skin.
 
 [00:28:39] Will:  
 Just riveted into place around you, basically.
@@ -1235,7 +1235,7 @@ Okay. You weren’t just sealed in?
 No,
 
 [00:28:46] Will:  
-get the can opener, nurse Gladys.
+Get the can opener, nurse Gladys.
 
 [00:28:47] Adam:  
 Yeah. Wow. And frankly, it was those days of wearing costumes that started my lifelong fascination with them.
@@ -1268,7 +1268,7 @@ Well, I think we can just buy it. They're like $20.
 Oh, well, in that case,
 
 [00:30:07] Adam:  
-in that case, Amazon. Here I come.
+In that case, Amazon. Here I come.
 
 [00:30:11] Will:  
 Teenage Mutant Ninja Turtles for you, Norm.
@@ -1352,10 +1352,10 @@ Hugo scars on the left side. That means Bart was the evil one all along.
 And on that note,
 
 [00:31:46] Adam:  
-and on that note,
+And on that note,
 
 [00:31:46] Will:  
-we'll see you guys next week.
+We'll see you guys next week.
 
 [00:31:48] Adam:  
 Oh, we hope you had a happy Halloween.

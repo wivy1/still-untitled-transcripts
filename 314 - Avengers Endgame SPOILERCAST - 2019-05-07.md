@@ -20,7 +20,7 @@ Well, we sound a little different. The headphones. These headphones sound differ
 Well, I've got you turned up a little bit much. Yeah.
 
 [00:00:11] Will:  
-That's. Oh, that's the headphones. You need the other one. Oh. I think I'm too hot, and you're too either too far back or. too low.
+That's. Oh, that's the headphones. You need the other one. Oh. I think I'm too hot, and you're too either too far back or too low.
 
 [00:00:15] Adam:  
 Oh, there we go. Yeah, that is me.
@@ -89,7 +89,7 @@ They saw the title of this podcast. They're sticking around.
 Yes.
 
 [00:00:39] Norm:  
-The flubbing over the first minute and a half isn't going to stop them. from listening.
+The flubbing over the first minute and a half isn't going to stop them from listening.
 
 [00:00:43] Will:  
 Okay.
@@ -107,7 +107,7 @@ I just saw it two nights ago with Kishore and I'm definitely going again. Maybe 
 So a little bit of housekeeping. As we're recording this, Endgame, Avengers Endgame has just come out. It's been opening weekend, but we're releasing this one week later. So hopefully, most of you out there have had a chance to see the movie once or twice. We will be doing some spoiler-free impressions very quickly because there's so much to talk about.
 
 [00:01:20] Adam:  
-Yeah, so maybe like five minutes of that, and then we're jumping right into. it.
+Yeah, so maybe like five minutes of that, and then we're jumping right into it.
 
 [00:01:22] Will:  
 I mean, I think it's safe to assume that everybody saw this already, given the box office numbers.
@@ -122,7 +122,7 @@ Because like they
 Okay.
 
 [00:01:30] Will:  
-they basically outdid the DCEU in the first weekend with this movie. Like, yeah.
+They basically outdid the DCEU in the first weekend with this movie. Like, yeah.
 
 [00:01:37] Norm:  
 Well, I remember when Force Awakens was coming out, right? And it's first Star Wars movie in a long time. Everyone's super excited, and we had to talk about how much money can this movie potentially make in a weekend? And well, how many seats are there? Because it's going to fill every seat. It's going to make all the money.
@@ -140,7 +140,7 @@ Yeah.
 An opening weekend, which is astounding. Infinity War made just about the same. This movie made $350 million. There were $100 million. On the table still,
 
 [00:02:03] Will:  
-yeah,
+Yeah,
 
 [00:02:04] Norm:  
 bonkers.
@@ -167,7 +167,7 @@ Infinity War,
 and that was those were the three. After I went through and watched a bunch more because I'm a huge nerd,
 
 [00:02:57] Norm:  
-right?
+Right?
 
 [00:02:57] Will:  
 But I think that's a pretty good lead in. Because that gives you the backstory, lets you know what's going on with the Avengers, lets you know what's going on with Thor and the Hulk, and then you roll into the Infinity War business.
@@ -257,7 +257,7 @@ And Also, like I really approve. So we'll get to spoilers. We're still talking i
 there were culminations. They were earned.
 
 [00:05:53] Adam:  
-yeah, we were getting full arcs,
+Yeah, we were getting full arcs,
 
 [00:05:55] Will:  
 and the fan service felt entirely earned and was lovely and felt impactful in a way that it often. Doesn't
@@ -308,7 +308,7 @@ Oh, really?
 And it was very different from the production of, let's say, Civil War, where the Russo brothers cast Peter Parker,
 
 [00:07:21] Adam:  
-yeah,
+Yeah,
 
 [00:07:21] Norm:  
 Tom Holland. They cast Black Panther before Ryan Coogler was brought in, before Oh, wow, Spiderman Homecoming. So they created those characters in a vacuum. With Captain Marvel, they knew they were going to do a Captain Marvel movie, but the backstory hadn't been written.
@@ -338,13 +338,13 @@ Endgame,
 Endgame.
 
 [00:08:09] Norm:  
-yeah,
+Yeah,
 
 [00:08:10] Will:  
 than in Captain Marvel, and they talked about that. It was really fascinating. It was interesting because they also made it clear that the actors, the performers, are allowed to own a lot of the look and feel of the characters,
 
 [00:08:17] Norm:  
-right?
+Right?
 
 [00:08:17] Will:  
 So things like how they're styled and
@@ -383,7 +383,7 @@ to hold a character and hold their emotion, the emotional journey.
 That's really good direction,
 
 [00:09:26] Norm:  
-right? That's impressive in acting and directing. But for someone like Brie Larson to come into an Infinity War where she's acting in the same room with other cast members who have embodied a character and have developed character for a decade, that's daunting, and to hold her own in that and to have it be fluid.
+Right? That's impressive in acting and directing. But for someone like Brie Larson to come into an Infinity War where she's acting in the same room with other cast members who have embodied a character and have developed character for a decade, that's daunting, and to hold her own in that and to have it be fluid.
 
 [00:09:46] Adam:  
 But did you also hear that she was getting? She was not able to see her script on Infinity on Endgame.
@@ -419,7 +419,7 @@ So okay,
 all right. Are we ready?
 
 [00:10:20] Will:  
-I got one more big takeaway, and then I'll then we can go. the thing that amazed me, going back and watching the first Iron Man 20 years, 10 years ago, a lifetime or two ago at this point, feels like. And then this movie is how the look and feel, with a few notable exceptions, has of those characters has remained really, really. It feels like part of a continuity, despite the fact that they've had you know five directors, seven directors doing Iron Man in different movies, and you know different costumers and different different set designers. It all feels contiguous in a way that I would when they started doing this. It was one of the things we talked about. Is it even possible for them to maintain a look and feel and style across a decade
+I got one more big takeaway, and then I'll then we can go. The thing that amazed me, going back and watching the first Iron Man 20 years, 10 years ago, a lifetime or two ago at this point, feels like. And then this movie is how the look and feel, with a few notable exceptions, has of those characters has remained really, really. It feels like part of a continuity, despite the fact that they've had you know five directors, seven directors doing Iron Man in different movies, and you know different costumers and different different set designers. It all feels contiguous in a way that I would when they started doing this. It was one of the things we talked about. Is it even possible for them to maintain a look and feel and style across a decade
 
 [00:11:01] Adam:  
 And that's.
@@ -458,7 +458,7 @@ true, really, truly.
 3D, no 3D,
 
 [00:12:11] Will:  
-no 3D.
+No 3D.
 
 [00:12:12] Norm:  
 No 3D.
@@ -533,7 +533,7 @@ And like the number of times you're going to have an opportunity to see somethin
 Mm-hmm.
 
 [00:13:32] Will:  
-that that like you, it's been building over such a long period of time with such waits in between. It's yeah, enjoy it.
+That that like you, it's been building over such a long period of time with such waits in between. It's yeah, enjoy it.
 
 [00:13:39] Norm:  
 So, how do you guys want to do this? Want to do it chronologically through the movie?
@@ -560,7 +560,7 @@ She's phenomenal. She's not given a lot to do, but she does a tremendous amount 
 Yes,
 
 [00:14:16] Adam:  
-oh, and you see he's got an ankle monitor on.
+Oh, and you see he's got an ankle monitor on.
 
 [00:14:18] Norm:  
 He does.
@@ -731,7 +731,7 @@ Beautiful piece of writing when she gives defers the food to him when she puts h
 Well, and like so, my expectation as a viewer coming into this movie is that people are going to die. A lot of people are going to die,
 
 [00:18:39] Adam:  
-right?
+Right?
 
 [00:18:40] Will:  
 And that at least Cap and Tony Stark, based on the meta commentary about who's coming back and all that, are something bad's going to happen to one or both,
@@ -857,7 +857,7 @@ and Ultron
 and Ultron. Yeah,
 
 [00:21:16] Norm:  
-yeah.
+Yeah.
 
 [00:21:16] Will:  
 I mean, they're always Cap and Tony always have an inimical relationship.
@@ -884,10 +884,10 @@ At least Thor learned a lesson this time.
 Yeah, that truly
 
 [00:21:37] Will:  
-right,
+Right,
 
 [00:21:37] Adam:  
-right? Yeah, fat Thor.
+Right? Yeah, fat Thor.
 
 [00:21:41] Will:  
 Hold on. Okay, so so they cut off his head.
@@ -914,7 +914,7 @@ What does it open with that cap support session?
 Yeah,
 
 [00:21:59] Adam:  
-yeah, and it the way they laid it out too. There's a meta. There's a meta commentary going on when you do the jump to five years later because it cuts to black, and then the word five, and then the word years, and then the word later, and it's really slow. That is the Russos playing on your second guessing expectations,
+Yeah, and it the way they laid it out too. There's a meta. There's a meta commentary going on when you do the jump to five years later because it cuts to black, and then the word five, and then the word years, and then the word later, and it's really slow. That is the Russos playing on your second guessing expectations,
 
 [00:22:21] Norm:  
 and they reconcile
@@ -950,10 +950,10 @@ I thought they were.
 I just saw that and I was like, okay, so that means
 
 [00:22:49] Will:  
-okay,
+Okay,
 
 [00:22:49] Adam:  
-okay.
+Okay.
 
 [00:22:50] Will:  
 So the timeskip.
@@ -977,7 +977,7 @@ The rat that saved the universe. Thank you, rat, for running over that control p
 Yeah,
 
 [00:23:20] Adam:  
-right.
+Right.
 
 [00:23:20] Norm:  
 And Activating the retrieval protocol.
@@ -1142,7 +1142,7 @@ and she's like, " You have to do it.
 Well, and again, that's that last thing, that bit in Infinity War that's so intense. Is when he calls her,
 
 [00:27:06] Will:  
-oh, from the ship,
+Oh, from the ship,
 
 [00:27:07] Adam:  
 and she says, 'You are not on that ship.' And I'm getting chills as I describe it. She knows it's the only thing he can do.
@@ -1172,7 +1172,7 @@ Well, she's the original Marvel girlfriend, and she's the most Marvel girl. Like
 Liv Tyler,
 
 [00:27:57] Will:  
-right? I understand why she doesn't come back and play Bruce Banner's girlfriend anymore. Pepper Potts, her name’s on the list.
+Right? I understand why she doesn't come back and play Bruce Banner's girlfriend anymore. Pepper Potts, her name’s on the list.
 
 [00:28:06] Adam:  
 Sorry, yeah. Go going back to Tony denies.
@@ -1214,10 +1214,10 @@ Very nervous, shy, furtive. This is outgoing Hulk.
 It was, and I you saw the first glimpse of outgoing Hulk in Ragnarok, you know where he's like not fire like I like fire girl,
 
 [00:28:51] Norm:  
-yeah,
+Yeah,
 
 [00:28:53] Will:  
-yeah, but this like I miss. I miss the fight between Bruce Banner and the Hulk. Like I like yeah. I miss the I miss Bruce Banner waking up after a few years on Sakaar, being like, " What the hell's going on, man?"
+Yeah, but this like I miss. I miss the fight between Bruce Banner and the Hulk. Like I like yeah. I miss the I miss Bruce Banner waking up after a few years on Sakaar, being like, " What the hell's going on, man?"
 
 [00:29:09] Norm:  
 We've seen that.
@@ -1280,7 +1280,7 @@ And then later on in the big battle when Groot gets hurt, when the sky, when the
 Yeah,
 
 [00:30:42] Will:  
-yeah. Well, I mean, so the thing is, Rocket's whole thing is, I don't need anybody. I don't need anybody. I don't need anybody except he realizes somewhere. I think in the second Guardians movie that probably he does need people.
+Yeah. Well, I mean, so the thing is, Rocket's whole thing is, I don't need anybody. I don't need anybody. I don't need anybody except he realizes somewhere. I think in the second Guardians movie that probably he does need people.
 
 [00:30:50] Adam:  
 Yeah, he does. The Yondu, the Yondu's. I'm still surprised by how moving the Yondu. Rocket scene is in Ragnarok. Ragnarok?
@@ -1319,7 +1319,7 @@ they need a team. You got a team figured out, right? You get a great comedy mome
 You also get this line. Wait a minute. So you are telling me Back to Future? Back to the Future was just bullshit.
 
 [00:31:29] Will:  
-so, the dial that that is right up there with like the hammer in Ultron, the hammer scene in Ultron, where they're all trying to lift the hammer.
+So, the dial that that is right up there with like the hammer in Ultron, the hammer scene in Ultron, where they're all trying to lift the hammer.
 
 [00:31:40] Adam:  
 Okay, so yeah, go ahead.
@@ -1511,7 +1511,7 @@ Taika Waititi.
 Taika
 
 [00:36:35] Adam:  
-Waititi. Taika Waititi. as Rock.
+Waititi. Taika Waititi as Rock.
 
 [00:36:37] Will:  
 Forever and always was, my favorite.
@@ -1559,7 +1559,7 @@ Thor in that moment would normally resort to fighting.
 Triggered in the psychotherapy sense, right? Not in common vernacular,
 
 [00:37:27] Adam:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:37:28] Norm:  
 And he confidently takes his hand off of him, and then uses his words to say, " You help me in a time of need. I’m gonna, let’s help each other.
@@ -1598,7 +1598,7 @@ We’ve got about 10 15 minutes here.
 We just did the second part in like two weeks. People love that. I mean, it all works on the end. Everything's happy at the end. Game over.
 
 [00:37:53] Adam:  
-I want to talk about the hammer, but let's get to time travel. first.
+I want to talk about the hammer, but let's get to time travel first.
 
 [00:37:56] Norm:  
 Okay, they jump back to different movies, callbacks. You have, I thought the other big emotional moment. Freya in Dark World, the one that no one likes.
@@ -1640,7 +1640,7 @@ I love that they say Back to the Future rules are bullshit, and then they comple
 I thought it was hilarious. Again, this is part of what we were talking about - the walk down memory lane of all the Marvel films. I thought it was hilarious to go spend so much time with. Cap in what I think is my least favorite of Captain America's uniforms, the Avengers uniform,
 
 [00:39:06] Norm:  
-yeah,
+Yeah,
 
 [00:39:07] Adam:  
 with the spangly bits right here on the shoulders.
@@ -1670,10 +1670,10 @@ in the comic books with Hail Hydra.
 Oh yeah,
 
 [00:39:26] Will:  
-yeah. Oh yeah,
+Yeah. Oh yeah,
 
 [00:39:27] Norm:  
-yeah. So
+Yeah. So
 
 [00:39:27] Will:  
 the director told me to get this.
@@ -1739,13 +1739,13 @@ Oh wow!
 So you know that coming into that movie, they only fought once,
 
 [00:40:38] Adam:  
-right? Right?
+Right? Right?
 
 [00:40:38] Will:  
 Right? Yeah, They fought in the Algarve [wording uncertain].
 
 [00:40:39] Adam:  
-yeah, yeah. When he was Loki, guy
+Yeah, yeah. When he was Loki, guy
 
 [00:40:42] Will:  
 brain control. Yeah.
@@ -1886,7 +1886,7 @@ I haven't seen enough movie yet.
 So I felt like when they hacked into Nebula and were like seeing through her the other Nebula eyes.
 
 [00:43:32] Adam:  
-that really so upset me. I mean, I really, it's a great plot twist.
+That really so upset me. I mean, I really, it's a great plot twist.
 
 [00:43:36] Will:  
 Oh, it's very good. I didn't see it coming at all, and I felt like we were reaching the climax at that point. I felt like we were there, right? I felt like that was the movie. Anyway,
@@ -1898,7 +1898,7 @@ my favorite part of the final battle is Cap picking up Thor's hammer.
 Oh, and not just picking up, calling it
 
 [00:43:52] Adam:  
-right. And there's a couple things about Cap that I love. I read an analysis of why in Infinity War when Thanos comes down with the glove and Cap stops it. Apparently, the glove responds to the will of who's touching it.
+Right. And there's a couple things about Cap that I love. I read an analysis of why in Infinity War when Thanos comes down with the glove and Cap stops it. Apparently, the glove responds to the will of who's touching it.
 
 [00:44:08] Norm:  
 Oh,
@@ -1964,19 +1964,19 @@ Like it's that that that is a
 He did say it's mostly gamma radiation which was canonical since in the Avengers 2012 he is brought in to search for the stone
 
 [00:45:27] Adam:  
-right because he’s the expert in gamma radiation oh right right right well done
+Right because he’s the expert in gamma radiation oh right right right well done
 
 [00:45:31] Will:  
 I just I was I expected that to be a point that somebody died
 
 [00:45:35] Adam:  
-oh interesting yeah
+Oh interesting yeah
 
 [00:45:37] Norm:  
 so big fight the big three walk up there's a great little montage which calls back to the first time they fought each other in the forest
 
 [00:45:44] Adam:  
-yeah
+Yeah
 
 [00:45:44] Norm:  
 except it's them three fighting Thanos a huge moment. You have the trailer faked you out because if you guys watch the trailer, the shot where he's tightening the shield, it's a full shield.
@@ -2066,7 +2066,7 @@ Well, no, and the Cap says, " Avengers assemble!"
 Avengers assemble! I mean, the whole crowd where I was watching it all cheered,
 
 [00:47:18] Will:  
-yeah, cheered, yeah, huge cheers,
+Yeah, cheered, yeah, huge cheers,
 
 [00:47:20] Adam:  
 total. And again, the way Cap says it, I mean, Chris Evans is such a wonderful. They're all such wonderful actors. I mean, that's the thing. Rewatching all these films, as we all have done, it just it is a call out to how every single character in these movies, whether big or small, does incredible work, is well directed, well written, and just beautiful. And the way he delivers that, which is just sort of like this. Assemble! Just, I love that.
@@ -2117,7 +2117,7 @@ Peter Parker.
 Yeah,
 
 [00:48:24] Norm:  
-yeah. We gotta jump to the end. Tony Stark sacrifices himself.
+Yeah. We gotta jump to the end. Tony Stark sacrifices himself.
 
 [00:48:29] Will:  
 Oh, The relay, that relay where they hand off through the whole history of Marvel of the MCU, and it goes from let's see, the when they when they're getting the glove to whoever needs to whoever it ends up with.
@@ -2216,7 +2216,7 @@ What do you mean?
 So Thanos says in the last movie when he snaps his fingers, what happens? What his end? His end game is his goal is to wake up on a farm. As the sun rises,
 
 [00:50:51] Adam:  
-oh man!
+Oh man!
 
 [00:50:52] Norm:  
 Oh no, he wants to finally rest and watch the sun rise to a grateful universe.
@@ -2234,7 +2234,7 @@ And when the camera pans through, it's the universe he built.
 Yeah,
 
 [00:51:04] Will:  
-yeah, that's amazing.
+Yeah, that's amazing.
 
 [00:51:06] Adam:  
 Yeah, and so moving. I was afraid we were going to lose Cap. I was.
@@ -2312,7 +2312,7 @@ Right.
 There's no post credit scene, so they
 
 [00:52:31] Adam:  
-oh no, they didn't say that. in the art.
+Oh no, they didn't say that. in the art.
 
 [00:52:33] Will:  
 Get the next people in, people were walking out like crying, shell shocked, mascara everywhere. Like there were spoilers written on the face of every person that left the theater.
@@ -2327,7 +2327,7 @@ But also. Like it was silent.
 Yeah,
 
 [00:52:49] Will:  
-people weren't talking. Usually, people talk at the end of these. movies.
+people weren't talking. Usually, people talk at the end of these movies.
 
 [00:52:51] Adam:  
 I totally agree with you. Yeah, it was the same. It was a very quiet, quiet exit.

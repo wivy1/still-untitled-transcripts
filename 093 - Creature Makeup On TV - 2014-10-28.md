@@ -14,7 +14,7 @@ I'm Adam.
 I’m Norm,
 
 [00:00:10] Frank:  
-and I’m Frank.
+And I’m Frank.
 
 [00:00:12] Will:  
 Hey, Frank! Welcome back.
@@ -89,7 +89,7 @@ Yes.
 Oh,
 
 [00:01:20] Will:  
-there will be a lot more of this. So, what are we talking about today?
+There will be a lot more of this. So, what are we talking about today?
 
 [00:01:25] Norm:  
 I think with Frank here, it'd be great for us to talk about creature effects. And we were having a conversation over lunch earlier about just makeup for TV shows versus makeup for movies, and
@@ -197,7 +197,7 @@ Buffy is amazing. Buffy was really amazing. They had a lot of fun with their mak
 Some. I mean, that's not. Of the fault of the designers or the makeup artists, a lot of times that's fault just because of the amount of time that they have.
 
 [00:04:57] Adam:  
-exactly, exactly, and that's totally understandable.
+Exactly, exactly, and that's totally understandable.
 
 [00:05:00] Will:  
 Well, but it gave the show a certain feel that worked for it,
@@ -218,7 +218,7 @@ But I think in that era there was two really awesome, awesome shows, which I thi
 Wait a minute,
 
 [00:05:13] Frank:  
-it was Buffy and
+It was Buffy and
 
 [00:05:15] Adam:  
 Xena.
@@ -239,7 +239,7 @@ Babylon Five.
 Babylon Five. X Files was before Babylon Five. Ah, I think that Babylon Five had some of the most diverse aliens and some of the most well done aliens of any, pretty much like episodic show.
 
 [00:05:28] Norm:  
-even more than Deep Space Nine.
+Even more than Deep Space Nine.
 
 [00:05:30] Adam:  
 Oh, a lot more than Deep Space Nine. No, they went way farther. In fact, actually, on prop store, Babylon Five makeups come up frequently. There's a lot of them out there, and it is the Star Trek universe. Really, the joke applies. It's mostly bumps on the forehead,
@@ -260,7 +260,7 @@ Don't like the ears, huh?
 I have a problem with the Ferengi's. At any rate,
 
 [00:06:00] Norm:  
-but the prophets, but the rules of acquisition. ways to live by
+But the prophets, but the rules of acquisition. ways to live by
 
 [00:06:00] Adam:  
 At any rate, Babylon Five. Some really innovative makeups. Some really cool stuff going on.
@@ -311,13 +311,13 @@ And getting a letter back with things like, oh, here's one of my appliances from
 That's awesome! God, yeah,
 
 [00:07:35] Frank:  
-yeah, wow.
+Yeah, wow.
 
 [00:07:36] Will:  
 I mean, writing a letter goes a long way.
 
 [00:07:37] Adam:  
-and going to Larchmont, New York, to his shop and going downstairs, and there's Regan, you know, the spinning head makeup from Exorcist and stuff like. And you wrote to Dick Smith.
+And going to Larchmont, New York, to his shop and going downstairs, and there's Regan, you know, the spinning head makeup from Exorcist and stuff like. And you wrote to Dick Smith.
 
 [00:07:46] Frank:  
 I wrote to Dick Smith. I got the course when I was in high school, I believe.
@@ -353,7 +353,7 @@ So Frank in high school.
 Yeah,
 
 [00:08:26] Adam:  
-you're working on makeup, like prosthetic makeup in high school.
+You're working on makeup, like prosthetic makeup in high school.
 
 [00:08:26] Frank:  
 Yeah.
@@ -389,7 +389,7 @@ Right.
 Some people are secretive, and that usually comes from insecurity, and artists are. Always insecure. So there's
 
 [00:09:51] Adam:  
-and the whole time at ILM, I only ran into a couple of people who were like that.
+And the whole time at ILM, I only ran into a couple of people who were like that.
 
 [00:09:51] Frank:  
 Yeah.
@@ -419,25 +419,25 @@ There are still some secretive techniques. I know of people who work at some big
 I know you do a lot of research. It takes a lot of R and D,
 
 [00:11:17] Adam:  
-and some of these things cost hundreds of thousands of dollars to develop, and the machines cost a ton of money, etc. I understand that
+And some of these things cost hundreds of thousands of dollars to develop, and the machines cost a ton of money, etc. I understand that
 
 [00:11:23] Norm:  
-it can be competitive in terms of getting contracts. So,
+It can be competitive in terms of getting contracts. So,
 
 [00:11:27] Frank:  
-but that's such an upper echelon thing. Like for the base, like people that want to get started in effects, or people that want to just learn some pretty advanced things. All of the information is out there.
+But that's such an upper echelon thing. Like for the base, like people that want to get started in effects, or people that want to just learn some pretty advanced things. All of the information is out there.
 
 [00:11:27] Adam:  
 It really is.
 
 [00:11:27] Frank:  
-and everybody shares all of their different ways of doing things because there's never one way to do everything.
+And everybody shares all of their different ways of doing things because there's never one way to do everything.
 
 [00:11:41] Norm:  
 So, what's the market like now in terms of TV shows using and hiring makeup artists and to do creature effects? Is are there still jobs like they were? Back in the late '90s,
 
 [00:11:53] Frank:  
-and I don't know that there is any like real big creature shows going on now. I know that there is like American Horror Story. There is a lot of stuff, and Falling Skies is doing a great job. A guy named Todd Masters has a shop down here in LA and up in Vancouver, and they are actually doing a lot of the CG stuff along with it, like the blinking eyes and stuff like that, to augment their makeups. And I think that that's kind of a forward thinking approach to well, a lot of our makeups get CG augmented anyway, so why don't we provide that service so that way we at least have control over the final look of it?
+And I don't know that there is any like real big creature shows going on now. I know that there is like American Horror Story. There is a lot of stuff, and Falling Skies is doing a great job. A guy named Todd Masters has a shop down here in LA and up in Vancouver, and they are actually doing a lot of the CG stuff along with it, like the blinking eyes and stuff like that, to augment their makeups. And I think that that's kind of a forward thinking approach to well, a lot of our makeups get CG augmented anyway, so why don't we provide that service so that way we at least have control over the final look of it?
 
 [00:12:21] Adam:  
 Yeah, got it.
@@ -458,16 +458,16 @@ Sorry, I am texting, but that's okay. You won't believe what I am just about to 
 Wow! Wow! Wow! And after the podcast, Adam’s going to post a brief apology online. Both texting, we're going to have to establish rules about texting during the podcast. So okay, so earlier on you were talking about appliances,
 
 [00:12:43] Frank:  
-yeah,
+Yeah,
 
 [00:12:43] Adam:  
-and you don't mean refrigerators.
+And you don't mean refrigerators.
 
 [00:13:01] Will:  
 No, no, no. Yeah, I mean this is
 
 [00:13:03] Frank:  
-so prosthetics.
+So prosthetics.
 
 [00:13:04] Will:  
 So when you say appliance, do you mean the whole makeup, or do you just mean like if somebody needs bigger cheekbones and the dots in the forehead from Star Trek or whatever?
@@ -482,7 +482,7 @@ Is it the whole thing?
 It could be any
 
 [00:13:14] Adam:  
-and all.
+And all.
 
 [00:13:15] Frank:  
 It could be a tiny little scar. It could be your full face wrapped in rubber.
@@ -566,13 +566,13 @@ It's not a thing you can do quickly. You just have to put the plug, the hair in,
 No,
 
 [00:15:09] Adam:  
-or you get a net and apply it, and
+Or you get a net and apply it, and
 
 [00:15:12] Frank:  
-it's
+It's
 
 [00:15:13] Adam:  
-a bunch of different.
+A bunch of different.
 
 [00:15:14] Frank:  
 Really, there's so many different ways to do it, but it's like really expensive to get good wigs, like really expensive,
@@ -614,16 +614,16 @@ We're a long way from the expensive digital fix of thickening Kevin Costner's ha
 No, anytime I see like really cool cool makeups in a movie, I always check the credits to see if Lola's in there because then they may replace or fix bad edges. Wow, yeah,
 
 [00:16:10] Adam:  
-that's amazing.
+That's amazing.
 
 [00:16:12] Frank:  
 There's yeah, that's
 
 [00:16:13] Adam:  
-but there's still makeup is still one of those industries that hasn't been super affected by CG, right? There's still a lot of shops doing it
+But there's still makeup is still one of those industries that hasn't been super affected by CG, right? There's still a lot of shops doing it
 
 [00:16:13] Norm:  
-by HD.
+By HD.
 
 [00:16:13] Adam:  
 I mean, It is being affected.
@@ -692,7 +692,7 @@ Well, I mean, but to me as a film goer, like that, like the merger of the two wo
 And that is
 
 [00:17:43] Will:  
-and that's wonderful.
+And that's wonderful.
 
 [00:17:54] Adam:  
 And that is like Peter Jackson, Guillermo, Jon Favreau.
@@ -731,10 +731,10 @@ When I was in New Zealand talking to Peter Jackson, he was like, " So yeah, I wa
 Oh man,
 
 [00:18:34] Will:  
-oh boy,
+Oh boy,
 
 [00:18:34] Frank:  
-that's cool."
+That's cool."
 
 [00:18:38] Adam:  
 Tell J. J. Abrams, I have Ackbar. If they need some Calamarians for the new movie, I've got the cast. Frank's got the mold. J. J., we will send you the mold. You can just use it.
@@ -752,7 +752,7 @@ mold. Technically, you should hire Frank, but if for some reason you have a prob
 Come on,
 
 [00:19:00] Adam:  
-you can't resculpt the Calamarians. Phil Tippett's original sculpt of Ackbar is the best. Ever and every attempt to resculpt it is terrible.
+You can't resculpt the Calamarians. Phil Tippett's original sculpt of Ackbar is the best. Ever and every attempt to resculpt it is terrible.
 
 [00:19:07] Will:  
 It ends up with these weird jowls.
@@ -809,7 +809,7 @@ That sounds good.
 I think our plan is to do one every other week, and we're going to start off with like six or eight of them for a season, and see how those things go, and see what kind of feedback we get, and then we’ll pick up
 
 [00:19:53] Will:  
-a cast of all star guests.
+A cast of all star guests.
 
 [00:19:55] Frank:  
 I have a laundry list of people that I need to call.
@@ -842,7 +842,7 @@ You know, the Behind the Myths tour is coming to the Nokia again in December.
 Yeah.
 
 [00:20:08] Adam:  
-and we're going to do the same map.
+And we're going to do the same map.
 
 [00:20:14] Frank:  
 Is it going to be me, you, Steve Johnson, and Max Landis just having a good time?

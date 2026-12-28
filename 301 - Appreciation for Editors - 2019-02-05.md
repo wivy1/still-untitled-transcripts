@@ -83,10 +83,10 @@ That won’t fly in weather like that..
 My ass, like when you're walking around the places where skin is like. Luckily, I have a beard. And I had a hat and I had mittens, but the like the area from the top of my beard to my glasses just felt like knives were stabbing it. And then after you've been outside for about 10 minutes, that also happens to your ass if you are not wearing double pants. Let's see what else. What else did I learn? I learned that if you lay down and make a snow angel when it's that cold, it is almost certainly a mistake, and that it once you get below negative 10, then it's cold enough that your skin doesn't have to be wet to stick to metal. So,
 
 [00:01:48] Adam:  
-oh wow,
+Oh wow,
 
 [00:01:48] Will:  
-yeah, like if it started getting tacky when I grabbed door handles when I didn’t have my gloves on one day.
+Yeah, like if it started getting tacky when I grabbed door handles when I didn’t have my gloves on one day.
 
 [00:02:29] Adam:  
 I will tell you that when we were filming in Mat-Su, Alaska, and staying at the Captain Cook Hotel in Anchorage,
@@ -308,7 +308,7 @@ Oh wow!
 The smaller rooms,
 
 [00:10:14] Adam:  
-yeah,
+Yeah,
 
 [00:10:14] Will:  
 but it kind of self organizes. It's really a neat process. And as opposed to a normal conference, it goes from like nine o'clock in the morning until five o'clock, and then you go home and go to a bar or something, Yeah, hang out with people that you met that day. This one starts at like 10 and goes until six o'clock in the morning. Sometimes,
@@ -443,7 +443,7 @@ Yeah.
 So I went to the very first one, and I immediately made a couple of friends in like the first three hours I was there, and then I hung out with those people the rest of the weekend, and it was great. It was a lovely time, but when I went back and saw all the people posting about that weekend and saw all the other interesting people that were there that I missed because I just hung out with like three people I was comfortable with immediately,
 
 [00:14:30] Adam:  
-yeah,
+Yeah,
 
 [00:14:30] Will:  
 it's like, well, I've really boned this up, haven't I?
@@ -458,7 +458,7 @@ Yeah, but look, FOMO is a real FOMO is real. Imposter syndrome also real. But yo
 I don’t expect you to. He meets a lot of people. John does,
 
 [00:15:28] Will:  
-yeah, yes, he's a busy man. So what do you guys do while I was freezing my ass off in Chicago?
+Yeah, yes, he's a busy man. So what do you guys do while I was freezing my ass off in Chicago?
 
 [00:15:35] Adam:  
 I'm and I'm I'm as I will be for the next several for the next dozen weeks or so. I am I'm still in production on this new project. We are this is airing next week.
@@ -494,13 +494,13 @@ there is an opportunity to kind of do something different too [unclear: ∅ / ri
 Well, not [unclear: an opportunity / an oppor]. It’s, I think of it as less an opportunity than a requirement,
 
 [00:16:55] Will:  
-right?
+Right?
 
 [00:16:56] Adam:  
 But also, we've just made decisions to film certain things in different ways, and to choose to cover different aspects of the narrative, and then once it's in the edit suite, then a show comes out of that, and we're not sure what that show is going to feel like, right? Like that's the coolest part to me, is that you do your best on set, and then. In post, this show comes out of it, and the fact is that the first rough cut of post I talked about this the last time with Junior. The first rough cut out of post always unhinges me because it's not a show yet;
 
 [00:17:33] Will:  
-right?
+Right?
 
 [00:17:34] Adam:  
 It's just an assembly of the story, but it doesn't have a point of view, and you kind of find that point of view in the first two or three episodes, and then you start to understand what you're working with. And that's been really fun.
@@ -542,7 +542,7 @@ and if you're curious about this process at all, I strongly recommend you try fi
 Yeah,
 
 [00:20:07] Adam:  
-yeah.
+Yeah.
 
 [00:20:07] Will:  
 What's the documentary that Joey used to recommend when people asked about editing? Do you remember?
@@ -569,7 +569,7 @@ It's the cutting edge.
 Cutting edge. There you go. Yes. Thank you.
 
 [00:20:23] Adam:  
-I like the way you guys workshop that. between the two brains..
+I like the way you guys workshop that between the two brains..
 
 [00:20:25] Norm:  
 Yes.
@@ -794,7 +794,7 @@ It's really good.
 And I seem to remember I couldn't remember if it was Tony or not. I forgot to go look it up when I got home. But there's a there is an online analysis of a long scene between Jimmy Stewart and a psychiatrist. I think
 
 [00:29:06] Norm:  
-yes, when he's in the institution, and it's the last time you see Midge. I think she walks out from the institution, and then he talks about how he's obsessed.
+Yes, when he's in the institution, and it's the last time you see Midge. I think she walks out from the institution, and then he talks about how he's obsessed.
 
 [00:29:17] Adam:  
 But, this whole scene is involves all these camera angles, and Hitchcock is doing all of the storytelling by the choice of angles and the way he's cutting and pacing the scene. And I was trying, I was watching at Foreign Cinema last night, and trying [unclear: ∅ / to] remember who had done a piece because I wanted to go watch that again.
@@ -830,7 +830,7 @@ Wong Kar Wai's " In the Mood for Love." You know when you bite into something, a
 Yeah,
 
 [00:30:13] Adam:  
-right. You take in something that's so other; it changes your whole perspective on that landscape. In the mood for love made it clear to me that I know nothing about color in film. It is a mind blowing. Dive into the power of color as a as an emotional driver of the plot, like a Stanley Donen film. It's so incredible. And he, Wong Kar Wai, used the same DP for a lot of films. An Australian man whose name escapes me right off the top of my head. But in the mood for love,
+Right. You take in something that's so other; it changes your whole perspective on that landscape. In the mood for love made it clear to me that I know nothing about color in film. It is a mind blowing. Dive into the power of color as a as an emotional driver of the plot, like a Stanley Donen film. It's so incredible. And he, Wong Kar Wai, used the same DP for a lot of films. An Australian man whose name escapes me right off the top of my head. But in the mood for love,
 
 [00:30:47] Norm:  
 he did a Hero as well.
@@ -902,13 +902,13 @@ You're reminding me that in high school, my best friend wanted to show me Quadro
 Okay,
 
 [00:32:26] Adam:  
-yeah.
+Yeah.
 
 [00:32:27] Will:  
 I had the exact opposite experience. I watched Star Trek Discovery on the plane,
 
 [00:32:32] Adam:  
-yeah,
+Yeah,
 
 [00:32:33] Will:  
 and I hadn't watched Star Trek Discovery yet.
@@ -1097,7 +1097,7 @@ Is that the John Grisham movie? It's based on a John Grisham book.
 I think so. I think so. Yeah,
 
 [00:36:56] Adam:  
-yeah. Runaway Jury is a John Grisham film, but wait, which one is Runaway Jury?
+Yeah. Runaway Jury is a John Grisham film, but wait, which one is Runaway Jury?
 
 [00:37:00] Norm:  
 Runaway Jury is the one where they load the jury, and John Cusack and I believe Rachel Weisz are in on it to get him on the jury.
@@ -1235,7 +1235,7 @@ Sure.
 Maybe if you're someplace it's really cold, you don't have to go out of the house. Don't go out. Tape up your windows and turn on the heater extra high. And look, I got into a car, and the person who's driving was like, " Hey, can you rub your mitten on the inside of the window so I can see out of the rearview mirror on the side?" And I was like, " Wait, this that I'm the frost that's on the inside of the window that I'm rubbing off is the water from your breath
 
 [00:40:10] Adam:  
-right
+Right
 
 [00:40:11] Will:  
 when you rode in the car last time?

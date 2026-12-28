@@ -20,7 +20,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:12] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:13] Will:  
 Greetings, everybody. It's a lovely Saturday morning here in San Francisco.
@@ -50,7 +50,7 @@ one way to kill these two. It's with the Blade Runner blaster.
 I don't know if you talked about this on the show before, but when you saw Pacific Rim and saw the skin mite, which they made animatronic ones, we did a video at Comic Con about the Legacy Effects, the moving ones. You recognized that there was an actual creature, a real creature,
 
 [00:00:46] Adam:  
-yes, in the world. They're called isopods.
+Yes, in the world. They're called isopods.
 
 [00:00:49] Norm:  
 Isopods.
@@ -77,13 +77,13 @@ Right. If you want to cosplay at a convention or go for Halloween as Charlie Day
 Right.
 
 [00:01:38] Norm:  
-that's a perfect companion piece.
+That's a perfect companion piece.
 
 [00:01:40] Adam:  
 Absolutely.
 
 [00:01:41] Will:  
-it's an easy costume too.
+It's an easy costume too.
 
 [00:01:42] Adam:  
 Totally right.
@@ -92,13 +92,13 @@ Totally right.
 Yeah.
 
 [00:01:42] Adam:  
-and you all you got to do is talk like this.
+And you all you got to do is talk like this.
 
 [00:01:45] Norm:  
 And
 
 [00:01:46] Adam:  
-oh my god! So we've been doing a bunch of spoiler casts lately.
+Oh my god! So we've been doing a bunch of spoiler casts lately.
 
 [00:01:51] Will:  
 Yeah.
@@ -119,7 +119,7 @@ I thought you were going to say this time it's personal.
 This time,
 
 [00:02:22] Norm:  
-this time it's personal. It's a different kind of spoiler cast because this is about a book. Yeah.
+This time it's personal. It's a different kind of spoiler cast because this is about a book. Yeah.
 
 [00:02:26] Adam:  
 Yes,
@@ -140,7 +140,7 @@ So, from what I actually don't know a lot about Andy Weir. I know that this is h
 But I mean, even if he doesn't, well, first off, he lives in the Bay Area, so I think he lives down in Foster City. He's a friend.
 
 [00:03:01] Adam:  
-of a friend.
+Of a friend.
 
 [00:03:02] Will:  
 Yeah, he. Even if he's not, even if he doesn't have friends at Ames or JPL or wherever, a lot of the information that's in the book is probably online in white papers and stuff like that. So we should explain what the book.
@@ -158,7 +158,7 @@ It's mostly from the first person, and the thing that's remarkable about it is o
 So, if you haven't read the book,
 
 [00:04:00] Adam:  
-just stop right now and read the book.
+Just stop right now and read the book.
 
 [00:04:00] Will:  
 Come back, come.
@@ -191,10 +191,10 @@ Oh wow!
 So that you can tell when these two guys are talking to each  other,
 
 [00:04:53] Will:  
-who's who? The other guy,
+Who's who? The other guy,
 
 [00:04:55] Adam:  
-yeah. He does Southern accents. He does Chinese accents. He does everything, and I mean, it's a tour de force of audiobook.
+Yeah. He does Southern accents. He does Chinese accents. He does everything, and I mean, it's a tour de force of audiobook.
 
 [00:05:04] Norm:  
 I want to talk about the audiobook in terms of how this, as people are movie fans, how that affects your perception of what a movie of this would be like. But we'll get that in a little bit.
@@ -230,7 +230,7 @@ It's a very cursy book.
 Oh well, I mean, I think the situation that Frank
 
 [00:05:33] Adam:  
-absolutely, but it actually made me think about that. I know I'm going off on another tangent, but it made me wonder about the movie because I'm sure they're going to aim for a PG-13 on the movie when it really should be an R because everyone says fuck all over the place.
+Absolutely, but it actually made me think about that. I know I'm going off on another tangent, but it made me wonder about the movie because I'm sure they're going to aim for a PG-13 on the movie when it really should be an R because everyone says fuck all over the place.
 
 [00:05:44] Will:  
 I think. I think. I mean, here's the thing: it's written. It's first person written by a guy who is on the. Public is already losing interest in going to Mars. It's the third Mars mission.
@@ -269,7 +269,7 @@ All done.
 Yes,
 
 [00:06:43] Adam:  
-and so every last technological thing in this book is described in the most painstaking detail. And it's correct, but and from an engineering standpoint, it's correct.
+And so every last technological thing in this book is described in the most painstaking detail. And it's correct, but and from an engineering standpoint, it's correct.
 
 [00:06:53] Will:  
 It's also important to say it's not tedious. Like you could do like the reason I compared it to Hunt for October is it is the same level of gripping. He sets up everything you need to know, even if you have no knowledge of this stuff at all, to understand why it's concerning. Like he there is a passage early on where he talks about the sequence of things that can go wrong that will kill him,
@@ -299,13 +299,13 @@ Well, but I think it starts out that way, and I think about let's say because he
 Yeah.
 
 [00:08:03] Will:  
-he's on Mars for a year and a half.
+He's on Mars for a year and a half.
 
 [00:08:04] Adam:  
 Yeah.
 
 [00:08:05] Will:  
-he about three or four months in. I think it becomes his way of keeping sane.
+He about three or four months in. I think it becomes his way of keeping sane.
 
 [00:08:09] Adam:  
 Oh, absolutely,
@@ -314,7 +314,7 @@ Oh, absolutely,
 Like, absolutely.
 
 [00:08:11] Adam:  
-right, right, right. No, I agree, and that's what I mean is that the journal goes through a progression that doesn't ever feel you never feel like you are being handed exposition,
+Right, right, right. No, I agree, and that's what I mean is that the journal goes through a progression that doesn't ever feel you never feel like you are being handed exposition,
 
 [00:08:11] Will:  
 Right?
@@ -341,10 +341,10 @@ I thought it was in this guy's head.
 Yeah.
 
 [00:08:34] Norm:  
-very, and then suddenly you got a very, and then he experiments with different ways of formatting the chapters,
+Very, and then suddenly you got a very, and then he experiments with different ways of formatting the chapters,
 
 [00:08:40] Adam:  
-and even goes to. Even more distant third person to talk to you about the manufacturing of parts of the habitat that he's in that will fail, called the hab.
+And even goes to. Even more distant third person to talk to you about the manufacturing of parts of the habitat that he's in that will fail, called the hab.
 
 [00:08:40] Will:  
 Right.
@@ -353,7 +353,7 @@ Right.
 When that the when
 
 [00:08:51] Will:  
-the seam breaks, there's a and it's interesting because it's the kind of thing you think, oh, this crazy sequence of events could never happen, and then you go back and think about what you know about Apollo 13 and the and you know the Challenger disaster and the Columbia disaster and the tiny series of mistakes, hundreds and thousands of hours back down the supply chain that caused
+The seam breaks, there's a and it's interesting because it's the kind of thing you think, oh, this crazy sequence of events could never happen, and then you go back and think about what you know about Apollo 13 and the and you know the Challenger disaster and the Columbia disaster and the tiny series of mistakes, hundreds and thousands of hours back down the supply chain that caused
 
 [00:08:51] Adam:  
 Yeah.
@@ -383,13 +383,13 @@ Like talking about the calories,
 calories, right? He's like he has enough food for 400 days, but he has to survive for at least 950 days if he's going to wait until the other crew comes back to the
 
 [00:09:54] Will:  
-next mission.
+Next mission.
 
 [00:09:54] Adam:  
 Worst case scenario, and
 
 [00:09:56] Norm:  
-it's a book for nerds. Like we all do the fun thought experiment: How would you survive? How would you deal with this situation? And he walks through every little bit in a way that oh, I never, I wouldn't have thought of that. Oh my gosh!
+It's a book for nerds. Like we all do the fun thought experiment: How would you survive? How would you deal with this situation? And he walks through every little bit in a way that oh, I never, I wouldn't have thought of that. Oh my gosh!
 
 [00:10:07] Adam:  
 Even down to how NASA's water reclaimers work within a sealed habitat and a closed system, so that as you're breathing and exhaling and sweating and urinating, all of that water is being reclaimed, filtered, and fed back into the system. And how he hacks that to both build his own water from a separate tank of hydrogen and oxygen.
@@ -422,7 +422,7 @@ Right. They’re sending on a multi-year Mars mission. They make sure that every
 seems like the handyman,
 
 [00:11:06] Adam:  
-the materials engineer. Yeah. And both of those turn out to be critical to his survival.
+The materials engineer. Yeah. And both of those turn out to be critical to his survival.
 
 [00:11:11] Norm:  
 And he's also personality-wise, the jokester.
@@ -443,7 +443,7 @@ Yeah. Eight month journey.
 Eight month journey. And NASA is late in informing them that their crewman is still alive because they're worried about their morale because they won't be able to do anything about it. And when he finds out, when the main character finds out, he's like, he writes, " Are you fucking kidding me? Tell them already." And he's told by the NASA guy, " Hey, please watch your language. There's 1 billion people reading every single one of your missives from Mars." And his next missive is, " Hey boobies,"
 
 [00:12:01] Norm:  
-with a
+With a
 
 [00:12:01] Will:  
 emoticon boobies.
@@ -458,7 +458,7 @@ Yeah.
 He like the balance. Oh,
 
 [00:12:12] Will:  
-and we're back. Had a slight malfunction there, but we Mark Watneyed that shit.
+And we're back. Had a slight malfunction there, but we Mark Watneyed that shit.
 
 [00:12:17] Adam:  
 There we go. We figured it out. So now we're no longer recording on a GoPro. We're recording on a laptop.
@@ -497,7 +497,7 @@ A lot of reading books.
 No radio contact. A lot of Three’s Company. It seems like
 
 [00:12:57] Norm:  
-yeah, '70s TV.
+Yeah, '70s TV.
 
 [00:12:58] Will:  
 Yeah, '70s TV. Disco.
@@ -509,19 +509,19 @@ He ends a chapter with like his missives about '70s TV and disco and stuff like 
 Also, there was a convention he did when he cuts to the third person, it's to show you what's going on Earth about the fact that an astronaut turns out to be alive when they thought he was dead, and you know they cut to the NASA's PR person and she's thinking, I'm going to have to make this announcement, and everyone in the world will see this, so the language has to be good. In fact, every documentary that will ever air about this occurrence. Will include my first statement at this press conference,
 
 [00:13:37] Norm:  
-which is a fantastic like
+Which is a fantastic like
 
 [00:13:39] Adam:  
 way of giving you the scale and the scope of the way people, and that's really what the book does beautifully: is describe the scale and the scope of NASA's mission and how the people within it understand their roles,
 
 [00:13:51] Norm:  
-the organizational behavior, logistics. So you have the culture of NASA, which isn't perfect. There are just real people  too,
+The organizational behavior, logistics. So you have the culture of NASA, which isn't perfect. There are just real people  too,
 
 [00:13:57] Adam:  
-and there's some real
+And there's some real
 
 [00:13:58] Norm:  
-people.
+People.
 
 [00:13:58] Adam:  
 They actually deal with the dysfunctional parts of the NASA culture.
@@ -533,7 +533,7 @@ You have the elements of the Apollo Apollo 13, where like dump everything on the
 Yeah.
 
 [00:14:03] Norm:  
-you have elements of gravity of survival, where that was in real time, several hours, close real time. This is over a span of a year and a half.
+You have elements of gravity of survival, where that was in real time, several hours, close real time. This is over a span of a year and a half.
 
 [00:14:19] Will:  
 And originally, you think it's going to be much longer, actually.
@@ -557,7 +557,7 @@ I mean, talk about and to spend hundreds of millions to save one person. It's th
 Yeah.
 
 [00:15:08] Norm:  
-which talks about my journey. It's as much about survival as but why we why people united to do this.
+Which talks about my journey. It's as much about survival as but why we why people united to do this.
 
 [00:15:15] Will:  
 Why we explore?
@@ -581,7 +581,7 @@ Yeah.
 1,800 miles - it's a long journey,
 
 [00:15:32] Will:  
-right? Well, and it's in 90-kilometer chunks. Isn’t that amazing, or less in many cases?
+Right? Well, and it's in 90-kilometer chunks. Isn’t that amazing, or less in many cases?
 
 [00:15:36] Adam:  
 And he's as he's driving, he starts naming stuff that for himself. He's like, " Screw it! I'm the first one to see this. I'm calling this the Watney Triangle."
@@ -593,7 +593,7 @@ There's a couple of moments where he's like, " Well, I guess this is the first t
 Yeah, yeah.
 
 [00:16:15] Will:  
-and then also stuff to plant. Like they, it was happening over Thanksgiving, so they happened to
+And then also stuff to plant. Like they, it was happening over Thanksgiving, so they happened to
 
 [00:16:20] Adam:  
 Yeah.
@@ -602,7 +602,7 @@ Yeah.
 ship some potatoes out. He's like, " Well,
 
 [00:16:21] Adam:  
-he was able to use those to make some extra calories."
+He was able to use those to make some extra calories."
 
 [00:16:24] Will:  
 Glad I'm a botanist,
@@ -614,7 +614,7 @@ Right?
 And then the interesting thing about that and is he finds out because. It's NASA, and because it was all cleansed before it was shipped up, and because he's in a clean environment, his potatoes grow crazy well. But he has to make the soil, and the making of the soil
 
 [00:16:43] Adam:  
-is an endless backbreaking operation of moving
+Is an endless backbreaking operation of moving
 
 [00:16:43] Will:  
 Yeah.
@@ -644,7 +644,7 @@ Night soil, yes. His problem is become surface area.
 Yeah.
 
 [00:17:11] Norm:  
-like where does he find the actual physical area to grow mathematically enough for his caloric intake per day?
+Like where does he find the actual physical area to grow mathematically enough for his caloric intake per day?
 
 [00:17:19] Adam:  
 It's really every bit of it is thrilling. Even having read it and listening to it only a month later, I'm just On the edge of my seat. I've been listening to it every time I've been driving over the past week.
@@ -656,7 +656,7 @@ Well, and so then the other thing that I thought was wonderful is the there's a 
 But they were  looking at the site.
 
 [00:17:58] Will:  
-as quickly as they could.
+As quickly as they could.
 
 [00:17:59] Adam:  
 Well, oh, I see. Like, see if they
@@ -713,10 +713,10 @@ rooting for him. Really, I also found that incredibly moving.
 And NASA
 
 [00:19:09] Adam:  
-just what the
+Just what the
 
 [00:19:10] Norm:  
-doesn't understand. Like he builds a little a room for himself, and they call it a workshop. Oh, he must need a workshop, but it's psychologically, he needs space.
+Doesn't understand. Like he builds a little a room for himself, and they call it a workshop. Oh, he must need a workshop, but it's psychologically, he needs space.
 
 [00:19:17] Will:  
 He just wanted to stand up.
@@ -749,7 +749,7 @@ There's no Deus Ex Machina.
 No,
 
 [00:20:03] Norm:  
-it's not hard science fiction.
+It's not hard science fiction.
 
 [00:20:04] Adam:  
 No, it's and the only bit, the only
@@ -758,7 +758,7 @@ No, it's and the only bit, the only
 bit that he It is actually.
 
 [00:20:08] Adam:  
-doesn't quite explain is he talks about the EVA suits now being pretty trivial to move around in.
+Doesn't quite explain is he talks about the EVA suits now being pretty trivial to move around in.
 
 [00:20:13] Will:  
 Well, presumably that's at the end of
@@ -770,7 +770,7 @@ They're hard work, but nowhere near as hard as the current EVA suits.
 Right, because there's no way anyone in current EVA suits could
 
 [00:20:21] Adam:  
-get in and out in 10 minutes.
+Get in and out in 10 minutes.
 
 [00:20:23] Norm:  
 Could also like load up boulders.  and actually do mechanical work.
@@ -788,7 +788,7 @@ Absolutely. So he posits that that's been perfected, and you can get in and out 
 yourself
 
 [00:20:41] Norm:  
-by yourself.
+By yourself.
 
 [00:20:41] Will:  
 Because like right now, you can't do that.
@@ -824,7 +824,7 @@ And then the rovers, the two rovers,
 Yeah.
 
 [00:21:09] Norm:  
-those seem like a little. The fact that you have interior space, and
+Those seem like a little. The fact that you have interior space, and
 
 [00:21:16] Adam:  
 again, though, when he's talking about it, remember he says it takes 250 seconds to get through to drill a hole, each hole through the fiberglass shell, which means it's got to be. Dimensionally super thick at the same time as it's lightweight, so it's layers of carbon fiber and some filler in order to be able to maintain an atmosphere. Right.
@@ -914,22 +914,22 @@ And the way they just and they describe in great detail exactly why it blows.
 Yeah.
 
 [00:24:03] Norm:  
-so brilliant. Like to explain in a way where you can imagine NASA engineers not thinking about this because they were rushing that particular -
+So brilliant. Like to explain in a way where you can imagine NASA engineers not thinking about this because they were rushing that particular -
 
 [00:24:11] Adam:  
 Right, and it's a very small thing, and
 
 [00:24:12] Will:  
-it's a couple small things that cascade. Yeah,
+It's a couple small things that cascade. Yeah,
 
 [00:24:14] Adam:  
-and again, it's. Every bit of it is understandable and made really, really clear. It is the best kind of science writing. So, and I might mention, Chris Hadfield absolutely loved this.
+And again, it's. Every bit of it is understandable and made really, really clear. It is the best kind of science writing. So, and I might mention, Chris Hadfield absolutely loved this.
 
 [00:24:27] Will:  
 I was going to ask,
 
 [00:24:27] Adam:  
-totally like, oh, it's so great!
+Totally like, oh, it's so great!
 
 [00:24:29] Norm:  
 He blurbed the back of the book.
@@ -956,16 +956,16 @@ Yeah, that's the bit right. Rich Purnell comes up with the Purnell maneuver.
 Yeah,
 
 [00:25:00] Adam:  
-which is which
+Which is which
 
 [00:25:00] Will:  
-he didn't call it that. They ended up no, but
+He didn't call it that. They ended up no, but
 
 [00:25:02] Adam:  
-to use the currently returning crew’s acceleration speed to do a gravity assist from Earth while picking up a food supply and slingshot back to Mars faster than anybody else can
+To use the currently returning crew’s acceleration speed to do a gravity assist from Earth while picking up a food supply and slingshot back to Mars faster than anybody else can
 
 [00:25:14] Will:  
-because they don't have to stop and
+Because they don't have to stop and
 
 [00:25:16] Adam:  
 start again. But there's a bit of a mutiny, and the mutiny is announced. By the Hermes three, Ares three, the Hermes ship or the Ares three crew, sending a missive to NASA saying, " Rich Parnell is a steely-eyed rocket man." Well, that's the point at which I got a little teary. I was like, "
@@ -989,7 +989,7 @@ There's nothing in arm's reach anymore. I was trying not to make noise.
 I want that Hellboy to be wearable. Yeah,
 
 [00:26:10] Will:  
-you could wear it.
+You could wear it.
 
 [00:26:11] Adam:  
 It’s a nice looking one. Yeah, his eyes need some trimming because they poke right into my eyes as they currently are. It's a nice looking mask, though.
@@ -1013,7 +1013,7 @@ There's a moment. As the Hermes is coming back to Earth there is time delays thr
 He did.
 
 [00:26:35] Will:  
-and the relative time on Earth and Mars from the start to the finish, so all that stuff's right. He, when Hermes is close enough to Earth that they can have close to real time communications with their families, the Ares three crew, the people who you don't really you kind of know because Mark Watney talks about them a lot, but you don't know them because you don't spend that much time on Hermes, and they start talking to their families and talking about you know what goes wrong if the food resupply mission doesn't make it to the ship.
+And the relative time on Earth and Mars from the start to the finish, so all that stuff's right. He, when Hermes is close enough to Earth that they can have close to real time communications with their families, the Ares three crew, the people who you don't really you kind of know because Mark Watney talks about them a lot, but you don't know them because you don't spend that much time on Hermes, and they start talking to their families and talking about you know what goes wrong if the food resupply mission doesn't make it to the ship.
 
 [00:27:01] Adam:  
 Yeah.
@@ -1055,7 +1055,7 @@ His wife's pissed. You are going to be gone for another two years. Fuck you."
 This is the  thing,
 
 [00:27:27] Will:  
-but you had to do it. I get it.
+But you had to do it. I get it.
 
 [00:27:29] Norm:  
 That I think would be better translated in movie form because we're talking about the crew, which already spent eight months getting there, did not get the full 30 days they wanted on Mars, and then had to spend eight months getting back. And they have the moments of the family, but you never get that one shot which you can, I guess, is best done visually, where they finally see home again.
@@ -1103,7 +1103,7 @@ They would have to get rid of the dude who doesn't get laid. Bit at the end,
 funniest bit. That's hilarious. Scott is a perfect choice for this. He really understands the drama of space and has worked with it a bunch. I know that Prometheus has mixed reviews, but Ridley Scott really is an amazing, amazing director. And I found myself listening to it the second time, knowing that it's being developed, thinking about you have to cut a whole bunch. You have to chop a whole bunch of action out of this film,
 
 [00:29:03] Will:  
-but so much of it happens in his head. I think you just remove the number of disasters on Mars, cut those down, and
+But so much of it happens in his head. I think you just remove the number of disasters on Mars, cut those down, and
 
 [00:29:11] Norm:  
 less exposition and more showing.
@@ -1121,7 +1121,7 @@ I think that's pretty accurate.
 I think the movie's going to end up being. Almost like 50-50, if not a little more on Earth,
 
 [00:29:32] Norm:  
-because you need the supporting  cast.
+Because you need the supporting  cast.
 
 [00:29:33] Adam:  
 You'd be bouncing back and forth for expositional purposes and for scope and scale.
@@ -1199,7 +1199,7 @@ And then you have natural cadences of like problem solving, living, and then hur
 Yeah.
 
 [00:32:17] Norm:  
-and then problem solving.
+And then problem solving.
 
 [00:32:18] Adam:  
 And so, right there's entire. I mean, a good 20% of the book is him just talking about how he might do something and his potential scenarios. All that's kind of gets, I'm sure,
@@ -1241,7 +1241,7 @@ Let's talk about this because the book ends. It just hits a wall. It basically a
 So,
 
 [00:32:55] Will:  
-which you know, it starts when he's left behind, and it finishes when he leaves the planet and successfully gets on the ship.
+Which you know, it starts when he's left behind, and it finishes when he leaves the planet and successfully gets on the ship.
 
 [00:33:00] Adam:  
 The ultimate, to me, the takeaway from the book is the tenacity of life, right? That is the repeated refrain from the bacteria that survives the hab's depressurization and freezing to his never ever giving up, even when he's in an airlock 120 meters from the hab that's already deflated and he has no idea how he's going to survive this with a broken faceplate. His tenacity, and so I think you are right. An epilogue might show him, like frankly, for all of its campiness, I love the epilogue in Saving Private Ryan
@@ -1259,19 +1259,19 @@ Yes.
 And that preciousness of life, that preciousness of understanding, how both delicate and tenacious it  is,
 
 [00:33:48] Norm:  
-and
+And
 
 [00:33:48] Adam:  
-in equal measures,
+In equal measures,
 
 [00:33:49] Norm:  
-the connection that he has with an entire planet and an entire planet's connection with him, which is not direct, and you in the book never get you never see that reciprocated. That I think for viewers, you need to have that. All the people at NASA, all the supporting members,
+The connection that he has with an entire planet and an entire planet's connection with him, which is not direct, and you in the book never get you never see that reciprocated. That I think for viewers, you need to have that. All the people at NASA, all the supporting members,
 
 [00:34:06] Adam:  
-and the clarity that astronauts get chosen for a specific type of tenacity and unflappability, and also a desire to explore. Like Watney never loses the understanding that he is doing something that no one else has ever undergone, and it's important for science. He keeps on throughout the entire book collecting soil samples and noting where he got them from for posterity. And just a second, it's that exploration. I asked Hadfield during a Q and A we did down at NASA last year. Admittedly, a softball question, but it needs to be you know one he’s totally ready for, but needs to be answered all the time. Which is why go to space. We have plenty of problems down here to spend money on. And Chris Hadfield pointed out in this beautiful way. He said every generation since we've been around a campfire has sent its best and its brightest out to the edge to explore what's there
+And the clarity that astronauts get chosen for a specific type of tenacity and unflappability, and also a desire to explore. Like Watney never loses the understanding that he is doing something that no one else has ever undergone, and it's important for science. He keeps on throughout the entire book collecting soil samples and noting where he got them from for posterity. And just a second, it's that exploration. I asked Hadfield during a Q and A we did down at NASA last year. Admittedly, a softball question, but it needs to be you know one he’s totally ready for, but needs to be answered all the time. Which is why go to space. We have plenty of problems down here to spend money on. And Chris Hadfield pointed out in this beautiful way. He said every generation since we've been around a campfire has sent its best and its brightest out to the edge to explore what's there
 
 [00:35:04] Will:  
-to the frontier.
+To the frontier.
 
 [00:35:05] Adam:  
 And that's what we do as a species. It's just it's innate and it's genetic. It's evolutionary. And the book never loses that either. It completely understands that that's the purpose and the point.
@@ -1301,7 +1301,7 @@ stack them. Yeah, get everything ready to go. That that is preceded and posteate
 Then has to bring into the airlock and fold up and put back in his rover every single day for 95 days
 
 [00:36:09] Will:  
-or something like that. He has to
+Or something like that. He has to
 
 [00:36:11] Norm:  
 50 days, yeah.
@@ -1346,7 +1346,7 @@ It's not gratuitous.
 A lot of people,
 
 [00:36:51] Adam:  
-but it's honest and it's for a first book. It's dramatically remarkable how much he throws at his character, and then it's like I love writers who paint their characters into corners, and then they pull themselves out in ways you couldn't have imagined that are totally feasible.
+But it's honest and it's for a first book. It's dramatically remarkable how much he throws at his character, and then it's like I love writers who paint their characters into corners, and then they pull themselves out in ways you couldn't have imagined that are totally feasible.
 
 [00:37:08] Norm:  
 He's a little faultless.
@@ -1367,7 +1367,7 @@ Like the psychological strain, I know, isn't the point of the book, but it doesn
 You get one, there’s one bit where he’s like, "Fuck this hab, fuck this."
 
 [00:37:28] Norm:  
-yeah. He never becomes a plot point.
+Yeah. He never becomes a plot point.
 
 [00:37:30] Adam:  
 It's true. This is all. This is totally true. But again, he's been. If you're an astronaut,
@@ -1376,13 +1376,13 @@ It's true. This is all. This is totally true. But again, he's been. If you're an
 Yeah.
 
 [00:37:30] Adam:  
-you've been selected from the top of a very big pyramid.
+You've been selected from the top of a very big pyramid.
 
 [00:37:40] Will:  
 Yeah, I mean,
 
 [00:37:41] Adam:  
-you’ve been selected for all of these qualities, including exactly this kind of
+You’ve been selected for all of these qualities, including exactly this kind of
 
 [00:37:45] Will:  
 relentlessness.
@@ -1397,7 +1397,7 @@ That was Skylab.
 No, no, earlier
 
 [00:37:59] Will:  
-than that. Before that,
+Than that. Before that,
 
 [00:38:00] Adam:  
 earlier than that, there was one where they literally just stopped talking to NASA for a couple of days.
@@ -1415,28 +1415,28 @@ Well, and also learned about schedule. I mean, this when we talked about Hadfiel
 Yeah.
 
 [00:38:15] Will:  
-is that they have the Hermes has a centripetal spinning.
+Is that they have the Hermes has a centripetal spinning.
 
 [00:38:15] Adam:  
 Yeah.
 
 [00:38:15] Will:  
-so you get a false gravity.
+So you get a false gravity.
 
 [00:38:15] Adam:  
 Yeah.
 
 [00:38:33] Will:  
-but it's not just for exercise. You have to do that so they can cook too. Uh huh.
+But it's not just for exercise. You have to do that so they can cook too. Uh huh.
 
 [00:38:38] Adam:  
-and I have heard tell, by the way, that the Traci Des Jardins space burrito is now a thing.
+And I have heard tell, by the way, that the Traci Des Jardins space burrito is now a thing.
 
 [00:38:44] Will:  
 That's their word. Yeah,
 
 [00:38:46] Norm:  
-that’s fantastic.
+That’s fantastic.
 
 [00:38:47] Adam:  
 That they love it.
@@ -1445,7 +1445,7 @@ That they love it.
 So,
 
 [00:38:48] Norm:  
-who would you cast? I mean, let's say outside of Matt Damon, let's say we all agree Matt Damon's a great choice. Supporting cast.
+Who would you cast? I mean, let's say outside of Matt Damon, let's say we all agree Matt Damon's a great choice. Supporting cast.
 
 [00:38:55] Adam:  
 Do you know who I think would make actually? I love Matt Damon, and actually, I think of him as one of the great actors in Hollywood right now because he's a character actor pretending to be a leading man because he can also be a leading man. But he is as good as any character actor. I would also make a deep pitch for Karl Urban as Mark Watney.
@@ -1499,7 +1499,7 @@ Well, here's the thing: astronauts aren't young people.
 It’s true.
 
 [00:40:04] Will:  
-and you know,
+And you know,
 
 [00:40:04] Adam:  
 Yeah.
@@ -1508,7 +1508,7 @@ Yeah.
 Yeah,
 
 [00:40:11] Adam:  
-interesting.
+Interesting.
 
 [00:40:11] Norm:  
 So, what about the people back on Earth? Because there are a lot of big personalities. There's the flight director,
@@ -1529,7 +1529,7 @@ I think no, no, I think Ed Harris plays the villain. I think he plays the guy Te
 Oh, the coward,
 
 [00:40:30] Norm:  
-the spineless guy.
+The spineless guy.
 
 [00:40:31] Will:  
 Yeah.
@@ -1559,7 +1559,7 @@ Fuck you guys.
 Cursing like get me
 
 [00:40:45] Will:  
-a fucking picture of him right now.
+A fucking picture of him right now.
 
 [00:40:46] Adam:  
 Yeah. I was being really uncreative in my casting as the girl who was the Mindy,
@@ -1568,7 +1568,7 @@ Yeah. I was being really uncreative in my casting as the girl who was the Mindy,
 Mindy,
 
 [00:40:46] Adam:  
-who spot who's the first one to spot Watney and then tracks him. Of course, I was going to cast the goth girl from CSI.
+Who spot who's the first one to spot Watney and then tracks him. Of course, I was going to cast the goth girl from CSI.
 
 [00:41:01] Norm:  
 No, really, no.
@@ -1613,7 +1613,7 @@ That’s how I wanted Philip Seymour Hoffman if he was that would be.
 He would be amazing at that
 
 [00:41:31] Norm:  
-when he tells off Teddy.
+When he tells off Teddy.
 
 [00:41:32] Will:  
 I'd mark that one.
@@ -1661,19 +1661,19 @@ We’re talking to people off camera.
 Oh, yes,
 
 [00:42:19] Adam:  
-yes, we do have it. We have. Yeah,
+Yes, we do have it. We have. Yeah,
 
 [00:42:21] Will:  
-we have a studio audience today. Yeah,
+We have a studio audience today. Yeah,
 
 [00:42:22] Adam:  
-it's a very special ticket. Tim Olyphant would be amazing to play Watney.
+It's a very special ticket. Tim Olyphant would be amazing to play Watney.
 
 [00:42:22] Norm:  
 Yeah.
 
 [00:42:22] Adam:  
-you're totally right about that.
+You're totally right about that.
 
 [00:42:31] Norm:  
 And then the whole crew. There's a whole
@@ -1685,7 +1685,7 @@ Right, the whole crew of the  Hermes.
 You have Lewis,
 
 [00:42:35] Adam:  
-the commander.
+The commander.
 
 [00:42:35] Norm:  
 Yes.
@@ -1703,13 +1703,13 @@ Oh, see, I was thinking about like Christine
 Denise Richards. No,
 
 [00:42:47] Norm:  
-no, no, her her boss.
+No, no, her her boss.
 
 [00:42:49] Adam:  
 Oh, her boss
 
 [00:42:50] Norm:  
-who sacrifices herself.
+Who sacrifices herself.
 
 [00:42:51] Adam:  
 Right, right, right.
@@ -1751,7 +1751,7 @@ I mean, if you've seen the movie Sunshine, it's a lot of like that those type of
 I haven't seen it. I keep hearing  it’s terrible.
 
 [00:43:23] Norm:  
-you should watch.
+You should watch.
 
 [00:43:23] Will:  
 Oh, the first two thirds are wonderful.

@@ -152,13 +152,13 @@ This is a lesson everybody learns when they live in San Francisco. You learned i
 I would say that I actually suffered the illusion that like the Land Cruiser elicited some goodwill. Like there was a shovel on the side that no one had taken in three years, and it hadn't been locked, and it was kind of my favorite social experiment that this shovel. Just clipped to the side that no one had taken, and now someone's taken, and it feels like a spell has been broken, and it's. I'm sad about it. KRON 4 was calling to interview me, and Peter Hartlaub also called me. It's basically no reporter you've ever done an interview with throws out your number. They,
 
 [00:05:08] Will:  
-yeah, no, I have a Rolodex full of them.
+Yeah, no, I have a Rolodex full of them.
 
 [00:05:10] Adam:  
 So I've been getting some calls, and I, I must admit, I'm not that interested in doing interviews about crime in San Francisco, right? Like, I'm, I'm worried that that's the angle that people want to talk about, like, oh, the homeless problem in San Francisco, and it's like, you know, the homeless problem in San Francisco is not a crime problem; it's a policy problem,
 
 [00:05:29] Will:  
-yeah,
+Yeah,
 
 [00:05:29] Adam:  
 policy problem.
@@ -167,7 +167,7 @@ policy problem.
 Yeah, well, it's a, yeah, yeah, it's a combination. Yes, we don't build enough houses for the number of people who live here, so a single room, what, one bedroom apartment costs $4,000 a month,
 
 [00:05:40] Adam:  
-yeah,
+Yeah,
 
 [00:05:40] Will:  
 which is insane.
@@ -179,7 +179,7 @@ And around the world, like I'm very happy owning my house in San Francisco, but 
 We see that happening on the national stage when Trump comes out and says, " Look, we have a homeless problem. We're going to just build a bunch more internment camps,
 
 [00:06:29] Adam:  
-right?
+Right?
 
 [00:06:29] Will:  
 " And throw. And I was like, you know what? I was I've been upset about the the human feces problem in San Francisco and joked about the BART escalators and all the things that San Francisco residents do
@@ -224,7 +224,7 @@ Yeah,
 which to me is just like that's just dumb. I mean, look, I'll do it again. I'll build that stuff again. We'll do a nice one day build about it. But that, that was, that was unpleasant, an unpleasant morning, and then the day became fantastic because my mom and I got on a plane, went to San Diego, and went to TwitchCon. Let's talk about TwitchCon.
 
 [00:09:28] Will:  
-So I went to TwitchCon last year, San Jose, and I wasn't prepared. Like I have been to some cons, right? Yeah, I have seen a con or two. I feel like I have a pretty good understanding what a con was. I did not. I was not. prepared.
+So I went to TwitchCon last year, San Jose, and I wasn't prepared. Like I have been to some cons, right? Yeah, I have seen a con or two. I feel like I have a pretty good understanding what a con was. I did not. I was not prepared.
 
 [00:09:41] Norm:  
 Everyone in this room has done Comic Con. We've done big pop culture conventions. We've done in terms of video games. We've done like PAX and E3 and. But it is a different flavor of convention.
@@ -251,13 +251,13 @@ Yep.
 The level of cosplay and a friend of MythBusters, Harrison Krix,
 
 [00:10:32] Will:  
-yeah,
+Yeah,
 
 [00:10:32] Adam:  
-oh, Volpin,
+Oh, Volpin,
 
 [00:10:34] Norm:  
-yeah, Volpin was a judge there.
+Yeah, Volpin was a judge there.
 
 [00:10:35] Adam:  
 Was one of the judges wearing a mind-blowingly beautiful Fallout four, and actually, all four judges were dressed really neat and awesome, and they were. Fabulous about giving great perspective on the costumes, the 16 costumes that made the finals, and it was really fun. My co-host was Anna Prosser Robinson, who's a producer for Twitch and also an on-screen talent. Again, the whole team I dealt with at Twitch was fabulous. The production managers, the stage people, they were super professional, super buttoned down, really easy to deal with.
@@ -269,7 +269,7 @@ It was at San Diego Comic Con.
 It was at San Diego Convention Center. Yeah,
 
 [00:11:16] Will:  
-yeah.
+Yeah.
 
 [00:11:16] Adam:  
 Which again felt really funny to be at when it wasn't Comic Con.
@@ -290,7 +290,7 @@ And I I really that interests me in doing that here. Like that is actually we di
 It would be really easy to put together a cart that you have a couple of cameras on some booms,
 
 [00:12:10] Adam:  
-yeah,
+Yeah,
 
 [00:12:10] Will:  
 that you can just kind of roll around the shop and stream out of.
@@ -326,10 +326,10 @@ Right,
 but I'm like that's the crappy thing about that distinction,
 
 [00:13:39] Adam:  
-yeah, ridiculous gendering of the practice
+Yeah, ridiculous gendering of the practice
 
 [00:13:41] Norm:  
-exactly. And I think cosplay, in specifically going back to the video game world, has done something interesting in that people. Doing cosplay and embodying their characters has then led to the companies diversifying the type of characters they put in the game.
+Exactly. And I think cosplay, in specifically going back to the video game world, has done something interesting in that people. Doing cosplay and embodying their characters has then led to the companies diversifying the type of characters they put in the game.
 
 [00:13:55] Will:  
 Oh, absolutely!
@@ -398,7 +398,7 @@ The sword is literally a flat piece of metal that's been polished. Like there is
 Yeah,
 
 [00:17:28] Adam:  
-exactly. That's perfect. So TwitchCon was lovely. San Diego was a fabulous, like 73 degrees and sunny
+Exactly. That's perfect. So TwitchCon was lovely. San Diego was a fabulous, like 73 degrees and sunny
 
 [00:17:37] Will:  
 Weather's so good, it's bad for your soul.
@@ -458,7 +458,7 @@ Do they, is that, is, does it sail? Like, do they take it? Can you take a harbor
 No, I don't think so. I know that it was a teaching ship. When the production bought it,
 
 [00:18:47] Will:  
-okay,
+Okay,
 
 [00:18:47] Adam:  
 And so it had. I think if I remember correctly, it was built in the '70s and it was a teaching ship for a couple decades. When Peter Weir's production bought it, I actually got reached out to by one of the art department from the film who had told me some wonderful stories via Twitter DMs of working on the film and some of the props that they built.
@@ -518,7 +518,7 @@ That's really cool, and I'm really interested. So this is a call for some inform
 I can send you a couple.
 
 [00:20:24] Adam:  
-Yeah, I would really appreciate that. If anybody wants to put them in the comments, I will chase these links. I'm really curious about this because I love the idea of that long. form.
+Yeah, I would really appreciate that. If anybody wants to put them in the comments, I will chase these links. I'm really curious about this because I love the idea of that long form.
 
 [00:20:34] Will:  
 It might be better to add you because I think on YouTube the comments will get filtered out.
@@ -542,7 +542,7 @@ So, New York, you are going to see some shows, because some friends, your mom's 
 that's what you said last week. Yeah,
 
 [00:20:57] Norm:  
-yeah, and I know you are coming back and going on vacation, but we have shot a couple of builds that we have keyed up that we're going to go edit. You had a visitor in the shop last week, Anthony Kovacs.
+Yeah, and I know you are coming back and going on vacation, but we have shot a couple of builds that we have keyed up that we're going to go edit. You had a visitor in the shop last week, Anthony Kovacs.
 
 [00:21:09] Adam:  
 Anthony Kovacs. It's very funny because my executive assistant's name is A Kovacs, and so I have many times in the last year that I've known Anthony Kovacs accidentally sent him tons of email. Anthony is a wonderful maker and builder, and fantastic with the sewing machine, and has built several things for me and with me and Ryan Nagata because he is a space nut job in the most wonderful way, deeply obsessed with NASA, like I am.
@@ -638,7 +638,7 @@ I think there's an equivalent to that scene
 Oh.
 
 [00:22:58] Norm:  
-that's just as good. With I'm still processing it.
+That's just as good. With I'm still processing it.
 
 [00:23:01] Will:  
 Interesting.
@@ -722,7 +722,7 @@ Skinner.
 He, it's it's really, I was because it's on the DC network only, like their special thing. It's not at all what I was expecting, and it's really like there's some really interesting characterizations. There's like the suit, the powers are weird. Brendan Fraser plays a completely stoic robot man. He's like his he dies in a car crash,
 
 [00:24:23] Norm:  
-yeah,
+Yeah,
 
 [00:24:23] Will:  
 and his brain gets popped out and jammed into a robot that has no no facial movement whatsoever.
@@ -779,7 +779,7 @@ What else has gone on this week?
 Oh my god! I mean, there's things that we just can't talk about. Unfortunately, it's the New York. We're
 
 [00:26:29] Adam:  
-yeah. It's all hands getting ready for New York.
+Yeah. It's all hands getting ready for New York.
 
 [00:26:31] Norm:  
 Yeah, our team's going to be there.
@@ -800,7 +800,7 @@ Last year I was the a lot in last year. Last week I was at the big Oculus. Conve
 Oh yes,
 
 [00:26:46] Norm:  
-oh yeah. So got to see our friend Eric Cheng there.
+Oh yeah. So got to see our friend Eric Cheng there.
 
 [00:26:49] Adam:  
 Oh yes, right. Another one of our one-day builds is a really cool Oculus adjacent build.
@@ -863,10 +863,10 @@ That's really cool. But
 they had to go to press,
 
 [00:29:44] Adam:  
-yeah,
+Yeah,
 
 [00:29:44] Norm:  
-right. But they're also then making of books that are done released after. The film and for Solo, the visual effects supervisor guy, ILM Rob Bredow, B-R-E-D-O-W, I don't know how to pronounce it. I don't know if you work with him at all.
+Right. But they're also then making of books that are done released after. The film and for Solo, the visual effects supervisor guy, ILM Rob Bredow, B-R-E-D-O-W, I don't know how to pronounce it. I don't know if you work with him at all.
 
 [00:29:56] Adam:  
 I don't think so.
@@ -902,7 +902,7 @@ This is custom built for you.
 Exactly. Yeah. Like being on a movie set and having complete free rein to take from his perspective,
 
 [00:30:31] Adam:  
-right?
+Right?
 
 [00:30:31] Norm:  
 And he's a great photographer.

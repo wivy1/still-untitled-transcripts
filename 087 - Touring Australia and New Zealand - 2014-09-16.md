@@ -194,13 +194,13 @@ I was not prepared for how beautiful it actually was. And look, we live in San F
 Yeah,
 
 [00:04:39] Adam:  
-right. So every
+Right. So every
 
 [00:04:40] Will:  
 City.
 
 [00:04:40] Norm:  
-every city,
+Every city,
 
 [00:04:41] Adam:  
 Water. Brisbane is beautiful. Melbourne is gorgeous. I mean, everyone knows Sydney, which is also magnificent and incredibly varied, like San Francisco. There's a million different places and microclimates and stuff. And the people were ridiculously friendly. Like I look. I don't know. Maybe it's just going to a country with like healthcare and reasonable minimum wage. But everyone's is so nice, and it's just I don't know. I didn't hear a car horn for the entire time I was there.
@@ -209,7 +209,7 @@ Water. Brisbane is beautiful. Melbourne is gorgeous. I mean, everyone knows Sydn
 But how did they let the other people know that they were driving poorly? It
 
 [00:05:19] Adam:  
-was it was a really really a great grand tour of Australia.
+Was it was a really really a great grand tour of Australia.
 
 [00:05:25] Norm:  
 So let's do chronological. What was the first city you went in? What did you do in that city?
@@ -254,13 +254,13 @@ Hello, San Francisco.
 I mean, it's just it's a great way of bringing the audience closer. They love that discussion. Australia, that that's not really you know sure yeah
 
 [00:07:28] Will:  
-they don't have a real sense of pride about the place that they live.
+They don't have a real sense of pride about the place that they live.
 
 [00:07:32] Adam:  
 I don't think it's a lack of sense of pride, but perhaps just a different way of expressing it,
 
 [00:07:37] Will:  
-or maybe just a resistance to cheap cheap
+Or maybe just a resistance to cheap cheap
 
 [00:07:41] Adam:  
 audience pandering.
@@ -344,7 +344,7 @@ Thing two, knew enough to pull Kevin Mitnick's business card out of his wallet b
 Okay, that's good. So
 
 [00:09:22] Adam:  
-for those uninitiated, Kevin Mitnick’s business card is a set of lockpicks,
+For those uninitiated, Kevin Mitnick’s business card is a set of lockpicks,
 
 [00:09:22] Will:  
 Yeah.
@@ -416,7 +416,7 @@ On this trip?
 Yeah.
 
 [00:10:43] Adam:  
-yeah, yeah. They already know no joking, no nothing.
+Yeah, yeah. They already know no joking, no nothing.
 
 [00:10:46] Will:  
 It’s not a funny place.
@@ -467,7 +467,7 @@ Of course, it depends on your parents' feeling about their kids' ability to mana
 Okay.
 
 [00:11:51] Adam:  
-and it was the first time he was flying an airline in which I didn't need to escort him to the gate. So I just drove him to the airport, and we walked to security, and I watched him go through by himself. I got all choked up because it was like there he goes.
+And it was the first time he was flying an airline in which I didn't need to escort him to the gate. So I just drove him to the airport, and we walked to security, and I watched him go through by himself. I got all choked up because it was like there he goes.
 
 [00:12:28] Will:  
 You stayed until he’s through the metal detector, picks up his bag, turns and waves.
@@ -533,7 +533,7 @@ Person,
 I mean,
 
 [00:13:35] Adam:  
-to have to step into that room full of boy sweat and Doritos ground into the carpet. So what we did was, we for each hotel stay. I think they stayed at three different hotels. They had to clean their room at the end. Reasonable enough so that it could be clean, and then we left a nice tip for the cleaning lady.
+To have to step into that room full of boy sweat and Doritos ground into the carpet. So what we did was, we for each hotel stay. I think they stayed at three different hotels. They had to clean their room at the end. Reasonable enough so that it could be clean, and then we left a nice tip for the cleaning lady.
 
 [00:13:54] Will:  
 Okay, fair enough. I mean that that that works.
@@ -563,13 +563,13 @@ Go. So then, Julie and I did a couple of my wife. I know I said, " Mrs. Don’t 
 Stuff going on back home and
 
 [00:15:00] Adam:  
-right and so when we landed in Perth, we were both kind of like crazy. So we drove down south. We drove down south of Perth to a cape called Cape Naturaliste. It's about three hours south, and we stayed at this beautiful lodge owned by the Pullman Group Hotel Company. And we set out in the morning from the lodge on a thing called the Cape to Cape Walk. Now the total walk is 158 kilometers. We did 15 kilometers.
+Right and so when we landed in Perth, we were both kind of like crazy. So we drove down south. We drove down south of Perth to a cape called Cape Naturaliste. It's about three hours south, and we stayed at this beautiful lodge owned by the Pullman Group Hotel Company. And we set out in the morning from the lodge on a thing called the Cape to Cape Walk. Now the total walk is 158 kilometers. We did 15 kilometers.
 
 [00:15:00] Will:  
 Okay.
 
 [00:15:00] Adam:  
-which is a lot, actually.
+Which is a lot, actually.
 
 [00:15:35] Will:  
 That's a long walk.
@@ -578,7 +578,7 @@ That's a long walk.
 Yeah, it was just just under 10 miles, and we were beat at the end of the day. We stopped at a hotel called the Caves, which was absolutely gorgeous. And then we caught a taxi. Sorry, the taxi. So we caught the taxi back to our hotel, and
 
 [00:15:52] Will:  
-now that grammar joke's gone.
+Now that grammar joke's gone.
 
 [00:15:54] Adam:  
 Spent a nice night there, and then drove. Back to Perth the next morning, and it was a lovely way to kind of. We love road trips. We love driving, even if it's on the other side of the road.
@@ -677,7 +677,7 @@ Oh, remember this? Yes, yes, yeah.
 I was doing some Emmy press in LA a couple of years ago. That's
 
 [00:18:29] Will:  
-really funny.
+Really funny.
 
 [00:18:29] Norm:  
 That’s right.
@@ -746,7 +746,7 @@ There's that one. That's a shooting stage. There's another shooting stage. That'
 Yeah.
 
 [00:20:46] Adam:  
-it's just. I mean, of course, you get in the cab. You say I'm going to Weta workshop, and they're like, " Oh, okay." They know exactly where that is.
+It's just. I mean, of course, you get in the cab. You say I'm going to Weta workshop, and they're like, " Oh, okay." They know exactly where that is.
 
 [00:21:06] Will:  
 Yeah.
@@ -761,13 +761,13 @@ Yeah, I assume you have a little bit different experience than a civilian coming
 Yeah.
 
 [00:21:42] Will:  
-but okay, so I think we should at some point spend a whole time talking about
+But okay, so I think we should at some point spend a whole time talking about
 
 [00:21:55] Adam:  
 We should, and I have pictures. I actually have some pictures, so let’s do a podcast about Weta.
 
 [00:21:59] Will:  
-if you give me the pictures, I'll put them up and we can slide. We can watch them on the laptop, and then we'll show them on screen.
+If you give me the pictures, I'll put them up and we can slide. We can watch them on the laptop, and then we'll show them on screen.
 
 [00:22:03] Adam:  
 But I also but yeah. We also then Peter Jackson joined us.
@@ -779,7 +779,7 @@ What? It makes a lot of sense because the third Hobbit movie is still coming out
 He turns out to be a. He turns out to be very similar to Guillermo and I in his prop collecting habits, and we went to one of his caves and spent
 
 [00:22:24] Norm:  
-one of his caves
+One of his caves
 
 [00:22:26] Adam:  
 spent a couple, about two and a half hours geeking out over all sorts of props and objects and things. He has an unfathomable collection of amazing stuff.
@@ -800,7 +800,7 @@ With myself.
 Make the face, or
 
 [00:22:50] Adam:  
-um, yeah, and then I'm trying to have a conversation with someone while I'm just staring.
+Um, yeah, and then I'm trying to have a conversation with someone while I'm just staring.
 
 [00:22:56] Will:  
 I mean, I've watched that happen a dozen. I'm sure you've seen that happen hundreds of times at this point.
@@ -809,7 +809,7 @@ I mean, I've watched that happen a dozen. I'm sure you've seen that happen hundr
 Absolutely.
 
 [00:23:03] Will:  
-and like it's it happens to.
+And like it's it happens to.
 
 [00:23:05] Adam:  
 Everybody who walks in.
@@ -836,13 +836,13 @@ Wellington, interesting, because I've been there once,
 Yeah.
 
 [00:23:24] Norm:  
-and I was there in between the release of Two Towers and Return of the King,
+And I was there in between the release of Two Towers and Return of the King,
 
 [00:23:29] Will:  
 Yeah.
 
 [00:23:29] Norm:  
-and the city was actually decked out to celebrate the success of those movies and the cultural phenomenon. I think in the middle of one square they had a giant 30 foot statue of an orc or a troll or something. Was that city also in full Hobbit mode?
+And the city was actually decked out to celebrate the success of those movies and the cultural phenomenon. I think in the middle of one square they had a giant 30 foot statue of an orc or a troll or something. Was that city also in full Hobbit mode?
 
 [00:23:44] Adam:  
 No no no no. But everywhere you went in New Zealand, Everybody, I can't say it would be wrong to say that everyone laid their claim on Peter Jackson, but it's really clear that the entire country takes a great pride in having played such a central and important role in such a great series of movies. I mean, the Lord of the Rings films are just so important and so beautiful. And New Zealand, in all of its ecosystems, it's an astonishing country for the breadth of climates that it encompasses. And so, I mean, so just to continue on, and we'll cover Weta the Weta visit in another podcast. But that night that I was finished, I spent about seven hours at Weta over all told, and that after that, I took the cab back to the hotel, got in a car with Julia, and we drove north about three hours, three and a half hours to the southern end of a the biggest lake in the southern hemisphere, Lake Taupo. It's the big body of water right in the middle of the North Island of New Zealand. Sadly, we did not get to the South Island, which is apparently a whole its own unbelievable thing.
@@ -869,7 +869,7 @@ At any rate, we didn't realize as we pulled into the hotel that we'd spent the l
 Yeah.
 
 [00:25:15] Adam:  
-and mostly lost in the clouds. So the next morning we got up at this beautiful bed and breakfast, and our the proprietor showed us a couple of great hikes, and we drove back down south to a couple of beautiful little hikes in Tongariro State Park, which is like looking up at these beautiful this beautiful volcano. We went to this waterfall where part of The Hobbit was shot, and then we spent the rest of the day driving up north back to Auckland. Now, when you're driving up through the center of the country, you can take Route 1, is the big highway. Big highway. It's the two lane road that heads all the way through New Zealand, but past Lake Taupo. You can actually take these little side roads all the way north, and that's what we did through farm country. All these little tiny hilly roads,
+And mostly lost in the clouds. So the next morning we got up at this beautiful bed and breakfast, and our the proprietor showed us a couple of great hikes, and we drove back down south to a couple of beautiful little hikes in Tongariro State Park, which is like looking up at these beautiful this beautiful volcano. We went to this waterfall where part of The Hobbit was shot, and then we spent the rest of the day driving up north back to Auckland. Now, when you're driving up through the center of the country, you can take Route 1, is the big highway. Big highway. It's the two lane road that heads all the way through New Zealand, but past Lake Taupo. You can actually take these little side roads all the way north, and that's what we did through farm country. All these little tiny hilly roads,
 
 [00:25:15] Will:  
 Sheep farms, cows.
@@ -881,10 +881,10 @@ Yes, it was like everything you saw was so beautiful. You were like, oh look, an
 So it's, but I mean, both Australia and New Zealand are kind of sparsely populated by our Northern California standards. I mean, the cities obviously are dense, but if you average out over the whole landmass, oh
 
 [00:27:08] Adam:  
-no, no, no, there's the same number of people in Australia as in California,
+No, no, no, there's the same number of people in Australia as in California,
 
 [00:27:11] Will:  
-right? And New Zealand is like what 16 million people or something. It's very small.
+Right? And New Zealand is like what 16 million people or something. It's very small.
 
 [00:27:15] Adam:  
 4.5 million people.
@@ -893,7 +893,7 @@ right? And New Zealand is like what 16 million people or something. It's very sm
 Right? I knew it was not many. Off by a factor of four. Nice job, Will. Did you like? I find when I go someplace, when I go back to you know visit family in rural parts of the East Coast, which is still much more dense than that, I kind of have like almost space shock the crush of humanity coming back on me when I come to San Francisco, which isn't a super duper dense city by like northeast standards. Did you have any kind of
 
 [00:27:45] Adam:  
-the culture shock I had coming back was actually just I really found the populace of New Zealand and Australia both from a direct audience interaction point of view, from a meet and greet point of view. We have meet and greets after every every performance, and then from the indirect of just walking through all the cities because we went walking everywhere. We went to really good food. We had great. I'll tell you, the hamburger has been. Brought to a high art form in Australia, and I'm not being facetious. There's some really good food happening in all of the cities we went to.
+The culture shock I had coming back was actually just I really found the populace of New Zealand and Australia both from a direct audience interaction point of view, from a meet and greet point of view. We have meet and greets after every every performance, and then from the indirect of just walking through all the cities because we went walking everywhere. We went to really good food. We had great. I'll tell you, the hamburger has been. Brought to a high art form in Australia, and I'm not being facetious. There's some really good food happening in all of the cities we went to.
 
 [00:28:22] Will:  
 Describe the hamburger, the best one.
@@ -941,7 +941,7 @@ There's well, it depends upon the city you're in. There's big cosmopolitan citie
 Normal city jobs,
 
 [00:29:29] Adam:  
-yeah. In Perth, it's a lot of mining. There's a lot of people making a lot of money in mining. Apparently, the economy in Perth is similar to what's going on in North Dakota, where you know even mid-level jobs pay really well because it's hard to find people to fill those jobs. There’s a lot of.
+Yeah. In Perth, it's a lot of mining. There's a lot of people making a lot of money in mining. Apparently, the economy in Perth is similar to what's going on in North Dakota, where you know even mid-level jobs pay really well because it's hard to find people to fill those jobs. There’s a lot of.
 
 [00:29:45] Will:  
 You're talking about the fracking boom, right?
@@ -956,7 +956,7 @@ It's the thing that I found the last time I went to Canada is something as simpl
 Yeah.
 
 [00:30:22] Will:  
-the Canadians stop, motion the car through the traffic light because they're like, " Well, pal, you're not going to get through if I start walking, even though I could totally make it."
+The Canadians stop, motion the car through the traffic light because they're like, " Well, pal, you're not going to get through if I start walking, even though I could totally make it."
 
 [00:30:47] Adam:  
 Yeah, there was a lot of that.
@@ -980,7 +980,7 @@ Yeah, sure.
 On the radio,
 
 [00:31:07] Norm:  
-on the radio,
+On the radio,
 
 [00:31:09] Adam:  
 stayed in our house with the dogs for a couple of weeks.
@@ -1019,10 +1019,10 @@ So she runs around in a pack all day, but five days of that and she comes back a
 Yeah.
 
 [00:31:38] Will:  
-and kind of calm her back down. So
+And kind of calm her back down. So
 
 [00:32:03] Adam:  
-and we just lay down and let the dogs lick our faces for like an hour.
+And we just lay down and let the dogs lick our faces for like an hour.
 
 [00:32:08] Will:  
 I'm sure they were thrilled to see you.
@@ -1037,16 +1037,16 @@ Do they get mopey? Do the like my dad's dog when he
 I don’t know.
 
 [00:32:57] Norm:  
-they got mopey. They got mopey for a couple days,
+They got mopey. They got mopey for a couple days,
 
 [00:33:00] Will:  
-like just laying by the door waiting.
+Like just laying by the door waiting.
 
 [00:33:00] Norm:  
 Oh yeah.
 
 [00:33:00] Will:  
-oh yeah, that's so sad. That's the mopey dog is the saddest dog of all.
+Oh yeah, that's so sad. That's the mopey dog is the saddest dog of all.
 
 [00:33:06] Adam:  
 Oh, I'll tell you about food also in Australia, New Zealand. Here's a place that we went to in where was it in Auckland? Okay.
@@ -1073,7 +1073,7 @@ Right? to Bali or Vietnam.
 It's like going to Vegas here,
 
 [00:33:35] Adam:  
-right? It is
+Right? It is
 
 [00:33:36] Will:  
 Or Hawaii, I guess.
@@ -1121,7 +1121,7 @@ We had one dish that totally floored us, which was Korean fried. Cauliflower, wh
 I like all of those things,
 
 [00:35:22] Adam:  
-yeah. Which was like, how do I describe this? Picture a tempura fly, fried tempura style, fried cauliflower chunks in a heavy, not a heavy batter, but a very well covered batter, drowning in a beautiful, not too sweet sauce.
+Yeah. Which was like, how do I describe this? Picture a tempura fly, fried tempura style, fried cauliflower chunks in a heavy, not a heavy batter, but a very well covered batter, drowning in a beautiful, not too sweet sauce.
 
 [00:35:41] Will:  
 Are there air pockets inside?
@@ -1136,7 +1136,7 @@ I didn't think about it enough the first go round.
 No,
 
 [00:35:58] Will:  
-exactly. So let’s pay attention this time.
+Exactly. So let’s pay attention this time.
 
 [00:35:59] Adam:  
 We did a bunch of that. We did a bunch of that.
@@ -1208,7 +1208,7 @@ Yeah.
 When you consider the overall thing, so
 
 [00:38:11] Will:  
-and not just for you, but for everybody on the team.
+And not just for you, but for everybody on the team.
 
 [00:38:11] Adam:  
 Exactly.
@@ -1229,7 +1229,7 @@ And they had excuse me, Queen had just spent three months touring.
 Yeah.
 
 [00:38:15] Adam:  
-the New Zealand show was their last show before going home, and he said, " When is your next tour?" And I said, " December." And he said, " How many cities?" And I said, " 26 cities in 31 days." And he said, " Oh man, we don't do that. My hat is off to you." And I thought, I got a tip of the hat for some rigorous touring from Brian May. That’s pretty cool.
+The New Zealand show was their last show before going home, and he said, " When is your next tour?" And I said, " December." And he said, " How many cities?" And I said, " 26 cities in 31 days." And he said, " Oh man, we don't do that. My hat is off to you." And I thought, I got a tip of the hat for some rigorous touring from Brian May. That’s pretty cool.
 
 [00:39:05] Will:  
 That's awesome. That is awesome. I don't think there's a better place to leave it than that.
@@ -1286,7 +1286,7 @@ Yeah.
 Right. It's all first person narrative, and apparently,
 
 [00:40:12] Norm:  
-that's a good like. And a lot of people. That's the easy way to get into a book.
+That's a good like. And a lot of people. That's the easy way to get into a book.
 
 [00:40:16] Adam:  
 It's totally the easy way to get into a book. And look, there are some books that I think are better listening to them. Hitchens, God is not good.
@@ -1301,7 +1301,7 @@ So good listening to him. Oh.
 Because they do the chants, and you could like my idea of what the chants were in that, and what the chants were as intended, completely different. Yeah,
 
 [00:40:33] Adam:  
-and that's great. I listened to American Gods,
+And that's great. I listened to American Gods,
 
 [00:40:36] Will:  
 American Gods
@@ -1322,7 +1322,7 @@ the Martian, the Martian's the book I want to say just killed me and was so amaz
 The setup, the first chapter, maybe chapter and a half of that is so. It is an unbelievable first chapter of a book, and
 
 [00:41:01] Adam:  
-you have to read it.
+You have to read it.
 
 [00:41:01] Norm:  
 I’ll read it.
@@ -1337,10 +1337,10 @@ It has been for 10, 15 years.
 That what that does is there are no leaps of like, and then I grabbed the hollow spoon laser beam and fixed. No,
 
 [00:41:20] Will:  
-it's not even. He doesn't cheat, or at least I didn't see any. No,
+It's not even. He doesn't cheat, or at least I didn't see any. No,
 
 [00:41:24] Adam:  
-there's no cheating.
+There's no cheating.
 
 [00:41:25] Will:  
 Did Hadfield agree? Had he -
@@ -1355,7 +1355,7 @@ Well, and he clearly like from talking to him about because when we were talking
 Yeah.
 
 [00:41:34] Will:  
-he was like, " Well, one of the things we have to figure out is how to do food in zero G because you can't cook food and we can't do enough prepackaged foods. We got something's got to give. We got to figure that out."
+He was like, " Well, one of the things we have to figure out is how to do food in zero G because you can't cook food and we can't do enough prepackaged foods. We got something's got to give. We got to figure that out."
 
 [00:41:50] Adam:  
 So there was this funny moment. So the way somebody texted me and said, " You know that Hadfield's in Sydney, and I think he might even be at your hotel." And whenever that usually gets said, it's not the case, right? But I texted him because text still works even internationally, and I was like, " Are you in my hotel? I'm in room 1901." And I sent it. My phone rang.

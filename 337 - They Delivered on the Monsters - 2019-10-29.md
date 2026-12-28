@@ -452,7 +452,7 @@ Oh my god! It's amazing how well cars move in these ridiculously thin, tiny stre
 No,
 
 [00:16:33] Adam:  
-no one knows how wide their car is. If there's a bicyclist, they just stop.
+No one knows how wide their car is. If there's a bicyclist, they just stop.
 
 [00:16:37] Will:  
 Yeah.
@@ -635,7 +635,7 @@ You guys aren't Succession heads, are you?
 No,
 
 [00:22:05] Will:  
-no. Everybody in the world has told me I should watch Succession.
+No. Everybody in the world has told me I should watch Succession.
 
 [00:22:08] Adam:  
 I really love it, but I it's an acquired taste. I found it a little too upsetting to watch. I so I had to. I watched the first season slowly because I find the emotional damage of all the characters to be a little bit grueling. But holy hell, the second season finish is delightful.
@@ -659,10 +659,10 @@ Yeah, that stuck its landing. And then.
 speaking of leftovers,
 
 [00:22:39] Norm:  
-yes,
+Yes,
 
 [00:22:39] Will:  
-yeah,
+Yeah,
 
 [00:22:40] Norm:  
 Damon Lindelof.
@@ -968,7 +968,7 @@ Yes,
 It's a lot of books.
 
 [00:31:32] Adam:  
-it is simpler in its allegory.
+It is simpler in its allegory.
 
 [00:31:35] Will:  
 Okay,
@@ -1073,7 +1073,7 @@ Yeah. No, I agree. And so for like, I've quoted letters to a young poet by Rilke
 Oh.
 
 [00:35:50] Adam:  
-so he goes over his translations after they've been done and. I think I don't know whether he what the full process is, but I know that the translation gets his okay.
+So he goes over his translations after they've been done and. I think I don't know whether he what the full process is, but I know that the translation gets his okay.
 
 [00:36:00] Will:  
 Oh, that's fascinating.
@@ -1121,7 +1121,7 @@ Oh, cool.
 because, but it's. It's science fiction, like it's far enough future science fiction that it's fantasy. If you know what I mean, like it's
 
 [00:37:00] Adam:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:37:00] Will:  
 And it's about two cities that are completely distinct from each other, complete completely separated from each other, but are geographically exactly overlapping with each other. So people in one city don't interact with people in the other city, even though they're sharing the same space.
@@ -1220,7 +1220,7 @@ Want to see that?
 And Tested is just about to make a trip to another show that we like, and we've we're going to go on set again.
 
 [00:39:30] Will:  
-Ooh, there are early screenings of Knives Out happening. around the country.
+Ooh, there are early screenings of Knives Out happening around the country.
 
 [00:39:34] Norm:  
 That's the other one. That's Knives Out's the Rian Johnson movie. I really want to see that.
@@ -1235,7 +1235,7 @@ That's right.
 Oh,
 
 [00:39:46] Will:  
-yeah, I saw that. Yeah, Adam Rogers is interviewing.
+Yeah, I saw that. Yeah, Adam Rogers is interviewing.
 
 [00:39:46] Adam:  
 Adam Rogers is going to interview him and Chris Evans.
@@ -1304,7 +1304,7 @@ It's not like a creepy horror movie. It's a psychological thriller.
 It's a psychological thriller. There are no. It's not supernatural horror. If you don't like jump scares,
 
 [00:41:17] Will:  
-okay,
+Okay,
 
 [00:41:17] Norm:  
 it's not the thing. It's not about body horror. It's good. It is social commentary, and it's, yeah,
@@ -1316,7 +1316,7 @@ it's good.
 Rapturing,
 
 [00:41:26] Will:  
-okay,
+Okay,
 
 [00:41:27] Adam:  
 awesome.

@@ -77,7 +77,7 @@ I have never been more jealous than when Adam and Norm and Joey came back from N
 But before we,
 
 [00:01:29] Will:  
-yeah, we should introduce Greg.
+Yeah, we should introduce Greg.
 
 [00:01:50] Adam:  
 Maybe you should introduce yourself to the audience with a little bit of your CV.
@@ -314,7 +314,7 @@ and figuring out where to grow
 I loved it so much.
 
 [00:13:37] Greg:  
-this kind of surreal
+This kind of surreal
 
 [00:13:37] Unknown speaker (Will or Greg):  
 Yeah.
@@ -365,7 +365,7 @@ Yeah, peek underneath and stuff.
 Yeah,
 
 [00:14:16] Will:  
-yeah.
+Yeah.
 
 [00:14:17] Adam:  
 It's I've played that and Tonandi both for hours and hours and hours. I love to try that. I find it endlessly interesting and thrilling.
@@ -752,7 +752,7 @@ Chips. fush and chups,
 fush and chups, and we ended up. We drove the 45 minutes up to his farm and back on a random Thursday afternoon, and just had the loveliest conversation in the middle of the day, outside of rush hour. Just
 
 [00:34:14] Greg:  
-yeah, that's Richard’s point.
+Yeah, that's Richard’s point.
 
 [00:34:14] Adam:  
 Yeah,
@@ -797,7 +797,7 @@ just conversational. AdamSavageBook dot com is where you can go enter the sweeps
 Pre-orders are super important to people who've written books because it determines how many like it determines how many copies of the book the stores order and things like that.
 
 [00:35:38] Adam:  
-yes yes yes yes.
+Yes yes yes yes.
 
 [00:35:38] Will:  
 So go do the pre-orders so that there will be enough copies of the book when Adam's book comes out. I've read I'm only like halfway through, but it's very good. I really enjoyed. I thought I knew a lot about you coming into this, and it turns out I've learned stuff.

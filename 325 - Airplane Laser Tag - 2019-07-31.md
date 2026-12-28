@@ -134,7 +134,7 @@ But yes, they are doing the sky crane plus the retro rockets. Plus there's some 
 I felt like Curiosity was just yesterday when that launched, and now it's been there for so long. And we talk about the wheels, like photos of Curiosity's wheels, all those big holes in it. Yeah,
 
 [00:06:00] Adam:  
-yeah.
+Yeah.
 
 [00:06:00] Norm:  
 Every iteration, they learn so much more.
@@ -248,7 +248,7 @@ Indeed, indeed, and we had a backup. We had a backup for the money we had left i
 Well, we heard about that. I mean, like sort of meeting one after we got kind of greenlit at the last second of like, okay, we're going to do this, and we have three weeks to do it. You know, the first first talk with the guys in New Zealand. We kind of describe what we're thinking about, and they're like, " Oh, well, you can't use radios, you can't use most electronics, can't do anything around these engines because everything that we've tried has gotten interfered with." And we're like, " Oh,
 
 [00:12:10] Adam:  
-yeah, right." So these engines are basically the whole engine turns on some of these planes, and they they so they can't actually talk to each other between planes using standard aircraft radios.
+Yeah, right." So these engines are basically the whole engine turns on some of these planes, and they they so they can't actually talk to each other between planes using standard aircraft radios.
 
 [00:12:18] Zach:  
 It's it's completely unshielded. They have two magneto's. They have a completely unshielded system. Like it's just all of these things kind of built up. And they didn't have they didn't have to worry about that back then.
@@ -317,13 +317,13 @@ Well, part of the concern is these airplanes are precious, and we don't want to 
 That's the other part: is that every single one is unique, and like, there is. I mean, we kept on seeing and flying in planes where the where they would go. Yeah, this is the only one in the world that flies, and these are made of paper and canvas and wood. And you are like, you don't, you can’t tape something to it.
 
 [00:14:40] Jeremy:  
-exactly.
+Exactly.
 
 [00:14:40] Unknown speaker:  
 Yeah,
 
 [00:14:40] Jeremy:  
-yeah. And the weight balance is very, very accurate.
+Yeah. And the weight balance is very, very accurate.
 
 [00:14:40] Adam:  
 Yeah,
@@ -383,7 +383,7 @@ It's when you realize that these planes would be these fights would occur betwee
 That's amazing,
 
 [00:17:20] Adam:  
-right?
+Right?
 
 [00:17:21] Norm:  
 And at those speeds, all of those actually work to your benefit if you're doing an optical-based laser tag system.
@@ -509,7 +509,7 @@ but the modified gun with the glass gas blowback.
 With a gas blowback, blowback, and. Four separate channels of reception because we placed some sensors on the wings because you could riddle the wings of these planes with bullets and nothing would happen to them
 
 [00:22:27] Zach:  
-right
+Right
 
 [00:22:27] Norm:  
 right non lethal hit
@@ -533,7 +533,7 @@ yeah yeah so yeah so we had to come up with a system that was totally flexible a
 there was just this moment where we closed the doors of the aerodrome in order to focus because you had you guys had built this lovely redundant system with four lasers
 
 [00:23:07] Zach:  
-right
+Right
 
 [00:23:07] Adam:  
 that we focused at a 150 yards or 50 yards,
@@ -551,7 +551,7 @@ well so yeah so so so day one you know so I show up like early in the morning I'
 even that was non trivial even in the darkness of our air of the hangar
 
 [00:24:01] Zach:  
-yeah well I mean there's still a ton of light in there even when it is you know closed up and whatnot so we're looking for shadows and we're looking for like places where it's like oh there's a little less sunlight and you can kind of make it out and the first test that we did actually wasn't aligned at all and it was kind of just like close. Enough to go. Yeah, I think that'll work. It's worth the keep going.
+Yeah well I mean there's still a ton of light in there even when it is you know closed up and whatnot so we're looking for shadows and we're looking for like places where it's like oh there's a little less sunlight and you can kind of make it out and the first test that we did actually wasn't aligned at all and it was kind of just like close. Enough to go. Yeah, I think that'll work. It's worth the keep going.
 
 [00:24:18] Norm:  
 Did you have that 150 yards to line?
@@ -593,7 +593,7 @@ And every sensor had to be well. Number, what you also included opto isolation w
 Well, because of all the interference, I mean that that was one of the big things. That was my huge worry from the kind of warning of the first meeting of, " Oh yeah, nothing electronic works around these things," and it's like, " Oh man, we've got to actually make something that works." So I threw every like trick in that I knew to isolate and protect the electronics because you know this is an analog circuit. You're actually Sending light beams and you're modulating them at frequencies and there's you know a bandpass filter that you know make sure that you only see those filt you know that that filtered frequency so it's actually a tuned circuit and it's really easy to have a tuned circuit do bad things it's not like a you know digital circuit that you can kind of just say okay only look for this is actually there's a lot of analog components in here so you know it makes it more susceptible to RF interference so you know everything from like having its own power supply so every sensor has a nine volt battery in there and we want them big nine volt batteries so they last forever so we don't have to worry about batteries dying you know this is a four layer board so that it's you know it's got some shielding kind of built in there lots of power supply filtering I mean there's just I mean there's a ton of different layers of sort of protection and then opto isolation because we have these long cables which act as antennas
 
 [00:28:09] Adam:  
-right every single sensor had to be hardwired. To the central box through the plane, and there was this one of my favorite developments over the course of the time we were there was that when we first showed up, they were of course very circumspect about allowing us near and inside and around the planes.
+Right every single sensor had to be hardwired. To the central box through the plane, and there was this one of my favorite developments over the course of the time we were there was that when we first showed up, they were of course very circumspect about allowing us near and inside and around the planes.
 
 [00:28:09] Zach:  
 Yeah.
@@ -605,7 +605,7 @@ And then as they got to understand, and this is an incredibly wonderful, versati
 Well, and it was amazing to work with them because it's I've never worked in a team that where everybody is so capable and competent. We're looking at these airplanes and we're trying to figure out places to put stuff. And there's little holes where like stitching is, and you can kind of feed wires through. But then there's like places like oh, on the bottom of the airplane, there's just nothing. There's this like metal panel, but it's smooth and flat. We can't
 
 [00:29:04] Norm:  
-no zip tie.
+No zip tie.
 
 [00:29:05] Zach:  
 Yeah, you can't you can't zip tie to it. And and one of the guys goes, " Oh well, I'll just make you a new panel." And we're like, " Wait, what?" Oh, and and it seemed like minutes. Like he just like went over to a little side shop and came back. With a hand cut, like perfectly formed, with the hinge mounts and everything.
@@ -776,7 +776,7 @@ And that's also very part of Peter's storytelling. Is you come down out of the s
 Because if you can see them,
 
 [00:35:37] Adam:  
-yes, exactly. It is hard to overstate how those gas blowback aspect, which our armorer brought to this, which was like some map gas and a little relay that was
+Yes, exactly. It is hard to overstate how those gas blowback aspect, which our armorer brought to this, which was like some map gas and a little relay that was
 
 [00:35:48] Zach:  
 and some oxygen
@@ -839,7 +839,7 @@ Felt accurate,
 very
 
 [00:37:18] Norm:  
-wow,
+Wow,
 
 [00:37:18] Adam:  
 very
@@ -884,7 +884,7 @@ I'll be on the site later this week.
 Big boxes are good,
 
 [00:37:46] Adam:  
-totally.
+Totally.
 
 [00:37:47] Norm:  
 All right, we'll see you next time.

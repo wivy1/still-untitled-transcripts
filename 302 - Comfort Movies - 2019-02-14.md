@@ -29,7 +29,7 @@ This is no. This is from Farewell to Arms. Our video we made with Weta Workshop,
 a short film,
 
 [00:00:14] Adam:  
-absolutely.
+Absolutely.
 
 [00:00:20] Norm:  
 Last year, a year ago, almost exactly.
@@ -131,7 +131,7 @@ To be sure,
 and that definitely is carried over to your current style of building. I think
 
 [00:03:15] Adam:  
-yes. But we're ignoring the most important thing that happened this week.
+Yes. But we're ignoring the most important thing that happened this week.
 
 [00:03:15] Will:  
 Okay,
@@ -167,7 +167,7 @@ She really did. She's my ASMR safe space.
 Yeah,
 
 [00:03:52] Adam:  
-yeah. And a producer on her show interviewed me about MythBusters Junior in a wide ranging interview that's up on FreshAir dot com. You can go listen to it
+Yeah. And a producer on her show interviewed me about MythBusters Junior in a wide ranging interview that's up on FreshAir dot com. You can go listen to it
 
 [00:04:02] Will:  
 in your favorite podcast app
@@ -185,7 +185,7 @@ and it was a lovely interview. I'm really happy with how it came out. I went ove
 It's really interesting for radio shows how the behind the scenes because I know like Simone did TED Radio Hour, and that one is a different type of conversation because it also splices in from her TED talk,
 
 [00:04:24] Adam:  
-right?
+Right?
 
 [00:04:24] Norm:  
 And sometimes you know everyone does a different style. The you record the picking up the phone. Does it make? Is it like dialing a person, or is it supposed to be like the in studio formal interview? And this is more that
@@ -227,10 +227,10 @@ So you always write out all your questions, and you write out way more than you 
 And for people who are on the receiving side, the interviewee, there is the range of there is the person who may or may not have been interviewed before, or maybe not be comfortable. And we've all interacted with those people.
 
 [00:06:50] Will:  
-we’ve all been that person too,
+We’ve all been that person too,
 
 [00:06:51] Norm:  
-exactly. How do you make them comfortable in this dance? To the person who their job is to be interviewed, and they're on maybe a circuit, and how do you make it interesting for them?
+Exactly. How do you make them comfortable in this dance? To the person who their job is to be interviewed, and they're on maybe a circuit, and how do you make it interesting for them?
 
 [00:07:01] Adam:  
 Interviewing other people professionally is real. Interviewing other people is hard. It is. It's difficult work. I spend most of my time terrified. My brain is going to draw a complete blank when it's time for another question, and it gave me a lot of sympathy and it gave me a lot of empathy for my interlocutors when I encounter them.
@@ -344,7 +344,7 @@ that that and the scene where he gets where Bond gets poisoned while he's playin
 the clock is ticking and then they use a coincidence to get him out
 
 [00:11:05] Will:  
-yeah.
+Yeah.
 
 [00:11:06] Adam:  
 Which drives me crazy, but
@@ -416,7 +416,7 @@ I watched all. I've watched them all.
 Okay.
 
 [00:12:39] Adam:  
-so I watched all three Swedish ones. I watched the David Fincher one, which I love. I love all of them, and I also just watched the Claire Foy one, the girl who kicked the spider's web. It’s the same amount of terrible and great. Claire Foy is fantastic.
+So I watched all three Swedish ones. I watched the David Fincher one, which I love. I love all of them, and I also just watched the Claire Foy one, the girl who kicked the spider's web. It’s the same amount of terrible and great. Claire Foy is fantastic.
 
 [00:12:54] Will:  
 Claire Foy is really really good and everything.
@@ -536,7 +536,7 @@ for this year.
 For this year,
 
 [00:17:39] Adam:  
-okay.
+Okay.
 
 [00:17:39] Will:  
 And watched a simple favor.
@@ -614,7 +614,7 @@ Okay, if all the Academy Award nominated films
 well, so a lot of them aren't available so much yet. So
 
 [00:18:53] Norm:  
-yeah, that it's a good one.
+Yeah, that it's a good one.
 
 [00:18:57] Will:  
 It was interesting. It was not at all what I was expecting. It was very good.
@@ -665,7 +665,7 @@ No.
 Okay, we got to do it. We got to do a spoiler cast on this because
 
 [00:19:36] Will:  
-yeah,
+Yeah,
 
 [00:19:37] Adam:  
 I'm only on episode five.
@@ -725,10 +725,10 @@ I didn't realize it was Gillian Anderson as the mom. It took me a long time to p
 Yeah,
 
 [00:20:51] Will:  
-yeah,
+Yeah,
 
 [00:20:58] Norm:  
-yeah. It's totally worth watching.
+Yeah. It's totally worth watching.
 
 [00:21:00] Adam:  
 Darren Criss was just tweeting about it this morning.
@@ -797,7 +797,7 @@ You. That's a comfort movie for you?
 It is because I've only seen it the once, and so now 10 years later, when it pops on,
 
 [00:21:41] Adam:  
-yeah,
+Yeah,
 
 [00:21:41] Norm:  
 I will watch the whole thing and realize, oh, it's still a Spielberg film.
@@ -899,7 +899,7 @@ Wow.
 But why why would you want to choose that one? Is it
 
 [00:26:38] Adam:  
-no? It's not that I want to choose that one. Really, the correct exercise, and this is one I've had trouble coming up with, which would be. A premise that's great and super poorly executed. Yeah, that’s what I think we’re really talking about.
+No? It's not that I want to choose that one. Really, the correct exercise, and this is one I've had trouble coming up with, which would be. A premise that's great and super poorly executed. Yeah, that’s what I think we’re really talking about.
 
 [00:26:50] Will:  
 like the thing that I miss are
@@ -1001,7 +1001,7 @@ It's Kingpin.
 Oh yeah,
 
 [00:28:52] Adam:  
-yeah. The first look. So much of the first one is great, but I think that I'm talking about it as like I feel like the first one misses on a bunch of levels that would be great to remake. And I’m excited. I’m excited about the Tessa Thompson,
+Yeah. The first look. So much of the first one is great, but I think that I'm talking about it as like I feel like the first one misses on a bunch of levels that would be great to remake. And I’m excited. I’m excited about the Tessa Thompson,
 
 [00:29:05] Will:  
 Chris Hemsworth.
@@ -1043,10 +1043,10 @@ Oh, really?
 That was, it was.
 
 [00:29:24] Will:  
-that was the rumor.
+That was the rumor.
 
 [00:29:25] Norm:  
-it was part of the Sony leaks.
+It was part of the Sony leaks.
 
 [00:29:26] Adam:  
 Oh, you know what Boots could really do would be the tie through between Home Alone and the Saw films.
@@ -1055,7 +1055,7 @@ Oh, you know what Boots could really do would be the tie through between Home Al
 Yeah,
 
 [00:29:34] Adam:  
-right. The fan theory
+Right. The fan theory
 
 [00:29:36] Will:  
 that Kevin McAllister goes up to be Jigsaw.
@@ -1064,7 +1064,7 @@ that Kevin McAllister goes up to be Jigsaw.
 Yeah,
 
 [00:29:36] Will:  
-yeah. Why not
+Yeah. Why not
 
 [00:29:39] Adam:  
 Boots? You should do it,
@@ -1127,7 +1127,7 @@ It might be a novella, but I. It's certainly more than a short story.
 Look, David Brin books are usually like six pounders. Like anything,
 
 [00:30:22] Adam:  
-oh anything that's like 250 pages.
+Oh anything that's like 250 pages.
 
 [00:30:23] Will:  
 Yeah, exactly. I don't know. I don't know what the I don't know the line is, but yeah, the Postman I read. I like the movie The Postman, even though it is very poorly executed.
@@ -1364,7 +1364,7 @@ But I think what resonates with this trailer one, it's the Beatles, right? Like 
 sung by somebody else. Yeah,
 
 [00:35:20] Norm:  
-yeah, and which totally fine. Yeah. It's wish fulfillment. We've all had this kind of fantasy of like, you know, what it would be like to put that shit. And it also just shows the enduring power of those songs. Yeah. To put them in a modern context,
+Yeah, and which totally fine. Yeah. It's wish fulfillment. We've all had this kind of fantasy of like, you know, what it would be like to put that shit. And it also just shows the enduring power of those songs. Yeah. To put them in a modern context,
 
 [00:35:31] Adam:  
 I listen. So someone asked, I saw Jeff Tweedy speak at City Arts and Lectures a couple weeks ago, and someone said, " Who's your favorite band?" And his response was so amazing. He said, " I don't know." Is it possible to have another favorite band besides the Beatles? I mean, they sort of invented the whole concept of having a favorite band, and I'm like,
@@ -1439,7 +1439,7 @@ everything works. I also watched behind the scenes about that Super Bowl. It's l
 So I have a friend who is a producer for that show,
 
 [00:37:37] Adam:  
-yeah,
+Yeah,
 
 [00:37:37] Will:  
 Super Bowl halftime show every year, and. And she said that people don't know the half of that one. Like when it rains like that, it's just who knows how it's going to. Like they they're all just dying the entire time.
@@ -1469,7 +1469,7 @@ She her hosting of that show was so magnificently grounded and balanced and lovi
 Speaking of awards shows,
 
 [00:38:47] Adam:  
-yes.
+Yes.
 
 [00:38:47] Will:  
 Can we talk about the Academy Awards for a moment?
@@ -1559,7 +1559,7 @@ And that’s the thing that Feels so sad.
 Yeah,
 
 [00:40:56] Norm:  
-yeah. At least they're not doing those new commercial inserts. Have you seen this? Like, for the Super Bowl, it's time to watch TV and not do it on demand. But now they cut from a live event to do like half the screen is your show,
+Yeah. At least they're not doing those new commercial inserts. Have you seen this? Like, for the Super Bowl, it's time to watch TV and not do it on demand. But now they cut from a live event to do like half the screen is your show,
 
 [00:40:56] Adam:  
 I haven't seen that.

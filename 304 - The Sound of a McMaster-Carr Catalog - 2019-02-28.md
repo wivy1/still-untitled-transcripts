@@ -152,13 +152,13 @@ to be swole.
 Is swole, for which I think the best Twitter response was, " This is how Superman Clark Kent works,
 
 [00:05:39] Adam:  
-right?
+Right?
 
 [00:05:39] Norm:  
 No one else can complain about people not recognizing Clark Kent as Superman because
 
 [00:05:52] Adam:  
-exactly
+Exactly
 
 [00:05:52] Norm:  
 he's super nerdy." That show, I'm really the first two seasons. I felt like I had a natural like. Arc to it, and with all its twists and turns, third season to me felt like they were exploring a little bit the weirdness, a little bit, and there wasn't like every the plot changed, the direction of the show felt like it changed every two episodes.
@@ -218,7 +218,7 @@ There's a lot going on.
 Two characters. I'll say that will mean nothing to you. Philip and Burov have finally met, and that's a weird thing. So,
 
 [00:08:25] Adam:  
-oh, Alexei, yes.
+Oh, Alexei, yes.
 
 [00:08:26] Norm:  
 So the show is about Russians pretending to be Americans, right? Spies, Russian spies living as Americans,
@@ -239,7 +239,7 @@ No, no, late '80s in the Cold War.
 The Cold War,
 
 [00:08:39] Norm:  
-okay. And
+Okay. And
 
 [00:08:39] Adam:  
 it's based on the story that happened a couple of years ago with some much more buffoonish spies.
@@ -251,7 +251,7 @@ Yes. Yeah. And so the two main characters, Philip Jennings, Elizabeth Jennings, 
 You spend a lot of time in the Russian embassy,
 
 [00:09:06] Norm:  
-exactly
+Exactly
 
 [00:09:06] Adam:  
 where they part of their operation of managing their American spy network happens.
@@ -290,7 +290,7 @@ I have to tell you, I don't think they stuck the landing on the finale.
 No, don't tell me that. The only reason I'm watching this now is because
 
 [00:09:52] Adam:  
-no, no, no,
+No, no, no,
 
 [00:09:52] Norm:  
 I've been led to believe they stuck the finale.
@@ -353,7 +353,7 @@ that that always
 traditionally happened,
 
 [00:12:42] Adam:  
-right? Like shot of the person who didn't win looking sour, right? Like those sort of
+Right? Like shot of the person who didn't win looking sour, right? Like those sort of
 
 [00:12:48] Norm:  
 a quick cut to the teleprompter in the background so you can track ahead.
@@ -404,7 +404,7 @@ Yeah, it's yeah. That's always been a weird section.
 We almost didn't have what cinematography, editing. Yeah,
 
 [00:14:13] Adam:  
-right. Ah, I loved watching all the filmmakers. Like Guillermo was like, " These arts are cinema itself.
+Right. Ah, I loved watching all the filmmakers. Like Guillermo was like, " These arts are cinema itself.
 
 [00:14:24] Joey:  
 This is he said. This is unique to cinema. Like this is not coming from theater, coming from anything else."
@@ -482,7 +482,7 @@ I think also it feels like the ombudsman for mainstream media
 it really does
 
 [00:17:56] Norm:  
-right like
+Right like
 
 [00:17:56] Adam:  
 they really they feel like mom and dad I also love Brooke Gladstone and Bob Garfield's voice they both have these very comforting radio voices
@@ -539,7 +539,7 @@ Well, I do want to give shout outs because Joey and I were in New York and we. W
 Another amazing project we can’t talk about.
 
 [00:21:19] Norm:  
-we were filming and visited the workspaces of two friends of tested that we filmed before, Melissa Ng, Lumecluster, and Rick Lyon. And the takeaway that I had was that we visited their spaces and they could not have more different workers, workshops, and maker spaces.
+We were filming and visited the workspaces of two friends of tested that we filmed before, Melissa Ng, Lumecluster, and Rick Lyon. And the takeaway that I had was that we visited their spaces and they could not have more different workers, workshops, and maker spaces.
 
 [00:21:48] Adam:  
 How about Melissa's space? Isn't that crazy?
@@ -566,7 +566,7 @@ She is a living embodiment of oh, if these are my parameters, that is what I'll 
 Yeah, it turns out a lot of YouTube and internet for tutorials and instructions can help guide you
 
 [00:22:56] Adam:  
-totally
+Totally
 
 [00:22:56] Norm:  
 to making. Or on the flip side, with Rick's space, you guys have both been there. When you made your puppet, it was wonderful to be in that shop.
@@ -641,7 +641,7 @@ I think it's
 face merkin,
 
 [00:24:39] Norm:  
-right? Right. It's more interesting for you to have that to cover up for the you know month or two
+Right? Right. It's more interesting for you to have that to cover up for the you know month or two
 
 [00:24:45] Adam:  
 Yeah.

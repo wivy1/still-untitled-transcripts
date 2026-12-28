@@ -143,7 +143,7 @@ Oh, that one was so good.
 Yes,
 
 [00:03:39] Norm:  
-right. It looked like a mascot, like a very plushy, so huggable. You just want to squeeze.
+Right. It looked like a mascot, like a very plushy, so huggable. You just want to squeeze.
 
 [00:03:44] Will:  
 Yeah, it looked like the old Justin Timberlake Fallon.
@@ -164,7 +164,7 @@ So I've never been to Dragon Con. I've always wanted to go, but not enough to go
 Oh, yeah, yeah, no, it's San Diego is
 
 [00:04:13] Will:  
-that's outreach; it's community outreach. You are getting new people. in.
+that's outreach; it's community outreach. You are getting new people in.
 
 [00:04:15] Adam:  
 It's more than that. Obviously, it's definitely more than that. But Dragon Con is where you go to like do the deep cuts that will be appreciated by your fellow cosplayers.
@@ -185,19 +185,19 @@ and probably got a cease and desist from the carpet company.
 I remember, and then the next year they had changed the carpet in the hotel,
 
 [00:05:26] Adam:  
-right?
+Right?
 
 [00:05:26] Will:  
 Yeah, yeah. It's just I mean, but that makes the costume even better in my eyes, right?
 
 [00:05:32] Adam:  
-Totally. So I loved seeing the pictures coming out of DragonCon. That was very, very. wonderful.
+Totally. So I loved seeing the pictures coming out of DragonCon. That was very, very wonderful.
 
 [00:05:37] Will:  
 That's right. I think the Galaxy's Edge stuff opened in Florida,
 
 [00:05:41] Norm:  
-Florida. This week. that's right. Oh, and with the hurricanes too. So there’s a big hurricane, of course coming off the coast.
+Florida. This week. That's right. Oh, and with the hurricanes too. So there’s a big hurricane, of course coming off the coast.
 
 [00:05:46] Adam:  
 Did Kissimmee County get get battered?
@@ -218,7 +218,7 @@ dude. The guy is
 That's unbelievable.
 
 [00:06:04] Adam:  
-He's one of the like. Not only is he one of the nicest humans I've ever been lucky enough to spend time with. He's a bit of a pal, but holy hell, he is working every day to be part of the solution. It's delightful. to watch.
+He's one of the like. Not only is he one of the nicest humans I've ever been lucky enough to spend time with. He's a bit of a pal, but holy hell, he is working every day to be part of the solution. It's delightful to watch.
 
 [00:06:16] Norm:  
 He's more humanitarian now than he is celebrity chef, and people have said the institutional knowledge that he and his team have built in terms of relief efforts is more important than
@@ -248,7 +248,7 @@ But for people who did make it out there to Orlando and to and go to Galaxy's Ed
 Well, and I mean they've had the same thing. Well, you just went to Galaxy's Edge in Disneyland,
 
 [00:06:47] Norm:  
-right, Anaheim? Yeah.
+Right, Anaheim? Yeah.
 
 [00:06:47] Adam:  
 Did you get to do the Millennium Falcon ride?
@@ -434,7 +434,7 @@ Listen, you know it was better than awful. It was enjoyable for being terrible.
 I look. I feel like a lot of those rock movies, the big budget ones that aren't like Fast and the Furious or some other brand,
 
 [00:12:21] Adam:  
-yeah,
+Yeah,
 
 [00:12:21] Will:  
 often fit into the same slot that like Bad Arnold and Sly Stallone movies fit into, like late '80s, early '90s.
@@ -569,7 +569,7 @@ common rhythm games like Rock Band and Guitar Hero and all those old games. That
 Right.
 
 [00:15:19] Norm:  
-You're not memorizing, right? You're playing. for flow.
+You're not memorizing, right? You're playing for flow.
 
 [00:15:21] Will:  
 You have to memorize.
@@ -620,7 +620,7 @@ Yes.
 Oh. And I was like, " Oh God, this is a horrifying thought from the future,
 
 [00:19:31] Adam:  
-right?
+Right?
 
 [00:19:32] Will:  
 This is the idea that she can go to school and never not call for texts for three weeks.
@@ -656,7 +656,7 @@ Lots of, lots and lots of time watching watching programs and chilling out at ho
 Yeah,
 
 [00:20:33] Adam:  
-yeah. I.
+Yeah. I.
 
 [00:20:35] Norm:  
 Aren't your kids like 13 years old? That's what I remember.
@@ -773,7 +773,7 @@ So, but he's apparently a big puppet guy and been working with Jim Henson Compan
 So I have a as a great fan of the Muppets, I have never actually watched The Dark Crystal.
 
 [00:23:29] Adam:  
-you should. Oh, what an exciting treat you have in store!
+You should. Oh, what an exciting treat you have in store!
 
 [00:23:31] Will:  
 Okay, I was going to say, it's worth going back to at this point?
@@ -872,7 +872,7 @@ Yeah. Yeah. Last week we did a video unboxing. You put on a suit of armor from p
 Yeah,
 
 [00:25:30] Norm:  
-right. It's gorgeous and
+Right. It's gorgeous and
 
 [00:25:31] Adam:  
 tiger corps.
@@ -971,13 +971,13 @@ But of course, you see the fight.
 Yeah,
 
 [00:27:18] Will:  
-yeah, you see the fight.
+Yeah, you see the fight.
 
 [00:27:19] Norm:  
 That's how you get stylistically all the wuxia like all the stepping on rain and the puddles, like because in their head,
 
 [00:27:27] Adam:  
-yeah,
+Yeah,
 
 [00:27:27] Norm:  
 it's them expressing
@@ -995,10 +995,10 @@ Yeah.
 incredible,
 
 [00:27:31] Norm:  
-yeah, and it's in the rain,
+Yeah, and it's in the rain,
 
 [00:27:33] Adam:  
-yeah, it's in
+Yeah, it's in
 
 [00:27:33] Norm:  
 the rain slows down.
@@ -1010,7 +1010,7 @@ Wow,
 Yeah.
 
 [00:27:36] Adam:  
-he's a wonderful filmmaker.
+He's a wonderful filmmaker.
 
 [00:27:38] Will:  
 So I had to make a single night trip to L. A. This week, which but spent a lot of time driving on the five. It turns out, which is nice because I got to listen to about 12 hours of fall.
@@ -1073,7 +1073,7 @@ Yeah. It is definitely worth reading. When I finish it, I want to dig in and tal
 Yeah, we should see if we can get Neal down here.
 
 [00:29:32] Will:  
-I would literally pull out teeth to have an opportunity to harass Neal with questions. about this book.
+I would literally pull out teeth to have an opportunity to harass Neal with questions about this book.
 
 [00:29:38] Adam:  
 All right, let me see if I can get him to come on down.

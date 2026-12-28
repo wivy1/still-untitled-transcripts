@@ -59,7 +59,7 @@ It’s just like listening to a podcast in the car and yelling at the radio, exc
 Oh, oh, okay, okay. So that's how I should react
 
 [00:00:29] Adam:  
-exactly when
+Exactly when
 
 [00:00:30] Steph:  
 answering any questions.
@@ -119,7 +119,7 @@ Yeah,
 that’s
 
 [00:01:19] Adam:  
-right.
+Right.
 
 [00:01:19] Steph:  
 Congrats!
@@ -278,7 +278,7 @@ which was an intense thing. It turns out
 How long does that take?
 
 [00:06:45] Adam:  
-well I average. A pretty good average of 25 pages an hour.
+Well I average. A pretty good average of 25 pages an hour.
 
 [00:06:51] Will:  
 Okay.
@@ -536,7 +536,7 @@ And so you can actually, I mean, they do workshops. You can you know you can use
 Chattanooga is one of those places. When I was starting Foo, we were looking at places we might set up, and actually, if we decided to do a real office instead of a virtual office. And they were like they have a they have fiber everywhere
 
 [00:15:42] Adam:  
-yeah
+Yeah
 
 [00:15:42] Will:  
 which is amazing
@@ -548,7 +548,7 @@ the city investment
 like up to 10 gigabit if you want it and it's very inexp very reasonably priced and then they also offer really good incentives for people bringing startups in and yeah bringing tech and making jobs to the like they give you space and internet and utilities and the whole thing it was amazing it was really cool and the people were super super friendly and very nice
 
 [00:16:15] Steph:  
-yeah I was talking to there's something called the enterprise center there which is the basically it's like a center dedicated to helping entrepreneurs start up their businesses and it's really focused on bringing you know bringing entrepreneurs to Chattanooga to set up you know set up their companies and really foster that kind of innovation so
+Yeah I was talking to there's something called the enterprise center there which is the basically it's like a center dedicated to helping entrepreneurs start up their businesses and it's really focused on bringing you know bringing entrepreneurs to Chattanooga to set up you know set up their companies and really foster that kind of innovation so
 
 [00:16:36] Will:  
 well that's
@@ -590,7 +590,7 @@ Yes, because it's time. We realized we're just going to spend a year working tog
 You got her to move all the way out
 
 [00:17:27] Adam:  
-exactly
+Exactly
 
 [00:17:27] Steph:  
 from the East Coast.
@@ -668,7 +668,7 @@ It's interesting you say that because like I also think that realistically, righ
 mastery for the mastery's sake,
 
 [00:25:08] Steph:  
-right?
+Right?
 
 [00:25:09] Will:  
 And how do you know what you want to devote the time to master until you try a bunch of different things?
@@ -677,7 +677,7 @@ And how do you know what you want to devote the time to master until you try a b
 Yeah, exactly. It's a non circuitous
 
 [00:25:13] Adam:  
-yeah
+Yeah
 
 [00:25:13] Steph:  
 route, right?
@@ -701,7 +701,7 @@ They drove me nuts for years, and I was like, " Screw this! I'm going to come in
 That’s very good.
 
 [00:27:21] Adam:  
-you built some love into your house, and I'm like, that is exactly the right way to think about that type of exploration.
+You built some love into your house, and I'm like, that is exactly the right way to think about that type of exploration.
 
 [00:27:29] Will:  
 Well, I lost my thought. Sorry, thinking about Nick Offerman giving you woodworking advice and got really excited for him.
@@ -731,7 +731,7 @@ No, and we have a mutual plan to build something each other's shop. We just have
 You should do the Neil Gaiman Terry Pratchett thing, where you make something and then ship it down to him. He makes part of it and then sends it back, and you just go back and forth.
 
 [00:28:10] Adam:  
-we do a kind of an exquisite corpse.
+We do a kind of an exquisite corpse.
 
 [00:28:10] Will:  
 Yeah,
@@ -833,7 +833,7 @@ yep,
 food, food cooks, chefs,
 
 [00:32:59] Adam:  
-absolutely, totally
+Absolutely, totally
 
 [00:33:00] Will:  
 writers. Yeah, if you make stuff, come. Yeah.
@@ -851,7 +851,7 @@ Yep, N-O-M-C-O-N dot org. Yes, I can spell. And then the other thing that we're 
 Maker Faire. Yeah,
 
 [00:33:42] Steph:  
-yeah, it was. We started talking about what does it take to actually make the maker movement more inclusive and broaden access to maker education, particularly for students. And so, a number of organizations got together to create an initiative called the Make for All Initiative. And what we did was we launched a national call for commitments earlier this year to ask organizations whether you're a maker space or you're a community college or you're a company or a foundation. Tell us what is your goal in the next year? What's your goal in the next two years around broadening access to maker centered learning? How do you want to help your community broaden broaden access and enable more more of the youth in your community to have access to the makerspaces or just Just engage in making in some way. So we're actually going to announce those new initiatives at NOMCon. So also, that's another reason why you might want to come out to Chattanooga to hear about those initiatives.
+Yeah, it was. We started talking about what does it take to actually make the maker movement more inclusive and broaden access to maker education, particularly for students. And so, a number of organizations got together to create an initiative called the Make for All Initiative. And what we did was we launched a national call for commitments earlier this year to ask organizations whether you're a maker space or you're a community college or you're a company or a foundation. Tell us what is your goal in the next year? What's your goal in the next two years around broadening access to maker centered learning? How do you want to help your community broaden broaden access and enable more more of the youth in your community to have access to the makerspaces or just Just engage in making in some way. So we're actually going to announce those new initiatives at NOMCon. So also, that's another reason why you might want to come out to Chattanooga to hear about those initiatives.
 
 [00:34:46] Will:  
 And so, I mean, one of the other questions we get a lot is teachers, librarians, school administrators want to know what they can do if there are grants available, how they can like where they should start because it's kind of daunting, right? Like you think about a makerspace and you think, oh, it should have a lathe and a mill and a laser cutter and a Cricut and a sewing machine and all these other different things. And it's like you look you add it up and all of a sudden you spend $100,000. And there's other easier ways to get started, right?
@@ -881,7 +881,7 @@ we have a set of yep, and we have a set of resources on the nationofmakers.us we
 or needs,
 
 [00:37:21] Steph:  
-yeah, or needs, right? So you want to be able to kind of allocate for limited resources, middle resources, and you know,
+Yeah, or needs, right? So you want to be able to kind of allocate for limited resources, middle resources, and you know,
 
 [00:37:28] Will:  
 everything from like a tool lending library where everybody chucks in some tools up to your $50 million amazing fab lab.
@@ -932,7 +932,7 @@ I'm one this year,
 Okay,
 
 [00:38:14] Norm:  
-yeah,
+Yeah,
 
 [00:38:14] Will:  
 beautiful.
@@ -944,7 +944,7 @@ Yeah.
 Awesome,
 
 [00:38:16] Will:  
-okay. Well, we'll see all at Maker Faire. Thank you so much for coming by, Steph.
+Okay. Well, we'll see all at Maker Faire. Thank you so much for coming by, Steph.
 
 [00:38:19] Adam:  
 This is going up tomorrow right?.

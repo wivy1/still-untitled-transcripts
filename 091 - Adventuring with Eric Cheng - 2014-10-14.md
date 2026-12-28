@@ -11,10 +11,10 @@ Yes, my precious. Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:10] Norm:  
-and I'm Norm,
+And I'm Norm,
 
 [00:00:11] Will:  
-and
+And
 
 [00:00:12] Eric Cheng:  
 I'm Eric.
@@ -83,7 +83,7 @@ Oh my god!
 So you were here,
 
 [00:02:07] Eric Cheng:  
-and I was here.
+And I was here.
 
 [00:02:08] Adam:  
 Yeah. What is it? A 10-hour flight from here?
@@ -104,7 +104,7 @@ So this is a 24 hour journey that you have to be there in two days.
 Right. So wow,
 
 [00:02:38] Norm:  
-that's an adventure. That's the definition.
+That's an adventure. That's the definition.
 
 [00:02:40] Adam:  
 That is the very definition. You're absolutely right. Under adventure, that's what it says. When Iceland calls, you go.
@@ -113,7 +113,7 @@ That is the very definition. You're absolutely right. Under adventure, that's wh
 Yeah. And luckily, I've been so busy, I was still pretty much packed from the last adventure. So we were using these things at Burning Man with Lightbridge to do live HD,
 
 [00:02:55] Norm:  
-and I want to talk about that in a second.
+And I want to talk about that in a second.
 
 [00:02:56] Eric Cheng:  
 Yeah, we can talk about that. And so so I basically took those cases and stuck them on a plane. I left the next morning and flew there. I got in. Very early in the morning, and basically got in a car. We bought gas masks and some other stuff.
@@ -143,7 +143,7 @@ Yeah, it's mostly silicon dioxide.
 So it's wind that's
 
 [00:03:34] Eric Cheng:  
-it's wind. Yeah. So I was on the weather channel this morning, and I talked all about wind and the weather, and they were, which made them very happy. Because you know we had this window where the wind would be blowing slightly in the correct direction, and there would not be crazy dust storm.
+It's wind. Yeah. So I was on the weather channel this morning, and I talked all about wind and the weather, and they were, which made them very happy. Because you know we had this window where the wind would be blowing slightly in the correct direction, and there would not be crazy dust storm.
 
 [00:03:34] Adam:  
 Right.
@@ -284,7 +284,7 @@ Yeah, I, I they were all relatively well rested because they live there.
 Right.
 
 [00:08:57] Eric Cheng:  
-the guy who drove anyway, and so I slept for three hours on the way there, and the rest was really just adrenaline fueled
+The guy who drove anyway, and so I slept for three hours on the way there, and the rest was really just adrenaline fueled
 
 [00:09:04] Adam:  
 Because it’s so crazy cool what you're getting to do.
@@ -437,7 +437,7 @@ And that was Basically impossible. Like it, it had a life. It had a preservation
 Wow.
 
 [00:13:01] Eric Cheng:  
-that kept it. You know what I should do is I should speed the footage up and release it because it just keeps turning around and trying to come home.
+That kept it. You know what I should do is I should speed the footage up and release it because it just keeps turning around and trying to come home.
 
 [00:13:24] Adam:  
 I would love to see that.
@@ -458,10 +458,10 @@ Wow. So that that was the last most recent adventure you were on.
 That was like last week. That
 
 [00:13:36] Norm:  
-was like
+Was like
 
 [00:13:37] Eric Cheng:  
-two weeks. A week and a half. Well, we should mention that the GoPro melted.
+Two weeks. A week and a half. Well, we should mention that the GoPro melted.
 
 [00:13:40] Norm:  
 Yeah. Right.
@@ -530,7 +530,7 @@ It’s a probe.
 Yeah.
 
 [00:15:11] Eric Cheng:  
-it's a probe.
+It's a probe.
 
 [00:15:11] Norm:  
 Yeah, yeah, it's a scientific probe.
@@ -593,7 +593,7 @@ Proximity suits, thanks. And like got down right right up against the, and it wa
 And I read an interview with him, and they were. I can't remember if it was a man or a woman or it was a couple, but I read an interview with one of them saying that it was the most they'd ever feared for their lives. Like the protection you are getting from the thing is very minimal. It feels like at that point you still feel like you are in an oven,
 
 [00:17:04] Will:  
-right?
+Right?
 
 [00:17:05] Eric Cheng:  
 And pockets move around too, right?
@@ -728,7 +728,7 @@ So you don't want to take off or land from.
 So you're doing the launch like that?
 
 [00:19:40] Eric Cheng:  
-yeah. You just launch it off your hand and you catch it. And so my footage, if you look at the reel that's up there, it's all, it's sort of far away. It's far away. It's dust storm stuff. It's kind of landscapey.
+Yeah. You just launch it off your hand and you catch it. And so my footage, if you look at the reel that's up there, it's all, it's sort of far away. It's far away. It's dust storm stuff. It's kind of landscapey.
 
 [00:19:52] Unknown:  
 Awesome.
@@ -929,7 +929,7 @@ Or you don’t have to risk your...
 Or you control. Yeah,
 
 [00:23:29] Will:  
-you tie the control of the wings to the RC.
+You tie the control of the wings to the RC.
 
 [00:23:33] Eric Cheng:  
 Yeah.
@@ -998,13 +998,13 @@ If you're looking at places that you're going to be in extreme mortal peril, and
 Yeah, tornadoes. That would be excellent. And you're going to lose it if you do that. So you,
 
 [00:24:16] Will:  
-right?
+Right?
 
 [00:24:16] Eric Cheng:  
 You record the footage locally, and use it for science,
 
 [00:24:20] Will:  
-exactly.
+Exactly.
 
 [00:24:21] Eric Cheng:  
 Or put sensors on it and work with researchers.
@@ -1019,10 +1019,10 @@ Oh well, those were done with DJI S800s.
 They use the test flights, right? When they
 
 [00:24:30] Eric Cheng:  
-yeah, the grasshopper stuff, and those are already shot with hexacopters. We weren't flying them, but
+Yeah, the grasshopper stuff, and those are already shot with hexacopters. We weren't flying them, but
 
 [00:24:36] Norm:  
-but you want to be a cinematographer.
+But you want to be a cinematographer.
 
 [00:24:37] Eric Cheng:  
 It's perfect. I mean, if you watch it, that's the only way you can can get that kind of launch.
@@ -1040,7 +1040,7 @@ It was about 20 hour day. Yeah, it was. I was ready to keep going because when w
 Oh.
 
 [00:25:12] Will:  
-oh my God!
+Oh my God!
 
 [00:25:14] Eric Cheng:  
 We’d driven to this. We’d driven to see the flow, and there's all this beautiful steam coming off the flow. And I had this Sony A7S, which shoots in darkness. So I was shooting these like these beautiful kind of steam with red, the red glow in the background. And then in the footage, you can see the Northern Lights appear. And I was taking a time lapse sequence. And then the other car started honking. We gotta go. You know, it was just everyone was so tired. I mean, totally understandable.
@@ -1052,7 +1052,7 @@ Yeah.
 Um,
 
 [00:25:42] Adam:  
-but Northern Lights showed up. Oh no. I mean, at the end of. They always show up late to the party.
+But Northern Lights showed up. Oh no. I mean, at the end of. They always show up late to the party.
 
 [00:25:46] Eric Cheng:  
 They always show up late.

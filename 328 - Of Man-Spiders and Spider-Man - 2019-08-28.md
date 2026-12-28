@@ -107,7 +107,7 @@ Yeah, I'm totally curious too,
 Well, if you're watching Arnold, then let us know.
 
 [00:01:26] Norm:  
-yeah, he was there because there was a big Terminator reunion
+Yeah, he was there because there was a big Terminator reunion
 
 [00:01:32] Adam:  
 Yeah.
@@ -122,7 +122,7 @@ I saw Eddie Furlong in the green room.
 Oh, did you?
 
 [00:01:38] Adam:  
-yeah, I did totally.
+Yeah, I did totally.
 
 [00:01:41] Norm:  
 All right. Okay. I know it's like maybe uncouth to talk about this stuff, but in the green room, so many awesome people. I was really in awe of Anson Mount, who is maybe not the most well known actor, but he played Captain Pike in Star Trek Discovery.
@@ -131,7 +131,7 @@ All right. Okay. I know it's like maybe uncouth to talk about this stuff, but in
 Yep, oh yeah.
 
 [00:01:58] Norm:  
-he's great. And he also played Black Bolt in the short lived Inhumans show. And I thought they could not have casted a better person.
+He's great. And he also played Black Bolt in the short lived Inhumans show. And I thought they could not have casted a better person.
 
 [00:02:05] Adam:  
 He's a terrific actor, and he was a super sweet guy. We spent a little while chatting with him over there in the corner.
@@ -287,7 +287,7 @@ take it off fast
 without
 
 [00:06:55] Adam:  
-no. No,
+No. No,
 
 [00:06:56] Will:  
 Oh, man, that’s uncomfortable.
@@ -299,7 +299,7 @@ I mean, I guess I could have overcome the tensile strength of the sintered nylon
 Destroyed the helmet
 
 [00:07:05] Adam:  
-exactly.
+Exactly.
 
 [00:07:06] Will:  
 Good thing you don't get claustrophobic.
@@ -419,7 +419,7 @@ the one that did me as a panda dressed as.
 Oh, I don't know. Hmm, maybe I don't know. And then I met - I was looking for kits and stuff, and I found one guy who day job is a 3D modeler working for like Hasbro or some toy company, and just started doing his own line of tiny, like Warhammer style miniatures. Oh,
 
 [00:08:56] Will:  
-okay. Like sixteenth scale or something, sixty fourth
+Okay. Like sixteenth scale or something, sixty fourth
 
 [00:08:58] Norm:  
 scale. Yeah, real small, and they're all wax sculpted and then hand cast. I bought a few of those.
@@ -467,7 +467,7 @@ I'm just
 I'm just It looked gorgeous.
 
 [00:10:14] Will:  
-really disconcerted by the idea of somebody using a skin Totoro to make a Cronenberg Spider Man.
+Really disconcerted by the idea of somebody using a skin Totoro to make a Cronenberg Spider Man.
 
 [00:10:20] Norm:  
 Yes.
@@ -488,7 +488,7 @@ Really good.
 Well, speaking of Spider Man,
 
 [00:10:25] Will:  
-yeah,
+Yeah,
 
 [00:10:25] Norm:  
 I think we have all finally seen Spider Man.
@@ -500,7 +500,7 @@ Yeah, I watched Far From Home this weekend. This last week we were in a secret l
 So before we talk about Spider Man,
 
 [00:10:37] Adam:  
-yeah,
+Yeah,
 
 [00:10:37] Will:  
 people should go see Booksmart. It's not in theaters anymore. It's out on demand. I think now
@@ -545,7 +545,7 @@ it's very real and painful in a way that I remember being like. You know
 when you were a 17-year-old girl,
 
 [00:11:19] Will:  
-yeah. When I was a 17-year-old girl,
+Yeah. When I was a 17-year-old girl,
 
 [00:11:20] Norm:  
 overachieving in high school.
@@ -638,7 +638,7 @@ That was my favorite.
 So sure,
 
 [00:12:51] Norm:  
-right, and never disappeared and didn't age and created new lives. I mean, the only way to really approach it is through comedy, which is how it opens and which is the way they do it. Right? They introduce the idea of the blip, the people coming back from the snap, and you know Aunt May has that throwaway line how she popped up and
+Right, and never disappeared and didn't age and created new lives. I mean, the only way to really approach it is through comedy, which is how it opens and which is the way they do it. Right? They introduce the idea of the blip, the people coming back from the snap, and you know Aunt May has that throwaway line how she popped up and
 
 [00:13:09] Adam:  
 what wait to remind me of her throwaway line
@@ -680,7 +680,7 @@ and like promo art from the Avengers was perfect. Low res art, very highly pixel
 Yeah,
 
 [00:13:58] Norm:  
-yeah, that rang true.
+Yeah, that rang true.
 
 [00:14:00] Adam:  
 I remember we yeah we had a morning radio station on the PA that two students did, and it was exactly that annoying.
@@ -782,7 +782,7 @@ and then yeah, the whole movie, yeah,
 and the big twist in Homecoming, which we were, it's too late. We can spoil it with Michael Keaton being the father. That's what the best idea ever. The feeling that the you know projecting the feeling that a young boy has to ask to meet the father of his date, that feeling also meant. Combining with being the arch villain,
 
 [00:16:12] Adam:  
-right, right,
+Right, right,
 
 [00:16:13] Norm:  
 the greatest conceit.
@@ -842,7 +842,7 @@ Yeah, well, six one potato potato.
 But you wanted it to bring to be true the mentorship the hole that was in Peter Parker's life when Tony died. You wanted that fun. You felt like there was a genuine
 
 [00:18:52] Adam:  
-absolutely
+Absolutely
 
 [00:18:52] Norm:  
 affinity there.
@@ -929,7 +929,7 @@ I don't. I haven't. I don't. I
 think that she. I think that the character is is slightly on the spectrum. I think it's what makes her that gives her that slightly flat delivery.
 
 [00:22:16] Will:  
-she does a lot of face acting, like there's a lot of expressiveness.
+She does a lot of face acting, like there's a lot of expressiveness.
 
 [00:22:16] Adam:  
 Yeah,
@@ -983,13 +983,13 @@ and he gets hit by the train.
 Yes,
 
 [00:24:12] Will:  
-yeah, is my one of my favorite. Like, we've seen a lot of those kind of dream sequence fighty things.
+Yeah, is my one of my favorite. Like, we've seen a lot of those kind of dream sequence fighty things.
 
 [00:24:12] Norm:  
 Right, right, yeah.
 
 [00:24:19] Will:  
-where it's all like maybe it's CG, maybe it's real, we don't know. And they did such a good job keeping it grounded, so you could actually follow the action. And then you don't know the switch o change o on Nick Fury four times in that movie is astounding. Like he comes up, he confesses to Nick Fury. He's like, " Here's who I told." He's like, " Oh well, that's unfortunate." And then when
+Where it's all like maybe it's CG, maybe it's real, we don't know. And they did such a good job keeping it grounded, so you could actually follow the action. And then you don't know the switch o change o on Nick Fury four times in that movie is astounding. Like he comes up, he confesses to Nick Fury. He's like, " Here's who I told." He's like, " Oh well, that's unfortunate." And then when
 
 [00:24:38] Norm:  
 Yeah.
@@ -1034,19 +1034,19 @@ exactly
 at the same time as he was blindfolded essentially
 
 [00:25:24] Will:  
-yeah
+Yeah
 
 [00:25:24] Norm:  
-yeah what I also like was that you know with the mysterious reveal right one of the best parts about the comics whenever comics try to make like a superhero real they just add more support cast right? No, Iron Man the realistic version of Iron Man has like a team of 100 technicians that helps him put him on and this is what they did for the villain a realistic version of how a villain works well he has a whole support team that he directs he's a director and they I love that him going back to the steaming of the cape right that the vanity of that that that bit was so funny
+Yeah what I also like was that you know with the mysterious reveal right one of the best parts about the comics whenever comics try to make like a superhero real they just add more support cast right? No, Iron Man the realistic version of Iron Man has like a team of 100 technicians that helps him put him on and this is what they did for the villain a realistic version of how a villain works well he has a whole support team that he directs he's a director and they I love that him going back to the steaming of the cape right that the vanity of that that that bit was so funny
 
 [00:25:56] Will:  
 well that and the whole idea of his actual supervillain costume being a 3D motion capture suit
 
 [00:25:56] Norm:  
-yeah what's wrong with my hand?
+Yeah what's wrong with my hand?
 
 [00:26:04] Adam:  
-yeah very very and so to tie up this coming of age discussion I forgot so this is a slightly tangential but it's germane yesterday I drove thing two to the airport to go to college.
+Yeah very very and so to tie up this coming of age discussion I forgot so this is a slightly tangential but it's germane yesterday I drove thing two to the airport to go to college.
 
 [00:26:19] Will:  
 Oh wow!
@@ -1085,10 +1085,10 @@ That would kill me. That would kill me if we lost Happy and Aunt May because I l
 Well, Aunt May, we get
 
 [00:27:28] Adam:  
-no, I know, but the Happy Aunt May,
+No, I know, but the Happy Aunt May,
 
 [00:27:29] Will:  
-yeah, that like the line, the like surprise. It was
+Yeah, that like the line, the like surprise. It was
 
 [00:27:32] Norm:  
 just a summer fling.
@@ -1118,10 +1118,10 @@ He does in Homecoming too. There's a whole thing where he's in the insecurity of
 It’s password,
 
 [00:28:22] Norm:  
-right? Yeah,
+Right? Yeah,
 
 [00:28:24] Will:  
-yeah. But like Favreau Favreau is it's amazing because it's all of this is this thing that Favreau started 12 years ago. Yeah, like all of this spun out of one movie basically.
+Yeah. But like Favreau Favreau is it's amazing because it's all of this is this thing that Favreau started 12 years ago. Yeah, like all of this spun out of one movie basically.
 
 [00:28:38] Adam:  
 Right. Let's see how this goes.
@@ -1235,7 +1235,7 @@ Was that the one where he's like, no, he's doing that thing?
 Yeah,
 
 [00:31:35] Will:  
-yeah, yeah. I like as a Spider Man bit that works.
+Yeah, yeah. I like as a Spider Man bit that works.
 
 [00:31:38] Adam:  
 Yeah, it totally does.
@@ -1412,7 +1412,7 @@ yeah. And then there are so many other videos from that DC trip that are still r
 model that was yeah,
 
 [00:36:42] Adam:  
-yeah. The mothership is there. It's lovely. Such a beautiful model.
+Yeah. The mothership is there. It's lovely. Such a beautiful model.
 
 [00:36:45] Will:  
 The way the restoration stuff works there is that video was really good and lovely.

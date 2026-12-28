@@ -233,19 +233,19 @@ Duffy Group was at the very front of that, and they were putting out the best an
 Rockwell esque paintings. Yeah,
 
 [00:06:49] Adam:  
-yeah. But so when you got an annual report in its raw form from your client, it was just hundreds of pages of stuff you had to lay out. My job as a type speccer was to count up the literal, do the math, and figure out the literal exact amount of column inches at the correct font, at the correct justification, and then figure out how many pages it would take to lay that out through all the photographs that had been laid out.
+Yeah. But so when you got an annual report in its raw form from your client, it was just hundreds of pages of stuff you had to lay out. My job as a type speccer was to count up the literal, do the math, and figure out the literal exact amount of column inches at the correct font, at the correct justification, and then figure out how many pages it would take to lay that out through all the photographs that had been laid out.
 
 [00:07:12] Norm:  
 Literally a job that you drag. The corner of a box and drag on a computer today,
 
 [00:07:17] Will:  
-right? Or you just press down on the font size
+Right? Or you just press down on the font size
 
 [00:07:20] Unknown speaker (Will or Adam):  
 [unclear: and drag / and it fits] Oh
 
 [00:07:20] Adam:  
-no no no! So I had to. So what you did was you counted up at least you counted up the specific number of characters and spaces.
+No no no! So I had to. So what you did was you counted up at least you counted up the specific number of characters and spaces.
 
 [00:07:28] Unknown speaker (Adam or Will):  
 Right.
@@ -305,7 +305,7 @@ Oh, that’s what my wife used to do for a living. And
 these are like pieces of art, technically,
 
 [00:08:45] Adam:  
-yeah,
+Yeah,
 
 [00:08:45] Norm:  
 that have a commercial purpose and a business purpose.
@@ -350,7 +350,7 @@ and they removed it. They removed it in post, obviously. But apparently, everyon
 a Jamiroquai. What it's it's funny that so that happened. The analog to digital transition happened with print, and then everything's been kind of like in 2004, 2005. We switched from the film prepress to PDF,
 
 [00:10:10] Adam:  
-yeah,
+Yeah,
 
 [00:10:10] Will:  
 and switched from QuarkXPress to InDesign, and then nothing's changed.
@@ -395,7 +395,7 @@ I mean, I never thought that Quark was perfect software, but it did operate prec
 So, the thing about that is, you probably weren't working in that world anymore when that transition happened. So,
 
 [00:11:48] Adam:  
-no, it wasn't.
+No, it wasn't.
 
 [00:11:54] Will:  
 You never had to embed and spend two weeks learning it.
@@ -422,10 +422,10 @@ That is much more helpful to me, even though it's pretty selfish to take somebod
 I mean that's been a big complaint for software. Like we started with, before we got to phones and tablets, very complex pieces of software that required training and expertise to master. What you're talking about with vectors or even Photoshop,
 
 [00:13:01] Will:  
-yeah,
+Yeah,
 
 [00:13:01] Norm:  
-right. And since the phone came out. Apps have simplified things, but I found that in the simplification, because they're done so you can reach a mass, a bigger market, right? More people can get access to these apps. There's a lot of hidden complexity, and I think we're hitting this nice middle ground.
+Right. And since the phone came out. Apps have simplified things, but I found that in the simplification, because they're done so you can reach a mass, a bigger market, right? More people can get access to these apps. There's a lot of hidden complexity, and I think we're hitting this nice middle ground.
 
 [00:13:20] Will:  
 I think we're right at the bad part of that right now. Like if you look at those conversations about, oh hey, did you know you can you know clear all of your tabs in Safari on iOS by long pressing the done button at the bottom of the screen?
@@ -509,7 +509,7 @@ I might.
 It just came out last two months ago.
 
 [00:16:05] Adam:  
-no, I don’t.
+No, I don’t.
 
 [00:16:05] Norm:  
 I will make sure get your copy. Is one of my favorite things last year. He does that blog.
@@ -518,7 +518,7 @@ I will make sure get your copy. Is one of my favorite things last year. He does 
 The science fiction,
 
 [00:16:12] Norm:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:16:12] Adam:  
 No, he has given me a tremendous amount of useful aid over the years,
@@ -557,7 +557,7 @@ Love it.
 There are discussions and interviews he does in the book about you know why serif fonts are you know why there are no serif fonts in science fiction essentially right like right when you think
 
 [00:16:44] Adam:  
-oh wow he talks about that
+Oh wow he talks about that
 
 [00:16:45] Norm:  
 yeah
@@ -566,7 +566,7 @@ yeah
 I've never thought about that.
 
 [00:16:46] Will:  
-why is it is because brutalist the future is brutalist well
+Why is it is because brutalist the future is brutalist well
 
 [00:16:49] Norm:  
 because the further and this is like a simplification one of the reasons potentially is the further you move away from the reasons serif fonts were needed why were serif fonts needed
@@ -815,7 +815,7 @@ And every oh, you mean they refilmed it in that moment?
 Yes,
 
 [00:26:38] Norm:  
-right, right. Because most climbing movies are reenactments, right? And this is you know
+Right, right. Because most climbing movies are reenactments, right? And this is you know
 
 [00:26:43] Adam:  
 well, and Touching the Void is a terrific example of a reenactment that is as good as the best mountain climbing narrative you've ever seen.
@@ -932,7 +932,7 @@ Yeah, he's one of the techs, I believe.
 Oh man, I didn't realize that. And then I watched. You guys had recommended Jack Reacher over and over again for the years. The first one,
 
 [00:28:39] Adam:  
-yeah.
+Yeah.
 
 [00:28:39] Will:  
 We don't talk about the second one. Apparently,
@@ -980,7 +980,7 @@ Well, I mean, and he the way he shows up is like, who's Jack Reacher? I'm Jack R
 Six eight,
 
 [00:29:53] Adam:  
-right? Six five, six six, and 250 pounds, like just muscle and not not you know not super attractive, but just like get it done.
+Right? Six five, six six, and 250 pounds, like just muscle and not not you know not super attractive, but just like get it done.
 
 [00:30:03] Will:  
 Yeah.
@@ -1124,7 +1124,7 @@ Yeah,
 and they
 
 [00:35:24] Norm:  
-yeah. Go ahead.
+Yeah. Go ahead.
 
 [00:35:24] Adam:  
 No, go ahead.

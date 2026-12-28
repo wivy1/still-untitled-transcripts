@@ -125,7 +125,7 @@ you have makeup companies do demos transforming actors into creatures and you ha
 so is it a lot of classic monsters or is it
 
 [00:02:46] Norm:  
-yeah it's a mix yeah so traditionally a lot of classic monsters i think classic classic monsters american monsters have a big presence universal monsters your wolfman's your Bride of Frankenstein’s your frankenstein's monsters all of that Stuff has still has a big presence. A lot of people with storied histories in those worlds, in the world of zombie makeup, and even like the legacies of the your Karloffs, like their families are there. But you also have the modern takes on monsters. You have some Asian monsters. You have Godzilla is represented pretty well there.
+Yeah it's a mix yeah so traditionally a lot of classic monsters i think classic classic monsters american monsters have a big presence universal monsters your wolfman's your Bride of Frankenstein’s your frankenstein's monsters all of that Stuff has still has a big presence. A lot of people with storied histories in those worlds, in the world of zombie makeup, and even like the legacies of the your Karloffs, like their families are there. But you also have the modern takes on monsters. You have some Asian monsters. You have Godzilla is represented pretty well there.
 
 [00:03:23] Will:  
 Does Totoro belong there?
@@ -200,10 +200,10 @@ Gar uh, not Gareth Brown
 Gareth Edwards. Sorry,
 
 [00:04:18] Norm:  
-yes. And I think fans of classic Godzilla. I mean, Godzilla has so many forms. There's been modern takes in Godzilla, Godzilla 2000 Shin Godzilla,
+Yes. And I think fans of classic Godzilla. I mean, Godzilla has so many forms. There's been modern takes in Godzilla, Godzilla 2000 Shin Godzilla,
 
 [00:04:18] Jeremy:  
-right?
+Right?
 
 [00:04:18] Norm:  
 And.
@@ -239,7 +239,7 @@ definitely people in costume. Whether it's things like the It monster, right, th
 Pennywise,
 
 [00:04:56] Norm:  
-yeah, Pennywise, that's right. Also, a lot of like smaller horror movies. You'll see some interesting takes on you know the Shining twins, some mashups. We brought the baby there, and he's wearing a red pinstripe
+Yeah, Pennywise, that's right. Also, a lot of like smaller horror movies. You'll see some interesting takes on you know the Shining twins, some mashups. We brought the baby there, and he's wearing a red pinstripe
 
 [00:04:56] Jeremy:  
 Mm-hmm.
@@ -290,7 +290,7 @@ I've never seen the Dark Crystal either.
 Okay,
 
 [00:05:38] Norm:  
-wow,
+Wow,
 
 [00:05:38] Jeremy:  
 there we go. There's the gap.
@@ -524,7 +524,7 @@ Well,
 it's a fan run con, right? No,
 
 [00:10:13] Norm:  
-no, no.
+No, no.
 
 [00:10:14] Will:  
 It's official Disney.
@@ -755,7 +755,7 @@ and you like it? I think for because we've talked about this at length, you like
 Okay, thank you.
 
 [00:14:15] Will:  
-you dislike it for entirely legitimate reasons, not racist or misogynist ones.
+You dislike it for entirely legitimate reasons, not racist or misogynist ones.
 
 [00:14:36] Jeremy:  
 Oh my gosh!
@@ -764,13 +764,13 @@ Oh my gosh!
 Yeah,
 
 [00:14:37] Jeremy:  
-no,
+No,
 
 [00:14:38] Will:  
-okay. Just I didn't want to before there was comments because I don't want I didn't want like look it's YouTube and those people will latch on they'll be like look Jeremy's on our side you're not on their side
+Okay. Just I didn't want to before there was comments because I don't want I didn't want like look it's YouTube and those people will latch on they'll be like look Jeremy's on our side you're not on their side
 
 [00:14:47] Jeremy:  
-no it doesn't sound like it
+No it doesn't sound like it
 
 [00:14:49] Will:  
 No.
@@ -782,7 +782,7 @@ No.
 No.
 
 [00:14:50] Jeremy:  
-so on to the new stuff
+So on to the new stuff
 
 [00:14:51] Will:  
 yeah
@@ -944,7 +944,7 @@ Luke style Empire Strikes Back style.
 Yeah, and then she flips, and presumably, [unclear: no -]
 
 [00:18:06] Jeremy:  
-no, you skipped the bad part. So she she what she does is she like she she gets in running stance right, and then she looks back over her shoulder.
+No, you skipped the bad part. So she she what she does is she like she she gets in running stance right, and then she looks back over her shoulder.
 
 [00:18:14] Norm:  
 Okay.
@@ -1106,7 +1106,7 @@ Yeah, over my dead body, and then it works out. Yeah.
 Too soon,
 
 [00:20:50] Norm:  
-yeah. And then a cut through a bunch of different scenes. You have Finn and Poe together, and they're on like a barge. There's a chase sequence. A lot of the stuff appears to happen on this wasteland or and or desert planet.
+Yeah. And then a cut through a bunch of different scenes. You have Finn and Poe together, and they're on like a barge. There's a chase sequence. A lot of the stuff appears to happen on this wasteland or and or desert planet.
 
 [00:21:06] Jeremy:  
 And the desert planet plus barge makes it feel very Jedi.
@@ -1133,7 +1133,7 @@ he's he needed a scarf.
 Yeah,
 
 [00:21:22] Will:  
-yeah,
+Yeah,
 
 [00:21:22] Norm:  
 I think it works for him. Yeah, you have Kylo Ren. Now he's in this forest planet or forest area, running with some stormtroopers behind him, and he straight up uses his big like three pointed lightsaber and just shoves a guy to the ground.
@@ -1214,7 +1214,7 @@ That's not what I'm saying. I'm saying the movie.
 Well, fine, whatever. You take your movie canon. Name.
 
 [00:22:13] Norm:  
-you have a shot of.
+You have a shot of.
 
 [00:22:14] Will:  
 Can we talk about the helmet rebuild thing? Yes.
@@ -1307,7 +1307,7 @@ Presumably,
 well, she is in the teaser.
 
 [00:23:55] Will:  
-she's in the trailer. Yeah, but I mean that's going to be the hug to send off.
+She's in the trailer. Yeah, but I mean that's going to be the hug to send off.
 
 [00:23:58] Jeremy:  
 Yeah, yeah,
@@ -1349,10 +1349,10 @@ Siths are not capable of that. That's why they seek everlasting life.
 Yeah,
 
 [00:25:12] Jeremy:  
-yeah,
+Yeah,
 
 [00:25:17] Norm:  
-right. And so, and that may be challenged in this film because as this film ends, you have Ian McDiarmid, the laugh.
+Right. And so, and that may be challenged in this film because as this film ends, you have Ian McDiarmid, the laugh.
 
 [00:25:27] Will:  
 Oh wow, that's funny. The trailer I saw had Jar Jar saying " Misa back"
@@ -1430,7 +1430,7 @@ So, what planet are they on, or what
 Endor.
 
 [00:26:39] Norm:  
-are they actually on? And Endor is a gas giant.
+Are they actually on? And Endor is a gas giant.
 
 [00:26:46] Will:  
 Well, okay the third moon of Endor, whatever the gas,
@@ -1607,7 +1607,7 @@ and she rose. Yeah, no, I saw that one online. That was good.
 Also, remember the end of Last Jedi? You had this, the final shot of the film was a kid,
 
 [00:31:26] Will:  
-yeah,
+Yeah,
 
 [00:31:26] Norm:  
 using Force powers, and the idea that the Force is still around, and other people may be Force sensitive. So they tie that in
@@ -1937,7 +1937,7 @@ Which was canned.
 Okay, but this was different from that.
 
 [00:36:54] Will:  
-Okay, I assumed that this was maybe they're using props. or something,
+Okay, I assumed that this was maybe they're using props or something,
 
 [00:36:56] Jeremy:  
 but I guess Favreau played like he voiced. A Mandalorian,
@@ -1967,7 +1967,7 @@ I forgot that
 the little guy, yeah, monkey guy,
 
 [00:37:14] Norm:  
-yeah, it's hilarious. So ties to the Star Wars universe, of course. There's a Mandalorian, very Boba Fett-like helmet, played by Pablo Pascal, who you may know from Game of Thrones.
+Yeah, it's hilarious. So ties to the Star Wars universe, of course. There's a Mandalorian, very Boba Fett-like helmet, played by Pablo Pascal, who you may know from Game of Thrones.
 
 [00:37:26] Will:  
 Who does he play in Game of Thrones?
@@ -2117,7 +2117,7 @@ or three sometimes,
 and like one every. I guess one every year. They tried to do one every year for Star Wars, but only every other year for the main series. Yeah,
 
 [00:41:03] Will:  
-yeah. Well, but I mean, I think by having them by having the idea of a main series is probably what's hurt them because it meant people felt like they could skip Solo,
+Yeah. Well, but I mean, I think by having them by having the idea of a main series is probably what's hurt them because it meant people felt like they could skip Solo,
 
 [00:41:11] Norm:  
 and also not like they put too much pressure on the main series to be yeah a perfect movie.
@@ -2126,7 +2126,7 @@ and also not like they put too much pressure on the main series to be yeah a per
 Yeah. Well, and also the frankly also those in between movies like just the fact that Solo only made like $1 billion instead of $1.5 billion or $2 billion or whatever makes it a disappointment and that's like that's a tough thing to do if you are going back and you are telling story if you are if your pitch for the movie is hey what if we explain why the Kessel Run was 12 parsecs instead of a length of time you know it's hard to get people excited about that I think
 
 [00:41:43] Norm:  
-yeah I think there is less pressure on the Mandalorian and people are gonna be more forgiving for it and
+Yeah I think there is less pressure on the Mandalorian and people are gonna be more forgiving for it and
 
 [00:41:48] Will:  
 You say that.
@@ -2141,13 +2141,13 @@ launching a whole service the details on the service finally came out too yeah y
 Oh, we’re gonna talk about part two.
 
 [00:41:56] Will:  
-oh oh
+Oh oh
 
 [00:41:57] Norm:  
 part two that that seems a little too much technology
 
 [00:42:00] Will:  
-okay okay.
+Okay okay.
 
 [00:42:02] Norm:  
 Anything else from Star Wars Celebration that you thought was noteworthy?
@@ -2162,7 +2162,7 @@ I think that's
 you hit the three big stories. Yeah,
 
 [00:42:13] Norm:  
-yeah, yeah. Mandalorian, very excited. That's at the end of this year as well as they launch Disney Plus. Fallen Order, also the end of this year. Oh, the last thing, a little bit more technology wise, there was a Vader Immortal, which is a VR story, immersive story that's going to launch on VR headsets like the Oculus Quest.
+Yeah, yeah. Mandalorian, very excited. That's at the end of this year as well as they launch Disney Plus. Fallen Order, also the end of this year. Oh, the last thing, a little bit more technology wise, there was a Vader Immortal, which is a VR story, immersive story that's going to launch on VR headsets like the Oculus Quest.
 
 [00:42:28] Will:  
 Is it Steam and Oculus?
@@ -2240,7 +2240,7 @@ and we we're beyond that now. We have we have different fears and different you 
 Well, also storytelling is different now because there's so many other good stories that have. Taken what Star Wars did and done that right,
 
 [00:43:56] Jeremy:  
-right
+Right
 
 [00:43:56] Norm:  
 So it probably wants to feel different. I think Star Wars as a franchise and as Lucasfilm as a company probably doing a little bit soul searching and but they also have these characters that people love, and so we're going to still see more of those. I would love to see a new Star Wars trilogy that has nothing to do with any of the characters or any of the things we've seen before.

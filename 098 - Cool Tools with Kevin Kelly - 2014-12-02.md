@@ -125,7 +125,7 @@ Right.
 They don't even tell you how to use it. They're just like, " Good luck." See you in two days.
 
 [00:06:59] Kevin:  
-but I'm really big into renting tools. So you can rent, you know, a wet saw. You can rent a ditch witch. You can rent a hole auger. Just knowing that suddenly opens up all kinds of things that you didn't even think were possible before. And just seeing a tool that oh yeah here's a tool that makes a small hole bigger. That's almost metaphorical. That's almost like profound.
+But I'm really big into renting tools. So you can rent, you know, a wet saw. You can rent a ditch witch. You can rent a hole auger. Just knowing that suddenly opens up all kinds of things that you didn't even think were possible before. And just seeing a tool that oh yeah here's a tool that makes a small hole bigger. That's almost metaphorical. That's almost like profound.
 
 [00:07:22] Adam:  
 Well, right. I like the ones that make the big hole smaller.
@@ -173,10 +173,10 @@ So, for my own history, when I was in high school and graduating from high schoo
 Wow.
 
 [00:09:33] Kevin:  
-that was
+That was
 
 [00:09:53] Adam:  
-that's a hell of a thing to extrapolate.
+That's a hell of a thing to extrapolate.
 
 [00:09:53] Kevin:  
 Yes, well, but and that's that set me on my course. It's like no, you can invent your life. You don't need to go to college. You don't need to work for corporation. There is this other parallel universe where you can make it up and do your own stuff. And I'm hoping to some extent that that's part of this message of this book is that people will say, " Oh my gosh, I can I can hire people, I can hire freelancers to help me do anything I want on Elance. It's like it's amazing.
@@ -347,7 +347,7 @@ Yeah,
 Nerve regrowth is slow,
 
 [00:15:09] Adam:  
-it turns out.
+It turns out.
 
 [00:15:11] Kevin:  
 So the idea is is there are great tools like that. You don't want to misuse them, but if you are going to fill the box or crate
@@ -374,7 +374,7 @@ Yeah, in fact, it's very likely that something brand new is not going to be real
 They iterate so quickly.
 
 [00:16:48] Kevin:  
-that whatever is the best this
+That whatever is the best this
 
 [00:16:51] Norm:  
 month.
@@ -404,7 +404,7 @@ You can now get a pair for $7 or $8.
 Yeah, it's amazing,
 
 [00:17:57] Adam:  
-and they're 99.99% as good. I don't get me wrong. I love my Mitutoyo and my Starrett calipers, and over the years, as a machinist, I have learned the value of really good ones. But as an entry level thing that allows you to measure the thickness of a human hair for $7, you can get a great digital caliper.
+And they're 99.99% as good. I don't get me wrong. I love my Mitutoyo and my Starrett calipers, and over the years, as a machinist, I have learned the value of really good ones. But as an entry level thing that allows you to measure the thickness of a human hair for $7, you can get a great digital caliper.
 
 [00:18:15] Kevin:  
 Yeah, and the way for the listeners, this is kind of like a sliding a ruler, like a slide rule. There's two parts to it that slide along, and then there's a little readout that gives you the measurement of the width that you're trying to measure. So you squeeze the little what do you call it the prongs, the two prongs, and it will read the length inside or outside of what you're trying to measure. And so
@@ -419,7 +419,7 @@ And depth too.
 Yeah,
 
 [00:18:47] Kevin:  
-and so this is like if you're building anything that's small and you want to measure it. A tape measure is not going to work. You use a digital caliper.
+And so this is like if you're building anything that's small and you want to measure it. A tape measure is not going to work. You use a digital caliper.
 
 [00:18:57] Will:  
 Or even if you want to know if you want to know how thick a picture frame is going to be off the wall or something like that, it's they're great for that.
@@ -449,7 +449,7 @@ Nippers are wires. You use them for straight edge wire snips.
 Knipex makes a host of tools, and in general, if they make a tool, they make one of the best versions of that tool. And they used to be about $60 for a set of the pressure pliers that would cut piano wire all day long and never dent. But now they make flush cutters and nippers. They make wire strippers. I just bought a pair of their wire strippers. They're cheaper than Greenlee's, cheaper than a couple of the others that I've spent like $100 on. And better,
 
 [00:19:59] Kevin:  
-yeah. I also have the wrenches. They have a set of kind of like channel lock wrenches that adjust the mouth of it, and they're otherwise they're kind of just two levers handles, and they are indestructible. They're hefty. They're very precise, and so
+Yeah. I also have the wrenches. They have a set of kind of like channel lock wrenches that adjust the mouth of it, and they're otherwise they're kind of just two levers handles, and they are indestructible. They're hefty. They're very precise, and so
 
 [00:20:17] Adam:  
 fully parallel.
@@ -500,13 +500,13 @@ So, so just for the visualization, is that live wire cuts a little hole,
 Yeah,
 
 [00:21:42] Kevin:  
-a little semicircle on the edge of the blade,
+A little semicircle on the edge of the blade,
 
 [00:21:42] Adam:  
 An arch, a hole in the edge of the blade,
 
 [00:21:42] Kevin:  
-which is perfect for stripping a wire.
+Which is perfect for stripping a wire.
 
 [00:21:42] Adam:  
 Yeah.
@@ -518,13 +518,13 @@ So another tool that I would put in this box is a metallic sharpie, a sharpie th
 Yeah,
 
 [00:22:05] Kevin:  
-and you can't see it. But this thing is like writing white,
+And you can't see it. But this thing is like writing white,
 
 [00:22:08] Adam:  
-right as day,
+Right as day,
 
 [00:22:09] Kevin:  
-and it's so fantastic. I use it all the time, and it's like, why doesn't everybody know about these things?
+And it's so fantastic. I use it all the time, and it's like, why doesn't everybody know about these things?
 
 [00:22:14] Adam:  
 Not only that, if I have a prop and I want to make it look like it's old, you can paint it black and then use the silver sharpie. Just just draw along the edges of the black, and it'll look like it's worn down. I have aged so many things with the silver sharpie.
@@ -542,7 +542,7 @@ Right. So so the idea of penetrating oil is not like lubricating oil. That's nor
 I've soaked some stuff in overnight, yeah,
 
 [00:23:16] Kevin:  
-and then you can unloosen.
+And then you can unloosen.
 
 [00:23:18] Will:  
 It just pops right off.
@@ -611,7 +611,7 @@ Oh, that's great.
 Years ago when I worked as a graphic designer in New York in the mid '80s, that we used to buy. Something akin to the cutting board on a roll and cover our desks with it, and it was dimensional, probably about a sixteenth of an inch thick. And I can't remember what we called it; I might have called it like Borco or something like that. I'll have to see if I can find it.
 
 [00:25:11] Norm:  
-it was on a roll, so you can when you use too much, you can just replace it.
+It was on a roll, so you can when you use too much, you can just replace it.
 
 [00:25:14] Adam:  
 basically about every two months, every three months, you'd peel off the old one and put on a new one. It allowed you to cut all day long on your desk.
@@ -647,7 +647,7 @@ So another one I would add to this box are ball end hex wrenches. So hex wrenche
 The first time we encountered these was when we built the first MakerBot. They shipped one of those for the M three bolts that they had, and it was a life changing experience for me because I'd never encountered that before, and I was like, this is suddenly an infinitely more useful tool. Look, I can do it from an angle,
 
 [00:26:45] Norm:  
-right? Ergonomics,
+Right? Ergonomics,
 
 [00:26:46] Kevin:  
 Yeah.
@@ -692,7 +692,7 @@ So another one that I am a big that would certainly put in this one is a 25 foot
 It's not much bigger than a 12 foot,
 
 [00:27:48] Kevin:  
-and you use it's so much more useful.
+And you use it's so much more useful.
 
 [00:27:50] Will:  
 Well, you can measure a room with a 25 foot, right? You can't really with a 12 foot.
@@ -722,7 +722,7 @@ Oh
 boy! Right, right, right. So, so, so, so, so it is worth looking at some of the newest one of these, and actually, I have a favorite that actually shows the markings are show it on show the feet and the inches together for each marking. In other words, they don't just
 
 [00:28:37] Will:  
-oh, so it says six feet four inches
+Oh, so it says six feet four inches
 
 [00:28:40] Unknown:  
 Yeah, right, right.
@@ -758,22 +758,22 @@ I do have a cordless driver, yeah.
 And that’s probably these days the most essential tool there is, and you can use them for everything. You can make them go slow. You can make them go fast. You can drill. You can screw. But the thing these days that I'm noticing is is that when you buy this, you probably want to make some research about. Which brand you are going to commit to because everything else is going cordless. You're, you're,
 
 [00:30:05] Adam:  
-oh yeah,
+Oh yeah,
 
 [00:30:05] Kevin:  
-yeah.
+Yeah.
 
 [00:30:06] Adam:  
 You have to buy a system,
 
 [00:30:07] Kevin:  
-so you're buying a system. You're buying a system, and these, and eventually, very soon, the entire workshop tools are all going to be cordless, and because of the improvements in battery. And so, you want to kind of understand that you might as well decide, kind of you're going Nikon or Canon, kind of,
+So you're buying a system. You're buying a system, and these, and eventually, very soon, the entire workshop tools are all going to be cordless, and because of the improvements in battery. And so, you want to kind of understand that you might as well decide, kind of you're going Nikon or Canon, kind of,
 
 [00:30:26] Adam:  
-right? Yeah, yeah, yeah, because you're going to buy a bunch of, because
+Right? Yeah, yeah, yeah, because you're going to buy a bunch of, because
 
 [00:30:28] Kevin:  
-you're going to buy a bunch of them, you're going to have more than one battery, and it's a modular system. It'll fit into the saw, the sawzall. You know,
+You're going to buy a bunch of them, you're going to have more than one battery, and it's a modular system. It'll fit into the saw, the sawzall. You know,
 
 [00:30:35] Adam:  
 there are also companies with multiple battery types and multiple. Most companies have like a low end 12 volt, a high end 18 or 24, and then a lot of. I particularly like DeWalt because they go backwards compatible on their batteries, so you can buy a brand new lithium ion battery that will fit my old 18 volt.
@@ -809,13 +809,13 @@ yeah. I wanted to mention with it with the tape measure. Do you? I was just maki
 Oh,
 
 [00:31:34] Will:  
-like a tailor uses
+Like a tailor uses
 
 [00:31:36] Adam:  
-like a tailor's tape, and
+Like a tailor's tape, and
 
 [00:31:37] Kevin:  
-that's fantastic. I'll add that right now.
+That's fantastic. I'll add that right now.
 
 [00:31:39] Adam:  
 It is one of those things that you that no one acknowledges or realizes how useful it can be when you want to measure the circumference of something.
@@ -869,7 +869,7 @@ Don’t cheap out on those, and they're relatively. I mean, $80 will get you jus
 Yeah,
 
 [00:32:20] Will:  
-and it'll last forever or 10 years.
+And it'll last forever or 10 years.
 
 [00:32:22] Kevin:  
 Yeah,
@@ -884,10 +884,10 @@ Well, you can get new batteries, and then
 Oh yeah,
 
 [00:32:32] Will:  
-yeah,
+Yeah,
 
 [00:32:35] Kevin:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:32:36] Norm:  
 At least one charger.
@@ -1007,13 +1007,13 @@ Right?
 And just whenever you think about it, just dump, switch them over,
 
 [00:34:22] Kevin:  
-right, right, right. Yeah. So another one I would put into this box is a Stanley organizer tray. This is the cheap, the affordable version of the sorto the Sortimo
+Right, right, right. Yeah. So another one I would put into this box is a Stanley organizer tray. This is the cheap, the affordable version of the sorto the Sortimo
 
 [00:34:22] Norm:  
 Sortimo.
 
 [00:34:22] Kevin:  
-that that Adam is a big fan of. I have stacks and stacks of these, and the way that they're different from a normal well, it's a plastic organizing tray, but the way that they're different is that the interior divisions are themselves little trays that you can take out or move around, and they come in different sizes, and so you can kind of adapt or modify the layout of the compartments to what it is that you're storing, and then you can take them out to work on. Workshop, you can remove those, and they operate very similar to the sortimo, but they are like one tenth the cost.
+That that Adam is a big fan of. I have stacks and stacks of these, and the way that they're different from a normal well, it's a plastic organizing tray, but the way that they're different is that the interior divisions are themselves little trays that you can take out or move around, and they come in different sizes, and so you can kind of adapt or modify the layout of the compartments to what it is that you're storing, and then you can take them out to work on. Workshop, you can remove those, and they operate very similar to the sortimo, but they are like one tenth the cost.
 
 [00:35:18] Adam:  
 Yeah, well, and when you search for sortimo on Amazon, that's what comes up. They've bought that search term, I think.
@@ -1034,7 +1034,7 @@ It's a fascinating. It's a wonderful exercise. Yeah, just thinking different typ
 Yeah, exactly. So another couple, another something I would put on this indispensable crate would be silicone tape, and I don't. It comes in different names, but this is the tape that it's kind of stretchy. So when you're wrapping something, it's actually self gripping,
 
 [00:36:58] Will:  
-like compressing.
+Like compressing.
 
 [00:36:59] Kevin:  
 Yes, okay, and it grips upon itself too. So it's like if you're doing like a repair on a hose or something, you use this kind of tape, and it. It's not sticky on the. I mean, it's not adhesive. It's actually sticking to itself, and as you wind it up, it actually compresses. So it's very, very.
@@ -1106,7 +1106,7 @@ Ah, oh wow.
 Okay,
 
 [00:38:36] Kevin:  
-that's a quality. I mean, conceptually, that's just something that they should fix. I mean,
+That's a quality. I mean, conceptually, that's just something that they should fix. I mean,
 
 [00:38:40] Adam:  
 I agree. Yeah, yeah, yeah. Maybe I should just send this one to them. Oh, I think I threw it out.
@@ -1142,7 +1142,7 @@ It's also phenomenal for shattering car windows.
 Yes,
 
 [00:39:32] Norm:  
-oh, that's what we use. We shatter car windows with the exact same thing.
+Oh, that's what we use. We shatter car windows with the exact same thing.
 
 [00:39:36] Adam:  
 I would be, I would love a recommendation for a never fail brand of those because I've been using those for 20 years, but I find that the springs wear out and that occasionally you'll they just they stop working. Okay, and I you know I've had that happen with all of them that I've had over the years.
@@ -1163,7 +1163,7 @@ ah Unibits!
 unibits are stepped drill bits. So it's a drill bit that is more than one diameter. It's kind of like a little inverted pyramid where they're stacked up.
 
 [00:40:12] Will:  
-are these ones you usually cut acrylic.
+Are these ones you usually cut acrylic.
 
 [00:40:12] Kevin:  
 Yeah. Yes.
@@ -1184,7 +1184,7 @@ You can't go all the way through. It doesn't far. But for, it's just fantastic f
 So once. Well,
 
 [00:40:36] Adam:  
-that's the thing is there are drill bits specifically made for acrylic and for shattering plastics, and they usually have a very steep angled tip. And I have, in a pinch, actually, ground my own drills to become plexi bits. But those bits are expensive. Unibits will drill sixteenth inch acrylic without shattering it. They a normal drill bit as it's going through, it's got two cutting edges that are both moving material out of the cut, but they also will drag the drill into the cut. And in acrylic, when it does that, it just shatters. Yeah. And a normal drill bit in acrylic is a nightmare. Unibits, it's basically a scrape. And it doesn't have a long spiral, so it cuts through sheet material so beautifully. When I discovered the Unibits, it changed my life.
+That's the thing is there are drill bits specifically made for acrylic and for shattering plastics, and they usually have a very steep angled tip. And I have, in a pinch, actually, ground my own drills to become plexi bits. But those bits are expensive. Unibits will drill sixteenth inch acrylic without shattering it. They a normal drill bit as it's going through, it's got two cutting edges that are both moving material out of the cut, but they also will drag the drill into the cut. And in acrylic, when it does that, it just shatters. Yeah. And a normal drill bit in acrylic is a nightmare. Unibits, it's basically a scrape. And it doesn't have a long spiral, so it cuts through sheet material so beautifully. When I discovered the Unibits, it changed my life.
 
 [00:41:25] Will:  
 It's almost when you watch it, you almost make a curl of the acrylic off the side,
@@ -1232,40 +1232,40 @@ I actually almost never throw out Ziploc bags. I have a whole shelf just for Zip
 That’s what I'm saying. The big ones are. You can get
 
 [00:43:16] Adam:  
-oh yeah I had no idea
+Oh yeah I had no idea
 
 [00:43:17] Kevin:  
-you can get really huge
+You can get really huge
 
 [00:43:19] Will:  
-well they're big thick plastic too you can put whatever you put a body in there if you want.
+Well they're big thick plastic too you can put whatever you put a body in there if you want.
 
 [00:43:23] Kevin:  
-yes you're right right right yeah yeah
+Yes you're right right right yeah yeah
 
 [00:43:25] Will:  
-not that I'm suggesting that
+Not that I'm suggesting that
 
 [00:43:27] Kevin:  
-it's the first thing you thought of.
+It's the first thing you thought of.
 
 [00:43:28] Will:  
-yeah we call it the - Nothing’s gonna leak out of that.
+Yeah we call it the - Nothing’s gonna leak out of that.
 
 [00:43:31] Adam:  
 Gambino
 
 [00:43:33] Kevin:  
-so something else I would throw into this box is a magnetic stud finder so this is a little tiny thing which is basically a couple super magnets on in a handheld device and what you do is you're finding the nails in the stud which will allow you to tell you where the stud is so it's actually in my experience far more reliable than these I don't know the
+So something else I would throw into this box is a magnetic stud finder so this is a little tiny thing which is basically a couple super magnets on in a handheld device and what you do is you're finding the nails in the stud which will allow you to tell you where the stud is so it's actually in my experience far more reliable than these I don't know the
 
 [00:43:57] Will:  
 ultrasonic ones.
 
 [00:43:57] Adam:  
-well also if you have aluminum oh no they won't find the aluminum right right
+Well also if you have aluminum oh no they won't find the aluminum right right
 
 [00:44:02] Norm:  
-yeah we use it in our
+Yeah we use it in our
 
 [00:44:03] Will:  
 It’s much easier than this.
@@ -1277,13 +1277,13 @@ This does not work.
 I can do that
 
 [00:44:07] Norm:  
-no
+No
 
 [00:44:08] Adam:  
-it doesn't work for me. well and also it's the what the six holes in a row
+It doesn't work for me. well and also it's the what the six holes in a row
 
 [00:44:12] Kevin:  
-yeah
+Yeah
 
 [00:44:12] Norm:  
 yes yeah that works I'll
@@ -1304,7 +1304,7 @@ Yeah. No, this try the magnetic stud finder because it actually is pretty good. 
 Really?
 
 [00:44:45] Will:  
-do one of these numbers.
+Do one of these numbers.
 
 [00:44:47] Kevin:  
 So so so if if you you can get the screwdriver in if there's no clearance to get a one coming in.
@@ -1376,19 +1376,19 @@ I also bought. You can get concentrated hydrogen peroxide.
 Yes,
 
 [00:46:09] Kevin:  
-which is actually very useful if you liked to keep skulls, because what you with skulls and bones, you don't want to use bleach.
+Which is actually very useful if you liked to keep skulls, because what you with skulls and bones, you don't want to use bleach.
 
 [00:46:18] Will:  
 Okay,
 
 [00:46:19] Kevin:  
-to bleach them, you want to use concentrated hydrogen peroxide.
+To bleach them, you want to use concentrated hydrogen peroxide.
 
 [00:46:19] Will:  
 Okay,
 
 [00:46:19] Kevin:  
-because it doesn't the the chlorine and and bleach will actually start to soften the bone, but the hydrogen peroxide doesn’t.
+Because it doesn't the the chlorine and and bleach will actually start to soften the bone, but the hydrogen peroxide doesn’t.
 
 [00:46:19] Will:  
 Hmm.
@@ -1406,13 +1406,13 @@ Okay, 38% or something.
 The standard stuff you buy is like seven or eight.
 
 [00:46:41] Will:  
-one or two or something. Yeah.
+One or two or something. Yeah.
 
 [00:46:42] Kevin:  
 Yeah,
 
 [00:46:44] Will:  
-yeah. Okay.
+Yeah. Okay.
 
 [00:46:44] Kevin:  
 Yeah,
@@ -1445,13 +1445,13 @@ Yeah.
 They're like channel locks almost, but
 
 [00:47:29] Kevin:  
-no, no, they're like two plates.
+No, no, they're like two plates.
 
 [00:47:30] Will:  
 Okay,
 
 [00:47:31] Adam:  
-those are so amazing.
+Those are so amazing.
 
 [00:47:32] Kevin:  
 It's like having two plates and a vise grip, so you can actually lock this thing in. It becomes like a real vise at that point.
@@ -1466,7 +1466,7 @@ Okay, imagine two plates the size of I don't know a cracker that are attached to
 You just put a lot of friction on a surface and
 
 [00:47:51] Kevin:  
-exactly
+Exactly
 
 [00:47:51] Adam:  
 vise grips are amazing.
@@ -1502,10 +1502,10 @@ It's got a little cam lock.
 It has a little lock with a lever, so that once you get very close to The closing of the jaws it locks into at that position. So if you just you can adjust the tension on this vise grip so that when it does close onto whatever you're gripping it won't come off. And that's why it can be abused is because you can just strip something because or
 
 [00:49:36] Adam:  
-you can dent it or mar it.
+You can dent it or mar it.
 
 [00:49:37] Kevin:  
-you can dent it or mar it. So it can easily be abused, but it is a very handy thing. I mean, you can use it for other things other than tightening bolts. And that's the whole point is that you can grip a table, you can grip all kinds of things with one.
+You can dent it or mar it. So it can easily be abused, but it is a very handy thing. I mean, you can use it for other things other than tightening bolts. And that's the whole point is that you can grip a table, you can grip all kinds of things with one.
 
 [00:49:48] Adam:  
 There's there's another use that it has which I use all the time, which is if you're grinding something small and metal, it's going to get hot really quickly, and you're going to have to be cooling it down constantly. But you can clamp it to a vise grip and grind all day long. It's great for holding onto small parts while you're filing and shaping them.
@@ -1520,13 +1520,13 @@ And what are you using now?
 I have this Tim Jenison Tim's Vermeer. If you've seen that movie about the guy, yeah. This is a pocketable. It's in the change pocket. It's
 
 [00:50:28] Will:  
-that is much smaller than my. It's
+That is much smaller than my. It's
 
 [00:50:29] Kevin:  
 pretty bright. It's not a photon. Yeah, it's much brighter than. No,
 
 [00:50:34] Will:  
-does he use like a CR123 or something?
+Does he use like a CR123 or something?
 
 [00:50:34] Kevin:  
 Yeah.
@@ -1565,7 +1565,7 @@ And you use kind of like a camping style headlamp,
 Yes,
 
 [00:51:26] Kevin:  
-the Princeton types or.
+The Princeton types or.
 
 [00:51:31] Will:  
 So the one that I'm using right now is one that Wire Cutter recommended. That's the Black Diamond.
@@ -1637,7 +1637,7 @@ Yeah.
 At full power, this will only run for about 10 minutes.
 
 [00:53:06] Kevin:  
-even the LED is getting hot.
+Even the LED is getting hot.
 
 [00:53:08] Adam:  
 Even the LED is getting hot because it's so much.
@@ -1667,7 +1667,7 @@ Something else isn't that, but it's a really cool tool: is a green laser. And it
 Yeah,
 
 [00:53:35] Kevin:  
-because you can actually seemingly touch a particular star.
+Because you can actually seemingly touch a particular star.
 
 [00:53:38] Will:  
 It reflects enough of the dust and water vapor and stuff in the air that you can.
@@ -1709,7 +1709,7 @@ Well, and you can get those with a level built in too, which means that if you'r
 It's funny. I have a whole drawer full of rulers of about 18 inches or less and squares, and that speed square ends up becoming. I actually wish someone would design one a little more precise, a little tighter, because the speed squares made meant for building stairs.
 
 [00:54:56] Kevin:  
-yeah, right for kind of lumber
+Yeah, right for kind of lumber
 
 [00:54:58] Will:  
 contractor work,
@@ -1724,19 +1724,19 @@ So it's very very perfect for that application.
 But you would like to have a kind of a precise, precise, a precision version.
 
 [00:55:07] Adam:  
-just a little more precise, yeah, yeah. But again, it comes out of that drawer more than almost any other square.
+Just a little more precise, yeah, yeah. But again, it comes out of that drawer more than almost any other square.
 
 [00:55:11] Kevin:  
 Yeah, yeah. So there's lots of things we could add. One of the things I didn't add, which I, will you reminded me, which is, security bit set. So security means that a lot of your electronic devices these days have screws that have a head that are not your standard slot or Phillips
 
 [00:55:32] Will:  
-or Allen.
+Or Allen.
 
 [00:55:32] Kevin:  
 Or Allen. There's something else to actually prevent you from unscrewing it, and
 
 [00:55:39] Adam:  
-to prevent most people.
+To prevent most people.
 
 [00:55:40] Kevin:  
 from most people. So all you need is a different tip for your set. But some of those securities are are kind of standard, and so you can actually get a set that covers most of the kind of screws that you would encounter, like say opening up a a Mac or something like that.
@@ -1754,7 +1754,7 @@ Everything in there has opened everything.
 You know, when you're in an elevator and it's the two holes in the screw,
 
 [00:56:08] Will:  
-they have that.
+They have that.
 
 [00:56:08] Adam:  
 They have those.
@@ -1799,7 +1799,7 @@ Is that still? It's not the case now, right?
 No,
 
 [00:57:36] Kevin:  
-you can get those.
+You can get those.
 
 [00:57:36] Will:  
 Yeah, they're easy to get those now.
@@ -1814,7 +1814,7 @@ The iFixit guys had that when they started sealing the iPhone 4, 4S, or somethin
 Yeah,
 
 [00:57:51] Kevin:  
-but it is, but having even a quality set of small micro screwdrivers and bits is actually an essential part of this thing because anything,
+But it is, but having even a quality set of small micro screwdrivers and bits is actually an essential part of this thing because anything,
 
 [00:57:51] Adam:  
 Yeah, yeah,
@@ -1835,7 +1835,7 @@ Wihas, exactly.
 Wihas. They're black with a red back end, and the back end spins, which is actually really nice because you can keep pressure with one finger and turn with the other two or turn. It's just it's ideal. It's
 
 [00:58:25] Will:  
-great.
+Great.
 
 [00:58:25] Kevin:  
 Yeah, those are cool tools. So,
@@ -1892,19 +1892,19 @@ When we talked to you, when we talked the other day about you coming on, Kevin, 
 Yeah. So
 
 [00:59:51] Kevin:  
-because there's lots of stuff in there. I mean, one of the things is like I have this new rule about buying stuff called manual first. In the old days, when you bought a device or an appliance or anything or tool. It would come with the manual, and that would be the first time you could see the manual. And then you would often find out that, well, this doesn't actually do what I thought it would do, or it's the wrong dimension. But now with the internet and the web, most manuals are online, so I always go to the manual first to double check, confirm
+Because there's lots of stuff in there. I mean, one of the things is like I have this new rule about buying stuff called manual first. In the old days, when you bought a device or an appliance or anything or tool. It would come with the manual, and that would be the first time you could see the manual. And then you would often find out that, well, this doesn't actually do what I thought it would do, or it's the wrong dimension. But now with the internet and the web, most manuals are online, so I always go to the manual first to double check, confirm
 
 [00:59:51] Norm:  
 That’s great.
 
 [00:59:51] Kevin:  
-that this is the actual size, that this is the right voltage or whatever it is. You can actually look at everything.
+That this is the actual size, that this is the right voltage or whatever it is. You can actually look at everything.
 
 [01:00:31] Norm:  
 They have to. They have to list it,
 
 [01:00:32] Kevin:  
-and then you're not surprised. And so it's always I'll look at whatever I'm going to buy a camera, stereo, whatever. I'm going to get the manual first. Look at the manual first to double check to make sure that this is what I want.
+And then you're not surprised. And so it's always I'll look at whatever I'm going to buy a camera, stereo, whatever. I'm going to get the manual first. Look at the manual first to double check to make sure that this is what I want.
 
 [01:00:45] Norm:  
 God, AV equipment. It's essential.
@@ -1952,7 +1952,7 @@ Laptops, phones. I buy Apple Care because I drop
 Really?
 
 [01:01:44] Will:  
-and I don't buy cases, so I buy the Apple Care instead of a case. Yeah.
+And I don't buy cases, so I buy the Apple Care instead of a case. Yeah.
 
 [01:01:49] Kevin:  
 Well, there you go. Yeah. Anyway, so this is a book on Amazon. It's a great gift. It's particularly aimed for young people, people in college, trying to open up to them the idea that the hey, small set of tools you can do almost anything.
@@ -2003,10 +2003,10 @@ The website is I think is Cool Dash Tools.
 Okay,
 
 [01:02:55] Kevin:  
-but if you Google Cool Tools, you'll find it.
+But if you Google Cool Tools, you'll find it.
 
 [01:02:57] Will:  
-it'll pop right up. And we'll be back next week with another episode of Still Untitled. As always, thank you guys for watching, and we'll see you later.
+It'll pop right up. And we'll be back next week with another episode of Still Untitled. As always, thank you guys for watching, and we'll see you later.
 
 [01:02:57] Kevin:  
 Bye, guys. Bye.

@@ -17,7 +17,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:11] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:13] Adam:  
 There was nothing, no shenanigans during that intro.
@@ -65,7 +65,7 @@ All the way through.
 Everybody in it is hilarious
 
 [00:01:02] Will:  
-and consistently hilarious.
+And consistently hilarious.
 
 [00:01:03] Norm:  
 So sad.
@@ -80,7 +80,7 @@ Jon Lovitz was no, not an adequate substitute.
 Phil Hartman, Jon Lovitz had no hope coming into that. They should have just
 
 [00:01:15] Adam:  
-no, no, no. It was a Thankless job. Nobody, nobody, nobody could have done it.
+No, no, no. It was a Thankless job. Nobody, nobody, nobody could have done it.
 
 [00:01:17] Will:  
 He came in and took the bullet.
@@ -164,19 +164,19 @@ No, no, no. I think that is a fine plan. So, last time we talked about terrible 
 I mean, just to be clear,
 
 [00:03:32] Adam:  
-yeah,
+Yeah,
 
 [00:03:32] Will:  
-we can't the terrible jobs. Like, I had jobs that I didn't stay in because I didn't like the people, or didn't want to become that person,
+We can't the terrible jobs. Like, I had jobs that I didn't stay in because I didn't like the people, or didn't want to become that person,
 
 [00:03:32] Adam:  
-right?
+Right?
 
 [00:03:32] Will:  
 But I've never like I've never suffered in jobs. I've never had like jobs where you have to jam your arm into animals, or
 
 [00:03:32] Adam:  
-right, right,
+Right, right,
 
 [00:03:32] Will:  
 Like clean up vomit three. Well, okay, I did work in a bar for a while, but. Yeah, yeah, no.
@@ -185,10 +185,10 @@ Like clean up vomit three. Well, okay, I did work in a bar for a while, but. Yea
 I mean,
 
 [00:04:00] Norm:  
-there is a big difference between a laborious job and where the work is tough, and a job that sucks because of other circumstances,
+There is a big difference between a laborious job and where the work is tough, and a job that sucks because of other circumstances,
 
 [00:04:08] Adam:  
-absolutely
+Absolutely
 
 [00:04:08] Norm:  
 outside of the actual work.
@@ -224,10 +224,10 @@ I can't believe we went through. I know I was drifting off topic, and I can't be
 That Comcast call,
 
 [00:05:12] Will:  
-the Brian. and Brian.
+The Brian. and Brian.
 
 [00:05:13] Norm:  
-yeah, and the
+Yeah, and the
 
 [00:05:14] Will:  
 The retention specialist?
@@ -245,7 +245,7 @@ Well, this is we're six weeks in the past from that now. This is a distant futur
 But I was thinking about that. I was actually specifically thinking about that because I read that redditors, the former Comcast employee redditors' response to it, saying, " No, no, no. You know, this is an egregious example, but the culture, corporate culture of the retention specialist actually foments this kind of behavior because this guy is going to lose his job or lose money for his whole team by losing this customer, etc. But wait, yeah, you're right. We should have talked about that call. But I wanted to talk about
 
 [00:05:50] Will:  
-good jobs.
+Good jobs.
 
 [00:05:50] Adam:  
 Good jobs. So one of the things about bad jobs, how they define you, is in Is not only what they teach you about hard work and about dealing with people you don't like, which is all really valuable, but they also inform you in terms of how you respond to them. Your response shapes. So when you have a job in high school, boy, it's like I'm watching my kids. How you do that job shapes how you do all jobs after that because it's the first one and it's the one you'll refer back to. And so I wanted to call out a couple of amazing employers I had early on that showed me a different way of thinking about things. Now, my dad was a filmmaker in New York in the '60s and a commercial director, and he was big in advertising. He was a madman, and he was one of the creatives, like the big bearded Irish creative.
@@ -260,7 +260,7 @@ No, no, no, no, no. He had gotten out of any of the agency work long before I wa
 So he was in the creative side of the agency,
 
 [00:07:07] Adam:  
-absolutely.
+Absolutely.
 
 [00:07:08] Will:  
 Oh, yeah, not the like the ad executive side.
@@ -278,7 +278,7 @@ that was my dad.
 Okay,
 
 [00:07:15] Adam:  
-totally.  So he had a tremendous amount of contacts. When I was 18 and dropped out of 18 19, dropped out of college and wanted to get some work, he we opened up the real directory, and he was like, " Okay, that guy used to be my assistant. That guy's an old friend. That guy's and I just started calling them, and I called a bunch of different guys, and several of them gave me work. Like,
+Totally.  So he had a tremendous amount of contacts. When I was 18 and dropped out of 18 19, dropped out of college and wanted to get some work, he we opened up the real directory, and he was like, " Okay, that guy used to be my assistant. That guy's an old friend. That guy's and I just started calling them, and I called a bunch of different guys, and several of them gave me work. Like,
 
 [00:07:40] Will:  
 and this is when you were this is when you learned to be a graphic designer.
@@ -305,7 +305,7 @@ And the thing was, was that Blechman liked the studio to look. It was two floors
 Oh,
 
 [00:09:20] Adam:  
-he wanted
+He wanted
 
 [00:09:22] Norm:  
 timeless,
@@ -314,7 +314,7 @@ timeless,
 That's awesome.
 
 [00:09:23] Adam:  
-right? It was really cool.
+Right? It was really cool.
 
 [00:09:24] Will:  
 That's a that is a very designy thing to do.
@@ -350,7 +350,7 @@ His head is one color, his teeth are another, his shirt, etc.
 And then you can stay within the lines,
 
 [00:11:13] Adam:  
-right? You stay within the lines. Now, when there's another element like Wilma, she's not painted on the same cel.
+Right? You stay within the lines. Now, when there's another element like Wilma, she's not painted on the same cel.
 
 [00:11:19] Will:  
 She's on a different.
@@ -365,7 +365,7 @@ So you were filling you were color you were. This is very much like a chasing Am
 Oh yeah,
 
 [00:11:47] Will:  
-but brightening the colors as you go because and
+But brightening the colors as you go because and
 
 [00:11:49] Adam:  
 Well, I was—so those are two separate operations.
@@ -380,7 +380,7 @@ So you know a dog might run through frame. Behind Fred, well, that dog needs to 
 And That's the dog color for the fifth
 
 [00:12:09] Adam:  
-exactly for the sequence in which the dog runs past.
+Exactly for the sequence in which the dog runs past.
 
 [00:12:12] Will:  
 So the acetate is determined based on the composition of the shot.
@@ -407,7 +407,7 @@ Wow,
 Background.
 
 [00:12:30] Norm:  
-can you watch old cartoons and see any mistakes where like the layering is wrong? And so like Fred is brighter and
+Can you watch old cartoons and see any mistakes where like the layering is wrong? And so like Fred is brighter and
 
 [00:12:36] Adam:  
 No, that would usually end up being reshot or cut in.
@@ -419,7 +419,7 @@ Because once you've done the paintings, the reshooting is not. I mean, it's time
 The thing that I notice is if Fred Flintstone walks into a room and part of the action is going to be that he's going to open a drawer, you can tell that drawer is going to be open because it's sort of like floating. Right,
 
 [00:12:56] Will:  
-it's like an adventure game.
+It's like an adventure game.
 
 [00:12:57] Adam:  
 Yeah, exactly.
@@ -449,7 +449,7 @@ Right. Right. Right.
 And in fact,
 
 [00:13:33] Will:  
-the Robert Smigel stuff.
+The Robert Smigel stuff.
 
 [00:13:34] Adam:  
 Yeah.
@@ -464,7 +464,7 @@ And in fact, my friend Dean Leonard, old one of my old old friends from New York
 Wow.
 
 [00:14:14] Adam:  
-and I never went.
+And I never went.
 
 [00:14:15] Will:  
 Wow. Tuesday night was quarter tacos.
@@ -506,7 +506,7 @@ I didn't realize both how much more complex I thought everything was than I actu
 Yeah,
 
 [00:15:38] Will:  
-and he ended up somehow in charge of facilities for the Department of Biology, which meant like building cabinets for labs.
+And he ended up somehow in charge of facilities for the Department of Biology, which meant like building cabinets for labs.
 
 [00:15:46] Adam:  
 Oh, so you did some of that.
@@ -521,7 +521,7 @@ Being a lab maintenance guy is one of my secret favorite jobs.
 So I didn't get to do the carpentry stuff. Yeah, we just had one guy who right all year round. Making cabinets. It was and
 
 [00:16:05] Adam:  
-can I say that sometimes that sounds blissful to me.
+Can I say that sometimes that sounds blissful to me.
 
 [00:16:08] Will:  
 He was the most serene dude you ever saw.
@@ -533,7 +533,7 @@ Can you imagine?
 He had 10 fingers,
 
 [00:16:14] Adam:  
-right?
+Right?
 
 [00:16:14] Will:  
 Right. He had a really nice shop.
@@ -560,7 +560,7 @@ Oh, you break my heart.
 And then the mechanical guys, electronic shop guys, and then I worked in the IT side. But Rod basically was like, " Look, here's the list of stuff that you have to get done every day. We had IT calls, we had maintenance stuff, and then we had like helping just random walk-ins. And once you did all that stuff, if you wanted to go noodle around and learn something new, it was totally fair game,
 
 [00:16:57] Adam:  
-right?
+Right?
 
 [00:16:57] Will:  
 So you know, when I wanted to learn how you know the first kind of computer microscopes worked, he was totally into that, and he sat down, we walked through it, and gave me a lot of opportunity for growth on stuff that I never use, but is endlessly fascinating.
@@ -581,7 +581,7 @@ This is pre MythBusters.
 Pre MythBusters, 2003. Jamie hires me out of the theater industry to work in commercial special effects, and he had just been hearing about me and said, " Hey, I heard about you. Can you come in?" And I actually was working for Berkeley Repertory Theater for Woman Warrior. Maxine Hong Kingston
 
 [00:18:32] Will:  
-doing stage design.
+Doing stage design.
 
 [00:18:34] Adam:  
 Well, in Woman Warrior, all these ghosts appear all over the place, and they appear and manifest by things moving. So I made like a laundry pressing machine that was sentient, and I made a lazy boy chair and an ottoman that could drive themselves around the stage.
@@ -605,7 +605,7 @@ And hold on, is this the animated one? The
 No, this was just all condition gear. You just see water on a in a stream and stuff like that. But and eventually, I left after five years. I couldn't stand Jamie and his partners as bosses. I didn't. I remained professionally cordial. I just didn't like working for them,
 
 [00:19:26] Will:  
-which is a thing that it happens and is fine.
+Which is a thing that it happens and is fine.
 
 [00:19:28] Adam:  
 Absolutely. But in the early days, I just kept on looking around Jamie's shop and being like, " I want to learn that," and he'd be like, " All right, go ahead and make this." And eventually, he found out that it was usually cheaper to let me learn a machine than to go through the rigmarole of calling someone who knew how to use it and bring them in to do the thing. So that was like going to college for me.
@@ -629,22 +629,22 @@ Is there a difference because when you work for Jamie and You know the mindset y
 Oh yeah,
 
 [00:20:06] Norm:  
-you feel like there's a culture change now where people, not just employees, but employees, don't stay that long. They don't invest themselves in the job, and so like people get in the jobs and leave after a year.
+You feel like there's a culture change now where people, not just employees, but employees, don't stay that long. They don't invest themselves in the job, and so like people get in the jobs and leave after a year.
 
 [00:20:27] Adam:  
 I don't know,
 
 [00:20:28] Norm:  
-and so it's not worth the investment because
+And so it's not worth the investment because
 
 [00:20:30] Will:  
-it's both.
+It's both.
 
 [00:20:31] Adam:  
 It's both sides, man. I think that I don't know if I can possibly generalize. I will say that the that a bunch of my crew on MythBusters stays late. They work on their own stuff. They learn. They absorb. And we've got people on our crew everywhere from 22 all the way up to you know Jamie was like 90.
 
 [00:20:51] Norm:  
-and they stay there for a while.
+And they stay there for a while.
 
 [00:20:53] Adam:  
 Yeah yeah we have very low turnover. Yeah okay. Very very low. I so I couldn't possibly generalize on that front. I would say that you know when kids ask me, do you have advice about going to work? I mean one of my pieces of advice is point and ask and tell everyone. So one is look around. At the thing you're doing, if there's something that interests you should just tell your boss, " I'm interested in doing that."
@@ -659,13 +659,13 @@ as an employer. Yeah, as an employer, when I have an employee who's interested, 
 But the other benefit of talking about stuff with people, especially when you're in a great work environment,
 
 [00:21:55] Adam:  
-yeah,
+Yeah,
 
 [00:21:55] Will:  
-is that you level up. Like getting other people's feedback on the stuff that you're doing,
+Is that you level up. Like getting other people's feedback on the stuff that you're doing,
 
 [00:22:00] Adam:  
-yeah,
+Yeah,
 
 [00:22:01] Will:  
 almost always is a positive. Even if you'd end up not agreeing with them, it means you think about it more and think about it in a different way. So that communication is at least for me. Unbelievably valuable.
@@ -707,13 +707,13 @@ This is in pre this is pre children, right? So I was up until like three in the 
 So you were building reputation though,
 
 [00:24:03] Adam:  
-absolutely, totally.
+Absolutely, totally.
 
 [00:24:04] Will:  
 And that meant that when Jamie called, he knew you. Well, I mean, this was after that, but yeah, yeah, people knew you
 
 [00:24:09] Adam:  
-absolutely, and that was invaluable.
+Absolutely, and that was invaluable.
 
 [00:24:11] Will:  
 What the other thing I would say is that when you're in your 20s, the mistake I made was that I didn't take enough risks in my 20s. You did, I think. But you when you before you have kids before you have a family.
@@ -779,16 +779,16 @@ Oh Jesus!
 You got to tell the you
 
 [00:25:27] Norm:  
-you. No, I don't know. I work for myself a lot. I started little things with friends in school, in college, and I sold t-shirts in college
+You. No, I don't know. I work for myself a lot. I started little things with friends in school, in college, and I sold t-shirts in college
 
 [00:25:39] Adam:  
-that you designed.
+That you designed.
 
 [00:25:40] Norm:  
 Uh, Yes, and
 
 [00:25:42] Will:  
-which t-shirts were they, Norm?
+Which t-shirts were they, Norm?
 
 [00:25:43] Norm:  
 They were the t-shirts of a failed American Idol contestant, and we sold like 20,000 of them.
@@ -800,7 +800,7 @@ Whoa!
 Out of my apartment,
 
 [00:25:43] Adam:  
-no way.
+No way.
 
 [00:25:43] Norm:  
 In college, and that's why I got really bad grades. So,
@@ -812,7 +812,7 @@ But you had a good bank account.
 but it was a great great learning experience. But yeah,
 
 [00:26:00] Will:  
-but you all, and then your first 20,000.
+But you all, and then your first 20,000.
 
 [00:26:04] Norm:  
 Yep, and it was yeah, yeah, a tower of UPS boxes. We can get free boxes and packages from USPS. Oh yeah!
@@ -836,25 +836,25 @@ Yeah,
 And it was just it
 
 [00:26:32] Will:  
-like did you just show up at the office?
+Like did you just show up at the office?
 
 [00:26:33] Norm:  
 Yeah, no, just call people and mail letters and back then people answered actual letters, written letters.
 
 [00:26:33] Will:  
-wow
+Wow
 
 [00:26:33] Norm:  
-um
+Um
 
 [00:26:39] Will:  
-did they know you were 15 when they brought you in for an interview okay
+Did they know you were 15 when they brought you in for an interview okay
 
 [00:26:42] Norm:  
-yeah
+Yeah
 
 [00:26:43] Adam:  
-he was like this tall
+He was like this tall
 
 [00:26:44] Norm:  
 I couldn't drive
@@ -866,10 +866,10 @@ yeah had to get a ride from his mom to work
 that was like three years ago cute but you every job teaches you something different
 
 [00:26:47] Will:  
-absolutely
+Absolutely
 
 [00:26:47] Norm:  
-you take away because no no managers are the same
+You take away because no no managers are the same
 
 [00:26:59] Adam:  
 no managers are the same and everyone has their weaknesses but yeah it's your response to that stuff that really is is important and that's actually something that I try and let my kids know that how you do this now. Is shaping how you'll do it later. So let me tell you from my experience: if you start out making lists with little boxes you can check, boy, you'll be ahead of the game later on.
@@ -881,7 +881,7 @@ This is the best thing ever. Working multiple jobs.
 Yeah.
 
 [00:27:24] Norm:  
-because it's very tough to start off with a full time. It's great starting off with a lot of jobs in college, having four jobs and in different places in the hierarchy, and each that is tremendous.
+Because it's very tough to start off with a full time. It's great starting off with a lot of jobs in college, having four jobs and in different places in the hierarchy, and each that is tremendous.
 
 [00:27:38] Will:  
 You mean CEO of T-shirt and T-shirt magazine.
@@ -890,7 +890,7 @@ You mean CEO of T-shirt and T-shirt magazine.
 running your own t shirt small t shirt company, being an intern somewhere being an assistant somewhere else, and then being a manager in a school thing, right? Things that you learn about managing skills in one job,
 
 [00:27:40] Adam:  
-yeah,
+Yeah,
 
 [00:27:40] Norm:  
 applied to other jobs, and they all feed each other.
@@ -905,7 +905,7 @@ Had such a big anniversary?
 Yeah,
 
 [00:28:17] Adam:  
-yeah, and it's a frenetic show with tons of like drag and comedy and performance, and each position backstage has 200 plus cues in an 80-minute show.
+Yeah, and it's a frenetic show with tons of like drag and comedy and performance, and each position backstage has 200 plus cues in an 80-minute show.
 
 [00:28:31] Will:  
 Good God!
@@ -917,7 +917,7 @@ Yeah. So and you have to memorize them all. It takes three months to train for t
 Ooh,
 
 [00:29:10] Adam:  
-yeah.
+Yeah.
 
 [00:29:10] Will:  
 Pager was the late '90s sign of a serious job,
@@ -932,7 +932,7 @@ yeah, or drug dealer.
 Alternately,
 
 [00:29:19] Norm:  
-yes.
+Yes.
 
 [00:29:19] Will:  
 Did you have health insurance during that stuff?
@@ -989,7 +989,7 @@ But one of the particular things I like is crazy bosses who you realize later we
 Oh, that's all. That's a good. That's a. It sounds like a TV cliche, but it's actually a good thing.
 
 [00:31:19] Adam:  
-it's really true. You work. You'll work for some absolute nut jobs, but later on, you'll be like, " Wow, that was great."
+It's really true. You work. You'll work for some absolute nut jobs, but later on, you'll be like, " Wow, that was great."
 
 [00:31:26] Will:  
 Yeah, good
@@ -1019,7 +1019,7 @@ Oh my god!
 During a performance,
 
 [00:32:36] Will:  
-that's amazing.
+That's amazing.
 
 [00:32:40] Adam:  
 It was insane. Anyway, stories like that - that's what we're looking for in the comments section.

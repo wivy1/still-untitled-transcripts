@@ -146,7 +146,7 @@ And for context, I've never been there, but you've always recommended going ther
 So, like it's a tough. I have to imagine. Like I'm sure the conservators can talk about this at length, but like the challenge of what you put at the flagship on the mall, which is a relatively, it's a huge museum,
 
 [00:03:27] Adam:  
-right?
+Right?
 
 [00:03:27] Will:  
 But it's small for the stuff that they're showing. Like they have the Spirit of St. Louis and the Bell X1 and the Voyager. The
@@ -182,7 +182,7 @@ They have one of three surviving bicycles by them, and I want to tell you if you
 Well, it's like Douglas Adams' description of the people that were stuck in the cloud and figured out space flight, but they didn't really like all of that stuff. Seems like we clearly did it,
 
 [00:04:28] Adam:  
-right?
+Right?
 
 [00:04:28] Will:  
 But it's incredible that they did it with wood struts and cloth.
@@ -206,7 +206,7 @@ we got a little bit of a night tour of the Museum of Natural History.
 Oh wow,
 
 [00:05:46] Adam:  
-yeah, which is Okay. Okay. So. You know the Steinhart Aquarium has an incredible collection of specimens, over I think 1.5 million specimens going back to 1850.
+Yeah, which is Okay. Okay. So. You know the Steinhart Aquarium has an incredible collection of specimens, over I think 1.5 million specimens going back to 1850.
 
 [00:06:01] Norm:  
 That’s at The California Academy of Sciences in San Francisco.
@@ -302,13 +302,13 @@ Yeah, it's two thirds the size of the memorial.
 Memorial’s like 551 or something like that.
 
 [00:11:00] Adam:  
-you, it's two thirds the size, but then you add 43 feet for the walker for the traveler,
+You, it's two thirds the size, but then you add 43 feet for the walker for the traveler,
 
 [00:11:06] Norm:  
-right? And so I didn't know if it was going to go take off and then you'd not see it, but they, it's like as if a camera was on it and tracking it, and you would see it slowly, go up.
+Right? And so I didn't know if it was going to go take off and then you'd not see it, but they, it's like as if a camera was on it and tracking it, and you would see it slowly, go up.
 
 [00:11:15] Will:  
-yeah,
+Yeah,
 
 [00:11:15] Will:  
 You saw it Tilt over. You saw the cone of flame. It seemed amazing. I'm so sad I didn't get to see it.
@@ -332,7 +332,7 @@ Vertical video, folks.
 So they
 
 [00:11:37] Norm:  
-no,
+No,
 
 [00:11:38] Adam:  
 they did a tremendous job at building a really exciting narrative about the whole history of the Apollo space program using countdown clocks and archival footage and all the supporting material on side projections that were on, plus an incredible sound system. So at the end of the gala on Friday night, there were performances at 9:30, 10:30, 11:30. And I think 12:30. Yes, as well. So we saw the 10:30, 11:30, 12:30. So I had to leave the gala in my full tux, meet up with the tested crew, who had my spacesuit, and I didn't have anything interim. All I had was the tux or the A seven L. And I'm all so I'm sitting in the bleachers, watching the performance in my tux, and everyone's like, and sometimes if you don't move too, if you don't start sweating, yeah, you can kind of maintain, yeah. So I'm in the tux. I'm moving sort of slowly, and after about half an hour, I saw Michael Giacchino, and he was like, " Aren't you sweating balls in that thing?" And I'm like, " Actually, no." And I'm kind of like getting off on looking this good in this heat, just wearing the full tux. One of the Nick, one of the organizers of this entire event went and found me a Apollo 50th t shirt, so I was able to wear that under the spacesuit, and we got some pictures of me. Right up next to the rocket, down there on the mall. That was just - I mean, we were up until like 1:30 in the morning, two in the morning.
@@ -395,7 +395,7 @@ and then so Buzz was giving this wonderful description of exactly why they lande
 because the windows face up. Yeah,
 
 [00:15:48] Norm:  
-yeah.
+Yeah.
 
 [00:15:49] Adam:  
 So that one's not great, especially when you don't have a lot of fuel. The other one is you could go to the side and land to the side of the crater, but that has the same exact problem of you lose your." Your bearings. So the third one, which uses the most fuel, but is the one that has the most positive feedback, is just go all the way across. And you know, the the the this this it's just you realize what engine I don't know. I mean, I know that Buzz and Mike have answered these questions every day for 50 years, and yet their ability to continue to make the story thrilling is remarkable. It's a real gift to be able to do that and keep it fresh and really like believe in that mission of transmitting what a remarkable thing that it was.
@@ -410,10 +410,10 @@ They were told it was going to sink four feet in,
 yeah,
 
 [00:16:55] Adam:  
-right,
+Right,
 
 [00:16:55] Will:  
-yeah.
+Yeah.
 
 [00:16:55] Adam:  
 Somebody warned them.
@@ -422,7 +422,7 @@ Somebody warned them.
 It's incredible,
 
 [00:17:00] Adam:  
-yeah. That was awesome.
+Yeah. That was awesome.
 
 [00:17:01] Will:  
 You were busy on Friday. I got to watch a little bit of the live stream. Was it Friday?
@@ -458,7 +458,7 @@ Here's the other thing about that construction, and I had some experience doing 
 Open these boxes faster,
 
 [00:19:23] Adam:  
-right? Yeah. And there was a moment at which I turned to Jen quietly, and I was like, " We're in the home stretch." She's like, " Really?" I was like, " Yeah, yeah." Once that thing went, everything else is going to be easy. Just to kind of like give her a little bit of succor from all the stress, because Jen Schachter has really been holding all of this project in her head.
+Right? Yeah. And there was a moment at which I turned to Jen quietly, and I was like, " We're in the home stretch." She's like, " Really?" I was like, " Yeah, yeah." Once that thing went, everything else is going to be easy. Just to kind of like give her a little bit of succor from all the stress, because Jen Schachter has really been holding all of this project in her head.
 
 [00:19:42] Will:  
 You had six hours to do it, seven hours,
@@ -470,7 +470,7 @@ seven hours, seven and a half. Ultimately, by the end of the day,
 it was intense. Like there was a lot of tension there. It was fun. It was fun watching people watch Joey do his thing,
 
 [00:19:56] Adam:  
-right?
+Right?
 
 [00:19:56] Will:  
 Yeah, because like well, and you and Joey working together too. At this point, is really fascinating because like you know when you should do an aside to the camera and show something, so Joey's going to have the bit to connect the thing, and Joey knows. He needs the bit and what pieces to get to make that work.
@@ -509,7 +509,7 @@ but having them think about how the edit's going to go together as they're shoot
 Yes.
 
 [00:21:29] Will:  
-is all that. Anyway, we're talking about video in space.
+Is all that. Anyway, we're talking about video in space.
 
 [00:21:32] Adam:  
 So the one-day build on the floor couldn't have gone better. Microsoft Prototype Design Group provided the base, which was just so beautifully built and so simple, and the main core of the door, which was gorgeous. Although I split it on a couple of seams, hammering the outside of the window into it.
@@ -611,7 +611,7 @@ this whole project exists because I wanted my own hatch.
 As many of these projects,
 
 [00:24:17] Adam:  
-right? It's all based on desire.
+Right? It's all based on desire.
 
 [00:24:19] Will:  
 So I mean, the tested stage show this fall, October, you can do it on the Castro Theatre.
@@ -641,13 +641,13 @@ In our timing,
 Theater of lies.
 
 [00:24:48] Adam:  
-that at the moment, Michael Giacchino played the second of the two fanfares he'd written for NASA. The new one is called Advent, and it's so beautiful that at the moment in the video that supports it, Neil steps on the moon is 50 years to the minute from the moment he stepped on the moon, and it was. It was such a thrilling performance to be a part of Herbie Hancock, Pharrell, Natasha Bedingfield, Meredith Vieira.
+That at the moment, Michael Giacchino played the second of the two fanfares he'd written for NASA. The new one is called Advent, and it's so beautiful that at the moment in the video that supports it, Neil steps on the moon is 50 years to the minute from the moment he stepped on the moon, and it was. It was such a thrilling performance to be a part of Herbie Hancock, Pharrell, Natasha Bedingfield, Meredith Vieira.
 
 [00:25:13] Norm:  
 LeVar Burton,
 
 [00:25:13] Adam:  
-LeVar Burton, LeVar is such a being of pure light. That guy, he and I, it's like it's hard for us to get stuff done. when we’re together because we're just like.
+LeVar Burton, LeVar is such a being of pure light. That guy, he and I, it's like it's hard for us to get stuff done when we’re together because we're just like.
 
 [00:25:24] Will:  
 Oh, that's so good!
@@ -797,7 +797,7 @@ Well, fewer than expected. He brought. He had the suitcase full of them, but the
 Oh, Kyle,
 
 [00:30:40] Norm:  
-yeah, and then hang out with Tom Spina,
+Yeah, and then hang out with Tom Spina,
 
 [00:30:40] Adam:  
 yep,
@@ -821,7 +821,7 @@ Okay.
 There's a YouTube channel called Lock Picking Lawyer. You never see his face. He has the same cadence in every video, of which there's like. Hundreds and hundreds,
 
 [00:31:07] Norm:  
-wow!
+Wow!
 
 [00:31:07] Adam:  
 And each video is him looking at a lock and ascertaining how easy or hard it is to break into. And the spoiler: they're almost all super easy. There are weaknesses to everything, but he is very robust about talking about why certain weaknesses are not as important as other weaknesses, et cetera. And it's a delightful like. There's hundreds of videos. They're all very self similar, and they're very comforting to me. I watch them a lot, and we've been going back and forth on Twitter. He DMing on Twitter. He's coming to town soon. I'm hoping to have him over here on Tested, maybe to teach me a thing or two to fill out my lock picking skills, which are limited.
@@ -860,10 +860,10 @@ Oh, yes, and that's I have that set too.
 Extra O's,
 
 [00:32:32] Adam:  
-yeah,
+Yeah,
 
 [00:32:33] Norm:  
-yeah. Well, now that you are back for a couple weeks without a ton of travel, I highly recommend go watching some movies. We can talk about some of these movies.
+Yeah. Well, now that you are back for a couple weeks without a ton of travel, I highly recommend go watching some movies. We can talk about some of these movies.
 
 [00:32:33] Adam:  
 Yes,
@@ -911,7 +911,7 @@ I finally saw Spider Man last week.
 I have not yet seen it.
 
 [00:33:33] Will:  
-that movie's. I thoroughly enjoyed it.
+That movie's. I thoroughly enjoyed it.
 
 [00:33:36] Adam:  
 Awesome! I cannot wait. I cannot wait. Oh, also, four of my spacesuits for the San Francisco listeners. Four of my spacesuits are on display at the San Francisco Museum of Modern Art as part of Joseph Becker's, the curator there, a wonderful art installation called Far Out about space habitats and the future thinking, the ways in which we posited how to live in space. It's a beautiful exhibit, and they custom dressed my brand new EVA, which we haven't even done a tested video on my 2001 my Mercury and. Which the fourth one?
@@ -932,7 +932,7 @@ Oh, his display is beautiful because it's four sided. So he's got the suit, but 
 Other sides,
 
 [00:34:27] Adam:  
-yeah.
+Yeah.
 
 [00:34:27] Norm:  
 Oh, that's and one of my favorite parts. I mean, the suits are great. There's also, I think we mentioned last time, Steve Neill, the model maker. He made a 2001 the space station.

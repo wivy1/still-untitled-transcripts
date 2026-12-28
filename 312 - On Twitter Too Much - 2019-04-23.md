@@ -35,7 +35,7 @@ Going to parties becomes part of your job, and you know we all have to like put 
 It's because and specifically, it's about the red carpet.  Yeah, so that you were there with American Gods.
 
 [00:00:49] Michael Green:  
-you have to get photographed, and I was there with American Gods, and normally it is my wont to avoid all photographic representations of myself.
+You have to get photographed, and I was there with American Gods, and normally it is my wont to avoid all photographic representations of myself.
 
 [00:00:58] Adam:  
 Sorry,
@@ -104,7 +104,7 @@ In a car accident, they often refer to the impacts as multiple. There's the car 
 Cascading effect. Yeah,
 
 [00:02:43] Adam:  
-exactly.
+Exactly.
 
 [00:02:43] Michael Green:  
 So my head would be just like right against there, and you'd be you'd want that.
@@ -128,7 +128,7 @@ That look on your face. Oh my god! So to keep your feet in, because I've said of
 actually, but if you want to live through it, still the brace position is provably the best way to survive an airplane crash. I used to think it was BS, but then on MythBusters,
 
 [00:03:32] Michael Green:  
-yeah, I remember you kept dropping the the frame and and everyone banged the crap out of their shins.
+Yeah, I remember you kept dropping the the frame and and everyone banged the crap out of their shins.
 
 [00:03:37] Norm:  
 Is there high speed footage of from the perspective of being in an ejector seat being ejected?
@@ -236,7 +236,7 @@ Okay,
 [unclear: let’s just a little younger than me. Fine / Let’s just, I’m, it’s fine],
 
 [00:06:14] Adam:  
-yeah. But of an age where. It must have been crazy to get the call to write Blade Runner 2049.
+Yeah. But of an age where. It must have been crazy to get the call to write Blade Runner 2049.
 
 [00:06:22] Michael Green:  
 Oh yeah, we're jumping into that.
@@ -257,7 +257,7 @@ This is the elephant in the room that I wanted to talk about.
 It's fine. No, no, it's okay. There are certain places I go, and it's like we're going to be talking Marvel, and then there are others. I'm going to Adam Savage's cave. We're going to be talking about Blade Runner. Yes, I remember it very distinctly because I had met Ridley prior. We had discussed another project that the timing wasn't right, and then a few weeks later, it was. I mean, the word I don't remember the wording. I remember short email from my film agent and Jason Spitz, who'll be pleased that I mentioned him, and just the words Blade Runner there, and like you know, it was blurry. I'm like, what are they going to do an anime version, and they want me to like translate it, or and would you want to talk about that? And my thoughts were, well, that's playing with fire, and then my second thought was, well, that's playing with fire,
 
 [00:07:12] Adam:  
-right?
+Right?
 
 [00:07:12] Michael Green:  
 And yeah, so I couldn't say yes quickly enough and got to go and you know just have a discussion and. They'd been talking about an idea for a while with the original writer Hampton Fancher, who I only got to know much later in the process when the movie was done. Now we're now -
@@ -272,22 +272,22 @@ Yeah, no, you want a fascinating conversation. Next time you are in New York, yo
 He comes across that in all the documentaries I've ever seen. He
 
 [00:07:50] Michael Green:  
-yeah, there's a documentary about him, and he deserves a documentary. He's just unlikely, and his life is bonkers, and you know he's elliptical, but it's lovely, and like you know everyone everyone says the same thing when they go and meet him in his place is like oh the sarong, it's like that's right you go there and he's wearing a sarong and like
+Yeah, there's a documentary about him, and he deserves a documentary. He's just unlikely, and his life is bonkers, and you know he's elliptical, but it's lovely, and like you know everyone everyone says the same thing when they go and meet him in his place is like oh the sarong, it's like that's right you go there and he's wearing a sarong and like
 
 [00:08:08] Adam:  
 A little like Rick Rubin.
 
 [00:08:08] Michael Green:  
-yeah and like a and a Hawaiian shirt that's like got a binder clip holding it together, and all around is all this wonderful art and like you know and he's lovely love that guy anyway so he had spent some time with Ridley, kind of daydreaming about what something could be, and he wrote up a treatment that. Had some, I'll use Hampton's words. He said we were looking in the dirt for seeds, and he thinks and he'd say he and I would say he found some very very fertile seeds and, but they needed someone to, you know, to find to water and grow and you know turn into the into a screenplay and find the story in the through line and enrich it all out and um, yeah I I they'd spoken to a couple of people but just it's weird to say the reason I'm kind of like it's I have trouble sticking the landing on this part of the conversation because it comes down to and Ridley liked what I had to say and it's you know it's a strange thing because at some point you know you meet you're talking to the man and I get asked that question a lot like so what's it like working with a gentleman like that and you know what it comes down to is at some point you have to forget that his name is Ridley Scott and talk to him like he's a person like I have to you know talk to you like you're just Adam not Adam Savage who I watched thousands of hours of television. And get in there because what they you know he needed someone to talk with about it.
+Yeah and like a and a Hawaiian shirt that's like got a binder clip holding it together, and all around is all this wonderful art and like you know and he's lovely love that guy anyway so he had spent some time with Ridley, kind of daydreaming about what something could be, and he wrote up a treatment that. Had some, I'll use Hampton's words. He said we were looking in the dirt for seeds, and he thinks and he'd say he and I would say he found some very very fertile seeds and, but they needed someone to, you know, to find to water and grow and you know turn into the into a screenplay and find the story in the through line and enrich it all out and um, yeah I I they'd spoken to a couple of people but just it's weird to say the reason I'm kind of like it's I have trouble sticking the landing on this part of the conversation because it comes down to and Ridley liked what I had to say and it's you know it's a strange thing because at some point you know you meet you're talking to the man and I get asked that question a lot like so what's it like working with a gentleman like that and you know what it comes down to is at some point you have to forget that his name is Ridley Scott and talk to him like he's a person like I have to you know talk to you like you're just Adam not Adam Savage who I watched thousands of hours of television. And get in there because what they you know he needed someone to talk with about it.
 
 [00:09:29] Adam:  
-And I heard almost the identical thing. Damon Lindelof is a friend, and Damon said the same thing about working with him. It was like he got all the he said he got the fanboy stuff out of the way. in about two minutes.
+And I heard almost the identical thing. Damon Lindelof is a friend, and Damon said the same thing about working with him. It was like he got all the he said he got the fanboy stuff out of the way in about two minutes.
 
 [00:09:40] Michael Green:  
 Get it out of the way. Because he has
 
 [00:09:42] Adam:  
-no interest in it.
+No interest in it.
 
 [00:09:43] Michael Green:  
 I'll even say one of the many lovely things about Ridley is like when you sit and you meet with him in his beautiful offices and the coffee comes, he'll pour you a cup of coffee. He's like, I want a cup. He will pour it for you. And I think it's nothing he does on purpose, but the effect of it is like I am going to now. Can we be done? Like get it over with. It's like we're now going to have a conversation where I need someone to write for me. Are you someone who who I can talk with? And hey, we got on very well and hashed out a story for Blade Runner.
@@ -299,19 +299,19 @@ I have a question. I'm curious if in the process of working with Ridley on the s
 Illuminated ruined all those things. Well, one thing you get to ask a lot about a process, and obviously, I'm hearing his version of things. Now it's a legendary movie for a lot of reasons, and I think we all love it for many of those reasons. But you're hearing one indelible opinion,
 
 [00:10:40] Adam:  
-sure.
+Sure.
 
 [00:10:40] Michael Green:  
 So because I'm one of the people in very strange position where I've heard the same story from Harrison Ford's perspective too, and they don't line up. But I it's just one of those truth is subjectivity. Like they're all true. Every every story is true from one angle or another. But yeah, what you realize, like you really start getting back to that sophomore seminar stuff about authorial intent and doesn't mean anything because there are things he Ridley believes about that movie to be true or not true that you cannot convince him otherwise, but you can't say for certain,
 
 [00:11:13] Adam:  
-right?
+Right?
 
 [00:11:13] Michael Green:  
 But I did know that I now had to own those things too, which is interesting.
 
 [00:11:18] Adam:  
-So oh, you had to take them on. of course.
+So oh, you had to take them on, of course.
 
 [00:11:19] Michael Green:  
 I have to take those things on, and well. You know, my joke about Blade Runner is you know Rick Deckard he's Schrodinger's cop, like he has to be both replicant and human in every moment because you can't just it's not one shouldn't decide.
@@ -320,7 +320,7 @@ I have to take those things on, and well. You know, my joke about Blade Runner i
 Well, so this actually brings up an interesting point because I remember the first time I saw 2049, I was lucky enough because I had visited the set that I got to see it in a very small Dolby small theater down there in L A. And I remember thinking,
 
 [00:11:52] Michael Green:  
-oh yeah, that's where I saw it for the first time all the way through too.
+Oh yeah, that's where I saw it for the first time all the way through too.
 
 [00:11:54] Adam:  
 That sound - That's still the best sound I've yet had watching -
@@ -341,7 +341,7 @@ But I remember watching watching the first scene unfold with the amazing Dave Ba
 oh, we're taking a stand here.
 
 [00:12:18] Adam:  
-We are planting that flag in the ground. right now.
+We are planting that flag in the ground right now.
 
 [00:12:19] Michael Green:  
 Well, hello,
@@ -353,7 +353,7 @@ and I wondered was that totally on purpose?
 very much, yeah, very much
 
 [00:12:23] Adam:  
-just to set the expectations. right away.
+just to set the expectations right away.
 
 [00:12:24] Michael Green:  
 Well, you have to. You go into it thinking, okay, what are the things we all love about Blade Runner? What are we thinking about Blade Runner? Okay, so at core, it's about. You didn't want to go and just try to recreate the is he or isn't he?
@@ -467,13 +467,13 @@ Those are the voices in your head,
 and that one, like it's. It is not unfair to say that I've never seen 2049. I've watched it,
 
 [00:17:40] Adam:  
-right?
+Right?
 
 [00:17:40] Michael Green:  
 You know,
 
 [00:17:41] Adam:  
-right.
+Right.
 
 [00:17:41] Michael Green:  
 But the closest I've come was like there was one screening we went to where we're doing a panel, and I walked into the theater for the last like three minutes, and I actually like sunk into maybe 30 seconds or a minute of it and felt something, and I was like, " Oh, that worked." And that was it. And the rest is like the closest is. I'll turn on the TV and it's on HBO, and a scene comes on. I'm like, " Oh, that's a pretty Deakins shot." I remember being there for that one, but like I still, and yeah, the dump file on it is just a survival mechanism. Otherwise, you can just keep playing it out or thinking what I could have done.
@@ -497,7 +497,7 @@ It's a very specific thing because you hand this over, and what you hand over co
 That happens sometimes too, and sometimes you're more involved than other times. As a screenwriter, you're unlike television, film. Your relationship to the process is entirely subject to the director's disposition,
 
 [00:20:53] Adam:  
-right?
+Right?
 
 [00:20:53] Michael Green:  
 Because it's director's medium, and that's the wonderful thing about it. So sometimes, you know, when you're working with someone masterful like Denis Villeneuve, that's great.
@@ -536,7 +536,7 @@ Yeah.
 Ask questions if say something, see something. I mean, writer on set, like when there's a certain a concern, there are absolutely times and ways to voice that. But I also knew I'd seen a bunch of his movies. This guy,
 
 [00:22:16] Adam:  
-yeah,
+Yeah,
 
 [00:22:16] Michael Green:  
 I knew he had it in his teeth a year prior. So all I had to do was let him do that, and it would be wonderful.
@@ -797,13 +797,13 @@ Yeah, I'm doing it with Mike Johnson, my longtime friend and comic collaborator.
 how awesome,
 
 [00:32:55] Michael Green:  
-yeah, oh, he's great. I mean, he's got shelves of books at your local comic store. And so when they said Blade Runner comics, I said, " Let me call Mike." And so yeah, where you we're having a good time doing those. Just got the second book. I think I just got pencils, and that's always that's the fun. The reason it's doing comics is you write something out you talk about it, and then some artist sends you these beautiful pages.
+Yeah, oh, he's great. I mean, he's got shelves of books at your local comic store. And so when they said Blade Runner comics, I said, " Let me call Mike." And so yeah, where you we're having a good time doing those. Just got the second book. I think I just got pencils, and that's always that's the fun. The reason it's doing comics is you write something out you talk about it, and then some artist sends you these beautiful pages.
 
 [00:33:17] Norm:  
 It's like a pen pal relationship.
 
 [00:33:18] Adam:  
-It is. Evan Narcisse said the same. exact thing.
+It is. Evan Narcisse said the same exact thing.
 
 [00:33:20] Michael Green:  
 It is a pen pal. It's exactly that, and you like you get a lot of emails that are bummers, and then you get an email that's just like, " Look at that! There's a spinner." Yeah, and it's you know like. There are some things I do. My brother always says, " Like you're doing exclusively for bar mitzvah you, like for the bar mitzvah me."
@@ -815,7 +815,7 @@ That’s a, that’s exactly, yeah
 like 13 year old me is like, you got to do what?
 
 [00:33:43] Adam:  
-Yeah, I I engage in that calling across the void between 10 year old, 12 year old me and now. all the time.
+Yeah, I I engage in that calling across the void between 10 year old, 12 year old me and now all the time.
 
 [00:33:50] Michael Green:  
 Come on.
@@ -923,13 +923,13 @@ Wow,
 it's so strange, it's just idiosyncratic for me. I mean,
 
 [00:36:45] Adam:  
-totally makes sense though.
+Totally makes sense though.
 
 [00:36:46] Norm:  
 You want the temporary amnesia pill?
 
 [00:36:48] Michael Green:  
-Yeah, if you could just boom, and it's gone. like that'd be great.
+Yeah, if you could just boom, and it's gone, like that'd be great.
 
 [00:36:50] Norm:  
 Yes, just for the day. Watch a thing, enjoy it, and then like, oh, I enjoyed that.

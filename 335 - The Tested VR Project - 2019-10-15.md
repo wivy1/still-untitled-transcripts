@@ -32,7 +32,7 @@ Yeah, it is really delightful to have Joey, like to see you in a second state, b
 Yeah,
 
 [00:01:44] Adam:  
-yeah, exactly.
+Yeah, exactly.
 
 [00:01:45] Joey Fameli:  
 Thanks for having me.
@@ -116,7 +116,7 @@ in the space, and that is kind of Their way of focusing or editing. That's
 but it's at a much slower periodicity than a normal,
 
 [00:08:58] Joey Fameli:  
-right? Yeah,
+Right? Yeah,
 
 [00:08:59] Adam:  
 than a normal video.
@@ -137,13 +137,13 @@ Exactly. So to get to just to go back to where the story was, after we cut our l
 Right. So I mean, well, just to put this in context, if you haven't seen, we did an eight part series, featuring eight different makers, where we um, yeah just traveled around and went into their workshops and had them build stuff. And Norman and I -
 
 [00:10:22] Adam:  
-and the experience is that when you put on the goggles, you're sitting at the other side of the workbench from these makers, and you're in their shops and in their space and watching them do their. thing.
+and the experience is that when you put on the goggles, you're sitting at the other side of the workbench from these makers, and you're in their shops and in their space and watching them do their thing.
 
 [00:10:29] Norm:  
 Which goes back to the very first test, which was literally across the workbench. The way you have your the little leather working demo you did, you know, we quickly realize the camera is, the avatar for the viewer. So where do we want the viewer to be when they're if they're a new visitor that's welcome into a space? Well, they want to be the best place. The Best seat in the house is going to be across the workbench,
 
 [00:10:52] Joey Fameli:  
-right? And then just going from there, we would just think about what are the areas that they can't get to, right? Like sitting that close to a welding, you know, a welding bench, or like being that close to a bandsaw. Like, will that be disorienting, or will that be someplace that the viewer can kind of almost be become a fly on the wall that they couldn't do as a human?
+Right? And then just going from there, we would just think about what are the areas that they can't get to, right? Like sitting that close to a welding, you know, a welding bench, or like being that close to a bandsaw. Like, will that be disorienting, or will that be someplace that the viewer can kind of almost be become a fly on the wall that they couldn't do as a human?
 
 [00:11:13] Norm:  
 Because we could do that in traditional flat screen video. Like, you can do very artsy shots, like right up to a -
@@ -191,16 +191,16 @@ And the picture in picture was 2D.
 Yes,
 
 [00:14:42] Joey Fameli:  
-right. Yeah,
+Right. Yeah,
 
 [00:14:43] Norm:  
-and we talked about like could the picture in picture Be 3D? Could it be a diorama inside already a stereo space? And technically, yes, but that would be very complicated to do. depending on where you place that picture,
+and we talked about like could the picture in picture Be 3D? Could it be a diorama inside already a stereo space? And technically, yes, but that would be very complicated to do depending on where you place that picture,
 
 [00:14:59] Eric Cheng:  
 and also getting the stereo source at a different scale,
 
 [00:15:02] Norm:  
-right? Yes, yes, yeah. The problem of macro because that's one of the first things. Like, how could we capture something small? And you would think, can you just move a camera lower, right? And moving a camera lower and closer doesn't solve the problem because one, there's focal lengths. Like these cameras have a sweet spot for the distance that an object is, and the height really mattered. Like we shot everything at like close to eye level.
+Right? Yes, yes, yeah. The problem of macro because that's one of the first things. Like, how could we capture something small? And you would think, can you just move a camera lower, right? And moving a camera lower and closer doesn't solve the problem because one, there's focal lengths. Like these cameras have a sweet spot for the distance that an object is, and the height really mattered. Like we shot everything at like close to eye level.
 
 [00:15:30] Adam:  
 In fact, at the release party, a short person came up to me and said, " I really appreciate your choice of where the height was placed." In general, in VR, they found the height was often disconcerting to them, and they felt like we hit this perfect sweet spot. I really appreciated that.
@@ -233,7 +233,7 @@ Right.
 You know,
 
 [00:18:23] Adam:  
-right. Of like, nobody knows what's going on over here. Let's keep on playing around. I was to sing our to toot our horn, and we didn't do anything that we were like there was no consciousness behind it. But one of the things I loved most in VR was the MythBusters VR. On our last run on MythBusters, when I drove through a mile and a half of our props, we put the 360 camera on the hood of my car. And so you were just on the hood of a car racing down Alameda Runway at 40 miles an hour, and there was nothing else going on except you were getting that view, and it was so compelling to get that view. I was like, I just want to drive through Stuttgart, or Tokyo, or Machu Picchu. I just want to be the fly on the wall, flying around.
+Right. Of like, nobody knows what's going on over here. Let's keep on playing around. I was to sing our to toot our horn, and we didn't do anything that we were like there was no consciousness behind it. But one of the things I loved most in VR was the MythBusters VR. On our last run on MythBusters, when I drove through a mile and a half of our props, we put the 360 camera on the hood of my car. And so you were just on the hood of a car racing down Alameda Runway at 40 miles an hour, and there was nothing else going on except you were getting that view, and it was so compelling to get that view. I was like, I just want to drive through Stuttgart, or Tokyo, or Machu Picchu. I just want to be the fly on the wall, flying around.
 
 [00:19:05] Norm:  
 It's like those series of videos where you're in the front of a train.
@@ -338,7 +338,7 @@ So this precipice that you talk about, I think it's really interesting because I
 In fact, perhaps the inventor of cinema, Edward Muybridge, shot some incredible panoramas from the top of Nob Hill here in San Francisco in like 1875, 1880. It's like, and they would display them in galleries,
 
 [00:26:23] Eric Cheng:  
-right,
+Right,
 
 [00:26:23] Adam:  
 all around the room. So you'd stand in this gallery and be looking at a vista of San Francisco.
@@ -374,7 +374,7 @@ I mean, sorry, I made the yell.
 I think there is also a responsibility on the creative side. You know, the creators cannot do things that give people an overwhelming sense of FOMO. You know, when 360 first came out, there was a lot, or right now, there is still a lot of experimentation. But one of the most natural things for a creator to do is put the camera in the middle. We could put a 360 camera in the middle of here, and the overwhelming sensation, I think, aside from feeling like your head is in the middle of a table, which is maybe not ideal, is to make people look around constantly for something,
 
 [00:29:33] Adam:  
-right?
+Right?
 
 [00:29:33] Eric Cheng:  
 And that can be very taxing on somebody.
@@ -410,7 +410,7 @@ Yeah, I mean I think you were saying, if you want to create I can see 360 being 
 The spaces would have the spaces we would have picked would have been completely different. We would have looked to spaces where people have tools or work in a space where it is 360, and most of the people don't work that way. They need doors, and most shops have
 
 [00:31:26] Adam:  
-right. I am curious about the actual pipeline. So you get back to your edit suite, and you've got the stereo VR, and then you've got all these other camera coverage. How do you start? How did you start to work out the pipeline of how to parse this stuff just for yourself before cutting it together?
+Right. I am curious about the actual pipeline. So you get back to your edit suite, and you've got the stereo VR, and then you've got all these other camera coverage. How do you start? How did you start to work out the pipeline of how to parse this stuff just for yourself before cutting it together?
 
 [00:31:44] Joey Fameli:  
 It was a process. I mean, eight episodes. I probably didn't feel super confident in being on my own and having a good pipeline until like episode four.
@@ -539,7 +539,7 @@ But within a small frame, that might be enough? What's your experience of that?
 Yeah, it's interesting. I've seen it done pretty effectively. I think it also depends how close objects are. If objects are very close, and you would expect motion parallax, and you don't get it,
 
 [00:37:32] Adam:  
-right,
+Right,
 
 [00:37:32] Eric Cheng:  
 it can feel a little bit off. Um, uh, yeah, and but I think this whole space moving cameras, it's there's a lot of debate in the industry about it. Because there hasn't been enough done. Everybody who's done moving camera shots understands how they feel about the stuff that they've shot, but they don't have a greater sense of what it means for storytelling in the medium itself, not yet.
@@ -668,7 +668,7 @@ Yeah. So the first gen one, the one we're shooting with here, has adjustable ape
 Yeah, there's so many of these little interesting lessons learned about, like you know, if one eye sees a light but the other eye doesn't see the light because then you know your brain doesn't
 
 [00:42:41] Joey Fameli:  
-right
+Right
 
 [00:42:42] Norm:  
 like that as much
@@ -731,7 +731,7 @@ And it's been amazing because there's a real time distortion effect with having 
 And at the end of that year, feels like six minutes
 
 [00:46:01] Norm:  
-exactly, right? And we've been filming the baby like you know semi regularly, once a month. And when he goes to bed, we put on a headset and watch, like the and we see the changes way more clearly than we remember it.
+Exactly, right? And we've been filming the baby like you know semi regularly, once a month. And when he goes to bed, we put on a headset and watch, like the and we see the changes way more clearly than we remember it.
 
 [00:46:16] Adam:  
 Wow!

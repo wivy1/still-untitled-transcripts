@@ -257,10 +257,10 @@ we were not allowed the microwave my parents had when I was a kid.
 I think is the term
 
 [00:06:28] Will:  
-yeah the microwave my parents had was one from 1969 with a knob on it
+Yeah the microwave my parents had was one from 1969 with a knob on it
 
 [00:06:33] Adam:  
-oh
+Oh
 
 [00:06:33] Will:  
 and a clicking timer
@@ -275,13 +275,13 @@ lovely lovely device
 Amana?
 
 [00:06:38] Will:  
-this was probably a Kenmore if I had to guess but it was a I think it was a wedding gift when my parents got married
+This was probably a Kenmore if I had to guess but it was a I think it was a wedding gift when my parents got married
 
 [00:06:44] Adam:  
 big chrome handle
 
 [00:06:45] Will:  
-yeah it had a like the lever that you push down made a really satisfying crunch.
+Yeah it had a like the lever that you push down made a really satisfying crunch.
 
 [00:06:51] Adam:  
 Chunk, uh.
@@ -404,7 +404,7 @@ playing. You're right, and I'm interrupting you to tell you
 No, that's what we do here.
 
 [00:09:32] Adam:  
-that playing " Who's on First" by Abbott and Costello for my boys when they were about eight years old was one of the most enjoyable parenting moments of my life because watching their hungry eight year old brains receive the greatest comedy routine ever written and the depths of its, I just an objective fact will.
+That playing " Who's on First" by Abbott and Costello for my boys when they were about eight years old was one of the most enjoyable parenting moments of my life because watching their hungry eight year old brains receive the greatest comedy routine ever written and the depths of its, I just an objective fact will.
 
 [00:09:52] Will:  
 I am just. I am. I am silently. Silence does not indicate compliance.
@@ -503,7 +503,7 @@ Speaking of fire. Let's talk about grapes again.
 Yeah,
 
 [00:14:49] Kishore:  
-yeah.
+Yeah.
 
 [00:14:51] Adam:  
 Grape fire. It's a subset of Greek fire. It's mud fire.
@@ -545,7 +545,7 @@ hold on to the energy.
 You allow more energy transfer because it's a higher pressure,
 
 [00:15:51] Adam:  
-right?
+Right?
 
 [00:15:51] Will:  
 But part of that is also probably the larger effect. There is that the steam actually gets to a higher temperature inside the pressure vessel than it can just in at sea level.
@@ -572,7 +572,7 @@ Oh, grapes. Yeah, so for the longest time, we thought the reason that. That arc 
 So the microwave trap the grape
 
 [00:17:01] Kishore:  
-exactly. And then there was a new paper that came out, and then Derek Muller of Veritasium put out a video in association to like this paper coming out that explained that like part of what is happening or what we think is happening now is that the microwave is actually getting trapped in the spaces between the grapes, and is sort of amplifying back and forth and sort of heating up the grape as a whole to this superheated level. And then the arc happens.
+Exactly. And then there was a new paper that came out, and then Derek Muller of Veritasium put out a video in association to like this paper coming out that explained that like part of what is happening or what we think is happening now is that the microwave is actually getting trapped in the spaces between the grapes, and is sort of amplifying back and forth and sort of heating up the grape as a whole to this superheated level. And then the arc happens.
 
 [00:17:27] Adam:  
 So when we use this to get to Mars, do we call it a Napa engine?
@@ -638,7 +638,7 @@ I
 You haven't finished it.
 
 [00:19:06] Will:  
-I'm four. I watched four episodes. back to back.
+I'm four. I watched four episodes back to back.
 
 [00:19:08] Adam:  
 You finished it.
@@ -647,13 +647,13 @@ You finished it.
 , and then if we talk about this without Norm here, he’s gonna be upset with us.
 
 [00:19:11] Adam:  
-no, no, we got to talk about it with Norm. We got to do a spoiler cast about it because it's a phenomenally great show, and I love how much deeper you're about to see that it's going to go deeper than you. It's going to go deeper and different than you think. I
+No, no, we got to talk about it with Norm. We got to do a spoiler cast about it because it's a phenomenally great show, and I love how much deeper you're about to see that it's going to go deeper than you. It's going to go deeper and different than you think. I
 
 [00:19:23] Kishore:  
 I wonder. Part of the reason I think I enjoyed it so much is that it just showed up on Netflix, and I didn't get any of the like hype or any of the train. It was like, hey, maybe you'll like this, and I was like, okay, and I was like, hey, Natasha Lyonne, I like her,
 
 [00:19:36] Adam:  
-right, right, right.
+Right, right, right.
 
 [00:19:36] Kishore:  
 And then I just went into it, and then I'm hooked. 20 Minutes in, and it's that sort of Netflix model pushing stuff out. Where I just have none of this pre hype knowledge, anything else.
@@ -689,10 +689,10 @@ They've been doing that at MIT for years.
 Yeah,
 
 [00:21:09] Adam:  
-yeah,
+Yeah,
 
 [00:21:10] Will:  
-yeah. It's a good bit.
+Yeah. It's a good bit.
 
 [00:21:13] Adam:  
 I really dig that.
@@ -851,7 +851,7 @@ Yeah, so Matt Parker's in town, and we're just gonna get together and have some 
 So something weird happened last week. Nintendo,
 
 [00:26:49] Adam:  
-yeah,
+Yeah,
 
 [00:26:49] Will:  
 makers of video games, out of the blue, released a Tetris game that you play against 98 other people.
@@ -863,10 +863,10 @@ I've been reading about this.
 I started playing it last night, and then I went and watched some people on Twitch play who are really good at Tetris and have kind of started breaking. So, so,
 
 [00:27:07] Adam:  
-so to be clear, this isn't just 99 people playing Tetris at the same time. There are aspects that make it a battle royale. right?
+so to be clear, this isn't just 99 people playing Tetris at the same time. There are aspects that make it a battle royale, right?
 
 [00:27:13] Will:  
-It is a battle royale in the way that PlayerUnknown's Battlegrounds or Fortnite or you know any of the other games that you're may or may not be aware of, or the Japanese movie. or whatever.
+It is a battle royale in the way that PlayerUnknown's Battlegrounds or Fortnite or you know any of the other games that you're may or may not be aware of, or the Japanese movie or whatever.
 
 [00:27:22] Adam:  
 And it seems to have been released as like an afterthought, right? Without a lot of fanfare.

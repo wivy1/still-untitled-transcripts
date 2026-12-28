@@ -101,7 +101,7 @@ Basically, it's like five different genres of television in one category. Okay, 
 Well, there's also informational. So there's reality competition. There's structured reality,
 
 [00:02:12] Adam:  
-right?
+Right?
 
 [00:02:12] Sam Farrell:  
 Unstructured reality, and there's also informational, which you know,
@@ -167,7 +167,7 @@ I mean, it just sounds like the phrase " reality" as a category, as a bucket, is
 Well, it's literally the opposite of fiction, right? So we're non-fiction,
 
 [00:03:29] Adam:  
-right?
+Right?
 
 [00:03:29] Norm:  
 Anything non.
@@ -443,13 +443,13 @@ Right.
 And it was actually only worth $800 as an item you know that you could buy and put in your collection and so on so forth, but as a human story and it wasn't even so the guy had got it I can't remember exactly how it wasn't some hugely personal object to him, but it was hugely personal to all of us and this is what I like to say about Antiques Roadshow, is it is the story of American identity everybody can identify, with some aspect of each appraisal,
 
 [00:19:50] Adam:  
-right?
+Right?
 
 [00:19:50] Will:  
 It's got to be so exciting when you realize you've got one of the good stories,
 
 [00:19:55] Sam Farrell:  
-yes.
+Yes.
 
 [00:19:55] Will:  
 Like the moment that you live for, and how many of them do you get a day like how often does that happen?
@@ -596,7 +596,7 @@ Some of that stuff is posted online too. Do you take into account like the thing
 Well, so I happen to know that one of the things that went viral was a Rolex watch, and I think it had 5 million hits.
 
 [00:29:14] Adam:  
-That's the one. that came with all of its original paperwork that the guy bought at the PX.
+That's the one that came with all of its original paperwork that the guy bought at the PX.
 
 [00:29:18] Sam Farrell:  
 In Germany, yeah.
@@ -629,13 +629,13 @@ That's an interesting point. The people come in expecting, well, I saw this on e
 the Kenner, or yes,
 
 [00:31:09] Sam Farrell:  
-yes,
+Yes,
 
 [00:31:09] Norm:  
-yeah, oh,
+Yeah, oh,
 
 [00:31:10] Sam Farrell:  
-yeah, yeah, cloth cape, the vinyl cape. I mean, you know, the difference, and we discovered that this year. So there are little bits and pieces, but that can be faked, and so an expert can say, " Well, I can tell the fake because it's got it doesn't have the."
+Yeah, yeah, cloth cape, the vinyl cape. I mean, you know, the difference, and we discovered that this year. So there are little bits and pieces, but that can be faked, and so an expert can say, " Well, I can tell the fake because it's got it doesn't have the."
 
 [00:31:22] Will:  
 The shiny threads, the cloth or whatever.
@@ -893,7 +893,7 @@ All right, he's opened a can of worms.
 Oh yes, yes,
 
 [00:44:05] Will:  
-yeah. This is awkward for everyone now.
+Yeah. This is awkward for everyone now.
 
 [00:44:08] Adam:  
 All right,

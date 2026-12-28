@@ -17,7 +17,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:10] Will:  
 I wanted to do a woo!
@@ -29,7 +29,7 @@ Across the thing. A little Doppler effect. We - it's a spoiler cast today.
 Yeah.
 
 [00:00:13] Adam:  
-a big spoiler cast.
+A big spoiler cast.
 
 [00:00:18] Norm:  
 People have been waiting for this one.
@@ -71,7 +71,7 @@ Yeah. In the middle, third from the back.
 Got the whole middle of the back row. The theater was practically empty. I saw it yesterday morning at eight. Thirty in the morning,
 
 [00:01:00] Will:  
-so it wasn't 3D. So I was a little bit off to the side, but I was okay with it.
+So it wasn't 3D. So I was a little bit off to the side, but I was okay with it.
 
 [00:01:00] Adam:  
 Yeah.
@@ -113,7 +113,7 @@ adaptation of a book, and he felt the project because it was at Paramount, and t
 No.
 
 [00:01:19] Norm:  
-to DreamWorks. Obviously, DreamWorks SKG.
+To DreamWorks. Obviously, DreamWorks SKG.
 
 [00:01:32] Will:  
 So it's been in the works for 20 years.
@@ -155,7 +155,7 @@ And Inception.
 And Inception,
 
 [00:02:22] Norm:  
-yeah. Yes. and very peculiar. This is the first Chris Nolan movie not a long time without his cinematographer Wally Pfister, who did Transcendence? And I think they should get back together and put each other back in line.
+Yeah. Yes. and very peculiar. This is the first Chris Nolan movie not a long time without his cinematographer Wally Pfister, who did Transcendence? And I think they should get back together and put each other back in line.
 
 [00:02:36] Adam:  
 I actually I thought this film was beautiful to look at. I really thought it was gorgeous, specifically the space stuff.
@@ -179,7 +179,7 @@ You don't think so?
 Well,
 
 [00:02:59] Will:  
-it's it is.
+It's it is.
 
 [00:03:00] Adam:  
 I actually object to comparing it to 2001 in such a direct fashion.
@@ -215,7 +215,7 @@ Okay. When you think about like folding cubes,
 It was in Fez.
 
 [00:03:44] Norm:  
-two Ds, you can fold. You make a cross in 2D shape that folds into a cube. So when you fold the 3D version into a 4D, that's how you get into four dimensions. That's a tesseract.
+Two Ds, you can fold. You make a cross in 2D shape that folds into a cube. So when you fold the 3D version into a 4D, that's how you get into four dimensions. That's a tesseract.
 
 [00:03:54] Will:  
 Yeah.
@@ -236,7 +236,7 @@ Shot like a documentary in some ways.
 In some ways,
 
 [00:04:24] Norm:  
-like a go IMAX cameras mounted to the side of trucks and virtual spaceships. The movie is two hours and 50 minutes long, as movie by far, and I thought it felt real fast.
+Like a go IMAX cameras mounted to the side of trucks and virtual spaceships. The movie is two hours and 50 minutes long, as movie by far, and I thought it felt real fast.
 
 [00:04:36] Will:  
 I did not.
@@ -368,7 +368,7 @@ And I know we're not going through this linearly; we're sort of going through it
 best robot ever,
 
 [00:07:32] Adam:  
-is really unbelievably cool, and it's one of those. How come no one's ever thought about this? I'm sure there's probably some NASA designs exactly like that. It's the robot is effectively monolithic. It's a high degree of artificial intelligence. There's a lot to. There's a lot that is played around within the film with its humor settings and its trust settings and its honesty settings, and they talk about this. The first humor setting is what's the humor setting you've got? This can you set it at 90%? Sure, I'll tell you a joke while I blow you out of the airlock. The robot says yes. I mean, and instantly I fell in love with the robot as a character.
+Is really unbelievably cool, and it's one of those. How come no one's ever thought about this? I'm sure there's probably some NASA designs exactly like that. It's the robot is effectively monolithic. It's a high degree of artificial intelligence. There's a lot to. There's a lot that is played around within the film with its humor settings and its trust settings and its honesty settings, and they talk about this. The first humor setting is what's the humor setting you've got? This can you set it at 90%? Sure, I'll tell you a joke while I blow you out of the airlock. The robot says yes. I mean, and instantly I fell in love with the robot as a character.
 
 [00:08:11] Will:  
 But at the same time, the robot, the monolithic design of the robot, and the the joke about blowing him out of the airlock gives you a deep sense of dread. If you've ever watched a movie about robots going awry.
@@ -389,16 +389,16 @@ You don’t know it’s a robot.
 It’s a terminal for someone else because he talks like a human,
 
 [00:08:49] Adam:  
-and you think someone's talking through it
+And you think someone's talking through it
 
 [00:08:50] Norm:  
 through it. Yeah, and then it kind of his dismissive attitude toward it. And then the way it rocks toward him,
 
 [00:08:56] Adam:  
-yeah,
+Yeah,
 
 [00:08:56] Will:  
-those ungainly motions,
+Those ungainly motions,
 
 [00:08:58] Norm:  
 charming from the beginning. But then also supremely functional robot as a R2-D2, basically as a pilot for the ship, docking
@@ -407,10 +407,10 @@ charming from the beginning. But then also supremely functional robot as a R2-D2
 Anything, pilot, yeah.
 
 [00:09:07] Will:  
-the spinning, the rolling.
+The spinning, the rolling.
 
 [00:09:08] Norm:  
-the way it transforms,
+The way it transforms,
 
 [00:09:09] Adam:  
 That high, fast running with the spinning. Oh my goodness, really lovely, and actually kind of upsetting. Oh, because it was so other. There's no biological thing that runs by spin, by rolling.
@@ -455,7 +455,7 @@ younger daughter, older daughter. Yeah,
 the cast of this movie is full stop incredible, incredible. It's the one time in years that I haven't loved Matthew McConaughey. I felt like, and I couldn't tell if that was from his dialogue, from the written dialogue, or the way he was delivering it. I love that guy. I really, he has not been able to do any wrong in the last few years. And I thought Dallas Buyers Club, which if you haven't seen, really, it is like one of the best movies I've seen in five years. No, no, and I know I'm given to hyperbole, but but
 
 [00:10:19] Will:  
-and True Detective was unbelievable.
+And True Detective was unbelievable.
 
 [00:10:21] Norm:  
 Yes. So this movie suffers from I think True Detective being so good, and also Matthew McConaughey. Then after that, doing the Lincoln commercials, where he's all he's doing, driving a truck, and there are literally shots.
@@ -470,13 +470,13 @@ I was driving a Lincoln long before I was being paid to drive Lincoln, just beca
 Matthew McConaughey's driving for Uber,
 
 [00:10:43] Norm:  
-and there are shots literally in this movie that are that parallel those Lincoln car commercials.
+And there are shots literally in this movie that are that parallel those Lincoln car commercials.
 
 [00:10:49] Will:  
 It's the him driving in a pickup truck. Yeah,
 
 [00:10:51] Adam:  
-and then so,
+And then so,
 
 [00:10:52] Norm:  
 but I think it's a dialogue. Because the moments that he are most touching are when he doesn't talk, when he pulls the covers to see that his daughter isn't there.
@@ -497,7 +497,7 @@ Well, okay, so they did explain that there was a famine that wiped out 5 billion
 Right.
 
 [00:11:40] Will:  
-at some point. And you presume that after that some shit's going to change.
+At some point. And you presume that after that some shit's going to change.
 
 [00:11:51] Adam:  
 I guess. I and I there's look. There are plenty of movies that I can point to where I totally suspend my disbelief and huge plot holes just to enjoy the film. So there has to be another reason that I felt like I was kind of being steamrolled sometimes into the message of this movie, which was love can conquer time.
@@ -542,7 +542,7 @@ They totally do explain it literally. They go all the way back to like I sent th
 I sent the message to myself
 
 [00:13:27] Adam:  
-to go to NASA and be the only pilot. Like now, also by the way, he arrives at NASA and they're like, " Hi, we didn't know you were alive, but you were the best
+To go to NASA and be the only pilot. Like now, also by the way, he arrives at NASA and they're like, " Hi, we didn't know you were alive, but you were the best
 
 [00:13:35] Will:  
 pilot ever. So
@@ -551,7 +551,7 @@ pilot ever. So
 please pilot our spaceship." That the whole
 
 [00:13:38] Will:  
-that portion of the movie they didn't say he was the best. They said he was the only one with any flight time that they had.
+That portion of the movie they didn't say he was the best. They said he was the only one with any flight time that they had.
 
 [00:13:43] Adam:  
 Actually, I believe Michael Caine says you were the best pilot we ever had.
@@ -569,7 +569,7 @@ There was a lot of bad exposition in this movie too. Like, just to be clear, the
 I think that they spent they expounded too much on the stuff that didn't matter. This, if when we're talking about the affecting parts of the trailer, him leaving his daughter, and you said it was just as affecting in the movie, it didn't give us more than we got in the trailer. It didn't give us
 
 [00:14:16] Adam:  
-no. And this is
+No. And this is
 
 [00:14:18] Will:  
 I didn't watch the trailer, so I don't know.
@@ -593,10 +593,10 @@ I enjoyed Inception immensely, and
 I liked Inception,
 
 [00:14:51] Adam:  
-but I mean. This sort of
+But I mean. This sort of
 
 [00:14:53] Norm:  
-and you know what this answer.
+And you know what this answer.
 
 [00:14:55] Adam:  
 I would rather a lot of this film be ambiguous and it would have been a lot more powerful.
@@ -620,7 +620,7 @@ happened. I think you can look at the Batman movies, where in the first Batman m
 Yeah.
 
 [00:15:40] Norm:  
-and when you talk about he has points in his movies, and the Dark Knight, I think everyone remembers the boat scene. You know, the theme being humanity is good,
+And when you talk about he has points in his movies, and the Dark Knight, I think everyone remembers the boat scene. You know, the theme being humanity is good,
 
 [00:15:48] Adam:  
 Right.
@@ -632,7 +632,7 @@ And chaos cannot rule over the goodness of man. Way too heavy-handed,
 [unclear reply near this transition: I thought so too].
 
 [00:15:53] Norm:  
-and we get the same thing. in this movie.
+And we get the same thing. in this movie.
 
 [00:15:54] Adam:  
 And I also thought that the whole Harvey Dent line was was was felt like overkill because the Joker is the center of that movie.
@@ -662,7 +662,7 @@ Yeah, I think they set up a sequel.
 They can totally do a sequel.
 
 [00:16:34] Will:  
-the Anne Hathaway story.
+The Anne Hathaway story.
 
 [00:16:35] Norm:  
 They gave you closure that you didn't need. They gave you closure of him being spat out.
@@ -677,7 +677,7 @@ Yeah.
 Well, it's like Return of the King.
 
 [00:16:42] Norm:  
-and the closure was insufficient too because you get him. Not only does he survive, which is impossible even given the rules of the movie, he's tossed out. Right and perfectly rescued. Whatever.
+And the closure was insufficient too because you get him. Not only does he survive, which is impossible even given the rules of the movie, he's tossed out. Right and perfectly rescued. Whatever.
 
 [00:16:51] Will:  
 Once he's magic through the black hole, anything's possible.
@@ -734,10 +734,10 @@ That was so messed up.
 And he was the one who was the most nervous at the beginning. He
 
 [00:17:51] Will:  
-was, oh yeah,
+Was, oh yeah,
 
 [00:17:52] Adam:  
-he was a terrific actor. He was really great. I found myself wishing they had, and it had to have been a conscious choice because they didn't do a lot of old age makeup at all.
+He was a terrific actor. He was really great. I found myself wishing they had, and it had to have been a conscious choice because they didn't do a lot of old age makeup at all.
 
 [00:17:52] Norm:  
 No.
@@ -764,7 +764,7 @@ You still grow old.
 Right.
 
 [00:18:10] Will:  
-and gotten to hey, we have to go in the black hole because bad things happened or something, like that would have been a much more cohesive film. Like the conflict with Matt Damon was completely unnecessary.
+And gotten to hey, we have to go in the black hole because bad things happened or something, like that would have been a much more cohesive film. Like the conflict with Matt Damon was completely unnecessary.
 
 [00:18:39] Adam:  
 It felt very unnecessary. The black hole stuff, remarkable.
@@ -773,16 +773,16 @@ It felt very unnecessary. The black hole stuff, remarkable.
 It was gorgeous, but the rendering,
 
 [00:18:44] Adam:  
-the rendering,
+The rendering,
 
 [00:18:45] Norm:  
 Not just the black hole, the portal,
 
 [00:18:47] Adam:  
-everything, the wormhole,
+Everything, the wormhole,
 
 [00:18:48] Will:  
-the tesseract.
+The tesseract.
 
 [00:18:49] Adam:  
 Yeah, all of that stuff. All the space stuff, every last bit of it - from the thing moving across Saturn to clouds that you can break off chunks of, to the planet surfaces, to the black hole and the wormhole - all that stuff, worth going to this movie for. Totally.
@@ -872,7 +872,7 @@ Well,
 It was one of the,
 
 [00:20:56] Will:  
-but it's a.
+But it's a.
 
 [00:20:56] Norm:  
 That’s one of those places. Their explanation.
@@ -917,13 +917,13 @@ But here, the hole is: if you have a crew of six or seven people, however many, 
 You would send all women. Yeah,
 
 [00:21:51] Will:  
-you would send all women.
+You would send all women.
 
 [00:21:52] Adam:  
 Will’s fantasies notwithstanding. No, no,
 
 [00:21:55] Norm:  
-no, no, no. It's totally true. There's a theory. Syfy actually has a new show coming out called Ascension. It's like their Mad Men Battlestar Galactica show. It's what if, and you know that sounds crazy.
+No, no, no. It's totally true. There's a theory. Syfy actually has a new show coming out called Ascension. It's like their Mad Men Battlestar Galactica show. It's what if, and you know that sounds crazy.
 
 [00:22:07] Will:  
 I was just thinking. I want to know what Don Draper and Adama would do in a room together.
@@ -935,13 +935,13 @@ Absolutely, it's what if in the '60s Earth thought it was doomed because of mutu
 This sounds good. Actually,
 
 [00:22:20] Norm:  
-just you know, the survivors, the smartest people, to repopulate and like a generation ship.
+Just you know, the survivors, the smartest people, to repopulate and like a generation ship.
 
 [00:22:25] Will:  
 What if that really happened? What if we sent our best of the best of the best? But Away 30 years ago?
 
 [00:22:27] Norm:  
-it was all '60s. It was in the '60s, and
+It was all '60s. It was in the '60s, and
 
 [00:22:30] Adam:  
 Oh my god, this is a great idea.
@@ -953,7 +953,7 @@ And then, of course, because it's of that those politics and the mentality of th
 Yeah. all women,
 
 [00:22:47] Norm:  
-all women,
+All women,
 
 [00:22:50] Adam:  
 Because - right.
@@ -977,7 +977,7 @@ She thinks she's basically Eve, and she has to not only fertilize herself and be
 Well, They had a machine for that too, presumably. They said
 
 [00:23:07] Norm:  
-maybe they had a machine for that, but like she becomes Eve.
+Maybe they had a machine for that, but like she becomes Eve.
 
 [00:23:10] Adam:  
 TARS, how are you doing? By the way, I heard about another show that's going to be airing soon. A medieval musical.
@@ -1142,7 +1142,7 @@ Yeah.
 Well,
 
 [00:26:00] Norm:  
-that's all I have to say about that.
+That's all I have to say about that.
 
 [00:26:01] Will:  
 Yeah. Don’t don’t let science holes keep you from enjoying movies.

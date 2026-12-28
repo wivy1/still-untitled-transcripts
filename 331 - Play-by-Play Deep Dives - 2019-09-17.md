@@ -302,7 +302,7 @@ YouTube is where the hobbyists really latch onto that,
 That's it.
 
 [00:09:30] Norm:  
-Yeah. and it happens in sports basketball especially, because all the footage is digital now, so they can find the people are uploading entire games, easy for you to rip. And there is some great literal play-by-play commentary where they're taking 15 seconds of a 48 minute game, and you watch a 10-minute video about the decisions of all 10 players on the court
+Yeah. And it happens in sports basketball especially, because all the footage is digital now, so they can find the people are uploading entire games, easy for you to rip. And there is some great literal play-by-play commentary where they're taking 15 seconds of a 48 minute game, and you watch a 10-minute video about the decisions of all 10 players on the court
 
 [00:09:51] Adam:  
 Yeah.
@@ -461,7 +461,7 @@ and we were yeah yeah and we were having a lot of fun playing it with my boys an
 well that's I mean that's what happens with the German kind of board games I mean Gina and I have played some of those sometimes you play for 10 games and somebody figures out the core strategy that the other person hasn't sussed out yet and then or you figure out how to break the game and then it just becomes a race to see who breaks the game that's not very much fun
 
 [00:14:55] Adam:  
-yeah
+Yeah
 
 [00:14:55] Will:  
 but when you find something that actually the depth keeps going the more you play
@@ -473,7 +473,7 @@ which means every time you play By the time you finish, you want to start again 
 Yeah,
 
 [00:15:02] Norm:  
-yeah. To exercise that new strategy,
+Yeah. To exercise that new strategy,
 
 [00:15:04] Adam:  
 you want to try this. And strategies and sets and runs are. I'm finding some very subtle ones, some really interesting ones.
@@ -767,7 +767,7 @@ or real people,
 real people,
 
 [00:24:17] Norm:  
-yeah,
+Yeah,
 
 [00:24:17] Adam:  
 with real flaws
@@ -881,7 +881,7 @@ Okay.
 So
 
 [00:26:09] Will:  
-okay, hold on. We should talk about it first.
+Okay, hold on. We should talk about it first.
 
 [00:26:10] Adam:  
 We won't spoil yet. We'll have some conversing about it in general.
@@ -1001,7 +1001,7 @@ Oh, Westworld. I thought West Wing. Sorry, I thought you were talking about what
 At any rate,
 
 [00:29:08] Will:  
-yeah,
+Yeah,
 
 [00:29:09] Adam:  
 the boys crackles along. Ooh. I really, there's not a dull moment, and the way in which the boys kind of reveals layers of its reality to you, is also wonderful. For instance, there's one of the supers they call them soops. One of the supers, you wonder for the first few episodes if he is bad, and then when you start to learn what his true character is like, that still takes several episodes to sink into you the depth of his character.
@@ -1025,7 +1025,7 @@ And lots of really, I could imagine that it is a really fun show to be an actor 
 Yeah, Jack Quaid plays Hughie. Yeah,
 
 [00:30:17] Adam:  
-Jack Quaid. there's a point at which he's about to date this girl, a superhero called Starlight. What is the name of the actress?
+Jack Quaid. There's a point at which he's about to date this girl, a superhero called Starlight. What is the name of the actress?
 
 [00:30:25] Norm:  
 It is Erin Moriarty.
@@ -1166,7 +1166,7 @@ He's got Judge Dredd shoulders.
 Yeah, costume is really good.
 
 [00:33:41] Adam:  
-he's terrifying.
+He's terrifying.
 
 [00:33:41] Norm:  
 He's a psychopath.
@@ -1181,7 +1181,7 @@ Yeah.
 Right. Like this. This is a guy who you don't quite realize what you. I guess by episode three or four, when you see the airplane that first,
 
 [00:33:59] Norm:  
-yeah, the airplane, yeah,
+Yeah, the airplane, yeah,
 
 [00:34:00] Adam:  
 you get oh he's bad, right? You get that because you see him literally take a plane out of the sky.
@@ -1190,7 +1190,7 @@ you get oh he's bad, right? You get that because you see him literally take a pl
 Well, they try to save the people on the plane, but then
 
 [00:34:08] Adam:  
-oh no no no not that plane the earlier plane the
+Oh no no no not that plane the earlier plane the
 
 [00:34:12] Norm:  
 yeah yeah yeah the congressperson
@@ -1199,7 +1199,7 @@ yeah yeah yeah the congressperson
 the congressperson who wants to reveal the secret of compound V
 
 [00:34:18] Norm:  
-yeah he basically laser beams a plane out of the sky
+Yeah he basically laser beams a plane out of the sky
 
 [00:34:22] Adam:  
 but the people in the plane like look out the window and they see Homelander and they're like Homelander's out the side of the plane I wonder if everything's okay and then he like slices through their engine and they go down with his eyes with his laser eye beams and it's you're just like what
@@ -1208,7 +1208,7 @@ but the people in the plane like look out the window and they see Homelander and
 this is the premise of Brightburn
 
 [00:34:39] Adam:  
-oh is it really
+Oh is it really
 
 [00:34:40] Will:  
 what if baby Kal-El lands in Kansas.
@@ -1229,7 +1229,7 @@ Is she a human, normal human?
 She's a normal human,
 
 [00:35:00] Will:  
-okay.
+Okay.
 
 [00:35:00] Adam:  
 Who is kind of the one in charge? So the super, the soops, the seven, they all work for this giant corporation called Vought, Vought, V O G H T.
@@ -1241,10 +1241,10 @@ Okay.
 And Vought is effectively like you know some giant conglomerate,
 
 [00:35:17] Norm:  
-yeah,
+Yeah,
 
 [00:35:17] Adam:  
-right, multinational, gazillion dollar thing, and they all work for Vought. So they're doing the first. You get your window into the company through the eyes of this young startup soup called Starlight. This young woman who had
+Right, multinational, gazillion dollar thing, and they all work for Vought. So they're doing the first. You get your window into the company through the eyes of this young startup soup called Starlight. This young woman who had
 
 [00:35:34] Norm:  
 auditioned to be
@@ -1262,7 +1262,7 @@ And she in prepping for the audition. She not only goes through audition process
 Yeah, Does she already have powers at this point?
 
 [00:35:51] Adam:  
-she already has powers. Yeah,
+She already has powers. Yeah,
 
 [00:35:52] Will:  
 it's not like they're going - signing up to get injected with some business.
@@ -1289,7 +1289,7 @@ indeed, and there's actually a later in the season unbelievable cameo which we'l
 Ooh,
 
 [00:36:16] Adam:  
-yeah.
+Yeah.
 
 [00:36:18] Norm:  
 But the whole thing is corporatized, and that's the conceit, right? These superheroes and the whole business of superheroes, which may be a commentary on maybe Marvel Disney and the business of superheroes that we're in these days. That is one of the big plot points.
@@ -1406,7 +1406,7 @@ He's still a great actor, and it's just a perfect. I mean, it's one of those Ton
 He's at one of those [unclear: perfect] plane conventions, signing autographs with Billy Zane,
 
 [00:39:02] Adam:  
-right? Billy Zane playing himself. And there's a couple of other actors also in there,
+Right? Billy Zane playing himself. And there's a couple of other actors also in there,
 
 [00:39:06] Will:  
 like ex-old superhero actors.
@@ -1463,7 +1463,7 @@ Simon Pegg. Simon Pegg plays a dad. Yeah, you know that felt like a key moment f
 Oh man,
 
 [00:41:06] Adam:  
-yeah. Having just watched him in Band of Brothers.
+Yeah. Having just watched him in Band of Brothers.
 
 [00:41:09] Norm:  
 Oh my god.
@@ -1505,7 +1505,7 @@ No,
 They have that.
 
 [00:42:01] Adam:  
-so they've released a compendium of Dark Knight in a larger format, like 40% larger.
+So they've released a compendium of Dark Knight in a larger format, like 40% larger.
 
 [00:42:07] Will:  
 I have the Sandman absolutes that are repainted, yeah,
@@ -1544,7 +1544,7 @@ It's the only art form that goes along your pace, where the page turn is the pau
 Yeah,
 
 [00:42:57] Adam:  
-yeah. I was really sad when the boys ended at the end of episode eight. I can't wait for more. Do we know if it's been renewed?
+Yeah. I was really sad when the boys ended at the end of episode eight. I can't wait for more. Do we know if it's been renewed?
 
 [00:43:04] Norm:  
 Filming it right now.
@@ -1580,7 +1580,7 @@ It's on Amazon.
 Okay,
 
 [00:43:28] Adam:  
-exactly.
+Exactly.
 
 [00:43:29] Will:  
 Okay, all right. That'll do it for us. I guess.

@@ -50,7 +50,7 @@ But the other one is the Ice-T interview, and it's also been memory holed. You c
 Wow, Really?
 
 [00:00:58] Adam:  
-have I not talked about this?
+Have I not talked about this?
 
 [00:01:00] Will:  
 No,
@@ -134,7 +134,7 @@ I will tell you that when I did Michael Krasny's show, my wife
 This is Forum.
 
 [00:04:02] Adam:  
-this is
+This is
 
 [00:04:02] Norm:  
 forum on local KQED. Yeah,
@@ -164,7 +164,7 @@ That's awesome.
 Yeah, it was like totally amazing.
 
 [00:04:22] Will:  
-So for what it's worth, I really love like it's one of my favorite NPR shows. I listen to it. whenever I'm in the car in the morning like at that time. Forum, yeah. He does a really really good job of bringing on interesting people. He does the thing where he gets people that present all the sides of an argument often, but he does it without doing the bad thing that you know like mainstream media did for a long time about climate change and vaccines and stuff like that.
+So for what it's worth, I really love like it's one of my favorite NPR shows. I listen to it whenever I'm in the car in the morning like at that time. Forum, yeah. He does a really really good job of bringing on interesting people. He does the thing where he gets people that present all the sides of an argument often, but he does it without doing the bad thing that you know like mainstream media did for a long time about climate change and vaccines and stuff like that.
 
 [00:04:43] Adam:  
 Yeah, he doesn't equivocate.
@@ -254,7 +254,7 @@ One there's one station in Tampa. Tampa is largely retirement communities, so th
 Yes,
 
 [00:08:06] Adam:  
-yeah.
+Yeah.
 
 [00:08:06] Will:  
 And the producer came on beforehand. She was like, " Hey, just so you know, this is like Jean and Jeff. Just, just know, Jean is a woman, but her voice is very deep."
@@ -278,7 +278,7 @@ all of a sudden, your brain is a guy sleeping behind his Tesla steering wheel.
 Yeah, it was. It was just like you just see it you see it coming at you, and you're like, " Oh man, I'm gonna I'm gonna swing for the fences on this one. I got to go for it." So
 
 [00:08:54] Adam:  
-yeah.
+Yeah.
 
 [00:08:55] Norm:  
 And sometimes they have angles. They're going for they the whole interview. They just want to ask that one question or the one thing. Yeah,
@@ -332,7 +332,7 @@ I caught an early flight home. 7:40 a.m. flight, so I'm in downtown Boston. My c
 Yeah, it's close,
 
 [00:10:11] Adam:  
-right? So as I normally do, I never set one alarm. I set three or four, all within three or four minutes of each other.
+Right? So as I normally do, I never set one alarm. I set three or four, all within three or four minutes of each other.
 
 [00:10:18] Norm:  
 Yeah.
@@ -428,7 +428,7 @@ I was just. I was so. I don't look. You know. I'm. I'm. You know. I wasn't going
 Unbelievable.
 
 [00:12:05] Adam:  
-no problem. There was this funny moment when, so I was in the A16 gate, which means at Boston Logan, you go through security, you run up, and then you have to go down like 150 feet, and then a quarter of a mile across this tunnel, and up 150 feet to get to the gate.
+No problem. There was this funny moment when, so I was in the A16 gate, which means at Boston Logan, you go through security, you run up, and then you have to go down like 150 feet, and then a quarter of a mile across this tunnel, and up 150 feet to get to the gate.
 
 [00:12:21] Will:  
 It has a people mover though,
@@ -548,7 +548,7 @@ Yeah. No. No. And especially like SFOs can be really.
 You have to go all the way to rental car return if you go the wrong direction,
 
 [00:14:57] Adam:  
-right? Yeah. Yeah. Jesus Christ.
+Right? Yeah. Yeah. Jesus Christ.
 
 [00:14:57] Will:  
 I.
@@ -734,7 +734,7 @@ Brad Pitt in space. He's going to the edge of the solar system to meet his...
 Brad Pitt,
 
 [00:21:01] Norm:  
-right, right. Oh, what was that? Buzz was the Buzzfeed headline, right? Brad Astra gets sad. Astra looking for his dad. Astra who may be bad. Astra in the new film. Ad Astra.
+Right, right. Oh, what was that? Buzz was the Buzzfeed headline, right? Brad Astra gets sad. Astra looking for his dad. Astra who may be bad. Astra in the new film. Ad Astra.
 
 [00:21:15] Adam:  
 Nice.
@@ -779,7 +779,7 @@ We want more movies like this.
 I
 
 [00:22:08] Adam:  
-oh good good good good. I also want to see Hustlers. I'm dying.
+Oh good good good good. I also want to see Hustlers. I'm dying.
 
 [00:22:10] Norm:  
 Oh, I saw that last weekend or last week too.
@@ -809,7 +809,7 @@ Not a heist film.
 No, it's
 
 [00:22:20] Adam:  
-okay. Don't don't. I don't.
+Okay. Don't don't. I don't.
 
 [00:22:21] Norm:  
 That's it. Really, all I want to say. Nothing. That's it. Go watch it. Highly recommended.
@@ -884,7 +884,7 @@ I agree with you. I agree with you.
 It's a good San Francisco movie.
 
 [00:23:25] Adam:  
-yeah.
+Yeah.
 
 [00:23:25] Will:  
 Yeah, they we don't make those romantic comedies anymore.
@@ -893,7 +893,7 @@ Yeah, they we don't make those romantic comedies anymore.
 I, having recently watched the first 20 minutes of the Wedding Planner again,
 
 [00:23:32] Will:  
-yeah, no,
+Yeah, no,
 
 [00:23:33] Adam:  
 does not hold up as well as you hope it does.
@@ -932,7 +932,7 @@ Yeah.
 But after watching it this time at the end of the baseball season,
 
 [00:25:24] Adam:  
-yeah,
+Yeah,
 
 [00:25:25] Will:  
 I think it might be an end of baseball season movie, not a beginning of baseball season movie.
@@ -941,7 +941,7 @@ I think it might be an end of baseball season movie, not a beginning of baseball
 Is baseball the one? I mean, I guess sports movies in general are great for people who even don't like sports, right? Like you don't actively watch sports. On the movie,
 
 [00:25:37] Will:  
-yeah,
+Yeah,
 
 [00:25:37] Norm:  
 like Bull Durham, one oh Money Moneyball,
@@ -1010,7 +1010,7 @@ goofball.
 Yeah,
 
 [00:26:52] Will:  
-yeah. Because like all of the other places he's played, like I can't remember the name of that movie that was he was the sinister suburb suburbs guy. War
+Yeah. Because like all of the other places he's played, like I can't remember the name of that movie that was he was the sinister suburb suburbs guy. War
 
 [00:27:00] Norm:  
 of the Worlds.
@@ -1037,7 +1037,7 @@ especially in War of the Worlds. He's terrifying.
 Yeah. And he's just such a. Feckless goofball,
 
 [00:27:16] Adam:  
-yeah,
+Yeah,
 
 [00:27:16] Will:  
 in Bull Durham,
@@ -1100,7 +1100,7 @@ Yep, and actually the stuff that I found held up the least were the things that 
 It's I mean you look at it and it's still a piece of film history that is the thing that everybody remembers from that movie,
 
 [00:29:05] Adam:  
-right?
+Right?
 
 [00:29:05] Will:  
 But the thing that the thing that's good is the dancing at the end. Right when
@@ -1112,7 +1112,7 @@ the dancing at the end, his challenge to meet out inside the ballpark where he t
 Yeah,
 
 [00:29:15] Adam:  
-right. Those little moments. It earns all of its dramatic moments.
+Right. Those little moments. It earns all of its dramatic moments.
 
 [00:29:19] Will:  
 When Millie and Annie are working with Nuke pitching after the road, the failed road, like the road trip montage is so good.
@@ -1154,7 +1154,7 @@ He didn't. I know Jim Lovell wanted him to play.
 The thing is, is that Jim Lovell during Apollo 13 looked exactly like Kevin Costner.
 
 [00:29:55] Norm:  
-exactly right.
+Exactly right.
 
 [00:29:56] Adam:  
 No, I mean it was uncanny how much he looked like Kevin Costner.
@@ -1226,7 +1226,7 @@ Yeah,
 it's you know,
 
 [00:32:04] Adam:  
-yeah,
+Yeah,
 
 [00:32:04] Will:  
 it's such a yeah.
@@ -1340,7 +1340,7 @@ Yeah. Yeah. I mean, they're all kind of that Hudsucker Proxy comic book. Like th
 Yes,
 
 [00:33:50] Adam:  
-exactly.
+Exactly.
 
 [00:33:51] Norm:  
 Speaking of Succession, HBO, there was the Emmys last night, so we want to give a big shout out to
@@ -1349,7 +1349,7 @@ Speaking of Succession, HBO, there was the Emmys last night, so we want to give 
 Phoebe Waller-Bridge,
 
 [00:33:59] Norm:  
-exactly,
+Exactly,
 
 [00:33:59] Adam:  
 All three Emmys.
@@ -1394,7 +1394,7 @@ It's a little bits. I actually watched a lot of the Creative Arts Emmys.
 Oh,
 
 [00:34:26] Norm:  
-yeah,
+Yeah,
 
 [00:34:26] Adam:  
 The Shmamis.
@@ -1496,7 +1496,7 @@ I started a new podcast.
 Yes, I tweeted about it.
 
 [00:35:59] Will:  
-you did. Thank you so much.
+You did. Thank you so much.
 
 [00:36:00] Adam:  
 You're welcome.
@@ -1670,7 +1670,7 @@ They presented as a kid is a [unclear: loss].
 Right, right,
 
 [00:38:44] Norm:  
-right. Here, the
+Right. Here, the
 
 [00:38:46] Adam:  
 Homelander is is ambiguous for a while until you.
@@ -1817,7 +1817,7 @@ Yes,
 but I mean, you have no idea what Black Noir's intentions are. The arc between, sorry, Queen Maeve,
 
 [00:41:40] Adam:  
-yeah,
+Yeah,
 
 [00:41:40] Will:  
 and Starlight.
@@ -1829,7 +1829,7 @@ Oh, and Starlight, yes,
 Uh huh.
 
 [00:41:43] Adam:  
-yeah. Speaking of this, because it definitely feels like a psychological precursor, I'm really excited about the Watchmen coming up. Have you seen the trailer for it?
+Yeah. Speaking of this, because it definitely feels like a psychological precursor, I'm really excited about the Watchmen coming up. Have you seen the trailer for it?
 
 [00:41:54] Will:  
 I'm,
@@ -1874,7 +1874,7 @@ He's a visual director.
 I
 
 [00:42:23] Norm:  
-okay.
+Okay.
 
 [00:42:24] Will:  
 I like that movie a lot. I think it's very true. I think the ending for that is way better than the bad ending of the graphic novel.
@@ -1961,7 +1961,7 @@ Yeah,
 What? Yeah.
 
 [00:43:50] Will:  
-you just want to hit the next episode.
+You just want to hit the next episode.
 
 [00:43:51] Adam:  
 Oh god, I so want there.

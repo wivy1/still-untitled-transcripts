@@ -95,7 +95,7 @@ about the process. I mean, just so like all of this, all of these things we can'
 but the book, I guess you can talk a little bit more about because you know the title's out there, the cover's out there, people can pre order it. But that process of going through and publishing a book
 
 [00:02:25] Adam:  
-oh my god,
+Oh my god,
 
 [00:02:26] Norm:  
 what is that like? Like,
@@ -419,7 +419,7 @@ And all the trucks become the walls of the city.
 Oh,
 
 [00:12:38] Norm:  
-right. The containers don't leave because they all stay there, and they're all numbered and becomes reference. So one of the things we learned is they build out like there's the big tent, and they build out a technical tent, which is their workshop. It becomes like their makerspace, and that is all out of one truck, the number 54. And every tour, because they have like you know three or four of these touring shows that go around the world. The 54 truck is always the workshop in every single city.
+Right. The containers don't leave because they all stay there, and they're all numbered and becomes reference. So one of the things we learned is they build out like there's the big tent, and they build out a technical tent, which is their workshop. It becomes like their makerspace, and that is all out of one truck, the number 54. And every tour, because they have like you know three or four of these touring shows that go around the world. The 54 truck is always the workshop in every single city.
 
 [00:13:08] Adam:  
 Is that superstition or just?
@@ -446,10 +446,10 @@ That that all of their energy in logistics is based on knowing precisely what th
 Well, and when you're erecting a giant tent for 2,000 people, the four masts that's on one is for weather. Like they can detect they know
 
 [00:14:26] Adam:  
-oh wow
+Oh wow
 
 [00:14:26] Norm:  
-yeah so they that will be pulled to attract lightning if there's a storm. They know the tolerances for the tent right, and they'll you know cancel shows if need be. We had a big storm I think two weeks ago in San Francisco, and I think you know that is taken into consideration.
+Yeah so they that will be pulled to attract lightning if there's a storm. They know the tolerances for the tent right, and they'll you know cancel shows if need be. We had a big storm I think two weeks ago in San Francisco, and I think you know that is taken into consideration.
 
 [00:14:54] Adam:  
 The amount of technical wizardry involved in any Cirque du Soleil show is mind blowing, let alone a touring one.
@@ -458,7 +458,7 @@ The amount of technical wizardry involved in any Cirque du Soleil show is mind b
 Well, I think that's the thing that surprised me the most because I really only. Knew about the show from, and most people in America probably know about the show from it's the residencies in Vegas,
 
 [00:15:13] Adam:  
-yeah,
+Yeah,
 
 [00:15:13] Norm:  
 right. And there's definitely an assumption of what Cirque du Soleil is. Oh, it's a thing you do in Vegas. It's the fancy, very French Canadian show thing, and yeah, it is that. But it's also like the biggest production company in the world.
@@ -479,7 +479,7 @@ Yeah, and the way the shows are constructed, just being able to finally watch on
 Oh, very much,
 
 [00:16:16] Norm:  
-right? And you think there's a when they construct the show because they construct them every couple years. They look at well, what are the acts that can fit in this show and who is available? Because you're not going to like when you say you want the world class straps person or rings person or whatever it is. Like, there's only so many. One, if they're available, and then how do you incorporate what they do into something that is cohesive as a theme and has somewhat of a narrative? Because they all have like a narrative that goes through them, and then design something visually striking.
+Right? And you think there's a when they construct the show because they construct them every couple years. They look at well, what are the acts that can fit in this show and who is available? Because you're not going to like when you say you want the world class straps person or rings person or whatever it is. Like, there's only so many. One, if they're available, and then how do you incorporate what they do into something that is cohesive as a theme and has somewhat of a narrative? Because they all have like a narrative that goes through them, and then design something visually striking.
 
 [00:16:49] Adam:  
 So, speaking of this, I would like to. So, Jen is working on this new production in a specific capacity, and part of our cohort is Jon Marcu, who's one of the lead builders on MythBusters Junior. Jon Marcu has worked on all of the American Beastmaster and American Ninja Warrior.
@@ -554,10 +554,10 @@ So same script and everything. They just act it with different people in another
 Yeah,
 
 [00:19:49] Adam:  
-yeah. I mean, if you want the awkward American version, watch the very first episode of the American Office because it is the same script as the first episode of the British Office, and it doesn't work,
+Yeah. I mean, if you want the awkward American version, watch the very first episode of the American Office because it is the same script as the first episode of the British Office, and it doesn't work,
 
 [00:19:59] Norm:  
-right?
+Right?
 
 [00:20:00] Adam:  
 Right, it's just bizarre. It wasn't until
@@ -566,7 +566,7 @@ Right, it's just bizarre. It wasn't until
 The humor doesn’t transfer?
 
 [00:20:00] Adam:  
-what's that?
+What's that?
 
 [00:20:03] Jen:  
 The humor doesn't transfer.
@@ -599,7 +599,7 @@ And because they make all their own fabric,
 What?
 
 [00:21:14] Norm:  
-they dye their own fabric and they screen print everything themselves because they can't trust that the suppliers for their textiles will have the same color match when they need to revive something or repair something, you know, a decade later. And so they have
+They dye their own fabric and they screen print everything themselves because they can't trust that the suppliers for their textiles will have the same color match when they need to revive something or repair something, you know, a decade later. And so they have
 
 [00:21:30] Adam:  
 that is a lot of foresight.
@@ -746,7 +746,7 @@ It's Tom Wolfe.
 Tom Wolfe,
 
 [00:26:17] Jen:  
-yeah. Who he's writing about what like what is the right stuff? What does it take to be an astronaut? Like, what do you have? What type of personality? And so it starts off talking about because a lot of them were fighter pilots, so it starts off talking about the this really intense rigorous training that you have to go through as a fighter pilot and just how dangerous it is. And so he's talking about how they start off with a crew of like 20 people, this particular regiment, and just in training, they're not even in combat. Just in training, it is so dangerous. Like, if you make one little mistake, one little thing happens, and the crew whittles down to about eight people, and they keep going to funerals over and over again. And it's just like it's you're immediately invested, and it's like thrilling. And I haven't even gotten to the part about the astronauts yet, but I highly recommend it.
+Yeah. Who he's writing about what like what is the right stuff? What does it take to be an astronaut? Like, what do you have? What type of personality? And so it starts off talking about because a lot of them were fighter pilots, so it starts off talking about the this really intense rigorous training that you have to go through as a fighter pilot and just how dangerous it is. And so he's talking about how they start off with a crew of like 20 people, this particular regiment, and just in training, they're not even in combat. Just in training, it is so dangerous. Like, if you make one little mistake, one little thing happens, and the crew whittles down to about eight people, and they keep going to funerals over and over again. And it's just like it's you're immediately invested, and it's like thrilling. And I haven't even gotten to the part about the astronauts yet, but I highly recommend it.
 
 [00:26:57] Adam:  
 Wow.
@@ -851,10 +851,10 @@ It does, yeah. Yes.
 But in terms of dramatic portrayals,
 
 [00:29:31] Adam:  
-yes,
+Yes,
 
 [00:29:31] Norm:  
-yeah.
+Yeah.
 
 [00:29:31] Adam:  
 But I, I speaking back to the space program, I agree that it's sad that First Man didn't get any Oscar love. It's I don't know if you saw it.
@@ -950,7 +950,7 @@ I mean, that's the short story is the perfect nugget to adapt into a feature fil
 Yeah. Other awards movies. One thing I did get to see, Destroyer, which is Nicole Kidman,
 
 [00:32:25] Adam:  
-right?
+Right?
 
 [00:32:25] Norm:  
 Kind of gritty cop revenge movie. It reminded me a lot of Memento.
@@ -1121,7 +1121,7 @@ Yes,
 Jen and I got to go get some coffee
 
 [00:35:33] Norm:  
-yes
+Yes
 
 [00:35:34] Adam:  
 and get to work.
@@ -1151,7 +1151,7 @@ old films about cities you live in and because. Next time I go, I will watch tho
 When you go to Cleveland,
 
 [00:36:04] Norm:  
-yeah,
+Yeah,
 
 [00:36:04] Adam:  
 people love pointing out where they did all the Avengers filming.
@@ -1160,7 +1160,7 @@ people love pointing out where they did all the Avengers filming.
 Yes, Atlanta, I guess,
 
 [00:36:10] Adam:  
-exactly
+Exactly
 
 [00:36:10] Norm:  
 everywhere.
@@ -1169,7 +1169,7 @@ everywhere.
 Yeah,
 
 [00:36:10] Norm:  
-yeah. All right, thanks a lot. I'll see everyone. We'll see you next time.
+Yeah. All right, thanks a lot. I'll see everyone. We'll see you next time.
 
 [00:36:14] Jen:  
 Bye, guys.

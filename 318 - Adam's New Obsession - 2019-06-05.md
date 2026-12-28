@@ -53,7 +53,7 @@ Yeah,
 college lectures,
 
 [00:01:07] Will:  
-right?
+Right?
 
 [00:01:07] Norm:  
 Because they're so slow.
@@ -128,7 +128,7 @@ and of course you were there for BookCon, and the one thing I want to ask you ab
 My mom was there.
 
 [00:02:33] Norm:  
-was she signing?
+Was she signing?
 
 [00:02:34] Adam:  
 Well, so first of all, get to the Javits at BookCon, and the whole arrangements being run by my friend Alicia, who is our wonderful contact at New York Comic Con. That incredible team that makes New York Comic Con run like a watch is also they also run BookCon. So that was great in the lap of some good friends, and my mom spent the day with me that day, and yeah, she sat next to me while I was signing autographs, and several fans started asking her for an autograph in their book because that would be really great to get Adam’s mom
@@ -191,7 +191,7 @@ explain like me, like I'm five.
 Explain, like I’m five,
 
 [00:04:03] Will:  
-yeah, yeah, exactly.
+Yeah, yeah, exactly.
 
 [00:04:05] Adam:  
 And he's got a new book coming out in a couple of months that is the most outlandish ways to do things. I wish I could remember the title. We will look it up and put it in the notes.
@@ -470,7 +470,7 @@ Well, I needed to be able to get a hold of him.
 I mean, I guess that's true. I
 
 [00:12:03] Adam:  
-yeah.
+Yeah.
 
 [00:12:04] Will:  
 Wow. That is brutal
@@ -533,7 +533,7 @@ Adam doesn't play games.
 But I don't. I don't.
 
 [00:13:16] Will:  
-He has a Millipede machine. in the -.
+He has a Millipede machine in the -.
 
 [00:13:17] Adam:  
 That's it. Millipede is the only game I've ever played.
@@ -593,10 +593,10 @@ last year? The year before? It's very good.
 And it's so I went and looked up tips and tricks of professional Beat Saber competitors, and to be honest, here's where I'm not interested. So I watched a bunch of YouTube videos of people playing exceedingly hard levels on Expert Plus, and I found it just as Distancing, and as uninteresting to me as watching the other game that was just like this, which is Rock Band,
 
 [00:14:33] Will:  
-yeah,
+Yeah,
 
 [00:14:33] Adam:  
-right, very similar type of game.
+Right, very similar type of game.
 
 [00:14:35] Norm:  
 Yes, rhythm,
@@ -782,7 +782,7 @@ It would take all night long to charge the laptop to full, and then I'd have to 
 Yeah,
 
 [00:19:45] Adam:  
-yeah, it was a nightmare.
+Yeah, it was a nightmare.
 
 [00:19:46] Will:  
 Yeah, so they make travel ones that have the fast fast USB C charge, and then also like four USB A ports for your other. It's very good. Highly recommended.
@@ -791,7 +791,7 @@ Yeah, so they make travel ones that have the fast fast USB C charge, and then al
 I know that this week, since we all have that device and you're into it, I know we talked about potentially doing a rec room quest,
 
 [00:20:03] Adam:  
-yeah,
+Yeah,
 
 [00:20:03] Norm:  
 adventuring party.
@@ -866,7 +866,7 @@ So I don't know the Apple stuff, the Apple software, like I like the music stuff
 No, no, no. It just we will be built into their OS. So I don't know. the Windows side,
 
 [00:21:28] Will:  
-yeah. Hi, I’m a Windows user.
+Yeah. Hi, I’m a Windows user.
 
 [00:21:28] Adam:  
 That'll be interesting.
@@ -1106,7 +1106,7 @@ Sheen plays the angel. No.
 Oh,
 
 [00:27:48] Norm:  
-okay. Yes,
+Okay. Yes,
 
 [00:27:48] Adam:  
 Tennant plays the demon. Probably. Yeah,
@@ -1178,7 +1178,7 @@ Oh,
 awesome!
 
 [00:28:54] Adam:  
-I believe at noon on Thursday. I think I am still coming back from Vegas, but I am going to try and see if I can get there in time about fall, which I think comes out today. if I’m not incorrect.
+I believe at noon on Thursday. I think I am still coming back from Vegas, but I am going to try and see if I can get there in time about fall, which I think comes out today if I’m not incorrect.
 
 [00:29:04] Will:  
 It was on my Kindle last night when I went to bed.
@@ -1211,7 +1211,7 @@ I'm very excited.
 Do you need to read Reamde before this?
 
 [00:29:34] Adam:  
-No, no, they're totally separate stories. I mean, it's nice to have Reamde under your belt because the characters of Reamde are great, but it's not at all required to read. this.
+No, no, they're totally separate stories. I mean, it's nice to have Reamde under your belt because the characters of Reamde are great, but it's not at all required to read this.
 
 [00:29:43] Will:  
 Yeah, I'm going to hit the plot synopsis, I think, and just to refresh myself.
@@ -1238,7 +1238,7 @@ So I watched Wandering Earth. I was paging through Netflix the other day.
 Oh, the Chinese science fiction movie.
 
 [00:30:10] Will:  
-I was. paging.
+I was paging.
 
 [00:30:11] Adam:  
 Weta did all the spacesuits for that.
@@ -1256,7 +1256,7 @@ As the executive producer and presumably concept behind this Chinese produced sc
 from a Cixin, yeah, you're right, yeah,
 
 [00:30:27] Will:  
-yeah, yeah, and
+Yeah, yeah, and
 
 [00:30:28] Adam:  
 Cixin Liu,
@@ -1274,7 +1274,7 @@ Little rough around the edges.
 I am dying to watch it. I. Now that I realize it's on Netflix, now that you told me, I will go because,
 
 [00:30:47] Will:  
-yeah,
+Yeah,
 
 [00:30:47] Adam:  
 the trailer looks wonderful, and it's this is, I believe, if I am not incorrect, this is like the biggest film to come out of the Chinese film industry.

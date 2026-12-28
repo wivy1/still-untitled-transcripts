@@ -80,7 +80,7 @@ I mean, that that that is the one thing that is has is striking me. My daughter'
 Yes,
 
 [00:02:45] Will:  
-right. I remember going to kindergarten. I remember being scared walking in that door the first time. I remember being excited about playing with the toy kitchen at kindergarten. Right.
+Right. I remember going to kindergarten. I remember being scared walking in that door the first time. I remember being excited about playing with the toy kitchen at kindergarten. Right.
 
 [00:02:53] Adam:  
 And you remember your parents' reactions to those things too?
@@ -95,7 +95,7 @@ No, no.
 Yeah, no. That's the funny thing. Like I, I remember, like I sent my mom a note the morning after Christmas, and I was like, " Mom, I, you know, I just, I never really appreciated how hard you and Dad worked to make like Christmas a thing, because like Gina and I looked up at the end of the night on the 25th, and we're just like, man, I am, I feel like I've been kicked in the head like four or five times today, because you know we were up all night that night before putting stuff together, and and yeah, like like and then making food and having people over and the whole it was it's a lot,
 
 [00:03:24] Adam:  
-yeah,
+Yeah,
 
 [00:03:25] Will:  
 and you don't realize that until you're doing it for somebody else, and it's just it's a it's it has to be surreal to have humans that are spawned of you that you can have grown up conversations with, especially for Norm. I mean, you can't even imagine that.
@@ -284,7 +284,7 @@ Oh right, right, right.
 Yes,
 
 [00:08:58] Adam:  
-I trolled my kids once, and it was a good prank. which was we were watching, I think season four or five of American Idol.
+I trolled my kids once, and it was a good prank, which was we were watching, I think season four or five of American Idol.
 
 [00:09:06] Norm:  
 Oh, we remember this.
@@ -293,7 +293,7 @@ Oh, we remember this.
 Yeah,
 
 [00:09:07] Norm:  
-yeah, you tell the story.
+Yeah, you tell the story.
 
 [00:09:07] Adam:  
 I took them to L. A. , bought them tickets. I managed to get them tickets to the finale, and I didn't tell them about it till we were in front of the.
@@ -317,7 +317,7 @@ Good surprise.
 What's a lie that you remember your parents telling you, that you when, in the moment that you remember the moment you, discovered.
 
 [00:09:25] Will:  
-my parents didn't like aside from the big things that everybody lies about. My parents didn't really; they were pretty. I mean, I'm sure that we had a dog that got hit by a car or something.
+My parents didn't like aside from the big things that everybody lies about. My parents didn't really; they were pretty. I mean, I'm sure that we had a dog that got hit by a car or something.
 
 [00:09:37] Adam:  
 Yeah, no, I don't think so either. I we didn't even believe in. Many of the well, I guess there was a little soft agreement to believe in the Christmas lies.
@@ -365,7 +365,7 @@ Yeah,
 Fish butt cheeks.
 
 [00:10:27] Adam:  
-this is a great band.
+This is a great band.
 
 [00:10:28] Norm:  
 This is the kids' version of the fake calamari.
@@ -386,7 +386,7 @@ You know.
 No, this is not.
 
 [00:10:38] Norm:  
-there was a whole Washington Post or New York Times story where they tested the people were selling. Counterfeit calamari, but it's really
+There was a whole Washington Post or New York Times story where they tested the people were selling. Counterfeit calamari, but it's really
 
 [00:10:46] Will:  
 like intestines,
@@ -431,7 +431,7 @@ Okay.
 The problem with the left ear is this, and it's
 
 [00:11:09] Will:  
-oh, that'll make you crazy.
+Oh, that'll make you crazy.
 
 [00:11:10] Adam:  
 Oh yeah,
@@ -509,7 +509,7 @@ Oh God! In the snow, what in the like in the cold?
 In the cold,
 
 [00:13:05] Norm:  
-yeah.
+Yeah.
 
 [00:13:05] Adam:  
 And so it's a documentary about two different attempts at this climb.
@@ -665,7 +665,7 @@ And so the preparation for El Cap was two years, not because he didn't think he 
 Not just the mountain, and it's not just his hands and his body, but it's also he's fighting his Dunning Kruger and knows knows what he's not capable of. Right.
 
 [00:20:22] Adam:  
-Here's a tweet from a couple weeks ago: The first rule of Dunning Kruger. Club is that you don't know you're in Dunning-Kruger Club. Oh boy! Hey Mythbusters, Yeah. when is this going to go up?
+Here's a tweet from a couple weeks ago: The first rule of Dunning Kruger. Club is that you don't know you're in Dunning-Kruger Club. Oh boy! Hey Mythbusters, Yeah. When is this going to go up?
 
 [00:21:21] Norm:  
 This is going to go up today. Okay, Mythbusters Junior.
@@ -674,7 +674,7 @@ This is going to go up today. Okay, Mythbusters Junior.
 Congratulations!
 
 [00:21:24] Adam:  
-Thank you. Yeah, yeah. Mythbusters Junior. premiered last night at nine on Discovery. I’m sorry. On Science Channel, it's check your local listings. It will air again this weekend.
+Thank you. Yeah, yeah. Mythbusters Junior premiered last night at nine on Discovery. I’m sorry. On Science Channel, it's check your local listings. It will air again this weekend.
 
 [00:21:34] Will:  
 So I don't get Science Channel as I discovered last night as a Hulu TV subscriber.
@@ -725,7 +725,7 @@ like
 and they show that enthusiasm which is infectious. But at the same time, they're also doing the work,
 
 [00:23:23] Adam:  
-yeah,
+Yeah,
 
 [00:23:23] Norm:  
 and doing the driving and doing really impressive things. So that was really cool that it tapped into both those.
@@ -842,7 +842,7 @@ Right. Oh my god.
 Or and we won't get all the data for what I think they said two years is what it's coming in at like 300 baud or whatever the speed of the deep space network is in that range. God. Yeah,
 
 [00:27:31] Adam:  
-wow!
+Wow!
 
 [00:27:31] Will:  
 The patience of people who are in charge of the JPL folks who drive robotic explorers is astounding to me.
@@ -914,13 +914,13 @@ I ignore the third act, just like I ignore all the other Raiders films.
 There's other Raiders films,
 
 [00:28:37] Adam:  
-exactly.
+Exactly.
 
 [00:28:37] Norm:  
 I did watch. It was interesting exercise. I watched both the original, I think 1940s, '70s, Murder on the Orient Express,
 
 [00:28:49] Adam:  
-oh yeah,
+Oh yeah,
 
 [00:28:49] Norm:  
 and the Kenneth Branagh one, just as a point of comparison.
@@ -1010,7 +1010,7 @@ Oh, hey, we got to the end of the Americans.
 Oh,
 
 [00:30:26] Norm:  
-oh, okay.
+Oh, okay.
 
 [00:30:27] Will:  
 Did the Americans win?
@@ -1283,7 +1283,7 @@ No.
 No.
 
 [00:35:18] Norm:  
-it's the stroller and deep sleep moment.
+It's the stroller and deep sleep moment.
 
 [00:35:20] Will:  
 I watch; I watch the entire run of Always Sunny. I think.
@@ -1331,7 +1331,7 @@ Stay tuned for more awesome stuff. We got a lot of stuff.
 Oh, hey! The just before we started the podcast, the Blade Runner blimp. Now that we've revealed it,
 
 [00:36:00] Norm:  
-yes,
+Yes,
 
 [00:36:01] Adam:  
 it just went home. It's now in my office at home, and I am gonna, I’m setting it up.

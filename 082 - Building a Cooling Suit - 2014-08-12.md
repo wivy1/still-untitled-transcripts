@@ -11,7 +11,7 @@ Ah, My keys. Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:11] Adam:  
 After Comic Con, I got the order all mixed up.
@@ -50,7 +50,7 @@ What else did you guys do after we pod? Like, I left pretty much after the podca
 That was so much fun watching Jamie just walk and say, " Sure,
 
 [00:00:51] Norm:  
-yes, okay."
+Yes, okay."
 
 [00:00:52] Adam:  
 That could not have gone more entertainingly.
@@ -68,7 +68,7 @@ Oh, definitely most, but there were definitely some that were like, " Oh man, th
 Oh, my God, that’s hilarious,
 
 [00:01:20] Norm:  
-because you were walking right next to him.
+Because you were walking right next to him.
 
 [00:01:21] Will:  
 I was walking right next to him.
@@ -89,7 +89,7 @@ I wasn't. I looked at the Sam Jackson. Was like, man, that looks a lot like Sam 
 We talk about cosplay. We talked a little about this when we did the Comic Con podcast. But at our party, I was talking to some of the RPF guys, and they were like having real conversations about who they could be. You know, when the thought process of picking their next cosplay,
 
 [00:01:39] Adam:  
-right?
+Right?
 
 [00:01:39] Norm:  
 Because it's both of it. It's from a engineering of the costume standpoint, and also who do they look like? So, like. Right, my friend Keith, he came up, said, " Does covered his eyes, like red mist? Can you see red mist here? Cover his face? No, it's all in the eyes. It's all in the eyes." And so it's really interesting that process of you know when you watch a movie, I can do that.
@@ -116,7 +116,7 @@ Well, you know, when I grew up, Batman occasionally had a beard. That's when Alf
 Alfred would -
 
 [00:02:52] Will:  
-wait. What?
+Wait. What?
 
 [00:02:53] Adam:  
 Alfred would have? Alfred had a mustache. And every now and then, in the original Batman series,
@@ -128,10 +128,10 @@ Alfred would have? Alfred had a mustache. And every now and then, in the origina
 66 series, Alfred would put on the bat suit to like,
 
 [00:03:03] Norm:  
-and it's how they would get away with the Bruce Wayne being in the same room as Batman. Like Bruce Wayne would get kidnapped,
+And it's how they would get away with the Bruce Wayne being in the same room as Batman. Like Bruce Wayne would get kidnapped,
 
 [00:03:07] Adam:  
-right? Right.
+Right? Right.
 
 [00:03:07] Norm:  
 And Alfred - oh, he’s Alfred all along. Interesting. Just like Cesar Romero. Oh my god. Joker with the mustache.
@@ -149,7 +149,7 @@ And we get a lot of feedback on videos, but usually it's all over the place. The
 yes,
 
 [00:03:36] Will:  
-was a, I think you said one of the more comfortable walks you've ever done.
+Was a, I think you said one of the more comfortable walks you've ever done.
 
 [00:03:39] Adam:  
 Absolutely.
@@ -236,7 +236,7 @@ And being cool in the suits is a real concern. It is a real concern because, I m
 So,
 
 [00:06:44] Norm:  
-the one thing we didn't talk about was on the video, at least, was ventilation, the circulation not functioning for the purpose of that walk.
+The one thing we didn't talk about was on the video, at least, was ventilation, the circulation not functioning for the purpose of that walk.
 
 [00:06:53] Adam:  
 Well, and that was just that was the aliens I built. I finished two alien suits and they both shorted out in the same exact way, which was, there are two switches on the side of the backpack that that are in the original prop, big Lucas electric toggle switches.
@@ -245,7 +245,7 @@ Well, and that was just that was the aliens I built. I finished two alien suits 
 They're red red with the flippy top. Or
 
 [00:07:11] Adam:  
-no, no, no, no, they're black. Yeah, black toggles, and one of them does the backpack lights and the other does the fan. And for some reason, the backpack lights worked and the helmet lights worked. I turn on the fan, everything shorted, and it was time to walk. We were behind schedule already. It was just I got to take it.
+No, no, no, no, they're black. Yeah, black toggles, and one of them does the backpack lights and the other does the fan. And for some reason, the backpack lights worked and the helmet lights worked. I turn on the fan, everything shorted, and it was time to walk. We were behind schedule already. It was just I got to take it.
 
 [00:07:33] Will:  
 Well, and but you had talked about walking with the fan off so that the helmet would fog up, so you'd look like Kane when he had the face hugger on.
@@ -257,7 +257,7 @@ But I could have turned the fan on and the helmet would have stayed fogged.
 Okay,
 
 [00:07:39] Adam:  
-with the fog that with the degree to which it was foggy, that would have helped significantly.
+With the fog that with the degree to which it was foggy, that would have helped significantly.
 
 [00:07:48] Will:  
 When you took that helmet off and I stuck my hand up inside it to hold it felt like a swamp.
@@ -272,13 +272,13 @@ Yeah.
 Also, I will say that one of the difficulties with helmets fans on that degree is they're noisy, and when you are hot and it's hard to see, and all of a sudden noise comes in, it actually really increases the feeling of claustrophobia. I don't get claustrophobic, but it can be quite unpleasant to be in a big crowd and not feel like you can see anyone or hear them or talk to them
 
 [00:08:24] Norm:  
-because you are 20 minutes away from being back in the room.
+Because you are 20 minutes away from being back in the room.
 
 [00:08:27] Adam:  
 Exactly,
 
 [00:08:28] Norm:  
-so you need to exactly save energy for the walk out and the walk back.
+So you need to exactly save energy for the walk out and the walk back.
 
 [00:08:31] Adam:  
 So that was another thing. I think this is a long way of saying I have seriously considered that a project I'd like to tackle this year is a wearable refrigeration unit.
@@ -311,10 +311,10 @@ It’s true.
 It's. I think we can build a like waist-mounted belt-sized thing that we can then use modularly using like because the other thing is we don't want to use you don't want to use like a like dry ice or some sort of something that's super cold that you can't control the temperature of
 
 [00:10:22] Adam:  
-right
+Right
 
 [00:10:22] Will:  
-because then you can actually give yourself hypothermia which would be much worse than overheating.
+Because then you can actually give yourself hypothermia which would be much worse than overheating.
 
 [00:10:52] Adam:  
 And frankly, when I've used dry ice to cool down tubing systems, we couldn't run water in there; it freezes it too quickly. You'd actually probably use alcohol and then. That actually has its own concerns. Of a leaky alcohol system could cause vapors, stuff like that. Frank believes that we could do an alcohol refrigeration unit where you pressurize and do the pressure drop to get extra cooling out of the alcohol.
@@ -326,7 +326,7 @@ So I think that's a lot harder.
 Yeah,
 
 [00:11:17] Will:  
-because then you have a then you can't use low pressure tubing.
+Because then you have a then you can't use low pressure tubing.
 
 [00:11:17] Adam:  
 You're thinking a Peltier.
@@ -335,7 +335,7 @@ You're thinking a Peltier.
 Yeah, I think a Peltier with just normal like that small gauge refrigerator tubing,
 
 [00:11:23] Adam:  
-yeah,
+Yeah,
 
 [00:11:23] Will:  
 hooked up to one of your cool shirts. And I think then what we can do is put a thermocouple inside the loop to measure the temperature of the liquid.
@@ -377,7 +377,7 @@ So, Nerd HQ runs a parallel Shadow Comic Con.
 Really,
 
 [00:12:15] Adam:  
-they really do.
+They really do.
 
 [00:12:22] Norm:  
 Dark Comic Con.
@@ -389,7 +389,7 @@ They set up at Petco Park, and Zach Levi just brought in a string of panels over
 Well, so
 
 [00:13:24] Norm:  
-just a duct tape and ice pack.
+Just a duct tape and ice pack.
 
 [00:13:25] Adam:  
 Yeah, and then right there at the base of your spine. Look, I think anything would have helped me in that. In that suit.
@@ -401,7 +401,7 @@ Yeah, I mean, one of the other things that people mentioned that's come up a lot
 Yes,
 
 [00:13:31] Will:  
-which was enough to do it.
+Which was enough to do it.
 
 [00:13:31] Adam:  
 Well, it actually turns -
@@ -425,7 +425,7 @@ But I did read a study recently in the last year or so where scientists were lik
 Constrict,
 
 [00:15:06] Adam:  
-yeah. So apparently, the method that works, if I remember correctly, is the hands under the slightest vacuum, a slight amount of negative pressure, really, with cool water running through them, and it's like it has real implications for hypothermia patients and for people who are overheating. That you can adjust the body temperature very rapidly using this method
+Yeah. So apparently, the method that works, if I remember correctly, is the hands under the slightest vacuum, a slight amount of negative pressure, really, with cool water running through them, and it's like it has real implications for hypothermia patients and for people who are overheating. That you can adjust the body temperature very rapidly using this method
 
 [00:15:27] Will:  
 And in a controlled manner. Maybe we need to put the thermocouple on you, not in the water loop.
@@ -440,7 +440,7 @@ We can try. I mean, the neat thing is if we do it over the course of the year, I
 You want something that's interchangeable with Chewie and
 
 [00:15:50] Adam:  
-yeah, yeah, yeah, yeah, absolutely. And now I got to start figuring out what to wear for next year's Comic Con.
+Yeah, yeah, yeah, yeah, absolutely. And now I got to start figuring out what to wear for next year's Comic Con.
 
 [00:15:50] Will:  
 Oh, any hints?
@@ -449,10 +449,10 @@ Oh, any hints?
 I really, I have, I there's a couple things I've got on the burner. Whether they work for next year's Comic Con or not, I'm not positive. But let's see. There's two things right on the burner up front, but there's also a couple of longer dormant projects that have been sitting off to the side that I haven't gotten to. But then there's also like, what's the overall theme? You know, what do I want to do? I feel like this year's Comic Con was so successful. It's not like I want to top it, but I want to try something different. I want to point out there's a comment that I that came across Twitter a few days ago, and it's it bears just repeating. I mentioned in one of the interviews that Comic Con is is such a great space for cosplay in a safe environment. Now, somebody pointed out that I said that as a man,
 
 [00:16:56] Will:  
-yeah, as a middle aged white male,
+Yeah, as a middle aged white male,
 
 [00:16:56] Adam:  
-as a middle aged white male. So I have the privilege of feeling safe all over the place. And it's not so cut and dry for the women who dress up and go to places like Comic Con.
+As a middle aged white male. So I have the privilege of feeling safe all over the place. And it's not so cut and dry for the women who dress up and go to places like Comic Con.
 
 [00:17:11] Will:  
 And actually, there were some incidents this year.
@@ -644,7 +644,7 @@ Well, I mean, you can do that face under a bunch of different circumstances. The
 It's a good
 
 [00:25:02] Norm:  
-never take the coins.
+Never take the coins.
 
 [00:25:03] Adam:  
 What's that?
@@ -671,7 +671,7 @@ Yeah.
 tchotchkes and -
 
 [00:25:30] Adam:  
-it's. I mean, it's still there's still a huge amount of saturation marketing, but I think the culture felt a little bit the overall Comic Con felt a little bit less. We are marketing at you, and a little more like this is our thing.
+It's. I mean, it's still there's still a huge amount of saturation marketing, but I think the culture felt a little bit the overall Comic Con felt a little bit less. We are marketing at you, and a little more like this is our thing.
 
 [00:25:44] Will:  
 Well, and this year, I mean, I know Superman versus Batman's coming, but it seemed like when you walked around the big studio booths, it was less. Hey, here is what this year's movie is going to be amazing, and here is some stuff that we think you guys think will think is awesome that we pulled from the vaults.
@@ -683,7 +683,7 @@ It was crazy.
 Oh my god, it was -
 
 [00:26:01] Adam:  
-amazing! The amount of reference material there for cosplayers with all the bat suits and all the beautiful custom done art bat suits and the Joker masks was that was insane. I took a couple hundred photos of all that stuff.
+Amazing! The amount of reference material there for cosplayers with all the bat suits and all the beautiful custom done art bat suits and the Joker masks was that was insane. I took a couple hundred photos of all that stuff.
 
 [00:26:15] Will:  
 Well, Marvel had good. I mean, they had stuff from Guardians of the Galaxy, but they had other good stuff as well. I mean, it was a good oh walk around and look at stuff on the floor here.
@@ -746,7 +746,7 @@ Oh yes, I took pictures of those guys. Those guys were hilarious.
 It’s a slope -
 
 [00:27:41] Adam:  
-when they took the helmets off and they had the.
+When they took the helmets off and they had the.
 
 [00:27:44] Will:  
 Oh, I didn't see the helmets off.
@@ -755,10 +755,10 @@ Oh, I didn't see the helmets off.
 Yeah, yeah, yeah. There
 
 [00:27:46] Will:  
-was. They're
+Was. They're
 
 [00:27:46] Adam:  
-very funny.
+Very funny.
 
 [00:27:47] Will:  
 Very funny. Yeah, it's like the walk around costume is good. I always assume anybody that's in a walk around looking costume with just like normal normalish clothes and a mask, but a pretty good mask. Moderately good, maybe not too good. I always assume that's Robert Downey Jr. or Kevin Smith. If they're my size or bigger,
@@ -827,7 +827,7 @@ Oh, Immortal Mask made it.
 Like everybody. Is a friend of Frank Ippolito’s.
 
 [00:28:57] Will:  
-yeah, of course. This is when you're walking around Comic Con with Frank, then it's just like yeah.
+Yeah, of course. This is when you're walking around Comic Con with Frank, then it's just like yeah.
 
 [00:29:01] Adam:  
 Did we drift for another 15 minutes?
@@ -845,16 +845,16 @@ Oh, I didn't see them.
 Without the helmets on, they were just they looked fantastic, and it was just.
 
 [00:29:15] Will:  
-they were in your gallery, right?
+They were in your gallery, right?
 
 [00:29:16] Adam:  
 Yeah, yeah, and it was just like we're badass. That seemed to be the main theme. Am I right? Yeah,
 
 [00:29:16] Norm:  
-yeah,
+Yeah,
 
 [00:29:16] Adam:  
-that's good. That gallery, man, I lost like two and a half hours to that gallery.
+That's good. That gallery, man, I lost like two and a half hours to that gallery.
 
 [00:29:28] Will:  
 Click, Click, click, click, click, click, click, click, click, click, click. There's a thumbnail view in the top left.
@@ -884,7 +884,7 @@ Hobbit, yeah.
 Um,
 
 [00:29:44] Adam:  
-what’s the Hobbit?
+What’s the Hobbit?
 
 [00:29:46] Will:  
 It's like that fourth Indiana Jones movie.
@@ -917,7 +917,7 @@ Oh my goodness!
 This so
 
 [00:30:19] Norm:  
-don't reveal too much.
+Don't reveal too much.
 
 [00:30:20] Will:  
 Next week we'll talk about this next week.

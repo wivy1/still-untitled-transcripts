@@ -158,7 +158,7 @@ There's some reason that they're not prioritizing it because those algorithms ex
 Well, yeah, I would like to have a little bit more choice in. Choosing the algorithms,
 
 [00:05:56] Adam:  
-yes.
+Yes.
 
 [00:05:56] Kevin:  
 There was, like okay, I'm today. Let me give you some more options. Where today I want a little bit more randomness, or I want to be incognito, or I want to pretend I'm someone else today.
@@ -194,7 +194,7 @@ Totally.
 For the accelerant that it's doing to culture and learning, I think maybe in 50 years from now, people look back and point to this time saying, " You guys had no idea the role that this YouTube verse is doing in terms of being able to accelerate learning and how things are learned, and not just you know a new welding techniques, but Science,
 
 [00:07:00] Adam:  
-absolutely
+Absolutely
 
 [00:07:01] Kevin:  
 technical stuff.
@@ -206,7 +206,7 @@ The number of, and I find myself really invigorated by the sheer generosity of i
 [unclear: Right, it’s the yeah, it’s it’s / Right. Leaking faucet. Yeah, it’s, it’s].
 
 [00:07:36] Norm:  
-it's the Library of Alexandria.
+It's the Library of Alexandria.
 
 [00:07:36] Kevin:  
 It is
@@ -236,7 +236,7 @@ Oh man!
 And then this is the way you learn. Like if you want to know millimeter wave beamforming in 5G, this is where you go to look for a journal club report on YouTube. So it's not just the making, which is certainly accelerating, but even in the scientific and technical world, if you want to learn about a new paper, you see the person giving the presentation, reading the paper, and then discussing it. So it's a huge underappreciated catalyst
 
 [00:09:01] Adam:  
-totally
+Totally
 
 [00:09:01] Kevin:  
 for increasing the speed at which we're learning as a human species,
@@ -284,7 +284,7 @@ Oh, do they?
 So sites.
 
 [00:10:11] Norm:  
-it looks like it was written this past year, but it was probably written five years ago.
+It looks like it was written this past year, but it was probably written five years ago.
 
 [00:10:16] Kevin:  
 [unclear: Underhanded / That’s underhanded]. [unclear: ∅ / Yeah].
@@ -404,7 +404,7 @@ Right, but like even watching the making of, I like to see all the designs that 
 That's something I love about over the past couple of dozen years. Has been a Almost every big aesthetic film, usually like Star Wars or special effects or Guillermo del Toro films, comes out with a commensurate book, The Art of, and that will often show you the iterative journey of how many hundreds of drawings Mike Mignola and all the art department made for Hellboy villains,
 
 [00:15:16] Kevin:  
-right?
+Right?
 
 [00:15:17] Adam:  
 And the incredible path that they went down to come to the ones that they did. I love watching that.
@@ -449,13 +449,13 @@ Yeah,
 Kevin, you also publish books. You've written books. You got a new book, Recomendo.
 
 [00:19:16] Kevin:  
-Yeah, I have a little book, Recomendo, which is the accumulation of a weekly newsletter that Mark Frauenfelder, boing boing, and Claudia, my assistant, and I put out. It's the funnest thing we do because it's coming from a newsletter called Recomendo, one M, which is a free newsletter of our six recommendations of cool stuff that week. Could be a tool, could be a destination, museum, could be something we heard, a movie, a tip, anything great. that we that week we recommend. And we made a little publish on demand book. So this is exploring the Amazon technology of print on demand. So when you order the book, they print the book for you.
+Yeah, I have a little book, Recomendo, which is the accumulation of a weekly newsletter that Mark Frauenfelder, boing boing, and Claudia, my assistant, and I put out. It's the funnest thing we do because it's coming from a newsletter called Recomendo, one M, which is a free newsletter of our six recommendations of cool stuff that week. Could be a tool, could be a destination, museum, could be something we heard, a movie, a tip, anything great that we that week we recommend. And we made a little publish on demand book. So this is exploring the Amazon technology of print on demand. So when you order the book, they print the book for you.
 
 [00:20:00] Adam:  
 Yeah,
 
 [00:20:00] Kevin:  
-right then.
+Right then.
 
 [00:20:01] Adam:  
 Oh, that's great!
@@ -491,7 +491,7 @@ Yes.
 Even as a teenager,
 
 [00:21:00] Kevin:  
-right?
+Right?
 
 [00:21:00] Adam:  
 And I know you worked on. The Whole Earth Catalog, with Stewart and Wired. And I love the fact that these exercises of yours are always to me. They always sort of give me a wider picture of the world of the possible.
@@ -530,7 +530,7 @@ Well that whole category. I mean, that's what I love about cool tools and Recome
 Right,
 
 [00:22:15] Norm:  
-right, and if you are looking, if you know that you need something in a category, I am going to go there and I am going to find the best. But these open my eyes up to possible things, whole categories that I didn’t know existed and doesn't need to be the best. It's just this is a good, good enough, and it's great.
+Right, and if you are looking, if you know that you need something in a category, I am going to go there and I am going to find the best. But these open my eyes up to possible things, whole categories that I didn’t know existed and doesn't need to be the best. It's just this is a good, good enough, and it's great.
 
 [00:22:38] Adam:  
 It also reminds me of the pleasure of being a kid and flipping through the sharper image catalog when it was a real catalog, not just all sharper image branded stuff. And then a couple years later, when I discovered American Science and Surplus.
@@ -542,7 +542,7 @@ Yes.
 And then a couple years after that, when I discovered Archie McPhee,
 
 [00:22:56] Kevin:  
-right,
+Right,
 
 [00:22:57] Adam:  
 and just the. All of the possibilities.
@@ -584,7 +584,7 @@ Amazing,
 and that's ethos, of course, that we'll see a lot of this weekend because
 
 [00:26:17] Adam:  
-absolutely
+Absolutely
 
 [00:26:17] Adam:  
 because Maker Faire.
@@ -821,7 +821,7 @@ I know. I know.
 At the workshop,
 
 [00:34:59] Adam:  
-yeah, having she's having her own adventure there. I cannot wait. To see the result of that.
+Yeah, having she's having her own adventure there. I cannot wait. To see the result of that.
 
 [00:35:04] Norm:  
 Thank you so much, Kevin.

@@ -200,7 +200,7 @@ Oh, oh, you're going to be in New York this week. Oh, let's. Well I asked. I ask
 Also, let's be clear because there were a bunch of articles that just came out over the weekend about the people who are doing like the Uber for the skies, doing helicopters from Midtown to JFK in six minutes, but it's $200 each way, and also it goes like 80. Like gallons per you know per hour,
 
 [00:04:07] Adam:  
-right? Yeah.
+Right? Yeah.
 
 [00:04:07] Norm:  
 Like the Onewheel is the smarter way to get around New York than if you're frustrated by cars.
@@ -230,7 +230,7 @@ Yeah. And it's so for our team, it was actually really helpful because I could m
 But do you think those people thought you were an Adam Savage cosplayer? Or do you think they thought? Do you think they
 
 [00:05:12] Adam:  
-no no no no? They would say, " Hey, Adam."
+No no no no? They would say, " Hey, Adam."
 
 [00:05:13] Will:  
 Okay.
@@ -284,7 +284,7 @@ And just those like windy paved roads in Central Park with no people on them
 Really?
 
 [00:06:30] Will:  
-would be the best for that kind of
+Would be the best for that kind of
 
 [00:06:32] Adam:  
 so incredible. And because it was raining, just not another human being in sight for 40 minutes, it was transformative.
@@ -365,7 +365,7 @@ Then we, before even going to New York Comic Con, we hit two places. One was the
 dude. Dude. So in 1981, when I saw Excalibur with my dad and said I became obsessed with armor, my dad was like, " Well, we should go see the armor at the Metropolitan Museum of Art." And I'm like, " Suddenly, museums are interesting to me." Are you serious, Father? They have armor there, and he's like, " Yeah, they have a room with armor," and I didn't know what I pictured, but if you walk into the armor room at the Met and you see those four mounted on horseback knights with mount with horses also wearing armor,
 
 [00:09:12] Will:  
-wow!
+Wow!
 
 [00:09:12] Adam:  
 In the center of the room, I walked into that room at 14, and that started a lifelong love affair with armor. Wow.
@@ -410,7 +410,7 @@ European history is really foggy.
 Okay? Yeah, yeah, six months of pretending to be at college
 
 [00:10:17] Adam:  
-exactly. Yeah, and there was no liberal arts requirement at Tisch.
+Exactly. Yeah, and there was no liberal arts requirement at Tisch.
 
 [00:10:21] Will:  
 Yeah, of course.
@@ -500,7 +500,7 @@ You trained a horse to run blind.
 I mean, a lot of horse stuff is designed to keep the horse from having the appropriate inputs to have a smart decision for the horse,
 
 [00:13:21] Adam:  
-right?
+Right?
 
 [00:13:21] Will:  
 Yeah, the reason when they're in racers, they always have blinders on it so they can't see the horses on their periphery because they'll swerve away.
@@ -515,7 +515,7 @@ That’s really nice.
 Yeah.
 
 [00:13:52] Will:  
-it's always lovely to find out when. Well, I mean, because it's not like you've been formally trained in this stuff.
+It's always lovely to find out when. Well, I mean, because it's not like you've been formally trained in this stuff.
 
 [00:13:56] Adam:  
 No, I am a serial dilettante. So to find out that I actually have joined, I gathered some expertise is always fascinating to me.
@@ -596,7 +596,7 @@ Yeah, so they were building. Yeah. We could, did. We covered their builds on a v
 an engineer, like a seated engineer. Oh, oh, yeah, yeah,
 
 [00:15:34] Adam:  
-yeah.
+Yeah.
 
 [00:15:35] Will:  
 Wow.
@@ -632,7 +632,7 @@ I have not heard tell of that. And frankly, if you out there listening to this k
 Yeah.
 
 [00:16:42] Adam:  
-he was terrified. And the fact is, he shouldn't have been, and he had no reason to be. What that high school did was absolutely a transformative work of art that falls deeply in the red hot beating center of fair use. And it's great for us to culturally know what that means and how much latitude one can have within that space because we should like to. These kids learned a tremendous amount by recapitulating this amazing piece of culture.
+He was terrified. And the fact is, he shouldn't have been, and he had no reason to be. What that high school did was absolutely a transformative work of art that falls deeply in the red hot beating center of fair use. And it's great for us to culturally know what that means and how much latitude one can have within that space because we should like to. These kids learned a tremendous amount by recapitulating this amazing piece of culture.
 
 [00:17:10] Will:  
 I mean, that's the thing. One of the ways that you can understand both the making side and the cultural impact side of something is by recreating it. I mean, you've talked about that a ton. We've talked about how
@@ -698,7 +698,7 @@ Oh yeah,
 you think
 
 [00:19:51] Adam:  
-absolutely.
+Absolutely.
 
 [00:19:52] Will:  
 Chestburster,
@@ -791,7 +791,7 @@ Old feeling in you.
 Yeah, And it's a little bit of stress.
 
 [00:21:42] Adam:  
-it smells everything.
+It smells everything.
 
 [00:21:42] Norm:  
 Yes,
@@ -896,13 +896,13 @@ That's awesome.
 and I think it was I did Moonwatcher's face,
 
 [00:23:22] Will:  
-okay,
+Okay,
 
 [00:23:22] Adam:  
 with Jack Aubrey's uniform from Master and Commander. So I guess I was the educated ape,
 
 [00:23:28] Will:  
-okay.
+Okay.
 
 [00:23:28] Norm:  
 And that was the right day to do it because then it was packed. The rest of the days, no face, of course, was the big costume you'd been working on for weeks.
@@ -914,7 +914,7 @@ That was Friday.
 We had alluded to it many times on this podcast, and everything worked.
 
 [00:23:40] Adam:  
-do you know that we put up on Twitter a photograph of I workshopped no face's jaw mechanism in foam core before I built it in aluminum, and then I had to build it three more two more times in aluminum. But the once I made the foam core mockup and I saw that I had the right size, I then cut it all apart and threw it on the ground, and we took a picture of the detritus.
+Do you know that we put up on Twitter a photograph of I workshopped no face's jaw mechanism in foam core before I built it in aluminum, and then I had to build it three more two more times in aluminum. But the once I made the foam core mockup and I saw that I had the right size, I then cut it all apart and threw it on the ground, and we took a picture of the detritus.
 
 [00:24:04] Will:  
 And somebody sussed it out.
@@ -935,7 +935,7 @@ They Sherlock Holmesed it.
 Yeah.
 
 [00:24:21] Will:  
-they got right down to it.
+They got right down to it.
 
 [00:24:22] Adam:  
 It was really, I was almost annoyed,
@@ -977,7 +977,7 @@ you can spoil it. Go ahead.
 Okay, so the food,
 
 [00:25:27] Adam:  
-yeah,
+Yeah,
 
 [00:25:27] Will:  
 the food that that Jen and Mel made is like the costume's great. It's amazing. It's wonderful. Yada yada. The food is exceptional.
@@ -1196,7 +1196,7 @@ Wow, and then she lined it up,
 and then she lined it up before sewing the costume together, and got this seriously like movie quality texture look to store bought fabric for her Hela costume. It was perfect.
 
 [00:32:33] Will:  
-this is how they do the latex. I mean, with the latex, they just print the. I mean, sorry, with the lycra costumes, they print the patterns on the costume.
+This is how they do the latex. I mean, with the latex, they just print the. I mean, sorry, with the lycra costumes, they print the patterns on the costume.
 
 [00:32:39] Adam:  
 In advance. They screen print the patterns in a dimensional ink.
@@ -1217,7 +1217,7 @@ Um. Yes. So this is Beverly also somebody else that we talked to whose name esca
 gold helmet Oh, yes, yes, yes, yes. Regan of Cowboy Crunchies
 
 [00:33:04] Adam:  
-yes Regan was phenomenal Regan and Scone were a couple they cosplayed together as two different characters and Regan's headdress
+Yes Regan was phenomenal Regan and Scone were a couple they cosplayed together as two different characters and Regan's headdress
 
 [00:33:13] Will:  
 this is a Hela headdress or
@@ -1226,7 +1226,7 @@ this is a Hela headdress or
 no no no no for a totally different character had layered textures, and what she'd done was she'd cut each layer out of like one millimeter sticky backed craft foam on the Cricut,
 
 [00:33:28] Will:  
-oh,
+Oh,
 
 [00:33:28] Adam:  
 and then layered them over each other, and then painted them gold, and it was
@@ -1316,7 +1316,7 @@ And I, the generosity is something that just it seeps through every pore of the 
 It was always one of the most fun parts of a tested event when people would come in costume and you could ask them how what they did it because well how that how they made it because the stories are always great and you always learn something new because somebody in their garage they're like people are figuring out new stuff all the time
 
 [00:37:23] Adam:  
-totally.
+Totally.
 
 [00:37:23] Will:  
 And It's really, really amazing.
@@ -1442,7 +1442,7 @@ All right.
 And on that note,
 
 [00:40:51] Will:  
-yeah, see you guys next week, I guess.
+Yeah, see you guys next week, I guess.
 
 [00:40:52] Adam:  
 See you guys. Yeah.

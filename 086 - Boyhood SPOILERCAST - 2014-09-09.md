@@ -20,7 +20,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:11] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:12] Will:  
 Ah, it's just like old times.
@@ -35,10 +35,10 @@ You, we talked about dream props ages ago.
 Yes.
 
 [00:00:16] Will:  
-and I said that I didn't really have any, but I was wrong. What you're holding,
+And I said that I didn't really have any, but I was wrong. What you're holding,
 
 [00:00:16] Adam:  
-you're holding,
+You're holding,
 
 [00:00:16] Will:  
 you're holding a thing that I hadn't really appreciated how much I covet, and at what a high level.
@@ -56,10 +56,10 @@ Yeah, it's totally dull. In fact, that is we've talked about this, but that is p
 I love. The kind of the wavy nature of the edge,
 
 [00:01:04] Adam:  
-the hamon,
+The hamon,
 
 [00:01:05] Will:  
-is that hamon?
+Is that hamon?
 
 [00:01:05] Adam:  
 The hamon, Yes. So that is one of the final. That is the final process in the hardening and tempering of a samurai blade is the placing of clay along the edge to differentially heat it to give it the extra hard edge that keeps the that keeps sharp while at the same time the back remains flexible.
@@ -98,7 +98,7 @@ Oh.
 Yeah.
 
 [00:01:55] Will:  
-and is that something that you think they go for? Like they aim for that
+And is that something that you think they go for? Like they aim for that
 
 [00:01:55] Adam:  
 Absolutely.
@@ -137,7 +137,7 @@ And they never fully explain how it's slung on her back.
 It's there is no like she doesn't have a shoulder strap like usually you have like a thing across
 
 [00:02:43] Adam:  
-there should be something and there is something I don't know what it is I've looked at screenshots and I haven't quite determined I want to wear one on my back.
+There should be something and there is something I don't know what it is I've looked at screenshots and I haven't quite determined I want to wear one on my back.
 
 [00:02:43] Will:  
 That's your entree, if you ever meet Quentin Tarantino.
@@ -173,7 +173,7 @@ They have like the room and stuff like that there.
 Yeah. And it’s owned by Quentin Tarantino,
 
 [00:03:27] Will:  
-of course.
+Of course.
 
 [00:03:27] Adam:  
 And they were almost going to close down, and Quentin bought it and said, " As long as I'm rich, the New Beverly will have double features for $5."
@@ -194,7 +194,7 @@ Yeah, that was the original pitch, right?
 Right. So it was a single like four plus hour movie. With an intermission,
 
 [00:04:05] Will:  
-and but and some acts, some bits cut out from both movies, right?
+And but and some acts, some bits cut out from both movies, right?
 
 [00:04:09] Adam:  
 Yes, but mostly just a little bit of transition bits in the middle. For the most part, both movies are intact, and there's a couple of extra scenes.
@@ -212,10 +212,10 @@ Michael Jai White is in there, and yeah,
 I mean, it. You know, the middle still has that part with right. You still you miss the part where she's driving and talking about
 
 [00:04:32] Will:  
-the voiceover rampage. Yeah,
+The voiceover rampage. Yeah,
 
 [00:04:32] Adam:  
-yeah, yes.
+Yeah, yes.
 
 [00:04:32] Will:  
 The thing from the trailer is how I always think of this. Yeah,
@@ -245,7 +245,7 @@ Luke is his son. No, at the end of the first movie, when he kills [unclear: over
 Yeah.
 
 [00:05:05] Will:  
-and
+And
 
 [00:05:15] Adam:  
 puts Sophie in the trunk of her car.
@@ -287,7 +287,7 @@ that's the way I am going to introduce my kid to Kill Bill.
 So
 
 [00:06:02] Will:  
-this is the cut I am going to show her.
+This is the cut I am going to show her.
 
 [00:06:02] Adam:  
 Well, we will get to because he's just about to release the full cut. It's called the whole damn affair. And by the way, there is a poster. I believe we've talked about this on the podcast before, but there is a poster drawn by the inimitable Tyler Stout, who is just like
@@ -305,7 +305,7 @@ Pulp Fiction.
 Ah, yes,
 
 [00:06:23] Norm:  
-we have a Ken Taylor.
+We have a Ken Taylor.
 
 [00:06:28] Will:  
 Yeah, yeah.
@@ -347,7 +347,7 @@ It was just luck.
 Yes,
 
 [00:07:25] Will:  
-that's amazing.
+That's amazing.
 
 [00:07:26] Adam:  
 Oh, it's mind blowing.
@@ -362,7 +362,7 @@ Yeah.
 I didn't realize that they were a double sided thing. At some point, a lot of times.
 
 [00:07:39] Norm:  
-when they're illuminated, when you put them on the bus stops, it needs to be double sided so it doesn't wash out.
+When they're illuminated, when you put them on the bus stops, it needs to be double sided so it doesn't wash out.
 
 [00:07:45] Will:  
 Right. I mean, wash them out, but they're absolutely gorgeous in person a lot of times.
@@ -371,7 +371,7 @@ Right. I mean, wash them out, but they're absolutely gorgeous in person a lot of
 Oh yeah, so I bought Julia. I bought Julia a first. So in movie posters, you can pay $5 for a movie poster, or you can buy one from the year the film came out in the country that it was first released and made in, and that's going to be the most. Expensive one. That's always going to,
 
 [00:08:05] Norm:  
-and that's the bigger than when people buy posters. When you go to the local college art store, it's 24 by 36 is the reprint, but movie posters are bigger. They're 47. tall.
+And that's the bigger than when people buy posters. When you go to the local college art store, it's 24 by 36 is the reprint, but movie posters are bigger. They're 47. tall.
 
 [00:08:14] Adam:  
 often, yeah. And if you buy the originals, sometimes they come that they've never been really unfolded. So it is comes in a thing like this.
@@ -392,7 +392,7 @@ So I bought Julia her favorite movie poster, Bande à part.
 Okay.
 
 [00:08:37] Adam:  
-and then she bought me Bullitt because it's the Bullitt poster.
+And then she bought me Bullitt because it's the Bullitt poster.
 
 [00:08:41] Will:  
 It's so good.
@@ -449,7 +449,7 @@ And then you get like nice plastic sleeves that you can buy five packs or 10 pac
 That's really good,
 
 [00:10:33] Will:  
-and that way you can carry them to the framers and stuff?
+And that way you can carry them to the framers and stuff?
 
 [00:10:36] Norm:  
 And then you can carry them to the framers, keep them under your bed, but keep all your unframed stuff in that, and don't roll them up. When you buy a poster, it's in a tube. Unroll it. The first thing you do is unroll it. Never, never re-roll back up.
@@ -464,7 +464,7 @@ Oops! So all this was an elaborate way of saying that I need to rewatch Kill Bil
 Oh no.
 
 [00:10:57] Will:  
-like that. That as a whole, I love Pulp Fiction. I love Reservoir Dogs. I love Jackie. I love them all.
+Like that. That as a whole, I love Pulp Fiction. I love Reservoir Dogs. I love Jackie. I love them all.
 
 [00:11:02] Adam:  
 They're all so amazing. I. Jackie Brown might be the best to me, as the quiet. They all have so many different pieces of importance.
@@ -488,7 +488,7 @@ Absolutely, but for me, Kill Bill, it's one of those. If I'm flipping through th
 Yeah,
 
 [00:11:33] Will:  
-every time.
+Every time.
 
 [00:11:34] Adam:  
 Penn Jillette calls them one sock movies,
@@ -512,10 +512,10 @@ Yeah, perfect stills. Have you heard? Have you seen the documentary These Amazin
 No,
 
 [00:11:44] Norm:  
-it's about the National Film Registry. Ooh. And it's a committee of people every year who select. I think I want to say just a dozen films,
+It's about the National Film Registry. Ooh. And it's a committee of people every year who select. I think I want to say just a dozen films,
 
 [00:11:58] Will:  
-like films of note, basically
+Like films of note, basically
 
 [00:11:59] Norm:  
 films of note of cultural significance to preserve a national film archive.
@@ -527,7 +527,7 @@ Yeah, yeah.
 But the committee, the makeup of the committee is always very interesting because they're Academics, there are people representatives from every aspect. Everyone who might be invested in film, working filmmakers,
 
 [00:12:15] Will:  
-right?
+Right?
 
 [00:12:16] Norm:  
 And I think that there should be nerd committee, like the national. There should be a subset of the counterparts of that committee for the National Film Archives. We're having the very same discussion that they're having,
@@ -539,10 +539,10 @@ National Nerd Archives, right? About what about import?
 Yes,
 
 [00:12:29] Adam:  
-of various things
+Of various things
 
 [00:12:32] Norm:  
-exactly
+Exactly
 
 [00:12:33] Adam:  
 other places in the culture. So the nerd thing would be you need it would be like subreddits. You'd need hundreds and hundreds of them.
@@ -554,7 +554,7 @@ Mm-hmm.
 Well, but each subreddit filters up to one filters up one recommendation. Like you spend six months working on your subreddit's recommendation,
 
 [00:12:52] Adam:  
-right?
+Right?
 
 [00:12:52] Will:  
 You pump that up to the next to the genre subreddit.
@@ -575,7 +575,7 @@ This is a good idea.
 And
 
 [00:13:10] Norm:  
-you know what might be a good contender?
+You know what might be a good contender?
 
 [00:13:14] Will:  
 Oh, okay, that was a soft segue.
@@ -584,13 +584,13 @@ Oh, okay, that was a soft segue.
 Maybe a couple, five years from now,
 
 [00:13:17] Adam:  
-what’s that?
+What’s that?
 
 [00:13:17] Norm:  
 Boyhood, as a film nerd
 
 [00:13:22] Adam:  
-for film nerds. So, Boyhood, that's nice.
+For film nerds. So, Boyhood, that's nice.
 
 [00:13:26] Will:  
 We should explain. Yeah, like I said, it's a soft segue. but we’ll allow it.
@@ -644,10 +644,10 @@ a family story every year for 12 years, and so you get to watch this kid grow up
 And the amazing thing is,
 
 [00:14:30] Adam:  
-spoiler
+Spoiler
 
 [00:14:30] Norm:  
-movie. By the way, no one really knew.
+Movie. By the way, no one really knew.
 
 [00:14:30] Will:  
 This is a spoiler cast.
@@ -668,7 +668,7 @@ Yeah, yeah, oh yeah. I think it's earlier. I think later.
 Gattaca was late '90s, but this was this wasn't too far off of like peak Ethan Hawke,
 
 [00:15:03] Norm:  
-right? And they would say, " Oh, we're we're making a movie. You know, once a year, my buddies and I, we make a short film. " Is how they would describe it.
+Right? And they would say, " Oh, we're we're making a movie. You know, once a year, my buddies and I, we make a short film. " Is how they would describe it.
 
 [00:15:11] Adam:  
 Is it?
@@ -722,7 +722,7 @@ right?
 Wow,
 
 [00:16:11] Adam:  
-that would be intense.
+That would be intense.
 
 [00:16:12] Norm:  
 Oh, that would be.
@@ -737,7 +737,7 @@ Like the movies that are family dramas that I like the most almost always that's
 exactly
 
 [00:16:47] Will:  
-the dramatic set pieces. So the fact that this takes place over 12 years is super interesting to me.
+The dramatic set pieces. So the fact that this takes place over 12 years is super interesting to me.
 
 [00:17:05] Adam:  
 It is, and it's in the end. Have you ever read A Hundred Years of Solitude?
@@ -776,7 +776,7 @@ the family carries the movie. There have been other like documentaries, for exam
 There is a lives
 
 [00:18:27] Adam:  
-of 14 up, 28 up, now at 56 up.
+Of 14 up, 28 up, now at 56 up.
 
 [00:18:27] Norm:  
 So it's not unprecedented. What's unprecedented is the fiction of it, and in terms of the writing challenge, they had their loose outline of what they wanted to do, but all the actors contributed, so it was an evolving story. They had to roll with life as life happened, but I'm sure Linklater had an arc in mind.
@@ -827,7 +827,7 @@ You love them, you hate them, you want things to happen to them, and you. It's a
 I will say there are a couple of points at which he puts a plot into the film, like the gardener who becomes the manager of the restaurant shows up a few years later. This is a bit that, like,
 
 [00:20:57] Norm:  
-you feel emotional.
+You feel emotional.
 
 [00:20:58] Adam:  
 I was so moved by this tiny little appearance of a character, and then the reappearance.
@@ -863,25 +863,25 @@ He's not cynical, and you love him even though he's totally flawed, right?
 Yeah,
 
 [00:22:00] Norm:  
-yeah. I mean, there's drama that happens in the movie as real as happens in real life.
+Yeah. I mean, there's drama that happens in the movie as real as happens in real life.
 
 [00:22:05] Will:  
 Yeah,
 
 [00:22:05] Norm:  
-but it's not a you know a sudden car crash, sudden someone dies kind of thing where you're kind of waiting for that. Like, oh, where's the where's going to be the intense conflict?
+But it's not a you know a sudden car crash, sudden someone dies kind of thing where you're kind of waiting for that. Like, oh, where's the where's going to be the intense conflict?
 
 [00:22:15] Will:  
 Well, I assume that's where the tension comes from,
 
 [00:22:16] Norm:  
-but there is none.
+But there is none.
 
 [00:22:16] Will:  
 No,
 
 [00:22:16] Norm:  
-it is these. You're just a part of their lives, and you realize it's so optimistic.
+It is these. You're just a part of their lives, and you realize it's so optimistic.
 
 [00:22:21] Adam:  
 Here's the thing: is over 12 years, they spend about 10, 14 minutes between on each year, but the transitions. Are seamless, so there's just he's walking to school, and you may cut to a reverse angle, and he's a year older, and it's a different school.
@@ -890,7 +890,7 @@ Here's the thing: is over 12 years, they spend about 10, 14 minutes between on e
 Oh,
 
 [00:22:21] Adam:  
-and you just have to pick it up and run with it. And sometimes it's easy to know, and other times it is not.
+And you just have to pick it up and run with it. And sometimes it's easy to know, and other times it is not.
 
 [00:22:45] Will:  
 Is it all the way the same time of year?
@@ -905,7 +905,7 @@ Oh, so sometimes it's summertime. Is it sometimes fall? sometimes it’s spring,
 It's not even It’s Austin, it’s Texas. Yeah. The seasons are
 
 [00:22:53] Will:  
-okay.
+Okay.
 
 [00:22:54] Adam:  
 Relatively uniform and things. Yeah. So there. I mean, granted, the shift between like 12 and 13 is giant.
@@ -917,10 +917,10 @@ Oh yeah.
 It's totally like wow. Like boy,
 
 [00:23:04] Norm:  
-and as someone who's the father of like 15 year olds,
+And as someone who's the father of like 15 year olds,
 
 [00:23:08] Adam:  
-that's I found that very moving.
+That's I found that very moving.
 
 [00:23:10] Norm:  
 You hear his voice crack.
@@ -1010,10 +1010,10 @@ This song has no chorus.
 Yeah,
 
 [00:25:37] Adam:  
-it is just verse, verse, verse, verse, verse. It kind of has a chorus, but the chorus is the same as the verse, and yet it
+It is just verse, verse, verse, verse, verse. It kind of has a chorus, but the chorus is the same as the verse, and yet it
 
 [00:25:37] Norm:  
-wow.
+Wow.
 
 [00:25:37] Adam:  
 It and they mix it up by changing the number of bars between, and that lets you know or feel that you're now in a chorus.
@@ -1037,10 +1037,10 @@ Yeah.
 So any as anyone
 
 [00:26:08] Will:  
-the noughties, you mean
+The noughties, you mean
 
 [00:26:08] Norm:  
-of the aughts,
+Of the aughts,
 
 [00:26:08] Unknown speaker:  
 '80s?
@@ -1064,13 +1064,13 @@ So they do bring in bits of popular culture from each of the years that they're 
 And I'm sure they shot a ton of that, like here, what possibly what could endure, and then so there's a great scene where they're at a campsite and they're talking about like a Star Wars video game, and there's a great line, " Oh, they'll never make more Star Wars films." And they shot that you know six years ago, right
 
 [00:27:07] Will:  
-when they really thought
+When they really thought
 
 [00:27:07] Adam:  
-that was the case,
+That was the case,
 
 [00:27:07] Norm:  
-right? And then it resonates now, and so to be able to capture all of that, I mean, it's amazing.
+Right? And then it resonates now, and so to be able to capture all of that, I mean, it's amazing.
 
 [00:27:14] Will:  
 I also have to remember, imagine just from a creator from the standpoint of the people who are working on it, that it's almost like summer camp, right? Like every year you come back for two weeks, you see these people that you only see once a year, you get together, you work out what you're going to do, you go out and shoot it. And then you go away, and you come back, and you catch up again this next next year around the same time,
@@ -1133,7 +1133,7 @@ Yeah.
 The boy, the last third, he gets very mired in being existential as young men are -
 
 [00:29:39] Will:  
-that’s the right thing to happen when you're 17.
+That’s the right thing to happen when you're 17.
 
 [00:29:41] Norm:  
 It is. It is. I mean, the first breakup. It is. His dialogue becomes very like 12th grade. Philosophy.
@@ -1169,7 +1169,7 @@ See, I thought it. I understand what you're saying, and I can sort of agree with
 Well, that's I guess why we want to see more,
 
 [00:30:52] Adam:  
-right?
+Right?
 
 [00:30:52] Norm:  
 Because the last shot is like him beginning of that and again a very optimistic film.
@@ -1181,16 +1181,16 @@ I also thought the only performance that didn't thrill me was his girlfriend.
 Yeah, she was
 
 [00:31:04] Adam:  
-she was a little bit
+She was a little bit
 
 [00:31:06] Norm:  
-two dimensional.
+Two dimensional.
 
 [00:31:07] Will:  
 Well, but think of how hard it is to come in,
 
 [00:31:10] Adam:  
-yeah, could you imagine?
+Yeah, could you imagine?
 
 [00:31:11] Will:  
 eight years into a 12 year thing, and be like, oh, you're fucking Oliver now, cousin of the Bradys.
@@ -1211,13 +1211,13 @@ Yes, older sister by like a year or two. So you meet her when she's seven or eig
 Yeah,
 
 [00:31:36] Adam:  
-it's true, but it's called Boyhood.
+It's true, but it's called Boyhood.
 
 [00:32:25] Norm:  
 I know,
 
 [00:32:26] Will:  
-and it's a little late to go back and do reshoots. It turns out.
+And it's a little late to go back and do reshoots. It turns out.
 
 [00:32:26] Adam:  
 it really is a revelatory film, and I swear. I don't think there's anything we've said here that will make this film less exciting to sit through, because I'm dying to see it again.
@@ -1277,7 +1277,7 @@ I'm sure it's an international release.
 In some cases,
 
 [00:33:56] Will:  
-the Australians always are the ones that complain.
+The Australians always are the ones that complain.
 
 [00:33:57] Adam:  
 So the movie companies are just going to get to it because only only time piracy affects their bottom line is when they delay the release of a film in a region.
@@ -1304,7 +1304,7 @@ You have five weeks to get that going before this podcast airs.
 Oh yeah,
 
 [00:34:20] Norm:  
-the domains are going to be registered today. The National Nerd Archives.
+The domains are going to be registered today. The National Nerd Archives.
 
 [00:34:23] Adam:  
 National Nerd Archives, do it, Norm.
@@ -1313,4 +1313,4 @@ National Nerd Archives, do it, Norm.
 Okay, we'll see you guys later. If you like us, rate us on iTunes, YouTube, all that stuff. Thanks for watching. Bye,
 
 [00:34:31] Adam:  
-bye, guys.
+Bye, guys.

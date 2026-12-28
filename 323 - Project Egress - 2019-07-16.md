@@ -32,7 +32,7 @@ Fourth time,
 I think so. Yeah. The last time you were here, I don't think we hinted at it. Actually, we've hinted at it for a long time now that you've been working on the secret project, and of course, it's since been announced. We are recording this a week early because, as people out there are listening to this now, both of you will be in Washington D.C.
 
 [00:00:33] Adam:  
-when this goes up next Tuesday.
+When this goes up next Tuesday.
 
 [00:00:34] Norm:  
 Yes,
@@ -110,7 +110,7 @@ It is so surpassingly tiny. I'll tell you one of the things I was surprised to l
 Yeah, it's mind boggling. I've been hyper focused on just the hatch, so I know more about the hatch than anything else in the whole space shuttle.
 
 [00:05:09] Adam:  
-what is the most surprising thing you came across about the hatch in this process?
+What is the most surprising thing you came across about the hatch in this process?
 
 [00:05:14] Jen Schachter:  
 The most surprising thing. I don't know if it's the most surprising, but one thing that I really really love in my research, I dug deeper into the internet than I have ever dug before. I mean, it was like a month of serious detective work, which was wonderful. Yeah. There's so much of the stuff online that you can find.
@@ -248,7 +248,7 @@ Yeah, yeah. We're. Okay. So Microsoft the Microsoft Product Design Group, new fr
 Yeah, everyone will have a different interpretation, and some of them will be wacky. You know,
 
 [00:13:58] Norm:  
-yeah, struggling to visualize what that is, individually I’ve seen, right? But like, yeah,
+Yeah, struggling to visualize what that is, individually I’ve seen, right? But like, yeah,
 
 [00:14:03] Adam:  
 what was that great description someone used that it's like a calico exquisite corpse?
@@ -338,7 +338,7 @@ the night after. Sorry, yeah. So this goes up on the 16th.
 Yes, the Tuesday. Yep. That’s
 
 [00:18:53] Adam:  
-right. So the 17th is opening night for an exhibit at the San Francisco Museum of Modern Art, curated by Joseph Becker and his team, called " Far Out," about space habitats from the personal to the global, and it's an exhibit that seeks to explore the way in which we have posited extraterrestrial living, because a spacesuit is a spaceship. And I have contributed four of my suits: my ACES orange suit, my Mercury suit, my 2001 Clavius suit, and one that we haven't actually shown publicly or talked about that I've been noodling away at for a couple of years: an EMU suit with big EMU gloves made by like Linda. The actual suit itself was made by NASA back in the early '80s as part of their education department. So It actually has a Teflon coated cloth on the outside, and then I've gone to heavy lengths to accuratize it.
+Right. So the 17th is opening night for an exhibit at the San Francisco Museum of Modern Art, curated by Joseph Becker and his team, called " Far Out," about space habitats from the personal to the global, and it's an exhibit that seeks to explore the way in which we have posited extraterrestrial living, because a spacesuit is a spaceship. And I have contributed four of my suits: my ACES orange suit, my Mercury suit, my 2001 Clavius suit, and one that we haven't actually shown publicly or talked about that I've been noodling away at for a couple of years: an EMU suit with big EMU gloves made by like Linda. The actual suit itself was made by NASA back in the early '80s as part of their education department. So It actually has a Teflon coated cloth on the outside, and then I've gone to heavy lengths to accuratize it.
 
 [00:19:50] Jen Schachter:  
 And how long will that be at SF MOMA?
@@ -362,7 +362,7 @@ I mean, it'll be fun to go once the exhibit's all set up and it's all properly l
 I totally agree. Watching them put lettering on the walls,
 
 [00:20:08] Norm:  
-yeah, all the vinyl
+Yeah, all the vinyl
 
 [00:20:10] Adam:  
 Put in the shelves, and they sent me a note like one of the hoses on your 2001 suit has broken. Our archivists suggest this fix. I mean, I'm so cavalier with my stuff here in the cave that it's funny to think of them like. “Ah!”

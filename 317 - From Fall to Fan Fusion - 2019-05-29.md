@@ -92,13 +92,13 @@ I just saw it in a regular theater twice.
 Was it packed? Still,
 
 [00:01:37] Adam:  
-yeah, both times. In fact, yeah, we had to. We saw it at the Alamo Drafthouse the second time, and yeah, we were off to the side.
+Yeah, both times. In fact, yeah, we had to. We saw it at the Alamo Drafthouse the second time, and yeah, we were off to the side.
 
 [00:01:45] Norm:  
 Wow, I'm glad to hear that. People who are watching the box office are nervous now because the drop off. It's closed its run in some places overseas. I think it's wrapped up its run in China, and so it might not beat Avatar. As the highest-grossing film ever, even though everyone thought it was a foregone conclusion,
 
 [00:01:45] Will:  
-wow!
+Wow!
 
 [00:01:45] Norm:  
 It would actually it would do that after the first weekend's success.
@@ -152,7 +152,7 @@ Well, Sakaar is space New Zealand. We've established that now.
 I think about into you know after movie 10, they realized they couldn't once they'd done were done with the origin stories. They realized they, in order to keep things fresh, they had to give creative control and you know credit to the producers there to hire directors who are different and have unique visions and you know it. They knew that a movie this big was going to have the beats to sell, right? Right. Have the big action beats,
 
 [00:04:33] Adam:  
-yeah, yeah, and yet I think that Lucasfilm, having done such extensive reshoots on Rogue One that we now know were deeply extensive, and what seems like an entirely separate film being shot with Solo.
+Yeah, yeah, and yet I think that Lucasfilm, having done such extensive reshoots on Rogue One that we now know were deeply extensive, and what seems like an entirely separate film being shot with Solo.
 
 [00:04:46] Will:  
 Yeah, we can get Solo two next year.
@@ -191,7 +191,7 @@ put more weight into it.
 I just I feel like if you look at Thor as the example, right? It opens it opens. I mean, we were talking about this before the show. It opens a little bit slow. It's not. It isn't just an absolute barn burner. It isn't like the opening of Guardians two,
 
 [00:05:36] Adam:  
-yeah,
+Yeah,
 
 [00:05:36] Will:  
 when they had this incredible fight, and it's like all it picks up right where it left off before.
@@ -218,7 +218,7 @@ Well, but at the same time, Ragnarok opens with Led Zeppelin, which is the thing
 And like, oh, I was thinking about this because I was watching the finale last night, and I was thinking of I read this wonderful analysis of Zack Snyder and the DCEU, the DC,
 
 [00:06:30] Norm:  
-yeah, yeah, yeah, yeah,
+Yeah, yeah, yeah, yeah,
 
 [00:06:30] Adam:  
 in that they said one of the difficulties is that Snyder sets up these surpassingly beautiful visual moments, but does not. Frequently support them with the emotional beats that bring the catharsis.
@@ -233,7 +233,7 @@ So it's Superman standing there getting healed by the sun, but you haven't been 
 The melee, yeah.
 
 [00:07:12] Adam:  
-you are. It's like Taika Taika showing this is how you do it. This is what it's.
+You are. It's like Taika Taika showing this is how you do it. This is what it's.
 
 [00:07:17] Norm:  
 I also love that someone like Taika Waititi didn't need to immediately jump into the next Thor. Like he's directing Akira as his next movie, and what a wonderful decision to do that and not be locked into. Even though, of course, having huge ownership into the Thor that we now know in this version of Thor,
@@ -263,7 +263,7 @@ Like,
 yeah,
 
 [00:07:49] Will:  
-yeah, it's. It's everybody, but not
+Yeah, it's. It's everybody, but not
 
 [00:07:51] Adam:  
 Chris Columbus. Chris
@@ -380,7 +380,7 @@ Right. Like yeah, with pattern recognition in that trilogy, the what the blue an
 All tomorrow's
 
 [00:10:17] Will:  
-no no no Spook Country a pattern recognition Spook Country and I can't remember the last one, but I liked it a lot.
+No no no Spook Country a pattern recognition Spook Country and I can't remember the last one, but I liked it a lot.
 
 [00:10:22] Norm:  
 Hey, all the Marvel films we set five years in the future.
@@ -446,7 +446,7 @@ isn't it more important like this or the stakes and because we've talked about t
 It's kind of the problem with Mission Impossible,
 
 [00:11:55] Norm:  
-right? Thanos works because, yes, one, it is the universe at stake, and they hammer that in. But it's also very personal. It is their friendship, the friends that they lost.
+Right? Thanos works because, yes, one, it is the universe at stake, and they hammer that in. But it's also very personal. It is their friendship, the friends that they lost.
 
 [00:12:04] Will:  
 It's Gamora's dad, right? Like there's all sorts of interesting stakes.
@@ -578,7 +578,7 @@ Interesting.
 I mean, this is why if you're doing something with weird CG animation like I do for a living,
 
 [00:14:59] Adam:  
-yeah,
+Yeah,
 
 [00:15:00] Will:  
 then it's better to do cartoons than real people because you don't get skeeved out.
@@ -656,7 +656,7 @@ What's the name for that type of podcast? It's like when they did the Hamilton o
 Yeah. Oh,
 
 [00:17:04] Norm:  
-yeah. Where they dissect. This thing,
+Yeah. Where they dissect. This thing,
 
 [00:17:06] Adam:  
 the room where it happened,
@@ -692,7 +692,7 @@ And Solo kind of falls a little flat. But they had a similar like how do they ha
 I have no idea.
 
 [00:18:01] Will:  
-this is the billion dollar question.
+This is the billion dollar question.
 
 [00:18:02] Adam:  
 It is the alchemy of movie making. I mean, on one hand, you have, I from what I understand the. From the interviews with him, Tony Gilroy, one of the producers of Rogue One, did was key and instrumental to those reshoots, and he's a an amazing writer and an and actually an amazing director in his own right. Michael Clayton's one of my favorite movies of that genre of I don't even know what you'd call that genre. It's like the Alan Pakula 1970s Parallax View type films that good thriller. But again, these kind of things, I can only imagine when you fire two people that have already shot most of a movie and you bring in Ron Howard. I these are things that nobody outside the studio will ever fully know the actual story on. I just resolved myself to knowing that you were never going to know. Obviously, they were trying to make a great movie that stuck, and something didn't quite gel.
@@ -806,7 +806,7 @@ There's a lot of good alliteration there.
 first time in Phoenix Fan Fusion, it was fantastic. A little alliteration.
 
 [00:23:39] Norm:  
-yeah, I know. And you did an incognito, real incognito this time. Tell us about your...
+Yeah, I know. And you did an incognito, real incognito this time. Tell us about your...
 
 [00:23:49] Adam:  
 Well, I didn't tell people I was hitting the floor. I brought a costume. I brought a costume that I had not worn in public before. Well, actually, I tell a lie. I wore this costume actually in order to go see End Game with Kishore.
@@ -872,7 +872,7 @@ You were walking around.
 I put it on. I did not. Shave my mustache,
 
 [00:25:08] Norm:  
-okay.
+Okay.
 
 [00:25:09] Adam:  
 I did not shave my beard, so I'm walking around.
@@ -1025,7 +1025,7 @@ Oh that's great.
 That's great. Phenomenal. There was a Hell Girl. There was a Hell Boy. This young woman came up in the what is the Star Wars dancing character with the two
 
 [00:28:28] Will:  
-oh like the Twi’lek dancing girl, yeah.
+Oh like the Twi’lek dancing girl, yeah.
 
 [00:28:30] Adam:  
 I think so. woman came up dressed as that and said that actually she got into cosplay because of watching stuff on Tested and now she was a featured cosplay speaker at the Fan Fusion.
@@ -1172,10 +1172,10 @@ that threads this interesting needle of being both really funny and really true 
 And that's all true. And I think the easy pitch was this is super bad, but two girls,
 
 [00:32:30] Adam:  
-right,
+Right,
 
 [00:32:30] Norm:  
-right. And it's even easier,
+Right. And it's even easier,
 
 [00:32:38] Adam:  
 but I've heard that it’s a little more complex than that. Am I right?
@@ -1187,7 +1187,7 @@ It's way more complex. Yeah, and one of the leads is Jonah Hill's sister, even s
 That's awesome. Olivia Wilde's been tweeting about it and saying get out there if you want more. Look, if there are good movies, it's important that we go see them in the theater to support them because this
 
 [00:33:17] Will:  
-that's how you get more good movies made. if you want less TV and more movies, go see movies.
+that's how you get more good movies made. If you want less TV and more movies, go see movies.
 
 [00:33:22] Adam:  
 I read this wonderful defense of Jupiter Ascending that was like, hey, it may be really problematic, but bless the Wachowskis for going out way over their skis to try out stuff like this that's original and different.
@@ -1211,7 +1211,7 @@ Well, this has gone all over the place.
 Yeah, non-technical show, huh?
 
 [00:33:45] Norm:  
-that's what happens when we don't podcast for a while.
+That's what happens when we don't podcast for a while.
 
 [00:33:45] Adam:  
 It's true.
@@ -1319,10 +1319,10 @@ that is a that's a really good ass movie.
 Totally,
 
 [00:35:23] Will:  
-yeah,
+Yeah,
 
 [00:35:29] Adam:  
-yeah.
+Yeah.
 
 [00:35:29] Will:  
 Sam Rockwell's always good. It turns out,

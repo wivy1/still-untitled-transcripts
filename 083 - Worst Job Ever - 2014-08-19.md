@@ -17,7 +17,7 @@ Okay, cool. I was just checking to make sure you could count backwards from 10. 
 I'm Adam,
 
 [00:00:13] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:14] Will:  
 That felt good.
@@ -101,7 +101,7 @@ They give you at least I'd say probably a gallon and a half of gas, which means 
 Six miles. Yeah.
 
 [00:01:31] Norm:  
-and you have one of those cars that does the estimation, like oh, everyone does that.
+And you have one of those cars that does the estimation, like oh, everyone does that.
 
 [00:01:35] Adam:  
 Actually, the Fiat my I have a Fiat Abarth, it estimates down until 30 miles. Then it's like you better fill, then it just goes to fill it.
@@ -200,7 +200,7 @@ right? Burn up, it just fries itself, yeah, very quickly too. By the way -
 yeah,
 
 [00:03:53] Norm:  
-but it's thrilling. We can't agree. I mean, however bad the practice is, to maximize your mileage,
+But it's thrilling. We can't agree. I mean, however bad the practice is, to maximize your mileage,
 
 [00:03:59] Adam:  
 I don't like to do it. I don't like to do it, but it's one of those. It's one of those things that I've. I get very selfish about giving up the time to go to the gas station.
@@ -230,7 +230,7 @@ So I live in the suburbs and I never ever buy gas in the city.
 Oh,
 
 [00:04:45] Norm:  
-it's way more expensive.
+It's way more expensive.
 
 [00:04:46] Will:  
 It's not that much more expensive. It's that's always harder to get in and out of the station because there's your space. They've got more packs.
@@ -248,7 +248,7 @@ Are you interested at all in electric cars?
 I am, and
 
 [00:05:00] Will:  
-you seem like a candidate.
+You seem like a candidate.
 
 [00:05:01] Adam:  
 Yeah, I am, and Fiat’s got one.
@@ -275,10 +275,10 @@ Yeah. Does it go out or is it just inside? I want speakers under the hood.
 When I saw the Teslas, looking at the is it 2015 release or 2016
 
 [00:05:30] Will:  
-of the SUV
+Of the SUV
 
 [00:05:31] Adam:  
-of the $30,000 sedan.
+Of the $30,000 sedan.
 
 [00:05:33] Norm:  
 So they announced they just announced a new one called the Model 3, and it is there's no pictures of it yet, but it's called it's a $35,000 sedan.
@@ -320,7 +320,7 @@ But -
 I mean, we're in an ideal ideal city. Yeah, to adopt electric cars,
 
 [00:06:47] Will:  
-even even where I live, which is 15 16 miles outside of the city, a 75 mile battery is totally sufficient for the way that I drive my car 100 percent of the time.
+Even even where I live, which is 15 16 miles outside of the city, a 75 mile battery is totally sufficient for the way that I drive my car 100 percent of the time.
 
 [00:06:47] Adam:  
 Yeah.
@@ -362,7 +362,7 @@ So this is funny. Sorry, I don't mean to interrupt, but 1991 is when you bought 
 Yeah,
 
 [00:07:53] Will:  
-that's when I bought my first car.
+That's when I bought my first car.
 
 [00:07:54] Adam:  
 Really?
@@ -611,7 +611,7 @@ What were the signs?
 So one of them was in the West Village of New York on West 4th Street, right near right near God, what is the name of the place? Anyway, on West 4th Street in the village in New York, there used to be this poster store that sold all these movie posters,
 
 [00:14:38] Will:  
-like the kind of stuff that people get at college. On your first day of school?
+Like the kind of stuff that people get at college. On your first day of school?
 
 [00:14:40] Adam:  
 Yeah, exactly. The Blade Runner poster on my wall - that you could buy that there.
@@ -635,7 +635,7 @@ Oh wow!
 Yeah.
 
 [00:15:30] Norm:  
-how old were you?
+How old were you?
 
 [00:15:31] Adam:  
 I was 18.
@@ -749,10 +749,10 @@ Into the mechanism of the? Because I can kind of like I’ve been in jobs like t
 frankly. And if I knew more about what I wanted to do, I might have stuck it out. But to me, the oh the
 
 [00:18:58] Norm:  
-the attitude the
+The attitude the
 
 [00:18:59] Adam:  
-the attitude of like we get whatever we want out of you for this $50, which again, granted, like five years later, when I was much more of a builder and a maker, and knew kind of what I wanted to be interested in instead of just being mystified by everything, I might have stuck it out because I might have had some ambition about the job. But in this case, it was just like a terrible salary for. Ridiculous hours, and it was like half the people were having a good time; the other half weren't.
+The attitude of like we get whatever we want out of you for this $50, which again, granted, like five years later, when I was much more of a builder and a maker, and knew kind of what I wanted to be interested in instead of just being mystified by everything, I might have stuck it out because I might have had some ambition about the job. But in this case, it was just like a terrible salary for. Ridiculous hours, and it was like half the people were having a good time; the other half weren't.
 
 [00:19:24] Will:  
 What was the best bad job you ever had?
@@ -863,7 +863,7 @@ And this was pre Wayne's World, so it's the pinnacle of public access television
 '83, '84. Yeah,
 
 [00:22:28] Will:  
-yeah. I mean, it's amazing.
+Yeah. I mean, it's amazing.
 
 [00:22:29] Adam:  
 Well, This is an entire television station that they're allowing like two people to run with whoever they want doing whatever they want,
@@ -911,7 +911,7 @@ Chicks dig juggling, Adam. Chicks dig juggling. Look at how dexterous his finger
 Look at me; I can balance a bicycle on my face,
 
 [00:23:28] Will:  
-all while being perfectly silent.
+All while being perfectly silent.
 
 [00:23:33] Adam:  
 I'm trying to think out here. I did have one really, really terrible job out here. I thought it would be fun to be a bicycle messenger, so I answered an ad to be a bicycle messenger, and I got hired by this firm that sold books of coupons. And when they pushed sold books of coupons, immediately a bicycle messenger would take a book of coupons to the consumer and exchange it for money. So the telemarketers would sell the book, and then I would take the book to the house,
@@ -932,7 +932,7 @@ This sounds like a money laundering.
 On a bicycle, and you only got paid for the books that you delivered, which means that you were the last point of sale. So, if you took the book to the house, and at the point you got there, they're like, " I'm not sure I want it." You didn't get credit for it. You didn't get paid for it. You only got paid
 
 [00:24:36] Norm:  
-when
+When
 
 [00:24:37] Adam:  
 per book.
@@ -1028,10 +1028,10 @@ Nope.
 When you look at the clock and the second hand seems to do this,
 
 [00:25:50] Will:  
-yeah, it goes backwards for every. Yeah,
+Yeah, it goes backwards for every. Yeah,
 
 [00:25:53] Adam:  
-that's when you have a terrible job. Like when you can barely stay awake and it's like the middle of the day.
+That's when you have a terrible job. Like when you can barely stay awake and it's like the middle of the day.
 
 [00:25:58] Will:  
 I did have the job that I almost got electrocuted once. So when I was working for the Department of for the -
@@ -1055,7 +1055,7 @@ Small note: We've had the inventor of Ethernet, Bob Metcalfe, here in the shop t
 I feel like I've talked about this. This was in the other podcast
 
 [00:26:28] Adam:  
-when I showed Bob my byte, my eight tube byte, and then I showed him the Univac half byte. He said, " Technically, that's we called that a nibble." I was like, " Oh my god, this is the guy who knows.” Sorry.
+When I showed Bob my byte, my eight tube byte, and then I showed him the Univac half byte. He said, " Technically, that's we called that a nibble." I was like, " Oh my god, this is the guy who knows.” Sorry.
 
 [00:26:39] Norm:  
 Amazing.
@@ -1109,7 +1109,7 @@ you know the for me personally, and I will admit that I had I I had a I had pare
 Yeah.
 
 [00:28:11] Adam:  
-that was you know people talk about privilege, and I definitely have to own up that I had some real privilege there. It wasn't like they were they weren't paying my well, they did pay my rent for a few years. But I didn't go to college, so actually financially they made out.
+That was you know people talk about privilege, and I definitely have to own up that I had some real privilege there. It wasn't like they were they weren't paying my well, they did pay my rent for a few years. But I didn't go to college, so actually financially they made out.
 
 [00:28:40] Will:  
 They probably ended up way on the good side of that.
@@ -1262,13 +1262,13 @@ We -
 I don’t know. I mean, I -
 
 [00:34:33] Norm:  
-that's a good one.
+That's a good one.
 
 [00:34:34] Will:  
 Yeah,
 
 [00:34:34] Adam:  
-that's a good one.
+That's a good one.
 
 [00:34:35] Will:  
 We will be back next week, I guess.

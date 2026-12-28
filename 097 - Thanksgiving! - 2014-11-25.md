@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:15] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:16] Adam:  
 Oh, season's greetings to you both.
@@ -113,7 +113,7 @@ At Christmas.
 Oh,
 
 [00:02:44] Norm:  
-do they each have their own seats?
+Do they each have their own seats?
 
 [00:02:46] Adam:  
 Uh.
@@ -149,7 +149,7 @@ Because if you have a
 That's a nightmare.
 
 [00:03:00] Will:  
-you got to put them in a seat.
+You got to put them in a seat.
 
 [00:03:01] Norm:  
 How do you?
@@ -167,7 +167,7 @@ I know that some of them have removed it as a perk, but some. I remember at one 
 We've talked about Noelle before,
 
 [00:03:33] Adam:  
-have we?
+Have we?
 
 [00:03:34] Will:  
 I believe so.
@@ -188,7 +188,7 @@ Are you kidding?
 No,
 
 [00:04:06] Will:  
-at Thanksgiving?
+At Thanksgiving?
 
 [00:04:07] Adam:  
 She bumped me.
@@ -224,13 +224,13 @@ That's amazing. That that is a thing.
 One of the only two times I ever got bumped to first class before Mythbusters.
 
 [00:04:43] Will:  
-the and the holiday first class bump.
+The and the holiday first class bump.
 
 [00:04:47] Adam:  
 Oh,
 
 [00:04:47] Will:  
-it's never happened.
+It's never happened.
 
 [00:04:48] Adam:  
 It never happened.
@@ -299,7 +299,7 @@ Thanksgiving for people in my I'm not gonna say generation my class in high scho
 ah really?
 
 [00:06:10] Norm:  
-because it's when all the people come home and so it's a convenient time
+Because it's when all the people come home and so it's a convenient time
 
 [00:06:14] Adam:  
 Ah, it's double duty.
@@ -350,10 +350,10 @@ Yeah, it's a family dinner my family are all local
 oh okay
 
 [00:06:40] Norm:  
-and then there are also like friends who are transplants because apparently in San Francisco everyone's a transplant
+And then there are also like friends who are transplants because apparently in San Francisco everyone's a transplant
 
 [00:06:44] Adam:  
-yeah. Yeah, there's lots of expatriate.
+Yeah. Yeah, there's lots of expatriate.
 
 [00:06:47] Will:  
 You're the only native.
@@ -464,10 +464,10 @@ I gotta imagine that that's a real hard living time to fly. You're on the plane 
 I mean, that
 
 [00:09:31] Will:  
-like gets like a lot of bloodshot eyes, and
+Like gets like a lot of bloodshot eyes, and
 
 [00:09:34] Norm:  
-there's got to be a good coffee table book about unconventional Thanksgivings because there are places that don't close, and what like the diner in the middle of nowhere, and who congregates there for Thanksgiving.
+There's got to be a good coffee table book about unconventional Thanksgivings because there are places that don't close, and what like the diner in the middle of nowhere, and who congregates there for Thanksgiving.
 
 [00:09:44] Adam:  
 One year when the boys were so obviously I have split custody, so every year my ex and I alternate who has them for Thanksgiving and who has them for Christmas, and a few years ago. Julie and I were leaving for Thanksgiving, so we took the boys to an early Thanksgiving at Tommy's Joynt.
@@ -482,7 +482,7 @@ Tommy's Joynt is an awesome institution in San Francisco.
 This is the place across from the AMC Theater on Van Ness, right? Yeah,
 
 [00:10:05] Adam:  
-yeah.
+Yeah.
 
 [00:10:06] Norm:  
 This is J O Y N T.
@@ -503,13 +503,13 @@ They have phenomenal food.
 They have great food.
 
 [00:10:26] Norm:  
-every day.
+Every day.
 
 [00:10:26] Will:  
 I think they have a turkey dinner most of the time. [unclear: They probably do.] It might be one of their weekly blue plates. I've had turkey dinner not on Thanksgiving,
 
 [00:10:32] Norm:  
-and people ask for recommendations about San Francisco all the time. Tommy's Joynt, you can't miss it. It's on Van Ness, Geary or O'Farrell, Geary, I think, O'Farrell. And then there is a big it's the mural on the side of the wall.
+And people ask for recommendations about San Francisco all the time. Tommy's Joynt, you can't miss it. It's on Van Ness, Geary or O'Farrell, Geary, I think, O'Farrell. And then there is a big it's the mural on the side of the wall.
 
 [00:10:43] Adam:  
 Yeah.
@@ -566,7 +566,7 @@ The waiter brings them over, and he goes, " They seem hot, but they're not too h
 People in Montreal
 
 [00:12:13] Adam:  
-and they totally do.
+And they totally do.
 
 [00:12:14] Norm:  
 In Quebec travel with foie.
@@ -773,7 +773,7 @@ So, do you have a show on Thanksgiving?
 I have a show on Thanksgiving. Yeah,
 
 [00:17:25] Norm:  
-in Montreal. In Montreal, so people in Montreal can watch you.
+In Montreal. In Montreal, so people in Montreal can watch you.
 
 [00:17:28] Will:  
 So does Jamie dress up in like a turkey costume or anything?
@@ -902,7 +902,7 @@ So Thanksgiving,
 Thanksgiving in Montreal, and let me just say that Montreal - we've done the Behind the Myths tour show now in over 110 cities. Montreal, the most raucous response we have ever gotten,
 
 [00:20:10] Will:  
-really
+Really
 
 [00:20:10] Adam:  
 full stop. And we have some wonderful crowds, but Montreal pushed it over the edge by clapping so long. We did a curtain call, the only one in the Behind the Myths tour history.
@@ -947,7 +947,7 @@ It is a weird road family, and it's really it's a lovely group of people, and yo
 Wow,
 
 [00:21:32] Norm:  
-the life
+The life
 
 [00:21:32] Adam:  
 I know, man, it is peripatetic.
@@ -965,7 +965,7 @@ And then you know now I'm old and like having this comfortable bed with a nice d
 Yeah.
 
 [00:21:43] Will:  
-not a.
+Not a.
 
 [00:21:43] Adam:  
 You know these guys. Yeah, that's the life, and it's pretty cool there, and it's a. In the same way that the film industry attracts a certain level of problem-solving professionals, so does the touring industry, and so there's a lot of simpatico.
@@ -983,7 +983,7 @@ If people want to find out more about the tour and maybe go see you,
 absolutely,
 
 [00:22:07] Will:  
-they can go to behindthemyths.com.
+They can go to behindthemyths.com.
 
 [00:22:08] Adam:  
 But behindthemythstour.com.
@@ -1031,7 +1031,7 @@ Theater, that's right.
 The Nokia Theater is where they film. It's where me and my family went and saw the series season finale of American Idol one year, the year Lee DeWyze won over Kristen Bowersox, which is still, I think, a little bit controversial.
 
 [00:23:15] Will:  
-wow. I don't remember either of those.
+Wow. I don't remember either of those.
 
 [00:23:17] Norm:  
 Yeah, I do.
@@ -1067,7 +1067,7 @@ And it wasn't even Christmas.
 Yeah,
 
 [00:25:00] Will:  
-that’s [unclear: awesome.]
+That’s [unclear: awesome.]
 
 [00:25:00] Adam:  
 So much fun to build, they were like, " You!" And they couldn't believe we had been planning.
@@ -1115,7 +1115,7 @@ Yeah, that's right.
 Is set in that kind of yeah,
 
 [00:25:52] Will:  
-yeah, Queensland. I think that'll do it for us this week.
+Yeah, Queensland. I think that'll do it for us this week.
 
 [00:25:55] Adam:  
 Yes. Happy Thanksgiving.

@@ -230,7 +230,7 @@ Yeah,
 and the feedback loops that you get from the work, like from putting pictures online,
 
 [00:07:40] Melissa:  
-yeah,
+Yeah,
 
 [00:07:40] Norm:  
 and sharing that stuff, and being surrounded by like-minded people, like I'm sure that helps.
@@ -410,7 +410,7 @@ just based on my consciousness, and it has nothing to do with where the shop act
 And it goes back to like the disconnect you have, and when in a space that you are sharing,
 
 [00:19:18] Adam:  
-yeah.
+Yeah.
 
 [00:19:18] Norm:  
 And it's not just the when I visited, it wasn't just striking the physical size; it was also the fact that I had to serve the dual purpose. You couldn't be messy in your space, Melissa, right? Because you needed also to be presentable as a place of business.
@@ -518,7 +518,7 @@ Yeah, go ahead.
 real quick. You mentioned theater,
 
 [00:30:06] Adam:  
-yeah,
+Yeah,
 
 [00:30:06] Norm:  
 and working in local theater. Well, I'm sure we all saw the local theater

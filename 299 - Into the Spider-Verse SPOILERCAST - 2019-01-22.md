@@ -134,7 +134,7 @@ No.
 During, doing the March for Life, and then he cuts mid-speech to an ad for Quip toothbrushes. I think
 
 [00:02:10] Norm:  
-no
+No
 
 [00:02:11] Unknown speaker:  
 on stage
@@ -155,7 +155,7 @@ That’s right out of Veep.
 Yeah, yeah,
 
 [00:02:19] Adam:  
-wow.
+Wow.
 
 [00:02:20] Will:  
 Anyway, yeah, I wasn't going to talk about that.
@@ -995,7 +995,7 @@ Right.
 That's what Tony Stark says in Homecoming, " If you need the suit, then
 
 [00:22:46] Ben:  
-right, and that's not just anyone." Which I guess is the point of the thing. But literally, it could be anyone under the mask. Is not. It's not.
+Right, and that's not just anyone." Which I guess is the point of the thing. But literally, it could be anyone under the mask. Is not. It's not.
 
 [00:22:55] Adam:  
 So maybe there's a. Like Paris Hilton has Spider-Man.
@@ -1055,7 +1055,7 @@ I didn't see the post credits. Can we call it up?
 Oh, oh,
 
 [00:24:12] Adam:  
-no, I didn't.
+No, I didn't.
 
 [00:24:13] Norm:  
 There was a post credit scene.
@@ -1064,13 +1064,13 @@ There was a post credit scene.
 I know that there was.
 
 [00:24:14] Norm:  
-there are two post credits. yeah, and
+There are two post credits. yeah, and
 
 [00:24:16] Ben:  
 two,
 
 [00:24:16] Norm:  
-yeah, yeah. There's a mid credits and a post.
+Yeah, yeah. There's a mid credits and a post.
 
 [00:24:20] Will:  
 Mad with power now.
@@ -1088,7 +1088,7 @@ And also bringing in Spider-Man 2099.
 Oh,
 
 [00:24:32] Norm:  
-yeah.
+Yeah.
 
 [00:24:32] Ben:  
 Smart. Who played him?
@@ -1100,7 +1100,7 @@ I believe it was Oscar Isaac.
 Oh,
 
 [00:24:38] Norm:  
-oh, nice. And that was appropriate casting, and yeah. Going back to the idea that anyone can be Spider-Man, it's a it's totally a trope in Spider-Man films, specifically. With the kid, the fan of Spider-Man, wearing the janky Spider-Man costume, right? And isn't that like the manifestation of anyone can be Spider-Man, right?
+Oh, nice. And that was appropriate casting, and yeah. Going back to the idea that anyone can be Spider-Man, it's a it's totally a trope in Spider-Man films, specifically. With the kid, the fan of Spider-Man, wearing the janky Spider-Man costume, right? And isn't that like the manifestation of anyone can be Spider-Man, right?
 
 [00:24:59] Ben:  
 Right. I'm just saying, doesn't that?
@@ -1289,7 +1289,7 @@ Right,
 this is that guy bit by a spider. Uncle died. Great responsibility. And when last we left our hero,
 
 [00:28:47] Norm:  
-yeah,
+Yeah,
 
 [00:28:47] Ben:  
 so you can just start the thing with the story that you are telling, and they did that, and they used it, and they tweaked it, and they like they used every part of that
@@ -1367,7 +1367,7 @@ and he did not know.
 They did not know
 
 [00:31:46] Ben:  
-exactly what the he didn't know what he was signing on for.
+Exactly what the he didn't know what he was signing on for.
 
 [00:31:49] Norm:  
 Well, they.
@@ -1385,7 +1385,7 @@ But if you're, you know, if you if you're just watching this and this is all you
 People are probably in the car.
 
 [00:32:03] Ben:  
-he's like, " Hey, go fuck yourself, Green Lantern. Shove it in your ass. Take that and shove it in your ass. Stick it in your dick and open it like an umbrella, you bag of shit." They're like, " Okay."
+He's like, " Hey, go fuck yourself, Green Lantern. Shove it in your ass. Take that and shove it in your ass. Stick it in your dick and open it like an umbrella, you bag of shit." They're like, " Okay."
 
 [00:32:18] Norm:  
 Glad you got that out of your system. Now
@@ -1442,7 +1442,7 @@ Like just one
 up each other, and yeah,
 
 [00:33:58] Will:  
-yeah, like the Thor scene, the hammer scene, and Age of Ultron is the one I'm thinking about specifically.
+Yeah, like the Thor scene, the hammer scene, and Age of Ultron is the one I'm thinking about specifically.
 
 [00:34:02] Adam:  
 Oh, right, okay.
@@ -1463,7 +1463,7 @@ I think it was Jeff Parker, and I'm bad at citing sources, but I think it was he
 That's why Spider Man in Central Park doesn't work. Right, you need the skyscrapers. You need
 
 [00:34:56] Ben:  
-oh yeah, yeah.
+Oh yeah, yeah.
 
 [00:34:57] Will:  
 You need something to swing off of and something to perch on.
@@ -1484,7 +1484,7 @@ trade center or something? Or it was in the background.
 Yeah,
 
 [00:35:07] Will:  
-yeah, I couldn’t remember.
+Yeah, I couldn’t remember.
 
 [00:35:11] Ben:  
 I think
@@ -1511,10 +1511,10 @@ Specifically about that dorm room scene, I think the animator who worked on that
 animate. And it was Mary Tyler Moore ending, right? They all hug and then
 
 [00:36:03] Norm:  
-yeah,
+Yeah,
 
 [00:36:03] Ben:  
-yeah.
+Yeah.
 
 [00:36:09] Will:  
 Wave, Wave told me our friend of the site wave told me once about
@@ -1694,7 +1694,7 @@ Like it's universal. Like I went and looked at it, and it seems to be really hig
 I mean, that was intentional, though. That it's upsetting and creepy because
 
 [00:39:11] Adam:  
-yes, no, clearly, clearly, it's I don't know. I found it really problematic.
+Yes, no, clearly, clearly, it's I don't know. I found it really problematic.
 
 [00:39:16] Will:  
 This is why I don't watch real crime, true crime stuff, Adam.
@@ -1703,7 +1703,7 @@ This is why I don't watch real crime, true crime stuff, Adam.
 No, really,
 
 [00:39:20] Will:  
-yeah, it creeps me out.
+Yeah, it creeps me out.
 
 [00:39:20] Ben:  
 That's not true, right?
@@ -1805,7 +1805,7 @@ Oh wow!
 And it's a little. It's a little. That would sell me.
 
 [00:41:13] Norm:  
-you could have said
+You could have said
 
 [00:41:13] Ben:  
 that, but I feel like that's inapt because it is not Twee and it is not Brit Poppy.

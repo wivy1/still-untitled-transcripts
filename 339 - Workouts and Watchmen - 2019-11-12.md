@@ -284,7 +284,7 @@ Yeah.
 I notice my aiming accuracy is at about 75%. Yeah,
 
 [00:06:09] Norm:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:06:09] Adam:  
 Feels pretty reasonable. Yeah.
@@ -401,13 +401,13 @@ Jamie Hyneman works out
 Jamie Hyneman works out every goddamn day and that's why he's going to outlive all of us
 
 [00:08:38] Will:  
-wow
+Wow
 
 [00:08:38] Adam:  
 Jamie Jamie I don't know what his workout is these days for a long time when we were on tour it was kettlebells
 
 [00:08:46] Will:  
-oh I can see that
+Oh I can see that
 
 [00:08:47] Adam:  
 when for a long time on MythBusters he I just love this guy he's so bizarre he's like Well, I thought about how to exercise as many of my muscle groups as possible in the most efficient amount of time, and so what I ended up doing was setting my treadmill to its steepest setting, and then I carry 70 pounds uphill for 45 minutes.
@@ -506,7 +506,7 @@ Yeah.
 Oh
 
 [00:11:51] Adam:  
-yes, we did, and we did a we did. Yeah.
+Yes, we did, and we did a we did. Yeah.
 
 [00:11:54] Will:  
 I need - Can I come in and make a set of?
@@ -605,7 +605,7 @@ Shocking.
 You never hear about that.
 
 [00:14:02] Adam:  
-And they Tulsa has reparations in the show. One of the things that happens is that Tulsa confronted itself and applied reparations. And it's not a simple matter. It's a complex social thing that goes on, and that also weaves into the first three episodes. in a way I found really fascinating.
+And they Tulsa has reparations in the show. One of the things that happens is that Tulsa confronted itself and applied reparations. And it's not a simple matter. It's a complex social thing that goes on, and that also weaves into the first three episodes in a way I found really fascinating.
 
 [00:14:21] Norm:  
 One of the really fascinating meta things about this show is an HBO show, and much like the way HBO's producers are making Westworld and Watchmen and even True Detective, it's week by week release. They are well aware of kind of the online following and even us discussing this, right? And how a show in the community that follows a show. Builds a life of its own that the creators can't really anticipate, so they prepare a lot of ancillary material, which is perfect for a show like Watchmen, because that's exactly how that story was laid out when it was first put out. Most people know it as a graphic novel, but it really was 12 issues in a maxi series that was released one month at a time, and with each issue there would be excerpts from the original Nite Owl's memoir. There would be these newspaper clippings,
@@ -734,7 +734,7 @@ Well, but I mean, it isn't actually like she doesn't mess up the joke. It's all 
 And it's also that's a classic joke construct,
 
 [00:19:00] Adam:  
-right?
+Right?
 
 [00:19:00] Norm:  
 Where you fake mess something up and then you call it back.
@@ -917,7 +917,7 @@ Oh, Christ
 And Martin Short not only looks great, but to your point, these two world class comedians playing drama,
 
 [00:26:26] Will:  
-yeah,
+Yeah,
 
 [00:26:26] Adam:  
 the amount of weight and timing and stakes they're adding to their dialogue is like a masterclass.
@@ -980,7 +980,7 @@ Oh, yes, that is actually your really. That's my favorite Jennifer Aniston role.
 Well, she's playing a ludicrously over the top shitty person, right? Flipping the yeah.
 
 [00:28:17] Adam:  
-There's the degree of how much fun she has in Horrible Bosses is super great. Yeah, like I love that. That might be my favorite movie role.  of hers.
+There's the degree of how much fun she has in Horrible Bosses is super great. Yeah, like I love that. That might be my favorite movie role  of hers.
 
 [00:28:24] Norm:  
 She's Charlie Day's boss.
@@ -1007,7 +1007,7 @@ but. You get to, like I said, the show is uneven. I totally granted that. I find
 Yeah.
 
 [00:28:57] Norm:  
-There's only one more thing I want to say about Watchmen before we move on. Is that when you guys watch the fourth episode, it does introduce a new character that you haven't seen before. I'm not going to spoil her details, but the actress who plays her may look familiar. She hasn't done a lot of stuff, but you appreciate it. she plays the woman in the Matt Damon downsizing movie.
+There's only one more thing I want to say about Watchmen before we move on. Is that when you guys watch the fourth episode, it does introduce a new character that you haven't seen before. I'm not going to spoil her details, but the actress who plays her may look familiar. She hasn't done a lot of stuff, but you appreciate it. She plays the woman in the Matt Damon downsizing movie.
 
 [00:29:17] Adam:  
 Oh, the Korean,
@@ -1271,7 +1271,7 @@ and each one is a little bit of an adventure. Like there's wonderful things you 
 I've eaten there a lot with you. It's very good.
 
 [00:34:53] Adam:  
-yeah, and it's wonderful down home. This is what the mission has always felt like to me. Panchitas used to have a Panchitas two and a Panchitas three; those two paired back, but now they have a new Panchitas on Valencia Street, around the corner from their old place. And if you're visiting San Francisco and you go into the one on 16th and it's packed, walk around the corner to the other one; it's probably not as packed, and they both have the same great food. So those are my quick San Francisco shout-outs, but I can build up some more.
+Yeah, and it's wonderful down home. This is what the mission has always felt like to me. Panchitas used to have a Panchitas two and a Panchitas three; those two paired back, but now they have a new Panchitas on Valencia Street, around the corner from their old place. And if you're visiting San Francisco and you go into the one on 16th and it's packed, walk around the corner to the other one; it's probably not as packed, and they both have the same great food. So those are my quick San Francisco shout-outs, but I can build up some more.
 
 [00:35:21] Norm:  
 And let's we'll do that as a full episode.
@@ -1289,7 +1289,7 @@ museums, absolutely don't stay in Union Square,
 don't stay.
 
 [00:35:29] Will:  
-yeah no,
+Yeah no,
 
 [00:35:31] Adam:  
 don't you? I saw when last time we were at Weta Workshop, one of the Weta folks went. Well, I went to San Francisco and I stayed in this hotel. It was on Polk Street, and I walked the whole of Polk Street, and it was just awful. And I was like. You literally walked. I think the worst street in San Francisco. You walked.
@@ -1298,7 +1298,7 @@ don't you? I saw when last time we were at Weta Workshop, one of the Weta folks 
 It's like Gina. Gina used to do a walking tour when people would come to town, where we would start at Union Square, start at the Powell Street BART station, and then walk up because you walk through Union Square on the way, but walk through Chinatown and North Beach, and then go to the Alcatraz ferry, which was still on Fisherman's Wharf,
 
 [00:36:04] Adam:  
-right?
+Right?
 
 [00:36:04] Will:  
 And it was like you start at like nine o'clock in the morning, you hit the ferry for a one o'clock ferry, grab lunch and a beer somewhere along the way, and then spend the afternoon at Alcatraz and come back and go have dinner someplace. And it was a fantastic way to spend the day.

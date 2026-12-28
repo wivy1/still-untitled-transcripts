@@ -20,7 +20,7 @@ Yes, it is Tested: The Show,
 Tested colon
 
 [00:00:14] Adam:  
-the show.
+The show.
 
 [00:00:14] Will:  
 Yes, we're doing a week of tested live on stage at the Castro Theatre.
@@ -65,7 +65,7 @@ You can go to testedlive.eventbrite.com or just go to the tested website. We'll 
 It’s on the top of the page,
 
 [00:00:59] Norm:  
-and it'll be at the Castro Theatre. So it's a beautiful venue.
+And it'll be at the Castro Theatre. So it's a beautiful venue.
 
 [00:01:01] Adam:  
 Beautiful Castro Theatre.
@@ -83,7 +83,7 @@ Just take over a local bar and have beers and chat for a little bit.
 And if you can't make it, it's okay because we're filming everything, and it will be on. But
 
 [00:01:18] Adam:  
-we're not going to show that immediately.
+We're not going to show that immediately.
 
 [00:01:19] Norm:  
 No.
@@ -92,7 +92,7 @@ No.
 It’ll be a couple weeks. Yeah, so...
 
 [00:01:21] Will:  
-it's not going to be live.
+It's not going to be live.
 
 [00:01:22] Adam:  
 If you want the benefit, you got to go.
@@ -116,7 +116,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:38] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:39] Will:  
 I like to give enough of a pause there that people are expecting. They're excited about it when we come in.
@@ -149,7 +149,7 @@ So it’s actually last Wednesday.
 This will happen. Yeah,
 
 [00:02:23] Will:  
-this will be in the past.
+This will be in the past.
 
 [00:02:24] Adam:  
 But I'm so I'm still not quite positive what I'm going to say, and this is frequent with me and talks. Right, I so I tend to leave these things until late, and I gestate, I think about them for a long time, and then I write them down a few hours before the talk. Many times I do that, and with this one, I'm not really sure what to do because if these are people that have given between $1,000 and $10,000 to the ASPCA, they agree with me wholeheartedly that everyone should go get rescue dogs and please have your dog neutered or spayed, and that there's way too many there's way more dogs out there who need homes and love. than there are homes and love, and so please stop adding to it by getting pure breed dogs, and go get a rescue dog.
@@ -161,7 +161,7 @@ Or if you want a pure breed dog, there's pure breed rescues for all breeds.
 Yes.
 
 [00:03:10] Will:  
-like if you want a golden retriever, you can go get a golden retriever at the golden retriever rescue. And I assure you, there's one of those.
+Like if you want a golden retriever, you can go get a golden retriever at the golden retriever rescue. And I assure you, there's one of those.
 
 [00:03:20] Adam:  
 And a greyhound, go get a former racer greyhound. They are the sweetest dogs alive. I mean, they're dumb as a box of hair, but they are super sweet natured.
@@ -182,7 +182,7 @@ Right.
 And just talking about.
 
 [00:03:43] Will:  
-what's their
+What's their
 
 [00:03:43] Norm:  
 expectation?
@@ -218,7 +218,7 @@ Look, here's the thing I think about cats: is you can love cats, but you still h
 Yeah, there's not
 
 [00:05:03] Norm:  
-okay. Yes, well, the difference is the cat need the cat needs you to love them, and the dog needs to love you.
+Okay. Yes, well, the difference is the cat need the cat needs you to love them, and the dog needs to love you.
 
 [00:05:11] Will:  
 No, the difference is the cat needs nothing from you.
@@ -260,7 +260,7 @@ Less vomiting, but okay.
 This required some management from me, right? Because
 
 [00:05:49] Will:  
-you were a much better roommate than I was.
+You were a much better roommate than I was.
 
 [00:05:50] Adam:  
 So his back went out, and he had back problems. So we went, and I, I, I found in our medicine cabinet a heating pad. Right, and he so I brought it to him, and he goes, " Oh, the hot and moist pad! You found the hot moist pad because it's literally called the hot and moist pad, and it's meant to have the outer layer wet, so that it like
@@ -401,7 +401,7 @@ That's it. We're going to talk about Guardians of the Galaxy. How about that, Vi
 Yes.
 
 [00:10:00] Will:  
-it was contrary to what I said right before you left for Australia. They did actually open worldwide, and you were able to see it while you were gone.
+It was contrary to what I said right before you left for Australia. They did actually open worldwide, and you were able to see it while you were gone.
 
 [00:10:16] Adam:  
 I was. We saw it. We had kind of an experience going to see it because what I did was I handed the task of booking us tickets to Thing Two. I said, " Hey, we want to see go go see Guardians of the Galaxy. We're in
@@ -410,7 +410,7 @@ I was. We saw it. We had kind of an experience going to see it because what I di
 Australia,
 
 [00:10:36] Adam:  
-yeah, but we were in Melbourne,
+Yeah, but we were in Melbourne,
 
 [00:10:36] Will:  
 Okay.
@@ -422,10 +422,10 @@ and we want to go see it." I said, " I've looked it up. It's playing a block fro
 Yeah,
 
 [00:11:07] Adam:  
-so then I say. Wait how does this work oh
+So then I say. Wait how does this work oh
 
 [00:11:12] Will:  
-well it's because you took his phone away so he didn't have Fandango
+Well it's because you took his phone away so he didn't have Fandango
 
 [00:11:15] Adam:  
 no he had his phone he had a laptop I said look it's called this is the theater go I sent him the link here's the theater it's got an eight o'clock showing there's seats available book it so he comes back and he says I booked it for the eight o'clock show we're good so 7:30 no the theater's like two blocks away 7:30 rolls around I'm like so do we need to print those tickets out or we can just go to will call he goes let me check oh dad I've messed up I didn't buy the tickets to that theater I bought it to a theater that's 45 minutes away
@@ -443,13 +443,13 @@ This is why you don’t get [unclear: a refund / a 3D / an agency].
 Hold on how much is a movie ticket in Australia
 
 [00:12:00] Adam:  
-let's see
+Let's see
 
 [00:12:01] Will:  
-do you remember
+Do you remember
 
 [00:12:02] Adam:  
-this is obscene we ended up spending it was the three it was. Like $18 or something like that.
+This is obscene we ended up spending it was the three it was. Like $18 or something like that.
 
 [00:12:10] Will:  
 Still cheaper than here.
@@ -509,7 +509,7 @@ The trailer was really good, but I had real basically I had real reservations. A
 He's the one that grows the most for sure,
 
 [00:13:38] Adam:  
-and I absolutely loved him. I just
+And I absolutely loved him. I just
 
 [00:13:42] Norm:  
 Bradley Cooper did a fantastic job.
@@ -533,19 +533,19 @@ I was like, " This is the best raccoon actor I've ever seen."
 Yeah,
 
 [00:14:13] Norm:  
-a great thing in terms of the performances is everyone, in terms of the heroes, everyone is revelation because Chris Pratt, you never seen, had seen him at that point do this kind of leading star role.
+A great thing in terms of the performances is everyone, in terms of the heroes, everyone is revelation because Chris Pratt, you never seen, had seen him at that point do this kind of leading star role.
 
 [00:14:25] Will:  
 Right.
 
 [00:14:25] Norm:  
-we knew he’d do the comedy.
+We knew he’d do the comedy.
 
 [00:14:26] Adam:  
 Yeah, isn't it funny the obligatory shirt off scene,
 
 [00:14:29] Norm:  
-which they kept for him, and then they did not use smartly so for Gamora for Zoe Saldana, which they had in the trailer.
+Which they kept for him, and then they did not use smartly so for Gamora for Zoe Saldana, which they had in the trailer.
 
 [00:14:29] Will:  
 Oh, they did.
@@ -554,7 +554,7 @@ Oh, they did.
 They had it in the trailer, but they didn't use in the movie. They cut it out, which thank goodness, because I think
 
 [00:14:42] Adam:  
-a gratuitous you are being bathed before you are.
+A gratuitous you are being bathed before you are.
 
 [00:14:45] Norm:  
 Yeah, or like she's putting on clothes or something.
@@ -581,7 +581,7 @@ And I don’t think that - I'm really glad because Benicio del Toro made that ro
 I assume the Collector will show up in the future installments of Guardians of the Galaxy,
 
 [00:15:19] Adam:  
-especially given the should we say the big spoiler at the end of the -
+Especially given the should we say the big spoiler at the end of the -
 
 [00:15:21] Will:  
 Hey, by the way, is this a spoiler cast?
@@ -590,7 +590,7 @@ Hey, by the way, is this a spoiler cast?
 Yes, yes.
 
 [00:15:21] Will:  
-of course it's a spoiler cast.
+Of course it's a spoiler cast.
 
 [00:15:26] Adam:  
 It was in the title when you clicked on it.
@@ -614,7 +614,7 @@ I really. What sucks about the DC? The Warner Brothers are struggling. They're s
 Yeah.
 
 [00:15:49] Norm:  
-and they have Superman.
+And they have Superman.
 
 [00:15:56] Adam:  
 Yeah,
@@ -623,7 +623,7 @@ Yeah,
 They made a lot of money.
 
 [00:15:57] Adam:  
-they're doing Zack Snyder's Batman vs Superman.
+They're doing Zack Snyder's Batman vs Superman.
 
 [00:15:58] Norm:  
 Yes, and it's all built. They want to have their big tentpole lead up to their Justice League. And now they're saying that their strategy to be anti Marvel to, or their strategy to counter the Marvel big Marvel Studios is to make serious movies. Is to make sure their superhero movies are gritty and serious.
@@ -650,10 +650,10 @@ Sorry, Maggie, I love you, but I'll love you more later. There’s space for bot
 [unclear: Kurnowski/Kalinowski] and then
 
 [00:17:01] Will:  
-yeah,
+Yeah,
 
 [00:17:01] Adam:  
-yeah. I mean, if you haven't read Batman Year One, Frank Miller's Batman origin story. It's phenomenal because it's both his and Commissioner Gordon's origins.
+Yeah. I mean, if you haven't read Batman Year One, Frank Miller's Batman origin story. It's phenomenal because it's both his and Commissioner Gordon's origins.
 
 [00:17:10] Will:  
 I felt like they pulled some stuff from that for Batman Begins.
@@ -668,13 +668,13 @@ Clearly lifted all the Carmine Falcone and all that stuff.
 Absolutely, absolutely, they totally did. I mean, it's all part of the canon, but I just think the way the pacing of learning what a badass Commissioner Gordon is,
 
 [00:17:29] Norm:  
-or so learning how cynical a city is, and how you have to live, how you have to
+Or so learning how cynical a city is, and how you have to live, how you have to
 
 [00:17:32] Adam:  
 Right.
 
 [00:17:32] Norm:  
-and it's of a time you know before technology and gadgets,
+And it's of a time you know before technology and gadgets,
 
 [00:17:35] Adam:  
 Right?
@@ -686,7 +686,7 @@ It's the roots of Batman where you are just a vigilante,
 Yeah.
 
 [00:17:39] Norm:  
-and you can do that.
+And you can do that.
 
 [00:17:40] Will:  
 He's just a good boxer, good fighter.
@@ -755,7 +755,7 @@ with the whistling whistling sword knife thing,
 Yeah.
 
 [00:18:50] Norm:  
-which is ridiculous. And the movie is full of ridiculous things: a talking raccoon, a whistling needle.
+Which is ridiculous. And the movie is full of ridiculous things: a talking raccoon, a whistling needle.
 
 [00:18:55] Will:  
 What's a raccoon?
@@ -782,7 +782,7 @@ Yeah. Kevin Feige, producer Joss Whedon. Yes.
 So what I'm interested in is, like, I feel like there is a tremendous amount of unity across the board in terms of the enjoyment factor I get out of Winter Soldier and Avengers and Guardians,
 
 [00:19:32] Norm:  
-and every movie plays a specific role in what you're supposed to get thematically,
+And every movie plays a specific role in what you're supposed to get thematically,
 
 [00:19:32] Adam:  
 Right.
@@ -806,7 +806,7 @@ That was 2000 2001,
 One or two, yeah.
 
 [00:20:11] Norm:  
-and Avi Arad was the big producer.
+And Avi Arad was the big producer.
 
 [00:20:13] Will:  
 X Men was before that, though.
@@ -818,10 +818,10 @@ Yes, it made fifty million opening weekend, but Spider Man made one hundred sixt
 Okay.
 
 [00:20:15] Norm:  
-and that's what broke through the
+And that's what broke through the
 
 [00:20:20] Adam:  
-nice facts on the top of your head.
+Nice facts on the top of your head.
 
 [00:20:22] Norm:  
 The consciousness.
@@ -830,13 +830,13 @@ The consciousness.
 This is what Norm’s here for.
 
 [00:20:23] Norm:  
-and
+And
 
 [00:20:25] Adam:  
 I’m impressed.
 
 [00:20:27] Norm:  
-for studios back then. I mean, there was no one unified structure. You had producers who championed their projects, directors who had their vision, and but Kevin Feige of Marvel is the guy who has had the vision since Iron Man, the first Iron Man with Jon Favreau, and you credit both those guys for being fans who had the foresight to seed in the things then then to explore and tap into you know rich tapestry of characters.
+For studios back then. I mean, there was no one unified structure. You had producers who championed their projects, directors who had their vision, and but Kevin Feige of Marvel is the guy who has had the vision since Iron Man, the first Iron Man with Jon Favreau, and you credit both those guys for being fans who had the foresight to seed in the things then then to explore and tap into you know rich tapestry of characters.
 
 [00:20:54] Will:  
 But I thought that all the I thought that the great Avengers initiative, not the one in the movie, but the thing that resulted in Thor and Captain America and then Avengers, and then I thought that was all a result of the massive success of Iron Man. I thought that I thought the massive success of Iron Man made this what seemed like at the time an insane. Multi-year. Plan.
@@ -875,7 +875,7 @@ And it made ninety ninety two millions opening weekend,
 Yeah.
 
 [00:21:45] Norm:  
-and then
+And then
 
 [00:21:46] Adam:  
 Iron Man is so good. The first Iron Man is such a masterpiece.
@@ -884,7 +884,7 @@ Iron Man is so good. The first Iron Man is such a masterpiece.
 Yeah,
 
 [00:21:49] Norm:  
-but it's also respects the writers,
+But it's also respects the writers,
 
 [00:21:49] Will:  
 Right?
@@ -953,7 +953,7 @@ immediately.
 Yeah.
 
 [00:23:29] Norm:  
-it's the type of you know Indiana Jones or and Han Solo type character.
+It's the type of you know Indiana Jones or and Han Solo type character.
 
 [00:23:34] Adam:  
 Right.
@@ -965,7 +965,7 @@ You're going to expect, and that title opening title sequence where he's singing
 Oh yeah, it does I mean, and it's the perfect mix of camp and
 
 [00:23:50] Will:  
-it's really well balanced because you could have gone a tiny bit in either direction, it would have been a disaster.
+It's really well balanced because you could have gone a tiny bit in either direction, it would have been a disaster.
 
 [00:23:55] Adam:  
 Lose that, yeah.
@@ -989,16 +989,16 @@ Like it has such delightful pacing all the way through the checking into you lik
 And then Drax his literal taking you know what is it what is this line why would you cut your finger across?
 
 [00:24:40] Adam:  
-actually so frankly Drax's line
+Actually so frankly Drax's line
 
 [00:24:44] Norm:  
 nothing goes over my head
 
 [00:24:46] Adam:  
-you can't use analogy with him it'll go over his head nothing goes over my head my reflexes are too quick I would just grab it
+You can't use analogy with him it'll go over his head nothing goes over my head my reflexes are too quick I would just grab it
 
 [00:24:52] Norm:  
-and the way he delivers
+And the way he delivers
 
 [00:24:53] Adam:  
 Oh my God.
@@ -1010,7 +1010,7 @@ It’s so good.
 I was like wow that's like it's like four or three levels to that it's so fucking brilliant oh my god I wanted to pause the movie just to enjoy that moment for an extra like 40 seconds
 
 [00:25:06] Norm:  
-and the fact they got it you know they could have got the Rock they could have got any well known big dude. They got an unknown.
+And the fact they got it you know they could have got the Rock they could have got any well known big dude. They got an unknown.
 
 [00:25:13] Adam:  
 He did. What's his name?
@@ -1025,7 +1025,7 @@ Bautista.
 Yeah.
 
 [00:25:16] Will:  
-he's been in other stuff.
+He's been in other stuff.
 
 [00:25:18] Adam:  
 He's fantastic. He's really, really lovely, and it's a, it's terrific, terrific characterization. And you really liked how wooden he is, and how inaccessible, except when he talks. It's true. Oh, I wasn't paying attention.
@@ -1097,7 +1097,7 @@ Wow!
 Yeah,
 
 [00:27:05] Adam:  
-she's a revelation. Really was very scary.
+She's a revelation. Really was very scary.
 
 [00:27:07] Norm:  
 Oh, fantastic!
@@ -1112,7 +1112,7 @@ When they're talking to Josh Brolin Thanos, and she's like. Yes, Dad, and oh, it
 Oh, that's Brolin. Sorry, I didn't realize.
 
 [00:27:17] Norm:  
-that's Josh Brolin because he's playing the villain in Avengers three. And
+That's Josh Brolin because he's playing the villain in Avengers three. And
 
 [00:27:22] Adam:  
 I thought that was Ultron.
@@ -1136,7 +1136,7 @@ He's in. You see the television show Pushing Daisies. Also, he's in the new Hobb
 Right, right,
 
 [00:27:47] Norm:  
-right. He plays a.
+Right. He plays a.
 
 [00:27:50] Adam:  
 I can't remember his name.
@@ -1154,7 +1154,7 @@ No, the
 woodland. Yeah,
 
 [00:27:56] Norm:  
-but he was in Pushing Daisies. He was in The Fall. But great, great makeup.
+But he was in Pushing Daisies. He was in The Fall. But great, great makeup.
 
 [00:28:02] Adam:  
 Yeah, really good. Really, I also liked John C. Reilly and Peter Serafinowicz.
@@ -1169,7 +1169,7 @@ When they're asking. But what if I really want the thing that the guy's got? Can
 Still a crime. Still stealing. The that the sky space fight at the end was something like they did something really well with that that you haven't really seen since like Return of the Jedi. You, I mean, like I think about
 
 [00:28:36] Adam:  
-an epic battle, an epic. Really, still feel like you understand what’s going on.
+An epic battle, an epic. Really, still feel like you understand what’s going on.
 
 [00:28:40] Will:  
 Exactly. Yeah. If you look at even okay, so the exception probably is the episode three at the beginning at the space battle when
@@ -1196,13 +1196,13 @@ Yeah, and there's multiple things going on at the same time. You're cutting back
 But it was really pretty. The big which,
 
 [00:29:19] Will:  
-the big net that the defending ships make.
+The big net that the defending ships make.
 
 [00:29:19] Adam:  
 Yeah.
 
 [00:29:19] Will:  
-like push it up. You're like, this is so dumb.
+Like push it up. You're like, this is so dumb.
 
 [00:29:27] Adam:  
 Really, that's your plan?
@@ -1238,7 +1238,7 @@ You think so?
 Well, I just think that there were. I don't have specific examples. I’ll have to watch the film again. But at the same time, that kind of worked for his character, for his characterization, and the film's comic timing. Like the film is beautifully edited with the jokes and the payoffs delivered both visually and orally all over the place at just the most perfect timing. Yeah. It's hard. It's really extra impressive when the editors got that comic timing. That tight.
 
 [00:31:04] Will:  
-the visual there, I feel like that's a movie that you can watch multiple times because there are going to be a lot of visual gags.
+The visual there, I feel like that's a movie that you can watch multiple times because there are going to be a lot of visual gags.
 
 [00:31:10] Adam:  
 Absolutely.
@@ -1256,7 +1256,7 @@ Right, and they clearly took that aesthetic and kind of yeah, it still feels lik
 According to John Knoll, one of the hardest shots to film in Avengers
 
 [00:31:43] Will:  
-the Loki
+The Loki
 
 [00:31:44] Adam:  
 smashing Loki around.
@@ -1277,10 +1277,10 @@ I’m always angry.
 Oh my god,
 
 [00:32:01] Norm:  
-that slow transition,
+That slow transition,
 
 [00:32:03] Adam:  
-and it's so perfectly done. It's easy to not realize how you how all the choices, hundreds and hundreds of choices of how you're going to make that moment clear visually. So that the audience is just totally on board because you're in a climax. You don't have time to lay groundwork. That just has to be done. It's beautiful.
+And it's so perfectly done. It's easy to not realize how you how all the choices, hundreds and hundreds of choices of how you're going to make that moment clear visually. So that the audience is just totally on board because you're in a climax. You don't have time to lay groundwork. That just has to be done. It's beautiful.
 
 [00:32:21] Will:  
 It's what like a three, three or four frame. I mean three or four second transition. It's long, so it's 60 frames.
@@ -1289,7 +1289,7 @@ It's what like a three, three or four frame. I mean three or four second transit
 Yeah.
 
 [00:32:21] Will:  
-yeah, that's tough.
+Yeah, that's tough.
 
 [00:32:27] Adam:  
 There's a lot of storytelling to do in a very short period of time.
@@ -1307,7 +1307,7 @@ Right, right, right.
 Yes,
 
 [00:33:00] Adam:  
-nice word. I didn't know that word.
+Nice word. I didn't know that word.
 
 [00:33:02] Will:  
 I listen to film podcasts.
@@ -1364,7 +1364,7 @@ Okay. Just voiced.
 Yeah. I mean, he
 
 [00:33:50] Norm:  
-he was brought in relatively late in production.
+He was brought in relatively late in production.
 
 [00:33:52] Will:  
 Well, I mean, I'm sure he has one line over and over again, but the delivery on that line
@@ -1400,7 +1400,7 @@ Oh, nice!
 So,
 
 [00:34:11] Will:  
-oh, that's good.
+Oh, that's good.
 
 [00:34:11] Norm:  
 It's Vin Diesel's voice.
@@ -1448,7 +1448,7 @@ Yeah. So I was thinking that you could do it where it was flexible material, and
 We saw somebody who had done a 3D printed mechanism to curl, and you could put those in different and like just a
 
 [00:35:46] Adam:  
-little tentacle
+Little tentacle
 
 [00:35:48] Will:  
 tentacle, and you yank you pull tension on a cord that runs through the edges, and you could do multiples of those to weave it back and forth.
@@ -1487,7 +1487,7 @@ Well, you're just gonna paint your body green, and you know you can be Drax.
 I can be Zoe Saldana
 
 [00:36:48] Norm:  
-or Drax or
+Or Drax or
 
 [00:36:49] Adam:  
 Oh, Drax.
@@ -1499,7 +1499,7 @@ There you go.
 So if you're one of the like seven people listening to this who hasn't seen Guardians of the Galaxy, well
 
 [00:36:59] Will:  
-now we should have said this at the beginning.
+Now we should have said this at the beginning.
 
 [00:37:00] Adam:  
 Yeah, you really should have told us at the beginning. Yeah, otherwise, you know, we still would have said everything.
@@ -1574,7 +1574,7 @@ So let's let's.
 I could do that on Sunday if you want it. Let's talk about when we can do it.
 
 [00:38:30] Will:  
-yeah, yeah. Let's have some scheduling time and let's have some. Let's do that right now. It's a great time
+Yeah, yeah. Let's have some scheduling time and let's have some. Let's do that right now. It's a great time
 
 [00:38:30] Adam:  
 On the podcast.

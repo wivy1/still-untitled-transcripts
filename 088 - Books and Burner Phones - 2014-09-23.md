@@ -59,7 +59,7 @@ So as it cuts across here, I'm going to switch it to another side. I didn’t wa
 Brace yourself mentally already. Oh, right,
 
 [00:00:36] Adam:  
-you had it here. No,
+You had it here. No,
 
 [00:00:37] Will:  
 put it here and there. That’s what we were both trying. Okay,
@@ -101,10 +101,10 @@ So. I was in Portland last weekend,
 Yeah.
 
 [00:01:03] Will:  
-and the first thing I noticed as a resident of San Francisco for the last 15 years, and I haven't been kind of leisurely in another city in a while. Usually, when Norm and I go someplace for work,
+And the first thing I noticed as a resident of San Francisco for the last 15 years, and I haven't been kind of leisurely in another city in a while. Usually, when Norm and I go someplace for work,
 
 [00:01:12] Adam:  
-it’s very direct.
+It’s very direct.
 
 [00:01:12] Will:  
 It’s pretty busy, and I noticed that you don’t see everybody standing on the side of the street there with their phone out.
@@ -134,10 +134,10 @@ So this is actually. Julia and I confront this a lot, both because of our own di
 They don't. No, no, but I mean,
 
 [00:02:18] Adam:  
-and
+And
 
 [00:02:19] Will:  
-they don't know a time before the internet.
+They don't know a time before the internet.
 
 [00:02:21] Adam:  
 They don't know a time before the internet, and our, you know, our navigation of the restriction of the - of their screen time is a very difficult process. We use it as a - it's definitely a carrot and also a stick. And when they screw up really badly, it really hurts, right? To take away all the digital.
@@ -146,10 +146,10 @@ They don't know a time before the internet, and our, you know, our navigation of
 What's the new TV was
 
 [00:02:42] Adam:  
-absolutely
+Absolutely
 
 [00:02:43] Norm:  
-in the '60s.
+In the '60s.
 
 [00:02:44] Adam:  
 But then, and I actually did read one study that said it almost doesn't matter what the restriction is as long as you have some,
@@ -179,10 +179,10 @@ I kind of assume that the TV stuff isn't a problem anymore.
 Which no one’s watching.
 
 [00:03:27] Norm:  
-no one's
+No one's
 
 [00:03:28] Will:  
-do they care?
+Do they care?
 
 [00:03:28] Adam:  
 We almost don’t watch TV anymore. I mean, they watch movies downstairs, but that's fine with me.
@@ -212,7 +212,7 @@ That whole thing where people are when we were kids, where you used to watch. I 
 Friends, Seinfeld,
 
 [00:04:08] Adam:  
-yeah, Mad About You.
+Yeah, Mad About You.
 
 [00:04:08] Will:  
 Yeah.
@@ -260,7 +260,7 @@ couch cover and that pit is all set up to sit, and so that eight or nine people 
 Yeah,
 
 [00:05:11] Norm:  
-but it's not like I grew up in a house where the TV was in like the kitchen, like dining room almost.
+But it's not like I grew up in a house where the TV was in like the kitchen, like dining room almost.
 
 [00:05:18] Adam:  
 Yeah.
@@ -278,7 +278,7 @@ Well, it's nice if you're do chopping or something. I mean, I don't have a TV in
 So we had some interesting. There's some interesting digital restrictions we went undergoing to Australia, which is
 
 [00:05:48] Will:  
-was a nice segue.
+Was a nice segue.
 
 [00:05:49] Adam:  
 Thank you. Which is a few years ago. I see. I have a phobia now because a few years ago I went to Canada, and I've probably talked about this on one of our podcasts. I went to Toronto or Montreal, Montreal. And I turned on my phone and surfed the web for a couple of hours.
@@ -320,7 +320,7 @@ Holy God!
 Yeah.
 
 [00:06:25] Will:  
-that's insane. You could do telegrams in 1910 for less than that.
+That's insane. You could do telegrams in 1910 for less than that.
 
 [00:06:29] Adam:  
 Yep. Yeah, I am not kidding about the $0.10 a kilobyte. That's that's like that's a real
@@ -341,7 +341,7 @@ I was in Montreal. I surfed the web on the computer for some research. Blah blah
 It's a lot of red velvet -
 
 [00:06:55] Adam:  
-and we love how kind of not cool it is, right? It means that it's quiet, and I like that. Hmm. So we're actually by the pool at the Hilton, total cliche, and my phone stops working. So I dial six one one, and she says, " Oh yes, your phone doesn't work because of your inordinately large bill." And I'm like, " I'm paid up, 100%." She's like, " Yeah, but you racked up a lot of costs. Were you in Canada yesterday?" Yeah.
+And we love how kind of not cool it is, right? It means that it's quiet, and I like that. Hmm. So we're actually by the pool at the Hilton, total cliche, and my phone stops working. So I dial six one one, and she says, " Oh yes, your phone doesn't work because of your inordinately large bill." And I'm like, " I'm paid up, 100%." She's like, " Yeah, but you racked up a lot of costs. Were you in Canada yesterday?" Yeah.
 
 [00:07:20] Will:  
 Oh, that was your first mistake. No, I lost my phone yesterday.
@@ -377,7 +377,7 @@ Highway robbery.
 Yeah.
 
 [00:08:27] Adam:  
-you are waiting at an intersection between two countries and exploiting the fact that you know that people are going to forget to turn off their phones and screw them. So, I am not going to pay a penny of this. And so we hung up.
+You are waiting at an intersection between two countries and exploiting the fact that you know that people are going to forget to turn off their phones and screw them. So, I am not going to pay a penny of this. And so we hung up.
 
 [00:08:40] Will:  
 Did did you hold on? Whose name is the account on?
@@ -461,10 +461,10 @@ Yeah.
 Like we know people who live in upstate New York, and if they pick up the Rogers Tower,
 
 [00:10:25] Adam:  
-oh, they get really
+Oh, they get really
 
 [00:10:26] Will:  
-right. So it's a constant problem.
+Right. So it's a constant problem.
 
 [00:10:27] Norm:  
 The carriers have to, for a large extent, to a large extent, fix this problem.
@@ -479,13 +479,13 @@ And this was a problem because people were getting data plans, and a lot of that
 new. It's no, it's still
 
 [00:10:37] Norm:  
-and it's still bad, but it's
+And it's still bad, but it's
 
 [00:10:40] Adam:  
 It's still
 
 [00:10:40] Norm:  
-your experiences.
+Your experiences.
 
 [00:10:41] Adam:  
 Still, the default is let's milk as much money out of this unexplored, unregulatable space as we can, because it is by definition unregulatable.
@@ -494,7 +494,7 @@ Still, the default is let's milk as much money out of this unexplored, unregulat
 Okay, so
 
 [00:10:53] Adam:  
-except by the market forces, right?
+Except by the market forces, right?
 
 [00:10:55] Will:  
 So, what do you do now? So,
@@ -503,10 +503,10 @@ So, what do you do now? So,
 So what I do now is here's what I said: No, we land in Australia, me, the boys, and Julia, and I'm like, everybody, phones in airplane mode until we leave Australia. I swear to God, not
 
 [00:11:09] Will:  
-even, not even
+Even, not even
 
 [00:11:10] Adam:  
-for a second.
+For a second.
 
 [00:11:11] Will:  
 Why, why don't you just get a SIM card, an Australian SIM card, and jam it in?
@@ -707,7 +707,7 @@ So at any rate, we it was weird not being able to look stuff up on the internet
 immediately. Yeah,
 
 [00:15:44] Adam:  
-that felt like it was weird at first, and then it was weird a couple of times a day after that. Well, it was also unpleasant to navigate. I think that obviously, all of this will go away.
+That felt like it was weird at first, and then it was weird a couple of times a day after that. Well, it was also unpleasant to navigate. I think that obviously, all of this will go away.
 
 [00:15:56] Will:  
 That’s infrastructure.
@@ -785,19 +785,19 @@ So, you have your burner phone, like a common drug dealer,
 and we come back to our rooms and use Wi Fi in the hotel
 
 [00:18:04] Will:  
-in the hotel
+In the hotel
 
 [00:18:04] Adam:  
 rooms. Wi Fi all over Australia was frequently free in the hotels
 
 [00:18:10] Will:  
-in nice hotels.
+In nice hotels.
 
 [00:18:11] Adam:  
 In the nice hotels,
 
 [00:18:12] Will:  
-you are not saying the motel?
+You are not saying the motel?
 
 [00:18:13] Adam:  
 U.S. I find that the nicer the hotel, the more expensive Wi Fi. Oh, yeah, it's true.
@@ -827,7 +827,7 @@ Oh, really?
 It's blazing!
 
 [00:19:00] Norm:  
-it's like that Qwest commercial. That all the Qwest where it's like the middle of nowhere, and the guy walks in and goes, " What movies you have? Every movie ever made?
+It's like that Qwest commercial. That all the Qwest where it's like the middle of nowhere, and the guy walks in and goes, " What movies you have? Every movie ever made?
 
 [00:19:07] Adam:  
 Oh, right.
@@ -851,7 +851,7 @@ So you say you read a ton of books. Did you take paper copies of books with you?
 I took a couple, and yeah, I didn't read them digitally. I read everything in a paper copy. I brought a couple and bought several while I was there,
 
 [00:19:48] Will:  
-and left some behind. Or
+And left some behind. Or
 
 [00:19:50] Adam:  
 We shipped them back.
@@ -923,7 +923,7 @@ Oh wow!
 Right, you lighten your load as you go. Right, and that is a key part of backpacking. But now
 
 [00:22:34] Will:  
-you just take a Kindle.
+You just take a Kindle.
 
 [00:22:35] Adam:  
 That’s it. You bring a Paperwhite, and you have one weight that carries all the books you want.
@@ -968,13 +968,13 @@ Hold on, but are you a robot apocalypse prepper or are you a super flu prepper?
 But it really does appeal to me, Norm. I you know I think about it a lot. There's the Appalachian Trail along up the East Coast, and then the Pacific Crest Trail, and there's a whole bunch of different trails around the world
 
 [00:24:28] Will:  
-and long trails.
+And long trails.
 
 [00:24:28] Adam:  
 And long.
 
 [00:24:28] Will:  
-you can hike the length of the Andes in South America.
+You can hike the length of the Andes in South America.
 
 [00:24:32] Adam:  
 You know -
@@ -983,10 +983,10 @@ You know -
 If you're insane,
 
 [00:24:33] Adam:  
-that all sounds really. I mean, I don't have the desire to put myself in genuine like abiding physical danger, but I do love the idea of spending weeks out in the wilderness, feeling that clear headspace and
+That all sounds really. I mean, I don't have the desire to put myself in genuine like abiding physical danger, but I do love the idea of spending weeks out in the wilderness, feeling that clear headspace and
 
 [00:24:48] Norm:  
-or just in the middle of America.
+Or just in the middle of America.
 
 [00:24:49] Will:  
 There's there's there's no -
@@ -1088,7 +1088,7 @@ Absolutely, absolutely. And walking through the Mojave Desert as opposed to walk
 Get out in front of that. You don't want to—if the movie comes out bad, you know, you don't want to be. Plus,
 
 [00:28:09] Norm:  
-you don't want the copy of the book. That's a
+You don't want the copy of the book. That's a
 
 [00:28:09] Adam:  
 Yeah.
@@ -1187,7 +1187,7 @@ Yeah. What was really fascinating was the difference in his experience. The thin
 Really?
 
 [00:31:09] Adam:  
-they would like he'd see them. They'd get to a ridge. They'd see him, and they just keep on walking.
+They would like he'd see them. They'd get to a ridge. They'd see him, and they just keep on walking.
 
 [00:31:13] Will:  
 Huh?
@@ -1238,16 +1238,16 @@ Yes.
 What some might call a book club conversation about the book and
 
 [00:32:38] Adam:  
-yes, so read it.
+Yes, so read it.
 
 [00:32:40] Will:  
 Read it,
 
 [00:32:41] Adam:  
-and
+And
 
 [00:32:42] Will:  
-and yeah. Let's say we'll do it three episodes from now.
+And yeah. Let's say we'll do it three episodes from now.
 
 [00:32:42] Adam:  
 Perfect.
@@ -1259,7 +1259,7 @@ And if you like listening to podcasts, it's an audio book also.
 Exactly,
 
 [00:32:49] Norm:  
-which is like a long podcast.
+Which is like a long podcast.
 
 [00:32:50] Will:  
 Right. It's like a narrative driven podcast.
@@ -1292,7 +1292,7 @@ Okay.
 All the way through, but I wasn't left with anything that felt. Well, I kind of was. Anyway, I read The Luminaries, which would be standard reading for anyone visiting New Zealand because it covers the Hokitika and Dunedin and. Dunedin, Dunedin. I can't remember how to pronounce it. Again, people are yelling at their computers right now, telling me
 
 [00:33:55] Will:  
-it's the best way to make podcasts.
+It's the best way to make podcasts.
 
 [00:33:56] Adam:  
 I think that's a fine place to finish.

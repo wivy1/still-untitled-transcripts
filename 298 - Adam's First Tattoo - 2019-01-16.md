@@ -92,7 +92,7 @@ Yeah, I'm actually doing a couple this weekend and making arrangements with vari
 Oh, excellent,
 
 [00:02:45] Adam:  
-absolutely.
+Absolutely.
 
 [00:02:47] Norm:  
 I will live vicariously and follow it on your Twitter feed. Something I also saw on your Twitter feed: you had a first.
@@ -194,7 +194,7 @@ No, the tattoo artist and I sat and made sketches for the first hour. I don't kn
 Right, right.
 
 [00:06:18] Adam:  
-I enjoy that process. of collaboration.
+I enjoy that process of collaboration.
 
 [00:06:20] Norm:  
 Well, they're an artist, and people seek out certain tattoo artists for their art.
@@ -227,10 +227,10 @@ No, I'm not thinking about it. No, no, I like the mental exercise.
 Yeah,
 
 [00:07:06] Norm:  
-yeah.
+Yeah.
 
 [00:07:06] Adam:  
-I mentioned it to my friend Dave, who was here at the shop this weekend, and he said he has a friend with, who's an architect who has little triangles placed on his arm that are specific distances away. Basically, the same thing. I love the idea that it's useful, and I'm not sure that my next tattoo is going to be useful in the same way. But I still want it to be something I refer to. I still want it to be something. that...
+I mentioned it to my friend Dave, who was here at the shop this weekend, and he said he has a friend with, who's an architect who has little triangles placed on his arm that are specific distances away. Basically, the same thing. I love the idea that it's useful, and I'm not sure that my next tattoo is going to be useful in the same way. But I still want it to be something I refer to. I still want it to be something that...
 
 [00:07:33] Norm:  
 You have a reason, not not purely aesthetic.
@@ -278,10 +278,10 @@ No, that's like '80s
 or the. I mean, if you grew up in the '70s, you would have it in the '80s potentially.
 
 [00:09:20] Adam:  
-You'd have the Adam West Batman logo, Yeah, yeah. and then if you had it in the set in the '80s, you do Tim Burton in the '90s. Well, I mean, there must be some people who love all the Joel Schumacher Batman films,
+You'd have the Adam West Batman logo, Yeah, yeah. And then if you had it in the set in the '80s, you do Tim Burton in the '90s. Well, I mean, there must be some people who love all the Joel Schumacher Batman films,
 
 [00:09:33] Norm:  
-right? You could get the nipples tattooed on.
+Right? You could get the nipples tattooed on.
 
 [00:09:38] Adam:  
 Who we talked about that already. I work. I worked with the guy who sculpted the nipples. Jose?
@@ -293,13 +293,13 @@ Oh, no, yeah, yeah, yeah, yeah. From Ironhead Studio.
 Yeah,
 
 [00:09:47] Norm:  
-yeah. I mean, the idea, like I know, gets a lot of flack, but. The idea, the direction he was given, an idea he came up with was like a callback to like Roman armor, the gladiator.
+Yeah. I mean, the idea, like I know, gets a lot of flack, but. The idea, the direction he was given, an idea he came up with was like a callback to like Roman armor, the gladiator.
 
 [00:10:00] Adam:  
 Understood,
 
 [00:10:01] Norm:  
-right? And that that they sculpted the nipples in that. Yeah, so I completely get it.
+Right? And that that they sculpted the nipples in that. Yeah, so I completely get it.
 
 [00:10:06] Adam:  
 I think Joel Schumacher just lost his mind a little bit,
@@ -383,7 +383,7 @@ I think you might be right.
 I think that there's a lot of people, fans, superhero fans, comic book fans, who when they think Animation in theaters, they think either direct to DVD because there was a whole phase where DC and Marvel put out animated features. We've seen animated Spider-Man on TV,
 
 [00:12:04] Adam:  
-yeah,
+Yeah,
 
 [00:12:04] Norm:  
 and people go to theaters because, for better or worse, they want to see a live-action film most of the time. That's why Spider-Man: Far From Home or Homecoming did so well, right? And those are fine movies, but I think animation has a stigma, right? It's the same reason that very few animated films have been nominated for Best Picture, and there's still yet to be one that has surpassed that and been won Best Picture at the Oscars. This elevates the art form and is just a great movie.
@@ -425,7 +425,7 @@ And I really agree with that. When I finally read an article that sort of explic
 Well, and I'll go deeper on that. And I was thinking about that earlier, and a lot of that is because, and maybe Zack Snyder, because like his films, 300, Watchmen, and to some extent Batman v Superman, he used the graphic novels, used the comic books as his storyboards, right? And in comics, the spaces in between the panels are very important and happen in your imagination,
 
 [00:14:47] Adam:  
-right? Right.
+Right? Right.
 
 [00:14:48] Norm:  
 And he didn't fulfill. Those spaces in between the panels.
@@ -476,7 +476,7 @@ And the roommate, yeah, and the roommate is who we, I guess, people know.
 He's Tom Holland's roommate.
 
 [00:17:17] Norm:  
-It's the same based on the same character. Yeah, yeah. There, I think there is like a fake Chance the rapper because they play with like alternate universe. like the fake Coca-Cola.
+It's the same based on the same character. Yeah, yeah. There, I think there is like a fake Chance the rapper because they play with like alternate universe, like the fake Coca-Cola.
 
 [00:17:25] Adam:  
 Yes, so what it is is that Chance. Forgive my lack of knowledge because I'm old, but Chance I think plays around with the number three, and they change it to the number four. So again, it's like it's a slightly different timeline. Another thing that about this movie that I found interesting, being in my 50s, is the talk show with Hasan Minhaj.
@@ -497,7 +497,7 @@ It is a riff on those. But I will tell you that Thing Two showed that to me and 
 It totally true because he is speaking to his peers, like millennials, and the flow, the performance, the performative aspect of how he's talking about real news stuff. Like that's why I am going to defer a generation like mine is going to maybe defer to John Oliver,
 
 [00:20:08] Adam:  
-right?
+Right?
 
 [00:20:08] Norm:  
 Type, and then maybe there's a certain generation that will be more, you know, the Jon Stewart type. But this is the evolution of that.
@@ -512,7 +512,7 @@ The ebbs and flows when Miles is talking to his dad through the wall, just those
 Three directors,
 
 [00:21:12] Norm:  
-yes, three directors. One of the co writers was, I believe, Chris Miller, Phil Lord, the directors and writers of the Lego Movie, 21 Jump Street. They were producers on this, so you had their sensibility. I mean, watching this,
+Yes, three directors. One of the co writers was, I believe, Chris Miller, Phil Lord, the directors and writers of the Lego Movie, 21 Jump Street. They were producers on this, so you had their sensibility. I mean, watching this,
 
 [00:21:26] Adam:  
 it's also laugh out loud funny.
@@ -692,7 +692,7 @@ I think we’ve Covered everything. I mean, Spider Verse is it's just we don't. 
 No,
 
 [00:24:27] Norm:  
-right now, it’s a wholehearted recommendation. It's one of those things. Definitely. I don't think you need to see it in 3D.
+Right now, it’s a wholehearted recommendation. It's one of those things. Definitely. I don't think you need to see it in 3D.
 
 [00:24:33] Adam:  
 No, it's funny. I watched it in 2D, and there are artifacts. They play around with the look of the red green shift in 3D for background characters in the film.
@@ -713,7 +713,7 @@ Right,
 like the individual pixels being split apart, but because I think some people have said that watching visually it's so loud,
 
 [00:25:08] Adam:  
-yeah,
+Yeah,
 
 [00:25:08] Norm:  
 that it almost takes you know 10 15 minutes to acclimate yourself.
@@ -731,7 +731,7 @@ No, I didn't feel like I needed that. Who is Kingpin again?
 Uh oh! The actor I don't know.
 
 [00:25:26] Adam:  
-Oh no! I looked it up. It's a really great actor. Hold on! I know you're yelling. at me.
+Oh no! I looked it up. It's a really great actor. Hold on! I know you're yelling at me.
 
 [00:25:30] Unknown speaker, possibly Norm or Adam:  
 Oh,
@@ -788,7 +788,7 @@ Right.
 of it all still resonates. But I grew up with the Peter Parker in the comics when Todd McFarlane was doing it and J. Michael Straczynski was doing it a little older, and that's a Peter Parker that I had never seen on screen either. A more mature someone who's been doing it for 10, 15 years,
 
 [00:27:04] Adam:  
-yeah,
+Yeah,
 
 [00:27:04] Norm:  
 and is confident about it. So I was really happy to see that Peter Parker, portrayed.
@@ -800,7 +800,7 @@ a wonderful voice characterization of the character. You are immediately drawn t
 New Girl,
 
 [00:27:18] Norm:  
-yes, and Jurassic World.
+Yes, and Jurassic World.
 
 [00:27:19] Adam:  
 Oh, he's also wonderful. Are you starting to forget names, Papa?
@@ -818,7 +818,7 @@ I got 85% of the names. 10 15 percent have been gone, but all the different vers
 In fact, the John Mulaney Spider Pig,
 
 [00:27:43] Norm:  
-yeah,
+Yeah,
 
 [00:27:43] Adam:  
 unbelievably great.
