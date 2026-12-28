@@ -877,10 +877,10 @@ Still don't know that. That's what's amazing about it.
 [00:34:18] Adam:  
 That's where Adam Sandler got the idea.
 
-[00:34:18] Janet Varney:  
+[00:34:20] Janet Varney:  
 Oh god.
 
-[00:34:18] Will:  
+[00:34:21] Will:  
 Oh god.
 
 [00:34:23] Adam:  

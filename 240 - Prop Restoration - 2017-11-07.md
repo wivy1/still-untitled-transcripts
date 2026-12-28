@@ -133,10 +133,10 @@ Yeah, absolutely.
 [00:05:03] Norm:  
 It's not a prop. It's not a prop replica.
 
-[00:05:03] Tom Spina:  
+[00:05:06] Tom Spina:  
 No,
 
-[00:05:03] Norm:  
+[00:05:06] Norm:  
 It's that's different.
 
 [00:05:07] Tom Spina:  

@@ -1333,10 +1333,10 @@ And Adam was compelled by the spoiler to binge it. I was compelled by the review
 [00:32:10] Adam:  
 And it also it might be that that is actually also part and parcel of a future spoiler.
 
-[00:32:10] Norm:  
+[00:32:15] Norm:  
 Sure,
 
-[00:32:10] Adam:  
+[00:32:16] Adam:  
 We don't know.
 
 [00:32:16] Norm:  

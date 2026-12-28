@@ -563,10 +563,10 @@ Very slow. It was very slow.
 Build to Godzilla fighting the same monster essentially three times,
 
 [00:20:12] Adam:  
-and I. I really felt like I liked how quickly you got to see Godzilla. Oh, great! This is the movie that we're in. We're seeing monsters right away. I
+and I. I really felt like I liked how quickly you got to see Godzilla. Oh, great! This is the movie that we're in. We're seeing monsters right away.
 
 [00:20:20] Will:  
-Don't show up to a Godzilla movie for intense character studies and self reflection on the meaning of life in a world filled with monsters.
+I don't show up to a Godzilla movie for intense character studies and self reflection on the meaning of life in a world filled with monsters.
 
 [00:20:27] Adam:  
 But look, remember that Joss Whedon fought so hard for the farmhouse scene in the Avengers

@@ -518,7 +518,7 @@ It was a house ad for their other book they were publishing.
 I love the idea of someone who specializes in reading indices.
 
 [00:34:40] Mary Roach:  
-Ah, yeah, I love. I, I'm a. I go straight for the index. I mean, it's you know, if it's something, a research type of project, I don't. Even think about reading the whole book, just straight to the index, and there, and also people who do indexes. What are they? Have index indexers? I guess they're called indexers. Yeah, that's a.
+Ah, yeah, I love. I, I'm a. I go straight for the index. I mean, it's you know, if it's something, a research type of project, I don't even think about reading the whole book, just straight to the index, and there, and also people who do indexes. What are they? Have index indexers? I guess they're called indexers. Yeah, that's a.
 
 [00:35:04] Adam:  
 And I found myself wondering because they did one for my book, and I didn't even ask them. Did you? Do you guys just run a computer program for common words, and then you

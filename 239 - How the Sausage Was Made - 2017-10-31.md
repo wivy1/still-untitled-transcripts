@@ -601,10 +601,10 @@ Yeah.
 [00:22:17] Adam:  
 But when it came time for the questioning, was when he really shined because they would ask these technical questions that you could tell from long experience of seeing this process and understanding it deeply. And this is a crowd that was laughing at like p-value jokes,
 
-[00:22:17] Kishore:  
+[00:22:32] Kishore:  
 Yeah,
 
-[00:22:17] Adam:  
+[00:22:32] Adam:  
 Right.
 
 [00:22:32] Kishore:  

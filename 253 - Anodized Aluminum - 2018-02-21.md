@@ -1048,10 +1048,10 @@ I don't know.
 [00:27:59] Will:  
 I started reading * Neuromancer*. It's astounding. Like, do you want me to spoil the one thing that William Gibson completely missed?
 
-[00:27:59] Adam:  
+[00:28:09] Adam:  
 Yeah,
 
-[00:27:59] Will:  
+[00:28:09] Will:  
 Cell phones.
 
 [00:28:10] Adam:  

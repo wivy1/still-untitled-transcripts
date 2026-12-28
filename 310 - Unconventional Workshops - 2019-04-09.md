@@ -380,7 +380,7 @@ Okay, your shop is that at your house or is that a place you rent?
 Currently the small space is what I rent. The barn will go on my property. So,
 
 [00:17:12] Norm:  
-Do you guys have thoughts about? I don't like having the place where I work be at home. I feel like it's tough to do this thing. I would rather rent a location that can keep messy. And when I'm there, that's the only thing I'm working on.
+Do you guys have thoughts about? Because I don't like having the place where I work be at home. I feel like it's tough to do this thing. I would rather rent a location that can keep messy. And when I'm there, that's the only thing I'm working on.
 
 [00:17:26] Kayte:  
 Originally, I thought that's what I wanted, and I'll tell you this. So, before I had space in my house, but I wanted somewhere external. So, I started renting a studio space, and I found that I would find any excuse possible not to go there. I would be on my living room floor with everything spread out, and it's just like, wait, I'm paying for a space. Why am I doing this? And so, the idea of having a place in my house or like just outside my house on my property. Where I'm there, I can't have an excuse not to go in and get to work, and I can stay in my pajamas. I can do whatever I want. I really like having it as close as possible. Now,
