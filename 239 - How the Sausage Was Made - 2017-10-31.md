@@ -526,10 +526,10 @@ Yeah, I was gonna say.
 [00:19:29] Kishore:  
 Well, spoiler: Pluto came in and beat them both. Oh, as the run-in
 
-[00:19:29] Adam:  
+[00:19:35] Adam:  
 Hilarious.
 
-[00:19:29] Kishore:  
+[00:19:35] Kishore:  
 My favorite thing that happened though is we did this Rosalind Franklin versus Watson and Crick match, and they're fighting for we built a Nobel Prize championship belt.
 
 [00:19:44] Adam:  

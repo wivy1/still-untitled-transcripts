@@ -100,10 +100,10 @@ Absolutely, absolutely. And actually, I don't know if you was. I mean, I started
 [00:02:49] Adam:  
 And speak. Okay, I'm gonna do. I'm going to segue here because you said it's hot.
 
-[00:02:49] Norm:  
+[00:02:54] Norm:  
 Yeah,
 
-[00:02:49] Adam:  
+[00:02:55] Adam:  
 Because holy hell, literally, it's hot as balls in San Francisco. My deck thermometer read 105.
 
 [00:03:04] Norm:  

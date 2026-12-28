@@ -799,10 +799,10 @@ He came out and played. But no, this is San Diego. So we have we'll have a lot o
 [00:20:02] Will:  
 It's it is. There's it's a show where there's something for everybody.
 
-[00:20:02] Adam:  
+[00:20:06] Adam:  
 It really is.
 
-[00:20:02] Will:  
+[00:20:07] Will:  
 Probably more than one thing, but at least one thing.
 
 [00:20:10] Adam:  

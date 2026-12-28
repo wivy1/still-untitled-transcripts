@@ -64,7 +64,7 @@ No bath salts, but the swamp juice is great.
 [00:01:08] Will:  
 Okay. What are you doing in Florida? Everything I know about Florida, I learned from the internet.
 
-[00:01:08] Adam:  
+[00:01:13] Adam:  
 What are you doing in Florida?
 
 [00:01:13] Norm:  

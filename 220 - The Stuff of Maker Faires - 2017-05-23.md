@@ -226,7 +226,7 @@ I was trying to think, how did they bring that over here? Because I've seen phot
 [00:07:31] Unknown speaker:  
 Yeah,
 
-[00:07:31] Norm:  
+[00:07:36] Norm:  
 It's a big shipping container, and then reassembled.
 
 [00:07:38] Adam:  

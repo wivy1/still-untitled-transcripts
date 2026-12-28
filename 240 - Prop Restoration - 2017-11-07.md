@@ -52,10 +52,10 @@ Often does.
 [00:02:24] Adam:  
 As foam latex often does, it was hardened and rotting and falling to powder, turning to powder.
 
-[00:02:24] Tom Spina:  
+[00:02:29] Tom Spina:  
 Yeah, yeah.
 
-[00:02:24] Adam:  
+[00:02:30] Adam:  
 And then a little while after that, John Landis, who's a friend of mine, said sent me a link. It said, " Can you believe what this guy has done?"
 
 [00:02:39] Tom Spina:  

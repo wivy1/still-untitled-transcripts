@@ -931,7 +931,7 @@ Super, super wonderful. I'm going to go see it again this weekend.
 [00:25:14] Will:  
 Me too.
 
-[00:25:14] Adam:  
+[00:25:18] Adam:  
 James Gunn, I believe, has signed on for the third installment,
 
 [00:25:21] Will:  

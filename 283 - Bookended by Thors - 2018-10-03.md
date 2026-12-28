@@ -652,7 +652,7 @@ No, but I am excited to talk about MythBusters Junior.
 [00:17:25] Will:  
 Okay.
 
-[00:17:25] Adam:  
+[00:17:30] Adam:  
 Excited to talk about the new show that I am about to start producing, and again, I love me the New York Comic Con. I love how different it is in San Diego. It's like it feels equally as gargantuan and yet like a totally different beast. And I am still just getting to know New York Comic Con. This is our third year.
 
 [00:17:48] Norm:  

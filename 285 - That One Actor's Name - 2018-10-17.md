@@ -460,7 +460,7 @@ And this was the long anticipated second film after Cabin in the Woods,
 [00:10:29] Adam:  
 And it felt like a mix. It felt like I was watching an updated Two Days in the Valley. Remember that?
 
-[00:10:29] Will:  
+[00:10:35] Will:  
 Yeah. I love that movie. So at some point, we have to rank. Like, this is actually a good accidental film festival. Is all of the bad Pulp Fiction knockoffs? Yeah, it's like Two Days in the Valley. Go and anyway, yeah, it's great.
 
 [00:10:46] Norm:  

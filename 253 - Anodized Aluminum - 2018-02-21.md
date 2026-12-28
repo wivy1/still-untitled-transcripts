@@ -1363,10 +1363,10 @@ I know you should put that at the tail of the podcast. And Asahi Zero, man, if y
 [00:35:34] Will:  
 One of the things I realized is that you people don't sell birch beer on the West Coast.
 
-[00:35:34] Adam:  
+[00:35:39] Adam:  
 Oh,
 
-[00:35:34] Will:  
+[00:35:40] Will:  
 That's a thing that I always had when I was a kid growing up because you got it in DC. It's like a little spicier root beer, right? Like it’s, it’s got a little more nutmeg
 
 [00:35:47] Adam:  

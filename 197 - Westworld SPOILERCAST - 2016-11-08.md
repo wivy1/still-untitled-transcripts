@@ -1528,10 +1528,10 @@ It does, but he has bumped up with this segment on his talk show called " A Clos
 [00:41:31] Will:  
 You can see the through line from that to like the thing that he used to do, Amy Poehler, the really bit.
 
-[00:41:31] Adam:  
+[00:41:36] Adam:  
 Yeah,
 
-[00:41:31] Will:  
+[00:41:37] Will:  
 That was the increasing, but this is a little bit more real and it’s quite good.
 
 [00:41:40] Adam:  
