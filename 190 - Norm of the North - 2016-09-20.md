@@ -586,7 +586,7 @@ I have to imagine, like I've been to Alaska before, but the more settled, like A
 [00:14:54] Adam:  
 Yeah.
 
-[00:14:54] Will:  
+[00:14:56] Will:  
 Even there, even on the drive from Alaska from Anchorage to Seward, which is one of the more trafficked roads in Alaska, it felt. You felt alone in a way that you never that I've never felt, even in like the most desolate parts of the continental U.S.
 
 [00:15:12] Adam:  

@@ -298,7 +298,7 @@ Norm is this segue king. That that might be your finest one ever.
 [00:10:57] Norm:  
 I heard it on the radio this morning.
 
-[00:10:57] Simone:  
+[00:11:00] Simone:  
 We've been talking about ping pong for five minutes, and you dropped that.
 
 [00:11:02] Adam:  

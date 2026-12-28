@@ -589,7 +589,7 @@ Hey, by the way, is this a spoiler cast?
 [00:15:21] Adam:  
 Yes, yes.
 
-[00:15:21] Will:  
+[00:15:24] Will:  
 Of course it's a spoiler cast.
 
 [00:15:26] Adam:  
@@ -1336,7 +1336,7 @@ The Hobbit. It could be one of the other planets of Midgard.
 [00:33:22] Adam:  
 There you go.
 
-[00:33:22] Will:  
+[00:33:27] Will:  
 Wait, you're saying all these Marvel movies are connected in some important way?
 
 [00:33:33] Adam:  

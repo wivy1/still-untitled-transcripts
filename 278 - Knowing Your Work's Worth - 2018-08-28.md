@@ -499,7 +499,7 @@ Oh yeah, well MythBusters is you. It's all like this. At the beginning of making
 [00:12:58] Unknown speaker (Bill or Norm):  
 Yeah.
 
-[00:12:58] Norm:  
+[00:13:00] Norm:  
 When we first met you, one of the ways we met you actually almost close to 2012 is because you made that armor, and I think you had it at DragonCon or something, and then you made armor for our friend Veronica Belmont, and just got to be known as the guy who makes armor with foam.
 
 [00:13:16] Bill:  

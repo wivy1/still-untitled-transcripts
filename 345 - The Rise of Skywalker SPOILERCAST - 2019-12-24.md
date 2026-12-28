@@ -376,7 +376,7 @@ Right, right.
 [00:08:17] Will:  
 Man, I wish I could take the pill for the first time I saw it.
 
-[00:08:17] Norm:  
+[00:08:19] Norm:  
 We as armchair moviegoers, and like we could never, as much as we want to empathize with, we would never know the rigors of that.
 
 [00:08:26] Adam:  

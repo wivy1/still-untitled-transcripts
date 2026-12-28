@@ -931,7 +931,7 @@ Yeah, he's one of the techs, I believe.
 [00:28:39] Will:  
 Oh man, I didn't realize that. And then I watched. You guys had recommended Jack Reacher over and over again for the years. The first one,
 
-[00:28:39] Adam:  
+[00:28:46] Adam:  
 Yeah.
 
 [00:28:46] Will:  

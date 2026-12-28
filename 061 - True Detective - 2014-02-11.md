@@ -625,7 +625,7 @@ Sure. Yes.
 [00:10:50] Will:  
 Okay.
 
-[00:10:50] Norm:  
+[00:10:53] Norm:  
 And HBO now has its own anthology series. Its new one that we've all watched. At least an episode of called True Detective.
 
 [00:11:00] Adam:  

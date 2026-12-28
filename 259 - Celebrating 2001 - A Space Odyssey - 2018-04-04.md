@@ -130,7 +130,7 @@ So one, I'm not happy because I don't have my phone with me. Two, I'm not happy 
 [00:03:28] Will:  
 Yeah,
 
-[00:03:28] Adam:  
+[00:03:30] Adam:  
 I feel like evolutionarily somehow I'm taking a wrong path.
 
 [00:03:35] Norm:  

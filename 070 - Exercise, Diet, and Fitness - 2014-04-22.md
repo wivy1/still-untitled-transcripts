@@ -172,7 +172,7 @@ I will also tell you. Do you remember who did the voice of Twiggy?
 [00:02:38] Will:  
 Twiggy?
 
-[00:02:38] Adam:  
+[00:02:43] Adam:  
 No, the voice of Twiggy. Diggy,
 
 [00:02:45] Will:  
@@ -247,7 +247,7 @@ That New Caprica season is a rough one.
 [00:04:04] Will:  
 It sucked.
 
-[00:04:04] Adam:  
+[00:04:08] Adam:  
 It is a very rough ride. It is really unpleasant.
 
 [00:04:11] Will:  

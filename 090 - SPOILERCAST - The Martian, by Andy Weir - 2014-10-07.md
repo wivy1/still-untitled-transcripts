@@ -1375,7 +1375,7 @@ It's true. This is all. This is totally true. But again, he's been. If you're an
 [00:37:30] Will:  
 Yeah.
 
-[00:37:30] Adam:  
+[00:37:37] Adam:  
 You've been selected from the top of a very big pyramid.
 
 [00:37:40] Will:  
@@ -1690,7 +1690,7 @@ The commander.
 [00:42:35] Norm:  
 Yes.
 
-[00:42:35] Adam:  
+[00:42:39] Adam:  
 A very strong female character.
 
 [00:42:41] Norm:  

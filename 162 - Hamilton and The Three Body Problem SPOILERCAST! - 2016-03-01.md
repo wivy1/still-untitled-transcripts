@@ -169,7 +169,7 @@ If you don't want it spoiled.
 [00:07:17] Norm:  
 Yeah.
 
-[00:07:17] Adam:  
+[00:07:19] Adam:  
 So yeah, you turned me on to Three Body Problem, Will, and on a recent trip, I picked it up out of the airport and blasted through it.
 
 [00:07:25] Will:  
@@ -754,7 +754,7 @@ Yeah, I mean that's basically V or alien Independence Day or
 [00:25:03] Adam:  
 A little bit. Yeah,
 
-[00:25:03] Will:  
+[00:25:05] Will:  
 If you put enough bugs up against a lion, eventually the lion goes down.
 
 [00:25:08] Adam:  

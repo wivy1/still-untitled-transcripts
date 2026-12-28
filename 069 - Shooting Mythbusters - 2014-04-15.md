@@ -799,7 +799,7 @@ There was a Sony equivalent of the XL1, a three chip Sony, and we had like five 
 [00:17:11] Will:  
 Yeah,
 
-[00:17:11] Adam:  
+[00:17:16] Adam:  
 And everything was viewed on the little Sony clamshell.
 
 [00:17:20] Will:  

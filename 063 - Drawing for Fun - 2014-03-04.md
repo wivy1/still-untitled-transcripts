@@ -304,7 +304,7 @@ Isn't that? Yes, I am right. Yeah. At any rate, the Oscars were lovely.
 [00:05:41] Will:  
 Yeah,
 
-[00:05:41] Adam:  
+[00:05:47] Adam:  
 But I don't have a segue. Just except. Hey, drawing.
 
 [00:05:50] Will:  
@@ -316,7 +316,7 @@ Frozen. Frozen won for best, and it's nice. Well,
 [00:05:53] Will:  
 Was it a 2D?
 
-[00:05:53] Norm:  
+[00:05:59] Norm:  
 It's not a 2D.
 
 [00:06:00] Adam:  

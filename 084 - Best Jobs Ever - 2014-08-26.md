@@ -205,7 +205,7 @@ You know, those guys get paid based on the route that they bid and all that.
 [00:04:43] Adam:  
 Oh, really?
 
-[00:04:43] Will:  
+[00:04:48] Will:  
 The more they do, the more money they make.
 
 [00:04:49] Adam:  

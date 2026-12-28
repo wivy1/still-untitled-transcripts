@@ -1138,7 +1138,7 @@ Four or five giant Pacific octopuses at this point, and there, there, it's never
 [00:27:55] Will:  
 Hmm.
 
-[00:27:55] Adam:  
+[00:28:01] Adam:  
 Right, the sentience of the alleged sentience. So it's a fascinating thing to interact with these beings. They're just so alien.
 
 [00:28:11] Will:  

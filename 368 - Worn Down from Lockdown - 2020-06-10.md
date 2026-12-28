@@ -307,7 +307,7 @@ We just spent the last couple of days burning through two of my favorite David M
 [00:21:53] Will:  
 Ooh,
 
-[00:21:53] Adam:  
+[00:21:55] Adam:  
 Heist. With Gene Hackman, Sam Rockwell, Rebecca Pidgeon, Ricky Jay, Delroy Lindo, and Danny DeVito as the villain,
 
 [00:22:08] Will:  

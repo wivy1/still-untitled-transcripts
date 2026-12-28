@@ -118,7 +118,7 @@ I met Key last year at Sketch Fest.
 [00:01:36] Will:  
 Oh, cool.
 
-[00:01:36] Adam:  
+[00:01:41] Adam:  
 Was it last year that Hodgman came out? Maybe it was the previous year. I can't remember.
 
 [00:01:44] Will:  
@@ -340,7 +340,7 @@ Well, they're about to do a new set of movies.
 [00:10:29] Will:  
 Really?
 
-[00:10:29] Adam:  
+[00:10:32] Adam:  
 Yeah, based on the bestiary and the creatures from the world.
 
 [00:10:35] Norm:  

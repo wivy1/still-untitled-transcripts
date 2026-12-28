@@ -532,7 +532,7 @@ So they moved with Sam Neill's face in a way I've never seen makeup move.
 [00:14:06] Frank:  
 Yeah.
 
-[00:14:06] Adam:  
+[00:14:10] Adam:  
 It was those are astonishing.
 
 [00:14:12] Frank:  

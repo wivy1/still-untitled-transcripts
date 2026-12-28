@@ -868,7 +868,7 @@ I love movies set in San Francisco, though.
 [00:19:08] Adam:  
 I love J Lo.
 
-[00:19:08] Will:  
+[00:19:11] Will:  
 We should have a movie set in San Francisco film festival.
 
 [00:19:14] Norm:  

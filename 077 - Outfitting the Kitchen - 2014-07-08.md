@@ -1471,7 +1471,7 @@ So crush it so that the cloves are separated.
 [00:38:46] Will:  
 Okay.
 
-[00:38:46] Adam:  
+[00:38:49] Adam:  
 Put them between two large stainless steel mixing bowls.
 
 [00:38:53] Will:  

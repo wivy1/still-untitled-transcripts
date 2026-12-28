@@ -49,7 +49,7 @@ A thimble. But it's the Seinfeld bit is out of date because the sizes have gotte
 [00:00:53] Adam:  
 Yeah, yeah, yeah.
 
-[00:00:53] Will:  
+[00:00:57] Will:  
 I don't have anything else on topic.
 
 [00:00:58] Adam:  

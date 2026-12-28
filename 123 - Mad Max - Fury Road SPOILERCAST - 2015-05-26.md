@@ -286,7 +286,7 @@ Beyond Thunderdome is very similar to Army of Darkness for me, right? It is, her
 [00:08:11] Adam:  
 Yeah,
 
-[00:08:11] Will:  
+[00:08:13] Will:  
 And then got a big release in the U.S. and then they made a third one Hollywood style, and it's kind of eh. I'd rather have the original.
 
 [00:08:18] Adam:  
@@ -379,7 +379,7 @@ So the thing that I love the most about this is that. It's clear George Miller h
 [00:10:54] Adam:  
 Yeah,
 
-[00:10:54] Will:  
+[00:10:56] Will:  
 And probably most of his life, if I had to guess. He, everything you look at in this movie,
 
 [00:11:02] Norm:  

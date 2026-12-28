@@ -307,7 +307,7 @@ When you go to New York, do you ever want to move back? Does it? Do you get thos
 [00:07:22] Adam:  
 I don't.
 
-[00:07:22] Will:  
+[00:07:24] Will:  
 I'm always intrigued by it whenever I'm there.
 
 [00:07:27] Adam:  

@@ -982,7 +982,7 @@ Yeah, you'll need a big shirt.
 [00:36:17] Norm:  
 Yeah.
 
-[00:36:17] Will:  
+[00:36:21] Will:  
 Depends on how ripped I want to look. Well, I'm looking for overalls that are the right kind of overalls, but yeah, I'm thinking, and I don't know if I want to walk around barefoot. Well, at the zoo on Sunday,
 
 [00:36:30] Norm:  

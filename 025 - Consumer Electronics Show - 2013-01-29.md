@@ -1171,7 +1171,7 @@ Do we need to talk about work ethic, Chan?
 [00:22:42] Unknown speaker:  
 Yeah.
 
-[00:22:42] Norm:  
+[00:22:46] Norm:  
 But we weren't staying up till like three a.m.
 
 [00:22:48] Unknown speaker:  

@@ -352,7 +352,7 @@ But I think that going back to can could Radio Shack have sustained itself? Coul
 [00:18:07] Adam:  
 I think you might be right.
 
-[00:18:07] Norm:  
+[00:18:09] Norm:  
 But what could they have done with that brand and the goodwill? It's kind of like what you know, a place like TechShop has done.
 
 [00:18:18] Adam:  

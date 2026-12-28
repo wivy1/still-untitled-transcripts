@@ -406,7 +406,7 @@ The that because so I'm bad at character actors often, and I think it's fair to 
 [00:12:15] Adam:  
 Totally.
 
-[00:12:15] Will:  
+[00:12:17] Will:  
 So like it's you know you see the familiar face, but then there's this character that has a really crucial early role that sets a lot of the tone for the rest of that movie, and that's where I was like, oh, this guy's really good. I've seen him before. I wonder where what he was.
 
 [00:12:34] Adam:  

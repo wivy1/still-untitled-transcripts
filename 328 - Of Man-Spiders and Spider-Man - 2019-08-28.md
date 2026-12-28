@@ -268,7 +268,7 @@ Impressively, people are being blown away by the fact that you bolted yourself i
 [00:06:47] Adam:  
 Oh yes, that is what the first helmet I've literally had to screw me into the helmet.
 
-[00:06:47] Norm:  
+[00:06:52] Norm:  
 Yeah,
 
 [00:06:52] Unknown (Norm or Will):  

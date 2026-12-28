@@ -1018,7 +1018,7 @@ So like, but lifestyle wise,
 [00:21:32] Will:  
 Okay,
 
-[00:21:32] Norm:  
+[00:21:35] Norm:  
 Like Anchorman in space.
 
 [00:21:37] Will:  
@@ -1207,7 +1207,7 @@ But so I end up with an extra cabinet of curiosities for the tested offices.
 [00:25:08] Will:  
 Oh, awesome!
 
-[00:25:08] Adam:  
+[00:25:13] Adam:  
 Take it on back and glory over it.
 
 [00:25:15] Will:  

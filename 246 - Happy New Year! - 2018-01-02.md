@@ -319,7 +319,7 @@ We did down 101 this time. So we took from Portland. We went due west and then s
 [00:07:51] Will:  
 Nope,
 
-[00:07:51] Adam:  
+[00:08:03] Adam:  
 The fastest way is 101, and we were like, " Wow, I guess we got seven and a half hours of driving ahead of us."
 
 [00:08:08] Will:  

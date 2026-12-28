@@ -478,7 +478,7 @@ Of the DeAgostini?
 [00:20:16] Adam:  
 No, the DeAgostini paint job is total shit.
 
-[00:20:16] Unknown speaker (Adam, Norm or Jeremy):  
+[00:20:19] Unknown speaker (Adam, Norm or Jeremy):  
 You like bring your own paint?
 
 [00:20:21] Adam:  

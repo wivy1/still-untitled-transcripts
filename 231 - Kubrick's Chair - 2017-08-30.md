@@ -931,7 +931,7 @@ And the chairs were slightly trapezoidal for support.
 [00:24:17] Adam:  
 Yeah, that was how they were built.
 
-[00:24:17] Norm:  
+[00:24:19] Norm:  
 Right, but they wouldn't. It wouldn't. I mean, when you look at the chair and there are photos of it from the exhibit, it is
 
 [00:24:24] Adam:  

@@ -622,7 +622,7 @@ And it's like you're never. It's not like you're guy. It's not linear. You're no
 [00:22:08] Adam:  
 No.
 
-[00:22:08] Norm:  
+[00:22:14] Norm:  
 You're working on your own thing.
 
 [00:22:15] Adam:  

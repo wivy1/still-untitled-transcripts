@@ -319,7 +319,7 @@ I was supremely disappointed by the movie.
 [00:05:29] Adam:  
 I was too.
 
-[00:05:29] Norm:  
+[00:05:32] Norm:  
 So instead of outright hating it, I was just disappointed. There's a difference.
 
 [00:05:36] Adam:  

@@ -184,7 +184,7 @@ I had a really fun time this weekend.
 [00:04:15] Will:  
 Really?
 
-[00:04:15] Adam:  
+[00:04:18] Adam:  
 I was in Connecticut with Chuck Klosterman.
 
 [00:04:22] Will:  
@@ -325,7 +325,7 @@ No, no, no. This is 1986.
 [00:07:42] Will:  
 Okay.
 
-[00:07:42] Adam:  
+[00:07:45] Adam:  
 And the apartment is packed. I'm not kidding with models.
 
 [00:07:48] Norm:  

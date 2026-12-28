@@ -55,7 +55,7 @@ The thing that confirmed it, because I know your gait, I know your hat, but that
 [00:02:26] Unknown, possibly Adam:  
 Yeah, yeah.
 
-[00:02:26] Norm:  
+[00:02:28] Norm:  
 And I went through the neurotic, even though I was 99% sure it was you. I didn't want the 1% that it wouldn't be until I saw the helmet bag, and I was like, " Wait, 100%! I can tap you on the shoulder now."
 
 [00:02:39] Adam:  

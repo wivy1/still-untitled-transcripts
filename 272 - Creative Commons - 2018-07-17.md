@@ -532,7 +532,7 @@ Nicholas de Monchaux is a professor at Cal. He's. I was introduced to him by Tom
 [00:15:18] Norm:  
 Oh, wow!
 
-[00:15:18] Adam:  
+[00:15:20] Adam:  
 And then walks you through all the different aspects of the industrial revolution and 20th-century manufacturing that yielded the final product, and it's riveting and really really a lovely read.
 
 [00:15:32] Norm:  

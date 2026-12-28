@@ -55,7 +55,7 @@ He's finally made it.
 [00:01:04] Norm:  
 He went far east. Maybe a little too far, but anyway, Adam will be back next week. But in his stead, we have Jeremy Williams.
 
-[00:01:04] Jeremy:  
+[00:01:12] Jeremy:  
 Hi.
 
 [00:01:12] Norm:  

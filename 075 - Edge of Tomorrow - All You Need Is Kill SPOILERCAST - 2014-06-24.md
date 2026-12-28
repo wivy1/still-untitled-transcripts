@@ -544,7 +544,7 @@ And anyway, she could not do Iron Man 2.
 [00:11:18] Adam:  
 Because?
 
-[00:11:18] Norm:  
+[00:11:24] Norm:  
 Because she was committed to that Gulliver’s tale,
 
 [00:11:26] Adam:  

@@ -157,7 +157,7 @@ It’s the most messed up. I mean, I've seen that one, and it will haunt your dr
 [00:05:22] Will:  
 Yeah, yeah.
 
-[00:05:22] Adam:  
+[00:05:24] Adam:  
 I won't say any more about the premise of it because it is effed up.
 
 [00:05:27] Norm:  

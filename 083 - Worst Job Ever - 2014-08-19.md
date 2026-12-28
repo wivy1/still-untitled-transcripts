@@ -883,7 +883,7 @@ I had a talk show for a couple of weeks.
 [00:22:38] Will:  
 Yeah.
 
-[00:22:38] Adam:  
+[00:22:41] Adam:  
 I actually ran camera on my friend Tim Podell’s program about a mime called This World of Mime.
 
 [00:22:50] Norm:  
