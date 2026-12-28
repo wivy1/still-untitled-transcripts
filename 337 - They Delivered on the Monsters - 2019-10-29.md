@@ -434,7 +434,7 @@ That's awesome, Adam.
 Photos will be posted. You're gonna have lots of photos on Instagram.
 
 [00:16:09] Adam:  
-We'll be posting. I'll be posting photos over the next couple of weeks on Instagram and Twitter of something. It's all tall, thin. Wonderful Mediterranean streets.
+We'll be posting. I'll be posting photos over the next couple of weeks on Instagram and Twitter of something. It's all tall, thin, wonderful Mediterranean streets.
 
 [00:16:18] Will:  
 Sounds great.

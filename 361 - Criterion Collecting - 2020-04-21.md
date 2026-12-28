@@ -686,7 +686,7 @@ Wow, really?
 Came out. Yeah, this is a super important movie to my high school years. So if you have a movie you think that everyone should see that's not streaming anywhere else but the Criterion Channel, we'd love to hear about it. It's a super valuable resource.
 
 [00:34:42] Norm:  
-Yeah, yeah, and they do phase movies in and out every month. So it's one of those things that's like, if you find yourself needing to be at home for a month at a time go go watch a movie every night.
+Yeah, yeah, and they do phase movies in and out every month. So it's one of those things that's like, if you find yourself needing to be at home for a month at a time, go watch a movie every night.
 
 [00:34:54] Adam:  
 Exactly.

@@ -1205,7 +1205,7 @@ Neil makes the point that he has never seen anyone who is more generous with his
 Wow.
 
 [00:29:25] Adam:  
-Drawing and writing and talking to them and. Spending time, validating, and conversing, and just being super, super present. That he's never seen anything like it.
+Drawing and writing and talking to them and spending time, validating, and conversing, and just being super, super present. That he's never seen anything like it.
 
 [00:29:35] Will:  
 Well, and just to be clear, Neil is one of those people that when you go to a signing, he'll be there until two o'clock in the morning if that's how long it takes to get the last person signed.

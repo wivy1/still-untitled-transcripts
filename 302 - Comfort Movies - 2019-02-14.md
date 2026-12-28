@@ -587,7 +587,7 @@ It's about a woman who is deeply self centered who asks her friend to pick up he
 The roles are delicious,
 
 [00:18:27] Will:  
-And it is about characterizations. It reminds me a little bit of what was the Nicole Kidman movie where she was a weather the weather girl. Is it the weather
+And it is about characterizations. It reminds me a little bit of what was the Nicole Kidman movie where she was the weather girl? Is it the weather?
 
 [00:18:36] Adam:  
 To die for?

@@ -701,7 +701,7 @@ See, I want to see the cliffhanger version of the tooling heist story. Master mo
 Master mold.
 
 [00:23:07] Norm:  
-Yeah, and that goes back to DesignerCon because these are what the people I talk to have to contend with, also on their day to day basis, like the cost, doing the cost benefit analysis of how much they want to spend, which factories to work with, the you know how much back and forth. That's All modern toy design.
+Yeah, and that goes back to DesignerCon because these are what the people I talk to have to contend with, also on their day to day basis, like the cost, doing the cost benefit analysis of how much they want to spend, which factories to work with, the you know how much back and forth. That's all modern toy design.
 
 [00:23:25] Adam:  
 Yeah,
