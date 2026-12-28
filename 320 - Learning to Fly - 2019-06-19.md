@@ -188,16 +188,16 @@ A little bit.
 And doing one of those kind of push up,
 
 [00:04:33] Adam:  
-and I kept on thinking I would kick myself up, and my legs were flailing around, which was throwing off my center of gravity a lot. And if you watch Richard go, his legs are almost vestigial at the moment he takes the air; they just hang there. And it really what's funny for me when I watch the footage is it looks. If I was watching it and I hadn't made the show, I'd be like, " Well, I've I feel like they're painting out a wire."
+and I kept on thinking I would kick myself up, and my legs were flailing around, which was throwing off my center of gravity a lot. And if you watch Richard go, his legs are almost vestigial at the moment he takes the air; they just hang there. And it really what's funny for me when I watch the footage is it looks. If I was watching it and I hadn't made the show, I'd be like, " Well, I feel like they're painting out a wire."
 
 [00:04:55] Will:  
 Yeah,
 
 [00:04:55] Adam:  
-right. Because it looks so much like you are just being lifted. from the center point.
+right. Because it looks so much like you are just being lifted from the center point.
 
 [00:04:58] Will:  
-When he does it looks beautiful.
+When he does it, it looks beautiful.
 
 [00:04:58] Adam:  
 Yeah,

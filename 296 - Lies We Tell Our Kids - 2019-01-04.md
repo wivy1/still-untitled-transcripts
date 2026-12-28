@@ -635,7 +635,7 @@ I mean, it's a huge machine with 10,000 people.
 Yeah, people staring at you while you're trying to get your gag done, and it's costing X number of dollars per minute. And I just remember finding when I was 24 that that situation made me calmer rather than more stressed out.
 
 [00:18:54] Will:  
-We did some ad shoots a few years ago that my the tech that my company builds was the thing that everybody was relying on. And at first, in the time leading up to that, I was very worried about how our stuff was going to work.
+We did some ad shoots a few years ago that the tech that my company builds was the thing that everybody was relying on. And at first, in the time leading up to that, I was very worried about how our stuff was going to work.
 
 [00:19:09] Adam:  
 Yeah,
