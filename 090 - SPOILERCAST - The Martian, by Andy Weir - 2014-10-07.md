@@ -455,7 +455,10 @@ Yeah, yeah. Now that's the one thing that I thought in terms of the writing. It'
 Yeah.
 
 [00:12:09] Norm:  
-He like the balance. Oh,
+He like the balance.
+
+[00:12:11] Adam:  
+Uh-oh.
 
 [00:12:12] Will:  
 And we're back. Had a slight malfunction there, but we Mark Watneyed that shit.

@@ -1010,7 +1010,7 @@ The medium post is
 Coming. [unclear: This is / Yeah. It’s just] amazing. How many
 
 [00:25:02] Will:  
-Of those I’ve read. But so first, I have to say that i had no idea how difficult the crowdfunding campaigns are actually in practice. Like we have covered a lot of them, tested over the years, and I had like you looked at it and you are like, oh, this is like a feature length article with a video, right? And then it's absolutely way more work than a feature length article with a video.
+Of those I’ve read. But so first, I have to say that i had no idea how difficult the crowdfunding campaigns are actually in practice. Like we have covered a lot of them at Tested over the years, and I had like you looked at it and you are like, oh, this is like a feature length article with a video, right? And then it's absolutely way more work than a feature length article with a video.
 
 [00:25:27] Simone:  
 So, in what ways is it more work? Like, what were the surprising parts?
