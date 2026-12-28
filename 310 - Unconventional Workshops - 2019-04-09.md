@@ -217,10 +217,10 @@ You're reminding me of when I first moved to San Francisco. I was working in the
 [00:06:46] Melissa:  
 Yeah, I'm like I'm telling myself stress is worth it, but then I hold the things in my hand and I'm. Well, cool. I made that. I think it's good, but there's that doubt that's constantly there, and I'm not going to lie; it's really hard for me to deal with it, and that's why again, I keep I'm I think I'm finding myself here a little bit more often in California. Just as I mentioned last time on the podcast, just trying to find creatives that get me. But you know, that has changed a lot of my mentality. Just understanding the process and that there's no wrong way to do it.
 
-[00:06:46] Adam:  
+[00:07:26] Adam:  
 Nope.
 
-[00:06:46] Melissa:  
+[00:07:26] Melissa:  
 As that's what I've always struggled with myself. It's like, am I doing this right or wrong? I don't know, but it doesn't make it makes those long hours not so painful.
 
 [00:07:36] Adam:  
@@ -442,10 +442,10 @@ Totally true. I also I would be remiss if I didn't say my parents gave me a trem
 [00:23:53] Melissa:  
 I mean, I totally agree with that too. But if I might also add. That question still creates so much conflict in me because I have the privilege to think about that. Like at least that's what the way I feel. Like that the fact that I can think about what I'm making, what makes me happy, I feel like already gives me an opportunity that a lot of people don't have. Granted it's because we worked very unfulfilling jobs. My sisters and I, we started another company together that got, you know, that went pretty well and got stable enough for me to move on to figure out what I want. And I, I, I tell myself hey, this is wonderful thing that I, I, I'm privileged to be able to do. But at the same time sometimes I feel kind of like, well, I need to make sure that I. Again, I'm not saying this is an okay way of thinking.
 
-[00:23:53] Unknown speaker:  
+[00:24:43] Unknown speaker:  
 Yeah. Okay.
 
-[00:23:53] Melissa:  
+[00:24:44] Melissa:  
 When I say this, I stretch myself thin because I think, well, I need to do as much as I can because I have this opportunity. But at the same time, then you pull yourself into like burnout so much faster, and. I don't know where I was going with that.
 
 [00:25:01] Adam:  
