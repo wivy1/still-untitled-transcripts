@@ -619,7 +619,7 @@ I agree.
 [00:30:47] Norm:  
 Oh, it has always been better every time, even in memory. And then two, watch it early, right? It is two hours. Think of it as going to theater. Go start it. I think eight p.m. is like the latest you probably want to start it eight 8:30 because it's a long time. Pee beforehand.
 
-[00:31:05] Adam:  
+[00:31:07] Adam:  
 You guys are so rigorous. No pee breaks. That's I'm really impressed. That's incredible. I appreciate your dedication.
 
 [00:31:14] Norm:  

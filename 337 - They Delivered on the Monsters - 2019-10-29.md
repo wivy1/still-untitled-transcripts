@@ -820,7 +820,7 @@ If there's anything Spider-Man has taught us, is that everybody loves a good ori
 [00:27:53] Adam:  
 Oh my god! I hope that we end up like just not having any more origin stories for a while.
 
-[00:27:59] Will:  
+[00:28:01] Will:  
 Speaking of origin stories and superheroes, we haven't talked about the Coppola and
 
 [00:28:09] Adam:  

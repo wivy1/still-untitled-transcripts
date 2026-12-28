@@ -301,7 +301,7 @@ Yeah, and it was inspiring as a lesson in what human beings can do when they wor
 [00:21:41] Norm:  
 Yeah, you guys watching anything? So anytime,
 
-[00:21:45] Adam:  
+[00:21:47] Adam:  
 We just spent the last couple of days burning through two of my favorite David Mamet films.
 
 [00:21:53] Will:  

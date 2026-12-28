@@ -614,10 +614,10 @@ Yeah, I I can't remember. It's a it's an exothermic reaction when it casts. The 
 I was thinking like foam, because foam will do the same.
 
 [00:24:50] Adam:  
-Foam will do the same thing. Well,
+Foam will do the same thing.
 
 [00:24:51] Will:  
-And then conceivably you could even, if you wanted to get a little bit of a slosh in there, you could drill up through the plaster into the hole that you had once it sets and put a little bit of liquid in the top or something.
+Well, and then conceivably you could even, if you wanted to get a little bit of a slosh in there, you could drill up through the plaster into the hole that you had once it sets and put a little bit of liquid in the top or something.
 
 [00:24:59] Adam:  
 I guess you could, or you could throw in the middle of the plaster a film canister full of some lead shot.

@@ -766,7 +766,7 @@ The one who talks with a beautiful, sonorous voice. Are you too young to remembe
 [00:22:11] Will:  
 He has curly hair,
 
-[00:22:12] Adam:  
+[00:22:15] Adam:  
 Short hair. Very handsome, incredibly handsome. He's got a painting in the attic. He looks way younger than he should.
 
 [00:22:19] Will:  

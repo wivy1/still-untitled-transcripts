@@ -1022,7 +1022,7 @@ Derpy.
 But yeah, spacesuits. I highly recommend it. It’s $15 to park. I think if you don't want to pay for parking, you can ride the bus from Dulles or something.
 
 [00:29:38] Adam:  
-I am totally going there. The Smithsonian is one of my favorite museums in the world. There was a congressman for years in the '70s who had a yearly Golden Fleece Awards of the most expensive and overpriced government projects, and he had a. Special award for the Smithsonian for coming in ahead of schedule and under budget.
+I am totally going there. The Smithsonian is one of my favorite museums in the world. There was a congressman for years in the '70s who had a yearly Golden Fleece Awards of the most expensive and overpriced government projects, and he had a special award for the Smithsonian for coming in ahead of schedule and under budget.
 
 [00:29:57] Will:  
 I mean, it's an amazing. It's one of my favorite things about going. I mean, I have family in D.C., so I've gone for when I was a kid. I went to D.C. every summer for multiple weeks, and just the wealth of amazing stuff you can do. It's all the entry in the museums is free.

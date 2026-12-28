@@ -1073,7 +1073,7 @@ Do you know what I? You know what I do now when plot holes bother me?
 What?
 
 [00:24:38] Will:  
-I think about what James Cameron told you at the end of the Titanic episode of MythBusters when you said, " Hey, you know, Jim, you could have." Put him. They could have been on the door, and every Jack and Rose could have both survived.
+I think about what James Cameron told you at the end of the Titanic episode of MythBusters when you said, " Hey, you know, Jim, you could have put him. They could have been on the door, and everybody, Jack and Rose could have both survived."
 
 [00:24:54] Adam:  
 He reminded me.

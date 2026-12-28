@@ -269,7 +269,7 @@ Right?
 That you have to use, which both seems safer and less safe at the same time.
 
 [00:08:26] Adam:  
-To be honest, that is the biggest learning curve on the Onewheel is learning how to stop without any kind of. Control just balance, and they have a method. It has a switch, a dead man switch, so it goes off the moment your foot is off the front pad.
+To be honest, that is the biggest learning curve on the Onewheel is learning how to stop without any kind of control, just balance, and they have a method. It has a switch, a dead man switch, so it goes off the moment your foot is off the front pad.
 
 [00:08:43] Will:  
 Does it stop, stop, or coast?

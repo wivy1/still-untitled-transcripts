@@ -332,13 +332,13 @@ There'll be another mission, I think, in December, and another major gallery mis
 Okay.
 
 [00:13:01] Adam:  
-And we, the YBCA, actually impromptu did a Facebook live stream of the landing of the mission on Saturday, and 65,000 people. Tuned in,
+And we, the YBCA, actually impromptu did a Facebook live stream of the landing of the mission on Saturday, and 65,000 people tuned in.
 
 [00:13:11] Norm:  
 Yeah, and that's gonna be archived so you guys can watch that. Amazing.
 
 [00:13:15] Adam:  
-Absolutely, it's this is it's words can't really do it justice. We're sitting here, and all three of us came in and were just like, ah.
+Absolutely. Words can't really do it justice. We're sitting here, and all three of us came in and were just like, ah.
 
 [00:13:23] Will:  
 I mean, my first question was, do I get to climb up the ladder?
