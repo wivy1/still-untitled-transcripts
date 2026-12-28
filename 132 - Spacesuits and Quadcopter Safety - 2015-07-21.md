@@ -583,7 +583,7 @@ Speaking of that voice, did you get a chance to watch any of the trailers that c
 [00:16:55] Adam:  
 Right,
 
-[00:16:55] Norm:  
+[00:17:04] Norm:  
 That you have to come back and actually then enjoy Comic Con through the eyes of everyone who covered all the different little nooks and crannies.
 
 [00:17:09] Adam:  
@@ -1342,7 +1342,7 @@ It's also an opportunity to show us in a time when we were seeing a lot of dysto
 [00:40:58] Adam:  
 Yeah,
 
-[00:40:58] Will:  
+[00:41:07] Will:  
 Gene Roddenberry came out with Star Trek, and it was a utopian vision of the best we could be,
 
 [00:41:10] Adam:  

@@ -292,7 +292,7 @@ Was two things going on. One is it's a visual pun, but that's secondarily. Prima
 [00:07:25] Norm:  
 That's right.
 
-[00:07:25] Adam:  
+[00:07:32] Adam:  
 And that was the thing that was really remarkable was trying to bring a character out of a drawing into 3D. Again, this is not my. This is not. I'm not going to say it's not my strong point, but it's not something I've done very much. And I'm really pleased with how the bear came out. I do believe I'll remake his head. I'm looking at him right now. He's over there at the front door. I will remake his head because I think his head's just a little too small. I got a great, great email.
 
 [00:07:58] Norm:  
@@ -352,7 +352,7 @@ I will, and I'll get it to you because I have them on my computer.
 [00:09:05] Norm:  
 Great, great, great.
 
-[00:09:05] Adam:  
+[00:09:10] Adam:  
 And we'll post it at the end of this. The feet are this place where I started. I literally started from the ground up, and then I started designing and drawing this bear. I thought, how could I make the feet? And then I thought about the legs. And then once I got to the head, I realized, oh, maybe this should be the Revenant bear. So I made a actually really viable Leo DiCaprio dummy. That was
 
 [00:09:27] Will:  

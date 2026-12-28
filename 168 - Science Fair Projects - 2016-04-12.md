@@ -346,7 +346,7 @@ And they just park there. Just go, walk away, go to Costco, go get a 45-pound ba
 [00:10:01] Adam:  
 Right?
 
-[00:10:01] Will:  
+[00:10:21] Will:  
 And I couldn't get to work. You couldn't get to work, so somebody's got to get towed.
 
 [00:10:24] Norm:  

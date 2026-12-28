@@ -85,7 +85,7 @@ Yeah, they do. But here in my neighborhood, I think that the trash pass - how do
 [00:02:09] Will:  
 Okay,
 
-[00:02:09] Adam:  
+[00:02:21] Adam:  
 And then the other two are like eight and nine a.m.
 
 [00:02:23] Norm:  

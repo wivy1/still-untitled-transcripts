@@ -1075,7 +1075,7 @@ Here's the list of movies that we should all watch between now and whenever we w
 [00:27:49] Norm:  
 The Infinite Man.
 
-[00:27:49] Will:  
+[00:28:00] Will:  
 The Infinite Man. John Wick. What was the other one? Hanna. We added to the list.
 
 [00:28:03] Adam:  

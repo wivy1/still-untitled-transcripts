@@ -550,7 +550,7 @@ Go outside. Go read Seveneves. Come back and listen to this because Will and I c
 [00:14:23] Will:  
 Yes.
 
-[00:14:23] Adam:  
+[00:14:31] Adam:  
 Which take place on Earth and then on the International Space Station, or Izzy as it was, and the third part of this book. And this is a spoiler alert, so you can stop listening right now.
 
 [00:14:40] Will:  
@@ -955,7 +955,7 @@ And how storytelling informs the culture,
 [00:28:10] Adam:  
 Exactly.
 
-[00:28:10] Norm:  
+[00:28:14] Norm:  
 Especially if you're going to bring in three different types of culture: space, ground, and sea. It really felt like the ground, the Rufus people, and the Pingers were the ones who had the stories actually define their culture most.
 
 [00:28:29] Adam:  
@@ -1369,7 +1369,7 @@ It's a heavy book. It's not it's not it is not speculative science fiction.
 [00:37:54] Adam:  
 No.
 
-[00:37:54] Will:  
+[00:38:00] Will:  
 The other book I read while I was on vacation is Aurora by Kim Stanley Robinson. It is about life on a generation ship traveling between stars at a fraction of the speed of light, and what it is like to live in the middle of a multi generational project. Oh, and it's an interesting take.
 
 [00:38:17] Adam:  

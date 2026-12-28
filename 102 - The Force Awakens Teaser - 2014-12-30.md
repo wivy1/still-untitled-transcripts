@@ -433,7 +433,7 @@ It might have been built on a car chassis a Pinto or a Volkswagen or something l
 [00:07:07] Will:  
 Yeah,
 
-[00:07:07] Adam:  
+[00:07:11] Adam:  
 I'm surprised I don't know, but I don't off the top of my head. I remember because I heard that they drove it around Van Nuys after they first completed it.
 
 [00:07:17] Will:  

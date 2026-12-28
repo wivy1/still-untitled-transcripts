@@ -421,7 +421,7 @@ Oh no! I was thinking about The Rock and like the Rock and Face Off, right? Whic
 [00:13:00] Adam:  
 Yeah.
 
-[00:13:00] Will:  
+[00:13:09] Will:  
 And like he went from The Rock is the moment that he went from being a kind of nebbishy nerd guy to being an action hero, right? I mean, that and Con Air and Face Off all came out around the same time.
 
 [00:13:20] Adam:  

@@ -112,7 +112,7 @@ So there seems to be two things I want to talk about for this. One, a little beh
 [00:03:25] Adam:  
 Okay,
 
-[00:03:25] Norm:  
+[00:03:33] Norm:  
 And then also your experience of watching the finale because I know you guys had a big party and got together. We can go in either order.
 
 [00:03:39] Adam:  

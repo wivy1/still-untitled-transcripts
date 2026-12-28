@@ -172,7 +172,7 @@ You can watch the moment in some of our interviews where they're like, and this 
 [00:09:25] Adam:  
 Right?
 
-[00:09:25] Will:  
+[00:09:31] Will:  
 And then they're like, and then Norm or I ask a question. They're like, " Oh,
 
 [00:09:35] Adam:  
@@ -856,7 +856,7 @@ People ask us how like you guys became involved with Tested.
 [00:29:43] Adam:  
 Yeah.
 
-[00:29:43] Will:  
+[00:29:47] Will:  
 I mean, if you just know Tested through Jamie and Adam, Norm and I started Tested in 2010, two years before we met you guys, and then the company that we worked for was sold to another company, which is the most boring thing in the world, except for the people who are involved.
 
 [00:30:03] Adam:  

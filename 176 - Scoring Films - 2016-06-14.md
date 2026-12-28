@@ -430,7 +430,7 @@ So I looked at his IMDb page.
 [00:13:34] Adam:  
 Yeah.
 
-[00:13:34] Will:  
+[00:13:39] Will:  
 I didn't realize. So he did not just The Incredibles, but he also did Inside Out, which is I think my favorite of the Pixar scores with a bullet. It has, it’s just amazing.
 
 [00:13:49] Adam:  
@@ -652,7 +652,7 @@ Yeah, not as good as Days of Future Past, but Bryan Singer unabashedly goes full
 [00:17:56] Adam:  
 Oh,
 
-[00:17:56] Norm:  
+[00:18:06] Norm:  
 Yeah, like the way
 
 [00:18:07] Adam:  

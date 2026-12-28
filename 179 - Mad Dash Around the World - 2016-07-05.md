@@ -154,7 +154,7 @@ Yeah, it does. No, seeing a city at dawn is a really unique vantage point on tha
 [00:03:34] Will:  
 Yeah.
 
-[00:03:34] Adam:  
+[00:03:42] Adam:  
 So then we went from Australia after four or five days down to New Zealand. So just to be clear, Australia in general, depending on daylight savings time, which falls in different times in different countries, in general, Australia is seven hours behind. Except tomorrow,
 
 [00:03:58] Will:  
@@ -712,7 +712,7 @@ If I need to.
 [00:21:15] Norm:  
 Oh wow.
 
-[00:21:15] Adam:  
+[00:21:18] Adam:  
 And I can bring in a welder, and I can bring in people that help in the Exploratorium shop right there. So it's a solvable problem. I just need to make sure I've put out the real fires before I arrive.
 
 [00:21:29] Will:  

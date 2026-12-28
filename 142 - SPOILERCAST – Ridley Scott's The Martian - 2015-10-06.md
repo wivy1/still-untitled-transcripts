@@ -532,7 +532,7 @@ Yeah, they did a beautiful job with that body double,
 [00:17:28] Norm:  
 Yeah.
 
-[00:17:28] Adam:  
+[00:17:32] Adam:  
 So if you have read the book, you should be aware that only about half of the things that happen in the book are in the movie, and they do some fairly impressive streamlining. Yes. That being said, the one thing that I thought about the movie in that was a little bit of a problem was there were times when people were just talking so fast to get through the storytelling, and I find myself looking forward to a DVD release where there's perhaps a longer cut that really has some breathing room because I think this movie could go to two and a half. Hours without much difficulty, and some of these scenes would have a little more space around them. And again, that being said, Ridley really does take time to give you these quiet moments of solitude and contemplation,
 
 [00:18:23] Norm:  
@@ -865,7 +865,7 @@ You get space pirate, which is nice and great, and funny and also communicates h
 [00:27:55] Will:  
 Yeah,
 
-[00:27:55] Norm:  
+[00:28:03] Norm:  
 It may be getting to him a little bit, even though that's also his personality. The biggest, I will actually call this real beef with the movie, in terms of changes and decisions made, was making Lewis the one to rescue him.
 
 [00:28:14] Will:  
@@ -916,7 +916,7 @@ Gina and I talked about this last night too. The other thing is in the book, she
 [00:30:07] Adam:  
 Right?
 
-[00:30:07] Will:  
+[00:30:18] Will:  
 And that she's Helping, I can't remember who was out in the suit in the book, but helping with the feeding course corrections and all that kind of stuff to make the rescue happen, and you lose all of that because it's just math that's going to get cut from the film. So if you want her to be the driving force, she has to be in the suit.
 
 [00:30:35] Adam:  

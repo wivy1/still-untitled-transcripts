@@ -1102,7 +1102,7 @@ And then I ended up in Toronto, hanging out with my friends on the Expanse, the 
 [00:28:30] Will:  
 Oh, awesome!
 
-[00:28:30] Adam:  
+[00:28:38] Adam:  
 And that's also going to show up on Tested later on. I don't want to spoil anything, but I just had the best time. That so not only is that we did a podcast about the Expanse. We had watched episodes one through four. The thing I am here to tell you is that episodes five through
 
 [00:28:54] Will:  

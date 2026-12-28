@@ -235,7 +235,7 @@ I think that what they do is have a nylon. I think they have a nylon mesh that h
 [00:05:59] Adam:  
 Right.
 
-[00:05:59] Will:  
+[00:06:09] Will:  
 That is sewn into that, so that when you pull it tight,
 
 [00:06:11] Adam:  
@@ -850,7 +850,7 @@ The main character works in is it in engineering
 [00:21:45] Will:  
 Science?
 
-[00:21:45] Adam:  
+[00:21:49] Adam:  
 Science. He works in science, and the science lab eventually reveals to him that if he's approached by one of the big main characters for a solution, he is to promise it within an impossible amount of time. And at 90 minutes before that time, he go they go and get this black box, which will somehow solve the problem,
 
 [00:22:05] Will:  
@@ -901,7 +901,7 @@ Oh no! I was gonna say, like the characters approach their situation with logic 
 [00:23:17] Will:  
 Impeccable logic,
 
-[00:23:17] Norm:  
+[00:23:26] Norm:  
 And the way they reconcile that is then through the lens of not just narrative fiction, but television fiction,
 
 [00:23:32] Adam:  

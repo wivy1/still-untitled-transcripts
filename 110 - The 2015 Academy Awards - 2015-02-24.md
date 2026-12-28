@@ -766,7 +766,7 @@ I was talking to Andy Ihnatko from the Chicago Sun Times on Twitter about this a
 [00:17:34] Adam:  
 Yeah, totally.
 
-[00:17:34] Will:  
+[00:17:46] Will:  
 Like they could have cut it any time after the Ed Norton Emma Stone scene on the roof, and you would have been like, " This is a fine movie. This is good. We're good.” You know, I am sorry, not not there in the rafters, right?
 
 [00:17:55] Norm:  
@@ -949,7 +949,7 @@ I mean, if you look at the work that they did with makeup and effect, and the pr
 [00:22:53] Adam:  
 Oh yeah,
 
-[00:22:53] Will:  
+[00:23:01] Will:  
 That's astounding. It was really, really good.
 
 [00:23:03] Adam:  

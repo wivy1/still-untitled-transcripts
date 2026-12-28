@@ -298,7 +298,7 @@ So. Have you ever been in a restaurant where you've got the heat lamp on and you
 [00:11:13] Will:  
 Yeah,
 
-[00:11:13] Adam:  
+[00:11:21] Adam:  
 That's what it's like to be outdoors in Abu Dhabi right now.
 
 [00:11:23] Will:  

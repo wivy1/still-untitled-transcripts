@@ -115,7 +115,7 @@ It's not a good movie. I'm going to get that out front.
 [00:02:59] Adam:  
 It's visually lovely.
 
-[00:02:59] Will:  
+[00:03:03] Will:  
 It is. It is, but like Speed Racer is visually lovely and a good movie, right? I love Speed Racer. It has some problems. It's weird that they cast a bunch of white people in that movie, but whatever.
 
 [00:03:12] Norm:  

@@ -379,7 +379,7 @@ Yeah. And dude, he was 60 feet up in that tree before you blinked. Like I went i
 [00:09:57] Unknown speaker (Will or Adam):  
 Right,
 
-[00:09:57] Will:  
+[00:10:27] Will:  
 And they took it down in just 10 10 foot segments, and they you know tie it off on the bottom and the top, and then cut it, and it would swing, and then they lower it down,
 
 [00:10:35] Adam:  

@@ -808,7 +808,7 @@ Sorry. Did - When did you guys figure out? I mean, the so they he foreshadowed t
 [00:17:15] Adam:  
 Right,
 
-[00:17:15] Will:  
+[00:17:26] Will:  
 But the rest of it, reading later, almost all of the other characters that had the turn, it was foreshadowed pretty heavily. Some one character or another knew something was up with all of them,
 
 [00:17:39] Adam:  

@@ -100,7 +100,7 @@ So it looks small. Yeah.
 [00:02:40] Will:  
 It feels tiny.
 
-[00:02:40] Adam:  
+[00:02:43] Adam:  
 And we've all built models of LEMs and lunar models, and you always build the little one that goes on top of your Saturn V rocket, but it's not until you stand in front of this that you realize, holy crap, the Saturn V rocket is one of the largest things ever.
 
 [00:02:56] Norm:  

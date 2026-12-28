@@ -244,10 +244,10 @@ No, no, no. They built a set. I believe they built a set out there.
 [00:08:31] Norm:  
 Wow, guys. I think for Midge in Vertigo, I think that is just a fake.
 
-[00:08:31] Adam:  
+[00:08:34] Adam:  
 Yeah,
 
-[00:08:31] Norm:  
+[00:08:35] Norm:  
 they just photographed it and put it back. But that is a unbelievable view that does not exist.
 
 [00:08:39] Adam:  

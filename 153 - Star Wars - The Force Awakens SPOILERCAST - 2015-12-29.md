@@ -241,7 +241,7 @@ I managed, despite the best efforts of idiots and jerk faces out in the world, I
 [00:05:11] Norm:  
 Good.
 
-[00:05:11] Adam:  
+[00:05:20] Adam:  
 And by the way, if your life requires you to like change your username for something to a spoiler, that's just like yeah.
 
 [00:05:29] Will:  
@@ -481,7 +481,7 @@ But. Okay, so the droid comes to the desert planet, finds the unknown person who
 [00:11:26] Adam:  
 Yeah,
 
-[00:11:26] Will:  
+[00:11:34] Will:  
 I mean, you could argue that the force is driving the whole thing, and that the great power in this movie isn't plot, but it's the force,
 
 [00:11:40] Norm:  
