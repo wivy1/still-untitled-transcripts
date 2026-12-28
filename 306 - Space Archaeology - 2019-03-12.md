@@ -749,7 +749,7 @@ Oh
 I felt what I felt like was scenery chewing. I, if you told me the second episode -
 
 [00:38:23] Will:  
-It earns the whole thing. Okay, I think it sticks the landing better than any any comic book. Thing I've seen in a long time
+It earns the whole thing. Okay, I think it sticks the landing better than any comic book thing I've seen in a long time
 
 [00:38:29] Adam:  
 Then, totally willing to go back in.

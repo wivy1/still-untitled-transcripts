@@ -230,7 +230,7 @@ Send me a bug report.
 No, it was really good.
 
 [00:11:42] Adam:  
-When, over Christmas, when I was doing my favorite things, I included the goggles because they blew me away. I talked about the whale outside the window of my house, but when I was playing Doctor Grordbort’s in my office upstairs. There's a couch, and there's a point which I turn around, and Dr. Grordbort was standing behind my couch,
+When, over Christmas, when I was doing my favorite things, I included the goggles because they blew me away. I talked about the whale outside the window of my house, but when I was playing Doctor Grordbort’s in my office upstairs. There's a couch, and there's a point which I turned around, and Dr. Grordbort was standing behind my couch,
 
 [00:11:42] Will:  
 yeah.

@@ -974,7 +974,7 @@ Yeah, yeah, yeah. So it's a slower movie than you think.
 But at the like, I reached there's a point at the hour at the end of the first hour where he starts to put things together. I was like, well, that that wrapped up quicker than I expected.
 
 [00:29:35] Adam:  
-Well, I mean, and he the way he shows up is like, who's Jack Reacher? I'm Jack Reacher. What? I mean, it gets a little silly. And to be clear, I've read all the Jack Reacher novels, and anybody out there who's read them, I don't disagree with you that Tom Cruise does not physically match Jack Reacher.
+Well, I mean, and he the way he shows up is like, who's Jack Reacher? I'm Jack Reacher. What? I mean, it gets a little silly. And to be clear, I've read all the Jack Reacher novels, and anybody out there who's read them, I don't disagree with you that Tom Cruise does not physically match. Jack Reacher's supposed to be
 
 [00:29:52] Will:  
 Six eight,

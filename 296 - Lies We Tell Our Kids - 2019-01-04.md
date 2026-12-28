@@ -692,7 +692,7 @@ Yeah.
 So it was. It popped up for me, even though it wasn't on last night.
 
 [00:21:50] Adam:  
-And if you go to discovery. Com and the Science Channel site, I believe you can actually download the episode and watch it online.
+And if you go to discovery.com and the Science Channel site, I believe you can actually download the episode and watch it online.
 
 [00:21:56] Will:  
 I watched it in an app on my phone called Science Go.
@@ -704,7 +704,7 @@ That's it, Science Go. I'm really proud of this show. It's been.
 It's so good. It's so fun.
 
 [00:22:05] Adam:  
-It's so delightful. Last night to live watch it with Twitter and hear the real time responses. You know, a lot of what we were afraid is that people would be like, " I used to like MythBusters, but I don't want to watch a kids show."
+It's so delightful last night to live watch it with Twitter and hear the real time responses. You know, a lot of what we were afraid is that people would be like, " I used to like MythBusters, but I don't want to watch a kids show."
 
 [00:22:19] Norm:  
 Not a kids show.

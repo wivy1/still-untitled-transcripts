@@ -26,7 +26,7 @@ Joey Fameli. Eric Cheng. Hello. How are you?
 Yeah, we have a special lineup this week. We are we have Joey in the office, and we had to have you in the office because Eric, we invited you to come in to kind of geek out about some projects that we've been working on over here at Tested, and also something that you've been working on in your kind of travels. So
 
 [00:01:30] Adam:  
-Yeah, it is really delightful to have Joey, like to see you in a second state, because we were we all just left New York together. We were all in New York like three days ago, and now you're here. So it's just it's delightful to see you in two different states so quickly.
+Yeah, it is really delightful to have Joey, like to see you in a second state, because we'd all just left New York together. We were all in New York like three days ago, and now you're here. So it's just it's delightful to see you in two different states so quickly.
 
 [00:01:43] Joey Fameli:  
 Yeah,
