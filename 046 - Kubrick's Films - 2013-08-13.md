@@ -356,10 +356,7 @@ Hidden Fortress. Star Wars.
 They haven't seen any of the Fistful of Dollars.
 
 [00:06:32] Norm:  
-. Wow.
-
-[00:06:33] Unknown speaker:  
-So imagine. I can imagine if you.
+Wow. So imagine. I can imagine if you -
 
 [00:06:34] Adam:  
 Hidden Fortress. They have seen and they love.

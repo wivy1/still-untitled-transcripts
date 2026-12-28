@@ -196,9 +196,6 @@ And then actually Photomerge those two together.
 [00:04:51] Norm:  
 A little bit of warping, but you could totally image correct.
 
-[00:04:53] Unknown speaker:  
-I found myself.
-
 [00:04:54] Adam:  
 I found myself wondering if such a thing was feasible. Oh, I also. So we've talked about knolling.
 
