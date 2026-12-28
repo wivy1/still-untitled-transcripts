@@ -602,7 +602,7 @@ Is that the funny thing? Like he's less afraid of death, even though he's death 
 Is he afraid of death?
 
 [00:16:00] Adam:  
-I'm not sure that's an I'm not sure that's an accurate boiling down. I think it's more that he wants to be concerned only with the climb, and on a difficult spot where he starts to realize my friends might watch me die, his mind is not on the climb. So it's not that one is more valuable to him than the other. It's about maintaining a perfect concentration. I think. I think I haven't done. I haven't free soloed El Cap.
+I'm not sure that's an accurate boiling down. I think it's more that he wants to be concerned only with the climb, and on a difficult spot where he starts to realize my friends might watch me die, his mind is not on the climb. So it's not that one is more valuable to him than the other. It's about maintaining a perfect concentration. I think. I think I haven't done. I haven't free soloed El Cap.
 
 [00:16:26] Will:  
 Thinking about the kind of focus and concentration and intensity you would have to do something like this. I mean, I I'm sure I'm not a good climber, but I'm sure that if you spend 10,000 hours climbing, then you get to the point that climbing up the side of a normal mountain is is like walking down the street for one of us, right? Yeah, you just do it, and then you like you said, Norm, you know when you get to the hard part, and you know you need to focus. But I think that there's a level of complexity to this that that that doesn't account for in that you know most of what we do is you know semi evolved primates doesn't involve putting your finger in the wrong place and then dying because of that,
@@ -1235,7 +1235,7 @@ I have noise canceling headphones and music now.
 Okay.
 
 [00:34:15] Adam:  
-I did a lot of I did a lot of This American Life.
+I did a lot of This American Life.
 
 [00:34:20] Will:  
 Okay,

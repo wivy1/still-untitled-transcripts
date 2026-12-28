@@ -1151,7 +1151,7 @@ Yeah.
 All right, so let's go back one year. All right, so we think Thor Ragnarok. I would agree. I think Thor Ragnarok probably on those. 2017. In 2016, what actually won Best Picture was Spotlight. Right.
 
 [00:29:27] Will:  
-I thought it was. I thought it was the dancing movie.
+I thought it was the dancing movie.
 
 [00:29:27] Unknown speaker:  
 The dancing movie.
@@ -1769,13 +1769,13 @@ The nurse and the down the hall turns out to be a badass. phenomenal.
 Yeah,
 
 [00:38:32] Adam:  
-Yeah, yeah, yeah. Cobie Smolder, Cobie Smolders.
+Yeah, yeah, yeah. Cobie Smulder, Cobie Smulders.
 
 [00:38:38] Will:  
 Yeah, yeah, yeah.
 
 [00:38:40] Adam:  
-I saw Cobie Smolders backstage at the Emmys once.
+I saw Cobie Smulders backstage at the Emmys once.
 
 [00:38:40] Will:  
 Really?

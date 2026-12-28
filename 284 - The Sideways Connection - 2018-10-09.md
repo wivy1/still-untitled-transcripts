@@ -152,7 +152,7 @@ Paperclip to a house, right? Except it's more the journey of the object itself.
 It's the gnome that travels the world. In that respect, but New York. All right, let's try to recap as best we can because we're in the post convention glow where we had so much fun.
 
 [00:07:25] Adam:  
-I don't want to. I don't want to be the buzzkill at the end of this. So at the beginning of this, I'm going to say personally, while New York Comic Con was amazing and I saw a lot of my favorite people in the world and got to hang out with most of them and even threw a little party in my room and that was awesome. Saturday, the day that Brett Kavanaugh, Supreme Court Justice, was confirmed and voted on, was a really rough day for me. I was very upset about that. I'm unhappy about that appointment, and you may be happy, and that's your prerogative. But I found Saturday kind of. I was my buzz was killed on Saturday.
+I don't want to be the buzzkill at the end of this. So at the beginning of this, I'm going to say personally, while New York Comic Con was amazing and I saw a lot of my favorite people in the world and got to hang out with most of them and even threw a little party in my room and that was awesome. Saturday, the day that Brett Kavanaugh, Supreme Court Justice, was confirmed and voted on, was a really rough day for me. I was very upset about that. I'm unhappy about that appointment, and you may be happy, and that's your prerogative. But I found Saturday kind of. I was my buzz was killed on Saturday.
 
 [00:07:58] Kishore:  
 For me, it was the week prior because a lot of People in my life revealed stories, both publicly and online, stories of sexual assault.

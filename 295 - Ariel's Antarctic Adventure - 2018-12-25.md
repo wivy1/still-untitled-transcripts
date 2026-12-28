@@ -247,11 +247,14 @@ Well, it's like the difference between like say the new Mission Control in Johns
 [00:17:12] Ariel:  
 Yeah, I guess. Yeah, I mean it. It Feels like a government facility, so it's like if you're someone who's familiar with what government buildings look like and how opposite of glamorous they are and how outdated and falling apart they are, then you won't be shocked. So I wasn't shocked, but other people who were not familiar with like working with the government before showed up and they were just like, " This is the state of science in our country." Like, because things are really falling apart and old, and there are plans to update some of the buildings in McMurdo in the coming years and everything. But it's this government building, so it's kind of you know the least they can do. One thing you know, a lot of I'm understanding of, but one thing that I thought was really ridiculous and definitely like I want to like lobby Congress to fix this because it's so basic. You have dorms, and in the summer it's light all times, like three in the morning, four in the morning. It's always daylight. The sun never goes down. You would think the most minimum thing that these facilities could do for the dorm rooms is have blackout curtains. They have some slightly thick curtains that don't fully cover the windows, and so what people end up doing who are like people who go every year, they cover their windows with foil, and so you walk around, and all these windows and dorms are just covered with foil, so people can just actually get a good night's sleep and block out the light.
 
-[00:18:35] Unknown speaker:  
-Elvis used to do that too.
+[00:18:35] Will:  
+Elvis used to do that too, you know.
 
-[00:18:36] Will:  
-No. When he was on tour. What, I mean, so you pack your clothes, you pack your science gear. How much? Like, do you have a weight? I assume you have a weight allowance because you have to come in by plane, right? Yeah. What is it? How much? How much can you carry?
+[00:18:36] Ariel:  
+No.
+
+[00:18:37] Will:  
+When he was on tour. What, I mean, so you pack your clothes, you pack your science gear. How much? Like, do you have a weight? I assume you have a weight allowance because you have to come in by plane, right? Yeah. What is it? How much? How much can you carry?
 
 [00:18:50] Ariel:  
 Yeah, so if you don't have an excess baggage allowance, I think it's like only like 85 pounds, which and a lot of people are there for months, and it's

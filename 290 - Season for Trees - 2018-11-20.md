@@ -770,7 +770,7 @@ Yeah.
 So I was already like just rearing to go. And my favorite thing to do is to we're very close. To Tartine, which is the delicious bakery, so I'll go during the day, knowing that I'm going to watch a night and buy myself my favorite lemon tart. And then, as I'm watching them bake, I'm eating the most delicious tart in the world. So, it's fantastic.
 
 [00:27:33] Adam:  
-Well done. Yeah, we live about half a block from Tartine, and that was a great. That was a great bonus of having teenagers, as we made them go wait on line for the bread.
+Well done. Yeah, we live about half a block from Tartine, and that was a great bonus of having teenagers, as we made them go wait on line for the bread.
 
 [00:27:42] Will:  
 The Netflix just put the first few seasons up, the ones that you couldn't get in the U.S. until recently.

@@ -356,7 +356,13 @@ But you right
 Because we have cyberpunk. We just call and then a person shows up in your door. Drops some diapers.
 
 [00:09:34] Adam:  
-Oh wow! Yeah. No, I had to go to. I had to go to the local Walgreens, which was always out of my size. I've said this before, but then the Safeway, and you just fall in love with it. It's just part of the. It's part. It's triage all the time. It's bivouacking. You forget the nappy, and they'll throw up all over you.
+Oh wow!
+
+[00:09:35] Will:  
+Yeah.
+
+[00:09:35] Adam:  
+No, I had to go to the local Walgreens, which was always out of my size. I've said this before, but then the Safeway, and you just fall in love with it. It's just part of the. It's part. It's triage all the time. It's bivouacking. You forget the nappy, and they'll throw up all over you.
 
 [00:09:51] Will:  
 Yeah, I mean, it's the moment you make you the routine. The routine is the important thing, and the thing that everybody tells you and nobody does, I think, at least we didn't do, is that they tell you to take naps when the kid is sleeping, no matter whether you need to take a nap or not. Especially, you're kind of almost out of that part now. I think Norm.
@@ -938,7 +944,10 @@ Get out of the room. Get it out of the hotel room without anyone noticing.
 And it's the '80s, so it's not like they have a fucking enormous 50-gallon Samsonite to roll on. They have like a normal ass suitcase, yeah.
 
 [00:27:53] Adam:  
-And they start to take this body and they start to break the. They start to break the limbs at the elbows and the shoulders in order to make this body smaller.
+And they start to take this body and they start to break the limbs at the elbows and the shoulders in order to make this body smaller.
+
+[00:27:58] Will:  
+Oh God, that's horrible.
 
 [00:28:02] Will:  
 Don't listen to this. Don't watch this episode before you spatchcock the turkey.

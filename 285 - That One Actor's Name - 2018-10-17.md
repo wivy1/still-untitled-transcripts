@@ -1355,7 +1355,7 @@ I and then the other thing was I felt like I didn't I had to go and look on IMDb
 Yeah.
 
 [00:35:00] Will:  
-Or Gordon Cooper, but he was Deke Slayton, right? And you pick that up throughout the thing, but it was a little bit it was a little bit unclear.
+Or Gordon Cooper, but he was Deke Slayton, right? And you pick that up throughout the thing, but it was a little bit unclear.
 
 [00:35:10] Norm:  
 So it's really interesting who this film was for, because

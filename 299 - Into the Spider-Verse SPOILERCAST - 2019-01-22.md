@@ -575,7 +575,7 @@ Okay, so. I saw this at the Dolby Cinema thing at the Metreon.
 I am not that.
 
 [00:10:58] Will:  
-I am pointing where the I am pointing where the Metreon is. It's over that way.
+I am pointing where the Metreon is. It's over that way.
 
 [00:10:58] Ben:  
 All right.

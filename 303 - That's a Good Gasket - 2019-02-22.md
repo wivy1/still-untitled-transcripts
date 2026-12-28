@@ -515,7 +515,7 @@ Greek fire's not real, Adam. We.
 I saw a TV show about this.
 
 [00:15:00] Adam:  
-someday I am doing a show about Greek fire. I've been tweeting about how many times you have to slap a chicken to cook it.
+Someday I am doing a show about Greek fire. I've been tweeting about how many times you have to slap a chicken to cook it.
 
 [00:15:06] Kishore:  
 I've been watching that thread, and I was like, I initially saw that that request come through, and I was like, oh, that's kind of a funny tweet for somebody to put, and then you took it seriously, and I was like, oh no, he's actually going to try this somehow.
@@ -1004,7 +1004,7 @@ Oh,
 it only became famous in the last few because of like the market cap and like her doing interviews and stuff.
 
 [00:32:22] Adam:  
-But like three years in, they had a chief scientist commit suicide because. He was so stressed out about. I mean, it's.
+But like three years in, they had a chief scientist commit suicide because he was so stressed out about. I mean, it's.
 
 [00:32:30] Will:  
 I was going to say it's nice that somebody's finally making true crime podcasts where nobody dies at the end.

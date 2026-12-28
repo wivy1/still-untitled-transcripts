@@ -59,7 +59,7 @@ Oh!
 A little bit of food poisoning.
 
 [00:01:08] Norm:  
-There's a video that people haven't seen yet, and actually, Gunther's when he said I was working on it, he couldn't notice. But if you watch for it, and listeners of the podcast, when you watch this video upcoming, Bill and I are doing a Tie Fighter model making thing, you can tell Bill's
+There's a video that people haven't seen yet, and actually, Gunther's when he said I was working on it, he couldn't notice. But if you watch for it, and listeners of the podcast, when you watch this video upcoming, Bill and I are doing a TIE Fighter model making thing, you can tell Bill's
 
 [00:01:22] Bill:  
 Getting green

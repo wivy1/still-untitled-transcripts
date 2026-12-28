@@ -818,7 +818,7 @@ Yeah, I think so.
 Where he talks about in the history of cinema, there's all this talk about great long shots, like the opening of " Touch of Evil" and the absolute beginners and " Goodfellas." And Tony points out that Spielberg has one and a half to two minute shots in almost every one of his films, but he doesn't draw attention to them because they're just excellent storytelling devices. And he points out that the entire conversation with the mayor in Jaws takes place in a single shot, where two cars arrive on the shore, people climb onto a barge, the barge travels across a bay, all in a single shot.
 
 [00:22:45] Norm:  
-I will say it's not the case with he works with Tom Cruise because. Both the oners in Minority Report and War of the Worlds are glaring, and they are technical. They are like, look at what we can do with the camera here, and move it through the car.
+I will say it's not the case with he works with Tom Cruise because both the oners in Minority Report and War of the Worlds are glaring, and they are technical. They are like, look at what we can do with the camera here, and move it through the car.
 
 [00:22:58] Will:  
 War of the Worlds. I've been. I wanted to go back and rewatch World War of the Worlds because

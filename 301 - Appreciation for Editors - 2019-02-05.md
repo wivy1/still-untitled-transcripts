@@ -425,7 +425,7 @@ No, I mean, you know, what else can you do?
 Yeah.
 
 [00:14:10] Adam:  
-You got. We got to talk about it because. Otherwise, we end up with people denying that things like mansplaining exists, and then you're just like, " What? There's no. How can you even start a discussion? "
+You got. We got to talk about it because otherwise, we end up with people denying that things like mansplaining exists, and then you're just like, " What? There's no. How can you even start a discussion? "
 
 [00:14:20] Will:  
 Well, I mean, so there's a conference, there's a festival in Portland every once in a while called XOXO. I think Norm, Norm, we've all been.

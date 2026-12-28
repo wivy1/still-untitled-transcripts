@@ -584,7 +584,7 @@ It is. I'm not exactly sure.
 Do you get the phone?
 
 [00:14:31] Adam:  
-Literally, we both look at a we both look at a hotel bed, and we both know how we want what side we want to lie on, and we never disagree.
+Literally, we both look at a hotel bed, and we both know how we want what side we want to lie on, and we never disagree.
 
 [00:14:39] Will:  
 So Gina and I, I tend to be a door side, and Gina tends to be a window side.

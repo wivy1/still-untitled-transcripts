@@ -59,7 +59,7 @@ I, as part of my new life as the dad of a kindergartner, I spend a lot of time t
 Right?
 
 [00:01:34] Will:  
-Because it's what they people. It's the default question. Sure. Well, I run a VR company where we make cartoons and also I podcast some. Yeah. And they're like, oh, I want to start a podcast. I'm like, I think that's a great idea. Here's what you need to do, and I can send you some links. Yeah. But seriously, like I was talking to some people the other day who want to do a podcast about. Like their life experiences and some really specific, really personal stuff, and I was like, " Look, you know, what? Why do you want to do this?" She's like, " I want to talk. I want to have a. I want to have a constructed reason to talk about it with a person who's important to me on a regular basis." So I was like, " That is exactly the right reason to start a podcast."
+Because it's what they people. It's the default question. Sure. Well, I run a VR company where we make cartoons and also I podcast some. Yeah. And they're like, oh, I want to start a podcast. I'm like, I think that's a great idea. Here's what you need to do, and I can send you some links. Yeah. But seriously, like I was talking to some people the other day who want to do a podcast about. Like their life experiences and some really specific, really personal stuff, and I was like, " Look, you know, what? Why do you want to do this?" She's like, " I want to talk. I want to have a constructed reason to talk about it with a person who's important to me on a regular basis." So I was like, " That is exactly the right reason to start a podcast."
 
 [00:02:21] Adam:  
 Absolutely.

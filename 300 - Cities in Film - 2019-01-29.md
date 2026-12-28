@@ -527,7 +527,7 @@ But they're franchising from a single location in a single place.
 It's like weird concept.
 
 [00:19:16] Adam:  
-I know. I no look. I could be totally wrong about all this, but it sounds totally incredible. We got to have John Marcou on the podcast, and we'll ask him all about it.
+I know. I no look. I could be totally wrong about all this, but it sounds totally incredible. We got to have Jon Marcu on the podcast, and we'll ask him all about it.
 
 [00:19:24] Norm:  
 It's the
