@@ -239,7 +239,7 @@ But I went for breakfast on one morning. I can't remember Friday maybe. I went t
 Wow.
 
 [00:06:43] Will:  
-I mean, so it was just a little tiny hint of fish with a potato cream, almost like a. It was. It was. It was easily a top 10 meal of my life, and it was like $8 or $12 or something for breakfast.
+I mean, so it was just a little tiny hint of fish with a potato cream, almost like a... It was easily a top 10 meal of my life, and it was like $8 or $12 or something for breakfast.
 
 [00:06:57] Adam:  
 So I also went to an amazing food city, Austin, Texas.

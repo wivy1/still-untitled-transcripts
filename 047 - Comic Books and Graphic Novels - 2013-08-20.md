@@ -95,7 +95,7 @@ Like a bunch of mannequins.
 Well, so that is the other thing is I want to do that at some point. Lord, I mean, what I've got here that I could just take to a gallery and put up,
 
 [00:02:43] Norm:  
-Right? And it'd be this meta exhibit because it's not like going to a like the cost like the props from the movie. It's like these are the costumes that you've made and you've worn. Yeah, everyone has such stories.
+Right? And it'd be this meta exhibit because it's not like going to the props from the movie. It's like these are the costumes that you've made and you've worn. Yeah, everyone has such stories.
 
 [00:02:54] Adam:  
 Yes. And for me, getting them up getting the costumes up onto mannequins involves. So I have some mannequins. Real mannequins are a pain in the ass because they're not very poseable. They're heavy. They're they don't love standing up.

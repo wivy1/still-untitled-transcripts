@@ -181,10 +181,10 @@ Okay I do that.
 [00:06:19] Adam:  
 I do - whenever I have to make lots of notes and really sort of work something out, that is what my office is for. I also do a lot of post-processing on my photos. I've got 50,000 photographs, like we all do.
 
-[00:06:25] Unknown speaker:  
+[00:06:31] Unknown speaker:  
 Yeah.
 
-[00:06:31] Adam:  
+[00:06:32] Adam:  
 So I do a lot of - I print stuff out of there. Some of my props are paper props, so I've got a big 13 by 19 large-format printer in there, and that's where I do that kind of graphic work.
 
 [00:06:44] Will:  

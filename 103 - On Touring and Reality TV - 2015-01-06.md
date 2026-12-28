@@ -932,7 +932,7 @@ They almost didn't let us. Gotta
 Know the past.
 
 [00:24:02] Adam:  
-It was a great tour. It was really really fun. We're doing it again in the. We're gonna announce. We're gonna do another tour in the spring.
+It was a great tour. It was really really fun. We're doing it again in the... We're gonna announce... We're gonna do another tour in the spring.
 
 [00:24:10] Frank Ippolito:  
 In the states or
