@@ -581,7 +581,7 @@ Right. And it doesn't feel like film. It doesn't. I mean, I'm a proponent of det
 I'm going to take to a logical extreme because I think we can all agree motion smoothing bad. Getting rid of grain necessarily sometimes
 
 [00:20:31] Will:  
-Getting rid of, if the film was shot with grain and you master the grain out which if you denoise the grain you've done a bad thing.
+Getting rid of, if the film was shot with grain and you master the grain out, which is, if you denoise the grain you've done a bad thing.
 
 [00:20:38] Norm:  
 And to be fair, it's not just the TV manufacturers do this. Sometimes it's the studios themselves as they release their remaster versions.

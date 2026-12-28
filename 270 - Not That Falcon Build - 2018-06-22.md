@@ -620,7 +620,7 @@ That's awesome
 We're gonna cover it
 
 [00:15:59] Norm:  
-Yeah a lot of our familiar friends who we've worked In the past, and Tom Spina, Fon Davis, they're all having teams. So,
+Yeah a lot of our familiar friends who we've worked with in the past, and Tom Spina, Fon Davis, they're all having teams. So,
 
 [00:16:05] Will:  
 Oh man, that's so good!

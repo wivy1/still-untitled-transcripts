@@ -548,7 +548,7 @@ And all of that is. Some of that's so impractical for the purposes of NASA,
 Yeah.
 
 [00:16:02] Norm:  
-Mostly because there's no real need to have a spacesuit in the real world that a person get in by themselves.
+Mostly because there's no real need to have a spacesuit in the real world that a person can get in by themselves.
 
 [00:16:07] Unknown speaker:  
 Okay.
