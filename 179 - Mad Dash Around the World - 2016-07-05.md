@@ -410,13 +410,13 @@ Yeah, just that one time.
 At any rate, it was like that's just one of the dozens of things that we shot and talked to people about at Weta. It really was. I found it so inspiring. I'm literally we're my family. We're trying to work out when we can go and spend at least like a week to 10 days down in Wellington to hang out. The I have now a bunch of close friends at Weta, so we went out to dinner every night. The dinners were wonderful affairs of many people talking about all sorts of different things. There's always amazing people visiting Weta, and so it was like it was every night was just filled with the most incredible conversation.
 
 [00:11:30] Will:  
-Anytime you get a big group of interesting people with multiple multiple multiple multi disciplinary backgrounds,
+Anytime you get a big group of interesting people with multiple multi disciplinary backgrounds,
 
 [00:11:30] Adam:  
 yeah,
 
 [00:11:30] Will:  
-like you, it's it if you don't have interesting conversations, you're doing something really
+like you, if you don't have interesting conversations, you're doing something really
 
 [00:11:30] Unknown:  
 [speaker unclear: Adam / Will] Wrong.
