@@ -842,10 +842,10 @@ Mm-hmm.
 And she, I, they didn't explain how it works, although it would seem to be with implants or some kind of thing.
 
 [00:24:45] Will:  
-No, no, there's a projector.
+No, no, there's a projector. That's the thing on the ceiling. Yeah.
 
-[00:24:45] Adam:  
-It is a projection. It also the ways in which it interacts with the person is it's got clearly it's got expression mapping. It can see she scrolls through different dresses to see what his interest level is. Right. I thought that was fascinating.
+[00:24:47] Adam:  
+It also the ways in which it interacts with the person is it's got clearly it's got expression mapping. It can see she scrolls through different dresses to see what his interest level is. Right. I thought that was fascinating.
 
 [00:24:47] Norm:  
 Yeah.

@@ -1070,7 +1070,7 @@ Same for comic cons.
 Yeah,
 
 [00:31:29] Will:  
-The other thing that's great about this is it once the initial time starts, like it used to be that the folks who organize it got there early and put up all the posters and did all the signage and all that stuff for the conference. I think now they just show up at two and put the posters out and tell people to go put them up, and it just takes care of itself,
+The other thing that's great about this is, once the initial time starts, like it used to be that the folks who organize it got there early and put up all the posters and did all the signage and all that stuff for the conference. I think now they just show up at two and put the posters out and tell people to go put them up, and it just takes care of itself,
 
 [00:31:47] Adam:  
 Right?

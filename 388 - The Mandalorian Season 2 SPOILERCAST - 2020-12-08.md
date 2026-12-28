@@ -329,7 +329,7 @@ Yeah, I think they're going to probably do another one of those gallery series, 
 They seem to be keeping Baby Yoda or Grogu really close to the vest.
 
 [00:21:30] Norm:  
-Oh, Grogu. Okay, chapter 11. This one, Bryce Dallas Howard directed. The one direct again. They're going direct continuations, even though they're fun to watch by themselves. The stories that Razor Crest is still damaged. As this episode starts, they land on a seafaring planet, and he meets other Mandalorians. So this is direct tie-ins to the Clone Wars series. And you also had the character of Bo-Katan,
+Oh, Grogu. Okay, chapter 11. This one, Bryce Dallas Howard directed. The one direct again. They're going direct continuations, even though they're fun to watch by themselves. The story's that Razor Crest is still damaged as this episode starts. They land on a seafaring planet, and he meets other Mandalorians. So this is direct tie-ins to the Clone Wars series. And you also had the character of Bo-Katan,
 
 [00:22:03] Adam:  
 And you had a bunch of shipbuilding mon calamari.
