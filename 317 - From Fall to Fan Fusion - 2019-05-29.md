@@ -241,7 +241,7 @@ I also love that someone like Taika Waititi didn't need to immediately jump into
 [00:07:17] Unknown speaker:  
 yeah,
 
-[00:07:17] Norm:  
+[00:07:37] Norm:  
 He can still let that go.
 
 [00:07:38] Will:  
@@ -562,7 +562,7 @@ The eyes are smaller. It turns out making the eyes bigger helps with the uncanny
 [00:14:40] Adam:  
 Oh, the pupils. Oh, fascinating.
 
-[00:14:40] Norm:  
+[00:14:46] Norm:  
 Making the pupils bigger helps with the.
 
 [00:14:49] Will:  
@@ -1108,7 +1108,7 @@ Yeah, it was amazing. Like the work that the people that worked on that show did
 [00:30:09] Norm:  
 Really,
 
-[00:30:09] Will:  
+[00:30:17] Will:  
 Those things were built. Those dresses and the armor and all that stuff was built to withstand a level of inspection that would never happen on TV.
 
 [00:30:25] Norm:  

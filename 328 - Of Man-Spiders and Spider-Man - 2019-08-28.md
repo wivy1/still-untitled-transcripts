@@ -241,7 +241,7 @@ To play Star Lord, you need a certain level of complete
 [00:06:16] Adam:  
 Abandon.
 
-[00:06:16] Will:  
+[00:06:20] Will:  
 Lack of self reflection.
 
 [00:06:21] Adam:  

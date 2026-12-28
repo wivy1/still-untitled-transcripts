@@ -632,7 +632,7 @@ Angels in the outfield.
 No, no, no. It was like the internship, or yeah, I can't even remember. But I remember in one of the reviews, they were like, Dennis Quaid plays the grizzled old boss slash dad to a perfection. He's been slow cooking for decades, and I was like, that is exactly what Dennis Quaid has been doing.
 
 [00:17:50] Will:  
-Okay, so I think that Kevin Costner's loop. Through the post-apocalypse,
+Okay, so I think that Kevin Costner's loop through the post-apocalypse,
 
 [00:17:56] Adam:  
 You mean in the Postman and Waterworld?

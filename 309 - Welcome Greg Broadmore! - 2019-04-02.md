@@ -508,7 +508,7 @@ Like what does it look like? It actually for me it says voicemail.
 [00:22:31] Greg:  
 Yeah.
 
-[00:22:31] Adam:  
+[00:22:36] Adam:  
 That's what it says it's coming from.
 
 [00:22:37] Will:  

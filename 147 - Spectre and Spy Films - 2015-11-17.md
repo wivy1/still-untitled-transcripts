@@ -92,7 +92,7 @@ The funny thing, because that was one of the first shows with a continuity. It h
 I love Krycek.
 
 [00:03:54] Will:  
-Oh, the characters were great, yeah, but it never kind of went anywhere because it seemed like lost. Where they kind of got started and they were like, " Right, right. Well, what the hell are we going to do with this? We got to just keep it rolling." Yeah,
+Oh, the characters were great, yeah, but it never kind of went anywhere because it seemed like Lost, where they kind of got started and they were like, " Right, right. Well, what the hell are we going to do with this? We got to just keep it rolling." Yeah,
 
 [00:04:03] Norm:  
 Back then it was also 26, 24 to 26 episodes

@@ -826,7 +826,7 @@ They know the dipoles. Okay. But they don't know the range.
 [00:24:58] Adam:  
 Where between them?
 
-[00:24:58] Will:  
+[00:25:00] Will:  
 If I have Star Wars and Star Trek, and I pick J.J. Abrams, where do you think? Do you think that's straight between the two?
 
 [00:25:06] Norm:  

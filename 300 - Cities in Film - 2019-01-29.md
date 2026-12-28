@@ -103,7 +103,7 @@ what is that like? Like,
 [00:02:26] Adam:  
 I think
 
-[00:02:26] Norm:  
+[00:02:29] Norm:  
 You know a lot of authors, right?
 
 [00:02:30] Adam:  

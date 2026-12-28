@@ -397,7 +397,7 @@ I think we can go as far to say, like a lot of the people we know work in the bu
 [00:11:22] Unknown speaker:  
 Mm hmm.
 
-[00:11:22] Norm:  
+[00:11:26] Norm:  
 Or even just conceptually in terms of the artistic world, and
 
 [00:11:30] Adam:  

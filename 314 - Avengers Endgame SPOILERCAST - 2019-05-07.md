@@ -1405,7 +1405,7 @@ Recall back then.
 [00:34:31] Will:  
 Wow.
 
-[00:34:31] Norm:  
+[00:34:33] Norm:  
 So New Asgard's there. I love that they're wearing Patagonia normal clothes fishing.
 
 [00:34:37] Adam:  

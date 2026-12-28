@@ -292,7 +292,7 @@ No, don't tell me that. The only reason I'm watching this now is because
 [00:09:52] Adam:  
 No, no, no,
 
-[00:09:52] Norm:  
+[00:09:56] Norm:  
 I've been led to believe they stuck the finale.
 
 [00:09:58] Adam:  

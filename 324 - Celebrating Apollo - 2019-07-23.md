@@ -346,7 +346,7 @@ No, the show. So the show - the actual projection show was like - I want to say 
 [00:13:08] Will:  
 Oh, really?
 
-[00:13:08] Adam:  
+[00:13:14] Adam:  
 It was relatively short.
 
 [00:13:15] Norm:  
@@ -604,7 +604,7 @@ I want to build some more. Oh yeah! First of all, I definitely
 [00:24:07] Norm:  
 You need a hatch -
 
-[00:24:07] Adam:  
+[00:24:11] Adam:  
 This whole project exists because I wanted my own hatch.
 
 [00:24:14] Norm:  

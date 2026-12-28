@@ -838,7 +838,7 @@ Yeah, yeah. So it's Rey in some planet, some desert planet.
 [00:15:47] Will:  
 Okay.
 
-[00:15:47] Norm:  
+[00:15:52] Norm:  
 We assume it's either. A Tatooine or Jakku. I think it would maybe be a little bit of a stretch to have it be another desert planet.
 
 [00:15:59] Will:  
@@ -1864,7 +1864,7 @@ Yeah, and not only the casting, but also the list of directors.
 [00:35:39] Will:  
 Yeah.
 
-[00:35:39] Norm:  
+[00:35:44] Norm:  
 You have Taika Waititi who's directing an episode. Dallas Bryce Howard.
 
 [00:35:50] Will:  
@@ -1924,7 +1924,7 @@ Really?
 [00:36:45] Norm:  
 Yeah.
 
-[00:36:45] Will:  
+[00:36:47] Will:  
 So, but weren't they working on a? I guess they were working a Boba Fett Star Wars story, presumably.
 
 [00:36:51] Jeremy:  

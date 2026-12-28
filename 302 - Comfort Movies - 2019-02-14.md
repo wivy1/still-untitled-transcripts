@@ -382,7 +382,7 @@ Rob Delaney has a really good part in that movie.
 [00:11:39] Adam:  
 Oh, okay.
 
-[00:11:39] Will:  
+[00:11:42] Will:  
 It's worth watching for the Rob Delaney part.
 
 [00:11:44] Adam:  
@@ -1471,7 +1471,7 @@ Speaking of awards shows,
 [00:38:47] Adam:  
 Yes.
 
-[00:38:47] Will:  
+[00:38:49] Will:  
 Can we talk about the Academy Awards for a moment?
 
 [00:38:52] Adam:  
