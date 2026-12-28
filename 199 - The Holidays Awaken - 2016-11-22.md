@@ -749,7 +749,7 @@ and it's almost like the romance part of it is merely functional now, as opposed
 Anyway, I miss the classic romantic comedy.
 
 [00:15:56] Norm:  
-Well, send your suggestions, Adam.
+Well, send your suggestions to Adam.
 
 [00:15:57] Will:  
 I think a lot of the romantic comedies have also gone into like the gross out kind of,

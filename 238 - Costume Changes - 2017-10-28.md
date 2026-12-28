@@ -641,7 +641,7 @@ right? So he did House of Cards for them.
 Yeah.
 
 [00:14:43] Norm:  
-And he was heavily involved. He directed like the first episode and heavily involved the first season. But kind of, he still executive produces, but doesn't have that day to day. So House of Cards today is has like echoes of Fincher.
+And he was heavily involved. He directed like the first episode and heavily involved the first season. But kind of, he still executive produces, but doesn't have that day to day. So House of Cards today has like echoes of Fincher.
 
 [00:14:56] Adam:  
 This definitely feels while Fincher directed didn't direct all the episodes of Mindhunter. In the same vein, he did direct the first one, and I haven't actually like logged which others that he directed. But the look and the feel retains a very Fincher aesthetic of high contrast frames, of very purposeful use of depth of field, very methodical camerawork. Right?

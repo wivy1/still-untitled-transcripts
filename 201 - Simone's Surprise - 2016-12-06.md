@@ -452,13 +452,13 @@ The size of it, just the sheer size of the project, was impressive considering a
 MythBust store.
 
 [00:12:28] Will:  
-[unclear: That’s terrible / That’s terrible. That’s terrible].
+That's terrible. That's terrible.
 
 [00:12:28] Simone:  
 No, it’s great.
 
-[00:12:28] Unknown speaker:  
-[unclear: That’s so bad / It’s so bad / So bad].
+[00:12:28] Will:  
+It's so bad.
 
 [00:12:30] Simone:  
 It’s great.

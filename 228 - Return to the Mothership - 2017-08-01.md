@@ -344,10 +344,10 @@ was I was investigated. This is one of the proudest moments of my life. There wa
 was like wow. We got it on camera. We got the sound.
 
 [00:10:42] Norm:  
-That's amazing on
+That's amazing.
 
 [00:10:43] Adam:  
-the mic. It was
+On the mic. It was
 
 [00:10:44] Simone:  
 this whole team, and I just couldn’t I I started crying a bit from laughing so hard.
