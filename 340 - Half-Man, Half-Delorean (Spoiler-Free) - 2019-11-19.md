@@ -1019,7 +1019,7 @@ Yeah, yeah. I'm stoked that people are making TV that's not binge TV, and that y
 Very exciting time. All right,
 
 [00:30:01] Norm:  
-I think that's a good place to wrap up. We actually have a lot of exciting stuff going on. This. Oh my God! I got to juggle my head what we can and what we cannot talk about. I know. We did. We have some nice show and tells from the cave. So I know we're approaching the holiday season, but Adam, you got a chance to show off some of your very first projects, things that people may have spotted in the background. So those stories are going to come out rolling this week. I went to a model making convention in at the Westfield Mall in San Francisco over the weekend. Yeah, small little first year it's ever run for Gundam and Mecha and chat with a few builders there, and some of those videos will be coming out soon.
+I think that's a good place to wrap up. We actually have a lot of exciting stuff going on. This. Oh my God! I got to juggle in my head what we can and what we cannot talk about. I know. We did. We have some nice show and tells from the cave. So I know we're approaching the holiday season, but Adam, you got a chance to show off some of your very first projects, things that people may have spotted in the background. So those stories are going to come out rolling this week. I went to a model making convention in at the Westfield Mall in San Francisco over the weekend. Yeah, small little first year it's ever run for Gundam and Mecha and chat with a few builders there, and some of those videos will be coming out soon.
 
 [00:30:37] Adam:  
 Oh, sounds awesome!
