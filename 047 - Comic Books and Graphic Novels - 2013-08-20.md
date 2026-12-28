@@ -1289,7 +1289,7 @@ And it's wonderful.
 I'm also a big fan of Mike Mignola. I've read almost everything he's ever written. And he's really good at delegating the writing and the character development to others and supervising that sort of stuff. And so the whole Hellboy, BPRD, Lobster Johnson universe is one that there's endless amounts of material to dive into.
 
 [00:31:55] Will:  
-It Just keeps there's there's you keep going deeper and deeper. My favorite series is probably, probably Preacher. If you've not read that, it's Garth Ennis wrote it. I don't, I think they did had multiple people drawing over the years, but it is grim and dark and awful, and it's for adults only. If you're under probably thirty.
+It just keeps - there's - you keep going deeper and deeper. My favorite series is probably, probably Preacher. If you've not read that, it's Garth Ennis wrote it. I don't - I think they had multiple people drawing over the years, but it is grim and dark and awful, and it's for adults only. If you're under probably thirty.
 
 [00:32:12] Norm:  
 It's under the Vertigo.

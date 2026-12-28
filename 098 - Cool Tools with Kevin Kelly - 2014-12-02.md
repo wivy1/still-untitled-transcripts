@@ -169,16 +169,16 @@ Well, and so, like the whole Earth Catalog was a fixture at one of my grandmothe
 [00:09:33] Kevin:  
 So, for my own history, when I was in high school and graduating from high school, I discovered the Whole Earth Catalog for the first time. That was when it was coming out in '68, '69, 1968, 1969, and I got the message from the Whole Earth Catalog that I didn't need to go to college and I could invent my own life.
 
-[00:09:33] Will:  
+[00:09:53] Will:  
 Wow.
 
-[00:09:33] Kevin:  
+[00:09:53] Kevin:  
 That was
 
-[00:09:53] Adam:  
+[00:09:54] Adam:  
 That's a hell of a thing to extrapolate.
 
-[00:09:53] Kevin:  
+[00:09:56] Kevin:  
 Yes, well, but and that's that set me on my course. It's like no, you can invent your life. You don't need to go to college. You don't need to work for corporation. There is this other parallel universe where you can make it up and do your own stuff. And I'm hoping to some extent that that's part of this message of this book is that people will say, " Oh my gosh, I can I can hire people, I can hire freelancers to help me do anything I want on Elance. It's like it's amazing.
 
 [00:10:28] Adam:  

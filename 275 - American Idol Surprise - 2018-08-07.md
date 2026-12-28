@@ -2015,7 +2015,7 @@ Yeah.
 Yeah. War one. He's.
 
 [00:43:58] Will:  
-I still like the surprising pairings. You know the movies that are surprising pairings. So like Deep Impact and Armageddon, but like I don't know the Core and Armageddon. That's those are bad examples, but you know what I mean. When you take like two movies that are related, but it's kind of like you have to figure out what the connection is.
+I still like the surprising pairings. You know the movies that are surprising pairings. So like Deep Impact and Armageddon, but like I don't know the Core and Armageddon. That's those are bad examples, but you know what I mean? Where you take like two movies that are related, but it's kind of like you have to figure out what the connection is.
 
 [00:44:17] Norm:  
 Absolutely. I heard recently as a good pairing is Lost in Translation and Her.

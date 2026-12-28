@@ -1118,7 +1118,7 @@ There's no up and down
 There's no up and down, yeah.
 
 [00:31:22] Adam:  
-Yeah. I really liked the. How they never in the abyss as they're moving from outside to inside. There's lots of just like here I am at the door and now I'm inside taking off my suit. They never did that in gravity. It was always I am going to unwind the thing that opens the hatch and I might burst out on me and now I climb into safety. I mean, all of that stuff was done and made it so excruciating.
+Yeah. I really liked how they never in the abyss as they're moving from outside to inside. There's lots of just like here I am at the door and now I'm inside taking off my suit. They never did that in gravity. It was always I am going to unwind the thing that opens the hatch and I might burst out on me and now I climb into safety. I mean, all of that stuff was done and made it so excruciating.
 
 [00:31:46] Norm:  
 And Wait for the pressurization in the air. Yeah.

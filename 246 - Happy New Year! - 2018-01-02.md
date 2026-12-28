@@ -583,10 +583,10 @@ Exactly, exactly.
 [00:13:43] Will:  
 And that thing's amazing. It's really good.
 
-[00:13:43] Adam:  
+[00:13:44] Adam:  
 Really?
 
-[00:13:43] Will:  
+[00:13:45] Will:  
 Yeah. Shockingly, Kenji Kenji did a whole thing about it before the holidays, but I did the whole slow play. I was like, no, we're never going to have one of those things in our house. We have a rice cooker. We have a slow cooker. We're not doing it. No, no, no, no, no. And then
 
 [00:13:57] Norm:  
