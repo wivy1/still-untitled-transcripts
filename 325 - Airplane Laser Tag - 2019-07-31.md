@@ -622,10 +622,10 @@ Just, I am. I am a fast maker of things. I am. Speed is one of my priorities, an
 [00:29:38] Zach:  
 And it didn't look fast.
 
-[00:29:38] Adam:  
+[00:29:40] Adam:  
 No,
 
-[00:29:38] Zach:  
+[00:29:41] Zach:  
 Like it looked like the panel that was there, and it had the same exact curves and the bevels and the bends and every little part. And it's like clearly he's a craftsman, but is also able to knock this stuff out so incredibly fast.
 
 [00:29:52] Norm:  

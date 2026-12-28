@@ -863,7 +863,7 @@ But and so they didn't know that. They had the same problem with foam core and h
 Welding for foam core
 
 [00:26:55] Adam:  
-Exactly. And in a drawer where you don't have a lot of dynamic load on the foam core, it lasts forever. That was the case I was making for them, and that was this. I was up until like two in the morning in Toronto. I had to get up at five a.m. to catch a seven a.m.
+Exactly. And in a drawer where you don't have a lot of dynamic load on the foam core, it'll last forever. That was the case I was making for them, and that was this. I was up until like two in the morning in Toronto. I had to get up at five a.m. to catch a seven a.m.
 
 [00:27:08] Will:  
 At that point, you just roll through.

@@ -332,7 +332,7 @@ Yeah, I can. Endgame is all is this year, and
 And, right, it is. Endgame was May. I know it's been a long year. It's been a long decade.
 
 [00:07:06] Adam:  
-That's shocking How long this year has been, but
+That's shocking how long this year has been, but
 
 [00:07:07] Norm:  
 And that was the culmination of yeah, 22 movies and 10 years of filmmaking.
@@ -950,7 +950,7 @@ Is the variety of aliens. We saw so many good aliens,
 So many much better.
 
 [00:23:41] Will:  
-Yeah, some J.J. Abrams asked J.J. Abrams alien business, and it was almost all awesome.
+Yeah, some J.J. Abrams-ass J.J. Abrams alien business, and it was almost all awesome.
 
 [00:23:46] Adam:  
 Super,

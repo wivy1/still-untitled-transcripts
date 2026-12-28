@@ -1570,16 +1570,16 @@ but I believe there's a purpose behind that, and I'm curious about what it might
 [00:41:36] Will:  
 I mean, if you think about it, the people that have names. The people that don't have names have titles that are self-descriptive, right? So you know, her dad is her dad, her godmother is her godmother/
 
-[00:41:36] Adam:  
+[00:41:45] Adam:  
 right?
 
-[00:41:36] Will:  
+[00:41:46] Will:  
 slash stepmother,
 
-[00:41:36] Adam:  
+[00:41:47] Adam:  
 right?
 
-[00:41:36] Will:  
+[00:41:48] Will:  
 I don't know that you could have had as much interaction with her sister without having a name, like just mechanically writing that script would have been really challenging.
 
 [00:41:56] Adam:  

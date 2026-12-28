@@ -481,7 +481,7 @@ Okay. How about that? I could start a story like that. Rick Baker told me that t
 [00:09:33] Will:  
 That movie has the best supporting materials because when you go and watch the DVD for that movie, which I own, yeah it goes through the whole ape school that they sent everybody to. Tim Roth and Hella, they all learned how to move like the appropriate kind of apes, and the movie was still really bad.
 
-[00:09:33] Adam:  
+[00:09:53] Adam:  
 Yeah,
 
 [00:09:53] Norm:  

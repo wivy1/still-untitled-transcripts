@@ -250,11 +250,11 @@ No.
 [00:11:56] Will:  
 So okay, so on a more practical note,
 
-[00:11:56] Kevin:  
+[00:11:58] Kevin:  
 Yeah.
 
-[00:11:56] Will:  
-Holiday gift giving season is coming up, and I love.
+[00:11:59] Will:  
+The holiday gift giving season is coming up, and I love.
 
 [00:12:02] Adam:  
 Wait, what?

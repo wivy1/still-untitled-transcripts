@@ -467,12 +467,12 @@ I'm and I'm I'm as I will be for the next several for the next dozen weeks or so
 Yes,
 
 [00:15:49] Adam:  
-So by the time you listen to this, I'll have already been and come back from a film a filming shoot in the desert.
+So by the time you listen to this, I'll have already been and come back from a filming shoot in the desert.
 
-[00:15:49] Will:  
+[00:15:57] Will:  
 Okay,
 
-[00:15:49] Adam:  
+[00:15:57] Adam:  
 And then a little trip to Los Angeles to take care of some other business, and the shoots going. This is just an incredible crew. We're making some beautiful television. It's very different than what I've made before, although it will also feel quite familiar. It's really exciting. It's a really really neat thing that we're doing.
 
 [00:16:18] Will:  

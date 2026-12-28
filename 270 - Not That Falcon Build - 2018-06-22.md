@@ -1720,7 +1720,7 @@ Yeah, we along we visited the Onewheel Factory.
 [00:41:35] Unknown speaker:  
 Yes,
 
-[00:41:35] Norm:  
+[00:41:39] Norm:  
 That was long overdue. You love the Onewheel.
 
 [00:41:44] Adam:  
