@@ -554,13 +554,7 @@ Oh wow!
 And it's still a grand plan. I have a whole folder of the reference images. It's something I'm considering. Okay, I was doing a thing for Criterion where I was interviewing G and the Peter Becker and G were talking. Yeah, they were agreeing that if there was a Criterion movie, I should replicate a prop from. It was Lone Wolf and Cub.
 
 [00:16:33] Will:  
-I've got to go find these. I've never seen these before.
-
-[00:16:35] Adam:  
-They are wonderful.
-
-[00:16:35] Will:  
-And if they're Criterion, then they'll be on the service, I guess.
+I've got to go find these. I've never seen these before. And if they're Criterion, then they'll be on the service, I guess.
 
 [00:16:38] Adam:  
 Yes. Okay. And they're terrific. They're wonderful. They're much loved deep series with a long history.

@@ -101,7 +101,7 @@ Also, the class implications of what neighborhoods have tree lined streets and w
 Okay.
 
 [00:02:46] Adam:  
-And other places, neighborhoods in L. A. That are really specifically like sun bleached, and you have bodegas hanging illegal tarpaulins out so that people have something to wait under while they're waiting for the bus.
+And other places, neighborhoods in L. A. that are really specifically like sun bleached, and you have bodegas hanging illegal tarpaulins out so that people have something to wait under while they're waiting for the bus.
 
 [00:02:59] Will:  
 Wow.

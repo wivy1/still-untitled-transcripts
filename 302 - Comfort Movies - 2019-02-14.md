@@ -317,7 +317,7 @@ And you know what, I will point out to you. I think I might have agreed with you
 It happens much quicker than you think. Those beats are tight.
 
 [00:10:09] Will:  
-To me, the long part of that movie is the poker. Is the from the first time they play poker
+To me, the long part of that movie is the poker, from the first time they play poker
 
 [00:10:13] Adam:  
 But super enjoyable for all those scowling.

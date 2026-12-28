@@ -551,7 +551,7 @@ The tweets,
 I was, and live tweeting it was very enjoyable. I love it when adventures happen to people I like on Twitter and following how those adventures go, and so that was no exception. So that was my post Christmas adventure.
 
 [00:11:49] Will:  
-It's also always much more fun to watch someone having a bad time pulling something out of the mud than to be the person having a bad time pulling something out of the mud. Like it's not fun to watch them suffer, but like it's definitely better to be in the witness. Position. than the cursing position.
+It's also always much more fun to watch someone having a bad time pulling something out of the mud than to be the person having a bad time pulling something out of the mud. Like it's not fun to watch them suffer, but like it's definitely better to be in the witness position than the cursing position.
 
 [00:12:06] Adam:  
 I was ready to help. I was, and I actually did help with some key pieces of advice because I have a lot of experience pulling heavy things out of weird places.
