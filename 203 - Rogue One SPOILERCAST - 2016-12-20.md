@@ -416,7 +416,10 @@ like that.
 Maybe not.
 
 [00:10:56] Unknown speaker:  
-Ryan Gosling. That’s entirely possible.
+Ryan Gosling.
+
+[00:10:56] Will:  
+That's entirely possible.
 
 [00:10:57] Unknown speaker:  
 Ryan Gosling.

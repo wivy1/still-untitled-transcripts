@@ -245,10 +245,10 @@ Yeah, yeah. It's I'm very much like I loved the book. I love the movie. And so t
 I think that's true of every one of us,
 
 [00:08:15] Andy:  
-except that one guy. That way we can
+except that one guy. That way we can have the exception.
 
 [00:08:17] Adam:  
-have the one consistent.
+That one consistent guy.
 
 [00:08:18] Andy:  
 Yeah, there's one guy to be the exception to that blanket statement.

@@ -1166,7 +1166,7 @@ Scrooged is a Bill Murray classic.
 Bill Murray and
 
 [00:30:47] Will:  
-And Bill Murray. I don't remember.
+And Bill Murray. I don't remember who else is in there.
 
 [00:30:49] Adam:  
 Yeah, no, no. I'm trying to think of that wonderful actress who played Andy Kaufman's wife on Taxi.
@@ -1184,7 +1184,7 @@ Oh, Carol.
 Not Carol Kane. Carol Kane. Yes, Carol Kane, an amazing actress.
 
 [00:31:08] Will:  
-She plays the ghost of Christmas Christmas past or present. I think.
+She plays the ghost of Christmas past or present. I think.
 
 [00:31:10] Adam:  
 Yeah, one of them. Yeah.

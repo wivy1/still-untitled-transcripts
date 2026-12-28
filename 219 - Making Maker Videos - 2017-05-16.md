@@ -467,7 +467,7 @@ But Not only are they afraid to get that feedback, but I've certainly had the ca
 Yeah, yeah, for sure.
 
 [00:23:07] Norm:  
-And that's it's a permission machine in the other sense. It gives feels like it gives people who may not know who they are yet permission to also be a troll because they want to get those likes.
+And that's it's a permission machine in the other sense. It gives, it feels like it gives people who may not know who they are yet permission to also be a troll because they want to get those likes.
 
 [00:23:18] Adam:  
 But let's go back to the lovely world of inspiring young girls and boys to pick up tools and make things.
