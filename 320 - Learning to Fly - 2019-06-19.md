@@ -460,10 +460,10 @@ $15 for cotton candy.
 [00:14:10] Will:  
 Yeah, it was more. It was more like the rides are really expensive now.
 
-[00:14:10] Adam:  
+[00:14:15] Adam:  
 Oh, really?
 
-[00:14:10] Will:  
+[00:14:16] Will:  
 Like I look,
 
 [00:14:16] Adam:  

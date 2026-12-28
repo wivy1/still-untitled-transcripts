@@ -1126,8 +1126,8 @@ Save what they've lost and give up what he's gotten.
 [00:26:31] Will:  
 So, there's two things that happen with this. He, yeah, he's not willing to go back in time and change time. It’s before they established the time travel rules, which I think was my favorite, like non huge scene in the movie,
 
-[00:26:44] Adam:  
-Was really good.
+[00:26:43] Adam:  
+It was really good.
 
 [00:26:44] Will:  
 But he, yeah, it's he's done with that life. He burned pepper too many times, and they fast forward. I mean, later on, they come back, and he can't let it go. He figures it out. He fixes it.

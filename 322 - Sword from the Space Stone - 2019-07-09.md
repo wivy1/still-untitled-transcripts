@@ -500,7 +500,7 @@ Oh, that
 he plays a British gun running villain, and I mean,
 
 [00:11:45] Norm:  
-yeah, Tom Holland, meaning the Tom Holland, not of Spider-Man.
+yeah, Tom Holland, meaning the Tom Holland, not of Spider-Man Tom Holland.
 
 [00:11:49] Adam:  
 Sorry, excuse me.
@@ -530,7 +530,13 @@ Look, they're all. Every Tom is in the Marvel universe now.
 Did you
 
 [00:12:04] Norm:  
-the most perfect tweet? Are you talking about Ben Acker? Most perfect tweet ever.
+the most perfect tweet? Are you talking about Ben Acker?
+
+[00:12:06] Adam:  
+Ben Acker?
+
+[00:12:06] Norm:  
+Most perfect tweet ever.
 
 [00:12:07] Will:  
 Oh, I missed it.
@@ -1061,7 +1067,7 @@ I it because we do these things to collaborate with people we know and people we
 Well, and like I want to, I think it's great that people are making their own sets, but I want to hear about like people that work in maker spaces or work in shared shops that everybody takes a component and does their own work and does the same thing on a different different scale. Yeah, this is it's this is a fascinating kind of project. It
 
 [00:28:49] Adam:  
-is, and the more you read into the creation of this hatch, the creation of this hatch is unfortunately came about because of the tragedy of Apollo 1. The three astronauts burned inside the capsule on the ground, and it was an incredible engineering achievement done in a very accelerated amount of time for NASA, which you know was very change tracking happy and difficult bureaucracy to implement a fast moving project like this, and yet they totally did. So the whole story of Project Egress. Grids onto this collaborative process and what this door opens up and what it represents in a way that I find really resonant and lovely.
+is, and the more you read into the creation of this hatch, the creation of this hatch is unfortunately came about because of the tragedy of Apollo 1. The three astronauts burned inside the capsule on the ground, and it was an incredible engineering achievement done in a very accelerated amount of time for NASA, which you know was very change tracking happy and difficult bureaucracy to implement a fast moving project like this, and yet they totally did. So the whole story of Project Egress grids onto this collaborative process and what this door opens up and what it represents in a way that I find really resonant and lovely.
 
 [00:29:29] Will:  
 The story of hatches and NASA. There's probably been multiple books written about that between Gus Grissom's prematurely firing explosive bolts.
