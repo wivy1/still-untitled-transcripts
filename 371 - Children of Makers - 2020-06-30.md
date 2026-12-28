@@ -50,7 +50,7 @@ The actual mission.
 The actual mission, right?
 
 [00:00:49] Norm:  
-And then so, but then 25 years. So more time. Technically, has passed since
+And then so, but then 25 years. So more time technically has passed since
 
 [00:00:58] Adam:  
 The movie came out.

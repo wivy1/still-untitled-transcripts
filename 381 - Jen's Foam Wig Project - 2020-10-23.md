@@ -260,7 +260,7 @@ Um, yeah. So yeah, this was my life for the past month. I've - I'm so obsessed w
 All right, it's fabulous. It just looks terrific. Well done.
 
 [00:19:11] Jen:  
-Thank you. I'm. I'm.
+Thank you. I'm…
 
 [00:19:12] Adam:  
 I'm going to devour this.
