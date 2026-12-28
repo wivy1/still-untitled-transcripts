@@ -1064,7 +1064,7 @@ Yeah.
 Um,
 
 [00:29:03] Norm:  
-You guys watch any movies lately?
+You guys watching any movies lately?
 
 [00:29:04] Will:  
 I saw. I watched two things actually. One is old. I watched the Robert Rodriguez Predators movie with Adrien Brody and Topher Grace the other night.
@@ -1076,7 +1076,7 @@ How is What wow!
 Leading up to the Shane Black,
 
 [00:29:14] Adam:  
-I forgot. Yeah, Shane Black wrote the script.
+I forgot. Yeah, Shane Black wrote the script?
 
 [00:29:16] Norm:  
 No, no, no, he's doing the new one.

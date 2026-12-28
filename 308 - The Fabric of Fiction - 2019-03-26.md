@@ -1580,7 +1580,7 @@ That's amazing.
 Drawing on every single
 
 [00:50:38] Will:  
-Shirt. No, they're going to be screen printed. Just to be clear, the normal Cotton Bureau great screen printing on a fabulous t-shirt.
+T-shirt. No, they're going to be screen printed. Just to be clear, the normal Cotton Bureau great screen printing on a fabulous t-shirt.
 
 [00:50:44] Max:  
 It's a good shirt. I've been admiring that shirt.

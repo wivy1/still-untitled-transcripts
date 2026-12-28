@@ -512,7 +512,7 @@ Okay.
 But and there are a lot of people that are very mad about the fact that he represented that it was real, and I totally understand that. However, I will tell you that I think that there are beautiful books as allegories for existence, and I really enjoyed the spit out of them in my early 20s, and strangely, so did Mister Hyneman. I did not realize that.
 
 [00:17:51] Will:  
-Bizarre.
+That's bizarre.
 
 [00:17:51] Adam:  
 If you ask both of us our favorite novel you know my early the first half of my life, the most important book to me is Jamie Hyneman's favorite book, A Hundred Years of Solitude. How about that? It's totally bizarre that we both like really love Gabriel Garcia Marquez's magic magical fiction, but it's an it's a it's every bit as good as it purports to be as and as anyone would tell you that it is.
