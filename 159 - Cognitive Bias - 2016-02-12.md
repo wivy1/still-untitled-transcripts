@@ -56,7 +56,7 @@ How did you? How would you describe a beautiful formula? Is it in the simplicity
 Pythagoras theorem is a beautiful formula. It reveals a hidden depth. About a triangle,
 
 [00:01:01] Will:  
-it has some symmetry.
+It has some symmetry.
 
 [00:01:01] Norm:  
 Mm-hmm.
@@ -101,7 +101,7 @@ Is your green the same as my green?
 Or like what if
 
 [00:01:54] Norm:  
-what if it's all the matrix?
+What if it's all the matrix?
 
 [00:01:55] Will:  
 What if Avogadro's constant Avogadro's number was off by one? And you get to like the Planck constant.
@@ -113,7 +113,7 @@ Right.
 Like our universe exists as it is because the Planck constant is the Planck constant,
 
 [00:02:07] Adam:  
-right?
+Right?
 
 [00:02:08] Will:  
 Or maybe it's the other way around. Maybe we don't know. Maybe the Planck constant is why the yeah. I don't know.
@@ -122,7 +122,7 @@ Or maybe it's the other way around. Maybe we don't know. Maybe the Planck consta
 Okay,
 
 [00:02:12] Norm:  
-so uncertain.
+So uncertain.
 
 [00:02:13] Adam:  
 I don't want to dive into this just yet. This is a bookmark for a later podcast because Norm still has to get up to speed.
@@ -155,7 +155,7 @@ Like you, if you don't, I didn't understand what the implications of the Cultura
 and there are some bits in it. Like there's a bit early on where something. I'm not just no spoilers or anything. I'm just talking in the most general terms. When something happens and you're like, how is that possible? And then they explain how it's possible. And I have not been able to stop thinking about that. Yeah,
 
 [00:03:20] Will:  
-yeah. We live in a world of magic and wonder, Adam.
+Yeah. We live in a world of magic and wonder, Adam.
 
 [00:03:23] Norm:  
 So let's say not next week because you're on next week.
@@ -203,7 +203,7 @@ Yeah,
 It totally stands alone. It was. It's a remarkable piece of science fiction. It's a remarkable piece of fiction, and so it deals with some of the social. Well, I mean, science fiction often does this, but it
 
 [00:04:16] Will:  
-good science fiction.
+Good science fiction.
 
 [00:04:18] Adam:  
 The social dynamics and interpersonal dynamics are really quite compelling, and don't some of them don't have anything to do with science fiction itself. It's just it's a very well it's a very rounded world
@@ -239,13 +239,13 @@ you know what's another remarkable reality in science fiction that apparently ex
 segue segue segue
 
 [00:05:50] Norm:  
-oh is there a signal signal
+Oh is there a signal signal
 
 [00:05:53] Will:  
 we should really get a light starts flashing when it's time for Norm to segue
 
 [00:05:57] Norm:  
-it's the the sentiment that the Earth is flat. Which apparently people still believe.
+It's the the sentiment that the Earth is flat. Which apparently people still believe.
 
 [00:06:03] Will:  
 Wait, what?
@@ -275,7 +275,7 @@ Both of those are harder to prove.
 Yes, but
 
 [00:06:16] Will:  
-maybe I don't know.
+Maybe I don't know.
 
 [00:06:17] Norm:  
 And it totally agree that you know there's a lot of there are groups of people who are very, very adamant in their belief of a certain thing, and for whatever reason or not. But the to believe with conviction and not just as a troll that the Earth is flat, I couldn't wrap my head around that. And there are maps that these the flat earther society has drawn up. Have you - do you know why this is coming up?
@@ -305,7 +305,7 @@ This was the diss track Neil deGrasse Tyson thing.
 Yes,
 
 [00:07:02] Norm:  
-exactly, and. I guess it's been understood that there are organizations who may have these beliefs, and to me it just sounds like it's a farce, like they're doing it purely as a trolling.
+Exactly, and. I guess it's been understood that there are organizations who may have these beliefs, and to me it just sounds like it's a farce, like they're doing it purely as a trolling.
 
 [00:07:15] Will:  
 Like you, all you need to do to prove that the world is round is have a well and a sunny day.
@@ -350,7 +350,7 @@ My experience has intersected with theirs in a meaningful way.
 No I'm I mean association wise, like I'm not going to like demean them based on like who they associate with, but
 
 [00:07:50] Will:  
-no,
+No,
 
 [00:07:50] Norm:  
 like just on the belief itself. I just want to come to an understanding of what. And so I looked up some maps.
@@ -428,7 +428,7 @@ How come I can see this city that's thirty-three, you know, 35 miles away, but i
 How come, Adam?
 
 [00:09:24] Adam:  
-this just he B.O.B. sent repeated tweets to Neil deGrasse Tyson with his supposed boom, like I'm busting your reality wide open, and it's frankly it's it made me sad.
+This just he B.O.B. sent repeated tweets to Neil deGrasse Tyson with his supposed boom, like I'm busting your reality wide open, and it's frankly it's it made me sad.
 
 [00:09:38] Norm:  
 So yeah, the this escalated to a point where Neil deGrasse Tyson, he has nephew, wrote a counter rap, and Tyson dropped his own track called Flat to Fact, and I believe he performed this on a late night show.
@@ -449,13 +449,13 @@ So the part of the story you know is about how expensive. Oh, this mic.
 We'll talk about that later, or maybe Hateful. Yeah,
 
 [00:10:18] Adam:  
-yeah, that was sad.
+Yeah, that was sad.
 
 [00:10:20] Will:  
 Yeah,
 
 [00:10:20] Adam:  
-we'll talk about that.
+We'll talk about that.
 
 [00:10:22] Norm:  
 Yes, but there's also another story. This is because I was talking with a Kishore Hari, who's our who's our science correspondent, and he's a science educator, and he said, totally agree that you know it's it's kind of wild and inconceivable that there's societies that believe this proven scientific fact, but the way Neil deGrasse Tyson went about it to make it almost like a shaming to have the mic drop, he felt that that was too much.
@@ -479,7 +479,7 @@ The Kennedy things totally -. I've been there. That's a hell of a shot.
 And there is a human need. It is the same, I think, personally, that it has a similar impetus as people believing that the world's about to end. We want to believe we're that that that that famous what do you call it wish that you can give to someone: may you live in interesting times, right? I think that that -
 
 [00:11:47] Norm:  
-that the 50 to 100 years that we occupy is of special significance in the history of not only mankind but of Earth and the universe on a cosmic scale.
+That the 50 to 100 years that we occupy is of special significance in the history of not only mankind but of Earth and the universe on a cosmic scale.
 
 [00:11:57] Will:  
 I mean, if you look at
@@ -497,13 +497,13 @@ and if you are on the southern end of the of southern side of the Mediterranean 
 That's true. Yeah,
 
 [00:12:18] Adam:  
-yeah,
+Yeah,
 
 [00:12:18] Norm:  
-right. And the alternatives for that is that if you don't live in interesting times, quote unquote, is that you are insignificant. The reality
+Right. And the alternatives for that is that if you don't live in interesting times, quote unquote, is that you are insignificant. The reality
 
 [00:12:26] Unknown speaker (Adam or Will):  
-you have to confront the fact that you are insignificant.
+You have to confront the fact that you are insignificant.
 
 [00:12:27] Norm:  
 Let’s be clear. That is scary.
@@ -524,7 +524,7 @@ Yeah, it's that there are no animal conspiracy theorists. It is a result of our 
 I think raccoons may be.
 
 [00:12:52] Norm:  
-the trash pandas.
+The trash pandas.
 
 [00:12:56] Adam:  
 Trash pandas are the conspiracy theorists of the animal kingdom.
@@ -575,7 +575,7 @@ I think that if you could also crack open the brain of like the Koch brothers an
 Well, that was. I mean, that's the way we approached engineering and civic engineering for the last 100 years. Yeah. Till like 20 25 years ago,
 
 [00:14:27] Norm:  
-it's remarkable, but it's not necessarily a triumph.
+It's remarkable, but it's not necessarily a triumph.
 
 [00:14:27] Adam:  
 Right.
@@ -605,7 +605,7 @@ Right.
 Well, but the idea of a cognitive bias.
 
 [00:15:12] Adam:  
-these are all the ways. Sorry, a cognitive bias is all the ways in which we fool ourselves. We have confirmation bias. We have the fallacy of false equivalence. We have always all these ways in which we can get in the way of our own understanding of things because of the way we expect them to be.
+These are all the ways. Sorry, a cognitive bias is all the ways in which we fool ourselves. We have confirmation bias. We have the fallacy of false equivalence. We have always all these ways in which we can get in the way of our own understanding of things because of the way we expect them to be.
 
 [00:15:26] Will:  
 A lot of it's stuff that I, as a before I knew about cognitive bias, built into. Hey, this is the stuff that you can rationalize away, right?
@@ -653,7 +653,7 @@ Yeah, yeah, yeah.
 But it's a perfect illustration of that kind of that those core
 
 [00:17:30] Adam:  
-how that can get in your way.
+How that can get in your way.
 
 [00:17:31] Norm:  
 And there's nothing stronger than your own sense of conviction.
@@ -815,7 +815,7 @@ Bye. You have the prima fartney.
 Mmm. You have a fart nay?
 
 [00:21:24] Will:  
-yeah, it's you know it’s like braveheart.
+Yeah, it's you know it’s like braveheart.
 
 [00:21:26] Norm:  
 No,

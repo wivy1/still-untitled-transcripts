@@ -233,13 +233,13 @@ and so much of it is tied through you know your router, which is possibly if you
 the least secure,
 
 [00:06:01] Norm:  
-yes, and the most inconsistent in performing.
+Yes, and the most inconsistent in performing.
 
 [00:06:04] Will:  
 So anyway,
 
 [00:06:05] Norm:  
-you saw some future technology.
+You saw some future technology.
 
 [00:06:07] Will:  
 Yeah. So,
@@ -287,19 +287,19 @@ People on the internet complain.
 I know it's shocking, isn't it? So I was at in Chicago for a unconference called ORD Camp, and an unconference sounds like the most horrible, douchy San Francisco Silicon Valley thing that you can imagine. Kind of is, but it's good. It's an interesting experience. Yeah, it's always guy. This is the second year I've gone, and it's based on what started as Foo Camp here in San Francisco, or I think in Sebastopol. It's a thing that O'Reilly does, and basically is an idea. The idea is that you, if you bring a bunch of interesting people together, and then let them set The agenda you're going to have you something it will be a good event
 
 [00:07:11] Adam:  
-right
+Right
 
 [00:07:12] Will:  
 And I've been twice so far it has been a good event both times
 
 [00:07:17] Adam:  
-well and it is sort of one of the things about the EG conference that I've loved for all the years that I've been going which is almost all the years it's been going is hanging out with the other presenters
+Well and it is sort of one of the things about the EG conference that I've loved for all the years that I've been going which is almost all the years it's been going is hanging out with the other presenters
 
 [00:07:27] Will:  
 I mean that's
 
 [00:07:28] Adam:  
-yeah you know I'm going to TED and I'm really looking forward to it they're very insistent when you go to ted that you stay the whole week so I am but it is sort of like a conference without a conference
+Yeah you know I'm going to TED and I'm really looking forward to it they're very insistent when you go to ted that you stay the whole week so I am but it is sort of like a conference without a conference
 
 [00:07:39] Will:  
 that I mean that's exactly it so the structure of the foo camp and ord camp I don't know how different foo camp and ord camp are but the way ord camp works is you show up
@@ -389,25 +389,25 @@ but it's not open to the public.
 It's so it's not. It's applications. And usually they get people by having nominations. So it started out as like 75 people eight years ago, and this year there were 350 or 400 people there.
 
 [00:11:34] Adam:  
-oh, that's a lot. That's a lot more than I thought.
+Oh, that's a lot. That's a lot more than I thought.
 
 [00:11:36] Will:  
 But the interesting thing about it is it's self organizing. So if you wanted to do one,
 
 [00:11:36] Adam:  
-right
+Right
 
 [00:11:36] Will:  
 it would be there's no reason you can't do one. Assuming you find you have space that you can
 
 [00:11:45] Adam:  
-right
+Right
 
 [00:11:45] Will:  
 get a group of people together,
 
 [00:11:47] Adam:  
-right?
+Right?
 
 [00:11:47] Will:  
 Um,
@@ -437,7 +437,7 @@ What were some more interesting talks? Any highlights?
 The horseback archery one was fascinating. Like it sounds like the most esoteric, weird thing ever, but it's it was this guy, and I I can't remember his name, but he talked about.
 
 [00:12:26] Adam:  
-looking for a specific space in the gallop to fire.
+Looking for a specific space in the gallop to fire.
 
 [00:12:29] Will:  
 Well, no, it's not even that. It's a completely like normal archery. You take your shot and you line up. You take a really long time and you line up the shot and you get it exactly right. And with horseback archery, it's much more about just kind of developing the instincts to fire quickly because if you are riding at a canter or a gallop and your target it's a competitive sport. You ride down a straight line for the most part, and there is targets on either side, and you have 12 shots and you have 10 targets or something like that. You want to hit the targets, but if but like the normal thing where you pull back and hold just doesn't work.
@@ -446,7 +446,7 @@ Well, no, it's not even that. It's a completely like normal archery. You take yo
 Right,
 
 [00:12:29] Will:  
-you can't use like a complex. A compound bow or anything like that because they take too long to load and pull. So you're using like simple what look like Mongolian recurve bows, and you fire, fire, fire, fire, fire, and it's switching left, right the whole time. So you have to be able to both communicate really well with the horse to get the horse to do exactly what you want, and he does it because it's a mindfulness exercise for him, right?
+You can't use like a complex. A compound bow or anything like that because they take too long to load and pull. So you're using like simple what look like Mongolian recurve bows, and you fire, fire, fire, fire, fire, and it's switching left, right the whole time. So you have to be able to both communicate really well with the horse to get the horse to do exactly what you want, and he does it because it's a mindfulness exercise for him, right?
 
 [00:13:22] Adam:  
 Of course.
@@ -518,7 +518,7 @@ No, so it's all off the record. It's all secret. I mean, it's not secret, but it
 FrieNDA
 
 [00:15:06] Will:  
-is what they call it. So you unless you say hey, can I talk to people about this? And you generally don't talk about it.
+Is what they call it. So you unless you say hey, can I talk to people about this? And you generally don't talk about it.
 
 [00:15:17] Adam:  
 Oh, very cool.
@@ -554,7 +554,7 @@ Oh, it's
 coming. X Carve and Carvey,
 
 [00:15:41] Will:  
-okay. And Brian Fitzpatrick, who was formerly at Google and now has a startup, but he was he's he was in charge of data takeout. So, like the thing that you can use to pull all your data off Google stuff, I think, was him back in the old days.
+Okay. And Brian Fitzpatrick, who was formerly at Google and now has a startup, but he was he's he was in charge of data takeout. So, like the thing that you can use to pull all your data off Google stuff, I think, was him back in the old days.
 
 [00:15:43] Adam:  
 Oh, okay.
@@ -572,7 +572,7 @@ That's really, I've been wanting to go to one of those for years. I've never had
 Well, I'll remind you next year. As long as they keep inviting me, I'll keep going. It's entirely worthwhile. So anyway,
 
 [00:16:17] Norm:  
-awesome.
+Awesome.
 
 [00:16:18] Will:  
 I guess anything else?
@@ -623,7 +623,7 @@ Station Eleven by Emily St. John Mandel. It's unusually well written. In the sam
 Yeah.
 
 [00:17:06] Will:  
-it was a really lovely construction, and it's told in a pretty unique way in that genre, and has some really interesting things to say. I think about, it's worth reading.
+It was a really lovely construction, and it's told in a pretty unique way in that genre, and has some really interesting things to say. I think about, it's worth reading.
 
 [00:17:17] Norm:  
 Post apocalypse. Any other details?
@@ -698,7 +698,7 @@ quiet podcast.
 We also like taking recommendations from. From you guys,
 
 [00:20:03] Adam:  
-absolutely.
+Absolutely.
 
 [00:20:04] Norm:  
 What have you been enjoying reading, watching, listening to? Again, there's so much good stuff to go go around.

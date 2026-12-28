@@ -50,7 +50,7 @@ The important part is the spoiler alert about Star Wars. is that it’s good.
 If you haven't seen Star Wars: The Force Awakens, don't listen to this podcast yet. Did
 
 [00:00:43] Will:  
-you just throw an X-Acto knife?
+You just throw an X-Acto knife?
 
 [00:00:44] Adam:  
 I tried to stick it in the table, but it landed on the floor.
@@ -83,7 +83,7 @@ Yeah, I found that really hard to watch on small screens.
 Yes,
 
 [00:01:24] Will:  
-it was impossible to tell what was going on. Totally works in the theater.
+It was impossible to tell what was going on. Totally works in the theater.
 
 [00:01:31] Norm:  
 And I'll tell you, if you're going to watch in theaters, I've seen it twice in IMAX now, and one in a Sony 4K cinema. IMAX is the way to go. And the scene that Will is specifically referring to is actually one of the only IMAX scenes in the movie.
@@ -176,7 +176,7 @@ Actually, this is a question I got several times on tour. What are you looking f
 Okay,
 
 [00:04:19] Norm:  
-you're such a troll.
+You're such a troll.
 
 [00:04:20] Will:  
 Yeah, look,
@@ -317,7 +317,7 @@ And it was lovely. So wait, wait, wait. Should we start methodically through thi
 Right. Yeah. Exactly. Let's preface, and we haven't discussed this beforehand. So
 
 [00:06:27] Adam:  
-we haven't.
+We haven't.
 
 [00:06:27] Norm:  
 We haven’t. What's our best? Yeah, we held all our conversations for this for you guys. There are a lot of things, little details you want to call out. A lot of things about the experience. So let's start off by talking about the things we liked.
@@ -365,10 +365,10 @@ Samurai meets Nazis.
 Yeah, yeah. I thought I was immediately taken aback when he took off the helmet the first time, and I thought, oh shit, it's Adam Driver from Girls. Oh, and then I mean, I knew it was him, right? But like that that reaction was,
 
 [00:07:17] Adam:  
-yeah,
+Yeah,
 
 [00:07:17] Will:  
-oh yeah, it's that guy from that thing, and then I immediately forgot about it. So like, if that was one of my yeah.
+Oh yeah, it's that guy from that thing, and then I immediately forgot about it. So like, if that was one of my yeah.
 
 [00:07:38] Norm:  
 So the characters were great, Adam. [unclear: Go in / unknown] circles.
@@ -410,7 +410,7 @@ Well, I think that I felt like I was watching a plot that was as goofy as Star W
 Well, it was as goofy as Star Wars because it was Star Wars,
 
 [00:08:49] Adam:  
-right?
+Right?
 
 [00:08:49] Will:  
 Like it's the same movie.
@@ -467,7 +467,7 @@ Well, that had the twist. That had enough. That had more of a twist on the ET fo
 You talk about the two most successful per movie franchises in cinema history. It's Star Wars and Harry Potter, and both of those. Are the same story,
 
 [00:10:43] Will:  
-right?
+Right?
 
 [00:10:43] Norm:  
 It's the hero's journey. It's Joseph Campbell, hero with a thousand faces, and so if his approach is, and this could be his plan, it's on the macro level where his new trilogy is the idea of taking a myth and myths get reborn, maybe literally, maybe figuratively. Here, then he has succeeded because this is Star Wars, the myth reborn.
@@ -494,7 +494,7 @@ Yeah,
 so
 
 [00:11:42] Will:  
-yeah, the narrative exactly. Thanks, John Scalzi.
+Yeah, the narrative exactly. Thanks, John Scalzi.
 
 [00:11:44] Adam:  
 I just like with the hero with a thousand faces and all that, notwithstanding, I don't think anyone ever held up. The screenplays of Star Wars and Empire for being masterful - masterpieces of clever cinema writing. They are to me. It's different. It's more visceral. It's more emotional, and like it's satisfying on a different level than a Fincher film or something like that.
@@ -518,7 +518,7 @@ and this isn't just a prequel. This is actually a sequel, which I think is even 
 And yet, does not pander to a bunch of kids buying toys. It doesn't give us Shia LaBeouf as Indiana Jones's son kind of bullshit. And also, let me just say. Like when I say the paragons of clever cinema, I mean I love Star Wars and I love Empire for two totally different reasons. I mean, Star Wars is a hungry little movie, and I and aesthetically, forget about it. But Empire is wonderful, and I love. I sorry, I'm just gonna. But I loved Kasdan’s, Kasdan’s writing. This is one of the best screenplays he's written in a long time, I think. And I just I loved hearing Han Solo's voice come out of Harrison Ford so well.
 
 [00:13:23] Will:  
-so the thing to me was maybe the Star Wars movies that I love were because of Larry Kasdan, like as a like. I agree. I completely agree with you. There was a lot of the tonality of Empire in this movie.
+So the thing to me was maybe the Star Wars movies that I love were because of Larry Kasdan, like as a like. I agree. I completely agree with you. There was a lot of the tonality of Empire in this movie.
 
 [00:13:23] Adam:  
 Super.
@@ -569,7 +569,7 @@ and I didn't feel that in this, and the same thing with the pod races in Episode
 Well, the pod races were there for video games,
 
 [00:15:46] Adam:  
-right? No, I know. Yeah. And in this, I didn't feel, even though the world in which all of these terrestrial space battles occur. It's very much like what is the Star Wars video game that's out right now called
+Right? No, I know. Yeah. And in this, I didn't feel, even though the world in which all of these terrestrial space battles occur. It's very much like what is the Star Wars video game that's out right now called
 
 [00:15:46] Norm:  
 Battlefront.
@@ -704,7 +704,7 @@ one of the great franchise reboots.
 Mission Impossible Three is real good, guys. It
 
 [00:19:30] Norm:  
-is absolutely. I love it. And he has made.
+Is absolutely. I love it. And he has made.
 
 [00:19:32] Will:  
 But Star Trek 2009, I'll watch any time it’s on.
@@ -752,10 +752,10 @@ It took me. It took me, I think. A few scenes until he. Then I think the one whe
 Actually, I really loved. I thought that right away when he's like, I thought it was all a bunch of malarkey, and but it turns out it's true, all of it. I thought that was real. I bought into it.
 
 [00:21:11] Will:  
-that was a really powerful moment, I thought.
+That was a really powerful moment, I thought.
 
 [00:21:12] Adam:  
-yeah yeah. I want to talk about the moment in which Kylo Ren takes off his helmet because I also had a little bit of a bit where I'm hearing Adam Driver's voice and I was like, oh,
+Yeah yeah. I want to talk about the moment in which Kylo Ren takes off his helmet because I also had a little bit of a bit where I'm hearing Adam Driver's voice and I was like, oh,
 
 [00:21:24] Will:  
 I didn't mind the voice. The voice I thought was good because I thought the modulation and stuff they did on it was really really cool.
@@ -767,7 +767,7 @@ The modulation was terrifying of Kylo Ren. It was perfect.
 It was like what they did with Xerxes in 300. Right, the same actor. They didn't use two actors, but it actually did. You heard him through the voice,
 
 [00:21:31] Adam:  
-yes,
+Yes,
 
 [00:21:31] Norm:  
 and it made him menacing. And so when he took the helmet, that's when he's interrogating Rey.
@@ -812,7 +812,7 @@ I totally did, and I thought that Daisy Ridley was brilliant.
 Oh, so good,
 
 [00:23:04] Adam:  
-really, really good. And love, I love a strong, wonderful directed female character.
+Really, really good. And love, I love a strong, wonderful directed female character.
 
 [00:23:10] Norm:  
 So no, not a lot of lens flare in this, but I think the way that J.J. just in terms of his direction of action, the ways he made it his own, which I found so much pleasure in. One X-wing destroying Tie fighters and Tie fighters falling apart in pieces, not just nebulous explosions, but being chunks falling off,
@@ -839,7 +839,7 @@ and then hitting hitting the stormtroopers on the ground, and Finn says a line t
 Well, I mean,
 
 [00:23:46] Norm:  
-he's like, " Wow, yeah, he is."
+He's like, " Wow, yeah, he is."
 
 [00:23:54] Will:  
 Here, that's the thing. That's one of the things, like at the beginning of the movie when they captured, when Kylo Ren had captured Poe, and he. He's interrogating him. He Says, " Oh, we have the who knew we had the world's greatest pilot, the universe, galaxies, whatever." I was like, " Oh man, it's going to be like that. That's not good." And then, then they then he earned it.
@@ -917,7 +917,7 @@ The pilot that dies in the pilot of Lost.
 He’s Felicity, he's in Star Trek 2009 as James Kirk's voice, the stepfather on the on on the bring back my car. Yeah,
 
 [00:26:08] Will:  
-did you like the Daniel Craig cameo?
+Did you like the Daniel Craig cameo?
 
 [00:26:09] Adam:  
 What was his cameo?
@@ -962,7 +962,7 @@ janky.
 Really,
 
 [00:27:11] Norm:  
-yeah.
+Yeah.
 
 [00:27:11] Will:  
 Is it janky? Did you? I got janky.
@@ -1016,7 +1016,7 @@ Um, uh,
 but like that, that whole. The neophyte versus slightly better neophyte
 
 [00:28:06] Adam:  
-was wonderful.
+Was wonderful.
 
 [00:28:06] Will:  
 Was really good, yeah.
@@ -1112,7 +1112,7 @@ wonderful practicals, which we'll talk to Frank about in another podcast because
 The cantina scene, obviously,
 
 [00:30:39] Adam:  
-yeah.
+Yeah.
 
 [00:30:39] Will:  
 I couldn't have imagined a better better alien bar. Yeah,
@@ -1310,7 +1310,7 @@ I walked out of that movie and I was like, " Oh man, I'm gonna go buy one of tho
 It's
 
 [00:34:16] Will:  
-it's he's just so nice.
+It's he's just so nice.
 
 [00:34:23] Adam:  
 He's a terrific characterization and a lovely like. First of all, thank you for not giving us too much C-3PO.
@@ -1346,19 +1346,19 @@ So the thing I love most about BB-8 is that he. Fixes the design problems with R
 Yes, with no stairs.
 
 [00:35:14] Will:  
-nowhere else, no stairs, no no even steep ramps.
+Nowhere else, no stairs, no no even steep ramps.
 
 [00:35:17] Adam:  
 In the Star Wars universe, there's no paper and no steps,
 
 [00:35:20] Will:  
-no guardrails.
+No guardrails.
 
 [00:35:20] Norm:  
 I think this goes to the puppetry, and you have to appreciate the way BB-8 was designed, an elegant form, two circles, which is when an artist draws a figure, any figure, you have basically two circles, a body and a head,
 
 [00:35:33] Adam:  
-right?
+Right?
 
 [00:35:33] Norm:  
 But the puppetry of BB-8 is amazing, both in the animator on the CG side and also
@@ -1508,7 +1508,7 @@ like they just didn't hit. As far as I could tell, the first time I saw it, ther
 So, sorry, my big gripe and it's a pretty substantial one is that the relationship between Kylo Ren slash Ben and Han was comp and and the pay you know the when Kylo Ren kills Han maybe Han helps it's kind of unclear totally unearned I thought that was completely unearned
 
 [00:40:25] Adam:  
-well maybe they're gonna earn it in the next film
+Well maybe they're gonna earn it in the next film
 
 [00:40:25] Norm:  
 Flashback.
@@ -1538,7 +1538,7 @@ like all the jacked up scarring and stuff?
 Well I felt like and there's a little bit of it in Lupita Nyong'o's character
 
 [00:40:51] Will:  
-yeah she looked a little CG
+Yeah she looked a little CG
 
 [00:40:52] Adam:  
 whenever I'm looking at a fully CG face I feel like I'm being dragged into sometimes into Hobbitland into Weta workshops the there's something about the full animation of a face. Of a non-human face that's like there's like an alien, uncanny valley.
@@ -1547,7 +1547,7 @@ whenever I'm looking at a fully CG face I feel like I'm being dragged into somet
 It wasn't uncanny enough. Yeah,
 
 [00:41:11] Norm:  
-yeah, and like she didn’t have - hair is tough to do on those faces. That was Andy Serkis as Snoke.
+Yeah, and like she didn’t have - hair is tough to do on those faces. That was Andy Serkis as Snoke.
 
 [00:41:17] Will:  
 Really, where's Max von Sydow?
@@ -1559,13 +1559,13 @@ So Max von Sydow was in the first. He's in the first five. So
 he's the one who gives the thing to Poe. Oh,
 
 [00:41:23] Will:  
-he has the macguffin and hands it to Poe.
+He has the macguffin and hands it to Poe.
 
 [00:41:23] Adam:  
 Yeah,
 
 [00:41:25] Norm:  
-so there are mysteries in the movie, and I'm glad J.J. Abrams didn't answer all the mysteries. I'm sure we'll get some of the answers.
+So there are mysteries in the movie, and I'm glad J.J. Abrams didn't answer all the mysteries. I'm sure we'll get some of the answers.
 
 [00:41:30] Will:  
 Oh yeah.
@@ -1586,7 +1586,7 @@ That could be something from another. That could be in one of the other films.
 I'm sure that's an anthology film. Yeah.
 
 [00:41:46] Norm:  
-And then so when but Max von Sydow, such a big actor, also like that's my I don't think he was wasted. I think there's a lot of mystery there. He was the actor where I thought he was either going to be a villain or some callback. In the opening scroll, it says that the most daring pilot of the resistance, Poe Dameron, is sent to find an. Old ally, so someone.
+And then so when but Max von Sydow, such a big actor, also like that's my I don't think he was wasted. I think there's a lot of mystery there. He was the actor where I thought he was either going to be a villain or some callback. In the opening scroll, it says that the most daring pilot of the resistance, Poe Dameron, is sent to find an old ally, so someone.
 
 [00:42:07] Will:  
 So there's another anthology film
@@ -1595,13 +1595,13 @@ So there's another anthology film
 who discovered this key to Luke Skywalker, and then Max von Sydow has a great exchange with Kylo Ren, where he says and it was Poe Dameron, she's royalty, talking about Leia, and also I know where you come from,
 
 [00:42:08] Will:  
-right?
+Right?
 
 [00:42:08] Norm:  
 So there's some interesting mystery there,
 
 [00:42:27] Adam:  
-yeah, totally. And I don't mean to say that the animation was bad on
+Yeah, totally. And I don't mean to say that the animation was bad on
 
 [00:42:32] Norm:  
 Maz and
@@ -1799,13 +1799,13 @@ You think Obi Wan got kind of nasty with somebody on Jakku?
 Obi Wan's niece, Obi Wan's granddaughter, or something, and that would be a fitting Obi Wan trained Luke, and that would be unexpected. They did have both Sir Alec Guinness's voice in the vision,
 
 [00:46:26] Adam:  
-right?
+Right?
 
 [00:46:26] Norm:  
 And Ewan McGregor's voice combined when this is Rey. You know, this is the new beginning. Yeah. That was they took a cut of Sir Alec Guinness.
 
 [00:46:44] Adam:  
-yeah they took Alec Guinness's saying the word afraid, and they took Rey out of that and made it.
+Yeah they took Alec Guinness's saying the word afraid, and they took Rey out of that and made it.
 
 [00:46:52] Will:  
 I don't know how I feel about that. I don't think that's a good thing.
@@ -1868,7 +1868,7 @@ I didn’t read it
 you can turn off the podcast because it is like a DB Cooper moment. Where remember the Mad Men, where people thought Don Draper could have been DB Cooper,
 
 [00:48:08] Adam:  
-yeah,
+Yeah,
 
 [00:48:08] Norm:  
 and it was so far fetched, but it made sense.
@@ -1877,13 +1877,13 @@ and it was so far fetched, but it made sense.
 Yeah,
 
 [00:48:11] Norm:  
-this one makes so much sense to me that if it ends up being true, I am going to be really disappointed.
+This one makes so much sense to me that if it ends up being true, I am going to be really disappointed.
 
 [00:48:14] Will:  
 Jar Jar was the Dark Lord.
 
 [00:48:15] Norm:  
-that I read it.
+That I read it.
 
 [00:48:15] Will:  
 Go ahead.
@@ -1898,7 +1898,7 @@ Oh, I didn't hear that. But I mean, that was one of the things I thought when I 
 So,
 
 [00:48:28] Adam:  
-oh, from his hand,
+Oh, from his hand,
 
 [00:48:29] Norm:  
 from his hand, and that Snoke is building the new Clone Wars.

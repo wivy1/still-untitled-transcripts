@@ -44,7 +44,7 @@ I had 7:15
 because
 
 [00:01:55] Will:  
-what?
+What?
 
 [00:01:55] Adam:  
 Because the San Francisco school buses have to alternate.
@@ -83,7 +83,7 @@ I think we all got the same phone.
 We have all the same
 
 [00:02:34] Norm:  
-exactly
+Exactly
 
 [00:02:34] Adam:  
 128 gig.
@@ -125,7 +125,7 @@ Yes,
 we would love to hear your experiences with it, but you know
 
 [00:02:56] Adam:  
-we're not saying iPhones are better.
+We're not saying iPhones are better.
 
 [00:02:58] Will:  
 Yeah, we don't really want to hear.
@@ -158,7 +158,7 @@ and that was one of the convincers, and I have found it actually is terrific for
 So, but you came from a six. You the last iPhone used was probably a five, right, Norm? The thing I found was that the battery. So the thing, there was a double whammy of things that happened to me. The first day that I got it, I spent all day driving around the valley in the car, like with GPS on,
 
 [00:03:42] Adam:  
-yeah,
+Yeah,
 
 [00:03:42] Will:  
 across to Oakland and back. So I was doing a ton of GPS work, and I didn't bring my charger with me. With the six plus, the last gen phone, I didn't really have to plug it in. Like I've driven to L.A. with it on GPS the entire time, and it was fine. 20% left when I got there. With this one, it chews through battery when it's on GPS, and there's been some stuff that's come out
@@ -206,7 +206,7 @@ Accessibility. It's not used enough, though.
 No, no. I'm just disappointed. Everyone's going to keep. I hope
 
 [00:04:33] Norm:  
-so.
+So.
 
 [00:04:33] Adam:  
 Yeah, I mean, because I found for photo doing a selfie amazing, like being able to do the contextual menus when I touch on a program. I love that shit.
@@ -260,7 +260,7 @@ Really?
 Yeah. There's now when you go to settings, you can pull down and there'll be a search bar at the top, and you can search where do I find the Force Touch increase sensitivity? Right, and it'll tell you if you search Wi-Fi Assist,
 
 [00:06:04] Norm:  
-does not pop up.
+Does not pop up.
 
 [00:06:04] Adam:  
 It does not pop up.
@@ -323,7 +323,7 @@ Well, 2.0.
 It's a conspiracy.
 
 [00:06:47] Will:  
-this is a rent, don't buy.
+This is a rent, don't buy.
 
 [00:06:51] Norm:  
 Oh boy! This phone is garbage. I decided.
@@ -602,7 +602,7 @@ And taking his grandson on these adventures.
 Does everybody know that he's psychotic or no?
 
 [00:14:30] Norm:  
-yeah,
+Yeah,
 
 [00:14:30] Will:  
 Okay,
@@ -620,7 +620,7 @@ But the reason I like it isn't just because it's really funny; it's really good 
 Oh wow! In the Futurama sense,
 
 [00:14:42] Norm:  
-yes, where Futurama has like really smart math and concepts. Here they take like tropes from science fiction novels, parallel universes, multiple timelines, Inception and all these tropes, and write it into this 23 minute episode, and that's a really, really funny way.
+Yes, where Futurama has like really smart math and concepts. Here they take like tropes from science fiction novels, parallel universes, multiple timelines, Inception and all these tropes, and write it into this 23 minute episode, and that's a really, really funny way.
 
 [00:15:01] Adam:  
 Wow!
@@ -677,10 +677,10 @@ and so it starts off really strong but isn't
 I like I haven't gotten all the way through the second season I know a lot of people really liked it I thought that the first like five or six episodes are spectacular but yeah it's worth watching like it's fun it's like 30 minutes it's the kind of thing that I put on at ten o'clock if I want to watch something else before I go to sleep it's great for that
 
 [00:16:35] Adam:  
-okay and now speaking of animals hold on
+Okay and now speaking of animals hold on
 
 [00:16:37] Will:  
-okay oh boy Adam's just walking off now
+Okay oh boy Adam's just walking off now
 
 [00:16:40] Adam:  
 No, I’m coming back
@@ -722,7 +722,7 @@ Because it just starts with the airplane crash, right?
 It starts on Jack's eye,
 
 [00:17:14] Will:  
-right?
+Right?
 
 [00:17:15] Adam:  
 Opening pupil dilating.
@@ -788,7 +788,7 @@ Wow!
 From years before,
 
 [00:20:25] Will:  
-right?
+Right?
 
 [00:20:25] Adam:  
 That this is more than grunt, grunt, water there, grunt, grunt, bad things over there,
@@ -812,7 +812,7 @@ Oh, wow!
 Yeah,
 
 [00:21:37] Will:  
-wow!
+Wow!
 
 [00:21:37] Adam:  
 Yeah, so the book is packed with this kind of information. Right now, I'm in the Yellowstone wolf pack chapter, which is totally amazing, covering the amazing wolves that were reintroduced to Yellowstone from Canada and how they thrived with a tremendous food bounty, but also how the groups. Split apart. How different wolves were great leaders, and other wolves weren't great leaders. It's riveting, absolutely riveting,
@@ -839,7 +839,7 @@ I will tell you that if you're going to read about intelligent animals, it is ev
 It's really interesting to me if the idea that humans are the only thinking animals - if that is an anthropocentric view,
 
 [00:23:26] Adam:  
-yeah -
+Yeah -
 
 [00:23:26] Will:  
 that you know is going to change over time.
@@ -956,7 +956,7 @@ relatively big screen.
 On relatively large screen,
 
 [00:26:01] Will:  
-it's bigger than I'm used to.
+It's bigger than I'm used to.
 
 [00:26:03] Adam:  
 It was great. It was better sound than I get anywhere else in my life.
@@ -1031,7 +1031,7 @@ Yeah,
 that's interesting. Is it based on the Crichton stuff? Yeah,
 
 [00:26:36] Norm:  
-it's based on Jonathan Nolan from the perspective of the robots mostly.
+It's based on Jonathan Nolan from the perspective of the robots mostly.
 
 [00:26:41] Will:  
 Oh, that's interesting.
@@ -1187,7 +1187,7 @@ Oh,
 I think -
 
 [00:28:12] Will:  
-have you ever done anything there?
+Have you ever done anything there?
 
 [00:28:13] Adam:  
 I don't know. I might have done something there. I have to remember.
@@ -1196,7 +1196,7 @@ I don't know. I might have done something there. I have to remember.
 Okay,
 
 [00:28:17] Norm:  
-it escapes my memory.
+It escapes my memory.
 
 [00:28:18] Will:  
 There are flamethrow flame things and chompers that you have to roll under.

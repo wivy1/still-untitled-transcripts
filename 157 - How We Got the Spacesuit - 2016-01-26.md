@@ -77,7 +77,7 @@ Oh, that's him
 off the back of a truck
 
 [00:01:53] Adam:  
-yeah. I saw that that was happening. Of course,
+Yeah. I saw that that was happening. Of course,
 
 [00:01:53] Norm:  
 In New York.
@@ -125,7 +125,7 @@ Jezebel's cooking or restaurant site kitchenette seems to have shut down which m
 I think they incorporated it all into the main site a lot of that stuff I don't know for sure
 
 [00:03:45] Adam:  
-oh, did they
+Oh, did they
 
 [00:03:45] Will:  
 a lot of those side Kinjas got rolled back up into the sites a few weeks ago
@@ -134,10 +134,10 @@ a lot of those side Kinjas got rolled back up into the sites a few weeks ago
 it is the thing that makes me kind of sad because it's one of the like reading about how crazy well so I love reading about worst restaurant customers like I can't stop reading about that have I already talked about this
 
 [00:03:49] Will:  
-no
+No
 
 [00:03:49] Adam:  
-oh okay
+Oh okay
 
 [00:04:04] Norm:  
 specifically restaurant customers not like Airplane passengers.
@@ -161,7 +161,7 @@ And flushing the toilet on the airplane is one of the coolest things. You see th
 Yeah, well, I will tell you that when I got food poisoning, and we did a piece of on this, when I got food poisoning on my way to the Emmys a few years ago,
 
 [00:05:25] Will:  
-oh yeah
+Oh yeah
 
 [00:05:25] Adam:  
 I had to use three toilets in emergencies, and every single one had unfortunately very recently been used by somebody
@@ -173,7 +173,7 @@ who did not
 who's foul,
 
 [00:05:47] Adam:  
-yeah,
+Yeah,
 
 [00:05:47] Norm:  
 at the Emmys.
@@ -218,7 +218,7 @@ That's the best.
 but restaurant, Customers.
 
 [00:06:41] Adam:  
-restaurant. Sorry, so right, so yeah. To go back, I read worst restaurant customer stories, and I read them with the same glee that anyone does about entitled, crazy people. But then I also realize that we are systematically in this country destroying the middle class, and that there's a whole bunch of people that just think I need to get something for free. I need to screw somebody over to get something for free. So there is just a whole type of person who is like, " Well, if I complain, I'll get precisely what I want," and then they've built their identity around the " I need the fresh cup of coffee" because that's just the kind of precision person I am. And it ends up making me not mad at them; it just makes me a little sad.
+Restaurant. Sorry, so right, so yeah. To go back, I read worst restaurant customer stories, and I read them with the same glee that anyone does about entitled, crazy people. But then I also realize that we are systematically in this country destroying the middle class, and that there's a whole bunch of people that just think I need to get something for free. I need to screw somebody over to get something for free. So there is just a whole type of person who is like, " Well, if I complain, I'll get precisely what I want," and then they've built their identity around the " I need the fresh cup of coffee" because that's just the kind of precision person I am. And it ends up making me not mad at them; it just makes me a little sad.
 
 [00:07:18] Unknown speaker:  
 So,
@@ -440,7 +440,7 @@ Yeah.
 Well, thank you for plugging the art gallery because it's perfect. Speaking of plugs, we got a great response for the plug you gave on the video we released. Last week,
 
 [00:16:00] Adam:  
-oh my plug for the Blu-ray,
+Oh my plug for the Blu-ray,
 
 [00:16:02] Norm:  
 the Blu-ray for the Martian. I was waiting. I was trying to tie it together.
@@ -476,7 +476,7 @@ And that means they made 20 of everything: 20 helmets, backpacks, front packs, b
 And that includes the stuff that like the other cast members wore for the 10 minutes that they were on Mars?
 
 [00:16:54] Adam:  
-right, right. So, and then they're making some that are different sizes for the different actors. But when it comes by the end of filming. Things have gotten mixed and matched because something broke, and we got to replace this. And this actor has got bigger hands than we thought, or something, et cetera. So we know it's definitely a Watney labeled helmet inside of the suit. It said " stunt" inside of one of the parts. Certainly, it might not have started as a stunt, but it might have ended as a stunt because it got broken. So it's fine, just for a running shot, that kind of thing. But this is the kind of access I have never gotten from anybody.
+Right, right. So, and then they're making some that are different sizes for the different actors. But when it comes by the end of filming. Things have gotten mixed and matched because something broke, and we got to replace this. And this actor has got bigger hands than we thought, or something, et cetera. So we know it's definitely a Watney labeled helmet inside of the suit. It said " stunt" inside of one of the parts. Certainly, it might not have started as a stunt, but it might have ended as a stunt because it got broken. So it's fine, just for a running shot, that kind of thing. But this is the kind of access I have never gotten from anybody.
 
 [00:16:54] Will:  
 From a studio, for sure.
@@ -503,10 +503,10 @@ He's like, " He's like something's afoot."
 No, no, no, no, God, it's an actual quote. I can't believe I can't remember it right now. It was
 
 [00:18:19] Norm:  
-oh, when he texted you,
+Oh, when he texted you,
 
 [00:18:19] Adam:  
-yeah,
+Yeah,
 
 [00:18:19] Norm:  
 the picture.
@@ -560,7 +560,7 @@ It was so. It was. It's a beautiful piece of work. We covered this on the video.
 And A lot of people.
 
 [00:20:10] Will:  
-that's unusual. Sorry, Norm. That's unusual. The closer you get, the better it looks with film props.
+That's unusual. Sorry, Norm. That's unusual. The closer you get, the better it looks with film props.
 
 [00:20:14] Adam:  
 It is. It is. But very specifically, I think Ridley Scott is very demanding and wants to be able to put his camera wherever he wants. And they totally rose to the occasion. I mean, when you look really close, even the little tiny stickers have like data on them that's not just bullshit data. There's actually stuff there.
@@ -701,7 +701,7 @@ And the paint doesn't stick incredibly well to the chrome, so they peeled it off
 Which is like actually doing real weathering, as opposed to just dry brushing the edges with paint,
 
 [00:26:18] Adam:  
-right?
+Right?
 
 [00:26:18] Norm:  
 Which is what traditionally people. I mean, all the processes. I mean, you've been removed from working day to day in special effects for a decade now, but some of the things you’re like, oh, we did that back then, and they still do it now. But then, through your special effects friends they're always introducing new techniques.

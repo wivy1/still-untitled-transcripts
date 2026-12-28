@@ -32,7 +32,7 @@ No, no, no.
 Other one. Oh,
 
 [00:00:42] Norm:  
-yeah.
+Yeah.
 
 [00:00:43] Will:  
 Yeah. Sorry, Zoe Bell's going to come hunt me down now.
@@ -269,7 +269,7 @@ Do they have like a family? One of the things I loved when we talked to David Ch
 They do a monthly Friday drinks,
 
 [00:06:41] Will:  
-okay.
+Okay.
 
 [00:06:41] Adam:  
 And at this Friday drinks they make announcements about how the company is doing. They celebrated the 83rd baby born to a Weta staff member since its inception.
@@ -389,7 +389,7 @@ Ah, she's. Terrific in the film. She has to carry a lot of. She has to carry the
 The trailer spoils the whole thing,
 
 [00:09:27] Adam:  
-right?
+Right?
 
 [00:09:27] Will:  
 You know what's happening.
@@ -494,7 +494,7 @@ The bigger guy?
 No,
 
 [00:11:35] Will:  
-no, no. The, brother-in-law.
+No, no. The, brother-in-law.
 
 [00:11:36] Adam:  
 brother, the kind of the bearded brother.
@@ -608,7 +608,7 @@ Wait, is he an actor?
 No,
 
 [00:13:06] Adam:  
-okay.
+Okay.
 
 [00:13:06] Norm:  
 But sounds like a name of the actor.
@@ -821,7 +821,7 @@ Oh my god.
 Yeah, and it like foamed up the entire back of the plane because the chemical toilet stuff. But anyway,
 
 [00:17:43] Adam:  
-yeah,
+Yeah,
 
 [00:17:43] Will:  
 I love those kind of industry specific nightmare blogs. Yeah, they're really good.
@@ -830,7 +830,7 @@ I love those kind of industry specific nightmare blogs. Yeah, they're really goo
 Speaking of plumbing,
 
 [00:18:26] Will:  
-yeah, you guys did. Like, I came in to a scene.
+Yeah, you guys did. Like, I came in to a scene.
 
 [00:18:31] Adam:  
 You came in at 11 to do this podcast, and we were like, " We're gonna have to pause." And you were like, " I have a hard out.
@@ -860,7 +860,7 @@ About eight minutes. Yeah. You guys really hammered through it. I, plumbing repa
 Well, the thing is, is that it's deceptively simple, but the stakes are often quite high. The stakes of a mistake.
 
 [00:19:08] Will:  
-are incredibly high.
+Are incredibly high.
 
 [00:19:09] Adam:  
 They get wet and wild in a hurry.
@@ -1004,7 +1004,7 @@ and jammed the flange back in there, and then glued the gasket into place, and i
 oh wow,
 
 [00:22:39] Will:  
-yeah, that was two years ago. Now
+Yeah, that was two years ago. Now
 
 [00:22:41] Adam:  
 the about, God, at this point, 25 years ago, I was living down at the end of Hunters Point on Yosemite Street. Now denizens of Hunters Point will know Yosemite is where the police station is. There was no police station there back when I lived there. There was no. I think there's even a big box store down there. No, but I was in this mattress factory, and
@@ -1193,7 +1193,7 @@ in there in the cabinet. There's a shot of it in the video. Like they have to re
 And they chose all these specific pieces of paper. Like the when she burns the letter,
 
 [00:27:31] Will:  
-yeah,
+Yeah,
 
 [00:27:31] Adam:  
 that's a specific type of paper, and they burned tons and tons of different paper,
@@ -1220,7 +1220,7 @@ The dueling pistols.
 Oh yeah,
 
 [00:28:02] Adam:  
-yeah, yeah. Yeah, yeah. I got to see the dueling pistols.
+Yeah, yeah. Yeah, yeah. I got to see the dueling pistols.
 
 [00:28:06] Norm:  
 Yeah,
@@ -1268,7 +1268,7 @@ I think that's the big story here. Is not just that you're putting your name on 
 You're programming,
 
 [00:30:11] Adam:  
-yes, and that's it's really exciting because we have point of view and we we I feel we feel really simpatico with the entire team of SiliCon. We have the same aims. It's that's just feels like we're firing on all cylinders. So I'm really excited what this year portends for that.
+Yes, and that's it's really exciting because we have point of view and we we I feel we feel really simpatico with the entire team of SiliCon. We have the same aims. It's that's just feels like we're firing on all cylinders. So I'm really excited what this year portends for that.
 
 [00:30:30] Will:  
 That's so awesome!
@@ -1337,7 +1337,7 @@ That would be amazing.
 Yeah,
 
 [00:33:00] Adam:  
-yeah. And to my friend Peter Beck up there in north of the North Island, Peter, I am sorry I did not get up to see your rockets this time. I really plan to carve out an extra couple of days the next time I come to New Zealand. I promise I will come.
+Yeah. And to my friend Peter Beck up there in north of the North Island, Peter, I am sorry I did not get up to see your rockets this time. I really plan to carve out an extra couple of days the next time I come to New Zealand. I promise I will come.
 
 [00:33:15] Norm:  
 We'll be back.
@@ -1361,7 +1361,7 @@ Oh yeah, also Weta is a dog friendly workplace. Times a million, and so I got lo
 Good snuggles,
 
 [00:33:40] Adam:  
-yeah. She spent a lot of time just hanging out on my lap, and yeah.
+Yeah. She spent a lot of time just hanging out on my lap, and yeah.
 
 [00:33:45] Norm:  
 Well, what's going on new in your world?

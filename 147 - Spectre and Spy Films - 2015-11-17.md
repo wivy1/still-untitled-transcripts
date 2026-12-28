@@ -35,7 +35,7 @@ So the thing that I wanted to talk about is you were talking about the video of 
 Yeah,
 
 [00:01:50] Norm:  
-she's won.
+She's won.
 
 [00:01:52] Will:  
 such a bad idea.
@@ -77,7 +77,7 @@ Okay.
 Which with X Files X Files
 
 [00:03:41] Adam:  
-was up and down.
+Was up and down.
 
 [00:03:41] Unknown speaker:  
 Yeah.
@@ -245,7 +245,7 @@ So we're thinking that we're... May I hazard a guess?
 So instead of talking about what the movie is,
 
 [00:06:40] Adam:  
-right,
+Right,
 
 [00:06:40] Norm:  
 which would technically spoil the movie,
@@ -323,7 +323,7 @@ Skyfall is Javier Bardem.
 Yeah, he was also in the creepy supervillain oeuvre. He was really good,
 
 [00:08:42] Adam:  
-absolutely, almost over the top. But with an actor like Bardem, he can actually take that and make it both scary and weirdly funny at the same time.
+Absolutely, almost over the top. But with an actor like Bardem, he can actually take that and make it both scary and weirdly funny at the same time.
 
 [00:08:49] Norm:  
 Yeah. So do you remember in the last movie Skyfall?
@@ -335,7 +335,7 @@ Yeah.
 Where the big reveal for Bardem's connection is that he was the abandoned agent,
 
 [00:08:59] Will:  
-right?
+Right?
 
 [00:08:59] Norm:  
 Right, and that's why
@@ -371,7 +371,7 @@ He was that was his end was James Bond's origin story.
 Okay,
 
 [00:09:46] Will:  
-yeah, yeah, that's what I took.
+Yeah, yeah, that's what I took.
 
 [00:09:47] Norm:  
 and I think I wanted, I
@@ -389,7 +389,7 @@ It's a sibling rivalry thing,
 and so James Bond has like his own abandonment issues, and
 
 [00:09:59] Adam:  
-how does this apply to Spectre?
+How does this apply to Spectre?
 
 [00:10:00] Norm:  
 So in Spectre, they. Try to tie everything together,
@@ -548,7 +548,7 @@ That sounds really terrible. You're okay.
 I
 
 [00:13:36] Adam:  
-so and yet I don't care. I love every minute of it.
+So and yet I don't care. I love every minute of it.
 
 [00:13:38] Norm:  
 He was trusting the narrative, trusting the power of the narrative to make it his way.
@@ -602,7 +602,7 @@ Right. Oh yeah, yeah, that's something we haven't seen a lot of.
 Not a lot of one, and we talk about in Her Majesty’s Secret Service. One of the most awesome scenes in that movie is when all the double O agents are sitting on their tall chairs in the beautiful room around and yeah, give them and they all you imagine like just like Ghost Protocol, imagine like wow, it's not just James Bond,
 
 [00:15:16] Adam:  
-right?
+Right?
 
 [00:15:16] Norm:  
 He has a team, right? There's a whole bunch. Maybe a whole limited selection of 10 ultra uber agents.
@@ -641,10 +641,10 @@ He was in Casino Royale and Quantum Solace.
 Yeah, he doesn't. There, James Bond has he never visited America in the recent movies? He's never
 
 [00:15:56] Will:  
-well. No,
+Well. No,
 
 [00:15:57] Adam:  
-he's never in America.
+He's never in America.
 
 [00:15:59] Norm:  
 Think about that.
@@ -689,7 +689,7 @@ Franchise.
 Yeah,
 
 [00:16:29] Norm:  
-right. But he never. There's no reason for him to visit America.
+Right. But he never. There's no reason for him to visit America.
 
 [00:16:34] Adam:  
 It didn't occur to me that they didn't film any of it.
@@ -716,7 +716,7 @@ The last Mission Impossible is fantastic.
 Rogue Nation is so good.
 
 [00:16:59] Adam:  
-it's great. Oh, it's you're in for a treat.
+It's great. Oh, it's you're in for a treat.
 
 [00:17:01] Norm:  
 Oh my goodness! And it's a movie that has fun.
@@ -725,7 +725,7 @@ Oh my goodness! And it's a movie that has fun.
 Yeah,
 
 [00:17:04] Norm:  
-so much fun. Tom Cruise is having fun. The director is having fun. The writer director, Chris McQuarrie, is having fun. Everyone is having fun.
+So much fun. Tom Cruise is having fun. The director is having fun. The writer director, Chris McQuarrie, is having fun. Everyone is having fun.
 
 [00:17:11] Adam:  
 Yeah.
@@ -749,7 +749,7 @@ How do you fix Bond?
 Yeah, Good question. I mean,
 
 [00:17:55] Will:  
-you can cast a James Bond could be a woman. James is a woman's name now.
+You can cast a James Bond could be a woman. James is a woman's name now.
 
 [00:17:58] Adam:  
 I also love the idea of Idris Elba as Bond. That's been pitched by the internet a lot.
@@ -836,7 +836,7 @@ That is the very definition of shade.
 Yeah,
 
 [00:20:01] Adam:  
-right there.
+Right there.
 
 [00:20:01] Norm:  
 Yeah.
@@ -863,7 +863,7 @@ terrific,
 highly,
 
 [00:20:42] Adam:  
-really, really fun, really wonderful. Some great reveals, amazing performances.
+Really, really fun, really wonderful. Some great reveals, amazing performances.
 
 [00:20:47] Norm:  
 Tinker Tailor Soldier
@@ -917,7 +917,7 @@ They don't know whether their spouse is the one of the people that was killed, a
 Yeah,
 
 [00:23:04] Unknown speaker:  
-wow.
+Wow.
 
 [00:23:04] Adam:  
 And they said they went through that two or three times in the time that they worked for the CIA, and that that is a reality of what you'd call statecraft that I find would not. I would not be suited for that. I would not do that very well at all. It is way too stressful.
@@ -989,7 +989,7 @@ and so you realize. I was thinking the Act Three transition is Bond. Bond realiz
 So hold on, does that mean that
 
 [00:25:10] Adam:  
-is that so hard?
+Is that so hard?
 
 [00:25:11] Norm:  
 Is that so hard to for for me and and giving you the out right now? Hey, how do you how does a loner surprise someone who's been taunting him his whole life?
@@ -1034,7 +1034,7 @@ Second one's amazing. Batman. Michelle Pfeiffer is brilliant, like that in Fabul
 Yeah,
 
 [00:25:45] Will:  
-it's real high.
+It's real high.
 
 [00:25:47] Adam:  
 I just watched Fabulous Baker Boys. about a year ago.
@@ -1046,7 +1046,7 @@ How is that
 Fantastically
 
 [00:25:50] Will:  
-good. That makes me happy.
+Good. That makes me happy.
 
 [00:25:52] Adam:  
 Brilliant. In fact, it's darker than most people would make a movie these days. Her weird, difficult relationship with Jeff Bridges throughout that film is really kind of upsetting.
@@ -1055,7 +1055,7 @@ Brilliant. In fact, it's darker than most people would make a movie these days. 
 That's an early like, oh, Jeff Bridges. There's something going on here that you maybe didn't think about. How? Who directed that? It was nominated for Oscars and everything
 
 [00:26:13] Adam:  
-that movie. Fabulous Baker Boys. Oh God, I can't remember. I can't remember. Oh, if only the internet were in my pocket.
+That movie. Fabulous Baker Boys. Oh God, I can't remember. I can't remember. Oh, if only the internet were in my pocket.
 
 [00:26:17] Will:  
 If only we had a way to tell these things.
@@ -1136,7 +1136,7 @@ On tour right now. Yes. If you would like to come out and see me and Jamie's las
 Wow.
 
 [00:27:21] Adam:  
-all the way up through December 19th. It's going to be fantastic. I can't wait to head out. I haven't left yet, but in the reality when this airs, I will be out in the middle of the country.
+All the way up through December 19th. It's going to be fantastic. I can't wait to head out. I haven't left yet, but in the reality when this airs, I will be out in the middle of the country.
 
 [00:27:32] Norm:  
 You'll be getting your new IDs and your new passports in every location.

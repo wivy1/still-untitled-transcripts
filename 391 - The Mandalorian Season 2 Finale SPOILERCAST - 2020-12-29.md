@@ -113,7 +113,7 @@ The chase scene, the action, chase scene, where the pirates coming in after them
 It looked no, it looked huge, and I kept on. Everyone always asks you both and me are you guys able to suspend your disbelief for shows like this? And the answer is yes, yes, yes. If the plot's great, I'm not thinking about anything but what's going on. But I did keep on trying to look at master shots and thinking. See, I have this engineer's brain part of me that if I think if someone could wave a magic wand and I'm directing in the volume, and I had to plot sets of shots, I might be like, I could easily imagine. Pulling some of my punches because of what I knew the volume could and couldn't do,
 
 [00:04:56] Norm:  
-right?
+Right?
 
 [00:04:56] Adam:  
 And what I see in the filmmaking is none of that. Like their master shots feel as giant as any big screen 70 millimeter master shot. Their that framing that they're able to do and the way they're able to integrate the volume and fully CG composite shots blows my mind.
@@ -158,7 +158,7 @@ Yes.
 practical models by Tippett Studio, and that that that looked amazing. Yeah,
 
 [00:07:33] Adam:  
-totally looked amazing. Again, the scale of just that set was awesome.
+Totally looked amazing. Again, the scale of just that set was awesome.
 
 [00:07:40] Joey:  
 And not only we were mentioning last time we'd spoken about the camera movements and about how impossible camera moves are kind of off putting. And what I noticed with this chase scene, like aside from like the masters and the scale or everything, everything that happened on the road and like from the battle on top of the roof into the cockpit and to chasing the pirates, everything was kind of Grounded in a realistic way, you would film that stuff. There was a lot of like crash cam, like or camera cars, almost following the pirates. Yeah, even with the little bumps in the camera, they like really focused on that stuff. And then even just the like blocking everything. You're in the volume, and there probably is a little bit of restriction in how much you can move the camera. But they're able to come start on Burr outside of the windshield, then kind of slide the camera up around the car as you would have as a grip would normally rig that stuff to see. Mando fighting, then back down around again to see the pirates. And there's a lot of really cool imagery like that.
@@ -260,7 +260,7 @@ That that is such a. I swear, I feel like they almost must have picked that up f
 Yeah, mid century L.A. detective,
 
 [00:12:18] Adam:  
-totally.
+Totally.
 
 [00:12:21] Norm:  
 So they get the location of Moff Gideon at the end of this episode, the light cruiser he's on, which sets the stage for all a lot like the first season, all like the cameo roles, supporting roles, everyone coming together to this extraction crew for the rescue. So you got Boba Fett, you got Fennec, Ming-Na Wen's Fennec, Mandalorian of course. They get Bo-Katan and the other Mando.
@@ -494,7 +494,7 @@ his priority
 like earlier in the episode he did I think explicitly say like my only priority is this kid
 
 [00:23:32] Norm:  
-yeah
+Yeah
 
 [00:23:32] Joey:  
 it was an interesting conversation that I didn't think about until I read
@@ -671,7 +671,7 @@ There are lightsaber artisans right now arguing over whose lightsaber was purcha
 Oh,
 
 [00:32:01] Adam:  
-yeah,
+Yeah,
 
 [00:32:02] Norm:  
 interesting.
@@ -776,7 +776,7 @@ they haven't announced the specifics yet. It's still also Favreau and Filoni pro
 Hilarious, and Lava Boy,
 
 [00:37:20] Norm:  
-yeah. And then, so you also have Ahsoka as a TV show.
+Yeah. And then, so you also have Ahsoka as a TV show.
 
 [00:37:27] Adam:  
 Yep.
@@ -899,7 +899,7 @@ or just the one volume and let us know.
 Or just one book, please.
 
 [00:44:58] Joey:  
-are any of these like? Is there any one show out of the slate that you're like most excited about? Or movie, I guess. Patty Jenkins, Rogue Squadrons. I'm pretty excited. I was pretty excited about that director reveal. I don't know if you guys saw that.
+Are any of these like? Is there any one show out of the slate that you're like most excited about? Or movie, I guess. Patty Jenkins, Rogue Squadrons. I'm pretty excited. I was pretty excited about that director reveal. I don't know if you guys saw that.
 
 [00:45:09] Norm:  
 Oh my God!
@@ -959,7 +959,7 @@ It's amazing how much bigger this season felt than last season. How big the chas
 And I hope the production team at Lucasfilm still do what they did with these two seasons, which are give directors a chance to make it their own, to write the episodes, to direct them, and have fresh directors as well as experienced ones. And the soundtrack's been great. I love the Göransson soundtrack,
 
 [00:47:27] Joey:  
-oh yeah,
+Oh yeah,
 
 [00:47:27] Norm:  
 amazing. Pulling in some John Williams at the end here I think it's yeah, it's Star Wars in long form, right? That's what we wanted, live action long form. That's what we're getting. So it's yeah, it's been fun going over the episode with you guys.

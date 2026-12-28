@@ -104,7 +104,7 @@ And the platforms that give everyone a platform, a voice to post on an account, 
 Yeah. Well, I mean, and also find me the person who can take criticism easily under all circumstances. I mean, it's something that we all it's something that we all have to kind of come to terms with over the course of our lives, and it takes time and space.
 
 [00:08:00] Will:  
-it's especially intense. And especially intense, yeah. There's there's, hey, you could have done a better job on this report at work, and then there's, hey, maybe you're a racist this whole time when you thought you were doing good things. And those are two wildly different types of criticism. And it's really, really hard to take serious criticism and listen when somebody challenges deeply held beliefs.
+It's especially intense. And especially intense, yeah. There's there's, hey, you could have done a better job on this report at work, and then there's, hey, maybe you're a racist this whole time when you thought you were doing good things. And those are two wildly different types of criticism. And it's really, really hard to take serious criticism and listen when somebody challenges deeply held beliefs.
 
 [00:08:23] Unknown speaker, possibly Adam or Norm:  
 Yeah.
@@ -116,7 +116,7 @@ So props to people who have, I guess, or are working through it, as probably we 
 It's also a lot, right? Like we had a conference call, a weekly meeting amongst our team Adam, and you know,
 
 [00:08:40] Adam:  
-yes, we have this every week. We have - Tested, the whole tested team gets together on Zoom to chat often to chat about the week and to catch up on our lives and talk about the business of the week and what's going on and etc. This week, man, was so hilarious because it was like the Brady Bunch with the depression filter.
+Yes, we have this every week. We have - Tested, the whole tested team gets together on Zoom to chat often to chat about the week and to catch up on our lives and talk about the business of the week and what's going on and etc. This week, man, was so hilarious because it was like the Brady Bunch with the depression filter.
 
 [00:09:00] Will:  
 Oh no!
@@ -257,13 +257,13 @@ It's very good [alternative onset: Oh, no].
 It's I've never seen him this angry. Not even close. And it's rhetorically beautiful. And also Seth Meyers and his team who just got back. They all Colbert and Seth Meyers took a week long break last week. They're back this week, and all of them are on fire. They are. They have dispensed with the idea of comedy. Not. It's not that they're not funny. It's that they are speaking truth to power. We've been watching tons of Colbert and Seth this week, and it's just been amazing.
 
 [00:19:29] Norm:  
-well, you mentioned Kjell and astronauts, and one thing we didn't talk about last week was the SpaceX launch.
+Well, you mentioned Kjell and astronauts, and one thing we didn't talk about last week was the SpaceX launch.
 
 [00:19:36] Adam:  
 Yes,
 
 [00:19:37] Will:  
-yeah,
+Yeah,
 
 [00:19:37] Norm:  
 Dragon. I mean, that they're
@@ -311,7 +311,7 @@ Ooh,
 Heist. With Gene Hackman, Sam Rockwell, Rebecca Pidgeon, Ricky Jay, Delroy Lindo, and Danny DeVito as the villain,
 
 [00:22:08] Will:  
-wow!
+Wow!
 
 [00:22:08] Adam:  
 Heist is one of the great. It is a quadruple cross movie, man. It is. You got to pay close attention. It's a delightful and amazing film. And then the next night we watched. Last night we watched Spartan with Val Kilmer, Derek Luke, and Kristen Bell, and just both stunning, intense, wonderful action movies.
@@ -338,13 +338,13 @@ Ronin, Ronin does Ronin commits this. This cardinal sin, which is the I have a f
 Oh,
 
 [00:23:10] Adam:  
-right. Where you mean like says the title?
+Right. Where you mean like says the title?
 
 [00:23:12] Will:  
 They were the usual suspects,
 
 [00:23:15] Adam:  
-right? Or and the biggest of the most egregious example of this is Jagged Edge, in which someone says Jagged Edge like six times in the course of the movie. Jagged Edge.
+Right? Or and the biggest of the most egregious example of this is Jagged Edge, in which someone says Jagged Edge like six times in the course of the movie. Jagged Edge.
 
 [00:23:27] Norm:  
 There must be a supercut, right? Where,
@@ -512,7 +512,7 @@ Yeah, and like I said, yeah, the thing I hope that we come out of this, whenever
 learn a skill, make something whatever, do something, make fight entropy.
 
 [00:33:17] Adam:  
-It's lovely to see you guys again this week. as always.
+It's lovely to see you guys again this week, as always.
 
 [00:33:20] Will:  
 Yeah, see all next week. Yes, Norm. What's on the site this week?

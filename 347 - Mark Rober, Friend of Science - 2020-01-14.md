@@ -62,7 +62,7 @@ Maybe we shouldn't say that. Yeah,
 I'm gonna. There'll be parts of this episode I'm going to bleep out. Names, locations,
 
 [00:01:05] Mark Rober:  
-which by the way, this can I take a timeout to say? If I do say something and it's like I want to rephrase it, I can go back. and edit it.
+which by the way, this can I take a timeout to say? If I do say something and it's like I want to rephrase it, I can go back and edit it.
 
 [00:01:11] Norm:  
 100%.
@@ -122,7 +122,7 @@ Yeah, it sparks joy, or it sparks like, oh, that could be useful, right? And I'v
 Cause it's most costumes.
 
 [00:02:49] Adam:  
-Mostly costumes. Right. so when I have to build props, they're almost always fully scratch-built.
+Mostly costumes. Right. So when I have to build props, they're almost always fully scratch-built.
 
 [00:02:54] Unknown speaker:  
 Mm-hmm.
@@ -182,10 +182,10 @@ Yes.
 But this is a whole nother. Yeah,
 
 [00:04:48] Mark Rober:  
-yeah,
+Yeah,
 
 [00:04:49] Adam:  
-yeah. You know it's funny. I like talk to crowds and. I'll do appearances, like I'm sure you do,
+Yeah. You know it's funny. I like talk to crowds and. I'll do appearances, like I'm sure you do,
 
 [00:04:55] Mark Rober:  
 Yeah, sure.
@@ -197,7 +197,7 @@ and people ask you questions about your process and about how you store and move
 That's right,
 
 [00:05:11] Adam:  
-right? Yeah. And there's a way, like I really love that shared experience, but I also feel like there's a laugh in there somewhere, and I've been trying to find it when I talk to crowds about it, but I don't get the laugh of recognition.
+Right? Yeah. And there's a way, like I really love that shared experience, but I also feel like there's a laugh in there somewhere, and I've been trying to find it when I talk to crowds about it, but I don't get the laugh of recognition.
 
 [00:05:23] Mark Rober:  
 Yeah.
@@ -218,7 +218,7 @@ Yeah.
 Can we talk about your
 
 [00:05:56] Mark Rober:  
-yeah? Let's talk
+Yeah? Let's talk
 
 [00:05:57] Adam:  
 about your newest escapade
@@ -269,7 +269,7 @@ Oh, nice!
 But if you don't, then we'll have a bunch of remote control ones. And there's just so much here where so one flavor is you kind of move it behind their car,
 
 [00:07:50] Adam:  
-yeah,
+Yeah,
 
 [00:07:50] Mark Rober:  
 and they see it, so they get out and move it, and then as soon as they get back in their car, you just
@@ -353,7 +353,7 @@ any publicity. But they're pretty diligent on television. I mean, you guys did i
 Well, we always, I mean, so where we ended up with the difficulties was like you, our ethos on MythBusters was never to make a fool out of anybody, right? Yeah. Which is why we never did an episode about dowsing, which is to hold a fork stick and look for water, which is totally bullshit, by the way. No one's dowsing's never survived double blind tests. I don't care if your grandpa's a dowser; he's not full of shit. He probably totally believes it, and people may pick up visual cues from the landscape about water, but it's not from the fork stick. That being said, in order to do an episode about dowsing, I'd have to have a control. I'd have to bring someone on, yeah, and I'd have to show them failing, and I'd make them a fool, and that's not. The narrative of MythBusters.
 
 [00:11:07] Mark Rober:  
-I'm surprised that never came up in MythBusters in other ways. So things like astrology, I mean, just things like. that.
+I'm surprised that never came up in MythBusters in other ways. So things like astrology, I mean, just things like that.
 
 [00:11:12] Adam:  
 But we never, so we never did things in which we'd have to prove a negative.
@@ -425,13 +425,13 @@ I mean, that's a little. I'm going to JPL, so NASA, because they're the Curiosit
 Your first first love.
 
 [00:13:31] Mark Rober:  
-That's right, my first first love at NASA. so yeah, we'll film that. But yeah, I have all my videos planned out, and so they're in different stages, which is why I'm able hopefully to do some bigger stuff. Is you know, it just takes a long time for some of these builds, and
+That's right, my first first love at NASA. So yeah, we'll film that. But yeah, I have all my videos planned out, and so they're in different stages, which is why I'm able hopefully to do some bigger stuff. Is you know, it just takes a long time for some of these builds, and
 
 [00:13:44] Adam:  
 yeah,
 
 [00:13:44] Mark Rober:  
-yeah,
+Yeah,
 
 [00:13:45] Adam:  
 and the television show is going to absorb your life like a sponge. I know.
@@ -491,7 +491,7 @@ Okay, thank you.
 The first rough cut,
 
 [00:15:21] Mark Rober:  
-yeah,
+Yeah,
 
 [00:15:21] Adam:  
 will make you want to cut yourself.
@@ -551,7 +551,7 @@ Okay, good.
 And so you'll be presenting the solutions along with the problems,
 
 [00:17:29] Mark Rober:  
-right? As opposed to that, just doesn't feel right.
+Right? As opposed to that, just doesn't feel right.
 
 [00:17:31] Adam:  
 Exactly.
@@ -581,7 +581,7 @@ Sure, sure.
 And then looking at that rough cut and figuring out ways it can be fixed because I think the very first you know early on in Savage Builds, we just took the first day of building and roughed it out to kind of show discovery the way we were thinking about it and. It was a great test case because nothing happened in this assembly because it was like you know four hours cut down to 20 minutes,
 
 [00:18:24] Mark Rober:  
-right?
+Right?
 
 [00:18:24] Adam:  
 But it had all these beats in it that were indicative of how we wanted the show to go. So we got to kind of allow discovery to see where we were going to go with the cinematic look and the specific ways in which we wanted the narrative.
@@ -716,7 +716,7 @@ market will bear that someone will that you are protected.
 That's right. It's managing risk,
 
 [00:22:13] Adam:  
-right?
+Right?
 
 [00:22:13] Mark Rober:  
 But even giving someone to tell you like the right percentages on risk,
@@ -785,7 +785,7 @@ Especially as the ideas get bigger, more complex, I'm more. I'll say one because
 Well, they want to see the Mark Rober. Implementation of an idea,
 
 [00:24:22] Mark Rober:  
-yeah, but also you lose if you're not the first to do it. It's harder to make it as impactful.
+Yeah, but also you lose if you're not the first to do it. It's harder to make it as impactful.
 
 [00:24:28] Adam:  
 It was very funny traveling around the country with Michael Stevens because the number of, I mean, obviously the over 25 set was my crowd, and the under 25 set was his crowd, very specifically split. But the there was a clear feeling from all the teenagers that loved Michael Stevens that they all thought he had a super easy job. That they were all like, man, he's just raking it in and not doing any work. And Michael, like in his Q and A, would be like, man, I'm just like you. I just work a lot harder. He didn't say it that arrogantly. I don't want to put words in his mouth, but I've met few people who work as hard as Michael Stevens.
@@ -890,7 +890,7 @@ It doesn't. Actually, you could probably do it with multiple coins, but
 that doesn't necessarily. Yeah, yeah. So same issue here. It's the scale of it. And like even, and I'm guilty of this. When you told me that, I was like, I could do that. And then the more you talked about it was like, oh right,
 
 [00:27:34] Adam:  
-no. So here's the one more wrinkle: is that when Matt did it, he wanted to find out how often it did heads or tails, and at 10,000 flips, a British pound coin, which is my favorite coin, actually landed on its edge 14 times out of 10,000 flips.
+No. So here's the one more wrinkle: is that when Matt did it, he wanted to find out how often it did heads or tails, and at 10,000 flips, a British pound coin, which is my favorite coin, actually landed on its edge 14 times out of 10,000 flips.
 
 [00:27:50] Mark Rober:  
 So he's flipping it what onto a table or something? I see.
@@ -935,7 +935,7 @@ I'm already angry at like these stupid commenters. So it's like it's helpful som
 So I, I now I'm sort of I'm having this fantasy. I'm picturing you at a cocktail party with a bunch of older adults,
 
 [00:29:25] Mark Rober:  
-yeah,
+Yeah,
 
 [00:29:25] Adam:  
 and them saying, " What do you do?"
@@ -995,7 +995,7 @@ whole bunch of
 conversational trees that grow out of just the admission.
 
 [00:30:41] Mark Rober:  
-yeah, but that's actually come back to once I said that to a dude on a plane who's sitting next to me, and it's like I feel like they're obligated to ask me a follow up question if I say like oh I make YouTube videos, so I was like oh I just do like some science stuff and that was it, and then a couple of people came up and had seen me on the flight, are like hey, could I have a picture, and then after that he's like, uh, oh, hold up what do you do
+Yeah, but that's actually come back to once I said that to a dude on a plane who's sitting next to me, and it's like I feel like they're obligated to ask me a follow up question if I say like oh I make YouTube videos, so I was like oh I just do like some science stuff and that was it, and then a couple of people came up and had seen me on the flight, are like hey, could I have a picture, and then after that he's like, uh, oh, hold up what do you do
 
 [00:31:06] Norm:  
 science communication
@@ -1028,10 +1028,10 @@ We announced so this is my first time being on the couch, which is cool.
 Congratulations.
 
 [00:32:07] Mark Rober:  
-yeah, yeah. So that was fun. It was. It's a lot less work. It turns out to be
+Yeah, yeah. So that was fun. It was. It's a lot less work. It turns out to be
 
 [00:32:13] Adam:  
-right. Right. No, you never get to sit on the couch.
+Right. Right. No, you never get to sit on the couch.
 
 [00:32:16] Mark Rober:  
 Yeah, so normally the times I've been on before, I have like a bit.
@@ -1148,7 +1148,7 @@ So you're just starting pre production now,
 Mm-hmm.
 
 [00:35:05] Adam:  
-so you're starting to outline what you want to do.
+So you're starting to outline what you want to do.
 
 [00:35:08] Mark Rober:  
 Yeah, exactly.
@@ -1157,7 +1157,7 @@ Yeah, exactly.
 Starting to yeah think about the possible. Are you are there items on your bucket list that you never thought you'd have the budget to do that you're now getting to explore?
 
 [00:35:18] Mark Rober:  
-Yeah, there's like again, I'm probably in a lot of trouble for this, but who cares? There's like one of the things is we're gonna do like I'm gonna kind of be like Ashton Kutcher in Punk'd, where he's like, we're gonna have a Winnebago of sweet justice, where it'll kind of follow us wherever the prank is gonna be. It'll be there, and it's we're gonna make it look like the Winnebago from Spaceballs, like really run down. But when you go inside, it's gonna be like super pimped out and super rad. Astronaut chairs and a wall of TVs and like licorice dispensers from the roof. You push a button and like a Reese's Pieces catapult puts it right in my mouth. Just stupid ridiculous things. right?
+Yeah, there's like again, I'm probably in a lot of trouble for this, but who cares? There's like one of the things is we're gonna do like I'm gonna kind of be like Ashton Kutcher in Punk'd, where he's like, we're gonna have a Winnebago of sweet justice, where it'll kind of follow us wherever the prank is gonna be. It'll be there, and it's we're gonna make it look like the Winnebago from Spaceballs, like really run down. But when you go inside, it's gonna be like super pimped out and super rad. Astronaut chairs and a wall of TVs and like licorice dispensers from the roof. You push a button and like a Reese's Pieces catapult puts it right in my mouth. Just stupid ridiculous things, right?
 
 [00:36:00] Adam:  
 I'm so into this. This is so awesome.
@@ -1208,7 +1208,7 @@ It was just nonstop.
 Are you serious?
 
 [00:37:41] Adam:  
-was three months on, two weeks off. Three months on, two weeks off for 14 years.
+Was three months on, two weeks off. Three months on, two weeks off for 14 years.
 
 [00:37:46] Mark Rober:  
 Wow. And like, what's a seat of the you don't how much is how many months is a season like six months? Who knows? They pass
@@ -1271,7 +1271,7 @@ Right.
 It was. It was reasonable,
 
 [00:38:44] Mark Rober:  
-right?
+Right?
 
 [00:38:44] Adam:  
 But you know that was based on all sorts of different factors that we kind of sculpted and adjusted, and we had the luxury of a show that like had great ratings for over a decade.
@@ -1313,7 +1313,7 @@ Okay,
 You're welcome. I love what you do and I love the way you do it. I'm super freaking excited about this show. And seriously, if there's any way I can help, either with advice or material support,
 
 [00:40:53] Mark Rober:  
-okay,
+Okay,
 
 [00:40:54] Adam:  
 We're here for you.
@@ -1415,7 +1415,7 @@ Oh,
 that's funny! Right next to him,
 
 [00:43:22] Norm:  
-right next to them, and so like you see them realize over time, like
+Right next to them, and so like you see them realize over time, like
 
 [00:43:24] Mark Rober:  
 that's funny.

@@ -47,7 +47,7 @@ Exactly, exactly. It's still proving itself, and. And you know it's a comedy, so
 it was a hybrid between like a sitcom and a one camera drama. HBO,
 
 [00:02:26] Norm:  
-right?
+Right?
 
 [00:02:27] Adam:  
 Kind of, if I may, like Sports Night. There is and specifically, it's mix of moving drama with hilarious comedy. Also, feels like a very spiritual successor to Sports Night.
@@ -110,7 +110,7 @@ Well, and more than that, like the hour long shows, I find a lot of I find there
 that's like mostly Netflix shows, right?
 
 [00:06:22] Norm:  
-yeah totally Netflix they're on that model one they want you to start and watch 80% 80% plus of the season in one go but this isn't the type of show to watch day by day or week by week because there's a water cooler moment because there's plot points to digest this is purely it's like a pie you know delicious cake a baked good where I'm savoring a slice and like trying to eat smaller slices of it as I get closer to the end so that there will still be some left
+Yeah totally Netflix they're on that model one they want you to start and watch 80% 80% plus of the season in one go but this isn't the type of show to watch day by day or week by week because there's a water cooler moment because there's plot points to digest this is purely it's like a pie you know delicious cake a baked good where I'm savoring a slice and like trying to eat smaller slices of it as I get closer to the end so that there will still be some left
 
 [00:06:54] Adam:  
 so let me tell you I'm now three quarters of the way through it again. We watched two episodes the other night. I skipped episode one. I just I didn't feel like I needed it. We watched two, three, four, and five. Yeah, I think we're now on episode six. So before we get to the spoilers, and by the way, watching it again, totally great. Like nothing about it feels slow or grindy. It's like we're starting to. And when we get to spoilers, I'm looking forward to talking, unpacking some of the really amazing interpersonal dynamics they've written in. But I'm curious because I had a very specific reaction to it. Did either of you guys get weepy watching any of the episodes?
@@ -257,7 +257,7 @@ They both kind of. They are both looking at these people, and there's a like the
 And as soon as you see Keeley, who's a beautiful young woman, and Rebecca, who's a beautiful older woman, you think, well, now they're gonna we're gonna see a lot of drama that plays up conflict between these two women and their classically defined office roles. And this is, and it's not that at all. Keeley, like Ted, Joey, always enjoys seeing the best in people,
 
 [00:19:14] Joey:  
-right?
+Right?
 
 [00:19:14] Adam:  
 And enjoys encouraging the best out of people. Like everything she does in the show is always about like, oh, I see exactly what you're like, and you're awesome, and maybe I can help you make this a little bit better. And always encouraging people. She is just a pure delightful human.
@@ -332,7 +332,7 @@ So that there's this early on in the show, you get to witness this beautiful dyn
 And they're doing in a way where you, as the viewer, you subconsciously empathize and can relate to everything these characters are going through. But because they can write at the pace and have these characters. They're unpacking it faster than you're necessarily decoding it, and that's very satisfying to watch. Very,
 
 [00:24:45] Joey:  
-yeah. And by that episode, like you, you're, you know them. You know their life, and you know what's shaped them, and it's, yeah, it is satisfying to watch them kind of figure that out with the
+Yeah. And by that episode, like you, you're, you know them. You know their life, and you know what's shaped them, and it's, yeah, it is satisfying to watch them kind of figure that out with the
 
 [00:24:55] Adam:  
 and in that one of the most immediate transformations is of Nate, who is effectively like the water boy, the kit boy, and they ask his name when they first arrive in episode one, and he says, " Why do you want to know my name? No one ever asks my name." And then he pauses, and Ted's like, " Well, I'm ready whenever you want to tell me." And then there's this great scene in which they're trying to work out some plays, new plays for the team, and Nate clears his throat, and Ted Lasso says, " You got an idea?" And Nate says, " No, no, I don't. I might, I might have an idea, but I don't. It's a terrible idea." And Ted goes, " I'm sorry, I'm very hard of hearing when people don't believe in themselves." Says, " Do you think that this idea will work?" And Nate says. Yes, I do. And at that moment, Ted and Beard blow back, and they're like, " Whoa, why are you yelling?" And you can see that it's a performance that they know to do at that moment. That Ted is the guy who pushes on people until they reveal what they're confident about, and then he grows and adds water and sunlight to that confidence.
@@ -401,7 +401,7 @@ And also, I mean, we haven't talked about it at all, but Ted's personal life, wh
 It is that is a really intense thing to witness his emotional landscape. Again, he is not a he's not perfect in any by any metric by any stretch of the imagination, but he's also okay with himself in a way that I have met few people who are that okay with themselves. You know,
 
 [00:31:53] Joey:  
-yeah, having that dinner with the reporter, or like just spending the day with the reporter, like he's like this embodiment of what the entire country thinks of him when all these people, and he's just he's okay, just like going to the dinner and saying, hey, the waiter at this restaurant, you should meet this guy. You two are great guys. You be friends. Like, wow, what a,
+Yeah, having that dinner with the reporter, or like just spending the day with the reporter, like he's like this embodiment of what the entire country thinks of him when all these people, and he's just he's okay, just like going to the dinner and saying, hey, the waiter at this restaurant, you should meet this guy. You two are great guys. You be friends. Like, wow, what a,
 
 [00:32:13] Adam:  
 and you know that that's what's going to happen. You know that this like jaded bohemian reporter Trent Kim of the Independent or whatever his name is, and that crazy like mop of hair he's got. And you know that oh, Ted's going to win him over in this episode. But still, the way Ted wins him over, you really get the psychological weight of what it is for the reporter to like really witness. Wow, this guy's trying to win me over, and it's freaking working because he's remarkable.
@@ -443,7 +443,7 @@ Yeah, it speaks to the confidence in the showrunners also, where they can really
 There's ties in soccer.
 
 [00:35:28] Norm:  
-yeah, the fact that they do get relegated means that they get to extend that story. Where whenever they end up winning or getting back in their Premier League, like that becomes much more satisfying. And this show is renewed for two more seasons. So
+Yeah, the fact that they do get relegated means that they get to extend that story. Where whenever they end up winning or getting back in their Premier League, like that becomes much more satisfying. And this show is renewed for two more seasons. So
 
 [00:35:43] Adam:  
 two more seasons. So I had a theory, which is that this show is based off of. Am I correct? A set of commercials,
@@ -470,7 +470,7 @@ Because part of me was thinking this is because I caught in the opening credits 
 Or different sport. All of a sudden, next year.
 
 [00:37:01] Adam:  
-yeah, or two seasons with soccer, and then he's doing cricket or bowling or crokinole or whatever.
+Yeah, or two seasons with soccer, and then he's doing cricket or bowling or crokinole or whatever.
 
 [00:37:08] Norm:  
 Yeah, soccer football fans apparently. Love the show as well.

@@ -176,7 +176,7 @@ one of my favorite parts of reading Rise of the Black Panther, and maybe this is
 Yeah.
 
 [00:24:39] Norm:  
-what do you enjoy about each of those differently, or more in the way you write?
+What do you enjoy about each of those differently, or more in the way you write?
 
 [00:24:45] Evan Narcisse:  
 So, games has been a huge learning curve, right? Some of the games projects that I'm on, like video games, change so much when they're being made. It's like one section, like okay, here the narrative plot beats, right, and here's how the player is going to move through the space and the modes of interaction that are going to be available to them. And you go away for a couple of months, you come back, and this has literally happened to me. Like, oh we changed this level or we changed this design, and now you know we're going to have to write some things to make them make all make sense. And that's fun, but it's also like trying to like put a saddle on a hur-hurricane, right? It's like okay, I'm just going to ride this thing to my destination, and it's like you may not even make it there, buddy. So it's a very Very hybrid form, and I just realized the whole saddle hurricane thing is a very Texas metaphor for New York. As somebody who still identifies as a native New Yorker, I that that just shocked me. I'm gonna have to sit with that for a minute.
@@ -233,7 +233,7 @@ Well, it sounds like you're doing a practice that that I've been doing a lot of 
 Yeah, yeah, very much so. Like again, I hope she doesn't get mad at me, but like my girlfriend and I, we met during the pandemic, and I tell her all the time, it's like, how crazy is this? Like I'm I'm madly in love with her, and I'm like, how crazy is it that we met like this? Like during this time and then I broke a bone, and was was living in a very different way than how she met me, and yeah, I I am counting my blessings, but like part of what comes with that is. The intense knowledge that other people can't and you realize. Look, being laid up in the hospital and being a freelance contract creator who you know essentially lives check to check, right? Makes it clarifies certain things, like, oh yeah, the healthcare system in this country not really gonna fuck us over,
 
 [00:34:10] Adam:  
-yeah.
+Yeah.
 
 [00:34:10] Evan Narcisse:  
 And I'm I'm making light of it because it is absurd to be thrown into broad relief like that like to have that reality smack you in the face like that. And I had insurance; I was lucky enough to have insurance and to have coverage by virtue of the job I was doing when I got hurt. But man, if I didn't. I probably couldn't afford the Wi-Fi to make this call to talk to you right now and that's real.

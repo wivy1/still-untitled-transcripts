@@ -101,7 +101,7 @@ Yeah.
 So I'm able to load those dice because I've got 30 years of building experience, and like, ah, if I won't be able to get to this, I know that's going to screw me. So I'm going to hire someone to finish that part and then bring it all,
 
 [00:05:23] Simone:  
-yeah,
+Yeah,
 
 [00:05:24] Adam:  
 wrap it up all together.
@@ -290,7 +290,7 @@ I do, actually.
 Yeah,
 
 [00:25:50] Adam:  
-yeah, and I mean, there's a reason everything's on wheels.
+Yeah, and I mean, there's a reason everything's on wheels.
 
 [00:25:53] Simone:  
 Yeah.
@@ -323,7 +323,7 @@ Yeah, no, I'm really excited to set up the new shop, and like I want to bring in
 we talk about that all the time. Yeah, what the - what that would be like? There's no way. I mean there's
 
 [00:27:05] Adam:  
-no way.
+No way.
 
 [00:27:05] Norm:  
 There is no way.

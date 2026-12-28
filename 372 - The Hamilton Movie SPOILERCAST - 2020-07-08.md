@@ -32,7 +32,7 @@ dude, dude. Yeah, so I will say that I saw Hamilton in
 our bona fides. Yes,
 
 [00:00:42] Adam:  
-yeah, I saw Hamilton on Broadway with the original cast in April of 2016.
+Yeah, I saw Hamilton on Broadway with the original cast in April of 2016.
 
 [00:00:48] Norm:  
 And for people who have been listening to this podcast, old time listeners, long time listeners, it was something I remember the first time. I heard about it from you. I think,
@@ -41,7 +41,7 @@ And for people who have been listening to this podcast, old time listeners, long
 Well, and...
 
 [00:01:01] Norm:  
-where you were championing it because you had read the biography, and there was definitely a at least six month phase where you were listening to it a lot. In the cave, that's all you were listening to. We hadn't really and you were convincing. I think, yeah, it's right around like 2015 time,
+Where you were championing it because you had read the biography, and there was definitely a at least six month phase where you were listening to it a lot. In the cave, that's all you were listening to. We hadn't really and you were convincing. I think, yeah, it's right around like 2015 time,
 
 [00:01:17] Adam:  
 2016. So it's the play premiered on Broadway in late 2015.
@@ -68,7 +68,7 @@ Right.
 before they left to do the other things, and it is for the vast majority of people who are fans of the show or maybe even new to the show, but presumably a lot of the people had listened to the album, right? Yeah. The album was for most people the way they had connected with this material unless you're very fortunate enough to be able to see the touring show, and there have been many thousands and thousands of people who were, but we both come from this very interesting position of having seen the live show, and so
 
 [00:04:29] Adam:  
-yeah,
+Yeah,
 
 [00:04:29] Norm:  
 it was what an interesting interesting way to one film and release this phenomenon, this musical and not adapt it to be a film movie, not shorten it in any way, you know, the purity of the two hour and 40 minute length time, like they really wanted to make it feel like you were you went you had a ticket to the theater and Got you know the best seat, and then watched it for two and a half hours.
@@ -128,7 +128,7 @@ Well, and moreover.
 even if you have the best home theater or theater experience,
 
 [00:07:47] Adam:  
-absolutely. And there are ways in which I think that someone who hasn't seen the show, I could imagine them looking at the filmed version and going, " Wait." Where is this taking place? Because the stage morphs so many times and so quickly.
+Absolutely. And there are ways in which I think that someone who hasn't seen the show, I could imagine them looking at the filmed version and going, " Wait." Where is this taking place? Because the stage morphs so many times and so quickly.
 
 [00:08:00] Norm:  
 And unless you had a full wide, the biggest all-encompassing panoramic field of view, you know, it is an edit, right? They are they filmed it multiple times and they made choices in what to show you at what moment.
@@ -215,13 +215,13 @@ satisfied and. Even at the end, when she comes into the side to sing about after
 who tells your story? Yeah,
 
 [00:11:06] Norm:  
-yes, and yeah, she deserved the Tony 100% for. I think she got the best lead Tony that year. I will. I mean, I keep on going back to the comparison, right? Is the you have like these strong sense memories? I'm sure you have of the first time you listened to the album, like the first few times,
+Yes, and yeah, she deserved the Tony 100% for. I think she got the best lead Tony that year. I will. I mean, I keep on going back to the comparison, right? Is the you have like these strong sense memories? I'm sure you have of the first time you listened to the album, like the first few times,
 
 [00:11:26] Adam:  
 Absolutely, yeah,
 
 [00:11:26] Norm:  
-right. I know exactly where I was the first time I heard these songs.
+Right. I know exactly where I was the first time I heard these songs.
 
 [00:11:30] Adam:  
 Right.
@@ -293,7 +293,7 @@ version of that song versus the like the resilience and
 absolutely
 
 [00:13:39] Norm:  
-right. And
+Right. And
 
 [00:13:40] Adam:  
 so the most recent touring show in San Francisco, the man who played Hamilton's amazing grief when Philip dies is radically different than what the choices Lin-Manuel made, and really a wonderful difference between their two performances.
@@ -326,7 +326,7 @@ I always want him not to go home with the with Miss Reynolds,
 and that was the difficulty I think in Lin writing this show and what they accomplished because history is history, and yet to dramatize it in a way, and it is a dramatization, right? It's
 
 [00:15:34] Adam:  
-absolutely
+Absolutely
 
 [00:15:34] Norm:  
 Pulling the emotional truths out of those what happened. You kind of always wish you know he's going to die at the end. You know both you know they're all going to die at the end, and yet you know you feel it every single time. Chris Jackson, you know when he says like it says in scripture sitting under a fig tree, every man in a fig tree like that, like the quiet moments from that. So the presence that he has I think they got what they wanted out of a George Washington there.
@@ -470,22 +470,22 @@ I so I have trouble. I will say the second act vexes me because I always get str
 It is. It's less of the plot; it's the human story,
 
 [00:23:22] Adam:  
-right, right,
+Right, right,
 
 [00:23:22] Norm:  
-right. Like the first half before intermission is the founding of the country, and it's exciting because it's U.S. history, and then the second half is the human story of this person. And I think so many people listen to the first half more because
+Right. Like the first half before intermission is the founding of the country, and it's exciting because it's U.S. history, and then the second half is the human story of this person. And I think so many people listen to the first half more because
 
 [00:23:41] Adam:  
-yeah,
+Yeah,
 
 [00:23:41] Norm:  
-oh, it's a long album
+Oh, it's a long album
 
 [00:23:43] Adam:  
 Yeah.
 
 [00:23:43] Norm:  
-that you're going to start from the beginning. There are some natural stopping points.
+That you're going to start from the beginning. There are some natural stopping points.
 
 [00:23:47] Adam:  
 Well, and

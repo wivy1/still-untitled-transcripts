@@ -86,7 +86,7 @@ you mentioned political - or political cartoons, and it really. Immediately evok
 yeah I think I felt like instead of trying to mimic hair and like individual strands I was like I'm gonna do a more gestural more kind of cartoony thing and it's funny because in person like I can see there's all this texture where I sand it in but it doesn't read as much on camera so I actually like seeing it now and seeing the footage I'm like ah it needs more paint it needs more detail because it's not it doesn't have the texture and the dimension that it does in person it reads differently in Video,
 
 [00:07:05] Adam:  
-yeah, you need to go way farther for camera than you need to go in person. It's fascinating, isn't it?
+Yeah, you need to go way farther for camera than you need to go in person. It's fascinating, isn't it?
 
 [00:07:11] Jen:  
 Yeah, yeah, and I'm learning that every time. Like I've watched you do that with builds, where I'll see you painting something, and I'm like, oh, really? But then on camera, it looks you know what it's going to look like on camera, and it reads perfectly. This I was like, I don't want to take it too far, and now that I'm seeing it on camera, it sort of flattens out all the texture that I put in there. So yeah,
@@ -173,7 +173,7 @@ Yeah, I actually watched that movie as reference for this to kind of see another
 I will tell you, Jen, in the storage space, in the similar bins that all my Legos are stored in, I have two. Full containers of costume jewelry. If you need anything,
 
 [00:15:14] Jen:  
-oh, okay,
+Oh, okay,
 
 [00:15:15] Adam:  
 and there's all sorts of bangles and rings and baubles and pins and stuff. You might just go sift through that and see if any of it's useful.
@@ -296,7 +296,7 @@ with bubbles and. And this year we're doing Sleeping Beauty. And I think Avery i
 Nice,
 
 [00:20:23] Norm:  
-yeah.
+Yeah.
 
 [00:20:23] Jen:  
 And do you guys? I mean, I guess it's different this year, but will you guys go somewhere? We or just kind of like do an inside?
@@ -410,7 +410,7 @@ I mean, everything's a remix, right?
 Yeah,
 
 [00:28:08] Norm:  
-yeah. It's like where it's like watching a show. Like the way things production design, the way rooms are organized and lit on screen or in a designed space is so rarely how we just encounter spaces in the real world. You know, when you think of like in The West Wing, a great example, they faithfully recreated so much of the White House, but those you know they never had uplighting against plants, right? And but it makes that room feel dramatic, and it creates a an emotion as you're watching it. And those emotions I'm sure when you first walked in that space, you felt something. And like sometimes it takes a while. What is it that I like about this? And I love like picking at that.
+Yeah. It's like where it's like watching a show. Like the way things production design, the way rooms are organized and lit on screen or in a designed space is so rarely how we just encounter spaces in the real world. You know, when you think of like in The West Wing, a great example, they faithfully recreated so much of the White House, but those you know they never had uplighting against plants, right? And but it makes that room feel dramatic, and it creates a an emotion as you're watching it. And those emotions I'm sure when you first walked in that space, you felt something. And like sometimes it takes a while. What is it that I like about this? And I love like picking at that.
 
 [00:28:50] Adam:  
 Well, I had an ex who had an impeccable design eye, and her design philosophy was lovely. It was how does the room look from the next room? So she framed every room to be seen through the doors to that room. And it meant that each room that she designed was a room you wanted to go in, like you were drawn through the portal into the room.
@@ -437,7 +437,7 @@ Yeah, I'll bet. I'll bet.
 In a space that's inspiring you, right as you operate in, yeah,
 
 [00:30:15] Adam:  
-yeah, yeah. That's totally key. I really like being inspired by the space that I live in, and it's not always right. Like you come. I just got back from a trip, and like lots needed a little bits of adjusting to make it home again. Jen, it is a wonderful achievement that Marie Antoinette wig, and it's even more impressive given that it's your first time working with that EVA foam. It's just gorgeous.
+Yeah, yeah. That's totally key. I really like being inspired by the space that I live in, and it's not always right. Like you come. I just got back from a trip, and like lots needed a little bits of adjusting to make it home again. Jen, it is a wonderful achievement that Marie Antoinette wig, and it's even more impressive given that it's your first time working with that EVA foam. It's just gorgeous.
 
 [00:30:41] Jen:  
 Thank you. Thanks so much. I'm very excited about it, and I got I got bit by the bug, so there'll be more. There'll be more EVA foam creations.

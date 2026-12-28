@@ -38,7 +38,7 @@ Just in case.
 You say anything wrong.
 
 [00:00:28] Dan:  
-it goes bad.
+It goes bad.
 
 [00:00:29] Adam:  
 Yeah. We're gonna pull that, and you're gone. Dan and I are. It's a mutual admiration society, and we have we started texting back and forth on Twitter, and then you come to San Francisco once a year. Is that correct?
@@ -83,7 +83,7 @@ Yeah,
 I know that sounded like burping, but I was
 
 [00:02:15] Will:  
-well. So you just got back from a conference, and one of the things
+Well. So you just got back from a conference, and one of the things
 
 [00:02:18] Adam:  
 I did.
@@ -92,7 +92,7 @@ I did.
 not to bury the lead,
 
 [00:02:20] Adam:  
-no.
+No.
 
 [00:02:20] Will:  
 But one of the things that somebody told me years ago about going to conferences, because I was one of those guys who goes to the conference and like the end of the first night, my voice is gone.
@@ -149,7 +149,7 @@ Yeah,
 this week
 
 [00:02:54] Norm:  
-you were just at TED.
+You were just at TED.
 
 [00:02:54] Adam:  
 I was a featured speaker at TED, and it was the first time. I've done a TED-Ed talk. People have seen it where I talked about Eratosthenes and Armand Fizeau. And I have done, EG, talks which are up on the TED website, but I have never spoken at TED proper, and it was intense.
@@ -158,7 +158,7 @@ I was a featured speaker at TED, and it was the first time. I've done a TED-Ed t
 Not to, I think everybody probably knows what TED is, but just to be safe,
 
 [00:03:19] Adam:  
-yeah,
+Yeah,
 
 [00:03:19] Will:  
 it is a conference that is run by somebody who actually Norm and I used to work for years ago,
@@ -185,7 +185,7 @@ Bill Gates was there, right?
 Bill Gates was there. Steven Spielberg, Harrison Ford, Danny Hillis. I mean, Sergey and Larry from Google were there. Whole bunches and swaths of Silicon Valley technorati. It was.
 
 [00:04:50] Will:  
-they can't keep the riffraff out, I guess.
+They can't keep the riffraff out, I guess.
 
 [00:04:52] Adam:  
 It was heady. It was a heady and far out crowd.
@@ -194,7 +194,7 @@ It was heady. It was a heady and far out crowd.
 So it stands for technology, entertainment, design. And I remember when it first started, the speakers would be invited to present ideas. Some of them new ideas. Some of them research that was just about to be announced. And a lot of TED talks you see these days are announcements, are almost keynotes,
 
 [00:05:10] Adam:  
-yeah,
+Yeah,
 
 [00:05:10] Norm:  
 of
@@ -230,7 +230,7 @@ on the stage, and it was a shit show. Like I finished, and there was sort of a l
 It's a good tag,
 
 [00:07:21] Will:  
-yeah, pretty good.
+Yeah, pretty good.
 
 [00:07:23] Adam:  
 And so then I went back to my room, and Saturday, Sunday, Monday, I rehearsed for probably a total of 15 or 16 hours solid.
@@ -254,7 +254,7 @@ I had a question. You've done talks, all sorts of talks. You've done talks like 
 [unclear: No] He was—so I was part of a rubric for this group of talks, session two called Repatterning, radical repatterning. That was helped me in thinking about this.
 
 [00:08:48] Will:  
-what does repatterning mean?
+What does repatterning mean?
 
 [00:08:49] Adam:  
 Well, it's sort of prepping ourselves for a new future.
@@ -278,7 +278,7 @@ Panel one,
 Right.
 
 [00:09:14] Dan:  
-there you go.
+There you go.
 
 [00:09:15] Will:  
 Yeah,
@@ -410,7 +410,7 @@ but also we're all the ones who are stressing the hell out.
 Everybody else, is just chilling out.
 
 [00:13:55] Adam:  
-right?
+Right?
 
 [00:13:56] Dan:  
 All of the speakers. It's like being at summer camp.
@@ -446,7 +446,7 @@ Am I allowed to say that?
 I think it is.
 
 [00:14:20] Will:  
-it's on the website.
+It's on the website.
 
 [00:14:21] Adam:  
 Okay, cool. There you go.
@@ -566,7 +566,7 @@ Yeah.
 Yeah, absolutely.
 
 [00:19:32] Adam:  
-truly amazing. Alan actually played recordings. Yeah, recordings of his friends who had discovered them about like getting almost weepy and laughing uncontrollably about the fulfillment of a life of trying to gather this data and capturing it. And I don't know. Did you follow the gravitational waves thing?
+Truly amazing. Alan actually played recordings. Yeah, recordings of his friends who had discovered them about like getting almost weepy and laughing uncontrollably about the fulfillment of a life of trying to gather this data and capturing it. And I don't know. Did you follow the gravitational waves thing?
 
 [00:19:49] Dan:  
 Yes, but not closely.
@@ -617,10 +617,10 @@ I am not going to be anywhere near this interesting. Please continue.
 I want to learn about your storytelling process
 
 [00:21:42] Adam:  
-exactly,
+Exactly,
 
 [00:21:43] Norm:  
-right? Because you tell a story in a specific format, number of panels, beginning to end, and can you just talk a little bit about you know what goes into a comic?
+Right? Because you tell a story in a specific format, number of panels, beginning to end, and can you just talk a little bit about you know what goes into a comic?
 
 [00:21:51] Adam:  
 You’ve been doing it every week for
@@ -674,7 +674,7 @@ You mentioned Jon Stewart getting tired.
 Yeah,
 
 [00:23:16] Adam:  
-we talked last week about this.
+We talked last week about this.
 
 [00:23:17] Unknown speaker:  
 [unclear: Yeah],
@@ -788,7 +788,7 @@ The thing I always joke about going up the West Coast is each city is cleaner th
 Oh, by all means,
 
 [00:28:20] Will:  
-yeah. So yeah, Portland and
+Yeah. So yeah, Portland and
 
 [00:28:23] Adam:  
 And Canada is just a great country. I saw Aaron Douglas while I was there. We had drinks one night. Aaron Douglas played Chief on Battlestar Galactica.

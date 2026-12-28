@@ -257,7 +257,7 @@ Aside from them being, I think, from a watching standpoint, the most boring and 
 They're always the most boring.
 
 [00:04:22] Adam:  
-they are really all they absolutely we're talking about small increments here. But I found last night's to be surpassingly boring. I was really like, I just didn't care. I enjoyed Chris Rock and Steve Martin making some jokes up at the front. And I thought some of the speeches were wonderful, and I'm very happy with a lot of the winners last night, actually. But I found the actual broadcast itself, you know what it needs? It needs a host. It needs someone with a point of view.
+They are really all they absolutely we're talking about small increments here. But I found last night's to be surpassingly boring. I was really like, I just didn't care. I enjoyed Chris Rock and Steve Martin making some jokes up at the front. And I thought some of the speeches were wonderful, and I'm very happy with a lot of the winners last night, actually. But I found the actual broadcast itself, you know what it needs? It needs a host. It needs someone with a point of view.
 
 [00:04:51] Will:  
 Like the Maya Rudolph, Kristen Wiig segment was brilliant, really, really funny, but went on like, you know, it went on a real long time.
@@ -269,7 +269,7 @@ Also, I, some part of Twitter that I was intersecting with this morning was real
 Well, I mean, they did the same thing later with the DP when Will Ferrell and I can't remember who he's out with did the DP nomination,
 
 [00:05:22] Adam:  
-right?
+Right?
 
 [00:05:22] Will:  
 Like where they were like.
@@ -299,13 +299,13 @@ The Maya Rudolph, Kristen Wiig one was, " Hey, we can act and we're not comedian
 That was genius.
 
 [00:05:40] Will:  
-that was really really good
+That was really really good
 
 [00:05:41] Adam:  
 that was amazing. Sorry. And Will Ferrell did the one of like the cinematographers get you the coffee in the morning, that kind of thing.
 
 [00:05:50] Will:  
-yeah yeah.
+Yeah yeah.
 
 [00:05:51] Adam:  
 I thought it was very funny,
@@ -506,10 +506,10 @@ For Joker I again still haven't seen that movie. I know I need to see it, but I 
 I was making dinner during that one, unfortunately. The thing I loved was that when every time Bong Joon Ho came up to accept an award, he clearly was thinking, " Oh, this is the last time I am going to be up here tonight," and like each time was surprised, and it was so nice because he's been making movies for what 15 years now,
 
 [00:10:39] Norm:  
-yeah,
+Yeah,
 
 [00:10:39] Will:  
-yeah, like a long time.
+Yeah, like a long time.
 
 [00:10:41] Norm:  
 And you can watch them on Netflix. Snowpiercer, Okja, which Netflix paid for, and all worth watching. Memories of Murder.
@@ -557,7 +557,7 @@ Yeah, unfortunately.
 Not just to redistribute, but
 
 [00:12:04] Adam:  
-To adapt. right? Of course, yeah, absolutely. And then there'll be so two years from now, there'll be some amazing ones, and then there'll be some real bottom feeders.
+To adapt. Right? Of course, yeah, absolutely. And then there'll be so two years from now, there'll be some amazing ones, and then there'll be some real bottom feeders.
 
 [00:12:13] Will:  
 I'm sure the fast follows are going to be ugly. Yeah. On
@@ -671,7 +671,7 @@ it's a war movie. I mean, it did win for best cinematography.
 Yeah,
 
 [00:14:57] Norm:  
-yeah, and I think it could have won for editing too because. That's a film where editors like, oh, that's a nice hidden cut.
+Yeah, and I think it could have won for editing too because. That's a film where editors like, oh, that's a nice hidden cut.
 
 [00:15:03] Unknown speaker:  
 The editor too.
@@ -956,7 +956,7 @@ still didn't help them not burn down the state. But look, that's a whole other c
 Yeah,
 
 [00:25:09] Will:  
-no, thank you.
+No, thank you.
 
 [00:25:11] Adam:  
 No, I was riding back from coffee yesterday morning on the Onewheel, and I was moving at about the Onewheel can go up to like 15 miles an hour on a random street.
@@ -1031,7 +1031,7 @@ Which, if you like making stuff, when I am assuming you are listening to this po
 for example,
 
 [00:27:29] Adam:  
-okay, here is one Kitty Hawk. They went to Kitty Hawk for the wind, right?
+Okay, here is one Kitty Hawk. They went to Kitty Hawk for the wind, right?
 
 [00:27:35] Will:  
 Yeah, they wanted onshore wind.
@@ -1079,7 +1079,7 @@ Manifest destiny and all that.
 Good wind,
 
 [00:28:33] Adam:  
-yeah,
+Yeah,
 
 [00:28:33] Will:  
 good just for the good wind.
@@ -1223,7 +1223,7 @@ He was wearing like a Han Solo belt buckle, so it was you know.
 So yeah,
 
 [00:32:06] Adam:  
-yeah. That's
+Yeah. That's
 
 [00:32:08] Will:  
 but right. It's arbitrary.
@@ -1343,7 +1343,7 @@ Yeah, France. Yeah, yeah,
 That's kind of one or two.
 
 [00:33:41] Norm:  
-we yeah
+We yeah
 
 [00:33:42] Adam:  
 world travelers all here at Tested.

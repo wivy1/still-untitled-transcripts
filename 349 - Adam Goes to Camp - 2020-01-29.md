@@ -68,7 +68,7 @@ I kept on hearing Roman Mars in my head, going, " Hello, beautiful nerds."
 Yes,
 
 [00:01:16] Adam:  
-right.
+Right.
 
 [00:01:16] Will:  
 Yes,
@@ -110,10 +110,10 @@ Yeah, that was those were the last people standing.
 A photo that you guys took.
 
 [00:02:52] Adam:  
-we were playing werewolf,
+We were playing werewolf,
 
 [00:02:54] Norm:  
-yeah,
+Yeah,
 
 [00:02:54] Adam:  
 from like one to four in the morning.
@@ -131,7 +131,7 @@ and that's the most people I've ever seen.
 It was, I mean, just.
 
 [00:03:04] Norm:  
-how do introverts deal with this?
+How do introverts deal with this?
 
 [00:03:05] Will:  
 So it's all introverts. It's almost all introverts.
@@ -185,7 +185,7 @@ You knew, but you didn't know what it was called. So the idea is, if you're stan
 A physical space.
 
 [00:04:49] Will:  
-Physical. space.
+Physical space.
 
 [00:04:50] Adam:  
 Yeah. So basically, it's like you can see people moving towards you. You, as that happens, you open the circle, and you let them come in.
@@ -296,7 +296,7 @@ dude. Check, we'll post this, but check out Mary Robinette Ford wearing the A Se
 That's great.
 
 [00:09:20] Will:  
-she was so happy. The sound, I am still jealous because I don't know what sound the dome makes. I can't get my head in there; it's too big.
+She was so happy. The sound, I am still jealous because I don't know what sound the dome makes. I can't get my head in there; it's too big.
 
 [00:09:28] Norm:  
 Adam, that's also the first time I've seen someone unironically use the portrait mode spotlight mono filter on their iPhone.
@@ -329,7 +329,7 @@ She's a world class master juggler who every one of her videos ends with a drop.
 She is. I was on her channel last night. Yeah, I was like she did four clubs on stage
 
 [00:10:53] Adam:  
-right
+Right
 
 [00:10:53] Will:  
 from a toss, and I was just like,
@@ -389,7 +389,7 @@ No no no no no. I've got some beautiful ones.
 Okay. Well, I wasn't fishing here. No, for the record,
 
 [00:12:45] Adam:  
-totally fine.
+Totally fine.
 
 [00:12:45] Will:  
 That my goal for 2021 is learn to do clubs so I can learn to pass.
@@ -491,7 +491,7 @@ You have to do this in a certain time because they're defrosting.
 Well, yes, you want to. You the frozen keeps the viscera together
 
 [00:14:44] Norm:  
-exactly,
+Exactly,
 
 [00:14:45] Adam:  
 but you also need them thawed enough to be able to peel the viscera off the. Yeah, so it's okay. It's totally, and my lab partner was a. Was a neuroscientist who cut apart mice every day, so I had a total ringer as my lab partner, which is why this is so good. We did this together. It was that was awesome.
@@ -542,13 +542,13 @@ Yeah,
 but and but b all of his stuff is attached the way that the they actually would have done it. So there is like laces on the shoulders that pull up the arms
 
 [00:16:40] Adam:  
-oh yeah  internal structures that hold it in orientation and distribute the weight across like because that one sits on his waist.
+Oh yeah  internal structures that hold it in orientation and distribute the weight across like because that one sits on his waist.
 
 [00:16:47] Will:  
 Yeah,
 
 [00:16:47] Adam:  
-yeah.
+Yeah.
 
 [00:16:48] Will:  
 He was wearing a quilted shirt underneath the chainmail to prevent that from rubbing and chafing and pinching. But also it's. It's filthy, like because it's steel.
@@ -671,7 +671,7 @@ Mafia's the old Mafia and werewolf kind of. It's unclear which one evolved first
 That would be a good talk about where it came from and yeah
 
 [00:20:57] Adam:  
-yeah totally.
+Yeah totally.
 
 [00:20:57] Will:  
 I feel like Jane McGonigal probably did that years ago, but I'm not sure.
@@ -689,7 +689,7 @@ You know, a lot of people were just bringing up stuff that they wanted to chat a
 In 2017, right after the election,
 
 [00:21:26] Adam:  
-oh, I'll bet
+Oh, I'll bet
 
 [00:21:26] Will:  
 we it was a completely different tenor, right?
@@ -767,7 +767,7 @@ It's beautiful.
 They have. They you got to see a Google one of the second gen Google racks,
 
 [00:22:55] Adam:  
-right?
+Right?
 
 [00:22:56] Will:  
 The after they got rid of the cork board, but before they started like manufacturing harder.
@@ -848,13 +848,13 @@ Pretty squarely between the two.
 That's an easy one. It's right in the middle, right?
 
 [00:25:13] Norm:  
-Okay. more towards Star Wars.
+Okay, more towards Star Wars.
 
 [00:25:16] Will:  
 If I pick dog fighting,
 
 [00:25:19] Norm:  
-oh,
+Oh,
 
 [00:25:20] Adam:  
 that's way in the Star Wars category.
@@ -869,7 +869,7 @@ And the range is about five about a 5% sliver.
 The range you're aiming for is like a 5% chunk of the overall semicircle. Oh
 
 [00:25:32] Adam:  
-wow, that's awesome.
+Wow, that's awesome.
 
 [00:25:33] Will:  
 It is like so I got to play with a bunch of journalists and pedants and writers. A pedant, and it was delightful.
@@ -923,7 +923,7 @@ But no one's taking it personal.
 It's about making a good game, not winning,
 
 [00:27:29] Adam:  
-right?
+Right?
 
 [00:27:29] Will:  
 Which is the best part about the whole thing.
@@ -941,7 +941,7 @@ Oh, nice!
 And it ended up being like a lovely way to get other people's perspectives,
 
 [00:27:45] Adam:  
-yeah,
+Yeah,
 
 [00:27:45] Will:  
 on the world, right? So
@@ -965,7 +965,7 @@ That's very, very much a central ethos and a really lovely one.
 So even if you don't know anyone, I know I have a good friend who came last now a good friend who came last year for the first time. She didn't know anyone,
 
 [00:28:40] Adam:  
-right?
+Right?
 
 [00:28:40] Will:  
 I happened to be one of the people milling around the entrance that had been there before to like kind of give people the lay of the land and then get them in the photo line. And we had a lovely chat. And by the end of like walking through the line, I'd introduced her to a couple people, and then she was good. She was like off running and had a delightful time.
@@ -1052,13 +1052,13 @@ Just someone give us a space.
 But hmm, interesting. You say that we, sorry, people are starting them all the time. They always need volunteers. So ORD Camp has a volunteer page. If you are worried that you can't get in, don't know anybody who can nominate you or whatever. Like they love volunteers,
 
 [00:31:14] Adam:  
-yeah.
+Yeah.
 
 [00:31:14] Will:  
 So
 
 [00:31:15] Adam:  
-yeah,
+Yeah,
 
 [00:31:15] Will:  
 it's always always needed.
@@ -1076,7 +1076,7 @@ Yeah,
 the other thing that's great about this is it once the initial time starts, like it used to be that the folks who organize it got there early and put up all the posters and did all the signage and all that stuff for the conference. I think now they just show up at two and put the posters out and tell people to go put them up, and it just takes care of itself,
 
 [00:31:47] Adam:  
-right?
+Right?
 
 [00:31:47] Will:  
 Which is amazing.
@@ -1100,7 +1100,7 @@ I think one of the things that I spent a lot of time thinking about was, oh my g
 Oh, it's so good,
 
 [00:32:24] Adam:  
-right? And you think this is going to be great, and when it happens, it's so much better, right? It like exceeds all your expectations. So I'm here to tell you that traveling to another city where your kid lives and taking them out to dinner is just as good.
+Right? And you think this is going to be great, and when it happens, it's so much better, right? It like exceeds all your expectations. So I'm here to tell you that traveling to another city where your kid lives and taking them out to dinner is just as good.
 
 [00:32:38] Will:  
 Oh, that's so good.

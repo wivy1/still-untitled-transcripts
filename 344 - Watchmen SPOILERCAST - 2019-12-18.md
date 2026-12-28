@@ -68,7 +68,7 @@ Yeah, I'm not seeing it tomorrow.
 Neither am I. I'm going on Saturday. Thanks, Norm. By the way,
 
 [00:00:56] Norm:  
-no problem. I bought tickets, and then I was able to relinquish the tickets so Will could buy those seats.
+No problem. I bought tickets, and then I was able to relinquish the tickets so Will could buy those seats.
 
 [00:01:03] Adam:  
 Oh, nice!
@@ -95,7 +95,7 @@ Oh, wow!
 It's one of those things where the tickets are tied to your name, so I couldn't just hand him physical tickets,
 
 [00:01:25] Adam:  
-right, right, right.
+Right, right, right.
 
 [00:01:25] Norm:  
 Like it would be simpler to do in the old days
@@ -134,13 +134,13 @@ but yes,
 if you haven't, one of the first things we talked about when we talked about the Muppets here in the early early days of Still Untitled was you explained how that Caroll Spinney Big Bird puppet works,
 
 [00:02:10] Adam:  
-right?
+Right?
 
 [00:02:10] Will:  
 And I was just like, hey, that can't possibly be it. And then you go and look at the cutaway,
 
 [00:02:17] Adam:  
-right? Right,
+Right? Right,
 
 [00:02:17] Will:  
 and it's incredible. Yeah, yeah, his hands up, his head's down. He's looking at a TV that's in Big Bird's stomach. He's moving one arm with one the other hand.
@@ -272,7 +272,7 @@ What?
 Yeah,
 
 [00:05:49] Adam:  
-yeah, He has a cameo.
+Yeah, He has a cameo.
 
 [00:05:51] Norm:  
 He's. I mean. He's the lawyer.
@@ -353,7 +353,7 @@ something like that.
 9 or 10,
 
 [00:07:08] Norm:  
-yeah, yeah. It is early this week because of the rise of Skywalker. Oh. So I think you get the episode before not on Friday because, of course, Disney wants people in theaters on Friday.
+Yeah, yeah. It is early this week because of the rise of Skywalker. Oh. So I think you get the episode before not on Friday because, of course, Disney wants people in theaters on Friday.
 
 [00:07:19] Adam:  
 I think it's actually next.
@@ -491,7 +491,7 @@ Tim Blake Nelson,
 Tim Blake Nelson, Jeremy Irons, that wonderful actress that plays Lady Trieu,
 
 [00:09:58] Norm:  
-oh Hong Chau,
+Oh Hong Chau,
 
 [00:10:00] Adam:  
 so wonderful and wow! This episode I enjoyed the spit out of this series. I think it's one of my favorite series I've seen from both a technical storytelling perspective. Like I loved all the characters. I loved how the world was built. I loved how much they didn't hold your hand because knowing early what knowing having read the Watchmen, so much is filled in for you. And if you haven't read the Watchmen, they don't fill a ton in, or there's some gaps. I felt like, or I wondered. Anyway, sorry, I'm getting ahead of myself. I love the spit out of it, and also I think as social commentary. A really, really powerful show.
@@ -506,7 +506,7 @@ It's a show. So it's a show that things to say, which was what Watchmen, the ori
 Well, the original graphic novel was talking about the history of narrative and of capitalism and the Cold War and comic books in general,
 
 [00:11:48] Norm:  
-exactly. And this touched on many of those things, but did it for 2019.
+Exactly. And this touched on many of those things, but did it for 2019.
 
 [00:11:53] Will:  
 Yeah, well, fear of the - I mean, the one common thread is that both of these are about fear, about people fearing things, about fearing, fearing the
@@ -557,10 +557,10 @@ League of Extraordinary Gentlemen.
 Gentlemen, that might have been the thing that
 
 [00:13:39] Will:  
-that was the one that pushed him over the edge. as I recall.
+that was the one that pushed him over the edge, as I recall.
 
 [00:13:40] Adam:  
-That was that would have unhinged me. That was terrible. buddy.
+That was that would have unhinged me. That was terrible, buddy.
 
 [00:13:43] Norm:  
 So League of Extraordinary Gentlemen, L X G. So he, you know, the only thing people know about Alan Moore today is he will probably he probably voted Labor.
@@ -752,7 +752,7 @@ Archie,
 Archie. Yeah,
 
 [00:20:23] Will:  
-I think it's short for Archimedes.  isn't it?
+I think it's short for Archimedes,  isn't it?
 
 [00:20:24] Adam:  
 Oh, it could be. Yeah, right, right.
@@ -785,7 +785,7 @@ No, no,
 I don't think they. I felt like it wrapped up nicely.
 
 [00:20:58] Adam:  
-Oh, it did wrap up. nicely.
+Oh, it did wrap up nicely.
 
 [00:20:58] Norm:  
 Spoilers. I think the analogy is given. There are plenty of shows that wrapped up where the characters don't die, and of course they live lives. But would it be as interesting to see what happens next?
@@ -830,7 +830,7 @@ Go. We're now going to talk full spoilers for the entire series, including the s
 We should. We should have a blue light here.
 
 [00:22:43] Adam:  
-Oh, so you can fast forward. to.
+Oh, so you can fast forward to.
 
 [00:22:45] Will:  
 We can just make noises the whole time, so people know we're in spoiler time.
@@ -869,7 +869,7 @@ Yeah. The kind of comic book plot is like, well, I could draw anything I want, b
 No, he was punishing him. Oh, whoa,
 
 [00:24:40] Will:  
-no, he wasn't.
+No, he wasn't.
 
 [00:24:40] Norm:  
 It was both.
@@ -1067,7 +1067,7 @@ Oh, really? Oh, fascinating.
 Yeah. So that is again part of the meta awareness and subversion of the Superman trope.
 
 [00:30:46] Adam:  
-Yeah, we're all letting this show wash over us as we're thinking. about.
+Yeah, we're all letting this show wash over us as we're thinking about.
 
 [00:30:49] Will:  
 I literally watched this on the plane at 11 o'clock last night, so it's still real fresh in a way that like I haven't had time to think about it.
@@ -1124,7 +1124,7 @@ I also I'm thinking about aliens and I'm thinking about the abyss because I thin
 oh yeah yeah
 
 [00:32:11] Adam:  
-right
+Right
 
 [00:32:11] Will:  
 the yeah the guy with the beard.
@@ -1136,7 +1136,7 @@ So yeah, I didn't feel like Jean was being sidelined. I just felt like okay, she
 and also actually a [unclear] and a laughing stock and a joke of a you know of a of misdirection of a menace that that was great,
 
 [00:32:35] Adam:  
-totally great. And I love that Will, I love that I believe that Will was on top of this entire plan in its entirety the entire time.
+Totally great. And I love that Will, I love that I believe that Will was on top of this entire plan in its entirety the entire time.
 
 [00:32:45] Norm:  
 Will Reeves, yeah,
@@ -1223,13 +1223,13 @@ Yeah, he just listens.
 Wow, isn't that fascinating?
 
 [00:36:17] Will:  
-I, yeah, I'm just flummoxed. The whole thing. I'm gonna go back and rewatch the whole thing with Gina because she hasn't watched any of it yet. She's never read the graphic novels. so I'm fascinated to see how.
+I, yeah, I'm just flummoxed. The whole thing. I'm gonna go back and rewatch the whole thing with Gina because she hasn't watched any of it yet. She's never read the graphic novels. So I'm fascinated to see how.
 
 [00:36:29] Norm:  
 That's what. That's the big question of, I think, can someone watch the show, read the graphic novels,
 
 [00:36:35] Adam:  
-oh, I think they can,
+Oh, I think they can,
 
 [00:36:36] Norm:  
 and then go watch the show again?
@@ -1283,7 +1283,7 @@ Yeah,
 just from a different vantage point, and she's crazy again. She is also stupid smart. Like they're all top tenth of a percentile humans,
 
 [00:38:26] Will:  
-right? Right. Even the bad, yeah.
+Right? Right. Even the bad, yeah.
 
 [00:38:30] Adam:  
 Even the kids, even Angela's kids.
@@ -1355,7 +1355,7 @@ It's a per. It's a beautifully done plot, right? So like, just from a mechanical
 Thank you. I was digging, and you just pulled me right. Yeah,
 
 [00:40:37] Adam:  
-no, no, yeah, you're exactly right. Like the way in which the loose ends all coalesce to bring the story to its fruition, yeah, is kind of amazing from a technical standpoint.
+No, no, yeah, you're exactly right. Like the way in which the loose ends all coalesce to bring the story to its fruition, yeah, is kind of amazing from a technical standpoint.
 
 [00:40:49] Will:  
 I think that's the thing that appeals to me. That I mean, the characters are lovely. I can't say what appeals to us. It's one of the things that I love is that for a thing where there's a character to whom plot doesn't matter, the plot is perfect.
@@ -1388,7 +1388,7 @@ I'm just like, again, just wow. I felt like I'm watching something, an important
 Can I? We were saying I was saying.
 
 [00:41:44] Adam:  
-that sounds like a really highfalutin thing, but I seriously feel like that.
+That sounds like a really highfalutin thing, but I seriously feel like that.
 
 [00:41:48] Will:  
 No, I mean, and tasteful tasteful male nudity. That's unusual.

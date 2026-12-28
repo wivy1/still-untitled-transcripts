@@ -38,7 +38,7 @@ ours went up on Friday.
 That's exactly it.
 
 [00:00:27] Adam:  
-we had a tree trimming little tree trimming party.
+We had a tree trimming little tree trimming party.
 
 [00:00:29] Jen Schachter:  
 Oh, you're ahead of the game.
@@ -140,13 +140,13 @@ That's something that Julia pointed out too. Is you can put ornaments way out at
 Oh,
 
 [00:03:15] Norm:  
-yeah, and then having the built-in lights doesn't take away from your ability to also add lights. It's just, I think, at least in our household, the most frustrating part after you fluff the fake tree
+Yeah, and then having the built-in lights doesn't take away from your ability to also add lights. It's just, I think, at least in our household, the most frustrating part after you fluff the fake tree
 
 [00:03:24] Unknown speaker:  
 Mm-hmm.
 
 [00:03:24] Norm:  
-is putting that first strand of lights and then wiring it around. But most fun part is the ornaments, of course.
+Is putting that first strand of lights and then wiring it around. But most fun part is the ornaments, of course.
 
 [00:03:33] Jen Schachter:  
 Yeah, but it's so hard to evenly space the lights.
@@ -371,7 +371,7 @@ Yeah.
 Yeah, that practical suit, which Weta Workshop made, of course. They made just. The one, I believe,
 
 [00:12:03] Adam:  
-yeah,
+Yeah,
 
 [00:12:05] Norm:  
 it's 3D printed titanium, all sorts of custom built.
@@ -392,7 +392,7 @@ It's cool too. I rewatched Space Odyssey for the first time in a really long tim
 Yes.
 
 [00:12:39] Jen Schachter:  
-there’s there’s a lot of really cool throwbacks in there.
+There’s there’s a lot of really cool throwbacks in there.
 
 [00:12:42] Norm:  
 Yeah, Mandalorian. Yeah, continuing on that.
@@ -407,7 +407,7 @@ right. And there was this online kind of discussion, I'll call it that, about it
 Those two things are completely conjoined in American film because of Kurosawa and Sergio Leone,
 
 [00:13:08] Norm:  
-right? And the most recent episode, which I believe was directed by Bryce Dallas Howard that one is it's essentially Last Samurai.
+Right? And the most recent episode, which I believe was directed by Bryce Dallas Howard that one is it's essentially Last Samurai.
 
 [00:13:16] Adam:  
 Last Samurai. Oh yeah, I guess it is Last Samurai or Magnificent Seven without the seven.
@@ -440,7 +440,7 @@ It's a terrific, terrific episode. They've all been and they're like nuggets. I 
 Yeah, that's the thing, right? It can it doesn't need to be an hour and a half, and they can it feels like a comic book,
 
 [00:14:24] Adam:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:14:24] Norm:  
 episodic in the exactly the right pacing.
@@ -497,7 +497,7 @@ scripted narrative. But there's a lot of stuff. I mean, they, the various differ
 Ooh, that sounds awesome.
 
 [00:15:54] Jen Schachter:  
-yeah, it's worth watching the show just for this one character.
+Yeah, it's worth watching the show just for this one character.
 
 [00:15:58] Norm:  
 How many seasons is it? I believe this
@@ -614,7 +614,7 @@ It's a thriller.
 Okay,
 
 [00:18:04] Adam:  
-yeah. I know in the poster there's people who look happy and one person's upside down. That's all I know about the movie.
+Yeah. I know in the poster there's people who look happy and one person's upside down. That's all I know about the movie.
 
 [00:18:08] Norm:  
 That's about it. That's
@@ -647,7 +647,7 @@ and publicly,
 publicly,
 
 [00:18:37] Norm:  
-right?
+Right?
 
 [00:18:38] Adam:  
 There are consequences to publicly taking off the helmet.
@@ -731,7 +731,7 @@ Yeah.
 because it feels totally like a metallic,
 
 [00:22:09] Norm:  
-right? And you know, if you've seen the helmet and you know what Boba Fett's helmet is like, it's a big helmet, right?
+Right? And you know, if you've seen the helmet and you know what Boba Fett's helmet is like, it's a big helmet, right?
 
 [00:22:15] Adam:  
 Yep.
@@ -767,7 +767,7 @@ Yeah, some of my favorite shots in the show so far is when he's just resting, ju
 Yeah,
 
 [00:24:25] Norm:  
-right. And the way the armor still looks so cool and so weary. The way that his big his rifle.
+Right. And the way the armor still looks so cool and so weary. The way that his big his rifle.
 
 [00:24:32] Adam:  
 Yeah, I love that rifle.
@@ -794,7 +794,7 @@ Oh, wow.
 and there was like the whole house of friends was cooking and prepping, and there are two kitchens in this house, so we were running up and down three flights of stairs, like who's got the mashed potatoes? Okay, they got to go in this oven and bring the pie up there because they can't be at the same temperature. And it was fun. It was like a good friend bonding experience. But yeah,
 
 [00:26:29] Norm:  
-yeah, yeah, same here. Lots of traditional foods: turkey, pie, scalloped potatoes, the green beans, all that jazz.
+Yeah, yeah, same here. Lots of traditional foods: turkey, pie, scalloped potatoes, the green beans, all that jazz.
 
 [00:26:36] Adam:  
 Nice, Julia. She did a lot of prep cooking in the in a couple days before. So on the day of, we had a Friendsgiving, and it was very low key and delightful. I made mashed potatoes. I tried a new wrinkle on the mashed potatoes, which was to three-quarter roast them before boiling them and mashing them.
@@ -881,7 +881,7 @@ It was great. My and my sister and my brother-in-law came up, and I haven't spen
 Uh oh.
 
 [00:29:01] Adam:  
-yeah. I go. Wow. It just - it was really right. There was something about the pile on of three dogs that just felt awesome. Look, I love dogs. More dogs is better dogs.
+Yeah. I go. Wow. It just - it was really right. There was something about the pile on of three dogs that just felt awesome. Look, I love dogs. More dogs is better dogs.
 
 [00:29:15] Norm:  
 You only have so many nooks for them to sneeze squeeze into.
@@ -941,7 +941,7 @@ place for it, and drawers and the mats hang on the side. But yeah, I'll draw som
 It's just a fabulous addition to the shop, and I think we it's a trick. The question is, do you put a plex cover on it? Because if you do, well, if you put a cover on it. Then you're gonna put stuff on the cover,
 
 [00:31:46] Jen Schachter:  
-right?
+Right?
 
 [00:31:46] Adam:  
 So maybe it needs a clear vinyl cover, not a plex cover.
@@ -983,7 +983,7 @@ into a way cooler thing.
 And you're and the iterative upgrades,
 
 [00:33:22] Adam:  
-right?
+Right?
 
 [00:33:22] Norm:  
 From electronics to finishing, like you, every bit you added gave you a level of satisfaction to a point where the culmination you’re, you’ve fallen in love with.

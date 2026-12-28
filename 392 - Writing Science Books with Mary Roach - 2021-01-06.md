@@ -62,7 +62,7 @@ Ah, wow. Because the shuttle toilet. No, I don't mean to. See, here I go again. 
 I was so I was just reading yesterday about the probable condition of Elon Musk's Tesla as it approaches Mars right now and that solar radiation has rendered probably all the paints gone and the leather work is rotting because the radiation is breaking all the carbon chains of everything natural
 
 [00:02:44] Mary Roach:  
-oh wow
+Oh wow
 
 [00:02:46] Adam:  
 and then in a few years it'll just be an aluminum frame
@@ -143,7 +143,7 @@ Well, it's almost book length. I was reading Ada Lovelace's notes on the analyti
 Of course,
 
 [00:06:47] Adam:  
-yeah. I've been researching her for a thing I'm working on, and she's more amazing the deeper you get into her mind. Because she translated this French article about the analytical engine, and she'd been working with Babbage for years already. But in this translation, she included translator's notes, which are twice as long as the actual article she translated. And they're the first notes of, and this is - it's basically all a footnote that that presages the entire computer age because she realizes because she points out the difference between affecting numbers and affecting operations upon numbers.
+Yeah. I've been researching her for a thing I'm working on, and she's more amazing the deeper you get into her mind. Because she translated this French article about the analytical engine, and she'd been working with Babbage for years already. But in this translation, she included translator's notes, which are twice as long as the actual article she translated. And they're the first notes of, and this is - it's basically all a footnote that that presages the entire computer age because she realizes because she points out the difference between affecting numbers and affecting operations upon numbers.
 
 [00:07:26] Mary Roach:  
 Wow!
@@ -176,13 +176,13 @@ Yeah, yeah, yeah. No, I believe it. Yesterday, because we redid our the our fire
 I'm curious in the last nine months. I mean, there's been such a battleground about science and truth, but specifically since so much of what's been talked about the last eight months has been about the body and things that are within your realm. I'm curious if your body of knowledge from writing your books gave you a different perspective on what's been going on.
 
 [00:09:37] Mary Roach:  
-Well, it took me back to I did a one of the I think it was the first feature story I ever reported, first major feature story. where they sent me to - it was a magazine piece, and they sent me to the common cold unit in the UK, which is this place where British people would sign up as a holiday. To go and it's in Wiltshire up in the fields outside. It's a lovely place to go for a walk. And you'd have a roommate, and you would have a virus dripped up your nose and they would see like you know who. I mean, not everybody would get the virus, and some of them were coronavirus. So they did some studies. I think when I was there, it was a coronavirus trial, and you and this, they would literally drip it up your nose, and then you'd sit around and. But things you got three lovely home cooked meals a day, like shepherd's pie would arrive in one of those stackable like I don't know what they call them. There's a word for them.
+Well, it took me back to I did a one of the I think it was the first feature story I ever reported, first major feature story, where they sent me to - it was a magazine piece, and they sent me to the common cold unit in the UK, which is this place where British people would sign up as a holiday. To go and it's in Wiltshire up in the fields outside. It's a lovely place to go for a walk. And you'd have a roommate, and you would have a virus dripped up your nose and they would see like you know who. I mean, not everybody would get the virus, and some of them were coronavirus. So they did some studies. I think when I was there, it was a coronavirus trial, and you and this, they would literally drip it up your nose, and then you'd sit around and. But things you got three lovely home cooked meals a day, like shepherd's pie would arrive in one of those stackable like I don't know what they call them. There's a word for them.
 
 [00:10:34] Adam:  
 Like the lunchbox, the miners' lunchbox. Yeah,
 
 [00:10:36] Mary Roach:  
-exactly, exactly. That would be left on your step and when you went for a walk with someone, you had a string, you had to stay 30 feet apart. So it was like I was social distancing back in 1985, and thinking this is hilarious. And little did I know that fast forward 40 years or whatever it is. I'd be. I don't have the string, but I think that people we should have a string. We should have this. I think people need a six foot string, and they need to hold it because you know you got the creep.
+Exactly, exactly. That would be left on your step and when you went for a walk with someone, you had a string, you had to stay 30 feet apart. So it was like I was social distancing back in 1985, and thinking this is hilarious. And little did I know that fast forward 40 years or whatever it is. I'd be. I don't have the string, but I think that people we should have a string. We should have this. I think people need a six foot string, and they need to hold it because you know you got the creep.
 
 [00:11:08] Adam:  
 Oh yeah, you have the creep.
@@ -191,7 +191,7 @@ Oh yeah, you have the creep.
 The creep. I'm. I'm. I start out at six, and then particularly if you're drinking you're socially, you're like, yeah, yeah. I get. I think I'm close. I think I'm a little closer. I'm going to back off. Maybe not. By the end of the night, you're like. So we need the string. Anyway,
 
 [00:11:25] Adam:  
-yeah. A kiddie pool with suspenders.
+Yeah. A kiddie pool with suspenders.
 
 [00:11:30] Mary Roach:  
 Yes, even better. Yeah, I know. So the common cold, yeah, it just took me back. I mean, I love microbiology. I don't know a lot about it, but I I love it. I, this was a one of the studies they’ve done at the common cold unit, also relevant for COVID. They were trying to get at do virus is a virus more readily spread by fomites, that is, by touching a glass that someone else then picks up, touches. Picks their nose. So, is it more readily spread that way, or through the air, through droplets and aerosols? And the way they studied it is they had a card game. They had people for the fomites. They had people playing poker. So they're touching cards. They're all sharing. So they're sitting around a table, and then they, you know, the aerosols is just people in the room. And for that particular virus, the fomites were the better. Um, yeah, and that I remember in the beginning of COVID, people were obsessed with touch. Don't touch your face. Don't touch your face.
@@ -200,7 +200,7 @@ Yes, even better. Yeah, I know. So the common cold, yeah, it just took me back. 
 Yeah,
 
 [00:12:29] Mary Roach:  
-yeah. And now it's shifted completely to aerosols. And I wondered about you know that work back in the day with the with on transmission. They even did someone else did this great study where they had a lecture theater and they were observing people on a panel and they were counting the number of times. Oh no, it was the people on the panel were watching people in the audience and counting the number of times they pick their nose, touch their eye, or pick their nose and picking. There's a tremendously high, surprisingly high unconscious nosepick rate. Like you're not really thinking about it; you're just kind of like.
+Yeah. And now it's shifted completely to aerosols. And I wondered about you know that work back in the day with the with on transmission. They even did someone else did this great study where they had a lecture theater and they were observing people on a panel and they were counting the number of times. Oh no, it was the people on the panel were watching people in the audience and counting the number of times they pick their nose, touch their eye, or pick their nose and picking. There's a tremendously high, surprisingly high unconscious nosepick rate. Like you're not really thinking about it; you're just kind of like.
 
 [00:13:08] Adam:  
 Oh no! I really think I savor every second. I'm really glad the touching your face thing doesn't turn out to be important because I, I, it turns out, I’m completely incapable of not touching my face.
@@ -257,7 +257,7 @@ I tried to watch. Oh my gosh Norm! What is Ron Moore's Scottish time travel show
 Oh, um.
 
 [00:16:35] Adam:  
-no, it's yeah, it's just is it Joss Whedon or Ron Moore?
+No, it's yeah, it's just is it Joss Whedon or Ron Moore?
 
 [00:16:38] Norm:  
 Ron Ronald D Moore. Yes, where she goes to the past, and there's and oh my gosh, Outlander.
@@ -335,7 +335,7 @@ Yeah.
 Oh, I love Can You? That's the one with Melissa McCarthy, right? And the fabulous Hugh Grant, not Hugh Grant,
 
 [00:21:25] Adam:  
-no Richard E. Grant.
+No Richard E. Grant.
 
 [00:21:26] Mary Roach:  
 Richard, Thank you, not Hugh Grant.
@@ -347,7 +347,7 @@ I love it.
 Oh, Mary.
 
 [00:21:32] Norm:  
-Oh, there are two Grants. and there's... Marianne Heller, I want to say? Yeah.
+Oh, there are two Grants. And there's... Marianne Heller, I want to say? Yeah.
 
 [00:21:36] Mary Roach:  
 Yeah. Yeah. Wonderful director. Yeah. Oh, okay. So, because she was as an actress, really interesting to me, because it was always a tension, of like because she's a little quirky, and she's a, and you're like, is she a good mother or a terrible mother? Ah, she's weird. Like, and I always think they're about to devolve into some horrible yelling match. But they had a they're both strange, damaged people, but they meshed in this really interesting way. And I think that actress, yes, she, however she decided to play that,
@@ -380,7 +380,7 @@ No, I know. I go and yeah, I go back because I've started putting it on Goodread
 You're doing a writer's version of what everyone in LA does because no one in LA will say a movie is a piece of shit because they all know how hard it is to make a movie and they forgive everybody because it's hard to make a movie
 
 [00:25:43] Mary Roach:  
-exactly. And you spend two years on a book. Well, some people spend two years on a book or more or less, whatever you spent, however it came out. He was just a big chunk of you there, and then somebody comes and shits on it. You're like, oh, really? Did you need to do that? That wasn't nice.
+Exactly. And you spend two years on a book. Well, some people spend two years on a book or more or less, whatever you spent, however it came out. He was just a big chunk of you there, and then somebody comes and shits on it. You're like, oh, really? Did you need to do that? That wasn't nice.
 
 [00:26:03] Norm:  
 Then you're asked to take out to condense it into one fourth the length. Right?
@@ -668,7 +668,7 @@ Yeah, I think we could have done it. Yeah. That way, yeah, cool.
 And it was. I miss. I miss like you. I miss travel. I flew 100,000 miles a year every year for the last 20 years, and.
 
 [00:41:04] Mary Roach:  
-yeah, no, I, I, there were years when I was on the road for like four months, w- reporting.
+Yeah, no, I, I, there were years when I was on the road for like four months, w- reporting.
 
 [00:41:09] Adam:  
 Oh my god!
@@ -785,7 +785,7 @@ We Jamie and I took you out to lunch at Serpentine. Here on around the corner fr
 Yeah.
 
 [00:46:00] Adam:  
-when he was on the ISS, and he said, " Yes, I totally want to do it." And NASA was like, " Nobody can do it. Everyone stop talking about it."
+When he was on the ISS, and he said, " Yes, I totally want to do it." And NASA was like, " Nobody can do it. Everyone stop talking about it."
 
 [00:46:07] Mary Roach:  
 Yeah, exactly. But but Roger Crouch, the astronaut who told me, he had tried it. He tried it, but he and it didn't work. Obviously, he's like the the lungs hold a lot more air than the rectum. You can blow the average person can blow harder than they can fart. So why are we even thinking about farts? I am like, because it's more fun.

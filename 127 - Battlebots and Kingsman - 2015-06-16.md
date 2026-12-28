@@ -56,7 +56,7 @@ Yeah,
 I don't know. Isn't that pretty?
 
 [00:00:51] Will:  
-it's gorgeous?
+It's gorgeous?
 
 [00:00:52] Norm:  
 This is for people who are listening. I'm holding a cast of a stormtrooper helmet. Looks like a stormtrooper from The Force Awakens, and Yeah, you said you got this from the RPF.
@@ -92,7 +92,7 @@ That’s amazing.
 which is incredible.
 
 [00:01:46] Will:  
-we should do that for a week of build.
+We should do that for a week of build.
 
 [00:01:48] Adam:  
 We should get three of them.
@@ -161,7 +161,7 @@ early and mid '90s. So, it was when I was working at Colossal Pictures when Jami
 He Fon said in the early days it was a lot of like special effects and robot people, 
 
 [00:04:32] Adam:  
-absolutely
+Absolutely
 
 [00:04:32] Will:  
  like people from the community up here, and it was just a bunch of people who got together and they wanted to do something that was fun, so they built some robots and then destroyed them with each other.
@@ -242,7 +242,7 @@ Wow.
  So that they would have, you know, if they had six wheels instead of having four [unclear repetition: of them running on a belt and two extras/of them running on a belt and two of them running on a belt and two of them running on a belt and], 
 
 [00:09:04] Adam:  
-yeah,
+Yeah,
 
 [00:09:04] Will:  
 all four have their own, all six have their own motors because with the lipo, there's plenty of space. The other thing is the motors have gotten both more powerful and a lot cheaper in the last 12 years.
@@ -254,7 +254,7 @@ Yeah.
 So, we were seeing all sorts of like incredible amounts of force being applied to destroying other robots.
 
 [00:09:37] Adam:  
-did you see some epic destructions?
+Did you see some epic destructions?
 
 [00:09:42] Norm:  
 Oh yeah. Oh. We can't spoil exactly what's going on in the fights, but it was not disappointing.
@@ -386,7 +386,7 @@ I will give you an idea. If you've seen Hellboy, you've seen Hellboy battle Sama
 The thing that amazes me about his work is how organic. Like we've all put servos stuff together with servos, and when I put something together with a servo, it looks like a servo. [unclear: Chunk, chunk, chunk,/Chunk, chunk, chunk, chunk, right?] 
 
 [00:13:53] Adam:  
-yeah, exactly.
+Yeah, exactly.
 
 [00:13:53] Will:  
  When he his stuff all has like incredibly organic flowing movement. It's absolutely gorgeous to watch. I could have stood, I like, I actually did, literally stand next to him and watch the trophy stand for 10 or 15 minutes just because it's so pretty.
@@ -503,7 +503,7 @@ But I so I want to talk about something we've had on the list for a long time, a
 Oh right, this was just the front part of the podcast.
 
 [00:17:25] Will:  
-we're only halfway in. You guys are getting a double episode this week. All right. I watched Kingsman finally. 
+We're only halfway in. You guys are getting a double episode this week. All right. I watched Kingsman finally. 
 
 [00:17:25] Adam:  
 Yes.
@@ -530,7 +530,7 @@ absurdity.
 Yes, at the same time they said there is literally a segment in the movie where one of the protagonists says this is the part where you catch me and I get caught and you get explain how your plan's going to go down and then you put me in an unnecessarily complex. It's literally an Austin Powers joke,
 
 [00:18:24] Adam:  
-right?
+Right?
 
 [00:18:24] Will:  
  Modernized for today.
@@ -539,7 +539,7 @@ right?
 That's not a spoiler alert. That's just not a great. It's not a very good joke, and it happens.
 
 [00:18:46] Will:  
-it wasn't a very good joke, and it happens. It goes on way too long. Yeah, but then it is that kind of movie.
+It wasn't a very good joke, and it happens. It goes on way too long. Yeah, but then it is that kind of movie.
 
 [00:18:52] Adam:  
 It is.
@@ -554,7 +554,7 @@ Which I appreciate and I don't disagree with, but I felt that it's its self awar
 But eventually, yes,
 
 [00:19:32] Adam:  
-yes. But that that that Roger Moore zone - that's where I grew up. The Spy Who Loved Me is the first one I ever saw, followed by Moonraker, both with the same henchman villain Jaws. So those are deeply in my DNA, and I think that's exactly - I'm probably pretty close to the age of the filmmakers, and I think that that may be one of the reasons that it missed the mark for you because of I think just growing up with a certain type of thing that you want. So,
+Yes. But that that that Roger Moore zone - that's where I grew up. The Spy Who Loved Me is the first one I ever saw, followed by Moonraker, both with the same henchman villain Jaws. So those are deeply in my DNA, and I think that's exactly - I'm probably pretty close to the age of the filmmakers, and I think that that may be one of the reasons that it missed the mark for you because of I think just growing up with a certain type of thing that you want. So,
 
 [00:19:59] Norm:  
 I mean, to not spoil the plot, but there's Colin Firth. There's a there's an elder generation of Gentleman spy, an organization, and then you recruit a younger. So it's origin story for the younger spy. I love all the spies. Actually, yeah, I love all the old guys. 
@@ -602,7 +602,7 @@ wonderful in this movie, and they give him some great stuff to do. And that othe
 Michael Caine,
 
 [00:20:34] Adam:  
-no,
+No,
 
 [00:20:34] Norm:  
 [unclear: no, no,/No, no, no. Uh, um,] he plays [unclear: a/the, uh,] Sinestro
@@ -629,10 +629,10 @@ a supporting player who you've seen in many movies who never doesn't steal the s
 a Guy Ritchie Staple. Yeah,
 
 [00:20:54] Adam:  
-yeah, he's a wonderful actor, and the casting is is great, and the action scenes are done in a sort of I would describe them as a. Almost more sophisticated, Guy Ritchie,
+Yeah, he's a wonderful actor, and the casting is is great, and the action scenes are done in a sort of I would describe them as a. Almost more sophisticated, Guy Ritchie,
 
 [00:21:07] Norm:  
-oh, I mean,
+Oh, I mean,
 
 [00:21:07] Adam:  
 type of way in which action is sped up and slowed down, so you see things like people staring at things flying through the air, 
@@ -689,7 +689,7 @@ And I had dinner with some of my closest friends last night, and they watched Jo
 Our friend Jeremy had the same reaction,
 
 [00:22:32] Adam:  
-right? Yeah. And your reaction to Kingsman I don't ever begrudge anyone not loving something that I loved. I think these things, these very specific genre pieces, which John Wick and Kingsman are,
+Right? Yeah. And your reaction to Kingsman I don't ever begrudge anyone not loving something that I loved. I think these things, these very specific genre pieces, which John Wick and Kingsman are,
 
 [00:22:45] Will:  
 or the other way around, to be fair, loving something that I didn't love.
@@ -698,7 +698,7 @@ or the other way around, to be fair, loving something that I didn't love.
 Yes, exactly. These are tastes. They're you know you some people love Sour Patch Kids, some people hate Red Vines and love Twizzlers, and vice versa. I view this as the exact. Same kind of debate. It either hits you where you live or it doesn't. But it doesn't say anything about someone to hate John Wick or love or hate Kingsman. It just, for me, Kingsman and John Wick grab me in a place about they inform a deep place in which I love movies, both of them. But I totally get why you could watch each of them and be like, I can't believe I'm wasting my time on this. And
 
 [00:23:23] Will:  
-they're both kind of pulpy pulpy movies, right? 
+They're both kind of pulpy pulpy movies, right? 
 
 [00:23:23] Adam:  
 They are.
@@ -734,7 +734,7 @@ It's not a bad idea.
 I am sorry, but go ahead. You were saying
 
 [00:24:08] Will:  
-no, no, but I mean, I so I watched the Sean Connery ones and loved those because I mean, there is nobody cooler than Sean Connery as James Bond.
+No, no, but I mean, I so I watched the Sean Connery ones and loved those because I mean, there is nobody cooler than Sean Connery as James Bond.
 
 [00:24:15] Adam:  
 I totally agree,
@@ -824,7 +824,7 @@ They genuinely are superheroes. We're not talking about we're not even talking a
 But it seems, I mean, it seems like that is partly that they're picking the best of the best, and partly that they're training them to
 
 [00:26:39] Adam:  
-yes, exactly.
+Yes, exactly.
 
 [00:26:39] Will:  
 The other so those are the two rules I got basically.
@@ -866,7 +866,7 @@ Whatever he was doing, I did not find him scary.
 comic book was based on. He was supposed to be like a Mark Zuckerberg esque, 
 
 [00:27:38] Adam:  
-right?
+Right?
 
 [00:27:38] Will:  
 Yeah,
@@ -917,7 +917,7 @@ He's gonna take a woman who's already imprisoned and have anal sex with her. Thi
 Yeah, it was
 
 [00:29:02] Adam:  
-exactly
+Exactly
 
 [00:29:02] Norm:  
 [unclear: that. That is one./That, that, that’s one.]
@@ -950,7 +950,7 @@ That got the laugh.
 Yeah, see, 
 
 [00:29:13] Norm:  
-what? That pulled me out.
+What? That pulled me out.
 
 [00:29:13] Will:  
 Yeah, well, it got the laugh because it's so unexpected. You get the wait what laugh? Not the ha ha ha laugh.

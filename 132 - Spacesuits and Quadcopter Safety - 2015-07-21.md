@@ -71,13 +71,13 @@ and they're not dropping water.
 Yeah,
 
 [00:03:07] Adam:  
-that they should be because of these bogeys in the air.
+That they should be because of these bogeys in the air.
 
 [00:03:12] Norm:  
 It's a lot of foresight that you just don't have. Like you can be flying and you can be following what you think are the rules within line of sight and in front of you and at a certain height. But if you don't think about the contextual situation of what that what having an object in the sky means,
 
 [00:03:12] Adam:  
-right?
+Right?
 
 [00:03:12] Norm:  
 You have a lot of ramifications.
@@ -140,19 +140,19 @@ Oh, you haven't seen it? Okay, you should watch Nightcrawler.
 Okay,
 
 [00:04:58] Will:  
-it's about freelance stringers who go out and get local news stories.
+It's about freelance stringers who go out and get local news stories.
 
 [00:05:03] Adam:  
 Yes, yes,
 
 [00:05:04] Will:  
-yes. You know the traditional: if it bleeds, it's it leads.
+Yes. You know the traditional: if it bleeds, it's it leads.
 
 [00:05:07] Norm:  
 For UAVs, it's a technology that we've said it before. It's so easily accessible, the because the barrier entry is so low,
 
 [00:05:07] Adam:  
-yeah.
+Yeah.
 
 [00:05:07] Norm:  
 Then there is illusion that they're the responsibilities are lower as well,
@@ -176,7 +176,7 @@ What are the drone nationals in the
 public? It was the organized event where they brought in like 120 competitors from around the world to race around a course and do freestyle. It really felt like an X Games style competition. Oh,
 
 [00:06:06] Adam:  
-cool.
+Cool.
 
 [00:06:06] Norm:  
 But in the air.
@@ -308,7 +308,7 @@ Oh my god, it's actually so much richer the second time. Okay, you get to see si
 And it seems like the that the way they pulled together the last season, the way they wrapped up the fourth season, and then they carried that kind of momentum into the last season. Well, and pretty amazing,
 
 [00:10:10] Adam:  
-yeah. And I’m, sorry,
+Yeah. And I’m, sorry,
 
 [00:10:12] Norm:  
 or the episodes, like Rian Johnson's episodes. Every time you see him, he's directing that episode. Like when they're both in that one room the entire time with the fly.
@@ -332,7 +332,7 @@ Okay.
 Oh, I haven't seen that. Oh,
 
 [00:10:28] Adam:  
-it's great. It's really great. It's worth. It's totally worth seeing. It's really awesome.
+It's great. It's really great. It's worth. It's totally worth seeing. It's really awesome.
 
 [00:10:32] Norm:  
 It’s nominated for an Emmy.
@@ -359,10 +359,10 @@ Is that structured means that you don't have scripts?
 Well, okay. Given that there's structured. It's
 
 [00:11:00] Will:  
-sorry. I
+Sorry. I
 
 [00:11:00] Adam:  
-no no no. It's fine. The Emmy Academy the governing board of the Emmys is I think a little slow to recognize how many different genres of reality television there are. But a couple of years ago, they made a step in the right direction by instead of having just one, in which we're up against Antiques Roadshow, Diners Drives, and
+No no no. It's fine. The Emmy Academy the governing board of the Emmys is I think a little slow to recognize how many different genres of reality television there are. But a couple of years ago, they made a step in the right direction by instead of having just one, in which we're up against Antiques Roadshow, Diners Drives, and
 
 [00:11:22] Will:  
 and Survivor.
@@ -419,7 +419,7 @@ Well, the Mad Men finale. Yeah.
 Yeah, yeah.
 
 [00:12:41] Will:  
-that's going to win a lot.
+That's going to win a lot.
 
 [00:12:42] Adam:  
 So anyway, thank you for the congratulations. We will enjoy going to LA and losing. Hopefully we will lose to Antiques Roadshow, so they don't have to commiserate with Sam Farrell, their EP, who's become a friend as we commiserate every year. But really, the Governor's Ball, where you get to meet a lot of your favorite. Famous people and heroes is super thrilling.
@@ -428,7 +428,7 @@ So anyway, thank you for the congratulations. We will enjoy going to LA and losi
 Well, last year you missed it because you were in Australia. So
 
 [00:13:03] Adam:  
-yes,
+Yes,
 
 [00:13:04] Will:  
 Yeah. So it'll be fun to be back.
@@ -476,10 +476,10 @@ I mean it's very fun. There are certain times you get to watch very famous peopl
 space people,
 
 [00:14:36] Adam:  
-yes, space people. But
+Yes, space people. But
 
 [00:14:38] Will:  
-oh yeah,
+Oh yeah,
 
 [00:14:39] Adam:  
 he's he had a great time. It was so much fun playing with him there.
@@ -584,7 +584,7 @@ Speaking of that voice, did you get a chance to watch any of the trailers that c
 Right,
 
 [00:16:55] Norm:  
-that you have to come back and actually then enjoy Comic Con through the eyes of everyone who covered all the different little nooks and crannies.
+That you have to come back and actually then enjoy Comic Con through the eyes of everyone who covered all the different little nooks and crannies.
 
 [00:17:09] Adam:  
 What did I see that I really? So I must say, I found the Deadpool leaked footage to be a little upsetting.
@@ -623,7 +623,7 @@ Absolutely, and so I think that the category needs both some great spectacle and
 No, no, I agree, and I think that film because studios want movies to be PG-13 to reach a wider audience. Filmmakers who want to get an R feel like they have to earn the R,
 
 [00:18:31] Adam:  
-right?
+Right?
 
 [00:18:31] Norm:  
 And the way they feel like they have to earn R, and the same thing happened with the movie Kickass. You know, when they showed the trailer for that at Comic Con, and they had the young girl yeah, Hit-Girl, yeah, and she cuts through people and then says the c word,
@@ -635,7 +635,7 @@ Uh huh.
 like that was for shock value for sure,
 
 [00:18:31] Adam:  
-yeah,
+Yeah,
 
 [00:18:31] Norm:  
 and because they feel like oh, we earned our R
@@ -653,7 +653,7 @@ Right. I think you're totally right, and I think that's great. It's a great kick
 Well, you end up seeing
 
 [00:19:40] Adam:  
-they didn't want to pay the full budget for a giant budget, you know, I don't know. Right?
+They didn't want to pay the full budget for a giant budget, you know, I don't know. Right?
 
 [00:19:43] Will:  
 $200 million, hundred and fifty film. Yeah, I mean, but the thing that happens is you end up seeing things like Ex Machina that are really, really low budget that retain the R's,
@@ -665,7 +665,7 @@ Yes.
 and then people have to either be more inventive or use different effects or other
 
 [00:19:43] Adam:  
-yeah, right.
+Yeah, right.
 
 [00:20:00] Norm:  
 Now, did you watch the Batman v Superman trailer?
@@ -731,7 +731,7 @@ Oh I love Affleck. I think he's really, really. I think he's a terrific actor. I
 The thing that I took away from the whole thing is that Batman looked at all the people that started out good in Gotham over his long years,
 
 [00:21:29] Adam:  
-yeah,
+Yeah,
 
 [00:21:29] Will:  
 and realized that everyone is corruptible, right? So that's why he feels like there has to be an antidote for Superman.
@@ -743,13 +743,13 @@ It's a righteousness.
 No, no, no,
 
 [00:21:43] Will:  
-no matter how good Superman is in the comic book.
+No matter how good Superman is in the comic book.
 
 [00:21:43] Adam:  
 I'm making. I'm going back to make a point about the Dark Knight. The
 
 [00:21:48] Will:  
-okay, Nolan films.
+Okay, Nolan films.
 
 [00:21:49] Adam:  
 Oh, the end of the second film, The Dark Knight. He's like, I must be what Gotham needs. I'll be bad, and that doesn't make any sense to me. So
@@ -770,7 +770,7 @@ Well, I.
 Yeah, yeah, no, no. You've heard every explanation,
 
 [00:22:04] Adam:  
-right? However, so in light of that, I look at the trailer for Batman v Superman, and I find myself wondering, this is probably going to be some weird deal breaker plot device, like in the first Superman, for
+Right? However, so in light of that, I look at the trailer for Batman v Superman, and I find myself wondering, this is probably going to be some weird deal breaker plot device, like in the first Superman, for
 
 [00:22:04] Norm:  
 Man of Steel,
@@ -890,7 +890,7 @@ Also, can we please stop having like teenagers in short skirts as villains or as
 was. She was
 
 [00:25:22] Norm:  
-let's make this cosplay friendly.
+Let's make this cosplay friendly.
 
 [00:25:23] Will:  
 She was a psychiatrist, right? Presumably,
@@ -926,7 +926,7 @@ Yes,
 that comes out with the walk, and just the schedule didn't work this year,
 
 [00:26:09] Adam:  
-right?
+Right?
 
 [00:26:09] Will:  
 So we couldn't get it done before with you being on tour and all the stuff that was going on and all the stuff that we were doing at the same time. There was literally not a day that we could get everybody here long enough once they were done to show them off in video. So we'll do a video where we explain all of that stuff.
@@ -1037,13 +1037,13 @@ That's real playing.
 So the other,
 
 [00:31:54] Adam:  
-yeah,
+Yeah,
 
 [00:31:54] Will:  
 but the other, but the reason you would want that is if you end up using a thermoelectric cooler, which is the other thing, thousands of people. No,
 
 [00:32:01] Adam:  
-no, right?
+No, right?
 
 [00:32:02] Will:  
 Peltier.
@@ -1070,7 +1070,7 @@ the Peltier cooler is basically it's two pieces of metal that are welded togethe
 And I have a Peltier junction. I just didn't get around to trying that out. Running a little radiator system past it,
 
 [00:32:16] Will:  
-right? You're gonna have to put like a chill plate or something on it in order for that to work right. But it means you'll be able to do it presumably with a lot less water in the system,
+Right? You're gonna have to put like a chill plate or something on it in order for that to work right. But it means you'll be able to do it presumably with a lot less water in the system,
 
 [00:32:30] Adam:  
 and that would be very cool. I'd really like to try that system perhaps next year with the two that I've got.
@@ -1106,10 +1106,10 @@ best part. The best part about that was I think I don't even think it's in the v
 dismantling them all back down to the number of parts they had gone in. So using the drills to take back apart the straps. He emptied out the reservoirs for water. He then pulled the suits inside out in this very like oh this is how we do it at NASA
 
 [00:33:58] Will:  
-right like they were sitting up leaned against the wall. Like they were kind of looked like quadruple amputees,
+Right like they were sitting up leaned against the wall. Like they were kind of looked like quadruple amputees,
 
 [00:34:04] Adam:  
-right? With their with their insides facing mostly out to dry off. So cool. And and he says to me, " I left the suits in in a manner that would allow them to dry. That's what we do.
+Right? With their with their insides facing mostly out to dry off. So cool. And and he says to me, " I left the suits in in a manner that would allow them to dry. That's what we do.
 
 [00:34:14] Norm:  
 That's what we do." When he says we, he means NASA.
@@ -1139,7 +1139,7 @@ There's no more. Yeah,
 of all the great losses, what
 
 [00:34:48] Norm:  
-do you think?
+Do you think?
 
 [00:34:48] Adam:  
 The shuttle,
@@ -1160,7 +1160,7 @@ Well, hopefully we'll have that. Hopefully we'll have that in the next few years
 Suborbital doesn't count, man. I mean, it's a nice try, Richard Branson, but
 
 [00:35:08] Norm:  
-what do you think Chris's answer would have been to the question you were posed at the EW red carpet video?
+What do you think Chris's answer would have been to the question you were posed at the EW red carpet video?
 
 [00:35:14] Adam:  
 Oh gosh, okay, so yeah, io9, Annalee, and Charlie Jane Anders, Annalee Newitz, and Charlie Jane Anders, two of my favorite writers, were on the red carpet. It was so awesome to run into them, and they had some wonderful questions. But most wonderful of all was Enterprise versus Millennium Falcon. Who would win? And they
@@ -1304,13 +1304,13 @@ right? Well, well, we won't totally diss them. We'll pretend this is somewhat of
 It's the spaceship equivalent of somebody pushing their hand on somebody's forehead while they're swinging at you,
 
 [00:39:21] Adam:  
-right? So I was, I had no idea that my answer would would end up being considered erudite at all because, like I said, these are two fictional universes. There are arguments on both sides, so I must recognize and acknowledge that these opinions are nearly arbitrary.
+Right? So I was, I had no idea that my answer would would end up being considered erudite at all because, like I said, these are two fictional universes. There are arguments on both sides, so I must recognize and acknowledge that these opinions are nearly arbitrary.
 
 [00:39:41] Will:  
 You are just walking in the steps of the millions of people that have made these arguments before you on the internet,
 
 [00:39:45] Adam:  
-right? And I don't mind wading into the debate and contributing my uninformed opinion.
+Right? And I don't mind wading into the debate and contributing my uninformed opinion.
 
 [00:39:49] Will:  
 The interesting thing to me about the whole Star Wars versus Star Trek thing, this is one of the dumbest things that's ever come up on the internet, is that on the macro scale, it's pretty clearly in favor of Star Trek, but on the micro scale, on the human scale, Force wins.
@@ -1391,7 +1391,7 @@ I mean, it's before the fall of civilization, right? Is is probably the reason, 
 I didn't even want to talk. There are prequels. I
 
 [00:42:38] Will:  
-don't. Sorry, sorry, sorry.
+Don't. Sorry, sorry, sorry.
 
 [00:42:38] Unknown speaker:  
 Anyway,
@@ -1415,7 +1415,7 @@ I. I will say. I. I at the beginning of the party, I spent about 90 minutes talk
 The costumes that people wore to the party
 
 [00:43:23] Adam:  
-totally
+Totally
 
 [00:43:23] Will:  
 brought their R2 units. Like
@@ -1445,7 +1445,7 @@ Amazing.
 And I was like, " Hey, can that can that be orange?" They made it orange. I was like, " Okay, we got this. We're
 
 [00:44:17] Adam:  
-we're done."
+We're done."
 
 [00:44:18] Will:  
 So then we went to Urban Ore over in the East Bay, which is someplace we sent the inventors when they were here.
@@ -1463,7 +1463,7 @@ So great.
 $12. Yeah. And then I spray painted it silver and tan. So yeah,
 
 [00:44:36] Adam:  
-it looked really, really terrific.
+It looked really, really terrific.
 
 [00:44:37] Will:  
 Yeah, it was fun.

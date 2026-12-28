@@ -89,7 +89,7 @@ Oh no, it's so amazing. And then they did this beautiful deep dive into the urba
 Oh,
 
 [00:02:26] Adam:  
-right. This is like a kind of an ur 99 pi subject.
+Right. This is like a kind of an ur 99 pi subject.
 
 [00:02:31] Will:  
 Like, designing Cities for shade.
@@ -143,7 +143,7 @@ This is a guy who was he had a meridian in front of his house, and people just d
 He went to an Ace Hardware,
 
 [00:03:46] Adam:  
-yeah, garden store,
+Yeah, garden store,
 
 [00:03:46] Norm:  
 and bought a generic Buddha, and it was just to put a. It literally is something that people would put in their backyards or front lawns.
@@ -206,7 +206,7 @@ You know, the Citigroup Center is the building in Manhattan that's like built on
 It's cantilevered down to the single corner. It's over there on 3rd Avenue or something like that.
 
 [00:05:06] Will:  
-yeah, something like that. And there's like basically there's a cathedral and they sold the airspace above, but they had to leave the cathedral and couldn't be touched by the building. Right, right, right. And then it had a flaw, and some architecture student was like was doing her dissertation or her senior project. and was like. Hey, I'm sure you know about this. Send a letter to the architect of the building. Hey, I'm sure you know about this. But anyway, you should listen to that episode. It's fantastic.
+Yeah, something like that. And there's like basically there's a cathedral and they sold the airspace above, but they had to leave the cathedral and couldn't be touched by the building. Right, right, right. And then it had a flaw, and some architecture student was like was doing her dissertation or her senior project, and was like. Hey, I'm sure you know about this. Send a letter to the architect of the building. Hey, I'm sure you know about this. But anyway, you should listen to that episode. It's fantastic.
 
 [00:05:27] Adam:  
 Okay, I will totally go find that. Anyway, so I listened to a bunch of 99 Pi. What were we talking about?
@@ -548,7 +548,7 @@ They've made a like even starting with like Man in High Castle, which I think wa
 Yeah,
 
 [00:15:42] Adam or Norm (speaker uncertain):  
-yeah,
+Yeah,
 
 [00:15:42] Adam:  
 And then a bunch of the cast of Umbrella Academy were wandering around.
@@ -737,7 +737,7 @@ Yeah,
 sushi scallops are just
 
 [00:22:09] Adam:  
-yeah. So, yeah, now we're back.
+Yeah. So, yeah, now we're back.
 
 [00:22:11] Will:  
 Yeah,
@@ -779,7 +779,7 @@ The San Francisco way, where people just clear out their garage and put in a cou
 Yeah,
 
 [00:22:48] Will:  
-yeah.
+Yeah.
 
 [00:22:49] Adam:  
 Although sometimes one of my old polling places was at this rabbit warren of one way streets that was nearly impossible to achieve.
@@ -797,7 +797,7 @@ Yeah,
 on the West Coast,
 
 [00:23:03] Adam:  
-yeah,
+Yeah,
 
 [00:23:03] Norm:  
 maybe eight PM tonight.
@@ -824,7 +824,7 @@ get into the habit.
 In this one, we don't care who you vote for. In the next one,
 
 [00:23:18] Norm:  
-yeah, come November, we'll be
+Yeah, come November, we'll be
 
 [00:23:21] Will:  
 we'll have a conversation.
@@ -836,7 +836,7 @@ Yes.
 Indeed,
 
 [00:23:23] Norm:  
-yeah,
+Yeah,
 
 [00:23:23] Adam:  
 if there is a next one.
@@ -926,7 +926,7 @@ I am only like a couple hundred pages in.
 choosing that right when you know kids hit puberty is crazy,
 
 [00:25:07] Adam:  
-right? I mean, it's fabulous idea.
+Right? I mean, it's fabulous idea.
 
 [00:25:09] Will:  
 It's when they're both the most selfish and least equipped to make good long-term decisions.
@@ -992,7 +992,7 @@ Yeah,
 it's definitely not like hey, we're going to go out and have an adventure every week,
 
 [00:26:38] Norm:  
-right?
+Right?
 
 [00:26:38] Will:  
 But I'm quite enjoying it.
@@ -1115,13 +1115,13 @@ Oh.
 Oh.
 
 [00:28:25] Adam:  
-oh, that guy.
+Oh, that guy.
 
 [00:28:26] Norm:  
 Yes,
 
 [00:28:26] Will:  
-yeah,
+Yeah,
 
 [00:28:26] Norm:  
 the guy with the dark hair, Bernthal.
@@ -1130,13 +1130,13 @@ the guy with the dark hair, Bernthal.
 Yeah,
 
 [00:28:27] Norm:  
-yes, yes. But I wanted to mention that because that was directed by James Mangold, who did Logan.
+Yes, yes. But I wanted to mention that because that was directed by James Mangold, who did Logan.
 
 [00:28:33] Adam:  
 Right,
 
 [00:28:33] Norm:  
-right, and he also did The Wolverine, really versatile director.
+Right, and he also did The Wolverine, really versatile director.
 
 [00:28:36] Will:  
 Hold on, is the Wolverine the one in Japan?
@@ -1184,7 +1184,7 @@ Oh, he did. He did Ford v Ferrari.
 Yeah,
 
 [00:28:58] Adam:  
-yeah.
+Yeah.
 
 [00:28:58] Norm:  
 And I wanted to bring that up because he has been tapped. At least it's been reported in the trade papers to direct the next Indiana Jones movie that Steven Spielberg is no longer directing.
@@ -1307,7 +1307,7 @@ Yeah.
 And a I saw a few tweets of people going, "Oh my God, that's exactly how I do it." And I thought I was doing it in the dumb wrong way, and was like, "There is no such thing. If it works and you get a good pattern, that's the way to do it."
 
 [00:31:26] Norm:  
-no single right way.
+No single right way.
 
 [00:31:28] Adam:  
 No, that's correct.
@@ -1364,7 +1364,7 @@ Well, this is also like I would love to if we're suggesting because
 I wouldn't. I wouldn't.
 
 [00:32:38] Adam:  
-no no no no. But like here's an era I would love to do a deep dive in is like 1978 to 1984.
+No no no no. But like here's an era I would love to do a deep dive in is like 1978 to 1984.
 
 [00:32:47] Will:  
 Yeah,
@@ -1379,7 +1379,7 @@ Post Spielberg, Coppola, yeah, like that.
 Cameron,
 
 [00:32:55] Adam:  
-yeah, you have this confluence of incredible incredible content that gets made by all these different incredible directors.
+Yeah, you have this confluence of incredible incredible content that gets made by all these different incredible directors.
 
 [00:33:02] Will:  
 Well, people are getting money to do wild, crazy, never before tried stuff, and it just, so much of it lands.
@@ -1415,7 +1415,7 @@ They did the same thing in The Social Network because their Harvard quad was the
 What a good prop! Right? What a good
 
 [00:34:11] Adam:  
-no. I know. I know that would be like the total weird deep. Cut of like, why are you wearing?
+No. I know. I know that would be like the total weird deep. Cut of like, why are you wearing?
 
 [00:34:16] Norm:  
 And the actors get to see themselves as they see themselves in the mirror, which works out for vanity.

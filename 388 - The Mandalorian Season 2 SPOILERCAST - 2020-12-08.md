@@ -251,7 +251,7 @@ Well, yeah. Well, I mean,
 I think they went down one path.
 
 [00:16:08] Joey:  
-yeah, yeah. But then it just started. It started making me think of the things that I really. I'm gonna like. I'm gonna give myself. People are gonna skewer me for this, but a lot of the things that I really liked about the Last Jedi versus uh, uh, the last movie was the last
+Yeah, yeah. But then it just started. It started making me think of the things that I really. I'm gonna like. I'm gonna give myself. People are gonna skewer me for this, but a lot of the things that I really liked about the Last Jedi versus uh, uh, the last movie was the last
 
 [00:16:27] Norm:  
 Rise of Skywalker.
@@ -377,7 +377,7 @@ He's starting to his identity is starting to kind of reform as he's parenting th
 and not just him. It's every Mandalorian we met in season one,
 
 [00:24:20] Joey:  
-right?
+Right?
 
 [00:24:20] Norm:  
 Armorer, all the ones,
@@ -563,7 +563,7 @@ First time we've seen a lightsaber in this show. If
 not counting dark saber,
 
 [00:33:12] Joey:  
-yes, the dark saber, right? But that dark saber we haven't seen, yeah, yeah, yeah.
+Yes, the dark saber, right? But that dark saber we haven't seen, yeah, yeah, yeah.
 
 [00:33:17] Norm:  
 Right, and the choreography, the way she moved, like the way the lightsabers lit her in that darkness, it just that felt very cinematic and very Star Wars.
@@ -593,7 +593,7 @@ You see, and not to jump ahead, but like in my mind, if Boba Fett is to be alive
 Yes.
 
 [00:34:54] Joey:  
-has to be not the badass warrior coming in, smashing folks, flying around.
+Has to be not the badass warrior coming in, smashing folks, flying around.
 
 [00:35:00] Norm:  
 It's also the episode where we get the name Grogu finally, and they've said that this was the name that Jon Favreau had in mind since season one, and they were very careful to figure out when they wanted to deploy it. I think over time, it's gonna kind of become more familiar, and I think we're still maybe too early, and it's still at least my mind, yeah, it doesn't connect with what I visualize as Baby Yoda.
@@ -668,7 +668,7 @@ I mean, just a rock solid and amazing action director. Apparently, was a late re
 We've mentioned the Chef Show on the podcast before, and there is an episode, I think, in the most recent or two seasons ago, of Jon Favreau going and making pizza with veggie - vegan pizza with Robert Rodriguez at his kitchen, and he talks about some of his filmmaking philosophy, and a lot of that is borne out in this episode. If you watch how this episode was filmed, yeah,
 
 [00:41:18] Adam:  
-oh, that's awesome! I totally
+Oh, that's awesome! I totally
 
 [00:41:19] Norm:  
 so worth watching. This going to Netflix, watching that episode of Chef Show, and then going back to watching the tragedy.
@@ -764,7 +764,7 @@ That's an interesting thing to reconcile.
 Yeah,
 
 [00:47:42] Norm:  
-sure. I'm sure Filoni has it in his mind.
+Sure. I'm sure Filoni has it in his mind.
 
 [00:47:45] Adam:  
 And that may be what the what they're really interested in is that kind of character shift of what why Boba is the way he is in the prequels and the main movies and what he is now. Like, what's that difference?

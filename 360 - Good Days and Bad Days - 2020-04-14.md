@@ -209,16 +209,16 @@ I think I mean I saw so we watched Trolls World Tour this weekend when it was be
 wow
 
 [00:14:29] Norm:  
-yeah Barry Sonnenfeld that's what was bothering me
+Yeah Barry Sonnenfeld that's what was bothering me
 
 [00:14:32] Adam:  
-oh I said Barry Levinson
+Oh I said Barry Levinson
 
 [00:14:32] Norm:  
-yes yes
+Yes yes
 
 [00:14:34] Will:  
-yeah yeah he went from that onto Men in Black right
+Yeah yeah he went from that onto Men in Black right
 
 [00:14:38] Norm:  
 he did and the reason I want to bring that up there was an interesting Twitter thread that I was reading over the weekend of filmmakers in the '80s and '90s had unbelievable streaks in their run you know when you think of John Carpenter right Ridley Scott and
@@ -281,7 +281,7 @@ Jonah Hill,
 Jonah Hill, Thanks, Norm. Yeah,
 
 [00:16:48] Adam:  
-yeah. This all feels like the preamble. I don't feel like we've gotten to the meat of the podcast.
+Yeah. This all feels like the preamble. I don't feel like we've gotten to the meat of the podcast.
 
 [00:16:57] Will:  
 Yeah, what are we talking about today, guys?
@@ -329,7 +329,7 @@ Oh my God!
 Especially,
 
 [00:18:39] Will:  
-yeah
+Yeah
 
 [00:18:40] Adam:  
 she's been amazing since Once and Again. Yeah, she's been amazing since she was 12.
@@ -362,7 +362,7 @@ There's something. There's something kind of out of Hellraiser. They're all whit
 Oh
 
 [00:20:03] Adam:  
-yeah, yeah, yeah! It's definitely nightmare fuel. If
+Yeah, yeah, yeah! It's definitely nightmare fuel. If
 
 [00:20:06] Will:  
 they like the,
@@ -401,7 +401,7 @@ Ah,
 but yeah,
 
 [00:20:41] Norm:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:20:42] Will:  
 It's Snoopy from the
@@ -488,7 +488,7 @@ Yeah.
 The low band. We put snaps on there, and so now it's
 
 [00:24:14] Adam:  
-oh nice
+Oh nice
 
 [00:24:15] Norm:  
 one band, and then we just snap it.
@@ -611,7 +611,7 @@ It has lots of obstacles, and you're ducking and dodging and bobbing and weaving
 Yeah.
 
 [00:29:20] Will:  
-that that like I did 20 minutes of that the other day, and it wore me that wore my wore me out pretty good.
+That that like I did 20 minutes of that the other day, and it wore me that wore my wore me out pretty good.
 
 [00:29:27] Adam:  
 Okay.
@@ -638,7 +638,7 @@ I did some Lego over the weekend.
 Ooh, what you built?
 
 [00:29:56] Norm:  
-This is a kit I ordered. I didn't know this existed. so I'm gonna.
+This is a kit I ordered. I didn't know this existed. So I'm gonna.
 
 [00:30:00] Will:  
 That's a Lego kit?
@@ -653,7 +653,7 @@ That is lovely. Pretty.
 How is the skin just a sheet of like plastic that you fold over? Yeah,
 
 [00:30:27] Norm:  
-yeah, it is plastic. They and they launched it with different skins, so you can find these on eBay. But like, there's a shark skin and different ones. This is the koi fish ones has the
+Yeah, it is plastic. They and they launched it with different skins, so you can find these on eBay. But like, there's a shark skin and different ones. This is the koi fish ones has the
 
 [00:30:37] Will:  
 that's so good.
@@ -695,7 +695,7 @@ In aggregate over the episodes.
 Oh yeah,
 
 [00:32:06] Norm:  
-yeah, it's enough to make for a spoiler.
+Yeah, it's enough to make for a spoiler.
 
 [00:32:09] Will:  
 Okay, you think we're good? Okay,

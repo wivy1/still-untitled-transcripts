@@ -14,7 +14,7 @@ I'm Adam,
 and I'm Norm.
 
 [00:00:05] Adam:  
-Well, hello. everybody.
+Well, hello everybody.
 
 [00:00:05] Will:  
 How are you guys doing today?
@@ -65,7 +65,7 @@ Yeah.
 and he has like those color coded bins or sorted by color. But he doesn't use Technic. Like it's
 
 [00:02:29] Adam:  
-yeah
+Yeah
 
 [00:02:29] Norm:  
 good for him because his sculptural work is all the standard kind of brick, and so he can organisationally get everything done. I can't even imagine if he was the type of sculptor who used you know all the pins and mechanical connections. That's yeah.
@@ -95,7 +95,7 @@ No, we're talking. We're just having
 a long eight foot pole,
 
 [00:04:07] Adam:  
-exactly.
+Exactly.
 
 [00:04:08] Norm:  
 [unclear: Looking everything].
@@ -179,7 +179,7 @@ And then you fry them for like a minute. At
 Oh, wow, right? Because we've already done right,
 
 [00:06:28] Will:  
-right? And then, but then you take them out and put those in the freezer and let them sit overnight. And then you fry those for like two, three minutes until the color that you want.
+Right? And then, but then you take them out and put those in the freezer and let them sit overnight. And then you fry those for like two, three minutes until the color that you want.
 
 [00:06:37] Adam:  
 Oh man, that's a brilliant hack.
@@ -236,7 +236,7 @@ Well, and I mean, I have a friend of mine from home actually is an executive at 
 Wow,
 
 [00:09:47] Norm:  
-all this is so relevant. to - I watched the documentary last week. It just was released. It's called Spaceship Earth. It's about Biosphere Two.
+all this is so relevant to - I watched the documentary last week. It just was released. It's called Spaceship Earth. It's about Biosphere Two.
 
 [00:09:56] Adam:  
 Oh, right, and apparently it wasn't as much of a clusterfuck as it supposedly was.
@@ -257,7 +257,7 @@ it was a whole phenomenon, and I think in our memory, our collective memory, it 
 Right.
 
 [00:10:45] Norm:  
-was what they ate and
+Was what they ate and
 
 [00:10:47] Adam:  
 they breathed.
@@ -320,7 +320,7 @@ Oh, yeah.
 spaceship, and it just like you see the light reflecting on the characters when they're in the cockpit, and it's not you know trickery. It's the actual light, and it
 
 [00:16:14] Adam:  
-yeah
+Yeah
 
 [00:16:14] Will:  
 makes the whole thing feel
@@ -410,7 +410,7 @@ You wouldn't worry too much about that. You just want to get paid.
 Yeah,
 
 [00:19:28] Will:  
-yeah. Well, ask David Prowse about that when he thought he was voicing Darth Vader.
+Yeah. Well, ask David Prowse about that when he thought he was voicing Darth Vader.
 
 [00:19:34] Adam:  
 Yeah.
@@ -434,7 +434,7 @@ and is that something that you are thinking about more now because of the small 
 I am, um, yeah, I am. I am still often leaving it till the end to think about what to put it on, but as you saw with my mini drill press,
 
 [00:20:32] Norm:  
-yes,
+Yes,
 
 [00:20:33] Adam:  
 I realized it was too close to the bench, so I bought a. I have a watchmaker's, not a watchmaker's, but like a jeweler's drill press. It's highly precise, but it's a small handheld and. I just raised it six inches off the workbench on a little out of plywood, and it's glued and screwed in really tight. I'm going to continue to be doing that because there are a lot of these sort of I don't use them all the time, but that back bench now has this sort of wonderful coterie of little metalworking tools, and you know it's funny. There's so many ways in which I don't ask myself the question: Could this be easier to use? Could I get better results if instead of leaning down, if I brought it up? And there's a vise that I built recently, not the one on the tool you photographed, but the stitching post type thing, in which that was all about figuring out the height of that was. If I'm standing here, where do I want the work? I want it right, right here, man, right in this sphere. Okay,
@@ -515,7 +515,7 @@ Yeah,
 but like you can't do things like skew a polygon to make a rectangle to a trapezoid or whatever weird thing. So, yeah, I think SketchUp is going to end up being it. But if people have suggestions for
 
 [00:28:06] Adam:  
-SketchUp’s got a lot more robust in that department over the years. my favorite is still AutoCAD 2D, but that's just because that's what I learned on at ILM.
+SketchUp’s got a lot more robust in that department over the years. My favorite is still AutoCAD 2D, but that's just because that's what I learned on at ILM.
 
 [00:28:16] Will:  
 Yeah,
@@ -551,7 +551,7 @@ It's so frustrating taking something that you know how to do really well in one 
 Will, I'm going to recommend Tinkercad for you,
 
 [00:29:24] Will:  
-okay?
+Okay?
 
 [00:29:24] Norm:  
 Because it's a 3D tool. It's web-based. It's free, and but even though it's 3D, and that might be useful for you to realize a physical object. You can just say, you know, your one-eighth inch ply or whatever, and make you can then turn those planes into vectors, and just say this cross section is a vector.
@@ -566,7 +566,7 @@ So I don't need. Yes, A. I do have the. I have been using the calipers a lot, bu
 Yeah.
 
 [00:30:11] Will:  
-that it'll be fine. I think.
+That it'll be fine. I think.
 
 [00:30:13] Adam:  
 All right.
@@ -680,7 +680,7 @@ It's in Atlantic City. Oh, you haven't seen Snake Eyes, Adam?
 Oh,
 
 [00:33:16] Norm:  
-okay. Choose your poison, De Palma, perfect De Palma with Nick Cage.
+Okay. Choose your poison, De Palma, perfect De Palma with Nick Cage.
 
 [00:33:21] Adam:  
 Yeah.
@@ -746,7 +746,7 @@ And I think they're slowly releasing more. My knowledge of the information about
 It's all of those movies are on Netflix in pretty much every territory, but the U.S. Apparently,
 
 [00:34:32] Norm:  
-yeah.
+Yeah.
 
 [00:34:33] Adam:  
 Oh, and my mom, by the way my mom has told me that she hasn't seen Raiders since it came out in '81. So we have a plan to watch that together.

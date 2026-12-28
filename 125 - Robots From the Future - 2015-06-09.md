@@ -47,10 +47,10 @@ it is really good. This is the trailer for the Martian, Ridley Scott's version o
 You're right.
 
 [00:01:28] Adam:  
-that's exactly how it's pronounced.
+That's exactly how it's pronounced.
 
 [00:01:29] Will:  
-you're the only one in the
+You're the only one in the
 
 [00:01:30] Norm:  
 world.
@@ -62,7 +62,7 @@ I thought if I ever met him, I'd insult him by pronouncing it that way. Nope, th
 As somebody who has a name that is worth commenting on every time you introduce yourself to someone,
 
 [00:01:41] Adam:  
-it is. I've probably talked about it before.
+It is. I've probably talked about it before.
 
 [00:01:43] Will:  
 He's used to it,
@@ -140,16 +140,16 @@ I saw that movie in theaters and walked out just weeping, like openly weeping. Y
 it's not that bad. The second time,
 
 [00:03:37] Will:  
-really,
+Really,
 
 [00:03:37] Adam:  
-yeah, I swear. And it's really worth seeing because it's an incredible technical film.
+Yeah, I swear. And it's really worth seeing because it's an incredible technical film.
 
 [00:03:41] Norm:  
 Well, speaking of Cuarón and gravity, The Martian is kind of like the anti-gravity in a sense where it's a survival story, but instead of doing it completely alone,
 
 [00:03:51] Adam:  
-yeah,
+Yeah,
 
 [00:03:51] Norm:  
 literally, it says in the trailer that that first opening line in trailer, it's about the world coming together for one man's survival. Now we've talked about The Martian a bunch. To
@@ -161,7 +161,7 @@ show, do we reveal the talking room here?
 Yes, we have a talking room. It'll be Andy Weir
 
 [00:04:06] Will:  
-this week.
+This week.
 
 [00:04:08] Adam:  
 Yes, so finally, we reached out to Andy Weir, who's local, and we had him on the talking room, and we talk extensively about The Martian. We talk a bit about the film because it was just starting; literally, it started production a week before I interviewed him. So he was he hadn't visited the set yet. Of course, there is that famous photo of him in Budapest with Matt Damon on the set. He hadn't done that yet. It's very exciting. I mean, we all read the book; we're all totally obsessed with it. And I know that like a tremendous number of tested readers and viewers went and read the book based on our recommendation. The trailer is phenomenal.
@@ -182,7 +182,7 @@ orbital mechanics,
 On many scales.
 
 [00:05:37] Adam:  
-yeah, orbital orbital mechanics, and also even down to her not exhaling as she's coming up at the end out of the water.
+Yeah, orbital orbital mechanics, and also even down to her not exhaling as she's coming up at the end out of the water.
 
 [00:05:44] Norm:  
 All right, so Adam, I presume you mean to say that unlike Gravity, Interstellar had this kind of reverence to science that well permeated throughout the film
@@ -251,7 +251,7 @@ He parts them out; it's amazing.
 And you get to see this suit that feels like a modular thing,
 
 [00:08:20] Will:  
-yeah.
+Yeah.
 
 [00:08:20] Adam:  
 And that I am super excited. Of course, I am gonna make a Martian space suit. I have to,
@@ -275,7 +275,7 @@ I'm super, super, super excited. We're going to have to bring Andy Weir back jus
 So, speaking of space,
 
 [00:09:17] Adam:  
-yes,
+Yes,
 
 [00:09:17] Will:  
 Norm and I went to DARPA Robotic Challenge this weekend. Down in
@@ -356,7 +356,7 @@ and they have contests.
 Yes,
 
 [00:11:22] Will:  
-right. So, so they issue these challenges every few years, and there's frequently more than one going on at a time. A few years ago, you probably saw a bunch of videos of cars driving around in the desert, and that was about autonomous vehicles.
+Right. So, so they issue these challenges every few years, and there's frequently more than one going on at a time. A few years ago, you probably saw a bunch of videos of cars driving around in the desert, and that was about autonomous vehicles.
 
 [00:11:32] Adam:  
 It was an amazing success that actually Google stepped in and generated Google's autonomous car division based on the two winners of that DARPA challenge.
@@ -365,7 +365,7 @@ It was an amazing success that actually Google stepped in and generated Google's
 Lots. So, so they do two sides. First, they offer a very large prize. It's like a $2 million or $3 million prize pool, depending on the challenge. But they also fund researchers at universities and even private companies give issue grants to work toward these goals. So, the idea, I think, is that you get a lot of brains working on it on in different directions, and there's some that some people that rolled into this with like $12,000 robots, some people that rolled into this with $2 million robots. Some people that loaned rolled into this with software that they'd written for loaner robots from Boston Dynamics,
 
 [00:12:13] Norm:  
-right?
+Right?
 
 [00:12:13] Will:  
 And and you get a bunch of different approaches from people, universities, and groups from around the world. So, this challenge that they were running this weekend was the finals for the search and rescue robot challenge. The I think probably the first time they've done this, but I'm not sure about that. And the final the challenge itself is a course; it's an obstacle course. So the robots start.
@@ -377,7 +377,7 @@ Robots have to be of a certain form factor.
 No,
 
 [00:12:41] Norm:  
-no,
+No,
 
 [00:12:41] Will:  
 they can be whatever.
@@ -449,7 +449,7 @@ Walk over to a door, open the door, go through the door, flip a breaker, pull a 
 Contest,
 
 [00:14:15] Will:  
-oh, it's amazing! You get a point, and the tiebreakers are done by time. Yeah. So, absolutely fascinating this whole experience,
+Oh, it's amazing! You get a point, and the tiebreakers are done by time. Yeah. So, absolutely fascinating this whole experience,
 
 [00:14:23] Norm:  
 which is it's amazing because you know when you think about the challenges that we put humans through, like in popular culture, American like the Ninja Warrior TV show,
@@ -458,7 +458,7 @@ which is it's amazing because you know when you think about the challenges that 
 Right.
 
 [00:14:32] Norm:  
-you have these guys do these incredible obstacle courses. The robots are so far removed from that. We're talking about some of the smartest roboticists in the world making robots that could barely by themselves stand up and open a door.
+You have these guys do these incredible obstacle courses. The robots are so far removed from that. We're talking about some of the smartest roboticists in the world making robots that could barely by themselves stand up and open a door.
 
 [00:14:46] Will:  
 And this is something that if you put a human through the same course, maybe three minutes, maybe four, depending on how long it took you to drive.
@@ -476,7 +476,7 @@ from our big toe to our inner
 standing,
 
 [00:15:31] Adam:  
-yes,
+Yes,
 
 [00:15:32] Will:  
 the arch of your foot serving as both a shock absorber and a rebound mechanism, so stores energy and then pushes it back up into the leg. Like the reason our bipedal walking is efficient is because the base of our brain basically does an incredible amount of math without any conscious thought whatsoever.
@@ -494,7 +494,7 @@ Oh no, but then the ones that were you know quadrupeds or more innovative design
 and it's still really difficult. So, I mean, I would have thought that some sort of centaur-like robot might be a very ideal, a four-legged with upright and two arms would be a very ideal sort of form factor.
 
 [00:16:31] Norm:  
-tractor track base with arms. And NASA JPL did experiment with a track base with two arms and a really robust like center core system. A lot of people when they watch, like they hear about the Robotic Challenge, watch the videos. They think, oh, this must be a hardware problem. It's you know we haven't figured out the perfect design for robots, and that's some of it, but it's mostly in the software.
+Tractor track base with arms. And NASA JPL did experiment with a track base with two arms and a really robust like center core system. A lot of people when they watch, like they hear about the Robotic Challenge, watch the videos. They think, oh, this must be a hardware problem. It's you know we haven't figured out the perfect design for robots, and that's some of it, but it's mostly in the software.
 
 [00:16:52] Adam:  
 So did you watch a lot of robots fall over?
@@ -509,7 +509,7 @@ Let's answer your question.
 So to answer your question, yes, lots of robots fell over. $2 million crunch like a tree. Ah. They
 
 [00:17:57] Adam:  
-did anybody succeed at the challenge?
+Did anybody succeed at the challenge?
 
 [00:17:59] Norm:  
 The winner was a South Korean team. It wasn't one of the Atlas robots, and I think they had one point higher than the Atlas robot, which is the Boston Dynamics one, owned by Google. Google and Boston Dynamics didn't actually compete. They just Donated some of their robots.
@@ -584,7 +584,7 @@ and then boom
 fascinating
 
 [00:20:05] Will:  
-right $2 million right on its side so. It was absolutely fascinating. There were a ton of other cool robots there as well. This was at the L.A. County Fairgrounds at Fairplex.
+Right $2 million right on its side so. It was absolutely fascinating. There were a ton of other cool robots there as well. This was at the L.A. County Fairgrounds at Fairplex.
 
 [00:20:15] Adam:  
 Oh, okay.
@@ -593,7 +593,7 @@ Oh, okay.
 And they had it's a racetrack among other things, and they had the four identical courses set up in front of the grandstands for the racetrack, so you could kind of move back and forth. They would be running four robots through at any given time. Then they also kind of in the intermissions because each run took an hour. There was usually 20 or 30 minutes in between runs to move the old robot on and move the next robot, move the old robot off and move the next robot on. And they would bring things like Boston Dynamics Spot out to kind of just walk,
 
 [00:20:45] Adam:  
-right?
+Right?
 
 [00:20:45] Will:  
 And those robots were incredible because they were just showing what they were good at,
@@ -611,13 +611,13 @@ Yeah. So it's like those cheetah robots that can run real fast there, and it's a
 Where you're watching one good take out of 200,
 
 [00:21:12] Norm:  
-exactly, and that's it's the same thing.
+Exactly, and that's it's the same thing.
 
 [00:21:14] Adam:  
 Unless you're watching Steph Curry make a basket,
 
 [00:21:16] Norm:  
-right? Unless, well, before the game, not during the game, yeah. Oh, oh, it's too soon.
+Right? Unless, well, before the game, not during the game, yeah. Oh, oh, it's too soon.
 
 [00:21:24] Adam:  
 It's too soon.
@@ -734,10 +734,10 @@ It might be. It's white.
 No,
 
 [00:25:16] Adam:  
-okay. Not this one. Okay. Okay. Okay. So this one was kind of interesting. Rather, it had gearing at the knuckles, so clearly a little worm drive rack and pinion gearing system out here to get. But it had a stationary thumb, like a lot of thing. But they showed someone tying a shoe with this. So,
+Okay. Not this one. Okay. Okay. Okay. So this one was kind of interesting. Rather, it had gearing at the knuckles, so clearly a little worm drive rack and pinion gearing system out here to get. But it had a stationary thumb, like a lot of thing. But they showed someone tying a shoe with this. So,
 
 [00:25:31] Unknown speaker:  
-wow!
+Wow!
 
 [00:25:38] Adam:  
 And I immediately sent that link to the Robugtix guys and said, " You're building these really complex movement algorithms, and one of the advances of the new Robugtix Spider is unlike off the shelf. Rather than using off the shelf servos, Robugtix has developed its own, which they say has so much less backlash. It's they. I don't know how little, but
@@ -776,10 +776,10 @@ But both ways, so it's not just control; it's also feedback back.
 Right, right,
 
 [00:27:26] Will:  
-right. On pressure, which it turns out really important if you don't want to accidentally crush a block of marble in your hand. Right,
+Right. On pressure, which it turns out really important if you don't want to accidentally crush a block of marble in your hand. Right,
 
 [00:27:30] Adam:  
-exactly. Thanks for that beer. Could I have another one?
+Exactly. Thanks for that beer. Could I have another one?
 
 [00:27:33] Will:  
 Shake. Oh, no, thanks. I'm good.
@@ -803,7 +803,7 @@ There's been a lot of wonderful advancement in high torque, small motor design o
 Well, so the other interesting thing that came out of this whole visit,
 
 [00:28:05] Adam:  
-yeah.
+Yeah.
 
 [00:28:05] Will:  
 Is that you know how the evolution of smartphones and the rise of smartphones and cheap ARM processors and you know IPUs and all the stuff that comes with the cell cameras has driven development of VR and quadcopters and all that stuff. A lot of the folks that we talked to here were using quadcopter voltage regulators to control the motors in their robots because they do everything. They do all the same stuff. They're cheap and they're easy to get and they're reliable.
@@ -833,7 +833,7 @@ Did you? Is your impression that we're farther along than you thought, or just w
 I think that the term robotics is so broad,
 
 [00:29:01] Adam:  
-right?
+Right?
 
 [00:29:01] Norm:  
 That in terms of like Autonomous or humanoid robots performing human tasks - they're one-year-olds. They're equivalent of one-year-olds,
@@ -875,7 +875,7 @@ as long as Will Smith is on the case, I'll feel okay about it - the other Will S
 Oh,
 
 [00:30:10] Norm:  
-he doesn't like the robots either.
+He doesn't like the robots either.
 
 [00:30:11] Adam:  
 I'm thinking of I, Robot.
@@ -890,10 +890,10 @@ Yeah, yeah. His authentic 2012 or 2010, whatever it was.
 Yeah,
 
 [00:30:19] Will:  
-yeah. I thought I was both impressed and amazed. Impressed at how far we've come, and amazed at how far we go. If you think back to like ASIMO and those early bipedal robots,
+Yeah. I thought I was both impressed and amazed. Impressed at how far we've come, and amazed at how far we go. If you think back to like ASIMO and those early bipedal robots,
 
 [00:30:31] Adam:  
-did you? So just think about ASIMO, right, in your head.
+Did you? So just think about ASIMO, right, in your head.
 
 [00:30:36] Will:  
 Yeah.
@@ -911,7 +911,7 @@ His knees are bent. He's squatting forward. He's
 Really,
 
 [00:30:58] Will:  
-yeah. There's there's people building robots that have more natural stride, because it's more efficient, and they're able to do a walking bipedal robot on like 400 watts of draw, which is amazing.
+Yeah. There's there's people building robots that have more natural stride, because it's more efficient, and they're able to do a walking bipedal robot on like 400 watts of draw, which is amazing.
 
 [00:31:06] Adam:  
 And you know the whole right because walking is actually quite efficient when you're doing it. It's that that reverse pendulum falling, grabbing big toe.
@@ -926,7 +926,7 @@ It's pretty incredible. The breaking down the mechanics of walking, which has ha
 Just the stuff that's happened with people understanding how the arch of your foot works,
 
 [00:31:40] Adam:  
-yeah,
+Yeah,
 
 [00:31:40] Will:  
 has just happened in the last four or five years.
@@ -944,13 +944,13 @@ Yeah,
 we've all used for thousands and thousands of years. So, anyway,
 
 [00:31:45] Adam:  
-have you guys talked to Ken Goldberg over at Cal?
+Have you guys talked to Ken Goldberg over at Cal?
 
 [00:31:49] Will:  
 No,
 
 [00:31:49] Adam:  
-we should have him. We should do a thing on tested on him. He's an old friend of mine from early days, but he's a wonderful roboticist.
+We should have him. We should do a thing on tested on him. He's an old friend of mine from early days, but he's a wonderful roboticist.
 
 [00:31:56] Will:  
 Cool, very cool. I think that's as good a place as any to wrap it up.
@@ -959,7 +959,7 @@ Cool, very cool. I think that's as good a place as any to wrap it up.
 All right,
 
 [00:32:00] Will:  
-you have more questions about DARPA?
+You have more questions about DARPA?
 
 [00:32:01] Norm:  
 So two things. Andy Weir Talking Room.

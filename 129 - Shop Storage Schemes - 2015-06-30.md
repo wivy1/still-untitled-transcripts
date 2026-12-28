@@ -20,7 +20,7 @@ Good morning, gentlemen.
 A little hot. You guys don't have headphones today. We're in your shop, as we usually are. It turns out
 
 [00:01:11] Adam:  
-we are.
+We are.
 
 [00:01:11] Will:  
 I think we should just jump right into it. Let's just go. We usually have a segue. We're actually let's check in on the book. You just finished Seveneves.
@@ -86,7 +86,7 @@ Zodiac, the pseudonymous books he wrote. I read all of that stuff. He's become a
 He's kind of like Danny Boyle in that each of his books is a slightly different genre. I mean, he definitely hews more toward science fiction and kind of stuff that I, as a nerd, find core. But it's like the what is it the Baroque Cycle is this sprawling historical fiction thing. I think it's the idea is if William Gibson wrote Pattern Recognition as a science fiction book that happened in the current day.
 
 [00:02:55] Adam:  
-right?
+Right?
 
 [00:03:22] Will:  
 That's a science fiction book that happened in the past. But it's he's fabulous and this is really good.
@@ -137,7 +137,7 @@ It's a great practice in any type.
 Yeah.
 
 [00:04:29] Will:  
-you should record this.
+You should record this.
 
 [00:04:32] Norm:  
 Unauthorized.
@@ -203,7 +203,7 @@ It’s based in some, there are some stretches of what is possible and what woul
 And it's the most interesting singularity I've ever I've read. So I'm not gonna. Yeah,
 
 [00:07:05] Adam:  
-yeah. I'm just gonna say that there's this point at which a central theme of the book becomes clear. That both Will and I, in our respective places, were reading it, just spontaneously burst into tears.
+Yeah. I'm just gonna say that there's this point at which a central theme of the book becomes clear. That both Will and I, in our respective places, were reading it, just spontaneously burst into tears.
 
 [00:07:15] Will:  
 It's not a good idea to burst into tears on an airplane out of nowhere. People act real weird. Flight attendants come over. You all right, sir? It's not what you're looking for.
@@ -218,7 +218,7 @@ Just think about that when you're reading, Norm.
 It is so good, so amazing. But
 
 [00:07:29] Will:  
-you've had a project going for, let's say, the better part of this year, maybe a little bit of last year. I think you initially referred to it as what your fuck drawers initiative.
+You've had a project going for, let's say, the better part of this year, maybe a little bit of last year. I think you initially referred to it as what your fuck drawers initiative.
 
 [00:07:38] Adam:  
 It's, yeah, I decided that drawers are terrible
@@ -332,7 +332,7 @@ So you can.
 It's like pyramid,
 
 [00:13:13] Norm:  
-right? So at the top, that way you can put your tools vertically,
+Right? So at the top, that way you can put your tools vertically,
 
 [00:13:18] Adam:  
 Right.
@@ -359,7 +359,7 @@ So. I ended up lining up all of these tools on a long table and labeling them in
 And most you have to bend over a little bit,
 
 [00:14:29] Adam:  
-right?
+Right?
 
 [00:14:30] Norm:  
 And it requires a deep familiarity with your tools.
@@ -368,7 +368,7 @@ And it requires a deep familiarity with your tools.
 It does.
 
 [00:14:33] Norm:  
-not only the tools but how you use them.
+Not only the tools but how you use them.
 
 [00:14:35] Adam:  
 Well, and I also labeled the shelves as it were. The shelves are pieces of hardwood that I had lying around from another project that are about two inches wide and about a third of an inch thick. I know that's not an official measurement, but 0.3 inch, 0.33 inches.
@@ -500,7 +500,7 @@ But the carts for foods in airlines that are the narrow width that fit down the 
 They’re about $250 a piece,
 
 [00:19:12] Will:  
-right? But they have a ton of little drawers in them, and you've built a couple of those that are specialized for specific things. For example, we've used the soldering.
+Right? But they have a ton of little drawers in them, and you've built a couple of those that are specialized for specific things. For example, we've used the soldering.
 
 [00:19:20] Adam:  
 Yes, I have one for electronics. I took all my electronics and was able to put them in one of those. Now, these airplane food containers. Here's the thing: they're on great casters. They lock as they need to on the airplane. They're awesome, and $250 is a total deal. But here's what you need to know: the drawers suck
@@ -710,7 +710,7 @@ You can open an Otis. You can open a.
 Is there a drawer material like a lining material where you can just stab, like as opposed to laser cutting, just like some type of foam?
 
 [00:27:40] Will:  
-some sort of hard foam or something?
+Some sort of hard foam or something?
 
 [00:27:41] Adam:  
 I don't not that I know of. I mean, there very well might be, but not that I've seen. I really like the drawer liner that stuff that sort of looks like an open weave sort of foam rubber.

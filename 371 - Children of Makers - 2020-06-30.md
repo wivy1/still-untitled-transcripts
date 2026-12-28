@@ -167,7 +167,7 @@ I mean, that that that it's impossible to overestimate how important that artist
 Engage with them. I think there's, I think when we shop for a lot of things online, like you know, whether it's on eBay or even an Etsy store, right? If you go to someone's online store, an artist store, and you buy something from them, if it's transactional, yes, but I think we feel inhibited to. Engage with the artists on a personal level the way we would be naturally willing to do that in person at a convention the welcoming table and that's completely artificial there's no reason why the artist wouldn't love a nice Twitter message or an email
 
 [00:09:18] Adam:  
-oh no it's totally true but also it's very platform specific so you know most of everyone buys stuff through eBay and as I've said many times eBay doesn't want you the seller and the buyers to communicate they want to make that as high friction as possible whereas Etsy and I said this a couple of weeks ago during a piece to camera and Etsy actually wrote to us and said yeah you got the core of what we're about because I said Etsy is really they engender that conversation they want the makers and the purchasers to have a relationship and that relationship is so so wonderful I mean so it's it is very platform specific and when you engender that that that That notch past transactional, you get some really exciting things.
+Oh no it's totally true but also it's very platform specific so you know most of everyone buys stuff through eBay and as I've said many times eBay doesn't want you the seller and the buyers to communicate they want to make that as high friction as possible whereas Etsy and I said this a couple of weeks ago during a piece to camera and Etsy actually wrote to us and said yeah you got the core of what we're about because I said Etsy is really they engender that conversation they want the makers and the purchasers to have a relationship and that relationship is so so wonderful I mean so it's it is very platform specific and when you engender that that that That notch past transactional, you get some really exciting things.
 
 [00:10:06] Norm:  
 Yeah, I think it's a fear of liability, right? Like eBay, because they're processing so many transactions, they've built their communication system to service customer service, right? Like they think of their sellers as businesses and the shoppers as pure customers, and the communication tools are to solve the problem of a delivery not happening.
@@ -197,7 +197,7 @@ Oh, my God, updates.
 I remember. I remember downloading some bootleg MP3s from like your board recordings of a concert, and it took 14 hours to get 40 minutes worth of incredibly low bit rate MP3s. Those were the days.
 
 [00:11:49] Norm:  
-we're talking about movies that are 25 years old. We're talking about reminiscing about the good old days of creating HTML. This is nothing makes us feel older.
+We're talking about movies that are 25 years old. We're talking about reminiscing about the good old days of creating HTML. This is nothing makes us feel older.
 
 [00:11:56] Will:  
 Yeah, you guys should come on the Tech Pod. This is what we do. This is our bread and butter.
@@ -311,7 +311,7 @@ Our schools haven't been naturally competitive. Like our schools are very much a
 But schools are really competitive, and parents get really competitive about their kids and about their kids' achievements. That's
 
 [00:17:47] Norm:  
-oh no no I get that like the parents side, but does that pass on to like I have no sense like the fear is that the kids themselves like we can deal with the parents like ignoring that, but you know when a kid is at school. Is the culture of education these days, you know, the kids competing against each other? Are they naturally competitive because of how what they see?
+Oh no no I get that like the parents side, but does that pass on to like I have no sense like the fear is that the kids themselves like we can deal with the parents like ignoring that, but you know when a kid is at school. Is the culture of education these days, you know, the kids competing against each other? Are they naturally competitive because of how what they see?
 
 [00:18:07] Will:  
 We don't get that in our school, but we're in a kind of unique school situation in that we're in a parent participation school, and I don't think we do grades until after third grade. Like, we're like it's not like you are getting A's and B's and C's; you are just getting proficiencies.
@@ -341,7 +341,7 @@ oh yeah
 he will become right there. No, no,
 
 [00:19:45] Adam:  
-no, but that
+No, but that
 
 [00:19:46] Norm:  
 doesn't happen. I mean I, I realize it's not going to happen for years and years. And then when I think about myself. Like the thing, I didn't become the person I was, really until I found my people.
@@ -374,7 +374,7 @@ That we that that I I I didn't I would never have guessed before having kids
 so I'll tell you a funny story about the maker dad thing so I, years ago I was on the cover of Wired magazine for an issue that was about maker parenting
 
 [00:21:38] Will:  
-yeah
+Yeah
 
 [00:21:38] Adam:  
 and after the issue came out a good friend of mine who has three amazing kids four amazing kids wrote to me and he was like thanks for making me feel like a dumb bad dad with all your incredible projects you did with your kids and I was like dude let me tell you. The article was literally all three things I have done with my kids. There's no more than that. I have done three maker projects with my kids, and I wrote about them, and that was it. Like there is no like that's not the tip of the iceberg. That's the whole iceberg.
@@ -470,7 +470,7 @@ I so this is like so. My father told me is when I was a kid, he had a bad relati
 Guys,
 
 [00:29:34] Will:  
-yes,
+Yes,
 
 [00:29:34] Adam:  
 I have to run. Oh,

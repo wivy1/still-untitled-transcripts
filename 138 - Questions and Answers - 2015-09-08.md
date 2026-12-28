@@ -77,7 +77,7 @@ Assless chaps is it's redundant.
 All chaps
 
 [00:03:25] Will:  
-are assless.
+Are assless.
 
 [00:03:26] Adam:  
 This is true. But when you're getting an assful,
@@ -170,7 +170,7 @@ You have some questions.
 I do have. I have many questions. I mean,
 
 [00:06:59] Adam:  
-maybe I have answers.
+Maybe I have answers.
 
 [00:06:59] Will:  
 You mean for the podcast or just in general?
@@ -179,13 +179,13 @@ You mean for the podcast or just in general?
 Well, I must have said this on the podcast back when RadioShacks RadioShack is no longer
 
 [00:07:08] Will:  
-right. No, they're all gone now.
+Right. No, they're all gone now.
 
 [00:07:09] Adam:  
 So back when.
 
 [00:07:10] Will:  
-some of them are Sprint stores.
+Some of them are Sprint stores.
 
 [00:07:11] Adam:  
 Back when they were, it's a shame, you know, because I really need a place I can spend $10 for a CD-ROM.
@@ -242,7 +242,7 @@ and was just a totally superficial. Spill like here's a corner, there's a corner
 a modern MacBook, it's all battery, right? There's a little tiny motherboard, a whole lot of battery, and the battery only has a couple of places where anything can get on it. So
 
 [00:08:59] Adam:  
-it's true.
+It's true.
 
 [00:08:59] Will:  
 You should get your laptop Liquipel. Liquipel is a water repellent nano coating.
@@ -251,7 +251,7 @@ You should get your laptop Liquipel. Liquipel is a water repellent nano coating.
 Okay,
 
 [00:09:06] Will:  
-you can send it off.
+You can send it off.
 
 [00:09:06] Adam:  
 I'm going to get the next one done that way.
@@ -281,7 +281,7 @@ I've heard we've talked about The Martian a lot on this Still Untitled, and this
 Very very excited. Wait, I also actually I want to take the opportunity. So very very excited. I must say, in the book, it's about chapter six or seven that you cut back to Earth, and it's only then that you realize, holy cow, this of course this would be a Global event,
 
 [00:10:47] Will:  
-oh yeah!
+Oh yeah!
 
 [00:10:47] Adam:  
 It would be so important, and that's when I mean that's where some of the real emotion of the book happens, and the trailer feels like it accurately communicates that as well.
@@ -290,7 +290,7 @@ It would be so important, and that's when I mean that's where some of the real e
 Well, the thing that's amazing about that cut we've talked about this at length, so I am not going to go into it. But you get the feeling that you are part of one of the 7 billion people on Earth who want him to live,
 
 [00:11:07] Adam:  
-right?
+Right?
 
 [00:11:07] Will:  
 Right. The book does that really well.
@@ -380,10 +380,10 @@ Is the fiction section, which is sorted alphabetically by author, and the two ha
 Now, Delicious, you can just take a picture of the cover, and if Amazon has that edition anywhere in there, if it's not more than 40 years old,
 
 [00:14:30] Adam:  
-well, so I do have a fair number that are.
+Well, so I do have a fair number that are.
 
 [00:14:32] Will:  
-that might work. It might help a little bit.
+That might work. It might help a little bit.
 
 [00:14:34] Adam:  
 All right, so there's another answer.
@@ -464,7 +464,7 @@ I said it's. I said, I put together a pilot's uniform for our episode about plan
 There’s reasons for that. If you've seen [unclear: Captain again],
 
 [00:15:44] Adam:  
-yes, there's totally reasons. And he goes, " Was there any part you couldn't find?" And I was like, " I couldn't get the stripes for the shirt." And he went, and he gave me his shirt.
+Yes, there's totally reasons. And he goes, " Was there any part you couldn't find?" And I was like, " I couldn't get the stripes for the shirt." And he went, and he gave me his shirt.
 
 [00:15:54] Will:  
 That's awesome!
@@ -494,7 +494,7 @@ No, you've seen the Jimmy Kimmel sketch, right?
 No,
 
 [00:16:08] Adam:  
-oh, way, way, way, way, way, way back. I think it's during the Man Show. Kimmel and Adam Carolla put on pilots' uniforms and sat in a hotel bar and got shit faced.
+Oh, way, way, way, way, way, way back. I think it's during the Man Show. Kimmel and Adam Carolla put on pilots' uniforms and sat in a hotel bar and got shit faced.
 
 [00:16:17] Will:  
 Oh no!
@@ -503,7 +503,7 @@ Oh no!
 No, and
 
 [00:16:19] Will:  
-oh no!
+Oh no!
 
 [00:16:20] Adam:  
 Yeah, yeah, and their whole point was to go, just to repeatedly do this. All right, we gotta get going. Let's go. It's time to fly. And then the best is people kept going. What airline are you flying?
@@ -518,7 +518,7 @@ Sorry. Next question.
 Don says, " Hey guys, I'm looking to do some projects that require a lot of sanding, but I live in a New York City apartment without access to a yard or garage. Do you have any suggestions for dust management in a small enclosed space? Also, do you have suggestions for small reciprocating saw like the one Norm and Frank used to cut their vacuum form shadow shadow stormtrooper pieces that weren't driven that aren't driven by compressed air? The electrical ones seem too big for small work. Thanks. Always be testing. Ah,
 
 [00:17:13] Adam:  
-okay. Um,
+Okay. Um,
 
 [00:17:15] Will:  
 so we answered this question. This is only a test, so I'm interested to see what your response is because we told him don't sand inside a small apartment in New York.
@@ -554,13 +554,13 @@ So when you're sanding, you're going to create two kinds of dust. You're going t
 Like the fines that kind of go up,
 
 [00:18:44] Adam:  
-yeah, the really fine stuff. The fine stuff that goes in the air. Is the stuff you have to worry about.
+Yeah, the really fine stuff. The fine stuff that goes in the air. Is the stuff you have to worry about.
 
 [00:18:49] Unknown speaker:  
 Yeah. Yeah. Yeah.
 
 [00:18:50] Adam:  
-the stuff that falls down? You don't have to worry about that. You just need to put down a you know.
+The stuff that falls down? You don't have to worry about that. You just need to put down a you know.
 
 [00:18:54] Will:  
 You can use a cutting mat or a piece of plastic or whatever.
@@ -797,7 +797,7 @@ And then they get up and leave, and I think I remember the camera leaving too. I
 There’s a language of film. This is the thing I was going to say is that there’s a language of film. Part of it is just you watch a ton of movies, but part of it is once you understand that a Dutch angle means that there should be some tension in the scene,
 
 [00:28:07] Adam:  
-right? Yeah, that was a recent one.
+Right? Yeah, that was a recent one.
 
 [00:28:08] Will:  
 It was a good one. Yeah, yeah. Then you start looking at things completely differently, and you understand the authorial intent more or directorial intent more. I guess the other like I want a book that's basically like film school 101, like the stuff that you should learn in the first year of film school. That that because if once you know that Chekhov's gun is a concept for screenwriters, right?
@@ -839,7 +839,7 @@ Right.
 Like if you want to, The Godfather is a great example of a thing that is that people have written millions of words on at this point. Right. And you can dig deep, and there's a lot of interesting symbolism there because Coppola was
 
 [00:30:13] Adam:  
-right. Or Blade Runner or Casablanca or I mean, you know, if you choose a movie that you have great affection for, you'll be more interested in watching it. Yeah. One of the great afternoons I ever spent was I hadn't seen Casablanca until about 10 years ago.
+Right. Or Blade Runner or Casablanca or I mean, you know, if you choose a movie that you have great affection for, you'll be more interested in watching it. Yeah. One of the great afternoons I ever spent was I hadn't seen Casablanca until about 10 years ago.
 
 [00:30:27] Will:  
 Wow.
@@ -875,7 +875,7 @@ Right, right, right.
 Which is definitely Norm and I. That's happened to Norm and I talking about technology for 10 years on podcasts.
 
 [00:32:00] Adam:  
-right, and it's an acquired skill, so it's not something you are ever done with. So my thing is my suggestions would be in short, TLDR.
+Right, and it's an acquired skill, so it's not something you are ever done with. So my thing is my suggestions would be in short, TLDR.
 
 [00:32:09] Will:  
 Yeah.
@@ -893,7 +893,7 @@ Really great. The History of Film the documentary series is really worth watchin
 You have to internalize it. Yeah, yeah,
 
 [00:32:59] Adam:  
-exactly. I think that will almost.
+Exactly. I think that will almost.
 
 [00:33:02] Will:  
 I think that's good. Yeah. What did you like Hugo?

@@ -32,7 +32,7 @@ It is,
 yeah,
 
 [00:00:11] Norm:  
-absolutely is, and
+Absolutely is, and
 
 [00:00:13] Will:  
 the new decade.
@@ -53,7 +53,7 @@ It was great.
 Yeah,
 
 [00:00:21] Norm:  
-yeah.
+Yeah.
 
 [00:00:21] Will:  
 We're in prime Christmas years now.
@@ -191,7 +191,7 @@ Ours does this thing. It took us a long time to find the. I grew up on a Christm
 Blasphemy.
 
 [00:02:05] Will:  
-yeah. But also, it means I never have to go to another tree lot again, which is fine. And ours does this thing; it has a like a stiletto connector.
+Yeah. But also, it means I never have to go to another tree lot again, which is fine. And ours does this thing; it has a like a stiletto connector.
 
 [00:02:15] Adam:  
 Yeah.
@@ -227,7 +227,7 @@ Yeah. There's a neighborhood south of San Francisco. I want to say it's like Che
 Or not necessarily, but there and there are Fair Oaks, a little street here between Mission and Noe Valley, does they close down and have great Christmas and Halloween,
 
 [00:03:08] Norm:  
-right?
+Right?
 
 [00:03:08] Adam:  
 Right. Shrader over in Cole Valley closes down for at least Halloween. I don't know about Christmas.
@@ -248,7 +248,7 @@ where do they store that stuff? I
 he said he has multiple storage units. There was a story in the Chronicle about him a few years ago.
 
 [00:03:37] Will:  
-How we found out about it, yeah. but it was it just looked like a nightmare to set up and take down. I was just looking. I was like, this is like a solid 10 days of work. It looks like
+How we found out about it, yeah. But it was it just looked like a nightmare to set up and take down. I was just looking. I was like, this is like a solid 10 days of work. It looks like
 
 [00:03:47] Norm:  
 Don’t take it down.
@@ -272,7 +272,7 @@ about Matt
 Haughey and Wave were tweeting about them.
 
 [00:04:02] Will:  
-Twinkle, I think is what.  they’re called.
+Twinkle, I think is what  they’re called.
 
 [00:04:03] Adam:  
 So apparently, you put the string on your tree, and then you turn it on, and you're controlling it via Bluetooth while pointing your phone at it, so your phone can figure out where each light is.
@@ -287,7 +287,7 @@ and then animate shit across the front of your tree.
 We talked about it on TechPod a couple weeks ago. They, yeah, they, you hold the phone up and it addresses each one individually,
 
 [00:04:23] Adam:  
-right?
+Right?
 
 [00:04:23] Will:  
 And you do it, I think, from multiple sides, so it gets a 3D space.
@@ -302,13 +302,13 @@ It was. It seemed like the video made it look very fast. I did not spend $300 on
 That difficult of a problem.
 
 [00:04:34] Will:  
-It shouldn't be that difficult. of a problem.
+It shouldn't be that difficult of a problem.
 
 [00:04:35] Norm:  
 All you do is either blinking at a certain speed or just they know what the arrangement is. Yeah.
 
 [00:04:40] Will:  
-Well, the hard part is figuring out where the light is in 3D space, not figuring out which light. is which.
+Well, the hard part is figuring out where the light is in 3D space, not figuring out which light is which.
 
 [00:04:44] Norm:  
 That's why you have to do multiple sides.
@@ -404,7 +404,7 @@ like 200, or
 200. But I came home from the police station and I was typing up a tweet that was going to announce to Land Cruiser owners the countrywide, " Hey, here's my engine number, my VIN number. This Land Cruiser is stolen. Keep an eye out for it." And I felt fairly confident I would see my cruiser again,
 
 [00:07:25] Will:  
-yeah,
+Yeah,
 
 [00:07:25] Adam:  
 because this isn't a huge community. These are fairly rare pieces. And as I was typing this up, I had just gotten to the end of the first tweet, and I was adding to the second tweet to the tweet thread
@@ -413,7 +413,7 @@ because this isn't a huge community. These are fairly rare pieces. And as I was 
 Building the storm.
 
 [00:07:38] Adam:  
-when my doorbell rang.
+When my doorbell rang.
 
 [00:07:39] Will:  
 Yeah,
@@ -455,10 +455,10 @@ Yeah, some of them. Some of them are up in. There's one up in Bernal.
 Okay,
 
 [00:08:13] Adam:  
-right. And there's
+Right. And there's
 
 [00:08:15] Will:  
-wow.
+Wow.
 
 [00:08:15] Adam:  
 Yeah, so there's another over near the Presidio, and this one is off of Diamond Street, up above Glen Park, the bottom of Glen Park, where the grocery store is
@@ -479,7 +479,7 @@ and they had driven my cruiser up there and gotten it stuck at about a 30 degree
 It was. It had rained a lot,
 
 [00:08:49] Adam:  
-Yeah. and to their credit, they had ground the wheels deep, deep. The thing was resting on its drive system on the drivetrain.
+Yeah. And to their credit, they had ground the wheels deep, deep. The thing was resting on its drive system on the drivetrain.
 
 [00:08:57] Norm:  
 So why? I mean. And we'll get to what happened after, but why was this the route, and why did it end up there?
@@ -692,7 +692,7 @@ We are super Broadway nerds for this show.
 For example, the first time it came through San Francisco, it was then the Chicago Hamilton, who then went on tour for us, and then this technically is a tour they call it the And Peggy tour, and it started last February in San Francisco, and they kept on extending it, so it's now going through end of May. But the company does swap out. Some of the performers.
 
 [00:15:18] Will:  
-yes, and I think the show that I saw was one of the last with the brunt of that cast on Sunday, and then they split up and are going different ways.
+Yes, and I think the show that I saw was one of the last with the brunt of that cast on Sunday, and then they split up and are going different ways.
 
 [00:15:26] Adam:  
 Terrific cast!
@@ -710,7 +710,7 @@ Very first time.
 and you are familiar with the libretto.
 
 [00:15:37] Will:  
-I have listened to the original cast recording. I don't know Spotify would probably tell you at least hundreds, maybe thousands. of times.
+I have listened to the original cast recording. I don't know Spotify would probably tell you at least hundreds, maybe thousands of times.
 
 [00:15:45] Adam:  
 Okay, so that to me that's the best way to see it.
@@ -746,7 +746,7 @@ but nothing prepared me for how beautiful Hurricane is as a piece of choreograph
 Well, I mean, that's there is so much,
 
 [00:17:03] Adam:  
-yeah.
+Yeah.
 
 [00:17:03] Will:  
 And King George makes appearances up in the eaves to mock at key moments throughout. The I wasn't prepared for how dynamic having the turntables. Would make the performance and have them able to do walk and talks and things like that, and how they shift from two perspectives of the story as they go.
@@ -899,7 +899,7 @@ it's not a con until you don't pay ever.
 Right,
 
 [00:21:07] Adam:  
-right. So he's leveraging this to pay for that, to pay for this. He owes all this money.
+Right. So he's leveraging this to pay for that, to pay for this. He owes all this money.
 
 [00:21:11] Norm:  
 And is it stressful because of the situations he's put in, or because of the way he exudes anxiety, or deals with it?
@@ -908,7 +908,7 @@ And is it stressful because of the situations he's put in, or because of the way
 All of the above. Also, basketball player Kevin Garnett,
 
 [00:21:22] Will:  
-yeah,
+Yeah,
 
 [00:21:22] Adam:  
 has a significant cameo as one of the main characters and plot drivers, and he's amazing.
@@ -1103,7 +1103,7 @@ I mean, it's. I guess it's tough for dudes to talk about Little Women.
 No, it's not. It's a fantastic movie.
 
 [00:24:58] Norm:  
-It's fantastic, and I cried at it. throughout.
+It's fantastic, and I cried at it throughout.
 
 [00:24:59] Adam:  
 Everyone's amazing in it.
@@ -1130,7 +1130,7 @@ Agreed, agreed. The performances are across the board incredible. The actress th
 marrying Laurie,
 
 [00:25:47] Adam:  
-yeah,
+Yeah,
 
 [00:25:47] Norm:  
 So Amy.
@@ -1337,7 +1337,7 @@ Well, You're just tense.
 Yeah, you’re just tense. Why am I feeling this? And then maybe they realize, oh wow, this is single shot, like Birdman was. But if you go in knowing that, and you have worked in film or any type of production, you're looking for the cuts,
 
 [00:29:38] Adam:  
-right? Right. Right.
+Right? Right. Right.
 
 [00:29:39] Norm:  
 You're looking for the time.
@@ -1349,7 +1349,7 @@ Yeah, you're looking for the fades,
 and there are many times where it's completely seamless,
 
 [00:29:44] Adam:  
-right?
+Right?
 
 [00:29:44] Norm:  
 But it's the technical cuts, which are the amazing technology they have, and like the way they move cameras from Steadicam to then to a vehicle to then like in the ways that they can pan around a person.
@@ -1388,7 +1388,7 @@ Adam Savage. I'm Joe Director.
 Shows how tough that this
 
 [00:30:38] Adam:  
-yeah yeah
+Yeah yeah
 
 [00:30:38] Norm:  
 this attempt is, and they do. There's a trick here and there, like I will. It's not a spoiler to say like not the whole thing doesn't happen in two hours. There is one cut in the middle that they achieve with a blackout.
@@ -1439,10 +1439,10 @@ and the first I would say 10 minutes is them working through these walking throu
 Right, right,
 
 [00:33:03] Norm:  
-yeah, right. Like the war is is not nonstop fighting. Like people are just some of just for days and weeks waiting in the foxhole for the next engagement,
+Yeah, right. Like the war is is not nonstop fighting. Like people are just some of just for days and weeks waiting in the foxhole for the next engagement,
 
 [00:33:12] Adam:  
-right?
+Right?
 
 [00:33:12] Norm:  
 And you're never prepared for it, and so when suddenly they're being shot at. It's it's like a slap punch.
@@ -1571,7 +1571,7 @@ Leonardo DiCaprio
 played by Leonardo DiCaprio was very much in the John Wayne school of Western acting,
 
 [00:38:50] Adam:  
-right?
+Right?
 
 [00:38:50] Will:  
 And to have him come in or his proxy come in and make Bruce Lee seem like a chump was profoundly uncool.
@@ -1589,7 +1589,7 @@ Zoe Bell, amazing,
 wonderful,
 
 [00:39:03] Adam:  
-totally amazing. And I loved seeing Luke Perry show up in his last movie role. And I don't know if you read this, but Brad Pitt and Leonardo DiCaprio have done interviews where they talked extensively in multiple interviews about. How over the moon they were to meet their icon of cool, Luke Perry, because they were effectively kids when he was coming up. Right, he's older than them, and they were like he was it in the early '90s, man.
+Totally amazing. And I loved seeing Luke Perry show up in his last movie role. And I don't know if you read this, but Brad Pitt and Leonardo DiCaprio have done interviews where they talked extensively in multiple interviews about. How over the moon they were to meet their icon of cool, Luke Perry, because they were effectively kids when he was coming up. Right, he's older than them, and they were like he was it in the early '90s, man.
 
 [00:39:32] Will:  
 Right, because what Thelma Louise was like 1988 or something.
@@ -1724,7 +1724,7 @@ And then they took they found like old stuff he did when he was like doing opera
 Wow, wow,
 
 [00:42:48] Norm:  
-yeah, kind of crazy. And then my name is Dolemite.
+Yeah, kind of crazy. And then my name is Dolemite.
 
 [00:42:52] Adam:  
 Oh, that’s really great.
@@ -1751,7 +1751,7 @@ Dreamgirls.
 Dream Showgirls is a different thing, Adam.
 
 [00:43:33] Adam:  
-Showgirls is also a masterpiece, but for totally different. reasons.
+Showgirls is also a masterpiece, but for totally different reasons.
 
 [00:43:35] Will:  
 Not intentionally, though. I don't think. Can we talk about Mandalorian for just a moment?
@@ -1775,7 +1775,7 @@ that's the fourth,
 fourth. Okay,
 
 [00:43:55] Adam:  
-yeah,
+Yeah,
 
 [00:43:55] Will:  
 it started to open up for me. I was like, okay, I'm kind of in for this. And then episodes, I was up and down. Like the sniper episode, I could give or take. The prison breakout episode, I thought was incoherent in a lot of important ways. We don't need to get into why.
@@ -1796,7 +1796,7 @@ The cold open of that last episode with the two scout troopers there with Baby Y
 I.
 
 [00:44:18] Will:  
-is the best piece of Star Wars I've seen in a decade. I think,
+Is the best piece of Star Wars I've seen in a decade. I think,
 
 [00:44:21] Adam:  
 and that that last episode was directed by Taika Waititi.

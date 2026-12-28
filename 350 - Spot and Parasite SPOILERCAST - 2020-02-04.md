@@ -107,7 +107,7 @@ I can. The book is one of my like in like the new journalism. Tom Wolfe, Ken Kes
 You know, I.
 
 [00:02:49] Will:  
-it is riveting.
+It is riveting.
 
 [00:02:50] Adam:  
 I didn't read it until Jen Schachter told me to read it. And by the way, in the movie, when they're walking down that long hallway. You know where that was shot?
@@ -137,10 +137,10 @@ It's where Revision Three used to be.
 Oh yeah, I know that. Yeah,
 
 [00:03:29] Adam:  
-yeah, yeah. So
+Yeah, yeah. So
 
 [00:03:29] Will:  
-wow,
+Wow,
 
 [00:03:29] Adam:  
 yeah,
@@ -149,7 +149,7 @@ yeah,
 that's amazing. I've been there. I walked down that hallway
 
 [00:03:33] Adam:  
-exactly. Yes, you have.
+Exactly. Yes, you have.
 
 [00:03:34] Will:  
 Oh, I am so excited,
@@ -206,7 +206,7 @@ that was a good segue. Wasn't on purpose?
 No, it was on purpose. Come on,
 
 [00:04:28] Will:  
-wow!
+Wow!
 
 [00:04:29] Norm:  
 Hey, we teased this last week when we recorded the last episode, but we have a Boston Dynamics Spot robot.
@@ -302,7 +302,7 @@ I don't think there's any lidar. Actually, it's infrared light.
 It's bounce back
 
 [00:07:19] Norm:  
-right? So it's very much like the Microsoft Kinect or the Intel RealSense cameras, and it has an array of those all around. So that's where I think the magic in it is how easily it lets you control it, direct it without having to think about things like obstacles.
+Right? So it's very much like the Microsoft Kinect or the Intel RealSense cameras, and it has an array of those all around. So that's where I think the magic in it is how easily it lets you control it, direct it without having to think about things like obstacles.
 
 [00:07:37] Adam:  
 What if it bumps into this thing? How's it going to make it over that obstacle?
@@ -311,7 +311,7 @@ What if it bumps into this thing? How's it going to make it over that obstacle?
 When you were showing it to me, and you just tapped on a section of the floor from your shop end of the shop to like by the pool table,
 
 [00:07:47] Adam:  
-yeah,
+Yeah,
 
 [00:07:47] Will:  
 and it just was like, okay, I got this, and walked over there, and kind of shimmyed over to the left to avoid an obstacle, and then walked around, and then got to where it was supposed to be, and then you did the same thing by backing it up, and I was just like, oh. Okay, this works better than I expected.
@@ -419,13 +419,13 @@ It really is.
 because they don't have to worry about the engineering when they're coming up with those stories,
 
 [00:12:03] Adam:  
-right? So we're taking a piece of it's like science fiction and the real world have intersected in a really thrilling way.
+Right? So we're taking a piece of it's like science fiction and the real world have intersected in a really thrilling way.
 
 [00:12:11] Norm:  
 And you saw it in the video. I don't know if I mean it must have been intentional, but the way when any of us operated, our natural inclination is try to puppet it. Like their spot has a head tilt, and I don't know, it has a functional purpose in terms of the way the legs can move and move around things. But we all want to kind of give it that head tilt,
 
 [00:12:31] Adam:  
-yeah,
+Yeah,
 
 [00:12:31] Norm:  
 and have it like perch up and sit, and that's some of the most fun we've had so far.
@@ -512,7 +512,7 @@ I watched most of Rififi the original heist film, which is a French New Wave fil
 Ooh.
 
 [00:15:25] Adam:  
-yeah, no, it's this is it's you're watching something really special, and you see so many movies have borrowed from this since then, from the bank job with Jason Statham to Ocean's, the Ocean's films.
+Yeah, no, it's this is it's you're watching something really special, and you see so many movies have borrowed from this since then, from the bank job with Jason Statham to Ocean's, the Ocean's films.
 
 [00:15:38] Will:  
 I so I haven't before we go on about criterion. I have real concerns about the apps built into TVs, especially on like low end models that are priced at an incredibly low low price range.
@@ -557,7 +557,7 @@ It's been spectacularly successful for them, and
 oh, good,
 
 [00:16:49] Adam:  
-yeah, it has. It's been really, really stunning. And seriously, if you're wondering whether you should sign up for Criterion, you do. It's a stunning film education in a channel with beautiful prints. Really like it's just great. It's like I'm just cracking the surface of it now.
+Yeah, it has. It's been really, really stunning. And seriously, if you're wondering whether you should sign up for Criterion, you do. It's a stunning film education in a channel with beautiful prints. Really like it's just great. It's like I'm just cracking the surface of it now.
 
 [00:17:07] Will:  
 I didn't know it was live yet, so I'm going to go sign up as soon as we go as soon as I get home.
@@ -587,7 +587,7 @@ Well, and Bong Joon Ho has is interviewed a bunch on in different things on this
 I know.
 
 [00:17:35] Will:  
-that was exceptional. Really, really seamless.
+That was exceptional. Really, really seamless.
 
 [00:17:38] Adam:  
 We've been wanting to talk about Parasite for weeks, and the holdout has been
@@ -689,7 +689,7 @@ No, no, we'll get to the spoilers. The movie, undoubtedly, I mean, it's not a ho
 But wait, wait, wait! Just before we even get to spoilers, even talking generally about the film is a tiny bit of a spoiler. I would recommend that if you really are excited about seeing it, maybe turn this off now,
 
 [00:20:47] Norm:  
-yeah,
+Yeah,
 
 [00:20:47] Adam:  
 because the less you know, the more thrilling the film is to be sure. And I can't wait to watch it a second time because I am sure it's a wholly different experience.
@@ -710,7 +710,7 @@ Yeah.
 Like. Also, they live under people, but and and writers they he he wrote it you know and embrace that and it's heavy handed enough
 
 [00:21:25] Adam:  
-yeah
+Yeah
 
 [00:21:26] Norm:  
 but there's still so many layers to pull back
@@ -857,7 +857,7 @@ I was gonna say like a '70s, like a '70s,
 like an Alan Pakula film, or something like that.
 
 [00:24:45] Will:  
-yeah, yeah, yeah. Whereas the other the expensive home is shot almost like the Island, like not like a Michael Bay film, but you know how the island had that whole golden hour the whole thing felt like it was shot in the golden hour. It's a terrible.
+Yeah, yeah, yeah. Whereas the other the expensive home is shot almost like the Island, like not like a Michael Bay film, but you know how the island had that whole golden hour the whole thing felt like it was shot in the golden hour. It's a terrible.
 
 [00:24:59] Adam:  
 Ewan McGregor film?
@@ -1004,7 +1004,7 @@ And that scene lasts like 10 times longer than I could take.
 So long.
 
 [00:27:59] Adam:  
-it is like the basement scene from * Inglourious Basterds*. That's what it's like.
+It is like the basement scene from * Inglourious Basterds*. That's what it's like.
 
 [00:28:03] Will:  
 Yeah,
@@ -1145,7 +1145,7 @@ Yeah.
 At this point, I'm thinking, oh, I'm watching The Sting,
 
 [00:32:29] Adam:  
-right?
+Right?
 
 [00:32:30] Will:  
 Right. I'm thinking, oh, this is gonna this is like a heist that's gonna wrap around itself, and some stuff's gonna happen, and it's gonna be a lovable romp through
@@ -1199,7 +1199,7 @@ This is true.
 Yeah,
 
 [00:33:50] Adam:  
-yeah,
+Yeah,
 
 [00:33:50] Will:  
 and then you're like, oh man, this.
@@ -1277,10 +1277,10 @@ making a super big mess, yeah,
 and breaking bottles, stealing booze, the whole thing,
 
 [00:35:33] Adam:  
-yeah,
+Yeah,
 
 [00:35:34] Norm:  
-right, and then the housekeeper comes back.
+Right, and then the housekeeper comes back.
 
 [00:35:37] Adam:  
 The doorbell rings, and it's the housekeeper who they've gotten rid of because of her garlic allergy
@@ -1499,7 +1499,7 @@ that actually happens in this movie. There we go. That's just look. I don't thin
 And as batshit it is, the what's important about this film. Is the subtext that slowly surfaces the relationship between the father the Kim father and the Park father? How those bonds, like that relationship, is you see what's beneath the surface,
 
 [00:40:42] Adam:  
-yeah.
+Yeah.
 
 [00:40:42] Norm:  
 And he reveals what's beneath the surface, and it's so unsettling. And it's you know it's a face of society.

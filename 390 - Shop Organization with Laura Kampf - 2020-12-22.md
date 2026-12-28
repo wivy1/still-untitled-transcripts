@@ -38,7 +38,7 @@ Oh, okay. So we I participated a little bit in an amazing thing you did last wee
 It was fantastic. Yeah, I was asked to build something spectacular, and my neighbor is a scrap scrapyard guy, so he brought me a huge motor a couple weeks ago. And I wanted to do something with this motor. It has 2.8 horsepower, so it's like three phase. It's very, very powerful, very, very awesome. And then I played around with lights and fire and all these things. And eventually, I remembered that if you put steel wool on fire and you spin it around, or you expose it to oxygen, it just sparks and lights up like crazy. So I basically built this huge propeller for the motor that has a big cage that I could pack with probably half a kilo of steel wool, and then spin it around. And it was more impressive and intense than I anticipated. To be honest.
 
 [00:01:39] Adam:  
-it was so beautiful to watch it go. And you did three runs on the live feed, and on the last one, you had stuffed the container full of steel wool, and you eventually got that to lit, and it was shocking, even on like the 10 frames per second webcam I was looking at. It was. Spectacular!
+It was so beautiful to watch it go. And you did three runs on the live feed, and on the last one, you had stuffed the container full of steel wool, and you eventually got that to lit, and it was shocking, even on like the 10 frames per second webcam I was looking at. It was. Spectacular!
 
 [00:01:59] Laura:  
 Yes, it was big, and it didn't stop. Like I, I did some tests with a little bit of steel wool, and it would light up for maybe 10, 15 seconds. And the last one we did, I think it was going for a minute or something. It just didn't stop.
@@ -356,7 +356,7 @@ It's a lovely scene regarding the organization. It's a lovely scene at Tom Sachs
 But I think that also comes from him having a big team. You know. If you have to micromanage everybody, where's the slit screw, a slit screw or flathead screwdriver? Blah blah blah. You would lose your mind. So he has to have a good system when more than two people work on a project, and it still has to look like one person did it. There has to be systems in place. It's really cool.
 
 [00:24:16] Adam:  
-that whole area on the main floor where he stores all the paints and the expendable that like shopping.
+That whole area on the main floor where he stores all the paints and the expendable that like shopping.
 
 [00:24:22] Laura:  
 Um,
@@ -452,7 +452,7 @@ They're, like there are so many ways to screw up a bevel joint, and I was trying
 yeah yeah
 
 [00:30:46] Adam:  
-right a square. The slot isn't parallel with the disc.
+Right a square. The slot isn't parallel with the disc.
 
 [00:30:53] Laura:  
 No,
@@ -479,7 +479,7 @@ Do you know how if you Cut wallpaper. You do wallpaper. You overlap two pieces, 
 Oh, that's really lovely. Of course, because every single like the saw adds this kind of a stepped thing, right? But because that's married, matched across both surfaces, the join is just
 
 [00:32:46] Laura:  
-yeah. And it's the glue. The glue surface is bigger, so it's very, very strong. I don't know if you noticed during the live stream, I was standing outside at my heated bar. And the tabletop is that tabletop that I built, and it was super bowed, and that's because yeah, I screwed it to a metal frame just to make a point that even if this is permanently attached, which you're not allowed to do with solid wood tabletops, they have to be able to move around a little bit. So I screwed them on a steel base just to trap them, and then I heated this little I don't know, it's like an oven under it, so the wood really wants to expand, and it did to a point where it bowed up, but the glue joints didn't break. I just wanted to prove that the joints are so strong that they will not break, and that's why the tabletop is so bowed and so wonky, just to make a point.
+Yeah. And it's the glue. The glue surface is bigger, so it's very, very strong. I don't know if you noticed during the live stream, I was standing outside at my heated bar. And the tabletop is that tabletop that I built, and it was super bowed, and that's because yeah, I screwed it to a metal frame just to make a point that even if this is permanently attached, which you're not allowed to do with solid wood tabletops, they have to be able to move around a little bit. So I screwed them on a steel base just to trap them, and then I heated this little I don't know, it's like an oven under it, so the wood really wants to expand, and it did to a point where it bowed up, but the glue joints didn't break. I just wanted to prove that the joints are so strong that they will not break, and that's why the tabletop is so bowed and so wonky, just to make a point.
 
 [00:33:39] Adam:  
 Awesome! You could increase the gluing surface area if you made it not vertical cut, but you did a scarf joint.
@@ -521,7 +521,7 @@ Oh wow! Do you have a meter, like a moisture meter? For
 yeah,
 
 [00:35:29] Laura:  
-oh, interesting. Yeah, that's another cool thing about living on the countryside because everybody has like oak slabs in their backyard that they haven't been using for 30 years. Like, do you want them?
+Oh, interesting. Yeah, that's another cool thing about living on the countryside because everybody has like oak slabs in their backyard that they haven't been using for 30 years. Like, do you want them?
 
 [00:35:41] Norm:  
 Yes.

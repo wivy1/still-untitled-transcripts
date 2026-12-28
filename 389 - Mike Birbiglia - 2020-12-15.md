@@ -416,16 +416,16 @@ Is it Green Room?
 Green Room, yeah,
 
 [00:36:33] Mike Birbiglia:  
-yeah, yeah. That has that vibe,
+Yeah, yeah. That has that vibe,
 
 [00:36:37] Adam:  
 and I found it really yeah. I the creative process, listening to it happening, listening to you bounce these ideas off other comedians is thrilling. Because also, you guys don't tend to laugh at each other either. You don't,
 
 [00:36:51] Norm:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:36:53] Mike Birbiglia:  
-yeah, yeah, yeah. There's a lot of yeah. That's funny. That's funny.
+Yeah, yeah, yeah. There's a lot of yeah. That's funny. That's funny.
 
 [00:36:56] Adam:  
 Exactly.
@@ -434,7 +434,7 @@ Exactly.
 Yeah,
 
 [00:36:58] Adam:  
-yeah. I've heard that that's the same in The Simpsons writing room. There's not a lot of actual laughing in a comedy writer.
+Yeah. I've heard that that's the same in The Simpsons writing room. There's not a lot of actual laughing in a comedy writer.
 
 [00:37:04] Mike Birbiglia:  
 Oh, interesting. Yeah. Now that makes a ton of sense. I mean, I. I think that that's the mark of like when you can really get something going that you can tell is gonna go the distance is when it's a group of comedians laughing. You go like, oh, I think we might be onto something here. Like I literally remember there's a story in My Girlfriend's Boyfriend where I talk about being in seventh grade on the Scrambler ride, and it's like it's a circle inside of a circle. It was originally designed by doctors. It was called the Shitzer Panzerator, and it was and it was it's just this really silly bit about essentially me having a crush on this girl, going on a ride, and then throwing up on the ride. And I remember in my living room in you know 10 15 years ago pitching that idea to my director Seth and my brother Joe just from memory. You know I hadn't written it, and them just laughing so hard, and like we all knew at that moment like that's in the show.
@@ -617,7 +617,7 @@ Love, Mike. Coming your way, Adam.
 I sent big hugs.
 
 [00:47:28] Mike Birbiglia:  
-you're truly one of the greats, and I feel so lucky to know you.
+You're truly one of the greats, and I feel so lucky to know you.
 
 [00:47:33] Adam:  
 Same right back at you, my friend. Have a wonderful day, and hopefully, we'll see each other before too long.

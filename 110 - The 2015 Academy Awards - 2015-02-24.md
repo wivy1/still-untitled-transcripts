@@ -164,7 +164,7 @@ I thought that the writer for The Imitation Game who got up and not only thanked
 It was.
 
 [00:04:23] Adam:  
-look actually I'll disagree. I'm disagreeing with myself. I don't think the script was weak. It just was fictional. It didn't have anything to do with Alan Turing.
+Look actually I'll disagree. I'm disagreeing with myself. I don't think the script was weak. It just was fictional. It didn't have anything to do with Alan Turing.
 
 [00:05:04] Norm:  
 So we didn't. We haven't done * Imitation Game*.
@@ -281,7 +281,7 @@ Billy Crystal has done very similar things. Where and it's tradition almost that
 Yeah, in our house, we kind of went, " Ooh, wow!"
 
 [00:07:53] Will:  
-the spotlight thing, the shadow.
+The spotlight thing, the shadow.
 
 [00:07:55] Adam:  
 That was
@@ -314,7 +314,7 @@ miming that screen.
 It was unbelievable,
 
 [00:08:13] Norm:  
-well rehearsed, and produced in a way so the camera would follow that.
+Well rehearsed, and produced in a way so the camera would follow that.
 
 [00:08:16] Adam:  
 So it's funny that for an Oscar cast that I thought was super polished and just hit every mark, it was sort of suffered from being in the end boring.
@@ -347,7 +347,7 @@ Price Waterhouse Cooper with the briefcases. There was a second briefcase that w
 It's a magic trick,
 
 [00:08:58] Adam:  
-yeah,
+Yeah,
 
 [00:08:58] Norm:  
 on stage.
@@ -359,7 +359,7 @@ Simple.
 I mean it's a Neil Patrick Harris. He's a magician.
 
 [00:09:04] Adam:  
-yeah,
+Yeah,
 
 [00:09:05] Will:  
 and among other things.
@@ -416,7 +416,7 @@ Yeah.
 on stage,
 
 [00:10:06] Will:  
-yeah,
+Yeah,
 
 [00:10:07] Norm:  
 where you cup. He like put his hand on her face, and earlier in that evening, there was this Scarlett Johansson picture where she just looks nonplussed about the whole thing.
@@ -437,7 +437,7 @@ I mean, still the Academy
 Sensitive to that, but also I have not seen Selma. I cannot speak to it. So that the Oscar snubbing is not something I can address by
 
 [00:10:44] Will:  
-right. We are outsiders. We are outsiders. Outsiders.
+Right. We are outsiders. We are outsiders. Outsiders.
 
 [00:10:48] Norm:  
 I mean, and some of the critics of the I mean the Academy.
@@ -551,7 +551,7 @@ Julianne Moore. Before you.
 Julianne Moore, wonderful and what a great speech.
 
 [00:13:12] Norm:  
-well deserving.
+Well deserving.
 
 [00:13:12] Will:  
 Was that finally? Was that the first? She's been nominated a ton.
@@ -578,13 +578,13 @@ I remind me the field of Best Actors again.
 It was Michael the front runners is Benedict Cumberbatch
 
 [00:13:41] Adam:  
-right,
+Right,
 
 [00:13:41] Norm:  
 which I thought was a good performance. Eddie Redmayne.
 
 [00:13:44] Will:  
-he played Alan Turing right.
+He played Alan Turing right.
 
 [00:13:46] Norm:  
 Eddie Redmayne playing Stephen Hawking yeah, which some people call a technical performance
@@ -596,19 +596,19 @@ yeah
 because it's a lot of physicality
 
 [00:13:52] Adam:  
-yeah,
+Yeah,
 
 [00:13:52] Norm:  
 and then but also imitating someone else
 
 [00:13:56] Adam:  
-right.
+Right.
 
 [00:13:56] Norm:  
 And Michael Keaton and then two others.
 
 [00:13:59] Adam:  
-sure.
+Sure.
 
 [00:14:00] Norm:  
 I forget who the two others were.
@@ -692,7 +692,7 @@ love films about Hollywood.
 Very navel-gazing
 
 [00:15:44] Norm:  
-yeah.
+Yeah.
 
 [00:15:44] Adam:  
 And again, the unsung performance of the year is Zach Galifianakis.
@@ -701,7 +701,7 @@ And again, the unsung performance of the year is Zach Galifianakis.
 Yeah,
 
 [00:15:49] Adam:  
-he is so amazing in that movie, and so way against what you think of as Zach Galifianakis.
+He is so amazing in that movie, and so way against what you think of as Zach Galifianakis.
 
 [00:15:56] Will:  
 He’s still a little Galifianakisy, there,
@@ -722,7 +722,7 @@ It, the thing about the technical, the so the Birdman is all one shot for the fo
 That's the conceit
 
 [00:16:29] Will:  
-that added such an incredible amount of tension to me that by the time you got to the first laugh when Ed Norton takes his pants off, it was it got a way bigger laugh than it deserved, and I was surprised. Like I was just surprised that that movie that the 67 year old Academy responded as well as it did to that movie.
+That added such an incredible amount of tension to me that by the time you got to the first laugh when Ed Norton takes his pants off, it was it got a way bigger laugh than it deserved, and I was surprised. Like I was just surprised that that movie that the 67 year old Academy responded as well as it did to that movie.
 
 [00:16:46] Adam:  
 Oh, I mean, it is it again. Iñárritu.
@@ -791,7 +791,7 @@ We did need something. I still need something. That's my problem. I still need s
 The writers should have used the you know two minutes they had on stage to explain the ending. Well, except the award. Richard Linklater not getting best director, I thought was that was
 
 [00:18:22] Will:  
-who won best director.
+Who won best director.
 
 [00:18:24] Norm:  
 It was Iñárritu.
@@ -935,7 +935,7 @@ Well, I think you are right. I think it tends to go that way. And to that end, I
 What about
 
 [00:22:19] Norm:  
-probably the best use of it? I mean. The practical combination of the practical and the special.
+Probably the best use of it? I mean. The practical combination of the practical and the special.
 
 [00:22:24] Adam:  
 Yeah, absolutely, absolutely.
@@ -944,13 +944,13 @@ Yeah, absolutely, absolutely.
 Well, and they made Iceland look like another planet, and they made whatever the other - I can't remember what the other location was - but
 
 [00:22:30] Adam:  
-yeah, Gargantua, the beautiful, the black hole. I don't disagree with their choice. It seems like the right choice, but this was a rare year in which there were no. Sometimes there's like a multiple choice. There's always a throwaway answer. Sometimes it feels like there's a lot of those, and this year actually it felt like, like I said, a crowded field of really good contenders for many of the categories.
+Yeah, Gargantua, the beautiful, the black hole. I don't disagree with their choice. It seems like the right choice, but this was a rare year in which there were no. Sometimes there's like a multiple choice. There's always a throwaway answer. Sometimes it feels like there's a lot of those, and this year actually it felt like, like I said, a crowded field of really good contenders for many of the categories.
 
 [00:22:53] Will:  
 I mean, if you look at the work that they did with makeup and effect, and the prosthetic arm on Winter Soldier alone,
 
 [00:22:53] Adam:  
-oh yeah,
+Oh yeah,
 
 [00:22:53] Will:  
 that's astounding. It was really, really good.
@@ -980,7 +980,7 @@ But it really is more of the independent film.
 Well,
 
 [00:23:38] Norm:  
-you don't need to spend $100 million.
+You don't need to spend $100 million.
 
 [00:23:39] Adam:  
 I think that that delineation is going to get softer and softer. Where you will have these companies that can spend the two hundred million on the tentpole, but for the rest of the filmmaking world, it's a fundraising thing. And it's going to it's like poli. It's and fortunately, it's like politics. You've just got to go around and find people who want to fund your movie without with while hoping that they don't mess it up too much with whatever input they want for their money.
@@ -1004,7 +1004,7 @@ Said in an interview a few months ago look. I can get a movie made for $2 millio
 No,
 
 [00:24:19] Will:  
-so yeah, I mean that stuff's hard. What won best animated?
+So yeah, I mean that stuff's hard. What won best animated?
 
 [00:24:34] Norm:  
 Big Hero Six. What best animated against? There was a Studio Ghibli movie. How to Train Your Dragon was there. No Lego movie. Boxtrolls was there.
@@ -1040,7 +1040,7 @@ and also they were competing against stop motion films by doing crappy CGI stop 
 where people didn’t quite realize
 
 [00:25:16] Will:  
-yeah
+Yeah
 
 [00:25:16] Adam:  
 what they were looking at.
@@ -1139,7 +1139,7 @@ You've got me there. I'm terrible about my geography. Yeah.
 Anyway,
 
 [00:26:46] Adam:  
-anyway, there.
+Anyway, there.
 
 [00:26:47] Will:  
 That's it. Was this Neil Patrick Harris's first year? Was it?
@@ -1202,7 +1202,7 @@ I saw.
 Yeah,
 
 [00:27:29] Will:  
-we should. Yeah, I retweet. I give you a boost. Good.
+We should. Yeah, I retweet. I give you a boost. Good.
 
 [00:27:32] Adam:  
 Yeah, I don't know if that. Probably won't happen.

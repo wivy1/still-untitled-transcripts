@@ -53,7 +53,7 @@ It's like Ken Burns is running a sepia on reality. Is what's happening.
 Well, we have Joey here this week because we are doing our a spoiler cast, which you figured out from the title of the show. We're going to be talking about the Amazon Prime show, The Boys, season two, which is for this season airing week by week. We're going to first kind of give a little recap of season one. So spoilers for season one are kind of fair game in terms of establishing
 
 [00:01:49] Adam:  
-absolutely
+Absolutely
 
 [00:01:49] Norm:  
 the characters and who they are. And then we wanted to bring Joey in because you've been enjoying the show. Also head of our production, you are experimenting with a lot of camera gear and lenses, and want to bring your perspective into this.
@@ -116,7 +116,7 @@ as well as you have a French demolitions expert, a Frenchie. You have Mother's M
 Kimiko.
 
 [00:05:31] Norm:  
-yes, who's who's mute and has gone through her own trauma, and all of this is part of the revelation that the superheroes of the world are created through chemicals, and then also the ulterior motive of this Vought Corporation of creating profits and commercializing the heroes. So you have a lot of this meta awareness and acknowledgement of the commercialization of superhero culture, of the filming of movies, of the planning up of their team ups, and all that's very fun. In addition to it being extremely violent, they don't hold back. There's a bunch there to show them. Downing airplanes and laser blasting through people,
+Yes, who's who's mute and has gone through her own trauma, and all of this is part of the revelation that the superheroes of the world are created through chemicals, and then also the ulterior motive of this Vought Corporation of creating profits and commercializing the heroes. So you have a lot of this meta awareness and acknowledgement of the commercialization of superhero culture, of the filming of movies, of the planning up of their team ups, and all that's very fun. In addition to it being extremely violent, they don't hold back. There's a bunch there to show them. Downing airplanes and laser blasting through people,
 
 [00:06:07] Adam:  
 and they do slow play that a little bit. It's a couple of episodes before you realize just how awful Homelander is, and it isn't until the end of the season, really, that you get what a completely morally bankrupt, terrifying thing he is.
@@ -311,7 +311,7 @@ I thought it was going to be like that. Would have been a really like at some po
 It was very little effort. He just looked essentially
 
 [00:20:40] Adam:  
-right. There's actually there. So in the second season, as Stormfront shows up and sort of is the millennial who knows how to use social media, she's mixing things up. She's controversial and on purpose, and also she's not trying to get along with the others in any way. She's kind of being a jerk to them, and there's this a point at which she taunts Homelander enough that his eyes start to glow, and like she's gotten him angry enough to be murderous. And that's when she backs down just a little bit, and that whole interplay between them is fascinating. I really like it. Harkened to some really interesting plot developments that I think will happen, and will happen in the future in terms of their dynamic with each other.
+Right. There's actually there. So in the second season, as Stormfront shows up and sort of is the millennial who knows how to use social media, she's mixing things up. She's controversial and on purpose, and also she's not trying to get along with the others in any way. She's kind of being a jerk to them, and there's this a point at which she taunts Homelander enough that his eyes start to glow, and like she's gotten him angry enough to be murderous. And that's when she backs down just a little bit, and that whole interplay between them is fascinating. I really like it. Harkened to some really interesting plot developments that I think will happen, and will happen in the future in terms of their dynamic with each other.
 
 [00:21:27] Joey:  
 And she, Okay.
@@ -344,7 +344,7 @@ I think the idea is that he's such a wild card. I mean, power level wise, it wou
 and I don't know. No, I mean that's
 
 [00:22:49] Norm:  
-right, right, right, because there was the institution where you have these adult people with Compound V. Very powerful as well.
+Right, right, right, because there was the institution where you have these adult people with Compound V. Very powerful as well.
 
 [00:22:56] Adam:  
 An unknown quantity, and she's still an unknown quantity, right? Yeah. He has powers; you can see her use them to great effect, actually, to more effect than most other, most of the other. I was going to say Watchmen, but she is like you finish season one going, who could face off against Homelander? He is literally all powerful, omnipotent, and terrifying, and he can hear for miles, and there's like nothing you could do. And she shows up, and you're starting to think, oh, actually, I guess someone can stand up to Homelander. I wonder what that's going to be like.
@@ -365,10 +365,10 @@ Yeah, there is like that. I mean, it goes back to that celebrity celebrityism. T
 Yeah, you get the sense that they train him for his approval ratings, right? That these are the things they train him to care about,
 
 [00:24:38] Adam:  
-right? Like treats for a dog,
+Right? Like treats for a dog,
 
 [00:24:39] Norm:  
-exactly, exactly. So, at what point does he not care about that?
+Exactly, exactly. So, at what point does he not care about that?
 
 [00:24:44] Adam:  
 Yeah, that's going to be scary.
@@ -443,7 +443,7 @@ Yeah,
 and I think it's Darick Robertson who does the art for the comic. Where you know it's obviously much cheaper in the comic to write that and then to draw that as a panel, which is still shocking because it's not something you typically see in a comic book. But to adapt that and make that shocking by having it linger on screen has that same effect by saying, you know, this is what a real super powered character would be able to do,
 
 [00:29:20] Adam:  
-right?
+Right?
 
 [00:29:20] Norm:  
 In real world rules.

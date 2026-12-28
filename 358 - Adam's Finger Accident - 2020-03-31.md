@@ -95,7 +95,7 @@ It's hard to get any work done while you. I mean, and my nose will just be raw t
 Yeah,
 
 [00:03:06] Will:  
-yeah.
+Yeah.
 
 [00:03:06] Norm:  
 Will, what is your strategy for your beard? Are you going to grow it out as a quarantine beard? It's not a judgment thing. I just, I'm curious.
@@ -116,7 +116,7 @@ That's good timing. Yeah. I mean, if we anticipate this lasting it's going to be
 Oh no, no, no, no,
 
 [00:05:01] Will:  
-no, no, no! Don't make your, don't make Danica do that to you, Norm. It's a bad idea.
+No, no, no! Don't make your, don't make Danica do that to you, Norm. It's a bad idea.
 
 [00:05:05] Adam:  
 No, because she'll enjoy messing you up. She's she wants to learn
@@ -203,16 +203,16 @@ yeah, yeah,
 like we have one week of sandwiches, and then week two, we're like, what are we going to do for lunch today? Oh, let's do yogurt parfaits today because granola keeps for a long time. And I mean, we're trying to do groceries every other week just so we don't put unnecessary trips out and or load on delivery systems and all that stuff. So
 
 [00:08:48] Adam:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:08:48] Will:  
-yeah.
+Yeah.
 
 [00:08:50] Norm:  
 I find it's the opposite for me. I'm snacking more, and there's a direct relationship between how much news I'm reading and how much candy I'm having. And chocolate,
 
 [00:09:01] Adam:  
-oh,
+Oh,
 
 [00:09:01] Norm:  
 and that's bad.
@@ -260,7 +260,7 @@ Oh, you know, my screen time thing this week said that I'm down to only like 18 
 Yeah, my screen time. Let's see. The first week we were inside, my screen time was the highest it's ever been. At like, yeah, like it was like you've gone up 92 percent this week. Yeah,
 
 [00:10:35] Adam:  
-exactly.
+Exactly.
 
 [00:10:37] Will:  
 And I'm gradually working my way back down to my pre shelter in place numbers. So, hey, what's what's that on your finger, Adam?
@@ -584,7 +584,7 @@ Great now. Yeah, my life feels so much better.
 Content warning those pictures, please, when you post them. Oh
 
 [00:29:45] Adam:  
-yeah. No, no, I'm not posting them. I no,
+Yeah. No, no, I'm not posting them. I no,
 
 [00:29:48] Will:  
 no, no. I mean, the people in chat in comments. Oh, they always do.
@@ -749,7 +749,7 @@ Well, and it's one of those things.
 Seasons of non-Sorkin. Sorry, plus after three seasons of non-Sorkin writing. You go back to the OG Sorkin,
 
 [00:37:12] Norm:  
-right? And it's all Sorkin, exactly.
+Right? And it's all Sorkin, exactly.
 
 [00:37:14] Will:  
 Well, I mean, there's a thing that West Wing did that a lot of shows miss. You know, the second year, a lot of times with a sequel or a second season, the people who are making the show and the people who are watching the show like two completely different things about. Like, feel like the thing that's important is are two completely different things. And West Wing didn't exactly like West Wing landed that pretty well, but Lost is the is a classic example of like that second season being not exactly what the first season was. What I liked about the first season.
@@ -911,7 +911,7 @@ be gentle with each other. We're all packed in like sardines, and it's intense.
 Yeah,
 
 [00:45:42] Norm:  
-yeah. Not just physically, emotionally, yeah, psychologically, all the above and share some pictures, stories of your own workshop
+Yeah. Not just physically, emotionally, yeah, psychologically, all the above and share some pictures, stories of your own workshop
 
 [00:45:49] Adam:  
 Totally.

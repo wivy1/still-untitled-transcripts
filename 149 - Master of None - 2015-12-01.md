@@ -164,7 +164,7 @@ but the Cornell one, Chris Cornell one, with Casino Royale, yeah, the cards and 
 Oh, it's great! The whole animation tells a story, and then there's like,
 
 [00:05:01] Will:  
-yeah, it's well. Usually the credits. Like pre-sage the entire story. They frequently have told the entire story in the credits,
+Yeah, it's well. Usually the credits. Like pre-sage the entire story. They frequently have told the entire story in the credits,
 
 [00:05:06] Adam:  
 Ish, or they allude, so they allude to the story.
@@ -173,16 +173,16 @@ Ish, or they allude, so they allude to the story.
 So Mission Impossible absolutely does that,
 
 [00:05:12] Adam:  
-right?
+Right?
 
 [00:05:13] Norm:  
 So for example, Mission Impossible just cuts pieces, right,
 
 [00:05:15] Adam:  
-right, right. And there are aspects to the opening credit sequence. So I saw Spectre,
+Right, right. And there are aspects to the opening credit sequence. So I saw Spectre,
 
 [00:05:20] Norm:  
-yeah, and I know we talked about it either last week or a couple of weeks ago. We're trying to do the same thing because Adam, you've seen it,
+Yeah, and I know we talked about it either last week or a couple of weeks ago. We're trying to do the same thing because Adam, you've seen it,
 
 [00:05:26] Adam:  
 and I've seen it.
@@ -215,7 +215,7 @@ I value the opportunity.
 cost.
 
 [00:06:04] Adam:  
-you're an angry elf.
+You're an angry elf.
 
 [00:06:05] Norm:  
 The opportunity costs - the 350 million one time every year, three years of everyone's life in the making of this movie -
@@ -275,7 +275,7 @@ Well, and there's a place for Moonraker. I think.
 Yeah.
 
 [00:07:33] Adam:  
-appearing to be attempting reentry, sir.
+Appearing to be attempting reentry, sir.
 
 [00:07:35] Norm:  
 Oh boy! And they didn't do that.
@@ -359,7 +359,7 @@ It's a vanity play.
 It's beautiful. I mean, it's actually from a visual standpoint. I was like, " Well done, everybody." I mean, that's really complex and intense.
 
 [00:11:24] Will:  
-well. That's why you pay for Sam Mendes, right? Is you get a beautiful movie.
+Well. That's why you pay for Sam Mendes, right? Is you get a beautiful movie.
 
 [00:11:27] Adam:  
 And you know that's the other thing. This is movie is lovely, but the problem is Roger Deakins’ Skyfall is such a fucking masterpiece visually. It's maybe the most beautiful Bond film, even though I don't think it's the best.
@@ -398,7 +398,7 @@ It's a long movie. I enjoyed it. I thought Ralph Fiennes did fine and given some
 Well, hopefully,
 
 [00:12:44] Norm:  
-did you agree that there was opportunities there?
+Did you agree that there was opportunities there?
 
 [00:12:46] Adam:  
 Oh,
@@ -449,7 +449,7 @@ It completely informs how satisfying the ending is.
 And the RoboCop, that's perfect because the revenge is through the lens of a zero emotion machine,
 
 [00:13:49] Adam:  
-right?
+Right?
 
 [00:13:49] Norm:  
 Which is that makes his desire for revenge even stronger.
@@ -506,7 +506,7 @@ So visceral.
 Yeah, yeah,
 
 [00:14:40] Will:  
-good might not be the right.
+Good might not be the right.
 
 [00:14:42] Norm:  
 Yeah, well executed, great concept without being a.
@@ -551,7 +551,7 @@ The obvious child with Jenny Slate. It is a small movie about a young woman, a y
 She's the Marcel
 
 [00:15:47] Adam:  
-yeah Marcel the Shell.
+Yeah Marcel the Shell.
 
 [00:15:48] Will:  
 Okay,
@@ -566,7 +566,7 @@ Like you told me to do that, I went home, I watched it. I was like, I said, I'm 
 Yeah,
 
 [00:16:02] Will:  
-it is utterly charming.
+It is utterly charming.
 
 [00:16:03] Adam:  
 Utterly. Utterly charming, and it is Jenny Slate. If you are obsessed with Jenny Slate, like we are in my house, you could also watch Besties by Besties, which is her
@@ -716,7 +716,7 @@ Yeah,
 Not an actor.
 
 [00:19:47] Norm:  
-it's an earnestness.
+It's an earnestness.
 
 [00:19:48] Adam:  
 Yeah,
@@ -746,7 +746,7 @@ Yeah. All right. So we've been taking questions from you guys out there, and I j
 Whoa! Wow, that's a really good question. I mean I am almost never without my Leatherman Wave. I've been meaning to re-buy a Leatherman Charge, which fits my old holster. Yes.
 
 [00:21:23] Norm:  
-we should also, and this is directly related. At test of the show, which was for you guys a month and a half ago, we met a fan there who had the same holster.
+We should also, and this is directly related. At test of the show, which was for you guys a month and a half ago, we met a fan there who had the same holster.
 
 [00:21:32] Adam:  
 Yeah, he made a beautiful job. He did
@@ -908,10 +908,10 @@ Yeah, the challenge coin collection. We haven't even gone through that.
 No, the challenge coin collection. Yeah. I didn't know about challenge coins until well there was a 99pi episode but yeah yeah your challenge coin collection is impressive and exhaustive
 
 [00:29:09] Adam:  
-yeah it's the yeah it's pretty cool we got to get Roman on this podcast
+Yeah it's the yeah it's pretty cool we got to get Roman on this podcast
 
 [00:29:14] Will:  
-yeah I mean we can probably make that happen
+Yeah I mean we can probably make that happen
 
 [00:29:16] Adam:  
 I think we can.
@@ -923,10 +923,10 @@ he's pretty busy but yeah
 I don't know he likes telling stories he's not for the conversational part
 
 [00:29:24] Adam:  
-well we'll make it yeah we could make that happen
+Well we'll make it yeah we could make that happen
 
 [00:29:25] Norm:  
-yeah cool so we'll be back next week with another episode of Still in
+Yeah cool so we'll be back next week with another episode of Still in
 
 [00:29:29] Adam:  
 I'm still on tour go to MythBustersTour dot com if you want to see where I'm coming see if I'm coming to your part of the country it's a great show and it's Jamie's last tour so this is the last chance to see us together we finish here in San Francisco on December 19 and there are still some tickets available so please get out and come see us

@@ -227,7 +227,7 @@ Well, in the animated flashback for O-Ren Ishii in Kill Bill, the one of the son
 Yeah,
 
 [00:06:32] Will:  
-yeah.
+Yeah.
 
 [00:06:33] Adam:  
 That is one of the love themes from Once Upon a Time in the West.
@@ -287,7 +287,7 @@ Wow! Wow! Hold on, you missed the John Knoll animation in Star Wars. The you kno
 right right oh
 
 [00:08:06] Norm:  
-yeah. Um,
+Yeah. Um,
 
 [00:08:07] Adam:  
 and by the way Peter Fonda has been in many westerns including 310 to Yuma, oh with Russell Crowe who has acted with all of the Fondas he was with Bridget Fonda in a movie called Rough Magic. Early early Russell Crowe film and then he was with Jane Fonda in something more recently in the last like 10 years but I can't remember what.
@@ -353,7 +353,7 @@ Right.
 Like cameos. The episode that Bill Burr was in, or the heist film and the X-wings come in, the squadron comes in. Those three X-wing pilots are three of the directors of the Mandalorian. It's
 
 [00:10:19] Adam:  
-oh nice.
+Oh nice.
 
 [00:10:20] Norm:  
 Deborah Chow and Rick Famuyiwa.
@@ -365,7 +365,7 @@ Oh, that's awesome.
 They filmed them inside. They were very reluctant to apparently do those shots because they're directors, not actors. And so Dave does this whole bit about how he's being called on set, and he's really trying to get out of being this X-wing pilot. It's a dream job for any
 
 [00:10:40] Adam:  
-right
+Right
 
 [00:10:41] Norm:  
 one participating in Star Wars to be a pilot in Star Wars. But he's trying to get out of it, and Favreau's like, " I'm never gonna let let you live it down if you don't do this." And so he realizes how painful it is for actors, for everyone, to wait on them after wardrobe after. Makeup,
@@ -473,7 +473,7 @@ Yeah, it's his kind of passive aggressive, like good luck, but you're not going 
 The thing that is so hard, like the my so I saw Aliens first and then I saw Alien, so I knew like I didn't go into Alien knowing the twist, you know, the twist which is the woman that nobody had ever heard of before and it was her first role is the is is survives the haunted house,
 
 [00:14:54] Adam:  
-right, right.
+Right, right.
 
 [00:14:55] Will:  
 And I I like if I ever get whacked on the head hard enough to not remember anything, please take me to see Alien. That's my request. It's just don't tell me anything. Let me know who the famous people are, and then you know just watch what happens. I would love to go into that movie cold.
@@ -524,7 +524,7 @@ Priest.
 Oh, oh, right, right, right,
 
 [00:16:07] Adam:  
-right. The holder of the key, right?
+Right. The holder of the key, right?
 
 [00:16:09] Will:  
 Gotcha.
@@ -701,7 +701,7 @@ Macaulay Culkin, you mean?
 No, Rory Culkin. Macaulay’s oh. Brother, niece, or nephew, or something.
 
 [00:22:13] Adam:  
-oh, there's more than Macaulay and Kieran.
+Oh, there's more than Macaulay and Kieran.
 
 [00:22:17] Will:  
 There's multiple Culkins.
@@ -767,7 +767,7 @@ he's always great.
 Shea Whigham, who's a who played Eli, the brother in Boardwalk Empire, and he's another one of those characters that I love. Yeah,
 
 [00:24:00] Will:  
-yeah, cool.
+Yeah, cool.
 
 [00:24:02] Norm:  
 Amazing. So I recommend that Perry Mason.
@@ -926,7 +926,7 @@ Oh.
 Um,
 
 [00:28:42] Norm:  
-Good check in. watch a Joel Schumacher movie, folks.
+Good check in. Watch a Joel Schumacher movie, folks.
 
 [00:28:44] Adam:  
 Yeah. Yeah. [What type?] You could do worse than Tigerland, but there's a whole bunch of wonderful films, and many of them have super high ratings on Rotten Tomatoes. Falling Down is a masterpiece. or Michael Douglas, a wonderful Michael Douglas film.
@@ -947,7 +947,7 @@ Oh, he's super problematic. Yeah, yeah. No, he's the hero. He's a villain both a
 Yeah,
 
 [00:29:14] Norm:  
-yeah. [Joe / Choke on?], that's what we're talking about.
+Yeah. [Joe / Choke on?], that's what we're talking about.
 
 [00:29:17] Adam:  
 Lovely to catch up with you guys.
@@ -1007,7 +1007,7 @@ Yeah, it's come in so much handy, man. I'm using it all the time.
 An extra set of hands is always useful. It turns out.
 
 [00:30:41] Adam:  
-exactly. Yeah.
+Exactly. Yeah.
 
 [00:30:43] Will:  
 And this week, [okay, bye, Norm?]. I was going to say this week on the Tech Pod, we talked about tech mess ups, mistakes. I told I think I told you the story about how I almost got electrocuted fixing computers when I was doing IT work before I started as a journalist. But we went down a big list of those, and we more importantly, we asked for people to submit their own tech horror stories, and we'll read the best. We've gotten a bunch of really good ones, but I'd love more from the audience, like like your your mistakes that lit things on fire or made the magic smoke come out of the computer or
@@ -1019,7 +1019,7 @@ you can't release the mysterious blue smoke.
 No, no, that's what makes everything go. It turns out,
 
 [00:31:22] Adam:  
-yeah, totally,
+Yeah, totally,
 
 [00:31:23] Will:  
 and. And you can find that at techpod.content.town.

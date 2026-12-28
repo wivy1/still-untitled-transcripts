@@ -77,19 +77,19 @@ Could you tell how close they might be?
 Yeah, with shadows, yeah,
 
 [00:01:49] Will:  
-it was. It was basically just the thing is in the moment you're going so fast and you're focused so hard on. A not crashing somebody else's $1,300 quad, but B winning.
+It was. It was basically just the thing is in the moment you're going so fast and you're focused so hard on. A not crashing somebody else's $1,300 quad, but B winning.
 
 [00:01:49] Adam:  
 Yeah,
 
 [00:01:49] Will:  
-that all I you know. It's just like what's the angle on the turn, and it's three dimensional. And am oh, I am grazing. Everybody starts yelling because suddenly you are grazing six inches above the ground, and they're like, " Good, get up, get up, get up!"
+That all I you know. It's just like what's the angle on the turn, and it's three dimensional. And am oh, I am grazing. Everybody starts yelling because suddenly you are grazing six inches above the ground, and they're like, " Good, get up, get up, get up!"
 
 [00:02:13] Adam:  
 Oh my god,
 
 [00:02:13] Will:  
-it was super fun.
+It was super fun.
 
 [00:02:14] Adam:  
 Are you flying like this, or are you flying like
@@ -236,7 +236,7 @@ So this is two. You're hearing us talk about this
 It's 24 hours later. Yeah,
 
 [00:06:53] Adam:  
-yeah. After the MythBusters episode aired.
+Yeah. After the MythBusters episode aired.
 
 [00:06:55] Will:  
 We were.
@@ -356,7 +356,7 @@ Well, we were also thinking about. We went back and forth. We had the ability to
 Oh yeah,
 
 [00:11:00] Adam:  
-it gets real.
+It gets real.
 
 [00:11:01] Will:  
 It's unstoppable. He’s unstoppable.
@@ -395,7 +395,7 @@ We've been really blessed, and we've had a series of awesome producers. And then
 And they don’t Speak the same language, and usually the biggest problem.
 
 [00:12:35] Will:  
-it's shorthand, right? It is literally that. Oh, we want to do this shot, and I don't even have to tell Joey because he knows. Oh, he's working over his shoulder, and this is the way to do that.
+It's shorthand, right? It is literally that. Oh, we want to do this shot, and I don't even have to tell Joey because he knows. Oh, he's working over his shoulder, and this is the way to do that.
 
 [00:12:44] Adam:  
 And our camera crew, it's comprised of Scott Sorensen, who's our A camera. He started with us as a runner.
@@ -422,7 +422,7 @@ The Star Wars episode, ah, he's flown it inside a few buildings.
 Okay,
 
 [00:13:43] Adam:  
-we flew it inside. There are definitely some shots of it when we did the A team special, which will air in a couple of weeks.
+We flew it inside. There are definitely some shots of it when we did the A team special, which will air in a couple of weeks.
 
 [00:13:43] Will:  
 Okay.
@@ -437,7 +437,7 @@ Wow!
 And that was a thing.
 
 [00:14:06] Will:  
-probably haunted.
+Probably haunted.
 
 [00:14:07] Adam:  
 That was a thing to fly it indoors. It's totally it's very loud
@@ -452,7 +452,7 @@ and
 it's very scary. Oh yeah,
 
 [00:14:14] Norm:  
-those things - they're not toys.
+Those things - they're not toys.
 
 [00:14:15] Adam:  
 They are not toys, not at all.
@@ -479,7 +479,7 @@ Exactly. So one of the things that we'll do that we that we've been doing is lik
 And then you got to clean up afterwards,
 
 [00:16:23] Adam:  
-right? And so that's the kind of stuff we've been doing. Having a three member camera crew gives us the luxury of being able to go back over that stuff and pull out just some of the most awesome shots.
+Right? And so that's the kind of stuff we've been doing. Having a three member camera crew gives us the luxury of being able to go back over that stuff and pull out just some of the most awesome shots.
 
 [00:16:35] Norm:  
 How involved are you in the post production, the sign posting?
@@ -545,13 +545,13 @@ well, and let's talk that that editing is interesting because
 your neighbor is doing some
 
 [00:19:24] Adam:  
-oh right
+Oh right
 
 [00:19:25] Will:  
 table sawing it sounds like your ears are definitely getting better
 
 [00:19:28] Adam:  
-yes the wait where were we oh editing it's right so look the world is full of camera people and some of them their job for something like the Kardashians look I don't know maybe if you're camera for cameraman for the Kardashians I might be wrong but for a lot of these reality shows it's button on.
+Yes the wait where were we oh editing it's right so look the world is full of camera people and some of them their job for something like the Kardashians look I don't know maybe if you're camera for cameraman for the Kardashians I might be wrong but for a lot of these reality shows it's button on.
 
 [00:19:28] Will:  
 Mm-hmm.
@@ -626,7 +626,7 @@ at best.
 It's like in the beginning you hold stuff up. You're like, now this is a mechanic and the yeah you do like this. This is a mechanical thing, and the cameraman has to teach you in television. You have to go like this. This.
 
 [00:22:19] Will:  
-yeah,
+Yeah,
 
 [00:22:19] Adam:  
 and you have to hold it close to your face.
@@ -641,7 +641,7 @@ Because no one wants it over here. You have to hold it close to your face, and y
 Or sometimes they want it really close to your face, right? Or really far away from your face, so it's all by itself,
 
 [00:22:32] Adam:  
-right? Right? Right?
+Right? Right? Right?
 
 [00:22:33] Will:  
 Yeah. I mean, it's two different. Yeah.
@@ -692,7 +692,7 @@ Okay.
 We did. Obviously, we have a crap ton of GoPro cameras, and GoPro, by the way, we have never had easy relationships with the phones and the cameras, and
 
 [00:24:15] Will:  
-it doesn't work well.
+It doesn't work well.
 
 [00:24:16] Adam:  
 It just it's very difficult.
@@ -716,7 +716,7 @@ No distortion. No distortion.
 Yeah,
 
 [00:25:03] Will:  
-yeah.
+Yeah.
 
 [00:25:04] Adam:  
 And again, that cinematic feel to it.
@@ -866,7 +866,7 @@ Yeah.
 Are is this new season going to be on Hulu as well? Or do you don’t know?
 
 [00:30:27] Adam:  
-that is above my pay grade.
+That is above my pay grade.
 
 [00:30:27] Will:  
 Okay,
@@ -893,7 +893,7 @@ Yeah. Did you have some STEM episodes people can look forward to? I mean, they'r
 Mythbusters is STEM. Okay. STEAM. Sorry. Mythbusters is STEAM. I mean, we are in of by and for and all about STEM. So yes,
 
 [00:31:02] Will:  
-do you know what hardware you are using to do? Because it seemed like you were doing some time lapses and motorized time lapses and stuff like that.
+Do you know what hardware you are using to do? Because it seemed like you were doing some time lapses and motorized time lapses and stuff like that.
 
 [00:31:09] Adam:  
 Ah, yes, we have a couple of really cool movers now.
@@ -911,7 +911,7 @@ That is not something. That is something that's tough to get right.
 Well, especially if you get one shot at it,
 
 [00:31:33] Adam:  
-it is. And the one that he got that got the gasp at Comic Con was I was braiding a whip for the Indy episode. This. This clip is online, so it's not really a spoiler. I'm braiding a whip, and he has the camera underneath, pointed up, tracking with my hands. And this is also me working with him. He's like, " Where? Whenever I'm building, it's like, 'Where are you going to be? I'm going to be within this frame.' And then he shows me the frame. Okay, make it up a little bit because I'm probably going to. All right, now, okay. How long is this going to take?
+It is. And the one that he got that got the gasp at Comic Con was I was braiding a whip for the Indy episode. This. This clip is online, so it's not really a spoiler. I'm braiding a whip, and he has the camera underneath, pointed up, tracking with my hands. And this is also me working with him. He's like, " Where? Whenever I'm building, it's like, 'Where are you going to be? I'm going to be within this frame.' And then he shows me the frame. Okay, make it up a little bit because I'm probably going to. All right, now, okay. How long is this going to take?
 
 [00:32:05] Unknown:  
 Like

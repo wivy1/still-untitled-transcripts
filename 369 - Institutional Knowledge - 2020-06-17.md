@@ -89,7 +89,7 @@ And three hours after I woke up, I had a bandaged contact lens. Which, was, so s
 Oh, and when that happens,
 
 [00:02:15] Adam:  
-yeah, and when that happens, they the body naturally moves that stuff out towards the surface, but it takes time. So they took out what they could, gave me a blank contact to sort of protect it, and then told me to come back in a week. And that contact fell out yesterday, last night. So I emailed them this morning at like 9 a.m. And I was at the ophthalmologist at 9:45. They could they called me right away and they fit me in and I saw Dr. Wang my opt the ophthalmologist like right away. I was totally blown away.
+Yeah, and when that happens, they the body naturally moves that stuff out towards the surface, but it takes time. So they took out what they could, gave me a blank contact to sort of protect it, and then told me to come back in a week. And that contact fell out yesterday, last night. So I emailed them this morning at like 9 a.m. And I was at the ophthalmologist at 9:45. They could they called me right away and they fit me in and I saw Dr. Wang my opt the ophthalmologist like right away. I was totally blown away.
 
 [00:02:50] Will:  
 That's awesome.
@@ -164,13 +164,13 @@ Does it go all the way? Like I've had a contact lens get lost, and I was able to
 There's a thing. The way you the way they had me fix it was they moisturized the hell out of my eye, and then they were like, okay, they laid me back flat on my back, and they were like, look as high up as you can,
 
 [00:06:15] Adam:  
-yeah,
+Yeah,
 
 [00:06:15] Will:  
 and look left and right, and then it like caught on the front part of my eyeball, rolled back down. But yeah, that was not a great day. Like I, I, it happened because I put, I was tired or something, and I put both contacts in one eye. I don't know if you've ever done that before, but like I put it in the right eye, and I put it in the right eye because it was new contact day, and it wasn't good. It was not. That was not a great day. Yeah,
 
 [00:06:39] Adam:  
-yeah.
+Yeah.
 
 [00:06:40] Norm:  
 Side eye protection. That's the tough part.
@@ -215,13 +215,13 @@ Oh, okay.
 Right, because that's one of the ways in which they,
 
 [00:09:19] Norm:  
-yeah, all that. Yes, it's a big plot point. He did all that research of how you'd grapple and fling, and yeah,
+Yeah, all that. Yes, it's a big plot point. He did all that research of how you'd grapple and fling, and yeah,
 
 [00:09:25] Adam:  
-yeah,
+Yeah,
 
 [00:09:25] Will:  
-yeah.
+Yeah.
 
 [00:09:26] Adam:  
 So it turns out there's this fascinating story about do whips break the speed of sound, and it is it comes from World War One, where post World War One there were no trucks in Europe. Every truck had been used for the war effort, and everything was destroyed. And delivery still needed to happen. So, for the first time in a couple of decades, people saddled up their horses and started using them for deliveries again. This is immediately post World War One. But the problem they had is they lost a lot of institutional knowledge during the 20 years everyone was driving, and they didn't know how to saddle up horse teams, etc. But they also didn't know they weren't enough whips. There weren't enough whips to keep the horses going, and they discovered that grounding straps from factories - the braided copper grounding straps - made terrific whips.
@@ -311,7 +311,7 @@ Is that something you plan on kind of rebuilding, like you do? You're going to d
 I have a. So I've made my hero helmet. Like I have the ACES helmet. I made three of them, and two of them are spot on, and the third one is freaking perfect. And that third one's my personal kit,
 
 [00:16:00] Norm:  
-right? Like with the bar and the tape application,
+Right? Like with the bar and the tape application,
 
 [00:16:03] Adam:  
 and the bailer bar latch actually works. Chris Gilman at Global Effects sent me one that worked. But the orange suit, I've actually my seamstress Maggie Heiman has actually been working for months on one more orange suit for me that's actually made out of the correct orange Nomex.
@@ -401,7 +401,7 @@ Well, I mean, and it's why I am always a supporter of why remake great movies. D
 Yeah,
 
 [00:20:52] Adam:  
-right. And like, I know that there's a lot of love for the original Sabrina the Teenage Witch, but the reboot with Kiernan Shipka is so brilliant to go super dark with that idea, and just take it a completely different direction.
+Right. And like, I know that there's a lot of love for the original Sabrina the Teenage Witch, but the reboot with Kiernan Shipka is so brilliant to go super dark with that idea, and just take it a completely different direction.
 
 [00:21:07] Norm:  
 Well, you also think of Buffy. Buffy was the first one who did that as a remake, but completely different with a very specific vision that that Whedon had. You mentioned Alien and Aliens, and I think that is one of the topics that gets argued over in terms of which one is better in a series that you're participating in. On on.
@@ -461,7 +461,7 @@ Oh, right. Area 51. Somebody discovers something.
 Kind of. Yeah. I don't want to give too many spoilers, but it's a small small town feel. Two central characters. One is a aspiring DJ on the radio. It's in the '50s, in that era where
 
 [00:24:41] Will:  
-yeah,
+Yeah,
 
 [00:24:42] Norm:  
 local radio was a big thing for people driving on the interstate, and they hear something over. The signal, and it's small film, beautifully shot. There's great tracking shots, and it feels very true to the sensibilities of Twilight Zone, not only in the unraveling of the mystery, but also the way that it's not really about the mystery; it's about the tensions of the time and the people.
@@ -488,7 +488,7 @@ oh,
 they're horrible character caricatures. Like they're unfunny. Um, not not you know
 
 [00:26:32] Adam:  
-right.
+Right.
 
 [00:26:32] Will:  
 It's there's it feels like it was I don't know. It just feels like it needed a little more time maybe to like get tone consistent across, or they tried to four quadrant and make like make it you know own the libs and the alt right people at the same time. And they just missed part of it. I don't know, but Steve, it's nice to see Steve Carell being Steve Carell, in a it's a good format for him.
@@ -701,10 +701,10 @@ Okay. The thing about * The Shining* is that in your head, I'll bet that I bet i
 So I read the book probably twice before I saw the movie. It starts with the movie starts with him driving with them driving up into the mountains, right? It has that long shot of the car running along. Yeah,
 
 [00:36:54] Adam:  
-okay. Yeah,
+Okay. Yeah,
 
 [00:36:55] Will:  
-yeah.
+Yeah.
 
 [00:36:55] Adam:  
 And the interview with Mr. Ullman, the banal, the like long banal.
@@ -746,7 +746,7 @@ Let's figure this out. That would be awesome. Yeah. I would love if I was going 
 Right, yeah.
 
 [00:38:01] Norm:  
-when you do commentary because you have to move to the next scene and you never get to come finish your thought. But on the streaming service, that's what I'd love to see.
+When you do commentary because you have to move to the next scene and you never get to come finish your thought. But on the streaming service, that's what I'd love to see.
 
 [00:38:10] Adam:  
 Oh, interesting.

@@ -62,7 +62,7 @@ and that 152 by the reservoir and all that is my favorite part of the drive now.
 Oh yeah, no, totally. 152 is phenomenal. This is totally different.
 
 [00:02:46] Norm:  
-it's depressing because you see the reservoir levels get lower and lower. But then you can also stop by. Casa de fruta. Get some great dried fruits.
+It's depressing because you see the reservoir levels get lower and lower. But then you can also stop by. Casa de fruta. Get some great dried fruits.
 
 [00:02:54] Will:  
 I have gotten some dried fruits. They tend to make a create some problems a little bit later in the drive occasionally. But delicious dried fruits.
@@ -92,10 +92,10 @@ It is.
 You have what like six shows left, seven shows left?
 
 [00:03:31] Adam:  
-six or seven, something like that, yeah.
+Six or seven, something like that, yeah.
 
 [00:03:32] Norm:  
-culminating in San Francisco.
+Culminating in San Francisco.
 
 [00:03:34] Adam:  
 Yeah, we're finishing up here in San Francisco on the 19th, and that show is to say it's sold out is an understatement. It is packed to the rafters.
@@ -185,7 +185,7 @@ something like that yeah.
 theater like it's weird to go into a place that you're so so familiar with in one context and then go some go in a completely different into a completely different context
 
 [00:06:03] Norm:  
-well it feels like home
+Well it feels like home
 
 [00:06:05] Adam:  
 But it does feel like home and then I'm downstairs and I'm like what are you doing putting the pizza in that green room the pizza goes in the other green room but those guys were really fun Joey and Ken and their crew we had a great time They did the guy who's opening for them Julian Lage also we just it was a whole day of sort of mutual admiration society and hanging out and laughing
@@ -197,7 +197,7 @@ that's cool
 Were you able to stay in touch with pop culture media news
 
 [00:06:29] Adam:  
-yes actually I have been this is going to be a longer podcast than most I suspect I spent I just finished last night the 13 episodes of Jessica Jones
+Yes actually I have been this is going to be a longer podcast than most I suspect I spent I just finished last night the 13 episodes of Jessica Jones
 
 [00:06:38] Norm:  
 incredible
@@ -245,13 +245,13 @@ Seriously, everything is normalized in this, and none of it's ever commented on,
 Who's this production team? I mean, I know obviously it's a Marvel, Marvel.
 
 [00:08:05] Adam:  
-it's a Marvel property. I really that's why we should do a spoiler cast because I haven't done any research on the showrunner or anything like that or their philosophy.
+It's a Marvel property. I really that's why we should do a spoiler cast because I haven't done any research on the showrunner or anything like that or their philosophy.
 
 [00:08:12] Norm:  
 Well, the showrunner had been working, had been trying to do this project long before Marvel had made the deal with Netflix to do this kind of four series run with Daredevil, Jessica Jones, Luke Cage, and Iron Fist. So it was reworked to fit into this universe, but you can tell it's not like Daredevil at all. It doesn't need to
 
 [00:08:32] Adam:  
-no
+No
 
 [00:08:32] Norm:  
 live in that Daredevil universe. It really stands on its own.
@@ -320,7 +320,7 @@ I also needed a break after every episode. I needed to take a break; like it was
 So I have 12 days basically to watch all Jessica Jones, and then you're back in town. We'll
 
 [00:11:08] Adam:  
-yeah, we can do a spoiler cast. Okay. What else did I participate in?
+Yeah, we can do a spoiler cast. Okay. What else did I participate in?
 
 [00:11:12] Norm:  
 Well speaking of television shows, there was also another television show that made its premiere. And we've been excited about this, The Expanse.
@@ -389,7 +389,7 @@ the factions are just divided not just by their long term goals. Not, but you, o
 Yeah,
 
 [00:13:39] Will:  
-you know the the different countries have different feelings about different things, and we have a lot of conflict as a result of those things. Here, you have three factions: the Earthers, the old school, which is where the brunt of humanity lives.
+You know the the different countries have different feelings about different things, and we have a lot of conflict as a result of those things. Here, you have three factions: the Earthers, the old school, which is where the brunt of humanity lives.
 
 [00:13:50] Adam:  
 Yeah,
@@ -404,7 +404,7 @@ Exactly,
 living in domes,
 
 [00:13:58] Adam:  
-yeah,
+Yeah,
 
 [00:13:58] Will:  
 they've had a little bit of bone loss. They're all really tall. It seems like they speak a little bit of a different dialect than the Earth humans.
@@ -446,7 +446,7 @@ Yeah,
 like they've just everything up to this point has been setting up the world
 
 [00:15:21] Adam:  
-exactly.
+Exactly.
 
 [00:15:21] Will:  
 You have two main protagonists. You have Holden on one side, you have Miller the detective on Ceres on the other, and then you have a bunch of supporting and B tier characters who are all pretty interesting.
@@ -482,13 +482,13 @@ Yeah, he is.
 It is immediately obvious that he's a bad cop. But you know the cliche isn't necessarily; it doesn't ride all the way out,
 
 [00:16:10] Adam:  
-right?
+Right?
 
 [00:16:10] Will:  
 So
 
 [00:16:11] Adam:  
-no, it doesn't. And I enjoy. I think that I kept finding each time we bounced into a different faction. I am like, oh, cool! I get to find out what's happening next in this one. Oh, cool! I get to find out what's happening next in this one,
+No, it doesn't. And I enjoy. I think that I kept finding each time we bounced into a different faction. I am like, oh, cool! I get to find out what's happening next in this one. Oh, cool! I get to find out what's happening next in this one,
 
 [00:16:23] Norm:  
 which is kind of that Game of Thrones model when you have so many storylines happening at the same time. You jumping back and forth, and eventually, hopefully, there'll be episodes where you don't need to see. They'll devote more time, and it's less about bouncing and checking in.
@@ -539,7 +539,7 @@ The production value is terrific, and the space stuff. I mean, look, I you know 
 You're talking about the Michael Bay situation,
 
 [00:17:53] Adam:  
-yeah. And I mean, I don't mean space space. I mean, like within the physical space of the film, they manage that very very well in this show, knowing where you are in the world that you're in.
+Yeah. And I mean, I don't mean space space. I mean, like within the physical space of the film, they manage that very very well in this show, knowing where you are in the world that you're in.
 
 [00:18:05] Norm:  
 Yeah, the thing that resonated with me the most there is a little bit of a monologue in the fourth episode where you really get a sense that, and then you imagine okay in Star Trek even though humanity has lived on spaceships and stuff like that it still feels like one humanity. Here, where they're telling a story just 200 years in the future, doesn't seem so far away. Just the fact that there are people, hundreds or thousands of people living, and generations of people living in different places, you meet like that's enough time to form an entirely different culture and mindset where they don't feel like they are Earthlings.
@@ -563,7 +563,7 @@ Oh yeah,
 It’s Syfy is trying this out, and it's great.
 
 [00:19:18] Will:  
-the thing that I liked, the thing that struck me early on because I read this book years ago, I didn't see social commentary there, right? The thing that TV does is really good at is holding a light up to the problems of the modern day.
+The thing that I liked, the thing that struck me early on because I read this book years ago, I didn't see social commentary there, right? The thing that TV does is really good at is holding a light up to the problems of the modern day.
 
 [00:19:31] Adam:  
 Yeah,
@@ -587,7 +587,7 @@ I don't know. I quite like this. I like. I think I'm a bigger fan of the TV show
 I haven't read the book, so
 
 [00:20:07] Will:  
-it's fine to skip. You're good.
+It's fine to skip. You're good.
 
 [00:20:09] Adam:  
 Okay.
@@ -689,13 +689,13 @@ But wait, there is more.
 Well, Adam,
 
 [00:23:08] Adam:  
-I wanted to talk a little bit about the. Apple battery pack.
+I wanted to talk a little bit about the Apple battery pack.
 
 [00:23:12] Will:  
 Oh,
 
 [00:23:12] Adam:  
-can we just briefly mention the Apple battery pack?
+Can we just briefly mention the Apple battery pack?
 
 [00:23:15] Will:  
 I don't cover tech news anymore. I don't know what you're talking about.
@@ -710,7 +710,7 @@ Is it the pimple case? Is that what we're talking about?
 No, no, no. So earlier this week Apple announced and released a case for the iPhone 6 that includes a battery built in.
 
 [00:23:31] Will:  
-not the six plus.
+Not the six plus.
 
 [00:23:31] Norm:  
 Uh, not the six plus, and it's partially maybe to address the concerns that a lot of people have that their iPhone sixes don't have the new ones. Sixes don't last as long. People are obviously using their phones more. It's a crowded market. You can get the Mophie. It's a very popular battery. case.
@@ -719,7 +719,7 @@ Uh, not the six plus, and it's partially maybe to address the concerns that a lo
 There's many, many, many. Yeah,
 
 [00:23:48] Norm:  
-yeah. So Apple dip. It has their own. It's $100, and it has been. It looks weird.
+Yeah. So Apple dip. It has their own. It's $100, and it has been. It looks weird.
 
 [00:23:54] Will:  
 Wow, that is.
@@ -728,10 +728,10 @@ Wow, that is.
 And
 
 [00:23:55] Adam:  
-yeah,
+Yeah,
 
 [00:23:55] Norm:  
-wow. I think the common phrase everyone says it looks like it's a tumor.
+Wow. I think the common phrase everyone says it looks like it's a tumor.
 
 [00:24:02] Adam:  
 Well, so
@@ -794,7 +794,7 @@ Also, a fully charged battery will not bring your phone from 0 to 100. It'll bri
 So okay, here's my recommendation: is to go get one of those little like lipstick case size things that cost $13. Yeah,
 
 [00:25:53] Unknown speaker:  
-that will give you 50% battery.
+That will give you 50% battery.
 
 [00:25:55] Will:  
 Yeah, it plugs in with the USB and it charges, and just chuck that in your bag or in your jacket.
@@ -824,7 +824,7 @@ I got one.
 Yeah,
 
 [00:26:27] Adam:  
-yeah.
+Yeah.
 
 [00:26:27] Will:  
 Norm's got one. Yeah. Pretty sassy.
@@ -866,19 +866,19 @@ It's amazing. It's truly amazing. I bought this because a friend of mine at Pixa
 Built into the OS,
 
 [00:27:40] Adam:  
-right? Are fantastic. Really, the pencil when you draw in pencil and then you zoom in and it's got a pencil texture and it feels it really feels like you're drawing.
+Right? Are fantastic. Really, the pencil when you draw in pencil and then you zoom in and it's got a pencil texture and it feels it really feels like you're drawing.
 
 [00:27:51] Norm:  
 So you're talking about the angular ability,
 
 [00:27:53] Adam:  
-yeah?
+Yeah?
 
 [00:27:53] Norm:  
 The if you're using the actual pencil, quote unquote, tool and you draw at a you tilt your pencil,
 
 [00:27:53] Unknown speaker:  
-yeah?
+Yeah?
 
 [00:28:00] Norm:  
 Then you're actually shading. So actually, smart that way,
@@ -947,7 +947,7 @@ Can you see the drawn notes on your other devices? Do they come across?
 Yeah,
 
 [00:29:46] Will:  
-yeah. And then what's the other app situation like? Can you are there other good drawing apps out there yet?
+Yeah. And then what's the other app situation like? Can you are there other good drawing apps out there yet?
 
 [00:29:50] Norm:  
 So there was a slew of existing kind of productivity apps that
@@ -974,7 +974,7 @@ Um, penultimate,
 Mm hmm. But they don't tap into Apple Notes that that API level. excess of latency
 
 [00:30:10] Will:  
-is that because Apple's not opening it, or is it? Oh, that's lame.
+Is that because Apple's not opening it, or is it? Oh, that's lame.
 
 [00:30:13] Norm:  
 Code is not.
@@ -1028,7 +1028,7 @@ That's got to be fixed.
 Yeah,
 
 [00:30:46] Adam:  
-we got to fix that.
+We got to fix that.
 
 [00:30:48] Will:  
 It's they just released 9.2 this morning.
@@ -1058,16 +1058,16 @@ of yours.
 Yeah,
 
 [00:31:09] Will:  
-yeah. I mean, for me. I have a like I have to use it because I'm doing VR stuff. I have to have a desktop computer for like my work machine is a desktop computer now,
+Yeah. I mean, for me. I have a like I have to use it because I'm doing VR stuff. I have to have a desktop computer for like my work machine is a desktop computer now,
 
 [00:31:17] Adam:  
-right?
+Right?
 
 [00:31:17] Will:  
 Because it has to have a real video card,
 
 [00:31:19] Adam:  
-right?
+Right?
 
 [00:31:19] Will:  
 And like, looking at laptops, why would I spend money on a laptop that I can't do my VR stuff on?
@@ -1175,7 +1175,7 @@ Yes, and the eyes on these puppets are the opposite of Zemeckis' dead eyes.
 Yeah,
 
 [00:33:17] Norm:  
-they're so emotional.
+They're so emotional.
 
 [00:33:20] Adam:  
 It’s cool. Looks really when you see the trailer, you’re like, “Ah!” go ahead.
@@ -1187,7 +1187,7 @@ And then for the people in this room, I think you should both go watch Creed.
 Okay, I heard that from... Yeah.
 
 [00:33:30] Will:  
-what if you've never seen a Rocky movie before?
+What if you've never seen a Rocky movie before?
 
 [00:33:32] Norm:  
 Then you should watch all the Rocky movies except number five, and then watch Creed.
@@ -1223,7 +1223,7 @@ Oh,
 because you know that's next week for us,
 
 [00:34:08] Adam:  
-right? Right? Right?
+Right? Right? Right?
 
 [00:34:08] Will:  
 I watched the first Star Wars for the first time in probably 10 years the other day. I'd forgotten how intense, like that opening scene on the blockade runner. Yeah. Like how much world building happens with almost no dialogue, right? In that first like 15 minutes of that movie, yeah. I was like, oh right, George Lucas made good movies.
@@ -1394,7 +1394,7 @@ I really look forward to one of these getting beat to crap in my Inspire case as
 No,
 
 [00:38:01] Will:  
-have you registered yet?
+Have you registered yet?
 
 [00:38:01] Adam:  
 What's that?

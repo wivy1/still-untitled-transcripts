@@ -212,7 +212,7 @@ Think about the holidays that you went home to see your parents on when you were
 No, it like it was even more barren and empty than Burning Man. It was really surprising this year, but it was quite unique.
 
 [00:04:48] Will:  
-I love you get dinner reservations. go to movies, whatever.
+I love you get dinner reservations, go to movies, whatever.
 
 [00:04:52] Adam:  
 We went to Delfina Pizzeria at like seven p.m. and there was no one in the place on like a Thursday. Oh no, it wasn't Thursday because that's Thanksgiving. Wednesday, I think. Anyway, welcome back.
@@ -335,7 +335,7 @@ And I watched Ghostbusters, and I watched Dirty Dancing.
 Yeah,
 
 [00:07:03] Will:  
-okay.
+Okay.
 
 [00:07:03] Adam:  
 And it is, yeah, it's a retelling of how the film got made. Often talking to the producers, talking to people that worked on the film. Here is who you are never talking to. Any of the people who are in the film,
@@ -470,7 +470,7 @@ so they did all those big exteriors over there.
 Okay,
 
 [00:10:42] Adam:  
-yeah, and like 22 days of filming or something.
+Yeah, and like 22 days of filming or something.
 
 [00:10:42] Adam:  
 It was like a five, $4.5 million movie.
@@ -512,7 +512,7 @@ Oh,
 she plays like a special ops person. I think
 
 [00:11:13] Norm:  
-yes. Name escapes me. No, no, no.
+Yes. Name escapes me. No, no, no.
 
 [00:11:18] Adam:  
 You remembered it last week on the podcast.
@@ -551,7 +551,7 @@ No, I watched the second to the last one. Okay, can we do a spoiler a little tal
 Let's wait until the very end and talk about it at the very end. Yeah,
 
 [00:11:41] Adam:  
-yeah. But this is the one with Cal, right?
+Yeah. But this is the one with Cal, right?
 
 [00:11:43] Will:  
 Yeah.
@@ -563,7 +563,7 @@ Oh shit! That is one of the great cliffhangers I have ever seen.
 I would love. There's a turn and there's a moment and when you go back and watch that episode again because I watched it twice on the plane on the way back I was like I stopped watching it I was like I gotta watch that again clapping on the plane just to be clear not a normal behavior
 
 [00:12:03] Adam:  
-no
+No
 
 [00:12:03] Will:  
 I turned around and just watched the whole thing I fast forwarded a little bit but I watched most of that whole episode two times in a row and was just like oh right they told you this is all it's all
@@ -572,7 +572,7 @@ I turned around and just watched the whole thing I fast forwarded a little bit b
 there
 
 [00:12:13] Will:  
-yeah it's all there
+Yeah it's all there
 
 [00:12:14] Adam:  
 amazing
@@ -611,7 +611,7 @@ The first half or the back half.
 The first half,
 
 [00:13:41] Will:  
-okay.
+Okay.
 
 [00:13:41] Adam:  
 At any rate I've been really enjoying all the serialized television I've been watching between the Mandalorian and the Morning Show, and. Watchmen, and there's something else. His Dark Materials. I'm like every week, I got stuff to keep up with, and that's been really lovely.
@@ -644,7 +644,7 @@ One.
 That's what I thought.
 
 [00:14:25] Will:  
-Well, you have this one that you haven't watched yet. that neither of us have watched yet, and then next week.
+Well, you have this one that you haven't watched yet that neither of us have watched yet, and then next week.
 
 [00:14:28] Adam:  
 I literally don't want to go home today. Well, we got a lot to do today.
@@ -674,7 +674,7 @@ This is the third question I ask. I think
 It's you know we're gonna move it over to the tested offices. You know that's where.
 
 [00:15:49] Will:  
-we could just be on the set. It'll be a new podcast.
+We could just be on the set. It'll be a new podcast.
 
 [00:15:52] Norm:  
 These things are all we have conversations off podcast about this. We shall. We shall. This past weekend, I was also at the Dickens Fair.
@@ -749,7 +749,7 @@ Mm-hmm. Mm-hmm.
 We came within a one day of getting all the correct permitting to replicate the Bullitt chase in all of the correct locations in San Francisco, including catching air. Including catching air on 22nd Street above Noe Valley,
 
 [00:18:04] Will:  
-yeah,
+Yeah,
 
 [00:18:04] Adam:  
 And all the other ones
@@ -767,7 +767,7 @@ Give it another 20 years.
 12, 13 years ago,
 
 [00:18:17] Will:  
-yeah.
+Yeah.
 
 [00:18:17] Adam:  
 But still, this city official was so difficult to deal with. They were like, " You've got it. You have to get a certain amount of neighbor permission
@@ -1016,7 +1016,7 @@ Last chance.
 Last chance. If you have not watched this, turn it off. We're not going to do anything else after this. We're just going to turn it off. I, when she said that, I was like, oh. And she started talking about true cases of amnesia, 100% amnesia, and I was like, oh shit,
 
 [00:23:21] Adam:  
-right?
+Right?
 
 [00:23:22] Will:  
 Because they planted that seed in like the first episode.
@@ -1028,13 +1028,13 @@ Also, I will point out that there was always an aspect. I think, if I am not inc
 And they talk around it, intentionally.
 
 [00:23:46] Adam:  
-right? We still don't know. Do we know? Like Angela's story of her leaving Vietnam happens much younger than she supposedly left Vietnam with Cal.
+Right? We still don't know. Do we know? Like Angela's story of her leaving Vietnam happens much younger than she supposedly left Vietnam with Cal.
 
 [00:23:55] Will:  
 Yeah,
 
 [00:23:56] Adam:  
-yeah, and that I noticed that a couple of episodes ago. Of like, something's not quite like. There's a piece of the story.
+Yeah, and that I noticed that a couple of episodes ago. Of like, something's not quite like. There's a piece of the story.
 
 [00:24:02] Will:  
 Well, The nostalgia episode has a little bit of that.
@@ -1115,7 +1115,7 @@ I was all like, " Oh!" I literally, I went like this on the airplane, and Gina l
 And then it what the show does great because it has all these twists and turns and incredible callbacks to the comic book, of course, is that it still does what the original comic book did, which is it is this commentary on what it means to be a superhero. Why would someone put on a mask? And so they always call back to that Laurie Blake monologue when they're driving the car with Petey Where she has she lays out the thesis: people wear masks to hide their pain,
 
 [00:26:02] Adam:  
-right?
+Right?
 
 [00:26:02] Norm:  
 No, and then she goes, " No, I wear a mask to protect myself." I was right from the pain. And you see very clearly in that episode her Batman origin story, her parents dying at the hands, and so it is laid out in this episode that you guys haven't seen yet. And it's called"God Walks Into a Bar." A bar, and it is their relationship, and it is all explained. And go
@@ -1154,7 +1154,7 @@ And so that is unpacked.
 Fascinating. Oh my god, I can't, I can't wait. Yeah, I can't wait.
 
 [00:26:51] Norm:  
-it is. I know we love both Mandalorian and Watchmen, but I think when you watch them side by side, you see how one is just candy and one is [I digest - unclear]
+It is. I know we love both Mandalorian and Watchmen, but I think when you watch them side by side, you see how one is just candy and one is [I digest - unclear]
 
 [00:27:05] Adam:  
 what Damon's doing with it is that some of the most. Amazing layered social commentary that I about about media about superhero movies, but also about race and America and capitalism. I mean, it is this wonderfully deep dive.
@@ -1205,7 +1205,7 @@ I don't mind. I'm not decrying bottle episodes. I'm just saying every now and th
 Yeah. So like Mandalorian, you contrasted this Mandalorian. I've thought about this a lot because I really like Mandalorian, but I don't. It is something that washes off of me in the moment. The episodes. I'm like, I barely even remember what the episode that I've seen that Adam hasn't seen yet is about. But I remember watching it, and I remember enjoying it, and I remember thinking it was really pretty. Did you see how they're doing the scenery on that? By the way,
 
 [00:28:48] Adam:  
-no.
+No.
 
 [00:28:49] Will:  
 I know we said we weren't going to talk about anything after the Watchmen
@@ -1226,7 +1226,7 @@ But it's all rendered in real time. So they can if Favreau's watching the scene,
 Oh my gosh.
 
 [00:29:16] Will:  
-this mesa 30 degrees to the right." They can just pick it up and move it in, and it's unreal. So it just does it.
+This mesa 30 degrees to the right." They can just pick it up and move it in, and it's unreal. So it just does it.
 
 [00:29:21] Adam:  
 Oh my god,

@@ -104,7 +104,7 @@ Totally, yeah, that's like the perfect way to put that too. Absolutely.
 There's every now and then the group shares a laugh, and I forget that we're not in the same room because we're all giggling about the same stupid thing, and somehow that feels super. That feels like the hug that I miss so much.
 
 [00:08:42] Beverly:  
-exactly. Yeah, I - I never thought that I would be able to connect in that way with people and that. So I'm - I'm - I'm an extroverted introvert, and so going to conventions I can do, but I can only do so for a certain amount of time before I'm like, I need to shut down. So I never expected to be craving. These kinds of more in-depth conversations with people, certainly not in a digital format, because I just don't like talking on the phone. I don't know, but it's different. It's a different world now. I can do this. I've been looking forward to this. This is really fun. I love this. Uh. Yeah. So it's 2020 has been really weird.
+Exactly. Yeah, I - I never thought that I would be able to connect in that way with people and that. So I'm - I'm - I'm an extroverted introvert, and so going to conventions I can do, but I can only do so for a certain amount of time before I'm like, I need to shut down. So I never expected to be craving. These kinds of more in-depth conversations with people, certainly not in a digital format, because I just don't like talking on the phone. I don't know, but it's different. It's a different world now. I can do this. I've been looking forward to this. This is really fun. I love this. Uh. Yeah. So it's 2020 has been really weird.
 
 [00:09:30] Adam:  
 I totally agree. The A/B testing that 2020 is requiring is extensive.
@@ -281,13 +281,13 @@ If I can, yes. And we, I have a good friend of mine, Melanie from Deela Designs.
 that's the thing is you every extra pair of eyes is a really big help. And this is also sometimes the way for me. It's often the way I find the pose that I'll use at the con. Right,
 
 [00:25:03] Beverly:  
-yeah,
+Yeah,
 
 [00:25:04] Adam:  
-yeah. The hero photo pose that comes out of those of that experimentation,
+Yeah. The hero photo pose that comes out of those of that experimentation,
 
 [00:25:08] Norm:  
-yeah,
+Yeah,
 
 [00:25:09] Beverly:  
 yeah.
@@ -338,7 +338,7 @@ Right, yeah.
 I've certainly on Halloween here in San Francisco, I tend to put on a costume. But last Halloween, I put on Captain America, and I rode my Onewheel across San Francisco as Captain America therapy because I thought my therapist should see me in my natural state.
 
 [00:29:33] Beverly:  
-That's amazing. That's great. Yeah, we'll see what Halloween looks like this year. the other thing I've been noticing that a lot of cosplayers are doing is they are pivoting to creating content, like creating tutorials, or starting a YouTube channel, or like starting a Patreon, or Finding the time, they're finding the time to focus on these smaller projects and recording them, documenting them, and making tip sheets, and kind of putting putting more things back out into the community, which I think is awesome. I feel like almost everyone that I know has been doing some version of that, which is kind of neat, and I am sure that that's gonna -
+That's amazing. That's great. Yeah, we'll see what Halloween looks like this year. The other thing I've been noticing that a lot of cosplayers are doing is they are pivoting to creating content, like creating tutorials, or starting a YouTube channel, or like starting a Patreon, or Finding the time, they're finding the time to focus on these smaller projects and recording them, documenting them, and making tip sheets, and kind of putting putting more things back out into the community, which I think is awesome. I feel like almost everyone that I know has been doing some version of that, which is kind of neat, and I am sure that that's gonna -
 
 [00:30:21] Adam:  
 That's really exciting.

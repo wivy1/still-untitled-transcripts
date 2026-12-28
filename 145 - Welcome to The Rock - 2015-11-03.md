@@ -131,7 +131,7 @@ Wow.
 of analysis of testimony from other inmates and examination of artifacts they left behind, stuff that washed up on the shore. And
 
 [00:03:27] Norm:  
-it was only the one escape.
+It was only the one escape.
 
 [00:03:29] Adam:  
 What's that?
@@ -170,7 +170,7 @@ No, he's just literally doing this.
 He's going in circles.
 
 [00:05:50] Adam:  
-actually, he said since then that he could tell I was doing a lot of the work, so he figured he didn't have to.
+Actually, he said since then that he could tell I was doing a lot of the work, so he figured he didn't have to.
 
 [00:05:56] Will:  
 Wow. So that's one of those things. If you're out with three people in a boat, at least one of them is not going to know how to paddle.
@@ -284,7 +284,7 @@ You no, there's space behind the jail was built for escape. When you look at how
 Hey, I know what that is. It's the wet wall,
 
 [00:09:17] Adam:  
-right? It is the wet wall, like from the Matrix. Yeah. So, we I asked if I could, you know, parkour up the wet wall, and they said yes. But then I realized I couldn't grab onto any of the ancient plumbing, and that it would be bad if I fell, so I didn't. But the the escapees actually made that climb every night for months onto the roof of that cell block in order to assemble the rafts. And even more than that, when you look at how they did it, they socially engineered the guards to choose the the lazier guards to have the night shift. And at one point, one of the guards I'm probably remembering this somewhat wrong, but I remember reading at one point one of the guards was going to get replaced, and they managed to keep him from getting replaced because he would sleep on the job and let them have a couple of hours of peace to put their raft together.
+Right? It is the wet wall, like from the Matrix. Yeah. So, we I asked if I could, you know, parkour up the wet wall, and they said yes. But then I realized I couldn't grab onto any of the ancient plumbing, and that it would be bad if I fell, so I didn't. But the the escapees actually made that climb every night for months onto the roof of that cell block in order to assemble the rafts. And even more than that, when you look at how they did it, they socially engineered the guards to choose the the lazier guards to have the night shift. And at one point, one of the guards I'm probably remembering this somewhat wrong, but I remember reading at one point one of the guards was going to get replaced, and they managed to keep him from getting replaced because he would sleep on the job and let them have a couple of hours of peace to put their raft together.
 
 [00:09:17] Will:  
 Wow, that's great.
@@ -476,7 +476,7 @@ San Francisco, that's really L.A.
 Yeah,
 
 [00:15:53] Will:  
-well, they have the hill.
+Well, they have the hill.
 
 [00:15:55] Adam:  
 They have the hill.
@@ -542,7 +542,7 @@ Oh yeah,
 That's a deep cut.
 
 [00:16:35] Adam:  
-that's a really good one.
+That's a really good one.
 
 [00:16:38] Will:  
 Anything else?
@@ -572,7 +572,7 @@ It’s based on the true one. No, it's true story.
 Yeah,
 
 [00:17:07] Norm:  
-yeah.
+Yeah.
 
 [00:17:07] Adam:  
 What is that film called? The Jason Statham.
@@ -698,7 +698,7 @@ Yeah.
 and then they come together at the airport and that air the airport scene when they're standing I think at the baffles at the end of what looks like LAX
 
 [00:19:22] Adam:  
-yeah
+Yeah
 
 [00:19:23] Will:  
 is is just
@@ -710,19 +710,19 @@ one of the great shootouts in movie history totally belongs right alongside any 
 worth both VHS tapes
 
 [00:19:33] Will:  
-yeah it was a two VHS tape
+Yeah it was a two VHS tape
 
 [00:19:33] Adam:  
-really
+Really
 
 [00:19:33] Will:  
 yeah
 
 [00:19:33] Adam:  
-wow
+Wow
 
 [00:19:33] Will:  
-yeah yeah I bought that a long time ago
+Yeah yeah I bought that a long time ago
 
 [00:19:40] Adam:  
 we found a tape cassette in one of the cars we destroyed last week
@@ -746,10 +746,10 @@ Did you throw it?
 I was on the Alameda runway I was expecting to go half the runway
 
 [00:20:03] Will:  
-okay okay and Norm any other Do we feel like we've mined the Alcatraz topic entirely Yeah.
+Okay okay and Norm any other Do we feel like we've mined the Alcatraz topic entirely Yeah.
 
 [00:20:09] Norm:  
-no I remember the Rock being filmed.
+No I remember the Rock being filmed.
 
 [00:20:12] Will:  
 Really?

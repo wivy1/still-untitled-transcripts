@@ -131,7 +131,7 @@ Well, there's the encyclopedia, the standard. Here's your encyclopedia Britannic
 Yeah,
 
 [00:09:21] Norm:  
-yeah. Some of them, the actual bookcase is too narrow, and it makes you look diminutive. Adam, you have a nice wide bookcase.
+Yeah. Some of them, the actual bookcase is too narrow, and it makes you look diminutive. Adam, you have a nice wide bookcase.
 
 [00:09:30] Adam:  
 So the 14 Billy bookcases that are displaying my collection in the other room. I'm in the office of the cave right now. This is actually, yeah, this is my little sanctum here, and it hasn't always been. In fact, for most of my time in the cave, this has been a sort of a catch-all room. But in this moment, I need a lot of quietude, and the shop can be hot or cold, and it can also be noisy. So I've been doing a lot more of my Zoom calling in here, and I spent some time last week making this room a lot nicer. So. There's two Billy bookcases here, and notice I built across the top of them, because one of my axioms about storage and shelving is there's always more room on the Z axis if you're looking. And then I've got a white lit Billy for some super special stuff I have in here. Norm, I guess I should do a show and tell of my office.
@@ -170,13 +170,13 @@ crazy, crazy.
 I know the future.
 
 [00:11:47] Adam:  
-Yeah, and so the books here are like actually my book collection needs a little work because I've got stuff here that is also supported at the house like categories. I've got some film books here. The whole top shelf is all Blade Runner and Alien books. I've got a whole bunch of my reference. Oh yeah. so my reference library up here, like I build bibles for Millennium Falcon, ZF1, Star Lord costumes. All of those bibles end up, you know, the hard copy pictures that I use to build and design stuff ends up up there. And then I've got some other. I will do a show and tell in here, Norm. That's.
+Yeah, and so the books here are like actually my book collection needs a little work because I've got stuff here that is also supported at the house like categories. I've got some film books here. The whole top shelf is all Blade Runner and Alien books. I've got a whole bunch of my reference. Oh yeah. So my reference library up here, like I build bibles for Millennium Falcon, ZF1, Star Lord costumes. All of those bibles end up, you know, the hard copy pictures that I use to build and design stuff ends up up there. And then I've got some other. I will do a show and tell in here, Norm. That's.
 
 [00:12:26] Norm:  
 And by the way,
 
 [00:12:27] Adam:  
-yeah.
+Yeah.
 
 [00:12:28] Norm:  
 Now it feels like the perfect time to realize if you would ever make use of your bookcase, right? Like some people have books, and I know, like Will, you did a big purge years ago. I remember because you went full digital. You went with e-books, But if a month of staying and sheltering at home hasn't gotten you to your physical archive of whether it's DVDs, Blu-rays, books, magazines. Then maybe you're not keeping it there for the right reason.
@@ -233,7 +233,7 @@ Oh, that would be great because it would be a fun one-day build, right?
 Yeah,
 
 [00:15:46] Norm:  
-yeah. Like a physical thing that can travel.
+Yeah. Like a physical thing that can travel.
 
 [00:15:50] Adam:  
 Okay, where do I? How do I adjust this background? My depth of field. I just want to touch that.
@@ -401,7 +401,7 @@ Yeah, it's a screwball comedy of and maybe one of the first kind of manic pixie 
 Franklin Street, yeah,
 
 [00:23:23] Norm:  
-yes, Van Ness, absolutely, yeah.
+Yes, Van Ness, absolutely, yeah.
 
 [00:23:25] Adam:  
 What and what was the third film?
@@ -473,7 +473,7 @@ But they show. It it's it felt very much what like living in San Francisco in tw
 Right.
 
 [00:27:22] Will:  
-that like they have people watching a movie in Dolores Park and it's like a lot of places that you don't normally see in San Francisco movies get represented that in that film in a very loving way.
+That like they have people watching a movie in Dolores Park and it's like a lot of places that you don't normally see in San Francisco movies get represented that in that film in a very loving way.
 
 [00:27:32] Norm:  
 Oh God, Tommy Wiseau's The Room is also based in San Francisco.
@@ -518,7 +518,7 @@ Was it on Lombard Street?
 It was on Lombard Street. Yeah,
 
 [00:29:44] Adam:  
-yeah.
+Yeah.
 
 [00:29:45] Will:  
 It's on like the obviously the famous stretch of Lombard Street. That's the windiest street in the world, and it's you know a $25 million house now, probably.
@@ -566,10 +566,10 @@ Oh God.
 I might not have been the first stop, but I know they played the Cow Palace.
 
 [00:30:58] Will:  
-on that first tour. Wow. Yeah, I thought. Yeah, the um, the that crash ended at one of our first Norman and my the first places that Norman and I worked together. The the where the bad guys crash into construction equipment, and I assume the construction equipment they crash into is when they were building that building because it's it was built that movie was shot so. happy coincidence for the filmmakers,
+on that first tour. Wow. Yeah, I thought. Yeah, the um, the that crash ended at one of our first Norman and my the first places that Norman and I worked together. The the where the bad guys crash into construction equipment, and I assume the construction equipment they crash into is when they were building that building because it's it was built that movie was shot so, happy coincidence for the filmmakers,
 
 [00:31:19] Adam:  
-totally unconnected to any of this. Norm, you know the one day build that I uploaded last week of the battery charger.
+Totally unconnected to any of this. Norm, you know the one day build that I uploaded last week of the battery charger.
 
 [00:31:26] Norm:  
 Yes.
@@ -590,7 +590,7 @@ Yeah, but wait a second. Oh my God, we mentioned it's a for some reason it's not
 And that's a good sound,
 
 [00:31:53] Adam:  
-right? Oh yeah, it's really well made.
+Right? Oh yeah, it's really well made.
 
 [00:31:56] Will:  
 Oh yeah.
@@ -635,7 +635,7 @@ That's what I was going to say. My point was she got railroaded because of she h
 Elaine May,
 
 [00:32:46] Will:  
-yeah,
+Yeah,
 
 [00:32:47] Adam:  
 Elaine May and her early writing and comedy work with Mike Nichols is really really important American comedy. What they were doing, nobody else was coming even close to. It was a very weird and wonderful thing. She's super important to American comedy, and you know so much more to her than Ishtar.

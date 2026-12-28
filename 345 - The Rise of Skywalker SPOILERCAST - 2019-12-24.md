@@ -50,7 +50,7 @@ Tuesday, Christmas Eve. Happy, Merry Kwanzaa, Christmas Festivus, whatever feats
 Yeah,
 
 [00:00:37] Will:  
-yeah. Have a good Festivus.
+Yeah. Have a good Festivus.
 
 [00:00:38] Norm:  
 A reflection on the year and also the decade. Even though I am sure everyone will say the decade's not over until next year.
@@ -473,7 +473,7 @@ It's One to one.
 Yeah,
 
 [00:10:56] Adam:  
-yeah. I mean, when we get and talk about the art of the Rise of Skywalker coffee table book, it's going to be delicious. Like you're just gonna you know spend a week in there.
+Yeah. I mean, when we get and talk about the art of the Rise of Skywalker coffee table book, it's going to be delicious. Like you're just gonna you know spend a week in there.
 
 [00:11:07] Norm:  
 Every frame is like a painting.
@@ -620,7 +620,7 @@ let's just be clear. No doubt about it, it's Lando's sexual energy that united t
 Look, look,
 
 [00:14:42] Norm:  
-right?
+Right?
 
 [00:14:44] Adam:  
 That's hilarious.
@@ -671,10 +671,10 @@ Oh, the little guy.
 Yes,
 
 [00:15:45] Adam:  
-yeah,
+Yeah,
 
 [00:15:46] Norm:  
-yeah.
+Yeah.
 
 [00:15:46] Adam:  
 So you think it's the same team that made Baby Yoda, the Baby Yoda puppet?
@@ -707,7 +707,7 @@ yeah,
 another kind of cheap sleight of hand.
 
 [00:16:26] Adam:  
-that felt that that felt a little yeah easy.
+That felt that that felt a little yeah easy.
 
 [00:16:29] Will:  
 Yeah. Oh. Oh. There must have been a second ship. Oh. Oh. Oh. Okay. That makes sense.
@@ -758,13 +758,13 @@ or like he picks up the accent of the
 French,
 
 [00:17:30] Will:  
-yeah, the accent of the first person he talks to, or something.
+Yeah, the accent of the first person he talks to, or something.
 
 [00:17:33] Norm:  
 That was a really funny smash cut, though. It was like, oh, you're not going to do that to me, and then immediately,
 
 [00:17:37] Will:  
-oh yeah,
+Oh yeah,
 
 [00:17:37] Norm:  
 he's plugged in, and yeah.
@@ -833,10 +833,10 @@ And I and you know
 very Tetsuo, very
 
 [00:19:54] Will:  
-oh yeah
+Oh yeah
 
 [00:19:54] Adam:  
-yeah very body horror from Akira kind of thing.
+Yeah very body horror from Akira kind of thing.
 
 [00:19:57] Will:  
 And the thing that I loved, the thing that I did love about this that is actually good is he solved the problem from Return of the Jedi, which is. How can Luke defeat evil without becoming evil himself? And by forcing, by by returning his own, using his own power against him, yada yada.
@@ -875,7 +875,7 @@ Yeah, I got no beef with that. I got no beef with using the force to make people
 With some type of count,
 
 [00:21:15] Will:  
-yeah.
+Yeah.
 
 [00:21:15] Norm:  
 Hmm. The moment and the sound design for the moment where she feels all the Jedi that have lived in the past within her
@@ -917,13 +917,13 @@ Yeah it's funny that he says that. I had a real problem with his letter and his 
 that literally had a roller coaster sequence.
 
 [00:22:57] Adam:  
-you knew was going to be a theme park ride on the tracks of the mining, and you know the Marvel films. To be honest, for me, they tend to lack those really obvious action sequences that someone was hoping some Imagineers could turn into a gazillion dollar enterprise,
+You knew was going to be a theme park ride on the tracks of the mining, and you know the Marvel films. To be honest, for me, they tend to lack those really obvious action sequences that someone was hoping some Imagineers could turn into a gazillion dollar enterprise,
 
 [00:23:11] Will:  
 or that they would turn into a video game,
 
 [00:23:12] Adam:  
-right?
+Right?
 
 [00:23:12] Will:  
 Right. Like if you look at the prequels, where you had the sequence, the platforming sequence where R2-D2 flies through the droid factory and has to rescue.
@@ -935,7 +935,7 @@ Yep. Yep.
 Yeah, they made a whole game about the pod racing,
 
 [00:23:24] Adam:  
-right? Yeah, exactly. So I tend to find that much more with the Star Wars universe films than with the Marvel universe films.
+Right? Yeah, exactly. So I tend to find that much more with the Star Wars universe films than with the Marvel universe films.
 
 [00:23:33] Will:  
 One thing I absolutely loved,
@@ -980,7 +980,7 @@ Blurrgs are
 Kuiil's animals from the Mandalorian. Oh,
 
 [00:24:03] Norm:  
-oh, oh, the Quill or
+Oh, oh, the Quill or
 
 [00:24:04] Adam:  
 Quinn.
@@ -1010,7 +1010,7 @@ Um.
 So,
 
 [00:24:30] Will:  
-yeah, it was fine.
+Yeah, it was fine.
 
 [00:24:35] Adam:  
 Look, I mean, again, I am just going to go back to saying this. You are just going to end up with something this big. My favorite thing about it is there is nothing about it that was stupid or dumb, which is frankly something that happens to a lot of big capper movies. Like there ends up being so much deus ex machina.
@@ -1028,7 +1028,7 @@ Did the new robot do anything?
 The new little robot,
 
 [00:25:05] Norm:  
-yeah. Except be cute and sell merch.
+Yeah. Except be cute and sell merch.
 
 [00:25:07] Will:  
 Yeah, he means he's going to sell a lot of toys.
@@ -1052,7 +1052,7 @@ Yeah, he knew who Rey's parents were. He was like on a ship and saw Rey's parent
 He was on Rey's parents' ship,
 
 [00:25:20] Adam:  
-right?
+Right?
 
 [00:25:21] Will:  
 Okay, so he was Rey's robot from her youth.
@@ -1160,7 +1160,7 @@ So I and I felt like that storyline, still underdeveloped, came at the cost of t
 See, I felt like there wasn't the thing that bummed me out is that I felt like Rey definitely got her conclusion right. Poe got his conclusion. He's the leader that the rebellion needs now. I felt like Finn kind of didn't get didn't
 
 [00:27:43] Norm:  
-yeah Poe Poe got his
+Yeah Poe Poe got his
 
 [00:27:44] Will:  
 Poe Poe got his
@@ -1169,7 +1169,7 @@ Poe Poe got his
 I agree
 
 [00:27:45] Will:  
-yeah I felt Finn got kind of changed.
+Yeah I felt Finn got kind of changed.
 
 [00:27:48] Adam:  
 I mean Chewbacca even got his medal of Yavin finally.
@@ -1292,7 +1292,7 @@ But Endgame ended amazingly, and then had its extended epilogue that lay the see
 Yep, yep.
 
 [00:29:21] Norm:  
-right? All these like things, and I felt like we know Star Wars isn't going to end. Like the Star Wars saga, I am okay with Rey Skywalker going off into the world and doing her own thing. I don't need to revisit these characters, but like lay some seeds in the universe. Right? What does it mean now that the Emperor and the Final Order are gone? Right? It was a great place.
+Right? All these like things, and I felt like we know Star Wars isn't going to end. Like the Star Wars saga, I am okay with Rey Skywalker going off into the world and doing her own thing. I don't need to revisit these characters, but like lay some seeds in the universe. Right? What does it mean now that the Emperor and the Final Order are gone? Right? It was a great place.
 
 [00:29:39] Will:  
 10,000 years of peace. They're cool. Everything's good.
@@ -1352,7 +1352,7 @@ I can make another. There is another.
 I mean, I think of the things you've made recently. Yeah. There are techn technological elements that. Could work well,  Yeah,
 
 [00:31:08] Adam:  
-indeed. indeed.
+indeed. Indeed.
 
 [00:31:08] Will:  
 Some of those.
@@ -1451,7 +1451,7 @@ That's a great one to watch.
 Yeah, so I figured we'll just buy like tranches of eight or nine tickets at Alamo, just around the corner, and just send people there as we
 
 [00:32:49] Will:  
-yeah buy out the theater,
+Yeah buy out the theater,
 
 [00:32:49] Unknown speaker:  
 Exactly.
@@ -1463,7 +1463,7 @@ bring them all in. It is more. I'm gonna go see it again because Gina hasn't see
 I am really curious from people out there yes, what you think about it, but also what the theater experience has been like. I think
 
 [00:33:03] Adam:  
-right.
+Right.
 
 [00:33:03] Norm:  
 Like you know, what were the moments that people gasped, or and what was it? Did it feel like at the end?
@@ -1499,7 +1499,7 @@ This might... I was just going to say I think this is our final one of the year.
 Best of.
 
 [00:33:47] Norm:  
-yeah, exactly.
+Yeah, exactly.
 
 [00:33:49] Will:  
 But that Last Jedi one up there, people love that.

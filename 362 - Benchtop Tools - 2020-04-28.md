@@ -53,7 +53,7 @@ And the small CCDs that were able to and the way TV shows were shot in kind of t
 Oh, interesting. Yeah, yeah.
 
 [00:02:22] Will:  
-what have you guys been up to?
+What have you guys been up to?
 
 [00:02:24] Adam:  
 We've been. I'm amazed at how many dishes three people can generate. I am. We are loading a packed dishwasher every single day. Wow. We feel virtuous because we are eating all the leftovers. We're doing lots of mashups and combines, and that's been delightful.
@@ -92,7 +92,7 @@ And I actually have a I think it's a 14 or 16 inch Teflon pan, which is perfect 
 Well, especially if it's delivery. Yeah,
 
 [00:03:54] Will:  
-yeah.
+Yeah.
 
 [00:03:56] Adam:  
 Because it's just arriving, just so good. We actually have. Go ahead.
@@ -101,7 +101,7 @@ Because it's just arriving, just so good. We actually have. Go ahead.
 Oh, I was going to say on Saturday I actually made pizza. I made dough and everything. So I got up in the morning. I was like, I want to do pizza, and like the delivery experience wasn't great the last time. So I dug out. I usually like when I have a day when I'm not going to leave it overnight to proof. I do. There's a James Beard quick dough recipe that's like two hours, and it uses some olive oil and some stuff you're not supposed to put in pizza dough. But I had enough time to do their long recipe, which I'd never done before, and it's very similar to the Roberta's. It's just flour and yeast and salt,
 
 [00:04:31] Adam:  
-yeah,
+Yeah,
 
 [00:04:31] Will:  
 And water, and you mix it all up by hand and roll it out, and it was the best pizza dough I've ever made. I think
@@ -338,7 +338,7 @@ And that one also took a lot of work to get it up to snuff, to get it to be real
 I feel like when we first started coming into your shop, there were a lot of machine tools that you didn't use that much because you -
 
 [00:17:17] Adam:  
-oh yeah, well there was that series. There was a series two Bridgeport that someone was trying to give me for a long time that was like set up for CNC, and I ended up giving it back. I didn't. That was more machine than I needed or wanted to deal with.
+Oh yeah, well there was that series. There was a series two Bridgeport that someone was trying to give me for a long time that was like set up for CNC, and I ended up giving it back. I didn't. That was more machine than I needed or wanted to deal with.
 
 [00:17:30] Will:  
 Yeah. Well, thank you so much. That's really helpful.
@@ -434,7 +434,7 @@ I remember I bought my first Curta organ grinder coffee grinder calculator. I ha
 It's funny that stuff happens in such unexpected places. I remember there was, like every once in a while there'll be a video game that will let you root a console or something like that, and it's almost always some terrible like movie license tie-in like some kids title like Barbie Horse Adventures or something like that, and then the news of the hack gets released, and all of a sudden you know whether it's a Blu-ray disc that lets you hack a Blu-ray player or drive or whatever those things they go off the you know they get really expensive really fast. So
 
 [00:21:31] Adam:  
-yeah. Um.
+Yeah. Um.
 
 [00:21:34] Norm:  
 Not we're not doing a Mikey and Nicky spoiler cast this week. So I want to -
@@ -779,7 +779,7 @@ I got to wrap it up. I got stuff coming to the door. I got things on the shop.
 Well,
 
 [00:34:51] Will:  
-yeah. I guess that's it. Norm, what's on the site?
+Yeah. I guess that's it. Norm, what's on the site?
 
 [00:34:54] Norm:  
 Lots of builds on the site. We'll see you, Adam. But I will text everyone to remind them to watch the movie.

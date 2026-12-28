@@ -89,7 +89,7 @@ Well, I mean, and then in the case of like the Indian matchmaking show, it feels
 Right,
 
 [00:02:51] Norm:  
-right, yeah.
+Right, yeah.
 
 [00:02:52] Joey:  
 I wonder how much of things are being pulled out of the archive from like years past that they've been sitting on. How much stuff was just almost done that they just rushed through? It's interesting.
@@ -329,7 +329,7 @@ Yeah, Kiss Kiss Bang Bang. Nice Guys, absolutely.
 Yeah. Kiss Kiss Bang Bang is so good. Yeah. So there's in theater what you'd say what I think you could say about Mamet is it's Brechtian and Brecht was famous in theater for making theater that was about the making of theater, right? The machinations were all on display and part of the display. So it's that it's all it's that meta commentary where you're not trying to like take people away. You're showing them that you're taking them away, but we're all clear that we're in this together. So it's a kind of a mannerist, obvious way of playing with the jokes and Shane. Like almost nobody's better at that than Shane Black, who's like my favorite jokes in movies are always when A character in the film says precisely what I'm thinking as a viewer, like when the guy sees that thing,
 
 [00:24:01] Joey:  
-right?
+Right?
 
 [00:24:03] Adam:  
 In the thing and says, " You got to be effing kidding me."
@@ -356,10 +356,10 @@ The Fast film is one of your like once you get to it, you got to finish it.
 Oh yeah,
 
 [00:25:05] Joey:  
-yeah,
+Yeah,
 
 [00:25:06] Norm:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:25:08] Joey:  
 There's just so many, and they're all good.
@@ -524,7 +524,7 @@ And they count on. I think Danica was saying this. It was very much in her mind 
 John Spencer.
 
 [00:35:10] Norm:  
-yes, John Spencer, past his passing, they brought in
+Yes, John Spencer, past his passing, they brought in
 
 [00:35:15] Adam:  
 or maybe Vance.

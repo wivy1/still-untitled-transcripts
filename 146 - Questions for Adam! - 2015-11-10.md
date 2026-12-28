@@ -71,7 +71,7 @@ Wait, what?
 Yeah,
 
 [00:02:46] Will:  
-it was like some bad bad stuffs going on here. I got to get the hell out of town.
+It was like some bad bad stuffs going on here. I got to get the hell out of town.
 
 [00:02:49] Adam:  
 Right.
@@ -89,7 +89,7 @@ Flight.
 So then you just. Think of - I start to think about all the things about what it's like to be a different kind of animal, right? Like we move around the world, we understand the topology, topography of our world. We have proprioception and situational awareness, and so does a shark. But in the open ocean, it's a completely different awareness than we have. There's warmth, there's cold, there's currents, and all of this is information to it that is a landscape,
 
 [00:03:16] Will:  
-yeah,
+Yeah,
 
 [00:03:16] Adam:  
 built inside its head about where it goes, and it goes right to fricking Hawaii.
@@ -110,7 +110,7 @@ How does he control whales? They're mammals.
 Yeah, he, he's -
 
 [00:03:45] Norm:  
-it's not just fish. I mean, it's through the currents.
+It's not just fish. I mean, it's through the currents.
 
 [00:03:48] Will:  
 Look, if you're ranking the Justice League. It's like Superman and Batman are tied for first, and Wonder Woman is a real, real close second. And then it's like a three-way tie for fifth place, followed by Aquaman bringing up the rear on a couple of dolphins with a leash.
@@ -179,7 +179,7 @@ the flight time of those wing, even the wing jetpacks, isn't great. It's like wh
 So I don't know what the altitude was. Don't know how fast they were flying. It was
 
 [00:05:13] Adam:  
-well over 100.
+Well over 100.
 
 [00:05:15] Norm:  
 But
@@ -200,7 +200,7 @@ Yeah, right. And it's two of them, and it's not like when they're about to land;
 So they must have jumped out of a
 
 [00:05:30] Will:  
-yeah,
+Yeah,
 
 [00:05:31] Norm:  
 jumped out of a plane.
@@ -296,7 +296,7 @@ I can see. I mean, they
 bought the Jeff Jensen script. The script
 
 [00:07:12] Adam:  
-was a lot darker.
+Was a lot darker.
 
 [00:07:14] Norm:  
 What even? Wait, the actually the filming script.
@@ -314,7 +314,7 @@ That's that was my complaint. That was my complaint. Like, and it didn't show yo
 Also, there wasn't. I mean, they yeah yeah yeah
 
 [00:07:44] Norm:  
-yeah. We're not doing a spoiler cast of Tomorrowland. Yeah,
+Yeah. We're not doing a spoiler cast of Tomorrowland. Yeah,
 
 [00:07:45] Will:  
 It's not worthy.
@@ -338,7 +338,7 @@ Did you? Did you? Have you guys noticed my Ryan Nagata gloves here?
 Oh! Oh! Oh! Oh! I didn’t. you know.
 
 [00:07:56] Norm:  
-people got to watch the video for this.
+People got to watch the video for this.
 
 [00:07:57] Will:  
 Yes. Yeah.
@@ -368,7 +368,7 @@ Ryan is. Yeah. Ryan's fidelity to detail absolutely gobsmacks me.
 And we will we'll do a full video about this spacesuit. But one of the things is the hardware on the suits,
 
 [00:08:51] Adam:  
-yeah.
+Yeah.
 
 [00:08:51] Norm:  
 The like
@@ -449,7 +449,7 @@ Yeah.
 Chris has said it's just some of the most stressful work possible. Yeah. In the interview we did up during The Martian.
 
 [00:11:24] Norm:  
-yeah, entire body, not just your hands. Yeah.
+Yeah, entire body, not just your hands. Yeah.
 
 [00:11:26] Unknown speaker:  
 I mean,
@@ -461,7 +461,7 @@ Yeah. So the other thing that Ryan did is he puts loops in the costume to give i
 Yeah,
 
 [00:11:36] Adam:  
-yeah. I know this is terrible tantalizing for us to look over the camera at a great thing. But we will do a video of it.
+Yeah. I know this is terrible tantalizing for us to look over the camera at a great thing. But we will do a video of it.
 
 [00:11:43] Will:  
 It's really gorgeous. It's the nicest thing I've seen so far today. So,
@@ -485,7 +485,7 @@ Yeah, yeah, yeah.
 And we asked people on Twitter, so always send us emails, questions for Adam in the subject line send us notes on Twitter.
 
 [00:12:54] Will:  
-podcast@tested.com is the email address.
+Podcast@tested.com is the email address.
 
 [00:12:56] Norm:  
 That's the one podcast@tested.com, and we'll get those, Adam, when we can. We'll do these occasionally. But one of the questions that came up is I'm actually paraphrasing it. Now that you know the final season of MythBusters is done, and you obviously you're interested in producing more, what are the stories you want to tell? What kind of stories in when you produce? And this is from Jack.
@@ -506,7 +506,7 @@ One of the things we always found on tested is that people respond best to the s
 Yeah, right. Absolutely. And it's difficult for an editor in another building to know what's genuine to me on the ground, and vice versa. So on MythBusters, there is always a lot of discussion between the producers who are writing the episodes back in Sydney, Australia, my co-executive producer Dan in Manchester, and on the ground in San Francisco. What I like to imagine is what I hope is that as a producer I will be able because I love the whole process of the production of production, to really bridge that gap between what's going on on camera and how that's actually applying to the story that's being told. I know it's the most broad, general, possible answer, but
 
 [00:14:54] Will:  
-so you're saying you want to be involved.
+So you're saying you want to be involved.
 
 [00:14:57] Norm:  
 And we should also give a shout out to the, I forget his name. Sorry the Popular Mechanics editor
@@ -557,7 +557,7 @@ and then the payoff was always good, right? So there was always you all, you guy
 Yeah,
 
 [00:16:54] Will:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:16:55] Norm:  
 So you mentioned a little bit about the production, and one question from Anson is: Can you give a sample itinerary of like a filming day? Have you guys ever shot a full like behind the scenes? Here is what goes on actually in a day of MythBusters.
@@ -596,7 +596,7 @@ when you say things, you mean like blowing something up.
 If you have to blow something up,
 
 [00:18:17] Will:  
-yeah,
+Yeah,
 
 [00:18:18] Adam:  
 blowing up more than two things in a day is really difficult.
@@ -620,7 +620,7 @@ Yeah.
 So if the story is really complicated Steveo, Steve Christiansen, our director and I will sit there and figure out, ah, we can't tell all this story in one shot. It's going to take like 90 seconds, and there's too many pieces. So you try to think about how not to over tire the audience in terms of how much information you've got to impart. So we'll do one piece to camera, and we'll say, " This is the broad rudiments of this experiment." Then, once we get into the build, where all of a sudden I'm handling the, let's say, key piece that is the experiment, I'll say, " We've chosen this for these reasons,
 
 [00:20:48] Will:  
-okay?
+Okay?
 
 [00:20:48] Adam:  
 Because it's the best or the worst case scenario." And all of this has to be worked out on the fly. I mean, all we've had slated is we go out and we're going to blow up this thing twice.
@@ -629,13 +629,13 @@ Because it's the best or the worst case scenario." And all of this has to be wor
 But you know what the pieces are, and you can put it together on the fly,
 
 [00:21:00] Adam:  
-right?
+Right?
 
 [00:21:00] Norm:  
 Is it a map in your head, kind of? Like,
 
 [00:21:02] Adam:  
-it's, yeah. So Dan Tapster, the executive producer, co-executive producer, will will write an outline. I, Dan's and my relationship is such that we think along very similar lines. I almost never read his outlines, but come to pretty much the exact same conclusion in my head.
+It's, yeah. So Dan Tapster, the executive producer, co-executive producer, will will write an outline. I, Dan's and my relationship is such that we think along very similar lines. I almost never read his outlines, but come to pretty much the exact same conclusion in my head.
 
 [00:21:22] Will:  
 Well you guys have been working together for a really long time.
@@ -647,7 +647,7 @@ Yeah, and I mean, for me, that's so much fun. It's like showing up on location a
 What I like is that it's a form of working the problem, yeah working the story problem
 
 [00:22:28] Adam:  
-exactly. And so we'll have vigorous discussions where you know. We’ll say too much in a piece to camera, and Steve's sitting there listening, and he's going, " There's, there's like three facts too many. We let's bring those in later. Let's do those after you've been working for a while. And now the audience. So it's like, you know, I'm building something, and sometimes Steve will say, " Well, can you talk about what you're building?" And I'll say, " Actually, it won't be apparent to the audience if I describe this as a castle, but it's just a piece of wood right now. It won't make sense. So wait till it looks half like a castle, and then I'll talk about it.
+Exactly. And so we'll have vigorous discussions where you know. We’ll say too much in a piece to camera, and Steve's sitting there listening, and he's going, " There's, there's like three facts too many. We let's bring those in later. Let's do those after you've been working for a while. And now the audience. So it's like, you know, I'm building something, and sometimes Steve will say, " Well, can you talk about what you're building?" And I'll say, " Actually, it won't be apparent to the audience if I describe this as a castle, but it's just a piece of wood right now. It won't make sense. So wait till it looks half like a castle, and then I'll talk about it.
 
 [00:23:03] Will:  
 Do you and Jamie often do those PMTs? Do you both record them so that then editors can kind of choose what they're doing, or do you do a couple of takes and then let the editors cut back and forth as they need to or whatever?
@@ -662,7 +662,7 @@ Yeah, that, that’s.
 But we try not to overlap. Like it's often one of us will give a general piece about the whole thing, and the second the other host will do a deeper elaboration. We'll also sometimes do what we call multi-part PMTs, where for instance, in the finale episode, in the finale, the final episode ever of MythBusters,
 
 [00:23:47] Norm:  
-wow,
+Wow,
 
 [00:23:47] Adam:  
 There is a sequence that is incredibly complex that involves hundreds and hundreds of pieces of something that we built many different things that we built, and it has to be contextualized before we execute it. And that contextualization can't last more than
@@ -671,7 +671,7 @@ There is a sequence that is incredibly complex that involves hundreds and hundre
 [unclear: 40 minutes / four].
 
 [00:24:08] Adam:  
-no, well, then two minutes. We got two minutes to contextualize this.
+No, well, then two minutes. We got two minutes to contextualize this.
 
 [00:24:11] Will:  
 Okay,
@@ -695,13 +695,13 @@ be in that swing back to Jamie.
 or zoom in and zoom out and
 
 [00:24:44] Adam:  
-yeah so that's all choices made on the set depending on what the day looks like and you know Scott Sorensen our A camera is super super deeply obsessed with film and with photography so he'll have his own ideas he'll often storyboard the he'll storyboard key shots he wants that day oh and then there's second camera what we call second camera which is second through 16th camera
+Yeah so that's all choices made on the set depending on what the day looks like and you know Scott Sorensen our A camera is super super deeply obsessed with film and with photography so he'll have his own ideas he'll often storyboard the he'll storyboard key shots he wants that day oh and then there's second camera what we call second camera which is second through 16th camera
 
 [00:25:09] Will:  
 is this like it's not like second location filming it's not like a
 
 [00:25:13] Adam:  
-no no no this isn't second unit this is we're gonna cover this Sauce is gonna cover it on the Sony XD the big camera. But we're also gonna cover it on a couple of FSs we're gonna cover it on a bunch of Blackmagics and then a bunch of GoPros and a bunch of CXs and all of these cameras have different purposes for us the CXs have the best sound so we'll if we have a driving Shot the CX goes in the car because it's got the best sound for the dialogue that I'm saying while I'm driving because I'm way too far away for my soundo to get that.
+No no no this isn't second unit this is we're gonna cover this Sauce is gonna cover it on the Sony XD the big camera. But we're also gonna cover it on a couple of FSs we're gonna cover it on a bunch of Blackmagics and then a bunch of GoPros and a bunch of CXs and all of these cameras have different purposes for us the CXs have the best sound so we'll if we have a driving Shot the CX goes in the car because it's got the best sound for the dialogue that I'm saying while I'm driving because I'm way too far away for my soundo to get that.
 
 [00:25:42] Will:  
 Of course,
@@ -737,7 +737,7 @@ Logging is so important. Yeah, everything. Whether you're shooting photos, video
 So the other thing that's happening is obviously we have lunch, so they'll take a lunch order. We'll order out most of the time. And then
 
 [00:27:32] Will:  
-you mean Jamie's not in the back making ham sandwiches during breaks?
+You mean Jamie's not in the back making ham sandwiches during breaks?
 
 [00:27:35] Adam:  
 Pretty much not.
@@ -749,7 +749,7 @@ Okay.
 And then there's how do you wrap out of the sequence,
 
 [00:27:39] Norm:  
-right?
+Right?
 
 [00:27:39] Adam:  
 And that also changes depending on the result we got. We might
@@ -758,7 +758,7 @@ And that also changes depending on the result we got. We might
 because you don't know what's going to happen. Most, I mean, you have a good idea. probably.
 
 [00:27:49] Adam:  
-so you know sometimes there'll be a question as to well what happens if everything works beautifully?
+So you know sometimes there'll be a question as to well what happens if everything works beautifully?
 
 [00:27:56] Norm:  
 Yeah.
@@ -776,7 +776,7 @@ But I don't want to pad and do a dumb experiment just to make sure that we're co
 Yeah, you can't do a 36 minute episode of a 43 minute show. It turns out
 
 [00:28:42] Adam:  
-exactly. But that's rare. I mean, because we're covering everything as it's happening, it's really rare that we finish a day without enough.
+Exactly. But that's rare. I mean, because we're covering everything as it's happening, it's really rare that we finish a day without enough.
 
 [00:28:50] Will:  
 Do you find it's safer to under prepare than in that case, or do you, does it just works itself out?
@@ -854,7 +854,7 @@ It was a big question. The typical MythBusters day is a great. It's a great ques
 So Norm and I both started out on magazines, working on small niche publications with very small teams by magazine standards. We'd have five people that produced 50 pages of magazine a month,
 
 [00:33:01] Adam:  
-right?
+Right?
 
 [00:33:01] Will:  
 And not sending out assignments and taking articles back and then people actually writing 50 pages of magazine. When you tell somebody at Wired or a big publication, yeah, we wrote I wrote 14 pages of magazine last month. They're like, you are out of your mind. How did you do that? And the thing that I learned is that when you take a small team of people that are all highly invested in the end product, then you can do things that are truly amazing.
@@ -869,10 +869,10 @@ And. Would be impossible with a it doesn't scale is the only bad news
 and that yeah it's difficult to scale and that's the thing that is one of the things I'm going to miss the most is this crew which we've this crew we have is so tight and so amazing and so dedicated they are all thrilled by every aspect of the process as much as I am and I know I've said it before but you know I really hope I can keep this crew busy that's my goal
 
 [00:33:54] Norm:  
-hey we'll have a lot more projects next year
+Hey we'll have a lot more projects next year
 
 [00:33:55] Adam:  
-absolutely
+Absolutely
 
 [00:33:56] Norm:  
 there we go and on that note thanks for watching thanks for listening this episode is Still Untitled please send us your questions you can tweet us at Tested.com or send us an email podcast at tested what is it
@@ -887,10 +887,10 @@ simple
 as that the website is on
 
 [00:34:12] Norm:  
-oh yeah we have like Gmails podcast@tested.com
+Oh yeah we have like Gmails podcast@tested.com
 
 [00:34:14] Will:  
-right questions for Adam is what you put in the subject line then they go in the right folder
+Right questions for Adam is what you put in the subject line then they go in the right folder
 
 [00:34:17] Norm:  
 questions for Adam and we'll be back next week with another episode

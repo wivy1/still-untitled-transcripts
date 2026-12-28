@@ -182,16 +182,16 @@ So I just texted him and was like, " I'm on your set." He was like, " Who is thi
 That's amazing! Wow,
 
 [00:07:34] Adam:  
-a super productive visit. really, really lovely. What they're doing for the Expanse universe in season four is going to be really exciting. I don't even i only know one little thing about season five, and it's blowing my mind. Again, I, that's just a tease, and I have to do that. Yeah, I cannot wait for season four. They have some big, big location shifts in season four, as you can see on the trailer. There's a whole bunch that takes. Place on the surface of an Earth-like planet and I find myself thinking, even though I haven't seen any of the episodes yet, that this is going to be a little like New Caprica during Battlestar Galactica.
+a super productive visit. Really, really lovely. What they're doing for the Expanse universe in season four is going to be really exciting. I don't even i only know one little thing about season five, and it's blowing my mind. Again, I, that's just a tease, and I have to do that. Yeah, I cannot wait for season four. They have some big, big location shifts in season four, as you can see on the trailer. There's a whole bunch that takes. Place on the surface of an Earth-like planet and I find myself thinking, even though I haven't seen any of the episodes yet, that this is going to be a little like New Caprica during Battlestar Galactica.
 
 [00:08:16] Zach:  
 Yeah,
 
 [00:08:16] Adam:  
-right. Remember how destabilizing it was to all of a sudden be on a planet,
+Right. Remember how destabilizing it was to all of a sudden be on a planet,
 
 [00:08:20] Zach:  
-right? Absolutely,
+Right? Absolutely,
 
 [00:08:20] Adam:  
 and all the resulting things that came about because of that.
@@ -200,7 +200,7 @@ and all the resulting things that came about because of that.
 I think there are no more space battles for a moment,
 
 [00:08:26] Adam:  
-right?
+Right?
 
 [00:08:26] Norm:  
 Well, you solved the problem of having to do a lot of zero g, also.
@@ -248,7 +248,7 @@ It is absolutely.
 And the best part is where artists finding each other and connecting. Right. So like one artist would be I just sell prints and I just do this stylized type of character, but I met this other artist who does clothing at this scale, and now I'm going to do six scale figures of my character.
 
 [00:09:46] Zach:  
-it's a networking event for makers.
+It's a networking event for makers.
 
 [00:09:47] Norm:  
 Yeah, it is.
@@ -290,7 +290,7 @@ Yeah.
 And they've been doing it for decades, and you can buy them for you know $50, $60, and they go out, they sell out, and eventually, like you literally piece them together to build out your scale model of Disneyland. And I think the company is like the Olszewski or something that but it's actually one guy. It's one artist. He's like 74 years old. He's been doing it forever, and he got the contract, and he makes everything out of You know - yeah, it’s foam core and small, and he prototypes everything by hand, and then sends it off to Disney, and then they turn into a product. And he was there with his prototypes,
 
 [00:11:20] Adam:  
-wow,
+Wow,
 
 [00:11:21] Norm:  
 And just hang out. And I didn't even realize there's that's like a real person. I thought it was a company. Yeah,
@@ -410,10 +410,10 @@ well. It bears directly on one of my goals when I was laser cutting was I wanted
 And it all matters if it's cast or you know all the different flavors of acrylic,
 
 [00:15:29] Adam:  
-yeah, yeah, yeah. It’s the extruded that that that sands much better because it doesn't melt as fast,
+Yeah, yeah, yeah. It’s the extruded that that that sands much better because it doesn't melt as fast,
 
 [00:15:34] Zach:  
-right? And the cast smells worse.
+Right? And the cast smells worse.
 
 [00:15:36] Adam:  
 Does it really?
@@ -452,7 +452,7 @@ When do we get the desktop EDM?
 Oh, EDM is a fun one because
 
 [00:16:33] Adam:  
-yeah, it’s so beautiful.
+Yeah, it’s so beautiful.
 
 [00:16:35] Zach:  
 It really is for people that don't know EDM,
@@ -470,7 +470,7 @@ And the wire is surpassingly can be surpassingly thin.
 Oh, absolutely, and it's so so. Basically, what you are doing is you are passing electricity through a wire, and you are very very slowly moving it through material. And you know anybody that's ever seen like you know a spark that's you know.
 
 [00:17:01] Norm:  
-so is it the arc that cuts it?
+So is it the arc that cuts it?
 
 [00:17:03] Zach:  
 Well, yeah. So, but what's happening is it's at a very very small level, you are running a wire through the piece of material through the metal.
@@ -497,7 +497,7 @@ can get instead of a straight.
 chamfer,
 
 [00:17:36] Zach:  
-yeah, yeah, you can do chamfers and you can do compound curves.
+Yeah, yeah, you can do chamfers and you can do compound curves.
 
 [00:17:38] Norm:  
 That’s an axis that you don't think about.
@@ -614,7 +614,7 @@ That was super hard.
 Computers had only allowed that tool to be possible like two or three years earlier,
 
 [00:20:46] Zach:  
-sure, because every little detent is an undercut.
+Sure, because every little detent is an undercut.
 
 [00:20:48] Adam:  
 Every single det- so the
@@ -632,7 +632,7 @@ because yeah, once you build it, like you can't really modify it. I mean, there'
 Well, it's like plates for money,
 
 [00:21:29] Adam:  
-right?
+Right?
 
 [00:21:30] Zach:  
 Yeah, yeah, no,
@@ -665,7 +665,7 @@ a hostage exchange.
 Yeah,
 
 [00:22:11] Adam:  
-exactly.
+Exactly.
 
 [00:22:11] Norm:  
 This is like it reminds me of like the crazy Yosemite mountain climber story where like you know Yosemite, there's a whole culture of people who scale the mountains and free solos, like the apex of that. But decades ago, there was a famous cocaine. Trafficking airplane that crashed in Yosemite, and it was the climbers who found it first, and that story became cliffhanger.
@@ -707,7 +707,7 @@ Yeah, and that goes back to DesignerCon because these are what the people I talk
 Yeah,
 
 [00:23:26] Zach:  
-yeah. I deal with that all the time because people want to say, " Oh, how much is it going to cost to build a thing?" And I go, " Well, it depends. Are you going to build 2 or 2,000 or 2 million?"
+Yeah. I deal with that all the time because people want to say, " Oh, how much is it going to cost to build a thing?" And I go, " Well, it depends. Are you going to build 2 or 2,000 or 2 million?"
 
 [00:23:36] Adam:  
 Well, that's a, my friend Kevin Binkert has SMP here in the city, and he has people call him up and say, " Hey, ballpark, what does it cost to machine something?" He's like, " That's not a question. Yeah, that's not. There's no. There's no actual question in the sentence you spoke.
@@ -746,10 +746,10 @@ it is. There are levels of cultural intersection of talking about important issu
 well, and the timescale is much shorter you know from production to actually showing it
 
 [00:26:22] Norm:  
-exactly, and the timescale for people enjoying the content is much longer rather than the first opening weekend being the most important thing. DVR binging Netflix,
+Exactly, and the timescale for people enjoying the content is much longer rather than the first opening weekend being the most important thing. DVR binging Netflix,
 
 [00:26:31] Zach:  
-yeah, especially now.
+Yeah, especially now.
 
 [00:26:31] Adam:  
 And as we talked about with some of the folks on the Expanse when we were there, science fiction provides this really great wedge in the door of people's cultural mindset.
@@ -839,7 +839,7 @@ Teenage boys,
 Man. And then I did the other half of that this weekend, and I bought a second Samsung flat screen,
 
 [00:29:59] Zach:  
-yeah,
+Yeah,
 
 [00:29:59] Adam:  
 a smaller one like five, $400, $500.
@@ -911,7 +911,7 @@ And it wouldn't work.
 And it wouldn't, yeah,
 
 [00:31:28] Zach:  
-yeah.
+Yeah.
 
 [00:31:29] Adam:  
 So it's very funny to go. I no longer need cat five between all the televisions in the house. None of that's necessary.
@@ -980,7 +980,7 @@ Nice.
 Just. Just generally better,
 
 [00:33:09] Zach:  
-yeah. Less tendons and things.
+Yeah. Less tendons and things.
 
 [00:33:11] Adam:  
 It really is. What are you hosting Thanksgiving at your house?
@@ -998,7 +998,7 @@ Yeah,
 with the baby. So
 
 [00:33:20] Adam:  
-wow, yeah, good, good, good luck.
+Wow, yeah, good, good, good luck.
 
 [00:33:22] Norm:  
 I know.
@@ -1043,7 +1043,7 @@ or they're eating like the whole time or or sleeping like then then it's easy an
 very wiggly
 
 [00:33:54] Zach:  
-yeah bring some entertaining things.
+Yeah bring some entertaining things.
 
 [00:33:56] Adam:  
 There is also there is a period where red eyes work for them, and then there is a period where red eyes stop working for them and.
@@ -1106,7 +1106,7 @@ I will say that the travel, the holiday travel, seems to have started early beca
 That that and Burning Man
 
 [00:35:17] Adam:  
-yes, two my two favorite weekends in San Francisco. Out. So I'm planning to drive all over San Francisco this week just to kind of get it out of my system.
+Yes, two my two favorite weekends in San Francisco. Out. So I'm planning to drive all over San Francisco this week just to kind of get it out of my system.
 
 [00:35:23] Zach:  
 Traffic this morning was quite light, so it was very nice.
@@ -1115,7 +1115,7 @@ Traffic this morning was quite light, so it was very nice.
 Oh, nice! Yeah,
 
 [00:35:28] Norm:  
-absolutely. And we promise when Will gets back, we'll do our podcast episode picking our favorite things for people to do in San Francisco because we know people are coming to San Francisco for the holidays. Hamilton's playing. There's a Harry Potter play that's playing.
+Absolutely. And we promise when Will gets back, we'll do our podcast episode picking our favorite things for people to do in San Francisco because we know people are coming to San Francisco for the holidays. Hamilton's playing. There's a Harry Potter play that's playing.
 
 [00:35:39] Zach:  
 You can actually get tickets now for Hamilton relatively easily. Yeah,

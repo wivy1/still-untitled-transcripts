@@ -29,16 +29,16 @@ Excellent. I did a lot of catching up on television. That was the main thing. Wh
 Localized trips in L.A. are my favorite because you never have to embrace. The freeway traffic, even on weekends,
 
 [00:00:57] Adam:  
-yeah,
+Yeah,
 
 [00:00:58] Norm:  
 and you never feel like it's the sprawl of it never gets to you. The anxiety of it all,
 
 [00:01:02] Adam:  
-yeah,
+Yeah,
 
 [00:01:02] Norm:  
-right. You have purposeful in Burbank Airport. Ooh.
+Right. You have purposeful in Burbank Airport. Ooh.
 
 [00:01:05] Adam:  
 I also had this little moment where, you know, the invitation said starts at five p.m. So I showed up at like 5:08, which meant that I was late.
@@ -251,7 +251,7 @@ There's a lot of butt out.
 Yeah,
 
 [00:05:32] Adam:  
-yeah. I also end up doing a lot of like rotating the whole top half of my body on a kind of a regular basis, so that you have it. They have a chance to aim and then miss me as I am. Yeah, exactly. Well,
+Yeah. I also end up doing a lot of like rotating the whole top half of my body on a kind of a regular basis, so that you have it. They have a chance to aim and then miss me as I am. Yeah, exactly. Well,
 
 [00:05:44] Norm:  
 you're nailing it,
@@ -305,7 +305,7 @@ Three, three. It felt like. Well, we talked about this last week. Three feels li
 And I think it feels very much like a Damon Lindelof show. Not like, and I know a lot of people love her. It's a love-hate relationship with Damon's work, but Lost and Leftovers are all about people who are dealing with trauma and the support groups they find and the ways they deal with it in the aftermath of some big incident. This show is 100% that. Yeah, it's a no-brainer. Like it makes so much sense why he was tapped to write this because I see echoes of the leftovers. Everywhere,
 
 [00:07:50] Adam:  
-yeah.
+Yeah.
 
 [00:07:50] Will:  
 Well, I so I went back and listened to the podcast with him and Craig Mazin that you mentioned last week. And the first episode, the only episode that's out right now, is about episodes one through three. And it's as I was listening to it, two things struck me. One is that it's really weird to have direct feedback from the artist about the artist intent on a Watchmen project.
@@ -329,7 +329,7 @@ Yeah.
 I mean, well, the supplemental stuff that's at the end of the comics,
 
 [00:08:20] Adam:  
-sure,
+Sure,
 
 [00:08:20] Will:  
 like is his way of providing that. I think you know the fake biography and the pirate story, all that.
@@ -353,7 +353,7 @@ for writing this show.
 Yeah, he explicitly says, " Look, I looked at what the what was the major trauma for America in the '80s with Alan Moore and The Watchmen, and it was the impending threat of nuclear doom." What is the impending threat now? And he's watching Charlottesville on TV. He's like, oh, the white supremacists aren't wearing masks anymore. That's scary,
 
 [00:08:58] Norm:  
-right? Why do people wear masks
+Right? Why do people wear masks
 
 [00:08:59] Will:  
 Why do people wear masks? Yeah,
@@ -389,7 +389,7 @@ Yeah,
 because I I'm just this the richness of this world. It's every character in this world, even like the secondary and tertiary characters, like Angela's husband and the kids and these other people, like they all have. They each have their story,
 
 [00:09:42] Adam:  
-yeah, and they're each of the actors is being given a lot of room to bring something real and what feels like very real and genuine to each of the roles. And by the way. Regina King's husband is such a ringer for playing a young Del Delroy Lindo.
+Yeah, and they're each of the actors is being given a lot of room to bring something real and what feels like very real and genuine to each of the roles. And by the way. Regina King's husband is such a ringer for playing a young Del Delroy Lindo.
 
 [00:09:58] Norm:  
 Hmm. Oh, I don't know who that is.
@@ -494,13 +494,13 @@ essentially.
 Yeah,
 
 [00:12:26] Will:  
-yeah. It's just there's so much there like it's just I can watch each episode multiple times and find new things every single time. Yeah. Anyway,
+Yeah. It's just there's so much there like it's just I can watch each episode multiple times and find new things every single time. Yeah. Anyway,
 
 [00:12:36] Adam:  
 so awesome. Okay. And then moving on from there to Disney Plus's new show,
 
 [00:14:33] Norm:  
-yes,
+Yes,
 
 [00:14:34] Adam:  
 Lone Wolf and Cub. I mean, The Mandalorian.
@@ -596,7 +596,7 @@ Not only pace, but shot.
 Yeah,
 
 [00:18:13] Adam:  
-right. So there's tons, and that's the thing I love. Second episode even goes, leans heavier into that, where shots feel very cinematically like Kurosawa shots from samurai films, which are also borrowing heavily from the film iconography of John Ford and the early Western makers.
+Right. So there's tons, and that's the thing I love. Second episode even goes, leans heavier into that, where shots feel very cinematically like Kurosawa shots from samurai films, which are also borrowing heavily from the film iconography of John Ford and the early Western makers.
 
 [00:18:29] Will:  
 It's all.
@@ -608,7 +608,7 @@ All of that was grabbed by Sergio Leone and then reinterpreted by Clint Eastwood
 It's in the conversation,
 
 [00:19:01] Adam:  
-yeah, and the Mandalorian is great. Can I talk about how great Pedro is?
+Yeah, and the Mandalorian is great. Can I talk about how great Pedro is?
 
 [00:19:06] Norm:  
 Pedro Pascal.
@@ -617,10 +617,10 @@ Pedro Pascal.
 Pedro Pascal as the Mandalorian. Like I had thought that up till now, the best I haven't seen your face performance to me is Karl Urban as Dredd in Dredd 3D,
 
 [00:19:17] Will:  
-no doubt,
+No doubt,
 
 [00:19:17] Adam:  
-right? Like unbelievable amount of characterization for not showing a lot of your face. This role
+Right? Like unbelievable amount of characterization for not showing a lot of your face. This role
 
 [00:19:22] Will:  
 It's all lip acting. There,
@@ -632,7 +632,7 @@ even it's really impressive that the helmet, which is clearly a super important 
 We moved from the man with no name to the man with no face,
 
 [00:19:51] Adam:  
-right?
+Right?
 
 [00:19:53] Will:  
 It's the thing that I love about this is they took something that's familiar, you know, the Boba Fett armor that has massive extended universe stories, and I get I guess the Jango Fett if we want to talk about that. But they take this Concept of like the warrior caste, and instead of like filling in a plot hole, right? Which Star Wars has tended to do recently. Like, hey, do you want to know what the hell why the Kessel Run was 12 parsecs? We can make a movie about that. Or
@@ -869,7 +869,7 @@ because in the cantina. Yeah.
 Oh
 
 [00:25:31] Norm:  
-yeah. I mean, they're a big company; they got to protect themselves. Whatever.
+Yeah. I mean, they're a big company; they got to protect themselves. Whatever.
 
 [00:25:34] Adam:  
 By the way, the beings that Salacious Crumb is one of don't get well treated.

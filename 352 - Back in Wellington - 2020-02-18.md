@@ -200,7 +200,7 @@ Right.
 The only other situation I've heard of where the artist was focused on directing the build and performed the character was Ron Mueck as Ludo in Labyrinth. I think I can't think of another situation where. Where a main character in a movie that's a creature feature,
 
 [00:09:51] Adam:  
-yeah,
+Yeah,
 
 [00:09:52] Johnny Fraser-Allen:  
 was worked on by the person.
@@ -257,7 +257,7 @@ Yeah, it's really really actually quite beautiful
 You said something in your book about this it really resonated for me with how Weta and Richard have been for me. You're talking about when Jamie Hyneman gave you the opportunity to when he hired you. He let you use his shop,
 
 [00:16:07] Adam:  
-yes,
+Yes,
 
 [00:16:07] Johnny Fraser-Allen:  
 and you learnt so much from that. And from Richard hired me straight out of high school, and it really kicked off for me when King Kong wrapped up and there was kind of like some downtime of you know we didn't have work for everyone because Weta fluctuates and staff on a big project. I asked, well, is it okay if I because I'd fallen in love with sculpting by that stage. I'd kept creeping off to the sculpting room in my breaks and annoying everyone there and tried to learn as much as I could. And I asked Richard if even though I'm for a short period of time, however long it is, not working for Weta, would it be okay if I can keep coming in and teach myself how to sculpt? Of course, didn't even know why I was asking it and that's when I made a life size Hoggle and some other stuff and my first sculpting lesson was with Richard in the kitchen, just out there, I showed him my first sculpt of a goblin, and he got a teaspoon out of the drawer and said, " Like the mouth should be deeper." And he's carving into my first sculpt, and you got to get used to that pretty quickly around here. And I remember in about 10 minutes, I felt like I'd had like a three-year course in sculpting with a teaspoon and that that went and you know it just kept going and going to the point. In 2007, I was in my early 20s. I did an entire exhibition where I redesigned the labyrinth. Sorry, I redesigned Wizard of Oz and Alice in Wonderland while listening only to Tom Waits because I was in my 20s. I thought that was cool to try and engage into the artwork. And Richard came up to the exhibition and bought the whole thing which funded the next two years of my artistic endeavours, which became this massive project called The Gloaming. Which Richard also like Magwitch to Finn or Pip as it was in Dickens
@@ -266,7 +266,7 @@ and you learnt so much from that. And from Richard hired me straight out of high
 Yeah, yeah.
 
 [00:18:04] Johnny Fraser-Allen:  
-he acquired all of that from me, which enabled me to not so I was able to create these in the creative mecca chocolate factory that is Weta, which was enough just because you're surrounded by genius, right?
+He acquired all of that from me, which enabled me to not so I was able to create these in the creative mecca chocolate factory that is Weta, which was enough just because you're surrounded by genius, right?
 
 [00:18:25] Adam:  
 Yeah.
@@ -374,7 +374,7 @@ Me too.
 To a much bigger capacity.
 
 [00:30:15] Adam:  
-Every Monday morning, these guys come in and I point, I said, I built some stuff over the weekend. I didn't film it. I'm sorry. I want to say I have this feeling, and I have not told you this, Richard, but we spend a lot of time chatting and doing podcasts in this room where we have all these amazing collectibles around. And I want to say the prevailing thing I think of as I walk through and look at each collectible is I think about the final paint job. I think about the sculpt and the detail and all that. But for me, that any one of these, the most fun part is those last washes. that take your paint job and bring it all together.
+Every Monday morning, these guys come in and I point, I said, I built some stuff over the weekend. I didn't film it. I'm sorry. I want to say I have this feeling, and I have not told you this, Richard, but we spend a lot of time chatting and doing podcasts in this room where we have all these amazing collectibles around. And I want to say the prevailing thing I think of as I walk through and look at each collectible is I think about the final paint job. I think about the sculpt and the detail and all that. But for me, that any one of these, the most fun part is those last washes that take your paint job and bring it all together.
 
 [00:30:51] Richard Taylor:  
 Yeah, and I actually think it was the signature that we brought to the collectibles. Business there are incredible artists in the collectibles business, and but when we had the opportunity to get into this business, when we got a chance to collaborate with sideshow on the early Lord of the Rings collectibles, which are actually right behind your head by total chance, it was exactly the desire that we had had to bring that the world onto the characters, the mud of the world onto the characters, the pigments that we then carried through to the collectibles, and people weren't really doing that at the time. People wanted to collect beautiful, shiny, perfect collectibles, so that that was a nice opportunity to do something really special. And I agree. I go down and enjoy art directing that final pass when I get the chance.
@@ -383,7 +383,7 @@ Yeah, and I actually think it was the signature that we brought to the collectib
 It's like it's so thrilling when you I I've talked about it on Tested a lot that weathering always requires. At least three different colors, no matter how light your weathering is, and that fact is, is that second and third pass of like a light brown or green or whatever it is that made the things pop is always a magic trick to me. It always
 
 [00:32:08] Richard Taylor:  
-absolutely just last night after you guys left the building, I went down to check. I'd asked if I could go and check some hanging sheep carcasses. Our guys had spent the whole afternoon airbrushing perfectly, and they were looking pretty good, but they weren't right. So what I did is I mixed up three tubs of sloppy paint and tipped them from the top.
+Absolutely just last night after you guys left the building, I went down to check. I'd asked if I could go and check some hanging sheep carcasses. Our guys had spent the whole afternoon airbrushing perfectly, and they were looking pretty good, but they weren't right. So what I did is I mixed up three tubs of sloppy paint and tipped them from the top.
 
 [00:32:35] Adam:  
 I saw those this morning. I love that.
@@ -470,7 +470,7 @@ Yeah, John Howe does it when he's trying to capture the moment. When I'm with Ch
 I know it's totally true. It's also the universal symbol for money, right? But or value,
 
 [00:36:46] Richard Taylor:  
-yeah, value. For maybe it is that.
+Yeah, value. For maybe it is that.
 
 [00:36:49] Adam:  
 I always like the fact that that was the direction Steven Spielberg gave to Alfred Molina. As Harrison Ford was about to tip the bag for the idol, and he goes, " Oh, like this," and you see in the behind-the-scenes material that Spielberg comes up with this in that moment and goes, " You know what? Put your fingers up and do this," and it's the gesture of value.
@@ -482,7 +482,7 @@ Yeah. Yeah. Maybe it's finding the value of the idea.
 This is my rolling a ball of plasticine to keep it warm for the next thing I change, so I'm always sculpting like this. But maybe maybe that's the...
 
 [00:37:18] Adam:  
-we're also feeling for that that tiny little. It's like those of us who work and build stuff. I'm sure you've had it when you grab a microfiber cloth and you feel it grip on every torn piece of skin on your calloused hands.
+We're also feeling for that that tiny little. It's like those of us who work and build stuff. I'm sure you've had it when you grab a microfiber cloth and you feel it grip on every torn piece of skin on your calloused hands.
 
 [00:37:33] Richard Taylor:  
 Of course,
@@ -545,7 +545,7 @@ And I saw them in the Pixar screening room in Pixar's first offices in Richmond,
 Yeah, no, you did tell me that's bizarre. How on earth they got them? I
 
 [00:40:40] Adam:  
-yeah, my friend Rick Sayre, was early employee at Pixar. Used to have screenings for his friends of weird movies, and he was like, " Just come out. You're going to see this nearly pornographic Muppet film, and it's going to change your life."
+Yeah, my friend Rick Sayre, was early employee at Pixar. Used to have screenings for his friends of weird movies, and he was like, " Just come out. You're going to see this nearly pornographic Muppet film, and it's going to change your life."
 
 [00:40:52] Johnny Fraser-Allen:  
 Yeah, those are the films that when I think when Bernard Hill was offered the part of Théoden, and he called Peter and said, " I've just watched." He didn't know who Peter was, so those are the two films he watched. He told Peter, and then he said, " Peter was on the other line, and there was a pause, and just said, 'Oh, you didn't.'"
@@ -587,7 +587,7 @@ No, I haven't. No,
 I've been to it in VR. Right, and it was so real. I said that I was worried to speak in case Adam put his thumb through the bandsaw. It was really like being there. Yeah,
 
 [00:41:55] Richard Taylor:  
-yeah.
+Yeah.
 
 [00:41:55] Adam:  
 Well, thank you guys for joining us on the podcast.

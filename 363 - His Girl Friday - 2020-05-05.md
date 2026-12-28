@@ -50,7 +50,7 @@ I'm using real lenses.
 Oh man,
 
 [00:00:41] Norm:  
-yeah, yeah. Anyone can do it. It's not that difficult. I mean, if we're going to be doing this a long time, might as well set up the gear to do it and look good in the zooms. But if you're watching the video, Adam, you are not just wearing a maybe Savage Industry T-shirt or Tested T-shirt, but you're also wearing. Like an apron. What is that?
+Yeah, yeah. Anyone can do it. It's not that difficult. I mean, if we're going to be doing this a long time, might as well set up the gear to do it and look good in the zooms. But if you're watching the video, Adam, you are not just wearing a maybe Savage Industry T-shirt or Tested T-shirt, but you're also wearing. Like an apron. What is that?
 
 [00:01:03] Adam:  
 I am. I started wearing it last week, and it's changed my life. I have like three aprons hanging behind the door in the bathroom, and I have never - Come on. All right. Maggie came by to say hi, and I've never been an apron wearer in a shop. I was back in ILM days. I had a Ben Davis that went down to the knee, you know, that buckled behind your legs, and I really liked that one. But for the most part, I haven't worn an apron forever. And then last week, I was noticing I was doing all this specific machining. I've been losing my calipers and losing my pen and my sharpie and stuff, and I pulled this one off, and I'm just loving wearing the apron, and I'm just wearing it all day long now. It feels great, and I take it off, and my pants aren't covered with dust, my pockets aren't filled with sawdust. It's delightful.
@@ -182,7 +182,7 @@ And she's a movie.
 So and we're gonna do
 
 [00:08:07] Adam:  
-yeah,
+Yeah,
 
 [00:08:07] Norm:  
 we're gonna do like a whole spoiler discussion about it. But it's you know it's a 60 year old film now, so there's not much to spoil. But if you haven't seen it is on the
@@ -215,7 +215,7 @@ Yeah,
 I think he's off by a few years, but you know,
 
 [00:08:42] Adam:  
-no, I think everyone. I actually think that everyone has a different age that they lock off at. Mine was 13. I weirdly feel like I locked off around 13 in terms of. A lot of the ways in which I think.
+No, I think everyone. I actually think that everyone has a different age that they lock off at. Mine was 13. I weirdly feel like I locked off around 13 in terms of. A lot of the ways in which I think.
 
 [00:08:54] Norm:  
 Okay. But 80-year-old film.
@@ -233,10 +233,10 @@ Kind of. It's ostensibly a screwball comedy, but man, it drifts.
 It's it gets dark. I mean, when
 
 [00:09:13] Adam:  
-yeah no
+Yeah no
 
 [00:09:13] Will:  
-yeah
+Yeah
 
 [00:09:15] Norm:  
 well the premise is Rosalind Russell and Cary Grant were married. She was a reporter. He was the editor of a newspaper, and she's going to tell him that she's getting remarried and that she's getting married tomorrow. Essentially, the final goodbye, and she's leaving that life.
@@ -257,7 +257,7 @@ He's J. Jonah Jameson. He's the editor of the paper.
 Yeah,
 
 [00:09:51] Will:  
-right. Like he's there. He's doing the work day to day. It very quickly becomes clear that he's probably a little bit crooked in a way that a lot of like high powered business people in that time period might have been. And
+Right. Like he's there. He's doing the work day to day. It very quickly becomes clear that he's probably a little bit crooked in a way that a lot of like high powered business people in that time period might have been. And
 
 [00:10:06] Adam:  
 Oh, go ahead.
@@ -278,7 +278,7 @@ Yeah. It's like there the script in this thing. It's so I can only imagine what 
 Well, again, I am not so so. Hang on, hey, mom, do you want to come in? My mom, mom, mom, and I watched it last night. Here,
 
 [00:11:26] Will:  
-oh, nice.
+Oh, nice.
 
 [00:11:26] Adam:  
 Have a seat.
@@ -302,7 +302,7 @@ Hey,
 well, it was 100% intentional. So,
 
 [00:11:39] Will:  
-okay,
+Okay,
 
 [00:11:39] Norm:  
 it was in the script.
@@ -425,7 +425,7 @@ It's I Love Lucy, right?
 Yeah,
 
 [00:17:36] Norm:  
-yeah.
+Yeah.
 
 [00:17:37] Adam:  
 But, And there's also some really like beautifully efficient character development within the script and the performance. When Rosalind Russell, the first shot is her walking into the newsroom. You watch her walking in, saying hello to everybody, and right away you're on her side. You see that everyone really likes her. You see that they like her for the right reasons. There's all these hardened reporters, and she's wearing some couture weirdness, with like stripes and stuff, and
@@ -485,7 +485,7 @@ Well,
 I
 
 [00:20:18] Will:  
-yeah,
+Yeah,
 
 [00:20:18] Adam:  
 still wrapping my head around how
@@ -806,7 +806,7 @@ Yeah, totally, totally. Ryan O'Neal, Oh my God,
 Barry Lyndon. Yeah,
 
 [00:37:52] Adam:  
-yeah, I know Barry Lyndon. It's so Barry Lyndon's such a brutal, brutal, brutal movie. All right, I think that's as good a place as any to wrap it up.
+Yeah, I know Barry Lyndon. It's so Barry Lyndon's such a brutal, brutal, brutal movie. All right, I think that's as good a place as any to wrap it up.
 
 [00:38:01] Norm:  
 Yes, we'll take suggestions for other movies and you know things that you think we should watch, things that might be in the Criterion collection, old movies.
@@ -860,10 +860,10 @@ in 1940, right?
 Yeah,
 
 [00:39:32] Norm:  
-yeah,
+Yeah,
 
 [00:39:32] Adam:  
-yeah. It's amazing.
+Yeah. It's amazing.
 
 [00:39:33] Norm:  
 The movie also has great painting backdrops, and this is a complete tangent, but I want to give a shout out. I recently bought this book, The Art of the Hollywood Backdrop. It's not about matte paintings, but it's literally about the largest paintings ever made in the world, 100 feet wide, 40 feet tall. These are the paintings you see in the
@@ -908,7 +908,7 @@ It's good to see you on the TechPod this week. We did. We talked about ARM on OS
 And well, you can find that at
 
 [00:41:04] Will:  
-oh techpod.content.town. Thank you, Norm.
+Oh techpod.content.town. Thank you, Norm.
 
 [00:41:06] Adam:  
 Perfect.

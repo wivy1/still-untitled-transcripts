@@ -47,10 +47,10 @@ We waited like a month and a half.
 Yeah, we wanted to do a spoiler cast. So, this is Neal Stephenson's new book, Seveneves.
 
 [00:02:37] Will:  
-let's talk a little bit about it generally without spoilers,
+Let's talk a little bit about it generally without spoilers,
 
 [00:02:40] Adam:  
-sure,
+Sure,
 
 [00:02:40] Will:  
 and then we'll give you guys a warning if you haven't finished it yet when there's going to be spoilers.
@@ -77,7 +77,7 @@ Right, and at that point, like normally, if I have any criticism, I have two cri
 In his canon,
 
 [00:03:32] Will:  
-yes. This one just definitely doesn't start slow.
+Yes. This one just definitely doesn't start slow.
 
 [00:03:35] Adam:  
 No, and it doesn't end weird either.
@@ -95,7 +95,7 @@ Yeah, it's all media,
 all media. So when he finally sat down to write it, this is from what I understand. It was a very developed world, and
 
 [00:04:04] Will:  
-it's really evident immediately.
+It's really evident immediately.
 
 [00:04:05] Adam:  
 Yeah, it is a very ah, it lit up the same parts of my brain that the Martian did.
@@ -122,7 +122,7 @@ sky, and the hard rain. These are the two stages of chunks of the moon eventuall
 think we should cut spoilers now. Yeah. So,
 
 [00:05:11] Adam:  
-okay,
+Okay,
 
 [00:05:11] Will:  
 if this is interesting to you, go read the book. The podcast will be here when you're done.
@@ -188,7 +188,7 @@ Yeah,
 I mean it's basically like all of human history up until this point, and then there's 5,000 years living in chunks of the moon. Yeah, and then they come back to Earth. The the
 
 [00:07:11] Adam:  
-so I would like in this spoiler cast to not spoil. Oh, do should we spoil what the title means?
+So I would like in this spoiler cast to not spoil. Oh, do should we spoil what the title means?
 
 [00:07:18] Will:  
 People know if they read the book. If they're listening now,
@@ -254,7 +254,7 @@ he got this idea working for Bezos Space Company, tracking orbital debris
 near Earth. Yeah,
 
 [00:08:50] Adam:  
-yeah, and this this idea came to him back then, and like we said, he's worked on this world extensively. In all these different media, before sitting down and writing the book, he said, " When he finally wrote the book, it was one of the faster books he'd written. It was like a year from start to finish.
+Yeah, and this this idea came to him back then, and like we said, he's worked on this world extensively. In all these different media, before sitting down and writing the book, he said, " When he finally wrote the book, it was one of the faster books he'd written. It was like a year from start to finish.
 
 [00:09:04] Will:  
 That's amazing because it's like a 900 page book or something.
@@ -296,7 +296,7 @@ Amalthea I can't
 the audio book I can't remember how they pronounce it in the audio book
 
 [00:10:03] Adam:  
-okay
+Okay
 
 [00:10:03] Will:  
 they had one narrator with an Englishy voice and one narrator with a not Englishy voice so yeah
@@ -326,7 +326,7 @@ Elon Musk or Jeff Bezos
 either one
 
 [00:10:25] Adam:  
-yeah
+Yeah
 
 [00:10:25] Will:  
 yeah either works
@@ -341,16 +341,16 @@ pods?
 Yeah, but they the material when they send up all the good like all the
 
 [00:10:53] Will:  
-oh vitamins
+Oh vitamins
 
 [00:10:54] Adam:  
 vitamins
 
 [00:10:55] Will:  
-right yeah so this is the thing that was fascinating to me because it's something we learned talking to NASA folk. There's a ton of stuff that you're never going to be able to manufacture in orbit,
+Right yeah so this is the thing that was fascinating to me because it's something we learned talking to NASA folk. There's a ton of stuff that you're never going to be able to manufacture in orbit,
 
 [00:11:03] Adam:  
-right?
+Right?
 
 [00:11:03] Will:  
 And they were packing as much of that stuff as they could: memory chips, CPUs, all of that kind of technology.
@@ -359,7 +359,7 @@ And they were packing as much of that stuff as they could: memory chips, CPUs, a
 Yeah,
 
 [00:11:10] Will:  
-that you're not going to be able to manufacture without a massive infrastructure behind you.
+That you're not going to be able to manufacture without a massive infrastructure behind you.
 
 [00:11:15] Adam:  
 Right.
@@ -380,7 +380,7 @@ Right, which is going to be critical for people because you don't want if you ev
 Right, right, and you can't do things like prepare food.
 
 [00:12:38] Adam:  
-right
+Right
 
 [00:12:38] Will:  
 without you know without gravity. So this is the place where my question is: Is the plan built by man by people on Earth designed by people on Earth a sinecure to Make the people that are going to get left behind not fall into chaos, or is this actually a good faith attempt to secure the future of humanity? And I think it's a sinecure.
@@ -395,7 +395,7 @@ kind of, but not not explicitly.
 Well, I think that there are some people who realize that it's a sinecure, and then there's some people like the Elon Musk character who is like, screw it. There's only one way this is going to work,
 
 [00:13:23] Will:  
-right?
+Right?
 
 [00:13:23] Adam:  
 And there's lots.
@@ -404,7 +404,7 @@ And there's lots.
 We've got a. And he says we've got to have a ton of water,
 
 [00:13:27] Adam:  
-right? So what he does, what the Elon Musk character does, is he goes up to Izzy, and because he has his own space company, he's able to do it without anybody's permission.
+Right? So what he does, what the Elon Musk character does, is he goes up to Izzy, and because he has his own space company, he's able to do it without anybody's permission.
 
 [00:13:37] Will:  
 He just comes and knocks on the door.
@@ -431,7 +431,7 @@ The swarm.
 The swarm. So the other part that they deal with is how will a large community of people survive in an orbit with a lot of debris,
 
 [00:14:25] Will:  
-right?
+Right?
 
 [00:14:25] Adam:  
 And they can track that debris, but if you have one big ship, that's it's vulnerable because something hits it, it's going to depressurize.
@@ -470,7 +470,7 @@ Right,
 we don't have closed systems in space that don't require fairly constant replenishment. Even with the water recycling that's on ISS right now,
 
 [00:15:29] Adam:  
-right?
+Right?
 
 [00:15:29] Will:  
 They bring up air and water on every single spaceship that comes to the station.
@@ -479,7 +479,7 @@ They bring up air and water on every single spaceship that comes to the station.
 Yeah,
 
 [00:15:34] Will:  
-that said, I don't kind of care because the story is really good.
+That said, I don't kind of care because the story is really good.
 
 [00:15:37] Adam:  
 The story is so good. So yeah, go ahead.
@@ -551,10 +551,10 @@ So he has the president of the United States as a woman, and he has her show up 
 She does the same thing Musk does, or I can't remember what the Musk character or the
 
 [00:17:15] Adam:  
-yeah she has basically she comes and knocks on the door, and there's and she becomes one of the most troubling and difficult characters in the book because she's a politician, and as such she's interested. The character he's written is interested in power for power's sake
+Yeah she has basically she comes and knocks on the door, and there's and she becomes one of the most troubling and difficult characters in the book because she's a politician, and as such she's interested. The character he's written is interested in power for power's sake
 
 [00:17:30] Will:  
-right?
+Right?
 
 [00:17:31] Adam:  
 And
@@ -578,7 +578,7 @@ I'm good. Sorry, I apologize.
 No, that's fine.
 
 [00:17:47] Will:  
-it's the rudest thing in the world. Like if I had taken my phone out, you wouldn't have thought anything. You'd be like, oh, he just has to look at his phone. But when you look at your watch, you're like, oh, are we out of time?
+It's the rudest thing in the world. Like if I had taken my phone out, you wouldn't have thought anything. You'd be like, oh, he just has to look at his phone. But when you look at your watch, you're like, oh, are we out of time?
 
 [00:17:55] Adam:  
 Yeah, this is exactly what I thought.
@@ -599,7 +599,7 @@ as the world is ending. Neal has an amazing ear for that oscillation between the
 It's just astounding because, like I said, the things that had the biggest impact were the smallest, smallest things, the loss of some robots or the you know something that that yeah
 
 [00:18:35] Adam:  
-yeah. So there is the book is packed with these beautiful moments, and you are really wondering as you are reading it how it's going to come about. Like, okay, so now I know the white rain is the hard rain is going to happen. So I am wondering when they're going to get to it, right? Like, are they going to get to it early? Because it feels at the beginning of the book like you are moving along at a very fast clip,
+Yeah. So there is the book is packed with these beautiful moments, and you are really wondering as you are reading it how it's going to come about. Like, okay, so now I know the white rain is the hard rain is going to happen. So I am wondering when they're going to get to it, right? Like, are they going to get to it early? Because it feels at the beginning of the book like you are moving along at a very fast clip,
 
 [00:18:59] Will:  
 and is it going to be like a Michael Bay scene where? All of a sudden, there's there's basketball sized pieces of rock destroying cities left and right, and he kind of just skips over that.
@@ -689,13 +689,13 @@ I just didn't know where my phone was. I got nervous.
 You got to know where your towel is. Yeah, there's this amazing moment when they're like the enormity of hey all of our 50,000 years of shared history is bundled up in these tiny little dinky spaceships
 
 [00:21:15] Adam:  
-right
+Right
 
 [00:21:15] Will:  
 that probably we maybe made some mistakes on the design of
 
 [00:21:19] Adam:  
-right because they've also packed all of human history all of the books all of the movies every bit of media humanity has generated and been able to send up to the space to the colony
+Right because they've also packed all of human history all of the books all of the movies every bit of media humanity has generated and been able to send up to the space to the colony
 
 [00:21:30] Will:  
 the segment when the Neil deGrasse Tyson character goes to Nepal and goes on like the so one of the things we didn't talk about at all is
@@ -713,7 +713,7 @@ yeah
 and train them and send up the best the people who pass onto the station presumably with a bit of a female skew
 
 [00:21:53] Adam:  
-yes
+Yes
 
 [00:21:53] Will:  
 for obvious reasons
@@ -755,7 +755,7 @@ Right.
 And it starts to collapse in a kind of predictable way. Everybody makes contingency plans. It seems like,
 
 [00:23:08] Adam:  
-yeah.
+Yeah.
 
 [00:23:08] Will:  
 Based on you know going in holes in the ground or going deep under the sea or whatever they think that they can do.
@@ -767,7 +767,7 @@ Yeah.
 And just to be clear, we're talking about something that's literally going to boil the oceans from the earth,
 
 [00:23:17] Adam:  
-right? For thousands of years.
+Right? For thousands of years.
 
 [00:23:18] Will:  
 For thousands of years.
@@ -803,7 +803,7 @@ As my friend said about the movie Unstoppable, I'm pretty sure it's stoppable.
 Yeah,
 
 [00:24:02] Adam:  
-so you know this, but in the book, you I kept on wondering how are we going to get there from here? I know that this I knew as because everyone's been saying it: the moon blows up, the book spans 5,000 years. As soon as it starts, you know, a dozen years into the future or so, I realized, okay, at some point we're going to leap. I don't know when that leap is going to happen, and I don't know what it's going to look like. So you keep on wondering, and things just that whole part two, which is post destruction of the Earth, pre the leap 5,000 years. That whole part two is so stressful.
+So you know this, but in the book, you I kept on wondering how are we going to get there from here? I know that this I knew as because everyone's been saying it: the moon blows up, the book spans 5,000 years. As soon as it starts, you know, a dozen years into the future or so, I realized, okay, at some point we're going to leap. I don't know when that leap is going to happen, and I don't know what it's going to look like. So you keep on wondering, and things just that whole part two, which is post destruction of the Earth, pre the leap 5,000 years. That whole part two is so stressful.
 
 [00:24:33] Will:  
 It's the nadir. It's diving toward the collapse, and
@@ -824,7 +824,7 @@ I wondered why they
 encouraging other people to make
 
 [00:25:09] Will:  
-right
+Right
 
 [00:25:09] Adam:  
 decisions for the short term.
@@ -857,19 +857,19 @@ and slowly the life is continually diminished. The number of living bodies becom
 and it dwindles. So this was one of the things that I loved about Battlestar was that number on the board in Roslin's office,
 
 [00:26:12] Adam:  
-yeah,
+Yeah,
 
 [00:26:12] Will:  
 and it just goes down every week,
 
 [00:26:14] Adam:  
-yeah.
+Yeah.
 
 [00:26:14] Will:  
 So then it goes up, and people are so happy,
 
 [00:26:17] Adam:  
-yeah.
+Yeah.
 
 [00:26:17] Will:  
 You look at this, and during this time, there's just a sense of dread because I know even if like literally even if they manage to survive until they can find a place to put greenhouses and to start growing plants and to start making algae into food, they're literally going to be subsisting on protein gruel for fifty, seventy, 100, 200 years.
@@ -884,7 +884,7 @@ Yeah, right.
 Could be insects. It's a snowpiercer,
 
 [00:26:45] Will:  
-right? It's I mean, it is incredibly incredibly grim to the point that you literally have the snowpiercer moment where somebody's like, " Well, I chopped off my leg because we needed some protein."
+Right? It's I mean, it is incredibly incredibly grim to the point that you literally have the snowpiercer moment where somebody's like, " Well, I chopped off my leg because we needed some protein."
 
 [00:26:54] Adam:  
 Yeah.
@@ -923,7 +923,7 @@ Absolutely.
 Like if they choose to go to the remaining pieces of the moon, which are relatively safe,
 
 [00:28:00] Adam:  
-yeah,
+Yeah,
 
 [00:28:00] Will:  
 then yeah, they have to leave this relative safety of the Van Allen belts, which protect you from a lot of cosmic radiation.
@@ -941,7 +941,7 @@ Right.
 Probably badly. Or if you can stay in low Earth orbit and just keep dodging rocks for a few thousand years, but the amount of attrition that happened in the first 10 years of that,
 
 [00:28:21] Adam:  
-right,
+Right,
 
 [00:28:21] Will:  
 makes it pretty evident that is a losing scenario.
@@ -986,7 +986,7 @@ Right.
 And.
 
 [00:29:16] Will:  
-this is stuff we don't have now.
+This is stuff we don't have now.
 
 [00:29:17] Adam:  
 Right.
@@ -1043,7 +1043,7 @@ Yeah.
 And you know they had the option. They have the option to hey let's let's get rid of the bad people
 
 [00:30:43] Adam:  
-right
+Right
 
 [00:30:43] Will:  
 and start from scratch. But we're only have five people left. Like no the math is really bad on that.
@@ -1061,7 +1061,7 @@ need every.
 Every every every amount of DNA we have left,
 
 [00:30:53] Adam:  
-good or ill, we need every bit of DNA diversity that we can get out of.
+Good or ill, we need every bit of DNA diversity that we can get out of.
 
 [00:30:56] Will:  
 So they start and they basically come to this agreement. They literally have a conversation that could have ended with " fuck it, we're shutting the whole thing down. This is the end of the human race. We had a good run, but you guys, I can't. I'm going to blow this place up because I can't take you people anymore.
@@ -1073,13 +1073,13 @@ Exactly. They make them come to a. They make they come to a decision, and that d
 But the decision is interesting of itself. The decision is that we're going to use the technology we have to genetically modify ourselves, and we each get to choose one trait,
 
 [00:31:27] Adam:  
-right?
+Right?
 
 [00:31:27] Will:  
 On each on each each subsequent child that we produce to tweak, right? So we're not going to do whole hog genetic modification. We're not going to make Khan,
 
 [00:31:35] Adam:  
-right?
+Right?
 
 [00:31:36] Will:  
 But if you want people to be smarter, if you want them to be more compassionate, if you want them to be whatever, we have this is a huge leap, obviously, but yeah, yeah. The upshot is it's an amazing setup for part three.
@@ -1106,7 +1106,7 @@ Screaming at their radios right now. The thing I will say about the book in gene
 plenty of hanging. And he wanted to. I mean, yeah, and
 
 [00:32:19] Will:  
-he's not much of a sequel guy, generally speaking.
+He's not much of a sequel guy, generally speaking.
 
 [00:32:21] Adam:  
 No, but this is a mature world that he developed to have long-ranging and far-reaching, plots and implications and other explorations. And there's tons when you finally get to part three. There's tons that's not dealt with.
@@ -1133,7 +1133,7 @@ Science fiction, and it's very optimistic about the tenacity of life in general 
 I mean, part one was an incredible page turner for me. I literally couldn't stop. Part two was incredibly depressing. Yeah, just because I
 
 [00:33:04] Adam:  
-totally agree. And the getting and maybe that's what makes the reveal of the title why the title is what it is so intense is because you've endured so much stress to get to this. You realize, I guess that's it. You realize, oh right, humanity will survive, and it will survive because of these seven women.
+Totally agree. And the getting and maybe that's what makes the reveal of the title why the title is what it is so intense is because you've endured so much stress to get to this. You realize, I guess that's it. You realize, oh right, humanity will survive, and it will survive because of these seven women.
 
 [00:33:25] Will:  
 Right.
@@ -1154,7 +1154,7 @@ I will read as many books as he produces in this yeah in this world
 or television
 
 [00:33:48] Will:  
-series whatever. I mean, like look, you can make a cartoon with. Cardboard cut. You can make South Park style cartoon. I'll watch that. I'm
+series whatever. I mean, like look, you can make a cartoon with cardboard cut. You can make South Park style cartoon. I'll watch that. I'm
 
 [00:33:56] Adam:  
 So Please don't recommend the spoiler part of the spoiler cast to anyone who hasn't read this book. Really seriously, you got to read it. That reveal. Don't spoil the title for anybody.
@@ -1193,7 +1193,7 @@ It is. Don't even tell her that that chick in the crying game is a man.
 Here's the thing. If people ask, if you recommend the book to people, tell them the moon blows up in the first sentence, and it's about you know society and human civilization collapsing. Yeah. That's enough. If people don't want to read it based on that, they're not going to want to read it. Right. So,
 
 [00:34:56] Adam:  
-so don't tell them there's a huge spoiler about the title.
+So don't tell them there's a huge spoiler about the title.
 
 [00:34:59] Will:  
 It's a lovely
@@ -1280,7 +1280,7 @@ Um.
 I don't know about it. I will check it out.
 
 [00:36:34] Will:  
-so skip Red Mars. Okay. But everybody says Aurora is really good. I'll read it and okay, and give some updates. And if it's good, we'll recommend it. We'll do another one of these in the future.
+So skip Red Mars. Okay. But everybody says Aurora is really good. I'll read it and okay, and give some updates. And if it's good, we'll recommend it. We'll do another one of these in the future.
 
 [00:36:42] Adam:  
 Fabulous.

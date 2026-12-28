@@ -80,7 +80,7 @@ go ahead
 the resistance not only to wearing the mask once you have it and comfort is such a big part of that, but kind of the impetus to make the mask because you can get crippled by all the different designs out there, all the different reading materials, and sometimes you just got to go and make one and like to give that recommendation, say a pillowcase, which everyone has. Like we were crippled this weekend trying to figure out are we what type of fabric to use and what was going to be the most effective. But it's not about that right now. It's about just doing it and making it. And yeah, if you want to make one later, make it like you like. We were stuck with the elastic. We didn't have you know
 
 [00:05:24] Adam:  
-yeah
+Yeah
 
 [00:05:25] Norm:  
 rope and elastic, and you're just using shoelaces.
@@ -176,7 +176,7 @@ and on top of that, like you have to be able to find happiness and joy even in o
 I will tell you we found a real happy place this on Friday I think I just spooled up season one episode one of 30 Rock
 
 [00:12:10] Will:  
-oh I watched that last night
+Oh I watched that last night
 
 [00:12:10] Adam:  
 our best friends have also been burning through it is so it is such dense comedy it's been activating my brain and reminding me of how great it was when it was first airing which was like '07 '08 am I right about that
@@ -233,7 +233,7 @@ It's Paul Reubens. It's Pee-wee Herman.
 Oh, okay, okay,
 
 [00:13:59] Adam:  
-okay. Tina Fey goes, " You're not even listening to me." Poop monkey butt, and poop monkey butt has literally been like a regular refrain for. I'm not sure you're really listening to me.
+Okay. Tina Fey goes, " You're not even listening to me." Poop monkey butt, and poop monkey butt has literally been like a regular refrain for. I'm not sure you're really listening to me.
 
 [00:14:13] Will:  
 That's funny. Um, yeah, I've been building Lego. I dug out. I went to the garage and dug out the vault of unopened Lego and pulled out the Simpsons house from like four or five years ago. And I've just been when I when I'm feeling stressed out, I pick out a bag, I sit down, I build some Lego for an hour, and then it kind of you know gives your brain something to do. It doesn't require it requires attention, but not. Full, full engagement.
@@ -548,7 +548,7 @@ This is going to change social dynamics for a generation. If not, I mean,
 this is what happened in the countries that were affected by SARS 15 years ago. So we're just behind the times and didn't pay attention. So
 
 [00:34:07] Adam:  
-yeah, well, you guys stay safe and have a good week, and we'll keep on keeping on.
+Yeah, well, you guys stay safe and have a good week, and we'll keep on keeping on.
 
 [00:34:15] Will:  
 Yeah, good luck and wash your hands, everybody. See you all next time.

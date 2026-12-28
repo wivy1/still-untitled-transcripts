@@ -26,7 +26,7 @@ Talk to me about the genesis of this book. Where did it come from?
 Well, I'm kind of a dork, and so I really like to sit around and think about the space agency and space program and manned and unmanned space flight. And I was sitting around thinking, how could we do a manned Mars mission like with the technology we have right now? Like, so what would it entail? How do you get people to Mars? How do you get them to the surface? How do you get them back up? It takes a lot of delta v, and you don't want to be. I mean, you need to have a ship that can support people for months at a time, but at the same time, you need to land on Mars and come back. And so I was working all that. And now,
 
 [00:01:45] Adam:  
-how were you working it? Were you reading books about NASA? Were you talking to NASA engineers? Were you?
+How were you working it? Were you reading books about NASA? Were you talking to NASA engineers? Were you?
 
 [00:01:49] Andy Weir:  
 Nope. This is just me sitting around by myself. This is before I even decided to write a book.
@@ -53,7 +53,7 @@ Right. And his idea was that you would send people there in one ship, and you wo
 Oh, wow,
 
 [00:03:01] Andy Weir:  
-yeah. So that means with less matter, you're getting more momentum change. So you need very, very little reactant mass to get a good distance going.
+Yeah. So that means with less matter, you're getting more momentum change. So you need very, very little reactant mass to get a good distance going.
 
 [00:03:12] Adam:  
 And this means that it accelerates very slowly but consistently over a long period of time.
@@ -71,7 +71,7 @@ and they would get going faster and faster. Now, if you do that for like months,
 Now, just what's a head of, how much?
 
 [00:03:47] Andy Weir:  
-you end up going very fast,
+You end up going very fast,
 
 [00:03:49] Adam:  
 like tens of thousands of miles per hour.
@@ -83,7 +83,7 @@ Well, I think of it in terms of kilometers per second.
 Okay,
 
 [00:03:53] Andy Weir:  
-you need a delta v of about five kilometers a second to put yourself on a Mars intercept. Or actually, you need a delta v of two and a half kilometers a second, which is 2,500 meters per second, which is about 5,000 miles an hour.
+You need a delta v of about five kilometers a second to put yourself on a Mars intercept. Or actually, you need a delta v of two and a half kilometers a second, which is 2,500 meters per second, which is about 5,000 miles an hour.
 
 [00:04:06] Adam:  
 Okay, wait, what's a delta v?
@@ -110,7 +110,7 @@ Okay, so I'm going to go back even further.
 Okay,
 
 [00:05:33] Adam:  
-are you an engineer by training?
+Are you an engineer by training?
 
 [00:05:35] Andy Weir:  
 Uh, well, I'm a computer programmer by training.
@@ -212,7 +212,7 @@ Right. Okay.
 And so we could scale it up. There are a couple of hand wavy. Places in the book where I sacrifice scientific accuracy for narrative
 
 [00:09:13] Adam:  
-is one of them. The spacesuits themselves, because I felt like the spacesuit technology.
+Is one of them. The spacesuits themselves, because I felt like the spacesuit technology.
 
 [00:09:17] Andy Weir:  
 You're a spacesuit guy.
@@ -272,7 +272,7 @@ It's really really difficult.
 Oh, it's negative. Oh, I see. So you're feeling the resistance of the gloves
 
 [00:10:39] Adam:  
-exactly.
+Exactly.
 
 [00:10:40] Andy Weir:  
 Oh yeah,
@@ -284,7 +284,7 @@ one one, and it's just one glove,
 one glove
 
 [00:10:42] Adam:  
-right up to here, and you kind of get this thing up and put it on there. It's crazy. So you posit here that they've mostly fixed the difficulty of moving around and of putting it on by yourself.
+Right up to here, and you kind of get this thing up and put it on there. It's crazy. So you posit here that they've mostly fixed the difficulty of moving around and of putting it on by yourself.
 
 [00:10:54] Andy Weir:  
 Right, and that I even I mentioned in the book, and that's another case where I'm a little hand wavy about it. It's like, oh, he can bend down, he can kneel down without too much trouble. If you ever watch the Apollo astronauts, I mean, they're trying to reach down with these little like. Grabber stick things, and then they stumble and fall over, and so I'm assuming that, like close to 100 years of technological advancements since the Apollo days should be sufficient.
@@ -338,7 +338,7 @@ Okay, but in looking to the history of NASA, are you is your reference library l
 It's one computer. So
 
 [00:13:02] Adam:  
-okay, so you're just looking through.
+Okay, so you're just looking through.
 
 [00:13:03] Andy Weir:  
 I just Google around to find what I want and make sure I get good sources instead of like you know. Bob's you know space page. Oh, sometimes sometimes the best sources.
@@ -392,7 +392,7 @@ So did you choose a year?
 I had to choose a date. I had to choose a specific date. So for any day, and I'm not going to reveal it because I may someday have a contest where I might have people like from clues in the book. I want you to figure out the launch date of Ares III. But
 
 [00:15:04] Adam:  
-this is so great. This is exactly the kind of level of detail I go into with my project.
+This is so great. This is exactly the kind of level of detail I go into with my project.
 
 [00:15:08] Andy Weir:  
 Well, it's because also because of plot reasons, their originally scheduled mission has to overlap Thanksgiving.
@@ -440,7 +440,7 @@ Wow!
 But so I took three years off, and I said I'm going to do it. I'm going to be a writer. Okay, so I wrote a book called Theft of Pride, which was actually my second book. There's another book from before. This is my third book. I wrote Theft of Pride. I spent like I spent some time writing it, and the rest of the time just trying to get it published, trying to get an agent, trying to get a publisher's interested. No one was interested. I eventually said well, I gave it a try. I don't have to wonder what would have happened, and now I can go back to being a computer programmer. And then the internet started to get more and more popular, and I'm like, well, I can now write. I can write and have an audience. It's not going to be my profession,
 
 [00:18:06] Adam:  
-right?
+Right?
 
 [00:18:06] Andy Weir:  
 But I can write short stories and stuff like that.
@@ -449,7 +449,7 @@ But I can write short stories and stuff like that.
 Get feedback, and yeah,
 
 [00:18:09] Andy Weir:  
-exactly. And so I did that for like 10 years, just writing things, posting it up there, and slowly accumulating an audience. And so I had thousands of regular readers by the time I started writing The Martian. Which helps a lot because that started this word of mouth thing.
+Exactly. And so I did that for like 10 years, just writing things, posting it up there, and slowly accumulating an audience. And so I had thousands of regular readers by the time I started writing The Martian. Which helps a lot because that started this word of mouth thing.
 
 [00:18:23] Adam:  
 These readers, they come back to your site and see updates. You were serializing the writing process.
@@ -464,7 +464,7 @@ I don't think people realize that it has a long and illustrious history. Right. 
 Dickens, yeah, it was all about the serials, and the Sherlock Holmes,
 
 [00:18:44] Adam:  
-yeah,
+Yeah,
 
 [00:18:44] Andy Weir:  
 stories. Conan Doyle. So anyway, a few years back, I wrote a short story called " The Egg," which was really popular, like millions and millions of page views, and people post the entire content. It's 1,000 words long. It's like a page and a half, but people really liked it. It's a good digestible story for the internet era. It's something you can read in five minutes and be done with, and people liked it. So that brought a lot of readers to my site. Anyway, The Martian was just one of the things I wrote. It was just like, okay, I'm going to write a serial about a guy trapped on Mars. If you think about it, is kind of a 1950s Serial.
@@ -560,7 +560,7 @@ it's such a great story for being able just to do something and then without
 any personal risk, like without any personal financial risk. It's not a vanity press or anything,
 
 [00:24:08] Adam:  
-right?
+Right?
 
 [00:24:08] Andy Weir:  
 Oh, and then that same week that we closed on the book deal, we closed the movie rights deal with Fox. So that was a really eventful week for me.
@@ -593,7 +593,7 @@ What? No, I mean, I really love like Donald Glover.
 Yeah, no, me too. The cast sounds great. The only thing I worry about is, well, I'll state this and then I have a question. But I worry they can't fit everything into the book, into even a three-hour movie. I think
 
 [00:24:54] Andy Weir:  
-you'd be surprised. They did a good job.
+You'd be surprised. They did a good job.
 
 [00:24:57] Adam:  
 You've seen the screenplay.
@@ -656,10 +656,10 @@ But the thing that I find surprising about the way you cover the astronauts, and
 It's all really exciting to me. Of course, I mean the people who are doing the manned spaceflight. I mean astronauts are just Universally acknowledged as like a cut above like the rest of humanity. I mean, they're just they're so awesome. And you say like, what makes a good astronaut, right? And one thing, if you're going to have a mission that's going to take you know an entire year from start to finish, you better have six people who work together. That's one thing. It's like I've never liked it. Well, not never liked it, but I usually don't like it when I'm watching a movie or reading a book and there's a crew, a space crew, and they have like these this tension and these like personal issues and stuff like that. And I'm like, no, like astronauts are unbelievably professional,
 
 [00:28:09] Adam:  
-right? Right. They do. You take the top one tenth of 1% and then shave off 99% of those and you get astronauts,
+Right? Right. They do. You take the top one tenth of 1% and then shave off 99% of those and you get astronauts,
 
 [00:28:18] Andy Weir:  
-right? Right. Exactly. And then just so the things I wanted to do for the crew, as shown in the book, are first off, obviously, everybody's extremely good at their technical skills, right? Everybody knows exactly what they're doing.
+Right? Right. Exactly. And then just so the things I wanted to do for the crew, as shown in the book, are first off, obviously, everybody's extremely good at their technical skills, right? Everybody knows exactly what they're doing.
 
 [00:28:29] Adam:  
 Right.
@@ -671,10 +671,10 @@ Nothing on the ship catches them off guard. They don't have to like try to figur
 And that's the way astronauts work. That's the way astronauts are. Through every worst case scenario possible,
 
 [00:28:38] Andy Weir:  
-right? Number two, a very good esprit de corps. Like they have no personal issues, no arguments or problems with each other. They don't. They don't. They don't butt heads on anything. They're really. They're really professional and very. They get along very well. And then third, a deep and profound confidence in their commander. So Commander Lewis.
+Right? Number two, a very good esprit de corps. Like they have no personal issues, no arguments or problems with each other. They don't. They don't. They don't butt heads on anything. They're really. They're really professional and very. They get along very well. And then third, a deep and profound confidence in their commander. So Commander Lewis.
 
 [00:28:59] Adam:  
-right, right. Yes, that was pretty impressive.
+Right, right. Yes, that was pretty impressive.
 
 [00:29:00] Andy Weir:  
 Is like nobody ever questions what she has to say ever, and not not because they're afraid of her, but just because they respect her that much.
@@ -734,7 +734,7 @@ even down to some of the institutional mechanics of managers making safe decisio
 right? They have to juggle the safety of the remaining of the five crew that are on their way back from Earth,
 
 [00:30:40] Adam:  
-right?
+Right?
 
 [00:30:40] Andy Weir:  
 They have to compare that any risks they're going to take with them versus the risks they want to take to help Watney.
@@ -779,7 +779,7 @@ Why not? Yeah.
 Again, I wanted to know is like as you're writing this, you're just you're putting yourself into Watney's head, and you're just thinking, yeah, that's what I do.
 
 [00:31:48] Andy Weir:  
-what would I do?
+What would I do?
 
 [00:31:49] Adam:  
 Right.
@@ -788,13 +788,13 @@ Right.
 Yeah. Well funny story about that. When I so I went down to JPL earlier this month and gave a talk there, and they that was awesome. It was like one of the most awesome days of my life. It's just like getting to take a tour of the place, look at the you know spacecraft assembly rooms, and like look at their mission control room. They let me sit at the seats and take pictures, and it was awesome. But after my talk people came up and talked to me a bit, and one of them was a guy who works in the kind of the graphics department, and JPL has like a graphics department and stuff like that, and they'll you know if they're going to have a meeting about something like, oh, we're going to have a meeting and we're going to talk about what we're going to do with Curiosity tomorrow,
 
 [00:32:28] Adam:  
-right?
+Right?
 
 [00:32:28] Andy Weir:  
 And it's like a high level meeting. It's not for the engineers. It's for the managers saying like, okay, here's the map of the area and here's where Curiosity's going to go, and they have some Software that they use to like show a map of like a region of Mars or whatever, and a motion trace and stuff like that. And so he made a map of Mark Watney's movements using that software, and he gave it to me. And also, like he, you know, the map points things out of like what they're called and what they're used. And he denoted like the Watney triangle,
 
 [00:32:58] Adam:  
-yes,
+Yes,
 
 [00:32:58] Andy Weir:  
 so like that. And that that I thought was awesome. Another thing was the in the book, there's a Watney invents a physical unit called a pirate ninja, which is
@@ -812,7 +812,7 @@ kilowatt hours per
 sol, which is if you do the unit analysis on it is actually just a power,
 
 [00:33:24] Adam:  
-right?
+Right?
 
 [00:33:24] Andy Weir:  
 You could just say watts, right? Right, but kilowatt hours per sol is poignant because it's like how many can he generate? How much does he use? And there's day night, and they said like. We the I had lunch when I was there. I had dinner with a bunch of the Curiosity guys, and they said like we use that all the that we need to know that all the time. It's just for them. It's watt hours per sol.
@@ -944,7 +944,7 @@ Hadfield was totally. I mean, that was the thing he found the most exciting. He 
 I guess that would just be a combination of luck and watching a million documentaries. I guess, but yeah. So,
 
 [00:38:25] Adam:  
-tell me about the first interaction with an astronaut. That must have been exciting.
+Tell me about the first interaction with an astronaut. That must have been exciting.
 
 [00:38:30] Andy Weir:  
 So, I guess actually the first interaction I had with an astronaut, I wish I could remember his name. He was a space shuttle astronaut. I was really excited at the time, and now I've forgotten his name. But he was like, " Oh, hey, I was space shuttle." And he said like, " Oh, I really liked your book and stuff." But just so you can actually bake the CO2 out of lithium hydroxide canisters just by heating it up.
@@ -1010,7 +1010,7 @@ I guess I'm wrong.
 Well, not not these editors. I guess
 
 [00:40:52] Adam:  
-yeah, yeah, yeah.
+Yeah, yeah, yeah.
 
 [00:40:52] Andy Weir:  
 They liked it. Although, bear in mind, like I'd written the whole book before they'd seen it.
@@ -1064,7 +1064,7 @@ First line.
 I don't know if it's the first line, but
 
 [00:41:46] Adam:  
-it's in the very beginning.
+It's in the very beginning.
 
 [00:41:47] Andy Weir:  
 Yeah, he mentioned like we get one f word. We're using it in the first 30 seconds.
@@ -1082,7 +1082,7 @@ Well, and that's one of the things that also feels genuinely real about it is th
 No, no, no, I didn't. Although what's funny is there is a There's a YouTube video online out there. R.C. Bray, who did the audio book, who is the narrator of the audio book,
 
 [00:42:38] Adam:  
-who does a wonderful, excellent job. We talked about it on our podcast.
+Who does a wonderful, excellent job. We talked about it on our podcast.
 
 [00:42:42] Andy Weir:  
 He's a great voice actor. He, there's a video of him like just trying to eat just raw potatoes. Like he's just like I'm getting into character and stuff like that. He's like, ah, this is disgusting.
@@ -1100,13 +1100,13 @@ Nothing to that level. Is there?
 I see. I get occasional like fan art. People draw pictures. People make videos with like cool CGI like versions of like the Hab and stuff. And
 
 [00:43:15] Adam:  
-have they done mission patches?
+Have they done mission patches?
 
 [00:43:17] Andy Weir:  
 I haven't seen an Ares mission patch. No,
 
 [00:43:19] Adam:  
-really?
+Really?
 
 [00:43:19] Andy Weir:  
 No, not yet.
@@ -1124,7 +1124,7 @@ I'm sure they will. Yeah. Was there a point at which you're writing these? As yo
 Yes, that actually happened a few times. I was like, oh, let's. Here's another thing that could happen, and then I'm like, if that happens, how does he get out of it? Because I never started with the solution and worked back to the problem. I would always start with the problem,
 
 [00:43:54] Adam:  
-right,
+Right,
 
 [00:43:54] Andy Weir:  
 and say, okay, how does he solve it? And I wanted each problem to be to come from the solutions to the previous problem. The whole book I wanted to be kind of a cascade failure. I don't want him just to get to keep getting struck by lightning, just like oh, can you believe his luck? Oh, now this happened. Right. Each thing kind of I wanted to lead to the next. At one point, I considered when he's on his long drive to Schiaparelli.
@@ -1151,10 +1151,10 @@ You're dead. Yeah. You need. You will either freeze to death or just not have en
 So one of the problems I found most surprising in Watney's execution of a solution was the dust storm. Mostly it was there's a problem coming. I now understand what the problem is. I'm exhausted. It's been however many hundreds of days on Mars so far, and yet even despite the exhaustion, it was so astronaut like him to leave the monitors of the atmosphere 80 kilometers apart to be able to determine which direction the storm was moving in. That is the kind of solution that only a deeply inculcated astronaut of like this is only one solution, only one way to figure this out, and it's going to take me three days of staying in the same place. That was shocking to me,
 
 [00:45:22] Andy Weir:  
-right? Because the whole point is like, forward progress, forward progress, and now he's like, " God,
+Right? Because the whole point is like, forward progress, forward progress, and now he's like, " God,
 
 [00:45:26] Adam:  
-yes, yeah." And he has to backtrack for days in order to figure out which whether or not he's making the right forward progress. That's, I mean, are there is there a history of a certain mission from NASA that helped really inspire or guide your thinking?
+Yes, yeah." And he has to backtrack for days in order to figure out which whether or not he's making the right forward progress. That's, I mean, are there is there a history of a certain mission from NASA that helped really inspire or guide your thinking?
 
 [00:45:43] Andy Weir:  
 Obviously, Apollo 13.
@@ -1163,10 +1163,10 @@ Obviously, Apollo 13.
 Right,
 
 [00:45:44] Andy Weir:  
-right. So, Apollo 13 is like my favorite scene in Apollo 13 is when they're making the CO2 scrubber adapter kit,
+Right. So, Apollo 13 is like my favorite scene in Apollo 13 is when they're making the CO2 scrubber adapter kit,
 
 [00:45:52] Adam:  
-yes,
+Yes,
 
 [00:45:52] Andy Weir:  
 basically the mailbox as it was called, right? That's like one of my favorite scenes of any kind in cinematic history, And so I want -
@@ -1175,7 +1175,7 @@ basically the mailbox as it was called, right? That's like one of my favorite sc
 Mine too,
 
 [00:45:59] Andy Weir:  
-yeah, I'm like, so basically, I wanted to make a whole book of that.
+Yeah, I'm like, so basically, I wanted to make a whole book of that.
 
 [00:46:02] Adam:  
 Yeah,
@@ -1340,10 +1340,10 @@ So has NASA asked for your help with that?
 No,
 
 [00:52:08] Adam:  
-no?
+No?
 
 [00:52:09] Andy Weir:  
-no.
+No.
 
 [00:52:10] Adam:  
 I really feel like they should.
@@ -1358,7 +1358,7 @@ Well, that's right. I know that at certain points the government contracts peopl
 I would certainly enjoy such a mission, but I find it hard to believe that I would come up with anything that NASA engineers didn't.
 
 [00:52:34] Adam:  
-I'm also curious about. Your book, the accuracy in your book is such a key point that that that is so clear. What did you think of gravity?
+I'm also curious about your book, the accuracy in your book is such a key point that that that is so clear. What did you think of gravity?
 
 [00:52:44] Andy Weir:  
 Well, okay, so I—
@@ -1391,7 +1391,7 @@ Okay. Then she goes to the Chinese space station, and it's coming after her agai
 Ah, oh, right, right,
 
 [00:53:52] Andy Weir:  
-yeah. So,
+Yeah. So,
 
 [00:53:53] Adam:  
 but did that inhibit your enjoyment, or were you able to just kind of let go?
