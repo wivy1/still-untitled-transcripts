@@ -314,7 +314,7 @@ Yeah,
 This thing’s happened.
 
 [00:09:11] Will:  
-And once for example, their high roast bird turkey technique is a wonderful way to cook a turkey. You start at a really high temperature, and then once you get the outside to the kind of look that you want, you turn the oven way down and just let it go until it reaches the internal temperature you want. So that is a technique that once you learn that, for one thing, you can apply it to beef and to pork and to anything else you want to cook. So that's the benefit of reading those other that that that the left page is what
+And once for example, their high roast bird turkey technique is a wonderful way to cook a turkey. You start at a really high temperature, and then once you get the outside to the kind of look that you want, you turn the oven way down and just let it go until it reaches the internal temperature you want. So that is a technique that once you learn that, for one thing, you can apply it to beef and to pork and to anything else you want to cook. So that's the benefit of reading those other that that that the left page is what I was thinking of.
 
 [00:09:35] Adam:  
 Exactly yes the

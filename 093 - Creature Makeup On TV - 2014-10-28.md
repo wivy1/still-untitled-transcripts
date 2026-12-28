@@ -815,10 +815,10 @@ A cast of all star guests.
 I have a laundry list of people that I need to call.
 
 [00:19:58] Adam:  
-Oh, well, you can just put them on the spot, right?
+Oh.
 
 [00:19:58] Will:  
-No, no, yeah,
+Well, you can just put them on the spot, right? No, no, yeah,
 
 [00:20:00] Frank:  
 I'm going to put them on the spot.
