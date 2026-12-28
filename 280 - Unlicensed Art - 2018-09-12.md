@@ -410,7 +410,7 @@ Well, I think you, if you're the artist and you're doing that work for hire and 
 No, So if you're making a transformative piece of art, it doesn't matter that it's somebody else's IP necessarily if it's a transformation of the original work and you're making cultural commentary on it.
 
 [00:12:18] Norm:  
-My question is, How important is it to be validated by having your work? Be officially licensed.
+My question is, how important is it to be validated by having your work be officially licensed?
 
 [00:12:24] Will:  
 I think if you want to sell it, it's very important because if you don't, the Disney will have you take it down
