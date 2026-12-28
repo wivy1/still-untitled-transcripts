@@ -95,10 +95,10 @@ We gotta do this tomorrow? Holy cow!
 It’s this Saturday.
 
 [00:02:28] Adam:  
-I like the fact that your freaked out look is also a half smile. Will
+I like the fact that your freaked out look is also a half smile, Will.
 
 [00:02:31] Will:  
-I? I. I. It's possible I was hamming a little bit.
+It's possible I was hamming a little bit.
 
 [00:02:34] Norm:  
 Okay. And like every year, it's the third year doing it. I'm getting to the point where one week before the show, I'm having dreams and nightmares about the running of the show.

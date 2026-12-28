@@ -1046,7 +1046,13 @@ Yeah. Did you run into anybody else?
 Oh, I met tons of fascinating people. Like I met. So I walked from. I grew up about four miles from the trail from the AT, and I just started.
 
 [00:26:15] Adam:  
-Oh right, so I've heard the Appalachian Trail is really crowded.
+Oh right, so I've heard
+
+[00:26:16] Will:  
+The Appalachian Trail
+
+[00:26:17] Adam:  
+Is really crowded.
 
 [00:26:18] Will:  
 It can be. It wasn't so bad then. I think now it's much much worse.

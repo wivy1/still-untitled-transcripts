@@ -947,7 +947,7 @@ Sorry. So that's enough of my romantic comedy commentary.
 Where oh, sorry. I just want to talk about Thanksgiving and gift giving because
 
 [00:19:00] Adam:  
-Do people give gifts on Thanksgiving.
+Do people give gifts on Thanksgiving?
 
 [00:19:01] Norm:  
 No, but it's. I use

@@ -694,10 +694,10 @@ It's I really enjoyed the spit out of that movie.
 [00:24:05] Will:  
 Well, so it's funny because that that that series has now become two trilogies, right? Because it was the first ones that happened like 20 years ago, and then they took a little break, and then Brad Bird made a new one, which was I think probably my favorite of the whole run. The J J Abrams one is great.
 
-[00:24:05] Norm:  
+[00:24:21] Norm:  
 That's my favorite.
 
-[00:24:05] Will:  
+[00:24:22] Will:  
 Chris McQuarrie ones are great, but the fourth one is is magic for me in a way that the previous ones hadn't been.
 
 [00:24:27] Adam:  

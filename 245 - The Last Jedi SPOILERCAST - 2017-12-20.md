@@ -1457,7 +1457,7 @@ I think it's a denser movie than most people. who.
 I mean, the only thing that kind of like I didn't, I thought that they did a really good job giving the three core or four core characters of the new franchise arcs, but the Finn and Rose arc through the casino. I guess it's important because you have to set the stage for the slave kids and all that stuff, but it that that one that was the part that felt like maybe
 
 [00:45:27] Adam:  
-There's it's funny when she says I want to do something to this terrible beautiful place yeah right that I felt like again there's so much quoting of Casablanca in those scenes. There's like there's easily half a dozen Casablanca references.
+There's it's funny when she says, "I want to do something to this terrible beautiful place," yeah, right, that I felt like, again there's so much quoting of Casablanca in those scenes. There's like there's easily half a dozen Casablanca references.
 
 [00:45:48] Will:  
 That's absolutely right.

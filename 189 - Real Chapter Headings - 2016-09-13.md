@@ -766,10 +766,10 @@ Is it still in Nashville or something, right?
 [00:16:25] Adam:  
 Well, there's a Third Man Records in Nashville. They've opened one in the Cass District in Detroit.
 
-[00:16:25] Will:  
+[00:16:30] Will:  
 Oh, okay.
 
-[00:16:25] Adam:  
+[00:16:31] Adam:  
 And it is sitting on this wonderful little block next to a Filson's and a Shinola store.
 
 [00:16:39] Will:  
