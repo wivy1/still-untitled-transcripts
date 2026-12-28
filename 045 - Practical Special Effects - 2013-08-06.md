@@ -530,7 +530,7 @@ Ah yes, let's call it out.
 It'll still be running. Yeah,
 
 [00:18:00] Adam:  
-Let's call it out. So, Cinefex. One of the reasons that I know what I know about special effects. One of the reasons that I have the knowledge that I do is because of this unbelievable magazine which we all read called Cinefex. It's been coming out since 1980, if I remember.
+Let's call it out. So, Cinefex. One of the reasons that I know what I know about special effects - one of the reasons that I have the knowledge that I do is because of this unbelievable magazine which we all read called Cinefex. It's been coming out since 1980, if I remember.
 
 [00:18:15] Will:  
 30 years, basically.
