@@ -527,7 +527,7 @@ Exactly. I've taken that. Hope to take it again this summer. Actually,
 So the Parlor car, the Pacific Parlor car on the Amtrak, is not that. It is an observation car, but it's all wood and benches and parlor tables and a bar, and downstairs there's a little movie theater room.
 
 [00:11:06] Adam:  
-Did you play like? Cribbage with some of your co.
+Did you play, like, cribbage with some of your co.
 
 [00:11:09] Norm:  
 We made a puzzle. We put together a puzzle,

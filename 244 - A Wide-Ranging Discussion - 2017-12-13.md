@@ -551,7 +551,7 @@ No, not Dan. F. Dan Brown. But I bought two of these. I bought one for myself, a
 Spoilers.
 
 [00:17:32] Adam:  
-Who could I give it to? That's listening to this. Now, well,
+Who could I give it to that's listening to this? Now, well,
 
 [00:17:36] Will:  
 There was a there was an excerpt posted someplace, and I was like, oh, I read this and because I took ancient Greek in college because I was that kind of nerd and it was you know you translate bits and pieces and I flipped it open and I read it and I was like, oh, wow, this is a really completely different. And I got to the end, I was like, oh, the Emily Wilson blah blah blah translated this and this is it's like I don't I think that I think I and I could be wrong. I think this is one of the first major published translations of the Odyssey that was done by an actual woman.

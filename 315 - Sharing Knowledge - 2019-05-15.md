@@ -584,10 +584,7 @@ Amazing,
 And that's ethos, of course, that we'll see a lot of this weekend because
 
 [00:26:17] Adam:  
-Absolutely
-
-[00:26:17] Adam:  
-because Maker Faire.
+Absolutely because Maker Faire.
 
 [00:26:18] Kevin:  
 Maker Faire.

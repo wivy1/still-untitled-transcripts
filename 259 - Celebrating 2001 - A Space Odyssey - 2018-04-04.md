@@ -1322,7 +1322,7 @@ I'm Adam.
 And I'm Norm. We went completely out of order there. I'm sorry.
 
 [00:33:47] Will:  
-How many times, Norm? Do we have to tell you?
+How many times, Norm, do we have to tell you?
 
 [00:33:49] Adam:  
 What do you mean, we?
