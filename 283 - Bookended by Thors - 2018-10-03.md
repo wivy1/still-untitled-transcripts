@@ -730,10 +730,10 @@ And the video is all like you bought a model kit online as you do.
 [00:19:20] Adam:  
 Yeah, I bought a model kit of an. Occasionally, I go look. I do one of my search terms is garage kit astronaut.
 
-[00:19:20] Will:  
+[00:19:27] Will:  
 Okay.
 
-[00:19:20] Adam:  
+[00:19:27] Adam:  
 And one of my favorite garage kit designers, the
 
 [00:19:31] Norm:  
