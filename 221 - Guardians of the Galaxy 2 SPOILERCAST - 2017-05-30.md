@@ -544,10 +544,10 @@ Hold on, is that the one? I thought that was the computer wore tennis shoes. Is 
 [00:14:26] Adam:  
 Um, no, I am thinking of an early, early Disney film that I. Yeah, yeah, you won't believe this. Is it 1969? Oh, so that's what Kurt Russell looks like.
 
-[00:14:26] Will:  
+[00:14:39] Will:  
 Oh my god!
 
-[00:14:26] Adam:  
+[00:14:40] Adam:  
 Right, so I've been watching him in movies forever, and he looks so good, and he is so. Just he's the best. He's the embodiment of wonderful charisma, which is perfect casting to play ego.
 
 [00:14:54] Norm:  

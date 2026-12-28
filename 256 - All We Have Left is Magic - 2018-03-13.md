@@ -976,10 +976,10 @@ Uploadable to new body,
 [00:26:36] Will:  
 And it's about class warfare. Like the. Right. ultimately, the whole thing is about the old people who have had started out with a lot of money were able to transfer from body to body, while the poor is when they run out their first body just get dumped into long term storage, and the young Takeshi on the planet he grew up on, I like that actor a lot.
 
-[00:26:36] Adam:  
+[00:26:57] Adam:  
 Oh, okay.
 
-[00:26:36] Will:  
+[00:26:58] Will:  
 Like I like, yeah. Like it's a.
 
 [00:26:59] Norm:  

@@ -421,7 +421,7 @@ Great. It was like it wasn't intentionally in incognito, but it ended up being s
 [00:21:42] Adam:  
 Yeah,
 
-[00:21:42] Norm:  
+[00:22:04] Norm:  
 And got really excited, and that was very pleasant.
 
 [00:22:06] Adam:  

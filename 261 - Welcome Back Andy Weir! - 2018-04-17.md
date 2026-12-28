@@ -256,10 +256,10 @@ Yeah, there's one guy to be the exception to that blanket statement.
 [00:08:21] Norm:  
 So going back to writing Artemis and hard sci-fi, one of the things we talked about when we chatted with you about writing The Martian was all the research you had to do. Did you approach that with the
 
-[00:08:21] Andy:  
+[00:08:32] Andy:  
 Gusto.
 
-[00:08:21] Norm:  
+[00:08:33] Norm:  
 Yeah, with the research in mind, like wanting to do the research.
 
 [00:08:36] Andy:  

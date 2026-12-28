@@ -49,10 +49,10 @@ Not that I. I feel bad. I'm at my sister's house, and I'm like, oh my god, I jus
 [00:00:35] Norm:  
 Well, let's first introduce our guest, Laura. You're here. You're a friend of Simone's, and your paths literally crossed as you happen to be in San Francisco leading up to Maker Faire this weekend.
 
-[00:00:35] Laura Kampf:  
+[00:00:47] Laura Kampf:  
 Yes.
 
-[00:00:35] Norm:  
+[00:00:48] Norm:  
 But people may know your work from your videos you put on YouTube and from one of the collaborations you did with Simone.
 
 [00:00:53] Laura Kampf:  

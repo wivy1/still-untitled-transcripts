@@ -1081,10 +1081,10 @@ After the Greeks had fallen,
 [00:28:44] Adam:  
 And it's quite amazing. Just briefly, when you look at history at that point, it's like after Rome falls. And as it slowly moves to Constantinople. Oh, Constantine moves the capital, and then it slowly they slowly get ground to dust over the next couple of centuries.
 
-[00:28:44] Will:  
+[00:28:59] Will:  
 Yeah.
 
-[00:28:44] Adam:  
+[00:28:59] Adam:  
 And at that point, Western trade just disappears. Like there are no more vessels full of amphora of olive oil from Spain. There are no more. You know, it just stops, and so that was still happening. Though it just was no longer happening in Europe and on the northeastern side of the Mediterranean. It was all happening on the southern and western side, eastern side of the Mediterranean, in the Fertile Crescent and Persia, and all of that. Like tremendous advances in like complex financial instruments being developed, and huge family networks developing these trade routes, thousands of miles long, bringing silks and I mean coins deep into India and China, and all the way as far as Spain. And it's really incredible to read what we consider the What we, what Western white people consider the Dark Ages was only dark for Western Europe.
 
 [00:29:54] Will:  

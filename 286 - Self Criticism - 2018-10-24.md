@@ -193,10 +193,10 @@ Guess what, Adam? That makes good video. It's all right because it's gonna you s
 [00:08:05] Will:  
 I mean, the thing is, like, I think Norm and I at this point have both seen you pretty frustrated in the shop over different things, and it's never like a grabbing the rubber mallet and smashing stuff in the shop. I mean, we've never seen that. I don't think. I haven't. Norm may have.
 
-[00:08:05] Norm:  
+[00:08:23] Norm:  
 No.
 
-[00:08:05] Will:  
+[00:08:24] Will:  
 But like, how do you turn that around and make it constructive? Can't do you or can you?
 
 [00:08:31] Adam:  

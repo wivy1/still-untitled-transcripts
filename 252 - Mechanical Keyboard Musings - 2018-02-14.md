@@ -115,10 +115,10 @@ Yeah. Yeah.
 [00:02:49] Norm:  
 And so often, I think a lot of our customer service interactions have to do with things where the moment the thing is resolved. All the stress and frustration is lifted. I'm talking about shipping and tracking.
 
-[00:02:49] Will:  
+[00:03:03] Will:  
 Yeah,
 
-[00:02:49] Norm:  
+[00:03:03] Norm:  
 Like probably most of us have the shipping anxieties, tracking problems, or have had experience where we've had a package not arrive on time or don't know where it is, and we will go through heaven and hell to try to figure something out and get really angry about it. But the moment the package arrives at the door, it's like everything's lifted.
 
 [00:03:22] Adam:  

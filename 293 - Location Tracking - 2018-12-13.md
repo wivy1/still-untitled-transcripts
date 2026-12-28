@@ -172,10 +172,10 @@ Theoretically,
 [00:05:06] Will:  
 Theoretically, and then you t pose in front of your phone on a little cardboard stand that they give you and you rotate at a slow rate.
 
-[00:05:06] Adam:  
+[00:05:27] Adam:  
 Wow,
 
-[00:05:06] Will:  
+[00:05:27] Will:  
 And they from that can tell like how big around your neck is.
 
 [00:05:31] Adam:  
