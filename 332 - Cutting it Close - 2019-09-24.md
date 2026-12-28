@@ -1622,7 +1622,7 @@ She's exceptional.
 God, incredible.
 
 [00:37:57] Will:  
-I so when I thought I had read the boys 20 years ago, by the way, I'm pretty sure I was thinking of something else that Garth Ennis wrote.
+So when I thought I had read the boys 20 years ago, by the way, I'm pretty sure I was thinking of something else that Garth Ennis wrote.
 
 [00:38:04] Norm:  
 The preacher.

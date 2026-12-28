@@ -593,7 +593,7 @@ that usually means you want to go find a puddle with everyone working in the ref
 That's awesome.
 
 [00:21:14] Adam:  
-That's all part of the you guys know it's all part of the visual language of what you're talking about. And the cameramen that work well on MythBusters are the ones that the editor gets stuff and it's like wow, it's almost a cut sequence. Like, I mean, you can put a monitor on top of it.
+You guys know, it's all part of the visual language of what you're talking about. And the cameramen that work well on MythBusters are the ones that the editor gets stuff and it's like wow, it's almost a cut sequence. Like, I mean, you can put a monitor on top of it.
 
 [00:21:30] Will:  
 That's not to say that there's not a ton of work to be done in editing.

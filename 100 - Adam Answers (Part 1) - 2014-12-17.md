@@ -71,7 +71,7 @@ I brought it was a mistake of my own making. But that doesn't make me any less t
 Second breakfast.
 
 [00:01:16] Will:  
-Second dinner is for is for young men. If old if somebody my age, eats second dinner. I'll I'll blossom up to be twice the man I am today.
+Second dinner is for young men. If old if somebody my age, eats second dinner. I'll I'll blossom up to be twice the man I am today.
 
 [00:01:24] Adam:  
 What?
