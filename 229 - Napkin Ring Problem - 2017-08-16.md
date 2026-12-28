@@ -257,13 +257,7 @@ Infinitely.
 And when you're converting an analog sound signal into a digital signal, something I've done a lot of lately, then you're chopping it into infinitesimally smaller and smaller pieces, and then converting that into a number.
 
 [00:06:26] Norm:  
-But it's also the fact that you're recording directly to a master. There's no editing. There's no like even
-
-[00:06:32] Norm:  
-with previous analog
-
-[00:06:33] Norm:  
-recordings, you could take that, you digitize it, you can edit it. There's something at stake here when you're recording directly.
+But it's also the fact that you're recording directly to a master. There's no editing. There's no like even with previous analog recordings, you could take that, you digitize it, you can edit it. There's something at stake here when you're recording directly.
 
 [00:06:41] Adam:  
 There's a mistake in my recording, and we chose the take with the mistake.
