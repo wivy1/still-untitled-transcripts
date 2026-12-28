@@ -626,13 +626,7 @@ And when you talk about he has points in his movies, and the Dark Knight, I thin
 Right.
 
 [00:15:48] Norm:  
-And chaos cannot rule over the goodness of man. Way too heavy-handed,
-
-[00:15:53] Unknown speaker:  
-[unclear reply near this transition: I thought so too].
-
-[00:15:53] Norm:  
-And we get the same thing in this movie.
+And chaos cannot rule over the goodness of man. Way too heavy-handed, and we get the same thing in this movie.
 
 [00:15:54] Adam:  
 And I also thought that the whole Harvey Dent line was was was felt like overkill because the Joker is the center of that movie.

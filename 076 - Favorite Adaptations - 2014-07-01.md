@@ -122,7 +122,7 @@ Oh, cool.
 Was it last year that Hodgman came out? Maybe it was the previous year. I can't remember.
 
 [00:01:44] Will:  
-Hodgman was here last year. [unclear: You did. Was -]
+Hodgman was here last year. You did. Was -
 
 [00:01:46] Adam:  
 Did Hodgman get interviewed by Paul F. Tompkins on stage this year? This most recent year, I think that was actually a year and a half ago now.
