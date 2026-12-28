@@ -38,7 +38,7 @@ You're in the hat shop.
 Everything feels exactly the same, and like nothing has changed at all. But the background is different every day. Things. Norm, you have depth of field. You have bokeh this week.
 
 [00:00:33] Adam:  
-I know his bokeh is. He turned up the bokeh knob.
+I know. His bokeh is—he turned up the bokeh knob.
 
 [00:00:37] Will:  
 Yeah,

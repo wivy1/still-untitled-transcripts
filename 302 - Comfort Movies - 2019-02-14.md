@@ -1448,10 +1448,10 @@ Super Bowl halftime show every year, and. And she said that people don't know th
 Is there a documentary about the production of that?
 
 [00:37:54] Will:  
-I don’t. Like that would be a great oral
+I don’t.
 
 [00:37:56] Adam:  
-History behind the scenes. It's about 30 minutes long of it that I just watched on YouTube.
+Like that would be a great oral history behind the scenes. It's about 30 minutes long of it that I just watched on YouTube.
 
 [00:37:56] Will:  
 Okay.

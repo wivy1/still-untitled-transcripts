@@ -968,13 +968,7 @@ Crazy.
 Affordable. And they're hoping to have them into retail next year.
 
 [00:18:51] Will:  
-So, so there's a couple of things to note. The dev kit is a much lower resolution than the retail version will be. The dev kit's like a 800 pixel vertical height -
-
-[00:18:58] Norm:  
-Panel, seven -
-
-[00:18:59] Will:  
-20 pixel, 720p panel. So don't, don't go out and buy this. Don't go out and buy the dev kit. There's nothing really to use it for.
+So, so there's a couple of things to note. The dev kit is a much lower resolution than the retail version will be. The dev kit's like a 800 pixel vertical height panel, 720 pixel, 720p panel. So don't, don't go out and buy this. Don't go out and buy the dev kit. There's nothing really to use it for.
 
 [00:19:05] Adam:  
 Okay.

@@ -557,10 +557,7 @@ I didn't get the feeling that it was. I mean, I actually felt like it was more N
 Yeah.
 
 [00:11:56] Adam:  
-I mean, I guess you're right.
-
-[00:11:57] Will:  
-Landscape point of view with all the water.
+I mean, I guess you're right. Landscape point of view with all the water.
 
 [00:11:59] Adam:  
 But

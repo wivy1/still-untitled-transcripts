@@ -586,7 +586,7 @@ Hey, even that's better than oh, son, you should have let the whole school bus f
 [00:16:40] Will:  
 Good,
 
-[00:16:40] Norm:  
+[00:16:40] Adam:  
 What the hell is going on, Zack Snyder?
 
 [00:16:50] Will:  

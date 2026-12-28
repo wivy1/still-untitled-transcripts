@@ -662,7 +662,7 @@ That's so good.
 That's beautiful
 
 [00:30:39] Norm:  
-Whiskers, and it's their. I think their only official automaton that they've done.
+Whiskers, and it's their, I think, their only official automaton that they've done.
 
 [00:30:46] Will:  
 Wow! So we've been we went we did Lego this weekend too. We went through the pile of shame in the garage that we bought but never built, and did the Simpsons house, which is it's incredible. It's so good.
