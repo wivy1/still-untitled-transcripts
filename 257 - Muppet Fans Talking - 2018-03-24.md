@@ -118,10 +118,10 @@ It doesn't have a lidar spinner on top of its head. Some of their bots do. Spot 
 [00:03:10] Norm:  
 Okay. But the visualization of what it sees in terms of on the stage, because that's a clip I think I saw on Twitter.
 
-[00:03:10] Adam:  
+[00:03:16] Adam:  
 Yeah.
 
-[00:03:10] Norm:  
+[00:03:17] Norm:  
 Someone posting, it was pretty detailed, and it was more importantly the decision making it was making in terms of how to navigate the environment. Not just the mapping.
 
 [00:03:24] Adam:  
