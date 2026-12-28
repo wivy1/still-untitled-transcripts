@@ -1075,7 +1075,7 @@ The thing that Star Wars can take a little bit from Star Trek is, and back in th
 [00:27:24] Frank:  
 Wow.
 
-[00:27:24] Norm:  
+[00:27:33] Norm:  
 And that's a good idea not to do it anymore.
 
 [00:27:35] Will:  

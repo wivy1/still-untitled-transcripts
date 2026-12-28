@@ -31,10 +31,10 @@ So yeah, we have some jackhammering. There was some water issues in this area, a
 [00:01:07] Will:  
 Okay, that's good. I mean, we have water issues throughout California, so
 
-[00:01:07] Adam:  
+[00:01:11] Adam:  
 We do.
 
-[00:01:07] Will:  
+[00:01:11] Will:  
 It's a refreshing change. What's going on with everybody this week? Anything exciting happening today?
 
 [00:01:16] Adam:  

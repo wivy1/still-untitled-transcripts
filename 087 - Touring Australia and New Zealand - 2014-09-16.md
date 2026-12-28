@@ -43,7 +43,7 @@ Australia, New Zealand.
 [00:00:28] Will:  
 Wow.
 
-[00:00:28] Adam:  
+[00:00:32] Adam:  
 We toured the Behind the Myths tour to Sydney, Perth, Adelaide, Melbourne, Brisbane, and Auckland.
 
 [00:00:39] Will:  

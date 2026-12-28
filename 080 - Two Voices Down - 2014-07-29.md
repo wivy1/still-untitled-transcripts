@@ -92,10 +92,10 @@ A terrific bar called Sidebar.
 Wonderful bar. Great, great. The people there were unbelievable. Super helpful.
 
 [00:01:58] Adam:  
-That is actually that is yeah I want to just single that out because the staff at Sidebar could not have been more professional more on it. There was at no point was did I feel in any way like it was difficult to talk to the house. Fire marshal came through. They took care of stuff in an instant.
+That is actually that is yeah I want to just single that out because the staff at Sidebar could not have been more professional more on it. There was at no point was did I feel in any way like it was difficult to talk to the house. Fire marshal came through. They took care of stuff in an instant. Oh yeah.
 
 [00:01:58] Norm:  
-Oh yeah, professionals.
+Professionals.
 
 [00:01:58] Adam:  
 Like I mean, I love those guys.
@@ -932,10 +932,10 @@ Yeah,
 To have cocktail napkins.
 
 [00:27:58] Will:  
-Yeah,
+Yeah. That's funny.
 
 [00:27:58] Adam:  
-That's funny. We had drinks made up based on costumes.
+We had drinks made up based on costumes.
 
 [00:28:05] Will:  
 Yep, the bartenders were wearing shirts that said Tested on them,

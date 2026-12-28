@@ -16,10 +16,10 @@ And I'm Norm.
 [00:01:01] Will:  
 Guys, our long national nightmare is over.
 
-[00:01:01] Adam:  
+[00:01:04] Adam:  
 The Oscars have happened.
 
-[00:01:01] Will:  
+[00:01:06] Will:  
 Finally done. You know, the only thing that went longer than the Oscars was that SNL 40th anniversary thing a couple weeks ago,
 
 [00:01:11] Adam:  

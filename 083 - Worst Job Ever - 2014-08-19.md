@@ -106,10 +106,10 @@ And you have one of those cars that does the estimation, like oh, everyone does 
 [00:01:35] Adam:  
 Actually, the Fiat my I have a Fiat Abarth, it estimates down until 30 miles. Then it's like you better fill, then it just goes to fill it.
 
-[00:01:35] Will:  
+[00:01:44] Will:  
 Oh really?
 
-[00:01:35] Adam:  
+[00:01:45] Adam:  
 Yeah.
 
 [00:01:45] Will:  

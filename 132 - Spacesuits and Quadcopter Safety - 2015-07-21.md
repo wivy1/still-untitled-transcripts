@@ -1015,10 +1015,10 @@ Yes.
 [00:31:06] Will:  
 And the downside, it's funny, is we were walking. You guys were riding the cart back, and I was walking back with Phil Plait and Andy Weir, and we were talking about how how less efficient the your cooling system was again as soon as all the ice melted and it stopped being a phase change and just how much water, how much heat can the water absorb?
 
-[00:31:06] Adam:  
+[00:31:23] Adam:  
 Yeah.
 
-[00:31:06] Will:  
+[00:31:23] Will:  
 And Phil was like, " Oh no, no! As soon as that, it's gonna. As soon as the last piece of ice melts, he's gonna know it within about 20 seconds." We got back, and you said once the ice was gone, it stopped. It stopped. The efficacy went way down.
 
 [00:31:33] Adam:  
@@ -1456,10 +1456,10 @@ I've been shopping at Urban Ore since 1990,
 [00:44:25] Will:  
 And I bought all of the corrugated pipe, all the CPAP pipe, all of the plumbing pipe that they had.
 
-[00:44:25] Adam:  
+[00:44:31] Adam:  
 So great.
 
-[00:44:25] Will:  
+[00:44:31] Will:  
 $12. Yeah. And then I spray painted it silver and tan. So yeah,
 
 [00:44:36] Adam:  
