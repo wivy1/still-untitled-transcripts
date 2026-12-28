@@ -68,15 +68,15 @@ But I sat in the back row.
 Yeah. In the middle, third from the back.
 
 [00:00:55] Adam:  
-Got the whole middle of the back row. The theater was practically empty. I saw it yesterday morning at eight. Thirty in the morning,
+Got the whole middle of the back row. The theater was practically empty. I saw it yesterday morning at eight thirty in the morning,
 
 [00:01:00] Will:  
 So it wasn't 3D. So I was a little bit off to the side, but I was okay with it.
 
-[00:01:00] Adam:  
+[00:01:03] Adam:  
 Yeah.
 
-[00:01:00] Will:  
+[00:01:03] Will:  
 3D you don't want to be off to the side.
 
 [00:01:05] Adam:  

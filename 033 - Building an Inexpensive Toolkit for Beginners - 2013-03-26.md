@@ -47,7 +47,7 @@ That shiny silver, which has sort of really helped both be informed by and defin
 Yeah.
 
 [00:00:51] Adam:  
-Right. And then there's the fact that, you know, that silver suit was what was on all the test pilot guys, right? That's the Right Stuff dudes. And those are the early generation astronauts when everyone was still figuring what, figuring out what an astronaut was. So I just I love the, it's being made exactly for my measurements. I had to make so many measurements.
+Right. And then there's the fact that, you know, that silver suit was what was on all the test pilot guys, right? That's the Right Stuff dudes. And those are the early generation astronauts when everyone was still figuring out what an astronaut was. So I just I love the, it's being made exactly for my measurements. I had to make so many measurements.
 
 [00:01:11] Will:  
 Oh, I'm sure.

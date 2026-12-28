@@ -1202,7 +1202,7 @@ It’s big and heavy.
 If you're gonna do baking double boiler is pretty key.
 
 [00:33:01] Will:  
-Or you can just put a glass Pyrex bowl on top of the top of your saucepan. I actually I find that often works better, especially than cheap double boilers, because sometimes cheap double boiler. Has too much contact between the edges of the pan.
+Or you can just put a glass Pyrex bowl on top of the top of your saucepan. I actually I find that often works better, especially than cheap double boilers, because sometimes cheap double boiler has too much contact between the edges of the pan.
 
 [00:33:13] Adam:  
 Oh, and it gets too
