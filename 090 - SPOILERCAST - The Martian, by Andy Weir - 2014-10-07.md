@@ -62,7 +62,7 @@ Isopods, and they're not nearly as cool looking as this. They, I think, they get
 You play one on TV,
 
 [00:01:02] Adam:  
-and my brain is old. So, if I remember correctly, they grow really large down by Antarctica this large. They do not have eyes like these. They're more like they're they look more like roly polies, and they do not have such beautiful detailed legs. They're more like horseshoe crab kind of legs.
+and my brain is old. So, if I remember correctly, they grow really large down by Antarctica, like this large. They do not have eyes like these. They look more like roly polies, and they do not have such beautiful detailed legs. They're more like horseshoe crab kind of legs.
 
 [00:01:20] Norm:  
 But the cool thing is that because they're of interest to scientists and like science museums, companies sell plush versions of those. And I've seen, for example,

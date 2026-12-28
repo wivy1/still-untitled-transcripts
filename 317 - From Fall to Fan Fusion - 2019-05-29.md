@@ -1166,7 +1166,7 @@ I'm so glad to hear that the trailer. I loved the trailer. Those two actresses s
 so
 
 [00:32:23] Adam:  
-that that that that threads this interesting needle of being both really funny and really true and raunchy and really sweet all at the same time.
+that threads this interesting needle of being both really funny and really true and raunchy and really sweet all at the same time.
 
 [00:32:30] Norm:  
 And that's all true. And I think the easy pitch was this is super bad, but two girls,
@@ -1181,7 +1181,7 @@ right. And it's even easier,
 but I've heard that it’s a little more complex than that. Am I right?
 
 [00:32:39] Norm:  
-It's way more complex. Yeah, and one of the leads is Jonah Hill's sister, even so, like it's very easy to make that comparison as a way to get people in the theaters. I think it's a much better movie than Super Bad, and Super Bad, I think, has some great you know heartfelt moments. But this movie, and I can't relate to the kids in this right. These are 18 year olds in high school, and they're two girls. Like, I don't know what it is. Yeah, makes it true, but it just felt true.
+It's way more complex. Yeah, and one of the leads is Jonah Hill's sister, even so, like it's very easy to make that comparison as a way to get people in the theaters. I think it's a much better movie than Super Bad, and Super Bad, I think, has some great you know heartfelt moments. But this movie, and I can't relate to the kids in this right. These are 18 year olds in high school, and they're two girls. Like, I don't know what it is that makes it true, but it just felt true.
 
 [00:33:03] Adam:  
 That's awesome. Olivia Wilde's been tweeting about it and saying get out there if you want more. Look, if there are good movies, it's important that we go see them in the theater to support them because this

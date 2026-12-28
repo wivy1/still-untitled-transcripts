@@ -275,7 +275,7 @@ Oh yeah, absolutely, and we talk about that actually a lot. He says that I alway
 I'm curious do you ever have a second dresser with you to help you get the costume up and running and to keep eyes on some of the important parts?
 
 [00:24:20] Beverly:  
-If I can, yes. And we, I have a good friend of mine, Melanie from Deela Designs. She is in our bubble of people that we can interact with, still at at a distance, but she does come come over. And for that shoot, she was helping me because I have to do like the crab walk when I have the Hela helmet on. I have to go sideways everywhere, so she helped me quite a lot with that. And she she's sort of like the person that will make sure that my horns are straight. Or
+If I can, yes. And we, I have a good friend of mine, Melanie from Deela Designs. She is in our bubble of people that we can interact with, still at a distance, but she does come over. And for that shoot, she was helping me because I have to do like the crab walk when I have the Hela helmet on. I have to go sideways everywhere, so she helped me quite a lot with that. And she's sort of like the person that will make sure that my horns are straight. Or
 
 [00:24:52] Adam:  
 that's the thing is you every extra pair of eyes is a really big help. And this is also sometimes the way for me. It's often the way I find the pose that I'll use at the con. Right,
@@ -284,7 +284,7 @@ that's the thing is you every extra pair of eyes is a really big help. And this 
 yeah,
 
 [00:25:04] Adam:  
-yeah. The hero photo pose that that comes out of those of that experimentation,
+yeah. The hero photo pose that comes out of those of that experimentation,
 
 [00:25:08] Norm:  
 yeah,
