@@ -419,7 +419,7 @@ Yeah. The ori- the original nice Fight Club.
 Yeah, we're gonna do that.
 
 [00:14:27] Adam:  
-The initial thing that. Convinced me in my personal head that Deckard was a replicant was the thought experiment of would Tyrell have built? Yes, he would. Tyrell would build a way to deal with his creations. He would make the most efficient robot to take care of them. Therefore, just from the fact, the idea of commerce, Deckard makes sense narratively, and so then I saw Joi and I just thought, oh, she's just a method of control from from
+The initial thing that convinced me in my personal head that Deckard was a replicant was the thought experiment of would Tyrell have built? Yes, he would. Tyrell would build a way to deal with his creations. He would make the most efficient robot to take care of them. Therefore, just from the fact, the idea of commerce, Deckard makes sense narratively, and so then I saw Joi and I just thought, oh, she's just a method of control from from
 
 [00:14:56] Michael Green:  
 May well be. As I say, all of these things have feature. Where do you land on that?

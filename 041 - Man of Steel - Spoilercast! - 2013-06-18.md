@@ -1262,7 +1262,7 @@ Billy Joel, The Stranger.
 That is an album.
 
 [00:25:24] Adam:  
-I believe that I could sing this entire album from. Start to finish without missing a lyric.
+I believe that I could sing this entire album from start to finish without missing a lyric.
 
 [00:25:29] Will:  
 Hold on, were you in a Billy Joel video?

@@ -365,7 +365,7 @@ I remember was as I was watching Infinity War again. I was remembering reading t
 That's awesome.
 
 [00:08:51] Adam:  
-And the actors were all incredibly complimentary about how it made them feel super part of the process. I mean, the thing is, it's amazing to me hearing that about. Them casting these Tom Holland and these other actors before the other movies is it all like Tom Holland's amazing.
+And the actors were all incredibly complimentary about how it made them feel super part of the process. I mean, the thing is, it's amazing to me hearing that about them casting these Tom Holland and these other actors before the other movies is it all like Tom Holland's amazing.
 
 [00:09:13] Will:  
 All of these actors, the best Spider-Man ever. I mean, maybe not

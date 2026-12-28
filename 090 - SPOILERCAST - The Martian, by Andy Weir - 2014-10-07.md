@@ -614,7 +614,7 @@ Glad I'm a botanist,
 Right?
 
 [00:16:27] Will:  
-And then the interesting thing about that and is he finds out because. It's NASA, and because it was all cleansed before it was shipped up, and because he's in a clean environment, his potatoes grow crazy well. But he has to make the soil, and the making of the soil
+And then the interesting thing about that and is he finds out because it's NASA, and because it was all cleansed before it was shipped up, and because he's in a clean environment, his potatoes grow crazy well. But he has to make the soil, and the making of the soil
 
 [00:16:43] Adam:  
 Is an endless backbreaking operation of moving

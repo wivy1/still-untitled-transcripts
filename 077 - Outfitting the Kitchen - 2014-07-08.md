@@ -782,7 +782,7 @@ The thermapens are fantastic. We've got yeah we've got a bunch of them.
 I mean they are expensive. It is a lovely gift to give someone who wants to cook in your life. It's like $100. They sometimes do them on sale. It is a tool that will last an entire lifetime.
 
 [00:22:00] Adam:  
-When you say care, I will say that. Nothing is worse than trying to clean out someone's non-stick frying pan of some slow-cooked scrambled eggs that have been
+When you say care, I will say that nothing is worse than trying to clean out someone's non-stick frying pan of some slow-cooked scrambled eggs that have been
 
 [00:22:10] Norm:  
 Not soaked.

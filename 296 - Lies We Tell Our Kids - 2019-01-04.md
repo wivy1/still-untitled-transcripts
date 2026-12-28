@@ -566,7 +566,7 @@ Yes, so
 Filming Free Solo,
 
 [00:14:34] Norm:  
-Filming and the making of Free Solo. That one is just free on. New York Times or YouTube, you can watch that. Highly recommended. There's also the climber did a TED Talk I believe this year, and that's 11 minute talk about his.
+Filming and the making of Free Solo. That one is just free on New York Times or YouTube, you can watch that. Highly recommended. There's also the climber did a TED Talk I believe this year, and that's 11 minute talk about his.
 
 [00:14:43] Adam:  
 Alex Honnold did?

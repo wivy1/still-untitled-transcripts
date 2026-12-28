@@ -923,7 +923,7 @@ Locally, immediately.
 Wow, that is a weird business model.
 
 [00:24:06] Adam:  
-It is a weird business model. Not only that, you didn't start in the building; you had to literally every day they would give you a payphone, and you would go wait. By the payphone.
+It is a weird business model. Not only that, you didn't start in the building; you had to literally every day they would give you a payphone, and you would go wait by the payphone.
 
 [00:24:15] Will:  
 This sounds like a money laundering.

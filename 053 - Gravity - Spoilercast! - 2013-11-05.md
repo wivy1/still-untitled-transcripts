@@ -65,7 +65,7 @@ But most of it, most of what we talked about was just as an appreciation of the 
 And I worked on it for more than a year. And, you know, it was a really wonderful project to work on. So it was great to see it again. I have a higher opinion of the movie now than I did when it first came out.
 
 [00:01:02] Will:  
-It's interesting to me. To hear you say, " Oh, I worked on that movie for a year, and then we saw maybe what a couple of dozen shots all told."
+It's interesting to me to hear you say, " Oh, I worked on that movie for a year, and then we saw maybe what a couple of dozen shots all told."
 
 [00:01:11] Adam:  
 Yeah,

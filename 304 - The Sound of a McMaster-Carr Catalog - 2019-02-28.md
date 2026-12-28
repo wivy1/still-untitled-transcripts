@@ -623,7 +623,7 @@ How long does it take for you to grow back?
 A couple of weeks. A couple of weeks, it starts to pepper itself in.
 
 [00:24:28] Norm:  
-You probably would need to pair that. With having a great prosthetic in for those couple of weeks,
+You probably would need to pair that with having a great prosthetic in for those couple of weeks,
 
 [00:24:33] Adam:  
 Well, I've got hair people. I could.

@@ -1007,7 +1007,7 @@ But. You get to, like I said, the show is uneven. I totally granted that. I find
 Yeah.
 
 [00:28:57] Norm:  
-There's only one more thing I want to say about Watchmen before we move on. Is that when you guys watch the fourth episode, it does introduce a new character that you haven't seen before. I'm not going to spoil her details, but the actress who plays her may look familiar. She hasn't done a lot of stuff, but you appreciate it. She plays the woman in the Matt Damon downsizing movie.
+There's only one more thing I want to say about Watchmen before we move on is that when you guys watch the fourth episode, it does introduce a new character that you haven't seen before. I'm not going to spoil her details, but the actress who plays her may look familiar. She hasn't done a lot of stuff, but you appreciate it. She plays the woman in the Matt Damon downsizing movie.
 
 [00:29:17] Adam:  
 Oh, the Korean,

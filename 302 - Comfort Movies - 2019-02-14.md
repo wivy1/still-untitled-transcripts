@@ -899,7 +899,7 @@ Wow.
 But why why would you want to choose that one? Is it
 
 [00:26:38] Adam:  
-No? It's not that I want to choose that one. Really, the correct exercise, and this is one I've had trouble coming up with, which would be. A premise that's great and super poorly executed. Yeah, that’s what I think we’re really talking about.
+No? It's not that I want to choose that one. Really, the correct exercise, and this is one I've had trouble coming up with, which would be a premise that's great and super poorly executed. Yeah, that’s what I think we’re really talking about.
 
 [00:26:50] Will:  
 Like the thing that I miss are

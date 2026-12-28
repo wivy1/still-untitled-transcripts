@@ -1076,7 +1076,7 @@ Wow! Did you have to put on some some black light?
 No, no, it wasn't that bad. But driving back from the airport, so I like did I did a double duty. I put the dogs in the car so I could take them to the dog park on my way back from the airport, and like I drop him off, give him a big hug. He's a big, strapping young lad. He's like two inches taller than me, and give him this big hug and put him on the plane. And I'm driving back, and like Guardians is on, and I'm. How can I try to explain? Yeah, totally. I might have gotten a little weepy.
 
 [00:27:09] Will:  
-I love so we'll talk. I guess we'll talk about the Sony MCU stuff in a minute, maybe or not. But the thing that I'm most bummed about with that is that. Potentially, we lose Happy Hogan in the Spider Verse.
+I love so we'll talk. I guess we'll talk about the Sony MCU stuff in a minute, maybe or not. But the thing that I'm most bummed about with that is that potentially, we lose Happy Hogan in the Spider Verse.
 
 [00:27:22] Adam:  
 That would kill me. That would kill me if we lost Happy and Aunt May because I love that pairing.

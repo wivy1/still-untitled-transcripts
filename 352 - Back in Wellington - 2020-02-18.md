@@ -29,7 +29,7 @@ Oh, it is so nice to be here.
 Keep saying, when are you going to move?
 
 [00:00:48] Adam:  
-Someday soon. Someday soon. So we're down here in New Zealand. We're visiting Weta Workshop. Before we get started talking about. What's going on in some of our recent projects? I wanted to talk about my first two hours here in Wellington, which is
+Someday soon. Someday soon. So we're down here in New Zealand. We're visiting Weta Workshop. Before we get started talking about what's going on in some of our recent projects, I wanted to talk about my first two hours here in Wellington, which is
 
 [00:01:07] Richard Taylor:  
 Well, I’m gonna make it colorful.
@@ -44,7 +44,7 @@ Yeah, yeah, they did for some reason. The mechanical failure in the brakes, whic
 It did. We started our brakes started smoking. People on the street started yelling at us and pointing, and we're like, we know. And then this guy got out of his car and started pounding on our car and yelling at us to stop in the middle of traffic. It was very dramatic.
 
 [00:01:52] Richard Taylor:  
-I mean, it was great that he was so caring, but the thing he didn't realize it would have been. Irresponsible of us to pull over where he was suggesting because we were in the busiest street in Wellington and we would have snarled the traffic up. So to the detriment of my trailer, it was worth pulling it around the corner.
+I mean, it was great that he was so caring, but the thing he didn't realize it would have been irresponsible of us to pull over where he was suggesting because we were in the busiest street in Wellington and we would have snarled the traffic up. So to the detriment of my trailer, it was worth pulling it around the corner.
 
 [00:02:12] Adam:  
 And we pulled it around the corner into the parking lot of

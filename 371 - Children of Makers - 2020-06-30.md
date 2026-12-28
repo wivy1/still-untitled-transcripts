@@ -134,7 +134,7 @@ That's awesome.
 I know.
 
 [00:05:39] Norm:  
-Yeah. Oh, I mean, it's Comic-Con. I mean, as we're approaching July now, Comic Con, they've announced they're doing their Comic Con at home stuff, and I'm really looking forward to it. You know, the panels and whatever they're trying to recreate a lot of the experience, which I know so many of these conventions are figuring out and whether or not. It's something that becomes a standardized model. I'm sure whatever they do this year will be part of the DNA of conventions going forward, just as much as the real in location events will still exist.
+Yeah. Oh, I mean, it's Comic-Con. I mean, as we're approaching July now, Comic Con, they've announced they're doing their Comic Con at home stuff, and I'm really looking forward to it. You know, the panels and whatever they're trying to recreate a lot of the experience, which I know so many of these conventions are figuring out and whether or not it's something that becomes a standardized model. I'm sure whatever they do this year will be part of the DNA of conventions going forward, just as much as the real in location events will still exist.
 
 [00:06:12] Adam:  
 Yeah.

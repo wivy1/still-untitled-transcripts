@@ -74,7 +74,7 @@ Like the initial reaction. It's been a long time since Norm and I came in here f
 Yes.
 
 [00:00:48] Will:  
-But the initial reaction when you hit here. For me, at least, was just pure overwhelmed. I like I just everywhere you look, there's something interesting. There's no line of sight in here.
+But the initial reaction when you hit here, for me at least, was just pure overwhelmed. I like I just everywhere you look, there's something interesting. There's no line of sight in here.
 
 [00:01:05] Frank:  
 It’s When you go down a roller coaster, you know that first hill and your breath gets kind of taken away. I'm in just an awe of like all the awesome stuff.

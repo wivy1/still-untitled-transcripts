@@ -575,7 +575,7 @@ Yes. Yeah, i - it's meticulous. I think that's one of those things that because 
 Yeah.
 
 [00:27:22] Norm:  
-It has to flow. The physical movement has to flow as well, and that's something I don't think they get enough credit for. Is all the background performing,
+It has to flow. The physical movement has to flow as well, and that's something I don't think they get enough credit for is all the background performing,
 
 [00:27:33] Adam:  
 Dude. When you

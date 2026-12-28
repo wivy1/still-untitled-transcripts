@@ -473,7 +473,7 @@ And then getting it back and doing the last cleanup and publishing it, we can do
 Yeah.
 
 [00:13:18] Will:  
-So, but it's not happening with film, and part of it is that that. Distribution is hard once you get out. Although that's changing with Amazon and Hulu and Netflix and the AMC. The sorry, the
+So, but it's not happening with film, and part of it is that that distribution is hard once you get out. Although that's changing with Amazon and Hulu and Netflix and the AMC. The sorry, the
 
 [00:13:53] Adam:  
 And I think that's only good. I think that's only good when the distribution can get wider for smaller projects.

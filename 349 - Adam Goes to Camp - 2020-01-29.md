@@ -704,7 +704,7 @@ I know that you're not supposed to name names, but I will name this one, which i
 So good, isn't it?
 
 [00:22:00] Adam:  
-Oh my god! And we are. Very weirdly, simpatico in our collecting proclivities.
+Oh my god! And we are very weirdly, simpatico in our collecting proclivities.
 
 [00:22:05] Will:  
 Yeah, we know. I helped look that one up.

@@ -851,7 +851,7 @@ All three of them. I got to interview all three of them on stage. By the way, al
 Don't mind me. You're from the internet.
 
 [00:25:51] Adam:  
-I said, wow. I thought y'all were supposed to be. Real short, and Chris Pine was like, " Oh my god!" But anyway, the boys, the boy, have you seen it?
+I said, wow. I thought y'all were supposed to be real short, and Chris Pine was like, " Oh my god!" But anyway, the boys, the boy, have you seen it?
 
 [00:26:03] Norm:  
 I've seen all of it. Yep.
