@@ -1274,10 +1274,10 @@ Yeah,
 Of all the things you expected, of all the things I was like, I thought he died, but no, he gets sucked through some sort of vortex in the Tesseract.
 
 [00:35:13] Adam:  
-I you know I read a piece this weekend that that took a counterpoint and said for Marvel to make this movie a total cliffhanger was the most cynical money grab ever, and I could understand that is a reasonable interpretation, but what I felt at the end of it was wow, they did something new. How like number one, they started out with Iron Man, and I love reading Kevin Feige talking about how he worked with Whedon and the Russo's and all these different amazing. Creative talents to figure out how to create a bigger film universe, and they created the largest franchise universe in film that anyone's made in terms of all the different places it goes.
+I you know I read a piece this weekend that that took a counterpoint and said for Marvel to make this movie a total cliffhanger was the most cynical money grab ever, and I could understand that is a reasonable interpretation, but what I felt at the end of it was wow, they did something new. How like number one, they started out with Iron Man, and I love reading Kevin Feige talking about how he worked with Whedon and the Russo's and all these different amazing creative talents to figure out how to create a bigger film universe, and they created the largest franchise universe in film that anyone's made in terms of all the different places it goes.
 
 [00:35:56] Norm:  
-15 billion in counting,
+15 billion and counting,
 
 [00:35:57] Adam:  
 And so many, so many of their, so much of what they've done is kind of new for franchise, for films that are great, for films with good emotional cores, for films that showcase the individuality of the directors like Taika Waititi and the Russo brothers. So I ended this, and I still hold that they did something new, and that's why they did it. They did it because this is a different way to make a blockbuster.

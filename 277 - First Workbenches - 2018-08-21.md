@@ -623,10 +623,10 @@ Well, it's an Easy-Bake Oven.
 Oh yeah, it would start to curl for sure. Like you had to keep a firm eye on that and unplug it as soon as you were done.
 
 [00:27:43] Adam:  
-But just in case, it sounds like a primitive tool. We used this exactly that tool, an opaque projector, to transfer blueprint drawings on Star Wars from the set to making miniatures that were six feet tall.
+But just in case it sounds like a primitive tool, we used this exactly that tool, an opaque projector, to transfer blueprint drawings on Star Wars from the set to making miniatures that were six feet tall.
 
 [00:27:56] Kayte Sabicer:  
-That's perfect. Yeah, we used to do that. I went to a specialty fine arts high school, and so we were constantly having to do. Paintings and especially paint from photographs, and so we would just have we had a hallway. You would just set up your photograph there and project it all the way on the wall, whatever size you needed, and go from there.
+That's perfect. Yeah, we used to do that. I went to a specialty fine arts high school, and so we were constantly having to do paintings and especially paint from photographs, and so we would just have we had a hallway. You would just set up your photograph there and project it all the way on the wall, whatever size you needed, and go from there.
 
 [00:28:13] Adam:  
 My dad's technique, and he did a lot of painting from photographs. He liked using. I get the idea. He liked using other people's. Sorry, the word escapes me. Wow.

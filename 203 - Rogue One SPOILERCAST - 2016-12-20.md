@@ -1280,7 +1280,7 @@ They can't agree to go. And that also I found really cool. I loved the casting o
 Yes.
 
 [00:30:44] Adam:  
-Who turns out to I realized a third of the way into the film is the blind. Wife, in episodes, she's the wife of the TV producer that Matt LeBlanc has an affair with.
+Who turns out to I realized a third of the way into the film is the blind wife in Episodes. She's the wife of the TV producer that Matt LeBlanc has an affair with.
 
 [00:30:57] Norm:  
 She was also Mon Mothma in episode three, deleted scene.
