@@ -593,7 +593,7 @@ But from a storytelling standpoint, this is the thing. Is this is I will give it
 So the movie starts,
 
 [00:13:54] Adam:  
-But sorry, just to go back, this opening shot starts out at this great distance. It's really giving you the audience this kind of astronaut's eye view of how intensely beautiful the planet is from there, because the lingering shots of Earth throughout this movie are astonishing.
+But sorry, just to go back, this opening shot starts out at this great distance, really giving you, the audience, this kind of astronaut's eye view of how intensely beautiful the planet is from there, because the lingering shots of Earth throughout this movie are astonishing.
 
 [00:14:10] Will:  
 I could watch just the background

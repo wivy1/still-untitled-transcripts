@@ -488,7 +488,7 @@ So, speaking of this, I would like to. So, Jen is working on this new production
 Oh really? I didn't know that about him.
 
 [00:17:10] Adam:  
-And I want to bring him on the podcast because he was telling me some amazing stories about how those sets are constructed, about how that's built, how they're tested, how they're executed, how they're filmed. It's a really, really fascinating world to look into because, again, American Ninja Warrior is very franchised, and they can build that thing in many different places, and it has all these there's all these different configurations they can achieve. Totally fascinating. Again, the logistics of that scale of construction and execution and performance just it blows my mind. I'm really thrilled by it.
+And I want to bring him on the podcast because he was telling me some amazing stories about how those sets are constructed, about how that's built, how they're tested, how they're executed, how they're filmed. It's a really, really fascinating world to look into because, again, American Ninja Warrior is very franchised, and they can build that thing in many different places, and there's all these different configurations they can achieve. Totally fascinating. Again, the logistics of that scale of construction and execution and performance just it blows my mind. I'm really thrilled by it.
 
 [00:17:47] Norm:  
 I never thought of that way, but it is like a touring show almost, yeah, because they have to move from city to city, and it is the same kind of layout, and they have it in these kind of parking lots with an audience.

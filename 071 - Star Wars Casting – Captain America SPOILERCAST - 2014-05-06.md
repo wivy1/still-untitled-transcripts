@@ -1031,7 +1031,7 @@ Really, just every moment.
 And she like, recognizes him again.
 
 [00:25:50] Adam:  
-I could do. I could do without the. Without the actual Winter Soldier thing of like it's your best buddy, that whole bit struck me as like. eh.
+I could do without the actual Winter Soldier thing of like it's your best buddy, that whole bit struck me as like. eh.
 
 [00:26:00] Norm:  
 And did you know that going into the movie?
