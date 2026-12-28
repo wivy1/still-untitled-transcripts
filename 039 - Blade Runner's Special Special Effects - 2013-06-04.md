@@ -257,7 +257,13 @@ And it came out in what, like 96?
 No, no, no, no. A.I. is like 2001.
 
 [00:05:08] Will:  
-Oh, really? Yeah. Okay.
+Oh, really?
+
+[00:05:08] Adam:  
+Yeah.
+
+[00:05:08] Will:  
+Okay.
 
 [00:05:09] Adam:  
 So it was after he died.

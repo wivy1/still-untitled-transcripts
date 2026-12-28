@@ -1456,19 +1456,22 @@ But CES is still fun. Still, still stuff to see.
 [00:29:59] Will:  
 It's easy to be cynical about.
 
-[00:30:01] Adam:  
-Yeah. I would love to make it someday. Maybe next year.
+[00:30:01] Norm:  
+Yeah.
 
-[00:30:04] Unknown speaker:  
+[00:30:01] Adam:  
+I would love to make it someday. Maybe next year.
+
+[00:30:04] Norm:  
 Yeah.
 
 [00:30:04] Will:  
 Well I'm sure we can get you in.
 
-[00:30:09] Unknown speaker:  
+[00:30:09] Norm:  
 I'm sure a badge can be arranged.
 
-[00:30:10] Unknown speaker:  
+[00:30:10] Adam:  
 I'm sure.
 
 [00:30:11] Will:  

@@ -193,7 +193,7 @@ But they're really, really the design is fantastic, and the kind of intuitive re
 [00:10:21] Will:  
 And there's a ton of new demos out now, so you can see, like they - they're - people have built experiences with them that are supposed to be pretty cool. There's like a getting your head chopped off in the French Revolution simulator. There's all sorts of like flying along the outside of the ISS and all sorts of stuff.
 
-[00:10:36] Unknown speaker:  
+[00:10:36] Adam:  
 That would be cool.
 
 [00:10:37] Will:  

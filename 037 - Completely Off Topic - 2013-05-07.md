@@ -34,8 +34,14 @@ You don't. I could just say I'm Will, or I could go into the Adam Savage Project
 [00:00:18] Norm:  
 At that point people are hovering their hand above the spacebar, pause and delete, or -
 
+[00:00:23] Adam:  
+Right.
+
 [00:00:23] Will:  
-Yeah, continue on.
+Yeah.
+
+[00:00:23] Norm:  
+Continue on.
 
 [00:00:24] Adam:  
 Is it still on?
@@ -47,10 +53,16 @@ Yeah.
 What's going to happen?
 
 [00:00:25] Will:  
-Is this about that? Is this about that Cameron Crowe movie with the kid that nobody ever saw again, and what's her name? No, because Almost Famous, the original - Oh.
+Is this about that? Is this about that Cameron Crowe movie with the kid that nobody ever saw again, and what's her name? No. Because you know Almost Famous, the original -
 
 [00:00:33] Adam:  
-Fugit, Patrick Fugit, who starred in Almost Famous.
+Oh, Fugit, Patrick Fugit.
+
+[00:00:35] Will:  
+Patrick Fugit.
+
+[00:00:35] Adam:  
+Who starred in Almost Famous.
 
 [00:00:36] Will:  
 Yes.
