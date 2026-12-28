@@ -1067,7 +1067,7 @@ And it wasn't even Christmas.
 Yeah,
 
 [00:25:00] Will:  
-That’s [unclear: awesome.]
+That’s awesome.
 
 [00:25:00] Adam:  
 So much fun to build, they were like, " You!" And they couldn't believe we had been planning.

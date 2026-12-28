@@ -497,7 +497,7 @@ I was probably watching television on Broderick Street at the moment you were be
 Yeah, because that would have been the middle of the day in Swedish time. Yeah, yeah, that makes sense.
 
 [00:35:11] Adam:  
-Well, Simone, I stay safe, and we'll talk to you soon.
+Well, Simone, stay safe, and we'll talk to you soon.
 
 [00:35:18] Simone:  
 Yeah, I'll talk to you soon. Take care of both of you. Bye.
