@@ -284,7 +284,7 @@ Exactly. Exactly. I will say that having just read, it has a dramatist's idea of
 Calm people live, right?
 
 [00:16:10] Adam:  
-Exactly. I mean, I don't know if you've ever. listened to it's actually quite an experience, or read the transcripts of black box flight recordings of planes that crashed.
+Exactly. I mean, I don't know if you've ever listened to - it's actually quite an experience - or read the transcripts of black box flight recordings of planes that crashed.
 
 [00:16:21] Norm:  
 No, but that sounds really morbid.
@@ -293,7 +293,7 @@ No, but that sounds really morbid.
 It seems grim. Yeah,
 
 [00:16:24] Adam:  
-it is. It is super grim. There was an off Broadway show in New York years ago that was nothing but dramatic reenactments of it. And the thing that you will find most shocking is how calm everybody is. I almost always just before the end, there's an " oh shit" or something like that, which they usually edit out of respect for the families, honestly. But for the most part, you hear pilots going, " All right, it's been a pleasure working with you. I’m really sorry about this." And then they crash. Like these folks who train to do this stuff really train, and they get those jobs because they are unflappable. You want someone like that flying a 747 through a storm? You want someone like that piloting the ISS through a you know solar storm?
+It is. It is super grim. There was an off Broadway show in New York years ago that was nothing but dramatic reenactments of it. And the thing that you will find most shocking is how calm everybody is. I almost always just before the end, there's an " oh shit" or something like that, which they usually edit out of respect for the families, honestly. But for the most part, you hear pilots going, " All right, it's been a pleasure working with you. I’m really sorry about this." And then they crash. Like these folks who train to do this stuff really train, and they get those jobs because they are unflappable. You want someone like that flying a 747 through a storm? You want someone like that piloting the ISS through a you know solar storm?
 
 [00:17:06] Norm:  
 Adam, have we talked about the movie Sunshine, the Danny Boyle movie?

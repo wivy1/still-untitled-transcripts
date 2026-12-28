@@ -479,7 +479,7 @@ Arbitrary number.
 Obviously, it's an arbitrary, but it isn't much more than that. You need a pair of good jeans. You need a couple of shirts that are universal. You need a jacket. You need a belt. You need a couple of pairs of shoes. And you're not looking at, especially if you accumulate over the course of a year, you're not looking at spending a ton of money to completely change the way you dress and deslobify, if you're just
 
 [00:18:05] Adam:  
-no. And you know what's funny is that there is definitely a cultural bias to for men not to spend a lot of time on something like pants. But I will tell you, being married to someone who buys me the best pants in the world, that the difference between a pair of jeans with the right kind of fit and the pair of jeans that are almost the right kind of fit is huge. And I you know maybe it's just because I've become a little more conscious about that sort of thing, but I totally get how you know putting on a you know a pair of nice jeans with the right shoes and a good jacket cuts a silhouette that you feel really good about, and you know that changes your mood when you head out into the world. Do I sound like a chick? I might.
+No. And you know what's funny is that there is definitely a cultural bias to for men not to spend a lot of time on something like pants. But I will tell you, being married to someone who buys me the best pants in the world, that the difference between a pair of jeans with the right kind of fit and the pair of jeans that are almost the right kind of fit is huge. And I you know maybe it's just because I've become a little more conscious about that sort of thing, but I totally get how you know putting on a you know a pair of nice jeans with the right shoes and a good jacket cuts a silhouette that you feel really good about, and you know that changes your mood when you head out into the world. Do I sound like a chick? I might.
 
 [00:18:52] Norm:  
 No, no, it's okay. And the important thing that you said there, Adam, wasn't brand or price; it was fit.
@@ -635,7 +635,7 @@ And everybody recorded there. Now, I went by it the other day, and The building 
 Wow. Well, it's a constantly changing city. Do you ever stomp through old stomping grounds when you go to New York? Do you go see like the, your childhood home and well,
 
 [00:28:24] Adam:  
-yeah. So the first two years in my life, I spent on 8th and MacDougal, just a about a block from the Eighth Street Playhouse. My parents had a duplex there above what used to be Hamburger Mary's, what is now Stumptown Coffee.
+Yeah. So the first two years in my life, I spent on 8th and MacDougal, just a about a block from the Eighth Street Playhouse. My parents had a duplex there above what used to be Hamburger Mary's, what is now Stumptown Coffee.
 
 [00:28:36] Will:  
 Ooh.
