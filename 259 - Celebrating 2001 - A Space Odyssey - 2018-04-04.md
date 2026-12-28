@@ -533,10 +533,10 @@ Holy smokes!
 Hey, I just sold my Segway. By the way.
 
 [00:14:18] Norm:  
-Oh, you did! I
+Oh, you did!
 
 [00:14:19] Adam:  
-did the
+I did the
 
 [00:14:19] Will:  
 original one, the one from MythBusters.

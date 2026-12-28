@@ -503,7 +503,7 @@ We were discussing this with our. We sent some photos back to some folks at our 
 Hey, it takes a village.
 
 [00:17:57] Will:  
-There was we, I, I finally I've always seen the people making the giant bubbles there for years and of course. Small kid, it's a it's like crack for a small child. We got out, and I was talking to one of the people who made it because we wanted to bring that technology home. And it turns out that all of the information about the bubble makers is on a Wikia, and it's all open source, CNC like creative or Creative Commons. So basically, they tell you everything from like the right mop head to buy, and then how to pull the nylon core out of the rope so it holds more more bubbles. And like I was just, it was just, it's the simplest little thing, but like the fact that people are so open and sharing with the information that they've managed to gather is my one of my favorite things about the whole weekend.
+There was we, I, I finally I've always seen the people making the giant bubbles there for years and years and years, and of course. Small kid, it's a it's like crack for a small child. We got out, and I was talking to one of the people who made it because we wanted to bring that technology home. And it turns out that all of the information about the bubble makers is on a Wikia, and it's all open source, CNC like creative or Creative Commons. So basically, they tell you everything from like the right mop head to buy, and then how to pull the nylon core out of the rope so it holds more more bubbles. And like I was just, it was just, it's the simplest little thing, but like the fact that people are so open and sharing with the information that they've managed to gather is my one of my favorite things about the whole weekend.
 
 [00:18:38] Adam:  
 I totally agree. It's really good. That is my obviously my favorite too. Yeah, you know the sharing of the information and those tiny little pieces of institutional knowledge which radically improve your experience.
@@ -707,7 +707,7 @@ No,
 that's the sort of humorous part is there's this definition of mini Maker Faire, but it's only mini because you're comparing against Bay Area, which is 100 plus thousand people,
 
 [00:27:44] Adam:  
-and it's not small in scope either. You're still also going to see mind blowing constructions that people made one of
+and it's not small, and it's not small in scope either. You're still also going to see mind blowing constructions that people made one of
 
 [00:27:53] Will:  
 or that won't travel to the To New York or San Francisco, right?

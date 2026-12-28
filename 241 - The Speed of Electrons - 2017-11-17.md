@@ -65,7 +65,7 @@ Oh, nice! That's awesome. I always kind of wondered about that. That was one of 
 Sometimes in the past, we've also showed up in a theater that's in the same town, but a smaller rehearsal space. The first time we did Brain Candy, we were actually in a warehouse, and so we blocked out the entire show in the warehouse before we got to a theater.
 
 [00:03:27] Will:  
-So while you're in Providence, do you eat? Do you have pizza with clams on it? What do you? What do you? What's the food like in Rhode Island? I've never actually been there.
+So while you're in Providence, do you eat? Do you have pizza with clams on it? What's the food like in Rhode Island? I've never actually been there.
 
 [00:03:34] Adam:  
 Actually, I was working so much, I only had time to have one meal at the hotel next to our venue with my lovely sister, Chris.

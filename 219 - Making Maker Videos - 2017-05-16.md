@@ -137,7 +137,7 @@ Because you know when you see someone make something, you understand so much mor
 Seraph. The character.
 
 [00:05:07] Adam:  
-I think like I learned so much about a person just by watching how they move through a build, and I'm sure you've both had this experience. I've I can see somebody who has no experience building, and I can watch them put something together, and I can know, I know exactly how much I can teach them.
+I think like I learned so much about a person just by watching how they move through a build, and I'm sure you've both had this experience. I can see somebody who has no experience building, and I can watch them put something together, and I can know, I know exactly how much I can teach them.
 
 [00:05:22] Laura Kampf:  
 Yeah.
