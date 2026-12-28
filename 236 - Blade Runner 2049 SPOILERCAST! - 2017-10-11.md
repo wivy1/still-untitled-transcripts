@@ -356,13 +356,13 @@ Shot some stuff there. But Norm, how did you like?
 How was it?
 
 [00:08:15] Norm:  
-Oh, it was amazing. It was. So. What
+Oh, it was amazing. It was. So.
 
-[00:08:18] Will:  
-Did you dress up? It
+[00:08:17] Will:  
+What did you dress up?
 
 [00:08:18] Norm:  
-Was a first order stormtrooper.
+It was a first order stormtrooper.
 
 [00:08:20] Will:  
 Okay.

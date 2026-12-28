@@ -1073,12 +1073,12 @@ And I think it was one of the first that had those the music highly integrated, 
 Better than Ozymandias, though, I'm sorry, I'm having real trouble.
 
 [00:26:03] Will:  
-Look, like eight people watch Breaking Bad.
+Look, like eight people watch Breaking Bad by that point.
 
-[00:26:03] Adam:  
+[00:26:05] Adam:  
 Okay, let's get to number eight.
 
-[00:26:03] Will:  
+[00:26:06] Will:  
 Yeah, number eight.
 
 [00:26:07] Norm:  
