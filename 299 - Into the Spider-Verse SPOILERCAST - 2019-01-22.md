@@ -1955,13 +1955,13 @@ Absolutely.
 Anything coming up, Adam? What do you have anything going on right now?
 
 [00:44:26] Adam:  
-I am in production on a new show. We will announce it in February, I believe. I am finishing edits on a galley of my book, " Every Tool's a Hammer." Yeah, those are the two main things. "
+I am in production on a new show. We will announce it in February, I believe. I am finishing edits on a galley of my book, " Every Tool's a Hammer." Yeah, those are the two main things.
 
-[00:44:42] Unknown speaker:  
-MythBusters Junior" is on the Science Channel on Wednesday at 9 p.m. " MythBusters Junior" is
+[00:44:42] Will:  
+Well, "MythBusters Junior" is on the Science Channel on Wednesday at 9 p.m.
 
-[00:44:45] Adam:  
-currently in its just aired its third episode on the Science Channel. Fourth episode coming up next week, I believe. There might be. I'm not sure if I can announce that. Anyway, it is airing right now, and the public response to it has and the private response have both been amazing. It is really exciting to hear what the world thinks about the show that I'm so proud of and these kids that I love so much. That's really exciting.
+[00:44:43] Adam:  
+"MythBusters Junior" is currently in its - just aired its third episode on the Science Channel. Fourth episode coming up next week, I believe. There might be. I'm not sure if I can announce that. Anyway, it is airing right now, and the public response to it has and the private response have both been amazing. It is really exciting to hear what the world thinks about the show that I'm so proud of and these kids that I love so much. That's really exciting.
 
 [00:45:12] Norm:  
 Ben, what else you got going on?

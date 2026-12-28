@@ -103,11 +103,11 @@ Friday at 10 on Discovery.
 [00:01:25] Adam:  
 Friday at 10 on Discovery, and
 
-[00:01:25] Unknown (Will or Adam):  
-Because we buried it at the end of the episode last week. And Friday at 10 on Discovery.
+[00:01:25] Will:  
+Because we buried it at the end of the episode last week.
 
 [00:01:27] Adam:  
-check your local listings for other airings on Discovery and Science Channel on Wednesdays after BattleBots.
+yeah, check your local listings for other airings on Discovery and Science Channel on Wednesdays after BattleBots.
 
 [00:01:32] Will:  
 Discovery Go.
