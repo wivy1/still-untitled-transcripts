@@ -485,7 +485,7 @@ Mr. Smith directed. Doug Liman’s brilliant. He has directed a dud or two.
 Yep.
 
 [00:10:16] Will:  
-For example, Smith. I like that movie. It is a bad movie, but it is a likable. It's
+For example, Smith. I like that movie. It is a bad movie, but it is a likable bad movie. It's
 
 [00:10:24] Adam:  
 very likable. It is very likable. Vince Vaughn yelling at his mom, and Brad and Angelina are just - I mean - they're compelling no matter what. But the movie is plot-wise, oh, light as a feather.

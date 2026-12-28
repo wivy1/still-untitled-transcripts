@@ -224,7 +224,7 @@ It's very commercial. So what you end up with is there's a lot of people that go
 Yeah, it's a big convention center,
 
 [00:06:41] Adam:  
-It's a giant convention center. So when I say there's a lot of people in costume, maybe that's like 20,000 people in costume. It's not; it's on a percentage basis. It's like 10%,
+It's a big, giant convention center. So when I say there's a lot of people in costume, maybe that's like 20,000 people in costume. It's not; it's on a percentage basis. It's like 10%,
 
 [00:06:51] Norm:  
 Right? And there are definitely more people just there, just gawkers, yeah, or shoppers, or comic book fans, movie fans.
