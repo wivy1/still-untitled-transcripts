@@ -347,7 +347,7 @@ But, uh, no, for the most part, there's not a lot of weathering on those things.
 Huh. Interesting.
 
 [00:17:22] Adam:  
-Total tangent. In the last two nights, and I know I did this at the very beginning of the lockdown. I again watched Alien and Aliens but this time with my mom, who hadn't seen either since they had come out.
+Total tangent. In the last two nights, and I know I did this at the very beginning of the lockdown, I again watched Alien and Aliens but this time with my mom, who hadn't seen either since they had come out.
 
 [00:17:39] Will:  
 Oh wow!

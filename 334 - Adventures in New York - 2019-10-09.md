@@ -671,16 +671,10 @@ That's so cool.
 That's that Steven, and with the full support of his high school I met a whole bunch of the faculty, and I mean, they're all just tickled pink about the attention.
 
 [00:19:32] Will:  
-I mean, I have to imagine Alien. Aliens an edgy choice for a high school production. I have to imagine.
+I mean, I have to imagine Alien. Alien's an edgy choice for a high school production. I have to imagine.
 
 [00:19:37] Adam:  
-I agree.
-
-[00:19:38] Unknown speaker:  
-I agree.
-
-[00:19:38] Adam:  
-They had blood spraying on a high school stage.
+I agree. They had blood spraying on a high school stage.
 
 [00:19:41] Will:  
 That's really cool.

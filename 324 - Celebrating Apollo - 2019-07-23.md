@@ -887,10 +887,10 @@ I heard about this. I heard about this.
 They just have a family. They have a fake wedding to bring everyone.
 
 [00:33:09] Norm:  
-They bring everyone together as a way to say farewell without letting her in on.
+They bring everyone together as a way to say farewell without letting her in on it.
 
 [00:33:14] Adam:  
-That's beautiful.
+Oh, that's beautiful.
 
 [00:33:14] Norm:  
 I can't wait to see that.
