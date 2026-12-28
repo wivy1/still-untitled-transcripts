@@ -683,7 +683,7 @@ But I did it while we were sitting, like talking.
 It’s Terrifying for a civilian to watch.
 
 [00:17:39] Will:  
-Yeah, so she was mortified, and I was like, I've done this 50 times. Right, this is no problem. That is a completely different thing. Yeah,
+Yeah, so she was mortified, and I was like, I've done this 50 times, right? This is no problem. That is a completely different thing. Yeah,
 
 [00:17:47] Norm:  
 No,

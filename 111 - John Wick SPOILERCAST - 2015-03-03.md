@@ -161,7 +161,7 @@ You're doing a segue.
 I think JCVD
 
 [00:02:42] Will:  
-Was a really nice segue. Norm,
+It was a really nice segue, Norm.
 
 [00:02:43] Adam:  
 Let's just say Norm does the best segues, and we always miss them. It's

@@ -398,7 +398,7 @@ Makeup application?
 Makeup application, hair hair brushing shampoo, all these like these these rituals that are part of presentation in the feminine body, you are channeling your experience as being a woman in the world, and you're smashing that up against your love of robots and science, and ultimately you're all you're and you're only doing that because you love making shit. I'm I hope I'm not putting words in your mouth.
 
 [00:23:56] Simone:  
-No, I just see. I think it's interesting with the femininity point because I think I've only done one project that's like makeup. Related to the lipstick robot and the rest, no hair washing. I haven't done hair brushing.
+No, I just see. I think it's interesting with the femininity point because I think I've only done one project that's like makeup-related, or the lipstick robot, and the rest, no hair washing. I haven't done hair brushing.
 
 [00:24:07] Tom:  
 No, wasn't there like

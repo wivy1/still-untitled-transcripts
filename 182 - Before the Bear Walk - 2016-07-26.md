@@ -815,7 +815,7 @@ I will be seven feet tall, so that's gonna be
 Yeah, make it easier
 
 [00:31:22] Adam:  
-So it’s gonna be easier to see me. Amazingly, the other night at w00tstock, I was talking to a I was talking to this woman, and she said, " What is your costume?" And I said, " It's a seven foot tall bear." And she was like, " Wait, really? You know, because I'm a professional puppeteer." She turned out to know Rick and Rod. She knew those guys. She does this stuff for a living. She was working on a bear costume currently, and on the side, she's a specialist in Regency era clothing.
+So it’s gonna be easier to see me. Amazingly, the other night at w00tstock, I was talking to this woman, and she said, " What is your costume?" And I said, " It's a seven foot tall bear." And she was like, " Wait, really? You know, because I'm a professional puppeteer." She turned out to know Rick and Rod. She knew those guys. She does this stuff for a living. She was working on a bear costume currently, and on the side, she's a specialist in Regency era clothing.
 
 [00:31:56] Norm:  
 Wow,
