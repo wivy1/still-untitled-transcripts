@@ -707,10 +707,10 @@ They'll take old roller coasters and sync up a VR experience with it,
 right, right,
 
 [00:22:32] Norm:  
-right, and enhance it to make it feel like you're riding a dragon or on some type of crazy adventure. Yeah, it's revitalizing a
+right, and enhance it to make it feel like you're riding a dragon or on some type of crazy adventure. Yeah, it's revitalizing.
 
 [00:22:38] Adam:  
-second life for roller coasters.
+A second life for roller coasters.
 
 [00:22:41] Norm:  
 Totally, totally.

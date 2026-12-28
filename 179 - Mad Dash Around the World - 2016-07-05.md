@@ -416,10 +416,7 @@ Anytime you get a big group of interesting people with multiple multi disciplina
 yeah,
 
 [00:11:30] Will:  
-like you, if you don't have interesting conversations, you're doing something really
-
-[00:11:30] Unknown:  
-[speaker unclear: Adam / Will] Wrong.
+like you, if you don't have interesting conversations, you're doing something really wrong.
 
 [00:11:42] Adam:  
 So at one point, we're hanging out in this one department. And I'm showing, so the word got around. I'd made some swords, so when I whenever I was around people from Weta, they were like, " Oh, you made some swords? Let's see." So I'm showing that picture I showed you proudly, and this one woman says, " I've got lots of swords in my house." And I said, " How come?" And she said, " Well, I did. My husband and I worked on the sound effects for Lord of the Rings, so there's lots of clang, clang, ching, ching."
