@@ -77,7 +77,7 @@ already.
 We'll talk about it next week.
 
 [00:02:19] Norm:  
-I did see three billboards, which I know you mentioned. Both of you mentioned with conflicting opinions on it, and I will and Will you have recommended Adam continue to push through.
+I did see three billboards, which I know you mentioned. Both of you mentioned with conflicting opinions on it, and Will, you have recommended Adam continue to push through.
 
 [00:02:33] Adam:  
 I know I had a conversation with my mom. Hi mom. By the way, my mom watches religiously. She's she's. We were talking a couple days ago, and she was like, " What was the problem you had?" And we talked about it, and she said, " Like you, you know, muscle through, and you will be rewarded." And I will. I will.

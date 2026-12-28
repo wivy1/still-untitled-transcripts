@@ -863,7 +863,7 @@ Inside Out taught my three year old about emotions and how to manage her feeling
 Has you haven't seen? You haven't watched Where the Wild Things Are either.
 
 [00:20:26] Will:  
-We have. Oh, that was good, but I think she we hit her a little young on that.
+We have. Oh, that was good, but I think we hit her a little young on that.
 
 [00:20:32] Adam:  
 I love it. I love it when Chris Cooper goes. That was my favorite arm.
