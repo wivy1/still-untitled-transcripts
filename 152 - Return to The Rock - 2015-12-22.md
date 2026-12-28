@@ -89,7 +89,7 @@ And in addition to that, as a technologist, you're also interfacing these techno
 Absolutely. Space exploration is really an international endeavor. If you look at all our science missions, the rovers on Mars, or Cassini out at Saturn, or or Earth science, or our human exploration space station, it's all an international endeavor. So we have to we coordinate with the international community every day.
 
 [00:04:20] Adam:  
-You seem like a calm person, but this sounds like the most stressful and all encompassing job I could imagine. I mean, it's overwhelming. How many how the facility the facilities all over the world, the technologies it's got to be incredible an incredible amount to just put into your head.
+You seem like a calm person, but this sounds like the most stressful and all encompassing job I could imagine. I mean, it's overwhelming. How many, the facilities all over the world, the technologies, it's got to be incredible, an incredible amount to just put into your head.
 
 [00:04:36] Dave Miller:  
 Well, the trick is, and I realize this early on, you don't have to know it all. You just have to know who knows it.

@@ -74,7 +74,7 @@ Well, you are here because we're talking about some exciting future tested proje
 Yeah,
 
 [00:01:58] Norm:  
-Yeah, well, we're talking off camera. About exciting future Tested projects. Sorry for podcast listeners.
+Yeah, well, we're talking off camera about exciting future Tested projects. Sorry for podcast listeners.
 
 [00:02:03] Zach:  
 Terrible tease.

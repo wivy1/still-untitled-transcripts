@@ -494,7 +494,7 @@ It's a comedy news show. Yeah, it's like a riff on like what Daily Show and John
 It is a riff on those. But I will tell you that Thing Two showed that to me and my wife, and both my wife and I had the same response, which was, " Man, I can't take this at all." Now, it's not because I don't like Hasan Minhaj because I do. It's that the pace of that show and the way it was delivered just made me feel old.
 
 [00:19:53] Norm:  
-It totally true because he is speaking to his peers, like millennials, and the flow, the performance, the performative aspect of how he's talking about real news stuff. Like that's why I am going to defer a generation like mine is going to maybe defer to John Oliver,
+And totally true because he is speaking to his peers, like millennials, and the flow, the performance, the performative aspect of how he's talking about real news stuff. Like that's why I am going to defer a generation like mine is going to maybe defer to John Oliver,
 
 [00:20:08] Adam:  
 Right?
