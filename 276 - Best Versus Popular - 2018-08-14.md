@@ -827,7 +827,10 @@ No, they did the Golden Globes.
 They did the Golden Globes. They did better. That was amazing. Did he do it more than once?
 
 [00:22:37] Will:  
-He done. He did something. He does the Tonys.
+He done. He did something.
+
+[00:22:37] Adam:  
+He does the Tonys.
 
 [00:22:37] Unknown speaker:  
 NPH is always good.

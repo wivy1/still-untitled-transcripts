@@ -1439,7 +1439,7 @@ And starring Tom Cruise, as we all know, and the apocryphal story is that in all
 Actor,
 
 [00:28:32] Norm:  
-And Tom Cruise, they both. Do a lot of running, in movies.
+And Tom Cruise, they both do a lot of running, in movies.
 
 [00:28:35] Will:  
 But here's the thing: you don't know there is a guy in Hollywood who is the running coach for Tom Cruise and Will Smith.

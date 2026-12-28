@@ -467,7 +467,7 @@ I picked up the bear, walked through the doors of Hall A. I picked up sorry, pic
 because they got it.
 
 [00:11:22] Will:  
-because they got the joke.
+Because they got the joke.
 
 [00:11:22] Norm:  
 They got the joke at that moment.

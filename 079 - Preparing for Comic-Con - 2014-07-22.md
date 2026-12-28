@@ -410,7 +410,7 @@ No, no. There was a man who
 Played a
 
 [00:08:55] Adam:  
-Man who played a famous Character in science fiction movie, and he was sitting there at a booth signing memorabilia.
+Man who played a famous character in science fiction movie, and he was sitting there at a booth signing memorabilia.
 
 [00:09:01] Norm:  
 You are talking about the Hall of Forgotten Stars.

@@ -146,7 +146,13 @@ Yeah. This is a Howard Hawks film, a classic and important Hollywood director, t
 Yeah, and this is '40.
 
 [00:07:14] Adam:  
-Yeah, this is '40. Yeah, this is 1940. Do you know how old Cary Grant was when he made this?
+Yeah, this is '40.
+
+[00:07:15] Will:  
+Yeah.
+
+[00:07:16] Adam:  
+This is 1940. Do you know how old Cary Grant was when he made this?
 
 [00:07:19] Will:  
 He looked like he was like 27,

@@ -779,7 +779,7 @@ And it's a
 Yeah,
 
 [00:23:45] Adam:  
-It's a brilliant technique. I found in this last tour of Behind the Myths some amazing places where I could slow way down, and the response was twice as much because I was I'm doing something I do every night. I have to remind myself that. It's still thrilling. It's still scary for the audience, and I can let them revel in that fear and that excitement, and draw that moment out and make something out of it instead of just going right past it.
+It's a brilliant technique. I found in this last tour of Behind the Myths some amazing places where I could slow way down, and the response was twice as much because I was I'm doing something I do every night. I have to remind myself that it's still thrilling. It's still scary for the audience, and I can let them revel in that fear and that excitement, and draw that moment out and make something out of it instead of just going right past it.
 
 [00:24:15] Will:  
 So when you guys wrap up for another season of Behind the Myths, what's the so? This is probably what the third tour, really, kind of three and a half.

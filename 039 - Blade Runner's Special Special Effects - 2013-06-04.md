@@ -797,7 +797,7 @@ Doing it all alone. No, no, no. John Landis and I did an interview on -
 You can find it on the site.
 
 [00:24:10] Adam:  
-Yeah. Oh yeah, yeah. And I mean, John does, does not overstate it when he says that Ray Harryhausen is perhaps the most important. Influence on film -
+Yeah. Oh yeah, yeah. And I mean, John does, does not overstate it when he says that Ray Harryhausen is perhaps the most important influence on film -
 
 [00:24:21] Will:  
 In effect, yeah.

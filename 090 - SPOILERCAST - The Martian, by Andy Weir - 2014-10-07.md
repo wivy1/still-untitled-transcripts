@@ -1595,7 +1595,7 @@ I thought like, God because I think Mitch is probably the strongest character ba
 Mitch is great.
 
 [00:41:14] Norm:  
-He's the point of contact for. Hermes.
+He's the point of contact for Hermes.
 
 [00:41:22] Will:  
 Well, but that's It’s told from the other guy's perspective.
@@ -1652,7 +1652,7 @@ Hmm. Tim Olyphant.
 Oh, Timothy Olyphant from
 
 [00:42:14] Adam:  
-Timothy Olyphant could play. No, that's great choice to play. Watney.
+Timothy Olyphant could play. No, that's great choice to play Watney.
 
 [00:42:18] Will:  
 We’re talking to people off camera.

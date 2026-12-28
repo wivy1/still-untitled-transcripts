@@ -950,7 +950,7 @@ Gosh, they tasted like a pad with sugar on them,
 It’s very dry.
 
 [00:30:50] Adam:  
-and I don't understand what the problem with that is. Oh, like a pad of paper.
+And I don't understand what the problem with that is. Oh, like a pad of paper.
 
 [00:30:55] Simone:  
 I was thinking menstrual pad, but I was thinking... I don't see what the problem with that is.

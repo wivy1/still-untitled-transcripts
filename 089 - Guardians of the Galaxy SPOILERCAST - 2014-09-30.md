@@ -839,7 +839,7 @@ I’m impressed.
 For studios back then. I mean, there was no one unified structure. You had producers who championed their projects, directors who had their vision, and but Kevin Feige of Marvel is the guy who has had the vision since Iron Man, the first Iron Man with Jon Favreau, and you credit both those guys for being fans who had the foresight to seed in the things then then to explore and tap into you know rich tapestry of characters.
 
 [00:20:54] Will:  
-But I thought that all the I thought that the great Avengers initiative, not the one in the movie, but the thing that resulted in Thor and Captain America and then Avengers, and then I thought that was all a result of the massive success of Iron Man. I thought that I thought the massive success of Iron Man made this what seemed like at the time an insane. Multi-year. Plan.
+But I thought that all the I thought that the great Avengers initiative, not the one in the movie, but the thing that resulted in Thor and Captain America and then Avengers, and then I thought that was all a result of the massive success of Iron Man. I thought that I thought the massive success of Iron Man made this what seemed like at the time an insane multi-year plan.
 
 [00:21:12] Adam:  
 Well, Iron Man was a slow burner. The studio didn't think it was a low,

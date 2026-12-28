@@ -545,7 +545,7 @@ and you get to paint it.
 Yeah.
 
 [00:15:54] Norm:  
-and you learn the mixing, you learn pouring, you learn waiting for time, and you get something really cool.
+And you learn the mixing, you learn pouring, you learn waiting for time, and you get something really cool.
 
 [00:16:01] Adam:  
 Absolutely, I did a project. I actually wrote this up in Wired for their Geek Dad issue. A project where my sons and I we took Supersculpey, and we made negative molds that we poured plaster into.

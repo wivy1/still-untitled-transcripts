@@ -857,7 +857,7 @@ Oh yes, tell me.
 Oh, you saw movies?
 
 [00:18:28] Norm:  
-I stayed a couple extra days, few extra days to watch movies, and it's difficult to get in the movies now. First of all, they did a screening of the original. Godzilla.
+I stayed a couple extra days, few extra days to watch movies, and it's difficult to get in the movies now. First of all, they did a screening of the original Godzilla.
 
 [00:18:36] Will:  
 It used to be so much better in the old days.

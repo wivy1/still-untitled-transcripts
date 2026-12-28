@@ -896,7 +896,7 @@ I have all the parts.
 Let’s do it.
 
 [00:23:08] Eric Cheng:  
-We have a board that. Talks to multiple cameras.
+We have a board that talks to multiple cameras.
 
 [00:23:12] Adam:  
 I want to do that. That's and then we'll get the wing rig?

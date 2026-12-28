@@ -632,7 +632,7 @@ I want to go.
 Five hours was what we spent. My mom and my wife and my kids, all of them, were like, ah, and meanwhile, I'm like, really? These are elephant skulls. I mean, I had so much fun.
 
 [00:16:01] Will:  
-when you're asking questions and the experts are like, yeah, I think we're probably good. Let's just move on. That's when you have to pull back.
+When you're asking questions and the experts are like, yeah, I think we're probably good. Let's just move on. That's when you have to pull back.
 
 [00:16:07] Adam:  
 So I've gotten tours back there, and the Royal Ontario Museum has. I didn't realize that one of the largest, one of the best places in the world you can go for dinosaur bones is Alberta, in Canada. It's you want to go to a place. You can go to the Gobi Desert or the Mongolian steppes, or you can go to Alberta, and they have just gobs and gobs and gobs of really important and amazing dinosaur skeletons up there. And what they do is, when they find it, they put it, they reveal as much as they can, and they cover it with plaster to carve out the rock and carry it back home. And this is the way they've been doing it for hundreds.
