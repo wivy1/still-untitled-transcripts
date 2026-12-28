@@ -1265,7 +1265,7 @@ She already has powers. Yeah,
 It's not like they're going - signing up to get injected with some business.
 
 [00:35:56] Adam:  
-No, certain number of people seem to be just born with powers.
+No, a certain number of people seem to be just born with powers.
 
 [00:35:58] Will:  
 Okay,

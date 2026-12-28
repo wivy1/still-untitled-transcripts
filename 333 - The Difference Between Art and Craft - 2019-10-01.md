@@ -587,7 +587,7 @@ Oh, it’s a -
 Oh, yeah, I do.
 
 [00:22:18] Norm:  
-Asian American whose family, grandmother's dying, and the family goes back to China. To have
+Asian American whose family, grandmother's dying, and the family goes back to China to have
 
 [00:22:24] Unknown (Norm or Will):  
 a

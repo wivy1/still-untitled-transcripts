@@ -38,7 +38,7 @@ Yeah. So that that made it incumbent upon me this weekend to look up some mask d
 Yeah.
 
 [00:01:39] Adam:  
-A three pipe cleaners are twisted together to make the nose bridge, and actually having tried like about 15 different things in my shop for the nose bridge, pipe cleaners are. It man, they are
+A three pipe cleaners are twisted together to make the nose bridge, and actually having tried like about 15 different things in my shop for the nose bridge, pipe cleaners are it, man, they are
 
 [00:01:52] Norm:  
 that's awesome,
@@ -47,7 +47,7 @@ that's awesome,
 beautiful, and I just finished three, four of them for my wife, my mom, my son, and myself, and I'm I've been wearing it for the last hour. It feels pretty comfortable. I mean, it's hot boxing in here, and when you have a pollen bloom and a runny nose, a mask is literally a Dantean level of hell.
 
 [00:02:13] Norm:  
-This is something I love. This mask is something that I think we're going to see a lot of, and a lot of people make [unclear: a repeat / a opinion]. I mean, even there are Hollywood costumers. I think LA Times did a story over the weekend about you know the the costumers in LA making thousands of them now because it's still not widely a part of the the recommended precautionary measure. But we all know it's we're going to get there, and the smart move is to start making and wearing masks now. But there are so so many designs, and what you described is a very low barrier to entry design.
+This is something that I love. This mask is something that I think we're going to see a lot of, and a lot of people make [unclear: a repeat / a opinion]. I mean, even there are Hollywood costumers. I think LA Times did a story over the weekend about you know the the costumers in LA making thousands of them now because it's still not widely a part of the the recommended precautionary measure. But we all know it's we're going to get there, and the smart move is to start making and wearing masks now. But there are so so many designs, and what you described is a very low barrier to entry design.
 
 [00:02:47] Adam:  
 It's also we should be clear that I've done a lot of reading on this in the last few days. This is interesting. When you study birth control, it is impossible to come up with a perfect number for the efficacy of any birth control because there's never been a study in which everyone followed the rules. And so, within the medical studies of things like the efficacy of masks, comfort is a real important thing because if it's not comfortable, it doesn't matter how effective it is. You just won't use it. That makes sense.
