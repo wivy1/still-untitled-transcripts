@@ -215,7 +215,7 @@ Yeah, and I, because I know Guillermo. He invited us to the premiere, so I went 
 Nice.
 
 [00:05:03] Adam:  
-So I did, and that is this is one of those movies. Go see it on the biggest screen you can get. to.
+So I did, and that is this is one of those movies. Go see it on the biggest screen you can get to.
 
 [00:05:10] Norm:  
 So the way to watch it,
@@ -572,7 +572,7 @@ I got it, yeah.
 To do finishing work and stuff like that. But
 
 [00:14:33] Norm:  
-and those clawing ticks, what a great little concept! They have parasites and a great like. Let's not do what Godzilla 1998, Roland Emmerich Godzilla did when have you know she's pregnant and have like the Jurassic Park you know. homage.
+and those clawing ticks, what a great little concept! They have parasites and a great like. Let's not do what Godzilla 1998, Roland Emmerich Godzilla did when have you know she's pregnant and have like the Jurassic Park, you know, homage.
 
 [00:14:47] Will:  
 Well, Cloverfield did that too. Just to be clear.

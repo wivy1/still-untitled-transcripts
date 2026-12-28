@@ -683,7 +683,7 @@ He's a fascinating part of 20th century history,
 and my friend Eric, who lives in Aspen, he met him when he first moved to Aspen, and literally the first day he met him, by by 1:00 p.m. they were drinking whiskey and shooting guns.
 
 [00:17:57] Will:  
-Yeah, well, there's on the Fear and Loathing on the Fear and Loathing DVD, the special edition, the Criterion one. I think it's on the Criterion one, maybe in the original. There's a short of Johnny Depp and Hunter Thompson shooting propane bottles.
+Yeah, well, there's on the Fear and Loathing DVD, the special edition, the Criterion one. I think it's on the Criterion one, maybe in the original. There's a short of Johnny Depp and Hunter Thompson shooting propane bottles.
 
 [00:18:11] Adam:  
 Yeah, yeah, yeah, yeah.
@@ -851,7 +851,7 @@ and when Nixon died, he had a is this a respected villain? Is this a respected n
 Yeah,
 
 [00:21:33] Will:  
-and it's the Nixon like the other mirror image. Look in the mirror on one side is Hunter Thompson. and the other side is Nixon.
+and it's the Nixon like the other mirror image. Look in the mirror: on one side is Hunter Thompson and the other side is Nixon.
 
 [00:21:41] Adam:  
 Well, and Nixon it's also Nixon's a complicated one. I swear to God, I'd vote for him today. The guy.

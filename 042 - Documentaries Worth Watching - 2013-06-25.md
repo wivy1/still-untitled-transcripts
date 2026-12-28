@@ -1196,7 +1196,7 @@ They're all brand specific. There's the Mexican themed one. There's the Italian 
 Shh, just anyway.
 
 [00:25:58] Will:  
-people should go. It's like recording Appalachian bluegrass. You got to capture that stuff before it's gone.
+People should go. It's like recording Appalachian bluegrass. You got to capture that stuff before it's gone.
 
 [00:26:02] Adam:  
 So check out " Everything Is a Remix" by Kirby Ferguson. I think it's at everythingisaremix dot org or dot com. One of the two.

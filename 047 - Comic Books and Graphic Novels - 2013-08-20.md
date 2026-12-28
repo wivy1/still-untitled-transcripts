@@ -548,7 +548,7 @@ So, is it Geof Darrow? It is Geof Darrow.
 They'll let you know if you're wrong. Don't worry.
 
 [00:13:40] Adam:  
-The illustrator of Hard Boiled. Hard Boiled's a fantastic three issue motherfucker of a comic. It's totally amazing and super dense visually. The illustrator ended up being one of the key illustrators for the Matrix, and it's totally clear that that visual style is all there. It's layered in pieces of detritus and all sorts of stuff going on. But the there was this massive delay between issues two and three because you thought, we thought it was going to be four issues, and then you know it was like almost a year had. Elapsed, and you were going and finding out. No, it's delayed another month. And the cover of the third one is a picture of the lead character, I believe, with his foot crushing a car, holding a gun, saying, " Sorry, I am late." It was this great conversation between the author and. the man.
+The illustrator of Hard Boiled. Hard Boiled's a fantastic three issue motherfucker of a comic. It's totally amazing and super dense visually. The illustrator ended up being one of the key illustrators for the Matrix, and it's totally clear that that visual style is all there. It's layered in pieces of detritus and all sorts of stuff going on. But the there was this massive delay between issues two and three because you thought, we thought it was going to be four issues, and then you know it was like almost a year had. Elapsed, and you were going and finding out. No, it's delayed another month. And the cover of the third one is a picture of the lead character, I believe, with his foot crushing a car, holding a gun, saying, " Sorry, I am late." It was this great conversation between the author and the man.
 
 [00:14:35] Will:  
 Oh, that's fantastic.
@@ -1319,7 +1319,7 @@ Can make
 People do things.
 
 [00:32:26] Will:  
-it's Preacher is supernatural and very gritty and raw and. Awful things happen to awful people. It's real good.
+it's Preacher is supernatural and very gritty and raw, and awful things happen to awful people. It's real good.
 
 [00:32:34] Norm:  
 Robert Kirkman. Gotta give a shout out to his stuff. He writes without ends. Like for Robert Kirkman, Walking Dead creator.

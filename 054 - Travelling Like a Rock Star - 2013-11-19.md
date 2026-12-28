@@ -380,7 +380,7 @@ and there are people that do things like they make knives only out of old files.
 So, if you look at a sword on a high-speed camera when it when you have two guys going at each other with swords, the sword is actually flexing backwards away from the blade.
 
 [00:07:50] Adam:  
-I the sword is, that's hard to that's hard to say. I'm I'm not exactly sure. It mostly is that in a knife you can have a nice, really rigid blade that's brittle because you're not going to be smacking it against stuff. You're using it to hold its edge, but a sword that won't work because there's just too much leverage.
+I - the sword is - that's hard to say. I'm not exactly sure. It mostly is that in a knife you can have a nice, really rigid blade that's brittle because you're not going to be smacking it against stuff. You're using it to hold its edge, but a sword that won't work because there's just too much leverage.
 
 [00:08:08] Will:  
 Okay.
@@ -410,7 +410,7 @@ Exactly, exactly.
 Oh no, have you seen the Home Shopping Network video where the guy is selling knives?
 
 [00:08:38] Adam:  
-oh yeah
+Oh yeah.
 
 [00:08:38] Norm:  
 And breaks and that's the brittleness.
@@ -424,7 +424,7 @@ He sells computers.
 [00:08:43] Will:  
 The knife show. It's great.
 
-[00:08:44] Unknown speaker:  
+[00:08:44] Norm:  
 He sells Dells.
 
 [00:08:44] Adam:  

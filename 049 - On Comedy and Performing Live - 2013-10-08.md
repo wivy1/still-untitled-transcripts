@@ -56,7 +56,7 @@ Yeah, and it's just these beautiful products. I really like this. I'm going to g
 Let's give it a little bit, more.
 
 [00:01:41] Adam:  
-yeah,  So I may do some jewelage here in the base. I may do a wrap here of some leather, maybe some kangaroo hide on the handle. Oh, I may. I'm not even sure what else I might do.
+Yeah. So I may do some jewelage here in the base. I may do a wrap here of some leather, maybe some kangaroo hide on the handle. Oh, I may. I'm not even sure what else I might do.
 
 [00:01:54] Norm:  
 That's something, hmm, because people can buy the sword online.
@@ -134,7 +134,7 @@ It is a touring live stage show starring Jamie and I, pretty much only Jamie and
 It's all safe. It's all.
 
 [00:05:11] Adam:  
-it is all totally safe.
+It is all totally safe.
 
 [00:05:11] Norm:  
 This is actually great for kids.

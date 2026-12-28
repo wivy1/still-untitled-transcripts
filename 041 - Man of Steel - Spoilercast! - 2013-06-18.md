@@ -1187,7 +1187,7 @@ Awesome. That is yes.
 Cat Stevens. This was my first Cat Stevens album.
 
 [00:24:07] Will:  
-You really weren't kidding when you said you were a pop kid. in the '70s and '80s.
+You really weren't kidding when you said you were a pop kid in the '70s and '80s.
 
 [00:24:09] Adam:  
 Oh no, no, no, not at all. Not at all. Morning has broken. I remember finding this album, not knowing anything about it, being like eight years old, and putting this on the stereo and being like, " I love this song." Morning has broken.

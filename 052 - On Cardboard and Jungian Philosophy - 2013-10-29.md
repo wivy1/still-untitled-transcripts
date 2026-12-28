@@ -137,7 +137,7 @@ Put some more batteries in Adam.
 My soundo Matty Jepson on the show. He's been with us for like seven or eight years. He's always incredibly complimentary about that, and that in and of itself also helps feed the energy that I'm putting out for the show because it's exhausting. When you're sick to be doing that,
 
 [00:04:44] Will:  
-yeah. We once built Lego when I had 104 degree fever.
+Yeah. We once built Lego when I had 104 degree fever.
 
 [00:04:48] Adam:  
 Oh, great!
@@ -425,7 +425,7 @@ Right.
 You can't understand that
 
 [00:15:11] Adam:  
-right, right, right. That is a text from my kid's school about the fire on Mission and 25th, causing difficulty at the actual school, which is on 25th and Valencia.
+Right, right, right. That is a text from my kid's school about the fire on Mission and 25th, causing difficulty at the actual school, which is on 25th and Valencia.
 
 [00:15:20] Will:  
 There's a fire in San Francisco. We're recording this the day before it goes up, which is actually kind of unusual.
@@ -569,7 +569,7 @@ Does that mean you take books back and shelve books? Yeah.
 You shelve books, and
 
 [00:18:19] Will:  
-that's a great job.
+That's a great job.
 
 [00:18:19] Adam:  
 When no one's looking, you go up into the eight hundreds and you look at all the books about sex.

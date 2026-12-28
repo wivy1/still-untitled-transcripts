@@ -1637,7 +1637,7 @@ Um, Well, I know for one thing that Alfonso Cuarón will get to do whatever he w
 That's great,
 
 [00:44:08] Adam:  
-And I think that's fantastic. Well, I mean, look, that may not be. You know, the studios. This film was a hard sell, and you can see why it was a hard sell. And the fact that he succeeded in making a hit movie out of it, you know, it might not engineer a sea change about how the studios look at his next project because you know Hollywood is littered with directors who had a monster $1 billion franchise and couldn't get their next passion project made. But he has such an incredible track record now that I'm really looking forward to seeing what he's interested in doing. next.
+And I think that's fantastic. Well, I mean, look, that may not be. You know, the studios. This film was a hard sell, and you can see why it was a hard sell. And the fact that he succeeded in making a hit movie out of it, you know, it might not engineer a sea change about how the studios look at his next project because you know Hollywood is littered with directors who had a monster $1 billion franchise and couldn't get their next passion project made. But he has such an incredible track record now that I'm really looking forward to seeing what he's interested in doing next.
 
 [00:44:42] Norm:  
 And I can really see in studio pitch rooms using Gravity as an anchor point to pitch a movie. It's like Gravity, but

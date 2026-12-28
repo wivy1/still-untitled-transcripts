@@ -71,7 +71,7 @@ Think about it. It's like it's about a kid who sees dead people, right? And that
 Yeah,
 
 [00:01:10] Norm:  
-your kids are pretty clever. They could be feeding you what you want to hear.
+Your kids are pretty clever. They could be feeding you what you want to hear.
 
 [00:01:14] Adam:  
 John Landis has a story about seeing the Sixth Sense in the movies. He was loving it.
