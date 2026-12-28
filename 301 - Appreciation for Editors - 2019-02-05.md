@@ -1220,10 +1220,10 @@ Don't throw the boiling water at each other. Don't if you spin if you try to do 
 Yeah.
 
 [00:39:34] Will:  
-Make sure you have a spotter. Maybe don’t do it
+Make sure you have a spotter.
 
 [00:39:41] Adam:  
-While you're driving. I'm just gonna go out there and say that.
+Maybe don’t do it while you're driving. I'm just gonna go out there and say that.
 
 [00:39:43] Will:  
 Good advice.

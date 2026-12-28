@@ -149,7 +149,7 @@ It seems like it.
 But you did. You were there for you did an incognito.
 
 [00:02:23] Adam:  
-I did. I did a Star Lord incognito, and this was one. This was a hasty incognito. It was about three weeks ago that we were like, " Whoa, we're back from DC, and Silicon Valley is like just around the corner." So I scrambled, and for a mad scramble, I mean, this was the luxury of having this shop and these amazing people working with me. But Mel and Jen and Kayte Sabicer came in, and we put in like a full, probably all four of us for like six days.
+I did. I did a Star Lord incognito, and this was one. This was a hasty incognito. It was about three weeks ago that we were like, " Whoa, we're back from DC, and Silicon Valley is like just around the corner." So I scrambled, and for a mad scramble, I mean, this is the luxury of having this shop and these amazing people working with me. But Mel and Jen and Kayte Sabicer came in, and we put in like a full, probably all four of us for like six days.
 
 [00:02:56] Norm:  
 Yeah,

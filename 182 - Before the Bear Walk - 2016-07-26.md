@@ -380,7 +380,7 @@ There's no maquette. There's no consideration about the weight and the geometry 
 Yes.
 
 [00:14:56] Norm:  
-How is this going to balance as a model? Because they never have to do that. I love. I visited prop shop, and they had their. They made their Kylo Ren helmet.
+How is this going to balance as a model? Because they never had to do that. I love. I visited prop shop, and they had their. They made their Kylo Ren helmet.
 
 [00:15:06] Adam:  
 Absolutely.
