@@ -248,7 +248,7 @@ Yeah.
 And
 
 [00:05:15] Adam:  
-puts Sophie in the trunk of her car.
+Puts Sophie in the trunk of her car.
 
 [00:05:16] Will:  
 It's such a good it's such a good cliffhanger ending. But it rolls so well into the first, the start of the next movie because the first, the next movie opens with the flashback, right?
@@ -323,7 +323,7 @@ And he did a custom poster for the run of the New Beverly, which sold out in lik
 Oh, yeah.
 
 [00:06:34] Adam:  
-negative three seconds. And the posters are on eBay. They're expensive. They're about $600.
+Negative three seconds. And the posters are on eBay. They're expensive. They're about $600.
 
 [00:06:34] Norm:  
 It's Tyler Stout.
@@ -374,7 +374,7 @@ Oh yeah, so I bought Julia. I bought Julia a first. So in movie posters, you can
 And that's the bigger than when people buy posters. When you go to the local college art store, it's 24 by 36 is the reprint, but movie posters are bigger. They're 47. tall.
 
 [00:08:14] Adam:  
-often, yeah. And if you buy the originals, sometimes they come that they've never been really unfolded. So it is comes in a thing like this.
+Often, yeah. And if you buy the originals, sometimes they come that they've never been really unfolded. So it is comes in a thing like this.
 
 [00:08:22] Will:  
 Wow, so they don't even roll them?
@@ -494,7 +494,7 @@ Every time.
 Penn Jillette calls them one sock movies,
 
 [00:11:34] Unknown speaker:  
-huh?
+Huh?
 
 [00:11:37] Will:  
 Why one?
@@ -518,7 +518,7 @@ It's about the National Film Registry. Ooh. And it's a committee of people every
 Like films of note, basically
 
 [00:11:59] Norm:  
-films of note of cultural significance to preserve a national film archive.
+Films of note of cultural significance to preserve a national film archive.
 
 [00:12:03] Will:  
 Yeah, yeah.
@@ -545,7 +545,7 @@ Of various things
 Exactly
 
 [00:12:33] Adam:  
-other places in the culture. So the nerd thing would be you need it would be like subreddits. You'd need hundreds and hundreds of them.
+Other places in the culture. So the nerd thing would be you need it would be like subreddits. You'd need hundreds and hundreds of them.
 
 [00:12:42] Norm:  
 Mm-hmm.
@@ -599,7 +599,7 @@ We should explain. Yeah, like I said, it's a soft segue. but we’ll allow it.
 Soft segue. So, Richard Linklater has just released a film in limited release and then wider release. And by the time this podcast airs,
 
 [00:13:37] Will:  
-hopefully, you'll be able to probably get it on iTunes. if I had to guess.
+Hopefully, you'll be able to probably get it on iTunes, if I had to guess.
 
 [00:13:37] Adam:  
 Hopefully, you'll be able to watch it on iTunes.

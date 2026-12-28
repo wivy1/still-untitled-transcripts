@@ -554,7 +554,7 @@ I mean, and there's nothing you really want more than the respect of the kind of
 Exactly.
 
 [00:17:22] Norm:  
-So, what is it? what is the modern manifestation of that?
+So, what is it? What is the modern manifestation of that?
 
 [00:17:24] Will:  
 A pool hall.

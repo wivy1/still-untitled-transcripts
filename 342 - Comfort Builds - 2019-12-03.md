@@ -110,7 +110,7 @@ Now, I'm assuming if the lights are already on there, it's not the kind that you
 No, no, no. I think that the modern fake tree.
 
 [00:02:05] Adam:  
-mine's on wheels and actually sits. It stores upside down, and so when you break it out of the canvas, you literally do this like whoop 180 flip, and it locks in, and the top goes shunk, and it lights up.
+Mine's on wheels and actually sits. It stores upside down, and so when you break it out of the canvas, you literally do this like whoop 180 flip, and it locks in, and the top goes shunk, and it lights up.
 
 [00:02:17] Jen Schachter:  
 Wow, I'm really behind on Christmas tree technology.
@@ -287,7 +287,7 @@ I ran into that recently where the screen just would not shut off, or every time
 No.
 
 [00:09:54] Adam:  
-Somebody was telling me that they were getting they got on a plane recently. Maybe it was Will Smith, and the person next to them pulled out an iPad and a roll of. Blue masking tape, and they taped their iPad
+Somebody was telling me that they were getting they got on a plane recently. Maybe it was Will Smith, and the person next to them pulled out an iPad and a roll of blue masking tape, and they taped their iPad
 
 [00:10:03] Jen Schachter:  
 What?
@@ -602,7 +602,7 @@ Yes, Bong Joon-ho, South Korean director who did The Host as well as Snowpiercer
 Just watch it.
 
 [00:17:57] Norm:  
-go into it cold, and it is a thriller.
+Go into it cold, and it is a thriller.
 
 [00:18:01] Adam:  
 I don't know anything about it.

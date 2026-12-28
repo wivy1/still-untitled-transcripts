@@ -788,7 +788,7 @@ No, no, I will definitely be in San Francisco again. And when I'm in the Bay Are
 Now, Norm, we're still traveling a bit. When this airs, what's up on Tested this week?
 
 [00:22:45] Norm:  
-Ah, a lot of our covers, videos that we've shot at Comic Con. I was at a convention right before flying here for virtual reality, so we have some videos from that. Coming up as well.
+Ah, a lot of our covers, videos that we've shot at Comic Con. I was at a convention right before flying here for virtual reality, so we have some videos from that coming up as well.
 
 [00:22:45] Adam:  
 Excellent.
@@ -821,4 +821,4 @@ All right. Thanks a lot.
 Bye guys. We'll see you guys next time.
 
 [00:23:08] Norm:  
-and we'll see you next week.
+And we'll see you next week.

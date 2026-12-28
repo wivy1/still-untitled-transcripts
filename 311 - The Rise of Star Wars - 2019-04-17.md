@@ -1829,7 +1829,7 @@ Third person, wall running. Yeah, And then the other -
 The Jedi does wall run.
 
 [00:35:00] Norm:  
-Yeah. Yes. Yes. The other big panel was for. The Mandalorian, the Star Wars TV show.
+Yeah. Yes. Yes. The other big panel was for The Mandalorian, the Star Wars TV show.
 
 [00:35:06] Will:  
 No, that's actually Boba Fett helmet. He is a Mandalorian, but he's not the Mandalorian.
@@ -1889,7 +1889,7 @@ I think he's doing the pilot.
 Okay.
 
 [00:35:57] Norm:  
-I want to see he's doing the pilot, but it is in the. Outskirts of the galaxy, or a far away from where all the action's happening, and it's about a bounty. It's a western. I they straight up call it a western.
+I want to see he's doing the pilot, but it is in the outskirts of the galaxy, or a far away from where all the action's happening, and it's about a bounty. It's a western. I they straight up call it a western.
 
 [00:36:10] Jeremy:  
 I am so glad that people posted these videos because even the shaky cam shots of the two trailer bits that they shared from the Mandalorian have me about 10 times as excited.
@@ -2054,7 +2054,7 @@ Exactly. Like there's a scene with four stormtroopers, and the troopers are like
 That’s very Star Wars.
 
 [00:38:45] Jeremy:  
-couldn't be more cliche, but it's like I'm on board.
+Couldn't be more cliche, but it's like I'm on board.
 
 [00:38:55] Will:  
 Was Nick Nolte in the things that they leaked? I didn't see him.

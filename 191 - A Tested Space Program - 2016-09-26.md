@@ -590,7 +590,7 @@ against clips from Lost. And Carlton Cuse was there. Sawyer was there. I sat nex
 Okay.
 
 [00:22:18] Adam:  
-It was. Gorgeous. The wind was really, really blustery. So at intermission, they had to actually take down the movie screen that they were projecting the show on,
+It was gorgeous. The wind was really, really blustery. So at intermission, they had to actually take down the movie screen that they were projecting the show on,
 
 [00:22:18] Unknown speaker:  
 Wow.

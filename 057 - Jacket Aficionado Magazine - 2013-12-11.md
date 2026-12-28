@@ -74,7 +74,7 @@ Okay,
 It's made famous by the by a night in the museum,
 
 [00:02:52] Adam:  
-night in the museum, and actually
+Night in the museum, and actually
 
 [00:02:54] Norm:  
 The Squid
@@ -182,7 +182,7 @@ Well, I was just gonna say it depends on how big the plates are too. If you're i
 I totally agree.
 
 [00:07:35] Will:  
-comfort food is a different thing though.
+Comfort food is a different thing though.
 
 [00:07:36] Adam:  
 But
@@ -191,7 +191,7 @@ But
 So dessert,
 
 [00:07:38] Adam:  
-dessert was what they called red rooster donuts, which were like donut holes coated in cinnamon and powdered sugar with a filling of sweet potatoes. And then dipped in whipped cream. Yeah, it was amazing, amazing, amazing.
+Dessert was what they called red rooster donuts, which were like donut holes coated in cinnamon and powdered sugar with a filling of sweet potatoes. And then dipped in whipped cream. Yeah, it was amazing, amazing, amazing.
 
 [00:08:00] Will:  
 Oh, oh boy. Hey, so I have a question for you.
@@ -446,7 +446,7 @@ Well, and that's a much more East Coast thing. In San Francisco, you're never ev
 Yeah.
 
 [00:16:46] Adam:  
-unless it's today.
+Unless it's today.
 
 [00:16:47] Will:  
 Yeah, it is. Just to be clear, it was so cold my battery didn't turn over this morning. I had to jumpstart the car. Of course, it's also probably time for a new battery in the car, but these things are beside the point. It started fine yesterday.
@@ -590,7 +590,7 @@ Have you? I know we've talked about it before in person, but I can't remember if
 No, I have not.
 
 [00:24:24] Will:  
-Oh, the Henry Ford Museum in Dearborn, Michigan, is another one of the great museums of the world. It is basically a museum of industrial of the industrial revolution and everything that came after. So it's from steam engines and water powered stuff and all that on, and they go through like you know all the way through the automobile in the '50s, '60s, and '70s. But more than just cars, which is what you'd expect from the Ford Museum, there are giant steam locomotives, diesel locomotives, coal. I guess coal-powered steam, but electric trains, and then like washing machines, and all the kind of early machinery, household machinery, and refrigerators, and ice boxes, and stuff like that, that marked the turn of the last century, and the kind of the what I would consider the dawn of what has become modern American consumerist society, and also Thomas Edison's last breath is there. So yeah, there is a jar. It's an unassuming jar on a shelf. And I know I've talked about this on the other podcast, but probably not here. There's an unassuming jar in the middle of an aisle, and it's the museum is arranged almost like a supermarket. There are these 8 or 10 foot wide wide aisles, and it's just like it's not even shelves. It's just like a dense. There's a velvet rope or a bar, and then there's like 10 feet of stuff in front to back arranged in kind of a. You can see everything, but it's definitely maximally full.
+Oh, the Henry Ford Museum in Dearborn, Michigan, is another one of the great museums of the world. It is basically a museum of industrial of the industrial revolution and everything that came after. So it's from steam engines and water powered stuff and all that on, and they go through like you know all the way through the automobile in the '50s, '60s, and '70s. But more than just cars, which is what you'd expect from the Ford Museum, there are giant steam locomotives, diesel locomotives, coal. I guess coal-powered steam, but electric trains, and then like washing machines, and all the kind of early machinery, household machinery, and refrigerators, and ice boxes, and stuff like that, that marked the turn of the last century, and the kind of the what I would consider the dawn of what has become modern American consumerist society, and also Thomas Edison's last breath is there. So yeah, there is a jar. It's an unassuming jar on a shelf. And I know I've talked about this on the other podcast, but probably not here. There's an unassuming jar in the middle of an aisle, and it's the museum is arranged almost like a supermarket. There are these 8 or 10 foot wide wide aisles, and it's just like it's not even shelves. It's just like a dense. There's a velvet rope or a bar, and then there's like 10 feet of stuff in front to back arranged in kind of a - You can see everything, but it's definitely maximally full.
 
 [00:25:53] Adam:  
 That's amazing.
@@ -716,7 +716,7 @@ Oh, see, when I was growing up, and when I was growing up. HBO stood for Hey, Be
 isn't all I know about Beastmaster. I know from filching my father's Playboys. If I had to guess, because the girl from - oh, Tanya Roberts - Charlie’s Angels was in it, right? Yeah, that's everything I know about Beastmaster.
 
 [00:32:17] Adam:  
-Yeah, Tanya Roberts, the fourth angel, or maybe even the fifth. if I'm not incorrect.
+Yeah, Tanya Roberts, the fourth angel, or maybe even the fifth, if I'm not incorrect.
 
 [00:32:22] Will:  
 Oh, she was a scab angel. She wasn't even an original.

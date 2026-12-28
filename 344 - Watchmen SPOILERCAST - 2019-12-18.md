@@ -854,7 +854,7 @@ Yes, I agree.
 I love. I still love Jeremy Irons' portrayal as descent into Superman. Howard Hughes.
 
 [00:24:01] Adam:  
-Oh, completely. No, no, no. It's amazing, and the slow reveal of his bizarro encapsulation in the bubble on Europa, and the sending of all of his. Minions, his Adam and Eve's into the
+Oh, completely. No, no, no. It's amazing, and the slow reveal of his bizarro encapsulation in the bubble on Europa, and the sending of all of his minions, his Adam and Eve's into the
 
 [00:24:22] Will:  
 thousands or tens of thousands of them to

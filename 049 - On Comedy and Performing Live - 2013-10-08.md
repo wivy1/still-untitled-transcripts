@@ -50,7 +50,7 @@ Special dice rollers,
 dice rollers, and D, and just a whole series of these wooden weapons. Everything from like staffs to axes to broadswords.
 
 [00:01:26] Adam:  
-Yeah, and it's just these beautiful products. I really like this. I'm going to go to their website, and I actually, I must say, Geek Chic. I plan to modify this, not because it's not perfect, but just because I like to make all my toys. mine.
+Yeah, and it's just these beautiful products. I really like this. I'm going to go to their website, and I actually, I must say, Geek Chic. I plan to modify this, not because it's not perfect, but just because I like to make all my toys mine.
 
 [00:01:40] Norm:  
 Let's give it a little bit, more.
@@ -260,7 +260,7 @@ I love him describing trying to put all of his kids to bed in his tiny two bedro
 So, in your spare time, do stories and jokes. Just kind of stir in your brain, and are you
 
 [00:17:11] Adam:  
-stories and jokes do. I have a notepad that's never not with me. I take notes. I make notes. I add things to categories of things that I often speak on, and then I have, rather than jokes per se, I have stories that I want to tell.
+Stories and jokes do. I have a notepad that's never not with me. I take notes. I make notes. I add things to categories of things that I often speak on, and then I have, rather than jokes per se, I have stories that I want to tell.
 
 [00:17:26] Norm:  
 Is it a form of problem solving? Is it a form of like? Do you approach?
@@ -278,7 +278,7 @@ Right. So when I'm thinking about a story, I'm not. I'm thinking about what is a
 Wow!
 
 [00:18:28] Adam:  
-I had flown a red eye. I arrived at the venue. I did the talk, which was 95% done, and I tanked it. I totally couldn't remember whole chunks of it because I was like bleary from the red eye. I said, " I'll see you guys in three hours. I promise, I am going to come back and nail this. I really am." And I went back to the hotel room and I ran the talk about 40 times, just back and forth, back and forth, back and forth. And somewhere as and this is look, this sounds like I left it till the last minute, but it is actually one of the ways in which I work. I think about things and then I engage with them late in the process to start to write them down or put them down, and then a structure becomes more clear. And this is part of the process. And there I came to the end of that story, which I am really, I am deeply satisfied with. It's a little bit hokey, but it's perfect for. Exactly what I wanted to achieve
+I had flown a red eye. I arrived at the venue. I did the talk, which was 95% done, and I tanked it. I totally couldn't remember whole chunks of it because I was like bleary from the red eye. I said, " I'll see you guys in three hours. I promise, I am going to come back and nail this. I really am." And I went back to the hotel room and I ran the talk about 40 times, just back and forth, back and forth, back and forth. And somewhere as and this is look, this sounds like I left it till the last minute, but it is actually one of the ways in which I work. I think about things and then I engage with them late in the process to start to write them down or put them down, and then a structure becomes more clear. And this is part of the process. And there I came to the end of that story, which I am really, I am deeply satisfied with. It's a little bit hokey, but it's perfect for exactly what I wanted to achieve
 
 [00:19:18] Norm:  
 With comedy and writing in general. There's a lot of it where you take a step back and everything meshes together in a way that you can't necessarily explain in words. Like for especially comedy, what's funny, like for some reason something's funny, you can't necessarily explain it, but you can dissect the pieces leading up to it. So it's weird dichotomy of you knowing a structure and you approaching something analytically, but also having this innate feeling of what's actually resonating with.
@@ -341,7 +341,7 @@ And if you guys have favorite comedians that maybe you think we haven't heard of
 Yes,
 
 [00:26:14] Norm:  
-please post them in the comments. We'd love to discover more comedians. Podcasts, MP three s, and anything.
+Please post them in the comments. We'd love to discover more comedians. Podcasts, MP three s, and anything.
 
 [00:26:21] Adam:  
 Absolutely, I am going to do one more. Since we ended up talking about comedy, I am going to do one more shout out for two women who I think are geniuses. One is Jenny Slate, who does Marcel the Shell. Okay, so everyone has homework. Go watch Marcel the Shell. It's fantastic, and then listen to this story of that I am going to tell about Jamie, and go and think about it in terms of Marcel the Shell is something that my wife and I discovered a while back, and we like we watched it like 20 times over a couple of weeks because we just loved it. And then after like two and a half months, I am in the blueprint room. We're about to shoot blueprints, and Jamie comes in with his laptop, and he goes, " Adam, do you know about Marcel the Shell?" And that was maybe one of the top five phrases I never would have imagined I would have heard from Jamie. But I was like, " Are you kidding?" Marcel the Shell. I fucking love Marcel the Shell, and he was like, "This kind of thing that everyone should just start their day with."
@@ -359,7 +359,7 @@ Yeah. Oh yeah. She was on the Comedians of Comedy tour with Patton Oswalt.
 Absolutely. I met her when we did the RiffTrax together with Bill Corbett, Kevin Murphy, at the Castro Theatre, and she's got a bunch of YouTube videos called the Maria Bamford Show, which are unfetteredly, unfetteredly, unabashedly brilliant. They're incredible. I know I'm given to hyperbole, but Maria Bamford is insane. And when you watch her videos and you watch her do her voice changes
 
 [00:28:01] Norm:  
-impressions, and her mother.
+Impressions, and her mother.
 
 [00:28:01] Adam:  
 She's got an ear for a voice that's. I gasped! I gasped the first time I heard it, and as David Mamet says, you can blackmail an audience into a standing ovation, but you cannot blackmail them into a gasp. There we go. That's a fine way to finish.

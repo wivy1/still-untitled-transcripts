@@ -548,7 +548,7 @@ The Late Show. It's yeah. So I just moved to San Francisco. I came here like the
 Wow!
 
 [00:14:13] Simone:  
-Yeah, it was. very weird.
+Yeah, it was very weird.
 
 [00:14:17] Adam:  
 Aren't Colbert's people just the nicest group.

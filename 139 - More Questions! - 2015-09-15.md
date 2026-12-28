@@ -458,7 +458,7 @@ because everyone's job is hard.
 Yeah,
 
 [00:16:25] Adam:  
-everyone's job is hard to them. And he says, as a case as a test case, he said he was at a party and this woman said her job was to help celebrities pick out jewelry.
+Everyone's job is hard to them. And he says, as a case as a test case, he said he was at a party and this woman said her job was to help celebrities pick out jewelry.
 
 [00:16:36] Will:  
 That sounds awful. That sounds like a living hell.
@@ -1106,7 +1106,7 @@ I will tell you that also. Billy's whole crew, all from New York, as I grew up i
 Yeah,
 
 [00:34:14] Adam:  
-and they were. Just sweethearts.
+and they were just sweethearts.
 
 [00:34:18] Will:  
 You got kind of an accent there.

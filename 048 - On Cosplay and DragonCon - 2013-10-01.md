@@ -197,7 +197,7 @@ No, we didn't. I know it's. Oh my god! And it's the last time I actually saw you
 I've been there two or three times before,
 
 [00:05:45] Norm:  
-And it's unlike anything I've ever been to. before.
+And it's unlike anything I've ever been to before.
 
 [00:05:48] Adam:  
 I mean, if you've been to Comic Con, you might think you're ready for DragonCon, but it's a totally different scene.

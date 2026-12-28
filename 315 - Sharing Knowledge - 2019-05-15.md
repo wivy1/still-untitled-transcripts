@@ -155,7 +155,7 @@ I'm surprised that they don't track that and they don't surface.
 There's some reason that they're not prioritizing it because those algorithms exist to give a quite, I think, deep amount of granularity of what I should be interested in watching.
 
 [00:05:56] Kevin:  
-Well, yeah, I would like to have a little bit more choice in. Choosing the algorithms,
+Well, yeah, I would like to have a little bit more choice in choosing the algorithms,
 
 [00:05:56] Adam:  
 Yes.

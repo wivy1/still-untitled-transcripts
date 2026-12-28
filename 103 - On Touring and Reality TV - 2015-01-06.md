@@ -47,7 +47,7 @@ Did you go?
 The first one I went to.
 
 [00:02:02] Adam:  
-Oh, I went to my 10th, and that was. Awesome.
+Oh, I went to my 10th, and that was awesome.
 
 [00:02:05] Will:  
 The 10th. See, we didn't. I didn't. I didn't know that the 10th happened until after it was done because I just moved to California and I was like, ah, I'm not going back.
@@ -140,7 +140,7 @@ And she was perfectly lovely. I, however, missed it.
 It's a choice.
 
 [00:04:05] Adam:  
-and I had to, I actually had to stop myself from going. What happened to your nose?
+And I had to, I actually had to stop myself from going. What happened to your nose?
 
 [00:04:23] Will:  
 This is a choice.
@@ -416,7 +416,7 @@ It's institutional. It's like a school.
 Yeah.
 
 [00:08:37] Will:  
-and it's just dressing rooms as far as the eye can see.
+And it's just dressing rooms as far as the eye can see.
 
 [00:08:39] Adam:  
 Yeah, of course, it seats almost 6,000 people in that house, and when you consider that everyone who comes through with a big stadium type show comes through that theater in LA if they're not playing one of the ballparks, the dressing rooms can accommodate all manner of lots of different groups of famous people. So you can imagine American Idol back there; it's got to be pretty cool.
@@ -701,7 +701,7 @@ Fossilization is zero.
 It's really tricky to do that.
 
 [00:18:06] Adam:  
-Oh, it really is, especially since these are. Tens, hundreds, millions of years old.
+Oh, it really is, especially since these are tens, hundreds, millions of years old.
 
 [00:18:11] Frank Ippolito:  
 Yeah.

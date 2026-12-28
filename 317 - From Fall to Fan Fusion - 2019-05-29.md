@@ -1298,7 +1298,7 @@ Oh, it's worth. We should put this link in the show notes because
 you give Dick Cheney the hey, I can hook you up with HBO for free deal. You just just stab him a few times.
 
 [00:34:54] Adam:  
-I also got to hang out with a couple of other Austinites. Although Evan Narcisse reached out to me and he was like, " Hey, I just walked past you taking a bunch of photos with. Fans at the Alamo Drafthouse, and I had been trying to remember who I had met last year, who I knew lived in Austin, that I wanted to hang out with.
+I also got to hang out with a couple of other Austinites. Although Evan Narcisse reached out to me and he was like, " Hey, I just walked past you taking a bunch of photos with fans at the Alamo Drafthouse, and I had been trying to remember who I had met last year, who I knew lived in Austin, that I wanted to hang out with.
 
 [00:34:54] Will:  
 And it was Evan.

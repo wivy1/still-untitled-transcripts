@@ -212,7 +212,7 @@ I talked to guys who are like, " Well, you know, a guy an arc reactor on his shi
 It's a shirt with a EL pad in the yeah, wear a battery pack.
 
 [00:06:18] Will:  
-So, so like from that all the way up to there were people like you said that were in I think Mass Effect armor that they made out of like hard. floor mats. Yeah, it was amazing.
+So, so like from that all the way up to there were people like you said that were in I think Mass Effect armor that they made out of like hard floor mats. Yeah, it was amazing.
 
 [00:06:28] Adam:  
 Totally beautiful that couple.
@@ -224,7 +224,7 @@ The couple that was the Bioshock cosplayers, the Splicer and the little sister
 Yes.
 
 [00:06:29] Will:  
-were wonderful. They were so good.
+Were wonderful. They were so good.
 
 [00:06:29] Adam:  
 And we met a lot of. She was the one with the -
@@ -344,13 +344,13 @@ And he has the most unbelievable
 Robby the Robot,
 
 [00:10:23] Adam:  
-robot you've ever seen.
+Robot you've ever seen.
 
 [00:10:30] Norm:  
 Yes,
 
 [00:10:31] Adam:  
-fully automated and everything.
+Fully automated and everything.
 
 [00:10:33] Will:  
 Destroy all humans.
@@ -635,7 +635,7 @@ Did you know? I mean, so Mark told us the story, which was basically that they w
 And they totally -
 
 [00:19:23] Will:  
-mission accomplished, guys.
+Mission accomplished, guys.
 
 [00:19:24] Adam:  
 Man, that thing has 400 separate parts.
@@ -668,7 +668,7 @@ Yeah. The guys at Legacy Effects are I'm gonna go down there
 Sorry, I’m passing right in front of you.
 
 [00:20:19] Adam:  
-later on this year and hang out with them because they just do such beautiful work. And frankly from the genius Shane Mahan all the way and Matt Winston all the way down, they're all again a bunch of super enthusiastic making geeks.
+Later on this year and hang out with them because they just do such beautiful work. And frankly from the genius Shane Mahan all the way and Matt Winston all the way down, they're all again a bunch of super enthusiastic making geeks.
 
 [00:20:39] Norm:  
 Yeah. Yeah. It's not just original stuff, and we there was a ton of original stuff. DC's booth has had all the Joker masks from the Dark Knight.
@@ -797,7 +797,7 @@ But they're trying to they're looking at communities where there's a ton of pass
 Well, I was gonna say, I mean,
 
 [00:23:42] Adam:  
-communal,
+Communal,
 
 [00:23:42] Will:  
 Yeah, it's a perfect overlap. I talked to Mike McMasters about this last night, and he was like, " Look, the R2 guys have been on this early because we realize that if one guy learns something about building an R2 and we share it with everyone else, then the 14,000 people that are in the R2 Builders Club get stronger as a whole, and at the most selfish level, like that's motivation to share and share alike.
@@ -887,7 +887,7 @@ Oh God, I saw a newt yesterday on the way out of the hotel.
 A Newt,
 
 [00:26:37] Will:  
-newt from Aliens, who was legitimately eight years old, and she was she had a cat. It was perfect. It was so good.
+Newt from Aliens, who was legitimately eight years old, and she was she had a cat. It was perfect. It was so good.
 
 [00:26:46] Adam:  
 I hope she walked around saying things like mostly.

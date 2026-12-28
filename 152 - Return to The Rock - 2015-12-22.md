@@ -134,7 +134,7 @@ Well, you want to get it under about five meters per second, and then let the sh
 Wow. We've talked a lot about Mars recently on Still Untitled, and I mean that's only part of what NASA does. A large part of what we've seen recently with like New Horizons is is deep space exploration beyond the inner orbits and probes that go to Saturn, Jupiter, and the other outer planets. Can you tell us a little bit about what's going on there? I know there’s some challenges facing those programs.
 
 [00:06:37] Dave Miller:  
-Yeah, it's when you look at space science and NASA, it's one of four of our directorates. It's broken into four pieces. there’s study of Earth, Earth science. there’s study of our sun, which drives a lot of our weather on Earth. there’s study of the rest of the solar system, and then there’s the study of everything else, which is astrophysics. And so, anyone been watching what's going on with Pluto?
+Yeah, it's when you look at space science and NASA, it's one of four of our directorates. It's broken into four pieces. There’s study of Earth, Earth science. There’s study of our sun, which drives a lot of our weather on Earth. There’s study of the rest of the solar system, and then there’s the study of everything else, which is astrophysics. And so, anyone been watching what's going on with Pluto?
 
 [00:06:58] Unknown speaker:  
 Yeah,

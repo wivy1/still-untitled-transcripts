@@ -335,7 +335,7 @@ I was just discussing this. So I used to have quite a large home workshop that i
 Is " Red Wine and Frustration" the title of Phil's autobiography?
 
 [00:14:43] Kayte:  
-I hope so. I'm gonna pitch that one. And so right now it's this tiny space, and it is crammed with. Tripods and studio lights and shelves and all of these things that I'm now having to figure out how to store up
+I hope so. I'm gonna pitch that one. And so right now it's this tiny space, and it is crammed with tripods and studio lights and shelves and all of these things that I'm now having to figure out how to store up
 
 [00:14:43] Adam:  
 Yep.

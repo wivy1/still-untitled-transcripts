@@ -152,7 +152,7 @@ This will happen. Yeah,
 This will be in the past.
 
 [00:02:24] Adam:  
-But I'm so I'm still not quite positive what I'm going to say, and this is frequent with me and talks. Right, I so I tend to leave these things until late, and I gestate, I think about them for a long time, and then I write them down a few hours before the talk. Many times I do that, and with this one, I'm not really sure what to do because if these are people that have given between $1,000 and $10,000 to the ASPCA, they agree with me wholeheartedly that everyone should go get rescue dogs and please have your dog neutered or spayed, and that there's way too many there's way more dogs out there who need homes and love. than there are homes and love, and so please stop adding to it by getting pure breed dogs, and go get a rescue dog.
+But I'm so I'm still not quite positive what I'm going to say, and this is frequent with me and talks. Right, I so I tend to leave these things until late, and I gestate, I think about them for a long time, and then I write them down a few hours before the talk. Many times I do that, and with this one, I'm not really sure what to do because if these are people that have given between $1,000 and $10,000 to the ASPCA, they agree with me wholeheartedly that everyone should go get rescue dogs and please have your dog neutered or spayed, and that there's way too many there's way more dogs out there who need homes and love than there are homes and love, and so please stop adding to it by getting pure breed dogs, and go get a rescue dog.
 
 [00:03:10] Will:  
 Or if you want a pure breed dog, there's pure breed rescues for all breeds.
@@ -185,7 +185,7 @@ And just talking about.
 What's their
 
 [00:03:43] Norm:  
-expectation?
+Expectation?
 
 [00:03:44] Adam:  
 Right, so I'm not exactly sure what to say. I mean, obviously, I feel like I should tell the story of our rescue dogs, right? Because I never had a dog growing up. Huxley, our bigger dog, is the first dog I've ever had, and
@@ -266,7 +266,7 @@ You were a much better roommate than I was.
 So his back went out, and he had back problems. So we went, and I, I, I found in our medicine cabinet a heating pad. Right, and he so I brought it to him, and he goes, " Oh, the hot and moist pad! You found the hot moist pad because it's literally called the hot and moist pad, and it's meant to have the outer layer wet, so that it like
 
 [00:06:13] Will:  
-conducts better.
+Conducts better.
 
 [00:06:13] Adam:  
 Yeah, conducts better, I guess. So I heat it up, I I plug it in, I wet it, not necessarily in this order, and then I put it under his neck, and it's awesome. Oh, he's feeling really good. Okay, cool, he's calming down. But now the cat, oh, he gets up to have a glass of water, and when he turns back around, the cat has got its paws. The cat has got the heat and hot and wet moist pad, and it's like literally hugging it with all four of its limbs and licking it. It must feel like mom's belly or something. This cat is like, this is the greatest thing I've ever experienced. Right? So we're like, what do we do? We try and push the cat. The cat's like, nope, nope, I'm not moving. So finally, the two of us and he's remember he's on psychedelic, so he's somewhat diminished capacity.
@@ -317,7 +317,7 @@ Wait, was there line drawing of female genitalia?
 I think it was Breakfast of Champions. It might have been Cat's Cradle or something else, but anyway, this is high school library in Northeast Tennessee. Redacted. I was like, man, did they, why did they? Why is this
 
 [00:08:48] Norm:  
-behind here? Oh, this is awesome.
+Behind here? Oh, this is awesome.
 
 [00:08:50] Will:  
 You can see it from the other side. I don't remember what we were going to talk about at this point.
@@ -344,7 +344,7 @@ No, I don't think so.
 All right, well, let us know how it goes.
 
 [00:09:04] Will:  
-You should just give a. I mean, you. You don’t have to be on topic. You don't have to talk about dogs.
+You should just give a - I mean, you. You don’t have to be on topic. You don't have to talk about dogs.
 
 [00:09:10] Norm:  
 You can talk about raccoons.
@@ -788,7 +788,7 @@ And every movie plays a specific role in what you're supposed to get thematicall
 Right.
 
 [00:19:32] Norm:  
-out of that universe, so that all builds up to their every once every four years tentpole that makes $1 billion or you know a hundred million opening weekend.
+Out of that universe, so that all builds up to their every once every four years tentpole that makes $1 billion or you know a hundred million opening weekend.
 
 [00:19:45] Adam:  
 So I obviously the thing I'm always most interested in talking about on the talking room is how do you run a giant creative endeavor with integrity?
@@ -992,7 +992,7 @@ And then Drax his literal taking you know what is it what is this line why would
 Actually so frankly Drax's line
 
 [00:24:44] Norm:  
-nothing goes over my head
+Nothing goes over my head
 
 [00:24:46] Adam:  
 You can't use analogy with him it'll go over his head nothing goes over my head my reflexes are too quick I would just grab it
@@ -1187,7 +1187,7 @@ Right.
 This is a
 
 [00:28:59] Adam:  
-beautifully done.
+Beautifully done.
 
 [00:29:00] Will:  
 Yeah, and there's multiple things going on at the same time. You're cutting back and forth between two or three different activities at the same time. You feel like all of the throwaway characters are actually real characters. You know, the ones that are exploding constantly. And the big net thing is the dumbest thing I've ever seen,
@@ -1259,7 +1259,7 @@ According to John Knoll, one of the hardest shots to film in Avengers
 The Loki
 
 [00:31:44] Adam:  
-smashing Loki around.
+Smashing Loki around.
 
 [00:31:44] Will:  
 I can imagine because if you do it the wrong way, it looks like a goofy rag doll in bad 2000s animation.
@@ -1391,7 +1391,7 @@ We are Groot.
 Oh yeah, we are Groot.
 
 [00:34:03] Norm:  
-So you recorded all those lines, and apparently all the. Groot dialogue for other languages, the localization.
+So you recorded all those lines, and apparently all the Groot dialogue for other languages, the localization.
 
 [00:34:09] Adam:  
 Oh, nice!
@@ -1451,7 +1451,7 @@ We saw somebody who had done a 3D printed mechanism to curl, and you could put t
 Little tentacle
 
 [00:35:48] Will:  
-tentacle, and you yank you pull tension on a cord that runs through the edges, and you could do multiples of those to weave it back and forth.
+Tentacle, and you yank you pull tension on a cord that runs through the edges, and you could do multiples of those to weave it back and forth.
 
 [00:35:53] Norm:  
 I assure you, toy companies are working on it right now.
@@ -1550,7 +1550,7 @@ It's at the end of that movie. I told you, and it's the same thing that happened
 Yes.
 
 [00:37:56] Will:  
-I want to see them every week on television. I want to be entertained on a. More regular basis than every other year.
+I want to see them every week on television. I want to be entertained on a more regular basis than every other year.
 
 [00:38:16] Adam:  
 Chris Pine really owned Kirk, didn't he?

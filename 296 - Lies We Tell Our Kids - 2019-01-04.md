@@ -665,7 +665,7 @@ And so the preparation for El Cap was two years, not because he didn't think he 
 Not just the mountain, and it's not just his hands and his body, but it's also he's fighting his Dunning Kruger and knows knows what he's not capable of. Right.
 
 [00:20:22] Adam:  
-Here's a tweet from a couple weeks ago: The first rule of Dunning Kruger. Club is that you don't know you're in Dunning-Kruger Club. Oh boy! Hey Mythbusters, Yeah. When is this going to go up?
+Here's a tweet from a couple weeks ago: The first rule of Dunning Kruger Club is that you don't know you're in Dunning-Kruger Club. Oh boy! Hey Mythbusters, Yeah. When is this going to go up?
 
 [00:21:21] Norm:  
 This is going to go up today. Okay, Mythbusters Junior.

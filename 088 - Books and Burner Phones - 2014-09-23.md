@@ -62,7 +62,7 @@ Brace yourself mentally already. Oh, right,
 You had it here. No,
 
 [00:00:37] Will:  
-put it here and there. That’s what we were both trying. Okay,
+Put it here and there. That’s what we were both trying. Okay,
 
 [00:00:38] Norm:  
 Yes.
@@ -251,10 +251,10 @@ It's a big one for the 2000s. It's not a big one for the 2010s.
 And We'll sit. I mean, actually, now we finally got our couch back from the
 
 [00:05:02] Will:  
-couch
+Couch
 
 [00:05:03] Adam:  
-couch cover and that pit is all set up to sit, and so that eight or nine people can watch a movie together because we love doing. it.
+Couch cover and that pit is all set up to sit, and so that eight or nine people can watch a movie together because we love doing it.
 
 [00:05:11] Will:  
 Yeah,
@@ -266,7 +266,7 @@ But it's not like I grew up in a house where the TV was in like the kitchen, lik
 Yeah.
 
 [00:05:19] Norm:  
-You ate food and watched the TV, and the more I think about it, people, it's better to, like, I would love living at home where you can see the TV in any of the public. spaces.
+You ate food and watched the TV, and the more I think about it, people, it's better to, like, I would love living at home where you can see the TV in any of the public spaces.
 
 [00:05:28] Adam:  
 Oh, see, we this the TV we have in the kitchen here. We love it. We love turning it on at certain points.
@@ -362,7 +362,7 @@ That's a little more reasonable, but still a lot.
 So, in this one,
 
 [00:08:09] Will:  
-twelve thousand
+Twelve thousand
 
 [00:08:10] Adam:  
 dollars. She's like, we can reduce it to $2,500, and I was like, you know what? I know somewhere at some point I clicked a box at the end of a EULA that said yes to this, but I am not going to pay a penny of this. This is you. This is literally
@@ -626,7 +626,7 @@ Oh, okay.
 Or yeah,
 
 [00:13:32] Norm:  
-everyone's really nice in Australia.
+Everyone's really nice in Australia.
 
 [00:13:33] Will:  
 I guess that's true.
@@ -749,7 +749,7 @@ But this is it's Apple's in charge of that. They sell phones to dozens and or hu
 No, they
 
 [00:17:13] Will:  
-built a whole businesses around not being transparent.
+Built a whole businesses around not being transparent.
 
 [00:17:14] Adam:  
 My question is totally rhetorical because I'm an angry market.
@@ -758,7 +758,7 @@ My question is totally rhetorical because I'm an angry market.
 I
 
 [00:17:18] Adam:  
-participant who doesn't like getting boned.
+Participant who doesn't like getting boned.
 
 [00:17:21] Will:  
 I don't know. I thought that when we had the spectrum auction and that and Google ran up the price on what is now the LTE bands that Verizon uses, so that and in the process of that required that they be open and accessible. A lot of this stuff would go away because someone would sell a phone that taps into that network and is just a pure data phone that you hook a phone number to.
@@ -818,7 +818,7 @@ Oh, yeah, no, no, no. I look, I know these big nice hotels that were built in th
 Yes, even even anything a day is stupid. When you are paying two hundred and fifty plus a night. If I could go to the Holiday Inn Express and pay $79 a night and get free Wi Fi,
 
 [00:18:52] Adam:  
-fastest Wi Fi I've ever gotten in a hotel was in the one in Mojave Desert. Was the Motel in Mojave Desert?
+Fastest Wi Fi I've ever gotten in a hotel was in the one in Mojave Desert. Was the Motel in Mojave Desert?
 
 [00:18:58] Will:  
 Oh, really?
@@ -932,7 +932,7 @@ That’s it. You bring a Paperwhite, and you have one weight that carries all th
 Yeah, two weeks in it, or
 
 [00:22:43] Adam:  
-bring your iPad or bring your iPod and just listen to them.
+Bring your iPad or bring your iPod and just listen to them.
 
 [00:22:46] Will:  
 Yeah, maybe more charging that way.
@@ -956,7 +956,7 @@ Okay.
 She was, I guess, around 26. 27, and so it was the I think the mid, the middle late '90s.
 
 [00:23:00] Norm:  
-Is that something that anyone, either any of these people, any of you guys on this table, ever want to do? A long walk across country. It's a very cliche thing to do, but it's very like there's something very enamoring about. it.
+Is that something that anyone, either any of these people, any of you guys on this table, ever want to do? A long walk across country. It's a very cliche thing to do, but it's very like there's something very enamoring about it.
 
 [00:23:11] Adam:  
 Well, so this is we've been talking about this person off podcast, but my wife and I have been upgrading our camping gear with the plan to do some camping this fall and winter which is the optimal season for Cal- Northern California camping. Wonderful. And camping gathering camping gear satisfies all of my spielkas about organization and knolling and research and everything. But also, I wanted to make sure that my hiking boots weren't going to kill me, so I started hiking in them, and the hiking felt really good. And so now every day for the past couple months, minus Australia, I've been strapping on a 35 pound pack and walking a couple miles every day, and it feels really really good and I'm experiencing that that euphoria from the working out that I've always heard about for the first time in my life because I kind of like I need to have a purpose. I guess maybe I'm sort of a prepper now, right?
@@ -992,7 +992,7 @@ Or just in the middle of America.
 There's there's there's no -
 
 [00:24:50] Norm:  
-walking cross country.
+Walking cross country.
 
 [00:24:51] Will:  
 There's no danger with. I mean. I mean, there is danger. There's more danger than sitting in your house watching TV, reruns on TV. But I mean, if you're prepared and you know going on a long, so the longest trip I've ever done was about two weeks [unclear: by bike / by that] which is kind of depending on how you pack. Like I pack, that's as far as I can go without having to stop and get food along the way.
@@ -1139,7 +1139,7 @@ That's like changing the night your show is on and wondering why people aren't t
 Yeah.
 
 [00:28:50] Adam:  
-Oh. I also read I read a. Hold on, let me see what that who I I have to see what -
+Oh. I also read I read a - Hold on, let me see what that who I I have to see what -
 
 [00:29:00] Will:  
 Yeah, yeah. We're looking things up on the internet. The mark of great podcasting. It's so, I think so, so when I did my long hike, I met people along the way. But basically, you'd stay together for a few hours or maybe an afternoon or something like that, and then you would roll. You either roll on, or they'd stop someplace before you wanted to stop, or whatever. I feel like doing that as a pair. Like you don't want to go with a big group of people because you - the quiet is really good,
@@ -1310,7 +1310,7 @@ Audio book. Read the unabridged version. I don't think people do abridged versio
 Yes.
 
 [00:34:12] Will:  
-positive or negative, we like it all. We read comments. We may not respond to all of them, but we read them.
+Positive or negative, we like it all. We read comments. We may not respond to all of them, but we read them.
 
 [00:34:17] Adam:  
 Tested is the only site on which I read the comments.

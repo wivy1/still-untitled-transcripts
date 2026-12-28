@@ -419,7 +419,7 @@ You think so?
 Yeah.
 
 [00:10:37] Adam:  
-Because John Donne is like so one of my favorite John Donne poems is called A Valediction: Forbidding Mourning and. Towards the end he uses this metaphor of a compass, of a you know a compass for measuring distance.
+Because John Donne is like so one of my favorite John Donne poems is called A Valediction: Forbidding Mourning and towards the end he uses this metaphor of a compass, of a you know a compass for measuring distance.
 
 [00:10:52] Rebecca:  
 Oh yeah.

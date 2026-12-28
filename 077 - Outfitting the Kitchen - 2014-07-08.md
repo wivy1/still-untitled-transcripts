@@ -146,7 +146,7 @@ Hey, what are these boxes in front of us?
 These are
 
 [00:04:09] Norm:  
-watching the video.
+Watching the video.
 
 [00:04:09] Adam:  
 Yeah, I picked these up. There's one for you and one for Will. These are actually identical in pretty much every way to some of the food containers from the dinner scene in Alien.
@@ -320,7 +320,7 @@ And once for example, their high roast bird turkey technique is a wonderful way 
 Exactly yes the
 
 [00:09:36] Norm:  
-left side of the page. Going back to tools, we've always said sometimes that in a shop, for example, you can buy really expensive tools and really nice tools, but all the tools do is help you speed up your time, and that technique can, in some cases,
+Left side of the page. Going back to tools, we've always said sometimes that in a shop, for example, you can buy really expensive tools and really nice tools, but all the tools do is help you speed up your time, and that technique can, in some cases,
 
 [00:09:50] Adam:  
 They actually they help you speed up your time and they aid in precision
@@ -338,7 +338,7 @@ And does that apply also to the kitchen where you can do most with the essential
 It's um yeah it's about time management because you really could do almost anything you wanted with a set of measuring spoons, a measuring cup, a few bowls, and some basic utensils
 
 [00:10:19] Will:  
-like and like a skillet and a frying pan. and a pot. Yeah, you can do
+like and like a skillet and a frying pan, and a pot. Yeah, you can do
 
 [00:10:22] Adam:  
 95% of what you'd need to do with that. And to be clear and to be sure, as you'd expect, my wife and I have bought a lot of kitchen gadgets over the years.
@@ -383,7 +383,7 @@ A good, absolutely, obviously, a good knife, a good frying pan, a good deeper,
 A non-stick,
 
 [00:12:19] Adam:  
-non-stick. Honestly, yeah,
+Non-stick. Honestly, yeah,
 
 [00:12:19] Will:  
 A pot.
@@ -443,10 +443,10 @@ Because you have to have them the same size.
 Yeah, they always they have to be the same size, and it is really straightforward. Sweet potatoes, cut them into fry shapes, soak them in water for an hour. That brings the starch out. Dry them off, pat them off, put them in a paper bag, and cornstarch coat them all. Oh, the patting is really key because you don't want the cornstarch to be a goopy mess on them. You want them to be dusted. The removing the starch and adding the cornstarch will actually help you crisp up the outside and to get that bifurcated crispy outside,
 
 [00:15:01] Will:  
-mushy,
+Mushy,
 
 [00:15:01] Adam:  
-mushy inside,
+Mushy inside,
 
 [00:15:01] Will:  
 Awesome inside. Yeah,
@@ -455,7 +455,7 @@ Awesome inside. Yeah,
 Then you take them, you heat up a sauté pan with vegetable oil to just under 400 degrees. Like 390,
 
 [00:15:15] Will:  
-smoking or shimmering?
+Smoking or shimmering?
 
 [00:15:16] Adam:  
 Uh, no, not smoking, but definitely shimmering. It's hot. Okay, like my candy thermometer doesn't go higher than 400, right? So it starts beeping. When it beeps, I know it's ready. So just around 400 degrees, and I throw in a handful at a time but and then cook them for exactly five minutes.
@@ -584,7 +584,7 @@ I love the thin like it's just like a single layer of that laminate stuff that t
 Yeah.
 
 [00:18:02] Will:  
-And you can put it on top like when you're cooking when you're cutting chicken or something like that. You can put it on either on the counter by the sink, which is convenient, or you can put on top of your other cutting board so you don't have to. Wash the chicken every single time.
+And you can put it on top like when you're cooking when you're cutting chicken or something like that. You can put it on either on the counter by the sink, which is convenient, or you can put on top of your other cutting board so you don't have to wash the chicken every single time.
 
 [00:18:14] Norm:  
 You don't want to put meat on the wood,
@@ -677,7 +677,7 @@ I know.
 You could have just gotten a thing, a liquid nitrogen Dewar.
 
 [00:19:57] Adam:  
-You know, the problem was we have the ice cream attachment for the. This sounds so stupidly opulent, but we have the ice cream attachment for the Hamilton Beach.
+You know, the problem was we have the ice cream attachment for the - This sounds so stupidly opulent, but we have the ice cream attachment for the Hamilton Beach.
 
 [00:19:57] Will:  
 Oh, oh, for the mixer?
@@ -791,7 +791,7 @@ Not soaked.
 That is, and I would point out, bartender's friend,
 
 [00:22:15] Will:  
-bartender's friend is great,
+Bartender's friend is great,
 
 [00:22:16] Adam:  
 Is an amazing cleaning product for exactly that kind of thing.
@@ -809,7 +809,7 @@ Yeah,
 Because she had a way of seasoning it, which involved like heating it up until it was black, and then cleaning it out, then heating it up until it was.
 
 [00:22:33] Will:  
-And she said, if you did that three times, you'd never have to scrape anything off again. which sounds really nice to me.
+And she said, if you did that three times, you'd never have to scrape anything off again, which sounds really nice to me.
 
 [00:22:38] Adam:  
 I think it's worth trying. I just haven't gotten around to it.
@@ -818,10 +818,10 @@ I think it's worth trying. I just haven't gotten around to it.
 The digital scale,
 
 [00:22:41] Adam:  
-digital scale,
+Digital scale,
 
 [00:22:41] Will:  
-digital scale to weigh ingredients,
+Digital scale to weigh ingredients,
 
 [00:22:46] Adam:  
 Totally phenomenal.
@@ -833,13 +833,13 @@ Especially if you are going to do any kind of baking, is super vital because mea
 Absolutely
 
 [00:22:48] Will:  
-depending on the relative humidity and all that stuff.
+Depending on the relative humidity and all that stuff.
 
 [00:22:48] Adam:  
 Really a stickler about that -
 
 [00:22:48] Norm:  
-sifting because -
+Sifting because -
 
 [00:22:48] Adam:  
 Of that.
@@ -932,7 +932,7 @@ What else? What else?
 We haven't talked about power stuff at all. Like the stand mixer, I think is one of the great traps of the kitchen. You know, your stand mixer is one of those things that everyone thinks, oh, I should get a stand mixer, but it turns out you rarely use a stand mixer
 
 [00:25:34] Adam:  
-unless you're into baking.
+Unless you're into baking.
 
 [00:25:34] Will:  
 If you bake a lot,
@@ -1076,7 +1076,7 @@ But the America’s Test Kitchen -
 America’s Test Kitchen.
 
 [00:29:58] Will:  
-new best recipe -
+New best recipe -
 
 [00:29:58] Adam:  
 You can't go wrong with America's Test Kitchen back issues of Cook's Illustrated. And I sorry, or
@@ -1106,7 +1106,7 @@ four days of prep. You have to start by going out to the farm and getting the me
 Yeah.
 
 [00:30:43] Will:  
-But you will be able to make very good food very quickly if you follow those recipes. And she also advocates like some really simple stuff that's kind of fun, like. planting a little herb garden for yourself that you can put on the windowsill in your kitchen and stuff like that. It's a lovely cookbook.
+But you will be able to make very good food very quickly if you follow those recipes. And she also advocates like some really simple stuff that's kind of fun, like planting a little herb garden for yourself that you can put on the windowsill in your kitchen and stuff like that. It's a lovely cookbook.
 
 [00:31:23] Adam:  
 But we were going back to tools. So, is there anything we haven't covered in tools?
@@ -1136,7 +1136,7 @@ Yeah.
 And broiling,
 
 [00:31:40] Will:  
-making Texas toast, I think is the technical term.
+Making Texas toast, I think is the technical term.
 
 [00:31:42] Adam:  
 Well, so it's like because I love cooking breakfast. We've talked about this endlessly, and I love it specifically when I have like five or six people in the house and I got to get six omelets out simultaneously. Yeah.
@@ -1226,7 +1226,7 @@ Yeah, everything, everything. Hey, yeah,
 A couple
 
 [00:33:40] Will:  
-more fried ice cream.
+More fried ice cream.
 
 [00:33:46] Adam:  
 I made some tempura fried hot dogs the other night.
@@ -1259,7 +1259,7 @@ It is. I'm sure we're going to get lots of suggestions for key kitchen tools.
 Yeah. The let's see. Well, let's run down the list as I remember it. A decent chef's knife, $20,
 
 [00:35:30] Adam:  
-without a doubt.
+Without a doubt.
 
 [00:35:31] Will:  
 Mixing bowls.
@@ -1289,7 +1289,7 @@ A scale.
 Um,
 
 [00:35:46] Adam:  
-parchment paper. Roll of parchment.
+Parchment paper. Roll of parchment.
 
 [00:35:48] Will:  
 Spatulas and wooden spoons.
@@ -1406,10 +1406,10 @@ Like a cherry pitter too. I felt like such a loser when I realized how great tho
 Oh yeah,
 
 [00:37:53] Adam:  
-making a cherry pie. It's got a little bowl with a hole in it, and you got a little thing that punches the
+Making a cherry pie. It's got a little bowl with a hole in it, and you got a little thing that punches the
 
 [00:37:53] Will:  
-pushes it straight through, right?
+Pushes it straight through, right?
 
 [00:37:53] Norm:  
 There’s a lot of the meat though.
@@ -1436,7 +1436,7 @@ The one I didn't feel so bad when I was watching America's Test Kitchen one day,
 Oh yeah,
 
 [00:38:20] Will:  
-spike the apple on the thing, and you turn it, and the apple turns, and then it comes off with no. And I was like, if he's okay with that, that excuses a lot of the terrible things I've done.
+Spike the apple on the thing, and you turn it, and the apple turns, and then it comes off with no. And I was like, if he's okay with that, that excuses a lot of the terrible things I've done.
 
 [00:38:28] Adam:  
 Have we covered the peel an entire head of garlic in 20 seconds technique?
@@ -1451,7 +1451,7 @@ Oh, what's? I get it to work every single time. So this is the thing.
 Yeah,
 
 [00:38:39] Adam:  
-take garlic, take a head of garlic. You want to peel it. I can do it in 20 seconds.
+Take garlic, take a head of garlic. You want to peel it. I can do it in 20 seconds.
 
 [00:38:43] Norm:  
 The whole head.
@@ -1571,13 +1571,13 @@ Toilet brush is the most and strangest of your kitchen implements, and yet
 twine,
 
 [00:40:19] Adam:  
-twine, uh huh.
+Twine, uh huh.
 
 [00:40:20] Will:  
 A little -
 
 [00:40:21] Adam:  
-twine is -
+Twine is -
 
 [00:40:21] Will:  
 $0.50 worth of twine.
@@ -1607,7 +1607,7 @@ Yep.
 I think that's everything. Saucepan,
 
 [00:40:45] Norm:  
-baking sheet.
+Baking sheet.
 
 [00:40:45] Adam:  
 Baking sheet. I'll tell you one thing that I've started to do now that we all have printers that are also copiers and fax machines and telex machines, etc. Is that when I'm copying a recipe, I go and take the cookbook upstairs and I make a copy of it so that I don't have to have the cookbook open. I know it sounds a little precious.

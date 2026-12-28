@@ -446,7 +446,7 @@ Did you read that Vogue story about that? There was a couple who did this startu
 Because it's very appealing to me.
 
 [00:10:35] Norm:  
-It is very appealing. And there's Airbnb and there's the progression of as they explain it internet was spotty at times, but then once internet got spotty enough, they just put away their phones for weeks at a time, and it's not a concept I can. Connect with
+It is very appealing. And there's Airbnb and there's the progression of as they explain it internet was spotty at times, but then once internet got spotty enough, they just put away their phones for weeks at a time, and it's not a concept I can connect with
 
 [00:10:50] Adam:  
 Yeah,

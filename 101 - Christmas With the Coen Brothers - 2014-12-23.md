@@ -680,7 +680,7 @@ So I will buy that, and I don't want people to buy me that for a gift because I 
 Right,
 
 [00:12:05] Norm:  
-it'd be great to have, and they're within the price range of a gift.
+It'd be great to have, and they're within the price range of a gift.
 
 [00:12:20] Adam:  
 What you're doing is a kind of a subtle registry.
@@ -1616,7 +1616,7 @@ We, I was used to buy TV shows for people like favorite, favorite. There was a y
 Yes,
 
 [00:33:15] Will:  
-and probably on VHS, maybe DVD, I guess, but I think Netflix has ruined that. In a lot of cases, because you know your $8 a month that everybody's paying for. Oh, that was me. Sorry.
+and probably on VHS, maybe DVD, I guess, but I think Netflix has ruined that in a lot of cases, because you know your $8 a month that everybody's paying for. Oh, that was me. Sorry.
 
 [00:33:25] Adam:  
 Oh, far out.

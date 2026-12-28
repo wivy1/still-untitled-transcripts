@@ -275,7 +275,7 @@ Wait, what are we doing right now?
 To be, Okay, I'm gonna make one YouTube video. No look, it's a fine movie. It was well constructed. It was plotted well. All that stuff works. The characters are great. The performances are amazing.
 
 [00:04:56] Adam:  
-The performances are amazing across the board. Everybody in the cast does stellar, exciting, complicated, lovely work. And I'm kind of. I haven't read any of the. Literature about it.
+The performances are amazing across the board. Everybody in the cast does stellar, exciting, complicated, lovely work. And I'm kind of. I haven't read any of the literature about it.
 
 [00:05:10] Will:  
 None of the discourse?
@@ -575,7 +575,7 @@ Not in Breaking Bad though.
 No, no, no, no.
 
 [00:13:32] Adam:  
-Right, right, right. So that's the that that is that is the most amazing thing to watch a great screenwriter do is put their character in the corner of a painted room and figure out how they get themselves out. And Breaking Bad every single time does it with. Cleverness and ingenuity, and you're always surprised by.
+Right, right, right. So that's the that that is that is the most amazing thing to watch a great screenwriter do is put their character in the corner of a painted room and figure out how they get themselves out. And Breaking Bad every single time does it with cleverness and ingenuity, and you're always surprised by.
 
 [00:13:51] Will:  
 But it's fair.

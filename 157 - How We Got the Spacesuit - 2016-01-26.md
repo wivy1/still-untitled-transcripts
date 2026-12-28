@@ -362,7 +362,7 @@ I think they can. I think they can. And Satan Ceramics is fairly well represente
 Can't wait for that.
 
 [00:13:57] Adam:  
-We are super super lucky as a city to get this and. Tested will be covering key parts of this as it continues. It's really exciting.
+We are super super lucky as a city to get this and Tested will be covering key parts of this as it continues. It's really exciting.
 
 [00:14:07] Norm:  
 Was it the type of art gallery that feels a little intimidating to go into, or kind of welcoming?
@@ -551,7 +551,7 @@ And then the three of us took the crate down and met Adam at Frank's shop,
 and then it was so cool.
 
 [00:19:39] Norm:  
-Yeah, it was. Super, super cool.
+Yeah, it was super, super cool.
 
 [00:19:40] Adam:  
 It was so. It was. It's a beautiful piece of work. We covered this on the video. It's a gorgeous piece of work. FBFX, who are friends of mine out of England, who did all the suits for Prometheus and the suits for The Martian, among many other things they've done. Thor's armor. They're in constant. They're constantly busy because they do great stuff. The closer you get, the better it looks. It's like the level of detail is great. So I'm actually going to interview a couple of guys from there. We're going to post that up on the site.

@@ -305,7 +305,7 @@ Right, they're a some type of relationship or something. But Spectre is an organ
 The ring thing, right?
 
 [00:07:56] Norm:  
-the ring. They had the villain from the end of the first Casino Royale, Mister White, which. Opened a great chase scene in Quantum, and they had the great opera scene where you have these cabal of the elite, the 1%, with their earbuds, and their and Bond gets to listen in. Like that sequence was great. And how do you kind of redo that and make the organization even more pervasive and powerful?
+the ring. They had the villain from the end of the first Casino Royale, Mister White, which opened a great chase scene in Quantum, and they had the great opera scene where you have these cabal of the elite, the 1%, with their earbuds, and their and Bond gets to listen in. Like that sequence was great. And how do you kind of redo that and make the organization even more pervasive and powerful?
 
 [00:08:20] Adam:  
 You hire Christoph Waltz,
@@ -761,7 +761,7 @@ I think that window’s closed.
 I think it's okay for Bond as a character to be outdated, and to have him be him.
 
 [00:18:09] Will:  
-but you have to acknowledge that that's true.
+But you have to acknowledge that that's true.
 
 [00:18:10] Norm:  
 Be true to himself, but be an outdated character and surround him with the context of like Idris Elba as a double O agent, as double O five, double O six,
@@ -776,7 +776,7 @@ I will also say that the Bond franchise is very has been very good at reinventin
 It's better than Quantum of Solace. Agree.
 
 [00:18:42] Adam:  
-It’s a lot better. And so, if this one was disappointing, I have no doubt that they will respond and. Take some of the criticism on the chin and do something about it, because it seems right now lately it's been a very responsive franchise.
+It’s a lot better. And so, if this one was disappointing, I have no doubt that they will respond and take some of the criticism on the chin and do something about it, because it seems right now lately it's been a very responsive franchise.
 
 [00:18:55] Norm:  
 It's also a movie series that, in the history -

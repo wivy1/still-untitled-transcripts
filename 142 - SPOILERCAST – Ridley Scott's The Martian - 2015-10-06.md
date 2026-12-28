@@ -845,7 +845,7 @@ the ketchup line was pretty good.
 Yeah, ketchup thing. The ketchup line was pretty good. But like, no, nothing like. Okay, what's Mars coffee? Well, it's just hot water and caffeine, and then it's weak weak coffee tea.
 
 [00:27:38] Will:  
-I mean, there were a lot. There was a lot of stuff. The space pirate, the pirate ninja bit. was all gone.
+I mean, there were a lot. There was a lot of stuff. The space pirate, the pirate ninja bit was all gone.
 
 [00:27:41] Adam:  
 I was sad. So yeah, the pirate ninja bit is one of my favorite parts of the book, in which he needs to figure out watt hours per day.
@@ -1298,7 +1298,7 @@ I actually probably agree with that.
 Well, let's save that.
 
 [00:40:15] Adam:  
-a lot of early Michael Bay is. Absolutely wonderful,
+a lot of early Michael Bay is absolutely wonderful,
 
 [00:40:17] Will:  
 Michael Bay's second or third best film, and a bunch of other stuff as well. See you guys next time. I guess that's it.

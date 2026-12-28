@@ -737,7 +737,7 @@ Exactly, right? And we've been filming the baby like you know semi regularly, on
 Wow!
 
 [00:46:17] Eric Cheng:  
-Oh, you capture all the movements and you know their sort of way of being in headset, and it doesn't. I mean, this rig on a rail, so one of these consumer cameras. I travel with this all the time. I mean, that's why it's on here. I usually have there's a spatial audio recorder all in one from Zoom that sits right here in the back, and I just I literally just shove this in my bag and I pull it out and put it on a tripod. That's the part that I think a lot of people have to get used to. Is that if you stabilize the camera, you're going to get great results.
+Oh, you capture all the movements and you know their sort of way of being in headset, and it doesn't. I mean, this rig on a rail, so one of these consumer cameras. I travel with this all the time. I mean, that's why it's on here. I usually have there's a spatial audio recorder all in one from Zoom that sits right here in the back, and I just I literally just shove this in my bag and I pull it out and put it on a tripod. That's the part that I think a lot of people have to get used to is that if you stabilize the camera, you're going to get great results.
 
 [00:46:43] Adam:  
 Right.
@@ -773,7 +773,7 @@ video, and then when it gets to 60 frames a second, that's going to be another c
 Right, right, exactly.
 
 [00:49:15] Norm:  
-Well, thank you so much, Eric, for joining us, and thank you for introducing us to. Awesome technology.
+Well, thank you so much, Eric, for joining us, and thank you for introducing us to awesome technology.
 
 [00:49:20] Adam:  
 But thanks for playing in this really, really fun sandbox because we - it's been really rewarding, and we're really proud of what we all got to make together.

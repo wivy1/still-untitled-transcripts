@@ -185,7 +185,7 @@ Right?
 Yeah,
 
 [00:03:31] Adam:  
-whoever it is, Brian's going to the best.
+Whoever it is, Brian's going to the best.
 
 [00:03:33] Will:  
 There’s a fencing club though, I believe.
@@ -614,7 +614,7 @@ And so you kind of know what to kind of expect, but then the writers have free r
 Right.
 
 [00:10:45] Norm:  
-existing characters, and maybe it's in one universe or something.
+Existing characters, and maybe it's in one universe or something.
 
 [00:10:48] Will:  
 So it's like an anthology of short stories.
@@ -704,7 +704,7 @@ Woody Harrelson and Matthew McConaughey, and it's a they're Southern Louisiana S
 state detectives.
 
 [00:11:56] Will:  
-And it seems like this is the story. I mean, the thing that they're setting up. I've only watched the first episode. too. Norm has devoured all three of them. Gina and I watched the first episode, and we hardly ever roll straight into the second, like marathon stuff, just because I like to stretch things out. And you know, the lesson I learned from Jon Hamm is that delayed gratification is much better than instant gratification. So, but we both looked at it.
+And it seems like this is the story. I mean, the thing that they're setting up. I've only watched the first episode too. Norm has devoured all three of them. Gina and I watched the first episode, and we hardly ever roll straight into the second, like marathon stuff, just because I like to stretch things out. And you know, the lesson I learned from Jon Hamm is that delayed gratification is much better than instant gratification. So, but we both looked at it.
 
 [00:12:19] Adam:  
 Just a question: How did Jon teach you that lesson?
@@ -923,7 +923,7 @@ Plot aside, just the promise of Matthew McConaughey and Woody Harrelson, and a l
 Yeah,
 
 [00:15:49] Norm:  
-driving because it's Louisiana, it's the South. They have to drive everywhere. And just their dialogue in cars and having these massive presences
+Driving because it's Louisiana, it's the South. They have to drive everywhere. And just their dialogue in cars and having these massive presences
 
 [00:15:56] Adam:  
 Yeah.
@@ -1028,10 +1028,10 @@ Right, right, right.
 Which is the telling that Woody Harrelson and Matthew McConaughey are telling these new detectives that you talked about in 2012. So there's a little bit of a you know there could be a lying narrator aspect to this because it's
 
 [00:18:20] Will:  
-unreliable narrator.
+Unreliable narrator.
 
 [00:18:21] Norm:  
-unreliable narrator.
+Unreliable narrator.
 
 [00:18:23] Adam:  
 Right.
@@ -1079,7 +1079,7 @@ But Zodiac is the perfect the movie he wanted to make.
 Oh, it's so good. So I had to turn, I had to leave during part of Seven, and it was during the lust portion. I'd leave because I just didn't even want to think and
 
 [00:19:43] Norm:  
-hear about story
+Hear about story
 
 [00:19:45] Adam:  
 and hear that story again and sit through that. And the actors, their actors are all so good. And so I got to the end of True Detectives. Wait, what was the other thing that we watched that was really? Oh, right, we watched Top of the Lake. My wife and I finished all seven episodes of Top of the Lake, which is Jane Campion's series with starring Elisabeth Moss from Mad Men. And it's phenomenal. It's really beautiful. It is gorgeously shot, gorgeously acted. Holly Hunter's incredible in it, and Jane Campion is truly one of the world's great directors. The plot falls apart to such a degree, and like the first three episodes, you're like, " What's going on?" And in the third, second, four episodes, the last four, you're like, it slowly gets worse and worse. And there's some, you're like, " What is going on?" I mean, really, it makes made me mad.
@@ -1172,7 +1172,7 @@ The landscape of Louisiana, the cityscapes. I'm sure you guys have both seen in 
 Shots and
 
 [00:22:23] Norm:  
-helicopter shots. Let's just spend two weeks driving, doing shots across Louisiana. Okay, you're going to drive from left to right. We're going to drive this way. We're going to shot overhead.
+Helicopter shots. Let's just spend two weeks driving, doing shots across Louisiana. Okay, you're going to drive from left to right. We're going to drive this way. We're going to shot overhead.
 
 [00:22:23] Adam:  
 Amazing.
@@ -1286,7 +1286,7 @@ I well, I haven't gotten that far yet. We'll see. Might be an ARRI Cineflex. It'
 I can't find the format that’s shot on.
 
 [00:25:29] Will:  
-rack focus and stuff like that.
+Rack focus and stuff like that.
 
 [00:25:32] Adam:  
 Yeah, I can't find it.
@@ -1352,7 +1352,7 @@ I'm going to go ahead and tell you that pilot is probably the strongest pilot I'
 Wow.
 
 [00:26:31] Will:  
-Like it is. It is. It holds up at a. I guess it's not a pilot because I'm sure that they had the whole show ready to go before they shot it. But it holds up as a story on its own. It left me wanting more at a level which I don't usually feel with hour long TV dramas.
+Like it is. It is. It holds up at a - I guess it's not a pilot because I'm sure that they had the whole show ready to go before they shot it. But it holds up as a story on its own. It left me wanting more at a level which I don't usually feel with hour long TV dramas.
 
 [00:26:49] Adam:  
 Yeah.

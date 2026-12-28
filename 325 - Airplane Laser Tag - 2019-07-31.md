@@ -716,7 +716,7 @@ Oh yes,
 something that happened. Yeah. So as you were chatting with Peter about his collection of planes and the restoration of planes, he told you.
 
 [00:33:03] Adam:  
-Well, he had a barn find of a plane that he had bought that had been sitting in the rafters of some British barn for. Decades and he bought it. And one of the first things they do in a restoration is they peel off the canvas, which is never in a state that's flight.
+Well, he had a barn find of a plane that he had bought that had been sitting in the rafters of some British barn for decades and he bought it. And one of the first things they do in a restoration is they peel off the canvas, which is never in a state that's flight.
 
 [00:33:03] Zach:  
 It just rots.

@@ -374,7 +374,7 @@ Yeah.
 Again, I hadn't traveled on such a wandering kind of like let's explore the city, let's go to this, and then walk all the way home, the three miles home, and Google Maps made that all relatively trivial.
 
 [00:14:12] Norm:  
-I envy all the college students who go on their you know overseas summer trips now with. The smartphones. I never had that.
+I envy all the college students who go on their you know overseas summer trips now with the smartphones. I never had that.
 
 [00:14:18] Adam:  
 Yeah,
@@ -806,7 +806,7 @@ It is hard to make a thing. It is hard to make that movie with the budget they w
 Yeah.
 
 [00:26:52] Adam:  
-Because they clearly weren't given enough. I love David Harbour. I love Ian McShane. The casting is in general terrific. It just the whole the totality of it doesn't hold doesn't feel like it holds together as much as I wanted it to. And I could see how much they were leaning into. The Mignola comic book, where Guillermo was doing something wholly different. I mean, obviously taking from Mignola, but he had such a specific vision that was adjacent to Mignola's vision. That if you love the comic books, the first two Hellboy movies, they're a little bit different than you expect.
+Because they clearly weren't given enough. I love David Harbour. I love Ian McShane. The casting is in general terrific. It just the whole the totality of it doesn't hold doesn't feel like it holds together as much as I wanted it to. And I could see how much they were leaning into the Mignola comic book, where Guillermo was doing something wholly different. I mean, obviously taking from Mignola, but he had such a specific vision that was adjacent to Mignola's vision. That if you love the comic books, the first two Hellboy movies, they're a little bit different than you expect.
 
 [00:27:36] Norm:  
 More fantasy,

@@ -128,7 +128,7 @@ Yeah, no, I know. I did that. In my friend lent me a Jaguar mid '80s XJ6, which 
 Oh, that’s a gorgeous car.
 
 [00:02:11] Adam:  
-That is a. I tell you, it’s a terrible city car.
+That is a - I tell you, it’s a terrible city car.
 
 [00:02:14] Will:  
 Oh, of course.
@@ -164,7 +164,7 @@ Not an encounter, but you just pull up a little farther to get a better look. Ok
 Really, interesting.
 
 [00:03:02] Adam:  
-Yeah. I mean, you know, this is 20 years ago, but yeah. But the long story short, I let my Jaguar run out of gas. I accidentally didn't switch. over -
+Yeah. I mean, you know, this is 20 years ago, but yeah. But the long story short, I let my Jaguar run out of gas. I accidentally didn't switch over -
 
 [00:03:14] Will:  
 You let someone else's Jaguar run out of gas, which is even worse.
@@ -413,7 +413,7 @@ Nice.
 A Ford you know Ranger pickup truck. Manual transmission, and it was a wonderful car. It was an amazing car to learn how to drive in because it was -
 
 [00:09:11] Norm:  
-practical, also.
+Practical, also.
 
 [00:09:12] Will:  
 Yeah, good gas mileage. It was manual instead of automatic, so I think that that was a good thing to learn at an early age.
@@ -461,7 +461,7 @@ So let's talk about terrible jobs.
 Yeah, I was going to see if I could transition from getting the first pickup truck to yeah, but
 
 [00:10:01] Norm:  
-first car, make the money. No.
+First car, make the money. No.
 
 [00:10:03] Will:  
 So. Okay, I'm pretty sure I know all of Norm's employment history. But I bet that you have some interesting terrible jobs.
@@ -935,7 +935,7 @@ On a bicycle, and you only got paid for the books that you delivered, which mean
 When
 
 [00:24:37] Adam:  
-per book.
+Per book.
 
 [00:24:38] Will:  
 That's a terrible.
@@ -1061,7 +1061,7 @@ When I showed Bob my byte, my eight tube byte, and then I showed him the Univac 
 Amazing.
 
 [00:26:40] Adam:  
-pre-Ethernet.
+Pre-Ethernet.
 
 [00:26:42] Will:  
 Well, it's still Ethernet, but it's pre what we think is anyway. So it's a conductive daisy chained thing.
@@ -1235,7 +1235,7 @@ I did - for a year, like everyone does.
 Yeah. So
 
 [00:34:17] Adam:  
-terrible jobs. I can't wait to read the comment section of terrible jobs.
+Terrible jobs. I can't wait to read the comment section of terrible jobs.
 
 [00:34:20] Norm:  
 Oh, we want to hear what? Yeah,

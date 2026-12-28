@@ -26,7 +26,7 @@ Yes,
 They're adding lights to your attic. Not a euphemism.
 
 [00:00:19] Adam:  
-My loft space, yes, my loft space is getting some fluorescent light to become a more viable storage place, and we'll take a tour up there at some. point.
+My loft space, yes, my loft space is getting some fluorescent light to become a more viable storage place, and we'll take a tour up there at some point.
 
 [00:00:26] Norm:  
 I've Never been up there.
@@ -293,7 +293,7 @@ Oh, really?
 The prop company who made the money for that, because the explosion scene, the money goes everywhere. People picked up that money and used it in casinos, and they got banned for making fake money. Like they can't do it anymore.
 
 [00:06:44] Adam:  
-There is a. We should do an article about this because there are some fairly. Impressive restrictions on makers of money in films, and you will notice. Well, there is one design that's been used for the last few dozen years.
+There is a - We should do an article about this because there are some fairly. Impressive restrictions on makers of money in films, and you will notice. Well, there is one design that's been used for the last few dozen years.
 
 [00:06:59] Will:  
 Its like official funny money,
@@ -356,7 +356,7 @@ Yeah, totally interesting ways. The boat is such a great bit
 When he picks up the yeah,
 
 [00:08:55] Adam:  
-picks up the boat and uses it as a club.
+Picks up the boat and uses it as a club.
 
 [00:08:57] Norm:  
 Yeah, physics be damned.
@@ -380,7 +380,7 @@ The boat the way interesting ways.
 Oh, right. Sorry. Is that unlike let's say a Michael Bay film? Guillermo doesn't abandon you during the action sequences, and I mean this. Michael Bay's films, and it's terrifically used in a movie like The Rock, where in the action sequence things are cutting so fast and furious that you kind of lose track of where you are. Now, I would defend The Rock as just one of the best.
 
 [00:09:46] Will:  
-I think The Rock is the perfect action. movie.
+I think The Rock is the perfect action movie.
 
 [00:09:47] Adam:  
 It is a totally perfect action movie. It's a wonderful movie.
@@ -638,7 +638,7 @@ And it's kind of a little bit of a satire. The bureaucracy. I love that when the
 Well, and also, Guillermo was very specific about not wanting it to be a military film. So the guy in charge, Idris Elba's character, isn't a general; he's a marshal that he really sought to stay away from the militarization of the defenses.
 
 [00:16:50] Norm:  
-I love that each of the. I mean, I wish that the Russian robot and the Asian one, the Chinese one, had had more got more screen time and we're just
+I love that each of the - I mean, I wish that the Russian robot and the Asian one, the Chinese one, had had more got more screen time and we're just
 
 [00:16:59] Adam:  
 And I love the design of those. I love the idea that triplets could control three arms. Right.
@@ -791,7 +791,7 @@ Oh, the Chinese one.
 Chinese, sorry.
 
 [00:22:42] Will:  
-geez, Adam.
+Geez, Adam.
 
 [00:22:43] Adam:  
 Sorry. The exo - I have to say, my favorite exo suits though are the white ones.
@@ -1028,7 +1028,7 @@ I
 Yeah yes yeah oh
 
 [00:28:43] Will:  
-I think it's a little different than the Tingler. I think the D box guys might be you know. I think they would probably disagree with the. It's like the Tingler, but yes, it's like the Tingler.
+I think it's a little different than the Tingler. I think the D box guys might be you know. I think they would probably disagree with the - It's like the Tingler, but yes, it's like the Tingler.
 
 [00:28:51] Adam:  
 Maybe we should do a post where we explain the lineage of the Tingler, which is the natural precursor to D box.

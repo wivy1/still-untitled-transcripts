@@ -23,7 +23,7 @@ Hey, Frank! Welcome back.
 Hello,
 
 [00:00:14] Adam:  
-guest podcaster.
+Guest podcaster.
 
 [00:00:15] Frank:  
 Yeah, yeah.
@@ -53,7 +53,7 @@ Really?
 Well, a friend
 
 [00:00:28] Adam:  
-way to Bogart our podcast.
+Way to Bogart our podcast.
 
 [00:00:30] Will:  
 Yeah.
@@ -95,7 +95,7 @@ There will be a lot more of this. So, what are we talking about today?
 I think with Frank here, it'd be great for us to talk about creature effects. And we were having a conversation over lunch earlier about just makeup for TV shows versus makeup for movies, and
 
 [00:01:35] Frank:  
-specifically about TV shows.
+Specifically about TV shows.
 
 [00:01:36] Will:  
 Yeah, there’s a
@@ -245,10 +245,10 @@ Even more than Deep Space Nine.
 Oh, a lot more than Deep Space Nine. No, they went way farther. In fact, actually, on prop store, Babylon Five makeups come up frequently. There's a lot of them out there, and it is the Star Trek universe. Really, the joke applies. It's mostly bumps on the forehead,
 
 [00:05:45] Frank:  
-forehead of the roof,
+Forehead of the roof,
 
 [00:05:46] Norm:  
-ears and foreheads.
+Ears and foreheads.
 
 [00:05:46] Adam:  
 Right, there's a lot of bumps on the forehead makeups. Except for the Ferengi, and I have deep problems with the Ferengi as a stylized makeup.
@@ -638,7 +638,7 @@ built. There are still models being built, but maybe 10% of the amount that was 
 Yeah,
 
 [00:16:43] Adam:  
-I mean, really, the model making industry. is -
+I mean, really, the model making industry is -
 
 [00:16:45] Frank:  
 You could say the same thing for big giant remote control creatures.
@@ -650,7 +650,7 @@ Yes, absolutely. Yeah, animatronics too.
 There’s a handful of people.
 
 [00:16:49] Adam:  
-almost totally gone.
+Almost totally gone.
 
 [00:16:52] Frank:  
 There's a handful of people like Guillermo that are still like you know really champions of building. Practical monsters.
@@ -722,7 +722,7 @@ Yeah,
 I want to visit the Millennium Falcon. I want to stand on the Millennium Falcon.
 
 [00:18:23] Will:  
-I'm coming with you when you. do that.
+I'm coming with you when you do that.
 
 [00:18:24] Adam:  
 When I was in New Zealand talking to Peter Jackson, he was like, " So yeah, I was in London and I went to. I was standing in the Millennium Falcon talking to J. J. Abrams, and I was like, "
@@ -773,7 +773,7 @@ Scrotum neck, the worst villain ever.
 It's what the action figure name was originally before they changed it to you know
 
 [00:19:24] Frank:  
-prolapse head.
+Prolapse head.
 
 [00:19:25] Adam:  
 Ah,
@@ -785,16 +785,16 @@ Frank,
 Jeez, I’m a pro.
 
 [00:19:28] Will:  
-creature geeks, right?
+Creature geeks, right?
 
 [00:19:29] Adam:  
 Creature,
 
 [00:19:30] Will:  
-creature geeks,
+Creature geeks,
 
 [00:19:32] Frank:  
-hosted on Tested.
+Hosted on Tested.
 
 [00:19:33] Will:  
 Yeah, when are you? What do you? At this time in the past when we were recording this, have you thought about what the schedule is going to be yet, or are you going to kind of play it by ear while you start out?

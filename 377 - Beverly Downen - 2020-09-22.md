@@ -260,7 +260,7 @@ Right.
 "Uh, left shoulder out a little bit, chin out." I mean, he'll do all these weird things that get the result from me, and I really need that.
 
 [00:21:50] Norm:  
-And that's the years of building, like knowing what parts of the costume that you want to show, Adam, or which as you've been building it, what in your head trying to. Understand what you visualize in.
+And that's the years of building, like knowing what parts of the costume that you want to show, Adam, or which as you've been building it, what in your head trying to understand what you visualize in.
 
 [00:22:05] Adam:  
 Oh, we had this whole thing with my Captain America. With Captain America, it turns out there's this whole thing of there's only two angles that look good on my weird Irish bearded face in a cap helmet, and it's not directly on the side. You look at those photos, you're like, no, there's a specific three quarter that works great, and nothing else is very good.

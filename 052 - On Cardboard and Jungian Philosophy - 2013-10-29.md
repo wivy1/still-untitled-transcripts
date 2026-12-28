@@ -215,10 +215,10 @@ Yeah, exactly. However, from a standpoint of a finished product, you can see, wo
 Well, or
 
 [00:07:37] Adam:  
-He or she went on. purpose.
+He or she went on purpose.
 
 [00:07:38] Will:  
-There's something that you can spend hundreds and hundreds of hours on, but that's not practical for the type of projects that you're going to want these people to work on. for the most part.
+There's something that you can spend hundreds and hundreds of hours on, but that's not practical for the type of projects that you're going to want these people to work on for the most part.
 
 [00:07:44] Adam:  
 Exactly, and back when I used to interview people to work for me in special effects, you would very much gravitate towards the people who built something like a '57 Chevy, Chevy, instead of someone who built like their dragon that they designed, because the Chevy, I know what that's supposed to look like, so I know how close you got. So we asked people to build something in their house to replicate something in their house. Out of cardboard
@@ -248,7 +248,7 @@ By the way,
 And art, the art classes,
 
 [00:08:36] Will:  
-also shocking.
+Also shocking.
 
 [00:08:37] Adam:  
 My teacher, I hope he's listening. Gary Benton was a fantastic mentor in high school. He was still at my high school when I visited it seven or eight years ago, and that's 30 years on. He let me try everything that I wanted to try, and gave me enough structure and enough looseness that I really did get to kind of stretch my wings. And somewhere in my junior year, the beginning of the junior year, my other art teacher, Diane Masumian. Gave us a project to build something out of corrugated cardboard and only corrugated cardboard, no paint, no nothing, just cardboard.
@@ -536,7 +536,7 @@ stealing?
 you're lifting a sticker? And
 
 [00:17:17] Adam:  
-shoplifting must mean something more complicated.
+Shoplifting must mean something more complicated.
 
 [00:17:19] Will:  
 Shoplifting - the complication of shoplifting was how much stuff you could cram in your pants, not not the mechanics of stealing.
@@ -578,7 +578,7 @@ When no one's looking, you go up into the eight hundreds and you look at all the
 If you're like
 
 [00:18:25] Norm:  
-another thing that's lost with the no no more Dewey Decimal System.
+Another thing that's lost with the no no more Dewey Decimal System.
 
 [00:18:29] Will:  
 Well, and the fact that every eight year old with a access to Google knows everything they need to know in excruciating detail.
@@ -644,7 +644,7 @@ Yeah,
 my kids are a little. I am a little freer with my kids now, and they’re.
 
 [00:19:34] Will:  
-There, you are on. You are in the. Well, they're into the window.
+There, you are on. You are in the - Well, they're into the window.
 
 [00:19:36] Adam:  
 Yeah, they're exploring. You've watched all of Breaking Bad. I think we can use real words.

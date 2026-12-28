@@ -551,7 +551,7 @@ It’s like arctic chewing gum.
 It's like cellulite eating cellulite.
 
 [00:12:53] Norm:  
-I don't know what eating cellulite. is like.
+I don't know what eating cellulite is like.
 
 [00:12:56] Will:  
 Almost got him. Almost.

@@ -965,7 +965,7 @@ and
 I'd be afraid to drive Lloyd's Tesla.
 
 [00:19:50] Adam:  
-No, that was great. It was. Awesome, and he had me like back up. He had me like back off the cars ahead, and then goose the throttle. And holy hell,
+No, that was great. It was awesome, and he had me like back up. He had me like back off the cars ahead, and then goose the throttle. And holy hell,
 
 [00:19:59] Norm:  
 that's the that's

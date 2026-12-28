@@ -644,7 +644,7 @@ And Each of us bringing ideas, and all of us bringing ideas.
 Yeah.
 
 [00:20:41] Adam:  
-watching that process is great, and it's not just hiring a transactional thing to do a thing for you.
+Watching that process is great, and it's not just hiring a transactional thing to do a thing for you.
 
 [00:20:47] Mark Rober:  
 That's right.
@@ -683,7 +683,7 @@ Yeah, yeah.
 Or somewhat, some in the Bay Area.
 
 [00:21:16] Mark Rober:  
-That's right, because I live up here like you. So yeah, the lair where we kind of. Come and ideate and do that stuff. We'll be up here just to make it easier on me. We and then we'll go across the country and critically, in one party record states, our lawyers have already told us because like there's certain states that you need permission from both
+That's right, because I live up here like you. So yeah, the lair where we kind of come and ideate and do that stuff. We'll be up here just to make it easier on me. We and then we'll go across the country and critically, in one party record states, our lawyers have already told us because like there's certain states that you need permission from both
 
 [00:21:33] Adam:  
 parties.

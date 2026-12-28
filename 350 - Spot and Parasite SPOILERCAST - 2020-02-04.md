@@ -218,7 +218,7 @@ We do.
 You have one for this whole year.
 
 [00:04:39] Adam:  
-For this whole year, we are developing for him. We are going to give him some new skills, and we are going to also help him walk out of the uncanny valley, hopefully, so that he doesn't creep people out. Because when I see Spot, I see a magnificent piece of engineering and a solution to. Really interesting problems that we might not have even encountered yet, and I see a future that I like. A lot of people, when they see Spot, they see a different narrative, and I get it. I get why they see that narrative, and I know that they're affected by things like Metalhead, the beautiful season four episode of Black Mirror. But I would like everyone to see the engineering feat that I witnessed.
+For this whole year, we are developing for him. We are going to give him some new skills, and we are going to also help him walk out of the uncanny valley, hopefully, so that he doesn't creep people out. Because when I see Spot, I see a magnificent piece of engineering and a solution to really interesting problems that we might not have even encountered yet, and I see a future that I like. A lot of people, when they see Spot, they see a different narrative, and I get it. I get why they see that narrative, and I know that they're affected by things like Metalhead, the beautiful season four episode of Black Mirror. But I would like everyone to see the engineering feat that I witnessed.
 
 [00:05:21] Will:  
 You're trying to get on the good side of the robots before they come for us.
@@ -278,7 +278,7 @@ and really try to put it through its paces because it is that's an open area, ri
 I can't. It can't be manually controlled.
 
 [00:06:49] Norm:  
-Yeah, so there is this controller with a screen. It's essentially an Android tablet with. Two sticks almost like a video game controller, and you can use a two stick control to pilot it.
+Yeah, so there is this controller with a screen. It's essentially an Android tablet with two sticks almost like a video game controller, and you can use a two stick control to pilot it.
 
 [00:07:00] Adam:  
 Yeah,
@@ -443,7 +443,7 @@ We're already cutting video number two right now.
 Yeah, so that should be out in hopefully a couple, yeah, like a week or two at most by the time you'll see.
 
 [00:12:55] Adam:  
-I actually think we now have the. Two videos after that already pretty planned, so we're good till like May, June, even.
+I actually think we now have the two videos after that already pretty planned, so we're good till like May, June, even.
 
 [00:13:03] Will:  
 That's almost half a year.

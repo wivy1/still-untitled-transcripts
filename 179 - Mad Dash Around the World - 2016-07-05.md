@@ -587,7 +587,7 @@ which means it's got translucency. It really, it's shocking.
 It's amazing.
 
 [00:16:45] Adam:  
-Then I flew from New Zealand to New York to hang out with Tom Sachs and. Also, I went to participate in something with Hodgman.
+Then I flew from New Zealand to New York to hang out with Tom Sachs and also, I went to participate in something with Hodgman.
 
 [00:16:45] Will:  
 Oh, good.

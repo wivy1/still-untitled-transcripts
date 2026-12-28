@@ -182,7 +182,7 @@ with four parts. We blew up a we blew up an RV at 50,000 frames per second. Then
 It looked like he hit so hard he caught on fire.
 
 [00:06:59] Adam:  
-That. Was amazing.
+That was amazing.
 
 [00:07:00] Norm:  
 Yeah, all those stunts were incredible. I want to go through kind of each of those. Yeah,
@@ -590,7 +590,7 @@ and so we've filmed there hundreds of times over the years on MythBusters, and t
 I didn't know that was the last one.
 
 [00:18:59] Adam:  
-That was the last time we filmed there, and I can. Barely describe to you how much work the crew put into assembling all that stuff,
+That was the last time we filmed there, and I can barely describe to you how much work the crew put into assembling all that stuff,
 
 [00:19:09] Norm:  
 Right? Because it's not like they were just in ready in M5 to dig out.

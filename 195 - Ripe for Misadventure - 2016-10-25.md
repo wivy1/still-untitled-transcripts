@@ -326,7 +326,7 @@ So this
 Yeah.
 
 [00:08:44] Adam:  
-to me, I managed to find on eBay a piece of ephemera that really probably doesn't exist anymore, and shows also the depth of research that Kubrick would. Do for any one of these films,
+to me, I managed to find on eBay a piece of ephemera that really probably doesn't exist anymore, and shows also the depth of research that Kubrick would do for any one of these films,
 
 [00:08:56] Norm:  
 and also the versatility of finding one prop can work six places.
@@ -446,7 +446,7 @@ Really, really really enjoyable. So I was at a cocktail party. I might have told
 We’ve never discussed Con Air before.
 
 [00:13:37] Adam:  
-Right after Con Air came out, and I mean, literally like two days after it came out, and I just went on opening night because it looked like a fun movie, like totally goofy movie, and it was. Precisely what was offered, right? It's like a Jerry Bruckheimer film, right?
+Right after Con Air came out, and I mean, literally like two days after it came out, and I just went on opening night because it looked like a fun movie, like totally goofy movie, and it was precisely what was offered, right? It's like a Jerry Bruckheimer film, right?
 
 [00:13:37] Norm:  
 Yeah.

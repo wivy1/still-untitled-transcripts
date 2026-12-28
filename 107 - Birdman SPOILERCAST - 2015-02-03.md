@@ -41,7 +41,7 @@ Birdman,
 Birdman.
 
 [00:01:34] Will:  
-then we will give you a clear delineation in several minutes. At which point the spoilers will start. We won't give the people who haven't seen the movie and don't want to spoil it a. We won't bone you completely.
+Then we will give you a clear delineation in several minutes. At which point the spoilers will start. We won't give the people who haven't seen the movie and don't want to spoil it a. We won't bone you completely.
 
 [00:01:44] Adam:  
 That chick in The crying game is a man.
@@ -272,7 +272,7 @@ I like La Jetée a lot.
 I never saw La Jetée.
 
 [00:05:52] Adam:  
-La Jetée. Oh, sorry. Is it the pause tangent right here? 12 Monkeys is based on a famous French movie called La Jetée, which. Is only about 25 minutes long.
+La Jetée. Oh, sorry. Is it the pause tangent right here? 12 Monkeys is based on a famous French movie called La Jetée, which is only about 25 minutes long.
 
 [00:05:52] Unknown speaker:  
 Ooh!
@@ -578,7 +578,7 @@ and so there's a lot of tension by design because there can't be lulls. A Birdma
 Theatrical feel, yeah. And to be clear, when we talk about * Children of Men*, which was directed by Alfonso Cuarón, the director of photography of * Children of Men* is the director of photography of * Birdman*. I can’t call up his name in my head right now, but he's a bloody genius. And if you ever get a chance to see some of the behind-the-scenes footage of how they shot the 17-minute shot in * Children of Men*, it's a masterpiece of analog, digital, stunt, every kind of film craft there is comes into achieving that. And I'm sure that when I get the Cinefex about * Birdman*, there's going to be a lot of incredibly innovative rigs and sets and composition and coordination with the actors to be able to pull off this.
 
 [00:12:55] Will:  
-I mean, I have to imagine just the story, storyboarding and previs stuff for this is unbelievable. right?
+I mean, I have to imagine just the story, storyboarding and previs stuff for this is unbelievable. Right?
 
 [00:13:00] Adam:  
 Well, they rehearsed. Apparently, they rehearsed for weeks, and the actors. Actor, it's clear from the press junkets that actors love working with Iñárritu.
@@ -653,7 +653,7 @@ Okay.
 And so it is about the previews for that Broadway show on Broadway and leading up to the opening night.
 
 [00:15:59] Adam:  
-And Zach Galifianakis plays his agent. Ed Norton and Naomi Watts are. Two of the actors, the third actress is her name escapes me.
+And Zach Galifianakis plays his agent. Ed Norton and Naomi Watts are two of the actors, the third actress is her name escapes me.
 
 [00:16:08] Norm:  
 Andrea Gainsborough, who is in Oblivion, she is

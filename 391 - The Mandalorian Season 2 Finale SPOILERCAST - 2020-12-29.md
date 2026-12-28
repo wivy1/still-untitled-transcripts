@@ -134,7 +134,7 @@ Oh, I'm so totally sure. I'm sure that lots of things we see through doorways ar
 and modular and make it and that allows more flexibility and you can see the comfort with them and that.
 
 [00:05:47] Adam:  
-I also really liked the conversation between Burr and Mando in the truck cab because it's also a battle. It's a conversational battle, but Burr is trying to. Get under his skin. He's actually not just trying to do that for that. He's not trolling,
+I also really liked the conversation between Burr and Mando in the truck cab because it's also a battle. It's a conversational battle, but Burr is trying to get under his skin. He's actually not just trying to do that for that. He's not trolling,
 
 [00:06:06] Norm:  
 Yeah.
@@ -539,7 +539,7 @@ and then that leads them all to the bridge where you a couple of revelations. Fi
 is problematic.
 
 [00:24:57] Norm:  
-Is for Bo-Katan, and the creed that she stands by is is that that must be won through battle. So that is laying the groundwork for. The next season, potentially.
+Is for Bo-Katan, and the creed that she stands by is is that that must be won through battle. So that is laying the groundwork for the next season, potentially.
 
 [00:25:11] Joey:  
 I did really like his his he just did not care. About, here, take it. I can see. I don't care about this thing. Like trying to give it to her. She wouldn't have it. Nope.

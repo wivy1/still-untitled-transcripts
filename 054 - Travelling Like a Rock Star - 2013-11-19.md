@@ -146,7 +146,7 @@ Oh my god! Okay,
 I don't
 
 [00:02:12] Will:  
-hold on.
+Hold on.
 
 [00:02:12] Norm:  
 I'm gonna describe it to you.
@@ -179,7 +179,7 @@ Well, it's
 It could be.
 
 [00:02:28] Will:  
-I think it's the. I think that that is a symbol that the world is like wrapped back around on itself, and we're all getting ready to just poof and disappear.
+I think it's the - I think that that is a symbol that the world is like wrapped back around on itself, and we're all getting ready to just poof and disappear.
 
 [00:02:35] Norm:  
 It's the perfect use of Jean Claude Van Damme. It's not like he hasn't been a spokesperson for commercials. There have been commercials. He's known for splits, and there have been like parodies and jokes made of him that he's guesting on, like lighthearted
@@ -224,7 +224,7 @@ That's actually a good compass.
 Handle of the butt in the butt of the handle and a survival kit in there. Not strike any
 
 [00:03:35] Will:  
-waterproof matches.
+Waterproof matches.
 
 [00:03:36] Adam:  
 They're not waterproof.
@@ -242,7 +242,7 @@ That's. That's a little on the nose. It's just
 Like no. That's okay. Let's put it there and we'll just
 
 [00:03:52] Will:  
-leave it there. Nice. So so
+Leave it there. Nice. So so
 
 [00:03:54] Norm:  
 It's it's not even like a sticker. It's it's etched in there.
@@ -584,7 +584,7 @@ It's not. Yeah, it would be rad, but it's not. That's
 Not the case. The
 
 [00:12:23] Adam:  
-buses are unmarked. Last year, when we went out on tour, I was riding in Bob Weir's bus.
+Buses are unmarked. Last year, when we went out on tour, I was riding in Bob Weir's bus.
 
 [00:12:28] Will:  
 Ooh.
@@ -608,7 +608,7 @@ It was terrible. It was just a terrible way to live. So this time I’m, I want 
 30 30 days, 30 kinds of barbecue. 30 days, 30 kinds of barbecue,
 
 [00:13:12] Adam:  
-30 kinds of hot dog, 30 kinds of thrift stores, 30 kinds of. tchotchke shops, pictures. Yeah, I want to just I want to do something.
+30 kinds of hot dog, 30 kinds of thrift stores, 30 kinds of tchotchke shops, pictures. Yeah, I want to just I want to do something.
 
 [00:13:18] Norm:  
 Are there cities that you haven't been to before on this tour that you're kind of excited about getting to.
@@ -656,7 +656,7 @@ Okay.
 Every venue knows its market really well. And so last time we did add a bunch of matinees towards the end because there was a high demand, and the matinees are great. It's actually really fun.
 
 [00:15:11] Norm:  
-I gotta imagine one of the best things about going on tour and doing shows in different cities is seeing the. Theaters that you perform at,
+I gotta imagine one of the best things about going on tour and doing shows in different cities is seeing the theaters that you perform at,
 
 [00:15:17] Adam:  
 Yes,
@@ -734,7 +734,7 @@ You're thinking out loud. Right. To make sure that that the people at home under
 Exactly, but on stage it doesn't work like that. On stage, you are the ringleader, like it or not. You are the ringleader, and they want you to take them on a journey, and it's a different style of thing. So we use the audience as the audience's avatar. We bring up like 13 people on stage in the course of the show, and we play around with them, we mess with their perceptions, we test them against each other in feats of strength, utilizing some physics and some counterintuitive physics as well, and it's really, really, really fun. Like
 
 [00:17:49] Norm:  
-tests of character.
+Tests of character.
 
 [00:17:51] Adam:  
 What's that? Yeah, there is a great test of character bit we have in the show, and we have some real playing around with people's perceptions. And in fact, we have a perceptual gag in the show that we that I've totally updated.
@@ -782,7 +782,7 @@ We can post a link to it. Yeah,
 That was a very interesting deal because Nvidia came to us and asked us to demonstrate the difference between parallel and
 
 [00:20:21] Will:  
-serial
+Serial
 
 [00:20:21] Adam:  
 serial computing, and we decided to do it by making a robot that painted a picture by aiming each paintball like a pixel, and then we built a robot with 1,100 barrels that fired them all at once at a canvas and painted the Mona Lisa, and the crowd was the most interesting part of it. Nvidia still to this day one of our favorite clients we've ever worked with. They were amazing. They kind of really let us run. They gave us all the support that we needed, and we were all ecstatic with the results. The gaming crowd very very different crowd than your normal crowd. Like a real level of aggression from the crowd, but an enjoyable aggression. But there was like a ah.
@@ -830,13 +830,13 @@ No, no, we designed all the stuff. The builds came out of came actually. Out of 
 Okay,
 
 [00:23:12] Adam:  
-up in Marin County, and he's actually just finished refurbishing a bunch of stuff because it's beaten up after 70 shows.
+Up in Marin County, and he's actually just finished refurbishing a bunch of stuff because it's beaten up after 70 shows.
 
 [00:23:20] Will:  
 Yeah, I can imagine
 
 [00:23:20] Adam:  
-touring is really hard on objects
+Touring is really hard on objects
 
 [00:23:23] Will:  
 And people too. I would think. I remember at the end of the tour last year, you guys had planned a big trip, and you were just like, I just want to spend some time at home with the sweatpants on, watching movies.
@@ -878,7 +878,7 @@ Do they? When is that?
 I am looking it up on the internet right now. No, it's like three months ago.
 
 [00:24:04] Adam:  
-We're doing Edmonton, Alberta, Regina, and it is the. Ticket sales in Canada have been stunning. I cannot wait. I will tell you that one of the most enthusiastic audiences we ever encountered, the only audience that ever asked for an encore bow.
+We're doing Edmonton, Alberta, Regina, and it is the - Ticket sales in Canada have been stunning. I cannot wait. I will tell you that one of the most enthusiastic audiences we ever encountered, the only audience that ever asked for an encore bow.
 
 [00:24:20] Norm:  
 Wow.
@@ -1103,7 +1103,7 @@ American franchise, or is it?
 It's an American franchise, but I think they
 
 [00:29:15] Norm:  
-save all the good ones for Canada.
+Save all the good ones for Canada.
 
 [00:29:17] Will:  
 I mean, we stay in Best Westerns when we travel with the dog because you can take the dog in, which tells you what kind of hotel they are in the U.S. But

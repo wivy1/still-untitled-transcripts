@@ -128,7 +128,7 @@ I think that that thing that that in the in our creative in our in the stuff we 
 Yes.
 
 [00:17:12] Adam:  
-But really, all art has always dealt with. The way we want to live. Right. The type of society and culture and world we want to live in, and how we want to live with each other, and the ways in which narratives can help us unpack those visions.
+But really, all art has always dealt with the way we want to live. Right. The type of society and culture and world we want to live in, and how we want to live with each other, and the ways in which narratives can help us unpack those visions.
 
 [00:17:26] Evan Narcisse:  
 Yes, yeah. So, one of the things I've been doing over the last couple of years, and this has been announced, so I can say this. Well, I've been serving as a narrative design consultant on Marvel's Spider-Man Miles Morales, which Insomniac is doing.

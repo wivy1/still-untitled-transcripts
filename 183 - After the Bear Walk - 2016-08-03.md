@@ -281,7 +281,7 @@ No,
 to the very end.
 
 [00:06:53] Adam:  
-At the very end, and I think that was after we tweeted the word roar, and literally, I was. Three feet from the doors to exit the hall, when a girl came up and said, " Are you Adam Savage?" and she figured it out, which was great. But it was the longest we've ever gone - 30 minutes before that happened.
+At the very end, and I think that was after we tweeted the word roar, and literally, I was three feet from the doors to exit the hall, when a girl came up and said, " Are you Adam Savage?" and she figured it out, which was great. But it was the longest we've ever gone - 30 minutes before that happened.
 
 [00:07:12] Will:  
 Well, so the bear it's been in the shop for five months while you're working on it, and it's amazing production value. Like when you see how it's made, but it's kind of a visual pun costume. Like you haven't a little bit of a joke.
@@ -380,7 +380,7 @@ and Danica dragged the Leo dummy all the way to the hall and tried to leave him 
 Oh, I'm sure. Yeah.
 
 [00:09:56] Norm:  
-This is what you don't see in the video is. Adam walks from the hotel, which is a half, like you said a half mile walk. And Joey and I already
+This is what you don't see in the video is Adam walks from the hotel, which is a half, like you said a half mile walk. And Joey and I already
 
 [00:10:03] Will:  
 Wait, you walked in the bear suit?

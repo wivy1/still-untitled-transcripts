@@ -245,7 +245,7 @@ Clearly not understanding what somebody with basically infinite free time and lo
 I think totally
 
 [00:04:18] Will:  
-completely works.
+Completely works.
 
 [00:04:20] Norm:  
 That's the mark of a good movie.
@@ -263,7 +263,7 @@ I once saw. I once was having drinks at the Lone Palm, and they were playing Coo
 Oh no, that that is a good movie
 
 [00:04:33] Adam:  
-without sound.
+Without sound.
 
 [00:04:33] Will:  
 Yeah.
@@ -287,7 +287,7 @@ Totally familiar with it. But you don't need to be familiar with it to watch it 
 It's a fun airplane game to play, also. In those old airplanes.
 
 [00:05:01] Will:  
-watching the movie without the headphones on, yeah, it's great.
+Watching the movie without the headphones on, yeah, it's great.
 
 [00:05:04] Adam:  
 It's great. It was really cool.
@@ -533,7 +533,7 @@ Al Pacino, John Goodman and Ellen Barkin.
 It's actually kind of a good movie,
 
 [00:11:00] Adam:  
-fantastic movie.
+Fantastic movie.
 
 [00:11:02] Will:  
 Yeah,
@@ -671,7 +671,7 @@ Yeah. See, watching not not knowing at all that was, and then become more aware,
 And then I remember a huge blizzard in New York when I was a kid. I was in high school, like 15, 16, and one of those blizzards on the East Coast just shuts everything down.
 
 [00:14:34] Will:  
-Yeah, like you're in the house for a week, and you're boiling water, boiling snow to make water. and all that.
+Yeah, like you're in the house for a week, and you're boiling water, boiling snow to make water and all that.
 
 [00:14:38] Adam:  
 It wasn't that bad, but it was like everything got quiet, and I watched Clockwork Orange, and I remember being like, " Wow, now I love Clockwork Orange, but I always get a little suspicious of people who are like, 'That is my favorite movie.'
@@ -749,7 +749,7 @@ Yeah, and it was. It was gorgeous, and I always forget when I watch Doctor Stran
 It's it is
 
 [00:16:56] Norm:  
-none of his movies have happy endings.
+None of his movies have happy endings.
 
 [00:16:58] Adam:  
 No, well, and so there's a great bit that Hodgman wrote recently that one of the things about Kubrick is that he never gives you what you want ever.
@@ -854,7 +854,7 @@ It's still terrifying.
 It is. Yeah,
 
 [00:20:06] Adam:  
-still totally terrifying. And it.
+Still totally terrifying. And it.
 
 [00:20:10] Will:  
 On two levels because there's a supernatural stuff that's scary, but the Jack Nicholson going mad is I think the just the your dad going crazy and trying to kill you is much much scarier than it was to me when I saw that movie.
@@ -890,7 +890,7 @@ Right, right,
 Right, right. And there is the best thing is that okay, the climax or the central focus of the movie is at Room Room Two Three Seven, and there is a shot that goes on the key, and one guy goes, " Well, if you look at the key and the room, it says, you know, R O O M, and if you rearrange the letters, only thing that you could get with those letters is moon, and so that must be proof that it, that Kubrick faked the moon landing
 
 [00:21:27] Will:  
-these people are really bad at spelling
+These people are really bad at spelling
 
 [00:21:28] Norm:  
 Right? No, it's room number with N O,
@@ -971,7 +971,7 @@ yeah,
 Of the axe coming through and Shelley unhinged and so terrible, awful watching what's happening to her, just the actress having to do this
 
 [00:23:34] Will:  
-over and over and over again,
+Over and over and over again,
 
 [00:23:35] Adam:  
 Over and over and over again. It's terrifying.
@@ -1007,7 +1007,7 @@ Yeah, you know what? Someone was telling me to watch it again recently. I watche
 If you read The Shining, it's the same thing. I mean, the book and the I can't remember specifically, but they diverge and they
 
 [00:24:58] Adam:  
-diverge almost instantly.
+Diverge almost instantly.
 
 [00:24:59] Will:  
 And they're both great, but they
@@ -1160,7 +1160,7 @@ Yes, so that was at LACMA. It's a traveling exhibit.
 Yes,
 
 [00:28:15] Adam:  
-been traveling around the world. It's going somewhere in the over the Atlantic Ocean now, but it's coming back to Toronto, if I remember correctly, later on in the year or next early next year.
+Been traveling around the world. It's going somewhere in the over the Atlantic Ocean now, but it's coming back to Toronto, if I remember correctly, later on in the year or next early next year.
 
 [00:28:26] Norm:  
 I think it was an exhibit that popped up in 2004 in Germany.
@@ -1220,7 +1220,7 @@ Exactly.
 It's linear, but then there are the little passageways
 
 [00:30:22] Will:  
-cut
+Cut
 
 [00:30:22] Adam:  
 through. So I'm very interested to see what they'll do at other places to lay it out because each one engenders a different way of looking at the material.
@@ -1271,7 +1271,7 @@ How many men you lost this day? You know, the march into Russia. How many, how m
 When you got a new pair of
 
 [00:32:31] Adam:  
-boots, it's all. And the card catalog is in the exhibit.
+Boots, it's all. And the card catalog is in the exhibit.
 
 [00:32:34] Norm:  
 Talk about inventory. Right.
@@ -1346,7 +1346,7 @@ I worked on AI.
 Yeah.
 
 [00:33:48] Adam:  
-I had first heard about AI in the Christ in the mid '90s. I heard rumors about AI early '90s. I heard rumors. about AI.
+I had first heard about AI in the Christ in the mid '90s. I heard rumors about AI early '90s. I heard rumors about AI.
 
 [00:33:56] Will:  
 Kubrick's science fiction masterpiece.
@@ -1430,7 +1430,7 @@ Perfect. Yeah.
 Done. So wait, I wanted to go back to oh, so in addition to these script pages and these card catalogs and these the depth of his research, there's also the fact that, and John Landis was saying this when he talked about having met and talked to Kubrick, he was nearly obsessive about saving money, and one of the reasons, from what I've been reading, is because he wanted to he wanted the freedom to shoot 100 takes or to shoot for 200 days if he needed to. So he was a genius at saving money and putting it into continuing to shoot or Using the insurance policy for the film to keep adding more days to the shooting schedule, and he famously owned a lot of his own camera equipment. So he owned that Mitchell that they shot Barry Lyndon on. In the exhibit are his whole collection of these beautiful Schneider lenses and Arriflex mini 35 millimeter cameras and the you know all of the pieces that he utilized because he was a real techno geek at the same time as being this incredible [unclear: alternative]
 
 [00:36:32] Norm:  
-fascinated by technology.
+Fascinated by technology.
 
 [00:36:34] Adam:  
 Yeah, yeah, and famously hiring Garrett Brown to use the Steadicam for all those amazing shots in The Shining.
@@ -1544,7 +1544,7 @@ Yeah,
 We should. I'd like to watch that too because honestly, I remember the transfer I saw feeling quite, quite muted.
 
 [00:39:17] Will:  
-If the one that I have that and I bought that in that first Kubrick box set, the white one with 2001 and all the other, and that move that set was like half good transfers and half really garbage transfers. And Barry Lyndon got the and I think Full Metal Jacket also, which was a Full Metal Jacket was a weird framing as I remember. It's like a full frame. kind of tall
+If the one that I have that and I bought that in that first Kubrick box set, the white one with 2001 and all the other, and that move that set was like half good transfers and half really garbage transfers. And Barry Lyndon got the and I think Full Metal Jacket also, which was a Full Metal Jacket was a weird framing as I remember. It's like a full frame, kind of tall
 
 [00:39:36] Adam:  
 There's a endless amount of internet debate about Stanley's preferred aspect ratio for all of his movies.

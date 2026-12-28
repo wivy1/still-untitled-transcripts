@@ -272,7 +272,7 @@ Dragon. I mean, that they're
 historical.
 
 [00:19:40] Norm:  
-Yes, and there was a whole delay. I mean, two weeks ago, you were getting ready, Adam, to do a. Live stream with Discovery, watching a launch. Of course, as we all know now, because through the weather, it was pushed to Saturday, and then it went off without a hitch.
+Yes, and there was a whole delay. I mean, two weeks ago, you were getting ready, Adam, to do a live stream with Discovery, watching a launch. Of course, as we all know now, because through the weather, it was pushed to Saturday, and then it went off without a hitch.
 
 [00:19:56] Adam:  
 Saturday launch worked.

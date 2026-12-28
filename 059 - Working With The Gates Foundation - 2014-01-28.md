@@ -128,7 +128,7 @@ Is that a band?
 It’s a band that -
 
 [00:01:49] Adam:  
-sounds like it could be a movie by Wong Kar-wai.
+Sounds like it could be a movie by Wong Kar-wai.
 
 [00:01:52] Norm:  
 It's a band from Atlanta.
@@ -149,7 +149,7 @@ They were
 What, like mid 2000s, early
 
 [00:02:04] Norm:  
-early 2000s,
+Early 2000s,
 
 [00:02:05] Adam:  
 Yes,
@@ -287,7 +287,7 @@ So out of all the windows, you see this gorgeous views of the Space Needle and t
 Did you take the monorail there?
 
 [00:06:30] Adam:  
-No, no, we were driven. We drove. there.
+No, no, we were driven. We drove there.
 
 [00:06:32] Will:  
 You can take the monorail.
@@ -545,7 +545,7 @@ And it was look, I have some insight into this. I know what it's like to walk in
 Yeah,
 
 [00:15:40] Adam:  
-being in that position, and I know enough to know that it's 10 times that for Bill and Melinda that they get out of their car and they go and do something and they got to put a face on to meet the faces that they'll meet. They got to deal with this thing and they got to deal with the fact that everyone in the room is thinking about the fact that they're there and
+Being in that position, and I know enough to know that it's 10 times that for Bill and Melinda that they get out of their car and they go and do something and they got to put a face on to meet the faces that they'll meet. They got to deal with this thing and they got to deal with the fact that everyone in the room is thinking about the fact that they're there and
 
 [00:15:56] Will:  
 They all want something. Like yeah,

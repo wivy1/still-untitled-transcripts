@@ -392,7 +392,7 @@ And it is so. Let's also to talk about a central point in the book. Going clear,
 there's something powerful there.
 
 [00:09:35] Adam:  
-There's something powerful there, and you'd be a you'd be mistaken to just say ah what an idiot and what a bunch of idiots like that's not how this works, and it's not like they're all charlatans either necessarily. Cults are full of people who are. Actually, well-meaning and really believe in the material. It's just when they get together, they form something that wants to eat more people and has perhaps different goals than the individuals within.
+There's something powerful there, and you'd be a you'd be mistaken to just say ah what an idiot and what a bunch of idiots like that's not how this works, and it's not like they're all charlatans either necessarily. Cults are full of people who are actually, well-meaning and really believe in the material. It's just when they get together, they form something that wants to eat more people and has perhaps different goals than the individuals within.
 
 [00:09:56] Norm:  
 Right. The hive mind and the feeling of loss of individuality. The most striking thing is, as someone who's not a part of that group, it's tough to imagine yourself because you are an outsider. How can you stay decades and not know about these things and even suffer the abuses that, like you asked about,

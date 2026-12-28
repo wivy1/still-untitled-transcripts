@@ -1016,7 +1016,7 @@ Yeah, everything they say should be clever,
 And everything should be like, " Oh, that was." That was really well written, or I got a chill from that
 
 [00:20:36] Adam:  
-having having you know just having the tiniest limited experience I have with writing stuff and then producing it. I get the feeling sometimes in these movies that early on in the process somebody writes down something thinking we're going to fix that later, we're going to refine that later, and then it doesn't get refined, and you end up feeling like a good chunk, maybe 10% of the script just feels like a first run.
+Having having you know just having the tiniest limited experience I have with writing stuff and then producing it. I get the feeling sometimes in these movies that early on in the process somebody writes down something thinking we're going to fix that later, we're going to refine that later, and then it doesn't get refined, and you end up feeling like a good chunk, maybe 10% of the script just feels like a first run.
 
 [00:21:01] Will:  
 Well, or they leave you leave the line in that is specifically there so that they can say well this scene's a little bit long we need to cut this you know this doesn't add anything and then nobody ever complains about it.
@@ -1076,7 +1076,7 @@ I like that movie too.
 I went and saw it twice in the theater. My review of it was Superman loves you. I mean, that like the movie itself has respect for you and like
 
 [00:22:22] Norm:  
-loves Donner. Superman loves Donner more. than you.
+Loves Donner. Superman loves Donner more than you.
 
 [00:22:24] Will:  
 But I love.
@@ -1352,7 +1352,7 @@ So wait now we were on I derailed with the record albums but we should get back 
 Superman.
 
 [00:27:12] Adam:  
-summer blockbusters
+Summer blockbusters
 
 [00:27:14] Will:  
 Yes
@@ -1382,7 +1382,7 @@ No, David Goyer, the writer.
 Okay,
 
 [00:27:33] Adam:  
-nicely done.
+Nicely done.
 
 [00:27:35] Will:  
 It's just one of those movies that even though that final climactic battle is way too long, way longer than it should be
@@ -1436,7 +1436,7 @@ Yeah, awesome.
 And starring Tom Cruise, as we all know, and the apocryphal story is that in all Tom Cruise's movies, he has to be running really fast because he's a great runner. He loves running in movies. Like I think Will Smith, the movie
 
 [00:28:32] Will:  
-actor,
+Actor,
 
 [00:28:32] Norm:  
 And Tom Cruise, they both. Do a lot of running, in movies.

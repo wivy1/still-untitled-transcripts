@@ -83,13 +83,13 @@ Mothra is the best.
 Mothra is totally the best.
 
 [00:01:52] Norm:  
-I mean, just like a. The furry giant furry monster.
+I mean, just like a - The furry giant furry monster.
 
 [00:01:55] Adam:  
 Don't get me wrong. I always loved Mechagodzilla.
 
 [00:01:57] Will:  
-Mechagodzilla. is pretty good.
+Mechagodzilla is pretty good.
 
 [00:01:58] Norm:  
 What was the origin of Mechagodzilla? Was it alien or human?
@@ -155,7 +155,7 @@ It's very specific.
 But what were the creature movies that you loved growing up and what about you know the prosthetics and the makeup stuff because you know you work with Frank to do your Ackbar.
 
 [00:02:48] Adam:  
-Yeah, Frank Ippolito did the Ackbar, and so I you know that was really fun to work with him on that because. I haven't. I've commissioned a lot of different things over time, but that was the first real movie quality prosthetic. I mean, it wasn't glued to my face; I wore it over. my head.
+Yeah, Frank Ippolito did the Ackbar, and so I you know that was really fun to work with him on that because. I haven't. I've commissioned a lot of different things over time, but that was the first real movie quality prosthetic. I mean, it wasn't glued to my face; I wore it over my head.
 
 [00:03:09] Will:  
 Could have glued it to your face.
@@ -320,7 +320,7 @@ Was he in makeup?
 Oh, that's Doug Jones. Wow, I didn't know that
 
 [00:08:17] Norm:  
-He actually did the voice for the second. one.
+He actually did the voice for the second one.
 
 [00:08:18] Adam:  
 He did the voice for the second one.
@@ -398,7 +398,7 @@ Well, and the other benefit. Oh, sorry. I was just saying the other benefit of h
 Yes,
 
 [00:12:51] Will:  
-rather than to their imagination or a tennis ball on a stick or whatever it ends up being. That's the placeholder.
+Rather than to their imagination or a tennis ball on a stick or whatever it ends up being. That's the placeholder.
 
 [00:12:56] Adam:  
 Precisely, precisely. So I grew up with Star Wars. I grew up with the Thing, Raiders of the Lost Ark. But I also grew up with the channel that played it was W O R Channel Nine in New York in the tri-state area, and they would a couple times a year have Monster Week, and Monster Week was always just it was after you got home from school there was the 4:30 movie Monster Week. I think that's what it was, and they would play Japanese monster films every day. So there was like, there's one that includes all the monsters, and then there's Planet X, and then there's Godzilla versus Mothra, Godzilla versus King Kong, et cetera. And so I just grew up watching those every year as often as they were on because they're just never not awesome.

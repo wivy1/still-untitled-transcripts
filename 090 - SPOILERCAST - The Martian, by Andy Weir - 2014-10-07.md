@@ -203,7 +203,7 @@ I want to talk about the audiobook in terms of how this, as people are movie fan
 Okay. So
 
 [00:05:14] Norm:  
-broad strokes.
+Broad strokes.
 
 [00:05:15] Adam:  
 Let's talk about the book. The broad strokes are: it's an American astronaut stranded on Mars.
@@ -326,7 +326,7 @@ Even when halfway through the book, they actually cut to third person and you st
 That was a big twist, like when they jump to the NASA perspective,
 
 [00:08:31] Adam:  
-jump to NASA.
+Jump to NASA.
 
 [00:08:31] Norm:  
 That's weird. What's going on?
@@ -344,7 +344,7 @@ Yeah.
 Very, and then suddenly you got a very, and then he experiments with different ways of formatting the chapters,
 
 [00:08:40] Adam:  
-And even goes to. Even more distant third person to talk to you about the manufacturing of parts of the habitat that he's in that will fail, called the hab.
+And even goes to even more distant third person to talk to you about the manufacturing of parts of the habitat that he's in that will fail, called the hab.
 
 [00:08:40] Will:  
 Right.
@@ -359,7 +359,7 @@ The seam breaks, there's a and it's interesting because it's the kind of thing y
 Yeah.
 
 [00:08:51] Will:  
-tragic failures.
+Tragic failures.
 
 [00:08:51] Adam:  
 Right.
@@ -380,7 +380,7 @@ It's really amazing, and because it's all he even shows his math and it's never 
 Like talking about the calories,
 
 [00:09:45] Adam:  
-calories, right? He's like he has enough food for 400 days, but he has to survive for at least 950 days if he's going to wait until the other crew comes back to the
+Calories, right? He's like he has enough food for 400 days, but he has to survive for at least 950 days if he's going to wait until the other crew comes back to the
 
 [00:09:54] Will:  
 Next mission.
@@ -419,7 +419,7 @@ So in the fiction, he's a engineer. Yes. Multiple roles on a ship.
 Right. They’re sending on a multi-year Mars mission. They make sure that every crew member does double duty at least. And so he is both the botanist and the
 
 [00:11:06] Will:  
-seems like the handyman,
+Seems like the handyman,
 
 [00:11:06] Adam:  
 The materials engineer. Yeah. And both of those turn out to be critical to his survival.
@@ -446,7 +446,7 @@ Eight month journey. And NASA is late in informing them that their crewman is st
 With a
 
 [00:12:01] Will:  
-emoticon boobies.
+Emoticon boobies.
 
 [00:12:03] Norm:  
 Yeah, yeah. Now that's the one thing that I thought in terms of the writing. It's his first book.
@@ -512,7 +512,7 @@ Also, there was a convention he did when he cuts to the third person, it's to sh
 Which is a fantastic like
 
 [00:13:39] Adam:  
-way of giving you the scale and the scope of the way people, and that's really what the book does beautifully: is describe the scale and the scope of NASA's mission and how the people within it understand their roles,
+Way of giving you the scale and the scope of the way people, and that's really what the book does beautifully: is describe the scale and the scope of NASA's mission and how the people within it understand their roles,
 
 [00:13:51] Norm:  
 The organizational behavior, logistics. So you have the culture of NASA, which isn't perfect. There are just real people  too,
@@ -599,7 +599,7 @@ And then also stuff to plant. Like they, it was happening over Thanksgiving, so 
 Yeah.
 
 [00:16:20] Will:  
-ship some potatoes out. He's like, " Well,
+Ship some potatoes out. He's like, " Well,
 
 [00:16:21] Adam:  
 He was able to use those to make some extra calories."
@@ -620,13 +620,13 @@ Is an endless backbreaking operation of moving
 Yeah.
 
 [00:16:43] Adam:  
-hundreds of trips of Martian soil, wetting it down, combining it, and doubling it with the soil he's already growing to get the bacterial growth. And he's going to grow in a way that you wouldn't ever farm because it'll deplete the soil. But all he needs is a you know a
+Hundreds of trips of Martian soil, wetting it down, combining it, and doubling it with the soil he's already growing to get the bacterial growth. And he's going to grow in a way that you wouldn't ever farm because it'll deplete the soil. But all he needs is a you know a
 
 [00:17:03] Will:  
 You need two years.
 
 [00:17:03] Adam:  
-few hundred thousand  calories.
+Few hundred thousand  calories.
 
 [00:17:04] Norm:  
 Martian soil, then like a little bit of earth soil, then his own you know bacteria
@@ -662,7 +662,7 @@ As quickly as they could.
 Well, oh, I see. Like, see if they
 
 [00:18:00] Will:  
-would have known he was alive six hours after the ship took off.
+Would have known he was alive six hours after the ship took off.
 
 [00:18:04] Adam:  
 It's a smaller.
@@ -677,7 +677,7 @@ Yeah,
 It's a
 
 [00:18:07] Adam:  
-pretty nitty pick.
+Pretty nitty pick.
 
 [00:18:08] Will:  
 But the interesting thing about it is him not realizing that they know he's alive, and they don't realize he's alive, and then they figure it out, and then they have to kind of deconstruct what he's doing,
@@ -707,7 +707,7 @@ Right, so every time he solves a problem, the ingenious way in which he does it 
 Clubs of people, right, on forums trying to decipher because it's all public imagery, and they're all problem solving with him,
 
 [00:19:05] Adam:  
-rooting for him. Really, I also found that incredibly moving.
+Rooting for him. Really, I also found that incredibly moving.
 
 [00:19:08] Norm:  
 And NASA
@@ -755,7 +755,7 @@ It's not hard science fiction.
 No, it's and the only bit, the only
 
 [00:20:07] Will:  
-bit that he It is actually.
+Bit that he It is actually.
 
 [00:20:08] Adam:  
 Doesn't quite explain is he talks about the EVA suits now being pretty trivial to move around in.
@@ -785,7 +785,7 @@ You've seen one. Well, I mean, but there's work going on at NASA right now towar
 Absolutely. So he posits that that's been perfected, and you can get in and out of an EVA suit in 10 minutes
 
 [00:20:41] Will:  
-yourself
+Yourself
 
 [00:20:41] Norm:  
 By yourself.
@@ -827,7 +827,7 @@ Yeah.
 Those seem like a little. The fact that you have interior space, and
 
 [00:21:16] Adam:  
-again, though, when he's talking about it, remember he says it takes 250 seconds to get through to drill a hole, each hole through the fiberglass shell, which means it's got to be. Dimensionally super thick at the same time as it's lightweight, so it's layers of carbon fiber and some filler in order to be able to maintain an atmosphere. Right.
+Again, though, when he's talking about it, remember he says it takes 250 seconds to get through to drill a hole, each hole through the fiberglass shell, which means it's got to be. Dimensionally super thick at the same time as it's lightweight, so it's layers of carbon fiber and some filler in order to be able to maintain an atmosphere. Right.
 
 [00:21:39] Norm:  
 I think that from a mission standpoint, I know you need for the story, and they're at the point where they can build habitats on Mars, which is amazing. But sending two rovers per mission.
@@ -968,7 +968,7 @@ To use the currently returning crew’s acceleration speed to do a gravity assis
 Because they don't have to stop and
 
 [00:25:16] Adam:  
-start again. But there's a bit of a mutiny, and the mutiny is announced. By the Hermes three, Ares three, the Hermes ship or the Ares three crew, sending a missive to NASA saying, " Rich Parnell is a steely-eyed rocket man." Well, that's the point at which I got a little teary. I was like, "
+Start again. But there's a bit of a mutiny, and the mutiny is announced. By the Hermes three, Ares three, the Hermes ship or the Ares three crew, sending a missive to NASA saying, " Rich Parnell is a steely-eyed rocket man." Well, that's the point at which I got a little teary. I was like, "
 
 [00:25:37] Will:  
 That's awesome." Well, and then there's a moment. There's a moment as the Hermes is coming into Earth where.
@@ -1034,7 +1034,7 @@ Yeah.
 Yeah. Yeah.
 
 [00:27:08] Norm:  
-That's a. They - It's only there for half a chapter.
+That's a - They - It's only there for half a chapter.
 
 [00:27:11] Will:  
 It's a sentence. It's like one sentence.
@@ -1100,19 +1100,19 @@ It’s a great choice.
 They would have to get rid of the dude who doesn't get laid. Bit at the end,
 
 [00:28:32] Adam:  
-funniest bit. That's hilarious. Scott is a perfect choice for this. He really understands the drama of space and has worked with it a bunch. I know that Prometheus has mixed reviews, but Ridley Scott really is an amazing, amazing director. And I found myself listening to it the second time, knowing that it's being developed, thinking about you have to cut a whole bunch. You have to chop a whole bunch of action out of this film,
+Funniest bit. That's hilarious. Scott is a perfect choice for this. He really understands the drama of space and has worked with it a bunch. I know that Prometheus has mixed reviews, but Ridley Scott really is an amazing, amazing director. And I found myself listening to it the second time, knowing that it's being developed, thinking about you have to cut a whole bunch. You have to chop a whole bunch of action out of this film,
 
 [00:29:03] Will:  
 But so much of it happens in his head. I think you just remove the number of disasters on Mars, cut those down, and
 
 [00:29:11] Norm:  
-less exposition and more showing.
+Less exposition and more showing.
 
 [00:29:13] Will:  
 And
 
 [00:29:13] Adam:  
-less exposition, more showing. It can't be total voiceover. So my guess is that where the book spends about 80% of its time in Watney's journals, if not a little more, but
+Less exposition, more showing. It can't be total voiceover. So my guess is that where the book spends about 80% of its time in Watney's journals, if not a little more, but
 
 [00:29:26] Will:  
 I think that's pretty accurate.
@@ -1139,7 +1139,7 @@ Like, if all of a sudden the airlock just blows off for no reason, the hab depre
 I wish. Right now, more than almost anything else, I want to see the art department's pre-production design for the
 
 [00:30:02] Norm:  
-rover, the trailer and the rover,
+Rover, the trailer and the rover,
 
 [00:30:04] Adam:  
 the trailers, the hab, the terrain, the filling it up with the Pathfinder, filling the second rover with the oxygenator and the water tanks, all of that stuff.
@@ -1154,7 +1154,7 @@ So I'll tell you that compressed. See, there's a thing about the book is that yo
 So in the
 
 [00:30:48] Adam:  
-end, I frankly just  really finish -
+End, I frankly just  really finish -
 
 [00:30:49] Will:  
 Yeah,
@@ -1208,7 +1208,7 @@ And so, right there's entire. I mean, a good 20% of the book is him just talking
 Yeah.
 
 [00:32:18] Adam:  
-chucked in a 160 page screenplay.
+Chucked in a 160 page screenplay.
 
 [00:32:31] Norm:  
 I also think the ending.
@@ -1229,7 +1229,7 @@ And I love Gravity, but realistic,
 Yeah.
 
 [00:32:37] Adam:  
-unlike Gravity.
+Unlike Gravity.
 
 [00:32:42] Norm:  
 And I think the ending is going to need some epilogue or something more than how the book ends.
@@ -1286,7 +1286,7 @@ No, 3,200 kilometers.
 1,600 miles. He has to get up in the morning, pack up 27 presumably large solar panels,
 
 [00:35:44] Adam:  
-half a meter, half a square meter each.
+Half a meter, half a square meter each.
 
 [00:35:46] Will:  
 Yeah, put them on the side of the rover and the trailer.
@@ -1295,7 +1295,7 @@ Yeah, put them on the side of the rover and the trailer.
 Stack them and
 
 [00:35:50] Will:  
-stack them. Yeah, get everything ready to go. That that is preceded and posteated by EVA taking off his suit, folding in his bedroom that he built just so he could stand up while he's on this trip without a spacesuit on.
+Stack them. Yeah, get everything ready to go. That that is preceded and posteated by EVA taking off his suit, folding in his bedroom that he built just so he could stand up while he's on this trip without a spacesuit on.
 
 [00:36:03] Adam:  
 Then has to bring into the airlock and fold up and put back in his rover every single day for 95 days
@@ -1316,7 +1316,7 @@ He’s eating not just a potato; he's eating like five or six a day.
 Yeah, a lot of potatoes.
 
 [00:36:23] Adam:  
-cal calories, the category,
+Cal calories, the category,
 
 [00:36:24] Will:  
 250 calories each, and he wants to get  1,200.
@@ -1400,7 +1400,7 @@ No, no, earlier
 Than that. Before that,
 
 [00:38:00] Adam:  
-earlier than that, there was one where they literally just stopped talking to NASA for a couple of days.
+Earlier than that, there was one where they literally just stopped talking to NASA for a couple of days.
 
 [00:38:04] Will:  
 Oh, on Skylab, they just turned off the radio and were like, " We're taking a vacation. We'll talk to you in a few days." And then those guys never went to space again.
@@ -1457,7 +1457,7 @@ Wow! Oh yeah! Well, because you think about it, he's on this. He's on Mars. You'
 In the hab, he'll you can.
 
 [00:39:24] Adam:  
-Karl Urban is, and if you don't know who Karl Urban is, he played Judge Dredd without ever taking his helmet off in Dredd 3D. He also. plays the nephew of King Theoden from the Two Towers. He also plays Bones in the Star Trek movies. You've seen him in a million. He also plays the Russian villain in the Second Bourne films. You've seen him in a million things.
+Karl Urban is, and if you don't know who Karl Urban is, he played Judge Dredd without ever taking his helmet off in Dredd 3D. He also plays the nephew of King Theoden from the Two Towers. He also plays Bones in the Star Trek movies. You've seen him in a million. He also plays the Russian villain in the Second Bourne films. You've seen him in a million things.
 
 [00:39:44] Will:  
 Was he in Terminator or something too?
@@ -1784,7 +1784,7 @@ I really think we've talked about it  enough.
 I feel like we've covered it. You should. Okay, you shouldn't have listened to this if you haven't read the book yet. But you'll still
 
 [00:44:00] Adam:  
-enjoy the spit out of it.
+Enjoy the spit out of it.
 
 [00:44:01] Will:  
 It's really good.

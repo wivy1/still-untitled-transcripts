@@ -44,7 +44,7 @@ So much money.
 Well, is that the important part, Norm?
 
 [00:00:32] Adam:  
-The important part is the spoiler alert about Star Wars. is that it’s good.
+The important part is the spoiler alert about Star Wars is that it’s good.
 
 [00:00:37] Norm:  
 If you haven't seen Star Wars: The Force Awakens, don't listen to this podcast yet. Did

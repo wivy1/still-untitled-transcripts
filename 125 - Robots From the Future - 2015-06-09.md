@@ -263,7 +263,7 @@ even if you are gonna try to avoid spoilers and don't want to watch the trailer 
 Oh, as if shot by one of the astronauts.
 
 [00:08:52] Norm:  
-Yes, like here is a tour. Here is Mark Watney giving you the tour of their spaceship and introducing you to the crew with the social media. You know, the tagging that goes along with that, which is it's fantastic, and that. Isn't going to be part of the movie, I think. So that's you can watch.
+Yes, like here is a tour. Here is Mark Watney giving you the tour of their spaceship and introducing you to the crew with the social media. You know, the tagging that goes along with that, which is it's fantastic, and that isn't going to be part of the movie, I think. So that's you can watch.
 
 [00:09:08] Will:  
 Yeah, that stuff looks amazing.

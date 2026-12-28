@@ -218,7 +218,7 @@ Well, you went to Chicago, right?
 presumably, yeah, twice. You listened while traveling, and you were.
 
 [00:05:37] Adam:  
-This has been a slam bang four days, five days, because I, at the end of last year, on for my favorite things, one of the things was the Center for Policing Equity, a wonderful organization that has now put me on their board of directors. Oh, which is super exciting, and we held a friendraiser here at the cave on Wednesday night, and then a dinner at my house, which was really, really. Invigorating and inspiring, and an amazing group of people. And then I got on a plane in the middle of the night and flew to Sundance, Utah, to do a corporate appearance.
+This has been a slam bang four days, five days, because I, at the end of last year, on for my favorite things, one of the things was the Center for Policing Equity, a wonderful organization that has now put me on their board of directors. Oh, which is super exciting, and we held a friendraiser here at the cave on Wednesday night, and then a dinner at my house, which was really, really invigorating and inspiring, and an amazing group of people. And then I got on a plane in the middle of the night and flew to Sundance, Utah, to do a corporate appearance.
 
 [00:06:13] Will:  
 Wow!
@@ -557,7 +557,7 @@ And then a bunch of the cast of Umbrella Academy were wandering around.
 Oh, that's awesome!
 
 [00:15:45] Adam:  
-And everyone was lovely. Again, it's funny. I feel we've been doing cons for well over a decade, and yet still I'm sort of learning how sometimes the attitude of the con changes the attitude of all of the aspects of. My experience going there from behind the scenes. So when you have these really restrictive cons, the green rooms tend to be these sequestered spaces where everyone kind of gets in and there's it's very flagged off to a certain extent. This one totally the opposite. The green room was just a wonderful free for all, and everyone was kind of hanging out, and it felt very collegial.
+And everyone was lovely. Again, it's funny. I feel we've been doing cons for well over a decade, and yet still I'm sort of learning how sometimes the attitude of the con changes the attitude of all of the aspects of my experience going there from behind the scenes. So when you have these really restrictive cons, the green rooms tend to be these sequestered spaces where everyone kind of gets in and there's it's very flagged off to a certain extent. This one totally the opposite. The green room was just a wonderful free for all, and everyone was kind of hanging out, and it felt very collegial.
 
 [00:16:21] Norm:  
 And a good energy there translates to good energy on the floor and in the panels.

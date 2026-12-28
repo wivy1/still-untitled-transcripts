@@ -371,7 +371,7 @@ I went to a couple of schools. I went to Boys and Girls Club. I went to the loca
 Oh wow!
 
 [00:09:40] Adam:  
-And. Under the guidance of Ian Charnas, this place is amazing. So you know how I've said like every shop is a philosophy.
+And under the guidance of Ian Charnas, this place is amazing. So you know how I've said like every shop is a philosophy.
 
 [00:09:40] Will:  
 Yeah.

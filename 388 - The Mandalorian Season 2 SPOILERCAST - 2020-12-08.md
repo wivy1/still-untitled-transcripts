@@ -134,7 +134,7 @@ Yeah. Oh man, I really want to ask them. I want to sit down with Filoni for a da
 Huh.
 
 [00:08:49] Adam:  
-Way back during Episode One, he talked about that switch, about that like learning how he wanted to. Guide the visual look and how these paintings worked out, and I feel like this is such a. There's been so many years, and we've seen so much maturation. It's an uncommonly gorgeous show.
+Way back during Episode One, he talked about that switch, about that like learning how he wanted to guide the visual look and how these paintings worked out, and I feel like this is such a. There's been so many years, and we've seen so much maturation. It's an uncommonly gorgeous show.
 
 [00:09:06] Norm:  
 There's a thing that I know we're getting a little behind, maybe in terms of the episodes, but there's a podcast where the editors of the first season. So, some of the interesting things is it was a team of editors that worked on the first season of the Mandalorian. They had ever all their eight episodes in one essentially project file, and so they were working off of an Avid editing machine, system where they could pull shots and know and see the other sequences essentially from the other editors working on their edits.
@@ -815,7 +815,7 @@ The myth, the evolving myth of the Mandalorians that we're being privy to with B
 Yeah, and that's going to be. I mean, maybe that's one of those things of like Pascal was like, really, and they're like, trust us. Three seasons in, you'll be taking it off for cocktail parties.
 
 [00:50:09] Norm:  
-I would love for his if they were to do that for his personality to be very. Different, a confidence to be removed or something.
+I would love for his if they were to do that for his personality to be very different, a confidence to be removed or something.
 
 [00:50:16] Joey:  
 Right.

@@ -185,7 +185,7 @@ Yes, they were moved into that category, but they also bounced around all over t
 Yeah,
 
 [00:04:05] Sam Farrell:  
-I should give a plug for WGBH here because Nova is also produced by WGBH, and it's a great pleasure to work for. The flagship public television station, and that's.
+I should give a plug for WGBH here because Nova is also produced by WGBH, and it's a great pleasure to work for the flagship public television station, and that's.
 
 [00:04:16] Adam:  
 I grew up watching WGBH. I even knew. As Sam was surprised that it stands for Great Blue Hill.

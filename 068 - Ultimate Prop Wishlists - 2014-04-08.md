@@ -26,7 +26,7 @@ And I'm Norm.
 Uh, Good
 
 [00:00:09] Adam:  
-morning, or good afternoon,
+Morning, or good afternoon,
 
 [00:00:13] Will:  
 Or good night, or
@@ -38,7 +38,7 @@ Good night.
 I don't see you later. Good
 
 [00:00:16] Will:  
-night, good night, and good luck. We'll see you guys later.
+Night, good night, and good luck. We'll see you guys later.
 
 [00:00:17] Adam:  
 Thanks, everybody.
@@ -47,7 +47,7 @@ Thanks, everybody.
 Jim Carrey,
 
 [00:00:18] Adam:  
-shortest podcast ever.
+Shortest podcast ever.
 
 [00:00:18] Will:  
 Yeah, that was a good show. I remember. Remember when we said hello? That was so good. So good.
@@ -167,7 +167,7 @@ He's an anomaly statistically. Oh
 Yeah, he's a
 
 [00:02:27] Norm:  
-black astrophysicist.
+Black astrophysicist.
 
 [00:02:28] Adam:  
 He actually was telling me he got some crap at one conference he had he was leading because they had no women, and he was like I can't even remember the number, but he told me exactly how many black astrophysicists there were, and it is a very small two-digit number. And he goes, " So please don't give me shit about diversity here."
@@ -422,7 +422,7 @@ That one of the interpretations of Ferris Bueller's Day Off is that it's all in 
 Cameron, the mopey older,
 
 [00:10:34] Adam:  
-uh huh.
+Uh huh.
 
 [00:10:34] Will:  
 Wow.
@@ -590,7 +590,7 @@ Like so. So
 We this we had some people commenting that they wanted to hear more about it, but also the prop wish list.
 
 [00:13:03] Will:  
-We'll do a. We should do it. At some point, we should do a video with like that and a couple of other small like things that maybe don't have a lot of depth.
+We'll do a - We should do it. At some point, we should do a video with like that and a couple of other small like things that maybe don't have a lot of depth.
 
 [00:13:09] Norm:  
 But the idea was that yeah, as I was holding it, we were talking about what are the things that are on your all time wish list for props from movies or TV shows to own.
@@ -635,7 +635,7 @@ Yeah. Wearables and a third was Sets or miniatures,
 Interesting.
 
 [00:13:23] Norm:  
-set props and miniatures.
+Set props and miniatures.
 
 [00:14:00] Adam:  
 Yeah, yeah, or models.
@@ -860,7 +860,7 @@ Oh! Oh, really? Oh, at the
 There's an
 
 [00:17:54] Adam:  
-exhibit in San Jose.
+Exhibit in San Jose.
 
 [00:17:56] Norm:  
 Have you been to the exhibit?
@@ -995,7 +995,7 @@ So that wasn't the most common one they used. To the and I actually have some sh
 That’s okay. Yeah, that that’s
 
 [00:20:55] Adam:  
-hard to beat.
+Hard to beat.
 
 [00:20:55] Will:  
 Get rid of your coffee table for that.
@@ -1136,7 +1136,7 @@ It’s an amazing little machine. An Enigma, cryptography machine, German Enigma
 Did you know about the Enigma emulator on Kickstarter right now?
 
 [00:25:20] Adam:  
-Not only did I know about it, I immediately put in my. I want to be one of the highest level funders. I want the complete finished box.
+Not only did I know about it, I immediately put in my - I want to be one of the highest level funders. I want the complete finished box.
 
 [00:25:28] Will:  
 You’re ready to go.
@@ -1172,7 +1172,7 @@ price.
 Seems like a reasonable price
 
 [00:26:00] Adam:  
-since the Enigma movie came out with Kate Winslet.
+Since the Enigma movie came out with Kate Winslet.
 
 [00:26:02] Will:  
 Oh yeah,
@@ -1184,10 +1184,10 @@ And then just more interest in that kind of old stuff. They’re more now. I’d
 And old -
 
 [00:26:21] Will:  
-ejection seats.
+Ejection seats.
 
 [00:26:21] Adam:  
-old cray memory.
+Old cray memory.
 
 [00:26:23] Norm:  
 And to be clear, we don't need the original. We're not about talking about owning the original prop or the original object, but a replica of something emblematic of that.
@@ -1259,7 +1259,7 @@ Yeah, it’s true.
 Things that you can Put on your desk.
 
 [00:28:44] Adam:  
-I mean, that's the problem for me. Why I've never made an Ark of the Covenant because it's giant and it's just it's way. There's literally nowhere I could put it in here. I achieved the Terminator last year. I definitely want a. Well, there’s also furniture, right? I mean, I’m. I’m. We’re going to do a build on this.
+I mean, that's the problem for me. Why I've never made an Ark of the Covenant because it's giant and it's just it's way. There's literally nowhere I could put it in here. I achieved the Terminator last year. I definitely want a - Well, there’s also furniture, right? I mean, I’m. I’m. We’re going to do a build on this.
 
 [00:28:52] Will:  
 Yeah,
@@ -1277,7 +1277,7 @@ That’s going to happen, and that’s going to happen on.
 camera. And you’re doing the TOS one. I see. I would go with the Picard.
 
 [00:29:14] Adam:  
-Oh, Picard is cool. because it is cool.
+Oh, Picard is cool because it is cool.
 
 [00:29:16] Will:  
 No, no, it's so ugly. It's so ugly. It rolls back into cool.
@@ -1346,13 +1346,13 @@ I’m not going to touch that.
 Anyway, I bet you could get the broken pieces for less than
 
 [00:30:52] Norm:  
-slightly used.
+Slightly used.
 
 [00:30:53] Will:  
 Yeah,
 
 [00:30:53] Adam:  
-slightly used. Right. It's the Middle Earth Craigslist.
+Slightly used. Right. It's the Middle Earth Craigslist.
 
 [00:30:57] Will:  
 You get that in the and the stump, right? You put them next to each other in a little case.
@@ -1424,7 +1424,7 @@ Yeah. We talked to when we were at Houston last year. We talked to one of the gu
 Yeah.
 
 [00:32:17] Will:  
-pool for the pool
+Pool for the pool
 
 [00:32:19] Adam:  
 Yeah.
@@ -1460,10 +1460,10 @@ Right.
 Send us four or five swatches and let us find some people who want to try and resuscitate the materials or laser scan them in order to, you know,
 
 [00:33:07] Will:  
-preserve them.
+Preserve them.
 
 [00:33:07] Adam:  
-archive what these original constructions were like.
+Archive what these original constructions were like.
 
 [00:33:10] Will:  
 Because I mean, one of the things NASA is really good about they took a lot of film on the moon and on the early early NASA missions, and they still haven't developed some of it. Some of it's still sitting undeveloped because they're like, oh, we'll be better at this 20 years from now. Who knows?

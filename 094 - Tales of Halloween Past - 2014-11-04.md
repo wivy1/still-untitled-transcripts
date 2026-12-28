@@ -155,7 +155,7 @@ Yeah. Also, they can't change diapers. Can you imagine when a robot makes a mist
 It's bad enough when a human makes a mistake changing a diaper. The diaper changing robot. If you'd asked me two years ago if I would have paid for that, I would have been the first person in line prior to the birth of the child. But now it's
 
 [00:03:58] Norm:  
-soft robotics. It's all about the soft hands.
+Soft robotics. It's all about the soft hands.
 
 [00:04:00] Will:  
 It's the easiest of the tasks.
@@ -299,7 +299,7 @@ It well that's the thing about you know I own a Segway and as you ride it you ca
 And then you're standing with that one yeah the Honda one you're
 
 [00:08:05] Adam:  
-sitting I think it's very fascinating that they rent Segways to go through amusement parks with
+Sitting I think it's very fascinating that they rent Segways to go through amusement parks with
 
 [00:08:10] Norm:  
 Oh no
@@ -329,7 +329,7 @@ Yes, yes. If you want to go, if you're in San Francisco, that's the place where 
 Those guys bought into a brand new technology at the ground level and been riding it all the way down.
 
 [00:08:34] Adam:  
-I love my Segway. I love. it.
+I love my Segway. I love it.
 
 [00:08:36] Will:  
 Do you use it in the city or just use it when you're on location and stuff?
@@ -398,7 +398,7 @@ Yeah.
 Right. The compass renders it obsolete, and then it becomes a ludicrously Ornate execution of something that can be done really simply, and the Segway. While I don't think it's a south facing compass, it is a the number of engineering successes within a Segway are jaw dropping. The battery life, the motor power, the balancing, the torque, the feedback loops,
 
 [00:10:32] Will:  
-recharging, all that,
+Recharging, all that,
 
 [00:10:33] Adam:  
 All of that is really really impressive, really like to be you know astonished by. But it solves a problem that wasn't really a problem.
@@ -548,7 +548,7 @@ well, I mean, we know his childhood. Norm's inner child is a
 that’s why I got to go back to the Disneyland.
 
 [00:13:15] Will:  
-tiny shell of a man.
+Tiny shell of a man.
 
 [00:13:16] Norm:  
 That's why I got to go get the juice back.
@@ -767,7 +767,7 @@ Well done. That was there's a good segue.
 Yeah, we're throwing softballs today, guys. So, Adam, when you go trick or treating, do you take your Segway or do you just go on foot?
 
 [00:18:13] Adam:  
-Oh, nice. I should wear a. I should use the Segway with like the alien spacesuit for maximum incongruity.
+Oh, nice. I should wear a - I should use the Segway with like the alien spacesuit for maximum incongruity.
 
 [00:18:20] Will:  
 You should. You should just dress up as a Segway for Halloween and then ride the Segway around.
@@ -788,7 +788,7 @@ Oh wow! Yeah, yeah. Or stick a little,
 Little, little ash black on your cheek with a bandana on the end of a stick, and like just took some old jeans.
 
 [00:19:10] Will:  
-red up your nose a little bit if you want to be a wino.
+Red up your nose a little bit if you want to be a wino.
 
 [00:19:12] Adam:  
 Exactly. Like this was like romanticized homelessness. What assholes?
@@ -1304,7 +1304,7 @@ My other son, totally thing one, totally not interested in Halloween. Are you go
 He's
 
 [00:30:46] Norm:  
-too cool for it.
+Too cool for it.
 
 [00:30:47] Will:  
 He's not in the right window. He's got like three more years before he gets in the window where Halloween is. Well, maybe he's not. I mean, I don't know what socially.

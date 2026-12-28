@@ -35,10 +35,10 @@ Yeah, I didn't know. So my son just went out to buy some churros for us, and you
 Also,
 
 [00:00:46] Adam:  
-aside from the fact that it's slightly penis-shaped,
+Aside from the fact that it's slightly penis-shaped,
 
 [00:00:50] Will:  
-whoa! I never noticed, but thanks.
+Whoa! I never noticed, but thanks.
 
 [00:00:51] Norm:  
 Churros are weird.
@@ -107,7 +107,7 @@ Oh, okay, that's good.
 This is '96, so this is like, yeah, from some crappy mall place
 
 [00:02:18] Norm:  
-into the Mission.
+Into the Mission.
 
 [00:02:18] Adam:  
 Yeah,
@@ -134,7 +134,7 @@ My parents. No, no, no. Fuck Chipotle, man. I want nothing to do with that white
 Okay,
 
 [00:02:52] Will:  
-pretty good.
+Pretty good.
 
 [00:02:53] Adam:  
 So, you know, a few years ago, Calvin Trillin, who's written a lot of wonderful books about food as well as other subjects has a daughter. Who lives in Noe Valley, and so he wrote a New Yorker article about the art of the burrito in the Mission District in San Francisco. Now he covered a lot of the classic places like La Cumbre and Pancho Villa, and I say the hell with those places. By the way, let me just explain what every real chef in San Francisco knows: is that the only excellent, truly over-the-top burrito in San Francisco.
@@ -176,7 +176,7 @@ I totally agree. I totally agree. I also particularly love the salsa. At Papalot
 Oh,
 
 [00:03:58] Adam:  
-their burritos are fine. Their super grilled chicken quesadillas are great.
+Their burritos are fine. Their super grilled chicken quesadillas are great.
 
 [00:04:03] Will:  
 A good salsa goes a long way.
@@ -218,7 +218,7 @@ I know there's a name for it. It's probably the first comment.
 Yeah, almost certainly. Look,
 
 [00:04:55] Adam:  
-look below. Speaking of comments,
+Look below. Speaking of comments,
 
 [00:04:56] Norm:  
 Oh man, that was excellent.
@@ -326,7 +326,7 @@ About the things that are being said in the articles,
 Except that it doesn't, because that's not what the study says at all.
 
 [00:06:44] Will:  
-Right. That's the. This is the where it all breaks. down.
+Right. That's the - This is the where it all breaks down.
 
 [00:06:46] Adam:  
 So after I tweeted the article that I'd found about PopSci, I tweeted the rebuttal that the article doesn't say that, but. After reading their analysis, I'm not convinced. Well, first of all,
@@ -374,7 +374,7 @@ So it makes the people who are arguing in the comments more likely to think that
 And it wasn't on a topic that was necessarily predisposed to bias.
 
 [00:07:39] Adam:  
-Okay, so I would say, number one, I tend to give people the benefit of the doubt. I tend to assume that the people running PopSci are very smart. I have generally worked in the past with Popular Mechanics. We have, Jamie and I have a long history with writing for them, so we haven't worked with PopSci very. much.
+Okay, so I would say, number one, I tend to give people the benefit of the doubt. I tend to assume that the people running PopSci are very smart. I have generally worked in the past with Popular Mechanics. We have, Jamie and I have a long history with writing for them, so we haven't worked with PopSci very much.
 
 [00:07:56] Will:  
 So they're natural nemeses.
@@ -410,7 +410,7 @@ That is the right term, anthropogenic, right?
 People caused
 
 [00:09:04] Adam:  
-global warming.
+Global warming.
 
 [00:09:04] Will:  
 Yes. Yeah.
@@ -434,7 +434,7 @@ That's true.
 This is for the good of everyone, yes, that wants to have an intelligent conversation anywhere. It's their responsibility if they're going to have comments to tend that garden.
 
 [00:09:37] Adam:  
-moderate them.
+Moderate them.
 
 [00:09:38] Will:  
 Yes,
@@ -485,7 +485,7 @@ It's not going to be.
 Well, but the traffic on an article that's a year old,
 
 [00:11:02] Norm:  
-regardless of the traffic, it's not the policy.
+Regardless of the traffic, it's not the policy.
 
 [00:11:04] Adam:  
 MetaFilter does a thing where they lock the thread after a certain period of time, I think that would be a couple of months or something like that.
@@ -632,10 +632,10 @@ Yeah, and I think that, and it feels like a sewer. And I think that we don't hav
 I mean, the thing we've found, not that we're some sort of magical comment Wonderland, don't be mean to us, please. Is that if you engage with the people in the comments and you have conversations with them and you treat them like human beings and you expect them to behave like human beings, then it kind of works. It works out, and I mean, we aren't substantially smaller than PopSci as a web property,
 
 [00:15:41] Norm:  
-substantially smaller.
+Substantially smaller.
 
 [00:15:42] Will:  
-half size
+Half size
 
 [00:15:44] Norm:  
 Comments per article.
@@ -713,7 +713,7 @@ Because I'm a Redditor and I frequent both Reddit and Metafilter, I find that th
 Well, you can, that's, you can sort
 
 [00:18:15] Adam:  
-sort by upvotes or time,
+Sort by upvotes or time,
 
 [00:18:17] Norm:  
 Or sort by controversy.
@@ -803,7 +803,7 @@ I also assume cortex is a female, and I'm not sure. I could be wrong. Actually,
 Well, we'll find out.
 
 [00:21:59] Adam:  
-cortex could be a man. I think I might be wrong about that. Sorry, cortex.
+Cortex could be a man. I think I might be wrong about that. Sorry, cortex.
 
 [00:22:02] Will:  
 It's but it's better. It works either way.
@@ -818,7 +818,7 @@ There should be more people. Do you think there are researchers and sociologists
 I really hope they are
 
 [00:22:15] Norm:  
-studying comment culture and
+Studying comment culture and
 
 [00:22:17] Adam:  
 Well, and also how it
@@ -842,7 +842,7 @@ When we're reading a lot of news, especially something that's technical, I find 
 Really,
 
 [00:22:46] Norm:  
-incredible resource because context comes many times in the comments and not in the actual article.
+Incredible resource because context comes many times in the comments and not in the actual article.
 
 [00:22:52] Adam:  
 That's absolutely true. Especially, and I find on the web these days more and more articles that would only be the introductory paragraphs of a New Yorker article.
@@ -887,7 +887,7 @@ Is it worth getting worked up about the comments?
 I totally think it is. I think that I take personal umbrage at a network of people attempting to deny science.
 
 [00:24:00] Norm:  
-Well, yes, the that type of gaming. system.
+Well, yes, the that type of gaming system.
 
 [00:24:02] Adam:  
 I think that is absolutely - gaming the system is absolutely something that is worth getting worked up over because yeah, it's worth getting worked over.
@@ -896,7 +896,7 @@ I think that is absolutely - gaming the system is absolutely something that is w
 Well,
 
 [00:24:10] Adam:  
-worked up over,
+Worked up over,
 
 [00:24:12] Will:  
 And at the same time, the people for a fairly long time, I was in the don't read the comments school, which is as somebody who puts video of himself on the internet is a healthy thing to do. I
@@ -908,7 +908,7 @@ never read the comments about myself. I can, I, you know, what Chris Hardwick ca
 Well, we don't have somebody has to read the comments, or else they'd just be all Nazi stuff on our site. But the like the fact that I don't remember where I was going with it. Now I'm sorry, I started thinking about cutting myself. I was like, wow! I'd much rather do that than read YouTube comments all day.
 
 [00:24:42] Adam:  
-You don't read comments about yourself on the web as much. as you can.
+You don't read comments about yourself on the web as much as you can.
 
 [00:24:45] Will:  
 So I was of the school that yeah, wait, comments were a complete waste of time. And then we launched tested in 2010, and actually had a community that was excited about the content we were making and wanted willing participants. No,
@@ -953,7 +953,7 @@ I am. I have to be. I have to be careful.
 I mean, I'm sure you have all sorts of anonymous, sexy girl 420 and all your special character accounts.
 
 [00:26:16] Adam:  
-I'll tell you, I have a comment story, which is early on in MythBusters. I was reading the comment on a YouTube video that I'd been on, and someone said, " Adam Savage begins every goddamn sentence with the word 'actually.'" And that comment went into my. Cerebral cortex and infected me like a virus for years.
+I'll tell you, I have a comment story, which is early on in MythBusters. I was reading the comment on a YouTube video that I'd been on, and someone said, " Adam Savage begins every goddamn sentence with the word 'actually.'" And that comment went into my cerebral cortex and infected me like a virus for years.
 
 [00:26:40] Will:  
 When was the last time you said " actually" at the start of a sentence?
@@ -1001,7 +1001,7 @@ In their email and in comments on every article that they write, including peopl
 monstrous behavior,
 
 [00:28:23] Adam:  
-monstrous behavior, and it's something that's rampant on the web. And when we're talking about people being protected and anonymous, it's it is one of the things that's upsetting me the most these days.
+Monstrous behavior, and it's something that's rampant on the web. And when we're talking about people being protected and anonymous, it's it is one of the things that's upsetting me the most these days.
 
 [00:28:35] Will:  
 Well, it's the thing when I when Google came out and said, " Hey, if you want to participate in YouTube comments, we would encourage you to attach your real name to it with your Google Plus profile." I don't like Google Plus very much. I don't use it very often. I think that that is a wonderful thing because I feel like when people have their actual name attached to something, then they behave a little bit differently.
@@ -1076,7 +1076,7 @@ On your particular subreddit,
 You can go to 4chan, wherever you want. It's all there. It's all. I mean, and I know there's lovely conversations that happen on 4chan. I don't want to denigrate everything we do with 4chan, but like, there's,
 
 [00:31:12] Adam:  
-please don't hurt me, 4chan.
+Please don't hurt me, 4chan.
 
 [00:31:13] Will:  
 No, we're cool, right, guys?

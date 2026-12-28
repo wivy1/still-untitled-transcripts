@@ -395,7 +395,7 @@ Little, very okay.
 Yeah.
 
 [00:08:56] Adam:  
-Thank you for remembering. this, because I totally didn't.
+Thank you for remembering this, because I totally didn't.
 
 [00:08:59] Rebecca:  
 Yeah. Yeah.
@@ -758,7 +758,7 @@ It's great. It's been great for us. We've been doing it for about a decade, and 
 I mean, we talk a lot on the podcast about wanting to visit makerspaces, big and small. From giant workshops to garages, and I think the same applies to conventions. Like there are so many conventions out there, gatherings that are from 50 people to 200 people to even less than 1,000, fewer than 1,000 people that are really interesting that most people don't cover and media doesn't cover.
 
 [00:19:34] Adam:  
-Well, I think it's also one of those secondary aspects of the web making the world a little smaller because not only does the internet allow people to find communities, but it allows them to gather those communities on short notice sometimes and. Share their enthusiasms in one place.
+Well, I think it's also one of those secondary aspects of the web making the world a little smaller because not only does the internet allow people to find communities, but it allows them to gather those communities on short notice sometimes and share their enthusiasms in one place.
 
 [00:19:52] Rebecca:  
 Yeah, yeah, and that's one of the nice things about things like Convergence or DragonCon stuff like that, where you have these individual tracks. Where if you're not interested in Star Wars, that's okay. There's a thousand other different. You can go to the Pokemon track or to the science track or whatever.

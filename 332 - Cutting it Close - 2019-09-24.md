@@ -212,7 +212,7 @@ Yeah, they record it as if they're live, and that's always a higher energy than 
 for Windows releases and stuff.
 
 [00:06:33] Adam:  
-super fun. I find them super fun.
+Super fun. I find them super fun.
 
 [00:06:36] Will:  
 Yes,
@@ -1556,7 +1556,7 @@ I am doing costume walks. I'm doing more than one. I'm doing one with a friend e
 It looks really good.
 
 [00:37:07] Adam:  
-amazingly. I have only a Few hours of work left on this costume.
+Amazingly. I have only a Few hours of work left on this costume.
 
 [00:37:11] Norm:  
 It's gonna be good.
@@ -1841,7 +1841,7 @@ I'm tepid on it. I'm kind of, yeah. I think the boys kind of took away that exci
 I watched the trailer last night and I was super chuffed about it.
 
 [00:42:02] Will:  
-So I really like. I know this is controversial, but I like the Zack Snyder kind of devoid of. Subtext beyond the visuals,
+So I really like. I know this is controversial, but I like the Zack Snyder kind of devoid of subtext beyond the visuals,
 
 [00:42:11] Adam:  
 Watchmen.

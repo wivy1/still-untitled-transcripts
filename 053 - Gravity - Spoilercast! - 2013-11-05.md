@@ -233,7 +233,7 @@ Yes, entire well, he is no, he has no fear of the technology. So, in * Children 
 Marauders
 
 [00:04:31] Adam:  
-put out a flaming car. So there's this long shot in the car where the camera's panning 360 repeatedly in the car.
+Put out a flaming car. So there's this long shot in the car where the camera's panning 360 repeatedly in the car.
 
 [00:04:39] Norm:  
 It Goes in the car,
@@ -257,7 +257,7 @@ Chiwetel Ejiofor was actually doing the driving. There were parts of the car tha
 Wow,
 
 [00:05:14] Adam:  
-I mean, it's a tremendous amount of work into that thing. And the only way you get the full picture of how they did it is it's a combination of looking at the extra materials on the DVD, which don't give you the total full picture because they make it seem like it's all practical, and then you read the full Cinefex article about it, which tells you about how much compositing and CG there actually was. to make it work together.
+I mean, it's a tremendous amount of work into that thing. And the only way you get the full picture of how they did it is it's a combination of looking at the extra materials on the DVD, which don't give you the total full picture because they make it seem like it's all practical, and then you read the full Cinefex article about it, which tells you about how much compositing and CG there actually was to make it work together.
 
 [00:05:34] Will:  
 always reading the full Cinefex article is always the secret, right?
@@ -269,7 +269,7 @@ It is.
 And then at the end of that movie, there's another protracted
 
 [00:05:41] Adam:  
-long shot where they're leaving
+Long shot where they're leaving
 
 [00:05:42] Norm:  
 the building,
@@ -302,7 +302,7 @@ Which is
 Which is wonderful.
 
 [00:06:40] Adam:  
-Yeah, no, and it is. It is. I don't remember the 3D. That's the thing about it. I don't remember going, " Oh, that's really cool 3D." I just remember being completely exhausted by how incredibly tense the film. was.
+Yeah, no, and it is. It is. I don't remember the 3D. That's the thing about it. I don't remember going, " Oh, that's really cool 3D." I just remember being completely exhausted by how incredibly tense the film was.
 
 [00:06:54] Will:  
 It's a pretty subtle 3D. Like, there is not. I think there were a couple of times where something kind of flew out at you a little bit. Maybe an elbow came out of the screen a little bit.
@@ -323,7 +323,7 @@ So I mean, her tear.
 Yeah,
 
 [00:07:11] Adam:  
-her tear moving from focus to blurry.
+Her tear moving from focus to blurry.
 
 [00:07:14] Will:  
 So focus tricks with 3D really irk me,
@@ -338,7 +338,7 @@ Because I'm looking at the world right now. I don't want to alarm you. I don't h
 Right, right, right. But he's directing your attention with the focus.
 
 [00:07:28] Will:  
-I understand. that.
+I understand that.
 
 [00:07:29] Adam:  
 I guess you have to make that choice.
@@ -440,7 +440,7 @@ I don't. We'll go.
 We'll go into.
 
 [00:10:22] Adam:  
-Yeah, we should go into that a little bit because there are places in which, to me, it is picking nits off of the most lovely framework. I mean, I grant that there are some problems with the film. I think the script is at times gets a little obvious, but I absolutely will give it up for it. But yeah, well, we should talk. about those.
+Yeah, we should go into that a little bit because there are places in which, to me, it is picking nits off of the most lovely framework. I mean, I grant that there are some problems with the film. I think the script is at times gets a little obvious, but I absolutely will give it up for it. But yeah, well, we should talk about those.
 
 [00:10:42] Will:  
 So the jetpack was the first is the first thing because Clooney was flying around like he was the rocketeer,
@@ -497,7 +497,7 @@ Yeah, it’s totally true.
 It's a science fiction movie. If that's the kind of thing that
 
 [00:11:45] Adam:  
-ruins your enjoyment because I think that even that Phil and Neil deGrasse Tyson, who also had some specific problems, they both gave it up for like no, don't get us wrong. This is a terrific movie, and I'm so glad that somebody made it.
+Ruins your enjoyment because I think that even that Phil and Neil deGrasse Tyson, who also had some specific problems, they both gave it up for like no, don't get us wrong. This is a terrific movie, and I'm so glad that somebody made it.
 
 [00:11:58] Norm:  
 I don't think anyone's nitpicking ruined their enjoyment of the movie.
@@ -620,7 +620,7 @@ So those shots of Earth, beautiful, still pale, to photos, even like Hasselblad 
 Oh yeah, I can. But the other thing they did throughout Gravity was they took you through a whole bunch of day and night cycles, which I guess are about 90 minutes each,
 
 [00:14:53] Will:  
-thereabouts, yeah,
+Thereabouts, yeah,
 
 [00:14:55] Adam:  
 Just something like that. So they took you through several day and night cycles where you get to see the shadow of night falling, you get to see the cities lighting up, and this shot, which starts out with that, ends up over 18 minutes taking you all the way through repairs that Sandra Bullock and George Clooney are doing, the disaster that starts the action narrative of the film going, and ending up with Sandra Bullock. What feels like miles from safety, breathing her last oxygen, and you're looking at her heads-up display from the inside of her visor.
@@ -659,7 +659,7 @@ You're holding your breath every time she calls out from 8% to 5%. You're oh, ma
 You're just thinking,
 
 [00:16:44] Norm:  
-watching this.
+Watching this.
 
 [00:16:44] Will:  
 Stop breathing so hard. Stop breathing so hard.
@@ -797,7 +797,7 @@ So, is it one actor at a time in the box?
 One actor at a time in the box. Very hard to get into the rig to be motionless.
 
 [00:21:27] Will:  
-super uncomfortable, is my understanding, right?
+Super uncomfortable, is my understanding, right?
 
 [00:21:29] Adam:  
 Yeah, super uncomfortable, and because the thing had already been pre-visualized massively, the actors didn't have a lot of freedom in terms of extending their lines or ad-libbing or adding any text whatsoever. Cuarón was very specific. Okay, here you get to do this. You can improvise here in the middle a little bit, but you've got to hit the whole thing in 18 seconds. I mean, really, really tight.
@@ -821,13 +821,13 @@ A giant, giant dude-in-a-robot-suit movie,
 Right? Right, right. But I also think that I mean, given how little ability to stretch out the actors had, it is a testament to the fact that both Clooney and Bullock are the highest caliber actors. That it doesn't feel like they're pushed into a tight boundary.
 
 [00:22:34] Will:  
-I never would have known that they weren't making eye contact when they were making eye contact. in that movie.
+I never would have known that they weren't making eye contact when they were making eye contact in that movie.
 
 [00:22:37] Adam:  
 Absolutely, and I do think that for some of those shots, they were actually. I feel like some, and some, they were put together. I don't know. I don't know how that exactly worked, but I mean, how do you pronounce the DP's name, Lubinsky?
 
 [00:22:51] Will:  
-You are asking the wrong person. about pronunciation.
+You are asking the wrong person about pronunciation.
 
 [00:22:52] Adam:  
 All right, let's look it up. Cuarón and that DP, who also did Children of Men, they are braving absolutely brand new territory with the bridge between the
@@ -884,7 +884,7 @@ Oh, no, no.
 The type you normally see in movies
 
 [00:25:11] Will:  
-sure
+Sure
 
 [00:25:11] Adam:  
 It felt like a much more regular worked out sort of Athletic body.
@@ -947,7 +947,7 @@ I also loved that first shot of her in the ISS when she goes into
 The fetal
 
 [00:26:59] Adam:  
-position
+Position
 
 [00:27:00] Norm:  
 And rolls
@@ -1097,7 +1097,7 @@ Okay, so she's on the space station. I felt like they did a really wonderful job
 Yeah.
 
 [00:31:01] Will:  
-It felt as small as I would have to imagine the real deal. feels.
+It felt as small as I would have to imagine the real deal feels.
 
 [00:31:06] Adam:  
 But you can with so many parts and pieces that you can't actually get lost.
@@ -1190,7 +1190,7 @@ That's true.
 You know?
 
 [00:33:04] Adam:  
-That's true. Yeah, it's very exhausting to move those gloves. around.
+That's true. Yeah, it's very exhausting to move those gloves around.
 
 [00:33:06] Will:  
 Just to close your hand and the grips that you know the flying by at massive speeds and all that. that stuff is a little...
@@ -1265,7 +1265,7 @@ Yeah.
 He had vigorously put antifog. By the way, as an aside, there's a trailer out for Hadfield's book that is really, really
 
 [00:35:15] Norm:  
-funny and sweet. Is it the one in the bookstore? What? The bookstore one?
+Funny and sweet. Is it the one in the bookstore? What? The bookstore one?
 
 [00:35:17] Adam:  
 Yeah.
@@ -1307,7 +1307,7 @@ It is the exact shape, like a Bugs Bunny right through the fence outline, and it
 And it sets the yeah, it's danger at beyond a human scale,
 
 [00:36:42] Adam:  
-beyond any scale. Right. So these objects are flying 10 times faster
+Beyond any scale. Right. So these objects are flying 10 times faster
 
 [00:36:49] Will:  
 Than
@@ -1325,7 +1325,7 @@ Yeah,
 Yeah, about the
 
 [00:36:53] Adam:  
-cascade effect and how fast they would travel if they're already orbiting in the same direction, et cetera.
+Cascade effect and how fast they would travel if they're already orbiting in the same direction, et cetera.
 
 [00:36:57] Norm:  
 So, design of ISS and spacecraft tries to take into account for that in the real world,
@@ -1433,7 +1433,7 @@ That is not a hard and fast rule. That is not a hard and fast rule. There have b
 But it's also a function of the time you spent up there. And if they were on a shuttle mission, they would have been up for two or three weeks
 
 [00:39:49] Adam:  
-At the most, presumably. Yeah. I didn't have a problem with that. I know that some astronauts have been able to walk their way out of a shuttle. mission.
+At the most, presumably. Yeah. I didn't have a problem with that. I know that some astronauts have been able to walk their way out of a shuttle mission.
 
 [00:39:57] Norm:  
 Maybe I think maybe it was more heavy-handed. The heavy handed, like she is doing the literal climbing out of the water.
@@ -1520,7 +1520,7 @@ it's not my catchphrase. I know it comes from the Dungeon Master.
 If you haven't seen this movie, you should go see it.
 
 [00:41:57] Adam:  
-You shouldn't have been listening to everything. that I'm saying.
+You shouldn't have been listening to everything that I'm saying.
 
 [00:41:59] Will:  
 Yeah, you made a horrible mistake already.
@@ -1568,10 +1568,10 @@ Okay, cool. Yeah, I knew that this was like I was like if they get to the end of
 They give away, and there are lots of little clues, like when he pulls out the vodka. Yeah. It's like yes, conveniently right there in the sippy cup. Like
 
 [00:43:09] Will:  
-hold on,
+Hold on,
 
 [00:43:09] Norm:  
-sippy bottle.
+Sippy bottle.
 
 [00:43:10] Will:  
 Clooney would know where the vodka's stashed on the ISS. We all know that.
@@ -1619,7 +1619,7 @@ Has it finally left IMAX here?
 Ah, It
 
 [00:43:40] Will:  
-left IMAX for Ender's Game this weekend.
+Left IMAX for Ender's Game this weekend.
 
 [00:43:43] Norm:  
 And it was number two,

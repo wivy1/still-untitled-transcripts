@@ -632,7 +632,7 @@ I totally agree.
 Last decade, and a half.
 
 [00:17:32] Adam:  
-but it doesn't necessarily make you finish the film going, " Wow, Simon Pegg's a great actor," even though he is. It's not like he's terrible in it. He actually has a terrific range, but the he's got a much better. He's starting to show a deeply wonderful range, and I just I really I find that exciting. I'm for sure if Simon was listening to this. He'd be like starting to show. Fuck off! But go, I guess to me, it's not it would be strange. Like I think, oh, Simon Pegg in a romantic comedy - that's not what I would expect. And boy, does he deliver! It's great.
+But it doesn't necessarily make you finish the film going, " Wow, Simon Pegg's a great actor," even though he is. It's not like he's terrible in it. He actually has a terrific range, but the he's got a much better. He's starting to show a deeply wonderful range, and I just I really I find that exciting. I'm for sure if Simon was listening to this. He'd be like starting to show. Fuck off! But go, I guess to me, it's not it would be strange. Like I think, oh, Simon Pegg in a romantic comedy - that's not what I would expect. And boy, does he deliver! It's great.
 
 [00:18:05] Will:  
 So I think my two favorite films of last year are both big movies that everybody's seen. But I really really loved Inside Out. Like I thought Inside Out was the best thing that Pixar has done. Probably, I mean, everything Pixar does is good. Wave. I think that it's the best thing that they've done since The Incredibles in terms of like the thing that spoke to me, and I had the benefit of watching it through a kid's eyes,
@@ -875,7 +875,7 @@ But it's a Hong Kong.
 Hong Kong.
 
 [00:24:51] Adam:  
-Hong Kong. It's a great film. To it's a great adaptation. I know because. Only the plot structure is similar. All the individual motivations have changed in many significant ways, and so unlike something like, there are plenty of adaptations where it's just like they grab the whole thing wholesale, like let the right one in, let me in. This one is a subtle reimagining of a great plot for a totally different culture and a beautiful way of doing it.
+Hong Kong. It's a great film. To it's a great adaptation. I know because only the plot structure is similar. All the individual motivations have changed in many significant ways, and so unlike something like, there are plenty of adaptations where it's just like they grab the whole thing wholesale, like let the right one in, let me in. This one is a subtle reimagining of a great plot for a totally different culture and a beautiful way of doing it.
 
 [00:25:22] Norm:  
 The cloth with which Scorsese cuts the film out of is made of America and Boston. Right,

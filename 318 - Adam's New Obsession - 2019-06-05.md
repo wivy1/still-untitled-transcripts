@@ -485,7 +485,7 @@ That's good.
 It was great. New York was hot and delightful.
 
 [00:12:11] Norm:  
-Well, the other thing, and you mentioned it already, but in your recent travels over the past two weeks, you've been spending a lot of time traveling with. An Oculus Quest.
+Well, the other thing, and you mentioned it already, but in your recent travels over the past two weeks, you've been spending a lot of time traveling with an Oculus Quest.
 
 [00:12:20] Adam:  
 I keep bringing it with me because it travels really well. This guy cannot get enough of Beat Saber.
@@ -587,7 +587,7 @@ They did a GDC talk about their scoring work.
 Oh, did they ?
 
 [00:14:06] Will:  
-last year? The year before? It's very good.
+Last year? The year before? It's very good.
 
 [00:14:09] Adam:  
 And it's so I went and looked up tips and tricks of professional Beat Saber competitors, and to be honest, here's where I'm not interested. So I watched a bunch of YouTube videos of people playing exceedingly hard levels on Expert Plus, and I found it just as Distancing, and as uninteresting to me as watching the other game that was just like this, which is Rock Band,

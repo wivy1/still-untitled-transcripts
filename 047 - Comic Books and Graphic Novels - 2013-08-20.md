@@ -80,7 +80,7 @@ Yes,
 They could spot the names like Vader, Vader. Tell me about that. We'll tell them about that some other time.
 
 [00:01:14] Adam:  
-Yeah, we should go on a tour of the costumes at some point. So this is part of a. Yeah, I had pieces of costumes all over the place, just drifting here and there, and I didn't have a centralized way to store them. I had a clothing rack upstairs, but you know it rapidly gets filled, and then stuff falls through the cracks because a lot of costumes have props. Where do those props go? So that's me buying a bunch of nice, robust wardrobes with clear fronts on Amazon for about $10 a piece. I bought two cases of them, and I've been slowly just every time I find a costume part, I get on a ladder and throw it in the place that it goes. And eventually, my goal is to archive all of it and actually serial number it and note that what's in the collection. I have custom clothing labels I had printed up. Of the Adam Savage costume collection, with a space for a number and the item itemization, and then pictures of it, because you know I meticulously gathered that my V for Vendetta costume has a bunch of parts, and they're all super accurate. Many of them from the actual film, and so I want to. I'm the only one that knows what parts came from the real place and what parts are replicas.
+Yeah, we should go on a tour of the costumes at some point. So this is part of a - Yeah, I had pieces of costumes all over the place, just drifting here and there, and I didn't have a centralized way to store them. I had a clothing rack upstairs, but you know it rapidly gets filled, and then stuff falls through the cracks because a lot of costumes have props. Where do those props go? So that's me buying a bunch of nice, robust wardrobes with clear fronts on Amazon for about $10 a piece. I bought two cases of them, and I've been slowly just every time I find a costume part, I get on a ladder and throw it in the place that it goes. And eventually, my goal is to archive all of it and actually serial number it and note that what's in the collection. I have custom clothing labels I had printed up. Of the Adam Savage costume collection, with a space for a number and the item itemization, and then pictures of it, because you know I meticulously gathered that my V for Vendetta costume has a bunch of parts, and they're all super accurate. Many of them from the actual film, and so I want to. I'm the only one that knows what parts came from the real place and what parts are replicas.
 
 [00:02:25] Norm:  
 It's one of those things. The other cosplayers, some people assemble their costumes and sew everything, but I've always wanted to see like an exhibit.
@@ -110,7 +110,7 @@ Well, so then I bought some of these cheap poseable mannequins, and the guy who 
 That's a lot.
 
 [00:03:30] Adam:  
-That's a lot. I'm not going to buy a whole. bunch of these.
+That's a lot. I'm not going to buy a whole bunch of these.
 
 [00:03:32] Will:  
 I mean, for $700, I'll just put the costume on and stand there.
@@ -332,7 +332,7 @@ Neil Gaiman
 Yeah. Sandman
 
 [00:09:07] Adam:  
-early adopter of Sandman.
+Early adopter of Sandman.
 
 [00:09:08] Will:  
 Sandman was one of those things that when I picked up a trade, and I read the first like four pages, and I, by the time I got to the end of the first issue in the trade, I was on Amazon, and I'd ordered all of the absolutes that existed to date, and like I just sit through, and I mean they're just gorgeous,
@@ -344,7 +344,7 @@ They're amazing. The compendium now the big
 So that's the absolutes
 
 [00:09:29] Adam:  
-set, yeah,
+Set, yeah,
 
 [00:09:29] Will:  
 So it's the, but yeah
@@ -587,7 +587,7 @@ Uh, no, long before,
 Even before the [unclear: world / one]?
 
 [00:15:40] Adam:  
-long before and totally influenced. I mean, if you talk to Art Spiegelman, you talk to Chris Ware, you talk to Dan Clowes, they would all say Krazy Kat is a primordial and vital influence, just alongside Winsor McCay, Little Nemo, and all of that early early American Sunday Sunday spreads
+Long before and totally influenced. I mean, if you talk to Art Spiegelman, you talk to Chris Ware, you talk to Dan Clowes, they would all say Krazy Kat is a primordial and vital influence, just alongside Winsor McCay, Little Nemo, and all of that early early American Sunday Sunday spreads
 
 [00:15:59] Will:  
 pre pre superhero business.
@@ -686,7 +686,7 @@ And Hero Con and some stuff like that that that are very much
 Much more about comics.
 
 [00:19:00] Will:  
-big big con about comics that are not Comic Con.
+Big big con about comics that are not Comic Con.
 
 [00:19:05] Adam:  
 Right.
@@ -836,7 +836,7 @@ Six.
 He worked on the good season, the
 
 [00:22:56] Adam:  
-penultimate, season.
+Penultimate, season.
 
 [00:22:57] Norm:  
 The penultimate season, which was the best season.
@@ -848,7 +848,7 @@ That's before they got to the
 That is the one
 
 [00:23:01] Adam:  
-temple in the middle of the island.
+Temple in the middle of the island.
 
 [00:23:02] Norm:  
 That was sixth season. And he's also the showrunner on Stephen King's Under a Dome.
@@ -884,7 +884,7 @@ Who write comic books and then also do TV shows and then have movies and stuff l
 Well, it's kind of a thing that it's it seems like there it's a medium where there's enough stuff happening at any given time that if you are a movie director into movies or into comics and you want to come in and write something like Green Arrow for a while, right? You totally can.
 
 [00:23:59] Adam:  
-Yeah, it does seem to accommodate that quite well, and it's a. I think that the earlier I was saying about the translation between comic books and novels and movies, that comic books and movies are much more aligned in terms of a plot that's driven by both the visual and the written.
+Yeah, it does seem to accommodate that quite well, and it's a - I think that the earlier I was saying about the translation between comic books and novels and movies, that comic books and movies are much more aligned in terms of a plot that's driven by both the visual and the written.
 
 [00:24:16] Will:  
 Right. You don't. You don't. In a novel, you can write what the character's thinking. In a comic book or a movie, you cannot.
@@ -1082,7 +1082,7 @@ Totally, he's got a Harrison Ford kind of spread in terms of like
 Yeah, really?
 
 [00:27:12] Adam:  
-iconic franchise making roles that are just awesome.
+Iconic franchise making roles that are just awesome.
 
 [00:27:17] Norm:  
 Back to comics.
@@ -1340,7 +1340,7 @@ but not the Walking Dead. All his other stuff is excellent.
 All right. Superhero stuff,
 
 [00:32:58] Adam:  
-And I'm sure we're going to get a bunch of recommendations. from everybody.
+And I'm sure we're going to get a bunch of recommendations from everybody.
 
 [00:32:59] Will:  
 Yeah, post stuff in the comments, and we'll grab some stuff, read it, come back and talk about it at some point in the future. I'm sure. And that'll do it for us this week. As always, if you like or dislike or just you know want to talk about something random, post a comment, leave a review on iTunes, whatever. All the iTunes stuff. I hate to ask for it every week, but the iTunes stuff is it like leaving a review on iTunes is the biggest way
@@ -1388,7 +1388,7 @@ Yeah, no, the original Bob Newhart.
 The new,
 
 [00:34:27] Adam:  
-although the new one had the greatest series ender of all time.
+Although the new one had the greatest series ender of all time.
 
 [00:34:30] Unknown speaker:  
 Oh, my God.

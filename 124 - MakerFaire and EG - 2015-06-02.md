@@ -476,7 +476,7 @@ There was a huge. I saw pictures. There was a huge Strandbeest.
 We saw that last year.
 
 [00:15:46] Norm:  
-A couple years ago. Yeah, using the same linkage system for the legs, but the the weird part is that the cockpit is. Built out of like it's designed to be a geodesic dome, almost. And again, it's just like one guy who spent.
+A couple years ago. Yeah, using the same linkage system for the legs, but the the weird part is that the cockpit is built out of like it's designed to be a geodesic dome, almost. And again, it's just like one guy who spent.
 
 [00:15:59] Will:  
 He, It's his Burning Man vehicle.

@@ -1325,7 +1325,7 @@ So I think that's where it falls apart a little bit because while it did its job
 Totally. No, no, no,
 
 [00:32:10] Norm:  
-Yeah, that's as their job in and the business of making movies. They did that. The idea of bringing Spider Man in, the whole idea is that. Spider-Man's supposed to be the emotional center of the movie. Like he's supposed to be the one that gets tugged between both sides.
+Yeah, that's as their job in and the business of making movies. They did that. The idea of bringing Spider Man in, the whole idea is that Spider-Man's supposed to be the emotional center of the movie. Like he's supposed to be the one that gets tugged between both sides.
 
 [00:32:24] Adam:  
 Oh, really?
