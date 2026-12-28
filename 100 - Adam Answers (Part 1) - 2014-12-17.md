@@ -1019,7 +1019,7 @@ This is great. This is something you should link to this archive. Yes. Take a lo
 Okay.
 
 [00:37:39] Adam:  
-There is nothing that if you need to take an X-Acto knife to a completed model, something has gone wrong. Nobody does that. That is called the model shop reach. The stills department comes in and says, " Hey, Adam, can you pose with the model?" And you grab the nearest tool. And you and so in some of the Cinefex or archive photos of ILM model shop, you can see there's one shot. I think it's Mike Fulmer. Sorry, I'm yelling.
+There is nothing that if you need to take an X-Acto knife to a completed model, something has gone wrong. Nobody does that. That is called the model shop reach. The stills department comes in and says, " Hey, Adam, can you pose with the model?" And you grab the nearest tool. And so in some of the Cinefex or archive photos of ILM model shop, you can see there's one shot. I think it's Mike Fulmer. Sorry, I'm yelling.
 
 [00:38:03] Will:  
 No, no, it's fine.

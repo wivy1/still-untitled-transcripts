@@ -173,7 +173,7 @@ Yeah.
 The kind of oval square.
 
 [00:04:46] Norm:  
-So when you were looking for them, was it because of the lid had that certain?
+So when you were looking for them, was it because of the lid? Had that certain -
 
 [00:04:49] Adam:  
 It was a combination of the rectangular, tall, clear. Here we go, so people can see it. Clear plastic container with the framed white lid in top, and this is you look at Alien, and there they are. They're all pouring themselves cereal and stuff right out of stuff like this.
