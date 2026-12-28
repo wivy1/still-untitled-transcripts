@@ -389,7 +389,7 @@ It's a. It's David Carradine.
 That's it.
 
 [00:24:53] Will:  
-And but Sylvester Stallone plays the baby face. So David Carradine plays the antihero, and Sylvester Stallone plays the. Babyface, good guy inside the world, who's -
+And but Sylvester Stallone plays the baby face. So David Carradine plays the antihero, and Sylvester Stallone plays the babyface, good guy inside the world, who's -
 
 [00:25:07] Unknown speaker, possibly Adam or Norm:  
 Really.

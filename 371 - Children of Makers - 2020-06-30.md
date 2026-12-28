@@ -221,7 +221,7 @@ We got asked a question about how now that we're all three of us are fathers, an
 And. Right.
 
 [00:12:33] Norm:  
-What have your experiences with that?
+What have been your experiences with that?
 
 [00:12:37] Will:  
 So.
@@ -233,7 +233,7 @@ Go ahead, Adam.
 Okay. Go. Overpoliting. Go ahead, Adam.
 
 [00:12:43] Adam:  
-Endless loop. The chipmunks. I will tell you, I this is a subject near and dear to my heart because I spent a long time thinking about it. And I spent a long time thinking about my parents because I am very grateful for. The opportunities they put in front of me, and the degree to which they listened to me and to my interests, and I tried to do the same with the boys. I certainly like had other parents that I that were colleagues or compatriots at the time that I was raising the boys, who like had kids that were like making films in their bedrooms and doing stop motion animation, and I would be thinking like, why aren't you doing that cool stuff? And I definitely brought the boys in here and taught them some shop practice stuff, but for the most part, I just kept on each time they were interested in something, I would try and put more about it in front of them.
+Endless loop. The chipmunks. I will tell you, I this is a subject near and dear to my heart because I spent a long time thinking about it. And I spent a long time thinking about my parents because I am very grateful for the opportunities they put in front of me, and the degree to which they listened to me and to my interests, and I tried to do the same with the boys. I certainly like had other parents that I that were colleagues or compatriots at the time that I was raising the boys, who like had kids that were like making films in their bedrooms and doing stop motion animation, and I would be thinking like, why aren't you doing that cool stuff? And I definitely brought the boys in here and taught them some shop practice stuff, but for the most part, I just kept on each time they were interested in something, I would try and put more about it in front of them.
 
 [00:13:41] Will:  
 So that's it, yeah.

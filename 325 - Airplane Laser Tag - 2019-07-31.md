@@ -674,7 +674,7 @@ Oh my gosh, I was on pins and needles. Yeah, because I was responsible for the o
 And you did the game software
 
 [00:31:36] Jeremy:  
-and yeah, the code. And so I was just you know because I was like, what time is it in New Zealand? And then wait and then the whole day would go by because it turns out you guys didn't shoot until kind of later in the day.
+and yeah, the code. And so I was just you know because I was like, what time is it in New Zealand? And then wait and wait and wait and then the whole day would go by because it turns out you guys didn't shoot until kind of later in the day.
 
 [00:31:46] Adam:  
 Yeah, often.
@@ -692,7 +692,7 @@ Yeah.
 As soon as I knew it, like my family knew it. It was those were good moments.
 
 [00:32:01] Zach:  
-Oh yeah. Yeah. Now what a relief that everything just gonna just build.
+Oh yeah. Yeah. No, what a relief that everything just gonna just build.
 
 [00:32:04] Jeremy:  
 I always said so. I always told Adam that if you ever want to build a laser. Gun toy, call me. But if you ever want to build a laser gun, call Zach. And then it actually happened.
