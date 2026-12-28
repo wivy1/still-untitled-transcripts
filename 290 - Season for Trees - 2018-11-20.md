@@ -830,7 +830,7 @@ Yep. [unclear: ∅ / The, um].
 Plus, he loves treats.
 
 [00:28:24] Unknown speaker (Kayte then Adam or Kayte or Will):  
-[unclear: Yeah. Treats / Yeah. He loves treats].
+Yeah. He loves treats.
 
 [00:28:24] Kayte:  
 Peanut butter treats, especially.

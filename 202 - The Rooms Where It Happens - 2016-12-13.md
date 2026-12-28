@@ -1268,7 +1268,7 @@ You never tested it.
 No, it's a long story, but it takes a long time. It's a very complicated experiment to test.
 
 [00:35:38] Will:  
-[unclear question/ending: “I assume you have to just go take a toilet” / “I assume you have to just go take a toilet instead of on the equator”]. No, no, no, no.
+I assume you have to just go take a toilet and set it on the equator?. No, no, no, no.
 
 [00:35:40] Adam:  
 Toilets all actually guide the water in a specific direction.

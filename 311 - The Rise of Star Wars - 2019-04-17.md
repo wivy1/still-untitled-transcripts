@@ -1562,10 +1562,10 @@ Don't know.
 My guess is that the Jedi Order is going away. They're not going to call them Jedi anymore. Now they're going to be called Skywalkers, and they're all about being balanced and not being light or dark.
 
 [00:30:39] Norm:  
-That is a very popular online theory. Which [unclear: I believe / that’s]
+That is a very popular online theory. Which [unclear: I believe / …]
 
 [00:30:41] Will:  
-My theory that I came up with entirely on my own just now.
+That's my theory that I came up with entirely on my own just now.
 
 [00:30:44] Norm:  
 As a joke, I think it could very well be the case.
