@@ -284,7 +284,7 @@ Of the SUV
 Of the $30,000 sedan.
 
 [00:05:33] Norm:  
-So they announced they just announced a new one called the Model 3, and it is there's no pictures of it yet, but it's called it's a $35,000 sedan.
+So they just announced a new one called the Model 3, and it is - there's no pictures of it yet, but it's called - it's a $35,000 sedan.
 
 [00:05:41] Will:  
 Does it have the 300 mile range?

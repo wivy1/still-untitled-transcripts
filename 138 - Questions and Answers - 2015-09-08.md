@@ -812,7 +812,7 @@ Then that changes the way you look at anything
 Right.
 
 [00:28:34] Will:  
-Because there’s nothing that. In a well-constructed movie or TV show, there shouldn't be a lot that's left out there, left hanging for no reason, right?
+Because there’s nothing that - in a well-constructed movie or TV show, there shouldn't be a lot that's left out there, left hanging for no reason, right?
 
 [00:28:42] Adam:  
 So, I would strongly recommend the amazing video series " The History of Film," narrated by this Irishman whose name escapes me right now. Have you not seen this?

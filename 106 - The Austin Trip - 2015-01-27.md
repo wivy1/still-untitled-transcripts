@@ -791,7 +791,7 @@ We went to a bar called Whisler's that had a food truck attached to it.
 That sounds good.
 
 [00:23:10] Adam:  
-And had incredible food, really amazing fried chicken, super super spicy, with some hot. No, no, no. The sausages were later at the sit down meal at the Saint Cecilia, which was also amazing. Like when is a 80-person sit down dinner good food?
+It had incredible food, really amazing fried chicken, super super spicy, with some hot - no, no, no. The sausages were later at the sit down meal at the Saint Cecilia, which was also amazing. Like when is a 80-person sit down dinner good food?
 
 [00:23:27] Will:  
 Right.
