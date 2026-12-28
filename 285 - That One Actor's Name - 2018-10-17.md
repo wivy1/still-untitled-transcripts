@@ -311,10 +311,10 @@ It's really, really great, and. The performances are all great. I mean, this is 
 So, speaking of a movie that has a ton of wonderful actors sprinkled liberally throughout, I watched Hotel Artemis the other night.
 
 [00:08:04] Adam:  
-You watch
+You watch?
 
 [00:08:04] Will:  
-Hotel Artemis?
+Hotel Artemis.
 
 [00:08:04] Adam:  
 Hotel Artemis, right? Okay.
