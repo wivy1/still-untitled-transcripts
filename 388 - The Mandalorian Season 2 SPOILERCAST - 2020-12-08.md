@@ -212,7 +212,7 @@ That create the shortcuts.
 And not knowing how to bound the problem because it's a brand new technology, and you just have to try everything and then kind of rein it in. And I think that's what's happening right now, as I talked earlier on in this podcast about how sophisticated and beautiful the shots are. I think that's also part of the sophistication and how to integrate effect shots with narratives, right?
 
 [00:13:42] Norm:  
-Well, it's a reverse in the Mandalorian because what I was talking about was how Favreau. Wanted the look of the show to intentionally harken back to original trilogy, and so it's that they're doing an extra level of finessing and restraining themselves for what they could do with CG and what they could do with the camera shots. Even though they've now taken a step back because you know there are some shots in the first season like overlooking a sandcrawler or those you know when he has climbed on the side, like they could never have done that in '77, and so they want to allow the directors some freedom, but you can still tell that it's more grounded.
+Well, it's a reverse in the Mandalorian because what I was talking about was how Favreau. Wanted the look of the show to intentionally harken back to original trilogy. And so it's that they're doing an extra level of finessing and restraining themselves for what they could do with CG and what they could do with the camera shots. Even though they've now taken a step back because you know there are some shots in the first season like overlooking a sandcrawler or those you know when he has climbed on the side, like they could never have done that in '77, and so they want to allow the directors some freedom, but you can still tell that it's more grounded.
 
 [00:14:20] Adam:  
 Well, I think at the very end of an episode, either the most recent or the second to last or the third to last most recent episode, there is a opening New Hope shot of a of an Imperial cruiser heading over the camera, and I haven't confirmed this yet, but I am sure that that is a model, and I'm positive my friend John Goodson built it. There's just there's something about the model shot I can tell.
@@ -806,13 +806,13 @@ I'm nervous. I'm nervous. The moment in the first season that really nailed me w
 IG-11,
 
 [00:49:26] Adam:  
-IG-11 takes off Mando's helmet and you see Pedro Pascal. I was shocked at how moving that moment was to me, and I suspect they're leading us towards some moment of catharsis like that again of some type. Then I'm nervous about it.
+IG-11 takes off Mando's helmet and you see Pedro Pascal. I was shocked at how moving that moment was to me. And I suspect they're leading us towards some moment of catharsis like that again of some type. Then I'm nervous about it.
 
 [00:49:45] Norm:  
 The myth, the evolving myth of the Mandalorians that we're being privy to with Bo-Katan, I think, gives them permission to do that and have the helmet be more optional.
 
 [00:49:58] Adam:  
-Yeah, and that's going to be. I mean, maybe that's one of those things of like Pascal was like, really, and they're like, trust us. Three seasons in, you'll be taking it off for cocktail parties.
+Yeah, and that's going to be. I mean, maybe that's one of those things of like Pascal was like, really? And they're like, trust us. Three seasons in, you'll be taking it off for cocktail parties.
 
 [00:50:09] Norm:  
 I would love for his if they were to do that for his personality to be very different, a confidence to be removed or something.

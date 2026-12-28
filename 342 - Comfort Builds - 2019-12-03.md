@@ -1109,7 +1109,7 @@ I'd say about 75%. Okay, and so then I sit there, and when I'm working on a proj
 Yeah,
 
 [00:43:34] Adam:  
-While thinking about the problems I don't. So the chips sit on the thing. Okay, they sit on the thing. Okay, they're going to sit this high. I don't know how high that's going to be, so I'm just going to make it overly long, and then I'll sort of pare it down. And it was this process of doing that, and it's all. All plywood construction. So now in the shop, as you've seen, Jen, we've gone with using every thickness of super high quality plywood. So I have like sixteenth inch that's like five ply, and eighth inch that's like 11 ply, and that allows me a freedom of construction because everything's going to be really rigid and easy to attach, easy to glue, and the finish is great. As you see, just matte black spray paint that looks really great.
+While thinking about the problems I don't. So the chips sit on the thing. Okay, they sit on the thing. Okay, they're going to sit this high. I don't know how high that's going to be, so I'm just going to make it overly long, and then I'll sort of pare it down. And it was this process of doing that, and it's all. All plywood construction. So now in the shop, as you've seen, Jen, we've gone with using every thickness of super high quality plywood. So I have like sixteenth inch that's like five ply, and eighth inch that's like 11 ply, and that allows me a freedom of construction because everything's going to be really rigid and easy to attach, easy to glue. And the finish is great. As you see, just matte black spray paint that looks really great.
 
 [00:44:18] Jen Schachter:  
 Yeah,

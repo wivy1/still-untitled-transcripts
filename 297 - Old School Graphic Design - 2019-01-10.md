@@ -74,7 +74,7 @@ Portlandia
 The West Wing Weekly people come every year
 
 [00:01:47] Adam:  
-And so like yeah it is always an amazing festival I cannot believe that Janet Varney and her team her wonderful team of partners put it on every year they always seem relatively calm. Given that they're flying hundreds of recalcitrant comedians from all over the world to San Francisco,
+And so like yeah it is always an amazing festival. I cannot believe that Janet Varney and her team her wonderful team of partners put it on every year. They always seem relatively calm. Given that they're flying hundreds of recalcitrant comedians from all over the world to San Francisco,
 
 [00:01:47] Unknown speaker:  
 Oh,

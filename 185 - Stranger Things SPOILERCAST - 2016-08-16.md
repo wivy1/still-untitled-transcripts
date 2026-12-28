@@ -1052,7 +1052,7 @@ Life and death.
 I mean that's why it's such a it has such longevity.
 
 [00:28:52] Rebecca:  
-Can we talk about how great the boyfriend was? What's his name? I'm sorry, I should have looked up everyone's names.
+Can we talk about how great the boyfriend was? What's his name? I'm sorry. I should have looked up everyone's names.
 
 [00:28:57] Norm:  
 Steve?

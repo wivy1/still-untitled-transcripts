@@ -194,7 +194,7 @@ And that's what you want. You want it? You want to reheat them in the microwave 
 No,
 
 [00:07:27] Adam:  
-And apparently it's amazing. Oh, I know The look on your face tells us exactly what's the look on my face as I was reading it, but I kind of wonder if I should try it. I don't have a waffle iron currently.
+And apparently it's amazing. Oh, I know. The look on your face tells us exactly what's the look on my face as I was reading it, but I kind of wonder if I should try it. I don't have a waffle iron currently.
 
 [00:07:37] Will:  
 I have a waffle iron. I'll report back.

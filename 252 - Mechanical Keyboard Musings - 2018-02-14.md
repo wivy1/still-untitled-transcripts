@@ -509,7 +509,7 @@ So I
 I wanted to feel like an IBM Selectric. That's my favorite. Keyboard.
 
 [00:11:15] Will:  
-We can make that happen. Yeah. I used so when I was at ord when I was at ord camp one of the attendees does he's like a keyboard archivist he has all of the keyboards and has done history of the typewriter and has done this he did this amazing presentation about how the keyboard evolved like to figure out why nobody knows why we use QWERTY other than that was the keyboard on early typewriters that became popular
+We can make that happen. Yeah. I used so when I was at ord when I was at ord camp one of the attendees does he's like a keyboard archivist. He has all of the keyboards and has done history of the typewriter and has done this he did this amazing presentation about how the keyboard evolved like to figure out why nobody knows why we use QWERTY other than that was the keyboard on early typewriters that became popular
 
 [00:11:40] Adam:  
 No no no there's a okay

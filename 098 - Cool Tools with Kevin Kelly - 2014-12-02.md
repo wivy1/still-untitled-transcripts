@@ -707,7 +707,7 @@ Oh yeah,
 Almost 10 feet or more. It's amazing.
 
 [00:28:04] Adam:  
-That's a contest. We do that in Industrial Light and Magic that used to be a contest as to these high ceilings on the stages. How far can you can get to 20 feet?
+That's a contest. We do that in Industrial Light and Magic. That used to be a contest as to these high ceilings on the stages. How far can you can get to 20 feet?
 
 [00:28:14] Kevin:  
 Right, right.

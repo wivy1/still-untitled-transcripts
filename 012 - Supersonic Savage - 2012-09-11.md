@@ -302,7 +302,7 @@ Right, right. It's and it's just yeah, As long as I can see that, I'm good. Here
 He thinks it, and it happens almost.
 
 [00:10:08] Adam:  
-And it's a level of precision that you'd almost be like if it was if someone showed it to you, you'd be like, well, I think you need to add a little bit of settling in there because it doesn't feel real, it doesn't look right. Like in CG, it'd be like, well, nothing works like that. Well, it turns out something does work like that, and it's these -
+And it's a level of precision that you'd almost be like if it was if someone showed it to you, you'd be like, well, I think you need to add a little bit of settling in there because it doesn't feel real. It doesn't look right. Like in CG, it'd be like, well, nothing works like that. Well, it turns out something does work like that, and it's these -
 
 [00:10:23] Norm:  
 At those speeds.

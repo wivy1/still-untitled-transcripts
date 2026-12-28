@@ -257,7 +257,7 @@ That wonderful, wonderful 1905 drive down Market Street.
 Yeah,
 
 [00:19:19] Adam:  
-From the Mission all the way to the Embarcadero, and then somebody replicated that last year. But like I've watched that three or four times. That long just I'm the fly going through. Anyway, I'm getting ahead.
+From the Mission all the way to the Embarcadero. And then somebody replicated that last year. But like I've watched that three or four times. That long just I'm the fly going through. Anyway, I'm getting ahead.
 
 [00:19:31] Norm:  
 Eric, I mean, in addition to the Bob Kramer piece, you've done a lot of traveling, and I've seen like you post pictures of the places. Like, how do you pick those places, and what's been the best response from the people you're filming, and also like from your own Viewing of it,
@@ -365,7 +365,7 @@ And I was going to ask, how has your experience been with? Because this is somet
 I think there's no replacement for showing to someone in headset. But I think maybe the closest thing would be a 3D Omnimax film dome theater that's 3D. Some people have been in those. It tends to be documentaries at you know science museums and stuff like that. But 3D films and IMAX are probably similar.
 
 [00:27:46] Adam:  
-At the same time, I think that that I I think that it's easy to think of it like that, but There's a way in which when people say, " Well, if I put on VR, how do I know where to look?" Right, and the answer is, " Well, when you walk around the world, how do you how do you know where to look? You look at the things that are important." So there are ways in which, like when you look at those beautiful videos on magic and neuroscience, and you look at magicians like Penn and Teller who've worked deeply with neuroscientists to help understand this, and pickpockets like Apollo Robbins, attention management specialists, and none of them think that it's a mystery about where we're going to look in VR. I don't think I haven't spoken to them directly, but like these are performers, and on a stage as a performer, I know where the audience is going to look most of the time. I'm guiding their focus. I'm telling a story, and there's a way in which I think a lot of VR content that I've seen does not trust the viewer to actually look where the action is. And there's always like blinking arrows telling me where to look. And like I play a puzzle game. I've played with a few puzzle games, and what I kept on experiencing with them was I'd be like looking around this room, and somebody would go. Look in the red drawer, and I'd be like, " Fuck everybody! I don't want to do. Don't tell me what to do."
+At the same time, I think that that I I think that it's easy to think of it like that, but There's a way in which when people say, " Well, if I put on VR, how do I know where to look?" Right, and the answer is, " Well, when you walk around the world, how do you how do you know where to look? You look at the things that are important." So there are ways in which, like when you look at those beautiful videos on magic and neuroscience, and you look at magicians like Penn and Teller who've worked deeply with neuroscientists to help understand this, and pickpockets like Apollo Robbins, attention management specialists, and none of them think that it's a mystery about where we're going to look in VR. I don't think I haven't spoken to them directly, but like these are performers, and on a stage as a performer, I know where the audience is going to look most of the time. I'm guiding their focus. I'm telling a story. And there's a way in which I think a lot of VR content that I've seen does not trust the viewer to actually look where the action is. And there's always like blinking arrows telling me where to look. And like I play a puzzle game. I've played with a few puzzle games, and what I kept on experiencing with them was I'd be like looking around this room, and somebody would go. Look in the red drawer, and I'd be like, " Fuck everybody! I don't want to do. Don't tell me what to do."
 
 [00:29:02] Norm:  
 I mean, sorry, I made the yell.
@@ -527,7 +527,7 @@ Right.
 We talked briefly at the launch event about you know how to deal with motion, how to move the camera on some kind of motion control system, or what and if that would add anything of importance.
 
 [00:36:32] Adam:  
-Here's a question. Sometimes in VR, when I'm looking at the a static shot like our videos, and I do this, I move my head in. Obviously, it doesn't move with me, and there are times when I've been like. Shit! Like I want that. Is there a possibility that a current or future camera has a high enough resolution to do a false zoom for me within just the space of my head, so that as I move my head within this 18-inch circle, I do get a kind of a false actual VR space?
+Here's a question. Sometimes in VR, when I'm looking at the a static shot like our videos, and I do this, I move my head in. Obviously, it doesn't move with me. And there are times when I've been like. Shit! Like I want that. Is there a possibility that a current or future camera has a high enough resolution to do a false zoom for me within just the space of my head, so that as I move my head within this 18-inch circle, I do get a kind of a false actual VR space?
 
 [00:37:03] Eric Cheng:  
 Yeah, I have seen some creators do that on the playback side. You know, where they're faking six-DOF movement. Within some very small head volume, you can move your head around, and forward and backward is usually done by zooming because there's no real 3D information. It's just stereoscopic.
@@ -737,7 +737,7 @@ Exactly, right? And we've been filming the baby like you know semi regularly, on
 Wow!
 
 [00:46:17] Eric Cheng:  
-Oh, you capture all the movements and you know their sort of way of being in headset, and it doesn't. I mean, this rig on a rail, so one of these consumer cameras. I travel with this all the time. I mean, that's why it's on here. I usually have there's a spatial audio recorder all in one from Zoom that sits right here in the back, and I just I literally just shove this in my bag and I pull it out and put it on a tripod. That's the part that I think a lot of people have to get used to is that if you stabilize the camera, you're going to get great results.
+Oh, you capture all the movements and you know their sort of way of being in headset, and it doesn't. I mean, this rig on a rail, so one of these consumer cameras. I travel with this all the time. I mean, that's why it's on here. I usually have there's a spatial audio recorder all in one from Zoom that sits right here in the back. And I just I literally just shove this in my bag and I pull it out and put it on a tripod. That's the part that I think a lot of people have to get used to is that if you stabilize the camera, you're going to get great results.
 
 [00:46:43] Adam:  
 Right.

@@ -269,7 +269,7 @@ Right. So
 Like, i'm going to take over the world.
 
 [00:06:56] Norm:  
-I'm going to presume people out there have seen at least the trailer for Spectre. Which Christoph Waltz is in there, we assume he plays the villain.
+I'm going to presume people out there have seen at least the trailer for Spectre. Which Christoph Waltz is in there. We assume he plays the villain.
 
 [00:07:02] Adam:  
 He has to be Blumfeld, right? We had an illegal international

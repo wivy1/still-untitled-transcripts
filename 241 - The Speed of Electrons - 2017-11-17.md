@@ -194,7 +194,7 @@ Yeah, it's totally incredible, and not just treasures, but it's like it's rare t
 Was it like going into the Indiana Jones warehouse, the one at the end of Raiders, where they put the ark, and it's just like a bunch of crates on the walls, or is everything out where you can see it?
 
 [00:08:52] Adam:  
-It's a little bit of both. Everything's labeled. There's a ton of you know they had racks and racks of costumes. So you're looking at the costumes, you're realizing that you know every single piece in here was the result of a complex series of meetings between a studio and a director and a production team and a prop warehouse and a costume warehouse and I mean, each little tiny piece you see in this warehouse is the apex of a pyramid of creativity.
+It's a little bit of both. Everything's labeled. There's a ton of you know they had racks and racks of costumes. So you're looking at the costumes, you're realizing that you know every single piece in here was the result of a complex series of meetings between a studio and a director and a production team and a prop warehouse and a costume warehouse. And I mean, each little tiny piece you see in this warehouse is the apex of a pyramid of creativity.
 
 [00:09:21] Norm:  
 And the people who work there are kind of like archaeologists because they have to dig through the histories that no one has recorded, because they often just get things literally in crates from studios with not a lot of information.

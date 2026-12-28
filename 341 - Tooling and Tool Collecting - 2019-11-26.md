@@ -605,7 +605,7 @@ Okay, so.
 Was that Arthur Ganson? That was was he there?
 
 [00:20:11] Adam:  
-He was one of the consultants on it. Yeah, I love Arthur. I met him in the early '90s at a machine art show at the University of Chicago. Anyway he was one of the early consultants on that. It was Michael Joaquin Grey invented it, and one of the primary was hook is ball and socket joints. But the ball had a geodesic arrangement of detents in it, and the tooling apparently when they had that run in the mid '90s was like
+He was one of the consultants on it. Yeah, I love Arthur. I met him in the early '90s at a machine art show at the University of Chicago. Anyway he was one of the early consultants on that. It was Michael Joaquin Grey invented it, and one of the primary was hook is ball and socket joints. But the ball had a geodesic arrangement of detents in it. And the tooling apparently when they had that run in the mid '90s was like
 
 [00:20:40] Zach:  
 That was super hard.

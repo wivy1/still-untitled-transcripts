@@ -1280,7 +1280,7 @@ It's funny because I don't know if did Legacy Effects do it?
 It was. Yes.
 
 [00:32:07] Adam:  
-Okay. Because when I visited the set of Pacific Rim, the incomparable and my hero Shane Mahan, who's one of the key Stan Winston people for decades, and is not only an incredible draftsman and designer, but also maker extraordinaire, he did all the exo suits for the characters in -
+Okay. Because when I visited the set of Pacific Rim, the incomparable and my hero Shane Mahan, who's one of the key Stan Winston people for decades, and is not only an incredible draftsman and designer, but also maker extraordinaire. He did all the exo suits for the characters in -
 
 [00:32:29] Will:  
 For the pilots.

@@ -524,7 +524,7 @@ Right? Which is great if you want to if you are going through the California Zep
 Exactly. I've taken that. Hope to take it again this summer. Actually,
 
 [00:10:51] Norm:  
-So the Parlor car, the Pacific Parlor car on the Amtrak, is not that it is an observation car, but it's all wood and benches and parlor tables and a bar, and downstairs there's a little movie theater room.
+So the Parlor car, the Pacific Parlor car on the Amtrak, is not that. It is an observation car, but it's all wood and benches and parlor tables and a bar, and downstairs there's a little movie theater room.
 
 [00:11:06] Adam:  
 Did you play like? Cribbage with some of your co.

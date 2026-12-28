@@ -293,7 +293,7 @@ We're at three.
 But yeah, it's that I just love going there every single time. I leave glowing. I am just so ecstatic, and everyone is so gracious.
 
 [00:07:08] Norm:  
-We're renewed with mana, like it is rejuvenating. It's inspiring. It's humbling, for sure.
+We're renewed with mana. Like it is rejuvenating. It's inspiring. It's humbling, for sure.
 
 [00:07:13] Adam:  
 Oh my god,

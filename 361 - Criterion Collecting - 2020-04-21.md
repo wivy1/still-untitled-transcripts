@@ -443,7 +443,7 @@ Because those plates when they would do the old films, and it's something they d
 Well, they shot one at different frame. They shot the exterior at different frame rates or something than the interiors of the car too. There was a weird, or maybe it was just different exposure. I can't remember.
 
 [00:25:41] Norm:  
-But it was the idea. It was like a whole '60s style'50s '40s style. There was right. They would composite, you know, the interior and the exterior, and those exterior shots. Those are some of the best archival footage of what a city looked like. Anywhere, anytime you would have a second unit go around in the '40s and have to film those long shots. Studios have that that B-roll, and that's like that's the pure like looking into what a city would look like.
+But it was the idea. It was like a whole '60s style'50s '40s style. There was right. They would composite, you know, the interior and the exterior. And those exterior shots. Those are some of the best archival footage of what a city looked like. Anywhere, anytime you would have a second unit go around in the '40s and have to film those long shots. Studios have that that B-roll, and that's like that's the pure like looking into what a city would look like.
 
 [00:26:11] Adam:  
 That's really cool. That's really neat. There are some. It turns out that. If again, I keep I've mentioned it a million times. Rebecca Solnit's book " River of Shadows" about Muybridge and the invention of cinema. Muybridge was an early adopter of photography and of really interesting photography techniques. So he has several panoramas of San Francisco from 1840s, if I'm not incorrect, 1850s, like really, really early. And you can still see these. They're downloadable high res versions of these panoramas stitched together from the top of different hills in San Francisco.
@@ -530,7 +530,7 @@ Right. Of course.
 Yeah.
 
 [00:29:55] Norm:  
-Yeah. No, that's another reason to love film, and yeah, there are so many now that I think about it. Films.
+Yeah. No, that's another reason to love film. And yeah, there are so many now that I think about it. Films.
 
 [00:30:00] Will:  
 Bullitt is the classic one.

@@ -41,7 +41,7 @@ Um,
 And Jen, you've been embarking on a bunch of projects as people are listening to this because there's a video on Tested right now on our YouTube channel. Hopefully, they've watched it, but if not, go ahead and watch it after listening to this - It’s a podcast of the project that you spent the past couple of weeks deep in. It's your first big foam fabrication project. Yeah, in time for Halloween, can you talk about the mannequin you have next to you and that wig?
 
 [00:01:40] Jen:  
-Yeah, this is it. This is what I've been completely absorbed with for the past. I mean, probably the past month. I've never worked with EVA foam ever, so I wanted. I was like, this is the year. Every year I do, you know, a different handmade costume, and I was like, this is the year I'm going to learn about EVA foam. So I researched. I read Bill's book. I watched all the videos, and I got some foam, and I made this wig, this Marie Antoinette. Wig, it's rather large. It's very big.
+Yeah, this is it. This is what I've been completely absorbed with for the past. I mean, probably the past month. I've never worked with EVA foam ever, so I wanted. I was like, this is the year. Every year I do, you know, a different handmade costume. And I was like, this is the year I'm going to learn about EVA foam. So I researched. I read Bill's book. I watched all the videos, and I got some foam, and I made this wig, this Marie Antoinette. Wig, it's rather large. It's very big.
 
 [00:02:13] Adam:  
 It is. It is so beautiful, Jen. For those who aren't watching the video, it looks like it almost looks like a cartoon come to life. It has bold lines. I know exactly. I knew exactly that it was Marie Antoinette the second I saw it. It just like it reeks of that, and it's oversized. Is feels very comic booky. Talk about this month long obsession.
@@ -134,7 +134,7 @@ Yeah.
 Right. It's like you're figuring out a way to communicate to your own eye the story of what the wig is telling, right?
 
 [00:11:32] Jen:  
-Yeah, 100%. And it's funny how much that translates across so many different design processes. It's like it applies for a sculpture. It applies for a logo. Anything you're making, like it's like when you design something in black and white before you do it in color because you want to see that the form reads as what it's supposed to read as. Yeah, I learned a ton, and also, I mean, I'm sure you can both relate to this, but like learning a new process and a new material on camera while trying to tell a cohesive story was like ah.
+Yeah, 100%. And it's funny how much that translates across so many different design processes. It's like it applies for a sculpture. It applies for a logo. Anything you're making, like it's like when you design something in black and white before you do it in color because you want to see that the form reads as what it's supposed to read as. Yeah, I learned a ton. And also, I mean, I'm sure you can both relate to this, but like learning a new process and a new material on camera while trying to tell a cohesive story was like ah.
 
 [00:12:04] Norm:  
 I was gonna say yeah, as someone who's gone through footage of both of you who filmed yourselves

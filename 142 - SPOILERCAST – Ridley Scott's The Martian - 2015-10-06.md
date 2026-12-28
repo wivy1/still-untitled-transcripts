@@ -431,7 +431,7 @@ Kind of. There was no steering wheel blasting.
 In 3D, and the ways they use 3D, and we've talked about the things we like about when they how use 3D is the framing of the cinema you know using a UI as the thing that pops out or when you're filming a landscape the landscape goes inward as opposed to popping out so those are effective
 
 [00:13:24] Will:  
-Some of the Martian landscapes were just absolutely gorgeous in 3D I don't think you're I think you're okay if you want to see this not in 3D
+Some of the Martian landscapes were just absolutely gorgeous in 3D. I don't think you're I think you're okay if you want to see this not in 3D
 
 [00:13:31] Adam:  
 I think you're totally fine in fact actually I think the Mars is a character in this.

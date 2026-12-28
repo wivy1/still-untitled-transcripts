@@ -743,7 +743,7 @@ No, it didn't seem like a lot to me
 Did you throw it?
 
 [00:19:58] Adam:  
-I was on the Alameda runway I was expecting to go half the runway
+I was on the Alameda runway. I was expecting to go half the runway
 
 [00:20:03] Will:  
 Okay okay and Norm any other Do we feel like we've mined the Alcatraz topic entirely Yeah.

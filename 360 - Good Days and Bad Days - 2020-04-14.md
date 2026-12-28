@@ -383,7 +383,7 @@ Yeah,
 Yeah.
 
 [00:20:17] Adam:  
-Oh, oh, Norm. I want to tell you. Actually, this is apropos of nothing, but I made I shot a bunch of new builds last week, and one of them was I fixed something on my table saw, and I had gotten a care package from Tom Sachs, and one of the things I got from him was this, so I wore it for the build in solidarity with Tom back in New York.
+Oh, oh, Norm. I want to tell you. Actually, this is apropos of nothing, but I made I shot a bunch of new builds last week, and one of them was I fixed something on my table saw, and I had gotten a care package from Tom Sachs, and one of the things I got from him was this. So I wore it for the build in solidarity with Tom back in New York.
 
 [00:20:36] Will:  
 Awesome.

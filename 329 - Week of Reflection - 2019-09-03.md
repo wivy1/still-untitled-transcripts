@@ -827,7 +827,7 @@ Yeah.
 And it's constantly moving.
 
 [00:24:41] Norm:  
-Yeah. Wow. But they do things with the sets here. There's a big library with this, and they do a lot of like the director pushed the puppeteers to do longer shots, so it's not just within the frame of you know two puppets talking to each other. They do oners.
+Yeah. Wow. But they do things with the sets here. There's a big library with this. And they do a lot of like the director pushed the puppeteers to do longer shots, so it's not just within the frame of you know two puppets talking to each other. They do oners.
 
 [00:24:57] Adam:  
 Oh wow! Right. Wow.
