@@ -545,7 +545,7 @@ The thing for me, the thing that I love about MythBusters, and I came to it late
 Right, right.
 
 [00:16:32] Will:  
-But the thing that I love is like I never needed to know if you could put enough cornstarch in water to walk on it, but I learned interesting stuff. Enough interesting stuff along the way that it was really gratifying.
+But the thing that I love is like I never needed to know if you could put enough cornstarch in water to walk on it, but I learned interesting stuff, enough interesting stuff along the way that it was really gratifying.
 
 [00:16:44] Adam:  
 Yeah,

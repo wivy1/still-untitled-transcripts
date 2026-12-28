@@ -125,7 +125,7 @@ Right. So my experience
 Blank discs, just to be clear,
 
 [00:05:47] Adam:  
-Exactly. So my experience of Radio Shack over the past 25 years I've been in San Francisco is that they've never lived up to the promise of what I hoped they would be. I mean, if I needed a switch. And I needed three or four of them. They would have two or three of them. It was amazing their ability to not have in stock the thing I needed, or to have the wrong number.
+Exactly. So my experience of Radio Shack over the past 25 years I've been in San Francisco is that they've never lived up to the promise of what I hoped they would be. I mean, if I needed a switch. And I needed three or four of them they would have two or three of them. It was amazing their ability to not have in stock the thing I needed, or to have the wrong number.
 
 [00:06:09] Norm:  
 That was the token business. It was like we have it because that's what we're kind of known for. But that's not where they're making money from.

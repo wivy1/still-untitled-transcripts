@@ -470,7 +470,7 @@ Right?
 Names of things, knowing the names.
 
 [00:16:17] Adam:  
-Yeah, I do a stage tour. I'm doing the touring around the country for the last five years, and I'm writing one now for next year. But when you do a stage tour of houses where you show up with trucks full of equipment that has to be put together, it turns out that theaters and managers and people who are in that industry, the only question they ever want to know about your tour is how many trucks. Like ours is a two-truck show, and that phrase, " It's a two-truck show," carries with it most of what people need to know to know how long the load-in is likely to be, how complicated the breakdown is likely to be. The number of personnel they'll need to hire, all of that is exemplified in just the number of trucks. And I love that, like they know the question to ask, not what's your budget, what's the plot, what is how many people are in that?
+Yeah, I do a stage tour. I'm doing the touring around the country for the last five years, and I'm writing one now for next year. But when you do a stage tour of houses where you show up with trucks full of equipment that has to be put together, it turns out that theaters and managers and people who are in that industry, the only question they ever want to know about your tour is how many trucks. Like ours is a two-truck show, and that phrase, " It's a two-truck show," carries with it most of what people need to know to know how long the load-in is likely to be, how complicated the breakdown is likely to be, the number of personnel they'll need to hire, all of that is exemplified in just the number of trucks. And I love that, like they know the question to ask, not what's your budget, what's the plot, what is how many people are in that?
 
 [00:17:08] Simone:  
 It's good, yeah.
@@ -731,7 +731,7 @@ And we were big fans of The Martian, both the book and the movie, last year. Ada
 Yes.
 
 [00:24:05] Norm:  
-Neal Stephenson. That's what I wanted to bring up. Is that since we podcasted last, they've announced that Ron Howard is going to direct the movie,
+Neal Stephenson. That's what I wanted to bring up is that since we podcasted last, they've announced that Ron Howard is going to direct the movie,
 
 [00:24:13] Adam:  
 Yes,

@@ -737,7 +737,7 @@ Well, I said you know Peter Jackson. Although there's a lot of CG in Hobbit. Whe
 Well, I mean, he built a whole studio to make orc swords.
 
 [00:22:51] Adam:  
-Absolutely, and Favreau he came by the set, and I mentioned I love that he loves practical effects, and he just lit up to talk about how much fun it is in Zathura and Iron Man to do things. Practically, and to give the audience a sort of a much more physical sense of what's going on. That's and the actors. Frankly, it's like I don't think we're ever going to get to a place. I'll say this: where all films are just actors in green suits against a green background with everything composited on them. Nobody wants to make those movies. Movies should be fun to make for the people making them, as well as being fun to watch. And it's fun to put on costumes and play that these giant things are happening. And that's one of the reasons actors do it so much.
+Absolutely, and Favreau he came by the set, and I mentioned I love that he loves practical effects, and he just lit up to talk about how much fun it is in Zathura and Iron Man to do things practically, and to give the audience a sort of a much more physical sense of what's going on. That's and the actors. Frankly, it's like I don't think we're ever going to get to a place. I'll say this: where all films are just actors in green suits against a green background with everything composited on them. Nobody wants to make those movies. Movies should be fun to make for the people making them, as well as being fun to watch. And it's fun to put on costumes and play that these giant things are happening. And that's one of the reasons actors do it so much.
 
 [00:23:37] Will:  
 That was a very thorough answer.

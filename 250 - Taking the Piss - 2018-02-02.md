@@ -719,7 +719,7 @@ It's in Chicago. Gone. It's always in like January, which is the best time of ye
 Nice.
 
 [00:20:55] Will:  
-I saw a bunch of friends of Tested Dan Shapiro and a bunch of other folks that that you guys all know. I learned how to. I got to so Ord Camp is a it's a foo camp alike. So it's like a build your own conference. They just bring a bunch of interesting people and give everybody post it notes at the start of the conference and tell people to either. Write something that they're happy to teach people, or write something they'd like to learn about, and then you stick it on a big board, and it kind of self organizes into a schedule.
+I saw a bunch of friends of Tested Dan Shapiro and a bunch of other folks that that you guys all know. I learned how to. I got to so Ord Camp is a it's a foo camp alike. So it's like a build your own conference. They just bring a bunch of interesting people and give everybody post it notes at the start of the conference and tell people to either write something that they're happy to teach people, or write something they'd like to learn about, and then you stick it on a big board, and it kind of self organizes into a schedule.
 
 [00:22:29] Adam:  
 That sounds really cool.
@@ -779,7 +779,7 @@ Usually and you know the answer was basically hey there's an understudy. And one
 Fascinating.
 
 [00:25:33] Will:  
-Yeah, it was super good. Ord camp. If you have a chance to go to a Foo Camp, a Foo Camp like thing, highly recommend it. If you think it sounds cool, start one yourself. Like Ord camp had 400 people, 450 people. They're basically as big as they can get for the space they have now. I think, and it started as 35 people or 50 people 10 years ago. Now, so
+Yeah, it was super good. Ord camp. If you have a chance to go to a Foo Camp, a Foo Camp like thing, highly recommend it. If you think it sounds cool, start one yourself. Like Ord camp had 400 people, 450 people. They're basically as big as they can get for the space they have now, i think, and it started as 35 people or 50 people 10 years ago. Now, so
 
 [00:25:54] Adam:  
 I so want to go. I've never been able to make the time work. We were in New Zealand.
@@ -836,7 +836,7 @@ Get that on the way to Dubai.
 Okay,
 
 [00:27:02] Adam:  
-Not not but Air New Zealand, without a doubt, full stop. My favorite airline. They have like hundreds and hundreds of movies. Last time I flew them, not this time, but last time they had a category of movies. That Bill Murray's in, that was like one of the choices you could make.
+Not not but Air New Zealand, without a doubt, full stop. My favorite airline. They have like hundreds and hundreds of movies. Last time I flew them, not this time, but last time they had a category of movies that Bill Murray's in, that was like one of the choices you could make.
 
 [00:27:19] Will:  
 I can't imagine a better cat. Did they have quick change? That's the one you know, the deep cut, I guess.

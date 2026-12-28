@@ -188,7 +188,7 @@ It is the pain of life. Better to happen now than later.
 But coincidentally, I am from the same town that Denis Villeneuve is from.
 
 [00:04:48] Adam:  
-Interesting. And obviously, you and I both being Blade Runner geeks, we've been being asked for the last couple of years that this film has been in production. If we're excited, and the answer is we've been provisionally excited, but we've been disappointed so many times by big reboots of franchises that meant a lot to us.
+Interesting. And obviously, you and I both being Blade Runner geeks, we've been being asked for the last couple of years that this film has been in production if we're excited, and the answer is we've been provisionally excited, but we've been disappointed so many times by big reboots of franchises that meant a lot to us.
 
 [00:05:12] Norm:  
 Reboots or sequels or forced sequels. I mean, the fact that

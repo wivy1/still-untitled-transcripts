@@ -1103,7 +1103,7 @@ I mean, I feel like we've been talking about that since the Watchmen,
 Probably
 
 [00:26:08] Will:  
-Right, right, and or maybe Kingdom Come. I don't know, whatever some comic book arc 20 years ago. I hope that we can go back to just punching people and not thinking about the civilian casualties quite as much. The thing about the airport sequence to me. Is that it was incredibly coherent. This is the thing I loved about the Winter Soldier too. Is at no point did I get lost in action. At no point did I think, oh, where? Hold on, where is Black Widow and Black Panther? Where what are they doing standing?
+Right, right, and or maybe Kingdom Come. I don't know, whatever some comic book arc 20 years ago. I hope that we can go back to just punching people and not thinking about the civilian casualties quite as much. The thing about the airport sequence to me is that it was incredibly coherent. This is the thing I loved about the Winter Soldier too is at no point did I get lost in action. At no point did I think, oh, where? Hold on, where is Black Widow and Black Panther? Where what are they doing standing?
 
 [00:26:34] Adam:  
 It's almost like the opposite of Bayhem.

@@ -665,7 +665,7 @@ Well, it could also be legal exposure.
 Yes, and then they all talk about you know them, the horrible things other people have done, but these were also the top members that
 
 [00:18:41] Adam:  
-Look, I think that I think with 160 lawyers, they crawled over. Every single potentially actionable phrase and edited it out, or phrased it in such a way as to be, " This happened to me, not this happened to someone else." While I was, I mean, I really think that they were. I can only imagine how carefully they vetted every every single bit of that.
+Look, I think that I think with 160 lawyers, they crawled over every single potentially actionable phrase and edited it out, or phrased it in such a way as to be, " This happened to me, not this happened to someone else." While I was, I mean, I really think that they were. I can only imagine how carefully they vetted every every single bit of that.
 
 [00:19:06] Norm:  
 Two asides that are maybe relevant to us. One, they have it. There's an acronym, the RPF, mixed experience.

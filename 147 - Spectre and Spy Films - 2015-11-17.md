@@ -977,7 +977,7 @@ Right. Yeah.
 And not get so from watching the trailer, I wanted to see a movie where James Bond was actually vulnerable and afraid for half the movie.
 
 [00:24:41] Adam:  
-Actually, even more than that, right? Because what the trailer promises is that. Whoever this is, has been one or two or three steps ahead of Bond for his whole life.
+Actually, even more than that, right? Because what the trailer promises is that whoever this is, has been one or two or three steps ahead of Bond for his whole life.
 
 [00:24:50] Will:  
 Yeah,

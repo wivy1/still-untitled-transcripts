@@ -143,7 +143,7 @@ Let's do it.
 The three-body problem. You mentioned it last week on the podcast. I went and bought it at the bookstore in the airport on my way to Los Angeles last week. I plowed through it. It is phenomenal.
 
 [00:02:37] Will:  
-I couldn’t. It's what I wanted. Ready Player One to be.
+I couldn’t. It's what I wanted ready Player One to be.
 
 [00:02:40] Adam:  
 This is a deep science fiction. It's Chinese. It's translated. There is a lot to get to know about Chinese culture that is footnoted in the book.

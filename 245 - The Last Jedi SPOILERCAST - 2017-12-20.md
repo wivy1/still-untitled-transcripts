@@ -230,7 +230,7 @@ It is the most cinematic. That shot where Luke is walking away from the flaming 
 It all feels real.
 
 [00:08:01] Adam:  
-Oh, that was a little spoiler, but it's a tiny bit. Not really. I also think that you know one of the things in retrospect, looking back at Lucas George Lucas's legacy, is Lucas and Spielberg were. A real pair in their love of cinema, and Scorsese on a different level as a filmmaker because he's making different kinds of movies. But like Lucas is referencing all sorts of film history in the original trilogy, especially Star Wars, and Johnson is too, and not necessarily the same pieces of film history, which makes it really interesting and feel of a piece, but not like a copy.
+Oh, that was a little spoiler, but it's a tiny bit. Not really. I also think that you know one of the things in retrospect, looking back at Lucas George Lucas's legacy, is Lucas and Spielberg were a real pair in their love of cinema, and Scorsese on a different level as a filmmaker because he's making different kinds of movies. But like Lucas is referencing all sorts of film history in the original trilogy, especially Star Wars, and Johnson is too, and not necessarily the same pieces of film history, which makes it really interesting and feel of a piece, but not like a copy.
 
 [00:08:42] Will:  
 It's like an alternative universe. It's as if George Lucas was into these other things instead of Hidden Fortress, and yeah.
@@ -506,7 +506,7 @@ In 3D Sony projector, and then I saw it in the XD, and the XD far and away was t
 Yeah, I have no interest in 3D.
 
 [00:19:25] Will:  
-But like I wear glasses, and double glasses suck. No matter how nice the glasses are,
+But like I wear glasses, and double glasses suck no matter how nice the glasses are,
 
 [00:19:29] Adam:  
 You know how they have those like. Double glasses.

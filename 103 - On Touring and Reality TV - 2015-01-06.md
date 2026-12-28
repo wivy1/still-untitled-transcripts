@@ -794,7 +794,7 @@ We should make a.
 Well, that was I thought that was a one off. I didn't realize that was a regular thing.
 
 [00:19:54] Adam:  
-No, apparently they're doing that. I regular. Wow. I happened to be walking my dogs in Dolores Park today when some guys from the Exploratorium are doing an exhibit about specifically about morality and public morality, like. Do you clean up after your dog if no one's looking, kind of thing? And they interviewed me.
+No, apparently they're doing that. I regular. Wow. I happened to be walking my dogs in Dolores Park today when some guys from the Exploratorium are doing an exhibit about specifically about morality and public morality, like: Do you clean up after your dog if no one's looking, kind of thing? And they interviewed me.
 
 [00:20:10] Will:  
 Yes, yes, you do.

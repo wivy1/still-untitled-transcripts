@@ -476,7 +476,7 @@ And that means they made 20 of everything: 20 helmets, backpacks, front packs, b
 And that includes the stuff that like the other cast members wore for the 10 minutes that they were on Mars?
 
 [00:16:54] Adam:  
-Right, right. So, and then they're making some that are different sizes for the different actors. But when it comes by the end of filming. Things have gotten mixed and matched because something broke, and we got to replace this. And this actor has got bigger hands than we thought, or something, et cetera. So we know it's definitely a Watney labeled helmet inside of the suit. It said " stunt" inside of one of the parts. Certainly, it might not have started as a stunt, but it might have ended as a stunt because it got broken. So it's fine, just for a running shot, that kind of thing. But this is the kind of access I have never gotten from anybody.
+Right, right. So, and then they're making some that are different sizes for the different actors. But when it comes by the end of filming, things have gotten mixed and matched because something broke, and we got to replace this. And this actor has got bigger hands than we thought, or something, et cetera. So we know it's definitely a Watney labeled helmet inside of the suit. It said " stunt" inside of one of the parts. Certainly, it might not have started as a stunt, but it might have ended as a stunt because it got broken. So it's fine, just for a running shot, that kind of thing. But this is the kind of access I have never gotten from anybody.
 
 [00:16:54] Will:  
 From a studio, for sure.

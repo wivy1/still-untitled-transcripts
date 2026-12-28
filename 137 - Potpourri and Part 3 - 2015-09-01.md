@@ -833,7 +833,7 @@ So, without going to all the specific plot points, what were the things you like
 So, I thought that the third part of the book could have easily been an Arthur Clarke-style 2001 epilogue. At 5,000 years in the future, and then it [unclear: it/-] opens with a descendant of Dinah stepping out of the cradle onto the [unclear: the/-] new primordial Earth, and seeing a cheetah eat a lion or something, a lion eat a elk or something, and then close. I understand why he like. I think I got the strong feeling reading the third part. I know a lot of people didn't like it. I got the strong feeling reading the third part that Neal Stephenson had a strong vision for what he wanted that to be.
 
 [00:23:22] Adam:  
-Oh, I think so too. Especially when you read the interviews and see that, and we talked about this on the podcast that Neal had developed this as a video game, as a television series, as a film, and it was very. I think that when you talk about developing that stuff. There's a lot to develop in the first two parts, but the third is where I think a lot of his
+Oh, I think so too, especially when you read the interviews and see that, and we talked about this on the podcast that Neal had developed this as a video game, as a television series, as a film, and it was very. I think that when you talk about developing that stuff. There's a lot to develop in the first two parts, but the third is where I think a lot of his
 
 [00:23:42] Norm:  
 World building,

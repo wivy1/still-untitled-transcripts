@@ -377,7 +377,7 @@ Yeah, I still had not seen the majority of them, but I've seen enough of the mov
 14 nominations,
 
 [00:09:06] Norm:  
-And then he went up and thanked. Everyone he's worked with,
+And then he went up and thanked everyone he's worked with,
 
 [00:09:09] Adam:  
 Yeah, no, he's an amazing guy. I heard this about Blade Runner and other films. He does not have a second unit.

@@ -668,7 +668,7 @@ From 2001, and well, I've had a crap ton of phone calls today and meetings and s
 Correct me if I'm wrong. The Star Child that we saw at the Stanley Kubrick exhibit, the traveling exhibit, was that the original?
 
 [00:16:24] Adam:  
-I believe that was. Wow. Wow. That's the actual one. You can see the eye mechanics in there, so the eyes did move in the shot slightly. So I want to work with Jeremy to put in a little circuit that. Makes the eyes move,
+I believe that was. Wow. Wow. That's the actual one. You can see the eye mechanics in there, so the eyes did move in the shot slightly. So I want to work with Jeremy to put in a little circuit that makes the eyes move,
 
 [00:16:35] Norm:  
 And when you're talking about eye mechs, this isn't the first eye mechs you've made.

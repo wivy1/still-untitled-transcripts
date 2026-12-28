@@ -650,7 +650,7 @@ Yeah, not icebergs. You don't crash an iceberg.
 No, no, no.
 
 [00:16:18] Norm:  
-But like big, massive ice sheets. Where if you went outside and you see a mile to left, mile to forward, mile to the right, starboard, port side, it was all ice.
+But like big, massive ice sheets where if you went outside and you see a mile to left, mile to forward, mile to the right, starboard, port side, it was all ice.
 
 [00:16:25] Will:  
 And then behind you,

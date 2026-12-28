@@ -251,7 +251,7 @@ Yeah, Jamie and I were the opening act for Stephen and John. Wow! They asked us 
 As is it an incomprehensible? Like
 
 [00:08:02] Adam:  
-It's incomprehensible. Yes, we did a wave that started at the front and took something like 65 seconds to reach the back of the mall, a mile away. And back to the stage.
+It's incomprehensible. Yes, we did a wave that started at the front and took something like 65 seconds to reach the back of the mall, a mile away and back to the stage.
 
 [00:08:12] Will:  
 And you were at the Washington Memorial or the Lincoln Memorial?
@@ -902,7 +902,7 @@ he's a fantastic comedian, a terrific rapper. My kids love him.
 Yeah.
 
 [00:22:33] Adam:  
-And he's unbelievable in this show. I've been hiding my hyperbole because this show blew my freaking mind. How amazing it was! The dip into a culture I know nothing about, putting me right in the middle of it. Fascinating characters, all of them really interesting, beautifully written, beautifully acted. Gorgeously shot. It's incredible,
+And he's unbelievable in this show. I've been hiding my hyperbole because this show blew my freaking mind. How amazing it was! The dip into a culture I know nothing about, putting me right in the middle of it. Fascinating characters, all of them really interesting, beautifully written, beautifully acted, gorgeously shot. It's incredible,
 
 [00:23:00] Norm:  
 And to a point where you don't want to give any of the plot away because it's something to be watched and enjoyed.

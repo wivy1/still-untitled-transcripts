@@ -806,7 +806,7 @@ Right. I burned a bridge. There's small F failure, which is like I cut that chai
 Oh gosh, no!
 
 [00:25:26] Adam:  
-Right, and that's the trick. Is it's not about failing safely; it's really about being awake to what that path is going to be, instead of trying to impose the path on what's happening.
+Right, and that's the trick is it's not about failing safely; it's really about being awake to what that path is going to be, instead of trying to impose the path on what's happening.
 
 [00:25:36] Simone:  
 Yeah, being, I mean, being flexible. And I see, I mean, I still see the build process as getting to know the idea. In some way,

@@ -269,7 +269,7 @@ Cardboard dolly that you fold out.
 I tell you, if you pulled up in some like McLaren sports car, you might not be able to drive away with the Lego set unless you didn't have a passenger. Let's just put it that way.
 
 [00:11:30] Norm:  
-Right. The instruction manual is seven pounds. I love like these little tidbits, right? Like, but it was such an enjoyable build, both because of the finished model's beautiful and it being the biggest, the most pieces for any official Lego set, but also. The collaboration that we got to - you know - we had a dozen people total working on it.
+Right. The instruction manual is seven pounds. I love like these little tidbits, right? Like, but it was such an enjoyable build, both because of the finished model's beautiful and it being the biggest, the most pieces for any official Lego set, but also the collaboration that we got to - you know - we had a dozen people total working on it.
 
 [00:11:50] Adam:  
 Super fun,
@@ -653,7 +653,7 @@ It's like a musical a bit, and. It feels to me like the requirement of his chara
 Presence on screen.
 
 [00:28:43] Adam:  
-Presence on screen, and you just love this person. You need to be near them. They draw you towards them, and he. Doesn't quite sell that to me in the opening two bits, but that is the most minor thing. It is a super fun movie that had me like putting knuckle marks into my couch because I was so. Plus, I will also say this: the driving is maybe some of the best driving I have ever seen in a movie ever, and it feels. I'm not spoiling anything. If I hope not, it feels to me watching it like it feels when you're doing that kind of tactical driving. I'm not saying I'm as good as that character.
+Presence on screen, and you just love this person. You need to be near them. They draw you towards them, and he doesn't quite sell that to me in the opening two bits, but that is the most minor thing. It is a super fun movie that had me like putting knuckle marks into my couch because I was so. Plus, I will also say this: the driving is maybe some of the best driving I have ever seen in a movie ever, and it feels. I'm not spoiling anything. If I hope not, it feels to me watching it like it feels when you're doing that kind of tactical driving. I'm not saying I'm as good as that character.
 
 [00:29:24] Norm:  
 You mean the filming, the way they filmed it, the way. Yeah,

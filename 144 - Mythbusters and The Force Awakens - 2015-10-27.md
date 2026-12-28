@@ -191,7 +191,7 @@ There's just a couple of stories that I would have loved to have done. A couple 
 Okay.
 
 [00:09:40] Adam:  
-I mean, I don't know that it's ever going to come up again. I don't know if Discovery I don't know what's going to happen, but I can't stop collecting myths. And it's not like I'm going to start to reboot MythBusters because I'm not. We're finished with this show. But it's still in my nature. Every time I see a news story that has something testable in it, to put that on a list, and so it still goes on. Four things went on in the last few days.
+I mean, I don't know that it's ever going to come up again. I don't know if Discovery I don't know what's going to happen, but I can't stop collecting myths. And it's not like I'm going to start to reboot MythBusters because I'm not. We're finished with this show. But it's still in my nature, every time I see a news story that has something testable in it, to put that on a list, and so it still goes on. Four things went on in the last few days.
 
 [00:10:07] Norm:  
 I think there's a place for that.
@@ -800,7 +800,7 @@ or the Yoda or the Spock. Right, where in 2009 we knew Leonard Nimoy was part of
 right
 
 [00:25:58] Norm:  
-At the end of that movie. He got to live on,
+At the end of that movie, he got to live on,
 
 [00:26:00] Unknown speaker:  
 for that matter,

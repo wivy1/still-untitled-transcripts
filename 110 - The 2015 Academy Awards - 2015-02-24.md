@@ -305,7 +305,7 @@ But his timing was perfect.
 Timing was perfect.
 
 [00:08:06] Will:  
-Just to be clear. We were watching a screen, and he was just perfectly synced with miming that screen.
+Just to be clear, we were watching a screen, and he was just perfectly synced with miming that screen.
 
 [00:08:06] Will:  
 It was unbelievable,

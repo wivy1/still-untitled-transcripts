@@ -911,7 +911,7 @@ Yes.
 I'm calling mine the dookie because of the battery life.
 
 [00:24:55] Adam:  
-I need a name for my iPhone Plus, and it's not the Duke. Because you took that and it's great.
+I need a name for my iPhone Plus, and it's not the Duke because you took that and it's great.
 
 [00:25:01] Will:  
 Yeah.

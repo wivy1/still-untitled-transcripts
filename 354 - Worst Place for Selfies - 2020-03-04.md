@@ -1412,7 +1412,13 @@ All the signage was backwards.
 They did the same thing in The Social Network because their Harvard quad was they were using a different college whose quad was effectively a mirror image of Harvard's. So they literally made Harvard shirts for the actors that were reverse backwards. Oh my god! So they flipped everything in post.
 
 [00:34:09] Will:  
-What a good prop! Right? What a good
+What a good prop!
+
+[00:34:10] Adam:  
+Right?
+
+[00:34:11] Will:  
+What a good
 
 [00:34:11] Adam:  
 No. I know. I know that would be like the total weird deep cut of like, why are you wearing?

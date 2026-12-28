@@ -701,7 +701,7 @@ Yeah, but like it's very modest compared to what it became in the in you know se
 It's super inspiring. Go to Muppet Guys Talking. It's great. It's a really wonderful film. And I actually brought out a fan-made puppet of me, and he talked to the camera, and I talked to the camera for a little bit. And Frank goes, " Yeah, we'll call you.
 
 [00:22:53] Will:  
-Have we? Have we ever? Have you ever set up like the camera rig? You have everything here. You need to do it.
+Have we? Have we ever? Have you ever set up like the camera rig? You have everything here you need to do it.
 
 [00:22:58] Adam:  
 Yeah, I've never tried it. I've never tried it.
@@ -776,7 +776,7 @@ Oh, I'll show them to you after the podcast. I took these dimmable and color tem
 Oh, you didn't? You showed me these last time. Yeah, yeah, yeah.
 
 [00:24:04] Adam:  
-And honestly, they've changed my life. I have been working on a Jason Eaton kit. That I got recently, which we will
+And honestly, they've changed my life. I have been working on a Jason Eaton kit that I got recently, which we will
 
 [00:24:13] Norm:  
 At some point

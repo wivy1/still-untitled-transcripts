@@ -494,7 +494,7 @@ Get the hugs. No, people didn't want to come up and hug the bear. I think he loo
 Imagine why? He's a very affable looking bear. He doesn't look scary at all.
 
 [00:11:54] Norm:  
-He reads almost like can read in so many ways. Distinguished. Pissed, like the way mid walk where your hands are changes how it's received.
+He reads almost like can read in so many ways. Distinguished, pissed, like the way mid walk where your hands are changes how it's received.
 
 [00:12:04] Adam:  
 I literally have this kind of lope with him as I'm walking.

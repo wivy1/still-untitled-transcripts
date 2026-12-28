@@ -383,7 +383,7 @@ Yeah,
 But it's incredibly sweet, and you're right that when the mutuals admiration society makes all that tension go away.
 
 [00:13:07] Will:  
-But even when you go up and meet someone. Who doesn't know you? Which happens to me still,
+But even when you go up and meet someone who doesn't know you? Which happens to me still,
 
 [00:13:12] Adam:  
 Right?

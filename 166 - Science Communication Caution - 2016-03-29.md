@@ -479,7 +479,7 @@ Well, the Netflix algorithm is in one way an AI.
 Yeah, it's a it's. We'll look back at this as the beginning of the AI era, right now,
 
 [00:10:07] Norm:  
-Right, and knowledge, and some of the things we've been talking on other podcasts is AI in the news right now. At least when we're recording this, is Google's DeepMind.
+Right, and knowledge, and some of the things we've been talking on other podcasts is AI in the news right now, at least when we're recording this, is Google's DeepMind.
 
 [00:10:15] Adam:  
 Yes,

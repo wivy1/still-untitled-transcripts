@@ -707,7 +707,7 @@ Yeah.
 Before the thing implodes.
 
 [00:24:27] Adam:  
-But we use tons of GoPros this season. We got many more Blackmagic cameras with prime lenses on them, and we use them much more as our GoPros. So there's some driving myths coming up this year. I think this. Current season ends with an episode about drifting, which is amazing. And Jamie and I got trained how to drift by Formula One drift champion Conrad Grunewald, who became a good friend. And he's an amazing guy. Wow. We have stuff from inside with Blackmagic's close up from inside the cars. It's just like, it's so beautiful.
+But we use tons of GoPros this season. We got many more Blackmagic cameras with prime lenses on them, and we use them much more as our GoPros. So there's some driving myths coming up this year. I think this current season ends with an episode about drifting, which is amazing. And Jamie and I got trained how to drift by Formula One drift champion Conrad Grunewald, who became a good friend. And he's an amazing guy. Wow. We have stuff from inside with Blackmagic's close up from inside the cars. It's just like, it's so beautiful.
 
 [00:25:01] Will:  
 No distortion. No distortion.

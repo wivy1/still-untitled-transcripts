@@ -314,7 +314,7 @@ We did. Well, no, we stayed in a hotel up there, but we have good. We have a lot
 Did you do down 101, or did you do down 5?
 
 [00:07:49] Adam:  
-We did down 101 this time. So we took from Portland. We went due west and then south down to Gold Beach. Oh man! We stayed that night in Gold Beach, and then we thought. We would have a choice about how to get home, but from Gold Beach,
+We did down 101 this time. So we took from Portland. We went due west and then south down to Gold Beach. Oh man! We stayed that night in Gold Beach, and then we thought we would have a choice about how to get home, but from Gold Beach,
 
 [00:07:51] Will:  
 Nope,
@@ -647,7 +647,7 @@ But not just creatures, but characters, and these are people you haven't met the
 Because I see the trailer, and Michael Shannon is in it and I just see Michael Shannon from Boardwalk Empire.
 
 [00:15:45] Adam:  
-Nope, even Michael Shannon is a very different character than you imagine. He is going to be. There's obviously you understand he's a villain, but I also saw downsizing.
+Nope, even Michael Shannon is a very different character than you imagine he is going to be. There's obviously you understand he's a villain, but I also saw downsizing.
 
 [00:15:56] Will:  
 Oh, the Matt Damon.

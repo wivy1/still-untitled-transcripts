@@ -122,7 +122,7 @@ I've been listening to nothing but Bond songs in my car all week. Wow. I've been
 Which ones do you know my name?
 
 [00:04:01] Adam:  
-You know my name is from the credit sequence for Casino Royale, which might. Be the greatest Bond credit sequence in history.
+You know my name is from the credit sequence for Casino Royale, which might be the greatest Bond credit sequence in history.
 
 [00:04:07] Norm:  
 It's not because it's not that old. There's a whole style with the opening in the old movies where before CG, it's all layered composites and mirrors, images, very.

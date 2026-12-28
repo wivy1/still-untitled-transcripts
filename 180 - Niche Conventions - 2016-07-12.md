@@ -761,7 +761,7 @@ I mean, we talk a lot on the podcast about wanting to visit makerspaces, big and
 Well, I think it's also one of those secondary aspects of the web making the world a little smaller because not only does the internet allow people to find communities, but it allows them to gather those communities on short notice sometimes and share their enthusiasms in one place.
 
 [00:19:52] Rebecca:  
-Yeah, yeah, and that's one of the nice things about things like Convergence or DragonCon stuff like that, where you have these individual tracks. Where if you're not interested in Star Wars, that's okay. There's a thousand other different. You can go to the Pokemon track or to the science track or whatever.
+Yeah, yeah, and that's one of the nice things about things like Convergence or DragonCon stuff like that, where you have these individual tracks where if you're not interested in Star Wars, that's okay. There's a thousand other different. You can go to the Pokemon track or to the science track or whatever.
 
 [00:20:08] Adam:  
 So, what kind of? I have a reasonable idea of the kind of guests you would have at Skepticon. I don't mean to say that I'm guessing right off the bat, but do you ever bring like a spy in the House of Love into the thing, like a pickup artist, to come give a talk?

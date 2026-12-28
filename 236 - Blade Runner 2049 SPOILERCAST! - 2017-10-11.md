@@ -641,7 +641,7 @@ Oh, that sucks.
 That was, it really sucked, and it was it's unforgivable. It's
 
 [00:18:41] Norm:  
-Giant, and then we don't have it in San Francisco, so it was the first time I experienced this. These are wall size, bright. LED IMAX logos that I suppose are supposed to be turned on during the credits, which some would argue that's unconscionable too.
+Giant, and then we don't have it in San Francisco, so it was the first time I experienced this. These are wall size, bright lED IMAX logos that I suppose are supposed to be turned on during the credits, which some would argue that's unconscionable too.
 
 [00:18:56] Adam:  
 But I could deal with that. I could deal with that on the credits,
@@ -2297,7 +2297,7 @@ After.
 Okay. Because it helped them hide her.
 
 [01:08:50] Will:  
-I do have to say it's another Ridley Scott. Produced movie about Jesus of Aliens or Jesus of Replicants or Jesus of AI or yeah so here we go look robot Jesus
+I do have to say it's another Ridley Scott produced movie about Jesus of Aliens or Jesus of Replicants or Jesus of AI or yeah so here we go look robot Jesus
 
 [01:09:03] Adam:  
 I think we should finish by I want to talk about my extreme disappointment at its difficult opening weekend that Blade Runner had they were on track they were tracking at 47 million and the film made 31 million domestic

@@ -230,13 +230,13 @@ Did it work?
 Seemed like it. We'll see if it holds.
 
 [00:08:33] Adam:  
-I have spilled more water on my latest laptop than ever before. I've spilled water over it at least three times, but in each case. Somehow the water managed to miss anything critical,
+I have spilled more water on my latest laptop than ever before. I've spilled water over it at least three times, but in each case, somehow the water managed to miss anything critical,
 
 [00:08:46] Will:  
 Hmm.
 
 [00:08:46] Adam:  
-And was just a totally superficial. Spill like here's a corner, there's a corner over here, and
+And was just a totally superficial spill like here's a corner, there's a corner over here, and
 
 [00:08:51] Will:  
 A modern MacBook, it's all battery, right? There's a little tiny motherboard, a whole lot of battery, and the battery only has a couple of places where anything can get on it. So
@@ -554,7 +554,7 @@ So when you're sanding, you're going to create two kinds of dust. You're going t
 Like the fines that kind of go up,
 
 [00:18:44] Adam:  
-Yeah, the really fine stuff. The fine stuff that goes in the air. Is the stuff you have to worry about.
+Yeah, the really fine stuff. The fine stuff that goes in the air is the stuff you have to worry about.
 
 [00:18:49] Unknown speaker:  
 Yeah. Yeah. Yeah.
@@ -908,7 +908,7 @@ Oh, Hugo!
 I have not seen it
 
 [00:33:09] Will:  
-From a plot standpoint. It's kind of slow and boring. From a history of film standpoint, the Lumiere
+From a plot standpoint, it's kind of slow and boring. From a history of film standpoint, the Lumiere
 
 [00:33:15] Adam:  
 Brothers,

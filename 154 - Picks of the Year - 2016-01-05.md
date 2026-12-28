@@ -428,7 +428,7 @@ God, Murakami's translator is amazing.
 I mean, that's a collaboration.
 
 [00:13:01] Adam:  
-It's yeah. Well, and Murakami actually speaks wonderful English, so he does look over his English translations and makes corrections. Apparently, which is one of the reasons his translations are so
+It's yeah. Well, and Murakami actually speaks wonderful English, so he does look over his English translations and makes corrections, apparently, which is one of the reasons his translations are so
 
 [00:13:11] Will:  
 Beautiful. Yeah, I don't know who did the translation. It's uh, it's actually. Yeah, it doesn't say he may have actually written. He may have done the translation himself. I, I don’t know.
@@ -839,7 +839,7 @@ Well, they're about building tension and releasing it all at once.
 All most of his movies have that. But like Reservoir Dogs and Hateful Eight, maybe go together as a pairing. They're different types of movies, and some types you can watch more than others.
 
 [00:23:54] Adam:  
-Yeah. So I have long maintained on this. Podcast that there are different categories of great movies. There are movies that you love. There are movies that are really important to you. There are movies that elicit certain emotions, and then there are movies that are, I think, objectively perfect films. I think of Galaxy Quest, Raiders of the Lost Ark, both as being objectively perfect films.
+Yeah. So I have long maintained on this podcast that there are different categories of great movies. There are movies that you love. There are movies that are really important to you. There are movies that elicit certain emotions, and then there are movies that are, I think, objectively perfect films. I think of Galaxy Quest, Raiders of the Lost Ark, both as being objectively perfect films.
 
 [00:24:11] Norm:  
 Back to the Future.

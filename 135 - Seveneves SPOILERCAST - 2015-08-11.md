@@ -485,7 +485,7 @@ That said, I don't kind of care because the story is really good.
 The story is so good. So yeah, go ahead.
 
 [00:15:39] Will:  
-No, he does this thing, and Pat Rothfuss talks about this on his podcast, the Untitled Rothfuss Podcast. He does with Max Temkin.
+No, he does this thing, and Pat Rothfuss talks about this on his podcast, the Untitled Rothfuss Podcast he does with Max Temkin.
 
 [00:15:46] Adam:  
 We got to have him on.

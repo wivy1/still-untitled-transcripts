@@ -350,7 +350,7 @@ It was fabulous. And I had an encounter with Next Generation Star Trek cast: Bre
 Yes,
 
 [00:09:24] Adam:  
-Marina. She was absolutely hilarious, lovely. Was introduced to me by Jonathan Frakes, and he says, " Do you recognize her?" And she says, " No." And she's got this beautiful British accent, which you don't hear on the show.
+Marina. She was absolutely hilarious, lovely, was introduced to me by Jonathan Frakes, and he says, " Do you recognize her?" And she says, " No." And she's got this beautiful British accent, which you don't hear on the show.
 
 [00:09:39] Unknown speaker:  
 Right.

@@ -350,7 +350,7 @@ It ends in a great great note. Ends in a really
 Amazing.
 
 [00:07:53] Norm:  
-They've called it like. A great pilot for a potential television show because it has an idea that you haven't really seen.
+They've called it like a great pilot for a potential television show because it has an idea that you haven't really seen.
 
 [00:07:59] Adam:  
 Oh my god, you are right! It is.
@@ -914,7 +914,7 @@ It's a masterpiece. Holy cow, is that movie great? And a significant portion of 
 He plays Caesar still,
 
 [00:20:42] Adam:  
-Yeah, yeah. And he's played Caesar for the all three of those movies. He also famously played King Kong. He played Snoke in the Last Jedi. Played Gollum in the Lord of the Rings, and the industry and the culture is still trying to figure out how to award people. Right, he hasn't been nominated for anything, even though he's recognized as a great actor. Doug Jones, too. Has been a muse for Guillermo since the beginning of his career. He's played many of the big monsters in his films, and he's an incredible physical performer. So much so that it's actually his voice that it's his voice in Hellboy too, not David Hyde Pierce.
+Yeah, yeah. And he's played Caesar for the all three of those movies. He also famously played King Kong. He played Snoke in the Last Jedi. Played Gollum in the Lord of the Rings, and the industry and the culture is still trying to figure out how to award people. Right, he hasn't been nominated for anything, even though he's recognized as a great actor doug Jones, too. Has been a muse for Guillermo since the beginning of his career. He's played many of the big monsters in his films, and he's an incredible physical performer. So much so that it's actually his voice that it's his voice in Hellboy too, not David Hyde Pierce.
 
 [00:20:42] Will:  
 Right.

@@ -269,7 +269,7 @@ And like I think phones are a superpower, right?
 Yeah, this is true. Yeah, it’s self-evolution.
 
 [00:08:40] Will:  
-Like my phone is faster than the computer that I owned in 2005 that was hardwired into the internet. Has a better connection, has a higher resolution screen.
+Like my phone is faster than the computer that I owned in 2005 that was hardwired into the internet has a better connection, has a higher resolution screen.
 
 [00:08:40] Adam:  
 Yeah, yeah.

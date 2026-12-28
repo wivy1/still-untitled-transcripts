@@ -419,7 +419,7 @@ Which was effectively the night San Francisco celebrated Halloween. Although the
 That's tonight.
 
 [00:14:51] Adam:  
-Yeah. Oh. And again, I don't know if the city allows it anymore, but I went to it years ago, and it was. I've never been in a crush of people where I did not have control over my forward movement. Like you're just in a crowd, and you're. Moving with the sea, which is very intense. Did you guys or are you guys doing anything for Halloween?
+Yeah. Oh. And again, I don't know if the city allows it anymore, but I went to it years ago, and it was. I've never been in a crush of people where I did not have control over my forward movement. Like you're just in a crowd, and you're moving with the sea, which is very intense. Did you guys or are you guys doing anything for Halloween?
 
 [00:15:11] Norm:  
 I'm not unfortunately. No, no, I'm resting,
@@ -659,7 +659,7 @@ Yeah.
 Sometimes the wired connection is more reliable.
 
 [00:22:12] Adam:  
-Oh, to be clear, to be sure. But for right now, this will work. I, you saw I fixed up the boot. So this is sometimes one of the things I do to relax. Is I'll take something that's already built and I'll just make it better and more refined and easier to work with.
+Oh, to be clear, to be sure. But for right now, this will work. I, you saw I fixed up the boot. So this is sometimes one of the things I do to relax is I'll take something that's already built and I'll just make it better and more refined and easier to work with.
 
 [00:22:30] Joey Fameli:  
 You should keep a little, just a little, some kind of hammer or knife. If that Wi-Fi connection fails, you could just in case of emergency, so you can see.

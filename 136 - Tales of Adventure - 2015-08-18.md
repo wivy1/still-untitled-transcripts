@@ -989,7 +989,7 @@ I mean, I was bummed because they had it behind glass. You couldn't take good ph
 to reboot the suit.
 
 [00:28:39] Will:  
-Reboot the suit exactly. But there were spacesuits that had been on the moon. There was stuff that has touched the moon. With moon dust on it.
+Reboot the suit exactly. But there were spacesuits that had been on the moon. There was stuff that has touched the moon with moon dust on it.
 
 [00:28:48] Adam:  
 Well, I've been so I've been getting back into this because we just ran the video of Ryan Nagata and his amazing, amazing Apollo replicas and his Mercury replica. He and I are working on a little project together.

@@ -350,7 +350,7 @@ When Lego first came out with the space Legos, and you could buy that little sla
 Oh yeah, yeah, computer console.
 
 [00:08:47] Adam:  
-I had I never had enough of those for the secret. Control rooms that I was building in all of my playsets, and so I still have in my Legos two that I hand drew onto like a white Lego.
+I had I never had enough of those for the secret control rooms that I was building in all of my playsets, and so I still have in my Legos two that I hand drew onto like a white Lego.
 
 [00:09:01] Will:  
 If you with the right pressure, you could have been an evil mad scientist with the with a secret underground lair, couldn't you?
@@ -1265,7 +1265,7 @@ So,
 But I did not feel like it was a binging thing. It's like if I'm sitting up at midnight. I'll watch.
 
 [00:31:06] Adam:  
-I was super compelled. Once I heard about the spoiler,
+I was super compelled once I heard about the spoiler,
 
 [00:31:07] Will:  
 But my theory after watching the first two episodes is that much as we learned in the second and third Matrix, sorry, speculative spoilers here. I guess I don't know.

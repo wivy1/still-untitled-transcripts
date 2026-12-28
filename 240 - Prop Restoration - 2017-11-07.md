@@ -1040,7 +1040,7 @@ Yep.
 And she doesn't do that. Like she grounds that whole series in a performance that I find completely remarkable.
 
 [00:29:17] Tom Spina:  
-But they did that for all of the characters. Like there's no one in that. That feels out of place or miscast, or is you know over or underdoing it. Like they all just fit so well.
+But they did that for all of the characters. Like there's no one in that that feels out of place or miscast, or is you know over or underdoing it. Like they all just fit so well.
 
 [00:29:26] Adam:  
 Hold on, I'm just looking at Norm's new iPhone X.

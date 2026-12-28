@@ -803,7 +803,7 @@ It was. It was really amazing. So we got to see. You know,
 It would not be the Dynaflow.
 
 [00:17:13] Adam:  
-This is 600 employees all making bags and wallets and beautiful. Things and the watch. I saw the watch assembly. We got there after hours, so most of the place was cleared out. But we saw where they're assembling watches. I mean, the beautiful, beautiful material and products coming out of Shinola.
+This is 600 employees all making bags and wallets and beautiful things and the watch. I saw the watch assembly. We got there after hours, so most of the place was cleared out. But we saw where they're assembling watches. I mean, the beautiful, beautiful material and products coming out of Shinola.
 
 [00:17:30] Will:  
 Norm. Norm covered those years ago on Tested.

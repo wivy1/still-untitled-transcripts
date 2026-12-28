@@ -203,7 +203,7 @@ Yes, he does. Oh, I have. And his voice is so soothing. Like he's actually he's 
 Yeah.
 
 [00:04:19] Rebecca:  
-He sounds like a person who is reading his book, but it's lovely in a way. Like his voice is just really relaxing and.
+He sounds like a person who is reading his book, but it's lovely in a way, like his voice is just really relaxing and.
 
 [00:04:26] Adam:  
 I tend to love hearing the authors read their work, even if they're not excellent at it.

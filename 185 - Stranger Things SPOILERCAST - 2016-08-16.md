@@ -593,7 +593,7 @@ Communication.
 Yeah.
 
 [00:14:59] Adam:  
-Well, and actually, to its credit, I think they got everyone on the same side around episode four. Is when all the information got to everybody about the thing crawling through the wall and that it's actually real.
+Well, and actually, to its credit, I think they got everyone on the same side around episode four is when all the information got to everybody about the thing crawling through the wall and that it's actually real.
 
 [00:15:11] Rebecca:  
 Right.
@@ -812,7 +812,7 @@ Yeah. So, and it's you're gonna be annoyed one way or the other. Either the mons
 Which made it kind of lame. Apparently, it was all practical, which I thought was great.
 
 [00:22:07] Norm:  
-Awesome. Yeah. I mean, the way the concept of the way they described it with no face, right, and no head, that was amazing. Because then once they unveiled that it was like this flower petal face, I love that part. But then once they put it in real bad, like stark lighting out in the open, then
+Awesome. Yeah. I mean, the way the concept of the way they described it with no face, right, and no head, that was amazing because then once they unveiled that it was like this flower petal face, I love that part. But then once they put it in real bad, like stark lighting out in the open, then
 
 [00:22:26] Adam:  
 It lost its terror. I thought the sound design of the sounds that it made was awesome.

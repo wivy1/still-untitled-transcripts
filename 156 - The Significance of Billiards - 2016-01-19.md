@@ -497,7 +497,7 @@ I'm inculcating them with solid bridges, bridging off the rail, good practices, 
 Yeah, once you know how to do that, you're like, oh man, I'm going to do this all the time. Always a mistake.
 
 [00:14:53] Adam:  
-No way. Yeah. So you really like yeah, it's a wonderful education, and it's bringing all of this stuff back to me because my game's in the. Toilet. I haven't played regularly for decades.
+No way. Yeah. So you really like yeah, it's a wonderful education, and it's bringing all of this stuff back to me because my game's in the toilet. I haven't played regularly for decades.
 
 [00:15:03] Will:  
 But the thing about it is, so I, for a while when I was in Tennessee before I moved here, I lived down the street from a pool hall, and it became it was the neighborhood bar first, and then I was like, well I'd play pool, and I was there long enough to know who I should and shouldn’t play,

@@ -560,7 +560,7 @@ It was worth it just to see that happen.
 And the night before our show, there was a BAHFest, right? You were part of Adam, right?
 
 [00:20:36] Adam:  
-I was BAHFest is scientists get up and defend absurd hypotheses, and that was really thrilling, deeply thrilling. Not just because of the distinguished panel of judges.
+I was BAHFest is scientists get up and defend absurd hypotheses, and that was really thrilling, deeply thrilling, not just because of the distinguished panel of judges.
 
 [00:20:52] Kishore:  
 Yeah. Carl Zimmer, who's the lead science reporter for the New York Times, was one of the judges.

@@ -926,7 +926,7 @@ Which is a great conceit because it's not always Star Trek,
 Right?
 
 [00:24:10] Norm:  
-And the characters, the main characters, at least, don't realize that they're being. Influenced by some writer in the past writing their television show.
+And the characters, the main characters, at least, don't realize that they're being influenced by some writer in the past writing their television show.
 
 [00:24:17] Will:  
 It's interesting because the universe, when it's not under control of the narrative, which is the
@@ -977,7 +977,7 @@ Who wouldn't fall in love with Sarah Silverman? I ask you.
 Yeah, speaking of
 
 [00:25:08] Norm:  
-In all Star Treks you go back to the time. There was a time travel episode where you go back to the era in which that show was written, which is how they know. To go back to that era,
+In all Star Treks you go back to the time. There was a time travel episode where you go back to the era in which that show was written, which is how they know to go back to that era,
 
 [00:25:18] Will:  
 Right?

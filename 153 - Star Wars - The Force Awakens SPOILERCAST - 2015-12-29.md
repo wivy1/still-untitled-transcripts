@@ -1667,7 +1667,7 @@ I know.
 Yeah, he played. He was terrific. Sniveling, sniveling.
 
 [00:44:02] Adam:  
-So there's something that I thought was really great about Star Wars that doesn't exist in the later films. Is Vader is not the supreme leader.
+So there's something that I thought was really great about Star Wars that doesn't exist in the later films is Vader is not the supreme leader.
 
 [00:44:10] Will:  
 The Tarkin Tarkin Vader,
