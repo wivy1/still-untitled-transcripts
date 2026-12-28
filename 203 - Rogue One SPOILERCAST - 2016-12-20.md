@@ -272,7 +272,7 @@ I am here to tell you this is maybe my favorite movie of 2016.
 Really?
 
 [00:06:17] Adam:  
-Whoa, yeah. Now I know that it's divisive, and like full caveat: if you got to be like me and love the old Vincent Minnelli musicals, the singing in the rain, and things like West Side Story, and you know,
+Whoa, yeah. Now I know that it's divisive, and like full caveat: if you got to be like me and love the old Vincent Minnelli musicals, the Singin' in the Rain, and things like West Side Story, and you know,
 
 [00:06:35] Norm:  
 Bright colors, breakout dance, choreography,

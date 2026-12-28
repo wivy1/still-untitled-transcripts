@@ -2012,10 +2012,10 @@ Yeah.
 And hey our friend Tony Zhang who made
 
 [00:50:26] Adam:  
-Tony Zhu
+Tony Zhou.
 
 [00:50:26] Will:  
-Zhu sorry who made
+Zhou, sorry, who made
 
 [00:50:28] Norm:  
 Every frame of painting

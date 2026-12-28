@@ -1067,7 +1067,7 @@ I am now going to sing instead of we're all agreeing we're in this world where p
 The world where everybody’s singing,
 
 [00:29:02] Adam:  
-Yeah, and you’re in this campy, awesome, crazy. And I agree with you. And it's actually a lot more like Singing in the Rain, which I think was one of its biggest,
+Yeah, and you’re in this campy, awesome, crazy. And I agree with you. And it's actually a lot more like Singin' in the Rain, which I think was one of its biggest,
 
 [00:29:02] Unknown speaker:  
 Yeah.
