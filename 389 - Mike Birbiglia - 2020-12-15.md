@@ -605,7 +605,7 @@ So I posted about it on Instagram the other day, and the thing that you're sayin
 Like Thank God for Jokes, which I've watched three times.
 
 [00:47:00] Mike Birbiglia:  
-Nice. Thank you, Adam. I oh, and speaking of which, and using Norm's idea, I'm going to write. This is for Adam, and we'll send this to you just so you.
+Nice. Thank you, Adam. I oh, and speaking of which, and using Norm's idea, I'm going to write. This is for Adam, and we'll send this to you just so you'll have [unclear].
 
 [00:47:11] Adam:  
 Oh, lovely, Mike! Thank you so much for coming on the podcast in the middle of your busy book tour.

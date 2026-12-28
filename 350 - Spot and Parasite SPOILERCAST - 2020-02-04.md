@@ -332,7 +332,7 @@ Okay.
 But yeah, the video, the first video is up is a little taste, and I'm very excited how well the video has done.
 
 [00:08:52] Norm:  
-And I think the response, I mean, there's a response online, also the response in person. I want to talk about both of those. Like people have already come up by watching the video with. A lot of like the same direction. They know when they see you and Spot together. Of course, there's going to be people cosplay, cosplay, cosplay, and then we're thinking in those terms, right?
+And I think the response, I mean, there's a response online, also the response in person. I want to talk about both of those. Like people have already come up by watching the video with a lot of like the same direction. They know when they see you and Spot together. Of course, there's going to be people cosplay, cosplay, cosplay, and then we're thinking in those terms, right?
 
 [00:09:09] Adam:  
 We are. I mean, one of the lovely things about producing a series like we are currently producing is we know what the expectations are, and it's really fun to both meet them and change them and modify them. That's actually some of the most fun of the storytelling.
