@@ -647,7 +647,7 @@ Yes, exactly, and so an expert can do that, and somebody on eBay usually can't. 
 Do experts reach out to you and try to be part of the show? And what do you look for when adding to that group?
 
 [00:32:05] Sam Farrell:  
-That's a good question. They do reach out. We have a lot of veterans, and I mean that as people who have been loyal to the show, not just been there for a long time. And it's hard to find a space for new people, but we're always looking, and we want to bring in people who are in areas that are exciting to young collectors and to help you know increase the breadth of the kind of audience that we can get and so on and so forth. But essentially, what the main criterion there were two or three, but is that they are well respected experts in their field and that any anybody I called in their field would say, yeah, I know him and I respect him.
+That's a good question. They do reach out. We have a lot of veterans, and I mean that as people who have been loyal to the show, not just been there for a long time. And it's hard to find a space for new people, but we're always looking, and we want to bring in people who are in areas that are exciting to young collectors and to help you know increase the breadth of the kind of audience that we can get and so on and so forth. But essentially, what the main criterion—there were two or three, but—is that they are well respected experts in their field and that any anybody I called in their field would say, yeah, I know him and I respect him.
 
 [00:32:48] Will:  
 Steve's okay.

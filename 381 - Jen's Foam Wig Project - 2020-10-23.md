@@ -77,7 +77,7 @@ Yeah, I did, and this is covered in the video, but I did a huge cardboard protot
 Ah, was there a point in which you decided on the size where you were like, I'm not sure I'm right about this. This might be too big.
 
 [00:05:35] Jen:  
-Yeah, I started off huge, like ridiculous, enormous, and I took some pictures, which I learned that from you. Like you want to see the thing, but you also want to see how it looks on camera. So I took some pictures. I looked at those. I ended up scaling it down a little bit, which is like it was even bigger than this. But, um, yeah, I went back and forth with the size a little bit. And what where does it feel like cartoony, but not ridiculous? Like I can't move in it. So
+Yeah, I started off huge, like ridiculous, enormous, and I took some pictures, which I learned that from you. Like you want to see the thing, but you also want to see how it looks on camera. So I took some pictures. I looked at those. I ended up scaling it down a little bit, which is like it was even bigger than this. But, um, yeah, I went back and forth with the size a little bit. And where does it feel like cartoony, but not ridiculous? Like I can't move in it. So
 
 [00:06:00] Norm:  
 You mentioned political - or political cartoons, and it really immediately evokes like just like the hand drawn like line drawings because of you know the way the curls are and you I think you talked about the balance as a fabricator and as a sculptor of something that can go way toward realism like people we know work in foam can make things look like other materials really try to hide the fact that it's foam but it's like it you going for the style leans into its materials and it's cartoonish

@@ -341,7 +341,7 @@ Yeah, he would sometimes say that just that part wasn't really clear. Or could y
 Huh, that's fascinating.
 
 [00:09:17] Adam:  
-And so then I read until I have a natural stopping point, and he'll then say, " Okay, let's go." And then when I reach the end of the chapter, if I haven't screwed up something egregiously, he'll say, " All right, on page you know 25, there was a sentence. This was weird. Let's just re-record that." But again, I have enough experience on camera and with my voice, I can almost always tell when I've flubbed something, and I know how they're editing, so I'll just reread that word and continue on. So they pretty much it was a very efficient process.
+And so then I read until I have a natural stopping point, and he'll then say, " Okay, let's go." And then when I reach the end of the chapter, if I haven't screwed up something egregiously, he'll say, " All right, on page you know 25, there's a sentence. This was weird. Let's just re-record that." But again, I have enough experience on camera and with my voice, I can almost always tell when I've flubbed something, and I know how they're editing, so I'll just reread that word and continue on. So they pretty much it was a very efficient process.
 
 [00:09:45] Will:  
 Onomatopoeia. Onomatopoeia. Onomatopoeia.
