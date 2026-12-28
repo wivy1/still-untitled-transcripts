@@ -331,10 +331,10 @@ It was a song by song riff on the Beatles remake of the Beatles album with origi
 [00:18:42] Will:  
 Well, and they of the first Star Wars specifically, they re-recorded all as you do when you do this kind of project. They re-recorded every instrument part on Sgt. Pepper, which when you like the, I hadn't really appreciated what an incredible ordeal that must have been until I saw them perform it live in Berkeley last weekend in with a 90-piece orchestra. Right, so they had the band.
 
-[00:18:42] Norm:  
+[00:19:06] Norm:  
 Oh, my gosh,
 
-[00:18:42] Will:  
+[00:19:07] Will:  
 Jude and Dan were Dan mostly sang he played a little bit of guitar. Jude plays keyboards and sings a little bit for a couple of the songs. He's not a Comfortable singer, but he did his Darth Vader parts, and oh my god, it was like it was one of those times where you know when you see somebody performing and they're performing in front of a big crowd and the crowd gets excited and that feeds the performer and then the performer gets excited and that feeds the crowd and it just has this great positive feedback loop.
 
 [00:19:35] Adam:  

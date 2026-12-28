@@ -673,10 +673,10 @@ Very bad.
 [00:25:16] Kishore:  
 Yes, exactly. And so I finally invested in a nice one. I got the nice pips. Oh, splurged on the nice pips. Oh, Captain! Of course.
 
-[00:25:16] Norm:  
+[00:25:28] Norm:  
 All right.
 
-[00:25:16] Kishore:  
+[00:25:29] Kishore:  
 Of course. I thought about going as science.
 
 [00:25:31] Adam:  

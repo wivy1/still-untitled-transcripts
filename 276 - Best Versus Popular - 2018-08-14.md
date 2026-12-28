@@ -616,7 +616,7 @@ Usual Suspects. So he did from that collaboration with Bryan Singer, and then Br
 [00:15:38] Unknown speaker:  
 Yeah,
 
-[00:15:38] Norm:  
+[00:15:58] Norm:  
 And also him doing a halo jump, jumping out of a back of a
 
 [00:16:03] Will:  

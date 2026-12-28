@@ -562,10 +562,10 @@ Oh man!
 [00:16:06] Norm:  
 Well, that list of things that you talked about having the armor, having a monster, having a fight of some kind, a prosthetic, that's essentially what we left the United States with - a story outline, you know, a few phone calls between them to see if could it be possible.
 
-[00:16:06] Adam:  
+[00:16:20] Adam:  
 Yeah.
 
-[00:16:06] Norm:  
+[00:16:21] Norm:  
 And when we got there, it was six days, one week to put it together, and to their credit, I mean, they are world class filmmakers in a special effects house. They were able to work with us. We were sitting in rooms like working on a script,
 
 [00:16:35] Adam:  

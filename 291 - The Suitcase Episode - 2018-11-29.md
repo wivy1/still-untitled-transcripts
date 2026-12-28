@@ -808,10 +808,10 @@ Making it your whole life,
 [00:23:07] Adam:  
 Making it your whole life. And so the it's a fascinating meditation on marriage, frankly, because they have a fake marriage but real children that they both really love.
 
-[00:23:07] Will:  
+[00:23:20] Will:  
 Yeah,
 
-[00:23:07] Adam:  
+[00:23:20] Adam:  
 And they have to partner to do this, and the tension of that marriage and the kids, which is tension in and of itself, plenty for everybody.
 
 [00:23:29] Norm:  

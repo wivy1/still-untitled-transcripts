@@ -619,7 +619,7 @@ I also you know I've been on podcasts and I've been on the radio where people do
 [00:14:03] Will:  
 Yeah.
 
-[00:14:03] Adam:  
+[00:14:17] Adam:  
 I, to me, it's a very intimate way to have a discussion, and I just I really dig it.
 
 [00:14:22] Will:  

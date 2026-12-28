@@ -568,10 +568,10 @@ But I'm often surprised when movies bypass those and I don't care about them. We
 [00:18:15] Norm:  
 Well, there's certain buy-ins I think, like in terms of Ready Player One, and not in terms of we're not going to talk spoilers. But I like the conceit is that that world is like essentially governed by a video game, and that the biggest corporation in the world is still beholden to the rules of a video game.
 
-[00:18:15] Adam:  
+[00:18:29] Adam:  
 Yeah,
 
-[00:18:15] Norm:  
+[00:18:29] Norm:  
 Doesn't make any sense, but you just buy into it.
 
 [00:18:31] Adam:  

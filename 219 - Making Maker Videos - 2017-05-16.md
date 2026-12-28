@@ -412,10 +412,10 @@ And that's why I can't read that stuff because to me, I don't need to have. I ne
 [00:19:48] Simone:  
 I think that's. Too like to me like I what I've come to realize is that I care about the comments from the people that like what I do and not so much of the comments of people who don't like what I do because it's like oh you don't like it just like don't watch it
 
-[00:19:48] Laura Kampf:  
+[00:20:02] Laura Kampf:  
 Yeah
 
-[00:19:48] Simone:  
+[00:20:03] Simone:  
 For example on like my Patreon page there I like really try and listen to what they want to see and what they like and what they don't like because it's like oh these are people who actually are into what you do and who want to see it grow and do well and who don't just want to push you down
 
 [00:20:17] Norm:  
