@@ -646,13 +646,13 @@ So the format of the film is a conversation on literally on couches, the five of
 [00:20:10] Adam:  
 Well, and how about oh my god,
 
-[00:20:12] Norm:  
+[00:20:12] Will:  
 you're talking about the Muppet movie campfire?
 
 [00:20:14] Adam:  
 No, and Kermit playing the guitar on the thing.
 
-[00:20:14] Norm:  
+[00:20:14] Will:  
 It's a banjo, sir.
 
 [00:20:18] Adam:  

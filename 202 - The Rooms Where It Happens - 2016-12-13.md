@@ -778,7 +778,7 @@ Oh, sorry,
 [00:25:49] Adam:  
 we went and saw the stage play of the Lion King here at the SHN Orpheum Theater in San Francisco as part of a shoot for Tested.
 
-[00:25:56] Unknown:  
+[00:25:56] Norm:  
 Yes, yes,
 
 [00:25:56] Adam:  
