@@ -134,7 +134,7 @@ or you can see that somebody brought stone from one place to another,
 right?
 
 [00:09:20] Will:  
-And that [unclear: indicates / ∅] okay, that's fascinating.
+And that, okay, that's fascinating.
 
 [00:09:23] Adam:  
 So one of the things I love about you, Sarah, is that you are such an unabashed nerd for this stuff. Like when we get together and we start talking about it, your eyes light up. And when I visited your house, I loved it. You said we're like in your living room, and your son's running around, and you said, " Would you like to come upstairs and see a real Egyptologist's library?" And it literally matched my mental image of what it should look like, right? Like books everywhere, scrolls sticking out of these shelves,
