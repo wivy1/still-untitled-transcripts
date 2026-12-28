@@ -644,7 +644,7 @@ he was famous years ago.
 He was famous as the actor Michael Keaton. Yes. Okay.
 
 [00:15:21] Norm:  
-A version of himself, Reagan Thompson, and he was in you know a series of very successful superhero films. He stopped doing them just like Michael Keaton didn't do Batman three in real life and turned down a lot of money. This actor didn't, and then it acknowledges that superhero films are very popular now. Robert Downey Junior. has made millions, and he's trying to revitalize his career by going to theater and he directs and stars and wrote writes wrote a theatrical production of Raymond Carver's " What We Talk About When We Talk About Love."
+A version of himself, Riggan Thomson, and he was in you know a series of very successful superhero films. He stopped doing them just like Michael Keaton didn't do Batman three in real life and turned down a lot of money. This actor didn't, and then it acknowledges that superhero films are very popular now. Robert Downey Junior. has made millions, and he's trying to revitalize his career by going to theater and he directs and stars and wrote writes wrote a theatrical production of Raymond Carver's " What We Talk About When We Talk About Love."
 
 [00:15:51] Will:  
 Okay.

@@ -944,7 +944,7 @@ There is no. We're not doing any more physical work to make MythBusters than we'
 Let's see. Fred Smith wants to know what's the hardest thing about the new format. Is it just the extra onus on you guys to be the connective tissue?
 
 [00:32:54] Adam:  
-For me, yeah. For me personally, you know, the I work hand in glove with my executive producer Dan Tapster about how these stories fit together, and I love working with Dan on the ground. Dan's not in San Francisco. He's across the world, and it's not like we can be in constant communication. So every sequence has to follow every other sequence. You have to tell a cohesive story when you're not sure how the editors are going to cut it, and you're not sure what the result of your experiment is going to be, which is usually. So that means the mental calisthenics that I have to do in working with my director Steve Christiansen and Jamie is significantly greater.
+For me, yeah. For me personally, you know, I work hand in glove with my executive producer Dan Tapster about how these stories fit together, and I love working with Dan on the ground. Dan's not in San Francisco. He's across the world, and it's not like we can be in constant communication. So every sequence has to follow every other sequence. You have to tell a cohesive story when you're not sure how the editors are going to cut it, and you're not sure what the result of your experiment is going to be, which is usually. So that means the mental calisthenics that I have to do in working with my director Steve Christiansen and Jamie is significantly greater.
 
 [00:33:39] Will:  
 Because you have to keep all avenues open.

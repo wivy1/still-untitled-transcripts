@@ -74,7 +74,7 @@ Yeah. So when I tour this fall, when Jamie and I tour this fall, it'll be. I thi
 Wow.
 
 [00:01:10] Adam:  
-That'll be yeah. We work six-day weeks. It's actually the rhythm ends up feeling great.
+Yeah. We work six-day weeks. It's actually the rhythm ends up feeling great.
 
 [00:01:26] Will:  
 Well, because you just do a show and then you get on the bus, go to sleep, and wake up the next morning in a new town, right?

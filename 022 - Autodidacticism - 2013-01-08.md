@@ -236,7 +236,7 @@ And many of the stand-up comedians I know are among the most introspective peopl
 It's got to be terrifying.
 
 [00:08:59] Adam:  
-Oh, absolutely. And but putting myself outside my comfort zone is a key part. Realizing that I'm setting myself up to do something that's really difficult is a key part of you know I'm not going to learn how to be a stand-up comedian. I've already understood that. There's just that's not what I've set my life up to do, and that's not what I'm going to be. That's not what I'm going to be great at.
+Oh, absolutely. And but putting myself outside my comfort zone is a key part. Realizing that I'm setting myself up to do something that's really difficult is a key part of you know I'm not going to learn how to be a stand-up comedian. I've already understood that. That's not what I've set my life up to do, and that's not what I'm going to be. That's not what I'm going to be great at.
 
 [00:09:26] Will:  
 You're not going to open at the Holiday Inn Laugh Factory in Peoria.
@@ -284,7 +284,7 @@ So to me, the most key aspect is the project.
 Okay.
 
 [00:11:00] Adam:  
-Is the - oh Huxley, you're not gonna - okay. All right, come on up. Is that you're not going to learn anything unless you have - you're not going to complete something unless you've given yourself something to be invested in. And for me, it's the end product. I want a thing, and now I'm invested in the thing. It's not like it's interesting. The video we did about dovetailing was a little bit misrepresentative of the way I learned because it's rare that I'll take a skill and just try it a bunch of times until I get it right. I'll usually all just jump right into a project, but dovetailing is difficult enough and finicky enough, and to be honest, hard enough to picture in your head.
+Is the - oh Huxley, you're not gonna - okay. All right, come on up. Is that you're not going to learn anything unless you have - you're not going to complete something unless you've given yourself something to be invested in. And for me, it's the end product. I want a thing, and now I'm invested in the thing. It's not like it's interesting. The video we did about dovetailing was a little bit misrepresentative of the way I learned because it's rare that I'll take a skill and just try it a bunch of times until I get it right. I'll usually just jump right into a project, but dovetailing is difficult enough and finicky enough, and to be honest, hard enough to picture in your head.
 
 [00:11:43] Will:  
 Yeah, it's spatially. It doesn't make sense spatially.
