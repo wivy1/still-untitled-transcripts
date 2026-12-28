@@ -833,7 +833,7 @@ Because it's like lots of arguing, right?
 It's such a good -
 
 [00:21:28] Adam:  
-People yelling, screaming, and wondering -
+People yelling and screaming, and wondering -
 
 [00:21:31] Norm:  
 Would that be fun for people to watch?

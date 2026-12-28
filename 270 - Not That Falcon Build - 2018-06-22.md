@@ -1547,7 +1547,7 @@ Well, there's a vibe to it that like it is a cool movie.
 It is a Rat Pack movie, very much very Mad Men. It's you know full that era type of politics and misogyny, and but it's also a heist movie, and seeing Vegas in 1960s so quaint.
 
 [00:38:10] Will:  
-I'm going to see Ocean's Eight this weekend. We saw Incredibles two last week. I know you haven't seen yet, Adam.
+I'm going to see Ocean's Eight this weekend. We saw Incredibles two last week. I know you haven't seen it yet, Adam.
 
 [00:38:16] Adam:  
 I got to see it. I got to see it.
