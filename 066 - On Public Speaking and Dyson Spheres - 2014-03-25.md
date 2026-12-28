@@ -479,7 +479,7 @@ but as far as South by so. That is also. I have given talks that I consider unsu
 What's the marker?
 
 [00:10:15] Adam:  
-Well unsuccessful. One of my problems as a writer is I tend to tell not show. I and you know I'm sure that now I'm revealing this. I'll get comments from people. Adam, you're telling not showing. I always have to remember to myself when I'm writing something out. Give examples. Take time to explain this thing.
+Well unsuccessful. One of my problems as a writer is I tend to tell not show. And you know I'm sure that now I'm revealing this. I'll get comments from people. Adam, you're telling not showing. I always have to remember to myself when I'm writing something out. Give examples. Take time to explain this thing.
 
 [00:10:35] Will:  
 That's one of the things that when you do the kind of writing that Norm and I do, it's the key.

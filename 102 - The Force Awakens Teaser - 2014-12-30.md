@@ -248,7 +248,7 @@ Teaser. It's what like eight shots.
 Now about so and can we say that there's a lot of bullshit with teasers, trailers, teasers for teasers? Here's one three second vine of the teaser trailer that will be unveiled tomorrow on Entertainment Tonight.
 
 [00:03:06] Adam:  
-It’s all part of a. It's all part. Hey, look! Nobody could possibly do as be as egregious as Tron was releasing a minute of footage every year for three years at Comic Con.
+It’s all part of a. It's all part. Hey, look! Nobody could possibly be as egregious as Tron was releasing a minute of footage every year for three years at Comic Con.
 
 [00:03:16] Norm:  
 Oh my goodness! Well, the first, to be fair, the first one was before the movie was greenlit, just to gauge the fan audience.
@@ -350,7 +350,7 @@ Oh no, it's the main one that you see. So the one that Matt Damon wears is prett
 A little bigger, a little clunkier.
 
 [00:05:10] Adam:  
-Right, but I mean they're all effectively on similar design features, and I like it. I like the waffle fabric. I like the. I like the backpack, the hard resin parts that are the suspenders.
+Right, but I mean they're all effectively on similar design features, and I like it. I like the waffle fabric. I like the backpack, the hard resin parts that are the suspenders.
 
 [00:05:22] Frank:  
 The glass is right here.

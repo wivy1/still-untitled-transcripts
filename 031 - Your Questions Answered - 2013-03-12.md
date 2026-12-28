@@ -89,7 +89,7 @@ Yeah.
 The Japanese maples we had out front of the house, which we thought were going to be really nice, looked like someone took a blowtorch to them.
 
 [00:01:29] Will:  
-Well, the thing I the way I judge is if you see rosemary growing wild on the side of the street, it's going to be cold and foggy because it's English,
+Well, the way I judge is if you see rosemary growing wild on the side of the street, it's going to be cold and foggy because it's English,
 
 [00:01:37] Adam:  
 right?

@@ -407,7 +407,7 @@ Yeah, it's amazing,
 and they're 99.99% as good. I don't get me wrong. I love my Mitutoyo and my Starrett calipers, and over the years, as a machinist, I have learned the value of really good ones. But as an entry level thing that allows you to measure the thickness of a human hair for $7, you can get a great digital caliper.
 
 [00:18:15] Kevin:  
-Yeah, and the way for the listeners, this is kind of like a sliding a ruler, like a slide rule. There's two parts to it that slide along, and then there's a little readout that gives you the measurement of the width that you're trying to measure. So you squeeze the little what do you call it the prongs, the two prongs, and it will read the length that inside or outside of what you're trying to measure. And so
+Yeah, and the way for the listeners, this is kind of like a sliding a ruler, like a slide rule. There's two parts to it that slide along, and then there's a little readout that gives you the measurement of the width that you're trying to measure. So you squeeze the little what do you call it the prongs, the two prongs, and it will read the length inside or outside of what you're trying to measure. And so
 
 [00:18:46] Will:  
 You can do depth too.
