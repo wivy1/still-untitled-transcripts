@@ -455,7 +455,13 @@ And to be clear, I've met him. He's always been very gracious to me. I just didn
 Well, I've heard so many stories about him, like being rude to people who walk up to him. I mean, you're a different space. I have -
 
 [00:13:43] Adam:  
-look. He doesn't know me literally from Adam. Yeah, the one time he met me, I was dressed as Jack Sparrow, and he thought I was a total weirdo, and also yet was really gracious. That's nice. That was really lovely. Karl Urban was there with a lot of the cast of the boys.
+look. He doesn't know me literally from Adam. Yeah, the one time he met me, I was dressed as Jack Sparrow, and he thought I was a total weirdo, and also yet was really gracious.
+
+[00:13:52] Will:  
+That's nice.
+
+[00:13:53] Adam:  
+That was really lovely. Karl Urban was there with a lot of the cast of the boys.
 
 [00:13:58] Norm:  
 Oh my goodness! Did you? Tell him
