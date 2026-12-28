@@ -238,7 +238,7 @@ On Top Chef, temperature is the judges are told to ignore temperature because th
 [00:03:48] Norm:  
 Right,
 
-[00:03:48] Adam:  
+[00:03:56] Adam:  
 With all the camera coverage and everything. Yeah,
 
 [00:03:57] Will:  

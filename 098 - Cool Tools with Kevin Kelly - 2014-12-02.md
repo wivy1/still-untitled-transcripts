@@ -589,7 +589,7 @@ I got a huge cutting mat for my work desk at home, and it was one of the best th
 [00:24:24] Kevin:  
 Right,
 
-[00:24:24] Will:  
+[00:24:29] Will:  
 Right. It works as a coaster. I can cut stuff there. I solder on it. If it spills, I don't worry about destroying my tabletop.
 
 [00:24:34] Adam:  

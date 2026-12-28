@@ -355,7 +355,7 @@ The Peltier goes out the back, so you put a radiator on the hot. Peltier is hot 
 [00:11:44] Adam:  
 Okay.
 
-[00:11:44] Will:  
+[00:11:56] Will:  
 And you just smack a radiator and a and like a five volt PC fan on that.
 
 [00:12:00] Adam:  

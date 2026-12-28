@@ -1153,7 +1153,7 @@ You know what I've started doing over the last few years is is I add. It only wo
 [00:36:11] Adam:  
 Yeah.
 
-[00:36:11] Will:  
+[00:36:18] Will:  
 So anything that I've been to, like that, if I'm in a city that I've been to before and I've had good meals, I can just go hit. Hey, here's what's near in the bookmarks, and you get a list of like five awesome things.
 
 [00:36:27] Adam:  

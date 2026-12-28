@@ -526,7 +526,7 @@ And he was animated so well. That within two seconds of his first appearance on 
 [00:14:01] Adam:  
 Yeah.
 
-[00:14:01] Will:  
+[00:14:09] Will:  
 I was like, " This is the best raccoon actor I've ever seen."
 
 [00:14:13] Adam:  

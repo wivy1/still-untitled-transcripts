@@ -343,7 +343,7 @@ So when you are animating, like on the Flintstones, right? Fred's house is a pai
 [00:10:49] Unknown speaker:  
 Oh, okay.
 
-[00:10:49] Adam:  
+[00:11:09] Adam:  
 His head is one color, his teeth are another, his shirt, etc.
 
 [00:11:11] Norm:  
@@ -373,7 +373,7 @@ Well, I was—so those are two separate operations.
 [00:11:49] Will:  
 Okay.
 
-[00:11:49] Adam:  
+[00:11:53] Adam:  
 So you know a dog might run through frame. Behind Fred, well, that dog needs to be mixed to be the correct color to be one shade behind Fred. So you mix the dog color, and all the animators get that color so they can paint.
 
 [00:12:07] Norm:  

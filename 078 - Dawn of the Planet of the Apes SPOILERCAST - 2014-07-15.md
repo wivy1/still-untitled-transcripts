@@ -988,7 +988,7 @@ So in the theater it's like a mid-sized theater. I would say maybe 800 people or
 [00:20:52] Adam:  
 Yeah.
 
-[00:20:52] Norm:  
+[00:21:00] Norm:  
 60% Of it is reserved seating. Like, it's clear signs on the seats, and this is the best seats in the house. Reserved
 
 [00:21:06] Adam:  
@@ -1225,7 +1225,7 @@ And that's a just to be, it's a really hard like.
 [00:26:58] Adam:  
 Oh, I know.
 
-[00:26:58] Will:  
+[00:27:01] Will:  
 Look at the history of fur and start with. I mean, it didn't start getting good until Monsters Inc., and even that's still kind of fuzzy and looks like a bad acrylic carpet.
 
 [00:27:08] Adam:  

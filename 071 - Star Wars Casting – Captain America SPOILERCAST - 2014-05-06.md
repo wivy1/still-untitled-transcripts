@@ -1045,7 +1045,7 @@ And a lot of people in both times I watched it, a lot of the people who don't re
 [00:26:03] Adam:  
 Right?
 
-[00:26:03] Norm:  
+[00:26:13] Norm:  
 Kind of remind people of that character.
 
 [00:26:14] Will:  
@@ -1162,7 +1162,7 @@ Sets you up, but you don't feel like you're being set up. That's the trick with 
 [00:28:52] Will:  
 Yeah,
 
-[00:28:52] Adam:  
+[00:28:57] Adam:  
 I don't want to know that you're telling me. Like, I mean, my favorite is the opening line of Lawnmower Man, which is, " Don't you understand, man? If I give the serum to those monkeys, there's no telling what will happen." It's like, really, couldn't you like buy me dinner first? Like, we don't have to.
 
 [00:29:12] Will:  

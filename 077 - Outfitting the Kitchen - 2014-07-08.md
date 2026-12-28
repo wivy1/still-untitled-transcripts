@@ -655,7 +655,7 @@ Do you cal? So I started calibrating those when they come in, just to make sure.
 [00:19:34] Adam:  
 Oh, really?
 
-[00:19:34] Will:  
+[00:19:38] Will:  
 I bought, and I want to say it was an Oxo years ago that I used, and it was off.
 
 [00:19:43] Adam:  
@@ -1480,7 +1480,7 @@ Yeah, like ideally, I think the YouTube videos always show like big prep bowls, 
 [00:38:53] Adam:  
 Bowls. 16 inch.
 
-[00:38:53] Norm:  
+[00:38:59] Norm:  
 You put them between them.
 
 [00:39:01] Adam:  

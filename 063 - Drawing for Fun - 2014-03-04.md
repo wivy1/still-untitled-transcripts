@@ -631,10 +631,10 @@ Can you talk about the specific process of your drawing?
 [00:13:01] Adam:  
 The process is yeah. So I’m using these. These mechanical pencils I buy, Papermate makes them, where you twist the pointy bit and the lead comes out the tip. My favorite mechanical pencils of all
 
-[00:13:01] Norm:  
+[00:13:13] Norm:  
 The ones that are yellow and they look like
 
-[00:13:01] Adam:  
+[00:13:15] Adam:  
 Yep. They look like pencils. Papermate, go get them. They buy them by the dozen. I have hundreds at any given point because I use them constantly.
 
 [00:13:22] Will:  

@@ -910,7 +910,7 @@ And it’s done the international tour. And in San Jose, it was a final stop, th
 [00:18:59] Adam:  
 Oh,
 
-[00:18:59] Norm:  
+[00:19:05] Norm:  
 And this past weekend was the final weekend of the final stop.
 
 [00:19:08] Will:  

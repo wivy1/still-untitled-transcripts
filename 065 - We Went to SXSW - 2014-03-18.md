@@ -1006,7 +1006,7 @@ Sense memory. The movie Space Station '76.
 [00:21:17] Will:  
 Yes,
 
-[00:21:17] Norm:  
+[00:21:20] Norm:  
 With all pretty good actors. Total low budget indie film about a life on a space station, as if it was a space station envisioned in the 1976 in the '70s.
 
 [00:21:30] Will:  

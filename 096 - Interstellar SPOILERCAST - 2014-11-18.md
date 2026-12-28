@@ -832,7 +832,7 @@ And then when NASA said they, I was then that they. Having the they of contact l
 [00:20:02] Will:  
 Right.
 
-[00:20:02] Norm:  
+[00:20:14] Norm:  
 And that's what Contact was about. Contact was you have the magic aliens and that.
 
 [00:20:18] Will:  

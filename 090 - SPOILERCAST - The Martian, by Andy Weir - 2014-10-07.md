@@ -430,7 +430,7 @@ And he's also personality-wise, the jokester.
 [00:11:11] Adam:  
 Right.
 
-[00:11:11] Norm:  
+[00:11:15] Norm:  
 Which is what leads up to like you know the first chapter. If you were someone stranded on Mars, like he goes straight into like very frank conversation and conversational tone.
 
 [00:11:24] Adam:  
@@ -532,7 +532,7 @@ You have the elements of the Apollo Apollo 13, where like dump everything on the
 [00:14:03] Adam:  
 Yeah.
 
-[00:14:03] Norm:  
+[00:14:11] Norm:  
 You have elements of gravity of survival, where that was in real time, several hours, close real time. This is over a span of a year and a half.
 
 [00:14:19] Will:  
@@ -610,7 +610,7 @@ Glad I'm a botanist,
 [00:16:24] Adam:  
 Right?
 
-[00:16:24] Will:  
+[00:16:27] Will:  
 And then the interesting thing about that and is he finds out because. It's NASA, and because it was all cleansed before it was shipped up, and because he's in a clean environment, his potatoes grow crazy well. But he has to make the soil, and the making of the soil
 
 [00:16:43] Adam:  
@@ -685,7 +685,7 @@ But the interesting thing about it is him not realizing that they know he's aliv
 [00:18:08] Adam:  
 Right?
 
-[00:18:08] Will:  
+[00:18:18] Will:  
 With absolutely like for no other reason than to satisfy their own curiosity, because there's no hope of communication.
 
 [00:18:23] Adam:  
@@ -1084,7 +1084,7 @@ Now, so it is a movie. It is being developed as a movie right now by Ridley Scot
 [00:28:06] Norm:  
 Oh my goodness!
 
-[00:28:06] Adam:  
+[00:28:12] Adam:  
 I actually know some of the guys that might be working on the space suits, and I've heard. I have not seen. I have heard tell that Matt Damon might be playing Mark Watney.
 
 [00:28:22] Will:  
@@ -1567,7 +1567,7 @@ Yeah. I was being really uncreative in my casting as the girl who was the Mindy,
 [00:40:46] Norm:  
 Mindy,
 
-[00:40:46] Adam:  
+[00:40:54] Adam:  
 Who spot who's the first one to spot Watney and then tracks him. Of course, I was going to cast the goth girl from CSI.
 
 [00:41:01] Norm:  

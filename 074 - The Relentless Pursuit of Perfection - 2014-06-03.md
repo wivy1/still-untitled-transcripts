@@ -484,7 +484,7 @@ But I mean, the in all of the stuff that I've done that involves building someth
 [00:15:25] Adam:  
 Yeah,
 
-[00:15:25] Will:  
+[00:15:42] Will:  
 And then you end up having to go back and do tons of work over
 
 [00:15:44] Adam:  
