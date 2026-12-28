@@ -488,12 +488,12 @@ Right like
 they really they feel like mom and dad I also love Brooke Gladstone and Bob Garfield's voice they both have these very comforting radio voices
 
 [00:18:04] Norm:  
-if you're interested in like media and how it works I also recommend reading or tracking the Nieman Lab for journalism Harvard's journalism lab they have a blog and they pick apart and talk about trends in media
+If you're interested in like media and how it works, I also recommend reading or tracking the Nieman Lab for journalism Harvard's journalism lab. They have a blog and they pick apart and talk about trends in media
 
-[00:18:04] Adam:  
+[00:18:18] Adam:  
 Oh, I would totally look at that.
 
-[00:18:04] Norm:  
+[00:18:19] Norm:  
 And do interviews and trends.
 
 [00:19:30] Adam:  
@@ -565,10 +565,10 @@ She is a living embodiment of oh, if these are my parameters, that is what I'll 
 [00:22:56] Norm:  
 Yeah, it turns out a lot of YouTube and internet for tutorials and instructions can help guide you
 
-[00:22:56] Adam:  
+[00:23:02] Adam:  
 Totally
 
-[00:22:56] Norm:  
+[00:23:02] Norm:  
 To making. Or on the flip side, with Rick's space, you guys have both been there. When you made your puppet, it was wonderful to be in that shop.
 
 [00:23:11] Adam:  

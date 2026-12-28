@@ -166,16 +166,16 @@ I just watched it on Twitter. So people post who wins, and then if it looked lik
 [00:02:56] Norm:  
 We had talked about this, but Steven Spielberg had. There's a story about him talking about his maybe some displeasure about Netflix and Roma,
 
-[00:02:56] Will:  
+[00:03:07] Will:  
 Yeah.
 
-[00:02:56] Norm:  
+[00:03:07] Norm:  
 Spending so much money. Netflix to promote a movie Roma when they don't have to do what the studio system does, which is this spend money on distribution because they own a distribution channel,
 
-[00:02:56] Adam:  
+[00:03:17] Adam:  
 Right?
 
-[00:02:56] Norm:  
+[00:03:17] Norm:  
 And so,
 
 [00:03:18] Will:  
@@ -562,10 +562,10 @@ I mean that came out of theaters first, but in other regions it was
 [00:15:35] Norm:  
 It was exactly. And I think the convenience of Netflix. I think that turned me away from watching theaters.
 
-[00:15:35] Adam:  
+[00:15:42] Adam:  
 Right, right.
 
-[00:15:35] Norm:  
+[00:15:43] Norm:  
 I've already spent the money. I guess I am going to watch it on my television, which is a fine experience. But I do kind of wish that it came out in theaters first.
 
 [00:15:51] Will:  
@@ -877,10 +877,10 @@ Right? I mean, it's just It’s talking about taste changing over 40 years. And 
 [00:25:33] Norm:  
 The only recommendation I would say is that the 5D, which is now about two years old, does not have a flip out screen.
 
-[00:25:33] Adam:  
+[00:25:39] Adam:  
 Oh, really?
 
-[00:25:33] Norm:  
+[00:25:39] Norm:  
 So if you're going to be filming yourself in any capacity, you may want to look at
 
 [00:25:43] Adam:  

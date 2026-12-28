@@ -139,10 +139,10 @@ I am so excited for like 10 years from now when somebody writes the " How This A
 [00:03:43] Adam:  
 It's ludicrous, and then you watch Ragnarok, which we finished last night, and it's like, I love that. My primary question after watching it is, how did a studio get out of this movie's way?
 
-[00:03:43] Will:  
+[00:03:55] Will:  
 Right,
 
-[00:03:43] Adam:  
+[00:03:56] Adam:  
 Just to let it happen with Taika Waititi's all of his in jokes from New Zealand that the rest of the world won't get, and still it has this magical.
 
 [00:04:05] Will:  
