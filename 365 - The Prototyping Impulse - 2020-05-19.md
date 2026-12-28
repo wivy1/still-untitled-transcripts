@@ -281,7 +281,7 @@ Dude, what a freaking delight! Like the thing is, is that I have met a few of th
 And you can tell the subtext, like I said last week, is that they're building this confidence in the audience of the creative teams behind this very successful show, and they can afford to do that because it's been very well reviewed and been very successful. But they're very proud of that, of course, and then so they're projecting, " This is our vision for Star Wars, this corner of Star Wars."
 
 [00:12:17] Adam:  
-And I didn't realize how much of a hand that George had, that how much of a presence George was, and so like to have Papa Bear there. And to be honest, if I had to hazard a guess, I'd say that he likes being back in what. Is sort of a ragtag group, right? Like,
+And I didn't realize how much of a hand that George had, that how much of a presence George was, and so like to have Papa Bear there. And to be honest, if I had to hazard a guess, I'd say that he likes being back in what is sort of a ragtag group, right? Like,
 
 [00:12:35] Norm:  
 Yeah,

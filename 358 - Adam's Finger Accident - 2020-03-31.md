@@ -77,7 +77,7 @@ I am.
 You're coughing a lot over there, buddy.
 
 [00:02:40] Adam:  
-Well, we had a couple of we had a couple of rainstorms this weekend, and this morning, like clockwork, we had a nice pollen bloom. And even though I took a Claritin, my nose has been a leaky faucet all day long.
+Well, we had a couple of rainstorms this weekend, and this morning, like clockwork, we had a nice pollen bloom. And even though I took a Claritin, my nose has been a leaky faucet all day long.
 
 [00:02:51] Will:  
 I've been hitting the Flonase real hard this week. It's real exciting stuff down here at the Smith household.
@@ -182,7 +182,7 @@ Yeah, [unclear: I got it / I doubt it / I've got a few].
 Without all that restaurant butter because we ate out a lot beforehand. I find that like Julia will make a beautiful chicken salad or something delightful in the fridge that you can eat for a few days. And I'll be like, for dinner, I'll put some chicken salad on a piece of toast and split it, and like that's suddenly fine for dinner with a snack later on, and that's probably half the amount of calories I normally eat.
 
 [00:08:01] Will:  
-I didn't realize how much I didn't realize how much a salt and butter we were eating in the food that we were buying at restaurants, and I also didn't really appreciate how much time. Well, how much our lunches are hard. It turns out because most of our lunches. I mean, we have a seven-year-old so we eat lunch every day.
+I didn't realize how much a salt and butter we were eating in the food that we were buying at restaurants, and I also didn't really appreciate how much time. Well, how much our lunches are hard. It turns out because most of our lunches. I mean, we have a seven-year-old so we eat lunch every day.
 
 [00:08:22] Adam:  
 Oh right, right, right.
@@ -854,7 +854,7 @@ Uh, yeah.
 It's and I'm going to shoot something this week that talks to that. Again, because I think it's an interesting practice. I think it's an interesting question, and I want to kind of unpack it a little bit.
 
 [00:43:12] Will:  
-the attention span while reading thing is definitely something that's happened to me that has literally never happened in my life like there's never been a time I couldn't pick up a book and get lost in it and it's newfound anxiety finding new ways to fuck you I think well
+The attention span while reading thing is definitely something that's happened to me that has literally never happened in my life like there's never been a time I couldn't pick up a book and get lost in it and it's newfound anxiety finding new ways to fuck you I think well
 
 [00:43:27] Adam:  
 And I think that's the biggest thing is the recognition about how much the stress and anxiety are wearing upon us and you know I've talked a lot about when I stopped drinking eight seven or eight years ago as part of the stress management of hosting MythBusters and producing it and so you know I I've had a lot of time to inspect my own stress and see how it changes my reactions and my wellness and on this one on this in this moment like to me getting my seven and a half to eight hours of sleep every night is so important if I miss the mark I'll have a nap in order to make sure it's up to date because it's the like it's the best thing you can do for your immune system is do everything you can to lower your stress level.

@@ -98,10 +98,7 @@ Well, so I mean, I used to talk about the. I've talked at length about the resea
 It's really easy to get stuck in a workflow and take a process for granted because there's so many. Yeah, and once you're happy with something, you know, why bother changing it? But yeah, taking a step back is hard to do.
 
 [00:05:37] Adam:  
-It's again being awake to the differences and the nuances of that within a shop is lovely. I mean, and I'm in here building every single day now, filming every single day, and I've rarely been in such regular production, and it feels great. And also like. My attitude towards the shop is changing all the time.
-
-[00:05:59] Unknown speaker (Adam or Adam's mother):  
-Come on, sweetie. Come here.
+It's again being awake to the differences and the nuances of that within a shop is lovely. I mean, and I'm in here building every single day now, filming every single day, and I've rarely been in such regular production, and it feels great. And also like, my attitude towards the shop is changing all the time. Come on, sweetie. Come here. Come on.
 
 [00:06:01] Norm:  
 Maggie wants to sit on Adam's lap.
@@ -710,10 +707,10 @@ Also, when the girl who eventually commits suicide is asking for their sympathy,
 Yeah,
 
 [00:30:29] Will:  
-I mean that that gives a really good contrast to the way they treat Hildy, right? Like that that shows you, hey, these these are horrible sexist people who have let this woman into their world because they respect her work, apparent or something. I don't know what they respect, but
+I mean that that gives a really good contrast to the way they treat Hildy, right? Like that that shows you, hey, these these are horrible sexist people who have let this woman into their world because they respect her work, apparent or something. I don't know what they respect, but -
 
-[00:30:45] Unknown speaker (Adam or Karen):  
-she's pretty.
+[00:30:45] Karen (Adam's mother):  
+She's pretty.
 
 [00:30:46] Adam:  
 I think this all serves to talk about something that's kind of interesting, which is like we often think of black and white movies, movies from the '30s, '20s, '30s, '40s, '50s, as quaint portions of our culture, right? With easy plots and simplistic and nothing could be further from the truth. There are some surpassing, obviously, there are some surpassingly beautiful films, dark films, crazy stuff. I remember being shocked at how moved I was watching Gilda. Right, right. Like I didn't know a black and white movie could make me feel that way when I first watched it. I was probably 20 or something like that. And there's just this within film history, this rich mine of real bizarre strangeness, and I had no idea what I was in for in watching this film.

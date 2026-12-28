@@ -47,7 +47,7 @@ Well, and we have a control against this, which is the white protesters who were
 There's so many ways we can talk about this, and we can obviously acknowledge that you know we're observing this from an outside point of view, right? Like this is not directly affecting us, but we can, you know, it's. And today, as we're putting out this podcast, we're you know we are hoping that this is a conversation that people are having, right? Like we all, we know that people don't tune into this show and this channel necessarily for the politics, but it's things that affect all of us, and it's something that we do think is worth talking about. And we know we're not going to cover it all in this next half hour, 45 minutes, but it's the first chance that the three of us had a chance to share how we feel about it, and hopefully that will give you listeners out there even if it's not what you agree with, we hope it's something that you can at least think about more of and try to see a different perspective, right? Because that's what we're all we're trying to do. We're trying to see a point of view that we don't have, which is the view of someone who's black who lives in America and who has
 
 [00:03:09] Adam:  
-who lives in a fundamentally who lives in a fundamentally different America.
+who lives in a fundamentally different America.
 
 [00:03:14] Norm:  
 Yeah, and I think
@@ -254,7 +254,7 @@ Yeah,
 because it clogs up the information feed for people who actually use the hashtag for you know protest purposes.
 
 [00:20:47] Adam:  
-well, it is on all of us.
+Well, it is on all of us.
 
 [00:20:49] Will:  
 Yeah,

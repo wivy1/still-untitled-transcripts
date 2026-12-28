@@ -725,7 +725,7 @@ Yeah,
 That's a good point. Norm's giving me the stop talking will.
 
 [00:45:55] Norm:  
-We will issue our homework on social media after we've discussed it. But it's good to see you guys. Yeah. See what you're building, Adam. I hope everyone stays safe. Last shout out. Our friend Max at Lunar Replicas sent.
+We will issue our homework on social media after we've discussed it. But it's good to see you guys. Yeah. See what you're building, Adam. I hope everyone stays safe. Last shout out. Our friend Max at Luna Replicas sent.
 
 [00:46:11] Will:  
 Oh yes. Oh nice.

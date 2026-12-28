@@ -686,7 +686,7 @@ Absolutely. I would say Twelve, which came out a few years ago, is worth watchin
 Twelve?
 
 [00:21:42] Will:  
-twelve, yeah. It's about a drug dealer, and he's like it's a crime tragedy. It's very it was based on a novel, I believe.
+Twelve, yeah. It's about a drug dealer, and he's like it's a crime tragedy. It's very it was based on a novel, I believe.
 
 [00:21:53] Adam:  
 I don't know about it.

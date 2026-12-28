@@ -122,7 +122,7 @@ You got to work on your smiling, Norm. That's the secret.
 At the same time, I'm finding when I walk, look, we can talk about how well San Francisco is dealing with social distancing. But when I'm walking past the mask wearers and the careful in the Mission District, and we're like, we see each other walking, we both adjust to walk wider circles around each other, often out into the street, so you can be far from two parents, their kid, etc. I'm doing a lot of " Hey, how you doing?" and I'm finding a lot of return of that. And in in a way, this has made me closer to my neighbors than I ever have been.
 
 [00:10:45] Will:  
-the thing we, the thing I've noticed going on walks and bike rides and stuff, is that people you cross, a, there's a lot more foot traffic than there normally is, but b, there's a much, there's much more. Hey, how you doing? Hope everything's going. I hope you're staying safe. Yada yada, like friendly, small talk with people that we've never met before. Obviously,
+The thing we, the thing I've noticed going on walks and bike rides and stuff, is that people you cross, a, there's a lot more foot traffic than there normally is, but b, there's a much, there's much more. Hey, how you doing? Hope everything's going. I hope you're staying safe. Yada yada, like friendly, small talk with people that we've never met before. Obviously,
 
 [00:11:03] Adam:  
 I had some. I had nice. Yeah, it is. I had that conversation with three dudes smoking a joint in front of my shop the other day. Not, not the dudes I would have spoken to on a normal daily basis. But screw it, we are all the we're all citizens of the world, right?
@@ -305,7 +305,7 @@ Yeah.
 And this is one you're weathering as you're building along, which is not something you did when you did the Millennium Falcon, the DeAgostini kit.
 
 [00:17:52] Adam:  
-No, and you know it's kit by kit. I mean, if like I was going to do the Eagle Moss DeLorean, I think I'd do it just as it is because it's beautiful, and the weathering— I mean, I actually might do really subtle weathering just to call out some details and make it look a little more scale, but it would be subtle.
+No, and you know it's kit by kit. I mean, if like I was going to do the Eaglemoss DeLorean, I think I'd do it just as it is because it's beautiful, and the weathering— I mean, I actually might do really subtle weathering just to call out some details and make it look a little more scale, but it would be subtle.
 
 [00:18:11] Will:  
 Like getting edges and stuff like that, popping a little bit better.
@@ -452,7 +452,7 @@ Norm disappeared again.
 Ah, you know that's fine.
 
 [00:21:52] Norm:  
-are you guys only watching old stuff? Is that why? Where you find the most comfort?
+Are you guys only watching old stuff? Is that why? Where you find the most comfort?
 
 [00:21:56] Adam:  
 Ah, no, actually, we saw that. Let's see what went up last night. Insecure. New season of Insecure premiered last night, and so did a new season of Killing Eve, and also Run, which is Phoebe Waller-Bridge's new project, also had its first episode premiere. HBO released all the things last night.
