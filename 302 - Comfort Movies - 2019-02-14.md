@@ -1532,7 +1532,7 @@ Dude, I get very stabby right away.
 I think they're gonna. I mean, I can only imagine they're cutting it down the same way that they show a montage for the technical awards.
 
 [00:40:08] Adam:  
-I don't know what they're planning, but which is a terrible idea.
+I don't know what they're planning, but this is a terrible idea.
 
 [00:40:11] Norm:  
 I mean, then it's just like five seconds of saying, watching someone say thank you, and that's it.
