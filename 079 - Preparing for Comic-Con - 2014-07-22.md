@@ -70,17 +70,17 @@ I just want to put it all on.
 [00:00:48] Will:  
 Like the initial reaction. It's been a long time since Norm and I came in here for the first time.
 
-[00:00:48] Frank:  
+[00:00:53] Frank:  
 Yes.
 
-[00:00:48] Will:  
+[00:00:54] Will:  
 But the initial reaction when you hit here, for me at least, was just pure overwhelmed. I like I just everywhere you look, there's something interesting. There's no line of sight in here.
 
 [00:01:05] Frank:  
 It’s When you go down a roller coaster, you know that first hill and your breath gets kind of taken away. I'm in just an awe of like all the awesome stuff.
 
 [00:01:13] Adam:  
-I particularly liked. There is there are certain types of and very specifically men. There are certain types of men who actually don't like being overwhelmed like this. And I've had them walk in and be like, I can see it in their face. They're like, I don't like feeling this out of control. Well, the opposite of that is when Alton Brown last time he was in town, I brought him here for the first time, and he walks in and he looks around. He got two feet in the door and just went, " Fuck yeah!"
+I particularly liked it. There are certain types of and very specifically men. There are certain types of men who actually don't like being overwhelmed like this. And I've had them walk in and be like, I can see it in their face. They're like, I don't like feeling this out of control. Well, the opposite of that is when Alton Brown last time he was in town, I brought him here for the first time, and he walks in and he looks around. He got two feet in the door and just went, " Fuck yeah!"
 
 [00:01:41] Frank:  
 It’s like an awesome grenade went off in here.

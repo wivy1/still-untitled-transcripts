@@ -1007,13 +1007,13 @@ Right?
 And just whenever you think about it, just dump, switch them over,
 
 [00:34:22] Kevin:  
-Right, right, right. Yeah. So another one I would put into this box is a Stanley organizer tray. This is the cheap, the affordable version of the sorto the Sortimo
+Right, right, right. Yeah. So another one I would put into this box is a Stanley organizer tray. This is the cheap, the affordable version of the -
 
-[00:34:22] Norm:  
+[00:34:36] Norm:  
 Sortimo.
 
-[00:34:22] Kevin:  
-That that Adam is a big fan of. I have stacks and stacks of these, and the way that they're different from a normal well, it's a plastic organizing tray, but the way that they're different is that the interior divisions are themselves little trays that you can take out or move around, and they come in different sizes, and so you can kind of adapt or modify the layout of the compartments to what it is that you're storing, and then you can take them out to work on. Workshop, you can remove those, and they operate very similar to the sortimo, but they are like one tenth the cost.
+[00:34:36] Kevin:  
+Sortimo that Adam is a big fan of. I have stacks and stacks of these, and the way that they're different from a normal well, it's a plastic organizing tray, but the way that they're different is that the interior divisions are themselves little trays that you can take out or move around, and they come in different sizes, and so you can kind of adapt or modify the layout of the compartments to what it is that you're storing, and then you can take them out to work on. Workshop, you can remove those, and they operate very similar to the sortimo, but they are like one tenth the cost.
 
 [00:35:18] Adam:  
 Yeah, well, and when you search for sortimo on Amazon, that's what comes up. They've bought that search term, I think.

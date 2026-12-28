@@ -184,6 +184,9 @@ It's not.
 [00:03:36] Will:  
 Okay. I was going to say this is the most awkward plug I've ever heard.
 
+[00:03:39] Adam:  
+Way to stay on brand.
+
 [00:03:40] Adam:  
 Yeah. I back in the early '90s when I first moved out to San Francisco, my roommate and I at the time got very into chess.
 

@@ -128,12 +128,12 @@ Honestly, the length of that pause made your speaking feel like a pebble dropped
 I was hoping for a sense of quiet release from the tension that was building in the otherwise quiet room.
 
 [00:01:56] Adam:  
-You absolutely, I'd say both could be descriptions of the same thing, Maggie. My little wire terrier rescue dog is begging for some attention here. I'm actually going to be speaking at the ASPCA's donor dinner.
+You absolutely, I'd say both could be descriptions of the same thing. Maggie, my little wire terrier rescue dog is begging for some attention here. I'm actually going to be speaking at the ASPCA's donor dinner.
 
-[00:01:56] Will:  
+[00:02:12] Will:  
 Oh, awesome!
 
-[00:01:56] Adam:  
+[00:02:13] Adam:  
 For their gold level donors, anyone who donates more than $1,000, I'm giving a 10 minute talk tomorrow night.
 
 [00:02:18] Will:  

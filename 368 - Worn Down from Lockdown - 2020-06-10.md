@@ -542,7 +542,7 @@ It is. We have like three that we have not published yet from that, and I think 
 I just uploaded three new one-day builds from last week.
 
 [00:34:02] Norm:  
-Insane. The thing the vise that you showed us on this podcast must have been a month ago now. That whole process that's going to be shown.
+Insane. The thing the vise that you showed us on this podcast less than a month ago now. That whole process that's going to be shown.
 
 [00:34:10] Adam:  
 So and that's actually Joey just sent me the rough of that to do some narration for.
