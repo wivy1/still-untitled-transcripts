@@ -1316,7 +1316,7 @@ Yeah,
 It's Last Man on Earth.
 
 [00:34:05] Norm:  
-No, it's a science fiction story ostensibly where the conceit is this aspiring artist, struggling musician, wakes up in the world where no one remembers and knows about the Beatles, and then takes and accidentally takes credit for.
+No, it's a science fiction story ostensibly where the conceit is this aspiring artist, struggling musician, wakes up in the world where no one remembers and knows about the Beatles, and then accidentally takes credit for—
 
 [00:34:21] Will:  
 I don't think it's accidental.
