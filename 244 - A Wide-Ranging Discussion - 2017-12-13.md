@@ -1400,7 +1400,7 @@ Ah, wow.
 Oh my good,
 
 [00:35:37] Adam:  
-Yeah. Batman Returns is just solid movie. In fact, I think it's better than the original than the first Batman film.
+Yeah. Batman Returns is just a solid movie. In fact, I think it's better than the original than the first Batman film.
 
 [00:35:43] Will:  
 I. I think the performances are definitely better.

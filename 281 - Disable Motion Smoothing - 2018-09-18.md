@@ -506,7 +506,7 @@ We had an email from a friend of ours
 From Kevin Kelly, friend of the show, last night. Sent Norman and I an email yesterday. Sent Norman and I an email and sent a link to an article about Christopher Nolan's cut campaign against motion smoothing on TV.
 
 [00:17:37] Adam:  
-Which is so. This to be clear, this is like you buy a brand new television from Best Buy and bring it home and put a DVD player in and watch an old movie in it, and it's going to look crisper than you often.
+Which is, so this, to be clear, this is like you buy a brand new television from Best Buy and bring it home and put a DVD player in and watch an old movie in it, and it's going to look crisper than you often.
 
 [00:17:51] Will:  
 Yeah,

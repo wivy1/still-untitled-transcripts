@@ -854,7 +854,7 @@ So not making you know metal injection molded tooling. These are going to be lim
 Oh, that's so cool!
 
 [00:22:47] Adam:  
-I know it's totally amazing. They also had I thought this was unfathomably beautiful. A one sixth scale Treebeard.
+I know it's totally amazing. They also had, I thought this was unfathomably beautiful, a one sixth scale Treebeard.
 
 [00:22:58] Norm:  
 Oh right, yeah. It was like, felt that massive scale.
