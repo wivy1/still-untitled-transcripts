@@ -1010,7 +1010,7 @@ And all different part, all individual parts,
 all individual parts, 44 separate parts, hinges, linkages, gearboxes, everything, each made by different makerspace. And while they had to get the size exactly right because we have hole patterns to match, they could make it out of any material and they could paint in any way that they wanted.
 
 [00:26:12] Will:  
-First off, it's amazing because I know a lot of people are doing 3D printing stuff. I think Jimmy. He posted stuff on Instagram stories about his process for his, and he 3D printed and then recreated the 3D print in materials that he's more that he likes better. And like it, yeah, it's astounding that we've come so far in such a in the last 10 years. Because if you tried to do this and people were doing 3D printed stuff 10 years ago,
+First off, it's amazing because I know a lot of people are doing 3D printing stuff. I think Jimmy. He posted stuff on Instagram stories about his process for his, and he 3D printed and then recreated the 3D print in materials that he's more comfortable, that he likes better. And like it, yeah, it's astounding that we've come so far in such a in the last 10 years. Because if you tried to do this and people were doing 3D printed stuff 10 years ago,
 
 [00:26:38] Adam:  
 oh, it
