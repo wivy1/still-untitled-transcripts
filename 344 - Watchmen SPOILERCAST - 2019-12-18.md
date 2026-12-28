@@ -1514,10 +1514,10 @@ Yeah, yeah, that's very true. It's very true. You should watch this
 If you really, if you haven't watched it, really watch it. I don't think that even spoilers would take down the enjoyment of it.
 
 [00:44:54] Will:  
-I'm I've watched a couple of episodes multiple times already.
+I've watched a couple of episodes multiple times already.
 
 [00:44:57] Adam:  
-Really,
+Really?
 
 [00:44:57] Will:  
 I'm interested in going back and watching the whole thing from start to finish, knowing the entire sequence and seeing what's different this go round.

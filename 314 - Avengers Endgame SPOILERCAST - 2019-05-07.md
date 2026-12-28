@@ -1613,10 +1613,13 @@ I love Rene Russo. I love the Ancient One, Tilda Swinton. I can't believe
 The Ancient One. The conversation between Banner and the Ancient One might be one of my favorite conversations in the whole film.
 
 [00:38:14] Norm:  
-The pairing, it's very good. Pair the right people together.
+The pairing, it's very good. They pair the right people together.
 
-[00:38:16] Adam:  
-Yeah. Tilda Swinton. I mean, just being where he's like, " No, I'm going to take it." She's all like, " Let me explain what power looks like."
+[00:38:17] Will:  
+Yeah.
+
+[00:38:17] Adam:  
+Tilda Swinton. I mean, just being where he's like, " No, I'm going to take it." She's all like, " Let me explain what power looks like."
 
 [00:38:23] Norm:  
 Push you to the astral plane, and then she does the Doc Brown chalkboard explanation of the timeline.

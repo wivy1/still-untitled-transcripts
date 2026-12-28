@@ -7,7 +7,7 @@ Episode URL: https://www.youtube.com/watch?v=Hq9K0El8xas
 [00:00:28] Will:  
 Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 
-[00:00:28] Adam:  
+[00:00:31] Adam:  
 I'm Adam,
 
 [00:00:32] Norm:  
@@ -22,13 +22,13 @@ Hello,
 [00:00:33] Norm:  
 Hey everyone.
 
-[00:00:33] Will:  
+[00:00:34] Will:  
 Hello, you wonderful nerds. How's everybody doing?
 
-[00:00:33] Adam:  
+[00:00:37] Adam:  
 Pretty good.
 
-[00:00:33] Will:  
+[00:00:38] Will:  
 It’s been a hot minute.
 
 [00:00:38] Norm:  
@@ -487,11 +487,11 @@ Really good.
 [00:10:25] Norm:  
 Well, speaking of Spider Man,
 
-[00:10:25] Will:  
+[00:10:27] Will:  
 Yeah,
 
-[00:10:25] Norm:  
-I think we have all finally seen Spider Man.
+[00:10:28] Norm:  
+I think we have all finally seen Spider Man Far From Home.
 
 [00:10:31] Adam:  
 Yeah, I watched Far From Home this weekend. This last week we were in a secret location, and I watched it in the hotel.

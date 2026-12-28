@@ -1256,7 +1256,7 @@ How to actually make this short film.
 Bucket list day. We're on. We're out there shooting, and they're like, " Okay, Richard Taylor and Peter Jackson have arrived. What do you want to do with them?"
 
 [00:38:18] Norm:  
-Yeah, oh, they're going to actually direct. Wow. Okay.
+Yeah, oh, they're going to actually direct? Wow. Okay.
 
 [00:38:22] Adam:  
 Joey and Norm and I are all like, " Okay, what do we do?" Play cool. Be cool. Be cool.
