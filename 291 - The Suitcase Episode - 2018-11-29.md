@@ -1094,7 +1094,7 @@ Yeah.
 I also think it's worth pointing out how great the Russians are in that show. The Russian cast, you go, you spend a lot of time in the Russian embassy with the Russian KGB, the residentura, all of those actors are fantastic. I don't know how well they speak Russian. Maybe some of them are terrible, like the extras on Mash, but they're fantastic.
 
 [00:33:39] Will:  
-It's the whole thing is it's. It's just a real. I would say it's a pleasure to watch, but it's really hard for me to watch. Usually,
+It's the whole thing is it's. It's just a real. I would say it's a pleasure to watch, but it's really hard for me to watch usually.
 
 [00:33:39] Adam:  
 Totally true.

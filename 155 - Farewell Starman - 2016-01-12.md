@@ -335,7 +335,7 @@ Maybe he's maybe he’s commiserating with Bill Maher. You never know.
 Yeah. Come back to us, Jim Carrey. Come back.
 
 [00:12:00] Norm:  
-Well, the Golden Globes only recognizes film, but also television, and that's where Lady Gaga won for her performance in American Horror Story. But a lot of great TV shows last year and last week. Rebecca, Adam, Will, and I discussed our favorite movies and shows in the past year. But one show that we did not get a chance to discuss that we all, everyone here, has seen was Jessica Jones.
+Well, the Golden Globes not only recognizes film, but also television, and that's where Lady Gaga won for her performance in American Horror Story. But a lot of great TV shows last year and last week. Rebecca, Adam, Will, and I discussed our favorite movies and shows in the past year. But one show that we did not get a chance to discuss that we all, everyone here, has seen was Jessica Jones.
 
 [00:12:23] Rebecca:  
 How does Jessica Jones not come up in best TV shows of the year?
