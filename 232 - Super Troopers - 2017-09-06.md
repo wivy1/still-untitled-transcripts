@@ -281,7 +281,7 @@ Ryan-splains it. Actually, there's a great story that I always tell people. It a
 That's amazing.
 
 [00:08:46] Ryan Kiser:  
-A lot of explaining that's done to me, but
+There's a lot of explaining that's done to me, but
 
 [00:08:49] Adam:  
 That was you said that to Eric Haven, legendary Star Wars nerd, MythBusters producer, and award winning comic book artist. You are literally. You were almost like harming what you were doing.

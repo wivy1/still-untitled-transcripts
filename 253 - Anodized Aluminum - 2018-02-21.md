@@ -539,7 +539,7 @@ That’s my dog.
 That's my. That's my. Yeah, Ripley sleeping impression.
 
 [00:15:26] Norm:  
-So look forward to that video.
+So look forward to that video as well.
 
 [00:15:28] Will:  
 That's really funny.
