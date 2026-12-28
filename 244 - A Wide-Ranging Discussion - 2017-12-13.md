@@ -1661,7 +1661,7 @@ I can't. I can't. Oh, I've been listening to a bunch of podcasts.
 Okay,
 
 [00:42:18] Will:  
-nobody listens to podcasts. It's a dead format at this point.
+Nobody listens to podcasts. It's a dead format at this point.
 
 [00:42:21] Adam:  
 Pod Save America.

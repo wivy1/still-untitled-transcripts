@@ -380,7 +380,7 @@ Did I? I might have said this on the podcast years ago, but there used to be thi
 Here are six houses. I've got to get to the
 
 [00:23:24] Adam:  
-that's my little comedy bit about Comcast and their scheduling. Yeah. Wow, I really killed the conversation there.
+That's my little comedy bit about Comcast and their scheduling. Yeah. Wow, I really killed the conversation there.
 
 [00:23:32] Norm:  
 No, no, I have a funky. I switched just from I just got fiber internet at my house, and there was a gray period where I was still paying for Comcast and their internet, but I was all my computers in my house were connected to Sonic to fiber, and Comcast must have known because my usage went from real high to nothing, and I got five calls within the week. Almost one every day from a customer service person trying to get me to stay on. It was very satisfying to say no, thank you, I want to cancel my service. Yeah,

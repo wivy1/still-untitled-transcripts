@@ -284,7 +284,7 @@ I don't like having people handle my feet. Makes me really uncomfortable.
 Grant Imahara has a thing about fish touching his feet. He can't stand it. Yeah,
 
 [00:08:30] Will:  
-you know that's a thing for a while. Like you sink your feet in the goldfish thing, and they eat the dead skin off.
+You know that's a thing for a while. Like you sink your feet in the goldfish thing, and they eat the dead skin off.
 
 [00:08:30] Adam:  
 Yeah, it's true.

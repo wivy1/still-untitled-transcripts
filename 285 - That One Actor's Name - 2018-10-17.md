@@ -1006,7 +1006,7 @@ Felt very true to what, like I know of him. It's not a particularly flattering p
 [00:24:39] Adam:  
 Well, it shot like look. I know, obviously, being a space junkie, I am very familiar with Armstrong's incredible humility, his desire to make sure that all of the engineers that got him to the moon and back are celebrated, not just him. I appreciate his reticence to create a cult of personality, and that comes all the way across in the film. Claire Foy is phenomenal.
 
-[00:25:06] Unknown speaker (Norm or Will):  
+[00:25:06] Norm:  
 She is
 
 [00:25:06] Adam:  
