@@ -605,7 +605,7 @@ I know, totally awesome.
 And a lot of modern-day New Yorker artists, cartoonists, they have graphic novels too. Like yeah, and there are a lot of people who are big in the zine world, like Adrian Tomine, and if you go to a place like Comic Con, and it's kind of divided. You have your movie section, you have your pop culture, pop comic section. There's this middle section with graphic novels, and you have publishers. I forget their names now, but you can buy you know like things like blankets and stuff like that. These big tomes are just their stories told in graphic novel form, but they might as well be novels.
 
 [00:17:08] Adam:  
-Well, and last year, a couple of years ago, a friend of mine took me to the real Comic Con, which is there's a lot of famous people there, and there's a lot of big studios pushing a lot of big stuff. But the artists and the writers of comic books are still. There and you can go meet them all, and when they leave their booth, almost nobody knows who they are.
+Well, and last year, a couple of years ago, a friend of mine took me to the real Comic Con, which is there's a lot of famous people there, and there's a lot of big studios pushing a lot of big stuff. But the artists and the writers of comic books are still there, and you can go meet them all, and when they leave their booth, almost nobody knows who they are.
 
 [00:17:32] Will:  
 It's like chasing Amy. Like you walk in and there's all the big spectacle stuff, and then there's at the end there's rows and rows of tables, and there's like one person sitting at each four foot area, and they'll sit there and sign and draw and sketch a book.

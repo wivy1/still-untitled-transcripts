@@ -1355,7 +1355,7 @@ I think we need the satellite office. I think it's totally clear to everybody.
 Look, I am available. I can go down there if you want. Just say the word. We'll pack up the family.
 
 [00:33:28] Adam:  
-Oh yeah, also Weta is a dog friendly workplace. Times a million, and so I got lots of dog love, including Richard Taylor's new beautiful dog Lottie, who I made best friends with.
+Oh yeah, also Weta is a dog friendly workplace times a million, and so I got lots of dog love, including Richard Taylor's new beautiful dog Lottie, who I made best friends with.
 
 [00:33:40] Will:  
 Good snuggles,

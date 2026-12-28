@@ -710,7 +710,7 @@ There's no time travel whatsoever.
 That makes the whole thing a much better.
 
 [00:14:38] Norm:  
-No time travel whatsoever. The Rise of the Planet of the Apes movie is, I thought, was very. You didn't re-watch it, but I thought it was very powerful and very resonant because of the relationship between Caesar and James Franco.
+No time travel whatsoever. The Rise of the Planet of the Apes movie is, I thought, was very - you didn't re-watch it, but I thought it was very powerful and very resonant because of the relationship between Caesar and James Franco.
 
 [00:14:51] Adam:  
 Absolutely, and that that that tension between who you root for and the amount of empathy they manage to bring to the situation of a non-human entity on Earth,

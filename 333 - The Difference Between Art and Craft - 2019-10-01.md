@@ -737,7 +737,7 @@ It's all voice, and it works like it's voice and body movement, and it and it's 
 Okay.
 
 [00:24:52] Will:  
-Who like can't control. She took - when she gets stressed out, she turns into a blob, which I can identify with. And then there is a woman that has like 65 personalities, and each personality has a different superpower, and it's just like the best bad gimmick for one-off gags that I've ever seen. Like it's really fun and silly and kind of heartfelt and sweet and yeah, it's not what I was expecting.
+Who like can't control. She - when she gets stressed out, she turns into a blob, which I can identify with. And then there is a woman that has like 65 personalities, and each personality has a different superpower, and it's just like the best bad gimmick for one-off gags that I've ever seen. Like it's really fun and silly and kind of heartfelt and sweet and yeah, it's not what I was expecting.
 
 [00:25:21] Adam:  
 So while signing autographs at Phoenix Fan Fusion Con, I did a long signing. It's like four, three and a half, four hours. Several hundred people, and when you are doing that, you end up accidentally misspelling a bunch of names.

@@ -752,7 +752,7 @@ Yeah.
 So I guess that's a short amount of time to really change your character that that much, right?
 
 [00:46:58] Norm:  
-Well, that's the thing; we didn't know what the character was. I think what I think part of what you're saying is the appeal of Boba Fett is isn't just that it was a character with. Interesting and great-looking armor,
+Well, that's the thing; we didn't know what the character was. I think what I think part of what you're saying is the appeal of Boba Fett is isn't just that it was a character with interesting and great-looking armor,
 
 [00:47:08] Joey:  
 but we did know a few things about him. We did know that he was a bounty hunter, who you know. Now we are getting a different version of what that means in this world, but also the way people talk to him - no incinerations. He sounded like a loose cannon. We saw his childhood, right? You saw a kid who's kind of royalty in this certain aspect of the military, seeing, watching his dad getting killed by these lightsabers, and then you can kind of imagine what that child would become. It's hard to believe that he would just become, hey, let's go help bring this child to the Jedi after all this, after this past.
