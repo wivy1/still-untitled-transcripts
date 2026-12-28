@@ -23,10 +23,10 @@ I'm Adam,
 And I'm Norm.
 
 [00:00:12] Will:  
-Did you guys see the thing on Laughing Squid today or yesterday, where the, he what's his name? I broke down the visual difference in visual comedy and American comedies.
+Did you guys see the thing on Laughing Squid today or yesterday, where the, he what's his name? I broke down the visual difference in visual comedy and American comedies. Oh, it was what's his name?
 
-[00:00:12] Adam:  
-Oh, it was what's his name? Edgar Wright.
+[00:00:26] Adam:  
+Edgar Wright.
 
 [00:00:27] Will:  
 It's well, it was using Edgar Wright as

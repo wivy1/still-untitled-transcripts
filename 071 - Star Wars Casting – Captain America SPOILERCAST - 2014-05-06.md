@@ -22,7 +22,7 @@ And I'm Norm.
 [00:00:10] Will:  
 You did the contractions again. Like you guys leave me hanging with the contractions. I say I'm, and then you go with I am, and I am. And I'm just out here.
 
-[00:00:10] Adam:  
+[00:00:19] Adam:  
 That’s fine. I don't think that's. I don't think we're leaving you hanging. I think we're just exploring a meter. If you said I'm Will, and I said I'm Adam, that's a regular way of doing it. And I mean, actually, I toyed this time with the idea of saying, " Madam, I'm Adam," which is the first palindrome.
 
 [00:00:31] Will:  

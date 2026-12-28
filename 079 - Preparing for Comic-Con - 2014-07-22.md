@@ -503,10 +503,10 @@ And then they look at me and -
 But Jada’s parking the car.
 
 [00:11:07] Will:  
-And usually, midway through the laugh, I think maybe I can just you know maybe I can finesse this. Hey, I have a website. You might know you know blah blah blah. And then it just goes to straight straight disappointment and you know personal.
+And usually, midway through the laugh, I think maybe I can just you know maybe I can finesse this. Hey, I have a website. You might know you know blah blah blah. And then it just goes to straight straight disappointment and you know personal -
 
-[00:11:07] Adam:  
-Sadness. I can’t remember. Have I told my EW crashing story here?
+[00:11:19] Adam:  
+I can’t remember. Have I told my EW crashing story here?
 
 [00:11:19] Will:  
 No.
