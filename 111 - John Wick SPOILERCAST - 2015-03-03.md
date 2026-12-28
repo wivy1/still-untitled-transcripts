@@ -746,7 +746,7 @@ Oh, dummy. The whole time.
 Isn't he also in insurance commercials now? He's the bad insurance guy.
 
 [00:16:04] Adam:  
-Insurance. That actor, I can't remember his name. He's. I love him. Love him.
+Insurance. That actor, I can't remember his name. I love him. Love him.
 
 [00:16:08] Norm:  
 It's funny because he looks just like the dude from Good Will Hunting. The long haired. The How You Like Them Apples guy.

@@ -1004,7 +1004,7 @@ Right, and there's a point at which Falcon says, " I don't know if you've been i
 He gets called out like twice. Okay.
 
 [00:23:04] Norm:  
-Yeah. Yeah, to be fair, but to Andrew Garfield who played the last film and the creators and the writers that show because there was of that movie because he did that too
+Yeah. Yeah, to be fair, but to Andrew Garfield who played the last time and the creators and the writers that show because there was of that movie because he did that too
 
 [00:23:11] Adam:  
 Yeah.
