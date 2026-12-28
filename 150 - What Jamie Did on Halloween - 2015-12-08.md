@@ -56,13 +56,13 @@ One of them is in San Francisco.
 I'm cool.
 
 [00:02:13] Adam:  
-but didn't they? Am I right that I read this that Lucasfilm is actually showing they're actually going to be taking over all the IMAX theaters,
+But didn't they? Am I right that I read this that Lucasfilm is actually showing they're actually going to be taking over all the IMAX theaters,
 
 [00:02:23] Will:  
-all the IMAXes
+All the IMAXes
 
 [00:02:23] Norm:  
-too? Right, IMAX is a brand. Is in science centers, they're in big theaters, but they're also in converted other theaters where they push up the screen and they use IMAX projectors. So the current latest generation of IMAX projectors are the IMAX laser projectors, and they're digital. They're digital.
+Too? Right, IMAX is a brand. Is in science centers, they're in big theaters, but they're also in converted other theaters where they push up the screen and they use IMAX projectors. So the current latest generation of IMAX projectors are the IMAX laser projectors, and they're digital. They're digital.
 
 [00:02:41] Adam:  
 It's really hard to do that not on felt.
@@ -146,7 +146,7 @@ at the end you are gonna murder Jamie live on stage.
 But on the 17th, I don't have anything to do. It's actually a day off
 
 [00:04:18] Norm:  
-between the Portland and Fresno? Are you actually traveling through San Francisco?
+Between the Portland and Fresno? Are you actually traveling through San Francisco?
 
 [00:04:23] Adam:  
 I am. I am coming here.
@@ -224,13 +224,13 @@ You mean like a closed door?
 Yeah. Yeah. This is all eight characters are stranded in a snowbound hut,
 
 [00:05:30] Will:  
-and it's a western, right?
+And it's a western, right?
 
 [00:05:31] Adam:  
 And it's a western
 
 [00:05:32] Norm:  
-with Samuel L. Jackson,
+With Samuel L. Jackson,
 
 [00:05:34] Will:  
 Is Tim Curry in it.
@@ -248,7 +248,7 @@ It’s not Clue.
 Oh,
 
 [00:05:37] Norm:  
-but it's a stage play.
+But it's a stage play.
 
 [00:05:38] Adam:  
 Okay. Kurt Russell
@@ -275,7 +275,7 @@ Didn't he try to get Christoph Waltz?
 I don't. I don't think I saw him. Samuel Jackson
 
 [00:05:56] Will:  
-wasn't Jennifer Jason Leigh originally up for the Mia Wallace role or something? She she's been on his list of people to bring into movies for a long time, as I recall.
+Wasn't Jennifer Jason Leigh originally up for the Mia Wallace role or something? She she's been on his list of people to bring into movies for a long time, as I recall.
 
 [00:06:02] Adam:  
 Jennifer Jason Leigh. We haven't talked about her on the podcast, but she is one of the just great actresses of all time. I revere her. I love her. She's amazing in everything she does. You know when you see her in the Hudsucker Proxy, and then you watch her in something like Miami Blues with Alec Baldwin,
@@ -284,7 +284,7 @@ Jennifer Jason Leigh. We haven't talked about her on the podcast, but she is one
 I never saw that.
 
 [00:06:24] Adam:  
-which is a really dark and intense, brilliant, lovely movie.
+Which is a really dark and intense, brilliant, lovely movie.
 
 [00:06:27] Will:  
 Is that a? Who is that a? Is that a? Who wrote Glengarry and Ross? I'm completely blanking.
@@ -320,7 +320,7 @@ Yeah. Nice. And some of the extra greeblies are actually taped on the inside. Th
 Anovos,
 
 [00:07:10] Adam:  
-you brought up this amazing Anovos helmet for me.
+You brought up this amazing Anovos helmet for me.
 
 [00:07:14] Norm:  
 Yeah.
@@ -338,7 +338,7 @@ It's really, really like
 Yeah, That looks comfy.
 
 [00:07:31] Adam:  
-like you'd imagine a real thing might look, and it has an incredible substance and weight to it.
+Like you'd imagine a real thing might look, and it has an incredible substance and weight to it.
 
 [00:07:37] Will:  
 I would imagine that stormtrooper helmets. I don't think the Empire really cares about the comfort of its shock troopers.
@@ -494,7 +494,7 @@ I think I wish that I knew somebody who had a show where you could test myths, b
 . Yeah, it's like instead of the brown noise, it's the
 
 [00:10:20] Adam:  
-the brown note. Wow, do you think it can be induced without interesting material just based on sound?
+The brown note. Wow, do you think it can be induced without interesting material just based on sound?
 
 [00:10:26] Will:  
 I think I, I bet somebody in the audience cuts trailers for a living and can tell us how they do it. That's my request.
@@ -578,7 +578,7 @@ Did you go through a poker phase? Did you play poker?
 I did. We played poker for several years with some friends every Sunday night, and I actually have a set of custom chips I had made called Sunday Night Chips in the denominations we played in. $40 buy-in.
 
 [00:12:35] Will:  
-that's a good. That's a good. That's the right stakes.
+That's a good. That's a good. That's the right stakes.
 
 [00:12:37] Adam:  
 Solid stinging loss when you have to buy in three or four times.
@@ -614,7 +614,7 @@ If you had $200 in your stack and you were up against another stack that big, yo
 Nice
 
 [00:12:56] Adam:  
-power moves.
+Power moves.
 
 [00:12:56] Will:  
 This is these are like 11.5 inch, 11.5 gram chips. These are nice.
@@ -629,7 +629,7 @@ Okay.
 My friend Adam,
 
 [00:13:16] Will:  
-your neighbor, by the way, is doing some heavy duty woodworking over there. So apologies for the sound.
+Your neighbor, by the way, is doing some heavy duty woodworking over there. So apologies for the sound.
 
 [00:13:20] Adam:  
 So my friend Adam flopped four jacks. Now here's the thing: is if you play hold'em, jacks are just a pair of jacks in the hole is one of the worst possible hands because they will always get boned. Those jacks will just screw you. They look shiny, but they will hurt you.
@@ -668,7 +668,7 @@ No, it's not Adam Rogers. And yeah, basically, they went all in on the turn. Tur
 It's like 2%.. That's amazing,
 
 [00:14:32] Adam:  
-and that's the card that came up. I bought him dinner. I bought him a bad beat dinner.
+And that's the card that came up. I bought him dinner. I bought him a bad beat dinner.
 
 [00:14:36] Will:  
 Yeah, that's that's. I mean, that's the kind of hand. If you are in a casino playing cards and you get that kind of bad beat, then you win a ton of money.
@@ -695,7 +695,7 @@ The worst people to play against are the tight conservatives that when that occa
 Yeah,
 
 [00:15:08] Will:  
-that's completely unpredictable.
+That's completely unpredictable.
 
 [00:15:10] Adam:  
 It is totally unpredictable, and we've you know it was a lovely game for a while, but we've been thinking lately we've got to do it again. And I think in January I'm going to start up a regular night game because it's really fun to do. Have you had a poker game?
@@ -752,13 +752,13 @@ yeah, and get everything into the trucks and everything. With the greater demand
 What's been the most difficult cleanup or one of the most? You remember
 
 [00:17:41] Adam:  
-the most difficult cleanup ever happened two weeks ago.
+The most difficult cleanup ever happened two weeks ago.
 
 [00:17:46] Norm:  
 Okay,
 
 [00:17:46] Adam:  
-and that was in the finale episode.
+And that was in the finale episode.
 
 [00:17:49] Norm:  
 That's all we can say about that.
@@ -767,7 +767,7 @@ That's all we can say about that.
 Okay, actually, the
 
 [00:17:52] Will:  
-what's the most difficult you can talk about?
+What's the most difficult you can talk about?
 
 [00:17:53] Adam:  
 The last two sequences in the finale episode required a tremendous amount of cleanup. The penultimate act of the final episode was a mile of cleanup.
@@ -812,22 +812,22 @@ Oh from MythBusters
 Yes
 
 [00:18:43] Adam:  
-so sorry actually
+So sorry actually
 
 [00:18:45] Norm:  
-maybe I am reading it wrong let's let's make it a two part question
+Maybe I am reading it wrong let's let's make it a two part question
 
 [00:18:48] Adam:  
 Yeah
 
 [00:18:48] Norm:  
-if you could go back and revisit any of the places you've gone and produced on for MythBusters
+If you could go back and revisit any of the places you've gone and produced on for MythBusters
 
 [00:18:53] Adam:  
 Oh
 
 [00:18:53] Norm:  
-where would you want to go back and then the B part question maybe which I think is what he was asking is for actual film
+Where would you want to go back and then the B part question maybe which I think is what he was asking is for actual film
 
 [00:18:59] Adam:  
 So we get a lot of production value out of MythBusters without ever really having to travel for the most part, we've done 95% of what we needed to do here in San Francisco or within a day's drive we did get to travel to Africa in the mid 2000s
@@ -836,7 +836,7 @@ So we get a lot of production value out of MythBusters without ever really havin
 Oh wow
 
 [00:19:14] Adam:  
-for one of the Shark Week episodes we spent almost two weeks in Simonstown South Africa on False Bay where the great white sharks leap all the way out of the water and I got to watch that happen right in front of me like right over there
+For one of the Shark Week episodes we spent almost two weeks in Simonstown South Africa on False Bay where the great white sharks leap all the way out of the water and I got to watch that happen right in front of me like right over there
 
 [00:19:27] Will:  
 why do they do it there and not elsewhere is it just fun?
@@ -935,13 +935,13 @@ But it's totally understandable. I don't begrudge that model, but I like the. Yo
 Oh yeah,
 
 [00:23:55] Adam:  
-like 125 model. It's hard to build some one thing with that many people, and you can. It's a hard problem to throw money and people at.
+Like 125 model. It's hard to build some one thing with that many people, and you can. It's a hard problem to throw money and people at.
 
 [00:24:03] Will:  
 Yeah,
 
 [00:24:04] Adam:  
-and you looked at this and you realize, oh my god, people must have had such a nightmare of a time. And there are productions that I know were awful, like Starship Troopers, was a really rough production down in L.A. for everyone who worked on it. They allude to some of that in the Cinefex, but it's not really obviously stated.
+And you looked at this and you realize, oh my god, people must have had such a nightmare of a time. And there are productions that I know were awful, like Starship Troopers, was a really rough production down in L.A. for everyone who worked on it. They allude to some of that in the Cinefex, but it's not really obviously stated.
 
 [00:24:20] Norm:  
 Do you think Cinefex is actually now bimonthly? They just changed it, which is awesome.
@@ -1076,10 +1076,10 @@ Oh, nice, nice. One thing that I did, I wrote the outline at the time I was teac
 It’s the gold standard.
 
 [00:29:17] Adam:  
-for how you show people how to make
+For how you show people how to make
 
 [00:29:19] Norm:  
-documentation.
+Documentation.
 
 [00:29:19] Will:  
 Speaking speaking of Make, and this is a side, I apologize, but I was at a Make event ever so briefly the other night, and they had some some new hardware showcased there.
@@ -1097,10 +1097,10 @@ Oh my gosh.
 You put you screw belts into the edges, and it'll track back and forth. And you can you can use it to make a huge giant router table that you can then use to break down a sheet of plywood. Wow, it is incredible. It's a little bit expensive. I think it's $3,000 or $4,000. But
 
 [00:30:28] Adam:  
-we have to look into that.
+We have to look into that.
 
 [00:30:29] Will:  
-you should
+You should
 
 [00:30:30] Adam:  
 Oh yeah yeah
@@ -1115,7 +1115,7 @@ Totally
 Cool well we answered. Two to three questions. Wow, I think it's a good rate. I like. I mean, the quality of questions and
 
 [00:30:40] Adam:  
-the quality of questions is terrific. And yeah, these are involved answers. We yeah
+The quality of questions is terrific. And yeah, these are involved answers. We yeah
 
 [00:30:45] Norm:  
 yeah we'll do it again sometime. Sure.

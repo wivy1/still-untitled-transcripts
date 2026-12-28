@@ -20,7 +20,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:10] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:11] Adam:  
 I always like that line from Miller's Crossing. I like Leo. He's nice, and he's got a good heart. But it's true what they say: opposites attract.
@@ -89,7 +89,7 @@ We were.
 And fish,
 
 [00:01:30] Adam:  
-but I bet you wonder what these are about.
+But I bet you wonder what these are about.
 
 [00:01:32] Will:  
 Is that some sort of rainbow fish?
@@ -149,7 +149,7 @@ What? You're going to put them on your head.
 Yeah,
 
 [00:02:56] Norm:  
-but these are not nearly big enough.
+But these are not nearly big enough.
 
 [00:02:58] Will:  
 Are you going to build a Carmen?
@@ -170,7 +170,7 @@ You're gonna make a Carmen Sandiego hat, but with fish instead of fruit.
 No,
 
 [00:03:12] Norm:  
-not Carmen Sandiego.
+Not Carmen Sandiego.
 
 [00:03:13] Adam:  
 Not even gonna do a Katherine Helmond update of her Brazil shoe hat or something like that.
@@ -242,7 +242,7 @@ I love past drunk self.
 Right,
 
 [00:04:13] Norm:  
-best gift giver ever.
+Best gift giver ever.
 
 [00:04:17] Will:  
 And so it's always
@@ -293,7 +293,7 @@ The alcohol. But the idea of totally forgetting that I ordered it,
 Oh yeah,
 
 [00:04:43] Adam:  
-having it arrived. So what have you bought that way, Norm?
+Having it arrived. So what have you bought that way, Norm?
 
 [00:04:46] Norm:  
 What a lot of books.
@@ -344,7 +344,7 @@ Yeah, the back of comic book catalogs.
 I bought all sorts of stuff from those,
 
 [00:05:42] Norm:  
-and the way they sold them, how much they could, the imagination that they could pack into like a three-inch by four-inch ad.
+And the way they sold them, how much they could, the imagination that they could pack into like a three-inch by four-inch ad.
 
 [00:05:51] Adam:  
 Let me even say this: every single thing was a ripoff.
@@ -374,7 +374,7 @@ Oh, it's totally easy to do, but they sold the plans, right?
 Yeah, but
 
 [00:06:06] Norm:  
-that's they sold you the plans. Also, the plans.
+That's they sold you the plans. Also, the plans.
 
 [00:06:08] Adam:  
 You need a photo. This was literally one photo, all that you need to know.
@@ -386,7 +386,7 @@ So I got my Estes rocket kit from the back of a Boys' Life or something like tha
 No,
 
 [00:06:14] Will:  
-one thing.
+One thing.
 
 [00:06:20] Adam:  
 Oh my god. So yeah, I was, I got into modeling about the same age everybody else did, like eight years old, something nine years old. So I bought a model kit, and in the model kit was a coupon where it was like, fill out this coupon and send it to us, and we'll send you a free model kit, right? And I didn't see that there was also like, and you'll get a subscription to model magazine, which you have to pay for. Yeah. So I get the kit, and then I start getting these letters. Like it's time to pay us $30 for the magazine.
@@ -407,7 +407,7 @@ you go away.
 I'll tell you this. I'll go one step further. I got like the it's the subscription thing, the magazine thing, and having worked in magazines, they never went really went after people. Like it's not worth
 
 [00:07:40] Will:  
-it. They don't. No one. It's all about threatening letters.
+It. They don't. No one. It's all about threatening letters.
 
 [00:07:43] Norm:  
 It's all about threatening letters.
@@ -443,7 +443,7 @@ right? And you get, and I got a space a F-14 fighter jet. I remember a small one
 but then you need to send them a registered letter to cancel the subscription. That's the whole thing, making it hard to get out of something. It's just, it's one of the. I think it's right. I think if they did an update of Dante's Inferno, there would be a special place in hell for the
 
 [00:08:55] Will:  
-try canceling your AOL dial in.
+Try canceling your AOL dial in.
 
 [00:08:56] Adam:  
 Oh, right,
@@ -452,7 +452,7 @@ Oh, right,
 Right. I got still
 
 [00:08:59] Adam:  
-something like 20% of their actual annual income is that
+Something like 20% of their actual annual income is that
 
 [00:09:03] Will:  
 $10 a month,
@@ -488,7 +488,7 @@ It's exploiting a market that doesn't know. It's figuring out a way to make mone
 But with the magazines, what they're trying to do is make it easier for you to just keep paying than to cancel. What the in app purchase is doing is triggering psychological levers that you probably don't know exist to get you to keep hitting
 
 [00:09:43] Adam:  
-the hitting
+The hitting
 
 [00:09:44] Will:  
 the pellet. Yeah, easy money.
@@ -587,10 +587,10 @@ It is there. It is Thanksgiving.
 So,
 
 [00:10:41] Norm:  
-that was a
+That was a
 
 [00:10:42] Will:  
-fascinating interlude. Yes, Adam, Will, and Norm. This week on Still Untitled. Adam, Will, and Norm, look at their calendars.
+Fascinating interlude. Yes, Adam, Will, and Norm. This week on Still Untitled. Adam, Will, and Norm, look at their calendars.
 
 [00:10:50] Adam:  
 Oh yeah, Christmas is next month.
@@ -599,7 +599,7 @@ Oh yeah, Christmas is next month.
 Yes,
 
 [00:10:54] Adam:  
-but it's the week after this podcast.
+But it's the week after this podcast.
 
 [00:10:55] Will:  
 It's tomorrow. It's day after tomorrow for the podcast.
@@ -749,13 +749,13 @@ They don't do extra materials.
 Nobody does
 
 [00:13:13] Will:  
-extra. No, Apple does sometimes, but it's a very limited thing. And
+Extra. No, Apple does sometimes, but it's a very limited thing. And
 
 [00:13:17] Adam:  
-that's what I miss. I
+That's what I miss. I
 
 [00:13:18] Will:  
-extra materials are what I love.
+Extra materials are what I love.
 
 [00:13:19] Adam:  
 Extra materials, Frank, from a prop. Replication standpoint, extra materials on DVDs is often one of the most fertile places to find behind-the-scenes looks at the props you're trying to replicate. Giving super, there was detail. There were details on the ZF1 from the Fifth Element that I could only discern by buying the German version of Die Fünfte Element.
@@ -794,7 +794,7 @@ Frances McDormand. The one in which he does the full stairway to heaven scene.
 Oh that okay,
 
 [00:14:21] Adam:  
-where you can
+Where you can
 
 [00:14:21] Will:  
 so. But we'll put them on while we're doing board games or cleaning the house or something. You just kind of it's background noise. It's not music, and it's wonderful.
@@ -827,7 +827,7 @@ So I that and that's is a perfect you know $10 to $20 yeah purchase. But this ye
 Oh wow,
 
 [00:15:09] Will:  
-that's a good one.
+That's a good one.
 
 [00:15:09] Norm:  
 Finally released, $166. I believe they did. How many episodes?
@@ -899,7 +899,7 @@ I've got some coupons for you.
 Oh my goodness. What I want
 
 [00:16:56] Will:  
-a gift that keeps giving the whole year round.
+A gift that keeps giving the whole year round.
 
 [00:16:59] Adam:  
 There's a terrible and wonderful joke of this old old couple. They've been together for 60 years.
@@ -926,10 +926,10 @@ Oh boy, that's great. Oh wow, that is totally a grandpa joke.
 In terms of experiences, I think a lot of people might want instead of objects, they want the thing that can get the story they can tell. They want a story, and the story I want, and it's also experiences. I want to wake up on Christmas morning and go out, and someone has put a big giant red bow on my car -
 
 [00:17:59] Will:  
-the one that you already own
+The one that you already own
 
 [00:18:00] Norm:  
-on my car that I already own. So it's the Christmas to remember.
+On my car that I already own. So it's the Christmas to remember.
 
 [00:18:04] Adam:  
 That's hilarious.
@@ -992,7 +992,7 @@ and one of the MacBook Airs just wouldn't sign on to the web. Sometimes they com
 except for you,
 
 [00:19:41] Adam:  
-except for me. And look, basically, I came really close to getting angry enough to be really like shitty about Christmas, but I didn't. I kept it together. I called a friend who was tech support at Apple, and he walked me through a couple of solutions, and one of them finally worked. And I was like, " Okay, it works." And then Julia's like, " Can you go downstairs and get the lasagna pan?" And I go down to get the lasagna pan out of the garage.
+Except for me. And look, basically, I came really close to getting angry enough to be really like shitty about Christmas, but I didn't. I kept it together. I called a friend who was tech support at Apple, and he walked me through a couple of solutions, and one of them finally worked. And I was like, " Okay, it works." And then Julia's like, " Can you go downstairs and get the lasagna pan?" And I go down to get the lasagna pan out of the garage.
 
 [00:20:08] Will:  
 Did they all follow you down?
@@ -1010,7 +1010,7 @@ Yet another situation where keeping your cool.
 Yeah,
 
 [00:20:23] Norm:  
-worked out for you.
+Worked out for you.
 
 [00:20:24] Adam:  
 Oh, totally, totally. So I'm very glad I was able to keep my cool because that is this kind of thing that can unhinge you as a dad,
@@ -1034,7 +1034,7 @@ I think there's probably a Santa Claus costume in my future. Spoilers.
 Wow, wow, yeah,
 
 [00:21:05] Norm:  
-holy crap! Setting up the cameras.
+Holy crap! Setting up the cameras.
 
 [00:21:07] Adam:  
 That's so it's also hard not to spoil two and three and four year olds because everyone in the family sends them stuff and they just get like this king's ransom of crap.
@@ -1052,7 +1052,7 @@ And they also all know that we have a small Northern California house, and that 
 Costco
 
 [00:21:16] Will:  
-or even a Billy Bass, yeah,
+Or even a Billy Bass, yeah,
 
 [00:21:36] Norm:  
 the seven foot tall teddy bear from Costco.
@@ -1085,7 +1085,7 @@ Doing the kind of work we do, we get a lot of solicitations around this time. Pe
 I like a good gift guide,
 
 [00:22:34] Norm:  
-and a good gift guide is tough.
+And a good gift guide is tough.
 
 [00:22:36] Adam:  
 Oh no, I know it's yeah, yeah, yeah.
@@ -1178,7 +1178,7 @@ I mean, that's a wonderful gift for parents and grandparents and stuff like that
 Oh yeah,
 
 [00:24:39] Will:  
-and put them in one of those frames that has the 16 different pictures. Collage frames, yeah.
+And put them in one of those frames that has the 16 different pictures. Collage frames, yeah.
 
 [00:24:51] Adam:  
 Another great one is the books printed. Printed books like from Apple, which is probably it's you're almost close to too late now to be able to order them when we're recording this, let alone when this is playing.
@@ -1208,7 +1208,7 @@ What should I do? Past me. What's next week's lottery numbers?
 You know what? Past me does every single year. Just
 
 [00:25:18] Will:  
-passes out on the living room floor at three o'clock in the afternoon.
+Passes out on the living room floor at three o'clock in the afternoon.
 
 [00:25:22] Adam:  
 Wraps up all 10 strings of Christmas lights, which are all connected in series. Around a large cardboard tube, it takes me like 45 minutes to walk that many times around the Christmas tree to wrap them around. But every year at Christmas, when it's time to decorate the Christmas tree, I thank past me because it's totally trivial. Plug it in and walk around the tree.
@@ -1235,7 +1235,7 @@ So I cut a slice in one end and put the plug in there. Yeah, and then I just sta
 Oh yeah,
 
 [00:25:59] Norm:  
-put stuff in the inside of the tube.
+Put stuff in the inside of the tube.
 
 [00:26:01] Adam:  
 You could.
@@ -1259,7 +1259,7 @@ can't have nice. This fish Has ruined the whole podcast. Christmas plans? Fam, s
 Um, yeah, we don't have distinct Christmas plans yet. At as of this, we tend to play that stuff kind of late. Yeah. Well,
 
 [00:26:26] Will:  
-last year you guys were in New York, I think,
+Last year you guys were in New York, I think,
 
 [00:26:27] Adam:  
 right? And the boys are not with us this Christmas. They were with us last Christmas in New York. Yeah, they're not with us this Christmas. They're with their they're with relatives in another state. So we will be by ourselves. And sometimes we just like go to a hotel and have a little quiet Christmas in San Francisco, like a little time out of time.
@@ -1274,10 +1274,10 @@ We did that a couple a few years back, and it was lovely.
 We stayed
 
 [00:26:53] Adam:  
-at the Fairmont, which felt like specifically like we'd gone about 30 years into the
+At the Fairmont, which felt like specifically like we'd gone about 30 years into the
 
 [00:26:57] Will:  
-past. Yeah. Well, I'll have the Fairmont lobby story I can't share on the podcast.
+Past. Yeah. Well, I'll have the Fairmont lobby story I can't share on the podcast.
 
 [00:27:00] Adam:  
 The Fairmont's lobby is every romantic comedy's version of a hotel lobby.
@@ -1286,7 +1286,7 @@ The Fairmont's lobby is every romantic comedy's version of a hotel lobby.
 It's actually been in romantic comedies
 
 [00:27:07] Adam:  
-before. Yes, it's been on multiple ones. The ceilings are like 80 feet tall, and it's like a football field wide. I'm totally lying about all of these dimensions.
+Before. Yes, it's been on multiple ones. The ceilings are like 80 feet tall, and it's like a football field wide. I'm totally lying about all of these dimensions.
 
 [00:27:15] Will:  
 And the
@@ -1295,7 +1295,7 @@ And the
 There's a Christmas tree that's like
 
 [00:27:17] Will:  
-there's a big huge. It looks like the Christmas. It almost feels like a tesseract where you go into the room and it's bigger outside than it is inside, or let's flip that, reverse it. But the no matter how the staff at the Fairmont is unflappable.
+There's a big huge. It looks like the Christmas. It almost feels like a tesseract where you go into the room and it's bigger outside than it is inside, or let's flip that, reverse it. But the no matter how the staff at the Fairmont is unflappable.
 
 [00:27:33] Adam:  
 They are
@@ -1307,7 +1307,7 @@ So
 They've been, the people, they've been attempted to be flapped by everybody
 
 [00:27:39] Will:  
-and at that time of year they deal with a lot of extemporaneous situations.
+And at that time of year they deal with a lot of extemporaneous situations.
 
 [00:27:45] Adam:  
 You guys, you're staying in town.
@@ -1337,7 +1337,7 @@ Christmas.
 Yeah, it didn't come out on Christmas, but that was when it had been out for a little while. It was a winter. Yeah, all of the first three Lord of the Rings. Yeah, they were
 
 [00:28:13] Adam:  
-all they were all Christmas.
+All they were all Christmas.
 
 [00:28:14] Will:  
 So we went to that without, and she'd never seen Fellowship, never read the books. Oh, so she got in there and she was like, " Well, what the fuck happened there?"
@@ -1355,16 +1355,16 @@ And a dwarf, dwarf, a man, and a elf doing in the Riddermark.
 Yes,
 
 [00:28:32] Adam:  
-the line spoken by Karl Urban later to play Judge Dredd.
+The line spoken by Karl Urban later to play Judge Dredd.
 
 [00:28:35] Will:  
 Really? Yeah,
 
 [00:28:36] Norm:  
-he has the. Oh,
+He has the. Oh,
 
 [00:28:37] Will:  
-he's the Rohan,
+He's the Rohan,
 
 [00:28:38] Norm:  
 Right? Yeah, he's the blonde, blonde Urban.
@@ -1373,7 +1373,7 @@ Right? Yeah, he's the blonde, blonde Urban.
 Yes,
 
 [00:28:40] Norm:  
-blonde Karl
+Blonde Karl
 
 [00:28:41] Adam:  
 Urban. Karl Urban, mark my words. Karl Urban is a major talent, and he's always hidden in movies. He plays Bones in Star Trek.
@@ -1385,7 +1385,7 @@ He's like Bruce Willis. He's like old Bruce Willis. No, but he has no. He's like
 Yeah, not no significant. No, much
 
 [00:28:55] Adam:  
-more character actor. Much more disappears into his roles, and you don't even notice him. He plays the villain in the Second Bourne film.
+More character actor. Much more disappears into his roles, and you don't even notice him. He plays the villain in the Second Bourne film.
 
 [00:29:01] Norm:  
 Yes,
@@ -1436,7 +1436,7 @@ What could be weirder than a Karl Urban Film Festival?
 I would. I would go to a Karl Urban. I mean, somebody else has to go. I believe Karl Urban might go to a Karl Urban. We could probably get him. Yeah,
 
 [00:29:42] Norm:  
-without his involvement, see if he shows up. Yeah,
+Without his involvement, see if he shows up. Yeah,
 
 [00:29:45] Will:  
 Yeah. It's like waiting for Guffman beats.
@@ -1445,7 +1445,7 @@ Yeah. It's like waiting for Guffman beats.
 I don't think you should cut this part out. I think this. You think we should
 
 [00:29:49] Will:  
-leave this discussion? Okay, yeah,
+Leave this discussion? Okay, yeah,
 
 [00:29:51] Norm:  
 okay. Yeah, I don't watch movies on Christmas. I never, never had that.
@@ -1484,10 +1484,10 @@ But when I met, I have met more than a few people who told me that it's a Christ
 The holidays, just in general, are a good time for binge watching of TV. Yeah, it's
 
 [00:30:32] Adam:  
-true. Yeah, it's true. Not SVU. No,
+True. Yeah, it's true. Not SVU. No,
 
 [00:30:35] Norm:  
-that's binge watching every other day of the year.
+That's binge watching every other day of the year.
 
 [00:30:37] Will:  
 Yeah, yeah. There's so much SVU.
@@ -1502,7 +1502,7 @@ Yeah. I mean, at this point,
 Detective Unstabler,
 
 [00:30:42] Will:  
-we could have a Law and Order channel that's just Law and Order. It could. 30 years of Law and Order.
+We could have a Law and Order channel that's just Law and Order. It could. 30 years of Law and Order.
 
 [00:30:47] Norm:  
 It's the second longest running scripted show after Simpsons.
@@ -1616,7 +1616,7 @@ We, I was used to buy TV shows for people like favorite, favorite. There was a y
 Yes,
 
 [00:33:15] Will:  
-and probably on VHS, maybe DVD, I guess, but I think Netflix has ruined that in a lot of cases, because you know your $8 a month that everybody's paying for. Oh, that was me. Sorry.
+And probably on VHS, maybe DVD, I guess, but I think Netflix has ruined that in a lot of cases, because you know your $8 a month that everybody's paying for. Oh, that was me. Sorry.
 
 [00:33:25] Adam:  
 Oh, far out.
@@ -1673,13 +1673,13 @@ Well, I think that about does it for Christmas.
 Yeah, we'll be back next week. We'll tell stories of Christmas past or New Year's to come or something like that,
 
 [00:34:50] Adam:  
-and talk about the actual tour.
+And talk about the actual tour.
 
 [00:34:51] Will:  
 Yeah,
 
 [00:34:52] Adam:  
-and how it went.
+And how it went.
 
 [00:34:53] Will:  
 That's a big promise, but we'll see what we can do about that. See you guys next time.

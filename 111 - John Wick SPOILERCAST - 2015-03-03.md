@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:07] Will:  
 Good afternoon,
@@ -20,7 +20,7 @@ Good afternoon,
 Good evening,
 
 [00:01:09] Adam:  
-and good night.
+And good night.
 
 [00:01:11] Will:  
 We did that before.
@@ -125,10 +125,10 @@ Now he's doing Volvo or his car commercial.
 Dude, that Volvo
 
 [00:02:26] Adam:  
-commercial
+Commercial
 
 [00:02:26] Will:  
-that's amazing.
+That's amazing.
 
 [00:02:27] Adam:  
 It's remarkable.
@@ -140,10 +140,10 @@ So I think he is actually due for one of the movies.
 You know, we
 
 [00:02:33] Norm:  
-want we
+Want we
 
 [00:02:34] Adam:  
-all of his movies are so poorly made.
+All of his movies are so poorly made.
 
 [00:02:36] Norm:  
 Wait, no, no, JCVD.
@@ -161,13 +161,13 @@ You're doing a segue.
 I think JCVD
 
 [00:02:42] Will:  
-was a really nice segue. Norm,
+Was a really nice segue. Norm,
 
 [00:02:43] Adam:  
-let's just say Norm does the best segues, and we always miss them. It's
+Let's just say Norm does the best segues, and we always miss them. It's
 
 [00:02:47] Will:  
-as has always been the case. Defining characteristic of podcasts: bad segues.
+As has always been the case. Defining characteristic of podcasts: bad segues.
 
 [00:02:52] Norm:  
 So you're right. He did JCVD, which is great. He plays like a version of himself.
@@ -182,7 +182,7 @@ No, there's a movie called JCVD.
 Oh. Yeah,
 
 [00:03:00] Adam:  
-and it's a meta movie about the action hero in which he plays a version of himself, kind of like openly weeping on camera, and it's sort of a documentary style of him making a movie that is actually made for the.
+And it's a meta movie about the action hero in which he plays a version of himself, kind of like openly weeping on camera, and it's sort of a documentary style of him making a movie that is actually made for the.
 
 [00:03:13] Will:  
 Is it a mockumentary or is it a meta documentary?
@@ -218,16 +218,16 @@ A modern revenge flick.
 You mean like a Liam Neeson style taken or
 
 [00:03:37] Adam:  
-taken?
+Taken?
 
 [00:03:38] Norm:  
 That is
 
 [00:03:38] Will:  
-so
+So
 
 [00:03:39] Norm:  
-sad that he Liam Neeson is now like that is the thing he's known for in popular culture.
+Sad that he Liam Neeson is now like that is the thing he's known for in popular culture.
 
 [00:03:44] Adam:  
 Well, no, no, no,
@@ -338,7 +338,7 @@ Death Wish films,
 yeah, exactly, all that stuff and but there seems to be this trend now of the guy you know who used to be
 
 [00:06:18] Will:  
-right,
+Right,
 
 [00:06:18] Norm:  
 a serious actor, and wants to, and now they want to cast him in the dude getting his revenge, who's expert at killing.
@@ -353,7 +353,7 @@ That's what I am saying.
 Be the old guy revenge film.
 
 [00:06:37] Adam:  
-in one. Be the old guy in one revenge flick every couple of years. Well, that would be fantastic.
+In one. Be the old guy in one revenge flick every couple of years. Well, that would be fantastic.
 
 [00:06:41] Norm:  
 You are reaching that point where you know you should consider putting yourself out there for one of these revenge. flicks.
@@ -389,10 +389,10 @@ I was just blown away.
 I know. Like I
 
 [00:07:13] Will:  
-know that is it. Okay, so
+Know that is it. Okay, so
 
 [00:07:14] Adam:  
-which one? Which one of you was the holdout? You hadn't.
+Which one? Which one of you was the holdout? You hadn't.
 
 [00:07:16] Will:  
 I'm always the last because I'm a two year old.
@@ -437,10 +437,10 @@ And I'm trying. I've been looking for a while to try to figure out what the star
 Right,
 
 [00:08:28] Will:  
-is never been more obvious to me than in John Wick. So it is a movie that knows you know all the beats of this story going in,
+Is never been more obvious to me than in John Wick. So it is a movie that knows you know all the beats of this story going in,
 
 [00:08:35] Adam:  
-right,
+Right,
 
 [00:08:35] Will:  
 right. You know what's going to happen. Something terrible is going to happen to him, and then he's going to go fucking crazy and kill 1,000 people,
@@ -470,7 +470,7 @@ That's not even his dip though, and his dip in this movie it's like the smallest
 I know. That's what I loved
 
 [00:09:01] Norm:  
-about it. He gets tied to a chair.
+About it. He gets tied to a chair.
 
 [00:09:02] Adam:  
 That's what I love about it. See, I love it when the movies is not like the oh now he's against the real baddie. It's like he pretty much almost never stops throughout the movie.
@@ -509,13 +509,13 @@ it's not gunfu,
 no, but it is. there's an elegance in the way a cold elegance, in the way it's executed.
 
 [00:10:10] Adam:  
-and it's an elegance that I haven't felt like I've seen before
+And it's an elegance that I haven't felt like I've seen before
 
 [00:10:13] Norm:  
-because
+Because
 
 [00:10:13] Adam:  
-of his like he never loses focus. It's almost like I love this word over the last couple of years, proprioception, right? Your ability to perceive what's going on around you, and if you watch old footage of Wayne Gretzky, the great one, playing hockey, you've never seen anyone with proprioception like that.
+Of his like he never loses focus. It's almost like I love this word over the last couple of years, proprioception, right? Your ability to perceive what's going on around you, and if you watch old footage of Wayne Gretzky, the great one, playing hockey, you've never seen anyone with proprioception like that.
 
 [00:10:31] Will:  
 He always knows what's going on at every part of the ice,
@@ -566,7 +566,7 @@ Landscape point of view with all the water.
 But
 
 [00:11:59] Will:  
-then there's like his house looks like a Malibu house,
+Then there's like his house looks like a Malibu house,
 
 [00:12:01] Adam:  
 Right? Yeah, totally does. But that could be Westchester County. Yep.
@@ -602,7 +602,7 @@ So that's a bonus. Yeah, it's a bonus.
 The hotel, the Continental,
 
 [00:12:33] Adam:  
-the Continental Hotel, which is supposedly where all the hit men converge, but no one can actually work
+The Continental Hotel, which is supposedly where all the hit men converge, but no one can actually work
 
 [00:12:39] Norm:  
 There are rules, and there's a There's an underground. They build a world of the underground.
@@ -641,7 +641,7 @@ No, no, no, right, right, right. But yeah,
 Um,
 
 [00:13:13] Norm:  
-and when they go, actually through it's a very tropey thing. Go through the kitchen down the elevator into the nightclub. That stuff
+And when they go, actually through it's a very tropey thing. Go through the kitchen down the elevator into the nightclub. That stuff
 
 [00:13:23] Adam:  
 Where the Russian gangsters all hang out.
@@ -668,7 +668,7 @@ And it's one of those things. Like I don't know if you remember, right after Pul
 Yes.
 
 [00:13:47] Adam:  
-which was Charlize Theron's first big movie. And Two Days in the Valley, which is a fine movie, felt way too clever by half, trying to get to that Pulp Fiction territory.
+Which was Charlize Theron's first big movie. And Two Days in the Valley, which is a fine movie, felt way too clever by half, trying to get to that Pulp Fiction territory.
 
 [00:13:57] Will:  
 They were it was all winks and nods,
@@ -695,7 +695,7 @@ Yes.
 I mean, I didn't reassemble it in my mouth. Obviously,
 
 [00:14:33] Norm:  
-that's not to say that I didn't think it can be improved. We can gush. I will say that. I did not like the captioning for the.
+That's not to say that I didn't think it can be improved. We can gush. I will say that. I did not like the captioning for the.
 
 [00:14:41] Adam:  
 That's my biggest problem.
@@ -716,7 +716,7 @@ They did these subtitles that felt they graphically wanted to be interesting wit
 Extruded, yeah,
 
 [00:15:00] Norm:  
-and like the way you like Boogeyman was like bigger and italicized. I didn't like that at all.
+And like the way you like Boogeyman was like bigger and italicized. I didn't like that at all.
 
 [00:15:04] Adam:  
 No, I didn't like that at all. I mean, I want to keep on that for a second because subtitles are something you should never mess with, as far as I'm concerned, unless Night Watch and Day Watch, the Russian films, did magnificent job by slightly altering. So when the vampire, there's a point at which the vampires in Night Watch can call to people that they have mesmerized, and the subtitles as they call to them disappear in smoke each time they, and it's one of these little subtle things that's because they're going standard subtitle font and kerning and all that. When it does that, you're kind of like, oh, oh, that's cool.
@@ -788,7 +788,7 @@ right?
 Sends him. He goes to the funeral. That night, he gets a gift from beyond the grave that she sent him, so he can reconnect with the human race. At this point, we don't really know that he's a hitman,
 
 [00:17:46] Adam:  
-right?
+Right?
 
 [00:17:46] Will:  
 Right. The dog - it's a cute beagle puppy named Daisy. She named it for him. The dog integrates himself in his life in 24 hours, and the next day, some Russian gangsters beat the shit out of him, steal his car, and kill his dog.
@@ -917,7 +917,7 @@ the I've got you in my sights, but I am going to shoot your pillow because I wan
 No, no, no. I mean
 
 [00:21:34] Adam:  
-that was the purported idea, but then I was like. Yeah, I still don't think so.
+That was the purported idea, but then I was like. Yeah, I still don't think so.
 
 [00:21:39] Will:  
 Willem Dafoe doesn't miss.
@@ -1031,10 +1031,10 @@ Oh, bookmark! I've got some. Once this podcast is over, I have something to tell
 Oh, that's just mean. I have to cut that out. I'm sorry, guys. The
 
 [00:24:54] Adam:  
-wait, wait, no, I'll tell you. Okay,
+Wait, wait, no, I'll tell you. Okay,
 
 [00:24:56] Will:  
-cut it out and cut back in. No, no, no, no,
+Cut it out and cut back in. No, no, no, no,
 
 [00:24:57] Adam:  
 No, no, no, no, no.
@@ -1043,13 +1043,13 @@ No, no, no, no, no.
 People get really mad.
 
 [00:24:59] Norm:  
-after. Actually, after.
+After. Actually, after.
 
 [00:25:01] Adam:  
 Okay,
 
 [00:25:01] Norm:  
-but John Wick, go watch it. There's so many of these revenge movies coming out. I think Kevin Costner did one.
+But John Wick, go watch it. There's so many of these revenge movies coming out. I think Kevin Costner did one.
 
 [00:25:09] Adam:  
 Oh, really?
@@ -1130,10 +1130,10 @@ Right, there's two fights in his house. The first one is when they kill the dog.
 he officially kills them. And then the disposal before the disposal happens, the
 
 [00:27:43] Adam:  
-doorbell rings. There's a so he's in his house in the dark, and he's kind of like he's not wearing a bathrobe, but he's not like
+Doorbell rings. There's a so he's in his house in the dark, and he's kind of like he's not wearing a bathrobe, but he's not like
 
 [00:27:49] Will:  
-he's like wearing sleeping clothes basically. Yeah,
+He's like wearing sleeping clothes basically. Yeah,
 
 [00:27:51] Adam:  
 and he's just wreaking all of this havoc in the dark. And this is where you're like, holy crap, this guy is like the best thing I've ever seen. And then at like towards the end of this, there's a ding dong
@@ -1151,13 +1151,13 @@ It was good because at this point, this is another save the cat moment, right? K
 Well, it's just where you realize that the universe has a the universe you're in has a history you don't know about, and you're just gonna have to follow. You're just gonna have to piece it together for yourself. What happens is, is the cop who opens he opens the door and there's a cop there and the cop is like some blonde guy, and he's like,
 
 [00:28:36] Will:  
-he's like, hey John,
+He's like, hey John,
 
 [00:28:37] Adam:  
 Hey John, yeah,
 
 [00:28:38] Norm:  
-heard some noise complaints from neighbors.
+Heard some noise complaints from neighbors.
 
 [00:28:39] Will:  
 Yeah, what's going on?
@@ -1193,7 +1193,7 @@ Right.
 Which is a great way to introduce that joke and
 
 [00:29:09] Will:  
-the Snake Plissken joke.
+The Snake Plissken joke.
 
 [00:29:09] Adam:  
 Yeah. Yeah. Right. And at that point, you're like, oh, I don't know anything about this world, and I'm kind of intrigued.
@@ -1274,7 +1274,7 @@ Because the world is super interesting. Anyway, we'll be back next week. Thank y
 Please
 
 [00:30:25] Will:  
-review us on iTunes. That's the best thing you can do to help let more people find out about the show.
+Review us on iTunes. That's the best thing you can do to help let more people find out about the show.
 
 [00:30:30] Adam:  
 Awesome.

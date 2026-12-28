@@ -746,7 +746,7 @@ Yeah.
 Into the mechanism of the? Because I can kind of like I’ve been in jobs like that before, where you’re like you pay your time, and then they bump you up to the good job, true better job,
 
 [00:18:50] Adam:  
-frankly. And if I knew more about what I wanted to do, I might have stuck it out. But to me, the oh the
+Frankly. And if I knew more about what I wanted to do, I might have stuck it out. But to me, the oh the
 
 [00:18:58] Norm:  
 The attitude the

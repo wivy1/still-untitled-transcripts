@@ -320,7 +320,7 @@ If you remember, season three opener is.
 I didn't watch Lost. Never
 
 [00:07:34] Norm:  
-watched. Okay, Season three opener is.
+Watched. Okay, Season three opener is.
 
 [00:07:36] Will:  
 I watched the first half season.
@@ -404,7 +404,7 @@ Oh, wow!
 It's all the magic is the technology, the remnants of the fallen technology, and yeah,
 
 [00:10:20] Adam:  
-fascinating.
+Fascinating.
 
 [00:10:21] Will:  
 I know
@@ -1166,7 +1166,7 @@ There are enough about where, but 10 years ago you could have picked up an Enigm
 That actually seems like a it’s expensive
 
 [00:25:58] Adam:  
-price.
+Price.
 
 [00:25:59] Will:  
 Seems like a reasonable price
@@ -1232,7 +1232,7 @@ I mean, you like if you look at the things that we know are your favorite movies
 Red apple cigarettes. actually
 
 [00:27:17] Will:  
-perfect. So I shouldn’t have said that.
+Perfect. So I shouldn’t have said that.
 
 [00:27:17] Adam:  
 But I saw technically they’re completely accurate.
@@ -1274,7 +1274,7 @@ Yeah, we wanted we want to. Oh yeah, we’ll make videos of that.
 That’s going to happen, and that’s going to happen on.
 
 [00:28:52] Will:  
-camera. And you’re doing the TOS one. I see. I would go with the Picard.
+Camera. And you’re doing the TOS one. I see. I would go with the Picard.
 
 [00:29:14] Adam:  
 Oh, Picard is cool because it is cool.

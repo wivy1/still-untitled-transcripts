@@ -944,7 +944,7 @@ Poutine?
 No,
 
 [00:25:25] Will:  
-poutine. Poutine. It's French fries and gravy. Why would you not like that?
+Poutine. Poutine. It's French fries and gravy. Why would you not like that?
 
 [00:25:30] Adam:  
 With cheese curds and. Let me just tell you, there is a restaurant

@@ -497,7 +497,7 @@ Wow.
 Yes. And I was just hoping the video footage would be good.
 
 [00:14:26] Adam:  
-excruciating. Does it have power management such that it will fly back with the last bit of power it needs to get to you?
+Excruciating. Does it have power management such that it will fly back with the last bit of power it needs to get to you?
 
 [00:14:33] Eric Cheng:  
 Yes, so it does know how far away it is from you, and it uses that distance to determine.

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:01:13] Norm:  
-and I am Norm. We talked last time. We ended last time. I said that I watched a bunch of movies.
+And I am Norm. We talked last time. We ended last time. I said that I watched a bunch of movies.
 
 [00:01:20] Adam:  
 Yes. What’s, what’s, what did you watch?
@@ -80,7 +80,7 @@ Yeah, but even
 Even in the context of her joke,
 
 [00:02:21] Adam:  
-even in the context of that.
+Even in the context of that.
 
 [00:02:23] Will:  
 Yeah. Welcome to Still Untitled, the Adam Savage Project. I'm Will.
@@ -89,7 +89,7 @@ Yeah. Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:02:27] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:02:28] Will:  
 Hey guys, Yes.
@@ -104,7 +104,7 @@ Yeah. So today we're doing a spoiler cast.
 Spoiler cast,
 
 [00:02:37] Adam:  
-but when we get to the movie in question,
+But when we get to the movie in question,
 
 [00:02:39] Will:  
 We will give you a clear delineation when the spoilers start. We're going to talk about Birdman, which I haven't seen.
@@ -143,7 +143,7 @@ Okay.
 So Amazon commissions a bunch of pilots, which TV networks typically do. Also, but many you don't ever see because they greenlight the ones they know have so many to put on the schedule. Amazon commissions pilots and then puts them all online. They call it pilot season, and
 
 [00:03:36] Adam:  
-that's so far out.
+That's so far out.
 
 [00:03:37] Norm:  
 It's great because money is get wasted.
@@ -158,7 +158,7 @@ This is from last week's podcast.
 That's the
 
 [00:03:51] Adam:  
-picture of me with the fuzz.
+Picture of me with the fuzz.
 
 [00:03:53] Will:  
 Did you ask to take a selfie with the cop?
@@ -191,7 +191,7 @@ But they understand what demographic, how they watched it. Like if they stopped 
 Exactly if they watched them more than one time,
 
 [00:04:20] Will:  
-when they if they rewinded to see certain bits,
+When they if they rewinded to see certain bits,
 
 [00:04:22] Norm:  
 Right, right, and there and then they're also connected to Amazon, or I mean, I'm sorry, IMDb, because they own IMDb, IMDb, so they can like see if people are looking up actors and like you know they can so much data, yeah,
@@ -203,7 +203,7 @@ Really? that I didn't know.
 So there's a show pilot called " Man in the High Castle," and it's an adaptation of a Philip K. Dick book, and it's a alternate universe 1960s, late '60s. What if the Axis won World War II, and the U.S. is divided into Nazi-occupied East Coast and Midwest, and Japanese-owned occupied West Coast, and what the lives are. In that United States,
 
 [00:05:02] Will:  
-that seems grim.
+That seems grim.
 
 [00:05:03] Adam:  
 Wow!
@@ -212,7 +212,7 @@ Wow!
 No, that's the
 
 [00:05:06] Will:  
-that's the twist. I guess, yeah.
+That's the twist. I guess, yeah.
 
 [00:05:07] Norm:  
 It's dystopian in one side, and on the other side, maybe not so much.
@@ -230,7 +230,7 @@ And it's just the pilot so far.
 It's just the pilot,
 
 [00:05:14] Adam:  
-and you thought it was terrific.
+And you thought it was terrific.
 
 [00:05:15] Norm:  
 I thought it was terrific. I thought the premise was really interesting.
@@ -251,7 +251,7 @@ One of my, it's I think my favorite time travel movie.
 What? A time travel film
 
 [00:05:37] Norm:  
-that's done without any plot hole, any loopholes or plot holes.
+That's done without any plot hole, any loopholes or plot holes.
 
 [00:05:41] Will:  
 What? No cheats, no looper style cheats,
@@ -281,7 +281,7 @@ Ooh!
 It's told almost no, told entirely through voiceover and stills, and is I will stand by one of the 30 greatest science fiction movies ever made. And it's, I mean, really, and there is no plot, no props more complicated than like a paper bag with some wires. And yet, La Jetée is completely compelling. Go watch it, like now. It’s Terrific,
 
 [00:06:31] Norm:  
-another recommendation.
+Another recommendation.
 
 [00:06:32] Adam:  
 Yeah, and that's what 12 Monkeys is based on, and it is a time travel film.
@@ -332,7 +332,7 @@ Of yes,
 Yes,
 
 [00:07:08] Adam:  
-but it goes like this: She's like, " I am getting smarter, and now I am really smart." And it went from smart, smarter, and then now I can see through time and space.
+But it goes like this: She's like, " I am getting smarter, and now I am really smart." And it went from smart, smarter, and then now I can see through time and space.
 
 [00:07:08] Norm:  
 Yeah, yeah.
@@ -341,7 +341,7 @@ Yeah, yeah.
 Was no, it was a hockey stick graph,
 
 [00:07:21] Will:  
-but then the numbers kept going up after that.
+But then the numbers kept going up after that.
 
 [00:07:22] Adam:  
 I know, and it was like too ludicrous. Like now, I can see past time and space to the fabric of.
@@ -350,7 +350,7 @@ I know, and it was like too ludicrous. Like now, I can see past time and space t
 No sense of drama or anything. It's no,
 
 [00:07:31] Will:  
-like up the moments up until the moment that she, I, she lost, she loses. Well, anyway, I don't want to get into this because it's not worth talking about.
+Like up the moments up until the moment that she, I, she lost, she loses. Well, anyway, I don't want to get into this because it's not worth talking about.
 
 [00:07:37] Norm:  
 Don't watch it.
@@ -371,7 +371,7 @@ No, we don't have to. We shouldn't spoil for you.
 Okay,
 
 [00:07:46] Adam:  
-watch it. We should talk about it next week.
+Watch it. We should talk about it next week.
 
 [00:07:49] Will:  
 I will watch that.
@@ -386,7 +386,7 @@ I want to watch it again immediately. If You had it on your laptop. I’d watch 
 Oh wow,
 
 [00:07:54] Adam:  
-amazing film!
+Amazing film!
 
 [00:07:58] Will:  
 It's on demand now, right?
@@ -416,7 +416,7 @@ Oh, right, you were telling me.
 I told I think I told you about it off when we were just talking
 
 [00:08:46] Adam:  
-in real life.
+In real life.
 
 [00:08:47] Will:  
 Yeah. Sorry guys, we do talk outside of the podcast.
@@ -437,10 +437,10 @@ Oh, right.
 He had a local college of historian [unclear: his,] history students work up a cross reference card catalog of every day of Napoleon's life,
 
 [00:09:40] Norm:  
-and what happened,
+And what happened,
 
 [00:09:41] Adam:  
-what happened, who he met, what he did, where he was.
+What happened, who he met, what he did, where he was.
 
 [00:09:44] Norm:  
 It's amazing.
@@ -530,7 +530,7 @@ Wait, what?
 The conceit is the movie is shot in a single shot,
 
 [00:10:46] Norm:  
-not one take, but it is structurally filmed.
+Not one take, but it is structurally filmed.
 
 [00:10:49] Will:  
 So there's no cuts.
@@ -677,16 +677,16 @@ But she's incredibly beautiful, incredible actress. Like I said, a real range. T
 And Michael Keaton, he does not. While he you know plays, he has to play to the Michael Keatonness of himself. There is no
 
 [00:16:45] Will:  
-hold on. Do you mean like a crazy Michael Keaton or
+Hold on. Do you mean like a crazy Michael Keaton or
 
 [00:16:49] Norm:  
-on the borderline?
+On the borderline?
 
 [00:16:49] Adam:  
 But he
 
 [00:16:50] Norm:  
-doesn't do full crazy Beetlejuice Michael Keaton.
+Doesn't do full crazy Beetlejuice Michael Keaton.
 
 [00:16:53] Adam:  
 I will submit to you that there is that we think that there might be a Michael Keatonness, but I don't think there is. I think Michael Keaton has repeatedly done kind of an amazing thing. He turned down a lot of money to keep playing the glib young man that he was playing in movies like Night Shift and other stuff like that.
@@ -737,7 +737,7 @@ That's what I felt like.
 I agree that the climax is there.
 
 [00:19:34] Adam:  
-which is very real to life. And so again, I think Iñárritu. I don't think that I'm saying anything that Iñárritu doesn't actually know. I think he has a very specific way he wants to make a movie. It just happens to leave me, who likes my Aristotelian dramatic arc, feeling a little bit left by the wayside.
+Which is very real to life. And so again, I think Iñárritu. I don't think that I'm saying anything that Iñárritu doesn't actually know. I think he has a very specific way he wants to make a movie. It just happens to leave me, who likes my Aristotelian dramatic arc, feeling a little bit left by the wayside.
 
 [00:19:51] Norm:  
 His interaction, I think, the climax of the movie is his interaction with a the New York Times theater critic in the bar, and I think that's probably his best scene.
@@ -815,13 +815,13 @@ Yeah, well, but that's the kind of thing that subconsciously really, like I said
 Oh yeah,  yeah,
 
 [00:22:26] Norm:  
-and we talked about True Detective. We name dropped that Hanna has one the movie Hanna.
+And we talked about True Detective. We name dropped that Hanna has one the movie Hanna.
 
 [00:22:30] Adam:  
 Oh, that movie again. We talked about that. Oh, I just watched it like a week ago, and Hanna is totally like I loved it when it came out. I genuinely loved it. Watching it again, I loved it even more. And I think that actually Hanna is a it's almost like an art movie disguised as an action movie,
 
 [00:22:48] Norm:  
-which I think so. Birdman also.
+Which I think so. Birdman also.
 
 [00:22:50] Will:  
 Yeah, I watched it, but it was probably two years ago at this point. I watched it when it first came out on Netflix.
@@ -851,7 +851,7 @@ That's right.
 To be [unclear: a soldier]. And her father [unclear: Eric Bana / raised her]
 
 [00:23:21] Norm:  
-in the woods.
+In the woods.
 
 [00:23:23] Adam:  
 Yeah. Oh, it's great.
@@ -875,7 +875,7 @@ In those where you actually get to see the stuff, I love fight scenes in which t
 I mean, it's the same thing. It is the difference between good action movies and bad action movies. Why I didn't like Iron Man three, but actually I thought the fight scenes in Lucy were pretty good because you could tell what was going on. I had a sense of space through the entire film of what was going on. It's something Luc Besson has always been kind of
 
 [00:24:08] Adam:  
-well. I mean, and I blather on about this all the time, and I've probably said it on this podcast before. But my favorite directors are the ones that don't ever abandon you in physical space.
+Well. I mean, and I blather on about this all the time, and I've probably said it on this podcast before. But my favorite directors are the ones that don't ever abandon you in physical space.
 
 [00:24:18] Will:  
 Yeah.
@@ -947,7 +947,7 @@ So he moves through the entire history of film,
 Right,
 
 [00:25:37] Will:  
-and shows each new technique, both the creation of it in the filmmaking inside the story, but then also starts using it,
+And shows each new technique, both the creation of it in the filmmaking inside the story, but then also starts using it,
 
 [00:25:43] Adam:  
 Right, right.
@@ -998,13 +998,13 @@ right, or the Tingler where the electricity shocks three people in the audience 
 ladies and gentlemen,
 
 [00:26:38] Norm:  
-the one technical thing I really want to give a shout out for in Birdman, and this is something you should notice, is the when they employ mirrors. When you put a camera between two actors,
+The one technical thing I really want to give a shout out for in Birdman, and this is something you should notice, is the when they employ mirrors. When you put a camera between two actors,
 
 [00:26:38] Adam:  
 That blew my mind,
 
 [00:26:38] Norm:  
-and it's basically.
+And it's basically.
 
 [00:26:51] Will:  
 I am sorry. Wait.
@@ -1019,10 +1019,10 @@ There is tons of time when actors are looking into mirrors and the camera is sta
 Right,
 
 [00:26:58] Will:  
-or over their shoulder
+Or over their shoulder
 
 [00:26:58] Adam:  
-behind them. Yeah.
+Behind them. Yeah.
 
 [00:26:59] Norm:  
 Or between two actors in a mirror because they're in a dressing room and you see them. And the way they do this, when you think about it, it's not that simple. Is they there is no mirror there? There's actually just another camera, and they green screen it. And they actually, it's not. It's a synchronized performance. Those are two separate performances in the mirror
@@ -1037,10 +1037,10 @@ And your brain knows that it's not perfect because it can never be 100 percent p
 I will tell you
 
 [00:27:27] Norm:  
-the choreographed moment
+The choreographed moment
 
 [00:27:28] Adam:  
-when I saw that happening and I realized we're having a vampire film moment in which you couldn't see the camera in the mirror.
+When I saw that happening and I realized we're having a vampire film moment in which you couldn't see the camera in the mirror.
 
 [00:27:33] Will:  
 Right, right.
@@ -1052,7 +1052,7 @@ My, I immediately start looking for the artifacts of the sloppy mattes
 Right.
 
 [00:27:39] Adam:  
-or any kind of composites that's going on, and I didn't spot a single one. It was airtight.
+Or any kind of composites that's going on, and I didn't spot a single one. It was airtight.
 
 [00:27:44] Norm:  
 Wow.

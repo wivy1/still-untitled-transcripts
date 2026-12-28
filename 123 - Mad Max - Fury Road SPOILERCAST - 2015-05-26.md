@@ -86,7 +86,7 @@ And also, I was you know potentially going to get super puffy in the face. So th
 On the 10 scale,
 
 [00:02:58] Adam:  
-on the 10 scale. So five will ruin your day.
+On the 10 scale. So five will ruin your day.
 
 [00:03:01] Will:  
 It's funny because like toothaches are something that were an incredibly common problem. Let's say fifty or 100 years ago.
@@ -95,7 +95,7 @@ It's funny because like toothaches are something that were an incredibly common 
 Yeah,
 
 [00:03:06] Will:  
-and I don't think I've ever had an actual toothache.
+And I don't think I've ever had an actual toothache.
 
 [00:03:11] Adam:  
 I have had a very interesting experience dealing with a constant pain for an extended period of time, and the mental ways in which that pain goes up and down, like stressful situations, make it worse. Busyness makes it better. All of these different things.
@@ -116,7 +116,7 @@ Three to five.
 No,
 
 [00:03:34] Norm:  
-there's it's not inflated at all. No. When you say three to five,
+There's it's not inflated at all. No. When you say three to five,
 
 [00:03:37] Adam:  
 I've had capsaicin injected under my skin. Yeah. This was 20%, not as bad as that.
@@ -209,7 +209,7 @@ You're not in a weakened state.
 Not in a weakened state. So I am much better now. It's it's such a godsend not to have that that
 
 [00:06:30] Norm:  
-the delirium. Are you? It would have been great sitting in a movie theater with that delirium.
+The delirium. Are you? It would have been great sitting in a movie theater with that delirium.
 
 [00:06:36] Adam:  
 And it was because yesterday I sat through the very stressful and awesome Mad Max Fury Road.
@@ -242,10 +242,10 @@ Is this going to be as bad as I think it's going to be? No, it's more just like 
 Oh, it's amazing
 
 [00:07:16] Will:  
-two two
+Two two
 
 [00:07:16] Norm:  
-hour car chase with all the peaks and valleys that like it's of good writing.
+Hour car chase with all the peaks and valleys that like it's of good writing.
 
 [00:07:21] Will:  
 Do we want to talk about a little bit and then transition to spoiler cast after a couple minutes of talking?
@@ -278,7 +278,7 @@ I think that's a general, a very safe statement.
 Mad Max the first one, which is a much darker and really disturbing and upsetting film is the second best, and Beyond Thunderdome has some redeeming qualities, although it's a little more comic,
 
 [00:08:03] Norm:  
-more B movie.
+More B movie.
 
 [00:08:04] Will:  
 Beyond Thunderdome is very similar to Army of Darkness for me, right? It is, here's a cult thing that was in this case a foreign movie and did pretty well,
@@ -287,7 +287,7 @@ Beyond Thunderdome is very similar to Army of Darkness for me, right? It is, her
 Yeah,
 
 [00:08:11] Will:  
-and then got a big release in the U.S. and then they made a third one Hollywood style, and it's kind of eh. I'd rather have the original.
+And then got a big release in the U.S. and then they made a third one Hollywood style, and it's kind of eh. I'd rather have the original.
 
 [00:08:18] Adam:  
 These movies made Mel Gibson, and they deserved to because Mel is amazing in them. He is an incredible. He is such an incredible action hero and a brand new kind of one.
@@ -299,7 +299,7 @@ But the neat thing about Mad Max has always been that it's not like I guess in t
 He's your witness, yeah,
 
 [00:08:39] Norm:  
-surviving.
+Surviving.
 
 [00:08:40] Adam:  
 Yeah, and that's actually been a very interesting. Well, we'll get to that when we talk spoiler cast stuff because I think Tom Hardy, the cast of this movie is phenomenal. The acting is amazing. The writing is. Great, the stunts are incredible. It looks beautiful. The cinematographer, whose name escapes me right now, came out of retirement to shoot this. They shot it in the Namib - Namib Desert.
@@ -311,7 +311,7 @@ Mm-hmm.
 It is
 
 [00:09:03] Will:  
-for months. Like they were literally there for six months.
+For months. Like they were literally there for six months.
 
 [00:09:05] Adam:  
 Yeah, it is. It really, really is worth seeing and should be seen. It is not overly gory.
@@ -350,13 +350,13 @@ Their arc and their story, their redemption is not contingent on how bad they ha
 It is a different story than you think it is,
 
 [00:10:11] Will:  
-and everything about the movie is different than I thought it was coming in.
+And everything about the movie is different than I thought it was coming in.
 
 [00:10:14] Adam:  
 Yeah,
 
 [00:10:14] Will:  
-like it is a perfect example of a trailer that masked the movie, but told you what you needed to see to get done.
+Like it is a perfect example of a trailer that masked the movie, but told you what you needed to see to get done.
 
 [00:10:21] Norm:  
 And even the big set pieces, you see in the trailer a giant tornado, and you're like, " Oh, that's got to be the big finale," but it's not.
@@ -371,7 +371,7 @@ Oh yeah, or first fifteen probably.
 Yeah, if it's a two hour car chase, they have a lot of material to work with,
 
 [00:10:38] Adam:  
-and they really managed to do. I really appreciated that the trailer showed a lot that did not spoil nearly any of the film for me.
+And they really managed to do. I really appreciated that the trailer showed a lot that did not spoil nearly any of the film for me.
 
 [00:10:47] Will:  
 So the thing that I love the most about this is that. It's clear George Miller had spent the last 25 years thinking about this world, right?
@@ -380,7 +380,7 @@ So the thing that I love the most about this is that. It's clear George Miller h
 Yeah,
 
 [00:10:54] Will:  
-and probably most of his life, if I had to guess. He, everything you look at in this movie,
+And probably most of his life, if I had to guess. He, everything you look at in this movie,
 
 [00:11:02] Norm:  
 I'm thinking him on set on Babe.
@@ -440,7 +440,7 @@ So. So I love everything you look at has a rich backstory that they don't tell y
 Every piece of the world has a long
 
 [00:12:15] Will:  
-tail.
+Tail.
 
 [00:12:15] Norm:  
 Well, if you think of the series Mad Max: Road Warrior, Thunderdome, he says even though this movie is set you know decades in our time, filmed decades later, it's only supposed to be only a few years later, and it's the same Max. Tom Hardy surprisingly, around the same age as Mel Gibson was when he did Road Warrior.
@@ -449,16 +449,16 @@ Well, if you think of the series Mad Max: Road Warrior, Thunderdome, he says eve
 Really,
 
 [00:12:36] Norm:  
-a little older, but Mel Gibson was really young.
+A little older, but Mel Gibson was really young.
 
 [00:12:39] Adam:  
 Yeah, yeah,
 
 [00:12:39] Norm:  
-so
+So
 
 [00:12:40] Adam:  
-he's like in his 20s in the first.
+He's like in his 20s in the first.
 
 [00:12:42] Will:  
 Yeah, and Mad
@@ -509,10 +509,10 @@ But you should have known that because Max is never the main character of the mo
 I it didn't occur to me. Again, it's a sort of you’re right. You're right. When you look back at the other movies, Max isn't necessarily Max is your camera. He is your protagonist. He is our eyes. He is our ethos. Actually,
 
 [00:14:03] Norm:  
-even it's just he's just a point of view. Star Wars is Princess Leia's story,
+Even it's just he's just a point of view. Star Wars is Princess Leia's story,
 
 [00:14:08] Will:  
-or R2-D2.
+Or R2-D2.
 
 [00:14:09] Norm:  
 Well, no, R2-D2 and C-3PO are the lens.
@@ -524,7 +524,7 @@ Are the cameras. Yeah, yeah.
 Interesting
 
 [00:14:13] Norm:  
-because it's her.
+Because it's her.
 
 [00:14:14] Adam:  
 Right, right, right.
@@ -536,7 +536,7 @@ It's the rebellion.
 So Star Wars is the story of Anakin, right? If you want, if the whole in the
 
 [00:14:20] Adam:  
-and I at any rate, gentlemen.
+And I at any rate, gentlemen.
 
 [00:14:23] Will:  
 Oh yeah,
@@ -548,7 +548,7 @@ I thought Charlize Theron. This is somebody said this early on, and I love this.
 Oh yeah,
 
 [00:14:37] Adam:  
-like you can't. What is it? You can't put that light under any kind of bushel.
+Like you can't. What is it? You can't put that light under any kind of bushel.
 
 [00:14:43] Will:  
 It's like talking about the physical transformation actresses and actors take now is kind of become. It's become just the thing that people do, but this was amazing. I couldn't believe that she amputated her arm for the role.
@@ -557,22 +557,22 @@ It's like talking about the physical transformation actresses and actors take no
 Yeah, that's
 
 [00:14:59] Will:  
-going. I mean, that's
+Going. I mean, that's
 
 [00:14:59] Adam:  
-that's pretty significant.
+That's pretty significant.
 
 [00:15:00] Will:  
 Machine method
 
 [00:15:01] Norm:  
-and her stunt double, fantastic. And you're right. So we talk about the character story. We're entering this world. Even if it's the first Mad Max movie you've seen, you get the first opening lines or him standing at the edge, and he tells you the theme of the movie right away.
+And her stunt double, fantastic. And you're right. So we talk about the character story. We're entering this world. Even if it's the first Mad Max movie you've seen, you get the first opening lines or him standing at the edge, and he tells you the theme of the movie right away.
 
 [00:15:15] Adam:  
 Right,
 
 [00:15:15] Norm:  
-survival.
+Survival.
 
 [00:15:16] Adam:  
 Yes,
@@ -599,13 +599,13 @@ Right, and he actually remains caged for the first third of the movie and doesn'
 And when the You know when they're framing up the caravans do the trade for oil with the guzzling town, which again
 
 [00:15:56] Will:  
-water for oil is the trade.
+Water for oil is the trade.
 
 [00:15:58] Norm:  
 You have
 
 [00:15:58] Will:  
-presumably or
+Presumably or
 
 [00:16:00] Adam:  
 mother's milk for oil.
@@ -626,16 +626,16 @@ Oh, is that the theme?
 Well, yeah. So yeah,
 
 [00:16:08] Will:  
-because it's bullet town and gas town, and yeah, but bullet farm, gas town,
+Because it's bullet town and gas town, and yeah, but bullet farm, gas town,
 
 [00:16:13] Norm:  
-and so yeah, that's where the world building. The camera isn't even really focused on her until they're already on the road.
+And so yeah, that's where the world building. The camera isn't even really focused on her until they're already on the road.
 
 [00:16:19] Will:  
 Yeah.
 
 [00:16:19] Norm:  
-and she makes the call, and she you know she makes a decision to go off road, and then She's like, oh, I'm gonna go to the gas town, and she's like, oh -
+And she makes the call, and she you know she makes a decision to go off road, and then She's like, oh, I'm gonna go to the gas town, and she's like, oh -
 
 [00:16:24] Will:  
 well, and then everybody with her follows her unconditionally because that's the way it works.
@@ -647,7 +647,7 @@ Yeah, yeah. So she already has you know she's not a slave in the traditional sen
 Well, she's a lieutenant, right? It seems like or a high high ranking
 
 [00:16:41] Adam:  
-general. General, yeah. I mean, she's yeah, she's. The best of the best.
+General. General, yeah. I mean, she's yeah, she's. The best of the best.
 
 [00:16:45] Will:  
 Yeah,
@@ -707,7 +707,7 @@ They are, and I spent a fair bit of time reading reading a bunch of it, and I ha
 It's totally. I've seen Transformers three
 
 [00:18:20] Adam:  
-and has done that right. You know the idea.
+And has done that right. You know the idea.
 
 [00:18:24] Norm:  
 It's funny, same actress.
@@ -764,7 +764,7 @@ Yeah, there are a lot of bodies on the side of the road, and there's a lot of pe
 Well, I mean, it's
 
 [00:21:05] Adam:  
-a terrible sport of women, but it's not going to happen. It's going to happen incrementally. That's the way everything happens. And This movie is an increment, a great increment forward from a guy. Like, and also to be clear, sorry to interrupt.
+A terrible sport of women, but it's not going to happen. It's going to happen incrementally. That's the way everything happens. And This movie is an increment, a great increment forward from a guy. Like, and also to be clear, sorry to interrupt.
 
 [00:21:18] Will:  
 No, no, no, you're good.
@@ -887,7 +887,7 @@ Both their perspectives, it makes total sense. Like watching it, she has no reas
 Yeah,
 
 [00:24:20] Norm:  
-she doesn't know that he's
+She doesn't know that he's
 
 [00:24:22] Adam:  
 No nor he her.
@@ -929,7 +929,7 @@ It's not deep.
 To qualify it,
 
 [00:25:52] Adam:  
-this isn't necessarily a deep movie because it's a big action movie, which is fine. Again,
+This isn't necessarily a deep movie because it's a big action movie, which is fine. Again,
 
 [00:25:58] Norm:  
 Yeah, no, no, no.
@@ -944,10 +944,10 @@ No, I think that that's the lens by saying it doesn't need to have the check box
 The fact that you
 
 [00:26:09] Norm:  
-know that
+Know that
 
 [00:26:09] Will:  
-it's more complex than the Bechdel test, right?
+It's more complex than the Bechdel test, right?
 
 [00:26:12] Adam:  
 Yeah, it passes the Bechdel test repeatedly, where women are talking
@@ -956,19 +956,19 @@ Yeah, it passes the Bechdel test repeatedly, where women are talking
 Yes
 
 [00:26:16] Adam:  
-on camera with names about something other than a man. This is
+On camera with names about something other than a man. This is
 
 [00:26:20] Will:  
 Yeah, this is. But I mean, the Bechdel test is the thinnest of like criteria
 
 [00:26:26] Adam:  
-because it's shocking that it's so hard to pass it.
+Because it's shocking that it's so hard to pass it.
 
 [00:26:28] Norm:  
 Yes,
 
 [00:26:29] Adam:  
-even given its thin veneer of
+Even given its thin veneer of
 
 [00:26:31] Will:  
 Yeah, even in movies that that are theoretically made for women.
@@ -1004,13 +1004,13 @@ Right, right. She gives away her plan the moment she's in prison to people she m
 Yeah,
 
 [00:27:08] Norm:  
-and by by by setting her up, that character so high up by saying she's a badass, you're also in yourself compensating for a lot.
+And by by by setting her up, that character so high up by saying she's a badass, you're also in yourself compensating for a lot.
 
 [00:27:18] Adam:  
 Yeah,
 
 [00:27:18] Norm:  
-and this movie doesn't do that. She Furiosa is respected. She's a good driver, but she's not perfect. But it's she's not held up to that high standard.
+And this movie doesn't do that. She Furiosa is respected. She's a good driver, but she's not perfect. But it's she's not held up to that high standard.
 
 [00:27:26] Adam:  
 Right. I'm really really pleased with this movie. I know that Tom Hardy was apparently difficult on set and has apologized publicly to both George Miller and Charlize Theron for being difficult. I'm curious about it. Might have been a very stressful shoot.
@@ -1019,7 +1019,7 @@ Right. I'm really really pleased with this movie. I know that Tom Hardy was appa
 I mean, desert. Desert for six months seems hard,
 
 [00:27:45] Adam:  
-but he has signed up for three more.
+But he has signed up for three more.
 
 [00:27:48] Norm:  
 Oh my!
@@ -1061,7 +1061,7 @@ Which is, I mean, the Australian outback, and presumably the salt is across the 
 Right,
 
 [00:28:34] Will:  
-like there's a lot of world out there for Max to explore.
+Like there's a lot of world out there for Max to explore.
 
 [00:28:37] Adam:  
 Yeah.
@@ -1124,7 +1124,7 @@ It's oh, and also most of the stunts. There's a lot of CG in this movie, but onl
 Well, there's there are cars flying through the air,
 
 [00:30:23] Adam:  
-but there were real cars flying through real air and real drivers doing some very amazing stunts.
+But there were real cars flying through real air and real drivers doing some very amazing stunts.
 
 [00:30:28] Will:  
 And the you know it's the anti Michael Bay in a lot of ways. So we touched on this a little while ago. He got a wonderful performance out of what's her name from the third Transformers movie, Rosie Hunting Whiteley Wheatley something like that.
@@ -1154,13 +1154,13 @@ Great line. It's
 Really, really creepy. Also,
 
 [00:31:40] Adam:  
-the production design is among the best production. I mean, there's tons of internet video of all the behind the scenes cars and testing and building that they did for the chase stuff.
+The production design is among the best production. I mean, there's tons of internet video of all the behind the scenes cars and testing and building that they did for the chase stuff.
 
 [00:31:49] Norm:  
 The real cars,
 
 [00:31:49] Adam:  
-bikes. Jalopnik has fantastic art.
+Bikes. Jalopnik has fantastic art.
 
 [00:31:53] Will:  
 Oh, really?
@@ -1175,10 +1175,10 @@ Some of the best stuff are the contractors who built the cars did a lot of their
 Yeah,
 
 [00:32:09] Norm:  
-some great stuff
+Some great stuff
 
 [00:32:12] Adam:  
-the rock crawlers.
+The rock crawlers.
 
 [00:32:13] Will:  
 Oh yeah, yeah, all the big monster trucks,
@@ -1211,7 +1211,7 @@ So, yeah, this is right up there with John Wick. Like my favorite movies of the 
 We will. That's a good spoiler cast
 
 [00:33:14] Will:  
-with more still untitled. Thanks for watching, guys, and we'll see you next time.
+With more still untitled. Thanks for watching, guys, and we'll see you next time.
 
 [00:33:18] Norm:  
 See you.

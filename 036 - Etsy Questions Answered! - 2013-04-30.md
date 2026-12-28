@@ -344,7 +344,7 @@ That's great. I want to start from the beginning and say Etsy's practice of, and
 I think of it as a game, is like how, why are these things connected? And usually it's color, but usually it's -
 
 [00:09:38] Adam:  
-color. But it's a very broad approach to color, and I think that it's - I think it's one of my favorite homepages because of like, oh wow, it's blue things, but one's a boat and the other is a piece of jewelry and another is like a croissant. I mean they're super different.
+Color. But it's a very broad approach to color, and I think that it's - I think it's one of my favorite homepages because of like, oh wow, it's blue things, but one's a boat and the other is a piece of jewelry and another is like a croissant. I mean they're super different.
 
 [00:09:55] Will:  
 Yeah. Um.
@@ -1025,7 +1025,7 @@ We brought the average way down with that. It was yeah,
 The idea that sorry, the idea that you should punish schools that are doing poorly by giving them less resources is. It's a guaranteed way to concentrate all the energy on a smaller number of schools rather than spreading the - God makes me so mad. Really, in order to learn, in order to inculcate yourself with a new concept, you need to be interested. And in order to be interested, you need to be exercising your brain to the problem, not trying to figure out what you've memorized and where it fits into this multiple choice question. And when you do use your brain to solve a problem based on information you've gleaned empirically, you have really learned something, and you've learned something that you can apply to something else. When all you're doing is memorizing, you all you've got in your head is a topology. Sorry, is a - That's not the word I'm thinking of. A
 
 [00:40:26] Will:  
-tautology.
+Tautology.
 
 [00:40:27] Adam:  
 Uh, uh, uh, Oh my god, my brain is fried today. But when taxonomy, when all you have in your brain is a taxonomy of the things you're supposed to memorize, cross referencing between them gets. It's not natural. What is natural for cross reference is when you really understand why something works. So, to me, the other thing that MythBusters has to do with education is getting your hands dirty. Neither of us has training in science. I've got a high school diploma. Jamie's got a degree in Russian linguistics. But we're interested in what the big question is, and we're interested in how to answer it for ourselves to our satisfaction. And we are genuinely interested in that. We make up the shooting of MythBusters every single day, and I think that narrative is an honest one. It's one we're proud of, and one we stand behind. And to me, kids getting their hands dirty and learning their own intuition and learning how to ask questions that they can figure out how to answer is the soul of a good education.

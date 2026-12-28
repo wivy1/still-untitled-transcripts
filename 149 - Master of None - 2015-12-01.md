@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:50] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:51] Adam:  
 Well, good morning.
@@ -47,7 +47,7 @@ Yeah, it's lots of little details.
 Okay,
 
 [00:01:43] Adam:  
-and then we're going to have a cast party tomorrow night.
+And then we're going to have a cast party tomorrow night.
 
 [00:01:46] Norm:  
 Oh, wonderful!
@@ -74,10 +74,10 @@ How?
 It's fast time, fast, good, and
 
 [00:02:41] Will:  
-cheap,
+Cheap,
 
 [00:02:41] Norm:  
-cheap.
+Cheap.
 
 [00:02:42] Adam:  
 Yeah. There's no fast.
@@ -86,7 +86,7 @@ Yeah. There's no fast.
 There's exactly
 
 [00:02:45] Will:  
-those guys have infinite time,
+Those guys have infinite time,
 
 [00:02:46] Adam:  
 so they heat it up and they mold it with their palms and they slowly push the air out of it and they turn it into a plastic knife. But Mm-hmm, their palms can leave marks that identify who made the knife, so they put socks over their hands to do it. They can also turn poop into a deadly knife. They have in the San Quentin Museum arsenal of shivs, et cetera. That really should be what the
@@ -119,7 +119,7 @@ It's a weird.
 I've been listening to nothing but Bond songs in my car all week. Wow. I've been listening to Skyfall. I've been listening to You Know My Name, which is
 
 [00:04:00] Will:  
-which ones do you know my name?
+Which ones do you know my name?
 
 [00:04:01] Adam:  
 You know my name is from the credit sequence for Casino Royale, which might. Be the greatest Bond credit sequence in history.
@@ -143,13 +143,13 @@ and then Adele, the last two with Adele and the Sam Smith song, those openings h
 Well, and this most recent one felt like a good old '70s Bond flick with Daniel Craig shirtless standing there while the little women -
 
 [00:04:40] Norm:  
-the opening, yeah, yeah, and squids, what? CG squids also
+The opening, yeah, yeah, and squids, what? CG squids also
 
 [00:04:44] Adam:  
 It's octopuses,
 
 [00:04:45] Norm:  
-also octopuses,
+Also octopuses,
 
 [00:04:46] Adam:  
 It’s not a squid.
@@ -158,7 +158,7 @@ It’s not a squid.
 Octopi
 
 [00:04:49] Norm:  
-but the Cornell one, Chris Cornell one, with Casino Royale, yeah, the cards and the silhouettes.
+But the Cornell one, Chris Cornell one, with Casino Royale, yeah, the cards and the silhouettes.
 
 [00:04:57] Adam:  
 Oh, it's great! The whole animation tells a story, and then there's like,
@@ -185,13 +185,13 @@ Right, right. And there are aspects to the opening credit sequence. So I saw Spe
 Yeah, and I know we talked about it either last week or a couple of weeks ago. We're trying to do the same thing because Adam, you've seen it,
 
 [00:05:26] Adam:  
-and I've seen it.
+And I've seen it.
 
 [00:05:26] Will:  
 So hold on,
 
 [00:05:27] Norm:  
-without spoiling.
+Without spoiling.
 
 [00:05:28] Will:  
 We're going to talk about the movie again, then we're going to answer like one question, maybe two.
@@ -206,13 +206,13 @@ So just to be clear, Norm hated Spectre. He was very very upset, and you're hati
 Absolutely,
 
 [00:05:50] Adam:  
-because I will submit that Spectre, while having some genuine problems, is not hateable. Except that it fell so short of your expectations, you got you're angry.
+Because I will submit that Spectre, while having some genuine problems, is not hateable. Except that it fell so short of your expectations, you got you're angry.
 
 [00:06:03] Norm:  
 I value the opportunity.
 
 [00:06:04] Unknown speaker:  
-cost.
+Cost.
 
 [00:06:04] Adam:  
 You're an angry elf.
@@ -257,7 +257,7 @@ Yeah.
 The first thing,
 
 [00:06:59] Will:  
-the first Timothy Dalton movie is way better than the second Timothy Dalton movie.
+The first Timothy Dalton movie is way better than the second Timothy Dalton movie.
 
 [00:07:03] Adam:  
 Oh, 100%.
@@ -284,13 +284,13 @@ Oh boy! And they didn't do that.
 They didn't do
 
 [00:07:38] Norm:  
-those in that Bond, but they did the regression, as we can call it. Is they've done the bold, and so they feel like they have to pay homage or check these boxes.
+Those in that Bond, but they did the regression, as we can call it. Is they've done the bold, and so they feel like they have to pay homage or check these boxes.
 
 [00:07:48] Adam:  
 I, so,
 
 [00:07:49] Unknown speaker:  
-so,
+So,
 
 [00:07:50] Adam:  
 I saw all of that. I think that Spectre tries way too hard to tie all of the things together all at once.
@@ -305,7 +305,7 @@ And I can easily see. Actually, I could easily see how. We could be flies on the
 Well, Quantum of Solace is not
 
 [00:08:25] Will:  
-that's a low bar, dude.
+That's a low bar, dude.
 
 [00:08:26] Adam:  
 No, I know it is, but I just the problem is is that none of the beats have real stakes, and they violated, as far as I'm concerned, the two primary rules of action movies. And I've stated these before: the villain has to be scary, not just in theory, but you've got to be scared when you're looking at him.
@@ -368,7 +368,7 @@ And you know that's the other thing. This is movie is lovely, but the problem is
 Let’s just talk about the Manor fight scene when they lit up the entire the Skyfall Manor at night with those all those lights. It is a movie with great moments. I think Spectre and a movie with a lot of terrible moments. The most boring, fast-paced car chase scene. I’ve seen
 
 [00:11:58] Adam:  
-but if anything, sorry. So just I will keep on saying this. I don't think the movie insults us. It may be boring and it may not be solid, but my problem with movies like Quantum of Solace is I'm insulted by the fact that you thought I would be willing to continue to the next part of the plot.
+But if anything, sorry. So just I will keep on saying this. I don't think the movie insults us. It may be boring and it may not be solid, but my problem with movies like Quantum of Solace is I'm insulted by the fact that you thought I would be willing to continue to the next part of the plot.
 
 [00:12:17] Will:  
 It's not The World Is Not Enough.
@@ -464,7 +464,7 @@ Ability to have retribution. I'll give two redeeming aspects of Skyfall or Spect
 Like the cold open,
 
 [00:14:03] Norm:  
-the cold open, the long cold open before the credits is incredible.
+The cold open, the long cold open before the credits is incredible.
 
 [00:14:06] Adam:  
 Can you Explain it to me again because I've forgotten already.
@@ -488,7 +488,7 @@ So there's a long shot in the opening without spoiling, and there's a great heli
 hell of a shot,
 
 [00:14:22] Norm:  
-amazing.
+Amazing.
 
 [00:14:22] Adam:  
 And the helicopter scene is great, and all the visual stuff of Mexico City, totally. It's actually, it's amazing.
@@ -521,13 +521,13 @@ Well, again, the missed opportunity there was.
 Yes, they
 
 [00:14:58] Norm:  
-they said they told you
+They said they told you
 
 [00:15:00] Adam:  
-how I told
+How I told
 
 [00:15:00] Norm:  
-you right
+You right
 
 [00:15:00] Adam:  
 there. I know
@@ -557,7 +557,7 @@ Yeah Marcel the Shell.
 Okay,
 
 [00:15:49] Adam:  
-if you have not seen Marcel the shell, do yourself a favor, change your life, watch Marcel the shell.
+If you have not seen Marcel the shell, do yourself a favor, change your life, watch Marcel the shell.
 
 [00:15:54] Will:  
 Like you told me to do that, I went home, I watched it. I was like, I said, I'm going to put this on the TV. My wife and I are going to watch it, and we went through. There's only like six or seven episodes. Not very many.
@@ -572,7 +572,7 @@ It is utterly charming.
 Utterly. Utterly charming, and it is Jenny Slate. If you are obsessed with Jenny Slate, like we are in my house, you could also watch Besties by Besties, which is her
 
 [00:16:13] Will:  
-that's great.
+That's great.
 
 [00:16:13] Adam:  
 comedy web series, which is also hilarious. And obvious child stars her and also her best friend from Besties by Besties, as a young female comedian who has a breakup, a one night stand, and eventually an abortion. That's the rough outline of the plot, but the what happens in it just feels completely genuine. Everyone in this movie is really great. There's the there's movies that fail because there's a couple that's got a meet cute, and you can tell the script writers thinking this is a cute meet, but you don't buy any of the dialogue. In this movie, you buy every last bit of it. Every time someone is funny in the movie, you are laughing out loud as the audience and loving them.
@@ -617,10 +617,10 @@ Absolutely.
 I must tell you, this is a weird case in which I actually feel like they're shooting below me in terms of the age. Right, of course they are. The characters in this show are like 10 years, 15 years younger than I am.
 
 [00:18:03] Will:  
-oh yeah,
+Oh yeah,
 
 [00:18:04] Adam:  
-and they the like I'm watching this show going yeah I get it that's
+And they the like I'm watching this show going yeah I get it that's
 
 [00:18:08] Norm:  
 that’s me right there
@@ -677,7 +677,7 @@ Well, I think Aziz.
 This is the episode where Norm and Adam disagree constantly,
 
 [00:18:53] Norm:  
-and I think the ideas in this. The there are enough ideas manifest.
+And I think the ideas in this. The there are enough ideas manifest.
 
 [00:18:59] Adam:  
 Interesting.
@@ -722,13 +722,13 @@ It's an earnestness.
 Yeah,
 
 [00:19:48] Norm:  
-both on Aziz's part, and it's true to himself and his own insecurities. If you like Aziz's art, he has all his specials, I believe, on Netflix or HBO. One thing that a lot of people haven't seen that he's great in is the roast of James Franco.
+Both on Aziz's part, and it's true to himself and his own insecurities. If you like Aziz's art, he has all his specials, I believe, on Netflix or HBO. One thing that a lot of people haven't seen that he's great in is the roast of James Franco.
 
 [00:20:03] Adam:  
 Oh, really? Okay,
 
 [00:20:05] Norm:  
-which itself is actually much better than it should be.
+Which itself is actually much better than it should be.
 
 [00:20:07] Adam:  
 Aziz has one of my favorite comedy pieces of the last couple of few months that I've seen. Which is a whole bit about asking men to think about what it's like to be getting catcalled as a woman, and he does it. His attack on it from a Socratic standpoint is just genius and really worth watching. It forces you to sit in a different position and think about this thing, and it's perfectly executed.
@@ -752,13 +752,13 @@ We should also, and this is directly related. At test of the show, which was for
 Yeah, he made a beautiful job. He did
 
 [00:21:35] Will:  
-it two tries too, Adam.
+It two tries too, Adam.
 
 [00:21:36] Adam:  
 Yes, I love that. Yeah, he had exactly the same aluminum holster. We should do a little photo gallery. Ask people to send them in because my son thing thing one made one for his Leatherman EOD, and he did a wonderful job. And he wears it proudly, and it's you know
 
 [00:21:53] Norm:  
-that's awesome.
+That's awesome.
 
 [00:21:53] Adam:  
 It makes that shink sound.
@@ -767,13 +767,13 @@ It makes that shink sound.
 Sorry, back to
 
 [00:21:56] Adam:  
-so I love the Leatherman. I use it dozens of times every single day. It's hard to imagine living without it. But within my shop, the tool that I genuinely get like, oh, I can't wait, is the lathe. I just love lathing stuff. I love lathing different materials. I love the requirements they have. I love setting up the auto feeds for threading. I love the figuring out ways to engineer holding sensitive parts without marking them, making bucks, making holders, just everything around using the lathes. I find very meditative, and I really like working at high precision. And years ago on MythBusters, we were doing a thing where I we needed to use a pump. We needed a pump that pumped 2,000 gallons per minute for a section about a firefighting helicopter that sucks up a scuba diver, and we wanted to find out if such suction could work. And I ended up building this pump using a 250 horsepower outboard motor, which I extended the shaft of by six feet, put inside a one foot diameter steel tube, welded the entire thing together. And machined down the propeller to fit inside the tube with a sixteenth inch of clearance,
+So I love the Leatherman. I use it dozens of times every single day. It's hard to imagine living without it. But within my shop, the tool that I genuinely get like, oh, I can't wait, is the lathe. I just love lathing stuff. I love lathing different materials. I love the requirements they have. I love setting up the auto feeds for threading. I love the figuring out ways to engineer holding sensitive parts without marking them, making bucks, making holders, just everything around using the lathes. I find very meditative, and I really like working at high precision. And years ago on MythBusters, we were doing a thing where I we needed to use a pump. We needed a pump that pumped 2,000 gallons per minute for a section about a firefighting helicopter that sucks up a scuba diver, and we wanted to find out if such suction could work. And I ended up building this pump using a 250 horsepower outboard motor, which I extended the shaft of by six feet, put inside a one foot diameter steel tube, welded the entire thing together. And machined down the propeller to fit inside the tube with a sixteenth inch of clearance,
 
 [00:23:14] Will:  
 Wow.
 
 [00:23:14] Adam:  
-and it all worked beautifully. And in the end, pumped 3,000 gallons per minute.
+And it all worked beautifully. And in the end, pumped 3,000 gallons per minute.
 
 [00:23:19] Will:  
 Wow!
@@ -854,7 +854,7 @@ It'll do half inch.
 It'll do half inch
 
 [00:25:50] Adam:  
-slowly, but it'll do half inch.
+Slowly, but it'll do half inch.
 
 [00:25:51] Will:  
 Wow, that seems like it would be really smoky and burning.
@@ -917,7 +917,7 @@ Yeah I mean we can probably make that happen
 I think we can.
 
 [00:29:16] Will:  
-he's pretty busy but yeah
+He's pretty busy but yeah
 
 [00:29:19] Norm:  
 I don't know he likes telling stories he's not for the conversational part
@@ -935,10 +935,10 @@ I'm still on tour go to MythBustersTour dot com if you want to see where I'm com
 awesome
 
 [00:29:50] Will:  
-and I guess we'll be back next week with another show if you like us on YouTube and you know leave comments we love them see you guys later
+And I guess we'll be back next week with another show if you like us on YouTube and you know leave comments we love them see you guys later
 
 [00:29:56] Adam:  
-bye bye.
+Bye bye.
 
 [00:30:00] Unknown speaker:  
 Bye. Bye. Bye. Bye.

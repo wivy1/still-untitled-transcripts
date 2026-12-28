@@ -41,7 +41,7 @@ What? Why would you do that?
 I had 7:15
 
 [00:01:54] Adam:  
-because
+Because
 
 [00:01:55] Will:  
 What?
@@ -104,13 +104,13 @@ Okay.
 Yeah,
 
 [00:02:45] Norm:  
-a caveat to I know not everyone has an iPhone.
+A caveat to I know not everyone has an iPhone.
 
 [00:02:48] Will:  
 We know
 
 [00:02:49] Norm:  
-bear with us.
+Bear with us.
 
 [00:02:50] Adam:  
 Bear with us.
@@ -122,7 +122,7 @@ We're talking about our experiences with it.
 Yes,
 
 [00:02:52] Norm:  
-we would love to hear your experiences with it, but you know
+We would love to hear your experiences with it, but you know
 
 [00:02:56] Adam:  
 We're not saying iPhones are better.
@@ -152,7 +152,7 @@ And that, you told me the battery would be great.
 Yes,
 
 [00:03:24] Adam:  
-and that was one of the convincers, and I have found it actually is terrific for me.
+And that was one of the convincers, and I have found it actually is terrific for me.
 
 [00:03:28] Will:  
 So, but you came from a six. You the last iPhone used was probably a five, right, Norm? The thing I found was that the battery. So the thing, there was a double whammy of things that happened to me. The first day that I got it, I spent all day driving around the valley in the car, like with GPS on,
@@ -161,13 +161,13 @@ So, but you came from a six. You the last iPhone used was probably a five, right
 Yeah,
 
 [00:03:42] Will:  
-across to Oakland and back. So I was doing a ton of GPS work, and I didn't bring my charger with me. With the six plus, the last gen phone, I didn't really have to plug it in. Like I've driven to L.A. with it on GPS the entire time, and it was fine. 20% left when I got there. With this one, it chews through battery when it's on GPS, and there's been some stuff that's come out
+Across to Oakland and back. So I was doing a ton of GPS work, and I didn't bring my charger with me. With the six plus, the last gen phone, I didn't really have to plug it in. Like I've driven to L.A. with it on GPS the entire time, and it was fine. 20% left when I got there. With this one, it chews through battery when it's on GPS, and there's been some stuff that's come out
 
 [00:04:01] Adam:  
-about the processor.
+About the processor.
 
 [00:04:01] Will:  
-about the processor differences. I have the Samsung processor.
+About the processor differences. I have the Samsung processor.
 
 [00:04:04] Adam:  
 Is that the good one or the bad one?
@@ -179,22 +179,22 @@ That's the bad one. But it's only bad when you're really hammering CPU.
 Okay,
 
 [00:04:10] Will:  
-which if you think about. What happens when you use GPS?
+Which if you think about. What happens when you use GPS?
 
 [00:04:13] Adam:  
 Yeah,
 
 [00:04:13] Will:  
-then you're really hammering.
+Then you're really hammering.
 
 [00:04:15] Adam:  
 Now, I might have a different one because I haven't had that experience, and I use the Waze GPS all the time. I love Force Touch, and you told me you have yours set at even
 
 [00:04:26] Norm:  
-the lightest
+The lightest
 
 [00:04:26] Adam:  
-the lightest touch.
+The lightest touch.
 
 [00:04:27] Will:  
 Where is that in accessibility?
@@ -248,7 +248,7 @@ Yep, I used 16 gigabytes in four days.
 Yeah,
 
 [00:05:31] Norm:  
-in and out of areas that have a lot of places, and they'll switch from Wi-Fi to cellular and not tell you.
+In and out of areas that have a lot of places, and they'll switch from Wi-Fi to cellular and not tell you.
 
 [00:05:37] Adam:  
 And I agree that like in a pinch, Wi-Fi Assist is a great idea. But let me explain why I got really, really mad because Apple has this other new thing in the new iOS, which is when you go to the settings menu, you can search for a specific setting.
@@ -278,7 +278,7 @@ Normally, I'm the first one on board with the contrails,
 Why wouldn’t it be there?
 
 [00:06:22] Will:  
-or the number stations, or any of that.
+Or the number stations, or any of that.
 
 [00:06:25] Norm:  
 Are you sure it's not there?
@@ -287,13 +287,13 @@ Are you sure it's not there?
 But Apple and Google
 
 [00:06:28] Norm:  
-let us all try our.
+Let us all try our.
 
 [00:06:28] Will:  
 Let's try it right
 
 [00:06:28] Norm:  
-now.
+Now.
 
 [00:06:30] Will:  
 Apple is not in the business of making money for the networks.
@@ -305,7 +305,7 @@ You are correct.
 I'm correct. Wi-Fi only brings up the Wi-Fi menu, not Wi-Fi Assist,
 
 [00:06:40] Norm:  
-and Assist doesn't even bring it up.
+And Assist doesn't even bring it up.
 
 [00:06:42] Adam:  
 Nope.
@@ -335,7 +335,7 @@ The thing that I like
 He’s so mad.
 
 [00:06:57] Norm:  
-consensus.
+Consensus.
 
 [00:06:59] Will:  
 What is 16 gigs?
@@ -374,7 +374,7 @@ I understand why you know old telecoms want to charge, and then why they have th
 They do,
 
 [00:07:50] Norm:  
-and all the innovation, like right now, programmers, people making apps and services, so much of it is contingent on the fact that we have the idea of unlimited bandwidth, unlimited streaming. I mean, Netflix works because of that concept. And when you feel like you're constrained to whatever you pay for the 16 gigs or 20 gigs a month, like you can't use internet the way you want to.
+And all the innovation, like right now, programmers, people making apps and services, so much of it is contingent on the fact that we have the idea of unlimited bandwidth, unlimited streaming. I mean, Netflix works because of that concept. And when you feel like you're constrained to whatever you pay for the 16 gigs or 20 gigs a month, like you can't use internet the way you want to.
 
 [00:08:11] Adam:  
 Here, no, I agree, and this is why we're so low on the international scale of internet speeds and phone access speeds.
@@ -389,7 +389,7 @@ All right, go for it.
 We're talking cellular networks are shared pipes, so everybody that's connected to the same tower shares the maximum theoretical bandwidth, just across all the devices in the thing. So if you and I and Norm are all connected to the same cellular tower, and Norm's sucking down Netflix 4K videos as fast as he can, then that means I'm gonna have a bad experience when I need to get email or whatever. So when we have a shared infrastructure
 
 [00:08:48] Norm:  
-make the better infrastructure.
+Make the better infrastructure.
 
 [00:08:48] Adam:  
 I don't.
@@ -434,13 +434,13 @@ It's a hyper reality show, and it's Emily Mortimer.
 Emily Mortimer and her
 
 [00:09:35] Norm:  
-best friend, and playing herself. HBO show went for one season.
+Best friend, and playing herself. HBO show went for one season.
 
 [00:09:38] Adam:  
 It's actually,
 
 [00:09:39] Norm:  
-all I know about.
+All I know about.
 
 [00:09:39] Adam:  
 I believe it's now in its second season.
@@ -473,19 +473,19 @@ poking fun at Hollywood, and narcissism and myopia and the culture of. Yeah, it'
 Like the Matt LeBlanc show,
 
 [00:10:33] Adam:  
-it's a little like episodes. It's cringy. It's super cringy, and it's more cringy than it is funny. But you do, I have to say, at the end of the first episode, I was like, I don't know if I can take this show. This is, I mean, it's super hinky
+It's a little like episodes. It's cringy. It's super cringy, and it's more cringy than it is funny. But you do, I have to say, at the end of the first episode, I was like, I don't know if I can take this show. This is, I mean, it's super hinky
 
 [00:10:48] Will:  
-on the scale between like Ricky Gervais and say the American Office.
+On the scale between like Ricky Gervais and say the American Office.
 
 [00:10:54] Adam:  
 Um, so
 
 [00:10:55] Will:  
-in terms of cringy humor,
+In terms of cringy humor,
 
 [00:10:56] Adam:  
-those are pretty close to each other.
+Those are pretty close to each other.
 
 [00:10:58] Will:  
 I feel like the American Office is a real distilled, safe version of that. And Ricky Gervais's version was intense and painful to watch.
@@ -527,7 +527,7 @@ Rap battles, epic epic lip sync battle has like you know they get everybody.
 Yes,
 
 [00:12:11] Adam:  
-and now this Doll & Em, it's like you know John Cusack's in an episode and it's just it's wonderful. Susan Sarandon plays crazy Susan Sarandon.
+And now this Doll & Em, it's like you know John Cusack's in an episode and it's just it's wonderful. Susan Sarandon plays crazy Susan Sarandon.
 
 [00:12:21] Will:  
 Oh, that's great, but I mean that kind of started with Curb, right? Or Entourage, really?
@@ -545,7 +545,7 @@ Who do you think’s more rich? Come on, who do you think?
 Yeah,
 
 [00:12:32] Norm:  
-still haven't seen the movie.
+Still haven't seen the movie.
 
 [00:12:35] Adam:  
 Oh, what movie? I deny that there's a movie. I haven't seen it. I'm not interested.
@@ -563,13 +563,13 @@ No, it's not funny, right?
 No, it's totally funny.
 
 [00:12:47] Adam:  
-it's totally funny, but it's also kind of intense.
+It's totally funny, but it's also kind of intense.
 
 [00:12:49] Norm:  
 It's emotionally intense at some parts, which is a surprise and a nice surprise. There's actually some trauma. This is a Adult Swim Cartoon Network show, and it is on its face a parody. Of the relationship between Doc Brown and Marty McFly, in Back to the Future,
 
 [00:13:06] Will:  
-the thing that's just kind of hinted at, right?
+The thing that's just kind of hinted at, right?
 
 [00:13:08] Norm:  
 So yeah, and it's not the whole premise for the show. I think Dan Harmon -
@@ -581,7 +581,7 @@ I had no idea that it had a Marty McFly connection.
 So Dan Harmon is the co-creator of the show, and I think Justin Roiland is the other guy. And I think they made a short, so they basically came together and said, " Hey, you know, watching Back to the Future is kind of kind of messed up that this crazy old dude is kind of taking this young kid, impressionable kid, on these wacky adventures and putting him in a time machine and like putting this dog in a time machine, and you know, he's kind of a psycho. So what if Doc Brown was just a crazy psycho, and you know, and -
 
 [00:13:44] Will:  
-who didn't have a time machine?
+Who didn't have a time machine?
 
 [00:13:45] Norm:  
 And it's not it's interdimensional travel.
@@ -608,7 +608,7 @@ Yeah,
 Okay,
 
 [00:14:32] Norm:  
-he's yeah.
+He's yeah.
 
 [00:14:34] Will:  
 Oh yeah, it's an important question.
@@ -656,7 +656,7 @@ It starts off really really strong. I've gotten to the end of the first season. 
 Right.
 
 [00:15:31] Will:  
-in a universe populated with normal humans, but also some animal humans like birds and dogs and cats and all sorts of other things. And he is a washed up '80s sitcom star. I can't remember that the show's name was I think Horsing Around.
+In a universe populated with normal humans, but also some animal humans like birds and dogs and cats and all sorts of other things. And he is a washed up '80s sitcom star. I can't remember that the show's name was I think Horsing Around.
 
 [00:15:47] Adam:  
 Sounds good. Yeah.
@@ -668,10 +668,10 @@ something like that. Like it's a horse pun. And he you know he was a single guy,
 okay that was the
 
 [00:16:04] Will:  
-that's the premise of the show that he was on but now it's 30 years later and he's kind of washed up but maybe knows that he's washed up but also doesn't know that he's washed up it's a Will Arnett joint so like it's oh it's Will Arnett being Will Arnett
+That's the premise of the show that he was on but now it's 30 years later and he's kind of washed up but maybe knows that he's washed up but also doesn't know that he's washed up it's a Will Arnett joint so like it's oh it's Will Arnett being Will Arnett
 
 [00:16:15] Adam:  
-and so it starts off really strong but isn't
+And so it starts off really strong but isn't
 
 [00:16:18] Will:  
 I like I haven't gotten all the way through the second season I know a lot of people really liked it I thought that the first like five or six episodes are spectacular but yeah it's worth watching like it's fun it's like 30 minutes it's the kind of thing that I put on at ten o'clock if I want to watch something else before I go to sleep it's great for that
@@ -695,13 +695,13 @@ no but I'm dying to watch it
 I know you really like it
 
 [00:16:49] Will:  
-so the first the opening I've told a bunch of people this and I've gotten universal feedback that I'm right the cold open on the pilot for Mr Robot if that doesn't I think it's the best
+So the first the opening I've told a bunch of people this and I've gotten universal feedback that I'm right the cold open on the pilot for Mr Robot if that doesn't I think it's the best
 
 [00:16:59] Adam:  
 Oh,
 
 [00:16:59] Will:  
-opening scene in a pilot I've probably ever seen. Maybe this side of Lost.
+Opening scene in a pilot I've probably ever seen. Maybe this side of Lost.
 
 [00:17:04] Adam:  
 I maybe I'll maybe have to watch that tonight.
@@ -710,7 +710,7 @@ I maybe I'll maybe have to watch that tonight.
 The rest of the show is
 
 [00:17:07] Adam:  
-cold open for the pilot of Lost is one of the greatest things.
+Cold open for the pilot of Lost is one of the greatest things.
 
 [00:17:10] Norm:  
 Yes.
@@ -743,7 +743,7 @@ Well, the last shot is the same shot as the opening shot. The same shot.
 Exactly,
 
 [00:17:25] Norm:  
-and that's not a big spoiler.
+And that's not a big spoiler.
 
 [00:17:27] Will:  
 It's the opening vignette is absolutely incredible.
@@ -752,16 +752,16 @@ It's the opening vignette is absolutely incredible.
 Okay,
 
 [00:17:31] Will:  
-the first episode is an hour and a half. I think they're an hour. After that, it's really really tight and really amazing storytelling.
+The first episode is an hour and a half. I think they're an hour. After that, it's really really tight and really amazing storytelling.
 
 [00:17:36] Adam:  
 I've heard.
 
 [00:17:37] Will:  
-from USA
+From USA
 
 [00:17:38] Adam:  
-nothing but good stuff.
+Nothing but good stuff.
 
 [00:17:38] Will:  
 And they get the tech. I mean, they Hollywood it a little bit, but they get the tech pretty. They do a pretty good job on the tech.
@@ -776,7 +776,7 @@ So, does it get into the differences between instinct and the societal, like the
 Very, but what they talk about is that there is more than instinct going on, and what his main premise here seems to be is we don't deny that an animal is hungry when it's behaving in a hungry way. We understand that that's a desire when it is sleepy and exhausted. We ascribe, we understand it's sleepy and exhausted. They have brain stems developed through the same evolutionary channels that ours are that respond to the same. Relative set of stimuli that we do, although in different degrees,
 
 [00:20:01] Will:  
-and like our brains, the brains as you get higher up the evolutionary ladder, the brains are kind of super sets of the brains that came below. It's the reason we call the limbic system the reptile brain; it's because it is literally the reptile brain.
+And like our brains, the brains as you get higher up the evolutionary ladder, the brains are kind of super sets of the brains that came below. It's the reason we call the limbic system the reptile brain; it's because it is literally the reptile brain.
 
 [00:20:13] Adam:  
 But when you watch elephants communicating with each other, and you realize that if you study them long enough, that elephants can recognize up to 1,000 faces.
@@ -794,13 +794,13 @@ Right?
 That this is more than grunt, grunt, water there, grunt, grunt, bad things over there,
 
 [00:20:33] Norm:  
-and there is a resistance in the scientific community to ascribe
+And there is a resistance in the scientific community to ascribe
 
 [00:20:35] Adam:  
-a huge resistance
+A huge resistance
 
 [00:20:36] Norm:  
-that type of intelligence.
+That type of intelligence.
 
 [00:20:38] Adam:  
 And the author here, Carl Safina, is really working, I think, in a kind of origin of species way to build a case that that is an unscientific way to not ascribe any emotional content to the community or any actually informational, deep informational content. Ie, what is it to be empathetic? What is it to actually be able to genuinely communicate in context? He points out in one of the bits, dolphins that if a dolphin baby is playing with you after a certain period of time, the mom is going to come over and say, " This is enough. I need my child's attention," and she will give you a tail smack. A dolphin researcher that works with dolphins found that when one of her interns was playing too long with the dolphin baby, the mother dolphin would come up to the researcher and give her a smack. That means the dolphin understands the human hierarchy.
@@ -818,7 +818,7 @@ Wow!
 Yeah, so the book is packed with this kind of information. Right now, I'm in the Yellowstone wolf pack chapter, which is totally amazing, covering the amazing wolves that were reintroduced to Yellowstone from Canada and how they thrived with a tremendous food bounty, but also how the groups. Split apart. How different wolves were great leaders, and other wolves weren't great leaders. It's riveting, absolutely riveting,
 
 [00:22:05] Norm:  
-and that's fairly recent.
+And that's fairly recent.
 
 [00:22:06] Adam:  
 Yeah, yeah, yeah. This is like yeah, the late '90s.
@@ -842,7 +842,7 @@ It's really interesting to me if the idea that humans are the only thinking anim
 Yeah -
 
 [00:23:26] Will:  
-that you know is going to change over time.
+That you know is going to change over time.
 
 [00:23:29] Adam:  
 I think it might be. And one of the things he points out is, until we had agriculture, we were all basically the same.
@@ -854,13 +854,13 @@ Yeah, well, no
 [unclear: borders / burgers]
 
 [00:23:37] Will:  
-until you had the you know specialized labor. So you didn't, so that everyone wasn't focused on the same 10 things
+Until you had the you know specialized labor. So you didn't, so that everyone wasn't focused on the same 10 things
 
 [00:23:46] Adam:  
-exactly:
+Exactly:
 
 [00:23:46] Will:  
-food, pooping, shelter, etc.
+Food, pooping, shelter, etc.
 
 [00:23:49] Adam:  
 It's totally fascinating. He even goes down to research of finding that you know there are wasps that have been recognized as being able to recognize faces of other wasps of individual wasps.
@@ -950,7 +950,7 @@ And good movies.
 I'm out in front of my wife's school the other day, and I'm waiting to pick her up, and I see, oh, the trailer's up. Let me turn that on. So I'm sitting in my cruiser, and I turn it on, and I didn't. I forgot that my phone's hooked into the stereo of my Land Cruiser, so I watched the trailer in full surround sound with the subwoofer, and I'm like. This is how I'm watching all my trailers from now on a
 
 [00:26:00] Norm:  
-relatively big screen.
+Relatively big screen.
 
 [00:26:01] Adam:  
 On relatively large screen,
@@ -980,13 +980,13 @@ Yeah.
 Okay. Okay. So we talked about
 
 [00:26:13] Adam:  
-the iPhone 6.
+The iPhone 6.
 
 [00:26:13] Will:  
 We talked about BoJack Horseman. We talked about
 
 [00:26:15] Norm:  
-all had TV recommendations.
+All had TV recommendations.
 
 [00:26:17] Adam:  
 We all had TV recommendations. The other hasn't seen and Doll & Em.
@@ -1010,13 +1010,13 @@ And we're going back to TV shows, Westworld.
 Oh,
 
 [00:26:28] Norm:  
-most excited for the
+Most excited for the
 
 [00:26:29] Will:  
 TV show,
 
 [00:26:30] Adam:  
-the TV show. Yes, I'm very excited about this too.
+The TV show. Yes, I'm very excited about this too.
 
 [00:26:32] Norm:  
 Yes, HBO.
@@ -1028,7 +1028,7 @@ Really?
 Yeah,
 
 [00:26:34] Will:  
-that's interesting. Is it based on the Crichton stuff? Yeah,
+That's interesting. Is it based on the Crichton stuff? Yeah,
 
 [00:26:36] Norm:  
 It's based on Jonathan Nolan from the perspective of the robots mostly.
@@ -1130,10 +1130,10 @@ Friday week, as they would say in the UK.
 If it's Friday the 26th, seventh, third,
 
 [00:27:37] Adam:  
-third,
+Third,
 
 [00:27:37] Will:  
-whatever the Friday that's in the twenties. Okay,
+Whatever the Friday that's in the twenties. Okay,
 
 [00:27:41] Adam:  
 Friday the 23rd,
@@ -1163,7 +1163,7 @@ Yes.
 And then the Tuesday after that, the 26th or 27th,
 
 [00:28:01] Norm:  
-sold out.
+Sold out.
 
 [00:28:02] Will:  
 That’s sold out already.

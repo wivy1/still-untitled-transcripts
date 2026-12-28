@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:27] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:28] Adam:  
 Hey guys.
@@ -50,7 +50,7 @@ I had an infection. I had an infected wisdom tooth. I had my wisdom tooth remove
 Oh.
 
 [00:02:10] Norm:  
-and a young
+And a young
 
 [00:02:11] Adam:  
 adult, I was terrible about brushing my teeth, and I am now suffering. Look, I have suffered.
@@ -74,10 +74,10 @@ Something else that numbs your numb numb your brain. Watching Jupiter ascending.
 Wow, that was
 
 [00:02:43] Adam:  
-that was
+That was
 
 [00:02:43] Will:  
-that was the worst one ever.
+That was the worst one ever.
 
 [00:02:43] Adam:  
 That was good. That was good.
@@ -197,7 +197,7 @@ Yeah. The way Channing Tatum moves around with his -
 Oh, his rocket, his
 
 [00:04:22] Norm:  
-floating skate.
+Floating skate.
 
 [00:04:23] Will:  
 Wait, yeah.
@@ -209,7 +209,7 @@ What?
 So, hold on. Something
 
 [00:04:25] Adam:  
-just happened.
+Just happened.
 
 [00:04:26] Will:  
 We're not. Everything's going to shit today. Is this thing even? I bet you know. I bet that's the problem.
@@ -323,10 +323,10 @@ Okay. Okay. [unclear: Can / Could] also be something, I mean -
 Okay. Okay. [unclear: Jared, Agol and Marky / Jerry and Marky]
 
 [00:07:13] Will:  
-are on their way here
+Are on their way here
 
 [00:07:14] Adam:  
-in the cab.
+In the cab.
 
 [00:07:14] Will:  
 Oh, cool. Okay, [unclear: Okay / well], we'll we'll wrap this up quickly.
@@ -386,7 +386,7 @@ He's terrific. Yeah, I didn't even think he was bad in this movie, and I love Mi
 Always good
 
 [00:07:58] Adam:  
-and lovely, lovely person.
+And lovely, lovely person.
 
 [00:08:00] Norm:  
 Yes, not a role that needed her talents or made use of them.
@@ -401,7 +401,7 @@ So I -
 From my perspective, it felt like that the Wachowskis were the studio because the last movie they made, Cloud Atlas, independent film, very expensive, not a commercial success. This one maybe they got the funding because they sold it as like a YA. Here's your a Hunger Games style girl's gonna save the world, at least the universe. Yeah, this one's a galaxy
 
 [00:08:25] Adam:  
-space opera.
+Space opera.
 
 [00:08:26] Norm:  
 Space opera,
@@ -416,7 +416,7 @@ With the love story, and that felt that was the stuff that felt unnecessary.
 But to be -
 
 [00:08:33] Norm:  
-and poorly written.
+And poorly written.
 
 [00:08:34] Adam:  
 There was a thing on Reddit, I think it was on Reddit.
@@ -437,16 +437,16 @@ That's kind of where I end up with the Wachowskis, just in general. Like I own, 
 Yeah,
 
 [00:09:02] Will:  
-because like it. At the very minimum, you can assume that they're going to be visually arresting.
+Because like it. At the very minimum, you can assume that they're going to be visually arresting.
 
 [00:09:17] Norm:  
 Yeah, and three things visually saved this movie for me. One, there was a very nice Brazil homage. In what I'm not going to spoil exactly the sequence, but there's a sequence
 
 [00:09:28] Adam:  
-and in the text,
+And in the text,
 
 [00:09:29] Norm:  
-beautiful. It's just fun.
+Beautiful. It's just fun.
 
 [00:09:32] Adam:  
 Yeah,
@@ -485,7 +485,7 @@ And three, that spaceship that they had at the kind of like it's the B character
 Right, right.
 
 [00:09:46] Norm:  
-they're cruising through the universe that's it's really good world building there
+They're cruising through the universe that's it's really good world building there
 
 [00:09:46] Adam:  
 A to - beautiful world building I give it that that the script was bizarre and weird but the world building was amazing
@@ -497,13 +497,13 @@ I feel I watched the movie and I felt at the end of it I was like man I feel lik
 Yeah
 
 [00:10:35] Will:  
-like it could have made it. The reason I compare it to the Matrix is because for the first hour you're kind of going okay there's a story about this woman that's cleaning toilets and then huh because it kept cutting back and forth between these two places. Totally. You’re like, what the hell's going on I don't know I thought it was I was not disappointed that I watched it and I thought it was quite fun even though it was incomprehensible I probably watch it again
+Like it could have made it. The reason I compare it to the Matrix is because for the first hour you're kind of going okay there's a story about this woman that's cleaning toilets and then huh because it kept cutting back and forth between these two places. Totally. You’re like, what the hell's going on I don't know I thought it was I was not disappointed that I watched it and I thought it was quite fun even though it was incomprehensible I probably watch it again
 
 [00:10:58] Adam:  
 All right, [unclear: Yeah], I, I should watch it again I I don't have a segue but I wanted to talk a little bit about this week about a rekindling of an old love for me
 
 [00:11:07] Will:  
-was this the thing that ended up with me laying on the ground in the mission last week
+Was this the thing that ended up with me laying on the ground in the mission last week
 
 [00:11:07] Adam:  
 Yes
@@ -617,7 +617,7 @@ It's a diesel with two tanks, two batteries. This is a real zombie prepper survi
 Yeah,
 
 [00:14:59] Adam:  
-and I've. Just I've fallen back in love with it. I've been making this more mods on it, and I want to do a piece on it.
+And I've. Just I've fallen back in love with it. I've been making this more mods on it, and I want to do a piece on it.
 
 [00:14:59] Will:  
 Yeah,
@@ -710,10 +710,10 @@ Five speed. [unclear: Oh / Oh, nice].
 I, one of the big differences I did last week was I had put in a Garmin-based GPS fold-out screen stereo, which is a
 
 [00:18:48] Will:  
-little outdated now, probably
+Little outdated now, probably
 
 [00:18:49] Adam:  
-way outdated. Considering I now have a phone,
+Way outdated. Considering I now have a phone,
 
 [00:18:52] Will:  
 Yeah.
@@ -812,10 +812,10 @@ It's quite the car, yeah. Well, I guess it's good as good a place as any to wrap
 Yes, right,
 
 [00:20:54] Will:  
-we've talked about it a lot the last few weeks. We'll just do the high points. Adam, you made an amazing poster again
+We've talked about it a lot the last few weeks. We'll just do the high points. Adam, you made an amazing poster again
 
 [00:21:14] Adam:  
-of my toolboxes from when I was a model maker during the ILM days in the late '90s, early 2000s.
+Of my toolboxes from when I was a model maker during the ILM days in the late '90s, early 2000s.
 
 [00:21:20] Will:  
 If you want to find out about that, you can go to tested.com/membership for the details. By now, we may even have a way for existing members to tack on another year to their membership so they can get the poster. I want that to happen. But if we don’t, we’ll have that. That'll happen soon. It's going to happen. It's just a matter of like getting all the dev resources in the right places at the right time. So, anyway, thanks for watching, guys. We'll see you all next week.
@@ -824,5 +824,5 @@ If you want to find out about that, you can go to tested.com/membership for the 
 Bye
 
 [00:21:38] Norm:  
-bye.
+Bye.
 

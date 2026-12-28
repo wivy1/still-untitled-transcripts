@@ -59,13 +59,13 @@ Yeah. So that means with less matter, you're getting more momentum change. So yo
 And this means that it accelerates very slowly but consistently over a long period of time.
 
 [00:03:15] Andy Weir:  
-very long time. And you need a lot of energy to do that. So you need a reactor aboard, which my fictional ship has. And then you accelerate Hermes as I designed it. It can accelerate at two millimeters per second. So that's like about like as my hands coming apart at that rate would be like. That's the acceleration
+Very long time. And you need a lot of energy to do that. So you need a reactor aboard, which my fictional ship has. And then you accelerate Hermes as I designed it. It can accelerate at two millimeters per second. So that's like about like as my hands coming apart at that rate would be like. That's the acceleration
 
 [00:03:39] Adam:  
-faster, but that's okay.
+Faster, but that's okay.
 
 [00:03:40] Andy Weir:  
-and they would get going faster and faster. Now, if you do that for like months, you get a pretty good head of steam.
+And they would get going faster and faster. Now, if you do that for like months, you get a pretty good head of steam.
 
 [00:03:46] Adam:  
 Now, just what's a head of, how much?
@@ -74,7 +74,7 @@ Now, just what's a head of, how much?
 You end up going very fast,
 
 [00:03:49] Adam:  
-like tens of thousands of miles per hour.
+Like tens of thousands of miles per hour.
 
 [00:03:51] Andy Weir:  
 Well, I think of it in terms of kilometers per second.
@@ -119,13 +119,13 @@ Uh, well, I'm a computer programmer by training.
 Okay,
 
 [00:05:37] Andy Weir:  
-but I've always been deeply interested in space travel, and I especially like orbital dynamics.
+But I've always been deeply interested in space travel, and I especially like orbital dynamics.
 
 [00:05:42] Adam:  
 Since when? Since
 
 [00:05:43] Andy Weir:  
-since all my life.
+Since all my life.
 
 [00:05:44] Adam:  
 Since all your life.
@@ -278,10 +278,10 @@ Exactly.
 Oh yeah,
 
 [00:10:40] Adam:  
-one one, and it's just one glove,
+One one, and it's just one glove,
 
 [00:10:42] Andy Weir:  
-one glove
+One glove
 
 [00:10:42] Adam:  
 Right up to here, and you kind of get this thing up and put it on there. It's crazy. So you posit here that they've mostly fixed the difficulty of moving around and of putting it on by yourself.
@@ -305,7 +305,7 @@ I wrote software to calculate the orbital mechanics.
 Yeah,
 
 [00:11:45] Andy Weir:  
-because a constantly accelerating craft, you can't just or I certainly can't just calculate with math. I need to make a simulation. I was getting stuck on the math. I'm like, okay, I know exactly how to calculate orbits just from a point thrust. In other words, you get a change in your velocity, and now you're just moving around the sun.
+Because a constantly accelerating craft, you can't just or I certainly can't just calculate with math. I need to make a simulation. I was getting stuck on the math. I'm like, okay, I know exactly how to calculate orbits just from a point thrust. In other words, you get a change in your velocity, and now you're just moving around the sun.
 
 [00:12:02] Adam:  
 Right.
@@ -356,7 +356,7 @@ Yeah.
 And so naturally, I had to have a launch window. I needed to know the locations of Earth and Mars, right? And so there are lots of launch windows. I just Earth and Mars have co-centric orbits, but Mars's is much more eccentric. So if you look at Earth and Mars, their orbits together is like Earth is a circle and then Mars is more elliptical. And so that's a really fat distance here and a really thin distance on this side. And so
 
 [00:14:12] Adam:  
-variance between their apogee and perigee is that the way you describe it?
+Variance between their apogee and perigee is that the way you describe it?
 
 [00:14:16] Andy Weir:  
 Yes.
@@ -422,7 +422,7 @@ Okay, so you first wrote this book, and you just put it up on your website.
 Yep,
 
 [00:16:07] Adam:  
-for free.
+For free.
 
 [00:16:07] Andy Weir:  
 Yep. So I tried for a long time to give this thing away. So just going back in time a little bit further, when I was in my, so I've always wanted to be a writer. That's always been my dream since I was a kid. Everything. My dad had well, see this collection of books you have. My dad had a probably about like two of these shelves high bookshelf, two wide. Sorry, bookshelf packed with 1950s sci fi paperbacks. Well, '50s, '60s, '70s, and '80s. It was the '80s, so nothing beyond that. And I would just you know pull one out. I'd read it. When I was done with it, I'd pull another one out. And so I grew up loving classic like sci fi. My favorite authors are Clarke, Asimov, Heinlein, and then I don't know why I keep looking back at your books. I’m expecting to find Dad’s collection here.
@@ -467,7 +467,7 @@ Dickens, yeah, it was all about the serials, and the Sherlock Holmes,
 Yeah,
 
 [00:18:44] Andy Weir:  
-stories. Conan Doyle. So anyway, a few years back, I wrote a short story called " The Egg," which was really popular, like millions and millions of page views, and people post the entire content. It's 1,000 words long. It's like a page and a half, but people really liked it. It's a good digestible story for the internet era. It's something you can read in five minutes and be done with, and people liked it. So that brought a lot of readers to my site. Anyway, The Martian was just one of the things I wrote. It was just like, okay, I'm going to write a serial about a guy trapped on Mars. If you think about it, is kind of a 1950s Serial.
+Stories. Conan Doyle. So anyway, a few years back, I wrote a short story called " The Egg," which was really popular, like millions and millions of page views, and people post the entire content. It's 1,000 words long. It's like a page and a half, but people really liked it. It's a good digestible story for the internet era. It's something you can read in five minutes and be done with, and people liked it. So that brought a lot of readers to my site. Anyway, The Martian was just one of the things I wrote. It was just like, okay, I'm going to write a serial about a guy trapped on Mars. If you think about it, is kind of a 1950s Serial.
 
 [00:19:21] Adam:  
 Oh no, it's and it's relentless. Like each thing, you're like, oh, oh my god, this poor guy. So, did you put up a few a chapter at a time?
@@ -554,10 +554,10 @@ Wow!
 But Julian knew that was a. I mean, part of the reason Julian talked to David was he goes like, " This guy's going to need an agent," It's
 
 [00:23:58] Adam:  
-it's such a great story for being able just to do something and then without
+It's such a great story for being able just to do something and then without
 
 [00:24:03] Andy Weir:  
-any personal risk, like without any personal financial risk. It's not a vanity press or anything,
+Any personal risk, like without any personal financial risk. It's not a vanity press or anything,
 
 [00:24:08] Adam:  
 Right?
@@ -614,7 +614,7 @@ Ah.
 So I'm actually like very much afraid of flying, and so it's being filmed in Budapest, which that's
 
 [00:25:24] Adam:  
-a long way to go by boat.
+A long way to go by boat.
 
 [00:25:25] Andy Weir:  
 That's a long walk, yeah. And so yeah, so I don't know. They haven't invited me, so I don't have to have that existential crisis yet.
@@ -683,7 +683,7 @@ Is like nobody ever questions what she has to say ever, and not not because they
 And that's
 
 [00:29:07] Andy Weir:  
-and they have complete faith in her. And you need that in a crew of anything from a fishing boat to a spacecraft. I mean.
+And they have complete faith in her. And you need that in a crew of anything from a fishing boat to a spacecraft. I mean.
 
 [00:29:16] Adam:  
 So you had posited the crew and posited Watney, and the book is I guess four or five chapters you spend in the first person, and then we cut to a third person perspective.
@@ -806,7 +806,7 @@ which is my son and I bonded over how much we loved pirate ninjas as a shorthand
 kilowatt hours per sol
 
 [00:33:20] Adam:  
-kilowatt hours per
+Kilowatt hours per
 
 [00:33:21] Andy Weir:  
 sol, which is if you do the unit analysis on it is actually just a power,
@@ -884,7 +884,7 @@ I love this stuff.
 So he's reducing hydrazine to liberate the hydrogen, and then he's burning the hydrogen with oxygen to turn it into water. This does not go as smoothly as he'd like, but
 
 [00:36:07] Adam:  
-that's putting it mildly.
+That's putting it mildly.
 
 [00:36:07] Andy Weir:  
 Point is, he does end up reducing a certain amount of hydrazine and turning it into water over a certain period of time. And I got an email from a chemist saying like, okay, you did this much hydrazine. You tell me how much hydrazine he changed, how much water he made, which is stoichi- is correct.
@@ -935,7 +935,7 @@ No, no, really not. So 99.999% of the interactions I have with them is just posi
 Yeah,
 
 [00:37:50] Andy Weir:  
-and I think they're used to reading like hand wavy, silly sci fi. So just something that takes it seriously at all to them gets an immediate plus 50 points.
+And I think they're used to reading like hand wavy, silly sci fi. So just something that takes it seriously at all to them gets an immediate plus 50 points.
 
 [00:37:59] Adam:  
 Hadfield was totally. I mean, that was the thing he found the most exciting. He said to me, " I ran into him in Sydney, Australia, a few months ago, and he said, 'I want to find out who his source was at NASA because he knows things that are really hard to learn.'"
@@ -965,7 +965,7 @@ And he's like, but the book's good. I like it. But that was cool. One of the ear
 advance copy
 
 [00:39:20] Andy Weir:  
-an ARC to lots of people, and Hadfield came back with a pull quote right away.
+An ARC to lots of people, and Hadfield came back with a pull quote right away.
 
 [00:39:25] Adam:  
 Oh, that's great!
@@ -1091,7 +1091,7 @@ He's a great voice actor. He, there's a video of him like just trying to eat jus
 Have you had? There must be all sorts of different fan interactions about this. People cosplaying, perhaps, or
 
 [00:43:03] Andy Weir:  
-nothing to that level.
+Nothing to that level.
 
 [00:43:03] Adam:  
 Nothing to that level. Is there?
@@ -1127,7 +1127,7 @@ Yes, that actually happened a few times. I was like, oh, let's. Here's another t
 Right,
 
 [00:43:54] Andy Weir:  
-and say, okay, how does he solve it? And I wanted each problem to be to come from the solutions to the previous problem. The whole book I wanted to be kind of a cascade failure. I don't want him just to get to keep getting struck by lightning, just like oh, can you believe his luck? Oh, now this happened. Right. Each thing kind of I wanted to lead to the next. At one point, I considered when he's on his long drive to Schiaparelli.
+And say, okay, how does he solve it? And I wanted each problem to be to come from the solutions to the previous problem. The whole book I wanted to be kind of a cascade failure. I don't want him just to get to keep getting struck by lightning, just like oh, can you believe his luck? Oh, now this happened. Right. Each thing kind of I wanted to lead to the next. At one point, I considered when he's on his long drive to Schiaparelli.
 
 [00:44:17] Adam:  
 Yeah.
@@ -1169,7 +1169,7 @@ Right. So, Apollo 13 is like my favorite scene in Apollo 13 is when they're maki
 Yes,
 
 [00:45:52] Andy Weir:  
-basically the mailbox as it was called, right? That's like one of my favorite scenes of any kind in cinematic history, And so I want -
+Basically the mailbox as it was called, right? That's like one of my favorite scenes of any kind in cinematic history, And so I want -
 
 [00:45:59] Adam:  
 Mine too,
@@ -1181,7 +1181,7 @@ Yeah, I'm like, so basically, I wanted to make a whole book of that.
 Yeah,
 
 [00:46:02] Andy Weir:  
-that's what I was going for.
+That's what I was going for.
 
 [00:46:04] Adam:  
 Ah.
@@ -1199,7 +1199,7 @@ Yeah, Gemini. I want to say eight. I might be wrong, but there is a Gemini where
 Mm-hmm.
 
 [00:46:28] Andy Weir:  
-and I don't know who the other guy was, but it'll be somebody famous like Jim Lovell.
+And I don't know who the other guy was, but it'll be somebody famous like Jim Lovell.
 
 [00:46:32] Adam:  
 Yeah, there you go.
@@ -1217,10 +1217,10 @@ and it's just like, and so the ship just started spinning and so they're in this
 Oh, man.
 
 [00:47:08] Andy Weir:  
-and so he jettisoned the basically they they were attached. They were the purpose of the mission was to attach to this other unmanned module and detach and reattach and just test docking. And so he ditched that, and that dumped a lot of his rotational inertia, and then he managed to zero it out and get it so that the ship is just spinning on one axis, just to. Spin on one axis and just keep going like that, and so he's like, " This, like, this we can control, right? We can, if we're going to spin wildly out of control, we're going to spin, we're going to spin wildly in control." And and so he got that to zero out, and they were able to get into basically get do reentry. And when they detached from that, that's where the bad thruster was. Was the
+And so he jettisoned the basically they they were attached. They were the purpose of the mission was to attach to this other unmanned module and detach and reattach and just test docking. And so he ditched that, and that dumped a lot of his rotational inertia, and then he managed to zero it out and get it so that the ship is just spinning on one axis, just to. Spin on one axis and just keep going like that, and so he's like, " This, like, this we can control, right? We can, if we're going to spin wildly out of control, we're going to spin, we're going to spin wildly in control." And and so he got that to zero out, and they were able to get into basically get do reentry. And when they detached from that, that's where the bad thruster was. Was the
 
 [00:47:51] Adam:  
-was the other module
+Was the other module
 
 [00:47:52] Andy Weir:  
 was the other module, so that they detached from it. And it's just like a lesser astronaut than Neil Armstrong, they would have died. Like they would have just been dead. And that was just like one of a. I think that's probably the closest that we came to losing someone in space until until
@@ -1229,7 +1229,7 @@ was the other module, so that they detached from it. And it's just like a lesser
 Apollo 13
 
 [00:48:12] Andy Weir:  
-or well yeah until Apollo 13 yeah would have been closer yeah.
+Or well yeah until Apollo 13 yeah would have been closer yeah.
 
 [00:48:16] Adam:  
 Are you to learn that story? Is there an account, or are you reading the actual transcripts of the?
@@ -1394,7 +1394,7 @@ Ah, oh, right, right,
 Yeah. So,
 
 [00:53:53] Adam:  
-but did that inhibit your enjoyment, or were you able to just kind of let go?
+But did that inhibit your enjoyment, or were you able to just kind of let go?
 
 [00:53:57] Andy Weir:  
 I can let it go. I can let it go,
@@ -1403,7 +1403,7 @@ I can let it go. I can let it go,
 Oh, good.
 
 [00:53:58] Andy Weir:  
-and I didn't have a problem with any of that. I thought the movie was cool and I enjoyed it. But yeah, it's not physically accurate. But you know what? I also liked the Avengers. You know,
+And I didn't have a problem with any of that. I thought the movie was cool and I enjoyed it. But yeah, it's not physically accurate. But you know what? I also liked the Avengers. You know,
 
 [00:54:10] Adam:  
 I watched it again last night just because.

@@ -875,7 +875,7 @@ It's different to watch it in the theater, and the Alamo Drafthouse. If you've b
 I have absolutely
 
 [00:19:14] Norm:  
-beer.
+Beer.
 
 [00:19:14] Will:  
 Could you order at the seat, or do you have to get up during the movie?
@@ -1064,7 +1064,7 @@ Yes, who's one of the great, one of the most. Yeah, Guillermo actually owns a co
 Really
 
 [00:22:28] Adam:  
-illustrations. Yeah, because he did Hellboy. He did,
+Illustrations. Yeah, because he did Hellboy. He did,
 
 [00:22:30] Norm:  
 And he did the Hellboy that was never released because the studio didn't want a Struzan that Struzan Hellboy to be the Hellboy poster. So it's like a DVD cover or like a limited edition, limited release thing.

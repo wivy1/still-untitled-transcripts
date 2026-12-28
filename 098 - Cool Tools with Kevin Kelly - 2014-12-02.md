@@ -377,7 +377,7 @@ They iterate so quickly.
 That whatever is the best this
 
 [00:16:51] Norm:  
-month.
+Month.
 
 [00:16:52] Kevin:  
 Month is not going to be the best next month. But there are some camera stuff that let's say a tripod. They're not moving that fast, or other kind of gear that you might recommend. So yeah.
@@ -1124,7 +1124,7 @@ Another one I like is an auto centering punch. This is a very small hand tool. C
 Helps guide the drill.
 
 [00:39:02] Unknown:  
-often.
+Often.
 
 [00:39:02] Kevin:  
 But the way you normally use a center punch, which is kind of a dumb one, is you'd have to tap it with a hammer or something, and as soon as you do, it moves. But the auto centering punch has a little spring in it, so that when you Press down right on that spot. It's kind of cocking the the punch, and then it it.
@@ -1622,7 +1622,7 @@ They call it the fire sword.
 Because you can probably see the light
 
 [00:52:46] Adam:  
-here. I'm just going to shine into my hand for a second.
+Here. I'm just going to shine into my hand for a second.
 
 [00:52:46] Kevin:  
 Oh my god. It's like a photo flash.
@@ -1943,7 +1943,7 @@ I actually did the math on Apple Care. I added up, tallied up the cost of all my
 Yeah,
 
 [01:01:39] Unknown:  
-laptops. [unclear: I never purchasing Apple Care.]
+Laptops. [unclear: I never purchasing Apple Care.]
 
 [01:01:39] Will:  
 Laptops, phones. I buy Apple Care because I drop

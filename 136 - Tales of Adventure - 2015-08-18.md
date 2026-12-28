@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:05] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:06] Unknown:  
 Welcome back.
@@ -38,7 +38,7 @@ These are hypnotizing.
 Aren't they incredible? So
 
 [00:01:16] Norm:  
-it's like
+It's like
 
 [00:01:16] Will:  
 Morpheus. I don't have any idea what you're thinking right now.
@@ -113,13 +113,13 @@ He’s a mean, mean man.
 These arrived the other day while I was gone, which is a shame because they weren't with me when I. I just got back from the other side of the world,
 
 [00:03:17] Will:  
-literally. If we drilled a hole straight down,
+Literally. If we drilled a hole straight down,
 
 [00:03:20] Adam:  
-we’d get somewhere
+We’d get somewhere
 
 [00:03:21] Will:  
-in the Indian Ocean, few thousand miles away.
+In the Indian Ocean, few thousand miles away.
 
 [00:03:22] Adam:  
 Yeah, I was on the Strait of Hormuz. I was in the amazing, very recent city of Abu Dhabi.
@@ -128,7 +128,7 @@ Yeah, I was on the Strait of Hormuz. I was in the amazing, very recent city of A
 Wow,
 
 [00:03:22] Adam:  
-part of the United Arab Emirates.
+Part of the United Arab Emirates.
 
 [00:03:31] Will:  
 Explain a recent city.
@@ -179,13 +179,13 @@ It happens so quickly. It's not like where metropolises of you know of Europe an
 Well, and it's amazing to me because you're talking about these cities that are building up. Like normally, when you talk about mega skyscrapers, it's some place like Manhattan or Chicago where there's a limited amount of space to develop. And here, we're talking about a place that's surrounded by infinite space, almost
 
 [00:05:39] Adam:  
-space. And they're building so furiously that a not insignificant percentage - I think it's like 10 or 15% - of the world's cranes are in the UAE.
+Space. And they're building so furiously that a not insignificant percentage - I think it's like 10 or 15% - of the world's cranes are in the UAE.
 
 [00:05:39] Will:  
 Wow,
 
 [00:05:39] Adam:  
-and you see them everywhere. On our way to, so I was there doing a set of performances. The Tourism board brought me there as part of what's called the Abu Dhabi Summer Festival. I was performing at the Du Arena on Yas Island, right next to Ferrari World.
+And you see them everywhere. On our way to, so I was there doing a set of performances. The Tourism board brought me there as part of what's called the Abu Dhabi Summer Festival. I was performing at the Du Arena on Yas Island, right next to Ferrari World.
 
 [00:06:06] Will:  
 Is Ferrari World like Disney World, but for Ferraris?
@@ -227,7 +227,7 @@ This is one of the things that architecture aficionados have been talking about 
 Well, and one of the places at the forefront of this is the Masdar Institute, which is a really what I, as far as what I could see, a world class university looking at alternative fuels, alternative energies, new new industries. They're really so the man, the sheikh that was in charge of Abu Dhabi as it was coming up, his name was Sheikh Zayed, and apparently one of his axioms was what you can build with your two hands, no man can take away from you. And this is a real guiding axiom in Abu Dhabi and at the Masdar Institute, where they're really training, they're really building the intellectual capital of Abu Dhabi with a world class science institute. They're building a city; it's you know a long 20 year plan, but they're building a completely self sustained green city. So they have a solar farm. They're experimenting with different types of solar farms, from the passive to the active to the heating of the sodium
 
 [00:08:49] Will:  
-and salt,
+And salt,
 
 [00:08:49] Adam:  
 Yeah, and trying different mediums to heat and stuff like that. They've oriented the buildings of the city so that they're in the direction of the prevailing winds. So you have breezeways. The buildings are close together but tall, so that you have you can see sky, but you don't get direct sunlight down to the bottom.
@@ -299,7 +299,7 @@ So. Have you ever been in a restaurant where you've got the heat lamp on and you
 Yeah,
 
 [00:11:13] Adam:  
-that's what it's like to be outdoors in Abu Dhabi right now.
+That's what it's like to be outdoors in Abu Dhabi right now.
 
 [00:11:23] Will:  
 So this is this reminds me of like summers in DC. My reference for that is that moment when you realize that you're standing right behind the exhaust of a big city bus.
@@ -317,7 +317,7 @@ New York hot summer.
 Yeah,
 
 [00:11:34] Adam:  
-that that is brutal and there's no breeze,
+That that is brutal and there's no breeze,
 
 [00:11:40] Will:  
 as opposed to like Arizona where it's 120 degrees and it's 0% humidity. You just you start sweating and just immediately evaporates and all of your stuff is working really well.
@@ -398,7 +398,7 @@ And you're driving among it, like on left and right side.
 Yeah, you're just road out in the middle of nowhere, and you're you know
 
 [00:13:37] Will:  
-in a Ferrari.
+In a Ferrari.
 
 [00:13:37] Adam:  
 No. Camel farms, and you're seeing
@@ -458,7 +458,7 @@ Where you're just like, I just want to sit inside and drink water all day. I'll 
 Well, and let's be clear, like there's a difference between living in a hot city where you work in an air conditioned office and doing what I do, which is go to a hot place and work outside all day. And really, you have to learn how to give over to the heat. It will slow you down, but it doesn't have to stop you. And as long as you're cool, as long as you're staying relatively okay about it,
 
 [00:16:19] Norm:  
-and hydrated.
+And hydrated.
 
 [00:16:19] Will:  
 Do you find yourself like moving more slowly and stuff like that a little bit?
@@ -491,13 +491,13 @@ Just just mom and dad and girlfriend.
 Okay,
 
 [00:16:38] Norm:  
-brothers and go. Went to Calgary. Beautiful.
+Brothers and go. Went to Calgary. Beautiful.
 
 [00:16:44] Adam:  
 Drove from here. So drove
 
 [00:16:45] Norm:  
-from here. Went to Portland.
+From here. Went to Portland.
 
 [00:16:46] Adam:  
 3,000 miles in 10 days.
@@ -566,28 +566,28 @@ And it's really interesting because you think that you know when we talk about C
 Mm-hmm.
 
 [00:17:48] Norm:  
-like Calgary. Everyone there
+Like Calgary. Everyone there
 
 [00:18:04] Will:  
-works for big oil companies, and
+Works for big oil companies, and
 
 [00:18:06] Norm:  
-they were like pissed off at Obama for vetoing
+They were like pissed off at Obama for vetoing
 
 [00:18:10] Adam:  
-for vetoing vetoing the Keystone Pipeline,
+For vetoing vetoing the Keystone Pipeline,
 
 [00:18:12] Norm:  
 Yeah, yeah, yeah, and things like that. And they have, and I was there while the
 
 [00:18:16] Adam:  
-please don't think I'm trashing Canadians.
+Please don't think I'm trashing Canadians.
 
 [00:18:16] Norm:  
 Oh no,
 
 [00:18:16] Adam:  
-they're the most enthusiastic audiences for our stage show. I love Canada
+They're the most enthusiastic audiences for our stage show. I love Canada
 
 [00:18:23] Will:  
 as a site. We are. We have even employed Canadians before. We love Canadians. You guys are okay.
@@ -656,7 +656,7 @@ Well, you can jab them with your selfie stick.
 Yeah, no,
 
 [00:19:23] Will:  
-take your selfie stick and be like, " Hey."
+Take your selfie stick and be like, " Hey."
 
 [00:19:25] Norm:  
 The best part.
@@ -686,7 +686,7 @@ Did you fly with your parents?
 No one
 
 [00:19:39] Will:  
-like were they interested in that at all?
+Like were they interested in that at all?
 
 [00:19:42] Norm:  
 No, I mean, I most times we just went off on our own.
@@ -743,7 +743,7 @@ And it was fun to drive through across Utah. Utah,
 Yeah,
 
 [00:20:41] Norm:  
-back.
+Back.
 
 [00:20:46] Adam:  
 Well, I mean, I was astonished by Mount Shasta. We, when we went to Whistler, we took 101 all the way up the coast. Stopped in Portland, Seattle, Vancouver, and then Whistler, and then we took 5 back, so the eastern route back, and you can see Shasta for like hundreds of miles.
@@ -830,7 +830,7 @@ and Kickstarter.
 And yeah, and there's a Kickstarter, and they charge for parking. So parking was $15. Yeah, which goes directly towards supporting the. Anyway,
 
 [00:23:56] Adam:  
-so it was awesome. Was it awesome?
+So it was awesome. Was it awesome?
 
 [00:23:57] Will:  
 It's amazing. Like I've been to a bunch of Air Force airplane museums. I've been to Evergreen up on the Oregon coast. I've been to the Air and Space Museum a ton. I've been to Wright Patterson in Dayton, Ohio. I've been to some place in Savannah, Georgia. I can't remember what that one was. I have seen a lot of airplane museums.
@@ -854,7 +854,7 @@ Right, right, right.
 So it's like they have you know the moon rocks and the Apollo 11 capsule and Gus Grissom's and. And John Glenn's caps, Mercury capsules, and all that kind of stuff is all down there. The original Wright brothers' plane, the Spirit of St. Louis, the Bell X-1,
 
 [00:23:57] Adam:  
-amazing.
+Amazing.
 
 [00:23:57] Will:  
 You know, the Voyager, the plane that Burt Rutan and I can't remember her name, the scaled composite team flew around the world in the early '90s. That stuff's all there. This is all the big stuff. So the Enola Gay,
@@ -863,7 +863,7 @@ You know, the Voyager, the plane that Burt Rutan and I can't remember her name, 
 Right, yeah.
 
 [00:23:57] Will:  
-you know the plane
+You know the plane
 
 [00:25:15] Adam:  
 That dropped Fat Man and Little Boy on.
@@ -878,7 +878,7 @@ Was it just Fat Man?
 It was just the Hiroshima bomb. I think I don't. I don't remember. Don't. I apologize. Then they also have a space shuttle, which we oh by the way, like the
 
 [00:25:32] Adam:  
-when they were getting rid of them, you could have one for twenty million.
+When they were getting rid of them, you could have one for twenty million.
 
 [00:25:35] Will:  
 It turns out you just had to have a plan.
@@ -896,7 +896,7 @@ Wow.
 I think flying in a U-2 is pretty cool,
 
 [00:25:52] Adam:  
-but an SR-71.
+But an SR-71.
 
 [00:25:53] Will:  
 Oh my god, that is the coolest airplane I've ever seen in my life.
@@ -911,7 +911,7 @@ DC to LA in an hour and four minutes - that's an okay way to travel.
 Yeah,
 
 [00:26:02] Will:  
-or LA to DC rather. But
+Or LA to DC rather. But
 
 [00:26:04] Adam:  
 Oh, right. Jesus Christ! An hour and four minutes.
@@ -926,22 +926,22 @@ You go for lunch?
 Oh yeah,
 
 [00:26:13] Norm:  
-that's how the X men get around.
+That's how the X men get around.
 
 [00:26:14] Will:  
 The
 
 [00:26:15] Adam:  
-are they just so high up they don't create a sonic boom that we can hear?
+Are they just so high up they don't create a sonic boom that we can hear?
 
 [00:26:18] Will:  
 I think that's probably the air is probably thin thin enough that I mean they travel at Mach 3, but I'd say probably it dissipates by the time it gets to the ground. The like all the they had Cold War aircraft, they had World War one aircraft, they had pre World War aircraft, they had interwar aircraft, they had World War two aircraft, they had like I said, they had a seven zero seven and you know just planes that are normally too too big to have right in that kind of museum
 
 [00:26:42] Norm:  
-in one hangar
+In one hangar
 
 [00:26:43] Will:  
-in one big hangar.
+In one big hangar.
 
 [00:26:43] Adam:  
 Wow.
@@ -950,7 +950,7 @@ Wow.
 And like I said, they're three layers deep. There's some that are on the floor. There's some that are hanging about 20 feet off the ground, and there's catwalks. All through the place, so you can get to them at all different. So you can see them at eye level, no matter which height they're at. So it's not like you're just seeing the bottom of some of the yeah. If you're like a P51 P41 fan,
 
 [00:26:43] Adam:  
-yeah,
+Yeah,
 
 [00:26:43] Will:  
 you can get up there and look down on. Wow, like you could look right into the bombardier's compartment on the Enola Gay, and it's all restored.
@@ -1061,7 +1061,7 @@ It's. I mean, I could have spent two days there. We have a two-year-old, so we s
 Yeah,
 
 [00:31:48] Will:  
-the only food concession that they have is McDonald's.
+The only food concession that they have is McDonald's.
 
 [00:31:51] Adam:  
 Dude.

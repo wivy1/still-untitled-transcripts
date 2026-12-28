@@ -14,7 +14,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam Savage,
 
 [00:01:47] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:49] Will:  
 And Chan.
@@ -35,7 +35,7 @@ When you were on tour, we had a little catch up about what we'd been doing, what
 I have,
 
 [00:02:03] Will:  
-as happens. And then we were gone.
+As happens. And then we were gone.
 
 [00:02:05] Adam:  
 There was a period of time where I was home for two 18-hour periods over a period of a month, and it was that was just not enough.
@@ -77,7 +77,7 @@ That is, yeah. At any rate, one of the things that I did recently was I was trav
 Where is Gold? Hold on, Gold Country is like central,
 
 [00:03:12] Adam:  
-about 60 miles east of Sacramento.
+About 60 miles east of Sacramento.
 
 [00:03:15] Will:  
 Okay, so in the mountains, but not not like down by Yosemite, further north.
@@ -125,13 +125,13 @@ Oh, it's nice, nice and it's nice and intimate,
 very intimate. And some really radical and beautiful stuff gets exhibited. People come and do wonderful demonstrations and talks, very similar to TED. I got to see a 10-year-old piano prodigy do some of the most remarkable jazz piano I've ever seen, let alone from a 10-year-old kid. Wow. And I took a piece that's in our stage production, a piece where I talk about learning how to juggle, and I rewrote it. I deepened it. I gave it a little more resonance than it needs in our touring show. I sort of reworked it and took a look at it and looked at ways to make it more honest and deepen it. And I performed it there as a small interstitial. Some people do 15 or 18 minute talks. This was a five minute little punch,
 
 [00:05:13] Will:  
-like a amuse-bouche.
+Like a amuse-bouche.
 
 [00:05:14] Adam:  
 Yes. So when Michael Hawley called me up and said, " You know, do you want to come do something at EG?" I said, " Yes, I've got this piece on juggling. I'd really love to work it and come in. I think I could make it something pretty fine." And I told him roughly what its outline was, and he said, " Yes, by all means, come and do it." What he did not tell me is that in the audience I would be performing for would be all of the Flying Karamazov Brothers, my childhood heroes, who I saw them perform Comedy of Errors at Alice Tully Hall at Lincoln Center in 1986. These Guys are my gods, and I you know they've had a revolving cast, but there are at least two or three original members who I had seen in my late teens. For Christ's sake,
 
 [00:06:03] Norm:  
-when did you realize this? That they were -
+When did you realize this? That they were -
 
 [00:06:05] Adam:  
 The morning I was performing.
@@ -155,7 +155,7 @@ Oh no.
 So I got up and I opened with this. Michael neglected to tell me that my childhood hero jugglers would be in the audience. I said so. Let me be clear, the bit about juggling I'm about to do is about how shitty a juggler I am. And one of them yelled out, " That's our routine too.” So
 
 [00:06:28] Will:  
-oh, they took that from you too.
+Oh, they took that from you too.
 
 [00:06:31] Adam:  
 So then I start off the bit juggling three beanbags, and the first beanbag I threw, I dropped, and it's largely because and this sometimes happens a bank of lights right in my eyes, right at the apex of where my tosses were happening. So I said, " Could we maybe lower the lights?" And one of the Karamazov brothers yells out. They were there for our routine, and then I realized I'm being heckled. Oh,
@@ -245,7 +245,7 @@ It went off. The piece went very well. I was very happy with how it came off. Im
 You didn't have radio or TV to watch, so people went out to the Community hall at night and the Moose Lodge,
 
 [00:08:58] Adam:  
-and it's something smaller than a circus, but larger than just a lecture series. And they
+And it's something smaller than a circus, but larger than just a lecture series. And they
 
 [00:09:04] Norm:  
 Do this for us.
@@ -338,7 +338,7 @@ We went. We were there. We got a lot of we got a lot of people said they missed 
 Yeah,
 
 [00:12:31] Will:  
-but you've seen the mousetrap run once. Probably don't need to see it again.
+But you've seen the mousetrap run once. Probably don't need to see it again.
 
 [00:12:31] Adam:  
 Yeah.
@@ -428,13 +428,13 @@ Oh man!
 So their whole thing is paintball. Paintballs the size of a bigger than a softball, smaller than a cantaloupe that they're making themselves,
 
 [00:14:50] Adam:  
-and you can't be anywhere near it. Well, you have to be protected. Like that'll hurt you.
+And you can't be anywhere near it. Well, you have to be protected. Like that'll hurt you.
 
 [00:14:53] Will:  
 So they're going to put like
 
 [00:14:54] Norm:  
-that'll do damage. They shot at a car.
+That'll do damage. They shot at a car.
 
 [00:14:56] Will:  
 Yes, yeah. They shot at a car. Their goal is to have like a protective cage around the cockpit. Around. So they're two men. Two men drive those. One in the back is the driver. One in the front is the gunner. The gunner controls the two arms, which are independently aimable.
@@ -458,7 +458,7 @@ Right.
 blast paint inside the cockpit. So when you get out at the end of this thing, you're going to be splattered. Yeah,
 
 [00:15:24] Adam:  
-that's fantastic.
+That's fantastic.
 
 [00:15:25] Will:  
 Yeah. So they want to have them walking eventually, but right now they're just they're on treads because that's what was the available chassis.
@@ -491,7 +491,7 @@ The Denny Next is what it's called.
 The Denny bicycle. It's
 
 [00:16:11] Adam:  
-expensive, right?
+Expensive, right?
 
 [00:16:12] Will:  
 This is just a part. The one that they had was their like concept, basically the one that they submitted to the contest.
@@ -539,10 +539,10 @@ Oh, okay.
 I do have an internal geared hub, which I had planned to put on it, but for this neighborhood,
 
 [00:17:07] Will:  
-haven't needed it.
+Haven't needed it.
 
 [00:17:07] Adam:  
-in the mission here. I don't really, and from here to work and back, I don't really need anything but one speed, and it works fine. Amazingly, I didn't think a single speed was reasonable for San Francisco, but it is for me.
+In the mission here. I don't really, and from here to work and back, I don't really need anything but one speed, and it works fine. Amazingly, I didn't think a single speed was reasonable for San Francisco, but it is for me.
 
 [00:17:16] Norm:  
 We also chatted with some of the R2-D2 the Builders Club guys, the Astromech guys, and they, I know you have an R2 that's an ongoing project.
@@ -575,10 +575,10 @@ So he sells that system. He's offered it to me. I haven't. I haven't decided to 
 But it's beautiful
 
 [00:17:47] Norm:  
-because you have so many like a six seven channel transmitter. Not enough when you want to do. All the panels have different systems,
+Because you have so many like a six seven channel transmitter. Not enough when you want to do. All the panels have different systems,
 
 [00:17:53] Adam:  
-but still, for making it drive around with your hands in your pockets, it's an amazing system.
+But still, for making it drive around with your hands in your pockets, it's an amazing system.
 
 [00:17:57] Will:  
 Well, and so, but the other thing he's added is because he's doing the microcontrollers, he can capture gestures. So they'll have like swipe right and up is is open the top door, swipe right and down is open the lower doors, etc.
@@ -593,7 +593,7 @@ Yeah,
 Yeah,
 
 [00:18:11] Will:  
-it's amazing. It was pretty cool.
+It's amazing. It was pretty cool.
 
 [00:18:12] Adam:  
 How many people were there this year?
@@ -602,7 +602,7 @@ How many people were there this year?
 It's tough to say. We were there on Saturday, and it was cloudy. It was kind of crappy. Like it was great weather for us shooting because it means we didn't get super hot and sweaty, and but it wasn't a pretty day. And they had parking like they shut off, like they've closed all the parking lots to the public now. So in order to get there, you have to take public transit, park in the mall, or take park in one of the shuttle lots. And they had shuttles that ran right very regularly,
 
 [00:18:38] Adam:  
-but still, that's a fairly heavy. I mean it's a huge strain on San Mateo.
+But still, that's a fairly heavy. I mean it's a huge strain on San Mateo.
 
 [00:18:42] Will:  
 Yeah, yeah, yeah. I mean it's way outgrown San Mateo.
@@ -683,7 +683,7 @@ That really stood out for you.
 I got to think about it for a minute. Norm,
 
 [00:20:29] Norm:  
-the R2 guys.
+The R2 guys.
 
 [00:20:30] Adam:  
 Yeah.
@@ -701,13 +701,13 @@ And they're able to puppet it in a way in public
 Yeah.
 
 [00:20:41] Norm:  
-where you can't pick them out
+Where you can't pick them out
 
 [00:20:43] Adam:  
 That's.
 
 [00:20:43] Norm:  
-because their hands are in their pockets because it's just out of the corner of my eye.
+Because their hands are in their pockets because it's just out of the corner of my eye.
 
 [00:20:45] Adam:  
 I maybe should have to order that system for this guy.
@@ -746,10 +746,10 @@ Yeah. Well, no, because he's got new motors, but we've never revealed the inside
 Yes, I think my favorite thing was probably the Megabot. Like, as a in my early 20s, sitting in Tennessee playing Mech Warrior two, I never thought in my life I get to climb up into a 20 foot tall killer robot
 
 [00:21:30] Norm:  
-and use the same joystick
+And use the same joystick
 
 [00:21:31] Will:  
-and use the same joystick that I use at home.
+And use the same joystick that I use at home.
 
 [00:21:33] Adam:  
 Wow,
@@ -773,7 +773,7 @@ Yeah, it's this milled aluminum. It's really really pretty. The Saitek X52
 Yeah
 
 [00:21:46] Will:  
-is the science fiction ship joystick of choice for Hollywood prop designers. They take it, they paint it, they put new lights on it and stuff like that. But it's the same, same basic cast hand and throttle.
+Is the science fiction ship joystick of choice for Hollywood prop designers. They take it, they paint it, they put new lights on it and stuff like that. But it's the same, same basic cast hand and throttle.
 
 [00:22:03] Adam:  
 Have you guys noticed over the years? You've been going to Maker Faire for six or seven years.
@@ -791,13 +791,13 @@ Yeah.
 The attendance? What kind of stuff? I mean, aside from the fact that it's getting bigger every year,
 
 [00:22:20] Will:  
-the quality, the overall quality of the work, not necessarily shown by people like Shawn Thorsson who makes the Warhammer armor and has been consistently awesome all the way through.
+The quality, the overall quality of the work, not necessarily shown by people like Shawn Thorsson who makes the Warhammer armor and has been consistently awesome all the way through.
 
 [00:22:29] Adam:  
 Yeah,
 
 [00:22:29] Will:  
-but like the quality of the work in those in that big room that you probably don't get to walk around in there because I think it would be you'd be a hazard.
+But like the quality of the work in those in that big room that you probably don't get to walk around in there because I think it would be you'd be a hazard.
 
 [00:22:35] Adam:  
 It's a problem. I don't actually get to tour Maker Faire,
@@ -806,7 +806,7 @@ It's a problem. I don't actually get to tour Maker Faire,
 but we should put you in a stormtrooper costume so you can walk around one year. They have amazing. Like the quality in that room has gone up so much in the last 10 years, both because stuff's cheaper, like batteries, radios, motors, all that stuff is much less expensive. The internet has made a lot of stuff from China more readily available, and
 
 [00:23:01] Adam:  
-there are people putting up the front money to have stuff produced cheaply and in large numbers so that people can use.
+There are people putting up the front money to have stuff produced cheaply and in large numbers so that people can use.
 
 [00:23:01] Will:  
 Yeah.
@@ -821,7 +821,7 @@ Well, and the rise of like Sparkfun and Adafruit and all those like those guys h
 Yeah.
 
 [00:23:08] Will:  
-on a large scale , which is awesome.
+On a large scale , which is awesome.
 
 [00:23:22] Norm:  
 And you see trends kind of rise and then find their place, like microcontrollers and Arduino, big presence, and now sits among the other microcontrollers.
@@ -848,7 +848,7 @@ No,
 No,
 
 [00:23:54] Norm:  
-that’d be cool.
+That’d be cool.
 
 [00:23:56] Adam:  
 Somebody's built a 3D printed it'll crack a Master combo lock in like 70 seconds.
@@ -860,7 +860,7 @@ Oh my goodness!
 Wow. Does it do it by vibration or does it do it just by doing iterating?
 
 [00:24:05] Adam:  
-runs it through the paces and
+Runs it through the paces and
 
 [00:24:06] Norm:  
 Wow, it's not digital. Like there's no, doesn't lock itself up after you know extra tries.
@@ -875,7 +875,7 @@ That's amazing. Google brought one of their hard drive destroying robots. So whe
 Yeah,
 
 [00:24:20] Will:  
-basically it goes through this process where they put it in, they run the firmware wiping on it, and then they put it in a shredder and a robot does all the drive moving. So they somebody at Google had programmed one of the robots to play the knife game from Aliens
+Basically it goes through this process where they put it in, they run the firmware wiping on it, and then they put it in a shredder and a robot does all the drive moving. So they somebody at Google had programmed one of the robots to play the knife game from Aliens
 
 [00:24:32] Norm:  
 Bishop one
@@ -893,7 +893,7 @@ And they had that there in a giant you know plexi box,
 Yes,
 
 [00:24:35] Will:  
-just doing the knife game on dummy hands all day.
+Just doing the knife game on dummy hands all day.
 
 [00:24:41] Adam:  
 Oh, that's wonderful.
@@ -953,7 +953,7 @@ It's gonna work out. Oh man,
 Yeah. You must have felt like that sitting in that warrior.
 
 [00:27:14] Will:  
-every pretty much every moment of every day, right? It's like
+Every pretty much every moment of every day, right? It's like
 
 [00:27:17] Adam:  
 Yeah,
@@ -1010,7 +1010,7 @@ So you drew. You have these toolboxes.
 I have these toolboxes that I used professionally when I worked at Industrial Light and Magic. They were the end result of seven years of working as a model maker, year round, and honing and refining the tools that I needed to be able to work as fast and efficiently as humanly possible, so that I could be completely autonomous when I sat down at a table and I could have access to these tools as quickly as possible. These toolboxes are the zenith of my engineering of how to be the fastest possible model maker. I drew an elaborate drawing of both of my toolboxes, A and B, and included a list of every single tool and part and piece that was in all of them. I think at one point I tallied it up, and it was in the it was over $10,000 worth of tools in terms of The retail cost of each one new,
 
 [00:28:54] Will:  
-and those toolboxes are so heavy. You put them on screw jacks.
+And those toolboxes are so heavy. You put them on screw jacks.
 
 [00:28:57] Adam:  
 I put them on dollies, and they weren't on screw jacks. They were on scissor lifts that you could lift up, and then a leaf lock into place.

@@ -32,7 +32,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:43] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:44] Adam:  
 That might be the longest pre roll we've had on this podcast.
@@ -68,7 +68,7 @@ Yes,
 The Martian. Ridley Scott directed, starring Matt Damon, Donald Glover, Jessica Chastain, Chiwetel Ejiofor, Kate Mara. Oh my God, the cast is fantastic. Kristen Wiig. The cast is phenomenal. The script is from a book that we are completely besotted with, The Martian by Andy Weir,
 
 [00:02:55] Norm:  
-and the script written by Drew Goddard.
+And the script written by Drew Goddard.
 
 [00:02:57] Adam:  
 Drew Goddard,
@@ -77,13 +77,13 @@ Drew Goddard,
 Drew Goddard.
 
 [00:02:57] Adam:  
-one of our favorite Hollywood writers, Cabin in the Woods.
+One of our favorite Hollywood writers, Cabin in the Woods.
 
 [00:02:57] Will:  
 Yeah,
 
 [00:02:57] Adam:  
-and I mean.
+And I mean.
 
 [00:03:02] Will:  
 A really, really good adaptation of a challenging piece of work.
@@ -92,7 +92,7 @@ A really, really good adaptation of a challenging piece of work.
 Yes,
 
 [00:03:08] Norm:  
-a love letter to science, and directed by legendary filmmaker Ridley Scott.
+A love letter to science, and directed by legendary filmmaker Ridley Scott.
 
 [00:03:13] Adam:  
 And it's Ridley has directed some of the most important special effects science fiction films in film history. And the first thing I'm going to say is, the Martian belongs in that pantheon.
@@ -119,10 +119,10 @@ Well, so let's start. This is a spoiler cast. Yeah,
 Yeah. We're just going to. I mean,
 
 [00:03:49] Norm:  
-we liked the movie. Yeah, love the movie. We told you to watch it last week,
+We liked the movie. Yeah, love the movie. We told you to watch it last week,
 
 [00:03:52] Adam:  
-and we're saying we're still saying go watch.
+And we're saying we're still saying go watch.
 
 [00:03:52] Norm:  
 Go watch it.
@@ -140,7 +140,7 @@ So we're going to start out by doing some
 Yeah non spoilers,
 
 [00:04:02] Adam:  
-non spoilers, and then we'll get to spoilers.
+Non spoilers, and then we'll get to spoilers.
 
 [00:04:05] Will:  
 Can we talk about the spacesuits a little bit?
@@ -155,7 +155,7 @@ I first off, they in the film they showed the heads up display that shows like t
 Yeah.
 
 [00:04:07] Will:  
-they really they got the right psi for the suits,
+They really they got the right psi for the suits,
 
 [00:04:07] Adam:  
 Yeah.
@@ -167,10 +167,10 @@ Because the current suits that they use on the space station usually around four
 Yeah.
 
 [00:04:07] Will:  
-by our standards. That's all. I mean there is a lot of attention to detail. The suits seem to be based on the kind of skin suits that
+By our standards. That's all. I mean there is a lot of attention to detail. The suits seem to be based on the kind of skin suits that
 
 [00:04:07] Adam:  
-that Dava
+That Dava
 
 [00:04:07] Will:  
 Yeah,
@@ -179,10 +179,10 @@ Yeah,
 Yeah,
 
 [00:04:07] Will:  
-is working on,
+Is working on,
 
 [00:04:32] Norm:  
-which is a you know when you look at the screenshots and the photos, the production stills in the movie, the spacesuits were made by the same company who made the Prometheus space suit.
+Which is a you know when you look at the screenshots and the photos, the production stills in the movie, the spacesuits were made by the same company who made the Prometheus space suit.
 
 [00:04:41] Adam:  
 This is FBFX out of London,
@@ -191,13 +191,13 @@ This is FBFX out of London,
 Right? And so you have these the big dome, and so they look you know from one sense they look like very Hollywood science fiction space suits, not like at all the EM the EVA suits, EMUs.
 
 [00:04:54] Adam:  
-although the EVA suits,
+Although the EVA suits,
 
 [00:04:55] Norm:  
-which exactly. So the point is that you know it makes sense for a mission on Mars to have different suits that you would have for EVA mission. And that you would have for on the land mission, mobility is different because you have different pressures, different atmosphere, different gravity. You actually have gravity,
+Which exactly. So the point is that you know it makes sense for a mission on Mars to have different suits that you would have for EVA mission. And that you would have for on the land mission, mobility is different because you have different pressures, different atmosphere, different gravity. You actually have gravity,
 
 [00:05:12] Adam:  
-and you actually have a minor atmosphere, which means you are, I believe, more protected from micrometeorites, which is one of the reasons for all the layers, many, many, many layers of beta cloth on the EMU suit.
+And you actually have a minor atmosphere, which means you are, I believe, more protected from micrometeorites, which is one of the reasons for all the layers, many, many, many layers of beta cloth on the EMU suit.
 
 [00:05:25] Norm:  
 Right. And so, something that even wasn't even addressed in the book, but the production took into account, is to have two different suits: one for when you're on this in the Hermes and EVA, and taking up the MAV, but also one for which is the majority of film, the beautiful orange space suit, which is the Ares mission suit.
@@ -227,7 +227,7 @@ Yeah, it's then straight up science fiction.
 Yeah,
 
 [00:07:46] Norm:  
-in the fantasy sense.
+In the fantasy sense.
 
 [00:07:51] Will:  
 I mean, that was the appeal of the book to me.
@@ -239,10 +239,10 @@ Yes, right, absolutely, right. It's the human. It the problem solving is a big p
 It's also that there is the character. It's a terrific character, Watney. He's a specialist, but not a super specialist. He knows a little bit about a lot of things. He is, as Raymond Chandler would say, about the proper hero of a story. It wouldn't be an adventure if it did not happen to someone fit for adventure, and Watney is so ready for this challenge. Even he doesn't realize how ready he is. And I said this on the podcast before, but Chris Hadfield said there is no other fictional telling of space stuff that gets so perfectly the mind of an astronaut,
 
 [00:08:49] Norm:  
-the determination, which ends up being the theme of the movie. We'll get to that in a little bit, but from an adaptation standpoint, because it's not just internal monologue, which the book is, it’s the format. It's the
+The determination, which ends up being the theme of the movie. We'll get to that in a little bit, but from an adaptation standpoint, because it's not just internal monologue, which the book is, it’s the format. It's the
 
 [00:09:02] Adam:  
-the book is all data entry,
+The book is all data entry,
 
 [00:09:03] Norm:  
 data entries, and verbalization. What you get from film is the visual aspect, and so you have just you know five seconds of quiet, quiet determination in his eyes, which then can you don't need to expound you know a full chapter of the problem solving. You can just see it, which is a testament to the acting.
@@ -257,7 +257,7 @@ Exactly, yeah. Where exposition works in book and in film, the exposition actual
 Now we're
 
 [00:09:40] Norm:  
-hearing things. We're hearing Lewis tell their situation. Okay, this makes a lot of sense in the books, but just show it.
+Hearing things. We're hearing Lewis tell their situation. Okay, this makes a lot of sense in the books, but just show it.
 
 [00:09:49] Will:  
 The other thing that I thought was really interesting, just from a technical standpoint, is it seemed like they used diegetic cameras a lot. And I am not sure if that's the right term for this. That diegetic might only apply to audio, but the cameras that exist in the universe in the world, either as the things that he's using the console with the gimbal mounted shoulder camera on the spacesuit. Or presumably something facing the inside of his suit.
@@ -266,13 +266,13 @@ The other thing that I thought was really interesting, just from a technical sta
 I was a little afraid because I don't know for people who like, man, it's a mass movie, mass market movie. The way they filmed it, because they use like the in situ cameras, it almost evoked it from filmmaking. Sounds like a horror movie,
 
 [00:10:24] Adam:  
-and I was - there’s a little bit of that because that horror movies have made extensive use of that.
+And I was - there’s a little bit of that because that horror movies have made extensive use of that.
 
 [00:10:27] Norm:  
 Exactly
 
 [00:10:27] Adam:  
-those kind of found footage type of assemblages,
+Those kind of found footage type of assemblages,
 
 [00:10:27] Will:  
 The Blair Witch.
@@ -341,10 +341,10 @@ Purcell, Rich, Rich Purcell,
 Rich Purcell
 
 [00:11:36] Adam:  
-is, you know, really really he creates a very very distinct character instantly,
+Is, you know, really really he creates a very very distinct character instantly,
 
 [00:11:46] Will:  
-and
+And
 
 [00:11:46] Norm:  
 it's borderline caricature. And it's a fine line.
@@ -392,7 +392,7 @@ That was Donald Glover.
 Oh,
 
 [00:12:29] Will:  
-and she was like, he's one of the coolest people on the planet.
+And she was like, he's one of the coolest people on the planet.
 
 [00:12:29] Norm:  
 Yeah,
@@ -428,10 +428,10 @@ I thought it was a fine 3D. I am not a fan of 3D films, yeah, and I agree with y
 Kind of. There was no steering wheel blasting.
 
 [00:13:07] Norm:  
-in 3D, and the ways they use 3D, and we've talked about the things we like about when they how use 3D is the framing of the cinema you know using a UI as the thing that pops out or when you're filming a landscape the landscape goes inward as opposed to popping out so those are effective
+In 3D, and the ways they use 3D, and we've talked about the things we like about when they how use 3D is the framing of the cinema you know using a UI as the thing that pops out or when you're filming a landscape the landscape goes inward as opposed to popping out so those are effective
 
 [00:13:24] Will:  
-some of the Martian landscapes were just absolutely gorgeous in 3D I don't think you're I think you're okay if you want to see this not in 3D
+Some of the Martian landscapes were just absolutely gorgeous in 3D I don't think you're I think you're okay if you want to see this not in 3D
 
 [00:13:31] Adam:  
 I think you're totally fine in fact actually I think the Mars is a character in this.
@@ -440,19 +440,19 @@ I think you're totally fine in fact actually I think the Mars is a character in 
 Mars is the villain Mars is the antagonist
 
 [00:13:41] Adam:  
-and yet I don't think of it as totally antagonistic it's unfriendly but it doesn't mean ill
+And yet I don't think of it as totally antagonistic it's unfriendly but it doesn't mean ill
 
 [00:13:47] Norm:  
-and he finds a bond with it
+And he finds a bond with it
 
 [00:13:49] Adam:  
-and I think it might be one of the most fully realized planets done in a science fiction film you really get to see lots of Mars in this movie and you really start to feel like you're part of the landscape
+And I think it might be one of the most fully realized planets done in a science fiction film you really get to see lots of Mars in this movie and you really start to feel like you're part of the landscape
 
 [00:14:01] Will:  
-it reminded me more of I think I heard somebody knocking
+It reminded me more of I think I heard somebody knocking
 
 [00:14:01] Adam:  
-hold on
+Hold on
 
 [00:14:18] Norm:  
 I think Adams right. Mars, I don't think is antagonist in a traditional sense. It is the obstacle. It is the thing he has to overcome.
@@ -467,28 +467,28 @@ But it is a character, absolutely, in that the bond he forms with the planet, an
 The thing that I thought that that the screenplay did, and probably Ridley and the screenplay, everyone involved most likely, was condensed incredible amounts of information into very brief scenes, like the scene with Donald Glover, where he sets up Kristen Wiig on one side and Jeff Daniels on the other side, and Illustrates
 
 [00:14:50] Adam:  
-the gravity assist slingshot,
+The gravity assist slingshot,
 
 [00:14:50] Will:  
-the gravity assist slingshot in about two, a minute and a half, maybe. That was a three chapter explanation in the book, probably.
+The gravity assist slingshot in about two, a minute and a half, maybe. That was a three chapter explanation in the book, probably.
 
 [00:15:22] Adam:  
 Yeah,
 
 [00:15:23] Norm:  
-and little things like you know to tip the hat to book readers, things like why he had potatoes. Don't open until Thanksgiving. Right, just being written on the package. He needed to say, " Oh, now this is why we had live spuds." I will say for the Mars thing, and going back to the in-situ cameras, Joey pointed this out when I was chatting with him last night. When they filmed on Earth and interior, they actually it looked like they lowered the shutter. So you have your typical 48 shutter, 24 fps, a little filmic look. But anytime you moved outdoors into the Martian landscape, you they ramped up the shutter so look more like fast motion,
+And little things like you know to tip the hat to book readers, things like why he had potatoes. Don't open until Thanksgiving. Right, just being written on the package. He needed to say, " Oh, now this is why we had live spuds." I will say for the Mars thing, and going back to the in-situ cameras, Joey pointed this out when I was chatting with him last night. When they filmed on Earth and interior, they actually it looked like they lowered the shutter. So you have your typical 48 shutter, 24 fps, a little filmic look. But anytime you moved outdoors into the Martian landscape, you they ramped up the shutter so look more like fast motion,
 
 [00:16:03] Adam:  
-interesting,
+Interesting,
 
 [00:16:04] Will:  
 Crisper.
 
 [00:16:04] Norm:  
-crisper, crisper movement
+Crisper, crisper movement
 
 [00:16:06] Adam:  
-to give you just a difference in the environments.
+To give you just a difference in the environments.
 
 [00:16:06] Norm:  
 Yep.
@@ -503,7 +503,7 @@ Yeah, and you notice that especially in the sandstorms because there's not a lot
 No,
 
 [00:16:11] Norm:  
-all those particulates.
+All those particulates.
 
 [00:16:17] Adam:  
 That was the particle, the particulates. Ridley has a very, very well burned-in crew. Costumes were done by the inimitable and amazing Janty Yates, who did both Gladiator, Prometheus, and a million other Ridley Scott films. His effects crew is just par excellence, man. They from flying cork and vermiculite for the dust storm to the stuff that they do, it's just beautiful. Watney repairing.
@@ -524,7 +524,7 @@ And you think about you know when you have 120 minutes for a movie, you got to c
 Yeah.
 
 [00:17:00] Norm:  
-human and visceral sense and then having the body transformation, which you never hear, you kind of get that he over time with the rationing gets weakened, but then getting a body double for Matt Damon,
+Human and visceral sense and then having the body transformation, which you never hear, you kind of get that he over time with the rationing gets weakened, but then getting a body double for Matt Damon,
 
 [00:17:28] Adam:  
 Yeah, they did a beautiful job with that body double,
@@ -536,10 +536,10 @@ Yeah.
 So if you have read the book, you should be aware that only about half of the things that happen in the book are in the movie, and they do some fairly impressive streamlining. Yes. That being said, the one thing that I thought about the movie in that was a little bit of a problem was there were times when people were just talking so fast to get through the storytelling, and I find myself looking forward to a DVD release where there's perhaps a longer cut that really has some breathing room because I think this movie could go to two and a half. Hours without much difficulty, and some of these scenes would have a little more space around them. And again, that being said, Ridley really does take time to give you these quiet moments of solitude and contemplation,
 
 [00:18:23] Norm:  
-frustration,
+Frustration,
 
 [00:18:24] Adam:  
-frustration, and frustration for Matt Damon's character.
+Frustration, and frustration for Matt Damon's character.
 
 [00:18:26] Will:  
 That was the thing to me that they captured really, really well with the film was the kind of the hard swings that were from the book because the book was written one chapter at a time, cliffhanger endings on more or less every chapter,
@@ -551,16 +551,16 @@ Yeah.
 and you'd have hard swings from a real low point on Earth where everybody's like, " Oh man, that guy's going to totally die." To Watney, you know, the what's his reaction? What's his mindset right now? And then it cuts to him listening to disco and cursing at the commander of the mission who brought all the disco with him because
 
 [00:18:57] Norm:  
-it's supposed to be over years.
+It's supposed to be over years.
 
 [00:18:57] Will:  
 Yeah,
 
 [00:18:57] Norm:  
-he's there over well over a year, and so to condense that to two and a half hours, to just scenes to a dozen, a couple dozen scenes of him on Mars. You need to have a good cadence of his emotions,
+He's there over well over a year, and so to condense that to two and a half hours, to just scenes to a dozen, a couple dozen scenes of him on Mars. You need to have a good cadence of his emotions,
 
 [00:19:11] Adam:  
-and so they get rid of a couple of the big complications in the book as he's heading towards
+And so they get rid of a couple of the big complications in the book as he's heading towards
 
 [00:19:16] Will:  
 Schiaparelli
@@ -608,16 +608,16 @@ Sorry,
 Yeah in the book and essentially in the film is not for Sean Bean and for Jeff Daniels and Venkat Kapoor and those characters, but it's for the benefit of Kristen Wiig to show that how she is so. It's more - of a
 
 [00:20:49] Will:  
-reflection
+Reflection
 
 [00:20:49] Norm:  
-of her character,
+Of her character,
 
 [00:20:50] Will:  
 Yeah.
 
 [00:20:51] Norm:  
-and how she is not the nerds like them.
+And how she is not the nerds like them.
 
 [00:20:53] Adam:  
 And Kristen Wiig is great. She has about six lines in the film, and luckily the first one is, " Are you shitting me?"
@@ -677,7 +677,7 @@ The rich, rich, rich
 Parnell is
 
 [00:21:58] Will:  
-a steely-eyed rocket man.
+A steely-eyed rocket man.
 
 [00:21:59] Adam:  
 I will tell you
@@ -716,10 +716,10 @@ Looks so good.
 Yeah, no
 
 [00:22:50] Norm:  
-jumpsuits,
+Jumpsuits,
 
 [00:22:51] Will:  
-guys.
+Guys.
 
 [00:22:51] Norm:  
 Yeah,
@@ -740,7 +740,7 @@ I whistled when I saw it.
 There is no space. You are right,
 
 [00:23:00] Adam:  
-and I will say the one nod to science fiction movies is the Hermes, which is the vehicle they go to get to Mars in. It's just a large. Combination standard ship, but with the rotational aspect, which is really important for it's.
+And I will say the one nod to science fiction movies is the Hermes, which is the vehicle they go to get to Mars in. It's just a large. Combination standard ship, but with the rotational aspect, which is really important for it's.
 
 [00:23:17] Will:  
 We talked about this when we did the Hadfield videos,
@@ -764,7 +764,7 @@ You would. I - there's just never going to be rooms that big in space until we'r
 But they did get right, and I know there's a complaint of gravity because they had both zero g elements in the Hermes, which the wire work is as it is. There's so much you can do to simulate gravity without actually shooting in low Earth orbit. They had all the that long hair pulled back, so you didn't have the bad non floating.
 
 [00:23:51] Will:  
-hair. I mean, that's the way. That's the way.
+Hair. I mean, that's the way. That's the way.
 
 [00:23:53] Norm:  
 That's astronauts do in space. And in Gravity. The hair when she first got on the space station, it does not go out, and that was a big complaint that people had about the bad science of gravity. And so they had Jessica Chastain's hair down when they were in the we'll call it the banana because just like Seveneves, that was the banana.
@@ -797,7 +797,7 @@ Spatial awareness.
 Yeah,
 
 [00:25:34] Norm:  
-basics. I mean, even great directors like Chris Nolan don't always get action scenes right with the spatial awareness.
+Basics. I mean, even great directors like Chris Nolan don't always get action scenes right with the spatial awareness.
 
 [00:25:41] Will:  
 This movie didn't have a ton of action scenes, though.
@@ -824,7 +824,7 @@ Right? Right, right.
 Which isn't to say it's a bad movie; it's a great movie. So, if you listen to like the spoiler cast we did of the book and talking about how our hopes and dreams and fears for the adaptation of the movie, one of the hopes I had was that on their approach to Earth, they would for the crew of the Hermes show what it was they were giving up - the extra 500 days - and they tried to do that with the telecommunications, the voice chats with family back on Earth. But we never got that. We're approaching the Earth shot. This is our home, and what home is,
 
 [00:25:58] Adam:  
-right?
+Right?
 
 [00:26:53] Norm:  
 And now we're going far away. It could be the last time we're going away. We're so close to coming home, but we're what we're sacrificing is all this connection with our friends and family and of humanity to rescue the guy we left behind. Which again, not not it's not a bad thing. They omitted it. It's just what I'd hoped.
@@ -839,7 +839,7 @@ I was waiting for some line about how much he hated potatoes,
 Right? Or -
 
 [00:27:28] Will:  
-the ketchup line was pretty good.
+The ketchup line was pretty good.
 
 [00:27:30] Norm:  
 Yeah, ketchup thing. The ketchup line was pretty good. But like, no, nothing like. Okay, what's Mars coffee? Well, it's just hot water and caffeine, and then it's weak weak coffee tea.
@@ -854,7 +854,7 @@ I was sad. So yeah, the pirate ninja bit is one of my favorite parts of the book
 Yeah,
 
 [00:27:41] Adam:  
-and that phrase is too laborious for him to keep writing, so he just decides to shorten it to pirate ninjas.
+And that phrase is too laborious for him to keep writing, so he just decides to shorten it to pirate ninjas.
 
 [00:27:54] Will:  
 Yeah,
@@ -881,7 +881,7 @@ No, but let me
 Yeah yeah
 
 [00:28:35] Will:  
-go ahead.
+Go ahead.
 
 [00:28:36] Adam:  
 Let me say this. Good Drew Goddard is one of the best screenwriters going right now. My guess is that the first draft of this didn't have that, or at least the first treatment had it following at the book. And when they looked at this character breakdown, and they realized we've got this large crew, we can't tell all their stories. We can't really tell the story about the affair. We can kind of tease to it. Watney's knowing we're going to have to just we have to start mercilessly slicing stuff out. And when we do that, we end up in danger. I'm saying we, the royal we of, I'm trying to put myself in Drew's head. We still need things for the. Audience to connect to, and Lewis's guilt over leaving Watney is actually, I think, one of the more difficult things to communicate because none of us are mission commanders,
@@ -992,7 +992,7 @@ You are going to talk about the fuck montage,
 Yeah? So, the thing is, is that in a PG-13 movie, you are only allowed, apparently, by the MPAA, to say fuck once,
 
 [00:32:50] Will:  
-allegedly.
+Allegedly.
 
 [00:32:51] Adam:  
 Allegedly. Now there are movies that make great use of this single usage case. Probably the greatest ever is Ron Burgundy, in which Ron Burgundy is tricked into reading the teleprompter and saying " fuck you, San Diego," and it is the hinge of the plot of the film.
@@ -1016,19 +1016,19 @@ No, no.
 He has a communication with
 
 [00:33:42] Will:  
-because he has all the chatter in that opening sequence when he's out doing those soil samples
+Because he has all the chatter in that opening sequence when he's out doing those soil samples
 
 [00:33:42] Adam:  
-after the disaster.
+After the disaster.
 
 [00:33:42] Will:  
 It's after the disaster,
 
 [00:33:48] Adam:  
-post disaster,
+Post disaster,
 
 [00:33:49] Norm:  
-which was also that was a great place to put the title card, The Martian.
+Which was also that was a great place to put the title card, The Martian.
 
 [00:33:49] Adam:  
 Yeah,
@@ -1043,10 +1043,10 @@ Is that where they put the title card?
 It’s not. It’s - they put it before the sandstorm. So a little editing makes things also
 
 [00:34:02] Will:  
-that might change between now and when it comes out. Also,
+That might change between now and when it comes out. Also,
 
 [00:34:04] Norm:  
-and they changed his name to Vincent.
+And they changed his name to Vincent.
 
 [00:34:07] Will:  
 Who?
@@ -1076,7 +1076,7 @@ That's the kind of thing that I find difficult to judge because I have really st
 One way to
 
 [00:36:02] Will:  
-and it was nice to see him back on Earth.
+And it was nice to see him back on Earth.
 
 [00:36:03] Norm:  
 I am going to fan edit this. You take the dialogue from the trailer, which is about survival.
@@ -1091,7 +1091,7 @@ And then when he goes into the classroom and he's talking to the new class, you 
 Yeah.
 
 [00:36:10] Norm:  
-are, and then that's where you get.
+Are, and then that's where you get.
 
 [00:36:23] Will:  
 That's probably better. Yeah, I'd watch that.
@@ -1109,7 +1109,7 @@ Okay. DVD comes out.
 A few more things. The guy who's the head of JPL, Bruce Ng,
 
 [00:36:34] Adam:  
-wonderful.
+Wonderful.
 
 [00:36:34] Norm:  
 Oh my god,
@@ -1133,7 +1133,7 @@ Oh,
 Wow, he the one they decide to crash the ship,
 
 [00:36:42] Adam:  
-right?
+Right?
 
 [00:36:42] Norm:  
 And then in Sunshine, he was the one who the astronaut who makes the math mistake that gets them all basically killed.
@@ -1145,7 +1145,7 @@ And then in Sunshine, he was the one who the astronaut who makes the math mistak
 And he yeah,
 
 [00:37:00] Will:  
-watch the first two thirds of Sunshine.
+Watch the first two thirds of Sunshine.
 
 [00:37:01] Adam:  
 He was terrific.
@@ -1154,7 +1154,7 @@ He was terrific.
 Oh my god,
 
 [00:37:02] Will:  
-some of the biggest laughs in the. So it's a really funny movie. We didn't say this up front, but we should have.
+Some of the biggest laughs in the. So it's a really funny movie. We didn't say this up front, but we should have.
 
 [00:37:06] Adam:  
 The book is hugely hilarious, and the movie retains that deep sense of humor, even gallows humor. That the book had, and that's the audience we saw it with was laughing uproariously through many, many, many parts of the movie.
@@ -1172,7 +1172,7 @@ Matt Damon is incredible.
 Matt Damon is wonderful and dynamic and perfect, perfect casting for Watney
 
 [00:37:36] Will:  
-and carries. I mean, that the movie doesn't work if he isn't able to convey four emotions simultaneously
+And carries. I mean, that the movie doesn't work if he isn't able to convey four emotions simultaneously
 
 [00:37:42] Adam:  
 Yeah.
@@ -1190,7 +1190,7 @@ Is unbelievable.
 Yeah,
 
 [00:38:04] Norm:  
-and that's like the NASA mission. I mean, any astronaut would say the same.
+And that's like the NASA mission. I mean, any astronaut would say the same.
 
 [00:38:08] Adam:  
 Exactly. In fact, somebody would have already been assigned at NASA to
@@ -1217,16 +1217,16 @@ I mean, one year. It was almost a year ago that I interviewed him
 Right now, yeah.
 
 [00:38:37] Adam:  
-on the Talking Room, and they had just started principal photography in Budapest, and now this movie is out. That seems like a crazy amount of time. I can't believe that it can be done.
+On the Talking Room, and they had just started principal photography in Budapest, and now this movie is out. That seems like a crazy amount of time. I can't believe that it can be done.
 
 [00:38:50] Will:  
 It's really good. I mean, it has the visual style of you know the Ridley Scott movies that we've all loved. That may or may not have been great films on their own, but I thought this was absolutely lovely
 
 [00:39:02] Adam:  
-and
+And
 
 [00:39:02] Will:  
-highly recommend.
+Highly recommend.
 
 [00:39:03] Adam:  
 And yes, the spacesuits completely completely obsess me. I want to make one. I need to make one.
@@ -1286,10 +1286,10 @@ On the gentlemen, welcome to the Rock.
 I think we'll talk about your swim,
 
 [00:40:09] Adam:  
-my swim,
+My swim,
 
 [00:40:09] Will:  
-maybe Michael Bay's finest film.
+Maybe Michael Bay's finest film.
 
 [00:40:12] Adam:  
 I actually probably agree with that.
@@ -1298,7 +1298,7 @@ I actually probably agree with that.
 Well, let's save that.
 
 [00:40:15] Adam:  
-a lot of early Michael Bay is absolutely wonderful,
+A lot of early Michael Bay is absolutely wonderful,
 
 [00:40:17] Will:  
 Michael Bay's second or third best film, and a bunch of other stuff as well. See you guys next time. I guess that's it.
@@ -1307,7 +1307,7 @@ Michael Bay's second or third best film, and a bunch of other stuff as well. See
 Bye,
 
 [00:40:27] Norm:  
-bye, guys.
+Bye, guys.
 
 [00:40:28] Will:  
 Oh, hey, there's more stuff about Inside Out after this, so stay after the ad and you get some Inside Out business.
@@ -1316,10 +1316,10 @@ Oh, hey, there's more stuff about Inside Out after this, so stay after the ad an
 Yes,
 
 [00:40:34] Will:  
-bye,
+Bye,
 
 [00:40:34] Adam:  
-bye, guys.
+Bye, guys.
 
 [00:41:01] Norm:  
 You know when we were talking about Inside Out last time, the thing that stuck with me is that movie is such a weird head trip about and it is about inside your head about determinism because those characters have zero agency.
@@ -1328,7 +1328,7 @@ You know when we were talking about Inside Out last time, the thing that stuck w
 Oh yeah,
 
 [00:41:15] Norm:  
-the main characters.
+The main characters.
 
 [00:41:17] Will:  
 In Inside Out.

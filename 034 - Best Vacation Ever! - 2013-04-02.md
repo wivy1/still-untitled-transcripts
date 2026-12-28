@@ -53,7 +53,7 @@ My friend Indy Magnoli out of Australia, who is a fantastic replica maker, and a
 Oh my goodness
 
 [00:00:49] Adam:  
-bag. And I've got one for each of you.
+Bag. And I've got one for each of you.
 
 [00:00:52] Norm:  
 We can each make our own Bourne Bag.
@@ -176,7 +176,7 @@ That would be awesome.
 Yeah,
 
 [00:03:02] Will:  
-cool. Uh, well, thank you so much, Adam.
+Cool. Uh, well, thank you so much, Adam.
 
 [00:03:03] Adam:  
 Of course.

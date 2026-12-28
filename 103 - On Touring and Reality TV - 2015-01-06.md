@@ -74,13 +74,13 @@ Limited number of fish in the barrel.
 Adam Savage baseball card. I have a crush on every girl,
 
 [00:02:44] Adam:  
-and I'm not saying that I dated any of them, but I had a crush on every single one from you know Janine Nickel to Maureen Murphy to Raina Merle to Tara. I mean, really, this all of them, right?
+And I'm not saying that I dated any of them, but I had a crush on every single one from you know Janine Nickel to Maureen Murphy to Raina Merle to Tara. I mean, really, this all of them, right?
 
 [00:02:56] Will:  
 Good on the yearbook. You're like, yep, yep, yep, yep. Okay, this is
 
 [00:03:00] Adam:  
-creepy. I was very gratified to see.
+Creepy. I was very gratified to see.
 
 [00:03:01] Will:  
 You gotta turn this around.
@@ -89,7 +89,7 @@ You gotta turn this around.
 when I went to my high school reunion. That every woman that I had gone to high school with had grown into the most beautiful. Woman, I mean, my wife, my first wife, who came to that reunion with me, was like, " You serious about high school? All these these they're all gorgeous. They really like they had all blossomed into just beautiful women. It was very satisfying. I right, I mean,
 
 [00:03:22] Will:  
-it's a different future, right? If you decided to stay at home and open up a gas station, that's the one of the potential futures.
+It's a different future, right? If you decided to stay at home and open up a gas station, that's the one of the potential futures.
 
 [00:03:28] Norm:  
 So, are you going to your 30th?
@@ -104,7 +104,7 @@ So the 10th was about who you are. The 20th is about kids,
 I guess,
 
 [00:03:41] Will:  
-and the 30th is about who survived.
+And the 30th is about who survived.
 
 [00:03:43] Frank Ippolito:  
 No, no, that's a 50th. That's the 50th.
@@ -119,7 +119,7 @@ No. Let me tell you,
 I will say there was one shocker at my 10th high high school reunion. I've always had a penchant for girls with big noses. I've always loved big noses. I don't know why. Okay, particularly
 
 [00:03:57] Will:  
-big fan of Dirty Dancing, I assume.
+Big fan of Dirty Dancing, I assume.
 
 [00:03:58] Adam:  
 Yeah, and poor Jennifer Grey. I'm so sad that nose went away. I loved it.
@@ -272,10 +272,10 @@ Like that track teacher tried to tape up kids' balls or something
 like that. I don't want to repeat some of this stuff on air. That happened
 
 [00:06:58] Adam:  
-in my high school,
+In my high school,
 
 [00:06:59] Frank Ippolito:  
-but I, but
+But I, but
 
 [00:07:00] Norm:  
 Yeah, I
@@ -287,7 +287,7 @@ Don't know.
 They're not just, the things that happen in the teachers' lounge and the things they say, like. Like just
 
 [00:07:06] Will:  
-like boom chicka wow wow.
+Like boom chicka wow wow.
 
 [00:07:07] Norm:  
 I don't want to know.
@@ -335,7 +335,7 @@ Okay, cool.
 I was like, oh, I got a high school teacher from my high school,
 
 [00:07:38] Norm:  
-but wasn't a teacher when you were there.
+But wasn't a teacher when you were there.
 
 [00:07:40] Frank Ippolito:  
 No, she was not a teacher when I was there. She was about my age. So.
@@ -344,7 +344,7 @@ No, she was not a teacher when I was there. She was about my age. So.
 Oh, okay. Well, that's a little
 
 [00:07:44] Norm:  
-less. No, no. And also, I don't think that I don't. I feel like any of my teachers were crushable.
+Less. No, no. And also, I don't think that I don't. I feel like any of my teachers were crushable.
 
 [00:07:48] Frank Ippolito:  
 I loved watching all of your expressions, though.
@@ -398,7 +398,7 @@ You are back from tour.
 Just got back from the tour. We did 26 shows in 22 cities in 25 days,
 
 [00:08:18] Will:  
-and we talked about this a little bit on an episode of " This Is Only a Test" a couple of weeks ago. From the basement of the Nokia Theater in Los Angeles, where they were doing a sound check above us,
+And we talked about this a little bit on an episode of " This Is Only a Test" a couple of weeks ago. From the basement of the Nokia Theater in Los Angeles, where they were doing a sound check above us,
 
 [00:08:26] Adam:  
 Yes.
@@ -431,7 +431,7 @@ Yeah.
 And lights, and then you also had this green room this Gaudy, lush, purple.
 
 [00:09:11] Adam:  
-weird room,
+Weird room,
 
 [00:09:11] Unknown speaker:  
 Yeah, it was awesome.
@@ -449,10 +449,10 @@ Yeah,
 Max Landis came
 
 [00:09:18] Adam:  
-by after we recorded, and he's working on a new film. Oh, I
+By after we recorded, and he's working on a new film. Oh, I
 
 [00:09:23] Frank Ippolito:  
-need to hear about this.
+Need to hear about this.
 
 [00:09:24] Adam:  
 It's very cool. I can't tell you about it on the podcast, but I'll tell you afterwards. And it's Max is awesome.
@@ -563,7 +563,7 @@ You're not supposed to make fun of the South anymore, Adam. There were comments.
 Anyway,
 
 [00:12:46] Frank Ippolito:  
-because the internet.
+Because the internet.
 
 [00:12:49] Adam:  
 We played Toronto, and on our way into Toronto, I realized that there were several things I wanted to see in Toronto. One was the traveling Kubrick exhibit, which was at the Toronto International Film Festival building, which is a fantastic building which you should just go to if you're in Toronto. They show lots of great movies. They show old movies. They show new movies. They always have exhibitions, and the Stanley Kubrick exhibition is playing there through the end of January, I believe, and then it's moving on to, I think, Mexico City. So I wanted to see that. I was also cognizant of the fact that the dodo casting - I have a casting of a dodo skeleton upstairs, and again, we covered on the podcast.
@@ -608,10 +608,10 @@ Yes.
 The Natural History Museum in Washington you used to be able to go if you were a Smithsonian member or whatever, and they'd take you on a through the place. Because the thing that most people don't realize about museums like that is that not only is there a public display area
 
 [00:15:32] Adam:  
-of what they've got,
+Of what they've got,
 
 [00:15:33] Will:  
-they have a massive collection. There's people working on other stuff constantly. It's always cycling stuff in, always cycling stuff out.
+They have a massive collection. There's people working on other stuff constantly. It's always cycling stuff in, always cycling stuff out.
 
 [00:15:38] Norm:  
 That's like the interesting stuff working on.
@@ -662,7 +662,7 @@ Oh, that would be so boring after about 20 minutes.
 Yeah. Oh, yeah,
 
 [00:17:31] Will:  
-but dinosaurs.
+But dinosaurs.
 
 [00:17:32] Adam:  
 But if you committed to a day,
@@ -671,7 +671,7 @@ But if you committed to a day,
 A day, yeah.
 
 [00:17:34] Adam:  
-committed to a day where somebody or let's say, two days.
+Committed to a day where somebody or let's say, two days.
 
 [00:17:37] Will:  
 I think it's a week. I think you say, spend a day on me. I'll give you six.
@@ -737,13 +737,13 @@ I actually was looking at their molds with an eye towards the idea that I could,
 Well, you guys, I would
 
 [00:19:03] Frank Ippolito:  
-love to learn if any of you people are archival mold makers, contact me. I want to come see your stuff. I want to chat and
+Love to learn if any of you people are archival mold makers, contact me. I want to come see your stuff. I want to chat and
 
 [00:19:08] Adam:  
 Yeah, man,
 
 [00:19:09] Frank Ippolito:  
-be your friend.
+Be your friend.
 
 [00:19:10] Will:  
 Wow. That's awesome.
@@ -752,7 +752,7 @@ Wow. That's awesome.
 You should head over to Steinhart. I'm sure that they've got stuff that they're doing over there to the Academy
 
 [00:19:15] Norm:  
-of Sciences.
+Of Sciences.
 
 [00:19:16] Adam:  
 The Steinhart Aquarium and the Academy of Sciences has, I think, the second largest collection of fish specimens on the planet after the London Museum of Natural History. They've got over 1 million specimens coming out of San Francisco Bay, hand annotated from the 19th century.
@@ -926,10 +926,10 @@ I still there's still a doorman.
 Yeah,
 
 [00:23:58] Will:  
-they almost didn't let us. Gotta
+They almost didn't let us. Gotta
 
 [00:23:59] Norm:  
-know the past.
+Know the past.
 
 [00:24:02] Adam:  
 It was a great tour. It was really really fun. We're doing it again in the. We're gonna announce. We're gonna do another tour in the spring.
@@ -950,7 +950,7 @@ We are looking at Europe. It's expensive to take all of our gear across an ocean
 tested's real big in Scandinavia for some reason. I don't
 
 [00:24:36] Frank Ippolito:  
-know. Should piggyback with like Penn and Teller when they do their European tours. They just did one.
+Know. Should piggyback with like Penn and Teller when they do their European tours. They just did one.
 
 [00:24:41] Adam:  
 Oh, really?
@@ -971,7 +971,7 @@ Yeah, it's got to leave like eight weeks beforehand.
 Yeah, I've helped them pack those containers before. Wow,
 
 [00:24:51] Adam:  
-that's a thing.
+That's a thing.
 
 [00:24:52] Frank Ippolito:  
 Yeah, it's pretty nuts.
@@ -1133,7 +1133,7 @@ And very specifically, the part that makes me nervous on that front is all of th
 confessional
 
 [00:30:28] Adam:  
-talk about what's happening on camera. So you know that right after you know something happened, they sit in a room with the producer, and this is at the end of a 15-hour day.
+Talk about what's happening on camera. So you know that right after you know something happened, they sit in a room with the producer, and this is at the end of a 15-hour day.
 
 [00:30:38] Will:  
 Yes. Well, I don't think they can do that with eight-year-olds. Or
@@ -1211,10 +1211,10 @@ Well, on for Face Off when we had to do our interview days, they had us wear the
 Yep.
 
 [00:34:00] Frank Ippolito:  
-things from any of the you know
+Things from any of the you know
 
 [00:34:02] Will:  
-one outfit for the entire time.
+One outfit for the entire time.
 
 [00:34:04] Norm:  
 Stain, for stain, like.
@@ -1289,7 +1289,7 @@ Creature Geek every other Friday. You have a new season starting soon, right?
 Yes, soon as I get back to LA, I'll be recording new seasons.
 
 [00:35:16] Will:  
-in the spring, late winter, early spring.
+In the spring, late winter, early spring.
 
 [00:35:18] Frank Ippolito:  
 One of these.

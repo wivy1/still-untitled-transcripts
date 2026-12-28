@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:26] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:27] Will:  
 How's everybody doing today?
@@ -38,7 +38,7 @@ So. So I took a test drive. I did a. Long test drive
 Yeah.
 
 [00:01:02] Will:  
-in a i3 a BMW i3 their electric car this weekend, and it made me like it drives differently than most gas powered cars because when you let off the gas, even the slightest bit, it starts regenerative charging and it just slams to a stop.
+In a i3 a BMW i3 their electric car this weekend, and it made me like it drives differently than most gas powered cars because when you let off the gas, even the slightest bit, it starts regenerative charging and it just slams to a stop.
 
 [00:01:16] Adam:  
 Oh, it doesn't roll.
@@ -56,13 +56,13 @@ That's the most valuable slip of paper for 15 year olds,
 Yeah,
 
 [00:01:54] Norm:  
-the driver's permit.
+The driver's permit.
 
 [00:01:56] Will:  
 So you have to. They have to take an online test, which we had to do for a learner's permit. Which
 
 [00:02:01] Adam:  
-the online test takes the online course takes something like 20 hours.
+The online test takes the online course takes something like 20 hours.
 
 [00:02:07] Will:  
 Wow,
@@ -80,7 +80,7 @@ I think so, and a lot of just gathering information. And then he went to the DMV
 Okay,
 
 [00:02:23] Adam:  
-everyone fails it the first time.
+Everyone fails it the first time.
 
 [00:02:25] Will:  
 California's driver's test was hard. I almost failed it when I moved here as a 25-year-old. 25 year old.
@@ -146,7 +146,7 @@ I learned in a Toyota pickup truck.
 Oh, that's a good
 
 [00:04:03] Adam:  
-stick shift.
+Stick shift.
 
 [00:04:05] Will:  
 Well, that's I learned to drive manual transmission in a Land Cruiser, and then my first car that I bought was a Ford Ranger, 1985 Ford Ranger, and it was a five speed manual, and it was real bouncy.
@@ -164,7 +164,7 @@ No, you don't need one, and there's nowhere to park it.
 Yeah,
 
 [00:04:26] Norm:  
-do you have any desire for scooters or Vespas or
+Do you have any desire for scooters or Vespas or
 
 [00:04:29] Adam:  
 no, no? And I'm I'm steering. I've actually long inculcated them with the idea that those are terrible ideas for transport. They're fun, but they're death machines.
@@ -173,7 +173,7 @@ no, no? And I'm I'm steering. I've actually long inculcated them with the idea t
 Yeah,
 
 [00:04:40] Adam:  
-they are the reason that in an emergency room they call them donor cycles. I had three different motorcycles and I loved them, but I gave them up when the boys were in utero because
+They are the reason that in an emergency room they call them donor cycles. I had three different motorcycles and I loved them, but I gave them up when the boys were in utero because
 
 [00:04:50] Will:  
 You didn't want to make orphans of them.
@@ -230,7 +230,7 @@ But the momentum of a car - we're talking about rolling and how electric cars do
 Yeah, yeah,
 
 [00:06:27] Norm:  
-gas cars do. In the future, if we have all electric, like people are going to learn to drive differently. The rolling aspect of a car helps so much.
+Gas cars do. In the future, if we have all electric, like people are going to learn to drive differently. The rolling aspect of a car helps so much.
 
 [00:06:36] Adam:  
 It does.
@@ -281,10 +281,10 @@ Look, it's going to take at least two generations for that to happen, but I thin
 The millennials already
 
 [00:07:24] Norm:  
-won't own their cars Yeah. and
+Won't own their cars Yeah. and
 
 [00:07:26] Will:  
-aren't super into it.
+Aren't super into it.
 
 [00:07:27] Norm:  
 I can't.
@@ -308,7 +308,7 @@ Yeah. Yeah. If autonomous cars, within the first say decade, are able to start s
 That was a large
 
 [00:08:03] Adam:  
-piece of camera equipment falling over.
+Piece of camera equipment falling over.
 
 [00:08:06] Will:  
 Joey's running, but it'll probably be okay. It's got a case. It didn't land on your lens, so that's good.
@@ -353,7 +353,7 @@ Convenience.
 I think it's both,
 
 [00:08:33] Adam:  
-and also mobility across class systems, right? So it's not like you have these rich people sitting in giant eggs while they get taken to work, while the poor people are in heavy-duty buses, but you're able to spread that around the populace.
+And also mobility across class systems, right? So it's not like you have these rich people sitting in giant eggs while they get taken to work, while the poor people are in heavy-duty buses, but you're able to spread that around the populace.
 
 [00:08:49] Norm:  
 And we have some understanding of how you know Google's testing autonomous cars, and logistically it makes sense. A car sharing economy makes sense. A system, infrastructure, where you know your car isn't being wasted in a garage,
@@ -398,7 +398,7 @@ Yeah,
 So I don't know.
 
 [00:09:48] Adam:  
-my daily drive is much more than that.
+My daily drive is much more than that.
 
 [00:09:49] Will:  
 I mean, you're all over the place.
@@ -422,10 +422,10 @@ Oh, blood on the highway.
 Guts and gravel,
 
 [00:10:09] Norm:  
-red asphalt,
+Red asphalt,
 
 [00:10:10] Adam:  
-red asphalt.
+Red asphalt.
 
 [00:10:11] Norm:  
 I believe that's.
@@ -443,7 +443,7 @@ They are, but when you're a kid and you're obsessed, I think it puts you into a 
 I just
 
 [00:10:36] Norm:  
-respecting the machine.
+Respecting the machine.
 
 [00:10:37] Adam:  
 Yeah.
@@ -470,7 +470,7 @@ One of the things I've been telling them from the get go, the moment like it was
 Yeah, yes,
 
 [00:11:45] Adam:  
-and passing, I passed. We had lots of these little two-lane roads.
+And passing, I passed. We had lots of these little two-lane roads.
 
 [00:11:49] Will:  
 Well, you were in a rural area, so you weren’t on the freeway a lot, right?
@@ -500,7 +500,7 @@ And thing two was telling me in the driver's lesson he had on Saturday, they too
 Wow,
 
 [00:12:27] Adam:  
-terrifying!
+Terrifying!
 
 [00:12:28] Unknown speaker:  
 That's intense too.
@@ -542,13 +542,13 @@ So this is one thing I've also been telling them. My first big accident was I ch
 Oh,
 
 [00:13:44] Norm:  
-that's the scariest thing about lane changing.
+That's the scariest thing about lane changing.
 
 [00:13:46] Adam:  
 And one thing I was saying to them is, you have to have an impression of how things are moving here. Look and come back. Look and like always expect that someone's going to stop the second you look away because they will, and you have to be ready for that. That's one of those places where I
 
 [00:14:01] Norm:  
-think about that because you're lane changing. You have to speed up to eventually lane change,
+Think about that because you're lane changing. You have to speed up to eventually lane change,
 
 [00:14:05] Adam:  
 Right?
@@ -575,7 +575,7 @@ You just are able to place those pieces on a board in your head and have a sense
 Right,
 
 [00:14:50] Adam:  
-and that's again why it's so critical to be predictable, because as soon as someone shows up going 120 and you're all going 70, which happens in California not infrequently, if you are let's say about to make a lane change and you're not signaling. That's potentially lethal.
+And that's again why it's so critical to be predictable, because as soon as someone shows up going 120 and you're all going 70, which happens in California not infrequently, if you are let's say about to make a lane change and you're not signaling. That's potentially lethal.
 
 [00:15:08] Will:  
 Yeah,
@@ -620,7 +620,7 @@ The thing that my dad said was and my mom too actually because they split duties
 Yeah,
 
 [00:16:29] Will:  
-and like that that kind of stuff.
+And like that that kind of stuff.
 
 [00:16:32] Adam:  
 Yeah,
@@ -629,10 +629,10 @@ Yeah,
 like how how do you do? It's the I, Robot problem, right? Do you swerve to avoid the car and maybe hit another car and have a less bad wreck than you would if you had a head-on collision, or do you slam on the brakes and hope that the head-on collision isn't as bad as you know? And how do you decide all that stuff in a the fractions of a second that you have? Her theory was always that you have to have that, like you have to be constantly thinking about that stuff,
 
 [00:16:56] Adam:  
-yeah,
+Yeah,
 
 [00:16:56] Will:  
-or else.
+Or else.
 
 [00:16:57] Adam:  
 It's like I once got into a terrible accident because I swerved from one lane into the other to avoid something, and I slammed into someone. And now I'm much less likely to swerve.
@@ -641,7 +641,7 @@ It's like I once got into a terrible accident because I swerved from one lane in
 Yeah,
 
 [00:17:07] Adam:  
-the devil I know.
+The devil I know.
 
 [00:17:09] Will:  
 Yeah. I'd much rather hit a road alligator, one of those big retread tires that's in the freeway, and wreck the bottom of my car, maybe get a little bit of air, than than swerve into and get run over by an 18 wheeler.
@@ -683,13 +683,13 @@ It's the near miss.
 Yeah,
 
 [00:18:34] Norm:  
-but you hope that you learn something from that.
+But you hope that you learn something from that.
 
 [00:18:37] Adam:  
 You know,
 
 [00:18:37] Norm:  
-it's going to happen.
+It's going to happen.
 
 [00:18:38] Adam:  
 One of the worst accident I've been in. No one was hurt, but I did try and make a left from the second lane to the left Oh. on Franklin, heading north, and I took out the traffic light in front of Jardinière.
@@ -710,19 +710,19 @@ Oh that's funny.
 The learning from the mistakes I think the thing that my parents did that I felt was important was that they tried my dad had a was a used, was a car dealer when he finished high school and didn't want to go to college for a few years and then ended up going to college but as a result he had loaner cars from the dealership all the time and it was the like late '50s early '60s so they were you know it was basically madmen for car dealers and they were crashing cars left and right all the time and as a result of that he shared a lot of valuable stories and things that I learned to avoid what was it like for you learning to drive in San Francisco Norm
 
 [00:19:43] Norm:  
-it was very simple I drove an Oldsmobile. I drove an Oldsmobile automatic all the way
+It was very simple I drove an Oldsmobile. I drove an Oldsmobile automatic all the way
 
 [00:19:46] Will:  
-like
+Like
 
 [00:19:46] Norm:  
-in the sunset
+In the sunset
 
 [00:19:48] Will:  
-like the big square boxy one
+Like the big square boxy one
 
 [00:19:49] Norm:  
-the big square box
+The big square box
 
 [00:19:49] Will:  
 Nice
@@ -731,13 +731,13 @@ Nice
 Yeah
 
 [00:19:50] Will:  
-rides like your living room
+Rides like your living room
 
 [00:19:51] Norm:  
 Oldsmobile lots of
 
 [00:19:53] Will:  
-velour interior
+Velour interior
 
 [00:19:54] Norm:  
 yep
@@ -752,13 +752,13 @@ Really?
 Yeah it was
 
 [00:19:58] Will:  
-it probably had an enormous like 358 engine or something in it
+It probably had an enormous like 358 engine or something in it
 
 [00:20:01] Norm:  
 Yeah it was very powerful
 
 [00:20:02] Adam:  
-did you both pass your first actual driver's test
+Did you both pass your first actual driver's test
 
 [00:20:05] Will:  
 Yeah but Tennessee it was like Tennessee Some sort of livestock could probably pass the driver's test.
@@ -785,7 +785,7 @@ What?
 In California
 
 [00:20:25] Will:  
-for parallel parking?
+For parallel parking?
 
 [00:20:25] Norm:  
 For any parking, I didn't have the parallel. I had just the slide in, but if you touch the curb, that's it.
@@ -794,7 +794,7 @@ For any parking, I didn't have the parallel. I had just the slide in, but if you
 Wow,
 
 [00:20:32] Will:  
-that's crazy town.
+That's crazy town.
 
 [00:20:32] Adam:  
 I failed my first driver's test. I got to, I was, I took the first driver's test in a standard. I was on a hill, and an 18 wheeler pulled up right to my back bumper, Oh. and I like took my foot off the brake and started to slide, and the tester had to pull my e brake.
@@ -860,13 +860,13 @@ Yeah. You're always you always want to be Batman. The one best piece of advice t
 It’s really helpful.
 
 [00:22:14] Norm:  
-you might feel really comfortable about your ability to drive, and but you have no sense of their comfort.
+You might feel really comfortable about your ability to drive, and but you have no sense of their comfort.
 
 [00:22:20] Adam:  
 No,
 
 [00:22:21] Norm:  
-and they're always because you you're on, you're the ones with the hands on the wheel.
+And they're always because you you're on, you're the ones with the hands on the wheel.
 
 [00:22:25] Adam:  
 That's true.
@@ -881,7 +881,7 @@ You're absolutely right, and you know somebody once told me whenever you see a P
 Yeah,
 
 [00:22:40] Adam:  
-and it's a great bit of advice about those things because visibility is terrible and they can be terrifying. And if you think that about everybody on the road, you're going to be a lot more empathetic about what's going on, and you have a better situational awareness. We can talk about this in a couple weeks. I'll tell you how it goes.
+And it's a great bit of advice about those things because visibility is terrible and they can be terrifying. And if you think that about everybody on the road, you're going to be a lot more empathetic about what's going on, and you have a better situational awareness. We can talk about this in a couple weeks. I'll tell you how it goes.
 
 [00:22:59] Will:  
 Okay, I'm interested to hear.

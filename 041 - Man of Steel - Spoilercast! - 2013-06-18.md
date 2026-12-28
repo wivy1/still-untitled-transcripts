@@ -1139,7 +1139,7 @@ She's not memorable in that, and I like her, but she's not memorable in that. Sh
 A Pulitzer Prize. That's why Amy Adams. They got someone who you could see being a journalist.
 
 [00:23:15] Will:  
-chops.
+Chops.
 
 [00:23:15] Adam:  
 Ah, wait. Hey, Norm, I'm going to derail this for a second. Will you grab that pile of vinyl over there?

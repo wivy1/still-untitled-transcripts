@@ -167,7 +167,7 @@ Come back, come.
 And then come back and
 
 [00:04:02] Will:  
-listen. The Kindle told me it took me five hours to read last night. Go read the book.
+Listen. The Kindle told me it took me five hours to read last night. Go read the book.
 
 [00:04:02] Adam:  
 Yeah.
@@ -836,7 +836,7 @@ I think that from a mission standpoint, I know you need for the story, and they'
 Well, but the habitats incredible. The habitats on Mars aren't
 
 [00:21:53] Adam:  
-inflatable.
+Inflatable.
 
 [00:21:54] Will:  
 Are inflatable. That's the thing that's been in works. Oh yeah. I mean, we've even demoed that space.
@@ -1385,7 +1385,7 @@ Yeah, I mean,
 You’ve been selected for all of these qualities, including exactly this kind of
 
 [00:37:45] Will:  
-relentlessness.
+Relentlessness.
 
 [00:37:46] Adam:  
 And it was, you know, it was. I can't remember which one is. It's an early Apollo mission where the that that NASA doesn't like to talk about, where the astronauts got really cranky with.
@@ -1472,7 +1472,7 @@ It was something around that time.
 I want to see it.
 
 [00:39:51] Will:  
-anyway.
+Anyway.
 
 [00:39:51] Adam:  
 But Urban is one of those actors who you've seen him in everything. You didn't realize he's that good and that versatile.

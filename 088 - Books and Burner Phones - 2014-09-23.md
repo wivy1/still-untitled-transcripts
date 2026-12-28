@@ -233,7 +233,7 @@ That was your connection to the greater world, and not just your family. I notic
 No.
 
 [00:04:30] Norm:  
-space.
+Space.
 
 [00:04:30] Adam:  
 In fact, actually, it's funny because while I love technology, I hate looking at it. So we only have one desktop computer in this house, and it's hidden way up in my office. I don't like seeing screens around.
@@ -365,7 +365,7 @@ So, in this one,
 Twelve thousand
 
 [00:08:10] Adam:  
-dollars. She's like, we can reduce it to $2,500, and I was like, you know what? I know somewhere at some point I clicked a box at the end of a EULA that said yes to this, but I am not going to pay a penny of this. This is you. This is literally
+Dollars. She's like, we can reduce it to $2,500, and I was like, you know what? I know somewhere at some point I clicked a box at the end of a EULA that said yes to this, but I am not going to pay a penny of this. This is you. This is literally
 
 [00:08:26] Will:  
 It’s extortion.
@@ -476,7 +476,7 @@ Yeah.
 And this was a problem because people were getting data plans, and a lot of that stuff was still
 
 [00:10:36] Will:  
-new. It's no, it's still
+New. It's no, it's still
 
 [00:10:37] Norm:  
 And it's still bad, but it's
@@ -704,7 +704,7 @@ Yeah. That's great, but the swatch internet time is that for everyone.
 So at any rate, we it was weird not being able to look stuff up on the internet
 
 [00:15:43] Will:  
-immediately. Yeah,
+Immediately. Yeah,
 
 [00:15:44] Adam:  
 That felt like it was weird at first, and then it was weird a couple of times a day after that. Well, it was also unpleasant to navigate. I think that obviously, all of this will go away.
@@ -788,7 +788,7 @@ and we come back to our rooms and use Wi Fi in the hotel
 In the hotel
 
 [00:18:04] Adam:  
-rooms. Wi Fi all over Australia was frequently free in the hotels
+Rooms. Wi Fi all over Australia was frequently free in the hotels
 
 [00:18:10] Will:  
 In nice hotels.

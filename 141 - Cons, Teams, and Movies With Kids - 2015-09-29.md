@@ -11,7 +11,7 @@ Welcome to * Still Untitled*, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:28] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:29] Adam:  
 Good morning, everybody.
@@ -38,7 +38,7 @@ Till next week, but we went and saw a preview screening of * The Martian* last n
 Yay,
 
 [00:00:50] Adam:  
-which was fabulous.
+Which was fabulous.
 
 [00:00:52] Norm:  
 We have lots to say next week.
@@ -110,7 +110,7 @@ Which makes you feel like. Absolute scumbags because you wake up every morning a
 right yeah generally pretty fine
 
 [00:02:20] Will:  
-but you know frowned upon
+But you know frowned upon
 
 [00:02:22] Norm:  
 Oh, where are you staying in Atlanta
@@ -119,7 +119,7 @@ Oh, where are you staying in Atlanta
 I don't know
 
 [00:02:25] Norm:  
-are you staying downtown in one of the big DragonCon hotels
+Are you staying downtown in one of the big DragonCon hotels
 
 [00:02:27] Adam:  
 I plausibly am
@@ -128,16 +128,16 @@ I plausibly am
 Oh that's the weirdest thing to be in a hotel that hotel when DragonCon's not happening I don't know maybe it's weirder than San Diego
 
 [00:02:36] Adam:  
-because that's yeah
+Because that's yeah
 
 [00:02:37] Norm:  
-it was okay we didn't talk about DragonCon a lot but I do want to say a few things I realize now
+It was okay we didn't talk about DragonCon a lot but I do want to say a few things I realize now
 
 [00:02:42] Adam:  
 Yeah
 
 [00:02:42] Norm:  
-one how weird it was I stayed one extra day like it goes went till Labor Day DragonCon is Labor Day every weekend Friday to Monday everyone's gone Monday and because DragonCon is such a nonstop 72 hour party
+One how weird it was I stayed one extra day like it goes went till Labor Day DragonCon is Labor Day every weekend Friday to Monday everyone's gone Monday and because DragonCon is such a nonstop 72 hour party
 
 [00:02:57] Adam:  
 yeah
@@ -170,28 +170,28 @@ Oh.
 They, the Marriott Hotel,
 
 [00:03:26] Will:  
-beverages,  I hope.
+Beverages,  I hope.
 
 [00:03:27] Norm:  
-which is the famous Atlanta Marriott Marquis, which has the pattern that yeah that people have now made costumes of.
+Which is the famous Atlanta Marriott Marquis, which has the pattern that yeah that people have now made costumes of.
 
 [00:03:36] Adam:  
 Even though the carpet company has sent ridiculous C&Ds.
 
 [00:03:38] Norm:  
-the carpet company has sent C and Ds, the pattern company that like licensed out the carpet, whatever. That makes
+The carpet company has sent C and Ds, the pattern company that like licensed out the carpet, whatever. That makes
 
 [00:03:44] Adam:  
-me so mad.
+Me so mad.
 
 [00:03:45] Norm:  
 And then the Marriott changed the carpet on like the first floor, so it doesn't even match up now. But people still wore their costumes to commemorate it. And then the best they changed the carpet like weeks before DragonCon. Not why? Because the day after or the
 
 [00:03:59] Will:  
-the Monday after, Your machinations don’t stop.
+The Monday after, Your machinations don’t stop.
 
 [00:04:01] Norm:  
-you just walk through like, oh, this new carpet, which is ugly.
+You just walk through like, oh, this new carpet, which is ugly.
 
 [00:04:04] Adam:  
 Now fugly.
@@ -239,13 +239,13 @@ Wow! The most intense that you don't understand how many hours not only go into 
 Let me
 
 [00:04:34] Adam:  
-and let me put it this way. I've said this before that for me, the wearing of the costume is the completion.
+And let me put it this way. I've said this before that for me, the wearing of the costume is the completion.
 
 [00:04:41] Norm:  
 Yes,
 
 [00:04:41] Adam:  
-it's an intrinsic part of the piece. The piece doesn't come into its own, and Comic Con is where I first learned that, and also that the cosplay is a form of theater that is a real form of incredible theater that is only happening at the cons, in which the line between performer and audience is completely blurred. The Venn is almost a circle.
+It's an intrinsic part of the piece. The piece doesn't come into its own, and Comic Con is where I first learned that, and also that the cosplay is a form of theater that is a real form of incredible theater that is only happening at the cons, in which the line between performer and audience is completely blurred. The Venn is almost a circle.
 
 [00:05:08] Norm:  
 And when you have the chronology of the temporal aspect of a party that lasts for so many hours, and you have cosplayers, one of the best things I saw a friend of ours, Steve, who runs SoloRoboto, he's a cosplayer. He did Die Hard, and he did six different.
@@ -263,7 +263,7 @@ Oh, no way!
 The beginning of the party,
 
 [00:05:31] Will:  
-fresh off the plane, John McClane.
+Fresh off the plane, John McClane.
 
 [00:05:33] Adam:  
 No way!
@@ -296,7 +296,7 @@ and you could run, and if you didn't know,
 Wow,
 
 [00:05:55] Norm:  
-you could just run into. Wait a minute! Ah, and you'd get it.
+You could just run into. Wait a minute! Ah, and you'd get it.
 
 [00:05:59] Will:  
 Oh, but the evolution of that costume is so in the time. That's so smart. It's that's the thing I love the most, and it's the theater. It's the theatrical aspect.
@@ -329,7 +329,7 @@ I don't want to go into too many details. It was related to that party that you 
 They're bonded
 
 [00:07:41] Norm:  
-and bonded. And it was something that made me think about the difference of how I feel about the Star Trek movie. You have Star Trek's 50th anniversary coming up, and they've been filming the new movie. And if you think about all the Star Trek shows, something that like you know Patrick Stewart and you know LeVar Burton, the Next Generation era, and even the original cast talk about when you're filming for five years or seven years on this show that is a cultural touchstone and has an intense fan base. There's a bond you get that we actually don't get. When you just have the movie reboots, and I'm sure the cast of Star Trek and Into Darkness and the new one and Beyond are close, but it's not the same.
+And bonded. And it was something that made me think about the difference of how I feel about the Star Trek movie. You have Star Trek's 50th anniversary coming up, and they've been filming the new movie. And if you think about all the Star Trek shows, something that like you know Patrick Stewart and you know LeVar Burton, the Next Generation era, and even the original cast talk about when you're filming for five years or seven years on this show that is a cultural touchstone and has an intense fan base. There's a bond you get that we actually don't get. When you just have the movie reboots, and I'm sure the cast of Star Trek and Into Darkness and the new one and Beyond are close, but it's not the same.
 
 [00:08:20] Adam:  
 Yeah, no. A few years ago at DragonCon again, we went up to the top floor. Is it the Marriott that the top floor is Yuri's Bar?
@@ -368,7 +368,7 @@ On MythBusters, yeah, we've been going for 13 years. Some of our cast members, s
 Exactly.
 
 [00:11:28] Adam:  
-that don't happen in normal workplaces.
+That don't happen in normal workplaces.
 
 [00:11:34] Will:  
 I mean, yeah, that that the cranky is a thing. You gotta be careful of the cranky. So I saw this weekend. I went this weekend and took my daughter because it was 90 degrees in San Francisco and we needed to get out of the house.
@@ -401,19 +401,19 @@ You know what my mistake was? We did a whole furnace system last year when the b
 [unclear: You / Oh, we] should have done it,
 
 [00:12:10] Will:  
-and I should have done a whole house fan because the thing about I live right right by the water,
+And I should have done a whole house fan because the thing about I live right right by the water,
 
 [00:12:17] Adam:  
 Yeah.
 
 [00:12:17] Will:  
-so by six o'clock when the sun starts to go down, it's usually 15 degrees cooler.
+So by six o'clock when the sun starts to go down, it's usually 15 degrees cooler.
 
 [00:12:22] Adam:  
 Right,
 
 [00:12:22] Will:  
-and if you could cycle the air in the house real quick, boom, your problem would be solved.
+And if you could cycle the air in the house real quick, boom, your problem would be solved.
 
 [00:12:26] Adam:  
 So we were thinking of you know we've got a standard flat top Edwardian style house, and there's two feet of space above the ceiling on the top floor. That's like plenty to actually AC just the top floor.
@@ -437,7 +437,7 @@ Yeah, so we I took her to see Inside Out again.
 Oh,
 
 [00:12:55] Norm:  
-fantastic!
+Fantastic!
 
 [00:12:56] Will:  
 which Going to see it's the first time I've taken to her to a movie in the theater. Well, we took her to Inside Out a couple of weeks ago, but going to the theater is a new experience. And it was the Sunday afternoon at one o'clock show, so the theater was packed with like. There were a lot of kind of grumpy-looking dads and small children. It's fascinating to watch a movie like that in the presence of a two and a half, three-year-old kid.
@@ -452,7 +452,7 @@ Well, so the movie's about feelings,
 Mm-hmm.
 
 [00:13:24] Will:  
-and
+And
 
 [00:13:26] Adam:  
 What if you know the joke, right?
@@ -551,7 +551,7 @@ And there were many movies like that.
 well, so we started with stuff like Totoro. You would mention Ghibli films and Totoro, Kiki's Delivery Service, the kind of more, more
 
 [00:17:00] Adam:  
-there are in the Miyazaki of there are some really sweet ones that don't get at all scary,
+There are in the Miyazaki of there are some really sweet ones that don't get at all scary,
 
 [00:17:06] Will:  
 Right?
@@ -665,7 +665,7 @@ Yeah, it can happen. You know, the Max Landis has a very funny story. John Landi
 It's just a movie. It's not real." I grew up watching tons of Disney movies. Like that was our you know I think Fox and the Hound in the theater and from that point on
 
 [00:22:20] Adam:  
-the Rescuers the Borrowers
+The Rescuers the Borrowers
 
 [00:22:23] Will:  
 I've never seen the Borrowers I've seen the Rescuers and the Rescuers Down Under
@@ -689,13 +689,13 @@ I would like to, you know I've never seen Sword in the Stone and I just read Onc
 and they're redoing it
 
 [00:22:47] Adam:  
-are they really
+Are they really
 
 [00:22:47] Norm:  
 Yes I believe
 
 [00:22:49] Will:  
-is it a live action redo or what
+Is it a live action redo or what
 
 [00:22:50] Norm:  
 Charlie from Pacific Rim
@@ -815,7 +815,7 @@ That Speed that he shoots through him to get the bad guy. Because Keanu makes th
 Anyway, Point Break. So whenever I think of Point Break, I think of this wonderful satirical magazine from the '80s called Spy Magazine, super super important magazine. What
 
 [00:24:44] Norm:  
-it's Gary.
+It's Gary.
 
 [00:24:45] Adam:  
 Gary Busey is in
@@ -839,7 +839,7 @@ He asks for the sandwiches.
 Wow,
 
 [00:24:50] Norm:  
-two of them.
+Two of them.
 
 [00:24:51] Adam:  
 Wow,
@@ -881,7 +881,7 @@ Seen it twice,
 Really
 
 [00:25:46] Norm:  
-fantastic. Small they do it at the DNA Lounge in San Francisco. The L A. shows, the San Francisco shows.
+Fantastic. Small they do it at the DNA Lounge in San Francisco. The L A. shows, the San Francisco shows.
 
 [00:25:53] Adam:  
 You let me know next time.
@@ -893,7 +893,7 @@ I will absolutely. Totally. There is audience interaction. They take someone fro
 That's right. I heard about this. I think we've talked about this. Oh my
 
 [00:26:02] Will:  
-god! This is the role I was born to play.
+God! This is the role I was born to play.
 
 [00:26:04] Norm:  
 It's very simple, and it's yeah, it's really well done.

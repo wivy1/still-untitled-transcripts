@@ -1193,7 +1193,7 @@ She is fantastic.
 Well, fantastic. And I totally get what you mean with the mold. The
 
 [00:27:28] Adam:  
-look. I mean, I'm quite sure that if you met any of these people in person, you'd be like, " Oh my god, I just can't even look at them. Like the light shining from their face is just blinding me. I mean, you know, these are these are not human people.
+Look. I mean, I'm quite sure that if you met any of these people in person, you'd be like, " Oh my god, I just can't even look at them. Like the light shining from their face is just blinding me. I mean, you know, these are these are not human people.
 
 [00:27:38] Norm:  
 You’re saying they’re attractive people.

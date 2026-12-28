@@ -95,7 +95,7 @@ Well, there's some missing sequences. There's like a fair amount of missing time
 Yeah,
 
 [00:02:11] Will:  
-between like Jules and Marvin and the Wolf.
+Between like Jules and Marvin and the Wolf.
 
 [00:02:16] Adam:  
 Yeah, I can't quite remember. And the breakfast.
@@ -149,7 +149,7 @@ Oh, it is every bit as complex in a storytelling way as Pulp Fiction was.
 Oh yeah,
 
 [00:03:50] Will:  
-but it's you don't notice the first let's say time or two you watch it.
+But it's you don't notice the first let's say time or two you watch it.
 
 [00:03:53] Adam:  
 But there's this point at which, in the middle of like the triple cross, Ordell just closes his. He's like, " Why did that happen? Why did that happen?" And he closes his eyes and he opens it up and he goes, " Is that Jackie Brown?" And you're like, " Oh man, he's smarter than I thought he was. This is scary." That stuff is great. Pam Grier is amazing. Robert Forster. I mean, I want to tell you, Jackie Brown is a masterpiece. I say that about a lot of things, but really, I'm usually right.
@@ -218,10 +218,10 @@ Yeah, but it doesn't include. So Kill Bill Part One includes a surprise. Kill Bi
 - the call from the French, yeah, from
 
 [00:06:15] Adam:  
-from Bill
+From Bill
 
 [00:06:15] Will:  
-to Sophie, Sophie, right after she's had her arm chopped off.
+To Sophie, Sophie, right after she's had her arm chopped off.
 
 [00:06:19] Adam:  
 But the whole damn affair doesn't reveal that until Beatrix, Beatrix,
@@ -233,7 +233,7 @@ Beatrix,
 Beatrix, Beatrix, Beatrix runs, bursts through the door in Salinas, in the hotel in Salinas, and so
 
 [00:06:34] Will:  
-oh man,
+Oh man,
 
 [00:06:35] Adam:  
 yeah, so you're hit with the weight of that all at once. You don't spend the second half of the movie knowing the daughter's alive. No, I mean I already knew the daughter was alive, but I will tell you from a filmic standpoint, it's a much more powerful thing all at once.
@@ -251,7 +251,7 @@ You can't. You can't beat Kill Bill.
 I know. Yeah, it's wonderful, wonderful, wonderful,
 
 [00:07:12] Will:  
-wonderful. Let's do a next one. Next question.
+Wonderful. Let's do a next one. Next question.
 
 [00:07:15] Adam:  
 Okay.
@@ -302,7 +302,7 @@ That's cool.
 It's other than that, it's kind of like a bunch of small cosmeticy stuff. The there's more contextual information. So the one thing that they did that I really like is they brought back. Remember the old slide in from the like when you're on the home screen and you went left one. There's a search window. That page is back, and it has stuff like the most frequently contacted. It has
 
 [00:09:04] Adam:  
-that's very useful feature to me.
+That's very useful feature to me.
 
 [00:09:06] Will:  
 Yeah, it's because like there's six people that I talk to all the time. Yeah, it also has like your next appointment and that kind of stuff, and maybe restaurants around you or movies around you. It seems like that might be getting smarter based on how I use the device, and it seems like it'd be more useful on the phone than it is probably on the tablet. I haven't put it on the phone yet.
@@ -356,7 +356,7 @@ I've talked about this on the podcast before. I'm very clear that if you ask for
 Well, you are like Norm and I get a little tiny taste of this, especially if we go to cons and stuff like that where we're more recognizable. But it seems like the neighborhood that you live in is very Kind of generally accommodating, like oh yeah, yeah. People are just - it's just like you're part of the background fixture of the neighborhood now,
 
 [00:11:11] Adam:  
-and I am, and people are really chill, and that's that - that's fine in this neighborhood. Look, I'm a fanboy myself and I - I almost and I've told this story too, but I remember almost every time I'm meeting someone to whom I'm very important, and they're telling me about it. Is I remember meeting Peter Gabriel when I was like 24, and there are he was so crazy important to me. I remember every second of like the 98 seconds we were talking, and you know I bought all of his albums, and that was an important interaction to me, and I'm interested in making the interaction good with a fan. The thing I want them they I enjoy a very nice life because of the fans, and I this is the least I can do is is be nice. So there is sometimes an unspoken. Desire from the person you're meeting to achieve in the fastest way possible some kind of deep connection, and that becomes difficult to manage sometimes because it's not necessarily going to happen. But at the same time I really appreciate that the show we made has resonance, and it had resonance for you. And you want to tell me about that. I definitely, I really, really, genuinely appreciate hearing about that.
+And I am, and people are really chill, and that's that - that's fine in this neighborhood. Look, I'm a fanboy myself and I - I almost and I've told this story too, but I remember almost every time I'm meeting someone to whom I'm very important, and they're telling me about it. Is I remember meeting Peter Gabriel when I was like 24, and there are he was so crazy important to me. I remember every second of like the 98 seconds we were talking, and you know I bought all of his albums, and that was an important interaction to me, and I'm interested in making the interaction good with a fan. The thing I want them they I enjoy a very nice life because of the fans, and I this is the least I can do is is be nice. So there is sometimes an unspoken. Desire from the person you're meeting to achieve in the fastest way possible some kind of deep connection, and that becomes difficult to manage sometimes because it's not necessarily going to happen. But at the same time I really appreciate that the show we made has resonance, and it had resonance for you. And you want to tell me about that. I definitely, I really, really, genuinely appreciate hearing about that.
 
 [00:12:33] Will:  
 The thing that I love well, two things you said a long time ago, I think on the podcast even about meeting somebody that you were really excited to meet, and then you started talking, and you realized that they were also equally excited to meet you, and all awkwardness melted away.
@@ -374,13 +374,13 @@ You know,
 He's very -
 
 [00:12:51] Adam:  
-so he says this in the interview. He goes, " It's very ridiculous that you're interviewing me and not the other way around." He says, " I'm a much bigger fan of you than you are of me," which I don't think is true, Jason.
+So he says this in the interview. He goes, " It's very ridiculous that you're interviewing me and not the other way around." He says, " I'm a much bigger fan of you than you are of me," which I don't think is true, Jason.
 
 [00:13:01] Will:  
 Yeah,
 
 [00:13:01] Adam:  
-but it's incredibly sweet, and you're right that when the mutuals admiration society makes all that tension go away.
+But it's incredibly sweet, and you're right that when the mutuals admiration society makes all that tension go away.
 
 [00:13:07] Will:  
 But even when you go up and meet someone. Who doesn't know you? Which happens to me still,
@@ -428,7 +428,7 @@ Right?
 But it ended up being a good conversational gambit,
 
 [00:15:17] Adam:  
-and that is actually I often if I am I was at a cocktail party a couple days ago, a little barbecue, and almost most of the people at the party didn't know who I was.
+And that is actually I often if I am I was at a cocktail party a couple days ago, a little barbecue, and almost most of the people at the party didn't know who I was.
 
 [00:15:30] Will:  
 Oh, that's got to be super fun.
@@ -452,7 +452,7 @@ There was a wonderful essay on politeness that came out about a year and a half 
 Okay,
 
 [00:16:23] Adam:  
-because everyone's job is hard.
+Because everyone's job is hard.
 
 [00:16:25] Will:  
 Yeah,
@@ -467,7 +467,7 @@ That sounds awful. That sounds like a living hell.
 And he said that sounds really hard. And she was like, " It is." He watched her light up and tell him for like 20 minutes all the difficulties of her job. And when they were done, she was like, " I really appreciated meeting you. That's
 
 [00:16:52] Will:  
-lovely.
+Lovely.
 
 [00:16:52] Adam:  
 Have a wonderful experience." Yeah.
@@ -515,10 +515,10 @@ He writes the most delightful prose.
 Okay,
 
 [00:17:40] Will:  
-it's just beautiful
+It's just beautiful
 
 [00:17:40] Adam:  
-because he also has one of the loveliest voices in literature.
+Because he also has one of the loveliest voices in literature.
 
 [00:17:44] Will:  
 Oh yeah.
@@ -533,7 +533,7 @@ Kind of a deep, rumbly.
 Very yeah, it's a movie voice, a movie announcer voice,
 
 [00:18:06] Will:  
-kind of yeah. That's kind of underselling it, though.
+Kind of yeah. That's kind of underselling it, though.
 
 [00:18:08] Adam:  
 It is.
@@ -545,7 +545,7 @@ Yeah, it's very multi. Yeah, he's a he's the kind of I imagine that he tells won
 And speaking of w00tstock-friendly authors, I just finished The Android's Dream by Scalzi. Is it
 
 [00:18:21] Will:  
-not the best?
+Not the best?
 
 [00:18:22] Adam:  
 It's very very enjoyable.
@@ -572,7 +572,7 @@ Well, maybe it was Neal Stephenson with.
 I think Seveneves
 
 [00:18:43] Adam:  
-maybe. And then I jumped into Scalzi with both feet because Redshirts just looked too exciting. And as soon as I read that, I was like, " Gotta read more of this."
+Maybe. And then I jumped into Scalzi with both feet because Redshirts just looked too exciting. And as soon as I read that, I was like, " Gotta read more of this."
 
 [00:18:50] Will:  
 Did you? Is Android's Dream the one that starts with the description of the extreme improbability of complete solar eclipses?
@@ -581,13 +581,13 @@ Did you? Is Android's Dream the one that starts with the description of the extr
 No,
 
 [00:18:59] Will:  
-that must be Agent to the Stars. Agent to the Stars is another Scalzi book about an alien race that is unpleasant looking by human standards, who comes to L.A. and gets an Ari Gold type character to be their agent,
+That must be Agent to the Stars. Agent to the Stars is another Scalzi book about an alien race that is unpleasant looking by human standards, who comes to L.A. and gets an Ari Gold type character to be their agent,
 
 [00:19:14] Adam:  
 Yeah,
 
 [00:19:14] Will:  
-to slowly seed humanity to make them ready for first encounter through pop culture.
+To slowly seed humanity to make them ready for first encounter through pop culture.
 
 [00:19:19] Adam:  
 Oh, nice!
@@ -599,7 +599,7 @@ And it leads with solar eclipses are a tourist stop for aliens in the world beca
 Ah,
 
 [00:19:36] Will:  
-and yeah.
+And yeah.
 
 [00:19:37] Adam:  
 Oh, nifty!
@@ -611,7 +611,7 @@ Right, right, right. Yeah, it's a good. It's the kind of thing you don't think a
 Yeah, okay,
 
 [00:19:43] Will:  
-tiny blue dot. Who knew? You should read King Killer. They are.
+Tiny blue dot. Who knew? You should read King Killer. They are.
 
 [00:19:46] Adam:  
 I'm going out to buy it after this because I was going to go out and get some more Scalzi books, and I'll pick that up.
@@ -632,7 +632,7 @@ We were going to have Scalzi on here, but I screwed up the schedule.
 Yes,
 
 [00:20:38] Adam:  
-we got to have some more authors on this podcast
+We got to have some more authors on this podcast
 
 [00:20:41] Will:  
 . And then I think that's it for questions.
@@ -659,10 +659,10 @@ Nothing people love more. We talk about the price of housing in San Francisco, w
 Median price of one bedroom in San Francisco is now what do you say
 
 [00:21:04] Will:  
-thirty five thirty
+Thirty five thirty
 
 [00:21:05] Adam:  
-thirty for a month thirty.
+Thirty for a month thirty.
 
 [00:21:08] Will:  
 I've stayed in hotels that cost less than that for a month.
@@ -698,7 +698,7 @@ Oh my god, that's insane.
 Yeah,
 
 [00:21:40] Adam:  
-that's crazy talk. But wait, there was
+That's crazy talk. But wait, there was
 
 [00:21:41] Will:  
 Scott Martin asked how we got how you guys got involved with us.
@@ -983,7 +983,7 @@ So I when I saw him we were at his party at Comic Con
 Yeah
 
 [00:27:45] Will:  
-and I saw him and it was really all I could do to be like man I'm really glad you're doing the Muppets don't fuck it up or I will come for you.
+And I saw him and it was really all I could do to be like man I'm really glad you're doing the Muppets don't fuck it up or I will come for you.
 
 [00:27:52] Adam:  
 Okay. Don't worry he knows and yeah Bill has the Bill has I love Bill he's a good friend and Bill actually said one of my favorite phrases ever about my dog Huxley who I've talked about endlessly Huxley is a reincarnated Rinpoche I'm convinced of it he's here to teach us about unconditional love and. Yeah, as Bill Prady said to me one day, Huxley is the answer to the question, " Who's a good doggy?"
@@ -1064,7 +1064,7 @@ Who was terrific and got an amazing voice. And his whole band were huge fans of 
 Yeah,
 
 [00:32:22] Adam:  
-adjust all the speakers too. We watched most of the show there, and then we went backstage again to watch Billy sing the last few songs, like
+Adjust all the speakers too. We watched most of the show there, and then we went backstage again to watch Billy sing the last few songs, like
 
 [00:32:32] Will:  
 What's the big close?
@@ -1082,7 +1082,7 @@ like his. He is touring once a week, so he's taking really good care of his voic
 So I've seen two shows there. I saw Green Day,
 
 [00:33:33] Adam:  
-yeah,
+Yeah,
 
 [00:33:33] Will:  
 on American Idiot, I think. Yeah, I went thinking, oh, it's Green Day. I saw them in college in bars in my college. No, I'm going to go see some. And then it was a bunch of 14 year old girls, and Billy was jamming his hand down his pants, just like always.
@@ -1106,7 +1106,7 @@ I will tell you that also. Billy's whole crew, all from New York, as I grew up i
 Yeah,
 
 [00:34:14] Adam:  
-and they were just sweethearts.
+And they were just sweethearts.
 
 [00:34:18] Will:  
 You got kind of an accent there.
@@ -1121,7 +1121,7 @@ Still Untitled. It's for kids.
 You can bleep that part out. It was great. It was a wonderful show. Wonderful night. I'm talking about Billy Joel. Yeah. So
 
 [00:34:38] Will:  
-excellent.
+Excellent.
 
 [00:34:39] Adam:  
 Let's end there. Hey, also. Billy and his band are the house band at Madison Square Garden.
@@ -1226,4 +1226,4 @@ Exactly. Hey, and on that note, yeah, favor our podcast, and we'll see you guys 
 Bye,
 
 [00:36:53] Adam:  
-bye.
+Bye.

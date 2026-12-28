@@ -845,10 +845,10 @@ But I thought that all the I thought that the great Avengers initiative, not the
 Well, Iron Man was a slow burner. The studio didn't think it was a low,
 
 [00:21:16] Norm:  
-low. Oh yeah, Iron Man was low budget by
+Low. Oh yeah, Iron Man was low budget by
 
 [00:21:18] Adam:  
-standards.
+Standards.
 
 [00:21:18] Norm:  
 Low run, a Batman, right? When you when they first pitch Iron Man before Jon Favreau got was involved, the studio pitch was a billionaire who at night fights crime in a suit of armor, which is Batman,
@@ -1088,7 +1088,7 @@ Oh wow!
 She's the
 
 [00:27:03] Will:  
-companion. Yeah, the companion.
+Companion. Yeah, the companion.
 
 [00:27:04] Adam:  
 Wow!
@@ -1151,7 +1151,7 @@ Mirkwood elves.
 No, the
 
 [00:27:55] Adam:  
-woodland. Yeah,
+Woodland. Yeah,
 
 [00:27:56] Norm:  
 But he was in Pushing Daisies. He was in The Fall. But great, great makeup.

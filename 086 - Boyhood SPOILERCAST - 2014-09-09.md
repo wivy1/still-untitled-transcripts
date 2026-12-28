@@ -704,7 +704,7 @@ And apparently shot this is a rumor, but apparently shot some test footage with 
 Oh my god, that would be amazing for AI,
 
 [00:15:59] Adam:  
-right?
+Right?
 
 [00:15:59] Norm:  
 As an acting challenge,

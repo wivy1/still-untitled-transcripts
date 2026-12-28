@@ -494,7 +494,7 @@ and they're making them in China or something like that. I feel like the whole c
 And they don't call it as long as they don't infringe on that trademark, you know, the brand Avengers, and they call you know
 
 [00:16:05] Will:  
-superhero. They call it superhero mobile.
+Superhero. They call it superhero mobile.
 
 [00:16:07] Norm:  
 Superhero mobile. This something also happens with comic book artists,
@@ -635,7 +635,7 @@ Yeah.
 Anyway,
 
 [00:19:54] Adam:  
-bastards.
+Bastards.
 
 [00:19:55] Will:  
 That's it.

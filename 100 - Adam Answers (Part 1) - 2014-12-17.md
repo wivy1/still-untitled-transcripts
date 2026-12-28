@@ -14,7 +14,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:12] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:13] Will:  
 I didn't sleep very well last night, guys.
@@ -107,7 +107,7 @@ I think it was a lie.
 No, I what kills you with babies is the focus. It's the you can't ever relax your focus, and you must be engaged with them constantly. And that's not just because they're trying to kill themselves all the time, but it's also because which they are right. Why can't Mister Pen and Mister Socket be friends? But it's also because that's how they develop, right? That's how they build their self,
 
 [00:02:21] Will:  
-right? Constantly challenging the world,
+Right? Constantly challenging the world,
 
 [00:02:22] Adam:  
 yeah, and also with your love and your empathy with them, right? But so I would work at ILM. Yeah, I got hired at ILM just just around the time the boys were born, and so I'd work from probably I'd leave the house at I guess eight 7:45, be back home by six 6:15, and then I would take the boys from then until the morning.
@@ -161,7 +161,7 @@ Like she goes. She knows the drill. She sits down. She gets some puffs. We put o
 That's great.
 
 [00:03:41] Will:  
-and it makes that part of our lives civilized. Still,
+And it makes that part of our lives civilized. Still,
 
 [00:04:06] Adam:  
 it's important. It's like when you see the house where it's like, " Don't ring the doorbell." There's a baby in here. I think, oh, you're doing it. Like I recognize everybody's situation is different, and I don't want to say I'm judging you. I'm just saying
@@ -176,7 +176,7 @@ No, I'm just saying if you want, you need to prepare for what you're willing to 
 Yes, yes,
 
 [00:04:22] Adam:  
-because things could get nasty.
+Because things could get nasty.
 
 [00:04:24] Will:  
 And if you have to snip the wires on the doorbell, probably. I mean, just as a testament to how, and we'll move on to the real topic in two seconds. We have a dog who barks. We live in a small house on a small lot, and she's protective of an area that is larger than the area that we own. Yes, and it encompasses the sidewalk. So whenever a kid skateboards down the sidewalk and she hears it, she flips out and starts barking. She did that the entire time my wife was pregnant, and when she was born and came home, she does she doesn't flinch as a result of the dog barking. Like it doesn't affect her. She doesn't wake up.
@@ -281,7 +281,7 @@ Oh yeah, you could hold them both with one arm. They were
 Oh my goodness
 
 [00:06:27] Adam:  
-about this big swaddled.
+About this big swaddled.
 
 [00:06:31] Will:  
 Do you ever look at them?
@@ -293,7 +293,7 @@ I've eaten burritos nearly as big as Thing One.
 Do you ever look at them now and think you know
 
 [00:06:39] Adam:  
-all the time.
+All the time.
 
 [00:06:39] Will:  
 Little bastards? No, no, no.
@@ -308,7 +308,7 @@ No. I think about that all the time. I mean, that the I I I have growing up in t
 Okay,
 
 [00:06:57] Will:  
-somewhere in there.
+Somewhere in there.
 
 [00:06:57] Adam:  
 So I had the Canon Sure Shot in '99 when it first came out. Yeah. Okay. And I took crap tons of photos with that, and then I got the Rebel. So I've got probably 10,000 photos of the boys over the years. Maybe not 10,000.
@@ -428,7 +428,7 @@ It's more for cardboard.
 Yeah,
 
 [00:11:01] Norm:  
-and it's cheap and easily available.
+And it's cheap and easily available.
 
 [00:11:02] Adam:  
 It hot glues together beautifully. Crazy glues together beautifully. Don't use Elmer's glue on it; it would be useless. And you can sample sizes and proportions with it before you start cutting expensive materials. So I'm a big fan of prototyping. At Industrial Light and Magic, we prototype everything before we built it. It allowed us to understand everything from the volumes that we'd be dealing with to whether or not we'd need new machinery to cut certain parts of it to understanding how to build the framework inside of it.
@@ -446,7 +446,7 @@ The thing I would say is that that transition from 2D to 3D that that uncooked m
 Yeah,
 
 [00:11:49] Will:  
-is just something that comes with practice and doing it a lot. I think.
+Is just something that comes with practice and doing it a lot. I think.
 
 [00:11:52] Adam:  
 Well, yes, and again, people are so often hamstrung by the " I want to build this in the right way," and they think
@@ -488,7 +488,7 @@ And it's that industrial look that the hardware store is going to be
 Exactly
 
 [00:14:35] Norm:  
-most of.
+Most of.
 
 [00:14:38] Will:  
 Well, and it's also something that gets used, so you can ding it up a little bit, weather it up nicely, it'll look good.
@@ -497,7 +497,7 @@ Well, and it's also something that gets used, so you can ding it up a little bit
 Absolutely,
 
 [00:14:38] Will:  
-that's a really good call.
+That's a really good call.
 
 [00:14:44] Adam:  
 It's really. I built a ghost trap. I've and it was an incredibly pleasurable one day project. It was very simple and very fun. And it, like I said, if you go search Ghostbusters forums, Ghostbuster props, Ghostbuster ghost trap plans or blueprints, you're going to find tons of stuff. Just make a folder, throw it in there. And you'll, you know, your only question will be, do you want to put lights inside? Right. Yeah. And there are actually people that sell full lighting kits for like $30 or $40.
@@ -512,7 +512,7 @@ It's true, but even still, a lot of people are gonna prefer that entry level. Pu
 Oh yeah,
 
 [00:15:26] Adam:  
-the little chaser in it, and your ghost trap looks totally like it's factory made.
+The little chaser in it, and your ghost trap looks totally like it's factory made.
 
 [00:15:32] Norm:  
 We did a video with Frank Ippolito, and for the people want to get into effects and want to learn materials, because that's something that Frank talks about all the time.
@@ -521,25 +521,25 @@ We did a video with Frank Ippolito, and for the people want to get into effects 
 Yes,
 
 [00:15:40] Norm:  
-learning so many different types of rubbers, silicones casting materials, molding materials, a simple mold of your hand, alginate mold of your hand, not expensive at all.
+Learning so many different types of rubbers, silicones casting materials, molding materials, a simple mold of your hand, alginate mold of your hand, not expensive at all.
 
 [00:15:50] Adam:  
 No,
 
 [00:15:51] Norm:  
-get something immediate.
+Get something immediate.
 
 [00:15:52] Adam:  
 Yeah,
 
 [00:15:52] Norm:  
-alginate. You get to work with silicone,
+Alginate. You get to work with silicone,
 
 [00:15:54] Will:  
-and then you get to paint it,
+And then you get to paint it,
 
 [00:15:54] Norm:  
-and you get to paint it.
+And you get to paint it.
 
 [00:15:54] Will:  
 Yeah.
@@ -611,7 +611,7 @@ Gary, I guess,
 Really, really, really great decisions. Abrams' decision to go to more practical effects
 
 [00:17:41] Norm:  
-and not as a token gesture.
+And not as a token gesture.
 
 [00:17:42] Adam:  
 No, not as a token gesture. There are big directors who love using practical effects: Guillermo del Toro, Peter Jackson, Jon Favreau. Unfortunately, the biggest problem is that model work is expensive, and frankly, it's a lot more expensive than CG. And there are a lot of reasons for that, but primarily, it's the fact that if you have a model shop with 10 people, you need at least like 4,000 or 5,000 square feet to accommodate them. You need 400 or 500 square feet to accommodate five CG artists. Right. It's those economies of scale are diabolical, and they existed at ILM. They exist for anybody. But as long as big JJ may actually bring in a movement of doing practical models. Look, we're at a stage where there are camera stabilization platforms that I think are going to usurp the Steadicam within the next three years.
@@ -659,7 +659,7 @@ Yeah,
 $6,000,
 
 [00:20:15] Will:  
-and they're only going to get cheaper.
+And they're only going to get cheaper.
 
 [00:20:16] Adam:  
 Yeah, for the record, a Steadicam, a used Steadicam starts at about $25,000 to $30,000, and new ones can be into the six figures.
@@ -677,7 +677,7 @@ So the camera moves the opposite path, and yada yada.
 Right.
 
 [00:20:55] Norm:  
-under control.
+Under control.
 
 [00:20:56] Will:  
 Yeah, but the robots that you use to do that now are available.
@@ -686,10 +686,10 @@ Yeah, but the robots that you use to do that now are available.
 You could potentially
 
 [00:21:02] Will:  
-make if
+Make if
 
 [00:21:02] Adam:  
-you can build a 3D printer, you could build a motion control platform.
+You can build a 3D printer, you could build a motion control platform.
 
 [00:21:05] Will:  
 Yeah.
@@ -764,13 +764,13 @@ So at that point, do they know how it's going to be used on screen?
 Well, so
 
 [00:25:36] Will:  
-because I mean,
+Because I mean,
 
 [00:25:36] Adam:  
-so Mike Elizalde told me that the one thing they had been told was, " It's not going to be raining when we're filming with this glove." And they arrive in - I don't think they shot in Scotland. I think they shot in Budapest or over there in Eastern Europe, somewhere. Of course, pouring rain for the entire sequence.
+So Mike Elizalde told me that the one thing they had been told was, " It's not going to be raining when we're filming with this glove." And they arrive in - I don't think they shot in Scotland. I think they shot in Budapest or over there in Eastern Europe, somewhere. Of course, pouring rain for the entire sequence.
 
 [00:25:54] Will:  
-soaking. Yeah.
+Soaking. Yeah.
 
 [00:25:56] Adam:  
 So the they are. You can look at close-up pictures of the glove, and you can see silicone around the motor contacts that they scrambled to waterproof this thing.
@@ -824,7 +824,7 @@ No, no, absolutely. I mean, but at the same time, at the time we were at a magaz
 Yeah. And that's a great way to actually. It's a great internship. Is a great way to build a farm team
 
 [00:29:13] Will:  
-in some industries. Definitely, like if you're a programmer and your intern has programming skills and could actually be making real, should just be paid.
+In some industries. Definitely, like if you're a programmer and your intern has programming skills and could actually be making real, should just be paid.
 
 [00:29:20] Adam:  
 Yeah.
@@ -938,7 +938,7 @@ Some of these questions were a while ago. Yeah. I mean, we can cut it if you don
 No, no, no, no. I think that's totally reasonable to talk about. I mean. We're still talking about a dying industry. But if you're working in model shop in a model shop, and you're working with props and stuff for big movies,
 
 [00:34:06] Will:  
-any effects house really,
+Any effects house really,
 
 [00:34:07] Adam:  
 Right? Any effects house. The fact is, is that if you are going to want pictures of your work, you should get them. But no one should ever see you doing that, and those should never show up in the world.
@@ -974,7 +974,7 @@ Oh. I'm saying if you didn't take the photos, how would you? How would you?
 Because like, well, you could probably find screenshots or screen grabs and stuff like that to show to but
 
 [00:35:22] Will:  
-but that's not like unedited work.
+But that's not like unedited work.
 
 [00:35:25] Adam:  
 No, no, no, not at all. I mean, actually, during episode two, some pictures came out of the model shop, and it's like we could see what was going on in the model shop based on the picture that leaked out and know that it was someone we'd been working with, and it really upset us. Like, wow, that's someone within this community who took a picture of this room. I remember that day. I was working on this part of that model from Tipoca City, and some asshole took a picture, yeah, and put it out there. And I don't think it was one of the ILM modelers either. I think it might have been some somebody from another department coming through. Right. But still, it felt a little like a violation. Yeah. I mean, so that falls in the category of like what you're.
@@ -992,7 +992,7 @@ None the wiser.
 Yeah, I'm not. I'm not hurting anyone because I trust myself. Now, that is a terrible attitude to go and promote out in the world because it could be misused in all sorts of different ways. Right. You know,
 
 [00:36:44] Will:  
-especially in the leaky digital age.
+Especially in the leaky digital age.
 
 [00:36:45] Adam:  
 Yes.
@@ -1046,16 +1046,16 @@ Well, I think that'll do it for us today.
 Wow,
 
 [00:38:28] Will:  
-we have lots of questions left, so we're gonna do another episode
+We have lots of questions left, so we're gonna do another episode
 
 [00:38:30] Adam:  
-next week.
+Next week.
 
 [00:38:31] Will:  
 Next week,
 
 [00:38:32] Adam:  
-excellent. Or in our reality, 10 minutes from now.
+Excellent. Or in our reality, 10 minutes from now.
 
 [00:38:35] Will:  
 Yeah, five minutes from now. If you like the podcast, always reviews feedback on iTunes. The best thing you can do to help the podcast is to subscribe on iTunes.

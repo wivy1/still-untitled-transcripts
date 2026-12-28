@@ -431,7 +431,7 @@ I thought it was. I agree. I thought it was beautiful. I thought the actress tha
 she was so good,
 
 [00:09:37] Adam:  
-transcendent. I thought she was incredible.
+Transcendent. I thought she was incredible.
 
 [00:09:39] Unknown speaker:  
 John Lithgow. John Lithgow.

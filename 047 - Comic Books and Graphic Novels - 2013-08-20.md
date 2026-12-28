@@ -1229,7 +1229,7 @@ Yeah, And he's annoyingly prolific and
 Yeah, I mean,
 
 [00:30:08] Adam:  
-ridiculous. Short stories.
+Ridiculous. Short stories.
 
 [00:30:10] Norm:  
 Long stories.
@@ -1406,7 +1406,7 @@ It's all a
 It's where he wakes up.
 
 [00:34:33] Adam:  
-dream. He wakes up with Suzanne Pleshette.
+Dream. He wakes up with Suzanne Pleshette.
 
 [00:34:35] Will:  
 Yeah.

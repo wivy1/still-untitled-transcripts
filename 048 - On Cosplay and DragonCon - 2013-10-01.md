@@ -470,7 +470,7 @@ Really cut it loose.
 Really, really kind of loose and
 
 [00:14:49] Adam:  
-friendly. It's the ultimate masquerade ball, and it lasts for almost a week.
+Friendly. It's the ultimate masquerade ball, and it lasts for almost a week.
 
 [00:14:53] Norm:  
 It's a party. It's like a Halloween party, but nonstop.

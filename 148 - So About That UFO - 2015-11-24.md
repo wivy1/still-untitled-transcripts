@@ -11,10 +11,10 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I am Adam,
 
 [00:00:50] Norm:  
-and I'm Norm,
+And I'm Norm,
 
 [00:00:51] Will:  
-and we have a fourth guest here today.
+And we have a fourth guest here today.
 
 [00:00:52] Adam:  
 We do,
@@ -143,22 +143,22 @@ Thank you for pulling back.
 So this past weekend, the internet went crazy over a sighting
 
 [00:04:12] Adam:  
-of a UFO.
+Of a UFO.
 
 [00:04:13] Norm:  
 Of what? I mean, and it was
 
 [00:04:15] Adam:  
-it was
+It was
 
 [00:04:15] Norm:  
-identified.
+Identified.
 
 [00:04:16] Adam:  
 It was unidentified,
 
 [00:04:17] Norm:  
-and it was an object.
+And it was an object.
 
 [00:04:18] Will:  
 All these things are true.
@@ -194,13 +194,13 @@ Before we go to this, I want to shout. Shout out to Phil Plait because when some
 Yeah, Phil. Phil is an amazing and wonderful man. He's a friend of Tested. He's a really good old friend of mine. He is a wonderful writer, blogger, internet celebrity, father, husband,
 
 [00:05:16] Will:  
-dude,
+Dude,
 
 [00:05:17] Adam:  
-smart dude.
+Smart dude.
 
 [00:05:17] Will:  
-goat farmer.
+Goat farmer.
 
 [00:05:18] Adam:  
 Around, what's that?
@@ -257,10 +257,10 @@ No kidding. Carl Zimmerman's great.
 Phil is up there with Phil, as far as I'm concerned, is right up there with Neil deGrasse Tyson as astrophysicist in chief, an important explainer of sky phenomena
 
 [00:06:01] Will:  
-and debunker of bunk,
+And debunker of bunk,
 
 [00:06:03] Adam:  
-debunker of bunk, but lover of mystery. Phil did an amazing talk at TAM a few years ago, talking about 10 things we don't know about the solar system. Really, really current things like we don't know what this mark on Venus is. We don't know why that moves in that way.
+Debunker of bunk, but lover of mystery. Phil did an amazing talk at TAM a few years ago, talking about 10 things we don't know about the solar system. Really, really current things like we don't know what this mark on Venus is. We don't know why that moves in that way.
 
 [00:06:18] Will:  
 We don't know anything about Venus. It turns out.
@@ -281,10 +281,10 @@ Absolutely.
 Anyway, so Phil had.
 
 [00:06:36] Norm:  
-people made up plenty of crap
+People made up plenty of crap
 
 [00:06:38] Will:  
-about this UFO.
+About this UFO.
 
 [00:06:40] Norm:  
 So you guys didn't see? I actually I saw.
@@ -296,7 +296,7 @@ Did you see it?
 I saw it was at about 6:20. I was driving over the Bay Bridge, going to the Hornet, the USS Hornet, for a birthday party, and we saw it was. It looked like a helicopter. I mean, looked as low as because the way it was moving across the sky. I mean, the thing you deduce is, while it's a really bright light, it looked like a spotlight,
 
 [00:06:59] Will:  
-right?
+Right?
 
 [00:06:59] Norm:  
 And the pace at which it was moving indicated that it must have been lower to the ground to me because it was moving so fast. Like, okay, it's not an airplane because airplanes move slow at this rate across the sky, from what I know.
@@ -314,16 +314,16 @@ Yeah, that was the weird because people in Southern California saw it too.
 Right, right, right. And then you are like, wait a minute,
 
 [00:07:38] Norm:  
-for not to be a localized thing was the strangest thing to have the record
+For not to be a localized thing was the strangest thing to have the record
 
 [00:07:42] Adam:  
-because it looked so local. to you.
+Because it looked so local. to you.
 
 [00:07:43] Norm:  
-it looked so local,
+It looked so local,
 
 [00:07:44] Adam:  
-fascinating,
+Fascinating,
 
 [00:07:45] Unknown speaker:  
 Huh?
@@ -365,7 +365,7 @@ If I can see something that people in Southern California can see, there is an e
 Of holy crap.
 
 [00:08:18] Will:  
-of the unusual and
+Of the unusual and
 
 [00:08:19] Norm:  
 There’s two two things going on possibly, right? One, which is it's high enough in the atmosphere that everyone can see it.
@@ -374,7 +374,7 @@ There’s two two things going on possibly, right? One, which is it's high enoug
 Yeah,
 
 [00:08:27] Norm:  
-which actually turned out to be the case, and so you either go to that or you go to there are two separate items that just happened at the same time.
+Which actually turned out to be the case, and so you either go to that or you go to there are two separate items that just happened at the same time.
 
 [00:08:34] Will:  
 Richard Dreyfuss is involved.
@@ -467,19 +467,19 @@ But there is a big mountain that blocks the city glow,
 Oh.
 
 [00:10:33] Will:  
-and when you go out and you take the 20 minutes and let your eyes actually adjust,
+And when you go out and you take the 20 minutes and let your eyes actually adjust,
 
 [00:10:36] Adam:  
 Yeah.
 
 [00:10:36] Will:  
-you can see it’s like those long... It’s like those pictures, you know, the long exposure pictures that people take at night, except for you see it with your eyeballs,
+You can see it’s like those long... It’s like those pictures, you know, the long exposure pictures that people take at night, except for you see it with your eyeballs,
 
 [00:10:43] Adam:  
 Oh, crazy.
 
 [00:10:43] Will:  
-and it's amazing.
+And it's amazing.
 
 [00:10:44] Adam:  
 That sounds incredible.
@@ -563,7 +563,7 @@ Yep.
 The Dyson sphere around the star that's 100, 1,100, 1,500 light years away -
 
 [00:12:01] Adam:  
-the potential Dyson sphere.
+The potential Dyson sphere.
 
 [00:12:02] Will:  
 Like you know, this is small scale because millions of people couldn't see it at the same time. Yeah. But for the people who read that news, the idea that Kepler found a star that randomly 20% of its light is blocked -
@@ -572,7 +572,7 @@ Like you know, this is small scale because millions of people couldn't see it at
 Yeah -
 
 [00:12:15] Will:  
-people are like, " Huh?
+People are like, " Huh?
 
 [00:12:16] Adam:  
 What the?
@@ -611,7 +611,7 @@ I have no.
 I mean, because when I think Syfy, I don't think deep thought-provoking science fiction. I think flying tornadoes and sharks, yeah,
 
 [00:12:59] Adam:  
-and tornado sharks.
+And tornado sharks.
 
 [00:13:00] Will:  
 Yeah, tornado sharks.
@@ -683,7 +683,7 @@ Remember when she blew up the apartment building? That was amazing. Appointment.
 Yeah.
 
 [00:14:24] Will:  
-and like literally everybody would watch. One like this was the very end of that. Like the Seinfeld friends years were kind of the high water mark of the last.
+And like literally everybody would watch. One like this was the very end of that. Like the Seinfeld friends years were kind of the high water mark of the last.
 
 [00:14:34] Adam:  
 Oh yeah,
@@ -722,7 +722,7 @@ Well, yeah, I mean. And this is, I think, a universal feeling among older people
 We did duck and covers, yeah.
 
 [00:15:58] Adam:  
-running into the coat closet and getting on our hands and knees as if that would help in any way.
+Running into the coat closet and getting on our hands and knees as if that would help in any way.
 
 [00:16:02] Will:  
 We would all get in the hallway in the center of center building away from glass windows, and they duck and cover us, and we'd stay there for like 45 minutes sometimes.
@@ -779,7 +779,7 @@ Yeah, of course,
 Like you do as a teenager
 
 [00:17:28] Will:  
-until the American flag flies.
+Until the American flag flies.
 
 [00:17:31] Adam:  
 And back then, late at night, you could watch Evening at the Improv. So I remember seeing a 19-year-old Jim Carrey in his early, early, early stand-up and stuff like that. But I remember one comedian, had a joke. Where she asked a kid, " She oh, you're a kid in the audience. Hey, how old are you? 14. 14, huh? Wow, that means by the time you're 16, you'll be dead." And the point of her joke, I feel like I've said this on the podcast.
@@ -836,7 +836,7 @@ Yeah, it'd be fascinating to look at some of the saturation metrics of traffic a
 Well, they do that with earthquakes,
 
 [00:19:37] Norm:  
-and that was the real government test.
+And that was the real government test.
 
 [00:19:41] Adam:  
 There you go. I think a good conspiracy theory is a way to end it. Next week, we find out that tinfoil hats help focus the government's mind control rays rather than eliminate them.

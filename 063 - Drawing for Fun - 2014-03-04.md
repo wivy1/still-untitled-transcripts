@@ -8,7 +8,7 @@ Episode URL: https://www.youtube.com/watch?v=fwM1wYjqiDw
 Oh yeah,
 
 [00:00:00] Will:  
-drawing. Welcome to Still Untitled, the Adam Savage Project. I am Will.
+Drawing. Welcome to Still Untitled, the Adam Savage Project. I am Will.
 
 [00:00:09] Adam:  
 I am Adam,
@@ -440,13 +440,13 @@ GIF. GIF.
 Purpose of language is communication.
 
 [00:07:25] Will:  
-is it a giraffe?
+Is it a giraffe?
 
 [00:07:25] Adam:  
 If people understand what I mean,
 
 [00:07:25] Will:  
-is it a giraffe?
+Is it a giraffe?
 
 [00:07:48] Adam:  
 Don't.

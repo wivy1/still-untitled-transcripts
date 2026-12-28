@@ -995,7 +995,7 @@ It's really true. You work. You'll work for some absolute nut jobs, but later on
 Yeah, good
 
 [00:31:27] Norm:  
-stories.
+Stories.
 
 [00:31:28] Adam:  
 Yeah, yeah, totally. I worked for this theater company out here called George Coates Performance Works, which was really an amazing, amazing experience. And George Coates is still around. He's a total nut job. I mean, was like as a director crazy, but also incredibly visionary.

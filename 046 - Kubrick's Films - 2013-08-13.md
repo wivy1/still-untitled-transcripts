@@ -1124,7 +1124,7 @@ Yeah,
 And the actors had to learn to move laterally to the camera lens rather than
 
 [00:27:29] Norm:  
-forward.
+Forward.
 
 [00:27:29] Adam:  
 In and out.
@@ -1223,7 +1223,7 @@ It's linear, but then there are the little passageways
 Cut
 
 [00:30:22] Adam:  
-through. So I'm very interested to see what they'll do at other places to lay it out because each one engenders a different way of looking at the material.
+Through. So I'm very interested to see what they'll do at other places to lay it out because each one engenders a different way of looking at the material.
 
 [00:30:30] Will:  
 I didn't get to go unfortunately, but what were you able to see there?

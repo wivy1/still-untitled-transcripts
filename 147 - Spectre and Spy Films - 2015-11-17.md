@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:28] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:30] Adam:  
 Oh, wait a second. Okay, cool. I’m - sorry, I just got some text.
@@ -38,7 +38,7 @@ Yeah,
 She's won.
 
 [00:01:52] Will:  
-such a bad idea.
+Such a bad idea.
 
 [00:01:53] Adam:  
 So One of my favorite X Files episodes ever is the one where Mulder finds a genie who grants three wishes. Oh. Have you ever seen this one?
@@ -65,10 +65,10 @@ So she does, and he's like rotting and yellow because of the powder that Scully 
 Oh my god,
 
 [00:03:25] Norm:  
-that's
+That's
 
 [00:03:25] Will:  
-terrible! Awesome. That show, it's funny that I started, I watched some of those episodes because Kumail from Silicon Valley does an X Files rewatch podcast. It's great, highly recommended. He only I think they're only watching good episodes.
+Terrible! Awesome. That show, it's funny that I started, I watched some of those episodes because Kumail from Silicon Valley does an X Files rewatch podcast. It's great, highly recommended. He only I think they're only watching good episodes.
 
 [00:03:39] Adam:  
 Okay.
@@ -95,13 +95,13 @@ I love Krycek.
 Oh, the characters were great, yeah, but it never kind of went anywhere because it seemed like lost. Where they kind of got started and they were like, " Right, right. Well, what the hell are we going to do with this? We got to just keep it rolling." Yeah,
 
 [00:04:03] Norm:  
-back then it was also 26, 24 to 26 episodes
+Back then it was also 26, 24 to 26 episodes
 
 [00:04:06] Will:  
 Yeah.
 
 [00:04:06] Norm:  
-season. That's a lot of stories.
+Season. That's a lot of stories.
 
 [00:04:08] Adam:  
 A lot to cover.
@@ -113,7 +113,7 @@ But the capsule episodes, especially the ones where they had, where they were li
 Yeah,
 
 [00:04:27] Will:  
-are so good. Yeah,
+Are so good. Yeah,
 
 [00:04:30] Adam:  
 I think my all time favorite, and when Vince Gilligan visited us on the set, I talked specifically about this one.
@@ -128,7 +128,7 @@ Is one of the best episodes is the I think it's the penultimate season, and it's
 Where the one where
 
 [00:04:45] Adam:  
-each cut is in each commercial, each span of the episode between commercial breaks is a single shot.
+Each cut is in each commercial, each span of the episode between commercial breaks is a single shot.
 
 [00:04:49] Will:  
 Yes, We talked about this. incredibly high concept for yeah.
@@ -173,10 +173,10 @@ Now, now we all not all of us have the same time availability to watch all the s
 Oh, which you've seen,
 
 [00:05:50] Norm:  
-which I've seen,
+Which I've seen,
 
 [00:05:51] Adam:  
-which I have, which neither of us have seen,
+Which I have, which neither of us have seen,
 
 [00:05:52] Norm:  
 neither of you guys, have seen. I'm going to try this, and I want to talk about spy movies in a broader sense because there have been a lot of spy movies this year. But can I talk about Spectre in a way to not talk about Spectre?
@@ -218,7 +218,7 @@ Yeah, I’ve watched All the trailers for Spectre.
 Okay,
 
 [00:06:17] Adam:  
-and I was very excited.
+And I was very excited.
 
 [00:06:19] Norm:  
 Yes, here. Let me think. I'm going to describe the movie I wanted to see.
@@ -227,16 +227,16 @@ Yes, here. Let me think. I'm going to describe the movie I wanted to see.
 Yes,
 
 [00:06:26] Norm:  
-and then tell you at the end they did none of that.
+And then tell you at the end they did none of that.
 
 [00:06:28] Will:  
 Okay,
 
 [00:06:30] Norm:  
-as a way to review the movie,
+As a way to review the movie,
 
 [00:06:30] Will:  
-so you're giving us the negative space review of Spectre.
+So you're giving us the negative space review of Spectre.
 
 [00:06:33] Adam:  
 So we're thinking that we're... May I hazard a guess?
@@ -248,7 +248,7 @@ So instead of talking about what the movie is,
 Right,
 
 [00:06:40] Norm:  
-which would technically spoil the movie,
+Which would technically spoil the movie,
 
 [00:06:42] Adam:  
 Talk about what it's not,
@@ -275,16 +275,16 @@ I'm going to presume people out there have seen at least the trailer for Spectre
 He has to be Blumfeld, right? We had an illegal international
 
 [00:07:07] Norm:  
-cabal
+Cabal
 
 [00:07:07] Adam:  
-cabal in both the last Mission Impossible film
+Cabal in both the last Mission Impossible film
 
 [00:07:11] Norm:  
 Mm-hmm.
 
 [00:07:11] Adam:  
-and in Quantum of Solace, the Bond film that everyone would like to forget.
+And in Quantum of Solace, the Bond film that everyone would like to forget.
 
 [00:07:16] Will:  
 It was bad.
@@ -305,16 +305,16 @@ Right, they're a some type of relationship or something. But Spectre is an organ
 The ring thing, right?
 
 [00:07:56] Norm:  
-the ring. They had the villain from the end of the first Casino Royale, Mister White, which opened a great chase scene in Quantum, and they had the great opera scene where you have these cabal of the elite, the 1%, with their earbuds, and their and Bond gets to listen in. Like that sequence was great. And how do you kind of redo that and make the organization even more pervasive and powerful?
+The ring. They had the villain from the end of the first Casino Royale, Mister White, which opened a great chase scene in Quantum, and they had the great opera scene where you have these cabal of the elite, the 1%, with their earbuds, and their and Bond gets to listen in. Like that sequence was great. And how do you kind of redo that and make the organization even more pervasive and powerful?
 
 [00:08:20] Adam:  
 You hire Christoph Waltz,
 
 [00:08:21] Norm:  
-and you hire Christoph Waltz as someone with huge presence and an eerie persona, and a great exactly. He says,
+And you hire Christoph Waltz as someone with huge presence and an eerie persona, and a great exactly. He says,
 
 [00:08:27] Will:  
-but I mean the scene that the who was the villain in the in Sky Skyfall? It was
+But I mean the scene that the who was the villain in the in Sky Skyfall? It was
 
 [00:08:33] Norm:  
 Skyfall is Javier Bardem.
@@ -341,7 +341,7 @@ Right?
 Right, and that's why
 
 [00:09:00] Will:  
-which was also in Goldeneye.
+Which was also in Goldeneye.
 
 [00:09:03] Norm:  
 Just to be clear, right, and he was it was a personal vendetta, and his story was supposed to, or Daniel Craig's story, because he is abandoned also at some point, he's presumed dead in the beginning of the movie, and you should have seen Skyfall by now. I am sorry, yeah,
@@ -353,7 +353,7 @@ wow, that was a hard turn. Norm,
 Bardem's character and his animosity toward Judi Dench, M,
 
 [00:09:23] Will:  
-yeah,
+Yeah,
 
 [00:09:23] Norm:  
 is that this this matronly character? You know, the the relationship was that she abandoned him, and he tried to kill himself, and that's why he's disfigured.
@@ -374,19 +374,19 @@ Okay,
 Yeah, yeah, that's what I took.
 
 [00:09:47] Norm:  
-and I think I wanted, I
+And I think I wanted, I
 
 [00:09:49] Adam:  
 That was not something I realized.
 
 [00:09:49] Norm:  
-and I wanted that maybe a little more explicitly stated. Like maybe he was the Double O.
+And I wanted that maybe a little more explicitly stated. Like maybe he was the Double O.
 
 [00:09:53] Will:  
 It's a sibling rivalry thing,
 
 [00:09:54] Norm:  
-and so James Bond has like his own abandonment issues, and
+And so James Bond has like his own abandonment issues, and
 
 [00:09:59] Adam:  
 How does this apply to Spectre?
@@ -404,7 +404,7 @@ Inspector.
 That's like this is called the iPhone 6, the iPhone success,
 
 [00:10:11] Norm:  
-or no, the iPhone sucks ass.
+Or no, the iPhone sucks ass.
 
 [00:10:12] Adam:  
 Sucks ass.
@@ -479,7 +479,7 @@ That's in the middle.
 Oh, sorry, my bad. The thing. This is like this is
 
 [00:12:06] Adam:  
-like You’re - scratching my balls. Such a great bit.
+Like You’re - scratching my balls. Such a great bit.
 
 [00:12:09] Will:  
 Oh yeah.
@@ -611,13 +611,13 @@ He has a team, right? There's a whole bunch. Maybe a whole limited selection of 
 Yeah,
 
 [00:15:24] Norm:  
-tell their stories.
+Tell their stories.
 
 [00:15:26] Adam:  
 Yeah,
 
 [00:15:26] Norm:  
-or okay, let them help. Yeah, have him go to them for help,
+Or okay, let them help. Yeah, have him go to them for help,
 
 [00:15:29] Will:  
 or build a thing that you need four of them to complete instead of just like what's the threat that's so powerful that you need multiple double O's working together?
@@ -632,7 +632,7 @@ What does Felix show up?
 No,
 
 [00:15:45] Will:  
-ah, Felix was in Casino Royale, wasn't he?
+Ah, Felix was in Casino Royale, wasn't he?
 
 [00:15:48] Adam:  
 He was in Casino Royale and Quantum Solace.
@@ -848,7 +848,7 @@ I think on that note, anything else we want to you know talk about?
 Spy movies hold a very important place in my makeup. The very first prop I ever built, and I've talked about this, was a James Bond, Mission Impossible type briefcase with a bomb detonator built into it. That type of adventure of the secretive, lonely agent in the middle of nowhere, and all the machinations - actually,
 
 [00:20:33] Will:  
-exotic places.
+Exotic places.
 
 [00:20:35] Adam:  
 Terrific spy movie, Spy Game with Brad Pitt and Robert Redford.
@@ -857,10 +857,10 @@ Terrific spy movie, Spy Game with Brad Pitt and Robert Redford.
 That movie is wonderful,
 
 [00:20:41] Adam:  
-terrific,
+Terrific,
 
 [00:20:41] Will:  
-highly,
+Highly,
 
 [00:20:42] Adam:  
 Really, really fun, really wonderful. Some great reveals, amazing performances.
@@ -884,7 +884,7 @@ Oh, there's so much to unwrap in there when you start thinking about it.
 I want to see Benedict Cumberbatch in his first big breakout role. I mean, he'd had some small ones before that, but that was his
 
 [00:21:09] Norm:  
-pre-Sherlock around the same time. Yeah, I think definitely there's the fantasy of the world traveler, the loner, the world of espionage.
+Pre-Sherlock around the same time. Yeah, I think definitely there's the fantasy of the world traveler, the loner, the world of espionage.
 
 [00:21:20] Adam:  
 Yeah,
@@ -944,7 +944,7 @@ Yeah, it's the third one. It's the J. J. Abrams one.
 Right,
 
 [00:24:01] Will:  
-bring it all back around to.
+Bring it all back around to.
 
 [00:24:02] Adam:  
 Seymour Hoffman. Ah, he's terrifying.
@@ -983,7 +983,7 @@ Actually, even more than that, right? Because what the trailer promises is that.
 Yeah,
 
 [00:24:50] Adam:  
-and so you realize. I was thinking the Act Three transition is Bond. Bond realizing long before the audience that he needs to jump a step ahead and doing something so radical to make that jump that when you finally realize what he's done to lure the villain closer, you're blown away by how smart.
+And so you realize. I was thinking the Act Three transition is Bond. Bond realizing long before the audience that he needs to jump a step ahead and doing something so radical to make that jump that when you finally realize what he's done to lure the villain closer, you're blown away by how smart.
 
 [00:25:09] Will:  
 So hold on, does that mean that
@@ -1070,7 +1070,7 @@ It's Norm's exhortation corner.
 Norm's moment. It was a
 
 [00:26:33] Adam:  
-little moment with Norm.
+Little moment with Norm.
 
 [00:26:34] Will:  
 Written by. Oh, that was me. Steve Kloves directed, and written by Steve Kloves.
@@ -1094,19 +1094,19 @@ Oh.
 As a screenwriter,
 
 [00:26:48] Norm:  
-a screenwriter,
+A screenwriter,
 
 [00:26:49] Will:  
-and he did. He's renowned for adaptations of novels.
+And he did. He's renowned for adaptations of novels.
 
 [00:26:51] Adam:  
 Renowned,
 
 [00:26:51] Will:  
-renowned,
+Renowned,
 
 [00:26:54] Adam:  
-renowned, renowned.
+Renowned, renowned.
 
 [00:26:54] Will:  
 Wow!

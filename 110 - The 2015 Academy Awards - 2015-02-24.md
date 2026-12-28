@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:00] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:01] Will:  
 Guys, our long national nightmare is over.
@@ -23,7 +23,7 @@ The Oscars have happened.
 Finally done. You know, the only thing that went longer than the Oscars was that SNL 40th anniversary thing a couple weeks ago,
 
 [00:01:11] Adam:  
-which I have not yet watched.
+Which I have not yet watched.
 
 [00:01:13] Will:  
 I think that's still running right now. They're still live. Last I saw, George Lucas and Steven Spielberg were eating Chevy Chase's brains to survive.
@@ -80,7 +80,7 @@ Yeah, no, I get that. It's just it kind of freaks me out. Maybe that's the probl
 Well,
 
 [00:02:24] Adam:  
-but she,
+But she,
 
 [00:02:26] Norm:  
 She lacks. She lacks brand consistency.
@@ -110,7 +110,7 @@ I believe it might be.
 Yeah,
 
 [00:03:02] Adam:  
-and her work in Boyhood is amazing. I also thought Emma actually that category Best Supporting Actress super crowded with amazing performances.
+And her work in Boyhood is amazing. I also thought Emma actually that category Best Supporting Actress super crowded with amazing performances.
 
 [00:03:12] Will:  
 Yeah, the Emma Stone she was nominated for Birdman, right?
@@ -185,10 +185,10 @@ Well, they're—
 Kind of, they’re—
 
 [00:05:13] Norm:  
-they’re both
+They’re both
 
 [00:05:14] Will:  
-two sides of a coin.
+Two sides of a coin.
 
 [00:05:15] Norm:  
 They're both British biopics in the same way that the Academy loves the same way that * King's Speech*, for example, was, or* Troubled Great Minds*, like * A Beautiful Mind*.
@@ -287,19 +287,19 @@ The spotlight thing, the shadow.
 That was
 
 [00:07:56] Will:  
-that was a really beautiful, beautiful trick,
+That was a really beautiful, beautiful trick,
 
 [00:07:58] Adam:  
-and as simple as it gets as far as the trick goes.
+And as simple as it gets as far as the trick goes.
 
 [00:08:01] Will:  
 Oh yeah,
 
 [00:08:02] Adam:  
-but again,
+But again,
 
 [00:08:03] Will:  
-but his timing was perfect.
+But his timing was perfect.
 
 [00:08:04] Adam:  
 Timing was perfect.
@@ -332,7 +332,7 @@ Oh my god,
 But you of course saw the
 
 [00:08:41] Adam:  
-briefcase. So when the guys showed up from wherever,
+Briefcase. So when the guys showed up from wherever,
 
 [00:08:44] Will:  
 Price Waterhouse Cooper,
@@ -347,7 +347,7 @@ It's a magic trick,
 Yeah,
 
 [00:08:58] Norm:  
-on stage.
+On stage.
 
 [00:09:00] Adam:  
 Simple.
@@ -359,7 +359,7 @@ I mean it's a Neil Patrick Harris. He's a magician.
 Yeah,
 
 [00:09:05] Will:  
-and among other things.
+And among other things.
 
 [00:09:05] Norm:  
 What's one of the things that kind of falls into his wheelhouse?
@@ -368,13 +368,13 @@ What's one of the things that kind of falls into his wheelhouse?
 I thought that I thought those were some of the funnier jokes of the evening,
 
 [00:09:13] Norm:  
-and it just seemed like they pulled from Twitter.
+And it just seemed like they pulled from Twitter.
 
 [00:09:15] Adam:  
 Maybe
 
 [00:09:15] Norm:  
-in the back, maybe they're just pulling from Twitter.
+In the back, maybe they're just pulling from Twitter.
 
 [00:09:17] Will:  
 How much did they get to see? Twitter on the Academy Awards.
@@ -410,13 +410,13 @@ That was Idina Menzel
 Yeah.
 
 [00:10:05] Norm:  
-on stage,
+On stage,
 
 [00:10:06] Will:  
 Yeah,
 
 [00:10:07] Norm:  
-where you cup. He like put his hand on her face, and earlier in that evening, there was this Scarlett Johansson picture where she just looks nonplussed about the whole thing.
+Where you cup. He like put his hand on her face, and earlier in that evening, there was this Scarlett Johansson picture where she just looks nonplussed about the whole thing.
 
 [00:10:07] Adam:  
 Oh, really?
@@ -449,7 +449,7 @@ As there has a female black president,
 yeah,
 
 [00:10:57] Norm:  
-runs organization, and they recruit new members. They offer invitations to new members every year.
+Runs organization, and they recruit new members. They offer invitations to new members every year.
 
 [00:11:04] Will:  
 Where do they invite members? Is it just people from the film community?
@@ -458,7 +458,7 @@ Where do they invite members? Is it just people from the film community?
 Okay, the people who are invited. They were. It's about 200 members every year, and the list of people who are invited. It's out there. You can You know who's in the academy. The average age is still about 60,
 
 [00:11:16] Will:  
-sixty-seven.
+Sixty-seven.
 
 [00:11:17] Adam:  
 Wow!
@@ -470,13 +470,13 @@ But the people who get invited are everyone who's who wins an Oscar is automatic
 You don't get automatically invited for being nominated
 
 [00:11:24] Norm:  
-for nominated. Most likely, you'll get invited, but it's their prerogative. For example, if you're a short film
+For nominated. Most likely, you'll get invited, but it's their prerogative. For example, if you're a short film
 
 [00:11:30] Unknown speaker:  
 Right.
 
 [00:11:30] Norm:  
-maker and you still need to prove yourself, your craft, then they can choose to. But they are cognizant of the the diversity issue.
+Maker and you still need to prove yourself, your craft, then they can choose to. But they are cognizant of the the diversity issue.
 
 [00:11:38] Adam:  
 Did you notice, by the way? Sorry to interrupt, but on the red carpet, they did a pass to Deborah Nadoolman Landis's costume exhibit.
@@ -578,7 +578,7 @@ It was Michael the front runners is Benedict Cumberbatch
 Right,
 
 [00:13:41] Norm:  
-which I thought was a good performance. Eddie Redmayne.
+Which I thought was a good performance. Eddie Redmayne.
 
 [00:13:44] Will:  
 He played Alan Turing right.
@@ -587,16 +587,16 @@ He played Alan Turing right.
 Eddie Redmayne playing Stephen Hawking yeah, which some people call a technical performance
 
 [00:13:52] Adam:  
-yeah
+Yeah
 
 [00:13:52] Norm:  
-because it's a lot of physicality
+Because it's a lot of physicality
 
 [00:13:52] Adam:  
 Yeah,
 
 [00:13:52] Norm:  
-and then but also imitating someone else
+And then but also imitating someone else
 
 [00:13:56] Adam:  
 Right.
@@ -620,7 +620,7 @@ All right, but I really wanted Michael Keaton to win, and him not winning kind o
 Oh.
 
 [00:14:09] Norm:  
-it was like his only chance, kind of thing, opportunity. Like I don't—
+It was like his only chance, kind of thing, opportunity. Like I don't—
 
 [00:14:15] Will:  
 I think we’ll see a second act for Michael Keaton.
@@ -641,10 +641,10 @@ Bradley Cooper for American Sniper.
 Right, right, right,
 
 [00:14:30] Will:  
-and come on, who won? Eddie Redmayne. I only have oh Steve Carell
+And come on, who won? Eddie Redmayne. I only have oh Steve Carell
 
 [00:14:34] Norm:  
-for Foxcatcher. I haven't seen Foxcatcher.
+For Foxcatcher. I haven't seen Foxcatcher.
 
 [00:14:36] Adam:  
 I haven't seen Foxcatcher, but every piece of footage I see from that looks like an incredible career-defining performance.
@@ -674,16 +674,16 @@ Did you? Did you? When I was watching Birdman, we didn't take. We like normally 
 Yeah,
 
 [00:15:18] Will:  
-because the tension. In that the tension that the so I was surprised that Birdman won because technical movies usually have a bad time, right? And that is the most technical, wonderful script and everything else aside, incredible cinematography. It is a technical achievement film, and I was surprised that people that the Academy responded to it
+Because the tension. In that the tension that the so I was surprised that Birdman won because technical movies usually have a bad time, right? And that is the most technical, wonderful script and everything else aside, incredible cinematography. It is a technical achievement film, and I was surprised that people that the Academy responded to it
 
 [00:15:39] Norm:  
-because it's a film about the Hollywood.
+Because it's a film about the Hollywood.
 
 [00:15:41] Adam:  
 Well, I mean, well, they
 
 [00:15:42] Will:  
-love films about Hollywood.
+Love films about Hollywood.
 
 [00:15:43] Adam:  
 Very navel-gazing
@@ -704,13 +704,13 @@ He is so amazing in that movie, and so way against what you think of as Zach Gal
 He’s still a little Galifianakisy, there,
 
 [00:15:57] Adam:  
-of course.
+Of course.
 
 [00:15:58] Will:  
 Yeah,
 
 [00:15:58] Adam:  
-but it has a he has a sharper edge and a more heightened. And I mean, you know, when you see him do stand up, he's incredibly smart, but he does not. That is not his stock in trade is playing incredibly smart, brilliant people. But he plays this really. He plays as the agent, manager, best friend of Michael Keaton, and he's like him, Ed Norton, and Emma Stone are worth watching that movie for, no matter what I thought of it.
+But it has a he has a sharper edge and a more heightened. And I mean, you know, when you see him do stand up, he's incredibly smart, but he does not. That is not his stock in trade is playing incredibly smart, brilliant people. But he plays this really. He plays as the agent, manager, best friend of Michael Keaton, and he's like him, Ed Norton, and Emma Stone are worth watching that movie for, no matter what I thought of it.
 
 [00:16:22] Will:  
 It, the thing about the technical, the so the Birdman is all one shot for the for all intents and purposes. Yeah.
@@ -737,7 +737,7 @@ Yeah.
 If they cover it,
 
 [00:17:08] Norm:  
-and he did win the cinematographer for that. Did win, second year running. He won for Gravity last year.
+And he did win the cinematographer for that. Did win, second year running. He won for Gravity last year.
 
 [00:17:15] Adam:  
 Lubezki, yeah.
@@ -755,10 +755,10 @@ No contest.
 Agree. I just felt like I felt narratively, the film did not leave me feeling like I watched a story as much as. Two hours of things happening,
 
 [00:17:29] Will:  
-so I, I
+So I, I
 
 [00:17:30] Adam:  
-that's my complaint with Iñárritu for each of his three films that I've seen.
+That's my complaint with Iñárritu for each of his three films that I've seen.
 
 [00:17:34] Will:  
 I was talking to Andy Ihnatko from the Chicago Sun Times on Twitter about this after I watched it, and the thing I realized is that I would have been fine if Birdman just stopped any point in the last 20 or 30 minutes.
@@ -815,10 +815,10 @@ Linklater is one of those directors whose entire range of work, like I literally
 Yeah,
 
 [00:19:21] Will:  
-and
+And
 
 [00:19:22] Adam:  
-he's incredibly smart. And incredibly loving. I mean, that's why he loves his characters and he wants the best things to happen for them.
+He's incredibly smart. And incredibly loving. I mean, that's why he loves his characters and he wants the best things to happen for them.
 
 [00:19:29] Norm:  
 And he directed a film over 12 years.
@@ -830,7 +830,7 @@ Yeah, man,
 Is that not an
 
 [00:19:32] Adam:  
-achievement? Can you imagine?
+Achievement? Can you imagine?
 
 [00:19:33] Will:  
 So, I think that that might have hurt him because I mean, if you're a 70 year old white guy who's voting for Oscars, it just looks like a stunt.
@@ -842,10 +842,10 @@ Actually, no, it was he was with the bookies. He was neck and neck with Birdman 
 Oh yeah,
 
 [00:19:52] Adam:  
-that's
+That's
 
 [00:19:53] Will:  
-either of those films. If the other one hadn't existed, it would have been a shoo-in.
+Either of those films. If the other one hadn't existed, it would have been a shoo-in.
 
 [00:19:56] Adam:  
 Totally, totally agree.
@@ -875,19 +875,19 @@ That sounds great.
 So I reloaded the page and clicked watch the Oscars now, and I got the Oscars. And then I went downstairs to make some fried rice for dinner. In the middle, I missed a good 40 minutes in the middle while I made some awesome
 
 [00:20:50] Will:  
-miss, maybe not the right word,
+Miss, maybe not the right word,
 
 [00:20:51] Adam:  
-pork belly fried rice. And when I came back up, Jeopardy was on, and Julia said, " Yeah, that happened. I don't know why." So I reloaded the page again, and I got back to the Oscars
+Pork belly fried rice. And when I came back up, Jeopardy was on, and Julia said, " Yeah, that happened. I don't know why." So I reloaded the page again, and I got back to the Oscars
 
 [00:21:02] Will:  
-experiments in cord cutting.
+Experiments in cord cutting.
 
 [00:21:05] Adam:  
 Yes, but a very successful experiment. I felt
 
 [00:21:08] Will:  
-one of the things that's interesting to me about streaming stuff is that I find the bit rate is usually better than what Comcast is giving us.
+One of the things that's interesting to me about streaming stuff is that I find the bit rate is usually better than what Comcast is giving us.
 
 [00:21:13] Adam:  
 Shocking.
@@ -899,16 +899,16 @@ Yeah, like over the cable box.
 Wow,
 
 [00:21:14] Will:  
-like it depends on the channel. Yeah, but watching ESPN stuff on the ESPN app, when it works. Definitely better looking,
+Like it depends on the channel. Yeah, but watching ESPN stuff on the ESPN app, when it works. Definitely better looking,
 
 [00:21:23] Adam:  
-super stunning. So all in all. I liked the Oscars. I was sad at some of the winners, and I mean, even for special effects category, all five of those movies should have won an Oscar for their special effects.
+Super stunning. So all in all. I liked the Oscars. I was sad at some of the winners, and I mean, even for special effects category, all five of those movies should have won an Oscar for their special effects.
 
 [00:21:37] Will:  
 What were
 
 [00:21:37] Norm:  
-the categories? Captain America: Winter Soldier, Guardians of the Galaxy, Interstellar, which did win, Dawn of the Planet of the Apes, which I hope, which
+The categories? Captain America: Winter Soldier, Guardians of the Galaxy, Interstellar, which did win, Dawn of the Planet of the Apes, which I hope, which
 
 [00:21:46] Will:  
 I haven't watched that
@@ -917,7 +917,7 @@ I haven't watched that
 Caesar's performance in that Andy Serkis combined with Weta was an amazing performance,
 
 [00:21:52] Norm:  
-and then a fifth movie I forget which, but they were all. I mean, it was three superhero movies.
+And then a fifth movie I forget which, but they were all. I mean, it was three superhero movies.
 
 [00:21:56] Adam:  
 They were all fantastic movies, and they were all with some of the best special effects I'd ever seen.
@@ -950,7 +950,7 @@ I mean, if you look at the work that they did with makeup and effect, and the pr
 Oh yeah,
 
 [00:22:53] Will:  
-that's astounding. It was really, really good.
+That's astounding. It was really, really good.
 
 [00:23:03] Adam:  
 That’s that's legacy, man. Those guys are brilliant.
@@ -959,7 +959,7 @@ That’s that's legacy, man. Those guys are brilliant.
 Yeah,
 
 [00:23:05] Norm:  
-of the eight films nominated for best picture,
+Of the eight films nominated for best picture,
 
 [00:23:06] Adam:  
 Legacy Effects, by the way, the old Stan Winston Studios. Go ahead.
@@ -1013,7 +1013,7 @@ No Pixar movie this year either, right?
 Pixar movie
 
 [00:24:47] Adam:  
-and no Lego movie. That was perhaps the biggest.
+And no Lego movie. That was perhaps the biggest.
 
 [00:24:51] Will:  
 I can see that. I mean, well, the entire third act is not animated. A -
@@ -1031,16 +1031,16 @@ That different distribution. I don't think you could say look at the Lego movie 
 Fascinating. Yeah, this is
 
 [00:25:06] Will:  
-and also they were competing against stop motion films by doing crappy CGI stop motion animation, which kind of
+And also they were competing against stop motion films by doing crappy CGI stop motion animation, which kind of
 
 [00:25:15] Adam:  
-where people didn’t quite realize
+Where people didn’t quite realize
 
 [00:25:16] Will:  
 Yeah
 
 [00:25:16] Adam:  
-what they were looking at.
+What they were looking at.
 
 [00:25:16] Will:  
 And if I was a stop motion animator, I would be a little bit offended by that.
@@ -1103,10 +1103,10 @@ How do you top it?
 No, of course.
 
 [00:26:19] Will:  
-that’s the show close. I gotta
+That’s the show close. I gotta
 
 [00:26:22] Norm:  
-be at Jimmy Kimmel and then I gotta go to parties. Elton John’s party.
+Be at Jimmy Kimmel and then I gotta go to parties. Elton John’s party.
 
 [00:26:25] Will:  
 Think of those hangovers this morning.
@@ -1118,7 +1118,7 @@ Oh man, yeah, I was thinking about that. This yeah, so so much emotion that's go
 Oh yeah,
 
 [00:26:35] Adam:  
-positive, negative, indifferent.
+Positive, negative, indifferent.
 
 [00:26:37] Will:  
 Oh yeah, and the Kodak.
@@ -1157,10 +1157,10 @@ Oh man. Well, he has a Tony.
 Yeah,
 
 [00:26:56] Will:  
-and he has an Emmy.
+And he has an Emmy.
 
 [00:26:59] Adam:  
-hosted the Tonys.
+Hosted the Tonys.
 
 [00:27:00] Will:  
 Yeah.
@@ -1238,7 +1238,7 @@ Bye, guys.
 Bye,
 
 [00:28:23] Norm:  
-bye.
+Bye.
 
 [00:28:24] Will:  
 Thanks for watching.

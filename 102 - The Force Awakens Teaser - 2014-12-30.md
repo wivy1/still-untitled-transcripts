@@ -20,7 +20,7 @@ I'm Adam.
 I'm Norm,
 
 [00:00:16] Frank:  
-and I'm Frank.
+And I'm Frank.
 
 [00:00:17] Adam:  
 Welcome, Frank.
@@ -32,7 +32,7 @@ Thank you, welcome back, Frank
 Again. Frank Ippolito, guest podcaster
 
 [00:00:22] Will:  
-and host, or semi-host,
+And host, or semi-host,
 
 [00:00:22] Frank:  
 Co-host,
@@ -47,7 +47,7 @@ Co-host of Creature Geek.
 Creature Geek.
 
 [00:00:28] Will:  
-on Fridays this fall on Tested.com.
+On Fridays this fall on Tested.com.
 
 [00:00:30] Frank:  
 Every other Friday.
@@ -68,13 +68,13 @@ Alternate Fridays with Len Peralta.
 With yeah, Demetrio,
 
 [00:00:37] Will:  
-the affable Len Peralta.
+The affable Len Peralta.
 
 [00:00:38] Frank:  
 Demetrio is
 
 [00:00:39] Adam:  
-ludicrously affable. I had breakfast with him in Cleveland. Yeah.
+Ludicrously affable. I had breakfast with him in Cleveland. Yeah.
 
 [00:00:44] Will:  
 Woo!
@@ -161,7 +161,7 @@ That is totally bizarre to me.
 Yeah,
 
 [00:01:50] Adam:  
-because they don't have anything close to the same weather.
+Because they don't have anything close to the same weather.
 
 [00:01:54] Will:  
 No, but it's because we get the cold coming down. They get the cold from everywhere. It seems like
@@ -227,7 +227,7 @@ The Force Awakens.
 So we've talked about this on the other podcast, but new stuff has come to light,
 
 [00:02:42] Norm:  
-and we haven't heard Adam's opinion.
+And we haven't heard Adam's opinion.
 
 [00:02:43] Will:  
 Yes,
@@ -335,7 +335,7 @@ Well, I've got all the reference. I've been building reference material for week
 That helmet,
 
 [00:04:58] Will:  
-which one? The black one. Oh,
+Which one? The black one. Oh,
 
 [00:05:00] Frank:  
 It has to be the close one.
@@ -410,7 +410,7 @@ She's on a popsicle.
 Oh, the ball droid. She's on a popsicle. Yeah. But it's making the sounds
 
 [00:06:24] Norm:  
-of Luke's speeder.
+Of Luke's speeder.
 
 [00:06:25] Adam:  
 That, all the vehicles that, whoop, whoop, whoop, whoop, whoop, whoop, that sound that is so that was so ingrained into us from the prequels, episodes one, two, and three, and I thought that was one of my favorite part. The sound design of the prequels is one of my favorite parts. Admittedly, a low bar.
@@ -455,7 +455,7 @@ And they did it for both people who like the original trilogy and the prequels.
 Sure,
 
 [00:07:38] Will:  
-which because why would you halve that market?
+Which because why would you halve that market?
 
 [00:07:43] Adam:  
 You don't want to alienate people who already like part of the franchise, even if some of us think episodes one, two, and three. Well, sorry. Episodes six, one, two, and three are all terrible, but that's fine.
@@ -539,7 +539,7 @@ I mean, it is a phenomenal film. And while I like the fourth one better,
 Yeah,
 
 [00:10:31] Frank:  
-which was the one in Abu Dhabi.
+Which was the one in Abu Dhabi.
 
 [00:10:33] Will:  
 That was fourth. That was the fourth one. That was the Brad Bird one, which is pretty amazing.
@@ -560,16 +560,16 @@ It was so and. Philip Seymour Hoffman,
 Right,
 
 [00:10:44] Will:  
-as the best villain of a
+As the best villain of a
 
 [00:10:48] Adam:  
-terrifying, terrifying villain. So, I mean, I have been a fan of Abrams since Felicity, and I'll admit I've watched most of Felicity
+Terrifying, terrifying villain. So, I mean, I have been a fan of Abrams since Felicity, and I'll admit I've watched most of Felicity
 
 [00:10:56] Norm:  
-and Alias,
+And Alias,
 
 [00:10:57] Adam:  
-terrific show. Alias and Lost,
+Terrific show. Alias and Lost,
 
 [00:11:00] Norm:  
 Yeah.
@@ -593,7 +593,7 @@ I also actually reached out and to through other channels and said, " I might ha
 Yeah, I saw it just a couple of weeks ago,
 
 [00:11:32] Adam:  
-and nobody can resculpt that. Phil's original sculpt is the best and most personality laden sculpt.
+And nobody can resculpt that. Phil's original sculpt is the best and most personality laden sculpt.
 
 [00:11:38] Frank:  
 It's because Phil's probably sculpted it with like the backside of a popsicle stick. Like it's just so loose, and you can't replicate those errors.
@@ -674,13 +674,13 @@ But it has to be bad, or it wouldn't be interesting.
 And I know that Damon Lindelof doesn't have anything to do with this movie, but he did say as soon as you're spending $200 million at a movie, the fate of the universe has to be hanging in the balance. So clearly, we're probably meeting them when they're all old and don't want to be galvanized, and you get to watch these three characters
 
 [00:15:09] Frank:  
-like reluctantly get
+Like reluctantly get
 
 [00:15:09] Adam:  
 Right,
 
 [00:15:09] Frank:  
-brought back into it.
+Brought back into it.
 
 [00:15:12] Adam:  
 And I also disagree with the leaked email from Sony that Adam Driver is a terrible choice to put in the Star Wars film. I know. I think Adam Driver is a fantastic choice. He's a really dark and weird actor, and I think it's that kind of thing that's going to make you be like, oh, this is totally different. This isn't necessarily just a villainous villain chewing the scenery. This is someone who's going to help you understand the other side of the villainy and make it more complex.
@@ -869,13 +869,13 @@ Oh, I was going to say I had heard that there was. It's like a it's like got a a
 To make that
 
 [00:22:28] Norm:  
-makes sense. We talk about aesthetics a lot, and thematically, what I'm hoping for from the movie that is that does return to some of its roots of it being like a space drama, space opera, and maybe like space samurai because Star Wars a lot of that Japanese influence, Darth Vader's helmet swords, honor, Jedi, and you lose that in the prequels.
+Makes sense. We talk about aesthetics a lot, and thematically, what I'm hoping for from the movie that is that does return to some of its roots of it being like a space drama, space opera, and maybe like space samurai because Star Wars a lot of that Japanese influence, Darth Vader's helmet swords, honor, Jedi, and you lose that in the prequels.
 
 [00:22:48] Adam:  
 You do,
 
 [00:22:48] Norm:  
-and I hope that some of that’s brought back.
+And I hope that some of that’s brought back.
 
 [00:22:50] Adam:  
 I think you might be right. I think that I mean, remember that Lucas almost rotoscoped some original World War II dogfight footage. For the fights between the Falcon and X-Wings and the Tie Fighters, I would expect Abrams to take that as a jumping-off point to call back to give that old-school feeling. And the idea, I mean, he's also showing the Millennium Falcon. He's saying this is going to be deeply connected to the Star Wars that you love.
@@ -887,10 +887,10 @@ But it's a little tarted up, like the exhaust ports go across the whole back. He
 Yeah, maybe that's not
 
 [00:23:25] Norm:  
-thirty
+Thirty
 
 [00:23:25] Frank:  
-years. Maybe that's another Corellian cruiser.
+Years. Maybe that's another Corellian cruiser.
 
 [00:23:28] Adam:  
 It could be. It's got to be the Falcon. I'm saying, why, why would you assume John Boyega is a stormtrooper?
@@ -953,7 +953,7 @@ Oh, you, I I think that JJ.
 No, so I think that they were carefully chosen, and JJ is he's absolutely doing what his job is. If you were JJ, there's a point at which the studio in
 
 [00:24:49] Frank:  
-obeying Disney marketing.
+Obeying Disney marketing.
 
 [00:24:49] Adam:  
 You don't get that job without knowing that your job is got to make a little something for everybody.
@@ -962,10 +962,10 @@ You don't get that job without knowing that your job is got to make a little som
 Yeah,
 
 [00:24:55] Adam:  
-make sure everyone who's ever been interested in Star Wars wants to come see your movie. Go in eight shots,
+Make sure everyone who's ever been interested in Star Wars wants to come see your movie. Go in eight shots,
 
 [00:25:00] Norm:  
-but through the filter of J. J. Abrams,
+But through the filter of J. J. Abrams,
 
 [00:25:00] Adam:  
 Right?
@@ -977,7 +977,7 @@ Which is, I am going to show you three sides of the mystery box.
 There was no monster
 
 [00:25:06] Norm:  
-to see the other five.
+To see the other five.
 
 [00:25:07] Will:  
 He didn't show a monster, which is a J. J. Abrams like core.
@@ -1034,13 +1034,13 @@ But I had friends once.
 For the most part
 
 [00:26:31] Frank:  
-all of this stuff is on the internet. Everything that I'm saying is stuff that I've read somewhere on the internet.
+All of this stuff is on the internet. Everything that I'm saying is stuff that I've read somewhere on the internet.
 
 [00:26:37] Adam:  
 Yeah,
 
 [00:26:38] Frank:  
-like.
+Like.
 
 [00:26:39] Norm:  
 I think that I mean we can talk about it goes back to fandom and why people get so passionate about these things, especially when it comes to speculation and teasers for movies. It's because they, everyone, part of being a fan is having a vision in your head of how something you passion, something you're passionate about, can be realized.

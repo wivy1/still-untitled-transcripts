@@ -233,7 +233,7 @@ Yeah. But knives are so much fun.
 Oh, knives are great. Oh, I love. There's there's nothing more magical than a great filleting knife that you can just kind of like the blade flexes around the [unclear: flesh]
 
 [00:06:32] Adam:  
-perfectly.
+Perfectly.
 
 [00:06:32] Will:  
 Oh, it’s so good,
@@ -743,7 +743,7 @@ The thermapen.
 The thermapen,
 
 [00:21:23] Will:  
-fabulous. Do you have one of those?
+Fabulous. Do you have one of those?
 
 [00:21:25] Adam:  
 I have three of them.
@@ -1115,7 +1115,7 @@ But we were going back to tools. So, is there anything we haven't covered in too
 Let's see, toasters,
 
 [00:31:27] Adam:  
-toasters.
+Toasters.
 
 [00:31:28] Will:  
 I am beginning to see the merits of the toaster oven now that we have three people in the house.
@@ -1478,7 +1478,7 @@ Put them between two large stainless steel mixing bowls.
 Yeah, like ideally, I think the YouTube videos always show like big prep bowls, basically, like they make the salad house of bread
 
 [00:38:53] Adam:  
-bowls. 16 inch.
+Bowls. 16 inch.
 
 [00:38:53] Norm:  
 You put them between them.

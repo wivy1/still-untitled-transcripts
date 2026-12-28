@@ -806,7 +806,7 @@ Oh, it's the it's a silicone Bryan Cranston mask that is hyper realistic. They -
 Cast -
 
 [00:28:37] Adam:  
-insanely. No, it's a sculpt, but it's a
+Insanely. No, it's a sculpt, but it's a
 
 [00:28:37] Norm:  
 Beautiful sculpt. A little bit larger than his head, but it was of Breaking Bad. Bryan Cranston.

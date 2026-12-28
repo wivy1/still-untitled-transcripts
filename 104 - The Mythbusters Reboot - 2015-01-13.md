@@ -11,7 +11,7 @@ Can't hush the duke. Welcome to Still Untitled: The Adam Savage Project. I'm Wil
 I'm Adam,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:10] Will:  
 I tried a deliberate opener this time, and you know it was new and different. While Norm and I were in Vegas, one of the things we did was went out in the desert and flew multi rotors.
@@ -41,7 +41,7 @@ Like 5 gigahertz analog.
 Dude,
 
 [00:00:49] Norm:  
-and if you can't get the exposure to correct fast enough, it's going to look blown out. You won't know you're flying into a tree. So when we were flying, one of the trickiest things was the sun was setting, and past like a third turn, we'd see the sun, and we'd both be blinded, and we tried to navigate.
+And if you can't get the exposure to correct fast enough, it's going to look blown out. You won't know you're flying into a tree. So when we were flying, one of the trickiest things was the sun was setting, and past like a third turn, we'd see the sun, and we'd both be blinded, and we tried to navigate.
 
 [00:01:18] Adam:  
 It was amazing. Okay, so turn, are you flying around flags?
@@ -56,7 +56,7 @@ There's nothing like flying someone else's $ 1,300 quadcopter as fast as you can
 Wow,
 
 [00:01:34] Will:  
-wild, reckless abandon.
+Wild, reckless abandon.
 
 [00:01:36] Adam:  
 Can you tell where the other person is?
@@ -68,7 +68,7 @@ You could see the shadows. Like the sun was so far behind us that you could see 
 Not if they're behind you,
 
 [00:01:43] Will:  
-but not if they're behind you.
+But not if they're behind you.
 
 [00:01:47] Adam:  
 Could you tell how close they might be?
@@ -122,10 +122,10 @@ I'm psyched about the Inspire one. I want to take it somewhere and go look at so
 Yeah, take take your battleship. I'll I'll take my little PT boat or whatever. So speaking of quads,
 
 [00:02:56] Adam:  
-speaking of quads,
+Speaking of quads,
 
 [00:02:57] Will:  
-new season of Mythbusters.
+New season of Mythbusters.
 
 [00:02:59] Adam:  
 Yes, nice segue.
@@ -215,7 +215,7 @@ Well, so this episode, so we're recording this the Monday after the Simpsons epi
 Yes, our season premiere, the Simpsons episode,
 
 [00:06:38] Will:  
-and I think this is probably going to go up not tomorrow but Tuesday following.
+And I think this is probably going to go up not tomorrow but Tuesday following.
 
 [00:06:38] Adam:  
 Okay.
@@ -302,7 +302,7 @@ We have more time to do it.
 Yeah,
 
 [00:08:51] Adam:  
-it's really simply that difference.
+It's really simply that difference.
 
 [00:08:55] Will:  
 But that's something that I guarantee you, a significant portion of the audience was like, oh. That's how the toilet works. It's just a crook.
@@ -329,7 +329,7 @@ It's in kids' books. It's like you, the poop goes down the pipes into the sewer,
 Right,
 
 [00:09:24] Will:  
-but not so much.
+But not so much.
 
 [00:09:30] Adam:  
 No and that's been really, really entertaining because we have the time to go in and talk about that stuff and do that, and then also, as we've said in every interview we've done about this season because Jamie and I are providing 100% of all the content there's space again for the process for building stuff, and that was very apparent in the early episodes of MythBusters, and as we've gotten, the only reason that's disappeared from the Episodes we've made since then is because we tell more complicated stories. There's more narrative beats to hit. There's not enough time to show how Jamie built a cool table saw rig to make this thing, or how Adam problem solved the pneumatics three different times and kept screwing it up.
@@ -362,7 +362,7 @@ It gets real.
 It's unstoppable. He’s unstoppable.
 
 [00:11:02] Adam:  
-no, and I thought that was a fantastic and awesome and beautiful build, and the final result was great.
+No, and I thought that was a fantastic and awesome and beautiful build, and the final result was great.
 
 [00:11:08] Will:  
 Well, in the amount of time, I mean, just the amount of time, because I'm sure it was a full day out there to dig the hole, pour the concrete, and then another full day to come back out and you know break it out, and probably somebody drove out a couple of times in between to make sure it had dried, cured appropriately.
@@ -407,7 +407,7 @@ He was on Octoberkast 2013. I think.
 Yeah, I came here. Willie Nail, who also started with us as a runner. He's our second camera, and Duncan Clark, who also started as an intern. We have a real farm team on MythBusters,
 
 [00:13:06] Will:  
-but it's good. That's a great way to hire people,
+But it's good. That's a great way to hire people,
 
 [00:13:08] Adam:  
 There’s nothing better, yeah, right? Because they've gotten to really get the whole thing from the ground up, and they've become such great storytellers with camera, and more than that, they're super inspired. So on any given weekend, you could go in and find Scott, like all those little MythBusters interstitials before the commercials where the cars are on the fake highway. Like Scott just goes and does that on the weekends, and Duncan is like he brings that octocopter no matter where we go, and as frequently we don't bring it out during the day.
@@ -446,10 +446,10 @@ That was a thing to fly it indoors. It's totally it's very loud
 Oh, yeah.
 
 [00:14:07] Adam:  
-and
+And
 
 [00:14:12] Will:  
-it's very scary. Oh yeah,
+It's very scary. Oh yeah,
 
 [00:14:14] Norm:  
 Those things - they're not toys.
@@ -524,7 +524,7 @@ Oh my goodness!
 That's the kind of writing.
 
 [00:18:46] Norm:  
-communication.
+Communication.
 
 [00:18:48] Adam:  
 Well, we have to do that on the fly. Oh, and then also I'll make fun of them for being Australians.
@@ -539,16 +539,16 @@ Yes.
 So the thing that's interesting to me about that is you guys are doing the same thing that we do on a much larger scale because when we the reason we can produce as much video as we do is that when we're walking around shooting stuff, Joey is editing it in his head as he's shooting it, so he's he is shooting it in a way that it is easy to edit and fast, and you guys are doing that to a different end to tell stories across continents and
 
 [00:19:16] Adam:  
-well, and let's talk that that editing is interesting because
+Well, and let's talk that that editing is interesting because
 
 [00:19:23] Will:  
-your neighbor is doing some
+Your neighbor is doing some
 
 [00:19:24] Adam:  
 Oh right
 
 [00:19:25] Will:  
-table sawing it sounds like your ears are definitely getting better
+Table sawing it sounds like your ears are definitely getting better
 
 [00:19:28] Adam:  
 Yes the wait where were we oh editing it's right so look the world is full of camera people and some of them their job for something like the Kardashians look I don't know maybe if you're camera for cameraman for the Kardashians I might be wrong but for a lot of these reality shows it's button on.
@@ -563,7 +563,7 @@ Button off when you're out of tape or Blu-ray.
 Assume, assume like Top Chef or something like that, where they're in a confined environment. There's like 20 people in there,
 
 [00:19:55] Adam:  
-and that's being edited by a director in the truck. It's basically all the footage is being grabbed. On MythBusters, we don't have that luxury. We have one main camera. We have two cameras for discussions between Jamie and I, so we don't have to redo them, and that keeps it more natural. But for the most part, our cameramen have to think like editors, and that means something has to be moving in the shot all the time. You'll notice my favorite shots are the ones where it's like let's say it's raining during the lawnmower episode last year, or was it this year? I don't think lawnmowers aired yet.
+And that's being edited by a director in the truck. It's basically all the footage is being grabbed. On MythBusters, we don't have that luxury. We have one main camera. We have two cameras for discussions between Jamie and I, so we don't have to redo them, and that keeps it more natural. But for the most part, our cameramen have to think like editors, and that means something has to be moving in the shot all the time. You'll notice my favorite shots are the ones where it's like let's say it's raining during the lawnmower episode last year, or was it this year? I don't think lawnmowers aired yet.
 
 [00:20:35] Norm:  
 Has it?
@@ -620,7 +620,7 @@ And there are three months of videos on that YouTube channel that are pretty bad
 Well, it's like
 
 [00:22:07] Will:  
-at best.
+At best.
 
 [00:22:07] Adam:  
 It's like in the beginning you hold stuff up. You're like, now this is a mechanic and the yeah you do like this. This is a mechanical thing, and the cameraman has to teach you in television. You have to go like this. This.
@@ -629,7 +629,7 @@ It's like in the beginning you hold stuff up. You're like, now this is a mechani
 Yeah,
 
 [00:22:19] Adam:  
-and you have to hold it close to your face.
+And you have to hold it close to your face.
 
 [00:22:21] Will:  
 And it’s turned.
@@ -665,7 +665,7 @@ I can't quite remember now, but yes. No, everything's on high def.
 But I mean, the thing that's happened that I've noticed happening in the last couple of years on sports and news and stuff like that is that the TV companies in general, the production companies, I guess,
 
 [00:23:39] Adam:  
-manufacturers.
+Manufacturers.
 
 [00:23:40] Will:  
 No, no, no, no. Like ESPN, the networks,
@@ -674,10 +674,10 @@ No, no, no, no. Like ESPN, the networks,
 Oh, right, yeah.
 
 [00:23:42] Will:  
-the networks have changed the way that they're doing like on sports stuff. They're now using the full width of the screen,
+The networks have changed the way that they're doing like on sports stuff. They're now using the full width of the screen,
 
 [00:23:49] Adam:  
-right?
+Right?
 
 [00:23:49] Will:  
 Whereas for a long time on ESPN, if you watched a football game, the overlays would be four three, and then there'd just be some extra stuff, extra video on the side. Yeah. Have you guys changed how you're shooting the show to take advantage of HD? Did that happen a long time ago?
@@ -758,19 +758,19 @@ Oh, that's awesome!
 Then we get this completely genuine machine. A second episode happens later on this season called " The Transformers." There's a story about a Frenchman stranded in the desert with a deux chevaux, a little Citroen car. It looks a little like a Beetle, but it predates it by
 
 [00:27:37] Will:  
-the one with the cloth top, right?
+The one with the cloth top, right?
 
 [00:27:39] Adam:  
 Yeah, yeah. This one, not, but yes, it's that one you're thinking of
 
 [00:27:43] Will:  
-from The Professional or something like that. There's a famous car chase with those.
+From The Professional or something like that. There's a famous car chase with those.
 
 [00:27:46] Adam:  
 No,
 
 [00:27:47] Will:  
-or maybe it's Italian job.
+Or maybe it's Italian job.
 
 [00:27:48] Adam:  
 Not Italian job.
@@ -785,7 +785,7 @@ Fiat.
 Those are
 
 [00:27:50] Will:  
-minis.
+Minis.
 
 [00:27:51] Adam:  
 Oh, minis. But deux chevaux, with two wheels shattered, he turns. He takes the car apart and puts it back together in the form of a motorcycle.
@@ -809,7 +809,7 @@ And it leans on the expertise you've built over the last 12 years.
 Yes.
 
 [00:28:52] Will:  
-which is the thing that was missing before.
+Which is the thing that was missing before.
 
 [00:28:57] Adam:  
 And makes it. I don't think that was missing before, but I think that there are ways in which this extra time, the extra time we have to tell these stories, and again, that's the other thing: we're not telling three stories or four stories per episode; we're telling two.
@@ -845,10 +845,10 @@ Wow.
 And couldn't find two houses to destroy
 
 [00:30:06] Will:  
-that were in the yeah
+That were in the yeah
 
 [00:30:08] Adam:  
-that were you know in the we're about to be recycled. Let's accelerate the process.
+That were you know in the we're about to be recycled. Let's accelerate the process.
 
 [00:30:11] Will:  
 Well it's a matter of time. Hey, so we asked for some questions from the audience.
@@ -884,7 +884,7 @@ I'm a.
 I assume STEM is science
 
 [00:30:39] Adam:  
-science technology engineering and math. However, it's Steam. It's pronounced Steam because you have to put art in there.
+Science technology engineering and math. However, it's Steam. It's pronounced Steam because you have to put art in there.
 
 [00:30:44] Will:  
 Yeah. Did you have some STEM episodes people can look forward to? I mean, they're all kind of STEM episodes, right?
@@ -917,10 +917,10 @@ It is. And the one that he got that got the gasp at Comic Con was I was braiding
 Like
 
 [00:32:06] Will:  
-most of the
+Most of the
 
 [00:32:07] Adam:  
-time, I get it right.
+Time, I get it right.
 
 [00:32:07] Norm:  
 You are the variable.
@@ -989,7 +989,7 @@ Oh my goodness!
 Because I could
 
 [00:35:23] Norm:  
-for work.
+For work.
 
 [00:35:24] Adam:  
 Yeah.
@@ -998,7 +998,7 @@ Yeah.
 We'll see you guys next week. Thanks for watching YouTube. Like us on YouTube. Review us on iTunes is the best thing you can do to help the show. Right now,
 
 [00:35:35] Adam:  
-review us on iTunes. That would be awesome.
+Review us on iTunes. That would be awesome.
 
 [00:35:37] Will:  
 And we'll see you guys next week. Bye.

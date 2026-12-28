@@ -743,7 +743,7 @@ Yeah,
 That's
 
 [00:23:17] Norm:  
-lovely.
+Lovely.
 
 [00:23:17] Adam:  
 Thank you.

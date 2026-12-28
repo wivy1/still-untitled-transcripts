@@ -47,7 +47,7 @@ Yeah, I like to take the high level view. This isn't, so Norm. This is your firs
 That's right. For listeners out there who are just listening to the podcast or watching the video, we are on Alcatraz right now,
 
 [00:01:06] Adam:  
-at night.
+At night.
 
 [00:01:06] Norm:  
 At night.
@@ -74,7 +74,7 @@ No excuse. I'm local.
 Yeah,
 
 [00:02:02] Norm:  
-local.
+Local.
 
 [00:02:03] Will:  
 Okay.
@@ -128,7 +128,7 @@ In 2003, in the first season of MythBusters, when we were still doing urban lege
 Wow.
 
 [00:02:34] Adam:  
-of analysis of testimony from other inmates and examination of artifacts they left behind, stuff that washed up on the shore. And
+Of analysis of testimony from other inmates and examination of artifacts they left behind, stuff that washed up on the shore. And
 
 [00:03:27] Norm:  
 It was only the one escape.
@@ -329,7 +329,7 @@ Edison's last breath
 Oh, right!
 
 [00:12:27] Will:  
-is in the Henry Ford Museum. It's another one of the great museums.
+Is in the Henry Ford Museum. It's another one of the great museums.
 
 [00:12:33] Norm:  
 So 12 years later.
@@ -344,7 +344,7 @@ If you were to do it again, which how would you do it differently, or would you?
 This is that's a great question. One of the things that comes up every season that we do MythBusters that we've been doing MythBusters, is we think about stuff we'd like to revisit. And a couple of years ago, when we started doing the show with just Jamie and I, after Kari, Grant and Tory left, we started thinking, " Well, what if there maybe there's some myths that are really old that we could radically improve upon," and I, this, And the end of the story sounds like I'm tooting our horn, but we actually wouldn't have changed most of our methodologies in radical ways that we think would yield a very different result. And Alcatraz, as far as I'm concerned, is as robust an experiment as we've ever conducted. I was - I mean, how much fun is it? You get to enter the water of San Francisco Bay in the exact possible raft, and that raft hung from our ceiling for years until we set fire to it with the Confederate rocket test,
 
 [00:13:31] Will:  
-as one does.
+As one does.
 
 [00:13:33] Adam:  
 That's the last time I'll test fire a rocket indoors. I'll tell you.
@@ -443,7 +443,7 @@ I want to run outside with green green smoke.
 That's the next one in the little green balls. I thought about making something to bring out with us, filled
 
 [00:15:27] Norm:  
-with jello. Yeah, that's a good prop replica to do the green.
+With jello. Yeah, that's a good prop replica to do the green.
 
 [00:15:29] Will:  
 Oh yes,
@@ -497,7 +497,7 @@ It's The Rock.
 Yeah,
 
 [00:16:01] Norm:  
-it's got to be
+It's got to be
 
 [00:16:01] Will:  
 The Rock. I think there's only two, so it's either The Rock or that Clint Eastwood Escape from Alcatraz movie.
@@ -695,7 +695,7 @@ And it's that whole movie. You kind of don't realize it. But it's bouncing back 
 Yeah.
 
 [00:19:16] Will:  
-and then they come together at the airport and that air the airport scene when they're standing I think at the baffles at the end of what looks like LAX
+And then they come together at the airport and that air the airport scene when they're standing I think at the baffles at the end of what looks like LAX
 
 [00:19:22] Adam:  
 Yeah
@@ -716,7 +716,7 @@ Yeah it was a two VHS tape
 Really
 
 [00:19:33] Will:  
-yeah
+Yeah
 
 [00:19:33] Adam:  
 Wow
@@ -725,16 +725,16 @@ Wow
 Yeah yeah I bought that a long time ago
 
 [00:19:40] Adam:  
-we found a tape cassette in one of the cars we destroyed last week
+We found a tape cassette in one of the cars we destroyed last week
 
 [00:19:44] Will:  
-what was on it Creedence
+What was on it Creedence
 
 [00:19:44] Adam:  
 I have no idea but my cameraman Soz and I did stretch it out to see what the distance of a tape cassette was of a 60 minute tape cassette was and it wasn't as far as I thought it was like 450 feet
 
 [00:19:57] Will:  
-that's a lot
+That's a lot
 
 [00:19:58] Adam:  
 No, it didn't seem like a lot to me
@@ -800,7 +800,7 @@ Mine, not yours.
 What
 
 [00:21:13] Will:  
-my Sean Connery? What's your Sean? What's your favorite Sean Connery?
+My Sean Connery? What's your Sean? What's your favorite Sean Connery?
 
 [00:21:18] Adam:  
 My favorite Sean Connery starts with Never Say Never Again and moves into the Rock. I love that Bond film.
@@ -854,7 +854,7 @@ Check out those robots. They are amazing.
 They are based on living designs like salamanders and snakes and cats and I can't remember what the fourth one was. And then also, there's a tour starting right over there on our left, your right, that will explain why some buildings survive earthquakes and some buildings don't. And I have been assured that it is super cool and will go on for the rest of the evening. So,
 
 [00:22:27] Norm:  
-and we'll be back in a little bit.
+And we'll be back in a little bit.
 
 [00:22:27] Will:  
 Yeah, we'll be back in like 30 minutes or an hour or something. See you guys then. Thanks for coming out.

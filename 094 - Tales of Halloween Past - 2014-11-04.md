@@ -527,7 +527,7 @@ Keep that in your brain.
 Oh, okay,
 
 [00:13:07] Norm:  
-nostalgia.
+Nostalgia.
 
 [00:13:07] Adam:  
 If you want to hold on to this, yeah.

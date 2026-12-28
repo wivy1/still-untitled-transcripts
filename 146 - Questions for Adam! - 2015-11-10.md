@@ -11,7 +11,7 @@ Welcome to " Still Untitled," the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:01:01] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:01:03] Will:  
 Hello, gentlemen.
@@ -38,7 +38,7 @@ Yeah, there's a whole thing going on. So I came across this thing recently, and 
 Oh, I saw this
 
 [00:01:41] Adam:  
-and one of the great whites nearby was tagged, so they got to see its reaction to one of its compadres getting attacked by an orca. 
+And one of the great whites nearby was tagged, so they got to see its reaction to one of its compadres getting attacked by an orca. 
 
 [00:01:53] Will:  
 You mean the movements?
@@ -47,7 +47,7 @@ You mean the movements?
 Yeah.
 
 [00:01:55] Will:  
-like where, what its reaction was,
+Like where, what its reaction was,
 
 [00:01:57] Adam:  
 and orcas are. Like insanely smart, right? You understand this? They have a full culture. They have family units. They have adjustable hierarchies among themselves.
@@ -92,7 +92,7 @@ So then you just. Think of - I start to think about all the things about what it
 Yeah,
 
 [00:03:16] Adam:  
-built inside its head about where it goes, and it goes right to fricking Hawaii.
+Built inside its head about where it goes, and it goes right to fricking Hawaii.
 
 [00:03:21] Will:  
 Well, I mean, if I had the option to drop the anchor and go to Hawaii whenever I wanted, I would probably do that too. But the thing that always amazes me about the ocean is there's a few billion more years of evolution that have happened there, so it is a much more intense evolutionary, complex, competitive environment than we see on land.
@@ -101,7 +101,7 @@ Well, I mean, if I had the option to drop the anchor and go to Hawaii whenever I
 Don't knock Aquaman. That's all that stuff,
 
 [00:03:41] Will:  
-dude. Aquaman's still weak sauce, man.
+Dude. Aquaman's still weak sauce, man.
 
 [00:03:42] Adam:  
 How does he control whales? They're mammals.
@@ -158,13 +158,13 @@ Yes. I don't know the exact distance, but it was so close.
 So they,
 
 [00:04:54] Norm:  
-and it was months of planning
+And it was months of planning
 
 [00:04:56] Will:  
 Wow.
 
 [00:04:56] Norm:  
-for like a minute and a half long video. But they had another helicopter, another plane flying behind it to capture all of it.
+For like a minute and a half long video. But they had another helicopter, another plane flying behind it to capture all of it.
 
 [00:05:04] Adam:  
 Oh my god!
@@ -173,7 +173,7 @@ Oh my god!
 Yeah,
 
 [00:05:05] Will:  
-the flight time of those wing, even the wing jetpacks, isn't great. It's like what, a couple of minutes.
+The flight time of those wing, even the wing jetpacks, isn't great. It's like what, a couple of minutes.
 
 [00:05:09] Norm:  
 So I don't know what the altitude was. Don't know how fast they were flying. It was
@@ -185,13 +185,13 @@ Well over 100.
 But
 
 [00:05:15] Adam:  
-even if it's a plane, they're going well over 150, 200 miles an hour. Right
+Even if it's a plane, they're going well over 150, 200 miles an hour. Right
 
 [00:05:18] Will:  
-around 200 miles an hour. Especially if it's a triple seven or a 747 or 787,
+Around 200 miles an hour. Especially if it's a triple seven or a 747 or 787,
 
 [00:05:21] Adam:  
-and it's coming in for a landing.
+And it's coming in for a landing.
 
 [00:05:22] Norm:  
 Yeah, right. And it's two of them, and it's not like when they're about to land; they're clearly miles above the city.
@@ -203,7 +203,7 @@ So they must have jumped out of a
 Yeah,
 
 [00:05:31] Norm:  
-jumped out of a plane.
+Jumped out of a plane.
 
 [00:05:32] Adam:  
 Oh my god!
@@ -254,7 +254,7 @@ I totally did too, and I love the girl. I thought she was great.
 Oh, the girl was fantastic. The robot girl.
 
 [00:06:13] Adam:  
-brilliant.
+Brilliant.
 
 [00:06:13] Will:  
 It's lovely. The whole movie is lovely. It's shot really beautifully.
@@ -293,7 +293,7 @@ From what I understand, from behind the scenes, Disney put out a different film 
 I can see. I mean, they
 
 [00:07:11] Norm:  
-bought the Jeff Jensen script. The script
+Bought the Jeff Jensen script. The script
 
 [00:07:12] Adam:  
 Was a lot darker.
@@ -374,10 +374,10 @@ Yeah.
 The like
 
 [00:08:52] Adam:  
-the little
+The little
 
 [00:08:53] Norm:  
-replica of the hardware
+Replica of the hardware
 
 [00:08:54] Adam:  
 stuff like this is incredible. His labels, he even and I love this to make sure no one might ever sell one of his pieces as original. He puts repro on the serial numbers of everything.
@@ -467,7 +467,7 @@ Yeah. I know this is terrible tantalizing for us to look over the camera at a gr
 It's really gorgeous. It's the nicest thing I've seen so far today. So,
 
 [00:11:46] Norm:  
-and one of the things as you were showing us photos from your trip is before we show the video is his workspace. The thing that you really wanted to point out was you don't need a lot of workspace, a big shop, even a shop this size to build something this amazing.
+And one of the things as you were showing us photos from your trip is before we show the video is his workspace. The thing that you really wanted to point out was you don't need a lot of workspace, a big shop, even a shop this size to build something this amazing.
 
 [00:12:01] Adam:  
 No, Ryan has a. From what I saw, he's got a couple of folding tables and like a row of cabinets, and that's the entirety of his shop. He keeps a very neat workspace. I know that it can probably get messy like anybody's, but he seems to have a really quite impeccable working process. It's really exciting.
@@ -497,7 +497,7 @@ Um, yeah, that's an interesting question. So when you talk about stories, produc
 For television,
 
 [00:13:25] Adam:  
-that's right. Since I haven't started producing anything yet, it's an open question. For me. I'm always interested in the narrative that feels genuine. That's always been the one of the guiding lights of storylines and story direction on MythBusters. Is this going to feel like it's a genuinely organic direction, or does it feel like we're overegging the pudding because we're not sure the audience is going to be interested at this point?
+That's right. Since I haven't started producing anything yet, it's an open question. For me. I'm always interested in the narrative that feels genuine. That's always been the one of the guiding lights of storylines and story direction on MythBusters. Is this going to feel like it's a genuinely organic direction, or does it feel like we're overegging the pudding because we're not sure the audience is going to be interested at this point?
 
 [00:13:57] Will:  
 One of the things we always found on tested is that people respond best to the stuff that is the most real.
@@ -518,16 +518,16 @@ Jim Meigs.
 Jim Meigs, who wrote an editorial for the New York Times this week as we're recording the podcast, talking about why we should thank MythBusters. And he goes, I think he puts in the words a great in really appropriate detail why the storytelling that you guys did resonated. And
 
 [00:15:22] Adam:  
-and over the years, we fought off a lot of storylines that weren't organic. It didn't make sense, or they seemed to make superficial sense, but when you actually started to execute them, it Feels weird, and you got to be ready to listen to that. I watch a lot of reality television these days, and what I see is that's good enough. We can use that to move on.
+And over the years, we fought off a lot of storylines that weren't organic. It didn't make sense, or they seemed to make superficial sense, but when you actually started to execute them, it Feels weird, and you got to be ready to listen to that. I watch a lot of reality television these days, and what I see is that's good enough. We can use that to move on.
 
 [00:15:46] Will:  
 Yeah,
 
 [00:15:46] Adam:  
-and
+And
 
 [00:15:46] Will:  
-or the hooked together sentences, right? Anytime you see coverage over a confessional type video, that means that probably you know those people wear the same clothes in all their confessional videos for a reason, and they take something from episode 35 and something from episode three and jam them together, so you sound like a horrible person.
+Or the hooked together sentences, right? Anytime you see coverage over a confessional type video, that means that probably you know those people wear the same clothes in all their confessional videos for a reason, and they take something from episode 35 and something from episode three and jam them together, so you sound like a horrible person.
 
 [00:16:01] Adam:  
 And the stakes at the end of the commercial breaks and all of those conventions I think it's reasonable to want to give people a reason to tune back in after the commercial break, but it doesn't have to be the end of the world.
@@ -536,7 +536,7 @@ And the stakes at the end of the commercial breaks and all of those conventions 
 I guess that's the difference between the structured and unstructured reality programming, as the Emmys see it,
 
 [00:16:17] Adam:  
-right? But at the same time, the producers still need to give a structure to everything.
+Right? But at the same time, the producers still need to give a structure to everything.
 
 [00:16:22] Will:  
 The thing for me, the thing that I love about MythBusters, and I came to it late because I didn't what you guys. I was exactly the wrong age to be exposed to you guys. I was too old at the beginning and not enough kids until late.
@@ -551,7 +551,7 @@ But the thing that I love is like I never needed to know if you could put enough
 Yeah,
 
 [00:16:44] Will:  
-and then the payoff was always good, right? So there was always you all, you guys always had a good punch, like the punchline at the end of the bit was always worth hanging around for.
+And then the payoff was always good, right? So there was always you all, you guys always had a good punch, like the punchline at the end of the bit was always worth hanging around for.
 
 [00:16:54] Adam:  
 Yeah,
@@ -590,7 +590,7 @@ Wow.
 So on a standard location shoot I get a pin from my producer about where to go, and we all agree on a start time. The start time will depend on how much daylight we get, on how complicated the shoot day looks. In general, if you have to accomplish more than two specific things in a day, it's going to be a rough day. And
 
 [00:18:13] Will:  
-when you say things, you mean like blowing something up.
+When you say things, you mean like blowing something up.
 
 [00:18:16] Adam:  
 If you have to blow something up,
@@ -677,7 +677,7 @@ No, well, then two minutes. We got two minutes to contextualize this.
 Okay,
 
 [00:24:11] Adam:  
-but boy, for contextualizing something that takes place over this incredibly long distance, we had. I know I am teasing the hell out of it.
+But boy, for contextualizing something that takes place over this incredibly long distance, we had. I know I am teasing the hell out of it.
 
 [00:24:18] Will:  
 This is mean for something's not going to air until next year.
@@ -689,16 +689,16 @@ It was, you know, it was one of these things where it was like, how are we going
 Yeah.
 
 [00:24:41] Adam:  
-be in that swing back to Jamie.
+Be in that swing back to Jamie.
 
 [00:24:42] Will:  
-or zoom in and zoom out and
+Or zoom in and zoom out and
 
 [00:24:44] Adam:  
 Yeah so that's all choices made on the set depending on what the day looks like and you know Scott Sorensen our A camera is super super deeply obsessed with film and with photography so he'll have his own ideas he'll often storyboard the he'll storyboard key shots he wants that day oh and then there's second camera what we call second camera which is second through 16th camera
 
 [00:25:09] Will:  
-is this like it's not like second location filming it's not like a
+Is this like it's not like second location filming it's not like a
 
 [00:25:13] Adam:  
 No no no this isn't second unit this is we're gonna cover this Sauce is gonna cover it on the Sony XD the big camera. But we're also gonna cover it on a couple of FSs we're gonna cover it on a bunch of Blackmagics and then a bunch of GoPros and a bunch of CXs and all of these cameras have different purposes for us the CXs have the best sound so we'll if we have a driving Shot the CX goes in the car because it's got the best sound for the dialogue that I'm saying while I'm driving because I'm way too far away for my soundo to get that.
@@ -755,7 +755,7 @@ Right?
 And that also changes depending on the result we got. We might
 
 [00:27:46] Will:  
-because you don't know what's going to happen. Most, I mean, you have a good idea. probably.
+Because you don't know what's going to happen. Most, I mean, you have a good idea. probably.
 
 [00:27:49] Adam:  
 So you know sometimes there'll be a question as to well what happens if everything works beautifully?
@@ -785,7 +785,7 @@ Do you find it's safer to under prepare than in that case, or do you, does it ju
 This is a, this is an interesting thing. I'm I am interested in under preparing simply because I want what's going to happen to have a veracity to it
 
 [00:29:04] Will:  
-and be fresh
+And be fresh
 
 [00:29:04] Adam:  
 and be fresh. But at the same time, I recognize that I get that luxury because my partners in the show, like Steve O and Dan, are thinking and over preparing as their as is their job. So we get to that tension is important. If I was left totally in charge and I was under preparing everything, I'm sure I would screw stuff up. But we are a very well oiled production machine, and we know. I mean, I literally, I Steve and I will start a day, and I'll be like. What do we have to finish in this sequence? Well, it's a 14 minute sequence. Oh, it's a 14 minute story. Okay, well, so then today should be about between five and seven minutes. Yeah, it's going to be six minutes, and then we'll finish today, and I'll be like, man, we got nine minutes today. So we've got a bunch for new media to put online when the episode airs, or we only got four minutes today. We're going to need to take tomorrow's sequence that we're shooting. We're going to need to add some color and some deeper explanation into some of the parts parts of it in order to build up that screen time.
@@ -866,7 +866,7 @@ Yeah.
 And. Would be impossible with a it doesn't scale is the only bad news
 
 [00:33:30] Adam:  
-and that yeah it's difficult to scale and that's the thing that is one of the things I'm going to miss the most is this crew which we've this crew we have is so tight and so amazing and so dedicated they are all thrilled by every aspect of the process as much as I am and I know I've said it before but you know I really hope I can keep this crew busy that's my goal
+And that yeah it's difficult to scale and that's the thing that is one of the things I'm going to miss the most is this crew which we've this crew we have is so tight and so amazing and so dedicated they are all thrilled by every aspect of the process as much as I am and I know I've said it before but you know I really hope I can keep this crew busy that's my goal
 
 [00:33:54] Norm:  
 Hey we'll have a lot more projects next year
@@ -875,16 +875,16 @@ Hey we'll have a lot more projects next year
 Absolutely
 
 [00:33:56] Norm:  
-there we go and on that note thanks for watching thanks for listening this episode is Still Untitled please send us your questions you can tweet us at Tested.com or send us an email podcast at tested what is it
+There we go and on that note thanks for watching thanks for listening this episode is Still Untitled please send us your questions you can tweet us at Tested.com or send us an email podcast at tested what is it
 
 [00:34:08] Will:  
 podcast@tested.com domain
 
 [00:34:10] Norm:  
-simple
+Simple
 
 [00:34:10] Will:  
-as that the website is on
+As that the website is on
 
 [00:34:12] Norm:  
 Oh yeah we have like Gmails podcast@tested.com
@@ -893,10 +893,10 @@ Oh yeah we have like Gmails podcast@tested.com
 Right questions for Adam is what you put in the subject line then they go in the right folder
 
 [00:34:17] Norm:  
-questions for Adam and we'll be back next week with another episode
+Questions for Adam and we'll be back next week with another episode
 
 [00:34:20] Will:  
-all right bye guys thanks for watching
+All right bye guys thanks for watching
 
 [00:34:21] Norm:  
-bye, bye.
+Bye, bye.

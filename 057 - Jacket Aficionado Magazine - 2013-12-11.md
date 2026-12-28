@@ -35,7 +35,7 @@ Joey is a Swiss Army knife. That's what Joey is.
 Joey is he's much more than a Swiss Army knife. But yes,
 
 [00:00:41] Adam:  
-true.
+True.
 
 [00:00:41] Will:  
 How you're on the road still? You were you did you were in New York last week? You were in Detroit last time I talked to you.
@@ -101,7 +101,7 @@ The taxonomy collection, yeah.
 Yeah, yes, taxidermy,
 
 [00:03:50] Will:  
-taxidermy. They have taxidermy. They have dinosaurs. They have the Planetarium is there,
+Taxidermy. They have taxidermy. They have dinosaurs. They have the Planetarium is there,
 
 [00:03:54] Norm:  
 And it's real, and it's the home of the Hayden Planetarium,

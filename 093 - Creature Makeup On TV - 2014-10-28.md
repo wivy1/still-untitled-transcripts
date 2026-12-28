@@ -101,7 +101,7 @@ Specifically about TV shows.
 Yeah, there’s a
 
 [00:01:36] Norm:  
-difference.
+Difference.
 
 [00:01:38] Frank:  
 Well, yeah, I mean the schedule is different, the budgets are different, the way it's kind of shot is a little bit different.
@@ -632,7 +632,7 @@ I mean, It is being affected.
 It isn’t. It isn’t. I mean, you got to every job has to progress. I mean, you can say the same thing about model makers. Like, have model makers been affected by CG? Hell yeah. So is makeup, but there's still models being
 
 [00:16:34] Adam:  
-built. There are still models being built, but maybe 10% of the amount that was being built 10 years ago, and maybe 3% of what was being built 20 years ago.
+Built. There are still models being built, but maybe 10% of the amount that was being built 10 years ago, and maybe 3% of what was being built 20 years ago.
 
 [00:16:42] Frank:  
 Yeah,
@@ -746,7 +746,7 @@ Sure.
 I want to send him a
 
 [00:18:52] Adam:  
-mold. Technically, you should hire Frank, but if for some reason you have a problem with Frank, I'll just send you something.
+Mold. Technically, you should hire Frank, but if for some reason you have a problem with Frank, I'll just send you something.
 
 [00:18:59] Will:  
 Come on,

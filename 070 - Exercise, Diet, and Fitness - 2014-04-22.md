@@ -305,7 +305,7 @@ Yeah,
 Possibly,
 
 [00:05:30] Will:  
-possibly. Why? Why is Buck Rogers laying fallow all these many years?
+Possibly. Why? Why is Buck Rogers laying fallow all these many years?
 
 [00:05:30] Adam:  
 I know, Jesus.
@@ -551,7 +551,7 @@ Yeah, absolutely. Morning, morning, morning.
 Oh yes, you
 
 [00:12:40] Will:  
-lose. Always the same time.
+Lose. Always the same time.
 
 [00:12:41] Adam:  
 You lose a pound and if you weigh yourself that you want something a fascinating little science experiment. Weigh yourself before you go to bed and weigh yourself in the morning. You'll be a pound and a half lighter.

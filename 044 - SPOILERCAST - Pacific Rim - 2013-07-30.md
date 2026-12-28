@@ -470,7 +470,7 @@ Oh yeah,
 Yeah.
 
 [00:12:23] Adam:  
-spoilers.
+Spoilers.
 
 [00:12:24] Adam:  
 Put that on the title.

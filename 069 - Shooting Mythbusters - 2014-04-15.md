@@ -284,7 +284,7 @@ But they didn't. They didn't have recipe. They just said chuck the food in the f
 Right. Wait. Wait. Wait. Wait. Wait. I'm giving away the joke. Hold on. Earlier, the question was the
 
 [00:04:46] Will:  
-aristocrats.
+Aristocrats.
 
 [00:04:47] Adam:  
 The aristocrats. Yes. Earlier, the second question was: What is the literal translation of pasta puttanesca?
@@ -416,7 +416,7 @@ Yes, let me Google that for you. So,
 We were going to talk about
 
 [00:06:44] Adam:  
-cameras.
+Cameras.
 
 [00:06:44] Will:  
 Well,
@@ -563,7 +563,7 @@ We saw it at NAB
 Two years
 
 [00:10:24] Will:  
-ago.
+Ago.
 
 [00:10:24] Unknown speaker:  
 They have.
@@ -905,7 +905,7 @@ It was probably the first one that you could do review on the camera and stuff l
 Yeah, with the eye
 
 [00:20:16] Will:  
-viewfinder.
+Viewfinder.
 
 [00:20:17] Adam:  
 Yeah, the viewfinder. Well, we had one before that without a viewfinder, and it was a nightmare. And actually, Scott literally, like at one point, I remember somebody taping a clamshell to the top of the high speed camera so Saza could wear it on his shoulder and actually follow stuff. Oh yeah, but it was total kludge.
@@ -1058,7 +1058,7 @@ I laughed. I made the tribble. I made the little tribble.
 That's yeah. That's the problem with tribbles, Adam. Trouble,
 
 [00:23:50] Adam:  
-trouble.
+Trouble.
 
 [00:23:50] Will:  
 Oh, my bad.

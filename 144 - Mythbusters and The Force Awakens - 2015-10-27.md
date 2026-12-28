@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam
 
 [00:00:39] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:40] Will:  
 Hello, gentlemen.
@@ -95,7 +95,7 @@ Oh yeah, yeah. You showed us two angles because you showed us the.
 Yeah
 
 [00:03:50] Will:  
-there's a shot. There's like a two-thirds isometric, and then there's one from the side. The one from the side was unbelievable.
+There's a shot. There's like a two-thirds isometric, and then there's one from the side. The one from the side was unbelievable.
 
 [00:03:57] Adam:  
 Yeah, it really. We didn't even expect that that would. I know, it's awful. I'm so sorry.
@@ -113,7 +113,7 @@ So you guys have done 13 or 14 years.
 14 years. 14. 2002 is when we started filming
 
 [00:04:15] Will:  
-of MythBusters. What, I mean, at this point you have a team that you've worked with now for a really, really long time.
+Of MythBusters. What, I mean, at this point you have a team that you've worked with now for a really, really long time.
 
 [00:04:23] Adam:  
 Some of them have been with us as long as 12 years, and I think you know the shortest timer is like seven years. Oh. So this is a family. It is a family, and it is an incredible, incredible crew. And I might have said this before, but it's also a small crew. We're only about 19, 20 people in San Francisco, and if you walk on the set of most television shows, it's like 70 or 80 people on that set. So we really like it intimate and Quiet and, like I said, it's family in every sense of the word. We've all seen each other at our best. Yeah. And we have all seen each other at our worst.
@@ -125,7 +125,7 @@ Well, and I mean, I have to imagine that that has to be. I mean, it's emotional 
 Yes,
 
 [00:05:09] Will:  
-but, like, just the people is the thing that I get upset about.
+But, like, just the people is the thing that I get upset about.
 
 [00:05:15] Adam:  
 Yeah, well one thing is Jamie and I do extracurricular stuff. We've done some stuff for corporations. The fact is, whenever we do we try and hire our people to do it, and most of the time we're successful. And I truly hope to keep as many of these folks busy in the next year as I can because I work incredibly well with this group. And one of the things we say to clients is, if you'd like this video to be done in the time frame that we want to do it in, because it's very tight you got to hire our crew because our crew knows exactly how to work with us.
@@ -143,7 +143,7 @@ And I don't think you're gonna say thank you, right?
 Yeah, exactly. Thank you for letting us know. I'm retweeting constantly,
 
 [00:07:16] Norm:  
-and I don't think you're gonna feel that impact for years. It's. I think in a lot of respects, it's like astronauts who watch Star Trek,
+And I don't think you're gonna feel that impact for years. It's. I think in a lot of respects, it's like astronauts who watch Star Trek,
 
 [00:07:23] Adam:  
 Right, Yes
@@ -158,7 +158,7 @@ Yeah and it's parents come up and we've become sort of. I've said this before, b
 Me too.
 
 [00:08:30] Adam:  
-and they're right. This is it's totally both feet. I was in the elevator in Las Vegas yesterday, did a corporate appearance yesterday, and this guy gets in and says, " I'm a I'm a sign painter. I was a sign painter for 30 years. Now I paint boats for the LA County Sheriff's Department, and I I I love your show. I've been watching it since the beginning. You know, just Wait, what was my original point?
+And they're right. This is it's totally both feet. I was in the elevator in Las Vegas yesterday, did a corporate appearance yesterday, and this guy gets in and says, " I'm a I'm a sign painter. I was a sign painter for 30 years. Now I paint boats for the LA County Sheriff's Department, and I I I love your show. I've been watching it since the beginning. You know, just Wait, what was my original point?
 
 [00:08:52] Will:  
 How many boats does the LA County Sheriff's Department need painted?
@@ -269,7 +269,7 @@ Okay.
 When my steering wheel stopped working,
 
 [00:12:58] Will:  
-that's exciting.
+That's exciting.
 
 [00:12:59] Adam:  
 To be clear, your two front wheels are linked together by an arm, and that arm has a joint on it that attaches to your power steering module. That is where your steering wheel connects to your car.
@@ -293,7 +293,7 @@ Right. This is no. It is effectively. I was without a steering wheel from. I was
 280 gets curvy,
 
 [00:13:42] Adam:  
-and I started swerving across all four lanes in full traffic.
+And I started swerving across all four lanes in full traffic.
 
 [00:13:47] Will:  
 Oh, this is terrifying!
@@ -335,7 +335,7 @@ And we sit there, and the cars that are going by are buffeting us.
 Yeah,
 
 [00:14:55] Adam:  
-terrifying.
+Terrifying.
 
 [00:14:56] Will:  
 You must have been. Did you get the? When did you get the shakes? Was this? Was when you were on that?
@@ -374,10 +374,10 @@ Were you just replaying it in your head over and over again?
 It wasn't even like I was replaying it. It was more just like the adrenaline rush that I dealt with, just just totally threw me over the moon in terms of being able to be sort of. It wasn't like I was irrational or even like shaky. It was just like that's messed up. That was the scariest thing that has ever happened to me in a car. Full stop. And I'm including all the things I've done,
 
 [00:16:32] Will:  
-including the upside down, almost drowning thing,
+Including the upside down, almost drowning thing,
 
 [00:16:33] Adam:  
-upside down. Yeah, no, upside down in a car in the water. That wasn't as scary as this.
+Upside down. Yeah, no, upside down in a car in the water. That wasn't as scary as this.
 
 [00:16:38] Will:  
 Yeah, I can't imagine.
@@ -392,7 +392,7 @@ Exactly. Yeah, I mean that that I I don't I still drive a little bit differently
 It's five lanes,
 
 [00:16:55] Will:  
-and there's a ton of bridges, so there's bridge abutments everywhere.
+And there's a ton of bridges, so there's bridge abutments everywhere.
 
 [00:16:59] Adam:  
 Yep.
@@ -401,7 +401,7 @@ Yep.
 People drive between 55 and 90 miles an hour on that stretch of road,
 
 [00:17:04] Norm:  
-and it gets curvy moving into the city.
+And it gets curvy moving into the city.
 
 [00:17:06] Will:  
 Yeah and it's really windy, and
@@ -476,10 +476,10 @@ It's essentially a train without rails at that point.
 Yeah, I guess you're right. I guess
 
 [00:18:30] Norm:  
-tapping the brake
+Tapping the brake
 
 [00:18:31] Adam:  
-tapping the brake, adjusting, tapping the brake, getting your siren on. All right, let's talk about the really important thing.
+Tapping the brake, adjusting, tapping the brake, getting your siren on. All right, let's talk about the really important thing.
 
 [00:18:37] Will:  
 Back to the Future Day. Oh wait, 25 years ago today.
@@ -560,7 +560,7 @@ I think there'll probably be some preview screenings out in the Bay area as well
 So along with the tickets going on sale, I mean the movie's not out for about two months at this point, a little less than two months,
 
 [00:19:47] Will:  
-month and a half.
+Month and a half.
 
 [00:19:47] Norm:  
 So there's also the final theatrical trailer.
@@ -578,7 +578,7 @@ Well, well, the girl seems to be more prominent.
 Yes. So I know some people out there will not want to hear too much spoiler. We can have like
 
 [00:20:14] Adam:  
-about what we're assuming.
+About what we're assuming.
 
 [00:20:15] Norm:  
 Yes.
@@ -620,7 +620,7 @@ No, it wasn't.
 when the things come over the grassy hill and you're like, oh, there's going to be a huge fight. It's going to be outside on grass. It can be like hoth, but outside. I want to see the and then
 
 [00:20:48] Norm:  
-there's a lot of Jar Jar in that trailer also.
+There's a lot of Jar Jar in that trailer also.
 
 [00:20:50] Adam:  
 Oh yeah. Well, anyway I got Misty. I got Misty. It felt great. I'm really excited about. I'm just really excited. I feel like I'm seeing exactly what Abrams does, which was pay homage and to modernize the franchise. And he is the you know all you have to do is watch eight millimeter. No,
@@ -701,19 +701,19 @@ More there's a lot said in the trailer and not shown visually, but I think said 
 R two D
 
 [00:23:08] Norm:  
-two in R2,
+Two in R2,
 
 [00:23:09] Adam:  
-you kind of imagine. looking at it-
+You kind of imagine. looking at it-
 
 [00:23:13] Norm:  
 There's in the teaser trailer, and I believe in the trailer, there's a brief shot of a fire at night, and you see R2
 
 [00:23:20] Adam:  
-and a hand reaches out his cloak, a mechanical hand,
+And a hand reaches out his cloak, a mechanical hand,
 
 [00:23:20] Norm:  
-and you assume that's Luke. So he's also not on the movie poster.
+And you assume that's Luke. So he's also not on the movie poster.
 
 [00:23:27] Will:  
 Well, is he? There are several masked characters Norm.
@@ -722,7 +722,7 @@ Well, is he? There are several masked characters Norm.
 He says he's obviously he. Mark Hamill has said on Instagram he is not Kylo Ren
 
 [00:23:34] Will:  
-because clearly in the lead up to a marketing for a J J Abrams film, no one's ever lied.
+Because clearly in the lead up to a marketing for a J J Abrams film, no one's ever lied.
 
 [00:23:38] Adam:  
 It's the sound of, it's, that's Adam Driver's voice.
@@ -743,7 +743,7 @@ Right you realize it's become mythology over the last 30 years.
 Well, that like I immediately went through and replayed all of the first three movies and was like, oh wait, okay, so Jedi were real in the Old Republic,
 
 [00:24:18] Adam:  
-right?
+Right?
 
 [00:24:18] Will:  
 And then there's 40 years, basically 35 years, and all of the stuff that happened that we know about the Jedi fight at the end of Episode Four,
@@ -800,13 +800,13 @@ or the Yoda or the Spock. Right, where in 2009 we knew Leonard Nimoy was part of
 right
 
 [00:25:58] Norm:  
-at the end of that movie. He got to live on,
+At the end of that movie. He got to live on,
 
 [00:26:00] Unknown speaker:  
 for that matter,
 
 [00:26:00] Norm:  
-or Kirk and in Spock, Leonard Nimoy rest in peace. He got. His character got to live on in that universe, just in the background. I love that he got to walk off into the sunset for some reason.
+Or Kirk and in Spock, Leonard Nimoy rest in peace. He got. His character got to live on in that universe, just in the background. I love that he got to walk off into the sunset for some reason.
 
 [00:26:12] Adam:  
 Yeah.
@@ -821,7 +821,7 @@ Well, I don't know either. I also i found myself loving the shot of Han and Chew
 Yeah.
 
 [00:26:32] Adam:  
-and my question is, who do they meet? Who is it they're meeting there? As they oh, we're not in danger. It's like right out of
+And my question is, who do they meet? Who is it they're meeting there? As they oh, we're not in danger. It's like right out of
 
 [00:26:39] Norm:  
 Is it Billy Dee?
@@ -848,7 +848,7 @@ For all intents and purposes, they are special appearances, guest appearances. W
 Also, by the way, I have no special knowledge on this front. Neither
 
 [00:27:30] Norm:  
-none of us do.
+None of us do.
 
 [00:27:30] Adam:  
 Yeah. I the things that I've heard from behind the scenes are merely qualitative things, like friends of mine at Lucasfilm who are saying it's awesome.
@@ -896,10 +896,10 @@ spice. That's what they're fighting over.
 If what's his name is there,
 
 [00:28:55] Adam:  
-there is a parody Twitter feed that is only tweeting quotes from Dune, except wherever the word spice is, they've added the word. Pumpkin
+There is a parody Twitter feed that is only tweeting quotes from Dune, except wherever the word spice is, they've added the word. Pumpkin
 
 [00:29:08] Norm:  
-spice.
+Spice.
 
 [00:29:11] Will:  
 Oh, that’s the funniest!
@@ -941,7 +941,7 @@ You don't hire Adam Driver to not be complex.
 No,
 
 [00:29:56] Will:  
-no, no.
+No, no.
 
 [00:29:56] Adam:  
 no, no. and so yeah, no, that's very exciting. I will tell you, by the way, that the first time I saw Darth Maul, when I worked at Industrial Light and Magic, we would once a month gather together to watch all the shots that had been completed by the company that month. And there was a guy in the edit room up there who would cut together all the completed effects shots, but they weren't with sound. That's a totally different thing. So he'd just cut it to some cool piece of music, and you'd go once a month and to see theater where we watched the Martian screening last week. And you'd sit there for probably 35 minutes to some cool soundtrack, and what? And you'd watch like a perfect storm mixed with bits from Pearl Harbor, mixed with bits from Episode Two. And that was the first time I saw Darth Maul, and we were, I must say, from inside the company, we were making lots of fun of Darth Maul from the very beginning. We kept we called him El Diablo. I mean, I-
@@ -1031,7 +1031,7 @@ I watched it about five years ago, and it's still really riveting and incredible
 Okay, so what are your takeaways going into the final push for the Star Wars stuff? Do you think JJ is going to pull a Star Trek Into Darkness
 
 [00:32:01] Adam:  
-reboot the universe?
+Reboot the universe?
 
 [00:32:02] Will:  
 No, no. Here you see him. Here you don't. He's not going to reboot the universe. He can't do that.
@@ -1070,10 +1070,10 @@ Oh, I've never
 Silverado is a phenomenal movie, and Kasdan is just one of the really he's one of the true great old guard Hollywood screenwriters. So I just have the highest hopes that this film is genuinely great. Yeah,
 
 [00:33:04] Norm:  
-and I think,
+And I think,
 
 [00:33:04] Adam:  
-and I'm really excited.
+And I'm really excited.
 
 [00:33:05] Norm:  
 One of the reasons Star Wars endures is that it's a classic hero's journey.
@@ -1127,13 +1127,13 @@ Right, right, right.
 It's Goonies. It's Super Eight. It's ragtag team of people from different places coming together and then having an impact on the world,
 
 [00:33:59] Will:  
-which is the best of Star Wars.
+Which is the best of Star Wars.
 
 [00:34:00] Adam:  
 And at the key moment, where they're all going to be riding bicycles towards the, and
 
 [00:34:04] Will:  
-then they fly up in the air
+Then they fly up in the air
 
 [00:34:06] Adam:  
 Exactly.
@@ -1166,7 +1166,7 @@ Oh yeah, no, I know you will.
 Yeah, John Boyega, Daisy Ridley, the newcomers, and then there's like a cast photo. Remember that classic black and white photo where they're all at the round table and stuff like that. And people have forgotten that they announced a cast member that has not, and it's not Domhnall Gleeson.
 
 [00:34:52] Adam:  
-all right.
+All right.
 
 [00:34:53] Will:  
 If you haven't seen it, somebody Medley Weaver went back and recut
@@ -1196,13 +1196,13 @@ I will totally do that
 If you search for, there's an IO9 story that's called " This Force Awakens style trailer with the original trilogy footage gives us thrills." Chills,
 
 [00:35:19] Adam:  
-chills,
+Chills,
 
 [00:35:20] Will:  
 Yeah,
 
 [00:35:21] Adam:  
-excellent. I think that's a great place to stop.
+Excellent. I think that's a great place to stop.
 
 [00:35:23] Will:  
 Throw your phone,
@@ -1241,7 +1241,7 @@ Okay, but we'll do it soon.
 Yeah,
 
 [00:35:46] Norm:  
-and we're going to be in Alcatraz tonight.
+And we're going to be in Alcatraz tonight.
 
 [00:35:47] Will:  
 Yeah.
@@ -1271,4 +1271,4 @@ Thanks for watching.
 Bye,
 
 [00:36:03] Norm:  
-bye.
+Bye.

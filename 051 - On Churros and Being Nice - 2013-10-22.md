@@ -1097,7 +1097,7 @@ Yes. Yeah. Oh, that's the big one.
 Well, it's not a problem for me because I'm always right. It's
 
 [00:31:41] Adam:  
-true.
+True.
 
 [00:31:42] Norm:  
 Well, actually, it doesn't matter if I'm right as long as they're wrong.

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I am Adam,
 
 [00:00:48] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:49] Will:  
 Some people have suggested that we might it might finally, after like 130 episodes, be time to come up with a title. For Still Untitled,
@@ -26,7 +26,7 @@ I don’t think so. [unclear: Yeah.] I think that’s a thing now.
 I think. I think. I like. I like. I mean, Still Untitled came out of
 
 [00:01:04] Norm:  
-for better or worse.
+For better or worse.
 
 [00:01:04] Will:  
 My love, our shared love. Actually, one of the first things we realized as a group was that we all love almost famous.
@@ -47,7 +47,7 @@ I have a little bit of housekeeping.
 Yes,
 
 [00:01:19] Norm:  
-way back from Comic Con, I forgot to mention this when we recorded last. The Rocketeer buckle that you received.
+Way back from Comic Con, I forgot to mention this when we recorded last. The Rocketeer buckle that you received.
 
 [00:01:25] Adam:  
 Yes,
@@ -83,7 +83,7 @@ Yeah, no, no, no. It's [unclear: a,/-] it is exact in almost every single detail
 Yes,
 
 [00:02:37] Adam:  
-the scandalous.
+The scandalous.
 
 [00:02:38] Will:  
 He got a good read on it.
@@ -179,10 +179,10 @@ We do.
 Yes,
 
 [00:06:32] Adam:  
-we do have
+We do have
 
 [00:06:33] Will:  
-more tangents.
+More tangents.
 
 [00:06:33] Adam:  
 I do have another tangent.
@@ -206,10 +206,10 @@ We rode. We talked to them and rode at Maker Faire in 2014, I think. And I like 
 Yeah, and it's actually so Onewheel. For those of you who haven't seen one, it's basically a skateboard with a giant like eight inch
 
 [00:07:09] Norm:  
-go kart
+Go kart
 
 [00:07:10] Adam:  
-go kart tire. Yeah, so it's like five inches wide and eight inches tall, a slick in the middle, and it self balances like a Segway. You do need a sense of balance to ride it. It's not instantaneous, like a
+Go kart tire. Yeah, so it's like five inches wide and eight inches tall, a slick in the middle, and it self balances like a Segway. You do need a sense of balance to ride it. It's not instantaneous, like a
 
 [00:07:23] Norm:  
 Onewheel.
@@ -221,7 +221,7 @@ But the thing I liked about it is it felt less like a skateboard, which I have n
 They're terrifying
 
 [00:07:29] Will:  
-and much more like a wakeboard or a snowboard, where you're kind of gently carving because the wheel's a little bit underinflated, maybe, and you kind of rock from side to side.
+And much more like a wakeboard or a snowboard, where you're kind of gently carving because the wheel's a little bit underinflated, maybe, and you kind of rock from side to side.
 
 [00:07:37] Adam:  
 It also means that this giant wheel also means that it takes obstacles beautifully. Like I've ridden over stones and pieces of wood and short curbs like an inch. And it you just don't even feel. it.
@@ -236,7 +236,7 @@ Totally fine. And so I rode it around the mission here, and it's my new favorite
 So
 
 [00:07:55] Adam:  
-automatic transportation
+Automatic transportation
 
 [00:08:04] Will:  
 On that, Norm tested the boosted board earlier this year or last year.
@@ -287,7 +287,7 @@ Well, yeah, no, it stops. Stops, especially since you're leaning and you're bala
 As it is, [unclear: as it goes./-]
 
 [00:09:03] Adam:  
-luckily we were out on Treasure Island on a big tarmac, so I had some space to do it.
+Luckily we were out on Treasure Island on a big tarmac, so I had some space to do it.
 
 [00:09:07] Will:  
 Have you taken it someplace where there's dirt? Because like that's the place the boosted board breaks down. And I know you've taken your SBU out into the desert before.
@@ -302,10 +302,10 @@ I assume that the Onewheel with the big giant wheel and totally sealed body is p
 It’s made for off roading, so we are actually going up to Gold Country. I don't sure when this will air, but I'm heading up to Gold
 
 [00:09:27] Will:  
-later today,
+Later today,
 
 [00:09:28] Adam:  
-tonight.
+Tonight.
 
 [00:09:28] Will:  
 Yeah.
@@ -332,10 +332,10 @@ But wait, there's. But wait, we're not. There's no real podcast here this week. 
 How to do this quickly? Weird Al Yankovic was in town this weekend. He performed at the Masonic Hall, and since weird, weird,
 
 [00:09:55] Will:  
-weird,
+Weird,
 
 [00:09:55] Adam:  
-weird, and I know each other a little bit.
+Weird, and I know each other a little bit.
 
 [00:10:05] Will:  
 Do you call him Mister Weird?
@@ -413,7 +413,7 @@ Right.
 But it was like I got high fives and stuff as I'm riding down the street, and then occasionally somebody would yell something obscene at you and be like, " Get the hell off the road, you, you know." And so
 
 [00:11:22] Adam:  
-hipster,
+Hipster,
 
 [00:11:23] Will:  
 Right?
@@ -491,7 +491,7 @@ Yeah.
 Oh,
 
 [00:13:01] Will:  
-having easy last mile.
+Having easy last mile.
 
 [00:13:03] Norm:  
 It gets you. It gets you out more, but not necessarily.
@@ -506,7 +506,7 @@ It's amazing the difference between just like walking and standing versus sittin
 Yeah, so I'm gonna have to I don't know take up hiking the moment we're done. I don't you know like
 
 [00:13:33] Will:  
-just get a giant dog something that you have to go out and run five miles a day. It'll work itself out
+Just get a giant dog something that you have to go out and run five miles a day. It'll work itself out
 
 [00:13:33] Adam:  
 Exactly.
@@ -524,7 +524,7 @@ Do the Seveneves wrap?
 Okay, we're gonna finish Seveneves. So
 
 [00:13:47] Will:  
-from this point on. Spoilers abound.
+From this point on. Spoilers abound.
 
 [00:13:48] Adam:  
 Spoilers abound. Also, I really appreciate. I read the comment on Tested where someone, or maybe someone, tweeted to me, " Hmm, the third time Will and Adam said, 'Don't listen any further if you don't want to spoil,' they actually, I think it was a she, she actually turned the podcast off at that point." Thank you. That is exactly how this works. I didn't want to spoil what Seveneves is about. So, if you are going to continue to listen to this, and you want to read Seven, actually, I'll just say this: if you want to read Seveneves, don’t listen to anything we’re about to say.
@@ -536,10 +536,10 @@ We don't want you to listen anymore.
 We want you to stop. We've given you some fun, fun,
 
 [00:14:18] Will:  
-go away,
+Go away,
 
 [00:14:18] Adam:  
-fun front end stuff.
+Fun front end stuff.
 
 [00:14:22] Will:  
 Go outside. Go for a walk.
@@ -551,7 +551,7 @@ Go outside. Go read Seveneves. Come back and listen to this because Will and I c
 Yes.
 
 [00:14:23] Adam:  
-which take place on Earth and then on the International Space Station, or Izzy as it was, and the third part of this book. And this is a spoiler alert, so you can stop listening right now.
+Which take place on Earth and then on the International Space Station, or Izzy as it was, and the third part of this book. And this is a spoiler alert, so you can stop listening right now.
 
 [00:14:40] Will:  
 Like, just bye. We'll see you next week. Thanks for watching.
@@ -566,7 +566,7 @@ Like, just bye. We'll see you next week. Thanks for watching.
 5,000 years
 
 [00:14:48] Will:  
-after the hard rain.
+After the hard rain.
 
 [00:14:49] Norm:  
 After, after the... You cried.
@@ -602,10 +602,10 @@ But the for me the crying started with there are 40 people left, right? Out of a
 For me, it started with that there were seven, and I really like just just the reveal that. Yeah,
 
 [00:15:25] Norm:  
-definitely chills. Less so crying, but the crying moment is the Doob the final walk of Doob, and Dinah, on,
+Definitely chills. Less so crying, but the crying moment is the Doob the final walk of Doob, and Dinah, on,
 
 [00:15:33] Will:  
-on the outside of the cradle,
+On the outside of the cradle,
 
 [00:15:33] Norm:  
 on the outside of the cradle. Beautiful. And then he comes. He they talk about how in the future the kids, you know, the future generations will develop, and they'll and then he came back and he died.
@@ -635,7 +635,7 @@ He’s the bad blogger. Who is he supposed to be?
 [unclear: He’s a/He’s, I, I.]
 
 [00:16:07] Will:  
-drudge or Breitbart.
+Drudge or Breitbart.
 
 [00:16:07] Adam:  
 In my mind, he looks a lot like John Stossel or Geraldo Rivera.
@@ -686,10 +686,10 @@ I felt like that entire arc. We didn't talk about this when we talked about this
 Well, Again, especially the pointless. I mean, Neal makes it really clear his politics on the matter. The pointless echo chamber of opinion movement that Julia engenders the moment she arrives,
 
 [00:17:40] Norm:  
-and how effective it is,
+And how effective it is,
 
 [00:17:40] Adam:  
-and how effective and poisonous it is.
+And how effective and poisonous it is.
 
 [00:17:43] Will:  
 And it's been a while since I read this, Ada. Was she Ieda? Like her, I thought. I thought even worse than Julia was the Ieda character. Her manipulation of the willful ignorance. This we did talk about this a little bit. Like the the rise of modern American conservatism,
@@ -707,10 +707,10 @@ And if you're going to jump 5,000 years. In the future, [unclear: I/Yeah. Right.
 Billions and
 
 [00:18:59] Adam:  
-millions, yeah,
+Millions, yeah,
 
 [00:19:00] Norm:  
-billions, billions of people.
+Billions, billions of people.
 
 [00:19:02] Will:  
 They turned what used to be the moon into a ring of connected habitats around the yeah.
@@ -746,7 +746,7 @@ And now, just looking forward, and the consequences is what the whole third part
 But I mean,
 
 [00:20:38] Norm:  
-that's all the fun part.
+That's all the fun part.
 
 [00:20:39] Will:  
 It sets the stage for an even greater conflict. Because I think what I think. My thought at the end of this was that the differences in the seven Eves races, the races that spawned from the seven characters at the end of part two,
@@ -761,7 +761,7 @@ was that the kind of fascist uprising of Dinah's father's clan that dug in under
 And that's the big twist.
 
 [00:21:17] Will:  
-in the depths of the trench. And they also left the he also left the Martian thread hanging.
+In the depths of the trench. And they also left the he also left the Martian thread hanging.
 
 [00:21:21] Adam:  
 The Martian thread is still hanging out there,
@@ -773,10 +773,10 @@ I think they’re dead.
 But for the most part,
 
 [00:21:24] Will:  
-you assume
+You assume
 
 [00:21:24] Adam:  
-all three attempts to save humanity worked.
+All three attempts to save humanity worked.
 
 [00:21:27] Will:  
 Well, the three that we know about.
@@ -788,7 +788,7 @@ And that’s the optimistic,
 Yeah,
 
 [00:21:29] Adam:  
-and that is what's crazy.
+And that is what's crazy.
 
 [00:21:30] Norm:  
 The endurance we will change the way we live, the way we will go to [unclear: the/these] extreme lengths, but we can make it. Which leads you to think, man, if that was going to happen now. I don't think we would like it was so optimistic. The two years it took in this in the first half of the book.
@@ -815,7 +815,7 @@ To give people something to do and to something to focus. on.
 You have to have hope,
 
 [00:22:25] Adam:  
-which has the added advantage of maybe working.
+Which has the added advantage of maybe working.
 
 [00:22:28] Will:  
 Yeah,
@@ -836,7 +836,7 @@ So, I thought that the third part of the book could have easily been an Arthur C
 Oh, I think so too. Especially when you read the interviews and see that, and we talked about this on the podcast that Neal had developed this as a video game, as a television series, as a film, and it was very. I think that when you talk about developing that stuff. There's a lot to develop in the first two parts, but the third is where I think a lot of his
 
 [00:23:42] Norm:  
-world building,
+World building,
 
 [00:23:43] Adam:  
 world building, exciting passion went into, and it's sort of arbitrary how you where you stop that. So I really I found the set of reveals about the new world to be thrilling. I really liked the opening of the descendant of Dinah flying in the ultralight and riding the drafts [unclear sequence: Adam: again./Norm: Kath.] The deep dive into a technology that almost exists now that if given enough oxygen could burn more brightly. That is
@@ -878,7 +878,7 @@ And they said they ran out of tape.
 Yeah,
 
 [00:25:46] Norm:  
-they ran out of storage.
+They ran out of storage.
 
 [00:25:48] Will:  
 Well, and then the hard drives start failing, and you know the nothing that we build. This is occasionally we get talked to folks who work at Long Now on the 10,000 year clock, and like when people build something to last for a long time, now it lasts for 20 years or 100 years. Thinking about stuff on the scale of you know five millennia is terrifying. Frankly, it's beyond our ability to comprehend. So I really like I found the book wonderful. I hope that there's a TV series or something that continues..
@@ -920,28 +920,28 @@ oh is it yeah
 yes
 
 [00:27:29] Adam:  
-pause just for a second
+Pause just for a second
 
 [00:27:31] Will:  
 Okay I don't remember what we were talking about though
 
 [00:27:32] Norm:  
-we were talking about Seveneves
+We were talking about Seveneves
 
 [00:27:33] Adam:  
 Seveneves
 
 [00:27:33] Norm:  
-third part
+Third part
 
 [00:27:33] Adam:  
-the third part being so stylistically different
+The third part being so stylistically different
 
 [00:27:37] Norm:  
-art
+Art
 
 [00:27:38] Adam:  
-art
+Art
 
 [00:27:38] Will:  
 Oh right right theater is the first thing that comes back after the apocalypse
@@ -965,7 +965,7 @@ Right, right, right. Interesting. You're right because they had a singular
 Yes, right. Yes, where you know the especially the sea people because their connection is that one are the cell phone photos, yeah, and that's something that could only be told over time, and that's what they recognize, like. Fables from 5,000 years ago,
 
 [00:28:47] Will:  
-but also the CP the pingers wouldn't if they evolved to live in the water, they lose the ability to write, so their tradition becomes oral at that point. I would think,
+But also the CP the pingers wouldn't if they evolved to live in the water, they lose the ability to write, so their tradition becomes oral at that point. I would think,
 
 [00:28:56] Adam:  
 Yes, maybe.
@@ -983,7 +983,7 @@ Well, but I didn’t want to end after the second part.
 Yeah, you couldn’t have ended
 
 [00:29:09] Adam:  
-there. I but
+There. I but
 
 [00:29:12] Norm:  
 I think that would have been a fine conclusion.
@@ -1025,7 +1025,7 @@ Right?
 In a way that I thought this wasn't. Like I thought this was a very satisfying way to end this book, and
 
 [00:30:13] Adam:  
-but I agree with you. I want more.
+But I agree with you. I want more.
 
 [00:30:13] Will:  
 Yeah.
@@ -1082,7 +1082,7 @@ Oh, I didn't know that.
 I only know in the book the first and last pages. There's one. Weta did drawings of Izzy and drawing of the cradle,
 
 [00:31:49] Adam:  
-and the cradle and Izzy are beautiful.
+And the cradle and Izzy are beautiful.
 
 [00:31:50] Norm:  
 These are weta artists, but I don't think there's any other. illustrations.
@@ -1187,7 +1187,7 @@ Yeah I don't know if you guys had this experience, but I knew the two spoilers I
 First sentence,
 
 [00:34:11] Adam:  
-and then the book spans 5,000 years, which isn't in the first sentence. But I knew that, so I kept finding myself reading part two, wondering how long is part two going to be. When I first started part two, I thought this is going to be pretty short. We're going to get there pretty quickly.
+And then the book spans 5,000 years, which isn't in the first sentence. But I knew that, so I kept finding myself reading part two, wondering how long is part two going to be. When I first started part two, I thought this is going to be pretty short. We're going to get there pretty quickly.
 
 [00:34:34] Will:  
 I thought part two would span 5,000 years.
@@ -1268,7 +1268,7 @@ I wouldn't say Sandra Bullock is.
 I saw as Marcus
 
 [00:36:25] Will:  
-from part three?
+From part three?
 
 [00:36:28] Norm:  
 Marcus from part two, the Dinah's.
@@ -1334,7 +1334,7 @@ I can see that.
 Okay,
 
 [00:37:13] Norm:  
-that's the last thing I'll say. Sorry.
+That's the last thing I'll say. Sorry.
 
 [00:37:14] Adam:  
 All right.
@@ -1388,10 +1388,10 @@ Hey, let’s just announce it now. It's homework assignment.
 Homework assignment. Read Redshirts
 
 [00:38:35] Will:  
-because we’re going
+Because we’re going
 
 [00:38:35] Adam:  
-to talk about
+To talk about
 
 [00:38:35] Will:  
 Redshirts. Yeah, it's 180 pages. You'll blow through that.
@@ -1463,7 +1463,7 @@ See you guys then. Bye.
 Bye.
 
 [00:39:40] Norm:  
-and thank you guys for watching.
+And thank you guys for watching.
 
 [00:40:17] Will:  
 Bye.

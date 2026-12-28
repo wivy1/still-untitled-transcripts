@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:01:03] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:01:05] Adam:  
 Hello, gentlemen.
@@ -23,7 +23,7 @@ Hello.
 Hey, Adam. I don't know when this podcast is airing, but a couple of weekends ago,
 
 [00:01:10] Will:  
-today.
+Today.
 
 [00:01:10] Norm:  
 Today. So this past weekend, I was in LA for the RPF showcase.
@@ -47,10 +47,10 @@ Oh, I didn't realize that.
 He Frank volunteered to host it. It was a perfect space. There was a
 
 [00:01:37] Will:  
-he had a big pizza,
+He had a big pizza,
 
 [00:01:38] Norm:  
-and the organizers, Brad Fyfe, who was one of the RPF guys.
+And the organizers, Brad Fyfe, who was one of the RPF guys.
 
 [00:01:43] Adam:  
 Jedifyfe.
@@ -68,13 +68,13 @@ And it's square. And then had their logo, RPF logo, in pepperoni on it, and it w
 Wow,
 
 [00:02:05] Norm:  
-it was amazing. But anyway, the people who showed projects there,
+It was amazing. But anyway, the people who showed projects there,
 
 [00:02:08] Adam:  
 Oh, man.
 
 [00:02:08] Norm:  
-people brought their props, their costumes. I met Ryan Nagata, who is
+People brought their props, their costumes. I met Ryan Nagata, who is
 
 [00:02:14] Adam:  
 Mister Nagata. I have a couple of his pieces. He's an amazing maker.
@@ -104,7 +104,7 @@ He just finished his Apollo suit, so we shot a video about it.
 This is, I have...
 
 [00:02:35] Norm:  
-and yeah, he has. You have one of his Snoopy caps.
+And yeah, he has. You have one of his Snoopy caps.
 
 [00:02:38] Adam:  
 I got one of his Snoopy caps.
@@ -128,7 +128,7 @@ I didn't realize that they had a mesh top on those. I guess it's so you didn't g
 Yeah. In fact, actually, I was doing some testing of one of my suits the other day, and I got a direct experience of why you want something covering your brow in a helmet. But Nagata is a
 
 [00:03:12] Will:  
-sweat
+Sweat
 
 [00:03:12] Adam:  
 He's a maker of a completely sort of alien level detail.
@@ -170,7 +170,7 @@ Well, so when I one of the things I realized really quickly in college was that 
 The web was for amateurs,
 
 [00:04:53] Will:  
-kind of, yeah,
+Kind of, yeah,
 
 [00:04:54] Adam:  
 Yeah, yeah.
@@ -194,10 +194,10 @@ Right.
 In the early days, finding stuff in the internet was about using Lycos and Web Crawler and like using six different search engines and
 
 [00:06:35] Adam:  
-comparing results
+Comparing results
 
 [00:06:35] Will:  
-and finding something that was like what you were looking for.
+And finding something that was like what you were looking for.
 
 [00:06:39] Adam:  
 But even still, oh sorry, go ahead.
@@ -209,7 +209,7 @@ No, no, no. I was going to say then it became how do you ask the machine the que
 Bingo, and this
 
 [00:06:46] Will:  
-and that that was a sea change, and the people who are good at that were the people who ended up doing the stuff that Norm and I do.
+And that that was a sea change, and the people who are good at that were the people who ended up doing the stuff that Norm and I do.
 
 [00:06:53] Adam:  
 Right. Boolean searches and
@@ -254,7 +254,7 @@ Right.
 On in addition to the place that it ended up being published behind a paywall, some place that everybody can go read it. Especially if they're, and I think that's now a requirement. It was an executive order. If you're a publicly funded researcher, that stuff is really good because like when we started tested, we'd gone from a place where we had access to LexisNexis and some of that stuff to not anymore. And like suddenly you're making queries that end with Lexis Nexis transcript or you know like it's
 
 [00:09:11] Norm:  
-abstract
+Abstract
 
 [00:09:12] Will:  
 yeah how can you find the forum post where some somebody who didn't know better copy and pasted out.
@@ -281,7 +281,7 @@ Yes.
 The name and it's not just the actual name but the name that other people have been
 
 [00:09:53] Will:  
-tools parts, all that stuff.
+Tools parts, all that stuff.
 
 [00:09:55] Norm:  
 A specific problem you know it's you know a screen problem the name for how what the actual problem is Is like five different things.
@@ -305,7 +305,7 @@ Let me, yeah. Let me go from the outside in, so I start searching glass bottles,
 really
 
 [00:11:35] Adam:  
-where the cork and the cap go. That that is one of the primary classification indices for bottles.
+Where the cork and the cap go. That that is one of the primary classification indices for bottles.
 
 [00:11:42] Norm:  
 Wow!
@@ -398,7 +398,7 @@ What's that?
 If you reverse image search me, it gets real weird these days because of all the Oculus badness. Poor Norm. Norm's easily most most spread photograph. I think is a dumb picture of me wearing a pair of virtual reality goggles
 
 [00:15:05] Adam:  
-that's accidentally labeled Norm.
+That's accidentally labeled Norm.
 
 [00:15:07] Will:  
 No, no, no! Norm took the photo. Oh, Norm's most famous photo, far and away.
@@ -407,7 +407,7 @@ No, no, no! Norm took the photo. Oh, Norm's most famous photo, far and away.
 Just
 
 [00:15:12] Will:  
-billions of people have seen it at this point. You on Oculus? It's we had. Jeremy brought his Oculus over when he got it day three or whatever. We shot a video. I made a stupid face, and you know.
+Billions of people have seen it at this point. You on Oculus? It's we had. Jeremy brought his Oculus over when he got it day three or whatever. We shot a video. I made a stupid face, and you know.
 
 [00:15:22] Adam:  
 Hey, Jeremy! We had Jeremy on MythBusters this week.
@@ -614,7 +614,7 @@ Oh my God! Okay, this is. Why doesn't Google have this thing? The thing that por
 Oh, it gives you all the
 
 [00:21:09] Norm:  
-gives you the whole gives you the progression of the video.
+Gives you the whole gives you the progression of the video.
 
 [00:21:12] Will:  
 Man, that would be useful.
@@ -641,13 +641,13 @@ Books.google.com lets you search inside millions and millions of books.
 I have found that to be tremendous,
 
 [00:21:38] Will:  
-super useful
+Super useful
 
 [00:21:39] Adam:  
-for really esoteric bits of research. About recently on some Kubrick props, I found some great information on a very old book that was out of print on Google Books
+For really esoteric bits of research. About recently on some Kubrick props, I found some great information on a very old book that was out of print on Google Books
 
 [00:21:51] Will:  
-and stuff from those museum books catalogs.
+And stuff from those museum books catalogs.
 
 [00:21:54] Adam:  
 Museum catalogs; those can be very hard to find and very expensive if you do find them. So having them archived is terrific.
@@ -668,7 +668,7 @@ Yeah, so like if you often get Adam Savage or tested results,
 Yeah,
 
 [00:22:34] Will:  
-because you visit tested a ton.
+Because you visit tested a ton.
 
 [00:22:36] Adam:  
 I do sometimes, whether or not I am searching incognito, because I am a lot of my own link.
@@ -689,7 +689,7 @@ And speaking of actual positive and negative results of research, I have to say 
 If you are going to post them,
 
 [00:25:14] Adam:  
-if you are going to post them, if you are going to post it, post it so that people can see what you are doing. Again, I am big about the open-source stuff, and yes, I am protecting some sources of stuff that I am not supposed to know about, or people want to keep close, and we all do that in the prop community. But if you are going to put pictures of your stuff up online, make it nice so I can see it when I go. When I go to your props, I feel look. Amazon does the same thing. Enlarge image. Boom, whole window comes up with the image the same size.
+If you are going to post them, if you are going to post it, post it so that people can see what you are doing. Again, I am big about the open-source stuff, and yes, I am protecting some sources of stuff that I am not supposed to know about, or people want to keep close, and we all do that in the prop community. But if you are going to put pictures of your stuff up online, make it nice so I can see it when I go. When I go to your props, I feel look. Amazon does the same thing. Enlarge image. Boom, whole window comes up with the image the same size.
 
 [00:25:39] Will:  
 Sometimes it's big though. It's like 30% of the time.
@@ -728,13 +728,13 @@ Rumpelstiltskin stories. Rumpelstiltskin stories. Stories of when you figured ou
 Yeah. We will be back next week. I think the promotion is definitely still running. If you want to sign up for a tested premium membership, you can go to tested. Com membership. You will get an amazing poster of Adams toolboxes from ILM. I can't wait to get mine. We haven't printed them yet, and that's going on right now. You get a ton of extra content as well, and a bunch of other awesome stuff,
 
 [00:26:55] Norm:  
-as well as weeks of builds.
+As well as weeks of builds.
 
 [00:26:56] Will:  
 Weeks of builds, access to our party. There's a week of build going on right now. Norm,
 
 [00:26:59] Norm:  
-that's right.
+That's right.
 
 [00:27:00] Will:  
 What are we building this week?

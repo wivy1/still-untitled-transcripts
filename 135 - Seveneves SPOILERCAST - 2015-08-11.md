@@ -53,13 +53,13 @@ Let's talk a little bit about it generally without spoilers,
 Sure,
 
 [00:02:40] Will:  
-and then we'll give you guys a warning if you haven't finished it yet when there's going to be spoilers.
+And then we'll give you guys a warning if you haven't finished it yet when there's going to be spoilers.
 
 [00:02:44] Adam:  
 Yeah, and the spoilers are significant, so like, don't listen to the spoiler portion of this podcast if you're planning on reading the book because I think that I think it's pretty important to go into it. Without much foreknowledge,
 
 [00:03:00] Will:  
-as cold as possible.
+As cold as possible.
 
 [00:03:01] Adam:  
 Absolutely, for both of us, that was really important. But let's talk about it generally.
@@ -92,7 +92,7 @@ So to be clear, Neal developed this first as well. I don't even know what it was
 Yeah, it's all media,
 
 [00:03:54] Adam:  
-all media. So when he finally sat down to write it, this is from what I understand. It was a very developed world, and
+All media. So when he finally sat down to write it, this is from what I understand. It was a very developed world, and
 
 [00:04:04] Will:  
 It's really evident immediately.
@@ -107,25 +107,25 @@ You mean the movie that's about the square thing going into the round hole in Ap
 Well, there is that, right? So, okay, so this is a half spoiler because it happens fairly early in the book. The moon blows up very quickly. It becomes apparent that the large chunks that make up the moon are going to start raining down on Earth, and humanity will not survive this. So, how will humanity survive what they call the white rain, which is the
 
 [00:04:50] Will:  
-hard rain,
+Hard rain,
 
 [00:04:51] Adam:  
-the hard rain? Sorry, white
+The hard rain? Sorry, white
 
 [00:04:52] Will:  
-white sky, white
+White sky, white
 
 [00:04:53] Adam:  
-sky, and the hard rain. These are the two stages of chunks of the moon eventually falling down on Earth. On the order of thousands of years, how will humanity survive this? And that is pretty much the first two thirds of the book are devoted to that. Yeah, I
+Sky, and the hard rain. These are the two stages of chunks of the moon eventually falling down on Earth. On the order of thousands of years, how will humanity survive this? And that is pretty much the first two thirds of the book are devoted to that. Yeah, I
 
 [00:05:07] Will:  
-think we should cut spoilers now. Yeah. So,
+Think we should cut spoilers now. Yeah. So,
 
 [00:05:11] Adam:  
 Okay,
 
 [00:05:11] Will:  
-if this is interesting to you, go read the book. The podcast will be here when you're done.
+If this is interesting to you, go read the book. The podcast will be here when you're done.
 
 [00:05:15] Adam:  
 It will be here when you're done.
@@ -137,7 +137,7 @@ Okay.
 So the first portion of the book is really almost on a day by day basis concerned with how humanity one deals with the scientists of the world, letting the rest of the world know that the world is about to end,
 
 [00:05:37] Will:  
-and there's literally nothing you can do about it.
+And there's literally nothing you can do about it.
 
 [00:05:40] Adam:  
 There is nothing that can be done about this.
@@ -155,7 +155,7 @@ How humanity and just to be clear, not an immediate apocalypse. I think they're 
 Yeah. Yes. It's on the order of a couple of years at least, and so they've. There's time. There's time to sort of figure out, but he keeps on oscillating wonderfully between a sort of the micro and the macro, right? He chooses characters who are science communicators, who are also in relationships of their own, so they're dealing on a personal level with the tragedy that is happening, but they're also dealing on a global level with the tragedy that is happening, and it becomes quite riveting for that because Neal's very smart. He's thought this through on many many different levels about how people would react to this,
 
 [00:06:29] Will:  
-and you know the fascinating parts. So the book has three parts. If you read this, you know the book has three parts. The first part deals with the aftermath of the event. I think they call it right. So e plus zero to three years when the hard rain starts.
+And you know the fascinating parts. So the book has three parts. If you read this, you know the book has three parts. The first part deals with the aftermath of the event. I think they call it right. So e plus zero to three years when the hard rain starts.
 
 [00:06:44] Adam:  
 Yes.
@@ -173,10 +173,10 @@ Basically, and then the final part is 5,000 years later when they come back to E
 Five or four thousand,
 
 [00:06:55] Will:  
-four or five thousand,
+Four or five thousand,
 
 [00:06:56] Adam:  
-four or five thousand. Basically, the book spans 5,000 years, and it starts right about now.
+Four or five thousand. Basically, the book spans 5,000 years, and it starts right about now.
 
 [00:07:00] Will:  
 Basically.
@@ -194,7 +194,7 @@ So I would like in this spoiler cast to not spoil. Oh, do should we spoil what t
 People know if they read the book. If they're listening now,
 
 [00:07:20] Adam:  
-if they read the book,
+If they read the book,
 
 [00:07:21] Will:  
 I'm going to say it again. If you're listening now and you haven't finished the book, you're making a mistake.
@@ -206,7 +206,7 @@ You are making a mistake because you don't want to know this going in.
 I assumed in the okay, now we're going. It's real
 
 [00:07:32] Adam:  
-now. We're now it's really happening. I assumed Seveneves had to do with seven nights.
+Now. We're now it's really happening. I assumed Seveneves had to do with seven nights.
 
 [00:07:36] Will:  
 I had assumed it had to do with the seven chunks of the moon.
@@ -218,13 +218,13 @@ With and because in original it was seven chunks of the moon. I also noticed tha
 Yes,
 
 [00:07:44] Adam:  
-and so I found myself wondering what palindromic structure Neal found interesting to call it Seveneves. So let's walk through the spoilers of the book. So basically, the moon blows up into seven large chunks and thousands of tiny, tiny chunks, and it seems like fairly stable. Those chunks are up there in the. sky roughly where the moon was, but then after a very short period of time, in the order of a couple weeks
+And so I found myself wondering what palindromic structure Neal found interesting to call it Seveneves. So let's walk through the spoilers of the book. So basically, the moon blows up into seven large chunks and thousands of tiny, tiny chunks, and it seems like fairly stable. Those chunks are up there in the. sky roughly where the moon was, but then after a very short period of time, in the order of a couple weeks
 
 [00:08:07] Will:  
 Couple weeks, yeah,
 
 [00:08:07] Adam:  
-one of the chunks bangs into another and splits it, and this is when the penny drops and people start to realizing that's going to keep on happening.
+One of the chunks bangs into another and splits it, and this is when the penny drops and people start to realizing that's going to keep on happening.
 
 [00:08:15] Will:  
 The Neil deGrasse Tyson character says, " Oh, wait,
@@ -236,7 +236,7 @@ yeah,
 this isn't this. It's not because initially you think, oh, the moon explodes. It's just going to stay in the same orbit it's always been in. Everything's going to be cool,
 
 [00:08:25] Adam:  
-right?
+Right?
 
 [00:08:25] Will:  
 Not so much.
@@ -248,10 +248,10 @@ As soon as one chunk hits another and breaks it into two, then that's going to k
 And I haven't actually checked to make sure that the science is good on this, but I trust Neal to be at least close enough to you know. And
 
 [00:08:42] Adam:  
-he got this idea working for Bezos Space Company, tracking orbital debris
+He got this idea working for Bezos Space Company, tracking orbital debris
 
 [00:08:49] Will:  
-near Earth. Yeah,
+Near Earth. Yeah,
 
 [00:08:50] Adam:  
 Yeah, and this this idea came to him back then, and like we said, he's worked on this world extensively. In all these different media, before sitting down and writing the book, he said, " When he finally wrote the book, it was one of the faster books he'd written. It was like a year from start to finish.
@@ -293,37 +293,37 @@ Amalthea
 Amalthea I can't
 
 [00:10:01] Will:  
-the audio book I can't remember how they pronounce it in the audio book
+The audio book I can't remember how they pronounce it in the audio book
 
 [00:10:03] Adam:  
 Okay
 
 [00:10:03] Will:  
-they had one narrator with an Englishy voice and one narrator with a not Englishy voice so yeah
+They had one narrator with an Englishy voice and one narrator with a not Englishy voice so yeah
 
 [00:10:09] Adam:  
-so it's part of an experimental procedure to figure out how to mine asteroids in space
+So it's part of an experimental procedure to figure out how to mine asteroids in space
 
 [00:10:15] Will:  
 Right.
 
 [00:10:16] Adam:  
-because they're incredible resources of metals and even water
+Because they're incredible resources of metals and even water
 
 [00:10:19] Will:  
-by an Elon Musk analog
+By an Elon Musk analog
 
 [00:10:21] Adam:  
-by I guess
+By I guess
 
 [00:10:22] Will:  
-or his company
+Or his company
 
 [00:10:22] Adam:  
 Elon Musk or Jeff Bezos
 
 [00:10:24] Will:  
-either one
+Either one
 
 [00:10:25] Adam:  
 Yeah
@@ -335,7 +335,7 @@ yeah either works
 and they start flying resources up so at one point the Neil deGrasse Tyson character's son and he go up to Oregon where they've got a space facility where they're firing rockets every single day getting resources up onto Izzy and the re the like they're calling them what do they call the What are they
 
 [00:10:49] Will:  
-pods?
+Pods?
 
 [00:10:50] Adam:  
 Yeah, but they the material when they send up all the good like all the
@@ -344,7 +344,7 @@ Yeah, but they the material when they send up all the good like all the
 Oh vitamins
 
 [00:10:54] Adam:  
-vitamins
+Vitamins
 
 [00:10:55] Will:  
 Right yeah so this is the thing that was fascinating to me because it's something we learned talking to NASA folk. There's a ton of stuff that you're never going to be able to manufacture in orbit,
@@ -368,7 +368,7 @@ Right.
 It's very analogous to the old. There was an article on in the Atlantic or something a few years ago about the possibility of making a cheeseburger in a pre agrarian in an agrarian society. And like you don't think about it, but getting the cow slaughtered at the right time to have cheese that's fresh, and that tomatoes are in season, and that lettuce is in season, and that you can have bread because you have the flour that's been milled. It doesn't happen unless you have this massive civilization behind you, which is I think where the whole story kind of breaks down a little bit. But
 
 [00:11:50] Adam:  
-interesting. Okay, I hadn't thought about that. So there's a tremendous amount of time in the first part of the book covering the building of an infrastructure on an existing infrastructure to allow people to survive, to get as many people up there as scientists, thinkers, people who have the ability to make this habitat bigger.
+Interesting. Okay, I hadn't thought about that. So there's a tremendous amount of time in the first part of the book covering the building of an infrastructure on an existing infrastructure to allow people to survive, to get as many people up there as scientists, thinkers, people who have the ability to make this habitat bigger.
 
 [00:12:12] Will:  
 So the plan now. This is where I have my first question about the book. The plan, which we'll summarize briefly, is to use Izzy as the mothership, build a bunch of relatively cheap, simple capsules that can hook together and then spin to give artificial centripetal gravity.
@@ -383,13 +383,13 @@ Right, right, and you can't do things like prepare food.
 Right
 
 [00:12:38] Will:  
-without you know without gravity. So this is the place where my question is: Is the plan built by man by people on Earth designed by people on Earth a sinecure to Make the people that are going to get left behind not fall into chaos, or is this actually a good faith attempt to secure the future of humanity? And I think it's a sinecure.
+Without you know without gravity. So this is the place where my question is: Is the plan built by man by people on Earth designed by people on Earth a sinecure to Make the people that are going to get left behind not fall into chaos, or is this actually a good faith attempt to secure the future of humanity? And I think it's a sinecure.
 
 [00:13:03] Adam:  
 I think it's a little bit of both. I think that if it's going to work, yeah. And he addresses that
 
 [00:13:11] Will:  
-kind of, but not not explicitly.
+Kind of, but not not explicitly.
 
 [00:13:14] Adam:  
 Well, I think that there are some people who realize that it's a sinecure, and then there's some people like the Elon Musk character who is like, screw it. There's only one way this is going to work,
@@ -467,7 +467,7 @@ Because there's no closed systems in well, at least right now with current techn
 Right,
 
 [00:15:22] Will:  
-we don't have closed systems in space that don't require fairly constant replenishment. Even with the water recycling that's on ISS right now,
+We don't have closed systems in space that don't require fairly constant replenishment. Even with the water recycling that's on ISS right now,
 
 [00:15:29] Adam:  
 Right?
@@ -509,7 +509,7 @@ And then it was him.
 He's almost James Earl Jonesian. And I want him to just write, do an introduction for our stuff,
 
 [00:16:13] Adam:  
-completely, and such a sweet guy. Anyway, he talks.
+Completely, and such a sweet guy. Anyway, he talks.
 
 [00:16:15] Will:  
 He talks in his book about how in his books, one of his goals is to make you care so much about the character and so much about the things that the character cares about that something that's would be inconsequential in your day to day life is going to have a profound emotional impact. And the interesting thing about this, to me, is that you know this is a book that deals with 7 billion people being killed almost instantly,
@@ -524,7 +524,7 @@ Right.
 Yeah,
 
 [00:16:39] Will:  
-that was definitely moving. But the human, the tiniest of human losses, were the things that had the larger impact. The return of the Ymir and the chaos of that return,
+That was definitely moving. But the human, the tiniest of human losses, were the things that had the larger impact. The return of the Ymir and the chaos of that return,
 
 [00:16:54] Adam:  
 Yeah.
@@ -533,7 +533,7 @@ Yeah.
 the political inanity that I want to think in a situation where the survival of the species is at stake, we wouldn't have to deal with
 
 [00:17:02] Adam:  
-right.
+Right.
 
 [00:17:02] Will:  
 But maybe we would.
@@ -560,10 +560,10 @@ Right?
 And
 
 [00:17:32] Will:  
-which is the last thing you need in this situation,
+Which is the last thing you need in this situation,
 
 [00:17:33] Adam:  
-absolute last. And she's poison. She's fucking poisonous, and I hate that character so much.
+Absolute last. And she's poison. She's fucking poisonous, and I hate that character so much.
 
 [00:17:39] Will:  
 Profoundly dislike her.
@@ -590,10 +590,10 @@ Sorry. She's a poisonous character.
 She's a poisonous character, Julia. Yeah. And there is so much that they take you through in terms of those personal losses, even down to the Neil deGrasse Tyson type character falling in love,
 
 [00:18:13] Will:  
-like literally as the world is
+Like literally as the world is
 
 [00:18:14] Adam:  
-as the world is ending. Neal has an amazing ear for that oscillation between the micro and the macro.
+As the world is ending. Neal has an amazing ear for that oscillation between the micro and the macro.
 
 [00:18:24] Will:  
 It's just astounding because, like I said, the things that had the biggest impact were the smallest, smallest things, the loss of some robots or the you know something that that yeah
@@ -602,7 +602,7 @@ It's just astounding because, like I said, the things that had the biggest impac
 Yeah. So there is the book is packed with these beautiful moments, and you are really wondering as you are reading it how it's going to come about. Like, okay, so now I know the white rain is the hard rain is going to happen. So I am wondering when they're going to get to it, right? Like, are they going to get to it early? Because it feels at the beginning of the book like you are moving along at a very fast clip,
 
 [00:18:59] Will:  
-and is it going to be like a Michael Bay scene where? All of a sudden, there's there's basketball sized pieces of rock destroying cities left and right, and he kind of just skips over that.
+And is it going to be like a Michael Bay scene where? All of a sudden, there's there's basketball sized pieces of rock destroying cities left and right, and he kind of just skips over that.
 
 [00:19:09] Adam:  
 He does. He does. He gets to that point. So at the point at which the world is ending, he definitely moves the camera lens to the International Space Station just to deal with what's going on up there.
@@ -623,7 +623,7 @@ Yeah.
 And that's kind of
 
 [00:19:33] Adam:  
-which is line of sight for him from his compound in Oregon.
+Which is line of sight for him from his compound in Oregon.
 
 [00:19:36] Will:  
 In Alaska or Oregon? It's Alaska or Oregon? It's what Pacific Coast someplace?
@@ -641,7 +641,7 @@ in a vault underground because he's a miner.
 Yeah,
 
 [00:20:01] Adam:  
-and that's why she's on the space station because she's a metallurgist and mining specialist.
+And that's why she's on the space station because she's a metallurgist and mining specialist.
 
 [00:20:06] Will:  
 What's her name?
@@ -653,13 +653,13 @@ What's that?
 Dinah
 
 [00:20:07] Adam:  
-is it? Dinah, right? And Dinah is the one who is using robots to mine Amalthea,
+Is it? Dinah, right? And Dinah is the one who is using robots to mine Amalthea,
 
 [00:20:13] Will:  
 Yeah.
 
 [00:20:13] Adam:  
-the asteroid that actually turns out to be very important because most of the space station can live in the lee of Amalthea, which is a great protection against objects.
+The asteroid that actually turns out to be very important because most of the space station can live in the lee of Amalthea, which is a great protection against objects.
 
 [00:20:26] Will:  
 It's a big giant shield.
@@ -671,7 +671,7 @@ It's a huge shield, both from objects and from solar rays, which are the other v
 So.
 
 [00:20:33] Adam:  
-cosmic rays.
+Cosmic rays.
 
 [00:20:34] Will:  
 Okay, so we've gotten to the end of part one.
@@ -692,13 +692,13 @@ You got to know where your towel is. Yeah, there's this amazing moment when they
 Right
 
 [00:21:15] Will:  
-that probably we maybe made some mistakes on the design of
+That probably we maybe made some mistakes on the design of
 
 [00:21:19] Adam:  
 Right because they've also packed all of human history all of the books all of the movies every bit of media humanity has generated and been able to send up to the space to the colony
 
 [00:21:30] Will:  
-the segment when the Neil deGrasse Tyson character goes to Nepal and goes on like the so one of the things we didn't talk about at all is
+The segment when the Neil deGrasse Tyson character goes to Nepal and goes on like the so one of the things we didn't talk about at all is
 
 [00:21:39] Adam:  
 the lottery
@@ -710,16 +710,16 @@ the lottery is to bring the best and the brightest children of the world from ea
 yeah
 
 [00:21:45] Will:  
-and train them and send up the best the people who pass onto the station presumably with a bit of a female skew
+And train them and send up the best the people who pass onto the station presumably with a bit of a female skew
 
 [00:21:53] Adam:  
 Yes
 
 [00:21:53] Will:  
-for obvious reasons
+For obvious reasons
 
 [00:21:54] Adam:  
-it becomes very clear early in the book that women are far more suited for Space travel than men are.
+It becomes very clear early in the book that women are far more suited for Space travel than men are.
 
 [00:21:58] Will:  
 Right.
@@ -740,7 +740,7 @@ Right.
 That helps keeping everything running helps keep everything running. The other faction are the best and the brightest, representing as much of humanity as they were able to get up within the time allotted
 
 [00:22:35] Will:  
-by launching literally constantly for indefinitely.
+By launching literally constantly for indefinitely.
 
 [00:22:39] Adam:  
 And as you would imagine, the getting up onto the swarm towards the end becomes hotly contested. Nukes are detonated on Earth in order to protect one of the launch sites on the west coast of on the eastern coast of South America. It gets very very intense.
@@ -782,13 +782,13 @@ So this is this was my least favorite part of the book, frankly. The this the pa
 It was so stressful,
 
 [00:23:31] Will:  
-maddening.
+Maddening.
 
 [00:23:31] Adam:  
 It was super super stressful. And then you keep on wondering. So as you're reading it's like, the this is why books are better than movies, I think, on a kind of on a deep scale
 
 [00:23:45] Will:  
-especially for stuff that has like nuance.
+Especially for stuff that has like nuance.
 
 [00:23:47] Adam:  
 Well, yeah. Well, you in a movie, it's like if the actor who gets $20 million hasn't is is in danger, you kind of know he's not going to die.
@@ -821,22 +821,22 @@ Right,
 I wondered why they
 
 [00:25:07] Adam:  
-encouraging other people to make
+Encouraging other people to make
 
 [00:25:09] Will:  
 Right
 
 [00:25:09] Adam:  
-decisions for the short term.
+Decisions for the short term.
 
 [00:25:11] Will:  
-with bad information and right. And frankly, I wondered why they didn't just fire Julia out of the airlock about midway through part two.
+With bad information and right. And frankly, I wondered why they didn't just fire Julia out of the airlock about midway through part two.
 
 [00:25:19] Adam:  
 Yeah,
 
 [00:25:19] Will:  
-like yeah.
+Like yeah.
 
 [00:25:21] Adam:  
 Again, as a commentary, I appreciate like I said, I know Neal; he's a friend of mine, and I think we have very similar politics. And he was making a real he was making a point, and it's a really good and important point.
@@ -845,22 +845,22 @@ Again, as a commentary, I appreciate like I said, I know Neal; he's a friend of 
 Yeah,
 
 [00:25:34] Adam:  
-and that whole part two terrible things keep happening. The politicking causes parts of the swarm to split off and go to Mars.
+And that whole part two terrible things keep happening. The politicking causes parts of the swarm to split off and go to Mars.
 
 [00:25:46] Will:  
 That then the then a bad actor inside the swarm causes a hack that causes a massive, massive loss of life and and. And and resources
 
 [00:25:58] Adam:  
-and slowly the life is continually diminished. The number of living bodies becomes more and more diminished,
+And slowly the life is continually diminished. The number of living bodies becomes more and more diminished,
 
 [00:26:07] Will:  
-and it dwindles. So this was one of the things that I loved about Battlestar was that number on the board in Roslin's office,
+And it dwindles. So this was one of the things that I loved about Battlestar was that number on the board in Roslin's office,
 
 [00:26:12] Adam:  
 Yeah,
 
 [00:26:12] Will:  
-and it just goes down every week,
+And it just goes down every week,
 
 [00:26:14] Adam:  
 Yeah.
@@ -926,7 +926,7 @@ Like if they choose to go to the remaining pieces of the moon, which are relativ
 Yeah,
 
 [00:28:00] Will:  
-then yeah, they have to leave this relative safety of the Van Allen belts, which protect you from a lot of cosmic radiation.
+Then yeah, they have to leave this relative safety of the Van Allen belts, which protect you from a lot of cosmic radiation.
 
 [00:28:06] Adam:  
 Yes.
@@ -944,7 +944,7 @@ Probably badly. Or if you can stay in low Earth orbit and just keep dodging rock
 Right,
 
 [00:28:21] Will:  
-makes it pretty evident that is a losing scenario.
+Makes it pretty evident that is a losing scenario.
 
 [00:28:24] Adam:  
 Yeah. So eventually, the remainder of humanity ends up being able to replicate the protection of Amalthea and fly their little compound into one of the remaining chunks of the moon.
@@ -962,13 +962,13 @@ No, I don't think they have an artificial gravity in there.
 Okay. And
 
 [00:28:51] Will:  
-but it's something they can. The long term goal is to move into this cleft in the rock
+But it's something they can. The long term goal is to move into this cleft in the rock
 
 [00:28:55] Adam:  
 Right.
 
 [00:28:55] Will:  
-and then cover it and fill it with air.
+And then cover it and fill it with air.
 
 [00:28:57] Adam:  
 Now and one of the remaining characters is a biologist who has
@@ -1046,7 +1046,7 @@ And you know they had the option. They have the option to hey let's let's get ri
 Right
 
 [00:30:43] Will:  
-and start from scratch. But we're only have five people left. Like no the math is really bad on that.
+And start from scratch. But we're only have five people left. Like no the math is really bad on that.
 
 [00:30:48] Adam:  
 The math is terrible.
@@ -1055,7 +1055,7 @@ The math is terrible.
 It's a bad idea. We
 
 [00:30:49] Adam:  
-need every.
+Need every.
 
 [00:30:50] Will:  
 Every every every amount of DNA we have left,
@@ -1103,7 +1103,7 @@ let's do that. Because Norm, it's time for finishing. It's time for finishing Se
 Screaming at their radios right now. The thing I will say about the book in general is that he left a lot of, not exactly loose ends, but kind of hanging ends that are
 
 [00:32:15] Adam:  
-plenty of hanging. And he wanted to. I mean, yeah, and
+Plenty of hanging. And he wanted to. I mean, yeah, and
 
 [00:32:19] Will:  
 He's not much of a sequel guy, generally speaking.
@@ -1115,10 +1115,10 @@ No, but this is a mature world that he developed to have long-ranging and far-re
 Right,
 
 [00:32:37] Adam:  
-and that you're like
+And that you're like
 
 [00:32:37] Will:  
-what happened to the Martians, Adam?
+What happened to the Martians, Adam?
 
 [00:32:39] Adam:  
 Right, exactly. It's also incredibly optimistic.
@@ -1145,16 +1145,16 @@ For good or ill, they have decided to make that call. And when you realize that 
 And then there's this amazing adventure in the third
 
 [00:33:39] Adam:  
-third part, and the adventure is wonderful. I want to read sequels. I want to see more about this.
+Third part, and the adventure is wonderful. I want to read sequels. I want to see more about this.
 
 [00:33:44] Will:  
 I will read as many books as he produces in this yeah in this world
 
 [00:33:47] Adam:  
-or television
+Or television
 
 [00:33:48] Will:  
-series whatever. I mean, like look, you can make a cartoon with cardboard cut. You can make South Park style cartoon. I'll watch that. I'm
+Series whatever. I mean, like look, you can make a cartoon with cardboard cut. You can make South Park style cartoon. I'll watch that. I'm
 
 [00:33:56] Adam:  
 So Please don't recommend the spoiler part of the spoiler cast to anyone who hasn't read this book. Really seriously, you got to read it. That reveal. Don't spoil the title for anybody.
@@ -1217,10 +1217,10 @@ Oh, that's a good question. I haven't even thought on that scale. But we're goin
 I would. We've
 
 [00:35:25] Adam:  
-talked about
+Talked about
 
 [00:35:26] Will:  
-it. We've gotten halfway there, and then yeah, yeah.
+It. We've gotten halfway there, and then yeah, yeah.
 
 [00:35:27] Adam:  
 We're going to get Neal onto the talking room because he's a friend of tested friend of mine, and he's wonderful.
@@ -1229,10 +1229,10 @@ We're going to get Neal onto the talking room because he's a friend of tested fr
 I want to. I want to. Yeah. I mean, he's not going. He's good. I mean, go and tell you. He's not going to tell you anything that you want to know about the book. Oh,
 
 [00:35:41] Adam:  
-that's fine. Which
+That's fine. Which
 
 [00:35:42] Will:  
-is fine.
+Is fine.
 
 [00:35:42] Adam:  
 That's totally.

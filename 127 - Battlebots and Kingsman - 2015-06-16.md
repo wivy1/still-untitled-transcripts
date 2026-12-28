@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I am Adam Savage,
 
 [00:00:07] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:08] Will:  
 I'm Norm. I'm Will Smith.
@@ -89,7 +89,7 @@ And all the parts you've got to put it together, but $100.
 That’s amazing.
 
 [00:01:42] Norm:  
-which is incredible.
+Which is incredible.
 
 [00:01:46] Will:  
 We should do that for a week of build.
@@ -131,7 +131,7 @@ and Fon. I couldn't imagine anyone better to be a judge of Battle Bots than Fon.
 Having participated in Battle Bots, I know we talked. We talked to Jamie about Blendo before. Full disclosure: the company that we also produces, tested, puts on, is putting on this incarnation of Battle Bots. It'll be on ABC. It's premiering very soon,
 
 [00:03:26] Will:  
-or maybe last week. Depending, we don't know exactly when this is going to go up.
+Or maybe last week. Depending, we don't know exactly when this is going to go up.
 
 [00:03:29] Norm:  
 It is, but it's [unclear: in,] the people who ran the organization are directly involved. 
@@ -146,13 +146,13 @@ So we got to see how this new production took place: the building of the new are
 So originally it was called Robot Wars, and it ran for I think three years. Back in '93, '94, '95,
 
 [00:03:59] Will:  
-and it continued being called Robot Warriors Wars in the UK. So, the UK there is a television show in the UK called Robot Wars,
+And it continued being called Robot Warriors Wars in the UK. So, the UK there is a television show in the UK called Robot Wars,
 
 [00:04:07] Adam:  
-which was different than the original Robot Wars we participated in, which was not broadcast. It was effectively pre Internet,
+Which was different than the original Robot Wars we participated in, which was not broadcast. It was effectively pre Internet,
 
 [00:04:14] Will:  
-like mid '90s,
+Like mid '90s,
 
 [00:04:16] Adam:  
 early and mid '90s. So, it was when I was working at Colossal Pictures when Jamie, who was younger than than I am now, was running the Colossal Pictures model shop, a lot younger than than I am now, and we built Blendo together.
@@ -170,10 +170,10 @@ Absolutely
 And it was before there was any science to it of like figuring out how you would deal with opponents. People strapped electric drills, they strapped chainsaws. It was I was there. When it was realized how powerful a simple powerful wedge could be, Jamie's design of Blendo was the very first robot to use rotational energy as a weapon, and it was astonishingly powerful. And a lot of people know this story, but we entered Blendo into the original Robot Wars twice, and each time, even though he passed [unclear speaker/wording: it was a lot of people who were able to use it and it was a lot of people who were able to] all the safety checks, after his first battle in each of the two Robot Wars Blendo participated in, he threw pieces of his opponents up and over the 10-foot barriers and into the audience, and thus was judged too dangerous to compete and awarded a first prize in lieu of competition, commensurate with the other first prize to be given two years in a row. We were legendary,
 
 [00:05:49] Will:  
-so
+So
 
 [00:05:50] Adam:  
-it was very so early in those days. There was a I'll tell you the thing that's been consistent all along, and I'll bet you saw this too: a tremendous amount of camaraderie among the competitors. 
+It was very so early in those days. There was a I'll tell you the thing that's been consistent all along, and I'll bet you saw this too: a tremendous amount of camaraderie among the competitors. 
 
 [00:05:50] Will:  
 Yeah,
@@ -245,7 +245,7 @@ Wow.
 Yeah,
 
 [00:09:04] Will:  
-all four have their own, all six have their own motors because with the lipo, there's plenty of space. The other thing is the motors have gotten both more powerful and a lot cheaper in the last 12 years.
+All four have their own, all six have their own motors because with the lipo, there's plenty of space. The other thing is the motors have gotten both more powerful and a lot cheaper in the last 12 years.
 
 [00:09:04] Adam:  
 Yeah.
@@ -263,7 +263,7 @@ Oh yeah. Oh. We can't spoil exactly what's going on in the fights, but it was no
 Really, with the now the arena, one of the things that we were upset about is after the first year, we were eliminated as being too dangerous to compete, which by the way was awesome. Like that's if you are going to be eliminated, that's
 
 [00:09:58] Will:  
-fist bump, right?
+Fist bump, right?
 
 [00:09:59] Adam:  
 Yeah, exactly. So the second year, we called them up long before and we said you should have a roof on your arena, and they didn't. And again, piece went up and over, and again the exact same thing happened. So I was very happy when Trey Roski and his team put on BattleBots that their Battle Dome had a roof, and that roof existed because of Blendo. Let me just make that really, really clear.
@@ -368,10 +368,10 @@ Yeah.
 How graceful the motion is,
 
 [00:13:08] Will:  
-like one
+Like one
 
 [00:13:09] Norm:  
-finger at a time.
+Finger at a time.
 
 [00:13:10] Will:  
 Yeah.
@@ -521,10 +521,10 @@ I thought there were some elements that were really good, but overall, I did not
 Let's be really clear: we are not going to make this a spoiler cast until the end of this, and then we'll make a very brief spoiler cast. So, if you haven't seen the movie and you want to, we are going to talk about some general aspects of the genre approach, and really work hard not to spoil anything. And we're going to hold those spoilers until the end of this discussion, and then talk about some specific plot points. But. I think as a as an overarching thing, it is a genre piece, and it is very specifically, and it states it outright in the movie a couple times. They miss the campy James Bond days of Roger Moore specifically, but
 
 [00:18:22] Will:  
-but at the same time
+But at the same time
 
 [00:18:23] Norm:  
-absurdity.
+Absurdity.
 
 [00:18:24] Will:  
 Yes, at the same time they said there is literally a segment in the movie where one of the protagonists says this is the part where you catch me and I get caught and you get explain how your plan's going to go down and then you put me in an unnecessarily complex. It's literally an Austin Powers joke,
@@ -584,19 +584,19 @@ He grew on me.
 I wanted to see
 
 [00:20:24] Will:  
-definitely
+Definitely
 
 [00:20:24] Norm:  
-just the Colin Firth movie.
+Just the Colin Firth movie.
 
 [00:20:25] Adam:  
 Yeah, and Colin Firth, by the way,
 
 [00:20:28] Will:  
-it's really good,
+It's really good,
 
 [00:20:28] Adam:  
-wonderful in this movie, and they give him some great stuff to do. And that other British guy who's in everything.
+Wonderful in this movie, and they give him some great stuff to do. And that other British guy who's in everything.
 
 [00:20:33] Will:  
 Michael Caine,
@@ -608,13 +608,13 @@ No,
 [unclear: no, no,/No, no, no. Uh, um,] he plays [unclear: a/the, uh,] Sinestro
 
 [00:20:37] Adam:  
-in he's in
+In he's in
 
 [00:20:38] Will:  
 Match Point, Sam Jackson,
 
 [00:20:39] Norm:  
-strong, Mark Strong,
+Strong, Mark Strong,
 
 [00:20:40] Adam:  
 Mark Strong. He's wonderful actor. He's he is a little like a William Fichtner or Aaron Aaron Eckhart.
@@ -635,7 +635,7 @@ Yeah, he's a wonderful actor, and the casting is is great, and the action scenes
 Oh, I mean,
 
 [00:21:07] Adam:  
-type of way in which action is sped up and slowed down, so you see things like people staring at things flying through the air, 
+Type of way in which action is sped up and slowed down, so you see things like people staring at things flying through the air, 
 
 [00:21:14] Norm:  
 Matthew Vaughn.
@@ -647,16 +647,16 @@ mid-fight,
 The director.
 
 [00:21:16] Adam:  
-very competently done.
+Very competently done.
 
 [00:21:18] Norm:  
 The action was choreographed wonderfully in ways that were not derivative of Matrix style bullet time, slow mo elaborate choreography,
 
 [00:21:28] Adam:  
-and you don't ever lose again. Like we've talked about, you never lose
+And you don't ever lose again. Like we've talked about, you never lose
 
 [00:21:32] Will:  
-the thread.
+The thread.
 
 [00:21:33] Adam:  
 There you are. 
@@ -671,7 +671,7 @@ they they're. How do you talk about it? Your situational awareness as a viewer i
 right? And I feel like that's something that usually happens in service of making fights longer than they should be, or like any time I lose track of where I am in a fight in a movie, and I we keep picking on Michael Bay for this because it's the thing that he does in later films a lot. I just never know. I like. I feel like that's just to stretch out that scene,
 
 [00:21:42] Adam:  
-yeah.
+Yeah.
 
 [00:21:42] Will:  
 And that's how you lose that thread. Or maybe it's just tons of jump cuts. And I'm an old guy, and I can't keep up with it anymore.
@@ -743,7 +743,7 @@ I totally agree,
 but those start out really gritty, and then they get a little silly, and then they get gritty again, and then Roger Moore comes in, and Roger Moore is just silly and campy from the go. Yeah. I also had seen in like Flint when I was a or one of those Flint movies on like the Saturday afternoon movies when I was a kid. They were regular regularly shown after cartoons, and like between those, at some point I couldn't tell the difference. I remember
 
 [00:24:41] Adam:  
-that James Coburn was Flint.
+That James Coburn was Flint.
 
 [00:24:42] Will:  
 I think so. Yeah. 
@@ -797,7 +797,7 @@ I just got a message from my wife. The number one rule. Is that anyone can die? 
 Holy crap.
 
 [00:25:56] Will:  
-and you're just like , wait, what? What happened just then?
+And you're just like , wait, what? What happened just then?
 
 [00:25:58] Adam:  
 That is very intense.
@@ -863,7 +863,7 @@ Well, he was playing Larry Page, right?
 Whatever he was doing, I did not find him scary.
 
 [00:27:38] Norm:  
-comic book was based on. He was supposed to be like a Mark Zuckerberg esque, 
+Comic book was based on. He was supposed to be like a Mark Zuckerberg esque, 
 
 [00:27:38] Adam:  
 Right?
@@ -872,7 +872,7 @@ Right?
 Yeah,
 
 [00:27:38] Norm:  
-in the comic actually, because this is it's in the comic. The villain is supposed to be a billionaire young guy who actually doesn't just in his ark that he saves people in. He saves his favorite celebrities as opposed to saving the world's smartest. It's a very like pop culture twist.
+In the comic actually, because this is it's in the comic. The villain is supposed to be a billionaire young guy who actually doesn't just in his ark that he saves people in. He saves his favorite celebrities as opposed to saving the world's smartest. It's a very like pop culture twist.
 
 [00:27:38] Adam:  
 Right, right, right.
@@ -896,7 +896,7 @@ I thought that scene was terrible.
 And yeah,
 
 [00:28:25] Adam:  
-and it. I agree. That almost sorry, it was terrible to a point of I cannot. I would if I was the head of a studio, I would want to become the head of a studio just to fire the fucker that put that scene.
+And it. I agree. That almost sorry, it was terrible to a point of I cannot. I would if I was the head of a studio, I would want to become the head of a studio just to fire the fucker that put that scene.
 
 [00:28:41] Will:  
 Well, and you knew they had to test that, right?
@@ -1067,13 +1067,13 @@ It was very brutal without being graphic.
 Yeah,
 
 [00:31:31] Will:  
-which is really hard to do.
+Which is really hard to do.
 
 [00:31:57] Adam:  
 Brand of weird. Yeah,
 
 [00:31:58] Norm:  
-that's that was good writing there because it was so uncharacteristic at that point. 
+That's that was good writing there because it was so uncharacteristic at that point. 
 
 [00:32:01] Adam:  
 Yeah,
@@ -1151,7 +1151,7 @@ Well, Superman Jesus.
 As the villain,
 
 [00:33:09] Norm:  
-as the Russian,
+As the Russian,
 
 [00:33:10] Adam:  
 [unclear: as one of the Winklevi twins. Winklevi twins./As one of the Winkleville twins.]

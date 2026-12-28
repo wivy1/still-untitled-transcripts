@@ -449,7 +449,7 @@ and I mean, it's also because I also look. The other reason I go to bat for Braz
 Well, Gilliam has a different like. Gilliam shoots stuff that's weird in a way. Even even like when he makes a relatively straight movie like 12 Monkeys. Like that movie is shot in such a spectacularly weird way,
 
 [00:15:57] Adam:  
-agreed.
+Agreed.
 
 [00:15:57] Will:  
 And all the set design, the production design, all that stuff is just - it's just he's a wonderful, weird, awesome view on the world, and it comes through in the movies more so in Brazil than I think anything else he's done, probably.

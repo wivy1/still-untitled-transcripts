@@ -23,7 +23,7 @@ Hey guys, we're I'm on a couch. This is we haven't done this in a while.
 I'm on a couch. On a
 
 [00:00:14] Will:  
-couch. We're on a couch. This is the opposite shot. If you're watching the video, you immediately know that. If you're listening to the audio, this is really kind of a disappointing moment for you, probably.
+Couch. We're on a couch. This is the opposite shot. If you're watching the video, you immediately know that. If you're listening to the audio, this is really kind of a disappointing moment for you, probably.
 
 [00:00:24] Adam:  
 The table is right over there. That's where we normally do this.
@@ -50,7 +50,7 @@ Does it say, "Do not lean back"?
 You can get careful there,
 
 [00:00:46] Will:  
-sir. I challenge you to a duel.
+Sir. I challenge you to a duel.
 
 [00:00:48] Adam:  
 Yeah, there's whatever duel you feel like having is possible from this rack.

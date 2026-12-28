@@ -23,7 +23,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:10] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:10] Will:  
 Good evening and good night. Just before we start,
@@ -32,13 +32,13 @@ Good evening and good night. Just before we start,
 Yeah,
 
 [00:00:14] Will:  
-we're using a new camera today. This is the Zoom Q8, which is their podcasters' camera. They sent it to us to test out. We have it before anybody else in the world.
+We're using a new camera today. This is the Zoom Q8, which is their podcasters' camera. They sent it to us to test out. We have it before anybody else in the world.
 
 [00:00:23] Adam:  
 Nice,
 
 [00:00:23] Will:  
-as far as I know.
+As far as I know.
 
 [00:00:24] Adam:  
 Yeah,
@@ -77,7 +77,7 @@ It's never Will's fault.
 We. Anyway, we talked about feedback from the driving episode,
 
 [00:00:54] Adam:  
-but we weren't recording, so
+But we weren't recording, so
 
 [00:00:55] Will:  
 Well, we have audio.
@@ -89,13 +89,13 @@ We have audio.
 We don't have video,
 
 [00:00:57] Adam:  
-so stay tuned after
+So stay tuned after
 
 [00:00:58] Will:  
-after we talk about. What we're going to talk about,
+After we talk about. What we're going to talk about,
 
 [00:00:58] Adam:  
-right?
+Right?
 
 [00:00:58] Will:  
 Then there'll be a an audio only bit with all of our feedback on the car episode. Some more tips, your report from driving with thing two, all that stuff.
@@ -137,7 +137,7 @@ That's what I was thinking.
 Most of what I know about Scientology, I learned from South Park
 
 [00:01:29] Norm:  
-or Simpsons.
+Or Simpsons.
 
 [00:01:31] Will:  
 The South Park one, like this, is what Scientologists actually believe. That has stuck with me for a long time.
@@ -197,7 +197,7 @@ Who is a filmmaker? He directed Crash and has written many great films. And Paul
 For example,
 
 [00:03:26] Norm:  
-so the documentary has a it's a two-hour documentary, and it's the format is that it interviews people like Paul Haggis, former members of Scientology, some of which have been were in the higher echelon
+So the documentary has a it's a two-hour documentary, and it's the format is that it interviews people like Paul Haggis, former members of Scientology, some of which have been were in the higher echelon
 
 [00:03:37] Adam:  
 Yeah.
@@ -206,10 +206,10 @@ Yeah.
 Of lieutenants who worked under the current chairman
 
 [00:03:39] Adam:  
-and senior spokespeople,
+And senior spokespeople,
 
 [00:03:41] Norm:  
-the lead head PR people. And so these people have seen it all and have been there for you know decades. And the format, the structure of the documentary is really fascinating because it starts off relatively innocuous, and which is the progression of the indoctrination.
+The lead head PR people. And so these people have seen it all and have been there for you know decades. And the format, the structure of the documentary is really fascinating because it starts off relatively innocuous, and which is the progression of the indoctrination.
 
 [00:03:41] Adam:  
 Right.
@@ -239,7 +239,7 @@ We’re only relaying to the best of our recollection what these people have sai
 Yes.
 
 [00:04:29] Norm:  
-in the documentary and in articles.
+In the documentary and in articles.
 
 [00:04:34] Adam:  
 This is hearsay, hearsay, hearsay.
@@ -296,13 +296,13 @@ Yes.
 Hedgeman from Mordor comes out to speak to Aragorn
 
 [00:06:14] Norm:  
-at the Black Gates.
+At the Black Gates.
 
 [00:06:15] Adam:  
 Yes, at the Black Gates,
 
 [00:06:17] Norm:  
-just a lower mouth,
+Just a lower mouth,
 
 [00:06:17] Adam:  
 Terrifying mouth.
@@ -335,7 +335,7 @@ It's worth watching both of them.
 Okay,
 
 [00:06:39] Norm:  
-viewings.
+Viewings.
 
 [00:06:40] Adam:  
 Philip Seymour, the Master. I - lots of people. The Master was a very polarizing. film.
@@ -353,7 +353,7 @@ Just seething.
 An actor's face could hold the screen for minutes at a time, showing this whole wealth of emotion
 
 [00:07:11] Norm:  
-to hold his own against a film where Seymour Hoffman shot 65 millimeters,
+To hold his own against a film where Seymour Hoffman shot 65 millimeters,
 
 [00:07:16] Adam:  
 Yeah.
@@ -365,10 +365,10 @@ Where you get full face taking up.
 Oh yeah,
 
 [00:07:18] Norm:  
-a giant screen
+A giant screen
 
 [00:07:19] Adam:  
-for minutes at a time. Plus, from a camerawork perspective, this film, Anderson takes on - I don't even know what his inspiration because I can't think of another film that does this. There'll be entire scenes where the camera is, let's say, sitting at the table in a boardroom, just looking across the table, and two people will come into the room and sit down, and you might not even see one of them fully, and the other one you might not see at all, and they'll have a conversation, and the camera will not move for the entire film for the entire scene.
+For minutes at a time. Plus, from a camerawork perspective, this film, Anderson takes on - I don't even know what his inspiration because I can't think of another film that does this. There'll be entire scenes where the camera is, let's say, sitting at the table in a boardroom, just looking across the table, and two people will come into the room and sit down, and you might not even see one of them fully, and the other one you might not see at all, and they'll have a conversation, and the camera will not move for the entire film for the entire scene.
 
 [00:07:47] Will:  
 Did you watch a lot of Kevin Smith movies?
@@ -398,10 +398,10 @@ There's something powerful there, and you'd be a you'd be mistaken to just say a
 Right. The hive mind and the feeling of loss of individuality. The most striking thing is, as someone who's not a part of that group, it's tough to imagine yourself because you are an outsider. How can you stay decades and not know about these things and even suffer the abuses that, like you asked about,
 
 [00:09:56] Adam:  
-willingly,
+Willingly,
 
 [00:09:56] Norm:  
-willingly,
+Willingly,
 
 [00:09:56] Adam:  
 Right?
@@ -422,13 +422,13 @@ Really?
 Oh, I mean, they describe so. There is a point where apparently David Miscavige took a whole bunch of the senior management of Scientology and relegated them to a pair of double wide trailers at one of their compounds that they called the Hole, and they were there for
 
 [00:10:38] Norm:  
-years. Some some of them for the years
+Years. Some some of them for the years
 
 [00:10:40] Adam:  
 Like twenty,
 
 [00:10:40] Will:  
-like in solitary type confinement,
+Like in solitary type confinement,
 
 [00:10:42] Adam:  
 essentially living in bunk situations, eating gruel. Doing games like Miscavige would show up, and they would play musical chairs for hours to the song Bohemian Rhapsody until only one person. And these people are scratching and biting and fighting for the last chair until only one person is sitting, and they'll be told only that person stays in the organization. And after hours of this brutal, like death game, he says, " You all are staying," and goes away.
@@ -452,13 +452,13 @@ I mean, it's because you're in the fold, right?
 Yeah, that’s the thing. You’re
 
 [00:11:20] Adam:  
-in the fold.
+In the fold.
 
 [00:11:21] Norm:  
 And these people there's one woman who had been part of the Sea Organization for decades, and she talks about when you're
 
 [00:11:28] Will:  
-what’s the Sea Organization?
+What’s the Sea Organization?
 
 [00:11:29] Adam:  
 Sea Org is is the senior is the what do you call it?
@@ -470,19 +470,19 @@ It's the branch of Scientology originally started as their way of their missiona
 Okay,
 
 [00:11:32] Norm:  
-and when you join them, you commit to a 1 billion year.
+And when you join them, you commit to a 1 billion year.
 
 [00:11:41] Adam:  
 You sign a 1 billion-year contract
 
 [00:11:43] Norm:  
-to be, and it's the only way you can get up to the top echelons.
+To be, and it's the only way you can get up to the top echelons.
 
 [00:11:43] Will:  
 Okay,
 
 [00:11:43] Norm:  
-but this woman talked about when you're there because you are so pot-committed in your life, financially and mentally, you can't. Your brain doesn't want to start anew.
+But this woman talked about when you're there because you are so pot-committed in your life, financially and mentally, you can't. Your brain doesn't want to start anew.
 
 [00:11:58] Will:  
 Well, so it's like your cognitive science thing.
@@ -494,7 +494,7 @@ Your cognitive dissonance.
 Yeah,
 
 [00:12:01] Norm:  
-your your belief is so strong, and that you you would feel like you'd be throwing your entire life away.
+Your your belief is so strong, and that you you would feel like you'd be throwing your entire life away.
 
 [00:12:08] Adam:  
 I think that when it comes to discussions about cults, and also you know some of the more severely negative aspects of religion, I you know I want to make it clear I'm not lumping all religion in with that because I don't believe it should be. I had some exposure to a couple of cults way back in my late teens and early 20s. I had somebody I cared about very much join one, and I actually talked to a deprogrammer back at that point and did a tremendous amount of research into it. And the thing I want to say is, I think that going clear. Elicits a very reasonable cultural discussion about the danger of hive mind and cults, especially when they're under the control of megalomaniacal crazy people.
@@ -515,7 +515,7 @@ Is that it would be a mistake to believe that it's easy to dismiss that it is un
 Yeah,
 
 [00:13:00] Adam:  
-and you believe that.
+And you believe that.
 
 [00:13:46] Will:  
 And by doing this, your connection with us is going to be stronger.
@@ -530,7 +530,7 @@ And it's not even like people are preying on people you know with depression or 
 Right,
 
 [00:14:17] Will:  
-but yeah, I mean it's
+But yeah, I mean it's
 
 [00:14:17] Adam:  
 It's not a prerequisite.
@@ -566,7 +566,7 @@ Going Clear,
 Going Clear,
 
 [00:14:43] Will:  
-going deep is something different.
+Going deep is something different.
 
 [00:14:43] Adam:  
 It's shocking. And by the way, have you read the book?
@@ -593,13 +593,13 @@ What has its own jargon like any religion or cult? But I I think one of the reas
 But I mean it's just like such total craziness that it seems like how does this happen
 
 [00:16:36] Will:  
-just just to be clear though the basic precept
+Just just to be clear though the basic precept
 
 [00:16:39] Adam:  
 I'll just do that
 
 [00:16:40] Will:  
-the basic the maple syrup thing
+The basic the maple syrup thing
 
 [00:16:42] Norm:  
 Yeah.
@@ -608,7 +608,7 @@ Yeah.
 Yeah, the basic precept that That there's an there's aliens from outer space that came here and did the stuff is fundamentally. I'm going to really offend people here, and I apologize in advance. But like, though there are parallels in every in every mainstream religion, right? Like, there's nothing fundamentally different between the concept that you know there was a guy that was dead and then his body disappeared, so he came back to life, maybe, but we don't know. Like, like all of this stuff, there's all stuff that's unbelievable in most of the religions I'm familiar with,
 
 [00:17:09] Norm:  
-and the outlandishness of the you know the OT level beliefs of the Xenu stuff. I think that is not the focus of this story, and that's not the stuff that
+And the outlandishness of the you know the OT level beliefs of the Xenu stuff. I think that is not the focus of this story, and that's not the stuff that
 
 [00:17:20] Will:  
 Well, that was the focus of South Park,
@@ -620,10 +620,10 @@ Right? Right, and that's not and that and that's where this documentary is. That
 Going clear centers on the social aspect, on the
 
 [00:17:29] Will:  
-human, yeah,
+Human, yeah,
 
 [00:17:29] Adam:  
-human.
+Human.
 
 [00:17:30] Norm:  
 All that stuff aside,
@@ -689,13 +689,13 @@ Oh, it's like the Ned Flanders re-education camp.
 Yeah. Oh yes, okay. Right, it's called the RPF, which is I was like, ah,
 
 [00:19:35] Will:  
-stop saying RPF,
+Stop saying RPF,
 
 [00:19:36] Adam:  
-and I had the same response in the book,
+And I had the same response in the book,
 
 [00:19:38] Norm:  
-and then
+And then
 
 [00:19:39] Will:  
 It's the Replica Prop Forum, but really nice. I mean, it's very inclusive.
@@ -713,7 +713,7 @@ I took particular note of the quadcopter shots he used.
 Yeah,
 
 [00:19:46] Norm:  
-throughout the documentary.
+Throughout the documentary.
 
 [00:19:51] Will:  
 oh, of the
@@ -797,10 +797,10 @@ This is as alleged by the book. They had 100. Thank you. All these, all of these
 Well, there's, there's
 
 [00:21:41] Will:  
-very, it's very like black black
+Very, it's very like black black
 
 [00:21:43] Adam:  
-as Hunter S. Thompson says. Just because you are paranoid doesn't mean they're not out to get you.
+As Hunter S. Thompson says. Just because you are paranoid doesn't mean they're not out to get you.
 
 [00:21:48] Norm:  
 There is hope. There's still hope. It ends on a hopeful note. You know, the numbers are diminishing. The active Scientologists' numbers diminishing. Several, you know, the despite celebrities, some celebrities being held to it and holding on to it, they're high profile people that are speaking out now.
@@ -821,7 +821,7 @@ I don't. I don't think so.
 It has been a threat, and it has harmed people. They talk about that,
 
 [00:22:17] Will:  
-but not a threat to say. Now that we start talking about Operation Snow White, I think oh that's a threat to American sovereignty.
+But not a threat to say. Now that we start talking about Operation Snow White, I think oh that's a threat to American sovereignty.
 
 [00:22:24] Adam:  
 Yeah,
@@ -860,7 +860,7 @@ It's not a requirement to go sit in Sunday service by any means. And there are h
 Right,
 
 [00:23:54] Adam:  
-and also. Paying their laborers $0.40 an hour, $50 a week,
+And also. Paying their laborers $0.40 an hour, $50 a week,
 
 [00:23:59] Will:  
 Totally legal. Well, who's going to complain? Because if you complain, you're out, right?
@@ -920,7 +920,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:24:52] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:24:53] Adam:  
 Good afternoon.
@@ -929,7 +929,7 @@ Good afternoon.
 We good evening,
 
 [00:24:56] Norm:  
-and good night, and see you tomorrow.
+And good night, and see you tomorrow.
 
 [00:24:57] Will:  
 We had. Unbelievable feedback from the driving episode.
@@ -1136,7 +1136,7 @@ Yeah, boom, it just yeah, it just stops.
 Oh,
 
 [00:29:01] Adam:  
-and it doesn't even stop in a way that sounds like someone threw a wrench into Metropolis. It stops and just goes thunk.
+And it doesn't even stop in a way that sounds like someone threw a wrench into Metropolis. It stops and just goes thunk.
 
 [00:29:10] Will:  
 I double clutched for the first year I drove a stick because I was used to driving tractors and thought that was what you had to do.
@@ -1232,7 +1232,7 @@ I -
 I checked. Not my camera. Not
 
 [00:30:33] Will:  
-you know what? Here's what we're gonna do. I'll do an intro.
+You know what? Here's what we're gonna do. I'll do an intro.
 
 [00:30:33] Adam:  
 Yeah.

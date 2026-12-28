@@ -353,7 +353,7 @@ Okay.
 Very enjoyable.
 
 [00:07:07] Adam:  
-intense. Look, I liked the first one.
+Intense. Look, I liked the first one.
 
 [00:07:09] Will:  
 Did you watch the first one again before going to see this?
@@ -1094,7 +1094,7 @@ I will say for the record, this is the second time I've been within three feet o
 You just stand behind me quietly, going precious,
 
 [00:24:15] Norm:  
-precious.
+Precious.
 
 [00:24:16] Adam:  
 Well, I did.
@@ -1439,7 +1439,7 @@ Yeah, go see it. We gave it a seven.
 Yeah,
 
 [00:32:44] Adam:  
-unanimous.
+Unanimous.
 
 [00:32:47] Will:  
 And it's not like an IGN seven where everything's between seven and eight. This is seven's good for us.

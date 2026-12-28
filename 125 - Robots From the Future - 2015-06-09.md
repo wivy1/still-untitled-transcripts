@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:44] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:45] Will:  
 Hello, gentlemen.
@@ -41,7 +41,7 @@ All right. So I haven't been on the internet yet today.
 I woke up to a bunch of Twitter messages saying. Hey, Will, Norm, Adam, have you guys seen this? It's really good, and it turns out
 
 [00:01:06] Adam:  
-it is really good. This is the trailer for the Martian, Ridley Scott's version of Andy Weir's book, starring Matt Damon, Donald Glover, Jessica Chastain, Kristen Wiig, Jeff Daniels, Kate Mara, Chiwetel Ejiofor, who I never knew how his name was pronounced, but in my head it was Chiwetel Ejiofor, and it turns out
+It is really good. This is the trailer for the Martian, Ridley Scott's version of Andy Weir's book, starring Matt Damon, Donald Glover, Jessica Chastain, Kristen Wiig, Jeff Daniels, Kate Mara, Chiwetel Ejiofor, who I never knew how his name was pronounced, but in my head it was Chiwetel Ejiofor, and it turns out
 
 [00:01:27] Norm:  
 You're right.
@@ -53,7 +53,7 @@ That's exactly how it's pronounced.
 You're the only one in the
 
 [00:01:30] Norm:  
-world.
+World.
 
 [00:01:32] Adam:  
 I thought if I ever met him, I'd insult him by pronouncing it that way. Nope, that turns out to be exactly as it's spelled.
@@ -68,7 +68,7 @@ It is. I've probably talked about it before.
 He's used to it,
 
 [00:01:44] Adam:  
-but he is one of my favorite actors. Actually,
+But he is one of my favorite actors. Actually,
 
 [00:01:48] Will:  
 really,
@@ -86,7 +86,7 @@ He is. He's one of the insurgents.
 He's the one who betrays them,
 
 [00:01:56] Adam:  
-and
+And
 
 [00:01:56] Will:  
 really,
@@ -101,13 +101,13 @@ Yeah.
 Gravity, and it's an amazing movie. It holds up incredibly. It's just like visiting Heathrow Airport
 
 [00:02:12] Norm:  
-in a single shot.
+In a single shot.
 
 [00:02:13] Adam:  
 In a single shot, it's not a single shot, but there are some extremely
 
 [00:02:16] Norm:  
-long sequences.
+Long sequences.
 
 [00:02:17] Will:  
 I don't know if I would watch that again. Like, I love the movie the first time; it was amazing. But I feel like I got sometimes I just feel like I have everything I need out of that first viewing.
@@ -128,7 +128,7 @@ with conviction.
 With conviction,
 
 [00:03:16] Norm:  
-but with that glimpse of that the sorrow because they had that.
+But with that glimpse of that the sorrow because they had that.
 
 [00:03:20] Adam:  
 Yeah, and Clive Owen I think is also an amazing actor, and I can't watch enough of him. And he's incredible in this movie. He's a super ambivalent hero.
@@ -137,7 +137,7 @@ Yeah, and Clive Owen I think is also an amazing actor, and I can't watch enough 
 I saw that movie in theaters and walked out just weeping, like openly weeping. Yeah, most of the theater was. I kind of looked around. I was like, anybody who's not really -
 
 [00:03:36] Adam:  
-it's not that bad. The second time,
+It's not that bad. The second time,
 
 [00:03:37] Will:  
 Really,
@@ -152,10 +152,10 @@ Well, speaking of Cuarón and gravity, The Martian is kind of like the anti-grav
 Yeah,
 
 [00:03:51] Norm:  
-literally, it says in the trailer that that first opening line in trailer, it's about the world coming together for one man's survival. Now we've talked about The Martian a bunch. To
+Literally, it says in the trailer that that first opening line in trailer, it's about the world coming together for one man's survival. Now we've talked about The Martian a bunch. To
 
 [00:04:00] Adam:  
-show, do we reveal the talking room here?
+Show, do we reveal the talking room here?
 
 [00:04:03] Norm:  
 Yes, we have a talking room. It'll be Andy Weir
@@ -194,7 +194,7 @@ It permeated throughout all the press materials about it, and Gravity too talked
 Relativity
 
 [00:06:14] Adam:  
-and honest about it. Yes, and Gravity. Chris Hadfield told me that Gravity is the first film he saw that really gets you to feel what it's like to be on a spacewalk and look down and see Earth.
+And honest about it. Yes, and Gravity. Chris Hadfield told me that Gravity is the first film he saw that really gets you to feel what it's like to be on a spacewalk and look down and see Earth.
 
 [00:06:27] Unknown speaker:  
 Yeah.
@@ -233,7 +233,7 @@ It's Ridley Scott. He knows how to tell a story.
 He really does. He's got an incredible cast. We've just we named a whole bunch of them. The costume designer is one of my favorite costume designers in the world, Janty Yates, who's done most of Ridley Scott's films recently. She did Gladiator. She also did Prometheus. I think their Prometheus helmets are perhaps my favorite space helmet in film history.
 
 [00:07:44] Will:  
-and suits in general are amazing. Yeah.
+And suits in general are amazing. Yeah.
 
 [00:07:45] Adam:  
 And there's Prometheus influences in Mark Watney's helmet in terms of the large bubble of glass with internal gold visors.
@@ -257,7 +257,7 @@ Yeah.
 And that I am super excited. Of course, I am gonna make a Martian space suit. I have to,
 
 [00:08:26] Norm:  
-even if you are gonna try to avoid spoilers and don't want to watch the trailer because people have read the book. You can watch that trailer and pick out, oh, that's a scene from this part of the movie. That scene from this part. Oh, that dialogue is probably at the end. It's a really nicely edited trailer to not give too much away. They also produce this three minutes, I think, special just for the web introduction to the cast members, done like one of those NASA or European Space.
+Even if you are gonna try to avoid spoilers and don't want to watch the trailer because people have read the book. You can watch that trailer and pick out, oh, that's a scene from this part of the movie. That scene from this part. Oh, that dialogue is probably at the end. It's a really nicely edited trailer to not give too much away. They also produce this three minutes, I think, special just for the web introduction to the cast members, done like one of those NASA or European Space.
 
 [00:08:50] Adam:  
 Oh, as if shot by one of the astronauts.
@@ -314,7 +314,7 @@ This is, I mean, I'm a little bit more than halfway through. It is right up ther
 Diamond Age
 
 [00:10:39] Will:  
-for me. Sorry, Diamond Age. I was thinking it's a Victorian.
+For me. Sorry, Diamond Age. I was thinking it's a Victorian.
 
 [00:10:39] Adam:  
 I know.
@@ -413,7 +413,7 @@ No, no, it's good. It's good. They set up the Fukushima situation. So that, beca
 Right.
 
 [00:13:13] Will:  
-heavily irradiated, and people couldn't spend enough time in the radiation zone to get there and turn the valve.
+Heavily irradiated, and people couldn't spend enough time in the radiation zone to get there and turn the valve.
 
 [00:13:18] Norm:  
 Right.
@@ -425,7 +425,7 @@ And had they been able to turn the valve, it would have prevented the containmen
 Oh, my God.
 
 [00:13:22] Will:  
-and it would have been much less of a bad disaster.
+And it would have been much less of a bad disaster.
 
 [00:13:24] Norm:  
 Wow.
@@ -452,7 +452,7 @@ Contest,
 Oh, it's amazing! You get a point, and the tiebreakers are done by time. Yeah. So, absolutely fascinating this whole experience,
 
 [00:14:23] Norm:  
-which is it's amazing because you know when you think about the challenges that we put humans through, like in popular culture, American like the Ninja Warrior TV show,
+Which is it's amazing because you know when you think about the challenges that we put humans through, like in popular culture, American like the Ninja Warrior TV show,
 
 [00:14:28] Unknown speaker:  
 Right.
@@ -470,16 +470,16 @@ So I mean, I way back in the early '90s, I was an assistant. I worked as an assi
 I mean, we talk to people who talk about bipedal robots, and all of the stuff that we take for granted, like the
 
 [00:15:28] Adam:  
-from our big toe to our inner
+From our big toe to our inner
 
 [00:15:30] Norm:  
-standing,
+Standing,
 
 [00:15:31] Adam:  
 Yes,
 
 [00:15:32] Will:  
-the arch of your foot serving as both a shock absorber and a rebound mechanism, so stores energy and then pushes it back up into the leg. Like the reason our bipedal walking is efficient is because the base of our brain basically does an incredible amount of math without any conscious thought whatsoever.
+The arch of your foot serving as both a shock absorber and a rebound mechanism, so stores energy and then pushes it back up into the leg. Like the reason our bipedal walking is efficient is because the base of our brain basically does an incredible amount of math without any conscious thought whatsoever.
 
 [00:15:49] Norm:  
 Yeah, and the robots they are most of them were bipedal. The ones you know developed by Boston Dynamics because they are built to interact with our world because the world is made for us.
@@ -491,7 +491,7 @@ Now, the ones this a lot of. Sorry, go ahead.
 Oh no, but then the ones that were you know quadrupeds or more innovative designs. They have different challenges too, because they need to manage their limb control. Four limbs working with each other, and there's just so much. It's all in the software,
 
 [00:16:18] Adam:  
-and it's still really difficult. So, I mean, I would have thought that some sort of centaur-like robot might be a very ideal, a four-legged with upright and two arms would be a very ideal sort of form factor.
+And it's still really difficult. So, I mean, I would have thought that some sort of centaur-like robot might be a very ideal, a four-legged with upright and two arms would be a very ideal sort of form factor.
 
 [00:16:31] Norm:  
 Tractor track base with arms. And NASA JPL did experiment with a track base with two arms and a really robust like center core system. A lot of people when they watch, like they hear about the Robotic Challenge, watch the videos. They think, oh, this must be a hardware problem. It's you know we haven't figured out the perfect design for robots, and that's some of it, but it's mostly in the software.
@@ -530,7 +530,7 @@ And each of those, we talked to one of those teams. We have a video coming with 
 Yeah, from Florida Institute
 
 [00:18:28] Will:  
-from Florida Institute of Technology. Yeah, and they basically ran through like what they could and couldn't do. So they couldn't tack anything onto the hardware. The hardware was closed system for them.
+From Florida Institute of Technology. Yeah, and they basically ran through like what they could and couldn't do. So they couldn't tack anything onto the hardware. The hardware was closed system for them.
 
 [00:18:39] Adam:  
 Huh.
@@ -578,10 +578,10 @@ Like they would the way that they the ways that they failed were way more intere
 Right.
 
 [00:20:04] Will:  
-and then boom
+And then boom
 
 [00:20:05] Adam:  
-fascinating
+Fascinating
 
 [00:20:05] Will:  
 Right $2 million right on its side so. It was absolutely fascinating. There were a ton of other cool robots there as well. This was at the L.A. County Fairgrounds at Fairplex.
@@ -602,7 +602,7 @@ And those robots were incredible because they were just showing what they were g
 Right.
 
 [00:20:45] Will:  
-obviously.
+Obviously.
 
 [00:20:51] Norm:  
 Yeah. So it's like those cheetah robots that can run real fast there, and it's all in tradeoffs. Like they have really good you know motors and servos that can move their arms, but they there's not a lot of sensory feedback. They work only great on the terrain. It's the same thing with those YouTube videos. Like you wrote this thing for Wired. Saying like, don't trust a lot of these YouTube videos you watch.
@@ -671,7 +671,7 @@ Right.
 The robot has,
 
 [00:23:09] Will:  
-but the robot models. There's a model of the robot self in the robot, which is what you're talking about.
+But the robot models. There's a model of the robot self in the robot, which is what you're talking about.
 
 [00:23:14] Adam:  
 Yeah, and I mean, it just it. I remember some of the advances came that came out of the MIT Media Lab, the Pogo Stick robot and the Pogo Runner, which were the precursors to Boston Dynamics' kind of dynamism. Those come from instead of I'm going to program how a cheetah runs. I'm pretty sure that that Boston Dynamics Big Dog is operating on a much simpler set of instructions in terms of maintaining its balance that give it a curiously biological level of control.
@@ -683,7 +683,7 @@ Well, so when they did the Spot demo, where they ran Spot up and down the apron 
 It's abstracted biomedics. Like they start off with the influence of nature, whether it's you know the cheetah or the butterfly,
 
 [00:24:17] Will:  
-or diagonal pogo's or all sorts. Right, like it was.
+Or diagonal pogo's or all sorts. Right, like it was.
 
 [00:24:19] Adam:  
 Yeah, you can sort of start to experiment with non biological models of movement that are. So speaking of that, by the way, I just got word this morning. You remember most people who watch tested remember the Robugtix spider?
@@ -716,7 +716,7 @@ A lot of people mentioned that video. Like it was funny because we walked around
 It's one of our most viewed videos.
 
 [00:24:47] Will:  
-roboticists. It is
+Roboticists. It is
 
 [00:24:49] Norm:  
 even like that, and the researchers they had seen. Oh, really? They had been aware of. Oh yeah, the spider video.
@@ -743,10 +743,10 @@ Wow!
 And I immediately sent that link to the Robugtix guys and said, " You're building these really complex movement algorithms, and one of the advances of the new Robugtix Spider is unlike off the shelf. Rather than using off the shelf servos, Robugtix has developed its own, which they say has so much less backlash. It's they. I don't know how little, but
 
 [00:25:57] Will:  
-more torque and less
+More torque and less
 
 [00:25:59] Adam:  
-more torque and less backlash. Less backlash is very hard to do in a servo. But it's perfect for prosthetics, and with their complex movement algorithms, I suggested to them you should really consider using your wonderful technology and mechanical prowess to move into prosthetics because the stationary thumb and the wrist that doesn't move is very difficult. I think for people with prosthetics, is from what I've read, and I'd love to see more advancement.
+More torque and less backlash. Less backlash is very hard to do in a servo. But it's perfect for prosthetics, and with their complex movement algorithms, I suggested to them you should really consider using your wonderful technology and mechanical prowess to move into prosthetics because the stationary thumb and the wrist that doesn't move is very difficult. I think for people with prosthetics, is from what I've read, and I'd love to see more advancement.
 
 [00:26:27] Norm:  
 And we didn't bump into Johns Hopkins, their APL Applied Physics Lab. They had on display that one of the hands.
@@ -761,13 +761,13 @@ So this one. This one's amazing. There's a video going around right now. New Yor
 It can do. It can do spread fingers. It can do bend. The only one it can't do is bringing the thumb in. I think
 
 [00:27:00] Norm:  
-is that right? The only thing, the only one it can't do is right between the thumb and the index finger that collapsing. It can't do, but They can map all those servos with you know invasive and some non-invasive procedures to
+Is that right? The only thing, the only one it can't do is right between the thumb and the index finger that collapsing. It can't do, but They can map all those servos with you know invasive and some non-invasive procedures to
 
 [00:27:12] Adam:  
 Oh, fascinating.
 
 [00:27:12] Norm:  
-to amputees and they've had some success with like a double amputee with two these arms performing simple tasks with training.
+To amputees and they've had some success with like a double amputee with two these arms performing simple tasks with training.
 
 [00:27:22] Will:  
 But both ways, so it's not just control; it's also feedback back.
@@ -839,7 +839,7 @@ Right?
 That in terms of like Autonomous or humanoid robots performing human tasks - they're one-year-olds. They're equivalent of one-year-olds,
 
 [00:29:09] Will:  
-less than that. The first-hand experience of a one-year-old. There, these would be some really amazing.
+Less than that. The first-hand experience of a one-year-old. There, these would be some really amazing.
 
 [00:29:15] Norm:  
 But on the other hand, there's so many advances in the prosthetics in industrial robots.
@@ -866,10 +866,10 @@ Yeah.
 Apocalypse, the robot
 
 [00:30:01] Will:  
-apocalypse. Exactly. I feel like
+Apocalypse. Exactly. I feel like
 
 [00:30:04] Adam:  
-as long as Will Smith is on the case, I'll feel okay about it - the other Will Smith.
+As long as Will Smith is on the case, I'll feel okay about it - the other Will Smith.
 
 [00:30:08] Will:  
 Oh,
@@ -929,7 +929,7 @@ Just the stuff that's happened with people understanding how the arch of your fo
 Yeah,
 
 [00:31:40] Will:  
-has just happened in the last four or five years.
+Has just happened in the last four or five years.
 
 [00:31:42] Adam:  
 Really,
@@ -941,7 +941,7 @@ This is something we all have.
 Yeah,
 
 [00:31:43] Will:  
-we've all used for thousands and thousands of years. So, anyway,
+We've all used for thousands and thousands of years. So, anyway,
 
 [00:31:45] Adam:  
 Have you guys talked to Ken Goldberg over at Cal?
@@ -968,13 +968,13 @@ So two things. Andy Weir Talking Room.
 Yeah,
 
 [00:32:04] Norm:  
-tune for that
+Tune for that
 
 [00:32:05] Adam:  
-coming up,
+Coming up,
 
 [00:32:05] Norm:  
-and we have lots of DARPA videos coming up as well from the robotics challenge.
+And we have lots of DARPA videos coming up as well from the robotics challenge.
 
 [00:32:08] Adam:  
 Very exciting.
@@ -992,19 +992,19 @@ Oh, right.
 So sign up for Tested premium memberships or check them out at least tested. Com membership. Everyone who signs up in this month will get a
 
 [00:32:24] Adam:  
-limited edition
+Limited edition
 
 [00:32:25] Norm:  
 Adam a drawing that Adam did and a poster form
 
 [00:32:28] Adam:  
-of my toolboxes
+Of my toolboxes
 
 [00:32:28] Will:  
-of your ILM toolboxes,
+Of your ILM toolboxes,
 
 [00:32:30] Adam:  
-my ILM era toolboxes. Yes.
+My ILM era toolboxes. Yes.
 
 [00:32:32] Will:  
 We had a bunch of questions from people who are already members and wanted to know how to like do this in coming weeks, not too long before Comic Con. We'll have a way for you to add on another year to your subscription, and then you'll just get it with that.

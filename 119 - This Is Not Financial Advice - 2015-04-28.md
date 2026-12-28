@@ -14,7 +14,7 @@ I think we are. Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:10] Adam:  
 Good morning.
@@ -44,7 +44,7 @@ It's amazing to me that in San Francisco, in the middle of the great California 
 Easter,
 
 [00:00:42] Will:  
-pours rain.
+Pours rain.
 
 [00:00:44] Adam:  
 Yeah.
@@ -53,7 +53,7 @@ Yeah.
 Unbelievable.
 
 [00:00:44] Unknown speaker:  
-torrential rain.
+Torrential rain.
 
 [00:00:45] Adam:  
 And not even enough rain. Are you guys doing water restriction, water rationing in your house?
@@ -83,7 +83,7 @@ Wow.
 Oh yeah,
 
 [00:01:24] Will:  
-that's not good.
+That's not good.
 
 [00:01:25] Norm:  
 It's A lot of waste. We export a lot of our water.
@@ -104,10 +104,10 @@ Yes, of course.
 Right, and we have a drought, and there's
 
 [00:01:37] Norm:  
-you're driving down the five, and you see like golf course there and there,
+You're driving down the five, and you see like golf course there and there,
 
 [00:01:41] Adam:  
-and you know they're opening more all the time.
+And you know they're opening more all the time.
 
 [00:01:42] Unknown speaker:  
 The country club's got a country club.
@@ -143,10 +143,10 @@ Right.
 So
 
 [00:02:37] Adam:  
-still,
+Still,
 
 [00:02:37] Will:  
-it is a lot of water.
+It is a lot of water.
 
 [00:02:38] Adam:  
 It's a lot of water.
@@ -173,7 +173,7 @@ It's bad.
 So yeah,
 
 [00:03:13] Adam:  
-nights in San Francisco have been bumming us out.
+Nights in San Francisco have been bumming us out.
 
 [00:03:16] Will:  
 Are you guys? If it's yellow, letting it mellow.
@@ -206,7 +206,7 @@ I mean the fact that
 Yeah
 
 [00:03:53] Norm:  
-we're so resistant to change anyway.
+We're so resistant to change anyway.
 
 [00:03:55] Will:  
 Well, and the fact that there's municipal like. The fact that San Francisco is planning non-drought-tolerant stuff as recently as three years ago in like medians and parks and stuff like that is insane. That's good to have green space.
@@ -215,22 +215,22 @@ Well, and the fact that there's municipal like. The fact that San Francisco is p
 Yeah,
 
 [00:04:06] Will:  
-some,
+Some,
 
 [00:04:07] Adam:  
-some,
+Some,
 
 [00:04:08] Will:  
-but yeah,
+But yeah,
 
 [00:04:09] Adam:  
-let's be realistic.
+Let's be realistic.
 
 [00:04:10] Will:  
 Like the middle of 19th Avenue, that doesn't need to be green. Nobody, no, no feet trod on the middle of - Anyway,
 
 [00:04:16] Norm:  
-my experience with SimCity, people are going to be sad and angry.
+My experience with SimCity, people are going to be sad and angry.
 
 [00:04:20] Will:  
 The toilets won't flush.
@@ -317,7 +317,7 @@ But that was just balancing your checkbook.
 Yeah,
 
 [00:06:49] Adam:  
-but still, that's really vital.
+But still, that's really vital.
 
 [00:06:51] Norm:  
 Yeah.
@@ -371,7 +371,7 @@ Our Amex bills due date just changed again. It's you know it's just the fact tha
 bam
 
 [00:08:42] Adam:  
-everything and then I I thought if I ignored it would go away
+Everything and then I I thought if I ignored it would go away
 
 [00:08:47] Will:  
 Oh no it doesn't work
@@ -416,7 +416,7 @@ Yeah, exactly. Well you got a real nice leg here. It'd be a pity if something ha
 No,
 
 [00:09:35] Will:  
-you have to find that out for yourself, and the earlier you find that out, the better off you are. One one of our friends, Brian, made a had a revelation when he turned about 30, I think, where he realized that if he kept his expenses low, he could literally do anything he wanted. Because he had reached a point in his life where he was able to earn money without necessarily going to an office every day,
+You have to find that out for yourself, and the earlier you find that out, the better off you are. One one of our friends, Brian, made a had a revelation when he turned about 30, I think, where he realized that if he kept his expenses low, he could literally do anything he wanted. Because he had reached a point in his life where he was able to earn money without necessarily going to an office every day,
 
 [00:09:58] Adam:  
 yeah.
@@ -452,7 +452,7 @@ It is very appealing. And there's Airbnb and there's the progression of as they 
 Yeah,
 
 [00:10:50] Norm:  
-that's incredible. And they said it was the most liberating thing ever. Everyone says that.
+That's incredible. And they said it was the most liberating thing ever. Everyone says that.
 
 [00:10:54] Adam:  
 Did you guys ever get in trouble and use consumer credit counselors? Do you know about this service? This is kind of amazing. When you if you end up with a lot of credit card debt from multiple credit cards, it can be very, very, very difficult, not impossible, to get out from under that. If you have let's say some past dues of thirty, sixty, or 90 days, they will be coming after you. They will be compounding fees and penalties, et cetera. So there is a group. It's a nonprofit, I believe, called Consumer Credit Counseling Services. They actually were, if I'm not incorrect about my history, formed by the credit card companies to help people get out of default. And the way it works is because Consumer Credit Counselors has a terrific record. What they'll do is you go to them and you say, " I owe money on these five credit cards. It's $18,000 in debt." My minimum monthly payment is $1,800 a month, and I can't make that.
@@ -482,7 +482,7 @@ And as there are services it's so easy for younger people to get into PayPal and
 No,
 
 [00:13:38] Norm:  
-it's not even even numbers,
+It's not even even numbers,
 
 [00:13:40] Adam:  
 Right? And this whole like I think I have $100 in the bank. Like that doesn't.
@@ -533,7 +533,7 @@ So once you understand that they think like that,
 Right.
 
 [00:14:07] Adam:  
-you understand that they're working really hard to get you to stumble.
+You understand that they're working really hard to get you to stumble.
 
 [00:14:13] Will:  
 Well, it's like Douglas Adams said: the first against the wall when the revolution comes clearly going to be the bankers.
@@ -557,16 +557,16 @@ I will drill three holes in this table.
 I will get three
 
 [00:14:29] Adam:  
-and put bushings in there.
+And put bushings in there.
 
 [00:14:30] Will:  
 You can just
 
 [00:14:30] Adam:  
-sock them
+Sock them
 
 [00:14:30] Will:  
-in. I will get. Well, they come with bushings. You can just put in there.
+In. I will get. Well, they come with bushings. You can just put in there.
 
 [00:14:34] Adam:  
 So that's great. Let's do that next time.
@@ -578,7 +578,7 @@ I will. I will get three of those.
 That'll be our little craft project
 
 [00:14:38] Will:  
-and a couple extra microphones.
+And a couple extra microphones.
 
 [00:14:39] Adam:  
 I love. I just that's so nice. Every time I get into a radio station.
@@ -686,7 +686,7 @@ Really?
 Yeah. We I mean you depreciate immediately when you roll off the lot
 
 [00:17:38] Adam:  
-instantly. Yeah.
+Instantly. Yeah.
 
 [00:17:39] Will:  
 5-10% Of the car at minimum. And usually if they get you into financing, you're going to be making you know that's not a great choice. generally.
@@ -710,13 +710,13 @@ Yeah, it's a good question.
 All that stuff. A lot of the
 
 [00:18:18] Adam:  
-cars they could afford, which would still be a 10-year-old car, still very workable.
+Cars they could afford, which would still be a 10-year-old car, still very workable.
 
 [00:18:22] Will:  
 Yeah,
 
 [00:18:23] Adam:  
-and I mean that's why I love Jalopnik. They talk a lot about that kind of stuff.
+And I mean that's why I love Jalopnik. They talk a lot about that kind of stuff.
 
 [00:18:26] Will:  
 Yeah,
@@ -755,22 +755,22 @@ So yeah. I mean, but the lesson was there. Like, we learned how to. I learned ho
 Yeah.
 
 [00:18:59] Will:  
-where to take it to get the top machine, and then how to put it back together. And probably 9% of that is usable information on in a car I drive today.
+Where to take it to get the top machine, and then how to put it back together. And probably 9% of that is usable information on in a car I drive today.
 
 [00:19:08] Adam:  
 Yeah,
 
 [00:19:08] Will:  
-but at least when I go to the mechanic, I understand the basic language. When he says, " Hey, your alternator is not connected to your to your Rasmuskeater," I like, no, that sounds like bullshit, man.
+But at least when I go to the mechanic, I understand the basic language. When he says, " Hey, your alternator is not connected to your to your Rasmuskeater," I like, no, that sounds like bullshit, man.
 
 [00:19:18] Norm:  
 Give
 
 [00:19:18] Adam:  
-me, it's not the shifter per se; it's the shifter assembly. As soon as they say assembly you are totally
+Me, it's not the shifter per se; it's the shifter assembly. As soon as they say assembly you are totally
 
 [00:19:24] Will:  
-wrong place. You made the wrong choice.
+Wrong place. You made the wrong choice.
 
 [00:19:26] Adam:  
 So, what ended up being your first car?
@@ -905,7 +905,7 @@ Yes. Precisely,
 $1 at a time. It turns out
 
 [00:21:50] Adam:  
-exactly.
+Exactly.
 
 [00:21:51] Will:  
 That'll do it for us this week. Thank you guys for watching. As always, like us on YouTube, rate us on iTunes. This episode is brought to you by Tested Premium Members.

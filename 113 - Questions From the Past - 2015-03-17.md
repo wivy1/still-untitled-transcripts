@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:32] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:33] Will:  
 There's nothing that makes you feel inadequate as a radio voice like talking to Roman Mars for five minutes.
@@ -41,7 +41,7 @@ He really does. It's that. Well, I mean, he's a radio producer, and he has been 
 Yeah. So he it's not only the tone, but he actually is able to speak in the type of sentences. That that NPR that that that radio requires. He
 
 [00:02:09] Will:  
-doesn't have the verbal tics. He's trained himself away from the verbal tics that everyone else has. The ums and the ahs and.
+Doesn't have the verbal tics. He's trained himself away from the verbal tics that everyone else has. The ums and the ahs and.
 
 [00:02:16] Adam:  
 And I watched a talk I did recently, and aside from being, I'm not going to say which talk it is, but it's a little. It's I felt like it was a little overly long. But what really got to me was I had a verbal tic in it, which I generally don't have.
@@ -113,7 +113,7 @@ Oh, Bob Parks was a writer for Wired for years. He's a tech writer. He lives in,
 Okay.
 
 [00:06:12] Adam:  
-for a few years, and this is in the late '90s during the previous tech boom. And they sent him to the good one of the Good Morning America, the Regis and Kathie Lee, and he was on their show, and he was visibly nervous. And it was lovely watching. He said they are Regis and Kathie Lee, and all those guys. We were on Kelly Ripa. They're so good at relaxing you, like they're asking him about stuff, and they really know their marks. And if at one point he got just a little flustered and like wasn't sure where he was, and Kathie Lee put her hand on his shoulder, and she he said he felt a hand at the small of his back, sort of calming him down. Like they really know how to slow things down for you. And when Damien and I were on David Letterman, I'm sitting there across from him at his desk. It's one of the most
+For a few years, and this is in the late '90s during the previous tech boom. And they sent him to the good one of the Good Morning America, the Regis and Kathie Lee, and he was on their show, and he was visibly nervous. And it was lovely watching. He said they are Regis and Kathie Lee, and all those guys. We were on Kelly Ripa. They're so good at relaxing you, like they're asking him about stuff, and they really know their marks. And if at one point he got just a little flustered and like wasn't sure where he was, and Kathie Lee put her hand on his shoulder, and she he said he felt a hand at the small of his back, sort of calming him down. Like they really know how to slow things down for you. And when Damien and I were on David Letterman, I'm sitting there across from him at his desk. It's one of the most
 
 [00:07:03] Will:  
 Good God.
@@ -146,16 +146,16 @@ Well, and one of the things we've always found with the stuff that we do, even, 
 Yeah.
 
 [00:07:58] Will:  
-then they're okay, and the audience will be okay with it, even if they're a little rough around the edges, as long as that knowledge and passion come through.
+Then they're okay, and the audience will be okay with it, even if they're a little rough around the edges, as long as that knowledge and passion come through.
 
 [00:08:21] Adam:  
 It's funny. I asked Mary Roach about this, the author of Packing for Mars and Stiff and Bonk, and she's an amazing and wonderful wonderful writer, and she's a good friend of mine. And I was interviewing her on stage a few years ago, and I said, " How do you get the great information you do? I mean, you show up to these places like the Body Farm, and they're not used to having reporters come and ask them, let alone be actually interested in what they're doing
 
 [00:08:50] Will:  
-and knowledgeable about what they're doing." Yeah,
+And knowledgeable about what they're doing." Yeah,
 
 [00:08:52] Adam:  
-and she said, " Well, it's funny. Everywhere I go, whether it's you know, JPL facility in the Midwest or it's the Body Farm, the first day all I get is the standard tour." It's the second day when she's still there that they actually realize that she's potential compadre and start to open up. And I was like, " Wow, so you're like the nerd whisperer."
+And she said, " Well, it's funny. Everywhere I go, whether it's you know, JPL facility in the Midwest or it's the Body Farm, the first day all I get is the standard tour." It's the second day when she's still there that they actually realize that she's potential compadre and start to open up. And I was like, " Wow, so you're like the nerd whisperer."
 
 [00:09:17] Norm:  
 But also, the first day after that, they run out. They only have one day of the front,
@@ -215,7 +215,7 @@ Speaking of questions about what to do with your hands,
 Yes,
 
 [00:10:30] Will:  
-we have more questions from the audience.
+We have more questions from the audience.
 
 [00:10:32] Adam:  
 Oh wow, we hadn't even started.
@@ -230,7 +230,7 @@ I thought we were in the middle of answering a question from the audience.
 This is a podcast. That was
 
 [00:10:36] Adam:  
-excellent.
+Excellent.
 
 [00:10:36] Will:  
 That was just the opening bit.
@@ -263,7 +263,7 @@ You'd rather be bitch slapped than you'd rather be pimp slapped. No, bitch slapp
 Yes, that's probably the best possible. Pimp is probably bad too. I'm
 
 [00:11:14] Adam:  
-of the school that bitch is a fine word to use for anybody but a woman.
+Of the school that bitch is a fine word to use for anybody but a woman.
 
 [00:11:19] Will:  
 Hmm. Yeah. I no. I that's a that's always been my rule.
@@ -284,7 +284,7 @@ Jesse school.
 The
 
 [00:11:29] Will:  
-the Jesse
+The Jesse
 
 [00:11:30] Norm:  
 Breaking Bad.
@@ -314,7 +314,7 @@ So last week we started with two questions that were
 Yes.
 
 [00:12:02] Will:  
-kind of connected. I have two more questions that are loosely connected.
+Kind of connected. I have two more questions that are loosely connected.
 
 [00:12:02] Adam:  
 Okay.
@@ -362,7 +362,7 @@ We get just just we get this question about what should I do in college a lot.
 Right. Okay. And this is a very general answer, but I think it will. What I get the feeling is the questioner isn't sure what they want to make or what they want to work with to make, but they know that there are these facilities at the college. What degree choice, degree track, will afford them the ability to figure out
 
 [00:13:27] Will:  
-like access to the labs and stuff like that.
+Like access to the labs and stuff like that.
 
 [00:13:30] Adam:  
 So I think that you've got to look at the college you're thinking about going to and kind of hack its curriculum, curricula.
@@ -374,7 +374,7 @@ I mean, a lot of times now you can do an independent study course that will land
 Right.
 
 [00:13:38] Will:  
-and let you pull multi things from multiple disciplines. So that if you want to be an industrial designer and your school doesn't have an industrial design program,
+And let you pull multi things from multiple disciplines. So that if you want to be an industrial designer and your school doesn't have an industrial design program,
 
 [00:13:52] Adam:  
 Well, and that's exactly what I was going to say is product design. Is a fantastic general degree that will give you access to every making lab that college has. Any college that offers product design will give you access to a wood shop, a metal shop, a plastic shop, 3D printing, laser cutting, water cutting. All of that stuff should be within their offering.
@@ -386,13 +386,13 @@ Essentially, a badass state-supported maker space.
 Yeah, and that's the kind of degree you want. You might not be interested in product design per se, but that degree will be insanely useful to you as a maker. The more you understand about manufacturing. If you want to be a maker, you're going to need to understand manufacturing because, I mean, I would assume that for most people, the goal might be to eventually make a living doing it. Makes sense. If you want to make a living, you want to make a product. You better be able to drive that product rather than pass on the whole project to somebody else,
 
 [00:14:45] Will:  
-or at least understand enough about the other stuff down the line from the part that you do, so you don't get fleeced or make bad choices or whatever.
+Or at least understand enough about the other stuff down the line from the part that you do, so you don't get fleeced or make bad choices or whatever.
 
 [00:14:52] Adam:  
 Exactly. So there's industrial design. There's art. You know, again, people might feel like an Art degree is too nebulous. A degree in making a living at as an artist is really difficult. I submit that making a living doing anything really specific is incredibly difficult. Any degree, any any specific, you know, if you want to be a forensic pathologist, I'll wager high-paying jobs in forensic pathology are highly competitive
 
 [00:15:19] Will:  
-and take a while to get there.
+And take a while to get there.
 
 [00:15:20] Adam:  
 Absolutely. So the idea that you might be wasting your money in degree - that's your own choice to make. But I think there are plenty of community colleges with fantastic wood shops, metal shops, building shops. Three 3D printers are cheap enough now, and so are laser cutters. That I'll bet a lot of schools have them.
@@ -431,7 +431,7 @@ My son is going to Oakland School for the Arts, and one of his teachers is a gre
 I think that says
 
 [00:16:58] Adam:  
-why spend all that money. Getting your entry level requirements out of the way,
+Why spend all that money. Getting your entry level requirements out of the way,
 
 [00:17:03] Norm:  
 It means nothing.
@@ -440,7 +440,7 @@ It means nothing.
 Totally, you get the degree from the college you graduate from. So the
 
 [00:17:08] Norm:  
-the and also don't take the entry level class. Don't don't take your classes based on the job you think you're going to get from that class. Just take the classes
+The and also don't take the entry level class. Don't don't take your classes based on the job you think you're going to get from that class. Just take the classes
 
 [00:17:15] Adam:  
 That you're interested in. And then the college where it's only a few thousand dollars a year, as opposed to tens of thousands of dollars a year, it makes it gives you a lot more freedom.
@@ -461,10 +461,10 @@ If you transfer now for a lot of schools,
 Oh, you do. You
 
 [00:17:41] Norm:  
-get they put you on a
+Get they put you on a
 
 [00:17:42] Will:  
-transfer floor.
+Transfer floor.
 
 [00:17:42] Norm:  
 No, no, you just live with the freshmen, but you're the third year.
@@ -476,7 +476,7 @@ Oh, really? So you can buy beer for all the freshmen.
 Yes,
 
 [00:17:45] Will:  
-that's a terrible problem.
+That's a terrible problem.
 
 [00:17:49] Adam:  
 While what you're saying makes sense, I think that the I personally feel like college costs. Dumbly too much.
@@ -500,7 +500,7 @@ But the spend as little as you can, unless you're going to be an engineer or a d
 All right, next question. Okay,
 
 [00:19:04] Will:  
-next question.
+Next question.
 
 [00:19:05] Norm:  
 Oh, and graduate degree.
@@ -554,10 +554,10 @@ Fascinating. My first thought would be plaster.
 Just, just put just pour wet plaster,
 
 [00:21:59] Adam:  
-pour wet plaster into the bottom. That would be my first thought. Now, if you want to drill small holes in the bottom, you're going to have to kind of inject it. Which for a can, that's going to be kind of a thing. They don't make 500 milliliter syringes for plaster. You could certainly build such a thing. You could also make a container with a tube coming down. And if you do the shake and bake mixture on plaster,
+Pour wet plaster into the bottom. That would be my first thought. Now, if you want to drill small holes in the bottom, you're going to have to kind of inject it. Which for a can, that's going to be kind of a thing. They don't make 500 milliliter syringes for plaster. You could certainly build such a thing. You could also make a container with a tube coming down. And if you do the shake and bake mixture on plaster,
 
 [00:22:30] Will:  
-what's the shake and bake mixture on plaster?
+What's the shake and bake mixture on plaster?
 
 [00:22:31] Adam:  
 Shake and bake mixture on plaster is the optimal relationship between plaster and water. Briefly put, you always add the powder to the liquid.
@@ -569,7 +569,7 @@ Okay.
 You have a bucket full of the liquid. Let's say it's two soda cans worth, just to make sure you're covered. Pourable plaster is going to be thinner than you think. Like we think of it's like you know syrup
 
 [00:22:53] Will:  
-batter.
+Batter.
 
 [00:22:53] Adam:  
 It's going to even be slightly thinner than that.
@@ -617,7 +617,7 @@ I was thinking like foam, because foam will do the same.
 Foam will do the same thing. Well,
 
 [00:24:51] Will:  
-and then conceivably you could even, if you wanted to get a little bit of a slosh in there, you could drill up through the plaster into the hole that you had once it sets and put a little bit of liquid in the top or something.
+And then conceivably you could even, if you wanted to get a little bit of a slosh in there, you could drill up through the plaster into the hole that you had once it sets and put a little bit of liquid in the top or something.
 
 [00:24:59] Adam:  
 I guess you could, or you could throw in the middle of the plaster a film canister full of some lead shot.
@@ -629,10 +629,10 @@ Oh, that would do it.
 But it's gonna The slosh. I don't know that you are going to actually get the slosh out of a can that's the same weight as one with water,
 
 [00:25:12] Will:  
-but the plaster will be about right. Right,
+But the plaster will be about right. Right,
 
 [00:25:13] Adam:  
-plaster should be about. It's going to be slightly lighter than water. Again, you could throw in a lead ingot into the middle if you wanted.
+Plaster should be about. It's going to be slightly lighter than water. Again, you could throw in a lead ingot into the middle if you wanted.
 
 [00:25:20] Will:  
 Okay, I think that's a good place to start if nothing else. David Martin wants to know how often do you wreck your glasses at work, Adam?
@@ -668,7 +668,7 @@ Because let me tell you, all you have to do when you're getting into your car an
 You’re done. Yeah,
 
 [00:26:15] Adam:  
-everything I've ever placed on the roof of my car, briefly, I have lost.
+Everything I've ever placed on the roof of my car, briefly, I have lost.
 
 [00:26:29] Will:  
 It's shocking, isn't it? Driven away from.
@@ -719,7 +719,7 @@ Right. Well, and the outdoors that you do isn't like nice wooded, calm.
 No, I'll be out in the middle of a desert plain,
 
 [00:27:30] Will:  
-salt plain, or something. Yeah.
+Salt plain, or something. Yeah.
 
 [00:27:30] Adam:  
 Yeah.
@@ -731,7 +731,7 @@ Contacts. I always keep a pair of contacts in my bag.
 I actually, I don't keep them in my bag, but I have about 20 or 30 pairs on hand
 
 [00:27:42] Will:  
-of the one day throwaways.
+Of the one day throwaways.
 
 [00:27:43] Adam:  
 Of the one day throwaways, yeah, those those are for costuming and stuff. And when I get down below like 10 pairs, I start to get nervous, and I'll order some new ones.
@@ -743,7 +743,7 @@ The I've never felt luxury like I did the first time I put those contacts in, wo
 I know,
 
 [00:27:58] Will:  
-just throw away.
+Just throw away.
 
 [00:27:59] Adam:  
 Amazing,
@@ -764,7 +764,7 @@ Yeah, I remember you put them in the thing.
 Yeah,
 
 [00:28:15] Adam:  
-with the fizzing thing, and they would. Yes.
+With the fizzing thing, and they would. Yes.
 
 [00:28:17] Will:  
 So you know what makes me crazy is you because nobody does the thermo contact cleaning anymore. You like that's yeah, it's super bad because apparently heating up plastic releases all sorts of bad stuff or something.
@@ -878,7 +878,7 @@ Oh yeah, so that was. There's a terrible movie called Jade with David Caruso and
 Okay,
 
 [00:30:30] Adam:  
-and in it, she plays someone who might or might not be a wanton killer, and this is a rich guy.
+And in it, she plays someone who might or might not be a wanton killer, and this is a rich guy.
 
 [00:30:43] Norm:  
 Made a sequel to that. I've seen the VHS for Jade Two.
@@ -920,7 +920,7 @@ Yeah. That would be a thing to look down from your helicopter and see.
 Yeah, yeah. But anyway,
 
 [00:32:04] Adam:  
-at any rate.
+At any rate.
 
 [00:32:04] Will:  
 So my earliest memory, my really my only memory of that entire conversation
@@ -944,7 +944,7 @@ Someone was saying, " Don't look at the dong" with themselves. To themselves.
 Well, it's the first time for everything,
 
 [00:32:26] Adam:  
-and the only time. Let's just say that.
+And the only time. Let's just say that.
 
 [00:32:28] Will:  
 Usually meetings have pants. That's all I'm saying.
@@ -992,7 +992,7 @@ Yeah.
 Um,
 
 [00:35:47] Norm:  
-just get started.
+Just get started.
 
 [00:35:48] Will:  
 So yeah, so usually, usually once I have it in my head enough that I'm like, I can draw this, and then I draw it, and if I draw it and it looks like I was envisioning in my head, then I'm like, well, okay, let's see how this goes. Yeah.
@@ -1019,7 +1019,7 @@ Super fascinating to me because
 Yes,
 
 [00:36:33] Will:  
-we should be able to then take things that would be impossible to make with anything other than the 3D printer and turn them into metal things that have all the structural strength of something that's been forged.
+We should be able to then take things that would be impossible to make with anything other than the 3D printer and turn them into metal things that have all the structural strength of something that's been forged.
 
 [00:36:41] Adam:  
 That's really thrilling.

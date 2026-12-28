@@ -68,7 +68,7 @@ Funny that you say it because say this because the very first time my parents ca
 Yeah,
 
 [00:03:19] Adam:  
-because he was wearing assless chaps and nothing else.
+Because he was wearing assless chaps and nothing else.
 
 [00:03:22] Will:  
 Assless chaps is it's redundant.
@@ -92,7 +92,7 @@ seeing that, it feels like it's necessary. So, but my mom's my mom's birthday is
 Oh yeah,
 
 [00:03:42] Adam:  
-and she would see some man's hairy bottom.
+And she would see some man's hairy bottom.
 
 [00:03:46] Will:  
 well, so we our second apartment in the city was at 11th and Harrison, which is right on the outside border of Folsom Street Fair Zone. And one year, my dad came out to visit, and he's you know he's lived in northeast Tennessee for a long time. He's reasonably conservative by San Francisco standards probably a dirty hippie by northeast Tennessee standards, but the whipping post for Folsom Street Fair was right outside my apartment window.
@@ -110,7 +110,7 @@ So yeah, you know, it. My mom is never minded. She when I was born, I spent the 
 This is like late seven, early '70s West Village,
 
 [00:04:41] Adam:  
-late '60s, early '70s. Yeah, yeah.
+Late '60s, early '70s. Yeah, yeah.
 
 [00:04:44] Will:  
 So she was on.
@@ -152,7 +152,7 @@ This is. That's it, everyone. You caught a glimpse of the ear of Thing One there
 Yeah. Cut,
 
 [00:06:43] Adam:  
-but you should. I love the idea of them seeing his ear.
+But you should. I love the idea of them seeing his ear.
 
 [00:06:45] Will:  
 I do the hard cuts. I just, I've leaned into YouTube. It's just like all of a sudden, everything's everybody's heads over three inches to the left.
@@ -161,7 +161,7 @@ I do the hard cuts. I just, I've leaned into YouTube. It's just like all of a su
 So now we are properly latted up,
 
 [00:06:54] Will:  
-caffeinated.
+Caffeinated.
 
 [00:06:54] Adam:  
 You have some questions.
@@ -215,7 +215,7 @@ I we were in a meeting on Thursday, and one of our one of the people we were wit
 Oh.
 
 [00:08:21] Will:  
-at our office, and I said, " Wait, I can fix this. I know how to do this."
+At our office, and I said, " Wait, I can fix this. I know how to do this."
 
 [00:08:24] Adam:  
 Rice?
@@ -236,10 +236,10 @@ I have spilled more water on my latest laptop than ever before. I've spilled wat
 Hmm.
 
 [00:08:46] Adam:  
-and was just a totally superficial. Spill like here's a corner, there's a corner over here, and
+And was just a totally superficial. Spill like here's a corner, there's a corner over here, and
 
 [00:08:51] Will:  
-a modern MacBook, it's all battery, right? There's a little tiny motherboard, a whole lot of battery, and the battery only has a couple of places where anything can get on it. So
+A modern MacBook, it's all battery, right? There's a little tiny motherboard, a whole lot of battery, and the battery only has a couple of places where anything can get on it. So
 
 [00:08:59] Adam:  
 It's true.
@@ -260,7 +260,7 @@ I'm going to get the next one done that way.
 Yeah,
 
 [00:09:09] Adam:  
-because if I had this one done that way, I would just be sealing in the dirt and the dents. This one's about two years old.
+Because if I had this one done that way, I would just be sealing in the dirt and the dents. This one's about two years old.
 
 [00:09:14] Will:  
 Yeah, so you're due next time they refresh. You'll you know you'll make it happen. I have questions per our earlier statement. If you have questions for Still Untitled, you can send them to podcast@tested.com with the subject line questions for Adam.
@@ -299,7 +299,7 @@ Right. The book does that really well.
 Identify
 
 [00:11:10] Will:  
-and like, I got the little chill bumps on the arm as a result.
+And like, I got the little chill bumps on the arm as a result.
 
 [00:11:13] Adam:  
 Wait, I have one more thing, which is last week's the wonderful the interview with the wonderful and engaging Jason Reitman.
@@ -320,7 +320,7 @@ Request to have audio is happening.
 Yes,
 
 [00:11:34] Adam:  
-the wheels are in motion.
+The wheels are in motion.
 
 [00:11:35] Will:  
 We did it for Andy Weir, and it was a massive success. And then that Andy Weir talking room ended up being the biggest one we've had to date. Like 150,000 people watched it. So my hope is that. The pod. If we do the podcast, the deal is that you guys have to tell your friends to go watch the YouTube. That's all I ask.
@@ -404,7 +404,7 @@ I'm reading comments. How messed up is that?
 You shouldn't. The
 
 [00:14:47] Adam:  
-comments on Tested are lovely.
+Comments on Tested are lovely.
 
 [00:14:49] Will:  
 That's true.
@@ -440,7 +440,7 @@ They are
 For?
 
 [00:15:15] Adam:  
-a pilot's uniform.
+A pilot's uniform.
 
 [00:15:16] Will:  
 Which pilot?
@@ -521,7 +521,7 @@ Don says, " Hey guys, I'm looking to do some projects that require a lot of sand
 Okay. Um,
 
 [00:17:15] Will:  
-so we answered this question. This is only a test, so I'm interested to see what your response is because we told him don't sand inside a small apartment in New York.
+So we answered this question. This is only a test, so I'm interested to see what your response is because we told him don't sand inside a small apartment in New York.
 
 [00:17:21] Adam:  
 No, I totally disagree.
@@ -539,7 +539,7 @@ I think that's a fair assessment. Fair assumption.
 That assumption. Then let's further assume that you then want to work in a way that's efficient. Doesn't take too long to set up and take down, and gets the job done without ruining the apartment. And this is actually where you can, as a budding maker, develop some habits that I think are really great, even when you eventually have a really big shop. So let's posit that you can sit there and dream, because you should, that you will one day have a nice big workspace,
 
 [00:18:07] Will:  
-or at least a garage.
+Or at least a garage.
 
 [00:18:08] Adam:  
 Yeah, yeah. But in the meantime, I'm a. I've done projects in tiny apartments where it took months, weeks of sanding. So there's a couple of things. One is Micro-Mark, which is a model making catalog, and I think they have they definitely have a website. They sell a lovely little spray hood for doing airbrushing in an apartment that is actually also wonderful for sanding in front of.
@@ -593,7 +593,7 @@ Now you are not going to sand like a shelf or something like that in your.
 No, no, I am thinking that you are sanding garage kits or model kits or something like that, adding bondo to something,
 
 [00:20:15] Will:  
-finishing your 3D prints stuff like that.
+Finishing your 3D prints stuff like that.
 
 [00:20:17] Adam:  
 Exactly, but that practice of so, let's see, best practices. One is to have your tools and your sanding stuff in a place that is accessible to you, so it's not like inside a box that's inside a box. So make that accessible too. And people, I was amazed when I taught at the Academy of Art how much people needed help with this, but. Everyone sands wrong, in my opinion. Everyone takes, they use a piece of sandpaper way past its utility, and like sandpaper is relatively inexpensive, and your time is worth more. So go ahead and keep on refreshing that piece of sandpaper as soon as it's gummed up. I find blue jeans, by the way, are great for getting dust out of sandpaper. But as soon as that piece of sandpaper isn't really gripping or grading with the right amount of grit, toss it out, tear off a new one, and keep on sanding.
@@ -620,7 +620,7 @@ Yeah,
 I know. Like I used to use cafeteria trays for that. Like the old,
 
 [00:21:54] Unknown speaker:  
-the old
+The old
 
 [00:21:55] Will:  
 melamine ones.
@@ -656,10 +656,10 @@ That is this is a wonderful. What would you call it? Video podcast.
 A
 
 [00:23:44] Adam:  
-video series. So,
+Video series. So,
 
 [00:23:45] Will:  
-so the thing I was going to say is that just talking to people about it or listening to people talk about it is the thing that helped me more than anything else.
+So the thing I was going to say is that just talking to people about it or listening to people talk about it is the thing that helped me more than anything else.
 
 [00:23:51] Adam:  
 Absolutely, and talking to your friends about it. I mean, look, I'm in a business where I'm around filmmakers, and I am always we're always talking about film. And please don't think that it comes that it necessarily comes easily. I'm going to tell a story.
@@ -743,7 +743,7 @@ I'm not going to.
 Okay,
 
 [00:25:14] Adam:  
-but the Swedish version is a masterpiece.
+But the Swedish version is a masterpiece.
 
 [00:25:17] Will:  
 Okay,
@@ -755,7 +755,7 @@ it is a masterpiece, and my wife and I watched it. We were totally blown away by
 Yeah. Yeah,
 
 [00:26:15] Adam:  
-and there's this wonderful video series which you can go search for called " Every Frame a Picture," that is an amazing education in film. And he'll center in on things like camera angle to show which character is winning a scene, or here is 30 great. Ah, he did one about long takes. So there are some famous long takes in motion picture history. The one at the beginning of Touch of Evil, or the one at the beginning of The Player, which refers to Touch of Evil.
+And there's this wonderful video series which you can go search for called " Every Frame a Picture," that is an amazing education in film. And he'll center in on things like camera angle to show which character is winning a scene, or here is 30 great. Ah, he did one about long takes. So there are some famous long takes in motion picture history. The one at the beginning of Touch of Evil, or the one at the beginning of The Player, which refers to Touch of Evil.
 
 [00:26:45] Will:  
 The one at the end of The Weather Girl.
@@ -782,7 +782,7 @@ And that sends a very specific message.
 Right, and these tend to be very famous shots, but Every Frame a Picture took a took 15 minutes to educate the public on the fact that Steven Spielberg regularly uses minute plus long shots, but never draws attention to them. Just uses them as really efficient bits of filmmaking, and so does Woody Allen. There's an entire scene in Bullets Over Broadway where the camera walks into a bar and sits at the bar watching Chazz Palminteri and John Cusack have a conversation for like. 10 minutes,
 
 [00:27:32] Will:  
-and they're in the mirror, right, or something.
+And they're in the mirror, right, or something.
 
 [00:27:34] Adam:  
 I think they might.
@@ -812,7 +812,7 @@ Then that changes the way you look at anything
 Right.
 
 [00:28:34] Will:  
-because there’s nothing that. In a well-constructed movie or TV show, there shouldn't be a lot that's left out there, left hanging for no reason, right?
+Because there’s nothing that. In a well-constructed movie or TV show, there shouldn't be a lot that's left out there, left hanging for no reason, right?
 
 [00:28:42] Adam:  
 So, I would strongly recommend the amazing video series " The History of Film," narrated by this Irishman whose name escapes me right now. Have you not seen this?
@@ -830,7 +830,7 @@ So the last thing I'll say, oh, go ahead.
 I'm sorry, the last thing. Sorry, the other thing that I would say is choose a film to get started with to learn about this, and choose a film that you know really well
 
 [00:29:58] Will:  
-and that's well documented.
+And that's well documented.
 
 [00:30:00] Adam:  
 Right.
@@ -866,7 +866,7 @@ Like I, I sit and my wife and I will watch the movie, and then three weeks later
 Absolutely,
 
 [00:31:42] Will:  
-because they have shared language for things that may or may not have names, and then they also have the part of their brain that deals with language is better at that particular part of language.
+Because they have shared language for things that may or may not have names, and then they also have the part of their brain that deals with language is better at that particular part of language.
 
 [00:31:55] Adam:  
 Right, right, right.
@@ -908,10 +908,10 @@ Oh, Hugo!
 I have not seen it
 
 [00:33:09] Will:  
-from a plot standpoint. It's kind of slow and boring. From a history of film standpoint, the Lumiere
+From a plot standpoint. It's kind of slow and boring. From a history of film standpoint, the Lumiere
 
 [00:33:15] Adam:  
-brothers,
+Brothers,
 
 [00:33:16] Will:  
 It is unbelievable.
@@ -926,7 +926,7 @@ Oh, that's so good! Hold on the Clooney one.
 Yeah,
 
 [00:33:28] Will:  
-perfect.
+Perfect.
 
 [00:33:29] Adam:  
 I know, and she's like. It's supposed to be good, and I'm like, " Are you kidding?! It's Soderbergh!" And she's like, " Oh, it is Soderbergh. Okay, let's watch that."
@@ -947,7 +947,7 @@ We will.
 Bye, guys.
 
 [00:34:21] Unknown speaker:  
-and thank you guys for watching.
+And thank you guys for watching.
 
 [00:34:58] Will:  
 Bye.

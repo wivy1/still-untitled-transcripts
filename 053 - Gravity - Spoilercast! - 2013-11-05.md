@@ -1316,7 +1316,7 @@ Than
 The fastest
 
 [00:36:49] Will:  
-bullet. There's some hinky science there too. We're not going to get into that.
+Bullet. There's some hinky science there too. We're not going to get into that.
 
 [00:36:52] Adam:  
 Yeah,
@@ -1787,7 +1787,7 @@ Okay, that works too.
 Okay,
 
 [00:47:53] Will:  
-whatever. We'll see you guys next time.
+Whatever. We'll see you guys next time.
 
 [00:47:55] Adam:  
 Bye, guys.
