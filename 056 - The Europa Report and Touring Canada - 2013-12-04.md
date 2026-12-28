@@ -374,7 +374,7 @@ Yeah, no, it's the idea that they hadn't thought through all this stuff. Like, w
 I can't hear you.
 
 [00:18:42] Adam:  
-Okay, cool. I really like the bit Norm at the end when you think because you see the girl talking throughout the film that she survives, and you don't realize that what you're watching is her last minutes.
+Okay, cool. I really like the bit, Norm, at the end when you think, because you see the girl talking throughout the film, that she survives, and you don't realize that what you're watching is her last minutes.
 
 [00:18:53] Norm:  
 And it's great because they zoom out kind of, and the backdrop is the yeah is how they fool you.

@@ -749,7 +749,7 @@ I we had the same thing.
 I'm always really refreshed when a movie audience is like that was so great. I'm going to clap even though no one's here to hear it.
 
 [00:13:32] Norm:  
-Well, but the point is that it was sold as a animated films for better or worse are presented as kids movies in the marketing.
+Well, but the point is that it was sold as a - Animated films for better or worse are presented as kids movies in the marketing.
 
 [00:13:39] Will:  
 I mean, this is a I think it was PG 13, wasn't it, or was it just PG?

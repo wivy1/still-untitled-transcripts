@@ -77,7 +77,7 @@ At the top of the day, well, it's by Make and all those guys, so they have a pre
 Okay, so there's a difference between wanting something immediately, and needing it the day of. And being difficult to find, and then something mostly you can find things on the internet if you search hard enough.
 
 [00:02:10] Adam:  
-And there, it's it can be very difficult to find. So there, I mean, there are whole different, there are whole categories of things that are why things are difficult to find.
+And there, it can be very difficult to find. So there, I mean, there are whole different - there are whole categories of things that are why things are difficult to find.
 
 [00:02:19] Will:  
 Yeah.

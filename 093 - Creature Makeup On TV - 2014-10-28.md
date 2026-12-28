@@ -116,7 +116,7 @@ I mean, I think.
 I mean, obviously, this is a super specific question. Sorry.
 
 [00:01:57] Frank:  
-Yeah, I didn't specifically do ever ever do Worf’s makeup, but I would assume that the design is the same. But they probably make new pieces for movies versus TV. But I'm pretty sure that Michael Westmore was department head on both of those, so he probably just used all the assets that they have there at Paramount.
+Yeah, I didn't specifically ever do Worf’s makeup, but I would assume that the design is the same. But they probably make new pieces for movies versus TV. But I'm pretty sure that Michael Westmore was department head on both of those, so he probably just used all the assets that they have there at Paramount.
 
 [00:02:12] Adam:  
 Is there something specifically different? Like, do they use? I mean, I know that there are all sorts of different technologies in film, different durometers of rubber, different durometers used depending upon the weather and how cold it is and what the actors' allergies might be.
