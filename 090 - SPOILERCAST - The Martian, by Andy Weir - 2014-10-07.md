@@ -134,7 +134,7 @@ But what a book! And I keep on reading. I keep on getting tweets from tested mem
 What's the story behind The Martian, written by Andy Weir?
 
 [00:02:42] Adam:  
-So, from what I actually don't know a lot about Andy Weir. I know that this is his first book. I know that he has to know. A couple of really, really bright people at NASA, at least, who are polymathic in their knowledge of NASA hardware.
+So, from what - I actually don't know a lot about Andy Weir. I know that this is his first book. I know that he has to know a couple of really, really bright people at NASA, at least, who are polymathic in their knowledge of NASA hardware.
 
 [00:02:57] Will:  
 But I mean, even if he doesn't, well, first off, he lives in the Bay Area, so I think he lives down in Foster City. He's a friend.

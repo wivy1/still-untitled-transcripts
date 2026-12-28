@@ -1124,10 +1124,10 @@ That's amazing.
 Have you sourced the gray T-shirt yet?
 
 [00:31:35] Adam:  
-What's that for,
+What's that?
 
 [00:31:35] Danica:  
-Harrison Ford in the new Blade Runner?
+For Harrison Ford in the new Blade Runner?
 
 [00:31:39] Adam:  
 I can put on a T-shirt, but I can't wear it like Harrison can. Even at 75, he is a damn virile, amazing man.

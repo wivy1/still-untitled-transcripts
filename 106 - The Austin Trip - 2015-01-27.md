@@ -809,7 +809,7 @@ This was world class.
 Wow.
 
 [00:23:34] Adam:  
-Genuinely incredible. Where else? No, Whisler's was Friday night. Saturday night was a sit down dinner, and we ate breakfast at the hotel again. Our breakfast at the hotel was a pork. Slices of pork sandwich that was stunning.
+Genuinely incredible. Where else? No, Whisler's was Friday night. Saturday night was a sit down dinner, and we ate breakfast at the hotel again. Our breakfast at the hotel was a pork - slices of pork sandwich that was stunning.
 
 [00:23:55] Will:  
 Sounds good. Whisler's was the name of the fancy place.

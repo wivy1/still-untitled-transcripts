@@ -233,7 +233,7 @@ Oh.
 So you were fine. You were at five.
 
 [00:13:50] Adam:  
-I was within two and a half thousandths. I'm like, damn, I'm below the stated minimum on this. So I just I wrapped it and I can go.
+I was within two and a half thousandths. I'm like, damn, I'm below the stated minimum on this. So I just wrapped it and I can go.
 
 [00:13:58] Norm:  
 All right. Save you a bunch of work.

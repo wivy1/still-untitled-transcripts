@@ -368,7 +368,7 @@ Bruce Willis is tired of talking about Die Hard,
 And they rely. It's a very behind the music kind of format. The narrator redounds to like puns repeatedly, which is fine.
 
 [00:07:47] Norm:  
-It's I love the '80s. It's like that when VH1 used to do those shows. It's like that produced by Netflix. It gives you like now more so than ever, gives great like contextual awareness of what. The public perceptions of those films were like.
+It's I love the '80s. It's like that when VH1 used to do those shows. It's like that produced by Netflix. It gives you like now more so than ever, gives great like contextual awareness of what the public perceptions of those films were like.
 
 [00:07:58] Will:  
 Since the '80s are back.

@@ -221,7 +221,7 @@ The documentary. Yeah, it's a found footage film. And it's good. It it's low bud
 Like in a bad way or an okay way?
 
 [00:10:58] Adam:  
-No, in just I guess in an obvious way. Like you know the sets are well constructed, but they're almost a little too clean from what we understand real space looks like.
+No, in just - I guess in an obvious way. Like you know the sets are well constructed, but they're almost a little too clean from what we understand real space looks like.
 
 [00:11:09] Norm:  
 Oh, so you have to describe let the people know it's a space exploration movie. Set in the near future.

@@ -1877,7 +1877,7 @@ Even though I am very appreciative of the film that they made, the television sh
 That's a lot of catch up.
 
 [00:48:37] Adam:  
-Yeah, no, it's there's been a lot going on,
+Yeah, no, there's been a lot going on,
 
 [00:48:39] Norm:  
 And there's a lot going on. We filmed a bunch of stuff, so already we kicked off the year with the One Day Build. We'll grab another one next week, and the project that we've been hinting at that I think we're going to be unveiling that in like two weeks time.
