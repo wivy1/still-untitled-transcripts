@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Will:  
 Hello, fellow nerds.
@@ -71,7 +71,7 @@ Doing pretty good. We've been watching some fun movies. We watched Michael Clayt
 That's a fabulous movie,
 
 [00:01:37] Adam:  
-and it holds up as 100% fantastic. And then, wanting some more action adventure, I was deciding to re-crawl over Soderbergh's filmography because that he's the kind of director that feels like Tony Gilroy to me. Uh huh. And we watched The Limey last night.
+And it holds up as 100% fantastic. And then, wanting some more action adventure, I was deciding to re-crawl over Soderbergh's filmography because that he's the kind of director that feels like Tony Gilroy to me. Uh huh. And we watched The Limey last night.
 
 [00:02:00] Will:  
 Oh, I've never seen that.
@@ -116,7 +116,7 @@ playing around with time, playing around with memory. As a and the, I think the 
 This is a bad, I should know the answer to this, but Terence Stamp played Zod in the first Superman, Richard Donner Superman. Okay,
 
 [00:03:57] Adam:  
-yep, yeah.
+Yep, yeah.
 
 [00:03:58] Will:  
 Wow.
@@ -131,7 +131,7 @@ How? How? So I only know Peter Fonda from the motorcycle movie,
 Rider.
 
 [00:04:10] Will:  
-with Dennis Hopper. God, what's it called?
+With Dennis Hopper. God, what's it called?
 
 [00:04:13] Adam:  
 Easy Rider.
@@ -206,7 +206,7 @@ Oh wow!
 Wow,
 
 [00:06:11] Will:  
-that's amazing.
+That's amazing.
 
 [00:06:13] Norm:  
 This is one of my like I, I, I limitless things. Yeah.
@@ -290,7 +290,7 @@ right right oh
 Yeah. Um,
 
 [00:08:07] Adam:  
-and by the way Peter Fonda has been in many westerns including 310 to Yuma, oh with Russell Crowe who has acted with all of the Fondas he was with Bridget Fonda in a movie called Rough Magic. Early early Russell Crowe film and then he was with Jane Fonda in something more recently in the last like 10 years but I can't remember what.
+And by the way Peter Fonda has been in many westerns including 310 to Yuma, oh with Russell Crowe who has acted with all of the Fondas he was with Bridget Fonda in a movie called Rough Magic. Early early Russell Crowe film and then he was with Jane Fonda in something more recently in the last like 10 years but I can't remember what.
 
 [00:08:32] Norm:  
 Well you mentioned John Knoll and I wanted to segue quickly the Mandalorian gallery behind the scenes Disney gallery behind the scenes series wrapped up this past weekend the eighth
@@ -299,13 +299,13 @@ Well you mentioned John Knoll and I wanted to segue quickly the Mandalorian gall
 Oh, it did? Ooh.
 
 [00:08:42] Norm:  
-and the eighth episode might be my favorite because it's called Connections it's all about the hidden Easter eggs and stories about the making and so you hear things like Mark Hamill voiced a robot a droid
+And the eighth episode might be my favorite because it's called Connections it's all about the hidden Easter eggs and stories about the making and so you hear things like Mark Hamill voiced a robot a droid
 
 [00:08:54] Adam:  
 I heard about that the bartender right
 
 [00:08:56] Norm:  
-on Tatooine and like the thing that I didn't even realize is that's the bar in Tatooine that Luke goes to and the droid is a bartender and remember the bartender. In episode four, says we don't take
+On Tatooine and like the thing that I didn't even realize is that's the bar in Tatooine that Luke goes to and the droid is a bartender and remember the bartender. In episode four, says we don't take
 
 [00:09:05] Will:  
 no droids.
@@ -317,7 +317,7 @@ No droids here. None of their kind here. And yet, years later, and after you kno
 Yeah.
 
 [00:09:06] Norm:  
-in episode four toward the end. That was a big remastered scene they did.
+In episode four toward the end. That was a big remastered scene they did.
 
 [00:09:39] Adam:  
 I remember.
@@ -341,10 +341,10 @@ We only have budget to scan one head. Who's it going to be?
 And apparently,
 
 [00:09:58] Will:  
-this guy right here,
+This guy right here,
 
 [00:09:58] Norm:  
-like as Favreau says, they use every part of the buffalo in that production because it's TV budgets.
+Like as Favreau says, they use every part of the buffalo in that production because it's TV budgets.
 
 [00:10:06] Unknown speaker (Adam or Will):  
 Right.
@@ -368,7 +368,7 @@ They filmed them inside. They were very reluctant to apparently do those shots b
 Right
 
 [00:10:41] Norm:  
-one participating in Star Wars to be a pilot in Star Wars. But he's trying to get out of it, and Favreau's like, " I'm never gonna let let you live it down if you don't do this." And so he realizes how painful it is for actors, for everyone, to wait on them after wardrobe after. Makeup,
+One participating in Star Wars to be a pilot in Star Wars. But he's trying to get out of it, and Favreau's like, " I'm never gonna let let you live it down if you don't do this." And so he realizes how painful it is for actors, for everyone, to wait on them after wardrobe after. Makeup,
 
 [00:10:57] Unknown speaker (Adam or Will):  
 right?
@@ -392,7 +392,7 @@ This isn't a segue so much, but I wanted to do a brief in memoriam. We lost two 
 Yeah,
 
 [00:11:46] Norm:  
-it's Ian Holm was one of those actors that he's been everything. He's like you can't pinpoint one iconic role, and maybe it's. For it's a cross generational.
+It's Ian Holm was one of those actors that he's been everything. He's like you can't pinpoint one iconic role, and maybe it's. For it's a cross generational.
 
 [00:11:58] Will:  
 Yep. I look for me the first time I realized who Ian Holm was probably was watching the the Lord of the Rings, right?
@@ -419,7 +419,7 @@ Peter Stormare, William Fichtner.
 These are character actors
 
 [00:12:48] Norm:  
-that are like they're so versatile and they add a presence to a film.
+That are like they're so versatile and they add a presence to a film.
 
 [00:12:52] Adam:  
 And they're real craftspeople, right? Like you're always like. Oh, that's Ian Holm. You're always doing that, right?
@@ -509,7 +509,7 @@ Yeah, that's growing up. That's the one I associate him with.
 Yes,
 
 [00:16:01] Will:  
-he was the archaeologist, right? The flashback.
+He was the archaeologist, right? The flashback.
 
 [00:16:04] Adam:  
 He's a priest.
@@ -572,7 +572,7 @@ McDonald's tie-in products.
 Yeah,
 
 [00:18:19] Will:  
-the whole thing.
+The whole thing.
 
 [00:18:20] Adam:  
 Oops, hold on, I lost my headphones. Anyway, he said he lost his mind, and that totally happened. And I appreciated him for being super honest about that. I've always loved that he like was humorously honest about that.
@@ -584,16 +584,16 @@ And he reset his career right after that because he was put in Hollywood jail an
 Right.
 
 [00:18:48] Norm:  
-and Daredevil
+And Daredevil
 
 [00:18:49] Will:  
-and Phone Booth. Phone Booth was the other one that he did
+And Phone Booth. Phone Booth was the other one that he did
 
 [00:18:51] Unknown speaker (Will or Adam):  
 [with Schumacher / Yeah?]
 
 [00:18:52] Will:  
-which is a spectacular movie.
+Which is a spectacular movie.
 
 [00:18:54] Adam:  
 And Schumacher also did Falling Down with Michael Douglas, which is a super dark and amazing film.
@@ -623,7 +623,7 @@ It's also I think it's Oliver Platt's first movie or an early Oliver Platt movie
 Let's also remember there are great character actors who are women,
 
 [00:20:03] Adam:  
-like absolutely
+Like absolutely
 
 [00:20:04] Norm:  
 Allison Janney.
@@ -731,7 +731,7 @@ Hmm. Oh, the new one.
 Yes,
 
 [00:22:47] Will:  
-on HBO.
+On HBO.
 
 [00:22:48] Norm:  
 It's on HBO. Yes, I'm an unabashed fan of the original Perry Masons. I love watching those. They were like on rerun all the time on television growing up,
@@ -740,13 +740,13 @@ It's on HBO. Yes, I'm an unabashed fan of the original Perry Masons. I love watc
 Yeah.
 
 [00:23:00] Norm:  
-and it was like
+And it was like
 
 [00:23:00] Adam:  
 Yeah, constantly.
 
 [00:23:00] Norm:  
-the archetype of the television courtroom drama and procedural. And this is not that; it's very much a Boardwalk Empire-esque miniseries. It's almost like Boardwalk Empire. True detective crossover. It's Matthew Rhys playing Perry Mason.
+The archetype of the television courtroom drama and procedural. And this is not that; it's very much a Boardwalk Empire-esque miniseries. It's almost like Boardwalk Empire. True detective crossover. It's Matthew Rhys playing Perry Mason.
 
 [00:23:18] Will:  
 I was gonna say it’s
@@ -761,7 +761,7 @@ It's set in like the '30s, right?
 Set in the early '30s, right? I think 31 to 32, and really funny. If you're like we see a lot of you know stuff out of the '20s. We obviously see a lot of stuff out of the '40s, but having recently been on a like '30s movie kick with like a you know Cary Grant movies, it's wonderful to see that era Los Angeles portrayed. And they have their analogs in the big studios. They have you know their Fatty Arbuckle analog in a character, and Matthew Rhys is always great. And then also
 
 [00:23:51] Adam:  
-he's always great.
+He's always great.
 
 [00:23:52] Norm:  
 Shea Whigham, who's a who played Eli, the brother in Boardwalk Empire, and he's another one of those characters that I love. Yeah,
@@ -779,7 +779,7 @@ Excellent. I will. We'll take a look at it.
 Yeah,
 
 [00:24:07] Adam:  
-look at this. My phone now says potential spam.
+Look at this. My phone now says potential spam.
 
 [00:24:11] Will:  
 Oh, congratulations!
@@ -794,7 +794,7 @@ I well, as I've been wearing an apron more and more, I'm still. I have formed se
 Ooh,
 
 [00:24:31] Adam:  
-let's just put it that way.
+Let's just put it that way.
 
 [00:24:34] Will:  
 Novel materials, Adam.
@@ -851,10 +851,10 @@ The reason I love it is one, I use a filter, and it does not like the fumes from
 Ah.
 
 [00:27:09] Norm:  
-as quickly as you know cardboard,
+As quickly as you know cardboard,
 
 [00:27:11] Will:  
-smoking wood. Yeah.
+Smoking wood. Yeah.
 
 [00:27:12] Adam:  
 Right, right, right.
@@ -890,7 +890,7 @@ Yeah.
 With the capillary effect. And
 
 [00:28:09] Will:  
-yeah. What are you Norm? Are you doing what are you doing when you need more rigidity than the one eighth will do? Are you just gluing two sheets, cutting two sheets, and gluing them together?
+Yeah. What are you Norm? Are you doing what are you doing when you need more rigidity than the one eighth will do? Are you just gluing two sheets, cutting two sheets, and gluing them together?
 
 [00:28:21] Norm:  
 Yeah.
@@ -962,7 +962,7 @@ See Adam.
 So
 
 [00:29:21] Norm:  
-and yeah.
+And yeah.
 
 [00:29:22] Will:  
 Wait, what's on the site, Norm?
@@ -1013,7 +1013,7 @@ Exactly. Yeah.
 And this week, [okay, bye, Norm?]. I was going to say this week on the Tech Pod, we talked about tech mess ups, mistakes. I told I think I told you the story about how I almost got electrocuted fixing computers when I was doing IT work before I started as a journalist. But we went down a big list of those, and we more importantly, we asked for people to submit their own tech horror stories, and we'll read the best. We've gotten a bunch of really good ones, but I'd love more from the audience, like like your your mistakes that lit things on fire or made the magic smoke come out of the computer or
 
 [00:31:16] Adam:  
-you can't release the mysterious blue smoke.
+You can't release the mysterious blue smoke.
 
 [00:31:19] Will:  
 No, no, that's what makes everything go. It turns out,
@@ -1022,7 +1022,7 @@ No, no, that's what makes everything go. It turns out,
 Yeah, totally,
 
 [00:31:23] Will:  
-and. And you can find that at techpod.content.town.
+And. And you can find that at techpod.content.town.
 
 [00:31:26] Norm:  
 Awesome! It's good to see you both, Adam. Let us know what movie you are going to watch later this week, potentially, and then we'll maybe find the time to do a spoiler cast of some kind.

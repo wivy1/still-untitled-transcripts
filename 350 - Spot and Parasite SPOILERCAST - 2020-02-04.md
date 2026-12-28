@@ -53,7 +53,7 @@ It's very close to the same kind of twill that the jackets made out of.
 What you didn't know is we prepared an enema in the other room to prepare you for your Mercury authentic training. And as soon as the podcast is over,
 
 [00:01:53] Adam:  
-why are you doing this to me? Sorry, we're quoting Right Stuff. Scott Glenn.
+Why are you doing this to me? Sorry, we're quoting Right Stuff. Scott Glenn.
 
 [00:02:01] Will:  
 Uh.
@@ -65,7 +65,7 @@ Yeah, I think it's Scott Glenn. sits there with the enema.
 Yeah,
 
 [00:02:06] Adam:  
-he's the one that does the Jose Jimenez.
+He's the one that does the Jose Jimenez.
 
 [00:02:09] Will:  
 It's the guy who plays Gus Grissom, right?
@@ -74,7 +74,7 @@ It's the guy who plays Gus Grissom, right?
 I believe
 
 [00:02:12] Will:  
-it's Alan Shepard.
+It's Alan Shepard.
 
 [00:02:13] Adam:  
 No, Grissom is played by Fred Ward.
@@ -119,7 +119,7 @@ No.
 That was shot on 3rd Street and 22nd
 
 [00:03:00] Will:  
-here in San Francisco.
+Here in San Francisco.
 
 [00:03:00] Adam:  
 Yeah, so Colossal Pictures, which was down off of Quint Street, where I worked with Jamie Hyneman in the early '90s, Colossal Pictures in the '80s when they made the right stuff, did all the special effects. And when they needed that long hallway shot, there is that long factory building in Dogpatch on the east side of 3rd Street.
@@ -143,10 +143,10 @@ Yeah, yeah. So
 Wow,
 
 [00:03:29] Adam:  
-yeah,
+Yeah,
 
 [00:03:31] Will:  
-that's amazing. I've been there. I walked down that hallway
+That's amazing. I've been there. I walked down that hallway
 
 [00:03:33] Adam:  
 Exactly. Yes, you have.
@@ -200,7 +200,7 @@ That's really really exciting, and we could bring a robot.
 I know
 
 [00:04:22] Adam:  
-that was a good segue. Wasn't on purpose?
+That was a good segue. Wasn't on purpose?
 
 [00:04:26] Norm:  
 No, it was on purpose. Come on,
@@ -242,7 +242,7 @@ It's not big dog. It has a very specific purpose. Now it inherits a lot of the e
 And it's an it's a you know and it is it's very much a tool with very few attachments right now like it doesn't map the room it looks at the ground in front of it and figures out how to move over it without incident. It took me a couple of weeks of having it here because we've had it now for a few
 
 [00:06:12] Norm:  
-weeks.
+Weeks.
 
 [00:06:13] Adam:  
 Yeah, it took me a while to realize I didn't have to steer it away from things. Right, it moves. It has its own sense of proprioception.
@@ -260,7 +260,7 @@ I was shocked it can navigate your shop.
 Yeah,
 
 [00:06:23] Will:  
-like this is. I look at this room. It's a nightmare for humans, much less you know.
+Like this is. I look at this room. It's a nightmare for humans, much less you know.
 
 [00:06:27] Adam:  
 Yeah, Spot does it fairly handily.
@@ -284,7 +284,7 @@ Yeah, so there is this controller with a screen. It's essentially an Android tab
 Yeah,
 
 [00:07:01] Will:  
-and look at the screen on the device, exactly.
+And look at the screen on the device, exactly.
 
 [00:07:03] Adam:  
 And you can, and you're seeing what Spot sees. You're seeing the view of the world that he is witnessing.
@@ -293,7 +293,7 @@ And you can, and you're seeing what Spot sees. You're seeing the view of the wor
 So it has kind of structured light sensors, so infrared and visions. These
 
 [00:07:14] Adam:  
-there's some laser scanning going on.
+There's some laser scanning going on.
 
 [00:07:15] Norm:  
 I don't think there's any lidar. Actually, it's infrared light.
@@ -314,7 +314,7 @@ When you were showing it to me, and you just tapped on a section of the floor fr
 Yeah,
 
 [00:07:47] Will:  
-and it just was like, okay, I got this, and walked over there, and kind of shimmyed over to the left to avoid an obstacle, and then walked around, and then got to where it was supposed to be, and then you did the same thing by backing it up, and I was just like, oh. Okay, this works better than I expected.
+And it just was like, okay, I got this, and walked over there, and kind of shimmyed over to the left to avoid an obstacle, and then walked around, and then got to where it was supposed to be, and then you did the same thing by backing it up, and I was just like, oh. Okay, this works better than I expected.
 
 [00:08:01] Adam:  
 You know the Boston Dynamics folks have been friends of mine for a few years, and we've had a lot of time to get to know each other. And I've been seeing, I've been following their progress actually since the early '90s. That's the first time Marc Raibert's early work came across my attention, and it's so exciting to have him here. We turn him on every day. We play around with different things. We have a whole bunch of different plans for him. And just like a good any good TV show, there are some things we want to do that are part of an overall plot, and there are some bottle episodes. I even have an idea for helping him to poop.
@@ -323,13 +323,13 @@ You know the Boston Dynamics folks have been friends of mine for a few years, an
 Stars, perhaps
 
 [00:08:43] Adam:  
-even better.
+Even better.
 
 [00:08:44] Will:  
 Okay.
 
 [00:08:46] Adam:  
-but yeah, the video, the first video is up is a little taste, and I'm very excited how well the video has done.
+But yeah, the video, the first video is up is a little taste, and I'm very excited how well the video has done.
 
 [00:08:52] Norm:  
 And I think the response, I mean, there's a response online, also the response in person. I want to talk about both of those. Like people have already come up by watching the video with. A lot of like the same direction. They know when they see you and Spot together. Of course, there's going to be people cosplay, cosplay, cosplay, and then we're thinking in those terms, right?
@@ -359,7 +359,7 @@ We the first day we had him. At the end of that day, I was like, I want to take 
 Why is he a him? This feels right,
 
 [00:09:56] Adam:  
-ish. It's sort of a default.
+Ish. It's sort of a default.
 
 [00:09:59] Will:  
 Okay.
@@ -398,10 +398,10 @@ I think we can go as far to say, like a lot of the people we know work in the bu
 Mm hmm.
 
 [00:11:22] Norm:  
-or even just conceptually in terms of the artistic world, and
+Or even just conceptually in terms of the artistic world, and
 
 [00:11:30] Adam:  
-and what that future means to us as a society, as individuals, how we respond to it, what we expect from it, and what we don't expect.
+And what that future means to us as a society, as individuals, how we respond to it, what we expect from it, and what we don't expect.
 
 [00:11:37] Norm:  
 And some of the best responses have been introducing Spot to those folks who have done nothing, who've dedicated so much of their career to imagining, just from a theoretical or artistic standpoint. You know, whether it's the way a robot moves or the way it should look, and they are coming in contact with something that is of their imagined world.
@@ -416,7 +416,7 @@ And that is super cool.
 It really is.
 
 [00:11:59] Norm:  
-because they don't have to worry about the engineering when they're coming up with those stories,
+Because they don't have to worry about the engineering when they're coming up with those stories,
 
 [00:12:03] Adam:  
 Right? So we're taking a piece of it's like science fiction and the real world have intersected in a really thrilling way.
@@ -428,7 +428,7 @@ And you saw it in the video. I don't know if I mean it must have been intentiona
 Yeah,
 
 [00:12:31] Norm:  
-and have it like perch up and sit, and that's some of the most fun we've had so far.
+And have it like perch up and sit, and that's some of the most fun we've had so far.
 
 [00:12:38] Adam:  
 Indeed, indeed, and I mean we haven't even started to play with its kinematics of how it moves, and that's definitely going to be something we delve into.
@@ -461,7 +461,7 @@ Hey, you've been recently. I saw you posted on Twitter, or maybe it was separate
 Indeed, Peter Becker, who runs the Criterion channel organization, Criterion Collection, is a friend of mine, and I
 
 [00:13:29] Will:  
-what a plum job that must be.
+What a plum job that must be.
 
 [00:13:31] Adam:  
 He's a wonderful guy, and he loves film so much. I interviewed Guillermo del Toro for him for the Criterion.
@@ -479,7 +479,7 @@ It's so subjective, and all I'm sure nothing, everything here is like. Why isn't
 I mean, I'm sure that. But then when you look at the channel, you see all the different ways he's intersected different directors with other directors to talk about film and to really go into the depth of how this came to be, why this is important, what does it mean culturally, what it means. Plot-wise,
 
 [00:14:02] Will:  
-from Armageddon to Zardoz, probably.
+From Armageddon to Zardoz, probably.
 
 [00:14:05] Adam:  
 I will say, having a Samsung television, it was hard to get the Criterion Channel app on Samsung. They don't play together right now, and this is part of this weird sequestration. Who owns the standard landscape?
@@ -497,7 +497,7 @@ What?
 It's 25 bucks. Attach that to your Samsung TV, but once you do, you don't need to use the Roku remote. Your Samsung remote will operate the channel just fine, which is that as a
 
 [00:14:49] Will:  
-brilliant. HDMI-CEC stuff does that. Yeah.
+Brilliant. HDMI-CEC stuff does that. Yeah.
 
 [00:14:51] Adam:  
 And then I've been obsessed with it. So actually, I said the Night Huxley passed. I wanted a mood of a film, so I watched. Wong Kar-wai's in the mood for love, which was exactly the right thing for me at that moment in time. Last night, when I couldn't get sleep because my sleep patterns are still abysmal.
@@ -527,7 +527,7 @@ No, they're collecting data.
 Oh,
 
 [00:15:56] Will:  
-they're collecting a ton of data about what you watch, what you play, what things you use your TV for, and I think even I. I mean, we still have an Apple TV plugged in,
+They're collecting a ton of data about what you watch, what you play, what things you use your TV for, and I think even I. I mean, we still have an Apple TV plugged in,
 
 [00:16:07] Adam:  
 right? Right.
@@ -542,7 +542,7 @@ Yeah.
 Maybe a little bit. I don't know. But anyway,
 
 [00:16:14] Adam:  
-don't know if it's justified or not.
+Don't know if it's justified or not.
 
 [00:16:15] Will:  
 Yeah, don't know. I'd be interested to hear what people think. That's why I'm bringing it up because I don't know anything about it. I haven't done the research yet. We were working on an episode of Tech Pod about that, and I would love to get feedback from people who maybe know more. And you can hit me on Twitter or comments. I'll read comments.
@@ -572,13 +572,13 @@ Yeah, one film that's going to be on there, I'm sure, at some time. And I don't 
 Yep.
 
 [00:17:19] Norm:  
-the curation process.
+The curation process.
 
 [00:17:20] Adam:  
 Next time he's here, we totally have him on the podcast
 
 [00:17:23] Norm:  
-and ask him when is a movie like Parasite going to hit Criterion Collection?
+And ask him when is a movie like Parasite going to hit Criterion Collection?
 
 [00:17:27] Adam:  
 Well, and Bong Joon Ho has is interviewed a bunch on in different things on this. Thanks for the
@@ -671,7 +671,7 @@ delightful human being.
 One of the things I love, we all know how fun it is to talk to screenwriters about film, right? To hear what someone who is immersed in the mechanics of it thinks about various things. And one of the things I love about Ben and the way he talks about it is, it's always about character for him. Character, character, character. He doesn't give a shit about plots if it's not about the characters and what they're what was actually happening because of the characters. And
 
 [00:19:55] Will:  
-it took me 40 years to get to that spot, just for the record.
+It took me 40 years to get to that spot, just for the record.
 
 [00:19:58] Adam:  
 And Parasite is one of the most interesting character films I have ever seen in terms of what you think about the people on screen, where your alliances fall, how you feel about the characters. It is. I have never felt so much tension and such a thrill over just thinking, " What the hell is going to happen next?"
@@ -713,10 +713,10 @@ Like. Also, they live under people, but and and writers they he he wrote it you 
 Yeah
 
 [00:21:26] Norm:  
-but there's still so many layers to pull back
+But there's still so many layers to pull back
 
 [00:21:28] Adam:  
-and you know there are you every time you meet a character he plays Bong Joon Ho is the director who directed Okja and
+And you know there are you every time you meet a character he plays Bong Joon Ho is the director who directed Okja and
 
 [00:21:38] Norm:  
 Snowpiercer.
@@ -758,7 +758,7 @@ Yeah, there's a lot that's unclear.
 May I point out
 
 [00:22:15] Will:  
-there's a lot of ambiguity in this film.
+There's a lot of ambiguity in this film.
 
 [00:22:17] Adam:  
 There's no. There's not even a ton to suggest that they're actually related. These four.
@@ -830,7 +830,7 @@ Yeah.
 Well, that I can see because of the way they were the stuff they were doing on it and the, but
 
 [00:23:57] Adam:  
-yeah.
+Yeah.
 
 [00:23:58] Will:  
 Oh my, like.
@@ -854,7 +854,7 @@ Chernobyl kind of way.
 I was gonna say like a '70s, like a '70s,
 
 [00:24:44] Adam:  
-like an Alan Pakula film, or something like that.
+Like an Alan Pakula film, or something like that.
 
 [00:24:45] Will:  
 Yeah, yeah, yeah. Whereas the other the expensive home is shot almost like the Island, like not like a Michael Bay film, but you know how the island had that whole golden hour the whole thing felt like it was shot in the golden hour. It's a terrible.
@@ -887,7 +887,7 @@ Well, there is a precision to it from the set design to the cinematography to ev
 Right.
 
 [00:25:29] Norm:  
-movie.
+Movie.
 
 [00:25:30] Adam:  
 Yeah.
@@ -977,13 +977,13 @@ Hmm. Curious. I got to think about that more, but there is a momentum in the fir
 It feels like
 
 [00:27:15] Norm:  
-you revel in it,
+You revel in it,
 
 [00:27:16] Adam:  
-and in the same way that a heist film is super thrilling because you just are super excited to see what's right around the corner. This is more like a manners drama in which it has the same tension constantly,
+And in the same way that a heist film is super thrilling because you just are super excited to see what's right around the corner. This is more like a manners drama in which it has the same tension constantly,
 
 [00:27:26] Norm:  
-but and the tension builds up to a point where. It like I am going to describe a scene where they're drinking and they're eating food and they're celebrating, reveling in the success of their plot.
+But and the tension builds up to a point where. It like I am going to describe a scene where they're drinking and they're eating food and they're celebrating, reveling in the success of their plot.
 
 [00:27:38] Will:  
 Well, they're bringing the venue that they're in down to their level,
@@ -1010,7 +1010,7 @@ It is like the basement scene from * Inglourious Basterds*. That's what it's lik
 Yeah,
 
 [00:28:03] Adam:  
-it's almost that amount of tension.
+It's almost that amount of tension.
 
 [00:28:05] Will:  
 But it's you are sitting there and you are like, man, I do not want good things to happen to these people. But I also kind of don't want bad. Like the thing that's bad is going to be real bad.
@@ -1028,7 +1028,7 @@ Yeah, yeah.
 Right after that moment,
 
 [00:28:24] Will:  
-what a whammy!
+What a whammy!
 
 [00:28:25] Norm:  
 And then the film goes in a completely different direction.
@@ -1094,7 +1094,7 @@ and he the friend also sets the stage with the family, which is the mother's in 
 yeah, he said she's
 
 [00:30:51] Will:  
-simple. I think is what he says.
+Simple. I think is what he says.
 
 [00:30:52] Adam:  
 Yeah,
@@ -1202,13 +1202,13 @@ Yeah,
 Yeah,
 
 [00:33:50] Will:  
-and then you're like, oh man, this.
+And then you're like, oh man, this.
 
 [00:33:52] Adam:  
 You're just seeing up. You're seeing what looks like opportunism. Yeah, opportunism up until that point, and then it gets much weirder.
 
 [00:33:57] Norm:  
-malicious. Yeah.
+Malicious. Yeah.
 
 [00:33:59] Adam:  
 Um.
@@ -1247,7 +1247,7 @@ yeah, the son walks over to one of the Kims and like sniffs him. And then goes o
 And that is another hat on a hat because not only is he conveying that that he recognizes and he's telegraphing that you, he they are familiar to each other, but they are of a same people. They are
 
 [00:34:49] Will:  
-they're poors
+They're poors
 
 [00:34:50] Norm:  
 They are.
@@ -1265,10 +1265,10 @@ And now the Kims are sitting in the house as if it's theirs, enjoying this big C
 Yes,
 
 [00:35:24] Adam:  
-of takeout in the middle of the living room,
+Of takeout in the middle of the living room,
 
 [00:35:28] Norm:  
-making a mess,
+Making a mess,
 
 [00:35:29] Adam:  
 making a super big mess, yeah,
@@ -1289,31 +1289,31 @@ The doorbell rings, and it's the housekeeper who they've gotten rid of because o
 Allergy to peaches,
 
 [00:35:42] Adam:  
-peaches,
+Peaches,
 
 [00:35:43] Norm:  
-peach fuzz.
+Peach fuzz.
 
 [00:35:44] Will:  
 They told it, yeah, they framed her for having TB,
 
 [00:35:49] Norm:  
-and the housekeeper says recognizes them and says, " Not as I, I know what type of person you are. You are, and and it's not. I'm not here for retribution. I'm not here. I recognize the game that you've played, and you've played it well. But I'm here for another purpose.
+And the housekeeper says recognizes them and says, " Not as I, I know what type of person you are. You are, and and it's not. I'm not here for retribution. I'm not here. I recognize the game that you've played, and you've played it well. But I'm here for another purpose.
 
 [00:36:06] Will:  
 I left something,
 
 [00:36:06] Norm:  
-and I left something
+And I left something
 
 [00:36:07] Adam:  
-in the basement.
+In the basement.
 
 [00:36:07] Norm:  
 And literally, they go underneath the house, and that's where her
 
 [00:36:11] Will:  
-into a bunker.
+Into a bunker.
 
 [00:36:12] Adam:  
 And this is where everything from her ringing the doorbell, like already watching the Kims eat dinner in this house. Is super stressful.
@@ -1328,10 +1328,10 @@ And the doorbell rings, and it's the housekeeper. Like, what does the housekeepe
 Four years, five years
 
 [00:36:36] Norm:  
-on the run, hiding from
+On the run, hiding from
 
 [00:36:38] Adam:  
-creditors,
+Creditors,
 
 [00:36:38] Norm:  
 creditors exactly. Yes, in pitch black, and this is where it gets like very Kafka esque. Like he is
@@ -1373,16 +1373,16 @@ Oh, yeah, their lights blink. All over the place.
 You see, it's him actually
 
 [00:37:24] Adam:  
-operating the lights from underground
+Operating the lights from underground
 
 [00:37:27] Norm:  
-when the
+When the
 
 [00:37:29] Adam:  
 Oh my god.
 
 [00:37:29] Norm:  
-the head of the Park household comes home every day.
+The head of the Park household comes home every day.
 
 [00:37:31] Adam:  
 It's gonna sound a little like we're insane when we go deeper into this plot. It's going to sound like we're making this up.
@@ -1394,13 +1394,13 @@ You see the lights come on. You assume it's just like a room sensing light, and 
 Yeah,
 
 [00:37:39] Norm:  
-but you realize it's this man who's been living underneath the house. He's literally
+But you realize it's this man who's been living underneath the house. He's literally
 
 [00:37:43] Will:  
-moving around the house,
+Moving around the house,
 
 [00:37:44] Norm:  
-turning on lights for them, and he runs to have to do it every time. And he has become a little ghost in this house.
+Turning on lights for them, and he runs to have to do it every time. And he has become a little ghost in this house.
 
 [00:37:51] Adam:  
 And so it's.
@@ -1415,13 +1415,13 @@ Just watch it again. Just watch it again.
 I am going to go back and watch it again. Yeah,
 
 [00:37:57] Adam:  
-and so
+And so
 
 [00:37:59] Norm:  
-and that performance
+And that performance
 
 [00:38:01] Adam:  
-of that guy,
+Of that guy,
 
 [00:38:01] Norm:  
 of that guy.
@@ -1466,7 +1466,7 @@ It's one of the scariest moments. It's a David Lynch film. It's
 The man behind the cafe in
 
 [00:39:23] Norm:  
-man behind the
+Man behind the
 
 [00:39:24] Adam:  
 Mulholland Drive.
@@ -1532,7 +1532,7 @@ Wow.
 Ah. It. It is maybe the most thrilling film I've seen in years. I can't. I can't recommend it enough. Everything you've heard about it. Again, I hope you haven't listened to all of this
 
 [00:42:18] Norm:  
-without having seen it.
+Without having seen it.
 
 [00:42:19] Adam:  
 Seen it. And love to hear your comments.
@@ -1547,7 +1547,7 @@ I'm so excited that. There are still so many places to find thrills and weirdnes
 That sounds like as good a place as any to
 
 [00:42:48] Adam:  
-wrap it up. All right.
+Wrap it up. All right.
 
 [00:42:51] Will:  
 This week on the Tech Pod, we talked about security best practices.
@@ -1583,7 +1583,7 @@ At one point at Ord Camp, I sat down with some security researchers to find out 
 Yeah,
 
 [00:43:44] Adam:  
-that like there are that even if you know the exact architecture of a chip, you still not be may not be able to find the vulnerabilities within it within your supply chain.
+That like there are that even if you know the exact architecture of a chip, you still not be may not be able to find the vulnerabilities within it within your supply chain.
 
 [00:43:55] Will:  
 Where's the fab

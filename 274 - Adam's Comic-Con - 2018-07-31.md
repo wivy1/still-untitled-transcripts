@@ -95,7 +95,7 @@ and we would have attempted to bring 10 times more stuff than we needed in terms
 I mean, if you think about it, when the shuttle program, like in the heat of the shuttle program, we still didn't really know if you could build if you could grow plants in zero gravity, right? We didn't know what would happen when you put put seeds in dirt in zero gravity. Seed. we didn't know what we like. Yeah,
 
 [00:03:31] Adam:  
-and now it turns out that when you're growing tissue, you can, very different things happen in microgravity than they do under gravity. You're no longer crushing subsequent layers under the layers that you're growing, and all of a sudden, all sorts of brand new things become possible.
+And now it turns out that when you're growing tissue, you can, very different things happen in microgravity than they do under gravity. You're no longer crushing subsequent layers under the layers that you're growing, and all of a sudden, all sorts of brand new things become possible.
 
 [00:03:47] Norm:  
 It's fascinating.
@@ -146,16 +146,16 @@ It has a great tie. What? It's a wonderful tie.
 It's a really
 
 [00:05:09] Adam:  
-cool. This is it. And notice I've got the Tom Sachs Studio debaser tie clip.
+Cool. This is it. And notice I've got the Tom Sachs Studio debaser tie clip.
 
 [00:05:15] Will:  
 Nice,
 
 [00:05:16] Adam:  
-because yeah,
+Because yeah,
 
 [00:05:16] Will:  
-nice. So hey, we buried the lead. How was Comic Con, guys?
+Nice. So hey, we buried the lead. How was Comic Con, guys?
 
 [00:05:21] Adam:  
 Best Comic Con ever.
@@ -176,7 +176,7 @@ We tend to overbook ourselves for Comic Con.
 No,
 
 [00:05:33] Adam:  
-shocking. I know.
+Shocking. I know.
 
 [00:05:34] Will:  
 No, as I remember the nights where we would be out until three o'clock in the morning and then get up at six o'clock in the morning to go do something else.
@@ -239,7 +239,7 @@ Mario,
 Mario. This big Mario comes over, and the hat with the big mustache and the big costume,
 
 [00:07:17] Norm:  
-cosplaying. Wow.
+Cosplaying. Wow.
 
 [00:07:17] Adam:  
 Cosplaying as Mario. No one's cosplaying at the EW party. It's all movie stars.
@@ -302,7 +302,7 @@ He was an orange Darth Vader making the Death Star great again.
 Mark Hamill
 
 [00:09:01] Adam:  
-walking around with a giant golf club trolling.
+Walking around with a giant golf club trolling.
 
 [00:09:04] Will:  
 That's so good.
@@ -344,7 +344,7 @@ Right? Or like you know, when for Breaking Bad, when he wore,
 Yeah, when Bryan the Bryan Cranston mask
 
 [00:09:59] Norm:  
-the hyper realistic mask. Now you also came back about five to six pounds heavier because you have a new appendage.
+The hyper realistic mask. Now you also came back about five to six pounds heavier because you have a new appendage.
 
 [00:10:04] Adam:  
 Yeah,
@@ -383,7 +383,7 @@ Neither had I.
 And it was it's balanced in a way that is like it's difficult to describe, but it just
 
 [00:10:56] Adam:  
-its pivot point is just about two inches in front of the guard.
+Its pivot point is just about two inches in front of the guard.
 
 [00:10:59] Will:  
 But but what that means is that the momentum you you don't have to really swing; you just kind of think the direction you want it to go, and it goes.
@@ -413,7 +413,7 @@ I love the sword. Sorry.
 No,
 
 [00:11:44] Will:  
-just keep walking over the sword. Nothing can go wrong.
+Just keep walking over the sword. Nothing can go wrong.
 
 [00:11:46] Norm:  
 I feel indoctrinated into that.
@@ -422,16 +422,16 @@ I feel indoctrinated into that.
 Wait, wait, wait. So when we were in New Zealand, and I was like handling the real one in Peter Lyon's workshop,
 
 [00:11:55] Norm:  
-which he has,
+Which he has,
 
 [00:11:56] Adam:  
-which he has,
+Which he has,
 
 [00:11:56] Norm:  
-we've shown this in videos before. He has a shelf where he has the hero ones that he made for the film,
+We've shown this in videos before. He has a shelf where he has the hero ones that he made for the film,
 
 [00:12:02] Adam:  
-and so he showed us some of its qualities, and he said to Joey, " Here, go ahead and grab the end." And so Joey grabbed the end and did this to it. He if I can't look. Anyway, yeah, it it's spring steel, so it bends on a - it bends.
+And so he showed us some of its qualities, and he said to Joey, " Here, go ahead and grab the end." And so Joey grabbed the end and did this to it. He if I can't look. Anyway, yeah, it it's spring steel, so it bends on a - it bends.
 
 [00:12:15] Norm:  
 Oh wow!
@@ -440,7 +440,7 @@ Oh wow!
 So Joey does that with the sword, and Peter goes, " Yeah, that's um, it's quite a thing to do with a $40,000 sword,
 
 [00:12:24] Norm:  
-at least. Yeah.
+At least. Yeah.
 
 [00:12:24] Adam:  
 " And Joey goes, " Here you go." To be clear, that's because it was worth that much because it's the hero sword from the movie. That's not what this is.
@@ -452,7 +452,7 @@ So it's good when people do that to Joey because Joey has the best reaction to.
 Joey, oh hey! Speaking of Joey, hidden depths of Joey, which is a new podcast I would like to host with Joey,
 
 [00:12:46] Will:  
-just you and Joey.
+Just you and Joey.
 
 [00:12:47] Adam:  
 Because well, we're sitting at dinner one night and he's drinking a wine and he's talking about it and then he reveals that he worked in a wine a couple of different wineries. I Joey is like one of the most rounded Renaissance people I've ever met, but he's super quiet about it. So you have to kind of pull every one of his skills and pieces of knowledge out of him.
@@ -464,16 +464,16 @@ Joey also, I think, spent a year working as the Pink Ranger.
 What? In his youth,
 
 [00:13:13] Will:  
-in his youth, yeah, like he's had many, he's had a great many fascinating jobs. You should let him tell the story. It's very good.
+In his youth, yeah, like he's had many, he's had a great many fascinating jobs. You should let him tell the story. It's very good.
 
 [00:13:19] Adam:  
 That's like on the Syfy Wire podcast I did last year, Jonathan Frakes revealed that he played Captain America at malls, as a thing in his early 20s. Yeah,
 
 [00:13:32] Will:  
-pre-beard, I guess. Yeah, yeah,
+Pre-beard, I guess. Yeah, yeah,
 
 [00:13:34] Adam:  
-yeah. So Comic Con was phenomenal.
+Yeah. So Comic Con was phenomenal.
 
 [00:13:37] Will:  
 The photos from the Totoro, I can't wait to see the video from this.
@@ -500,7 +500,7 @@ Watching the people, and it was when I landed in San Diego. One of the people, t
 Okay,
 
 [00:14:01] Norm:  
-okay. And then that was the only time I saw their face because when they got in, they came as Totoros.
+Okay. And then that was the only time I saw their face because when they got in, they came as Totoros.
 
 [00:14:08] Will:  
 Oh, they walked down the street as Totoros?
@@ -512,7 +512,7 @@ Walked down the street as Totoros and came in, and some came in pairs, the whole
 Amazing,
 
 [00:14:13] Norm:  
-just different takes on them.
+Just different takes on them.
 
 [00:14:15] Adam:  
 So good, and everyone, I mean, that was one of my favorite moments at Comic Con because we all had this shared experience of making this character, most of us in different ways, and then performing that character and seeing its seeing people's response to it, which is it's so invigorating to be in that costume and see people's response.
@@ -533,7 +533,7 @@ There was one that was built in every way identical to mine.
 Okay,
 
 [00:14:57] Adam:  
-rings of rattan, camera under the leaf, but even the sister one to that, the camera was in the nose, not under the leaf, and it had a slightly different internal construction.
+Rings of rattan, camera under the leaf, but even the sister one to that, the camera was in the nose, not under the leaf, and it had a slightly different internal construction.
 
 [00:15:06] Will:  
 Did you guys come? Did you do a video where you kind of compared building notes? You talked about okay,
@@ -545,13 +545,13 @@ I can't wait to see that. Yeah, yeah. Oh yeah. Adam interviewed everyone,
 Awesome,
 
 [00:15:12] Adam:  
-and the hospitality of Nerdist is to be shouted out because Nerdist gave us a space to go have this meetup. Kyle Hill was fantastic.
+And the hospitality of Nerdist is to be shouted out because Nerdist gave us a space to go have this meetup. Kyle Hill was fantastic.
 
 [00:15:22] Norm:  
 An Air conditioned space
 
 [00:15:23] Adam:  
-in an air conditioned space. Kyle was awesome. I love him. And then we went from there to magic wheelchair reveal of seven Star Wars ships built in conjunction with these kids in wheelchairs. It's not a dry eye in the house. Everyone's choked up the whole time.
+In an air conditioned space. Kyle was awesome. I love him. And then we went from there to magic wheelchair reveal of seven Star Wars ships built in conjunction with these kids in wheelchairs. It's not a dry eye in the house. Everyone's choked up the whole time.
 
 [00:15:42] Will:  
 Oh, that's so good!
@@ -572,19 +572,19 @@ Yep, exactly,
 Yeah,
 
 [00:15:55] Norm:  
-and really creative takes. Like when we think, okay, we're going to build a costume essentially for a kid who's in a wheelchair and it's Star Wars theme. Like we all jumped to X wing and Tie fighter
+And really creative takes. Like when we think, okay, we're going to build a costume essentially for a kid who's in a wheelchair and it's Star Wars theme. Like we all jumped to X wing and Tie fighter
 
 [00:16:08] Will:  
 Millennium Falcon, yeah,
 
 [00:16:09] Norm:  
-and there were there was an X wing and there was a Tie fighter, and those were incredible. The X wing was completely 3D printed the whole thing, a giant 3D print,
+And there were there was an X wing and there was a Tie fighter, and those were incredible. The X wing was completely 3D printed the whole thing, a giant 3D print,
 
 [00:16:17] Will:  
-beautiful,
+Beautiful,
 
 [00:16:17] Norm:  
-modeled in ZBrush. But then there were some really creative takes on them. One was a porg island, like
+Modeled in ZBrush. But then there were some really creative takes on them. One was a porg island, like
 
 [00:16:24] Adam:  
 Oh my god, with animatronic porgs that like yelled. And then one that was facing you, and you were like, " What happens to that porg?" And he turns all the way around, and it's a roasted porg.
@@ -626,7 +626,7 @@ It's just fantastic. So Comic Con was great. I came back Sunday afternoon and ha
 Good, good,
 
 [00:17:43] Norm:  
-very nice.
+Very nice.
 
 [00:17:43] Will:  
 Yeah. That Sunday afternoon sleep, that Sunday night sleep, is always one of the best sleeps of the year.
@@ -671,7 +671,7 @@ Yeah, I saw. I met Regina King. She was talking to Aisha Tyler, my friend Aisha 
 She's very funny,
 
 [00:18:45] Adam:  
-and I got to defend Mal Reynolds as the best captain, and I beat out Kirk in the Great Debate.
+And I got to defend Mal Reynolds as the best captain, and I beat out Kirk in the Great Debate.
 
 [00:18:51] Norm:  
 Did you choose that, or is that assigned to you?
@@ -689,7 +689,7 @@ Not sucks. It doesn't suck. It's a great crew. Star Trek crew is a great crew. I
 This is good though. Yeah,
 
 [00:19:36] Adam:  
-but Star Trek crew is a great crew. But it's a that's a big organization matriculation machine.
+But Star Trek crew is a great crew. But it's a that's a big organization matriculation machine.
 
 [00:19:41] Will:  
 They have an HR department.
@@ -698,7 +698,7 @@ They have an HR department.
 Yeah,
 
 [00:19:42] Will:  
-there's no HR department on Serenity.
+There's no HR department on Serenity.
 
 [00:19:44] Adam:  
 Of course they have an HR department. There's no HR department on Serenity.
@@ -734,7 +734,7 @@ Amazing! That was really awesome to finally get to gush at him about how much I 
 Yes, yeah,
 
 [00:20:18] Will:  
-like of Guillermo.
+Like of Guillermo.
 
 [00:20:19] Adam:  
 Uh huh.
@@ -806,7 +806,7 @@ So they're like five feet long?
 Yeah four or five feet long wow they're beautiful and
 
 [00:21:23] Adam:  
-really hard to make those dimensionally stable as products
+Really hard to make those dimensionally stable as products
 
 [00:21:27] Will:  
 Yeah
@@ -815,7 +815,7 @@ Yeah
 No matter how
 
 [00:21:28] Norm:  
-cutaways yeah
+Cutaways yeah
 
 [00:21:29] Will:  
 I remember when they did the QMx what Enterprise D I guess
@@ -824,7 +824,7 @@ I remember when they did the QMx what Enterprise D I guess
 Yeah
 
 [00:21:34] Will:  
-we like that was the conversation was how do you make those those those narrow nacelles
+We like that was the conversation was how do you make those those those narrow nacelles
 
 [00:21:40] Norm:  
 Yeah totally Weta is doing resin kits oh man when we visited them in January they said this is a direct credit to you Adam but you had a conversation with their collectibles and model making team David Tremont Leonard and Jules and about a Chappie
@@ -833,13 +833,13 @@ Yeah totally Weta is doing resin kits oh man when we visited them in January the
 Yeah, yeah
 
 [00:21:59] Norm:  
-moose from Chappie and this was a miniature that was in the film right so there was a full giant robot in Chappie there's also on the desktop the maquette so it's a prop replica of that but they want to turn into a product and they didn't want to do a full polystone thing and you guys discussed how could you turn into a kit. And they said they ran with it. They were really inspired by that conversation, and now it's going to be the first of like a line of six
+Moose from Chappie and this was a miniature that was in the film right so there was a full giant robot in Chappie there's also on the desktop the maquette so it's a prop replica of that but they want to turn into a product and they didn't want to do a full polystone thing and you guys discussed how could you turn into a kit. And they said they ran with it. They were really inspired by that conversation, and now it's going to be the first of like a line of six
 
 [00:22:23] Adam:  
 Wow!
 
 [00:22:23] Norm:  
-resin kits that they're going to release. So
+Resin kits that they're going to release. So
 
 [00:22:25] Adam:  
 I cannot wait to make that kit.
@@ -869,22 +869,22 @@ And this sculpture was like four and a half to five feet tall.
 It went you know from here to that light
 
 [00:23:12] Adam:  
-with two hobbits
+With two hobbits
 
 [00:23:12] Norm:  
-sitting yeah
+Sitting yeah
 
 [00:23:13] Adam:  
-right with Merry and Pippin up in his yeah amazing
+Right with Merry and Pippin up in his yeah amazing
 
 [00:23:15] Will:  
 Taking the hobbits to Isengard.
 
 [00:23:17] Adam:  
-oh my god so gorgeous
+Oh my god so gorgeous
 
 [00:23:18] Will:  
-that's amazing
+That's amazing
 
 [00:23:19] Norm:  
 You can walk all the way around it
@@ -917,7 +917,7 @@ By Ben Acker. Yeah, Ben Acker came up with the title * Farewell to Arms*, and we
 Half hour before it was shown at Comic Con, we came. The name came in,
 
 [00:23:54] Adam:  
-and we unveiled the trailer for MythBusters Junior. So this is the first time the world got to see the six kids that are the new MythBusters, and they're amazing.
+And we unveiled the trailer for MythBusters Junior. So this is the first time the world got to see the six kids that are the new MythBusters, and they're amazing.
 
 [00:24:03] Will:  
 The mustache on that one kid is really astounding.
@@ -944,7 +944,7 @@ Good, good for him.
 Yeah, absolutely for him. Spot on,
 
 [00:25:05] Will:  
-and good, good questions.
+And good, good questions.
 
 [00:25:08] Adam:  
 Like the really good questions.
@@ -1004,7 +1004,7 @@ And this one is in the same universe as the Skull Island, yes. So presumably,
 They're building towards something,
 
 [00:26:28] Will:  
-building a monster universe.
+Building a monster universe.
 
 [00:26:29] Adam:  
 I met the director of Godzilla, and he was introduced to me by Jordan Vogt Roberts who directs Skull Island.
@@ -1103,7 +1103,7 @@ And they saw Ponyo on a big screen, and it's the first time Gina has seen it on 
 Oh, it's
 
 [00:27:54] Will:  
-and it's. She said it was exceptional, and they're doing it some of the other Ghibli movies as well.
+And it's. She said it was exceptional, and they're doing it some of the other Ghibli movies as well.
 
 [00:28:00] Unknown speaker, possibly Will or Norm:  
 So yeah.
@@ -1127,10 +1127,10 @@ Blindspotting. I saw the trailer for that ahead of Sorry to Bother You, and I im
 Okay,
 
 [00:28:19] Norm:  
-next
+Next
 
 [00:28:20] Will:  
-sounds good.
+Sounds good.
 
 [00:28:20] Adam:  
 Awesome. Anything coming up on the site this week?
@@ -1163,7 +1163,7 @@ Oh, it’s seamstress. Oh, very good.
 Yeah,
 
 [00:29:03] Will:  
-tailor. Okay.
+Tailor. Okay.
 
 [00:29:05] Adam:  
 Yeah, patriarchy man.
@@ -1178,7 +1178,7 @@ Holding us back.
 Not the patriarchy. That does not sound great. But. This is a good show, guys. Thanks for see you all next week. I guess
 
 [00:29:15] Adam:  
-see you all next week.
+See you all next week.
 
 [00:29:16] Will:  
 Thanks for watching, everybody.

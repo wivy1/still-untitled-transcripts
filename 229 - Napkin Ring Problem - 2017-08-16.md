@@ -86,7 +86,7 @@ Wow.
 And
 
 [00:02:19] Adam:  
-is it that long ago already?
+Is it that long ago already?
 
 [00:02:19] Will:  
 It was either 2014 or 2015.
@@ -119,7 +119,7 @@ They went to Europe session on the site, and
 Yeah. So it happened, and I said, " Hey, that's me," out loud. It's like room of 20 people while this guy's giving his talk, and he
 
 [00:02:54] Adam:  
-did they laugh? Did he get a laugh?
+Did they laugh? Did he get a laugh?
 
 [00:02:54] Will:  
 He stopped. Well, we had to talk through it. Like we had to go through the whole thing, and I had to explain it. And then we talked about Birdly because everybody was curious about what that thing was,
@@ -152,7 +152,7 @@ Yeah, and all our content's out by now. The panel is great, actually. One of the
 Yes.
 
 [00:03:22] Norm:  
-a great Oogie Boogie costume.
+A great Oogie Boogie costume.
 
 [00:03:37] Adam:  
 An amazing full-size Oogie Boogie. Oogie Boogie is the villain from Nightmare Before Christmas.
@@ -206,7 +206,7 @@ We the amazing and wonderful craftspeople and geniuses at Third Man Records in D
 Yeah. So
 
 [00:05:09] Adam:  
-that that the whole idea that there was nothing digital between me and the needle cutting the record was amazing to me.
+That that the whole idea that there was nothing digital between me and the needle cutting the record was amazing to me.
 
 [00:05:18] Norm:  
 So I think with Jack, the way he explained it, he did it was he did in his very a very Jack White way. But the way he talked about how digital is zeros and ones, and as even as fine and as packed as you can get,
@@ -215,7 +215,7 @@ So I think with Jack, the way he explained it, he did it was he did in his very 
 Yeah,
 
 [00:05:18] Norm:  
-there is still going to be that gap.
+There is still going to be that gap.
 
 [00:05:33] Will:  
 Yeah, the DAC still does, or the ADC still does something. And he
@@ -230,7 +230,7 @@ But it was less about the listening,
 Yeah,
 
 [00:05:44] Norm:  
-and it was more about the recording.
+And it was more about the recording.
 
 [00:05:47] Adam:  
 It was more about the soul of the recording and his stance, which is lovely and poetic, is that when the needle never lifts, you are getting something much more directly. Akin to what was being recorded,
@@ -251,7 +251,7 @@ It has to go half the distance,
 Halfway, halfway, halfway.
 
 [00:06:13] Adam:  
-infinitely.
+Infinitely.
 
 [00:06:13] Will:  
 And when you're converting an analog sound signal into a digital signal, something I've done a lot of lately, then you're chopping it into infinitesimally smaller and smaller pieces, and then converting that into a number.
@@ -278,7 +278,7 @@ Also recorded on a reel to reel, but the recording that we did was cut directly 
 Oh.
 
 [00:06:52] Adam:  
-what the five test pressings here. So after this podcast, later on today, we're gonna film me pulling out my record player and listening to these for the first time and giving my acceptance so that we can run these.
+What the five test pressings here. So after this podcast, later on today, we're gonna film me pulling out my record player and listening to these for the first time and giving my acceptance so that we can run these.
 
 [00:07:15] Norm:  
 Yes.
@@ -317,7 +317,7 @@ Okay, I want to go. There was something we glossed over this, and I want to go b
 Okay,
 
 [00:07:42] Will:  
-you said that they're the first brand new record pressing plant, and they're using brand new record pressing machines.
+You said that they're the first brand new record pressing plant, and they're using brand new record pressing machines.
 
 [00:07:51] Adam:  
 Yeah, these are eight brand new machines from Germany.
@@ -344,13 +344,13 @@ It's a good question. I don’t know the answer to that. Wow the third man peopl
 And also, just watching it when the recording when you sit up on stage because it is a stage with an audience, yeah, and you recorded onto a really interesting microphone, too.
 
 [00:08:44] Adam:  
-a ribbon microphone. So it literally is a ribbon of stainless steel or some fine material, yeah. And they set them up in this. I can't remember what he called it. The figure eight. So that one was pointed, one ribbon was pointed directly at my mouth, and the other was pointed directly at my uke, and they really didn't pick up anything that was outside their signal band.
+A ribbon microphone. So it literally is a ribbon of stainless steel or some fine material, yeah. And they set them up in this. I can't remember what he called it. The figure eight. So that one was pointed, one ribbon was pointed directly at my mouth, and the other was pointed directly at my uke, and they really didn't pick up anything that was outside their signal band.
 
 [00:09:07] Norm:  
 Okay, okay. Yeah. The way the audio engineer explained
 
 [00:09:09] Adam:  
-is not the way to describe it, but
+Is not the way to describe it, but
 
 [00:09:10] Norm:  
 I just the space in which microphones pick up, like the volume.
@@ -359,7 +359,7 @@ I just the space in which microphones pick up, like the volume.
 Yeah. It
 
 [00:09:14] Norm:  
-was perfectly. It's not like they're not going to get any interference, but I didn't know that you could have mics directional in that form factor.
+Was perfectly. It's not like they're not going to get any interference, but I didn't know that you could have mics directional in that form factor.
 
 [00:09:22] Will:  
 Well, that's an old timey kind of mic, too, right? Yeah. Like this is it was probably designed specifically for the problem of hey we need somebody who's playing a string instrument at their waist and singing at their mouth. Well, and they didn't have super cardioid condenser mics at that point.
@@ -410,13 +410,13 @@ And then, no, we were back in the office for a week and a half or so, and you di
 Ah, yes,
 
 [00:11:20] Norm:  
-in San Francisco, and
+In San Francisco, and
 
 [00:11:21] Adam:  
 Well, Space Fest was last weekend up in Napa. Okay, so Al Worden, who visited the shop here earlier this year, and our friend Ryan Nagata was up there showing off some stuff. That was really cool. But the Thursday before Space Fest,
 
 [00:11:36] Norm:  
-the Exploratorium did one of their after dark events, and it was all space themed. And you brought spacesuits among other types of suits to have on display that evening. But want to give people who even weren't who even were there what they didn't see, which is that you spent the Two days before that, rebuilding stands for your spacesuits.
+The Exploratorium did one of their after dark events, and it was all space themed. And you brought spacesuits among other types of suits to have on display that evening. But want to give people who even weren't who even were there what they didn't see, which is that you spent the Two days before that, rebuilding stands for your spacesuits.
 
 [00:11:56] Adam:  
 I spent more than two days before that. But when you collect costumes and you want to display them, you want to display them in ways that feel right, that look good, and that is a thorny and complicated issue.
@@ -425,7 +425,7 @@ I spent more than two days before that. But when you collect costumes and you wa
 The first time we did the Comic Con party, and for that matter, the second time we did the Comic Con party,
 
 [00:12:15] Adam:  
-all those mannequins sucked.
+All those mannequins sucked.
 
 [00:12:16] Will:  
 The first time we spent a very reasonable amount, what I thought was a reasonable amount of money on mannequins, and they were terrible.
@@ -455,7 +455,7 @@ Okay. Anyway, but what they did with mannequins there was unbelievable.
 Every single one of those mannequins was custom built to the dimensions of the actor that wore the costume. The mannequin was holding up
 
 [00:12:52] Will:  
-and featured like representations of key props and stuff like that, too.
+And featured like representations of key props and stuff like that, too.
 
 [00:12:56] Adam:  
 So. I have gotten better at mounting my costumes. I have learned more about what are the deal breakers in terms of the mounting points and how rigid they need to be, and how the costume gets filled out. And I'm really proud with the five pieces I brought. I brought Ryan Nagata's a seven L suit. I brought my Mercury suit built by Elizabeth Galleria. I built. I brought my Mike Scott built 2001 spacesuit. I brought the EMU suit, right? I brought the yes. Yes. I brought the NASA EMU suit from the education department that's got real Teflon in it. And then I brought the suit of armor that we built in England with Terry English.
@@ -524,7 +524,7 @@ Yeah. So Nicholas is full of wonderful stuff like that. We talked about the hist
 Oh, far and away. Like the thing, so there's. I would love to look at like the last four or five years of spacesuits in film, like from
 
 [00:15:31] Adam:  
-it's been a really good run
+It's been a really good run
 
 [00:15:31] Will:  
 From The Martian, and Prometheus and Interstellar,
@@ -533,7 +533,7 @@ From The Martian, and Prometheus and Interstellar,
 Interstellar, Passengers, even
 
 [00:15:45] Norm:  
-lovely suits in that.
+Lovely suits in that.
 
 [00:15:48] Will:  
 Yeah, and kind of like break down what is potentially what is real now, what's potentially real in the future, and what is pure science fiction.
@@ -542,13 +542,13 @@ Yeah, and kind of like break down what is potentially what is real now, what's p
 Moon also has some really lovely designs,
 
 [00:15:57] Norm:  
-and all of that is. Some of that's so impractical for the purposes of NASA,
+And all of that is. Some of that's so impractical for the purposes of NASA,
 
 [00:16:02] Unknown speaker:  
 Yeah.
 
 [00:16:02] Norm:  
-mostly because there's no real need to have a spacesuit in the real world that a person get in by themselves.
+Mostly because there's no real need to have a spacesuit in the real world that a person get in by themselves.
 
 [00:16:07] Unknown speaker:  
 Okay.
@@ -563,7 +563,7 @@ Or that,
 Right,
 
 [00:16:08] Will:  
-or that it has lights in the faceplate that illuminate your face.
+Or that it has lights in the faceplate that illuminate your face.
 
 [00:16:11] Adam:  
 Exactly. That's just always going to happen.
@@ -593,10 +593,10 @@ Yeah.
 Yeah. Anyway,
 
 [00:16:35] Adam:  
-what a great movie. It's
+What a great movie. It's
 
 [00:16:36] Will:  
-a fine film.
+A fine film.
 
 [00:16:37] Adam:  
 So yes, spacesuits in film.
@@ -629,7 +629,7 @@ The thing I was going to point out was my favorite spacesuit in film, and I wore
 Really?
 
 [00:16:49] Adam:  
-and it is a full complete hard suit that you can put on like NASA's hard suit in that it's all ball bearing joints and all the ball bearing joints are 3D printed.
+And it is a full complete hard suit that you can put on like NASA's hard suit in that it's all ball bearing joints and all the ball bearing joints are 3D printed.
 
 [00:17:17] Norm:  
 Yep,
@@ -644,7 +644,7 @@ Uh huh. 3D printed races with phenolic balls and a 3D printed bearing race that 
 Wow,
 
 [00:17:26] Adam:  
-it worked.
+It worked.
 
 [00:17:27] Norm:  
 This is the one that looks like a dive suit.
@@ -653,7 +653,7 @@ This is the one that looks like a dive suit.
 Yeah, yeah, yeah, it looks like the kind of hard side dive suit that people use right now on the bottom of the ocean. Yeah. So
 
 [00:17:33] Adam:  
-apparently there was a stand in one of those that didn't actually function in Prometheus, and Ridley really liked that, and the FBFX Andrew Dow and Grant they decided to tackle this.
+Apparently there was a stand in one of those that didn't actually function in Prometheus, and Ridley really liked that, and the FBFX Andrew Dow and Grant they decided to tackle this.
 
 [00:17:44] Unknown speaker:  
 Wow.
@@ -713,7 +713,7 @@ I think I'm not sure if it's their EMU, but the one they near the end of the mov
 Yeah.
 
 [00:18:43] Norm:  
-displays in the backpacks, and being able to go inside, we could see the source of those displays. Some of them are like their iPod Nanos, 
+Displays in the backpacks, and being able to go inside, we could see the source of those displays. Some of them are like their iPod Nanos, 
 
 [00:18:49] Adam:  
 Right?
@@ -722,10 +722,10 @@ Right?
 iPod Nanos,
 
 [00:18:50] Adam:  
-just little screens that self run. Yeah. Yeah,
+Just little screens that self run. Yeah. Yeah,
 
 [00:18:53] Norm:  
-they run like an Hour of footage,
+They run like an Hour of footage,
 
 [00:18:54] Adam:  
 Yeah. 10 years ago, that would have been a little bit of acetate with some LEDs behind, not even some incandescents behind it to light it up, and now it's an actually animated screen.
@@ -737,16 +737,16 @@ And I mean, you look at what you can get on like Adafruit or something like that
 Totally.
 
 [00:19:03] Will:  
-and you can buy little kits that are like three-inch LCD or OLED screens. The
+And you can buy little kits that are like three-inch LCD or OLED screens. The
 
 [00:19:10] Adam:  
-little display on my captain's chair,
+Little display on my captain's chair,
 
 [00:19:10] Will:  
 Yeah,
 
 [00:19:10] Adam:  
-that's a that was like $25.
+That's a that was like $25.
 
 [00:19:10] Will:  
 Yeah,
@@ -755,7 +755,7 @@ Yeah,
 Yeah,
 
 [00:19:16] Will:  
-bonkers.
+Bonkers.
 
 [00:19:16] Adam:  
 You used to have to go buy a Sony Watchman.
@@ -770,7 +770,7 @@ When I was a kid [unclear: my day, we we had to go to Canal Everlate / We’re g
 Um,
 
 [00:19:30] Norm:  
-another video we also put up, and this one people have to watch is your build with. Speaking of brain candy, with Michael Stevens,
+Another video we also put up, and this one people have to watch is your build with. Speaking of brain candy, with Michael Stevens,
 
 [00:19:38] Adam:  
 That was so. I built a kendama with kendama, right?
@@ -791,7 +791,7 @@ So I built one out of Delrin
 Okay.
 
 [00:19:44] Adam:  
-with Michael Stevens because he's become quite adept at it, and has been working on a Kendama video that I think also went up on Vimeo, Vsauce on
+With Michael Stevens because he's become quite adept at it, and has been working on a Kendama video that I think also went up on Vimeo, Vsauce on
 
 [00:19:44] Will:  
 Okay.
@@ -809,13 +809,13 @@ Because I, sorry, I mean one of the reasons we shot this was because we wanted t
 That, that’s. He seems like a
 
 [00:20:17] Will:  
-delightful nerd.
+Delightful nerd.
 
 [00:20:18] Norm:  
 The build video - it's an hour long, but it's like maybe 60% of it is about the Kendama and the build. The other 40% is just watching you guys hang out and ask each other questions and go into deep, random, tangential deep dives into things like the napkin
 
 [00:20:34] Adam:  
-ring, napkin ring paradox. Man, we’re totally gonna. Okay, the napkin ring paradox. You ready to have your mind blown?
+Ring, napkin ring paradox. Man, we’re totally gonna. Okay, the napkin ring paradox. You ready to have your mind blown?
 
 [00:20:39] Will:  
 I made the eyebrow at you.
@@ -836,10 +836,10 @@ Yes.
 Okay. If you bored a hole through the tennis ball,
 
 [00:20:54] Norm:  
-like cored it with a cylinder,
+Like cored it with a cylinder,
 
 [00:20:56] Adam:  
-you cored it out so that the remaining ring that you were left with was let's say an inch and a half tall.
+You cored it out so that the remaining ring that you were left with was let's say an inch and a half tall.
 
 [00:21:02] Will:  
 Okay.
@@ -875,7 +875,7 @@ Okay.
 We do the same thing to the beach ball. We cored the beach ball so that the remaining ring
 
 [00:21:39] Will:  
-is an inch and a half.
+Is an inch and a half.
 
 [00:21:39] Adam:  
 Is an inch and a half tall. Both rings have the same volume.
@@ -905,13 +905,13 @@ Not the mass, the volume.
 No, no, I mean the volume inside the circle or -
 
 [00:22:06] Norm:  
-the volume of the strip,
+The volume of the strip,
 
 [00:22:07] Adam:  
-the volume of the ring,
+The volume of the ring,
 
 [00:22:08] Norm:  
-the ring.
+The ring.
 
 [00:22:09] Will:  
 Well, but that's because the tennis ball is thicker than the beach ball.
@@ -950,7 +950,7 @@ I’m sorry.
 No, they're going to get the whole
 
 [00:22:38] Adam:  
-look. It's my problem. I haven't explained it correctly. So then you core out the three foot diameter ball, so that again you're coring almost everything.
+Look. It's my problem. I haven't explained it correctly. So then you core out the three foot diameter ball, so that again you're coring almost everything.
 
 [00:22:45] Will:  
 Okay, I get this.
@@ -959,7 +959,7 @@ Okay, I get this.
 And you've got this ring,
 
 [00:22:47] Will:  
-a thin strip.
+A thin strip.
 
 [00:22:48] Adam:  
 Now the tennis ball ring and the beach ball ring are both the same height.
@@ -980,7 +980,7 @@ No, no, no.
 No. Take that ring. Take that ring and put it in water. It will displace the same amount of water. The tennis ball as. Doesn't
 
 [00:23:10] Will:  
-it matter how thick the materials that you make the ring out of?
+It matter how thick the materials that you make the ring out of?
 
 [00:23:15] Norm:  
 This is the paradox.
@@ -1013,13 +1013,13 @@ That sounds great.
 And it's not. Yeah, it's not so much a paradox as it is, I guess, a
 
 [00:23:33] Will:  
-weird physical property or something.
+Weird physical property or something.
 
 [00:23:35] Norm:  
 Yeah. So
 
 [00:23:37] Adam:  
-let's say I core this tennis ball, and so I core this out. So this is gone.
+Let's say I core this tennis ball, and so I core this out. So this is gone.
 
 [00:23:42] Will:  
 Yeah.
@@ -1055,7 +1055,7 @@ Okay.
 Right, because I'm removing so much material from the center in order just to get that inch. But
 
 [00:24:10] Will:  
-aren't you just taking an inch and a half section out of the middle of the beach ball?
+Aren't you just taking an inch and a half section out of the middle of the beach ball?
 
 [00:24:15] Norm:  
 But it's empty in the middle.
@@ -1103,7 +1103,7 @@ Yes.
 And we're basically if whatever that if you choose a dimension for that ring, no matter how big the ball is,
 
 [00:24:44] Will:  
-the resulting ring is the same [unclear: ball].
+The resulting ring is the same [unclear: ball].
 
 [00:24:44] Unknown speaker:  
 Because of the shape of the sphere,
@@ -1148,10 +1148,10 @@ This is. Will’s officially the first comment on that YouTube video.
 Well, you know, this is a good time to introduce
 
 [00:25:21] Unknown speaker:  
-slightly pear-shaped, like me.
+Slightly pear-shaped, like me.
 
 [00:25:21] Will:  
-to introduce my new podcast. Actually, comma. Wow.
+To introduce my new podcast. Actually, comma. Wow.
 
 [00:25:33] Unknown speaker:  
 Wow. Wow.
@@ -1163,7 +1163,7 @@ Anyway,
 Yeah, the video that build video is full of anecdotes. I
 
 [00:25:38] Adam:  
-watched the whole thing. Look, I don't watch all the videos that we produce all in their entirety.
+Watched the whole thing. Look, I don't watch all the videos that we produce all in their entirety.
 
 [00:25:38] Will:  
 Yeah.
@@ -1202,7 +1202,7 @@ So last week I spent a couple days down at Frank's shop where we hung out with t
 Like a mill?
 
 [00:26:37] Norm:  
-four feet by eight feet. Yep. Wow. And they equipped gave us one with two heads, a two-headed CNC. So they think of like a three-axis 3D printer. Yeah. One for your rotary tool. Uh huh. And one for a plasma cutter.
+Four feet by eight feet. Yep. Wow. And they equipped gave us one with two heads, a two-headed CNC. So they think of like a three-axis 3D printer. Yeah. One for your rotary tool. Uh huh. And one for a plasma cutter.
 
 [00:26:37] Will:  
 Whoa.
@@ -1217,22 +1217,22 @@ Nice.
 Wow. And those these things, the most interesting thing to me though, and I kept asking about this was the drive system they use for the CNCs, because like you know we have some desktop CNCs at our office, and they're perfectly fine. They're a little smaller, you know, a little more self-contained,
 
 [00:27:10] Will:  
-like the Carvey and stuff like that, Right?
+Like the Carvey and stuff like that, Right?
 
 [00:27:11] Norm:  
 Exactly. And they all use like every three-axis machine, or they use different drive systems, like whether it's a
 
 [00:27:17] Will:  
-what's usually stepper motors on a series of gears and pulleys, Right?
+What's usually stepper motors on a series of gears and pulleys, Right?
 
 [00:27:20] Norm:  
 Right. But what, yeah, gears and pulleys, or they have you know your tensioning band, a screw drive, or something. And they were using things where they needed to be fast, need to have a zero very low backlash when it stops acceleration, and very accurate. And this thing moves it like it hauls
 
 [00:27:38] Adam:  
-how many inches per foot, many inches per minute. I don't
+How many inches per foot, many inches per minute. I don't
 
 [00:27:40] Norm:  
-know, I don't know the exact number, but it was moving when it was cutting like a big sheet of MDF. It was just like chomping through.
+Know, I don't know the exact number, but it was moving when it was cutting like a big sheet of MDF. It was just like chomping through.
 
 [00:27:47] Adam:  
 Awesome.
@@ -1256,7 +1256,7 @@ That’s right. Pretty good. Pretty good.
 [unclear: good. Yeah / I built / …],
 
 [00:27:56] Adam:  
-one of those.
+One of those.
 
 [00:27:57] Will:  
 How many tries did it take you to get it to work? Just out of curiosity.
@@ -1271,10 +1271,10 @@ We eventually got okay prints on that.
 I think I tried three times, and it messed up. So many...
 
 [00:28:17] Norm:  
-putting nuts in nut slots and bolting things together, and
+Putting nuts in nut slots and bolting things together, and
 
 [00:28:20] Will:  
-so many nut slots.
+So many nut slots.
 
 [00:28:20] Norm:  
 Yep, yep.
@@ -1343,7 +1343,7 @@ CNC router parts. Yeah, we met him at Maker Faire.
 Okay,
 
 [00:28:58] Norm:  
-they said they at Maker Faire made crossbows for people.
+They said they at Maker Faire made crossbows for people.
 
 [00:28:58] Will:  
 That sounds great.
@@ -1355,13 +1355,13 @@ And gave them out like ping pong ball crossbows.
 Oh, I was gonna go.
 
 [00:28:58] Norm:  
-ping pong ball crossbows. They're still technically crossbows.
+Ping pong ball crossbows. They're still technically crossbows.
 
 [00:29:11] Adam:  
 Weird Party favor for children
 
 [00:29:13] Norm:  
-every hour. Like, here is a crossbow for you, and a crossbow for you.
+Every hour. Like, here is a crossbow for you, and a crossbow for you.
 
 [00:29:17] Adam:  
 Yeah, I will tell you that as far as television goes, I've been rewatching the first season of Master of None, Aziz Ansari, and the second season is so good, it made me want more, and made us go back and rewatch the first season, which is even better than I remember.
@@ -1400,7 +1400,7 @@ The weird thing, GQ review, a GQ interview with Aziz Ansari.
 Yeah,
 
 [00:30:14] Norm:  
-he opens with him going to a restaurant, being the writer of the restaurant where I had dinner with Kishore when we were in Paris. The same place. Oh. Random Alley restaurant, that was also a Bourdain recommendation.
+He opens with him going to a restaurant, being the writer of the restaurant where I had dinner with Kishore when we were in Paris. The same place. Oh. Random Alley restaurant, that was also a Bourdain recommendation.
 
 [00:30:25] Adam:  
 Wow. Well, there you go.
@@ -1412,16 +1412,16 @@ Completely tied into -
 I mean, he's totally plugged into Bourdain because Cannavale, Bobby Cannavale, he's totally playing Bourdain
 
 [00:30:32] Norm:  
-character in Master of None,
+Character in Master of None,
 
 [00:30:34] Adam:  
-and I love that character. He's weird, and he's not necessarily the nicest guy. He's kind of an asshole, but you also really like him.
+And I love that character. He's weird, and he's not necessarily the nicest guy. He's kind of an asshole, but you also really like him.
 
 [00:30:41] Will:  
 Show's really good. It's
 
 [00:30:42] Adam:  
-an impressive, impressive mix. But goddamn, Francesca!
+An impressive, impressive mix. But goddamn, Francesca!
 
 [00:30:45] Norm:  
 I’m going to leave it at that. You can watch the show.
@@ -1430,7 +1430,7 @@ I’m going to leave it at that. You can watch the show.
 We’ll be back
 
 [00:30:49] Norm:  
-next week.
+Next week.
 
 [00:30:50] Adam:  
 Thanks, guys.

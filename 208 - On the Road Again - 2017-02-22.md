@@ -71,7 +71,7 @@ Yeah.
 So the Bose is 10 hours of time,
 
 [00:03:12] Will:  
-so you can go almost to Hong Kong and back. That's yeah, yeah, that's good. There you go.
+So you can go almost to Hong Kong and back. That's yeah, yeah, that's good. There you go.
 
 [00:03:16] Adam:  
 But I buried the lead. I am in Richmond, Virginia, right now. I was in Fayetteville last night. We've just started the Brain Candy tour yesterday.
@@ -89,7 +89,7 @@ Wow.
 Yeah, that was really fun. Actually. Look, he and I might not get along on a day-to-day basis, but working together is something that's pretty much, like we understand each other's patterns in a way that is like falling off a log when we get together. Sometimes,
 
 [00:04:01] Will:  
-is this the first time you've seen him in a while?
+Is this the first time you've seen him in a while?
 
 [00:04:03] Adam:  
 I think that we did a corporate appearance together like seven or eight months ago, and yeah, this is the first time I've seen him in that period of time. And what's hilarious is there's never any ceremony about it. It's like, hey, hey, we're like Foghorn Leghorn and the dog from that Bugs Bunny commercial.
@@ -146,7 +146,7 @@ Or that audience, he gives the audience the benefit of the doubt, and
 Yes,
 
 [00:09:02] Norm:  
-they have it.
+They have it.
 
 [00:09:03] Adam:  
 Yeah, I think those would be the two components of mansplaining: that you're pretending that you knew about emoluments all along when you just read about it on you know HuffPo, and also assuming that your audience is dumber than they actually are, and it's a combination of those two things. Michael's never doing any of that, so like it's just it's been really really wonderful. And honestly, sitting at lunch with him, if you had like if you're a fan of both of us and you have a fantasy of what it's like when we get together, it's exactly like that. Like we're sitting there, and he's like, you know, it turns out that particles when they're exposed to blah blah blah do the blah blah blah. And I'm like, right, right. There was that study with the fluid dynamics, yeah, yeah, yeah. And we start going, it's constant.
@@ -155,7 +155,7 @@ Yeah, I think those would be the two components of mansplaining: that you're pre
 A little bit different. We're
 
 [00:09:51] Norm:  
-talking about another show, like that that whole like that's something you didn't get to do last time. Yeah, because both of you were just deep wells of knowledge.
+Talking about another show, like that that whole like that's something you didn't get to do last time. Yeah, because both of you were just deep wells of knowledge.
 
 [00:10:01] Adam:  
 Yeah, it's, and the show is really really really fun. I mean, last night was the first execution of it, and it did not feel like a first execution of a show. I know that it's going to change over the next couple of weeks as we start to refine our way into it and get more comfortable with the material, and I just can't wait. We left Fayetteville last night on our buses. It's only a three hour drive to Richmond, Virginia, so we pulled in about four in the morning. I briefly woke up as the bus parked and went back to sleep, and I've got the next 48 days out here on the road.
@@ -230,7 +230,7 @@ Yeah. I would take remember a Boyz II Men song off the top of my head. I feel li
 I can't either. There’s somebody - we have a gag in the show using diaper genies. Not a poopy gag, but we use diaper genies as one of our props and
 
 [00:11:53] Norm:  
-a diaper genie.
+A diaper genie.
 
 [00:11:55] Adam:  
 A diaper genie is, yeah. Sorry, when you have kids, a diaper genie is an endless plastic bag. It's like 25 feet long, and it's about eight inches in diameter. And you use twisties, and it like it's a very efficient way to bag up dirty diapers very quickly.
@@ -242,7 +242,7 @@ So so basically, you can make a diaper caterpillar that then you can drag out to
 Well, so we're using that, and we're talking about diapers. And I one of the things I said as a parent that I was sad about was you change so many diapers, you see so much. Literal crap. That it would really be nice if there was like a ceremony you could have on the last diaper, but you never know when the last diaper is going to happen. You think you think there's like a last diaper, and then there's accidents, and you go back to diapers, and it's a very fuzzy landing. And given how many thousands of diapers one changes as a parent, it would be nice to have like a you know a medal of
 
 [00:13:09] Will:  
-a bronze diaper
+A bronze diaper
 
 [00:13:09] Adam:  
 Yeah, but while we were talking about that, I do real I did realize that there are some lasts that I remember, and one of them was shortly before we started working together on Tested, in late 2010, when Thing One was just just around 10.5, 11 years old. He came upstairs to our bedroom in the middle of the night, having had a nightmare, and he asked if he could stay in our bed.
@@ -302,7 +302,7 @@ Yeah exactly and this time yeah I have I've had a lot more mental space Michael 
 Yeah
 
 [00:18:22] Adam:  
-you know that was the other thing is that MythBusters was so we like we shot that show full time all year round so when I had a break I really needed it you know those days out on tour like my recuperation but out here it's it feels like it's a totally new world, right? Like I just don't have the same - I don't have the same demands upon my energy. They're probably just as vigorous, but they're differently spaced.
+You know that was the other thing is that MythBusters was so we like we shot that show full time all year round so when I had a break I really needed it you know those days out on tour like my recuperation but out here it's it feels like it's a totally new world, right? Like I just don't have the same - I don't have the same demands upon my energy. They're probably just as vigorous, but they're differently spaced.
 
 [00:18:50] Norm:  
 Did you bring anything to scratch your itch for making any model kits, any anything to occupy your time on the bus?
@@ -320,7 +320,7 @@ Well, so so Fayetteville has Fort Bragg. We had a lot of military families in th
 Hey, don't give yourself too little credit here. That's also the Tested audience too. We got cool kids watching the show,
 
 [00:21:45] Adam:  
-to be sure. And actually, at the meet and greet last night, I mean, just so many people kept on saying, " I love what you guys are doing on Tested. I love the one day builds." So there will be. I think we are filming a couple of builds out here on the road, just to keep the juices flowing. Yeah, I don't want to give too much away. So, what else has been going on? I so wait. Can I bring up a couple of movies I saw recently?
+To be sure. And actually, at the meet and greet last night, I mean, just so many people kept on saying, " I love what you guys are doing on Tested. I love the one day builds." So there will be. I think we are filming a couple of builds out here on the road, just to keep the juices flowing. Yeah, I don't want to give too much away. So, what else has been going on? I so wait. Can I bring up a couple of movies I saw recently?
 
 [00:22:18] Will:  
 Yeah, of course.
@@ -434,7 +434,7 @@ No, no, no. I think John Carpenter of Mars actually. There's a good movie there,
 Andrew Stanton. Let me sing the praises of John Carter of Mars because while I think that the performances are often messily off the mark, I think that it is one of the loveliest movies. Like as far as creating a genuine alien world and alien characters, that movie is gorgeous
 
 [00:27:05] Will:  
-and stuff we've not seen, right?
+And stuff we've not seen, right?
 
 [00:27:07] Adam:  
 Yeah,
@@ -473,7 +473,7 @@ Woody Harrelson in it.
 Yeah,
 
 [00:27:41] Norm:  
-which is a little awkward. It's a little weird.
+Which is a little awkward. It's a little weird.
 
 [00:27:44] Will:  
 He’s in Star Wars.
@@ -584,13 +584,13 @@ It is totally amazing.
 When was it?
 
 [00:33:16] Adam:  
-the '30s.
+The '30s.
 
 [00:33:20] Unknown speaker:  
 Okay.
 
 [00:33:20] Adam:  
-the Beast makeup is mind-blowingly lovely and weird and other and complicated and intense. It's a really amazing piece. I learned a lot watching the list that Guillermo asked me to watch.
+The Beast makeup is mind-blowingly lovely and weird and other and complicated and intense. It's a really amazing piece. I learned a lot watching the list that Guillermo asked me to watch.
 
 [00:33:42] Norm:  
 Yeah, yeah. It's 1946, and it is. It's a beautiful…
@@ -743,7 +743,7 @@ Pants can still be optional, but you’d at least have to take a shower.
 Okay, I suppose. I'll do my local news guy. No pants and the jacket. So
 
 [00:39:32] Adam:  
-brilliant!
+Brilliant!
 
 [00:39:32] Will:  
 It'll be fancy.

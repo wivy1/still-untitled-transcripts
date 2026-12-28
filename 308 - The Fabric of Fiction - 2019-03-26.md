@@ -26,7 +26,7 @@ Welcome, Max Temkin, to the show.
 Max, I'm astonished that we haven't met before because
 
 [00:00:52] Max:  
-we've met in we've done some like flyby nights before. We've never really hung out.
+We've met in we've done some like flyby nights before. We've never really hung out.
 
 [00:00:57] Adam:  
 That's it.
@@ -50,7 +50,7 @@ You guys know Scalzi and Pat, and a bunch of wonderful human beings.
 I love Pat. Did you see his tweet this weekend? he was on a plane and he said he was getting a pat down, and he went, " Oh yeah,
 
 [00:01:16] Will:  
-just work the hair."
+Just work the hair."
 
 [00:01:16] Adam:  
 And that voice,
@@ -221,10 +221,10 @@ Let's do something.
 Watching AOC like come into congressional hearings and you
 
 [00:07:37] Adam:  
-dude
+Dude
 
 [00:07:37] Will:  
-like you see there's a level of preparation. Like I I worked on the Hill for two summers when I was in college, right? I went to a lot of committee hearings,
+Like you see there's a level of preparation. Like I I worked on the Hill for two summers when I was in college, right? I went to a lot of committee hearings,
 
 [00:07:44] Adam:  
 Right?
@@ -263,7 +263,7 @@ Yeah, yeah yeah no I appreciate
 I will say that Max Landis turned me around on all of this to love the whole idea of it wrestling is fake right you’ve seen his video
 
 [00:08:58] Will:  
-it's the great
+It's the great
 
 [00:08:59] Adam:  
 He has a wonderful defense of wrestling.
@@ -296,7 +296,7 @@ a lot of money.
 They want those questions asked. They don't want other things asked. What's cool about about Alexandria Ocasio-Cortez, Mayor Pete, all these sort of young people who are just like they're not beholden. They're not bought and sold already. Like they're not beholden to anyone. So she just legitimately goes in and. Asked what her constituents wanted her to ask,
 
 [00:10:01] Adam:  
-but she's also not spending two or three hours every day doing fundraising. She's very specifically decided to take in what she's getting on the website is enough, and she's spending her time researching.
+But she's also not spending two or three hours every day doing fundraising. She's very specifically decided to take in what she's getting on the website is enough, and she's spending her time researching.
 
 [00:10:10] Will:  
 Well, and there's there's a there's a thing I look at.
@@ -326,7 +326,7 @@ Boost my social media. So, the thing that I find is that I'm looking at the peop
 Yeah,
 
 [00:10:56] Will:  
-and
+And
 
 [00:10:57] Adam:  
 Obama's best friend.
@@ -347,10 +347,10 @@ Wow, I do that before I go to the bathroom in the morning.
 Well, we're we’re
 
 [00:11:38] Will:  
-while I'm going to the bathroom. I mean,
+While I'm going to the bathroom. I mean,
 
 [00:11:40] Max:  
-we're very broken. We're very broken that we are drinking from the fire.
+We're very broken. We're very broken that we are drinking from the fire.
 
 [00:11:43] Will:  
 Can I just get pills that make me not do this anymore? Is there some sort of cure?
@@ -365,7 +365,7 @@ How do I get? How do I get average?
 I don't know. Maybe a couple of zannies and we can stop checking Twitter all the time. But that kind of blew my mind because it really reinforced to me that when you're talking about oh like. The people's opinions about Biden or this or that, like most people, Biden's the only one anyone's heard of. Like nobody knows who Kamala Harris. We do because we're
 
 [00:12:06] Will:  
-we're in California.
+We're in California.
 
 [00:12:06] Max:  
 We have bad brains and we well, right. But most people also don't know who their state prosecutors are.
@@ -413,10 +413,10 @@ It was not in Mars. That would be nice. 30 years from now, that may be.
 I mean, look, I thought you were gone for a while, but
 
 [00:13:43] Adam:  
-no. Mars stands for machine learning automation. Sorry, machine learning AI R is
+No. Mars stands for machine learning automation. Sorry, machine learning AI R is
 
 [00:13:52] Will:  
-research.
+Research.
 
 [00:13:52] Adam:  
 No robots and S is space.
@@ -440,10 +440,10 @@ It's a good restaurant at the Parker Hotel.
 It is terrific. The food is great. The staff is great. The conference. Everyone at the conference is so overwhelmed by the intellectual prowess and work incredible work of all the other people at the conference that it feels like a completely level playing field. I was so. Last night, I was enjoying some cigars by the fire pit,
 
 [00:14:36] Will:  
-as one does in 1997. Adam,
+As one does in 1997. Adam,
 
 [00:14:38] Adam:  
-and I pointed to the. I point. I was talking to these two female researchers. This one amazing woman from Yale who did a presentation on robotic skins. Literally a like a robot skin the size of a napkin that you wrap around anything soft and it can start to move like an earthworm.
+And I pointed to the. I point. I was talking to these two female researchers. This one amazing woman from Yale who did a presentation on robotic skins. Literally a like a robot skin the size of a napkin that you wrap around anything soft and it can start to move like an earthworm.
 
 [00:14:56] Max:  
 Oh, like the Borg Queen puts on Brent Spiner and starts her First Contact. Right. Yeah.
@@ -533,7 +533,7 @@ Oh, I have a question. I have a question about that. Yeah, am I interrupting you
 No, no, no. That's
 
 [00:17:34] Max:  
-so. I think that we're in an. I'm a big sci-fi fan. I consume a lot of science fiction media, and I think we're in a very interesting time in science fiction over the last, I don't know, 10 to 20 years, where things feel really stalled out to me, and it feels like the science fiction to me has always been like the forefront of the liberal imagination of like what can human, what can we do?
+So. I think that we're in an. I'm a big sci-fi fan. I consume a lot of science fiction media, and I think we're in a very interesting time in science fiction over the last, I don't know, 10 to 20 years, where things feel really stalled out to me, and it feels like the science fiction to me has always been like the forefront of the liberal imagination of like what can human, what can we do?
 
 [00:17:54] Will:  
 I think that's true.
@@ -542,7 +542,7 @@ I think that's true.
 What can we do? Right, so Star Trek in this from the '60s through the '90s was this like
 
 [00:17:59] Adam:  
-utopic vision,
+Utopic vision,
 
 [00:18:00] Max:  
 Yeah, and we imagined another way that we could be in the universe and we could relate to each other. And I really think like every all sci-fi is dystopian now. It's easy for it's easier for us to imagine the end of the world than the end of capitalism.
@@ -572,7 +572,7 @@ Yeah, but go ahead.
 That book, the climax of that book is us getting to a point where we've destroyed every single one billionth and of the population of the world,
 
 [00:18:46] Adam:  
-and we somehow pull it out of the fire.
+And we somehow pull it out of the fire.
 
 [00:18:49] Max:  
 But I'm not. But I'm not. I mean, I I I like
@@ -614,7 +614,7 @@ And to me, with that, I mean my reading of that
 Pure fantasy,
 
 [00:19:37] Max:  
-but it's also the idea that our problems are so insurmountable. We have these collective action decisions that we can't do anything about, and we know that it's so hopeless and we're so fucked that the only thing that we can sort of conjure that could save us is a superman who's really strong, and our you know always has to manifest in a villain who can be punched, and then an even stronger guy who can punch him. And it’s like. Oh, that's our salvation is like a superman will come along.
+But it's also the idea that our problems are so insurmountable. We have these collective action decisions that we can't do anything about, and we know that it's so hopeless and we're so fucked that the only thing that we can sort of conjure that could save us is a superman who's really strong, and our you know always has to manifest in a villain who can be punched, and then an even stronger guy who can punch him. And it’s like. Oh, that's our salvation is like a superman will come along.
 
 [00:20:01] Will:  
 That's why a bunch of people. That's that's why there's a rally behind everything Elon Musk tweets, even when it's absolutely inane.
@@ -665,7 +665,7 @@ I mean, he's the cause of and solution to most of my problems.
 Well done. So, in essence, you are saying you are asserting that our culture is dropping the ball in positive visions of the future in the middle of this morass. Where
 
 [00:20:47] Max:  
-or that it's just telling that we don't have the if those exist that they don't they're not what people want to hear right now.
+Or that it's just telling that we don't have the if those exist that they don't they're not what people want to hear right now.
 
 [00:20:52] Adam:  
 Right.
@@ -677,7 +677,7 @@ Like there is something, and even the new Star Trek, even the new incarnations o
 Much darker.
 
 [00:20:58] Max:  
-fun and I enjoy, but it's not it doesn't feel the same as Star Trek to me.
+Fun and I enjoy, but it's not it doesn't feel the same as Star Trek to me.
 
 [00:21:02] Will:  
 I think the third one is more of a traditional Star Trek. Like the third one is very much a the one that made like $8 million or something.
@@ -692,13 +692,13 @@ Look, the opening, the cold opens of those movies are the best part of the movie
 Well, the cold open of the 2009,
 
 [00:21:15] Will:  
-all three of them.
+All three of them.
 
 [00:21:16] Adam:  
 One, I think the cold open of the 2009 is one of my favorite cold opens of a good action movie. That's the that's
 
 [00:21:21] Will:  
-the birth of Kirk.
+The birth of Kirk.
 
 [00:21:22] Adam:  
 Yeah,
@@ -731,7 +731,7 @@ Yeah.
 I. Now, can I blow your mind,
 
 [00:21:39] Adam:  
-please?
+Please?
 
 [00:21:39] Max:  
 Is anyone watching the Orville?
@@ -773,13 +773,13 @@ Okay.
 Yeah. They somehow nailed it. I think they had to figure out. I think they had some balancing of like how much of a Seth MacFarlane comedy and how much of an earnest sci-fi are we doing. And I am telling you, the Orville it's so good,
 
 [00:22:32] Adam:  
-fascinating.
+Fascinating.
 
 [00:22:32] Max:  
 It's they're doing kind of straight ahead sci fi now, and it's great,
 
 [00:22:37] Adam:  
-amazing.
+Amazing.
 
 [00:22:38] Max:  
 It's really good. It's really good.
@@ -815,7 +815,7 @@ That. There are some bad eggs,
 Okay,
 
 [00:23:56] Adam:  
-but that ultimately people will figure out a way to do the right thing, and it's not always in the hands solely of the hero. So, they really do like collective action helps save the day at the end of season three. Spoilers.
+But that ultimately people will figure out a way to do the right thing, and it's not always in the hands solely of the hero. So, they really do like collective action helps save the day at the end of season three. Spoilers.
 
 [00:24:11] Will:  
 This is one of the things that Scalzi's new trilogy, or I suppose the trilogy series, the Collapsing Empire books, deals with because it's basically a society that is very fragile and is faced up against what seems to be a society. Ending calamity, and the whole series seems to be about how they're approaching this problem, how the society is, and there
@@ -836,7 +836,7 @@ He's done three episodes of it. I don't know. I can't find out which three he wr
 Okay,
 
 [00:24:41] Will:  
-because there is like 15 or so. I watched the first three of the. I sat down to watch like one 17-minute thing last night. Ended up watching for an hour and a half last night.
+Because there is like 15 or so. I watched the first three of the. I sat down to watch like one 17-minute thing last night. Ended up watching for an hour and a half last night.
 
 [00:24:49] Max:  
 Okay,
@@ -896,7 +896,7 @@ For the robot to be the baddie?.
 For Something yeah for something with TARS and I was delighted by that they made it how it really would work. I guess
 
 [00:25:54] Adam:  
-so much.
+So much.
 
 [00:25:55] Will:  
 Also wait, until Interstellar Two.
@@ -914,7 +914,7 @@ Sorry, I apologize. The idea of hiring Bill Irwin to do Tars, both the action an
 Oh, and like the moments that that that they have when the when he goes into the star formation starts rolling through the water.
 
 [00:26:20] Max:  
-on the water planet. Yeah.
+On the water planet. Yeah.
 
 [00:26:21] Adam:  
 Oh my god, when he's carrying out of the yeah, I'm chill. I chills. Amazing. My Tars is my favorite part of interstellar.
@@ -947,19 +947,19 @@ So we went and saw. We talked about this on a podcast last week. We went and saw
 Okay,
 
 [00:27:16] Adam:  
-and we liked it so much we came right home and watched Guardians,
+And we liked it so much we came right home and watched Guardians,
 
 [00:27:19] Will:  
 Okay,
 
 [00:27:19] Adam:  
-and then the next night we watched Guardians Two, and the night after that we watched Ragnarok. And for us to watch four movies in three days, that's
+And then the next night we watched Guardians Two, and the night after that we watched Ragnarok. And for us to watch four movies in three days, that's
 
 [00:27:27] Will:  
 Wow,
 
 [00:27:27] Adam:  
-actually unparalleled for the past. Five years, and it's been feeling really nice to sit down and enjoy some long-form content because everything's been half an hour or an hour increments.
+Actually unparalleled for the past. Five years, and it's been feeling really nice to sit down and enjoy some long-form content because everything's been half an hour or an hour increments.
 
 [00:27:38] Will:  
 So I've been thinking about a Kickstarter that I want to do that's that ties into this because it is basically a time lock safe for your phone. So when you start watching a movie, you just put your phone in there, and it seals up, and you can't get it out no matter what. Well, for the next two hours and 30 minutes.
@@ -1169,7 +1169,7 @@ Oh, nice!
 And at one point, a teacher at School of Visual Arts said, " It doesn't matter what you're designing, whether it's a logo or a page or a paragraph or a wanted ad. If you're really going to do it right, it's going to take at least five hours to get to something useful." And that's like that was so liberating to me because it took me at least that long to get any kind of page to a place where I felt like it really had a flow and a balance to it. And until you find that flow, it's five hours of fuck. So wait, well,
 
 [00:37:18] Will:  
-this one's terrible. Yeah, throw it out. Yeah,
+This one's terrible. Yeah, throw it out. Yeah,
 
 [00:37:20] Adam:  
 Yeah, and it's lots of sketching and lots of iteration, and yeah, living inside that tension. I mean, one of the things I have always talked about is that there wasn't a single build in the five years I worked at Industrial Light and Magic. There wasn't a single build I did in which, at some point, I was I didn't have the, sorry. On every build I did, at some point during the build, I was sure someone was going to come up and tap me on the shoulder and go, " It's time for you to go." Clearly, you don't know what you're doing.
@@ -1193,7 +1193,7 @@ I'm going to go Google how do I become less self-aware.
 Okay, so enough of this, like,
 
 [00:38:00] Adam:  
-not by googling that.
+Not by googling that.
 
 [00:38:01] Max:  
 Enough of this inspiration nonsense. Like, the other thing I want to know is so let's say you sit down to build something. Like, here, this is something I've actually never seen you talk about.
@@ -1214,7 +1214,7 @@ No, no, no, but you don't know... So all the builds you've ever seen me do on Te
 Yeah,
 
 [00:38:27] Adam:  
-you and you always begin with days and sometimes weeks. And in some cases, months of me thinking about the build before I jump in.
+You and you always begin with days and sometimes weeks. And in some cases, months of me thinking about the build before I jump in.
 
 [00:38:37] Max:  
 Is there a text file? So, what do you do when you come up with you're like, " Oh, it'd be cool to make that"? Is there a text file? Is it an app?
@@ -1244,7 +1244,7 @@ You know what? It's the Papermate Sharpwriter number two.
 Okay,
 
 [00:39:00] Adam:  
-the Sharpwriter number one, the little yellow shitty ones.
+The Sharpwriter number one, the little yellow shitty ones.
 
 [00:39:01] Max:  
 I mean, Uniball Vision Elite.
@@ -1265,7 +1265,7 @@ How do you do that?
 So if I'm interested in something, let's see one of the most recent ones is
 
 [00:40:11] Will:  
-we'll do the Mecha Hand.
+We'll do the Mecha Hand.
 
 [00:40:12] Adam:  
 Okay.
@@ -1307,13 +1307,13 @@ You back up. Okay. Okay.
 So the first pass is photos. Just start. I start dumping every piece of reference material I can, and then if I'm on a plane and I can't download because the internet sucks, I'll start looking at the photos and I'll start thinking. Okay, at a certain point, I get the saturation of let's say 70 photos. Now it's time to start breaking the project into chunks. And what are the first chunks? Okay, well, there's the there's all the test tubes. There's like 11 test tubes on the thing. Okay, so let me just start to quantify those. So I'll make a document and I'll number them, and then I'll have a folder for each one, and I start and then I'll start taking larger photos and doing you know selecting. Test tube number four. So for the Blade Runner blimp, there's 24 antennae that go around the perimeter. I have a folder for every single one of those antennae, and I, in every shot I could find of it, I would grab. Oh, okay. So here's the A through D I can see on the front right. Here's the Z N through T on the bottom left, and I'll make broad folders, and then I'll start to hone them in until once it's time to actually do those, I had a box with 24 compartments in it with the etched brass that went in each one, and the light that went in each one, and the stock that went in each one,
 
 [00:42:07] Will:  
-and they the
+And they the
 
 [00:42:07] Adam:  
-photo reference,
+Photo reference,
 
 [00:42:08] Will:  
-and they line up with the photo the folders on your computer, and you still use Bridge to view all that stuff?
+And they line up with the photo the folders on your computer, and you still use Bridge to view all that stuff?
 
 [00:42:12] Adam:  
 Yeah, Bridge is still my primary mode of surfing.
@@ -1397,7 +1397,7 @@ So, you're licensing the way the at least when I signed up for Google Photos, th
 Yeah,
 
 [00:45:16] Will:  
-but not not publish or republish or whatever.
+But not not publish or republish or whatever.
 
 [00:45:19] Adam:  
 Yeah,
@@ -1418,7 +1418,7 @@ I can't, but I can take Bridge folders and copy them into
 Dropbox
 
 [00:45:56] Adam:  
-and it all works perfectly.
+And it all works perfectly.
 
 [00:45:58] Unknown (Adam, Max or Will):  
 That's cool.
@@ -1439,7 +1439,7 @@ Wow.
 So over the last couple of years, we archived all the costumes to a degree where there is a Google spreadsheet of all 78 completed costumes with all of their component parts, pictures of every single one, where I got it, who made it, how accurate I think it is, whether I want another one, and that I can access on my phone. At any time,
 
 [00:46:32] Max:  
-and where does that live?
+And where does that live?
 
 [00:46:34] Adam:  
 That’s a Google.
@@ -1457,7 +1457,7 @@ Like a ledger.
 Like that's
 
 [00:46:45] Adam:  
-cool.
+Cool.
 
 [00:46:45] Unknown (Adam or Will):  
 Yeah.
@@ -1550,16 +1550,16 @@ I think that’s as good a place as any to wrap it up today.
 I want to talk about. Yeah. I'm actually
 
 [00:50:14] Will:  
-wearing a
+Wearing a
 
 [00:50:15] Adam:  
-new bit of swag. Here's a plug. This is a brand new Savage Industries t-shirt, which will start to be available on Monday at AdamSavage dot com or at Cotton Bureau. This is this
+New bit of swag. Here's a plug. This is a brand new Savage Industries t-shirt, which will start to be available on Monday at AdamSavage dot com or at Cotton Bureau. This is this
 
 [00:50:27] Will:  
-whole new
+Whole new
 
 [00:50:27] Adam:  
-direction.
+Direction.
 
 [00:50:28] Will:  
 It's on their fantastic shirts. It looks like you just drew that on there with a white marker.
@@ -1580,7 +1580,7 @@ That's amazing.
 Drawing on every single
 
 [00:50:38] Will:  
-shirt. No, they're going to be screen printed. Just to be clear, the normal Cotton Bureau great screen printing on a fabulous t-shirt.
+Shirt. No, they're going to be screen printed. Just to be clear, the normal Cotton Bureau great screen printing on a fabulous t-shirt.
 
 [00:50:44] Max:  
 It's a good shirt. I've been admiring that shirt.
@@ -1688,10 +1688,10 @@ I believe he will be.
 Okay,
 
 [00:53:37] Adam:  
-or maybe
+Or maybe
 
 [00:53:38] Will:  
-the one after.
+The one after.
 
 [00:53:38] Adam:  
 No, the next we're recording another podcast today, which will air later, and Norm won't be on that one.

@@ -11,7 +11,7 @@ Welcome to Still Untitled the Adam Savage Project. I'm Adam.
 I'm Norm,
 
 [00:00:11] Frank Ippolito:  
-and I'm Frank.
+And I'm Frank.
 
 [00:00:12] Norm:  
 Frank Ippolito,
@@ -23,7 +23,7 @@ Hey, Frank Ippolito everybody. We have more than just Frank today. We are actual
 Oh my god! Yeah. So for people who don't listen to Frank's Creature Geek podcast, who records in this office, this is the office of Frank's workshop that I'm in,
 
 [00:00:33] Frank Ippolito:  
-and it's a little messy right now because it's busy down here.
+And it's a little messy right now because it's busy down here.
 
 [00:00:36] Norm:  
 It's very busy down here. It's always fun. I'm down here a couple times a month. We shoot with Frank for a bunch of videos that you see on the site, and we're working on some cool projects for some conventions, upcoming conventions this week. But you have a lot of stuff here, Frank.
@@ -113,7 +113,7 @@ Oh my god! And you should probably pour like a white Russian over top of it just
 Yeah,
 
 [00:03:00] Norm:  
-chaser. Yeah. Yeah. So speaking of places you visited, where are you now, and where have you been since we saw you last?
+Chaser. Yeah. Yeah. So speaking of places you visited, where are you now, and where have you been since we saw you last?
 
 [00:03:07] Adam:  
 Oh my goodness! I've been in a lot of places. We went back to the Carolinas to play Durham, North Carolina. That was lovely. We were in Detroit two nights ago at the amazing Fox Theater. The Fox is probably the biggest theater. I think it is the biggest theater we'll play on this tour. It holds over 5,000 people. We did not sell it out, but we sold about 80 plus percent, so it felt like a full house. Oh yeah, it was a gargantuan crowd. It was really fun. I love Detroit. I went over to Third Man Records and saw their beautiful record pressing plant in operation.
@@ -176,7 +176,7 @@ So everything they have, and it's thousands and thousands of stuff, is devoted t
 Whoa.
 
 [00:07:01] Adam:  
-on glass, on tin, on paper, on - I mean, it was. We only had 45 minutes, but I am seriously. Oh right, we only had 45 minutes. We had an amazing tour. There were three rooms we didn't see, and in May they opened a year-long exhibit about Abraham Lincoln and photography. And I swear, I am literally going to make a stop back through Pittsburgh to go to that exhibit because it was so amazing.
+On glass, on tin, on paper, on - I mean, it was. We only had 45 minutes, but I am seriously. Oh right, we only had 45 minutes. We had an amazing tour. There were three rooms we didn't see, and in May they opened a year-long exhibit about Abraham Lincoln and photography. And I swear, I am literally going to make a stop back through Pittsburgh to go to that exhibit because it was so amazing.
 
 [00:07:26] Norm:  
 That's and this is just above their store. Most people don't know about it. Yeah. People walk in to buy their lenses, buy their film, and that's upstairs. That's the best kind of museum - the hidden, the pet project because they have the building, and yeah, that's amazing.
@@ -269,7 +269,7 @@ Oh my goodness! I don't know if we watched the same movie, Adam, because I was g
 Yeah, got away from that whole 
 
 [00:12:22] Norm:  
-fast cut.
+Fast cut.
 
 [00:12:25] Frank Ippolito:  
 Yeah, the tight. You don't even know what's going on. Like I love it.
@@ -305,7 +305,7 @@ You're right that the latter half absolutely
 Forestwick.
 
 [00:14:36] Norm:  
-he's on the run. Yeah, and the first half I thought was more enjoyable when he was setting up and the ruins when he was in Italy.
+He's on the run. Yeah, and the first half I thought was more enjoyable when he was setting up and the ruins when he was in Italy.
 
 [00:14:45] Frank Ippolito:  
 Yeah.
@@ -353,7 +353,7 @@ I would implore you. That's that. That's my hope. Like,
 Okay,
 
 [00:15:18] Norm:  
-maybe get rid of like going into it a second time, having different expectations, knowing what the plot is going to be about, and just focusing on the choreography and the action. I think you might appreciate it a little differently.
+Maybe get rid of like going into it a second time, having different expectations, knowing what the plot is going to be about, and just focusing on the choreography and the action. I think you might appreciate it a little differently.
 
 [00:15:32] Adam:  
 I will tell you that thing one also found the movie to be a basic mess, like I did.
@@ -419,7 +419,7 @@ Oh, his buddy's really good. You're right. You're right. I forgot about that.
 Everybody in the movie is incredible. Allison Williams is terrific. Bradley Whitford is terrifying,
 
 [00:19:58] Norm:  
-unrecognizable.
+Unrecognizable.
 
 [00:20:00] Adam:  
 Yeah, Catherine Keener, also one of my favorite actresses for forever, is is also amazing in it. I don't want to tell you more about their performances because I really want everyone to go to this without. So, Norm, we should do a spoiler cast of Get Out because I think it's really worth breaking down some of the film iconography to talk about it.
@@ -485,7 +485,7 @@ Right, right, yeah. Sometimes they read exactly the same. But one thing I wanted
 Well, besides the fact that I don't agree with the judge, I think that Star Trek should have gotten it. That's beside the point. I think it's completely rude and completely wrong the way that this meme has popped up. They're putting this gorgeous like coral alien makeup next to Harley Quinn. I think a little bit more appropriate would be the coral alien next to Killer Croc because that makeup was gorgeous,
 
 [00:23:20] Adam:  
-right?
+Right?
 
 [00:23:21] Frank Ippolito:  
 And you and when you are talking about a makeup Oscar, it's not a prosthetics competition. So a lot of people go, " Oh, well, this had better prosthetics."
@@ -503,7 +503,7 @@ So, what are the things that the makeup department of the Academy voters? What d
 Well, you have to remember that half of the voting body is also hairstylists, so hair plays a big role. I mean, yes, all all three of those nominees had excellent work, right? But I mean, there's a lot of characters in there. There's a lot of different scenarios. There's a lot of time jumping. I mean, there's there's a lot of stuff that goes on in Suicide Squad. I wouldn't have picked it, but I can't look at it and go. I don't even know why this thing's nominated. There's a lot of you know tricky work in there, and I mean, doing makeup on a large film like that, and especially with the tribulations that I've heard about that production, I couldn't fathom keeping continuity on that. That seems like insane. So right, right, right. That's a tough. That's a tough thing to do. So yeah,
 
 [00:25:28] Adam:  
-and I think what you're pointing out is really valid, Frank. There are these are industry professionals who, like you, look at a film like that with a completely different eye towards what is executed, but also how it's executed, how the story gets told. There are subtleties to how those stories get told that a civilian would never spot or realize is ludicrously difficult.
+And I think what you're pointing out is really valid, Frank. There are these are industry professionals who, like you, look at a film like that with a completely different eye towards what is executed, but also how it's executed, how the story gets told. There are subtleties to how those stories get told that a civilian would never spot or realize is ludicrously difficult.
 
 [00:25:52] Norm:  
 And it's because of those subtleties that sometimes they’re recognized because, every movie has makeup, every movie has costumes, but sometimes it's what you don't see and the things like Logan going back, incredible makeup because they made Hugh Jackman look. Really old, not just because of the gore,
@@ -512,7 +512,7 @@ And it's because of those subtleties that sometimes they’re recognized because
 Yeah,
 
 [00:25:52] Norm:  
-but because they could have him convincingly play this someone who's been living for 196 years on screen,
+But because they could have him convincingly play this someone who's been living for 196 years on screen,
 
 [00:26:18] Frank Ippolito:  
 Yeah.
@@ -560,7 +560,7 @@ Well, and specifically, if the job is done right, you shouldn't notice it.
 Exactly,
 
 [00:28:20] Adam:  
-and that means that it's harder to spot. That means that the public is not going to be impressed by the same thing that the people who understand how difficult the work is are.
+And that means that it's harder to spot. That means that the public is not going to be impressed by the same thing that the people who understand how difficult the work is are.
 
 [00:28:29] Frank Ippolito:  
 Yeah, I remember watching. Remember that Tom Hanks movie Road to Perdition? Yeah. Halfway through the movie, I go, " Is he wearing a nose?" And sure as hell, Tom Hanks had a little prosthetic nose on the whole movie. Wow. Or if you think about, what was that movie? There was a hockey movie called The Miracle, where Kurt Russell had to be the hockey coach. He's got a nose, just a little nose prosthetic on the whole movie. You never see it. One of the most gorgeous, subtle little changes. And those things are more impressive to me than big, crazy monsters.
@@ -617,7 +617,7 @@ Great.
 Yeah,
 
 [00:31:14] Frank Ippolito:  
-check it out.
+Check it out.
 
 [00:31:15] Norm:  
 All right, plenty of homework, and I know you talked about last week, but I don't know why I did this. I had a long flight back. I watched The Accountant. I shouldn't have.
@@ -704,7 +704,7 @@ Monsterpalooza. Frank is unveiling a new makeup that he's been working on. At
 I've been working on and off on this Peter Cushing Tarkin makeup. I started sculpting it a couple years ago, and I've wanted to do this Peter Cushing likeness makeup, and I'm going to try and get it out at WonderCon, and we're having
 
 [00:34:42] Adam:  
-who's going to wear it? You going to get Doug Jones?
+Who's going to wear it? You going to get Doug Jones?
 
 [00:34:44] Frank Ippolito:  
 No, I'm going to get my buddy Chuck Lines. He was the one that was Professor Farnsworth, and
@@ -713,7 +713,7 @@ No, I'm going to get my buddy Chuck Lines. He was the one that was Professor Far
 Ah, yeah,
 
 [00:34:44] Frank Ippolito:  
-yeah. So he's got a perfect face for it, but we're having a really hard time getting a uniform that I am happy with. I've looked on the internet, I've looked to buy like it's really hard to get my hands on one of those Anovos ones. So like, we're just having a hard time. So we have a backup plan if we can't find a uniform. But if somebody's got a uniform and wants to throw one at us,
+Yeah. So he's got a perfect face for it, but we're having a really hard time getting a uniform that I am happy with. I've looked on the internet, I've looked to buy like it's really hard to get my hands on one of those Anovos ones. So like, we're just having a hard time. So we have a backup plan if we can't find a uniform. But if somebody's got a uniform and wants to throw one at us,
 
 [00:35:12] Adam:  
 You're going to do Tarkin in a hotel bathrobe.

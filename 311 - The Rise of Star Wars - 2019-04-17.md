@@ -23,7 +23,7 @@ It's pretty sweaty in there.
 If you're watching the video, actually, if you're just listening to the audio, you realize Adam is not here this week because he is not even in the state. I can say
 
 [00:00:55] Jeremy:  
-that's right.
+That's right.
 
 [00:00:56] Norm:  
 He’s not in the state.
@@ -74,7 +74,7 @@ Yeah.
 Star Wars specifically. So I think we're gonna like talk for 30 minutes about
 
 [00:01:28] Will:  
-the Star Wars.
+The Star Wars.
 
 [00:01:29] Norm:  
 The Star Wars.
@@ -89,7 +89,7 @@ I did. I did. I was down in Pasadena, drove down, and drove the whole family dow
 Ooh.
 
 [00:01:33] Norm:  
-and it was great to see him in the shop. He makes the space suits.
+And it was great to see him in the shop. He makes the space suits.
 
 [00:01:49] Will:  
 No, but were you guys making space suits?
@@ -113,16 +113,16 @@ And then I went over to Pasadena for. the Monsterpalooza the spring Monsterpaloo
 Whoa.
 
 [00:02:02] Norm:  
-which is more in time for halloween it's a little smaller this is a if you haven't heard of it it's a massive creature effects and makeup conference for fans which you have a lot of luminaries in that in the special effects world who attend who do panels and talk about their past work
+Which is more in time for halloween it's a little smaller this is a if you haven't heard of it it's a massive creature effects and makeup conference for fans which you have a lot of luminaries in that in the special effects world who attend who do panels and talk about their past work
 
 [00:02:20] Jeremy:  
-yep
+Yep
 
 [00:02:20] Norm:  
-you have makeup companies do demos transforming actors into creatures and you have a lot of artists who in their day jobs might be art directors on video games or work in the special effects houses that fabricate costumes and creatures and they bring their personal projects the things they've sculpted whether digitally or practically and then their own garage kits
+You have makeup companies do demos transforming actors into creatures and you have a lot of artists who in their day jobs might be art directors on video games or work in the special effects houses that fabricate costumes and creatures and they bring their personal projects the things they've sculpted whether digitally or practically and then their own garage kits
 
 [00:02:44] Jeremy:  
-so is it a lot of classic monsters or is it
+So is it a lot of classic monsters or is it
 
 [00:02:46] Norm:  
 Yeah it's a mix yeah so traditionally a lot of classic monsters i think classic classic monsters american monsters have a big presence universal monsters your wolfman's your Bride of Frankenstein’s your frankenstein's monsters all of that Stuff has still has a big presence. A lot of people with storied histories in those worlds, in the world of zombie makeup, and even like the legacies of the your Karloffs, like their families are there. But you also have the modern takes on monsters. You have some Asian monsters. You have Godzilla is represented pretty well there.
@@ -134,7 +134,7 @@ Does Totoro belong there?
 Totoro,
 
 [00:03:25] Will:  
-he's a demon, but he's a friendly demon.
+He's a demon, but he's a friendly demon.
 
 [00:03:28] Norm:  
 Good question. Yes, Totoro belongs there. Totoro would belong there. The creature world of Miyazaki 100% belongs there.
@@ -233,7 +233,7 @@ Yeah, well, there's a creature makeup scene, so
 Okay.
 
 [00:04:47] Norm:  
-definitely people in costume. Whether it's things like the It monster, right, the clown from It to
+Definitely people in costume. Whether it's things like the It monster, right, the clown from It to
 
 [00:04:56] Will:  
 Pennywise,
@@ -245,7 +245,7 @@ Yeah, Pennywise, that's right. Also, a lot of like smaller horror movies. You'll
 Mm-hmm.
 
 [00:04:56] Norm:  
-onesie. And so we are looking for a Jareth,
+Onesie. And so we are looking for a Jareth,
 
 [00:04:56] Will:  
 What’s a Jareth?
@@ -293,13 +293,13 @@ Okay,
 Wow,
 
 [00:05:38] Jeremy:  
-there we go. There's the gap.
+There we go. There's the gap.
 
 [00:05:38] Norm:  
 All right,
 
 [00:05:40] Will:  
-like early '80s fantasy, total hole. Never saw Excalibur either. Don’t tell Adam.
+Like early '80s fantasy, total hole. Never saw Excalibur either. Don’t tell Adam.
 
 [00:05:44] Jeremy:  
 No, I've never seen that either. Yeah,
@@ -341,7 +341,7 @@ Yeah.
 Well, what do babies know? Really, this is
 
 [00:06:05] Norm:  
-this is the world.
+This is the world.
 
 [00:06:08] Will:  
 You can’t see more than four feet in front of him.
@@ -368,7 +368,7 @@ Yeah, and especially like old timey monster movies are more funny than scary now
 Yeah.
 
 [00:06:42] Will:  
-and you they watch some guy Lon Chaney, gluing some stuff on his face, and they think it's comedy, not not horror.
+And you they watch some guy Lon Chaney, gluing some stuff on his face, and they think it's comedy, not not horror.
 
 [00:06:55] Norm:  
 Right, so there's a we have a bunch of videos coming out in the next two weeks or so. Interviews with a lot of these effects artists and a lot of companies from overseas who came maybe their first time in the states to show at Monsterpalooza because they're international audience for creature effects.
@@ -392,7 +392,7 @@ That's bonkers.
 Yeah,
 
 [00:08:19] Will:  
-that's amazing.
+That's amazing.
 
 [00:08:20] Norm:  
 A lot of cool stuff.
@@ -434,7 +434,7 @@ Yeah, that's good content, right there.
 Yeah. So, this is actually a two parter episode because Adam's out this week
 
 [00:09:12] Will:  
-and Will's in. Yeah.
+And Will's in. Yeah.
 
 [00:09:13] Norm:  
 Exactly, it's a double header.
@@ -452,22 +452,22 @@ It’s what everybody craves.
 Will Will's in this week to guest on this. Only a test, and so we decided to talk. Save all our Star Wars conversation for Still Untitled, but then we're gonna roll right after recording this into this is only a test. So if you are listening to this on Tuesday, you'll get essentially the second half of this podcast, the second two thirds
 
 [00:09:38] Jeremy:  
-on Thursday.
+On Thursday.
 
 [00:09:38] Norm:  
 On Thursday,
 
 [00:09:40] Will:  
-and we're gonna talk about PS Five.
+And we're gonna talk about PS Five.
 
 [00:09:41] Norm:  
 Yep. We’ll talk about VR.
 
 [00:09:43] Will:  
-the presumed PS Five. We'll talk
+The presumed PS Five. We'll talk
 
 [00:09:44] Norm:  
-about being dads.
+About being dads.
 
 [00:09:45] Will:  
 VR being dads.
@@ -479,7 +479,7 @@ Yeah.
 I don't know
 
 [00:09:47] Norm:  
-other pop culture stuff.
+Other pop culture stuff.
 
 [00:09:48] Jeremy:  
 Norm's road trip.
@@ -521,7 +521,7 @@ Wow.
 Well,
 
 [00:10:11] Will:  
-it's a fan run con, right? No,
+It's a fan run con, right? No,
 
 [00:10:13] Norm:  
 No, no.
@@ -575,7 +575,7 @@ Start from scratch, and so he and Chris Terrio, who was co-writer on Justice Lea
 50% ain’t bad.
 
 [00:11:18] Norm:  
-wrote
+Wrote
 
 [00:11:24] Norm:  
 Episode Nine:
@@ -617,7 +617,7 @@ Absolutely.
 All right. Let's let's do
 
 [00:11:44] Will:  
-that. I watched it. Yeah. I usually don't watch teasers. I watched this one.
+That. I watched it. Yeah. I usually don't watch teasers. I watched this one.
 
 [00:11:48] Norm:  
 Yeah, Will Will's on board the no no trailer.
@@ -632,7 +632,7 @@ I mean, you knew you were going to watch this movie anyway, but the curiosity I 
 Yeah,
 
 [00:11:59] Norm:  
-you are.
+You are.
 
 [00:12:00] Will:  
 Well, and JJ JJ usually cuts pretty good trailers like that. If you think about that Force Awakens trailer, with the it had that it had what I would consider an iconic shot of the Millennium Falcon doing that loop-de-loop and him doing the crazy camera spins to make it look like Millennium Falcon is doing much cooler stuff. It's very good.
@@ -644,7 +644,7 @@ I remember seeing the stabilized footage of that, and it was like actually it's 
 Yeah,
 
 [00:12:17] Jeremy:  
-it was cool.
+It was cool.
 
 [00:12:24] Norm:  
 That's the thing too, right? Move the camera while you move the character, and you see that here too.
@@ -662,7 +662,7 @@ know we all grew up with Star Wars and loved it as children, and I feel like we 
 this is after the dark times,
 
 [00:12:46] Jeremy:  
-realizing that yeah. Oh, you mean the remakes, the special editions.
+Realizing that yeah. Oh, you mean the remakes, the special editions.
 
 [00:12:50] Will:  
 No, no, the 20 years of nothing was the dark times.
@@ -671,7 +671,7 @@ No, no, the 20 years of nothing was the dark times.
 Oh, sure. which culminated in the special editions, which were
 
 [00:12:55] Will:  
-it was like. Look, as a 20 year old who had never been able to see Star Wars or Empire Strikes Back in the theater, and who saw Return of the Jedi in like a Twin Plex that was that I have a TV larger than now, it was cool to get to see the re releases. Yeah, and then I went and watched the first special edition. Didn't go for the other two.
+It was like. Look, as a 20 year old who had never been able to see Star Wars or Empire Strikes Back in the theater, and who saw Return of the Jedi in like a Twin Plex that was that I have a TV larger than now, it was cool to get to see the re releases. Yeah, and then I went and watched the first special edition. Didn't go for the other two.
 
 [00:13:15] Jeremy:  
 Okay. You didn't even see them.
@@ -713,7 +713,7 @@ I like them.
 Okay,
 
 [00:13:54] Jeremy:  
-you like. you just like that.
+You like. you just like that.
 
 [00:13:56] Norm:  
 I really like Last Jedi. I really. I mean, we're not going. We're not going back to reviewing the Last Jedi.
@@ -731,13 +731,13 @@ Yeah, I really liked it. I think there's parts that I don't like, like the Canto
 Okay,
 
 [00:14:05] Norm:  
-the casino scene. But I like everything about it.
+The casino scene. But I like everything about it.
 
 [00:14:05] Jeremy:  
 Okay,
 
 [00:14:05] Norm:  
-everything else about it?
+Everything else about it?
 
 [00:14:05] Jeremy:  
 All right,
@@ -749,7 +749,7 @@ Jeremy. Just to be clear, Jeremy, you're not a male rights activist. I'm just sa
 Oh,
 
 [00:14:15] Will:  
-and you like it? I think for because we've talked about this at length, you like it for I think entirely legitimate reasons.
+And you like it? I think for because we've talked about this at length, you like it for I think entirely legitimate reasons.
 
 [00:14:15] Jeremy:  
 Okay, thank you.
@@ -875,16 +875,16 @@ Yes, we actually don't know who it is because you never see it. You just see the
 Bob, the TIE interceptor pilot.
 
 [00:16:44] Norm:  
-the gloves. [unclear: They’re red, she’s coming in / They’re coming in]. She is bracing for it.
+The gloves. [unclear: They’re red, she’s coming in / They’re coming in]. She is bracing for it.
 
 [00:16:49] Jeremy:  
 Well, she the trailer opens with her breathing very heavily, and then she. Centers herself, and I like that part. Like she, you can see her transition from almost from the beginning of her arc in this whole series as a, you know, an she's very unsure of herself to someone who's maybe in touch with the Force and
 
 [00:17:07] Norm:  
-the confidence is there
+The confidence is there
 
 [00:17:08] Jeremy:  
-and confident.
+And confident.
 
 [00:17:09] Norm:  
 Yeah,
@@ -899,7 +899,7 @@ That there's a nice mirror there to the beginning of Return of the Jedi when you
 That's I don't remember him saying that, but
 
 [00:17:22] Norm:  
-in as much words. It was a long time ago.
+In as much words. It was a long time ago.
 
 [00:17:24] Will:  
 Paraphrased a little bit.
@@ -917,7 +917,7 @@ It could be a training sequence.
 Mm-hmm. Oh no, that you don't
 
 [00:17:36] Jeremy:  
-training sequence.
+Training sequence.
 
 [00:17:37] Will:  
 That's not how you train.
@@ -929,7 +929,7 @@ Why do you?
 You don’t play chicken with a space fighter
 
 [00:17:41] Norm:  
-if you're a badass Jedi?
+If you're a badass Jedi?
 
 [00:17:43] Will:  
 A the pilot of that tie interceptor is a baller because he's flying like three feet off the ground, and if he messes up even a little bit, if there's a rock or something in his way, he's gonna die immediately before he gets the chance to ram her.
@@ -986,10 +986,10 @@ In episode 471.
 I don't know what it was about that. I hated it. I didn't like that at all. Wow. And then. Of course, the whole then you were saying like she gets up to speed,
 
 [00:18:47] Norm:  
-yep,
+Yep,
 
 [00:18:47] Jeremy:  
-and then she does a flip, and then
+And then she does a flip, and then
 
 [00:18:58] Norm:  
 It cuts away.
@@ -1016,7 +1016,7 @@ Unauthorized commentary.
 Unauthorized commentary.
 
 [00:19:18] Will:  
-unauthorized commentary. Yeah, or we could just get on Discord and stream it one night because I think it's on Netflix, isn't it?
+Unauthorized commentary. Yeah, or we could just get on Discord and stream it one night because I think it's on Netflix, isn't it?
 
 [00:19:23] Jeremy:  
 Probably.
@@ -1067,7 +1067,7 @@ Yeah.
 And then
 
 [00:20:29] Jeremy:  
-that's the best part. That's the best moment for me. That brings a smile every time I watch that teaser.
+That's the best part. That's the best moment for me. That brings a smile every time I watch that teaser.
 
 [00:20:33] Norm:  
 Well, he's smiling. He's laughing.
@@ -1082,7 +1082,7 @@ It's good, nice to see him.
 He's back home
 
 [00:20:37] Jeremy:  
-with Chewie.
+With Chewie.
 
 [00:20:38] Norm:  
 Mm-hmm.
@@ -1091,7 +1091,7 @@ Mm-hmm.
 My favorite meme was Lando, Donald Glover Lando from Solo saying, " I'll get the ship back,"
 
 [00:20:45] Jeremy:  
-and it does.
+And it does.
 
 [00:20:45] Will:  
 And then yeah,
@@ -1115,7 +1115,7 @@ And the desert planet plus barge makes it feel very Jedi.
 Yes, right, right. With Jabba's barge,
 
 [00:21:11] Will:  
-those are the Jundland wastes.
+Those are the Jundland wastes.
 
 [00:21:12] Norm:  
 Yeah, you have Poe Dameron
@@ -1127,7 +1127,7 @@ Not to be - taken lightly.
 Now also he is a full on Nathan Drake with a scarf. That's
 
 [00:21:20] Will:  
-he's he needed a scarf.
+He's he needed a scarf.
 
 [00:21:22] Norm:  
 Yeah,
@@ -1160,19 +1160,19 @@ Is it Chewbacca?
 If
 
 [00:21:46] Norm:  
-don’t know,
+Don’t know,
 
 [00:21:47] Jeremy:  
-if you look at the hand that's fixing his helmet,
+If you look at the hand that's fixing his helmet,
 
 [00:21:50] Norm:  
 Repairing the helmet, also
 
 [00:21:50] Jeremy:  
-also fuzzy hands, fuzzy
+Also fuzzy hands, fuzzy
 
 [00:21:51] Norm:  
-hands.
+Hands.
 
 [00:21:52] Will:  
 Was it an Ugnaught?
@@ -1199,7 +1199,7 @@ Don't know. Don't know.
 You know, if it's not in the movie, to me,
 
 [00:22:04] Will:  
-they're in the movie.
+They're in the movie.
 
 [00:22:05] Jeremy:  
 No, no, no. The name. I don't think.
@@ -1265,7 +1265,7 @@ I don't want to alarm you.
 No, he but he fought right alongside the lead hero of the
 
 [00:23:15] Norm:  
-story.
+Story.
 
 [00:23:15] Will:  
 Sometimes the enemy of my enemy is the enemy.
@@ -1304,7 +1304,7 @@ Leia is also in this film. [unclear: D.W. / BDW].
 Presumably,
 
 [00:23:54] Norm:  
-well, she is in the teaser.
+Well, she is in the teaser.
 
 [00:23:55] Will:  
 She's in the trailer. Yeah, but I mean that's going to be the hug to send off.
@@ -1334,13 +1334,13 @@ Gets the blue force ghost.
 Yeah, I'm with Norm on that one. It's not all about like complete redemption. It's not like everything's in balance, but
 
 [00:25:04] Will:  
-well, but he gets the force ghost. He's hanging out with the Yoda and Obi-Wan.
+Well, but he gets the force ghost. He's hanging out with the Yoda and Obi-Wan.
 
 [00:25:07] Jeremy:  
 That’s true. And you’re saying that Lucas has implied that
 
 [00:25:10] Will:  
-that is the good ending for Vader. Yeah,
+That is the good ending for Vader. Yeah,
 
 [00:25:12] Jeremy:  
 Siths are not capable of that. That's why they seek everlasting life.
@@ -1358,7 +1358,7 @@ Right. And so, and that may be challenged in this film because as this film ends
 Oh wow, that's funny. The trailer I saw had Jar Jar saying " Misa back"
 
 [00:25:31] Norm:  
-or Seth Rogen.
+Or Seth Rogen.
 
 [00:25:33] Will:  
 Yeah.
@@ -1376,7 +1376,7 @@ He was on stage at Celebration. We don't know if he is Palpatine in a corporeal 
 Did you guys play Battlefront 2?
 
 [00:25:56] Norm:  
-or is he a sentinel robot with a hologram head? But I don't know how canonical that is.
+Or is he a sentinel robot with a hologram head? But I don't know how canonical that is.
 
 [00:26:03] Jeremy:  
 It's interesting that they visit.
@@ -1436,22 +1436,22 @@ Are they actually on? And Endor is a gas giant.
 Well, okay the third moon of Endor, whatever the gas,
 
 [00:26:48] Norm:  
-so
+So
 
 [00:26:49] Jeremy:  
-forest moon,
+Forest moon,
 
 [00:26:49] Will:  
-forest moon.
+Forest moon.
 
 [00:26:50] Norm:  
 I think the presumption is that Endor has like what seven or nine moons. In the extended universe lore,
 
 [00:26:56] Will:  
-didn't know that
+Didn't know that
 
 [00:26:57] Norm:  
-that this would be another moon of Endor.
+That this would be another moon of Endor.
 
 [00:26:59] Will:  
 I mean, I would assume that the forest moon of Endor, where the Ewoks live, got just all kinds of fucked up after the moon-sized space station blew up over it.
@@ -1475,7 +1475,7 @@ Exactly.
 I think Endor's a gas. I want to say it’s a gas giant. So
 
 [00:27:21] Will:  
-what's the moon that called End like Steve?
+What's the moon that called End like Steve?
 
 [00:27:24] Norm:  
 Whatever they want to call it.
@@ -1490,10 +1490,10 @@ Yeah, yeah, it's just M, M3.
 And if you had Ewok-like characters on the forest moon, maybe you have some other furry creatures on these other moons, which could be where
 
 [00:27:35] Jeremy:  
-or no life
+Or no life
 
 [00:27:37] Norm:  
-or no life. Yeah, it'd be cooler if there was some life. It
+Or no life. Yeah, it'd be cooler if there was some life. It
 
 [00:27:40] Jeremy:  
 would.
@@ -1514,7 +1514,7 @@ Star Wars, and specifically this teaser is in contrast to Disney's other big fra
 I mean, I feel like Marvel has done a mixed job with that. Like if you look at Asgard and Knowhere and some of the other planets, they
 
 [00:29:43] Norm:  
-all feel like sound stages.
+All feel like sound stages.
 
 [00:29:44] Will:  
 Well, I would say Knowhere is the one that really does Asgard. Knowhere don't because those feel like actual places. They go in the bar in Knowhere, they go in the collector's room, yada yada. You don't think so?
@@ -1532,7 +1532,7 @@ That's true.
 They inherited that from Lucas,
 
 [00:30:04] Norm:  
-and I think that's it works for this franchise.
+And I think that's it works for this franchise.
 
 [00:30:04] Jeremy:  
 Yes,
@@ -1550,7 +1550,7 @@ Yeah. So
 After this movie,
 
 [00:30:16] Norm:  
-they've reset a little bit after the performance of Solo and after Episode Nine, and we should speculate a little bit about the title, the Rise of Skywalker. But this will be the last Star Wars movie for a long time.
+They've reset a little bit after the performance of Solo and after Episode Nine, and we should speculate a little bit about the title, the Rise of Skywalker. But this will be the last Star Wars movie for a long time.
 
 [00:30:28] Jeremy:  
 For how long?
@@ -1565,7 +1565,7 @@ My guess is that the Jedi Order is going away. They're not going to call them Je
 That is a very popular online theory. Which [unclear: I believe / that’s]
 
 [00:30:41] Will:  
-my theory that I came up with entirely on my own just now.
+My theory that I came up with entirely on my own just now.
 
 [00:30:44] Norm:  
 As a joke, I think it could very well be the case.
@@ -1610,10 +1610,10 @@ Also, remember the end of Last Jedi? You had this, the final shot of the film wa
 Yeah,
 
 [00:31:26] Norm:  
-using Force powers, and the idea that the Force is still around, and other people may be Force sensitive. So they tie that in
+Using Force powers, and the idea that the Force is still around, and other people may be Force sensitive. So they tie that in
 
 [00:31:41] Jeremy:  
-with his broom.
+With his broom.
 
 [00:31:41] Will:  
 Presumably, yeah. Presumably, when Luke dies, a lot of the midi-chlorians are released, and they can go back out and get into other people. Then, so you know,
@@ -1661,10 +1661,10 @@ That’s not even information. Yeah,
 I think that’s useful.
 
 [00:32:43] Jeremy:  
-everyone knows it takes place after. Well, no one knows how long after. No one
+Everyone knows it takes place after. Well, no one knows how long after. No one
 
 [00:32:46] Will:  
-knows. Well, it has to take a while after because they have nothing after the end of the last movie.
+Knows. Well, it has to take a while after because they have nothing after the end of the last movie.
 
 [00:32:48] Jeremy:  
 What is a while? A while is not a year. The time.
@@ -1724,7 +1724,7 @@ Rolled?
 Yes. Yes. Balanced. It's
 
 [00:33:24] Will:  
-like a disc.
+Like a disc.
 
 [00:33:25] Norm:  
 Yes. That's awesome. A unicycle with a lamp on the top.
@@ -1739,10 +1739,10 @@ BB-8's little sidekick character. It's a you can have a cute droid.
 It's much better than
 
 [00:33:32] Norm:  
-the. It's
+The. It's
 
 [00:33:33] Will:  
-much better than the scary bad guy droid from the last movie.
+Much better than the scary bad guy droid from the last movie.
 
 [00:33:36] Jeremy:  
 The scary bad BB-8.
@@ -1760,10 +1760,10 @@ Wow.
 Not -
 
 [00:33:42] Norm:  
-imperial imperial BB-8
+Imperial imperial BB-8
 
 [00:33:43] Will:  
-imperial BB-8. Thank you.
+Imperial BB-8. Thank you.
 
 [00:33:45] Norm:  
 So what other things were revealed?
@@ -1799,7 +1799,7 @@ So, also out of Star Wars Celebration, the two other big Star Wars announced one
 Looks like a spiritual successor to the Jedi Knight series. Yeah,
 
 [00:34:31] Norm:  
-if it's that, that's.
+If it's that, that's.
 
 [00:34:33] Jeremy:  
 But it looks like serious force powers.
@@ -1838,25 +1838,25 @@ No, that's actually Boba Fett helmet. He is a Mandalorian, but he's not the Mand
 The Mandalorian. This is produced by Jon Favreau. They showed a behind-the-scenes montage as well as a scene from the show,
 
 [00:35:21] Jeremy:  
-which we couldn't see,
+Which we couldn't see,
 
 [00:35:22] Norm:  
-which was not part. The live streamers
+Which was not part. The live streamers
 
 [00:35:24] Will:  
 We absolutely could not see. If
 
 [00:35:25] Norm:  
-if and
+If and
 
 [00:35:26] Will:  
-nobody aimed a camera at the screen and put it on YouTube within moments of leaving the theater, nobody would ever do that.
+Nobody aimed a camera at the screen and put it on YouTube within moments of leaving the theater, nobody would ever do that.
 
 [00:35:32] Norm:  
 I cannot advise whether that's something you can or cannot do. But
 
 [00:35:37] Will:  
-the casting’s bonkers.
+The casting’s bonkers.
 
 [00:35:39] Norm:  
 Yeah, and not only the casting, but also the list of directors.
@@ -1904,7 +1904,7 @@ For the Mandalorian than I am for episode nine. So it looks
 Is it because of Carl Weathers?
 
 [00:36:23] Jeremy:  
-looks like my Star Wars.
+Looks like my Star Wars.
 
 [00:36:25] Will:  
 Carl Weathers, man.
@@ -1940,13 +1940,13 @@ Okay, but this was different from that.
 Okay, I assumed that this was maybe they're using props or something,
 
 [00:36:56] Jeremy:  
-but I guess Favreau played like he voiced. A Mandalorian,
+But I guess Favreau played like he voiced. A Mandalorian,
 
 [00:37:00] Will:  
-in Clone Wars,
+In Clone Wars,
 
 [00:37:01] Jeremy:  
-in Clone Wars, yeah. And so he, I don't know, he likes the Mandalorian.
+In Clone Wars, yeah. And so he, I don't know, he likes the Mandalorian.
 
 [00:37:03] Norm:  
 He was also one of the in Solo, the pilot.
@@ -1964,7 +1964,7 @@ Yeah,
 I forgot that
 
 [00:37:12] Will:  
-the little guy, yeah, monkey guy,
+The little guy, yeah, monkey guy,
 
 [00:37:14] Norm:  
 Yeah, it's hilarious. So ties to the Star Wars universe, of course. There's a Mandalorian, very Boba Fett-like helmet, played by Pablo Pascal, who you may know from Game of Thrones.
@@ -1976,7 +1976,7 @@ Who does he play in Game of Thrones?
 He played
 
 [00:37:28] Jeremy:  
-really. I know him from Narcos.
+Really. I know him from Narcos.
 
 [00:37:28] Unknown (Will or Jeremy):  
 The Viper.
@@ -1994,13 +1994,13 @@ Yes, he's the detective in Narcos. He's the main detective guy.
 Oh, Okay, yep, yep. He's also in that. And what's her name from Haywire? And she was in Fast and Furious film. She's also in it. She was MMA fighter
 
 [00:37:49] Will:  
-from a Fast and Furious film.
+From a Fast and Furious film.
 
 [00:37:50] Norm:  
 Yes, she was the Fast Six. I forget. I apologize. I forget her name, but she plays another bounty hunter, I believe. And then Carl Weathers is in it, also
 
 [00:38:02] Jeremy:  
-from Predator and Rocky.
+From Predator and Rocky.
 
 [00:38:03] Norm:  
 Yes. Yep.
@@ -2015,7 +2015,7 @@ Herzog,
 I think,
 
 [00:38:07] Norm:  
-is also in it.
+Is also in it.
 
 [00:38:07] Jeremy:  
 Werner Herzog's freaking great, dude.
@@ -2081,7 +2081,7 @@ What?
 I believe it is IG11, but it is of that same class of robots. These bounty these robots that then turn on their
 
 [00:39:17] Jeremy:  
-their sentry mode,
+Their sentry mode,
 
 [00:39:18] Norm:  
 their owners, and then start becoming bounty hunters.
@@ -2099,10 +2099,10 @@ That's one of the great things about Star Wars. You have these cast of character
 Yeah, right. And you can write so much lore because it sparks the imagination. And so hopefully this will do the same and build on that as opposed to just calling back
 
 [00:39:58] Will:  
-so so
+So so
 
 [00:39:58] Norm:  
-the things we saw.
+The things we saw.
 
 [00:39:59] Will:  
 I mean, that's kind of my hope. With this hiatus, like my the thing that left me excited about Last Jedi is that they were opening up the world of Star Wars to have more Jedi and more more conflict and more interesting things happening in more places. And I was hoping that that was their gradual transition to make this more of a Marvel Cinematic Universe, where instead of telling stories that are segments of time, they take a story and move it forward from that point. Like they have you know if you look at the Avenger the Marvel Universe, there have been what like two movies that were set in the past over the whole run flashbacks, and everything else has been starting with Iron Man moving forward. So you know I think that that gives you it makes telling the story and watching those movies for me as a movie watcher more urgent and kind of more connected. Makes me feel more connected to the whole thing.
@@ -2111,16 +2111,16 @@ I mean, that's kind of my hope. With this hiatus, like my the thing that left me
 Yeah, that's why you got two a year from Marvel
 
 [00:40:54] Will:  
-or three sometimes,
+Or three sometimes,
 
 [00:40:55] Jeremy:  
-and like one every. I guess one every year. They tried to do one every year for Star Wars, but only every other year for the main series. Yeah,
+And like one every. I guess one every year. They tried to do one every year for Star Wars, but only every other year for the main series. Yeah,
 
 [00:41:03] Will:  
 Yeah. Well, but I mean, I think by having them by having the idea of a main series is probably what's hurt them because it meant people felt like they could skip Solo,
 
 [00:41:11] Norm:  
-and also not like they put too much pressure on the main series to be yeah a perfect movie.
+And also not like they put too much pressure on the main series to be yeah a perfect movie.
 
 [00:41:16] Will:  
 Yeah. Well, and also the frankly also those in between movies like just the fact that Solo only made like $1 billion instead of $1.5 billion or $2 billion or whatever makes it a disappointment and that's like that's a tough thing to do if you are going back and you are telling story if you are if your pitch for the movie is hey what if we explain why the Kessel Run was 12 parsecs instead of a length of time you know it's hard to get people excited about that I think
@@ -2132,10 +2132,10 @@ Yeah I think there is less pressure on the Mandalorian and people are gonna be m
 You say that.
 
 [00:41:48] Norm:  
-open minded
+Open minded
 
 [00:41:49] Will:  
-launching a whole service the details on the service finally came out too yeah yeah it's like $7 a month
+Launching a whole service the details on the service finally came out too yeah yeah it's like $7 a month
 
 [00:41:56] Norm:  
 Oh, we’re gonna talk about part two.
@@ -2144,7 +2144,7 @@ Oh, we’re gonna talk about part two.
 Oh oh
 
 [00:41:57] Norm:  
-part two that that seems a little too much technology
+Part two that that seems a little too much technology
 
 [00:42:00] Will:  
 Okay okay.
@@ -2159,7 +2159,7 @@ I didn't pay any attention to the rest of the stuff.
 I think that's
 
 [00:42:10] Jeremy:  
-you hit the three big stories. Yeah,
+You hit the three big stories. Yeah,
 
 [00:42:13] Norm:  
 Yeah, yeah. Mandalorian, very excited. That's at the end of this year as well as they launch Disney Plus. Fallen Order, also the end of this year. Oh, the last thing, a little bit more technology wise, there was a Vader Immortal, which is a VR story, immersive story that's going to launch on VR headsets like the Oculus Quest.
@@ -2213,7 +2213,7 @@ They did not say, but they
 Couple of years is what the word was, kind of.
 
 [00:43:00] Norm:  
-in past Interviews they've said that the things that they have announced are still going on. Rian Johnson is still working on his new trilogy. That's not a Skywalker saga. So presumably that will be a couple years. I don't think it's going to be 10 years before we see another Star Wars movie.
+In past Interviews they've said that the things that they have announced are still going on. Rian Johnson is still working on his new trilogy. That's not a Skywalker saga. So presumably that will be a couple years. I don't think it's going to be 10 years before we see another Star Wars movie.
 
 [00:43:14] Jeremy:  
 What do they need to figure out exactly? I mean, what do they do? They need to figure out how to make a Star Wars film as good as the first three that we grew up with. It's a totally different era now.
@@ -2234,7 +2234,7 @@ Well, absolutely, like stylistically, but like the thrust of the story was becau
 Yeah.
 
 [00:43:36] Jeremy:  
-and we we're beyond that now. We have we have different fears and different you know struggles, and some of them are internal now, especially in our country. And I feel like like maybe that's where the story needs to go if it wants to touch the same heartstones.
+And we we're beyond that now. We have we have different fears and different you know struggles, and some of them are internal now, especially in our country. And I feel like like maybe that's where the story needs to go if it wants to touch the same heartstones.
 
 [00:43:56] Norm:  
 Well, also storytelling is different now because there's so many other good stories that have. Taken what Star Wars did and done that right,
@@ -2264,7 +2264,7 @@ So I hope I mean from a business side I'm sure that they're sitting back and say
 Yeah,
 
 [00:45:07] Will:  
-and then they were like, " Okay, what what do the Avengers do? Thanos. Okay, great." And then after Thanos is done, it's going to be cosmic stuff for 10 years, I assume.
+And then they were like, " Okay, what what do the Avengers do? Thanos. Okay, great." And then after Thanos is done, it's going to be cosmic stuff for 10 years, I assume.
 
 [00:45:15] Jeremy:  
 Yeah,

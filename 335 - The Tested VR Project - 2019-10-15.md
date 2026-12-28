@@ -14,7 +14,7 @@ I'm Adam.
 I'm Joey,
 
 [00:01:06] Norm:  
-and
+And
 
 [00:01:06] Eric Cheng:  
 I'm Eric.
@@ -44,7 +44,7 @@ People who may not know, or people actually, if you watch Tested for a long time
 That's been our friendship since its inception. Eric brought a Lytro camera over to the MythBusters set. But at this point, like 10 years ago or more,
 
 [00:02:09] Eric Cheng:  
-something like that. It's hard to remember now.
+Something like that. It's hard to remember now.
 
 [00:02:12] Adam:  
 And then when we were working with DJI, you were there, and we were doing some stuff with you there. And now you've brought VR into the tested sphere, and that's been like it's been really exciting. The announcements that we just made, and we'll talk about it, are the tip of an iceberg that's been like 18 months in development or give or take.
@@ -56,7 +56,7 @@ Yeah, absolutely. It's been a thanks for having me on again.
 Of course,
 
 [00:02:35] Eric Cheng:  
-it's been it's always a pleasure. And I mean, I've enjoyed this because you are storytellers by nature, and the things that I'm interested in are new technologies that enable new forms of storytelling, and that's so it's always felt like a perfect match.
+It's been it's always a pleasure. And I mean, I've enjoyed this because you are storytellers by nature, and the things that I'm interested in are new technologies that enable new forms of storytelling, and that's so it's always felt like a perfect match.
 
 [00:02:52] Adam:  
 And like. This progression from the small experiment that Norman and I did in the cave. Well, let's just talk this one through. Let's walk through this history because I think it's really interesting and instructive. Because we didn't figure anything out, we ended up solving some problems. There's a whole bunch of other problems to still solve, right, within this frame. But like we executed this project, and where it began was with the Oculus Go. All of us at Tested ended up grabbing them as soon as they came out, and we're playing with them and talking about the content and starting to play with our own.
@@ -98,7 +98,7 @@ And we spent a whole day there shooting the entire process of making a kitchen k
 Right.
 
 [00:07:01] Eric Cheng:  
-and that was the you know one of these moments where I thought, wow, this is really like teleportation.
+And that was the you know one of these moments where I thought, wow, this is really like teleportation.
 
 [00:07:05] Adam:  
 And there was an aspect to that video when I watched it. So I'll be honest: the first time I got to go, I spent two days looking up every piece of content there was for it, and I couldn't believe how bad 90% of it was. And then, I mean, and then I one of the things I realized is when people try and make narratives, they try and they've been trying thus far to make them using film techniques, which require a certain pace of cutting, and it wasn't working. I never felt like I was getting into a space. And the thing about your video is that you were holding your shots for long enough for me to feel like I was in a place and forget that I was watching a video because the cuts are more. Weirdly, the cuts feel. How do I say this? In the beginning of film. Like back at the turn of the 20th century, the 19th to the 20th century, there was a theory that like to cut to something too different would be jarring to people, and so they didn't do it, and they needed title cards between and other techniques. And weirdly, cutting too quickly in VR is jarring. It feels as jarring as they were surmising it was in film. All this is by way of saying there are brand new rules to this format in way and it requires a level of exploration, and that level of exploration is something that Joey, you and Eric dove deep into after we'd filmed these videos. But we're getting ahead of ourselves.
@@ -110,10 +110,10 @@ I was going to say, just to go off that? I think the way I was trying to think a
 Yeah.
 
 [00:08:49] Joey Fameli:  
-in the space, and that is kind of Their way of focusing or editing. That's
+In the space, and that is kind of Their way of focusing or editing. That's
 
 [00:08:55] Adam:  
-but it's at a much slower periodicity than a normal,
+But it's at a much slower periodicity than a normal,
 
 [00:08:58] Joey Fameli:  
 Right? Yeah,
@@ -128,7 +128,7 @@ But I kind of had to fight myself almost.
 Well, at the same time, I also think like one of the things I love about your editing is how much silence that our tested videos have, and that's from you of like I think getting into the builds and knowing, seeing the shop practice, and kind of being more honest about how that story works because there's lots of periods of silence and just concentration
 
 [00:09:21] Joey Fameli:  
-and letting like sound, ambient sound, kind of create the mood and the piece itself.
+And letting like sound, ambient sound, kind of create the mood and the piece itself.
 
 [00:09:25] Adam:  
 Exactly. So to get to just to go back to where the story was, after we cut our little thing and started talking to you, we all shot that first video in this in the Oculus series here in the cave as a kind of a test, just to like let's try this all out. And you guys were placing camera. I mean, there was the main camera, the main like stereo camera, like that one there. That was We knew that was going to be the middle of the whole thing, but then you had all these other shots, and there's this way of like, I hope this will work later. I hope this is useful to me at some point in the future. And you place cameras all over the place. So let's talk about that process of choosing where to put those cameras before you'd even built an editing pipeline.
@@ -137,7 +137,7 @@ Exactly. So to get to just to go back to where the story was, after we cut our l
 Right. So I mean, well, just to put this in context, if you haven't seen, we did an eight part series, featuring eight different makers, where we um, yeah just traveled around and went into their workshops and had them build stuff. And Norman and I -
 
 [00:10:22] Adam:  
-and the experience is that when you put on the goggles, you're sitting at the other side of the workbench from these makers, and you're in their shops and in their space and watching them do their thing.
+And the experience is that when you put on the goggles, you're sitting at the other side of the workbench from these makers, and you're in their shops and in their space and watching them do their thing.
 
 [00:10:29] Norm:  
 Which goes back to the very first test, which was literally across the workbench. The way you have your the little leather working demo you did, you know, we quickly realize the camera is, the avatar for the viewer. So where do we want the viewer to be when they're if they're a new visitor that's welcome into a space? Well, they want to be the best place. The Best seat in the house is going to be across the workbench,
@@ -149,10 +149,10 @@ Right? And then just going from there, we would just think about what are the ar
 Because we could do that in traditional flat screen video. Like, you can do very artsy shots, like right up to a -
 
 [00:11:18] Joey Fameli:  
-right, yeah. You're kind of determining the point of view of the person,
+Right, yeah. You're kind of determining the point of view of the person,
 
 [00:11:22] Norm:  
-and you don't think about you don't have to worry about comfort.
+And you don't think about you don't have to worry about comfort.
 
 [00:11:24] Joey Fameli:  
 No, yeah,
@@ -182,7 +182,7 @@ Well, so you describe to me the most important aspect of this, which is the stuf
 Yeah, essentially we did a, you know, picture in picture and just put this object into I guess the 3D space and then
 
 [00:14:39] Norm:  
-which is not trivial.
+Which is not trivial.
 
 [00:14:40] Adam:  
 And the picture in picture was 2D.
@@ -194,10 +194,10 @@ Yes,
 Right. Yeah,
 
 [00:14:43] Norm:  
-and we talked about like could the picture in picture Be 3D? Could it be a diorama inside already a stereo space? And technically, yes, but that would be very complicated to do depending on where you place that picture,
+And we talked about like could the picture in picture Be 3D? Could it be a diorama inside already a stereo space? And technically, yes, but that would be very complicated to do depending on where you place that picture,
 
 [00:14:59] Eric Cheng:  
-and also getting the stereo source at a different scale,
+And also getting the stereo source at a different scale,
 
 [00:15:02] Norm:  
 Right? Yes, yes, yeah. The problem of macro because that's one of the first things. Like, how could we capture something small? And you would think, can you just move a camera lower, right? And moving a camera lower and closer doesn't solve the problem because one, there's focal lengths. Like these cameras have a sweet spot for the distance that an object is, and the height really mattered. Like we shot everything at like close to eye level.
@@ -212,10 +212,10 @@ Yeah, and that height sweet spot is not obvious.
 Right,
 
 [00:15:50] Eric Cheng:  
-everything is shot essentially at chin level on a medium height person, and I think there are some theories that I've heard talking to friends that in that tall people bend down to look at stuff, and short people can they don't stand on stools to look at stuff. It's very rare, so it's more likely that a tall person is is used to a this
+Everything is shot essentially at chin level on a medium height person, and I think there are some theories that I've heard talking to friends that in that tall people bend down to look at stuff, and short people can they don't stand on stools to look at stuff. It's very rare, so it's more likely that a tall person is is used to a this
 
 [00:16:08] Adam:  
-adjusting their height down,
+Adjusting their height down,
 
 [00:16:10] Norm:  
 which I don't know if that's true, but it's. No lateral movement either. But it's kind of just tilting down. But as long as the subject and as we're traveling around, like the one thing we told all the makers to do is please talk to the camera as if that's the person you're talking to. That helped really connect them, the viewer, to the content.
@@ -257,7 +257,7 @@ That wonderful, wonderful 1905 drive down Market Street.
 Yeah,
 
 [00:19:19] Adam:  
-from the Mission all the way to the Embarcadero, and then somebody replicated that last year. But like I've watched that three or four times. That long just I'm the fly going through. Anyway, I'm getting ahead.
+From the Mission all the way to the Embarcadero, and then somebody replicated that last year. But like I've watched that three or four times. That long just I'm the fly going through. Anyway, I'm getting ahead.
 
 [00:19:31] Norm:  
 Eric, I mean, in addition to the Bob Kramer piece, you've done a lot of traveling, and I've seen like you post pictures of the places. Like, how do you pick those places, and what's been the best response from the people you're filming, and also like from your own Viewing of it,
@@ -290,7 +290,7 @@ And even if it's like the only people who that will connect to or relate to the 
 Right, right, right.
 
 [00:22:17] Norm:  
-because they get to experience their old space, which then they may have photos of, but never have documented in this way.
+Because they get to experience their old space, which then they may have photos of, but never have documented in this way.
 
 [00:22:23] Adam:  
 And the tiniest way, it's that for me too, because depending on the detritus that's sitting on the shelves behind me, I can tell almost to the week of when what project I was working on.
@@ -341,7 +341,7 @@ In fact, perhaps the inventor of cinema, Edward Muybridge, shot some incredible 
 Right,
 
 [00:26:23] Adam:  
-all around the room. So you'd stand in this gallery and be looking at a vista of San Francisco.
+All around the room. So you'd stand in this gallery and be looking at a vista of San Francisco.
 
 [00:26:31] Norm:  
 Field of view.
@@ -350,7 +350,7 @@ Field of view.
 Yeah,
 
 [00:26:33] Eric Cheng:  
-field of view, and finally a way to display things that breaks borders. You know, that's the rectilinear framing that that we've been working with for so long. I mean, I think visual storytelling has almost always been framed. In theater, it's framed by
+Field of view, and finally a way to display things that breaks borders. You know, that's the rectilinear framing that that we've been working with for so long. I mean, I think visual storytelling has almost always been framed. In theater, it's framed by
 
 [00:26:48] Adam:  
 the proscenium.
@@ -389,13 +389,13 @@ I mean, it could be used to make that feeling for you know to give this person a
 Well, I mean,
 
 [00:30:04] Adam:  
-from a pipeline perspective,
+From a pipeline perspective,
 
 [00:30:06] Unknown speaker:  
 yeah, from a creative, from a creators'
 
 [00:30:08] Adam:  
-perspective, I'm not sure how much would be added.
+Perspective, I'm not sure how much would be added.
 
 [00:30:11] Joey Fameli:  
 There would have been a lot of wall.
@@ -422,7 +422,7 @@ Wow!
 I mean, because there was all a lot of new data. You having to stitch things together. You having to really media manage everything, and then on top of that, you're working with software that's you know relatively new or
 
 [00:32:05] Adam:  
-right. Editing itself requires a massive sort of dump into your head and wrapping your head around all this material, and then you're doing that at the same time as you're using technology that's brand new and some of it's buggy and not necessarily perfect.
+Right. Editing itself requires a massive sort of dump into your head and wrapping your head around all this material, and then you're doing that at the same time as you're using technology that's brand new and some of it's buggy and not necessarily perfect.
 
 [00:32:16] Joey Fameli:  
 Right. Yeah. I mean, just getting to the edit suite, I think, was the challenge. But once I got into Premiere, like it's it was familiar enough that I can cut. But then and then just going through you really have to watch it in headset, right? So it was it wasn't where I can edit, look at a little screen nope, that video is great, export. It was I'd edit a video and be like, all right, let's let's try this out.
@@ -452,7 +452,7 @@ I didn't realize that.
 And then like your computer monitor, like
 
 [00:33:08] Adam:  
-it's yeah, yeah. Of course,
+It's yeah, yeah. Of course,
 
 [00:33:09] Joey Fameli:  
 I've always relied on scopes to kind of tell me where whites were, where the lows were, and that helped. But like there was also little slight differences with the headsets and stuff. So just making sure that all was consistent across what to go in the Quest, and then there's a whole audio discussion that we can.
@@ -461,10 +461,10 @@ I've always relied on scopes to kind of tell me where whites were, where the low
 Oh my God! Right, audio is a whole separate thing because we're using 3D audio,
 
 [00:33:31] Joey Fameli:  
-and I'm not an audio guy. So
+And I'm not an audio guy. So
 
 [00:33:33] Eric Cheng:  
-neither am I. But I think one thing Joey said is really important. The previewing in headset is absolutely mandatory. You really just don't know what the piece is going to look like until it's viewed in headset. And I have seen creators create a piece of media and share it without ever having seen it in headset, and it just means that it's not targeting; it's not being made targeting headsets. It's made for other forms of 360 consumption. So, my feeling is that the editing process needs to be really tightly coupled with headset viewing.
+Neither am I. But I think one thing Joey said is really important. The previewing in headset is absolutely mandatory. You really just don't know what the piece is going to look like until it's viewed in headset. And I have seen creators create a piece of media and share it without ever having seen it in headset, and it just means that it's not targeting; it's not being made targeting headsets. It's made for other forms of 360 consumption. So, my feeling is that the editing process needs to be really tightly coupled with headset viewing.
 
 [00:34:05] Adam:  
 And for instance, I was looking at. I started looking at what was available on YouTube on the Oculus browser and the YouTube VR content, and one of the things I found was, you know, when you're looking at the YouTube content not in 360 VR but in the 2D where it's big and wide, there's an aspect to it where the contrast ratio and the super wide angle looks so compelling and kind of really beautiful. And then when you on a lot of them you click to the full 3D 360 and it craps the bed, right? You're way closer into it, and the resolution drops significantly, and it doesn't have that same compelling feeling. And again, it's dependent on going into the environment rather than looking at it from outside.
@@ -476,7 +476,7 @@ There was during production, going back to the picture-in-picture when we were s
 Right.
 
 [00:35:08] Joey Fameli:  
-just because of the way you're the way you're looking at that on a 2D surface. So we were overcompensating by like zooming in on the 16:9 camera way more than we should have because I knew at that point going into editing, like this is not gonna.
+Just because of the way you're the way you're looking at that on a 2D surface. So we were overcompensating by like zooming in on the 16:9 camera way more than we should have because I knew at that point going into editing, like this is not gonna.
 
 [00:35:21] Norm:  
 And so much of this almost analogous to the very early days of filmmaking because we were essentially like testing daily shots.
@@ -503,7 +503,7 @@ Yeah. There's a whole there's like second generation of the camera that that we 
 60, yeah,
 
 [00:36:12] Adam:  
-amazing.
+Amazing.
 
 [00:36:13] Joey Fameli:  
 Where's motion land now? Where are we at with there? Are people trying that?
@@ -542,7 +542,7 @@ Yeah, it's interesting. I've seen it done pretty effectively. I think it also de
 Right,
 
 [00:37:32] Eric Cheng:  
-it can feel a little bit off. Um, uh, yeah, and but I think this whole space moving cameras, it's there's a lot of debate in the industry about it. Because there hasn't been enough done. Everybody who's done moving camera shots understands how they feel about the stuff that they've shot, but they don't have a greater sense of what it means for storytelling in the medium itself, not yet.
+It can feel a little bit off. Um, uh, yeah, and but I think this whole space moving cameras, it's there's a lot of debate in the industry about it. Because there hasn't been enough done. Everybody who's done moving camera shots understands how they feel about the stuff that they've shot, but they don't have a greater sense of what it means for storytelling in the medium itself, not yet.
 
 [00:37:54] Adam:  
 So right now. I'd like to just ask the audience something, which is if you guys have specific questions about this process, these technologies, I'd love you guys to put them in the comments, and then we can come back in a month or two and answer some of these questions because we still have our own questions about this. Again, this is sort of brand new territory, and I like the idea of starting a dialogue because, as far as I'm concerned, I want to make a ton more of these.
@@ -620,7 +620,7 @@ Lighting matters a lot.
 What does
 
 [00:40:57] Norm:  
-lighting?
+Lighting?
 
 [00:40:57] Adam:  
 How so?
@@ -656,7 +656,7 @@ It's the same size sensor, it's an updated sensor, but it has dual native ISO, s
 Oh wow,
 
 [00:42:15] Eric Cheng:  
-which this one doesn't have.
+Which this one doesn't have.
 
 [00:42:18] Unknown speaker (Adam, Norm, or Eric Cheng):  
 Wow.
@@ -671,10 +671,10 @@ Yeah, there's so many of these little interesting lessons learned about, like yo
 Right
 
 [00:42:42] Norm:  
-like that as much
+Like that as much
 
 [00:42:43] Joey Fameli:  
-from a set design standpoint. You kind of want to throw some practicals up, but then once you get in headset, you realize that these are interacting with the lenses in different ways because maybe one blocked.
+From a set design standpoint. You kind of want to throw some practicals up, but then once you get in headset, you realize that these are interacting with the lenses in different ways because maybe one blocked.
 
 [00:42:52] Adam:  
 Fascinating.
@@ -767,7 +767,7 @@ It is, and the pace at which it's evolving is also staggering. I mean, it's so a
 Right.
 
 [00:48:52] Eric Cheng:  
-video, and then when it gets to 60 frames a second, that's going to be another challenge. And so that's a lot of what's happening in the headset is you know our headsets play back 5K, 5.7K video, and it and it makes a visible difference. And so we're right at that bar where people are starting to talk about the content and not the fact that they can look around.
+Video, and then when it gets to 60 frames a second, that's going to be another challenge. And so that's a lot of what's happening in the headset is you know our headsets play back 5K, 5.7K video, and it and it makes a visible difference. And so we're right at that bar where people are starting to talk about the content and not the fact that they can look around.
 
 [00:49:13] Adam:  
 Right, right, exactly.

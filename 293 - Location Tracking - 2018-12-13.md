@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:43] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:43] Will:  
 Hello, boys. Hello.
@@ -83,16 +83,16 @@ Well, and it seems like when we started doing favorite things years and years ag
 Yeah,
 
 [00:02:43] Will:  
-like here is the stuff that made me like brought joy to me in and. And in 2018, look, we all need all the joy we can find.
+Like here is the stuff that made me like brought joy to me in and. And in 2018, look, we all need all the joy we can find.
 
 [00:02:59] Adam:  
 Well, and so Bayard Winthrop, who runs American Giant, makers of the incredible hoodie and the hoodie I'm
 
 [00:03:06] Will:  
-wearing right now,
+Wearing right now,
 
 [00:03:07] Adam:  
-and now plaid shirts. They're making the first plaid shirts to be built in the United States since the '80s.
+And now plaid shirts. They're making the first plaid shirts to be built in the United States since the '80s.
 
 [00:03:07] Will:  
 Wow.
@@ -131,7 +131,7 @@ I did the ZOZOSUIT. Did you do the ZOZOSUIT?
 Oh, I've read about that
 
 [00:04:24] Adam:  
-one where you wear the dots.
+One where you wear the dots.
 
 [00:04:26] Will:  
 Oh, it's. Do
@@ -146,7 +146,7 @@ I did not. I did not let Gina take a photo.
 It's like
 
 [00:04:32] Will:  
-it was. It was. It was. There were unsightly bulges.
+It was. It was. It was. There were unsightly bulges.
 
 [00:04:37] Adam:  
 You bulgy mocap guy.
@@ -164,19 +164,19 @@ So the ZOZOSUIT is? It's a company that's I think out of out of Hong Kong, maybe
 QR codes, QR
 
 [00:05:06] Will:  
-codes, yeah, right, right. So it's it's something that you put the suit on and you like fit it over your over your thumbs and over your ankles and all this so that they can exactly measure your precise dimensions
+Codes, yeah, right, right. So it's it's something that you put the suit on and you like fit it over your over your thumbs and over your ankles and all this so that they can exactly measure your precise dimensions
 
 [00:05:06] Adam:  
-theoretically,
+Theoretically,
 
 [00:05:06] Will:  
-theoretically, and then you t pose in front of your phone on a little cardboard stand that they give you and you rotate at a slow rate.
+Theoretically, and then you t pose in front of your phone on a little cardboard stand that they give you and you rotate at a slow rate.
 
 [00:05:06] Adam:  
 Wow,
 
 [00:05:06] Will:  
-and they from that can tell like how big around your neck is.
+And they from that can tell like how big around your neck is.
 
 [00:05:31] Adam:  
 So I came across an article of someone who had it done.
@@ -194,13 +194,13 @@ Yeah,
 I’m
 
 [00:05:37] Norm:  
-and thinking about just the technology behind it, theoretically,
+And thinking about just the technology behind it, theoretically,
 
 [00:05:37] Unknown speaker:  
-should be doable,
+Should be doable,
 
 [00:05:37] Norm:  
-right? It's it should be, but the way you're measuring it is has to be calibrated for your basically your photography setup because the lens on your phone, the distance that you're taking the pictures from. I'm not even talking about light quality. That all factors into the calibration.
+Right? It's it should be, but the way you're measuring it is has to be calibrated for your basically your photography setup because the lens on your phone, the distance that you're taking the pictures from. I'm not even talking about light quality. That all factors into the calibration.
 
 [00:05:56] Will:  
 Okay, so the phone lens is pretty straightforward because you know I was using an iPhone X and everybody like they know what that is, right? Yeah. But I was really like I couldn't there. I have a relatively small San Francisco house, and there was only one spot in the house that I could get the right distance from it and still have room to rotate without knocking stuff off of walls.
@@ -221,7 +221,7 @@ And it's Often much less expensive than you think.
 No, and my son found this out. I gave him an old jacket a few years ago, and he was like, " It's too big for me." And I said, " Take it and get it tailored." And he's like, " I can't afford that." I'm like, " It's like $15 to get a jacket taken in,
 
 [00:07:11] Norm:  
-and it makes the world think about your favorite pair of shoes or your favorite shirt and why it's your favorite shirt. It's probably because it fits well and because you think you look good in it. That feeling is kind of priceless. And when you think like you can turn any shirt or any piece of clothing that you get off the rack and make it feel like that, the $15 is worth it.
+And it makes the world think about your favorite pair of shoes or your favorite shirt and why it's your favorite shirt. It's probably because it fits well and because you think you look good in it. That feeling is kind of priceless. And when you think like you can turn any shirt or any piece of clothing that you get off the rack and make it feel like that, the $15 is worth it.
 
 [00:07:29] Will:  
 Well, it's the same thing for shoes. There's a cobbler down just down the street from here. Again, this is one of the benefits of living in a big city. If you live in a smaller town, someplace you may not have quite accessible. Yeah, but but like I have a pair of shoes that I really love, and they had gotten damaged, and I took them down. He was like, " Yeah, okay, it'll be like three days, and it's going to be $15 to fix what was a $200 pair of shoes.
@@ -245,7 +245,7 @@ Awesome.
 Yeah. And it's not a type of service that needs the same type of disruption that you know two two day prime delivery has done. Like you can go down if you live in the big town. Like understandably, not every city will have a cobbler or tailor within walking distance. But
 
 [00:08:24] Adam:  
-but if you are also if you're considering, listen, it’s not a good thing. Getting your stuff in a couple of days is awesome. Getting your stuff overnight is awesome. I totally get that, and we're all addicted to the services that deliver the things. But there's also a really important part of society that is a city and places that you can go to get stuff that is built by people you meet and talk to specifically to fit your body and your life. And those are I place a high value on those and try and give those folks my business because they have to run a business. They have to pay their rent. Pay their people, and it's not cheap, and it's not easy. Especially when you know it's like I had friends with a furniture store, and they had to close it because their furniture store was a place where people went to look at stuff that they then went and ordered online. So all they were was an, as an avatar warehouse. The
+But if you are also if you're considering, listen, it’s not a good thing. Getting your stuff in a couple of days is awesome. Getting your stuff overnight is awesome. I totally get that, and we're all addicted to the services that deliver the things. But there's also a really important part of society that is a city and places that you can go to get stuff that is built by people you meet and talk to specifically to fit your body and your life. And those are I place a high value on those and try and give those folks my business because they have to run a business. They have to pay their rent. Pay their people, and it's not cheap, and it's not easy. Especially when you know it's like I had friends with a furniture store, and they had to close it because their furniture store was a place where people went to look at stuff that they then went and ordered online. So all they were was an, as an avatar warehouse. The
 
 [00:08:24] Will:  
 Yeah.
@@ -254,7 +254,7 @@ Yeah.
 A showroom.
 
 [00:09:19] Will:  
-the place that makes the dining room chairs that I've had for 20 years and that I love in central Virginia has been making furniture for 200 years, and they recently had the hey, I think we're going to go out of business scare, and luckily somebody who is a fan of their furniture was like, well, we'll give you x number of dollars to keep you going so you can figure this out and solve your short term cash flow problem. Like holy, I mean, thank you. A if I get a bigger table, it'd be really useful. But also, yeah, support your small businesses.
+The place that makes the dining room chairs that I've had for 20 years and that I love in central Virginia has been making furniture for 200 years, and they recently had the hey, I think we're going to go out of business scare, and luckily somebody who is a fan of their furniture was like, well, we'll give you x number of dollars to keep you going so you can figure this out and solve your short term cash flow problem. Like holy, I mean, thank you. A if I get a bigger table, it'd be really useful. But also, yeah, support your small businesses.
 
 [00:09:50] Adam:  
 Exactly.
@@ -281,7 +281,7 @@ Whoa! But you also remember we used to see that guy with like six cell phones in
 Yeah.
 
 [00:10:36] Will:  
-just jammed up in a thing, and he would sit there for like five minutes and hook it up to a computer and then he would move on to the next spot, and that was just one of his stops.
+Just jammed up in a thing, and he would sit there for like five minutes and hook it up to a computer and then he would move on to the next spot, and that was just one of his stops.
 
 [00:11:04] Norm:  
 You just created a great movie plot point, a spy thriller device, plot device,
@@ -290,7 +290,7 @@ You just created a great movie plot point, a spy thriller device, plot device,
 Which is?
 
 [00:11:04] Norm:  
-where the you know the agency can track the person who's blocking the signals. Because it's easy to say, let's go look at the you know ping the marketing signals, and now you can find out who lives there. Because that’s real, that’s scary.
+Where the you know the agency can track the person who's blocking the signals. Because it's easy to say, let's go look at the you know ping the marketing signals, and now you can find out who lives there. Because that’s real, that’s scary.
 
 [00:11:20] Adam:  
 Oh no, what they went through to find him was really significant. Now I'm fascinated by this technology because there's a William Gibson book. I think it's in Spook Country.
@@ -329,7 +329,7 @@ I know I can't even import the things that do that. But it's not to say that the
 That’s true.
 
 [00:12:03] Adam:  
-and they could turn their store into a Faraday cage.
+And they could turn their store into a Faraday cage.
 
 [00:12:20] Norm:  
 That's right. I was thinking about that because, you is there a market for tiny Faraday cages for your car to put your phone in so that your location isn't pinged nonstop?
@@ -344,7 +344,7 @@ This is from the New York Times.
 It was a New York Times article.
 
 [00:12:50] Adam:  
-yeah, and I thought about lining well, what if you had a purse and you just lined it in brass screen so that your phone wouldn't get any signal?
+Yeah, and I thought about lining well, what if you had a purse and you just lined it in brass screen so that your phone wouldn't get any signal?
 
 [00:12:57] Will:  
 Somebody texts you what? How do you get the text?
@@ -362,7 +362,7 @@ You're not giving them constant updated data about where you are.
 You could
 
 [00:12:59] Adam:  
-whenever you're not using the phone, it’s not telling you.
+Whenever you're not using the phone, it’s not telling you.
 
 [00:13:06] Norm:  
 And it's not requiring you to go into the software and trust the software to actually turn the services back off and on.
@@ -374,13 +374,13 @@ Yeah, that that I don't trust.
 The other thing that came out about that was the facial recognition. There's a growing movement about of being aware of how facial recognition is being used and
 
 [00:13:23] Adam:  
-and misused
+And misused
 
 [00:13:24] Will:  
-and misused. Like one of the things that I saw the other day is a Nest doorbell, smart doorbell with a camera on it that actually, if you pay for their cloud service, will do face recognition on you. And
+And misused. Like one of the things that I saw the other day is a Nest doorbell, smart doorbell with a camera on it that actually, if you pay for their cloud service, will do face recognition on you. And
 
 [00:13:35] Adam:  
-what happens to that data?
+What happens to that data?
 
 [00:13:37] Will:  
 Well, I mean, look, that's a whole other thing. But it's like that's a positive thing because then it doesn't give you false positives if your kid comes to the door. It only does it when the FedEx guy shows up.
@@ -398,7 +398,7 @@ Or we just become juggalos. [unclear: Because the the juggling posse / Because t
 Does it really?
 
 [00:14:08] Adam:  
-it does
+It does
 
 [00:14:08] Norm:  
 The white paint?
@@ -419,10 +419,10 @@ Yeah. Yeah, turns out the juggalo is the most consistently successful at foiling
 To all. on the flip side that you've seen those computer generated human images where like you can't tell that this photo of a person was 100%
 
 [00:14:21] Adam:  
-manufactured
+Manufactured
 
 [00:14:21] Norm:  
-manufactured by computer from a database so is is it impossible for to make a juggalo face then
+Manufactured by computer from a database so is is it impossible for to make a juggalo face then
 
 [00:14:34] Adam:  
 Oh no no no no no well here's the other aspect of this is it's easy to feel a little like oh my god they're coming for me but I really appreciate that paper of record like the Times is writing a deep dive into this we are right now as a society and culture across the world having this discussion is this a value to have me being tracked like this and the Paper and the reporters are really writing about it in a way that I find is engendering a public debate. The question is, how much do you sign over, and how clear is what you're signing over when you're in the process of doing it? These are the questions that we need to ask and to decide on what is our value.
@@ -440,7 +440,7 @@ So Mozilla, full disclosure: Mozilla asked me to help with this, but they did th
 Yeah,
 
 [00:15:36] Will:  
-and I'll be tweeting about it on. Thursday, which is probably when this is going up, or tomorrow, I would guess.
+And I'll be tweeting about it on. Thursday, which is probably when this is going up, or tomorrow, I would guess.
 
 [00:15:58] Norm:  
 As soon as possible.
@@ -449,7 +449,7 @@ As soon as possible.
 As soon as possible. Okay. So, but it's it's they went down a ton of different, even down to like kids' toys, because there's a lot of smart toys that are connected in ways that you don't you don't think about
 
 [00:16:12] Adam:  
-the toy the vulnerability of kids' toys is terrifying. They every single kids' toy is a goddamn Trojan horse to your house.
+The toy the vulnerability of kids' toys is terrifying. They every single kids' toy is a goddamn Trojan horse to your house.
 
 [00:16:12] Will:  
 Not all of them.
@@ -485,10 +485,10 @@ Have you guys seen the Infinity War and or I'm sorry, Avengers Endgame trailer t
 Oh, you don't
 
 [00:18:37] Norm:  
-watch them anymore. I am
+Watch them anymore. I am
 
 [00:18:38] Adam:  
-staying away from it as well.
+Staying away from it as well.
 
 [00:18:38] Unknown speaker:  
 Wow.
@@ -500,7 +500,7 @@ So, but here's what my son said. Have you seen it? And I go, okay, let me guess.
 So yeah. So the one thing that I saw was the memes about Hawkeye being really sad and pissed, and I love how that character has come full circle. Because remember when Avengers one the first trailer came out and it closed with that that shot the like orbital shot around the heroes, the six heroes standing away in a circle facing out, and everybody's like, " Oh man, it's it's the Hulk and it's Captain America, it's Iron Man, it's and it's the God of of hammers and and then all of a sudden it's like, oh, it's a girl with a gun and a bow and arrow guy, what what the hell? And now and now we are setting up the bow and arrow man
 
 [00:19:32] Adam:  
-and Hawkeye.
+And Hawkeye.
 
 [00:19:33] Will:  
 Yeah, the bow and arrow man's going to save the universe, man.
@@ -542,7 +542,7 @@ And the trailers are magnificent.
 Oh yeah,
 
 [00:20:04] Adam:  
-looks visually incredible.
+Looks visually incredible.
 
 [00:20:07] Will:  
 It looks like the most exciting animation I've seen in a long time. Like the stuff that they're doing with stretching, like the there was a there's a great talk on I think the first season Simpsons DVDs with Al Jean and Groening and some of the people who did the work on those early seasons where they had talked about sending the animation off to Asia to be done and being really upset when they got it back and all the characters limbs were all stretchy like a Betty Boop cartoon.
@@ -605,7 +605,7 @@ That movie's very good.
 No,
 
 [00:22:22] Adam:  
-it turns out Chris McQuarrie he can make a movie. I watched my wife and I watched it twice, yeah, and that never happens.
+It turns out Chris McQuarrie he can make a movie. I watched my wife and I watched it twice, yeah, and that never happens.
 
 [00:22:28] Will:  
 No, it well, like Henry Cavill's mustache is just,
@@ -617,10 +617,10 @@ Dude, and I just never get tired of watching him cock his arms.
 Yeah, it's
 
 [00:22:37] Norm:  
-like thirty
+Like thirty
 
 [00:22:38] Will:  
-style boxing.
+Style boxing.
 
 [00:22:39] Norm:  
 Yeah.
@@ -635,13 +635,13 @@ I think if you watch Man from Uncle and he was in that,
 Oh, right.
 
 [00:22:50] Adam:  
-which I have not seen,
+Which I have not seen,
 
 [00:22:51] Unknown speaker:  
 Oh,
 
 [00:22:51] Norm:  
-very good. It's the Guy Ritchie movie based on the TV show, of course.
+Very good. It's the Guy Ritchie movie based on the TV show, of course.
 
 [00:22:51] Adam:  
 It's good.
@@ -659,13 +659,13 @@ He's wry.
 He's wry. He knows the joke that the scene needs. He's playing to it, and yet continually being dangerous and scary, like a good,
 
 [00:23:32] Will:  
-very scary,
+Very scary,
 
 [00:23:32] Adam:  
-confusing, scary guy. I'm not going to say he's a villain because it's
+Confusing, scary guy. I'm not going to say he's a villain because it's
 
 [00:23:36] Will:  
-unclear.
+Unclear.
 
 [00:23:36] Adam:  
 It's unclear. Yeah.
@@ -716,7 +716,7 @@ The Brad Bird one is going to be like an in betweener.
 Yeah, it sets up one or two of the characters. It
 
 [00:24:46] Will:  
-brings well. It introduces. Simon Pegg and Jeremy Renner, right?
+Brings well. It introduces. Simon Pegg and Jeremy Renner, right?
 
 [00:24:50] Norm:  
 Yeah, Simon Pegg was in the third one.
@@ -740,10 +740,10 @@ Yeah, I know. I know how you feel.
 I am a student of the impossible. If you ever say that to someone at a party, I think they're in their right to punch you in the face, or
 
 [00:25:05] Will:  
-just walk away. Only
+Just walk away. Only
 
 [00:25:06] Norm:  
-amongst friends on a podcast.
+Amongst friends on a podcast.
 
 [00:25:07] Will:  
 Yeah, yeah.
@@ -791,7 +791,7 @@ Like I'll just say, for example, Bruce Willis is in the audience, and they bring
 Well, that's weird,
 
 [00:26:00] Norm:  
-and, you know, riff with him.
+And, you know, riff with him.
 
 [00:26:00] Adam:  
 Wow.
@@ -866,7 +866,7 @@ Yeah, it's really good.
 Fabulous. I have been. I've spent the last couple of weeks in fervid pre-production on a new show that I'm working on for the Science Channel. I can't tell you much more about it than that, but I will say the production team is firing on every cylinder, and we are bringing in some some some guests on this show that are pretty amazing, and it's working. Like people are having time to come participate and come play, and I'm really looking forward to reveal more details about this show. And of course, MythBusters Junior, which I shot this summer with six amazing new MythBusters. These kids airs on Wednesday, January 2, nine p.m. on the Science Channel. Please watch for it. Please watch it. It is such a beautiful show. The first episode is duct tape tires and duct tape parachute. The duct tape tires were inspired by an article on Jalopnik, and parachute came from one of my producers, Jax Marker. I thought we were all done with duct tape. I thought we'd done everything you could possibly do with duct tape, and the kids tested two brand new things to an incredible effect. Wait,
 
 [00:27:59] Will:  
-did you throw the kids out of an airplane with a duct tape parachute?
+Did you throw the kids out of an airplane with a duct tape parachute?
 
 [00:28:02] Adam:  
 Probably not.
@@ -905,7 +905,7 @@ Which it turns out that I am. Yeah. No, it's awesome.
 Everything is legal
 
 [00:28:16] Adam:  
-on the Alameda runway.
+On the Alameda runway.
 
 [00:28:18] Unknown speaker:  
 Wow.

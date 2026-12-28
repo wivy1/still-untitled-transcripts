@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:03] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:04] Adam:  
 Hey, happy New Year!
@@ -29,13 +29,13 @@ This is the first. This is the first podcast of 2020.
 It is,
 
 [00:00:11] Adam:  
-yeah,
+Yeah,
 
 [00:00:11] Norm:  
 Absolutely is, and
 
 [00:00:13] Will:  
-the new decade.
+The new decade.
 
 [00:00:14] Norm:  
 Wow, we haven't seen each other for maybe. Two weeks.
@@ -71,7 +71,7 @@ That's awesome.
 Yeah, like we did. We did a thing this year because like that lost week between Christmas and New Year's,
 
 [00:00:38] Adam:  
-the longest Sunday of the year.
+The longest Sunday of the year.
 
 [00:00:40] Will:  
 Yeah, I was just like, yeah, you know what? Let's have apple pie for breakfast.
@@ -239,13 +239,13 @@ There is a guy in Noe that does that basically just sticks a bazillion stuffed a
 Oh, wow.
 
 [00:03:26] Will:  
-and it's really cool. It's like very cool if you are 10. It's you look at it and you’re like, oh man,
+And it's really cool. It's like very cool if you are 10. It's you look at it and you’re like, oh man,
 
 [00:03:32] Norm:  
-where do they store that stuff? I
+Where do they store that stuff? I
 
 [00:03:34] Will:  
-he said he has multiple storage units. There was a story in the Chronicle about him a few years ago.
+He said he has multiple storage units. There was a story in the Chronicle about him a few years ago.
 
 [00:03:37] Will:  
 How we found out about it, yeah. But it was it just looked like a nightmare to set up and take down. I was just looking. I was like, this is like a solid 10 days of work. It looks like
@@ -266,7 +266,7 @@ That's the way. Did you saw? Do you know that they make addressable? Christmas t
 I do. Matt Haughey was tweeting
 
 [00:04:00] Will:  
-about Matt
+About Matt
 
 [00:04:01] Adam:  
 Haughey and Wave were tweeting about them.
@@ -281,7 +281,7 @@ So apparently, you put the string on your tree, and then you turn it on, and you
 Well, so
 
 [00:04:15] Adam:  
-and then animate shit across the front of your tree.
+And then animate shit across the front of your tree.
 
 [00:04:18] Will:  
 We talked about it on TechPod a couple weeks ago. They, yeah, they, you hold the phone up and it addresses each one individually,
@@ -323,7 +323,7 @@ That’s nifty. I'm curious about those. I’m light curious.
 I was going to say, there's a guy in the well. They've reduced in price dramatically each year they've been out so far. So like next year or the year after, they'll be affordable for more people. Well,
 
 [00:04:59] Adam:  
-then the question is, can you use them for cosplay?
+Then the question is, can you use them for cosplay?
 
 [00:05:02] Will:  
 Oh, I think absolutely right.
@@ -338,10 +338,10 @@ There, there's a guy in the back of the valley where I live in Pacifica that doe
 Wait, so he's broadcasting? He's
 
 [00:05:25] Will:  
-broadcasting on a low wattage AM station
+Broadcasting on a low wattage AM station
 
 [00:05:29] Norm:  
-as you're driving by.
+As you're driving by.
 
 [00:05:30] Will:  
 Okay. Well, you pull out in front and you turn on your car radio and get out of the car?
@@ -380,7 +380,7 @@ So you waited 30 minutes.
 I waited about about 30 minutes. Yeah,
 
 [00:06:24] Norm:  
-you're not. Are you freaking out on the inside?
+You're not. Are you freaking out on the inside?
 
 [00:06:27] Adam:  
 I'm not freaking out. Here's the thing:
@@ -395,7 +395,7 @@ it's just an object. Nobody's health is in danger. I have old dogs, and my kids 
 It seems like a low percentage car. That has to be a
 
 [00:07:01] Adam:  
-fairly rare item. I don’t know whether that means there’s 10 or 50 here, or
+Fairly rare item. I don’t know whether that means there’s 10 or 50 here, or
 
 [00:07:06] Will:  
 like 200, or
@@ -407,7 +407,7 @@ like 200, or
 Yeah,
 
 [00:07:25] Adam:  
-because this isn't a huge community. These are fairly rare pieces. And as I was typing this up, I had just gotten to the end of the first tweet, and I was adding to the second tweet to the tweet thread
+Because this isn't a huge community. These are fairly rare pieces. And as I was typing this up, I had just gotten to the end of the first tweet, and I was adding to the second tweet to the tweet thread
 
 [00:07:37] Will:  
 Building the storm.
@@ -419,7 +419,7 @@ When my doorbell rang.
 Yeah,
 
 [00:07:39] Adam:  
-and it was Officer Hernandez from the southern part of San Francisco telling me that they had found my Land Cruiser.
+And it was Officer Hernandez from the southern part of San Francisco telling me that they had found my Land Cruiser.
 
 [00:07:46] Will:  
 Wow! Wow!
@@ -440,7 +440,7 @@ I didn't know this.
 There are some little little
 
 [00:08:07] Norm:  
-park adjacent.
+Park adjacent.
 
 [00:08:07] Adam:  
 What's that?
@@ -467,13 +467,13 @@ Yeah, so there's another over near the Presidio, and this one is off of Diamond 
 Oh.
 
 [00:08:27] Adam:  
-off a little lane called Poppy Lane, and Poppy Lane is paved for about its first 200 feet, and then it's about a half mile long and ends up in one of those no man's land hills that's behind all the buildings.
+Off a little lane called Poppy Lane, and Poppy Lane is paved for about its first 200 feet, and then it's about a half mile long and ends up in one of those no man's land hills that's behind all the buildings.
 
 [00:08:39] Will:  
 Okay,
 
 [00:08:39] Adam:  
-and they had driven my cruiser up there and gotten it stuck at about a 30 degree angle in the mud.
+And they had driven my cruiser up there and gotten it stuck at about a 30 degree angle in the mud.
 
 [00:08:46] Will:  
 It was. It had rained a lot,
@@ -563,7 +563,7 @@ Yeah.
 And these guys were actually
 
 [00:12:15] Will:  
-that's the title of your second book, pulling heavy things out of weird places.
+That's the title of your second book, pulling heavy things out of weird places.
 
 [00:12:18] Adam:  
 I will tell you, like they were really nervous about pulling it because it was leaning towards someone’s fence.
@@ -581,13 +581,13 @@ Come back out and build a fence the next day if it doesn't work out.
 Well, they did. They did have to repair the fences
 
 [00:12:50] Norm:  
-of moving a couch down the stairs. Right. Everyone has their opinion on the best way to do it, and
+Of moving a couch down the stairs. Right. Everyone has their opinion on the best way to do it, and
 
 [00:12:55] Adam:  
 Oh, you know that it's an unsolvable problem. Still,
 
 [00:12:58] Norm:  
-what do you mean unsolvable?
+What do you mean unsolvable?
 
 [00:12:59] Adam:  
 Well, so mathematically, if you want to reduce the couch problem, which is an irregular object moving around a corner in a confined space. There is still not yet, and I think Matt Parker from Numberphile visiting San Francisco again soon. So I'll have to double check with him. But I think there is still not yet a definitive proof for N shape to get around X corner, Y corner. To that, yes, it's possible or not possible. It is a way thornier problem than you think it is. The couch down the hall, couch up the stairs.
@@ -623,7 +623,7 @@ Hey, I saw a couple of pieces of entertainment this
 Oh, yes.
 
 [00:14:00] Adam:  
-over the holidays. I went and saw Hamilton again.
+Over the holidays. I went and saw Hamilton again.
 
 [00:14:03] Will:  
 Hey, me too.
@@ -635,7 +635,7 @@ You did?
 Yes, last Thursday,
 
 [00:14:05] Adam:  
-and you did too.
+And you did too.
 
 [00:14:06] Will:  
 I just saw it for the first time.
@@ -644,7 +644,7 @@ I just saw it for the first time.
 Amazing
 
 [00:14:07] Will:  
-on Sunday.
+On Sunday.
 
 [00:14:08] Adam:  
 So we all saw the same company.
@@ -707,7 +707,7 @@ So you got to see it for your first time,
 Very first time.
 
 [00:15:35] Adam:  
-and you are familiar with the libretto.
+And you are familiar with the libretto.
 
 [00:15:37] Will:  
 I have listened to the original cast recording. I don't know Spotify would probably tell you at least hundreds, maybe thousands of times.
@@ -725,7 +725,7 @@ Well, and there is one part of the libretto that's not in the cast recording, wh
 Yeah, the letter that's. That she reads him
 
 [00:16:14] Will:  
-well, and there is also a part. I think at the very end, there is a spoken word part at the very end when Hamilton is talking when he's. I think it's. I think it's maybe his duel letter. I don’t think it’s in the cast recording either.
+Well, and there is also a part. I think at the very end, there is a spoken word part at the very end when Hamilton is talking when he's. I think it's. I think it's maybe his duel letter. I don’t think it’s in the cast recording either.
 
 [00:16:29] Norm:  
 I am not there.
@@ -740,7 +740,7 @@ Yeah, yeah, but seeing like I had listened to the libretto thousands of times be
 Pouring drinks when he has one last drink. Yeah, all that stuff,
 
 [00:16:48] Adam:  
-but nothing prepared me for how beautiful Hurricane is as a piece of choreography with the two circles moving in opposition to each other and the dancers. So, this is my third time seeing it on stage. We started paying attention to only the dancers.
+But nothing prepared me for how beautiful Hurricane is as a piece of choreography with the two circles moving in opposition to each other and the dancers. So, this is my third time seeing it on stage. We started paying attention to only the dancers.
 
 [00:17:02] Will:  
 Well, I mean, that's there is so much,
@@ -779,10 +779,10 @@ It's an uncomfortable titter from the audience.
 I got to we got to go backstage when we saw it so I got to hold King George's crown,
 
 [00:17:56] Will:  
-ooh,
+Ooh,
 
 [00:17:56] Adam:  
-which apparently all the crowns of all the different shows are all a little bit different.
+Which apparently all the crowns of all the different shows are all a little bit different.
 
 [00:18:02] Norm:  
 Oh, how's that strapped in? Because it looks very heavy.
@@ -818,7 +818,7 @@ There's so much cool work happening in everything from like those tea lights tha
 Yeah,
 
 [00:18:51] Will:  
-on up to the yeah, it's bonkers. So this is
+On up to the yeah, it's bonkers. So this is
 
 [00:18:54] Norm:  
 a flame.
@@ -839,10 +839,10 @@ It looks. No, it's not a flame. But so I I have some of these. They're big, like
 incredibly convincing,
 
 [00:19:21] Norm:  
-it feels
+It feels
 
 [00:19:21] Adam:  
-super convincing. And this is worth a larger conversation later on. But like for my entire life, the joke has been that cheap crap comes from China, and frankly, you know the fact that that flame bulb runs for a week like a super efficient circuit on something that doesn't have to be because it's running off of house power. Like the joke about Chinesium products is is becoming more and more moot as things get better. And the iterations of fake candles have been fantastic. We have hundreds of them in the house and use them for all sorts of parties.
+Super convincing. And this is worth a larger conversation later on. But like for my entire life, the joke has been that cheap crap comes from China, and frankly, you know the fact that that flame bulb runs for a week like a super efficient circuit on something that doesn't have to be because it's running off of house power. Like the joke about Chinesium products is is becoming more and more moot as things get better. And the iterations of fake candles have been fantastic. We have hundreds of them in the house and use them for all sorts of parties.
 
 [00:19:53] Will:  
 Yeah, I need the remote control ones. It turns out because you know those little tiny switches, it's just your fingers get really tired turning them on and off.
@@ -854,7 +854,7 @@ Lazy bastard. I also saw Uncut Gems.
 Oh, Adam Sandler is Oscar
 
 [00:20:08] Will:  
-latest one from the Sandler verse.
+Latest one from the Sandler verse.
 
 [00:20:09] Adam:  
 So it's not the Sandler verse. It is. This is his. If he doesn't get an Oscar nomination for this, there's no justice because it's an unbelievable lifetime performance what he does in this film, and it's super. Basically, I love the movie. You should go see it. I never want to sit through it again.
@@ -881,7 +881,7 @@ New York diamond district, 47th Street.
 Yep,
 
 [00:21:01] Norm:  
-con some people.
+Con some people.
 
 [00:21:02] Adam:  
 Well, he's over leveraged.
@@ -890,7 +890,7 @@ Well, he's over leveraged.
 Okay,
 
 [00:21:04] Adam:  
-it's not a con until you don't pay ever.
+It's not a con until you don't pay ever.
 
 [00:21:07] Will:  
 Right,
@@ -908,13 +908,13 @@ All of the above. Also, basketball player Kevin Garnett,
 Yeah,
 
 [00:21:22] Adam:  
-has a significant cameo as one of the main characters and plot drivers, and he's amazing.
+Has a significant cameo as one of the main characters and plot drivers, and he's amazing.
 
 [00:21:28] Will:  
 Wow,
 
 [00:21:28] Adam:  
-he's I mean, plus apparently a lot of these scenes were workshopped and improvised, as well as being scripted. So they had ins and outs, but like for apparently for KG for some of those scenes, and again, I'm I haven't read deeply into this, so I could be wrong. This is how it was reported to me. They told them what the goal was of the scene, and they workshopped a bunch of different ways through it. Kevin Garnett is incredible, so it's super amazing film. The Safdie brothers directed it. Really worth seeing.
+He's I mean, plus apparently a lot of these scenes were workshopped and improvised, as well as being scripted. So they had ins and outs, but like for apparently for KG for some of those scenes, and again, I'm I haven't read deeply into this, so I could be wrong. This is how it was reported to me. They told them what the goal was of the scene, and they workshopped a bunch of different ways through it. Kevin Garnett is incredible, so it's super amazing film. The Safdie brothers directed it. Really worth seeing.
 
 [00:21:58] Will:  
 I watched Jojo Rabbit.
@@ -935,7 +935,7 @@ Yeah, and it's probably Taika Waititi's most serious film, even though
 I mean I don't think that's hard to say
 
 [00:22:23] Norm:  
-well, yes, because of the subject matter.
+Well, yes, because of the subject matter.
 
 [00:22:25] Will:  
 Well, but also because of his other films, are Hunt for the Wilderpeople and What We Do in the Shadows, and yeah.
@@ -1064,7 +1064,7 @@ I know he looked at me like it was my fault.
 And. What
 
 [00:24:26] Will:  
-was her first movie,
+Was her first movie,
 
 [00:24:27] Norm:  
 Lady Bird?
@@ -1073,10 +1073,10 @@ Lady Bird?
 Okay,
 
 [00:24:28] Norm:  
-so it's still with
+So it's still with
 
 [00:24:30] Adam:  
-and she wrote Frances Ha.
+And she wrote Frances Ha.
 
 [00:24:31] Norm:  
 She did.
@@ -1118,13 +1118,13 @@ The love between sisters, mother and daughters, friends, neighbors. So much of i
 No, I, I
 
 [00:25:35] Norm:  
-even in their fights.
+Even in their fights.
 
 [00:25:36] Adam:  
 Agreed, agreed. The performances are across the board incredible. The actress that plays the woman that ends up
 
 [00:25:46] Norm:  
-marrying Laurie,
+Marrying Laurie,
 
 [00:25:47] Adam:  
 Yeah,
@@ -1133,7 +1133,7 @@ Yeah,
 So Amy.
 
 [00:25:48] Adam:  
-the one from Midsommar.
+The one from Midsommar.
 
 [00:25:49] Norm:  
 Yes, that's Florence Pugh.
@@ -1166,7 +1166,7 @@ Oh my god,
 Chris Cooper.
 
 [00:26:12] Norm:  
-heartbreaking.
+Heartbreaking.
 
 [00:26:12] Adam:  
 Yes.
@@ -1175,10 +1175,10 @@ Yes.
 So
 
 [00:26:14] Adam:  
-and Timothée Chalamet, this decade's it boy. I mean, come on, really? I mean, he's definitely
+And Timothée Chalamet, this decade's it boy. I mean, come on, really? I mean, he's definitely
 
 [00:26:21] Norm:  
-well. They were
+Well. They were
 
 [00:26:21] Will:  
 That’s who’s right, yeah.
@@ -1187,10 +1187,10 @@ That’s who’s right, yeah.
 The chemistry that the chemistry's with
 
 [00:26:24] Norm:  
-with all. Yeah, it's
+With all. Yeah, it's
 
 [00:26:25] Adam:  
-he's surpassingly charismatic. Every bit deserved to be the it guy because he's incredible. And I watched the King.
+He's surpassingly charismatic. Every bit deserved to be the it guy because he's incredible. And I watched the King.
 
 [00:26:31] Norm:  
 Oh, okay.
@@ -1202,7 +1202,7 @@ His Netflix show that's basically Henry the Fifth without the iambic pentameter.
 Okay,
 
 [00:26:36] Adam:  
-really worth seeing. Actually, great. Joel Edgerton plays Falstaff.
+Really worth seeing. Actually, great. Joel Edgerton plays Falstaff.
 
 [00:26:42] Will:  
 Okay, okay, I'm into this.
@@ -1265,13 +1265,13 @@ I'm gonna follow this up with a film.
 Sam Mendes,
 
 [00:28:06] Adam:  
-who did the last two Bond films, right?
+Who did the last two Bond films, right?
 
 [00:28:08] Will:  
 Yes, he did. No, he did Casino Royale, and
 
 [00:28:11] Adam:  
-no, he did not do Casino Royale.
+No, he did not do Casino Royale.
 
 [00:28:12] Norm:  
 He did Spectre and Skyfall.
@@ -1280,16 +1280,16 @@ He did Spectre and Skyfall.
 Oh, that's right. I'm sorry. Yes,
 
 [00:28:14] Norm:  
-and this is him reuniting with Roger Deakins, who also DP’d Skyfall,
+And this is him reuniting with Roger Deakins, who also DP’d Skyfall,
 
 [00:28:20] Will:  
 And a million [unclear: fans].
 
 [00:28:21] Norm:  
-and the Coen Brothers, and
+And the Coen Brothers, and
 
 [00:28:23] Adam:  
-am I correct that it's supposed to be one continuous shot?
+Am I correct that it's supposed to be one continuous shot?
 
 [00:28:25] Norm:  
 And that is the conceit of this piece of filmmaking.
@@ -1307,7 +1307,7 @@ Dude, Wonder Woman did that in like two minutes.
 Well, geographically,
 
 [00:28:54] Adam:  
-there's a lot of versions of this movie that last 90 seconds.
+There's a lot of versions of this movie that last 90 seconds.
 
 [00:28:56] Will:  
 Yeah, I was gonna say.
@@ -1325,7 +1325,7 @@ And I don't necessarily think it's my favorite film of the year, but if the awar
 Oh.
 
 [00:29:21] Norm:  
-because if you know that going in, and I'm sure plenty people go in not knowing it, and they don't even think about it. It's like, oh wow, why am I feeling exhausted?
+Because if you know that going in, and I'm sure plenty people go in not knowing it, and they don't even think about it. It's like, oh wow, why am I feeling exhausted?
 
 [00:29:28] Will:  
 Well, You're just tense.
@@ -1343,7 +1343,7 @@ You're looking for the time.
 Yeah, you're looking for the fades,
 
 [00:29:41] Norm:  
-and there are many times where it's completely seamless,
+And there are many times where it's completely seamless,
 
 [00:29:44] Adam:  
 Right?
@@ -1367,7 +1367,7 @@ But you can kind of tell the energy is slightly different
 Ooh.
 
 [00:30:23] Norm:  
-because it's a different take, or because they've. you know.
+Because it's a different take, or because they've. you know.
 
 [00:30:26] Adam:  
 You should be able to gloss over that with ADR and stuff like that, shouldn't you?
@@ -1376,7 +1376,7 @@ You should be able to gloss over that with ADR and stuff like that, shouldn't yo
 You should, but you can even the
 
 [00:30:32] Adam:  
-speaking like I know how to direct a film. I have no idea,
+Speaking like I know how to direct a film. I have no idea,
 
 [00:30:35] Will:  
 Adam Savage. I'm Joe Director.
@@ -1388,7 +1388,7 @@ Shows how tough that this
 Yeah yeah
 
 [00:30:38] Norm:  
-this attempt is, and they do. There's a trick here and there, like I will. It's not a spoiler to say like not the whole thing doesn't happen in two hours. There is one cut in the middle that they achieve with a blackout.
+This attempt is, and they do. There's a trick here and there, like I will. It's not a spoiler to say like not the whole thing doesn't happen in two hours. There is one cut in the middle that they achieve with a blackout.
 
 [00:30:52] Adam:  
 Yeah. Okay.
@@ -1418,10 +1418,10 @@ But Will is bringing up something. Walter Murch has a theory about editing, and 
 Well, it's like old Steve Martin comedy, or you know, where he
 
 [00:32:18] Adam:  
-just he just doesn't give you
+Just he just doesn't give you
 
 [00:32:19] Will:  
-any time to laugh and keeps hammering jokes at you until you're just like ah.
+Any time to laugh and keeps hammering jokes at you until you're just like ah.
 
 [00:32:23] Norm:  
 And some of that I think is done very intentionally. I mean, they had the screenwriter. I think Sam Mendes wrote it with a co-writer, but they had to keep it moving forward. Like the whole movie has continued moving forward.
@@ -1496,7 +1496,7 @@ Sure, except that in every scene they seem like parodies of what a 15 year old t
 It's. I'm curious whether that's a studio note or director note because it was directed by a woman. Like,
 
 [00:35:33] Adam:  
-yeah, listen I'm only saying my impression of it from my point of view. I just found it kind of shocking that I was 30 minutes into the movie before I got into someone wearing anything but lingerie.
+Yeah, listen I'm only saying my impression of it from my point of view. I just found it kind of shocking that I was 30 minutes into the movie before I got into someone wearing anything but lingerie.
 
 [00:35:45] Will:  
 I haven't seen it yet, so.
@@ -1508,7 +1508,7 @@ But it'll be very soon.
 Yeah, I’ll be, I don’t know what I'm doing this afternoon. I saw Once Upon a Time in Hollywood. Finally,
 
 [00:35:55] Adam:  
-ah, yeah. How did you like it?
+Ah, yeah. How did you like it?
 
 [00:35:57] Will:  
 I thought it was very cool, much like Ad Astra. Like looking at Brad Pitt is very it's very satisfying.
@@ -1559,13 +1559,13 @@ He seemed it like it was especially sad to take somebody who was very much in th
 Yeah,
 
 [00:38:32] Will:  
-and to make him not the Brad Pitt's character in this movie was that guy, but that's the read I got on this at the beginning was that that the lead
+And to make him not the Brad Pitt's character in this movie was that guy, but that's the read I got on this at the beginning was that that the lead
 
 [00:38:43] Adam:  
 Leonardo DiCaprio
 
 [00:38:44] Will:  
-played by Leonardo DiCaprio was very much in the John Wayne school of Western acting,
+Played by Leonardo DiCaprio was very much in the John Wayne school of Western acting,
 
 [00:38:50] Adam:  
 Right?
@@ -1583,7 +1583,7 @@ Zoe Bell, fantastic.
 Zoe Bell, amazing,
 
 [00:39:03] Will:  
-wonderful,
+Wonderful,
 
 [00:39:03] Adam:  
 Totally amazing. And I loved seeing Luke Perry show up in his last movie role. And I don't know if you read this, but Brad Pitt and Leonardo DiCaprio have done interviews where they talked extensively in multiple interviews about. How over the moon they were to meet their icon of cool, Luke Perry, because they were effectively kids when he was coming up. Right, he's older than them, and they were like he was it in the early '90s, man.
@@ -1619,7 +1619,7 @@ One takeaway I had was I want to see him. I know he's limited number of films he
 He says he wants to do 10, and that's it. This is the ninth. This is
 
 [00:40:03] Norm:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:40:04] Will:  
 We'll see. So the next one is a gritty Star Trek.
@@ -1628,7 +1628,7 @@ We'll see. So the next one is a gritty Star Trek.
 Soderbergh, But I want to see him do a horror film. I mean, that scene where Brad Pitt, Cliff Booth goes to the ranch and. Looks for and goes
 
 [00:40:14] Adam:  
-super creepy.
+Super creepy.
 
 [00:40:15] Norm:  
 Yeah, super creepy.
@@ -1655,7 +1655,7 @@ Sharon Tate, Margot Robbie, too.
 Yeah, and I thought Margot Robbie did great with. A very minor role, but I loved what she did with it. I also loved the choice of not changing the actual footage of Sharon Tate in the theater
 
 [00:41:17] Norm:  
-when she's watching.
+When she's watching.
 
 [00:41:18] Adam:  
 I thought that was a great artistic.
@@ -1682,7 +1682,7 @@ Yeah.
 You know,
 
 [00:41:39] Will:  
-please keep making movies.
+Please keep making movies.
 
 [00:41:40] Norm:  
 I have two recommendations related to Bruce Lee. One is there's a documentary on Netflix made in Australia about martial arts films and influence on American and global culture, starting with the '60s. It's called Iron Fists and Kung Fu Kicks, and it goes into how martial arts films made in Hong Kong specifically were imported in the style filmmaking
@@ -1691,7 +1691,7 @@ I have two recommendations related to Bruce Lee. One is there's a documentary on
 Yeah.
 
 [00:42:03] Norm:  
-from the Golden Harvest pictures and the Shaw Brothers pictures. And how all that stuff was, you know, the business behind how U.S. film studios bought those up, reedited them, redubbed them, and how then they went back to China
+From the Golden Harvest pictures and the Shaw Brothers pictures. And how all that stuff was, you know, the business behind how U.S. film studios bought those up, reedited them, redubbed them, and how then they went back to China
 
 [00:42:20] Adam:  
 Oh, wow.
@@ -1766,10 +1766,10 @@ Okay,
 I didn't love the first couple episodes. When we got to the third episode, and they did the Seven Samurai episode, and like
 
 [00:43:54] Adam:  
-that's the fourth,
+That's the fourth,
 
 [00:43:55] Will:  
-fourth. Okay,
+Fourth. Okay,
 
 [00:43:55] Adam:  
 Yeah,
@@ -1796,13 +1796,13 @@ I.
 Is the best piece of Star Wars I've seen in a decade. I think,
 
 [00:44:21] Adam:  
-and that that last episode was directed by Taika Waititi.
+And that that last episode was directed by Taika Waititi.
 
 [00:44:24] Will:  
 Yeah,
 
 [00:44:24] Adam:  
-with all of his great comedy. I mean, they supplied the moment you've been waiting for the entire Star Wars franchise.
+With all of his great comedy. I mean, they supplied the moment you've been waiting for the entire Star Wars franchise.
 
 [00:44:32] Will:  
 Yeah.
@@ -1841,7 +1841,7 @@ And I think that's an example of why the main trilogy of trilogies was maybe tak
 I agree.
 
 [00:45:46] Norm:  
-in a way that you can't. I mean, I don't think Disney would allow a an episode nine to.
+In a way that you can't. I mean, I don't think Disney would allow a an episode nine to.
 
 [00:45:52] Will:  
 So I think the difference between Star Wars and Marvel for Disney is that they'd make enough stuff with Marvel that they let people do that stuff. Like if you look at Thor Ragnarok and Guardians two, there is a lot of very self aware humor in there that they're clearly making a comic book movie and they're aware of it. And I feel like Star Wars doesn't get the freedom to do that because they only do one movie a year.

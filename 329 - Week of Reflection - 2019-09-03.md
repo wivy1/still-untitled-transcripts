@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:53] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:54] Will:  
 Hey guys.
@@ -35,7 +35,7 @@ It was quiet.
 Ooh, quiet, it’s nice,
 
 [00:01:03] Adam:  
-quiet. It was very quiet.
+Quiet. It was very quiet.
 
 [00:01:05] Norm:  
 Is Burning Man still on?
@@ -68,13 +68,13 @@ There's A certain amount of like you just can't stop it.
 Yeah,
 
 [00:01:43] Adam:  
-but one of the side benefits of Burning Man is that San Francisco becomes as quiet as it was when I moved here in the early '90s.
+But one of the side benefits of Burning Man is that San Francisco becomes as quiet as it was when I moved here in the early '90s.
 
 [00:01:52] Will:  
 Yeah,
 
 [00:01:52] Adam:  
-where the only people wandering around the Mission are foreign tourists. They are delightful. It was super. Like we drove around the city every day. It was wonderful.
+Where the only people wandering around the Mission are foreign tourists. They are delightful. It was super. Like we drove around the city every day. It was wonderful.
 
 [00:02:03] Will:  
 I had lunch in the Richmond yesterday, and it was just we walked right in like to the good dim sum place. There's no line. Yep.
@@ -101,10 +101,10 @@ Dragon Con,
 Dragon Con, and PAX, the big video game expo in Seattle. And in Dragon Con, of course, I want to talk about Dragon Con. We obviously did not get to go, but the pictures,
 
 [00:02:36] Adam:  
-dude,
+Dude,
 
 [00:02:36] Will:  
-the costumes this year look really good.
+The costumes this year look really good.
 
 [00:02:38] Adam:  
 Dude, Bill Doran was sending me pictures of some Lego Space Man costumes that were mind blowing.
@@ -164,7 +164,7 @@ So I've never been to Dragon Con. I've always wanted to go, but not enough to go
 Oh, yeah, yeah, no, it's San Diego is
 
 [00:04:13] Will:  
-that's outreach; it's community outreach. You are getting new people in.
+That's outreach; it's community outreach. You are getting new people in.
 
 [00:04:15] Adam:  
 It's more than that. Obviously, it's definitely more than that. But Dragon Con is where you go to like do the deep cuts that will be appreciated by your fellow cosplayers.
@@ -179,7 +179,7 @@ And it's very hotel based. They like take over the five hotels in the middle of 
 One of my favorite costumes that I ever saw come out of there was I think Harrison Krix and Bill and some other folks made like had a print run of the carpet from the floor of one of the hotels,
 
 [00:05:19] Adam:  
-and probably got a cease and desist from the carpet company.
+And probably got a cease and desist from the carpet company.
 
 [00:05:22] Will:  
 I remember, and then the next year they had changed the carpet in the hotel,
@@ -212,7 +212,7 @@ I know Jose Andres and his people are all out there.
 They're there. I didn't realize he had served. 2 million meals, in Puerto Rico.
 
 [00:06:02] Adam:  
-dude. The guy is
+Dude. The guy is
 
 [00:06:03] Will:  
 That's unbelievable.
@@ -224,22 +224,22 @@ He's one of the like. Not only is he one of the nicest humans I've ever been luc
 He's more humanitarian now than he is celebrity chef, and people have said the institutional knowledge that he and his team have built in terms of relief efforts is more important than
 
 [00:06:27] Will:  
-that's amazing.
+That's amazing.
 
 [00:06:27] Adam:  
 Indeed,
 
 [00:06:27] Norm:  
-his status as just a
+His status as just a
 
 [00:06:29] Will:  
-that's really cool
+That's really cool
 
 [00:06:30] Norm:  
-culinary. Yeah,
+Culinary. Yeah,
 
 [00:06:31] Adam:  
-it's totally amazing.
+It's totally amazing.
 
 [00:06:32] Norm:  
 But for people who did make it out there to Orlando and to and go to Galaxy's Edge, no lines apparently two days ago because everyone stayed home because of the hurricane.
@@ -257,7 +257,7 @@ Did you get to do the Millennium Falcon ride?
 I Did. And I talked about it on other podcasts, and then someone reached out with, I don't know. I guess people try to speculate like how the ride works, and I did my own diagram. I actually did it in Tested office, like drew on the whiteboard my speculation of like. Based on doing it twice, where the line diverges, what goes behind the scenes to get this through, because it's six people per cockpit,
 
 [00:07:11] Adam:  
-and it feels like you're entering your own cockpit.
+And it feels like you're entering your own cockpit.
 
 [00:07:13] Norm:  
 Yes, you are. With those people, it's not Star Tours where you're packing 30 people into a shuttle.
@@ -290,7 +290,7 @@ I heard about this several years ago from somebody on the inside, and I was like
 So
 
 [00:07:47] Will:  
-sounds good.
+Sounds good.
 
 [00:07:48] Norm:  
 I'll give you the cliff notes as to what I was then told via DM about how it works is that there is the big static Falcon on the outside that's when everyone takes pictures with. You don't actually go in that. That's a static model completely, right? It's just a set display. The ride itself is actually behind that, so there's about an hour-long wait in Anaheim to get in, which there are lots of things to see and take pictures of. And then you get into a holding area with an amazing animatronic that's your that's the main character of this ride. He's like a Jabba the Hutt type figure, a pirate. He's elevated. He does a lovely briefing. And in that holding area, which fits about 60 people, you're split between a left side and a right side. And I was, why is it left side and the right side? Well, the left side and right side then go to separate Millennium Falcon entrances, which 30 people into a separate holding area, which is the main. You're walking on board the ship, and the main where the Dejarik chess set is, and the bunk, the beds are
@@ -335,10 +335,10 @@ There's no costumes in the park.
 There's no. So that's when we talk about cosplay. The thing that is great about Disneyland, you can't go to Disneyland in cosplay,
 
 [00:10:22] Adam:  
-really,
+Really,
 
 [00:10:22] Norm:  
-because the they're afraid from policy standpoint. People, if you work at Disney, feel free to correct me. My understanding is, if you go in cosplay, they won't let you in because you can get confused with cast members.
+Because the they're afraid from policy standpoint. People, if you work at Disney, feel free to correct me. My understanding is, if you go in cosplay, they won't let you in because you can get confused with cast members.
 
 [00:10:33] Adam:  
 Sure.
@@ -350,7 +350,7 @@ So what fans do is there's a thing called Disney bounding, which means it's a cl
 But you're not a.
 
 [00:10:47] Norm:  
-inspired, but you're not full. And there's it's a very fine line.
+Inspired, but you're not full. And there's it's a very fine line.
 
 [00:10:50] Adam:  
 But so there's no fine line in my Wookiee costumes.
@@ -383,7 +383,7 @@ But it's you know it's an incredible immersive.
 Oh my god,
 
 [00:11:23] Will:  
-it's really fun.
+It's really fun.
 
 [00:11:23] Norm:  
 Park subsection of the park that feels like it's a whole thing. Yeah.
@@ -395,7 +395,7 @@ I watched some great television and some terrible television, and I let's see, I
 Okay,
 
 [00:11:34] Adam:  
-which is
+Which is
 
 [00:11:34] Norm:  
 Were you rewatching?
@@ -410,10 +410,10 @@ I had back when it first aired on HBO. It's stunning, really worth anybody's tim
 Oh man,
 
 [00:11:50] Adam:  
-and Tom Hardy also
+And Tom Hardy also
 
 [00:11:50] Will:  
-like Kyle Chandler, Tom Hardy, right?
+Like Kyle Chandler, Tom Hardy, right?
 
 [00:11:53] Adam:  
 What's that?
@@ -437,7 +437,7 @@ I look. I feel like a lot of those rock movies, the big budget ones that aren't 
 Yeah,
 
 [00:12:21] Will:  
-often fit into the same slot that like Bad Arnold and Sly Stallone movies fit into, like late '80s, early '90s.
+Often fit into the same slot that like Bad Arnold and Sly Stallone movies fit into, like late '80s, early '90s.
 
 [00:12:27] Adam:  
 Indeed, look, Demolition Man or The Running Man, like bad movies.
@@ -446,7 +446,7 @@ Indeed, look, Demolition Man or The Running Man, like bad movies.
 Now let's step back from this precipice,
 
 [00:12:34] Adam:  
-dude.
+Dude.
 
 [00:12:34] Will:  
 Demolition Man is not a bad movie.
@@ -491,7 +491,7 @@ Two S's.
 Do they have all
 
 [00:13:17] Adam:  
-two level S's?
+Two level S's?
 
 [00:13:19] Will:  
 Wow,
@@ -509,7 +509,7 @@ Oh yeah, as far as I go. So, it's this kind of funny thing because you end up, I
 I like stuff that makes your hips swing as you're going back and forth. That's
 
 [00:13:40] Adam:  
-well, and then I was like, hmm, Have I done all of these? Let me just make sure I've done all these on it. And then I started learning all these brand new songs which I hadn't done in months and months.
+Well, and then I was like, hmm, Have I done all of these? Let me just make sure I've done all these on it. And then I started learning all these brand new songs which I hadn't done in months and months.
 
 [00:13:49] Will:  
 Hmm.
@@ -536,7 +536,7 @@ Oh, 100%.
 I think that's a really neat little
 
 [00:14:28] Norm:  
-subconsciously
+Subconsciously
 
 [00:14:29] Adam:  
 going on because they'll basically you'll always get to it the 20% mark. You'll always get to this crap that's too hard, and then it slows down and it kind of shows you how to do the crap that's too hard, so that when the crap comes up again, now you're ready with the ba ba ba ba ba ba ba.
@@ -608,7 +608,7 @@ And in addition to that, I put a kid on the plane to go to college.
 Oh boy,
 
 [00:19:19] Adam:  
-which was its own little bit of intense.
+Which was its own little bit of intense.
 
 [00:19:22] Will:  
 I just got to the part in the fall where they talk about that.
@@ -644,7 +644,7 @@ she is fine. Sorry, mom, to be airing your dirty laundry on the podcast, but she
 Okay,
 
 [00:19:54] Adam:  
-but it was one of these roller coaster weeks where all this stuff happens, and you. It's keep happening, right? And you, I found myself having like those telltale reactions on the corners of things, where it's like, " Wow, that guy taking too long in the coffee line made me inordinately upset." Oh, it's because everything this week is super intense and really upsetting.
+But it was one of these roller coaster weeks where all this stuff happens, and you. It's keep happening, right? And you, I found myself having like those telltale reactions on the corners of things, where it's like, " Wow, that guy taking too long in the coffee line made me inordinately upset." Oh, it's because everything this week is super intense and really upsetting.
 
 [00:20:21] Norm:  
 Yeah, that makes you want to retreat and watch some Netflix and watch chill out for a little bit.
@@ -701,7 +701,7 @@ That's why you want to go make good choices. Don't do drugs.
 Yeah,
 
 [00:21:24] Will:  
-that's such a good bit.
+That's such a good bit.
 
 [00:21:28] Norm:  
 Hey, I spent a bunch of time this weekend watching The Dark Crystal.
@@ -743,7 +743,7 @@ Wow. Which he did the Ed Norton Incredible Hulk.
 He did the Ed Norton Incredible Hulk
 
 [00:22:19] Adam:  
-with William Hurt.
+With William Hurt.
 
 [00:22:20] Norm:  
 Yes. Yeah. He did that Jet Li movie Unleashed or Danny the Dog.
@@ -815,7 +815,7 @@ I never could imagine how they could afford to have built that thing on the movi
 It was the
 
 [00:24:37] Adam:  
-size of this shop, and it's practical.
+Size of this shop, and it's practical.
 
 [00:24:37] Will:  
 And it was probably had to be like that then,
@@ -848,7 +848,7 @@ All right, and it's big and deep, and 10 episodes. Yeah, enjoyed it.
 Are they hour episodes or 30 minute episodes?
 
 [00:25:17] Norm:  
-hour
+Hour
 
 [00:25:18] Will:  
 Wow, okay,
@@ -860,7 +860,7 @@ I know it's a big, big production.
 Okay,
 
 [00:25:20] Norm:  
-gorgeous.
+Gorgeous.
 
 [00:25:21] Will:  
 That sounds pretty cool.
@@ -875,7 +875,7 @@ Yeah,
 Right. It's gorgeous and
 
 [00:25:31] Adam:  
-tiger corps.
+Tiger corps.
 
 [00:25:31] Norm:  
 Tiger corps. You got the ginger tiger corps.
@@ -929,7 +929,7 @@ And then he did a new movie I watched over the weekend called Shadow.
 Yeah,
 
 [00:26:25] Norm:  
-and where Hero and House Flying Daggers and Great Wall are colorful.
+And where Hero and House Flying Daggers and Great Wall are colorful.
 
 [00:26:33] Adam:  
 Yeah,
@@ -980,10 +980,10 @@ That's how you get stylistically all the wuxia like all the stepping on rain and
 Yeah,
 
 [00:27:27] Norm:  
-it's them expressing
+It's them expressing
 
 [00:27:28] Will:  
-the ultimate form of their.
+The ultimate form of their.
 
 [00:27:30] Norm:  
 Yes.
@@ -992,7 +992,7 @@ Yes.
 Yeah.
 
 [00:27:30] Adam:  
-incredible,
+Incredible,
 
 [00:27:31] Norm:  
 Yeah, and it's in the rain,
@@ -1001,7 +1001,7 @@ Yeah, and it's in the rain,
 Yeah, it's in
 
 [00:27:33] Norm:  
-the rain slows down.
+The rain slows down.
 
 [00:27:35] Adam:  
 Wow,
@@ -1025,10 +1025,10 @@ On the audio.
 Yes.
 
 [00:27:51] Will:  
-like I used the power of the Kindle to switch from the book that I was reading to the you know audio book, which that still feels like magic. And that the reading is really good. The I don't know if you've listened to the audio book, but I've been zipping back and forth between the two, and it's it is a really delightful presentation. And I finally got. Sometimes Stephenson books start a little slow, as we all know. This is definitely one of those, and I finally got to the part where it got to the big idea, and I was like, " Oh, I've got to, I," every waking moment is going to be contained inside this book now. Yeah, it's astounding. It's truly like it. It is. It became clear about halfway through this that either he backed into the premise that he's been trying to write toward for the last 20 years. Oh, which I don't think happened
+Like I used the power of the Kindle to switch from the book that I was reading to the you know audio book, which that still feels like magic. And that the reading is really good. The I don't know if you've listened to the audio book, but I've been zipping back and forth between the two, and it's it is a really delightful presentation. And I finally got. Sometimes Stephenson books start a little slow, as we all know. This is definitely one of those, and I finally got to the part where it got to the big idea, and I was like, " Oh, I've got to, I," every waking moment is going to be contained inside this book now. Yeah, it's astounding. It's truly like it. It is. It became clear about halfway through this that either he backed into the premise that he's been trying to write toward for the last 20 years. Oh, which I don't think happened
 
 [00:28:33] Adam:  
-about the intersection of our need for religion to create a structure within which to operate.
+About the intersection of our need for religion to create a structure within which to operate.
 
 [00:28:39] Will:  
 Well, if you look at like the Baroque trilogy, the Baroque cycle, it's about the dawn of science, right?
@@ -1064,7 +1064,7 @@ I loved how casually he posits the future and then tosses it aside for the narra
 Yeah,
 
 [00:29:16] Adam:  
-not even computers. Like all the devices go away except for glasses.
+Not even computers. Like all the devices go away except for glasses.
 
 [00:29:20] Will:  
 Yeah. It is definitely worth reading. When I finish it, I want to dig in and talk about it more because there's a lot happening there.
@@ -1085,13 +1085,13 @@ Pacific Northwest, right?
 That's that trip. Yeah,
 
 [00:29:42] Will:  
-look, we are
+Look, we are
 
 [00:29:43] Adam:  
-we are. Our flight,
+We are. Our flight,
 
 [00:29:44] Will:  
-our this stuff is portable. We can.
+Our this stuff is portable. We can.
 
 [00:29:45] Adam:  
 It is. We can head up there if he wants. Yeah, totally. That's a reason to head up to Seattle. I'm actually heading there in later in September. Oh, we can make that a combined trip.
@@ -1109,7 +1109,7 @@ Ah, okay. I don't know. Ah, got it. Got it. Yeah, got it. Okay.
 Anyway,
 
 [00:30:01] Norm:  
-well, speaking of New York Comic Con, it's in about a month, almost exactly a month from now.
+Well, speaking of New York Comic Con, it's in about a month, almost exactly a month from now.
 
 [00:30:07] Adam:  
 I am hopefully solving my costume today and this week.
@@ -1151,7 +1151,7 @@ Okay.
 I'm very excited about
 
 [00:30:34] Norm:  
-the fact that problem solving will be required.
+The fact that problem solving will be required.
 
 [00:30:36] Adam:  
 Yeah. Yeah. Lots of mechanical problem solving for this one.
@@ -1208,7 +1208,7 @@ Mm-hmm, absolutely. And there's more stuff from the Smithsonian, of course. Thei
 Oh yes,
 
 [00:31:36] Norm:  
-that is also going up.
+That is also going up.
 
 [00:31:37] Will:  
 Oh nice!
@@ -1229,7 +1229,7 @@ Yeah, maybe we talked about that last week, but
 So beautiful.
 
 [00:31:48] Will:  
-good stuff.
+Good stuff.
 
 [00:31:48] Adam:  
 Yes.

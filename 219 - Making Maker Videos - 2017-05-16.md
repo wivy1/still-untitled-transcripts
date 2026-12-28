@@ -11,7 +11,7 @@ Welcome to Still Untitled the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:09] Laura Kampf:  
-and I'm Laura.
+And I'm Laura.
 
 [00:00:10] Adam:  
 Hello, Laura.
@@ -23,7 +23,7 @@ Hi.
 I'm Simone,
 
 [00:00:12] Norm:  
-and we have Simone floating. I think over there.
+And we have Simone floating. I think over there.
 
 [00:00:14] Adam:  
 There she is. She's wait, where is she floating in our frame?
@@ -86,7 +86,7 @@ Well, it's why we make right
 Yeah.
 
 [00:01:54] Adam:  
-because we can have total control over these three or four square feet in front of us on the bench.
+Because we can have total control over these three or four square feet in front of us on the bench.
 
 [00:02:00] Laura Kampf:  
 Yeah. Exactly. I try to make the videos the way I see the materials and I see the tools. So that's what I think about when filming them is to find the thing that's right now interesting to me. Is it, you know, the wood that's really it has this nice figure, or just the tool that is new to me? So that's what I try to keep in mind when filming. And apparently, I'm better at explaining and expressing myself via video than just talking about it. So I'm really happy that I found YouTube and that I found Simone.
@@ -98,7 +98,7 @@ That YouTube found you. Yeah, it's a kind of funny story how we met. Because I w
 Yeah, that was funny because we met in the morning and just to grab a coffee, and I wanted to show you Cologne and try to make I don't know something nice that day because we were pretty pretty sad about the whole Trump situation, and we were actually in the cathedral when we thought you know we could probably build this pussy grabs back machine with a mouse trap
 
 [00:03:43] Adam:  
-in a cathedral. [unclear: Yeah, yeah, in the Cologne / you came up with this, I love this]
+In a cathedral. [unclear: Yeah, yeah, in the Cologne / you came up with this, I love this]
 
 [00:03:45] Laura Kampf:  
 Cathedral. Yeah, it was really, yeah, it was a really cool moment. Yeah,
@@ -161,10 +161,10 @@ Videos are documents of record.
 Yeah,
 
 [00:06:24] Norm:  
-and even though we can't search them and parse them, and they're produced differently than writing 1,000 words in an article, it is the same thing. It's really interesting topic because the three of you guys make videos all differently with different production processes, and doing it for different amounts of times. Like we've been making videos one day builds with Adam for years now. We've developed a workflow. We have the support of you know editor and shooter,
+And even though we can't search them and parse them, and they're produced differently than writing 1,000 words in an article, it is the same thing. It's really interesting topic because the three of you guys make videos all differently with different production processes, and doing it for different amounts of times. Like we've been making videos one day builds with Adam for years now. We've developed a workflow. We have the support of you know editor and shooter,
 
 [00:06:53] Adam:  
-and we've developed a language. We've understood like Joey and I have talked extensively about how much silence to put in the videos, and both of us have improved and deepened our understanding of the kind of narratives we're interested in telling, just in the process of collaborating. And I know that you guys have gone through probably a similar process.
+And we've developed a language. We've understood like Joey and I have talked extensively about how much silence to put in the videos, and both of us have improved and deepened our understanding of the kind of narratives we're interested in telling, just in the process of collaborating. And I know that you guys have gone through probably a similar process.
 
 [00:07:12] Laura Kampf:  
 Yeah, yeah.
@@ -185,7 +185,7 @@ Well, and I love Simone's videos, and I love your videos, Laura. And it wouldn't
 Absolutely, and I think it's very important. I’m sorry, Simone, you go,
 
 [00:08:49] Simone:  
-go for it. You go for it.
+Go for it. You go for it.
 
 [00:08:50] Laura Kampf:  
 I think it's very important to find your own style because it would be even more work if you wanted to copy somebody. If I wanted to copy Simone's videos or the one day builds, this would take me like. Probably 200% of the time that it takes me to make my own videos. So I'm very fluent in my own language, but to copy somebody else's language is even more work. So it's not even possible.
@@ -197,7 +197,7 @@ I think that my biggest struggle with YouTube is like the constant. I feel like 
 So I feel when I come in here, like I came in on Monday, and we weren't filming anything, and I just built two things in about four hours just to kind of like get my hands working. And we didn't. I didn't film them, and I felt guilty. Right,
 
 [00:09:59] Norm:  
-and I walked in, and I knew that you felt guilty, and that's why I didn't mention it at all. Because I know you don't need that right now. You don't need us to bring in a camera crew in this moment, coming recently back in your shop. You just needed to build.
+And I walked in, and I knew that you felt guilty, and that's why I didn't mention it at all. Because I know you don't need that right now. You don't need us to bring in a camera crew in this moment, coming recently back in your shop. You just needed to build.
 
 [00:10:12] Adam:  
 But at the same time it's like I'm fully cognizant that I could probably grow my Twitter followers much at a much higher pace with a different level of engagement with that platform, and yet the engagement's what it is. I mean, I love the fact that Michael Stevens only produces like eight videos a year. You know that he's found a rhythm for that. So I like I fully know what you mean about feeling like the creeping tide of like you want to keep producing those videos.
@@ -224,7 +224,7 @@ Like we filmed the Onewheel
 Yep
 
 [00:11:19] Adam:  
-stop video for a couple of hours, and then we got back, and a few days later, we were like, " Let's just."
+Stop video for a couple of hours, and then we got back, and a few days later, we were like, " Let's just."
 
 [00:11:27] Norm:  
 And it felt great in the moment.
@@ -233,7 +233,7 @@ And it felt great in the moment.
 Yeah,
 
 [00:11:27] Norm:  
-and it's okay to throw things away. Yeah, it's okay.
+And it's okay to throw things away. Yeah, it's okay.
 
 [00:11:32] Adam:  
 Do you do that too?
@@ -278,13 +278,13 @@ This is actually this is a big argument that Jamie and I had on MythBusters at o
 Yeah,
 
 [00:12:54] Adam:  
-we had to come up with a poop analog. So we got dog poop, and Jamie did this wonderful sequence where he examined the material properties of poop - how sticky it was, how soft it was - and he replicated that with some grains and some flour and some sugars and some water, et cetera. And my thing from a producing standpoint was it has to be blue. It has to be clear that it's not poop. And Jamie was like, " No, I want it to be brown, and more than that, I want to eat it on camera." And I was like, " There's no way you're gonna be allowed to eat shit on camera, even if it just think about the person clicking through the dial, getting to that point where you're like eating a turd and laughing at - that's not gonna happen.
+We had to come up with a poop analog. So we got dog poop, and Jamie did this wonderful sequence where he examined the material properties of poop - how sticky it was, how soft it was - and he replicated that with some grains and some flour and some sugars and some water, et cetera. And my thing from a producing standpoint was it has to be blue. It has to be clear that it's not poop. And Jamie was like, " No, I want it to be brown, and more than that, I want to eat it on camera." And I was like, " There's no way you're gonna be allowed to eat shit on camera, even if it just think about the person clicking through the dial, getting to that point where you're like eating a turd and laughing at - that's not gonna happen.
 
 [00:13:41] Norm:  
 Yeah,
 
 [00:13:41] Adam:  
-people can't take that. You can't subject people to that.
+People can't take that. You can't subject people to that.
 
 [00:13:44] Laura Kampf:  
 No,
@@ -299,7 +299,7 @@ There's the freedom is a is an interesting and tricky word to use because all. I
 Yep,
 
 [00:15:04] Adam:  
-but that can go longer and that can go shorter. Do you find, Laura, that there's a specific amount of time that you try and hit, or is it different every time?
+But that can go longer and that can go shorter. Do you find, Laura, that there's a specific amount of time that you try and hit, or is it different every time?
 
 [00:15:12] Laura Kampf:  
 It's usually between five and seven minutes because I try to make videos that I would consume myself, like that that would teach me personally. That's why I don't talk because I don't listen.
@@ -350,13 +350,13 @@ Not, yeah, yeah, I read all of them. I try to answer most of them, at least on t
 Sure.
 
 [00:17:11] Laura Kampf:  
-since I started YouTube, and I wake up at night two or three times because all the important stuff happens at night. I get the interesting emails
+Since I started YouTube, and I wake up at night two or three times because all the important stuff happens at night. I get the interesting emails
 
 [00:17:11] Adam:  
 Right, right.
 
 [00:17:11] Laura Kampf:  
-and I get the feedback on my videos, so I wake up and then you lie in bed and you read these comments, and yeah, it really hits you.
+And I get the feedback on my videos, so I wake up and then you lie in bed and you read these comments, and yeah, it really hits you.
 
 [00:17:44] Simone:  
 See, early on, bad habits,
@@ -380,10 +380,10 @@ Yeah.
 Are when you get a video that trends on YouTube because as long as it's just like the community of subscribers, it's like a pretty nice tone. But if you have something that hits the front page of YouTube, then the horde of like whore comments comes in, and you're like, oh, like it's a video me locking myself in a bathroom for 48 hours, like and people are just like, oh
 
 [00:18:43] Norm:  
-my god,
+My god,
 
 [00:18:44] Simone:  
-how dare you do this, woman? You're a whore, and I'm like, I don't really see the connection. It's a bit of a stretch for me, but. Yeah, thanks for passing by.
+How dare you do this, woman? You're a whore, and I'm like, I don't really see the connection. It's a bit of a stretch for me, but. Yeah, thanks for passing by.
 
 [00:18:55] Laura Kampf:  
 Yeah, it’s so frustrating because it's just you cannot defend yourself, and you should not defend yourself.
@@ -398,10 +398,10 @@ Yeah.
 I also found early on in MythBusters, I was reading a forum commentary about the show when someone brought up my use of the word " actually," a word that I am definitely guilty of overusing. But this comment drove it home in this way that I've never been able to say that word since without thinking about that
 
 [00:19:23] Norm:  
-that comment.
+That comment.
 
 [00:19:23] Adam:  
-effing comment,
+Effing comment,
 
 [00:19:24] Norm:  
 Right?
@@ -416,7 +416,7 @@ I think that's. Too like to me like I what I've come to realize is that I care a
 Yeah
 
 [00:19:48] Simone:  
-for example on like my Patreon page there I like really try and listen to what they want to see and what they like and what they don't like because it's like oh these are people who actually are into what you do and who want to see it grow and do well and who don't just want to push you down
+For example on like my Patreon page there I like really try and listen to what they want to see and what they like and what they don't like because it's like oh these are people who actually are into what you do and who want to see it grow and do well and who don't just want to push you down
 
 [00:20:17] Norm:  
 Right
@@ -425,16 +425,16 @@ Right
 Yeah
 
 [00:20:17] Norm:  
-in many cases those people aren't there's no way to show that they are actual subscriber or they actually watch the video I mean people troll, that's the definition of trolling right they just go and post the comment even if they have not actually connected with it
+In many cases those people aren't there's no way to show that they are actual subscriber or they actually watch the video I mean people troll, that's the definition of trolling right they just go and post the comment even if they have not actually connected with it
 
 [00:20:32] Adam:  
-and the real question as a creator is is this comment geared to help me
+And the real question as a creator is is this comment geared to help me
 
 [00:20:32] Norm:  
 Yeah
 
 [00:20:32] Adam:  
-or is it just to yeah you know put me down or to make me stop doing what I'm doing
+Or is it just to yeah you know put me down or to make me stop doing what I'm doing
 
 [00:20:41] Laura Kampf:  
 Yeah yeah and also especially those negative comments I always think if you have a problem with a girl working in a shop, you know that says so much more about you than it says about me. Because I just showed you my video, like that. That's just the work that I do, and you being offended by this, I don't know. There's nothing I can do about it.
@@ -476,7 +476,7 @@ But let's go back to the lovely world of inspiring young girls and boys to pick 
 Yeah,
 
 [00:23:18] Adam:  
-that is having someone say that to me under any circumstances. You inspired me to build one thing for my house or to be an engineer. That full spectrum is the most humbling and amazing thing that can happen.
+That is having someone say that to me under any circumstances. You inspired me to build one thing for my house or to be an engineer. That full spectrum is the most humbling and amazing thing that can happen.
 
 [00:23:36] Laura Kampf:  
 Yeah, for sure, it's the best. I can show you a picture later of a girl wearing a a suit like you always do, and she has a little Laura Kampf patch. And she's holding a wrench and like like a warrior next to a little bike. Oh, Jesus, that's crazy!
@@ -500,7 +500,7 @@ while yeah, yeah, I was helping them, and they were just okay. We just need hot 
 Yeah,
 
 [00:25:31] Laura Kampf:  
-with the kids,
+With the kids,
 
 [00:25:59] Norm:  
 Awesome. That's
@@ -521,7 +521,7 @@ We have Maker Faire in the US coming up, the flagship Bay Area Maker Faire. What
 Yeah, I've only been to one last year in Hanover, and it was interesting. I think the German mind, in general, needs to adapt a little bit more to the whole maker. Was that maker? Was that mindset? Yeah,
 
 [00:26:34] Simone:  
-mentality.
+Mentality.
 
 [00:26:35] Laura Kampf:  
 Yeah, yeah, mentality. Exactly, because we, if you want to be a carpenter, you go to Like you do the bachelor thing in three years, and then you do the master. So you do years and years and years of training, and then you can do this one thing. And we are very, very proud of this degree of quality we have in our craftsmanship. But that is pretty much the opposite of the maker mind of okay, I will try it. I will try different disciplines. I will just get my feet wet and go for it, and not be afraid to fail and try it again if it doesn't work. So I think there's a bit of a different mindset there. Yeah. But we will get there at some point. And they are maker faires that maker faires, and they're getting bigger and they're spreading out more. And I hope we get one in Cologne soon. So yeah.
@@ -554,7 +554,7 @@ Yeah, Laura is staying at my house.
 Yes, thank you so much again,
 
 [00:28:48] Simone:  
-because I am not there, and I feel bad about not being there, so you can stay at my house.
+Because I am not there, and I feel bad about not being there, so you can stay at my house.
 
 [00:28:51] Laura Kampf:  
 I posted a picture of Carl, your bathroom duck with the Q-tip sticking out of it that you built when you isolated yourself in your bathroom, and everybody knew what was going on. Everyone was like, " Oh, it's [unclear: a moat / about]." So funny.
@@ -614,7 +614,7 @@ Do you know that there is a sport called chessboxing?
 Is it
 
 [00:32:14] Adam:  
-there is?
+There is?
 
 [00:32:14] Laura Kampf:  
 I might be really good at it.
@@ -632,7 +632,7 @@ So Tom Sachs was a friend of Simone's and I. says that when he can't think of wh
 Oh, cool.
 
 [00:32:31] Adam:  
-and it's like he's always made them. I, you saw my desk on my workbench. I've got a crow, a taxidermied raven. One of the things I do off camera, just for my own enjoyment, is I buy taxidermy crows and I remount them in different ways. And it's just like because I love taxidermy crows, it's like this side hobby.
+And it's like he's always made them. I, you saw my desk on my workbench. I've got a crow, a taxidermied raven. One of the things I do off camera, just for my own enjoyment, is I buy taxidermy crows and I remount them in different ways. And it's just like because I love taxidermy crows, it's like this side hobby.
 
 [00:33:01] Laura Kampf:  
 It's like a super special interest.
@@ -734,13 +734,13 @@ Yeah, we know people.
 Yeah,
 
 [00:35:59] Simone:  
-you guys have fun.
+You guys have fun.
 
 [00:36:00] Norm:  
 We're
 
 [00:36:02] Adam:  
-just gonna keep on sending postcards to Simone. Hey!
+Just gonna keep on sending postcards to Simone. Hey!
 
 [00:36:07] Simone:  
 Please do. I miss all of you very much, and I have the worst FOMO.
@@ -761,7 +761,7 @@ Thank you for having me.
 Welcome,
 
 [00:36:28] Laura Kampf:  
-and thank you, Simone, for connecting us. This is
+And thank you, Simone, for connecting us. This is
 
 [00:36:28] Simone:  
 Yeah, of course, big, of course,
@@ -773,7 +773,7 @@ Cool.
 Build something super cool and. In my honor,
 
 [00:36:38] Adam:  
-will do. And if you, yeah, cool.
+Will do. And if you, yeah, cool.
 
 [00:36:42] Norm:  
 And if you guys are going to Maker Faire, Adam's gonna be doing a talk on Sunday,

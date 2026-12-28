@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Adam:  
 Hi, guys.
@@ -26,7 +26,7 @@ Yes.
 You know, this has been a tough one. I don't know what's up with it, but it feels this week. This week feels weird to me. The last, and people are out and about. Like
 
 [00:00:18] Adam:  
-too many people.
+Too many people.
 
 [00:00:18] Will:  
 Yeah.
@@ -47,7 +47,7 @@ Well, first I had to top off the battery because I forgot to start one of them f
 Yeah, we hit a little bit of actual traffic, which felt like, to be honest, San Francisco. This last, we've been doing a lot of driving around town, right? We've been getting some stuff from Jane the Bakery over on Geary Street, and we take the dog over to a couple of the meadows at Golden Gate Park, and you know the whole city's felt like the weekend that Burning Man happens,
 
 [00:01:30] Norm:  
-empty,
+Empty,
 
 [00:01:30] Adam:  
 It yeah, just unpopulated, and it's been delightful to be able to move through the city that way. And to be honest, I there was a little bit of sadness for me this weekend when we were on 101 and we hit some traffic.
@@ -77,7 +77,7 @@ Backlit with the sun. Yeah, you guys in the shadow. We'll put it in the link. Ye
 We could like drives me. Everyone needs to wear masks. It's just making me. I go outdoors just to get annoyed at people,
 
 [00:03:27] Will:  
-and it's funny. That's why I stopped going out because I see the people not wearing masks, and like the sidewalks here are so crowded now because people are out walking and biking and skateboarding and stuff that you can't like. I live in Pacifica, which is a beach town, and I live about a mile from the beach. And they the county shut down all the beach parking lot, and then the city has blocked off all of the parking on side streets within like a mile of the beach.
+And it's funny. That's why I stopped going out because I see the people not wearing masks, and like the sidewalks here are so crowded now because people are out walking and biking and skateboarding and stuff that you can't like. I live in Pacifica, which is a beach town, and I live about a mile from the beach. And they the county shut down all the beach parking lot, and then the city has blocked off all of the parking on side streets within like a mile of the beach.
 
 [00:03:54] Adam:  
 Right.
@@ -134,7 +134,7 @@ Yeah. So, what are the ways that we can ask people to be more empathetic? Like, 
 Yeah,
 
 [00:07:38] Norm:  
-that's the great challenge of our time right now.
+That's the great challenge of our time right now.
 
 [00:07:41] Adam:  
 It's a really good question. I mean, I'm reading about how there are places like Hong Kong that are dealing with this really, really well, even though they never did a lockdown. Because, and I'm not sure if I'm right that it's Hong Kong; it might be a different city, but they never did a full shelter-in-place, and yet they flattened the curve because everyone's wearing a mask.
@@ -143,7 +143,7 @@ It's a really good question. I mean, I'm reading about how there are places like
 Well, but like, if you look at the places that were affected by SARS 20 years ago, they weathered this a lot better than we have because everybody's used to wearing masks, and like, masks are part of the culture. And
 
 [00:08:14] Adam:  
-and maybe that'll be a thing that you know. Once a whole bunch more people die, unfortunately, everyone will kind of come around to that. I think that's the worst way to learn that lesson. I mean, the biggest thing for me that made it really clear is you wear the mask so that you don't infect other people. That's the primary reason you wear it, not to protect. I mean, you also protect yourself. That’s a bonus, but you wear it to stop from spreading.
+And maybe that'll be a thing that you know. Once a whole bunch more people die, unfortunately, everyone will kind of come around to that. I think that's the worst way to learn that lesson. I mean, the biggest thing for me that made it really clear is you wear the mask so that you don't infect other people. That's the primary reason you wear it, not to protect. I mean, you also protect yourself. That’s a bonus, but you wear it to stop from spreading.
 
 [00:08:37] Will:  
 The it’s funny. I watched the first couple of episodes of Watchmen again the other day.
@@ -152,10 +152,10 @@ The it’s funny. I watched the first couple of episodes of Watchmen again the o
 Yeah,
 
 [00:08:41] Will:  
-and
+And
 
 [00:08:43] Adam:  
-how does that feel now?
+How does that feel now?
 
 [00:08:44] Will:  
 Well, I - I was going to say there's a ton of dialogue about masks in relation to law because that's the people attacking the cops and the cops wearing the mask to protect their identities is the trigger for the entire story as it unfolds later on, and I'm like, I think I'm still skeezed out by cops. Like I'm, I'm glad that when I walk around, I see cops. I'm glad that they're wearing masks. But I'm kind of skeezed out by cops wearing masks. It's a really uncomfortable, conceptually to me that law enforcement is anonymous. In right?
@@ -347,16 +347,16 @@ He tells this story about when he was first working on like Avatar: The Last Air
 Right, right.
 
 [00:22:22] Norm:  
-face time at the ranch to get an interview. He was going to then go back, but he knew when the next Star Wars movie, when Revenge of the Sith would come out, and when he was waiting in line, he would have the best story to tell the other people waiting in line.
+Face time at the ranch to get an interview. He was going to then go back, but he knew when the next Star Wars movie, when Revenge of the Sith would come out, and when he was waiting in line, he would have the best story to tell the other people waiting in line.
 
 [00:22:37] Will:  
 I
 
 [00:22:38] Norm:  
-and that was
+And that was
 
 [00:22:39] Will:  
-wow
+Wow
 
 [00:22:39] Norm:  
 what top of his mind, and that tells you everything we know about like he's one of us.
@@ -392,13 +392,13 @@ Well, so there's two things, right? One is that the Star Wars fandom is a lot ol
 Well, here's the thing: I would never want to have to weigh and make the decisions that people like Kevin Feige and Kathleen Kennedy have to make. They are the stakes are. I mean, the stakes are really high monetarily and from your employment standpoint, and they serve so many different masters. It is it's amazing to me that a machine that gigantic can do marvelous magical things after a period of time. You know,
 
 [00:27:57] Norm:  
-do you think MCU movies are because their origins are in the comic books? They're less, for lack of a better word, mythic and universal, and you know they're they are. It's capes and costumes, and yes, there's world building, and yes, it's this universe that they're fleshing out. But one of the reasons I think people love the first Iron Man was because you know it's a great story and a great performance, but it's also realized on screen for the first time after decades this character that people had only experienced through the medium of comic books and had kind of built up in their heads. Whereas Star Wars, it started off as film.
+Do you think MCU movies are because their origins are in the comic books? They're less, for lack of a better word, mythic and universal, and you know they're they are. It's capes and costumes, and yes, there's world building, and yes, it's this universe that they're fleshing out. But one of the reasons I think people love the first Iron Man was because you know it's a great story and a great performance, but it's also realized on screen for the first time after decades this character that people had only experienced through the medium of comic books and had kind of built up in their heads. Whereas Star Wars, it started off as film.
 
 [00:28:37] Adam:  
 Yeah, I think it's so hard to take any broad conclusions from it, right? Because so much of it stems from the magic of the first Iron Man, from the commingling of Robert Downey Jr.'s character and his actual public persona and his character, right? And I feel like that magic and the match that they lit with that film informs a lot of how they then went and executed the MCU, and in there also Nolan's Dark Knight series. Changed another aspect of what we thought was possible with superhero films. I mean, yeah,
 
 [00:29:14] Norm:  
-it's funny. Like for comics, for an for MCU being an adaptation of comics, comics are famously unchanging, right? Superman never ages. They reboot. You rarely get and they do the whole big you know universe reboot. But essentially, they're all kind of stuck. Like they don't get old. And what the MCU did that was so surprising is they did have people die, have people change. It was a reality of them working with actors on contracts, right? The end of Endgame was world shifting with the character. It wasn't just a reset button, as it so often is the case. And I was very surprised and delighted for that. And Star Wars is a place where I think some of the disappointments, at least I had with you know Rise of Skywalker at the end, was that it did end up being a resetting of things being nothing really changed, right? The Falcon is still there. It's and nothing's changed in the rules of the universe.
+It's funny. Like for comics, for an for MCU being an adaptation of comics, comics are famously unchanging, right? Superman never ages. They reboot. You rarely get and they do the whole big you know universe reboot. But essentially, they're all kind of stuck. Like they don't get old. And what the MCU did that was so surprising is they did have people die, have people change. It was a reality of them working with actors on contracts, right? The end of Endgame was world shifting with the character. It wasn't just a reset button, as it so often is the case. And I was very surprised and delighted for that. And Star Wars is a place where I think some of the disappointments, at least I had with you know Rise of Skywalker at the end, was that it did end up being a resetting of things being nothing really changed, right? The Falcon is still there. It's and nothing's changed in the rules of the universe.
 
 [00:30:13] Will:  
 Yeah,
@@ -428,7 +428,7 @@ So remember a couple weeks ago when you were still in season two, right, Adam? I
 Yeah,
 
 [00:31:49] Norm:  
-and being in the park, how important was that to you for the Westworld experience? And it's not a big spoiler. We won't spoil the whole plot for you, Will? But season three takes place not in Westworld,
+And being in the park, how important was that to you for the Westworld experience? And it's not a big spoiler. We won't spoil the whole plot for you, Will? But season three takes place not in Westworld,
 
 [00:32:01] Adam:  
 Yeah.
@@ -479,7 +479,7 @@ Hopkins acting in the is is one of the best things about the first season is his
 I went back after watching. So I'm I just finished season one and I went back and watched the episode with Bernard. The with I don't want to spoil anything for people who haven't watched, but the Bernard reveal and the model the Hopkins performance in that episode is astounding. Like he's both that and the time when he's sitting with the other with the woman who's Bernard's
 
 [00:34:43] Norm:  
-the French woman. Yes,
+The French woman. Yes,
 
 [00:34:44] Will:  
 Yeah. In the restaurant, those two scenes are just absolutely astounding and unlike anything I think I've seen on TV since maybe probably since Jean Smart actually in Watchmen when I think about it. But
@@ -542,7 +542,7 @@ Yes, he is. He plays the hard-ass French dude.
 So
 
 [00:35:52] Norm:  
-always,
+Always,
 
 [00:35:53] Adam:  
 But I have to say, there have been movies in which I think he might have been poorly directed because I didn't think a lot of the performance he gave in Black Swan. I just didn't feel a lot of character in that role, but he's terrific in Westworld. He's really wonderful,
@@ -551,7 +551,7 @@ But I have to say, there have been movies in which I think he might have been po
 Vincent Cassel, and I think he brings the acting gravitas that kind of replaces Hopkins for season three. The monologue
 
 [00:36:23] Adam:  
-he has a it's a difficult role to play, and be scary, and he manages it. He does it.
+He has a it's a difficult role to play, and be scary, and he manages it. He does it.
 
 [00:36:31] Norm:  
 Yeah, Yeah.
@@ -578,7 +578,7 @@ You should get her to rank them. Just to get - show her all 25 movies and put th
 That is a that's a tough thing to do to an 85 year old broad. Come on,
 
 [00:37:07] Will:  
-that's a tough thing to do. Dave, we've been threatening to do it for four years now, or something. I don't know. It's yeah, no.
+That's a tough thing to do. Dave, we've been threatening to do it for four years now, or something. I don't know. It's yeah, no.
 
 [00:37:12] Adam:  
 But we're gonna start with Captain Marvel, and then we’re gonna go from there. And I've also been feeling lately like it's been too long since I've watched the last hour of Endgame, which has been something I've watched the last hour of Endgame I think seven or eight times now.
@@ -608,7 +608,7 @@ So many of them.
 Alternate Black Widow deaths,
 
 [00:38:14] Norm:  
-and like creatively, all of them look great to me. To be able to then, in the process, in the chaos of filmmaking, have a vision to make a choice and say, " No, this isn't working," and then find something that ultimately, obviously, worked, and stick that. That is, I can't even imagine what it takes.
+And like creatively, all of them look great to me. To be able to then, in the process, in the chaos of filmmaking, have a vision to make a choice and say, " No, this isn't working," and then find something that ultimately, obviously, worked, and stick that. That is, I can't even imagine what it takes.
 
 [00:38:33] Adam:  
 It's funny that you mention that because I think the same thing when I watch an alternate scene and I see how much work everyone did to make that scene work, and the actors and the post-production and everything, and somebody watched it and they're like, " Oh, we’re all agreeing, it's just not quite there." Okay, let's rewrite four scenes and make them all redo it. It’s - that’s. Can you imagine the responsibility?
@@ -620,7 +620,7 @@ Well, or even just sitting in the editing room, right? Like sitting in the editi
 Yeah. So I'm going to tease here. I spent a week on a large franchise production that's been pushed back. Otherwise, I'd be able to say what it is. And I got to watch a great director work with two great actors doing 12 takes of a scene, and it took them about three hours. And in the course of that scene, the first take I thought was freaking fine, just great, and the last take was world breaking. Like the everybody found seven new things to imbue that scene with over the course of 12 takes, with the director making small small changes and the actors making minor and major shifts, and also in the rhythm with each other. It was beautiful, beautiful, and it really made it clear. It made it clear that the kind of That that how difficult that job is as a director, to take these elements and make the stew of a film. You know,
 
 [00:40:14] Norm:  
-both in the moment and in the edit, and then also it requires trust. Honestly, right to be open with the collaborators because it's a very easy situation where everyone just says yes or defers to you, and people make the easy choice, and it's the hard choices that make great products.
+Both in the moment and in the edit, and then also it requires trust. Honestly, right to be open with the collaborators because it's a very easy situation where everyone just says yes or defers to you, and people make the easy choice, and it's the hard choices that make great products.
 
 [00:40:33] Adam:  
 Well, and then you watch the actors also trying slightly different things each time, and that there really is a magic. Sidney Lumet used to famously not watch the video tap; he would just listen because, in his opinion, he could tell if a scene was working by the rhythm of the actors talking to each other. And I really get that, right? You really see something like that when you're watching multiple takes of the same scene.
@@ -629,16 +629,16 @@ Well, and then you watch the actors also trying slightly different things each t
 And that's I'll go back to that Disney behind the scenes to the Mandalorian. As the directors, as Taika Waititi and Bryce Dallas Howard talked about their approaches. One of the things that Bryce Dallas Howard said was, " She was a newbie in production. She did the episode that was, um, the one where the the alien planet get invaded by the ATAT, and they have to kind of
 
 [00:41:22] Adam:  
-yeah, yeah, yeah, the
+Yeah, yeah, yeah, the
 
 [00:41:23] Norm:  
-right
+Right
 
 [00:41:23] Adam:  
 Seven Samurai
 
 [00:41:24] Norm:  
-seven exactly. And her approach as a new director was to watch the takes and to make sure every scene like a play could stand on its own, regardless of where you cut. And if the whole scene, if the whole four minute conversation worked and worked great, and then you cut from there, then you're going to get something great.
+Seven exactly. And her approach as a new director was to watch the takes and to make sure every scene like a play could stand on its own, regardless of where you cut. And if the whole scene, if the whole four minute conversation worked and worked great, and then you cut from there, then you're going to get something great.
 
 [00:41:45] Adam:  
 It's a great. It's lovely. You're reminding me that one of the things Sigourney Weaver said she got out of making Alien which was her first film, was you can't. She said, " I realized I can't worry about the full arc of the film's narrative. I have to play each scene." In and of itself, for the scene, I the director's job is to make it all work together. My job is to make each scene work, and again, that's like that that level of consciousness about how each of these pieces fits together is really amazing to watch happen. I love that we live in an age where we get so much granularity from the creatives in this process about how it works for them.
@@ -752,7 +752,7 @@ Absolutely, wear a mask, wear your mask.
 All right,
 
 [00:46:40] Will:  
-all right.
+All right.
 
 [00:46:41] Norm:  
 See you guys next week.

@@ -11,13 +11,13 @@ On that note, welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:06] Adam:  
 Hey,
 
 [00:00:07] Unknown speaker:  
-welcome back!
+Welcome back!
 
 [00:00:07] Adam:  
 Thank you. I, you've been gone longer than I have.
@@ -74,7 +74,7 @@ Oh man,
 Yeah,
 
 [00:01:09] Adam:  
-but it's another show for the Discovery family of networks.
+But it's another show for the Discovery family of networks.
 
 [00:01:13] Norm:  
 Okay.
@@ -98,13 +98,13 @@ Back to back is really interesting because the watching you in the past three mo
 Yeah.
 
 [00:01:44] Norm:  
-and you know TV show showrunners and you were invigorated.
+And you know TV show showrunners and you were invigorated.
 
 [00:01:48] Adam:  
 Yeah,
 
 [00:01:49] Norm:  
-it feels like this is the perfect time to not let that energy wane to roll into another production.
+It feels like this is the perfect time to not let that energy wane to roll into another production.
 
 [00:01:55] Adam:  
 And these aren't. It's not like this is seasonal. These are just new modes of working. So for the longest time, we did all the tested stuff while I was shooting full time.
@@ -143,7 +143,7 @@ Yeah, yeah, yeah. It's all me. It's all building.
 Okay,
 
 [00:03:16] Adam:  
-it's a lot of construction.
+It's a lot of construction.
 
 [00:03:17] Will:  
 Very excited about.
@@ -152,7 +152,7 @@ Very excited about.
 Oh no, I'm super psyched. So
 
 [00:03:21] Will:  
-what else is going on?
+What else is going on?
 
 [00:03:23] Adam:  
 So,
@@ -161,13 +161,13 @@ So,
 Well, yeah, I was about to say,
 
 [00:03:27] Adam:  
-go for the segue.
+Go for the segue.
 
 [00:03:29] Norm:  
 You're returning here, but also
 
 [00:03:29] Unknown speaker:  
-one,
+One,
 
 [00:03:29] Norm:  
 Yeah.
@@ -230,7 +230,7 @@ Something that's interesting is also when you started the original show. That se
 Yeah,
 
 [00:05:06] Norm:  
-you didn't have this cave, obviously.
+You didn't have this cave, obviously.
 
 [00:05:09] Adam:  
 No, but a lot of that stuff in that room did come from my personal collection.
@@ -245,13 +245,13 @@ It came from the storage space over my other storage space here in the mission.
 Okay,
 
 [00:05:18] Adam:  
-that used to be my first shop.
+That used to be my first shop.
 
 [00:05:19] Norm:  
 So I didn't know if for Junior, because very clearly for Junior, a lot of this production design, set design was informed by the stuff you had and stuff you wanted to infuse with, and also, of course being true to what you did when the other show. How was that different? Or like this? This felt like I remember when you were setting up. It was a truckload of stuff that it was
 
 [00:05:38] Adam:  
-a truckload. It frankly, it was hard to get the density that I wanted because I want the I always want the set to not feel like a set.
+A truckload. It frankly, it was hard to get the density that I wanted because I want the I always want the set to not feel like a set.
 
 [00:05:38] Norm:  
 Yeah.
@@ -278,10 +278,10 @@ Totally. And for fans of Tested, I do. I did recognize a few things here and the
 Yes,
 
 [00:06:36] Norm:  
-that will be fun for
+That will be fun for
 
 [00:06:44] Adam:  
-nice little Easter eggs for fans of tested.
+Nice little Easter eggs for fans of tested.
 
 [00:06:44] Norm:  
 Yeah.
@@ -311,7 +311,7 @@ They hate that when I do that. I know.
 Look, people are going to be able to freeze frame, and they'll get just like a three frames there because he swung it out to the end. So,
 
 [00:07:16] Adam:  
-so this is going out on Thursday morning.
+So this is going out on Thursday morning.
 
 [00:07:16] Norm:  
 Yeah.
@@ -326,7 +326,7 @@ Look, the thing I want to say was Patton Oswalt, but it probably wasn't. Whoever
 My personal favorite. Hold on, I got to find this
 
 [00:07:38] Will:  
-treason.
+Treason.
 
 [00:07:38] Adam:  
 That, but did you see Paul F. Tompkins' response?
@@ -416,7 +416,7 @@ Sometimes that's all you need too.
 You had to go out in the backyard and crank the satellite to a different place to get the Playboy Channel. It wasn't
 
 [00:10:06] Norm:  
-the measure of a good picture, right?
+The measure of a good picture, right?
 
 [00:10:08] Adam:  
 Did you ever see Brainstorm?
@@ -434,10 +434,10 @@ Hmm.
 Terrific movie. Louise Fletcher, Cliff Robertson. Terrific movie. Actually directed by Doug Trumbull. One of I think the one of two movies he directed
 
 [00:10:23] Norm:  
-after this. He did the special effects
+After this. He did the special effects
 
 [00:10:25] Adam:  
-after he did, and he can continue to do visual effects. But at one point in Brainstorm, it's about Natalie Wood. She's a designer, industrial designer, married to a scientist played by a very young Chris Walken, and she's having flashbacks to the life of their marriage at one point in the film. And there's this one point at which he's in their backyard, and there's this giant satellite dish back there, and it's literally like 20 feet in diameter. And he goes, " You can put flowers all around it. I don't know what you're so upset about." That is the worst Christopher Walken impression I know. I made it sound like Bernie Sanders.
+After he did, and he can continue to do visual effects. But at one point in Brainstorm, it's about Natalie Wood. She's a designer, industrial designer, married to a scientist played by a very young Chris Walken, and she's having flashbacks to the life of their marriage at one point in the film. And there's this one point at which he's in their backyard, and there's this giant satellite dish back there, and it's literally like 20 feet in diameter. And he goes, " You can put flowers all around it. I don't know what you're so upset about." That is the worst Christopher Walken impression I know. I made it sound like Bernie Sanders.
 
 [00:11:00] Will:  
 That was exceptionally bad.
@@ -473,10 +473,10 @@ Kafka and Schizopolis are different. And then,
 Wow,
 
 [00:11:22] Will:  
-he did Gray's Anatomy. A movie
+He did Gray's Anatomy. A movie
 
 [00:11:28] Norm:  
-sounds like a movie. All right.
+Sounds like a movie. All right.
 
 [00:11:30] Will:  
 And Out of Sight was the next one after that.
@@ -500,7 +500,7 @@ I've got gaps.
 I don't want to spoil the Limey, but Out of Sight has, and I just tweeted about this. My favorite love scene in any movie, and to remind you, she has gone up to Detroit to find Jack Foley, the bank robber, and she
 
 [00:11:56] Will:  
-is Clooney.
+Is Clooney.
 
 [00:11:57] Adam:  
 Clooney played by Clooney, and J Lo is in a hotel. And Clooney shows up. He finds her.
@@ -533,7 +533,7 @@ But as they're sitting having a drink, they're also having a seduction, and it's
 That’s the power of cinema.
 
 [00:13:01] Adam:  
-realize the seduction begins the moment they start speaking to each other.
+Realize the seduction begins the moment they start speaking to each other.
 
 [00:13:04] Will:  
 Is it? Is it the?
@@ -554,7 +554,7 @@ Lit, really, like sharp lighting with like.
 You mean like that
 
 [00:13:14] Will:  
-vertical blinds or like Venetian blinds or something like that? I can't remember.
+Vertical blinds or like Venetian blinds or something like that? I can't remember.
 
 [00:13:17] Adam:  
 That I don't quite remember, but so that time shifting is also a central, central storytelling aspect of the Limey. So clearly, Soderbergh, and again, if I ever meet him, I'm going to ask all about this.
@@ -566,7 +566,7 @@ Yeah.
 Clearly, that love scene from Out of Sight inspired him to see if he could structure a movie in a non-standard way, and The Limey is a total masterpiece in this regard. I love the Limey.
 
 [00:13:42] Norm:  
-every heist film he's done since the flash forward of is a that's a essential part of every heist film.
+Every heist film he's done since the flash forward of is a that's a essential part of every heist film.
 
 [00:13:42] Adam:  
 Interesting.
@@ -599,28 +599,28 @@ They cleaned out the sorry spoilers for a 20 year old movie. They cleaned out th
 Yeah
 
 [00:14:15] Will:  
-before days before the actual
+Before days before the actual
 
 [00:14:18] Adam:  
-not days before they were cleaning they were running different they were cleaning out a different vault than they thought they were cleaning out they weren't where they thought they were because they ran
+Not days before they were cleaning they were running different they were cleaning out a different vault than they thought they were cleaning out they weren't where they thought they were because they ran
 
 [00:14:27] Will:  
-tape they made a fake vault
+Tape they made a fake vault
 
 [00:14:28] Adam:  
-yeah they made a fake vault
+Yeah they made a fake vault
 
 [00:14:28] Norm:  
-got it
+Got it
 
 [00:14:28] Adam:  
-right so you get to see all the ways so there's a whole hidden subplot
+Right so you get to see all the ways so there's a whole hidden subplot
 
 [00:14:28] Norm:  
 Yeah
 
 [00:14:28] Adam:  
-of the heist in Ocean's Eleven that you don't get to see until after the real heist
+Of the heist in Ocean's Eleven that you don't get to see until after the real heist
 
 [00:14:28] Norm:  
 Right
@@ -629,7 +629,7 @@ Right
 Ocean's Eight follows the exact same
 
 [00:14:40] Norm:  
-yes it's wonderful the heist you didn't see
+Yes it's wonderful the heist you didn't see
 
 [00:14:43] Adam:  
 Yeah well so to be honest I look I want to talk about Ocean's Eight for a sec
@@ -650,22 +650,22 @@ Absolutely great Katherine Waterston. I love her. I love her.
 Yes,
 
 [00:14:55] Adam:  
-and I think I said this last time. She fills my Jennifer Ehle, super smart, really awesome, down to earth heroine.
+And I think I said this last time. She fills my Jennifer Ehle, super smart, really awesome, down to earth heroine.
 
 [00:15:08] Norm:  
 Yeah,
 
 [00:15:08] Adam:  
-just like you want her hold, you want her riding shotgun, or you want to ride shotgun while she drives.
+Just like you want her hold, you want her riding shotgun, or you want to ride shotgun while she drives.
 
 [00:15:14] Norm:  
 Yes,
 
 [00:15:15] Adam:  
-whichever doesn't matter
+Whichever doesn't matter
 
 [00:15:16] Will:  
-either way.
+Either way.
 
 [00:15:17] Adam:  
 So, Ocean's Eight,
@@ -674,7 +674,7 @@ So, Ocean's Eight,
 Ocean's Eight,
 
 [00:15:17] Adam:  
-super enjoyable.
+Super enjoyable.
 
 [00:15:20] Norm:  
 Yes,
@@ -707,7 +707,7 @@ No, I don't think so. I don't think Soderbergh was an executive producer on Ocea
 Okay,
 
 [00:15:52] Adam:  
-so that's a good question.
+So that's a good question.
 
 [00:15:53] Will:  
 But like that opening shot with Sandra Bullock. Like the chair and the table are in frame, then she just slides into it, and you're just like, " Wow, that is a Soderbergh ass Soderbergh shot right there."
@@ -731,7 +731,7 @@ That's what it gets me.
 What is stake in Ocean's
 
 [00:16:28] Adam:  
-is like Eleven? It’s not the money. So now Terry knows that Ocean's Twelve. The plot is now Terry knows, and it's like really after all that he just knows, and now he's going to ask for the money
+Is like Eleven? It’s not the money. So now Terry knows that Ocean's Twelve. The plot is now Terry knows, and it's like really after all that he just knows, and now he's going to ask for the money
 
 [00:16:36] Will:  
 And he's going to kill them.
@@ -746,7 +746,7 @@ I mean, but the lives at stake.
 Ocean's I always knew that that was what that was what Elliott Gould said in the first one,
 
 [00:16:44] Norm:  
-and I think what's it's what happens.
+And I think what's it's what happens.
 
 [00:16:46] Adam:  
 So it erased the stakes of Eleven.
@@ -755,7 +755,7 @@ So it erased the stakes of Eleven.
 Yeah,
 
 [00:16:46] Adam:  
-that's what I had a problem with the Twelve.
+That's what I had a problem with the Twelve.
 
 [00:16:49] Norm:  
 Right, right, and the best ones are the ones where the monetary stakes are what is the apparent stakes, the apparent gravitas stakes are in contrast to the real stakes, their emotional stakes. As him and Julia Roberts in the first one.
@@ -791,7 +791,7 @@ At that point, I was just like, " This is terrible. How unwatchable!" Sorry.
 Anne Hathaway is delightful in Ocean's Eight. Playing Anne Hathaway. Playing
 
 [00:17:31] Norm:  
-essentially.
+Essentially.
 
 [00:17:32] Will:  
 Playing like an awful caricature of Anne Hathaway. Presumably,
@@ -827,7 +827,7 @@ Sarah Polley,
 Mindy Kaling. Awkwafina,
 
 [00:18:26] Will:  
-and oh God, the I can't remember what's her name from all the Tim Burton movies.
+And oh God, the I can't remember what's her name from all the Tim Burton movies.
 
 [00:18:34] Norm:  
 Helen Bonham Carter.
@@ -851,7 +851,7 @@ Yeah. And I would love to retire the " I put a film of the camera in front of th
 But like that's
 
 [00:19:21] Adam:  
-that's. I remember that from the Six Million Dollar Man. He did that in one of the episodes.
+That's. I remember that from the Six Million Dollar Man. He did that in one of the episodes.
 
 [00:19:26] Will:  
 Do you have like a projector and just
@@ -863,7 +863,7 @@ No, no, no? Just look like a Polaroid in a snap frame.
 What about alligator clips on the cables? And now I've tapped into your security feeds. Right,
 
 [00:19:34] Will:  
-look, man, you break that encryption right away.
+Look, man, you break that encryption right away.
 
 [00:19:37] Adam:  
 Ocean's Eleven is so good.
@@ -875,7 +875,7 @@ I watched recently in terms of old movies. I watched rewatch all of Heat.
 Oh, So I was going to bring that up in terms of heist films with stakes because
 
 [00:21:13] Norm:  
-it's at the other end of the heist, like goofy, fun, crazy, intense.
+It's at the other end of the heist, like goofy, fun, crazy, intense.
 
 [00:21:18] Adam:  
 I have Heat has one of my favorite moments in any movie, which is when Val Kilmer's comes out of the bank and he thinks he sees a cop. He picks up his M16 and just starts spraying the street with bullets. There is not a pause. There is nothing, and I was like, " Whoa!" I had not seen that before.
@@ -887,13 +887,13 @@ Well, and then that that whole scene that begins it right because they're so con
 Well, that. And then the scene at the airport with Pacino and Robert De Niro when you're like De Niro makes good on the have to be able to walk away at any moment you know monologue from earlier with the
 
 [00:22:15] Norm:  
-hotel yeah the hotel yeah yeah yeah
+Hotel yeah the hotel yeah yeah yeah
 
 [00:22:17] Will:  
-and it's like that is just like at that point De Niro and Pacino were at the peaks of their
+And it's like that is just like at that point De Niro and Pacino were at the peaks of their
 
 [00:22:17] Norm:  
-so amazing
+So amazing
 
 [00:22:17] Will:  
 Of their trajectories
@@ -926,22 +926,22 @@ So one of the things I'll say about Man is he reminds me a little of Alan Parker
 Bugsy Malone or Bugsy
 
 [00:23:08] Adam:  
-movie with children starring Scott Baio.
+Movie with children starring Scott Baio.
 
 [00:23:11] Will:  
 Okay, wow,
 
 [00:23:12] Adam:  
-which is a total. It's like wacky packages of movies. It's a complete bizarro universe movie.
+Which is a total. It's like wacky packages of movies. It's a complete bizarro universe movie.
 
 [00:23:15] Will:  
-kind of like a Danny Boyle. Like he does a little something different every time.
+Kind of like a Danny Boyle. Like he does a little something different every time.
 
 [00:23:19] Adam:  
 Not really, because Parker was Parker and Mann are both incredible craftspeople. Like that the just in terms of setting a frame, setting a scene, setting a mise en scène, they're the best. But sometimes they're so good at it, I find personally the films leave me a little cold. Like there's a little warmth missing, and
 
 [00:23:38] Norm:  
-and I think Heat avoids that because he had two characters that were inspired by real characters.
+And I think Heat avoids that because he had two characters that were inspired by real characters.
 
 [00:23:44] Adam:  
 That's a good point.
@@ -959,13 +959,13 @@ Pacino pulls De Niro over and says, can I buy you a coffee? That is based on a r
 Is it really
 
 [00:23:56] Norm:  
-that the cop that. Pacino's based on had and got
+That the cop that. Pacino's based on had and got
 
 [00:24:00] Adam:  
 No way.
 
 [00:24:01] Norm:  
-had coffee with the person he was hunting.
+Had coffee with the person he was hunting.
 
 [00:24:03] Adam:  
 That's cool.
@@ -1001,7 +1001,7 @@ That’s every movie.
 A little bit. So
 
 [00:24:27] Norm:  
-it's every movie. I must know everything about it.
+It's every movie. I must know everything about it.
 
 [00:24:30] Adam:  
 That's really awesome. I totally agree with that.
@@ -1013,7 +1013,7 @@ The thing about Heat, watching it in the theater when it came out, I was just en
 Well, that's why when it was released, it was two
 
 [00:24:46] Adam:  
-movies take a long time.
+Movies take a long time.
 
 [00:24:47] Will:  
 It was two VHS tapes. I have the two V. It's only VHS tape I kept.
@@ -1037,16 +1037,16 @@ Which neither of you watched it?
 I watched season two,
 
 [00:25:02] Will:  
-season one.
+Season one.
 
 [00:25:03] Adam:  
 I we have we can't quite binge it. We find in my house
 
 [00:25:08] Norm:  
-it's brutal
+It's brutal
 
 [00:25:08] Adam:  
-because it's too much. It's too exhausting.
+Because it's too much. It's too exhausting.
 
 [00:25:11] Norm:  
 Yeah,
@@ -1079,7 +1079,7 @@ I appreciate you sticking with it because I usually give up after two episodes.
 Well, they're like 20 minutes long, so it's a little bit easier. Because it's you know it's animated
 
 [00:25:46] Adam:  
-still I'm merciless.
+Still I'm merciless.
 
 [00:25:47] Will:  
 Yeah, I would just go straight to the like the setup's really interesting. The characters are good. The first few episodes, they clearly had no idea what kind of show they're making, and then like they had to get through world building or whatever, and then it picks up really nicely. All right, but I would just skip straight to the fourth episode probably and start watching if you're interested in new Matt Groening, Futurama style show about fantasy. It's clearly very Game of Thrones slash maybe a little bit Lord of the Rings, but mostly Game of Thrones inspired.
@@ -1100,7 +1100,7 @@ You handed us each one as homework last time, and I haven't started reading it.
 Oh no, they're really enjoyable. They're worth reading. There's like 22 of them. And my production manager on Junior, Elizabeth Daly, also a fan of Jack Reacher, the first IRL person that I have met that I know that also reads them all, and introduced me to the Michael Collins Harry Bosch novels
 
 [00:26:46] Norm:  
-of which Amazon has a TV show based on.
+Of which Amazon has a TV show based on.
 
 [00:26:49] Adam:  
 Yes, starring that great actor who played the bad guy from Lost,
@@ -1136,7 +1136,7 @@ Hold on, I thought you're not talking about the guy who played the alien host in
 In the first
 
 [00:27:14] Will:  
-first Men in Black.
+First Men in Black.
 
 [00:27:15] Adam:  
 No, no, no, no, no. No, that's Vincent D'Onofrio.
@@ -1154,13 +1154,13 @@ Titus Welliver.
 Yeah,
 
 [00:27:22] Adam:  
-what a name!
+What a name!
 
 [00:27:23] Will:  
 That's a pretty amazing name. That is a
 
 [00:27:24] Norm:  
-challenging name. I may be pronouncing it, but all the letters are there.
+Challenging name. I may be pronouncing it, but all the letters are there.
 
 [00:27:26] Adam:  
 I want him to do a movie with Hannibal Buress.
@@ -1181,7 +1181,7 @@ Well, and you can't ever like casting one of those characters that someone spent
 Yeah,
 
 [00:28:37] Adam:  
-it's just a better movie than it is a Jack Reacher.
+It's just a better movie than it is a Jack Reacher.
 
 [00:28:39] Norm:  
 Chris McQuarrie talks about how the fan service he did in that movie goes completely unappreciated. Like, there's a scene where Tom Cruise has changed out of his clothes, and every scar is a from a scar from an old Jack Reacher book.
@@ -1208,7 +1208,7 @@ Yeah, the Jim from the Office as Jack Ryan, which I think is the best casting th
 No, no, no,
 
 [00:29:37] Will:  
-maybe Chris Pine,
+Maybe Chris Pine,
 
 [00:29:37] Norm:  
 Harrison Ford.
@@ -1229,7 +1229,7 @@ No, none of us said Ben Affleck. None of us said Ben Affleck.
 Wait, Ben Affleck played Jack Ryan
 
 [00:29:52] Will:  
-twice.
+Twice.
 
 [00:29:53] Norm:  
 Sum of All Fears. Once,
@@ -1295,7 +1295,7 @@ I remember reading about John Woo's account of making his first American movie, 
 That one's okay
 
 [00:30:50] Adam:  
-with Jean-Claude Van Damme and Wilford Brimley. But what he didn't know was Wilford Brimley. Yeah, I know. Diabetes was was. He didn't realize when he signed on to make the movie that Jean Claude Van Damme having final cut would mean that he would come into the edit room and say, " You need to change this shot because you can't see my butt. I need you to feature my butt in this scene where I am kicking this guy."
+With Jean-Claude Van Damme and Wilford Brimley. But what he didn't know was Wilford Brimley. Yeah, I know. Diabetes was was. He didn't realize when he signed on to make the movie that Jean Claude Van Damme having final cut would mean that he would come into the edit room and say, " You need to change this shot because you can't see my butt. I need you to feature my butt in this scene where I am kicking this guy."
 
 [00:31:16] Norm:  
 Cinema.
@@ -1337,7 +1337,7 @@ I like Chris Pine a lot.
 Here is why I like it: Keira Knightley, who I just think is
 
 [00:31:56] Will:  
-always is good,
+Always is good,
 
 [00:31:56] Adam:  
 Awesome,
@@ -1361,7 +1361,7 @@ Starred as a Russian.
 Yeah, so Branagh directed Jack Ryan. So it's great, and he is a fantastic villain. Kenneth Branagh is a wonderful villain,
 
 [00:32:15] Norm:  
-and it's also a zero-stake story.
+And it's also a zero-stake story.
 
 [00:32:17] Adam:  
 Sure,
@@ -1433,13 +1433,13 @@ I've got that wrong. It's not Anne Archer.
 No. Presumed Innocent.
 
 [00:33:08] Norm:  
-the Scott Turow novel. We need to be the podcast equivalent of the Wikipedia slash IMDb. Click a link. Click a link. Click a link. That's what we did, guys. We started with Ocean's Eleven.
+The Scott Turow novel. We need to be the podcast equivalent of the Wikipedia slash IMDb. Click a link. Click a link. Click a link. That's what we did, guys. We started with Ocean's Eleven.
 
 [00:33:20] Adam:  
 So so then
 
 [00:33:21] Norm:  
-link deep linked our way down.
+Link deep linked our way down.
 
 [00:33:23] Adam:  
 I was in L. A. A couple weekends ago doing a fundraiser with Traci Des Jardins and Mary Sue Milliken at Mary Sue's house. Speaking of Mary Sue, and we were the person who had purchased the fundraiser.
@@ -1451,7 +1451,7 @@ Mary Sue Milliken is not a Mary Sue, by the way.
 No, she's totally not a Mary Sue. Yeah. Although she is pretty good at everything,
 
 [00:33:42] Will:  
-she's wonderful.
+She's wonderful.
 
 [00:33:43] Adam:  
 The person who had purchased the fundraiser, we were talking about Jack Reacher because I was finishing a Jack Reacher novel, and they said, " Oh, there's a Jack Reacher television series coming up," and I was like, " Oh my god, that sounds amazing!" And we went down this long garden path before I looked it up on my phone and realized it was Jack Ryan, not Jack Reacher.
@@ -1514,7 +1514,7 @@ Absolutely perfect movie, and Michelle Yeoh is the original badass of badasses. 
 Oh,
 
 [00:35:51] Unknown speaker:  
-what for?
+What for?
 
 [00:35:52] Norm:  
 I believe she does Cantonese, not Mandarin.
@@ -1541,7 +1541,7 @@ Yeah, totally amazing.
 So I didn't. I haven't read the Jack Reacher book yet because I've been tearing through novels. Over the last couple of weeks,
 
 [00:35:59] Adam:  
-what which novels?
+What which novels?
 
 [00:35:59] Will:  
 So I read John Scalzi's book, The Collapsing Empire, which came out last year.
@@ -1562,13 +1562,13 @@ Okay, so Aurora is notable because it's basically the Kim Stanley Robinson is a 
 By the way,
 
 [00:36:33] Will:  
-and Aurora basically looks at the idea of generation ships and how there's no our even our envisioning of future technology isn't going to let us stay in a sealed ecosystem for 300 years to get to you know even the nearest star system.
+And Aurora basically looks at the idea of generation ships and how there's no our even our envisioning of future technology isn't going to let us stay in a sealed ecosystem for 300 years to get to you know even the nearest star system.
 
 [00:36:49] Adam:  
 If you're in the middle,
 
 [00:36:50] Will:  
-it's real bad. Things go bad. It's not great.
+It's real bad. Things go bad. It's not great.
 
 [00:36:53] Adam:  
 So Scalzi's Collapsing Empire is similar.
@@ -1580,7 +1580,7 @@ Scalzi's book is a farther future hard science fiction. Look at that kind of stu
 Love John,
 
 [00:37:01] Will:  
-and it's got like empire building. It's very like. Yeah, it's good. It's very good. It's very entertaining. It's something completely different than anything he's done before. And then I follow that up with Mary Robinette Kowal's books, " The Calculating Stars" and " The Fated Sky."
+And it's got like empire building. It's very like. Yeah, it's good. It's very good. It's very entertaining. It's something completely different than anything he's done before. And then I follow that up with Mary Robinette Kowal's books, " The Calculating Stars" and " The Fated Sky."
 
 [00:37:18] Adam:  
 Oh, I don't know about these.
@@ -1592,7 +1592,7 @@ So Mary, I met Mary at Ord Camp earlier this year, and she's like in the Pat Rot
 Yeah.
 
 [00:37:31] Will:  
-authors circle. And at the risk of being doing the reductive, awful thing, " The Fated Skies" and " Calculating Stars" start with " Calculating Stars." It's kind of post apocalyptic historical fiction. So imagine imagine Seveneves and Hidden Figures, and like '50s Earth, something goes really bad, and people realize that hey, we've got to really accelerate the space program.
+Authors circle. And at the risk of being doing the reductive, awful thing, " The Fated Skies" and " Calculating Stars" start with " Calculating Stars." It's kind of post apocalyptic historical fiction. So imagine imagine Seveneves and Hidden Figures, and like '50s Earth, something goes really bad, and people realize that hey, we've got to really accelerate the space program.
 
 [00:38:00] Adam:  
 Oh, okay.
@@ -1652,7 +1652,7 @@ He's missing daughter, so he's looking for his daughter, and it's emotional. You
 Yeah.
 
 [00:39:13] Norm:  
-is really well done.
+Is really well done.
 
 [00:39:34] Will:  
 Did he direct it, or

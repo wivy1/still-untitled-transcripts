@@ -62,13 +62,13 @@ Wow, that's awesome. I appreciate that.
 Yeah, but no, it's I mean, it's but
 
 [00:02:00] Adam:  
-the smoke content in the air is such that from the middle of the Bay Bridge, you can't see San Francisco right now.
+The smoke content in the air is such that from the middle of the Bay Bridge, you can't see San Francisco right now.
 
 [00:02:05] Will:  
 We It's unavoidable. Like the kids are all locked up inside all the time. Yeah, my
 
 [00:02:11] Adam:  
-dogs are walking about 10 minutes a day. Yeah, three, three minute increments.
+Dogs are walking about 10 minutes a day. Yeah, three, three minute increments.
 
 [00:02:15] Kayte:  
 Everybody on the streets wearing masks.
@@ -119,7 +119,7 @@ Yeah, yeah, you don't sound like Katharine Hepburn.
 [unclear: I / now, I’m sorry. I]
 
 [00:03:47] Kayte:  
-do usually enjoy when my voice gets deeper with a cold because I have like a normal person's voice instead of this like high eight-year-old tone.
+Do usually enjoy when my voice gets deeper with a cold because I have like a normal person's voice instead of this like high eight-year-old tone.
 
 [00:03:56] Adam:  
 So hello, everybody.
@@ -134,7 +134,7 @@ It is Thanksgiving week. At as this is being played, we're recording this a week
 Yes,
 
 [00:04:18] Will:  
-beautiful. Probably no turkey though, huh?
+Beautiful. Probably no turkey though, huh?
 
 [00:04:21] Adam:  
 No, so we are gonna, yeah, we're gonna miss the turkey dinner. Maybe we'll do it when we get back.
@@ -149,13 +149,13 @@ Right?
 It's not like the pilgrim day,
 
 [00:04:32] Adam:  
-and I love Thanksgiving cuisine. I'm like a big fan of the whole of the whole menu.
+And I love Thanksgiving cuisine. I'm like a big fan of the whole of the whole menu.
 
 [00:04:37] Will:  
 It's, I
 
 [00:04:38] Adam:  
-like a good spatchcocked turkey. Turkey.
+Like a good spatchcocked turkey. Turkey.
 
 [00:04:40] Will:  
 Oh yeah, I spatchcock the hell out of a turkey every year.
@@ -164,7 +164,7 @@ Oh yeah, I spatchcock the hell out of a turkey every year.
 Obviously, I as a vegetarian, I've always just gone nuts for the sides. Even as a kid, when I ate meat, like I just give me all the potatoes and greens,
 
 [00:04:52] Adam:  
-yams with marshmallow topping.
+Yams with marshmallow topping.
 
 [00:04:55] Will:  
 I don’t like the marshmallow. I like look. I'll go hog on a green bean casserole, but the marshmallow yams, not so much. We were just a sliced sweet potatoes with some brown sugar on top.
@@ -221,7 +221,7 @@ Yay meat.
 Yeah, that's not. But yeah, so I
 
 [00:06:30] Kayte:  
-do always look forward to it. My family grows apples. They have an apple orchard, and so every year I go and I harvest it, and usually at that time around October, I'll make a couple of pies and then I'll freeze them, and so I always have one for Thanksgiving to pull out and have fresh apple pie. And there's an area that specializes in Gravenstein apples, which if you've never had one, they taste like a Starburst. They're amazing.
+Do always look forward to it. My family grows apples. They have an apple orchard, and so every year I go and I harvest it, and usually at that time around October, I'll make a couple of pies and then I'll freeze them, and so I always have one for Thanksgiving to pull out and have fresh apple pie. And there's an area that specializes in Gravenstein apples, which if you've never had one, they taste like a Starburst. They're amazing.
 
 [00:06:30] Will:  
 What?
@@ -257,7 +257,7 @@ No, he didn’t.
 Young teenage Jamie Hyneman with hair past his shoulders, riding a horse
 
 [00:07:33] Kayte:  
-with a mustache. I hope.
+With a mustache. I hope.
 
 [00:07:35] Adam:  
 I have no idea. No, I don't think so.
@@ -266,13 +266,13 @@ I have no idea. No, I don't think so.
 I can imagine
 
 [00:07:37] Adam:  
-he showed me a picture once of him in high school, and I mean, with this long, straight Richard O'Brien hair.
+He showed me a picture once of him in high school, and I mean, with this long, straight Richard O'Brien hair.
 
 [00:07:37] Unknown speaker (Adam or Kayte):  
 Wow,
 
 [00:07:37] Adam:  
-like blonde, blonde, blonde, all the way past his shoulders.
+Like blonde, blonde, blonde, all the way past his shoulders.
 
 [00:07:37] Will:  
 Like the '70s or early '80s, probably?
@@ -296,7 +296,7 @@ Columbus, Indiana.
 So I grew up on a cut-your-own Christmas tree farm, which like official
 
 [00:08:07] Adam:  
-or unofficial?
+Or unofficial?
 
 [00:08:09] Will:  
 We charged people. There was there were cash transactions. We did have an occasional person try to drive up and steal a tree late at night. We usually just gave it to him because you know if you're Desperate enough to steal a Christmas tree, probably you could use the $10 Christmas tree. But it was interesting living on a farm that people came to like to harvest something,
@@ -317,7 +317,7 @@ It is
 Right. Your bones are all made of plastic. You recover from injuries quickly.
 
 [00:08:46] Will:  
-true, Like fingers still grow back at that age.
+True, Like fingers still grow back at that age.
 
 [00:08:48] Adam:  
 Exactly.
@@ -335,7 +335,7 @@ So we had hand handsaws.
 The double
 
 [00:08:57] Will:  
-the no no just the one sided one because
+The no no just the one sided one because
 
 [00:08:59] Unknown speaker (Will then Kayte then Will then Kayte, or Kayte):  
 [unclear: wow, Christmas trees aren’t two sided around / Christmas trees aren’t too big / Wow, Christmas trees are too big. Oh, I see. It’s around].
@@ -380,19 +380,19 @@ Yeah. And dude, he was 60 feet up in that tree before you blinked. Like I went i
 Right,
 
 [00:09:57] Will:  
-and they took it down in just 10 10 foot segments, and they you know tie it off on the bottom and the top, and then cut it, and it would swing, and then they lower it down,
+And they took it down in just 10 10 foot segments, and they you know tie it off on the bottom and the top, and then cut it, and it would swing, and then they lower it down,
 
 [00:10:35] Adam:  
 and all of that knowledge that they have, I mean the thing about what I was talking about YouTube videos of tree surgery gone wrong is because it's a really complex engineering feat with things that don't behave the way you think they're going to behave that they can get caught up on stuff, and so watching real professionals do it is such a so there's a video that just went viral a few days ago of some guys who were like they'd cut a branch and as it swung off the tree they're letting it out so it literally swings over to a truck where they boop drop it in the back of the flatbed
 
 [00:11:06] Will:  
-it's amazing
+It's amazing
 
 [00:11:07] Adam:  
 Yeah
 
 [00:11:07] Will:  
-yeah these these guys one of the things that they have that I'd never seen before Is a giant belt that goes around the base of the tree. It's like a nylon webbing that was like a foot foot wide, and then it has maybe an 18 inch diameter. But looks like a tire, a wheel hub on a car that they wrap around, and they use that as the brake on the belay, so that one guy can lower 400 pounds of log without having to use like a block and tackle or something off just a single pulley. And it's amazing, like it's so much like. And they don't go to arborist school for this. Like these guys go on, and the guy who's the 80 year old was like, " Yeah, I apprenticed when I was 14 years old, and I worked for the city for a long time, and I've just been cutting down big trees in Northern California my entire life. It's what I do. Wow, very cool.
+Yeah these these guys one of the things that they have that I'd never seen before Is a giant belt that goes around the base of the tree. It's like a nylon webbing that was like a foot foot wide, and then it has maybe an 18 inch diameter. But looks like a tire, a wheel hub on a car that they wrap around, and they use that as the brake on the belay, so that one guy can lower 400 pounds of log without having to use like a block and tackle or something off just a single pulley. And it's amazing, like it's so much like. And they don't go to arborist school for this. Like these guys go on, and the guy who's the 80 year old was like, " Yeah, I apprenticed when I was 14 years old, and I worked for the city for a long time, and I've just been cutting down big trees in Northern California my entire life. It's what I do. Wow, very cool.
 
 [00:11:57] Adam:  
 Yeah, I love watching specialized crafts people like that
@@ -401,7 +401,7 @@ Yeah, I love watching specialized crafts people like that
 Oh, definitely.
 
 [00:11:57] Adam:  
-apply their trade. Right, what was that?
+Apply their trade. Right, what was that?
 
 [00:12:04] Will:  
 Nothing. Don't worry about it. It's probably fine. I
@@ -464,7 +464,7 @@ The jet wood lathe that I have here, I should show it to you. We did a bowl turn
 Oh, you're
 
 [00:13:58] Adam:  
-very reasonably priced wood lathe.
+Very reasonably priced wood lathe.
 
 [00:14:01] Will:  
 Okay.
@@ -503,7 +503,7 @@ MythBusters Seniors. 25 old people.
 Look, it's I won't lie. It's definitely got some some some of that DNA in it because it's me. But literally just this week we've started official pre production on it, and MythBusters Junior is going to air starting January 2. 10 Episodes. I couldn't be prouder of them. I cannot wait to see the world receive these six new MythBusters and embrace them into their hearts. They
 
 [00:14:55] Kayte:  
-are a delight. I've met them a few times, and I've you know been chatting, and we keep up on social media with a few of the kids, and I just love them. And what's funny is that I feel bad referring to them as the kids too, because for so much of it, like I have so much to learn from them. Like they are all so capable.
+Are a delight. I've met them a few times, and I've you know been chatting, and we keep up on social media with a few of the kids, and I just love them. And what's funny is that I feel bad referring to them as the kids too, because for so much of it, like I have so much to learn from them. Like they are all so capable.
 
 [00:15:12] Adam:  
 I worked really hard on set to not say kids as much as possible, just to say MythBusters colleagues, friends, these fellow scientists.
@@ -524,7 +524,7 @@ Yes, Avery, the Norm and Danica's beautiful baby boy.
 Very good. Congratulations from all of us. I wasn’t here last week, so I didn’t get to say, but yeah,
 
 [00:16:09] Adam:  
-so exciting. I loved seeing. Look, Norm is a force of nature who works so incredibly hard. Like I can't believe what Norm can get done in a normal day, and it was delightful to see him really at the end of his exhaustion rope the other day, just like a kind of a wrung out washcloth.
+So exciting. I loved seeing. Look, Norm is a force of nature who works so incredibly hard. Like I can't believe what Norm can get done in a normal day, and it was delightful to see him really at the end of his exhaustion rope the other day, just like a kind of a wrung out washcloth.
 
 [00:16:30] Will:  
 So we we went, Gina and I went to see them when they were in the hospital still, and then Gina went back to help, like just give an extra pair of hands the next day. And she said after she'd been there for a few hours, she's like Norm. Norm said, " Hey, so when when do you get to sleep again?" And and Gina said, " Oh, well, I mean, my our daughter is six almost, and not yet. So you know,
@@ -533,7 +533,7 @@ So we we went, Gina and I went to see them when they were in the hospital still,
 Yeah, there's a point at which they start to be able to. Well, so we went through this thing, right? They get to about, at about six or seven, about this age, you start to be able to like tell them you can go turn on cartoons on Saturday morning, so mom and dad can sleep in. If you have two kids, that just means you can go spend five minutes pretending to watch TV before you start to fight, and I have to get up and take care of it. She could
 
 [00:17:18] Will:  
-get two TVs.
+Get two TVs.
 
 [00:17:19] Adam:  
 Well, so with our boys, thing one and thing two, they did that for years. They got up on Saturday mornings and watched TV, and that was great. My wife and I slept in, and then around about my 40th birthday, I guess they're I can't quite remember. Do all the math in my head about how old they are. I think they're about just under eight years old. I bought myself a brand new Sony Bravia 40 inch television, which at that point was like the biggest LCD TV you could get, and it was beautiful. And it was my 40th birthday present to myself. And I probably told this story on the podcast before years ago, but I'm woken up at six in the morning on my birthday, and it's thing one. And he said, my brother and I were playing with lightsabers, and we accidentally smacked a TV.
@@ -653,7 +653,7 @@ We have been watching last a couple weeks ago. We watched a bunch of the CNN doc
 Oh,
 
 [00:22:59] Adam:  
-which
+Which
 
 [00:23:08] Kayte:  
 I've heard that's amazing.
@@ -683,13 +683,13 @@ Yeah, so that’s been really enjoyable watching that
 That’s awesome.
 
 [00:23:39] Adam:  
-recapitulating our culture.
+Recapitulating our culture.
 
 [00:25:03] Will:  
 I we have started watching TV with the kiddo at night, and she's very into
 
 [00:25:10] Adam:  
-making a murderer,
+Making a murderer,
 
 [00:25:11] Will:  
 Manhunter. Actually,
@@ -707,13 +707,13 @@ true crime is a good place to start the six year olds.
 Yeah. Just, just look. We went straight. To True Detective season one, and she's a little creeped out by all the wooden monster things, but it seems like it's going to be fine. No, we've been watching American Ninja Warrior Junior, which is a new American Ninja Warrior,
 
 [00:25:33] Adam:  
-one of my favorite shows.
+One of my favorite shows.
 
 [00:25:35] Will:  
 It's great. I mean, the original Ninja Warrior from Japan was awesome,
 
 [00:25:38] Adam:  
-so amazing.
+So amazing.
 
 [00:25:39] Will:  
 The new the American Ninja Warrior the adult version is very very good. This they take three age ranges starting at like 9 and going up to 15 or 16, I think, and they kind of bracket them out in groups, and then they do head to head races against each other, and they each get like two passes through the course, so nobody's single eliminated. It's really really good. They do a good job telling the kids stories, but there's also a lot of like there's a lot of actual time on the obstacle course, which is kind of my one complaint about American Ninja Warrior
@@ -722,13 +722,13 @@ The new the American Ninja Warrior the adult version is very very good. This the
 Right.
 
 [00:26:07] Will:  
-the grown up version is it's a lot of talking about how awesome the people are and maybe not so much of them running the obstacle courses, but they put the kids they put these nine year olds on the same Obstacles as the grownups do.
+The grown up version is it's a lot of talking about how awesome the people are and maybe not so much of them running the obstacle courses, but they put the kids they put these nine year olds on the same Obstacles as the grownups do.
 
 [00:26:18] Adam:  
 Wow,
 
 [00:26:19] Will:  
-and like they don't chain 12 of them together,
+And like they don't chain 12 of them together,
 
 [00:26:22] Adam:  
 Right?
@@ -740,13 +740,13 @@ But like the some of the older kids do the wall where you chin up up one side th
 Right,
 
 [00:26:43] Will:  
-like they they'll they're going as hard as they can until they either wipe out or get to the end, and then they're they like they hug the competitor at the end, and it's like it's really positive and good and awesome.
+Like they they'll they're going as hard as they can until they either wipe out or get to the end, and then they're they like they hug the competitor at the end, and it's like it's really positive and good and awesome.
 
 [00:26:53] Kayte:  
 It's sort of like watching the like any of the British competition shows, sort of
 
 [00:26:57] Adam:  
-the Great British Bake Off.
+The Great British Bake Off.
 
 [00:26:59] Kayte:  
 Have you been watching the new season?
@@ -758,7 +758,7 @@ No, no.
 Well, so
 
 [00:27:03] Will:  
-is it good? I've been afraid to.
+Is it good? I've been afraid to.
 
 [00:27:04] Kayte:  
 Yeah, so I'm partial to the new hosts are Sandi and Noel, and I'm a huge fan of Mighty Boosh with Noel Fielding and QI. The new host is Sandi,
@@ -806,7 +806,7 @@ That's back with Mary Berry and Paul Hollywood,
 Yes.
 
 [00:28:12] Adam:  
-the physical embodiment of a husky.
+The physical embodiment of a husky.
 
 [00:28:12] Will:  
 Yeah.
@@ -845,13 +845,13 @@ Of course. It's fun, like the thing that I like about that show is it's relentle
 Right, right,
 
 [00:28:27] Will:  
-and break them. They actually send them home with the challenge at the end of one episode,
+And break them. They actually send them home with the challenge at the end of one episode,
 
 [00:28:27] Unknown speaker (Adam then Kayte or Unknown speaker):  
 [unclear: Love that one. Yeah / Yep. Exactly. Love that one. Yes].
 
 [00:28:27] Will:  
-so that they can have a week to practice at home.
+So that they can have a week to practice at home.
 
 [00:28:27] Unknown speaker (Will or Kayte):  
 [unclear: Yeah / Yep].
@@ -863,7 +863,7 @@ Before they come back to the tent the next weekend,
 That's incredible.
 
 [00:28:27] Will:  
-and it's really good.
+And it's really good.
 
 [00:28:48] Adam:  
 You should hear Traci Des Jardins has extolled many. Sorry, has told us many stories of being on Master Chef,
@@ -881,7 +881,7 @@ Well, they. Stick you in the room with infinite wine, hoping that people are goi
 She and Mary Sue Milliken have. I've heard some really great toe curling stories from them. Oh
 
 [00:29:30] Kayte:  
-my gosh! I had a friend who did casting for one of the Gordon Ramsay shows, where it's the competition
+My gosh! I had a friend who did casting for one of the Gordon Ramsay shows, where it's the competition
 
 [00:29:30] Adam:  
 Master Chef.
@@ -932,7 +932,7 @@ And I have to imagine when you see people that are in like the heat of this comp
 Right? But it's going to be all, yeah,
 
 [00:31:14] Will:  
-memorable for sure.
+Memorable for sure.
 
 [00:31:15] Adam:  
 Exactly, and that's actually one of the things that I delight so much in. A great British Bake Off is how much the show itself works to encourage the best from its contestants. It does not work to inhibit them; it works to augment them.
@@ -956,7 +956,7 @@ I mean, that's it. [unclear: Yeah / Yeah, yeah],
 Yes,
 
 [00:32:00] Will:  
-it's when you watch Big Brother, Survivor, or something like that. And I love Survivor, just to be clear. I like Big Brother. Like, I think the best job in the world is to design puzzles for Big Brother Survivor because it seems like a blast.
+It's when you watch Big Brother, Survivor, or something like that. And I love Survivor, just to be clear. I like Big Brother. Like, I think the best job in the world is to design puzzles for Big Brother Survivor because it seems like a blast.
 
 [00:32:14] Kayte:  
 [unclear: I’ll / Yeah. I’ll] help you do that sometimes.
@@ -1052,13 +1052,13 @@ It's there was a really great article I think in the Chronicle maybe four or fiv
 Yeah,
 
 [00:36:07] Will:  
-and they went through the whole thing, and you know they talk about prep, which is kind of to be expected, is more or less the same as everywhere except for it's at the French Laundry. And then the interesting thing to me was at the end of every service, they sit down. And everybody eats everything, and they make they try some new dishes and stuff like that. And everybody has family meal, and then they literally break down everything that went right and wrong with that service every single day.
+And they went through the whole thing, and you know they talk about prep, which is kind of to be expected, is more or less the same as everywhere except for it's at the French Laundry. And then the interesting thing to me was at the end of every service, they sit down. And everybody eats everything, and they make they try some new dishes and stuff like that. And everybody has family meal, and then they literally break down everything that went right and wrong with that service every single day.
 
 [00:36:29] Adam:  
 Wow,
 
 [00:36:29] Will:  
-which is astounding.
+Which is astounding.
 
 [00:36:31] Adam:  
 That's like NASA.
@@ -1070,13 +1070,13 @@ Yeah, yeah. I mean, that's exactly it. It's like NASA, but food.
 Yeah.
 
 [00:36:32] Will:  
-and that like that kind of approach you can apply to so much more than just you know just just your restaurant thing. How often do we finish something and then just
+And that like that kind of approach you can apply to so much more than just you know just just your restaurant thing. How often do we finish something and then just
 
 [00:36:46] Adam:  
 Really assess it.
 
 [00:36:46] Will:  
-move on to the next thing before even thinking about what we did right, what we did wrong, all that?
+Move on to the next thing before even thinking about what we did right, what we did wrong, all that?
 
 [00:36:50] Adam:  
 Exactly.
@@ -1115,4 +1115,4 @@ Bye, guys.
 [unclear: Thanks / Bye. Thanks]
 
 [00:37:34] Norm:  
-for listening this week. We'll see you next week.
+For listening this week. We'll see you next week.

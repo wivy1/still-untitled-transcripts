@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:05] Adam:  
 Well, hello, gentlemen.
@@ -47,10 +47,10 @@ Yeah, a little time off.
 Indeed,
 
 [00:01:48] Norm:  
-and it'll be fall in New York, so that's one of the great reasons we look forward to New York Comic Con every year. Fall in New York, October,
+And it'll be fall in New York, so that's one of the great reasons we look forward to New York Comic Con every year. Fall in New York, October,
 
 [00:01:54] Adam:  
-dude.
+Dude.
 
 [00:01:55] Will:  
 If you're lucky, it's the one of like the three good weeks of New York weather.
@@ -140,10 +140,10 @@ Oh, the sinking feeling,
 Yeah.
 
 [00:04:04] Will:  
-the smashed glass,
+The smashed glass,
 
 [00:04:05] Adam:  
-and I'm very sad about that. I, look, I didn't. Everything I lost is incredibly replaceable. Everything. They took some tools. They took some handy things I had in there, and I, I was kind of a dummy. I kept some things in there. There's no longer anything in there. It is bare as a bone.
+And I'm very sad about that. I, look, I didn't. Everything I lost is incredibly replaceable. Everything. They took some tools. They took some handy things I had in there, and I, I was kind of a dummy. I kept some things in there. There's no longer anything in there. It is bare as a bone.
 
 [00:04:28] Will:  
 This is a lesson everybody learns when they live in San Francisco. You learned in the past, and we we get lax. Like I have way more stuff in my car now than I should.
@@ -161,7 +161,7 @@ So I've been getting some calls, and I, I must admit, I'm not that interested in
 Yeah,
 
 [00:05:29] Adam:  
-policy problem.
+Policy problem.
 
 [00:05:31] Will:  
 Yeah, well, it's a, yeah, yeah, it's a combination. Yes, we don't build enough houses for the number of people who live here, so a single room, what, one bedroom apartment costs $4,000 a month,
@@ -170,7 +170,7 @@ Yeah, well, it's a, yeah, yeah, it's a combination. Yes, we don't build enough h
 Yeah,
 
 [00:05:40] Will:  
-which is insane.
+Which is insane.
 
 [00:05:41] Adam:  
 And around the world, like I'm very happy owning my house in San Francisco, but I'm also cognizant of the fact. That in every housing market in which housing is a good investment, there's a housing shortage. It's not a mystery as to why. And so the pains that San Francisco is going through of its homeless population, of its difficulty meeting its the needs of its inhabitants, they pain me. I you know I and I the tide of human misery here in the Mission is intense. But I I I worry that when it gets a lot of coverage, you end up with a lot of people that feel justified in blaming the homeless people themselves. And I do not.
@@ -278,7 +278,7 @@ Which again felt really funny to be at when it wasn't Comic Con.
 Yeah,
 
 [00:11:20] Adam:  
-parallel universe. And it was a wonderful day. Was that was really really fun? The costumes were jaw dropping.
+Parallel universe. And it was a wonderful day. Was that was really really fun? The costumes were jaw dropping.
 
 [00:11:28] Will:  
 Well, one of the neat things about the Twitch cosplay community is that a lot of people will show the in progress work. Like they check in and they do like if you're doing this if you have three hours of sewing to do, fire up the stream and do the sewing and answer questions and talk to people as you're building your costumes, and it's amazing.
@@ -293,7 +293,7 @@ It would be really easy to put together a cart that you have a couple of cameras
 Yeah,
 
 [00:12:10] Will:  
-that you can just kind of roll around the shop and stream out of.
+That you can just kind of roll around the shop and stream out of.
 
 [00:12:14] Adam:  
 Mm hmm.
@@ -314,16 +314,16 @@ and one of the things I loved most was how much granular detail there was on eac
 when you say craft, you mean things like things that we like quilting would
 
 [00:13:29] Adam:  
-things that people would call crafting, yes, scrapbooking, quilting. Again, cosplay would
+Things that people would call crafting, yes, scrapbooking, quilting. Again, cosplay would
 
 [00:13:33] Will:  
-it's girl stuff, Adam.
+It's girl stuff, Adam.
 
 [00:13:36] Adam:  
 Right,
 
 [00:13:36] Will:  
-but I'm like that's the crappy thing about that distinction,
+But I'm like that's the crappy thing about that distinction,
 
 [00:13:39] Adam:  
 Yeah, ridiculous gendering of the practice
@@ -338,7 +338,7 @@ Oh, absolutely!
 And then because they love sharing the assets, they put turnarounds all the graphics. It's all digital, right? And
 
 [00:14:01] Adam:  
-many of these finalists had plenty of deals and commissions from video game companies, so it's this wonderful self perpetuating.
+Many of these finalists had plenty of deals and commissions from video game companies, so it's this wonderful self perpetuating.
 
 [00:14:10] Will:  
 Well, and when you see a situation with a game like Overwatch, when they release a new character or respawn, when they release a new character for Apex Legends, they show enough of those characters before they're even released in the game that people can start working on costumes and have reference. And some of them even release like models and the whole thing, so they can take it apart and digitally and like have assets.
@@ -359,10 +359,10 @@ Mass Effect rifles, yeah. And I was like, I don't know about this cosplay stuff.
 And more than like at one point, one of the costumes was a beautiful mermaid costume, really really gorgeous with silicone scales,
 
 [00:15:22] Will:  
-which is a whole thing. Just to be clear, like there's a big mermaid cosplay scene,
+Which is a whole thing. Just to be clear, like there's a big mermaid cosplay scene,
 
 [00:15:26] Adam:  
-and she had made the rock she lay upon, and she had armor on, and Harrison pointed out that she had armor made in some places out of silicone, in some places it was made out of urethane, and in some places it was 3D printed, and the color matched on all three of them. And he's like, that's really hard. And the thing is, is that before cosplay. Only a very small subset of people in the film industry and perhaps some other industries knew no weird esoteric things like that. Like multiple different textures and materials are hard to color match to each other, but you end up with this community that's beautifully supporting each other by transferring and trading this kind of information.
+And she had made the rock she lay upon, and she had armor on, and Harrison pointed out that she had armor made in some places out of silicone, in some places it was made out of urethane, and in some places it was 3D printed, and the color matched on all three of them. And he's like, that's really hard. And the thing is, is that before cosplay. Only a very small subset of people in the film industry and perhaps some other industries knew no weird esoteric things like that. Like multiple different textures and materials are hard to color match to each other, but you end up with this community that's beautifully supporting each other by transferring and trading this kind of information.
 
 [00:16:08] Will:  
 Well, and the thing that makes me happy, and the thing that we always said when we were when you were doing cosplay photos at Maximum PC in 2009, 2000 and earlier, is that like the cosplay we said this before here, it has to hold up to a much higher level of scrutiny than a lot of film props because you're looking at it from two feet away with your eyes instead of looking at it with a 50 millimeter lens from 30 feet away.
@@ -416,7 +416,7 @@ You’re a Jack Aubrey.
 I did, and you know it's funny. I've not worn the Jack Aubrey costume in public. We have those photos from when I first got it, and we took photos of me here in the shop. But I have never worn it at a con,
 
 [00:17:55] Norm:  
-huh? Wait, it's not what you did, your Ackbar under?
+Huh? Wait, it's not what you did, your Ackbar under?
 
 [00:17:57] Adam:  
 No, Ackbar was in Admiral Lord Nelson's Trafalgar uniform.
@@ -425,7 +425,7 @@ No, Ackbar was in Admiral Lord Nelson's Trafalgar uniform.
 Of course,
 
 [00:18:01] Adam:  
-it's totally different.
+It's totally different.
 
 [00:18:02] Norm:  
 Of course,
@@ -473,7 +473,7 @@ The Surprise is full scale.
 Okay, because the Pirates of the Caribbean ships were all like two thirds or something. They're small. Yeah,
 
 [00:19:15] Adam:  
-it's a good question. I'm not 100% positive. It's a big boat, and it's also smaller than you think.
+It's a good question. I'm not 100% positive. It's a big boat, and it's also smaller than you think.
 
 [00:19:20] Will:  
 Yeah.
@@ -491,7 +491,7 @@ They've closed it off probably because it's all like five and a half foot ceilin
 Yeah.
 
 [00:19:30] Adam:  
-and everyone bumps their heads. But, huh? Hopefully, when I go back, maybe we can set up like I can take some photos all over that and -
+And everyone bumps their heads. But, huh? Hopefully, when I go back, maybe we can set up like I can take some photos all over that and -
 
 [00:19:36] Norm:  
 Absolutely.
@@ -617,7 +617,7 @@ Oh, wow!
 But it is a cultural thing that happens. And not a thing I was very familiar with,
 
 [00:22:45] Will:  
-yeah.
+Yeah.
 
 [00:22:45] Norm:  
 But it's about how families communicate.
@@ -704,13 +704,13 @@ James Bond himself.
 Well, I don't know if we want to go that far, but
 
 [00:23:55] Adam:  
-the villain from the Fuzz.
+The villain from the Fuzz.
 
 [00:23:55] Will:  
 There you go,
 
 [00:23:56] Norm:  
-cousin Skinner. Cousin Skinner,
+Cousin Skinner. Cousin Skinner,
 
 [00:23:59] Will:  
 Yeah,
@@ -725,7 +725,7 @@ He, it's it's really, I was because it's on the DC network only, like their spec
 Yeah,
 
 [00:24:23] Will:  
-and his brain gets popped out and jammed into a robot that has no no facial movement whatsoever.
+And his brain gets popped out and jammed into a robot that has no no facial movement whatsoever.
 
 [00:24:30] Norm:  
 How do you act?
@@ -737,7 +737,7 @@ It's all voice, and it works like it's voice and body movement, and it and it's 
 Okay.
 
 [00:24:52] Will:  
-who like can't control. She took - when she gets stressed out, she turns into a blob, which I can identify with. And then there is a woman that has like 65 personalities, and each personality has a different superpower, and it's just like the best bad gimmick for one-off gags that I've ever seen. Like it's really fun and silly and kind of heartfelt and sweet and yeah, it's not what I was expecting.
+Who like can't control. She took - when she gets stressed out, she turns into a blob, which I can identify with. And then there is a woman that has like 65 personalities, and each personality has a different superpower, and it's just like the best bad gimmick for one-off gags that I've ever seen. Like it's really fun and silly and kind of heartfelt and sweet and yeah, it's not what I was expecting.
 
 [00:25:21] Adam:  
 So while signing autographs at Phoenix Fan Fusion Con, I did a long signing. It's like four, three and a half, four hours. Several hundred people, and when you are doing that, you end up accidentally misspelling a bunch of names.
@@ -746,7 +746,7 @@ So while signing autographs at Phoenix Fan Fusion Con, I did a long signing. It'
 Yeah,
 
 [00:25:35] Adam:  
-so you become adept at asking people how to spell their names, and I thought, oh, you know what would be a really funny, trivial superpower? Is the guy who knows how your name is spelled, no matter what.
+So you become adept at asking people how to spell their names, and I thought, oh, you know what would be a really funny, trivial superpower? Is the guy who knows how your name is spelled, no matter what.
 
 [00:25:49] Norm:  
 Get a job at any coffee shop in the country.
@@ -785,13 +785,13 @@ Yeah. It's all hands getting ready for New York.
 Yeah, our team's going to be there.
 
 [00:26:33] Adam:  
-looking forward to again love the team that puts on New York Comic Con.
+Looking forward to again love the team that puts on New York Comic Con.
 
 [00:26:37] Norm:  
 Cool
 
 [00:26:37] Adam:  
-and New York in October. What could be better?
+And New York in October. What could be better?
 
 [00:26:41] Norm:  
 Last year I was the a lot in last year. Last week I was at the big Oculus. Convention.
@@ -860,7 +860,7 @@ I have a different kind of book recommendation. I love coffee table books. We ta
 That's really cool. But
 
 [00:29:43] Norm:  
-they had to go to press,
+They had to go to press,
 
 [00:29:44] Adam:  
 Yeah,
@@ -884,7 +884,7 @@ That is not told. It's told from chronologically from the point of production.
 Oh,
 
 [00:30:16] Norm:  
-which I really dug.
+Which I really dug.
 
 [00:30:18] Adam:  
 Oh wow! What a lovely.
@@ -1043,7 +1043,7 @@ Yeah,
 I think that's it.
 
 [00:34:38] Norm:  
-three wildly different recommendations, and then hopefully we'll all shared. We'll have all seen Ad Astra maybe by next week.
+Three wildly different recommendations, and then hopefully we'll all shared. We'll have all seen Ad Astra maybe by next week.
 
 [00:34:43] Adam:  
 Exactly. I hope so.

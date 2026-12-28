@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Will:  
 Hey, gentlemen, how you doing?
@@ -29,7 +29,7 @@ Well, so I, it is Tuesday morning. This is going out today.
 Yes, it
 
 [00:00:15] Will:  
-rained in San Francisco in October.
+Rained in San Francisco in October.
 
 [00:00:16] Adam:  
 It's the beginning of the rains, which is nice. I love the rain. I will never again ever mind the rain.
@@ -38,7 +38,7 @@ It's the beginning of the rains, which is nice. I love the rain. I will never ag
 No, after the three years with no rain,
 
 [00:00:25] Adam:  
-five or six years?
+Five or six years?
 
 [00:00:26] Will:  
 Well, I mean, like three years, really.
@@ -77,10 +77,10 @@ Well, so.
 She has the worst
 
 [00:01:05] Will:  
-travel
+Travel
 
 [00:01:05] Adam:  
-karma I've ever seen.
+Karma I've ever seen.
 
 [00:01:07] Will:  
 She can even be on the same plane as you, and then like you'll get switched off, or she'll get switched off, or something, and then you'll just never see her again. She's gone.
@@ -95,7 +95,7 @@ That's right to New York because
 Well, we're headed off too. Kristen's on her way to come to New York because she's going to meet us there at Comic Con in New York this week. This
 
 [00:01:25] Will:  
-is two trips to New York and like in the same month basically. That's very lucky.
+Is two trips to New York and like in the same month basically. That's very lucky.
 
 [00:01:28] Adam:  
 But so my mom was here over the weekend. She came down to L. A. to be part of the fundraiser I told you guys about yesterday. I am happy.
@@ -104,7 +104,7 @@ But so my mom was here over the weekend. She came down to L. A. to be part of th
 Last week, I mean,
 
 [00:01:36] Adam:  
-last week, yesterday. There's a lot going on.
+Last week, yesterday. There's a lot going on.
 
 [00:01:40] Will:  
 It's okay. You've been busy.
@@ -152,7 +152,7 @@ No, no, no. The Obama administration fought this tooth and nail.
 Yeah,
 
 [00:02:51] Adam:  
-and because the implications to them are anathema. They the implication is that they're going to have to actually enact genuine policies to immediately start lowering the temperature.
+And because the implications to them are anathema. They the implication is that they're going to have to actually enact genuine policies to immediately start lowering the temperature.
 
 [00:03:09] Will:  
 Well, I mean, it's interesting because I was thinking about this after we talked about it last week. Like, what if everything that you bought had the total cost of that thing from creation, the carbon it creates during the creation, all the way down to disposal afterwards, safe disposal afterwards, built into it?
@@ -164,10 +164,10 @@ Yeah, and can you imagine the nonpartisan process for determining that?
 Oh well, look,
 
 [00:03:31] Will:  
-total cost for ownership is complicated on simple stuff. So,
+Total cost for ownership is complicated on simple stuff. So,
 
 [00:03:34] Adam:  
-so what you're sorry to interrupt, but you're reminding me years ago, Spy Magazine, one of the great satirical monthlies ever produced. Spy Magazine did a long article on how many lives you're taking just by moving through your day, and it'd be like I wake up and I go into the bathroom. The ceramics industry that provided the tile for my bathroom, on average, about you know 28 people a year die mining these chemicals. And at the end, he figured out at the end of his day that he was. Personally responsible every single day for something like 0.00018 deaths.
+So what you're sorry to interrupt, but you're reminding me years ago, Spy Magazine, one of the great satirical monthlies ever produced. Spy Magazine did a long article on how many lives you're taking just by moving through your day, and it'd be like I wake up and I go into the bathroom. The ceramics industry that provided the tile for my bathroom, on average, about you know 28 people a year die mining these chemicals. And at the end, he figured out at the end of his day that he was. Personally responsible every single day for something like 0.00018 deaths.
 
 [00:04:08] Will:  
 So, you guys have a special special version of this as well. I think Hank Green maybe at XOXO a few years ago did a talk.
@@ -182,7 +182,7 @@ He looked at the minutes watched for his YouTube channel and then divided that b
 That's great
 
 [00:04:33] Will:  
-with silly videos on the internet. So you know that's a fun activity for you guys to do later.
+With silly videos on the internet. So you know that's a fun activity for you guys to do later.
 
 [00:04:33] Adam:  
 Sure.
@@ -203,13 +203,13 @@ Yeah. I’m going into production. There's a lot of stuff going on. Silicon Vall
 I thought you were going to say it was moved to Anaheim. No, that's what happens at the
 
 [00:04:59] Norm:  
-cons. It's a real nursing
+Cons. It's a real nursing
 
 [00:05:01] Adam:  
-home of
+Home of
 
 [00:05:02] Norm:  
-cons.
+Cons.
 
 [00:05:02] Adam:  
 Is that what you're saying?
@@ -221,10 +221,10 @@ No, we used to have WonderCon.
 Yeah. Anaheim and Pomona deserve better than that. Look,
 
 [00:05:06] Will:  
-man, they have
+Man, they have
 
 [00:05:07] Norm:  
-wonderful facilities.
+Wonderful facilities.
 
 [00:05:08] Will:  
 What was it, WonderCon that used to be here?
@@ -257,7 +257,7 @@ Didn't they move back here last year?
 No,
 
 [00:05:17] Adam:  
-they moved from Anaheim.
+They moved from Anaheim.
 
 [00:05:17] Will:  
 They're gone, Adam.
@@ -272,13 +272,13 @@ All right. So we're getting ready for the con.
 Off camera,
 
 [00:05:26] Adam:  
-my costume is all sitting here,
+My costume is all sitting here,
 
 [00:05:29] Unknown speaker (Will or Norm):  
-so many colors.
+So many colors.
 
 [00:05:29] Adam:  
-chunks and pieces on the pool table.
+Chunks and pieces on the pool table.
 
 [00:05:32] Will:  
 Yeah.
@@ -302,10 +302,10 @@ I always build now two of almost everything, just because it's only slightly har
 Yeah. We were talking about this yesterday because this is a costume that, and it's not a spoiler to say it was a huge collaboration. You said what? Seven people,
 
 [00:05:57] Adam:  
-seven collaborators from all over the world
+Seven collaborators from all over the world
 
 [00:05:59] Norm:  
-have worked on it, and this is something that absolutely happens in cosplaying in general, right? When communities of people come together, sometimes when there are Themes for costumes people do runs of things, and I asked you how difficult is it to make the third one or the fourth one, and you know, when you're thinking about building a costume like this, I know you want to put a lot of effort in whether it's machining something or painting something up, but do you think about, well, ooh, this is a costume that's gonna be really difficult to make a second one?
+Have worked on it, and this is something that absolutely happens in cosplaying in general, right? When communities of people come together, sometimes when there are Themes for costumes people do runs of things, and I asked you how difficult is it to make the third one or the fourth one, and you know, when you're thinking about building a costume like this, I know you want to put a lot of effort in whether it's machining something or painting something up, but do you think about, well, ooh, this is a costume that's gonna be really difficult to make a second one?
 
 [00:06:30] Adam:  
 It's a really good question. So understand that for the various vendors I had for this costume, part of the cost of so I had everybody make two of everything. Part of the cost of that is they're figuring out how to make this thing. So I'm paying their R and D costs as well as the supply costs, right, for the item that I actually bought from them. Which means that the next one I get, if I ordered another one, it would be a little bit cheaper.
@@ -314,7 +314,7 @@ It's a really good question. So understand that for the various vendors I had fo
 Cost plus labor. Yeah,
 
 [00:07:02] Adam:  
-because they now know how to have the patterns,
+Because they now know how to have the patterns,
 
 [00:07:02] Unknown speaker (Norm or Will):  
 Right?
@@ -329,28 +329,28 @@ That’s actually the case. I'm in the process of making a third one.
 I mean, we
 
 [00:07:10] Adam:  
-can't stop.
+Can't stop.
 
 [00:07:11] Norm:  
 We talk like when we went down last week to Frank Ippolito's shop. We were talking about well, we want to make several of these Martian costumes too, but we're looking at it, and you know what? The toughest part is probably the cut and sew,
 
 [00:07:24] Adam:  
-the cut and sew, and the sheer rank, the wrangling of the sheer number of pieces of that costume is. I made a list on the plane on the way home, and it's ridiculous. There's so many tiny little parts of that. Well,
+The cut and sew, and the sheer rank, the wrangling of the sheer number of pieces of that costume is. I made a list on the plane on the way home, and it's ridiculous. There's so many tiny little parts of that. Well,
 
 [00:07:35] Will:  
-looking like looking at that film, even just like the little boom that they hung the GoPros on the shoulders is like six different pieces,
+Looking like looking at that film, even just like the little boom that they hung the GoPros on the shoulders is like six different pieces,
 
 [00:07:35] Adam:  
 Yeah,
 
 [00:07:35] Will:  
-and it's all articulated. I think too, yeah,
+And it's all articulated. I think too, yeah,
 
 [00:07:44] Adam:  
-and it comes out of the suit, and it
+And it comes out of the suit, and it
 
 [00:07:47] Norm:  
-depends on like how much of the fidelity you want. Like if there's something such as on the Martian helmet part where you're machining tons of pieces, yeah, it's gonna be unless you have a CNC, it's gonna take the same amount of time. Almost, because you'll figure out the process, or you could have it all and make a mold and mold the pieces you've machined.
+Depends on like how much of the fidelity you want. Like if there's something such as on the Martian helmet part where you're machining tons of pieces, yeah, it's gonna be unless you have a CNC, it's gonna take the same amount of time. Almost, because you'll figure out the process, or you could have it all and make a mold and mold the pieces you've machined.
 
 [00:08:07] Adam:  
 The other thing is that for all the parts that I did, and I did a huge amount of scratch building on this costume, even with all the vendors, I ended up doing a bunch of construction as well. I made four of everything that I needed, two of, and I've ended up with a third of every part that I made.
@@ -368,7 +368,7 @@ So, I mean, what's the most difficult part of a suit like the Martian suit? I li
 I think textiles
 
 [00:09:17] Will:  
-that are the
+That are the
 
 [00:09:18] Adam:  
 The textile, the number of different so the thing one of the things that FBFX does so well in the spacesuits that they build, and again, we've covered them on Tested. They made all the suits for the Martian, including the EVA suits. They did Covenant, Prometheus. Is they do so much deep, detailed world building with their costumes. So it's not just that there's a dome and then there's these complex little parts, but as you look closer at the textile dot patterns and halftone patterns on the suit, they're mirrored on the helmet, and those are all slip transfers. And then you look a little further, and there's little stickers. Of tiny language things like do this before this, and there actually there's words that they came up with, and then you look even deeper, and there's all these little bits of etched brass badges on stuff, and that even the cobra buckles that are used to hold this have custom riveted etched brass signage on them. I mean, they really
@@ -386,7 +386,7 @@ Oh, I wonder because you know online, as people sometimes sell like digital asse
 Mm-hmm.
 
 [00:10:33] Norm:  
-a pack of just random mechanical things that you can 3D print and put on your props or.
+A pack of just random mechanical things that you can 3D print and put on your props or.
 
 [00:10:39] Adam:  
 Yeah.
@@ -404,7 +404,7 @@ Yeah just like warning signs of all scales
 Mm-hmm.
 
 [00:10:52] Norm:  
-that I could because printing those and getting them on water slides that's a cost.
+That I could because printing those and getting them on water slides that's a cost.
 
 [00:10:59] Adam:  
 It's a cost, and it’s a pain in the butt.
@@ -437,7 +437,7 @@ Oh yeah yeah.
 You just put it in the bag and just stir the bag every once in a while. Custard's a lot easier
 
 [00:11:57] Norm:  
-unless you're making batches of 50.
+Unless you're making batches of 50.
 
 [00:11:59] Will:  
 Yeah.
@@ -455,7 +455,7 @@ It's not the Martian suit. We're not done. We just started.
 Just
 
 [00:12:13] Adam:  
-resumed. The dome is right over there, though. It's so pretty.
+Resumed. The dome is right over there, though. It's so pretty.
 
 [00:12:15] Will:  
 It is very pretty.
@@ -464,13 +464,13 @@ It is very pretty.
 That's the other part is that, and what to be clear, because you guys have been really the steady line of questions from both tested premium and regular members, and on the YouTube channel, Frank has been doing the lion's share up till now of all of the little bits of problem solving on the multiple pieces of the Martian suit, and he's also got a complete full running shop with like 25 people going full time. I think
 
 [00:12:45] Norm:  
-the coolest thing we didn't mention last week is as his shop grows and as he gets new toys, the tools to work with,
+The coolest thing we didn't mention last week is as his shop grows and as he gets new toys, the tools to work with,
 
 [00:12:51] Adam:  
 Yeah,
 
 [00:12:51] Norm:  
-he thinks of in terms of what can I use this to do to add to the suit?
+He thinks of in terms of what can I use this to do to add to the suit?
 
 [00:12:56] Adam:  
 Yeah,
@@ -512,13 +512,13 @@ What is dimensional screen printing?
 So, a few years ago, I'm sorry that I cannot remember her name, but Deborah Nadoolman Landis was explicating the genius of the Marvel costume designer for the Captain America suit for Winter Soldier,
 
 [00:13:53] Will:  
-the best Captain America movie.
+The best Captain America movie.
 
 [00:13:54] Adam:  
 I
 
 [00:13:55] Norm:  
-soon to be
+Soon to be
 
 [00:13:55] Adam:  
 my favorite. And the thing about it turns out about superhero movies is one of the large costs that production must bear is getting its actors. Out of their costume so they can eat lunch, and back in their costume so that they can keep shooting. This can take up hours per day. But to get in the costume in the morning, get out of it for lunch because it's uncomfortable. No one wants to wear Iron Man suit all day. I mean, except cosplayers,
@@ -563,7 +563,7 @@ Right. And then I think on the Marvel side, you saw this in the Captain Marvel t
 Right.
 
 [00:16:11] Norm:  
-and it's like almost four or five different textures on a suit to make it look a little more armored.
+And it's like almost four or five different textures on a suit to make it look a little more armored.
 
 [00:16:18] Adam:  
 Well, and then you have the one that's fully integrated, like Vision, which is got to be the most difficult kind of suit to make.
@@ -575,7 +575,7 @@ Vision has like the pattern on the front, but then there's all these hard parts 
 All of the transitions to his face and his head.
 
 [00:16:32] Will:  
-like the seamless cloak and all that stuff. Yeah,
+Like the seamless cloak and all that stuff. Yeah,
 
 [00:16:34] Adam:  
 It was crazy.
@@ -602,13 +602,13 @@ Oh, really?
 Yeah,
 
 [00:16:50] Norm:  
-first one.
+First one.
 
 [00:16:51] Adam:  
 Yeah,
 
 [00:16:51] Norm:  
-the second one was already the you can see the virtual markers on his armbands, like the elbows, all the joints are all just CG.
+The second one was already the you can see the virtual markers on his armbands, like the elbows, all the joints are all just CG.
 
 [00:16:58] Will:  
 So when he jumped off of the tower in Avengers, he was just [unclear: not noticed / not, no, like].
@@ -617,7 +617,7 @@ So when he jumped off of the tower in Avengers, he was just [unclear: not notice
 Wow,
 
 [00:16:58] Will:  
-good acting.
+Good acting.
 
 [00:17:04] Adam:  
 Suspension of disbelief.
@@ -644,7 +644,7 @@ The Twitter's okay. Very good.
 Yeah,
 
 [00:17:21] Will:  
-are we gonna give any more hints what the costume is? Okay.
+Are we gonna give any more hints what the costume is? Okay.
 
 [00:17:25] Adam:  
 No, but I am excited to talk about MythBusters Junior.
@@ -662,10 +662,10 @@ Yeah, I think. Yeah,
 Yeah, yeah. I saw clips from your talk with the MythBusters Junior kids
 
 [00:17:49] Adam:  
-at Maker World Maker Faire
+At Maker World Maker Faire
 
 [00:17:49] Will:  
-a few weeks ago. They popped up. They started popping up online last week, and those were. Like those kids are super duper smart.
+A few weeks ago. They popped up. They started popping up online last week, and those were. Like those kids are super duper smart.
 
 [00:18:02] Adam:  
 Are they great?
@@ -704,7 +704,7 @@ You need to go with someone else.
 Yeah,
 
 [00:18:56] Adam:  
-but you can borrow my neuralizer if you need it.
+But you can borrow my neuralizer if you need it.
 
 [00:19:01] Will:  
 There you go.
@@ -740,7 +740,7 @@ And one of my favorite garage kit designers, the
 Yes at Industria Mechanika,
 
 [00:19:34] Adam:  
-they famously did the dystopic astronaut that Norm and I built about three years ago.
+They famously did the dystopic astronaut that Norm and I built about three years ago.
 
 [00:19:37] Will:  
 Oh, the Cosmonaut.
@@ -830,13 +830,13 @@ Like our friend Jason Freeny recently posted on his Instagram. He has a very ico
 Yeah,
 
 [00:24:54] Norm:  
-and he'll have to take an active stance. Say, you know, this, these four things that you saw just went on sale. I had nothing to do with it. I see no money from this, and the retailers he's worked with are now pulling those toys off of their lines and giving refunds to people who've bought them because you know
+And he'll have to take an active stance. Say, you know, this, these four things that you saw just went on sale. I had nothing to do with it. I see no money from this, and the retailers he's worked with are now pulling those toys off of their lines and giving refunds to people who've bought them because you know
 
 [00:25:09] Will:  
-because they thought that they
+Because they thought that they
 
 [00:25:09] Norm:  
-were shady practice. Oh,
+Were shady practice. Oh,
 
 [00:25:11] Unknown speaker (Adam or Will):  
 Nice.
@@ -851,13 +851,13 @@ Yeah,
 Yeah. So you have to keep evolving and keep doing new stuff as an artist at the same time. A vendor that's knocking off somebody's designs that they've sold before to sell more like that that's shady
 
 [00:25:56] Adam:  
-and there's
+And there's
 
 [00:25:57] Will:  
-no there's no hard lines. I
+No there's no hard lines. I
 
 [00:25:58] Adam:  
-also fully recognize that you know we are in this wonderful position where oftentimes small sellers will send us their kits to build, and I really appreciate that. We also abs but sorry, and I fully recognize that the difference between $100 and $160 is a real difference. Like that, I get that. I exhort you to think of it not as I'm losing another $60 as much as I am supporting an independent artist executing their work at the level that they see fit. That's what that's what you should be thinking about it as.
+Also fully recognize that you know we are in this wonderful position where oftentimes small sellers will send us their kits to build, and I really appreciate that. We also abs but sorry, and I fully recognize that the difference between $100 and $160 is a real difference. Like that, I get that. I exhort you to think of it not as I'm losing another $60 as much as I am supporting an independent artist executing their work at the level that they see fit. That's what that's what you should be thinking about it as.
 
 [00:26:35] Norm:  
 It matters just as much to the person making it in their garage.
@@ -899,7 +899,7 @@ Are you going to? Are you just going to list them?
 We're gonna.
 
 [00:28:04] Adam:  
-and then we're going to rank them out later?
+And then we're going to rank them out later?
 
 [00:28:05] Norm:  
 Oh no, no, no, no.
@@ -941,7 +941,7 @@ Have you watched that ever? I’m asking now
 I love this,
 
 [00:28:38] Adam:  
-but I remember thinking Dark World sucked less.
+But I remember thinking Dark World sucked less.
 
 [00:28:41] Norm:  
 How about this?
@@ -1013,7 +1013,7 @@ Okay, so just we're arguing over which one sucked more.
 Yes,
 
 [00:29:39] Adam:  
-they both they're both not so great. I think.
+They both they're both not so great. I think.
 
 [00:29:45] Norm:  
 Well. I think for the.
@@ -1082,7 +1082,7 @@ I think, Thor one, the first Thor was a fish out of water story that was really 
 Yeah,
 
 [00:30:32] Will:  
-agreed.
+Agreed.
 
 [00:30:32] Norm:  
 Even the Warriors three, comic, and then that's why Thor Ragnarok really leading into it, awesome, and I think Thor one does that better than Thor two.
@@ -1094,7 +1094,7 @@ Okay, I’ll have to watch, I might have to watch them again [unclear: to the co
 Sorry.
 
 [00:30:46] Adam:  
-which sounds terrible too.
+Which sounds terrible too.
 
 [00:30:47] Will:  
 Thor, yeah, Thor. The one thing that Thor two has going for it, devil's advocating, is it shows his Asgardian buddies a lot.
@@ -1154,7 +1154,7 @@ I think this is actually a tougher conversation.
 This is an easy conversation. All right. Well, let's hear. One, three, two. Because the Shane Black one is too much. There's too much Iron Man in the third one. The first one, the
 
 [00:31:33] Adam:  
-all three Favreau.
+All three Favreau.
 
 [00:31:34] Unknown (Adam/Will):  
 No.
@@ -1193,13 +1193,13 @@ I, yeah, I agree with that. I think one is amazing.
 I think
 
 [00:31:50] Adam:  
-one effectively kickstarted the, not effectively, one kickstarted the MCU
+One effectively kickstarted the, not effectively, one kickstarted the MCU
 
 [00:31:56] Will:  
 We wouldn't have 21 of these movies if the first one wasn't
 
 [00:31:59] Adam:  
-if the first one wasn't so great.
+If the first one wasn't so great.
 
 [00:32:00] Will:  
 Yeah, and one like the whole the it's the last good origin story in a superhero movie, right?
@@ -1220,7 +1220,7 @@ Yeah, he wasn't the executive producer on 21 MCU films at that point or whatever
 Yeah,
 
 [00:32:48] Norm:  
-all right,
+All right,
 
 [00:32:48] Will:  
 Kaching.
@@ -1274,13 +1274,13 @@ I like one over two for Guardians.
 I think one one starts off on such a huge bummer with the mom dying that it like,
 
 [00:34:02] Adam:  
-which is great.
+Which is great.
 
 [00:34:03] Will:  
 I mean,
 
 [00:34:03] Adam:  
-high stakes.
+High stakes.
 
 [00:34:03] Will:  
 Look, it's important. It makes the whole thing work.
@@ -1304,7 +1304,7 @@ And I I look forward to more films from him, and hopefully Marvel will come back
 I think Marvel feels like that. Maybe Disney doesn't. Is the word on the street? Well,
 
 [00:34:52] Adam:  
-so whatever, whoever it is that has to sign that check, I hope they sign it. And if they don't, I really look forward to what else he does.
+So whatever, whoever it is that has to sign that check, I hope they sign it. And if they don't, I really look forward to what else he does.
 
 [00:34:58] Will:  
 When you sign the guy who made Tromeo and Juliet to make your big budget Marvel movie, you should know what you are going to get. Anyway,
@@ -1331,7 +1331,7 @@ I like the idea of a heist movie and with superheroes.
 Yeah,
 
 [00:35:17] Adam:  
-this I have not seen either of these movies.
+This I have not seen either of these movies.
 
 [00:35:17] Will:  
 Oh, I know.
@@ -1358,7 +1358,7 @@ And then, of course, Doctor Strange only has the one.
 I mean, what are the standalones at this point? Doctor Strange, which
 
 [00:35:42] Adam:  
-is which I really really enjoyed.
+Is which I really really enjoyed.
 
 [00:35:44] Norm:  
 Yeah,
@@ -1370,7 +1370,7 @@ I really loved that movie.
 Yes, is
 
 [00:35:47] Will:  
-that the only one? The only standalone one.
+That the only one? The only standalone one.
 
 [00:35:48] Norm:  
 Well, Incredible Hulk was. It's technically part of it, but
@@ -1385,13 +1385,13 @@ Edward Norton, Incredible Hulk.
 Yeah,
 
 [00:35:59] Adam:  
-everyone got a chance to play Thor. I mean, Hulk. Hulk.
+Everyone got a chance to play Thor. I mean, Hulk. Hulk.
 
 [00:36:03] Will:  
 Yeah, I mean, I feel like this. I feel like we're forgetting something, but maybe not. I mean,
 
 [00:36:07] Adam:  
-somebody's yelling at the television at the computer screen right now.
+Somebody's yelling at the television at the computer screen right now.
 
 [00:36:10] Norm:  
 What about this character? I'm scrolling through the list, and I think we're good.
@@ -1403,7 +1403,7 @@ No.
 I'll do
 
 [00:36:16] Norm:  
-the trilogies. Yeah, Black Panther.
+The trilogies. Yeah, Black Panther.
 
 [00:36:20] Will:  
 Oh yeah, yeah, Black Panther's pretty good.
@@ -1412,13 +1412,13 @@ Oh yeah, yeah, Black Panther's pretty good.
 Black Panther
 
 [00:36:20] Will:  
-is the best Black Panther for sure.
+Is the best Black Panther for sure.
 
 [00:36:23] Norm:  
 Black Panther and Spider Man are the two other
 
 [00:36:25] Adam:  
-standalones. Spider Man. It's pronounced Spider Man.
+Standalones. Spider Man. It's pronounced Spider Man.
 
 [00:36:27] Norm:  
 Spider
@@ -1430,10 +1430,10 @@ Man. Spider Man. Spider Man does whatever a spider can.
 Black Panther. I was on a long haul flight from England a few months ago, and for some reason. I watched Black Panther three times in four days, and I will tell you that that is a movie that not only is super enjoyable to watch from any point at which you pick it up, but it gets better and better. And by better, I mean it gets more more emotional. It hits you deeper. Those characters and their triumphs and failures are more have more pathos to them. That might be my favorite of all the MCU
 
 [00:37:09] Norm:  
-only one that I've choked up at. Yeah, really,
+Only one that I've choked up at. Yeah, really,
 
 [00:37:13] Adam:  
-and it gets worse every time you see it. Michael B. Johnson
+And it gets worse every time you see it. Michael B. Johnson
 
 [00:37:18] Norm:  
 Jordan.
@@ -1448,22 +1448,22 @@ Oh, he's right.
 He's totally right. That is one of the most complicated things you could do to give a villain that you like. Well, he's got to go, but man,
 
 [00:37:31] Norm:  
-his methods,
+His methods,
 
 [00:37:32] Adam:  
 No, but his,
 
 [00:37:33] Norm:  
-motives, yes.
+Motives, yes.
 
 [00:37:34] Will:  
 Well, that and then the brother sister dynamic is like you. That's one of those things that the more you watch it, the more you pick up on. And she just never lets up on him, and he loves it. Yeah, so and that's like that's such a hard thing. All great
 
 [00:37:47] Adam:  
-characters. Angela Bassett is amazing. Oh, it's minor note, but the wonderful guy, the Hollywood dialect coach who does YouTube videos breaking down movie accents. His name I
+Characters. Angela Bassett is amazing. Oh, it's minor note, but the wonderful guy, the Hollywood dialect coach who does YouTube videos breaking down movie accents. His name I
 
 [00:38:01] Norm:  
-don't know.
+Don't know.
 
 [00:38:01] Adam:  
 Oh, hold on a second. I gotta. Maybe you'll make this happen faster when you cut it, but
@@ -1553,7 +1553,7 @@ Yeah. So was Benedict Cumberbatch?
 Yeah, no, I know, but I know Cumberbatch. I've seen Sherlock. I know, I've seen that. I’m a little
 
 [00:39:46] Adam:  
-clear about.
+Clear about.
 
 [00:39:46] Will:  
 Yeah I think the hard part is figuring out where they all slot in from here. Like the trilogies, that's pretty easy. But like, here's how we do this.
@@ -1580,7 +1580,7 @@ It's true.
 Yeah,
 
 [00:40:21] Adam:  
-it's it could be. Well, maybe we'll have to wait.
+It's it could be. Well, maybe we'll have to wait.
 
 [00:40:24] Will:  
 They basically get the wild cards into the second round.
@@ -1610,7 +1610,7 @@ Probably.
 Maybe here's what we can do: we can each of us independently we'll have a we'll just write our top 10 out of 20. Wait,
 
 [00:40:53] Adam:  
-all right, yeah.
+All right, yeah.
 
 [00:40:54] Norm:  
 I think it's harder to
@@ -1619,7 +1619,7 @@ I think it's harder to
 Yeah
 
 [00:40:56] Norm:  
-pick the like the bottom.
+Pick the like the bottom.
 
 [00:40:58] Adam:  
 Yeah, this is totally yeah the bottom half doesn't. No one cares about the bottom.
@@ -1646,7 +1646,7 @@ I just hand you my list. You'll look at and you'll nod or shake your head, and t
 We'll figure out a clever way to do it
 
 [00:41:18] Will:  
-at the start of the next episode.
+At the start of the next episode.
 
 [00:41:20] Adam:  
 So, just so one little extra thing occurred to me that if you really wanted to investigate the, if you really wanted to talk about the quality or you wanted to talk about the resonance of a product, you could talk about its cultural resonance by looking at the slash fic fanfic generated by each of these properties, and I would submit. And this is totally arguable because it just came up to my head that the ones with more fan fiction about them would be the ones that are more deeply cultural culturally resonant within those communities. Actually, right? It's a self selected community.
@@ -1706,7 +1706,7 @@ Wow, Will's going straight to that.
 Look right, right. You get if it's not in
 
 [00:42:30] Adam:  
-like farm boy simplicity.
+Like farm boy simplicity.
 
 [00:42:32] Will:  
 That's me. It's Midwest farm boy Will Smith.
@@ -1739,7 +1739,7 @@ Someone's just gonna wear a Martian costume, and they're all gonna be like Adam,
 This one, it's gonna take people a long time to figure out it's you on this one. I think it
 
 [00:42:54] Unknown speaker (Adam or Norm):  
-could be.
+Could be.
 
 [00:42:55] Will:  
 Yeah. See you guys next week. Bye, Comic Con guys.

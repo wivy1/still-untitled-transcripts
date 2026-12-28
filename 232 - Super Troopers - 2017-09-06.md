@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:09] Ryan Kiser:  
-and I'm Ryan.
+And I'm Ryan.
 
 [00:00:10] Adam:  
 Ryan,
@@ -44,7 +44,7 @@ Thanks for taking that for me.
 We are bunch of rough motherfuckers. That's totally to be
 
 [00:00:42] Norm:  
-sure. But you guys work together also on MythBusters.
+Sure. But you guys work together also on MythBusters.
 
 [00:00:46] Ryan Kiser:  
 Yeah, yeah. It's a lot of fun.
@@ -68,10 +68,10 @@ And you have to take that. Like I watched a lot of production managers on MythBu
 That happens. You think it's really just kind of to people just need stuff and need stuff fast, and that's really what it comes down to: get it fast and smile
 
 [00:01:29] Norm:  
-and get it done,
+And get it done,
 
 [00:01:30] Ryan Kiser:  
-good to go.
+Good to go.
 
 [00:01:30] Norm:  
 Regulate.
@@ -104,7 +104,7 @@ And speak. Okay, I'm gonna do. I'm going to segue here because you said it's hot
 Yeah,
 
 [00:02:49] Adam:  
-because holy hell, literally, it's hot as balls in San Francisco. My deck thermometer read 105.
+Because holy hell, literally, it's hot as balls in San Francisco. My deck thermometer read 105.
 
 [00:03:04] Norm:  
 What you almost hit the peak, the record, 106.
@@ -125,7 +125,7 @@ There's almost no air conditioning in San Francisco.
 At all,
 
 [00:03:33] Adam:  
-if you're from somewhere else in the world, it's rarely ever above 75 degrees here.
+If you're from somewhere else in the world, it's rarely ever above 75 degrees here.
 
 [00:03:41] Norm:  
 Because we made a pact with the bay when we moved here, was that the fog would keep us cool and comforted, and we'd have natural air conditioning and the water absorbing all the heat. But it was insane.
@@ -155,7 +155,7 @@ You can walk into a casino. You're all right.
 Yeah, you're good. You're like, oh, I don't need
 
 [00:05:08] Adam:  
-the foyer of a casino has better air conditioning than any house you will ever live in.
+The foyer of a casino has better air conditioning than any house you will ever live in.
 
 [00:05:13] Ryan Kiser:  
 Fair and accurate, completely accurate. And that's what we realize here is like once it hits like 80 here, like you just you know what I mean? We're just losing our minds.
@@ -173,7 +173,7 @@ Oh.
 And then I pulled out my really
 
 [00:06:09] Norm:  
-sounds like some torture device.
+Sounds like some torture device.
 
 [00:06:10] Adam:  
 No, no, no, no, no, no, no, no, no, no. To be clear, she's wearing a collar and the leash is loose.
@@ -191,7 +191,7 @@ So it’s psychological training. Got it.
 And I noticed that dog groomers all had the dog's leash going up out of frame, and I was like, " Oh, I got to do that." And then I had bought a really nice pair of clippers for my bear costume, and so I used those. And I was like, " Oh, they're like, use a number five, use a number zero, and do this and fade it this way." And I was like, " I had all the attachments, so I and she was amazing. Maggie was fabulous. She just stood there and while I shaved a dog's worth of hair off of her
 
 [00:06:46] Ryan Kiser:  
-because she's so grateful right now.
+Because she's so grateful right now.
 
 [00:06:48] Adam:  
 Yeah. Oh, yeah. She's and it's like we got a new dog.
@@ -236,16 +236,16 @@ Your preliminary statement makes an assumption about a nerd,
 Sure.
 
 [00:07:31] Adam:  
-and that a nerd is interested in science fiction films specifically. And here is where
+And that a nerd is interested in science fiction films specifically. And here is where
 
 [00:07:36] Norm:  
-or had you know or can do the math or something. Ryan,
+Or had you know or can do the math or something. Ryan,
 
 [00:07:41] Ryan Kiser:  
-the Zach,
+The Zach,
 
 [00:07:42] Adam:  
-different kind of nerd.
+Different kind of nerd.
 
 [00:07:42] Norm:  
 Different kind of nerd.
@@ -284,13 +284,13 @@ That's amazing.
 A lot of explaining that's done to me, but
 
 [00:08:49] Adam:  
-that was you said that to Eric Haven, legendary Star Wars nerd, MythBusters producer, and award winning comic book artist. You are literally. You were almost like harming what you were doing.
+That was you said that to Eric Haven, legendary Star Wars nerd, MythBusters producer, and award winning comic book artist. You are literally. You were almost like harming what you were doing.
 
 [00:09:02] Ryan Kiser:  
 I think I did a little bit. Yeah, we were. We never quite were this close after that. But yeah,
 
 [00:09:08] Norm:  
-and it was your first year at Comic Con too.
+And it was your first year at Comic Con too.
 
 [00:09:10] Ryan Kiser:  
 It's my very first year Comic Con. I did two Comic Cons here.
@@ -302,16 +302,16 @@ Right, Silicon Valley Comic Con,
 Silicon Valley, and
 
 [00:09:16] Norm:  
-then you also helped. We ran the booth at the Crunchyroll Expo
+Then you also helped. We ran the booth at the Crunchyroll Expo
 
 [00:09:16] Ryan Kiser:  
 Yes.
 
 [00:09:16] Norm:  
-a weekend ago,
+A weekend ago,
 
 [00:09:21] Ryan Kiser:  
-which was a lot of fun.
+Which was a lot of fun.
 
 [00:09:22] Norm:  
 Before this year, you'd never done that type of convention.
@@ -329,7 +329,7 @@ I am I'm absolutely amazed. I said this to Norm. I've said it before. Silicon Va
 Yes, the aliens,
 
 [00:09:40] Ryan Kiser:  
-aliens, the
+Aliens, the
 
 [00:09:40] Adam:  
 Thermians,
@@ -341,7 +341,7 @@ Thermians, and there was something just so genuine that you see, and it's just t
 Mm-hmm.
 
 [00:10:02] Ryan Kiser:  
-and it was the most beautiful. It like literally broke me for like the entire day. I kept being like, " Those guys were so cute. They were so cute."
+And it was the most beautiful. It like literally broke me for like the entire day. I kept being like, " Those guys were so cute. They were so cute."
 
 [00:10:07] Norm:  
 Because they came in character. They came in character. They walked into the room, not just dressed and up as, but performing.
@@ -368,10 +368,10 @@ About like, oh, let's put something together. Right, and that is precisely like.
 Absolutely,
 
 [00:11:01] Adam:  
-and it feels like we're guardians of something really special,
+And it feels like we're guardians of something really special,
 
 [00:11:04] Ryan Kiser:  
-absolutely. And like you're talking about the expo and we're kind of in this, you know, this box. We make stuff, we put it out, and we read comments. But you get somebody that comes up, and we had all these props set up, and people like, I remember that video, I remember this video, and there's just the again, it's the genuine just love of just like, wow, I learned how to do this because of this, and like that's like priceless. Yeah. There's, I mean, the worst day in the world turned around after you know 10 minutes with somebody from college. You know,
+Absolutely. And like you're talking about the expo and we're kind of in this, you know, this box. We make stuff, we put it out, and we read comments. But you get somebody that comes up, and we had all these props set up, and people like, I remember that video, I remember this video, and there's just the again, it's the genuine just love of just like, wow, I learned how to do this because of this, and like that's like priceless. Yeah. There's, I mean, the worst day in the world turned around after you know 10 minutes with somebody from college. You know,
 
 [00:11:32] Adam:  
 100%. I was it was a little rough having Totoro out of my house for a whole weekend. The weekend of the Crunchyroll Expo, I am really glad that like hundreds and hundreds of people got pictures with Totoro. This Friday, my friend Stephen's band, the Morning Line, played a show at the Makeout Room, and was that Friday or Saturday? I'm thinking I can't honestly remember. It was one of those two days. Anyway, the Morning Line was Fabulous! It was a great show. It was all our friends at the makeout room. We brought them all back to the house because, again, it was still 80 on the deck.
@@ -392,7 +392,7 @@ I think the only two things that we've exposed to that have that elicited that t
 Yeah,
 
 [00:12:39] Norm:  
-it just does something to people
+It just does something to people
 
 [00:12:40] Adam:  
 Totally.
@@ -419,7 +419,7 @@ There was I got pictures of several Totoros from Dragon Con. All of them awesome
 Yes,
 
 [00:12:51] Adam:  
-there was a super big one that was furry and beautiful.
+There was a super big one that was furry and beautiful.
 
 [00:12:59] Norm:  
 Yes, with a mouth open, I believe. Kishore was there.
@@ -455,7 +455,7 @@ Subcultures within subcultures can be built over the course of a Labor Day weeke
 DragonCon is. I'm not going to say that it makes many other cons I've been to feel like amateur night because it totally doesn't. But there is a saturation to the cosplay at DragonCon that is really unique. It's a smaller con on average about 40,000 people go
 
 [00:13:56] Norm:  
-and it's a different type of structure.
+And it's a different type of structure.
 
 [00:13:59] Adam:  
 Downtown Atlanta,
@@ -467,7 +467,7 @@ Right? It is open ballrooms, open atriums of interconnected hotels, as opposed t
 Yeah,
 
 [00:14:00] Norm:  
-costume party.
+Costume party.
 
 [00:14:15] Adam:  
 So recently, I was talking to someone about DragonCon. You'll appreciate this. And they went, " Wait a minute, DragonCon? That's on the East Coast." And I said, " Yeah." They said, " In the South." And I said, " Yeah." And they went, " Is that the con with the carpet?"
@@ -482,7 +482,7 @@ And I went, Fantastic
 Wow,
 
 [00:14:30] Adam:  
-that's your intersection. Do you know about the carpet?
+That's your intersection. Do you know about the carpet?
 
 [00:14:33] Ryan Kiser:  
 I have no idea. Tell, tell."
@@ -497,7 +497,7 @@ They're all connected by like walkways.
 Between the hotels. You never have to leave outside. All AC because it's summer in Atlanta. And
 
 [00:14:49] Adam:  
-hot Atlanta
+Hot Atlanta
 
 [00:14:50] Norm:  
 Marriott is like the main hub. It's the center hotel, the biggest atrium, like Luxor style, right? In terms of like you see the hotel rooms and you see a giant space. And the carpet of DragonCon, that Marriott hotel is so iconic to the people who've been going for years. This convention, that people have found the pattern from the or redesigned themselves and made costumes and decorated entire outfits, skinned tiny cars to that pattern and gone camouflage or just hung out.
@@ -512,7 +512,7 @@ But we have a friend of tested
 Yes
 
 [00:15:32] Adam:  
-who dressed up as a camo army man and had pictures of himself taken that went super viral in the camo, and he got a cease and desist order from the designer of the fucking carpet.
+Who dressed up as a camo army man and had pictures of himself taken that went super viral in the camo, and he got a cease and desist order from the designer of the fucking carpet.
 
 [00:15:44] Norm:  
 Yes,
@@ -524,7 +524,7 @@ I don't often curse in this podcast, but that is if you are part of that carpet 
 Seriously,
 
 [00:15:53] Adam:  
-really seriously, you are wasting everybody's time, stealing oxygen with that dumb idea.
+Really seriously, you are wasting everybody's time, stealing oxygen with that dumb idea.
 
 [00:15:59] Ryan Kiser:  
 Seriously.
@@ -536,7 +536,7 @@ And then it was controversial because the Marriott changed the carpet for certai
 Dude,
 
 [00:16:00] Norm:  
-is there a group?
+Is there a group?
 
 [00:16:20] Adam:  
 Wow, is there a tribe? [unclear: No, the literally / The debt, literally]
@@ -551,7 +551,7 @@ Is that the Portland? What's
 PDX? Yeah, Portland. Yeah,
 
 [00:16:37] Adam:  
-people love the GPS, the satellite imagery carpet.
+People love the GPS, the satellite imagery carpet.
 
 [00:16:40] Norm:  
 Yeah, and then when things go away, when these institutions go away, it's like the weird things that our town, our city, our group affiliates with. There's resistance to that.
@@ -563,7 +563,7 @@ I think that one of the other things that makes our jobs exciting and fun, and y
 Absolutely,
 
 [00:16:52] Adam:  
-the stuff you have to chase down and the people you've got to communicate and the things you have to arrange are radically different every single day.
+The stuff you have to chase down and the people you've got to communicate and the things you have to arrange are radically different every single day.
 
 [00:17:12] Ryan Kiser:  
 Every single day. I mean just when he thinks people like, well, again, what's a day like for you? And I'm like, who knows? Who knows? I'm like, depends on if Adams in or not, because that's going to change. You don't know who's going to be able to walk in. You don't know what you're building. You know what I mean? Like, it's we have no clue what's going to happen. And you know, the way we work is we have most of everything we do is a front-attested. So a lot of things are like, hey, tomorrow, can we find out two hours? We kill two hours to go like do something, and we figure that out, and that it's really exciting. And but yes, people ask all the time. They're like, what do you? I don't know. I don't know. Sometime in the morning we get there. Sometime in the afternoon there's a lot that happens. It's
@@ -587,10 +587,10 @@ Guillermo del Toro's new film. And we don't just love movies; we love making fun
 Yeah, absolutely. And then, and we try to, having watched a lot of movies, be constructive in criticism. It's a thought experiment. Where you know we're not filmmakers ourselves, but we can have fun being fans. But there's a little bit of a toxicity in some of the criticism online, and this was brought up recently with
 
 [00:18:17] Adam:  
-shocking
+Shocking
 
 [00:18:17] Norm:  
-the director of Kong Skull Island,
+The director of Kong Skull Island,
 
 [00:18:39] Adam:  
 Jordan Vogt Roberts.
@@ -602,43 +602,43 @@ Yes, he took issue with some videos that were there's a YouTube channel that mak
 Mm-hmm.
 
 [00:18:40] Norm:  
-and doing so maybe. Nitpicking in the most un maybe not the most kind ways,
+And doing so maybe. Nitpicking in the most un maybe not the most kind ways,
 
 [00:18:56] Adam:  
-and I mean like you know again shocker shocker the internet can be unkind
+And I mean like you know again shocker shocker the internet can be unkind
 
 [00:19:00] Norm:  
 Right
 
 [00:19:00] Adam:  
-but this is not to say that Jordan Vogt Roberts cannot brook any criticism
+But this is not to say that Jordan Vogt Roberts cannot brook any criticism
 
 [00:19:05] Norm:  
 Right
 
 [00:19:05] Adam:  
-he is a friend acquaintance of mine I know him and I know I'm close with a couple of people who are close with him and he's a delightful person who's like deeply introspective and is totally happy to make fun of himself
+He is a friend acquaintance of mine I know him and I know I'm close with a couple of people who are close with him and he's a delightful person who's like deeply introspective and is totally happy to make fun of himself
 
 [00:19:19] Norm:  
 Mm-hmm.
 
 [00:19:19] Adam:  
-but go ahead and tell the story
+But go ahead and tell the story
 
 [00:19:20] Norm:  
-and so he actually did this Screen Junkies video series with Honest Trailers and
+And so he actually did this Screen Junkies video series with Honest Trailers and
 
 [00:19:28] Adam:  
 I love Honest Trailers
 
 [00:19:29] Norm:  
-it’s great and he actually Honest Trailers wasn't the one he had any problem with he actually did a video with them to critique his own film and poke fun of it yes like and he said out front the director is always going to be the harshest critic themselves
+It’s great and he actually Honest Trailers wasn't the one he had any problem with he actually did a video with them to critique his own film and poke fun of it yes like and he said out front the director is always going to be the harshest critic themselves
 
 [00:19:29] Adam:  
 Right
 
 [00:19:29] Norm:  
-the director doesn't need Millions of people, or a big website, or a big podcast, or a big series, telling him or her what they did might have done wrong. They know all these things. Like movies, the only thing they can do is try to make a movie not bad. As no one makes a perfect, you can’t make a perfect film.
+The director doesn't need Millions of people, or a big website, or a big podcast, or a big series, telling him or her what they did might have done wrong. They know all these things. Like movies, the only thing they can do is try to make a movie not bad. As no one makes a perfect, you can’t make a perfect film.
 
 [00:20:04] Adam:  
 Sorry, that's what our friend Angus MacLane said. It was lovely. He goes, the whole thing about being a director is your movie wants to be bad. It's trying to be bad. It needs to be bad, and your goal is to subvert that. You got to make it good in spite of itself.
@@ -668,22 +668,22 @@ Tom Hiddleston,
 Yeah,
 
 [00:20:35] Ryan Kiser:  
-came out just in the last few months, right?
+Came out just in the last few months, right?
 
 [00:20:36] Norm:  
 Yeah, a couple. Yeah, yeah, yeah. I thought it was great. It's
 
 [00:20:39] Adam:  
-also starring Marc Evan Jackson. In case anyone didn't know that,
+Also starring Marc Evan Jackson. In case anyone didn't know that,
 
 [00:20:42] Norm:  
-there is a the big action scene. It's not too big of a spoiler, but Kong when they first encountered Kong set in the Vietnam era, and Kong basically throws helicopters around and bashes helicopters together.
+There is a the big action scene. It's not too big of a spoiler, but Kong when they first encountered Kong set in the Vietnam era, and Kong basically throws helicopters around and bashes helicopters together.
 
 [00:20:52] Adam:  
 It's a really beautiful Kong. It's a good-looking Kong,
 
 [00:20:55] Norm:  
-and the action is gorgeous.
+And the action is gorgeous.
 
 [00:20:56] Adam:  
 The physics are very enjoyably accurate in far as I mean.
@@ -701,7 +701,7 @@ You’re watching a movie.
 About a 150-foot gorilla, and you have problems with the helicopters. It's amazing. I don't mean to scream, but no, seriously. Yeah, this is,
 
 [00:21:47] Norm:  
-and we're all guilty of this to some extent, right?
+And we're all guilty of this to some extent, right?
 
 [00:21:50] Adam:  
 Totally.
@@ -752,13 +752,13 @@ Honest Trailers is like give up four hours of your night tonight.
 Okay,
 
 [00:24:06] Adam:  
-because you will just one after the boom and boom and yeah.
+Because you will just one after the boom and boom and yeah.
 
 [00:24:07] Ryan Kiser:  
 Okay,
 
 [00:24:07] Adam:  
-it's like doing that YouTube search for comedian owns heckler.
+It's like doing that YouTube search for comedian owns heckler.
 
 [00:24:14] Ryan Kiser:  
 Oh, yes, yes, yes, yes. I would definitely look into that because. Okay. But how did he respond though? Did he respond on a separate?
@@ -803,7 +803,7 @@ There's no information. All you have is this announcement, and to just poo-poo a
 Yeah,
 
 [00:25:58] Norm:  
-without seeing how it can be developed.
+Without seeing how it can be developed.
 
 [00:26:01] Adam:  
 Oh no, no, no! I read a detailed 1,000-word article about how stupid it was to set Wonder Woman in World War One.
@@ -851,7 +851,7 @@ You could pull Ron Howard.
 I'm ready to pull Ron Howard. I can lose some weight and get thinner because he need he's pretty skinny, and you apparently that's necessary. I don't know. I'm riffing now. Anyway,
 
 [00:27:47] Norm:  
-seconded.
+Seconded.
 
 [00:27:48] Adam:  
 I'm ready. I’m ready.
@@ -866,7 +866,7 @@ That story, by the way, of Kathy Kennedy walking in as I did - that is totally t
 Oh,
 
 [00:28:03] Adam:  
-can I tell you? I have a specific pet peeve: is when your supervisor goes, " Oh, yeah, I know we're supposed to work till seven, but now it looks like we'll get out of here at 4:30." And you're like, " Oh my god! Wow, that’s us" And then at like four, it's like, " Nope, we’re staying"
+Can I tell you? I have a specific pet peeve: is when your supervisor goes, " Oh, yeah, I know we're supposed to work till seven, but now it looks like we'll get out of here at 4:30." And you're like, " Oh my god! Wow, that’s us" And then at like four, it's like, " Nope, we’re staying"
 
 [00:28:18] Ryan Kiser:  
 Oh, why would you do that? That's harsh. That’s right.
@@ -947,7 +947,7 @@ That's awesome.
 Yeah,
 
 [00:32:07] Norm:  
-we'll definitely be covering that.
+We'll definitely be covering that.
 
 [00:32:09] Adam:  
 And by the way, I have a second key, and I will. We can film the cover. We can cover me machining that second key to be super accurate, because now I know how.

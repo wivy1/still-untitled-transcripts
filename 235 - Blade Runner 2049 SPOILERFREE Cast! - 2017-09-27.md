@@ -89,7 +89,7 @@ Yeah, there's there. I think. Like fully articulated ones, they're essentially o
 Right, right. So for different shots and scenes,
 
 [00:02:16] Norm:  
-and taking that apart, having an intimate relationship with that piece of movie history, something you enjoyed because we're all cut from the same cloth. You a huge fan of not just RoboCop,
+And taking that apart, having an intimate relationship with that piece of movie history, something you enjoyed because we're all cut from the same cloth. You a huge fan of not just RoboCop,
 
 [00:02:26] Mark:  
 Yeah.
@@ -119,7 +119,7 @@ Oh, uh, no. Should I cover my ears?
 I
 
 [00:02:50] Mark:  
-cover my heart.
+Cover my heart.
 
 [00:02:54] Adam:  
 No, I am under. I am actually under a specific embargo, and I will discuss nothing about characters, nothing about plot, nothing about really nothing about the substance of the film in this podcast. So to talk about, there is like not even going to be remote spoilers.
@@ -134,7 +134,7 @@ I am not even going to tell you that there are whether there are reveals here or
 Okay, so it's going to be a half an hour of us staring uncomfortably at each other
 
 [00:03:27] Norm:  
-and envious at you. And one of the reasons we asked you, Mark, to join because you like Adam and like some of the friends we have in the prop making community and the special effects community. Blade Runner is incredibly influential to you. Yeah, you are up there as one of the biggest Blade Runner fans we know.
+And envious at you. And one of the reasons we asked you, Mark, to join because you like Adam and like some of the friends we have in the prop making community and the special effects community. Blade Runner is incredibly influential to you. Yeah, you are up there as one of the biggest Blade Runner fans we know.
 
 [00:03:43] Mark:  
 Yeah, I guess almost almost to dork status. I mean, I wouldn't have taken the career path I did if I didn't watch Blade Runner when I was like. I think for me, it came out when I was like seven years old, and I saw it when I was eight, and it came on television.
@@ -143,7 +143,7 @@ Yeah, I guess almost almost to dork status. I mean, I wouldn't have taken the ca
 Wow,
 
 [00:03:43] Mark:  
-and I, my mom, my.
+And I, my mom, my.
 
 [00:03:43] Adam:  
 Wow, at eight,
@@ -173,7 +173,7 @@ No, actually, no. my dad is French Canadian. My mom is Irish Scottish Canadian.
 Oh,
 
 [00:04:28] Mark:  
-and so
+And so
 
 [00:04:35] Adam:  
 I was going to say, if she was French, she'd be like, ah, Who cares?
@@ -194,10 +194,10 @@ Interesting. And obviously, you and I both being Blade Runner geeks, we've been 
 Reboots or sequels or forced sequels. I mean, the fact that
 
 [00:05:16] Adam:  
-or prequels
+Or prequels
 
 [00:05:17] Norm:  
-or prequels, absolutely. I mean, some context when this was announced, Denis Villeneuve was not the did not have the standing as a director, at least in the public eye, that he does today.
+Or prequels, absolutely. I mean, some context when this was announced, Denis Villeneuve was not the did not have the standing as a director, at least in the public eye, that he does today.
 
 [00:05:27] Adam:  
 He'd done several smaller films like Prisoners, and then Sicario.
@@ -215,7 +215,7 @@ Incendies.
 Incendies. Oh my god,
 
 [00:05:38] Mark:  
-which is fantastic. But I mean, after I saw Sicario, I knew it was going to be in good hands because he could go to some very, very dark places, and that's what this film needed.
+Which is fantastic. But I mean, after I saw Sicario, I knew it was going to be in good hands because he could go to some very, very dark places, and that's what this film needed.
 
 [00:05:47] Adam:  
 And this is what excited me because when I looked at some of those beautiful overhead shots of Juarez in Sicario, I thought, knowing that he was in pre-production on Blade Runner 2049, I was like, that is the. That is. This is the kind of approach to a city and to making cityscape shots being part of the process. Now, one of the problems I had with so a lot of films have had Blade Runner baked into their DNA from the completely comically terrible like the reboot of Total Recall.
@@ -236,7 +236,7 @@ it's just in the service Of a terrible plot and like unwatchable movie. Ghost in
 It's a character,
 
 [00:06:56] Adam:  
-and that got me excited about this movie.
+And that got me excited about this movie.
 
 [00:06:58] Norm:  
 And working with the same director of photography, Roger Deakins,
@@ -245,25 +245,25 @@ And working with the same director of photography, Roger Deakins,
 Yeah.
 
 [00:07:01] Norm:  
-who we all, I mean, legendary. Director of photography, cinematographer, but recently with movies like Skyfall and Sicario and the things we've seen in the trailers at least,
+Who we all, I mean, legendary. Director of photography, cinematographer, but recently with movies like Skyfall and Sicario and the things we've seen in the trailers at least,
 
 [00:07:12] Mark:  
 Yeah,
 
 [00:07:13] Norm:  
-over on this side of the table,
+Over on this side of the table,
 
 [00:07:14] Adam:  
 a legendaryly hands-on director of photography famously does not do any second unit shooting on his films. He is always the one operating. I mean, not I don't know if he's always operating, but he is always the one with the camera when it's filming,
 
 [00:07:28] Norm:  
-designing,
+Designing,
 
 [00:07:28] Adam:  
-designing,
+Designing,
 
 [00:07:28] Mark:  
-and he does have the chops to follow up after Jordan Cronenweth, who was just a genius in everything that he did. One of the reasons, actually, is a very, very small reason, but one of the reasons why I was excited when I heard that Denis Villeneuve was going to do it is because in the original film they did the city speak thing where people would kind of oscillate between different languages and whatnot, and coming from Montreal, famously people there speak in that manner because they go from English to French and Very often there's there's a lot of Italian, there's a lot of Greek, a lot of Vietnamese. They'll actually like bop around with like three, four different languages in some areas. And I was like, ah he may actually have the ear for something like that.
+And he does have the chops to follow up after Jordan Cronenweth, who was just a genius in everything that he did. One of the reasons, actually, is a very, very small reason, but one of the reasons why I was excited when I heard that Denis Villeneuve was going to do it is because in the original film they did the city speak thing where people would kind of oscillate between different languages and whatnot, and coming from Montreal, famously people there speak in that manner because they go from English to French and Very often there's there's a lot of Italian, there's a lot of Greek, a lot of Vietnamese. They'll actually like bop around with like three, four different languages in some areas. And I was like, ah he may actually have the ear for something like that.
 
 [00:08:11] Adam:  
 It's funny because when I was first becoming obsessed with Blade Runner in the mid '80s, I was dating a Russian girl who was had literally escaped from Russia with her mom, when she was like six years old. And she and her mom spoke this kind of hilariously bastard Americanized Russian where it was like [unclear: East from the / he’s left with a] bank account just words word salad, some linguistic salad. And so it made me feel very much like dating someone who lives in the Blade Runner universe.
@@ -278,7 +278,7 @@ Also, also the rights for Blade Runner have been tied up in legal in a legal mor
 Yes,
 
 [00:09:17] Adam:  
-it has been a very thorny, complicated thing. It's one of the reasons there was never licensed products out of Blade Runner. I mean, me and my fellow Blade Runner blaster collecting fanatics, no one's ever been able to get a license. And a few years ago, Alcon Entertainment bought, somehow navigated through whatever that thicket of legal difficulties were to obtain the rights and reboot this.
+It has been a very thorny, complicated thing. It's one of the reasons there was never licensed products out of Blade Runner. I mean, me and my fellow Blade Runner blaster collecting fanatics, no one's ever been able to get a license. And a few years ago, Alcon Entertainment bought, somehow navigated through whatever that thicket of legal difficulties were to obtain the rights and reboot this.
 
 [00:09:51] Norm:  
 Yeah. And the fear with a sequel, reboot, prequel, some type of follow up for something that's so treasured is. Does it feel like it's a money grab? How involved were the original creative force behind the original film? What is is this film a logical continuation? Is it a? I mean, it's been many years, so like so many questions.
@@ -293,13 +293,13 @@ And on the flip side, very successes as well. Star Trek, we always talk about th
 And Star Wars, I feel like when Abrams did Force Awakens, he's very specifically talking to that level of disappointment, and he's like, I'm gonna take you back to the Star Wars that you loved. I think it's one of the reasons that George didn't like it because he was like, I just I did that, and it's true. He is literally like he's mining that same place to take you back to it, and it was exactly right
 
 [00:11:11] Norm:  
-as a seed to push it forward.
+As a seed to push it forward.
 
 [00:11:11] Adam:  
 Yeah,
 
 [00:11:11] Norm:  
-and so
+And so
 
 [00:11:15] Mark:  
 Yeah. Well, I was going to say you always obviously would fall into you, especially with Blade Runner, you fall into that " been there, done that" kind of thing. But I heard, and correct me if I'm wrong, that there was a provision in the contract that they could not reboot it and they could not remake the original one. They had that was an untouchable tenet, and they could do a series, they could do a sequel, they could do anything, but go back and try to redo the first film.
@@ -341,7 +341,7 @@ No,
 like it was fascinating because I knew the film even in 1992. I knew the film so intimately. The title sequence is different. The music is all scratch music. Vangelis's music hadn't been written yet, most of it. I mean, radical scenes that aren't in this final in what we've seen, different versions of scenes,
 
 [00:14:08] Mark:  
-and a lot of that actually made it into the European cut. There's one shot that I know that I'm watching the European cut is when they're in the noodle shop and you see the plate of food hit the table.
+And a lot of that actually made it into the European cut. There's one shot that I know that I'm watching the European cut is when they're in the noodle shop and you see the plate of food hit the table.
 
 [00:14:08] Adam:  
 Oh yeah,
@@ -377,10 +377,10 @@ Yeah, we have to be upfront about that.
 We did this. I, so Alcon graciously sent me as and Joey as representatives of Tested dot com to the set in Budapest last fall. We spent about a week on the set, and they really they rolled out the red carpet for us, and some and this stuff we shot. I think
 
 [00:15:07] Norm:  
-next week we're hoping to release some of the stuff, and some
+Next week we're hoping to release some of the stuff, and some
 
 [00:15:10] Adam:  
-of it will be released next week. Some of it post release. Behind the scenes shots, talking to the craftspeople that put this together from prop master Doug Harlocker and his incredible team that made the new blasters, and lots of the sets and some of the big special effects. Again, I'm not going to give spoilers to our content or to the film, but it was really heady to be on site for the film, and I did get to see on one of the days I got to see them filming some of the shots that are actually in the trailer and in the final film, and just being there on set and watching Denis and Deakins talk, watching them. I mean, I'm way far away, so when you visit a big movie, a big budget movie set like this, you don't ever get near the movie stars or the huge key players, right? They have a movie to make, and you don't. You don't get in their way. But I'm sitting there in the corner of this room and watching Denis and Deakins with this ludicrously complex set. Work on this lighting of surpassing intricacy, and Ryan Gosling shows up and does his bit in the scene. It was absolutely thrilling. But just from watching how they shot that scene, and I'm really working hard in my head to make sure I'm not giving any spoilers. I'm running like two sub programs at once here.
+Of it will be released next week. Some of it post release. Behind the scenes shots, talking to the craftspeople that put this together from prop master Doug Harlocker and his incredible team that made the new blasters, and lots of the sets and some of the big special effects. Again, I'm not going to give spoilers to our content or to the film, but it was really heady to be on site for the film, and I did get to see on one of the days I got to see them filming some of the shots that are actually in the trailer and in the final film, and just being there on set and watching Denis and Deakins talk, watching them. I mean, I'm way far away, so when you visit a big movie, a big budget movie set like this, you don't ever get near the movie stars or the huge key players, right? They have a movie to make, and you don't. You don't get in their way. But I'm sitting there in the corner of this room and watching Denis and Deakins with this ludicrously complex set. Work on this lighting of surpassing intricacy, and Ryan Gosling shows up and does his bit in the scene. It was absolutely thrilling. But just from watching how they shot that scene, and I'm really working hard in my head to make sure I'm not giving any spoilers. I'm running like two sub programs at once here.
 
 [00:16:29] Mark:  
 If I had hair, it would be standing on end.
@@ -401,7 +401,7 @@ Today,
 I have not yet watched it. I have been so full on today. I left Los Angeles at five a.m. I've had like three or four hours of phone calls and interviews, and we've done some stuff for Tested Premium. There's a lot to go over,
 
 [00:17:36] Mark:  
-and you show up. You. This isn't a spoiler, but you show up in the second.
+And you show up. You. This isn't a spoiler, but you show up in the second.
 
 [00:17:36] Adam:  
 Yes, yeah, I show up in the second film, which is with Dave Bautista, and it's set in 2048. He plays a character named Sapper, and he is selling some nematode worms to a guy named the Sultan. And I am one of the background players.
@@ -410,7 +410,7 @@ Yes, yeah, I show up in the second film, which is with Dave Bautista, and it's s
 Yes,
 
 [00:17:55] Adam:  
-it was directed by Luke Scott, Ridley Scott's son, a filmmaker in his own right, and Luke Scott is famous to me because
+It was directed by Luke Scott, Ridley Scott's son, a filmmaker in his own right, and Luke Scott is famous to me because
 
 [00:18:04] Norm:  
 Yes.
@@ -497,7 +497,7 @@ So Blade Runner 2049. All right,
 Okay,
 
 [00:23:57] Adam:  
-it's.
+It's.
 
 [00:24:02] Mark:  
 I'll brace myself.
@@ -518,10 +518,10 @@ Oh, that's great. I mean, that's great to hear. I mean, like everybody going int
 Yes,
 
 [00:26:58] Mark:  
-because the players were all fine, but like we
+Because the players were all fine, but like we
 
 [00:27:01] Adam:  
-have all been disappointed so many times.
+Have all been disappointed so many times.
 
 [00:27:03] Mark:  
 That’s just it, like on paper, everything to me, I was like, well, this all looks like like it looks like they're paying respects to the things that they should be paying respects to. They were going trying to make things look the same at the same time, like forge ahead with like a newer vision of the future. Good actors, everybody seems like top notch. But at the same time, you're always kind of like you can put all the right ingredients together and still burn the cake.
@@ -575,7 +575,7 @@ Jared Leto.
 Okay, okay,
 
 [00:29:20] Adam:  
-and I'm sorry, I'm blanking on her name right now. I'm an asshole for not having it at the top of my head, but her performance is magnificent, and she is really, really terrific. But again, that's of a piece of an entire ensemble that is all just knocking it out of the park.
+And I'm sorry, I'm blanking on her name right now. I'm an asshole for not having it at the top of my head, but her performance is magnificent, and she is really, really terrific. But again, that's of a piece of an entire ensemble that is all just knocking it out of the park.
 
 [00:29:35] Mark:  
 And she and she's very cloaked in mystery for a lot of us at this point because we see her in the trailers, and there's and in you know in terms of like she's very visually like she really stands out. Even her weaponry that's been shown off at Comic Con and whatnot has been very distinctive and and whatnot. So a lot of people are wondering what is up with her. You know.
@@ -587,10 +587,10 @@ So the other thing, and we were just watching Blade Runner for us
 Yes.
 
 [00:29:57] Adam:  
-unauthorized commentary,
+Unauthorized commentary,
 
 [00:30:03] Norm:  
-which is going to be on the site in a week or so.
+Which is going to be on the site in a week or so.
 
 [00:30:05] Adam:  
 But one of the things that I pointed out in the unauthorized commentary is that one of the reasons Blade Runner looks so good even today, it looks as good as anything that's been made in the intervening 30 years. Is because all the effect shots are done as what's called in-camera. That means that the layers of the rain and the smoke and the spinners and the lights and the blinks and the everything was done by rewinding the film and rewinding the motion control camera and re-exposing on the same piece of film.
@@ -599,7 +599,7 @@ But one of the things that I pointed out in the unauthorized commentary is that 
 Optical printing
 
 [00:30:32] Norm:  
-dozens of times.
+Dozens of times.
 
 [00:30:33] Adam:  
 Very different than optical compositing, which is the other style of special effects back then. And for this film, almost all of the sets were done as much of the sets as they could build. So the actor Ryan Gosling said that he often had to go to the sets a couple of hours before it was time for him to film on them, so he wouldn't be overwhelmed by the sets when he was filming on them.
@@ -614,16 +614,16 @@ And that really also is on the screen again. You see a lot of that in the traile
 Did they do a lot of like practical set dressing on? Like Budapest streets, or was a lot of it done in a
 
 [00:31:16] Adam:  
-that is not a question I know the answer to. I really don't know.
+That is not a question I know the answer to. I really don't know.
 
 [00:31:16] Mark:  
 Yeah,
 
 [00:31:16] Adam:  
-they. I really don't know
+They. I really don't know
 
 [00:31:21] Mark:  
-because you know when they announced that they were going to do it in Budapest, which I think like actually happened. They had planned to do it somewhere else, and then they switched gears or whatever it was. A lot of people thought it would had to do with the fact that you have all these like you know old parts of town that have these old buildings that have a lot of weathering and whatnot to them, and it would might make it easier for them to make a lived in look.
+Because you know when they announced that they were going to do it in Budapest, which I think like actually happened. They had planned to do it somewhere else, and then they switched gears or whatever it was. A lot of people thought it would had to do with the fact that you have all these like you know old parts of town that have these old buildings that have a lot of weathering and whatnot to them, and it would might make it easier for them to make a lived in look.
 
 [00:31:42] Adam:  
 It could be, but I really don't know. Budapest, by the way, absolutely beautiful city. One of the loveliest cities I have ever been to.
@@ -674,7 +674,7 @@ I you know it was one of the other things that I've enjoyed seeing from the from
 Yeah, yeah,
 
 [00:35:07] Adam:  
-right. Like that had been storyboarded by the storyboard artist months, months before they cut that trailer, and they knew that was going to be their key shot. Like that level of intelligence is really gratifying.
+Right. Like that had been storyboarded by the storyboard artist months, months before they cut that trailer, and they knew that was going to be their key shot. Like that level of intelligence is really gratifying.
 
 [00:35:46] Unknown speaker (Adam or Mark):  
 Yeah,
@@ -716,7 +716,7 @@ Mm hmm.
 Mm hmm.
 
 [00:37:00] Mark:  
-but
+But
 
 [00:37:14] Adam:  
 Spinners look great. Yeah. I mean, the spinners you see in the trailer.
@@ -743,7 +743,7 @@ Yeah, didn't Renault? Was it sudden acceleration syndrome that undid Renault her
 I’m not sure.
 
 [00:37:34] Adam:  
-the first mass hysteria that your somehow your car was going to take off without you, and it just turned out someone stepping on the gas instead of the brake.
+The first mass hysteria that your somehow your car was going to take off without you, and it just turned out someone stepping on the gas instead of the brake.
 
 [00:37:46] Mark:  
 Those little mini cars, the Renault cinq or whatever it is. Yeah, you might as well have been in a shoebox with wheels.

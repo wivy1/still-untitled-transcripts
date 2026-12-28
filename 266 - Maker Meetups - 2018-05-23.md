@@ -17,13 +17,13 @@ And I'm Norm. Thank you, Will, for not blowing up the mic.
 You said I was so...
 
 [00:00:49] Adam:  
-understated. I barely knew you were there.
+Understated. I barely knew you were there.
 
 [00:00:51] Will:  
 I was too hot. Bringing it down. Guys,
 
 [00:00:54] Adam:  
-gotta run for shelter. Gotta run for shade.
+Gotta run for shelter. Gotta run for shade.
 
 [00:00:56] Will:  
 It was Maker Faire this weekend.
@@ -47,7 +47,7 @@ Maker Faire had a couple of additions this year that it hasn't had before. One w
 Yeah,
 
 [00:01:03] Adam:  
-the 501st was in strong display, and a whole bunch of cosplay was going on. Officially, I mean, people have worn costumes to all the Maker Faires.
+The 501st was in strong display, and a whole bunch of cosplay was going on. Officially, I mean, people have worn costumes to all the Maker Faires.
 
 [00:01:20] Will:  
 I saw the Mandalorians,
@@ -56,7 +56,7 @@ I saw the Mandalorians,
 Yes, yes,
 
 [00:01:20] Will:  
-as well, which I hadn't seen in a con in ages, so that was cool.
+As well, which I hadn't seen in a con in ages, so that was cool.
 
 [00:01:25] Adam:  
 I rode in one of their land speeders,
@@ -65,7 +65,7 @@ I rode in one of their land speeders,
 Nice.
 
 [00:01:25] Adam:  
-a Vallejo contingent that has an annual like Vallejo parade. These guys were awesome. The two things about land speeders that are a genuine ass kicker are the bubble windshield, yeah, and the engine nacelles, the three engines.
+A Vallejo contingent that has an annual like Vallejo parade. These guys were awesome. The two things about land speeders that are a genuine ass kicker are the bubble windshield, yeah, and the engine nacelles, the three engines.
 
 [00:01:46] Will:  
 Really, why are the engine nacelles hard?
@@ -83,7 +83,7 @@ I know. And the engines were old conga drums. They were the perfect. Oh man,
 They're long and
 
 [00:02:13] Adam:  
-they're fatter at the front than they are at the end, and they cut them up and put some details on the sides, and they were.
+They're fatter at the front than they are at the end, and they cut them up and put some details on the sides, and they were.
 
 [00:02:19] Will:  
 Was this the gray one?
@@ -95,7 +95,7 @@ Industrious,
 Yeah, the gray one,
 
 [00:02:22] Will:  
-kind of grayish. Yeah, my I saw that one. I was blown away.
+Kind of grayish. Yeah, my I saw that one. I was blown away.
 
 [00:02:25] Adam:  
 Yeah, it was a golf cart.
@@ -107,10 +107,10 @@ My daughter was unimpressed.
 Wow, we both had land speeder adventures. You
 
 [00:02:30] Adam:  
-had some,
+Had some,
 
 [00:02:30] Unknown speaker (Norm or Adam):  
-too?
+Too?
 
 [00:02:30] Norm:  
 One of the people we met, a guy named Adam Adam Woodworth, who who makes foam Star Wars quadcopter. So he
@@ -137,7 +137,7 @@ Good. What? What? It's really light foam.
 But because you can't see the rotors that are basically at the four corners of it, it's. Uncanny,
 
 [00:03:05] Norm:  
-and he said that thing outdoors sucks because all the light
+And he said that thing outdoors sucks because all the light
 
 [00:03:05] Unknown speaker (Adam or Will or Norm):  
 Oh, it's all just big sail.
@@ -155,7 +155,7 @@ He does an Imperial droid?
 Yeah.
 
 [00:03:33] Norm:  
-that you can get for like $200. Toys R Us going out of business has it for like $150, and he took the shell of that and it fit perfectly over a Razor. Remember, Razor had those little scooters.
+That you can get for like $200. Toys R Us going out of business has it for like $150, and he took the shell of that and it fit perfectly over a Razor. Remember, Razor had those little scooters.
 
 [00:03:44] Adam:  
 Yeah,
@@ -167,13 +167,13 @@ Razor makes a go kart called the Crazy Cart
 Oh, right.
 
 [00:03:50] Norm:  
-that is a three wheeled vehicle and fits like an adult, and the land speeder almost fits perfectly around that. And he what it has is has accelerator, no brakes, but has
+That is a three wheeled vehicle and fits like an adult, and the land speeder almost fits perfectly around that. And he what it has is has accelerator, no brakes, but has
 
 [00:04:03] Will:  
 Reverse?
 
 [00:04:04] Norm:  
-a drift, a drifter.
+A drift, a drifter.
 
 [00:04:06] Will:  
 Well, you can like release the transmission.
@@ -191,7 +191,7 @@ So it's a drifting land speeder.
 Wow! And a
 
 [00:04:15] Norm:  
-full-grown adult like me in that.
+Full-grown adult like me in that.
 
 [00:04:18] Will:  
 Did you drive it?
@@ -203,7 +203,7 @@ Yes.
 Was it good? It
 
 [00:04:19] Norm:  
-was awesome.
+Was awesome.
 
 [00:04:20] Adam:  
 Oh man, this sounds. Do you have footage?
@@ -239,7 +239,7 @@ What could be more fun than one?
 Yeah,
 
 [00:04:41] Adam:  
-two.
+Two.
 
 [00:04:41] Norm:  
 Yeah, absolutely.
@@ -263,7 +263,7 @@ The Maker Faire. I keep wanting to say Comic Con because they feel quite similar
 Yeah.
 
 [00:04:47] Adam:  
-and that's something that I find really invigorating about moving around through Maker Faire and engaging with the fans.
+And that's something that I find really invigorating about moving around through Maker Faire and engaging with the fans.
 
 [00:05:07] Norm:  
 Well, it's such a Big area, and I know New York is even bigger, but there's so many different independent sections. You could go, and a lot of people do go just to wander and dip into one section, dip another section. It's great because you get really inspired. For us, it's super inspired. by people who are obsessed about the one thing, whether it's like crocheting or model trains, or if you're there and you can meet your fellow people who are interested in those things. And you could stay in that one spot the whole time and get a full weekend's worth of experience there.
@@ -302,13 +302,13 @@ That's magic.
 And like [unclear: no, I know / I know]
 
 [00:06:58] Adam:  
-one of them like moved by me and I was like wow that's amazing.
+One of them like moved by me and I was like wow that's amazing.
 
 [00:07:02] Will:  
 Yeah, it was. It looked like little bits of floating, yeah, like
 
 [00:07:05] Adam:  
-neutrally buoyant.
+Neutrally buoyant.
 
 [00:07:06] Will:  
 It was incredible. It was really really cool.
@@ -332,28 +332,28 @@ Well, and in a way that like video games are more egalitarian now than they have
 Yeah,
 
 [00:08:09] Will:  
-and you know do your basic design for practically nothing,
+And you know do your basic design for practically nothing,
 
 [00:08:14] Adam:  
 Totally,
 
 [00:08:14] Will:  
-and just you know practice and figure out what your game is. So yeah, it's good stuff.
+And just you know practice and figure out what your game is. So yeah, it's good stuff.
 
 [00:08:19] Norm:  
 Adam, on Sunday, you also were there to give your. Now it's officially called the Sunday sermon. It's
 
 [00:08:24] Adam:  
-officially called that. It's and it's a.
+Officially called that. It's and it's a.
 
 [00:08:27] Will:  
 Brother Adam,
 
 [00:08:28] Adam:  
-brother,
+Brother,
 
 [00:08:28] Will:  
-preach to me.
+Preach to me.
 
 [00:08:28] Adam:  
 I will tell you that I only found out. I've said this last year. I only found out that it was called the Sunday sermon a couple years ago. That it had been informally called that long before I knew that that was what it was being referred to, and now last year I kind of I pushed towards that. This year, I also pushed towards that, but not. It wasn't like I was. Oh no, that's not me. That's Norm.
@@ -416,7 +416,7 @@ Yeah, yeah. Like the things that the these kids are exposed to. Shapes the way t
 And what's possible
 
 [00:14:20] Will:  
-and what's possible for them to do. And my daughter walks away from this; she's five. She walks away from this, and she says, " Oh, I want to be. I want to make everything. I want to do everything when I grow up." What do you want? Did you see anything you might want to do when you grow up? I want to do everything.
+And what's possible for them to do. And my daughter walks away from this; she's five. She walks away from this, and she says, " Oh, I want to be. I want to make everything. I want to do everything when I grow up." What do you want? Did you see anything you might want to do when you grow up? I want to do everything.
 
 [00:14:42] Adam:  
 Everything. You know what else I love about Maker Faire is how many of our awesome friends and colleagues come to town.
@@ -431,7 +431,7 @@ Yeah.
 So Bill Doran was here for a few days. We got to hang out. He brought his wife. Laura Kampf, the incomparable Laura Kampf, was here. We actually shot a one-day build with her.
 
 [00:15:00] Norm:  
-collaboration with both those people.
+Collaboration with both those people.
 
 [00:15:00] Unknown speaker (Adam or Norm or Will, or Adam then Will):  
 Yeah. Yeah.
@@ -452,7 +452,7 @@ To share in person,
 Yeah. Well, and it's on all scales, so it's like the guys who made the Mondo Spider that we saw years ago brought their latest creation, which is like a quadrupedal
 
 [00:16:01] Norm:  
-prosthesis.
+Prosthesis.
 
 [00:16:02] Will:  
 Gorilla walker.
@@ -482,10 +482,10 @@ It’s a beautiful device.
 It's not like a Strandbeest linkage system. It
 
 [00:16:18] Will:  
-looks like it is, but, no.
+Looks like it is, but, no.
 
 [00:16:19] Norm:  
-but it's not. But four legs, but each leg is controlled by a person's limb, his limb.
+But it's not. But four legs, but each leg is controlled by a person's limb, his limb.
 
 [00:16:19] Adam:  
 Yeah.
@@ -500,7 +500,7 @@ I can lift one leg.
 Yeah,
 
 [00:16:44] Will:  
-like that was part of his thing.
+Like that was part of his thing.
 
 [00:16:46] Adam:  
 There was another guy there in a Strandbeest wheelchair.
@@ -509,13 +509,13 @@ There was another guy there in a Strandbeest wheelchair.
 Yes. Yes. Oh, so elegant,
 
 [00:16:51] Adam:  
-so elegant. And he was telling me he had me sign the first. I think it was the first part that failed on it. Oh, cool. And he said he was he had built it for Burning Man last year and it had failed just before leaving for Burning Man, so he couldn't bring it. And so he's like, I was. He's like, I'm here at Maker Faire learning new ways that it fails.
+So elegant. And he was telling me he had me sign the first. I think it was the first part that failed on it. Oh, cool. And he said he was he had built it for Burning Man last year and it had failed just before leaving for Burning Man, so he couldn't bring it. And so he's like, I was. He's like, I'm here at Maker Faire learning new ways that it fails.
 
 [00:16:51] Will:  
 Yeah,
 
 [00:16:51] Adam:  
-and it was very smooth, and I kept looking underneath for wheels. No wheels. That is solely on the footpath.
+And it was very smooth, and I kept looking underneath for wheels. No wheels. That is solely on the footpath.
 
 [00:17:16] Norm:  
 So many feet.
@@ -533,25 +533,25 @@ Yeah. So, and it's not just the big scale stuff. It's not the stuff that somebod
 Oh
 
 [00:17:21] Will:  
-that used an incredibly clever magnetic link like magnetic armature to kind of like so okay it's a cork it's a screw like a screw on the outside the marble rides the screw down when it gets to the top
+That used an incredibly clever magnetic link like magnetic armature to kind of like so okay it's a cork it's a screw like a screw on the outside the marble rides the screw down when it gets to the top
 
 [00:17:21] Norm:  
 Yeah
 
 [00:17:21] Will:  
-and then there's a magnet that just rotates around the inside of a cylinder on the inside of the screw that rides it back up to the top of the thing and they designed it they worked on it enough so that like it's 3D printed the angle of the slope was right so that the magnet wouldn't catch the ball on the way down
+And then there's a magnet that just rotates around the inside of a cylinder on the inside of the screw that rides it back up to the top of the thing and they designed it they worked on it enough so that like it's 3D printed the angle of the slope was right so that the magnet wouldn't catch the ball on the way down
 
 [00:17:21] Norm:  
 Right
 
 [00:17:21] Will:  
-but it was obviously strong enough to hold it on the way up
+But it was obviously strong enough to hold it on the way up
 
 [00:17:21] Norm:  
 Wow
 
 [00:17:21] Will:  
-and it was it's like it's just somebody was like I want to make this thing I think it's going to be really cool and then they spent the time to figure it out and like they solved it's a problem that didn't. exist. There's no obvious Like it's not a, it's not, it's neat, right?
+And it was it's like it's just somebody was like I want to make this thing I think it's going to be really cool and then they spent the time to figure it out and like they solved it's a problem that didn't. exist. There's no obvious Like it's not a, it's not, it's neat, right?
 
 [00:17:21] Norm:  
 Yeah.
@@ -614,7 +614,7 @@ Because yeah, the what you see during the fair is awesome, but you're also runni
 Very little time to really engage
 
 [00:20:30] Norm:  
-and to meet your fellow people. Yeah. Afterward, at a Shared space close to the fairgrounds. I think is something that I would love to join more of those next year.
+And to meet your fellow people. Yeah. Afterward, at a Shared space close to the fairgrounds. I think is something that I would love to join more of those next year.
 
 [00:20:39] Will:  
 I think that would be cool.
@@ -662,13 +662,13 @@ The engineers are scooping the coal into the burners and explaining how at that 
 That's true. That's
 
 [00:21:45] Will:  
-insane. Well, they adjust. I mean, they adjust the outflow on the steam. Like I sat, my daughter was fascinated with those. We sat and watched them for a long time. I got to talk to them. My favorite part about that steam engine setup actually is how they level the track. Yeah. So they have an oval that's probably 30 feet long and 20 feet, 15 feet, 15 or 20 feet wide,
+Insane. Well, they adjust. I mean, they adjust the outflow on the steam. Like I sat, my daughter was fascinated with those. We sat and watched them for a long time. I got to talk to them. My favorite part about that steam engine setup actually is how they level the track. Yeah. So they have an oval that's probably 30 feet long and 20 feet, 15 feet, 15 or 20 feet wide,
 
 [00:22:03] Adam:  
 Being perfectly level is important.
 
 [00:22:04] Will:  
-and it has to be perfectly level.
+And it has to be perfectly level.
 
 [00:22:06] Norm:  
 So you do no adjustments needed for elevation.
@@ -686,7 +686,7 @@ They make connected bubble levels for pool tables.
 Oh, like on a bar
 
 [00:22:46] Adam:  
-that it's like it’s water filled. It's been a long time since I've seen an ad for one, but they're water filled with Tygon tubing in between the pucks that you could probably extend,
+That it's like it’s water filled. It's been a long time since I've seen an ad for one, but they're water filled with Tygon tubing in between the pucks that you could probably extend,
 
 [00:22:46] Will:  
 huh?
@@ -704,19 +704,19 @@ Right?
 So it's the same thing, basically. As long as two bubbles are level,
 
 [00:23:09] Adam:  
-two edges meet,
+Two edges meet,
 
 [00:23:10] Will:  
-they're both
+They're both
 
 [00:23:10] Adam:  
-level. you’re
+Level. you’re
 
 [00:23:10] Will:  
-good. I asked him how long it takes him to set up the track, and he's like, " Well, we used to do it with sawhorses and shims, and that was bad. This is this is this still takes a long time, but it's a lot better." So,
+Good. I asked him how long it takes him to set up the track, and he's like, " Well, we used to do it with sawhorses and shims, and that was bad. This is this is this still takes a long time, but it's a lot better." So,
 
 [00:23:20] Norm:  
-and then the second train group, I just fell in love with. This is the European Train Enthusiasts, the Bay Area Garden Railroad Society. Big shout out to them. They are the ones inside the big expo hall, and they're the ones who build the miniatures, the electric trains.
+And then the second train group, I just fell in love with. This is the European Train Enthusiasts, the Bay Area Garden Railroad Society. Big shout out to them. They are the ones inside the big expo hall, and they're the ones who build the miniatures, the electric trains.
 
 [00:23:20] Adam:  
 Oh,
@@ -728,16 +728,16 @@ Yeah, and they have this massive train set made of 28 different segments. Each s
 Oh, man.
 
 [00:23:20] Norm:  
-but they're all modular. So their standard is as long as your grass has the same tone of color, and as everyone has the same profile for the end of their segment, where it's a little bit elevated in the back and dips down the front, they can have any arrangement.
+But they're all modular. So their standard is as long as your grass has the same tone of color, and as everyone has the same profile for the end of their segment, where it's a little bit elevated in the back and dips down the front, they can have any arrangement.
 
 [00:24:01] Unknown speaker (Norm or Will):  
 That's
 
 [00:24:01] Adam:  
-and then the track matches,
+And then the track matches,
 
 [00:24:02] Norm:  
-and they all match. And then the group shares the corners, and everyone builds their own segment or two.
+And they all match. And then the group shares the corners, and everyone builds their own segment or two.
 
 [00:24:09] Will:  
 That's exceptional.
@@ -764,7 +764,7 @@ Hey, shout out to the R2 and BB-8 builders clubs because they are always there i
 They are,
 
 [00:24:27] Will:  
-and the thing that they do is magic. Like if you want to smile a lot, I have. This is the closest I've ever felt to being inside your Chewbacca costume. But if you walk around and follow some people driving R2's,
+And the thing that they do is magic. Like if you want to smile a lot, I have. This is the closest I've ever felt to being inside your Chewbacca costume. But if you walk around and follow some people driving R2's,
 
 [00:24:39] Adam:  
 Yeah.
@@ -779,7 +779,7 @@ What they want to give you is the experience of engaging with the droid.
 Yeah,
 
 [00:24:46] Adam:  
-like what could be? When I built the R2, my best friend was like, " Dude, you're making a happiness machine. Because if R2 is in your house, how could you be sad?"
+Like what could be? When I built the R2, my best friend was like, " Dude, you're making a happiness machine. Because if R2 is in your house, how could you be sad?"
 
 [00:24:56] Will:  
 And that's exactly it. Like like they're little kids and they see him and they're shy at first and they kind of look and then they're like, and then they walk up to him, look at him. He turns and looks and beeps at them and they're like, " Yeah, exactly." It's it is
@@ -815,7 +815,7 @@ Other than that, yeah, super awesome to watch that. And yeah, that that was. Oh,
 Ooh.
 
 [00:26:04] Adam:  
-with Kishore.
+With Kishore.
 
 [00:26:05] Norm:  
 Yes.
@@ -896,7 +896,7 @@ A little bit of subversive move, he said, because he did it on the week that Sol
 Ah.
 
 [00:27:00] Norm:  
-which is a subtle reminder that we all have homework this week. Because I'm sure we'll be talking about the movie next week.
+Which is a subtle reminder that we all have homework this week. Because I'm sure we'll be talking about the movie next week.
 
 [00:27:09] Adam:  
 Can I tell you what I'm nervous about Solo? And I have not watched a single trailer.
@@ -962,7 +962,7 @@ And I mean, I think that's starting to change with what Andy Andy Serkis and Jos
 Terry Notary and yeah,
 
 [00:28:19] Will:  
-but yeah, but it's still it's they're kind of too
+But yeah, but it's still it's they're kind of too
 
 [00:28:23] Adam:  
 Yeah, it’s still in this nether region of acting
@@ -971,7 +971,7 @@ Yeah, it’s still in this nether region of acting
 Yeah.
 
 [00:28:23] Adam:  
-that's not getting its full due.
+That's not getting its full due.
 
 [00:28:29] Will:  
 Well, you can't see their faces, Adam, so it's not real acting.
@@ -1025,7 +1025,7 @@ Awesome.
 Ever, even if you don't know the Muppets. And the other thing, a huge shout out. Bill and I were working on a project earlier or yesterday, actually, and we're making a model kit and we did some electronics in the model kit. And a lot of times, you buy garage kits and you buy like a or you buy a model kit, and there'll be some electronics you can buy afterward on eBay because people make aftermarket kits. Our board on the kit, we were doing soldering, working the LEDs wired up, the sound, everything, and it wouldn't work. And we're troubleshooting. Oh no, what's going on? And we realize after like. 10 minutes troubleshooting. The board was missing the chip, the controller,
 
 [00:29:45] Adam:  
-the IC chip.
+The IC chip.
 
 [00:29:46] Norm:  
 The, actually the IC chip. It was just a port. It was just a port. I'm like, we're morons.
@@ -1043,7 +1043,7 @@ Yeah.
 Called up, just phone called someone. Yeah. Take that in. On the phone,
 
 [00:30:18] Will:  
-like a peasant?
+Like a peasant?
 
 [00:30:18] Norm:  
 On the phone.
@@ -1151,7 +1151,7 @@ Hello. All right. I can't shake hands with everyone yet. Hello, hello, Maker Fai
 Ah,
 
 [00:33:35] Adam:  
-here's another year. I've been thinking about what I was going to say this morning for weeks. I wrote it down this morning, and I didn't expect it to go where it went. But here we go.
+Here's another year. I've been thinking about what I was going to say this morning for weeks. I wrote it down this morning, and I didn't expect it to go where it went. But here we go.
 
 My life is centered around the stories that we tell each other. It is centered around the products of our making, and the stories that those objects bring with them, as well as the stories they tell. But I have ignored, sometimes, a key aspect of what happens when we make, and that aspect is generosity. Our making, in and of itself, is a radical and deeply generous human act. When we construct, code, sew, or bake something new into existence, we are no longer passive observers or simple receivers of the realities around us. We declare ourselves participants. We are installing light on a path that others may choose to follow. Whenever we put something into the world that didn't exist, we're trying to solve a problem that we see. It might simply be. How to paint a portrait of a person in front of us, or it might be how to elicit a specific emotion with sound. It might be how to safely pull a shark from the water for tagging with $20 worth of local hardware. It might be how to turn oneself into an approximation of a favorite superhero, or how to bypass a local crumbling infrastructure to ensure the safe distribution of medicine to far-flung and hard-to-serve communities.
 

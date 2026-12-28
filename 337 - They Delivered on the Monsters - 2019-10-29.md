@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:44] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:45] Adam:  
 Well, hello.
@@ -41,7 +41,7 @@ Stealth vacation. I don't like to tell people when I'm leaving town.
 Yeah,
 
 [00:00:57] Adam:  
-because I don't want you know. Some gang of Paris Hilton jewelry thieves to come rob my house. Or something.
+Because I don't want you know. Some gang of Paris Hilton jewelry thieves to come rob my house. Or something.
 
 [00:01:01] Unknown speaker:  
 No,
@@ -89,7 +89,7 @@ Woody Allen.
 Yeah, it's Woody Allen. It's Javier Bardem, Penelope Cruz, Scarlett Johansson, and a bunch of wonderful bit players. Everyone in it's just fine. It's really funny to see, like Scarlett Johansson. I think she's become a much better actress over the years, and I love her performances. She, it's very funny to see this movie where I like Javier Bardem and Penelope Cruz are so amazing,
 
 [00:02:49] Norm:  
-and they have the chemistry.
+And they have the chemistry.
 
 [00:02:50] Adam:  
 And they have so much chemistry that actually Scarlett Johansson ends up a little bit like overshadowed by them, which is kind of impressive to see.
@@ -110,7 +110,7 @@ It's worth seeing. Like I said, the characters are great. We stayed right in the
 Ooh,
 
 [00:03:12] Adam:  
-it is. I am going to start posting some of the photos on Instagram because you can't take a bad picture. Barcelona is an amazing city. It is. I felt super at home. I felt the saturation of English speakers is wonderful, but also everyone's really great about you trying Spanish, and they're really supportive, and they'll talk slower. I just love that city.
+It is. I am going to start posting some of the photos on Instagram because you can't take a bad picture. Barcelona is an amazing city. It is. I felt super at home. I felt the saturation of English speakers is wonderful, but also everyone's really great about you trying Spanish, and they're really supportive, and they'll talk slower. I just love that city.
 
 [00:03:38] Will:  
 Yeah, that's wonderful.
@@ -131,7 +131,7 @@ I have to say, yeah, this is really good question. We structured this vacation i
 This was well heavily planned,
 
 [00:04:29] Adam:  
-heavily planned.
+Heavily planned.
 
 [00:04:29] Will:  
 Because lots of times when you go on vacation, it's kind of like let's get where we're going and see how it goes.
@@ -149,7 +149,7 @@ And it made it much like. So the travel agent we worked with charged us a really
 That's amazing. Which
 
 [00:06:17] Adam:  
-was fantastic. We spent an entire day with that same guide walking through the old quarter of Seville, visiting monasteries and ceramic artists and little shops that were bookbinders and like all sorts of wonderful little treasures.
+Was fantastic. We spent an entire day with that same guide walking through the old quarter of Seville, visiting monasteries and ceramic artists and little shops that were bookbinders and like all sorts of wonderful little treasures.
 
 [00:06:31] Will:  
 That's lovely.
@@ -197,7 +197,7 @@ Oh, yeah, no, it's real. It's totally incredible. And the guides have all of thi
 Wow,
 
 [00:08:28] Adam:  
-we stood in that room like that was incredible.
+We stood in that room like that was incredible.
 
 [00:08:30] Will:  
 What when the Sistine Chapel was empty? What did it sound like? Does it have a weird room tone? Like sometimes old old buildings, especially.
@@ -206,13 +206,13 @@ What when the Sistine Chapel was empty? What did it sound like? Does it have a w
 It didn't have any reflectivity in the room tone. The thing that is the most surprising about the Sistine Chapel is the illusion of depth is so much more convincing than you think it's possible to be
 
 [00:08:59] Norm:  
-in the artwork.
+In the artwork.
 
 [00:09:00] Will:  
 Yeah,
 
 [00:09:00] Adam:  
-in the art. So on the big wall that Michelangelo painted in his 60s, on the back wall, there's a figure over top. That literally looks like it's carved and sitting out from the wall. And as you look up and you see the nine panels of the three different God creating the Earth, Adam and Eve, and then Noah and the flood - the three panels for each. As you stand at each crossover, if you are directly underneath it, the perspective works for you right there and only there. Wow. And the other stuff looks slightly farther away. But then, as you get underneath each one, the perspective has this effect of kind of making all the colors pop because the shadows are all in the right place.
+In the art. So on the big wall that Michelangelo painted in his 60s, on the back wall, there's a figure over top. That literally looks like it's carved and sitting out from the wall. And as you look up and you see the nine panels of the three different God creating the Earth, Adam and Eve, and then Noah and the flood - the three panels for each. As you stand at each crossover, if you are directly underneath it, the perspective works for you right there and only there. Wow. And the other stuff looks slightly farther away. But then, as you get underneath each one, the perspective has this effect of kind of making all the colors pop because the shadows are all in the right place.
 
 [00:09:46] Unknown speaker:  
 Wow.
@@ -224,7 +224,7 @@ So the optical illusion works as you move through the Sistine Chapel. It augment
 How the hell did he do that while he was laying on his back 40 feet off the ground on a scaffold? And he was
 
 [00:10:01] Adam:  
-like 33 years old.
+Like 33 years old.
 
 [00:10:03] Will:  
 Yeah.
@@ -233,7 +233,7 @@ Yeah.
 Right. I mean,
 
 [00:10:04] Will:  
-that's incredible.
+That's incredible.
 
 [00:10:05] Adam:  
 It's totally incredible.
@@ -248,7 +248,7 @@ And listen, there were also there's we got to see a whole bunch of tours that pe
 Yes.
 
 [00:10:24] Adam:  
-and they're talking into a microphone, and you're all wearing little little radio packs.
+And they're talking into a microphone, and you're all wearing little little radio packs.
 
 [00:10:28] Will:  
 Yeah, little receivers.
@@ -296,7 +296,7 @@ Yeah.
 Fantastic. Yes,
 
 [00:12:05] Norm:  
-wonderful bread.
+Wonderful bread.
 
 [00:12:06] Adam:  
 Um, yeah,
@@ -335,7 +335,7 @@ I took the big cowboy hat.
 Okay,
 
 [00:12:54] Adam:  
-which was a mistake,
+Which was a mistake,
 
 [00:12:55] Will:  
 America.
@@ -350,7 +350,7 @@ Oh wow!
 Gorgeous hat. It's my new favorite hat,
 
 [00:13:35] Will:  
-like a Spanish Inquisition hat.
+Like a Spanish Inquisition hat.
 
 [00:13:37] Adam:  
 No, no, no, no, no.
@@ -443,7 +443,7 @@ Sounds great.
 1,200 year old avenues and
 
 [00:16:21] Will:  
-wide enough for a donkey.
+Wide enough for a donkey.
 
 [00:16:22] Adam:  
 Oh my god! It's amazing how well cars move in these ridiculously thin, tiny streets. Because one thing Americans don't have is good car proprioception.
@@ -482,13 +482,13 @@ Rome was terrifying. That whole sequence from Night on Earth, where Roberto Beni
 Yeah,
 
 [00:17:50] Adam:  
-and the Italians are all like they dress crazy, wonderful, like sun dresses with combat boots, and like everyone looks great. Everyone's beautiful. It was awesome. And we're on this plane, and we're just about to take off, and then the pilot comes out and he says in Italian and then in English" We're having problem with Marseille airspace, and we're going to be delayed for 90 minutes." And the second they hear that, the entire plane full of Italians stands up and starts talking to each other really fast, like a movie about your central casting of what Italian people would be like. And nobody's stressed out; they're just all like, they're just all talking to each other. It was like instant cocktail party. It was so much fun. We're just watching this, like gobsmacked by such a different cultural reaction to a flight delay. They weren't happy about it, but they were like, " Oh, okay, as long
+And the Italians are all like they dress crazy, wonderful, like sun dresses with combat boots, and like everyone looks great. Everyone's beautiful. It was awesome. And we're on this plane, and we're just about to take off, and then the pilot comes out and he says in Italian and then in English" We're having problem with Marseille airspace, and we're going to be delayed for 90 minutes." And the second they hear that, the entire plane full of Italians stands up and starts talking to each other really fast, like a movie about your central casting of what Italian people would be like. And nobody's stressed out; they're just all like, they're just all talking to each other. It was like instant cocktail party. It was so much fun. We're just watching this, like gobsmacked by such a different cultural reaction to a flight delay. They weren't happy about it, but they were like, " Oh, okay, as long
 
 [00:18:45] Unknown (Adam or Will):  
 [unclear: as / make] the best of it." Yeah,
 
 [00:18:46] Adam:  
-let's all talk. Wow. So that was Spain and Italy.
+Let's all talk. Wow. So that was Spain and Italy.
 
 [00:18:50] Will:  
 That sounds absolutely lovely, Adam.
@@ -551,10 +551,10 @@ Godzilla included.
 I will say it's so hard to make a thing. The movie I think was flawed in its plot, specifically because there is literally no resting time in that movie. It starts at 90, goes to 100, and stays at 100 for like two solid hours,
 
 [00:20:00] Norm:  
-which I feel like is a response to because it's a sequel to the Gareth Edwards Godzilla, which
+Which I feel like is a response to because it's a sequel to the Gareth Edwards Godzilla, which
 
 [00:20:05] Adam:  
-took like an hour and a half to get to Godzilla.
+Took like an hour and a half to get to Godzilla.
 
 [00:20:07] Will:  
 Very slow. It was very slow.
@@ -566,25 +566,25 @@ Build to Godzilla fighting the same monster essentially three times,
 and I. I really felt like I liked how quickly you got to see Godzilla. Oh, great! This is the movie that we're in. We're seeing monsters right away. I
 
 [00:20:20] Will:  
-don't show up to a Godzilla movie for intense character studies and self reflection on the meaning of life in a world filled with monsters.
+Don't show up to a Godzilla movie for intense character studies and self reflection on the meaning of life in a world filled with monsters.
 
 [00:20:27] Adam:  
 But look, remember that Joss Whedon fought so hard for the farmhouse scene in the Avengers
 
 [00:20:33] Will:  
-in the second one, yeah,
+In the second one, yeah,
 
 [00:20:34] Adam:  
-because you needed the breath to go to Clint's farm from in the middle of all this crazy action. The studio kept trying to cut that scene, and it turned out to be a really important breath. I felt that Godzilla film, and I don't know if this is on the cutting room floor, needed a few breaths like that because every frame of that movie is beautiful. The monster battles and the citywide stuff was incredible
+Because you needed the breath to go to Clint's farm from in the middle of all this crazy action. The studio kept trying to cut that scene, and it turned out to be a really important breath. I felt that Godzilla film, and I don't know if this is on the cutting room floor, needed a few breaths like that because every frame of that movie is beautiful. The monster battles and the citywide stuff was incredible
 
 [00:20:59] Will:  
-with the score, the choir.
+With the score, the choir.
 
 [00:21:03] Adam:  
 I mean, it's just surpassingly beautiful, gorgeous. There just was no space to rest,
 
 [00:21:08] Norm:  
-and you watched it on one of the smallest screens possible.
+And you watched it on one of the smallest screens possible.
 
 [00:21:11] Adam:  
 Actually, there was a pretty big screen.
@@ -602,7 +602,7 @@ Wasn't on the airplane.
 Where I was sitting,
 
 [00:21:19] Will:  
-different sizes and different parts of the plane.
+Different sizes and different parts of the plane.
 
 [00:21:21] Norm:  
 Ah, I understand now.
@@ -626,7 +626,7 @@ I it's funny that movie I liked more on multiple watchings. I think we talked ab
 Oh,
 
 [00:21:57] Will:  
-and then of course it came out on video at home, and I've watched it 60 times since then. Yeah, and each time it gets a little bit better.
+And then of course it came out on video at home, and I've watched it 60 times since then. Yeah, and each time it gets a little bit better.
 
 [00:22:02] Adam:  
 You guys aren't Succession heads, are you?
@@ -650,13 +650,13 @@ and everyone in it's everyone in it is just killing at their roles.
 I feel I should learn to trust HBO at this point. Like, feels like everything they put out is
 
 [00:22:34] Will:  
-like they landed the leftovers.
+Like they landed the leftovers.
 
 [00:22:36] Norm:  
 Yeah, that stuck its landing. And then.
 
 [00:22:38] Adam:  
-speaking of leftovers,
+Speaking of leftovers,
 
 [00:22:39] Norm:  
 Yes,
@@ -674,7 +674,7 @@ This is, and when we finish this podcast, I'm going home to watch Watchmen.
 I've watched Watchmen. I think two times, maybe two and a half. At this point, yeah,
 
 [00:22:49] Norm:  
-really. First episode came out this past weekend, or by the time you're listening to this, the second episode will be out already.
+Really. First episode came out this past weekend, or by the time you're listening to this, the second episode will be out already.
 
 [00:22:55] Will:  
 Right, right, right.
@@ -737,13 +737,13 @@ Well, and and it's it opens like the cold open is the the Black Wall Street riot
 Yeah,
 
 [00:25:00] Will:  
-the 1900s.
+The 1900s.
 
 [00:25:02] Adam:  
 I love that that is getting some real play because people did. People don't know
 
 [00:25:06] Will:  
-that's some shit that they don't teach people in school in the South. Even
+That's some shit that they don't teach people in school in the South. Even
 
 [00:25:10] Norm:  
 It is by design.
@@ -764,10 +764,10 @@ Destroyed a bunch of businesses.
 Yeah,
 
 [00:25:30] Will:  
-ran people out of. Yeah, it's super and like it's it was it's such a conscious choice to start with that
+Ran people out of. Yeah, it's super and like it's it was it's such a conscious choice to start with that
 
 [00:25:38] Adam:  
-they're called the Tulsa riots and it's not a riot.
+They're called the Tulsa riots and it's not a riot.
 
 [00:25:40] Will:  
 Yeah, no. Well, it some people are rioting, but it's not. It's not the riot implies something that is not the case. Yeah, yeah. It's I found it utterly transfixing. It's shot in a way that is feels more cinematic than television, which is not not uncommon now.
@@ -785,7 +785,7 @@ But you see the lens of that event through a mother and father saving their son 
 Ah,
 
 [00:26:29] Norm:  
-and that is quintessential Watchmen.
+And that is quintessential Watchmen.
 
 [00:26:31] Adam:  
 Oh, interesting. Okay, I also just remembered I watched the new Hellboy on the plane.
@@ -812,7 +812,7 @@ Because they clearly weren't given enough. I love David Harbour. I love Ian McSh
 More fantasy,
 
 [00:27:37] Adam:  
-and this one's moving way more into the comic book style of the filmmaking. But still, they took time to do all this origin story stuff, repeating literally entire scenes from the first Hellboy film.
+And this one's moving way more into the comic book style of the filmmaking. But still, they took time to do all this origin story stuff, repeating literally entire scenes from the first Hellboy film.
 
 [00:27:50] Will:  
 If there's anything Spider-Man has taught us, is that everybody loves a good origin story.
@@ -824,10 +824,10 @@ Oh my god! I hope that we end up like just not having any more origin stories fo
 Speaking of origin stories and superheroes, we haven't talked about the Coppola and
 
 [00:28:09] Adam:  
-oh,
+Oh,
 
 [00:28:09] Will:  
-do we want to get it?
+Do we want to get it?
 
 [00:28:12] Adam:  
 No, I tweeted about it. You know. Old man yells at cloud.
@@ -857,7 +857,7 @@ That's a fair reaction.
 Completely, there's nothing unfair about that reaction. It's just you can't shit on other people's fandom. That this there's no there's I'm just that's verboten to me. That's like
 
 [00:29:00] Will:  
-it's well, it's the 14 year old.
+It's well, it's the 14 year old.
 
 [00:29:01] Adam:  
 You can tell me you don't like it, but don't tell me that it's not worth liking.
@@ -884,19 +884,19 @@ These guys were young filmmakers. Their films were too violent, and the old guar
 They've become the thing that
 
 [00:29:18] Adam:  
-right
+Right
 
 [00:29:18] Will:  
-and well, and their friends are responsible for the creation of this thing. Spielberg and Lucas are responsible for this entire like. This starts with Jaws and Star Wars. Like you don't have Tony Stark,
+And well, and their friends are responsible for the creation of this thing. Spielberg and Lucas are responsible for this entire like. This starts with Jaws and Star Wars. Like you don't have Tony Stark,
 
 [00:29:31] Adam:  
-and the reason we love Scorsese and Coppola is because of their incredible brains and their incredible creativity and their specific opinions about how things should be.
+And the reason we love Scorsese and Coppola is because of their incredible brains and their incredible creativity and their specific opinions about how things should be.
 
 [00:29:41] Will:  
 Yeah,
 
 [00:29:41] Adam:  
-obviously, we are better as a culture for them expressing that. But again, don't shit on my fandom.
+Obviously, we are better as a culture for them expressing that. But again, don't shit on my fandom.
 
 [00:29:49] Will:  
 Don't, don't pull up the ladder.
@@ -956,10 +956,10 @@ It's so good. I finished it and just started reading it again.
 Is it like 1Q84 dense and
 
 [00:31:30] Adam:  
-yes
+Yes
 
 [00:31:30] Will:  
-scale?
+Scale?
 
 [00:31:31] Adam:  
 Yes,
@@ -974,7 +974,7 @@ It is simpler in its allegory.
 Okay,
 
 [00:31:35] Adam:  
-so 1Q84 I have read twice and I still don't understand it. Right it still has all this depth to it that like escapes me. Its structure. I felt like I read that. I felt like I read two different books.
+So 1Q84 I have read twice and I still don't understand it. Right it still has all this depth to it that like escapes me. Its structure. I felt like I read that. I felt like I read two different books.
 
 [00:31:47] Will:  
 1Q84 feels like two books when you're reading.
@@ -986,7 +986,7 @@ Well, and you read it a second time, that'll be four books.
 Okay,
 
 [00:31:53] Adam:  
-because it's like it's so depth.
+Because it's like it's so depth.
 
 [00:31:56] Will:  
 There's the bit with the well. There's the bit with going for the father. It's there's a lot happening there.
@@ -998,7 +998,7 @@ Killing Commendatore is. Like I've, it's about a painter, and it's about finding
 Oh,
 
 [00:32:19] Adam:  
-there's a point at which, and this is not a spoiler for the book, even though it's a little bit of a spoiler. It doesn't change, it won't change your reading of the book at all. There's a point at which a character is confronted by someone who shows up out of thin air, and they're like a perfect simulacrum of a human being. They're just one third the size, they're two feet tall, and they say, " What are you?" And the person says, " Um, well, I've taken this form, but I'm just an idea." And like you're off to the races.
+There's a point at which, and this is not a spoiler for the book, even though it's a little bit of a spoiler. It doesn't change, it won't change your reading of the book at all. There's a point at which a character is confronted by someone who shows up out of thin air, and they're like a perfect simulacrum of a human being. They're just one third the size, they're two feet tall, and they say, " What are you?" And the person says, " Um, well, I've taken this form, but I'm just an idea." And like you're off to the races.
 
 [00:32:56] Will:  
 Murakami books feel like they were written by by someone who you described the platonic ideal of a book to? Of a story, and then they were just like, " Okay, I got this without ever having actually heard another story."
@@ -1061,10 +1061,10 @@ I would strongly recommend. So the other thing about Murakami, and this is real 
 Yeah,
 
 [00:35:20] Adam:  
-is am I reading the translation that I should be reading? I mean,
+Is am I reading the translation that I should be reading? I mean,
 
 [00:35:23] Will:  
-the Cixin Liu situation, Dark Forest. The translation for that is not anywhere near as lyrical as the one is for the first. I can't remember the name of the first book.
+The Cixin Liu situation, Dark Forest. The translation for that is not anywhere near as lyrical as the one is for the first. I can't remember the name of the first book.
 
 [00:35:33] Adam:  
 Yeah. No, I agree. And so for like, I've quoted letters to a young poet by Rilke, and there's three different translations that I know of, and one of them is three times as good as the other two, in my opinion, in the way that it's written. Murakami actually speaks English,
@@ -1082,7 +1082,7 @@ Oh, that's fascinating.
 And I, yeah,
 
 [00:36:03] Will:  
-huh?
+Huh?
 
 [00:36:03] Adam:  
 It's very plausible that just off the top of my head that Chabon and Murakami are my two favorite writers of all time.
@@ -1118,7 +1118,7 @@ Yeah, the city in the city is very much your business. It's like a it's very Yid
 Oh, cool.
 
 [00:36:53] Will:  
-because, but it's. It's science fiction, like it's far enough future science fiction that it's fantasy. If you know what I mean, like it's
+Because, but it's. It's science fiction, like it's far enough future science fiction that it's fantasy. If you know what I mean, like it's
 
 [00:37:00] Adam:  
 Yeah, yeah.
@@ -1163,7 +1163,7 @@ Netflix.
 Abstract is a fantastic show. My friend Scott Dadich, former editor in chief of Wired magazine of Jeffrey Dadich is one of the executive producers. Is a beautiful deep dive into the creative process. That is my doorbell. It is a beautiful deep dive into the creative process of each of the creators, and each episode is different depending on who it's covering. So it is very cinematic, and
 
 [00:37:57] Norm:  
-the directors of each episode put their own.
+The directors of each episode put their own.
 
 [00:38:00] Adam:  
 Yeah.
@@ -1187,7 +1187,7 @@ We're finishing up a podcast. Sorry, come on in. Give me a sec. Okay. Sorry abou
 All right,
 
 [00:38:32] Will:  
-that's okay.
+That's okay.
 
 [00:38:33] Adam:  
 I'm just wrapping it up. You know when you lose the phone call just as you're saying goodbye and you have to call back just to say goodbye? That's what just happened.
@@ -1196,7 +1196,7 @@ I'm just wrapping it up. You know when you lose the phone call just as you're sa
 Hey, thanks,
 
 [00:38:39] Norm:  
-thanks for yeah. So yeah highly recommended. There was an episode on Ruth Carter who was the costume designer not only on most recently Black Panther but also so many of Spike Lee's movies.
+Thanks for yeah. So yeah highly recommended. There was an episode on Ruth Carter who was the costume designer not only on most recently Black Panther but also so many of Spike Lee's movies.
 
 [00:38:49] Adam:  
 All of Spike Lee's movies.
@@ -1271,7 +1271,7 @@ Oh, also, Karina Longworth, you must remember this. is back now. It's been on hi
 Wow,
 
 [00:40:19] Adam:  
-and the protests that happened when it was released in the '40s.
+And the protests that happened when it was released in the '40s.
 
 [00:40:24] Will:  
 Really?
@@ -1307,10 +1307,10 @@ It's a psychological thriller. There are no. It's not supernatural horror. If yo
 Okay,
 
 [00:41:17] Norm:  
-it's not the thing. It's not about body horror. It's good. It is social commentary, and it's, yeah,
+It's not the thing. It's not about body horror. It's good. It is social commentary, and it's, yeah,
 
 [00:41:25] Will:  
-it's good.
+It's good.
 
 [00:41:25] Norm:  
 Rapturing,
@@ -1319,7 +1319,7 @@ Rapturing,
 Okay,
 
 [00:41:27] Adam:  
-awesome.
+Awesome.
 
 [00:41:28] Will:  
 Sounds like a good place to wrap it up.
@@ -1337,7 +1337,7 @@ By the time you watch this week, we have one day build. You had a friend, Anthon
 Yep.
 
 [00:41:37] Norm:  
-but with lots of space stuff. So, yeah, that's the next thing on the site.
+But with lots of space stuff. So, yeah, that's the next thing on the site.
 
 [00:41:42] Will:  
 We talked about monitors, screen refresh rates.

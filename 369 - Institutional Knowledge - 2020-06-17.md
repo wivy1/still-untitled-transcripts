@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Will:  
 Hello, gentlemen.
@@ -29,16 +29,16 @@ Ah, shoot! It's my Tuesday T-shirt. Routines are important. Routines are really 
 I appreciate that,
 
 [00:00:21] Norm:  
-and it's not even like it's allocated as that day. I think it's just my brain is. That's what goes through the wash and dry cycle, and
+And it's not even like it's allocated as that day. I think it's just my brain is. That's what goes through the wash and dry cycle, and
 
 [00:00:30] Will:  
-yeah,
+Yeah,
 
 [00:00:30] Norm:  
 a certain part of the stack. Yeah,
 
 [00:00:33] Will:  
-you alphabetize them going in the closet, so you take them out in a specific order. This is the C day. It's a good T-shirt.
+You alphabetize them going in the closet, so you take them out in a specific order. This is the C day. It's a good T-shirt.
 
 [00:00:40] Norm:  
 How you guys doing?
@@ -152,7 +152,7 @@ That’s why you read one of those? The people who have the contact lenses stuck
 I've had that happen
 
 [00:05:54] Norm:  
-behind the eyeball. That freaks me out.
+Behind the eyeball. That freaks me out.
 
 [00:05:58] Will:  
 So I had that happen.
@@ -167,7 +167,7 @@ There's a thing. The way you the way they had me fix it was they moisturized the
 Yeah,
 
 [00:06:15] Will:  
-and look left and right, and then it like caught on the front part of my eyeball, rolled back down. But yeah, that was not a great day. Like I, I, it happened because I put, I was tired or something, and I put both contacts in one eye. I don't know if you've ever done that before, but like I put it in the right eye, and I put it in the right eye because it was new contact day, and it wasn't good. It was not. That was not a great day. Yeah,
+And look left and right, and then it like caught on the front part of my eyeball, rolled back down. But yeah, that was not a great day. Like I, I, it happened because I put, I was tired or something, and I put both contacts in one eye. I don't know if you've ever done that before, but like I put it in the right eye, and I put it in the right eye because it was new contact day, and it wasn't good. It was not. That was not a great day. Yeah,
 
 [00:06:39] Adam:  
 Yeah.
@@ -197,7 +197,7 @@ We were doing a shoot with a blacksmith a couple months ago before the lockdown,
 Oh, wow.
 
 [00:08:07] Will:  
-the side shields.
+The side shields.
 
 [00:08:08] Norm:  
 The side shields.
@@ -293,7 +293,7 @@ Yeah.
 So I started to collate what I learned from the orange suit, and I'm I may end up making a series of drawings of this. This is something that I'm considering right now. Of like taking all that institutional knowledge I built and putting it somewhere. Because Mary Robinette Kowal was doing some research about Snoopy caps, and the guy, the archivist at NASA, said to her, " Well, if you really want this straight dope, you should call Ryan Nagata." And this is the best thing, right? Like,
 
 [00:15:18] Will:  
-yeah.
+Yeah.
 
 [00:15:18] Adam:  
 Weird side projects from makers can sometimes yield whole like icebergs of institutional knowledge that gets lost unless you call unless you codify it somewhere. So that's why I'm thinking about doing this.
@@ -314,7 +314,7 @@ I have a. So I've made my hero helmet. Like I have the ACES helmet. I made three
 Right? Like with the bar and the tape application,
 
 [00:16:03] Adam:  
-and the bailer bar latch actually works. Chris Gilman at Global Effects sent me one that worked. But the orange suit, I've actually my seamstress Maggie Heiman has actually been working for months on one more orange suit for me that's actually made out of the correct orange Nomex.
+And the bailer bar latch actually works. Chris Gilman at Global Effects sent me one that worked. But the orange suit, I've actually my seamstress Maggie Heiman has actually been working for months on one more orange suit for me that's actually made out of the correct orange Nomex.
 
 [00:16:21] Norm:  
 Ooh, wow!
@@ -335,7 +335,7 @@ You can. You can. You can't really notice any actual weathering. On the Snoopy c
 Yeah,
 
 [00:17:14] Adam:  
-you can see it, especially because it's like it's human sweat and all that.
+You can see it, especially because it's like it's human sweat and all that.
 
 [00:17:17] Will:  
 Yeah.
@@ -383,7 +383,7 @@ You got to go to Ragnarok. Going back to Thor.
 I mean, Ragnarok is it? Yeah, I guess
 
 [00:19:48] Norm:  
-it's that's why it was so refreshing. New director, new direction, leading into what people love, and not being afraid to have it be completely different tone. Because
+It's that's why it was so refreshing. New director, new direction, leading into what people love, and not being afraid to have it be completely different tone. Because
 
 [00:19:56] Adam:  
 I mean, and maybe that's the thing is that like when you have a really confident director, they're like, hmm, I think that this totally weird direction is super valid, and I'm just going to run all the way towards it.
@@ -416,16 +416,16 @@ That was beautiful, Norm. I'm blown away. It's a false dichotomy, by the way, to
 Wow,
 
 [00:22:18] Norm:  
-and that's
+And that's
 
 [00:22:18] Will:  
-on this week.
+On this week.
 
 [00:22:19] Adam:  
 That is on Thursday night,
 
 [00:22:21] Norm:  
-and it's basically the format that you said you do you used to do at comic cons. Obviously, Comic Con is not happening in person this year. There will be an online version, which we're very excited for. But the reason that that panel is so fun to watch because everyone in the audience feels like they have gone through those same arguments. They want you feel like you're engaged. You want to participate, and nothing ever gets really resolved.
+And it's basically the format that you said you do you used to do at comic cons. Obviously, Comic Con is not happening in person this year. There will be an online version, which we're very excited for. But the reason that that panel is so fun to watch because everyone in the audience feels like they have gone through those same arguments. They want you feel like you're engaged. You want to participate, and nothing ever gets really resolved.
 
 [00:22:45] Adam:  
 Nothing gets resolved.
@@ -434,7 +434,7 @@ Nothing gets resolved.
 Yeah, it's all in the exploration of the
 
 [00:22:50] Will:  
-performative conversation.
+Performative conversation.
 
 [00:22:52] Adam:  
 Performative conversation, exactly. And I I one of the things that I love doing is both bringing all of like the overwrought intellectualism I like to bring to film analysis in the middle of a rowdy bunch of comedians slagging off on movies is really fun. And then I also don't ever mind taking the super contrarian position that a hot dog is a sandwich. I'm always happy to be the villain that Gotham needs rather than the hero that they want.
@@ -464,7 +464,7 @@ Kind of. Yeah. I don't want to give too many spoilers, but it's a small small to
 Yeah,
 
 [00:24:42] Norm:  
-local radio was a big thing for people driving on the interstate, and they hear something over. The signal, and it's small film, beautifully shot. There's great tracking shots, and it feels very true to the sensibilities of Twilight Zone, not only in the unraveling of the mystery, but also the way that it's not really about the mystery; it's about the tensions of the time and the people.
+Local radio was a big thing for people driving on the interstate, and they hear something over. The signal, and it's small film, beautifully shot. There's great tracking shots, and it feels very true to the sensibilities of Twilight Zone, not only in the unraveling of the mystery, but also the way that it's not really about the mystery; it's about the tensions of the time and the people.
 
 [00:25:07] Adam:  
 Oh, interesting!
@@ -482,10 +482,10 @@ Oh, I didn't realize Malkovich was in it. That's awesome.
 It's a great. It is like those interactions are fabulous. There's stuff around the edges that's real weird. Like there's an AOC alike, and there's a Nancy Pelosi alike, and
 
 [00:26:25] Adam:  
-oh,
+Oh,
 
 [00:26:25] Will:  
-they're horrible character caricatures. Like they're unfunny. Um, not not you know
+They're horrible character caricatures. Like they're unfunny. Um, not not you know
 
 [00:26:32] Adam:  
 Right.
@@ -596,7 +596,7 @@ Yeah, they were like, " Who could we get?" This is a thing we're doing now on DV
 What John tells me is he thinks that might have been the very first commentary
 
 [00:31:25] Norm:  
-for that type of release for that type of home video feature.
+For that type of release for that type of home video feature.
 
 [00:31:30] Adam:  
 So there's this point in the commentary, and it's unedited. So there's this point in the commentary when the camera is. Zooming into Neo's mouth, and then you see the Matrix, and now you are in the Matrix, etc. The camera man's like, " This is visually interesting, John. Maybe you'd like to talk about this." And you hear John go, " What? Like all all of this annoyance is just right there." And he said, " Yeah, we didn't get any guidance at all. They just put us in a room, they put the movie on, and they recorded whatever we said. It wasn't we didn't know that there should be a structure to how we spoke about it or what they wanted us to talk about or anything."
@@ -767,7 +767,7 @@ We have the second half of an amazing build that people saw the first part of ov
 Yes.
 
 [00:38:40] Norm:  
-vise. It was out of a piece of cast iron, and where that vise ends up going was a long and a build a long process I think almost several weeks of your time.
+Vise. It was out of a piece of cast iron, and where that vise ends up going was a long and a build a long process I think almost several weeks of your time.
 
 [00:38:52] Adam:  
 It was the build that never ended until it ended, but I'm still so ecstatic about it.

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:06] Adam:  
 Hello, everybody.
@@ -71,7 +71,7 @@ Because I mean, presumably, as near as we can tell, the virus doesn't spread in 
 Yeah,
 
 [00:04:45] Norm:  
-and you're also talking about
+And you're also talking about
 
 [00:04:47] Adam:  
 go ahead
@@ -83,7 +83,7 @@ the resistance not only to wearing the mask once you have it and comfort is such
 Yeah
 
 [00:05:25] Norm:  
-rope and elastic, and you're just using shoelaces.
+Rope and elastic, and you're just using shoelaces.
 
 [00:05:28] Adam:  
 And elastic is a so the other thing that let's just talk about this for a second. And I don't want to pretend that I'm or we are authorities on this whatsoever. But if you are using a mask like this out in public, and these haven't been worn out in the field just yet. The real thing is, you don't want to be touching the mask with your hand if you don't have to. When you take the mask off, the outside is contagious; is potentially packed with contagion. You actually want to bake your masks in your oven at 150 degrees every night, every or every time you use them. Actually, if you want to have real best practices.
@@ -179,16 +179,16 @@ I will tell you we found a real happy place this on Friday I think I just spoole
 Oh I watched that last night
 
 [00:12:10] Adam:  
-our best friends have also been burning through it is so it is such dense comedy it's been activating my brain and reminding me of how great it was when it was first airing which was like '07 '08 am I right about that
+Our best friends have also been burning through it is so it is such dense comedy it's been activating my brain and reminding me of how great it was when it was first airing which was like '07 '08 am I right about that
 
 [00:12:27] Will:  
-yeah that seems right it was when we were at Maximum PC still, back Norm.
+Yeah that seems right it was when we were at Maximum PC still, back Norm.
 
 [00:12:31] Adam:  
-just the best writing and that's been a very happy place for us
+Just the best writing and that's been a very happy place for us
 
 [00:12:36] Will:  
-there's that even that first episode when Like I never, I don't think I watched the first season because I came onto it late. I was a Studio 60 guy, not a 30 Rock guy, at the beginning of the of that weird split.
+There's that even that first episode when Like I never, I don't think I watched the first season because I came onto it late. I was a Studio 60 guy, not a 30 Rock guy, at the beginning of the of that weird split.
 
 [00:12:48] Adam:  
 Me too.
@@ -200,7 +200,7 @@ And I watched the first episode when she goes to the strip club with Tracy, and 
 Out of the gate.
 
 [00:13:00] Will:  
-core of that thing so right. They got the writers like the writers' room feels like a writers' room. Like the whole thing feels. I don't know. It still speaks to me. I was really really stoked to watch it. That's really funny.
+Core of that thing so right. They got the writers like the writers' room feels like a writers' room. Like the whole thing feels. I don't know. It still speaks to me. I was really really stoked to watch it. That's really funny.
 
 [00:13:12] Norm:  
 Fast. The jokes are fast. It's smart and it's a cartoon. It's a live action cartoon.
@@ -224,7 +224,7 @@ is that Martin Martin Short?
 No, no,
 
 [00:13:55] Will:  
-it's Paul Reubens.
+It's Paul Reubens.
 
 [00:13:56] Adam:  
 It's Paul Reubens. It's Pee-wee Herman.
@@ -302,7 +302,7 @@ Um. Yeah, Norm, the emotional roller coaster was real. I was feeling the flashba
 Yeah,
 
 [00:18:04] Adam:  
-you know, the soothing of this.
+You know, the soothing of this.
 
 [00:18:08] Norm:  
 You say we're working from home, but we're not all working from home. We're all at home with this thing, trying to work.
@@ -320,7 +320,7 @@ And that's the thing. It's not what the circumstance is. It's the duration of th
 You know, we're
 
 [00:19:47] Will:  
-noticing. Oh, go ahead, Adam.
+Noticing. Oh, go ahead, Adam.
 
 [00:19:49] Adam:  
 I was just going to say there's a phrase, and I I'm not sure if I heard it in Buddhism in my in the Buddhism reading that I have done and do, but I sense that it does, and the phrase is this is what's happening, and that simple phrase has been incredibly stabilizing for me to be repeating during this. And it's not to say that I have been on an even keel the whole time. I've had some real emotional swings over the past few weeks, and it's all informed by, like I said, like we talked about at the beginning. And that that that acceptance, right? It, I mean, it happens. It happens when you're a new parent, too, right? Well, like you at first, you're just like, " Jesus Christ, this is unrelenting," and then you're like, " Man, I just unrelenting is the flavor. That's that's what we are. We're we're existing within unrelenting."
@@ -335,7 +335,7 @@ We tried to build a puzzle, but I had to give up at the sky. It was like a vast 
 So I've been
 
 [00:22:27] Adam:  
-the only one, and I was the only one in the house working on the puzzle. And at a certain point, I was like, " I gotta pack this puzzle up."
+The only one, and I was the only one in the house working on the puzzle. And at a certain point, I was like, " I gotta pack this puzzle up."
 
 [00:22:34] Will:  
 Slackasses. We've gone the other way. We did. We had a couple of 1,000-piece real nightmare puzzles with like all streets that wind in opposite directions and other and like and we've gone. I was looking at a site that just does puzzles that are gradients. It's just a straight vertical gradient from like blue to orange. I was like, " Oh, this looks good."
@@ -401,7 +401,7 @@ And so we've been almost every time we are we drop some stuff off at a friend's 
 That is.
 
 [00:26:12] Adam:  
-ready to go chocolate chip cookies.
+Ready to go chocolate chip cookies.
 
 [00:26:15] Will:  
 I love it. I love it.
@@ -413,7 +413,7 @@ Yeah.
 So
 
 [00:26:17] Adam:  
-also in the middle of the night, those little balls of chocolate chip cookie dough are like the greatest snack ever, ever, ever.
+Also in the middle of the night, those little balls of chocolate chip cookie dough are like the greatest snack ever, ever, ever.
 
 [00:26:29] Will:  
 Guys, we made. I learned to make donuts last week. I got real into donut making for like a three day period. It turns out that's how long it takes you to make decent donuts.
@@ -422,7 +422,7 @@ Guys, we made. I learned to make donuts last week. I got real into donut making 
 Three days.
 
 [00:26:38] Will:  
-three three. Well, it would look we ate a lot of donuts for a few days there. Three tries.
+Three three. Well, it would look we ate a lot of donuts for a few days there. Three tries.
 
 [00:26:46] Adam:  
 Yeah, yeah.
@@ -431,7 +431,7 @@ Yeah, yeah.
 But yeah, we're continuing to make do weird culinary adventures over here. So
 
 [00:26:51] Adam:  
-nice.
+Nice.
 
 [00:26:52] Norm:  
 And then Adam, you alluded to earlier. Then you shot some builds.
@@ -467,7 +467,7 @@ Yeah, it's been. It's. I mean, just to say, I was about to go. Yeah, it's really
 Well, but you know what? The thing I it's funny. I was doing a pitch this morning for a thing, and as I was talking, I realized that this is the first time in 30 years that the entirety of American experience is the same. Right. I mean,
 
 [00:30:20] Adam:  
-the world experience.
+The world experience.
 
 [00:30:21] Will:  
 The world experience. Yeah. The the it's and and in that regard, it's the first time in 100 years probably.
@@ -545,7 +545,7 @@ There's so much hugging in the early 30 Rock.
 This is going to change social dynamics for a generation. If not, I mean,
 
 [00:33:59] Will:  
-this is what happened in the countries that were affected by SARS 15 years ago. So we're just behind the times and didn't pay attention. So
+This is what happened in the countries that were affected by SARS 15 years ago. So we're just behind the times and didn't pay attention. So
 
 [00:34:07] Adam:  
 Yeah, well, you guys stay safe and have a good week, and we'll keep on keeping on.

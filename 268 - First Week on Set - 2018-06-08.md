@@ -179,7 +179,7 @@ Well, then I was over at a friend of mine's house who's a chef, and they had the
 That always feels good.
 
 [00:05:34] Adam:  
-and set to the same setting of grind, and I was like, I'm doing. So I'm living. I'm living a holy life.
+And set to the same setting of grind, and I was like, I'm doing. So I'm living. I'm living a holy life.
 
 [00:05:40] Will:  
 Do you always buy the same espresso?
@@ -230,7 +230,7 @@ And his literal superpower is to punch his way out of everything.
 Like his, yeah, like
 
 [00:06:36] Adam:  
-it's clobbering time.
+It's clobbering time.
 
 [00:06:38] Will:  
 Wasn't Coulson part of the design committee for this? He should know better.
@@ -275,46 +275,46 @@ Well, and she weathers them enough that they feel really broken in when you like
 Yeah,
 
 [00:07:59] Will:  
-a they're lined, which I've never had a pair of like satin lined gloves before.
+A they're lined, which I've never had a pair of like satin lined gloves before.
 
 [00:08:03] Adam:  
 Yeah, that's real.
 
 [00:08:04] Will:  
-but man, I know what I'm doing as soon as I leave here. And B like they feel like you know how you get a new pair of gloves and like your fingers have to work for a while
+But man, I know what I'm doing as soon as I leave here. And B like they feel like you know how you get a new pair of gloves and like your fingers have to work for a while
 
 [00:08:15] Kayte:  
 Right
 
 [00:08:15] Will:  
-there's none of that no they're really nice
+There's none of that no they're really nice
 
 [00:08:18] Adam:  
-so I we're late with the podcast this week
+So I we're late with the podcast this week
 
 [00:08:22] Will:  
 I know Norm's slacking as always
 
 [00:08:24] Adam:  
-it's me it's all me because I've been in the first week in production on Mythbusters Junior
+It's me it's all me because I've been in the first week in production on Mythbusters Junior
 
 [00:08:29] Kayte:  
-heck yeah
+Heck yeah
 
 [00:08:29] Adam:  
 Wow
 
 [00:08:31] Will:  
-you still have all the kids
+You still have all the kids
 
 [00:08:32] Adam:  
-we still they still have all their hands
+We still they still have all their hands
 
 [00:08:34] Will:  
-so well done
+So well done
 
 [00:08:36] Adam:  
-it's really great it's going really really great
+It's really great it's going really really great
 
 [00:08:38] Will:  
 It's really cool
@@ -323,7 +323,7 @@ It's really cool
 You know, every new show is its own entity just like every film you work on has its own culture and everything this one feels like we're up and running at full bore right away which is super cool
 
 [00:08:55] Will:  
-and well you have a lot of the same team from before
+And well you have a lot of the same team from before
 
 [00:08:57] Adam:  
 Mm-hmm. We got the band back together
@@ -338,7 +338,7 @@ So it feels like you're just slipping right back into your old routine
 No not the old routine there's a lot about that that's familiar but it's a totally different show so we're trying to find out to let this show reveal itself to us. You look at it on the granular level of each build of each piece to camera of each story beat of the desires of each kid of what they're interested in of each of the new MythBusters. It's this whole alchemy, and we're all sort of on the same page and the production team about like getting together at the end of each day and being like, " That worked. That one, we we need to figure out better ways to think about that one." And you know,
 
 [00:09:46] Will:  
-do you sit down with the kids for that stuff too?
+Do you sit down with the kids for that stuff too?
 
 [00:09:48] Adam:  
 We talk openly to them about about the pieces to camera and about getting a natural conversation. That's tricky to do for anybody.
@@ -347,7 +347,7 @@ We talk openly to them about about the pieces to camera and about getting a natu
 Yeah,
 
 [00:09:56] Adam:  
-they're amazing. Like they're amazing communicators.
+They're amazing. Like they're amazing communicators.
 
 [00:10:00] Will:  
 When Norm and I started tested, you can go back and watch the old videos. Like the first three months, we were making videos every day, and they were all bad for like three or four months. Like it took us three or four months before we got to the point that we could have a conversation that felt normal on camera. That that you know seems sincere and like it's a hard thing to do, and the fact that the kids are picking it up fast is really exciting.
@@ -359,7 +359,7 @@ Well, and you know they trust us, and that's really the most important part is t
 Yeah,
 
 [00:11:11] Adam:  
-and." I was like, " Do you want to watch your take?" And he goes, " I think that would make it all much worse." I was like, " Fair enough.
+And." I was like, " Do you want to watch your take?" And he goes, " I think that would make it all much worse." I was like, " Fair enough.
 
 [00:11:17] Will:  
 That's smart.
@@ -464,7 +464,7 @@ I just want to pause on that phrase. Monkeys ruled the train stations.
 They rule it. There was a whole section where I was like, " Why isn't anybody standing there down there? Everybody's standing over here." So I start to walk further down the platform, and you just see them all start to come out from up above, and they're hanging off of railings, and they look mean,
 
 [00:13:05] Adam:  
-like orcs from Moria.
+Like orcs from Moria.
 
 [00:13:07] Kayte:  
 Exactly. So I just sort of like quickly walked backwards towards my friends. I'm like, " Okay, I'm not gonna do this."
@@ -527,10 +527,10 @@ So you go to Colorado. We went from we did Oakland to Chicago a few years back w
 Well, but for me, like the one long train ride I've taken, which isn't that long, was from Vancouver to Whistler, and it's kind of a tourist thing where you ride up in the morning and then you like we just rode up in the morning and stayed. But it's like in
 
 [00:16:13] Adam:  
-the morning, right back
+The morning, right back
 
 [00:16:14] Will:  
-three or four hours. Yeah. You get up early in the morning. You get breakfast, and they serve cocktails on the train. Like they have the open air viewing car, so you can like yeah you can see the whole thing
+Three or four hours. Yeah. You get up early in the morning. You get breakfast, and they serve cocktails on the train. Like they have the open air viewing car, so you can like yeah you can see the whole thing
 
 [00:16:23] Adam:  
 Yeah.
@@ -551,7 +551,7 @@ I also, I sleep well on moving vehicles, so this motion the chicka chicka chicka
 Oh, okay.
 
 [00:16:53] Adam:  
-is totally somnambulistic on me. So it's like reading, napping, and eating is the only things you can really do. And they now have Wi-Fi.
+Is totally somnambulistic on me. So it's like reading, napping, and eating is the only things you can really do. And they now have Wi-Fi.
 
 [00:17:00] Will:  
 See, that makes it worse.
@@ -575,7 +575,7 @@ Oh, cool!
 While I'm down there,
 
 [00:17:23] Kayte:  
-is this the Rosie project?
+Is this the Rosie project?
 
 [00:17:25] Adam:  
 Yes. So makerspaces all over the country have contributed 3D printed chunks of a giant Rosie the Riveter sculpture that Jen has.
@@ -593,7 +593,7 @@ And now you have to figure out how to put it all together.
 Yeah,
 
 [00:17:38] Kayte:  
-has it been confirmed? It's 100% complete. Has everybody finished it?
+Has it been confirmed? It's 100% complete. Has everybody finished it?
 
 [00:17:42] Adam:  
 Last I checked in, it was like 95% complete. So they felt confident we were going to get all the pieces.
@@ -665,7 +665,7 @@ That movie is prescient.
 I had a crush on him. Sorry,
 
 [00:19:24] Will:  
-he's the Family Feud guy.
+He's the Family Feud guy.
 
 [00:19:25] Kayte:  
 Yeah, he was.
@@ -707,7 +707,7 @@ Oh, Running Man.
 Yes, sorry. I think I watched that on the big satellite dish when you could like channels you didn't pay for. You could get video but not audio. So like I would watch a bunch of stuff on HBO when my parents weren't around, and
 
 [00:19:59] Adam:  
-you got video but no audio.
+You got video but no audio.
 
 [00:20:00] Will:  
 Video but no audio.
@@ -746,7 +746,7 @@ Yeah, and I was reminded that a few years back, Steven Soderbergh took a copy of
 I have a copy of that still,
 
 [00:20:46] Adam:  
-and said, " Just take a look at how good Steven Spielberg even at the what was he like 35?
+And said, " Just take a look at how good Steven Spielberg even at the what was he like 35?
 
 [00:20:53] Will:  
 Not even that probably.
@@ -758,7 +758,7 @@ Yeah, somewhere around there, early 30s. Look at how good he is at framing. You 
 Wow,
 
 [00:21:05] Adam:  
-and he's totally right.
+And he's totally right.
 
 [00:21:07] Will:  
 He then went on to re-edit 2001.
@@ -767,7 +767,7 @@ He then went on to re-edit 2001.
 Oh,
 
 [00:21:10] Will:  
-that was the next thing he released in that way.
+That was the next thing he released in that way.
 
 [00:21:12] Adam:  
 I didn't see. How, what was okay?
@@ -782,10 +782,10 @@ I noticed something this time watching Raiders that I had not seen before,
 Really,
 
 [00:21:24] Adam:  
-which was when they get to the well of souls and they really start uncovering it, and the lightning's happening, and it's very dramatic up there on that little hilly top. They cut several times to Harrison Ford in the throes of zeal. That's the best way to describe it, like this. Just the close up on his face where he's like, " Ah, I'm getting the thing I always wanted," and it's a. I want to watch it again because Spielberg cuts to this shot for many of the characters. Belloq gets that look just before he dies, and so do the other two Nazis Toht, and the other guy whose name never gets told. But it happens to Ford. Too, so you get to see his
+Which was when they get to the well of souls and they really start uncovering it, and the lightning's happening, and it's very dramatic up there on that little hilly top. They cut several times to Harrison Ford in the throes of zeal. That's the best way to describe it, like this. Just the close up on his face where he's like, " Ah, I'm getting the thing I always wanted," and it's a. I want to watch it again because Spielberg cuts to this shot for many of the characters. Belloq gets that look just before he dies, and so do the other two Nazis Toht, and the other guy whose name never gets told. But it happens to Ford. Too, so you get to see his
 
 [00:22:12] Will:  
-raw avarice.
+Raw avarice.
 
 [00:22:14] Adam:  
 Yeah, exactly, and it's really fascinating. I didn't realize.
@@ -800,7 +800,7 @@ Could be.
 That's curious
 
 [00:22:26] Will:  
-because there's one of the things that always struck me because I saw that in theaters before they released Last Crusade. They ran both the old movies in my theater when I was a kid, and I remember thinking, " Oh man, the lightning looks really good here," like the because it's like matte painting lightning. It's yeah, it's just hand animated, and then you go back and watch on the DVD and Blu-ray releases, and it looks bad. And I think some of that stuff is it's the thing we talked about with Pacific Rim. Like that movie does not look as good. It has a completely different impact at home than it does when you watch it on like a giant IMAX screen or something.
+Because there's one of the things that always struck me because I saw that in theaters before they released Last Crusade. They ran both the old movies in my theater when I was a kid, and I remember thinking, " Oh man, the lightning looks really good here," like the because it's like matte painting lightning. It's yeah, it's just hand animated, and then you go back and watch on the DVD and Blu-ray releases, and it looks bad. And I think some of that stuff is it's the thing we talked about with Pacific Rim. Like that movie does not look as good. It has a completely different impact at home than it does when you watch it on like a giant IMAX screen or something.
 
 [00:22:58] Adam:  
 Also, I never can't see. It's only in one shot. The snake stuff is so well done. The mix between real and rubber, the different ways they shoot in forced perspective and stuff like that. And the glasswork, because in a lot of the scenes where Cobra is like looking at Indy, there's a big pane of glass between him and the Cobra.
@@ -815,13 +815,13 @@ You just can't see it until Marion hits the ground.
 Right.
 
 [00:23:23] Adam:  
-and in the Marion shot of the snake, it's there's like all this reflection that you can see, and you just once you see it with the DLP projector, like once you realize you can slide your eyes across and see that rainbow RGB rainbow,
+And in the Marion shot of the snake, it's there's like all this reflection that you can see, and you just once you see it with the DLP projector, like once you realize you can slide your eyes across and see that rainbow RGB rainbow,
 
 [00:23:36] Will:  
 Yeah,
 
 [00:23:36] Adam:  
-and you can never not see it again. Yeah. I don't. I have.
+And you can never not see it again. Yeah. I don't. I have.
 
 [00:23:39] Will:  
 Thanks for ruining that for me.
@@ -845,7 +845,7 @@ This is one that if you see it, you've seen it.
 Yeah, yeah. For sure,
 
 [00:23:56] Adam:  
-you can. It's Marion when Marion goes down and looks up. Oh, she's holding half of her shoe. That's the one where you can see the that all this reflection going on.
+You can. It's Marion when Marion goes down and looks up. Oh, she's holding half of her shoe. That's the one where you can see the that all this reflection going on.
 
 [00:24:04] Kayte:  
 You know when you made the comment about Harrison Ford and all the shots that they show of him, like in the throes of zeal. I was at that screening with my friend, and it wasn't like as soon as the lights came up, she just turned to me and was like, " I think that's Harrison Ford's hottest movie ever." And I think it's like it's the culmination of all those shots of like close up of him, just like so excited about everything.
@@ -887,7 +887,7 @@ The one that I always notice is my favorite might be one of my favorite double t
 Oh right,
 
 [00:26:12] Adam:  
-and Harrison Ford goes like this. He literally jumps and looks for the bullet hole that must be in his midsection, and then surprisingly looks back up. And if you think about, like, can you imagine giving that direction? Okay, imagine that you just got shot because you heard the gunshot, and you're looking for the wound, but it's not there. And he does all that in like half a second.
+And Harrison Ford goes like this. He literally jumps and looks for the bullet hole that must be in his midsection, and then surprisingly looks back up. And if you think about, like, can you imagine giving that direction? Okay, imagine that you just got shot because you heard the gunshot, and you're looking for the wound, but it's not there. And he does all that in like half a second.
 
 [00:26:31] Will:  
 Yeah,
@@ -905,7 +905,7 @@ I did want to say one thing. I my wife and I are big fans of this romantic comed
 Really
 
 [00:27:37] Adam:  
-blowing my mind. Huh? The idea is that humanity has at this point in the future spread out to you know dozens of not like something like 80 planets. It's been going for thousands of years, tens of thousands of years, and there's kind of a benevolent group of planets that sort of manage themselves. It's not a government. There are no rules. There's no enforcement. What's that?
+Blowing my mind. Huh? The idea is that humanity has at this point in the future spread out to you know dozens of not like something like 80 planets. It's been going for thousands of years, tens of thousands of years, and there's kind of a benevolent group of planets that sort of manage themselves. It's not a government. There are no rules. There's no enforcement. What's that?
 
 [00:28:03] Will:  
 An anarcho-syndicalist commune?
@@ -962,7 +962,7 @@ If you like Ursula Le Guin, you'll love read Consider Phlebas.
 Okay,
 
 [00:29:51] Will:  
-it's it is it's the same kind of far future. Like, what happens if these dials that we don't have access to that we have grown up as being part of are no longer Relevant or interesting? Very. It's yeah. It's very good. Very similar to that.
+It's it is it's the same kind of far future. Like, what happens if these dials that we don't have access to that we have grown up as being part of are no longer Relevant or interesting? Very. It's yeah. It's very good. Very similar to that.
 
 [00:30:07] Adam:  
 Yeah. And now that we're reaching the end of this podcast, I'm a little. I feel a little nervous that we brought Kayte on and we've basically talked the whole time. We haven't spoken very much, and I feel a little self conscious about that.
@@ -1055,7 +1055,7 @@ It's very good. I have never been happier than when for a person that I've been 
 Oh, oh,
 
 [00:32:02] Will:  
-this feels, yes.
+This feels, yes.
 
 [00:32:06] Adam:  
 Oh, also, the 1,000 shot Nerf gun went live yesterday.
@@ -1064,7 +1064,7 @@ Oh, also, the 1,000 shot Nerf gun went live yesterday.
 Oh yeah,
 
 [00:32:10] Will:  
-that's good stuff on Tested this week.
+That's good stuff on Tested this week.
 
 [00:32:11] Adam:  
 Yeah, yeah, yeah, really fun.
@@ -1079,7 +1079,7 @@ I took a Nerf ball shooting rifle.
 It's like
 
 [00:32:19] Adam:  
-it has a magazine hopper that shoots 100 rounds.
+It has a magazine hopper that shoots 100 rounds.
 
 [00:32:21] Will:  
 Yeah, and it shoots them really fast. We used one at the live show to do the William Tell bit, the switch perspective William Tell bit a few years ago.
@@ -1091,7 +1091,7 @@ So this is fully automatic, so it'll shoot 100 shots without stopping. So I modi
 Of course,
 
 [00:32:35] Adam:  
-my arms tired out before we emptied the mag. It was like seven or eight solid minutes of firing to empty the whole thing.
+My arms tired out before we emptied the mag. It was like seven or eight solid minutes of firing to empty the whole thing.
 
 [00:32:44] Will:  
 Wow, really?
@@ -1106,7 +1106,7 @@ I'm very excited to go see that.
 Yeah,
 
 [00:32:59] Will:  
-great. Yeah, and I guess we'll be back next week with more. Kayte, where can people find you if they? Your Instagram or
+Great. Yeah, and I guess we'll be back next week with more. Kayte, where can people find you if they? Your Instagram or
 
 [00:33:06] Kayte:  
 Yeah, Instagram is the thing I use the most. I post a lot of like progress shots of everything I'm working on. So it's just my name, which is spelled weird. So K A Y T E S A B I C E R.

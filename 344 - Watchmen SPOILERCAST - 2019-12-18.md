@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:03] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:04] Adam:  
 Well, it's a Christmas miracle.
@@ -38,7 +38,7 @@ They stuck the landing. Okay, we're going to talk about Watchmen later.
 Yes,
 
 [00:00:21] Adam:  
-we're going to talk about Watchmen in this podcast. And
+We're going to talk about Watchmen in this podcast. And
 
 [00:00:22] Norm:  
 I apologize already because I know sticking the landing is should not be the barometer for quality, even though we have in the past kind of made it as such.
@@ -77,7 +77,7 @@ Oh, nice!
 In a coordinated app effort,
 
 [00:01:05] Will:  
-it was.
+It was.
 
 [00:01:06] Adam:  
 Oh, wow! So you literally like you did as he did. So,
@@ -86,7 +86,7 @@ Oh, wow! So you literally like you did as he did. So,
 Yes,
 
 [00:01:09] Will:  
-we were at a party on Saturday night together, and I was like, " I don't have tickets for Star Wars." Like Norm looked at Danica, I was like, " We can solve this problem." And everybody got out their phones. We synchronized the four purchases simultaneously.
+We were at a party on Saturday night together, and I was like, " I don't have tickets for Star Wars." Like Norm looked at Danica, I was like, " We can solve this problem." And everybody got out their phones. We synchronized the four purchases simultaneously.
 
 [00:01:18] Adam:  
 Oh, wow!
@@ -101,16 +101,16 @@ Right, right, right.
 Like it would be simpler to do in the old days
 
 [00:01:28] Will:  
-before the services.
+Before the services.
 
 [00:01:30] Adam:  
 Anyway,
 
 [00:01:30] Norm:  
-anyway, hey last week one of the things we didn't get a chance to talk about, complete omission on our part, was the passing, of course, of Caroll Spinney,
+Anyway, hey last week one of the things we didn't get a chance to talk about, complete omission on our part, was the passing, of course, of Caroll Spinney,
 
 [00:01:39] Adam:  
-the amazing Muppeteer performer who spent decades making the world a better place, portraying Big Bird,
+The amazing Muppeteer performer who spent decades making the world a better place, portraying Big Bird,
 
 [00:01:47] Will:  
 Big Bird, and Oscar the Grouch, and
@@ -125,13 +125,13 @@ I thought Snuffleupagus was someone else, but I don't know.
 Okay,
 
 [00:01:58] Will:  
-but I mean,
+But I mean,
 
 [00:01:59] Adam:  
-but yes,
+But yes,
 
 [00:02:00] Will:  
-if you haven't, one of the first things we talked about when we talked about the Muppets here in the early early days of Still Untitled was you explained how that Caroll Spinney Big Bird puppet works,
+If you haven't, one of the first things we talked about when we talked about the Muppets here in the early early days of Still Untitled was you explained how that Caroll Spinney Big Bird puppet works,
 
 [00:02:10] Adam:  
 Right?
@@ -143,13 +143,13 @@ And I was just like, hey, that can't possibly be it. And then you go and look at
 Right? Right,
 
 [00:02:17] Will:  
-and it's incredible. Yeah, yeah, his hands up, his head's down. He's looking at a TV that's in Big Bird's stomach. He's moving one arm with one the other hand.
+And it's incredible. Yeah, yeah, his hands up, his head's down. He's looking at a TV that's in Big Bird's stomach. He's moving one arm with one the other hand.
 
 [00:02:25] Adam:  
 Yeah,
 
 [00:02:25] Will:  
-and then somebody else is operating the other arm from presumably behind.
+And then somebody else is operating the other arm from presumably behind.
 
 [00:02:29] Adam:  
 Sometimes or sometimes it's just like a Bear in the Big Blue House. It's on a pivot to the other hand, so it looks natural.
@@ -158,13 +158,13 @@ Sometimes or sometimes it's just like a Bear in the Big Blue House. It's on a pi
 It's incredible how much humanity came out in a character
 
 [00:02:42] Adam:  
-with such a technically challenged puppeteering job, especially for decades.
+With such a technically challenged puppeteering job, especially for decades.
 
 [00:02:46] Will:  
 Yeah, yeah,
 
 [00:02:47] Adam:  
-and I got to meet Caroll Spinney at Silicon Valley Comic Con a couple of years ago.
+And I got to meet Caroll Spinney at Silicon Valley Comic Con a couple of years ago.
 
 [00:02:53] Unknown speaker:  
 Mm-hmm.
@@ -221,10 +221,10 @@ New York, the Jim Henson exhibit,
 Yeah.
 
 [00:04:28] Adam:  
-which is still it's a permanent exhibit at the museum at MoMI, and it's really worth taking a trip out there to go see it. It's incredible,
+Which is still it's a permanent exhibit at the museum at MoMI, and it's really worth taking a trip out there to go see it. It's incredible,
 
 [00:04:35] Norm:  
-and it has you know one of the big birds, and I think it was bigger than all of us imagined standing in front of it, even behind glass.
+And it has you know one of the big birds, and I think it was bigger than all of us imagined standing in front of it, even behind glass.
 
 [00:04:44] Will:  
 All I know is how it compares to a Studebaker. So it's. like.
@@ -281,13 +281,13 @@ He's. I mean. He's the lawyer.
 Oh wow! Yeah, I never. Okay,
 
 [00:05:57] Norm:  
-and he is a. It's a wonderful non you know traditional Frank Oz performance, or maybe so. He's clearly having a wonderful time in that role.
+And he is a. It's a wonderful non you know traditional Frank Oz performance, or maybe so. He's clearly having a wonderful time in that role.
 
 [00:06:06] Will:  
 He's chewed some scenes there
 
 [00:06:08] Adam:  
-every now and then. I mean, you remember he's the American consulate representative in American Werewolf in London.
+Every now and then. I mean, you remember he's the American consulate representative in American Werewolf in London.
 
 [00:06:15] Norm:  
 Wow!
@@ -305,7 +305,7 @@ Right, right.
 Right, just in and out,
 
 [00:06:21] Adam:  
-showing up to be a minor functionary who's kind of funny.
+Showing up to be a minor functionary who's kind of funny.
 
 [00:06:23] Norm:  
 Well, yes, exactly it.
@@ -344,10 +344,10 @@ Okay, no. So we should do a spoiler cast of Mandalorian once the series wraps.
 Yes, I think.
 
 [00:07:07] Adam:  
-maybe 10 episodes?
+Maybe 10 episodes?
 
 [00:07:08] Norm:  
-something like that.
+Something like that.
 
 [00:07:08] Will:  
 9 or 10,
@@ -368,7 +368,7 @@ Week, I think they pushed it a half week, so it's like the 23rd.
 Oh, so we get Wednesday and Friday of next week,
 
 [00:07:27] Adam:  
-something like that.
+Something like that.
 
 [00:07:28] Will:  
 Christmas. It's a Christmas miracle.
@@ -437,7 +437,7 @@ Let's figure out if when everyone will have a chance to see it.
 Okay,
 
 [00:09:12] Norm:  
-and then we will at some point discuss it. As soon as we all get on board.
+And then we will at some point discuss it. As soon as we all get on board.
 
 [00:09:13] Will:  
 Okay.
@@ -452,34 +452,34 @@ That sounds good.
 Maybe. Yeah. Maybe the thing for me to maybe we record a well. We'll talk about that. We'll make the
 
 [00:09:22] Norm:  
-let's pen in our calendars
+Let's pen in our calendars
 
 [00:09:23] Adam:  
-sausage off mic
+Sausage off mic
 
 [00:09:25] Norm:  
-and schedules yeah and tap it into our phones when the camera is not rolling
+And schedules yeah and tap it into our phones when the camera is not rolling
 
 [00:09:29] Adam:  
-indeed indeed.
+Indeed indeed.
 
 [00:09:31] Will:  
 So Watchmen, non spoilery part of Watchmen first, and non spoilery
 
 [00:09:34] Adam:  
-part of Watchmen. Watchmen completed its how many episodes?
+Part of Watchmen. Watchmen completed its how many episodes?
 
 [00:09:37] Norm:  
 Nine
 
 [00:09:37] Adam:  
-nine episode run. Show run by Damon Lindelof, a host of different directors
+Nine episode run. Show run by Damon Lindelof, a host of different directors
 
 [00:09:44] Norm:  
-and writers,
+And writers,
 
 [00:09:45] Adam:  
-and writers, starring Regina King. Don Johnson,
+And writers, starring Regina King. Don Johnson,
 
 [00:09:51] Will:  
 Jean Smart,
@@ -512,10 +512,10 @@ Exactly. And this touched on many of those things, but did it for 2019.
 Yeah, well, fear of the - I mean, the one common thread is that both of these are about fear, about people fearing things, about fearing, fearing the
 
 [00:12:01] Norm:  
-well. So, so
+Well. So, so
 
 [00:12:02] Will:  
-the communists.
+The communists.
 
 [00:12:03] Norm:  
 Okay, so Damon Lindelof talks about how, and again, this comes out of the Watchmen podcast with him in conversation with Craig Mazin. But when he and Jeff Jensen, previously of Entertainment Weekly, kind of decided to go forward with the idea of writing a Watchmen show, one of the first things they did was throw out words that they associated with the original Watchmen series, and I am sure fear was one of them. But to say it's about one idea, I don't think it's wrong. But yeah, absolutely, everyone can take many things about it. One of the big keywords they threw out is legacy. Legacy had to be you know original, and like all the kind of things that you would think in the word cloud that go with Watchmen. I think they pulled the right things and then made it their own, including appropriation, because the show itself is an appropriation, because it is not. Sanctioned by the original creator, Alan Moore has no interest in this.
@@ -527,7 +527,7 @@ He so he's not done any interviews about it. Not talked about it?
 No, no, no,
 
 [00:13:02] Adam:  
-he doesn't give a crap about it.
+He doesn't give a crap about it.
 
 [00:13:04] Norm:  
 Give, gives.
@@ -557,7 +557,7 @@ League of Extraordinary Gentlemen.
 Gentlemen, that might have been the thing that
 
 [00:13:39] Will:  
-that was the one that pushed him over the edge, as I recall.
+That was the one that pushed him over the edge, as I recall.
 
 [00:13:40] Adam:  
 That was that would have unhinged me. That was terrible, buddy.
@@ -590,7 +590,7 @@ But my understanding is that his his he's so connected to the work that when he 
 Well, there's no point because he wrote what he wrote was for that medium, for that era, and it stands on his own. And I think Damon Lindelof has acknowledged that that while he is writing he wrote the show and agreed to do the show purely as a fan. Yeah. And his big takeaway is if people watch the show, arms folded, and like in you know when the show aired when premiered and you know not trusting Damon Lindelof, Lindelof's ability to wrap up a series and write a satisfying show, if they still didn't feel like it hit the mark, but felt like okay, I understand that Damon Lindelof loves Watchmen, then that's all he really wanted to get out of this. He
 
 [00:15:40] Will:  
-talked about that in the podcast, right? Yeah.
+Talked about that in the podcast, right? Yeah.
 
 [00:15:41] Adam:  
 And we have had decades now of different executions of taking the storytelling from comic books and putting it into other media, and we've seen everything from Frank Miller's disastrous Spirit movie, and The Zack Snyder films, which take comic books almost as a verbatim form, an attempt to just make it moving pictures with live action people.
@@ -806,13 +806,13 @@ My answer would be if the original production team wanted to make another series
 I want less the what happens after the final shot of the finale here and the next week and months of those people's characters' lives than I would want another nine-episode story with a proper beginning, middle, and end, as they did with this show, set in that world, maybe not even in that decade in that time, but to do what they did with Tulsa, 2019, and history,
 
 [00:21:57] Will:  
-and 1919, and
+And 1919, and
 
 [00:21:58] Norm:  
-and do that in the alternate world of Watchmen. I don't necessarily need to know what happens to
+And do that in the alternate world of Watchmen. I don't necessarily need to know what happens to
 
 [00:22:05] Adam:  
-yeah
+Yeah
 
 [00:22:05] Norm:  
 Regina King's character.
@@ -857,7 +857,7 @@ I love. I still love Jeremy Irons' portrayal as descent into Superman. Howard Hu
 Oh, completely. No, no, no. It's amazing, and the slow reveal of his bizarro encapsulation in the bubble on Europa, and the sending of all of his minions, his Adam and Eve's into the
 
 [00:24:22] Will:  
-thousands or tens of thousands of them to
+Thousands or tens of thousands of them to
 
 [00:24:24] Adam:  
 spell out that message to just an incredible and such a comic book plot, right?
@@ -881,7 +881,7 @@ Yeah, he asked for it.
 Yeah,
 
 [00:24:42] Will:  
-he said, " I made a paradise. I created life.
+He said, " I made a paradise. I created life.
 
 [00:24:44] Norm:  
 Right?
@@ -905,7 +905,7 @@ I mean, the question is: Does plot matter in a world where Doctor Manhattan can 
 Well,
 
 [00:25:21] Will:  
-and it doesn't because he knows exactly what's going to happen the whole way through.
+And it doesn't because he knows exactly what's going to happen the whole way through.
 
 [00:25:24] Norm:  
 It does because that's the one of the most interesting things about his character is that even though he has seen everything that happens, minus the window where he voluntarily is amnesiac, and also when he's trapped in a lithium cage, he still needs to experience it. It's like determinism, and in its you know ultimate form.
@@ -917,7 +917,7 @@ And so there, I saw a headline of an article I didn't go read because internet, 
 I don't
 
 [00:25:55] Adam:  
-philosophical question.
+Philosophical question.
 
 [00:25:55] Norm:  
 no, and from his perspective,
@@ -956,10 +956,10 @@ Lady Trieu, is much smarter and more capable than Adrian Veidt.
 And the device that he's being held in gets destroyed.
 
 [00:27:26] Will:  
-by the yeah
+By the yeah
 
 [00:27:27] Adam:  
-by the crushing by the frozen squid.
+By the crushing by the frozen squid.
 
 [00:27:30] Will:  
 Yeah, so presumably his essence is blasted out back into the cosmos.
@@ -968,7 +968,7 @@ Yeah, so presumably his essence is blasted out back into the cosmos.
 Wonderful moment
 
 [00:27:34] Will:  
-that like the turn on. Hey, there's squids that Adrian Veidt. Hey, there's squids that fall from the sky. We all know that that's fake. We don't know that Adrian Veidt is still doing that for the entire run of the show.
+That like the turn on. Hey, there's squids that Adrian Veidt. Hey, there's squids that fall from the sky. We all know that that's fake. We don't know that Adrian Veidt is still doing that for the entire run of the show.
 
 [00:27:45] Adam:  
 Right,
@@ -986,7 +986,7 @@ It's the first emotion we see from her.
 It is the first emotion we see from her, and frankly, I had one note about that,
 
 [00:28:15] Will:  
-okay?
+Okay?
 
 [00:28:16] Adam:  
 Which is, I felt that for such a raging narcissist as her, while she shows rage and anger and disappointment and sadness, I feel that rage that, like a blinding white hot rage, would be the absolute biggest top note of that emotional arc that she would have. And I just didn't like for it. I have seen angry narcissists in my lifetime. I don't ever want to see it again.
@@ -1052,7 +1052,7 @@ In the gold until the moment of her triumph.
 Ah, so that that ship was disguised as a meteorite landing on
 
 [00:30:02] Norm:  
-which was also a itself a callback to the Superman mythology, which is done multiple times throughout the show, because of the
+Which was also a itself a callback to the Superman mythology, which is done multiple times throughout the show, because of the
 
 [00:30:10] Adam:  
 About Kansas. Yeah, yeah.
@@ -1079,13 +1079,13 @@ Yeah, no, I watched it. Do you think Laurie got the moments, the finale moments 
 I feel like
 
 [00:31:04] Norm:  
-she was just kind of chained to a
+She was just kind of chained to a
 
 [00:31:05] Will:  
-chair for the last two episodes is a real waste. Yeah,
+Chair for the last two episodes is a real waste. Yeah,
 
 [00:31:07] Adam:  
-look, I didn't think that she was any less effective or interesting being strapped to that chair for the last two episodes.
+Look, I didn't think that she was any less effective or interesting being strapped to that chair for the last two episodes.
 
 [00:31:13] Norm:  
 She was kind of a bystander watching, and she never she sees that Jon reacts like. She has a reaction to Manhattan
@@ -1115,25 +1115,25 @@ I yeah, her moment was in the third episode in the car.
 Yeah,
 
 [00:31:35] Will:  
-when Petey when she says Petey explain what I'm all about and Petey just breaks her down in front of Angela in the car ride and the third or fourth episode like that that is that is the that is her scene.
+When Petey when she says Petey explain what I'm all about and Petey just breaks her down in front of Angela in the car ride and the third or fourth episode like that that is that is the that is her scene.
 
 [00:31:48] Adam:  
 I also I'm thinking about aliens and I'm thinking about the abyss because I think of James Cameron as being amazing at taking characters that are main characters and. Parking them for good portions of a film, and have them show up later, like Hicks or the big guy from The Abyss, the guy who, like
 
 [00:32:10] Will:  
-oh yeah yeah
+Oh yeah yeah
 
 [00:32:11] Adam:  
 Right
 
 [00:32:11] Will:  
-the yeah the guy with the beard.
+The yeah the guy with the beard.
 
 [00:32:13] Adam:  
 So yeah, I didn't feel like Jean was being sidelined. I just felt like okay, she's a witness to this while this stuff is going on. The payoff to the Seventh Kavalry,
 
 [00:32:28] Norm:  
-and also actually a [unclear] and a laughing stock and a joke of a you know of a of misdirection of a menace that that was great,
+And also actually a [unclear] and a laughing stock and a joke of a you know of a of misdirection of a menace that that was great,
 
 [00:32:35] Adam:  
 Totally great. And I love that Will, I love that I believe that Will was on top of this entire plan in its entirety the entire time.
@@ -1175,7 +1175,7 @@ That's his journey. Is get getting knowing the things is different from experien
 At the very end,
 
 [00:34:20] Norm:  
-when she goes to defend him against Seventh Kavalry,
+When she goes to defend him against Seventh Kavalry,
 
 [00:34:23] Adam:  
 I love that bit where he turns to her and says, " This is the moment I'm falling in love with you."
@@ -1232,7 +1232,7 @@ That's what. That's the big question of, I think, can someone watch the show, re
 Oh, I think they can,
 
 [00:36:36] Norm:  
-and then go watch the show again?
+And then go watch the show again?
 
 [00:36:37] Will:  
 She's seen, she saw the Zack Snyder movie, which I think is maybe not helpful, but we'll see.
@@ -1256,7 +1256,7 @@ And when she's delivering the joke monologue in the third episode, and she gets 
 Oh yeah,
 
 [00:37:45] Adam:  
-what is that? My memory is poor.
+What is that? My memory is poor.
 
 [00:37:49] Norm:  
 It will come to me in five minutes.
@@ -1280,7 +1280,7 @@ Right, and so Jean is the one watching all this with this super jaundiced eye, w
 Yeah,
 
 [00:38:17] Adam:  
-just from a different vantage point, and she's crazy again. She is also stupid smart. Like they're all top tenth of a percentile humans,
+Just from a different vantage point, and she's crazy again. She is also stupid smart. Like they're all top tenth of a percentile humans,
 
 [00:38:26] Will:  
 Right? Right. Even the bad, yeah.
@@ -1505,13 +1505,13 @@ Plus, actually, I thought his explanation was fantastic.
 Which was
 
 [00:44:37] Adam:  
-if I'm going to become totally omniscient, actually waving my dick in their face seems like overkill.
+If I'm going to become totally omniscient, actually waving my dick in their face seems like overkill.
 
 [00:44:41] Will:  
 Yeah, yeah, that's very true. It's very true. You should watch this
 
 [00:44:46] Adam:  
-if you really, if you haven't watched it, really watch it. I don't think that even spoilers would take down the enjoyment of it.
+If you really, if you haven't watched it, really watch it. I don't think that even spoilers would take down the enjoyment of it.
 
 [00:44:54] Will:  
 I'm I've watched a couple of episodes multiple times already.
@@ -1553,7 +1553,7 @@ Well, I mean, I think individual characters feel strongly. Like Laurie clearly i
 Yeah,
 
 [00:46:41] Norm:  
-and that's a good place as any to end.
+And that's a good place as any to end.
 
 [00:46:43] Adam:  
 Well, It was Christmas, a Christmas miracle.

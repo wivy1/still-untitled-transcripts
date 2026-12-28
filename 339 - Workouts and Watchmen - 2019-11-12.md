@@ -20,7 +20,7 @@ We're on the wrong sides. This is true. We're in the wrong room.
 We're on the wrong sides. The reason we are not in the cave today, and I know that regular tested listeners love to be teased, the reason we're not in the main room is because the project I'm working on over there is so secret we can't even tell you about it until like
 
 [00:00:24] Norm:  
-can't even be in the same building as the project.
+Can't even be in the same building as the project.
 
 [00:00:26] Will:  
 So you're announcing the announcement of the project next summer.
@@ -143,7 +143,7 @@ And it is not only is it thrilling, but I want to tell you, my thighs are on fir
 I got out of the
 
 [00:02:05] Adam:  
-because there's so much squatting and jumping and moving and swaying.
+Because there's so much squatting and jumping and moving and swaying.
 
 [00:02:08] Will:  
 I got out of the car and was like, " Oh God, this is what it feels like to be 20 years older. This is horrible."
@@ -191,10 +191,10 @@ So this was made by Cloudhead Games. They've made a ton of stuff. They made the 
 So they're early VR developers who've been working for about six years in VR, and their first. VR games were Myst. Basically, VR Myst games.
 
 [00:02:56] Will:  
-puzzle games, yeah,
+Puzzle games, yeah,
 
 [00:02:57] Norm:  
-adventure puzzle games, which did okay, and they actually were the people who brought forth like snap turning in VR, where you use the thumbstick and you snap and turn and not do a smooth turn, that's comfortable. They figured that out.
+Adventure puzzle games, which did okay, and they actually were the people who brought forth like snap turning in VR, where you use the thumbstick and you snap and turn and not do a smooth turn, that's comfortable. They figured that out.
 
 [00:03:10] Adam:  
 Then they made it work.
@@ -245,7 +245,7 @@ Very frustrating.
 Well, the so the levels the thing that's neat is the levels the basic. The kind of the tile set is the same with the difficulty levels, but they add different obstacles. They put the enemies; it's not just more enemies out of the same places. They're spawning them in different places. Yeah,
 
 [00:04:58] Adam:  
-you can't count on it.
+You can't count on it.
 
 [00:04:59] Will:  
 Well, and they're giving you like on normal, you are presented with maybe two or three guys, maybe four at most. On hard, it will spawn like a grid of four, two four by four grids, or two two by two grids, and you have to just you have to John Wick that shit.
@@ -275,7 +275,7 @@ Like you get the bricks, you can make it through all the whole level of Beat Sab
 Awesome,
 
 [00:05:52] Adam:  
-and the opening up of the aiming so that close is good enough is a fascinating way to make you more interested in getting better at aiming without having it be this too high of a threshold at the front end.
+And the opening up of the aiming so that close is good enough is a fascinating way to make you more interested in getting better at aiming without having it be this too high of a threshold at the front end.
 
 [00:06:04] Norm:  
 Yeah.
@@ -296,7 +296,7 @@ Well, so the scoring is interesting because the Beat Saber is a little esoteric,
 I was told by a Beat Saber expert last week that a lot of people game it just by moving their wrists. So like real professional players aren't moving very much at all, despite the game's attempt to. The
 
 [00:06:32] Will:  
-ones that are fun to watch are constantly
+Ones that are fun to watch are constantly
 
 [00:06:35] Adam:  
 moving. Now. Yeah. No, me too. I move a lot.
@@ -308,7 +308,7 @@ And so with this, you have 100 points for accuracy, 100 points for timing, and t
 okay,
 
 [00:06:49] Will:  
-the accuracy is about center mass. Center mass or head, I think. But if you hit a limb or a hand or something like that, it doesn't count.
+The accuracy is about center mass. Center mass or head, I think. But if you hit a limb or a hand or something like that, it doesn't count.
 
 [00:06:56] Adam:  
 Well, I've been having so much fun with this game. Is there a way we can play together, networked? Can we?
@@ -320,10 +320,10 @@ I think we do leaderboards. We can see how good we are versus each other.
 Wake up in the morning and seeing who has a better score amongst your friends is a
 
 [00:07:08] Adam:  
-oh okay. So we can
+Oh okay. So we can
 
 [00:07:09] Norm:  
-we can compare our scores.
+We can compare our scores.
 
 [00:07:10] Adam:  
 Okay, then you have to teach me how to like figure out where you guys are in the virtual space.
@@ -356,7 +356,7 @@ Yeah. I've noticed people there's vests you can buy that'll slip a USB back behi
 Well, so that's basically what the Vive wireless is. It's like a big USB pack that I just put in my pocket and it has a long enough cord. The it's out everywhere right it's out on Rift Quest and Vive.
 
 [00:08:00] Norm:  
-just not PSVR yet
+Just not PSVR yet
 
 [00:08:02] Will:  
 yeah it'll come to PSVR and then also the Beat Saber 360 pack is supposed to hit sometime between now and December so
@@ -377,10 +377,10 @@ this is the interesting thing like is EDM yours guys music
 I like EDM but it's not something I listen to it's
 
 [00:08:25] Adam:  
-not something I listen to casually me
+Not something I listen to casually me
 
 [00:08:26] Norm:  
-neither
+Neither
 
 [00:08:27] Will:  
 sometimes I do
@@ -392,7 +392,7 @@ it is Jamie Hyneman's workout music
 really
 
 [00:08:31] Adam:  
-yep
+Yep
 
 [00:08:31] Will:  
 Jamie Hyneman works out
@@ -410,7 +410,7 @@ Jamie Jamie I don't know what his workout is these days for a long time when we 
 Oh I can see that
 
 [00:08:47] Adam:  
-when for a long time on MythBusters he I just love this guy he's so bizarre he's like Well, I thought about how to exercise as many of my muscle groups as possible in the most efficient amount of time, and so what I ended up doing was setting my treadmill to its steepest setting, and then I carry 70 pounds uphill for 45 minutes.
+When for a long time on MythBusters he I just love this guy he's so bizarre he's like Well, I thought about how to exercise as many of my muscle groups as possible in the most efficient amount of time, and so what I ended up doing was setting my treadmill to its steepest setting, and then I carry 70 pounds uphill for 45 minutes.
 
 [00:09:11] Norm:  
 What is like building the pyramids or something?
@@ -443,7 +443,7 @@ Yeah, I remember. Actually, I see the same physical therapist that he sees becau
 Oh.
 
 [00:09:50] Adam:  
-which involved. Less repetition and more like because he had a tricky knee for a little while and it's really hard to work out knees
+Which involved. Less repetition and more like because he had a tricky knee for a little while and it's really hard to work out knees
 
 [00:10:00] Will:  
 yeah
@@ -470,7 +470,7 @@ It's
 Really,
 
 [00:11:05] Adam:  
-but Jamie is somebody who, when he talks to like people who study cognitive load and mental conditioning and stuff like that, I remember him 20 years ago saying, " I come up with all my best ideas during my workout, so I try to choose tedious, monotonous workouts that allow me to think about random shit." And studies totally bear this out that exercise is a fantastic way to let your brain kind of free fly.
+But Jamie is somebody who, when he talks to like people who study cognitive load and mental conditioning and stuff like that, I remember him 20 years ago saying, " I come up with all my best ideas during my workout, so I try to choose tedious, monotonous workouts that allow me to think about random shit." And studies totally bear this out that exercise is a fantastic way to let your brain kind of free fly.
 
 [00:11:30] Will:  
 Well, like I mean, it's the same as doing tedious work in the shop where you don't have to think about it; you just have to do it. Over mowing is great.
@@ -479,7 +479,7 @@ Well, like I mean, it's the same as doing tedious work in the shop where you don
 Yeah,
 
 [00:11:37] Will:  
-like you’re just pushing that mower.
+Like you’re just pushing that mower.
 
 [00:11:38] Adam:  
 Yeah,
@@ -494,7 +494,7 @@ Yeah, getting in that flow state. Speaking of Beat Saber, I'll do the tease now.
 Yes.
 
 [00:11:48] Norm:  
-coming in the near future.
+Coming in the near future.
 
 [00:11:50] Will:  
 Did you film that?
@@ -542,7 +542,7 @@ Two teasers in one episode.
 Speaking of teasing and to be continued, can we talk about some shows that are currently airing on a weekly basis that I'm loving,
 
 [00:12:11] Will:  
-like The Watchmen?
+Like The Watchmen?
 
 [00:12:12] Adam:  
 Dude. Okay. So I'm only three episodes, and I haven't seen the fourth that aired last night.
@@ -581,7 +581,7 @@ Right, yeah, Robert Redford.
 And then Robert Redford, After Ford, but the world building of the show that they do is not just exposition that's laid out to you. You discover it as you watch the show,
 
 [00:13:09] Adam:  
-and they actually go deep into one of the center set pieces of the first three episodes that I've seen are the Tulsa race riots,
+And they actually go deep into one of the center set pieces of the first three episodes that I've seen are the Tulsa race riots,
 
 [00:13:20] Norm:  
 the Tulsa, or the massacres,
@@ -611,7 +611,7 @@ And they Tulsa has reparations in the show. One of the things that happens is th
 One of the really fascinating meta things about this show is an HBO show, and much like the way HBO's producers are making Westworld and Watchmen and even True Detective, it's week by week release. They are well aware of kind of the online following and even us discussing this, right? And how a show in the community that follows a show. Builds a life of its own that the creators can't really anticipate, so they prepare a lot of ancillary material, which is perfect for a show like Watchmen, because that's exactly how that story was laid out when it was first put out. Most people know it as a graphic novel, but it really was 12 issues in a maxi series that was released one month at a time, and with each issue there would be excerpts from the original Nite Owl's memoir. There would be these newspaper clippings,
 
 [00:15:09] Will:  
-and that stuff's in the Absolute Edition as the kind of interstitials, right?
+And that stuff's in the Absolute Edition as the kind of interstitials, right?
 
 [00:15:12] Norm:  
 And also the Black Freighter, and so that kind of extra bonus material that helps tell the world they're doing that now with this show, not only in this like Peteypedia thing, Pedia,
@@ -620,7 +620,7 @@ And also the Black Freighter, and so that kind of extra bonus material that help
 Peteypedia,
 
 [00:15:23] Norm:  
-and also the podcast that Damon Lindelof is doing.
+And also the podcast that Damon Lindelof is doing.
 
 [00:15:26] Adam:  
 I've got to listen to that. I have to say, this is so. There's been four episodes. The fourth is just recently aired. I've seen the first three. The third episode. The first two are great. I enjoyed them immensely. I burned through them. The third one is amazing, and it's amazing. So it walks through one of the original Watchmen.
@@ -656,13 +656,13 @@ It's, it just happens in the first few minutes. She's it's basically a sting to 
 Yeah,
 
 [00:16:57] Will:  
-and it turns and there's so much glee and she gives so few fucks about anything that the vigilante cares about. Like to me, the thing that's interesting about this is it's all about the impact of.
+And it turns and there's so much glee and she gives so few fucks about anything that the vigilante cares about. Like to me, the thing that's interesting about this is it's all about the impact of.
 
 [00:17:10] Norm:  
 Let me tell you this:
 
 [00:17:10] Will:  
-costumed
+Costumed
 
 [00:17:11] Norm:  
 Yes.
@@ -683,10 +683,10 @@ Spoken. Laurie says what her theory and why people wear masks.
 So
 
 [00:17:36] Will:  
-as a former mask wearer,
+As a former mask wearer,
 
 [00:17:38] Norm:  
-as a former mask wearer, and that first opening scene where you see her in that bank is clearly for me. A quoting showing the Dark Knight opening bank heist sequence, right?
+As a former mask wearer, and that first opening scene where you see her in that bank is clearly for me. A quoting showing the Dark Knight opening bank heist sequence, right?
 
 [00:17:47] Unknown speaker:  
 Yep, yep, yep.
@@ -764,7 +764,7 @@ You even can sense that she's having a great time, despite the lack of fucks the
 Oh yeah. Her like verbal sparring with Regina King in the episode
 
 [00:20:03] Adam:  
-also stunning, and Regina King is amazing in there.
+Also stunning, and Regina King is amazing in there.
 
 [00:20:05] Will:  
 They only have that one scene, right?
@@ -794,7 +794,7 @@ Well, and we haven't talked about Jeremy Irons yet.
 So here's the interesting about Jeremy Irons. So okay,
 
 [00:20:17] Will:  
-and there's a lot there too.
+And there's a lot there too.
 
 [00:20:18] Norm:  
 Part of this was laid out in the podcast that Damon Lindelof and Craig Mazin do.
@@ -830,7 +830,7 @@ I want to talk about the morning show with Reese Witherspoon and Jennifer Anisto
 Oh yeah,
 
 [00:22:16] Adam:  
-because
+Because
 
 [00:22:17] Will:  
 and Steve Carell
@@ -848,7 +848,7 @@ Not only is Billy Crudup in it, but in a roster of terrific actors: Mark Duplass
 Yeah,
 
 [00:22:53] Adam:  
-like the he's amazing.
+Like the he's amazing.
 
 [00:22:56] Will:  
 The reviews for the show are bad.
@@ -857,7 +857,7 @@ The reviews for the show are bad.
 They
 
 [00:22:58] Will:  
-or kind of all over, but mostly bad.
+Or kind of all over, but mostly bad.
 
 [00:23:01] Adam:  
 I will say, I think I'll just say upfront, I think Jennifer Aniston is like one of the great physical comedians of television.
@@ -866,13 +866,13 @@ I will say, I think I'll just say upfront, I think Jennifer Aniston is like one 
 Agreed
 
 [00:23:09] Adam:  
-she has phenomenal timing, and she's playing a terrific part. And Reese Witherspoon, also, I'm a big fan, and her part is great and meaty. I find the writing quite uneven on the show. So some scenes will be really electric and sparky and fun and weird, and then the next scene will be like some bit of boilerplate where someone's like, " Did you get the plans? Yeah, I got the plans, boss. We'll get them soon." Not that that. A dialogue exchange occurs within the show, but it feels that clunky sometimes.
+She has phenomenal timing, and she's playing a terrific part. And Reese Witherspoon, also, I'm a big fan, and her part is great and meaty. I find the writing quite uneven on the show. So some scenes will be really electric and sparky and fun and weird, and then the next scene will be like some bit of boilerplate where someone's like, " Did you get the plans? Yeah, I got the plans, boss. We'll get them soon." Not that that. A dialogue exchange occurs within the show, but it feels that clunky sometimes.
 
 [00:23:44] Will:  
 I mean that that so the framework is it's a show about a morning show, where the co host of long the Matt Lauer character is is
 
 [00:23:53] Adam:  
-played by Steve Carell.
+Played by Steve Carell.
 
 [00:23:54] Will:  
 Played by Steve Carell has a scandal of some kind and is
@@ -902,7 +902,7 @@ Right, and everyone's great. Yeah, actually, in the first episode, when you firs
 Wow,
 
 [00:25:32] Adam:  
-it's there's a delight. To the fact that he's so unabashedly shitty, he's totally admitting it up front. Like, there's no, I don't want to be that kind of person. No, he's exactly who he wants to be.
+It's there's a delight. To the fact that he's so unabashedly shitty, he's totally admitting it up front. Like, there's no, I don't want to be that kind of person. No, he's exactly who he wants to be.
 
 [00:25:43] Will:  
 Wow. I, so I'm always interested when they cast comedians for drama roles because it's usually there's usually it's usually to good purpose and it usually works really well.
@@ -920,7 +920,7 @@ And Martin Short not only looks great, but to your point, these two world class 
 Yeah,
 
 [00:26:26] Adam:  
-the amount of weight and timing and stakes they're adding to their dialogue is like a masterclass.
+The amount of weight and timing and stakes they're adding to their dialogue is like a masterclass.
 
 [00:26:36] Will:  
 Yeah.
@@ -941,13 +941,13 @@ And just like the tone of the voice can turn. And like, just to be clear, Reese 
 Totally,
 
 [00:27:26] Will:  
-like Pretty Little Lies, lies. Yeah, the thing on HBO. Yeah,
+Like Pretty Little Lies, lies. Yeah, the thing on HBO. Yeah,
 
 [00:27:30] Adam:  
-yep,
+Yep,
 
 [00:27:30] Will:  
-is is spectacular.
+Is is spectacular.
 
 [00:27:32] Adam:  
 I haven't watched it, but yes,
@@ -1001,7 +1001,7 @@ I have PTSD from that film, from her.
 Yeah, I, like she. Well, she's yeah, she's playing Steve Carell in Morning Show in Horrible Bosses. Sorry,
 
 [00:28:38] Adam:  
-but. You get to, like I said, the show is uneven. I totally granted that. I find myself. I find the episodes go very quickly. I - which is to me a marker. Yeah, it's an hour. Okay. Which it's to me a marker that it's really good. That it's enjoyable, right? If it's like I'm not feeling like anyone's wasting my time.
+But. You get to, like I said, the show is uneven. I totally granted that. I find myself. I find the episodes go very quickly. I - which is to me a marker. Yeah, it's an hour. Okay. Which it's to me a marker that it's really good. That it's enjoyable, right? If it's like I'm not feeling like anyone's wasting my time.
 
 [00:28:56] Will:  
 Yeah.
@@ -1013,19 +1013,19 @@ There's only one more thing I want to say about Watchmen before we move on. Is t
 Oh, the Korean,
 
 [00:29:18] Norm:  
-the Vietnamese woman,
+The Vietnamese woman,
 
 [00:29:20] Adam:  
-the Vietnamese woman. Excuse me.
+The Vietnamese woman. Excuse me.
 
 [00:29:21] Norm:  
 Yes,
 
 [00:29:21] Adam:  
-she's so that that movie is called
+She's so that that movie is called
 
 [00:29:24] Norm:  
-downsizing.
+Downsizing.
 
 [00:29:25] Adam:  
 Downsizing. Yeah, and it's an Andrew Payne film.
@@ -1046,7 +1046,7 @@ So there's a film festival I want to do,
 Okay.
 
 [00:29:44] Adam:  
-and maybe I've talked about this on the podcast.
+And maybe I've talked about this on the podcast.
 
 [00:29:48] Will:  
 Can we do this one with the Kurt - Karl -
@@ -1112,7 +1112,7 @@ And then listen to that podcast. Highly recommended. Damon Lindelof, Craig Mazin
 Chernobyl,
 
 [00:31:08] Norm:  
-who wrote Chernobyl and Scriptnotes podcast. But very very good.
+Who wrote Chernobyl and Scriptnotes podcast. But very very good.
 
 [00:31:13] Adam:  
 Watchmen is doing a wonderful job. Look, I was complaining last year about TV TV shows like Westworld, where I'd finish a whole season and I felt like I watched 10 or 12 hours of 10 or 12 hours of television. I felt like I watched four.
@@ -1127,7 +1127,7 @@ Watchmen does not feel like that. The boys did not feel like that. I felt like I
 Well, Watchmen's, They're 45 minute episodes or something
 
 [00:31:42] Norm:  
-about an hour long. Nine of them.
+About an hour long. Nine of them.
 
 [00:31:43] Will:  
 They feel each one feels like a movie almost. Like not in the not in that there's like. Opening enclosure of plotting and the storyline.
@@ -1208,7 +1208,7 @@ We're we might be at our time.
 Okay,
 
 [00:33:02] Norm:  
-but once we'll save those topics. We did have a great suggestion online, though, and we'd love to keep them.
+But once we'll save those topics. We did have a great suggestion online, though, and we'd love to keep them.
 
 [00:33:07] Adam:  
 Oh yeah, San Francisco recommendations.
@@ -1259,13 +1259,13 @@ And they like tell the stories of it's the oral history of what it was like to b
 If you want to see things that the locals even don't often see, I recommend looking for nearby secret staircase. San Francisco is full with its hills. It's full of secret staircases all over the city. If you just Google San Francisco staircases, you can find them. The Lyon Street Steps,
 
 [00:34:18] Will:  
-the Moraga Stairs are great.
+The Moraga Stairs are great.
 
 [00:34:19] Unknown speaker (Adam or Will):  
 Yeah,
 
 [00:34:20] Adam:  
-and each one is a little bit of an adventure. Like there's wonderful things you can see. You usually have great views. And then I want to give a shout out to my one of my favorite restaurants here in the Mission is a local eatery that's been there I think for more than four decades. Panchitas, Salvadorian pupusas, which is a Salvadorian kind of quesadilla with meat and other stuff inside as well as cheese. You eat it with a coleslaw and a hot sauce, and here on tested we eat there probably once a week. In fact, I've catered New Year's parties with their pupusas.
+And each one is a little bit of an adventure. Like there's wonderful things you can see. You usually have great views. And then I want to give a shout out to my one of my favorite restaurants here in the Mission is a local eatery that's been there I think for more than four decades. Panchitas, Salvadorian pupusas, which is a Salvadorian kind of quesadilla with meat and other stuff inside as well as cheese. You eat it with a coleslaw and a hot sauce, and here on tested we eat there probably once a week. In fact, I've catered New Year's parties with their pupusas.
 
 [00:34:51] Will:  
 I've eaten there a lot with you. It's very good.
@@ -1280,19 +1280,19 @@ And let's we'll do that as a full episode.
 Cal Academy, go to Cal Academy,
 
 [00:35:24] Adam:  
-dude, completely
+Dude, completely
 
 [00:35:25] Norm:  
-museums, absolutely don't stay in Union Square,
+Museums, absolutely don't stay in Union Square,
 
 [00:35:29] Adam:  
-don't stay.
+Don't stay.
 
 [00:35:29] Will:  
 Yeah no,
 
 [00:35:31] Adam:  
-don't you? I saw when last time we were at Weta Workshop, one of the Weta folks went. Well, I went to San Francisco and I stayed in this hotel. It was on Polk Street, and I walked the whole of Polk Street, and it was just awful. And I was like. You literally walked. I think the worst street in San Francisco. You walked.
+Don't you? I saw when last time we were at Weta Workshop, one of the Weta folks went. Well, I went to San Francisco and I stayed in this hotel. It was on Polk Street, and I walked the whole of Polk Street, and it was just awful. And I was like. You literally walked. I think the worst street in San Francisco. You walked.
 
 [00:35:49] Will:  
 It's like Gina. Gina used to do a walking tour when people would come to town, where we would start at Union Square, start at the Powell Street BART station, and then walk up because you walk through Union Square on the way, but walk through Chinatown and North Beach, and then go to the Alcatraz ferry, which was still on Fisherman's Wharf,
@@ -1316,10 +1316,10 @@ I think that when we do this episode, let's do some of our memories of doing tho
 Yeah,
 
 [00:36:34] Adam:  
-of the things that we're recommending because I think there's some good stories in there for the locals. Twin Peaks. Everyone should go to the top. I go to Twin Peaks actually probably once a month
+Of the things that we're recommending because I think there's some good stories in there for the locals. Twin Peaks. Everyone should go to the top. I go to Twin Peaks actually probably once a month
 
 [00:36:43] Will:  
-if it's cloudy. Don't go to the top of Twin Peaks.
+If it's cloudy. Don't go to the top of Twin Peaks.
 
 [00:36:46] Norm:  
 You get to embrace the fog.
@@ -1337,7 +1337,7 @@ I still don't mind it up there. But you're right. You're right.
 When you're going for the view,
 
 [00:36:51] Adam:  
-you can see the city. It is one of the more remarkable views of any city ever, except for the view of Cape Town from Table Mountain. I and the two feel not dissimilar, although Table Mountain's a bit more majestic.
+You can see the city. It is one of the more remarkable views of any city ever, except for the view of Cape Town from Table Mountain. I and the two feel not dissimilar, although Table Mountain's a bit more majestic.
 
 [00:37:05] Will:  
 The first time I was in Hawaii, I was there. I was like, oh, it's a cloudy, it's an overcast day. Let's go to the top of the volcano today and see what it's like up there. So we drove three hours up to the side of the volcano and got to the top, and I was like, oh, right, this is why this is a bad time to do this. It's 40 degrees, and this is what the inside of a cloud feels like.
@@ -1373,7 +1373,7 @@ What's coming up on the site this week?
 Well, we have that build that I alluded to. It will be all will be revealed. I also want to visit the studio of a pop up book designer, and that video will be up later this week, as well as just
 
 [00:38:03] Adam:  
-does that mean he randomly designs books in new locations all the time, or he designs pop-up books?
+Does that mean he randomly designs books in new locations all the time, or he designs pop-up books?
 
 [00:38:08] Norm:  
 He designs pop-up books.
@@ -1382,7 +1382,7 @@ He designs pop-up books.
 Okay, cool. Just check
 
 [00:38:10] Will:  
-either one's fine.
+Either one's fine.
 
 [00:38:11] Norm:  
 Paper engineer. Yeah, either either be cool, and a bunch of other stuff. The model in front of me is a model kit that Kate and I put together, and we did some fun painting and lighting of it, and it's a lot of fun. Star Destroyer.
@@ -1412,7 +1412,7 @@ On this week's episode of Brad and Will Made a Tech Pod, we talked about Wi-Fi.
 Yeah,
 
 [00:38:40] Will:  
-all the whole history, how why Wi-Fi is important, and like, can you remember the time without Wi-Fi?
+All the whole history, how why Wi-Fi is important, and like, can you remember the time without Wi-Fi?
 
 [00:38:46] Adam:  
 Lamarr's - Hedy Lamarr's contribution.

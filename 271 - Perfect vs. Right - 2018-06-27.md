@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:33] Kishore:  
-and I'm Kishore.
+And I'm Kishore.
 
 [00:00:34] Norm:  
 We got a special guest this week.
@@ -26,7 +26,7 @@ Kishore Hari.
 Hello,
 
 [00:00:38] Norm:  
-contributor of Tested, co-host of our other podcast. This is only a test, and also you have your own podcast too, Inquiring Minds. With Indre.
+Contributor of Tested, co-host of our other podcast. This is only a test, and also you have your own podcast too, Inquiring Minds. With Indre.
 
 [00:00:44] Kishore:  
 I do. I talk about science all the time. I don't understand this format where you guys only talk for about like 30 minutes. I'm used to like four hours or
@@ -77,13 +77,13 @@ I'm sure they're characters too.
 They do, significantly. One of them reminds me a lot of Jamie, but only because
 
 [00:02:07] Kishore:  
-the mustache.
+The mustache.
 
 [00:02:07] Adam:  
 No, because he's very recalcitrant and does not want to do the thing you expect to be done, and that is a very that is a key personality trait of Jamie's. Yeah. If you give Jamie a range of parameters, he's always going to go, " Well, what's the upside down and backwards version of this? What is the way no one's looking at this? How could I do this in a way that has never been tried before? Even just to say a joke, yeah. So this young man reminds me very much of that,
 
 [00:02:39] Norm:  
-and that's not something necessarily that he did for camera. It was the behind the scenes operating procedure that made what he did.
+And that's not something necessarily that he did for camera. It was the behind the scenes operating procedure that made what he did.
 
 [00:02:47] Adam:  
 It's one of the algorithms he runs that makes him such a great engineer.
@@ -164,7 +164,7 @@ The even the first six of those you could say are like seminal films in
 Completely.
 
 [00:06:25] Norm:  
-pop culture history. And like if you were if you're the culmination of the films you watched, then you maybe like you could replicate you just by inserting those films and into the pot that makes a person up.
+Pop culture history. And like if you were if you're the culmination of the films you watched, then you maybe like you could replicate you just by inserting those films and into the pot that makes a person up.
 
 [00:06:38] Adam:  
 So I remember seeing Raiders and the credits are rolling in Raiders, and I'm there 14. I'm just like. My life is different now. This movie has happened to me, and my cousin turned to me and he went, " Well, for your eyes only is still the best movie this summer." And at 14, I remember saying, " I have no idea what you're talking about. We just, we just went through something really important, and you're denying its importance."
@@ -182,13 +182,13 @@ It was delightful. Also, I tell you, I had this thought watching Raiders. I have
 I had never seen Raiders in a theater,
 
 [00:07:18] Adam:  
-so I kept on thinking, " Wow, we're already at this part." That was the thing I kept on happening in my. Oh, we're already at this part.
+So I kept on thinking, " Wow, we're already at this part." That was the thing I kept on happening in my. Oh, we're already at this part.
 
 [00:07:24] Norm:  
 It moves. It, yeah, really moves
 
 [00:07:25] Adam:  
-as well as I know that movie. I'm always surprised how quickly they reach the well of.
+As well as I know that movie. I'm always surprised how quickly they reach the well of.
 
 [00:07:29] Kishore:  
 So let's see if Adam actually knows this fact.
@@ -200,25 +200,25 @@ Oh my god! Okay, wait, hold on. So we're going to set it up. There are three thi
 You won't be like the rainbow stripes of a DLP projector. once you know it’s there,
 
 [00:07:56] Norm:  
-then you move your eye. You can't move your eyes. You move your dart your eyes left and right, and you are seeing
+Then you move your eye. You can't move your eyes. You move your dart your eyes left and right, and you are seeing
 
 [00:08:02] Kishore:  
-the sound of glass shattering in your head will happen.
+The sound of glass shattering in your head will happen.
 
 [00:08:05] Norm:  
 Yeah,
 
 [00:08:05] Kishore:  
-when you hear these,
+When you hear these,
 
 [00:08:06] Norm:  
-the first one it's a simple a stunt thing, right? Like a there's one scene where I think in Raiders, Indy's on the front of the car, and he's like dangling the hood of the car, and you can very clearly see he's sitting on a chair.
+The first one it's a simple a stunt thing, right? Like a there's one scene where I think in Raiders, Indy's on the front of the car, and he's like dangling the hood of the car, and you can very clearly see he's sitting on a chair.
 
 [00:08:20] Adam:  
 Oh,
 
 [00:08:21] Norm:  
-that's a simple stunt thing. Of course, they had to do that.
+That's a simple stunt thing. Of course, they had to do that.
 
 [00:08:23] Kishore:  
 Right, right, In.
@@ -233,7 +233,7 @@ In the film, it goes by pretty quick.
 Yeah,
 
 [00:08:25] Kishore:  
-you wouldn't notice it.
+You wouldn't notice it.
 
 [00:08:27] Adam:  
 Yep. Okay.
@@ -296,10 +296,10 @@ Now the third one is a genuine like character change development. So when you fi
 Right,
 
 [00:09:51] Norm:  
-she's in the bar, right, and you see that that beautiful shot of the shadow of Indiana Jones walking through the doors, right. What is she doing at that moment? She's stressed,
+She's in the bar, right, and you see that that beautiful shot of the shadow of Indiana Jones walking through the doors, right. What is she doing at that moment? She's stressed,
 
 [00:10:04] Kishore:  
-isn't she? Like polishing glasses behind the bar.
+Isn't she? Like polishing glasses behind the bar.
 
 [00:10:07] Adam:  
 Yeah, she's picking up the glasses.
@@ -311,7 +311,7 @@ Right, and then she does something like she puts them to her head.
 She goes like this, and then throws one,
 
 [00:10:14] Norm:  
-something like that. Yeah. Right, right, and in your in, like you said, she's polishing glasses. The question that came up on the internet was, " What is she actually holding? "
+Something like that. Yeah. Right, right, and in your in, like you said, she's polishing glasses. The question that came up on the internet was, " What is she actually holding? "
 
 [00:10:22] Adam:  
 Right.
@@ -326,19 +326,19 @@ She's not.
 She's not, and in the script they pulled up the shooting script, and it's written out that what she's holding, and it's a scene that they never shot or they cut out, is that she went out and grabbed two snowballs, and held the snowballs to her head
 
 [00:10:39] Adam:  
-because she was. Oh,
+Because she was. Oh,
 
 [00:10:42] Norm:  
 As for relief! Yeah,
 
 [00:10:43] Adam:  
-because she was drinking so much.
+Because she was drinking so much.
 
 [00:10:44] Norm:  
 Yeah, yeah, yeah. Wow,
 
 [00:10:46] Adam:  
-snowballs!
+Snowballs!
 
 [00:10:47] Norm:  
 Snowballs! And now you can't unsee that because in the stills, I went by frame. You can see clearly they are snowballs.
@@ -413,7 +413,7 @@ Hey, you stay inside from about like noon to six, and then luckily New York is a
 It lacks sleep. It doesn't sleep. There's some phrase.
 
 [00:12:18] Kishore:  
-some phrase.
+Some phrase.
 
 [00:12:22] Adam:  
 The thing that's great about hot summer New York is, as Kishore says, after the sun goes down, walking for hundreds of blocks while chatting and talking and grabbing pizza and coffee and drinks and whatever. That is.
@@ -437,7 +437,7 @@ I'll be there with a you know a pregnant wife, so our mobility may be a little b
 Maybe walk, well, yes,
 
 [00:12:47] Norm:  
-but the pizza there will be pizza.
+But the pizza there will be pizza.
 
 [00:12:49] Kishore:  
 There will be pizza for sure.
@@ -482,10 +482,10 @@ The model is. Is shocking.
 It's the one where they in at the World's Fair. It was called, I think it was called the Futurama. It's and it's an animated miniature, and
 
 [00:13:49] Adam:  
-it's effectively a scale miniature. I can't remember what scale,
+It's effectively a scale miniature. I can't remember what scale,
 
 [00:13:53] Norm:  
-but you rode over it. Well, was in the World's Fair. You like you were on it. It was a ride,
+But you rode over it. Well, was in the World's Fair. You like you were on it. It was a ride,
 
 [00:14:00] Adam:  
 Right?
@@ -500,7 +500,7 @@ This is now in the round. I can walk around it, but it's a scale model of all of
 Oh,
 
 [00:14:09] Adam:  
-and it is a tradition from what I remember that when architects finish a new building in Manhattan, they have a scale model made and they always send it to the model so it can be installed.
+And it is a tradition from what I remember that when architects finish a new building in Manhattan, they have a scale model made and they always send it to the model so it can be installed.
 
 [00:14:23] Kishore:  
 Do they actually put them in?
@@ -533,7 +533,7 @@ Random tangent. We got recommendations because I talk about model trains and new
 Oh, wow.
 
 [00:15:04] Norm:  
-cityscape with airports and everything's lit up, and it all moves. And these tiny organic cities are yeah. I want to see more of those.
+Cityscape with airports and everything's lit up, and it all moves. And these tiny organic cities are yeah. I want to see more of those.
 
 [00:15:12] Adam:  
 Yeah.
@@ -545,10 +545,10 @@ I got a recommendation for cloister.
 Yeah, the cloisters are really beautiful. Absolutely,
 
 [00:15:19] Norm:  
-it's like a church grounds and museum, medieval museum
+It's like a church grounds and museum, medieval museum
 
 [00:15:22] Adam:  
-at the north end of Manhattan. Absolutely beautiful. That famous unicorn tapestry that you if you grew up in New York, the unicorn tapestry is like part of your youth because it was just everywhere, and it's up there at the cloisters.
+At the north end of Manhattan. Absolutely beautiful. That famous unicorn tapestry that you if you grew up in New York, the unicorn tapestry is like part of your youth because it was just everywhere, and it's up there at the cloisters.
 
 [00:15:36] Norm:  
 Hmm.
@@ -581,7 +581,7 @@ Empire State Building is wonderful.
 It's wonderful
 
 [00:15:53] Kishore:  
-because it's like both from the architecture of it all, but just also just like standing in line and riding the elevator. There's something like that's just entirely a throwback about the entire experience.
+Because it's like both from the architecture of it all, but just also just like standing in line and riding the elevator. There's something like that's just entirely a throwback about the entire experience.
 
 [00:16:06] Norm:  
 It wasn't on my list.
@@ -605,7 +605,7 @@ I can't remember. It might actually be a pass now, but Manhattan Henge is right 
 Yes.
 
 [00:16:31] Adam:  
-in alignment with the east-west streets, so that you can see. Yeah.
+In alignment with the east-west streets, so that you can see. Yeah.
 
 [00:16:36] Norm:  
 Oh, I will have to take photos of other people taking photos doing that. The behind the scene Instagram scenes.
@@ -626,7 +626,7 @@ I've only been told not to be told much about it.
 There's nothing to be told about it,
 
 [00:17:03] Norm:  
-but I want to have expectations set in that it's not a traditional magic show.
+But I want to have expectations set in that it's not a traditional magic show.
 
 [00:17:08] Adam:  
 It is almost an anti-magic show.
@@ -677,10 +677,10 @@ Yeah, it's very small. It's it is. You're absolutely right. The show is a crucib
 Yeah, it's closing in August, so
 
 [00:19:48] Adam:  
-it is. It's such a singular, beautiful document as a performance. I mean, it's really. I can't gush enough about it. Well, I'm given to hyperbole,
+It is. It's such a singular, beautiful document as a performance. I mean, it's really. I can't gush enough about it. Well, I'm given to hyperbole,
 
 [00:20:02] Norm:  
-and without going, we're not going to go into the specifics. I'm going to see it in like two days, but yeah,
+And without going, we're not going to go into the specifics. I'm going to see it in like two days, but yeah,
 
 [00:20:08] Adam:  
 You got to text me after.
@@ -698,16 +698,16 @@ And the thing about Frank Oz is that Frank Oz has always performed. The beginnin
 And that's also an interesting thing because unrelated to that show, last night I watched another magic show. This is a
 
 [00:21:13] Adam:  
-excuse me,
+Excuse me,
 
 [00:21:13] Norm:  
-sorry, no worries. It's a magic show that's on Netflix right now. A magician named Derren Brown.
+Sorry, no worries. It's a magic show that's on Netflix right now. A magician named Derren Brown.
 
 [00:21:20] Adam:  
 Derren Brown,
 
 [00:21:20] Norm:  
-he's a
+He's a
 
 [00:21:21] Adam:  
 British magician,
@@ -767,13 +767,13 @@ Right?
 Which that's powerful,
 
 [00:25:58] Kishore:  
-which I think is totally powerful. I think the one and this is going to be a mild spoiler for those who haven't seen it is he does this bit with a woman where he smashes a light bulb and then eats it,
+Which I think is totally powerful. I think the one and this is going to be a mild spoiler for those who haven't seen it is he does this bit with a woman where he smashes a light bulb and then eats it,
 
 [00:26:12] Adam:  
 Right,
 
 [00:26:12] Kishore:  
-and then convinces a woman across the table from him, who's from the audience, to eat it as well, and she is full palpably of fear as you would be if you're trying to eat a glass bulb, and walks her through it so carefully and sweetly, but really what he's doing is having her believe that she can do this thing while establishing some safety around her, and I think that's what was magical. It wasn't the trick itself; I've seen that trick before, but it was the story around it, which was you can do amazing things if you believe. But the people that peddle that to you as a story are oftentimes not in it for your best interest.
+And then convinces a woman across the table from him, who's from the audience, to eat it as well, and she is full palpably of fear as you would be if you're trying to eat a glass bulb, and walks her through it so carefully and sweetly, but really what he's doing is having her believe that she can do this thing while establishing some safety around her, and I think that's what was magical. It wasn't the trick itself; I've seen that trick before, but it was the story around it, which was you can do amazing things if you believe. But the people that peddle that to you as a story are oftentimes not in it for your best interest.
 
 [00:26:57] Adam:  
 That is totally true, and I really appreciate Derren Brown being part of a long legacy from James Randi and Penn and Teller, and a lot of other amazing magicians who are clear that these are tricks. But there's a thing about what you're describing that is something I realized about magicians that is also became clear to me why I would never be a good magician, and it is that a magician doing a trick well involves taking an audience member, whether it's a close-up magic or a full audience, and holding them in a slightly uncomfortable place. Because something unexplainable is going to happen, and that's that is inherently a slightly dangerous place. I always think of it like the bodyguard holding Michael Douglas out over the driving range shelf in the movie Black Rain. It's like the magician's holding you in this slightly unsafe space, but they're holding onto you really tight, and they're managing your attention and the narrative that you are receiving and remembering in order to give you this experience that they would love. They would love to be fooled, as Julia Sweeney says, " Magic is all atheists have left in the world." And I, as a the type of pleaser and cooperator that I am, I don't feel comfortable holding people in that space. I don't feel comfortable lying to them in order to create this experience.
@@ -797,7 +797,7 @@ I can't wait to see it.
 In and of itself, also, Yeah.
 
 [00:29:44] Kishore:  
-don't let us build it up too much for you. Yeah. My one piece of advice for you for that show is take it seriously before you show.
+Don't let us build it up too much for you. Yeah. My one piece of advice for you for that show is take it seriously before you show.
 
 [00:29:50] Adam:  
 Yeah, absolutely.
@@ -809,7 +809,7 @@ And text us afterwards.
 I am. Yeah,
 
 [00:29:54] Kishore:  
-please text us. I texted Adam right after.
+Please text us. I texted Adam right after.
 
 [00:29:57] Adam:  
 I was like, dude, I am still my wife and I are still burning our way through Mad Men, which remains so shockingly great, just incredible.
@@ -881,13 +881,13 @@ Yeah, absolutely.
 Didn't the original just go sell at auction?
 
 [00:33:57] Norm:  
-as a Jedi one?
+As a Jedi one?
 
 [00:33:58] Kishore:  
 Oh, the Jedi one. Yeah,
 
 [00:34:00] Norm:  
-and we're not sure.
+And we're not sure.
 
 [00:34:01] Adam:  
 We're not sure it wasn't bought by a friend of ours.
@@ -974,10 +974,10 @@ Right, exactly,
 Exactly. 35 pounds. Wow, that's gonna be the weight limit. The whole thing
 
 [00:38:21] Adam:  
-for a carry-on
+For a carry-on
 
 [00:38:22] Norm:  
-for your carry-on.
+For your carry-on.
 
 [00:38:23] Adam:  
 Yeah, I'm not sure how this is gonna go. I look. The last time I transported a prop replica that was surpassingly important to me by plane, they lost it for four days.
@@ -995,7 +995,7 @@ Thankfully, 35 pounds, a little more difficult,
 A little more difficult to lose.
 
 [00:38:51] Norm:  
-worth putting a GPS tracker on that. Maybe.
+Worth putting a GPS tracker on that. Maybe.
 
 [00:38:53] Adam:  
 Well, that's yeah. I have been known to do that in the past. Anything else to talk about on the side?
@@ -1010,7 +1010,7 @@ We are!
 If we'll be bringing
 
 [00:39:08] Kishore:  
-not like in the park, they're you're requesting people.
+Not like in the park, they're you're requesting people.
 
 [00:39:11] Norm:  
 Yeah. Well, you know.

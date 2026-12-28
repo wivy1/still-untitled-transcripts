@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Will:  
 I'm not the one licking the dagger for the reference today.
@@ -77,7 +77,7 @@ That's what I think. That's what I have feel like I've learned watching him go.
 I um,
 
 [00:01:38] Adam:  
-but we're jumping right into it.
+But we're jumping right into it.
 
 [00:01:39] Will:  
 Well, so that that it's funny you mentioned that because that's the same feeling I had. We did a you did a series of boxes in like 2013 or 2014, probably where you we you made just just
@@ -128,7 +128,7 @@ For example, when you were at ILM, time was the valuable resource, and you guys 
 To be sure,
 
 [00:03:11] Will:  
-and that definitely is carried over to your current style of building. I think
+And that definitely is carried over to your current style of building. I think
 
 [00:03:15] Adam:  
 Yes. But we're ignoring the most important thing that happened this week.
@@ -137,7 +137,7 @@ Yes. But we're ignoring the most important thing that happened this week.
 Okay,
 
 [00:03:15] Adam:  
-which is that Terry Gross said my name.
+Which is that Terry Gross said my name.
 
 [00:03:24] Will:  
 I listened to the interview this morning on the way in here. Gina said as I was leaving the house. Oh, by the way, Adam was on Terry Gross yesterday. I was like, wait, what? How did you not lead with this?
@@ -170,16 +170,16 @@ Yeah,
 Yeah. And a producer on her show interviewed me about MythBusters Junior in a wide ranging interview that's up on FreshAir dot com. You can go listen to it
 
 [00:04:02] Will:  
-in your favorite podcast app
+In your favorite podcast app
 
 [00:04:03] Adam:  
-or your favorite on your favorite. On your favorite podcast app,
+Or your favorite on your favorite. On your favorite podcast app,
 
 [00:04:07] Will:  
 Codpass app is a different thing,
 
 [00:04:09] Adam:  
-and it was a lovely interview. I'm really happy with how it came out. I went over here to KQED offices in Potrero Hill to record it, and we spent about I don't know the better part of an hour, maybe 55 minutes, and they cut it into that like 28 minute, 26 minute piece.
+And it was a lovely interview. I'm really happy with how it came out. I went over here to KQED offices in Potrero Hill to record it, and we spent about I don't know the better part of an hour, maybe 55 minutes, and they cut it into that like 28 minute, 26 minute piece.
 
 [00:04:24] Norm:  
 It's really interesting for radio shows how the behind the scenes because I know like Simone did TED Radio Hour, and that one is a different type of conversation because it also splices in from her TED talk,
@@ -191,7 +191,7 @@ Right?
 And sometimes you know everyone does a different style. The you record the picking up the phone. Does it make? Is it like dialing a person, or is it supposed to be like the in studio formal interview? And this is more that
 
 [00:04:49] Adam:  
-this was very much that, and very much look, Fresh Air is a it's a terrific machine for interviewing people and diving deep. And so in this one, the questions they asked were probing. The research they've done was extensive. That's always a real delight when you're Talking to someone who's done a deep amount of homework. Not that I mind. I mean it's all just like it's all just talking about yourself, right? So it's not like this bandwidth is a fairly narrow one.
+This was very much that, and very much look, Fresh Air is a it's a terrific machine for interviewing people and diving deep. And so in this one, the questions they asked were probing. The research they've done was extensive. That's always a real delight when you're Talking to someone who's done a deep amount of homework. Not that I mind. I mean it's all just like it's all just talking about yourself, right? So it's not like this bandwidth is a fairly narrow one.
 
 [00:05:18] Will:  
 But it's fun, like having heard a lot of people interview you over the years. Like it's fun when they ask questions that are both new questions or new brand new questions or questions that approach from a different angle than you've ever heard before.
@@ -269,7 +269,7 @@ Do you want to say from beginning to end? And it's not okay to stop.
 No, in general, no, and it's fine to stop. Oh, Julie and I both we're stoppers. We pause to talk about what's going on. We converse. We criticize. We
 
 [00:08:46] Norm:  
-but you wouldn't feel bummed out, or you would feel bummed out if something happened. You like, oh, we can't finish the last 30 minutes of the movie, or you commit.
+But you wouldn't feel bummed out, or you would feel bummed out if something happened. You like, oh, we can't finish the last 30 minutes of the movie, or you commit.
 
 [00:08:53] Adam:  
 No, no, no, no. We certainly leave the last 30. I mean, so yeah, totally, we're fine about stopping. So we so yeah, it's comfortingly excellent movies from the past.
@@ -284,7 +284,7 @@ So like a couple months ago, I watched Out of Sight.
 That is a fantastic film,
 
 [00:09:07] Adam:  
-dude. It is a perfect movie.
+Dude. It is a perfect movie.
 
 [00:09:08] Will:  
 It's aged really well too.
@@ -308,7 +308,7 @@ Yeah, no, it's bizarre. So we watch Casino Royale with Daniel Craig and Eva Gree
 And that is one I think where it drags a little bit toward the end. It's much stronger in the first two thirds than I think in the last third. Once they get to them on vacation in Venice,
 
 [00:09:51] Adam:  
-and you know what, I will point out to you. I think I might have agreed with you in the abstract, but that whole vacation in Venice to the denouement of her betrayal - spoilers.
+And you know what, I will point out to you. I think I might have agreed with you in the abstract, but that whole vacation in Venice to the denouement of her betrayal - spoilers.
 
 [00:10:04] Will:  
 10-year-old movie.
@@ -332,7 +332,7 @@ Again, again, the movie's better than I remembered. And Max Mads Mikkelsen, who 
 I no doubt
 
 [00:10:40] Norm:  
-when he says the thing, nothing sinister, and he like he's bleeding from the eye. That's the perfect Bond villain.
+When he says the thing, nothing sinister, and he like he's bleeding from the eye. That's the perfect Bond villain.
 
 [00:10:48] Adam:  
 So good
@@ -350,7 +350,7 @@ Yeah.
 Which drives me crazy, but
 
 [00:11:08] Will:  
-sometimes, sometimes coincidence.
+Sometimes, sometimes coincidence.
 
 [00:11:09] Adam:  
 This is a Pixar axiom. It's okay to use a coincidence to get your hero into trouble. It is not okay to use a coincidence to get them out of trouble.
@@ -371,10 +371,10 @@ I get that, and I'm fully up with Issa Rae playing the lucky one in Deadpool two
 Yeah,
 
 [00:11:30] Norm:  
-not Zoe, Zazie, Zazie Beetz. Is
+Not Zoe, Zazie, Zazie Beetz. Is
 
 [00:11:33] Adam:  
-oh okay? I'm getting. I didn't see the movie. I only saw the trailer, so I'm going off of limited information.
+Oh okay? I'm getting. I didn't see the movie. I only saw the trailer, so I'm going off of limited information.
 
 [00:11:39] Will:  
 Rob Delaney has a really good part in that movie.
@@ -401,7 +401,7 @@ I've never read or I've never engaged with any of that.
 Oh, okay. So first of all, the books are very readable, and there's three written by the original author post mortem, sorry, published post mortem, and they're. I'm sorry to say this. They're terrible books. I mean, they're good. They're trashy, trashy pulpy books. Yeah, with like the number of coincidences that help Lisbeth Salander get out of trouble. It's so myriad and exhausting. It's
 
 [00:12:29] Norm:  
-ridiculous. It's written as a book where every chapter end is a cliffhanger.
+Ridiculous. It's written as a book where every chapter end is a cliffhanger.
 
 [00:12:34] Adam:  
 Yeah, totally. But the movies are great. [unclear: The new me replaced the]
@@ -434,7 +434,7 @@ Hold on is she the robot?
 Luv
 
 [00:13:11] Will:  
-the hologram?
+The hologram?
 
 [00:13:16] Norm:  
 No, no, no,
@@ -482,10 +482,10 @@ But I mean, yeah, so it's a 25 year old film, right? And after that. They're in 
 Yeah,
 
 [00:15:52] Adam:  
-correct me if I'm wrong, podcast listeners, but I seem to remember a video explicating that Demme. Really explored this technique more than most other directors have had in the past of putting the audience. So there's this point at which the conversations go from side conversations where the characters are looking off camera to being shunk, and that the important parts of the conversation happen while the characters
+Correct me if I'm wrong, podcast listeners, but I seem to remember a video explicating that Demme. Really explored this technique more than most other directors have had in the past of putting the audience. So there's this point at which the conversations go from side conversations where the characters are looking off camera to being shunk, and that the important parts of the conversation happen while the characters
 
 [00:16:17] Will:  
-are. And are they spiking the camera? Are they like looking just to the left or just to the right?
+Are. And are they spiking the camera? Are they like looking just to the left or just to the right?
 
 [00:16:19] Adam:  
 No, they're looking directly down the barrel.
@@ -512,7 +512,7 @@ It's it's again it's an education in in pacing and drama. And at this point, the
 It's pretty lightweight compared to modern modern psychological horror,
 
 [00:17:17] Norm:  
-but it's been riffed on so much that our awareness of it all. And he's not even in that film that much.
+But it's been riffed on so much that our awareness of it all. And he's not even in that film that much.
 
 [00:17:21] Adam:  
 Apparently, he and Jodie Foster only ever saw each other through that plexiglass.
@@ -530,7 +530,7 @@ Comfort movies.
 Gina, Gina, and I have been going through Academy Award Nom movies the last couple of weeks
 
 [00:17:39] Adam:  
-for this year.
+For this year.
 
 [00:17:39] Will:  
 For this year,
@@ -545,7 +545,7 @@ And watched a simple favor.
 Yes,
 
 [00:17:44] Will:  
-the it's
+The it's
 
 [00:17:44] Norm:  
 Paul Feig.
@@ -566,16 +566,16 @@ What is the premise?
 So it's like,
 
 [00:17:54] Norm:  
-they sold it as Paul Feig's dark movie, and he did Bridesmaids. He did the Ghost, Last Ghostbusters film, and It's spy, I think. Yes, and I think this one's also co-written by is is it Gillian Flynn? Is it the Gone Girl writer?
+They sold it as Paul Feig's dark movie, and he did Bridesmaids. He did the Ghost, Last Ghostbusters film, and It's spy, I think. Yes, and I think this one's also co-written by is is it Gillian Flynn? Is it the Gone Girl writer?
 
 [00:18:09] Will:  
 I want to say. I want to say it's based on a book, maybe. I don't know, but
 
 [00:18:12] Norm:  
-in that vein, it has it's a
+In that vein, it has it's a
 
 [00:18:14] Will:  
-it's a dark comedy
+It's a dark comedy
 
 [00:18:15] Norm:  
 dark comedy Gone Girl.
@@ -587,10 +587,10 @@ It's about a woman who is deeply self centered who asks her friend to pick up he
 The roles are delicious,
 
 [00:18:27] Will:  
-and it is about characterizations. It reminds me a little bit of what was the Nicole Kidman movie where she was a weather the weather girl. Is it the weather
+And it is about characterizations. It reminds me a little bit of what was the Nicole Kidman movie where she was a weather the weather girl. Is it the weather
 
 [00:18:36] Adam:  
-to die for?
+To die for?
 
 [00:18:37] Will:  
 To die for. It's a little bit like there is a little bit of a media commentary there.
@@ -602,7 +602,7 @@ Is that correct? Is that Gus Van Sant film?
 I'd have to look. I think it is. Maybe
 
 [00:18:45] Norm:  
-who? What did they get nominated for?
+Who? What did they get nominated for?
 
 [00:18:47] Will:  
 I can't remember. It's screenplay or something. I don't know. Gina wanted to watch it, and it was on our list.
@@ -611,7 +611,7 @@ I can't remember. It's screenplay or something. I don't know. Gina wanted to wat
 Okay, if all the Academy Award nominated films
 
 [00:18:53] Will:  
-well, so a lot of them aren't available so much yet. So
+Well, so a lot of them aren't available so much yet. So
 
 [00:18:53] Norm:  
 Yeah, that it's a good one.
@@ -632,7 +632,7 @@ It's hilarious.
 It is very, very funny, and
 
 [00:19:08] Norm:  
-in a dry way.
+In a dry way.
 
 [00:19:08] Will:  
 Very, very grim.
@@ -695,10 +695,10 @@ Yeah, it is a dark Groundhog Day, and it's much deeper than that.
 Okay,
 
 [00:19:50] Adam:  
-like it goes to other places. I was talking to Tested’s own [unclear: Kaylo / Kelo] yesterday on the phone, and she was pointing out that Natasha Lyonne's character is basically a man. Like she has all these male. When you watch it, you'll see she has all these male attributes. She drinks too much. She sleeps around. Like you could easily portray
+Like it goes to other places. I was talking to Tested’s own [unclear: Kaylo / Kelo] yesterday on the phone, and she was pointing out that Natasha Lyonne's character is basically a man. Like she has all these male. When you watch it, you'll see she has all these male attributes. She drinks too much. She sleeps around. Like you could easily portray
 
 [00:20:19] Will:  
-traditionally male. Yeah,
+Traditionally male. Yeah,
 
 [00:20:20] Adam:  
 yeah, in a traditional like drama comedy, because this is funny and it's really dark and it's really philosophical. It's fantastic. I'm really enjoying the spit out of it, and I still have three episodes to go.
@@ -710,7 +710,7 @@ When Ben Ackers here a couple episodes ago, we talked about one of his recommend
 Yes, yes, yes,
 
 [00:20:34] Norm:  
-and I watched the first two episodes. It is fantastic.
+And I watched the first two episodes. It is fantastic.
 
 [00:20:43] Will:  
 It's really good.
@@ -740,7 +740,7 @@ It's very fast paced, very funny.
 They're short too. It's like 20 minutes, 22
 
 [00:21:05] Norm:  
-hour.
+Hour.
 
 [00:21:06] Adam:  
 How many? It's an hour long. Oh,
@@ -755,7 +755,7 @@ Eight episodes. Yeah. Okay.
 Really, really good. You mentioned comfort movies. My comfort movies are not great movies. I put on comfort comfort movies are the bad movies in the series, that otherwise are great series. So, for example,
 
 [00:21:22] Will:  
-been watching a lot of Thor two: The Dark World.
+Been watching a lot of Thor two: The Dark World.
 
 [00:21:24] Norm:  
 Yes.
@@ -833,13 +833,13 @@ I enjoyed it when I saw it in the theaters. I and I. I haven't watched it since,
 I've watched pieces of it. It was on a hotel. It was in a hotel recently. I mean, recently was like within the last year and a half. And I watched pieces of it, and it's still. I mean,
 
 [00:23:21] Norm:  
-great moments of tension.
+Great moments of tension.
 
 [00:23:21] Adam:  
 Yeah,
 
 [00:23:21] Norm:  
-the Tim Robbins scene.
+The Tim Robbins scene.
 
 [00:23:23] Adam:  
 That Tim Robbins stuff is really disturbing.
@@ -902,13 +902,13 @@ But why why would you want to choose that one? Is it
 No? It's not that I want to choose that one. Really, the correct exercise, and this is one I've had trouble coming up with, which would be. A premise that's great and super poorly executed. Yeah, that’s what I think we’re really talking about.
 
 [00:26:50] Will:  
-like the thing that I miss are
+Like the thing that I miss are
 
 [00:26:51] Adam:  
-an unfulfilled
+An unfulfilled
 
 [00:26:52] Will:  
-premise the '50s giant ant insect movies, right? Like something like that.
+Premise the '50s giant ant insect movies, right? Like something like that.
 
 [00:26:52] Adam:  
 Yeah,
@@ -926,7 +926,7 @@ Is that the one with the Thanos as?
 Yes, yeah,
 
 [00:27:28] Norm:  
-perfect casting.
+Perfect casting.
 
 [00:27:29] Will:  
 Yeah, very good.
@@ -944,7 +944,7 @@ And but so going back to the first film, I remember a friend of mine saying, " O
 I don't dislike the first movie,
 
 [00:27:57] Adam:  
-so I don't. I find it okay, but not incredible. Like I don't. I didn't care as much about the characters as I wanted to.
+So I don't. I find it okay, but not incredible. Like I don't. I didn't care as much about the characters as I wanted to.
 
 [00:28:05] Will:  
 The second one was the one that I like. It's been a really long time since I've seen anything.
@@ -1016,10 +1016,10 @@ That's exciting.
 Yeah, soft reboot,
 
 [00:29:09] Will:  
-meaning yeah, they’re going to continue.
+Meaning yeah, they’re going to continue.
 
 [00:29:11] Norm:  
-in universe.
+In universe.
 
 [00:29:12] Will:  
 Yeah,
@@ -1034,7 +1034,7 @@ I still wish they had made the Lord Miller crossover 21 Jump Street one.
 Yeah,
 
 [00:29:19] Will:  
-where the 21 Jump Street guys get promoted to be Men in Black on the third movie.
+Where the 21 Jump Street guys get promoted to be Men in Black on the third movie.
 
 [00:29:23] Adam:  
 Oh, really?
@@ -1058,7 +1058,7 @@ Yeah,
 Right. The fan theory
 
 [00:29:36] Will:  
-that Kevin McAllister goes up to be Jigsaw.
+That Kevin McAllister goes up to be Jigsaw.
 
 [00:29:36] Adam:  
 Yeah,
@@ -1070,7 +1070,7 @@ Yeah. Why not
 Boots? You should do it,
 
 [00:29:41] Norm:  
-but what is the bad movie?
+But what is the bad movie?
 
 [00:29:43] Will:  
 We're not letting you have a dagger while during the podcast anymore. You're going to stab yourself in the leg in a minute. it's only a matter of time. You're making me very nervous.
@@ -1106,7 +1106,7 @@ It's so good.
 I never went. Not so good. It's
 
 [00:30:08] Will:  
-not so good. Okay, so the David Brin short story is very, very good.
+Not so good. Okay, so the David Brin short story is very, very good.
 
 [00:30:11] Adam:  
 It's not a short story. It's a full novel.
@@ -1142,7 +1142,7 @@ A guy named Ford Lincoln Mercury.
 Look, Ford Prefect is one of the greatest characters in modern fiction. So,
 
 [00:30:39] Norm:  
-but you're right. The Postman had a lot of potential. That that kind of post-apocalypse, what it takes to rebuild. The idea of America, yeah, in that world.
+But you're right. The Postman had a lot of potential. That that kind of post-apocalypse, what it takes to rebuild. The idea of America, yeah, in that world.
 
 [00:30:46] Adam:  
 So it's interesting that as we're thinking of unfulfilled premises, we keep thinking of these giant films that were science fiction with films, right? So inherently difficult to make if the film, the original failed. I think that like if we really want to indulge in this exercise, and I'm not saying that we're ready to do this, but it's worth talking about. If we really want to indulge in this exercise, we should look for films like small dramas with unfulfilled premises because those would be much easier to remake.
@@ -1172,7 +1172,7 @@ Yeah. Yeah. Yeah. This is consulting.
 Hey, you started talking about comfort movies and watching Casino Royale, which is the first of the
 
 [00:31:35] Adam:  
-first of the rebooted Bond films starring Daniel Craig.
+First of the rebooted Bond films starring Daniel Craig.
 
 [00:31:37] Norm:  
 Daniel Craig, which is directed by Martin Campbell, who directed Goldeneye, so he did the first.
@@ -1199,7 +1199,7 @@ Yeah.
 Actually,
 
 [00:32:04] Adam:  
-better than. I'm sorry, but if you did a showdown watching those two back to back, you'd choose Casino Royale.
+Better than. I'm sorry, but if you did a showdown watching those two back to back, you'd choose Casino Royale.
 
 [00:32:10] Will:  
 But you have to put them in the context of their time.
@@ -1220,7 +1220,7 @@ Yeah.
 And he bridged it beautifully. The production design,
 
 [00:32:32] Will:  
-there's character development, the whole thing.
+There's character development, the whole thing.
 
 [00:32:34] Norm:  
 Yes, it's the one he falls in love.
@@ -1271,7 +1271,7 @@ He did Sunshine as well.
 I've never seen
 
 [00:33:17] Will:  
-it's the first two thirds are great. That's the popular. That's the common wisdom.
+It's the first two thirds are great. That's the popular. That's the common wisdom.
 
 [00:33:21] Adam:  
 That's what I hear.
@@ -1313,7 +1313,7 @@ which is the greatest. I was just watching the trailer this morning while you we
 Yeah,
 
 [00:34:04] Will:  
-it's Last Man on Earth.
+It's Last Man on Earth.
 
 [00:34:05] Norm:  
 No, it's a science fiction story ostensibly where the conceit is this aspiring artist, struggling musician, wakes up in the world where no one remembers and knows about the Beatles, and then takes and accidentally takes credit for.
@@ -1328,7 +1328,7 @@ Well, he struggles with it. It seems like in the trailer,
 It seems like he has a moral dilemma. It seems like he has a moral dilemma early that's resolved relatively quickly. Yes,
 
 [00:34:29] Adam:  
-we don't know. We don't know how this plays out.
+We don't know. We don't know how this plays out.
 
 [00:34:31] Norm:  
 But it is wish fulfillment. In it's everyone has had this kind of fantasy.
@@ -1379,7 +1379,7 @@ totally true. Speaking of music, a couple things happened. The Super Bowl happen
 Oh gosh, yeah,
 
 [00:36:01] Adam:  
-and not that that was significant to me because I didn't watch the game, but as part of all of the folderol about who was going to play the halftime show,
+And not that that was significant to me because I didn't watch the game, but as part of all of the folderol about who was going to play the halftime show,
 
 [00:36:13] Will:  
 Yeah.
@@ -1406,16 +1406,16 @@ There's the Prince performance at Bob Dylan's. 25th anniversary
 Oh, really?
 
 [00:36:50] Will:  
-concert in Madison Square Garden. I think it's 25th. It's the one. It's the one that closes with like Kris Kristofferson and Eric Clapton and a bunch of old guys playing. It doesn't matter.
+Concert in Madison Square Garden. I think it's 25th. It's the one. It's the one that closes with like Kris Kristofferson and Eric Clapton and a bunch of old guys playing. It doesn't matter.
 
 [00:36:59] Adam:  
 Yeah,
 
 [00:37:00] Will:  
-he does a he plays at that and it is astounding. Like it's just
+He does a he plays at that and it is astounding. Like it's just
 
 [00:37:04] Adam:  
-amazing.
+Amazing.
 
 [00:37:04] Will:  
 And he's like it's like in '93 or '92 or something probably. So
@@ -1433,7 +1433,7 @@ Watch him on the Super Bowl. There's like you know trap doors opening up in the 
 Oh yeah,
 
 [00:37:19] Adam:  
-everything works. I also watched behind the scenes about that Super Bowl. It's like literally water pouring into all their equipment and there's no malfunctions. But the moment the performance is over, everything stops working.
+Everything works. I also watched behind the scenes about that Super Bowl. It's like literally water pouring into all their equipment and there's no malfunctions. But the moment the performance is over, everything stops working.
 
 [00:37:37] Will:  
 So I have a friend who is a producer for that show,
@@ -1451,7 +1451,7 @@ Is there a documentary about the production of that?
 I don’t. Like that would be a great oral
 
 [00:37:56] Adam:  
-history behind the scenes. It's about 30 minutes long of it that I just watched on YouTube.
+History behind the scenes. It's about 30 minutes long of it that I just watched on YouTube.
 
 [00:37:56] Will:  
 Okay.
@@ -1484,10 +1484,10 @@ Isn't it coming up in like a week?
 Oh, yeah. The fact that they're not putting the fucking cinematography, editing, and
 
 [00:38:57] Adam:  
-not quite, and not quite,
+Not quite, and not quite,
 
 [00:38:59] Will:  
-they're doing it during commercials.
+They're doing it during commercials.
 
 [00:39:00] Adam:  
 They're doing those during commercials, but they are going to cut them down and put them into the regular broadcast. This is what they that.
@@ -1526,7 +1526,7 @@ But I mean. I would always want to watch Roger Deakins finally getting his Oscar
 If they, yeah, if Roger Deakins got his Oscar this year and they cut the acceptance speech down,
 
 [00:39:56] Adam:  
-dude, I get very stabby right away.
+Dude, I get very stabby right away.
 
 [00:40:01] Norm:  
 I think they're gonna. I mean, I can only imagine they're cutting it down the same way that they show a montage for the technical awards.
@@ -1565,7 +1565,7 @@ Yeah. At least they're not doing those new commercial inserts. Have you seen thi
 I haven't seen that.
 
 [00:41:10] Norm:  
-and half the screen is a commercial.
+And half the screen is a commercial.
 
 [00:41:10] Adam:  
 I -
@@ -1607,10 +1607,10 @@ Look, like when I want comfort movies, the Marvel section on my Plex server is p
 Winter Soldier. By the way, yeah, if you haven't watched Winter Soldier, it's amazing. If you haven't watched it again in a while,
 
 [00:41:56] Will:  
-it's really good. Still,
+It's really good. Still,
 
 [00:41:57] Adam:  
-still perfect.
+Still perfect.
 
 [00:41:58] Will:  
 Yeah. Anyway.
@@ -1667,7 +1667,7 @@ Yeah. So
 I’ve been behind a paywall up till now.
 
 [00:42:32] Norm:  
-fourth or fifth episode. So hope you enjoyed that, and we'll have some other stuff.
+Fourth or fifth episode. So hope you enjoyed that, and we'll have some other stuff.
 
 [00:42:37] Adam:  
 I'm actually finally fixing the armor this morning.
@@ -1679,10 +1679,10 @@ Oh, cool.
 It's been a year. It's been a year. It's
 
 [00:42:44] Will:  
-kind of. I mean, anyway,
+Kind of. I mean, anyway,
 
 [00:42:46] Adam:  
-it's been a no. It's been a year and a half. That was the summer of '17.
+It's been a no. It's been a year and a half. That was the summer of '17.
 
 [00:42:48] Norm:  
 2017. Yes, but it's been a year since you used it in the short film.
@@ -1715,7 +1715,7 @@ Okay.
 For a future episode,
 
 [00:43:26] Adam:  
-it's a powerful illusion, but it's an illusion nonetheless.
+It's a powerful illusion, but it's an illusion nonetheless.
 
 [00:43:29] Will:  
 See you all next week. Thanks, guys.

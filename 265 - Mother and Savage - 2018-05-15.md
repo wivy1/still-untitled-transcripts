@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:35] Karen Savage:  
-and I'm a mother.
+And I'm a mother.
 
 [00:00:38] Adam:  
 Ladies and gentlemen, regular, except on a long timescale, Tested contributor, Karen Savage, my mom.
@@ -56,7 +56,7 @@ He really does, and he looks so. And the food there is wonderful.
 Yeah,
 
 [00:01:30] Karen Savage:  
-wonderful indeed.
+Wonderful indeed.
 
 [00:01:32] Norm:  
 Awesome, awesome, and I hear that you're a listener of the podcast too.
@@ -143,10 +143,10 @@ Sorry, another Anne Lamott quote raises in my head where she talks about pumping
 Both of you have gone through this process, and we're in the process of going through it. But naming,
 
 [00:05:36] Adam:  
-naming,
+Naming,
 
 [00:05:36] Norm:  
-how do you come up with the name?
+How do you come up with the name?
 
 [00:05:38] Adam:  
 How did you come up with my name?
@@ -155,7 +155,7 @@ How did you come up with my name?
 Well,
 
 [00:05:40] Adam:  
-this is not an origin story that I know.
+This is not an origin story that I know.
 
 [00:05:43] Karen Savage:  
 But we talked about a lot of different names, and I think it was one we both liked. And your middle name is Whitney, so your name is Adam Whitney Savage. We just thought that had a beautiful ring to it, that you could do anything you wanted with that name. Your father's first name was Whitney. He was called Lee, but his name first name was Whitney. And your grandfather - his father's grandfather was Whitney.
@@ -170,7 +170,7 @@ Yes.
 Ah, okay.
 
 [00:06:04] Karen Savage:  
-so it's a long family name, but we just thought Adam was a great name, and I hadn't heard hardly anybody who named their child that, and I was felt so happy. And when you were about four, I was out in Washington Square Park, and I said Adam, and five little boys turned around.
+So it's a long family name, but we just thought Adam was a great name, and I hadn't heard hardly anybody who named their child that, and I was felt so happy. And when you were about four, I was out in Washington Square Park, and I said Adam, and five little boys turned around.
 
 [00:06:19] Adam:  
 Oh. It was a popular name. I hate it when I choose a name. I, we, Julie and I labored for, we, not weeks, but at least days on what to name our second dog, who ended up being named Maggie, only to discover at the end of that year that it was the most popular dog name that year.
@@ -185,7 +185,7 @@ Ah, yeah. So this, you know, when the boys were born in '99, it seemed like ever
 Really,
 
 [00:07:44] Adam:  
-we realized we polled each other and realized neither of us wanted to hear anybody else's opinion. Yeah, we were both completely aligned. Like we don't care what anyone thinks, and we don't want to hear what anyone thinks, and we don't even want a conversational aspect where they go, " Have you decided?" And you go, " Yeah, but we're not telling." Well, I really like the name Logan, and none of that. We didn't want to, We didn't want that conversation one bit. So. The second we realized that we chose both names for the boys within a matter of days, and we didn't know whether they were two boys or two girls, so we chose a boy name and we chose a girl name, and we had a backup second boy name. And when they turned out to be both boys, boop, we went with those. We told everyone.
+We realized we polled each other and realized neither of us wanted to hear anybody else's opinion. Yeah, we were both completely aligned. Like we don't care what anyone thinks, and we don't want to hear what anyone thinks, and we don't even want a conversational aspect where they go, " Have you decided?" And you go, " Yeah, but we're not telling." Well, I really like the name Logan, and none of that. We didn't want to, We didn't want that conversation one bit. So. The second we realized that we chose both names for the boys within a matter of days, and we didn't know whether they were two boys or two girls, so we chose a boy name and we chose a girl name, and we had a backup second boy name. And when they turned out to be both boys, boop, we went with those. We told everyone.
 
 [00:08:28] Karen Savage:  
 What was the girl name?
@@ -212,7 +212,7 @@ That's totally bizarre. I mean, like that's completely amazing. That that's clea
 We do,
 
 [00:09:25] Adam:  
-and we need to arrange that as soon as possible.
+And we need to arrange that as soon as possible.
 
 [00:09:30] Norm:  
 Oh, I feel like this is an opportunity to learn about Adam as a kid, but I am also I don't know if I want to dive in that.
@@ -314,7 +314,7 @@ We've never had Adam so flustered on the podcast before. This is amazing.
 I one of the things that you know as knowing me that I love to do is to entertain and throw parties, and that was absolutely something that I grew up with. And my parents cooked so much. Nowadays, a six burner stove is pretty regular for someone who's serious about cooking. But I grew up with an eight burner stove, and because such a thing was not available in the '60s and the '70s, what my what you did was you bought two identical stoves and put them next to each other,
 
 [00:14:54] Karen Savage:  
-two four burners.
+Two four burners.
 
 [00:14:55] Adam:  
 So you had two ovens and eight burners in order to cook large meals for large groups of people.
@@ -329,7 +329,7 @@ What an interesting question. I obviously just hoped that he would feel fulfille
 Get out of your way.
 
 [00:16:44] Karen Savage:  
-and you'll find a way to make your life work around it.
+And you'll find a way to make your life work around it.
 
 [00:16:47] Adam:  
 And I mean, even extending beyond to our extended families of uncles and cousins and everything, there there's not a lot of rigorous. A path striking like there's a lot of different ways that people achieved their careers, and so all around me were different examples of radically different ways to go about it.
@@ -380,7 +380,7 @@ Absolutely
 Yes
 
 [00:18:58] Adam:  
-every single weekend, and then that was my first job was working as a page and book sorter at the library, which, if you want to know what the good, sexy books are, is the best way to figure out.
+Every single weekend, and then that was my first job was working as a page and book sorter at the library, which, if you want to know what the good, sexy books are, is the best way to figure out.
 
 [00:19:12] Norm:  
 In the vein of rebellion, what were the ways in which Adam rebelled? I want to hear about that.
@@ -410,7 +410,7 @@ Yeah, completely. All of that stuff goes on, and I go nothing. And there's this 
 Well,
 
 [00:20:24] Adam:  
-so I I rebelled in secret. I if I did things like steal road signs, I hid them. If I snuck out at night, I usually snuck back long before it was possible for me to get caught, and I was able to do that a lot. What else did I do? I was a lonely kid. I've spent a lot. So in Tarrytown, where I grew up, it's right on the edge of the Rockefeller Estate, and what is also a blend between the Rockefeller Estate and a New York State parkland, and there's thousands of acres of it. I mean, it's really amazing. I spent weekend after weekend just wandering through those woods, alone by myself, following the Pocantico River up, and then hopping out on the highway and hitchhiking back to Tarrytown.
+So I I rebelled in secret. I if I did things like steal road signs, I hid them. If I snuck out at night, I usually snuck back long before it was possible for me to get caught, and I was able to do that a lot. What else did I do? I was a lonely kid. I've spent a lot. So in Tarrytown, where I grew up, it's right on the edge of the Rockefeller Estate, and what is also a blend between the Rockefeller Estate and a New York State parkland, and there's thousands of acres of it. I mean, it's really amazing. I spent weekend after weekend just wandering through those woods, alone by myself, following the Pocantico River up, and then hopping out on the highway and hitchhiking back to Tarrytown.
 
 [00:21:09] Karen Savage:  
 We did a lot of sort of family hiking too.
@@ -419,7 +419,7 @@ We did a lot of sort of family hiking too.
 We did. We did
 
 [00:21:11] Karen Savage:  
-a lot of family walking around there, and also family trips. It seems to me I remember we used to go jump in the car and go someplace.
+A lot of family walking around there, and also family trips. It seems to me I remember we used to go jump in the car and go someplace.
 
 [00:21:19] Adam:  
 A lot of driving because it used to take six hours to get to Cape Cod.
@@ -434,7 +434,7 @@ I mean, it was a hell of a trudge, and I remember lots of fighting with my siste
 Well, we had a Volkswagen bus back in the '60s and '70s, and in those days, of course, there were no car seats, so we'd be on a long trip, and the children would be running up and down the aisle in the VW bus. I mean, now people would just faint,
 
 [00:21:48] Adam:  
-and we were smoking.
+And we were smoking.
 
 [00:21:49] Karen Savage:  
 Oh, my God.
@@ -536,7 +536,7 @@ Oh, yes.
 So if you're in Bay Area, you can go to MakerFaire.com. Please come see us in San Mateo. Adam will be there on Sunday,
 
 [00:30:20] Adam:  
-giving my Sunday sermon.
+Giving my Sunday sermon.
 
 [00:30:21] Norm:  
 Absolutely. And if you're there throughout the San Mateo Fairgrounds, please say hi. We'd love to see you there. But until then, we'll see you next week.

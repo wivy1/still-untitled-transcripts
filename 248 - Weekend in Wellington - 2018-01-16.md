@@ -89,10 +89,10 @@ Well, we you guys arrived last week to do some pre-pro for what we're working on
 Yeah,
 
 [00:02:43] Joey:  
-we got to fly
+We got to fly
 
 [00:02:44] Adam:  
-that sink in
+That sink in
 
 [00:02:45] Joey:  
 and be chased by World War One airplanes.
@@ -113,7 +113,7 @@ No, they were very experienced pilots piloting these, but this plane was, correc
 Uh huh.
 
 [00:03:48] Norm:  
-to the specifications, and the only currently flying one of this model. So the back seat, which is a beautiful, beautiful seat.
+To the specifications, and the only currently flying one of this model. So the back seat, which is a beautiful, beautiful seat.
 
 [00:03:57] Adam:  
 Again, every last thing in this plane is built perfectly to the specs of the 1,000 blueprints that it that were developed in Britain in 1916, 1915 to make this thing, and every bit of it is like a jewel of plywood and hardwood and cables and canvas and
@@ -155,7 +155,7 @@ And the rear seat, which we were in, had a non-functioning but articulating mode
 Yeah,
 
 [00:04:53] Norm:  
-that we could actually manipulate, and maneuver.
+That we could actually manipulate, and maneuver.
 
 [00:04:56] Adam:  
 It was built at Weta.
@@ -164,7 +164,7 @@ It was built at Weta.
 Yep,
 
 [00:04:58] Adam:  
-it was good and sturdy. looked really real.
+It was good and sturdy. looked really real.
 
 [00:05:00] Norm:  
 Yeah, the trigger did not work, but when you're in there, we were encouraged to see if we could stand up and point at you know at the Pilot chasing us.
@@ -197,7 +197,7 @@ So for our viewpoint on the ground, you took off, and then they get that other p
 No, we really did,
 
 [00:06:10] Joey:  
-and then we see him go up in the clouds, and then just come drop down on you, which was amazing to watch.
+And then we see him go up in the clouds, and then just come drop down on you, which was amazing to watch.
 
 [00:06:15] Adam:  
 So it also really brings home. And I just finished Hugh Seg, Hugh Sebag Montefiore's book on the Somme battle of World War One, called Into the Breach, which is riveting and like every other book about World War One, horrifying. But it really brings it home how primitive the airplane was. Less than like 12 years old when World War One is happening, and this is a brand new technology. And you're in these things made of wood and paper. It feels like, and when you see how close the German plane can get, you're like, " How did anybody survive this?"
@@ -230,7 +230,7 @@ Anyone who's seen the King Kong movie he directed, he is one of the pilots. His 
 Yeah,
 
 [00:08:56] Norm:  
-and we I think we took off on, we landed on grass.
+And we I think we took off on, we landed on grass.
 
 [00:09:01] Adam:  
 Yeah, we took off on grass.
@@ -281,7 +281,7 @@ So we are spending this week here because you are going on tour in Australia.
 Yes,
 
 [00:10:20] Norm:  
-next week.
+Next week.
 
 [00:10:20] Adam:  
 Yeah,
@@ -290,7 +290,7 @@ Yeah,
 Really funny
 
 [00:10:22] Adam:  
-with Brain Candy Live with Michael Stevens. We're doing five cities in Australia, and I'm really looking forward to that. And as long as I was coming down under, I figured let's make an extra trip to Wellington.
+With Brain Candy Live with Michael Stevens. We're doing five cities in Australia, and I'm really looking forward to that. And as long as I was coming down under, I figured let's make an extra trip to Wellington.
 
 [00:10:32] Norm:  
 And I know for many people in the states, Australians and New Zealanders get piled and grouped in one pile.
@@ -308,10 +308,10 @@ Very different. They speak about each other very differently, even how they part
 Yeah, it's well over 100 people here, spread across the departments that we typically have covered on Tested in terms of sculpting mold making, casting. But these are big, big departments working on multiple projects at once,
 
 [00:11:28] Adam:  
-with large amounts of output required at high degrees of perfection. You know, if they're they're working on some a whole bunch of weapons downstairs, there are stunt weapons, background weapons, foreground weapons, hero weapons, all being finished in different degrees of perfection. Yeah, it's a humming machine,
+With large amounts of output required at high degrees of perfection. You know, if they're they're working on some a whole bunch of weapons downstairs, there are stunt weapons, background weapons, foreground weapons, hero weapons, all being finished in different degrees of perfection. Yeah, it's a humming machine,
 
 [00:11:46] Norm:  
-and it's not one giant warehouse. Some shops are we've seen in LA are just very big empty spaces. Here it's
+And it's not one giant warehouse. Some shops are we've seen in LA are just very big empty spaces. Here it's
 
 [00:11:53] Adam:  
 [unclear: kind of a rabbit warren / kind of. It’s a rabbit warren / kind of, it’s a rabbit warren].
@@ -326,7 +326,7 @@ It feels very much to me like Industrial Light Magic back when I first got there
 Ah,
 
 [00:12:01] Adam:  
-when I first got there in 1998, the model shop was larger than it ever would be again. In my tenure at ILM,
+When I first got there in 1998, the model shop was larger than it ever would be again. In my tenure at ILM,
 
 [00:12:09] Joey:  
 And you guys were just cranking out the prequels, right? Those were
@@ -344,7 +344,7 @@ It seems like the leadership here is really good on thinking that way,
 Yeah.
 
 [00:12:58] Joey:  
-thinking forward while you know maintaining an artist's environment that's kind of this utopia, almost.
+Thinking forward while you know maintaining an artist's environment that's kind of this utopia, almost.
 
 [00:13:03] Adam:  
 Well, and we're only talking about Weta Workshop right now, not Weta Digital, which is a whole another department of hundreds of people also here in Wellington,
@@ -371,13 +371,13 @@ And they're also one of the few shops that document. Everything meticulously. If
 Mm hmm.
 
 [00:14:18] Norm:  
-and the costumes they did most recently, Thor Ragnarok. There was a piece on that, but like they have a photo studio and video team here that are constantly archiving work.
+And the costumes they did most recently, Thor Ragnarok. There was a piece on that, but like they have a photo studio and video team here that are constantly archiving work.
 
 [00:14:28] Joey:  
 Full time, yeah.
 
 [00:14:30] Adam:  
-in addition to the documenting is also part of the fact that Richard, like many of our favorite people, is a high functioning hoarder. They don't throw anything out. So we're working on this thing for our project here this week, and like we needed a horn, like a devil horn, but not quite a devil horn. And they have bins full of them from movies going back decades. You know of all different kinds. So they don't throw everything anything out. So they have this tremendous library to draw from in order to work on these projects.
+In addition to the documenting is also part of the fact that Richard, like many of our favorite people, is a high functioning hoarder. They don't throw anything out. So we're working on this thing for our project here this week, and like we needed a horn, like a devil horn, but not quite a devil horn. And they have bins full of them from movies going back decades. You know of all different kinds. So they don't throw everything anything out. So they have this tremendous library to draw from in order to work on these projects.
 
 [00:15:01] Norm:  
 And the walls here are it really is like a place of creativity.
@@ -386,7 +386,7 @@ And the walls here are it really is like a place of creativity.
 Overwhelming,
 
 [00:15:04] Norm:  
-like just. You line with you know it feels like the whole thing is like a version of the cave, right? Where you have workshop and creative space, and except that sprawling in like a rabbit hole, it's kind of breathtaking.
+Like just. You line with you know it feels like the whole thing is like a version of the cave, right? Where you have workshop and creative space, and except that sprawling in like a rabbit hole, it's kind of breathtaking.
 
 [00:15:22] Adam:  
 Also, just overall, how Wellington is a magnificently beautiful city. I just I really really love it here. This is my third time staying here. It's the longest time I'll have been here. We're staying for 10 days. You guys for 12 days, and I just feel so at home here.
@@ -401,7 +401,7 @@ It's been sunny for the last couple of days.
 We're hopefully going to be able to visit an exhibit you didn't get to see last time at Te Papa, which is one of their museums here, National Museums, and there's an exhibit called " The Scale of Our War,"
 
 [00:15:59] Adam:  
-which we saw one piece of here in the shop last time we were here in 2016. But I still haven't seen the full size exhibit, and I cannot wait.
+Which we saw one piece of here in the shop last time we were here in 2016. But I still haven't seen the full size exhibit, and I cannot wait.
 
 [00:16:07] Norm:  
 Yeah. Yeah,
@@ -431,7 +431,7 @@ No, no, Bigger than that, right?
 No, no, no, less than that. I think it's. I. But I actually can’t call them
 
 [00:16:43] Norm:  
-many scale larger than human size dioramas of these scenes.
+Many scale larger than human size dioramas of these scenes.
 
 [00:16:48] Adam:  
 You might be right, they're four times bigger.
@@ -443,7 +443,7 @@ But it's not just those centerpieces; it's also the accompanying storytelling.
 Yeah, Those are kind of nodes, like if you think of it as this pathway of like the story, and then this central like node or beat or pivot point to where you now enter a new part of this World War One story,
 
 [00:17:03] Adam:  
-and it's well, and that's what I mean. That's sort of the subject of what we're doing here this week. This entire place, Weta, Weta Digital, Peter, Richard. This is an engine for storytelling, an engine for making movies, making television shows, making props and pieces and costumes, making exhibits. They take, they make exhibits that they take all over the world. They work with our friend Greg Broadmore on the Dr. Grordbort’s, Dr. Grordbort’s exhibits. And it's just, it's so lovely to be in a place that pays such deep attention to that.
+And it's well, and that's what I mean. That's sort of the subject of what we're doing here this week. This entire place, Weta, Weta Digital, Peter, Richard. This is an engine for storytelling, an engine for making movies, making television shows, making props and pieces and costumes, making exhibits. They take, they make exhibits that they take all over the world. They work with our friend Greg Broadmore on the Dr. Grordbort’s, Dr. Grordbort’s exhibits. And it's just, it's so lovely to be in a place that pays such deep attention to that.
 
 [00:17:37] Norm:  
 Yeah. What else are you hoping to do in the next while you're here in Australia?
@@ -470,7 +470,7 @@ Well, it's funny we did a spoiler cast last week of Shape of Water, and I got a 
 So, Shape of Water is not out international?
 
 [00:19:06] Norm:  
-not out like yeah. And some movies are out earlier here than back in the states, and. But it's interesting to see which ones are out, and I got to see all the money in the world, which the
+Not out like yeah. And some movies are out earlier here than back in the states, and. But it's interesting to see which ones are out, and I got to see all the money in the world, which the
 
 [00:19:17] Adam:  
 Ridley Scott film with not Kevin Spacey in it?
@@ -491,7 +491,7 @@ Yeah, just don't listen to any of it and go see it. I also being down here, I'm 
 Yes,
 
 [00:20:08] Adam:  
-and he's got a first movie which I have not seen. I was going to look that up tonight.
+And he's got a first movie which I have not seen. I was going to look that up tonight.
 
 [00:20:14] Norm:  
 He also did Eagle vs Shark. Is that right? Was that him also?
@@ -521,7 +521,7 @@ No, I haven't seen it. My kids keep telling me I'm an idiot.
 You know,
 
 [00:20:31] Adam:  
-it's amazing.
+It's amazing.
 
 [00:20:31] Norm:  
 We got dinner with someone yesterday, a Kiwi who said the humor in Thor was very New Zealand humor.
@@ -551,7 +551,7 @@ She was definitely saying it was unexpected on their part. Like, wow, they found
 Yeah,
 
 [00:21:06] Joey:  
-that's something we usually find funny.
+That's something we usually find funny.
 
 [00:21:08] Norm:  
 Yeah, yeah. Maybe it's the Flight of the Conchords humor. Like we're already kind of accustomed to that humor. Yeah. But the film industry here has its own personality,
@@ -560,7 +560,7 @@ Yeah, yeah. Maybe it's the Flight of the Conchords humor. Like we're already kin
 Yeah.
 
 [00:21:21] Norm:  
-and we're knee deep in it right now.
+And we're knee deep in it right now.
 
 [00:21:25] Adam:  
 And it's great that I love how well received Thor Ragnarok is because we need more weird tangents to our movie industry. We you know better and newer stranger voices always make the debate more interesting. That's just it's just a net good for everybody.
@@ -596,7 +596,7 @@ So, trying to keep in mind that we are also ambassadors of some kind.
 Yes,
 
 [00:22:45] Norm:  
-for the states.
+For the states.
 
 [00:22:48] Adam:  
 Anyway, it's like clearly we've not clearly, but we've been getting our hands dirty here. Everyone has just been rolling out the hospitality, and it's been really exciting. And we cannot wait to start showing you guys what we're what we've done here, which is still going to be a.
@@ -620,7 +620,7 @@ But. As soon as we stop recording, I mean, the things that we can say that we're
 Yeah, his wonderful sculptures of the labyrinth from
 
 [00:23:35] Norm:  
-labyrinth
+Labyrinth
 
 [00:23:35] Adam:  
 From Labyrinth, yes. I was like, what name is this from a labyrinth?
@@ -671,7 +671,7 @@ I was in Peter Lyon's sword shop
 Yes.
 
 [00:25:42] Adam:  
-yesterday, showing him Terry's armor and talking about it. He has a different perspective on it. He is also having. He was a jouster. I didn't know that Peter.
+Yesterday, showing him Terry's armor and talking about it. He has a different perspective on it. He is also having. He was a jouster. I didn't know that Peter.
 
 [00:25:51] Joey:  
 Lyon was a jouster.

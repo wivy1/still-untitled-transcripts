@@ -20,7 +20,7 @@ Norm is out.
 He's having a baby or something. I don't know. Somebody,
 
 [00:00:11] Adam:  
-somebody's family is having a baby, and
+Somebody's family is having a baby, and
 
 [00:00:13] Will:  
 Norm's helping. Norm is present. We hope. Still, nothing to announce yet, as far as we know, as of what is today, Monday afternoon.
@@ -71,7 +71,7 @@ I wouldn't have thought that about you, Adam.
 It saved him with kindness. Okay,
 
 [00:01:06] Will:  
-that's good. It's better.
+That's good. It's better.
 
 [00:01:08] Adam:  
 But then I used to do a fundraising thing called Cocktails in the Cave, and where a person could would bid on them and eight friends, them and seven friends coming here, and we'd mix cocktails and shoot the breeze for a couple of hours.
@@ -98,7 +98,7 @@ That's exactly my thing. I love dead cor- I actually i love live corvids, but if
 It's really funny you say that because the common wisdom. I'm a little younger than you guys, I think. But when I was an undergraduate, I got a biochemistry degree, and my advisor was like, " Hey, what are you gonna do with this? I was like, maybe I'll go to med school. I don't know. Maybe I'll get a master’s. He's like, " Well, look, you have to decide now because if you're gonna go, if you don't bother with a master's, you're just gonna end up sucking pipettes someplace." I was like, " This is incredibly frank advice from a college professor," and I was like, " I really like learning a lot, a little bit about a lot of stuff." He's like, " Well, then don't go into hard science. You need to go go to business school, get an MBA or something like that." What
 
 [00:02:39] Adam:  
-terrible advice!
+Terrible advice!
 
 [00:02:40] Will:  
 And yeah, like his his whole the whole approach of everything I got as an undergraduate was look, you need to figure out what you're gonna do and then devote 30 or 40 years to that and really dig in.
@@ -170,7 +170,7 @@ It turns out that they do this thing called stargazing, where they point their h
 Wow.
 
 [00:06:07] Joe:  
-until they die.
+Until they die.
 
 [00:06:09] Will:  
 Whoa. Wow. So it induces a behavioral change that's sufficient enough to. Kill them.
@@ -227,7 +227,7 @@ YouTube's better.
 Oh,
 
 [00:06:59] Will:  
-of course.
+Of course.
 
 [00:07:00] Joe:  
 So you go to YouTube, and you and so don't type in IBD. Okay.
@@ -236,10 +236,10 @@ So you go to YouTube, and you and so don't type in IBD. Okay.
 Okay,
 
 [00:07:05] Joe:  
-that’s going to get you all kinds of -
+That’s going to get you all kinds of -
 
 [00:07:05] Will:  
-we don't want any IBD videos. No.
+We don't want any IBD videos. No.
 
 [00:07:07] Joe:  
 That's going to get you things that you probably don’t want to see.
@@ -269,10 +269,10 @@ And then there was another one. I remember one distinctly. I'm going to paraphra
 So, so then you send a note to these people, and you're like, Hey, your snake is
 
 [00:08:01] Adam:  
-important
+Important
 
 [00:08:02] Will:  
-for the world. I'm sorry.
+For the world. I'm sorry.
 
 [00:08:03] Adam:  
 What is the etiquette for doing this? You reach out post mortem, or do you say your snake is going to die immediately? Box them up and send them to me.
@@ -320,13 +320,13 @@ But there is no telling that they're all that they're sick or not.
 No, there is no right no rhyme or reason to the dead snakes in this Coleman cooler. Oh boy! Well, we did eventually get real snakes with the real disease, and when you know we did our thing on it, which is virus hunting, so. Our whole shtick in the lab on the infectious disease side is, let's use data to tell us what is wrong with an animal or a human. What
 
 [00:09:24] Adam:  
-does that mean?
+Does that mean?
 
 [00:09:25] Joe:  
 So instead of just kind of guessing, like okay, I think it has the flu, or I think it has adenovirus, or something like this, and you go test for that one thing that you think it's there, we have to discover what's new here. So, in essence, what we do is we just sequence the bejesus out of everything. So sequencing technology, reading the nucleic acid, the DNA, the RNA, the stuff of life, that's gotten really, really cheap. I mean, super cheap. In fact, like
 
 [00:09:50] Will:  
-what is super cheap?
+What is super cheap?
 
 [00:09:52] Joe:  
 The cost has decreased about 50,000 fold in the last 10 years.
@@ -410,7 +410,7 @@ Right.
 Phase one. But
 
 [00:11:30] Joe:  
-we get the Cal Academy down the street.
+We get the Cal Academy down the street.
 
 [00:11:32] Adam:  
 Yeah.
@@ -500,7 +500,7 @@ No, we've looked.
 Okay. And
 
 [00:13:56] Joe:  
-sequenced the bejesus out of cerebral spinal fluid. It's pristine. It's like Evian water.
+Sequenced the bejesus out of cerebral spinal fluid. It's pristine. It's like Evian water.
 
 [00:14:00] Will:  
 Okay.
@@ -569,7 +569,7 @@ Yeah, yeah.
 The reservoir would be something more long,
 
 [00:15:41] Will:  
-further back, more crocodile.
+Further back, more crocodile.
 
 [00:15:43] Joe:  
 But actually, you know, the it could anyway. There's speculation.
@@ -578,7 +578,7 @@ But actually, you know, the it could anyway. There's speculation.
 Okay,
 
 [00:15:47] Joe:  
-we can get that.
+We can get that.
 
 [00:15:48] Will:  
 It's a matter of open open investigation.
@@ -620,7 +620,7 @@ Fascinating.
 It's. I mean, this stuff. Okay, so this all started with a letter from somebody who was worried that their emotional support was going okay. Okay,
 
 [00:16:59] Joe:  
-go on.
+Go on.
 
 [00:17:01] Will:  
 I'm just. It's just interesting to me because like the approach that you're taking here. Like, if I go to the doctor, I'm like, hey, I have a weird rash.
@@ -656,7 +656,7 @@ Well, yeah. So then your approach is instead of looking at the symptom and tryin
 Look at the data.
 
 [00:17:29] Will:  
-what the cause. Yeah. This seems like a much really good approach.
+What the cause. Yeah. This seems like a much really good approach.
 
 [00:17:33] Unknown (Adam or Joe):  
 Hypothesis-free.
@@ -692,7 +692,7 @@ And we shot a few episodes with them with MythBusters, and they're deeply. Inves
 Sound suppression,
 
 [00:18:48] Adam:  
-and they can make Davies sound like everything from Madison Square Garden to a Gregorian church.
+And they can make Davies sound like everything from Madison Square Garden to a Gregorian church.
 
 [00:18:55] Will:  
 The Exploratorium has a has a theater that does that now too, and it's amazing. It's it's you're sitting there, it feels like magic.
@@ -749,7 +749,7 @@ I was there, and there were cockroaches or something. The last time I was in one
 I visited the parasitology lab, and there's a lot of wonderful things over there.
 
 [00:20:43] Will:  
-ticks, ticks galore in there. Yeah, okay, so no, how do you grow?
+Ticks, ticks galore in there. Yeah, okay, so no, how do you grow?
 
 [00:20:48] Joe:  
 So usually you find cells that you can grow it in.
@@ -758,13 +758,13 @@ So usually you find cells that you can grow it in.
 Okay,
 
 [00:20:50] Joe:  
-so what cells? Well, snake cells. So there's a catalog called the ATCC catalog of organisms, and you can, you know, American Type Culture Collection. You open it up and you go to snakes, and it turns out you can buy viper heart cells.
+So what cells? Well, snake cells. So there's a catalog called the ATCC catalog of organisms, and you can, you know, American Type Culture Collection. You open it up and you go to snakes, and it turns out you can buy viper heart cells.
 
 [00:21:03] Will:  
 Oh,
 
 [00:21:03] Joe:  
-which is pretty cool. We bought them just because they're -
+Which is pretty cool. We bought them just because they're -
 
 [00:21:06] Unknown (Adam or Will):  
 One penny.
@@ -791,7 +791,7 @@ Interesting. Again, work the veterinarian network. Called up vets and said, " Lo
 Right, right, right. Oh,
 
 [00:21:31] Adam:  
-fascinating. Right, right, right.
+Fascinating. Right, right, right.
 
 [00:21:32] Will:  
 But the cell otherwise works the same as yeah, well, there's
@@ -809,13 +809,13 @@ We got a call. Vet says, " I'm putting down a boa today. Her name's Juliet, and 
 Okay,
 
 [00:21:52] Joe:  
-now they're from her kidney, so we call them Juliet. Kidney cells, J.K.,
+Now they're from her kidney, so we call them Juliet. Kidney cells, J.K.,
 
 [00:21:57] Adam:  
-which is the new Elvis Costello album,
+Which is the new Elvis Costello album,
 
 [00:22:02] Joe:  
-and so then we put the virus on the J.K. cells, and they grow like crazy. So now we have our supply of pure virus, and so then we talk these folks into U.C. Davis at the vet school over there because they have these special isolation rooms, which we don't have at U.C.S.F. where you can do animal experiments with infectious agents, like that. Literally, the air goes out through incinerators and stuff. So
+And so then we put the virus on the J.K. cells, and they grow like crazy. So now we have our supply of pure virus, and so then we talk these folks into U.C. Davis at the vet school over there because they have these special isolation rooms, which we don't have at U.C.S.F. where you can do animal experiments with infectious agents, like that. Literally, the air goes out through incinerators and stuff. So
 
 [00:22:23] Unknown (Adam or Will):  
 Oh, wow. Right, right, right.
@@ -857,7 +857,7 @@ Ow.
 So it’s like Pulp Fiction,
 
 [00:23:07] Will:  
-straight to the chest. Like you put the marker. He is the hypodermic in the cabinet back there.
+Straight to the chest. Like you put the marker. He is the hypodermic in the cabinet back there.
 
 [00:23:12] Adam:  
 Next time I bring an [unclear snake phrase] to your house, I'll give it a shot.
@@ -869,7 +869,7 @@ Oh, it's better than that though. So you got to anesthetize the snakes. They use
 Yeah,
 
 [00:23:21] Joe:  
-to anesthetize them, but they stop breathing and die.
+To anesthetize them, but they stop breathing and die.
 
 [00:23:25] Will:  
 Oh, that's bad.
@@ -905,25 +905,25 @@ Yeah, it's a one-way road
 Yeah, it’s a one-way path. The
 
 [00:23:57] Joe:  
-hooks all point backwards.
+Hooks all point backwards.
 
 [00:23:58] Will:  
 Yeah,
 
 [00:23:58] Joe:  
-and they get in your flesh. It's going to be bad. That's
+And they get in your flesh. It's going to be bad. That's
 
 [00:24:01] Will:  
-not good. No.
+Not good. No.
 
 [00:24:02] Joe:  
 So one person puts the isofluorane over. The other person has to pump the air to keep the snake alive. And then you got to find the heart. How do you find a heart in a snake that's a tube? Basically,
 
 [00:24:12] Adam:  
-with a thermal camera,
+With a thermal camera,
 
 [00:24:14] Will:  
-stethoscope.
+Stethoscope.
 
 [00:24:15] Joe:  
 I like thermal camera, but those are really expensive.
@@ -968,7 +968,7 @@ So we just have lab coats on.
 Okay,
 
 [00:25:19] Joe:  
-and that's it. And the lab technician is going to do the injection. So lots of other people are holding different parts of the snake. She pulls out the virus in the syringe, and then she turns and she goes flick. You know when you flick the end of the needle to like get the air bubble out.
+And that's it. And the lab technician is going to do the injection. So lots of other people are holding different parts of the snake. She pulls out the virus in the syringe, and then she turns and she goes flick. You know when you flick the end of the needle to like get the air bubble out.
 
 [00:25:36] Will:  
 I that seems bad.
@@ -980,7 +980,7 @@ I almost [unclear: crapped] my pants.
 No, that's cool. Who knows? This is
 
 [00:25:41] Joe:  
-that's she just flicked 1 billion viral particles into the air.
+That's she just flicked 1 billion viral particles into the air.
 
 [00:25:44] Adam:  
 That's the shift between Act One and Act Two of the scariest movie. Yeah, yeah.
@@ -1034,7 +1034,7 @@ Right. You're like, don't be angry. We just injected you with a lethal virus. So
 Yeah, and it turned out so a bunch of the snakes died in the same way that the disease. So
 
 [00:26:33] Will:  
-it can pass the blood barrier and all that.
+It can pass the blood barrier and all that.
 
 [00:26:35] Joe:  
 Oh yeah. No problem. I mean, there was viruses throughout the whole snake.
@@ -1073,7 +1073,7 @@ It's a good place to start looking. Is the association okay? Well, the next kind
 Oh, will it grow in the snake cells? Yeah,
 
 [00:27:22] Joe:  
-because you know the Ebola coat protein in our virus suggests that you could grow Ebola in snakes.
+Because you know the Ebola coat protein in our virus suggests that you could grow Ebola in snakes.
 
 [00:27:27] Will:  
 Every time you say JK, I think you mean just kidding. Just for the record, I
@@ -1103,7 +1103,7 @@ No, Kilo. It's not Kidney. It's
 close though. We've got a friend over at USAMRIID where they have a biosafety level four lab for all that military stuff, and really hyped over the
 
 [00:27:53] Will:  
-idea. Hey, can we have some Ebola?
+Idea. Hey, can we have some Ebola?
 
 [00:27:55] Joe:  
 Well, they're not going to send us any Ebola, but we could send them Juliet Kidney cells to USAMRIID. And they could put Ebola on there and see what happens. Okay, so they did. They did this experiment. They have HeLa cells; those are human cells from Henrietta Lacks. There's a book on that.
@@ -1190,19 +1190,19 @@ So well it's a lengthy process. It turns out that you know, if you really want t
 What happens? So,
 
 [00:30:26] Joe:  
-like you can imagine some of the conference calls. Like, so let's work through fault scenario number five. We come in, and there's a hole in the cage, and the snake is gone.
+Like you can imagine some of the conference calls. Like, so let's work through fault scenario number five. We come in, and there's a hole in the cage, and the snake is gone.
 
 [00:30:34] Will:  
 So now you have an Ebola-infected
 
 [00:30:37] Joe:  
-constrictor in the facility.
+Constrictor in the facility.
 
 [00:30:38] Will:  
 That sounds great. You're
 
 [00:30:40] Adam:  
-a wildly muscular escape artist.
+A wildly muscular escape artist.
 
 [00:30:43] Will:  
 Right. Do the incinerator vents.
@@ -1301,7 +1301,7 @@ I don't have a punchline on this.
 Yeah,
 
 [00:32:00] Joe:  
-but just to be able to do the experiment.
+But just to be able to do the experiment.
 
 [00:32:04] Will:  
 That's pretty rad.
@@ -1367,10 +1367,10 @@ Oh my god!
 Okay, and so I'm thinking this could be ground zero. It'd be really interesting. So we actually got samples from you know certain facilities like this, and including people who worked with such facilities or gave snakes to such facilities and back and forth. And what we discovered is just a huge kingdom of these viruses. Not only that, because they're putting them in close proximity, viruses that probably were on other sides of the world are mixing together in the same pool and
 
 [00:33:36] Adam:  
-forming like
+Forming like
 
 [00:33:37] Joe:  
-co-infecting and forming new ones and reasorting to create totally new combinations of viruses.
+Co-infecting and forming new ones and reasorting to create totally new combinations of viruses.
 
 [00:33:42] Adam:  
 This is terrible.
@@ -1388,13 +1388,13 @@ Hey, so if you're a tested listener and you have snake breeding farm, stop it. I
 Or Test your snakes for IBD, arenavirus, and [unclear: call or cull] the ones - So,
 
 [00:34:05] Will:  
-so then, sorry, Adam.
+So then, sorry, Adam.
 
 [00:34:07] Unknown (Adam, Joe, or Will):  
 No,
 
 [00:34:07] Will:  
-the larger question is, does okay? You figured out what the virus is. You figured out it's related to these other viruses. We know kind of a lot about, but not all all the things that we want to know about them. Obviously,
+The larger question is, does okay? You figured out what the virus is. You figured out it's related to these other viruses. We know kind of a lot about, but not all all the things that we want to know about them. Obviously,
 
 [00:34:17] Joe:  
 Sure.
@@ -1418,25 +1418,25 @@ Use the snakes. Actually, that's a fair point. You could use the snake virus, wh
 Okay,
 
 [00:34:45] Joe:  
-which I think is a good thing.
+Which I think is a good thing.
 
 [00:34:46] Adam:  
 Yeah,
 
 [00:34:46] Joe:  
-and so
+And so
 
 [00:34:48] Adam:  
-we'll agree on that.
+We'll agree on that.
 
 [00:34:48] Joe:  
 So that means it's it's in the in the lab. It's safer to use because you know you're not going to infect yourself. So
 
 [00:34:53] Unknown (Adam or Will):  
-using it as a model,
+Using it as a model,
 
 [00:34:53] Joe:  
-exactly. Yeah, we did the experiment.
+Exactly. Yeah, we did the experiment.
 
 [00:34:57] Will:  
 Yeah, I’m glad I knew this before we signed up for this.
@@ -1481,13 +1481,13 @@ Yeah, they get bigger, a lot bigger. Python's get even larger.
 Yeah,
 
 [00:36:10] Joe:  
-but you know it's it's a you know but it's an example of following your curiosity back to the beginning of this like that's interesting. I'm I'm going to see what causes that. This is why no one would have gone and looked at you know crazy snakes on YouTube.
+But you know it's it's a you know but it's an example of following your curiosity back to the beginning of this like that's interesting. I'm I'm going to see what causes that. This is why no one would have gone and looked at you know crazy snakes on YouTube.
 
 [00:36:21] Will:  
 Yeah,
 
 [00:36:21] Joe:  
-with a normal grant procedure and so on. So having a little flexibility and freedom to pursue your curiosity is really important.
+With a normal grant procedure and so on. So having a little flexibility and freedom to pursue your curiosity is really important.
 
 [00:36:28] Adam:  
 You're basically an established lab who's also a lot like a grad student.
@@ -1520,7 +1520,7 @@ Please.
 All right. So this is
 
 [00:38:49] Adam:  
-why you're here. This is
+Why you're here. This is
 
 [00:38:50] Will:  
 Yeah. Like, look, this is shock radio. This is what we do now.
@@ -1577,10 +1577,10 @@ Yeah, the brain-eating amoeba.
 It is a cousin of the famous brain-eating. So the famous one is called Naegleria, and that's the one little kids get up their nose in warm lakes in the South, right? And then a week later they're dead, right? Balamuthia is the evil cousin of Naegleria, and unlike
 
 [00:41:46] Adam:  
-evil cousin, it is
+Evil cousin, it is
 
 [00:41:48] Joe:  
-because Naegleria at least okay, warm lakes up the nose. I know how to prevent that. No one knows where Balamuthia comes from.
+Because Naegleria at least okay, warm lakes up the nose. I know how to prevent that. No one knows where Balamuthia comes from.
 
 [00:41:54] Adam:  
 They still haven’t isolated it.
@@ -1616,7 +1616,7 @@ You have really good puddles here in the mission. They're all clean.
 When you get a headache, call me.
 
 [00:42:22] Will:  
-single origin water.
+Single origin water.
 
 [00:42:24] Joe:  
 We'll enroll you quick.
@@ -1640,7 +1640,7 @@ How fast it grows?
 Yeah. Well, you can we you can put some brain cells in there and watch them eat the brain cells, and it's
 
 [00:42:45] Adam:  
-in real time.
+In real time.
 
 [00:42:45] Joe:  
 In real time. And they're just super evil looking.
@@ -1697,7 +1697,7 @@ Yeah, yeah.
 We're like House with data
 
 [00:43:33] Adam:  
-using intuition, and someone is always vomiting up blood in the between Acts three and four.
+Using intuition, and someone is always vomiting up blood in the between Acts three and four.
 
 [00:43:39] Joe:  
 Okay, awesome.
@@ -1709,10 +1709,10 @@ Every episode.
 So you ask where the science ends? Well, so in that's a case like, all right, well, we could just close the book there. It's Balamuthia. We can fold it up and go home. But look, there is no medication for this. But what if there's something on the shelf, off the shelf today, like an approved drug? So we set up what's called a high throughput screen. You have basically grow balamuthium in the lab. A lot of trepidation about
 
 [00:44:03] Will:  
-that. Probably no clips on that one. Yeah,
+That. Probably no clips on that one. Yeah,
 
 [00:44:06] Joe:  
-whatever you do, do not pick your nose.
+Whatever you do, do not pick your nose.
 
 [00:44:07] Will:  
 Yeah. God. Hat you? Oh no! The sneeze of doom.
@@ -1763,13 +1763,13 @@ It's always it was always shocking to me the amoeba stuff that like the thing th
 Yeah. If you put that up your nose,
 
 [00:44:58] Will:  
-don't put it. Yeah, don't put it up your nose, kids.
+Don't put it. Yeah, don't put it up your nose, kids.
 
 [00:45:00] Joe:  
 So and another example of this, if I may,
 
 [00:45:03] Adam:  
-please.
+Please.
 
 [00:45:05] Will:  
 The nightmares keep on coming here at Joe's house bars.
@@ -1784,7 +1784,7 @@ Yeah. Happy. Yeah. Exactly. Yeah,
 It's funny. We now and then we get calls from people doing science fiction movies and stuff like that for consults and ask about this idea and a lot of them want to pitch us ideas where a scientist trying to do something actually does something bad that creates something horrible like I am Legends a scientist trying to make a virus to cure cancer accidentally makes zombies
 
 [00:45:33] Will:  
-right
+Right
 
 [00:45:33] Joe:  
 right and my argument there is why why does it have to be the scientist scientist is a good guy isn't curing cancer not a bad thing why are you making a scientist why was that you know nature comes up with some evil shit
@@ -1796,10 +1796,10 @@ Well this is a friend of mine who was in bioengineering at MIT said we were bell
 Yeah yeah nature's got this down they're
 
 [00:46:10] Adam:  
-incredible and
+Incredible and
 
 [00:46:11] Joe:  
-they come up with paths and ways of getting you that are just unbelievable. Well, this leads us to our next case.
+They come up with paths and ways of getting you that are just unbelievable. Well, this leads us to our next case.
 
 [00:46:17] Adam:  
 Yeah.
@@ -1811,7 +1811,7 @@ This guy was a construction worker, immigrated from Nicaragua, works in construc
 Wow,
 
 [00:47:33] Joe:  
-that's what you got to do.
+That's what you got to do.
 
 [00:47:35] Adam:  
 Yeah, yeah, yeah.
@@ -1880,13 +1880,13 @@ So he has thousands and thousands of reads, reads pieces of DNA sequence that ma
 Oh God,
 
 [00:49:04] Adam:  
-pork tapeworms.
+Pork tapeworms.
 
 [00:49:06] Joe:  
 Yeah, it's called Taenia, and that so
 
 [00:49:08] Will:  
-kind of get in that muscle.
+Kind of get in that muscle.
 
 [00:49:09] Joe:  
 Well, let's let's backtrack. How do you get a tapeworm, which everybody thinks about in their gut, in your brain? Do you know?
@@ -1958,7 +1958,7 @@ But this is really a great situation here because you've got good news. There's 
 Yeah.
 
 [00:50:38] Joe:  
-against tapeworm. So it's actually treatable.
+Against tapeworm. So it's actually treatable.
 
 [00:50:40] Will:  
 Well, that's good. Didn’t you -
@@ -1973,7 +1973,7 @@ Oh, you always ask for the good news first.
 You're going to be fine. You'll be cured. Bad news: the worms are actually eating your brain
 
 [00:50:56] Will:  
-right now, even as we speak.
+Right now, even as we speak.
 
 [00:50:57] Joe:  
 As we speak.
@@ -2012,7 +2012,7 @@ and so this whole approach to diagnosis in the future is don't guess.
 Yeah,
 
 [00:51:58] Joe:  
-just actually figure it out from the data, unbiased, hypothesis-free.
+Just actually figure it out from the data, unbiased, hypothesis-free.
 
 [00:52:03] Will:  
 When $1,000 for the to do the genome sequencing seems expensive, until you think about what the other 35 tests that somebody would get.
@@ -2093,7 +2093,7 @@ You should drop into the DRC right now.
 The DRC,
 
 [00:54:04] Joe:  
-forget the permafrost. You want to go and get some new virus?
+Forget the permafrost. You want to go and get some new virus?
 
 [00:54:06] Will:  
 What's the DRC?
@@ -2138,7 +2138,7 @@ What is your latest obsession, Joe?
 So you know this idea of using an unbiased approach, a data-driven approach to capture things - that's great. You live in you know California or the United States, you can send a sample there. I mean, that's well and fine. And it's kind of a you know, it is an expensive test. It's not going to be a cheap diagnostic that can go around the world. But
 
 [00:55:28] Will:  
-like, I had a face rash a few years ago, and we spent $10,000.
+Like, I had a face rash a few years ago, and we spent $10,000.
 
 [00:55:31] Joe:  
 Yeah, okay.
@@ -2192,13 +2192,13 @@ I want to leave the big vision out.
 All right,
 
 [00:56:15] Joe:  
-because I was just about to talk about the big global vision.
+Because I was just about to talk about the big global vision.
 
 [00:56:18] Will:  
 Okay,
 
 [00:56:18] Joe:  
-all right. So the eyeball. All right, so you know, a thing called uveitis, which is inflammation of the eye, is another one of those. Hey, 50% of it, we have no idea what it is. And people, you know, when they lose their vision or have inflammation, they're pissed. I mean, it hurts.
+All right. So the eyeball. All right, so you know, a thing called uveitis, which is inflammation of the eye, is another one of those. Hey, 50% of it, we have no idea what it is. And people, you know, when they lose their vision or have inflammation, they're pissed. I mean, it hurts.
 
 [00:56:31] Will:  
 It's really scary.
@@ -2219,7 +2219,7 @@ Wow.
 And he had a fever. He didn't forget it. And a couple days was gone. Never thought about it again. But then he developed this uveitis in one eye, then the other eye. Some years later. And when he presented, he had asymmetric heterochromia. So,
 
 [00:57:12] Will:  
-so his eyes were different colors.
+So his eyes were different colors.
 
 [00:57:14] Joe:  
 His eyes are different colors.
@@ -2246,7 +2246,7 @@ Exactly. So his iris is degrading over time from chronic inflammation. And so an
 Yeah,
 
 [00:57:36] Joe:  
-you give my number.
+You give my number.
 
 [00:57:37] Will:  
 Hey, I have good news and bad news.
@@ -2357,7 +2357,7 @@ That is fascinating.
 Published it, and so you know,
 
 [00:59:52] Will:  
-crazy.
+Crazy.
 
 [00:59:52] Joe:  
 So this guy, okay, so here's the thing: he got the MMR vaccine when he came to the United States. He's got a normal immune system, so his eyes are doing the experiment you'd never be funded to do.
@@ -2372,7 +2372,7 @@ Let's evolve a virus that could evade the vaccine and the immune system.
 Yeah,
 
 [01:00:07] Joe:  
-and it's going to take about 20 years of constant passaging. We'll evolve something.
+And it's going to take about 20 years of constant passaging. We'll evolve something.
 
 [01:00:11] Will:  
 So what is that like 20,000 generations or millions of generations?
@@ -2423,7 +2423,7 @@ Yeah. Wow. That's cool.
 Really cool. This type of investigation, investigational stuff, I find endlessly fascinating. As you know,
 
 [01:03:27] Joe:  
-why I am in the business too.
+Why I am in the business too.
 
 [01:03:28] Will:  
 Can I ask a dumb DNA question, Joe?
@@ -2435,10 +2435,10 @@ Yeah, sure.
 What do you think about like the commercial DNA sequencing stuff? I mean, there’s been a lot of people talking about that because they caught what the California Strangler guy
 
 [01:03:41] Joe:  
-through Ancestry,
+Through Ancestry,
 
 [01:03:42] Will:  
-yeah, through Ancestry and stuff like is this a good thing? I mean, when I asked my doctor about DNA tests, he's like, " Don't we're good? You know, the 23andMe doesn't provide any actionable information or whatever on
+Yeah, through Ancestry and stuff like is this a good thing? I mean, when I asked my doctor about DNA tests, he's like, " Don't we're good? You know, the 23andMe doesn't provide any actionable information or whatever on
 
 [01:03:54] Adam:  
 Well. Now it turns out that even if you or I, as white, relatively European males, even if we don't get sequenced, so many. Of us have been sequenced, you could find us.

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:03] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:04] Adam:  
 Well, hello everybody.
@@ -68,7 +68,7 @@ Are they swords or books about swords?
 No, it's neither of those. The project that he was playing with is battle bots oriented. Oh,
 
 [00:01:51] Norm:  
-robot swords.
+Robot swords.
 
 [00:01:53] Adam:  
 Robot. There were blades. There was destruction.
@@ -95,7 +95,7 @@ Really?
 Well, no, it's a joke. It's a it's an old British phrase. It's like that like when the bus driver wants to take a vacation, he's got to take the bus somewhere. So it's not really a vacation because he's on the bus. So it's like if I, the MythBusters, goes on a vacation and someone says, " Hey, do you want to push the detonator for this thing to make this thing get destroyed?" And I do, it kind of feels like on my vacation I'm doing my job,
 
 [00:02:27] Will:  
-doing your thing.
+Doing your thing.
 
 [00:02:28] Adam:  
 Not that I mind that because I always love pushing the button and destroying something.
@@ -122,7 +122,7 @@ New York City.
 Yes,
 
 [00:02:47] Adam:  
-dude.
+Dude.
 
 [00:02:47] Will:  
 Yeah,
@@ -176,7 +176,7 @@ There's a lot more Midtown New York than there is Gaslamp District of San Diego.
 Oh, there certainly is. But the fact was that as I was riding my Onewheel around, oh yeah, I meant to mention,
 
 [00:03:26] Will:  
-you took your Onewheel to New York Comic Con.
+You took your Onewheel to New York Comic Con.
 
 [00:03:27] Adam:  
 I did not Onewheel. The lovely folks at Onewheel sent me a loaner.
@@ -287,7 +287,7 @@ Really?
 Would be the best for that kind of
 
 [00:06:32] Adam:  
-so incredible. And because it was raining, just not another human being in sight for 40 minutes, it was transformative.
+So incredible. And because it was raining, just not another human being in sight for 40 minutes, it was transformative.
 
 [00:06:38] Will:  
 Oh, that's so fun!
@@ -299,7 +299,7 @@ I was also brought right back to my original days in New York. So that's the fir
 Yeah,
 
 [00:07:02] Adam:  
-and there's a way in which riding the Onewheel put me slotted me right back into that bicycle trap, riding among traffic, kind of mindset, and it was intoxicating for me. It was lovely. It was like going 30 years, taking a time machine back.
+And there's a way in which riding the Onewheel put me slotted me right back into that bicycle trap, riding among traffic, kind of mindset, and it was intoxicating for me. It was lovely. It was like going 30 years, taking a time machine back.
 
 [00:07:19] Will:  
 When you go to New York, do you ever want to move back? Does it? Do you get those feels?
@@ -428,7 +428,7 @@ All of the armor in this exhibit was used.
 Okay,
 
 [00:11:09] Adam:  
-there's a few pieces that were ceremonial or that were unfinished, but all of Emperor Maximilian's armor. I kept on looking at pieces and going, " Well, certainly that was ceremonial." And he said, " Nope, he went into battle in this.
+There's a few pieces that were ceremonial or that were unfinished, but all of Emperor Maximilian's armor. I kept on looking at pieces and going, " Well, certainly that was ceremonial." And he said, " Nope, he went into battle in this.
 
 [00:11:20] Norm:  
 You could see the swords has the scratches on it, like these." Giant broadswords!
@@ -473,10 +473,10 @@ It's like reactive armor.
 You mount your
 
 [00:12:36] Norm:  
-your jousting
+Your jousting
 
 [00:12:37] Adam:  
-shield on top of that, and if you get hit and it gets a pressure backwards, the clockwork mechanism on the breastplate sends your shield flying high. So clearly, jousting was like pro wrestling, right? It was.
+Shield on top of that, and if you get hit and it gets a pressure backwards, the clockwork mechanism on the breastplate sends your shield flying high. So clearly, jousting was like pro wrestling, right? It was.
 
 [00:12:51] Will:  
 You mean it was all a work?
@@ -530,7 +530,7 @@ Beyond this looks good and that looks good.
 It sounds wonderful, and there's going to be a video. Yes,
 
 [00:14:10] Adam:  
-there's going to be a video, and it's not the last time we're going to visit the Met's collection.
+There's going to be a video, and it's not the last time we're going to visit the Met's collection.
 
 [00:14:13] Will:  
 Okay.
@@ -578,10 +578,10 @@ Yeah.
 I've seen some of their work behind me. I think right now
 
 [00:15:01] Adam:  
-you are
+You are
 
 [00:15:01] Will:  
-yeah behind you.
+Yeah behind you.
 
 [00:15:01] Adam:  
 The Alien spacesuit behind us is their beautiful handiwork. The students of North Bergen, under the tutelage and guidance of Steven Defendini, it's amazing what they're doing. And they were all making Comic Con costumes when we were there.
@@ -593,7 +593,7 @@ Nice.
 Yeah, so they were building. Yeah. We could, did. We covered their builds on a video, walking through, and got to see some of the original Alien set parts. They built an engineer, kind of in one to one scale. Yeah,
 
 [00:15:31] Will:  
-an engineer, like a seated engineer. Oh, oh, yeah, yeah,
+An engineer, like a seated engineer. Oh, oh, yeah, yeah,
 
 [00:15:34] Adam:  
 Yeah.
@@ -605,7 +605,7 @@ Wow.
 The
 
 [00:15:36] Will:  
-out of like paper mache or something.
+Out of like paper mache or something.
 
 [00:15:37] Adam:  
 Yeah, paper mache and pool noodles and wood, and like they built it
@@ -614,7 +614,7 @@ Yeah, paper mache and pool noodles and wood, and like they built it
 Pool noodles.
 
 [00:15:40] Adam:  
-and it was huge. And they looked at it and they were like, " It's not big enough." And they literally doubled its size.
+And it was huge. And they looked at it and they were like, " It's not big enough." And they literally doubled its size.
 
 [00:15:46] Will:  
 Wow.
@@ -638,7 +638,7 @@ He was terrified. And the fact is, he shouldn't have been, and he had no reason 
 I mean, that's the thing. One of the ways that you can understand both the making side and the cultural impact side of something is by recreating it. I mean, you've talked about that a ton. We've talked about how
 
 [00:17:19] Adam:  
-we get things out of our system that way.
+We get things out of our system that way.
 
 [00:17:21] Will:  
 Well, yeah, and how prop making departments are a hotbed of learning how to do a ton with very very little.
@@ -647,7 +647,7 @@ Well, yeah, and how prop making departments are a hotbed of learning how to do a
 Absolutely,
 
 [00:17:27] Will:  
-and like, but the mere act of like a few months ago, I reshot a scene from Toy Story just using the animation stuff that we build just as an exercise internally, so we could see like where we were doing stuff right and where we were doing stuff wrong. And as a result of reshooting the, you're just a toy scene from Toy Story. You are a toy when Woody yells at Buzz outside the gas station. Like it made me appreciate every single aspect of that scene so much more because we'd taken the effort of going through and doing this thing.
+And like, but the mere act of like a few months ago, I reshot a scene from Toy Story just using the animation stuff that we build just as an exercise internally, so we could see like where we were doing stuff right and where we were doing stuff wrong. And as a result of reshooting the, you're just a toy scene from Toy Story. You are a toy when Woody yells at Buzz outside the gas station. Like it made me appreciate every single aspect of that scene so much more because we'd taken the effort of going through and doing this thing.
 
 [00:17:59] Adam:  
 Absolutely, there are few greater exercises than copying as a way of educating the interstices of a work. And Mary Karr, who wrote Liar's Club and Lit and a bunch of other wonderful things, talked about what she does when she has writer's block. She was asked about that, and she said, " Well, I don't really like the term writer's block, but I'll tell you when my work isn't flowing. I sit at my desk and I copy the work of writers I love in longhand."
@@ -695,7 +695,7 @@ I mean, if you think about it, though, would Alien be an R-rated movie today?
 Oh yeah,
 
 [00:19:51] Will:  
-you think
+You think
 
 [00:19:51] Adam:  
 Absolutely.
@@ -704,10 +704,10 @@ Absolutely.
 Chestburster,
 
 [00:19:52] Adam:  
-come on,
+Come on,
 
 [00:19:53] Will:  
-chestburster. I guess. I mean, I guess. I guess what I'm saying is,
+Chestburster. I guess. I mean, I guess. I guess what I'm saying is,
 
 [00:19:55] Adam:  
 You're thinking that television has far more latitude than movies.
@@ -824,7 +824,7 @@ Super inspiring, and the kids. It was great to meet the kids. I had met Steven a
 That's so cool.
 
 [00:22:05] Adam:  
-especially the young actress that played Ripley, who got a scholarship from Ridley Scott to attend the acting conservatory in New York City.
+Especially the young actress that played Ripley, who got a scholarship from Ridley Scott to attend the acting conservatory in New York City.
 
 [00:22:12] Will:  
 Oh, that's so good.
@@ -863,10 +863,10 @@ I did a quiet one with my friend Sacha.
 Oh,
 
 [00:22:32] Adam:  
-she wanted to try out cosplay, and she went as a an early Gerry Anderson character whose name escapes me right now because
+She wanted to try out cosplay, and she went as a an early Gerry Anderson character whose name escapes me right now because
 
 [00:22:44] Norm:  
-it's one of the Thunderbirds.
+It's one of the Thunderbirds.
 
 [00:22:45] Adam:  
 What's that?
@@ -893,13 +893,13 @@ And she went through the whole process of doing cosplay from like hand making th
 That's awesome.
 
 [00:23:20] Adam:  
-and I think it was I did Moonwatcher's face,
+And I think it was I did Moonwatcher's face,
 
 [00:23:22] Will:  
 Okay,
 
 [00:23:22] Adam:  
-with Jack Aubrey's uniform from Master and Commander. So I guess I was the educated ape,
+With Jack Aubrey's uniform from Master and Commander. So I guess I was the educated ape,
 
 [00:23:28] Will:  
 Okay.
@@ -968,7 +968,7 @@ It'll go up tomorrow.
 Oh well, I don't want to spoil it, but there was a part of that costume that is my absolute favorite. That I think was like. Oh no,
 
 [00:25:24] Adam:  
-you can spoil it. Go ahead.
+You can spoil it. Go ahead.
 
 [00:25:25] Will:  
 Okay, so the food,
@@ -977,7 +977,7 @@ Okay, so the food,
 Yeah,
 
 [00:25:27] Will:  
-the food that that Jen and Mel made is like the costume's great. It's amazing. It's wonderful. Yada yada. The food is exceptional.
+The food that that Jen and Mel made is like the costume's great. It's amazing. It's wonderful. Yada yada. The food is exceptional.
 
 [00:25:34] Adam:  
 Yeah,
@@ -992,7 +992,7 @@ It's. I basically showed them. I had sent them to purchase some foam from a matt
 Gorgeous. Yeah,
 
 [00:26:16] Adam:  
-we'll we'll we have pictures of all that stuff.
+We'll we'll we have pictures of all that stuff.
 
 [00:26:18] Norm:  
 Yes, yes,
@@ -1061,7 +1061,7 @@ I went comm-. Everyone should know that I am not going to go commando underneath
 Sorry, I am sorry, I couldn't resist. Yeah, the
 
 [00:29:11] Adam:  
-what's your follow up, Will?
+What's your follow up, Will?
 
 [00:29:13] Will:  
 I got nothing now. I am gone. You had a serious point.
@@ -1142,7 +1142,7 @@ They have food there too.
 Yeah,
 
 [00:30:53] Adam:  
-you stayed in Weehawken. Did you visit the Hamilton?
+You stayed in Weehawken. Did you visit the Hamilton?
 
 [00:30:55] Norm:  
 No, we knew it was up the hill.
@@ -1163,7 +1163,7 @@ Yeah, yeah. And then the day after, you had a series of interviews with some ama
 Oh, my God,
 
 [00:31:12] Norm:  
-some familiar friends of Tested. So Beverly Downen.
+Some familiar friends of Tested. So Beverly Downen.
 
 [00:31:14] Adam:  
 Beverly Downen, Downen Creative.
@@ -1181,7 +1181,7 @@ Okay.
 I'm a reasonable person.
 
 [00:31:50] Will:  
-casual Hela,
+Casual Hela,
 
 [00:31:50] Adam:  
 Yes, casual Hela, and perfect costume with silicone appliques over the cloth costume. But then she had this extra layer of like a pill pattern, like a screen pattern on the fabric, and I'm not used to seeing this. And I said, " Is this a fabric you bought with this texture on? She said, " No, she used a Cricut machine to cut out the pattern out of a semi-gloss iron-on applique."
@@ -1190,7 +1190,7 @@ Yes, casual Hela, and perfect costume with silicone appliques over the cloth cos
 Wow, and then she lined it up,
 
 [00:32:21] Adam:  
-and then she lined it up before sewing the costume together, and got this seriously like movie quality texture look to store bought fabric for her Hela costume. It was perfect.
+And then she lined it up before sewing the costume together, and got this seriously like movie quality texture look to store bought fabric for her Hela costume. It was perfect.
 
 [00:32:33] Will:  
 This is how they do the latex. I mean, with the latex, they just print the. I mean, sorry, with the lycra costumes, they print the patterns on the costume.
@@ -1202,7 +1202,7 @@ In advance. They screen print the patterns in a dimensional ink.
 Yeah,
 
 [00:32:44] Adam:  
-to give the Cordura pattern for like a Captain America costume.
+To give the Cordura pattern for like a Captain America costume.
 
 [00:32:47] Will:  
 Okay.
@@ -1211,22 +1211,22 @@ Okay.
 Um. Yes. So this is Beverly also somebody else that we talked to whose name escapes me right now because there was a bunch of folks did this textured pattern on her helmet on this
 
 [00:33:00] Norm:  
-gold helmet Oh, yes, yes, yes, yes. Regan of Cowboy Crunchies
+Gold helmet Oh, yes, yes, yes, yes. Regan of Cowboy Crunchies
 
 [00:33:04] Adam:  
 Yes Regan was phenomenal Regan and Scone were a couple they cosplayed together as two different characters and Regan's headdress
 
 [00:33:13] Will:  
-this is a Hela headdress or
+This is a Hela headdress or
 
 [00:33:14] Adam:  
-no no no no for a totally different character had layered textures, and what she'd done was she'd cut each layer out of like one millimeter sticky backed craft foam on the Cricut,
+No no no no for a totally different character had layered textures, and what she'd done was she'd cut each layer out of like one millimeter sticky backed craft foam on the Cricut,
 
 [00:33:28] Will:  
 Oh,
 
 [00:33:28] Adam:  
-and then layered them over each other, and then painted them gold, and it was
+And then layered them over each other, and then painted them gold, and it was
 
 [00:33:32] Will:  
 Oh, like scales almost.
@@ -1379,7 +1379,7 @@ We talked about on my other podcast, Brad and Will made a tech pod. We talked ab
 Yeah,
 
 [00:38:41] Norm:  
-everyone I know who has one loves it.
+Everyone I know who has one loves it.
 
 [00:38:43] Adam:  
 Did I ever tell you the time when Traci Des Jardins' hot water heater broke and she wanted to take a bath and she sent me a picture of, I think, three Joule immersion circulators in her bathtub?
@@ -1397,7 +1397,7 @@ My wife went to Target and bought a $ 19 inflatable swimming pool.
 Yep.
 
 [00:39:04] Will:  
-and I just jammed the Joule in there.
+And I just jammed the Joule in there.
 
 [00:39:06] Norm:  
 It's a massive heating elements.

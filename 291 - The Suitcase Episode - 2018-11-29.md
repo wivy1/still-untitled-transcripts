@@ -68,7 +68,7 @@ I hope that was the case as well.
 I hope that's the case everywhere
 
 [00:02:10] Will:  
-at Boston Market. You know.
+At Boston Market. You know.
 
 [00:02:12] Adam:  
 So what did you go get at Boston Market?
@@ -92,7 +92,7 @@ And people were just like, " How?
 This is this
 
 [00:02:47] Norm:  
-is why didn't you make more?" I am like, " Well, why didn't you make a turkey?"
+Is why didn't you make more?" I am like, " Well, why didn't you make a turkey?"
 
 [00:02:49] Adam:  
 This is you could at the very surface chalk this up to American entitlement, but I think it's almost a bit of online over online culture syndrome of like everything comes to me.
@@ -131,16 +131,16 @@ I had to go pick something up there one day, and it's like a prison. You walk in
 You mean like fish, like the fishbone doors,
 
 [00:03:51] Will:  
-the fishbone doors,
+The fishbone doors,
 
 [00:03:51] Adam:  
 Wow.
 
 [00:03:51] Will:  
-and there's metal detectors. Like they scan your stuff. You have to check your phone. I think it looked like there was like lock boxes for personal possessions. And then once you get in, it's just all of the stuff that's for sale at Amazon and all the places that FedEx does fulfillment,
+And there's metal detectors. Like they scan your stuff. You have to check your phone. I think it looked like there was like lock boxes for personal possessions. And then once you get in, it's just all of the stuff that's for sale at Amazon and all the places that FedEx does fulfillment,
 
 [00:04:05] Norm:  
-but like Verizon, Nike they don't have the infrastructure, or they're not going to pay for what Amazon has built up and wholly owned. So they pay logistics companies. They're now $1 billion companies that own nondescript warehouses in places like Tennessee, and that's why when you get FedEx from your phones, they come from Kentucky and
+But like Verizon, Nike they don't have the infrastructure, or they're not going to pay for what Amazon has built up and wholly owned. So they pay logistics companies. They're now $1 billion companies that own nondescript warehouses in places like Tennessee, and that's why when you get FedEx from your phones, they come from Kentucky and
 
 [00:04:24] Will:  
 Sparks, Nevada.
@@ -194,7 +194,7 @@ However, there's some things they just can't pick up, like washers.
 Oh right,
 
 [00:05:58] Norm:  
-because they're flat.
+Because they're flat.
 
 [00:05:59] Adam:  
 They're flat and they have a hole in the middle, and they can't suction them. There's no way they can pick up a washer.
@@ -251,19 +251,19 @@ I. Yeah. Yeah. [unclear: We’ll have to change my kids / Will I have to change 
 I changed your kid's diaper
 
 [00:07:11] Norm:  
-very generously.
+Very generously.
 
 [00:07:11] Will:  
 Yeah,
 
 [00:07:11] Norm:  
-to visit one time.
+To visit one time.
 
 [00:07:11] Will:  
 Yeah,
 
 [00:07:11] Norm:  
-so you could behold the sploosh, as we call it.
+So you could behold the sploosh, as we call it.
 
 [00:07:16] Will:  
 I mean, I was it was I was impressed that the diaper contained it.
@@ -296,7 +296,7 @@ I got peed on a couple of times, but I never.
 So we look at we change and we stare and we say don't don't make it angry. Don't make it angry. We
 
 [00:07:52] Will:  
-you just get right up and get your eye right in it. Yeah. And see if it's twinkling.
+You just get right up and get your eye right in it. Yeah. And see if it's twinkling.
 
 [00:07:57] Norm:  
 And we now our shorthand apologies to geologists is the Richter scale. You know, it is
@@ -317,7 +317,7 @@ Oh, nice because we look for aftershocks.
 Norm, this is
 
 [00:08:12] Norm:  
-you find the happy. Happy place.
+You find the happy. Happy place.
 
 [00:08:14] Will:  
 You're in the horrible beginning of such a great journey. The good news is that you probably won't remember much of this in like six months.
@@ -335,16 +335,16 @@ That lack of dignity is so important. I mean, it's good.
 Yeah,
 
 [00:08:58] Adam:  
-really. Like, there was a point at which you go through the I cannot believe I am moving phase, right? And it's just that's part of it, right? You're literally it's 4:30. It's three in the morning. Is not as bad as like 4:20.
+Really. Like, there was a point at which you go through the I cannot believe I am moving phase, right? And it's just that's part of it, right? You're literally it's 4:30. It's three in the morning. Is not as bad as like 4:20.
 
 [00:09:13] Will:  
 The time when the sun's starting to rise, is always the worst,
 
 [00:09:15] Norm:  
-three becomes four. If you can't get
+Three becomes four. If you can't get
 
 [00:09:17] Adam:  
-and you can't. Believe you know that you're still doing this, and there's that, and then there's the. I just remember this point at which, and it wasn't easy for me to get there. Of like, oh, it's five a.m. and we're out of diapers. I got to run.
+And you can't. Believe you know that you're still doing this, and there's that, and then there's the. I just remember this point at which, and it wasn't easy for me to get there. Of like, oh, it's five a.m. and we're out of diapers. I got to run.
 
 [00:09:29] Will:  
 That's not a problem in the future.
@@ -353,7 +353,7 @@ That's not a problem in the future.
 But you right
 
 [00:09:31] Will:  
-because we have cyberpunk. We just call and then a person shows up in your door. Drops some diapers.
+Because we have cyberpunk. We just call and then a person shows up in your door. Drops some diapers.
 
 [00:09:34] Adam:  
 Oh wow! Yeah. No, I had to go to. I had to go to the local Walgreens, which was always out of my size. I've said this before, but then the Safeway, and you just fall in love with it. It's just part of the. It's part. It's triage all the time. It's bivouacking. You forget the nappy, and they'll throw up all over you.
@@ -383,7 +383,7 @@ Thank you for the parent, parental insight.
 Please give our love to your lovely wife. Yeah, I'm sure is
 
 [00:10:26] Will:  
-condolences.
+Condolences.
 
 [00:10:26] Norm:  
 I mean, taking the brunt of it now that I'm back at the office.
@@ -398,7 +398,7 @@ Speaking of insight.
 Oh,
 
 [00:10:33] Will:  
-whoa! Well done. All time top 10.
+Whoa! Well done. All time top 10.
 
 [00:10:37] Norm:  
 Come on, it really is easy.
@@ -410,7 +410,7 @@ On Monday, I was lucky enough that a friend had an extra ticket and brought me t
 Holy crap! You went to Mars
 
 [00:10:47] Adam:  
-at JPL.
+At JPL.
 
 [00:10:48] Will:  
 Oh. Well, that's still cool, I guess.
@@ -437,7 +437,7 @@ Right, right, right.
 That was the length of time. So, InSight was a autonomous robotic vehicle that JPL designed, sent to Mars [unclear: six, four, five, yeah, months / six, four, five, six months ago]
 
 [00:11:13] Norm:  
-earlier this year.
+Earlier this year.
 
 [00:11:14] Adam:  
 Earlier this year, it landed on Monday successfully. Now it landed on a part of Mars that does not have direct Transmissible view on Earth, and so along with InSight, they launched MarCO A, Alpha MarCO Beta, nicknamed WALL-E and Eva, Eve.
@@ -482,13 +482,13 @@ Okay.
 Okay. MRO
 
 [00:11:59] Adam:  
-landing,
+Landing,
 
 [00:12:00] Norm:  
-taking care of it,
+Taking care of it,
 
 [00:12:00] Adam:  
-and it was because they needed, I think, a 200 kilometer area that was relatively free of. They had a very specific landing site that they needed to hit.
+And it was because they needed, I think, a 200 kilometer area that was relatively free of. They had a very specific landing site that they needed to hit.
 
 [00:12:10] Will:  
 This is the driller, right?
@@ -509,7 +509,7 @@ Maybe 15 meters would be a lot.
 Yeah. 15 feet deep, and it has a seismometer for detecting earthquakes, and it's Basically, it's a robot geologist. But the two satellites were experiments; they these weren't mission critical. MarCO A and B, and they are these
 
 [00:12:33] Adam:  
-miniaturized CubeSats. They're the size of the old tape deck.
+Miniaturized CubeSats. They're the size of the old tape deck.
 
 [00:12:36] Will:  
 Oh, so they're bigger than the ones that we're firing out of the ISS now, but smaller.
@@ -521,13 +521,13 @@ And they deploy a little bit. What's really cool is that a lot of the volume in 
 Oh, wow.
 
 [00:12:51] Norm:  
-in the movie, WALL-E flies around with the fire extinguisher.
+In the movie, WALL-E flies around with the fire extinguisher.
 
 [00:12:56] Will:  
 Yeah,
 
 [00:12:57] Norm:  
-these the MarCO will will do that as well.
+These the MarCO will will do that as well.
 
 [00:13:00] Adam:  
 They, much of their body is the propellant, and they flew alongside InSight all the way to Mars. And they had two separate flight teams, and they it could have been done with one of them, but there was a redundancy built in. It was really really neat. And honestly, being in the room at Insight when each of the successful parts come in, we have successfully separated. We've successfully pointed towards the atmosphere. We've made it through the atmosphere, deploying the parachute. Parachute successfully deployed. I mean,
@@ -569,10 +569,10 @@ Oh it's like all the graphics they were cutting between
 Mm-hmm. And then they had a CG model of the insight lander as it was hitting the atmosphere as it was entering it wasn't perfectly timed to the launch as you could imagine that's difficult to nail but it still was super instructive
 
 [00:15:16] Will:  
-the JPL mission control looks so much cooler than the ones in Houston dude like they had the purple lights it looks like a movie set LA movie magic
+The JPL mission control looks so much cooler than the ones in Houston dude like they had the purple lights it looks like a movie set LA movie magic
 
 [00:15:23] Norm:  
-and that panorama photo you just showed us it looks much cooler than the close-ups that we saw.
+And that panorama photo you just showed us it looks much cooler than the close-ups that we saw.
 
 [00:15:29] Adam:  
 I will send these to you so you can post them underneath this.
@@ -614,13 +614,13 @@ We're on, as a species, a pretty hot streak. With Mars, yeah, we are compared to
 So that, frankly, talking about that hot streak, the thing about the landing that was the most emotional to me was touchdown was great, and then there was a lot of celebrating, and then there was the waiting for the amount of data to come through for the photo
 
 [00:17:51] Will:  
-for the first photo
+For the first photo
 
 [00:17:52] Adam:  
-for the first photo
+For the first photo
 
 [00:17:53] Will:  
-the lens cap on one.
+The lens cap on one.
 
 [00:17:53] Adam:  
 So everyone's, you know there's jocularity and hugging, and then the photo's starting to come in. So now everyone gathers around a computer.
@@ -659,13 +659,13 @@ like an insane plan, right? Like we're gonna do some retro rockets and hover and
 Yeah,
 
 [00:18:53] Norm:  
-and that's next one, right? The next one
+And that's next one, right? The next one
 
 [00:18:54] Will:  
 [unclear: will be the next / they’re doing another one]
 
 [00:18:55] Adam:  
-one is another sky crane.
+One is another sky crane.
 
 [00:18:56] Norm:  
 Yeah, it'll be 2020.
@@ -686,7 +686,7 @@ It so so amazing. I loved being in the room. I met lots of amazing people from m
 You think we'll get to a point where we're doing that for a person landing on Mars
 
 [00:19:32] Adam:  
-in our lifetime?
+In our lifetime?
 
 [00:19:33] Norm:  
 In our lifetime?
@@ -716,7 +716,7 @@ I, uh, yeah. I mean, I feel.
 I don't hope that he doesn't succeed. Yeah, I, I hope he's
 
 [00:20:06] Will:  
-not the first one.
+Not the first one.
 
 [00:20:07] Adam:  
 I just hope he's not the first one. That's all.
@@ -746,7 +746,7 @@ Yeah, and I should probably say they're going to be spoilers here.
 Yeah. Okay,
 
 [00:21:53] Will:  
-we're not going to talk about anything but The Americans from this point out. I don’t think.
+We're not going to talk about anything but The Americans from this point out. I don’t think.
 
 [00:21:55] Adam:  
 I think this is so. This is spoiler. If you haven't watched The Americans, first of all, if you can manage the stress level, I recommend watching it. I find it mind-blowingly great. Matthew Rhys and Keri Russell, the two stars of it, along with their entire supporting cast, those two are mind-blowing. And Matthew Rhys is Welsh, right? Is
@@ -776,10 +776,10 @@ Great chemistry.
 So yeah, I mean
 
 [00:22:30] Adam:  
-synopsis
+Synopsis
 
 [00:22:31] Will:  
-in a non-spoiler perspective. The setup is that they are Russian deep. Deep cover spies who have been set up in America with a family; their kids don't know they're spies at the beginning of the show.
+In a non-spoiler perspective. The setup is that they are Russian deep. Deep cover spies who have been set up in America with a family; their kids don't know they're spies at the beginning of the show.
 
 [00:22:31] Adam:  
 Right, yep.
@@ -788,13 +788,13 @@ Right, yep.
 They have an FBI agent who is like their
 
 [00:22:47] Adam:  
-best friend and next door neighbor,
+Best friend and next door neighbor,
 
 [00:22:48] Will:  
-and they don't like each other. Like that's the thing that
+And they don't like each other. Like that's the thing that
 
 [00:22:52] Adam:  
-that's how it begins.
+That's how it begins.
 
 [00:22:53] Will:  
 They respect each other a lot. Clearly, she's yeah.
@@ -803,16 +803,16 @@ They respect each other a lot. Clearly, she's yeah.
 That's actually one of the most fascinating things about the show is the emotional landscape of the trauma of living this fake double life and
 
 [00:23:06] Will:  
-making it your whole life,
+Making it your whole life,
 
 [00:23:07] Adam:  
-making it your whole life. And so the it's a fascinating meditation on marriage, frankly, because they have a fake marriage but real children that they both really love.
+Making it your whole life. And so the it's a fascinating meditation on marriage, frankly, because they have a fake marriage but real children that they both really love.
 
 [00:23:07] Will:  
 Yeah,
 
 [00:23:07] Adam:  
-and they have to partner to do this, and the tension of that marriage and the kids, which is tension in and of itself, plenty for everybody.
+And they have to partner to do this, and the tension of that marriage and the kids, which is tension in and of itself, plenty for everybody.
 
 [00:23:29] Norm:  
 Capitalist pigs,
@@ -827,7 +827,7 @@ and they hate everyone around, like they. They are in a religious the equivalent
 Yep.
 
 [00:23:33] Will:  
-against the place where they live.
+Against the place where they live.
 
 [00:23:42] Adam:  
 It's fascinating, fascinating, and the levels of that complexity that plays across their faces as they move through the narrative of this show is something that I find endlessly fascinating.
@@ -845,7 +845,7 @@ It's not glamorous.
 No, it's so so not glamorous. But at a certain point in this romantic entanglement with the person that Keri Russell's character is running, she becomes emotionally moved, and she's able in the love scene with the person to show you that she's moved past the point. So she's showing you she's able to show you this puppet show and then pull the curtains a little bit so you can see her real personality in the middle
 
 [00:25:01] Will:  
-of this. There's the performance for the character that she plays. There's the performance for the person that she's playing, and then there's the performance for us watching at home. It's and it's it is a tour de force. I assume this show has won a bunch of awards. I don't know. Okay, good. That makes me feel better.
+Of this. There's the performance for the character that she plays. There's the performance for the person that she's playing, and then there's the performance for us watching at home. It's and it's it is a tour de force. I assume this show has won a bunch of awards. I don't know. Okay, good. That makes me feel better.
 
 [00:25:17] Norm:  
 It stuck the landing from what I've read. So that was I was waiting for it to.
@@ -863,10 +863,10 @@ I haven't finished the whole thing. I got to where you are now, and was like, I'
 And frankly. Up till now, we've been in a now a full binge where we're watching two or three hours every night. But for the longest time, we could watch one episode every few days because we found them so stressful. We needed time to recover. It's
 
 [00:25:52] Will:  
-very much a. I wish I had been watching one episode a week and talking about it. It's
+Very much a. I wish I had been watching one episode a week and talking about it. It's
 
 [00:25:57] Adam:  
-really intense. But let's go towards spoilers.
+Really intense. But let's go towards spoilers.
 
 [00:26:00] Will:  
 Yeah, spoiler time.
@@ -878,7 +878,7 @@ Holy crap balls! The suitcase episode.
 Yeah,
 
 [00:26:01] Adam:  
-is so so crazy.
+Is so so crazy.
 
 [00:26:07] Norm:  
 And this scene alone, if you haven't watched it, will sell you on the show. So we'll set it up a little bit. They are they have a mark in a hotel that they need to get information out of, and so they plant it so it looks like he killed someone, or he does kill someone.
@@ -956,7 +956,7 @@ So the very first, I have to say the sound design is perfect. They really nailed
 Tendon and ligament popping sounds,
 
 [00:28:19] Adam:  
-microphones, and my wife ran into the bathroom and turned on the shower so that she couldn't hear it. And meanwhile, I'm in the other room going, " Oh no way!"
+Microphones, and my wife ran into the bathroom and turned on the shower so that she couldn't hear it. And meanwhile, I'm in the other room going, " Oh no way!"
 
 [00:28:27] Will:  
 Is this when you turned around and watched again immediately following, or yeah?
@@ -974,7 +974,7 @@ There's when they, when he dispatches the guy at the Sandinista training camp, a
 In general,
 
 [00:28:55] Adam:  
-you're right.
+You're right.
 
 [00:28:56] Will:  
 I mean, the first, like the first season, there's a lot of people to get killed, but it's not super gory. It's it is difficult to watch, despite being
@@ -1013,7 +1013,7 @@ Spoiler alert!
 Oh, you're right, body. Yeah, the don't put the hydrofluoric acid in the bathtub if it's not ceramic. That's good advice. It turns out
 
 [00:30:35] Adam:  
-hydrofluoric acid wouldn't dissolve that body. We tested it. We did a Mythbusters episode on it.
+Hydrofluoric acid wouldn't dissolve that body. We tested it. We did a Mythbusters episode on it.
 
 [00:30:38] Will:  
 Was it hydrofluoric that they used?
@@ -1046,10 +1046,10 @@ Body part, well, because the burning the house to the ground won't get rid of th
 Chlorine, fluorine, bromine,
 
 [00:31:41] Will:  
-iodine,
+Iodine,
 
 [00:31:41] Adam:  
-iodine, and astatine.
+Iodine, and astatine.
 
 [00:31:43] Will:  
 I don't remember the last one.
@@ -1079,7 +1079,7 @@ That sounds like things I won't work with. Another one of my favorite organic ch
 Yeah, I got a binder full of blogs. Anyway, so the suitcase
 
 [00:32:48] Adam:  
-was a suitcase. Yeah, that I was really impressed, and I I'm kind of hoping it doesn't get much worse than that because that was intense.
+Was a suitcase. Yeah, that I was really impressed, and I I'm kind of hoping it doesn't get much worse than that because that was intense.
 
 [00:32:55] Will:  
 There's a thing that I love about that show, which is that it looks like they use a lot of ambient lighting. It was it's old enough now that it was probably relatively early on shooting full digital, and they're shooting it in a way that looks very much the way I remember the '80s looking, like '80s suburbia. Like you went to your grandparents' house and they had two lamps in the living room, and at night time it just got dark.
@@ -1103,7 +1103,7 @@ Totally true.
 Yeah, like it's a really it's an it's. I mean, it reminds me a lot of Mad Men, and in the attention that's given to the period and all that stuff, but it is intensely difficult to watch. I think the most we ever watched was like two episodes in a night, and I we often would do like hey let's watch oh
 
 [00:34:07] Adam:  
-over over Thanksgiving over Thanksgiving week I think we watched all of season three in about a day and a half.
+Over over Thanksgiving over Thanksgiving week I think we watched all of season three in about a day and a half.
 
 [00:34:07] Will:  
 Oh boy!
@@ -1190,37 +1190,37 @@ I everyone's been emailing me and texting me saying this is incredible.
 It is the Coen Brothers' new film
 
 [00:36:37] Adam:  
-or a series of films.
+Or a series of films.
 
 [00:36:38] Norm:  
 It's an anthology, so it's a six short stories packaged in two hours on
 
 [00:36:43] Adam:  
-just two hours total. Yeah,
+Just two hours total. Yeah,
 
 [00:36:45] Norm:  
 Yeah, yeah. So
 
 [00:36:45] Adam:  
-it's a movie.
+It's a movie.
 
 [00:36:45] Norm:  
 It's a film. They you could watch. It's in select theaters around the country. So it's really they're pitching it as a film, and
 
 [00:36:45] Adam:  
-it's really good. I remember going to my parents. I was probably seven. My sister was four, five, and we were trying to get them to take us to a movie. What would it have been? It would have been like the early '70s. It's like Chitty Chitty Bang Bang or something like. No, that's late '60s, right?
+It's really good. I remember going to my parents. I was probably seven. My sister was four, five, and we were trying to get them to take us to a movie. What would it have been? It would have been like the early '70s. It's like Chitty Chitty Bang Bang or something like. No, that's late '60s, right?
 
 [00:37:10] Will:  
 Late '60s, or like Bedknobs and Broomsticks, maybe. Yeah,
 
 [00:37:13] Adam:  
-something like that. Escape from Witch Mountain.
+Something like that. Escape from Witch Mountain.
 
 [00:37:13] Will:  
 Yeah,
 
 [00:37:13] Adam:  
-and I remember running to my parents because all the ads would say this, and we said, " We got to go see it, Mom, Dad. It's playing at a theater near you." And they laughed, and we didn't know we were being funny.
+And I remember running to my parents because all the ads would say this, and we said, " We got to go see it, Mom, Dad. It's playing at a theater near you." And they laughed, and we didn't know we were being funny.
 
 [00:37:28] Will:  
 There's a there's a beautiful thing that kids at that at like that are like five or six do that is just like they'll take a thing that they hear and they'll repeat it and they'll say it's it's a limited time only, Dad. We've got to go right now. Yeah, it's yeah
@@ -1232,7 +1232,7 @@ Exactly.
 Advertising works on small children. It turns out
 
 [00:37:44] Norm:  
-who knew this is our feature presentation.
+Who knew this is our feature presentation.
 
 [00:37:46] Adam:  
 Have I not just to finish this? I was present not only the first time my children walked, but I was present when they watched their first commercial.
@@ -1241,7 +1241,7 @@ Have I not just to finish this? I was present not only the first time my childre
 Oh,
 
 [00:37:46] Adam:  
-and it was late. I think my son was probably. I think my boys were probably. I don't know, 20 months.
+And it was late. I think my son was probably. I think my boys were probably. I don't know, 20 months.
 
 [00:38:03] Will:  
 Your kids were born right around the millennium, like '98,
@@ -1298,7 +1298,7 @@ Norm. [unclear: I just died a little bit in your psyche there / I just died a li
 That is. Punchy Norm, who hasn't had enough sleep, I
 
 [00:39:53] Will:  
-liked Punchy Norm.
+Liked Punchy Norm.
 
 [00:39:54] Norm:  
 That's awesome. If you did not want,
@@ -1313,7 +1313,7 @@ If you did not know, want.
 I'm still pissed I never got an AT-AT, a Kenner AT-AT when I was a kid. I could have bought one, but what was
 
 [00:40:04] Adam:  
-the thing I really? I mean, my parents weren't very wealthy growing up, so I remember the very first time I got something that I wanted. Like I remember,
+The thing I really? I mean, my parents weren't very wealthy growing up, so I remember the very first time I got something that I wanted. Like I remember,
 
 [00:40:13] Will:  
 Yeah, the first the that I I got a Millennium Falcon when I was five, and it was a life changing toy for me.
@@ -1322,10 +1322,10 @@ Yeah, the first the that I I got a Millennium Falcon when I was five, and it was
 It was a Fisher Price airport for me. That was the yeah, that was the first time
 
 [00:40:23] Will:  
-the little choking hazard people,
+The little choking hazard people,
 
 [00:40:25] Adam:  
-yeah, the ones, but it had the air traffic control tower.
+Yeah, the ones, but it had the air traffic control tower.
 
 [00:40:28] Will:  
 Yeah, that was a cool one. Yeah, I had that at daycare when I was when I would go to stay at that lady’s house.
@@ -1337,13 +1337,13 @@ I think we could go on for hours.
 Yeah, we probably
 
 [00:40:35] Norm:  
-have time. You know what's even better than buying the thing that you had that you saw in the commercial?
+Have time. You know what's even better than buying the thing that you had that you saw in the commercial?
 
 [00:40:35] Will:  
 Yeah,
 
 [00:40:35] Norm:  
-buying the actual thing in the commercial itself, which is one of the things that's happening this Saturday.
+Buying the actual thing in the commercial itself, which is one of the things that's happening this Saturday.
 
 [00:40:46] Will:  
 He may be tired, ladies and gentlemen, but there is no
@@ -1358,13 +1358,13 @@ No,
 Yeah, this Saturday, our friends at Prop Store actually came by the office this week. To show us some of these props,
 
 [00:40:56] Adam:  
-holy hell! What they brought to us
+Holy hell! What they brought to us
 
 [00:40:58] Norm:  
-from this collection -
+From this collection -
 
 [00:40:59] Adam:  
-just to take a look at.
+Just to take a look at.
 
 [00:41:00] Norm:  
 Yeah, this collection's from this guy named James Comisar.
@@ -1373,7 +1373,7 @@ Yeah, this collection's from this guy named James Comisar.
 Yeah,
 
 [00:41:03] Norm:  
-and he, over the past 30 years since 1989, has collected just television memorabilia.
+And he, over the past 30 years since 1989, has collected just television memorabilia.
 
 [00:41:09] Adam:  
 James Comisar realized way early how important television was, and chronicling and this collection, just what they're selling at prop store, is an astounding collection. But what he has is such an important compendium of television history.
@@ -1382,7 +1382,7 @@ James Comisar realized way early how important television was, and chronicling a
 Yes,
 
 [00:41:09] Adam:  
-it's really incredible.
+It's really incredible.
 
 [00:41:26] Will:  
 Well, and it's stuff that I would have thought was lost because it was from the time before people saved this stuff, and it would have just gone out in the dumpster behind the backlot.
@@ -1409,16 +1409,16 @@ Bat Shield.
 The Bat Shield from the Batman 1966. The
 
 [00:42:01] Will:  
-unfolding one.
+Unfolding one.
 
 [00:42:01] Norm:  
 The unfolding one. I mean, if you got the money,
 
 [00:42:04] Adam:  
-and
+And
 
 [00:42:04] Unknown speaker (Norm or Adam):  
-not all. I want to make one.
+Not all. I want to make one.
 
 [00:42:05] Adam:  
 I want to make one as a one-day build. A Bat Shield.
@@ -1448,10 +1448,10 @@ You could buy the Toys R Us Geoffrey the Giraffe costume. That was in the commer
 The commercial
 
 [00:42:26] Norm:  
-that that things you saw. Yeah,
+That that things you saw. Yeah,
 
 [00:42:27] Adam:  
-crazy.
+Crazy.
 
 [00:42:28] Will:  
 I liked the
@@ -1475,7 +1475,7 @@ They have Shirley Pufnstuf costume from Sid Marty Krofft.
 There's a lot of Marty Sid Marty Krofft stuff. They
 
 [00:43:11] Adam:  
-have Davy and Goliath stop motion puppet.
+Have Davy and Goliath stop motion puppet.
 
 [00:43:11] Will:  
 Wow!
@@ -1511,7 +1511,7 @@ And outside of museum exhibits, which have great catalogs of their own you're no
 Yeah,
 
 [00:44:19] Norm:  
-to run. And so this is one of the few chances to actually see these out in the open, and have it
+To run. And so this is one of the few chances to actually see these out in the open, and have it
 
 [00:44:26] Unknown speaker (Norm or Will):  
 [unclear: appreciated / Very cool].

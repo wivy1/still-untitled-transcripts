@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Adam:  
 Well, hello everybody.
@@ -50,7 +50,7 @@ And there's so many different bricks; it's crazy. So at first, I just had her go
 The next phase is to have her build a robot that will sort the remaining pieces. So
 
 [00:02:00] Adam:  
-there is a Lego build that someone built a mechanical Lego machine that sorts M&M's by color.
+There is a Lego build that someone built a mechanical Lego machine that sorts M&M's by color.
 
 [00:02:08] Will:  
 Wow!
@@ -62,13 +62,13 @@ Yeah, nice. Yeah, the optic CV, a little bit of computer vision. Yeah, I mean Na
 Yeah.
 
 [00:02:24] Norm:  
-and he has like those color coded bins or sorted by color. But he doesn't use Technic. Like it's
+And he has like those color coded bins or sorted by color. But he doesn't use Technic. Like it's
 
 [00:02:29] Adam:  
 Yeah
 
 [00:02:29] Norm:  
-good for him because his sculptural work is all the standard kind of brick, and so he can organisationally get everything done. I can't even imagine if he was the type of sculptor who used you know all the pins and mechanical connections. That's yeah.
+Good for him because his sculptural work is all the standard kind of brick, and so he can organisationally get everything done. I can't even imagine if he was the type of sculptor who used you know all the pins and mechanical connections. That's yeah.
 
 [00:02:44] Adam:  
 So when I talked to Angus MacLane about it, he was like, basically every time he got more specific than color. You realized you were touching an iceberg of potential, and each time he would like start with color, just start with color. Everything else is easy after color.
@@ -197,7 +197,7 @@ I mean, the fries but we have we like all of our days. A lot of our days are spe
 Yeah,
 
 [00:07:35] Will:  
-more than once or twice a week. So yeah, in that regard, did we we've been doing really well on groceries. And I was able to buy before King Arthur shut down online sales. I bought what as much flour as they would let us make, as let us buy, which was like 20 pound bags. So we're pretty good.
+More than once or twice a week. So yeah, in that regard, did we we've been doing really well on groceries. And I was able to buy before King Arthur shut down online sales. I bought what as much flour as they would let us make, as let us buy, which was like 20 pound bags. So we're pretty good.
 
 [00:07:51] Adam:  
 There are some, I mean, a bunch of local mission places are turning into small general stores that are selling pallets of eggs and milk and flour.
@@ -215,7 +215,7 @@ Ah, that's right. I mean, I have an account at one.
 Well, yeah, and then you have the, but then you do have the problem of like, okay, I've got a 30 pound bag of flour. How do I store this once I take the three cups out I need for my bread today or whatever it is? So
 
 [00:08:21] Adam:  
-we store Julia stores all of our flour in the freezer.
+We store Julia stores all of our flour in the freezer.
 
 [00:08:24] Will:  
 Oh, really?
@@ -236,7 +236,7 @@ Well, and I mean, I have a friend of mine from home actually is an executive at 
 Wow,
 
 [00:09:47] Norm:  
-all this is so relevant to - I watched the documentary last week. It just was released. It's called Spaceship Earth. It's about Biosphere Two.
+All this is so relevant to - I watched the documentary last week. It just was released. It's called Spaceship Earth. It's about Biosphere Two.
 
 [00:09:56] Adam:  
 Oh, right, and apparently it wasn't as much of a clusterfuck as it supposedly was.
@@ -275,7 +275,7 @@ Oh yeah, the Mandalorian.
 Yeah,
 
 [00:11:19] Adam:  
-dude, what a freaking delight! Like the thing is, is that I have met a few of those folks and. I know them to be exactly as they are represented, and so it just - I mean, in every way, it sounds like Mandalorian is just such a delightful ragtag group of wonderful artisans telling great stories without, in the way that they want to tell them, and that's really, really lovely and very loving in a way.
+Dude, what a freaking delight! Like the thing is, is that I have met a few of those folks and. I know them to be exactly as they are represented, and so it just - I mean, in every way, it sounds like Mandalorian is just such a delightful ragtag group of wonderful artisans telling great stories without, in the way that they want to tell them, and that's really, really lovely and very loving in a way.
 
 [00:11:55] Norm:  
 And you can tell the subtext, like I said last week, is that they're building this confidence in the audience of the creative teams behind this very successful show, and they can afford to do that because it's been very well reviewed and been very successful. But they're very proud of that, of course, and then so they're projecting, " This is our vision for Star Wars, this corner of Star Wars."
@@ -284,7 +284,7 @@ And you can tell the subtext, like I said last week, is that they're building th
 And I didn't realize how much of a hand that George had, that how much of a presence George was, and so like to have Papa Bear there. And to be honest, if I had to hazard a guess, I'd say that he likes being back in what. Is sort of a ragtag group, right? Like,
 
 [00:12:35] Norm:  
-yeah,
+Yeah,
 
 [00:12:35] Adam:  
 that's where it all started. So it felt to me like a kind of a great like arc between 1975 and he starts going into pre production on Star Wars and now, and they're doing this in ways that haven't been tried before. The volume, I mean, I need to see hours and hours of footage of just how they use the Unreal Engine and the volume because it's so remarkable.
@@ -317,16 +317,16 @@ Yeah. So back to the Mandalorian. One of the things that struck me, and we talke
 Oh, yeah.
 
 [00:16:04] Will:  
-spaceship, and it just like you see the light reflecting on the characters when they're in the cockpit, and it's not you know trickery. It's the actual light, and it
+Spaceship, and it just like you see the light reflecting on the characters when they're in the cockpit, and it's not you know trickery. It's the actual light, and it
 
 [00:16:14] Adam:  
 Yeah
 
 [00:16:14] Will:  
-makes the whole thing feel
+Makes the whole thing feel
 
 [00:16:16] Adam:  
-the shot from the behind the scenes stuff that blew my mind is um the Michelle Yeoh episode. Ah, no,
+The shot from the behind the scenes stuff that blew my mind is um the Michelle Yeoh episode. Ah, no,
 
 [00:16:25] Norm:  
 Ming-Na,
@@ -383,10 +383,10 @@ Yeah, because it's like a. I think he said I think it was a five or six frame la
 Wow, wow,
 
 [00:18:46] Will:  
-but yeah,
+But yeah,
 
 [00:18:48] Norm:  
-and they also gave a proper shout out to all the stunt doubles. You know, The Mandalorian, Pedro Pascal, he's the voice, and so much of it is ADR is voiceover work in studio after the fact, but on location he had primarily two stunt performers, and they totally talked about work. Basically, one character being three actors.
+And they also gave a proper shout out to all the stunt doubles. You know, The Mandalorian, Pedro Pascal, he's the voice, and so much of it is ADR is voiceover work in studio after the fact, but on location he had primarily two stunt performers, and they totally talked about work. Basically, one character being three actors.
 
 [00:19:10] Adam:  
 Yeah,
@@ -440,16 +440,16 @@ Yes,
 I realized it was too close to the bench, so I bought a. I have a watchmaker's, not a watchmaker's, but like a jeweler's drill press. It's highly precise, but it's a small handheld and. I just raised it six inches off the workbench on a little out of plywood, and it's glued and screwed in really tight. I'm going to continue to be doing that because there are a lot of these sort of I don't use them all the time, but that back bench now has this sort of wonderful coterie of little metalworking tools, and you know it's funny. There's so many ways in which I don't ask myself the question: Could this be easier to use? Could I get better results if instead of leaning down, if I brought it up? And there's a vise that I built recently, not the one on the tool you photographed, but the stitching post type thing, in which that was all about figuring out the height of that was. If I'm standing here, where do I want the work? I want it right, right here, man, right in this sphere. Okay,
 
 [00:21:38] Norm:  
-sweet vision spot.
+Sweet vision spot.
 
 [00:21:39] Adam:  
 Yeah, and everything guided towards that. And no matter how many times, no matter how much time I spend while working. Thinking about the process and what could make it more efficient, I keep asking new questions that yield brand new answers about stuff. You know,
 
 [00:21:54] Norm:  
-and the way the stands work, like when you talk about, I think it was the drill press. It's a it's an arch, right, that you have on the bottom, and yet next to it you have another tool. I think it's a die filer, and it's like angled. And just the feet, I mean, and the way they interlock, it just looks very very satisfying. It looks hefty and it looks sturdy, and it's like you building a box except the stand that's
+And the way the stands work, like when you talk about, I think it was the drill press. It's a it's an arch, right, that you have on the bottom, and yet next to it you have another tool. I think it's a die filer, and it's like angled. And just the feet, I mean, and the way they interlock, it just looks very very satisfying. It looks hefty and it looks sturdy, and it's like you building a box except the stand that's
 
 [00:22:16] Adam:  
-well. And I knew the die filer stand. I knew I didn't want. It's a heavy machine, and every time you put it down, you're going to put strain on the base because the machine itself weighs like 15 pounds. There's that, and then there's the fact that you push on this thing that you really like you. So I wanted the base, as you saw in the video, the base is super interlocked in order to remove any of that flex. Man, I mean, it's just been. There'll be a really fun sort of walk through, show and tell of all of this stuff in a couple months because I've been dialing in the lathe, I've been dialing in the mill. I'm building something really efficient for the lathe right now. That's like kind of changing my whole perspective on construction right now.
+Well. And I knew the die filer stand. I knew I didn't want. It's a heavy machine, and every time you put it down, you're going to put strain on the base because the machine itself weighs like 15 pounds. There's that, and then there's the fact that you push on this thing that you really like you. So I wanted the base, as you saw in the video, the base is super interlocked in order to remove any of that flex. Man, I mean, it's just been. There'll be a really fun sort of walk through, show and tell of all of this stuff in a couple months because I've been dialing in the lathe, I've been dialing in the mill. I'm building something really efficient for the lathe right now. That's like kind of changing my whole perspective on construction right now.
 
 [00:23:03] Norm:  
 Cool.
@@ -512,7 +512,7 @@ Well, and then Inkscape will let you do the length that you specify, but it's a 
 Yeah,
 
 [00:27:53] Will:  
-but like you can't do things like skew a polygon to make a rectangle to a trapezoid or whatever weird thing. So, yeah, I think SketchUp is going to end up being it. But if people have suggestions for
+But like you can't do things like skew a polygon to make a rectangle to a trapezoid or whatever weird thing. So, yeah, I think SketchUp is going to end up being it. But if people have suggestions for
 
 [00:28:06] Adam:  
 SketchUp’s got a lot more robust in that department over the years. My favorite is still AutoCAD 2D, but that's just because that's what I learned on at ILM.
@@ -521,7 +521,7 @@ SketchUp’s got a lot more robust in that department over the years. My favorit
 Yeah,
 
 [00:28:17] Adam:  
-and I mean, I have all those commands in my head from snap, circle, radius, etc., hole distribution. It's you know all that stuff.
+And I mean, I have all those commands in my head from snap, circle, radius, etc., hole distribution. It's you know all that stuff.
 
 [00:28:26] Will:  
 Yeah,
@@ -533,13 +533,13 @@ That's the hardest part of a new digital tool is relearning and remapping the sh
 Can't Wolfram work on this? Can't I just say, hey, hey,
 
 [00:28:49] Norm:  
-natural language, right?
+Natural language, right?
 
 [00:28:49] Adam:  
 Draw me a box, two inches high by four inches long, and now give me a hole in the corner, offset from the outside edge by a quarter inch in each of the corners. And you know,
 
 [00:29:02] Norm:  
-that's Iron Man.
+That's Iron Man.
 
 [00:29:02] Adam:  
 I can do this all natural language. I mean, Iron Man.
@@ -602,7 +602,7 @@ That's awesome.
 That's awesome. Has a great train ride,
 
 [00:31:37] Adam:  
-dude. It's an amazing film. Did we watch anything? We watched. We watched. We watched the Bodyguard.
+Dude. It's an amazing film. Did we watch anything? We watched. We watched. We watched the Bodyguard.
 
 [00:31:47] Will:  
 And I.
@@ -641,10 +641,10 @@ I will watch the raid
 [unclear: out there. Well],
 
 [00:32:49] Will:  
-again,
+Again,
 
 [00:32:50] Norm:  
-want us to watch and talk about the raid?
+Want us to watch and talk about the raid?
 
 [00:32:51] Adam:  
 Okay.
@@ -725,7 +725,7 @@ Well, we've been talking. It's. I feel like it's coming up on an anniversary, ma
 Oh.
 
 [00:33:59] Will:  
-because it's like a [twenty two thousand two / 2022] or something.
+Because it's like a [twenty two thousand two / 2022] or something.
 
 [00:34:02] Adam:  
 You can now watch * Spirited Away* on Amazon.
@@ -773,7 +773,7 @@ Yeah, it's good to see you guys.
 You guys,
 
 [00:34:53] Norm:  
-it's good to see the transformation of the cave. That was really cool. We'll be showing more of those in the builds, of course. On the site.
+It's good to see the transformation of the cave. That was really cool. We'll be showing more of those in the builds, of course. On the site.
 
 [00:34:59] Adam:  
 Yeah, did you? Oh, right! You came over here to the office and saw how different it is in here. Yeah, this is like I'm super. I love this room now.

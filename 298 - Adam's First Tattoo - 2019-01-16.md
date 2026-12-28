@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:04] Norm:  
-and it's just the two of us.
+And it's just the two of us.
 
 [00:00:06] Adam:  
 Crickets.
@@ -62,16 +62,16 @@ A TV show which we still can't announce just yet, but yeah, we were we did a fir
 Holy smokes! I can't imagine how stressful that is for not only you but also your showrunner and because
 
 [00:01:21] Adam:  
-we don't have a lot of margin here. Yeah, this is a tight budget show. So yeah, look, we're finding our feet. The crew is amazing. Again, we'll announce it soon, and you'll hear about it all here really first. But it's fascinating jumping into this. It's really really fun
+We don't have a lot of margin here. Yeah, this is a tight budget show. So yeah, look, we're finding our feet. The crew is amazing. Again, we'll announce it soon, and you'll hear about it all here really first. But it's fascinating jumping into this. It's really really fun
 
 [00:01:39] Norm:  
-and a lot going on because since we all met together last, you had an event here. We talked about it was very clean in the cave.
+And a lot going on because since we all met together last, you had an event here. We talked about it was very clean in the cave.
 
 [00:01:46] Adam:  
 Yes,
 
 [00:01:46] Norm:  
-last week it's a little messier now
+Last week it's a little messier now
 
 [00:01:49] Adam:  
 a little bit.
@@ -275,7 +275,7 @@ I will out him, he has the Batman logo on his shoulder, but high enough that whe
 No, that's like '80s
 
 [00:09:16] Norm:  
-or the. I mean, if you grew up in the '70s, you would have it in the '80s potentially.
+Or the. I mean, if you grew up in the '70s, you would have it in the '80s potentially.
 
 [00:09:20] Adam:  
 You'd have the Adam West Batman logo, Yeah, yeah. And then if you had it in the set in the '80s, you do Tim Burton in the '90s. Well, I mean, there must be some people who love all the Joel Schumacher Batman films,
@@ -305,7 +305,7 @@ Right? And that that they sculpted the nipples in that. Yeah, so I completely ge
 I think Joel Schumacher just lost his mind a little bit,
 
 [00:10:08] Norm:  
-and Jose redeemed himself because he got to sculpt the Batman suit for the Zack Snyder Batman. So everything comes full circle.
+And Jose redeemed himself because he got to sculpt the Batman suit for the Zack Snyder Batman. So everything comes full circle.
 
 [00:10:16] Norm:  
 That's very cool.
@@ -362,16 +362,16 @@ Most most of America never watched the trailers because it did not do well. Has 
 Oh.
 
 [00:11:13] Norm:  
-but it's a fascinating. The reception to it is very fascinating because undeniably it's a fantastic film. I think we agree. It's maybe
+But it's a fascinating. The reception to it is very fascinating because undeniably it's a fantastic film. I think we agree. It's maybe
 
 [00:11:22] Adam:  
 It's phenomenal,
 
 [00:11:22] Norm:  
-easily the best Spider-Man film. I think. We can debate that. Even more
+Easily the best Spider-Man film. I think. We can debate that. Even more
 
 [00:11:28] Adam:  
-than that. It's such a remarkable, It's to say it's an animated movie actually doesn't do justice to the degree to which it explores animation as a medium and changes your understanding of what it can do.
+Than that. It's such a remarkable, It's to say it's an animated movie actually doesn't do justice to the degree to which it explores animation as a medium and changes your understanding of what it can do.
 
 [00:11:42] Norm:  
 And I think the fact that it was an animated film actually, in the public perception, hurt it.
@@ -386,7 +386,7 @@ I think that there's a lot of people, fans, superhero fans, comic book fans, who
 Yeah,
 
 [00:12:04] Norm:  
-and people go to theaters because, for better or worse, they want to see a live-action film most of the time. That's why Spider-Man: Far From Home or Homecoming did so well, right? And those are fine movies, but I think animation has a stigma, right? It's the same reason that very few animated films have been nominated for Best Picture, and there's still yet to be one that has surpassed that and been won Best Picture at the Oscars. This elevates the art form and is just a great movie.
+And people go to theaters because, for better or worse, they want to see a live-action film most of the time. That's why Spider-Man: Far From Home or Homecoming did so well, right? And those are fine movies, but I think animation has a stigma, right? It's the same reason that very few animated films have been nominated for Best Picture, and there's still yet to be one that has surpassed that and been won Best Picture at the Oscars. This elevates the art form and is just a great movie.
 
 [00:12:32] Adam:  
 It's a really great movie, and it deals in beautiful ways with intersectionality. Miles is a person of color, and it's a it just it felt as beautiful as watching Hamilton in some ways to me of seeing. Such a different way of approaching culture and doing a deep dive into some remarkable place.
@@ -446,7 +446,7 @@ The movie flows too because of the way the animation is interwoven with the musi
 The score. This one's very memorable,
 
 [00:16:29] Norm:  
-and this is a case for Sony making this because Sony has the rights and the connections to its library of artists.
+And this is a case for Sony making this because Sony has the rights and the connections to its library of artists.
 
 [00:16:37] Adam:  
 And it's a lot more obviously. I think it's a lot closer to Black Panther than it is to a standard MCU film. The Chance the Rapper, his album cover with him and that red baseball cap is like front and center in Miles's room for two whole scenes.
@@ -515,7 +515,7 @@ Three directors,
 Yes, three directors. One of the co writers was, I believe, Chris Miller, Phil Lord, the directors and writers of the Lego Movie, 21 Jump Street. They were producers on this, so you had their sensibility. I mean, watching this,
 
 [00:21:26] Adam:  
-it's also laugh out loud funny.
+It's also laugh out loud funny.
 
 [00:21:28] Norm:  
 It is.
@@ -560,7 +560,7 @@ But you can see these animated gifs online of frame by frame analysis of what ma
 Oh, wow.
 
 [00:22:09] Norm:  
-things, subconscious effects when Spider-Man. It's why it doesn't look like any animated Spider-Man you've seen or any Spider-Man you've seen, because they went into each frame and added a little bit to it.
+Things, subconscious effects when Spider-Man. It's why it doesn't look like any animated Spider-Man you've seen or any Spider-Man you've seen, because they went into each frame and added a little bit to it.
 
 [00:22:22] Adam:  
 Now speaking of frame by frame breakdowns, that made me think about the director of the last Mission Impossible film.
@@ -569,13 +569,13 @@ Now speaking of frame by frame breakdowns, that made me think about the director
 Yes, Chris McQuarrie,
 
 [00:22:31] Adam:  
-who just signed on to do two more back to back Mission Impossible movies.
+Who just signed on to do two more back to back Mission Impossible movies.
 
 [00:22:36] Norm:  
 Missions accepted was his tweet about it. Which was
 
 [00:22:40] Adam:  
-brilliant.
+Brilliant.
 
 [00:22:40] Norm:  
 Economical.
@@ -602,10 +602,10 @@ and released twenty 2021 and 2022 because 2020 is when Top Gun is coming out, wh
 Wow,
 
 [00:23:09] Norm:  
-contributing. He's not directing it, but
+Contributing. He's not directing it, but
 
 [00:23:11] Adam:  
-is Kelly McGillis in that?
+Is Kelly McGillis in that?
 
 [00:23:13] Norm:  
 I don't think so. I don't.
@@ -623,7 +623,7 @@ Iceman, Iceman’s.
 Yeah,
 
 [00:23:18] Adam:  
-he's on ice.
+He's on ice.
 
 [00:23:19] Norm:  
 I think it's just Tom Cruise
@@ -650,7 +650,7 @@ Come on. But the Top Gun sequel is coming out,
 I'm sorry, Goose.
 
 [00:23:28] Norm:  
-and it's strange because this has got to be the end of Mission Impossible as a series. I know that people are divided about it. There are fans and acolytes of Chris McQuarrie.
+And it's strange because this has got to be the end of Mission Impossible as a series. I know that people are divided about it. There are fans and acolytes of Chris McQuarrie.
 
 [00:23:37] Adam:  
 Tom Cruise will be like 56. He will be
@@ -710,13 +710,13 @@ I think you're talking about color separations. Yeah, that's a. I think that's a
 Right,
 
 [00:24:59] Norm:  
-like the individual pixels being split apart, but because I think some people have said that watching visually it's so loud,
+Like the individual pixels being split apart, but because I think some people have said that watching visually it's so loud,
 
 [00:25:08] Adam:  
 Yeah,
 
 [00:25:08] Norm:  
-that it almost takes you know 10 15 minutes to acclimate yourself.
+That it almost takes you know 10 15 minutes to acclimate yourself.
 
 [00:25:14] Adam:  
 It definitely does.
@@ -785,13 +785,13 @@ I think of a teenager.
 Right.
 
 [00:26:46] Norm:  
-of it all still resonates. But I grew up with the Peter Parker in the comics when Todd McFarlane was doing it and J. Michael Straczynski was doing it a little older, and that's a Peter Parker that I had never seen on screen either. A more mature someone who's been doing it for 10, 15 years,
+Of it all still resonates. But I grew up with the Peter Parker in the comics when Todd McFarlane was doing it and J. Michael Straczynski was doing it a little older, and that's a Peter Parker that I had never seen on screen either. A more mature someone who's been doing it for 10, 15 years,
 
 [00:27:04] Adam:  
 Yeah,
 
 [00:27:04] Norm:  
-and is confident about it. So I was really happy to see that Peter Parker, portrayed.
+And is confident about it. So I was really happy to see that Peter Parker, portrayed.
 
 [00:27:08] Adam:  
 a wonderful voice characterization of the character. You are immediately drawn to him, and then the other universe Peter Parker, who's voiced by that guy from the
@@ -818,13 +818,13 @@ In fact, the John Mulaney Spider Pig,
 Yeah,
 
 [00:27:43] Adam:  
-unbelievably great.
+Unbelievably great.
 
 [00:27:45] Norm:  
 I don't. We're not in spoiler territory, so I don't want to talk about some of the jokes, but there are some jokes that
 
 [00:27:50] Adam:  
-this will fit in your pocket.
+This will fit in your pocket.
 
 [00:27:51] Norm:  
 I know. I know.
@@ -848,7 +848,7 @@ Oh gosh, we have some for community members. We have some new how-to videos. Kay
 At some point, I want to do one of those the cotton balls lit from the inside to be the rocket taking off. I think you might have
 
 [00:28:47] Norm:  
-we just did one.
+We just did one.
 
 [00:28:48] Adam:  
 Yeah, I think I saw it over there.
@@ -887,7 +887,7 @@ Yeah, lots lots going on.
 Lots going on. Will, I hope you listen to this podcast and regret not being here. But we'll do
 
 [00:30:21] Adam:  
-we'll do a spoiler cast with you, Will, and I will watch Spider Verse again before then.
+We'll do a spoiler cast with you, Will, and I will watch Spider Verse again before then.
 
 [00:30:25] Norm:  
 Yeah, awesome. Thank you out there. We'll see you next time. Thanks for listening this week. We'll see you next week.

@@ -11,13 +11,13 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:03] Mark Rober:  
-and I'm Mark.
+And I'm Mark.
 
 [00:00:04] Adam:  
 Mark Rober,
 
 [00:00:06] Norm:  
-special guest.
+Special guest.
 
 [00:00:07] Adam:  
 It seems crazy that you have not yet been on the podcast.
@@ -62,7 +62,7 @@ Maybe we shouldn't say that. Yeah,
 I'm gonna. There'll be parts of this episode I'm going to bleep out. Names, locations,
 
 [00:01:05] Mark Rober:  
-which by the way, this can I take a timeout to say? If I do say something and it's like I want to rephrase it, I can go back and edit it.
+Which by the way, this can I take a timeout to say? If I do say something and it's like I want to rephrase it, I can go back and edit it.
 
 [00:01:11] Norm:  
 100%.
@@ -113,7 +113,7 @@ The problem is, you got so much freaking cool stuff, right?
 I just came to an interesting maker's perspective, however, in which I keep everything because everything I keep because it's got some level of interest, to me.
 
 [00:02:21] Mark Rober:  
-sparks joy,
+Sparks joy,
 
 [00:02:23] Adam:  
 Yeah, it sparks joy, or it sparks like, oh, that could be useful, right? And I've started. I've come to the realization that half of that stuff I can get rid of because it's shapes that I thought were interesting, and that I think, oh, maybe I'll use that in a thing. But that's a prop-based sort of ideation, and that's a certain kind of building that I don't do anymore very much. Because now,
@@ -191,7 +191,7 @@ Yeah. You know it's funny. I like talk to crowds and. I'll do appearances, like 
 Yeah, sure.
 
 [00:04:55] Adam:  
-and people ask you questions about your process and about how you store and move things around the cabin. And one of the ones that this is a joke I've been working on, which is to explain to a crowd that every one of us has a drawer in the kitchen that you haven't seen the bottom of in a decade.
+And people ask you questions about your process and about how you store and move things around the cabin. And one of the ones that this is a joke I've been working on, which is to explain to a crowd that every one of us has a drawer in the kitchen that you haven't seen the bottom of in a decade.
 
 [00:05:11] Mark Rober:  
 That's right,
@@ -221,7 +221,7 @@ Can we talk about your
 Yeah? Let's talk
 
 [00:05:57] Adam:  
-about your newest escapade
+About your newest escapade
 
 [00:05:59] Mark Rober:  
 My proverbial junk drawer. Yeah.
@@ -233,7 +233,7 @@ You are matriculating from an itinerant television appearer
 Mm-hmm.
 
 [00:06:05] Adam:  
-to a person with a show on television.
+To a person with a show on television.
 
 [00:06:08] Mark Rober:  
 Yeah.
@@ -272,10 +272,10 @@ But if you don't, then we'll have a bunch of remote control ones. And there's ju
 Yeah,
 
 [00:07:50] Mark Rober:  
-and they see it, so they get out and move it, and then as soon as they get back in their car, you just
+And they see it, so they get out and move it, and then as soon as they get back in their car, you just
 
 [00:07:55] Adam:  
-keep moving it back.
+Keep moving it back.
 
 [00:07:56] Mark Rober:  
 Or you have it like coming towards their car it looks like the wind. And then they're like, " Should I get out?" And then you stop it, and they're like, " Okay." And they put it in reverse, and then you just floor it.
@@ -293,7 +293,7 @@ The carts themselves, are camera platforms.
 That's right. That's a good point. Yeah,
 
 [00:08:17] Adam:  
-you're gonna.
+You're gonna.
 
 [00:08:18] Mark Rober:  
 And then they'll come out and they're like, " What the heck?" To get it, and then you just you have them chase it around, but it'll just be just faster than a human. So then it'll loop back and keep hitting their car. But another important part is like there'll be foam on the front of the carts because we want all this to be super harmless. Like I don't like a prank that's like messes up. So not only is it harmless, so everyone that allows you to cheer for it, but these are punks who are doing the wrong thing. So that'll further allows the audience at home to be like, I can get behind this.
@@ -314,7 +314,7 @@ Yeah, yeah, yeah. And same with me. That's not my mo. I mean, even with the glit
 Well, they got glitter in their house. Yeah, yeah,
 
 [00:09:20] Mark Rober:  
-they have fabulous payoff in other ways.
+They have fabulous payoff in other ways.
 
 [00:09:23] Adam:  
 Do you have have you had people willing to sign an appearance release?
@@ -347,7 +347,7 @@ Look, our president has shown that there is little downside to that.
 Oh my god,
 
 [00:10:20] Norm:  
-any publicity. But they're pretty diligent on television. I mean, you guys did it too, right? Yeah.
+Any publicity. But they're pretty diligent on television. I mean, you guys did it too, right? Yeah.
 
 [00:10:25] Adam:  
 Well, we always, I mean, so where we ended up with the difficulties was like you, our ethos on MythBusters was never to make a fool out of anybody, right? Yeah. Which is why we never did an episode about dowsing, which is to hold a fork stick and look for water, which is totally bullshit, by the way. No one's dowsing's never survived double blind tests. I don't care if your grandpa's a dowser; he's not full of shit. He probably totally believes it, and people may pick up visual cues from the landscape about water, but it's not from the fork stick. That being said, in order to do an episode about dowsing, I'd have to have a control. I'd have to bring someone on, yeah, and I'd have to show them failing, and I'd make them a fool, and that's not. The narrative of MythBusters.
@@ -383,7 +383,7 @@ Yeah, that's right. So my yeah, YouTube is still my first love, and I've pushed 
 Yeah,
 
 [00:12:11] Mark Rober:  
-honestly, several one or two emails a week where it's like, " Hey, let's take what you do on YouTube, only let's put it on TV."
+Honestly, several one or two emails a week where it's like, " Hey, let's take what you do on YouTube, only let's put it on TV."
 
 [00:12:20] Adam:  
 Sure.
@@ -392,7 +392,7 @@ Sure.
 Where it's like, where I could make less money, I fewer people will see it, and I won't have creative control. Like, where do I sign? That sounds amazing, right? So it's like
 
 [00:12:29] Adam:  
-that's what's amazing about going out with Kimmel. That's really, really a terrific collaboration.
+That's what's amazing about going out with Kimmel. That's really, really a terrific collaboration.
 
 [00:12:34] Mark Rober:  
 That's right.
@@ -428,13 +428,13 @@ Your first first love.
 That's right, my first first love at NASA. So yeah, we'll film that. But yeah, I have all my videos planned out, and so they're in different stages, which is why I'm able hopefully to do some bigger stuff. Is you know, it just takes a long time for some of these builds, and
 
 [00:13:44] Adam:  
-yeah,
+Yeah,
 
 [00:13:44] Mark Rober:  
 Yeah,
 
 [00:13:45] Adam:  
-and the television show is going to absorb your life like a sponge. I know.
+And the television show is going to absorb your life like a sponge. I know.
 
 [00:13:51] Mark Rober:  
 It makes me so sad because I people keep promising that won't be the case, but there are people who are incentivized to tell me that, and so I trust you more than I trust them.
@@ -452,13 +452,13 @@ I was, I, early in MythBusters tenure. I hired my first assistant, and to be fra
 Yeah, and like so, example. What would they do? Like as an example,
 
 [00:14:32] Adam:  
-they'd be able to like take care of stuff that some of the more quotidian stuff that sucks up time that you don't have to do.
+They'd be able to like take care of stuff that some of the more quotidian stuff that sucks up time that you don't have to do.
 
 [00:14:39] Mark Rober:  
 Right.
 
 [00:14:39] Adam:  
-like it's not required that I screw 150 screws on this thing.
+Like it's not required that I screw 150 screws on this thing.
 
 [00:14:43] Mark Rober:  
 Got it.
@@ -494,7 +494,7 @@ The first rough cut,
 Yeah,
 
 [00:15:21] Adam:  
-will make you want to cut yourself.
+Will make you want to cut yourself.
 
 [00:15:24] Mark Rober:  
 Oh, thank you. Well, thank you for preparing me for that.
@@ -518,7 +518,7 @@ So that's the specific thing. In each video, you have a set of invisible algorit
 Yeah.
 
 [00:15:49] Adam:  
-and it will be its own thing. But the first assembly cut is how you all figure out what it's going to be, and thus it's not going to be anything like it's going to be kind of weird and misplaced paste, and there's going to be strange points in it, and you're going to feel like we have no idea what we're doing.
+And it will be its own thing. But the first assembly cut is how you all figure out what it's going to be, and thus it's not going to be anything like it's going to be kind of weird and misplaced paste, and there's going to be strange points in it, and you're going to feel like we have no idea what we're doing.
 
 [00:16:05] Mark Rober:  
 I'm really glad you said that because honestly, that's probably next to time. That's my number one fear because I've done stuff. I did a thing with Shark Week last week or last year with Discovery Channel, and with the same raw footage, they made a cut, and I made my YouTube video. And I may get in trouble for saying this, but when I watched like what I did and what they did, I'm just like, what they did feels like typical TV.
@@ -530,7 +530,7 @@ Yep.
 Like
 
 [00:16:28] Norm:  
-that's what the editors are trained for. It's with the audience, right? Yeah.
+That's what the editors are trained for. It's with the audience, right? Yeah.
 
 [00:16:31] Mark Rober:  
 They suspenseful. They build up suspense at a moment that wasn't suspenseful, and it felt artificial to me. And I'm just like, I'm terrified. And I brought this up. Like, I need to have real control over the edit because I think that's part of the special sauce of like what I do with the channel. Like, I want to be part of that, and I'm terrified it's going to come across as like not my brand and feel like typical TV.
@@ -590,7 +590,7 @@ But it had all these beats in it that were indicative of how we wanted the show 
 That's the problem solving? It's your problem solving, and it's like a movie, right. Pre production, when you film and when you edit,
 
 [00:18:40] Adam:  
-you have a huge leg up in that you've already been a you've already you are a problem solver in this realm.
+You have a huge leg up in that you've already been a you've already you are a problem solver in this realm.
 
 [00:18:45] Mark Rober:  
 Right. Yeah.
@@ -686,7 +686,7 @@ Or somewhat, some in the Bay Area.
 That's right, because I live up here like you. So yeah, the lair where we kind of come and ideate and do that stuff. We'll be up here just to make it easier on me. We and then we'll go across the country and critically, in one party record states, our lawyers have already told us because like there's certain states that you need permission from both
 
 [00:21:33] Adam:  
-parties.
+Parties.
 
 [00:21:34] Mark Rober:  
 You know,
@@ -704,13 +704,13 @@ You know what's funny though about lawyers?
 Yeah,
 
 [00:21:57] Adam:  
-is that you start out a thing like from the abstract, you're like, well, we'll just figure out what the rules are, and the answer is there aren't really any specific rules. It's more like what is the safest path to take?
+Is that you start out a thing like from the abstract, you're like, well, we'll just figure out what the rules are, and the answer is there aren't really any specific rules. It's more like what is the safest path to take?
 
 [00:22:08] Norm:  
 The risk assessment.
 
 [00:22:09] Adam:  
-market will bear that someone will that you are protected.
+Market will bear that someone will that you are protected.
 
 [00:22:12] Mark Rober:  
 That's right. It's managing risk,
@@ -731,7 +731,7 @@ And how risky, right?
 Totally,
 
 [00:22:19] Mark Rober:  
-because it's in the lawyer's incentive. It's misaligned incentives. They they're just going to say like no to everything.
+Because it's in the lawyer's incentive. It's misaligned incentives. They they're just going to say like no to everything.
 
 [00:22:24] Adam:  
 Someone said this to me at the beginning of my divorce, 15, 18 years ago. They said, " Look, the problem about bringing lawyers into it, they have to be brought in, but lawyers operate within an adversarial system.
@@ -740,19 +740,19 @@ Someone said this to me at the beginning of my divorce, 15, 18 years ago. They s
 Yeah,
 
 [00:22:37] Adam:  
-that is, it's not that they want to do that. That's just how it works. And so it's like this, and so it's really hard to shift that that perspective.
+That is, it's not that they want to do that. That's just how it works. And so it's like this, and so it's really hard to shift that that perspective.
 
 [00:22:47] Mark Rober:  
 And like the more adversarial they are, like the longer it drags on, the more they get paid. Like,
 
 [00:22:53] Adam:  
-so on MythBusters, the legal team at Beyond Productions would sit and watch every single episode, like all six lawyers for Beyond, and they would look for any product names that were spottable within that they'd have to go then and blur, and they'd be like high fiving each other for spotting product. No, I know it drives me crazy.
+So on MythBusters, the legal team at Beyond Productions would sit and watch every single episode, like all six lawyers for Beyond, and they would look for any product names that were spottable within that they'd have to go then and blur, and they'd be like high fiving each other for spotting product. No, I know it drives me crazy.
 
 [00:23:09] Mark Rober:  
 Drives me crazy, the worst. Yeah,
 
 [00:23:13] Adam:  
-off camera, I showed you one of my favorite techniques for obscuring a logo.
+Off camera, I showed you one of my favorite techniques for obscuring a logo.
 
 [00:23:16] Mark Rober:  
 I'm totally using that.
@@ -800,7 +800,7 @@ What?
 It's like, and I to me, I want to get like
 
 [00:25:15] Norm:  
-not in China though.
+Not in China though.
 
 [00:25:16] Mark Rober:  
 I want to get self righteous and judge that, but then I'm like, wait, hold up. I quit my dream job at NASA to make YouTube videos.
@@ -824,13 +824,13 @@ That's awesome.
 You turn off the lights. You come back in the morning, and it's like the gym is
 
 [00:25:46] Adam:  
-so a Roomba that
+So a Roomba that
 
 [00:25:48] Mark Rober:  
-yes,
+Yes,
 
 [00:25:49] Adam:  
-domino.
+Domino.
 
 [00:25:50] Mark Rober:  
 My first thought was Roomba too, and this is why this has been an idea on my bucket list for like two or three years, and I've tried to go at this like several times. The problem with the Roomba, I don't want to give too much away, but it doesn't scale.
@@ -842,7 +842,7 @@ Right, right. Because you need to put hundreds of pounds of shit into it,
 That's right.
 
 [00:26:07] Adam:  
-or it has to keep going back and getting stuff.
+Or it has to keep going back and getting stuff.
 
 [00:26:08] Mark Rober:  
 It just does not scale.
@@ -854,7 +854,7 @@ Both of which are really difficult engineering challenges.
 Very difficult
 
 [00:26:12] Adam:  
-to have something that can drive weighing 150 pounds and then drive weighing. 100 pounds less than that,
+To have something that can drive weighing 150 pounds and then drive weighing. 100 pounds less than that,
 
 [00:26:18] Mark Rober:  
 less than that, and the precision you need, and like loading it, like how do you load it? That's a huge problem in and of itself.
@@ -881,13 +881,13 @@ Okay, okay, okay. I'm understanding now more of this.
 So the circulation has to happen quickly. A coin has to be gotten to it. You could probably do it with
 
 [00:27:18] Norm:  
-the same coin.
+The same coin.
 
 [00:27:19] Adam:  
 It doesn't. Actually, you could probably do it with multiple coins, but
 
 [00:27:23] Mark Rober:  
-that doesn't necessarily. Yeah, yeah. So same issue here. It's the scale of it. And like even, and I'm guilty of this. When you told me that, I was like, I could do that. And then the more you talked about it was like, oh right,
+That doesn't necessarily. Yeah, yeah. So same issue here. It's the scale of it. And like even, and I'm guilty of this. When you told me that, I was like, I could do that. And then the more you talked about it was like, oh right,
 
 [00:27:34] Adam:  
 No. So here's the one more wrinkle: is that when Matt did it, he wanted to find out how often it did heads or tails, and at 10,000 flips, a British pound coin, which is my favorite coin, actually landed on its edge 14 times out of 10,000 flips.
@@ -938,13 +938,13 @@ So I, I now I'm sort of I'm having this fantasy. I'm picturing you at a cocktail
 Yeah,
 
 [00:29:25] Adam:  
-and them saying, " What do you do?"
+And them saying, " What do you do?"
 
 [00:29:27] Mark Rober:  
 Yeah,
 
 [00:29:27] Adam:  
-and you saying, " I'm a YouTuber," and they're thinking, " Well, that's really cute, young man."
+And you saying, " I'm a YouTuber," and they're thinking, " Well, that's really cute, young man."
 
 [00:29:32] Mark Rober:  
 Yeah.
@@ -983,7 +983,7 @@ Yeah, but yeah, yeah. I think like yeah. Generally, if like someone asks me on a
 Yeah,
 
 [00:30:27] Mark Rober:  
-like I won't even. I mean, sometimes if it gets into it, I'll say it, but like it's such a complicated thing to explain without sounding lame.
+Like I won't even. I mean, sometimes if it gets into it, I'll say it, but like it's such a complicated thing to explain without sounding lame.
 
 [00:30:34] Adam:  
 And there's a
@@ -1166,10 +1166,10 @@ I'm so into this. This is so awesome.
 And that's kind of like I that that's I wouldn't get to do that. It's almost like a set. It's almost something like that. And I'm gonna work with like production or what do you call the people who like the set designers, and we'll like storyboard stuff. So that's gonna be like fun,
 
 [00:36:16] Adam:  
-dude. That's fabulous. I mean, the thing is, is that's an extension of what you do anyway. Like, I wouldn't this be cool if
+Dude. That's fabulous. I mean, the thing is, is that's an extension of what you do anyway. Like, I wouldn't this be cool if
 
 [00:36:21] Mark Rober:  
-that? Yeah, totally. And on my YouTube channel, I probably wouldn't like go to that extreme, or I tend to not like think so big. So this will just be a fun experience for me to like see what it's like. When you have a team at your disposal and really, really good creative people to like help you and collaborate with, like that's the part I'm pretty excited about.
+That? Yeah, totally. And on my YouTube channel, I probably wouldn't like go to that extreme, or I tend to not like think so big. So this will just be a fun experience for me to like see what it's like. When you have a team at your disposal and really, really good creative people to like help you and collaborate with, like that's the part I'm pretty excited about.
 
 [00:36:40] Adam:  
 I'll bet.
@@ -1247,10 +1247,10 @@ Oh, really?
 That's how I survived such a long-term
 
 [00:38:31] Mark Rober:  
-true
+True
 
 [00:38:31] Adam:  
-freight train.
+Freight train.
 
 [00:38:32] Mark Rober:  
 Because you filmed it up here in the Bay Area.
@@ -1352,7 +1352,7 @@ Yeah.
 Doing that,
 
 [00:41:28] Mark Rober:  
-yeah.
+Yeah.
 
 [00:41:28] Adam:  
 This guy was doing that in a coffee shop.
@@ -1379,7 +1379,7 @@ He's watching this guy chat with his friends,
 Yeah.
 
 [00:42:07] Adam:  
-but constantly tweeting on Twitter.
+But constantly tweeting on Twitter.
 
 [00:42:09] Norm:  
 Sure.
@@ -1412,13 +1412,13 @@ I've seen people who do like do the they mind people or they hang around people 
 Oh,
 
 [00:43:20] Mark Rober:  
-that's funny! Right next to him,
+That's funny! Right next to him,
 
 [00:43:22] Norm:  
 Right next to them, and so like you see them realize over time, like
 
 [00:43:24] Mark Rober:  
-that's funny.
+That's funny.
 
 [00:43:24] Norm:  
 Wait, are you talking to me? And look, I'm still on the phone too.
@@ -1457,7 +1457,7 @@ Oh, really?
 Because, no,
 
 [00:44:10] Mark Rober:  
-speech jammers.
+Speech jammers.
 
 [00:44:11] Adam:  
 Oh, not speech jammers. You can't use an active radio signal jammer in the United States because of the FCC rules. But a passive radio jammer. So suppose someone's out in public talking on the phone, and you get like people moving. Basically, they move a Faraday cage around him, and his phone cuts out. And they basically bring screens near him and shut his phone down.
@@ -1478,7 +1478,7 @@ Yeah, yeah, yeah, yeah.
 For other violations of social norms,
 
 [00:44:41] Mark Rober:  
-and we'll take them. I think we're actually going to put out like we have a bunch that we're doing, but I think this the beauty of this is it this resonates with so many people, kind of like with MythBusters. Like, what myths would you want? It you guys would put that call out, right?
+And we'll take them. I think we're actually going to put out like we have a bunch that we're doing, but I think this the beauty of this is it this resonates with so many people, kind of like with MythBusters. Like, what myths would you want? It you guys would put that call out, right?
 
 [00:44:53] Adam:  
 Yeah, of course.
@@ -1487,10 +1487,10 @@ Yeah, of course.
 So this is the same. Like
 
 [00:44:54] Adam:  
-from Twitter,
+From Twitter,
 
 [00:44:55] Mark Rober:  
-what bothers you the most? And let me get like the vigilante justice for you.
+What bothers you the most? And let me get like the vigilante justice for you.
 
 [00:45:00] Adam:  
 We will include links to all your social feeds in the comments below, so people can go and tag you.

@@ -17,13 +17,13 @@ I'm Adam.
 I'm Simone,
 
 [00:00:43] Adam:  
-and we have guest Simone,
+And we have guest Simone,
 
 [00:00:45] Norm:  
-co-host,
+Co-host,
 
 [00:00:46] Adam:  
-co-host.
+Co-host.
 
 [00:00:46] Simone:  
 Co-host.
@@ -32,7 +32,7 @@ Co-host.
 Yeah, no, really,
 
 [00:00:47] Simone:  
-really, can I level up to co-host, please? Stop being guest.
+Really, can I level up to co-host, please? Stop being guest.
 
 [00:00:52] Norm:  
 Yeah, it always feels - it's always because it feels special when you're in the office.
@@ -56,16 +56,16 @@ So first of all, we apologize. We
 I'm sorry.
 
 [00:01:09] Norm:  
-haven't been recording for a couple
+Haven't been recording for a couple
 
 [00:01:10] Adam:  
 I apologize.
 
 [00:01:11] Norm:  
-weeks because of travels, the holidays,
+Weeks because of travels, the holidays,
 
 [00:01:14] Adam:  
-and I didn't plan very well.
+And I didn't plan very well.
 
 [00:01:15] Norm:  
 Adam's very busy. Things are coming up, but you've also. I mean, that means there's a lot to catch up on.
@@ -83,7 +83,7 @@ The biggest thing is that I was in. I went to Europe. I just was in Los Angeles 
 Oh.
 
 [00:02:26] Adam:  
-where he met his future wife that night.
+Where he met his future wife that night.
 
 [00:02:28] Simone:  
 Oh, really?
@@ -125,7 +125,7 @@ Oh,
 So I know that there is a word that they have that means like that specifically means like that warm feeling you have when you're with family at the holidays. All of Amsterdam feels like that word the windows. There's no curtains on the windows. It's just inside of every house. You can see this warm tableau of European domesticity. Of
 
 [00:03:47] Norm:  
-is there something in the air?
+Is there something in the air?
 
 [00:03:47] Adam:  
 Cooking and chatting.
@@ -173,7 +173,7 @@ I totally forgot. I forgot about. Yeah.
 But how do you handle? Like, I feel when I do a trip, and I kind of try to do it in bulk. But even just three pit stops, it really gets to me. How do you do it with so many different stops and so many different things? Like
 
 [00:04:23] Adam:  
-through hard experience,
+Through hard experience,
 
 [00:04:23] Unknown speaker:  
 What's the trick to the trade?
@@ -200,7 +200,7 @@ Yeah, I was mind blown. I kind of thought of it as like a okay, like let's go an
 Aren't those kids amazing?
 
 [00:05:47] Simone:  
-but they were amazing.
+But they were amazing.
 
 [00:05:48] Adam:  
 So this is this group is Oakland School for the Arts choir called Vocal Rush. They do a lot of different gigs. They Do they were playing at Yoshi's the night you saw them, Yoshi's Jazz Club in Oakland. But they also do corporate gigs. You can hire them for your corporate event. They're not that expensive, and they're incredible. I mean, really, like mind-blowingly great. And I love traveling with them. I love going to other. I went to Memphis with them last year. I saw them all in London, and I watched them perform. And the London acapella conference was just lovely. So this is like great acapella groups from all over the world performing. Showing you what acapella looks like from all these different cultural standpoints.
@@ -296,10 +296,10 @@ It's really difficult because I feel that my I kind of revert to wanting to kind
 Yeah,
 
 [00:10:39] Simone:  
-and it's
+And it's
 
 [00:10:41] Norm:  
-just really. And people take it the wrong way.
+Just really. And people take it the wrong way.
 
 [00:10:42] Adam:  
 And
@@ -323,10 +323,10 @@ I think it's really difficult not to let it get to you. Like I, I've had nightma
 Oh.
 
 [00:12:04] Simone:  
-and it just like,
+And it just like,
 
 [00:12:12] Adam:  
-is this because people are particularly threatening or shitty?
+Is this because people are particularly threatening or shitty?
 
 [00:12:15] Simone:  
 No, no, no, no. It has it hasn't been that bad, but just because it feels like it just gets under your skin. All the stuff that's happening, and it's really it is hard not to be engaged in it, and at the same time keep an emotional distance to it. I've I just feel that it really creeps in into into everything, and I'm also like, I mean, raging on Twitter in all its glory, but I'm also like, is what is that actually helping?
@@ -341,7 +341,7 @@ It's I don't know. It's just difficult to know what actually makes a difference.
 Yes, but and that so there's a Gandhi quote which I love, which is, " It may feel that what you're doing is insignificant, but it's vital that you do it." And those numbers of people respectfully protesting, lending their voice, nonviolent noncooperation, and I recognize even there are liberal voices that totally disagree with me on this, but to me that has a real weight to it. And the protests around the country in airports, the lawyer pools working together to make sure that we are still a country of laws where people have the rights enshrined in our constitution is really vital. And I I really appreciated watching how that those protests. Played out around the country,
 
 [00:14:03] Norm:  
-and it motivates me to be more informed, to be better informed, and to support the institutions like news, like journalism that we have maybe taken for granted over the past couple of cycles.
+And it motivates me to be more informed, to be better informed, and to support the institutions like news, like journalism that we have maybe taken for granted over the past couple of cycles.
 
 [00:14:14] Adam:  
 There's one thing that's driving me crazy. Okay, and then we're going to move off of politics. One thing, that’s one last thing that drives me crazy, which is a term I read about in Russian politics called " whataboutism," which is I will tweet something like I did the other night, like I disagree with Potus's stance on this, and someone will say, " What about Obama did blah blah blah," and I like I fully appreciate that I may agree with you that I didn't think Obama's policy back in the past. I'm not saying that Potus is unique and a unicorn in his politic political leanings, or that I'm only disagreeing with him and I've never disagreed with a Democratic president. Whataboutism is a way to kind of like flash bang, throw you off the conversation. What Obama did in the past isn't what I'm talking about. I'm talking about I have a specific issue with this thing that's happening here. And Twitter is packed with what aboutism?
@@ -368,7 +368,7 @@ Do you have anything fun things that's happened? I love you're wearing a trip pa
 I am wearing a trip patch that you gave me, which I'm really
 
 [00:15:28] Adam:  
-designed by my friend Isaac Hathaway. So actually, my son's best friend, and I say sons plural. He's both of my son's best friend.
+Designed by my friend Isaac Hathaway. So actually, my son's best friend, and I say sons plural. He's both of my son's best friend.
 
 [00:15:35] Simone:  
 Really?
@@ -446,7 +446,7 @@ Like the article that I read about entrepreneurs who look for kickstarters that 
 Yeah,
 
 [00:18:16] Adam:  
-jump in before. That's the worst. That makes me really angry.
+Jump in before. That's the worst. That makes me really angry.
 
 [00:18:20] Norm:  
 Yeah.
@@ -476,7 +476,7 @@ Yeah, no, gosh,
 [unclear: I am invalidated / Vindicated] out of all the stuff that's
 
 [00:19:18] Simone:  
-going on. You're you're okay You're not.
+Going on. You're you're okay You're not.
 
 [00:19:20] Adam:  
 Let's see what else has happened. Oh, I watched Doctor Strange. Have you seen Doctor Strange?
@@ -512,7 +512,7 @@ I just feel really bad because I feel that Stranger or Doctor Strange and the St
 Beyond, yeah.
 
 [00:19:56] Simone:  
-two like movies that kind of you the tested people are like Simone have to watch this and I've fallen asleep both times. I'm like I'm a fraud.
+Two like movies that kind of you the tested people are like Simone have to watch this and I've fallen asleep both times. I'm like I'm a fraud.
 
 [00:20:07] Norm:  
 You don't have to watch anything.
@@ -629,7 +629,7 @@ It is, yeah. I feel like I'm gonna hurt myself one one day badly because you're 
 Yourself,
 
 [00:23:03] Simone:  
-and it was it's a pretty big. Like they built the bed like a fucking house. Like it's heavy. I bet it's like leaning on like 200-300 pounds. And I'm like, no, I'm just gonna lower it. I could call over my friend, but no, I'm just gonna do it myself. And I just, I don't know. It's just a lot of folly.
+And it was it's a pretty big. Like they built the bed like a fucking house. Like it's heavy. I bet it's like leaning on like 200-300 pounds. And I'm like, no, I'm just gonna lower it. I could call over my friend, but no, I'm just gonna do it myself. And I just, I don't know. It's just a lot of folly.
 
 [00:23:42] Adam:  
 I do the same thing. I had I used to have a benchtop Enco Mill here. It weighs 600 pounds, and I got it onto its stand myself alone here. And I did it carefully. Don't worry. But I love doing stuff like that. I'm like you. I'm not gonna call people on a Sunday. I'm just gonna be like, let's just work through this problem.
@@ -641,7 +641,7 @@ Yeah, it's also like it is extra satisfying because you're like, no, I did it my
 Yeah, straps,
 
 [00:24:18] Simone:  
-straps. Yeah, that you have for cars. So I got to find a few of those and like threw them over one of the ribs in my house and lower it. It was really sweaty when I did it and kind of nerve wracking because I was like, this thing could just like fall straight down the staircase, but it worked out fine. But yeah, it's stupid. You should just call people because you can also like break your back. Nobody would notice.
+Straps. Yeah, that you have for cars. So I got to find a few of those and like threw them over one of the ribs in my house and lower it. It was really sweaty when I did it and kind of nerve wracking because I was like, this thing could just like fall straight down the staircase, but it worked out fine. But yeah, it's stupid. You should just call people because you can also like break your back. Nobody would notice.
 
 [00:24:40] Norm:  
 It's your equivalent of going into from the grocery store with all the grocery bags in one go.
@@ -653,7 +653,7 @@ Yeah, right.
 Yep. I
 
 [00:24:48] Simone:  
-living on the wild side.
+Living on the wild side.
 
 [00:24:49] Adam:  
 I've been playing some music. Have we talked about the guitar thing?
@@ -665,7 +665,7 @@ No.
 Okay. So
 
 [00:24:54] Simone:  
-the guitar thing.
+The guitar thing.
 
 [00:24:54] Adam:  
 Well, the guitar. Both my sons play guitar really well. They're both far better musicians than I will ever be, which is awesome. And. I have decided to put a. I decided for Brain Candy. I wanted a song in the show, and a friend of mine, who's a wonderful musician, Ken Pattengale from the Milk Carton Kids, wrote this beautiful song for our show, specifically for Brain Candy, for the ukulele. And I've been playing the ukulele and practicing the song so that we can sing it on stage. It's really really fun. First of all, that's really fun. Second of all, I've been playing ukulele. I have a couple of them, and I realized I wanted a deeper tone out of the ukulele, so I bought a baritone uke, which I'm not going to use on the tour. But I also I liked the deeper tone, and then I realized this is almost a guitar. So I went to my son, thing too, and I was like, " Is there a guitar that's a little smaller? Because I can't deal with the dreadnought, the big size guitar that everyone plays." And he said, " Oh yeah, you want a parlor guitar?" And I was like, " And the neck is too thin for my fat fingers." And he's like, " Oh, you want a classical neck?" So I bought a parlor guitar with a classical neck and. It's been really fun. I've just been slowly learning some chords and learning some songs.
@@ -680,7 +680,7 @@ I was told by my son's music teacher at his old school that the biggest secret i
 Yeah,
 
 [00:26:27] Adam:  
-which is it's the bass is almost as tall as Penn.
+Which is it's the bass is almost as tall as Penn.
 
 [00:26:49] Simone:  
 Can I request a song for on your ukulele if you are going to learn a new song?
@@ -725,10 +725,10 @@ It might, who knows? You're right.
 It might
 
 [00:28:15] Adam:  
-come back. And now you've said it in public, so
+Come back. And now you've said it in public, so
 
 [00:28:17] Simone:  
-maybe it doesn't get around. Yeah, I was gonna put it out there.
+Maybe it doesn't get around. Yeah, I was gonna put it out there.
 
 [00:28:20] Adam:  
 Someone asked me on Twitter, " Have you ever seen Phineas and Ferb?" And I was like, " I didn't say this, but seen it. I played, Jamie and I played all the stormtroopers in their Star Wars episode.
@@ -746,7 +746,7 @@ And you did a voiceover for that?
 We did. Yeah, they did a Star Wars episode, and they hired Jamie and I to do all of the stormtroopers on the theory that they were just a small number of clones, for instance. Yes,
 
 [00:28:56] Simone:  
-but you've done a lot of voices. Like I know you have the Simpsons episode.
+But you've done a lot of voices. Like I know you have the Simpsons episode.
 
 [00:29:00] Adam:  
 Yeah, we were Jamie and I were Simpsonized. Yeah, and then when I was a kid, I actually my father. I've said this on the podcast. My father was an animator on Sesame Street. Did many animated spots, and I did some of the voiceovers for those too. Yeah, I look voiceover work; it's the best.
@@ -767,7 +767,7 @@ No,
 I can get behind that.
 
 [00:29:25] Adam:  
-face for radio, as they say in the halls of NPR.
+Face for radio, as they say in the halls of NPR.
 
 [00:29:27] Norm:  
 You guys talked to Angus about this about voiceover work.
@@ -785,7 +785,7 @@ Oh, really?
 And that's a tease because the guys haven't seen this yet. But one of our new friends is Angus MacLane, who's a Pixar director and
 
 [00:29:46] Adam:  
-master Lego builder.
+Master Lego builder.
 
 [00:29:47] Norm:  
 Master Lego builder,
@@ -800,7 +800,7 @@ And he's going to be on the show Building Lego with Simone and Adam in the futur
 It was really fun,
 
 [00:29:56] Norm:  
-and I mean, I'm surprised you guys didn't talk about voiceover animation. We got to get him back then.
+And I mean, I'm surprised you guys didn't talk about voiceover animation. We got to get him back then.
 
 [00:30:01] Simone:  
 Yeah, okay, yeah.
@@ -854,13 +854,13 @@ Yes.
 Right. Every label from a label maker displays the pleasure of the owner
 
 [00:31:29] Simone:  
-and toothbrush,
+And toothbrush,
 
 [00:31:30] Adam:  
-toothbrush,
+Toothbrush,
 
 [00:31:30] Simone:  
-fork.
+Fork.
 
 [00:31:30] Adam:  
 Yep.
@@ -899,7 +899,7 @@ So if you have an extra label maker with chooseable fonts that you'd like to beq
 Yes, thank you, Adam,
 
 [00:32:15] Adam:  
-the other thing we haven't put up the smoke video yet, have we?
+The other thing we haven't put up the smoke video yet, have we?
 
 [00:32:19] Simone:  
 What's the smoke video? What type of smoke stuff?
@@ -968,7 +968,7 @@ Yeah, and since Adam's been gone, we've been doing a lot of build projects in th
 Awesome.
 
 [00:34:30] Norm:  
-into his pieces that all perfectly fit together. And Jeremy did the software, and we have all those files online so people can can follow along and build their own.
+Into his pieces that all perfectly fit together. And Jeremy did the software, and we have all those files online so people can can follow along and build their own.
 
 [00:34:40] Adam:  
 That's awesome!
@@ -1013,13 +1013,13 @@ When thing thing one and two and I drove across the country, we went to we went.
 Really, that's even scarier
 
 [00:35:37] Adam:  
-in the summer. Twice as bad as when it's snowing, yeah.
+In the summer. Twice as bad as when it's snowing, yeah.
 
 [00:35:41] Simone:  
 Because when you get off, you just
 
 [00:35:42] Adam:  
-see hard ground and rocks below you.
+See hard ground and rocks below you.
 
 [00:35:44] Norm:  
 Yeah, you see what's actually below you.
@@ -1043,13 +1043,13 @@ I believe we're playing in San Jose,
 Yeah,
 
 [00:36:27] Adam:  
-and also in Santa Rosa. Am I wrong?
+And also in Santa Rosa. Am I wrong?
 
 [00:36:31] Norm:  
 Yeah, yeah, and that's gonna be close to the end of the tour. So end of March,
 
 [00:36:35] Adam:  
-beginning of April. We finish up in Reno on April 10th.
+Beginning of April. We finish up in Reno on April 10th.
 
 [00:36:38] Simone:  
 How much are the tickets?

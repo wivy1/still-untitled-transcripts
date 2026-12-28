@@ -56,7 +56,7 @@ I think you said you might know some people who work there
 Exactly.
 
 [00:01:09] Norm:  
-because you have friends who work at Lucas.
+Because you have friends who work at Lucas.
 
 [00:01:10] Kayte Sabicer:  
 Yeah, yeah and yeah, it was just me looking through the pictures, and I just audibly like just started screeching. Everyone goes, " Are you okay? What happened? What happened?"
@@ -77,7 +77,7 @@ Yeah.
 I mean, thinking from an editorial perspective, the magazine lots of text. If you’ve never picked up a Cinefex, it's a interesting form factor. I think these days they cover maybe four or five films per issue. They go deep dives, and yeah, you have your before after VFX shots. They love the green screen and what it looks like before and after celebrating the people in that department, but they also love. Photos of people working on the practical effects, right? Because
 
 [00:02:11] Adam:  
-and I literally grew up on Cinefex, looking at people, and then later on having the wonderful grace to work with and for some of those people that I grew up seeing in the pages of Cinefex.
+And I literally grew up on Cinefex, looking at people, and then later on having the wonderful grace to work with and for some of those people that I grew up seeing in the pages of Cinefex.
 
 [00:02:25] Kayte Sabicer:  
 Yeah, it's such a great way to form your idols and actually even be informed of this process. Because I mean, as a kid, it's not always like straightforward. I wasn't aware that model making was a thing until you start to see these behind the scenes. Or if you've ever seen Movie Magic, the old TV show, ah, I mean, there's an episode of Phil Tippett on that one that just changed my life. So yeah, this is that it was very very cool.
@@ -92,7 +92,7 @@ When you're holding on to Mr. Big, and he looks pretty complete. But are you doi
 I was just about to say. I am very proud to say that I 100% was working on him at that moment. I think I was tightening his knee joint because he actually has a gorgeous, gorgeous armature ball and socket, fully machined by Brett Foxwell, who's just a super talented.
 
 [00:03:21] Adam:  
-machinist. He's done work with me here in the shop.
+Machinist. He's done work with me here in the shop.
 
 [00:03:23] Kayte Sabicer:  
 Yeah, yeah, he's great. And so somebody actually came in while I happened to be working on him, so it was not the fake okay, just act like you're pointing at something and just smile, like I was working on him.
@@ -140,7 +140,7 @@ Also, Cinefex, we've talked about it on the podcast, but it's been a few years. 
 Yes.
 
 [00:05:50] Adam:  
-and you can buy access to their entire back catalog digitally. And as you know, Cinefex is a PhD college education in the history of 20th century special effects. It is not. A cursory dive, and even though films now are far more CG based than they are in the practical, when it was in the practical, you would hear them say, " Oh, I use this great two-part self-skinning foam that BJB just came out with,
+And you can buy access to their entire back catalog digitally. And as you know, Cinefex is a PhD college education in the history of 20th century special effects. It is not. A cursory dive, and even though films now are far more CG based than they are in the practical, when it was in the practical, you would hear them say, " Oh, I use this great two-part self-skinning foam that BJB just came out with,
 
 [00:06:15] Kayte Sabicer:  
 Right.
@@ -158,7 +158,7 @@ Well, it turns out for the people who work in those films, you people, right,
 Yeah, yeah.
 
 [00:06:40] Norm:  
-you guys, like no one gets to ask you those questions. You never get a chance to tell those stories unless it's from these outlets.
+You guys, like no one gets to ask you those questions. You never get a chance to tell those stories unless it's from these outlets.
 
 [00:06:45] Adam:  
 I mean, just imagine reading an auto magazine where they're like, " Well, it turned out a different kind of mesh worked for the oil filter, and so with some grade eight bolts and a blowtorch, I was able to." Right.
@@ -182,7 +182,7 @@ It's straddling that fine line of like a trade publication, which it kind of is
 Right.
 
 [00:07:22] Norm:  
-for people working in the industry, and a something that can still appeal to the mass market because if you watch Avengers or Solo, and I think you're educated enough at this point. And it's, I think a lot of what we do on Tested has follows the model of what Cinefex has been doing for so many years, decades.
+For people working in the industry, and a something that can still appeal to the mass market because if you watch Avengers or Solo, and I think you're educated enough at this point. And it's, I think a lot of what we do on Tested has follows the model of what Cinefex has been doing for so many years, decades.
 
 [00:07:42] Adam:  
 Well, and you're somewhat educated, but boy sitting and reading through an entire article of Cinefex is it's a deep dive, and it's deeper than you think.
@@ -191,7 +191,7 @@ Well, and you're somewhat educated, but boy sitting and reading through an entir
 They’re not afraid to have it all out there,
 
 [00:07:52] Adam:  
-not not at all. A few years ago, I successfully completed a complete set of Cinefex.
+Not not at all. A few years ago, I successfully completed a complete set of Cinefex.
 
 [00:08:01] Kayte Sabicer:  
 Whoa!
@@ -218,7 +218,7 @@ Yeah.
 There are regular holes in the lots because there are definitely certain issues, especially the early ones, are very difficult
 
 [00:08:38] Adam:  
-to find. Oh yeah. The Blade Runner issue. That Blade Runner issue is expensive if you can find it.
+To find. Oh yeah. The Blade Runner issue. That Blade Runner issue is expensive if you can find it.
 
 [00:08:46] Kayte Sabicer:  
 Actually, someone the other day just said to me, " Oh, you know, one day I was walking down the street and I just found a box of those magazines that you were just talking about. Like tons of them. Not recent though; they were all like the old ones from like the '70s and '80s. And I was just like, 'Where are they?'"
@@ -275,7 +275,7 @@ Well, speaking of autographs, we had quite a renowned guest in the shop yesterda
 Yes,
 
 [00:11:09] Adam:  
-he has a beautiful Third Man Records in Nashville and in Detroit. He's working on another space in another city. We were talking about yesterday, but he came by with a couple of his crew and hung out with us for a couple hours.
+He has a beautiful Third Man Records in Nashville and in Detroit. He's working on another space in another city. We were talking about yesterday, but he came by with a couple of his crew and hung out with us for a couple hours.
 
 [00:11:22] Kayte Sabicer:  
 It was a lovely day. Yeah.
@@ -290,7 +290,7 @@ I think, yeah. So, Tested went to Third Man Records and recorded last year's Pre
 Yeah,
 
 [00:11:39] Adam:  
-and, uh, yeah, that was, I think, the last time I'd seen him.
+And, uh, yeah, that was, I think, the last time I'd seen him.
 
 [00:11:42] Norm:  
 You, I don't know if you can tell us you relayed a story of lessons you learned there, paying off in things you were doing on MythBusters Junior.
@@ -299,7 +299,7 @@ You, I don't know if you can tell us you relayed a story of lessons you learned 
 Wait, explain
 
 [00:11:51] Norm:  
-the microphone.
+The microphone.
 
 [00:11:53] Adam:  
 Oh yes, no. So we're doing we did an episode on MythBusters Junior about a sound, and I wanted the audience. I wanted the audience to have as physical a connection to the chain of recording sound that we had on the show, and I didn't. I was able to use a microphone that I learned about in Third Man, which was a ribbon microphone, which is this absolutely infinitesimally thin ribbon of metal used to transmit the signal of sound into the recording device and we used that on the Third Man recording, and I used it on MythBusters Junior.
@@ -341,7 +341,7 @@ Just a delightful visit from an awesome maker, and I got to sit backstage and wa
 Now they
 
 [00:14:17] Adam:  
-is this going up today?
+Is this going up today?
 
 [00:14:18] Norm:  
 No, a couple of days later.
@@ -368,7 +368,7 @@ Oh, he talked, Jack talked extensively about how much better that made the shows
 And at that point,
 
 [00:14:45] Adam:  
-without people sitting there holding this up, he said people would come up to him after the show and be like, " Oh, I got I got to know my neighbors, and then we all danced together. I felt so much more present.
+Without people sitting there holding this up, he said people would come up to him after the show and be like, " Oh, I got I got to know my neighbors, and then we all danced together. I felt so much more present.
 
 [00:14:53] Kayte Sabicer:  
 The engagement level was really there. He said the what the biggest Problem was people didn't know what time it was. No one wears a watch.
@@ -422,7 +422,7 @@ So, interviewing people is something I've done a lot of. I did it on the talking
 And that three seconds will feel like an eternity,
 
 [00:18:33] Adam:  
-an absolute eternity. And they're just thinking, what an idiot. This book, however it is talking about my favorite subject about making stuff. And if you know, I'm not an expert in anything that I in any specific thing that I do, but I think I am an expert in thinking about. the box that it all goes in, from a creative and execution standpoint, and I love learning from other people about what their process is like.
+An absolute eternity. And they're just thinking, what an idiot. This book, however it is talking about my favorite subject about making stuff. And if you know, I'm not an expert in anything that I in any specific thing that I do, but I think I am an expert in thinking about. the box that it all goes in, from a creative and execution standpoint, and I love learning from other people about what their process is like.
 
 [00:19:05] Kayte Sabicer:  
 Totally, I love to surround myself with people who know things I don't, because I can only gain things from that relationship. You know what I mean? And hopefully, it'll be a two way street.
@@ -455,7 +455,7 @@ Yes.
 Okay. So then, the first shop that you set up for yourself, either in an apartment or on a desk, or
 
 [00:19:56] Kayte Sabicer:  
-that would have been I, I got my first house and I turned the garage into. I do stained glass as well on the side, and so I custom built a workbench that would be just the right height for me to stand at. For I like measured like, okay, if I reach this far, because I need to be able to put the right amount of pressure for a cut.
+That would have been I, I got my first house and I turned the garage into. I do stained glass as well on the side, and so I custom built a workbench that would be just the right height for me to stand at. For I like measured like, okay, if I reach this far, because I need to be able to put the right amount of pressure for a cut.
 
 [00:20:16] Adam:  
 Yeah.
@@ -680,7 +680,7 @@ And he built this. It was a maybe like a like four feet by four feet maze with p
 Okay,
 
 [00:30:03] Norm:  
-very impressive. We did an interview. The people loved it, and then when we went back this year, that maze had grown.
+Very impressive. We did an interview. The people loved it, and then when we went back this year, that maze had grown.
 
 [00:30:10] Adam:  
 Yeah.
@@ -713,7 +713,7 @@ Wait for the full 20 foot long one?
 I think in various themes, like, you could
 
 [00:30:54] Adam:  
-buy pieces and parts, and like model trains.
+Buy pieces and parts, and like model trains.
 
 [00:30:57] Norm:  
 Yeah. And castles and villages and some of the engineering he did that because it's all for gaming.
@@ -791,7 +791,7 @@ Yeah, lots of things to look forward to. And if you haven't checked it out, we n
 Darrell.
 
 [00:32:39] Norm:  
-and his first project was 3D printing and a helmet for you, Adam. And he goes through all. I mean, it's 100 plus hours of printing. So it's
+And his first project was 3D printing and a helmet for you, Adam. And he goes through all. I mean, it's 100 plus hours of printing. So it's
 
 [00:32:50] Adam:  
 He's been sending me updates, and yeah, I'm so glad that Darrell is on the team because he's so prolific. I said this in the tweet. He makes me a little jealous of how much he turns around.
@@ -803,7 +803,7 @@ Right, his helmets and masks are mind blowing. Yeah, I just can't believe it, an
 Yeah,
 
 [00:33:13] Kayte Sabicer:  
-and you're like, no,
+And you're like, no,
 
 [00:33:14] Unknown speaker, Adam or Kayte Sabicer:  
 [unclear: no, yeah / Yeah],
@@ -842,7 +842,7 @@ It's a foley artist's dream.
 It sounds,
 
 [00:34:04] Norm:  
-or nightmare.
+Or nightmare.
 
 [00:34:05] Kayte Sabicer:  
 At times, it can sound like an unbalanced washing machine too, where you're just like something is slamming around. Yeah.

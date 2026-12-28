@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:05] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:06] Will:  
 You put in all three intros last week, Norm.
@@ -92,13 +92,13 @@ Yeah, and they like I wrote a squirt gun review one time and I spent four hours 
 Yeah
 
 [00:02:32] Will:  
-and it's a completely different thing.
+And it's a completely different thing.
 
 [00:02:57] Adam:  
 I found the types the specific the specificity of the questions they ask from the fact checking department at Wired to be thrilling
 
 [00:03:05] Will:  
-and amazing.
+And amazing.
 
 [00:03:05] Adam:  
 Really nifty like oh, this is even deeper than I thought it would be.
@@ -113,7 +113,7 @@ Every assertion
 Critical thing. Deconstruct.
 
 [00:03:11] Adam:  
-any assertion gets combed over.
+Any assertion gets combed over.
 
 [00:03:14] Will:  
 Well, it's the thing that we lose going from a monthly publication, and Norm and I both started at monthly publications. Going from a monthly publication down to hey, how fast can we get this on the web and out there for the hot takes?
@@ -131,7 +131,7 @@ Yeah, yeah. At any rate, wait. What does all this was by way of saying? Your thi
 Uh-huh.
 
 [00:03:42] Adam:  
-and he listens to this podcast. Hi, Kevin.
+And he listens to this podcast. Hi, Kevin.
 
 [00:03:56] Will:  
 Hi, Kevin. You should come back by sometime.
@@ -140,7 +140,7 @@ Hi, Kevin. You should come back by sometime.
 Absolutely. Why
 
 [00:03:58] Norm:  
-didn't you tell me you had a magic leap?
+Didn't you tell me you had a magic leap?
 
 [00:04:03] Adam:  
 And he watches our videos and said, " What he would love us to do is to pull every time I have a little tip, like, 'Oh, hey, step drills are really neat for this.' He'd love us to come through a bunch of our old videos and put together a compendium of just little tips. And I think that's a great idea.
@@ -158,7 +158,7 @@ I mean, I've done talks about this, but I think the fundamental difference video
 Actually, he was talking about that, and what he was saying was there are now translation services for video that are still really terrible, but they're good enough to go find the things you need to find in the video, and it'll timestamp it. And that's
 
 [00:05:04] Norm:  
-one piece of it, totally. But you are also talking about like. Visual elements too. Like, what if I wanted to say I would love because video is it's a thousand words in every frame.
+One piece of it, totally. But you are also talking about like. Visual elements too. Like, what if I wanted to say I would love because video is it's a thousand words in every frame.
 
 [00:05:15] Adam:  
 Yeah.
@@ -173,7 +173,7 @@ Oh my goodness!
 Right. Find me every every medium shot, every shot. Like,
 
 [00:05:22] Will:  
-give it five years, it'll happen.
+Give it five years, it'll happen.
 
 [00:05:22] Norm:  
 Yeah.
@@ -197,7 +197,7 @@ And that used to be what Ask MetaFilter was so good for.
 Yeah,
 
 [00:06:13] Norm:  
-and that's the wisdom of, or the quote unquote wisdom, but the power of the crowd because there is no, there are very few unique ideas and unique questions. If there's something that stuck with you enough that you couldn't remember that thing, someone probably has asked it in a forum.
+And that's the wisdom of, or the quote unquote wisdom, but the power of the crowd because there is no, there are very few unique ideas and unique questions. If there's something that stuck with you enough that you couldn't remember that thing, someone probably has asked it in a forum.
 
 [00:06:27] Will:  
 Were you at Maximum PC yet when we would play the Google game where you would try to come up with a two-word phrase that had no or only one page of search results?
@@ -218,7 +218,7 @@ I mean, it's Schrodinger's though. The moment you type it in and you find it. Yo
 You took the algorithm
 
 [00:07:11] Norm:  
-for something else.
+For something else.
 
 [00:07:12] Adam:  
 I also had another visit a couple days before Kevin, our friend of Tested and spacesuit maker extraordinaire. In fact, some of his handiwork is behind us right now. Ryan Nagata came by.
@@ -230,10 +230,10 @@ Oh, I love Ryan.
 He was here for Space Fest, space convention up in Santa Rosa, and brought by some toys to show me. Yeah, some stuff that we'll maybe cover on Tested soon. I don't want to necessarily talk about it, but basically it was like two and a half hours of him and I pulling stuff off the shelves and geeking out and talking about things we'd learned recently. And
 
 [00:07:44] Norm:  
-was he on his way up from? I guess if he was here over that weekend, he was not in Las Vegas for Star Trek Las Vegas because
+Was he on his way up from? I guess if he was here over that weekend, he was not in Las Vegas for Star Trek Las Vegas because
 
 [00:07:44] Adam:  
-that's true.
+That's true.
 
 [00:07:44] Norm:  
 He was big. He's a big Star Trek fan, and that's a convention I think he would have otherwise been at if not for Space Fest.
@@ -287,7 +287,7 @@ I was playing video games on the internet,
 Shocking.
 
 [00:08:33] Will:  
-on Twitch.
+On Twitch.
 
 [00:08:33] Adam:  
 What are the odds?
@@ -332,7 +332,7 @@ Well, for a syndicated TV show, especially like the shit stopped on Saturday nig
 We watched it constantly, and it was in syndication, and you watched it constantly in syndication,
 
 [00:09:39] Norm:  
-and it was back before it was on demand. It was at that ripe time where TV shows there was enough cable channels and local channels to see old stuff, but they didn't have we didn't have VHSs really in Blu-rays or DVDs.
+And it was back before it was on demand. It was at that ripe time where TV shows there was enough cable channels and local channels to see old stuff, but they didn't have we didn't have VHSs really in Blu-rays or DVDs.
 
 [00:09:51] Will:  
 You didn't buy stuff; you recorded it on TV.
@@ -347,19 +347,19 @@ I just. I remember " Best of Both Worlds," the first part of the Locutus two par
 Wow! Yeah,
 
 [00:10:13] Will:  
-four months until September.
+Four months until September.
 
 [00:10:16] Adam:  
 This is something. Watching Mad Men again, I was every time you watch a season finale and you just scroll up the next season and watch it, you remember like, oh my god, we spent a year. Every single time, sometimes
 
 [00:10:27] Will:  
-more than that.
+More than that.
 
 [00:10:27] Adam:  
 Yeah,
 
 [00:10:27] Will:  
-like it was. You lose something when you don't have like. I know.
+Like it was. You lose something when you don't have like. I know.
 
 [00:10:27] Adam:  
 You would go back and
@@ -401,7 +401,7 @@ It is very super uncomfortable to watch. Some really intense stuff. I find there
 Yeah
 
 [00:11:44] Adam:  
-just so incredible.
+Just so incredible.
 
 [00:11:45] Will:  
 Well, and the FBI agent across the street Noah yeah is is
@@ -419,13 +419,13 @@ Oh that's where he was
 Right I kept.
 
 [00:11:52] Adam:  
-you know what
+You know what
 
 [00:11:53] Will:  
 I kept thinking he was Biff Tanner
 
 [00:11:54] Adam:  
-that's it that’s all my scanners like Biff Tanner no it's not Biff Tanner no it's not I am like going to be Biff Tanner
+That's it that’s all my scanners like Biff Tanner no it's not Biff Tanner no it's not I am like going to be Biff Tanner
 
 [00:11:59] Norm:  
 No he brings back Truman
@@ -437,7 +437,7 @@ I keep on with the six pack
 Yeah
 
 [00:12:04] Norm:  
-the six pack that's right he has a great speech
+The six pack that's right he has a great speech
 
 [00:12:07] Will:  
 Oh man, that show is very good. I stopped watching after the first season just because it was the intensity level is too high for me.
@@ -458,7 +458,7 @@ Yeah, yes, and it's tense. It's in the same way that Breaking Bad. It's tense th
 My wife has a theory about the deaths in the show. She said, " I think that." She said, " I think that I think they're going to follow this dictum that they're not going to kill anyone we know." Like that, the audience could change. I could change certainly, but up till now, everyone they've killed has been a one off. Like they've shown up to be killed, and then they've been killed, and then
 
 [00:12:41] Will:  
-spoiler alert:
+Spoiler alert:
 
 [00:12:41] Adam:  
 people get killed.
@@ -503,7 +503,7 @@ Right, or at the very least, you'll suffer extreme physical pain for weeks.
 Yeah,
 
 [00:13:47] Adam:  
-like that's the best case scenario.
+Like that's the best case scenario.
 
 [00:13:53] Will:  
 You'll hope you're murdered.
@@ -518,7 +518,7 @@ It seems really bad Speaking of spy stuff. I know you guys haven't watched it he
 Yeah. I'm totally psyched to see it. I just
 
 [00:14:03] Norm:  
-if you can find the time. Henry Cavill is in it. Tom Cruise does amazing stunts.
+If you can find the time. Henry Cavill is in it. Tom Cruise does amazing stunts.
 
 [00:14:08] Adam:  
 There's sorry to interrupt, but there's a point in the trailer where Henry Cavill puts his dukes up.
@@ -563,7 +563,7 @@ That that him cocking his arms that they use in the trailer. Also, the sound is 
 Yeah,
 
 [00:14:39] Norm:  
-it's not in the film. It was only done for the trailer.
+It's not in the film. It was only done for the trailer.
 
 [00:14:41] Adam:  
 Interesting.
@@ -575,7 +575,7 @@ And even though no one is directly addressed at the internet " quote unquote" co
 Wow,
 
 [00:14:54] Norm:  
-his beard gets a little fuller after the cock, and there's a pocket that appears on his shirt.
+His beard gets a little fuller after the cock, and there's a pocket that appears on his shirt.
 
 [00:14:59] Unknown speaker:  
 It's very weird.
@@ -593,7 +593,7 @@ But if you're a fan of filmmaking, and this is written and directed by Christoph
 Really?
 
 [00:15:02] Norm:  
-about the making. It's actually part one of two because the other second half is another three hours, a six hour long.
+About the making. It's actually part one of two because the other second half is another three hours, a six hour long.
 
 [00:15:02] Unknown speaker:  
 What a glorious thing.
@@ -617,13 +617,13 @@ Usual Suspects. So he did from that collaboration with Bryan Singer, and then Br
 Yeah,
 
 [00:15:38] Norm:  
-and also him doing a halo jump, jumping out of a back of a
+And also him doing a halo jump, jumping out of a back of a
 
 [00:16:03] Will:  
 C 130 or something,
 
 [00:16:04] Norm:  
-yeah, like a forty four thousand or some some crazy jet, and that's all being filmed in real time. They had those stunts written on paper. They knew they were going to do that, and they wrote a movie around that, and it's 98% on Rotten Tomatoes.
+Yeah, like a forty four thousand or some some crazy jet, and that's all being filmed in real time. They had those stunts written on paper. They knew they were going to do that, and they wrote a movie around that, and it's 98% on Rotten Tomatoes.
 
 [00:16:17] Will:  
 So I,
@@ -656,13 +656,13 @@ At the end, like we need, we have five minutes left to get this shot before peop
 Yeah,
 
 [00:16:59] Norm:  
-that they didn't have.
+That they didn't have.
 
 [00:17:00] Will:  
 Like I've, I've
 
 [00:17:00] Norm:  
-next day.
+Next day.
 
 [00:17:01] Will:  
 Oh my god. When I've done we did some commercial shoots and stuff like that last year, and it's not anywhere near like $300,000 a minute if you go over. But there's a when you have union actors and you like you're.
@@ -671,10 +671,10 @@ Oh my god. When I've done we did some commercial shoots and stuff like that last
 Your crew
 
 [00:17:01] Will:  
-and you're like everybody has to be done by a certain time, or else it's going to cost us a ton of money. It adds an incredible amount of pressure on something that's already really, really hard
+And you're like everybody has to be done by a certain time, or else it's going to cost us a ton of money. It adds an incredible amount of pressure on something that's already really, really hard
 
 [00:17:21] Adam:  
-and slow and plotting and that's incredible. I'm dying to see it. I was just looking at my clock at my phone to see like, oh, maybe there's maybe it's at Alamo and I can go see it this afternoon.
+And slow and plotting and that's incredible. I'm dying to see it. I was just looking at my clock at my phone to see like, oh, maybe there's maybe it's at Alamo and I can go see it this afternoon.
 
 [00:17:21] Norm:  
 Ooh. I would put that movie up in contention for the upcoming Oscars because the big news this week is, of course, the Oscars has announced a new category. Very nebulous in how they're going to actually qualify this category, but is achievement in popular film.
@@ -695,7 +695,7 @@ Yeah. I mean, Globes it.
 Let's break this down in terms of like
 
 [00:19:17] Will:  
-comedy or musical. Yeah, get it right.
+Comedy or musical. Yeah, get it right.
 
 [00:19:18] Norm:  
 Why they feel like they need to do this? Because they currently they have one top film, and the public holds this institution in such high regard, and the ranking, right? The fact that first it was what five films that got nominated, now 10 films, and of that one singular film. Now we all know here every top film list is made of five films and 10 films, or every top 10 list is made of 50 films.
@@ -722,10 +722,10 @@ Yeah, movies that didn't even get considered.
 Yeah, yeah, movies that we look at now, we're like, what
 
 [00:20:17] Adam:  
-super important
+Super important
 
 [00:20:18] Will:  
-and yeah. Why did you?
+And yeah. Why did you?
 
 [00:20:18] Adam:  
 Yeah, exactly.
@@ -743,19 +743,19 @@ I think that I had a theory when I read that, and the internet had this, and Twi
 Yeah, I liked. I liked. Let's see, least popular movie, which is what they're going to rename best unpopular movie, which they're going to rename the new
 
 [00:20:49] Norm:  
-best picture, new
+Best picture, new
 
 [00:20:49] Will:  
-best picture. Yeah,
+Best picture. Yeah,
 
 [00:20:49] Unknown speaker:  
 I love that
 
 [00:20:50] Adam:  
-but I think that they're floating a trial balloon. I think they're thinking about ways to make the Academy Awards more relevant to a wider audience. Obviously, but
+But I think that they're floating a trial balloon. I think they're thinking about ways to make the Academy Awards more relevant to a wider audience. Obviously, but
 
 [00:20:50] Norm:  
-they said as much.
+They said as much.
 
 [00:20:50] Adam:  
 But like they're announcing the category without announcing the metrics by which it gets decided.
@@ -779,7 +779,7 @@ But that's not a $1 billion movie. No,
 No, it can't just be money. It
 
 [00:21:52] Will:  
-can't. Well, I mean, it can. Let's how the Grammys work,
+Can't. Well, I mean, it can. Let's how the Grammys work,
 
 [00:21:55] Adam:  
 Right?
@@ -803,7 +803,7 @@ But I was just also
 I don't know.
 
 [00:22:14] Adam:  
-here that they were never going to ask James Franco to host it again. That would make me feel like they're on the right track.
+Here that they were never going to ask James Franco to host it again. That would make me feel like they're on the right track.
 
 [00:22:20] Will:  
 Yeah, okay. I think Crystal's available. I like Fallon. Fallon was okay.
@@ -872,7 +872,7 @@ I believe it usually is not.
 Usually is not right. So and
 
 [00:23:43] Adam:  
-often, frankly, when it's been a popular movie like Dances with Wolves, it's not, and it doesn't end up being an important movie.
+Often, frankly, when it's been a popular movie like Dances with Wolves, it's not, and it doesn't end up being an important movie.
 
 [00:23:51] Will:  
 Well, I mean, Titanic. Maybe you could argue as an important movie that won.
@@ -902,7 +902,7 @@ So a fun exercise, and we could go on and on about the, and we'll never know unt
 They could still roll it back,
 
 [00:24:19] Norm:  
-and maybe they can. It's an evolving institution.
+And maybe they can. It's an evolving institution.
 
 [00:24:22] Adam:  
 They're not even planning to do it for this year, are they?
@@ -911,7 +911,7 @@ They're not even planning to do it for this year, are they?
 No, It's 2020. Yeah,
 
 [00:24:25] Adam:  
-that's what. Yeah,
+That's what. Yeah,
 
 [00:24:25] Norm:  
 Really.
@@ -920,7 +920,7 @@ Really.
 They're
 
 [00:24:27] Will:  
-for the 2020. I think that means it's the 2020 awards, which is 2019 movies.
+For the 2020. I think that means it's the 2020 awards, which is 2019 movies.
 
 [00:24:32] Norm:  
 Right. Got it.
@@ -965,7 +965,7 @@ Right?
 Yeah. Also, when you go back and watch those movies now, if you go back and watch the OG Spider-Man movies,
 
 [00:25:11] Adam:  
-how are they?
+How are they?
 
 [00:25:12] Will:  
 They've aged okay. The effects are rough.
@@ -977,7 +977,7 @@ Yeah.
 But it's very clear that they were all shot on backlots in the same way that the Tim Burton Batman movies were. Which I love and is neat, but they look really old as a result of that. Which
 
 [00:25:24] Adam:  
-is funny having been to the been to most of the like New York sets in L.A. It's hilarious how often I spot them in television commercials and everybody shows.
+Is funny having been to the been to most of the like New York sets in L.A. It's hilarious how often I spot them in television commercials and everybody shows.
 
 [00:25:34] Will:  
 Well, it's like we've talked about this before, but in Batman Returns, Tim Burton shoots a lot of those fights like down with these Dutch angles,
@@ -1028,7 +1028,7 @@ So the exercise I want to go through is let's go through the past, like say five
 Okay,
 
 [00:26:23] Norm:  
-and I am going to give you five options for each year. These are movies that made a lot of money, which is by one metric a way you be considered...
+And I am going to give you five options for each year. These are movies that made a lot of money, which is by one metric a way you be considered...
 
 [00:26:23] Adam:  
 Let's see how obvious this becomes.
@@ -1043,7 +1043,7 @@ I feel like it's going to be quite obvious.
 All right, so in 2017, right? Which what won best picture in 2017? Shape of Water. Right, Shape of Water won best picture. So
 
 [00:26:42] Will:  
-definitely not a popular film.
+Definitely not a popular film.
 
 [00:26:43] Norm:  
 No, no, but of the five, let's say Last Jedi, Wonder Woman, Thor Ragnarok, it, and Coco.
@@ -1091,7 +1091,7 @@ And I love every. That is the perfect movie up until
 Ares.
 
 [00:27:34] Adam:  
-the aftermath of her crossing no man's land.
+The aftermath of her crossing no man's land.
 
 [00:27:36] Norm:  
 Yeah.
@@ -1142,7 +1142,7 @@ Yeah.
 Like it's a it's an astounding piece
 
 [00:28:50] Adam:  
-of work. I was blown away by I'm always blown away by the tightness. I mean, they're so famous about their story attention, but I'm always blown away by Pixar's the tightness and it's almost like every one of their plots is a Swiss watch. The way Coco leads you to leads one to believe in the beginning, the first five minutes, you're like, oh, I kind of see what how this movie's going to go, and then. 30 minutes later, you're like, I have no idea what's going to happen.
+Of work. I was blown away by I'm always blown away by the tightness. I mean, they're so famous about their story attention, but I'm always blown away by Pixar's the tightness and it's almost like every one of their plots is a Swiss watch. The way Coco leads you to leads one to believe in the beginning, the first five minutes, you're like, oh, I kind of see what how this movie's going to go, and then. 30 minutes later, you're like, I have no idea what's going to happen.
 
 [00:29:16] Will:  
 Yeah.
@@ -1211,7 +1211,7 @@ I got it right. Hold on. It's two lights in a row. Moonlight won 2017. Best Pict
 Oh,
 
 [00:30:11] Norm:  
-what you would call 2017?
+What you would call 2017?
 
 [00:30:13] Will:  
 Moonlight was the best picture of 2016.
@@ -1220,7 +1220,7 @@ Moonlight was the best picture of 2016.
 Right in the 2017
 
 [00:30:17] Will:  
-awards.
+Awards.
 
 [00:30:17] Adam:  
 Okay, so we got to get our terms right here.
@@ -1268,7 +1268,7 @@ I'd say Rogue One followed by Zootopia, which I love Zootopia.
 I would like. It's a toss up for me between Rogue One and Zootopia. I mean, I have bias as well. I
 
 [00:30:55] Norm:  
-think this is tough, right?
+Think this is tough, right?
 
 [00:30:55] Unknown speaker:  
 Gary's a friend.
@@ -1277,7 +1277,7 @@ Gary's a friend.
 This is like what would you say was the best " quote unquote" popular film of that
 
 [00:31:00] Adam:  
-year? So I tend to. I am in my own head eliminating the animated features because they get their own category.
+Year? So I tend to. I am in my own head eliminating the animated features because they get their own category.
 
 [00:31:05] Norm:  
 Okay, all right.
@@ -1298,7 +1298,7 @@ I love Civil War, but it's not. It's my third favorite Cap film, second favorite
 Winter Soldier is incredible.
 
 [00:31:24] Adam:  
-perfect movie, another perfect movie.
+Perfect movie, another perfect movie.
 
 [00:31:25] Will:  
 Yeah, like
@@ -1358,7 +1358,7 @@ Yes, well,
 I love it again when you make up a movie or you change it radically halfway through and end up with something. Truly great,
 
 [00:32:10] Norm:  
-especially animated.
+Especially animated.
 
 [00:32:10] Adam:  
 That's astounding. Right,
@@ -1445,7 +1445,7 @@ Furious Seven,
 Ooh,
 
 [00:33:08] Norm:  
-and The Martian.
+And The Martian.
 
 [00:33:10] Will:  
 Okay. Oh,
@@ -1499,10 +1499,10 @@ Okay. Right. Because that might be one of their metrics. They might aggregate fa
 That's a terrible idea. Look, ask the
 
 [00:34:15] Adam:  
-world con
+World con
 
 [00:34:15] Will:  
-people.
+People.
 
 [00:34:15] Adam:  
 The best picture winner goes to Boaty McBoatface.
@@ -1544,7 +1544,7 @@ Wow, you need a tank.
 Yeah, you need a tank,
 
 [00:35:15] Adam:  
-and you need to drop it from high enough to fire. I mean, it's like we it came across on Mythbusters production team, and we were like, yeah, I don't think so.
+And you need to drop it from high enough to fire. I mean, it's like we it came across on Mythbusters production team, and we were like, yeah, I don't think so.
 
 [00:35:23] Norm:  
 Should you choose this mission?
@@ -1568,13 +1568,13 @@ I know we're going to be best comedy musical or musical.
 I mean, if they have some musical numbers, The Martian
 
 [00:35:47] Norm:  
-maybe would have been okay about that year.
+Maybe would have been okay about that year.
 
 [00:35:48] Will:  
 Spectre was is probably Spectre was a fine film. I
 
 [00:35:51] Adam:  
-thought Spectre was terrific.
+Thought Spectre was terrific.
 
 [00:35:52] Will:  
 Oh no, no, no, yeah, I thought Skyfall was terrific. Spectre was merely okay.
@@ -1640,19 +1640,19 @@ No, no, no, no, no, no. Will Smith, no, no, no, no, no.
 All right,
 
 [00:36:33] Norm:  
-one more year back.
+One more year back.
 
 [00:36:34] Will:  
 Let's go one more year,
 
 [00:36:34] Norm:  
-and that we'll end it right there. The year is 2014, where the best picture winner was Birdman.
+And that we'll end it right there. The year is 2014, where the best picture winner was Birdman.
 
 [00:36:40] Adam:  
 Birdman,
 
 [00:36:40] Norm:  
-definitely not a popular film.
+Definitely not a popular film.
 
 [00:36:42] Adam:  
 Already Four years ago,
@@ -1682,7 +1682,7 @@ It's actually that's the one with dinosaurs.
 Look, look, there's
 
 [00:37:04] Norm:  
-the last Hobbit movie, and there's Winter Soldier.
+The last Hobbit movie, and there's Winter Soldier.
 
 [00:37:08] Will:  
 Let me make a case for transform. No, I can't do it.
@@ -1721,7 +1721,7 @@ Guardians made so much more money, almost 100 million more.
 Not who makes the most money. This isn’t the Grammys
 
 [00:37:42] Adam:  
-going. I would agree with you on that. I would agree with you. Guardians Two is so fantastic. I am putting some of its quality in Guardians.
+Going. I would agree with you on that. I would agree with you. Guardians Two is so fantastic. I am putting some of its quality in Guardians.
 
 [00:37:50] Will:  
 Guardians One's way better than Guardians Two.
@@ -1763,7 +1763,7 @@ Watched Fury be a total badass.
 That car scene,
 
 [00:38:32] Adam:  
-the nurse and the down the hall turns out to be a badass. phenomenal.
+The nurse and the down the hall turns out to be a badass. phenomenal.
 
 [00:38:32] Will:  
 Yeah,
@@ -1829,16 +1829,16 @@ They're going to spur on.
 You're all thinking about it institutionally as they're like, how do we increase our cultural relevancy by with this via discussion
 
 [00:39:59] Norm:  
-by the engagement
+By the engagement
 
 [00:40:01] Adam:  
-of discussion?
+Of discussion?
 
 [00:40:02] Will:  
 One of the critics I follow also pointed out that this airs on ABC, which is owned by the company that is most likely to benefit from this change,
 
 [00:40:10] Norm:  
-which has 40% of the domestic gross on films.
+Which has 40% of the domestic gross on films.
 
 [00:40:14] Will:  
 Yeah, exactly.
@@ -1868,7 +1868,7 @@ Anything on the site this week, Norm?
 Yeah, we got the next episode of the Weta Series build,
 
 [00:41:41] Adam:  
-and we also have such a fun time going down memory lane.
+And we also have such a fun time going down memory lane.
 
 [00:41:43] Norm:  
 Yes, yes.

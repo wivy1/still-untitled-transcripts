@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Norm.
 I am Adam,
 
 [00:00:51] Jeremy Williams:  
-and I am Jeremy.
+And I am Jeremy.
 
 [00:00:52] Adam:  
 Welcome, Jeremy.
@@ -89,7 +89,7 @@ You would need to shave the head. Have it. Have it a dome
 Yes.
 
 [00:02:07] Norm:  
-if you wanted to really have it. Yeah.
+If you wanted to really have it. Yeah.
 
 [00:02:13] Adam:  
 I've got that casting too over by the welding table. That's a casting of me when I was 25 years old.
@@ -179,7 +179,7 @@ I'm really psyched about that.
 You can go on the site to find more information. But the interview that you did was, I think, the first interview with JJ Abrams, at least with him being
 
 [00:07:23] Adam:  
-post the announcement that he is directing Star Wars Episode Nine.
+Post the announcement that he is directing Star Wars Episode Nine.
 
 [00:07:25] Norm:  
 Yes, and I know that wasn't the point of the interview, but for you as an interviewer, I'm sure you're holding back and you wanted to ask him questions about it.
@@ -224,7 +224,7 @@ So don't get me wrong. There's Part of me that actually, I absolutely would love
 Right.
 
 [00:09:38] Adam:  
-to do Star Wars. Look, those are machinations and deal points on a scale that I will never go near, and I am fascinated by them. But I don't pretend that anyone's ever going to tell me how that stuff goes, so I just leave it.
+To do Star Wars. Look, those are machinations and deal points on a scale that I will never go near, and I am fascinated by them. But I don't pretend that anyone's ever going to tell me how that stuff goes, so I just leave it.
 
 [00:10:11] Norm:  
 Yeah,
@@ -239,7 +239,7 @@ We had some other Star Wars related activities in the office around our shop thi
 Yeah.
 
 [00:10:17] Norm:  
-because we haven't talked about this yet. Last week,
+Because we haven't talked about this yet. Last week,
 
 [00:10:29] Adam:  
 We got some insulting tweets about that.
@@ -251,7 +251,7 @@ I don't know why was that the case. So we were hooked up with a fan of the site,
 12 solid hours, 12 solid hours.
 
 [00:11:10] Adam:  
-half a dozen people at any given time.
+Half a dozen people at any given time.
 
 [00:11:12] Jeremy Williams:  
 The box is literally so big that if you buy it at retail, I'm told,
@@ -260,10 +260,10 @@ The box is literally so big that if you buy it at retail, I'm told,
 Yes,
 
 [00:11:12] Jeremy Williams:  
-it comes with its own dolly,
+It comes with its own dolly,
 
 [00:11:18] Norm:  
-cardboard dolly that you fold out.
+Cardboard dolly that you fold out.
 
 [00:11:20] Adam:  
 I tell you, if you pulled up in some like McLaren sports car, you might not be able to drive away with the Lego set unless you didn't have a passenger. Let's just put it that way.
@@ -275,7 +275,7 @@ Right. The instruction manual is seven pounds. I love like these little tidbits,
 Super fun,
 
 [00:11:51] Norm:  
-super super fun.
+Super super fun.
 
 [00:11:53] Adam:  
 You felt it important to say that we had at least briefly a world's record for speed build,
@@ -284,7 +284,7 @@ You felt it important to say that we had at least briefly a world's record for s
 I think so.
 
 [00:11:58] Adam:  
-and I think that you saying that might have been what had engendered some of the nasty tweets about the fact that it took us a total of 12 hours to do.
+And I think that you saying that might have been what had engendered some of the nasty tweets about the fact that it took us a total of 12 hours to do.
 
 [00:12:04] Norm:  
 And that it was too long?
@@ -302,7 +302,7 @@ We were, but you didn't give that as a qualifier. I'm just saying that Twitter a
 What? No,
 
 [00:12:21] Jeremy Williams:  
-the pithy pedantic.
+The pithy pedantic.
 
 [00:12:24] Adam:  
 The pithy pedantic. The pithy pedantic. It’s a new children’s book.
@@ -326,22 +326,22 @@ Wow.
 Well, they had the five foot model for
 
 [00:13:33] Adam:  
-the five foot model was for Star Wars, and that is full stop one of the most beautiful models ever built for effects. But for Empire, where they needed much more acrobatics out of the Falcon, they built a 32 inch, which they could motion control more easily. That's I mean I that's been a holy grail forever and it's sitting on my bench right now waiting to get full fully repainted
+The five foot model was for Star Wars, and that is full stop one of the most beautiful models ever built for effects. But for Empire, where they needed much more acrobatics out of the Falcon, they built a 32 inch, which they could motion control more easily. That's I mean I that's been a holy grail forever and it's sitting on my bench right now waiting to get full fully repainted
 
 [00:13:54] Norm:  
-and that's not to say because viewers have to know that Will and I started our own DeAgostini almost a year and a half now we're gonna continue working on that we have the boxes but Adam I mean these are this is one of your like projects that you just when you find yourself in the shop you're just working on
+And that's not to say because viewers have to know that Will and I started our own DeAgostini almost a year and a half now we're gonna continue working on that we have the boxes but Adam I mean these are this is one of your like projects that you just when you find yourself in the shop you're just working on
 
 [00:14:08] Adam:  
 Yeah I actually built a large foam core drawer that sits up in my loft that houses it in whatever state it was in and so I would pull it down every probably five or six months four or five months and knock out 20 issues of instructions it's a beautiful kit it's got a metal superstructure on the inside so it's hollow I was able to actually machine a better mount for it so I could put it upright for painting I'm not sure how I'm going to display it but that mount will help me immensely
 
 [00:14:39] Norm:  
-your customizations are awesome and yeah we'll document this I know like we're on a streak of talking about projects we haven't shown on camera yet, but it's trust me, it's amazing. You found some
+Your customizations are awesome and yeah we'll document this I know like we're on a streak of talking about projects we haven't shown on camera yet, but it's trust me, it's amazing. You found some
 
 [00:14:39] Adam:  
 Go ahead.
 
 [00:14:39] Norm:  
-custom parts too.
+Custom parts too.
 
 [00:14:52] Adam:  
 There's a ton of there's a whole cottage industry of custom ass brass etched and 3D printed aftermarket parts for the DeAgostini Falcon.
@@ -353,7 +353,7 @@ So, speaking of process, how do those makers make these parts? Do they wait for 
 Sometimes they do, and sometimes they don't. Fascinatingly, there was a guy selling. What do you call the vents? There's six vents
 
 [00:15:18] Jeremy Williams:  
-on the rear.
+On the rear.
 
 [00:15:19] Norm:  
 On the rear of the Falcon, exhaust.
@@ -383,13 +383,13 @@ My favorite part is the cockpit because we made a much smaller version with the 
 Yeah, the 1:144
 
 [00:16:43] Jeremy Williams:  
-one. Yeah, exactly, and that just has a bunch of fiber optic lights that are drilled into the back of the cockpit. And it's nice, and I have, I love that. But now I see yours, and it's all the instruments are there, full decals that are all backlit.
+One. Yeah, exactly, and that just has a bunch of fiber optic lights that are drilled into the back of the cockpit. And it's nice, and I have, I love that. But now I see yours, and it's all the instruments are there, full decals that are all backlit.
 
 [00:16:43] Adam:  
 Yeah,
 
 [00:16:43] Jeremy Williams:  
-it looks great.
+It looks great.
 
 [00:16:58] Adam:  
 It's really sweet.
@@ -398,7 +398,7 @@ It's really sweet.
 Yeah,
 
 [00:16:59] Adam:  
-are you gonna? Are you inspired to?
+Are you gonna? Are you inspired to?
 
 [00:17:01] Norm:  
 Oh yeah, no, no. We inventory our boxes since we moved into our new office last year. But I believe we have all the boxes, and I've been trying to. You watching you build it over the past couple months. You've learned lessons to make our build efficient, more efficient.
@@ -407,7 +407,7 @@ Oh yeah, no, no. We inventory our boxes since we moved into our new office last 
 I can totally make your build much more efficient. Here would be my first recommendation, and I came to this late. Is the first half of the issues like the first 50 or so? There's 100 issues total. Are a lot of the frame and superstructure, and only after you get a bunch of that done do you start putting on that the finer detailing. And it's hilarious because I'm noticing, DeAgostini, injection molded parts that are replicas of model kit parts that I'm familiar with that go on the outside of the Falcon. Like, oh, this is a Tamiya Flakvierling universal greeblie. Oh, here's a spool from a Panzer tank, and here's some tank treads
 
 [00:17:53] Norm:  
-that they had to remodel.
+That they had to remodel.
 
 [00:17:54] Adam:  
 That they had to remodel, and so, but for their so if you're doing an issue of the DeAgostini Falcon where it's a bunch of sprue parts, they number, they show you the sprue, they number the parts, but they're not numbered in any kind of order that makes sense on the sprue because that was done for the engineering of the injection molding. So my recommendation is for every issue in which you're assembling parts off of sprues, cut them all out in order and lay them out on a piece of paper. So now you're doing step one, step two, step three instead of having to pick up the sprue every time, figuring out which was number 16, clipping that, sanding it, and then putting it on. I did all the clipping and sanding prior in order.
@@ -431,7 +431,7 @@ That is satisfying too. Yeah, the sorting and
 Yes,
 
 [00:18:48] Norm:  
-the organization. Because I know they ship it one month at a time, but having it all there, having it all laid before you.
+The organization. Because I know they ship it one month at a time, but having it all there, having it all laid before you.
 
 [00:18:57] Adam:  
 Now that they've shipped all 100 issues, every now and then on the RPF, someone will be selling the full ride.
@@ -500,7 +500,7 @@ And this is always a really important question to answer when you're into replic
 Right. I imagine
 
 [00:21:40] Adam:  
-part like I look at the paint job that exists on, and I'm like, wow, I feel like I could knock that out in like a couple of long days.
+Part like I look at the paint job that exists on, and I'm like, wow, I feel like I could knock that out in like a couple of long days.
 
 [00:21:47] Norm:  
 Yeah.
@@ -581,7 +581,7 @@ Wow, yeah, that's so awesome. We'd also be remiss not speaking of alien not to a
 Amazing, amazing character actor who, like he's one of those people like Don Cheadle. Like you put him in your movie, and your movie's going to be
 
 [00:26:41] Norm:  
-better. Yeah, yeah, yeah.
+Better. Yeah, yeah, yeah.
 
 [00:26:43] Adam:  
 Harry Dean Stanton is the last movie he did
@@ -644,7 +644,7 @@ Yeah.
 And I feel like Ansel Elgort - that's the name of the lead kid. He's fantastic. In the second half of the movie, like as an actor, I think he's really terrific and delivers that role and is excellent. In the very beginning of the movie, he's asked hi- his. It's almost a little like a music video. There's a little bit of that aspect to it. The film gets into this very almost mannerist territory and
 
 [00:28:26] Norm:  
-it's a musical.
+It's a musical.
 
 [00:28:27] Adam:  
 It's like a musical a bit, and. It feels to me like the requirement of his character is to have an impossible level of charisma about him. And when I say charisma, I'm thinking Brad Pitt in Fight Club, and I'm thinking Heath Ledger in Knight's Tale.
@@ -659,16 +659,16 @@ Presence on screen, and you just love this person. You need to be near them. The
 You mean the filming, the way they filmed it, the way. Yeah,
 
 [00:29:28] Jeremy Williams:  
-tell me that they did film it though, because my concern is always now that it's CG. You know, when you see what they can do with car commercials, even or with every car scene in a film, you worry now that it might. Is this real? Is it practical? Or is this a CG effect?
+Tell me that they did film it though, because my concern is always now that it's CG. You know, when you see what they can do with car commercials, even or with every car scene in a film, you worry now that it might. Is this real? Is it practical? Or is this a CG effect?
 
 [00:29:42] Adam:  
 Well, so understand that even when they're doing CG for car commercials, they're using when one of the main things they're now using is a. A chassis,
 
 [00:29:51] Norm:  
-a platform,
+A platform,
 
 [00:29:52] Adam:  
-a platform that doesn't look like the car you're selling, but you can adjust the wheelbase and the camber and all of these things about it, and then they CG a car on top of that. So it's effectively a tracking device for a CG car, but a real driver is doing all of those stunts. And the problem with modern cars is that you need a computer programmer to hack the computers of modern cars to allow them to do things like power slides and skids and stuff, because they are all geared to not do that. So the things you can do in a like a 1989 Mitsubishi, you can't do in a modern Porsche,
+A platform that doesn't look like the car you're selling, but you can adjust the wheelbase and the camber and all of these things about it, and then they CG a car on top of that. So it's effectively a tracking device for a CG car, but a real driver is doing all of those stunts. And the problem with modern cars is that you need a computer programmer to hack the computers of modern cars to allow them to do things like power slides and skids and stuff, because they are all geared to not do that. So the things you can do in a like a 1989 Mitsubishi, you can't do in a modern Porsche,
 
 [00:30:28] Unknown speaker (Adam or Jeremy):  
 Right?
@@ -677,13 +677,13 @@ Right?
 Because it just won't allow you to do. I'm sorry, I could be wrong about the Porsche. I'm sorry if I got that wrong, but
 
 [00:30:36] Jeremy Williams:  
-generally, yes.
+Generally, yes.
 
 [00:30:36] Adam:  
 In general, the systems of the car to keep you from doing that. The driving in this movie looks genuine to me,
 
 [00:30:41] Norm:  
-and it's the movie's not a Fast and the Furious movie. It's not all about driving.
+And it's the movie's not a Fast and the Furious movie. It's not all about driving.
 
 [00:30:45] Jeremy Williams:  
 Right.
@@ -695,7 +695,7 @@ The driving I think is a big part of it. I always tell people this is the movie 
 Oh.
 
 [00:30:53] Norm:  
-and then they got the art film, which is great.
+And then they got the art film, which is great.
 
 [00:30:56] Unknown speaker (Adam or Norm):  
 Right, right, right.
@@ -713,7 +713,7 @@ I went the other direction. My 10-year-old had a sleepover
 Yeah.
 
 [00:31:05] Jeremy Williams:  
-the other night, and they wanted something funny. And I said, maybe this is it. We're going to try it, Holy Grail. Check it out, and it didn't work.
+The other night, and they wanted something funny. And I said, maybe this is it. We're going to try it, Holy Grail. Check it out, and it didn't work.
 
 [00:31:05] Adam:  
 Oh, I know.
@@ -725,7 +725,7 @@ No, no, no. They thought Black Knight was one of the funniest things they've eve
 Sure,
 
 [00:31:05] Jeremy Williams:  
-but they didn't get the rest of it. It was over their head or too long in between. So we cut our losses at about an hour, switched over to Young Frankenstein, home run.
+But they didn't get the rest of it. It was over their head or too long in between. So we cut our losses at about an hour, switched over to Young Frankenstein, home run.
 
 [00:31:05] Unknown speaker (Adam or Jeremy):  
 Oh, yeah! Oh, fabulous!
@@ -746,10 +746,10 @@ My favorite. Wes Anderson movie, too.
 Oh, wow,
 
 [00:31:48] Norm:  
-but they get
+But they get
 
 [00:31:49] Adam:  
-the jokes are slower in that movie,
+The jokes are slower in that movie,
 
 [00:31:51] Jeremy Williams:  
 Right? Exactly.

@@ -44,7 +44,7 @@ No, [unclear actor: Will / Adam] I love LA. I used to do it just to bait you, bu
 Yeah,
 
 [00:00:25] Will:  
-it's awesome.
+It's awesome.
 
 [00:00:25] Adam:  
 Yeah.
@@ -113,13 +113,13 @@ But it took you know seven and a half hours.
 Okay, so $14 plus
 
 [00:01:27] Norm:  
-plus time.
+Plus time.
 
 [00:01:28] Will:  
 Yeah, you're
 
 [00:01:28] Norm:  
-getting getting home at 2 a.m. was pretty not good.
+Getting getting home at 2 a.m. was pretty not good.
 
 [00:01:32] Adam:  
 But I tweeted the picture.
@@ -140,7 +140,7 @@ That was three years ago?
 Yeah, to finally start finishing the Martian suit,
 
 [00:01:49] Norm:  
-resume the Martian suit. Frank himself has been through, I think, two and a half shop. Shop spaces.
+Resume the Martian suit. Frank himself has been through, I think, two and a half shop. Shop spaces.
 
 [00:01:56] Adam:  
 Yes, yes. When we first shot it, we were in his first tiny little shop, and now he's in this like much bigger building.
@@ -164,7 +164,7 @@ Okay, let's say dozens and dozens, and every one is like a custom part that need
 There are hundreds of processes and steps to get to a suit,
 
 [00:02:44] Adam:  
-and he's been chipping away at it. A lot of the suit is made out of spray polyurea, a spray truck bed liner. And. There's actually turnkey services that now do this in L.A. So Frank's shop - they - they've really done the bulk of all the work on this. They sculpted some of the parts. They had them mold. They had open molds made and had them sprayed. So most of the pieces are there. It's now time for us to just start sanding and finishing and mechanizing and painting.
+And he's been chipping away at it. A lot of the suit is made out of spray polyurea, a spray truck bed liner. And. There's actually turnkey services that now do this in L.A. So Frank's shop - they - they've really done the bulk of all the work on this. They sculpted some of the parts. They had them mold. They had open molds made and had them sprayed. So most of the pieces are there. It's now time for us to just start sanding and finishing and mechanizing and painting.
 
 [00:03:13] Norm:  
 Yeah. It's like this is no easy feat, and I think when we started three years ago, there was a thinking of well, we could approach this as what cost from the fan perspective and what cosplayers would do, and maybe make some stuff out of foam. But I think what Frank wanted to do, because he was still scaling up and building out his business. He wanted to really use this as an exercise to do it exactly as FBFX would have done it with you know very close reference. We had access to a suit.
@@ -179,7 +179,7 @@ Did they do the Interstellar suits too, or was that
 No.
 
 [00:03:53] Will:  
-somebody else?
+Somebody else?
 
 [00:03:54] Adam:  
 That's Ironhead, isn't it?
@@ -221,7 +221,7 @@ So there's some parts are sculpted and then molded. Some parts are 3D printed. T
 Amazing
 
 [00:04:28] Adam:  
-drawing. The whole helmet printed in one piece. It took like
+Drawing. The whole helmet printed in one piece. It took like
 
 [00:04:32] Will:  
 Wow
@@ -338,7 +338,7 @@ Yeah.
 I love. I love how different in tenor and tone. New York Maker Faire is from Bay Area Maker Faire,
 
 [00:06:00] Adam:  
-and I totally agree with that, and by the same token, how New York Comic Con is radically different from San Diego Comic Con. I mean, it's great to you know to know a thing right. Like we know the San Mateo Maker Faire really well. I know that fair. It's the same way that I know San Diego Comic Con, and then you go to a place where it happens, and it's very culturally different. Is a real eye opener because it shows you just how how how much more scope there can be to any given thing.
+And I totally agree with that, and by the same token, how New York Comic Con is radically different from San Diego Comic Con. I mean, it's great to you know to know a thing right. Like we know the San Mateo Maker Faire really well. I know that fair. It's the same way that I know San Diego Comic Con, and then you go to a place where it happens, and it's very culturally different. Is a real eye opener because it shows you just how how how much more scope there can be to any given thing.
 
 [00:06:31] Norm:  
 It's geographically different. The layout of the you know the grounds is different. Much bigger area because it's in Flushing. It's where the World's Fair was.
@@ -350,7 +350,7 @@ The end of Men in Black.
 That's right,
 
 [00:06:43] Adam:  
-and it's where Tony Stark's dad did a lot of work.
+And it's where Tony Stark's dad did a lot of work.
 
 [00:06:46] Norm:  
 Yeah, yeah, the Stark Expo.
@@ -365,7 +365,7 @@ But while like New York Comic Con and San Diego Comic Con. Are also widely diffe
 I think the first thing we said when we went to the World Maker Faire the first time was that there were way more robotic stuff. And that's shifted a little bit more toward Bay Area in the six years, I guess, since we went to
 
 [00:07:26] Norm:  
-like first robotics, huge presence,
+Like first robotics, huge presence,
 
 [00:07:28] Will:  
 Yeah, but
@@ -374,7 +374,7 @@ Yeah, but
 At New York,
 
 [00:07:29] Will:  
-well, kids, robots, teams from like Carnegie from the big East Coast technical schools, Carnegie Mellon and MIT, and all that stuff, and like we were seeing a lot more like autonomous vehicles and stuff there the first time we went. That's again, that's kind of changed now because that's kind of spread out and gotten more accessible to everyone. But it's really neat, and if you have an opportunity to go, I would highly recommend it.
+Well, kids, robots, teams from like Carnegie from the big East Coast technical schools, Carnegie Mellon and MIT, and all that stuff, and like we were seeing a lot more like autonomous vehicles and stuff there the first time we went. That's again, that's kind of changed now because that's kind of spread out and gotten more accessible to everyone. But it's really neat, and if you have an opportunity to go, I would highly recommend it.
 
 [00:07:50] Adam:  
 So the reason that I went was Discovery flew me out to be on stage with my six co-hosts of MythBusters Jr.
@@ -401,7 +401,7 @@ They understood exactly. Yeah, they knew why I was there. They knew exactly what
 I was going to say, was this their first? Like, I know they've been to like the upfronts and stuff like that. It
 
 [00:08:36] Adam:  
-was the TCAs. Yeah, and when we did the TCAs, like as I said, I think on this podcast, the TCAs is terrible audience, not because they're bad people. They're just a bunch of working reporters filing stories while you're talking. So they're not clapping, they're not laughing, they're not giving you any audience feedback, even though you know that they're fine. Again, it's not like they're bad folks.
+Was the TCAs. Yeah, and when we did the TCAs, like as I said, I think on this podcast, the TCAs is terrible audience, not because they're bad people. They're just a bunch of working reporters filing stories while you're talking. So they're not clapping, they're not laughing, they're not giving you any audience feedback, even though you know that they're fine. Again, it's not like they're bad folks.
 
 [00:08:56] Will:  
 That's what they're there for.
@@ -416,7 +416,7 @@ But this was, yeah, I think it was one of their. I think it was might be the fir
 That's awesome. [unclear actor: Will / Adam] Yeah,
 
 [00:09:11] Norm:  
-and then it was also awesome. You mentioned Jen Schachter was there. None of the core Tested team here from San Francisco went out there, but a lot of our friends and people we've worked with were at New York Maker Faire.
+And then it was also awesome. You mentioned Jen Schachter was there. None of the core Tested team here from San Francisco went out there, but a lot of our friends and people we've worked with were at New York Maker Faire.
 
 [00:09:20] Adam:  
 Darrell Maloney was also there. He came out to dinner as well.
@@ -446,10 +446,10 @@ She designs and 3D prints armor.
 Yeah,
 
 [00:10:10] Norm:  
-and you may have seen like Felicia Day wearing some of her armor,
+And you may have seen like Felicia Day wearing some of her armor,
 
 [00:10:15] Adam:  
-like super elaborate with like lots of open open forms that look very organic. It's very there's a lot of fantasy to it. It glows. A lot of her armor glows. She's really really exploring, deeply exploring a bunch of different material science to get these things to both look correct, function correctly, and also be comfortable to wear.
+Like super elaborate with like lots of open open forms that look very organic. It's very there's a lot of fantasy to it. It glows. A lot of her armor glows. She's really really exploring, deeply exploring a bunch of different material science to get these things to both look correct, function correctly, and also be comfortable to wear.
 
 [00:10:38] Will:  
 What does a Queens shop, like a working shop, look like in Queens?
@@ -473,7 +473,7 @@ I was going to say one of my favorite places that we visited when I was at Teste
 Yeah
 
 [00:11:15] Will:  
-figure out how to slice share slice some time on it? But like as a space, it was in the attic of this old warehouse in Brooklyn, and it was just it kind of looked like your grandfather's basement in that it was just full of stuff,
+Figure out how to slice share slice some time on it? But like as a space, it was in the attic of this old warehouse in Brooklyn, and it was just it kind of looked like your grandfather's basement in that it was just full of stuff,
 
 [00:11:30] Adam:  
 Ah.
@@ -491,13 +491,13 @@ And now five years later, I mean, as we've seen from going to maker faires, all 
 Yeah,
 
 [00:11:49] Norm:  
-with home 3D printers and home laser cutters.
+With home 3D printers and home laser cutters.
 
 [00:11:51] Adam:  
 Well, the price has just been diving lower and lower,
 
 [00:11:53] Norm:  
-and accessibility and the tutorials and all the software.
+And accessibility and the tutorials and all the software.
 
 [00:11:57] Adam:  
 It was super inspiring to see what was going on there.
@@ -578,7 +578,7 @@ Ah, so we are not. We find Julia and I that when we encounter a new hotel room, 
 Is it because of the like space of where the desk is? And
 
 [00:14:26] Adam:  
-it is. I'm not exactly sure.
+It is. I'm not exactly sure.
 
 [00:14:30] Will:  
 Do you get the phone?
@@ -611,7 +611,7 @@ New York Comic Con. I have a lot of work to do to get ready for it.
 I think we were a little shocked yesterday, and we were like, " Oh yeah, next week is New York,"
 
 [00:16:48] Adam:  
-and I'm gone all weekend. Right? I'm actually doing an appearance at the Colorado School of Mines on Friday.
+And I'm gone all weekend. Right? I'm actually doing an appearance at the Colorado School of Mines on Friday.
 
 [00:16:54] Will:  
 Oh man, that's a fun school.
@@ -692,13 +692,13 @@ And we'd better get our shit together.
 I totally, yeah,
 
 [00:18:44] Will:  
-or else soylent green. I mean, really, have you watched that lately? Have you watched that in the last couple of decades?
+Or else soylent green. I mean, really, have you watched that lately? Have you watched that in the last couple of decades?
 
 [00:18:50] Adam:  
 No,
 
 [00:18:50] Will:  
-it's terrifyingly prescient, except for the eating people bit.
+It's terrifyingly prescient, except for the eating people bit.
 
 [00:18:54] Adam:  
 Oh, oh.
@@ -710,7 +710,7 @@ I mean, we might get there too. Who knows? But
 So yeah, we got a lot of work to do to get ready for New York Comic Con to ship because I've got, I've been the costume that I'm making involves I think five. Let's see one, two, three, four, four separate vendors that I've commissioned pieces and parts from,
 
 [00:19:18] Norm:  
-including people that are professionals and also people we just know and become friends with.
+Including people that are professionals and also people we just know and become friends with.
 
 [00:19:24] Adam:  
 Exactly, and so all of those pieces and parts are coming together here in the cave tomorrow.
@@ -734,7 +734,7 @@ It's funny because like while you're I don't want to without saying what the cos
 Yep. Yeah. So I think I have what I have two days this week and three days next week. To wrap it all up. Oh
 
 [00:20:05] Norm:  
-my gosh!
+My gosh!
 
 [00:20:06] Adam:  
 No, that's plenty of time. That's absolutely plenty of time. If oh no, six vendors, right? If
@@ -746,7 +746,7 @@ Oh, no.
 Yeah, so the yeah,
 
 [00:20:16] Will:  
-one of the things that struck me - I don't want to say what it is because I don't want to give it away - but I remember we first started working with you in 2012. We talked about how you feel about 3D printing.
+One of the things that struck me - I don't want to say what it is because I don't want to give it away - but I remember we first started working with you in 2012. We talked about how you feel about 3D printing.
 
 [00:20:24] Adam:  
 Mm-hmm.
@@ -761,7 +761,7 @@ And it wasn't a natural fit for the long time because I like making things,
 Yeah,
 
 [00:20:35] Adam:  
-and you know we've talked about this before. When I got to ILM, I loved the laser cutter. The laser cutter and I we got so close that Tory Belleci used to sing " There He Goes, Laser Boy" as I walked down the hallways in the late '90s.
+And you know we've talked about this before. When I got to ILM, I loved the laser cutter. The laser cutter and I we got so close that Tory Belleci used to sing " There He Goes, Laser Boy" as I walked down the hallways in the late '90s.
 
 [00:20:50] Will:  
 Mm-hmm.
@@ -776,7 +776,7 @@ There really is a transformation for the 3D printed part. The moment that filler
 Yeah,
 
 [00:21:30] Norm:  
-like the very distinct look of a 3D printed part with all those print lines. From that to once the primer goes on, the filler goes on, the bondo goes on, and then it just it's magic.
+Like the very distinct look of a 3D printed part with all those print lines. From that to once the primer goes on, the filler goes on, the bondo goes on, and then it just it's magic.
 
 [00:21:43] Adam:  
 as a prop maker and you're making when you're building stuff you learn these techniques that are all fall under the category of called what I call hiding crimes. So if you have a surface, let's say you have a prop gun like this, and you have a surface on it that you've sculpted, so it's not quite perfect. You're under the gun; you don't have enough time, so you can't sit there and make it. Perfectly smooth. So what do you do? You machine an aluminum disc, which has got some detail on it, and you glue it to that surface. And then your eye looks at that and says, " That is a perfect surface because it sees a perfect thing that's shiny on it." And to a certain extent, while in the beginning I thought of 3D prints as incredibly rough because of the filament layers and stuff like that, the fact is that they're bilaterally perfectly symmetrical. If that's what you want, if that's what your drawing is, it makes your eye see this thing as much more perfect than it feels like it will be when you first handle one of those rough prints.
@@ -788,10 +788,10 @@ You get precision.
 Yeah,
 
 [00:22:45] Norm:  
-symmetry. You get
+Symmetry. You get
 
 [00:22:48] Adam:  
-so I've been showing pictures to people of the stuff on my workbench, which will be the New York Comic Con costume, and they're like, " That's not 3D printed," and it's like, " No, it is." We one of my techniques for priming stuff is, I take a can of filler primer. I'm always trying different new types of filler primers. This is they have high amounts of particulate in them, so they go into the small valleys of the filament. So I will, at the end of a day, unload an entire can of filler primer onto a prop, and then the next morning it's sandable. It needs that much time to flash off and to dry, and then I'll do the same thing for two days where I've spent relatively little time sanding, a lot of time adding filler.
+So I've been showing pictures to people of the stuff on my workbench, which will be the New York Comic Con costume, and they're like, " That's not 3D printed," and it's like, " No, it is." We one of my techniques for priming stuff is, I take a can of filler primer. I'm always trying different new types of filler primers. This is they have high amounts of particulate in them, so they go into the small valleys of the filament. So I will, at the end of a day, unload an entire can of filler primer onto a prop, and then the next morning it's sandable. It needs that much time to flash off and to dry, and then I'll do the same thing for two days where I've spent relatively little time sanding, a lot of time adding filler.
 
 [00:23:29] Will:  
 Do you sand until you see the ridges? Is that the kind of goal?
@@ -869,16 +869,16 @@ Here's what it is. It's cotton candy. If you tried to wash it in a river, it wou
 [Norm] Kind of loosely based. [Will] On the new Tomb Raider trilogy. [Norm] Right? How she becomes it.
 
 [00:25:06] Adam:  
-completely that, including long slow mo shots running over bridges as they're collapsing and stuff. But
+Completely that, including long slow mo shots running over bridges as they're collapsing and stuff. But
 
 [00:25:11] Norm:  
-the father, McNulty from The Wire,
+The father, McNulty from The Wire,
 
 [00:25:13] Unknown speaker:  
 Yeah,
 
 [00:25:13] Norm:  
-hams it up.
+Hams it up.
 
 [00:25:14] Adam:  
 Dominic Monaghan,
@@ -887,7 +887,7 @@ Dominic Monaghan,
 Dominic something, yes, yes,
 
 [00:25:17] Adam:  
-terrific. But I just found it very enjoyable. I normally get mad about bad, dumb plot stuff, and that movie I just found regularly enjoyable.
+Terrific. But I just found it very enjoyable. I normally get mad about bad, dumb plot stuff, and that movie I just found regularly enjoyable.
 
 [00:25:28] Norm:  
 Adam, let me recommend you watch Michael Fassbender's Assassin's Creed film.
@@ -896,7 +896,7 @@ Adam, let me recommend you watch Michael Fassbender's Assassin's Creed film.
 I tried to watch that. I tried to watch it. I got about 15 minutes in and it took it.
 
 [00:25:38] Norm:  
-or Jake Gyllenhaal's Prince of Persia.
+Or Jake Gyllenhaal's Prince of Persia.
 
 [00:25:41] Will:  
 That one, that that
@@ -941,16 +941,16 @@ I hope that like
 What do I have to buy to enjoy that
 
 [00:26:29] Will:  
-just buy the normal game and you can do that
+Just buy the normal game and you can do that
 
 [00:26:30] Adam:  
-on what platform
+On what platform
 
 [00:26:31] Norm:  
 We can set it up
 
 [00:26:35] Will:  
-but playing open world games like that like the new Spider-Man game that's set in Manhattan in like the it seems like the MCU Manhattan maybe
+But playing open world games like that like the new Spider-Man game that's set in Manhattan in like the it seems like the MCU Manhattan maybe
 
 [00:26:41] Norm:  
 No.
@@ -962,7 +962,7 @@ It has Stark Tower.
 Okay
 
 [00:26:44] Will:  
-it has a Wakanda embassy.
+It has a Wakanda embassy.
 
 [00:26:45] Norm:  
 It’s its own thing
@@ -971,16 +971,16 @@ It’s its own thing
 Okay it's its own thing but it has anyway like
 
 [00:26:48] Adam:  
-his own thing
+His own thing
 
 [00:26:48] Will:  
-like my the point is my daughter has been swinging around in this fake fake fake Manhattan
+Like my the point is my daughter has been swinging around in this fake fake fake Manhattan
 
 [00:26:54] Adam:  
 Yeah
 
 [00:26:54] Will:  
-and she's like dad I need to go to Central Park can you help me get there and I'm like oh
+And she's like dad I need to go to Central Park can you help me get there and I'm like oh
 
 [00:26:58] Adam:  
 That's the greatest thing I've ever heard
@@ -992,19 +992,19 @@ Yeah it's like she doesn't want to ever fight people she doesn't want to do any 
 I don't either
 
 [00:27:04] Will:  
-she just wants to swing
+She just wants to swing
 
 [00:27:06] Adam:  
 Yeah
 
 [00:27:06] Will:  
-she wants to be Spider-Man.
+She wants to be Spider-Man.
 
 [00:27:07] Adam:  
 She's a lover, not a fighter.
 
 [00:27:07] Will:  
-without the punching. Exactly.
+Without the punching. Exactly.
 
 [00:27:10] Norm:  
 All right.
@@ -1013,7 +1013,7 @@ All right.
 Yeah,
 
 [00:27:11] Norm:  
-we've been doing a lot of movies because we're trying to binge all make use of theater, be able to go to the theater before baby comes.
+We've been doing a lot of movies because we're trying to binge all make use of theater, be able to go to the theater before baby comes.
 
 [00:27:18] Adam:  
 Before baby comes.
@@ -1106,10 +1106,10 @@ The joke you're making is actually the reason these Predator movies don't feel g
 Yeah,
 
 [00:28:50] Norm:  
-and the shock of the monster at the end, an amazing,
+And the shock of the monster at the end, an amazing,
 
 [00:28:53] Adam:  
-such a great design. That in the first movie when that happens, you're so. It's just one of the coolest aliens ever.
+Such a great design. That in the first movie when that happens, you're so. It's just one of the coolest aliens ever.
 
 [00:29:00] Will:  
 Well, it took the good lesson of Jaws and applied it exceptionally well, which is -
@@ -1133,7 +1133,7 @@ It was that that those effects, the invisibility effect specifically, were done 
 Yeah, It takes like 10 seconds.
 
 [00:29:48] Adam:  
-but back then it was insanely intensive.
+But back then it was insanely intensive.
 
 [00:29:51] Will:  
 Wow.
@@ -1217,7 +1217,7 @@ It's a yeah, it's a riff on true crime serialized documentaries. It's a
 No winks, no nods mockumentary about like manhunter and serial and those kinds,
 
 [00:31:26] Norm:  
-but set in high school.
+But set in high school.
 
 [00:31:28] Will:  
 Yes, it's like imagine. Look, the here's your incredibly derivative breakdown. It's brick meets, S-Town.
@@ -1268,7 +1268,7 @@ Yeah,
 I will check it out. I'm we're still
 
 [00:33:00] Norm:  
-very quick watch.
+Very quick watch.
 
 [00:33:01] Adam:  
 We're still crawling our way through the Americans.
@@ -1277,7 +1277,7 @@ We're still crawling our way through the Americans.
 You'll look when you need a breather from the Americans when it gets too intense,
 
 [00:33:07] Adam:  
-which is every single day.
+Which is every single day.
 
 [00:33:08] Will:  
 Flip one of these on, and you'll watch like six of them, and then you're like, " Oh, there's only two until the end of the season. I should just [unclear: stamp them before / stamp them to four] and watch them. "

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Adam:  
 Ah, you got me there, Will.
@@ -47,7 +47,7 @@ I knew in the back of my head because you've told the story of how you chose the
 Well, so my wife and I met in November of 2003, and we met online. We met through an online dating service. You guys
 
 [00:00:41] Will:  
-were Nerve personals.
+Were Nerve personals.
 
 [00:00:42] Adam:  
 So I was Nerve personals. She was Salon, but they shared the same backbone.
@@ -98,10 +98,10 @@ We decided to get married.
 This clearly never lasts.
 
 [00:02:25] Adam:  
-five months, and we started looking... we started looking for places to get married, and we went to the Marin Headlands Art Center, which is an amazing venue out here to get married. As as my wife pointed out, it is magnificently beautiful, whether it's sunny or absolutely stormy,
+Five months, and we started looking... we started looking for places to get married, and we went to the Marin Headlands Art Center, which is an amazing venue out here to get married. As as my wife pointed out, it is magnificently beautiful, whether it's sunny or absolutely stormy,
 
 [00:02:43] Will:  
-like the dust in fog. It's all good.
+Like the dust in fog. It's all good.
 
 [00:02:45] Adam:  
 Yeah, and it's a beautiful building, having been restored by a bunch of architects, chief primarily, I believe, David Ireland, who did things like peeled some of the 90 years of paint off the walls, but not consistently, so that there's this whole calico color scheme across. Yeah, and it's a big open kitchen in the reception area, so. So we asked them, " Can we get married this year?" This is like April of 2004, and we're like, " Can we get married this year?" And they were like, " No." We're like, " Really? You don't have any Saturdays?" Because we didn't want to get married on a Sunday. We want to get married on a Saturday because you know all the reasons.
@@ -110,7 +110,7 @@ Yeah, and it's a beautiful building, having been restored by a bunch of architec
 Yes, yes,
 
 [00:03:23] Adam:  
-all the reasons. And they said, " No, we have no Saturdays available." There's a certain.
+All the reasons. And they said, " No, we have no Saturdays available." There's a certain.
 
 [00:03:28] Will:  
 What are the reasons for getting married on Saturday instead of Sunday?
@@ -119,10 +119,10 @@ What are the reasons for getting married on Saturday instead of Sunday?
 So that people
 
 [00:03:31] Norm:  
-sleep in on Sunday and stay up late on Saturday,
+Sleep in on Sunday and stay up late on Saturday,
 
 [00:03:33] Adam:  
-and if you're asking people to fly in from elsewhere, asking them to fly home on Sunday night or Monday morning is a pain in the ass.
+And if you're asking people to fly in from elsewhere, asking them to fly home on Sunday night or Monday morning is a pain in the ass.
 
 [00:03:40] Unknown, possibly Adam:  
 No, that sucks.
@@ -164,7 +164,7 @@ Yeah, I will tell you that we got cha cha cha.
 The place in the Haight,
 
 [00:05:07] Adam:  
-the tapas. Well, we're also here on the mission. Cha cha cha. If I'm not incorrect, and if you work at Cha Cha Cha and you know different, let me know. But I believe it is the one and only time they've ever catered an outside event.
+The tapas. Well, we're also here on the mission. Cha cha cha. If I'm not incorrect, and if you work at Cha Cha Cha and you know different, let me know. But I believe it is the one and only time they've ever catered an outside event.
 
 [00:05:19] Norm:  
 Wow, sangria.
@@ -200,7 +200,7 @@ As an anniversary.
 Wow, that's
 
 [00:06:10] Adam:  
-give or take.
+Give or take.
 
 [00:06:10] Norm:  
 Way to measure it.
@@ -230,7 +230,7 @@ Anniversaries, though there are traditions for the first couple years of anniver
 Well,
 
 [00:06:37] Adam:  
-each anniversary has a material.
+Each anniversary has a material.
 
 [00:06:39] Norm:  
 Yes, associated. Do you adhere to that as someone who makes things? Do you say no? I'm going to eschew that and do my own thing.
@@ -239,7 +239,7 @@ Yes, associated. Do you adhere to that as someone who makes things? Do you say n
 A little of both,
 
 [00:06:48] Norm:  
-and for both of you,
+And for both of you,
 
 [00:06:48] Will:  
 Gina and I said after our daughter was born that each anniversary has become the taking each other for granted anniversary. After that, Wow. which is kind of a joke, but maybe not as much as it should be.
@@ -257,7 +257,7 @@ I will tell you for the very first anniversary, which is paper. I bought a new l
 Oh, that's awesome.
 
 [00:07:23] Adam:  
-and I filled it full of custom letterpress stationery because we are big fans of letterpress. We order a lot of it from Etsy and from local sellers here in the Bay Area. We have stuff custom made, thank you cards, and things like that.
+And I filled it full of custom letterpress stationery because we are big fans of letterpress. We order a lot of it from Etsy and from local sellers here in the Bay Area. We have stuff custom made, thank you cards, and things like that.
 
 [00:07:37] Norm:  
 Quite a few letterpress places in the Bay Area.
@@ -437,7 +437,7 @@ You think there's a spreadsheet somewhere that they're like, " Here's a spreadsh
 I think Adam's right. I think there's an absolute threshold,
 
 [00:13:26] Adam:  
-and it's different for every company. Clearly, for Mattel, just saying the word Barbie, they want to charge you $1.
+And it's different for every company. Clearly, for Mattel, just saying the word Barbie, they want to charge you $1.
 
 [00:13:31] Norm:  
 Yeah,
@@ -452,10 +452,10 @@ Well, or sometimes when the thing that they're making dime on is in direct confl
 Right.
 
 [00:13:59] Norm:  
-with another company,
+With another company,
 
 [00:13:59] Adam:  
-and those contractual relationships come with responsibilities for policing that IP. That's totally understandable.
+And those contractual relationships come with responsibilities for policing that IP. That's totally understandable.
 
 [00:14:05] Will:  
 But then they also clearly take like a blind eye to things like RPF runs, where people are you know banding together to recreate props, because in a lot of cases, like the fact that there's a big community, people make stormtrooper armor and R2-D2s and Boba Fett armor, and all of the different kind of cosplay stuff has a massive follow-on benefit for Lucas
@@ -464,13 +464,13 @@ But then they also clearly take like a blind eye to things like RPF runs, where 
 It does. It does. It does. It does. It does.
 
 [00:14:24] Will:  
-in terms of the fact that they can go anywhere in the world and in exchange for a donation get some stormtroopers to show up and stormtrooper around their event is great. It's good for them.
+In terms of the fact that they can go anywhere in the world and in exchange for a donation get some stormtroopers to show up and stormtrooper around their event is great. It's good for them.
 
 [00:14:35] Adam:  
 And I will tell you that when we put a Star Wars gag in the touring show that Jamie and I did, Lucasfilm was actually very easy to deal with on that front. No money exchanged hands. It was a limited license to do this thing. They saw video of what we wanted to do. They gave us parameters. The funniest one was, oh, if you have lightsabers on stage, you’re not allowed... you’re not allowed to actually cross them and
 
 [00:14:57] Will:  
-make sparks.
+Make sparks.
 
 [00:14:58] Adam:  
 Pretend to have a battle.
@@ -503,13 +503,13 @@ Tumblr is good at that too. It turns out, yeah,
 Exactly,
 
 [00:15:42] Norm:  
-and that's how you get to a place where you can create your own stuff. Like that's the pathway,
+And that's how you get to a place where you can create your own stuff. Like that's the pathway,
 
 [00:15:48] Adam:  
 Sure, right? Yeah,
 
 [00:15:49] Norm:  
-you make what you can't not make because you are a fan of these things, and then you can, after doing that, maybe get bored of it, and maybe that's you start making derivatives, and then becomes original.
+You make what you can't not make because you are a fan of these things, and then you can, after doing that, maybe get bored of it, and maybe that's you start making derivatives, and then becomes original.
 
 [00:16:00] Adam:  
 So, obviously, the internet's packed with people doing exactly this, but there is the other half of this equation which you were talking about in the beginning, Will, which is you make prints of your own thing, and somebody else rips it and is selling it somewhere else in the world as theirs.
@@ -518,7 +518,7 @@ So, obviously, the internet's packed with people doing exactly this, but there i
 Yeah,
 
 [00:16:15] Adam:  
-and this is one of those ones where. That is a. It's a complicated issue. It's not complicated. Whoever's doing that with other people's IP is shitty, and like that's bad. But how much energy should you expend as an artist and someone who hopes to make a living from your work? How much is it worth your time to go deal with that? My thinking is, in most cases, probably not much.
+And this is one of those ones where. That is a. It's a complicated issue. It's not complicated. Whoever's doing that with other people's IP is shitty, and like that's bad. But how much energy should you expend as an artist and someone who hopes to make a living from your work? How much is it worth your time to go deal with that? My thinking is, in most cases, probably not much.
 
 [00:16:39] Will:  
 I mean, that's the place that this conversation went. Is I just mostly say thanks and ignore those because it's not worth chasing those down, because the takedown process for all the different sites is involved enough that it's not worth the hassle to stop somebody from selling three T-shirts.
@@ -539,7 +539,7 @@ Right? I mean, you're never going to beat the assholes.
 Yeah,
 
 [00:17:07] Will:  
-and like even YouTube, which has massive content ID, like this,
+And like even YouTube, which has massive content ID, like this,
 
 [00:17:12] Norm:  
 That's the flip side of it.
@@ -551,13 +551,13 @@ Terrible technology.
 Sony's been taking down Bach, Brahms, and Beethoven recordings because they're claiming they own
 
 [00:17:20] Will:  
-somebody trademarked certain. Pitch scales and like there's birdsong, bird like specifically samples of birdsong.
+Somebody trademarked certain. Pitch scales and like there's birdsong, bird like specifically samples of birdsong.
 
 [00:17:29] Adam:  
 Oh my god,
 
 [00:17:29] Will:  
-gets nasty. We, I remember Norm. Remember in early days of Tested, we first started putting stuff on YouTube. People would steal our long videos and put them up with the audio, with our audio gone and the audio of a film. I think slowed down or sped up. I can't remember which one.
+Gets nasty. We, I remember Norm. Remember in early days of Tested, we first started putting stuff on YouTube. People would steal our long videos and put them up with the audio, with our audio gone and the audio of a film. I think slowed down or sped up. I can't remember which one.
 
 [00:17:45] Adam:  
 Why?
@@ -569,7 +569,7 @@ So then you would play that, and then the film on another tab, and you'd play th
 That is the biggest workaround. But yeah, okay. But so
 
 [00:18:01] Will:  
-those people always figure it out. Is the point?
+Those people always figure it out. Is the point?
 
 [00:18:02] Adam:  
 I want to go to a thing that Bill Hicks once said. The comedian, famous comedian Bill Hicks, talking about people stealing jokes. He, I'm going to munge this because I don't remember the exact quote, but I think he was defending the idea that you shouldn't worry too much about people stealing your jokes because if you think your career is based on The jokes, you're wrong. What he points out is that the more your jokes are have intimately to do with you, the more you they are. You have the monopoly on being you, and no one else can steal that monopoly from you. And it's a like to me that's a fascinating thing to hold in your head. It's not necessarily like someone selling something in another part of the world is bastardizing your income, even though what they're doing and what they're representing is really like it's awful to see that happening.
@@ -602,22 +602,22 @@ I hope you don't see mythbuster using
 Mythbuster logos and calling it like myth busting camp about you know here's why abstinence is better than any. I mean, it was one of those like
 
 [00:21:16] Will:  
-at that point you take them to court and you the all you ask for out of them is for them to go back and teach those same kids the actual truth. 17 children were born at that camp. The next year, it turns out.
+At that point you take them to court and you the all you ask for out of them is for them to go back and teach those same kids the actual truth. 17 children were born at that camp. The next year, it turns out.
 
 [00:21:28] Adam:  
 I mean, this gets talked about all the time on the RPF under the header of recasting. We've talked about recasting on the podcast before,
 
 [00:21:37] Will:  
-a long time ago.
+A long time ago.
 
 [00:21:37] Adam:  
 It's a complex issue
 
 [00:21:40] Will:  
-because somebody did. There's original work done by whoever did the initial sculpture cast, or
+Because somebody did. There's original work done by whoever did the initial sculpture cast, or
 
 [00:21:45] Adam:  
-whatever. But they were doing it for. Look, I mean, all all prop collecting. When you're collecting replicas, unless it's from NECA or you know any one of those other places that has licenses to do this stuff half of these helmets are somebody having custom sculpted somebody else's IP, and I bought a casting of that.
+Whatever. But they were doing it for. Look, I mean, all all prop collecting. When you're collecting replicas, unless it's from NECA or you know any one of those other places that has licenses to do this stuff half of these helmets are somebody having custom sculpted somebody else's IP, and I bought a casting of that.
 
 [00:22:01] Will:  
 Yeah, it's all all stolen goods, Adam.
@@ -632,7 +632,7 @@ Probably.
 Yeah, what do we stand on that? Like garage kits, right? Like the thing. I'm. I love looking at garage kits online. I love buying them. I love if they're Star Wars kits and they look good. I will buy one. But I also find myself loving a lot of the original stuff. Looking for a lot of original stuff more,
 
 [00:22:27] Will:  
-like the cosmonaut that you guys did a few years ago.
+Like the cosmonaut that you guys did a few years ago.
 
 [00:22:30] Norm:  
 Yeah, yeah, and because it, because like I have a lot of the stuff, and if I wanted Star Wars stuff, I could go to Target and I could buy something licensed. I like celebrating a lot of the original stuff more, and when I go to conventions, it's the same thing. But I have no problem with the garage kits that are Star Wars based or Star Trek based or licensed based
@@ -641,7 +641,7 @@ Yeah, yeah, and because it, because like I have a lot of the stuff, and if I wan
 No, no.
 
 [00:22:49] Norm:  
-because they fulfill. They exist because someone else hasn't made that product yet.
+Because they fulfill. They exist because someone else hasn't made that product yet.
 
 [00:22:54] Adam:  
 Absolutely, and there, I mean, the high end tricorder market for tricorders from across the Star Wars spectrum is really, really wonderful. And no, there's, it's as master replicas and every other prop company that has gone out of business. It is really hard to service this fandom. Either you have people with so much investment in the knowledge of the prop that they're going to find problems no matter what you do, or you have people who aren’t invested in the product. They’re not invested and can't see why they should spend $750 on a noisy cricket from Men in Black.
@@ -656,7 +656,7 @@ I don't think that's what it cost when it came out, but yeah.
 It's a really neat looking thing, though. Oh no! Do you have one here? I,
 
 [00:23:33] Adam:  
-mine is on my. It's in the home collection.
+Mine is on my. It's in the home collection.
 
 [00:23:37] Norm:  
 You can buy the original.
@@ -668,7 +668,7 @@ I'm good.
 Oh, it's for sale in here. This auction.
 
 [00:23:42] Norm:  
-segue.
+Segue.
 
 [00:23:44] Will:  
 Okay.
@@ -695,10 +695,10 @@ This is like the Sears Wish Book. This is an.
 This is a, This is of all the years that I've known Prop Store. This is the auction that blows my mind for what's in here. Han Solo's original
 
 [00:24:09] Will:  
-puppet head on that
+Puppet head on that
 
 [00:24:11] Adam:  
-page of * Empire Strikes Back*. Here's one of Teddy's from AI. Wow. Indiana Jones hat and whip are for sale.
+Page of * Empire Strikes Back*. Here's one of Teddy's from AI. Wow. Indiana Jones hat and whip are for sale.
 
 [00:24:18] Unknown, possibly Will:  
 Oh, is that a Michelle Pfeiffer Catwoman?
@@ -737,10 +737,10 @@ It’s gratuitous. Will is responding to seeing an original Indiana Jones hat.
 Oh, it's from Raiders too. It's
 
 [00:24:48] Norm:  
-from Raiders. Wow,
+From Raiders. Wow,
 
 [00:24:49] Will:  
-they think it's going to go for a $250,000. Holy Toledo!
+They think it's going to go for a $250,000. Holy Toledo!
 
 [00:24:51] Adam:  
 I don't think that they're necessarily wrong.
@@ -800,7 +800,7 @@ The best part is going to like a prop meetup event where there are some FX guys 
 But it has intrinsic value.
 
 [00:25:57] Adam:  
-the flip side is much more common, which is the spaceship from the movie will be the miniature spaceship from this B grade movie will sell for you know $3,000 when the production company charged $25,000 to make it. But back to your point about garage kits, I am going to speak right now to people who might be considering doing a small run of garage kits and say, go for it! Like, just go for it. The fact is, is these big companies like Sony and Lucasfilm they don't sue you out of the gate; they send you a cease and desist letter, and that's the shot across the bow that says you are bad. Stop doing this.
+The flip side is much more common, which is the spaceship from the movie will be the miniature spaceship from this B grade movie will sell for you know $3,000 when the production company charged $25,000 to make it. But back to your point about garage kits, I am going to speak right now to people who might be considering doing a small run of garage kits and say, go for it! Like, just go for it. The fact is, is these big companies like Sony and Lucasfilm they don't sue you out of the gate; they send you a cease and desist letter, and that's the shot across the bow that says you are bad. Stop doing this.
 
 [00:26:36] Will:  
 Yeah, in a garage kit, you've probably already you've already sent them all out. You're already done. You're just not going to sell anymore. Right. So you've already won.
@@ -851,10 +851,10 @@ Well, it all grew out of the '80s and early '90s when licensing was much bigger 
 Right.
 
 [00:28:28] Norm:  
-and people creating
+And people creating
 
 [00:28:30] Adam:  
-the film that established licensing.
+The film that established licensing.
 
 [00:28:32] Norm:  
 Right, the product that is the film. Wasn't the product anymore? It was the greater world beyond that,
@@ -863,7 +863,7 @@ Right, the product that is the film. Wasn't the product anymore? It was the grea
 Yeah.
 
 [00:28:36] Norm:  
-in the you know in the collectible market. But the reason to make garage kits and the reason to buy garage kits is because they, for the most part, offer something that you can't buy from the store, which is an opportunity to make it your own. Mm-hmm. Like you are not buying a finished thing; you are buying the potential to turn it into something your own. And unless I can buy that readily and easily from you know from Target, from Toys R Us, which doesn't exist anymore, I am still going to buy the kit.
+In the you know in the collectible market. But the reason to make garage kits and the reason to buy garage kits is because they, for the most part, offer something that you can't buy from the store, which is an opportunity to make it your own. Mm-hmm. Like you are not buying a finished thing; you are buying the potential to turn it into something your own. And unless I can buy that readily and easily from you know from Target, from Toys R Us, which doesn't exist anymore, I am still going to buy the kit.
 
 [00:29:02] Adam:  
 And you know, if you want, like many years ago, before I did MythBusters, I when I was working at Lucasfilm, I decided to replicate Henry Jones' Grail Diary from the third Raiders film, and I actually made an edition of 10, and I sold them, and I traded the others away. And like I've always said, it's not much harder to make 10 of something than it is to make one of something. Although I sat there sewing book signatures and printing it all out, and it no double sided Xerox machine actually has correct alignment. So I had to hand the alignment of two-sided printing is absolutely terrible when you need it to be mission critical. Like you need marks to line up. It's amazing how far I had to hand feed every single page of 10 of 2,000 pages. Yeah, it was a lot of work. But I look to me that was an endeavor of love, and I didn't consider myself legally exposed to any part of that process because it's such an esoteric piece, and no company is ever going to make dough trying to make one of those accurately.
@@ -890,10 +890,10 @@ And often when you make an esoteric piece and you find out there's a market for 
 Mm-hmm.
 
 [00:30:28] Norm:  
-to use that as a prototype. Get that turned into a real product
+To use that as a prototype. Get that turned into a real product
 
 [00:30:32] Adam:  
-because the fact is, is that while the corporation itself may be like you shouldn't do that, I guarantee you, if you're making a lovely piece of Guardians in the Galaxy, Guardians of the Galaxy, the director or cast or art director or different people in the production probably are aware and really think your work is awesome.
+Because the fact is, is that while the corporation itself may be like you shouldn't do that, I guarantee you, if you're making a lovely piece of Guardians in the Galaxy, Guardians of the Galaxy, the director or cast or art director or different people in the production probably are aware and really think your work is awesome.
 
 [00:30:48] Will:  
 It's funny because Lego has actually made this a part of their business,
@@ -908,19 +908,19 @@ Because that their whole CUUSOO slash ideas line,
 Yeah,
 
 [00:30:55] Will:  
-is stuff that came out of the community that were community fan builds,
+Is stuff that came out of the community that were community fan builds,
 
 [00:30:58] Adam:  
 Genius.
 
 [00:30:58] Will:  
-and that now they make products out of them. I mean, their product obviously works a little bit differently than everybody else.
+And that now they make products out of them. I mean, their product obviously works a little bit differently than everybody else.
 
 [00:31:03] Adam:  
 Yeah,
 
 [00:31:03] Will:  
-but it's I mean, there's an argument for engaging with the community on this if you're one of the big IP holders.
+But it's I mean, there's an argument for engaging with the community on this if you're one of the big IP holders.
 
 [00:31:10] Norm:  
 What a missed opportunity. Once Disney owns all the brands, all the characters,
@@ -929,7 +929,7 @@ What a missed opportunity. Once Disney owns all the brands, all the characters,
 I mean, two years from now,
 
 [00:31:15] Norm:  
-right? They can do mashups. The official official licensed mashup.
+Right? They can do mashups. The official official licensed mashup.
 
 [00:31:20] Will:  
 Right. I mean, Lego did that for a long time.
@@ -986,7 +986,7 @@ That's a phrase you've heard many of these debate panels.
 Maybe.
 
 [00:32:04] Norm:  
-at Comic Con.
+At Comic Con.
 
 [00:32:04] Will:  
 Maybe maybe
@@ -1004,10 +1004,10 @@ Maybe Spidey sense makes Luke a Jedi.
 Hold on, I get to this some unbelievable stuff and oh yeah,
 
 [00:32:17] Will:  
-you just opened a random page and then went oh
+You just opened a random page and then went oh
 
 [00:32:20] Adam:  
-because I opened to a spacesuit.
+Because I opened to a spacesuit.
 
 [00:32:23] Will:  
 That thing makes a real clunk when it hits.
@@ -1022,10 +1022,10 @@ If they were smart, they would design this catalog so that certain pages, when y
 Yeah.
 
 [00:32:35] Norm:  
-as the most popular things. To
+As the most popular things. To
 
 [00:32:37] Will:  
-we used to do that in the magazine.
+We used to do that in the magazine.
 
 [00:32:38] Norm:  
 Oh, really?
@@ -1037,7 +1037,7 @@ We would, you know which folds are going to be the ones that open easier because
 Ah,
 
 [00:32:45] Norm:  
-you put the high value stuff there?
+You put the high value stuff there?
 
 [00:32:46] Will:  
 You put spreads on those usually.
@@ -1046,7 +1046,7 @@ You put spreads on those usually.
 Oh, nice.
 
 [00:32:48] Will:  
-or you ads.
+Or you ads.
 
 [00:32:50] Adam:  
 Before I forget, I need to. I'm going to say this on the podcast. We need to give my mom a premium tested membership.
@@ -1109,7 +1109,7 @@ Very good.
 Yeah,
 
 [00:33:44] Will:  
-your name works very well in the worm font.
+Your name works very well in the worm font.
 
 [00:33:45] Adam:  
 It's not bad.
@@ -1118,7 +1118,7 @@ It's not bad.
 Yeah,
 
 [00:33:47] Adam:  
-it's I couldn't be more pleased with this. The production shirt, well, the logo will be actually slightly lower than it is on the shirt I'm wearing. This is one of the prototypes they sent across.
+It's I couldn't be more pleased with this. The production shirt, well, the logo will be actually slightly lower than it is on the shirt I'm wearing. This is one of the prototypes they sent across.
 
 [00:33:56] Will:  
 So we have there's a tested in the NASA worm font.
@@ -1193,13 +1193,13 @@ Do you know the secret for T-shirts to last forever?
 No,
 
 [00:35:02] Adam:  
-never never dry them.
+Never never dry them.
 
 [00:35:03] Will:  
 Oh, but then
 
 [00:35:04] Adam:  
-then sorry, never dry them in a tumble dryer under heat.
+Then sorry, never dry them in a tumble dryer under heat.
 
 [00:35:07] Will:  
 But then I then
@@ -1214,7 +1214,7 @@ Yeah, or hang dry.
 Yeah, but
 
 [00:35:10] Norm:  
-then you get wrinkles.
+Then you get wrinkles.
 
 [00:35:11] Will:  
 I have to have like a laundry line or something.
@@ -1241,13 +1241,13 @@ They're essentially like truck nuts, but you put them in the dryer.
 What
 
 [00:35:29] Norm:  
-and they bounce around.
+And they bounce around.
 
 [00:35:30] Will:  
 What
 
 [00:35:30] Norm:  
-and they help fluff your stuff.
+And they help fluff your stuff.
 
 [00:35:31] Will:  
 I have hedgehogs for that.
@@ -1277,7 +1277,7 @@ And one of the pillows totally exploded, which I mean fills the room.
 Oh yeah,
 
 [00:36:06] Adam:  
-it is unbelievable how much there is. And then my sister and I had this huge argument. My mom was like, " You got to clean that up." And my sister was like, " Well, you were holding pillow," and I'm like, " No, you got to right." Because so I lost.
+It is unbelievable how much there is. And then my sister and I had this huge argument. My mom was like, " You got to clean that up." And my sister was like, " Well, you were holding pillow," and I'm like, " No, you got to right." Because so I lost.
 
 [00:36:19] Will:  
 How do you even do it?
@@ -1307,7 +1307,7 @@ That's hilarious.
 Didn't work. Just for the record,
 
 [00:36:49] Adam:  
-that's the. It's like it's the equivalent of holding the dryer's hair while it throws up.
+That's the. It's like it's the equivalent of holding the dryer's hair while it throws up.
 
 [00:36:53] Will:  
 Yeah. Like, look, I asked myself what would Tim Allen do in this situation. It was not the right choice.

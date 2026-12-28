@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:35] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:36] Adam:  
 Hello, everybody.
@@ -26,7 +26,7 @@ That was good.
 Hello, welcome.
 
 [00:00:39] Adam:  
-from beautiful downtown Oakland, California.
+From beautiful downtown Oakland, California.
 
 [00:00:44] Will:  
 He's the best voice.
@@ -38,7 +38,7 @@ Can I tell you that 99pi in the last couple of weeks has had some freaking pheno
 This is the podcast 99% Invisible,
 
 [00:00:57] Adam:  
-hosted by our friend Roman Mars, a super important podcast. If you don't know about it, and you're Like interested in podcasts that are variegated with tons of interesting content and just they don't overstay their welcome one minute. It's just there as long as they need to be.
+Hosted by our friend Roman Mars, a super important podcast. If you don't know about it, and you're Like interested in podcasts that are variegated with tons of interesting content and just they don't overstay their welcome one minute. It's just there as long as they need to be.
 
 [00:01:12] Will:  
 The perfect level of tightness.
@@ -146,7 +146,7 @@ He went to an Ace Hardware,
 Yeah, garden store,
 
 [00:03:46] Norm:  
-and bought a generic Buddha, and it was just to put a. It literally is something that people would put in their backyards or front lawns.
+And bought a generic Buddha, and it was just to put a. It literally is something that people would put in their backyards or front lawns.
 
 [00:03:52] Adam:  
 Right.
@@ -155,7 +155,7 @@ Right.
 And he chose the Buddha
 
 [00:03:54] Will:  
-concrete lawn art
+Concrete lawn art
 
 [00:03:55] Norm:  
 because the Buddha is neutral.
@@ -176,7 +176,7 @@ No, but yet, wow.
 [Possible echo, speaker boundary uncertain: "And yet."] And now
 
 [00:04:09] Adam:  
-people come. [Possible carry/restart: "And yet,"] Local Buddhists. Is it what's the community? There is a local community. [Possible additional description, speaker uncertain: "It's a Vietnamese community."] Vietnamese community started augmenting his Buddha, and now it's actually like you can find it on Google Maps and you can go visit this because it's a whole thing. There's a shed.
+People come. [Possible carry/restart: "And yet,"] Local Buddhists. Is it what's the community? There is a local community. [Possible additional description, speaker uncertain: "It's a Vietnamese community."] Vietnamese community started augmenting his Buddha, and now it's actually like you can find it on Google Maps and you can go visit this because it's a whole thing. There's a shed.
 
 [00:04:26] Will:  
 It's the field of dreams of Buddhists.
@@ -188,10 +188,10 @@ It's exactly that.
 Yeah. If you build it
 
 [00:04:31] Adam:  
-again, it's the what I feel after I listen to episodes is like the world is a little bit brighter and has more facets than I thought. Every single time,
+Again, it's the what I feel after I listen to episodes is like the world is a little bit brighter and has more facets than I thought. Every single time,
 
 [00:04:39] Norm:  
-that's not why people listen to this podcast.
+That's not why people listen to this podcast.
 
 [00:04:42] Will:  
 This, but I mean, there is like if I think about my favorite, like one of my favorite episodes is a Citigroup Center one, which is like a it's a heroic story of architects of an architecture student who basically averts an enormous disaster in downtown Manhattan.
@@ -215,7 +215,7 @@ Okay, I will totally go find that. Anyway, so I listened to a bunch of 99 Pi. Wh
 Well, you went to Chicago, right?
 
 [00:05:33] Norm:  
-presumably, yeah, twice. You listened while traveling, and you were.
+Presumably, yeah, twice. You listened while traveling, and you were.
 
 [00:05:37] Adam:  
 This has been a slam bang four days, five days, because I, at the end of last year, on for my favorite things, one of the things was the Center for Policing Equity, a wonderful organization that has now put me on their board of directors. Oh, which is super exciting, and we held a friendraiser here at the cave on Wednesday night, and then a dinner at my house, which was really, really invigorating and inspiring, and an amazing group of people. And then I got on a plane in the middle of the night and flew to Sundance, Utah, to do a corporate appearance.
@@ -248,7 +248,7 @@ This morning I got up at your two a.m. Flew home.
 Oh my god,
 
 [00:06:39] Will:  
-that's exhausting.
+That's exhausting.
 
 [00:06:40] Adam:  
 I'm I'm fine. I get my sleep on the plane. I got six hours before I got on the plane. I got another two hours on the plane, so I'm pretty good. Except for, and I know I did a lot of Twitter complaining about people in airports this weekend.
@@ -260,7 +260,7 @@ What's the deal?
 You didn't hear this, but a guy came up to me as I'm. Oh, you did see? Okay,
 
 [00:07:01] Will:  
-thanks, Jamie.
+Thanks, Jamie.
 
 [00:07:03] Norm:  
 No, describe the story.
@@ -332,10 +332,10 @@ I don't want to go into that today because I did a bunch of complaining this wee
 Yeah. Don't ask in the men's room. Don't ask when you're deboarding a plane
 
 [00:09:45] Adam:  
-in the
+In the
 
 [00:09:46] Will:  
-baggage claim.
+Baggage claim.
 
 [00:09:47] Adam:  
 At some point in the last couple of weeks, I was peeing in a men's urinal, an upright wall urinal, when I heard a camera sound. And now I turned around, and someone was leaving the bathroom with staring at their phone. So I don't know; they were standing in. As soon as I turned, they were standing in front of a mirror, looking at their phone. They could have snapped a mirror photo of me. I don't know if they saw anything. I'm just going to explain that it was really cold.
@@ -344,7 +344,7 @@ At some point in the last couple of weeks, I was peeing in a men's urinal, an up
 Hiyo,
 
 [00:10:16] Adam:  
-hey C2E2 was so much fun.
+Hey C2E2 was so much fun.
 
 [00:10:19] Will:  
 This is the Chicago.
@@ -356,7 +356,7 @@ Yeah, they're a really big one. This is a big Chicago.
 What does C2E2 stand for? Is it two C's and two E's? Or
 
 [00:10:26] Adam:  
-that's a really good question, and it's not one I've looked up. I'm a terrible person.
+That's a really good question, and it's not one I've looked up. I'm a terrible person.
 
 [00:10:29] Will:  
 Wow, I always wondered. I was hoping
@@ -413,7 +413,7 @@ One of the things that I loved the minute I saw the Mandalorian, and the minute 
 I mean, they've been doing it for years. Like we've seen pink Mandalorians. We've seen like
 
 [00:12:47] Adam:  
-fans have been doing that, but this was like
+Fans have been doing that, but this was like
 
 [00:12:48] Will:  
 This is now it's canon, and that's so good.
@@ -443,7 +443,7 @@ Bundaberg.
 Bundaberg. Okay.
 
 [00:13:18] Adam:  
-got to hang out in the green room. Sat next to Bill Shatner. Did not say hi. He's just - he's really intimidating.
+Got to hang out in the green room. Sat next to Bill Shatner. Did not say hi. He's just - he's really intimidating.
 
 [00:13:26] Will:  
 I rode the escalator down to.
@@ -455,7 +455,7 @@ And to be clear, I've met him. He's always been very gracious to me. I just didn
 Well, I've heard so many stories about him, like being rude to people who walk up to him. I mean, you're a different space. I have -
 
 [00:13:43] Adam:  
-look. He doesn't know me literally from Adam. Yeah, the one time he met me, I was dressed as Jack Sparrow, and he thought I was a total weirdo, and also yet was really gracious.
+Look. He doesn't know me literally from Adam. Yeah, the one time he met me, I was dressed as Jack Sparrow, and he thought I was a total weirdo, and also yet was really gracious.
 
 [00:13:52] Will:  
 That's nice.
@@ -506,7 +506,7 @@ Wow.
 Yeah. And then of course
 
 [00:14:49] Will:  
-let's just do a bunch of Xena screenings and call it a day.
+Let's just do a bunch of Xena screenings and call it a day.
 
 [00:14:51] Adam:  
 Yeah, totally. Who else was there? Homelander, the actor that plays Homelander, who I found. I found too scary to approach. Not that he was a scary guy. I just find Homelander such a terrifying villain.
@@ -530,10 +530,10 @@ Awesome.
 She might have dropped a couple of teasers for season two. Homelander, which are
 
 [00:15:18] Will:  
-the boys
+The boys
 
 [00:15:18] Adam:  
-that was basically, if you thought the first season was whacked out, the second season's. You're not ready for the second season.
+That was basically, if you thought the first season was whacked out, the second season's. You're not ready for the second season.
 
 [00:15:27] Will:  
 They're gonna Double down, huh?
@@ -593,7 +593,7 @@ Here's hoping.
 Like you can get printed spandex now. Which is
 
 [00:18:11] Adam:  
-right?
+Right?
 
 [00:18:11] Will:  
 Like who, where that that was impossible. Yeah, yeah. Anyway, it's really cool.
@@ -605,7 +605,7 @@ I also steadfastly I got up before every autograph session and said, " Don't tak
 Were there people in masks walking around
 
 [00:18:31] Adam:  
-in the airports? Yes, at the con, not that I saw.
+In the airports? Yes, at the con, not that I saw.
 
 [00:18:34] Norm:  
 Yeah, it's going to be a strange thing to see as the year goes along how the that changes for cons.
@@ -710,7 +710,7 @@ I don't know. I went to Boulder. It was nice there. Granby was really pretty.
 A Japanese restaurant called Uchi. Oh, okay. Really, really stunning, delicious. We did the omakase menu at the bar, and it was stunning. The best dish I had was
 
 [00:21:32] Will:  
-omakase is where the chef just keeps bringing you food, and you don't get to choose.
+Omakase is where the chef just keeps bringing you food, and you don't get to choose.
 
 [00:21:35] Adam:  
 Exactly. We just. I don't like uni. That's the only thing.
@@ -725,7 +725,7 @@ No, no, no, no, I don't. They said you have any restrictions. I have no dietary 
 Oh,
 
 [00:22:01] Adam:  
-such an amazing, amazing pairing. Really subtle,
+Such an amazing, amazing pairing. Really subtle,
 
 [00:22:05] Will:  
 Good scallops.
@@ -734,7 +734,7 @@ Good scallops.
 Yeah,
 
 [00:22:07] Will:  
-sushi scallops are just
+Sushi scallops are just
 
 [00:22:09] Adam:  
 Yeah. So, yeah, now we're back.
@@ -743,7 +743,7 @@ Yeah. So, yeah, now we're back.
 Yeah,
 
 [00:22:11] Norm:  
-and back just in time to vote.
+And back just in time to vote.
 
 [00:22:13] Adam:  
 Did you vote today? You did.
@@ -794,13 +794,13 @@ I am going to endeavor to get this podcast out before at least the polls close.
 Yeah,
 
 [00:23:01] Norm:  
-on the West Coast,
+On the West Coast,
 
 [00:23:03] Adam:  
 Yeah,
 
 [00:23:03] Norm:  
-maybe eight PM tonight.
+Maybe eight PM tonight.
 
 [00:23:04] Adam:  
 Sure, You'll get it out before then.
@@ -812,13 +812,13 @@ So it's this is the PSA. Go vote.
 Go vote.
 
 [00:23:09] Norm:  
-if you haven't participate. It doesn't matter. We don't care who you vote for.
+If you haven't participate. It doesn't matter. We don't care who you vote for.
 
 [00:23:12] Adam:  
 It's just a good duty as a citizen to vote.
 
 [00:23:15] Norm:  
-get into the habit.
+Get into the habit.
 
 [00:23:15] Will:  
 In this one, we don't care who you vote for. In the next one,
@@ -827,7 +827,7 @@ In this one, we don't care who you vote for. In the next one,
 Yeah, come November, we'll be
 
 [00:23:21] Will:  
-we'll have a conversation.
+We'll have a conversation.
 
 [00:23:22] Norm:  
 Yes.
@@ -839,7 +839,7 @@ Indeed,
 Yeah,
 
 [00:23:23] Adam:  
-if there is a next one.
+If there is a next one.
 
 [00:23:26] Norm:  
 Did you watch any movies?
@@ -875,10 +875,10 @@ Everyone over the age of 13 is going to die.
 Under the age of
 
 [00:24:11] Adam:  
-under 13, over the age of 13 is going to die within a year or so,
+Under 13, over the age of 13 is going to die within a year or so,
 
 [00:24:14] Norm:  
-and it's arbitrary like cellular degradation.
+And it's arbitrary like cellular degradation.
 
 [00:24:17] Adam:  
 Exactly.
@@ -893,7 +893,7 @@ Sure. Yeah. And so 95, 98, 2% of those age 13 will die, and then 100 percent bel
 Yeah,
 
 [00:24:27] Norm:  
-everyone else will die. It's Logan's Run, but extremely. Everyone's gem is blinking.
+Everyone else will die. It's Logan's Run, but extremely. Everyone's gem is blinking.
 
 [00:24:33] Will:  
 Well, they're not going to the 12-year-olds aren't going to die when they turn 13. It's just right; they'll grow old like normal people presumably.
@@ -905,7 +905,7 @@ So everyone's trying to save the civilization.
 The question is, how do you download civilization to a bunch of 12 and 13-year-olds
 
 [00:24:46] Will:  
-sixth graders?
+Sixth graders?
 
 [00:24:46] Norm:  
 Oh, that's an interesting question.
@@ -941,7 +941,7 @@ Reading this right now is very akin to like me reading * Handmaid's Tale* in 201
 Yeah,
 
 [00:25:32] Will:  
-so not a great idea. Turns out
+So not a great idea. Turns out
 
 [00:25:35] Adam:  
 I haven't been watching anything. I've just been reading that and kind of surfing and doing some research.
@@ -950,7 +950,7 @@ I haven't been watching anything. I've just been reading that and kind of surfin
 Picard's great,
 
 [00:25:41] Adam:  
-is it?
+Is it?
 
 [00:25:42] Will:  
 I really, it's it is divisive in the community.
@@ -965,7 +965,7 @@ The actress who plays Roger's second wife on Mad Men is in it.
 Oh, yeah, she's wonderful. Yeah,
 
 [00:26:03] Will:  
-she's terrific.
+She's terrific.
 
 [00:26:04] Norm:  
 She's well. I don't want to spoil. She's villainous.
@@ -989,7 +989,7 @@ But yeah, he's going through and trying to fix the things that he made mistakes 
 Yeah,
 
 [00:26:35] Will:  
-it's definitely not like hey, we're going to go out and have an adventure every week,
+It's definitely not like hey, we're going to go out and have an adventure every week,
 
 [00:26:38] Norm:  
 Right?
@@ -1007,10 +1007,10 @@ Saw two movies. I saw Bad Boys for Life in theaters. I highly recommend it.
 Really,
 
 [00:26:49] Will:  
-third Bad Boys,
+Third Bad Boys,
 
 [00:26:50] Norm:  
-the third Bad Boys movie. I thought it was just what I needed.
+The third Bad Boys movie. I thought it was just what I needed.
 
 [00:26:54] Will:  
 How much Will Smith does it have?
@@ -1124,7 +1124,7 @@ Yes,
 Yeah,
 
 [00:28:26] Norm:  
-the guy with the dark hair, Bernthal.
+The guy with the dark hair, Bernthal.
 
 [00:28:27] Will:  
 Yeah,
@@ -1163,10 +1163,10 @@ Logan's fantastic. Right.
 Yeah,
 
 [00:28:49] Will:  
-and then so
+And then so
 
 [00:28:49] Norm:  
-he did this, and it was just reported [paired carry; Q: "for"; M: no carry]
+He did this, and it was just reported [paired carry; Q: "for"; M: no carry]
 
 [00:28:53] Adam:  
 [Same paired carry; Q: "him, Logan."; M: "Logan."]
@@ -1349,7 +1349,7 @@ So her new season, I don't know if it's out yet, but she was teasing it the othe
 What
 
 [00:32:29] Will:  
-the 1990s.
+The 1990s.
 
 [00:32:30] Adam:  
 Oh.
@@ -1370,7 +1370,7 @@ No no no no. But like here's an era I would love to do a deep dive in is like 19
 Yeah,
 
 [00:32:47] Adam:  
-science fiction and fantasy movies. This is this unbelievable period of time.
+Science fiction and fantasy movies. This is this unbelievable period of time.
 
 [00:32:51] Will:  
 Post Spielberg, Coppola, yeah, like that.
@@ -1388,7 +1388,7 @@ Well, people are getting money to do wild, crazy, never before tried stuff, and 
 ILM uses one of the very first motion control cameras, and like the Wright brothers, like within. An instant, the entire industry has grabbed all this and run with it in every possible direction. It's super exciting
 
 [00:33:22] Norm:  
-innovation in filmmaking. Oh my god! That that Titanic story. Well, who is it that tweeted out that they reversed the shot?
+Innovation in filmmaking. Oh my god! That that Titanic story. Well, who is it that tweeted out that they reversed the shot?
 
 [00:33:30] Adam:  
 Oh, that was I. I knew about that.
@@ -1433,7 +1433,7 @@ My brain isn't working.
 Nailed
 
 [00:34:31] Adam:  
-for words now.
+For words now.
 
 [00:34:32] Will:  
 10 out of 10. I guess that'll do it for us this week.
@@ -1460,13 +1460,13 @@ Apparently, it is.
 Yeah,
 
 [00:34:47] Adam:  
-that's the name.
+That's the name.
 
 [00:34:48] Will:  
 Yeah,
 
 [00:34:49] Adam:  
-and then we're gonna get started on a some one day build. We're still not sure which one.
+And then we're gonna get started on a some one day build. We're still not sure which one.
 
 [00:34:53] Norm:  
 Yeah, we're gonna get to filming.

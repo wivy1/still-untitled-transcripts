@@ -71,7 +71,7 @@ Dental anesthesia is really really fun. When I had my wisdom teeth out, my anest
 Really?
 
 [00:01:28] Will:  
-and I was 18 years old and completely unable. Like I was drunk at a level my 18 year old body had never experienced before, and I just that's the last thing I remember.
+And I was 18 years old and completely unable. Like I was drunk at a level my 18 year old body had never experienced before, and I just that's the last thing I remember.
 
 [00:01:52] Norm:  
 All right, you and a baseball player.
@@ -98,7 +98,7 @@ So then I went to my GP and found out that I have tennis elbow.
 What
 
 [00:01:57] Adam:  
-my left arm has been hurting more and more over the past couple of months.
+My left arm has been hurting more and more over the past couple of months.
 
 [00:01:57] Will:  
 Mm-hmm.
@@ -122,7 +122,7 @@ Yeah, that was really delightful. And I told him what I had. He's been doing a l
 Yeah,
 
 [00:02:35] Adam:  
-and like it's like the clouds parted, and I can use my left hand hand again. It's incredible.
+And like it's like the clouds parted, and I can use my left hand hand again. It's incredible.
 
 [00:02:42] Will:  
 That's really good.
@@ -137,7 +137,7 @@ Just strengthen that thing up.
 So like compression actually works like those the clothes that wear that tighten it up and yeah all your joints and muscles.
 
 [00:02:52] Adam:  
-so what she said was it's that that curly cued tip of your radius that wraps around this holds it in orientation so it's not like
+So what she said was it's that that curly cued tip of your radius that wraps around this holds it in orientation so it's not like
 
 [00:03:01] Will:  
 It's the ligaments get loose or something, right?
@@ -173,7 +173,7 @@ I well, they did, but they have to go through these questions, and then she felt
 Yeah,
 
 [00:03:33] Adam:  
-and then she felt this arm, and then she had me do things with this arm and do things with this arm, and then when she like it was about six or seven minutes, and she's like, " Yeah, you got tennis elbow."
+And then she felt this arm, and then she had me do things with this arm and do things with this arm, and then when she like it was about six or seven minutes, and she's like, " Yeah, you got tennis elbow."
 
 [00:03:48] Will:  
 All right. Do you ever play tennis?
@@ -191,7 +191,7 @@ Like, that's I keep thinking of that. That's what Tom Hanks' character does to a
 I’ve never actually seen Bachelor Party.
 
 [00:04:06] Adam:  
-early Tom Hanks comedy.
+Early Tom Hanks comedy.
 
 [00:04:08] Will:  
 I'm a big fan of the Burbs.
@@ -233,7 +233,7 @@ I don't think I could do multiple doctor's appointments. You did three yesterday
 Just two,
 
 [00:04:58] Norm:  
-two. Okay, yeah, stacking that kind of stuff up. I think. It would be extremely stressful.
+Two. Okay, yeah, stacking that kind of stuff up. I think. It would be extremely stressful.
 
 [00:05:07] Adam:  
 I have to do that. Like on MythBusters.
@@ -275,7 +275,7 @@ My wife needed glasses, and the guy was the doctor was like, yeah, you need glas
 Yeah. Like
 
 [00:05:55] Adam:  
-right on schedule.
+Right on schedule.
 
 [00:05:56] Will:  
 Yeah.
@@ -287,7 +287,7 @@ So someday you'll need glasses, Norm.
 Some
 
 [00:05:58] Will:  
-one day.
+One day.
 
 [00:05:58] Norm:  
 One day. Yeah. One day these won't be fake.
@@ -299,7 +299,7 @@ Yeah,
 Yeah. One day,
 
 [00:06:02] Will:  
-your decorative glasses.
+Your decorative glasses.
 
 [00:06:03] Norm:  
 Yeah. Hey, last week, one of the things that we didn't talk about was what you had done just that weekend before.
@@ -320,7 +320,7 @@ So I know I've you know been to the website. I know about the organization, righ
 I think you should explain what Nation of Makers is. In case people don't remember,
 
 [00:06:43] Adam:  
-so Nation of Makers is a nonprofit that grew out of work that the Obama White House Office of Science and Technology Policy was doing to equalize access to making for kids and people all across the country in all different socioeconomic strata.
+So Nation of Makers is a nonprofit that grew out of work that the Obama White House Office of Science and Technology Policy was doing to equalize access to making for kids and people all across the country in all different socioeconomic strata.
 
 [00:07:00] Will:  
 So you did a series of videos. In different makerspaces and schools and stuff like that.
@@ -353,7 +353,7 @@ It's like an instruction manual for start, and it's something that didn't exist 
 Sure, Absolutely,
 
 [00:07:51] Will:  
-but there was no kind of hey, here is the safe legal. Like non, not you're not going to be super liable way to do this.
+But there was no kind of hey, here is the safe legal. Like non, not you're not going to be super liable way to do this.
 
 [00:08:07] Adam:  
 And it's not that no one's, and it's also not that no one's doing this. Maker spaces across the country are seeking to share their best practices with each other and are building, building books, theoretical books of knowledge about what they're doing, and they're dying to share it. And they have been. We're just looking to help that conversation happen on a national level. So, 400 people convened on Santa Fe to talk about what are the important issues with us for us all around making, and it was really, it was super inspiring. Jen Schachter was there. I helped her build a six and a half foot tall Rosie the Riveter out of 2,600 separate bricks printed by over 700 maker spaces on six continents.
@@ -392,7 +392,7 @@ They've done sculptures in the past but I don't think anything of the scale
 No this is definitely the biggest
 
 [00:09:15] Norm:  
-and I understand from a structural standpoint like it was a sculpture that Jen did of Rosie the Riveter the external shell of that it makes sense right you piece together it's a puzzle right but 2600 piece puzzle that's three dimensional I couldn't wrap my head around the logistics of piecing the internal pieces and how everything fit together
+And I understand from a structural standpoint like it was a sculpture that Jen did of Rosie the Riveter the external shell of that it makes sense right you piece together it's a puzzle right but 2600 piece puzzle that's three dimensional I couldn't wrap my head around the logistics of piecing the internal pieces and how everything fit together
 
 [00:09:36] Adam:  
 Well so it was in I think like 20 some odd layers
@@ -401,22 +401,22 @@ Well so it was in I think like 20 some odd layers
 Uh-huh.
 
 [00:09:36] Adam:  
-and so each layer had a full size printed out map
+And so each layer had a full size printed out map
 
 [00:09:36] Norm:  
 Oh.
 
 [00:09:36] Adam:  
-and so everyone who got a piece put the number of the piece on it its orientation was something that I'm gonna I want to say we figured out but frankly I showed up on the second day of building and did a lot of the glory help the actual legwork was done by a whole team of people and under Jen and Todd's Incredible stewardship, and there was lots of. Wait, does this one go? There's eight positions for every,
+And so everyone who got a piece put the number of the piece on it its orientation was something that I'm gonna I want to say we figured out but frankly I showed up on the second day of building and did a lot of the glory help the actual legwork was done by a whole team of people and under Jen and Todd's Incredible stewardship, and there was lots of. Wait, does this one go? There's eight positions for every,
 
 [00:10:11] Will:  
 Yeah,
 
 [00:10:11] Adam:  
-yeah, six positions, yeah. It's a whole thing
+Yeah, six positions, yeah. It's a whole thing
 
 [00:10:13] Will:  
-world's most nightmarish survivor puzzle.
+World's most nightmarish survivor puzzle.
 
 [00:10:15] Adam:  
 It was really fun,
@@ -425,13 +425,13 @@ It was really fun,
 Yeah,
 
 [00:10:15] Adam:  
-and deeply satisfying to figure it, shunk shunk shunk, and figure it out, and then gluing it all together with caulk
+And deeply satisfying to figure it, shunk shunk shunk, and figure it out, and then gluing it all together with caulk
 
 [00:10:15] Unknown speaker:  
 Mm-hmm.
 
 [00:10:15] Adam:  
-and glue and you know the structural aspect involved. We were like lifting whole layers that were falling apart as we're moving them into place.
+And glue and you know the structural aspect involved. We were like lifting whole layers that were falling apart as we're moving them into place.
 
 [00:10:15] Unknown speaker:  
 Oh my God.
@@ -479,7 +479,7 @@ So they rattled around. People signed it. People wrote special things on them. I
 Yes,
 
 [00:11:22] Adam:  
-we all got on.
+We all got on.
 
 [00:11:22] Unknown speaker:  
 Wow.
@@ -494,7 +494,7 @@ I talked to one of your fellow travelers
 Yeah.
 
 [00:11:50] Will:  
-just yesterday, and she said it was a transformative experience.
+Just yesterday, and she said it was a transformative experience.
 
 [00:11:55] Adam:  
 Dude, we got to take the train. So I've taken many trains. I've talked about on the podcast before. I love the trains. My favorite method of conveyance. But doing it with a whole bunch of people.
@@ -503,7 +503,7 @@ Dude, we got to take the train. So I've taken many trains. I've talked about on 
 Yeah,
 
 [00:12:05] Adam:  
-so much more fun. I’m sure.
+So much more fun. I’m sure.
 
 [00:12:07] Norm:  
 I was wondering the logistics of would it be possible to record a podcast on the train, or would it be too loud?
@@ -530,10 +530,10 @@ Well, so my friend was saying that like they you guys set up the meals, you aske
 It's exactly how it went. It was really lovely, and the observation car too. We would like get up really early and look at, and so you leave Los Angeles at like six p.m. You have dinner, you see the view of you know the various Los Angeles train stations on your way out west, east, sorry, and then you wake up and you're in the desert and The view out the window feels like it could be Wild Wild West. You know, it is. It's just it hasn't changed in 150 years since
 
 [00:13:09] Norm:  
-they built
+They built
 
 [00:13:09] Adam:  
-that train. Yeah, and it's super gorgeous everywhere they stop. You feel a little bit different of that desert weather. It was great. It was a terrific way to get into the zone.
+That train. Yeah, and it's super gorgeous everywhere they stop. You feel a little bit different of that desert weather. It was great. It was a terrific way to get into the zone.
 
 [00:13:21] Will:  
 It reminded me of the train jam, which is a thing that happens in the springtime before GDC. So, a bunch of game developers get on a. They basically buy out the entire train. It runs from Chicago to Emeryville, and they get on in Chicago. And by the end of the thing, then there've like been 20 teams. The teams form spontaneously out of people on the jam. I mean, some people bring their own teams, I guess. And then they present the games at GDC when they get here, and it's like a four-day long. Jason did that. Jason Imms, one of our former staff writers from before your time went on the ride two or three years ago and covered it and said
@@ -542,7 +542,7 @@ It reminded me of the train jam, which is a thing that happens in the springtime
 It’s a great train ride.
 
 [00:13:59] Will:  
-was just an exceptional.
+Was just an exceptional.
 
 [00:14:01] Adam:  
 Yeah, I've done it from Emeryville to Chicago, but not the other way.
@@ -569,7 +569,7 @@ And it's not to. This isn't the goal. Isn't to build stuff on people's wheelchai
 That's so good
 
 [00:15:03] Adam:  
-we went there last year at San Diego Comic Con there was a beautiful unveiling of all DC universe
+We went there last year at San Diego Comic Con there was a beautiful unveiling of all DC universe
 
 [00:15:07] Norm:  
 Yeah Justice League
@@ -578,7 +578,7 @@ Yeah Justice League
 Justice League
 
 [00:15:09] Norm:  
-and the creativity because you know design constraint isn't it's cosplay right you have to think of it as not just building a vehicle you're building something for a kid to be able to play in so there's a lot of interactivity and a lot of creativity it goes like the Aquaman one in the Justice League lineup was probably the most so cool little seahorses
+And the creativity because you know design constraint isn't it's cosplay right you have to think of it as not just building a vehicle you're building something for a kid to be able to play in so there's a lot of interactivity and a lot of creativity it goes like the Aquaman one in the Justice League lineup was probably the most so cool little seahorses
 
 [00:15:28] Will:  
 Did you actually go underwater
@@ -587,10 +587,10 @@ Did you actually go underwater
 I don't think you go underwater
 
 [00:15:32] Adam:  
-not on purpose
+Not on purpose
 
 [00:15:33] Norm:  
-and then they've done Jurassic Park they've done like dinosaurs
+And then they've done Jurassic Park they've done like dinosaurs
 
 [00:15:37] Adam:  
 Sounds good. Oh, so the dinosaur one of the big dinosaur chairs was at NOMCON and it was gorgeous and it was all carved out of mattress foam and painted with acrylics but it looked amazing
@@ -605,7 +605,7 @@ Oh that sounds awesome
 Yeah
 
 [00:15:49] Norm:  
-and then this year for San Diego it's gonna be Star Wars themed
+And then this year for San Diego it's gonna be Star Wars themed
 
 [00:15:54] Adam:  
 ooh yeah yeah and we are helping test as part of this.
@@ -614,7 +614,7 @@ ooh yeah yeah and we are helping test as part of this.
 Yes yes
 
 [00:15:58] Will:  
-that's awesome
+That's awesome
 
 [00:15:59] Adam:  
 We're gonna cover it
@@ -641,7 +641,7 @@ Oh, that's like I, you see little kids looking at cosplay and engaging in cospla
 Yeah,
 
 [00:16:12] Will:  
-because she wanted to dress up like an Incredible.
+Because she wanted to dress up like an Incredible.
 
 [00:16:28] Adam:  
 And oh, do you did you want to borrow my muscle suit? You're welcome to.
@@ -656,7 +656,7 @@ Copy.
 But yeah, it's it like the kids would be excluded of that because they're in a wheelchair. Blows, and it's awesome that people are. I mean, that's rad, and
 
 [00:16:44] Adam:  
-it's been growing exponentially every single year.
+It's been growing exponentially every single year.
 
 [00:16:44] Will:  
 That's awesome.
@@ -674,7 +674,7 @@ Yeah, it's it feels like we are gen. It feels like we're at the beginning of a w
 I mean, this has been going on for what 15 years, almost 20 years, almost. Maker
 
 [00:17:34] Norm:  
-spaces and hackerspaces.
+Spaces and hackerspaces.
 
 [00:17:35] Will:  
 Yeah, I mean, make.
@@ -698,7 +698,7 @@ That’s so bizarre in my mind. Like growing up with that, like I grew up with t
 Right
 
 [00:18:04] Norm:  
-those organizations
+Those organizations
 
 [00:18:04] Adam:  
 Right, right, right.
@@ -710,13 +710,13 @@ Right it's the thing I always say about Maker Faire which is I love that by the 
 Right right right
 
 [00:18:16] Will:  
-right I like the fact that stuff that those kids are going to build is astounding
+Right I like the fact that stuff that those kids are going to build is astounding
 
 [00:18:16] Norm:  
 Yeah yeah
 
 [00:18:16] Will:  
-and just the world they live in is really cool
+And just the world they live in is really cool
 
 [00:18:44] Adam:  
 We I'm I was working on something this morning when you arrived Norm
@@ -737,13 +737,13 @@ Oh, this is the best part about me not working here anymore.
 Okay, so when you come
 
 [00:19:28] Will:  
-in once a week,
+In once a week,
 
 [00:19:28] Norm:  
 Yeah.
 
 [00:19:28] Will:  
-and I'm like, and it's like Adam does show and tell, and I'm like, oh man, you've been really busy this week. This is all good stuff.
+And I'm like, and it's like Adam does show and tell, and I'm like, oh man, you've been really busy this week. This is all good stuff.
 
 [00:19:36] Norm:  
 And so the thing that you showed this morning, a fully built thing that's servicing another thing you're going to build.
@@ -773,7 +773,7 @@ And so I took a ton of photos and sent them to a friend at Autodesk, and we'll c
 Sculptural detail.
 
 [00:21:18] Adam:  
-all the topography, and it's an ass kicker, man. I'm not a sculptor. It is. I'm just like going at it about an hour a day, just you know. Let me work on this feather. Let me work on that feather.
+All the topography, and it's an ass kicker, man. I'm not a sculptor. It is. I'm just like going at it about an hour a day, just you know. Let me work on this feather. Let me work on that feather.
 
 [00:21:28] Will:  
 The you sculpting equivalent of writing 1,000 words a day or whatever.
@@ -797,7 +797,7 @@ Well, and not only that, it's funny as I'm going deeply into the research materi
 Did they do multiple? Like was that at a time when they would have had a stunt version for when people are handling it and one that goes on a pedestal, or is it
 
 [00:22:35] Adam:  
-so it's all one? It's pretty much known that there were at least two lead castings made for the film, and that in the scene when they're spinning it around at the end, when Peter Lorre cuts into it and finds out that it's lead, that that is an actual lead bird that weighed 50 some odd pounds.
+So it's all one? It's pretty much known that there were at least two lead castings made for the film, and that in the scene when they're spinning it around at the end, when Peter Lorre cuts into it and finds out that it's lead, that that is an actual lead bird that weighed 50 some odd pounds.
 
 [00:22:51] Will:  
 I was going to say it had to be incredibly heavy.
@@ -809,7 +809,7 @@ My bronze bird is 29 pounds.
 It is shocking,
 
 [00:22:56] Adam:  
-and so almost doubled that.
+And so almost doubled that.
 
 [00:22:56] Will:  
 Wow.
@@ -824,7 +824,7 @@ Okay.
 But it's a resin bird, and I did a bunch of research into resins from the '40s. They'd be what they would have used, and even whether they were using polyester or epoxies, the shrinkage would have been somewhere between like 10 and between like 7 and 12%
 
 [00:23:48] Will:  
-because it cures.
+Because it cures.
 
 [00:23:49] Adam:  
 Yeah.
@@ -860,7 +860,7 @@ It'll end up being sort of like the Shining Maze build,
 Yep, yep, yep.
 
 [00:23:49] Adam:  
-where a lot of it's going to be recorded by me on my phone as I go, and then we'll do a final reveal.
+Where a lot of it's going to be recorded by me on my phone as I go, and then we'll do a final reveal.
 
 [00:24:35] Unknown speaker:  
 Cool.
@@ -959,7 +959,7 @@ That would be great. I wonder if you could, with carbon fiber and stuff, build l
 Yeah,
 
 [00:26:27] Adam:  
-that is totally one. But imagine you've seen some of the Hulkbuster cosplays that people have built out of foam that are like 10 feet tall.
+That is totally one. But imagine you've seen some of the Hulkbuster cosplays that people have built out of foam that are like 10 feet tall.
 
 [00:26:27] Norm:  
 Yep.
@@ -998,7 +998,7 @@ And speaking totally about something completely tangential, last year at San Die
 No, wow.
 
 [00:28:21] Adam:  
-for like several minutes with a motorboat chasing him.
+For like several minutes with a motorboat chasing him.
 
 [00:28:38] Will:  
 Yeah,
@@ -1031,10 +1031,10 @@ He would sink.
 Well, also
 
 [00:28:49] Will:  
-floats
+Floats
 
 [00:28:49] Adam:  
-tank like hitting the water at 30 miles an hour.
+Tank like hitting the water at 30 miles an hour.
 
 [00:28:51] Will:  
 I've done it.
@@ -1064,7 +1064,7 @@ Yeah.
 Um,
 
 [00:29:03] Norm:  
-you guys watch any movies lately?
+You guys watch any movies lately?
 
 [00:29:04] Will:  
 I saw. I watched two things actually. One is old. I watched the Robert Rodriguez Predators movie with Adrien Brody and Topher Grace the other night.
@@ -1091,13 +1091,13 @@ So I had never seen it, and I people like it's one of those movies that everybod
 Yeah,
 
 [00:29:17] Will:  
-it is. Adrien Brody doing like the full bore Adrien Brody
+It is. Adrien Brody doing like the full bore Adrien Brody
 
 [00:29:28] Norm:  
-as an action hero
+As an action hero
 
 [00:29:29] Will:  
-acting, but he's like an he's like a special ops soldier. Actually, so the setup for the movie.
+Acting, but he's like an he's like a special ops soldier. Actually, so the setup for the movie.
 
 [00:29:34] Adam:  
 When I hear special ops soldier, I do not think.
@@ -1115,22 +1115,22 @@ No, but so the setup for the movie is that like the predators from the predator 
 Yeah
 
 [00:29:45] Will:  
-capture humans and dump them on this island
+Capture humans and dump them on this island
 
 [00:29:45] Norm:  
 The most dangerous game.
 
 [00:29:45] Adam:  
-okay
+Okay
 
 [00:29:45] Will:  
-and then they hunt them
+And then they hunt them
 
 [00:29:50] Norm:  
 Yes
 
 [00:29:50] Will:  
-and like it's it is not a it's not a good movie but it's exceptional
+And like it's it is not a it's not a good movie but it's exceptional
 
 [00:29:56] Norm:  
 it sets they capture the world's most deadliest killers right
@@ -1139,13 +1139,13 @@ it sets they capture the world's most deadliest killers right
 Right right right okay
 
 [00:30:01] Norm:  
-and then one of them is yakuza
+And then one of them is yakuza
 
 [00:30:01] Adam:  
 Oh
 
 [00:30:01] Norm:  
-and who doesn't speak English and
+And who doesn't speak English and
 
 [00:30:01] Will:  
 Yeah
@@ -1157,7 +1157,7 @@ the whole movie just builds up to the one scene where they're all like they all 
 Yeah yeah
 
 [00:30:12] Norm:  
-the yakuza guy he has a sword and there's one scene where they've all bonded. They run off. He tells them to run off, and you have the predator.
+The yakuza guy he has a sword and there's one scene where they've all bonded. They run off. He tells them to run off, and you have the predator.
 
 [00:30:20] Will:  
 Oh, it's so good!
@@ -1205,7 +1205,7 @@ Right? You know the Predator franchise has my favorite tagline of any movie ever
 Oh, that's so good. So, yeah, like
 
 [00:31:00] Adam:  
-that's the Danny Glover Predator movie.
+That's the Danny Glover Predator movie.
 
 [00:31:02] Will:  
 Like anyway, yeah, like that movie is not. It's it is. It's kind of as if they made a Spy Kids movie that didn't have kids and had predators instead.
@@ -1259,7 +1259,7 @@ The origin story.
 Jigsaw, I can see that. Yeah,
 
 [00:32:01] Adam:  
-that makes sense.
+That makes sense.
 
 [00:32:01] Will:  
 If that's the case, though, Norm, that means that the Home Alone universe and the Aliens universe are the same.
@@ -1271,7 +1271,7 @@ That's right.
 I can
 
 [00:32:11] Will:  
-and Blade Runner then is connected to Home Alone.
+And Blade Runner then is connected to Home Alone.
 
 [00:32:13] Norm:  
 There you go.
@@ -1298,7 +1298,7 @@ You and I talked about it before the show last week, but not. Yeah.
 Okay, so you've watched Mad Men,
 
 [00:32:27] Norm:  
-of course. Yeah,
+Of course. Yeah,
 
 [00:32:28] Will:  
 Yeah, all the way through twice.
@@ -1397,7 +1397,7 @@ Cosgrove’s okay.
 Cosgrove. Ken Cosgrove is great. I love him. And
 
 [00:35:20] Will:  
-and Ken Cosgrove ends up."
+And Ken Cosgrove ends up."
 
 [00:35:20] Unknown speaker:  
 Yes. Yeah.
@@ -1406,13 +1406,13 @@ Yes. Yeah.
 Yeah, with the, yeah, he ends up with the
 
 [00:35:24] Norm:  
-gives a lot for the company.
+Gives a lot for the company.
 
 [00:35:25] Adam:  
 Yeah. He
 
 [00:35:25] Will:  
-gives it all.
+Gives it all.
 
 [00:35:26] Adam:  
 Jared Harris, I love him playing Lane. The British man. Ken Cosgrove is going to dance with your wife, Pete. I hope that it's okay.
@@ -1448,13 +1448,13 @@ Harry Crane. Yeah. Right.
 Right. Like
 
 [00:36:06] Adam:  
-so, my dad was in that era, and my dad, I remember him telling me about getting hired in the mid to late '50s for I think N. W. Ayer as a quote television art director, and just like Harry. Is on the show. It's super accurate. My dad was like, " They hired me with that job title, and no one knew what that was or what I was supposed to do."
+So, my dad was in that era, and my dad, I remember him telling me about getting hired in the mid to late '50s for I think N. W. Ayer as a quote television art director, and just like Harry. Is on the show. It's super accurate. My dad was like, " They hired me with that job title, and no one knew what that was or what I was supposed to do."
 
 [00:36:28] Will:  
 Yeah,
 
 [00:36:29] Adam:  
-because television was nascent. We were all sort of figuring it out as we went along. I was like, " Do I have an office?" And they're like, " Maybe." And he's like, " I went in and found an office. Like, this is my office." And they're like, " Great!"
+Because television was nascent. We were all sort of figuring it out as we went along. I was like, " Do I have an office?" And they're like, " Maybe." And he's like, " I went in and found an office. Like, this is my office." And they're like, " Great!"
 
 [00:36:38] Norm:  
 It's like being a webmaster in the late '90s,
@@ -1532,13 +1532,13 @@ It is.
 It's hard
 
 [00:37:29] Norm:  
-watching it is an amazing exercise in understanding why Steven Soderbergh wanted to remake it because he saw the chemistry, he saw something there. The movies are way too long, two and a half hours long, and they don't even get to the point of the heist until halfway through.
+Watching it is an amazing exercise in understanding why Steven Soderbergh wanted to remake it because he saw the chemistry, he saw something there. The movies are way too long, two and a half hours long, and they don't even get to the point of the heist until halfway through.
 
 [00:37:29] Adam:  
 Right, right,
 
 [00:37:29] Norm:  
-hour of getting people together, but it's. I want to say it's great, but it's really interesting.
+Hour of getting people together, but it's. I want to say it's great, but it's really interesting.
 
 [00:37:52] Will:  
 Well, there's a vibe to it that like it is a cool movie.
@@ -1568,7 +1568,7 @@ I don’t wanna spoil it. I don’t want to say anything.
 Wow. I will say
 
 [00:38:24] Will:  
-people should go see Incredibles Two.
+People should go see Incredibles Two.
 
 [00:38:25] Adam:  
 I'm dying to see Ocean's Eight. My friend Sasha just saw it and told me it was amazing. I can't wait to see it. I reminded of the Onion headline for Ocean's Eight, which is " Man Watching Trailer for Ocean's Eight, Still Wondering Who the Protagonist Is." Oh, Onion! Every now and then you can get in a headline that doesn't happen for real.
@@ -1607,7 +1607,7 @@ One of the great superhero supervillain taglines.
 Oh, it's the best. It's it's
 
 [00:39:23] Adam:  
-ever.
+Ever.
 
 [00:39:23] Will:  
 Everything about those movies is the best.
@@ -1631,7 +1631,7 @@ Please tell me he just told you extensively, lots and lots of trivia about thing
 No, no, no, but
 
 [00:40:04] Will:  
-just never-ending streams.
+Just never-ending streams.
 
 [00:40:07] Adam:  
 A little-known fact about the alligator, Adam. No, he's a delightful man. So I'm glad that he's in every Pixar film.
@@ -1649,7 +1649,7 @@ We do have a whole day of filming. There's been a ton of the Nerf video continue
 Yeah, you guys can check that out
 
 [00:40:26] Will:  
-more Nerf videos?
+More Nerf videos?
 
 [00:40:27] Adam:  
 I don't. Yeah, but I don't know what to. I like. I got to scale up now, man.
@@ -1679,13 +1679,13 @@ Like it was amazing that the three of us in three suits all had different person
 You had very different personalities,
 
 [00:41:05] Norm:  
-and we had not put on the suits until that morning. Right. And you immediately...
+And we had not put on the suits until that morning. Right. And you immediately...
 
 [00:41:09] Will:  
 Is that the first time?
 
 [00:41:10] Norm:  
-found a personality within your dinosaur.
+Found a personality within your dinosaur.
 
 [00:41:12] Will:  
 Is that the first time you'd worn one of those inflatable suits?
@@ -1694,13 +1694,13 @@ Is that the first time you'd worn one of those inflatable suits?
 Yes,
 
 [00:41:12] Will:  
-they're really fun, aren't they?
+They're really fun, aren't they?
 
 [00:41:16] Norm:  
 Oh, they're super fun,
 
 [00:41:16] Adam:  
-endlessly fun. One of my all-time favorites is the person who does a bunch of the American Ninja Challenge wearing the dinosaur suit.
+Endlessly fun. One of my all-time favorites is the person who does a bunch of the American Ninja Challenge wearing the dinosaur suit.
 
 [00:41:16] Will:  
 Yeah, God.
@@ -1721,7 +1721,7 @@ Yeah, we along we visited the Onewheel Factory.
 Yes,
 
 [00:41:35] Norm:  
-that was long overdue. You love the Onewheel.
+That was long overdue. You love the Onewheel.
 
 [00:41:44] Adam:  
 Oh, so sorry. Yeah, just just a couple of minutes to cover this. We built the XR, which is the Onewheel guys. Let me come in and build my own XR. I built an orange one, the only orange one. They laser etched it with its custom name. Julia came up with this. My wife, Sugar Glider.
@@ -1748,10 +1748,10 @@ It is. My my legs are exhausted. My like ankles fall asleep. I have to take brea
 Well, that's why I think you love it so much is because while it's electric powered and it gets you that last mile much more efficiently than if you were walking or running
 
 [00:42:50] Will:  
-or 12,
+Or 12,
 
 [00:42:50] Norm:  
-you still have control. You are still it is you have there's skill involved in riding it, and that's why you're using your muscles.
+You still have control. You are still it is you have there's skill involved in riding it, and that's why you're using your muscles.
 
 [00:43:07] Adam:  
 Yeah, I really really enjoy it. I like it much better than having a controller in my hand. I like that direct one to one control that can’t be -

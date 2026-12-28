@@ -11,7 +11,7 @@ Welcome to Still Untitled the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:05] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:06] Adam:  
 I think you clipped right off the bat there, Will.
@@ -56,7 +56,7 @@ Welcome to Still Untitled the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:34] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:35] Will:  
 Adam Savage Project. Oh, it turns out is hard.
@@ -71,7 +71,7 @@ Oh yeah.
 Oh, it
 
 [00:00:42] Unknown speaker (Adam or Will):  
-the MythBusters.
+The MythBusters.
 
 [00:00:42] Unknown speaker (Adam or Norm):  
 MythBusters. MythBusters.
@@ -83,7 +83,7 @@ At some point, do the words lose meaning?
 Yeah,
 
 [00:00:46] Norm:  
-you like have a different relationship with those characters and the way they connect to each other.
+You like have a different relationship with those characters and the way they connect to each other.
 
 [00:00:54] Will:  
 I don't. What was it I used to say at the beginning of this? Is only a test that I said 400 times.
@@ -104,13 +104,13 @@ The recycling bin is at the ready.
 Yeah,
 
 [00:01:08] Norm:  
-every time, and in my the desktop that is my head. The moment I know, I'm like every the mouse is hovering over objects, and like I just want to put in the recycle bin. Okay, I'm done in the recycle bin.
+Every time, and in my the desktop that is my head. The moment I know, I'm like every the mouse is hovering over objects, and like I just want to put in the recycle bin. Okay, I'm done in the recycle bin.
 
 [00:01:18] Will:  
 And next Thursday rolls around. It's right back. I
 
 [00:01:22] Adam:  
-remember once. Oh my god! Here's how tidy Jamie Hyneman is about, and how unsentimental he is about the products that he makes. Back in like 2012, I think we did the truck driving through 16 cars with the big fin on it, and then in 2015 we did it again. Except this time I drove the same truck or an equivalent truck through you know the 15 years of MythBusters history. And the first time we did it, Jamie had taken the measurements of the truck, and in The computer done a 3D CAD drawing of the mounting points of the truck, and then designed this plasma cut sheet steel fin, right?
+Remember once. Oh my god! Here's how tidy Jamie Hyneman is about, and how unsentimental he is about the products that he makes. Back in like 2012, I think we did the truck driving through 16 cars with the big fin on it, and then in 2015 we did it again. Except this time I drove the same truck or an equivalent truck through you know the 15 years of MythBusters history. And the first time we did it, Jamie had taken the measurements of the truck, and in The computer done a 3D CAD drawing of the mounting points of the truck, and then designed this plasma cut sheet steel fin, right?
 
 [00:01:22] Will:  
 A plow essentially.
@@ -122,7 +122,7 @@ Yeah, the plow. And so when it came time to do it again, I was like, " Well, so 
 I wish I could be that. I wish I could do that. Like 80 k
 
 [00:02:24] Adam:  
-of a drawing, and he's like, "
+Of a drawing, and he's like, "
 
 [00:02:26] Will:  
 Gotta get rid of that." I look I look I like I look at a piece of paper that like I wrote something on. I don't need the information on the paper. I'm like, " Yeah, I had a really nice lunch while I was writing this down and talking to this person. It'll remind me of that lunch." I'm like, " What the hell is wrong with you, man?"
@@ -143,7 +143,7 @@ No, it was a mistake. Took him a lot of extra time to redraw.
 Yeah,
 
 [00:03:02] Will:  
-because it would be much harder to make it look the way it did before.
+Because it would be much harder to make it look the way it did before.
 
 [00:03:05] Adam:  
 That that tiny little drawing would have saved him a half a day on the other end.
@@ -203,7 +203,7 @@ Yeah, that's a problem.
 I mean, but
 
 [00:04:36] Adam:  
-just rent a trench plate.
+Just rent a trench plate.
 
 [00:04:36] Will:  
 But now I'm back out. Now I don't think I can do it. I don't think I can get rid of the hard drive. I don't need them. The stuff on there is irrelevant at this point.
@@ -224,10 +224,10 @@ Backup CDs.
 Yeah. And so I pulled, I pulled a whole bunch of them, but in 2000 when I started working on episode two, the arena was a miniature set built in the model shop, and it's a beautiful set. It was really
 
 [00:05:23] Norm:  
-with the cotton swab heads,
+With the cotton swab heads,
 
 [00:05:24] Will:  
-the monster arena at the end of the movie,
+The monster arena at the end of the movie,
 
 [00:05:26] Adam:  
 Exactly.
@@ -242,25 +242,25 @@ No, no, no, episode one, episode two was the all the Jedi fighting in the arena.
 Yeah, it's the J. J. Abrams monsters before J. J. Abrams,
 
 [00:05:36] Adam:  
-sure, exactly. So I built my friend Mark Siegel and I built the very first architectural model of that arena up at the ranch in the art department, and then the model shop took that and made a bigature. You know, it was like eight feet on eight feet in diameter, all beautifully, just absolutely gorgeous, incredible work. And I had just gotten the Canon Powershot 110.
+Sure, exactly. So I built my friend Mark Siegel and I built the very first architectural model of that arena up at the ranch in the art department, and then the model shop took that and made a bigature. You know, it was like eight feet on eight feet in diameter, all beautifully, just absolutely gorgeous, incredible work. And I had just gotten the Canon Powershot 110.
 
 [00:05:36] Will:  
 Oh yeah,
 
 [00:05:36] Adam:  
-the very first
+The very first
 
 [00:06:02] Will:  
 3 megapixel camera. Yeah,
 
 [00:06:04] Adam:  
-dude, you know that was a masterpiece of engineering and design, and it was precisely the size of a pack of cigarettes.
+Dude, you know that was a masterpiece of engineering and design, and it was precisely the size of a pack of cigarettes.
 
 [00:06:04] Norm:  
 Digital ELPH,
 
 [00:06:04] Adam:  
-completely on purpose, I'm sure.
+Completely on purpose, I'm sure.
 
 [00:06:14] Will:  
 Oh, like I had the Pentax Optio S1 or something, which was
@@ -269,7 +269,7 @@ Oh, like I had the Pentax Optio S1 or something, which was
 Same thing.
 
 [00:06:14] Will:  
-the same camera, but it fit in an Altoid tin.
+The same camera, but it fit in an Altoid tin.
 
 [00:06:21] Adam:  
 Oh yeah,
@@ -296,13 +296,13 @@ And I have that backup somewhere.
 Quick time stitching. Yeah,
 
 [00:06:42] Adam:  
-but I don't know where it is. It's on one of those CDs, so I haven't yet gone through because, of course, no computers have CD drives anymore. So I had to pull out one of my old USB CD drives.
+But I don't know where it is. It's on one of those CDs, so I haven't yet gone through because, of course, no computers have CD drives anymore. So I had to pull out one of my old USB CD drives.
 
 [00:06:53] Will:  
 So I
 
 [00:06:54] Norm:  
-unleash a virus circa 1999.
+Unleash a virus circa 1999.
 
 [00:06:57] Will:  
 One of the things that I did that I'm really happy with is I went through all of like the more recent hard drives, all the SATA drives, and pulled. Like I just asterisk dot jpeg and asterisk dot png and pulled all the images off of them and chucked them in Google Photos.
@@ -338,7 +338,7 @@ Fascinating.
 And yeah, it's neat. It's fun stuff. Like it was hard to back up in the late '90s, early 2000s.
 
 [00:07:52] Adam:  
-had to really be committed.
+Had to really be committed.
 
 [00:07:53] Will:  
 Yeah.
@@ -467,7 +467,7 @@ That's 13.
 Yeah,
 
 [00:11:44] Will:  
-good job casting. Nice work.
+Good job casting. Nice work.
 
 [00:11:46] Adam:  
 Holy cow! Yeah, it was. It was really. It was lovely to be present to shepherd them into this because it's a weird. All of this is weird.
@@ -485,7 +485,7 @@ I mean, they're small. They're kids.
 Yeah,
 
 [00:11:55] Will:  
-and it's a lot. It is a lot.
+And it's a lot. It is a lot.
 
 [00:12:00] Adam:  
 It's a lot. Their personalities are still forming. All the myelination is still happening in their brains, and you know our culture is so fame obsessed. Yeah it's a complicated soup of stuff that goes on, and I'm you know we are all on the production working really hard to contextualize this as just it's just a thing you're doing for the summer. It's I hate it when Simon Cowell. Did I say this already?
@@ -503,7 +503,7 @@ Right?
 And it's like, oh yeah, no, it doesn't. It doesn't. It doesn't come down to this moment
 
 [00:12:39] Norm:  
-in anything you do.
+In anything you do.
 
 [00:12:41] Adam:  
 It's just a moment. It's just another moment.
@@ -512,7 +512,7 @@ It's just a moment. It's just another moment.
 Yeah,
 
 [00:12:41] Adam:  
-it's a fork in the road.
+It's a fork in the road.
 
 [00:12:45] Will:  
 Well, there are decisions,
@@ -521,7 +521,7 @@ Well, there are decisions,
 Sure,
 
 [00:12:45] Will:  
-but it's not. Rarely are the moments those moments.
+But it's not. Rarely are the moments those moments.
 
 [00:12:52] Norm:  
 I imagine unless you're in the delivery room and you're.
@@ -530,7 +530,7 @@ I imagine unless you're in the delivery room and you're.
 Actually, or
 
 [00:12:56] Norm:  
-your spouse are even giving birth.
+Your spouse are even giving birth.
 
 [00:12:58] Will:  
 That's one of the moments.
@@ -554,7 +554,7 @@ He's incredibly generous, and at one point, his correspondent is saying that he'
 Okay.
 
 [00:13:32] Adam:  
-if you want to, if you're inspired. So he says it's really important to be lonely and attentive when one is sad. He says the reason we find our sadness terrifying, I know how this relates to what we were just talking about will come apparent in a minute. He said the reason we find moments of sadness terrifying is because we find ourselves standing in a place that we cannot remain standing. The past has left us, and the future has not yet taken hold. We are in this liminal state, and it is really unpleasant and uncomfortable to be in that state. I've never read anything truer than that about those moments. And then he said, " This is why it is important to be lonely and attentive when one is sad, because if you are paying attention at that moment, that's when your future." Takes hold in you. Not he points out. It's not at the quote noisy and fortuitous time in the future when your future will seem to happen as if from the outside. It happens in that moment you've been attentive to the real important work of being a person and being with your sadness and understanding what it is and moving through it rather than avoiding it.
+If you want to, if you're inspired. So he says it's really important to be lonely and attentive when one is sad. He says the reason we find our sadness terrifying, I know how this relates to what we were just talking about will come apparent in a minute. He said the reason we find moments of sadness terrifying is because we find ourselves standing in a place that we cannot remain standing. The past has left us, and the future has not yet taken hold. We are in this liminal state, and it is really unpleasant and uncomfortable to be in that state. I've never read anything truer than that about those moments. And then he said, " This is why it is important to be lonely and attentive when one is sad, because if you are paying attention at that moment, that's when your future." Takes hold in you. Not he points out. It's not at the quote noisy and fortuitous time in the future when your future will seem to happen as if from the outside. It happens in that moment you've been attentive to the real important work of being a person and being with your sadness and understanding what it is and moving through it rather than avoiding it.
 
 [00:15:14] Will:  
 That's very true.
@@ -617,7 +617,7 @@ And I slightly preferred her, but he won because teenage girls.
 Well, so the thing about American Idol back then I don't think American Idol's even on anymore. But the thing about American Idol back then
 
 [00:16:41] Adam:  
-it just came back.
+It just came back.
 
 [00:16:42] Will:  
 Well, of course. The thing about American Idol, it's like it's 15 years old. Let's recycle it, do it again. The thing about American Idol back then was it was the last cultural touchstone, like that or Lost were the last things that everybody watched. I walked into an office full of 20-year-olds,
@@ -632,7 +632,7 @@ and everybody watched American. It's music that none of them would have admitted
 Yeah,
 
 [00:17:13] Will:  
-and we, I mean, we don't have that anymore because there's what TCA's this year probably had 120 shows,
+And we, I mean, we don't have that anymore because there's what TCA's this year probably had 120 shows,
 
 [00:17:19] Adam:  
 Right? Right.
@@ -746,7 +746,7 @@ Perfectly, it all played out, and I pulled out four tickets, and the boys, their
 The guilelessness of a child,
 
 [00:19:47] Adam:  
-like I think he punched me in the chest with glee. It's like, ah.
+Like I think he punched me in the chest with glee. It's like, ah.
 
 [00:19:50] Will:  
 Oh, that's so good.
@@ -758,7 +758,7 @@ Scheming for good cause,
 Yeah,
 
 [00:19:51] Norm:  
-to make some other person happy is one of the best things you can do.
+To make some other person happy is one of the best things you can do.
 
 [00:19:58] Adam:  
 It was delightful. It was because, yeah, it was really. I can't believe I've never told you that story before.
@@ -794,7 +794,7 @@ I mean, it has to be right.
 So, what I'm talking about is I got obsessed yesterday with this list the Ringer put out, where their editorial team compiled the best 100 episodes of television, most important episodes of television, for one reason or another. And you can qualify those in all sorts of ways, from favorite to greatest to impactful in the history of television. Right, television being at this point
 
 [00:20:40] Will:  
-like the one, the most watched episode, or yeah,
+Like the one, the most watched episode, or yeah,
 
 [00:20:42] Norm:  
 Right, right, over six years old.
@@ -806,13 +806,13 @@ That's a lot of controversy on this list, I'm sure.
 And so,
 
 [00:20:49] Adam:  
-do they do each? Do they do each series? Do they give only one episode to every series?
+Do they do each? Do they do each series? Do they give only one episode to every series?
 
 [00:20:53] Norm:  
 I think that is what was their rubric. They gave every
 
 [00:20:56] Adam:  
-because otherwise you'd have to put all. You'd have to lose eight episodes for the last eight episodes of Breaking Bad.
+Because otherwise you'd have to put all. You'd have to lose eight episodes for the last eight episodes of Breaking Bad.
 
 [00:21:00] Norm:  
 That's right, exactly. They couldn't do that, right? So they had to find the moment in the Breaking Bad. So I'm just going to go through like the top 10, and then we'll see if things that you guys shout out fit in that list.
@@ -821,13 +821,13 @@ That's right, exactly. They couldn't do that, right? So they had to find the mom
 I just want to say, like back in the days when we worked on a magazine, going into a conference room with 10 people and a giant stack of post-it notes or index cards or whatever, and some tape -
 
 [00:21:21] Norm:  
-a list and the best X -
+A list and the best X -
 
 [00:21:21] Will:  
-making this list and like negotiating the placement is it like I get excited just thinking about it
+Making this list and like negotiating the placement is it like I get excited just thinking about it
 
 [00:21:28] Adam:  
-because it's like lots of arguing, right?
+Because it's like lots of arguing, right?
 
 [00:21:28] Norm:  
 It's such a good -
@@ -842,13 +842,13 @@ Would that be fun for people to watch?
 Ooh.
 
 [00:21:33] Will:  
-man, I would. I like the giant.
+Man, I would. I like the giant.
 
 [00:21:35] Adam:  
 Absolutely, with the right group,
 
 [00:21:37] Norm:  
-with the right group.
+With the right group.
 
 [00:21:38] Will:  
 Yeah, the giant bomb guys do their game of the year deliberations live on. Like they record podcasts of them talking about what their game of the years are going to be for year.
@@ -863,7 +863,7 @@ You know, the thing to do would be to do it in an hour on a panel at a con.
 Oh man,
 
 [00:21:51] Adam:  
-you put together the right team and you gotta put together the right -
+You put together the right team and you gotta put together the right -
 
 [00:21:58] Will:  
 It has to be like five.
@@ -884,10 +884,10 @@ The first person I want on the team is Will Wheaton. I don't know. I. I feel lik
 So, you have to have somebody who's willing to traffic cop, right? Right. Somebody who's willing to cut somebody off if they're talking too much, if they're commanding the conversation. You need a
 
 [00:22:28] Adam:  
-moderator that can move it along. Absolutely,
+Moderator that can move it along. Absolutely,
 
 [00:22:30] Will:  
-you need somebody with deep knowledge.
+You need somebody with deep knowledge.
 
 [00:22:32] Adam:  
 So clearly, John Hodgman should moderate this panel.
@@ -899,7 +899,7 @@ Hmm. But you also need the people to take it seriously.
 Well, and there's
 
 [00:22:35] Norm:  
-entertainment value.
+Entertainment value.
 
 [00:22:40] Adam:  
 That was the loveliest thing about becoming friends with Hodgman was I remember him and my wife and I eating at a restaurant, and towards the end of the meal, all three of us were like, " It's delightful to to spend time with someone who takes television as seriously as we do."
@@ -914,10 +914,10 @@ You need a couple of you. I think you'd want a couple of like really professiona
 Yeah,
 
 [00:23:05] Adam:  
-people who write constantly about this. Somebody from Deadline or something like that,
+People who write constantly about this. Somebody from Deadline or something like that,
 
 [00:23:14] Will:  
-or somebody who has like. Karina Longworth would be great for film if you're doing film stuff.
+Or somebody who has like. Karina Longworth would be great for film if you're doing film stuff.
 
 [00:23:20] Adam:  
 Oh my god! Yeah, totally.
@@ -935,7 +935,7 @@ Yeah, Patton Oswalt I think would fit in there.
 Oh yeah, yeah, yeah. Oh my gosh! This is a nifty idea. I want to pitch this
 
 [00:23:33] Will:  
-patent pending. Do something. Nobody else can. Don't steal this idea.
+Patent pending. Do something. Nobody else can. Don't steal this idea.
 
 [00:23:37] Adam:  
 Okay, so okay, what's the list?
@@ -977,19 +977,19 @@ Yes.
 Spoiler. That is
 
 [00:24:15] Norm:  
-it is the big
+It is the big
 
 [00:24:16] Adam:  
-along with Felina the ending the moment of Hank dying is the most upsetting difficult moment of the show. Well, Jesse's girlfriend getting it too. That was
+Along with Felina the ending the moment of Hank dying is the most upsetting difficult moment of the show. Well, Jesse's girlfriend getting it too. That was
 
 [00:24:26] Norm:  
 Ah, she came to Jessica Jones later. Yes, yeah, those are both extremely upsetting moments because, but I think the inevitability. Hank verbalizing it
 
 [00:24:36] Adam:  
-and then cutting him off,
+And then cutting him off,
 
 [00:24:38] Norm:  
-the negotiating, like him,
+The negotiating, like him,
 
 [00:24:40] Adam:  
 Yeah,
@@ -1034,7 +1034,7 @@ I've never watched the OC in any way.
 Oh man. So the pilot. Oh
 
 [00:25:12] Adam:  
-man. Really? That's supposedly better than Ozymandias.
+Man. Really? That's supposedly better than Ozymandias.
 
 [00:25:16] Norm:  
 According to this,
@@ -1049,13 +1049,13 @@ Exactly. It is the thing that showed that teenagers and tweens will consume soap
 I mean, you could argue that 90210 did that. 10 years, 15 years before,
 
 [00:25:34] Norm:  
-and then the OC begat Laguna Beach begat the Kardashians.
+And then the OC begat Laguna Beach begat the Kardashians.
 
 [00:25:38] Unknown speaker (Adam or Will):  
 The OC was the second breath of more than anything. Yeah, it
 
 [00:25:41] Adam:  
-was the second breath of the BH niner, Melrose Place.
+Was the second breath of the BH niner, Melrose Place.
 
 [00:25:41] Will:  
 Yeah,
@@ -1088,10 +1088,10 @@ The Sopranos.
 The finale,
 
 [00:26:09] Norm:  
-not the finale,
+Not the finale,
 
 [00:26:10] Will:  
-the pilot.
+The pilot.
 
 [00:26:11] Adam:  
 The College Visit,
@@ -1121,7 +1121,7 @@ Directed by Steve Buscemi.
 Oh,
 
 [00:26:28] Norm:  
-like felt like a Coen Brothers episode.
+Like felt like a Coen Brothers episode.
 
 [00:26:32] Will:  
 Yeah,
@@ -1148,7 +1148,7 @@ Just like the Sopranos one is divisive.
 Oh, it's great,
 
 [00:26:56] Norm:  
-and just like the Lost finale.
+And just like the Lost finale.
 
 [00:27:00] Will:  
 So, like the idea of the capsule episode being the one that they pick is really interesting. Because I think my favorite like TNG episode is the Lower Decks one, where they didn't have production budget for an episode. They just took four relatively unknown actors and put them in second.
@@ -1169,7 +1169,7 @@ I don't know. I'm reading Scalzi's new book right now, which is very good.
 The last thing I heard
 
 [00:27:28] Will:  
-it's super hard sci-fi.
+It's super hard sci-fi.
 
 [00:27:30] Adam:  
 Glad he's got a new one because I went through all of his. Everything a couple summers ago.
@@ -1208,7 +1208,7 @@ Great. Awesome. I will reach out. To see John.
 Number seven, Survivor,
 
 [00:28:03] Will:  
-the first season finale.
+The first season finale.
 
 [00:28:04] Norm:  
 Season finale.
@@ -1226,7 +1226,7 @@ Richard Hatch.
 Richard Hatch, exactly. We've all heard it. Richard Hatch. But
 
 [00:28:13] Will:  
-and his nemesis, that woman, the woman who was the truck driver.
+And his nemesis, that woman, the woman who was the truck driver.
 
 [00:28:16] Norm:  
 I'm sorry. Right. But Sue. Sue. So they have -
@@ -1241,7 +1241,7 @@ No, that's Sue.
 Yeah,
 
 [00:28:26] Adam:  
-that's Sue.
+That's Sue.
 
 [00:28:26] Will:  
 She says that to him.
@@ -1250,16 +1250,16 @@ She says that to him.
 And she they. They transcribe out the Sue Hawk speech, the monologue she gives, and I remember watching this on television and reading it gave me chills because this was live. It's a guy on the campfire, yeah, and she does this intense bitter monologue against Richard Hatch
 
 [00:28:44] Adam:  
-about how he double crossed her,
+About how he double crossed her,
 
 [00:28:46] Norm:  
-right? About like like she. This is about Mother Nature, and you're the snake, and you went after the prey, and at the end, it's about the snake eating the rat, and like, and it's all extemporaneous and
+Right? About like like she. This is about Mother Nature, and you're the snake, and you went after the prey, and at the end, it's about the snake eating the rat, and like, and it's all extemporaneous and
 
 [00:28:58] Will:  
-it's so like that show has drafted on that moment for 20 years,
+It's so like that show has drafted on that moment for 20 years,
 
 [00:29:03] Adam:  
-and you know that if you want some Schadenfreude, do you remember that he got in huge trouble for not paying taxes on that $1 million? And his response was his response. Way back when Steve Martin was a stand-up comedian before he's a movie star, and he had a monologue: " You can get $1 million and never pay taxes. You can have $1 million and never pay taxes. First, get $1 million, then."
+And you know that if you want some Schadenfreude, do you remember that he got in huge trouble for not paying taxes on that $1 million? And his response was his response. Way back when Steve Martin was a stand-up comedian before he's a movie star, and he had a monologue: " You can get $1 million and never pay taxes. You can have $1 million and never pay taxes. First, get $1 million, then."
 
 [00:29:25] Will:  
 Yeah.
@@ -1271,7 +1271,7 @@ He goes. You have to remember these two careful words when the IRS says where yo
 Oh my gosh.
 
 [00:29:37] Adam:  
-and literally said, " Oh, I forgot to pay taxes. " The production didn't tell me that I would have to pay taxes on the winnings.
+And literally said, " Oh, I forgot to pay taxes. " The production didn't tell me that I would have to pay taxes on the winnings.
 
 [00:29:42] Will:  
 It turns out.
@@ -1289,7 +1289,7 @@ Shocker!
 Yeah,
 
 [00:29:49] Norm:  
-number six, The Wire. The episode is Middle Ground, and I don't know if either of you watch The Wire, but this is.
+Number six, The Wire. The episode is Middle Ground, and I don't know if either of you watch The Wire, but this is.
 
 [00:29:55] Will:  
 I've been meaning to. I heard it's pretty good.
@@ -1325,7 +1325,7 @@ Ah.
 This is episode
 
 [00:30:28] Will:  
-skit show. That's interesting.
+Skit show. That's interesting.
 
 [00:30:29] Norm:  
 2.4. It's the Rick James skit.
@@ -1337,13 +1337,13 @@ Oh yeah, okay.
 I think important for all the reasons that we understand
 
 [00:30:32] Adam:  
-completely,
+Completely,
 
 [00:30:32] Norm:  
-and the right moment in time, and with internet,
+And the right moment in time, and with internet,
 
 [00:30:39] Adam:  
-when the last time we saw him do stand up, he was like, " Man, that sketch has just ruined my life." He's like, " I walk down the street with my kids, and people keep calling. Maybe you could refrain from calling me bitch in front of my kids."
+When the last time we saw him do stand up, he was like, " Man, that sketch has just ruined my life." He's like, " I walk down the street with my kids, and people keep calling. Maybe you could refrain from calling me bitch in front of my kids."
 
 [00:30:52] Will:  
 Yeah, it's like the Eddie Murphy bit when he when he starts at the beginning of I can't remember which of the stand up specials, but he's like, " If you expect me to put on the buckwheat win, you are going to be really disappointed." Take your kids and get the fuck out right now.
@@ -1382,7 +1382,7 @@ Which one is that?
 The Cary Fukunaga. I mean, he directed the whole season, but it's the
 
 [00:31:59] Will:  
-tracking shot.
+Tracking shot.
 
 [00:31:59] Norm:  
 Yeah, that one's unbelievable.
@@ -1403,7 +1403,7 @@ It's the one where they go into the into like the projects,
 Ah, okay.
 
 [00:32:11] Norm:  
-and they do the long shot as they're running away from the house, and they like do the and I think the Steadicam onto the lift over the fence and the whole thing. It's one. It's astounding.
+And they do the long shot as they're running away from the house, and they like do the and I think the Steadicam onto the lift over the fence and the whole thing. It's one. It's astounding.
 
 [00:32:19] Will:  
 Right, right.
@@ -1412,7 +1412,7 @@ Right, right.
 This is divisive. Like number four, best episode of television, fourth best episode of television of all time
 
 [00:32:20] Adam:  
-in history.
+In history.
 
 [00:32:20] Norm:  
 In right. For a show that came out, what was this like five years ago?
@@ -1472,7 +1472,7 @@ Yeah. I'll tell you. Number three is Game of Thrones. And I know you haven't wat
 It's when
 
 [00:33:27] Norm:  
-it's not that one. It's the other one. It's the other.
+It's not that one. It's the other one. It's the other.
 
 [00:33:29] Will:  
 Oh, it's the red wedding.
@@ -1493,16 +1493,16 @@ That's the reason, right? You have this incredible fan base that withheld and it
 So they're talking
 
 [00:33:49] Will:  
-about the books, exactly. Right, talking about
+About the books, exactly. Right, talking about
 
 [00:33:51] Adam:  
-cultural momentum here.
+Cultural momentum here.
 
 [00:33:52] Norm:  
 Right, the cultural momentum of letting the people who were watching the show have that surprise, right, as opposed to having the spoilers everywhere. You couldn't do that. It was
 
 [00:34:01] Will:  
-the Joanie and Chachi's wedding of this generation.
+The Joanie and Chachi's wedding of this generation.
 
 [00:34:04] Norm:  
 Number two is Mad Men. So, Adam, do you want to guess which episode? Which one would you identify?
@@ -1523,7 +1523,7 @@ God,
 You know this one.
 
 [00:34:21] Adam:  
-one of my favorite episodes is where Bobby, the comedian's wife, and Don get in a car accident, and Elisabeth Moss takes care of her. That's some of the best writing, acting that I can think of in that show.
+One of my favorite episodes is where Bobby, the comedian's wife, and Don get in a car accident, and Elisabeth Moss takes care of her. That's some of the best writing, acting that I can think of in that show.
 
 [00:34:35] Will:  
 Oh, is it? Is it the one where Elisabeth Moss and Jon Hamm
@@ -1532,10 +1532,10 @@ Oh, is it? Is it the one where Elisabeth Moss and Jon Hamm
 Have the fight?
 
 [00:34:35] Will:  
-are late, working late, and they have the
+Are late, working late, and they have the
 
 [00:34:43] Adam:  
-you never thank me. That's what the money's for.
+You never thank me. That's what the money's for.
 
 [00:34:45] Will:  
 Yeah. That one,
@@ -1586,10 +1586,10 @@ It's a capsule episode again. It's like it's and it's the essence of what that s
 And the two of them are so amazing. I mean, the two of them are so incredible, and also getting to watch there is like three different scenes throughout the series between Don and Joan, like the two alpha sharks just talking to each other, and it's just. But that that episode of Suitcases,
 
 [00:36:11] Will:  
-the episode when she's negotiating the transaction with was it the car dealer when he's like don't when he tells her not to sleep with the car dealer, and he she already has. That's
+The episode when she's negotiating the transaction with was it the car dealer when he's like don't when he tells her not to sleep with the car dealer, and he she already has. That's
 
 [00:36:23] Norm:  
-brutal. Oh yeah,
+Brutal. Oh yeah,
 
 [00:36:24] Will:  
 Right.
@@ -1598,10 +1598,10 @@ Right.
 Absolutely
 
 [00:36:25] Will:  
-brutal. Yeah,
+Brutal. Yeah,
 
 [00:36:25] Norm:  
-she. Yeah,
+She. Yeah,
 
 [00:36:26] Adam:  
 that that that freshly made me angry. Oh my god, that whole business. Joan really, and I was sad that Bruce Greenwood didn't understand Joan's need to make her own way. I thought he was a shitbird for leaving at the end. Spoiler,
@@ -1622,7 +1622,7 @@ No, no, that was number two.
 That was number two. Number
 
 [00:36:45] Norm:  
-one, it's from Lost. And.
+One, it's from Lost. And.
 
 [00:36:48] Will:  
 I didn't watch Lost.
@@ -1634,10 +1634,10 @@ Is it the pilot?
 No. Although that I think the
 
 [00:36:51] Will:  
-pilot is it the one where they just did a lot of stuff and then nothing happened in the end. It's
+Pilot is it the one where they just did a lot of stuff and then nothing happened in the end. It's
 
 [00:36:55] Adam:  
-not. It's not the [unclear: Paco line / Paco lied] That this is the there's one bad capsule episode from the first season. [unclear: Paolo lied] No, it's terrible. It's not a great one.
+Not. It's not the [unclear: Paco line / Paco lied] That this is the there's one bad capsule episode from the first season. [unclear: Paolo lied] No, it's terrible. It's not a great one.
 
 [00:37:06] Norm:  
 It's the constant with Desmond and Penny. Yeah, and the time traveling episode.
@@ -1676,10 +1676,10 @@ Like it is a show that you could just choose, like the best 10 from every season
 I would love if somebody does that for me. I will watch the best 8 or 10 episodes for every season
 
 [00:37:41] Norm:  
-because you
+Because you
 
 [00:37:42] Adam:  
-know I would curate Lost for you.
+Know I would curate Lost for you.
 
 [00:37:43] Will:  
 Like, really, I want. Remember when? Who was it? Topher Grace, or supposedly, or no, Joseph Gordon Levitt.
@@ -1688,16 +1688,16 @@ Like, really, I want. Remember when? Who was it? Topher Grace, or supposedly, or
 Topher Grace
 
 [00:37:51] Will:  
-did
+Did
 
 [00:37:51] Adam:  
 Topher Grace
 
 [00:37:52] Norm:  
-did both Star Wars and just recently The Hobbit
+Did both Star Wars and just recently The Hobbit
 
 [00:37:56] Will:  
-and The Matrix too, right? He did the back two Matrix movies and-
+And The Matrix too, right? He did the back two Matrix movies and-
 
 [00:38:01] Adam:  
 Oh, did he really? Are they watchable when you do that?
@@ -1706,22 +1706,22 @@ Oh, did he really? Are they watchable when you do that?
 I don't know, but like, yeah, I would watch a fan edit of like the 20 episodes of Lost that I need to see. Anyway,
 
 [00:38:12] Adam:  
-probably more than 20. Actually, more than 20. Okay, but it's stunning. It's stunning. It's and there are some, yeah, there are some really magical and amazing things moments in that series that I still treasure. Yeah. Okay,
+Probably more than 20. Actually, more than 20. Okay, but it's stunning. It's stunning. It's and there are some, yeah, there are some really magical and amazing things moments in that series that I still treasure. Yeah. Okay,
 
 [00:38:25] Will:  
-so what? What? And
+So what? What? And
 
 [00:38:26] Norm:  
-all the feels.
+All the feels.
 
 [00:38:27] Will:  
 What other? What? Give me some high points of the rest of this. You said there was a top 10 worst episodes
 
 [00:38:34] Adam:  
-or top 10
+Or top 10
 
 [00:38:34] Will:  
-pilots.
+Pilots.
 
 [00:38:35] Norm:  
 Oh yeah, yeah, yeah. Let me find that list. It's on The Ringer. The great thing is they have like audio clips and video clips of the episodes to trigger your memory.
@@ -1730,13 +1730,13 @@ Oh yeah, yeah, yeah. Let me find that list. It's on The Ringer. The great thing 
 Oh nice
 
 [00:38:43] Norm:  
-of like the moments in that Master of None Thanksgiving is is in
+Of like the moments in that Master of None Thanksgiving is is in
 
 [00:38:49] Will:  
-there. Yeah,
+There. Yeah,
 
 [00:38:50] Norm:  
-for sure.
+For sure.
 
 [00:38:50] Adam:  
 Wait, yes.
@@ -1745,13 +1745,13 @@ Wait, yes.
 These
 
 [00:38:52] Will:  
-are this is gotta be this is all like last 20 years.
+Are this is gotta be this is all like last 20 years.
 
 [00:38:56] Norm:  
 Yeah, and I think that's indicative of maybe the writing staff there, the writing
 
 [00:39:00] Will:  
-team, also indicative of the fact that TV has dramatically gotten better in the last 20
+Team, also indicative of the fact that TV has dramatically gotten better in the last 20
 
 [00:39:03] Adam:  
 years. The episode where Maude gets an abortion is important as that episode is in television history. It's been mostly culturally forgotten.
@@ -1760,7 +1760,7 @@ years. The episode where Maude gets an abortion is important as that episode is 
 Yeah, right. Or
 
 [00:39:12] Will:  
-anything Mary Tyler Moore show
+Anything Mary Tyler Moore show
 
 [00:39:14] Adam:  
 or the Happy Days racism episode.
@@ -1793,7 +1793,7 @@ It's Robin Williams' first appearance on television. If I am not incorrect.
 God. Wow. Yeah. I'm surprised there's no like Twilight Zones and stuff like that. Like if you look at well,
 
 [00:39:53] Adam:  
-occurrence at Owl Creek Ridge would totally be.
+Occurrence at Owl Creek Ridge would totally be.
 
 [00:39:55] Will:  
 Which one is that?
@@ -1847,10 +1847,10 @@ The thing is, is that as you solidified the list, the audience would get more an
 Yeah.
 
 [00:40:55] Adam:  
-and that would be part of the cool thing is both listening to them and shutting them out because you've got to come up with a list by the end of it. Anyone who's
+And that would be part of the cool thing is both listening to them and shutting them out because you've got to come up with a list by the end of it. Anyone who's
 
 [00:41:03] Norm:  
-done that kind of list before, at the end of it, even when you think you've placed everything, you take one step back and you realize, uh oh, it's just backwards. Something's wrong.
+Done that kind of list before, at the end of it, even when you think you've placed everything, you take one step back and you realize, uh oh, it's just backwards. Something's wrong.
 
 [00:41:13] Will:  
 I still stand by USB is the number one most important technology of all time. Oh boy. You know what you need to do? You need to rent out the Castro for the day. Yeah. Come in at noon. Stay until it's done.
@@ -1898,7 +1898,7 @@ Yeah, we had a LAN party one time.
 We promised people unlimited pizza, and we figured, hmm, 500 people, I think probably half a pizza. Nope. And so we bought 250 pizzas, and we still ended up with at least like 60 pizzas. Oh
 
 [00:42:19] Adam:  
-my god!
+My god!
 
 [00:42:20] Norm:  
 Really? Yeah.
@@ -1922,10 +1922,10 @@ Wow, I'm going to think about it. I'm slightly overwhelmed by the idea, but it s
 Yeah,
 
 [00:42:47] Norm:  
-just
+Just
 
 [00:42:48] Will:  
-think of how broken you'll be by the end of that, and the kind of weird shit everybody will be excited about at the end of the list.
+Think of how broken you'll be by the end of that, and the kind of weird shit everybody will be excited about at the end of the list.
 
 [00:42:53] Norm:  
 I'm gonna add to the list of ideas have come up on Still Untitled that we are still developing.
@@ -2015,7 +2015,7 @@ And on the meta level of who directed, yeah,
 They were married to each other,
 
 [00:44:28] Norm:  
-and they were kind of about each other.
+And they were kind of about each other.
 
 [00:44:30] Adam:  
 Yes.
@@ -2069,7 +2069,7 @@ Wow.
 Yeah. So
 
 [00:45:13] Adam:  
-get that chicken dinner, Will.
+Get that chicken dinner, Will.
 
 [00:45:14] Will:  
 I love that chicken dinner. It's basically Battle Royale, the movie, the video game.

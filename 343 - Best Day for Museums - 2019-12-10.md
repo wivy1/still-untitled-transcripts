@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:00:03] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:03] Adam:  
 Welcome back, Will.
@@ -47,7 +47,7 @@ For Thanksgiving,
 You stayed a while,
 
 [00:00:23] Will:  
-and rather than travel on Thanksgiving weekend, which I am literally never going to do in my life, we went early and we stayed late.
+And rather than travel on Thanksgiving weekend, which I am literally never going to do in my life, we went early and we stayed late.
 
 [00:00:28] Adam:  
 That's awesome.
@@ -62,7 +62,7 @@ Oh, they're open.
 They're open,
 
 [00:00:47] Adam:  
-and almost no one's in them.
+And almost no one's in them.
 
 [00:00:49] Will:  
 I rode the Metro in one other person on the car the whole way there.
@@ -77,7 +77,7 @@ We got off at L'Enfant Plaza, the nearest Metro station to the Air and Space Mus
 Oh, my God.
 
 [00:00:53] Will:  
-because we didn't see any people on the street.
+Because we didn't see any people on the street.
 
 [00:01:03] Adam:  
 [There was certain - unclear] This is a genius hack.
@@ -290,7 +290,7 @@ Like the whoever wrote this was like, I'm gonna take an audience that's aware of
 right,
 
 [00:06:10] Will:  
-and just give them so much information that they can't do anything with it.
+And just give them so much information that they can't do anything with it.
 
 [00:06:14] Norm:  
 Oh, nice!
@@ -302,7 +302,7 @@ And every time something that looks dangerous shows up, it's used for some dange
 but
 
 [00:06:19] Will:  
-never in the way you expect.
+Never in the way you expect.
 
 [00:06:21] Norm:  
 And everyone that's hunting her is taking the movie and the plot too seriously, while she's the only one that's the Han Solo, the self aware. This is ridiculous.
@@ -320,7 +320,7 @@ Oh, oh, okay. So this is what is it? Six episodes. It's a spinoff off of The Toy
 Yeah,
 
 [00:06:49] Norm:  
-and so it's interviews with the people who made movies like Ghostbusters.
+And so it's interviews with the people who made movies like Ghostbusters.
 
 [00:06:55] Adam:  
 So the three I watched. I watched Die Hard.
@@ -341,7 +341,7 @@ Okay.
 And it is, yeah, it's a retelling of how the film got made. Often talking to the producers, talking to people that worked on the film. Here is who you are never talking to: any of the people who are in the film,
 
 [00:07:14] Norm:  
-really?
+Really?
 
 [00:07:14] Adam:  
 Any of the A list actors who are in the film for Die Hard, you got Bonnie Bedelia, but and you got the reporter and you got the cop, but you don't get Bruce
@@ -380,7 +380,7 @@ And they talk about them. And so there's actually there's a great part in Dirty 
 Oh, wow.
 
 [00:08:17] Adam:  
-and they're pissed about it, and it's on camera. So that was actually you never quite get the inside baseball. Wow. So I was grateful for that. It was they're very enjoyable candy like episodes.
+And they're pissed about it, and it's on camera. So that was actually you never quite get the inside baseball. Wow. So I was grateful for that. It was they're very enjoyable candy like episodes.
 
 [00:08:28] Norm:  
 Yeah, and I think for a lot of the making of stuff we do a lot of coverage of behind the scenes stuff, and a lot of times it's in promotion of the thing that's still out there, or people still have working relationships. And there is to some degree a sugarcoating.
@@ -413,22 +413,22 @@ Oh, they had the footage.
 Oh yeah, and they have him doing. It's just like you never see that, right? You hear Stuart Townsend spent a week playing Aragorn, but you're never going to see the footage. So you actually see some of this footage here. God,
 
 [00:09:35] Will:  
-you would never. We that we would not remember that movie if Patrick Swayze couldn't have danced.
+You would never. We that we would not remember that movie if Patrick Swayze couldn't have danced.
 
 [00:09:40] Adam:  
 No,
 
 [00:09:40] Will:  
-that whole movie. Yeah,
+That whole movie. Yeah,
 
 [00:09:41] Adam:  
-and the best part is they actually there's like such a great little narrative bit in it when they see Patrick Swayze. The woman who wrote the movie is like, he's the one, but his resume says no dancing. And she's like, " Shit!" And so they ignore him for a few weeks, and then it turns out that his mother is the biggest dance teacher in Texas, and he grew up doing
+And the best part is they actually there's like such a great little narrative bit in it when they see Patrick Swayze. The woman who wrote the movie is like, he's the one, but his resume says no dancing. And she's like, " Shit!" And so they ignore him for a few weeks, and then it turns out that his mother is the biggest dance teacher in Texas, and he grew up doing
 
 [00:09:59] Will:  
-ballet,
+Ballet,
 
 [00:09:59] Adam:  
-ballet, and real dancing. But he blew out his knee playing football in high school, and so he doesn't like to dance. So there's a lot of coverage of the fact that he was like in serious pain for a good portion of filming.
+Ballet, and real dancing. But he blew out his knee playing football in high school, and so he doesn't like to dance. So there's a lot of coverage of the fact that he was like in serious pain for a good portion of filming.
 
 [00:10:12] Will:  
 Was that Patrick Patrick Swayze's breakout?
@@ -443,7 +443,7 @@ I couldn't remember if " Roadhouse" was first or that was first.
 You know what? I'm not sure
 
 [00:10:20] Will:  
-because that was such a low budget movie. It was shot at like the Greenbrier or something, right?
+Because that was such a low budget movie. It was shot at like the Greenbrier or something, right?
 
 [00:10:22] Adam:  
 It was shot between the Greenbrier in South Carolina and another place in Virginia.
@@ -458,7 +458,7 @@ Oh, the Greenbrier. Okay, so the Greenbrier then is where they shot all the empl
 Okay,
 
 [00:10:34] Adam:  
-and the lodge on the lake is literally called the Lodge on the Lake, and it's in South Carolina.
+And the lodge on the lake is literally called the Lodge on the Lake, and it's in South Carolina.
 
 [00:10:39] Will:  
 Okay,
@@ -488,7 +488,7 @@ I've got to go. You're the second person who's recommended that. I meant to watc
 We have a new episode of Mandalorian that I haven't seen. We're just we
 
 [00:10:56] Norm:  
-figured
+Figured
 
 [00:10:56] Will:  
 out why there's two that we I haven't talked about.
@@ -500,16 +500,16 @@ Okay, the last one I saw was the Magnificent Seven one where they taught the vil
 Yeah, well, with Cara, no,
 
 [00:11:08] Adam:  
-that wonderful actress who plays the other bounty hunter.
+That wonderful actress who plays the other bounty hunter.
 
 [00:11:10] Will:  
-other bounty hunter.
+Other bounty hunter.
 
 [00:11:11] Adam:  
 Oh,
 
 [00:11:11] Will:  
-she plays like a special ops person. I think
+She plays like a special ops person. I think
 
 [00:11:13] Norm:  
 Yes. Name escapes me. No, no, no.
@@ -569,25 +569,25 @@ No
 I turned around and just watched the whole thing I fast forwarded a little bit but I watched most of that whole episode two times in a row and was just like oh right they told you this is all it's all
 
 [00:12:12] Norm:  
-there
+There
 
 [00:12:13] Will:  
 Yeah it's all there
 
 [00:12:14] Adam:  
-amazing
+Amazing
 
 [00:12:14] Norm:  
 I mean I think they've said it before and again I recommend the official Watchmen podcast where Lindelof and Craig Mazin discuss the decisions that go into writing the show and the writers room and all the stuff and they say there's this balance between confusion and mystery where you want there to be mystery but you don't want necessarily it is a fine line to walk because if the clues aren't there for people to find out then you will feel cheated when the reveals happen
 
 [00:12:42] Will:  
-that's what makes the reveal cheap
+That's what makes the reveal cheap
 
 [00:12:44] Norm:  
-but the balance is because of the hive mind that we exist in now
+But the balance is because of the hive mind that we exist in now
 
 [00:12:48] Adam:  
-it's very difficult to hide. It's very difficult. I mean, it's basically like I post a picture of some scraps on my floor, and someone's like, " Oh, well, clearly you've made the blah blah blah armor from this movie." because I noticed this shape.
+It's very difficult to hide. It's very difficult. I mean, it's basically like I post a picture of some scraps on my floor, and someone's like, " Oh, well, clearly you've made the blah blah blah armor from this movie." because I noticed this shape.
 
 [00:12:58] Norm:  
 Exactly, It takes the one person to guess, and that's it. And everyone's like, " That's right, that's right." Now we will jump on this theory, and the surprise will be. So there is something to stepping away from the conversation and just enjoying the episodes.
@@ -599,7 +599,7 @@ Lovely. I'm not. I'm not participating in conversation at all. But the other thi
 Oh yeah,
 
 [00:13:20] Will:  
-we like somebody would blow through it all, and you wouldn't be able to look at Twitter until you watched all those episodes.
+We like somebody would blow through it all, and you wouldn't be able to look at Twitter until you watched all those episodes.
 
 [00:13:25] Adam:  
 So I'm really enjoying this moment in time. I just got this new television. We did a breakdown, and we've talked about it. I've been watching a ton more television, a ton more movies. I watched half of Once Upon a Time in the West last night. It's a fantastic film, unbelievably great.
@@ -659,13 +659,13 @@ We have. Can I say we were just looking at a build that I've been working on. I'
 When you described it. Everyone's like, " Okay, we get this build. It's in support of this other cool thing, but it is it is way more, you're way more obsessed about it, and you built it. The little details you're adding to it show are the signifiers for your level of love for this thing,
 
 [00:15:11] Adam:  
-indeed. And it, those little details all come from bins and boxes and bags of stuff that I've been storing for years.
+Indeed. And it, those little details all come from bins and boxes and bags of stuff that I've been storing for years.
 
 [00:15:11] Unknown speaker:  
 [Kind of functioning - unclear].
 
 [00:15:11] Adam:  
-for a rainy day that turns out to be this day. So bits of lamp parts and old pieces of mechanics and other ideas and things that I mean, I'm like going through the shelves and like, oh yes, that's what I've been saving this for that reason. Yeah, it's and like I my favorite part is that everyone at tested keeps looking at it. It's really large, and they're like, where is it gonna live?
+For a rainy day that turns out to be this day. So bits of lamp parts and old pieces of mechanics and other ideas and things that I mean, I'm like going through the shelves and like, oh yes, that's what I've been saving this for that reason. Yeah, it's and like I my favorite part is that everyone at tested keeps looking at it. It's really large, and they're like, where is it gonna live?
 
 [00:15:42] Will:  
 This is the third question I ask. I think
@@ -689,7 +689,7 @@ Yes,
 He looked all he looked like a little little
 
 [00:17:13] Norm:  
-chimney sweep. Chimney sweep.
+Chimney sweep. Chimney sweep.
 
 [00:17:14] Will:  
 Little Lord Fauntleroy.
@@ -698,7 +698,7 @@ Little Lord Fauntleroy.
 Found his people
 
 [00:17:16] Will:  
-too.
+Too.
 
 [00:17:16] Norm:  
 Found his fellow chimney sweepers. If you haven't been, it is a San Francisco Bay Area tradition for 20 years going now at the Cow Palace. Every time I tell someone who doesn't live in the Bay Area that it's something that's at the Cow Palace, they never hear it properly.
@@ -728,7 +728,7 @@ In the car chase at the end of Bullitt, you can see it being constructed.
 Oh wow, I did not know that
 
 [00:17:44] Norm:  
-over the Guadalupe Canyon.
+Over the Guadalupe Canyon.
 
 [00:17:45] Will:  
 Yeah, Guadalupe Canyon.
@@ -737,10 +737,10 @@ Yeah, Guadalupe Canyon.
 You know, we almost
 
 [00:17:46] Will:  
-our old office
+Our old office
 
 [00:17:47] Adam:  
-during MythBusters.
+During MythBusters.
 
 [00:17:47] Unknown speaker:  
 Mm-hmm. Mm-hmm.
@@ -755,7 +755,7 @@ Yeah,
 And all the other ones
 
 [00:18:06] Will:  
-like coming down this, the Fillmore Street or whatever.
+Like coming down this, the Fillmore Street or whatever.
 
 [00:18:09] Adam:  
 At that point, we were dealing with a city official who will still remain unnamed. This is like
@@ -824,13 +824,13 @@ I was the time traveling photographer, so in modern day clothing, I was there to
 Like storefronts and the whole thing, right?
 
 [00:19:23] Norm:  
-halls and storefronts. You can get some great food there from your Yorkshire puddings, your sausages, or you can just watch people carol sing. You can go into Charles Dickens' home and have a Charles Dickens impersonator read you a Christmas Carol.
+Halls and storefronts. You can get some great food there from your Yorkshire puddings, your sausages, or you can just watch people carol sing. You can go into Charles Dickens' home and have a Charles Dickens impersonator read you a Christmas Carol.
 
 [00:19:29] Unknown speaker:  
 Amazing.
 
 [00:19:29] Norm:  
-and just spend a whole day there.
+And just spend a whole day there.
 
 [00:19:42] Will:  
 Wow, sounds very festive.
@@ -860,10 +860,10 @@ More comfortable. Yeah,
 I always find it a little uncomfortable when there's people like that are
 
 [00:20:19] Adam:  
-performing,
+Performing,
 
 [00:20:20] Will:  
-performing, and it's like an interactive performance. Did you?
+Performing, and it's like an interactive performance. Did you?
 
 [00:20:24] Norm:  
 Because all you can see is like them off hours at the bar ah.
@@ -872,7 +872,7 @@ Because all you can see is like them off hours at the bar ah.
 Well, have I
 
 [00:20:29] Norm:  
-had to deal with this guy?
+Had to deal with this guy?
 
 [00:20:29] Will:  
 So I did a not licensed Westworld escape room in L. A. Once.
@@ -902,10 +902,10 @@ He can see them react to it. He, they can't not react to it. And then they do th
 It's funny,
 
 [00:21:23] Will:  
-awful,
+Awful,
 
 [00:21:23] Norm:  
-but I empathize so much.
+But I empathize so much.
 
 [00:21:26] Will:  
 So that sleep no more is not bad because you're wearing like me wearing a mask makes it okay for me.
@@ -980,7 +980,7 @@ No, I said she could be a villain.
 Okay, I was like
 
 [00:22:37] Adam:  
-she could be a phenomenal villain or a phenomenal hero.
+She could be a phenomenal villain or a phenomenal hero.
 
 [00:22:38] Will:  
 I don't think she's the villain. Yeah, I'm. I'm not sure. Yeah, I don't know. I mean, I know. I know that there are some people that are definitely villains.
@@ -998,10 +998,10 @@ I haven't seen it, but in the almost religious awe episode ends with her reveali
 Human, yes,
 
 [00:23:02] Will:  
-he's been
+He's been
 
 [00:23:04] Adam:  
-embedded.
+Embedded.
 
 [00:23:05] Norm:  
 Yep. And we are full spoilers now.
@@ -1055,7 +1055,7 @@ That episode with the flashback to her parents dying in Vietnam because of a bom
 yeah,
 
 [00:24:16] Will:  
-was intense.
+Was intense.
 
 [00:24:16] Unknown speaker:  
 [Yeah. Yeah. Yeah. Yeah. Yeah. - repetition count uncertain]
@@ -1142,7 +1142,7 @@ exactly, which led to her parents dying. Till and her relationship is in the orp
 weird,
 
 [00:26:42] Norm:  
-growing up her whole life.
+Growing up her whole life.
 
 [00:26:44] Adam:  
 Wow,
@@ -1157,7 +1157,7 @@ Fascinating. Oh my god, I can't, I can't wait. Yeah, I can't wait.
 It is. I know we love both Mandalorian and Watchmen, but I think when you watch them side by side, you see how one is just candy and one is [I digest - unclear]
 
 [00:27:05] Adam:  
-what Damon's doing with it is that some of the most. Amazing layered social commentary that I about about media about superhero movies, but also about race and America and capitalism. I mean, it is this wonderfully deep dive.
+What Damon's doing with it is that some of the most. Amazing layered social commentary that I about about media about superhero movies, but also about race and America and capitalism. I mean, it is this wonderfully deep dive.
 
 [00:27:21] Will:  
 I find myself thinking about it for almost the entire week, and then I you know then there's another episode for at least one more week.
@@ -1172,7 +1172,7 @@ Is it true that they're only doing one episode, one season of this?
 They said they're open to. See, I think they knew it was a big risk to do this show. Period. Yeah, and so the, I think they all went into it not expecting, being prepared for it not to be received well. It could have very easily swung that way. So
 
 [00:27:44] Adam:  
-it's going to be nine episodes.
+It's going to be nine episodes.
 
 [00:27:46] Norm:  
 It'll be nine episodes, but very likely they will work out a deal to do a second season.
@@ -1190,7 +1190,7 @@ I haven't been this excited about a TV show, and this kind of not even excited, 
 Crackles along, yeah,
 
 [00:28:09] Norm:  
-and that's why I think this show does. That's what I think HBO does. Better than some of the other networks. They don't waste any minutes. I mean, any seconds writing.
+And that's why I think this show does. That's what I think HBO does. Better than some of the other networks. They don't waste any minutes. I mean, any seconds writing.
 
 [00:28:16] Adam:  
 Right, you don't feel like you're watching a bottle episode.
@@ -1214,7 +1214,7 @@ I know we said we weren't going to talk about anything after the Watchmen
 That's all right.
 
 [00:28:51] Will:  
-bit, but they're building the scenery in Unreal and they're putting the actors on the outside stages in front of LCD LED TVs, big high resolution ones, and then they're tracking the position of the camera and they're perspective warping the 2D image on these scenes so it looks three dimensional.
+Bit, but they're building the scenery in Unreal and they're putting the actors on the outside stages in front of LCD LED TVs, big high resolution ones, and then they're tracking the position of the camera and they're perspective warping the 2D image on these scenes so it looks three dimensional.
 
 [00:29:10] Adam:  
 Oh my god!
@@ -1232,7 +1232,7 @@ This mesa 30 degrees to the right." They can just pick it up and move it in, and
 Oh my god,
 
 [00:29:21] Will:  
-it's magic.
+It's magic.
 
 [00:29:23] Adam:  
 I have to wrap this up.
@@ -1244,7 +1244,7 @@ Yeah, we're done. We'll be back next week.
 We'll be back next week.
 
 [00:29:26] Will:  
-with more television discussion.
+With more television discussion.
 
 [00:29:26] Adam:  
 Yes,
@@ -1292,7 +1292,7 @@ Southern towns during football games.
 All right,
 
 [00:30:02] Will:  
-college football games.
+College football games.
 
 [00:30:03] Norm:  
 All right,

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:03] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:04] Will:  
 If I'd known I was gonna say this hundreds of times. I would have probably suggested something a little bit easier to say.
@@ -20,10 +20,10 @@ If I'd known I was gonna say this hundreds of times. I would have probably sugge
 No,
 
 [00:00:09] Adam:  
-really,
+Really,
 
 [00:00:09] Norm:  
-it's a nice verbal challenge.
+It's a nice verbal challenge.
 
 [00:00:12] Will:  
 Maybe. How are you guys doing? Welcome back.
@@ -191,7 +191,7 @@ I mean, he's Olaf in Frozen.
 Oh, I see. Okay,
 
 [00:03:33] Will:  
-we were sitting watching the Oscars last night.
+We were sitting watching the Oscars last night.
 
 [00:03:34] Adam:  
 Frozen's a big thing. Is that?.
@@ -233,10 +233,10 @@ Animated.
 It's photons going,
 
 [00:03:56] Will:  
-electrons going
+Electrons going
 
 [00:03:57] Norm:  
-through the systems.
+Through the systems.
 
 [00:03:58] Adam:  
 Okay.
@@ -287,10 +287,10 @@ I didn't see it. I was on an airplane.
 Oh,
 
 [00:05:34] Will:  
-anyway,
+Anyway,
 
 [00:05:34] Adam:  
-sorry, I was mixing up the Maya Rudolph, Kristen Wiig, and Will Ferrell.
+Sorry, I was mixing up the Maya Rudolph, Kristen Wiig, and Will Ferrell.
 
 [00:05:37] Will:  
 The Maya Rudolph, Kristen Wiig one was, " Hey, we can act and we're not comedians."
@@ -302,7 +302,7 @@ That was genius.
 That was really really good
 
 [00:05:41] Adam:  
-that was amazing. Sorry. And Will Ferrell did the one of like the cinematographers get you the coffee in the morning, that kind of thing.
+That was amazing. Sorry. And Will Ferrell did the one of like the cinematographers get you the coffee in the morning, that kind of thing.
 
 [00:05:50] Will:  
 Yeah yeah.
@@ -311,7 +311,7 @@ Yeah yeah.
 I thought it was very funny,
 
 [00:05:52] Will:  
-and like the thing I landed on is like everybody who cares knows what the cinematographer does. If they had done that for like sound editing and sound mixing, then it would have been a bad joke. Yeah, but I thought it was okay for like everybody knows that the DP is the is like responsible, like yeah.
+And like the thing I landed on is like everybody who cares knows what the cinematographer does. If they had done that for like sound editing and sound mixing, then it would have been a bad joke. Yeah, but I thought it was okay for like everybody knows that the DP is the is like responsible, like yeah.
 
 [00:06:05] Unknown speaker:  
 Yeah.
@@ -323,7 +323,7 @@ And congrats to Roger Deakins for
 Roger Deakins.
 
 [00:06:08] Adam:  
-the second
+The second
 
 [00:06:08] Norm:  
 Academy Award.
@@ -350,7 +350,7 @@ Won best costume.
 Yeah, see, it's a period sure,
 
 [00:06:41] Adam:  
-but like honestly, best adapted screenplay. I love Taika won,, I'm so happy about that. I thought that Little Women got a little short shrift because I loved it.
+But like honestly, best adapted screenplay. I love Taika won,, I'm so happy about that. I thought that Little Women got a little short shrift because I loved it.
 
 [00:06:52] Norm:  
 Not even nominated for best director.
@@ -467,7 +467,7 @@ Parasite.
 Dude,
 
 [00:08:29] Will:  
-movie's real good.
+Movie's real good.
 
 [00:08:32] Adam:  
 I think it is so well deserved for that movie to win everything that it won and more. It, I mean.. We talked about it just last week, but holy shit, what a thrilling ride! I have never watched a movie in which I was so thrilled by the plot and what the characters would do. It has some of the most efficient character building I've ever seen in a movie because I kind of like I am on board with everyone immediately as soon as you meet them. They're doing incredible storytelling.
@@ -497,7 +497,7 @@ Yeah. Which continues to be a thing.
 Which still ends up being a real problem for them. However, yes, I think that there was a lot of well-deserved awards. I thought the.. The score. The woman who won for best score was
 
 [00:10:09] Norm:  
-for Joker.
+For Joker.
 
 [00:10:09] Adam:  
 For Joker I again still haven't seen that movie. I know I need to see it, but I thought her speech was adorable, and the degree to which she was surprised and delighted was infectious.
@@ -548,7 +548,7 @@ To find out how quickly they can purchase the U.S. rights
 To those.
 
 [00:12:00] Norm:  
-to remake.
+To remake.
 
 [00:12:01] Will:  
 Yeah, unfortunately.
@@ -635,7 +635,7 @@ and then he did Fight Club, and everything was all right,
 dude. I mean, look I'm a huge fan of Brad Pitts. I know a lot of people that have worked with him in LA over the years, and what I've heard from almost every one of them is, you may not love his acting in every film, but like Tom Cruise, you've rarely worked with anyone who busts their ass more to make a thing good. That he is a tremendous acting partner and super generous with his time and his energy, and I that that speaks a lot of good to a person for me,
 
 [00:14:11] Will:  
-especially somebody who's been working for that long.
+Especially somebody who's been working for that long.
 
 [00:14:13] Adam:  
 And to it's fun funny, I like he's the best part of both * Ad Astra* and he's my favorite part of * Once Upon a Time in Hollywood*. Right, like I think that he gives the nuanced performance that carries both of those films to the degree that I liked them. And I had problems with both of those movies but I thought he was stellar in each.
@@ -686,7 +686,7 @@ There's a really good podcast I listened to where they interviewed the editor, a
 So they shot it completely in order,
 
 [00:15:25] Norm:  
-as much as they could in order,
+As much as they could in order,
 
 [00:15:27] Unknown speaker:  
 [Wow.]
@@ -707,7 +707,7 @@ Next shot, and then they still say the timeline is has way more edits than you w
 Huh, really?
 
 [00:15:43] Norm:  
-hidden in, yeah.
+Hidden in, yeah.
 
 [00:15:45] Adam:  
 I'm super psyched about that.
@@ -776,7 +776,7 @@ Well so Matt Parker of Numberphile fame and also Stand Up Maths fame is a mathem
 Beagle,
 
 [00:17:43] Adam:  
-and goes to all these amazing stories of tiny little ways in which you know the counting by zero error can lead to amazing unintended consequences, and it's terrific. And Matt is a wonderful ambassador. For the landscape that is mathematics, because any one of us who was raised in a public school system was raised to believe that math is this grueling slog to suffer through while you're trying not to fall asleep, and that it is this intense acreage of facts to memorize by the test on Tuesday. And what Numberphile and people like Matt Parker and Brady Haran and others have taught me is that mathematics is this amazing field of knowledge in which there are tons of mysteries, and that just calculating pi, figuring out new and different ways to calculate pi, can unpack the most bizarre things you've ever imagined. Like throwing needles at a grid is one way to calculate pi.
+And goes to all these amazing stories of tiny little ways in which you know the counting by zero error can lead to amazing unintended consequences, and it's terrific. And Matt is a wonderful ambassador. For the landscape that is mathematics, because any one of us who was raised in a public school system was raised to believe that math is this grueling slog to suffer through while you're trying not to fall asleep, and that it is this intense acreage of facts to memorize by the test on Tuesday. And what Numberphile and people like Matt Parker and Brady Haran and others have taught me is that mathematics is this amazing field of knowledge in which there are tons of mysteries, and that just calculating pi, figuring out new and different ways to calculate pi, can unpack the most bizarre things you've ever imagined. Like throwing needles at a grid is one way to calculate pi.
 
 [00:18:44] Will:  
 Really?
@@ -818,19 +818,19 @@ And that wasn't the last thing that you guys did together, so there will be more
 Oh,
 
 [00:20:30] Will:  
-wait, there's more.
+Wait, there's more.
 
 [00:20:31] Norm:  
 There will be more to come on the site. You just have to wait just a little bit,
 
 [00:20:34] Adam:  
-huh? Hey, is it? Oh, I guess I got a spam call from Pennsylvania.
+Huh? Hey, is it? Oh, I guess I got a spam call from Pennsylvania.
 
 [00:20:38] Norm:  
 Oh,
 
 [00:20:39] Adam:  
-thanks.
+Thanks.
 
 [00:20:39] Norm:  
 They got to solve that problem.
@@ -920,7 +920,7 @@ Yeah. So this particular costume was the longest I've ever spent trying to figur
 Ooh,
 
 [00:24:21] Adam:  
-was that a little too abstract for everybody?
+Was that a little too abstract for everybody?
 
 [00:24:23] Norm:  
 No, that's perfect.
@@ -935,7 +935,7 @@ A R S for you. Um, yeah, it was a good. It was a nice weekend. It was quiet, and
 Yeah,
 
 [00:24:38] Adam:  
-what is up with that? Do you have like trees blow down?
+What is up with that? Do you have like trees blow down?
 
 [00:24:41] Will:  
 We had pow. Our power went out.
@@ -1028,7 +1028,7 @@ Ooh!
 Which, if you like making stuff, when I am assuming you are listening to this podcast, because you do read about the Wright brothers, because holy hell, there's so many facts about the Wright brothers that are so much better than anything I had ever learned before. Like,
 
 [00:27:25] Will:  
-for example,
+For example,
 
 [00:27:29] Adam:  
 Okay, here is one Kitty Hawk. They went to Kitty Hawk for the wind, right?
@@ -1070,7 +1070,7 @@ Wow!
 Yes, it's the Outer Banks; it's way the hell out there. And I went and looked at it on Google Earth. It's a full-blown town, city now with people and museums, of course, like that. Yeah. Yeah. Yeah. But back then, it was like there was like a few dozen people there, and they were way out at the bleeding edge of
 
 [00:28:29] Will:  
-wow,
+Wow,
 
 [00:28:29] Adam:  
 Manifest destiny and all that.
@@ -1082,7 +1082,7 @@ Good wind,
 Yeah,
 
 [00:28:33] Will:  
-good just for the good wind.
+Good just for the good wind.
 
 [00:28:36] Norm:  
 As good as the Muybridge biography,
@@ -1100,7 +1100,7 @@ Like, yeah, it's important to realize that they did their first flight in like b
 Well, I mean, that stuff that has happened so many times through history. Like, if you look at the invention of calculus with Newton and I want to say Leibniz, but it's
 
 [00:29:47] Adam:  
-it is
+It is
 
 [00:29:48] Will:  
 Leibniz, yeah.
@@ -1112,7 +1112,7 @@ The invention of the camera happens
 Yeah.
 
 [00:29:49] Adam:  
-in four completely different parts of the world in the same couple of years.
+In four completely different parts of the world in the same couple of years.
 
 [00:29:52] Unknown speaker:  
 Yeah.
@@ -1142,7 +1142,7 @@ Wow!
 Furiously,
 
 [00:30:17] Will:  
-like lots of math.
+Like lots of math.
 
 [00:30:18] Adam:  
 The collected letters of the Wright brothers is massive. I also that's the next thing I am reading is a book of that of just their correspondence because they also separated and did demos in two separate countries at the same time. Like that's also kind of mind blowing.
@@ -1187,7 +1187,7 @@ But no cosplaying.
 But no formal cosplaying
 
 [00:31:28] Will:  
-for adults.
+For adults.
 
 [00:31:28] Norm:  
 For adults, you can do what's called Disney bounding, which is the practice of near cosplay. You have regular attire, but maybe in color scheme.
@@ -1226,7 +1226,7 @@ So yeah,
 Yeah. That's
 
 [00:32:08] Will:  
-but right. It's arbitrary.
+But right. It's arbitrary.
 
 [00:32:10] Adam:  
 Six-sided polygon.
@@ -1292,7 +1292,7 @@ We'll find. We'll find. We'll find a way. Life will find a way to get you in a G
 Space cruise. Space
 
 [00:32:59] Norm:  
-cruise. Yeah.
+Cruise. Yeah.
 
 [00:33:00] Adam:  
 Stop. They're gonna just hire Will to say it like that as you walk in.
@@ -1346,7 +1346,7 @@ That's kind of one or two.
 We yeah
 
 [00:33:42] Adam:  
-world travelers all here at Tested.
+World travelers all here at Tested.
 
 [00:33:44] Will:  
 Not me. I quit before you guys start going to places.
@@ -1376,7 +1376,7 @@ Let's go.
 Oh yeah,
 
 [00:33:58] Norm:  
-let's go. Let's go. I didn't realize that Hamilton quoted. West Wing.
+Let's go. Let's go. I didn't realize that Hamilton quoted. West Wing.
 
 [00:34:05] Adam:  
 Which where?
@@ -1403,7 +1403,7 @@ Yeah. Sam Norman Seaborn.
 Is that his middle name? That
 
 [00:34:25] Norm:  
-is his middle name on the show.
+Is his middle name on the show.
 
 [00:34:26] Adam:  
 Wow. All right. Let's start.

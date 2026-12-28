@@ -11,13 +11,13 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:03] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:04] Adam:  
 We were you were talking about a little applause before you went out because Norm was clapping for the camera
 
 [00:00:08] Will:  
-it's nice to get a pre-applause.
+It's nice to get a pre-applause.
 
 [00:00:09] Adam:  
 It is. I know that we have talked about the famous Terry Gross, Gene Simmons interview from Fresh Air.
@@ -26,7 +26,7 @@ It is. I know that we have talked about the famous Terry Gross, Gene Simmons int
 It’s so tough to listen to,
 
 [00:00:19] Adam:  
-which is amazing.
+Which is amazing.
 
 [00:00:21] Will:  
 As somebody who's done a lot of interviews, it is painful.
@@ -107,7 +107,7 @@ He spent part of his childhood in three different ones.
 Yeah,
 
 [00:03:16] Will:  
-it was a fascinating interview. But like, just in the mechanics of interviewing someone, he's so gregarious and outgoing, and is is has a million stories and is ready to go. That they hit the wall, so Krasny got the hey, we got to cut in for the fundraiser,
+It was a fascinating interview. But like, just in the mechanics of interviewing someone, he's so gregarious and outgoing, and is is has a million stories and is ready to go. That they hit the wall, so Krasny got the hey, we got to cut in for the fundraiser,
 
 [00:03:33] Adam:  
 yeah.
@@ -137,7 +137,7 @@ This is Forum.
 This is
 
 [00:04:02] Norm:  
-forum on local KQED. Yeah,
+Forum on local KQED. Yeah,
 
 [00:04:04] Will:  
 but it's also available. I mean, you can get it as a podcast. Yeah, everywhere.
@@ -182,7 +182,7 @@ How could they? Well, they interview so many people; it's not like they can. Exa
 It's a fire hose of material he's got to manage, and so he wasn't crazy familiar with MythBusters. He knew us as local heroes and that kind of stuff. So I got to see the degree to which his team does great research for him and works with him, and how he even between ad breaks or whatever you call it, station IDs, he is. It's beautiful to watch that machine operate. Well, right, him and his team are a fantastic unit in terms of taking new information and getting a really substantive interview out of a subject he might not have even met before,
 
 [00:05:39] Will:  
-and it's recorded live.
+And it's recorded live.
 
 [00:05:40] Adam:  
 Yeah,
@@ -209,7 +209,7 @@ Fallon is recorded live to tape.
 Yeah, they record it as if they're live, and that's always a higher energy than when they're recording, knowing that they'll edit. And I'll tell you that, like when I first started doing interviews for MythBusters, and you do these radio tours as well as the television stuff, and the radio tours are like get on the phone at six in the morning and do 25 interviews for three hours
 
 [00:06:32] Will:  
-for Windows releases and stuff.
+For Windows releases and stuff.
 
 [00:06:33] Adam:  
 Super fun. I find them super fun.
@@ -245,7 +245,7 @@ You're just like, really? That that okay? Well, wait and they're not bringing an
 It's so hard to be so so I did I used to do those for the Fox Radio Network when Windows when new Windowses would come out because I was the Windows guy at a computer magazine, and you'd get up at three o'clock in the morning and start talking to people in the East Coast and go all the way across the country, but there was one. There's one
 
 [00:07:55] Adam:  
-one guy.
+One guy.
 
 [00:07:55] Will:  
 One there's one station in Tampa. Tampa is largely retirement communities, so the hosts instead of being like people in their like mid 20s, early 30s. Are retirees?
@@ -272,7 +272,7 @@ Oh no!
 And she was like, " No, actually, this is Jean." And I felt about that small. And then I had 30 seconds between that one and the next one to get going. And
 
 [00:08:42] Adam:  
-all of a sudden, your brain is a guy sleeping behind his Tesla steering wheel.
+All of a sudden, your brain is a guy sleeping behind his Tesla steering wheel.
 
 [00:08:46] Will:  
 Yeah, it was. It was just like you just see it you see it coming at you, and you're like, " Oh man, I'm gonna I'm gonna swing for the fences on this one. I got to go for it." So
@@ -296,7 +296,7 @@ What's that?
 Need more cowboy, cowboy for that voice. Well,
 
 [00:09:20] Adam:  
-how are you guys? I was actually in Tennessee last week for a couple of days. Am
+How are you guys? I was actually in Tennessee last week for a couple of days. Am
 
 [00:09:24] Will:  
 I everyone that I went to high school with and still lives there? Let me know. Yeah, you went to you went to as Jay Leno said. I can't believe that there's a place called Johnson City. You were in Johnson City. Right?
@@ -407,13 +407,13 @@ So you're 10 minutes from the well. Your carry on, I assume.
 I was
 
 [00:11:43] Norm:  
-okay.
+Okay.
 
 [00:11:43] Adam:  
 So he's like, " Oh no, we can make it there in 15 minutes." And then he promptly drives 45 miles an hour the whole way
 
 [00:11:49] Norm:  
-on the freeway.
+On the freeway.
 
 [00:11:50] Adam:  
 And there's no traffic.
@@ -434,19 +434,19 @@ No problem. There was this funny moment when, so I was in the A16 gate, which me
 It has a people mover though,
 
 [00:12:22] Adam:  
-and it does, but that's not going to help me when I'm running.
+And it does, but that's not going to help me when I'm running.
 
 [00:12:25] Will:  
 Doubles your speed,
 
 [00:12:26] Adam:  
-not for running. It doubles my walking speed.
+Not for running. It doubles my walking speed.
 
 [00:12:29] Will:  
 One third,
 
 [00:12:29] Adam:  
-still not as fast as
+Still not as fast as
 
 [00:12:29] Will:  
 1.3 times.
@@ -455,19 +455,19 @@ still not as fast as
 So I'm running the whole way. I'm running down the escalator,
 
 [00:12:33] Will:  
-running across it
+Running across it
 
 [00:12:33] Adam:  
-because I'm not sure exact. I don't know Logan well enough to know precisely how long it will take me to get to this gate. So as I'm reaching the bottom of the running down escalator, the 200 foot long one, there's a Sikh gentleman standing there with his suitcase at his side, and I just say as I'm running up, " Excuse me, hey, excuse me," and he moves over and lets me pass, and I run, run, run, run back up the escalator, run all the way down to the gate, and they've just started boarding. I happen to
+Because I'm not sure exact. I don't know Logan well enough to know precisely how long it will take me to get to this gate. So as I'm reaching the bottom of the running down escalator, the 200 foot long one, there's a Sikh gentleman standing there with his suitcase at his side, and I just say as I'm running up, " Excuse me, hey, excuse me," and he moves over and lets me pass, and I run, run, run, run back up the escalator, run all the way down to the gate, and they've just started boarding. I happen to
 
 [00:12:57] Will:  
-what?
+What?
 
 [00:12:57] Adam:  
 Yeah, literally at that second, I hand them my ticket, I get in, I sit down. Five minutes later, who sits down next to me? But that Sikh gentleman
 
 [00:13:07] Will:  
-who was taking his time - it's an important lesson there.
+Who was taking his time - it's an important lesson there.
 
 [00:13:08] Adam:  
 Well, no, I did it in my head. I was like, he flies out of here all the time. He must because he knows precisely how much time he has. I did not.
@@ -479,7 +479,7 @@ Do you find that in those high-stress situations, especially for making a flight
 I.
 
 [00:13:16] Norm:  
-and all, I
+And all, I
 
 [00:13:26] Will:  
 Do you get the time slowdown.
@@ -539,7 +539,7 @@ Yep.
 But always make forward progress
 
 [00:14:47] Will:  
-the hardest thing in the world is to wait for the tram at that point for me.
+The hardest thing in the world is to wait for the tram at that point for me.
 
 [00:14:50] Adam:  
 Yeah. No. No. And especially like SFOs can be really.
@@ -590,7 +590,7 @@ Oh my god.
 And I was like, I have to make this flight. So I get in the car, I drive, and I'm cheap. So instead of going and parking in International, where it's going to be like $30 a day, you
 
 [00:16:04] Adam:  
-park at the long-term parking.
+Park at the long-term parking.
 
 [00:16:05] Will:  
 I parked at Park and Fly.
@@ -665,10 +665,10 @@ By the way, I just got a lovely text from friend of tested Randall Munroe, who t
 Yeah,
 
 [00:17:54] Adam:  
-for his wonderful new book,
+For his wonderful new book,
 
 [00:17:57] Will:  
-we should get him on the podcast.
+We should get him on the podcast.
 
 [00:17:57] Adam:  
 We should. No, I tried. He's you know on a book tour. is totally insane. But what a lovely interview that guy is.
@@ -698,7 +698,7 @@ The chapters that Chris Hadfield answered, where he asked Chris Hadfield questio
 Well, that was the best part of the interview. Is his going through like he said he called Chris Hadfield with the goal to get Chris Hadfield to hang up on him by asking him ever more absurd aviation questions, and so he opened with, " If you had to land a plane and there's no roads and there's no parking lots and no flat land around you, is there a crop that is better than others?" And not only did he take this. Question seriously, but Chris had actual protocols in his head about which crops are better to land in at which times of year. Like corn is good, but only until May, right? Like, and it got it went nuts from there. Like, there was no question too absurd for Chris not to have considered it already as part of surviving in the air. Like
 
 [00:19:34] Will:  
-the moments that we had with Chris, like at the green room at Comic Con and stuff like that, we had like an hour, and I was just grilling him. I was like, " Am I asking too many questions?" It's like I don't care how many times I'm going to get to talk to him. It's he's it's it captures that. Randall did a really amazing job of capturing that kind of access.
+The moments that we had with Chris, like at the green room at Comic Con and stuff like that, we had like an hour, and I was just grilling him. I was like, " Am I asking too many questions?" It's like I don't care how many times I'm going to get to talk to him. It's he's it's it captures that. Randall did a really amazing job of capturing that kind of access.
 
 [00:19:50] Adam:  
 He also, I must say, as an as a regular interviewer of people, there's also a wonderful earlier a couple years ago. Randall interviewed Chris as part of a thing, and it went online. And his opening question was, " When you were on the ISS, do you get to know and be familiar with parts of Earth that you see down to that you didn't expect and I'm not sure I'm getting the question exactly right, but Chris said, " Wow, I've never gotten that question before." And I'm thinking, this guy gets interviewed like every other day of his whole life, and that's a brand new question. That's pretty amazing. Randall's also an amazing interviewer, as well as being a great interviewee.
@@ -725,7 +725,7 @@ The tweet that I saw was " Ad Astra" is Latin for " good first hour."
 It's Latin for " to the stars," Adam. But that wasn't the best. Oh my god! Without, I mean, you guys have seen the trailer, right? No. You know the general premise, yeah? Kind of,
 
 [00:20:56] Will:  
-right?
+Right?
 
 [00:20:56] Norm:  
 Brad Pitt in space. He's going to the edge of the solar system to meet his...
@@ -794,7 +794,7 @@ J Lo
 J Lo
 
 [00:22:15] Adam:  
-heist film.
+Heist film.
 
 [00:22:15] Will:  
 Yeah, yeah.
@@ -821,7 +821,7 @@ J Lo is one of my heroes.
 Yeah, you know, it surfaced again this weekend because she was at some fashion show, but then
 
 [00:22:32] Will:  
-she wore the green dress.
+She wore the green dress.
 
 [00:22:33] Norm:  
 She wore the green dress, but it surfaced that that green dress is what's responsible for the creation of Google Images.
@@ -851,10 +851,10 @@ I remember when image search first came up, and I was blowing people's minds wit
 So here, let's just have a tab for image search, and it was
 
 [00:23:03] Will:  
-it was really the beginning
+It was really the beginning
 
 [00:23:04] Norm:  
-prompted by yeah.
+Prompted by yeah.
 
 [00:23:05] Will:  
 They started adding more tabs. Now there's shopping and news. All this, yeah.
@@ -863,13 +863,13 @@ They started adding more tabs. Now there's shopping and news. All this, yeah.
 Anyway, always has. She's always been an amazing actress. Like
 
 [00:23:15] Will:  
-out of sight,
+Out of sight,
 
 [00:23:15] Adam:  
-out of sight,
+Out of sight,
 
 [00:23:15] Will:  
-astounding.
+Astounding.
 
 [00:23:17] Adam:  
 Out of sight is amazing enough. Enough is like.
@@ -896,7 +896,7 @@ I, having recently watched the first 20 minutes of the Wedding Planner again,
 Yeah, no,
 
 [00:23:33] Adam:  
-does not hold up as well as you hope it does.
+Does not hold up as well as you hope it does.
 
 [00:23:36] Will:  
 I'm okay.
@@ -944,7 +944,7 @@ Is baseball the one? I mean, I guess sports movies in general are great for peop
 Yeah,
 
 [00:25:37] Norm:  
-like Bull Durham, one oh Money Moneyball,
+Like Bull Durham, one oh Money Moneyball,
 
 [00:25:40] Adam:  
 Moneyball. I have to say, I just think that Kevin Costner should only ever play washed-up, aging sports heroes. Between Tin Cup for the Love of the Game, Upside of Anger, which is
@@ -980,7 +980,7 @@ Okay.
 Directed by Mike Binder, he has a small role in it. It's terrific movie, and Costner plays an aging sports hero. Basically, every time he's playing an old sports guy,
 
 [00:26:26] Will:  
-believable.
+Believable.
 
 [00:26:26] Adam:  
 I'm in that movie because I recently watched Bull Durham only about three or four months ago.
@@ -989,10 +989,10 @@ I'm in that movie because I recently watched Bull Durham only about three or fou
 It is like, that triangle is exceptional in that you know you have the young up and comer
 
 [00:26:39] Adam:  
-which
+Which
 
 [00:26:39] Will:  
-the crusty which who is now looks like he's about 15 years older than Kevin Costner.
+The crusty which who is now looks like he's about 15 years older than Kevin Costner.
 
 [00:26:44] Adam:  
 Yeah, except that it's so funny to see Tim
@@ -1004,7 +1004,7 @@ Robbins
 Robbins play a like effectively a dumb teenager, a
 
 [00:26:51] Will:  
-goofball.
+Goofball.
 
 [00:26:52] Adam:  
 Yeah,
@@ -1040,13 +1040,13 @@ Yeah. And he's just such a. Feckless goofball,
 Yeah,
 
 [00:27:16] Will:  
-in Bull Durham,
+In Bull Durham,
 
 [00:27:18] Adam:  
-perfect pair of terms,
+Perfect pair of terms,
 
 [00:27:19] Will:  
-and everything from like I was watching even his delivery, he does like a '50s inspired screwball wind up where he looks up at the sky and then just wangs him out there.
+And everything from like I was watching even his delivery, he does like a '50s inspired screwball wind up where he looks up at the sky and then just wangs him out there.
 
 [00:27:28] Unknown speaker:  
 Yeah,
@@ -1067,7 +1067,7 @@ Well, the thing that I realized about that movie is it's like I feel like they s
 Yeah,
 
 [00:28:07] Will:  
-like if you look at like the buses are those kind of curved top '70s designs, the cars are all. '50s, '60s, and '70s cars.
+Like if you look at like the buses are those kind of curved top '70s designs, the cars are all. '50s, '60s, and '70s cars.
 
 [00:28:14] Adam:  
 But I think five years ago in the mid '80s was what the coastal cities thought of the Midwest.
@@ -1082,7 +1082,7 @@ Right! Like you guys are five years behind.
 Yeah,
 
 [00:28:22] Adam:  
-that was kind of Hollywood's version of that.
+That was kind of Hollywood's version of that.
 
 [00:28:25] Will:  
 But I think it makes the movie a little bit more timeless in a way than if it was set in the time that it was made. I think if you go five years in the past, you have an idea of what the vision of that time was.
@@ -1106,7 +1106,7 @@ Right?
 But the thing that the thing that's good is the dancing at the end. Right when
 
 [00:29:10] Adam:  
-the dancing at the end, his challenge to meet out inside the ballpark where he throws baseball at me.
+The dancing at the end, his challenge to meet out inside the ballpark where he throws baseball at me.
 
 [00:29:15] Will:  
 Yeah,
@@ -1178,13 +1178,13 @@ It's worth watching. It's you got to be ready for some deep psychological damage
 wow
 
 [00:30:41] Adam:  
-brings a level of charisma that is up there with Robert Downey Jr.
+Brings a level of charisma that is up there with Robert Downey Jr.
 
 [00:30:48] Norm:  
 Hmm.
 
 [00:30:48] Adam:  
-and super compelling and amazing, and has a character arc with another character in the second season, which is sort of mind blowing and amazing.
+And super compelling and amazing, and has a character arc with another character in the second season, which is sort of mind blowing and amazing.
 
 [00:30:56] Norm:  
 All right,
@@ -1199,16 +1199,16 @@ Hey, one last hit on Bull Durham. Shout out to Robert Wuhl because his performan
 Totally right.
 
 [00:31:07] Will:  
-maybe the best like coaching performance. In a sports movie, ever
+Maybe the best like coaching performance. In a sports movie, ever
 
 [00:31:12] Adam:  
-well, and that wonderful bit. So, Bull Durham also doesn't do anything to educate the audience. You're deep in technical talk, and they don't help you explain. When Costner first meets Wuhl, and he's like, " Oh yeah, you and I met at the blah blah blah blah blah," and you sent me an easy pitch, and I tattooed it over the right. And they're going through all this terminology, not helping you know what it means.
+Well, and that wonderful bit. So, Bull Durham also doesn't do anything to educate the audience. You're deep in technical talk, and they don't help you explain. When Costner first meets Wuhl, and he's like, " Oh yeah, you and I met at the blah blah blah blah blah," and you sent me an easy pitch, and I tattooed it over the right. And they're going through all this terminology, not helping you know what it means.
 
 [00:31:34] Will:  
 Well, and they play what looks like real for a movie. It's very real baseball. Like they don't have like there's a moment when
 
 [00:31:40] Norm:  
-it's not like movie poker.
+It's not like movie poker.
 
 [00:31:41] Will:  
 Yeah, it's not like movie poker, right? It's not like a
@@ -1223,13 +1223,13 @@ Here's my four of a kind, your royal flush. No, but he like there's a moment the
 Yeah,
 
 [00:32:03] Will:  
-it's you know,
+It's you know,
 
 [00:32:04] Adam:  
 Yeah,
 
 [00:32:04] Will:  
-it's such a yeah.
+It's such a yeah.
 
 [00:32:06] Adam:  
 And on that front, a shout out to for the love of the game.
@@ -1262,7 +1262,7 @@ And musing over a failed relationship, and I've watched it maybe four times. I l
 Yeah,
 
 [00:32:55] Norm:  
-baseball movies are all romantic.
+Baseball movies are all romantic.
 
 [00:32:57] Will:  
 Baseball movies are inherently.
@@ -1358,7 +1358,7 @@ All three Emmys.
 Yes, writing best. Show and actress, I believe,
 
 [00:34:05] Adam:  
-and performer of the year.
+And performer of the year.
 
 [00:34:07] Norm:  
 Yeah.
@@ -1385,7 +1385,7 @@ Yeah, She killed. That show kills. That show slaps. That show sings. It's amazin
 It's very good. I was looking to see if he was in. He's not that I can see. Anyway,
 
 [00:34:20] Adam:  
-did you watch the Emmys last night? We didn't. We just played cards.
+Did you watch the Emmys last night? We didn't. We just played cards.
 
 [00:34:22] Norm:  
 It's a little bits. I actually watched a lot of the Creative Arts Emmys.
@@ -1472,7 +1472,7 @@ Sorry, actually, and I have a bit of housekeeping to do. Next Friday I am doing 
 Yeah,
 
 [00:35:31] Adam:  
-the VIP is sold out, but general admission tickets are still available, and you get a sign. I don't know if you get one of these, but you get a signed poster of mine.
+The VIP is sold out, but general admission tickets are still available, and you get a sign. I don't know if you get one of these, but you get a signed poster of mine.
 
 [00:35:41] Norm:  
 Of some kind.
@@ -1511,7 +1511,7 @@ I love the idea of this.
 I mean, well, hopefully you like the execution too. It's called Brad and Will Made a Tech Pod, which was a placeholder name, and then we did a soft launch
 
 [00:36:22] Norm:  
-that's sort of like still untitled.
+That's sort of like still untitled.
 
 [00:36:23] Will:  
 It's kind of like so, yeah. It was a soft launch that went that got hard unexpectedly, and we reserve the right to change the name, but it's out there. You can find it at techpod.content.town.
@@ -1520,7 +1520,7 @@ It's kind of like so, yeah. It was a soft launch that went that got hard unexpec
 Wow,
 
 [00:36:36] Will:  
-which is my favorite terrible domain I've ever registered.
+Which is my favorite terrible domain I've ever registered.
 
 [00:36:38] Adam:  
 Okay, all right,
@@ -1568,7 +1568,7 @@ Be careful. We were gonna talk about Icarus moments.
 We were
 
 [00:37:15] Will:  
-today. We should save that for next.
+Today. We should save that for next.
 
 [00:37:17] Adam:  
 Let's save that for next week.
@@ -1652,10 +1652,10 @@ But no, this is way worse than Brightburn.
 It's right
 
 [00:38:24] Adam:  
-because it brings late stage capitalistic corporate venality into the mix with pure unadulterated psychopathic evil. Well,
+Because it brings late stage capitalistic corporate venality into the mix with pure unadulterated psychopathic evil. Well,
 
 [00:38:33] Norm:  
-and
+And
 
 [00:38:35] Adam:  
 although the two things could be considered the same
@@ -1718,25 +1718,25 @@ I mean, look, there's a. We could argue that it is ripped straight from the head
 No, it's not. It's not tied to the comics, really. So
 
 [00:39:30] Adam:  
-they're totally continuing. I was really impressed, and I was surprised by how upsetting the scene in which the townie rapes Aquaman. That's
+They're totally continuing. I was really impressed, and I was surprised by how upsetting the scene in which the townie rapes Aquaman. That's
 
 [00:39:43] Norm:  
-the deep
+The deep
 
 [00:39:43] Adam:  
-that scene where she like starts slipping her fingers into his gills. Super upsetting. I literally was like barely able to stay in the room with my television while that was going on.
+That scene where she like starts slipping her fingers into his gills. Super upsetting. I literally was like barely able to stay in the room with my television while that was going on.
 
 [00:39:55] Will:  
 I mean,
 
 [00:39:56] Adam:  
-and he's a super problematic, fucked up character too. Like he's a bad guy. He is. He is one of the villains,
+And he's a super problematic, fucked up character too. Like he's a bad guy. He is. He is one of the villains,
 
 [00:40:03] Norm:  
-and then he gets its comedic effect. Like he, it gets
+And then he gets its comedic effect. Like he, it gets
 
 [00:40:06] Adam:  
-it's far from comedic though.
+It's far from comedic though.
 
 [00:40:08] Norm:  
 I'm saying his situation.
@@ -1748,16 +1748,16 @@ Yes. Yeah.
 Yeah, being abandoned in Peoria, wherever he ends up, is is
 
 [00:40:13] Adam:  
-oh yeah,
+Oh yeah,
 
 [00:40:14] Will:  
-is the ultimate justice for for Aquaman, bad Aquaman. I I thought that the girl plays Starlight. Oh God, I looked at I looked up her name before we started. I can't remember.
+Is the ultimate justice for for Aquaman, bad Aquaman. I I thought that the girl plays Starlight. Oh God, I looked at I looked up her name before we started. I can't remember.
 
 [00:40:26] Adam:  
 She's terrific,
 
 [00:40:26] Will:  
-unbelievable.
+Unbelievable.
 
 [00:40:28] Adam:  
 Yep.
@@ -1790,16 +1790,16 @@ Hughie. Yeah.
 Yeah. Who in the comic books was drawn to look like Simon Pegg, and which is why Simon Pegg is in the. The show as his
 
 [00:41:08] Adam:  
-father, Oh, I didn't realize that. Nice. Yes, and how wonderful is it to see Karl Urban getting such a meaty, fat, delightful role to sink his teeth into.
+Father, Oh, I didn't realize that. Nice. Yes, and how wonderful is it to see Karl Urban getting such a meaty, fat, delightful role to sink his teeth into.
 
 [00:41:17] Norm:  
 His whole speech about the Spice Girls was hilarious,
 
 [00:41:20] Adam:  
-unbelievable
+Unbelievable
 
 [00:41:20] Norm:  
-in the subway. Yeah, yeah. I can't wait for second season to hopefully learn more about Black Noir.
+In the subway. Yeah, yeah. I can't wait for second season to hopefully learn more about Black Noir.
 
 [00:41:27] Adam:  
 Yes,
@@ -1808,19 +1808,19 @@ Yes,
 Black Noir just...
 
 [00:41:29] Adam:  
-which was weirdly comedic.
+Which was weirdly comedic.
 
 [00:41:30] Norm:  
 Yes,
 
 [00:41:31] Will:  
-but I mean, you have no idea what Black Noir's intentions are. The arc between, sorry, Queen Maeve,
+But I mean, you have no idea what Black Noir's intentions are. The arc between, sorry, Queen Maeve,
 
 [00:41:40] Adam:  
 Yeah,
 
 [00:41:40] Will:  
-and Starlight.
+And Starlight.
 
 [00:41:42] Adam:  
 Oh, and Starlight, yes,
@@ -1850,10 +1850,10 @@ Watchmen.
 Because I think
 
 [00:42:12] Adam:  
-it's all text,
+It's all text,
 
 [00:42:12] Will:  
-entirely fitting for the.
+Entirely fitting for the.
 
 [00:42:15] Norm:  
 He's a visual director.
@@ -1883,7 +1883,7 @@ I like that movie a lot. I think it's very true. I think the ending for that is 
 Ah, interesting. Okay,
 
 [00:42:34] Norm:  
-perfect exercise in adaptation.
+Perfect exercise in adaptation.
 
 [00:42:35] Will:  
 Yeah, yeah. Anyway, I think I'm probably good without any more Watchmen.
@@ -1904,7 +1904,7 @@ I'll watch the watch.
 Watchmen. I'm sold on Lindelof since since
 
 [00:42:46] Adam:  
-leftovers.
+Leftovers.
 
 [00:42:47] Norm:  
 Leftovers. Yeah, so I'm gonna give it a chance.
@@ -1925,7 +1925,7 @@ The dread on Karl Urban's face when he meets the Homelander and his wife's son, 
 Yeah.
 
 [00:43:26] Will:  
-in the last moments of that.
+In the last moments of that.
 
 [00:43:27] Adam:  
 And then you realize just how because I figured that out about 10 minutes beforehand or whatever it was.

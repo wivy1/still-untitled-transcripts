@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:01:04] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:01:05] Will:  
 Hello, gentlemen.
@@ -65,13 +65,13 @@ Victorians and my ex-wife's families from up there.
 A lot of Craftsmen,
 
 [00:01:34] Adam:  
-lots of suburban, beautiful craftsmen's Edwardians.
+Lots of suburban, beautiful craftsmen's Edwardians.
 
 [00:01:36] Norm:  
 There's also one of the largest Star Wars collections of Star Wars memorabilia
 
 [00:01:40] Adam:  
-up there. Steve Sansweet. Right. Like half the employees of Industrial Light and Magic live up there.
+Up there. Steve Sansweet. Right. Like half the employees of Industrial Light and Magic live up there.
 
 [00:01:40] Will:  
 Yeah. Oh.
@@ -98,7 +98,7 @@ Oh, that's always the best. Especially with that wiry coat, it really gets in th
 God, man. And my friend who owns the farm has some shotguns, and so thing one and thing two fired their first shotgun rounds. Yeah,
 
 [00:01:59] Norm:  
-wow, wow.
+Wow, wow.
 
 [00:01:59] Adam:  
 We did skeet shooting.
@@ -122,10 +122,10 @@ That'll leave a mark.
 It was heavy with less kick than I thought it was than I thought it would have. It was both a lighter pistol than I thought it would be, and it was anyway. You know, the boys fired guns, guns, guns,
 
 [00:02:42] Will:  
-guns. It’s America,
+Guns. It’s America,
 
 [00:02:43] Adam:  
-yeah.
+Yeah.
 
 [00:02:44] Will:  
 Look, we like guns too. I mean, in certain controlled circumstances.
@@ -149,7 +149,7 @@ Yeah, I hit three out of five in my first try. That's I mean, I skeet shot for t
 Like moving targets on the ground,
 
 [00:03:20] Norm:  
-like on the ground.
+Like on the ground.
 
 [00:03:22] Adam:  
 I love skeet. But, have you just done left to right?
@@ -158,7 +158,7 @@ I love skeet. But, have you just done left to right?
 Yeah,
 
 [00:03:25] Adam:  
-see, you got to do away from you or towards you.
+See, you got to do away from you or towards you.
 
 [00:03:28] Will:  
 That's what we always did. Was
@@ -179,7 +179,7 @@ Right. Right.
 Or we also had some hand throwers that my dad would huck when he wanted to throw a tricky one in there. Yeah, something. Yeah, put some little wild in there. But it's all about you know it's just lea-, learning how long to
 
 [00:03:56] Adam:  
-lead. How to lead it? Yeah, it was really fun. So we did that. I brought a, so. 12 years ago,
+Lead. How to lead it? Yeah, it was really fun. So we did that. I brought a, so. 12 years ago,
 
 [00:04:04] Will:  
 Okay,
@@ -188,7 +188,7 @@ Okay,
 14 years ago, maybe. I
 
 [00:04:06] Will:  
-way back in 2005.
+Way back in 2005.
 
 [00:04:07] Adam:  
 Way back, I had dinner with Don Herbert, the original Mister Wizard.
@@ -239,10 +239,10 @@ No.
 Here's my dog. During yeah,
 
 [00:05:15] Will:  
-she was just cuddled in a little sad,
+She was just cuddled in a little sad,
 
 [00:05:17] Norm:  
-terrified face.
+Terrified face.
 
 [00:05:18] Adam:  
 This year was the first year Huxley. Well, first of all, in San Francisco proper, it was a foggy night.
@@ -251,7 +251,7 @@ This year was the first year Huxley. Well, first of all, in San Francisco proper
 Mm-hmm.
 
 [00:05:18] Adam:  
-and thus the actual night of the Fourth of July was a little bit quieter than it has been in years past. But I think that Huxley, who is the Maggie, doesn't give a crap.
+And thus the actual night of the Fourth of July was a little bit quieter than it has been in years past. But I think that Huxley, who is the Maggie, doesn't give a crap.
 
 [00:05:18] Will:  
 Yeah.
@@ -278,7 +278,7 @@ Well, so our vet originally said, " Hey, you can do Benadryl, but that gets some
 She's like Jason Statham as a dog,
 
 [00:06:03] Will:  
-pretty much. Yeah, you just you get the you pull the lamp cord apart and then you jam it on her chest and she starts murdering people. But yeah, we like our neighborhood. Like Gina and I, when we first moved there, would used to go climb up on the roof and watch the fireworks because they basically just go off all around you. It's a 360 degree. And people, I think, drive to Nevada or someplace you can get illegal fireworks, and they're firing off like three inch mortars that are
+Pretty much. Yeah, you just you get the you pull the lamp cord apart and then you jam it on her chest and she starts murdering people. But yeah, we like our neighborhood. Like Gina and I, when we first moved there, would used to go climb up on the roof and watch the fireworks because they basically just go off all around you. It's a 360 degree. And people, I think, drive to Nevada or someplace you can get illegal fireworks, and they're firing off like three inch mortars that are
 
 [00:06:03] Unknown speaker (Adam or Norm):  
 Really
@@ -314,7 +314,7 @@ We're there already.
 We're there. We're
 
 [00:07:08] Adam:  
-almost there.
+Almost there.
 
 [00:07:09] Will:  
 I'm so excited.
@@ -392,7 +392,7 @@ I actually don't know the scope. I just heard that and figure I'm in.
 No, I think I believe it's yeah the Sci-Fi Channel the reboot, which at this point it's
 
 [00:08:28] Will:  
-like 12 years old,
+Like 12 years old,
 
 [00:08:29] Norm:  
 10 years since that's come out.
@@ -410,7 +410,7 @@ Right. Right.
 Like
 
 [00:08:38] Will:  
-guys, we're old.
+Guys, we're old.
 
 [00:08:38] Norm:  
 Yeah.
@@ -527,7 +527,7 @@ Thing two is coming to Comic Con. Thing One will be working. I believe he's got 
 Yeah,
 
 [00:11:39] Adam:  
-as serious as any one of us.
+As serious as any one of us.
 
 [00:11:41] Will:  
 You’re serious home chefs.
@@ -560,19 +560,19 @@ Well, and that, as somebody who's gone to a lot, I've been to like 10 Comic Cons
 Yeah,
 
 [00:13:44] Will:  
-and like I miss seeing my friends. I miss there’s a group of people that I see only at cons, right? Yeah, yeah. And those are that's the thing that I'm that's literally like I see much more of the news that comes out. I see much more of the trailers and stuff than I ever would have because I wasn't a Hall H guy for the most part.
+And like I miss seeing my friends. I miss there’s a group of people that I see only at cons, right? Yeah, yeah. And those are that's the thing that I'm that's literally like I see much more of the news that comes out. I see much more of the trailers and stuff than I ever would have because I wasn't a Hall H guy for the most part.
 
 [00:13:44] Adam:  
 Yeah,
 
 [00:14:09] Norm:  
-and if you miss on the merch, most of that goes online anyway.
+And if you miss on the merch, most of that goes online anyway.
 
 [00:14:11] Will:  
 I mean, I am yeah, I am not, I. My house is full. I don't need any more stuff. But missing the seeing the friends that I see at cons is the big thing that I miss about going to cons,
 
 [00:14:20] Adam:  
-and that's significant. Yeah, for me too. There is a the backstage at w00tstock on the Thursday of Comic Con is one of the key social events of my year.
+And that's significant. Yeah, for me too. There is a the backstage at w00tstock on the Thursday of Comic Con is one of the key social events of my year.
 
 [00:14:27] Will:  
 I mean, it's almost worth going to San Diego just to go hang out at the backstage of w00tstock, see those 20, 40, 50 people, however many are back there now, and then just leave.
@@ -584,7 +584,7 @@ Plenty of people do that go to San Diego and not enter the main convention hall 
 Well, and even if like. If I never have to cross the street at the Gaslamp in front of the Convention Hall again, when the
 
 [00:14:53] Adam:  
-waiting for that train for an hour while it's going by in the middle of the night,
+Waiting for that train for an hour while it's going by in the middle of the night,
 
 [00:14:55] Will:  
 when the guys with the megaphones are yelling at you about about their religious beliefs,
@@ -602,7 +602,7 @@ None of this is to say that Comic Con is spent or over. It's just to actually as
 Yeah,
 
 [00:15:25] Norm:  
-and we'll be covering it. We’ll get all the stuff on the site anyway.
+And we'll be covering it. We’ll get all the stuff on the site anyway.
 
 [00:15:28] Adam:  
 You might get
@@ -665,7 +665,7 @@ Yeah. Wow. The norm would go out every year, and he'd be like, " I'm going to ge
 Yeah, and then he would go out and take 1,300 photos. Yeah, and
 
 [00:16:15] Norm:  
-and that's how he bumped into Stephen Colbert.
+And that's how he bumped into Stephen Colbert.
 
 [00:16:17] Will:  
 Right. Well, the, I mean, the ratio, but the amazing thing about that wasn't the volume; it was the quality you got at the volume you were doing, which was astounding.
@@ -680,7 +680,7 @@ And they’re now people I know and I'm friends with, and the venue sets up. I m
 Yeah,
 
 [00:16:32] Norm:  
-in some cases, it's like, wow, you can arrange a photo shoot to have all this preparation done, and enjoyed documenting it.
+In some cases, it's like, wow, you can arrange a photo shoot to have all this preparation done, and enjoyed documenting it.
 
 [00:16:49] Adam:  
 Now, eh, we have to remember. In addition to the, I am bringing two costumes this year.
@@ -695,7 +695,7 @@ Whoa, whoa, whoa! Too much given away.
 Sorry,
 
 [00:16:59] Norm:  
-already.
+Already.
 
 [00:17:00] Adam:  
 I also have to bring something for the ease of walking around.
@@ -704,16 +704,16 @@ I also have to bring something for the ease of walking around.
 Yes,
 
 [00:17:04] Will:  
-so we can't
+So we can't
 
 [00:17:05] Adam:  
-forget that we
+Forget that we
 
 [00:17:06] Will:  
-disguised costume
+Disguised costume
 
 [00:17:07] Adam:  
-last year.
+Last year.
 
 [00:17:08] Will:  
 You’re gonna put on your T Rex head, just walk around with that on your shoulders.
@@ -728,7 +728,7 @@ Well, that was the year that you that was, I think, the first year you and I wen
 Yeah,
 
 [00:17:26] Will:  
-with you,
+With you,
 
 [00:17:32] Adam:  
 Yes.
@@ -746,7 +746,7 @@ He built the Battlebots trophy. The spinning one, right?
 Yeah,
 
 [00:17:50] Adam:  
-and also yes, and also a lot of the early Robot Wars incredible robots of different forms and functions. He built.
+And also yes, and also a lot of the early Robot Wars incredible robots of different forms and functions. He built.
 
 [00:17:59] Norm:  
 If you've seen that Seven Up commercial with the musician Drake and his his whole face explodes like a robot. That is a real animatronic made by
@@ -776,7 +776,7 @@ Yeah I'm totally so. To me, it's just like I wake up. It's like 7:30 every morni
 Wow.
 
 [00:19:36] Adam:  
-good friend, and so he's coming to Comic Con. I think this is the first year that I've been to Comic Con with him.
+Good friend, and so he's coming to Comic Con. I think this is the first year that I've been to Comic Con with him.
 
 [00:19:42] Norm:  
 Right, we bumped into him last year in New York Comic Con,
@@ -785,7 +785,7 @@ Right, we bumped into him last year in New York Comic Con,
 Right,
 
 [00:19:42] Norm:  
-his hometown.
+His hometown.
 
 [00:19:46] Adam:  
 Yes,
@@ -812,7 +812,7 @@ We have a great lineup of some awesome people this year, as we do every year. Th
 I’m getting a ton of press releases now, of course, this week and this past month from PR people about the things that are happening at Comic Con, and one that caught my eye that's not actually in the Convention Center is Laika is bringing many of their miniatures and many of their sets from their films
 
 [00:20:42] Adam:  
-from Kubo, etc.
+From Kubo, etc.
 
 [00:20:44] Norm:  
 And they will be displayed in the Gaslamp District.
@@ -848,7 +848,7 @@ I like usually when I've watched enough films, effects films at this point, and 
 Yeah,
 
 [00:21:20] Will:  
-that I can look at a film and see where the traditional filmmaking, where the digital stuff, where the separation is,
+That I can look at a film and see where the traditional filmmaking, where the digital stuff, where the separation is,
 
 [00:21:26] Adam:  
 Yeah.
@@ -860,7 +860,7 @@ And in most of that film, I have, I like those. They are such wizards at stop mo
 Adam, you make a really good point because like when a film goes into production, either in house team does some behind the scenes documenting, or typically there is maybe a second, third party production company that's brought in to film, and
 
 [00:21:50] Adam:  
-usually late in the process, obviously when everything's built.
+Usually late in the process, obviously when everything's built.
 
 [00:21:52] Norm:  
 Right, and then maybe it's a like a sister company or brother company of the main primary production company, and they know their job, job is to make a marketing video.
@@ -869,7 +869,7 @@ Right, and then maybe it's a like a sister company or brother company of the mai
 Yeah,
 
 [00:22:02] Norm:  
-and not to, I mean, not to say that their videos are bad, right? any of their work because it's not easy to try to catch these moments of creativity and spontaneity and not get in the way of the filmmaking process.
+And not to, I mean, not to say that their videos are bad, right? any of their work because it's not easy to try to catch these moments of creativity and spontaneity and not get in the way of the filmmaking process.
 
 [00:22:14] Adam:  
 Oh, I mean, let's talk about you know a film like Kubo is probably happening on 20 to 40 stages. Yeah, that means 20 to 40 separate animators animating on specific sets, animating single shots that maybe two or three seconds, and it's taking them weeks sometimes to achieve these shots.
@@ -896,7 +896,7 @@ Yeah,
 The big, massive one.
 
 [00:23:13] Adam:  
-the multi-sectioned
+The multi-sectioned
 
 [00:23:15] Will:  
 [unclear: like snake thing / Dragon snake thing],
@@ -923,7 +923,7 @@ And I watch for 30 minutes. I watch a craftsman assemble one.
 Oh, that’s fun.
 
 [00:23:46] Adam:  
-things like he's using these tiny little jeweler's screwdriver with a magnet to pick up this screw and then hold it carefully, and it's just like. Oh my God! It's so satisfying.
+Things like he's using these tiny little jeweler's screwdriver with a magnet to pick up this screw and then hold it carefully, and it's just like. Oh my God! It's so satisfying.
 
 [00:24:00] Will:  
 Have you ever seen the competitions of the guys that that rebuild mechanical watches, like race? No.
@@ -998,7 +998,7 @@ But I mean, that's that is a rare example of a time that Peter Jackson. Knew he 
 Yeah,
 
 [00:26:09] Will:  
-and as a result, like he was able to say, " Look, New Line, you're betting your entire business on this thing. Let's take the time and document it."
+And as a result, like he was able to say, " Look, New Line, you're betting your entire business on this thing. Let's take the time and document it."
 
 [00:26:17] Adam:  
 It's great. I mean, I think it's a I would like to see more of that. And even again, I was saying before about the animators. It's really hard to film an animator while they're doing their work. It is incredibly intense, mentally intensive, backbreaking, exhausting work, and you don't want a camera crew going. So tell me what you're doing now. Right now, I'm doing a newspaper flying across the street. Leave me alone. Yeah,
@@ -1010,7 +1010,7 @@ Even the presence of a camera that you know is on.
 Yeah,
 
 [00:26:38] Norm:  
-like just like as you're building, like having a GoPro on changes the way you build.
+Like just like as you're building, like having a GoPro on changes the way you build.
 
 [00:26:46] Will:  
 Well, or if you come in to if the person who comes in to change the SD card bumps the camera, the set, the light, literally anything.
@@ -1019,13 +1019,13 @@ Well, or if you come in to if the person who comes in to change the SD card bump
 Yeah,
 
 [00:26:46] Will:  
-all you could lose. I mean, on a good day, those guys will shoot two or maybe three seconds of footage.
+All you could lose. I mean, on a good day, those guys will shoot two or maybe three seconds of footage.
 
 [00:27:00] Adam:  
 Right, right, right. Yeah, no,
 
 [00:27:02] Will:  
-and I mean that's it's like a really fast day. That's bonkers.
+And I mean that's it's like a really fast day. That's bonkers.
 
 [00:27:06] Adam:  
 But suffice to say. Laika, for your next movie, I'll watch all the behind the scenes footage you can throw at me.
@@ -1043,7 +1043,7 @@ Yes, give a 30 minute video of sewing clothes.
 [unclear: with puppets. This is / Wood puppets. This is / Sounds] delightful,
 
 [00:27:22] Will:  
-but this is like this is the place that it would be awesome to get like somebody with the brain with a like a Cinefex like brain to come in and kind of do this these post videos.
+But this is like this is the place that it would be awesome to get like somebody with the brain with a like a Cinefex like brain to come in and kind of do this these post videos.
 
 [00:27:33] Adam:  
 Totally, totally.
@@ -1082,7 +1082,7 @@ Wait, Jeremy was here.
 Jeremy was here,
 
 [00:27:55] Will:  
-and you didn't invite me. I love Jeremy.
+And you didn't invite me. I love Jeremy.
 
 [00:27:57] Adam:  
 You know what? Jeremy's never been on the podcast before. Turns out, I didn't know that. I thought he had.
@@ -1091,13 +1091,13 @@ You know what? Jeremy's never been on the podcast before. Turns out, I didn't kn
 No, we tried to get him after the captain's chair. He was a little shy,
 
 [00:28:07] Norm:  
-and we talked about the Great Wall as an example that we didn't think succeeded. The Matt Damon movie of a of an international movie.
+And we talked about the Great Wall as an example that we didn't think succeeded. The Matt Damon movie of a of an international movie.
 
 [00:28:13] Will:  
 It was a Great Wall movie with Matt Damon,
 
 [00:28:16] Norm:  
-as a collaboration between Western studios and international studio. Yeah,
+As a collaboration between Western studios and international studio. Yeah,
 
 [00:28:21] Will:  
 It's like Transformers Three.
@@ -1109,7 +1109,7 @@ Well, not exactly like that because that you have the token money that goes in a
 The Bong Joon Ho film about the little girl with the big thing
 
 [00:28:44] Norm:  
-with the super pig.
+With the super pig.
 
 [00:28:45] Adam:  
 The super pig.
@@ -1190,7 +1190,7 @@ I mean, that's a gross, gross oversimplification and reductivist and all the bad
 Oh.
 
 [00:30:24] Will:  
-and it's it is it takes these characters that you think you know really well and you do know really well, plays them entirely in the veins that you think, but like. I was blown away by the first episode, and I apologize. Yeah, like I was, I flipped. It popped up on my things you might like on Netflix. It had a high percentage, which is usually an okay sign, and I started it, and within like five minutes, I was hooked. I think we'll probably watch the whole season. It’s really good.
+And it's it is it takes these characters that you think you know really well and you do know really well, plays them entirely in the veins that you think, but like. I was blown away by the first episode, and I apologize. Yeah, like I was, I flipped. It popped up on my things you might like on Netflix. It had a high percentage, which is usually an okay sign, and I started it, and within like five minutes, I was hooked. I think we'll probably watch the whole season. It’s really good.
 
 [00:30:50] Adam:  
 Wow. Okay.

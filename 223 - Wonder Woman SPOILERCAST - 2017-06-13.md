@@ -59,19 +59,19 @@ We went to London, Paris, Amsterdam,
 Prague,
 
 [00:01:08] Norm:  
-and Prague,
+And Prague,
 
 [00:01:08] Danica:  
-and then back to London,
+And then back to London,
 
 [00:01:09] Adam:  
-and then back to London. So it's a few days in each.
+And then back to London. So it's a few days in each.
 
 [00:01:11] Norm:  
 Yeah, two few days in each, kind of like the Whitman sampler. I think of traveling, and Danica's first time in Europe,
 
 [00:01:19] Danica:  
-which was amazing.
+Which was amazing.
 
 [00:01:20] Adam:  
 Oh, good. Oh my goodness.
@@ -182,13 +182,13 @@ Yeah, the Musée d'Orsay in Paris has Degas dancers as well as his sculptures of
 Yeah, so
 
 [00:07:16] Norm:  
-in London there is a film museum, and we did go to there. I, it was okay. Yeah. They currently have an exhibit on James Bond cars. Oh. Which is like a whole the whole collection and
+In London there is a film museum, and we did go to there. I, it was okay. Yeah. They currently have an exhibit on James Bond cars. Oh. Which is like a whole the whole collection and
 
 [00:07:29] Danica:  
 Yeah,
 
 [00:07:30] Norm:  
-and that was I.
+And that was I.
 
 [00:07:31] Adam:  
 The DB five.
@@ -290,7 +290,7 @@ It is the title of this podcast. It is going to be a spoiler cast. The funny sto
 Yeah,
 
 [00:11:29] Norm:  
-the movie came out I think June 1. First, I want to say in the states, and the ramp up, the contextual ramp up, like the buzz for this film was building. The reviews had come out. Rotten Tomatoes, 95%, glowing reviews everywhere. Studios were reevaluating how much money you think it was going to make. I think they initially estimated 75 million at most. Comparing it to Thor and Captain America,
+The movie came out I think June 1. First, I want to say in the states, and the ramp up, the contextual ramp up, like the buzz for this film was building. The reviews had come out. Rotten Tomatoes, 95%, glowing reviews everywhere. Studios were reevaluating how much money you think it was going to make. I think they initially estimated 75 million at most. Comparing it to Thor and Captain America,
 
 [00:12:05] Adam:  
 They thought that globally or U S.
@@ -299,7 +299,7 @@ They thought that globally or U S.
 U S. First weekend,
 
 [00:12:08] Adam:  
-so it exceeded their expectations by 25%,
+So it exceeded their expectations by 25%,
 
 [00:12:11] Norm:  
 25%, which is incredible. And for us, we were in Amsterdam. The movie didn't come out for two weeks.
@@ -311,7 +311,7 @@ Yeah. And this is what we've been looking forward to. I mean,
 Yeah,
 
 [00:12:23] Danica:  
-forever.
+Forever.
 
 [00:12:23] Adam:  
 Yeah. No, I watch those trailers a lot. Right. Getting really excited about what was going to happen, and this is one of those rare cases where watching trailers, getting excited about movie is nothing but an exercise in repeated disappointment in many ways. And this was one where I felt totally delivered.
@@ -422,7 +422,7 @@ No.
 So to
 
 [00:17:10] Adam:  
-see that, she never suffers for her naivete, and the film doesn't give her any comeuppance for it, and it doesn't make her weak. I love how much, slight spoiler, how much agency agency she has in the love scene. It actually that love scene between her and Chris Pine. First of all, I said this to you guys at dinner last night. Nobody leers less than Chris Pine.
+See that, she never suffers for her naivete, and the film doesn't give her any comeuppance for it, and it doesn't make her weak. I love how much, slight spoiler, how much agency agency she has in the love scene. It actually that love scene between her and Chris Pine. First of all, I said this to you guys at dinner last night. Nobody leers less than Chris Pine.
 
 [00:17:34] Norm:  
 Oh, as Kirk. That was hired. I mean that that that character is a learer.
@@ -437,19 +437,19 @@ Yes, he looks like what's going on. I don't know what's going to go on. She's li
 It's great. It's just,
 
 [00:18:08] Norm:  
-and he is fantastic. I think he is given so much to work with, and it's been made a point now. I think that if he in the role of this film is the quote unquote superhero girlfriend,
+And he is fantastic. I think he is given so much to work with, and it's been made a point now. I think that if he in the role of this film is the quote unquote superhero girlfriend,
 
 [00:18:21] Adam:  
 Yeah,
 
 [00:18:21] Norm:  
-which you know he is the analog to in Thor to Natalie Portman's character, and to Lois Lane, right? Like, if you compare those roles,
+Which you know he is the analog to in Thor to Natalie Portman's character, and to Lois Lane, right? Like, if you compare those roles,
 
 [00:18:32] Adam:  
 Indeed,
 
 [00:18:33] Norm:  
-like you talk that that shows you how little the Natalie Portman character, who is supposed to be the physicist or the astrophysicist, is given in Thor.
+Like you talk that that shows you how little the Natalie Portman character, who is supposed to be the physicist or the astrophysicist, is given in Thor.
 
 [00:18:43] Adam:  
 Well, and just even from the trailer, if you watch the trailer, she says, " You're a man," with this kind of weird hungry look on her face, and he says, " Do I not look like one?" And there are I've thought about that line since that trailer came out. There's a lot of ways to read that line. And many of those, many of the interpretations along this chart you could graph, would involve some type of feeling like that was a commentary on one's masculinity. Masculinity, don't I look like one? And he has none of that in his delivery. He's genuinely curious. What about your interpretation of being a man is unique here? He's like it's a very very outside the box kind of delivery in my opinion.
@@ -467,7 +467,7 @@ But it's not his movie.
 No, it's not his movie. And when she. The moment again. This is in the trailer, so this isn't a real spoiler. But the moment in the film when she steps up the ladder out of the trench into No Man's Land, I'm goosebumping right now. Is it delivers everything that you think that scene might be delivering in the trailer and more. It's super moving. And
 
 [00:20:16] Danica:  
-even just the way that they sequence that. In the trailer, you had the perfect ringlet hair view of her descending up the ladder.
+Even just the way that they sequence that. In the trailer, you had the perfect ringlet hair view of her descending up the ladder.
 
 [00:20:16] Adam:  
 Yeah.
@@ -479,10 +479,10 @@ That's not in the movie, and they actually don't even reveal that armor until th
 Yes. Yes, I noticed that too. You're totally right. It's
 
 [00:20:33] Danica:  
-so
+So
 
 [00:20:34] Adam:  
-you catch glimpses of the armor until that.
+You catch glimpses of the armor until that.
 
 [00:20:36] Danica:  
 Just and you know it's there because you see it in you know blurry
@@ -491,7 +491,7 @@ Just and you know it's there because you see it in you know blurry
 Yeah.
 
 [00:20:36] Danica:  
-focus right on the side of the screen when she looks at it to grab it, but it's amazing that they were able to keep it covered. You see just little flashes of it, and then it's not revealed until she's on that battlefield.
+Focus right on the side of the screen when she looks at it to grab it, but it's amazing that they were able to keep it covered. You see just little flashes of it, and then it's not revealed until she's on that battlefield.
 
 [00:20:51] Adam:  
 And let's just also talk about the aesthetic difficulty of your main character is not going to take off that armor for the whole movie. She's got it underneath all the things she's wearing, and they somehow managed not to make that a parody or a joke or something weird. She's just always like ready. Yeah. So by the way, that armor was made by my friends at FBFX in London, and I have held some pieces of the armor, and it is every bit as gorgeous in person.
@@ -515,7 +515,7 @@ Yes, they made a version. Yeah.
 FBFX built it for the Wonder Woman film, based off of the aesthetics. They're very close. There's some color differences and some engineering differences, as I understand it. I have not seen the Ironhead one, but again, like full marks to that whole. To her beautiful accessories,
 
 [00:21:56] Danica:  
-her Themyscira daywear.
+Her Themyscira daywear.
 
 [00:21:58] Adam:  
 Yes, yeah,
@@ -569,7 +569,7 @@ I mean, at this point, we're going to talk.
 At this point, it's time to turn off your stereo, or
 
 [00:24:18] Norm:  
-watch the movie.
+Watch the movie.
 
 [00:24:19] Adam:  
 Yeah, you should see the movie before listening to further stuff we're going to talk about.
@@ -584,7 +584,7 @@ Themyscira.
 Themyscira and the
 
 [00:24:28] Adam:  
-island of the Amazons.
+Island of the Amazons.
 
 [00:24:29] Norm:  
 Yes, and it is the cast is Connie Nielsen who plays her Hippolyta, right?
@@ -641,7 +641,7 @@ Right, right, right.
 The kid, the
 
 [00:25:20] Adam:  
-the like 10 years old and then 14 years old.
+The like 10 years old and then 14 years old.
 
 [00:25:24] Danica:  
 No, it was great. It was spot on. It was lovely. But I want to talk about that Robin Wright performance because, besides the fact that she's just cut and handling business, her actual just her performance of her dialogue is with that accent that is so like could be awful in its little not peculiarities, but its idiosyncrasies. She delivers a very Interesting performance with that accent, and you feel it, and it's so good. Like she is an actress.
@@ -665,13 +665,13 @@ I know.
 Yeah. To see to be at this end of her career and to see her ascend like this into such a role was just Satisfying.
 
 [00:26:14] Norm:  
-the shot where she jumps and then slow motion turns around the three arrows, and it's like the it's right out of a comic book shot, like
+The shot where she jumps and then slow motion turns around the three arrows, and it's like the it's right out of a comic book shot, like
 
 [00:26:24] Danica:  
 That body form
 
 [00:26:24] Norm:  
-profile and look at you.
+Profile and look at you.
 
 [00:26:26] Adam:  
 And somebody, somebody, I know, I can't remember who it was, tweeted that they saw this in the full IMAX digital projection that was 3D,
@@ -680,7 +680,7 @@ And somebody, somebody, I know, I can't remember who it was, tweeted that they s
 Mm-hmm. Yeah.
 
 [00:26:26] Adam:  
-and that that sequence is shocking when you see it in that format.
+And that that sequence is shocking when you see it in that format.
 
 [00:26:41] Norm:  
 The whole you were talking about the Amazon fight scene on the beach
@@ -689,13 +689,13 @@ The whole you were talking about the Amazon fight scene on the beach
 Yeah.
 
 [00:26:41] Norm:  
-with the Germans, even the training sequence as they are. Practicing how to be like how to fight on horse horseback,
+With the Germans, even the training sequence as they are. Practicing how to be like how to fight on horse horseback,
 
 [00:26:41] Adam:  
 Mm-hmm.
 
 [00:26:41] Norm:  
-all of that stuff is so graceful.
+All of that stuff is so graceful.
 
 [00:26:54] Danica:  
 Mm-hmm.
@@ -707,7 +707,7 @@ It's just like it's beautiful, it's elegant to watch, but also it's believable. 
 Oh, really?
 
 [00:27:04] Norm:  
-to be the Amazon.
+To be the Amazon.
 
 [00:27:05] Adam:  
 Oh, cool!
@@ -773,13 +773,13 @@ Right.
 It doesn't. It's not 20 years. It's enough time to be a true warrior to read all these texts to learn all these languages, and
 
 [00:30:03] Adam:  
-that's actually. So when we're talking superpowers, I love that Diana's polyglot, that she can speak all the languages except for Native American, except for whatever the Native American
+That's actually. So when we're talking superpowers, I love that Diana's polyglot, that she can speak all the languages except for Native American, except for whatever the Native American
 
 [00:30:15] Danica:  
-chief,
+Chief,
 
 [00:30:16] Adam:  
-yeah, chief, whatever he's
+Yeah, chief, whatever he's
 
 [00:30:17] Norm:  
 Right.
@@ -806,13 +806,13 @@ And they did not subtitle the languages in English.
 Oh,
 
 [00:30:33] Norm:  
-so
+So
 
 [00:30:33] Adam:  
-whereas in English they subtitled the languages into English,
+Whereas in English they subtitled the languages into English,
 
 [00:30:36] Norm:  
-so it just felt like these.
+So it just felt like these.
 
 [00:30:38] Adam:  
 Oh, you didn't get what the dialogue was.
@@ -821,7 +821,7 @@ Oh, you didn't get what the dialogue was.
 No,
 
 [00:30:40] Norm:  
-so we just saw two polyglots. Having conversations with each other.
+So we just saw two polyglots. Having conversations with each other.
 
 [00:30:45] Adam:  
 That would so. And whenever I'm asked what a superpower would I choose, flight or invisibility, I always think I'd rather speak every language. To me, that would be the most amazing.
@@ -845,13 +845,13 @@ I'm also glad when the No Man's Land thing happens, and they you know they reall
 Yes,
 
 [00:31:24] Norm:  
-which is the Lord of the Rings.
+Which is the Lord of the Rings.
 
 [00:31:25] Adam:  
 Right. Yeah. Which
 
 [00:31:26] Norm:  
-it plays real well in that scene.
+It plays real well in that scene.
 
 [00:31:28] Adam:  
 It plays in your head.
@@ -860,7 +860,7 @@ It plays in your head.
 It does,
 
 [00:31:30] Adam:  
-and it's like one of my favorite movies in the world. You can count on me. I don't know if you've ever seen it. Laura Linney and Mark Ruffalo.
+And it's like one of my favorite movies in the world. You can count on me. I don't know if you've ever seen it. Laura Linney and Mark Ruffalo.
 
 [00:31:37] Danica:  
 Yeah.
@@ -923,7 +923,7 @@ Harrow.
 Totally, totally eerie and compelling. In World War One,
 
 [00:34:18] Norm:  
-the idea is that as people were disfigured, they would have prosthetics to cover their face.
+The idea is that as people were disfigured, they would have prosthetics to cover their face.
 
 [00:34:22] Adam:  
 But the prosthetics were literally like right out of Vanilla Sky. You would just wear this part of a mask sculpted to look like
@@ -959,7 +959,7 @@ I didn't see that one coming. I understood from the moment they said, " No, only
 the God Killer,"
 
 [00:35:25] Adam:  
-and it didn't bother me. Sometimes the telegraph beats don't bug me, and that one didn't.
+And it didn't bother me. Sometimes the telegraph beats don't bug me, and that one didn't.
 
 [00:35:30] Norm:  
 And it turns out neither of them are Ares, and Ares is
@@ -974,7 +974,7 @@ Yes. Who
 David Thewlis's big breakthrough was the Mike Leigh film * Naked*, which if you haven't seen it is a mind-blowing tour de force of acting. He has been in; he was in the Harry Potter films. He's been in a bunch of stuff. I feel like he falls into my head like Oliver Platt, like an amazing, incredible actor that never quite
 
 [00:35:36] Danica:  
-breaks through.
+Breaks through.
 
 [00:35:36] Adam:  
 Got their big breakthrough but they make everything that they're in better, and they make everyone they're acting opposite better.
@@ -983,13 +983,13 @@ Got their big breakthrough but they make everything that they're in better, and 
 So he's Ares, and he reveals himself after Diana kills Danny Huston's character, who she thinks the general is Ares, and you know it's your classic: the meek man is actually the big
 
 [00:36:18] Danica:  
-misdirection.
+Misdirection.
 
 [00:36:18] Norm:  
 God, yeah, yeah. I think it's. I don't think he was miscast in that role. I think they could have played with that being a facade and have another. And I think it would be okay to have a little bit of stunt casting because the thing that took me out of it was the flashback scenes where he talks about being thrown off of Olympus, and he's like. Naked and buff, but it's still him with a ridiculous
 
 [00:36:40] Danica:  
-mustache.
+Mustache.
 
 [00:36:41] Adam:  
 Oh, I didn't even see I didn't notice that. Look, I mean, the problem was in that fight scene is I wasn't really scared of Ares. I sort of knew. I mean, I know woman. I'm not sure it's because I knew that Wonder Woman's going to survive because the movie begins in the present day in at the Louvre where apparently she works her whole important job on an Android tablet, but I wasn't scared of him. I wasn't frightened of him, and I was frightened of Danny Huston, and I was really frightened of Doctor Poison. So it seemed like I was moving down this ladder.
@@ -998,7 +998,7 @@ Oh, I didn't even see I didn't notice that. Look, I mean, the problem was in tha
 Well, if the theme of the movie seems to be that, as a flashback, she at the end of this this flashback is disillusioned a little bit, right? Like she's less naive about the good the goodness in pure goodness in man,
 
 [00:37:28] Adam:  
-which is and the ambivalence about the goodness of man is a central theme in the DC universe films.
+Which is and the ambivalence about the goodness of man is a central theme in the DC universe films.
 
 [00:37:35] Norm:  
 And her coming back in Batman v Superman is to you know, be a champion again. Like he does, Ares doesn't need to die to you know for this to happen. Like Ares can, it can, he can be scary. Wonder Woman doesn’t need to die for Ares to win.
@@ -1022,7 +1022,7 @@ Yeah.
 And that was a
 
 [00:38:07] Adam:  
-lovely bit. Yeah.
+Lovely bit. Yeah.
 
 [00:38:08] Norm:  
 They're circling each other, and there was in my head there was a perfect opportunity as they're circling each other for them to fade him away.
@@ -1058,7 +1058,7 @@ If Viggo's in the film though, you immediately know that he's going to be the bi
 Well, at the end, that's the reveal. I mean, I'm seeing. At the end, he transforms into and
 
 [00:38:42] Adam:  
-reveals exactly.
+Reveals exactly.
 
 [00:38:43] Danica:  
 Yeah, so sort of like Matt Damon in
@@ -1094,7 +1094,7 @@ Eric Stoltz.
 Eric Stoltz plays another angel. Chris Meloni plays the human. Christopher Walken plays Gabriel, and Viggo Mortensen at like 25 plays the devil, and he is the scariest devil in almost any film except the devil from Constantine, and I can never remember that actor's name. The devil from Constantine is an actor who was in eight millimeter. Is
 
 [00:39:38] Danica:  
-this one we figured out? Was it?
+This one we figured out? Was it?
 
 [00:39:41] Norm:  
 Is it the character actor that's like in Minority Report and? Ah,
@@ -1172,13 +1172,13 @@ Where you get the danger, you get more like you kind of strip away the. I don't 
 Yeah, yeah.
 
 [00:40:22] Danica:  
-that was just meant as meant direction or take his misdirection. You don't buy this guy as Ares.
+That was just meant as meant direction or take his misdirection. You don't buy this guy as Ares.
 
 [00:40:38] Adam:  
 They pull off the Dwight Schutts skin, and it turns out to be
 
 [00:40:41] Danica:  
-not for a second. Even when he's like forming his armor and all that, you it just doesn't work.
+Not for a second. Even when he's like forming his armor and all that, you it just doesn't work.
 
 [00:40:48] Adam:  
 I since the very beginning of my love for action movies, which I bring to the summer of I think 1979 when Raiders came out, and so did I think Moonraker and a million other incredible films. Um, not Moonraker at any rate. The thing is that I understood from like 17 on is that the villains have to scare you, and you they have to be scary in order for you to feel involvement. And Thoth Thoth the German from Raiders is a genuinely terrifying villain. Yes, Rodin, I know you.
@@ -1262,7 +1262,7 @@ It's not. I mean, that's a challenge for writer.
 Look, she also says in Batman v Superman, I've killed things from other worlds before,
 
 [00:44:52] Norm:  
-and I want to see that.
+And I want to see that.
 
 [00:44:53] Adam:  
 So they have a setup. Ares is from like the gods are from Earth or of Earth, let's say. I feel like there's room to go out into the literal Marvel DC universe.
@@ -1274,7 +1274,7 @@ A little wiggle room.
 Yeah.
 
 [00:45:07] Danica:  
-just in case they want to use it.
+Just in case they want to use it.
 
 [00:45:08] Adam:  
 So yeah, maybe Thanos. Who knows?
@@ -1319,7 +1319,7 @@ I saw it at the Alamo Drafthouse with my family.
 Oh, for the first time
 
 [00:45:57] Adam:  
-in San Francisco. Yeah.
+In San Francisco. Yeah.
 
 [00:46:02] Danica:  
 Really? I love the Alamo Drafthouse. We've sort of created a policy where we're not going to go see a movie for the first time there, just because it can be very interrupty.

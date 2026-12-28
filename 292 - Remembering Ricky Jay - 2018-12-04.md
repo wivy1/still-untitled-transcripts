@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:44] Jeremy:  
-and I'm Jeremy.
+And I'm Jeremy.
 
 [00:00:45] Adam:  
 Hey, Jeremy Williams.
@@ -20,7 +20,7 @@ Hey, Jeremy Williams.
 Hey,
 
 [00:00:47] Norm:  
-out of order. Anytime you listen to the podcast and it starts off with not Will, you realize it's going to be a special guest.
+Out of order. Anytime you listen to the podcast and it starts off with not Will, you realize it's going to be a special guest.
 
 [00:00:53] Adam:  
 I'm in a different territory. Well, I guess if you're watching, you already know, but when you're listening, it's like a surprise.
@@ -71,10 +71,10 @@ And you’re not going to Randomly throw up on me or
 Yeah,
 
 [00:01:36] Norm:  
-and you can hold your head up. Your neck is strong. Oh, be more like your sister. [unclear: Avery / Yeah]
+And you can hold your head up. Your neck is strong. Oh, be more like your sister. [unclear: Avery / Yeah]
 
 [00:01:41] Jeremy:  
-cats are even more self-sufficient though. Like if you have a dog, you still have to walk it, but cats you can forget about.
+Cats are even more self-sufficient though. Like if you have a dog, you still have to walk it, but cats you can forget about.
 
 [00:01:48] Adam:  
 Yeah. All you have to do is occasionally check their butthole.
@@ -89,7 +89,7 @@ Well, I mean, cats are just going to show it to you for checking. That’s what 
 Don't make it angry. Every chore relative to raising  keeping a child alive
 
 [00:02:01] Adam:  
-becomes trivial.
+Becomes trivial.
 
 [00:02:02] Norm:  
 Becomes something you look forward to doing.
@@ -125,7 +125,7 @@ This is when I was at Industrial Light and Magic. A whole bunch of us, Dave Fogl
 And today, with text messaging and FaceTime, you can't. You can't not pick up those and.
 
 [00:03:09] Adam:  
-oh well yeah I mean of course not of course it's a partnership you know I back when my boys were really young I would I was working at ILM full time commuting from here in the Mission and when I got home at 6 p.m. I took over the boys until 5 a.m. the next morning I did all the feedings and all the changings for that that was my gig and again the boys were pretty easy sleepers pretty early on they slept like in five or six hour spurts
+Oh well yeah I mean of course not of course it's a partnership you know I back when my boys were really young I would I was working at ILM full time commuting from here in the Mission and when I got home at 6 p.m. I took over the boys until 5 a.m. the next morning I did all the feedings and all the changings for that that was my gig and again the boys were pretty easy sleepers pretty early on they slept like in five or six hour spurts
 
 [00:03:35] Unknown, possibly Norm or Jeremy:  
 Wow.
@@ -134,10 +134,10 @@ Wow.
 So that wasn't that bad they were they didn't walk until they were 16 months that was the best like you having them stay put it's incredible this is the joke I made to Kishore the moment they can walk it's like the Cambrian explosion and all hell breaks loose
 
 [00:03:51] Jeremy:  
-have you guys decided who is going to hold the rules and lay down the law in your household yet
+Have you guys decided who is going to hold the rules and lay down the law in your household yet
 
 [00:03:56] Adam:  
-or is that an organic thing that's already known
+Or is that an organic thing that's already known
 
 [00:03:58] Norm:  
 That's going to be a partnership
@@ -194,7 +194,7 @@ Oh, that's awesome!
 Yeah,
 
 [00:05:42] Jeremy:  
-they have a Bluetooth device in there?
+They have a Bluetooth device in there?
 
 [00:05:43] Adam:  
 Yep, and apparently it's strong enough that I don't need to. [unclear: Used to be / It used to be] the Bluetooth was not strong enough, and you had to wear like a necklace around your neck with a radio in it
@@ -296,7 +296,7 @@ Yeah, I mean, he's doing the Bourne thing on Amazon, right?
 Right. Yeah,
 
 [00:08:07] Adam:  
-not the Bourne thing.
+Not the Bourne thing.
 
 [00:08:08] Norm:  
 Jack Jack Ryan.
@@ -311,7 +311,7 @@ I had someone tell me, oh, there's a Jack Reacher television show, and I was lik
 They're planning on doing-
 
 [00:08:17] Adam:  
-different franchise.
+Different franchise.
 
 [00:08:18] Norm:  
 Jack Reacher has a television show now.
@@ -344,7 +344,7 @@ Yeah.
 Oh my God! I really should have known that those two were linked. That is awesome,
 
 [00:08:55] Norm:  
-but isn’t Jack Reacher?
+But isn’t Jack Reacher?
 
 [00:08:55] Adam:  
 [unclear: So / That’s a / The] Way of the Gun has one of my favorite movie quotes in the world, in which James Caan says, " $15 million - that's not money. Money's what you get out of the ATM machine. $15 million is a motive with a universal adapter on it."
@@ -374,7 +374,7 @@ That's like a basketball player.
 He’s but he’s like 250, so he’s a lanky, muscular. Version of that. He's not necessarily traditionally handsome, but rugged and good-looking in a way that the ladies in the books clearly like. His romances in the books are for the largest part age-appropriate and usually [unclear: it’s very quite quite pure. Like he he / it’s very quite quite like. He he] hooks up with people who you like as characters. They're never just stand-ins or some sort of reward for getting the bad guy. I appreciate the romantic entanglements of Jack Reacher. There's a couple of novels where he sleeps with the girls way too young and they're creepy. But besides that,
 
 [00:10:31] Norm:  
-but isn't one of the appeals of the book is the way the he problem solves and how every action is dissected?
+But isn't one of the appeals of the book is the way the he problem solves and how every action is dissected?
 
 [00:10:37] Adam:  
 You get to see.
@@ -407,7 +407,7 @@ I want to talk about I know I want to talk about Ricky Jay because
 Ricky Jay, fuck, yeah.
 
 [00:11:42] Norm:  
-since we recorded last time, Ricky Jay the magician he was he wore so many hats.
+Since we recorded last time, Ricky Jay the magician he was he wore so many hats.
 
 [00:11:50] Adam:  
 He's a historian, a magician, an Actor, a raconteur, a guardian of the Church of Magic. I mean Ricky Jay was really important culturally.
@@ -419,16 +419,16 @@ The only thing I ever knew him for was from Boogie Nights. That's how I knew him
 Yeah,
 
 [00:12:15] Jeremy:  
-but I never knew that until watching that.
+But I never knew that until watching that.
 
 [00:12:16] Unknown speaker (Jeremy or Adam):  
 When
 
 [00:12:16] Adam:  
-he’s in all the David Mamet films, he’s
+He’s in all the David Mamet films, he’s
 
 [00:12:19] Jeremy:  
-is that true?
+Is that true?
 
 [00:12:19] Adam:  
 Oh yeah, he's in most of the David Mamet films. Absolutely, he's part of that troupe. He's in yeah, Ricky Jay is wonderful.
@@ -458,7 +458,7 @@ But before he started cutting watermelons, he's just throwing them out into the 
 Oh, that's amazing.
 
 [00:13:01] Adam:  
-that they've placed to do that, and the whole audience's heart leaps out of their chests for a second. And then he was cutting cigarettes out of people's mouths and embedding cards into watermelons.
+That they've placed to do that, and the whole audience's heart leaps out of their chests for a second. And then he was cutting cigarettes out of people's mouths and embedding cards into watermelons.
 
 [00:13:12] Jeremy:  
 How much of that was an illusion?
@@ -479,7 +479,7 @@ There's the boogie nights tie-in.
 That's totally, and so I said we have to bring Ricky Jay in to help us with cards as weapons. And I knew someone who knew his assistant, and I got him on the phone, and I convinced him to come on down to come on up to MythBusters. And so he participated. He showed me how to throw cards. We had a showdown where we threw cards at each other, and he killed me. It was a fantastic like fantasy camp day for me to get to play with him. And I also met one of his prime collaborators, my very good friend and director of Brain Candy, Michael Weber. Yeah. And Michael came up with Ricky at that point. The two of them have done had done a huge amount of problem solving and practical illusions for Hollywood. For instance, it's Ricky Jay and Michael Weber that made Gary Sinise's legs disappear for Forrest Gump
 
 [00:14:44] Norm:  
-because they founded the company to do just that, right? The creative was that before CG was a big thing.
+Because they founded the company to do just that, right? The creative was that before CG was a big thing.
 
 [00:14:49] Adam:  
 Exactly, and that was mostly a practical effect because CG was expensive. And they came up with a way to do it that didn't. I've still never asked them how they. I've still never asked Michael how they did it, but they did it in a way that was practical that didn't cause Sinise to lose all circulation to his legs. So Sinise's, sorry, excuse me, Ricky Jay did collaboration with Robert Zemeckis and tons of other directors for stuff exactly like this.
@@ -536,7 +536,7 @@ I think there was a 2013 documentary about him. It might be on Netflix. I'm not 
 Really,
 
 [00:16:37] Norm:  
-if you once want to know about his  story.
+If you once want to know about his  story.
 
 [00:16:38] Adam:  
 And then there's a there's an early '80s there's sorry there's a '90s HBO documentary of a stage show he did called Ricky Jay and His 52 Assistants, which is absolutely worth watching. I mean, the thing that he would do with his card magic, he really appreci-. You know. Ricky Jay, one of his mentors was Dai Vernon, this really important 20th century magician who really advocated a naturalistic style, not a David Copperfield kind of whoa things are happening, but much more of a you know learned from [unclear: card cheats]. So you know these are the magicians that are like you don't move a coin from one hand to the other. Nobody nobody does that. You do the natural things, the things that don't draw your attention, and so that people like Derek DelGaudio, who's also are adepts of that style. When you watch them do stuff, it's twice as mysterious because it just feels you don't see any flourishes of cards like you know doing incredible things. You're just watching the impossible happen by what seems like someone just naturally shuffling cards,
@@ -545,7 +545,7 @@ And then there's a there's an early '80s there's sorry there's a '90s HBO docume
 Right? Which took 10,000 hours of practice,
 
 [00:17:42] Adam:  
-precisely. And Ricky Jay and his 52 assistants is that kind of magic interspersed with just the best storytelling about the history of magic. He's an incredible raconteur. He was an incredible raconteur. There's a somebody online who tweets as God,
+Precisely. And Ricky Jay and his 52 assistants is that kind of magic interspersed with just the best storytelling about the history of magic. He's an incredible raconteur. He was an incredible raconteur. There's a somebody online who tweets as God,
 
 [00:17:57] Norm, possibly Jeremy:  
 Yes.
@@ -626,7 +626,7 @@ No, no, no. The sticker is its own chip with its own coil inside, and it gets a 
 Okay,
 
 [00:21:28] Jeremy:  
-whatever, like your Arduino.
+Whatever, like your Arduino.
 
 [00:21:32] Norm:  
 No direct connection.
@@ -641,13 +641,13 @@ Amazing.
 Super. I mean, it's super cool, and all these things People have been messing around with this for five, six years now in the maker community. But I just finally got into it because of this project. I'm working on another project with Mike Mika over at Other Ocean. Where we're driving tanks around over the internet, and we want
 
 [00:21:55] Unknown speaker (Jeremy or Norm or Adam):  
-like you do,
+Like you do,
 
 [00:21:55] Jeremy:  
 like one does, and you drive the tank over a pad, and you want it to respond to that, maybe it gets a charge or a weapon or power up. So that's what we're using NFC for. But super cool, and it reminded me, Adam, of the Star Trek chair and the cards that you insert into the side. You had this beautiful analog solution to that, where you had three
 
 [00:22:16] Adam:  
-reed switches
+Reed switches
 
 [00:22:16] Jeremy:  
 Reed switches in there, which are basically like little magnetically pulled switches.
@@ -698,7 +698,7 @@ I think that the way they built this, it might have been a much bigger coil in t
 Oh my gosh.
 
 [00:23:54] Adam:  
-that kind of thing. Like they pointed the radio at it. Wow. But I'm not. Positive about that.
+That kind of thing. Like they pointed the radio at it. Wow. But I'm not. Positive about that.
 
 [00:23:59] Jeremy:  
 That's cool.
@@ -746,13 +746,13 @@ So people like Jeff Koons and Banksy and the auction houses that deal in that ar
 Right
 
 [00:24:46] Norm:  
-at you know $5 million.
+At you know $5 million.
 
 [00:24:48] Unknown speaker:  
 The market will bear,
 
 [00:24:48] Norm:  
-and it is the whole documentary plays like a Christopher Guest mockumentary, but it's real.
+And it is the whole documentary plays like a Christopher Guest mockumentary, but it's real.
 
 [00:24:56] Adam:  
 Wow.
@@ -761,7 +761,7 @@ Wow.
 Because it's absurd. Because you can't, no one watching this could relate. To these people who are
 
 [00:25:01] Adam:  
-spending $3 million, $5 million, $10 million, Yes.
+Spending $3 million, $5 million, $10 million, Yes.
 
 [00:25:03] Norm:  
 And the people hawking and the artists who think their work is worth that much, I mean, there's this one plot point I'll talk about in which one of the auctioneers talks, or one of the Sotheby's people says that around Central Park there's high rises, and in these apartment buildings they know for sure that on certain floors there are multiple floors with exact same piece of artwork, like a limited run on the exact same wall$5 million, $10 million each on each floor, because that's what these people barter in. Like, it's what my neighbor has three stories below me because I am in a $50 million apartment building. Well, I got to have that same vase or the same painting.
@@ -770,7 +770,7 @@ And the people hawking and the artists who think their work is worth that much, 
 Seriously,
 
 [00:25:41] Norm:  
-so they all buy the same thing and put it on the same wall, because that's the world they live in.
+So they all buy the same thing and put it on the same wall, because that's the world they live in.
 
 [00:25:47] Adam:  
 That is far out, and I have.
@@ -788,7 +788,7 @@ So rich people buy paintings like teenagers buy sneakers.
 Yes,
 
 [00:25:55] Adam:  
-is that what you're saying?
+Is that what you're saying?
 
 [00:25:56] Norm:  
 Yes, yeah. It's all about the hype, right? It's all about the drops and the hype and scarcity
@@ -818,10 +818,10 @@ Yeah, there you go. I'm dropping it. It’s a Blade Runner prop, and you might h
 Yeah, I think that's enough information. People can suss that out based on that, but it’s worth the wait. Definitely worth the wait. One other recommendation, and it's for you guys in the room too. I was doing. We're watching a lot of Netflix now because baby, and I actually found some on Netflix just randomly selecting something that ended up being amazing. It's and kind of passed by. Came out last year. It's called Five Came Back, and it's a Steven Spielberg produced three episode documentary series about the five film directors in Hollywood who went to film World War II. Oh, wow. So it’s about John Ford, John Huston, George Stevens, Frank Capra, and William Wyler, who in the '20s and '30s were pioneers in Hollywood. [unclear: ∅ / Yeah] Some of them had already made you know Maltese Falcon [unclear: and and and / Yeah, yeah, and] won Academy Awards, and their decision to pause their careers and support the war effort by filming World War II. So it builds up and culminates, and this is all history. So the footage you see on D Day and the Battle of Midway are filmed by these. These directors and how they brought their directorial sensibilities to telling the story of war,
 
 [00:28:08] Unknown speaker (Adam or Jeremy):  
-incredible,
+Incredible,
 
 [00:28:09] Norm:  
-and what how it changed them when they came back. The movies they made afterward.
+And what how it changed them when they came back. The movies they made afterward.
 
 [00:28:12] Jeremy:  
 Did it talk about how it changed public opinion?
@@ -839,7 +839,7 @@ Totally, no, absolutely.
 Peter Jackson's World War One restored footage film,
 
 [00:28:26] Norm:  
-and it's about directors who are maybe they're more humanist directors, like they focus more on people and less on the action, or some that focus more on the action because that's what they knew. And this documentary is actually told through Meryl Streep narrates it, but it's told through the perspectives of five modern directors, including Guillermo, 
+And it's about directors who are maybe they're more humanist directors, like they focus more on people and less on the action, or some that focus more on the action because that's what they knew. And this documentary is actually told through Meryl Streep narrates it, but it's told through the perspectives of five modern directors, including Guillermo, 
 
 [00:28:26] Adam:  
 [unclear: ∅ / Oh].
@@ -857,7 +857,7 @@ He's lost 10%.
 Yeah, 10 feet. You can see it. Yeah,
 
 [00:28:58] Jeremy:  
-but still, that's like 100%, but more than I have.
+But still, that's like 100%, but more than I have.
 
 [00:29:00] Adam:  
 I did. I just a shameless plug. I want to point out that we have some brand new products, for sale for the holidays on AdamSavage.com, where we've released some wide mouth pouches that you can buy in a set, a large and a small. I don't go anywhere without these in my bag. Been developing this with Marcos for several months, and the pouches. Yeah, I'm really psyched about this. And we have a EDC one, EDC twos now. The smaller EDC bag in black, and black on black, and black with a gray interior. So if you're interested in some of those things, go check it out at AdamSavage.com. And shameless plug.
@@ -896,7 +896,7 @@ There are a lot.
 I’ve got space gloves. I've got yeah, I've got early gauntlets that I made when I was. 25. Yeah,
 
 [00:31:02] Norm:  
-sounds like a future-tested video.
+Sounds like a future-tested video.
 
 [00:31:04] Adam:  
 The high functioning, the adventures of the high-functioning hoarder continue.

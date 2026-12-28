@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:42] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:42] Will:  
 Hey guys.
@@ -98,7 +98,7 @@ And then I was hanging out with all the technologists at the Mars conference, an
 Uh huh.
 
 [00:01:53] Adam:  
-and I was working playing with it in my hotel room, and I found it to be impressive and.
+And I was working playing with it in my hotel room, and I found it to be impressive and.
 
 [00:02:00] Norm:  
 Put it in your Faraday cage.
@@ -212,10 +212,10 @@ She sings songs that are designed to make people excited about buying things fro
 Really
 
 [00:04:53] Will:  
-it's a
+It's a
 
 [00:04:55] Adam:  
-happy birthday stretch Armstrong. Now only 16.99.
+Happy birthday stretch Armstrong. Now only 16.99.
 
 [00:04:59] Norm:  
 Two day shipping.
@@ -248,7 +248,7 @@ But no, okay. So there was this back when my kids were like four years old. They
 Yeah,
 
 [00:05:42] Adam:  
-and the CD has three songs on it, and they're terrible songs.
+And the CD has three songs on it, and they're terrible songs.
 
 [00:05:48] Will:  
 You mean like you've got a friend in me? Sorry, Randy.
@@ -263,7 +263,7 @@ So here's the mistake that you made when your children couldn't read.
 Yeah,
 
 [00:06:15] Will:  
-once you introduce that to your like, we had a rule in our house when our daughter was young that like toys that made noise weren't allowed in the house until we heard what they sounded like, not in her presence.
+Once you introduce that to your like, we had a rule in our house when our daughter was young that like toys that made noise weren't allowed in the house until we heard what they sounded like, not in her presence.
 
 [00:06:26] Adam:  
 Yeah, yeah,
@@ -275,7 +275,7 @@ because like she had some toys that could have made noise, and she's like, " Wha
 Yeah,
 
 [00:06:38] Will:  
-that my wife's like, look, like if I had this in the house, I'm going to need Xanax or something because it's going to make me completely bonkers.
+That my wife's like, look, like if I had this in the house, I'm going to need Xanax or something because it's going to make me completely bonkers.
 
 [00:06:44] Adam:  
 So this Buzz Lightyear song was really unique because it was about how Buzz is like a sports guy and he's game. He is game. Except that the lyrics were " I am game, I am game, I am game," and it was like, wow. And you just think there were meetings about this, and people were like, " Yeah, let's hire the songwriter."
@@ -317,7 +317,7 @@ Ah, like the soundtrack to Spirited Away is so amazing.
 Spirited Away,
 
 [00:07:35] Adam:  
-regular Totoro, yeah,
+Regular Totoro, yeah,
 
 [00:07:37] Will:  
 Inside Out. Like all the Giacchino to Pixar soundtracks are great. Just, just don't let them know that there's any. Yeah, don't let them know there's any music that exists outside of film. Like when my daughter heard the new Jack White album, she's like, " Dad, what movie is this from?"
@@ -341,10 +341,10 @@ I'm looking across the cave, and I see these signs.
 Oh, yes,
 
 [00:08:03] Norm:  
-and they're new. I think these
+And they're new. I think these
 
 [00:08:05] Adam:  
-some of my freehand typography.
+Some of my freehand typography.
 
 [00:08:07] Will:  
 Mythbusters, Sears Center Arena, November 10th, 2012. That doesn't seem new.
@@ -401,7 +401,7 @@ Yeah.
 Look, I thought that Emma Gonzalez's speech, where she and look, I appreciate that some of you are getting pissed off that we're talking about this, but that's
 
 [00:09:01] Will:  
-like and unsubscribe.
+Like and unsubscribe.
 
 [00:09:02] Adam:  
 What it's gonna be. Emma Gonzalez is standing up there for six minutes and 20 seconds in total silence
@@ -410,7 +410,7 @@ What it's gonna be. Emma Gonzalez is standing up there for six minutes and 20 se
 Yeah.
 
 [00:09:09] Adam:  
-was a masterpiece of rhetorical genius, and it was a really moving, moving thing that all those guys.
+Was a masterpiece of rhetorical genius, and it was a really moving, moving thing that all those guys.
 
 [00:09:16] Norm:  
 I love that. That's how it was reported, and then she came out and said it was actually much shorter than that, but it felt long, didn't it?
@@ -470,7 +470,7 @@ WonderCon was good. It's run by the same people who do San Diego Comic Con, and 
 Your kickoff of con season,
 
 [00:09:56] Norm:  
-and I love conventions less so for the show floor these days and what's on the floor, and more for just seeing people and seeing people that you know,
+And I love conventions less so for the show floor these days and what's on the floor, and more for just seeing people and seeing people that you know,
 
 [00:10:09] Adam:  
 People that you like, people that you admire
@@ -515,7 +515,7 @@ And it was the first time I was able to purchase one of the. What are these? The
 Well, one
 
 [00:12:45] Adam:  
-that was awesome.
+That was awesome.
 
 [00:12:46] Norm:  
 That feeling of belong somewhere is less scarce these days because of internet communities and because there are these cons almost every other weekend.
@@ -548,7 +548,7 @@ Would you like to know more?
 Subscribe to my newsletter, millennialpreferences dot net. No, it's yeah. Anyway,
 
 [00:13:37] Norm:  
-and all of that really seems the pulse. Pop culture and the outsider status of pop culture of nerd culture, for lack of a better phrase, bleeding into pop culture seems to have culminated this weekend with the release of the movie Ready Player One.
+And all of that really seems the pulse. Pop culture and the outsider status of pop culture of nerd culture, for lack of a better phrase, bleeding into pop culture seems to have culminated this weekend with the release of the movie Ready Player One.
 
 [00:13:53] Will:  
 That was a really nice segue.
@@ -557,7 +557,7 @@ That was a really nice segue.
 I saw it last night. Yeah, wow,
 
 [00:13:56] Will:  
-exceptional.
+Exceptional.
 
 [00:13:57] Norm:  
 Yeah, I don't want to. I am actually not allowed to review the film for Kishore and Jeremy because they're watching it on Friday, and so I am on an embargo.
@@ -590,7 +590,7 @@ So you have to go see it. I wasn't planning on going to see it.
 I think you should watch it. I mean, I think what did someone say? It's Spielberg has not made a popcorn movie like this since maybe the Crystal Skull. What's that movie? Right, the Indiana quote-unquote Indiana Jones movie
 
 [00:14:40] Will:  
-that popped up on Hulu last night for me, and it said for people who like sci-fi.
+That popped up on Hulu last night for me, and it said for people who like sci-fi.
 
 [00:14:44] Adam:  
 I'll take your word for it.
@@ -611,10 +611,10 @@ Yeah.
 So,
 
 [00:15:04] Adam:  
-except for Star Wars, apparently,
+Except for Star Wars, apparently,
 
 [00:15:07] Norm:  
-rights are tough. Yeah.
+Rights are tough. Yeah.
 
 [00:15:11] Will:  
 Who made the movies? 20th Century Fox.
@@ -671,13 +671,13 @@ Correct me if I'm wrong. The Star Child that we saw at the Stanley Kubrick exhib
 I believe that was. Wow. Wow. That's the actual one. You can see the eye mechanics in there, so the eyes did move in the shot slightly. So I want to work with Jeremy to put in a little circuit that. Makes the eyes move,
 
 [00:16:35] Norm:  
-and when you're talking about eye mechs, this isn't the first eye mechs you've made.
+And when you're talking about eye mechs, this isn't the first eye mechs you've made.
 
 [00:16:38] Adam:  
 No,
 
 [00:16:38] Norm:  
-eyes move in parallel. Oh, they move not independent of each other.
+Eyes move in parallel. Oh, they move not independent of each other.
 
 [00:16:42] Adam:  
 Star Child was actually kind of interesting because yes, they move in parallel with each other, but the Star Child, his eyes aren't perfect. Like they don't point perfectly in the right direction, and it's slightly disconcerting, and that seems to be by design.
@@ -692,7 +692,7 @@ Oh, right. Yeah, I'd forgotten about that.
 Yeah,
 
 [00:17:03] Norm:  
-eye mechs are like the universal icon, the totem for animatronics.
+Eye mechs are like the universal icon, the totem for animatronics.
 
 [00:17:07] Adam:  
 Is it really?
@@ -716,7 +716,7 @@ Mm hmm.
 Only the first. 15 minutes,
 
 [00:17:39] Norm:  
-which is all you need to watch, really.
+Which is all you need to watch, really.
 
 [00:17:40] Will:  
 You got the gist, probably.
@@ -731,7 +731,7 @@ That cold open is really strong, and then the whole rest of the movie fails to d
 Wow, okay.
 
 [00:17:49] Will:  
-gorgeous! It's like I'm really glad that he still gets to make movies. If that makes like, I didn't like the movie, but I'm really glad that that movie exists. How's that?
+Gorgeous! It's like I'm really glad that he still gets to make movies. If that makes like, I didn't like the movie, but I'm really glad that that movie exists. How's that?
 
 [00:17:59] Adam:  
 You know, I think we've talked about this before. I think what is the last Wachowski?
@@ -782,7 +782,7 @@ I mean, well, it's kind of what started with Ang Lee with Crouching Tiger, Hidde
 That was not in English,
 
 [00:19:42] Will:  
-and it was not in English. Yeah, yeah, and it was lovely, and it made a lot of money.
+And it was not in English. Yeah, yeah, and it was lovely, and it made a lot of money.
 
 [00:19:46] Adam:  
 And by the way, the dubbed version of * Crouching Tiger* is phenomenally well dubbed.
@@ -806,7 +806,7 @@ I know.
 More robots. It's
 
 [00:20:05] Norm:  
-more robots. It's more robots and monsters.
+More robots. It's more robots and monsters.
 
 [00:20:07] Will:  
 Look,
@@ -815,7 +815,7 @@ Look,
 Yeah,
 
 [00:20:07] Will:  
-as long as something the size of a building punches something else the size of a building, I'm going to walk away satisfied.
+As long as something the size of a building punches something else the size of a building, I'm going to walk away satisfied.
 
 [00:20:14] Adam:  
 All right, we didn't mean to get pedantic on you, but that is kind of our bailiwick.
@@ -866,13 +866,13 @@ Oh, you'll be the one on the backpack.
 Yeah,
 
 [00:20:40] Norm:  
-you'll be riding a Chewie. That'd be cool.
+You'll be riding a Chewie. That'd be cool.
 
 [00:20:43] Will:  
 Norm's Chewie, you're a C3PO, it's perfect,
 
 [00:20:45] Norm:  
-back breaking for everyone.
+Back breaking for everyone.
 
 [00:20:47] Will:  
 Oh man. Oh, I just had an idea. Okay, never mind.
@@ -890,7 +890,7 @@ So, hope to see you there. And Maker Faire is like
 Maker Faire
 
 [00:20:52] Norm:  
-is a month and a half away.
+Is a month and a half away.
 
 [00:20:53] Adam:  
 Yeah, be there on that Sunday, giving my standard Sunday talk. I am looking forward to it.
@@ -902,7 +902,7 @@ Cool. Excellent. There's good stuff this year. They're doing new sections. If yo
 Yeah,
 
 [00:21:08] Will:  
-it's going to be very cool.
+It's going to be very cool.
 
 [00:21:10] Norm:  
 Then how about you and I out there in the audience? We'll talk about Ready Player One in the comments. We'll chat in the comments. We'll see you there.
@@ -914,7 +914,7 @@ Okay, cool.
 All right,
 
 [00:21:17] Will:  
-guys.
+Guys.
 
 [00:21:17] Adam:  
 Bye, everybody. Talk to you next week.

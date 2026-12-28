@@ -11,13 +11,13 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Adam:  
 Hello, hello,
 
 [00:00:08] Will:  
-gentlemen.
+Gentlemen.
 
 [00:00:08] Norm:  
 Hello.
@@ -47,7 +47,7 @@ Exactly.
 [unclear: I’ve / I have the same thing].
 
 [00:00:21] Adam:  
-spent the last couple of days in pre-production on the next show I'm working on for Science Channel. The production team is amazing. I love the people that I'm working with. We've just been we've just spent like seven and a half solid hours bandying back and forth a bunch of episodic plans and stuff, and it's really exciting. This is just a tease because I can't give out much information at this point, but we're going to have a really really fun shoot.
+Spent the last couple of days in pre-production on the next show I'm working on for Science Channel. The production team is amazing. I love the people that I'm working with. We've just been we've just spent like seven and a half solid hours bandying back and forth a bunch of episodic plans and stuff, and it's really exciting. This is just a tease because I can't give out much information at this point, but we're going to have a really really fun shoot.
 
 [00:00:50] Norm:  
 But this gives you the sense of that mental state you're in that people never get to see. They think that making a TV show is all fun and games, showing up and you know blowing things up, but it's a lot of if it just lives in your head.
@@ -59,7 +59,7 @@ Well, and there's a respect for what it's there's trying to be respectful of wha
 I mean, but it always starts in the room with a few people sitting around talking about what the idea is for
 
 [00:02:06] Adam:  
-several weeks, usually.
+Several weeks, usually.
 
 [00:02:07] Will:  
 Yeah, and then I don't. I assume you on real television you don't do this, but one of the things that always blew me away about the way Joey works is that when he's shooting, he's cutting that video in his head as he's shooting.
@@ -68,13 +68,13 @@ Yeah, and then I don't. I assume you on real television you don't do this, but o
 Well, Joey, so Joey just like the lead MythBusters cameraman Scott Sorensen, who's a friend of ours and has worked with us on several things,
 
 [00:02:27] Will:  
-love Scott.
+Love Scott.
 
 [00:02:29] Adam:  
 They are the most importantly dangerous kind of cameraman, camera people, because they're editors and producers as well as being camera people. And unfortunately, reality television is rife with a lot of camera people who are excellent at their jobs, but their jobs are usually to button on at the beginning of the day and button off at the end and cover everything that happens in the middle. And the kind of storytelling that we like to do, it benefits so much from a Joey or a Scott who thinks like an editor and cuts. So that every shot has something moving in it as a rhythm that can be used for cutting,
 
 [00:03:04] Will:  
-purposeful. And even more importantly, like they're paying attention to what's going on around them enough so that if something amazing is, if they if they get the sense, if Joey gets the sense that something amazing is going to happen, he's aware of what's going on around him enough that he gets set up to get that shot when it happens, and that's super rare.
+Purposeful. And even more importantly, like they're paying attention to what's going on around them enough so that if something amazing is, if they if they get the sense, if Joey gets the sense that something amazing is going to happen, he's aware of what's going on around him enough that he gets set up to get that shot when it happens, and that's super rare.
 
 [00:03:21] Adam:  
 And then once you have that thing, you have to make sure that you've covered around it so that when you put that episode into your video, it is surrounded by narrative that helps it make sense. Like that that's non trivial.
@@ -86,7 +86,7 @@ I always think of it as a building a puzzle, like except you're also making the 
 Right,
 
 [00:03:33] Norm:  
-or are you making all And as you're piecing it together at the end, you may find out you're missing the pieces.
+Or are you making all And as you're piecing it together at the end, you may find out you're missing the pieces.
 
 [00:04:02] Will:  
 When you don't find
@@ -110,7 +110,7 @@ The video is on the site. You should go check it.
 Yeah, it's really worth seeing because it's a level of narrative storytelling that I think you indulged in, and I don't mean indulge in any bad sense. I mean in a really deeply important and awesome sense that connected me to your experience in a way that I found invigorating. And I was just this morning showing somebody Joey's cut of his trip where he cuts to himself narrating. Which, by the way, is one of my pet peeves of YouTube is people filming themselves narrating, and yet Joey made it work, and I was like, " How did you do that? What magic have you wrought?" So, again, like both of you, after doing your jobs and cutting together what you wanted to get from that trip, found a completely new story each of you to tell from your own vantage point,
 
 [00:05:14] Norm:  
-and wanted to do it, and wish we could start at the beginning immediately after we finished.
+And wanted to do it, and wish we could start at the beginning immediately after we finished.
 
 [00:05:19] Adam:  
 Oh, really?
@@ -140,7 +140,7 @@ Oh no.
 Yeah, so we'll finish it on Thursday, which is fine. But I like I screwed it up badly, and I
 
 [00:05:51] Will:  
-like Leatherman sleeve badly, or worse?
+Like Leatherman sleeve badly, or worse?
 
 [00:05:53] Adam:  
 I had to bend this specific piece of aluminum. And I'd bought a specific piece of aluminum, and in order to make sure, so I'm doing both long, wide arch bends, but I'm also doing hard right angle bends. And this piece fits into - this is a bit of a tease. I'm sorry.
@@ -182,7 +182,7 @@ Very long day.
 But yeah I was pissed at the end of that day, and I was like it's I was just mad at myself. I wasn't shitty with anybody else. I mean, it's
 
 [00:07:45] Will:  
-frustrating.
+Frustrating.
 
 [00:07:45] Adam:  
 Yeah, it was frustrating. I didn't want this not to work, but
@@ -218,7 +218,7 @@ When you have get it done itis,
 Yeah,
 
 [00:09:58] Adam:  
-and you want to achieve a thing by a time, yeah, that sucks.
+And you want to achieve a thing by a time, yeah, that sucks.
 
 [00:10:05] Will:  
 And like when I come home, I mean when I say come home, I mean walk across the hall from my office to the kitchen to see Gina. She will look at me and be like, " Look, you need to go out and mow the lawn or something." And it's just that act of doing something like so that I feel like I did something productive that day.
@@ -227,7 +227,7 @@ And like when I come home, I mean when I say come home, I mean walk across the h
 Yeah,
 
 [00:10:05] Will:  
-helps.
+Helps.
 
 [00:10:22] Norm:  
 Well, also it's changing the scope of what your world is because in the moment if you're spending x number of hours on a thing that is your world. That's the sphere of your world is very small. You take a step back and you go for a walk and you take your dog out. The world becomes the size it is, and you realize it's kind of okay.
@@ -263,19 +263,19 @@ Thanks for showing up. We'll see you later.
 Yeah. And the fact is, everyone everyone
 
 [00:12:48] Will:  
-it's pretty universal
+It's pretty universal
 
 [00:12:49] Adam:  
-suffers from [cut off].
+Suffers from [cut off].
 
 [00:12:50] Will:  
 I mean, if you don't have it, you're probably a little bit of a narcissist, and we see how that works
 
 [00:12:50] Adam:  
-a little bit,
+A little bit,
 
 [00:12:56] Will:  
-a little bit.
+A little bit.
 
 [00:12:56] Adam:  
 I don't trust people that don't feel like a fraud.
@@ -290,7 +290,7 @@ Yeah. So, speaking on that front, there's a talk which I've been meaning to for 
 It's one of the when I so
 
 [00:14:36] Adam:  
-she said that she laid out this beautiful talk, and I want to link to put on
+She said that she laid out this beautiful talk, and I want to link to put on
 
 [00:14:36] Will:  
 Yeah, yeah. the site. I'd love to watch that. When I started at Ars Technica a long time ago, I was working for a bunch of people who went to Harvard Divinity School, and their stated goal when we started that website was, " Hey, we don't want to ever publish a mistake, right? " And it's the web, right? It's the web in like 1998, so you could edit pages.
@@ -299,10 +299,10 @@ Yeah, yeah. the site. I'd love to watch that. When I started at Ars Technica a l
 Yeah,
 
 [00:14:40] Will:  
-nobody would ever have known back then because it was pre Google Cache,
+Nobody would ever have known back then because it was pre Google Cache,
 
 [00:15:06] Adam:  
-pre way back.
+Pre way back.
 
 [00:15:07] Will:  
 Yeah, and but the goal was, look, we want to spend enough time on everything that we rigorously get. Everything right, and as a result, they're the site that I know from that era that still exists in the form and is has flourished and grown and like they that happened because they got people with a diverse set of backgrounds right. It started out as a bunch of white kids who went to Harvard Divinity School, and then they brought in people from different areas and they hired one of their first hires was a woman, and it was like she was I think the only person I knew working in Enthusiast Press at that time that that was a woman, and like it makes everything gets better.
@@ -356,7 +356,7 @@ What part of your brain did satisfy the most? Was it the Sergeant Pepper's? Beat
 the orchestra warmed everybody up. The opening act was a 90-piece orchestra playing a bunch of John Williams' scores. So we got a little bit of that in there, like we got the Imperial March in a hall, which I don't think I'd ever actually heard live before, which is a kind of different experience. I you know look, the lyrics are clever. It's I always enjoy watching an orchestra. Like it's always fun to watch an orchestra, just because there's so many times when there's people that are kind of idle waiting for their part, and it's fun. If nothing else, it's fun to watch them do their thing. It's fun to watch people play the violin and string instruments.
 
 [00:21:03] Adam:  
-the level of professionalism of watching an orchestra do its thing is shocking.
+The level of professionalism of watching an orchestra do its thing is shocking.
 
 [00:21:06] Norm:  
 And then most of them like saw the music that day.
@@ -383,7 +383,7 @@ People were in like Dan Dan and Kat had made costumes. Kat is Katrin Auch is Dan
 That's awesome.
 
 [00:21:32] Will:  
-and some Princess Leias, and it was really good. It was a good time.
+And some Princess Leias, and it was really good. It was a good time.
 
 [00:22:12] Norm:  
 We're very lucky to live in the Bay Area, where there are. I think SF Symphony does a regular event where they do the full movie, and a live orchestra plays the score. So they have a version of the movie without the score, and the orchestra plays the music. And I think they did Batman last past year, which was every song but the Prince song. The Prince song was the only one where it was on the soundtrack.
@@ -395,7 +395,7 @@ There were a bunch of Prince songs.
 With the Joker,
 
 [00:22:40] Will:  
-the Batdance.
+The Batdance.
 
 [00:22:40] Norm:  
 Yes. Okay. And I think they're doing Nightmare Before Christmas and Jurassic Park coming up. But
@@ -473,7 +473,7 @@ I tend to shy away from it as well.
 But I like this type of documentary series because
 
 [00:24:24] Adam:  
-meta coverage.
+Meta coverage.
 
 [00:24:25] Norm:  
 Yes, it's like the schoolbook academic.
@@ -509,7 +509,7 @@ Right and
 Max Brooks talking about zombies because you know right World War Z and all that stuff yeah yeah yeah it's
 
 [00:25:02] Adam:  
-aren't they there's a sequel coming out right
+Aren't they there's a sequel coming out right
 
 [00:25:04] Norm:  
 David Fincher is making that sequel
@@ -551,7 +551,7 @@ Wow, you're right. And that was the part of the script they got. Yeah.
 They so they cut the last third of the movie out and reshoot it. Damon Lindelof famously rewrote the whole end, and they spent millions, tens of millions of dollars reshooting it. And in the original screenplay, Brad Pitt finally makes it back home, and his wife is now married to Matthew Fox,
 
 [00:25:47] Norm:  
-and he's cut out of the movie essentially.
+And he's cut out of the movie essentially.
 
 [00:25:47] Adam:  
 Yeah.
@@ -569,16 +569,16 @@ The book is like the Good War as science fiction zombie.
 It's prepper porn essentially, right? It's like
 
 [00:25:59] Will:  
-that's the How to Survive the Zombie Apocalypse, the first one.
+That's the How to Survive the Zombie Apocalypse, the first one.
 
 [00:26:01] Norm:  
 They're all kind of the same. It's like it taps into the part of the brain where people's loves they love. The deep dive into the what ifs and how the I mean that's what Max Brooks does. Did you know that he like he works for a think tank and studies ways in which governments can attack each other non traditional methods and the social and the economic ways in which societies break down like raising the price of corn or something
 
 [00:26:25] Will:  
-or just posting stuff on social media that's factually untrue and half the public buys into like
+Or just posting stuff on social media that's factually untrue and half the public buys into like
 
 [00:26:31] Adam:  
-like the fact that the entire idea that a whole bunch of Star Wars fans hate Episode Eight is complete fiction. It's mostly fiction. It turns out that most of those messages on Twitter came from Russian troll farms.
+Like the fact that the entire idea that a whole bunch of Star Wars fans hate Episode Eight is complete fiction. It's mostly fiction. It turns out that most of those messages on Twitter came from Russian troll farms.
 
 [00:26:48] Will:  
 Yeah, because Star Wars is tearing us apart.
@@ -602,7 +602,7 @@ Yeah, please vote.
 It's too late to register almost everywhere now, but you should please go vote. It's really important. It's
 
 [00:27:20] Adam:  
-really, really, really important. If you're thinking, I don't need to vote.
+Really, really, really important. If you're thinking, I don't need to vote.
 
 [00:27:24] Will:  
 No, this is if you're never going to vote again, this is the one to vote in.
@@ -614,7 +614,7 @@ This is the one.
 Yeah, people look and the way to look at it is people think their votes don't matter on midterm elections where turnout is traditionally really really low. Your vote is worth more because the only people who come out to vote on midterm elections are the people at the far extremes. So if you're near the middle and you feel like you don't get represented because it's crazy people on one side and crazy people on the other side, go vote
 
 [00:27:47] Adam:  
-and vote for sanity.
+And vote for sanity.
 
 [00:27:48] Norm:  
 Vote by not voting. You're giving someone else twice as much voice as you.
@@ -623,7 +623,7 @@ Vote by not voting. You're giving someone else twice as much voice as you.
 Yeah, Norm or me, us crazy, crazy left. You don't
 
 [00:27:55] Adam:  
-want Norm making all your decisions now.
+Want Norm making all your decisions now.
 
 [00:27:56] Will:  
 You'd be exhausted. He talks about it so much.
@@ -638,7 +638,7 @@ I, speaking of people who can't make decisions, I've gotten all the way through 
 Yeah.
 
 [00:28:10] Will:  
-and I'm waiting for Gina to catch up now to watch season three. That. You guys were right. You guys were right to say, " Hey, you should probably go watch more of this. It's good."
+And I'm waiting for Gina to catch up now to watch season three. That. You guys were right. You guys were right to say, " Hey, you should probably go watch more of this. It's good."
 
 [00:28:18] Adam:  
 Yeah.
@@ -656,7 +656,7 @@ Maya Rudolph is look. I don't think I've ever seen Maya Rudolph in anything that
 No, she's fine in that. She's terrific. She's
 
 [00:28:34] Will:  
-a bad character. I don't like the character, but I like Maya. I like Maya Rudolph. Yeah that movie. Like she's fantastic in Good Place. Yeah, it's really, really good.
+A bad character. I don't like the character, but I like Maya. I like Maya Rudolph. Yeah that movie. Like she's fantastic in Good Place. Yeah, it's really, really good.
 
 [00:28:34] Adam:  
 Love that show.
@@ -707,7 +707,7 @@ It's so good. We spent some time this weekend rewatching because my wife loves t
 Oh,
 
 [00:30:06] Adam:  
-which is so watchable and so incredible - an incredible deep dive. The interview it is really anchored by this incredible interview with Dylan himself, who is so forthcoming. I could only imagine it's just him and Marty in the room alone together because it feels that intimate the way he's talking. But then supported by everyone who was around at the time, and just really a remarkable view on an important time in history from a really important artist who is still really pretty incredibly articulate about exactly how important they were. Like Dylan really got it back then. Why? What he was doing was important, and still is right there. Really a lovely mind.
+Which is so watchable and so incredible - an incredible deep dive. The interview it is really anchored by this incredible interview with Dylan himself, who is so forthcoming. I could only imagine it's just him and Marty in the room alone together because it feels that intimate the way he's talking. But then supported by everyone who was around at the time, and just really a remarkable view on an important time in history from a really important artist who is still really pretty incredibly articulate about exactly how important they were. Like Dylan really got it back then. Why? What he was doing was important, and still is right there. Really a lovely mind.
 
 [00:31:06] Norm:  
 Is Martin Scorsese? He put himself in the documentaries.
@@ -722,13 +722,13 @@ Okay, good.
 No,
 
 [00:31:10] Norm:  
-and that's one of my pet peeves about documentaries when the filmmaker. I mean, for Scorsese, I'll watch it all day. But like when a first-time documentary filmmaker puts themselves. In
+And that's one of my pet peeves about documentaries when the filmmaker. I mean, for Scorsese, I'll watch it all day. But like when a first-time documentary filmmaker puts themselves. In
 
 [00:31:19] Will:  
 Ken Burns is like standing in the Civil War shot,
 
 [00:31:22] Norm:  
-and makes it too much about their relationship with the
+And makes it too much about their relationship with the
 
 [00:31:24] Adam:  
 material. It was the what was that real life crime drama about the bad guy with the lizard eyes who like supposedly killed his ex girlfriend?
@@ -752,13 +752,13 @@ I don't. I don't know you are talking about.
 Oh my god! I can't believe I
 
 [00:31:42] Will:  
-lizard eyes.
+Lizard eyes.
 
 [00:31:43] Adam:  
 No. Is
 
 [00:31:44] Will:  
-it Spider Man three?
+It Spider Man three?
 
 [00:31:47] Adam:  
 Hold on! Oh my god!
@@ -821,7 +821,7 @@ Have you watched American Vandal yet?
 No,
 
 [00:33:47] Will:  
-you've got to watch American Vandal.
+You've got to watch American Vandal.
 
 [00:33:48] Adam:  
 This is the parody.
@@ -833,7 +833,7 @@ Yeah, this is the high school parody of Serial and Mindhunter and all that stuff
 Okay,
 
 [00:33:49] Will:  
-if you like that kind of documentary, you will.
+If you like that kind of documentary, you will.
 
 [00:33:59] Adam:  
 I'm still working through the Americans, man. There's a lot to get.
@@ -851,7 +851,7 @@ Oh yeah,
 Yeah, it's terrific. It's
 
 [00:34:13] Will:  
-good, right?
+Good, right?
 
 [00:34:14] Adam:  
 It's so good. It's really good.
@@ -878,19 +878,19 @@ I think this is as good,
 Okay,
 
 [00:34:47] Adam:  
-as that film. I think Lady Gaga is amazing. I'm a big fan.
+As that film. I think Lady Gaga is amazing. I'm a big fan.
 
 [00:34:52] Will:  
 I have no doubt. Like, yeah, yeah. But she's
 
 [00:34:54] Adam:  
-a terrific actress.
+A terrific actress.
 
 [00:34:55] Will:  
 Like the moment there was a video that went around the internet around the time her first or second album came out of her when she was at like a conservatory school playing, just playing the piano on stage, no makeup, nothing, and just playing and singing, and it's riveting. Yeah. And
 
 [00:35:11] Adam:  
-like, she's a remarkable thing. She's a remarkable thing. She's not a thing. She's a person.
+Like, she's a remarkable thing. She's a remarkable thing. She's not a thing. She's a person.
 
 [00:35:16] Will:  
 She's a person.
@@ -965,7 +965,7 @@ Yeah.
 You're going to be Ralph
 
 [00:36:05] Will:  
-kid. Well, I'm I'm trying to get it together. I don't know if I can get big enough. I'm working on bulking up.
+Kid. Well, I'm I'm trying to get it together. I don't know if I can get big enough. I'm working on bulking up.
 
 [00:36:10] Adam:  
 You want to borrow one of my muscle suits?
@@ -1019,7 +1019,7 @@ Shave your feet? Huh.
 Okay. Yeah, my kids get dressed up as Fixit Felix because she's excited about the new Wreck-It Ralph
 
 [00:36:48] Adam:  
-movie. You,
+Movie. You,
 
 [00:36:49] Norm:  
 I will probably be playing the role of new new father.
@@ -1028,13 +1028,13 @@ I will probably be playing the role of new new father.
 New father,
 
 [00:36:49] Norm:  
-probably.
+Probably.
 
 [00:36:49] Unknown speaker:  
 Yeah,
 
 [00:36:53] Will:  
-fingers crossed.
+Fingers crossed.
 
 [00:36:54] Norm:  
 Yeah, we'll see. On the call.
@@ -1100,10 +1100,10 @@ This might be it for a bit for you, huh?
 Yeah,
 
 [00:38:05] Will:  
-we could lose you at any moment. We
+We could lose you at any moment. We
 
 [00:38:06] Norm:  
-will. Yeah, I know. We'll get some other third seats to fill in.
+Will. Yeah, I know. We'll get some other third seats to fill in.
 
 [00:38:10] Adam:  
 We will, Kishore and I have been working on some special guests.
@@ -1124,13 +1124,13 @@ I’m happy to stay at home with a baby.
 But yeah, well, if this is the last one for a while, then good luck, Norm, and
 
 [00:38:29] Norm:  
-see you after Thanksgiving.
+See you after Thanksgiving.
 
 [00:38:30] Will:  
 Yeah,
 
 [00:38:30] Adam:  
-good luck to you, sir.
+Good luck to you, sir.
 
 [00:38:31] Norm:  
 All right. Okay.

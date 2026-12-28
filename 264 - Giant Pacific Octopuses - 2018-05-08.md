@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Will:  
 Hey guys.
@@ -80,7 +80,7 @@ Killmonger is insane.
 And yeah, so like
 
 [00:01:03] Adam:  
-he's not really like. He's not the villain.
+He's not really like. He's not the villain.
 
 [00:01:05] Will:  
 When I say Marvel villain, yeah, exactly. When I say Marvel villains were bad, I was thinking Obadiah Stane and whatever the guy from Iron Man Two was,
@@ -89,7 +89,7 @@ When I say Marvel villain, yeah, exactly. When I say Marvel villains were bad, I
 Oh, God.
 
 [00:01:05] Will:  
-and whoever the bad guy was in either of the Thor movies. I guess Loki was the first one.
+And whoever the bad guy was in either of the Thor movies. I guess Loki was the first one.
 
 [00:01:18] Adam:  
 Right, and Guy Pearce, breathing fire.
@@ -122,7 +122,7 @@ So you had Mercury. You can go through. You had Mercury. You had your first one 
 No,
 
 [00:02:08] Norm:  
-was that a seven?
+Was that a seven?
 
 [00:02:09] Adam:  
 The A7L that was a wedding present from the MythBusters crew is now on the set of MythBusters Junior.
@@ -170,28 +170,28 @@ All of mine are costumes. I have. I actually auctions come up all the time for s
 The I know that for a while, the like as the Soviet Union was collapsing, the Russian hardware was available at fire sale prices, but that was, I think, when I was in college. For the most part, I
 
 [00:05:03] Adam:  
-think a while back, a few years ago, you could still buy a so-called Russian suit for about $20,000, but no longer.
+Think a while back, a few years ago, you could still buy a so-called Russian suit for about $20,000, but no longer.
 
 [00:05:03] Will:  
 Yeah,
 
 [00:05:03] Adam:  
-they're still they're going to be more like twice that.
+They're still they're going to be more like twice that.
 
 [00:05:13] Unknown speaker (Will or Adam):  
 But yeah,
 
 [00:05:15] Adam:  
-hope springs eternal. And yes, I may move to other pressure suits. I mean, to me, it is the it's a yeah, you are carrying around your own little atmosphere.
+Hope springs eternal. And yes, I may move to other pressure suits. I mean, to me, it is the it's a yeah, you are carrying around your own little atmosphere.
 
 [00:05:22] Will:  
 Well, you have had like since we started working with you in 2012 like you've made you did you've done four or five spacesuits pretend movie spacesuits,
 
 [00:05:32] Adam:  
-and by oh yeah
+And by oh yeah
 
 [00:05:33] Will:  
-yeah right and moving on to the real one seems like a natural progression to me, so it's not not surprising.
+Yeah right and moving on to the real one seems like a natural progression to me, so it's not not surprising.
 
 [00:05:39] Adam:  
 I have this ultimate goal to like line up 20 spacesuits all in one room.
@@ -200,7 +200,7 @@ I have this ultimate goal to like line up 20 spacesuits all in one room.
 You gotta be close.
 
 [00:05:46] Adam:  
-yeah. I am not far off. I have a and plus I've got a whole helmet collection in addition to the suits. I've got all these like the Mark Four Navy suit that was what became the Mercury helmet. The sorry, the Mark Four Navy high altitude helmet, which became the Mercury helmet. I don't have a whole suit, no. I would love an X-15 suit. If you've got one and you want to trade it to me for something, I am ready to bargain.
+Yeah. I am not far off. I have a and plus I've got a whole helmet collection in addition to the suits. I've got all these like the Mark Four Navy suit that was what became the Mercury helmet. The sorry, the Mark Four Navy high altitude helmet, which became the Mercury helmet. I don't have a whole suit, no. I would love an X-15 suit. If you've got one and you want to trade it to me for something, I am ready to bargain.
 
 [00:06:07] Will:  
 Hold on, is the X-15 suit the suit they used in the X-15, or is that the suit that is is that the name of the suit that the Navy used for altitude jets?
@@ -215,7 +215,7 @@ This stuff has to be, some of it has to be sold back to public for the NASA stuf
 I don't know
 
 [00:06:16] Norm:  
-if they don't use it.
+If they don't use it.
 
 [00:06:23] Adam:  
 Yeah, I don't know.
@@ -227,25 +227,25 @@ So you are saying we could buy a space shuttle orbiter if we have enough cash?
 I don't think you can buy a orbiter.
 
 [00:06:29] Will:  
-probably not. Might be frowned upon. Hey, speaking of space, Norm,
+Probably not. Might be frowned upon. Hey, speaking of space, Norm,
 
 [00:06:29] Norm:  
 Yeah,
 
 [00:06:29] Will:  
-you did some space stuff.
+You did some space stuff.
 
 [00:06:33] Norm:  
 Yeah, we did
 
 [00:06:34] Adam:  
-witness.
+Witness.
 
 [00:06:35] Norm:  
 Well, we were present. Was present for
 
 [00:06:37] Adam:  
-present for.
+Present for.
 
 [00:06:37] Unknown speaker (Will or Norm):  
 Oh, no.
@@ -257,13 +257,13 @@ I was down in the central coast of California. Shout out to iFixit, who's in San
 SLO.
 
 [00:06:45] Norm:  
-and even our buddy who we built the Millennium Falcon with was actually from that town. But Vandenberg Air Force Base is there, and that's where NASA and United Launch Alliance launch the InSight, which is the latest. Mars Lander.
+And even our buddy who we built the Millennium Falcon with was actually from that town. But Vandenberg Air Force Base is there, and that's where NASA and United Launch Alliance launch the InSight, which is the latest. Mars Lander.
 
 [00:07:03] Adam:  
 It's a Mars, it's an earthquake detector among other.
 
 [00:07:06] Norm:  
-yeah, among other seismic. Yeah, seismic detector. It's basically a space like geophysicist robot. So whereas Curiosity has wheels and roves around and takes pictures, you know, this one has cameras as well. But this one has two important goals. It's basically to understand mini earthquakes, the composition of Mars by digging down into it and detecting seismic activity.
+Yeah, among other seismic. Yeah, seismic detector. It's basically a space like geophysicist robot. So whereas Curiosity has wheels and roves around and takes pictures, you know, this one has cameras as well. But this one has two important goals. It's basically to understand mini earthquakes, the composition of Mars by digging down into it and detecting seismic activity.
 
 [00:07:27] Will:  
 Like how far are we talking about digging? We're going to go center of the planet or
@@ -275,7 +275,7 @@ Like how far are we talking about digging? We're going to go center of the plane
 Okay,
 
 [00:07:30] Norm:  
-which is a record.
+Which is a record.
 
 [00:07:31] Will:  
 That's yeah, that's pretty good.
@@ -311,7 +311,7 @@ It's not to the center. It's not to the core.
 Okay,
 
 [00:08:11] Norm:  
-we'll call that.
+We'll call that.
 
 [00:08:15] Will:  
 They're just scratching the surface.
@@ -323,7 +323,7 @@ Yes.
 So what you're saying is,
 
 [00:08:18] Adam:  
-the rock is going to star in the movie about this.
+The rock is going to star in the movie about this.
 
 [00:08:20] Will:  
 It's an amount that either one of us could dig in two shovel scoops, or maybe a really hard work, maybe two hard work days.
@@ -359,7 +359,7 @@ This is a launch.
 This is the first time you've seen a rocket launch?
 
 [00:08:50] Norm:  
-is the first time I've seen a-
+Is the first time I've seen a-
 
 [00:08:52] Adam:  
 Or been present for a rocket launch?
@@ -374,7 +374,7 @@ So explain what happened.
 So and it's a notable launch because this is the first time there's been. A interplanetary launch on the west coast. So Vandenberg, and
 
 [00:09:04] Adam:  
-how come that was?
+How come that was?
 
 [00:09:05] Norm:  
 Because it's easier out on the east coast in Florida. The way you fly into the orbit, right? You get the acceler-
@@ -389,7 +389,7 @@ It's closer closer to equator,
 Yeah,
 
 [00:09:14] Norm:  
-and also the direction which the planet's moving. You get advantages for speed for that. So you're flying toward the ocean, basically.
+And also the direction which the planet's moving. You get advantages for speed for that. So you're flying toward the ocean, basically.
 
 [00:09:24] Will:  
 Here, here you have to fly out west over the.
@@ -407,10 +407,10 @@ An Atlas V.
 Okay,
 
 [00:09:33] Norm:  
-so an old you know basically ICBM design. They've flown dozens of these, hundreds of them, hundreds and something of them, and very reliable. And you know this is Mars Opportunity happens every 26 months. And they have a one month window exactly. And this was a
+So an old you know basically ICBM design. They've flown dozens of these, hundreds of them, hundreds and something of them, and very reliable. And you know this is Mars Opportunity happens every 26 months. And they have a one month window exactly. And this was a
 
 [00:09:52] Adam:  
-sounds like a romantic comedy. The Mars Opportunity.
+Sounds like a romantic comedy. The Mars Opportunity.
 
 [00:09:55] Norm:  
 Once every 26 months, it's like a
@@ -530,7 +530,7 @@ No light.
 California coastal fog,
 
 [00:12:24] Norm:  
-that we heard it.
+That we heard it.
 
 [00:12:25] Adam:  
 Yeah, that is some pea soup.
@@ -572,7 +572,7 @@ One of the reporters there, who's a geophysicist, she's like, " It's kind of lik
 Yeah,
 
 [00:13:33] Adam:  
-of course.
+Of course.
 
 [00:13:33] Will:  
 Yeah, it seems like it would be better to see it.
@@ -584,10 +584,10 @@ That is awesome.
 So this is you know hopefully good,
 
 [00:13:36] Will:  
-interesting,
+Interesting,
 
 [00:13:38] Norm:  
-good relationship building experience with NASA. They were all great, very professional about it. And the next launch is the next rover in 2020.
+Good relationship building experience with NASA. They were all great, very professional about it. And the next launch is the next rover in 2020.
 
 [00:13:38] Will:  
 Oh, [unclear: 2020 / out of Edinburgh? / I don’t remember].
@@ -605,7 +605,7 @@ Did you?
 I don't know. Is that
 
 [00:13:51] Will:  
-they're going to do more launch? Yeah, they'll probably do that.
+They're going to do more launch? Yeah, they'll probably do that.
 
 [00:13:53] Norm:  
 Yeah, that might be East Coast.
@@ -644,7 +644,7 @@ Yeah, it was first first big rocket launch of any kind, and while you know every
 Mm-hmm.
 
 [00:14:28] Norm:  
-which is not good, and everyone's freaking out like, are they going to scrub it? Are they going to scrub it? Why? My hotel's only booked till tomorrow. Do I extend? You know how long can I stay? Because I have a month long window.
+Which is not good, and everyone's freaking out like, are they going to scrub it? Are they going to scrub it? Why? My hotel's only booked till tomorrow. Do I extend? You know how long can I stay? Because I have a month long window.
 
 [00:14:36] Unknown speaker (Adam or Will):  
 Yeah.
@@ -656,7 +656,7 @@ But all that means is that you know of many many checks and redundancies that th
 Nice.
 
 [00:15:21] Norm:  
-our cheapest iPhone and GoPro took the exact same imagery as the $50,000 camera next to us, which was blackness.
+Our cheapest iPhone and GoPro took the exact same imagery as the $50,000 camera next to us, which was blackness.
 
 [00:15:28] Will:  
 I was gonna say there was a really good article on. I think it was on Tested. It was one of Terry's articles the other day about the one of the guys who's a rocket photographer and based out of Florida. It seemed like mostly.
@@ -665,7 +665,7 @@ I was gonna say there was a really good article on. I think it was on Tested. It
 Yep, yep,
 
 [00:15:37] Will:  
-and it was absolutely fascinating. Which I should have looked up to see what his name was.
+And it was absolutely fascinating. Which I should have looked up to see what his name was.
 
 [00:15:40] Norm:  
 Oh, there's some people there who like it's a if you live in that area, whether it's Southern California or Central Coast, take advantage of it because NASA. If you can, if you work for your school newspaper or something, I met a 15 year old, and this was his like fifth rocket launch that he got to be a professional photographer.
@@ -677,7 +677,7 @@ Even like they have a program where people who have like social media accounts t
 Yeah,
 
 [00:16:06] Will:  
-and like they'll give you VIP passes to the launches in Florida or Vandenberg or wherever it happens to be,
+And like they'll give you VIP passes to the launches in Florida or Vandenberg or wherever it happens to be,
 
 [00:16:11] Norm:  
 Yeah.
@@ -710,10 +710,10 @@ I was going to say you can go to Florida any two weeks and see a SpaceX launch. 
 I'd like to go back to New Zealand and see Peter Beck launch one of his little
 
 [00:16:37] Will:  
-steam steam. He does
+Steam steam. He does
 
 [00:16:37] Adam:  
-no no he does no he does real rockets. Okay. The engines they're electrically powered, liquid oxygen pumped engines, and they're 3D printed in a day.
+No no he does no he does real rockets. Okay. The engines they're electrically powered, liquid oxygen pumped engines, and they're 3D printed in a day.
 
 [00:16:51] Will:  
 Oh wow!
@@ -722,7 +722,7 @@ Oh wow!
 Yeah, and he's got more launch capacity off of the eastern coast of New Zealand. Than the entire United States, he could. Of
 
 [00:17:05] Norm:  
-course, it was controversial.
+Course, it was controversial.
 
 [00:17:07] Adam:  
 It was. Yeah, we got to see a talk that he gave at the Mars conference.
@@ -752,10 +752,10 @@ Well, and the problem we had was I either worked at a magazine or worked here, a
 Right,
 
 [00:17:39] Will:  
-like it had to be the one or the other, and yeah,
+Like it had to be the one or the other, and yeah,
 
 [00:17:48] Norm:  
-and as always, it is a it's a gamble.
+And as always, it is a it's a gamble.
 
 [00:17:53] Unknown speaker (Norm, Will and Adam boundaries):  
 [Will] Yeah. [Norm] You, it's. [Adam] Right. Yeah.
@@ -776,7 +776,7 @@ Well, I mean, at least you were there. You may have seen nothing, but at least y
 Yep. So
 
 [00:18:13] Will:  
-that's cool. [Unknown speaker] It's still cool. [Will] It's still cool.
+That's cool. [Unknown speaker] It's still cool. [Will] It's still cool.
 
 [00:18:14] Adam:  
 I'd like to talk about a couple of other pieces of media that happened [unclear: this / last] week.
@@ -848,7 +848,7 @@ Single-handedly saving the solo movie,
 Yeah,
 
 [00:20:20] Norm:  
-or making it interesting.
+Or making it interesting.
 
 [00:20:23] Will:  
 I, um, yeah, maybe I don't know. We'll see in a couple weeks.
@@ -902,7 +902,7 @@ Hillary swank, and um uh uh yeah, I mean I like the just to be clear, I really l
 What are you talking about? Will
 
 [00:21:24] Will:  
-who plays the old guy? Who plays the anyway? It like they knew exactly what they were.
+Who plays the old guy? Who plays the anyway? It like they knew exactly what they were.
 
 [00:21:33] Norm:  
 How did you bring it back to the core?
@@ -923,7 +923,7 @@ Yeah, that'll get me.
 Yeah, like that. It's like if they just were dumb about it, I'd be fine. But yeah. Anyway, it's but it seems good. Like they have they set up a family. There's interesting dynamics in the family. Parker Posey is playing Doctor Smith,
 
 [00:22:19] Adam:  
-which is brilliant casting.
+Which is brilliant casting.
 
 [00:22:20] Will:  
 Yeah, like I my general rules: I'll watch anything with Parker Posey. So here we are.
@@ -941,7 +941,7 @@ What else is going on, Norm?
 I have a recommendation. I know Netflix has a lot of stuff, but I've been like kind of perusing through different subscription services. You can't get them all. I'm like, I'm only going to subscribe to like four of them, right? And
 
 [00:22:42] Adam:  
-this is yeah.
+This is yeah.
 
 [00:22:43] Norm:  
 And one new one that I've been trying out is it's called Filmstruck, and it's the Criterion Collection plus I think TCM, but it's like
@@ -1019,7 +1019,7 @@ Roll with it.
 Okay. No, it's the movie's really charming and the animation's amazing,
 
 [00:24:14] Adam:  
-and it's called
+And it's called
 
 [00:24:15] Will:  
 Minuscule.
@@ -1040,7 +1040,7 @@ And then one thing I also wanted to talk about stuff that you can find on Tested
 Oh my god, yes,
 
 [00:24:29] Norm:  
-we filmed in 2016, and we maybe alluded to this. You were you part of? You were still tested. Will?
+We filmed in 2016, and we maybe alluded to this. You were you part of? You were still tested. Will?
 
 [00:24:29] Will:  
 No.
@@ -1070,7 +1070,7 @@ Or the time you went to the UK and made a suit of armor. Yeah, I mean, but it wa
 You got to go take David Chang to the worst taco.
 
 [00:25:03] Will:  
-to the worst restaurant he'd ever been to. Yeah, he liked the decor though. So yeah, I'll put that in the Yelp review.
+To the worst restaurant he'd ever been to. Yeah, he liked the decor though. So yeah, I'll put that in the Yelp review.
 
 [00:25:10] Norm:  
 So this was in collaboration with the local California Academy of Sciences, and this is related to an octopi or octopuses.
@@ -1097,7 +1097,7 @@ You so when they have octopuses in captivity, there, Rich Ross, the head cephalo
 Because normally they're like their life goal is to hide under a rock at the bottom of the ocean
 
 [00:25:57] Adam:  
-until there's food.
+Until there's food.
 
 [00:25:57] Norm:  
 Yeah, squeeze through every hole and find food.
@@ -1148,7 +1148,7 @@ Well, I mean, years ago I read a document or watched a documentary. read a artic
 [Will] Yeah. [Adam] Yeah.
 
 [00:28:11] Will:  
-and how that led down this whole path of research into their intelligence and like the conclusion of I think the documentary was like, look, octopuses probably smarter than pigs, right? Like if you're looking at in the mammal scale, they're somewhere between like dogs and pigs, maybe maybe beyond pigs even. And I stopped eating them after that. I was like, [unclear: this is kind of uncomfortable / this is kind of a dumb thing]
+And how that led down this whole path of research into their intelligence and like the conclusion of I think the documentary was like, look, octopuses probably smarter than pigs, right? Like if you're looking at in the mammal scale, they're somewhere between like dogs and pigs, maybe maybe beyond pigs even. And I stopped eating them after that. I was like, [unclear: this is kind of uncomfortable / this is kind of a dumb thing]
 
 [00:28:49] Adam:  
 Oh yeah, no, I can't eat octopuses or mostly squid either.
@@ -1166,7 +1166,7 @@ They're the geese of the cephalopod world.
 But the genesis of it was that research that octopuses not only are intelligent but need to be intellectually. Stimulated
 
 [00:29:07] Adam:  
-to enjoy to otherwise they get bored and they don't live as long and they live less quality lives.
+To enjoy to otherwise they get bored and they don't live as long and they live less quality lives.
 
 [00:29:13] Will:  
 So what do you do? Give them toys?
@@ -1175,13 +1175,13 @@ So what do you do? Give them toys?
 Well, I asked if I could help design a toy for one of their octopuses, and they said yes. And I actually built a puzzle box for
 
 [00:29:23] Will:  
-for cephalopods.
+For cephalopods.
 
 [00:29:23] Adam:  
 For a cephalopod,
 
 [00:29:23] Will:  
-that's amazing.
+That's amazing.
 
 [00:29:23] Adam:  
 Yeah, it was really, really, [unclear speaker: Adam or Will carry] really.
@@ -1241,13 +1241,13 @@ I mean, that's a whole other podcast.
 Yeah,
 
 [00:30:47] Norm:  
-we could do a whole other podcast series. It's conversations with people who ended up not doing the thing they intended, and because it's that misconception that you need to have a credentialled background to do the thing you do.
+We could do a whole other podcast series. It's conversations with people who ended up not doing the thing they intended, and because it's that misconception that you need to have a credentialled background to do the thing you do.
 
 [00:30:59] Adam:  
 The answer is you usually do, but
 
 [00:31:01] Will:  
-sometimes it helps.
+Sometimes it helps.
 
 [00:31:01] Unknown speaker (Will or Adam):  
 Yeah.
@@ -1259,7 +1259,7 @@ I mean, be surprised how many people
 I operate on people all the time. It's frowned upon, but
 
 [00:31:12] Adam:  
-anything else on the site that do you want to let people know about?
+Anything else on the site that do you want to let people know about?
 
 [00:31:14] Norm:  
 I'm hoping to have those NASA videos up this week, so stay tuned for those. And oh, remind people that next weekend is Maker Fair, not this Saturday weekend May 19th, Bay Area Maker Fair, World Maker Fair, and it's Friday, Saturday, Sunday.
@@ -1289,7 +1289,7 @@ Over 100,000 people are attending.
 It's madness,
 
 [00:32:04] Adam:  
-and they are actually they have thought through this problem. If you go without doing any research, you're actually contributing to the problem, but if you do just a little research, it's going to be so much smoother for you, and it's not going to be nearly the traffic nightmare that it can often be.
+And they are actually they have thought through this problem. If you go without doing any research, you're actually contributing to the problem, but if you do just a little research, it's going to be so much smoother for you, and it's not going to be nearly the traffic nightmare that it can often be.
 
 [00:32:18] Will:  
 And it's not like you're trapped. The buses run constantly throughout the day. It takes literally 15 minutes to get back versus sitting in traffic for 45 minutes or an hour.
@@ -1313,7 +1313,7 @@ I can't stop collecting spacesuits.
 Yeah, flight worn, anything basically. Yeah,
 
 [00:32:46] Adam:  
-dirty rental suits. I'm okay. Yeah, I just bought some crappy Amazon like costume suits. Just a complete. I'm a completist, man. I can't stop.
+Dirty rental suits. I'm okay. Yeah, I just bought some crappy Amazon like costume suits. Just a complete. I'm a completist, man. I can't stop.
 
 [00:32:54] Will:  
 So we also a few months ago recorded a episode of the Foo Show.

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Will:  
 Okay, so I think Ant Man and Wasp is like a solid 6 or 7 out of the 21. We got Thor Ragnarok at the top, then Black Panther.
@@ -20,7 +20,7 @@ Okay, so I think Ant Man and Wasp is like a solid 6 or 7 out of the 21. We got T
 Just jumping right in,
 
 [00:00:17] Will:  
-then you know maybe Iron Man One.
+Then you know maybe Iron Man One.
 
 [00:00:21] Adam:  
 Iron Man One's way up on the list.
@@ -47,7 +47,7 @@ And holy cow, that was fantastic.
 Winter Soldier, like that that
 
 [00:00:42] Adam:  
-it's one of my favorites.
+It's one of my favorites.
 
 [00:00:43] Will:  
 There's no slack time in Winter Soldier. Either you're learning about about Natasha and Captain America, or there's these amazing fight sequences. The freeway thing is amazing. The Sam Jackson [unclear: cattle, uh, suburban chase / cattle]
@@ -59,7 +59,7 @@ It's shocking how much happens in the film. Like in the beginning of the film, I
 Oh yeah,
 
 [00:01:00] Adam:  
-we got a long way to go to get there.
+We got a long way to go to get there.
 
 [00:01:10] Will:  
 Well, and honestly, the only place that it gets slow for me is in the final scene in the three three helicopter helicarrier fights. Like the whole tortured bit with Bucky is the weakest part of the whole movie.
@@ -80,10 +80,10 @@ What's his name? The guy who played the not Red Skull, not Hugo Weaving, but the
 Oh yeah,
 
 [00:01:40] Will:  
-first one
+First one
 
 [00:01:40] Adam:  
-terrifying.
+Terrifying.
 
 [00:01:40] Will:  
 Who ends up getting sucked into the computer? Yeah, it's great. It's really good.
@@ -92,7 +92,7 @@ Who ends up getting sucked into the computer? Yeah, it's great. It's really good
 It was really good. Um. Yeah. So
 
 [00:01:46] Norm:  
-a movie that came out five years ago.
+A movie that came out five years ago.
 
 [00:01:48] Unknown speaker (Adam or Will):  
 Is it really?
@@ -101,7 +101,7 @@ Is it really?
 Turns out a five-year-old movie can still be good. Norm,
 
 [00:01:51] Unknown speaker (Adam or Will):  
-shocking.
+Shocking.
 
 [00:01:51] Adam:  
 I also watched at your recommendation. I watched Ant Man and Wasp, which I hadn't gotten around to, and shockingly, everyone's right. Those are both delightful,
@@ -119,7 +119,7 @@ I very much think it's hilarious that even Paul Rudd has to include a off-shirt 
 Yes, when he's in the bathtub. Like,
 
 [00:02:14] Adam:  
-if you're a Marvel superhero, there has to be a scene in which you don't have your shirt.
+If you're a Marvel superhero, there has to be a scene in which you don't have your shirt.
 
 [00:02:18] Norm:  
 Four quadrants.
@@ -161,7 +161,7 @@ Good movies, good villains, lovely tech, really fun physical comedy, and I love 
 and it's nice sidestep from the seriousness of all the other Marvel films that surround it, from Civil War to Infinity War, Ant Man participating in Civil War, and they address the fact. I mean, they make it a plot point. Why wasn't the Wasp involved,
 
 [00:02:57] Will:  
-and why was Ant Man?
+And why was Ant Man?
 
 [00:02:57] Unknown speaker (Will or Norm):  
 Yeah,
@@ -176,7 +176,7 @@ Oh right,
 He left and did it on his own, and that's what caused their relationship to crumble. Not a big spoiler
 
 [00:03:23] Will:  
-that happens in the first three minutes of the movie.
+That happens in the first three minutes of the movie.
 
 [00:03:25] Norm:  
 I also like that they're both directed by Peyton Reed, and of course, the first film had the specter of Edgar Wright leaving the film, and so a lot of the talk of that was " quote unquote" creative differences of what was Edgar Wright's contribution versus what was Peyton Reed's contribution, and the second film doesn't have that at all because it is full Peyton Reed.
@@ -203,7 +203,7 @@ Well, he
 Twisting a kitten’s neck.
 
 [00:04:36] Norm:  
-which you have in the first one because it's Corey Stoll playing just the mirror image. You know, the very classic the origin story. Well, the villain is just the mirror of the hero. Ant Man or Iron Man was the same. Iron Monger was just a mirror of Iron Iron Man, and God, Yellow Jacket was the villain's name in the first Ant Man. Yeah, I see. No one remembers because that's a very forgettable part of that movie.
+Which you have in the first one because it's Corey Stoll playing just the mirror image. You know, the very classic the origin story. Well, the villain is just the mirror of the hero. Ant Man or Iron Man was the same. Iron Monger was just a mirror of Iron Iron Man, and God, Yellow Jacket was the villain's name in the first Ant Man. Yeah, I see. No one remembers because that's a very forgettable part of that movie.
 
 [00:04:58] Will:  
 Well, I mean, it sets up the whole thing because it's then, I mean, you need that for Michael Douglas and Paul Rudd to have a common enemy.
@@ -215,7 +215,7 @@ Also, the I haven't read much about this, but the youngifying
 Yeah.
 
 [00:05:09] Adam:  
-of older Hollywood actors for flashback scenes is getting so much better. It's like the young Michael Douglas shots were blew my mind to a certain extent.
+Of older Hollywood actors for flashback scenes is getting so much better. It's like the young Michael Douglas shots were blew my mind to a certain extent.
 
 [00:05:24] Will:  
 There's still hints of Jeff Bridges in those young Michael Douglas shots. Like you can see that that shiny Barbie face there.
@@ -371,10 +371,10 @@ I saw Sofia Boutella being kind of a jerk, and I was like, I just, I don't have 
 So,
 
 [00:09:05] Adam:  
-but it's
+But it's
 
 [00:09:05] Will:  
-it's Charlie Day, Sofia Boutella
+It's Charlie Day, Sofia Boutella
 
 [00:09:11] Norm:  
 Jodie Foster,
@@ -398,7 +398,7 @@ Yeah, it's and it's just it almost could be a play. It's one of those. It's one 
 As she bounces between the rooms,
 
 [00:09:27] Will:  
-as she bounces between the rooms.
+As she bounces between the rooms.
 
 [00:09:27] Norm:  
 Oh, interesting.
@@ -449,16 +449,16 @@ He no, it came from Angel
 Oh, that’s right.
 
 [00:10:14] Norm:  
-and Joss the Joss Whedon worlds. He also co-wrote Cabin in the Woods, of course, and Cloverfield. He wrote that as well. So very strong screenwriter
+And Joss the Joss Whedon worlds. He also co-wrote Cabin in the Woods, of course, and Cloverfield. He wrote that as well. So very strong screenwriter
 
 [00:10:24] Adam:  
 Big fans of Drew Goddard here on the podcast,
 
 [00:10:25] Norm:  
-and this was the long anticipated second film after Cabin in the Woods,
+And this was the long anticipated second film after Cabin in the Woods,
 
 [00:10:29] Adam:  
-and it felt like a mix. It felt like I was watching an updated Two Days in the Valley. Remember that?
+And it felt like a mix. It felt like I was watching an updated Two Days in the Valley. Remember that?
 
 [00:10:29] Will:  
 Yeah. I love that movie. So at some point, we have to rank. Like, this is actually a good accidental film festival. Is all of the bad Pulp Fiction knockoffs? Yeah, it's like Two Days in the Valley. Go and anyway, yeah, it's great.
@@ -473,7 +473,7 @@ Albino Alligator?
 Yeah,
 
 [00:10:53] Norm:  
-that with mysterious characters that come together, where the spaces are important, and that you have these title cards in between the scenes, just like Hateful Eight. Jeff Bridges is in it.
+That with mysterious characters that come together, where the spaces are important, and that you have these title cards in between the scenes, just like Hateful Eight. Jeff Bridges is in it.
 
 [00:11:03] Will:  
 Does he destroy a priceless guitar?
@@ -485,7 +485,7 @@ No, he doesn't do that.
 That's good,
 
 [00:11:05] Norm:  
-but he does destroy something important.
+But he does destroy something important.
 
 [00:11:08] Adam:  
 Can you imagine being the director that pitches that to him? Oh no, it's Kurt Russell.
@@ -506,13 +506,13 @@ No, it’s all right. And this is also something that would have better played a
 Oh, another play
 
 [00:11:30] Norm:  
-or an immersive theater.
+Or an immersive theater.
 
 [00:11:38] Will:  
 Like, just to be clear, I think I really like Hotel Artemis. I felt rewarded at the end for pushing through. Right. Okay. I had the same moment early on when Sofia Sofia. Boutella is talking to Charlie Day in the bar. Like these, these characters are all bad. Everybody here is bad,
 
 [00:11:53] Adam:  
-and it's almost like they're wearing cards that go, " I'm bad."
+And it's almost like they're wearing cards that go, " I'm bad."
 
 [00:11:56] Will:  
 Yeah. Well, I mean, they are.
@@ -524,7 +524,7 @@ Well, I look. I also I love Dave Bautista. I think he's undersung.
 He's very good in this. He's
 
 [00:12:04] Adam:  
-wonderful.
+Wonderful.
 
 [00:12:05] Will:  
 He plays a different. It's a little more nuanced role than he.
@@ -551,7 +551,7 @@ And then the Star is Born. No segue there. That one highly recommended if you ha
 I think the articles about how they mixed a Star is Born, how they did all the vocals on site at places like Glastonbury Music Festival and Coachella, and yet didn't let the audience hear the audio. So they got
 
 [00:12:52] Norm:  
-what? Yeah, it made over four years. Bradley Cooper, huge, like he pushed this project forward. I think originally it was another Clint Eastwood was supposed to direct it.
+What? Yeah, it made over four years. Bradley Cooper, huge, like he pushed this project forward. I think originally it was another Clint Eastwood was supposed to direct it.
 
 [00:13:16] Will:  
 Oh, that's just what I want to see.
@@ -572,10 +572,10 @@ That tracks.
 And I think it's tough because Bradley Cooper is still too young, I think, to play that grizzled like older rock star role that like the Keith Urban role a little bit. And but he's clearly very passionate about this project, co-produced by Live Nation, which is how they just like on Coachella they just had let's keep the stages up for one extra day and then get all your shots in
 
 [00:13:46] Adam:  
-was what was I thought was really cool and incredibly efficient, right? So they have these incredible shots. From the trailer and in the movie, where you see them on stage in front of 80,000 people,
+Was what was I thought was really cool and incredibly efficient, right? So they have these incredible shots. From the trailer and in the movie, where you see them on stage in front of 80,000 people,
 
 [00:13:57] Will:  
-and what do they do to shoot the crowds one day in the well?
+And what do they do to shoot the crowds one day in the well?
 
 [00:13:59] Adam:  
 So what they did was they managed to grab five to seven minute slots between bands at these festivals, where the actors would go out and the cameras would get those key shots. They would sing the song, they get those key shots, and then after the festival closed, they'd keep the sets up for a day or two and get all their reverse angles.
@@ -590,7 +590,7 @@ Right. Brilliant, brilliant, brilliant. But even more than that, apparently the 
 It’s called
 
 [00:14:43] Adam:  
-allows them to extrapolate all the lights that were on stage and replicate them digitally. So they were doing that sonically.
+Allows them to extrapolate all the lights that were on stage and replicate them digitally. So they were doing that sonically.
 
 [00:14:43] Unknown speaker (Norm or Will):  
 Wow!
@@ -626,7 +626,7 @@ And that's not that may be the best song in the film, but it's like there are tw
 Oh.
 
 [00:15:49] Norm:  
-and just as cathartic in the moment. Like even if you've listened to the soundtrack, which I think has like dialogue from the film, you kind of follow the. The thread of the film, like 20, like 26 tracks or something. Even if you've listened dozens of times, the film will still give you the feels.
+And just as cathartic in the moment. Like even if you've listened to the soundtrack, which I think has like dialogue from the film, you kind of follow the. The thread of the film, like 20, like 26 tracks or something. Even if you've listened dozens of times, the film will still give you the feels.
 
 [00:16:03] Adam:  
 Can't wait!
@@ -662,7 +662,7 @@ The final frontier.
 Yeah, exactly. Oh, I want. You know what? Before we get to it, let's do. I watched. I also there's a
 
 [00:16:33] Will:  
-lot of airplane rides this week.
+Lot of airplane rides this week.
 
 [00:16:34] Adam:  
 Bunch of airplane. I've been to like six cities in the last three weeks.
@@ -677,7 +677,7 @@ So there's been a lot of movie watching. I watched Star Trek 2009, which is, if 
 Oh, the Chris Pine, the
 
 [00:16:45] Norm:  
-first
+First
 
 [00:16:46] Adam:  
 Abrams.
@@ -689,7 +689,7 @@ I actually, I like all three of those a lot.
 I do too, but the first one, seriously, the first five minutes of the first one with the dissolution of the ship and the Hemsworth, Chris Hemsworth,
 
 [00:16:59] Will:  
-and the silent.
+And the silent.
 
 [00:17:01] Adam:  
 Dude, that movie holds up 100%.
@@ -704,7 +704,7 @@ As she screams in labor,
 Yeah, it's it is. I like I got yeah I got armchills
 
 [00:17:16] Adam:  
-and Giacchino's score is yeah phenomenal. Okay, but we're not talking about that kind of space. We're talking not we're talking nonfiction.
+And Giacchino's score is yeah phenomenal. Okay, but we're not talking about that kind of space. We're talking not we're talking nonfiction.
 
 [00:17:25] Will:  
 Zachary Quinto is in Hotel Artemis as well.
@@ -716,7 +716,7 @@ Oh, actually, and the line that made me laugh out loud on the plane was when Kir
 Sorry, Norm. I'm going to break you for one more second. But I watched Tag. I did
 
 [00:17:50] Norm:  
-that too.
+That too.
 
 [00:17:51] Will:  
 Which is the movie where Jeremy Renner broke both of his arms on like the first week of shooting?
@@ -737,13 +737,13 @@ It's a movie that lets him be as badass as the most badass in the ensemble, as o
 Well, but I mean, when he's Mission and Mission Impossible, he's you know
 
 [00:18:13] Adam:  
-he broke both his arms.
+He broke both his arms.
 
 [00:18:14] Will:  
 Broke both his arms in the first week of filming on a stunt.
 
 [00:18:14] Adam:  
-what did they do?
+What did they do?
 
 [00:18:14] Will:  
 They put green screen casts on him.
@@ -761,16 +761,16 @@ You know when you stack chairs and they're wobbly and he's on top and then
 Yeah
 
 [00:18:25] Norm:  
-he did a whole sliding thing where he was
+He did a whole sliding thing where he was
 
 [00:18:31] Will:  
-he did it again after he broke his arms because he didn’t realize he’d broken them. Oh my gosh. It's so that movie the first I thought the first like act and a half were really really interesting and then I completely got bored by the end but the stunt work and the effects are pretty good in the beginning
+He did it again after he broke his arms because he didn’t realize he’d broken them. Oh my gosh. It's so that movie the first I thought the first like act and a half were really really interesting and then I completely got bored by the end but the stunt work and the effects are pretty good in the beginning
 
 [00:18:44] Adam:  
 It looks terrible
 
 [00:18:45] Will:  
-it's very dumb so it's extraordinarily dumb
+It's very dumb so it's extraordinarily dumb
 
 [00:18:47] Norm:  
 Okay it's one of those films where it's based on a true story right
@@ -779,19 +779,19 @@ Okay it's one of those films where it's based on a true story right
 Yeah yeah no I know and I know the story
 
 [00:18:52] Norm:  
-and the pitch is that they
+And the pitch is that they
 
 [00:18:53] Will:  
-set up the pitch in the
+Set up the pitch in the
 
 [00:18:54] Norm:  
-these friends have been playing this game of tag forever
+These friends have been playing this game of tag forever
 
 [00:18:58] Will:  
 For decades.
 
 [00:18:59] Norm:  
-but of course in the real world that may be novel and fun but when you fictionalize it like There's so much more interesting fiction you can write. Now, the thing I will point out, completely unrelated to the plot, is at the very end of the movie, they to emphasize this is a true story because they're like, this story isn't really that great, but if you believe it was a true story, if you know, then then that was a cool thing. They show the Wall Street Journal front page in which the story appeared, and it's a fake Wall Street Journal.
+But of course in the real world that may be novel and fun but when you fictionalize it like There's so much more interesting fiction you can write. Now, the thing I will point out, completely unrelated to the plot, is at the very end of the movie, they to emphasize this is a true story because they're like, this story isn't really that great, but if you believe it was a true story, if you know, then then that was a cool thing. They show the Wall Street Journal front page in which the story appeared, and it's a fake Wall Street Journal.
 
 [00:19:27] Adam:  
 What?
@@ -803,7 +803,7 @@ Because if you pull up from that day,
 It wasn’t on the front page.
 
 [00:19:31] Norm:  
-the story that it was not, it was, it technically was like a small paragraph, like you know, it was not the top story. So they had they photoshopped a Wall Street Journal to emphasize that it was on the quote unquote the front page.
+The story that it was not, it was, it technically was like a small paragraph, like you know, it was not the top story. So they had they photoshopped a Wall Street Journal to emphasize that it was on the quote unquote the front page.
 
 [00:19:43] Will:  
 This whole film industry is living a lie. It was I enjoyed the first two thirds of that movie.
@@ -842,7 +842,7 @@ Hannibal Buress, yeah.
 Hannibal Buress and Jeremy Renner, right.
 
 [00:20:09] Will:  
-and Jeremy Renner is the only one of them that's never been tagged. So they're all like, like your hot tub time machine. They're all in different places in their life.
+And Jeremy Renner is the only one of them that's never been tagged. So they're all like, like your hot tub time machine. They're all in different places in their life.
 
 [00:20:18] Adam:  
 That's what it looks like.
@@ -854,16 +854,16 @@ Some of them are having good lives. Some of them not so much.
 All right,
 
 [00:20:19] Will:  
-and you know, yeah,
+And you know, yeah,
 
 [00:20:24] Adam:  
 Okay,
 
 [00:20:25] Will:  
-and yeah,
+And yeah,
 
 [00:20:26] Adam:  
-but another movie came out this last week.
+But another movie came out this last week.
 
 [00:20:27] Will:  
 Yeah,
@@ -872,7 +872,7 @@ Yeah,
 Yeah, Damien Chazelle's third film. How is it that he's only made three films,
 
 [00:20:33] Adam:  
-and he's like in his 30s.
+And he's like in his 30s.
 
 [00:20:33] Norm:  
 Yeah,
@@ -881,7 +881,7 @@ Yeah,
 Really, he's annoyingly competent,
 
 [00:20:37] Norm:  
-and you have to be that competent to make this film.
+And you have to be that competent to make this film.
 
 [00:20:41] Adam:  
 So his other two films are Whiplash and La La Land
@@ -896,10 +896,10 @@ La La Land
 And the first film that he didn't write, he just directed. First Man, of course, we're talking about the Neil Armstrong biopic,
 
 [00:20:54] Adam:  
-starring
+Starring
 
 [00:20:55] Norm:  
-starring Ryan Gosling and
+Starring Ryan Gosling and
 
 [00:20:57] Adam:  
 Claire Foy, and
@@ -908,7 +908,7 @@ Claire Foy, and
 Claire Foy as Janet Armstrong,
 
 [00:20:59] Adam:  
-an amazing, amazing supporting cast.
+An amazing, amazing supporting cast.
 
 [00:21:02] Norm:  
 Yeah, I mean, as we've seen with a lot of space films, and there aren't a lot of films. There are a lot of films, but aren't a lot of them stand out. Apollo 13, of course, is probably the high bar still. I would say
@@ -917,7 +917,7 @@ Yeah, I mean, as we've seen with a lot of space films, and there aren't a lot of
 I totally agree. Yeah,
 
 [00:21:15] Norm:  
-for Apollo era,
+For Apollo era,
 
 [00:21:15] Adam:  
 For real life stuff?
@@ -932,10 +932,10 @@ I think I'd probably put right stuff up there above.
 Well, and I think that's that the other ones to mention. Right, there are two flavors. Apollo 13, I think, is more. It's
 
 [00:21:27] Will:  
-kind of maybe
+Kind of maybe
 
 [00:21:29] Norm:  
-it's a [unclear: light side area / a lot of that area] a little bit exactly right. The more drama, the more dramatic storytelling, whereas the right stuff borders on wanting to be like a documentary.
+It's a [unclear: light side area / a lot of that area] a little bit exactly right. The more drama, the more dramatic storytelling, whereas the right stuff borders on wanting to be like a documentary.
 
 [00:21:37] Will:  
 Well, the right stuff, if you've ever read the Tom Wolfe book, which I highly recommend if you haven't, is very true to the book. Like it is very much a I am a guy here telling the story of these seven people.
@@ -947,7 +947,7 @@ I watched it a few months ago actually for the first time in 20 years, really, r
 I would have thought so. Yeah,
 
 [00:21:54] Adam:  
-absolutely terrific. Jeff Goldblum's in it.
+Absolutely terrific. Jeff Goldblum's in it.
 
 [00:21:57] Will:  
 Oh right, he's one of the reporters.
@@ -1001,7 +1001,7 @@ The we Gina and I went and saw it in the screening, and Ariel was there. Afterwa
 Absolutely,
 
 [00:24:34] Will:  
-felt very true to what, like I know of him. It's not a particularly flattering portrayal of Neil Armstrong in a lot of ways.
+Felt very true to what, like I know of him. It's not a particularly flattering portrayal of Neil Armstrong in a lot of ways.
 
 [00:24:39] Adam:  
 Well, it shot like look. I know, obviously, being a space junkie, I am very familiar with Armstrong's incredible humility, his desire to make sure that all of the engineers that got him to the moon and back are celebrated, not just him. I appreciate his reticence to create a cult of personality, and that comes all the way across in the film. Claire Foy is phenomenal.
@@ -1010,7 +1010,7 @@ Well, it shot like look. I know, obviously, being a space junkie, I am very fami
 She is
 
 [00:25:06] Adam:  
-as his partner, and I, I that. You know, a genuine partner in their relationship, dealing with huge and difficult amounts of loss from the loss of his daughter to the loss of his fellow pilots. I don't know if you recognized his pilot Elliot. I'm sorry. Yeah, yeah. His compatriot Elliot Patrick Fugit from Almost Famous.
+As his partner, and I, I that. You know, a genuine partner in their relationship, dealing with huge and difficult amounts of loss from the loss of his daughter to the loss of his fellow pilots. I don't know if you recognized his pilot Elliot. I'm sorry. Yeah, yeah. His compatriot Elliot Patrick Fugit from Almost Famous.
 
 [00:25:27] Will:  
 That's Almost Famous again.
@@ -1031,7 +1031,7 @@ Yeah. No. No. No. No. This was the other civilian pilot. When they sat down in t
 He died in the
 
 [00:25:41] Will:  
-he died in the crash landing.
+He died in the crash landing.
 
 [00:25:43] Adam:  
 And I also the actor that plays Buzz.
@@ -1043,7 +1043,7 @@ Corey Stoll.
 Corey
 
 [00:25:46] Norm:  
-also from Ant Man. the Wasp. I'm sorry, Ant Man.
+Also from Ant Man. the Wasp. I'm sorry, Ant Man.
 
 [00:25:49] Adam:  
 Look, he's one of those actors. He's like a. I swear, he's a little like a Gene Hackman. Like you put him in your movie, your movie's going to be better. He's always going to come in and just kill at the part you've given.
@@ -1145,13 +1145,13 @@ But yeah, so so it opens the cold open is the X-15 flight, right?
 Yeah,
 
 [00:27:18] Norm:  
-it is.
+It is.
 
 [00:27:18] Will:  
 And like it's a terrifying moment, like the
 
 [00:27:22] Adam:  
-the that X-15 suit. By the way, built by Ryan Nagata. We had it here in the shop.
+The that X-15 suit. By the way, built by Ryan Nagata. We had it here in the shop.
 
 [00:27:26] Will:  
 It's so pretty.
@@ -1250,7 +1250,7 @@ Yes, like that's the thing. The film constantly shows you just how tenuous the b
 Even, even, like the especially on the Gemini stuff and X-15 stuff, it it's a little bit softened on the shift to Apollo because it feels like third generation. We kind of finally started figuring out how to build that stuff a little bit more reliably or a little bit more polished. But yeah, it was it especially like and it was really sold by the cinematography in the film where when he's in a high G situation in the X-15, the close up the shot that you're seeing is from the astronaut's perspective always. So you see his face. You feel it's a really tight lens. You feel how small that space is and how cramped he is in the
 
 [00:30:48] Norm:  
-rickety. It sounds rickety. Yeah, looks rickety.
+Rickety. It sounds rickety. Yeah, looks rickety.
 
 [00:30:51] Adam:  
 They work really hard to show that, and
@@ -1277,7 +1277,7 @@ No, and a F A 18 is the Hornet is such an ludicrously stable machine that no, I 
 There was no shaking or anything like that?
 
 [00:31:36] Adam:  
-no, no, no, no, no. That's the apex of our. It's not the apex, but like that is a machine built to do that. This is the sequence in the X-15. It's like that's the first plane to go this crazy fast, and when he's bouncing off the atmosphere, that was so intense.
+No, no, no, no, no. That's the apex of our. It's not the apex, but like that is a machine built to do that. This is the sequence in the X-15. It's like that's the first plane to go this crazy fast, and when he's bouncing off the atmosphere, that was so intense.
 
 [00:31:52] Will:  
 Yeah.
@@ -1289,7 +1289,7 @@ And you talk about the shaky camera. It's not just in the cockpit, but even ever
 Yeah,
 
 [00:32:13] Norm:  
-the camera floats around; it's loose. And the only time the camera is still is after they land.
+The camera floats around; it's loose. And the only time the camera is still is after they land.
 
 [00:32:21] Adam:  
 Oh.
@@ -1301,7 +1301,7 @@ And the moment they land, he steps and he says the line, and he takes the breath
 Long.
 
 [00:32:27] Norm:  
-and there's a long pan that goes all the way around, and that's the only time it's a steady.
+And there's a long pan that goes all the way around, and that's the only time it's a steady.
 
 [00:32:31] Adam:  
 It's just on sticks. Wow. I also really appreciated the family sequences, the way in which the movie treats children. The children aren't in the movie for much more than like maybe five or eight minutes of screen time all told.
@@ -1310,7 +1310,7 @@ It's just on sticks. Wow. I also really appreciated the family sequences, the wa
 They're present,
 
 [00:32:49] Adam:  
-but they're present throughout the whole film in a way that feels really natural and has a lot of veracity to it.
+But they're present throughout the whole film in a way that feels really natural and has a lot of veracity to it.
 
 [00:32:56] Will:  
 Well, a lot of the storytelling about the relationship with the astronauts and their families happens in the context of. Yeah, we're working six days a week on this crash program to beat the Russians.
@@ -1325,7 +1325,7 @@ But we take Sunday afternoons off and have barbecues
 Yeah.
 
 [00:32:56] Will:  
-with our coworkers and their spouses, and like a there's a ton of, hey, the wives are all having a hard time, the spouses are all having a hard time, the astronauts are all worried about this incredible thing they're doing and the fact that they're going to get beat by the Russians and have been consistently beaten by the Russians every step along the way.
+With our coworkers and their spouses, and like a there's a ton of, hey, the wives are all having a hard time, the spouses are all having a hard time, the astronauts are all worried about this incredible thing they're doing and the fact that they're going to get beat by the Russians and have been consistently beaten by the Russians every step along the way.
 
 [00:32:56] Norm:  
 Yeah.
@@ -1355,16 +1355,16 @@ I and then the other thing was I felt like I didn't I had to go and look on IMDb
 Yeah.
 
 [00:35:00] Will:  
-or Gordon Cooper, but he was Deke Slayton, right? And you pick that up throughout the thing, but it was a little bit it was a little bit unclear.
+Or Gordon Cooper, but he was Deke Slayton, right? And you pick that up throughout the thing, but it was a little bit it was a little bit unclear.
 
 [00:35:10] Norm:  
 So it's really interesting who this film was for, because
 
 [00:35:14] Will:  
-it was yeah
+It was yeah
 
 [00:35:15] Norm:  
-like you know is it for people who are really into space or is it for a little wider audience?
+Like you know is it for people who are really into space or is it for a little wider audience?
 
 [00:35:20] Will:  
 It feels like it was for people who are really into space.
@@ -1385,13 +1385,13 @@ I do too. I do too. I so I as a space nut, I really enjoyed this film. As a film
 Yeah,
 
 [00:37:01] Adam:  
-so highly rated.
+So highly rated.
 
 [00:37:01] Will:  
 Obsession,
 
 [00:37:01] Adam:  
-very, very satisfying.
+Very, very satisfying.
 
 [00:37:04] Will:  
 I would
@@ -1412,10 +1412,10 @@ I really, I walked away from the screening. It was a really unkind portrait of p
 There but for the grace.
 
 [00:37:41] Will:  
-yeah, and definitely a bad husband. Yeah,
+Yeah, and definitely a bad husband. Yeah,
 
 [00:37:46] Norm:  
-so one thing I am curious about, I want to get your thoughts on, and I want to spoil this part of the film, but there is something that happens on this that has historical, if it's true, would have historical significance, but at very best is apocryphal, but probably fiction.
+So one thing I am curious about, I want to get your thoughts on, and I want to spoil this part of the film, but there is something that happens on this that has historical, if it's true, would have historical significance, but at very best is apocryphal, but probably fiction.
 
 [00:38:00] Adam:  
 I had never heard of this before.
@@ -1427,7 +1427,7 @@ I went back and did some fairly extensive internet research. There was literally
 Yeah,
 
 [00:38:02] Will:  
-and were asking the same question.
+And were asking the same question.
 
 [00:38:17] Adam:  
 Look, I didn't think that that moment was necessary. I understood why in Hollywood's desire for a script that ties up and neatly creates circles, because Hollywood loves scripts that call back to themselves. That that was a satisfying moment for the film to have, but I didn't think it was necessary.
@@ -1436,7 +1436,7 @@ Look, I didn't think that that moment was necessary. I understood why in Hollywo
 Yeah,
 
 [00:38:17] Adam:  
-it wasn't necessary for me to emotionally connect with the film across the full arc of Armstrong's.
+It wasn't necessary for me to emotionally connect with the film across the full arc of Armstrong's.
 
 [00:38:44] Norm:  
 It just felt in for a film that has so much attention to detail on the technical aspects, and who knows about the emotional truths of the film because that's for Neil Armstrong and his family, right? It was. I also felt it was unnecessary. I felt it was. If true, it would have been amazing.
@@ -1445,7 +1445,7 @@ It just felt in for a film that has so much attention to detail on the technical
 Yeah,
 
 [00:38:44] Norm:  
-but realizing now that that was just. Made for the emotional satisfaction of the film, I felt like yeah, it was a little too much.
+But realizing now that that was just. Made for the emotional satisfaction of the film, I felt like yeah, it was a little too much.
 
 [00:39:09] Will:  
 If it, look, that whole thread was every parent's worst nightmare.
@@ -1532,7 +1532,7 @@ Oh, really? Yeah, really beautifully done and very subtle. Again, this is Chazel
 I'm very hopeful,
 
 [00:40:59] Norm:  
-and we will be. There will be more coverage of First Man on Tested this weekend. Next, we have a video.
+And we will be. There will be more coverage of First Man on Tested this weekend. Next, we have a video.
 
 [00:41:04] Adam:  
 Oh, cool.

@@ -38,7 +38,7 @@ I've noticed the same thing, and you my normal day job is quiet to dead right no
 No, but it's really
 
 [00:01:42] Adam:  
-also turning off a breaker and changing a light switch is a very satisfying home operation.
+Also turning off a breaker and changing a light switch is a very satisfying home operation.
 
 [00:01:47] Will:  
 Yeah, it's like 20 minutes if everything goes right, and it feels really good when it's done. And then we have these fancy new light switches, which is really nice.
@@ -92,16 +92,16 @@ Yeah. Well, it's important talking to your family members, talking to your frien
 Hey, Adam, I noticed you're recording from a new location today, and
 
 [00:07:29] Adam:  
-yes,
+Yes,
 
 [00:07:30] Norm:  
-ah, before I, I don't know if people know where it is, and I'll want you to talk about that. But if you're watching the video, you'll notice Adam has bookcases. You have bookcases behind you, and did you know there's a Twitter account now that reviews like the correspondents and who you see on cable television and all their sets because all of everyone's standing with bookcases behind them. They're, it's a wide range of bookcase styles, which books are prominently displayed, which spines are displayed,
+Ah, before I, I don't know if people know where it is, and I'll want you to talk about that. But if you're watching the video, you'll notice Adam has bookcases. You have bookcases behind you, and did you know there's a Twitter account now that reviews like the correspondents and who you see on cable television and all their sets because all of everyone's standing with bookcases behind them. They're, it's a wide range of bookcase styles, which books are prominently displayed, which spines are displayed,
 
 [00:08:01] Adam:  
 Oh.
 
 [00:08:02] Norm:  
-and it becomes a whole subtext into the persona that expert wants to portray in this new home production studio.
+And it becomes a whole subtext into the persona that expert wants to portray in this new home production studio.
 
 [00:08:12] Adam:  
 I hadn't even considered that, but sure, like Woody Allen in " Play It Again, Sam," opening interesting books to leave around his house, so he seems really educated and erudite.
@@ -113,7 +113,7 @@ Yes, I'll read an example. The Twitter account is B Credibility, and for one exa
 Have they found anybody who has, like,
 
 [00:08:55] Adam:  
-is it B E Credibility?
+Is it B E Credibility?
 
 [00:08:57] Norm:  
 No, just letter B and credibility. No space or anything.
@@ -164,7 +164,7 @@ It's so. It was. It was my mom. My parents had one of these, and the sound it ma
 My first office job was in. Everybody had those on their desks. Well, everybody that did real work had those on their desks, and it was at a congressman's office, and they had a knob on the side that you could type a letter into, and it would type whoever typed the letter into program and had to type it exactly right, because it would you know if you made a mistake it would backspace the mistakes too, and you could do up to like 30 letters that were mechanically stored in the typewriter. It was amazing. Amazing,
 
 [00:11:44] Adam:  
-crazy, crazy.
+Crazy, crazy.
 
 [00:11:44] Will:  
 I know the future.
@@ -281,7 +281,7 @@ Somebody had recommended it to me as because it's on Criterion right now, and I 
 Yeah,
 
 [00:17:27] Will:  
-look, everyone involved, I like. Yeah,
+Look, everyone involved, I like. Yeah,
 
 [00:17:29] Adam:  
 Cassavetes is really, really important in American filmmaking, and outside of film school doesn't get a lot of play, doesn't make a lot of top 10 lists. But like he's one of the sort of architects of the independent film business. He was doing independent film before it was called that, and the actors that he worked with early in his career, who then because of their incredible acting skills became big stars. I mean, there's this joke about how in the '70s they learned that ugly people could be movie stars.
@@ -296,16 +296,16 @@ People like Gene Hackman and Dustin Hoffman who weren't classically handsome. Ca
 And this isn't a movie he directed. He just stars in it, right? But if that's a movie, I think is it is an important film. It is on Criterion Collection, and I think in the U.S. there's a website where you can stream it for free. I'll put a link. Let's we'll talk about that next week. I did get I did watch it, and I will say it's yeah,
 
 [00:18:40] Will:  
-it's intense.
+It's intense.
 
 [00:18:40] Norm:  
 One that we'll have it's very intense. It's low. It's '70s, and
 
 [00:18:44] Adam:  
-yeah,
+Yeah,
 
 [00:18:45] Norm:  
-you have the Criterion Collection, and I'm gonna do this as a sales pitch for that because the Criterion Channel is a really awesome streaming service that I think everyone should should try at least for the two weeks that it's free.
+You have the Criterion Collection, and I'm gonna do this as a sales pitch for that because the Criterion Channel is a really awesome streaming service that I think everyone should should try at least for the two weeks that it's free.
 
 [00:18:59] Adam:  
 It's amazing. It's totally amazing. I managed to get it up on my Samsung TV, which is tricky because the Samsung televisions don't have a Criterion app. I had to buy a Roku box. It doesn't work just using the Roku channel on the Samsung. I had to buy a Roku box, which was cheap. It was like $20, and through Roku, I was able to sign on to my Criterion and have it. And I watched Wong Kar-wai's In the Mood for Love, Until the End of the World, Seven Samurai, yeah, all that within the first couple of weeks of having it. It's fantastic.
@@ -371,7 +371,7 @@ He was going to pass out when he saw it. Full movement. You got movement back. E
 I have most movement. You can see it's not fully achieving the
 
 [00:22:07] Will:  
-still a little swollen.
+Still a little swollen.
 
 [00:22:08] Adam:  
 Look, this is also the finger that I smashed. It. I think it's taking it a little personally.
@@ -434,7 +434,7 @@ And was that done through the projection?
 I think some of it's done through projection, but a lot of it is actually practically practical filming in San Francisco exteriors. Yeah,
 
 [00:25:06] Will:  
-like B units of cars driving around and stuff like that.
+Like B units of cars driving around and stuff like that.
 
 [00:25:09] Norm:  
 Because those plates when they would do the old films, and it's something they did in The Matrix too, right? When Neo goes back. Into the Matrix. Do you remember when he on the mission, right? And he sees the world. He goes, " I used to, you know, get Chinese food there." Holy shit! Right. That whole scene was filmed with a projection, a plate, so he would be distanced from the world that he knew. Right.
@@ -566,7 +566,7 @@ Oh God.
 I might not have been the first stop, but I know they played the Cow Palace.
 
 [00:30:58] Will:  
-on that first tour. Wow. Yeah, I thought. Yeah, the um, the that crash ended at one of our first Norman and my the first places that Norman and I worked together. The the where the bad guys crash into construction equipment, and I assume the construction equipment they crash into is when they were building that building because it's it was built that movie was shot so, happy coincidence for the filmmakers,
+On that first tour. Wow. Yeah, I thought. Yeah, the um, the that crash ended at one of our first Norman and my the first places that Norman and I worked together. The the where the bad guys crash into construction equipment, and I assume the construction equipment they crash into is when they were building that building because it's it was built that movie was shot so, happy coincidence for the filmmakers,
 
 [00:31:19] Adam:  
 Totally unconnected to any of this. Norm, you know the one day build that I uploaded last week of the battery charger.
@@ -602,7 +602,7 @@ Wow. For some reason it's not lighting up now. I don't know why. Shoot.
 Well,
 
 [00:32:00] Adam:  
-was just a few minutes ago.
+Was just a few minutes ago.
 
 [00:32:01] Will:  
 Cool story.
@@ -626,7 +626,7 @@ Mikey and Nicky. I'm going to try and get on that.
 Directed by Elaine May, who went on to direct Ishtar. So
 
 [00:32:19] Adam:  
-don't take that as her the worst thing you could do for Elaine May is mention Ishtar. That's an early part of discussing her.
+Don't take that as her the worst thing you could do for Elaine May is mention Ishtar. That's an early part of discussing her.
 
 [00:32:27] Will:  
 That's what I was going to say. My point was she got railroaded because of she had one commercial lack of success, got pushed into doing Ishtar, and then like didn't show up for like 15 years until Primary Colors came out. But I'm super excited to watch this movie and
@@ -650,7 +650,7 @@ Right. Okay.
 No, no,
 
 [00:33:11] Norm:  
-not a comedy. I mean, I don't know how much you know about the plot. I will say it starts off slow, not a comedy, and it's a movie that really works - a story that works really well as a play. I could really imagine it as a play, also.
+Not a comedy. I mean, I don't know how much you know about the plot. I will say it starts off slow, not a comedy, and it's a movie that really works - a story that works really well as a play. I could really imagine it as a play, also.
 
 [00:33:23] Adam:  
 Interesting.
@@ -701,7 +701,7 @@ What Norm? What's coming up on the site this week?
 We got two builds from you, Adam. You've been cranking out builds. You build. I'll tease them out you got a an upgrade to your lathe that you do, as well as to I think it's table saw. So
 
 [00:35:13] Adam:  
-can I tell you, Norm, that just today before we did this, I shot two tooltips and three. Four show and tells, and two tool tips today.
+Can I tell you, Norm, that just today before we did this, I shot two tooltips and three. Four show and tells, and two tool tips today.
 
 [00:35:22] Norm:  
 Good God, man!
@@ -710,7 +710,7 @@ Good God, man!
 Yeah,
 
 [00:35:24] Norm:  
-slow down, Adam. You're making everybody else look bad.
+Slow down, Adam. You're making everybody else look bad.
 
 [00:35:26] Adam:  
 I'm hoping to get to a one day build this week. I have a couple of ideas.

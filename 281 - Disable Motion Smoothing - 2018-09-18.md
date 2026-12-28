@@ -38,7 +38,7 @@ Hold on, I'll tell you because it was a very recent one.
 This is the thing with podcasts and radio. Yeah, you're really into it when you're listening to it, but what sticks? It's gone
 
 [00:01:19] Will:  
-as soon as I put my key in the front door.
+As soon as I put my key in the front door.
 
 [00:01:21] Norm:  
 That's right. But the feeling while you're in it.
@@ -86,7 +86,7 @@ And as a result, they're better at making video games because when they say one 
 Look, I'll tell you, talking about stuff is completely useful. There are many of the primary realizations I had about what MythBusters was about came about on stage in interviews with a interlocutor and Jamie and I,
 
 [00:03:09] Norm:  
-and when it's for the public, there are some stakes to it, and you're definitely in a different frame of mind.
+And when it's for the public, there are some stakes to it, and you're definitely in a different frame of mind.
 
 [00:03:14] Adam:  
 Yeah, and you know you want to explain something. Something happens off the cuff, and you're like, oh my god, that's deeply true. Hold on, that actually changes the way I think about making this show, and that's like I love that process.
@@ -104,13 +104,13 @@ Well, no, no, but I mean we watched that first season, and I think everybody, I 
 Yeah,
 
 [00:03:53] Norm:  
-my point is, do it for the right reasons.
+My point is, do it for the right reasons.
 
 [00:03:54] Will:  
 Yeah,
 
 [00:03:54] Adam:  
-of course.
+Of course.
 
 [00:03:54] Will:  
 I mean, you're not going to make a ton of money podcasting.
@@ -122,7 +122,7 @@ As a tangential note to that, I was making a commercial with we did Jamie and I 
 Yeah.
 
 [00:04:10] Adam:  
-and it was super. The Corning was an amazing company to work for. They're an amazing company, full stop. Right, like it was an easy yes for a giant corporate client. And the we brought in Drew Takahashi, who used to be one of the owners of Colossal Pictures, my old boss, and he directed the crap out of this thing. It was stunning, and the edit was great. And I said to a friend of mine who's a longtime commercial director, " Is it ever this great?" He's like, " Yeah, occasionally it's this great." And I'm like, " How do you keep that going?" And he's like, " You can't." And I was like, " Really? Like even if this client hired me again?" And he goes, " Here's the thing: when a commercial is really good, and working on it is really good, and then it like goes on to be good and win awards, if you do another commercial for the same company, all of a sudden everyone now wants in on the success train, and they will jump in with their opinions, and there'll be all of these cooks in the kitchen, and it will be shit."
+And it was super. The Corning was an amazing company to work for. They're an amazing company, full stop. Right, like it was an easy yes for a giant corporate client. And the we brought in Drew Takahashi, who used to be one of the owners of Colossal Pictures, my old boss, and he directed the crap out of this thing. It was stunning, and the edit was great. And I said to a friend of mine who's a longtime commercial director, " Is it ever this great?" He's like, " Yeah, occasionally it's this great." And I'm like, " How do you keep that going?" And he's like, " You can't." And I was like, " Really? Like even if this client hired me again?" And he goes, " Here's the thing: when a commercial is really good, and working on it is really good, and then it like goes on to be good and win awards, if you do another commercial for the same company, all of a sudden everyone now wants in on the success train, and they will jump in with their opinions, and there'll be all of these cooks in the kitchen, and it will be shit."
 
 [00:05:06] Norm:  
 Because by virtue of you doing a commercial and working for someone in the first place as work for hire,
@@ -173,13 +173,13 @@ That was a really well done.
 You said
 
 [00:06:25] Will:  
-award. Well done.
+Award. Well done.
 
 [00:06:26] Norm:  
 I'm like, ooh,
 
 [00:06:27] Will:  
-there you go. If we ever, if there's ever a podcasting award for best segue, I feel like,
+There you go. If we ever, if there's ever a podcasting award for best segue, I feel like,
 
 [00:06:32] Norm:  
 Ah man, that's like a lower tier podcast award.
@@ -188,7 +188,7 @@ Ah man, that's like a lower tier podcast award.
 Potty,
 
 [00:06:35] Norm:  
-potty. There you go.
+Potty. There you go.
 
 [00:06:37] Will:  
 The potty. It's like a little toilet with a microphone sticking out.
@@ -218,7 +218,7 @@ I did not watch them.
 Well, they do two sets of Emmys because last Sunday, I was looking at
 
 [00:06:57] Adam:  
-the creative arts Emmys.
+The creative arts Emmys.
 
 [00:06:58] Will:  
 Is it the Emmys? And then it wasn't. It was kind of the Emmys.
@@ -233,7 +233,7 @@ At least you were nominated eight times. I'm not bitter. At least you were nomin
 Me and Megan Amram are on the same team,
 
 [00:07:12] Norm:  
-and Kumail from Silicon Valley. Silicon Valley has won whatever the streak is for losing every single Emmy they've ever been nominated for.
+And Kumail from Silicon Valley. Silicon Valley has won whatever the streak is for losing every single Emmy they've ever been nominated for.
 
 [00:07:12] Adam:  
 Really?
@@ -260,7 +260,7 @@ Oh, he's wonderful. He's fantastic. But I really appreciate that RuPaul's been t
 I mean,
 
 [00:07:43] Adam:  
-this is a category I wanted to get nominated in several times and paid for campaigns. Jamie and I did, and it never came to fruition. But like, I'm glad there's some new blood, and RuPaul's a terrific recipient and well deserved.
+This is a category I wanted to get nominated in several times and paid for campaigns. Jamie and I did, and it never came to fruition. But like, I'm glad there's some new blood, and RuPaul's a terrific recipient and well deserved.
 
 [00:07:57] Will:  
 It's funny because you watch that like I watched Survivor. I've watched a lot of Amazing Race over the years. Like watching somebody who's really adroit at that kind of hosting is because like it's not like I mean, Phil. Phil doesn't ask a lot of questions. He's not trying to get information out of the players. Yeah. But when Jeff Probst is trying to elicit the reaction he wants, he's playing those contestants like a piano.
@@ -305,7 +305,7 @@ As he points out, the women always do better than the men.
 Yeah,
 
 [00:09:26] Adam:  
-on that show,
+On that show,
 
 [00:09:31] Will:  
 Hot Ones is a YouTube series where I can't remember the host name, but he they basically have an escalating series of wings.
@@ -317,7 +317,7 @@ It's Shameful that we don't have his name at the tip of our tongues because he's
 While they're having this incredible mouth experience,
 
 [00:10:09] Adam:  
-and you get to see people kind of stripped bare.
+And you get to see people kind of stripped bare.
 
 [00:10:11] Will:  
 It's very good.
@@ -338,7 +338,7 @@ Oh, I know, but I want you to say that because like you're campaigning. Clearly,
 I am. I want to be on this show, and I'm ready. I'm ready. I you know at least
 
 [00:10:26] Will:  
-don't touch your eyes.
+Don't touch your eyes.
 
 [00:10:28] Norm:  
 We can make an audition video. We can make an audition video.
@@ -347,7 +347,7 @@ We can make an audition video. We can make an audition video.
 Exactly. I had the hot fried chicken from Westbury yesterday for lunch,
 
 [00:10:33] Will:  
-and I had a sandwich at the Presidio picnic on Sunday.
+And I had a sandwich at the Presidio picnic on Sunday.
 
 [00:10:36] Adam:  
 Yeah.
@@ -359,7 +359,7 @@ From Hot Bird in Oakland,
 Yeah,
 
 [00:10:39] Will:  
-that was just ah, it was like a sweet bun with some slaw and some pickles, and then this fried chicken breast that had, ah, like the breading almost crumbled. It was unlike anything I'd ever had.
+That was just ah, it was like a sweet bun with some slaw and some pickles, and then this fried chicken breast that had, ah, like the breading almost crumbled. It was unlike anything I'd ever had.
 
 [00:10:52] Adam:  
 Wow.
@@ -383,7 +383,7 @@ Yes, back to the Emmys. Emmys like every award show. When we talk about like the
 No, no, no. It is small groups of peers for each of the categories in general, and then there are several categories that are voted on by the entire
 
 [00:11:26] Will:  
-the big categories, right?
+The big categories, right?
 
 [00:11:26] Norm:  
 Yeah. But and in the general public, I think that's not as transparent as it always can be because the assumption the public way it's presented these big awards is that these are the definitive ranking. Like this is like it will stand the test of time.
@@ -398,13 +398,13 @@ It will be in the tome as the best of that year.
 Oh no, I'm quite sure because having being an Emmy member and a voter, I get these packets, and there are only certain categories I'm allowed to vote in because of my the specificity of my job. I'm quite convinced there are so many categories in which you know the votes. Being decided by 10 or 15 people, I think the margins are probably very small. Sometimes,
 
 [00:12:07] Norm:  
-and as we are familiar with, because you know we've won Webby's
+And as we are familiar with, because you know we've won Webby's
 
 [00:12:07] Adam:  
 Right
 
 [00:12:07] Norm:  
-for Tested, the submission process. There's so much stuff to watch, right? A lot of times, it's what's submitted for the panel to vote on. Is it? It's your best foot forward, but it's the one foot, not necessarily the entire path you took.
+For Tested, the submission process. There's so much stuff to watch, right? A lot of times, it's what's submitted for the panel to vote on. Is it? It's your best foot forward, but it's the one foot, not necessarily the entire path you took.
 
 [00:12:25] Adam:  
 Well, and the other problem while we're talking about Emmy stuff is that we're living this amazing age of television where things are happening that are deeper than comedy or drama.
@@ -413,7 +413,7 @@ Well, and the other problem while we're talking about Emmy stuff is that we're l
 Yeah,
 
 [00:12:40] Adam:  
-and I feel like this is something that we dealt with on MythBusters, and this isn't sour grapes. It's just you know talk about it. Like there are like seven different genres of reality television, and many times the roster of nominees in our category would be like five different types of show, and they have reality competition, they have reality scripted and unscripted, but even still, like within fiction and nonfiction television. I there are far more categories, and I'm not saying you have to accommodate every single one, but right now it feels like they're very limited.
+And I feel like this is something that we dealt with on MythBusters, and this isn't sour grapes. It's just you know talk about it. Like there are like seven different genres of reality television, and many times the roster of nominees in our category would be like five different types of show, and they have reality competition, they have reality scripted and unscripted, but even still, like within fiction and nonfiction television. I there are far more categories, and I'm not saying you have to accommodate every single one, but right now it feels like they're very limited.
 
 [00:13:13] Will:  
 Well, it's a Golden Globe problem of the you know the Martian as best comedy or musical.
@@ -488,7 +488,7 @@ But it's still a really important movie to me.
 And it's probably not the same to you now as when you watched as a kid because of the way you watched it is different. Yeah. And every the great thing about technology and the availability of these films is we are getting to watch these films. In closer to the original,
 
 [00:17:10] Will:  
-exceptional segue.
+Exceptional segue.
 
 [00:17:11] Adam:  
 I was also really impressed.
@@ -503,7 +503,7 @@ This is amazing.
 We had an email from a friend of ours
 
 [00:17:24] Will:  
-from Kevin Kelly, friend of the show, last night. Sent Norman and I an email yesterday. Sent Norman and I an email and sent a link to an article about Christopher Nolan's cut campaign against motion smoothing on TV.
+From Kevin Kelly, friend of the show, last night. Sent Norman and I an email yesterday. Sent Norman and I an email and sent a link to an article about Christopher Nolan's cut campaign against motion smoothing on TV.
 
 [00:17:37] Adam:  
 Which is so. This to be clear, this is like you buy a brand new television from Best Buy and bring it home and put a DVD player in and watch an old movie in it, and it's going to look crisper than you often.
@@ -512,7 +512,7 @@ Which is so. This to be clear, this is like you buy a brand new television from 
 Yeah,
 
 [00:17:52] Adam:  
-it will look crisper than you ever saw it before, and will almost look like soap opera video in its overscanned look. It doesn't have that 24 frame per second sort of lull that normal film does. It doesn't have grain that's been taken out by the deinterlacing and whatever stuff they're doing. It drives me absolutely batty.
+It will look crisper than you ever saw it before, and will almost look like soap opera video in its overscanned look. It doesn't have that 24 frame per second sort of lull that normal film does. It doesn't have grain that's been taken out by the deinterlacing and whatever stuff they're doing. It drives me absolutely batty.
 
 [00:18:12] Norm:  
 And so much of that stuff that's built in the TVs and the problem that we agree is it's being turned on by default is that it compensates for the medium that a lot of television is transferred today, like the poor digital signals. They're cleaning up the poor sports signals.
@@ -539,22 +539,22 @@ Walter Murch, the amazing sound designer for the Conversation, director of Retur
 Well, so motion smoothing is the latest in a long line of features that TV manufacturers have turned on to make their TV look awesome when it's on the wall at Best Buy and you are sitting there going, " Well, this one looks a little bit brighter than that one. I should that you know." And that's how people make their decision sometimes. And to
 
 [00:19:34] Adam:  
-be clear, often the ones on the wall are way over tuned to
+Be clear, often the ones on the wall are way over tuned to
 
 [00:19:38] Will:  
-always
+Always
 
 [00:19:38] Adam:  
 Yeah
 
 [00:19:39] Will:  
-demo mode 100% of the time.
+Demo mode 100% of the time.
 
 [00:19:40] Adam:  
 Yeah,
 
 [00:19:40] Will:  
-when you try to, in fact, actually most of the time when you buy a new TV and turn it on, now it says, " Hey, is this for the showroom or is this for your house?"
+When you try to, in fact, actually most of the time when you buy a new TV and turn it on, now it says, " Hey, is this for the showroom or is this for your house?"
 
 [00:19:46] Adam:  
 Oh, does it really?
@@ -566,10 +566,10 @@ Mine did when I bought my TV years ago.
 Wow,
 
 [00:19:47] Will:  
-you so and that and right now that affects the color saturation. I think part of what Christopher Nolan is saying is that hey, maybe we should put motion smoothing in that category too, or maybe we should be smarter about it. But
+You so and that and right now that affects the color saturation. I think part of what Christopher Nolan is saying is that hey, maybe we should put motion smoothing in that category too, or maybe we should be smarter about it. But
 
 [00:20:02] Adam:  
-we should be smarter about it. It makes movies look like crap.
+We should be smarter about it. It makes movies look like crap.
 
 [00:20:05] Will:  
 Well, and what it does is it fills, it interpolates additional frames in between the frames that are there to get it to 60 hertz or 120 hertz or whatever the
@@ -581,7 +581,7 @@ Right. And it doesn't feel like film. It doesn't. I mean, I'm a proponent of det
 I'm going to take to a logical extreme because I think we can all agree motion smoothing bad. Getting rid of grain necessarily sometimes
 
 [00:20:31] Will:  
-getting rid of, if the film was shot with grain and you master the grain out which if you denoise the grain you've done a bad thing.
+Getting rid of, if the film was shot with grain and you master the grain out which if you denoise the grain you've done a bad thing.
 
 [00:20:38] Norm:  
 And to be fair, it's not just the TV manufacturers do this. Sometimes it's the studios themselves as they release their remaster versions.
@@ -590,7 +590,7 @@ And to be fair, it's not just the TV manufacturers do this. Sometimes it's the s
 Well, it’s the remastering houses
 
 [00:20:47] Norm:  
-on exactly so on DVD and Blu-ray.
+On exactly so on DVD and Blu-ray.
 
 [00:20:48] Adam:  
 Right. What you bring the point you bring up is the question is how do we value film as historical artifact in our culture? And there was a long article, God, I can't even remember where I read it a couple of weeks ago about the fact that even the most numerous the streaming service with the most numerous amount of videos has a fraction. Of the number of films that you could own on DVD, like there are video stores in the United States with 15,000 to 20,000 titles that you can go see in really faithful original formats, and what does Amazon have? 2,500 films.
@@ -608,7 +608,7 @@ And so it shouldn't be expected that because you can stream it, that now the who
 Brian Tallerico from ebert. Com and a bunch of other places
 
 [00:21:56] Adam:  
-showing a Die Hard,
+Showing a Die Hard,
 
 [00:21:57] Will:  
 Die Hard on HBO. It's like it's. I mean, I have the pictures here. It's a first. You see the Blu-ray, and it's the 2.39 to one original aspect ratio of the film, and there's bars above and below, and then you scroll over and you see what Netflix looks like or HBO now looks like. And it's a crop.
@@ -710,13 +710,13 @@ I have to imagine that big services like Netflix and Hulu and Amazon and Filmstr
 Right
 
 [00:26:16] Will:  
-and like they look at that stuff as a really good indicator about what people want to watch. I think I mean I think that it is important to think about how these kind of ephemeral streaming services are impacting our archives. This is why I run a Plex server. Yeah, I have a machine that runs in my garage around the clock and has a couple thousand movies on it that I've ripped off of Blu-rays and DVDs because it's the stuff that I want to have available whether Amazon or Netflix or whatever has a deal with the places you know.
+And like they look at that stuff as a really good indicator about what people want to watch. I think I mean I think that it is important to think about how these kind of ephemeral streaming services are impacting our archives. This is why I run a Plex server. Yeah, I have a machine that runs in my garage around the clock and has a couple thousand movies on it that I've ripped off of Blu-rays and DVDs because it's the stuff that I want to have available whether Amazon or Netflix or whatever has a deal with the places you know.
 
 [00:26:16] Unknown speaker:  
 Yeah,
 
 [00:26:54] Will:  
-and this is going to be more relevant next year when Disney turns on their streaming service and all of the Disney, all of the Marvel, all the Star Wars stuff drops off of Netflix and Amazon.
+And this is going to be more relevant next year when Disney turns on their streaming service and all of the Disney, all of the Marvel, all the Star Wars stuff drops off of Netflix and Amazon.
 
 [00:27:04] Adam:  
 All yeah, that's going to be a weird world.
@@ -761,7 +761,7 @@ Yeah, it's just a subset of the extras. Most of the extras will always be on the
 I did not,
 
 [00:27:54] Will:  
-but all of my like the
+But all of my like the
 
 [00:27:55] Adam:  
 Ownership is dead.
@@ -782,22 +782,22 @@ Yeah, but it turns out it might have been a region coding. Issue that he was hav
 Oh, this I did
 
 [00:28:15] Adam:  
-there are many layers to this story.
+There are many layers to this story.
 
 [00:28:18] Norm:  
 The story is that someone was extremely frustrated with iTunes because they
 
 [00:28:23] Adam:  
-don't get me wrong. There are a million and a half reasons to be frustrated with the scourge on humanity that is iTunes, but
+Don't get me wrong. There are a million and a half reasons to be frustrated with the scourge on humanity that is iTunes, but
 
 [00:28:30] Norm:  
 No, and on Windows, on Mac, and but the service for buying, I'm for renting movies. Bought a quote unquote bought
 
 [00:28:30] Adam:  
-bought a movie,
+Bought a movie,
 
 [00:28:30] Norm:  
-thought they bought a movie as
+Thought they bought a movie as
 
 [00:28:39] Will:  
 Everyone does.
@@ -806,7 +806,7 @@ Everyone does.
 Exactly, yeah. And then the movie iTunes lost the rights to deliver
 
 [00:28:46] Adam:  
-his movie disappeared from his library, and when he reached out to iTunes, they were like, " Oh, that movie is no longer available on our service.
+His movie disappeared from his library, and when he reached out to iTunes, they were like, " Oh, that movie is no longer available on our service.
 
 [00:28:54] Norm:  
 So here's a code for three rentals or something.
@@ -818,22 +818,22 @@ Here's a 5.99 code for a free rental. However, it turns out, and this sounds ver
 Yeah,
 
 [00:28:56] Adam:  
-that it might have been a region coding thing. He might have moved to a different region,
+That it might have been a region coding thing. He might have moved to a different region,
 
 [00:29:05] Will:  
-so he like went to Japan or something, and it
+So he like went to Japan or something, and it
 
 [00:29:07] Adam:  
-didn't work because he
+Didn't work because he
 
 [00:29:07] Will:  
-was in Japan.
+Was in Japan.
 
 [00:29:08] Adam:  
 If you owned a DVD that was region coded, which they almost all of them are,
 
 [00:29:13] Norm:  
-you'd have to buy a region
+You'd have to buy a region
 
 [00:29:13] Unknown speaker:  
 You’d have exactly that problem.
@@ -866,7 +866,7 @@ I can point. The frustration springs out is the concept of ownership and what is
 It does. It does.
 
 [00:29:40] Norm:  
-even when you buy the disc, you are buying the license to play that disc at home for personal home use.
+Even when you buy the disc, you are buying the license to play that disc at home for personal home use.
 
 [00:29:40] Adam:  
 Right.
@@ -875,13 +875,13 @@ Right.
 But those warning signs
 
 [00:29:48] Will:  
-look. I'm going to Plex.tv. It's a great, great. It's a great thing. You rip your discs, you put them on there. You don't have to watch the FBI warning ever. Ben Affleck never tells you how many people are employed in making the film. Okay, you can just enjoy your thing right there.
+Look. I'm going to Plex.tv. It's a great, great. It's a great thing. You rip your discs, you put them on there. You don't have to watch the FBI warning ever. Ben Affleck never tells you how many people are employed in making the film. Okay, you can just enjoy your thing right there.
 
 [00:30:01] Norm:  
 There was an ad on TV for Qwest, Q W E S T. It was like a fiber network. It was maybe
 
 [00:30:07] Adam:  
-another company teaching people how to spell wrong,
+Another company teaching people how to spell wrong,
 
 [00:30:07] Norm:  
 Right?
@@ -896,13 +896,13 @@ You got to Google this on YouTube. It's maybe a 15 or 20 year old ad, and it's a
 Yeah,
 
 [00:30:13] Norm:  
-and says, " Oh, what movies you have on? You know, what one things can I rent? You know, because you used to go to the front desk to get behind the counter, the VHSs or the DVDs. Yeah, and the guy, this lethargic guy behind, I go with every single movie ever made. Anytime you want to watch it, how is that possible? Qwest. And 20 years ago, I was like, whoa, this is this is the dream. And four or five years ago, we got we reached there. We have we reached that dream of every single movie we'd ever want, except because of licensing and well, legal problems. We have the nightmare version of that.
+And says, " Oh, what movies you have on? You know, what one things can I rent? You know, because you used to go to the front desk to get behind the counter, the VHSs or the DVDs. Yeah, and the guy, this lethargic guy behind, I go with every single movie ever made. Anytime you want to watch it, how is that possible? Qwest. And 20 years ago, I was like, whoa, this is this is the dream. And four or five years ago, we got we reached there. We have we reached that dream of every single movie we'd ever want, except because of licensing and well, legal problems. We have the nightmare version of that.
 
 [00:31:02] Will:  
 I mean, look,
 
 [00:31:03] Adam:  
-the dystopia.
+The dystopia.
 
 [00:31:04] Will:  
 We're working toward the dystopia on all fronts now.
@@ -911,13 +911,13 @@ We're working toward the dystopia on all fronts now.
 Okay, I want to move off of this like this while we're
 
 [00:31:08] Unknown speaker:  
-all we're all
+All we're all
 
 [00:31:09] Adam:  
-agreement with our complaining. Hey. Last week, I took the Onewheel up to the top of Twin Peaks,
+Agreement with our complaining. Hey. Last week, I took the Onewheel up to the top of Twin Peaks,
 
 [00:31:16] Norm:  
-uphill inclined.
+Uphill inclined.
 
 [00:31:17] Adam:  
 Uphill inclined.
@@ -938,7 +938,7 @@ It was awesome. I and I wasn't planning to go to the top of Twin Peaks. I just I
 Yeah, the and
 
 [00:31:55] Will:  
-then you rode back down.
+Then you rode back down.
 
 [00:31:56] Adam:  
 And then I rode back down. Here's the best part.
@@ -947,7 +947,7 @@ And then I rode back down. Here's the best part.
 Powered by the sense of your own self-satisfaction,
 
 [00:31:59] Norm:  
-like Begley Junior.
+Like Begley Junior.
 
 [00:32:00] Adam:  
 At the top, I had used 50 percent of my power. And when I come all the way back down, I'd still only use 50 percent because it has regenerative braking.
@@ -965,10 +965,10 @@ That's really cool. I need to borrow one of those one day and go learn how to ri
 Any time,
 
 [00:32:13] Will:  
-because
+Because
 
 [00:32:13] Adam:  
-careful,
+Careful,
 
 [00:32:13] Will:  
 No, of course.
@@ -998,19 +998,19 @@ Yeah,
 I [unclear: am scaring up]
 
 [00:32:44] Norm:  
-one of them, and one of them was from a puppeteer named Barnaby Dixon.
+One of them, and one of them was from a puppeteer named Barnaby Dixon.
 
 [00:32:44] Adam:  
 Dude,
 
 [00:32:44] Norm:  
-he's from the UK.
+He's from the UK.
 
 [00:32:51] Adam:  
 You've seen his stuff,
 
 [00:32:52] Norm:  
-his videos, his very his take on puppeteering on Facebook and YouTube. Check out, subscribe to his channel.
+His videos, his very his take on puppeteering on Facebook and YouTube. Check out, subscribe to his channel.
 
 [00:32:59] Adam:  
 Really Largely self invented,

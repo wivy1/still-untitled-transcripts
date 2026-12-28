@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:06] Kishore:  
-and I'm Kishore.
+And I'm Kishore.
 
 [00:00:07] Adam:  
 Hey, Kishore.
@@ -71,7 +71,7 @@ I wore one of these orange pumpkin suits on the floor at Comic Con and got found
 The ones that I believe Ironhead Studio had had made fabricated,
 
 [00:03:40] Adam:  
-and they were out looking for me. That that cosplayer was looking for me, and they found me within three minutes of hitting the floor. And then I was found pretty much repeatedly, constantly after that.
+And they were out looking for me. That that cosplayer was looking for me, and they found me within three minutes of hitting the floor. And then I was found pretty much repeatedly, constantly after that.
 
 [00:03:50] Kishore:  
 Here's a hint for people on the hunt for Adam. He likes spacesuits. That is a good hint.
@@ -125,7 +125,7 @@ Excellent question. So it is true. Now I have two Aces suits, and I also have tw
 For trading. For
 
 [00:05:39] Adam:  
-trading, I want if you are a person that has a complete spacesuit from a movie or a replica of a spacesuit or a spacesuit, and you want to trade me for one of my complete, crazy accurate spacesuits, I want to make that trade.
+Trading, I want if you are a person that has a complete spacesuit from a movie or a replica of a spacesuit or a spacesuit, and you want to trade me for one of my complete, crazy accurate spacesuits, I want to make that trade.
 
 [00:05:55] Kishore:  
 You approach cosplay like people approach Pokemon. They try to trade them, accumulate and trade and collect.
@@ -149,7 +149,7 @@ Paperclip to a house, right? Except it's more the journey of the object itself.
 [unclear: Sure, yeah / Yeah, of course],
 
 [00:07:13] Norm:  
-it's the gnome that travels the world. In that respect, but New York. All right, let's try to recap as best we can because we're in the post convention glow where we had so much fun.
+It's the gnome that travels the world. In that respect, but New York. All right, let's try to recap as best we can because we're in the post convention glow where we had so much fun.
 
 [00:07:25] Adam:  
 I don't want to. I don't want to be the buzzkill at the end of this. So at the beginning of this, I'm going to say personally, while New York Comic Con was amazing and I saw a lot of my favorite people in the world and got to hang out with most of them and even threw a little party in my room and that was awesome. Saturday, the day that Brett Kavanaugh, Supreme Court Justice, was confirmed and voted on, was a really rough day for me. I was very upset about that. I'm unhappy about that appointment, and you may be happy, and that's your prerogative. But I found Saturday kind of. I was my buzz was killed on Saturday.
@@ -161,7 +161,7 @@ For me, it was the week prior because a lot of People in my life revealed storie
 Yeah,
 
 [00:08:08] Kishore:  
-and it was a level of intensity that I wasn't prepared for, and I don't think most people were prepared for. And so, going into New York Comic Con, I was actually really excited for Comic Con to be an escape for me, an escape from that level of intensity, an escape from the division of that past week. And it couldn't be it like because it's still part of the real world.
+And it was a level of intensity that I wasn't prepared for, and I don't think most people were prepared for. And so, going into New York Comic Con, I was actually really excited for Comic Con to be an escape for me, an escape from that level of intensity, an escape from the division of that past week. And it couldn't be it like because it's still part of the real world.
 
 [00:08:36] Adam:  
 Yeah, exactly, exactly. And look, it New York Comic Con is also a con which I feel like I'm just getting to know. It's our third year there. I've been doing San Diego Comic Con for 12 years now, but New York feels like we're still dating.
@@ -179,13 +179,13 @@ My experience - I think it was mixed in the sense that it's an overwhelming expe
 Yeah,
 
 [00:09:11] Kishore:  
-and so by then I'm like, I only have a day left here. Like, what am I gonna do?
+And so by then I'm like, I only have a day left here. Like, what am I gonna do?
 
 [00:09:14] Adam:  
 Yeah,
 
 [00:09:14] Kishore:  
-and so there was a little bit of sort of that sort of push and pull, which I haven't felt in a long time at a con.
+And so there was a little bit of sort of that sort of push and pull, which I haven't felt in a long time at a con.
 
 [00:09:23] Adam:  
 You mean being carried along by the tide of the crowd?
@@ -215,10 +215,10 @@ Saturday at the end of the at the end of my requirements, I was walking over to 
 Yeah,
 
 [00:10:59] Norm:  
-big shout outs to Alicia and our handlers Matt and yeah,
+Big shout outs to Alicia and our handlers Matt and yeah,
 
 [00:11:04] Adam:  
-amazing, wonderful, wonderful folks. Can't wait to see them next year. So as I'm leaving, they were like, " Do you have a car waiting for you?" I'm like, " No." They're like, " You're just going to walk out there in the street?" I'm like, " Yeah." And the thing that I've learned, and maybe I shouldn't give this away, is that no one's looking for me leaving the place. If everyone's leaving and I'm leaving with them, people aren't looking to see who's next to them. So frequently, as I'm leaving, every time I’m leaving New York Comic Con, it’s happened all three years, I'll be like a block and a half away walking with a group of people, and one of them will turn around and be like, " Whoa!"
+Amazing, wonderful, wonderful folks. Can't wait to see them next year. So as I'm leaving, they were like, " Do you have a car waiting for you?" I'm like, " No." They're like, " You're just going to walk out there in the street?" I'm like, " Yeah." And the thing that I've learned, and maybe I shouldn't give this away, is that no one's looking for me leaving the place. If everyone's leaving and I'm leaving with them, people aren't looking to see who's next to them. So frequently, as I'm leaving, every time I’m leaving New York Comic Con, it’s happened all three years, I'll be like a block and a half away walking with a group of people, and one of them will turn around and be like, " Whoa!"
 
 [00:11:38] Kishore:  
 And this con is timed right for those special New York nights where it's like beautiful out. It's real walkable weather. It was like 70 degrees. We're walking down the street at like 11, 12.
@@ -245,7 +245,7 @@ There was no. You were in the Savage Industries t-shirt.
 I was. You thought that might have been a spoiler, but it wasn't. There were a couple of Savage Industries t-shirts in the wild over there,
 
 [00:12:47] Norm:  
-and you got to walk and look at things.
+And you got to walk and look at things.
 
 [00:12:50] Adam:  
 Yeah.
@@ -275,7 +275,7 @@ Yeah, I went to Dragon Con, but this is also like I've go to so many cons. But t
 Yeah,
 
 [00:15:10] Kishore:  
-your mother.
+Your mother.
 
 [00:15:11] Adam:  
 That's right.
@@ -311,7 +311,7 @@ It was totally different to see it through that lens because then, like all the 
 Yeah,
 
 [00:16:47] Kishore:  
-she would. She was always like, " I don't know what that is. This is amazing. Like, and oftentimes she would ask me what this character is. I'm like, I don't know either. Like, and like thinking about it in that context of just like appreciating the human story that's behind this is how I think she was looking at it, and it was amazing.
+She would. She was always like, " I don't know what that is. This is amazing. Like, and oftentimes she would ask me what this character is. I'm like, I don't know either. Like, and like thinking about it in that context of just like appreciating the human story that's behind this is how I think she was looking at it, and it was amazing.
 
 [00:17:06] Norm:  
 Well, it's curious.
@@ -332,7 +332,7 @@ And I think I've said this before, but New York Comic Con in particular is very 
 Totally,
 
 [00:18:33] Norm:  
-and it's something that I wasn’t, I mean, I've seen it before in past years, but every time I'm there, I'm caught a little off guard because I think from San Francisco and San Diego, they were fairly progressive cities, but it's in New York. It's not only types of people, but also interests. It really is something that you. It's so different.
+And it's something that I wasn’t, I mean, I've seen it before in past years, but every time I'm there, I'm caught a little off guard because I think from San Francisco and San Diego, they were fairly progressive cities, but it's in New York. It's not only types of people, but also interests. It really is something that you. It's so different.
 
 [00:18:52] Kishore:  
 The walk up is fun when you're like walking up to the entrance, especially at the beginning of the day. You're with those people because you're all walking in the New York cadence of walking, as appropriate for New York. But then you're at Constantly at the same stages of light, so I would start talking to people that were in costume walking up. It was so fascinating because they would just spill out all the stories, and like some people like had traveled a long way. Some people had. When you say New York, all the people that are coming from New York Comic Con are coming from all parts of New York. Yeah, I met people from like way out in Long Island to, you know deep. Like I took three or four trains to get here, New Jersey. You know,
@@ -353,7 +353,7 @@ Oh, really? Oh, with the
 Yeah, with the horns,
 
 [00:21:02] Kishore:  
-the tribal mask.
+The tribal mask.
 
 [00:21:03] Norm:  
 Actually, I have it right here. GiveWave Studios. So, super nice guy, and really, really fantastic. And then on the floor, yeah, they're your standard Marvel. There's a big Marvel booth. DC had a booth for Aquaman. It was cool to see one of the villains. I'm not going to spoil which villain they had costume on display there. But they also had a Bandai had a Gundam building booth.
@@ -386,7 +386,7 @@ I had to hold it together when she was in the room because she did one of the mo
 Yeah,
 
 [00:22:16] Kishore:  
-and I did not think about this. She is a like you know a slender, shorterish kind of woman, and I didn't think about her gauntlet is sized for her hands. So she pulls it out of this bag, which is I'm already sort of starting to lose it, and she places it in mine. I'm like, it's an Infinity Gauntlet for a baby. It was so beautiful. I didn't think about it that context.
+And I did not think about this. She is a like you know a slender, shorterish kind of woman, and I didn't think about her gauntlet is sized for her hands. So she pulls it out of this bag, which is I'm already sort of starting to lose it, and she places it in mine. I'm like, it's an Infinity Gauntlet for a baby. It was so beautiful. I didn't think about it that context.
 
 [00:22:41] Norm:  
 You met a Ruby on I think Saturday, cosplayer from Japan, who made this fabricated this Metal Gear.
@@ -398,10 +398,10 @@ Oh my God!
 Helmet [unclear: and and and / and and and and] bazooka. Essentially,
 
 [00:22:55] Adam:  
-and with top-notch styrene construction, the same styrene type of construction that I did the one-day build recently on Tested. She did this for a whole Metal Gear giant headpiece, which is, I mean, she's young, so she'll recover. But it's really hard on your neck and your body to have a large thing. I discovered that with No-Face behind me,
+And with top-notch styrene construction, the same styrene type of construction that I did the one-day build recently on Tested. She did this for a whole Metal Gear giant headpiece, which is, I mean, she's young, so she'll recover. But it's really hard on your neck and your body to have a large thing. I discovered that with No-Face behind me,
 
 [00:23:16] Norm:  
-and it was awesome because there was a moment when I was going to take a photo of her in costume, and it looked great already. But she was still adjusting the tiny things because those are the tiny things that matter - the placement of the scarf, the gloves.
+And it was awesome because there was a moment when I was going to take a photo of her in costume, and it looked great already. But she was still adjusting the tiny things because those are the tiny things that matter - the placement of the scarf, the gloves.
 
 [00:23:28] Kishore:  
 You pointed out the scarf was really well thought through and draped,
@@ -428,7 +428,7 @@ Yeah.
 Yeah, and that's the unfortunate thing for our Comic Con experience, as with other big conventions, that we don't get to go to other panels necessarily, and we have to go home. And that's what I did last night, exactly, so to read the recaps on blogs about and watch the trailers. I watched the Star Trek Discovery trailer, which gave me chills because that looks fantastic. Season two. I know there was a big Hellboy panel for the upcoming movie,
 
 [00:24:56] Adam:  
-and the MacGuffin for the new Hellboy movie turns out to be Excalibur.
+And the MacGuffin for the new Hellboy movie turns out to be Excalibur.
 
 [00:25:01] Norm:  
 That's the sword in the poster.
@@ -437,19 +437,19 @@ That's the sword in the poster.
 Yes,
 
 [00:25:03] Norm:  
-interesting.
+Interesting.
 
 [00:25:03] Adam:  
 It’s Excalibur, and they my Twitter followers were very correct in pointing out to me that they took that sword directly from the comic book. That it is a sort of a Viking style design to the guard of the sword, and it is definitely a build I am going to tackle this year.
 
 [00:25:22] Kishore:  
-as the resident Hellboy fan here in the office. Are you psyched about this reboot?
+As the resident Hellboy fan here in the office. Are you psyched about this reboot?
 
 [00:25:28] Adam:  
 I am psyched about this reboot. I am very psyched about it. I absolutely, obviously Hellboy one and two, Guillermo's films are super important to me. I think David Harbour is a fantastic choice for Hellboy. I met him a couple of years ago at Comic Con, and he was very, very sweet. He's a wonderful actor, and he's Just perfect for that, and I really liked and appreciated when I read all about the panel with Mike Mignola and him and the ways in which they were looking at approaching the character a little differently than Ron Perlman's and they you know they're doing this in a great way they're so paying great respect to Guillermo's films and Ron Perlman's incredible characterization and calling it iconic and saying that they're really not looking to usurp it they want a universe in which you can love all of these movies you don't have to choose oh this reboot or that reboot it was very cool
 
 [00:26:22] Kishore:  
-for me it was I missed the panel but it was Jodie Whittaker coming out about Doctor Who which premiered yesterday and I watched it I'm a huge Jodie Whittaker fan from her work on Broadchurch and like
+For me it was I missed the panel but it was Jodie Whittaker coming out about Doctor Who which premiered yesterday and I watched it I'm a huge Jodie Whittaker fan from her work on Broadchurch and like
 
 [00:26:34] Norm:  
 Attack the Block
@@ -458,10 +458,10 @@ Attack the Block
 oh I can't even start talking about Attack the Block I love that movie so much she was great
 
 [00:26:42] Adam:  
-was she
+Was she
 
 [00:26:42] Kishore:  
-really wonderful debut as a doctor. Very different. Like everyone expects a little quirkiness with the doctor, and like she has her quirks as a doctor, but played it in a way that I think going to totally set a different tone for the character. Loved it.
+Really wonderful debut as a doctor. Very different. Like everyone expects a little quirkiness with the doctor, and like she has her quirks as a doctor, but played it in a way that I think going to totally set a different tone for the character. Loved it.
 
 [00:26:56] Adam:  
 I did on Sunday. I did Sci Fi Channel's The Great Debate, hosted by Aisha Tyler, with some great folks. It was really really funny as it always is. But there was something I wanted to point out because we were talking about figuring out the order of best films within the MCU,
@@ -476,7 +476,7 @@ Yes.
 So one of the questions we had in the Great Debate is what is the worst sequel? Is it Spider Man Three, Superman Three, and I can't remember what the third one was
 
 [00:27:22] Norm:  
-in the superhero realm.
+In the superhero realm.
 
 [00:27:23] Adam:  
 In the superhero realm, and somebody said it's it's Spider Man Three because Spider Man Three was so bad they scrapped the series and started renumbering them. I was like, that's that's actually kind of hard to argue with.
@@ -533,7 +533,7 @@ Exactly right.
 Thomas Haden Church
 
 [00:28:25] Norm:  
-and Paul Giamatti are both forgettable Spider-Man villains that close off their series. They had to reboot them after that one too.
+And Paul Giamatti are both forgettable Spider-Man villains that close off their series. They had to reboot them after that one too.
 
 [00:28:32] Adam:  
 They're like the kiss of death.
@@ -596,7 +596,7 @@ Mm-hmm.
 They are the
 
 [00:30:07] Adam:  
-a little bit of everything.
+A little bit of everything.
 
 [00:30:07] Norm:  
 A little bit of everything. And having been to I guess 15 years of these conventions, when I go to the big ones, I now know more about what I like
@@ -605,7 +605,7 @@ A little bit of everything. And having been to I guess 15 years of these convent
 Right.
 
 [00:30:16] Norm:  
-because on the day that I have free, I know the thing that I’m going to gravitate toward. And it used to be the video games, and there was a time when it was the autograph signings or getting artists to do sketches or the big panel in Hall H in San Diego, and now I find that I'm going to just find the individual people and the toy stuff. That's like that's why I like the DesignerCon. That's why like these big cons let me find realize I should be at DesignerCon and Dragon Con, and if those are the only two I went to every year, I'd be pretty happy.
+Because on the day that I have free, I know the thing that I’m going to gravitate toward. And it used to be the video games, and there was a time when it was the autograph signings or getting artists to do sketches or the big panel in Hall H in San Diego, and now I find that I'm going to just find the individual people and the toy stuff. That's like that's why I like the DesignerCon. That's why like these big cons let me find realize I should be at DesignerCon and Dragon Con, and if those are the only two I went to every year, I'd be pretty happy.
 
 [00:30:45] Adam:  
 Well, I also really appreciate that at every con, that the culture of the people that are there is radically different. That these aren't all of a piece. They are each one of them exemplifying different subgroups and different subcultures that are finding each other, and they have such different energy. I thought that the first year we did Crunchyroll,
@@ -623,7 +623,7 @@ I love the subtle ways they iterate forward too. So I have a number of cosplay f
 Right
 
 [00:31:27] Kishore:  
-when you're in New York Comic Con?
+When you're in New York Comic Con?
 
 [00:31:29] Adam:  
 Yes.
@@ -638,10 +638,10 @@ That's amazing.
 I am really blown away. What a great and wonderful thing to do! Because yeah, you are right; it's hard to sit on a New York City subway as a person, let alone as a person in 60 pounds of foam
 
 [00:31:53] Norm:  
-with wings,
+With wings,
 
 [00:31:53] Adam:  
-latex, and wings.
+Latex, and wings.
 
 [00:31:55] Norm:  
 Wow.
@@ -680,7 +680,7 @@ A ton of New York Comic Con stuff. I'll be rolling out and look forward on Thurs
 Yeah.
 
 [00:33:28] Norm:  
-started his Kickstarter. So I want to give a shout out. If you Google a Hagglethorn Hollow,
+Started his Kickstarter. So I want to give a shout out. If you Google a Hagglethorn Hollow,
 
 [00:33:34] Adam:  
 Dude, we covered this on Tested, and it's mind blowing.

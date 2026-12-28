@@ -11,10 +11,10 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:03] Norm:  
-and I'm Norm,
+And I'm Norm,
 
 [00:00:04] Adam:  
-and
+And
 
 [00:00:04] Steph:  
 I'm Steph.
@@ -62,7 +62,7 @@ Oh, oh, okay, okay. So that's how I should react
 Exactly when
 
 [00:00:30] Steph:  
-answering any questions.
+Answering any questions.
 
 [00:00:31] Adam:  
 Still a wanker.
@@ -101,13 +101,13 @@ $1.2 billion international.
 They did okay. They had a good week,
 
 [00:01:09] Norm:  
-but it also is the first time because Will, you're we weren't here last week.
+But it also is the first time because Will, you're we weren't here last week.
 
 [00:01:09] Unknown speaker:  
 No,
 
 [00:01:09] Norm:  
-first time we've gotten together to talk since your show was announced, Adam.
+First time we've gotten together to talk since your show was announced, Adam.
 
 [00:01:16] Adam:  
 Oh, yes, yes, yes. Savage builds.
@@ -146,13 +146,13 @@ I'm here to say they're all right. It's really hard. Simon and Schuster's imprin
 The tangible,
 
 [00:01:55] Adam:  
-the tangible,
+The tangible,
 
 [00:01:55] Unknown speaker (Adam or Steph):  
 The tangible.
 
 [00:01:57] Steph:  
-actual thing.
+Actual thing.
 
 [00:01:58] Adam:  
 And then earlier this week, I started the interviews for the book tour. So I went to Wired and I sat down with some folks from Wired on their podcast and talked about the book and they read it. So I haven't met anyone outside my inner circle who's read the book, and the idea of talking to someone who's read it is amazing.
@@ -161,7 +161,7 @@ And then earlier this week, I started the interviews for the book tour. So I wen
 So you started working this what a year and a half ago, two years ago,
 
 [00:02:22] Adam:  
-seven or eight years ago.
+Seven or eight years ago.
 
 [00:02:23] Will:  
 But I mean like I remember there was a period where like look this book thing's getting real. I got to buckle down.
@@ -182,7 +182,7 @@ I thought the recipe section in the middle was really well thought out and a ple
 Well,
 
 [00:03:02] Adam:  
-everyone needs to know how to make a good rillette.
+Everyone needs to know how to make a good rillette.
 
 [00:03:04] Will:  
 Exactly.
@@ -215,7 +215,7 @@ Look, as I said at a what was it the reason rally? I want my tombstone to say he
 Yeah,
 
 [00:03:40] Adam:  
-that's I consider that a life goal.
+That's I consider that a life goal.
 
 [00:03:52] Will:  
 It's a good thing.
@@ -272,7 +272,7 @@ I know that my favorite chapter to -. So I also recorded the audio book for this
 Oh oh wow,
 
 [00:06:42] Adam:  
-which was an intense thing. It turns out
+Which was an intense thing. It turns out
 
 [00:06:44] Will:  
 How long does that take?
@@ -359,7 +359,7 @@ And we got permission to say Brylcreem, and then somehow we lost permission to s
 [unclear: And so all / And we didn’t get] permission,
 
 [00:10:12] Adam:  
-all five hosts, Kari, Tory, Grant, Jamie, and I had to then sit down in a sound booth for like 10 or 15 minutes each and say hair cream, in every possible way they could, so that the editors could cut it all together.
+All five hosts, Kari, Tory, Grant, Jamie, and I had to then sit down in a sound booth for like 10 or 15 minutes each and say hair cream, in every possible way they could, so that the editors could cut it all together.
 
 [00:10:31] Will:  
 That's funny. It's really good.
@@ -377,7 +377,7 @@ Yeah, the first episode, my team and I, with some help from the Colorado School 
 I can't believe you're spoil. I mean, I know why you're spoiling this
 
 [00:11:06] Norm:  
-because you want to see it.
+Because you want to see it.
 
 [00:11:07] Will:  
 Yeah, because people, dude. Yeah, go. You need to watch.
@@ -410,10 +410,10 @@ Very good.
 So those are the yeah. That's but
 
 [00:12:23] Will:  
-so June
+So June
 
 [00:12:24] Adam:  
-so June June 12 for that May 7 for the release of Every Tool's a Hammer.
+So June June 12 for that May 7 for the release of Every Tool's a Hammer.
 
 [00:12:28] Will:  
 You got a busy couple of months.
@@ -482,7 +482,7 @@ Oh wow.
 They gave us a behind the scenes tour, which was pretty incredible. We
 
 [00:14:04] Adam:  
-saw what was it like an 8 by 16 foot laser cutter etcher that can cut steel.
+Saw what was it like an 8 by 16 foot laser cutter etcher that can cut steel.
 
 [00:14:11] Will:  
 Wow. Really?
@@ -539,28 +539,28 @@ Chattanooga is one of those places. When I was starting Foo, we were looking at 
 Yeah
 
 [00:15:42] Will:  
-which is amazing
+Which is amazing
 
 [00:15:54] Adam:  
-the city investment
+The city investment
 
 [00:15:55] Will:  
-like up to 10 gigabit if you want it and it's very inexp very reasonably priced and then they also offer really good incentives for people bringing startups in and yeah bringing tech and making jobs to the like they give you space and internet and utilities and the whole thing it was amazing it was really cool and the people were super super friendly and very nice
+Like up to 10 gigabit if you want it and it's very inexp very reasonably priced and then they also offer really good incentives for people bringing startups in and yeah bringing tech and making jobs to the like they give you space and internet and utilities and the whole thing it was amazing it was really cool and the people were super super friendly and very nice
 
 [00:16:15] Steph:  
 Yeah I was talking to there's something called the enterprise center there which is the basically it's like a center dedicated to helping entrepreneurs start up their businesses and it's really focused on bringing you know bringing entrepreneurs to Chattanooga to set up you know set up their companies and really foster that kind of innovation so
 
 [00:16:36] Will:  
-well that's
+Well that's
 
 [00:16:37] Steph:  
-exciting
+Exciting
 
 [00:16:38] Will:  
-there's a lot of like big technical universities in that area too that kind of feed into like Georgia Tech and Emory and all the kind of I mean, those are both Atlanta schools, but anyway,
+There's a lot of like big technical universities in that area too that kind of feed into like Georgia Tech and Emory and all the kind of I mean, those are both Atlanta schools, but anyway,
 
 [00:16:49] Adam:  
-in another confluence of NOMCon, all of my it feels like all of my spheres are joining together. Jen Schachter, who's long been a collaborator of ours, who built, designed, and built and engineered the Rosie the Riveter, along with We the Builders for NOMCon last year in Santa Fe, was actually one of my two key builders for Savage Builds.
+In another confluence of NOMCon, all of my it feels like all of my spheres are joining together. Jen Schachter, who's long been a collaborator of ours, who built, designed, and built and engineered the Rosie the Riveter, along with We the Builders for NOMCon last year in Santa Fe, was actually one of my two key builders for Savage Builds.
 
 [00:17:14] Norm:  
 Oh, yeah, she's cool.
@@ -593,7 +593,7 @@ You got her to move all the way out
 Exactly
 
 [00:17:27] Steph:  
-from the East Coast.
+From the East Coast.
 
 [00:17:28] Adam:  
 I feel a little bad. I'm pulling her from Baltimore, but Baltimore's loss is San Francisco's gain. Jen is an incredible maker.
@@ -608,7 +608,7 @@ Cool.
 At NOMCon, you guys, one of the missions you have is to help communities and. Places figure out how to build up makerspaces and develop makerspaces in the curriculum,
 
 [00:17:48] Adam:  
-and to lower the threshold to entry to as close to zero as it can get.
+And to lower the threshold to entry to as close to zero as it can get.
 
 [00:17:51] Norm:  
 Right. And in terms of what constitutes makerspace, you mentioned in the Chattanooga library there was a whole floor for more production-oriented making. How much of that do you see becoming a place of interest?
@@ -665,7 +665,7 @@ Look, there is always going to be people who jealously protect their fiefdom. Ac
 It's interesting you say that because like I also think that realistically, right? If you know there are journeymen and you know master craftsmen who have the ability to spend X number of hours invested in taking the courses and things like that. And I just think that the vast majority of people may not have those opportunities, but why penalize them for it? And so, what's great about The maker community, the way it is now, and the maker movement, the way that is now, is that, sure, you may learn a little bit about a particular thing through a project, but over time you may attain a mastery of it. It's just it looks differently. The process through which you go through looks differently because maybe you're developing that mastery over course of a series of projects, right? Versus just delving into one. The
 
 [00:25:07] Adam:  
-mastery for the mastery's sake,
+Mastery for the mastery's sake,
 
 [00:25:08] Steph:  
 Right?
@@ -752,7 +752,7 @@ That's a cool idea.
 Now, Stephanie, you also have the distinction of being the you were the first. What is the name of the title? you had?
 
 [00:28:23] Steph:  
-officially, first senior advisor for making at the White House during the Obama administration. Yeah,
+Officially, first senior advisor for making at the White House during the Obama administration. Yeah,
 
 [00:28:29] Adam:  
 a position that has since been eliminated.
@@ -788,10 +788,10 @@ Yeah.
 Tom Tom Kalil. Yeah. Yeah. Yeah. Tom Kalil, who's
 
 [00:30:11] Steph:  
-my boss,
+My boss,
 
 [00:30:12] Adam:  
-whose pickup line is " Have you considered public service?" It's such an inspiring place to be. I was there at the end of 2016 as everyone was wrapping up, and no one was behaving like they were wrapping up. That is a was an incredibly dedicated team of individuals trying to in every way trying to make the world, world better.
+Whose pickup line is " Have you considered public service?" It's such an inspiring place to be. I was there at the end of 2016 as everyone was wrapping up, and no one was behaving like they were wrapping up. That is a was an incredibly dedicated team of individuals trying to in every way trying to make the world, world better.
 
 [00:30:32] Steph:  
 Yeah, and I think what I am really happy about is that of course, when you're in a role like that, you know, the calendar is really driving a sense of urgency, right? Like you are either going to be there for four years or you are going to be there for eight years, but you know you are not going to be there forever, right? So you are really there. There is this, and you probably felt too like a certain sense of electricity and energy because people are just working their butts off because they know that
@@ -812,7 +812,7 @@ Yeah, Andrew Coy was the was my colleague who, when I finished up, he carried on
 Absolutely.
 
 [00:32:08] Steph:  
-to carry on the torch, right? Is to really continue to broaden access to the maker movement to make it more inclusive and things of that nature. So I'm really excited about that.
+To carry on the torch, right? Is to really continue to broaden access to the maker movement to make it more inclusive and things of that nature. So I'm really excited about that.
 
 [00:32:20] Will:  
 Very cool. I mean, I guess that's as good a place as any to wrap it up.
@@ -827,16 +827,16 @@ Everyone should come to NomCon in Chattanooga. It's open. People can come. Yeah,
 So, computer programmers, roboticists, 3D printers, laser cutters, sewers,
 
 [00:32:50] Adam:  
-yep,
+Yep,
 
 [00:32:50] Will:  
-food, food cooks, chefs,
+Food, food cooks, chefs,
 
 [00:32:59] Adam:  
 Absolutely, totally
 
 [00:33:00] Will:  
-writers. Yeah, if you make stuff, come. Yeah.
+Writers. Yeah, if you make stuff, come. Yeah.
 
 [00:33:02] Steph:  
 Yeah, I mean, I think if you identify as a maker and you are actively part of the maker community, or you want to be involved in the maker community, please come and join us in Chattanooga. You can find out more information at nomcon dot org, and that's also where you can get tickets.
@@ -866,7 +866,7 @@ Wow.
 Yeah,
 
 [00:35:48] Will:  
-that's amazing.
+That's amazing.
 
 [00:35:49] Adam:  
 Really, really dedicated to the lowest possible threshold of entry and a very specific philosophy about what kind of processes should be available, not just every process, because that's where I would have gone. And I realized, oh no, there's some refinement you can do by adjusting what tools are actually at your disposal.
@@ -875,16 +875,16 @@ Really, really dedicated to the lowest possible threshold of entry and a very sp
 But I mean, and Nation of Makers made a basically, here's how to get started building a makerspace guide, right? I mean, there's a
 
 [00:36:14] Steph:  
-we have a set of yep, and we have a set of resources on the nationofmakers.us website that you know for organizations that are you know wanting to get connected to other makerspaces across the country, or do want to sort of access resources that are going to help them. Get started or scale what they're doing around making. The other places that I think could be really helpful, particularly for libraries or schools, Maker Ed, which is national nonprofit, and they're actually based here in Oakland. They have a really great resource library specifically focused. It's free, but it's specifically focused on youth makerspaces at makered. dot org. That's another great one, and then also Andrew's organization, Digital Harbor Foundation. They have some really great resources as well, and focused on things that are from the Cadillac version of the makerspace, right? No, because we like to the point of like, not every community has the same set of resources, so like
+We have a set of yep, and we have a set of resources on the nationofmakers.us website that you know for organizations that are you know wanting to get connected to other makerspaces across the country, or do want to sort of access resources that are going to help them. Get started or scale what they're doing around making. The other places that I think could be really helpful, particularly for libraries or schools, Maker Ed, which is national nonprofit, and they're actually based here in Oakland. They have a really great resource library specifically focused. It's free, but it's specifically focused on youth makerspaces at makered. dot org. That's another great one, and then also Andrew's organization, Digital Harbor Foundation. They have some really great resources as well, and focused on things that are from the Cadillac version of the makerspace, right? No, because we like to the point of like, not every community has the same set of resources, so like
 
 [00:37:21] Norm:  
-or needs,
+Or needs,
 
 [00:37:21] Steph:  
 Yeah, or needs, right? So you want to be able to kind of allocate for limited resources, middle resources, and you know,
 
 [00:37:28] Will:  
-everything from like a tool lending library where everybody chucks in some tools up to your $50 million amazing fab lab.
+Everything from like a tool lending library where everybody chucks in some tools up to your $50 million amazing fab lab.
 
 [00:37:34] Adam:  
 It's all look the. Whatever the future holds, it's going. We'll be better off if we have raised a great generation of digital natives who know how to manipulate the incredible inventions and tools that we've built,
@@ -935,7 +935,7 @@ Okay,
 Yeah,
 
 [00:38:14] Will:  
-beautiful.
+Beautiful.
 
 [00:38:15] Norm:  
 Yeah.
@@ -1010,7 +1010,7 @@ All right. Nailed it.
 Bye,
 
 [00:38:56] Adam:  
-bye, guys.
+Bye, guys.
 
 [00:39:03] Norm:  
 Thanks for listening this week. We'll see you next week.

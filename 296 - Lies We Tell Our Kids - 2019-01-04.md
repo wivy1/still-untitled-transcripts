@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:03] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:04] Adam:  
 A very quiet beginning.
@@ -167,10 +167,10 @@ Oh, sorry, sorry Santa Fe.
 Yes,
 
 [00:05:11] Will:  
-if you take the train to San Jose,
+If you take the train to San Jose,
 
 [00:05:14] Adam:  
-it was.
+It was.
 
 [00:05:15] Norm:  
 Which one do you recommend more?
@@ -197,7 +197,7 @@ Yeah.
 She was totally right, and so we're just lying there in bed, and we hear the sounds of New Year's hitting the Mission District, which was really lovely
 
 [00:06:05] Will:  
-tons of fireworks.
+Tons of fireworks.
 
 [00:06:05] Adam:  
 Yeah. But it was slow. It was like
@@ -215,7 +215,7 @@ We so this was the year my daughter asked to stay up. Like previous, this is the
 Nice,
 
 [00:07:02] Will:  
-so it was very good.
+So it was very good.
 
 [00:07:03] Adam:  
 Well done.
@@ -308,7 +308,7 @@ That's a surprise.
 No, that's a total
 
 [00:09:16] Will:  
-being really nice.
+Being really nice.
 
 [00:09:17] Adam:  
 Good surprise.
@@ -356,7 +356,7 @@ And then it wasn't until four or five years old; there are only two cheeks.
 Maybe you got the butt cheeks,
 
 [00:10:25] Adam:  
-fish butt cheeks.
+Fish butt cheeks.
 
 [00:10:26] Norm:  
 Yeah,
@@ -389,10 +389,10 @@ No, this is not.
 There was a whole Washington Post or New York Times story where they tested the people were selling. Counterfeit calamari, but it's really
 
 [00:10:46] Will:  
-like intestines,
+Like intestines,
 
 [00:10:47] Norm:  
-pig intestines.
+Pig intestines.
 
 [00:10:48] Adam:  
 Wow, I had no idea.
@@ -401,7 +401,7 @@ Wow, I had no idea.
 And there's a big. They did
 
 [00:10:50] Will:  
-my Google alert for pig anus must not have popped up that day.
+My Google alert for pig anus must not have popped up that day.
 
 [00:10:53] Norm:  
 Yeah,
@@ -464,7 +464,7 @@ Yeah, no. It's when we were in Joshua Tree on a few days ago. People were being 
 Is rock climbing an extreme sport? If you have ropes,
 
 [00:12:10] Adam:  
-with the it's listed on the form that I signed.
+With the it's listed on the form that I signed.
 
 [00:12:14] Will:  
 Oh, on the list of things you're not allowed to do.
@@ -527,7 +527,7 @@ No, Everest is 29.
 And wow! So there was one attempt in 2008, and then another attempt much more recently, which is what the film is about. But about half the film is 2008 attempt, which is it's mind blowing in and of itself
 
 [00:13:28] Norm:  
-to see the failure.
+To see the failure.
 
 [00:13:29] Adam:  
 It's an incredible film. Wow!
@@ -548,7 +548,7 @@ There's only three of them, right? So they're handing the camera back and forth.
 I I'm I, like I can tell you right now, I don't think I can watch this because I'm already stressed out just hearing about it,
 
 [00:14:06] Adam:  
-dude. It is so. What these guys go through, they run out of. Here's just one thing I'll tell you. They on their first attempt, they run out of food on day five, and they're up there for another 10 days.
+Dude. It is so. What these guys go through, they run out of. Here's just one thing I'll tell you. They on their first attempt, they run out of food on day five, and they're up there for another 10 days.
 
 [00:14:18] Will:  
 Time to eat, Jimmy.
@@ -563,10 +563,10 @@ I haven't seen Free Solo yet either. But you and I both watched. We just checked
 Yes, so
 
 [00:14:34] Adam:  
-filming Free Solo,
+Filming Free Solo,
 
 [00:14:34] Norm:  
-filming and the making of Free Solo. That one is just free on. New York Times or YouTube, you can watch that. Highly recommended. There's also the climber did a TED Talk I believe this year, and that's 11 minute talk about his.
+Filming and the making of Free Solo. That one is just free on. New York Times or YouTube, you can watch that. Highly recommended. There's also the climber did a TED Talk I believe this year, and that's 11 minute talk about his.
 
 [00:14:43] Adam:  
 Alex Honnold did?
@@ -611,7 +611,7 @@ Thinking about the kind of focus and concentration and intensity you would have 
 right? Yes, it's true. The stakes are not 100%
 
 [00:17:13] Will:  
-all the time. Yeah, yeah.
+All the time. Yeah, yeah.
 
 [00:17:14] Adam:  
 Yeah.
@@ -641,7 +641,7 @@ We did some ad shoots a few years ago that my the tech that my company builds wa
 Yeah,
 
 [00:19:10] Will:  
-and then once we got there, it just became about getting each shot and getting the work done and doing what we could do to make it easier for everyone, figuring out solutions on the fly. But it wasn't I wasn't worried about the fact that it was costing $30,000 an hour or a minute or whatever whatever our spend was.
+And then once we got there, it just became about getting each shot and getting the work done and doing what we could do to make it easier for everyone, figuring out solutions on the fly. But it wasn't I wasn't worried about the fact that it was costing $30,000 an hour or a minute or whatever whatever our spend was.
 
 [00:19:25] Adam:  
 Right. So right, what you're bringing up that I realize is is It's basically about where you can achieve total focus. So Honnold can achieve total focus in the most extreme circumstances that many people can picture.
@@ -719,22 +719,22 @@ I'd been on set a couple times and I'd not seen the cut of the episode, but what
 helicopter rides, and
 
 [00:23:17] Will:  
-like
+Like
 
 [00:23:17] Norm:  
-and they show that enthusiasm which is infectious. But at the same time, they're also doing the work,
+And they show that enthusiasm which is infectious. But at the same time, they're also doing the work,
 
 [00:23:23] Adam:  
 Yeah,
 
 [00:23:23] Norm:  
-and doing the driving and doing really impressive things. So that was really cool that it tapped into both those.
+And doing the driving and doing really impressive things. So that was really cool that it tapped into both those.
 
 [00:23:30] Will:  
 Just, you know, when you ask people. If they've ever taken a helicopter ride before, even if they're not 15, most of them probably are going to say no. Adam,
 
 [00:23:40] Adam:  
-that's true.
+That's true.
 
 [00:23:42] Will:  
 No, it was fascinating watching the both both you guys. You kind of guided the kids a little bit. It seemed like, but then like they knew they tackled the problems and knew what to do. And I love the division of labor. I love that you have somebody who's really good at engineering math and somebody who's good at electronic stuff to build sensor packages. And like it's it was so cool watching them work together. And I would bet it was probably the first time they were presented with a group of people that are actually their peers in terms of what they're capable of across different fields. For a lot of them, you know, if you're from South Dakota, there probably aren't a lot of kids that can operate at the same level as you that are your age.
@@ -779,7 +779,7 @@ I start production on the next show for Science Channel on Monday.
 Wow,
 
 [00:26:03] Adam:  
-in four days, so it's a very busy front half of 2019.
+In four days, so it's a very busy front half of 2019.
 
 [00:26:07] Will:  
 Too bad you have so much free time right now. I'm awfully sorry.
@@ -791,7 +791,7 @@ We may get a little light on the one day builds over the next couple of months.
 A few pocketed,
 
 [00:26:16] Adam:  
-and we have a few pocketed, and we may have to do a couple of weekend day builds.
+And we have a few pocketed, and we may have to do a couple of weekend day builds.
 
 [00:26:21] Norm:  
 Yeah, no problem.
@@ -809,7 +809,7 @@ I don't believe. I believe I'm not going to San Diego Comic Con. I think the nex
 Yeah, because the 50th anniversary
 
 [00:26:41] Adam:  
-of the NASA, of Apollo 11. I very well might be in DC over the actual days of San Diego Comic Con.
+Of the NASA, of Apollo 11. I very well might be in DC over the actual days of San Diego Comic Con.
 
 [00:26:49] Will:  
 Wow.
@@ -824,7 +824,7 @@ So much in flux.
 There is so much in flux. Holy hell! How exciting is it to see the most distant object NASA has ever? I
 
 [00:27:00] Norm:  
-turns out it's BB8.
+Turns out it's BB8.
 
 [00:27:02] Will:  
 I mean, but like they went within what 10,000 kilometers or something of moving of an object that is 1,000 kilometers across, going 50,000 kilometers an hour, a minute, a second.
@@ -833,7 +833,7 @@ I mean, but like they went within what 10,000 kilometers or something of moving 
 Right. It's like using a bullet with a GoPro on it to go film another bullet. Like about
 
 [00:27:17] Will:  
-and you don't know how it's going to go for nine hours after the event.
+And you don't know how it's going to go for nine hours after the event.
 
 [00:27:21] Adam:  
 Right. Oh my god.
@@ -854,10 +854,10 @@ And the Chinese landed the first probe ever on the dark side of the moon, which 
 Soft landing,
 
 [00:27:45] Adam:  
-soft landing,
+Soft landing,
 
 [00:27:46] Will:  
-first soft landing. Yeah, and they drove out the little rover guy.
+First soft landing. Yeah, and they drove out the little rover guy.
 
 [00:27:49] Adam:  
 Amazing.
@@ -893,7 +893,7 @@ it is a bombastic combination of every blockbuster that's come out in the past 1
 On a scale of
 
 [00:28:18] Norm:  
-go for it,
+Go for it,
 
 [00:28:19] Will:  
 Wonder Woman to Man of Steel, where does it fall?
@@ -923,7 +923,7 @@ I did watch. It was interesting exercise. I watched both the original, I think 1
 Oh yeah,
 
 [00:28:49] Norm:  
-and the Kenneth Branagh one, just as a point of comparison.
+And the Kenneth Branagh one, just as a point of comparison.
 
 [00:28:53] Adam:  
 So the first one was Peter Ustinov, Jenny Agutter's in that.
@@ -938,7 +938,7 @@ Oh, this is the black and white.
 No, no, no. It's color. It's made in the '70s. But
 
 [00:29:06] Adam:  
-isn't Peter Ustinov play Hercule Poirot?
+Isn't Peter Ustinov play Hercule Poirot?
 
 [00:29:08] Norm:  
 No, Albert Finney.
@@ -1001,7 +1001,7 @@ Well, a lot of the and like a lot of even the Scorsese movies from
 Not that I don’t love the film Rocky,
 
 [00:30:19] Will:  
-like Raging Bull, and a lot of that's like they're great. It's fantastic films, but they're slow.
+Like Raging Bull, and a lot of that's like they're great. It's fantastic films, but they're slow.
 
 [00:30:24] Adam:  
 Oh, hey, we got to the end of the Americans.
@@ -1076,7 +1076,7 @@ Marie Kondo.
 Yeah, I watched the trailer for that the other day,
 
 [00:32:09] Norm:  
-and it's really interesting.
+And it's really interesting.
 
 [00:32:12] Will:  
 I feel like you should get her in here,
@@ -1109,28 +1109,28 @@ I. The the thing is, it is like that that positive take the the queer eye meets 
 Right.
 
 [00:32:33] Norm:  
-and I think it's less about like if you're happy with the organization you have, clutter is not bad. It's about appreciating the things that you have.
+And I think it's less about like if you're happy with the organization you have, clutter is not bad. It's about appreciating the things that you have.
 
 [00:32:41] Will:  
 She's very into. It seems like she's into venerating the objects that you love,
 
 [00:32:45] Adam:  
-and that's
+And that's
 
 [00:32:45] Will:  
-and that's the thing that I think you can like. Yeah,
+And that's the thing that I think you can like. Yeah,
 
 [00:32:48] Adam:  
-she has ritualized the understanding that you get rid of things that you don't necessarily feel ready to get rid of,
+She has ritualized the understanding that you get rid of things that you don't necessarily feel ready to get rid of,
 
 [00:32:56] Norm:  
-and deeper behind that
+And deeper behind that
 
 [00:32:58] Adam:  
 It’s a difficult thing, some people yeah
 
 [00:33:00] Norm:  
-is the understanding of your relationship with those things to a point, and it's okay if like you go through the things and you actually don't want to get rid of things because you have deep connections with everything. It's finding those connections again.
+Is the understanding of your relationship with those things to a point, and it's okay if like you go through the things and you actually don't want to get rid of things because you have deep connections with everything. It's finding those connections again.
 
 [00:33:10] Adam:  
 I watched the trailer for that and I found it uplifting as it was intended. It's a well cut trailer and it looks like an enjoyable show. I found myself worried that the show would do this classic American television thing of. Hey, you can fix your whole life by Thursday if you only have the right guidance and willpower.
@@ -1139,13 +1139,13 @@ I watched the trailer for that and I found it uplifting as it was intended. It's
 Yeah,
 
 [00:33:28] Adam:  
-which is just one of the most
+Which is just one of the most
 
 [00:33:30] Will:  
-wait what
+Wait what
 
 [00:33:30] Adam:  
-screwed up.
+Screwed up.
 
 [00:33:32] Norm:  
 I will say the first house they go to, it's not like one week; it's like a whole month.
@@ -1199,7 +1199,7 @@ We've got to film it though.
 Yeah, yeah. By all means,
 
 [00:33:59] Norm:  
-we know the. I think the EP Gail Gail Berman produced it.
+We know the. I think the EP Gail Gail Berman produced it.
 
 [00:34:02] Will:  
 Oh, really?
@@ -1247,7 +1247,7 @@ so one of the things that that when the kids are infants, you can sometimes get 
 Yes,
 
 [00:34:31] Adam:  
-and I used to do that for several months. I did that every night between like 11 and 2 a.m.
+And I used to do that for several months. I did that every night between like 11 and 2 a.m.
 
 [00:34:37] Norm:  
 Oh my god!
@@ -1334,7 +1334,7 @@ Oh, hey! The just before we started the podcast, the Blade Runner blimp. Now tha
 Yes,
 
 [00:36:01] Adam:  
-it just went home. It's now in my office at home, and I am gonna, I’m setting it up.
+It just went home. It's now in my office at home, and I am gonna, I’m setting it up.
 
 [00:36:07] Will:  
 Oh, I finally watched Mute, the Duncan Jones, the third, I think, maybe of the Moon trilogy.
@@ -1352,7 +1352,7 @@ Yeah.
 But yeah, it was. I think it is eminently worth watching. And of course, it's on Netflix. So like,
 
 [00:36:37] Adam:  
-you know, fabulous.
+You know, fabulous.
 
 [00:36:38] Will:  
 I was. I was. I was. I still am thinking about it.
@@ -1373,7 +1373,7 @@ Well, send us suggestions. We'll probably do a Spider Verse spoiler cast at some
 Yeah,
 
 [00:36:47] Norm:  
-send us suggestions.
+Send us suggestions.
 
 [00:36:47] Adam:  
 I’m gonna try to see it this week.
@@ -1385,7 +1385,7 @@ If you want to go see it again, I'm down to go again.
 Oh, cool. I will. Yes,
 
 [00:36:52] Norm:  
-we'll talk about this offline.
+We'll talk about this offline.
 
 [00:36:53] Will:  
 Yeah.

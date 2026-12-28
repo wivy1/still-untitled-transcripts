@@ -23,7 +23,7 @@ I'm very uncomfortable.
 I know
 
 [00:00:56] Will:  
-things are different.
+Things are different.
 
 [00:00:57] Norm:  
 Things are very different, especially if you're watching the video right now.
@@ -41,7 +41,7 @@ We are recording from the Tested offices. The fact was that it was logistically 
 Well, also,
 
 [00:01:22] Norm:  
-air conditioning.
+Air conditioning.
 
 [00:01:24] Adam:  
 Oh, that's true. It's hot as balls outside again.
@@ -212,10 +212,10 @@ Okay. Do you like chess for the same reason that you like pool? Because the lear
 Yeah,
 
 [00:04:32] Norm:  
-it does take. You can get to like really competent and really good, and that takes effort. But then there's like a huge ramp after that,
+It does take. You can get to like really competent and really good, and that takes effort. But then there's like a huge ramp after that,
 
 [00:04:40] Adam:  
-right? I mean, there are basic strategies that are available to the novice that are effect that can be effective. Yeah, that might be the case.
+Right? I mean, there are basic strategies that are available to the novice that are effect that can be effective. Yeah, that might be the case.
 
 [00:04:50] Norm:  
 Because it's not like one of those like Go.
@@ -263,7 +263,7 @@ You kind of get a hint of what you are going to do next, but you never can reall
 So the thing that hooked me on this YouTube channel, the chess website, is this Bobby Fischer game called that Bobby Fischer played when he was, I think, 13. And he, I am sorry if I get this wrong because I watched a whole bunch of them, but I think in this is the specific game I was watching in which he sacrifices his queen. Without a return on his investment,
 
 [00:07:02] Will:  
-because he sees the return in five.
+Because he sees the return in five.
 
 [00:07:03] Adam:  
 Because what he sees is. The opponent's queen is in such an inconvenient position that they will never have time to mobilize it before Fischer wins. But it's like so far in advance that the queen sacrifice looks to you like the worst move ever, and it's the best. It's an unbelievable move, what he's able to do by doing it. And each of these deep dives is really really thrilling. And having someone who is a high level chess player walk you through these choices and stratagems and alternate ways that it could have been done, and ways in which it's considered within the chess, is really enjoyable. And they're not too long. They're, none of these games are hugely like extensive games either. So it's a nice bulleted sort of an intellectual deep dive into something that's only 15 minutes long. So it's kind of a great like
@@ -305,7 +305,7 @@ Yeah. And it happens in sports basketball especially, because all the footage is
 Yeah.
 
 [00:09:51] Norm:  
-with the graphic overlays, rewinding back.
+With the graphic overlays, rewinding back.
 
 [00:09:54] Adam:  
 That's great. If you can point me to that, I'd love to look at that because I so I never watch sports except for golf for some reason. I love watching golf, but and Michael
@@ -329,7 +329,7 @@ Yeah, and so it was one of these famous games in which Jordan sinks the three-po
 Oh yeah,
 
 [00:10:32] Adam:  
-because he's put him off balance, and then he just stands up and sinks this three. Yeah, and like I watched that game. So first of all, I was like, I should watch the last three games of Michael Jordan's career for hell's sake, right?
+Because he's put him off balance, and then he just stands up and sinks this three. Yeah, and like I watched that game. So first of all, I was like, I should watch the last three games of Michael Jordan's career for hell's sake, right?
 
 [00:10:44] Will:  
 He's - yeah,
@@ -347,10 +347,10 @@ Agreed. My wife and I have been playing a game often called Russian Rummy. It wa
 Okay,
 
 [00:12:03] Adam:  
-and it's a brutal seven handed. Card game
+And it's a brutal seven handed. Card game
 
 [00:12:07] Will:  
-with seven people, or
+With seven people, or
 
 [00:12:08] Adam:  
 No, no, no, seven seven rounds.
@@ -359,13 +359,13 @@ No, no, no, seven seven rounds.
 Okay,
 
 [00:12:11] Adam:  
-and it's just a kind of a rummy based game. You've got to get sets and runs under different circumstances for each of seven rounds, and it's brutal. Like the swings in the game can be humongous,
+And it's just a kind of a rummy based game. You've got to get sets and runs under different circumstances for each of seven rounds, and it's brutal. Like the swings in the game can be humongous,
 
 [00:12:21] Will:  
 Yeah.
 
 [00:12:21] Adam:  
-and it's really fun. And we've been playing it for months now, very regularly, and it's been really enjoyable. We have some friends who live nearby; they come over all the time.
+And it's really fun. And we've been playing it for months now, very regularly, and it's been really enjoyable. We have some friends who live nearby; they come over all the time.
 
 [00:12:29] Will:  
 That's awesome.
@@ -377,7 +377,7 @@ It's like a three hour to play all seven hands.
 Yeah,
 
 [00:12:32] Adam:  
-takes about two or three hours, and it's a meaty, fun evening.
+Takes about two or three hours, and it's a meaty, fun evening.
 
 [00:12:36] Will:  
 It makes me think about like there is so much interesting stuff happening in board games right now.
@@ -392,13 +392,13 @@ A few years ago, Matt Leacock, I think, made the Pandemic, or well, they started
 Oh, so you only play it 12 times, and you have to buy a new set because you want to physically
 
 [00:12:56] Adam:  
-because that's like the real Risk where you only play it once before someone hurls the board across the room into the wall.
+Because that's like the real Risk where you only play it once before someone hurls the board across the room into the wall.
 
 [00:13:02] Will:  
 This is. This is a better game in a lot of ways, but
 
 [00:13:04] Norm:  
-there's persistence.
+There's persistence.
 
 [00:13:05] Adam:  
 Irkutsk. That's what I want. I want Irkutsk.
@@ -449,7 +449,7 @@ Okay.
 And it's
 
 [00:14:06] Will:  
-it's like flushes and straights, but
+It's like flushes and straights, but
 
 [00:14:08] Adam:  
 and we were yeah yeah and we were having a lot of fun playing it with my boys and Julie and I played it a ton and then we played it with my niece who turns out to be I mean she's brilliant but she's like a savant at set and it's like she's so good at it I don't want to play anymore not because she's going to beat me every time because my brain literally cannot do what she can do she walks by the table we're all sitting there like staring at these cards and she's like set
@@ -461,10 +461,10 @@ well that's I mean that's what happens with the German kind of board games I mea
 Yeah
 
 [00:14:55] Will:  
-but when you find something that actually the depth keeps going the more you play
+But when you find something that actually the depth keeps going the more you play
 
 [00:14:58] Norm:  
-which means every time you play By the time you finish, you want to start again immediately.
+Which means every time you play By the time you finish, you want to start again immediately.
 
 [00:15:02] Adam:  
 Yeah,
@@ -473,7 +473,7 @@ Yeah,
 Yeah. To exercise that new strategy,
 
 [00:15:04] Adam:  
-you want to try this. And strategies and sets and runs are. I'm finding some very subtle ones, some really interesting ones.
+You want to try this. And strategies and sets and runs are. I'm finding some very subtle ones, some really interesting ones.
 
 [00:15:11] Will:  
 Yeah, we played hundreds of games of Seven Wonders and Splendor and games like that, and they're still it's still exceptional every time.
@@ -497,10 +497,10 @@ Well, one we're going to go into spoilers for.
 Okay,
 
 [00:15:34] Norm:  
-maybe
+Maybe
 
 [00:15:34] Adam:  
-actually, the first one I want to talk about is a Showtime show I've been watching on Amazon called Couples Therapy.
+Actually, the first one I want to talk about is a Showtime show I've been watching on Amazon called Couples Therapy.
 
 [00:15:42] Norm:  
 Okay. Okay.
@@ -632,7 +632,7 @@ This is also true.
 Yeah, which is,
 
 [00:20:16] Adam:  
-and it becomes very difficult to get the other person to see the perspective of the other person. Again, therapy is a great place to unpack those dynamics and see about them safely, and get to a new place. So, couples therapy, wonderful show, and a great description of what a creative and an amazing discipline being a therapist can be.
+And it becomes very difficult to get the other person to see the perspective of the other person. Again, therapy is a great place to unpack those dynamics and see about them safely, and get to a new place. So, couples therapy, wonderful show, and a great description of what a creative and an amazing discipline being a therapist can be.
 
 [00:20:39] Will:  
 I saw a tweet this morning that's very relevant.
@@ -641,7 +641,7 @@ I saw a tweet this morning that's very relevant.
 Yeah,
 
 [00:20:41] Will:  
-and I went to find it, so I would credit the person correctly because I usually don't do that. annabroges is her account on Twitter. Said it's been three days since my therapist was like, " You're so very open about vulnerable topics, but is that the same as actually being vulnerable?" And damn, guys, damn. So. It's funny because like that's I mean that's the thing is
+And I went to find it, so I would credit the person correctly because I usually don't do that. annabroges is her account on Twitter. Said it's been three days since my therapist was like, " You're so very open about vulnerable topics, but is that the same as actually being vulnerable?" And damn, guys, damn. So. It's funny because like that's I mean that's the thing is
 
 [00:21:03] Adam:  
 I just lost you in my feed here.
@@ -710,7 +710,7 @@ Yes, that's the other thing is that you hear these people talk about this stuff,
 yeah,
 
 [00:23:08] Adam:  
-then it's fantastic that he brought it into the room.
+Then it's fantastic that he brought it into the room.
 
 [00:23:13] Will:  
 Does the therapist ever say, " Well, you know, you guys are right to be in therapy. You should maybe consider this one a wash and move on"?
@@ -755,19 +755,19 @@ I remember reading it maybe like 15 or 20 years ago. It seems like a long time a
 So the premise is, à la The Watchmen, that the superheroes can be real shitbirds
 
 [00:24:16] Norm:  
-or real people,
+Or real people,
 
 [00:24:17] Adam:  
-real people,
+Real people,
 
 [00:24:17] Norm:  
 Yeah,
 
 [00:24:17] Adam:  
-with real flaws
+With real flaws
 
 [00:24:19] Norm:  
-and real powers.
+And real powers.
 
 [00:24:20] Adam:  
 And when people with superpowers have flaws, it gets hectic.
@@ -782,7 +782,7 @@ It stars Tested's favorite character actor, acting genius Karl Urban.
 Oh, the best. He's the best,
 
 [00:24:34] Adam:  
-dude.
+Dude.
 
 [00:24:35] Will:  
 Did you see him at Silicon Valley?
@@ -863,7 +863,7 @@ Okay, you haven't seen it.
 I haven't seen anything,
 
 [00:26:05] Adam:  
-but you read the graphic novel. You mind if I spoil it for you?
+But you read the graphic novel. You mind if I spoil it for you?
 
 [00:26:07] Will:  
 Go nuts.
@@ -980,7 +980,7 @@ Right.
 Yeah,
 
 [00:28:54] Adam:  
-but of one season? No, that's two seasons.
+But of one season? No, that's two seasons.
 
 [00:28:57] Will:  
 Oh, the first season might have been short, but every season after that was 20, 20 something episodes.
@@ -998,7 +998,7 @@ At any rate,
 Yeah,
 
 [00:29:09] Adam:  
-the boys crackles along. Ooh. I really, there's not a dull moment, and the way in which the boys kind of reveals layers of its reality to you, is also wonderful. For instance, there's one of the supers they call them soops. One of the supers, you wonder for the first few episodes if he is bad, and then when you start to learn what his true character is like, that still takes several episodes to sink into you the depth of his character.
+The boys crackles along. Ooh. I really, there's not a dull moment, and the way in which the boys kind of reveals layers of its reality to you, is also wonderful. For instance, there's one of the supers they call them soops. One of the supers, you wonder for the first few episodes if he is bad, and then when you start to learn what his true character is like, that still takes several episodes to sink into you the depth of his character.
 
 [00:29:42] Will:  
 That's really when you see character development that comes across at that kind of pace. It's really fun.
@@ -1034,7 +1034,7 @@ Oh boy,
 Elisabeth Shue. Plays a key role in this show, and I haven't seen her since she played herself in Hamlet 2,
 
 [00:30:53] Norm:  
-with Steve Coogan.
+With Steve Coogan.
 
 [00:30:53] Adam:  
 With Steve Coogan, remember?
@@ -1136,10 +1136,10 @@ That there's a lot to cover, and I don't think talking about it, like actually, 
 We can start with the characters. We can start with okay, Homelander, the Superman figure in the show,
 
 [00:33:20] Adam:  
-the most powerful of the Supes and the leader of the seven. That's what they call the Justice League.
+The most powerful of the Supes and the leader of the seven. That's what they call the Justice League.
 
 [00:33:24] Will:  
-bulletproof tall buildings.
+Bulletproof tall buildings.
 
 [00:33:26] Adam:  
 Laser beams from his eyes.
@@ -1178,7 +1178,7 @@ Right. Like this. This is a guy who you don't quite realize what you. I guess by
 Yeah, the airplane, yeah,
 
 [00:34:00] Adam:  
-you get oh he's bad, right? You get that because you see him literally take a plane out of the sky.
+You get oh he's bad, right? You get that because you see him literally take a plane out of the sky.
 
 [00:34:06] Norm:  
 Well, they try to save the people on the plane, but then
@@ -1187,19 +1187,19 @@ Well, they try to save the people on the plane, but then
 Oh no no no not that plane the earlier plane the
 
 [00:34:12] Norm:  
-yeah yeah yeah the congressperson
+Yeah yeah yeah the congressperson
 
 [00:34:14] Adam:  
-the congressperson who wants to reveal the secret of compound V
+The congressperson who wants to reveal the secret of compound V
 
 [00:34:18] Norm:  
 Yeah he basically laser beams a plane out of the sky
 
 [00:34:22] Adam:  
-but the people in the plane like look out the window and they see Homelander and they're like Homelander's out the side of the plane I wonder if everything's okay and then he like slices through their engine and they go down with his eyes with his laser eye beams and it's you're just like what
+But the people in the plane like look out the window and they see Homelander and they're like Homelander's out the side of the plane I wonder if everything's okay and then he like slices through their engine and they go down with his eyes with his laser eye beams and it's you're just like what
 
 [00:34:37] Will:  
-this is the premise of Brightburn
+This is the premise of Brightburn
 
 [00:34:39] Adam:  
 Oh is it really
@@ -1241,10 +1241,10 @@ Yeah,
 Right, multinational, gazillion dollar thing, and they all work for Vought. So they're doing the first. You get your window into the company through the eyes of this young startup soup called Starlight. This young woman who had
 
 [00:35:34] Norm:  
-auditioned to be
+Auditioned to be
 
 [00:35:35] Adam:  
-auditioned to be in the seven.
+Auditioned to be in the seven.
 
 [00:35:36] Norm:  
 Yeah, yeah, it's an audition. It's casting. They hire her to replace a member who had left.
@@ -1259,7 +1259,7 @@ Yeah, Does she already have powers at this point?
 She already has powers. Yeah,
 
 [00:35:52] Will:  
-it's not like they're going - signing up to get injected with some business.
+It's not like they're going - signing up to get injected with some business.
 
 [00:35:56] Adam:  
 No, certain number of people seem to be just born with powers.
@@ -1268,16 +1268,16 @@ No, certain number of people seem to be just born with powers.
 Okay,
 
 [00:35:58] Norm:  
-seem to be,
+Seem to be,
 
 [00:35:59] Adam:  
-and they develop those powers, and sometimes they get to matriculate up to the big leagues.
+And they develop those powers, and sometimes they get to matriculate up to the big leagues.
 
 [00:36:04] Will:  
 Got it. So it's a literal, literal like triple A going up to the big leagues. But
 
 [00:36:08] Adam:  
-indeed, and there's actually a later in the season unbelievable cameo which we'll talk about in a little bit that like blew my mind and made me laugh out loud at the screen.
+Indeed, and there's actually a later in the season unbelievable cameo which we'll talk about in a little bit that like blew my mind and made me laugh out loud at the screen.
 
 [00:36:16] Unknown speaker:  
 Ooh,
@@ -1304,10 +1304,10 @@ Strong parallels to Watchmen here.
 Yes, strong parallels to Watchmen. The difference between this and Watchmen is that Watchmen is about what happens within the Watchmen, and this show is about what happens outside
 
 [00:37:06] Will:  
-between the Watchmen
+Between the Watchmen
 
 [00:37:07] Norm:  
-of the world.
+Of the world.
 
 [00:37:07] Adam:  
 Yeah, exactly.
@@ -1343,7 +1343,7 @@ That's the opening.
 I'd be pretty pissed off at the Justice League,
 
 [00:37:57] Adam:  
-indeed. Yeah, and that's so. Why the Flash was running becomes a plot point later on in the episode. At one point, they want to know what somebody's thinking, so they go to find this other soup who's called Mesmer.
+Indeed. Yeah, and that's so. Why the Flash was running becomes a plot point later on in the episode. At one point, they want to know what somebody's thinking, so they go to find this other soup who's called Mesmer.
 
 [00:38:13] Unknown speaker:  
 Mesmer?
@@ -1403,7 +1403,7 @@ He's at one of those [unclear: perfect] plane conventions, signing autographs wi
 Right? Billy Zane playing himself. And there's a couple of other actors also in there,
 
 [00:39:06] Will:  
-like ex-old superhero actors.
+Like ex-old superhero actors.
 
 [00:39:08] Adam:  
 Yeah. Billy Zane.
@@ -1427,7 +1427,7 @@ Antony Starr, New Zealand actor Starlight is incredible.
 Starlight is great
 
 [00:39:24] Norm:  
-depth that she has, and the arc that she goes through. Everyone is super insecure.
+Depth that she has, and the arc that she goes through. Everyone is super insecure.
 
 [00:39:28] Adam:  
 She's super intelligent. That's the thing that's really lovely. Is she's really, really smart, and she's trying to navigate as a young person who wanted this dream, just how little the dream matches the reality. And what's she going to do about it? There's
@@ -1505,7 +1505,7 @@ So they've released a compendium of Dark Knight in a larger format, like 40% lar
 I have the Sandman absolutes that are repainted, yeah,
 
 [00:42:10] Norm:  
-just because those are what the art is actually drawn at before they scale down.
+Just because those are what the art is actually drawn at before they scale down.
 
 [00:42:13] Adam:  
 It is so beautiful to read Dark Knight in a larger format. It is really, really thrilling. It's one of those things of like, I wonder how this is going to be, and I got it, and I was like, Oh my god, this is amazing.
@@ -1514,7 +1514,7 @@ It is so beautiful to read Dark Knight in a larger format. It is really, really 
 Well, it's actually, I mean, the thing is, you see the actual paint rather than the print, yeah,
 
 [00:42:28] Adam:  
-and Dark Knight, which is Lynn Varley, is the colorist, right? Such an important colorist to Miller's drawing. And layout, really. That's the other thing. Is yeah, that layout.
+And Dark Knight, which is Lynn Varley, is the colorist, right? Such an important colorist to Miller's drawing. And layout, really. That's the other thing. Is yeah, that layout.
 
 [00:42:39] Unknown speaker:  
 Okay,
@@ -1523,7 +1523,7 @@ Okay,
 Oh, because it's so dense.
 
 [00:42:40] Will:  
-the layouts. Yeah, well, and it tells the story with the layout. Like, yeah, it's incredible.
+The layouts. Yeah, well, and it tells the story with the layout. Like, yeah, it's incredible.
 
 [00:42:44] Adam:  
 It's too bad he's nuts.
@@ -1553,7 +1553,7 @@ Yeah.
 Can we get on that set? Let's. Hey, hey, the boys producers tested. Would love to come and embed on your set and cover the amazing storytelling happening with all the artisans on that show. Karl Urban will vouch for me. Yes,
 
 [00:43:22] Will:  
-he's good.
+He's good.
 
 [00:43:23] Adam:  
 Yeah,
@@ -1586,7 +1586,7 @@ I think so.
 That'll do for us. We'll be. We'll. We're going to do an episode in the future recapping the announcement we just did this past week about our VR app,
 
 [00:43:39] Adam:  
-dude.
+Dude.
 
 [00:43:40] Norm:  
 If you have an Oculus Quest or Go, you can download it now. It's called Adam Savage's Tested VR. It's free, and you can watch amazing three six or 3D 180 degree videos of makers that we traveled to their spaces and documented their projects. But we're going to do a big podcast in the future talking about the making of it.
@@ -1604,7 +1604,7 @@ Not only that, I said this last night at the event, and this is also just worth 
 I mean, it's
 
 [00:45:07] Adam:  
-they came up with they basically tried a bunch of different methods and came up with a method that that works and like invented it.
+They came up with they basically tried a bunch of different methods and came up with a method that that works and like invented it.
 
 [00:45:13] Will:  
 What when you can't move the camera and can't control what the person's looking at, the way you tell stories is dramatic changes dramatically.

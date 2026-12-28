@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:36] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:37] Will:  
 Welcome back, lads.
@@ -131,7 +131,7 @@ I feel like I was born
 You'll do any of them.
 
 [00:02:33] Norm:  
-not Ryanair.
+Not Ryanair.
 
 [00:02:35] Adam:  
 I feel like I was born to record a safety video for an airline, and I think everyone listening is nodding right now because you agree.
@@ -167,13 +167,13 @@ We I don't know if you listened to the podcast last week.
 I have not yet,
 
 [00:03:27] Adam:  
-but we had it. I, within 30 minutes of landing. I was putting a fire out.
+But we had it. I, within 30 minutes of landing. I was putting a fire out.
 
 [00:03:32] Will:  
 Oh,
 
 [00:03:32] Adam:  
-when I landed in New Zealand last Friday, we talked about it on the podcast last week.
+When I landed in New Zealand last Friday, we talked about it on the podcast last week.
 
 [00:03:36] Unknown speaker (Will or Norm):  
 Oh boy.
@@ -197,7 +197,7 @@ No, just completely fulfilling every expectation about what it's like to hang ou
 Yeah,
 
 [00:03:54] Adam:  
-and Richard,
+And Richard,
 
 [00:03:55] Will:  
 I've never seen you put a fire out. I'm really disappointed.
@@ -227,10 +227,10 @@ Yeah, it's a rabbit warren.
 It is
 
 [00:05:16] Adam:  
-different shops and multiple buildings
+Different shops and multiple buildings
 
 [00:05:18] Norm:  
-all the time. It's like multiple buildings connected. Like they bought this building, and then open a door here, and things are being constantly rearranged. So it feels more like a college campus than anything.
+All the time. It's like multiple buildings connected. Like they bought this building, and then open a door here, and things are being constantly rearranged. So it feels more like a college campus than anything.
 
 [00:05:28] Adam:  
 The thing. Go ahead. Sorry.
@@ -248,7 +248,7 @@ And so there are different departments.
 To get it over to where
 
 [00:06:11] Norm:  
-there are hundreds of people who work there, and
+There are hundreds of people who work there, and
 
 [00:06:13] Adam:  
 Over 400 people working.
@@ -299,19 +299,19 @@ We're renewed with mana, like it is rejuvenating. It's inspiring. It's humbling,
 Oh my god,
 
 [00:07:14] Norm:  
-it's humbling to be there and it's really great to hear that many of those people feel the same way.
+It's humbling to be there and it's really great to hear that many of those people feel the same way.
 
 [00:07:19] Adam:  
 Um, and
 
 [00:07:19] Norm:  
-after we leave,
+After we leave,
 
 [00:07:20] Adam:  
-you know,
+You know,
 
 [00:07:20] Will:  
-that's awesome.
+That's awesome.
 
 [00:07:21] Adam:  
 We love sharing all the stories about how difficult and fun everything is. I got to do some. We shot some pieces of like I got to work with Jules, their head painter, on a rapid fire. What was that? 25 minutes tops.
@@ -365,7 +365,7 @@ Oh, this is a movie we talked about a little bit a few weeks ago.
 Samara Weaving and
 
 [00:08:58] Adam:  
-playing Margot Robbie.
+Playing Margot Robbie.
 
 [00:08:58] Norm:  
 They are from the same like mold. They're, Jamie Priestley or and yeah,
@@ -416,7 +416,7 @@ So when I saw the trailer for this, I assumed it was going to be kind of your Sa
 Oh yeah,
 
 [00:10:06] Will:  
-and it's not at all that.
+And it's not at all that.
 
 [00:10:07] Adam:  
 No, it's a comedy. It's a horror comedy.
@@ -425,7 +425,7 @@ No, it's a comedy. It's a horror comedy.
 It's a dark comedy. Yeah,
 
 [00:10:10] Adam:  
-more akin to like very bad things.
+More akin to like very bad things.
 
 [00:10:12] Will:  
 It it was there's a very very much a very bad things it's I think it's less dark than very bad things it's more cartoony
@@ -437,16 +437,16 @@ and she was also in a very similar movie called The Babysitter yeah where she - 
 so I'll say that while I found the film entertaining it has a late third act turn in which somebody who's been unassailably good up till that moment turns immediately bad on a dime
 
 [00:10:41] Norm:  
-and you didn't like that
+And you didn't like that
 
 [00:10:43] Adam:  
-they didn't earn it just full stop the script didn't earn that moment and it like it washed me out of the film
+They didn't earn it just full stop the script didn't earn that moment and it like it washed me out of the film
 
 [00:10:49] Will:  
 I know it's been a while since I saw the movie
 
 [00:10:51] Adam:  
-here comes the spoiler her fiance turns on her she's in here he says when he realizes he's about to lose her
+Here comes the spoiler her fiance turns on her she's in here he says when he realizes he's about to lose her
 
 [00:10:57] Will:  
 oh yeah
@@ -458,7 +458,7 @@ he didn't tell her that his family has a deal with the devil and he knows now th
 yeah
 
 [00:11:06] Adam:  
-and I, it just he didn't he like he was not set up in any way to be selfish or venal.
+And I, it just he didn't he like he was not set up in any way to be selfish or venal.
 
 [00:11:13] Will:  
 I felt like it was foreshadowed in the early parts of the film, but not like the thing is I wasn't paying attention to the fiance at all because I thought he was one of the least interesting characters in the movie.
@@ -506,7 +506,7 @@ No, the other one, the younger, the attractive, dark haired, dark curly hair.
 Yeah, yeah,
 
 [00:11:46] Will:  
-he has a beard.
+He has a beard.
 
 [00:11:47] Adam:  
 Yeah, yeah,
@@ -536,7 +536,7 @@ I thought he was very like he was the one I was watching him and Samantha Samara
 Mm-hmm.
 
 [00:12:07] Will:  
-pretty much exclusively. Like that's why I cared about the patriarch and matriarch were spectacular. You didn't think so?
+Pretty much exclusively. Like that's why I cared about the patriarch and matriarch were spectacular. You didn't think so?
 
 [00:12:13] Adam:  
 No, I loved Andie MacDowell. Andie MacDowell was fantastic.
@@ -566,7 +566,7 @@ No, because you turn up to see how bad things are going to get, and also it's su
 Yeah, yeah, it's fun gory, like it's schlocky, yeah,
 
 [00:12:42] Will:  
-like it's not like.
+Like it's not like.
 
 [00:12:44] Adam:  
 But if you want fun gory, watch Free Fire. That's the movie to watch.
@@ -599,7 +599,7 @@ Ben Wheatley. Ben Wheatley.
 Ben Wheatley
 
 [00:13:03] Norm:  
-was the guy who.
+Was the guy who.
 
 [00:13:05] Adam:  
 Wait, is he an actor?
@@ -641,10 +641,10 @@ Yeah.
 There are there is a
 
 [00:13:37] Norm:  
-themes and big houses that
+Themes and big houses that
 
 [00:13:40] Will:  
-crazy rich people, big houses, bad things happen.
+Crazy rich people, big houses, bad things happen.
 
 [00:13:43] Norm:  
 It's always fun to come up with good pairings of movies that don't always feel like they would.
@@ -653,16 +653,16 @@ It's always fun to come up with good pairings of movies that don't always feel l
 One of my favorite games
 
 [00:13:47] Norm:  
-fit together. New Zealand Air, great.
+Fit together. New Zealand Air, great.
 
 [00:13:50] Adam:  
 New Zealand Air is the best
 
 [00:13:52] Norm:  
-entertainment system. It's free Wi-Fi,
+Entertainment system. It's free Wi-Fi,
 
 [00:13:55] Adam:  
-free Wi-Fi
+Free Wi-Fi
 
 [00:13:56] Norm:  
 What? for international flight.
@@ -797,7 +797,7 @@ Long long haul international flight attendants are
 You gotta keep them fed.
 
 [00:16:59] Will:  
-definitely yeah the don't wear capes heroes of our time.
+Definitely yeah the don't wear capes heroes of our time.
 
 [00:17:03] Adam:  
 We've just another shout out. I don't know if it's even still up, but customershaming dot com, which is a Website where flight attendants share their own horror stories and pictures of the nastiest toenails that people stick into the windows, and
@@ -812,7 +812,7 @@ I, there used to be a really great, it's probably up, but it's a pilot blog that
 Yeah,
 
 [00:17:24] Will:  
-it's the place of the famous I think it was a FedEx flight that they had to emergency land because somebody dropped dumped the cooler with dry ice instead of regular ice into the chemical toilet.
+It's the place of the famous I think it was a FedEx flight that they had to emergency land because somebody dropped dumped the cooler with dry ice instead of regular ice into the chemical toilet.
 
 [00:17:36] Adam:  
 Oh my god.
@@ -842,10 +842,10 @@ I am such a pain in the ass."
 No, no, that's we have all done this, and you said today I have a hard out, and we said this plumbing repair should take 10 minutes,
 
 [00:18:45] Will:  
-and I somewhere
+And I somewhere
 
 [00:18:46] Adam:  
-in your head,
+In your head,
 
 [00:18:47] Will:  
 I thought I've heard this before.
@@ -869,16 +869,16 @@ They get wet and wild in a hurry.
 Well, and like your minimum. Cost of a expert emergency repair for a plumber in the Bay Area is between $500 and $1,000, in my experience. Yeah,
 
 [00:19:21] Adam:  
-it's real. Yeah,
+It's real. Yeah,
 
 [00:19:21] Norm:  
-and your experience may vary.
+And your experience may vary.
 
 [00:19:23] Will:  
 Yeah,
 
 [00:19:23] Norm:  
-your success with those people that you call.
+Your success with those people that you call.
 
 [00:19:25] Will:  
 Yeah,
@@ -905,7 +905,7 @@ It's yeah, don't don't put potato peels down the garbage disposal.
 Okay, they don't
 
 [00:20:34] Will:  
-sweet potatoes are fibrous and they get and
+Sweet potatoes are fibrous and they get and
 
 [00:20:37] Adam:  
 I know limes are an absolute nightmare.
@@ -920,10 +920,10 @@ Why limes and not a bunch of citrus?
 I don't know limes are
 
 [00:20:45] Will:  
-lime peels are
+Lime peels are
 
 [00:20:45] Adam:  
-lime peels are crazy fibrous.
+Lime peels are crazy fibrous.
 
 [00:20:48] Will:  
 So the number one tip that I have about plumbing is don't ever use an effing garbage disposal because they're bad for the environment. They're bad for the septic system.
@@ -932,10 +932,10 @@ So the number one tip that I have about plumbing is don't ever use an effing gar
 Okay,
 
 [00:20:56] Will:  
-and they clog up your pipe. So
+And they clog up your pipe. So
 
 [00:21:00] Adam:  
-so they use potato peels.
+So they use potato peels.
 
 [00:21:01] Will:  
 I had finished all of my pre night cooking. I am in the shower and I am sitting there. I am like, wow, that's weird. This potato peels coming out of the emergency overspill drain of the tub.
@@ -971,7 +971,7 @@ Yeah.
 And it's the only thing. It's the thing that makes it seal. So I get the pipe in. I get the snake. No, no love. I pour the Drano at this point. I'm desperate, right? Whatever I can do. I go back and I start snaking further, and I'm like, literally, I'm at the holding the end of the snake with a vice grip to turn it because the I've run out of line, and I feel it bite, and I'm like, oh, thank God. So I finally pull it out, but then I have to fix the leaky garbage disposal in the only kitchen sink we have, and the only way we can do dishes. It was a disaster. The upshot is,
 
 [00:22:14] Adam:  
-at that point, you have to buy a new garbage disposal.
+At that point, you have to buy a new garbage disposal.
 
 [00:22:16] Will:  
 But it's four o'clock in the morning at this point on Thanksgiving Day.
@@ -980,7 +980,7 @@ But it's four o'clock in the morning at this point on Thanksgiving Day.
 Home Depot,
 
 [00:22:19] Will:  
-really? They open 24.
+Really? They open 24.
 
 [00:22:22] Adam:  
 They some Home Depots are open 24/7.
@@ -998,7 +998,7 @@ Oh God! I just I got the epoxy, the two sided stuff.
 Oh yeah,
 
 [00:22:33] Will:  
-and jammed the flange back in there, and then glued the gasket into place, and it's still not leaking. So,
+And jammed the flange back in there, and then glued the gasket into place, and it's still not leaking. So,
 
 [00:22:39] Unknown speaker (Adam or Norm):  
 oh wow,
@@ -1040,7 +1040,7 @@ Oh no!
 Cut Loose clothing over here on Valencia. They used to have their storage warehouse. Underneath my loft space,
 
 [00:24:19] Will:  
-at least it absorbed all the water.
+At least it absorbed all the water.
 
 [00:24:21] Adam:  
 Oh my god! I mean, it was like so. I am using one of those slop mop buckets.
@@ -1079,7 +1079,7 @@ Yeah, yeah, it does.
 And our dishwater from Thanksgiving aftermath was coming up their sink. And it just it was a disaster. It was in fairness that was way worse for them than it was for us. We weren't, we didn't get along super well with the downstairs neighbors after that. I can't. I don't understand why. Really
 
 [00:25:33] Adam:  
-hilarious.
+Hilarious.
 
 [00:25:33] Will:  
 Yeah, plumbing is great.
@@ -1097,7 +1097,7 @@ It is gonna be crazy month.
 You're going to C2E2
 
 [00:25:43] Adam:  
-this weekend. This weekend, yeah, where thing two lives.
+This weekend. This weekend, yeah, where thing two lives.
 
 [00:25:46] Will:  
 Yeah,
@@ -1136,7 +1136,7 @@ Oh, in 2012, yeah, they were 13 years old. Yeah, right.
 Yeah, wow. And then you will be. We're not doing a like the most. Most of the team aren't going, but there will be something. To reveal,
 
 [00:26:18] Adam:  
-there will be something to reveal,
+There will be something to reveal,
 
 [00:26:19] Norm:  
 and we'll have we have videos related to those. I mean, it's, I'm sorry for being so cryptic, but you will not be disappointed, and
@@ -1154,10 +1154,10 @@ This weekend?
 Yes, that is this weekend. Hey, also I completely forgot because we were in New Zealand for a whole week. But literally, the Thursday, the morning before you flew out,
 
 [00:26:39] Adam:  
-we buried the lead
+We buried the lead
 
 [00:26:39] Norm:  
-that we went backstage to Hamilton.
+That we went backstage to Hamilton.
 
 [00:26:42] Will:  
 That, that video is incredible. It was really fun.
@@ -1166,13 +1166,13 @@ That, that video is incredible. It was really fun.
 So we did four videos. I can even tell you what they are. And the first one that's out, Adam got to chat with the prop master, and you got
 
 [00:26:54] Adam:  
-so much.
+So much.
 
 [00:26:54] Norm:  
 When they when we were chatting with the press people, we're like, oh, we want to cover Hamilton. And, of course, the first thing we think are costumes, and we'll be doing something with that eventually. But they're like, what about props? And in my head, I'm like, Hamilton isn't known for props, but yet there are so many
 
 [00:27:10] Adam:  
-tons of props.
+Tons of props.
 
 [00:27:11] Norm:  
 There are so many props in that show.
@@ -1205,7 +1205,7 @@ because they know for duration of burn the song how how much they could burn bec
 Wow,
 
 [00:27:46] Adam:  
-it's the only real candle in the show. So that's not the lead that I thought we were burying. Well, yeah, and we have three more of those videos.
+It's the only real candle in the show. So that's not the lead that I thought we were burying. Well, yeah, and we have three more of those videos.
 
 [00:27:50] Will:  
 Yes, just the ropes. There are hundreds of ropes, and they're all specific.
@@ -1226,7 +1226,7 @@ Yeah, yeah. Yeah, yeah. I got to see the dueling pistols.
 Yeah,
 
 [00:28:06] Will:  
-that's so cool.
+That's so cool.
 
 [00:28:06] Adam:  
 Um, No, the lead that I was thinking we were burying, which because we also announced on Thursday that I am the creative director of Silicon Valley Comic Con, heretofore in the future known as SiliCon.
@@ -1277,7 +1277,7 @@ That's so awesome!
 Yeah,
 
 [00:30:31] Will:  
-that's rad.
+That's rad.
 
 [00:30:32] Adam:  
 And again there's a lot more to say about it, but I think that's enough.
@@ -1289,13 +1289,13 @@ But I think people out there, if one, you should go. But if people want to pitch
 What's the best way to do that? Twitter,
 
 [00:30:47] Norm:  
-probably. Twitter, email,
+Probably. Twitter, email,
 
 [00:30:49] Adam:  
-email. One of the things is very specifically within maker culture. I want a deeper dive into the sharing economy that is maker culture. As specific,
+Email. One of the things is very specifically within maker culture. I want a deeper dive into the sharing economy that is maker culture. As specific,
 
 [00:31:00] Will:  
-what on earth is that?
+What on earth is that?
 
 [00:31:00] Adam:  
 Was that my Siri? Oh, Siri, somehow I said something that she thought. I didn't. Stop! Stop! Anyway. Uh. Yes, maker cosplay the open source sharing economy of the make of the cosplay community and the maker community. I'm like I love when those two intersect on this deep level, and we plan to help.
@@ -1370,7 +1370,7 @@ Well, what's going on new in your world?
 New episode of Tech Pod is out this week. It's a Q and A episode. We've done we made a ranking of Windowses over the last two weeks. Windowses. We started with Windows 3.0, maybe 3.1, and went all and like talked through like it's it was interesting to go through and talk through 25 30 years of you know what was the dominant operating system for a really long time, still is,
 
 [00:34:09] Norm:  
-yeah,
+Yeah,
 
 [00:34:09] Will:  
 and how things have changed and watch what's gotten better and what's gotten worse. As Microsoft went from selling a packaged good that you can install on your computer to shipping a software as a service that is maybe not as awesome as just buying a thing and maybe not being the customer. So anyway, you can find that at techpod.content.town.

@@ -20,7 +20,7 @@ Bill Doran.
 Wow, we got like model making guests week by week. Bill, you're in town to do some projects with us, and you've never been on the podcast,
 
 [00:00:19] Adam:  
-which is a weird. We're jerks, honestly, for that. And you rolled up in a foam car, right?
+Which is a weird. We're jerks, honestly, for that. And you rolled up in a foam car, right?
 
 [00:00:25] Bill:  
 Yeah, that'll happen someday.
@@ -50,22 +50,22 @@ There was an issue last time I was here, gastrointestinal issue on my part.
 But gastro and intestinal, both ends,
 
 [00:01:05] Bill:  
-both ends.
+Both ends.
 
 [00:01:06] Adam:  
 Oh!
 
 [00:01:06] Bill:  
-a little bit of food poisoning.
+A little bit of food poisoning.
 
 [00:01:08] Norm:  
 There's a video that people haven't seen yet, and actually, Gunther's when he said I was working on it, he couldn't notice. But if you watch for it, and listeners of the podcast, when you watch this video upcoming, Bill and I are doing a Tie Fighter model making thing, you can tell Bill's
 
 [00:01:22] Bill:  
-getting green
+Getting green
 
 [00:01:23] Norm:  
-really hard, not to let it go.
+Really hard, not to let it go.
 
 [00:01:27] Bill:  
 And then a tag team for Kayte who
@@ -80,7 +80,7 @@ killed it,
 Yeah,
 
 [00:01:30] Bill:  
-on the finish. But no, I had to bow out on that one.
+On the finish. But no, I had to bow out on that one.
 
 [00:01:33] Adam:  
 I remember once having it wasn't food poisoning. I was just hungover. But I went into work at ILM, and I was so hungover, I kept having to visit the bathroom to throw up. And at one point, I think Danny Wagner said to me, " You know, we can put your workbench in the bathroom." Clearly, they yeah they were all smiling as I came out.
@@ -95,7 +95,7 @@ There you go. There you go.
 As a
 
 [00:02:08] Adam:  
-but they're not full. They're evacuated.
+But they're not full. They're evacuated.
 
 [00:02:09] Norm:  
 Well, they appear to be.
@@ -149,10 +149,10 @@ So I'm debating. I'm debating. Do I use the bathroom? I mean, I have to use the 
 Oh,
 
 [00:04:21] Adam:  
-so now
+So now
 
 [00:04:22] Norm:  
-not a lot of space.
+Not a lot of space.
 
 [00:04:22] Adam:  
 Now I'm there's not a lot of space, and now I'm presented with a choice of which end to present to the toilet first.
@@ -173,7 +173,7 @@ So I decide to poop first. Okay, but the smell is so bad.
 Oh no,
 
 [00:04:41] Adam:  
-it makes me throw up immediately.
+It makes me throw up immediately.
 
 [00:04:41] Norm:  
 Well, the solution there would have been to bring the bag.
@@ -206,7 +206,7 @@ Yeah, you were bit by a radioactive spider.
 Yep,
 
 [00:06:13] Adam:  
-a foam spider.
+A foam spider.
 
 [00:06:14] Bill:  
 Actually, I am a twin. And my parents did not know they were having twins until the day we were born.
@@ -218,7 +218,7 @@ So wait,
 No sonogram until the day of for some reason
 
 [00:06:25] Norm:  
-the '80s or something.
+The '80s or something.
 
 [00:06:26] Bill:  
 Yep.
@@ -236,7 +236,7 @@ I don't know why I would extrapolate that. I'm just thinking the natural, all na
 So if we go way, way back,
 
 [00:06:37] Adam:  
-sorry for talking about your mom. like that.
+Sorry for talking about your mom. like that.
 
 [00:06:38] Bill:  
 That's fine.
@@ -254,7 +254,7 @@ You're about to give birth to a catbus.
 Two whole bodies. Everything's fine. Two whole human beings. Then my parents had the realization: we prepared for this, but now we have half of everything we need, and they had to run out and buy like. And their friends were great. Got them tons of diapers,
 
 [00:07:09] Norm:  
-and they made everything out of foam quickly. And there goes that's your origin.
+And they made everything out of foam quickly. And there goes that's your origin.
 
 [00:07:12] Adam:  
 Are you identical or fraternal twin?
@@ -290,7 +290,7 @@ After that, shortly after that, I got into cosplay and prop making.
 Shortly after,
 
 [00:08:03] Bill:  
-about
+About
 
 [00:08:04] Adam:  
 On a geological.
@@ -347,7 +347,7 @@ You know what leather working tools are really good for working with besides lea
 Yeah,
 
 [00:09:04] Bill:  
-foam.
+Foam.
 
 [00:09:05] Adam:  
 Oh right, yes, hole saws and findings and Chicago screws.
@@ -356,7 +356,7 @@ Oh right, yes, hole saws and findings and Chicago screws.
 Absolutely,
 
 [00:09:11] Adam:  
-picked up a ton of those.
+Picked up a ton of those.
 
 [00:09:12] Bill:  
 Yeah,
@@ -416,7 +416,7 @@ And we have my wife and I have two employees, and we're just hitting the ground 
 Wow,
 
 [00:10:42] Bill:  
-it's gonna be great.
+It's gonna be great.
 
 [00:10:44] Adam:  
 So you are like telling them to do the dishes and like tie your shoes for you?
@@ -446,7 +446,7 @@ I totally agree. this This day, I've been doing a lot of writing and interviewin
 Yeah, yeah, yeah. Your Highlander scabbard,
 
 [00:11:41] Adam:  
-the Highlander scabbard. Yeah, I did.
+The Highlander scabbard. Yeah, I did.
 
 [00:11:42] Bill:  
 My favorite movie of all time.
@@ -488,7 +488,7 @@ Okay.
 Bill George worked on Blade Runner, and you can find pictures of him online building like spinners and working on the Tyrell building, and he's an effects supervisor, a really amazing one. He still works at Lucasfilm. He looks younger today than he did in the '70s. Wow. It's Absolutely bizarre! He's got some sort of magic painting in the attic,
 
 [00:12:26] Norm:  
-or he's wearing the respirators.
+Or he's wearing the respirators.
 
 [00:12:28] Bill:  
 Yeah, hey, that's a really good plug for people. PPE very important keeps you young. Clearly, I haven't. Clearly, I haven't been wearing mine enough. That's actually a side effect of making YouTube videos for the last six or seven years. Is if I go back and watch them, I can watch my beard get less gray.
@@ -509,7 +509,7 @@ Right, and I wasn't the pioneer by any stretch.
 Yeah,
 
 [00:13:19] Bill:  
-but I did write it all down.
+But I did write it all down.
 
 [00:13:21] Norm:  
 Yeah.
@@ -518,7 +518,7 @@ Yeah.
 Which is a key part.
 
 [00:13:22] Norm:  
-and make videos about it, and we're very friendly online and very prolific about sharing your work. What is now? There are lots of people who make foam, so you are closer to that world than we are. But what's the landscape like right now for prop makers, hobbyist prop makers, and costumers who make foam, who make with foam?
+And make videos about it, and we're very friendly online and very prolific about sharing your work. What is now? There are lots of people who make foam, so you are closer to that world than we are. But what's the landscape like right now for prop makers, hobbyist prop makers, and costumers who make foam, who make with foam?
 
 [00:13:42] Bill:  
 It's really fantastic. There have been a handful of small companies popping up who are suppliers now. We don't have to use floor mats anymore.
@@ -545,7 +545,7 @@ Oh yeah. Oh, they'll send you one. Yeah.
 That's what. Okay, yeah, we gotta work on. I mean, yeah, it's hard to overstate what a massive effect foam construction has had on the prop and cosplay community. It has the ubiquity of camping mats and floor mats, and the cheapness of contact cement. I mean, just Comic Cons. Have become so much more. Just what people are doing with that stuff is so much. Every year, it gets more and more incredible. People are doing Hulkbuster armor,
 
 [00:14:32] Unknown speaker (Adam or Bill):  
-almost actual size.
+Almost actual size.
 
 [00:14:35] Bill:  
 You joked when we opened. You joked about a foam car. I know a guy who made one.
@@ -554,7 +554,7 @@ You joked when we opened. You joked about a foam car. I know a guy who made one.
 Really,
 
 [00:14:39] Bill:  
-he made the pickup truck from Squidbillies. It was maybe seven feet long, and his head was the squid. It was a silicone casting of the squid in the driver's seat, and he flew it to TwitchCon to be in the contest. And then he was - he didn't want to bring it back. It's a massive pain,
+He made the pickup truck from Squidbillies. It was maybe seven feet long, and his head was the squid. It was a silicone casting of the squid in the driver's seat, and he flew it to TwitchCon to be in the contest. And then he was - he didn't want to bring it back. It's a massive pain,
 
 [00:14:58] Adam:  
 Right?
@@ -587,7 +587,7 @@ So, no, I hear where you're going, and I actually think the answer is the revers
 The texture on one side.
 
 [00:16:02] Adam:  
-and you're buying the material in multiple thicknesses, and you're losing time and glue to laminate and all that. Whereas if you can buy inch and a half thick EVA, all of a sudden you're saving time because you can do things that would normally take you multi steps, and then even when you're laminating, you have finish problems on edges? Am I right?
+And you're buying the material in multiple thicknesses, and you're losing time and glue to laminate and all that. Whereas if you can buy inch and a half thick EVA, all of a sudden you're saving time because you can do things that would normally take you multi steps, and then even when you're laminating, you have finish problems on edges? Am I right?
 
 [00:16:21] Bill:  
 Absolutely.
@@ -599,7 +599,7 @@ But that's got to be more expensive too.
 Not that much more expensive, I'll tell you that. Especially too. Sometimes the floor mats. I mean, not all floor mats are created equal. The Harbor Freight ones are really cheap, but they're not great. That's what my [unclear: mask / math]
 
 [00:16:34] Adam:  
-what a shocker.
+What a shocker.
 
 [00:16:35] Bill:  
 Yeah. I know. But it's four floor mats for like $7.
@@ -644,10 +644,10 @@ But I also kind of went to school on other people's dime. Like one of the earlie
 Oh yeah, I still have. We did the District Nine gun three or four years ago,
 
 [00:20:10] Norm:  
-four years,
+Four years,
 
 [00:20:10] Bill:  
-and I think I still have some of the extra silicone we got from Smooth On from that.
+And I think I still have some of the extra silicone we got from Smooth On from that.
 
 [00:20:15] Norm:  
 Yeah, and that was your first time making a matrix mold.
@@ -716,13 +716,13 @@ Yep.
 Yeah,
 
 [00:22:17] Bill:  
-and now I can't look at that prop. I don't have one for myself. I can't even look at it
+And now I can't look at that prop. I don't have one for myself. I can't even look at it
 
 [00:22:23] Adam:  
 Oh, really?
 
 [00:22:23] Bill:  
-because I just remember the two years of it was 13 pieces per kit.
+Because I just remember the two years of it was 13 pieces per kit.
 
 [00:22:29] Adam:  
 Oh,
@@ -734,7 +734,7 @@ just pouring resin and molds and hiring friends to pour resin and molds. And whe
 Yeah,
 
 [00:22:41] Bill:  
-what happened to all of it?
+What happened to all of it?
 
 [00:22:43] Norm:  
 Kickstarter success.
@@ -752,7 +752,7 @@ I that that is something that we haven't talked about on the show about counseli
 So people have an idea.
 
 [00:24:06] Norm:  
-any kind of creative endeavor.
+Any kind of creative endeavor.
 
 [00:24:08] Bill:  
 Yeah.
@@ -785,7 +785,7 @@ Yeah.
 To do this project for someone,
 
 [00:24:53] Norm:  
-and the only way it works is at scale.
+And the only way it works is at scale.
 
 [00:24:55] Adam:  
 Back when I was freelancing, I took on both Jamie Hyneman and Industrial Light and Magic used the same number to bid a person day, and it was $500. And that covered the person, the space, the insurance, the workman's comp, and all of that. And I, my freelancing years, which was about 15 years freelancing, I always bid stuff out at that all in that increment one one and a half days, $1,000.
@@ -797,13 +797,13 @@ Yep.
 And again, it sounds like a lot of money when you think, " Wow, I'm going to charge someone $2,000 for something that takes me four days." That sounds like a lot because I've never been paid $1,000 a day to do anything or $500 a day to do anything. And in the end, you will find you're not rolling in the dough
 
 [00:25:40] Norm:  
-because you're not working necessarily
+Because you're not working necessarily
 
 [00:25:42] Adam:  
 Right
 
 [00:25:42] Norm:  
-nonstop.
+Nonstop.
 
 [00:25:43] Adam:  
 Yeah, yeah,
@@ -812,7 +812,7 @@ Yeah, yeah,
 Yep. And you got to pay for all those other things.
 
 [00:25:46] Norm:  
-expenses.
+Expenses.
 
 [00:25:47] Bill:  
 Yeah,
@@ -863,10 +863,10 @@ Yeah,
 Yeah, and it's working out
 
 [00:26:48] Norm:  
-totally. Six years later,
+Totally. Six years later,
 
 [00:26:49] Adam:  
-hear it. The new book looks great. I can't wait to go through it.
+Hear it. The new book looks great. I can't wait to go through it.
 
 [00:26:52] Bill:  
 Yep, you got Foamsmith two now, all about prop weapons using foam, of course.
@@ -896,7 +896,7 @@ Yeah. You can only make so many commissions for individuals to meet at DragonCon
 You can help a lot more people. Our goal is to help people have that experience for themselves to get them along the road to start their journey into prop and costume making. I do very much enjoy seeing someone with a prop that I made and seeing them just elated with it in their costume, walking around at DragonCon. There's people I see every year at DragonCon who have props that I made, and they still bring them out. They're seven years ago, they still bring them out. That does bring me an incredible amount of joy. I
 
 [00:27:59] Adam:  
-can't even imagine.
+Can't even imagine.
 
 [00:28:00] Bill:  
 But you know what's better? When someone walks up to you in an astonishing costume and they say. This is my first costume, and I learned it from your videos.
@@ -908,7 +908,7 @@ Yep.
 Then I just, I'm like, I'm crying. I'm like, let's hug it out. Let's get a drink, man. So
 
 [00:28:13] Adam:  
-cool. And when you're impressed by their dedication, and they found a germ in what you were doing, it's incredible. It's really lovely.
+Cool. And when you're impressed by their dedication, and they found a germ in what you were doing, it's incredible. It's really lovely.
 
 [00:28:21] Norm:  
 Well, it's like the Nazgul glove that you guys collabed for.
@@ -935,7 +935,7 @@ Well, putting on that first coat of primer is always
 Yeah,
 
 [00:29:05] Adam:  
-yeah. It's always a lovely tying it all in.
+Yeah. It's always a lovely tying it all in.
 
 [00:29:07] Bill:  
 You soak it in, you're like that looks nice, and then you look closer. I missed a spot. All right, get the sandpaper.
@@ -989,7 +989,7 @@ It assumes the material is always right zero thick.
 Yeah, exactly. And yeah, there should be. You could, with finite element analysis, take any form and be able to cough out foam templates for it. You say I'm going to use this amount of foam, and it would make suggestions.
 
 [00:31:41] Bill:  
-the thickness. The thickness is so crucial.
+The thickness. The thickness is so crucial.
 
 [00:31:44] Adam:  
 Yeah, yeah. I mean, I would assume you'd probably do everything out of a uniform thing, but there would be specialty where you go, oh, I have access to inch and a half, inch and a quarter. I have these thicknesses available.
@@ -1025,7 +1025,7 @@ Anything special at DragonCon you'll be unveiling, or things you’ll be waiting
 We have a couple of small things we might be able to put together. We have five days to do it, so unlikely. We've been very overwhelmed with our shop move. We're looking just excited to have fun, take some time off from our shop, and just just let DragonCon wash over you,
 
 [00:32:41] Adam:  
-which it totally does. Yeah, it's a wave.
+Which it totally does. Yeah, it's a wave.
 
 [00:32:43] Bill:  
 It really, yeah. So we're stoked. We're going to try and actually relax this year. I think.
@@ -1076,7 +1076,7 @@ Is the thing? The thing I love about you is that you start off with foam, but on
 Yeah, that particular project, which I'm very excited to share when everyone gets to see it, I think that one pulled in just about every skill I have. Now, my background, my formal training is in 3D modeling and animation. So when 3D printing became a thing and I got my first printer, I was like, I'm Tony Stark. I really like I can visualize it, I can model it, and that machine will make it real. That was my I am Iron Man moment. Nice. So yeah, this particular project was all 3D printing, lots of sanding, lots of mold making. It took me about six months off and on to finish it, but it
 
 [00:34:31] Norm:  
-and it's getting finished up. We did a panel with our friends Kit and Steve and you and Britt. And one of the things I asked you guys is, what is one skill for prop makers and costumers that because it's very competitive these days, everyone's trying to get into it, that is still needed and it's modeling. It's 3D modeling.
+And it's getting finished up. We did a panel with our friends Kit and Steve and you and Britt. And one of the things I asked you guys is, what is one skill for prop makers and costumers that because it's very competitive these days, everyone's trying to get into it, that is still needed and it's modeling. It's 3D modeling.
 
 [00:34:47] Bill:  
 3D modeling, it unlocks so many things for everything. You could turn a 3D model into Pepakura. You could 3D print it. You could turn it into a sewing pattern. There's so many things you can do with a 3D model.
@@ -1151,13 +1151,13 @@ When I get home, I'm taking two days off.
 Yeah,
 
 [00:36:50] Bill:  
-it's been a while since I've done that. One movie, what's one movie we should go see that's out right now?
+It's been a while since I've done that. One movie, what's one movie we should go see that's out right now?
 
 [00:36:55] Adam:  
 Oh,
 
 [00:36:55] Bill:  
-should absolutely go see.
+Should absolutely go see.
 
 [00:36:57] Norm:  
 If you haven't seen Ant Man and the Wasp, I think that's a great one.
@@ -1196,10 +1196,10 @@ I think he's undersung as a comedian.
 I know too many things. I've listened to
 
 [00:37:18] Adam:  
-six
+Six
 
 [00:37:18] Norm:  
-collectively six hours of podcast.
+Collectively six hours of podcast.
 
 [00:37:20] Adam:  
 I need the link to that because I want to go watch it. I still want to. I want to read about Henry Cavill cocking those arms.
@@ -1229,7 +1229,7 @@ Okay, Bill. It's been a pleasure having you here.
 It's been so much fun
 
 [00:37:49] Adam:  
-having you here on the podcast, and also having you visit the facilities.
+Having you here on the podcast, and also having you visit the facilities.
 
 [00:37:54] Norm:  
 Yeah.
@@ -1244,13 +1244,13 @@ On the site this week, I think we have the last episode of our Weta series. So y
 Oh.
 
 [00:38:05] Norm:  
-figuring out
+Figuring out
 
 [00:38:07] Adam:  
 So much fun.
 
 [00:38:08] Norm:  
-how to actually make this short film.
+How to actually make this short film.
 
 [00:38:10] Adam:  
 Bucket list day. We're on. We're out there shooting, and they're like, " Okay, Richard Taylor and Peter Jackson have arrived. What do you want to do with them?"

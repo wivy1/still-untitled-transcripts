@@ -170,7 +170,7 @@ Oh, that's awesome!
 We got a lot done, and it was really really fun. And so Tom and his family and I all drove to Denver at like. 6 a.m. the last day, and we went through the Continental Gap. We. Oh,
 
 [00:05:53] Will:  
-the yeah, yeah, at Berthoud Pass,
+The yeah, yeah, at Berthoud Pass,
 
 [00:05:55] Adam:  
 Absolutely beautiful.
@@ -179,7 +179,7 @@ Absolutely beautiful.
 Yeah,
 
 [00:05:56] Adam:  
-so so gorgeous. At 6 a.m. with raking sunlight across the valley, it was the perfect time.
+So so gorgeous. At 6 a.m. with raking sunlight across the valley, it was the perfect time.
 
 [00:06:02] Will:  
 I'm bad about my Shining stuff, but is the Overlook is actually there, right?
@@ -206,7 +206,7 @@ I believe, I want to say it's the exterior. The one that's close to Bend.
 Okay,
 
 [00:06:27] Norm:  
-middle Oregon.
+Middle Oregon.
 
 [00:06:28] Adam:  
 Okay, it's all a jumble in my head now. After all that research.
@@ -218,7 +218,7 @@ The terrible Shining remake, the TV movie in the '90s was shot.
 Oh yeah,
 
 [00:06:37] Adam:  
-where the topiary animals actually chased them down. Right,
+Where the topiary animals actually chased them down. Right,
 
 [00:06:40] Will:  
 A fine CBS product.
@@ -245,7 +245,7 @@ Yeah, it's a little bit different story, even. Yeah, and the book Shining is ver
 Oh yeah,
 
 [00:07:11] Will:  
-they both stand on their own.
+They both stand on their own.
 
 [00:07:12] Adam:  
 No, they're totally different documents.
@@ -293,7 +293,7 @@ It both flaps up and down and moves forward and back.
 Where did you find the
 
 [00:08:40] Norm:  
-linkage system? Did you do all that?
+Linkage system? Did you do all that?
 
 [00:08:42] Adam:  
 There's a pretty it's a pretty standard kind of linkage for a wing mechanism. It's a couple of parallelograms, and there was a. There's tons of different examples of it online, and I just I chose one, a simple drawing at random and copied the points, and then just kept on cutting out wood. I made I think four different prototypes before I made the final pieces.
@@ -398,7 +398,7 @@ Called Nanette.
 Oh, I've heard about this.
 
 [00:10:49] Adam:  
-by an Australian comedian named Hannah Gadsby.
+By an Australian comedian named Hannah Gadsby.
 
 [00:10:53] Unknown speaker (Norm, Adam and Will boundaries):  
 Yes.
@@ -434,7 +434,7 @@ So some of my comic friends were talking about this in a Discord or a Slack or s
 Yeah
 
 [00:12:04] Will:  
-rather than that.
+Rather than that.
 
 [00:12:06] Adam:  
 But that's and that's actually the thing. It's actually kind of something she says within the first 10 minutes of the show.
@@ -515,7 +515,7 @@ Right, right. It showed. It didn't have to tell.
 Yeah,
 
 [00:14:37] Norm:  
-because it's a movie.
+Because it's a movie.
 
 [00:14:38] Will:  
 Yeah, exactly. It was. It was good.
@@ -554,7 +554,7 @@ So just before the show, we talked about it being the 30th anniversary yesterday
 Crazy, right? I saw that you tweeted that,
 
 [00:16:10] Will:  
-and also we missed it in May, but that was the 30th, May was the 30th anniversary of the release of My Neighbor Totoro in Japan.
+And also we missed it in May, but that was the 30th, May was the 30th anniversary of the release of My Neighbor Totoro in Japan.
 
 [00:16:18] Adam:  
 That they came out within three months of each other. Three months.
@@ -563,7 +563,7 @@ That they came out within three months of each other. Three months.
 Yeah,
 
 [00:16:21] Will:  
-and so I came like I saw
+And so I came like I saw
 
 [00:16:23] Adam:  
 So important for two so totally different reasons.
@@ -575,7 +575,7 @@ But kind of the same reason because they like it was a when you go back and look
 Absolutely
 
 [00:16:35] Will:  
-that isn't a kids film necessarily. Yeah, I mean Totoro is a kids film, but it also is very much not a kids film.
+That isn't a kids film necessarily. Yeah, I mean Totoro is a kids film, but it also is very much not a kids film.
 
 [00:16:41] Adam:  
 Completely, it's not like it plays on multiple levels. It plays on this level that goes to everybody.
@@ -608,10 +608,10 @@ So that would have been before like Luxo Jr. or any of their when they were doin
 Yeah, it was super, super,
 
 [00:17:21] Unknown speaker, Adam or Will:  
-super,
+Super,
 
 [00:17:21] Adam:  
-super early. But they had a screening room, and so Rick would have screenings for friends in that screening room. And I saw Meet the Feebles there.
+Super early. But they had a screening room, and so Rick would have screenings for friends in that screening room. And I saw Meet the Feebles there.
 
 [00:17:28] Unknown speaker (Norm or Adam):  
 Wow,
@@ -626,16 +626,16 @@ So how was it sold to you or both of you back then? 30 years ago, as like go wat
 Well, so one of my friends was into what at the time I think people called we didn't call it anime yet. Really, it was like just animation from Japan, or occasionally in an offensive way. Yeah, no, which is
 
 [00:17:57] Adam:  
-like you got to see this animated film; it'll blow your freaking mind.
+Like you got to see this animated film; it'll blow your freaking mind.
 
 [00:17:59] Will:  
 And they this he was like you got to come to this thing, and he was the guy who later would be like, hey, you should come watch this movie, and it turned out to be Pulp Fiction. So, like
 
 [00:18:09] Adam:  
-ahead of the curve, guy.
+Ahead of the curve, guy.
 
 [00:18:11] Will:  
-it was good to be friends with this guy. But yeah, we went down and we watched a couple of animated films, and one of them was Akira at like the student center.
+It was good to be friends with this guy. But yeah, we went down and we watched a couple of animated films, and one of them was Akira at like the student center.
 
 [00:18:20] Adam:  
 Amazing.
@@ -659,13 +659,13 @@ Oh yeah.
 I was like, I'm getting chills just describing it. I didn't. I was like, oh man, so this is totally different. And then when you get to see the guy fall off the bike and the camera's following him as he's tumbling on the highway, and you feel every bump,
 
 [00:19:18] Will:  
-like that. That was the moment that was like those those like the motorcycle chase, the first motorcycle motorcycle chase. I was like, this is I've never seen this in a live action film before. Oh yeah,
+Like that. That was the moment that was like those those like the motorcycle chase, the first motorcycle motorcycle chase. I was like, this is I've never seen this in a live action film before. Oh yeah,
 
 [00:19:31] Adam:  
 Yeah. The sound
 
 [00:19:32] Will:  
-that's and like people, it was a theater full of college kids. People were gasping, people were screaming. A couple of people left when you got to the gory bits because I think they were expecting not gory bits in an animated film, and I was like, oh right, okay. This can be a medium for grownups too, and then like a couple of years later, Beavis and Butthead, Ren and Stimpy, I think was already on at that point.
+That's and like people, it was a theater full of college kids. People were gasping, people were screaming. A couple of people left when you got to the gory bits because I think they were expecting not gory bits in an animated film, and I was like, oh right, okay. This can be a medium for grownups too, and then like a couple of years later, Beavis and Butthead, Ren and Stimpy, I think was already on at that point.
 
 [00:19:53] Unknown speaker (Adam or Will):  
 Yeah.
@@ -686,7 +686,7 @@ Oh wow! I did not realize that.
 So and all of it, like because the thing we always remember like Æon Flux and Beavis and Butthead coming out of that, but also, there was a lot of like hand-drawn pencil animation that just
 
 [00:20:20] Adam:  
-a good portion of that was done here in San Francisco at Colossal Pictures.
+A good portion of that was done here in San Francisco at Colossal Pictures.
 
 [00:20:23] Will:  
 Oh, I didn't know that.
@@ -758,7 +758,7 @@ Shot in the Bay Area, shot in Oakland, set in Oakland.
 Yep,
 
 [00:22:37] Norm:  
-it has a real Bay Area vibe to it.
+It has a real Bay Area vibe to it.
 
 [00:22:39] Adam:  
 It has. It has. And I don't want to know anymore.
@@ -794,7 +794,7 @@ I can't wait. And they're so private and so like we tried to get into see Laika 
 I can't wait.
 
 [00:23:19] Will:  
-the fact that they're bringing their stuff down there to show off is rad.
+The fact that they're bringing their stuff down there to show off is rad.
 
 [00:23:22] Adam:  
 So before I want to talk about one I want to talk about Comic Con because we're going to release a bunch of stuff at my panel at Comic Con and there's a bunch of stuff going on. But before that, I wanted to mention that last week, yeah, a week ago I released a new set of products on AdamSavage.com.
@@ -812,7 +812,7 @@ What's the coding one? Just like some brackets.
 So I did a poll on Twitter as to what would a coding patch be, and I got all of these like special ASCII characters, none of which I think I'm going to use. I really feel like it's a keyboard and a cup of coffee. I feel like, but
 
 [00:24:19] Will:  
-it could just be a command prompt, like a bash prompt.
+It could just be a command prompt, like a bash prompt.
 
 [00:24:22] Unknown speaker (Adam and Norm boundary):  
 Yeah, but that's a that's really iconographic. That's a deep cut. But.
@@ -848,10 +848,10 @@ Perfect.
 But I also released the plans for the EDC one and two, so that people can buy the plans and make them themselves. That's awesome. This was informed by a request. Number one, when we released the EDC one, we made it as cheap as we could and still be able to manufacture it in the United States. And people said that was some people complained that it was too expensive, and I appreciate that. So we were able to make the EDC two much more efficiently. Marcos did some amazing designing to make it out of two pieces of fabric, where the original is like seven or eight. And still, someone said that back at that time, you could also release the plans so people could make their own. And I thought about it, and I really liked that idea. So I'm releasing the plans for $15. You can buy the plans for one or the other bag,
 
 [00:25:47] Norm:  
-and these are large, full size,
+And these are large, full size,
 
 [00:25:48] Adam:  
-one to one patterns.
+One to one patterns.
 
 [00:25:50] Will:  
 It's like a physical piece of paper.
@@ -863,13 +863,13 @@ It's a physical, a very large physical piece of paper with a recipe on it for ma
 And you we released the video of you using that very
 
 [00:26:00] Adam:  
-using that pattern with Marcos to make the EDC two. The fact is, I've been inundated with requests for a PDF of said plans, and I'm having a little difficulty with this request. And part of it is that you know I made a physical object so that people could make physical objects, and I kind of wanted to keep the whole interaction in the physical world. And it's not that I denigrate the virtual world; it's not that I don't think that coding is making because I do. It's just that my medium is physical, and I wanted to keep that interaction within my medium. Now, I'm not sure that's a good enough reason. I released it under a Creative Commons ShareAlike license so someone could make a PDF of it and give it to their friends, and that's okay. But I felt like I didn't want to be the source of that PDF, and Maybe I'm just being like overly weird about it because I wanted people to get excited about getting the plans and getting the object, and to me, if I really, I sort of felt like if I released the PDF, I'd never sell another paper plan. But maybe I'm totally off the mark on that.
+Using that pattern with Marcos to make the EDC two. The fact is, I've been inundated with requests for a PDF of said plans, and I'm having a little difficulty with this request. And part of it is that you know I made a physical object so that people could make physical objects, and I kind of wanted to keep the whole interaction in the physical world. And it's not that I denigrate the virtual world; it's not that I don't think that coding is making because I do. It's just that my medium is physical, and I wanted to keep that interaction within my medium. Now, I'm not sure that's a good enough reason. I released it under a Creative Commons ShareAlike license so someone could make a PDF of it and give it to their friends, and that's okay. But I felt like I didn't want to be the source of that PDF, and Maybe I'm just being like overly weird about it because I wanted people to get excited about getting the plans and getting the object, and to me, if I really, I sort of felt like if I released the PDF, I'd never sell another paper plan. But maybe I'm totally off the mark on that.
 
 [00:27:12] Will:  
 Well, okay, so are you? There's a lot to unpack here. There's definitely an artist intent thing with hey, I want to sell the physical object, and that's the thing that represents the work that I'm doing. This is what you're doing. I mean, it's commercial, but you're designing something that is of you that then goes out into the world
 
 [00:27:34] Adam:  
-and I want to see what people do with it, and I want to provide the opportunity for people to do their own thing with it. And I want to see what they do. So that's totally like I want to engender a community in that regard.
+And I want to see what people do with it, and I want to provide the opportunity for people to do their own thing with it. And I want to see what they do. So that's totally like I want to engender a community in that regard.
 
 [00:27:43] Norm:  
 Yeah, and I think of the requests you're getting, they're coming from a lot of different sides. I mean, there are definitely probably some people who are on the other side of the world, for which shipping is probably more than. Well,
@@ -926,13 +926,13 @@ Right.
 Um, yeah. But also they don't release those on DVD. So what are they going to do? So
 
 [00:29:07] Adam:  
-let me ask you this:two, one, one. What would Cory Doctorow do?
+Let me ask you this:two, one, one. What would Cory Doctorow do?
 
 [00:29:12] Will:  
 Cory Doctorow puts all of his books to date, everything he's ever written, I think, is on his site for free to download. So if you want a,
 
 [00:29:18] Adam:  
-that's a strong argument.
+That's a strong argument.
 
 [00:29:19] Will:  
 I think he only does EPUB. I don't think he does Mobi, just to make it a little bit of a pain in the ass for Kindle people. But I could be wrong about that. He might even do Mobi. Anyway, the upshot is, like, he still sells a ton of books.
@@ -947,7 +947,7 @@ And I buy his books because I want him to keep writing new books.
 Yeah,
 
 [00:29:34] Will:  
-and because I like I like supporting the artists whose work I enjoy.
+And because I like I like supporting the artists whose work I enjoy.
 
 [00:29:39] Adam:  
 Second question.
@@ -968,13 +968,13 @@ Right, right. Uh, okay. Second question: If I charge $15 for the plans
 Yeah.
 
 [00:29:58] Adam:  
-because that's the minimum I can charge and still make a little bit of dough on.
+Because that's the minimum I can charge and still make a little bit of dough on.
 
 [00:30:02] Will:  
 Yeah,
 
 [00:30:02] Adam:  
-but what should I charge for the PDF?
+But what should I charge for the PDF?
 
 [00:30:04] Will:  
 Well, so you're what you're doing is you're charging for the plans. Does that money go to you, or is that like between because like there's a whole raft of people that are working on this project?
@@ -1019,7 +1019,7 @@ Yeah. Because you and the people your partners have to make money. But like, loo
 Yeah,
 
 [00:31:44] Will:  
-and there's nothing you can do about either of those things.
+And there's nothing you can do about either of those things.
 
 [00:31:47] Adam:  
 This is all, it's all really good. Let me see
@@ -1040,7 +1040,7 @@ Here's one other last question: Is, uh, no, no, I think that's it.
 Maybe, maybe you, maybe you put maybe instead of saying, " Hey, click this donate link to get the plans," or " Don't donate" if you want to see what people make with the plans. Maybe you put the plans out there and say, " Hey, you know, I'm going to take these for free, but I promise to share photos of what I build with it with you at the end." Right? Maybe you see the product of this thing
 
 [00:32:32] Adam:  
-and make that part of the transaction. I'd rather it be voluntary.
+And make that part of the transaction. I'd rather it be voluntary.
 
 [00:32:35] Will:  
 Well, I think it's always voluntary.
@@ -1094,7 +1094,7 @@ Like the cut fabric?
 Yeah,
 
 [00:35:00] Adam:  
-the cut well, or yeah, or just enough fabric and all the findings.
+The cut well, or yeah, or just enough fabric and all the findings.
 
 [00:35:04] Unknown speaker (Norm or Adam):  
 Exactly.
@@ -1106,7 +1106,7 @@ I mean, the fact is, is that you can get the same findings that we use the buckl
 Yeah, that'll cost more if you buy singles. Yeah,
 
 [00:35:19] Norm:  
-that make it a kit.
+That make it a kit.
 
 [00:35:20] Adam:  
 Yeah,
@@ -1160,7 +1160,7 @@ Yes. We're gonna have a ton of coverage there. There is actually two posts on th
 I am doing incognito,
 
 [00:36:13] Norm:  
-and we're also doing a Totoro meetup.
+And we're also doing a Totoro meetup.
 
 [00:36:15] Adam:  
 A Totoro meetup.
@@ -1178,10 +1178,10 @@ I like that,
 Right? Because you just
 
 [00:36:25] Will:  
-a waddle of Totoro, Totoro. Yeah,
+A waddle of Totoro, Totoro. Yeah,
 
 [00:36:26] Adam:  
-but that doesn't include the emotional aspect of what it means to see. When I was walking by Byrite Ice Cream as Totoro two years ago on Halloween, the guy behind the counter lost his freaking mind.
+But that doesn't include the emotional aspect of what it means to see. When I was walking by Byrite Ice Cream as Totoro two years ago on Halloween, the guy behind the counter lost his freaking mind.
 
 [00:36:38] Will:  
 Oh, I can't. I. I would love on Halloween or something like when they're doing the they're doing a screening of Totoro at they do it every summer
@@ -1199,7 +1199,7 @@ I will totally do that we can cover it on tested I would love that
 Yeah
 
 [00:36:56] Norm:  
-got the camera
+Got the camera
 
 [00:36:57] Adam:  
 So we thought we were getting like two or three Totoros
@@ -1208,19 +1208,19 @@ So we thought we were getting like two or three Totoros
 Yeah
 
 [00:37:00] Adam:  
-maybe maybe three or four, tops.
+Maybe maybe three or four, tops.
 
 [00:37:00] Will:  
 Yeah.
 
 [00:37:04] Adam:  
-but
+But
 
 [00:37:05] Norm:  
-we think it's going to be like a dozen
+We think it's going to be like a dozen
 
 [00:37:07] Adam:  
-can you imagine
+Can you imagine
 
 [00:37:08] Norm:  
 Yeah
@@ -1235,13 +1235,13 @@ We're not walking the floor at Comic Con a dozen Totoros is not what anyone need
 No, no we will
 
 [00:37:28] Will:  
-the herd of Totoros the herding of the Totoros is the new remember Norm do you remember the year we were at Comic Con it was one of the first years I went and we got stuck in that zombie mob the zombie flash mob
+The herd of Totoros the herding of the Totoros is the new remember Norm do you remember the year we were at Comic Con it was one of the first years I went and we got stuck in that zombie mob the zombie flash mob
 
 [00:37:37] Norm:  
 Yeah
 
 [00:37:37] Will:  
-and it was fucking terrifying
+And it was fucking terrifying
 
 [00:37:39] Adam:  
 It's funny my a friend of mine got Stuck in it, and he was like, " When they were gone, there was fake blood all over my car."
@@ -1250,7 +1250,7 @@ It's funny my a friend of mine got Stuck in it, and he was like, " When they wer
 Yeah,
 
 [00:37:46] Adam:  
-because he was like, right in traffic.
+Because he was like, right in traffic.
 
 [00:37:48] Will:  
 We were walking down 6th Street, and just all of a sudden, I was like, " What's that weird sound?" And then all of a sudden, millions of them rambling by,
@@ -1304,7 +1304,7 @@ So Stone Soup is a great kids' book where someone decides to make soup with a st
 I love this analogy. All contributed different aspects of
 
 [00:39:11] Adam:  
-their brilliance to put together this great absurd thing that we did.
+Their brilliance to put together this great absurd thing that we did.
 
 [00:39:15] Will:  
 And where will people be able to see this?
@@ -1349,7 +1349,7 @@ Awesome.
 Yeah. And I'm bringing the Onewheel XR. I plan to explore San Diego a little more widely,
 
 [00:40:11] Will:  
-real slowly, in a massive crowd of people.
+Real slowly, in a massive crowd of people.
 
 [00:40:14] Adam:  
 Did you see my tweet? I wore out the XR for the first time this weekend on Saturday. I did a 16 mile trip.
@@ -1385,7 +1385,7 @@ Yeah. And then the other thing is unfortunately, it's too late. But the pianos i
 I did not know about this.
 
 [00:41:00] Will:  
-in the botanical garden. It yesterday, I think, was the last day.
+In the botanical garden. It yesterday, I think, was the last day.
 
 [00:41:04] Unknown speaker (Adam or Will):  
 Oh,
@@ -1403,7 +1403,7 @@ That was anything else on the site to cover?
 Oh, uh,
 
 [00:41:19] Will:  
-you guys do anything this week? Anything big happening?
+You guys do anything this week? Anything big happening?
 
 [00:41:22] Norm:  
 We are wrapping up a mini series of Adam and Darrell, our friend Darrell Maloney, Broken Nerd.
@@ -1412,7 +1412,7 @@ We are wrapping up a mini series of Adam and Darrell, our friend Darrell Maloney
 Broken Nerd.
 
 [00:41:27] Norm:  
-from Silicon Valley Comic Con, the Knights of Ren costumes that you two put together. That's for members on the site, and it was a wonderful little series.
+From Silicon Valley Comic Con, the Knights of Ren costumes that you two put together. That's for members on the site, and it was a wonderful little series.
 
 [00:41:36] Adam:  
 Darrell is a now a contributor.

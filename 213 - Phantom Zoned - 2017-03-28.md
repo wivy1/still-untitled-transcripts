@@ -83,7 +83,7 @@ I think you just don't have Middle America reference outside of film.
 This is exactly why I'm out here to go around. And then I met a fan at a yeah
 
 [00:01:47] Adam:  
-to soak it in
+To soak it in
 
 [00:01:47] Norm:  
 To meet people,
@@ -92,13 +92,13 @@ To meet people,
 Metaphorically.
 
 [00:01:47] Norm:  
-met a fan at a random restaurant last night.
+Met a fan at a random restaurant last night.
 
 [00:02:00] Adam:  
 Awesome,
 
 [00:02:01] Norm:  
-and it was very nice.
+And it was very nice.
 
 [00:02:03] Will:  
 Cool.
@@ -137,7 +137,7 @@ Wow, wow, yeah, yeah, that would have been great to see him. But those specials,
 Really,
 
 [00:04:03] Norm:  
-the fact that you get two hours of completely different sets dropped in one night on Netflix, and another a third hour supposed to come later this year, is just like it's a wealth of content. And I watched those two specials the same day I watched Get Out, and it somehow felt really appropriate.
+The fact that you get two hours of completely different sets dropped in one night on Netflix, and another a third hour supposed to come later this year, is just like it's a wealth of content. And I watched those two specials the same day I watched Get Out, and it somehow felt really appropriate.
 
 [00:04:31] Will:  
 Did you find it to get out?
@@ -191,13 +191,13 @@ No, we're. I flew in a red eye. I flew a JetBlue for the first time
 Yeah.
 
 [00:07:20] Norm:  
-and quite enjoyed it. But flew to New York and then Sarasota, Florida, small town, it's a friendly city. But found a barcade last night that I hung out at and
+And quite enjoyed it. But flew to New York and then Sarasota, Florida, small town, it's a friendly city. But found a barcade last night that I hung out at and
 
 [00:07:36] Will:  
 Nice
 
 [00:07:37] Norm:  
-had some beers and played some video games and then heading out today to attend a wedding. A lot of traveling going on. We had our team out to meet you, Adam, Joey, Ryan, Kristen, meet you last week when you were in New Orleans.
+Had some beers and played some video games and then heading out today to attend a wedding. A lot of traveling going on. We had our team out to meet you, Adam, Joey, Ryan, Kristen, meet you last week when you were in New Orleans.
 
 [00:07:54] Adam:  
 It was awesome. It was great to see Joey and Ryan. Kristen has been a regular presence on the tour in multiple cities for stuff that we've been doing. But that that shoot in Austin was really really inspiring. Both the Children's Science Museum and well, I mean, the Thinkery was totally inspiring. And actually, the director came last night to the show, and so did a bunch of the folks from there. It was great. I really really loved. So this is sort of part of the same series that we aired for tested viewers about Pittsburgh last week. There's going to be many more of these over the coming months, and it's just I never get tired of talking to people building maker spaces and getting kids interested in making and getting adults interested in making.
@@ -248,7 +248,7 @@ Is that do you guys when you do that meal? Do you kind of break down how the sho
 Yeah no it's
 
 [00:11:37] Will:  
-kind of get calories.
+Kind of get calories.
 
 [00:11:47] Adam:  
 No, it's totally like that. So we talk about you know that every crew is different. Some houses are cooperative. Some can be more difficult. We laugh about some of the difficulties we had. I mean. Sometimes we end up with like in one theater, the door to the theater was literally only wide enough for like two guys with a dolly, so two trucks worth of stuff had to come in through a single regular doorway. So the oh, and you couldn't park more than one 18 wheeler there at a time. So the loadout took extra long because you could only load a single truck at once. You couldn't start spinning stuff between two trucks, which is usually what we do. There are other places where the crew, the local crew, is just amazing, and you know we get along really well. I mean, my crew plays all these houses multiple times per year, so every place has its own proclivities and its own difficulties and its own wonderful, weird, quirky qualities, and we talk about those.
@@ -263,7 +263,7 @@ I mean, you going on these tours and seeing how these shows get put on. It makes
 Yeah,
 
 [00:13:06] Norm:  
-but we should really go behind the scenes more, and then I mean it happens all year round. I know it's not just because Hamilton is playing currently in SF right now.
+But we should really go behind the scenes more, and then I mean it happens all year round. I know it's not just because Hamilton is playing currently in SF right now.
 
 [00:13:14] Will:  
 Look, Norm. If you need anybody to hold a light or a microphone, whatever you need, I'm around. I'm available. I can make time.
@@ -278,7 +278,7 @@ If you think about the mission of Tested as showing people who make cool things,
 Totally.
 
 [00:14:05] Norm:  
-especially the traveling ones because they have to fit everything in those boxes and the semis and moving place to place.
+Especially the traveling ones because they have to fit everything in those boxes and the semis and moving place to place.
 
 [00:14:15] Adam:  
 And they are expensive, so you want to make the show compact, and yet it's got to fill an auditorium. Yeah, look, I'm theater is where I got my start, and I'm a I still advocate that it is the single art form that will. It is the first art form that will survive an apocalypse completely intact.
@@ -302,7 +302,7 @@ That's exactly what's going to happen. I totally guarantee it. There's an immedi
 Actually, it was Station Eleven by Emily St. John Mandel. Sorry,
 
 [00:16:15] Adam:  
-got it. Okay, Station Eleven.
+Got it. Okay, Station Eleven.
 
 [00:16:17] Will:  
 Highly recommended. It's short. I'm really excited to see this because when we went to your first show, the one of the first ones that you did with Jamie after we started working with you a few years ago,
@@ -380,10 +380,10 @@ I see people carrying iPads around with you know, the little yeah, I like it was
 Yeah,
 
 [00:21:51] Norm:  
-and I love the analogy they had in the film where they realize. That the Chinese were using Mahjong as their analog to understand the language,
+And I love the analogy they had in the film where they realize. That the Chinese were using Mahjong as their analog to understand the language,
 
 [00:22:03] Will:  
-just like in the current geopolitical scene, like that that the way that story was framed as there is what 12 of these all around the world, and different people are approaching them in different ways was really like it had a different impact on me now than it would have when it came out last year if I'd seen it then. I think
+Just like in the current geopolitical scene, like that that the way that story was framed as there is what 12 of these all around the world, and different people are approaching them in different ways was really like it had a different impact on me now than it would have when it came out last year if I'd seen it then. I think
 
 [00:22:21] Adam:  
 indeed, I totally see that. The one problem that another couple of people in the group I saw it with had was how quickly. So here, spoiler alert: I am going to spoil something in here. Was when the bad guys from the military detonate the bomb inside the ship, and then, like two scenes later, they're like, " Yeah, that happens. Crazy people get into shit." So sorry. And then they moved on from it,
@@ -392,7 +392,7 @@ indeed, I totally see that. The one problem that another couple of people in the
 Right.
 
 [00:22:21] Adam:  
-like they didn't deal nearly enough with how bad that's that scenario was.
+Like they didn't deal nearly enough with how bad that's that scenario was.
 
 [00:22:58] Norm:  
 Right, and it really called back to the scene in Contact. I think both those movies are similar.
@@ -404,7 +404,7 @@ Yeah, I agree.
 Yeah,
 
 [00:23:08] Norm:  
-and then when they had the disaster scene in Contact, that would that halted their entire venture.
+And then when they had the disaster scene in Contact, that would that halted their entire venture.
 
 [00:23:14] Will:  
 I assumed, I kind of assumed with the foreshadowing with the we're spoiler territory, right?
@@ -422,7 +422,7 @@ Oh hey, I'm sorry. I buried the lead. I also spent the day at Johnson Space Cent
 I was going to ask whether
 
 [00:23:57] Will:  
-holy hell, Adam.
+Holy hell, Adam.
 
 [00:23:59] Norm:  
 That's two now. You were at Kennedy, and then you're also JSC.
@@ -548,7 +548,7 @@ That's right. So we just announced yesterday that Adam, you'll be. Taking part i
 Yeah,
 
 [00:30:50] Norm:  
-and you'll be the keynote speaker in San Francisco.
+And you'll be the keynote speaker in San Francisco.
 
 [00:31:07] Adam:  
 I'm really excited. Also, the march is going to be going on in 430 cities all across the United States that day. I ran into one of the lead organizers on this tour, and it's it's really exciting. This is this is how democracy works. We make our voices heard in civil and articulate ways, and I'm totally excited to participate.
@@ -563,7 +563,7 @@ I agree.
 Making your voice heard in civil civil ways is is having real impact. So,
 
 [00:31:40] Adam:  
-absolutely, absolutely. So yeah, that's I'm I'm very excited about that. It's only wow, it's like 12 days after I get back from the tour. It no rest for the weary. It is the events of April are starting to pile on. I'm going to be at the TED conference later on in April. So, I'm really glad I'm going home tomorrow for 24 hours. I can't wait.
+Absolutely, absolutely. So yeah, that's I'm I'm very excited about that. It's only wow, it's like 12 days after I get back from the tour. It no rest for the weary. It is the events of April are starting to pile on. I'm going to be at the TED conference later on in April. So, I'm really glad I'm going home tomorrow for 24 hours. I can't wait.
 
 [00:32:09] Will:  
 Cool. Well, that's as good a place as any to wrap it up. I think.
@@ -605,7 +605,7 @@ Oh my gosh.
 Yeah, and
 
 [00:32:38] Will:  
-this one's not a real one.
+This one's not a real one.
 
 [00:32:39] Adam:  
 No, no, no, no! It's from NASA Education. So it is actually built for NASA for outreach back in the late '80s, early '90s, which is really excited. I can't wait to lay hands on it.

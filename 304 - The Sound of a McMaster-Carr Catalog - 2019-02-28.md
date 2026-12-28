@@ -47,7 +47,7 @@ Yeah.
 Ah. Wow. What's in Golden, Colorado? If you can say
 
 [00:01:00] Adam:  
-in Golden, Colorado is one of the. Is a very prestigious, lovely engineering school called the Colorado School of Mines. We talked about them.
+In Golden, Colorado is one of the. Is a very prestigious, lovely engineering school called the Colorado School of Mines. We talked about them.
 
 [00:01:10] Norm:  
 Yes, yes,
@@ -65,7 +65,7 @@ Mines, not mimes.
 Mines and mining
 
 [00:01:17] Adam:  
-and engineering, applied engineering.
+And engineering, applied engineering.
 
 [00:01:20] Joey:  
 Where is Golden in relation to like Denver?
@@ -128,25 +128,25 @@ Third is the latest season. I won't give any spoilers, but this is by far the fu
 The writing is so good,
 
 [00:05:20] Adam:  
-so good. I was very distracted by Chidi’s perfect specimen of a sculpted body.
+So good. I was very distracted by Chidi’s perfect specimen of a sculpted body.
 
 [00:05:30] Norm:  
 That yes, the character Chidi -
 
 [00:05:32] Adam:  
-very distracting and
+Very distracting and
 
 [00:05:33] Norm:  
-yes,
+Yes,
 
 [00:05:33] Adam:  
-bizarre thing to have happened when he figures it out.
+Bizarre thing to have happened when he figures it out.
 
 [00:05:35] Norm:  
 The philosopher, the great philosopher Chidi, turns out also
 
 [00:05:39] Adam:  
-to be swole.
+To be swole.
 
 [00:05:39] Norm:  
 Is swole, for which I think the best Twitter response was, " This is how Superman Clark Kent works,
@@ -161,7 +161,7 @@ No one else can complain about people not recognizing Clark Kent as Superman bec
 Exactly
 
 [00:05:52] Norm:  
-he's super nerdy." That show, I'm really the first two seasons. I felt like I had a natural like. Arc to it, and with all its twists and turns, third season to me felt like they were exploring a little bit the weirdness, a little bit, and there wasn't like every the plot changed, the direction of the show felt like it changed every two episodes.
+He's super nerdy." That show, I'm really the first two seasons. I felt like I had a natural like. Arc to it, and with all its twists and turns, third season to me felt like they were exploring a little bit the weirdness, a little bit, and there wasn't like every the plot changed, the direction of the show felt like it changed every two episodes.
 
 [00:06:14] Adam:  
 The whole pace changes. Yeah, and I really appreciate that. I imagine, I mean, I know I know some of the performers on the show. I'm a big fan of several of the writers in the writers' room. I imagine that that also keeps it interesting for them.
@@ -170,10 +170,10 @@ The whole pace changes. Yeah, and I really appreciate that. I imagine, I mean, I
 Yeah,
 
 [00:06:30] Adam:  
-changing up the whole structure. There's just a lot of shows. I mean, I know you know on Lost they had different philosophical battles each season about what the focus of the show was, and this was that's a really important conversation to have. I feel like on the Good Place they're just like thinking of more ways to have fun with these great characters,
+Changing up the whole structure. There's just a lot of shows. I mean, I know you know on Lost they had different philosophical battles each season about what the focus of the show was, and this was that's a really important conversation to have. I feel like on the Good Place they're just like thinking of more ways to have fun with these great characters,
 
 [00:06:49] Joey:  
-especially the third season. I mean, every episode they're going through some different existential crisis or becoming other people, and it seemed like a lot of the writers’ room in that must have been a lot of fun just to be a part of or watch.
+Especially the third season. I mean, every episode they're going through some different existential crisis or becoming other people, and it seemed like a lot of the writers’ room in that must have been a lot of fun just to be a part of or watch.
 
 [00:07:00] Adam:  
 I've started to listen to the podcast. Marc Evan Jackson's podcast of the Good Place. There's a so there's a podcast episode for each episode of the show. They actually discuss them in detail. And so apparently, I haven't listened to this one yet, but there's a whole episode when all the character. Okay, this is a little bit of a spoiler for the season, but it doesn't tell you anything about the plot. There's a an episode where all the characters become Janet.
@@ -224,10 +224,10 @@ Oh, Alexei, yes.
 So the show is about Russians pretending to be Americans, right? Spies, Russian spies living as Americans,
 
 [00:08:26] Adam:  
-deeply embedded,
+Deeply embedded,
 
 [00:08:26] Norm:  
-deeply. Yes.
+Deeply. Yes.
 
 [00:08:36] Joey:  
 Current day.
@@ -242,7 +242,7 @@ The Cold War,
 Okay. And
 
 [00:08:39] Adam:  
-it's based on the story that happened a couple of years ago with some much more buffoonish spies.
+It's based on the story that happened a couple of years ago with some much more buffoonish spies.
 
 [00:08:45] Norm:  
 Yes. Yeah. And so the two main characters, Philip Jennings, Elizabeth Jennings, played by Matthew Rhys and Keri Russell, they are they speak American the entire time, English the whole time. Like they never go back to their the Russian, but they are Russian operatives. And then there are some other characters on the show who are Just Russian ass Russians.
@@ -254,16 +254,16 @@ You spend a lot of time in the Russian embassy,
 Exactly
 
 [00:09:06] Adam:  
-where they part of their operation of managing their American spy network happens.
+Where they part of their operation of managing their American spy network happens.
 
 [00:09:12] Norm:  
 But they
 
 [00:09:12] Joey:  
-you bounce back and forth between America and the Russian
+You bounce back and forth between America and the Russian
 
 [00:09:14] Norm:  
-and FBI.
+And FBI.
 
 [00:09:16] Adam:  
 You also go to Russia, like you spend time in Russia.
@@ -278,10 +278,10 @@ And the final season spends a lot less. I mean, in the earlier seasons, you spen
 Rezidentura.
 
 [00:09:28] Adam:  
-getting to know those characters and understanding how they work and what they're doing. And the last season, you spend a lot less time there. But when Burov shows up,
+Getting to know those characters and understanding how they work and what they're doing. And the last season, you spend a lot less time there. But when Burov shows up,
 
 [00:09:41] Norm:  
-so the point is that these characters that were a lot of the threads are coming together finally, and it's very satisfying to watch.
+So the point is that these characters that were a lot of the threads are coming together finally, and it's very satisfying to watch.
 
 [00:09:49] Adam:  
 I have to tell you, I don't think they stuck the landing on the finale.
@@ -347,10 +347,10 @@ for the longest. We regularly get together with somebody to watch award shows. W
 things that happened
 
 [00:12:41] Adam:  
-that that always
+That that always
 
 [00:12:42] Norm:  
-traditionally happened,
+Traditionally happened,
 
 [00:12:42] Adam:  
 Right? Like shot of the person who didn't win looking sour, right? Like those sort of
@@ -380,7 +380,7 @@ Yeah, and they're the ones who they've been spending money on buying props and c
 So that's what it is. It's like a
 
 [00:13:42] Norm:  
-it's an Academy Museum.
+It's an Academy Museum.
 
 [00:13:45] Adam:  
 Something they should have done decades ago. I'm so glad they're doing it. Hey, how do you do an in memoriam and somehow miss R Lee Ermey?
@@ -389,7 +389,7 @@ Something they should have done decades ago. I'm so glad they're doing it. Hey, 
 Yeah,
 
 [00:13:55] Adam:  
-drill sergeant from Full Metal Jacket.
+Drill sergeant from Full Metal Jacket.
 
 [00:13:55] Joey:  
 Oh,
@@ -473,13 +473,13 @@ and one of the things that caught that that I cottoned onto early that I really 
 on the media
 
 [00:17:49] Adam:  
-on the media yeah
+On the media yeah
 
 [00:17:50] Norm:  
 I think also it feels like the ombudsman for mainstream media
 
 [00:17:55] Adam:  
-it really does
+It really does
 
 [00:17:56] Norm:  
 Right like
@@ -494,7 +494,7 @@ if you're interested in like media and how it works I also recommend reading or 
 Oh, I would totally look at that.
 
 [00:18:04] Norm:  
-and do interviews and trends.
+And do interviews and trends.
 
 [00:19:30] Adam:  
 Oh, also, at one point, hold on. At one point, a couple of years ago, I tweeted about how much I liked on the media, and they tweeted back to me, and it's such a thrill. Yesterday, I got the same thrill because I tweeted a picture of me receiving my new McMaster-Carr catalog, and McMaster-Carr tweeted to me, " We embrace your reality."
@@ -503,7 +503,7 @@ Oh, also, at one point, hold on. At one point, a couple of years ago, I tweeted 
 Nice,
 
 [00:19:55] Joey:  
-nice. That is not a catalog. That is a.
+Nice. That is not a catalog. That is a.
 
 [00:19:58] Adam:  
 Are you not familiar with this catalog?
@@ -569,7 +569,7 @@ Yeah, it turns out a lot of YouTube and internet for tutorials and instructions 
 Totally
 
 [00:22:56] Norm:  
-to making. Or on the flip side, with Rick's space, you guys have both been there. When you made your puppet, it was wonderful to be in that shop.
+To making. Or on the flip side, with Rick's space, you guys have both been there. When you made your puppet, it was wonderful to be in that shop.
 
 [00:23:11] Adam:  
 Oh, I feel so at home in Rick's shop. I feel so like I walk into a place like that. I'm like, yeah, let me just get some glue out.
@@ -596,7 +596,7 @@ Yeah, a wonderful man, a wonderful performer.
 Yes, and a nerd
 
 [00:23:43] Adam:  
-and a deep nerd.
+And a deep nerd.
 
 [00:23:43] Norm:  
 Yes,
@@ -626,7 +626,7 @@ A couple of weeks. A couple of weeks, it starts to pepper itself in.
 You probably would need to pair that. With having a great prosthetic in for those couple of weeks,
 
 [00:24:33] Adam:  
-well, I've got hair people. I could.
+Well, I've got hair people. I could.
 
 [00:24:35] Norm:  
 Well, I'm saying you
@@ -638,7 +638,7 @@ I could hire someone to make me a little.
 I think it's
 
 [00:24:38] Adam:  
-face merkin,
+Face merkin,
 
 [00:24:39] Norm:  
 Right? Right. It's more interesting for you to have that to cover up for the you know month or two
@@ -647,7 +647,7 @@ Right? Right. It's more interesting for you to have that to cover up for the you
 Yeah.
 
 [00:24:45] Norm:  
-while it grows back than it is to try to cover what you have right now and make it look like. I think you should do it,
+While it grows back than it is to try to cover what you have right now and make it look like. I think you should do it,
 
 [00:24:52] Adam:  
 Joey. What have you been cooking lately?
@@ -668,7 +668,7 @@ You like doing hand cut pasta?
 Yeah. Yeah. Yeah. So I got a bunch of fish. We have some fish people in L. A. That I just got a bunch of stuff. I'm like, I'm going to make some pasta and popped open the cuttlefish ink and went nuts with the dough. I tried to bring back a bunch of tap water from New York to make pizza dough with the New York tap water to do it side by side and California tap water as opposed to
 
 [00:25:35] Adam:  
-did it work?
+Did it work?
 
 [00:25:35] Joey:  
 I did not.
@@ -680,25 +680,25 @@ Either the water was confiscated by the TSA because or yeah
 You checked it, but it just it wasn't in your
 
 [00:25:44] Joey:  
-it wasn't in it. Either I forgot it somewhere or I think I might have like
+It wasn't in it. Either I forgot it somewhere or I think I might have like
 
 [00:25:47] Norm:  
-like literally no no we were in New York for a whole week and there was a bottle of you know of water that traveled with us that was the
+Like literally no no we were in New York for a whole week and there was a bottle of you know of water that traveled with us that was the
 
 [00:25:56] Joey:  
-said Brooklyn
+Said Brooklyn
 
 [00:25:56] Norm:  
-that was the from the borough right and so I you know a reason to go back is so Joey can go across the five boroughs and get samples and bring it back and a you know
+That was the from the borough right and so I you know a reason to go back is so Joey can go across the five boroughs and get samples and bring it back and a you know
 
 [00:26:08] Adam:  
 I have heard that you can take a sourdough starter from San Francisco to Denver and make sourdough bread with it a few times but at a certain point the local sourdough
 
 [00:26:21] Joey:  
-cultures have
+Cultures have
 
 [00:26:21] Adam:  
-given bacterium will take over yeah that there it really is these are regional some of these are very regional things
+Given bacterium will take over yeah that there it really is these are regional some of these are very regional things
 
 [00:26:28] Joey:  
 I have heard of people ordering tap water to do this.
@@ -728,7 +728,7 @@ I think it's worth testing. How would you? Do you think? Imagine the taste would
 People,
 
 [00:27:06] Norm:  
-as a pizza maker,
+As a pizza maker,
 
 [00:27:07] Joey:  
 I think tell either. I think I could be able to tell. I don't know if other I don't know if any just anybody can just eat it and tell. Like I can tell the nuances of like different dough, like oh, I you know I handled this a little bit differently, or my yeast didn’t prove enough. That's also because I've been spending so much time making pizzas over the last 20 years.
@@ -737,7 +737,7 @@ I think tell either. I think I could be able to tell. I don't know if other I do
 We got to get you and Dave Goelz together because Dave, the Muppet performer who performs Gonzo, and it's a Friend of the friend of tested and friend of mine is a very, very avid home pizza maker. Has been making some pizza for decades, and I've gone to his house and had it. It's stunning pizza. Yeah, we got to work. We got to get the two of you together,
 
 [00:27:47] Joey:  
-talk some pizza.
+Talk some pizza.
 
 [00:27:49] Adam:  
 Yeah, I'm sure you have lots to go over.
@@ -770,7 +770,7 @@ Many years ago, when I was doing toy prot, when I was a model maker, I often too
 Yeah, yeah,
 
 [00:29:19] Adam:  
-and that was really fun. I was using the same techniques that we had used to build those sets for the film for the mini for the bigatures for Star Wars Episode One, except I was doing this in my little shop over on Bartlett Street.
+And that was really fun. I was using the same techniques that we had used to build those sets for the film for the mini for the bigatures for Star Wars Episode One, except I was doing this in my little shop over on Bartlett Street.
 
 [00:29:33] Norm:  
 It is a Really fun, and you can deep dive in a hobby that you can really deep dive into on places like Instagram.

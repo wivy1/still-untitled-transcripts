@@ -44,7 +44,7 @@ Which has been nice. I was able to invite you out to play trains, which I think 
 Amazing.
 
 [00:00:38] Richard:  
-because you didn't know that was coming, and that was great fun.
+Because you didn't know that was coming, and that was great fun.
 
 [00:00:39] Adam:  
 Yeah, and really, it exemplifies the feeling that we get coming here. It's the third time I visited Wellington, and I pulled up to the front gate here at Weta. Oh, I you know it's like I'm home. I'm with the I'm with some family again. It feels like we're so welcomed, and it's so warm here. In every department that we've been covering.
@@ -116,7 +116,7 @@ Yeah, what we want to never do is the audience do not want to see yes yesterday 
 Yeah.
 
 [00:12:45] Richard:  
-and that requires technology. A very quick and good example: when we started the Gallipoli exhibition, we couldn't find a 3D printer that would print clear material. There may have been in the world, but flies have a very specific clear wing.
+And that requires technology. A very quick and good example: when we started the Gallipoli exhibition, we couldn't find a 3D printer that would print clear material. There may have been in the world, but flies have a very specific clear wing.
 
 [00:12:45] Adam:  
 Yeah.
@@ -170,7 +170,7 @@ Well, it's accurate to the hair follicles on the fly's legs. That's the depth of
 Right.
 
 [00:18:45] Richard:  
-although we had a client in Te Papa, they allowed us to be our own clients and conceive of an idea, work with them, work with Ben Barraud, the designer at Te Papa, and make the exhibition as we saw fit. And that was a very gracious client to allow you to do that.
+Although we had a client in Te Papa, they allowed us to be our own clients and conceive of an idea, work with them, work with Ben Barraud, the designer at Te Papa, and make the exhibition as we saw fit. And that was a very gracious client to allow you to do that.
 
 [00:19:03] Adam:  
 Do you think that New Zealand itself, being a small country, 4 million people, do you think there's something about New Zealand that makes Weta possible?
@@ -194,10 +194,10 @@ I am deeply envious of the people working on Thunderbirds because they get to bu
 Yeah,
 
 [00:24:31] Richard:  
-and imagine that as a glorious existence for those few short years. So, yeah,
+And imagine that as a glorious existence for those few short years. So, yeah,
 
 [00:24:37] Norm:  
-and we're surrounded by you know essentially miniature characters and collectibles, and it allows people to have a piece of that.
+And we're surrounded by you know essentially miniature characters and collectibles, and it allows people to have a piece of that.
 
 [00:24:43] Richard:  
 Yeah, this is a very special part of my career. As my office can attest to you've both seen my office? I am a huge collector of garage kits. I've been collecting my whole professional life. I love making them. I love putting them on the shelf. At the end of the day, if some were to see them, they're just trinkets. They're silly trinkets. To me, they're a captured moment of dynamic sculpture. You know, what would you collect otherwise? You'd have to be wealthy enough to collect marble statuary or beautiful bronzes. But the garage kit industry offers a way for young people doing beautiful sculpture to distribute their art, and a small number of people in the world, like me, like you guys, collect that art. Well, when we got the opportunity, I wanted to continue that on. And our film work we enjoy and we're very proud of, and we can pour immense artistry into our film work. But these sculptures really offer our creative staff the chance to realize something so special, so so intrinsic to who they are, and then share it with the world. And that's a great thing to be doing.
@@ -233,19 +233,19 @@ That was my assistant calling. Irie.
 Thank you so much for joining us on the podcast, and thanks so much for opening your doors to us. We love coming here. We will keep
 
 [00:29:51] Richard:  
-come back and continue to come back as frequently as you possibly can, and start thinking about bringing your wife with you
+Come back and continue to come back as frequently as you possibly can, and start thinking about bringing your wife with you
 
 [00:29:56] Adam:  
 I will.
 
 [00:29:56] Richard:  
-so she doesn't feel envious.
+So she doesn't feel envious.
 
 [00:29:56] Adam:  
 Absolutely,
 
 [00:29:56] Richard:  
-get her up in that plane and riding trains and automobiles.
+Get her up in that plane and riding trains and automobiles.
 
 [00:29:56] Adam:  
 Cheers.

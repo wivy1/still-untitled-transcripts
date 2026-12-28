@@ -14,10 +14,10 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:45] Norm:  
-and I'm Norm,
+And I'm Norm,
 
 [00:00:46] Adam:  
-and
+And
 
 [00:00:47] Ben:  
 I'm the guest.
@@ -35,7 +35,7 @@ Ben Acker of the Thrilling Adventure Hour
 That’s my credit. You don’t say it.
 
 [00:00:51] Will:  
-and a million other things.
+And a million other things.
 
 [00:00:56] Ben:  
 So much things.
@@ -140,10 +140,10 @@ No
 on stage
 
 [00:02:11] Will:  
-on stage
+On stage
 
 [00:02:12] Ben:  
-great toothbrush.
+Great toothbrush.
 
 [00:02:13] Will:  
 And I was just like, man, it's conservatives are so good at everything.
@@ -170,7 +170,7 @@ I wasn't going to talk about it, but all I did was say everything about it with 
 I wasn't going to talk about it because I couldn't remember who it was. Ben,
 
 [00:02:38] Ben:  
-so edit all this out.
+So edit all this out.
 
 [00:02:39] Will:  
 Yeah, this is all just bleep this whole thing.
@@ -209,7 +209,7 @@ I we met I think because of Sketchfest.
 We did. You hosted the Hello Party.
 
 [00:03:36] Adam:  
-at this very table. Yeah. I just remember the first few years of throwing the Sketchfest party. This table was always a very specific, thrilling adventure hour crowd.
+At this very table. Yeah. I just remember the first few years of throwing the Sketchfest party. This table was always a very specific, thrilling adventure hour crowd.
 
 [00:03:47] Ben:  
 And then we ratified that friendship at a Wootstock.
@@ -287,19 +287,19 @@ I go before we get into it.
 Yeah,
 
 [00:05:01] Adam:  
-people just like, oh, come on. I want to talk about this helmet here that's on the table.
+People just like, oh, come on. I want to talk about this helmet here that's on the table.
 
 [00:05:06] Norm:  
 Oh, yeah.
 
 [00:05:06] Adam:  
-just for a second. Everyone knows that I like space hardware, and I make a lot of replicas of space hardware. I occasionally collect pieces of space hardware. I'm not really, I'm not into spending tons and tons of dough on it. But I recently acquired this piece, which is a real high pressure helmet from Britain in the '70s. It's a high altitude pressure helmet called a Taylor helmet. I am so psyched to get this in my collection. I believe this is part of the inspiration for the helmet that's in the opening shot of Alien. It's not here because I curated it back into my office at home.
+Just for a second. Everyone knows that I like space hardware, and I make a lot of replicas of space hardware. I occasionally collect pieces of space hardware. I'm not really, I'm not into spending tons and tons of dough on it. But I recently acquired this piece, which is a real high pressure helmet from Britain in the '70s. It's a high altitude pressure helmet called a Taylor helmet. I am so psyched to get this in my collection. I believe this is part of the inspiration for the helmet that's in the opening shot of Alien. It's not here because I curated it back into my office at home.
 
 [00:05:41] Norm:  
 Oh,
 
 [00:05:42] Adam:  
-sorry.
+Sorry.
 
 [00:05:43] Norm:  
 But the red mouth flap.
@@ -320,13 +320,13 @@ So, what was the helmet? Was it like for the Vulcan or something like that? Some
 I don't know what plane it was for. It was a British, '70s British high altitude plane. Apparently, they cost a fortune, and if you look at the back and you see how they were tightened onto the,
 
 [00:06:12] Will:  
-fetishware.
+Fetishware.
 
 [00:06:12] Adam:  
 Yeah, no, it's like
 
 [00:06:13] Ben:  
-it's also the inspiration for Alien.
+It's also the inspiration for Alien.
 
 [00:06:15] Adam:  
 That's exactly. It looks like a face hugger, and it apparently sucked. Like the pilots hated these.
@@ -383,7 +383,7 @@ I don't know mods.
 Those could be like stuff like that. Sometimes they do regular checks and stuff on. So it could be like
 
 [00:07:11] Adam:  
-last serviced in the elevator card.
+Last serviced in the elevator card.
 
 [00:07:14] Will:  
 Yeah, or the person who inspected each part. Yes, I'm 21. I'm 34. I'm 69. Whatever.
@@ -452,10 +452,10 @@ We lined the back wall like four sheets deep in three-quarter inch plywood, and 
 Yeah, that's the building Alternative Press Expo used to be in near the back of Fort Mason, and
 
 [00:09:11] Adam:  
-yeah, the far right,
+Yeah, the far right,
 
 [00:09:12] Norm:  
-and where they have like the your craft fairs and yeah.
+And where they have like the your craft fairs and yeah.
 
 [00:09:15] Adam:  
 Oh, okay. It's a beautiful space.
@@ -485,7 +485,7 @@ Argument settler.
 Yes,
 
 [00:09:46] Adam:  
-this is Will says that they're bracketed by Thor,
+This is Will says that they're bracketed by Thor,
 
 [00:09:49] Will:  
 Thor on either side.
@@ -497,10 +497,10 @@ Incorrect.
 Well,
 
 [00:09:51] Ben:  
-because winter
+Because winter
 
 [00:09:54] Will:  
-settle in, boys.
+Settle in, boys.
 
 [00:09:55] Adam:  
 Winter Soldier.
@@ -524,7 +524,7 @@ Because Robert Redford was nominated for the Peace Nobel Peace Prize and he pass
 I don't understand
 
 [00:10:11] Norm:  
-his character.
+His character.
 
 [00:10:12] Adam:  
 His character,
@@ -533,7 +533,7 @@ His character,
 Robert Redford's character, when Sam Jackson, yeah, John Bob Redford, whatever whatever his name is,
 
 [00:10:18] Norm:  
-now Hydra
+Now Hydra
 
 [00:10:18] Adam:  
 Bobby.
@@ -557,7 +557,7 @@ Look, they were probably really smarmy about it too. Nobody wants to hear about 
 Okay,
 
 [00:10:38] Will:  
-anyway, that's my argument for number two. It's the whole problem. Other than that, It's a perfect film.
+Anyway, that's my argument for number two. It's the whole problem. Other than that, It's a perfect film.
 
 [00:10:42] Adam:  
 That's really well.
@@ -584,7 +584,7 @@ All right.
 Oh, it is over that way. Yeah, right. It's roughly
 
 [00:11:04] Will:  
-that. I always know where the Metreon is. It's my one superpower.
+That. I always know where the Metreon is. It's my one superpower.
 
 [00:11:07] Norm:  
 It's your north star.
@@ -644,7 +644,7 @@ Yeah.
 Who likes you know Spider-Man? I guess if you don't like Spider-Man,
 
 [00:11:54] Adam:  
-who doesn't like Spider-Man?
+Who doesn't like Spider-Man?
 
 [00:11:57] Ben:  
 Green Goblin.
@@ -827,7 +827,7 @@ They used every pirate thing they thought of in Pirates of the Caribbean. They n
 Oh yeah,
 
 [00:18:11] Adam:  
-and they put it all on the table, and then they found all this other shit.
+And they put it all on the table, and then they found all this other shit.
 
 [00:18:14] Will:  
 And that first movie is great.
@@ -836,7 +836,7 @@ And that first movie is great.
 For at least the second movie,
 
 [00:18:15] Will:  
-and the second through seventh or whatever they're on now.
+And the second through seventh or whatever they're on now.
 
 [00:18:18] Adam:  
 The second is not. I like the second.
@@ -857,7 +857,7 @@ It’s okay being left wanting more.
 That that
 
 [00:18:36] Ben:  
-no.
+No.
 
 [00:18:38] Will:  
 Well, I was just saying the thing about that movie is you watch it, and the whole time I was watching it in the theater, all I was thinking was, " How the hell did they get Sony to make this movie like over and over again?" Because Sony doesn't take chances like that on movies traditionally.
@@ -965,10 +965,10 @@ He had that.
 That's the
 
 [00:21:49] Ben:  
-lineage. He failed to save. Spider Man, and that drives him to understand: with great power comes great responsibility. Right, and so I am coming into this movie going, I don't know how you do that,
+Lineage. He failed to save. Spider Man, and that drives him to understand: with great power comes great responsibility. Right, and so I am coming into this movie going, I don't know how you do that,
 
 [00:22:00] Adam:  
-right?
+Right?
 
 [00:22:00] Ben:  
 And then you build a movie around it, and that's genius and executed perfectly. Like everybody gets to understand it. Here is my question:
@@ -983,7 +983,7 @@ I get the sentiment of it could be anyone under that mask, which is what the who
 Yeah,
 
 [00:22:18] Ben:  
-is there? It could be anyone under that mask. That version of receiving that, like it doesn't matter. Cut that out.
+Is there? It could be anyone under that mask. That version of receiving that, like it doesn't matter. Cut that out.
 
 [00:22:28] Adam:  
 No, no, no, no. So this is actually I've thought about this because I think that that is the ultimate lesson of any superhero movie: is that the superpower is not what makes them a force; it is their ethos, it is the morality.
@@ -1034,7 +1034,7 @@ Briefly mentioned.
 Okay, I missed that one. So I was never
 
 [00:23:36] Ben:  
-there was one in their flashback was the Tobey Maguire.
+There was one in their flashback was the Tobey Maguire.
 
 [00:23:39] Norm:  
 Yes, the Chris Pine Spider-Man was supposed to be the Uber Spider-Man, the Spider-Man as we in pop culture understand Spider-Man to be.
@@ -1067,7 +1067,7 @@ I know that there was.
 There are two post credits. Yeah, and
 
 [00:24:16] Ben:  
-two,
+Two,
 
 [00:24:16] Norm:  
 Yeah, yeah. There's a mid credits and a post.
@@ -1118,13 +1118,13 @@ I think that's implied.
 I feel like that's
 
 [00:25:13] Norm:  
-implied. That's implied.
+Implied. That's implied.
 
 [00:25:14] Ben:  
 It's just the phrasing. It's just
 
 [00:25:15] Norm:  
-the literal. Anyone can be Spider-Man. It's not the mob of Spider-Man. Like we are Spider-Man. I am Spider-Man. Or they're not doing Spartacus here.
+The literal. Anyone can be Spider-Man. It's not the mob of Spider-Man. Like we are Spider-Man. I am Spider-Man. Or they're not doing Spartacus here.
 
 [00:25:22] Adam:  
 When when Nancy Reagan came out with just say no, we we chose to interpret it as just say no.
@@ -1163,7 +1163,7 @@ Yeah, but they pulled like they changed the back. The movie looked like a comic 
 Yeah,
 
 [00:26:21] Will:  
-to the point that they had like stippled and you know it looked like newsprint in some cases. It was unbelievable, and they pulled each of the individual character designs into that. So
+To the point that they had like stippled and you know it looked like newsprint in some cases. It was unbelievable, and they pulled each of the individual character designs into that. So
 
 [00:26:32] Adam:  
 they also were playing around with. What felt like there were times I thought I was watching a 3D movie without glasses.
@@ -1262,16 +1262,16 @@ I mean, I don't know. What's Peter Parker's real motivation? I kind of... I don'
 You're talking about a comic book publishing technique that was like in the '90s and '80s,
 
 [00:28:42] Ben:  
-and now
+And now
 
 [00:28:42] Norm:  
-and
+And
 
 [00:28:43] Ben:  
-and today,
+And today,
 
 [00:28:44] Norm:  
-and because people they need new readers, right?
+And because people they need new readers, right?
 
 [00:28:44] Ben:  
 Right.
@@ -1280,7 +1280,7 @@ Right.
 And
 
 [00:28:47] Ben:  
-and but it's the easiest way to go. What's the thing of this?
+And but it's the easiest way to go. What's the thing of this?
 
 [00:28:47] Norm:  
 Right,
@@ -1292,13 +1292,13 @@ this is that guy bit by a spider. Uncle died. Great responsibility. And when las
 Yeah,
 
 [00:28:47] Ben:  
-so you can just start the thing with the story that you are telling, and they did that, and they used it, and they tweaked it, and they like they used every part of that
+So you can just start the thing with the story that you are telling, and they did that, and they used it, and they tweaked it, and they like they used every part of that
 
 [00:29:04] Will:  
-bubble. Well, they made it a bit, yeah, yeah, it was really good. Jo Rowling does a good job in the Harry Potter books with each of those because Jo J K. Sorry, my
+Bubble. Well, they made it a bit, yeah, yeah, it was really good. Jo Rowling does a good job in the Harry Potter books with each of those because Jo J K. Sorry, my
 
 [00:29:15] Ben:  
-friend Jo.
+Friend Jo.
 
 [00:29:16] Will:  
 I follow her on Twitter, so you know we're friends.
@@ -1319,7 +1319,7 @@ Oh, but no, like each of those Harry Potter books, she has to explain, hey, he w
 sure,
 
 [00:29:21] Will:  
-and it goes as if everybody didn't read every one of those books that came before.
+And it goes as if everybody didn't read every one of those books that came before.
 
 [00:29:35] Ben:  
 Well, when you read Harry Potter, you want to start with three.
@@ -1340,7 +1340,7 @@ Better, I mean, John Mulaney's the funniest human.
 Oh yeah,
 
 [00:31:30] Ben:  
-and four lines he had four lines.
+And four lines he had four lines.
 
 [00:31:35] Adam:  
 This fits in your pocket.
@@ -1358,10 +1358,10 @@ Did you see him on Fallon?
 No,
 
 [00:31:42] Norm:  
-talking about this role and how he was hired for the role,
+Talking about this role and how he was hired for the role,
 
 [00:31:45] Ben:  
-and he did not know.
+And he did not know.
 
 [00:31:46] Norm:  
 They did not know
@@ -1472,13 +1472,13 @@ You need something to swing off of and something to perch on.
 Which the Tobey Maguire Spider Man movie, the poster was him just standing over the city, and I was like,
 
 [00:35:05] Will:  
-wasn't he on the
+Wasn't he on the
 
 [00:35:06] Ben:  
-three steps forward
+Three steps forward
 
 [00:35:07] Will:  
-trade center or something? Or it was in the background.
+Trade center or something? Or it was in the background.
 
 [00:35:07] Ben:  
 Yeah,
@@ -1490,13 +1490,13 @@ Yeah, I couldn’t remember.
 I think
 
 [00:35:12] Will:  
-the movement the thing that this got is how fast and nimble and kind of puny Spider like Spider Man always gets up. We know that, but he's fragile in a way that you don't appreciate in most of the Spider Man movies and the other things. Like you feel bad when Spider Man gets punched in this movie.
+The movement the thing that this got is how fast and nimble and kind of puny Spider like Spider Man always gets up. We know that, but he's fragile in a way that you don't appreciate in most of the Spider Man movies and the other things. Like you feel bad when Spider Man gets punched in this movie.
 
 [00:35:32] Adam:  
 Yes,
 
 [00:35:33] Will:  
-which was nice.
+Which was nice.
 
 [00:35:34] Norm:  
 I mean, it’s testament to the animation, the animators.
@@ -1508,7 +1508,7 @@ Yeah.
 Specifically about that dorm room scene, I think the animator who worked on that scene specifically shared some storyboards of what that scene looked like when it was presented to him, and originally they were not grouped together like they are in the final scene. And it was working with the animation supervisor that they decided, hey, it would be really cool to group them together, so they look like a spider, like together, the silhouette of a spider, and then that scene took you know weeks or months to
 
 [00:36:03] Ben:  
-animate. And it was Mary Tyler Moore ending, right? They all hug and then
+Animate. And it was Mary Tyler Moore ending, right? They all hug and then
 
 [00:36:03] Norm:  
 Yeah,
@@ -1538,7 +1538,7 @@ Didn't they invent new form, like do ways to animate? Didn't they like patent?
 They're trying to patent, and I don't think I don't know if it's invented, but they were probably the first to go do an extra pass of hand drawn pass, right? And
 
 [00:36:53] Will:  
-oh, on top
+Oh, on top
 
 [00:36:53] Norm:  
 And on top, with almost every frame, they mix.
@@ -1613,7 +1613,7 @@ It's great. She. What else? Ah.
 I think she's like recently. She's a big car commercial. She's like
 
 [00:37:55] Ben:  
-that's her. Parks and Rec and a car commercial.
+That's her. Parks and Rec and a car commercial.
 
 [00:37:57] Adam:  
 Oh, yeah. Cool. Got it.
@@ -1721,13 +1721,13 @@ So, but I don't mind the Americans. I don't like you know.
 But that feels like a cartoon almost. Like you know,
 
 [00:39:31] Ben:  
-because they went over every shot and hand drew the whole thing.
+Because they went over every shot and hand drew the whole thing.
 
 [00:39:35] Will:  
 The rotoscoping is
 
 [00:39:37] Adam:  
-my favorite part.
+My favorite part.
 
 [00:39:38] Norm:  
 All the ways. Yeah. You were saying, Ben? You like it's shows that you like.
@@ -1769,7 +1769,7 @@ Don't, don't come crying to me.
 Yeah, I know, but tell me,
 
 [00:40:03] Norm:  
-give the logline.
+Give the logline.
 
 [00:40:04] Ben:  
 Okay, so it's a spy show where, ever, where in a normal spy genre thing, when the spy gets spyyy and he would get cool and glib and one-linery and badass. This spy is capable. He knows the job. He's good at it, but every complication is another ulcer in his tum.
@@ -1808,7 +1808,7 @@ And it's a little. It's a little. That would sell me.
 You could have said
 
 [00:41:13] Ben:  
-that, but I feel like that's inapt because it is not Twee and it is not Brit Poppy.
+That, but I feel like that's inapt because it is not Twee and it is not Brit Poppy.
 
 [00:41:13] Adam:  
 Right.
@@ -1895,7 +1895,7 @@ Right.
 Like just like
 
 [00:43:16] Norm:  
-yeah.
+Yeah.
 
 [00:43:17] Ben:  
 Of course. How is that not like the last season of the O. C. ? It was one. The back half of it was the best sitcom of all time because it was here's two couples that love each other. Each of the members of the couple love each other, but they don't like each other. Like, how is not every show this thing where the comedy comes from such a character place where it's like I can't live without you, but I can't live with you.
@@ -1934,7 +1934,7 @@ I have one thing I want to address. Couple weeks ago, we talked about the docume
 Yes,
 
 [00:44:02] Norm:  
-about rock climbing.
+About rock climbing.
 
 [00:44:04] Unknown speaker:  
 Both amazing.
@@ -2012,10 +2012,10 @@ Like this is the to take that and go, but it's a web comic, so it's all the smal
 That's. What a
 
 [00:48:59] Will:  
-lovely, yeah, lovely
+Lovely, yeah, lovely
 
 [00:49:00] Adam:  
-thing!
+Thing!
 
 [00:49:01] Ben:  
 Thanks, man.
@@ -2102,7 +2102,7 @@ Yeah,
 and
 
 [00:50:31] Adam:  
-it looks so. It looks upsetting, and I.
+It looks so. It looks upsetting, and I.
 
 [00:50:34] Will:  
 I mean, maybe yeah, but I'm yeah. Anyway, yeah. Okay, never mind. To be continued.
@@ -2120,7 +2120,7 @@ Split, and Glass.
 Right. Yeah. Weird superhero
 
 [00:50:47] Adam:  
-with Bruce Willis and Samuel Jackson.
+With Bruce Willis and Samuel Jackson.
 
 [00:50:49] Unknown speaker:  
 together again.

@@ -35,7 +35,7 @@ I know.
 We're like, We're peeling back the curtain,
 
 [00:00:24] Norm:  
-and that's just because Will had a hard out, but also because this is our last day with you, Adam, essentially for this year. You're traveling,
+And that's just because Will had a hard out, but also because this is our last day with you, Adam, essentially for this year. You're traveling,
 
 [00:00:30] Adam:  
 Yeah, absolutely. My wife and I are going on a Christmas trip starting early next week. Where we're going is my business. We’re gonna - this is a family trip, but yeah, today is crowded. We've just shot some of my favorite things for the year, and the reason Kayte is here is because you're shooting your favorite things, and we did a compend a video. It's a shame we didn't cover this entire build, but we're gonna. We have a bunch of shots. We have a ton of build photos of this incredible thing which you just completed. The blimp from Blade Runner, a nearly irreplicable. Is that a word? Irreplicable. A nearly irreplicable prop that we replicated with help from incredible model maker extraordinaire Jason Eaton. He put together this kit. I bought it from him a couple of years ago, and then you and I were talking earlier this year, and I realized, Kayte, do you want to do this put together the blimp?
@@ -44,7 +44,7 @@ Yeah, absolutely. My wife and I are going on a Christmas trip starting early nex
 I mean, you both had just finished the Star Child from 2001: Space Odyssey, and you guys had so much fun. I could tell working on that. That this, and I had seen this sitting on your shelf, Adam, for years, taunting, kind of taunting you,
 
 [00:01:40] Adam:  
-super taunting. I mean, yeah, it is a when you buy a kit like this, it is not like there's instructions of a tab A, slot B. I got a bunch of parts and a folder with like 400 photos, right? And then I added to that folder with screenshots and other things, and then actually. There's an anonymous human who reached out in the middle of this project, and this is serious. This is I still don't know who this person is. They reached out in the middle of the project and said, " I hear you're working on the Blade Runner blimp. Perhaps these photos will be of use to you." And they're incredibly high resolution ektachrome scans.
+Super taunting. I mean, yeah, it is a when you buy a kit like this, it is not like there's instructions of a tab A, slot B. I got a bunch of parts and a folder with like 400 photos, right? And then I added to that folder with screenshots and other things, and then actually. There's an anonymous human who reached out in the middle of this project, and this is serious. This is I still don't know who this person is. They reached out in the middle of the project and said, " I hear you're working on the Blade Runner blimp. Perhaps these photos will be of use to you." And they're incredibly high resolution ektachrome scans.
 
 [00:02:19] Norm:  
 You had your own deep throat.
@@ -107,7 +107,7 @@ Well, so this is I think what makes you. I'm going to pay you a compliment. This
 Yes,
 
 [00:05:16] Adam:  
-but I wonder what it is that makes me not happy looking at a computer screen when I'm trying to reference a model that having a piece of paper for some reason just feels so much more immediate.
+But I wonder what it is that makes me not happy looking at a computer screen when I'm trying to reference a model that having a piece of paper for some reason just feels so much more immediate.
 
 [00:05:25] Norm:  
 Well, you can literally get close to the paper.
@@ -149,7 +149,7 @@ Yeah. Yeah. We just did a build of a sword scabbard, and I took some reference p
 Yeah,
 
 [00:06:31] Adam:  
-shoot a second, one day build where I tear this thing apart and put it back together correctly.
+Shoot a second, one day build where I tear this thing apart and put it back together correctly.
 
 [00:06:38] Norm:  
 Let's do it.
@@ -179,13 +179,13 @@ In the actual wood to the blimp, since Jason. Designed the kit, and of course, o
 Yes,
 
 [00:07:20] Norm:  
-it wasn't just like because you're going to make it in 2018, let's get the newest electronics.
+It wasn't just like because you're going to make it in 2018, let's get the newest electronics.
 
 [00:07:25] Kayte:  
 Right,
 
 [00:07:25] Norm:  
-really had a lot of.
+Really had a lot of.
 
 [00:07:26] Kayte:  
 Well, so yeah, go ahead.
@@ -200,7 +200,7 @@ Well, exactly, and when I was working with our shop assistant Mel, we were tryin
 Yeah,
 
 [00:08:21] Kayte:  
-it's really satisfying.
+It's really satisfying.
 
 [00:08:23] Adam:  
 I love the and it rattles. You can hear it. It's actually a really noisy part of the model, and I find it makes me very affectionate. Oh yeah, feel very affectionate towards it.
@@ -218,7 +218,7 @@ It does sound like that.
 ET phone home,
 
 [00:09:19] Kayte:  
-and then just blimp noises.
+And then just blimp noises.
 
 [00:09:20] Adam:  
 Yeah, and then and also in the background of that other monitor is. Yep. That's the sound of the propellers of the rockets moving the blimp forward.
@@ -230,7 +230,7 @@ And occasional horns. They sound like you know train horns.
 So the original blimp, it's a special effect, and it was filmed as a special effect. So what you see on screen, is that any of that composited? It's is it, like
 
 [00:09:41] Adam:  
-so? So I believe that I believe knowing how they did Blade Runner. So the original blimp was built by Bill George and other model makers at the time. Bill George specifically, I'm mentioning because I worked for Bill George on episodes one and two. He's an amazing effects director, an incredible model maker as well. He has all the chops, and weirdly enough, if you know Bill, you know that I'm telling the truth. Bill looks younger today than he does in photos of him working on Blade Runner, and I don't know how that works.
+So? So I believe that I believe knowing how they did Blade Runner. So the original blimp was built by Bill George and other model makers at the time. Bill George specifically, I'm mentioning because I worked for Bill George on episodes one and two. He's an amazing effects director, an incredible model maker as well. He has all the chops, and weirdly enough, if you know Bill, you know that I'm telling the truth. Bill looks younger today than he does in photos of him working on Blade Runner, and I don't know how that works.
 
 [00:10:12] Kayte:  
 I need to meet him after studying all these reference photos and seeing him there, and now I need to see him in person.
@@ -266,19 +266,19 @@ That mesh is something that I want to have done in etched brass and put over our
 Yes, I think that'll look really good. It'll add this like warmth and this grit to it too. Yeah,
 
 [00:12:29] Adam:  
-absolutely. Again, not a thing I ever thought I would have in my house. I really just when I first saw the kit, I was like, oh, this is gonna take. When am I gonna have? I thought to myself, when am I gonna have two or three months to work on this? And the answer is not soon. But luckily enough, you did, and the work you did on it, I loved when I went in and found you on the first day. You were weathering after all of the preliminary work. It was like two months of labor and then a month of painting.
+Absolutely. Again, not a thing I ever thought I would have in my house. I really just when I first saw the kit, I was like, oh, this is gonna take. When am I gonna have? I thought to myself, when am I gonna have two or three months to work on this? And the answer is not soon. But luckily enough, you did, and the work you did on it, I loved when I went in and found you on the first day. You were weathering after all of the preliminary work. It was like two months of labor and then a month of painting.
 
 [00:13:00] Kayte:  
 Yes, yes, and that was honestly what I was looking forward to the entire time. I was like, I just need to get it all together so I can paint it so I can put the ads on, so I can weather it, and it'll look like I need it to. And also because you get to a point on models sometimes when you're so deep in it that maybe a month goes by and it doesn't actually look different,
 
 [00:13:22] Adam:  
-like you've made any progress, right?
+Like you've made any progress, right?
 
 [00:13:23] Kayte:  
 You're doing so much, especially on something with internal and the lighting and the wiring, and you just feel like you're in the slog. But once you get to that weathering and the painting pass, it changes miles. People who had seen this blimp every single day would suddenly come in and go, " Oh, that looks really good." All I needed was some oil washes and some powder weathering pigments, and oh, it was great.
 
 [00:13:48] Adam:  
-and, sorry.
+And, sorry.
 
 [00:13:49] Norm:  
 Sorry, since it's been you know tentatively completed because I know you guys are going to continue some work on it, mm-hmm you've been doing improvements. Like every time we stop by the cave, there's check out this thing you've done to it.
@@ -353,7 +353,7 @@ We’ll include a picture with this.
 Yes,
 
 [00:17:34] Adam:  
-it'll tease the video. Norm, what are you doing for the holidays?
+It'll tease the video. Norm, what are you doing for the holidays?
 
 [00:19:00] Norm:  
 I'm staying at home raising a child.
@@ -389,7 +389,7 @@ Twice this year.
 You made a short film
 
 [00:19:41] Adam:  
-with the folks from Weta and Peter Jackson and Richard Taylor.
+With the folks from Weta and Peter Jackson and Richard Taylor.
 
 [00:19:44] Norm:  
 Yep. And then went back to chat with Peter Jackson about Mortal Engines. It's I mean, like I don’t think because I mean I don’t think I think I'm putting you in spot a little bit, but like going back, I think if you look at photos of the cave. At the beginning of the year, like these spacesuits weren't here.
@@ -407,7 +407,7 @@ A Nation of Makers had held their first conference, NOMCon, in Santa Fe, New Mex
 Yeah,
 
 [00:21:27] Adam:  
-that's the lovely thing about this is Tested. It feels like a family, and the family just keeps expanding in a tangible and manageable way that feels really lovely. Yeah. Also, there's been Savage Industries, my bag company with Mafia. We've sold thousands of pieces to people. I can't describe how intoxicating it is to make things that people use.
+That's the lovely thing about this is Tested. It feels like a family, and the family just keeps expanding in a tangible and manageable way that feels really lovely. Yeah. Also, there's been Savage Industries, my bag company with Mafia. We've sold thousands of pieces to people. I can't describe how intoxicating it is to make things that people use.
 
 [00:21:50] Kayte:  
 I have stickers on everything that say Savage Industries now.
@@ -452,7 +452,7 @@ I go to L. A. every year for about a week before Christmas because I used to liv
 Oh,
 
 [00:22:43] Kayte:  
-so I I try to separate birthday and Christmas. So I go.
+So I I try to separate birthday and Christmas. So I go.
 
 [00:22:47] Adam:  
 You've suffered your whole life on that one.
@@ -470,7 +470,7 @@ And don't go out of town until the 23rd, because it's really hard to hang out wi
 Right, right.
 
 [00:23:02] Kayte:  
-but yeah. So I go down for a week. That way, I can see all my friends without rushing. I can go to all of my favorite restaurants instead of picking just two for a weekend. And it's nice to split that up. Then I come home. Then I go see my family in Sacramento.
+But yeah. So I go down for a week. That way, I can see all my friends without rushing. I can go to all of my favorite restaurants instead of picking just two for a weekend. And it's nice to split that up. Then I come home. Then I go see my family in Sacramento.
 
 [00:23:19] Adam:  
 Lovely, lovely,
@@ -479,7 +479,7 @@ Lovely, lovely,
 Yeah.
 
 [00:23:21] Adam:  
-which is still standing, luckily, despite the best efforts of nature and global warming.
+Which is still standing, luckily, despite the best efforts of nature and global warming.
 
 [00:23:25] Kayte:  
 Yes, exactly. The I think the levee breaking was an issue at one point. The fires have been pounding them, but still there.
@@ -497,7 +497,7 @@ Amazing.
 I had never been to any comic cons before. It was nice starting out. I eased my way in with Silicon Valley,
 
 [00:23:49] Adam:  
-a gentle con if there ever was one.
+A gentle con if there ever was one.
 
 [00:23:50] Kayte:  
 And then I think I did Maker Faire after that, Monsterpalooza after that, then San Diego Comic Con was a big shock, and then I even got to go to New York Comic Con as well. So I got to Go all over the place and really get immersed in it. And being there with you guys was a great introduction. I mean, there's no better way.
@@ -524,13 +524,13 @@ I haven't seen him since Comic Con either. I'm, I love that guy.
 And so that's like that's kind of. How things go every year to year, right? Every year, meeting new people, expanding the family going to new cons and having new experiences, and
 
 [00:25:15] Adam:  
-continuing to spread the joy of making. Really, yeah. I mean, that is the central ethos of this family is you know reach out and make something. It makes the it improves something for you. It improves the world around you. It is de facto you are improving the world. And those those that is a skill that you can work like a like an exercise, even if you don't think you can draw or that you can build stuff. We're here to tell you that we feel stupid all the time,
+Continuing to spread the joy of making. Really, yeah. I mean, that is the central ethos of this family is you know reach out and make something. It makes the it improves something for you. It improves the world around you. It is de facto you are improving the world. And those those that is a skill that you can work like a like an exercise, even if you don't think you can draw or that you can build stuff. We're here to tell you that we feel stupid all the time,
 
 [00:25:45] Kayte:  
-all the time,
+All the time,
 
 [00:25:45] Adam:  
-all the time. We are vexed and concerned by the things that we built, but we are also enriched by them and enriched by the people that we learn from and collaborate with.
+All the time. We are vexed and concerned by the things that we built, but we are also enriched by them and enriched by the people that we learn from and collaborate with.
 
 [00:25:54] Kayte:  
 Yes, I. So this was my first real year with Tested, and I'm I was really surprised by how many people have reached out to me from the internet either through Instagram or through my website, saying I saw a video of you on Tested. I am just getting into you know puppet making or airbrushing, or doing this for the first time, can you offer any advice? And it's been great to be able to help any way I can. I mean, obviously there are things that people ask me that I don't know, but I can say, hold on, I know how to get you in touch with somebody who does know, and that is just so satisfying.
@@ -554,13 +554,13 @@ Absolutely, there's some beautiful things being made out there by people who are
 Yes,
 
 [00:27:23] Adam:  
-you can find them often on their own websites or on their Facebook pages or on Etsy. And when you find one, you often find a gateway into many others.
+You can find them often on their own websites or on their Facebook pages or on Etsy. And when you find one, you often find a gateway into many others.
 
 [00:27:32] Kayte:  
 You fall into a click hole, definitely,
 
 [00:27:33] Adam:  
-absolutely, and that's a delightful place to go. And I love the idea. I've talked about this a lot, but as 3D printing and rapid prototyping stuff becomes more online, it becomes more like rapid manufacturing, and we get more and more beautiful things being made by people that they can make them in small editions and satisfy tiny little niche markets. And we are nothing if not a collection of niche markets in this place.
+Absolutely, and that's a delightful place to go. And I love the idea. I've talked about this a lot, but as 3D printing and rapid prototyping stuff becomes more online, it becomes more like rapid manufacturing, and we get more and more beautiful things being made by people that they can make them in small editions and satisfy tiny little niche markets. And we are nothing if not a collection of niche markets in this place.
 
 [00:28:00] Kayte:  
 Definitely,

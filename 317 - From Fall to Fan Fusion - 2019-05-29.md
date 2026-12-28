@@ -59,7 +59,7 @@ I haven't. I haven't either.
 I didn't
 
 [00:01:11] Norm:  
-plenty of time to watch that.
+Plenty of time to watch that.
 
 [00:01:12] Will:  
 So I, yeah, I like I wanted to go back and go see both of those movies and just have not had time. Detective Pikachu out. I want. I kind of want to see that
@@ -68,7 +68,7 @@ So I, yeah, I like I wanted to go back and go see both of those movies and just 
 It's out?
 
 [00:01:22] Will:  
-because it looks like a real amazing. It looks like a the Roger Rabbit of our time.
+Because it looks like a real amazing. It looks like a the Roger Rabbit of our time.
 
 [00:01:27] Norm:  
 Yeah, a little bit of noir.
@@ -83,7 +83,7 @@ murder mystery.
 Yeah, but
 
 [00:01:31] Norm:  
-but Endgame. Okay, you went to see it. Did you see it in like IMAX or a regular theater?
+But Endgame. Okay, you went to see it. Did you see it in like IMAX or a regular theater?
 
 [00:01:34] Adam:  
 I just saw it in a regular theater twice.
@@ -122,7 +122,7 @@ Yeah.
 So shocked.
 
 [00:02:24] Adam:  
-but I will tell you that after we went and saw Captain Marvel, we were both so like high on Marvel love that we came home and immediately watched Guardians one.
+But I will tell you that after we went and saw Captain Marvel, we were both so like high on Marvel love that we came home and immediately watched Guardians one.
 
 [00:02:34] Will:  
 Yeah.
@@ -143,7 +143,7 @@ It's ludicrous, and then you watch Ragnarok, which we finished last night, and i
 Right,
 
 [00:03:43] Adam:  
-just to let it happen with Taika Waititi's all of his in jokes from New Zealand that the rest of the world won't get, and still it has this magical.
+Just to let it happen with Taika Waititi's all of his in jokes from New Zealand that the rest of the world won't get, and still it has this magical.
 
 [00:04:05] Will:  
 Well, Sakaar is space New Zealand. We've established that now.
@@ -170,22 +170,22 @@ I'm not saying that I know why Lucasfilm screwed up. I don't know if they got in
 I think that with the Star Wars universe, and it's all under the same umbrella under Disney, right? Although, of course, Marvel has its own executive team, and of course, Lucas has his own executive team. In terms of what the fans expect with Marvel, there's a comic universe that the first like six movies were really reverent to,
 
 [00:05:22] Adam:  
-right?
+Right?
 
 [00:05:23] Norm:  
 And it got to a point where the cinematic universe could be its own thing, and people would trust that,
 
 [00:05:23] Adam:  
-right?
+Right?
 
 [00:05:23] Norm:  
 With Star Wars, there's nothing but the movies that people hold as the most precious thing, and maybe that's why
 
 [00:05:34] Adam:  
-that could be
+That could be
 
 [00:05:34] Norm:  
-put more weight into it.
+Put more weight into it.
 
 [00:05:36] Will:  
 I just I feel like if you look at Thor as the example, right? It opens it opens. I mean, we were talking about this before the show. It opens a little bit slow. It's not. It isn't just an absolute barn burner. It isn't like the opening of Guardians two,
@@ -221,7 +221,7 @@ And like, oh, I was thinking about this because I was watching the finale last n
 Yeah, yeah, yeah, yeah,
 
 [00:06:30] Adam:  
-in that they said one of the difficulties is that Snyder sets up these surpassingly beautiful visual moments, but does not. Frequently support them with the emotional beats that bring the catharsis.
+In that they said one of the difficulties is that Snyder sets up these surpassingly beautiful visual moments, but does not. Frequently support them with the emotional beats that bring the catharsis.
 
 [00:06:30] Unknown speaker:  
 Yeah.
@@ -242,13 +242,13 @@ I also love that someone like Taika Waititi didn't need to immediately jump into
 yeah,
 
 [00:07:17] Norm:  
-he can still let that go.
+He can still let that go.
 
 [00:07:38] Will:  
 Here's the thing, though this version of Akira is now entering its 20th year of development. I think. Well,
 
 [00:07:43] Adam:  
-and everyone’s been attached at some point:
+And everyone’s been attached at some point:
 
 [00:07:43] Will:  
 Cameron,
@@ -260,7 +260,7 @@ Chris Columbus, Chris Cunningham.
 Like,
 
 [00:07:49] Adam:  
-yeah,
+Yeah,
 
 [00:07:49] Will:  
 Yeah, it's. It's everybody, but not
@@ -293,7 +293,7 @@ Oh,
 I hate you
 
 [00:08:10] Will:  
-so much. I hate you so much. Oh my God! I even went fishing on Twitter. I was like, man, I'm really jealous of all these people with the Fall galleys.
+So much. I hate you so much. Oh my God! I even went fishing on Twitter. I was like, man, I'm really jealous of all these people with the Fall galleys.
 
 [00:08:18] Norm:  
 Can you say? Are you on embargo?
@@ -311,13 +311,13 @@ Fall is Neal Stephenson’s new book, which involves Dodge Forthrast, a characte
 Yeah,
 
 [00:08:35] Adam:  
-which is.
+Which is.
 
 [00:08:36] Will:  
 I might go back and read Reamde in the interim,
 
 [00:08:37] Adam:  
-and it is worth rereading. I want to reread it after this.
+And it is worth rereading. I want to reread it after this.
 
 [00:08:41] Will:  
 It's probably my least favorite of the Neal Stephenson oeuvre.
@@ -326,7 +326,7 @@ It's probably my least favorite of the Neal Stephenson oeuvre.
 Well, it's way outside his normal. Dive, and yet I love Reamde. In the same way that Vineland is a great Pynchon novel. Yeah, it's fun and funny and sweet,
 
 [00:08:55] Will:  
-and Summerland and Chabon.
+And Summerland and Chabon.
 
 [00:08:57] Adam:  
 Right, right, right. It falls outside their normal canon, but it's still really, I loved it.
@@ -338,7 +338,7 @@ Do you say anything about the plot?
 Um, I
 
 [00:09:06] Norm:  
-does it have a hook like Seveneves?
+Does it have a hook like Seveneves?
 
 [00:09:08] Adam:  
 No, I have to say actually, Neal gave me a tiny synopsis, and I wished I hadn't had it. I wanted to go in super cold.
@@ -347,7 +347,7 @@ No, I have to say actually, Neal gave me a tiny synopsis, and I wished I hadn't 
 Like,
 
 [00:09:15] Norm:  
-who's it for? Fans of Neal, fans of Seveneves, fans of
+Who's it for? Fans of Neal, fans of Seveneves, fans of
 
 [00:09:19] Adam:  
 So I will say this, and this isn't a spoiler. It actually covers it. So I'm halfway through, and we're already like 25 years in the future.
@@ -431,7 +431,7 @@ he's he he's a misanthrope who becomes a whatever an anthrop I don't know what t
 But in terms of escalation right if there if we spent 10 years in 22 films building up to this
 
 [00:11:34] Adam:  
-with Thanos. Is it Galacticus?
+With Thanos. Is it Galacticus?
 
 [00:11:34] Norm:  
 I don't know. or can it doesn't even make sense to have a type of build up like
@@ -440,7 +440,7 @@ I don't know. or can it doesn't even make sense to have a type of build up like
 I don't know
 
 [00:11:37] Norm:  
-isn't it more important like this or the stakes and because we've talked about this in the past one of the reasons like there's a whole trend of movies that we didn't really like because the world being at stake every time got boring.
+Isn't it more important like this or the stakes and because we've talked about this in the past one of the reasons like there's a whole trend of movies that we didn't really like because the world being at stake every time got boring.
 
 [00:11:54] Will:  
 It's kind of the problem with Mission Impossible,
@@ -476,10 +476,10 @@ It's going to be a TV show.
 Oh right, that's with him and Sebastian Stan. That's right. Yeah. Hey, I saw Alita: Battle Angel. That
 
 [00:12:49] Will:  
-movie's amazing,
+Movie's amazing,
 
 [00:12:50] Adam:  
-dude.
+Dude.
 
 [00:12:51] Norm:  
 I watched it twice in theaters.
@@ -497,7 +497,7 @@ With a trailer like that.
 Yeah.
 
 [00:13:00] Adam:  
-and then so one of my oldest friends, a screenwriter, was like, " Oh, he's like, it's totally decent. There's no villain, but she's great." I and I agreed. There isn't really. There is a villain. The
+And then so one of my oldest friends, a screenwriter, was like, " Oh, he's like, it's totally decent. There's no villain, but she's great." I and I agreed. There isn't really. There is a villain. The
 
 [00:13:12] Will:  
 villain is the world, kind of.
@@ -512,13 +512,13 @@ That is such, and that is a transition from because it's James Cameron who wrote
 Yeah,
 
 [00:13:38] Norm:  
-he takes a different direction because I believe in the manga he's secretly in love with her, infatuated with her.
+He takes a different direction because I believe in the manga he's secretly in love with her, infatuated with her.
 
 [00:13:38] Adam:  
 Right,
 
 [00:13:38] Norm:  
-but there is that very much scene where she gets reduced to nothing. But essentially an arm.
+But there is that very much scene where she gets reduced to nothing. But essentially an arm.
 
 [00:13:38] Adam:  
 Yeah.
@@ -533,7 +533,7 @@ It was effective.
 I was really impressed.
 
 [00:14:19] Will:  
-thought it was really loved. Did you watch it in a hotel or something, or were you?
+Thought it was really loved. Did you watch it in a hotel or something, or were you?
 
 [00:14:21] Adam:  
 Yeah, I watched it in a hotel on a big screen.
@@ -554,7 +554,7 @@ It's a terrific performance. There's a few Uncanny Valley moments. Her face is a
 Well, they said that if you watch the very first trailer for that,
 
 [00:14:39] Adam:  
-oh yeah, the eyes are much bigger.
+Oh yeah, the eyes are much bigger.
 
 [00:14:40] Norm:  
 The eyes are smaller. It turns out making the eyes bigger helps with the uncanny the pupils. Sorry.
@@ -569,7 +569,7 @@ Making the pupils bigger helps with the.
 They shrunk the eye size a little bit and they made the pupils bigger
 
 [00:14:51] Norm:  
-because then you don't have to believe it's a human.
+Because then you don't have to believe it's a human.
 
 [00:14:53] Adam:  
 Interesting.
@@ -581,7 +581,7 @@ I mean, this is why if you're doing something with weird CG animation like I do 
 Yeah,
 
 [00:15:00] Will:  
-then it's better to do cartoons than real people because you don't get skeeved out.
+Then it's better to do cartoons than real people because you don't get skeeved out.
 
 [00:15:03] Adam:  
 I forgot to mention this. Julia was asking me yesterday, how many Valkyries are cosplaying these days?
@@ -614,7 +614,7 @@ Yes. And I think Hela is striking because the makeup is so much part of it, and 
 Mm hmm.
 
 [00:15:30] Norm:  
-the headdress , the antlers, and Valkyrie is only in her final outfit, her battle outfit.
+The headdress , the antlers, and Valkyrie is only in her final outfit, her battle outfit.
 
 [00:15:42] Adam:  
 But Valkyrie could work. I mean, I just I want. So, if you do cosplay as Valkyrie, tweet to us or me, or put it in the comments because I'd love to see your Valkyrie costume. I think there should be more.
@@ -644,7 +644,7 @@ Wow!
 So they bring in like they broke in the movie in these little tiny bits,
 
 [00:16:56] Norm:  
-and they've made a podcast and
+And they've made a podcast and
 
 [00:16:57] Will:  
 they've made a podcast series out of it. It's a very good.
@@ -659,10 +659,10 @@ Yeah. Oh,
 Yeah. Where they dissect. This thing,
 
 [00:17:06] Adam:  
-the room where it happened,
+The room where it happened,
 
 [00:17:07] Norm:  
-is that
+Is that
 
 [00:17:07] Adam:  
 Travon Free right?
@@ -704,7 +704,7 @@ So, on a completely different note, did you read the thing yesterday about Last 
 Indiana Jones and Last Crusade
 
 [00:19:07] Will:  
-about the screenplay?
+About the screenplay?
 
 [00:19:09] Adam:  
 No,
@@ -725,10 +725,10 @@ Yeah.
 Versus a person who has been working with a group for thousands of years
 
 [00:20:27] Adam:  
-to protect
+To protect
 
 [00:20:28] Will:  
-to protect the secret.
+To protect the secret.
 
 [00:20:29] Adam:  
 Yeah.
@@ -767,7 +767,7 @@ Well, and I mean, with Kubrick, I've come to a con. The mythos is that Kubrick w
 I don't think anything could be like that.
 
 [00:21:46] Adam:  
-after looking at the exhibit,
+After looking at the exhibit,
 
 [00:21:47] Will:  
 Yeah.
@@ -803,7 +803,7 @@ Your first time,
 There's a lot of good alliteration there.
 
 [00:23:39] Adam:  
-first time in Phoenix Fan Fusion, it was fantastic. A little alliteration.
+First time in Phoenix Fan Fusion, it was fantastic. A little alliteration.
 
 [00:23:39] Norm:  
 Yeah, I know. And you did an incognito, real incognito this time. Tell us about your...
@@ -941,10 +941,10 @@ I he's too important to me.
 Is this the one? He's the one
 
 [00:26:35] Adam:  
-you can't talk to. Well,
+You can't talk to. Well,
 
 [00:26:37] Will:  
-you talked to Harrison Ford.
+You talked to Harrison Ford.
 
 [00:26:37] Adam:  
 I did. I Harrison Ford talked came over and talked to me.
@@ -1004,7 +1004,7 @@ I have to tell you, the next day I was sore across my whole body just from the k
 Saw someone as a rocket. Like a Saturn V or a
 
 [00:28:06] Adam:  
-yeah no she was a Falcon Heavy. Oh
+Yeah no she was a Falcon Heavy. Oh
 
 [00:28:08] Norm:  
 Falcon Heavy that's what it was. Yeah that's awesome.
@@ -1064,7 +1064,7 @@ I like the way it looked,
 Yeah, it's beautiful.
 
 [00:29:25] Norm:  
-but it doesn't matter. It doesn't matter if you like the film. The props, you can still love making the costumes, the props from it because you can still appreciate all of that design.
+But it doesn't matter. It doesn't matter if you like the film. The props, you can still love making the costumes, the props from it because you can still appreciate all of that design.
 
 [00:29:25] Adam:  
 Indeed, indeed.
@@ -1085,10 +1085,10 @@ I believe so. Yes, on the Home Box Office network. But I mean, there was a lot o
 Yeah,
 
 [00:29:47] Will:  
-but we had the opportunity a couple of times to see the props and costumes. And
+But we had the opportunity a couple of times to see the props and costumes. And
 
 [00:30:00] Norm:  
-person, yeah, and they have them in AT&T stores around the country.
+Person, yeah, and they have them in AT&T stores around the country.
 
 [00:30:00] Will:  
 Oh, really?
@@ -1109,7 +1109,7 @@ Yeah, it was amazing. Like the work that the people that worked on that show did
 Really,
 
 [00:30:09] Will:  
-those things were built. Those dresses and the armor and all that stuff was built to withstand a level of inspection that would never happen on TV.
+Those things were built. Those dresses and the armor and all that stuff was built to withstand a level of inspection that would never happen on TV.
 
 [00:30:25] Norm:  
 So awesome. So even I know you don't watch the show, Adam.
@@ -1130,19 +1130,19 @@ You don't need to. But the thing I should. I'll give some new links to. Is after
 Yeah.
 
 [00:30:30] Norm:  
-each episode, and they do a behind the scenes piece. They had a team on set to film like the making of, and the best stuff is always with the prop makers and the set designers, and they talk about very openly about the kind of problem solving, the unique problem solving that they do for these giant battle scenes. For example, how do you get giant Stacks of zombie carcasses to lay around a castle. Do you have the prop team make 1,000 bodies? No, that's super expensive, super heavy. And they came up with a way to basically vacuum form, basically make a
+Each episode, and they do a behind the scenes piece. They had a team on set to film like the making of, and the best stuff is always with the prop makers and the set designers, and they talk about very openly about the kind of problem solving, the unique problem solving that they do for these giant battle scenes. For example, how do you get giant Stacks of zombie carcasses to lay around a castle. Do you have the prop team make 1,000 bodies? No, that's super expensive, super heavy. And they came up with a way to basically vacuum form, basically make a
 
 [00:31:17] Will:  
 a vacuum form corpse mound,
 
 [00:31:19] Norm:  
-corpse mound that they could dress that would be light enough that then they can stack in place and then put a few extras on top of those
+Corpse mound that they could dress that would be light enough that then they can stack in place and then put a few extras on top of those
 
 [00:31:19] Adam:  
-crazy
+Crazy
 
 [00:31:19] Norm:  
-stuff like that. That's the best part, I think, of the season of Game of Thrones.
+Stuff like that. That's the best part, I think, of the season of Game of Thrones.
 
 [00:31:31] Will:  
 I like. I just I look at. I still I never watched the show really, but I watched. I look at the costumes, and you know that even a dress that like somebody wears for a half a scene and is on screen for three minutes has the most amazing embroidery and bead work that you've ever seen on a costume on a piece of costume work. Anyway, sorry, I completely non sequitur there.
@@ -1163,10 +1163,10 @@ Yes, it's out in theaters. It's a wide release. And it. Might be in theaters for
 I'm so glad to hear that the trailer. I loved the trailer. Those two actresses seemed amazing, and what I've been hearing is is is like a super raunchy comedy that's not
 
 [00:32:23] Norm:  
-so
+So
 
 [00:32:23] Adam:  
-that threads this interesting needle of being both really funny and really true and raunchy and really sweet all at the same time.
+That threads this interesting needle of being both really funny and really true and raunchy and really sweet all at the same time.
 
 [00:32:30] Norm:  
 And that's all true. And I think the easy pitch was this is super bad, but two girls,
@@ -1187,7 +1187,7 @@ It's way more complex. Yeah, and one of the leads is Jonah Hill's sister, even s
 That's awesome. Olivia Wilde's been tweeting about it and saying get out there if you want more. Look, if there are good movies, it's important that we go see them in the theater to support them because this
 
 [00:33:17] Will:  
-that's how you get more good movies made. If you want less TV and more movies, go see movies.
+That's how you get more good movies made. If you want less TV and more movies, go see movies.
 
 [00:33:22] Adam:  
 I read this wonderful defense of Jupiter Ascending that was like, hey, it may be really problematic, but bless the Wachowskis for going out way over their skis to try out stuff like this that's original and different.
@@ -1202,7 +1202,7 @@ Yeah,
 I mean, please, more speed racer. The love
 
 [00:33:40] Norm:  
-of God, or they're gonna bring back the Matrix.
+Of God, or they're gonna bring back the Matrix.
 
 [00:33:42] Adam:  
 Well, this has gone all over the place.
@@ -1253,13 +1253,13 @@ I always make sure I have one Sabrett’s hot dog at least
 Yeah, okay.
 
 [00:34:07] Adam:  
-because the New York Sabrett’s hot dog is,
+Because the New York Sabrett’s hot dog is,
 
 [00:34:09] Will:  
-yeah,
+Yeah,
 
 [00:34:09] Adam:  
-shizzle.
+Shizzle.
 
 [00:34:10] Will:  
 This time of year, you could get the ice cream from the trucks on the side of the road.
@@ -1274,10 +1274,10 @@ Really?
 Yeah,
 
 [00:34:13] Will:  
-that's always
+That's always
 
 [00:34:13] Adam:  
-just a hot dog.
+Just a hot dog.
 
 [00:34:16] Will:  
 Okay.
@@ -1295,7 +1295,7 @@ Wow.
 Oh, it's worth. We should put this link in the show notes because
 
 [00:34:47] Will:  
-you give Dick Cheney the hey, I can hook you up with HBO for free deal. You just just stab him a few times.
+You give Dick Cheney the hey, I can hook you up with HBO for free deal. You just just stab him a few times.
 
 [00:34:54] Adam:  
 I also got to hang out with a couple of other Austinites. Although Evan Narcisse reached out to me and he was like, " Hey, I just walked past you taking a bunch of photos with fans at the Alamo Drafthouse, and I had been trying to remember who I had met last year, who I knew lived in Austin, that I wanted to hang out with.
@@ -1310,10 +1310,10 @@ And when he texted me, I was like, " Damn it, Evan, it's you! I wanted to hang o
 I finally saw Vice. Speaking of Cheney,
 
 [00:35:23] Adam:  
-dude,
+Dude,
 
 [00:35:23] Will:  
-that is a that's a really good ass movie.
+That is a that's a really good ass movie.
 
 [00:35:23] Adam:  
 Totally,
@@ -1328,7 +1328,7 @@ Yeah.
 Sam Rockwell's always good. It turns out,
 
 [00:35:31] Adam:  
-dude, yeah, he's fabulous.
+Dude, yeah, he's fabulous.
 
 [00:35:32] Will:  
 Okay, sorry.
@@ -1355,7 +1355,7 @@ I saw that, and they 3D printed it already.
 Yeah. You guys out there are amazing. We'll end with that,
 
 [00:36:06] Will:  
-okay?
+Okay?
 
 [00:36:06] Norm:  
 All right,

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:00:35] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:36] Adam:  
 Well, hello.
@@ -29,10 +29,10 @@ Good morning.
 Good morning. If the shop looks cleaner,
 
 [00:00:41] Will:  
-it does,
+It does,
 
 [00:00:42] Adam:  
-to you today than it normally does. It's because Sketchfest is in town.
+To you today than it normally does. It's because Sketchfest is in town.
 
 [00:00:46] Will:  
 I wondered if Marie Kondo had been here actually.
@@ -50,19 +50,19 @@ And yeah, so I am making it party ready.
 There's a it's a I went down and looked at the list of stuff a couple of weeks ago when they announced the like the acts
 
 [00:01:07] Adam:  
-always an unbelievable roster
+Always an unbelievable roster
 
 [00:01:09] Will:  
-it's an un like wow all these good people
+It's an un like wow all these good people
 
 [00:01:12] Norm:  
 Sketchfest we talked about before for people you know it's an annual festival run co-run by Janet Varney it's a comedy shows special events it's
 
 [00:01:22] Will:  
-it's kind of variety it's kind of a variety show at this point though it's like live performances of all sorts
+It's kind of variety it's kind of a variety show at this point though it's like live performances of all sorts
 
 [00:01:27] Adam:  
-but of every possible sort yeah so you know from Jonathan Coulton to Jonathan Winters I mean when he was around you know I interviewed Spinal Tap on stage as part of Sketch Fest Paul F. Tompkins and Acker and Blacker and the Thrilling Adventure Hour people have done it many years
+But of every possible sort yeah so you know from Jonathan Coulton to Jonathan Winters I mean when he was around you know I interviewed Spinal Tap on stage as part of Sketch Fest Paul F. Tompkins and Acker and Blacker and the Thrilling Adventure Hour people have done it many years
 
 [00:01:44] Norm:  
 Portlandia
@@ -71,16 +71,16 @@ Portlandia
 Portlandia
 
 [00:01:45] Will:  
-the West Wing Weekly people come every year
+The West Wing Weekly people come every year
 
 [00:01:47] Adam:  
-and so like yeah it is always an amazing festival I cannot believe that Janet Varney and her team her wonderful team of partners put it on every year they always seem relatively calm. Given that they're flying hundreds of recalcitrant comedians from all over the world to San Francisco,
+And so like yeah it is always an amazing festival I cannot believe that Janet Varney and her team her wonderful team of partners put it on every year they always seem relatively calm. Given that they're flying hundreds of recalcitrant comedians from all over the world to San Francisco,
 
 [00:01:47] Unknown speaker:  
 Oh,
 
 [00:02:07] Norm:  
-they love gathering. There's one event happening this year. I'm so bummed I won't be able to make. I think Kishore’s actually going. San Francisco has an immersive theater experience, a speakeasy, which I think we're talking about.
+They love gathering. There's one event happening this year. I'm so bummed I won't be able to make. I think Kishore’s actually going. San Francisco has an immersive theater experience, a speakeasy, which I think we're talking about.
 
 [00:02:18] Adam:  
 Yeah,
@@ -107,7 +107,7 @@ He will be part of the cast.
 He's playing
 
 [00:02:43] Adam:  
-the vicious circle Peter Benchley, not the Jaws author.
+The vicious circle Peter Benchley, not the Jaws author.
 
 [00:02:46] Will:  
 Fair. I just yeah, he's perfect for that. He's the man. He's the man for that.
@@ -125,7 +125,7 @@ yes,
 I was showing you guys my new drawing table, and it's a mechanical arm for maintaining. Straightness and horizontality and verticality,
 
 [00:03:08] Will:  
-like your perspective line. I mean, so I've always seen that used for mechanical drafting and like CAD, like pre-CAD, CAD work. Yeah,
+Like your perspective line. I mean, so I've always seen that used for mechanical drafting and like CAD, like pre-CAD, CAD work. Yeah,
 
 [00:03:15] Adam:  
 a type of drawing I really excelled at in high school. I love to do still freehand, and I've had one of these arms for a long time. We should post a picture of it.
@@ -155,13 +155,13 @@ How? Not crops, crops you could just do with a razor.
 Right,
 
 [00:04:09] Will:  
-so the thing, Norm, you grew up in a digital,
+So the thing, Norm, you grew up in a digital,
 
 [00:04:12] Adam:  
 Yeah.
 
 [00:04:13] Will:  
-entirely digital. So I started
+Entirely digital. So I started
 
 [00:04:14] Adam:  
 [unclear: magazines / MS Paint / I messed paint / Nice Paint].
@@ -179,7 +179,7 @@ So we would, you know, at first they would do things like tape cut and tape the 
 Yeah.
 
 [00:04:30] Will:  
-to the press.
+To the press.
 
 [00:04:43] Adam:  
 And so when you wanted type of a specific font and a specific size, you ordered it from a [unclear: Sutronics / Sotronics / Citronix] printer, and there was some guy with a cigarette sitting at this gigantic, it was like a giant pipe organ sized thing, and he would type in and then he would pump out left justified, right justified, center justified.
@@ -191,10 +191,10 @@ It's a typewriter for type.
 Right, and it would print it out in high resolution on film, and then you would glue that to a piece of cardboard with blue lines and crop marks drawn in,
 
 [00:05:19] Will:  
-and then you would take the blue lines out in the separation, right? Well,
+And then you would take the blue lines out in the separation, right? Well,
 
 [00:05:21] Adam:  
-the blue lines disappear when you photograph it.
+The blue lines disappear when you photograph it.
 
 [00:05:23] Will:  
 Oh, right.
@@ -203,7 +203,7 @@ Oh, right.
 If you want, and if you wanted big areas of black, you'd use Rubylith because red shows up as black. My first job was as a photostat operator. My second job was as a type speccer. So one of the
 
 [00:05:37] Will:  
-what's a typespecker do? I don't know that one.
+What's a typespecker do? I don't know that one.
 
 [00:05:38] Adam:  
 So I worked for this amazing woman, Laura Torrisi, in New York City. I she might actually still be there. Laura Torrisi Design was this group of four female designers. I was the only man that lasted longer than two weeks, and I lasted a year and a half.
@@ -257,7 +257,7 @@ In 10 lines, and then you extrapolated that out.
 Oh right, because they're probably not they're not monospace fonts, so you have to
 
 [00:07:36] Adam:  
-no yeah you have to average it out.
+No yeah you have to average it out.
 
 [00:07:38] Will:  
 Reverse lorem ipsum.
@@ -281,7 +281,7 @@ Wow!
 I mean, I actually managed to get one of these by calling the company and pretending to be an investor. That was what you did as a designer. Like you collect, you could only collect this stuff. That way,
 
 [00:08:14] Norm:  
-who does it? Who has that collection?
+Who does it? Who has that collection?
 
 [00:08:15] Will:  
 Just buy that one stock, one one one share.
@@ -353,7 +353,7 @@ a Jamiroquai. What it's it's funny that so that happened. The analog to digital 
 Yeah,
 
 [00:10:10] Will:  
-and switched from QuarkXPress to InDesign, and then nothing's changed.
+And switched from QuarkXPress to InDesign, and then nothing's changed.
 
 [00:10:31] Adam:  
 I've never been able to figure out InDesign even a little bit.
@@ -368,13 +368,13 @@ I am. Not only am I Quark person, but I am. I'm like I need to find a Quark jock
 Yeah,
 
 [00:10:53] Adam:  
-and that's the only way I can think. InDesign is literally a mystifying ordeal to me,
+And that's the only way I can think. InDesign is literally a mystifying ordeal to me,
 
 [00:11:01] Will:  
-and
+And
 
 [00:11:02] Adam:  
-so I have documents on Quark that are so old Quark won't open them unless I buy legacy versions of Quark
+So I have documents on Quark that are so old Quark won't open them unless I buy legacy versions of Quark
 
 [00:11:08] Norm:  
 that was a business model. Yeah. Update every year, buy the software.
@@ -467,7 +467,7 @@ So the InDesign Quark thing, though, is interesting, though, because it's a tran
 That's where it lost me
 
 [00:14:17] Will:  
-to a pure digital infrastructure.
+To a pure digital infrastructure.
 
 [00:14:18] Adam:  
 I couldn't even parse it.
@@ -497,7 +497,7 @@ I mean, for me, the well, this is it. The thing for me, the place where I really
 It's like the Matrix. So once you understand the rules of typography,
 
 [00:15:27] Adam:  
-and it doesn't take this is the thing is that font nerdery is not a it's not difficult to jump into that pool, and it's really it's a beautiful pool the science and the art of communication and letter form and kerning and letter weight and all that it's a lovely love. I mean, I was just looking through some of my old sketchbooks because I was scanning some stuff for my book, and I found some old like I used to draw alphabets, right? That was like one of the things I did as a hobby, and it's a it's such a great exercise to do. It gives you such a good foundation in communication.
+And it doesn't take this is the thing is that font nerdery is not a it's not difficult to jump into that pool, and it's really it's a beautiful pool the science and the art of communication and letter form and kerning and letter weight and all that it's a lovely love. I mean, I was just looking through some of my old sketchbooks because I was scanning some stuff for my book, and I found some old like I used to draw alphabets, right? That was like one of the things I did as a hobby, and it's a it's such a great exercise to do. It gives you such a good foundation in communication.
 
 [00:16:00] Norm:  
 Do you have a copy of Typeset in the Future, Dave Addey's book?
@@ -524,7 +524,7 @@ Yeah, yeah.
 No, he has given me a tremendous amount of useful aid over the years,
 
 [00:16:17] Norm:  
-and he just released a book.
+And he just released a book.
 
 [00:16:18] Will:  
 Oh, that's awesome! I didn't know that.
@@ -560,7 +560,7 @@ There are discussions and interviews he does in the book about you know why seri
 Oh wow he talks about that
 
 [00:16:45] Norm:  
-yeah
+Yeah
 
 [00:16:46] Adam:  
 I've never thought about that.
@@ -569,13 +569,13 @@ I've never thought about that.
 Why is it is because brutalist the future is brutalist well
 
 [00:16:49] Norm:  
-because the further and this is like a simplification one of the reasons potentially is the further you move away from the reasons serif fonts were needed why were serif fonts needed
+Because the further and this is like a simplification one of the reasons potentially is the further you move away from the reasons serif fonts were needed why were serif fonts needed
 
 [00:16:57] Will:  
-to make it readable as small sizes, yeah
+To make it readable as small sizes, yeah
 
 [00:16:58] Norm:  
-on paper in the quote unquote future paper is not the medium you read on and so the further you distance yourself from the mechanics of type then the more futuristic it looks.
+On paper in the quote unquote future paper is not the medium you read on and so the further you distance yourself from the mechanics of type then the more futuristic it looks.
 
 [00:17:09] Adam:  
 Interesting.
@@ -584,7 +584,7 @@ Interesting.
 From that perspective,
 
 [00:17:11] Will:  
-there was a really good. I wish I can't remember the name of it. I was looking for it a second ago, but there was a great like YouTube or Vimeo short that I watched the other day about the process of typesetting for newspapers before the presses were digital. When they had to literally make lead versions of each column in the newspaper every day, and then they would melt it down at the end of the night and do another one the next day.
+There was a really good. I wish I can't remember the name of it. I was looking for it a second ago, but there was a great like YouTube or Vimeo short that I watched the other day about the process of typesetting for newspapers before the presses were digital. When they had to literally make lead versions of each column in the newspaper every day, and then they would melt it down at the end of the night and do another one the next day.
 
 [00:17:34] Adam:  
 Oh my god!
@@ -665,7 +665,7 @@ Yeah. So I saw everything I know about Vice is contained in what I saw in the Go
 Oh.
 
 [00:23:08] Will:  
-which consisted of me learning that it was about George Bush and Dick Cheney. Me thinking, oh man, wow! They really made Christian Bale look like George Bush. He looks almost like Sam Rockwell in this movie. And then me being said, being wait, is Dick Cheney? Is Christian Bale Dick Cheney? Oh wow!
+Which consisted of me learning that it was about George Bush and Dick Cheney. Me thinking, oh man, wow! They really made Christian Bale look like George Bush. He looks almost like Sam Rockwell in this movie. And then me being said, being wait, is Dick Cheney? Is Christian Bale Dick Cheney? Oh wow!
 
 [00:23:24] Adam:  
 Also, Amy Adams is revelation.
@@ -701,10 +701,10 @@ exactly.
 Yeah,
 
 [00:24:17] Adam:  
-but it's delightful,
+But it's delightful,
 
 [00:24:19] Norm:  
-and
+And
 
 [00:24:20] Adam:  
 I mean, it's light as a feather. Blow on it, and it disappears. You know, the plot doesn't have a lot of meat on it.
@@ -716,7 +716,7 @@ Yeah, yeah it's a fun pop book.
 There was yeah,
 
 [00:24:28] Norm:  
-but the mahjong scene.
+But the mahjong scene.
 
 [00:24:29] Adam:  
 The mahjong scene is fantastic.
@@ -725,7 +725,7 @@ The mahjong scene is fantastic.
 Yeah, there was a really good article that I read last week about the prop design, like the prop master and how they actually managed to do the props for that movie. Because
 
 [00:24:40] Adam:  
-what do you mean?
+What do you mean?
 
 [00:24:40] Will:  
 Well, so they didn't have the budget to actually buy and rent the jewelry and cars and furs and all the things that they did.
@@ -752,7 +752,7 @@ Oh, yeah, and bang it out really fast. Like it was. There were. Great, I mean, e
 The green, the jade ring.
 
 [00:25:02] Will:  
-the green jade ring that was her personal prop, her personal ring.
+The green jade ring that was her personal prop, her personal ring.
 
 [00:25:16] Adam:  
 Oh, I didn’t realize that.
@@ -842,7 +842,7 @@ Right, right.
 There was, they would climb up, and then leave the gear up and come back down, and then climb up, and because it would still count as a climb. Because they would the climb the quote unquote climb would be putting in the
 
 [00:27:34] Will:  
-pitons and stuff.
+Pitons and stuff.
 
 [00:27:34] Norm:  
 Yes, exactly, and so a climb up Half Dome the first climb took 18, 18 weeks.
@@ -860,7 +860,7 @@ Why didn't they come down from the top?
 Well, the accomplishment is getting up from the bottom to the top.
 
 [00:27:52] Adam:  
-from.
+From.
 
 [00:27:52] Unknown speaker (Will or Adam):  
 Why not? Why not put the route in from the top down?
@@ -884,13 +884,13 @@ Yeah, yeah.
 Well, figuring out the routes was unbelievably challenging on those. Yeah,
 
 [00:28:02] Norm:  
-amazing.
+Amazing.
 
 [00:28:02] Will:  
 I watched. I did a double feature this weekend of Bourne the Third Bourne movie, the Bourne Ultimatum. I think
 
 [00:28:14] Adam:  
-that's the last one with Matt Damon.
+That's the last one with Matt Damon.
 
 [00:28:16] Will:  
 It's the last of the first with Matt Damon.
@@ -914,7 +914,7 @@ Yeah,
 Claire Danes is all of them, but
 
 [00:28:26] Norm:  
-no, no, no, Julia Stiles.
+No, no, no, Julia Stiles.
 
 [00:28:27] Will:  
 Julia Stiles, yes, you are right.
@@ -944,22 +944,22 @@ I don't know about the second one.
 Yeah, but the first one
 
 [00:28:50] Adam:  
-with Rosamund Pike and Werner Herzog
+With Rosamund Pike and Werner Herzog
 
 [00:28:54] Will:  
-and Robert Duvall.
+And Robert Duvall.
 
 [00:28:54] Adam:  
 Robert Duvall
 
 [00:28:54] Will:  
-and that movie is unbelievable,
+And that movie is unbelievable,
 
 [00:28:59] Adam:  
-isn't it? Great,
+Isn't it? Great,
 
 [00:28:59] Will:  
-it is. It is difficult to watch at times. It is very, very intense.
+It is. It is difficult to watch at times. It is very, very intense.
 
 [00:28:59] Adam:  
 Yes,
@@ -1010,10 +1010,10 @@ No, and you feel like you understand spatially everything that's happening.
 You absolutely understand what's happening. The car chase when
 
 [00:30:37] Adam:  
-when he gets out of the car,
+When he gets out of the car,
 
 [00:30:38] Will:  
-when he gets out of the car, walks over and just stands there, puts the hat on. The guy hands him his hat. Yeah, it's very good. It.
+When he gets out of the car, walks over and just stands there, puts the hat on. The guy hands him his hat. Yeah, it's very good. It.
 
 [00:30:45] Adam:  
 Yeah, and Herzog is a wonderfully scary, awful villain.
@@ -1046,7 +1046,7 @@ Totally.
 And this is a top tier, Robert Duvall role,
 
 [00:32:03] Adam:  
-and yeah, Duvall is a national treasure who is sort of like seems to be drifting a little out of public consciousness, but he's super important.
+And yeah, Duvall is a national treasure who is sort of like seems to be drifting a little out of public consciousness, but he's super important.
 
 [00:32:13] Will:  
 Saving my night vision.
@@ -1064,7 +1064,7 @@ Oh, it's a beautiful, beautiful early Duvall film with Tess Harper. I believe hi
 Any other recommendations? I think
 
 [00:33:10] Will:  
-that's it for me.
+That's it for me.
 
 [00:33:12] Adam:  
 No, no, I think that's about it.
@@ -1076,10 +1076,10 @@ I would love to hear from people if they have favorite documentaries or books ab
 Yeah. Well, so then there's all the design guides like the New York City subway, Massimo Vignelli subway design,
 
 [00:33:33] Will:  
-the NASA ones,
+The NASA ones,
 
 [00:33:34] Adam:  
-the bicentennial. I was hanging out with a graphic designer the other day who was asking me, " Do you have this one? Do you have this one? Do you have this one? " All those design guides put. I mean, and the New York City subway is maybe one of the most beautiful examples, but also the London Tube design is a masterpiece, and for different reasons with different executions, all that stuff is really great to dive into.
+The bicentennial. I was hanging out with a graphic designer the other day who was asking me, " Do you have this one? Do you have this one? Do you have this one? " All those design guides put. I mean, and the New York City subway is maybe one of the most beautiful examples, but also the London Tube design is a masterpiece, and for different reasons with different executions, all that stuff is really great to dive into.
 
 [00:33:56] Will:  
 Like, one of the things that I always love is finding out how. Like that, the how of the mechanics of things that you're super familiar, like how things work behind the scenes in ways that you don't usually get exposed to.
@@ -1115,13 +1115,13 @@ Who took a? There was a street, a highway sign that was not as clear as it shoul
 Oh, remember this? Yeah, dividing between like 405 and
 
 [00:35:21] Adam:  
-and the 10 or something.
+And the 10 or something.
 
 [00:35:21] Norm:  
 Yeah,
 
 [00:35:21] Adam:  
-and they
+And they
 
 [00:35:24] Norm:  
 Yeah. Go ahead.
@@ -1133,13 +1133,13 @@ No, go ahead.
 Oh, and then they recreated or built. I guess they hijacked the sign and created clarity in the sign. But
 
 [00:35:33] Will:  
-they built a new version of the sign.
+They built a new version of the sign.
 
 [00:35:34] Adam:  
 They built a new version of the sign to the exact specs of the original, and it stayed up for more than a decade
 
 [00:35:39] Norm:  
-because it worked.
+Because it worked.
 
 [00:35:40] Will:  
 Yeah, because it actually. I think they left it. It was the end of the story, right?
@@ -1148,7 +1148,7 @@ Yeah, because it actually. I think they left it. It was the end of the story, ri
 They did the
 
 [00:35:45] Adam:  
-no. They didn't leave it.
+No. They didn't leave it.
 
 [00:35:46] Norm:  
 They've once it was revealed. The changes they proposed are now in effect.
@@ -1157,10 +1157,10 @@ They've once it was revealed. The changes they proposed are now in effect.
 Okay,
 
 [00:35:46] Norm:  
-but the actual art piece of that the
+But the actual art piece of that the
 
 [00:35:55] Adam:  
-sign was recycled almost immediately. Oh,
+Sign was recycled almost immediately. Oh,
 
 [00:35:57] Norm:  
 That was thrown away and they never found it.
@@ -1169,7 +1169,7 @@ That was thrown away and they never found it.
 Spoiler alert. Yeah, rip. Well, I think that's a very good
 
 [00:36:02] Will:  
-way to leave it. Yeah, so 99% invisible, great podcast. I wish you'd listen to it. The takeaway.
+Way to leave it. Yeah, so 99% invisible, great podcast. I wish you'd listen to it. The takeaway.
 
 [00:36:08] Norm:  
 One last thing: we talked about a Ghost in the Shell. There was a big auction that Propstore did, and we got some pieces from it. They're doing more pieces from that movie in an auction, I believe, January 16. The Thermoptic suit. There's another Thermoptic suit that's going to go up for auction.

@@ -233,10 +233,10 @@ And then we had a delicious dinner at her hotel, and she came and saw the show. 
 Let's see. We had 11 people total over, so I cooked an enormous bird in counter to what Kenji recommends. So I spatchcocked a 24 pound turkey and then deboned the thighs and did the Julia Child slash America's Test Kitchen thing where you stuff the thighs with sage and salt and pepper and then roulade them up and it's an amazing thing because like the breast is perfect when you do it that way but the thigh goes first now at my house which has never happened before like people take these slices of thighs and they're usually gone by the end of the first round which is awesome because they're like inch thick pieces of really moist dark turkey meat with the flavoring and salt and pepper inside it's really good but we ate outside our house was too small for 11 people inside so we got some tables from a place down in the mission by you and went out set up outside and ate in the backyard and it was a beautiful fall day and it was the best Thanksgiving we had in a really long time so it was really exciting
 
 [00:14:58] Adam:  
-lovely
+Lovely
 
 [00:14:58] Will:  
-that's great Norm how was Indiana
+That's great Norm how was Indiana
 
 [00:15:01] Norm:  
 Indiana was cold and awesome, and I love going to Midwest because it really shows me a different part of America and just how spaced everything is, far apart. I love just looking at how big people's front yards can be in cities like that.
@@ -251,7 +251,7 @@ For me, it's that I make mashed potatoes. That's my dish.
 Okay,
 
 [00:15:49] Adam:  
-we have yeah. Julia tends to take on the turkey, but mashed potatoes are. I'm a mashed potato savant. So. I don't have a recipe. I literally use mashed potatoes. I like to use the smaller ones, like small goldens or small reds. I heat them until they're soft enough for me. I mash them up with the skins. I add some milk, some butter, and some salt, and maybe some sour cream, and that's it.
+We have yeah. Julia tends to take on the turkey, but mashed potatoes are. I'm a mashed potato savant. So. I don't have a recipe. I literally use mashed potatoes. I like to use the smaller ones, like small goldens or small reds. I heat them until they're soft enough for me. I mash them up with the skins. I add some milk, some butter, and some salt, and maybe some sour cream, and that's it.
 
 [00:16:18] Will:  
 Interesting.
@@ -281,7 +281,7 @@ One of the great things that I got to do over Thanksgiving is on one of our free
 Oh, yeah.
 
 [00:18:09] Norm:  
-wonderful.
+Wonderful.
 
 [00:18:10] Will:  
 Wonderful.
@@ -347,7 +347,7 @@ Yeah, I know it's ridiculous. We were in a place where there was a Chinese resta
 Oh boy
 
 [00:23:23] Adam:  
-pizza that was we had a General Tso’s pizza and a crab rangoon pizza and they were unbelievably delicious, like ridiculously good. They served mozzarella sticks deep fried in egg roll dough.
+Pizza that was we had a General Tso’s pizza and a crab rangoon pizza and they were unbelievably delicious, like ridiculously good. They served mozzarella sticks deep fried in egg roll dough.
 
 [00:23:42] Will:  
 Wow.

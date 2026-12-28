@@ -101,7 +101,7 @@ The moon landing. And I totally forgot what I was going to say. I had a... I act
 We were talking about sweat.
 
 [00:01:42] Adam:  
-that's how Comic Con is. I was up until 1:30. Yeah.
+That's how Comic Con is. I was up until 1:30. Yeah.
 
 [00:01:46] Norm:  
 Well, it's perfect because Comic Con is an annual get together with friends. Like, yes, there are 100,000 to 200,000 people out there beyond the scope of this hotel room exploring Comic Con, but for us, yeah, we want to see some cool stuff. But for us, it's Really, seeing old friends.
@@ -137,22 +137,22 @@ Because they have every opportunity to not be humble. And they are all very humb
 They are the most humble people
 
 [00:03:09] Simone:  
-humble by choice
+Humble by choice
 
 [00:03:10] Norm:  
-yeah uh huh and they know their importance their place in history
+Yeah uh huh and they know their importance their place in history
 
 [00:03:10] Adam:  
 Yeah
 
 [00:03:10] Norm:  
-yeah yeah they're pushing us forward more so than a lot of people
+Yeah yeah they're pushing us forward more so than a lot of people
 
 [00:03:19] Adam:  
 so every time I get like a text or email from Cady I see a picture of her on the ISS with her hair all does that picture of her in zero G with her hair all out playing the flute ah and Chris Hadfield has obviously did that amazing a Bowie cover from the ISS and he's a huge proponent and encourages all of his fellow astronauts to get together and play music as often as possible
 
 [00:03:44] Norm:  
-not on the ISS but like just,
+Not on the ISS but like just,
 
 [00:03:44] Simone:  
 On Earth?
@@ -164,7 +164,7 @@ On the Earth.
 Yeah.
 
 [00:03:48] Norm:  
-not just at conventions hang out it's like a fraternity
+Not just at conventions hang out it's like a fraternity
 
 [00:03:52] Adam:  
 I think that that's exactly what it is I think that I don't think that Chris is interested in becoming the greatest guitarist in the world I think he's really interested in the personal exploration and the social aspect of music I mean actually haven't spoken to him about it so I'm speaking for him without knowing his stance on it, but given how much I know he values community and working with the people around him, it strikes me that he exhibits that value with the desire to play music with his friends.
@@ -239,7 +239,7 @@ I'm not really. This is not my typical flavor of geek. I appreciate it so much w
 Yeah, yeah,
 
 [00:06:43] Simone:  
-in that way. I mean, it's a lot of cute kids. and you’re like, way to go.
+In that way. I mean, it's a lot of cute kids. and you’re like, way to go.
 
 [00:06:48] Adam:  
 I love the kids in a superhero costume,
@@ -305,10 +305,10 @@ Yeah, we can reveal. I mean, people have already seen.
 I was Wiley Post, the
 
 [00:08:52] Norm:  
-developer
+Developer
 
 [00:08:53] Adam:  
-of the very first spacesuit in 1934. Wiley Post is totally worth looking up. He wore a white eye patch.
+Of the very first spacesuit in 1934. Wiley Post is totally worth looking up. He wore a white eye patch.
 
 [00:08:59] Simone:  
 Oh, really?
@@ -380,7 +380,7 @@ But I was at the prop store of London booth, looking very closely at a full size
 Oh, man.
 
 [00:09:56] Adam:  
-and I made the connection."
+And I made the connection."
 
 [00:10:04] Simone:  
 Yeah.
@@ -392,7 +392,7 @@ There you go. It's a deep cut.
 It's a real deep cut,
 
 [00:10:08] Norm:  
-and I really the thing I hope. That we get out of this is that more people now will be aware of that suit, and so when they go to the Smithsonian, they can see it and appreciate that being the very first.
+And I really the thing I hope. That we get out of this is that more people now will be aware of that suit, and so when they go to the Smithsonian, they can see it and appreciate that being the very first.
 
 [00:10:18] Simone:  
 At the Smithsonian?
@@ -404,25 +404,25 @@ Yeah, at the Smithsonian,
 Oh, wow.
 
 [00:10:19] Adam:  
-and at the Smithsonian, it is in a seated position because the suit was built to fly a plane from, so it was built to only be seated.
+And at the Smithsonian, it is in a seated position because the suit was built to fly a plane from, so it was built to only be seated.
 
 [00:10:27] Simone:  
 Yeah,
 
 [00:10:27] Adam:  
-and there are pictures of him walking out to the plane, and he's walking all hunched over because it wouldn't allow him to stand up. It was a B.F. Goodrich. He convinced B.F. Goodrich. Let's see, Wiley Post was a pilot in 1934. Most of the planes were made of wood, and he flew this wooden plane for a millionaire that he worked for, and surmised he knew everyone knew you couldn't fly above a certain altitude, like you know 20,000 plus feet, because you there's not enough oxygen, you suffocate. And he thought, well, what if I brought my own atmosphere? He thought wooden planes can't be pressurized because they're too weak. But what if I brought my own atmosphere? He got B.F. Goodrich to make him this anthropomorphic rubber bladder. That he encased in fabric material with stitching. What he called a good God, I can't believe I'm forgetting the term. It's basically holding on to the bladder with a net so that it can only expand so much. And then he flew hundreds of miles at like 45,000 feet
+And there are pictures of him walking out to the plane, and he's walking all hunched over because it wouldn't allow him to stand up. It was a B.F. Goodrich. He convinced B.F. Goodrich. Let's see, Wiley Post was a pilot in 1934. Most of the planes were made of wood, and he flew this wooden plane for a millionaire that he worked for, and surmised he knew everyone knew you couldn't fly above a certain altitude, like you know 20,000 plus feet, because you there's not enough oxygen, you suffocate. And he thought, well, what if I brought my own atmosphere? He thought wooden planes can't be pressurized because they're too weak. But what if I brought my own atmosphere? He got B.F. Goodrich to make him this anthropomorphic rubber bladder. That he encased in fabric material with stitching. What he called a good God, I can't believe I'm forgetting the term. It's basically holding on to the bladder with a net so that it can only expand so much. And then he flew hundreds of miles at like 45,000 feet
 
 [00:10:27] Simone:  
 Oh, wow.
 
 [00:10:27] Adam:  
-in this pressurized suit, looking out through this thing,
+In this pressurized suit, looking out through this thing,
 
 [00:10:27] Simone:  
 With a one eye.
 
 [00:10:27] Adam:  
-and he could yeah at a one eye and he could adjust the temperature because he had two air feeds into his helmet, one directly from the outside, so that was kind of cold, and then another that was wrapped around one of the parts of the engine, so he could heat the air with a needle valve.
+And he could yeah at a one eye and he could adjust the temperature because he had two air feeds into his helmet, one directly from the outside, so that was kind of cold, and then another that was wrapped around one of the parts of the engine, so he could heat the air with a needle valve.
 
 [00:10:27] Norm:  
 Wow.
@@ -536,7 +536,7 @@ Wow. The other thing that we, by the time you listen to this, have revealed is a
 Yeah,
 
 [00:14:29] Norm:  
-collaborate with them, and it's an idea that you came up with. I would say not too much far before we left.
+Collaborate with them, and it's an idea that you came up with. I would say not too much far before we left.
 
 [00:15:00] Adam:  
 Well, the idea was we were going to go to Weta. We were going to cover all the different things that Weta does, and they're great at that. But we already did that, so how do we create a framework in which to show what they do without just rehashing what we did before? So I thought, let's make a short movie.
@@ -587,7 +587,7 @@ But and everyone you're talking to is like our son, our stunt our monster. Was p
 Yeah,
 
 [00:17:14] Simone:  
-this makes me so happy and so sad. It's a lot of mixed emotions.
+This makes me so happy and so sad. It's a lot of mixed emotions.
 
 [00:17:19] Norm:  
 And the whole thing was documented.
@@ -668,7 +668,7 @@ Well, so Weta coined the term bigature.
 Bigature
 
 [00:19:04] Adam:  
-for the like the sets they built for Lord of the Rings was like it's a miniature city, but it's 20 feet tall.
+For the like the sets they built for Lord of the Rings was like it's a miniature city, but it's 20 feet tall.
 
 [00:19:10] Simone:  
 Yeah.
@@ -686,7 +686,7 @@ You brought one of my favorite pop culture sculptors to the party last night, Ja
 Jason Freeny. Yes. Yes. He's here from New York, working with Fye, doing his anatomical sculpts, and he does the
 
 [00:19:38] Adam:  
-toys where half the toy, where you can see the skeleton of the toy. That's his stuff. And I've been a huge fan for years, so it was great to sit and gush over his work.
+Toys where half the toy, where you can see the skeleton of the toy. That's his stuff. And I've been a huge fan for years, so it was great to sit and gush over his work.
 
 [00:19:46] Simone:  
 Yeah.
@@ -698,7 +698,7 @@ And then tomorrow, gosh, this will be in the past for everyone. We're doing an u
 Yes,
 
 [00:19:55] Norm:  
-and I caught glimpses. People who followed our friends Tom Spina and Fon Davis and Michael McMaster on Instagram.
+And I caught glimpses. People who followed our friends Tom Spina and Fon Davis and Michael McMaster on Instagram.
 
 [00:20:01] Adam:  
 I did a tiny contribution to Fon Davis's ship.
@@ -710,7 +710,7 @@ The theme for this year is Star Wars, and they're building half dozen, basically
 Yeah,
 
 [00:20:03] Norm:  
-they are magnificent. What I've seen so far,
+They are magnificent. What I've seen so far,
 
 [00:20:18] Adam:  
 It's really cool.
@@ -737,7 +737,7 @@ Good.
 I mean, I'm just excited, like having spent one and a half months at home and moping and just being out, feeling some sort of normalcy. Not that Comic Con is normalcy, but just I don't know,
 
 [00:20:49] Adam:  
-hanging out with your friends.
+Hanging out with your friends.
 
 [00:20:50] Simone:  
 Hanging out with your friends, yeah. So that's the main plan. I mean, I'm not. I'm not. Doing anything in particular?
@@ -749,7 +749,7 @@ Awesome,
 Yeah, because we don't see you enough in San Francisco, so let's go travel to one of the craziest events in the world to hang out here
 
 [00:21:02] Adam:  
-to catch up.
+To catch up.
 
 [00:21:03] Norm:  
 Yeah,
@@ -794,7 +794,7 @@ Simone. It's so great to see you.
 It's
 
 [00:21:40] Adam:  
-welcome back.
+Welcome back.
 
 [00:21:40] Simone:  
 Great to see me too.

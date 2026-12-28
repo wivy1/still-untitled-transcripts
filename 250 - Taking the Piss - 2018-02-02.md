@@ -47,7 +47,7 @@ Uninterrupted podcast flow. Although time shifted.
 Yes, a little bit time shifted. We're
 
 [00:00:24] Adam:  
-speaking of. I'm time shifted.
+Speaking of. I'm time shifted.
 
 [00:00:24] Norm:  
 Yeah.
@@ -65,7 +65,7 @@ When we left you last, when Will left you last, you had not even been to New Zea
 You guys were still American,
 
 [00:00:37] Norm:  
-and when I left you last, you were still Kiwi. Right?
+And when I left you last, you were still Kiwi. Right?
 
 [00:00:41] Adam:  
 Yeah, yeah, yeah. So we spent what 12 days in New Zealand and then 10 days in Australia.
@@ -125,7 +125,7 @@ Right, we often think of you as
 God and we and
 
 [00:02:31] Will:  
-lazy Adam Savage.
+Lazy Adam Savage.
 
 [00:02:32] Norm:  
 And we have it's a trickle down effect because we feel lazy around you, and when you feel lazy around Richard Taylor, yeah, I don't even know what to do.
@@ -185,7 +185,7 @@ Yeah. And I know everyone says like the extendeds are four hours long. They're n
 Three and a half hours.
 
 [00:04:31] Norm:  
-if you school, yeah, they're like just over three because there's actually 20 minutes at the extra credits sequence. The Lord of the Rings fan club gets put in there, so they're only about a little over three three and a half.
+If you school, yeah, they're like just over three because there's actually 20 minutes at the extra credits sequence. The Lord of the Rings fan club gets put in there, so they're only about a little over three three and a half.
 
 [00:04:49] Will:  
 And so one of the things that Gina and I were talking about the other day because we were looking for a movie to watch and it was maybe 9:30. We're like, I don't want to watch anything that's more than two hours because you know we want to get in bed by midnight. And like Thor Ragnarok is two hours and 30 minutes, right?
@@ -200,7 +200,7 @@ Spider Man was more than two hours.
 Yeah, a lot of
 
 [00:05:06] Will:  
-all of these big. Even the big action movies that traditionally would be like an hour and 45 minutes are now pushing two hours and 30 minutes. So, like three hours for a movie doesn't seem that long anymore compared to what it was.
+All of these big. Even the big action movies that traditionally would be like an hour and 45 minutes are now pushing two hours and 30 minutes. So, like three hours for a movie doesn't seem that long anymore compared to what it was.
 
 [00:05:17] Adam:  
 It's true. The water level is rising on that front.
@@ -215,7 +215,7 @@ Where's Tom Bombadil?
 We also got to fly in some World War One airplanes. Yeah,
 
 [00:05:42] Will:  
-that seems exciting, and maybe so. Like Snoopy with the helmet and the goggles and the whole thing.
+That seems exciting, and maybe so. Like Snoopy with the helmet and the goggles and the whole thing.
 
 [00:05:48] Adam:  
 Pretty much exactly. They had a soft Sopwith Camel. We didn't fly in that one. We flew around the wilds of New Zealand, and in one of the airplanes, Peter has an airplane factory that makes
@@ -230,7 +230,7 @@ World War One airplanes. We got to experience after we were up a triplane. Fokke
 Oh, wow.
 
 [00:06:11] Adam:  
-and see some of the aerobatics that a Fokker can do, which is intense.
+And see some of the aerobatics that a Fokker can do, which is intense.
 
 [00:06:16] Will:  
 How fast do these planes go?
@@ -242,7 +242,7 @@ Not very. No.
 No. I mean, they can because some of these surveillance planes would have flown very high. But what we were doing was relatively low,
 
 [00:06:26] Will:  
-like 100 miles an hour.
+Like 100 miles an hour.
 
 [00:06:27] Norm:  
 No, not even.
@@ -299,16 +299,16 @@ It gave us the tiniest glimpse of, as a director, as he is a director,
 Yeah.
 
 [00:07:55] Norm:  
-how familiar he is and how passionate he can be about footage, and so you hear stories about you know making of Lord of the Rings and making of the Hobbit, where they would go and watch their dailies. This was the tiniest glimpse of that. So with him and an iPad,
+How familiar he is and how passionate he can be about footage, and so you hear stories about you know making of Lord of the Rings and making of the Hobbit, where they would go and watch their dailies. This was the tiniest glimpse of that. So with him and an iPad,
 
 [00:08:08] Adam:  
 he had an iPad full of like 70 hours of this converted footage that he's working on for this doco, and he's showing it to us. And it's all all these folders. It's like dead soldiers or you know
 
 [00:08:18] Norm:  
-tanks and airplanes and
+Tanks and airplanes and
 
 [00:08:20] Adam:  
-cavalry or whichever. And you are watching this, and he'll it's been two hours looking at this footage, and he'll scroll and he'll go oh oh oh oh here. He'll show this like sub menu. He'll go and this one a crow lands on one of the bodies. Watch this, and wow, like every piece has this granular like bit in his brain that he has logged, and that was astounding.
+Cavalry or whichever. And you are watching this, and he'll it's been two hours looking at this footage, and he'll scroll and he'll go oh oh oh oh here. He'll show this like sub menu. He'll go and this one a crow lands on one of the bodies. Watch this, and wow, like every piece has this granular like bit in his brain that he has logged, and that was astounding.
 
 [00:08:43] Will:  
 So he's watching thousands of hours of footage, and he's like making lists of lists.
@@ -332,7 +332,7 @@ I mean, it's such a prodigious brain, and to get to spend. We actually, we visit
 Yeah,
 
 [00:09:38] Adam:  
-and so you get to hear stories from the local crew. Oh, we spent five days here. Oh, you know the Helms Deep. What a terrible, what an exhausting shoot of nights in the rain, in costume, in armor. You get all these wonderful elaborations of how much history.
+And so you get to hear stories from the local crew. Oh, we spent five days here. Oh, you know the Helms Deep. What a terrible, what an exhausting shoot of nights in the rain, in costume, in armor. You get all these wonderful elaborations of how much history.
 
 [00:09:54] Norm:  
 And I do want to clarify that it's not like the dead bodies, like and and the the grotesqueness of war, which he's documenting. So much of this footage that the BBC had shot was film. It's all film footage, of course.
@@ -341,13 +341,13 @@ And I do want to clarify that it's not like the dead bodies, like and and the th
 Right
 
 [00:09:54] Norm:  
-of the soldiers
+Of the soldiers
 
 [00:10:08] Adam:  
-inspections
+Inspections
 
 [00:10:09] Norm:  
-and what they were doing. Like it was documenting the faces of the people for their families.
+And what they were doing. Like it was documenting the faces of the people for their families.
 
 [00:10:14] Adam:  
 Yeah.
@@ -362,7 +362,7 @@ Yeah.
 And then send it home, and people would watch them in their theaters,
 
 [00:10:22] Adam:  
-local cinema theaters.
+Local cinema theaters.
 
 [00:10:23] Will:  
 Yeah.
@@ -371,7 +371,7 @@ Yeah.
 Find the faces of their relatives or their loved ones,
 
 [00:10:26] Adam:  
-and the degree to which the special sauce that Weta Digital is bringing to this scanned footage is it's shocking. They're fixing all sorts of issues with it. I don't want to get too much into the technical details because it's pretty mind blowing. But it was astounding, and you're witnessing this footage in a completely new way.
+And the degree to which the special sauce that Weta Digital is bringing to this scanned footage is it's shocking. They're fixing all sorts of issues with it. I don't want to get too much into the technical details because it's pretty mind blowing. But it was astounding, and you're witnessing this footage in a completely new way.
 
 [00:10:49] Norm:  
 Yeah.
@@ -434,7 +434,7 @@ Larger than life.
 Larger than life. It is a completely other, nearly cinematic kind of experience. It's incredible,
 
 [00:12:04] Norm:  
-fascinating. And we got to meet some great artists. I don't think we mentioned, but we met a new artist friend of ours, Gino Acevedo, who works at Weta Digital. And worked on many projects here in the states in L.A.
+Fascinating. And we got to meet some great artists. I don't think we mentioned, but we met a new artist friend of ours, Gino Acevedo, who works at Weta Digital. And worked on many projects here in the states in L.A.
 
 [00:12:15] Adam:  
 Gino has an enviable. Man cave,
@@ -443,7 +443,7 @@ Gino has an enviable. Man cave,
 Yeah,
 
 [00:12:15] Adam:  
-okay, full of some incredible stuff. I mean, I walked in. He's got a photo wall, and I saw some photos of some films he's obsessed with, and I realized I have never seen these behind the scenes shots before. And he's like, " Yeah, I mean," and we both. He told me where he got them. I knew that person. I mean, it was like this very small, rarified world that he collects in. And man, his collection is incredible.
+Okay, full of some incredible stuff. I mean, I walked in. He's got a photo wall, and I saw some photos of some films he's obsessed with, and I realized I have never seen these behind the scenes shots before. And he's like, " Yeah, I mean," and we both. He told me where he got them. I knew that person. I mean, it was like this very small, rarified world that he collects in. And man, his collection is incredible.
 
 [00:12:41] Will:  
 That's fascinating.
@@ -464,13 +464,13 @@ Brain candy tour of Sydney, Adelaide, Perth, Melbourne, and Brisbane. Here's a f
 Right
 
 [00:13:18] Adam:  
-now, that's Australians don't like that joke.
+Now, that's Australians don't like that joke.
 
 [00:13:22] Norm:  
 No,
 
 [00:13:23] Adam:  
-but they also don't like an American taking the piss out of them. So I noticed some Australians hiding the fact that they didn't like that joke because they didn't want to let me know that I'd gotten to them. Which I found endlessly having had the piss taken out of me by countless number of Aussies. I found it very enjoyable to return the favor.
+But they also don't like an American taking the piss out of them. So I noticed some Australians hiding the fact that they didn't like that joke because they didn't want to let me know that I'd gotten to them. Which I found endlessly having had the piss taken out of me by countless number of Aussies. I found it very enjoyable to return the favor.
 
 [00:13:39] Will:  
 Because Beyond the company that ran MythBusters that produced MythBusters is Australian company.
@@ -491,13 +491,13 @@ Oh, I saw some photos on Facebook. So this is the Walking with Dinosaurs people.
 Yeah,
 
 [00:14:19] Norm:  
-they do a stage show.
+They do a stage show.
 
 [00:14:21] Adam:  
 Oh, oh,
 
 [00:14:21] Norm:  
-with Life-sized dinosaurs puppeted with people inside.
+With Life-sized dinosaurs puppeted with people inside.
 
 [00:14:25] Adam:  
 Incredible technology!
@@ -506,7 +506,7 @@ Incredible technology!
 Wow,
 
 [00:14:25] Adam:  
-absolutely beautiful. Creature Technologies is the name of the shop, and their creative director invited me, reached out to me through Tested, I think, and invited me to come by their shop in Melbourne. And holy hell, these guys are doing! They have with the smallest amount of stage trickery, they've built effectively full-size walking T-Rexes that can walk around an open space.
+Absolutely beautiful. Creature Technologies is the name of the shop, and their creative director invited me, reached out to me through Tested, I think, and invited me to come by their shop in Melbourne. And holy hell, these guys are doing! They have with the smallest amount of stage trickery, they've built effectively full-size walking T-Rexes that can walk around an open space.
 
 [00:14:53] Will:  
 How many people puppet those?
@@ -545,13 +545,13 @@ Wow.
 Um,
 
 [00:15:44] Norm:  
-did you get to see the King Kong?
+Did you get to see the King Kong?
 
 [00:15:46] Adam:  
 I got to see the King Kong. They're doing stuff with muscles where they're able to actually replicate the musculature underneath the skin on these puppets and keep them super lightweight. There were some innovations here that I had never imagined in keeping these things both lightweight and hyper realistic and also reparable because these are these aren't one time use for film
 
 [00:16:09] Will:  
-props. Yeah,
+Props. Yeah,
 
 [00:16:10] Adam:  
 these are these are theme park dinosaurs that have to be able to survive years of the most horrifying abuse from the sun and the rain and the people and yeah.
@@ -602,16 +602,16 @@ Wait, what?
 That he had done with the graphics
 
 [00:17:58] Norm:  
-blister pack,
+Blister pack,
 
 [00:17:58] Adam:  
-like
+Like
 
 [00:18:00] Will:  
-like Kenner Star Wars scale,
+Like Kenner Star Wars scale,
 
 [00:18:02] Adam:  
-except instead of the Kenner logo, he turned the Kenner logo into a tested logo.
+Except instead of the Kenner logo, he turned the Kenner logo into a tested logo.
 
 [00:18:05] Will:  
 Oh my god!
@@ -701,13 +701,13 @@ And I called my GP and he was like, Oh yeah, that's a really good idea. You shou
 Wow, Not bad.
 
 [00:20:55] Will:  
-which was beats the six days that everybody else is getting.
+Which was beats the six days that everybody else is getting.
 
 [00:20:55] Adam:  
 Yeah,
 
 [00:20:55] Will:  
-so highly recommend. But also, I was vaccinated, so you know that a long time ago. I went to Ord Camp again, which
+So highly recommend. But also, I was vaccinated, so you know that a long time ago. I went to Ord Camp again, which
 
 [00:20:55] Norm:  
 Chicago.
@@ -734,7 +734,7 @@ You learned about the controversies with beekeeping or fake honey.
 No,
 
 [00:22:38] Norm:  
-that's in the Anthony Bourdain documentary, The Rotten. It's the first episode. I'd recommend it.
+That's in the Anthony Bourdain documentary, The Rotten. It's the first episode. I'd recommend it.
 
 [00:22:42] Will:  
 Oh well, so the person who Janet Kinsman, who I think does Doodle Booth too, and has been at PAX and stuff like that, but she is a beekeeper. She does Bike a Bee in Chicago, and like they are the people you call in Chicago if you would like if you have bees where you don't want bees, yeah, and they will come take the bees away and put them in a home where they can produce honey. And she does hyper local honey. So normally you get honey and you kind of blend it with all the places, but Chicago, each of the neighborhoods has unique foliage. So some of the honeys from like one neighborhood are more astringent because they have a lot of like lingonberries and stuff like that. That may not be right, but they have the flowers that the bees eat there give the Really, really, super distinct flavor. It's really neat. I learned how to puppet.
@@ -758,7 +758,7 @@ Yeah. And it's very fun to hear Muppeteers joke about each other's different pro
 Oh yeah,
 
 [00:24:36] Adam:  
-and they all know each other's style very uniquely. It's very interesting.
+And they all know each other's style very uniquely. It's very interesting.
 
 [00:24:49] Will:  
 Well, one of the things so there was a Q and A along with the session. Like basically people are asking questions. We talk about like Caroll Spinney and how Caroll Spinney does Big Bird. Yeah. And what like that he's still doing TV puppetry because he's looking at a monitor down on his chest, which is incredible.
@@ -812,7 +812,7 @@ I you I actually got a lot of flight across the ocean. A lot of sleep across the
 Do you do the old yeah yeah
 
 [00:26:51] Adam:  
-sitting in the comfy seat.
+Sitting in the comfy seat.
 
 [00:26:52] Will:  
 Yeah, well, no, I know that, but the
@@ -836,7 +836,7 @@ Get that on the way to Dubai.
 Okay,
 
 [00:27:02] Adam:  
-not not but Air New Zealand, without a doubt, full stop. My favorite airline. They have like hundreds and hundreds of movies. Last time I flew them, not this time, but last time they had a category of movies. That Bill Murray's in, that was like one of the choices you could make.
+Not not but Air New Zealand, without a doubt, full stop. My favorite airline. They have like hundreds and hundreds of movies. Last time I flew them, not this time, but last time they had a category of movies. That Bill Murray's in, that was like one of the choices you could make.
 
 [00:27:19] Will:  
 I can't imagine a better cat. Did they have quick change? That's the one you know, the deep cut, I guess.
@@ -923,7 +923,7 @@ Woo hoo!
 And
 
 [00:29:12] Will:  
-you have a new series with Ariel.
+You have a new series with Ariel.
 
 [00:29:14] Norm:  
 Yes, yes. We also have a second episode of our show called Offworld, and it's just a show about geeking about old space movies and the intersections with science and pop culture. And we've shot like four of those already, so those will be rolling out over the next couple weeks.

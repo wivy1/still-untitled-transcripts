@@ -71,7 +71,7 @@ She was very excited.
 It was a great show. Yeah, they're really Josh is so funny, and that's I mean he's like I hate just I mean he's the coyote trickster of Hollywood, so he really is the kind of prankster. Like, but when I came in when I started doing the Thrilling Adventure Hour, which he is also a part, someone pulled me aside and gently warned me, like he hasn't been doing this lately, but sometimes he just does this thing where he takes all of your script pages and shuffles them around, and you don't know it until you're on stage. And that's for those of you who don't know, yeah, Thrilling Adventure Hour is predicated on we only read from a script. There's very little, if any, improvising. Other than if someone flubs something, yeah, which then maybe you've sort of opened the door slightly, but nobody just like goes off book and starts razzing around as a so that put the fear of God in me. I was like,
 
 [00:04:51] Adam:  
-and I mean those. Yeah, the he's he. I've met him backstage at Thrilling Adventure, and I mean that backstage I find incredibly intimidating.
+And I mean those. Yeah, the he's he. I've met him backstage at Thrilling Adventure, and I mean that backstage I find incredibly intimidating.
 
 [00:04:59] Janet Varney:  
 Oh, do you?
@@ -116,10 +116,10 @@ But I mean, at least try to go the Holiday Inn in Santa Fe, right, guys? Come on
 The Amarillo one,
 
 [00:06:27] Janet Varney:  
-the Taos, the artisanal Holiday Inn in Taos, New Mexico,
+The Taos, the artisanal Holiday Inn in Taos, New Mexico,
 
 [00:06:31] Adam:  
-or Sedona.
+Or Sedona.
 
 [00:06:32] Will:  
 Well, the Laugh Factory in Amarillo is really it's a the special the it's a great place. It's amazing. I mean,
@@ -146,7 +146,7 @@ It's one of the reasons this place is kind of such a mess because I had a few pe
 Yeah,
 
 [00:08:43] Adam:  
-it’s really gratifying.
+It’s really gratifying.
 
 [00:08:57] Will:  
 It's like camp.
@@ -161,10 +161,10 @@ Right. It's like summer camp.
 Yeah, that's what I think. Fred Armisen said that, and boy, we have. He said that on the record in an interview, and we have just we trot that quote out
 
 [00:09:08] Will:  
-on the poster
+On the poster
 
 [00:09:09] Janet Varney:  
-as much as we possibly can because it does feel accurate. And also if I may, sir, you also belong to this wonderful like this sort of collective is also a bunch of nerds who nerd out on each other, and you know that there are people that you are like I can't believe so and so likes me, but they do for you know because they love what you do, and yes, it is you know a little off to the side of what someone who does standup does, but I think it works in your favor.
+As much as we possibly can because it does feel accurate. And also if I may, sir, you also belong to this wonderful like this sort of collective is also a bunch of nerds who nerd out on each other, and you know that there are people that you are like I can't believe so and so likes me, but they do for you know because they love what you do, and yes, it is you know a little off to the side of what someone who does standup does, but I think it works in your favor.
 
 [00:09:37] Adam:  
 It totally does.
@@ -179,7 +179,7 @@ No, I loved all the weird. I have my image of sketchfest over the last half doze
 Uh-huh.
 
 [00:09:37] Adam:  
-holding court throughout the evening.
+Holding court throughout the evening.
 
 [00:09:37] Janet Varney:  
 Yeah.
@@ -227,7 +227,7 @@ It was
 Somber, to say the least?
 
 [00:10:25] Adam:  
-it was somber. It is the only week in my Twitter history I lost followers.
+It was somber. It is the only week in my Twitter history I lost followers.
 
 [00:10:25] Janet Varney:  
 Oh, Did you?
@@ -239,7 +239,7 @@ I mean, net loss of. Um, well, look, fist bump to be sure. If, but I, I look, I,
 Yeah,
 
 [00:11:09] Will:  
-a bunch of my Chicago like tech community friends who worked on the first campaign and like built the infrastructure that helped get him elected were there and were posting stuff and it was just like yeah, it was amazing.
+A bunch of my Chicago like tech community friends who worked on the first campaign and like built the infrastructure that helped get him elected were there and were posting stuff and it was just like yeah, it was amazing.
 
 [00:11:22] Adam:  
 It was there, and the point at which he started to choke up about Michelle, and he it was the most minor tick possible, but in the room it felt like the Titanic hit an iceberg.
@@ -296,7 +296,7 @@ We had to. We have a two nights a week that we talk about that, and the rest of 
 It really is. Yeah. Yeah. It's on MythBusters about five or six years ago, and I've talked about this on the podcast. I went through this whole program of stress reduction. I stopped drinking because just it's hard to drink when you're older. It's
 
 [00:13:25] Will:  
-hard. It's hard work.
+Hard. It's hard work.
 
 [00:13:25] Janet Varney:  
 Yeah. I can't. I don't.
@@ -329,7 +329,7 @@ And so I just and then and I had a few meetings with them and I kept sort of say
 Ariana.
 
 [00:15:36] Janet Varney:  
-we have the chance to do this thing. Yeah, we have the chance to do this thing that's never been done before. We're gonna have people. And so for the sort of beta phase, it was like that. Was like I would read. In the morning we would be in a bullpen, and I would read stories on. HuffPo and go. I want to know more about that. Can we get this guy, that girl, and that mom, and that senator who all had a point of view about this who never spoke, and get them all in this sort of Google Hangout together?
+We have the chance to do this thing. Yeah, we have the chance to do this thing that's never been done before. We're gonna have people. And so for the sort of beta phase, it was like that. Was like I would read. In the morning we would be in a bullpen, and I would read stories on. HuffPo and go. I want to know more about that. Can we get this guy, that girl, and that mom, and that senator who all had a point of view about this who never spoke, and get them all in this sort of Google Hangout together?
 
 [00:15:37] Adam:  
 That’s fun.
@@ -341,7 +341,7 @@ And it worked. I mean, it was astonishing. We people were having conversations t
 Right.
 
 [00:15:37] Janet Varney:  
-without crying.
+Without crying.
 
 [00:15:37] Adam:  
 Right.
@@ -389,16 +389,16 @@ And by the way, let's just state for the record that the argument politics isn't
 Ah, no, it's not
 
 [00:18:18] Adam:  
-the rest of time.
+The rest of time.
 
 [00:18:19] Janet Varney:  
 That's correct. That's correct. And that's - I mean - that's the experience. That's because I had nothing to do with that. I mean, when I started to hear rumblings about it, I just thought I - I was like, I can't. I don't. I go out of my way to not have to hear certain names because I - I just don't care, and I don't. It doesn't feel like it affects me. There, as a - you know - I don't. The Apprentice doesn't mean anything to me. I don't care. I don't. I also don't. I kind of know what one of the Kardashians looks like, but I don't. I honestly, because just by virtue of like I am in the checkout lane again, and here it is, but I just. I could that was on a very sort of cellular, but also like it's this is not the most important part level, but that was the most baffling part of it was, I'm just hearing this name all the time now in a way that
 
 [00:19:15] Will:  
-most said word on media
+Most said word on media
 
 [00:19:17] Janet Varney:  
-and so on some level and I do I feel the same way. I'm more interested in connecting with and understanding this the way this all went down and really getting a sense of like oh these are all the reasons why this happened, much more so than just you know pooping on people who felt that way. I totally get that I live in a bubble and I totally get that there's a lot of rhetoric that went out about you know Hillary that seemed right and maybe I'm wrong and you know the people that believe that are right. I don't I guess I don't know. I wasn't there you know
+And so on some level and I do I feel the same way. I'm more interested in connecting with and understanding this the way this all went down and really getting a sense of like oh these are all the reasons why this happened, much more so than just you know pooping on people who felt that way. I totally get that I live in a bubble and I totally get that there's a lot of rhetoric that went out about you know Hillary that seemed right and maybe I'm wrong and you know the people that believe that are right. I don't I guess I don't know. I wasn't there you know
 
 [00:19:17] Adam:  
 Right.
@@ -410,7 +410,7 @@ But ultimately it for me was like someone said Kim Kardashian was running for pr
 And aspirational zeitgeist.
 
 [00:20:10] Janet Varney:  
-some way that is you know that is astonishing to me, but doesn't affect me or isn't part of my world.
+Some way that is you know that is astonishing to me, but doesn't affect me or isn't part of my world.
 
 [00:20:10] Adam:  
 Yeah.
@@ -422,10 +422,10 @@ And it just all rushed over, but it was as absurd to me as if it were her. I wou
 that coming year. Shit’s weird, yo. Yeah. Well, the so the whole thing, the thing to me about it is that there's a Neil Postman book called " Amusing Ourselves to Death" that's basically about the rise of trivia and how the human brain is unable to differentiate things that are important. Like immediately in a kind of five five core needs you know the hierarchy of needs versus being presented constantly with these things that that aren't important and that feel important because they're just repeated over and over and over again and figuring out how to manage that kind of information overload which is I think he wrote that in like 1980 or 1985
 
 [00:20:46] Janet Varney:  
-crazy
+Crazy
 
 [00:20:46] Will:  
-and like presenting that with the world of today where you can have a phone that updates you every time somebody says something every time somebody writes a story about a thing where you're just constantly inundated with what seems like awful awful too terrible too apocalyptic news it's figuring out how to manage that is is hard and I don't think there's anything wrong with just saying no I'm gonna be over here
+And like presenting that with the world of today where you can have a phone that updates you every time somebody says something every time somebody writes a story about a thing where you're just constantly inundated with what seems like awful awful too terrible too apocalyptic news it's figuring out how to manage that is is hard and I don't think there's anything wrong with just saying no I'm gonna be over here
 
 [00:21:48] Adam:  
 Well and I want to I'm gonna be over here isn't I've got my head in the sand it is oh and because I've confronted this too. I have my zone that I'm in. I'm I have a mission. I want to normalize making. I want every kid in the world to be building shit because I love that. Yeah. And so that's the zone I'm going to concentrate on.
@@ -461,7 +461,7 @@ Oh, well.
 For me, it was about ooh bright colors, which some things never change. I realize right now as I was looking at my watch, it's basically the Swatch of today, except this may or may not have like information on the tides. I've never surfed a day in my life,
 
 [00:23:09] Will:  
-but it's a good color.
+But it's a good color.
 
 [00:23:09] Janet Varney:  
 But I like red and blue to get. I like red and blue.
@@ -500,13 +500,13 @@ Well, that's what I. I mean, that's a lot of the other kind of rumblings among f
 No, this is this
 
 [00:24:41] Janet Varney:  
-is that's what people are starting to say
+Is that's what people are starting to say
 
 [00:24:43] Will:  
-right now when he says no, it's gonna be insurance for everybody. And
+Right now when he says no, it's gonna be insurance for everybody. And
 
 [00:24:46] Janet Varney:  
-like, how do I exactly? You sort of go, I don't know what how to feel about that. Right. Like, I kind of want to hate it. Because I don't want anything good to happen. I certainly we don't want to give credit to somebody that we.
+Like, how do I exactly? You sort of go, I don't know what how to feel about that. Right. Like, I kind of want to hate it. Because I don't want anything good to happen. I certainly we don't want to give credit to somebody that we.
 
 [00:24:58] Adam:  
 Well, and we're in the zone where you know we keep seeing the headlines like, well, the CIA, blah blah blah, and Donald Trump says that's all bullshit, and everyone's rallying, and then Glenn Greenwald shows up and is like let's all remember it's the CIA don't take anything they're saying on face value.
@@ -566,7 +566,7 @@ But we’ve talked about this before because I feel like you know the last time 
 Yeah, that was crazy.
 
 [00:26:27] Janet Varney:  
-were just sort of puddle jumping from all these different reasons, including getting to see family, but also doing a bunch of work stuff. And there is that sort of new parent thing that happens where you are like, this is how it is right now, and this is like there is some sort of weird thing that clicks into place where I am powering through it, but like when I am home and not in that space, I look at that guy and go, " Who's that guy?
+Were just sort of puddle jumping from all these different reasons, including getting to see family, but also doing a bunch of work stuff. And there is that sort of new parent thing that happens where you are like, this is how it is right now, and this is like there is some sort of weird thing that clicks into place where I am powering through it, but like when I am home and not in that space, I look at that guy and go, " Who's that guy?
 
 [00:26:48] Adam:  
 Right? What are you doing?
@@ -593,7 +593,7 @@ Wisconsin.
 Wisconsin. Wisconsin. Yeah. Put the con in Wisconsin. I thought I was going to Madison for a comic con. I was so excited because I'd heard so many great things about Madison and the school and people and funny and I it turned out that I was at Wisconsin Dell. I think is what's called. Is
 
 [00:27:36] Will:  
-that a different school?
+That a different school?
 
 [00:27:36] Janet Varney:  
 It's like not a school. It is like an hour outside of Madison, and it is for those of you who live in the north, absolutely, you know what this is, but it's just sort of like. The Vegas of indoor water parks.
@@ -602,7 +602,7 @@ It's like not a school. It is like an hour outside of Madison, and it is for tho
 Oh, nice! That sounds great. Yeah. Why would you not want that, Wisconsin? I mean,
 
 [00:27:55] Janet Varney:  
-but so it sort of has this, like the hotel that I was staying. But I it just was the opposite of what I thought. Oh, I'm going to get all this great kind of great mat. No, it was I was it was cold. I was inside. It's everything smelled like chlorine because there's nowhere for that smell to go. And it was very surreal in that I came in like dusting snow off my shoes and like two screaming children in bathing suits ran past me right as I walked in. I was like, this is weird.
+But so it sort of has this, like the hotel that I was staying. But I it just was the opposite of what I thought. Oh, I'm going to get all this great kind of great mat. No, it was I was it was cold. I was inside. It's everything smelled like chlorine because there's nowhere for that smell to go. And it was very surreal in that I came in like dusting snow off my shoes and like two screaming children in bathing suits ran past me right as I walked in. I was like, this is weird.
 
 [00:28:25] Will:  
 It's like going to the circus circus for the first time.
@@ -620,7 +620,7 @@ It's weird when you feel out of place wearing winter clothes in the middle of wi
 It’s not quite tasteful or a little bit off the mark.
 
 [00:28:49] Janet Varney:  
-pictures of beautiful Africans and their beads and stuff. But it was, yeah, it was just very surreal.
+Pictures of beautiful Africans and their beads and stuff. But it was, yeah, it was just very surreal.
 
 [00:28:55] Adam:  
 I love it when you go to a hotel like that, and that smell of chlorine is burning the back of your nose.
@@ -638,7 +638,7 @@ They can't smell it anymore.
 That whole part of
 
 [00:29:19] Will:  
-chlorine receptors are just burned out. Yeah.
+Chlorine receptors are just burned out. Yeah.
 
 [00:29:21] Janet Varney:  
 What are smells like, Adam? That’s what that person was.
@@ -806,7 +806,7 @@ Michael Sheen remains an unclassifiable actor. Like he's like, I'm gonna go play
 Yeah, and
 
 [00:32:52] Janet Varney:  
-also like not. I don't know, but part of what makes that amazing is that he, at first glance, you just would think he's unremarkable on some level. Like he is sort of the everyman guy. It's not like you're talking about somebody who's you know whatever the male version of Angelina Jolie is, where you're like, oh, you're remarkable just to look at.
+Also like not. I don't know, but part of what makes that amazing is that he, at first glance, you just would think he's unremarkable on some level. Like he is sort of the everyman guy. It's not like you're talking about somebody who's you know whatever the male version of Angelina Jolie is, where you're like, oh, you're remarkable just to look at.
 
 [00:32:52] Unknown speaker:  
 Right. Yes.

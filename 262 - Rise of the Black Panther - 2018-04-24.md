@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 I'm Adam,
 
 [00:00:33] Norm:  
-and our special guest today is
+And our special guest today is
 
 [00:00:36] Evan:  
 Evan Narcisse.
@@ -65,7 +65,7 @@ And you. It must be incredible. You're a fan of the franchise, but to go in and 
 Yeah.
 
 [00:02:05] Adam:  
-come up with stuff deep in its history - that's that will grid onto what's already happened.
+Come up with stuff deep in its history - that's that will grid onto what's already happened.
 
 [00:02:11] Evan:  
 So yeah, and it's part of how this happened is I'm a critic, right? And part of this, how this happened, is I'm friends with Ta-Nehisi Coates, and his editor. After I interviewed Ta-Nehisi, his editor was like, " Hey, Evan really seems to know his Black Panther lore. Do you think he'd be interested in writing a project for us?" And so we had some initial talks. And the reason this is all happening is because you know the criticism is what gave me the knowledge base and the kind of understanding mechanically of how comics work. And I'm still learning a lot as I go, but it's weird to like make that transition and you know contribute to the lore. One of the whole reason I mentioned being a critic is. What I love about these long-lived legacy superhero characters now is, I feel like the only game in town in terms of approaching them is you have to embrace the multivalence of their existences, right? So one of my favorite titles right now is Tom King's Batman because you know he's pulling in stuff from like the '60s. I can the small example is what he's done with Kite Man, and Kite Man was like a throwaway joke character like the 1950s, right? Back when they did villain of the month stuff, right? He starts using him. He shows up for like the first year of his Batman run. Kite Man would get on his huge hang glider, crash into somebody's like room at a fancy dinner party, snatch some jewels, go out another window, and say, " Kite Man, hell yeah!" And people are like, " What is he doing?" And so he gives you a year of that, but then he does a flashback storyline, the War of Jokes and Riddles, that had the Joker and Riddler fighting each other, and. Then he shows you, oh, he had a son who had cancer, and they used to fly kites together, and he died as a result of the machinations of the Riddler. So embracing the layers nature of the medium is something that I always responded positively as a critic, and now I get to do it as a creator. So the year one thing, like you mentioned, is like, I knew this story hadn't been told. I knew that the story of T'Challa introducing Wakanda to the world in the comics had never been told, and so I felt that was my opportunity. Ironically enough, the movie is very much concerned with the same thing, and I always say that notionally we share this we share the same space, but I get to use all the toys. So, in issue two of the series, I get to have Namor show up. I get to have Bucky show up in issue three.
@@ -104,7 +104,7 @@ We know when people are not being substantive, right? So it is a weird place to 
 Give speeches, yeah,
 
 [00:08:51] Evan:  
-right, right. And I feel like I've got to be true to my understanding of the character in that way and also I feel like you know, this is part. This is a project that is kind of intentionally geared towards people who might have never. Read this character in comics before. Who might have seen the movie? I was like, " Hey, I wonder what else is out there." And you know, that that kind of requires me to make sure that people are understanding each issue on its own strength without having read you know 40 years of comics before it. But I also want the people who've read 40 years of comics to enjoy it. And one of the great things about the feedback I've been getting is people like, " I see what you are doing there. You did that thing where you mentioned this thing, and from that issue, I am like, 'Yeah, you are right. You did, you did.' But the other interesting thing has been just two days ago, I got a tweet. So the latest issue of the series is Rise of the Black Panther number four, which is focusing on Doctor Doom. And minor spoilers for anybody who hasn't read it. Sorry, but at one point, Doom gives T'Challa like this aperitif made out of an extinct berry, which he basically resurrected through magic and science. And T'Challa was like, " This is great." But somebody on Twitter pinged me and said, " Watch out! That's the Berry drink from Fantastic Four Annual Number Two, written in 1960, whatever, written by Stan Lee and Jack Kirby." And I'm like, " You know what?" I responded to the guy on Twitter. I was like, " This wasn't even top of mind for me. Like, it's not like I'm going to make this reference. I just happened to coincidentally I guess it bubbled up from like my subconscious, but the same kind of thing." And I was like, " God damn, you really can't escape this stuff."
+Right, right. And I feel like I've got to be true to my understanding of the character in that way and also I feel like you know, this is part. This is a project that is kind of intentionally geared towards people who might have never. Read this character in comics before. Who might have seen the movie? I was like, " Hey, I wonder what else is out there." And you know, that that kind of requires me to make sure that people are understanding each issue on its own strength without having read you know 40 years of comics before it. But I also want the people who've read 40 years of comics to enjoy it. And one of the great things about the feedback I've been getting is people like, " I see what you are doing there. You did that thing where you mentioned this thing, and from that issue, I am like, 'Yeah, you are right. You did, you did.' But the other interesting thing has been just two days ago, I got a tweet. So the latest issue of the series is Rise of the Black Panther number four, which is focusing on Doctor Doom. And minor spoilers for anybody who hasn't read it. Sorry, but at one point, Doom gives T'Challa like this aperitif made out of an extinct berry, which he basically resurrected through magic and science. And T'Challa was like, " This is great." But somebody on Twitter pinged me and said, " Watch out! That's the Berry drink from Fantastic Four Annual Number Two, written in 1960, whatever, written by Stan Lee and Jack Kirby." And I'm like, " You know what?" I responded to the guy on Twitter. I was like, " This wasn't even top of mind for me. Like, it's not like I'm going to make this reference. I just happened to coincidentally I guess it bubbled up from like my subconscious, but the same kind of thing." And I was like, " God damn, you really can't escape this stuff."
 
 [00:10:39] Norm:  
 I mean, we hear that from like Star Wars writers when they jump in, and of course, there's like a keeper of the lore of the canon. Is that also the case for comics, or someone at Marvel's like?
@@ -149,7 +149,7 @@ Oh, yeah.
 So that's essentially the same idea: is that you would have to separate the vibranium from the raw rock around it, and then refine it later on. I'm not going to go into the whole my headcanon for vibranium because we'd be here all day. But yeah, but these are things you have to consider that haven't been done before. And part of my part of why I feel like I'm able to do that is I've been a critic who's been like, okay, you catalog, you critique, you extrapolate from the stories that have already been told,
 
 [00:13:02] Adam:  
-and you contextualize.
+And you contextualize.
 
 [00:13:03] Evan:  
 Exactly. Yeah, that's the thing I've been trying to do with this series is like let's take the character of Shuri for example, breakout character in the movie, right? Shuri in the comics was created in 2005 by Reginald Hudlin. T'Challa appeared in 1966. So he went 40 some odd years without having a sister.
@@ -164,7 +164,7 @@ And my thing is, I'm writing a prequel, so now I've got to act like she's been a
 Yeah, yeah.
 
 [00:13:29] Evan:  
-in the series, like some sibling rivalry. She'll always take him down a peg, give him shit, and the great thing was my editor on the series after he saw a screening, early screening of the movie, is like, " You know what's great is that that relationship in the movie exists in the comics now because of you." And I had no idea what they were doing.
+In the series, like some sibling rivalry. She'll always take him down a peg, give him shit, and the great thing was my editor on the series after he saw a screening, early screening of the movie, is like, " You know what's great is that that relationship in the movie exists in the comics now because of you." And I had no idea what they were doing.
 
 [00:14:46] Adam:  
 So they didn't tell you.
@@ -194,7 +194,7 @@ Once you start from the place that Wakanda is an isolationist country secret, hi
 Speaking of thinking about that kind of stuff and working out the narratives, we live in a, in my opinion, very dark time, and
 
 [00:16:57] Evan:  
-darkest timeline, Adam.
+Darkest timeline, Adam.
 
 [00:16:58] Adam:  
 Yes, this is the dystopic future we didn't order. Yeah. And frankly, the success of Black Panther feels like part of the solution. Does that inform how your how you are writing?
@@ -227,10 +227,10 @@ So I mean, each of us gets to each of us imbibes the different media and fiction
 Yeah, it's you know it's funny. Like the first issue of Rise of Black Panther, I had narrated by T'Challa's birth mother and his adopted mother because I was raised by a single mom and you know like yeah mechanically in the story it serves a certain purpose but like you know it it was a way for me to work out my own grief over my mom not being here anymore acknowledging you know that I wouldn't be here doing what I was doing without her you know you work out your stuff in the series you know I was able to sneak in my twin brother and my sister as characters in the book
 
 [00:22:59] Adam:  
-that's awesome
+That's awesome
 
 [00:22:59] Evan:  
-and you know like the world view of Wakanda and talking about like I got asked an interview question earlier this week and it's like well if you were T'Challa would you make the same decision to reveal Wakanda to the world and of course we you know who I am like psychosocially or whatever like I don't believe in isolationism I don't believe in like you know Not helping my fellow man.
+And you know like the world view of Wakanda and talking about like I got asked an interview question earlier this week and it's like well if you were T'Challa would you make the same decision to reveal Wakanda to the world and of course we you know who I am like psychosocially or whatever like I don't believe in isolationism I don't believe in like you know Not helping my fellow man.
 
 [00:24:10] Norm:  
 It also felt like it was a recognition of their own privilege.
@@ -257,7 +257,7 @@ I want to go to the moment where you get called by Marvel to write this. You wri
 Listen, man,
 
 [00:26:01] Adam:  
-what was that like?
+What was that like?
 
 [00:26:02] Evan:  
 It. So I haven't talked about this publicly, but I finished the sixth and last issue of it a little while ago, which means at some point in the near future, I won't be getting art. From amazing art, and it is this an emotional crash that I am going to need, like to go sit on the beach somewhere. And deal with it.
@@ -314,7 +314,7 @@ Yeah, he did.
 Finally,
 
 [00:30:46] Norm:  
-first one.
+First one.
 
 [00:30:48] Evan:  
 Yeah. He won an Oscar for those of us, those of y'all who may not necessarily know what I'm talking about. But the way that they use light in that movie, and there's typical cliched ways of film noir lighting, right? But he goes beyond that. Like anytime you see something in clear light, like that scene where Jared Leto and Harrison Ford are in the office. They're both clearly lit. You can see everything that's going on. It's unobscured, and that is the least trustworthy scene in the movie.
@@ -338,7 +338,7 @@ So I love hearing that that collaboration cascades all the way through all the l
 Yeah, yeah,
 
 [00:32:01] Adam:  
-and probably to the lettering. I'm assuming.
+And probably to the lettering. I'm assuming.
 
 [00:32:02] Evan:  
 Yes, very much so. I wrote in the piece I wrote is that like letterers. It's not just the words that the characters are saying; it's the rhythms in which they're saying it. So, like the way the balloon, where a balloon is in relation to another balloon, the shape of a balloon, whether it's words get highlighted - that's the line reading from a character.
@@ -365,7 +365,7 @@ Issue four just came out. It's coming out monthly, so issue five will be out the
 Awesome,
 
 [00:33:00] Evan:  
-in comic book stores, and then two weeks after that in bookstores.
+In comic book stores, and then two weeks after that in bookstores.
 
 [00:33:19] Norm:  
 And people can read your regular writing.

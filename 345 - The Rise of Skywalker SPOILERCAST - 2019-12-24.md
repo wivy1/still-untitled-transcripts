@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I am Will.
 I am Adam,
 
 [00:00:03] Norm:  
-and I am Norm.
+And I am Norm.
 
 [00:00:04] Adam:  
 I think you clipped just a tiny bit there, Will.
@@ -86,7 +86,7 @@ It's the what?
 June is. I came out in July
 
 [00:01:13] Adam:  
-of 2000.
+Of 2000.
 
 [00:01:14] Will:  
 Of 2000, ah,
@@ -155,7 +155,7 @@ Literally, yeah. So
 At Alamo Drafthouse,
 
 [00:02:04] Norm:  
-fresh in your minds, I got to see it a day and a half ago.
+Fresh in your minds, I got to see it a day and a half ago.
 
 [00:02:08] Adam:  
 Can I just say?
@@ -206,10 +206,10 @@ Yeah, I'm going there.
 I thought some of the low-end rum. I actually, from a, we could just start. I thought from a sound design place, the low-end rumbles were stellar in the theater. Like, whoa, very physical experience with some of the
 
 [00:03:04] Norm:  
-lot, lot of.
+Lot, lot of.
 
 [00:03:04] Will:  
-the sound design. Yeah,
+The sound design. Yeah,
 
 [00:03:06] Norm:  
 Lucasfilm. They like to flex their audio chops.
@@ -293,7 +293,7 @@ and how well that felt. All the performances were stunning. The music is actuall
 It wraps up all of the best themes from all of the Star Wars movies. Like there's Duel of the Fates, there's Leia's theme, there's Luke's theme, there's the Imperial March. It's A plus. Like John if John Williams is
 
 [00:05:45] Adam:  
-that's the last one.
+That's the last one.
 
 [00:05:45] Will:  
 He's not doing another.
@@ -311,7 +311,7 @@ I didn't think the music was spectacular. I like the new music that was introduc
 Rey's theme's great.
 
 [00:05:58] Norm:  
-bum bum bum, but like when she's like you know exploring, bum bum bum bum, and I think they brought that back. Well, the one thing that I kept on thinking, I was bracing throughout my entire screening, and we are starting with non-spoilers because this is a film for which the spoilers seem to - if the fear of spoilers and the plot reveals kind of loom over your watching of the film - because the promise is that it's the end of the saga, it's the end of nine movies,
+Bum bum bum, but like when she's like you know exploring, bum bum bum bum, and I think they brought that back. Well, the one thing that I kept on thinking, I was bracing throughout my entire screening, and we are starting with non-spoilers because this is a film for which the spoilers seem to - if the fear of spoilers and the plot reveals kind of loom over your watching of the film - because the promise is that it's the end of the saga, it's the end of nine movies,
 
 [00:06:26] Adam:  
 It's the coda, yeah.
@@ -335,13 +335,13 @@ And, right, it is. Endgame was May. I know it's been a long year. It's been a lo
 That's shocking How long this year has been, but
 
 [00:07:07] Norm:  
-and that was the culmination of yeah, 22 movies and 10 years of filmmaking.
+And that was the culmination of yeah, 22 movies and 10 years of filmmaking.
 
 [00:07:12] Adam:  
 This is nine movies and 40 years of filmmaking,
 
 [00:07:14] Norm:  
-and so theoretically, like you have the same opportunity to you know close the book in a way and make you feel something as an audience. And I kept on thinking back, wow, there is no they. I see they want to have a portals moment here. They want to have a Cap's Mjolnir moment here, but like I didn't feel it.
+And so theoretically, like you have the same opportunity to you know close the book in a way and make you feel something as an audience. And I kept on thinking back, wow, there is no they. I see they want to have a portals moment here. They want to have a Cap's Mjolnir moment here, but like I didn't feel it.
 
 [00:07:35] Adam:  
 I look.
@@ -356,19 +356,19 @@ There were a couple times. There was actually. I got misty a few times. I will a
 No, no, no, no,
 
 [00:07:56] Adam:  
-for anything. I know what I was thinking. And I wouldn't wish it on my worst enemy.
+For anything. I know what I was thinking. And I wouldn't wish it on my worst enemy.
 
 [00:08:00] Norm:  
 I going back to Watchmen. I'm like, wow. I wish the nostalgia pill was real, and everyone leaving this movie was forced to take the J.J. Abrams nostalgia pill of making and writing this film
 
 [00:08:13] Adam:  
-to know what
+To know what
 
 [00:08:14] Norm:  
-to know what
+To know what
 
 [00:08:14] Adam:  
-he went through to do it.
+He went through to do it.
 
 [00:08:16] Norm:  
 Right, right.
@@ -398,7 +398,7 @@ But every one of us has our own experience of it. So how do you?
 But you want some sort of closure. You want to put a tidy bow on it. And you know
 
 [00:08:57] Norm:  
-the movie review line that I hate so much now is. It's not for everyone. Like, what movie is for everyone?
+The movie review line that I hate so much now is. It's not for everyone. Like, what movie is for everyone?
 
 [00:09:04] Will:  
 It's a mixed bag.
@@ -419,7 +419,7 @@ No, I. So look, did it's we talked about sticking the landing last week with Wat
 Mm-hmm.
 
 [00:09:16] Will:  
-and I didn't want I wasn't expecting a landing to be stuck. It's too much to ask for Watchmen and Endgame and 15 other things that came out this year to stick the landing. What I was hoping for was a resolution that felt just and right. And I don't think I can talk about why I'm disappointed in that without getting into spoilers.
+And I didn't want I wasn't expecting a landing to be stuck. It's too much to ask for Watchmen and Endgame and 15 other things that came out this year to stick the landing. What I was hoping for was a resolution that felt just and right. And I don't think I can talk about why I'm disappointed in that without getting into spoilers.
 
 [00:09:35] Adam:  
 Sure. No, that's and we can get there. We can get there in a second.
@@ -461,7 +461,7 @@ There's only so much they can do,
 Completely understandable.
 
 [00:10:45] Adam:  
-and to me that makes it feel very much like old Star Wars.
+And to me that makes it feel very much like old Star Wars.
 
 [00:10:47] Norm:  
 Yes, yes. But to your point, this movie I feel like the concept art and what they put on screen is equal.
@@ -503,7 +503,7 @@ I just I love seeing a variety of ships. I love seeing a massive flotilla,
 Totally.
 
 [00:11:42] Will:  
-and I love seeing it executed in a way that didn't look like a CG cartoon and looked like it could have been done with just an unbelievable amount of model work.
+And I love seeing it executed in a way that didn't look like a CG cartoon and looked like it could have been done with just an unbelievable amount of model work.
 
 [00:11:50] Adam:  
 Yeah, yeah.
@@ -551,7 +551,7 @@ He's the Moff Tarkin.
 Yeah, well, he's like the younger, like the more schemy millennial version. Sorry, millennials. But
 
 [00:13:06] Adam:  
-aren't you a millennial?
+Aren't you a millennial?
 
 [00:13:06] Will:  
 I am. Norm is a self-evident millennial.
@@ -563,10 +563,10 @@ Yeah, that was a little cheese.
 Like it's the thing. If you think about like the situations that they got the characters into in Breaking Bad, for example, and the way that that that team would write them out of those situations,
 
 [00:13:23] Norm:  
-peril,
+Peril,
 
 [00:13:23] Will:  
-like the peril they were in was very well established. It's an easy peril. So and then it's the cheapest way out, like stuff. And there's a ton of stuff...
+Like the peril they were in was very well established. It's an easy peril. So and then it's the cheapest way out, like stuff. And there's a ton of stuff...
 
 [00:13:30] Adam:  
 Not in Breaking Bad though.
@@ -644,10 +644,10 @@ Joonas Eunice. I forget his Joonas is his name.
 Fabulous, Chewie performer,
 
 [00:15:07] Will:  
-really, really good,
+Really, really good,
 
 [00:15:08] Adam:  
-really, really, really wonderful. Peter Mayhew, an amazing human being, passed away recently, and it's very sad. Chewbacca, I've always said, is my favorite non-human character in film, and frankly, I was a little afraid of this because I haven't seen Solo because I was too afraid to watch what they how Chewbacca would work out in that. And in this one, I thought the characterization was terrific.
+Really, really, really wonderful. Peter Mayhew, an amazing human being, passed away recently, and it's very sad. Chewbacca, I've always said, is my favorite non-human character in film, and frankly, I was a little afraid of this because I haven't seen Solo because I was too afraid to watch what they how Chewbacca would work out in that. And in this one, I thought the characterization was terrific.
 
 [00:15:30] Norm:  
 I hope that won't bring let you go back and watch Solo, appreciating that performance.
@@ -662,7 +662,7 @@ And speaking of like let's performances and to appreciate the puppetry, the pupp
 Oh my god,
 
 [00:15:44] Norm:  
-was so good in this film.
+Was so good in this film.
 
 [00:15:45] Adam:  
 Oh, the little guy.
@@ -701,10 +701,10 @@ Reach out. You know someone who knows how to get a hold of us.
 So I was going to say the Chewie moments were the ones that got me for the had real I was profoundly upset for when you feel like Chewie dies in that little red herring, that sleight of
 
 [00:16:23] Adam:  
-yeah,
+Yeah,
 
 [00:16:23] Will:  
-another kind of cheap sleight of hand.
+Another kind of cheap sleight of hand.
 
 [00:16:26] Adam:  
 That felt that that felt a little yeah easy.
@@ -752,7 +752,7 @@ Everybody does. C-3PO sucks.
 They missed a chance for a joke. They missed a chance for a joke. If R2's storage is famously unreliable, and he zaps C-3PO's consciousness back into him, they should have done a joke where his consciousness is there, but clearly one thing is wrong,
 
 [00:17:28] Will:  
-or like he picks up the accent of the
+Or like he picks up the accent of the
 
 [00:17:30] Adam:  
 French,
@@ -776,16 +776,16 @@ I mean the big look if we want to get to the thing that is the unearned thing th
 Force juice.
 
 [00:18:00] Will:  
-and Kylo Ren comes up, and it's like, oh yeah, he's going to give his life back to bring her back to life. This is going to be amazing.
+And Kylo Ren comes up, and it's like, oh yeah, he's going to give his life back to bring her back to life. This is going to be amazing.
 
 [00:18:05] Norm:  
 Oh, and
 
 [00:18:06] Will:  
-and I'm like, I'm with it. I'm good to go. And then she comes back to life, and she's like, Adam Driver, you're so dreamy, mwah. And I'm like, well,
+And I'm like, I'm with it. I'm good to go. And then she comes back to life, and she's like, Adam Driver, you're so dreamy, mwah. And I'm like, well,
 
 [00:18:18] Adam:  
-the kiss.
+The kiss.
 
 [00:18:18] Norm:  
 You can deal with the kiss. I'm dealing with the kiss.
@@ -830,7 +830,7 @@ That was awesome.
 And I and you know
 
 [00:19:52] Adam:  
-very Tetsuo, very
+Very Tetsuo, very
 
 [00:19:54] Will:  
 Oh yeah
@@ -863,10 +863,10 @@ I was totally ready for that. I was like, oh, this is a new thing for the force.
 Yes, exactly. And they did this little bit of kind of this world building synergy without having like exact connections.
 
 [00:21:02] Adam:  
-which I thought was really neat,
+Which I thought was really neat,
 
 [00:21:02] Norm:  
-and that that was cool.
+And that that was cool.
 
 [00:21:04] Will:  
 Yeah, I got no beef with that. I got no beef with using the force to make people come back to life. That's the force. As long as you don't quantify how much force one person has, I'm totally okay with it.
@@ -881,10 +881,10 @@ Yeah.
 Hmm. The moment and the sound design for the moment where she feels all the Jedi that have lived in the past within her
 
 [00:21:24] Will:  
-that was lovely. Yeah,
+That was lovely. Yeah,
 
 [00:21:25] Norm:  
-that was like the port. Yeah, all the voices, and I wish they could have made that like lingered on that a little more.
+That was like the port. Yeah, all the voices, and I wish they could have made that like lingered on that a little more.
 
 [00:21:32] Adam:  
 So, this you have actually alighted on the one problem I had with the film overall is that I wanted more spaces of quiet and lingering and character building, and you know that's the kind of thing that's almost often missing and often a thing the studio fights against tooth and nail in any big studio picture. Remember, famously, Joss Whedon spent all production trying to keep the Hawkeye farmhouse scene in the Avengers,
@@ -893,7 +893,7 @@ So, this you have actually alighted on the one problem I had with the film overa
 Yeah.
 
 [00:22:01] Adam:  
-and the studio was against him on that, and. We all agreed after seeing that. I still i watched the movie recently. That's like the most important part of that movie. You need that for that character building and to have that space to recover.
+And the studio was against him on that, and. We all agreed after seeing that. I still i watched the movie recently. That's like the most important part of that movie. You need that for that character building and to have that space to recover.
 
 [00:22:14] Will:  
 They're human. It makes them human.
@@ -902,7 +902,7 @@ They're human. It makes them human.
 Yeah, and I wanted some of that because this movie felt like a pod race in the just unending stream of relentless
 
 [00:22:25] Norm:  
-barrels along.
+Barrels along.
 
 [00:22:26] Adam:  
 Yeah,
@@ -914,13 +914,13 @@ Martin Scorsese criticized Marvel films and called them not cinema, and then sai
 Yeah it's funny that he says that. I had a real problem with his letter and his explanation of that whole thing because I still feel like there are ways in which he's talking to 1980s Steven Spielberg. He's talking about the second Raiders film with like that
 
 [00:22:56] Will:  
-that literally had a roller coaster sequence.
+That literally had a roller coaster sequence.
 
 [00:22:57] Adam:  
 You knew was going to be a theme park ride on the tracks of the mining, and you know the Marvel films. To be honest, for me, they tend to lack those really obvious action sequences that someone was hoping some Imagineers could turn into a gazillion dollar enterprise,
 
 [00:23:11] Will:  
-or that they would turn into a video game,
+Or that they would turn into a video game,
 
 [00:23:12] Adam:  
 Right?
@@ -941,13 +941,13 @@ Right? Yeah, exactly. So I tend to find that much more with the Star Wars univer
 One thing I absolutely loved,
 
 [00:23:35] Adam:  
-which are now all the same universe,
+Which are now all the same universe,
 
 [00:23:36] Will:  
-is the variety of aliens. We saw so many good aliens,
+Is the variety of aliens. We saw so many good aliens,
 
 [00:23:40] Adam:  
-so many much better.
+So many much better.
 
 [00:23:41] Will:  
 Yeah, some J.J. Abrams asked J.J. Abrams alien business, and it was almost all awesome.
@@ -956,7 +956,7 @@ Yeah, some J.J. Abrams asked J.J. Abrams alien business, and it was almost all a
 Super,
 
 [00:23:46] Will:  
-like the snake. The snake was a great monster that turned out to be not a monster.
+Like the snake. The snake was a great monster that turned out to be not a monster.
 
 [00:23:51] Adam:  
 Pretty cool. Yep. Yep. I loved all the ancillary characters.
@@ -995,13 +995,13 @@ Wait, is he the? Is he the Whills? He's Nick Nolte. Is he the things that the mi
 No, no,
 
 [00:24:18] Adam:  
-stop it! No, stop it! Sorry, I will. I will make this thing work, and I will pierce you. Don't, don't. It's Whills, Whills.
+Stop it! No, stop it! Sorry, I will. I will make this thing work, and I will pierce you. Don't, don't. It's Whills, Whills.
 
 [00:24:27] Will:  
 Oh, oh, okay,
 
 [00:24:27] Adam:  
-quills.
+Quills.
 
 [00:24:29] Will:  
 Um.
@@ -1073,10 +1073,10 @@ Okay.
 I liked him. I thought he was a
 
 [00:25:41] Will:  
-was very cute,
+Was very cute,
 
 [00:25:42] Adam:  
-delightful bot.
+Delightful bot.
 
 [00:25:43] Norm:  
 And Matt Denton friend of Tested, who's guest on the pod. Helped work on all those droids.
@@ -1103,7 +1103,7 @@ D-O.
 D-O,
 
 [00:25:54] Norm:  
-like D zero.
+Like D zero.
 
 [00:25:55] Adam:  
 D zero. Oh, Dio, like Ronnie James Dio. So it's like it's super metal.
@@ -1190,16 +1190,16 @@ Oh, he's a little older now.
 Oh,
 
 [00:28:03] Norm:  
-but he was there when the flotilla comes in, when the armada comes in.
+But he was there when the flotilla comes in, when the armada comes in.
 
 [00:28:07] Will:  
 But
 
 [00:28:07] Norm:  
-he's one of the
+He's one of the
 
 [00:28:09] Will:  
-he's one of the other guys.
+He's one of the other guys.
 
 [00:28:10] Norm:  
 He's one of the pilots.
@@ -1211,7 +1211,7 @@ Was Anthony Daniels in the turret of
 Yeah, I think he was.
 
 [00:28:13] Will:  
-the Millennium Falcon. That was great. I love that.
+The Millennium Falcon. That was great. I love that.
 
 [00:28:15] Adam:  
 I think he was. Also, Greg Grunberg, friend of tested. Greg Grunberg is in like half of the shots of this movie. He gets a ton of coverage. That was awesome to see.
@@ -1334,13 +1334,13 @@ I am look at the work and look at specifically the prop that I wanted to make fr
 Yeah, that cute, that
 
 [00:30:53] Adam:  
-nice
+Nice
 
 [00:30:53] Will:  
-that pyramid thing
+That pyramid thing
 
 [00:30:54] Adam:  
-is really good.
+Is really good.
 
 [00:30:54] Norm:  
 They only made two of them, Adam.
@@ -1352,13 +1352,13 @@ I can make another. There is another.
 I mean, I think of the things you've made recently. Yeah. There are techn technological elements that. Could work well,  Yeah,
 
 [00:31:08] Adam:  
-indeed. Indeed.
+Indeed. Indeed.
 
 [00:31:08] Will:  
 Some of those.
 
 [00:31:09] Norm:  
-light control, yes, exactly. Yeah, and the flickering, yeah, yeah, yeah.
+Light control, yes, exactly. Yeah, and the flickering, yeah, yeah, yeah.
 
 [00:31:12] Adam:  
 Hmm. We can print clear now. We can 3D print in clear resins now. It's very exciting.
@@ -1382,31 +1382,31 @@ I did like you know their Cap Mjolnir moment was the moment when Rey passed the 
 I dug that,
 
 [00:31:31] Norm:  
-and I dug that too.
+And I dug that too.
 
 [00:31:32] Adam:  
 I thought the idea. So
 
 [00:31:34] Will:  
-his shrug when he pulls it back from behind his head and it's like oh yeah okay I got this
+His shrug when he pulls it back from behind his head and it's like oh yeah okay I got this
 
 [00:31:39] Adam:  
-that was
+That was
 
 [00:31:39] Will:  
-so good
+So good
 
 [00:31:40] Adam:  
-amazing
+Amazing
 
 [00:31:41] Will:  
-just just
+Just just
 
 [00:31:41] Adam:  
 Adam Driver
 
 [00:31:42] Will:  
-like the kiss aside Adam Driver and Daisy Ridley both their performances against each other in this film are exceptional.
+Like the kiss aside Adam Driver and Daisy Ridley both their performances against each other in this film are exceptional.
 
 [00:31:53] Adam:  
 I totally agree.
@@ -1421,7 +1421,7 @@ Like I look,
 Sweatshirt Ben.
 
 [00:31:58] Adam:  
-even if you really dislike this movie, and a lot of people are going to be unhappy, and a lot of people are going to be left disappointed, the fact is. It's beautiful. The performances are stellar,
+Even if you really dislike this movie, and a lot of people are going to be unhappy, and a lot of people are going to be left disappointed, the fact is. It's beautiful. The performances are stellar,
 
 [00:32:09] Will:  
 Across the board. Pretty much across the board. Yeah.
@@ -1433,7 +1433,7 @@ Yeah, and I love Daisy Ridley's voice, and it was great to hear Keri Russell bec
 Yeah.
 
 [00:32:27] Norm:  
-still digesting.
+Still digesting.
 
 [00:32:28] Adam:  
 Yeah, no, I think we all have to see it again. I got to see it again. There is a lot of work to do.
@@ -1457,7 +1457,7 @@ Yeah buy out the theater,
 Exactly.
 
 [00:32:49] Will:  
-bring them all in. It is more. I'm gonna go see it again because Gina hasn't seen it yet either, and it's stupendous.
+Bring them all in. It is more. I'm gonna go see it again because Gina hasn't seen it yet either, and it's stupendous.
 
 [00:32:56] Norm:  
 I am really curious from people out there yes, what you think about it, but also what the theater experience has been like. I think
@@ -1481,7 +1481,7 @@ People were really thoughtful, and it was intense. So we didn't get that today. 
 No,
 
 [00:33:34] Norm:  
-interesting.
+Interesting.
 
 [00:33:35] Adam:  
 No,
@@ -1517,7 +1517,7 @@ But guess what? We filmed so much of it for January.
 It's Already all done. We
 
 [00:34:13] Norm:  
-we can tell you it's good.
+We can tell you it's good.
 
 [00:34:14] Adam:  
 Yeah, it's really good. It's very exciting. Tested 2020 is going to be an awesome year. Thank you. Yeah, guys.
@@ -1526,7 +1526,7 @@ Yeah, it's really good. It's very exciting. Tested 2020 is going to be an awesom
 Thanks,
 
 [00:34:22] Adam:  
-my friends.
+My friends.
 
 [00:34:23] Will:  
 It's been a good year.

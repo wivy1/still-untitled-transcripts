@@ -71,7 +71,7 @@ Yeah, because they want people to stream, right? They want people to use the App
 Oh.
 
 [00:03:45] Norm:  
-and then back down.
+And then back down.
 
 [00:04:07] Adam:  
 Actually, on that front, using Apple Share between my phone and my computer, one of the best things in the world.
@@ -182,7 +182,7 @@ So the soundtrack is worth listening to, even if you haven't seen it.
 Yeah,
 
 [00:09:52] Simone:  
-or you're not familiar with the plot.
+Or you're not familiar with the plot.
 
 [00:09:54] Adam:  
 It's so it's like an opera. So every word of the musical is on the cast recording. Okay, there's one tiny little bit that's not, but pretty much every last bit of the musical is on the recording, and it's riveting. It's beautiful libretto, full of wonderful history, and yeah, it's a dramatic masterpiece.
@@ -278,7 +278,7 @@ So the idea is that if you throw up, that's it for you, the trip.
 Yeah,
 
 [00:13:22] Norm:  
-you no more zero g experience.
+You no more zero g experience.
 
 [00:13:28] Simone:  
 No more fun, yeah, because like their experience is that once you start, you're not going to stop. Like you're not going to recover from it.
@@ -308,7 +308,7 @@ No, I think it was rougher for my camera guy. But I mean, we did parabolas where
 Then once gravity hit, then we're bound
 
 [00:15:27] Simone:  
-by gravity pretty much all the time. Oh yeah. What about you? Adam?
+By gravity pretty much all the time. Oh yeah. What about you? Adam?
 
 [00:15:32] Adam:  
 I found it to be tremendously enjoyable. I did it wearing a spacesuit that was weighted correctly to the weight of NASA's spacesuit, so I had 300 pounds of gear on me.
@@ -353,7 +353,7 @@ Adam, but did you throw up?
 Oh yeah,
 
 [00:17:26] Simone:  
-are you not allowed to talk about it?
+Are you not allowed to talk about it?
 
 [00:17:29] Adam:  
 Yeah. And actually, this is the way your body maintains as long as you need it to maintain. We got all the shots that we needed. We were doing slightly more than the average person, number of parabolas, so we got all the shots we needed. We did two at moon's gravity. We did a bunch in zero g. We experimented. We tried out a bunch of different stuff, and then we were like, " Okay, we're done. So let's get some b-roll." And that's when I was like, " Oh, it's happening!" And someone handed me a bag, and I threw up in it. And then I looked down in the bag and realized, " Oh, there's nothing keeping the vomit in this bag. I better close it." God. Because it could drift right out.
@@ -422,10 +422,10 @@ Oh, that's cool. I mean, I want to know about how they got the reference for tha
 Yes,
 
 [00:20:55] Norm:  
-his fictional university. Yeah,
+His fictional university. Yeah,
 
 [00:21:23] Adam:  
-it's so awesome. I love that stuff.
+It's so awesome. I love that stuff.
 
 [00:21:26] Norm:  
 I saw some good Indiana Jones cosplay actually, because this past weekend was at WonderCon. WonderCon, right? The first big convention we go to, and I was there just for a day, but I could tell that my body was not ready for convention seasons because I got really tired really quickly. It's like it's the endurance run. Got to build up my energy.
@@ -647,7 +647,7 @@ Yes,
 We feel your proximity
 
 [00:30:51] Simone:  
-and can't wait to see Brain Candy.
+And can't wait to see Brain Candy.
 
 [00:30:53] Norm:  
 Yes, yes,

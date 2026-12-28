@@ -11,13 +11,13 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:03] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:03] Adam:  
 Hey,
 
 [00:00:04] Will:  
-welcome back.
+Welcome back.
 
 [00:00:06] Adam:  
 Thank you. What a week it's been.
@@ -56,13 +56,13 @@ It was 72.
 This is the
 
 [00:00:34] Norm:  
-oh my god!
+Oh my god!
 
 [00:00:35] Adam:  
 It was great. It was 106 in Washington D.C.
 
 [00:00:38] Norm:  
-and humid. I bet.
+And humid. I bet.
 
 [00:00:40] Adam:  
 No, that's what it felt like to your body was 100 between 103 and 106.
@@ -95,7 +95,7 @@ Yeah.
 First of all, I would just want to say that a delightful love affair was started between Tested and the Smithsonian Institution,
 
 [00:01:23] Norm:  
-the National Air and Space Museum.
+The National Air and Space Museum.
 
 [00:01:24] Will:  
 There's nothing I've ever heard at this table that's made me happier than that.
@@ -110,7 +110,7 @@ I so I spent summers going to my grandparents in D.C. and my grandmother would t
 Yeah,
 
 [00:02:09] Will:  
-and went to all of the Smithsonian's over multiple times every summer for years and years. And there's such an incredible legacy of knowledge and just like embrace the way they embrace new ways of sharing information across all of those museums is incredible. It gets, it's astounding.
+And went to all of the Smithsonian's over multiple times every summer for years and years. And there's such an incredible legacy of knowledge and just like embrace the way they embrace new ways of sharing information across all of those museums is incredible. It gets, it's astounding.
 
 [00:02:35] Adam:  
 It really is, and the way and everyone understands the mission is to celebrate more and more human ingenuity, so people can see clearly the nuts and bolts of how we did amazing things. It is a palace of stories. On the very first day, we got to go out to the conservation lab. I got to see a moon rover.
@@ -152,7 +152,7 @@ Right?
 But it's small for the stuff that they're showing. Like they have the Spirit of St. Louis and the Bell X1 and the Voyager. The
 
 [00:03:44] Adam:  
-and all three of those things are literally right in the front door.
+And all three of those things are literally right in the front door.
 
 [00:03:47] Will:  
 Yeah.
@@ -191,16 +191,16 @@ But it's incredible that they did it with wood struts and cloth.
 Oh, so there’s that famous shot of the Wright Flyer just having taken off. I got a tour of that photo by one of the employees, which was amazing. So, if you look at that photo, what you can see just behind the Wright Flyer on the ground. You can see where it was because there are footprints all the way around the silhouette of the wings and the body of the plane. So what you can see is that from where it was standing to where in the photo it's off the ground, it's like maybe 10 feet. That's how fast that thing just lifted into the air, and it's all in that famous photo. That's the again. This is like I just spent the whole week getting this kind of deep download into all this beautiful stuff. I got to go downstairs underneath one of the old LOX rockets and look up at this big like 25 inch wide showerhead for LOX to make the yeah it was thrilling.
 
 [00:05:39] Will:  
-and all those museums like the Air and Space Museum is incredible.
+And all those museums like the Air and Space Museum is incredible.
 
 [00:05:39] Adam:  
 Yes,
 
 [00:05:39] Will:  
-but the American History Museum, the Natural History Museum, the art museums, they're all
+But the American History Museum, the Natural History Museum, the art museums, they're all
 
 [00:05:46] Adam:  
-we got a little bit of a night tour of the Museum of Natural History.
+We got a little bit of a night tour of the Museum of Natural History.
 
 [00:05:46] Will:  
 Oh wow,
@@ -239,7 +239,7 @@ I got. I wore Tom's regular Mars Yard shoes the whole week, and the two times pe
 One of the things from the build was I heard somebody on like in the crowd on mic going, " Hey, those are Tom Sachs' Mars Yards." It's it's it was it seemed like an incredible like just just how like how do you celebrate one of humanity's greatest achievements? Well, or if not humanity's greatest achievement,
 
 [00:08:23] Adam:  
-and this was the Smithsonian was the one doing it right. This in conjunction with NASA, but it was the Smithsonian's party. They took over the whole mall. They had space themes exhibits across the mall all week. On Friday, I helped host a NASA TV one hour program, which aired on the Science Channel as well about about all aspects of the 50th anniversary.
+And this was the Smithsonian was the one doing it right. This in conjunction with NASA, but it was the Smithsonian's party. They took over the whole mall. They had space themes exhibits across the mall all week. On Friday, I helped host a NASA TV one hour program, which aired on the Science Channel as well about about all aspects of the 50th anniversary.
 
 [00:08:50] Norm:  
 In which you wore a tux and. The A7L is that right?
@@ -272,7 +272,7 @@ Moving [unclear: like like like something like this / like, like, it’s not mov
 Like that. You see the liquid oxygen smoke coming off, and you see, animated. Right,
 
 [00:10:03] Will:  
-animated. That's what it was going for.
+Animated. That's what it was going for.
 
 [00:10:05] Adam:  
 And there is no uncanny valley with it. Whatever the opposite of the uncanny valley, the closer you get, the higher, sharper it gets. But that was just the static. That was the static projection, this beautiful moving projection, and also weirdly felt sometimes like the smoke was responding to the wind around you.
@@ -284,10 +284,10 @@ Oh wow!
 Right, because you just your brain would
 
 [00:10:24] Will:  
-kind of make that
+Kind of make that
 
 [00:10:25] Adam:  
-connection. Yeah, but then they started showing this performance that they'd written of the rocket taking off, of the full moon landing using the spire as a singular linear canvas, and there were times when you forgot you were staring at a monument with projections, and you were just watching the command capsule coming through the atmosphere slowly.
+Connection. Yeah, but then they started showing this performance that they'd written of the rocket taking off, of the full moon landing using the spire as a singular linear canvas, and there were times when you forgot you were staring at a monument with projections, and you were just watching the command capsule coming through the atmosphere slowly.
 
 [00:10:48] Norm:  
 So that that was the thing I didn't realize because I I thought that I knew it would take off and like the Saturn Five is. But 600 feet,
@@ -335,7 +335,7 @@ So they
 No,
 
 [00:11:38] Adam:  
-they did a tremendous job at building a really exciting narrative about the whole history of the Apollo space program using countdown clocks and archival footage and all the supporting material on side projections that were on, plus an incredible sound system. So at the end of the gala on Friday night, there were performances at 9:30, 10:30, 11:30. And I think 12:30. Yes, as well. So we saw the 10:30, 11:30, 12:30. So I had to leave the gala in my full tux, meet up with the tested crew, who had my spacesuit, and I didn't have anything interim. All I had was the tux or the A seven L. And I'm all so I'm sitting in the bleachers, watching the performance in my tux, and everyone's like, and sometimes if you don't move too, if you don't start sweating, yeah, you can kind of maintain, yeah. So I'm in the tux. I'm moving sort of slowly, and after about half an hour, I saw Michael Giacchino, and he was like, " Aren't you sweating balls in that thing?" And I'm like, " Actually, no." And I'm kind of like getting off on looking this good in this heat, just wearing the full tux. One of the Nick, one of the organizers of this entire event went and found me a Apollo 50th t shirt, so I was able to wear that under the spacesuit, and we got some pictures of me. Right up next to the rocket, down there on the mall. That was just - I mean, we were up until like 1:30 in the morning, two in the morning.
+They did a tremendous job at building a really exciting narrative about the whole history of the Apollo space program using countdown clocks and archival footage and all the supporting material on side projections that were on, plus an incredible sound system. So at the end of the gala on Friday night, there were performances at 9:30, 10:30, 11:30. And I think 12:30. Yes, as well. So we saw the 10:30, 11:30, 12:30. So I had to leave the gala in my full tux, meet up with the tested crew, who had my spacesuit, and I didn't have anything interim. All I had was the tux or the A seven L. And I'm all so I'm sitting in the bleachers, watching the performance in my tux, and everyone's like, and sometimes if you don't move too, if you don't start sweating, yeah, you can kind of maintain, yeah. So I'm in the tux. I'm moving sort of slowly, and after about half an hour, I saw Michael Giacchino, and he was like, " Aren't you sweating balls in that thing?" And I'm like, " Actually, no." And I'm kind of like getting off on looking this good in this heat, just wearing the full tux. One of the Nick, one of the organizers of this entire event went and found me a Apollo 50th t shirt, so I was able to wear that under the spacesuit, and we got some pictures of me. Right up next to the rocket, down there on the mall. That was just - I mean, we were up until like 1:30 in the morning, two in the morning.
 
 [00:13:05] Will:  
 How long did the show? The show ran for a couple hours, right?
@@ -365,7 +365,7 @@ I mean, so like I'm watching it and I look over just as it finishes and it's bub
 When last night I've been following this Apollo 50th account, which on Twitter, which has been brilliant,
 
 [00:13:45] Adam:  
-hasn't it?
+Hasn't it?
 
 [00:13:46] Will:  
 Like they've - they so basically what they've been doing is is posting mostly just transcripts of the communication back and forth between Capcom and the command module and the LM, yeah, and and over the entire run of like in the weeks leading up, it was about training. Once the launch happened, it started being transcripts. And last night they they got to the point where they you know shot theLEM back into the moon,
@@ -374,13 +374,13 @@ Like they've - they so basically what they've been doing is is posting mostly ju
 Right.
 
 [00:14:09] Will:  
-and Neil Armstrong said that that was a good one, huh? And I was just like, oh shit, I'm going to cry.
+And Neil Armstrong said that that was a good one, huh? And I was just like, oh shit, I'm going to cry.
 
 [00:14:15] Adam:  
 Oh yeah,
 
 [00:14:16] Will:  
-for a tweet.
+For a tweet.
 
 [00:14:16] Adam:  
 Well, at the gala that I went to on Friday night, there was a wonderful onstage interview with Michael with Mike Collins and Buzz Aldrin, and that my takeaway from this week is that Mike Collins is a comedy genius. He is one of the driest, funniest mofos I have ever seen. He was hilarious, and of course, he got the question. Well, at that point, you were the loneliest man in human history, and he's like, everyone keeps talking about loneliest man on the loneliest journey on the dark side of the moon. He's like, I was in constant communication with NASA and the CM the entire time, except for those brief periods of time I was on the backside of the moon, which was delightful.
@@ -389,10 +389,10 @@ Well, at the gala that I went to on Friday night, there was a wonderful onstage 
 Well, I mean, that so that's the thing is like. He was talking all the time. They were like when those guys were on the lab. I didn't realize this, but they didn't know where they landed. Like NASA, NASA had to figure out where exactly they had landed, and that involved them telling him, " Hey, look in this sector," and then he would look out the window and see if he could see them when he was on a pass. Well, be like, " Nope, not that time. I can only look at one of these at a time, guys. You got to give me more specific instructions." Well,
 
 [00:15:23] Adam:  
-and then so Buzz was giving this wonderful description of exactly why they landed the way that they did. He goes, " Look, we could see that the landing site we'd spec was at the bottom of a of a crater, and that's not good." He says, " So you have three options. You can pull up short. The problem with that is it involves coming to a pitch to use your rockets to slow yourself down, and at that point you can't see the moon because you
+And then so Buzz was giving this wonderful description of exactly why they landed the way that they did. He goes, " Look, we could see that the landing site we'd spec was at the bottom of a of a crater, and that's not good." He says, " So you have three options. You can pull up short. The problem with that is it involves coming to a pitch to use your rockets to slow yourself down, and at that point you can't see the moon because you
 
 [00:15:47] Will:  
-because the windows face up. Yeah,
+Because the windows face up. Yeah,
 
 [00:15:48] Norm:  
 Yeah.
@@ -407,7 +407,7 @@ But at the same time, super mundane, right? Like they land, they get up, they're
 They were told it was going to sink four feet in,
 
 [00:16:55] Will:  
-yeah,
+Yeah,
 
 [00:16:55] Adam:  
 Right,
@@ -464,10 +464,10 @@ Right? Yeah. And there was a moment at which I turned to Jen quietly, and I was 
 You had six hours to do it, seven hours,
 
 [00:19:44] Adam:  
-seven hours, seven and a half. Ultimately, by the end of the day,
+Seven hours, seven and a half. Ultimately, by the end of the day,
 
 [00:19:48] Will:  
-it was intense. Like there was a lot of tension there. It was fun. It was fun watching people watch Joey do his thing,
+It was intense. Like there was a lot of tension there. It was fun. It was fun watching people watch Joey do his thing,
 
 [00:19:56] Adam:  
 Right?
@@ -536,7 +536,7 @@ I should have shaved another 50 thou off the outside of the CNC MDF window frame
 The end result was absolutely lovely. I
 
 [00:22:51] Adam:  
-and it's out on the floor of the Smithsonian now. It's out there in one of the main yeah, one in the main gallery.
+And it's out on the floor of the Smithsonian now. It's out there in one of the main yeah, one in the main gallery.
 
 [00:22:56] Will:  
 That's so cool.
@@ -563,7 +563,7 @@ Well,
 I know,
 
 [00:23:17] Will:  
-lovely.
+Lovely.
 
 [00:23:17] Adam:  
 But everybody, everybody, turned, I mean, Evan and Katelyn turned out these like mood strut covered in mood paint. So when you held onto it, the heat changed the color.
@@ -605,7 +605,7 @@ I want to build some more. Oh yeah! First of all, I definitely
 You need a hatch -
 
 [00:24:07] Adam:  
-this whole project exists because I wanted my own hatch.
+This whole project exists because I wanted my own hatch.
 
 [00:24:14] Norm:  
 As many of these projects,
@@ -713,7 +713,7 @@ We talked to the people who did the projections, and that's going to. I'd love t
 Of course,
 
 [00:28:38] Adam:  
-like even remotely.
+Like even remotely.
 
 [00:28:38] Unknown speaker:  
 Yeah.
@@ -785,7 +785,7 @@ But the second year, they were like it was so much better last year.
 Yeah,
 
 [00:30:24] Will:  
-every year, crowds are terrible this year.
+Every year, crowds are terrible this year.
 
 [00:30:26] Adam:  
 Kishore did like three cosplays. Did he not?
@@ -800,10 +800,10 @@ Oh, Kyle,
 Yeah, and then hang out with Tom Spina,
 
 [00:30:40] Adam:  
-yep,
+Yep,
 
 [00:30:40] Norm:  
-and those folks a bit. Magic wheelchair was there. Got to say hi to them. The prop store folks, obviously, every year, really great stuff for their fall auction, and then again, it was just saying hi to a lot of people we only get to see maybe once a year because that's when they head over to San Diego.
+And those folks a bit. Magic wheelchair was there. Got to say hi to them. The prop store folks, obviously, every year, really great stuff for their fall auction, and then again, it was just saying hi to a lot of people we only get to see maybe once a year because that's when they head over to San Diego.
 
 [00:30:58] Adam:  
 Fabulous. Yeah,
@@ -830,7 +830,7 @@ And each video is him looking at a lock and ascertaining how easy or hard it is 
 Yeah,
 
 [00:31:57] Adam:  
-lock picking lawyer. Yes, a fun YouTube.
+Lock picking lawyer. Yes, a fun YouTube.
 
 [00:31:59] Will:  
 This is a good skill to have.
@@ -869,7 +869,7 @@ Yeah. Well, now that you are back for a couple weeks without a ton of travel, I 
 Yes,
 
 [00:32:33] Norm:  
-they're out. I saw yesterday. I will give my thumbs up recommendation.
+They're out. I saw yesterday. I will give my thumbs up recommendation.
 
 [00:32:44] Adam:  
 Really excellent, excellent.
@@ -992,13 +992,13 @@ As beautiful a model as has ever been built for a science fiction film, it's tot
 I think
 
 [00:36:22] Adam:  
-that's a good place. There's so much we could
+That's a good place. There's so much we could
 
 [00:36:24] Unknown speaker:  
 go on for hours and
 
 [00:36:25] Adam:  
-hours. Crazy week, it was really amazing.
+Hours. Crazy week, it was really amazing.
 
 [00:36:28] Norm:  
 Consider this podcast a tease for all the content. Everything we talk about, there will be some video about it. A lot of Comic Con stuff coming out this week. 16 videos, and then the DC trip stuff will go out in the weeks following.
@@ -1022,7 +1022,7 @@ No, I was I had it hanging in the dressing room, and he said something about. I 
 yeah,
 
 [00:36:49] Adam:  
-and had it replicated, but I've never been able to discern what was in this left thigh pocket.
+And had it replicated, but I've never been able to discern what was in this left thigh pocket.
 
 [00:37:11] Will:  
 Left front thigh.
@@ -1109,7 +1109,7 @@ Okay. Well, we'll see you guys next week. Thanks for watching, everybody.
 That was
 
 [00:39:39] Will:  
-back to earth.
+Back to earth.
 
 [00:39:40] Adam:  
 Felt like it was about five minutes.
@@ -1118,4 +1118,4 @@ Felt like it was about five minutes.
 All right, Back to Earth.
 
 [00:39:42] Adam:  
-back to earth. Thanks, guys. Bye.
+Back to earth. Thanks, guys. Bye.

@@ -41,7 +41,7 @@ You have to get photographed, and I was there with American Gods, and normally i
 Sorry,
 
 [00:00:58] Michael Green:  
-simply no. It's mostly for them. I just come on, they're better people. Like. And we were on a very long line together, but then we started the words " Blade Runner" were uttered, and we had something to talk about.
+Simply no. It's mostly for them. I just come on, they're better people. Like. And we were on a very long line together, but then we started the words " Blade Runner" were uttered, and we had something to talk about.
 
 [00:01:10] Adam:  
 You introduced yourself to me, and I know Neil Gaiman very well. So it was like it was a really that was actually a really fun line.
@@ -50,13 +50,13 @@ You introduced yourself to me, and I know Neil Gaiman very well. So it was like 
 That was it turned into a fun line
 
 [00:01:18] Adam:  
-because Max Landis was on the other side because he was there for Dirk Gently, and Max is a good friend.
+Because Max Landis was on the other side because he was there for Dirk Gently, and Max is a good friend.
 
 [00:01:22] Michael Green:  
 Okay,
 
 [00:01:23] Adam:  
-from a long time ago, and so welcome to San Francisco.
+From a long time ago, and so welcome to San Francisco.
 
 [00:01:28] Michael Green:  
 Thank you. I haven't been here in a while. I love it. I went to college up in the Bay Area, and I never i it's a city that I always have a fondness for, but don't feel I get well enough. And every time I'm here, I'm like, why don't we come here more often?
@@ -80,7 +80,7 @@ It is an A7 Corsair ejection seat.
 Okay,
 
 [00:01:52] Adam:  
-from a British jet plane. The reason it's uncomfortable is because
+From a British jet plane. The reason it's uncomfortable is because
 
 [00:01:57] Michael Green:  
 It’s a podcast. They knew that they would be...
@@ -125,7 +125,7 @@ And then it shoots you out of the plane.
 That look on your face. Oh my god! So to keep your feet in, because I've said of the many things I learned in MythBusters, one of the things I think about way too often, pretty much every time I fly. Is that if you're in a crash, the presumption is your legs are crushed, that like the seat in front of you would smash in, and so like I'm always thinking like should I just pull my legs up, should I sit Indian style and it'll snap my in, but like at least they won't you know because I want to walk out of this
 
 [00:03:23] Adam:  
-actually, but if you want to live through it, still the brace position is provably the best way to survive an airplane crash. I used to think it was BS, but then on MythBusters,
+Actually, but if you want to live through it, still the brace position is provably the best way to survive an airplane crash. I used to think it was BS, but then on MythBusters,
 
 [00:03:32] Michael Green:  
 Yeah, I remember you kept dropping the the frame and and everyone banged the crap out of their shins.
@@ -140,7 +140,7 @@ Oh yeah, there is. It's horrifying.
 Yeah,
 
 [00:03:46] Adam:  
-and for the longest time, if you ejected on the ground, you had only like a 50-50 chance of living through that because the parachutes weren't built to eject from the ground.
+And for the longest time, if you ejected on the ground, you had only like a 50-50 chance of living through that because the parachutes weren't built to eject from the ground.
 
 [00:04:01] Michael Green:  
 Huh.
@@ -155,10 +155,10 @@ I think recently, like a month or two ago, same thing happened on a demo with a 
 Really,
 
 [00:04:25] Norm:  
-on the in the two seater, and
+On the in the two seater, and
 
 [00:04:29] Michael Green:  
-did he make it?
+Did he make it?
 
 [00:04:29] Norm:  
 Yeah, I think he made it. Yeah.
@@ -182,7 +182,7 @@ right? It's like here are your options: no longer existing, in intense physical 
 So, speaking of that, I was just filming down in New Zealand with Peter Jackson and some of his airplanes. And
 
 [00:04:56] Michael Green:  
-are you just going to drop that?
+Are you just going to drop that?
 
 [00:04:57] Adam:  
 I am.
@@ -209,7 +209,7 @@ And I asked the pilots. I was like, " Have you guys ever tried flying from there
 No, no, no. I was like,
 
 [00:05:59] Adam:  
-no.
+No.
 
 [00:05:59] Michael Green:  
 That's for when you're about to die and you think, you know, what I should try?
@@ -245,7 +245,7 @@ Oh yeah, we're jumping into that.
 Yes,
 
 [00:06:24] Michael Green:  
-we'll do that.
+We'll do that.
 
 [00:06:25] Unknown speaker (Michael Green or Adam):  
 That’s fine.
@@ -347,13 +347,13 @@ We are planting that flag in the ground right now.
 Well, hello,
 
 [00:12:19] Adam:  
-and I wondered was that totally on purpose?
+And I wondered was that totally on purpose?
 
 [00:12:21] Michael Green:  
-very much, yeah, very much
+Very much, yeah, very much
 
 [00:12:23] Adam:  
-just to set the expectations right away.
+Just to set the expectations right away.
 
 [00:12:24] Michael Green:  
 Well, you have to. You go into it thinking, okay, what are the things we all love about Blade Runner? What are we thinking about Blade Runner? Okay, so at core, it's about. You didn't want to go and just try to recreate the is he or isn't he?
@@ -380,7 +380,7 @@ Because then I thought, okay, now we have a chance to take him on an arc. And it
 No,
 
 [00:13:37] Michael Green:  
-that's what the shower is for. That's where we sing our songs. Yeah, so we took that shot.
+That's what the shower is for. That's where we sing our songs. Yeah, so we took that shot.
 
 [00:13:45] Norm:  
 And the character of Joi, especially, we can talk about.
@@ -389,7 +389,7 @@ And the character of Joi, especially, we can talk about.
 Yeah,
 
 [00:13:49] Norm:  
-that we had so many discussions after watching the movie about how that character would be perceived, the how realized that character was, and even like from a male female perspective, different takes on is this this does this character is is it a real character?
+That we had so many discussions after watching the movie about how that character would be perceived, the how realized that character was, and even like from a male female perspective, different takes on is this this does this character is is it a real character?
 
 [00:14:05] Michael Green:  
 Where did you land?
@@ -422,7 +422,7 @@ Yeah, we're gonna do that.
 The initial thing that. Convinced me in my personal head that Deckard was a replicant was the thought experiment of would Tyrell have built? Yes, he would. Tyrell would build a way to deal with his creations. He would make the most efficient robot to take care of them. Therefore, just from the fact, the idea of commerce, Deckard makes sense narratively, and so then I saw Joi and I just thought, oh, she's just a method of control from from
 
 [00:14:56] Michael Green:  
-may well be. As I say, all of these things have feature. Where do you land on that?
+May well be. As I say, all of these things have feature. Where do you land on that?
 
 [00:15:01] Norm:  
 I think on that side as well as a mirror for K and his desires.
@@ -464,7 +464,7 @@ Right, that's fantastic. That makes me so happy. Yeah, there's always things whe
 Those are the voices in your head,
 
 [00:17:31] Michael Green:  
-and that one, like it's. It is not unfair to say that I've never seen 2049. I've watched it,
+And that one, like it's. It is not unfair to say that I've never seen 2049. I've watched it,
 
 [00:17:40] Adam:  
 Right?
@@ -488,7 +488,7 @@ I did. I actually took some decent notes, which I rarely do. I'm very lazy about
 You used a turn of phrase when we were talking on Twitter Twitter DMs a few weeks ago where you said I really loved Blade Runner 2049 and you said I'm really happy with how it turned out. And I realized
 
 [00:20:33] Michael Green:  
-that's that thing.
+That's that thing.
 
 [00:20:34] Adam:  
 It's a very specific thing because you hand this over, and what you hand over could also get. Butchered before
@@ -551,7 +551,7 @@ But while I was there, I was going to be as involved as I could. But sometimes b
 Yeah. So yeah,
 
 [00:22:30] Michael Green:  
-bad word. We
+Bad word. We
 
 [00:22:33] Adam:  
 can take it.
@@ -563,10 +563,10 @@ My son is here. He's like, Daddy says what? So but yeah, it's it. So it did turn
 Yeah,
 
 [00:23:00] Michael Green:  
-and
+And
 
 [00:23:01] Adam:  
-yeah. So I'm curious because we're in this what people keep calling the golden age of television. There's scripted, serialized plots are expanding in wonderful ways. And having worked in both the confines of film and the potential expansive, more expansive.
+Yeah. So I'm curious because we're in this what people keep calling the golden age of television. There's scripted, serialized plots are expanding in wonderful ways. And having worked in both the confines of film and the potential expansive, more expansive.
 
 [00:23:18] Michael Green:  
 They're just different confines. Yeah.
@@ -599,7 +599,7 @@ like you used to have to think like, How do we smash it into that box? You know,
 Right.
 
 [00:25:36] Michael Green:  
-and so you had to. You know, machine it down into into fitting those things, and now it's kind of like you know - is this a joke? Is it a Saturday Night Live sketch? Is it an epic poem? Is it a web series? Well, I’m fine. Is it a movie? Is it a mini? Is it who knows what it is?
+And so you had to. You know, machine it down into into fitting those things, and now it's kind of like you know - is this a joke? Is it a Saturday Night Live sketch? Is it an epic poem? Is it a web series? Well, I’m fine. Is it a movie? Is it a mini? Is it who knows what it is?
 
 [00:25:50] Adam:  
 I find myself wondering if you might write a scene and then go, " Oh, I wrote a scene for the feature version, but I - have more time.
@@ -674,7 +674,7 @@ What was the bone structure that might have been there that no one?
 That's exactly the superpower I want, Ridley Scott to have
 
 [00:28:35] Michael Green:  
-to like look in and go like I can see what this should be.
+To like look in and go like I can see what this should be.
 
 [00:28:37] Adam:  
 What is beneath?
@@ -707,10 +707,10 @@ Oh, that one. Yes.
 It's just delightful. Catastrophe just ended, and Rob Delaney and Sharon Horgan, like it's just
 
 [00:29:12] Adam:  
-those two
+Those two
 
 [00:29:13] Michael Green:  
-amazing.
+Amazing.
 
 [00:29:14] Adam:  
 Yeah.
@@ -746,13 +746,13 @@ I think I enjoyed it because my wife and I were just loving each other so much a
 Right, because every one of these is a different. Right, it's all about
 
 [00:30:30] Michael Green:  
-different selection pressures.
+Different selection pressures.
 
 [00:30:30] Adam:  
 Playing within the different restrictions. Yeah,
 
 [00:30:32] Michael Green:  
-it's you know just switching medium out as much as I can. Like I got into comics a bunch of years ago, and it was like the main reason was like, how do you write one of them? I mean, I've read a million of them.
+It's you know just switching medium out as much as I can. Like I got into comics a bunch of years ago, and it was like the main reason was like, how do you write one of them? I mean, I've read a million of them.
 
 [00:30:41] Adam:  
 Right.
@@ -794,7 +794,7 @@ Fabulous.
 Yeah, I'm doing it with Mike Johnson, my longtime friend and comic collaborator. Mike Johnson is this wonderful guy. We went to college together, and he was the only person I knew who, other than my roommate, who read comics. So he was the guy. Like everyone most people, it was about like God. It was mostly trying. I was in the sciences at the time and realized that that is probably not where my brain is. And just trying to figure out academic stuff. And like, here's the one person who's like we just trade Batman books and talk about Sandman at the time. Like, and then we got out of college and we kept talking about comics and I started writing my first one. And the same, I was doing Superman, Batman. And I was on like the third issue I was doing, and I and my first show that I was running got picked up to series, and I realized I was going to start missing deadlines. So I said, " Hey, instead of reading all these comic scripts that I'm writing, telling me what you think because I always sent them stuff, why don't you help me write them?" And he's gone on; he's written more Star Trek comics than anyone else out there. And so when
 
 [00:32:55] Adam:  
-how awesome,
+How awesome,
 
 [00:32:55] Michael Green:  
 Yeah, oh, he's great. I mean, he's got shelves of books at your local comic store. And so when they said Blade Runner comics, I said, " Let me call Mike." And so yeah, where you we're having a good time doing those. Just got the second book. I think I just got pencils, and that's always that's the fun. The reason it's doing comics is you write something out you talk about it, and then some artist sends you these beautiful pages.
@@ -812,7 +812,7 @@ It is a pen pal. It's exactly that, and you like you get a lot of emails that ar
 That’s a, that’s exactly, yeah
 
 [00:33:41] Michael Green:  
-like 13 year old me is like, you got to do what?
+Like 13 year old me is like, you got to do what?
 
 [00:33:43] Adam:  
 Yeah, I I engage in that calling across the void between 10 year old, 12 year old me and now all the time.
@@ -851,7 +851,7 @@ It is so spot on. Yeah.
 Yeah, it's true. Mark Hamill is
 
 [00:34:41] Michael Green:  
-he's the greatest. Yeah. Yeah. Someone speaking of Twitter, someone had the Who's Your Batman Joker, and I'm just like,
+He's the greatest. Yeah. Yeah. Someone speaking of Twitter, someone had the Who's Your Batman Joker, and I'm just like,
 
 [00:34:45] Adam:  
 Yeah.
@@ -869,7 +869,7 @@ Conroy Hamill's mine. Yeah. So, so reaching across, so oh, other things coming u
 Well, so
 
 [00:35:11] Michael Green:  
-these things take years.
+These things take years.
 
 [00:35:11] Adam:  
 Did you work on the second season of American Gods?
@@ -902,25 +902,25 @@ and talk about my the least interesting thing to me is me and my career. So now 
 That’s
 
 [00:36:07] Michael Green:  
-you know when something moves on without you.
+You know when something moves on without you.
 
 [00:36:09] Adam:  
 Totally get that,
 
 [00:36:09] Michael Green:  
-but no and if it's a movie I've worked on, and you watch it, you have that relationship, and then at some point you say goodbye, and maybe in a couple decades I will go back and be able to watch 2049 and like actually experience it,
+But no and if it's a movie I've worked on, and you watch it, you have that relationship, and then at some point you say goodbye, and maybe in a couple decades I will go back and be able to watch 2049 and like actually experience it,
 
 [00:36:23] Adam:  
 Yeah. Yeah.
 
 [00:36:24] Michael Green:  
-and I look forward to it because I. I've heard it's good, but yeah, no, nothing, and anything I've ever worked on that's taken over by someone else, like even shows that I spent time on that were glorious, and you just move on. And after doing a few seasons, if they're on in the house, it's nails on a chalkboard.
+And I look forward to it because I. I've heard it's good, but yeah, no, nothing, and anything I've ever worked on that's taken over by someone else, like even shows that I spent time on that were glorious, and you just move on. And after doing a few seasons, if they're on in the house, it's nails on a chalkboard.
 
 [00:36:40] Adam:  
 Wow,
 
 [00:36:40] Michael Green:  
-it's so strange, it's just idiosyncratic for me. I mean,
+It's so strange, it's just idiosyncratic for me. I mean,
 
 [00:36:45] Adam:  
 Totally makes sense though.
@@ -959,7 +959,7 @@ A good friend of mine just told me he took Twitter off his phone. So it's just l
 Twitter is great while you're pooping,
 
 [00:38:35] Michael Green:  
-and I have IBS, so I'm on Twitter too much.
+And I have IBS, so I'm on Twitter too much.
 
 [00:38:39] Adam:  
 I think that's a great -
@@ -977,7 +977,7 @@ You are looking for a title for your podcast. I may have given it to you. Still 
 Michael Green, thank you so much for
 
 [00:38:48] Michael Green:  
-thank you for having me.
+Thank you for having me.
 
 [00:38:49] Adam:  
 This is great and coming on the podcast, hopefully it's not the last time for either.
@@ -1004,7 +1004,7 @@ Anything coming up on the website this week?
 Yes, I was at Monsterpalooza two weeks ago, so videos from that event is still rolling out. Our friend Darrell Maloney, the Broken Nerd, has a project next part coming out on the site this week. And Adam, now that you're back from your production,
 
 [00:39:30] Adam:  
-start filming some one-day builds. We've got to get them going. I'm really sorry it's been so long. I didn't think it was going to be this long.
+Start filming some one-day builds. We've got to get them going. I'm really sorry it's been so long. I didn't think it was going to be this long.
 
 [00:39:36] Michael Green:  
 Do you know what you're building next?

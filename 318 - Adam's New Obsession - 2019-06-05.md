@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:38] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:39] Adam:  
 Well, hello, everybody.
@@ -50,7 +50,7 @@ Yeah, I know.
 Yeah,
 
 [00:01:06] Norm:  
-college lectures,
+College lectures,
 
 [00:01:07] Will:  
 Right?
@@ -68,7 +68,7 @@ Yeah, but welcome back, Adam. I know we said that last week because you are also
 I am gone every week,
 
 [00:01:18] Norm:  
-but this, well, I know you'll be gone next week as well. But welcome back from the last stop of your book tour because you were in New York.
+But this, well, I know you'll be gone next week as well. But welcome back from the last stop of your book tour because you were in New York.
 
 [00:01:24] Adam:  
 I was in New York. I did Marvel's Mightiest podcast
@@ -101,13 +101,13 @@ and then I had an afternoon lunch with my friend Phillip Atiba Goff, who runs a 
 You were it's New York in the summer because we talk about
 
 [00:02:15] Adam:  
-it's hot. Yeah, it's not hot. It's 75 degrees, but with like 70% humidity.
+It's hot. Yeah, it's not hot. It's 75 degrees, but with like 70% humidity.
 
 [00:02:20] Norm:  
 But in New York,
 
 [00:02:20] Will:  
-that feels hot.
+That feels hot.
 
 [00:02:21] Adam:  
 Yeah, yeah, yeah. No, that'll that'll get you sweaty very quickly.
@@ -152,7 +152,7 @@ And bookcon was really fun.
 What is BookCon? I've never like
 
 [00:03:21] Adam:  
-annual convention about new published books. There were appearances.
+Annual convention about new published books. There were appearances.
 
 [00:03:24] Adam:  
 So I got to do a panel with Randall Munroe.
@@ -185,7 +185,7 @@ ELI5, but the book.
 Yeah,
 
 [00:04:02] Norm:  
-explain like me, like I'm five.
+Explain like me, like I'm five.
 
 [00:04:03] Adam:  
 Explain, like I’m five,
@@ -257,7 +257,7 @@ Who’s the story.
 The first, so they take a suggestion from the audience, and the first suggestion was rodeo, and like. I have nothing. I have nothing
 
 [00:06:19] Will:  
-you didn't do any rodeo myths over the years.
+You didn't do any rodeo myths over the years.
 
 [00:06:21] Adam:  
 We never did.
@@ -326,7 +326,7 @@ But he could not abide being lectured about how responsible his brother was when
 Oh,
 
 [00:08:26] Adam:  
-so I made him use a flip phone for a year.
+So I made him use a flip phone for a year.
 
 [00:08:31] Will:  
 Oh, That's a pretty good. That's a pretty good. Wow.
@@ -356,10 +356,10 @@ Yeah.
 No, we just immediately were like, " Dude,
 
 [00:09:01] Will:  
-what the,
+What the,
 
 [00:09:01] Adam:  
-what the f?" And you know, you got to use his flip phone. And to like,
+What the f?" And you know, you got to use his flip phone. And to like,
 
 [00:09:06] Will:  
 Here’s a punishment phone.
@@ -476,7 +476,7 @@ Yeah.
 Wow. That is brutal
 
 [00:12:04] Adam:  
-so. It was a really, really fun trip to New York.
+So. It was a really, really fun trip to New York.
 
 [00:12:08] Will:  
 That's good.
@@ -548,16 +548,16 @@ It is, and it is also. It's a movement I've been thinking about for my whole lif
 Yeah.
 
 [00:13:27] Adam:  
-and Beat Saber. I mean, the way they look, it's just really well done. I'm super psyched about it, and soon they're going to release a pack.
+And Beat Saber. I mean, the way they look, it's just really well done. I'm super psyched about it, and soon they're going to release a pack.
 
 [00:13:34] Norm:  
 Yeah, to let you
 
 [00:13:35] Adam:  
-make your own
+Make your own
 
 [00:13:36] Norm:  
-make your own songs and then import them. But it's we sometimes walk in here and you are wearing the headset and you are engaged in it.
+Make your own songs and then import them. But it's we sometimes walk in here and you are wearing the headset and you are engaged in it.
 
 [00:13:44] Will:  
 Where do you have room in here.
@@ -566,7 +566,7 @@ Where do you have room in here.
 Well, it's in my house,
 
 [00:13:47] Norm:  
-and we're also talking about like you go deep dive into like the scoring, like you've looked into like your same type of obsession.
+And we're also talking about like you go deep dive into like the scoring, like you've looked into like your same type of obsession.
 
 [00:13:54] Will:  
 It's all about follow through.
@@ -602,19 +602,19 @@ Right, very similar type of game.
 Yes, rhythm,
 
 [00:14:36] Will:  
-rhythm game,
+Rhythm game,
 
 [00:14:37] Adam:  
-rhythm game with stuff coming down. At the point at which you are playing expert plus at the hardest possible levels, it's not like you are responding to stimuli; you it's muscle memory and deep, deep, deep amounts of practice. I like the not knowing and the being able to hit it without because I mean these guys who train they train so much that they remove the arrows from the bricks and do it from memory, Well, so, which is amazing. But it's not that's not the level that I’m interested in.
+Rhythm game with stuff coming down. At the point at which you are playing expert plus at the hardest possible levels, it's not like you are responding to stimuli; you it's muscle memory and deep, deep, deep amounts of practice. I like the not knowing and the being able to hit it without because I mean these guys who train they train so much that they remove the arrows from the bricks and do it from memory, Well, so, which is amazing. But it's not that's not the level that I’m interested in.
 
 [00:15:02] Norm:  
 It's like in the old arcade days when people played Dance Dance Revolution, like in the movie Scott Pilgrim, they would like you would like people basically just memorize the moves
 
 [00:15:10] Adam:  
-well
+Well
 
 [00:15:10] Norm:  
-and go for score.
+And go for score.
 
 [00:15:11] Will:  
 I mean, it's like Tetris, though. Like you can get if you are good at Tetris and you put enough time in to generate like a flow state with Tetris, you can identify like you can just watch the board and know what’s coming
@@ -623,13 +623,13 @@ I mean, it's like Tetris, though. Like you can get if you are good at Tetris and
 It’s the flow state that I am interested in, not the memorization state,
 
 [00:15:25] Norm:  
-and that's which is the same as the difference between like playing Tetris where the Bricks are random, and playing a perfect game of like Pac Man or Donkey Kong.
+And that's which is the same as the difference between like playing Tetris where the Bricks are random, and playing a perfect game of like Pac Man or Donkey Kong.
 
 [00:15:33] Adam:  
 Yeah, and I appreciate the perfect game runs that people try. I read about that stuff in the course of the things that I'm interested in. But Beat Saber feels really good, and I like trying new songs. I like making them a little harder,
 
 [00:15:46] Will:  
-and it is in the same way that Tetris Effect, which came out on PSVR, and assuming Sony doesn't have an eternal license to that, will be on Quest. Sure, I'm sure this holiday. It’s like that game was designed to induce that flow state. Like it, the Tetsuo Miz Miz I can't remember his last. I just he’s just Miz. Anyway, designed that Tetris Effect game to induce that flow state.
+And it is in the same way that Tetris Effect, which came out on PSVR, and assuming Sony doesn't have an eternal license to that, will be on Quest. Sure, I'm sure this holiday. It’s like that game was designed to induce that flow state. Like it, the Tetsuo Miz Miz I can't remember his last. I just he’s just Miz. Anyway, designed that Tetris Effect game to induce that flow state.
 
 [00:16:11] Adam:  
 Ah, oh, awesome!
@@ -644,16 +644,16 @@ Like so, I'm really enjoying the Oculus Quest.
 It's really neat. I've spent some time with it. Finally,
 
 [00:16:19] Adam:  
-the lock to the room is really excellent. I'll tell you a feature I want. If you're a developer for Beat for Oculus Quest, I'd like to be able to flip on and off the external cameras at Any second.
+The lock to the room is really excellent. I'll tell you a feature I want. If you're a developer for Beat for Oculus Quest, I'd like to be able to flip on and off the external cameras at Any second.
 
 [00:16:30] Norm:  
 Yeah, on the desktop version you can. It's a shortcut. It's. I think it's a power consumption thing. Or
 
 [00:16:35] Will:  
-or
+Or
 
 [00:16:35] Adam:  
-that's fine. I just like the option. Yeah. I think I should have the option.
+That's fine. I just like the option. Yeah. I think I should have the option.
 
 [00:16:38] Norm:  
 Right.
@@ -770,7 +770,7 @@ Awesome. Yeah. Oh, nice. Because I've actually had to use I once went on a busin
 Oh, my God.
 
 [00:19:38] Adam:  
-and it literally was like
+And it literally was like
 
 [00:19:40] Norm:  
 1%.
@@ -794,7 +794,7 @@ I know that this week, since we all have that device and you're into it, I know 
 Yeah,
 
 [00:20:03] Norm:  
-adventuring party.
+Adventuring party.
 
 [00:20:04] Adam:  
 I love that.
@@ -893,7 +893,7 @@ I didn't watch it.
 I did. I didn't either. But like, there they launched a Mac Pro workstation desktop that starts at $6,000
 
 [00:21:44] Adam:  
-with a $1,000 monitor stand.
+With a $1,000 monitor stand.
 
 [00:21:47] Will:  
 Well, yeah, and a $6,000 monitor, $1,000 stand, and the $6,000 computer with a 256 gigabyte SSD in it.
@@ -908,7 +908,7 @@ That's the for the cheap one, the $6,000 one.
 Yeah,
 
 [00:22:00] Will:  
-it's offensive.
+It's offensive.
 
 [00:22:01] Adam:  
 That's it.
@@ -917,7 +917,7 @@ That's it.
 Is it is like I mean, what they're doing is making machine learning and like rendering workstations, which is fine. That's a great business to be in. But
 
 [00:22:12] Adam:  
-why sell your base model as an unusable brick?
+Why sell your base model as an unusable brick?
 
 [00:22:15] Will:  
 That's it.
@@ -986,7 +986,7 @@ She also did Punch Up on the final script for the 25th Bond film. That's Coming 
 Yeah.
 
 [00:24:29] Adam:  
-and what she said was, the women in Bond's universe need to be treated better. But what she said was, James Bond doesn't need to treat them better, but the James Bond universe needs to treat them better, which is a lovely distinction, by the way. I think that distinction betrays a deep understanding of the Bond oeuvre and Fleabag. So Fleabag is about a venal, narcissistic kind of terrible person played by Phoebe Waller-Bridge.
+And what she said was, the women in Bond's universe need to be treated better. But what she said was, James Bond doesn't need to treat them better, but the James Bond universe needs to treat them better, which is a lovely distinction, by the way. I think that distinction betrays a deep understanding of the Bond oeuvre and Fleabag. So Fleabag is about a venal, narcissistic kind of terrible person played by Phoebe Waller-Bridge.
 
 [00:25:06] Will:  
 Um, not the robot this time.
@@ -1028,10 +1028,10 @@ Okay.
 Okay. Perfect. Also on Amazon, and I'll give a recommendation. Good Omens. I've started watching that halfway through that. This is based on the Neil Gaiman, Terry Pratchett. Book
 
 [00:26:27] Adam:  
-from 30 years ago. Neil was actually the showrunner,
+From 30 years ago. Neil was actually the showrunner,
 
 [00:26:31] Norm:  
-and he wrote the script.
+And he wrote the script.
 
 [00:26:33] Adam:  
 He wrote the script, and I know Neil quite well. He is so chuffed to have this out in the world. He's so ecstatic.
@@ -1067,7 +1067,7 @@ Amazing.
 Like it was like a there's a Reddit thing where they do that. The
 
 [00:27:09] Adam:  
-exquisite corpse,
+Exquisite corpse,
 
 [00:27:10] Will:  
 exquisite corpse, yeah.
@@ -1094,7 +1094,7 @@ Michael Sheen.
 And David Tennant. And David Tennant are like ship them now
 
 [00:27:43] Adam:  
-as an angel and a demon.
+As an angel and a demon.
 
 [00:27:44] Will:  
 Who plays David Tennant? Plays the angel.
@@ -1148,7 +1148,7 @@ It was maybe the first Neil Gaiman novel I read, and I was just like, it was the
 Yeah,
 
 [00:28:19] Norm:  
-and the way it's made reminds me of like * Lemony Snicket* series * Unfortunate Events* that Netflix show has a lot of whimsy to it, like * Pushing Daisies*. And while comic book fans know Neil probably most for * Sandman*, and that's been kind of In the works for a very long time.
+And the way it's made reminds me of like * Lemony Snicket* series * Unfortunate Events* that Netflix show has a lot of whimsy to it, like * Pushing Daisies*. And while comic book fans know Neil probably most for * Sandman*, and that's been kind of In the works for a very long time.
 
 [00:28:34] Will:  
 An impossible project.
@@ -1175,7 +1175,7 @@ Okay. Well, Thursday of this week, Kevin Kelly will be interviewing Neal Stephen
 Oh,
 
 [00:28:54] Will:  
-awesome!
+Awesome!
 
 [00:28:54] Adam:  
 I believe at noon on Thursday. I think I am still coming back from Vegas, but I am going to try and see if I can get there in time about fall, which I think comes out today if I’m not incorrect.
@@ -1229,7 +1229,7 @@ Indeed, indeed.
 Yeah,
 
 [00:29:59] Adam:  
-those are the main points going on. I'm off to the Re Mars conference tomorrow afternoon.
+Those are the main points going on. I'm off to the Re Mars conference tomorrow afternoon.
 
 [00:30:06] Will:  
 So I watched Wandering Earth. I was paging through Netflix the other day.
@@ -1253,7 +1253,7 @@ Yeah.
 As the executive producer and presumably concept behind this Chinese produced science fiction movie. And
 
 [00:30:25] Adam:  
-from a Cixin, yeah, you're right, yeah,
+From a Cixin, yeah, you're right, yeah,
 
 [00:30:27] Will:  
 Yeah, yeah, and
@@ -1277,19 +1277,19 @@ I am dying to watch it. I. Now that I realize it's on Netflix, now that you told
 Yeah,
 
 [00:30:47] Adam:  
-the trailer looks wonderful, and it's this is, I believe, if I am not incorrect, this is like the biggest film to come out of the Chinese film industry.
+The trailer looks wonderful, and it's this is, I believe, if I am not incorrect, this is like the biggest film to come out of the Chinese film industry.
 
 [00:30:57] Will:  
 What I in terms of the
 
 [00:30:57] Adam:  
-raw dollars and the scope
+Raw dollars and the scope
 
 [00:30:59] Norm:  
-and the science fiction
+And the science fiction
 
 [00:30:59] Adam:  
-and the science fiction.
+And the science fiction.
 
 [00:31:00] Will:  
 It had yeah, it's like it's huge scope. Like the

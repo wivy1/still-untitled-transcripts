@@ -128,7 +128,7 @@ and thus was born Weyland-Yutani.
 This is it's almost like show
 
 [00:03:19] Will:  
-the gasket on that thing. It's a good gasket.
+The gasket on that thing. It's a good gasket.
 
 [00:03:21] Kishore:  
 All right. Let's keep this gasket chat going.
@@ -161,10 +161,10 @@ I don't know.
 How do you write a book While you're writing a book,
 
 [00:03:58] Will:  
-maybe. Well,
+Maybe. Well,
 
 [00:03:58] Adam:  
-here's the thing. This is ostensibly somewhat of a semi prequel because it takes place in the same universe as Three Body Problem.
+Here's the thing. This is ostensibly somewhat of a semi prequel because it takes place in the same universe as Three Body Problem.
 
 [00:04:06] Will:  
 Does it? Is does is it like a cultural cultural revolution story as well or no?
@@ -179,7 +179,7 @@ Oh that's great.
 And I don't know if you've ever read any accounts of ball lightning in which in the middle of a lightning storm, like a ball of what looks like cohesive plasma floats slowly through a room and then turns somebody to ash. Right? There's like. Ball lightning is weird. A significant number of human beings have witnessed it, like
 
 [00:04:54] Will:  
-like enough that it's probably not an imagination or a shared hallucination or anything.
+Like enough that it's probably not an imagination or a shared hallucination or anything.
 
 [00:04:57] Adam:  
 It's not a yeah. This doesn't fall into the realm of cryptozoology. This is a documented phenomenon, but it's still rare enough that we have no idea what it is. And Chishin Liu in this book, I know I'm butchering the name. I hope I'm not.
@@ -188,7 +188,7 @@ It's not a yeah. This doesn't fall into the realm of cryptozoology. This is a do
 I think
 
 [00:05:10] Adam:  
-getting close.
+Getting close.
 
 [00:05:11] Will:  
 I think that it's been a while since we talked about Three Body Problem, but I think that was what was we were told was correct.
@@ -197,7 +197,7 @@ I think that it's been a while since we talked about Three Body Problem, but I t
 So in this book is a deep and amazing explanation for ball lightning, which I'm guessing is theoretical, but
 
 [00:05:27] Will:  
-wow!
+Wow!
 
 [00:05:27] Adam:  
 Is so once it drops in the book, you're like, oh
@@ -215,7 +215,7 @@ It's just our spirits leaving our bodies and going up in space.
 I was gonna go I don't -
 
 [00:05:50] Will:  
-need to ask.
+Need to ask.
 
 [00:05:51] Adam:  
 This is one in which no. Spoiler like literally this is like Seveneves go in cold get to the drop and when that drop hits you it's gonna hit you like a ton of bricks
@@ -263,13 +263,13 @@ Yeah the microwave my parents had was one from 1969 with a knob on it
 Oh
 
 [00:06:33] Will:  
-and a clicking timer
+And a clicking timer
 
 [00:06:35] Adam:  
-those were beautiful yeah I had one of those
+Those were beautiful yeah I had one of those
 
 [00:06:37] Will:  
-lovely lovely device
+Lovely lovely device
 
 [00:06:38] Adam:  
 Amana?
@@ -329,7 +329,7 @@ But it ruined it. It kind of dulls the effect. I mean, we should talk about this
 Look, microwaves are exceedingly inexpensive. Right, you can buy a $70 microwave
 
 [00:07:50] Will:  
-unless they're attached to the wall.
+Unless they're attached to the wall.
 
 [00:07:52] Kishore:  
 Yeah, built-ins are not a good idea.
@@ -350,13 +350,13 @@ So there's a new paper out because you can put a grape in, and the ideal way to 
 Yeah, and so
 
 [00:08:26] Kishore:  
-and then you'll get some smoky grape smell, which isn't bad.
+And then you'll get some smoky grape smell, which isn't bad.
 
 [00:08:29] Adam:  
 Smoky grape smell,
 
 [00:08:30] Kishore:  
-and then you'll try to eat the grape, and I'll tell you that's a mistake.
+And then you'll try to eat the grape, and I'll tell you that's a mistake.
 
 [00:08:35] Will:  
 It's Maillard reaction, not good with grapes. Okay, good to know. So, so the interesting. So, a I had a real arc with this yesterday because I went from not knowing that this was a phenomenon
@@ -398,7 +398,7 @@ Well, but they also really love learning about how mutable language is.
 Yes,
 
 [00:09:27] Adam:  
-playing. You're right, and I'm interrupting you to tell you
+Playing. You're right, and I'm interrupting you to tell you
 
 [00:09:31] Will:  
 No, that's what we do here.
@@ -467,7 +467,7 @@ I actually tried this. I tried doing open mics about more than a decade ago, and
 Yeah.
 
 [00:12:30] Kishore:  
-which is a part laundromat, part cafe.
+Which is a part laundromat, part cafe.
 
 [00:12:33] Adam:  
 It's always been a hipster mecca for 30 years.
@@ -533,13 +533,13 @@ Somebody okay, and I'm not sure it's a. Okay, somebody tweeted at me. Hey, my da
 I mean, you could. So,
 
 [00:15:38] Adam:  
-can you bring enough energy through motion and contact?
+Can you bring enough energy through motion and contact?
 
 [00:15:42] Will:  
 That's kind of how pressure cookers work, right? I mean, pressure cookers work in two ways. They
 
 [00:15:46] Adam:  
-hold on to the energy.
+Hold on to the energy.
 
 [00:15:47] Will:  
 You allow more energy transfer because it's a higher pressure,
@@ -719,7 +719,7 @@ How so? How so
 What?
 
 [00:23:12] Kishore:  
-over times. And it's just like some some guy was like, I'm going to start studying this yellow bellied marmot in Colorado and just doing a continuous study on it, and it has been running since like 1962.
+Over times. And it's just like some some guy was like, I'm going to start studying this yellow bellied marmot in Colorado and just doing a continuous study on it, and it has been running since like 1962.
 
 [00:23:26] Adam:  
 Holy cow!
@@ -767,7 +767,7 @@ It's footage that was originally shot, and now they're showing it in 70 mil
 Wow.
 
 [00:24:41] Kishore:  
-over the summer. I like. I cry. I was crying during the trailer.
+Over the summer. I like. I cry. I was crying during the trailer.
 
 [00:24:45] Adam:  
 Oh my gosh!
@@ -776,7 +776,7 @@ Oh my gosh!
 It was just phenomenal. I was like, " What? Where did this come from?" And obviously, they're doing because of the 50th anniversary. But
 
 [00:24:53] Adam:  
-all space, all the time, 2019.
+All space, all the time, 2019.
 
 [00:24:55] Kishore:  
 Like you can see, like the the footage is so good that you can see as a Saturn is going up, you can see that sort of halo ring form around the the central rocket as it's sort of going through the atmosphere.
@@ -830,10 +830,10 @@ I love him. And yeah, so my wife was like, " You get to see one of your math fri
 He's incredible. The video he did where he basically used a massive set of dominoes and set them up to perform calculations
 
 [00:26:19] Adam:  
-to make a computer,
+To make a computer,
 
 [00:26:19] Kishore:  
-make a computer.
+Make a computer.
 
 [00:26:21] Will:  
 The well, I don't want to spoil it, but the thing from that book that we were talking about in the past at some point.
@@ -854,7 +854,7 @@ So something weird happened last week. Nintendo,
 Yeah,
 
 [00:26:49] Will:  
-makers of video games, out of the blue, released a Tetris game that you play against 98 other people.
+Makers of video games, out of the blue, released a Tetris game that you play against 98 other people.
 
 [00:26:56] Adam:  
 I've been reading about this.
@@ -863,7 +863,7 @@ I've been reading about this.
 I started playing it last night, and then I went and watched some people on Twitch play who are really good at Tetris and have kind of started breaking. So, so,
 
 [00:27:07] Adam:  
-so to be clear, this isn't just 99 people playing Tetris at the same time. There are aspects that make it a battle royale, right?
+So to be clear, this isn't just 99 people playing Tetris at the same time. There are aspects that make it a battle royale, right?
 
 [00:27:13] Will:  
 It is a battle royale in the way that PlayerUnknown's Battlegrounds or Fortnite or you know any of the other games that you're may or may not be aware of, or the Japanese movie or whatever.
@@ -875,7 +875,7 @@ And it seems to have been released as like an afterthought, right? Without a lot
 Nintendo it looks like it. It plays almost like a prototype, right? Like it's like a really clean, nice prototype. There is not any tutorial that explains how the mechanics work, and the way it works is you kind of want to like manage aggro with all the other players because when you
 
 [00:27:43] Adam:  
-you can see all of your other opponents on your central screen.
+You can see all of your other opponents on your central screen.
 
 [00:27:46] Will:  
 There is ninety forty-seven, 48 on each side, 49 on each side of you, and then one in the middle.
@@ -890,13 +890,13 @@ You said The word aggro in the context of Tetris. ,
 No, no no. This is the thing: is as you complete rows, you can take that row and send it to a specific player
 
 [00:28:03] Will:  
-and you can send it to a specific player, or you can send it to people in general. And the interesting thing is if you can get a bunch of people to be attacking you, then you can send each of your rows out to all of the other people that are attacking you. So you can turn like one finished row into 10 or 12 if you have 6, 10 or 12 people attacking you.
+And you can send it to a specific player, or you can send it to people in general. And the interesting thing is if you can get a bunch of people to be attacking you, then you can send each of your rows out to all of the other people that are attacking you. So you can turn like one finished row into 10 or 12 if you have 6, 10 or 12 people attacking you.
 
 [00:28:22] Adam:  
 Oh,
 
 [00:28:22] Will:  
-it ends up being like it is fiendishly complicated.
+It ends up being like it is fiendishly complicated.
 
 [00:28:28] Adam:  
 It's like a mental frame that's really hard to hold.
@@ -917,7 +917,7 @@ You're getting excited, Will.
 I know, I know. The squares. I've been thinking about it since I played it last night. The squares are each like a little mini representation of the other players' board, so you can see the other 98 players' boards pretty much all the time, just little tiny thumbnails of them. And it ends up being like this really mentally stimulating, like you doing the Tetris part, which is hard and gets going really really fast by the end, but also managing whether you're attacking people to like knock. There's this whole other badge thing we haven't even talked about. Doesn't matter. But yeah, it ends up being really really complicated and interesting. So
 
 [00:29:27] Kishore:  
-the game must have crazy phases because early when there's so many players. It must have like a rhythm to it. ,
+The game must have crazy phases because early when there's so many players. It must have like a rhythm to it. ,
 
 [00:29:34] Adam:  
 Apparently there are some games you join where you die almost immediately.
@@ -1103,13 +1103,13 @@ right?
 And I hear what sounds like a phone ringing, or
 
 [00:35:26] Adam:  
-yeah,
+Yeah,
 
 [00:35:26] Will:  
-it makes it
+It makes it
 
 [00:35:28] Adam:  
-it makes me crazy.
+It makes me crazy.
 
 [00:35:29] Will:  
 There has to be a German word for it
@@ -1154,7 +1154,7 @@ I think so.
 Okay, so
 
 [00:36:16] Adam:  
-thank you, Kishore, for joining us.
+Thank you, Kishore, for joining us.
 
 [00:36:17] Kishore:  
 Yeah, Absolutely.

@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:03] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:05] Adam:  
 Hello, gentlemen. Norm's still hiding. Norm and Will's still hiding behind microphones.
@@ -44,19 +44,19 @@ And on the other side of that, I mean, I don't think anyone in my house has had 
 Yeah,
 
 [00:02:53] Norm:  
-you know, a 17 year old, a 17 month old has plenty of mood swings, and we find resetting on a regular basis, resetting every day. Cogn- very consciously. Resetting our emotions and resetting how we're talking to each other is very important.
+You know, a 17 year old, a 17 month old has plenty of mood swings, and we find resetting on a regular basis, resetting every day. Cogn- very consciously. Resetting our emotions and resetting how we're talking to each other is very important.
 
 [00:03:10] Adam:  
 Yeah,
 
 [00:03:11] Norm:  
-because you can't have these like three to four day, you know, when things are normal, like ups and downs, where you know you're not talking to each other or you snap and let things build up. Like
+Because you can't have these like three to four day, you know, when things are normal, like ups and downs, where you know you're not talking to each other or you snap and let things build up. Like
 
 [00:03:22] Unknown speaker (Will or Adam):  
 yeah,
 
 [00:03:22] Norm:  
-that that doesn't work as well. We have to shorten that cycle. And in fact, having a 17 month old, I feel like helps me with that because I I'm already, but before we had to go into lockdown, I've already had to remind myself he can't control what's going on in his world, and I got to be empathetic to that. And now that is manifest in the greater world also.
+That that doesn't work as well. We have to shorten that cycle. And in fact, having a 17 month old, I feel like helps me with that because I I'm already, but before we had to go into lockdown, I've already had to remind myself he can't control what's going on in his world, and I got to be empathetic to that. And now that is manifest in the greater world also.
 
 [00:03:43] Adam:  
 Yeah, the only way to survive an infant or a toddler is to just give all the way into what is happening at this moment.
@@ -77,10 +77,10 @@ It really is, and I I also don't mean like you know there's a lot of denial of d
 Yeah,
 
 [00:05:58] Norm:  
-and it's like
+And it's like
 
 [00:05:59] Adam:  
-there's no scale, right? It feels like frequently or at different times or unexpected times the scale just disappears from your ability to deal.
+There's no scale, right? It feels like frequently or at different times or unexpected times the scale just disappears from your ability to deal.
 
 [00:06:07] Norm:  
 And going to the online communities are very wide ranging in their ability to the signal noise ratio for being empathetic. Like Twitter is not a good place to necessarily have an outlet and be vulnerable. And there are other. I mean, we're finding plenty of other places. Our Discord's a great place. I'm meeting new people there, and you sometimes going smaller, a lot better. Do you are there rituals that you do, Adam? That like you got to go back to reset yourself.
@@ -221,7 +221,7 @@ Yes yes
 Yeah yeah he went from that onto Men in Black right
 
 [00:14:38] Norm:  
-he did and the reason I want to bring that up there was an interesting Twitter thread that I was reading over the weekend of filmmakers in the '80s and '90s had unbelievable streaks in their run you know when you think of John Carpenter right Ridley Scott and
+He did and the reason I want to bring that up there was an interesting Twitter thread that I was reading over the weekend of filmmakers in the '80s and '90s had unbelievable streaks in their run you know when you think of John Carpenter right Ridley Scott and
 
 [00:14:54] Will:  
 Tony Scott
@@ -269,7 +269,7 @@ I remember texting Rick while he was working on that one, and I remember when it
 I so I remember
 
 [00:16:11] Adam:  
-too many films.
+Too many films.
 
 [00:16:13] Will:  
 There was a moment somewhere after the 21 Jump Street movies were gone when Lord and Miller were theoretically making a 21 Jump Street slash Men in Black crossover that was long rumored, and I like look Lord and Miller they did okay for themselves in the time after that. I'm fine with what they've done. I think you know Spider Verse pretty good. I'd watch that again. But I would love to see that Men in Black 21 Jump Street crossover with Channing Tatum and
@@ -332,7 +332,7 @@ Especially,
 Yeah
 
 [00:18:40] Adam:  
-she's been amazing since Once and Again. Yeah, she's been amazing since she was 12.
+She's been amazing since Once and Again. Yeah, she's been amazing since she was 12.
 
 [00:18:45] Norm:  
 I don't want to spoil this because you know both those seasons and now in the third season it builds up to the last two episodes having a lot of things coming together and reveals that make you reevaluate the what you've seen so far. But performance in the second season, I'm really curious. When you get to the end, are you like close to the end?
@@ -365,10 +365,10 @@ Oh
 Yeah, yeah, yeah! It's definitely nightmare fuel. If
 
 [00:20:06] Will:  
-they like the,
+They like the,
 
 [00:20:07] Adam:  
-like, popped up in your nightmare, you'd be like, " Oh, shit got real."
+Like, popped up in your nightmare, you'd be like, " Oh, shit got real."
 
 [00:20:10] Will:  
 They're like the anatomical models from the opening credits.
@@ -398,7 +398,7 @@ Yeah, it's like a little Snoopy cap.
 Ah,
 
 [00:20:40] Adam:  
-but yeah,
+But yeah,
 
 [00:20:41] Norm:  
 Yeah, yeah.
@@ -491,7 +491,7 @@ The low band. We put snaps on there, and so now it's
 Oh nice
 
 [00:24:15] Norm:  
-one band, and then we just snap it.
+One band, and then we just snap it.
 
 [00:24:17] Will:  
 Well, it's like a respirator. It's like the way your respirator goes on. So you hook it around your like my respirator. I hook it around my neck and then pull it up over the top of my head, and it kind of hooks the top of my head.
@@ -548,7 +548,7 @@ Oh,
 I
 
 [00:26:21] Will:  
-still, still doing it for you.
+Still, still doing it for you.
 
 [00:26:23] Adam:  
 Oh my God! Like, even though the material is tough, I find that film so beautiful, and the performances so moving, and feel so real. And to be honest, as a, I'm not a filmmaker, but as a storyteller in visual mediums that that are film adjacent, it's hard for me to turn off the button that wants to look for the cuts. And so, actually, in successive viewings, I'm more able to. This is like the third time I've watched it. I'm more able to sort of give up that stuff and really glory in how precise the pacing of the storytelling is, given that they shot it completely, perfectly, linearly. It's bizarre.
@@ -656,13 +656,13 @@ How is the skin just a sheet of like plastic that you fold over? Yeah,
 Yeah, it is plastic. They and they launched it with different skins, so you can find these on eBay. But like, there's a shark skin and different ones. This is the koi fish ones has the
 
 [00:30:37] Will:  
-that's so good.
+That's so good.
 
 [00:30:38] Adam:  
 That's beautiful
 
 [00:30:39] Norm:  
-whiskers, and it's their. I think their only official automaton that they've done.
+Whiskers, and it's their. I think their only official automaton that they've done.
 
 [00:30:46] Will:  
 Wow! So we've been we went we did Lego this weekend too. We went through the pile of shame in the garage that we bought but never built, and did the Simpsons house, which is it's incredible. It's so good.
@@ -773,7 +773,7 @@ I'm hoping to churn out a few more this week.
 All righty,
 
 [00:34:20] Will:  
-cool.
+Cool.
 
 [00:34:20] Norm:  
 All right. Well, till then, we'll see you guys next week, and we'll do a spoiler cast then.

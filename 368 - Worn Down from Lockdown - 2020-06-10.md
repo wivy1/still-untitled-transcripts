@@ -35,7 +35,7 @@ What was that background? Was that called Neil deGrasse Tyson's pajamas?
 Uh, No, that
 
 [00:00:37] Norm:  
-for people with the audio, it's a starscape. That's what it is.
+For people with the audio, it's a starscape. That's what it is.
 
 [00:00:41] Adam:  
 His tie or his pajamas, or maybe his. I'm sure he wears one of those really long sleeping caps.
@@ -44,7 +44,7 @@ His tie or his pajamas, or maybe his. I'm sure he wears one of those really long
 This is one of the - God, really? This is one of the 25th anniversary Hubble images. I don't remember which one, but I think it's a nebula of some kind. It's nebulous what the picture is actually of. I have
 
 [00:00:59] Adam:  
-nebulous. Well done.
+Nebulous. Well done.
 
 [00:01:00] Will:  
 I can just.
@@ -56,7 +56,7 @@ Well, Will as you're figuring out
 As you're scrolling through background.
 
 [00:01:04] Norm:  
-and the people listening to the audio who can't see it, I wanna talk about well, last week, of course, if you listened to the podcast, we you know we had a conversation here, and on This Is Only a Test about what's going on in the world, and it was as if you've listened to it was kind of a hard conversation for even us to talk through and verbalize, and I want to thank people for listening because the feedback was really encouraging.
+And the people listening to the audio who can't see it, I wanna talk about well, last week, of course, if you listened to the podcast, we you know we had a conversation here, and on This Is Only a Test about what's going on in the world, and it was as if you've listened to it was kind of a hard conversation for even us to talk through and verbalize, and I want to thank people for listening because the feedback was really encouraging.
 
 [00:01:33] Adam:  
 The feedback was like so encouraging. I was really really moved by yeah, our conversation felt accepted and processed, and that's what we were doing. We were accepting the situation for what it is and attempting to process it with each other, and of course, we're all doing that with ourselves, but it. It is incumbent on us, as all of us, as citizens, going through this really difficult time in the world, to process this stuff and talk honestly about it. And I I'm very - I was very chuffed to use a British, wonderful British word. I was chuffed to see the response to our conversation last week.
@@ -89,7 +89,7 @@ I mean, yeah, every single one of those videos of people getting shot or pellete
 I mean,
 
 [00:05:48] Adam:  
-and it's engendering just like we were talking about with the podcast a set of really, really important conversations where I think culturally. The Overton window is shifting in the in a way that I am hopeful about.
+And it's engendering just like we were talking about with the podcast a set of really, really important conversations where I think culturally. The Overton window is shifting in the in a way that I am hopeful about.
 
 [00:06:07] Norm:  
 Yeah. It also brings to light the types of dialogue we see on social media, and we talked about last week how social media, as much as it's a tool to propagate the sharing of information and facilitate conversation to some extent, the kind of very by nature the short form format of it doesn't allow for a lot of context to be shared and allows for a lot of things to be taken in ways that they weren't meant to be taken, and which is a way that you know conflict gets fueled.
@@ -131,7 +131,7 @@ It was all like this. Everyone was like, and I was like, " You all look like I f
 And that's because you know there's a there's so much, and we're all internalizing it, and as active as we can be, and it's it's very draining, right? Which is why we know that a lot of people tune in and watch what we make as a way to kind of balance what's going on in the world and in their own lives. And
 
 [00:09:35] Adam:  
-well, right right, right. I mean, I very much appreciate that people feel like the videos that we're putting out are a safe space to kind of down regulate, and that that's a that feels important, right? That's - I use these videos that I watch for the same exact reason. Kind of get my head straight, and every day carries with it so many weird, hidden, strange feelings, and it was fascinating to see the whole tested team kind of feel downtrodden because it. We're three months into this. We're it's about the 12th week. Am I right?
+Well, right right, right. I mean, I very much appreciate that people feel like the videos that we're putting out are a safe space to kind of down regulate, and that that's a that feels important, right? That's - I use these videos that I watch for the same exact reason. Kind of get my head straight, and every day carries with it so many weird, hidden, strange feelings, and it was fascinating to see the whole tested team kind of feel downtrodden because it. We're three months into this. We're it's about the 12th week. Am I right?
 
 [00:10:14] Norm:  
 That's right. Yeah.
@@ -182,7 +182,7 @@ Yeah,
 I mean, I hope that years down the line, when we look at this time, it's gonna be we're gonna see changes that actually happen, of course, but we're also gonna see the quarantine and lockdown period, which we don't know how long. We could be at the very beginning of this. It could be another year and a half, two years until a vaccine, but a time. That that fosters creativity and introspection, right? And people being home and having more time themselves is one gonna be make people more thoughtful, and two, maybe we're gonna see a lot of really cool creative output from it, from literature to you know, different types of storytelling. We've gone through the people improving their home video production phase, and that was like the first month. We've gone through the bread making phase. I'm in the redo the house phase. We're like,
 
 [00:14:22] Adam:  
-oh, okay.
+Oh, okay.
 
 [00:14:22] Norm:  
 I'm like, I'm so we're looking at the same walls, the same setup, and literally this past weekend we spent two days literally cleaning, like reversing the living room, just putting everything on the opposite side.
@@ -194,7 +194,7 @@ Nothing is better. I listen. We did this over the past couple of years. We've do
 It's taking stock, right? Yeah, taking stock of all the things you've accumulated, and just as it's being introspective in a way that you relate to the place you live, if you're lucky to you know to have a home and to be able to have that space, yeah,
 
 [00:15:24] Adam:  
-indeed.
+Indeed.
 
 [00:15:25] Will:  
 It's funny the paper towel paper towels have become kind of a metaphor for the way we've changed in our house because you know we used to use paper towels completely thoughtlessly and you need something to wipe up three dots of water on the counter you grab a paper towel you swipe and it goes in the compost I'm like wow what a Christ what an asshole Cady Coleman at ORD Camp a few years ago did a talk, and she was telling us how she and Kjell, Kjell Lindgren, were talking about how they bathed and how they use consumable stuff on the space station. And Cady said she would get a paper towel when she was on orbit, and she would use it. She'd use one little tiny corner one day, and then she'd fold it up and put it someplace in a Ziploc and use it the next day to wipe her mouth when she was eating lunch or whatever. And then and she would use every single piece of the paper towel. That's amazing. And during the first like two months of this, when paper goods were in kind of tight supply, I think we used two rolls of paper towels, and most of them were for things that like you really don't want to use. Like we got out a bunch of rags and you know got some dish rags out and started using that stuff for more things than we ever would before. Really, no change. No, I mean, it meant that when we washed the towels every other day, there was a few more things in the washing machine using paper towel paper nap sorry cloth towels cloth napkins
@@ -212,7 +212,7 @@ We. Both my wife and I grew up in households in the '70s where paper towels were
 Oh,
 
 [00:16:59] Adam:  
-like, and so we joke now that paper towels are our fancy napkins.
+Like, and so we joke now that paper towels are our fancy napkins.
 
 [00:17:04] Will:  
 Well, we what's they what's the selecta size? No, you got those selecta size ones out, and you're like they're perfect. They're exactly the right size for your face.
@@ -227,7 +227,7 @@ Rag life. That's good. A good rag is a precious thing.
 I mean, it's like I feel in a weird mood, right? Because last week we were addressing the very intense stuff that was going on, and this week
 
 [00:17:30] Will:  
-still,
+Still,
 
 [00:17:30] Adam:  
 I still going on.
@@ -269,7 +269,7 @@ Yeah,
 Dragon. I mean, that they're
 
 [00:19:39] Adam:  
-historical.
+Historical.
 
 [00:19:40] Norm:  
 Yes, and there was a whole delay. I mean, two weeks ago, you were getting ready, Adam, to do a live stream with Discovery, watching a launch. Of course, as we all know now, because through the weather, it was pushed to Saturday, and then it went off without a hitch.
@@ -293,7 +293,7 @@ It's funny. We, the last. I mean, obviously, the last time that happened was in 
 I've never seen. I mean, I've never seen daytime, a rocket launch. I think the one I went for InSight a couple years ago was through haze, and so we could hear it but not see it. But I hear that. The brightness of it is something that you cannot really communicate, even with video. Just how bright that rocket is,
 
 [00:21:01] Will:  
-even like the little ones that I've seen from far away. Because you know, when you're in Florida and at Disney, and they launch something from Canaveral, you can see it a minute after launch or whatever. Like you still see them, and it was a tiny, tiny point of dark and a lot of light. Is what I remember.
+Even like the little ones that I've seen from far away. Because you know, when you're in Florida and at Disney, and they launch something from Canaveral, you can see it a minute after launch or whatever. Like you still see them, and it was a tiny, tiny point of dark and a lot of light. Is what I remember.
 
 [00:21:19] Adam:  
 Yeah, and it was inspiring as a lesson in what human beings can do when they work collaboratively. I really I believe in that message. I believe in exploration, and I believe in that mission. And it was really exciting to see it work. It's just super gratifying.
@@ -302,7 +302,7 @@ Yeah, and it was inspiring as a lesson in what human beings can do when they wor
 Yeah, you guys watching anything? So anytime,
 
 [00:21:45] Adam:  
-we just spent the last couple of days burning through two of my favorite David Mamet films.
+We just spent the last couple of days burning through two of my favorite David Mamet films.
 
 [00:21:53] Will:  
 Ooh,
@@ -350,7 +350,7 @@ Right? Or and the biggest of the most egregious example of this is Jagged Edge, 
 There must be a supercut, right? Where,
 
 [00:23:29] Adam:  
-but Ronin not only has an opening credit that says Ronin in feudal Japan, the Ronin was a masterless samurai.
+But Ronin not only has an opening credit that says Ronin in feudal Japan, the Ronin was a masterless samurai.
 
 [00:23:38] Will:  
 Oh boy!
@@ -446,7 +446,7 @@ They're all winners and amazing sound designers and sound editors.
 Yeah,
 
 [00:28:20] Norm:  
-but the whole spectrum of you know foley to special effects audio to dialog to ADR, all that stuff.
+But the whole spectrum of you know foley to special effects audio to dialog to ADR, all that stuff.
 
 [00:28:29] Adam:  
 I've been watching a ton of videos online of This Old Tony, who's a YouTube maker, very entertaining, very unassuming, with some lots of really great, great, great shop advice and actual execution of said shop advice. It's been all the machine tools for me. I can't stop watching videos of machine tool operation.
@@ -455,10 +455,10 @@ I've been watching a ton of videos online of This Old Tony, who's a YouTube make
 And I know that speaking of YouTubers who do shop work, we are doing well, [T is / tease?] a collaboration that's coming up in the coming months with Andrew Klein, who's who reached out to you after a live stream. After a Q and A,
 
 [00:29:11] Adam:  
-yes,
+Yes,
 
 [00:29:11] Norm:  
-working with you on a workbench.
+Working with you on a workbench.
 
 [00:29:13] Adam:  
 Yes, someone was asking me about my bench, and I talked about the bench, and then I talked about making one, and talked about various options that I understood I needed something. And Andrew reached out and said, " I make these benches." I was actually familiar with his vises, which have a plexi front with visible gears and two speeds for operating the vise, so that you can operate it fast for opening it quickly and slow. And there's some really cool linkages in there. And Andrew is in the middle of making me a workbench, and the wood for this workbench is monolithic. Actually, it looks like it's going to be two giant slabs of monolithic wood boards.
@@ -530,13 +530,13 @@ I know. It's with another YouTuber. Has to do with numbers.
 Oh, nice! Yes,
 
 [00:33:43] Norm:  
-that's you guys. Well, I think you guys will really enjoy that. And then
+That's you guys. Well, I think you guys will really enjoy that. And then
 
 [00:33:47] Adam:  
-one of the last ones we did before
+One of the last ones we did before
 
 [00:33:49] Norm:  
-it is. We have like three that we have not published yet from that, and I think timing-wise, we just want to get this one because you're making so much stuff. And then I will also say,
+It is. We have like three that we have not published yet from that, and I think timing-wise, we just want to get this one because you're making so much stuff. And then I will also say,
 
 [00:33:58] Adam:  
 I just uploaded three new one-day builds from last week.

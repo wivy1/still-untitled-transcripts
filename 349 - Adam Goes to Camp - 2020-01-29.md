@@ -11,7 +11,7 @@ Welcome to Still Untitled: The Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:03] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:03] Adam:  
 Good morning, everybody.
@@ -32,7 +32,7 @@ I love how much like all the Tested folks have been coming to me in the last cou
 Yeah,
 
 [00:00:24] Adam:  
-it's like a winter coat.
+It's like a winter coat.
 
 [00:00:25] Will:  
 I have four of these now,
@@ -41,7 +41,7 @@ I have four of these now,
 Oh, I have.
 
 [00:00:27] Will:  
-and it's the people gave me so much grief.
+And it's the people gave me so much grief.
 
 [00:00:31] Adam:  
 So, just to be clear, we're wearing American Giant hoodies that were a lovely Christmas gift from the amazing folks at American Giant to the Tested crew, and we put up a picture on social media last week, and they sewed our Savage Meatball patches onto the shoulder, and everyone on Tested is just really enjoying the warmth of these hoodies.
@@ -56,7 +56,7 @@ Really looking forward to you opening up your new restaurant, Savage Meatballs.
 Um,
 
 [00:01:00] Adam:  
-sweaty, cloudy with a chance of. Um. Yes, we just got back from. We just, you know, what I kept on thinking this weekend.
+Sweaty, cloudy with a chance of. Um. Yes, we just got back from. We just, you know, what I kept on thinking this weekend.
 
 [00:01:07] Will:  
 What did you keep on thinking this weekend?
@@ -83,10 +83,10 @@ We have talked about it in the past, but it is an unconference, which means that
 So that's part of it. But the other part of it is that you show up on Friday at like two p.m. to hear the opening plenary session, and then start to think about what you'd like to talk about and what you'd like to hear other people talk about, and then you go that night until like two or three in the morning,
 
 [00:02:23] Will:  
-or five,
+Or five,
 
 [00:02:24] Adam:  
-or five, and then you wake up the next day and do it again from noon until seven o'clock the following. That is Sunday morning, and I did the full ORD experience. I lasted until seven in the morning, and then we all went out for breakfast. You, me, Fitz and Dan Shapiro.
+Or five, and then you wake up the next day and do it again from noon until seven o'clock the following. That is Sunday morning, and I did the full ORD experience. I lasted until seven in the morning, and then we all went out for breakfast. You, me, Fitz and Dan Shapiro.
 
 [00:02:38] Will:  
 That's the first time I've done that one, by the way.
@@ -116,7 +116,7 @@ We were playing werewolf,
 Yeah,
 
 [00:02:54] Adam:  
-from like one to four in the morning.
+From like one to four in the morning.
 
 [00:02:56] Will:  
 That was the most people I've ever seen. I've, I think I've made it to seven every year, but maybe one.
@@ -149,10 +149,10 @@ There are bean bags. There are pianos. There are quiet corners everywhere, and I
 So yeah, I mean, the tracks are the main thing. The whole idea of the unconference is to recreate the interesting hallway conversations that you have at a good conference with like interesting people,
 
 [00:03:48] Adam:  
-which are the only truly interesting parts of most conferences. Is the hallway conversations? Yeah,
+Which are the only truly interesting parts of most conferences. Is the hallway conversations? Yeah,
 
 [00:03:53] Norm:  
-it's why Pixar has the bathrooms designed the way they are.
+It's why Pixar has the bathrooms designed the way they are.
 
 [00:03:56] Adam:  
 Oh, really?
@@ -173,7 +173,7 @@ Well, so you go, you pick some sessions you want to go talk. See, usually I reco
 Pac-Man rule for conversation is so freaking awesome. I mean, I didn't
 
 [00:04:33] Norm:  
-explain it.
+Explain it.
 
 [00:04:33] Adam:  
 It's something I do anyway.
@@ -197,7 +197,7 @@ And it's a wonderful practice that benefits in daily walks of life, all the time
 Truly,
 
 [00:05:05] Will:  
-the other things that they've talked about that over the last couple of years have been become very important. We've had a extended conversation about mansplaining. That we've that Dan Shapiro gave a really good talk last year in the opening plenary. It's like, hey, look around. If everybody in this room looks like you, then look look at the number of people, and then roll a D20. If there's 20 people in the room and you don't roll a natural 20, probably wait your turn to talk. Right, let everybody else talk.
+The other things that they've talked about that over the last couple of years have been become very important. We've had a extended conversation about mansplaining. That we've that Dan Shapiro gave a really good talk last year in the opening plenary. It's like, hey, look around. If everybody in this room looks like you, then look look at the number of people, and then roll a D20. If there's 20 people in the room and you don't roll a natural 20, probably wait your turn to talk. Right, let everybody else talk.
 
 [00:05:31] Adam:  
 And his talk was a little controversial with some attendees.
@@ -221,7 +221,7 @@ They call that a podcast.
 That's I look. I make that joke every year, multiple times. It is a good joke. To a much more diverse group of
 
 [00:06:07] Adam:  
-it was about as diverse is one of the more diverse environments I've spent time in since I spent a lot of time working with the Obama White House. Like that was it was a really remarkable group. I walk into the conference and I am I'm sidled up next to someone who's walking next to me and we say good morning and we have never met before and we start chatting and I say what brings you to ORD Camp, which is a much nicer thing than what do you do?
+It was about as diverse is one of the more diverse environments I've spent time in since I spent a lot of time working with the Obama White House. Like that was it was a really remarkable group. I walk into the conference and I am I'm sidled up next to someone who's walking next to me and we say good morning and we have never met before and we start chatting and I say what brings you to ORD Camp, which is a much nicer thing than what do you do?
 
 [00:06:33] Will:  
 Yeah,
@@ -260,13 +260,13 @@ Well, and but the funny thing that came out of that was the women in the audienc
 Yeah, Mike Massimino is a giant,
 
 [00:08:28] Will:  
-enormous.
+Enormous.
 
 [00:08:29] Adam:  
 Yeah,
 
 [00:08:29] Will:  
-and like the fit analysis of all of these things is all over the place. So like, Cady's uncomfortable. The thing we learned is that the people who are big are equally uncomfortable in different ways.
+And like the fit analysis of all of these things is all over the place. So like, Cady's uncomfortable. The thing we learned is that the people who are big are equally uncomfortable in different ways.
 
 [00:08:41] Adam:  
 Yeah, and that like being in space is super. Like Kjell and Don did a whole thing about how rough a spacewalk is.
@@ -275,7 +275,7 @@ Yeah, and that like being in space is super. Like Kjell and Don did a whole thin
 The fingernails was
 
 [00:08:49] Adam:  
-yeah losing their fingernails.
+Yeah losing their fingernails.
 
 [00:08:50] Will:  
 So. But then somebody said, " Hey, it's this is probably like what knights felt like armor was." And a guy who does combat archaeology, I can't remember,
@@ -287,7 +287,7 @@ but he's actually like a foremost historical European martial arts fighter. Brou
 I got to help him put it on,
 
 [00:09:13] Adam:  
-dude. Check, we'll post this, but check out Mary Robinette Ford wearing the A Seven. Look at the joy on her face!
+Dude. Check, we'll post this, but check out Mary Robinette Ford wearing the A Seven. Look at the joy on her face!
 
 [00:09:19] Norm:  
 That's great.
@@ -329,13 +329,13 @@ She is. I was on her channel last night. Yeah, I was like she did four clubs on 
 Right
 
 [00:10:53] Will:  
-from a toss, and I was just like,
+From a toss, and I was just like,
 
 [00:10:56] Adam:  
-and
+And
 
 [00:10:57] Will:  
-and got on the first try.
+And got on the first try.
 
 [00:10:57] Adam:  
 And we're she had a lot of patience with me. I was passing clubs with her after about 10 minutes, and I like there's I haven't talked about passing clubs on the podcast before. Okay, when you first get obsessed with juggling, you juggle three balls, and then you matriculate to clubs. Like learning anything, there's diminishing returns to the skill acquisition, right? The better you get, the slower your progress gets because
@@ -401,7 +401,7 @@ Okay.
 In fact, apparently the way.
 
 [00:12:55] Will:  
-two hands.
+Two hands.
 
 [00:12:55] Adam:  
 Yeah. Apparently the way that I can do four, which is, two balls in each hand, but in a circle going inwards.
@@ -422,7 +422,7 @@ So she actually has some instruction on her channel for doing five, and I'm exci
 So
 
 [00:13:30] Adam:  
-you can hear it in my voice.
+You can hear it in my voice.
 
 [00:13:32] Will:  
 I slept five hours between Thursday night and I slept Thursday night, and then Friday night I slept like three hours, and Saturday night I didn't sleep at all until I got home on Sunday.
@@ -452,7 +452,7 @@ Yes, I took a taxidermy class and made a little nightmare fuel mouse.
 What?
 
 [00:14:04] Adam:  
-in a taxidermy class. Yeah,
+In a taxidermy class. Yeah,
 
 [00:14:06] Norm:  
 Hold on. You can fly with that?
@@ -491,7 +491,7 @@ Well, yes, you want to. You the frozen keeps the viscera together
 Exactly,
 
 [00:14:45] Adam:  
-but you also need them thawed enough to be able to peel the viscera off the. Yeah, so it's okay. It's totally, and my lab partner was a. Was a neuroscientist who cut apart mice every day, so I had a total ringer as my lab partner, which is why this is so good. We did this together. It was that was awesome.
+But you also need them thawed enough to be able to peel the viscera off the. Yeah, so it's okay. It's totally, and my lab partner was a. Was a neuroscientist who cut apart mice every day, so I had a total ringer as my lab partner, which is why this is so good. We did this together. It was that was awesome.
 
 [00:15:06] Norm:  
 That and then you are preserving and stuffing.
@@ -506,10 +506,10 @@ Kowal.
 Kowal talked about space and space for women, and that's where she talked extensively about in the NBL when women are in the suit, they literally have to have pillows padding around them, otherwise they'll fall inside the suit
 
 [00:15:37] Norm:  
-because there is so much empty,
+Because there is so much empty,
 
 [00:15:38] Adam:  
-so much empty space because of who it's built for, right? And how hard it is to accommodate the different body types.
+So much empty space because of who it's built for, right? And how hard it is to accommodate the different body types.
 
 [00:15:44] Will:  
 It's one of the big challenges in the new suit design. It's the thing I learned last year from that session. Let's see. I learned how to make Spam musubi.
@@ -518,25 +518,25 @@ It's one of the big challenges in the new suit design. It's the thing I learned 
 I saw something you posted. Yeah, a mold you put in
 
 [00:15:55] Will:  
-mold to put the sushi rice in, and you jam it down there. But the trick I learned is that if you use the bacon Spam instead of the Spam Spam, and you cut 12 slices per can. That gives you the right ratio of rice to Spam to nori, and then you can put whatever kind of sauces you want in between. Glaze the Spam if you want to put some pineapple or something on. I didn't know I liked Spam musubi until earlier this year. I helped a guy. I help I helped the archaeologist put on the full set of steel armor. It's fascinating how different that is than putting on your costume armor.
+Mold to put the sushi rice in, and you jam it down there. But the trick I learned is that if you use the bacon Spam instead of the Spam Spam, and you cut 12 slices per can. That gives you the right ratio of rice to Spam to nori, and then you can put whatever kind of sauces you want in between. Glaze the Spam if you want to put some pineapple or something on. I didn't know I liked Spam musubi until earlier this year. I helped a guy. I help I helped the archaeologist put on the full set of steel armor. It's fascinating how different that is than putting on your costume armor.
 
 [00:16:28] Adam:  
 Yeah,
 
 [00:16:28] Will:  
-because your stuff is mostly aluminum.
+Because your stuff is mostly aluminum.
 
 [00:16:30] Adam:  
 Yeah,
 
 [00:16:30] Will:  
-so it's a very light.
+So it's a very light.
 
 [00:16:32] Adam:  
 Yeah,
 
 [00:16:32] Will:  
-but and but b all of his stuff is attached the way that the they actually would have done it. So there is like laces on the shoulders that pull up the arms
+But and but b all of his stuff is attached the way that the they actually would have done it. So there is like laces on the shoulders that pull up the arms
 
 [00:16:40] Adam:  
 Oh yeah  internal structures that hold it in orientation and distribute the weight across like because that one sits on his waist.
@@ -560,7 +560,7 @@ You get really dirty because he had spent time polishing it.
 Gambeson,
 
 [00:17:01] Adam:  
-but yeah, yeah, gambeson is leather actually.
+But yeah, yeah, gambeson is leather actually.
 
 [00:17:04] Will:  
 Oh, okay.
@@ -578,7 +578,7 @@ But he wore it for hours. He was like, it's perfectly comfortable. Once I get it
 And Don Don Pettit, who's like, you know, if Jamie Hyneman went to NASA, right, the polymath, who's really good at kind of everything, trying interested in everything,
 
 [00:17:33] Norm:  
-amazing photographer.
+Amazing photographer.
 
 [00:17:34] Adam:  
 And by the way, do you know how he got some of those night shots? He modified a drill to spin at the same speed that Earth moves past the space station, so that he could do long exposures.
@@ -602,10 +602,10 @@ Good God! What is he doing with that in his garage?
 So he was able to double check that and actually publish a paper on the effect of a near and that's within the range of the moon's. The by the way, the vacuum on the surface of the moon is different depending on where you are and what time of day it is
 
 [00:18:34] Will:  
-because of the
+Because of the
 
 [00:18:35] Adam:  
-because of solar radiation and particles, right? So sometimes it's like Don was saying it's a bandwidth, not a yeah. These are the kind of things that we were going over.
+Because of solar radiation and particles, right? So sometimes it's like Don was saying it's a bandwidth, not a yeah. These are the kind of things that we were going over.
 
 [00:18:44] Will:  
 I got to I had a lovely conversation about grief and pets and mindfulness with a couple of old friends that was just because everybody's kind of under the FrieNDA don't don't share the things we're. Breaking, I mean, don't yell at us, Fitz. You tend to share things you maybe wouldn't in a more normal circumstance, and it ends up being a place that as one person said to me this is the place that I have the most meaningful conversations with other men throughout the entire year, and I need to figure out how to make that happen in the rest of my real life.
@@ -614,13 +614,13 @@ I got to I had a lovely conversation about grief and pets and mindfulness with a
 It feels it's very safe place, and that is hard to overstate how safe it feels. You are as approachable as you want to be, and
 
 [00:19:32] Will:  
-you can feel like a normal person. Like
+You can feel like a normal person. Like
 
 [00:19:35] Adam:  
-indeed,
+Indeed,
 
 [00:19:35] Will:  
-and it's amazing. Like it is one. I know we're getting long.
+And it's amazing. Like it is one. I know we're getting long.
 
 [00:19:42] Norm:  
 No, no, we're good.
@@ -689,19 +689,19 @@ In 2017, right after the election,
 Oh, I'll bet
 
 [00:21:26] Will:  
-we it was a completely different tenor, right?
+We it was a completely different tenor, right?
 
 [00:21:29] Adam:  
 I imagine
 
 [00:21:29] Will:  
-it was. People went the year that the Muslim ban landed. All of the attorneys and people to support them went to O'Hare. Like, just we're like, guys, we got to go. We're going to go to O'Hare, and they were part of the people that set up the defense fund. In like, they bought one way tickets, went into the terminal, and sat with people who were stuck behind to help them get out.
+It was. People went the year that the Muslim ban landed. All of the attorneys and people to support them went to O'Hare. Like, just we're like, guys, we got to go. We're going to go to O'Hare, and they were part of the people that set up the defense fund. In like, they bought one way tickets, went into the terminal, and sat with people who were stuck behind to help them get out.
 
 [00:21:52] Adam:  
 I know that you're not supposed to name names, but I will name this one, which is that Fitz took me on a tour of his collection of storage media. It's
 
 [00:21:59] Will:  
-so good, isn't it?
+So good, isn't it?
 
 [00:22:00] Adam:  
 Oh my god! And we are. Very weirdly, simpatico in our collecting proclivities.
@@ -716,13 +716,13 @@ I got to see the very smallest cassette ever built and the largest cassette ever
 How small? The
 
 [00:22:13] Adam:  
-smallest cassette is this big, and the largest looks like a normal tape cassette, except it's this big and it's real.
+Smallest cassette is this big, and the largest looks like a normal tape cassette, except it's this big and it's real.
 
 [00:22:18] Will:  
 It's yeah, it works. Did you see that? Did he show you the vinyl tape? The German
 
 [00:22:25] Adam:  
-the grooved tape.
+The grooved tape.
 
 [00:22:27] Will:  
 I don't. I'm so phenomenally curious about how that works.
@@ -755,7 +755,7 @@ The they have a he has a spare magnet from the Tevatron.
 Right. Which
 
 [00:22:48] Will:  
-because why not? It weighs 850 pounds.
+Because why not? It weighs 850 pounds.
 
 [00:22:51] Adam:  
 It's beautiful.
@@ -773,7 +773,7 @@ The after they got rid of the cork board, but before they started like manufactu
 And he talked about he was showing how because it had been. Stamped out of steel, had all these sharp edges. You could cut your hands to ribbons on this thing. Trying to pull these out,
 
 [00:23:07] Will:  
-like an old PC case.
+Like an old PC case.
 
 [00:23:08] Adam:  
 In fact, he pointed out that the protocol for putting in the bottom rack, the very bottom rack, was to get it somewhat in and then lie down on the ground and use your feet to kick it. The last couple, because that was the only way to not over. Yeah,
@@ -803,7 +803,7 @@ It is. It is. It's intensely personal. It basically brings like a werewolf type 
 Yeah,
 
 [00:23:53] Will:  
-with Tommy and Cory and Max and. Basically, it crams like a werewolf type game into a five player, two person experience. So you can play that with just one other person, maybe not your partner. And then I also played Wavelength, which is I think the best party game I've ever played.
+With Tommy and Cory and Max and. Basically, it crams like a werewolf type game into a five player, two person experience. So you can play that with just one other person, maybe not your partner. And then I also played Wavelength, which is I think the best party game I've ever played.
 
 [00:24:11] Norm:  
 Really?
@@ -818,10 +818,10 @@ Right.
 And you have to look at where that range is on the semicircle, cover it up, and then you have to figure out a clue that's going to tell your other players how to turn this red needle to hit that range based on the range that you picked before. Ooh. So if you picked,
 
 [00:24:53] Norm:  
-but do they see the dipoles? They know the
+But do they see the dipoles? They know the
 
 [00:24:55] Will:  
-they know the dipoles. Okay. But they don't know the range.
+They know the dipoles. Okay. But they don't know the range.
 
 [00:24:58] Adam:  
 Where between them?
@@ -854,7 +854,7 @@ If I pick dog fighting,
 Oh,
 
 [00:25:20] Adam:  
-that's way in the Star Wars category.
+That's way in the Star Wars category.
 
 [00:25:22] Will:  
 But is it all the way in the Star Wars? Is it like 10% out of the Star Wars? Is it 20% of the range?
@@ -875,7 +875,7 @@ It is like so I got to play with a bunch of journalists and pedants and writers.
 Best People play games with
 
 [00:25:43] Will:  
-well to play this like this game is all about precision and language. And we had some fascinating conversations based on the things people chose because sometimes you're like people start talking like you give the clue and people start talking like fuck yeah I got this one.
+Well to play this like this game is all about precision and language. And we had some fascinating conversations based on the things people chose because sometimes you're like people start talking like you give the clue and people start talking like fuck yeah I got this one.
 
 [00:25:55] Norm:  
 Well, the same way that Codenames works.
@@ -929,7 +929,7 @@ Which is the best part about the whole thing.
 Yeah, you are not. Yeah,
 
 [00:27:33] Will:  
-we stopped playing Wavelength because you can play it with teams. About an hour and a half in, we stopped and just started playing it as a way, like with a group of people all trying to just get the answer.
+We stopped playing Wavelength because you can play it with teams. About an hour and a half in, we stopped and just started playing it as a way, like with a group of people all trying to just get the answer.
 
 [00:27:41] Adam:  
 Oh, nice!
@@ -941,10 +941,10 @@ And it ended up being like a lovely way to get other people's perspectives,
 Yeah,
 
 [00:27:45] Will:  
-on the world, right? So
+On the world, right? So
 
 [00:27:48] Adam:  
-it was so they've been inviting me for a long time, and this is the first time in forever that I haven't had a significant conflict with being able to go, and I am so glad. I am so ecstatic that I went.
+It was so they've been inviting me for a long time, and this is the first time in forever that I haven't had a significant conflict with being able to go, and I am so glad. I am so ecstatic that I went.
 
 [00:28:03] Will:  
 I'm so glad you were able to make it.
@@ -974,7 +974,7 @@ Yeah.
 So
 
 [00:28:59] Norm:  
-where do people find more information about conferences like this?
+Where do people find more information about conferences like this?
 
 [00:29:01] Will:  
 So if you Google unconferences, there are several guides. I don't know if the one that the ORD Camp folks have used is public, but I'll find out, and if it is, I'll give you a sharing link. There's Foo Camp is the first one of these that I was aware of, and it's a Bay Area kind of Silicon Valley thing. It's a little different tenor. I've never actually been, but people who I know have been to both. It's like it's a little more Valley and a little bit less general nerd interest.
@@ -989,7 +989,7 @@ And the point of this isn't to go to the talks. I like some years I go, and if t
 Yeah,
 
 [00:29:52] Will:  
-and like that's how I ended up. The Bobak was at the Spam Musubi thing.
+And like that's how I ended up. The Bobak was at the Spam Musubi thing.
 
 [00:29:56] Adam:  
 Yeah,
@@ -1004,19 +1004,19 @@ Oh, I also love. I did this twice at the conference. Was finding out that one pe
 That's the best.
 
 [00:30:09] Adam:  
-and I was really, come over here, come over here. Okay, you go and like I did that a couple times, and later on, like two folks I introduced were talking on a couch for two hours,
+And I was really, come over here, come over here. Okay, you go and like I did that a couple times, and later on, like two folks I introduced were talking on a couch for two hours,
 
 [00:30:18] Will:  
 Yep.
 
 [00:30:18] Adam:  
-just like stunning.
+Just like stunning.
 
 [00:30:20] Will:  
 Yep, it's superhero business
 
 [00:30:21] Adam:  
-cross pollinating.
+Cross pollinating.
 
 [00:30:22] Norm:  
 XOXO is another one.
@@ -1040,7 +1040,7 @@ Hello,
 I'm just saying.
 
 [00:30:50] Will:  
-hi, hello.
+Hi, hello.
 
 [00:30:53] Norm:  
 Just someone give us a space.
@@ -1058,7 +1058,7 @@ So
 Yeah,
 
 [00:31:15] Will:  
-it's always always needed.
+It's always always needed.
 
 [00:31:17] Adam:  
 I did that in my late teens to a couple of things that I couldn't afford to go to. I was a volunteer and an organizer. Worked in the kitchen for one conference and it was fantastic.
@@ -1070,7 +1070,7 @@ Same for comic cons.
 Yeah,
 
 [00:31:29] Will:  
-the other thing that's great about this is it once the initial time starts, like it used to be that the folks who organize it got there early and put up all the posters and did all the signage and all that stuff for the conference. I think now they just show up at two and put the posters out and tell people to go put them up, and it just takes care of itself,
+The other thing that's great about this is it once the initial time starts, like it used to be that the folks who organize it got there early and put up all the posters and did all the signage and all that stuff for the conference. I think now they just show up at two and put the posters out and tell people to go put them up, and it just takes care of itself,
 
 [00:31:47] Adam:  
 Right?
@@ -1118,7 +1118,7 @@ Yes. You know what? Yeah, it. Let's. We're going to talk about Spot. Let's devot
 We will
 
 [00:33:14] Norm:  
-next episode.
+Next episode.
 
 [00:33:15] Adam:  
 Okay.
