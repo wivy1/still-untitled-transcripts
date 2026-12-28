@@ -1289,7 +1289,7 @@ No, 3,200 kilometers.
 1,600 miles. He has to get up in the morning, pack up 27 presumably large solar panels,
 
 [00:35:44] Adam:  
-Half a meter, half a square meter each.
+Strap them on. Half a meter, half a square meter each.
 
 [00:35:46] Will:  
 Yeah, put them on the side of the rover and the trailer.

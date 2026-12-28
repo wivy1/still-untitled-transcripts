@@ -560,7 +560,7 @@ Apartment 32B.
 Her ex boyfriend had a small small business doing. Appearances as RoboCop, and he had a RoboCop costume in his suitcase. And I like - I tried like hell to find out. I tried to meet him. I tried to get her to introduce us. I wanted to see this, and these still show up from time to time. I don't know who made this thing, but it was like an appearance RoboCop costume.
 
 [00:14:33] Norm:  
-But it was all packaged in a suitcase.
+It was all packaged in a suitcase.
 
 [00:14:36] Adam:  
 Yeah,

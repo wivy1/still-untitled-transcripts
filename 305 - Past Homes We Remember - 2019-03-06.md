@@ -1075,16 +1075,16 @@ That's awesome that it was featured.
 [00:31:06] Will:  
 I like wrote them. I was like, hey, do you guys like the reason? Here's why it was like this because it was like they in order to get the most square footage, they that was where the beam had to the beam was there.
 
-[00:31:06] Adam:  
+[00:31:16] Adam:  
 Yeah,
 
-[00:31:06] Will:  
+[00:31:16] Will:  
 And they just were slicing up the apartments to put the most square footage. Anyway, there's also a piece of land on Point Reyes on the point across Tomales Bay from the mainland.
 
-[00:31:06] Adam:  
+[00:31:25] Adam:  
 Yeah,
 
-[00:31:06] Will:  
+[00:31:25] Will:  
 That's like 1,000 acres for only $13 million right now. So if anybody wants to, you know, get a farm up on Westeroma,
 
 [00:31:31] Adam:  

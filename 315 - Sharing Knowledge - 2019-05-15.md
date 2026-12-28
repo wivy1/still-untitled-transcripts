@@ -463,10 +463,10 @@ Oh, that's great!
 [00:20:01] Kevin:  
 And so it's a little book that has the best of the two years of Recomendos that we've accumulated over time. So there's things like recommendations of an app. We were just talking about RoboCall, an app that I recommend for people to take off spam off of your phone.
 
-[00:20:01] Adam:  
+[00:20:21] Adam:  
 Yeah.
 
-[00:20:01] Kevin:  
+[00:20:22] Kevin:  
 And that one you may have to pay, but it does not access your contact lists. It keeps that private. A lot of the other RoboCall filters will look at your contact list as a template for the whitelist, but they also share it with other people.
 
 [00:20:36] Adam:  

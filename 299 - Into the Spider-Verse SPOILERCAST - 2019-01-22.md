@@ -1378,7 +1378,7 @@ So he. They were like, " Feel free to improvise," and so, I mean, you can YouTub
 [00:31:51] Norm:  
 Yeah.
 
-[00:31:51] Ben:  
+[00:31:58] Ben:  
 But if you're, you know, if you if you're just watching this and this is all you see about Spider-Man,
 
 [00:32:02] Will:  
@@ -1786,16 +1786,16 @@ Okay,
 [00:40:34] Ben:  
 But it's but he has a cover job at a piping factory.
 
-[00:40:34] Will:  
+[00:40:42] Will:  
 Huh.
 
-[00:40:34] Ben:  
+[00:40:42] Ben:  
 And he's got a mission, and everything gets junked up because people gonna people.
 
-[00:40:34] Will:  
+[00:40:47] Will:  
 Yeah.
 
-[00:40:34] Ben:  
+[00:40:48] Ben:  
 And so you watch the first. The second season just dropped last month on Amazon Prime, but you watch in the first season, a guy's eyes get bigger and his mouth gets smaller and smaller. It's just the weight of the world is just crushing, and it's the images are composed and beautiful. People have said it's like Wes Anderson directing Ian Fleming.
 
 [00:41:09] Adam:  

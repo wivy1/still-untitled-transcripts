@@ -823,10 +823,10 @@ The level of exhaustion she had, kind of holding a lot of this stuff together.
 [00:20:27] Will:  
 It's very clear that the weight of hey, we met like actually they're all carrying that weight in different ways. Like you look at how how Cap is going out and trying to make the world a better place because that's what he does.
 
-[00:20:36] Adam:  
+[00:20:39] Adam:  
 Yeah,
 
-[00:20:36] Will:  
+[00:20:39] Will:  
 Tony Stark has has gone full on mad.
 
 [00:20:42] Norm:  

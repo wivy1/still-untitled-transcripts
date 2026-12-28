@@ -359,7 +359,7 @@ Interesting. I need to know that forum. That's a great idea. I mean, I know the 
 Oh no, there's one just for jackets.
 
 [00:14:23] Will:  
-Oh, is it? Is it called Jacket Aficionado? Because if it's not, I'm going to be a little sad. So, okay, so when you're buying a jacket, clearly you're searching for something. What what's the do you pick a use in mind, or are you just looking for style and cut and kind of the hang of the thing?
+Oh, is it? Is it called Jacket Aficionado? Because if it's not, I'm going to be a little sad. So, okay, so when you're buying a jacket, clearly you're searching for something. Do you pick a use in mind, or are you just looking for style and cut and kind of the hang of the thing?
 
 [00:14:44] Adam:  
 I am, you know, it needs to be comfortable. It needs to be it needs to fit me right. So I don't. I tend to try and buy something that fits really well. It's tailored to me. And I'm all, I, the key thing is the outline, honestly.

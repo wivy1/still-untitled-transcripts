@@ -103,10 +103,10 @@ Night Skies, I believe.
 [00:01:53] Adam:  
 Okay. And the idea was five different aliens of the same race but recognizably different.
 
-[00:01:53] Norm:  
+[00:02:01] Norm:  
 Yes.
 
-[00:01:53] Adam:  
+[00:02:02] Adam:  
 And Baker was thrilled with this project and did a whole bunch of actually apparently $700,000 worth of Maquettes and animatronics for these completely radical and awesome aliens.
 
 [00:02:16] Norm:  

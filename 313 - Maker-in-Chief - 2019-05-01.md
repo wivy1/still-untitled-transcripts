@@ -1003,13 +1003,13 @@ Good. Nice job on your first podcast.
 [00:38:56] Unknown speaker (Steph or Adam):  
 Thanks.
 
-[00:38:56] Adam:  
+[00:38:57] Adam:  
 All right. Nailed it.
 
-[00:38:56] Will:  
+[00:38:59] Will:  
 Bye,
 
-[00:38:56] Adam:  
+[00:38:59] Adam:  
 Bye, guys.
 
 [00:39:03] Norm:  
