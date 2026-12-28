@@ -986,7 +986,7 @@ Systems.
 Well, yeah, you're right. So they,
 
 [00:23:45] Will:  
-I think that was makeup. Yeah, I think most of them were practical. or shots from the old movie.
+I think that was makeup. Yeah, I think most of them were practical or shots from the old movie.
 
 [00:23:50] Norm:  
 They had, yeah, the fan service elements of it and bringing back the old characters. They did it in three ways. You had Leia and Tarkin.

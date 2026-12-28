@@ -41,7 +41,7 @@ Yes.
 Where my grandson works.
 
 [00:01:05] Adam:  
-This is yes. Thing two, thing one now works. in a restaurant in San Francisco, and has, it's changed his life. He's loving every second of it. We went back into the kitchen. We got a tour of the kitchen, and he was he gave us a tour, beaming like light hearts shooting out of his eyes. Just the best.
+This is yes. Thing two, thing one now works in a restaurant in San Francisco, and has, it's changed his life. He's loving every second of it. We went back into the kitchen. We got a tour of the kitchen, and he was he gave us a tour, beaming like light hearts shooting out of his eyes. Just the best.
 
 [00:01:25] Karen Savage:  
 He looks two years older.

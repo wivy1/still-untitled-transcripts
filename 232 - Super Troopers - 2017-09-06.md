@@ -56,7 +56,7 @@ You did about the same thing on MythBusters.
 Pretty much the same thing.
 
 [00:00:52] Adam:  
-And let me just tell you: in every production company, the production managers they keep the water running. They keep. The buses running on time. It is a thankless and difficult job. You cannot perform it without somebody being mad at you. If I'm not incorrect, right?
+And let me just tell you: in every production company, the production managers they keep the water running. They keep the buses running on time. It is a thankless and difficult job. You cannot perform it without somebody being mad at you. If I'm not incorrect, right?
 
 [00:00:52] Ryan Kiser:  
 Very true.

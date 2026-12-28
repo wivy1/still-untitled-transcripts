@@ -551,7 +551,7 @@ But it was obviously strong enough to hold it on the way up
 Wow
 
 [00:17:21] Will:  
-And it was it's like it's just somebody was like I want to make this thing I think it's going to be really cool and then they spent the time to figure it out and like they solved it's a problem that didn't. exist. There's no obvious Like it's not a, it's not, it's neat, right?
+And it was it's like it's just somebody was like I want to make this thing I think it's going to be really cool and then they spent the time to figure it out and like they solved it's a problem that didn't exist. There's no obvious Like it's not a, it's not, it's neat, right?
 
 [00:17:21] Norm:  
 Yeah.
