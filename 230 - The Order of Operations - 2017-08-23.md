@@ -356,7 +356,7 @@ Like any workout,
 When you get yes, when you get into that tedium and you like you've given yourself over to it, like I am now going to do what it takes to finish this fucking thing.
 
 [00:11:31] Jeremy Williams:  
-Right. Well, you get in far enough for you yourself to get hooked, because at the beginning, it's a blank slate, and this completely frustrating. But once you're hooked by the project, I can, I imagine you can't stop.
+Right. Well, you get in far enough for you yourself to get hooked, because at the beginning, it's a blank slate, and it's completely frustrating. But once you're hooked by the project, I can, I imagine you can't stop.
 
 [00:11:41] Adam:  
 And I started by making I always make too many because there's always something that gets screwed up. So I started making. I needed five total. I made seven blanks. I totally screwed up one, like a complete failure of one, and I made one extra that's just for me out off the suit.
