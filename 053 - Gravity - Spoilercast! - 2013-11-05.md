@@ -1424,7 +1424,7 @@ Right, never. It is literally the first thing they tell you every time you get i
 Yep. Yeah. And
 
 [00:38:57] Norm:  
-But her picking herself up, I understand that she's strong and that she. But like we've seen astronauts getting rescued and like they can't. There's they have no way.
+But her picking herself up, I understand that she's strong and that she - but like we've seen astronauts getting rescued and like they can't. They have no way.
 
 [00:39:09] Adam:  
 That is not a hard and fast rule. That is not a hard and fast rule. There have been astronauts who, and I can't remember. I think it was I think Ed Lu, who spent six months on the ISS. I had dinner with him and Phil Plait a few years ago, and if I remember correctly, Ed was telling me, trying to see if I remember the story correctly, that on his mission it was really important that he walk out of the shuttle and he. It took, he said, it took everything he had, but he was able to. Your muscles are not used to gravity. It is a really, really debilitating experience to come back to Earth’s gravity.
