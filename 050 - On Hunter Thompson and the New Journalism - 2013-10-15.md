@@ -929,7 +929,7 @@ What's that?
 Raoul Duke was his alias of choice.
 
 [00:24:03] Adam:  
-Yes, and Raoul Duke. I grew up on Doonesbury, just absorbing it, reading it, and he’s, Garry Trudeau’s still doing beautiful, challenging commentary. And Raoul Duke was always my favorite Doonesbury character, even though, of course, I like every other every man am Mike Doonesbury at heart.
+Yes, and Raoul Duke. I grew up on Doonesbury, just absorbing it, reading it, and he’s, Garry Trudeau’s still doing beautiful, challenging commentary. And Raoul Duke was always my favorite Doonesbury character, even though, of course, I, like every other everyman, am Mike Doonesbury at heart.
 
 [00:24:22] Will:  
 You want to be?

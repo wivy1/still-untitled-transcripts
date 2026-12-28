@@ -1535,13 +1535,16 @@ It's too bad he's nuts.
 Well, you know, the good ones always are. That's not true. We shouldn't encourage that behavior.
 
 [00:42:49] Norm:  
-It's the only art form that goes along your pace, where the page turn is the pause.
-
-[00:42:57] Will:  
-Yeah,
+It's the only art form that goes along at your pace, where the page turn is the pause.
 
 [00:42:57] Adam:  
-Yeah. I was really sad when the boys ended at the end of episode eight. I can't wait for more. Do we know if it's been renewed?
+Yeah.
+
+[00:42:57] Will:  
+Yeah.
+
+[00:42:58] Adam:  
+I was really sad when the boys ended at the end of episode eight. I can't wait for more. Do we know if it's been renewed?
 
 [00:43:04] Norm:  
 Filming it right now.

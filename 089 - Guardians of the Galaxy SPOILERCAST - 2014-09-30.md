@@ -1280,7 +1280,7 @@ Oh my god,
 That slow transition,
 
 [00:32:03] Adam:  
-And it's so perfectly done. It's easy to not realize how you how all the choices, hundreds and hundreds of choices of how you're going to make that moment clear visually. So that the audience is just totally on board because you're in a climax. You don't have time to lay groundwork. That just has to be done. It's beautiful.
+And it's so perfectly done. It's easy to not realize how all the choices, hundreds and hundreds of choices of how you're going to make that moment clear visually, so that the audience is just totally on board because you're in a climax. You don't have time to lay groundwork. That just has to be done. It's beautiful.
 
 [00:32:21] Will:  
 It's what like a three, three or four frame. I mean three or four second transition. It's long, so it's 60 frames.

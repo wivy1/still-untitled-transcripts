@@ -1232,7 +1232,7 @@ That's so cool.
 Um, No, the lead that I was thinking we were burying, which because we also announced on Thursday that I am the creative director of Silicon Valley Comic Con, heretofore in the future known as SiliCon.
 
 [00:28:15] Will:  
-Yeah, I think it's a great name.
+Yeah, I think it's a great name. I like it.
 
 [00:28:18] Adam:  
 I do too. I do too.

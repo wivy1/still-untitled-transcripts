@@ -608,7 +608,7 @@ And a lot of modern-day New Yorker artists, cartoonists, they have graphic novel
 Well, and last year, a couple of years ago, a friend of mine took me to the real Comic Con, which is there's a lot of famous people there, and there's a lot of big studios pushing a lot of big stuff. But the artists and the writers of comic books are still. There and you can go meet them all, and when they leave their booth, almost nobody knows who they are.
 
 [00:17:32] Will:  
-It's like chasing Amy. Like you walk in and there's all the big spectacle stuff, and then there's at the end there's rows and rows of tables, and there's like one person sitting at each four foot area, and they'll sit there and sign and draw and sketch your book.
+It's like chasing Amy. Like you walk in and there's all the big spectacle stuff, and then there's at the end there's rows and rows of tables, and there's like one person sitting at each four foot area, and they'll sit there and sign and draw and sketch a book.
 
 [00:17:43] Norm:  
 Right. I mean, you buy a book, and the guy will say, " Hey, you like this? It's like, Yeah, I love the series." And the guy who wrote it and drew it's right down there.

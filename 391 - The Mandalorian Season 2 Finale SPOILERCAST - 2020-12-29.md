@@ -563,7 +563,7 @@ Yeah. Right. But I would have believed it. Yeah. Like and they there are minutes
 Oh really?
 
 [00:25:56] Norm:  
-And yeah, yeah. It's a 46 minute episode. 15 minutes left on runtime, and then an X-wing shows up, and I want to. This is where I want to ask your thoughts. What were you thinking?
+And yeah, yeah. It's a 46 minute episode. 15 minutes left on runtime, and then an X-wing shows up, and I want to. This is where I want to ask your thoughts. What were you thinking as that showed up?
 
 [00:26:07] Adam:  
 Well.

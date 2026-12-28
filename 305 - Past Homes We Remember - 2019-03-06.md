@@ -737,7 +737,7 @@ Really,
 But Don, Don shouldn't have landed perfectly.
 
 [00:21:14] Norm:  
-I think that I think the whole the retreat storyline was meandering.
+I think the whole retreat storyline was meandering.
 
 [00:21:17] Will:  
 I mean, here's the thing: Don's story climax with the Hershey bar episode, when he's doing the Hershey bar pitch and he starts talking about his actual childhood instead of made-up childhood.
