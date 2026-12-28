@@ -101,7 +101,7 @@ The National Air and Space Museum.
 There's nothing I've ever heard at this table that's made me happier than that.
 
 [00:01:27] Adam:  
-And I have to say, I have rarely encountered. It was just an amazing experience, right? Because this is like a 180-year-old institution, which means you have the high potential for an entrenched bureaucracy in such an old institution, and that is not at all what we encountered. We encountered an organization that felt almost flat, where everyone we were dealing with had enthusiasm. They understood the mission. They were part of the whole process. They had authority. They had autonomy. They worked well together. Different departments. I mean, every it just was phenomenal.
+And I have to say, I have rarely encountered. It was just an amazing experience, right? Because this is like a 180-year-old institution, which means you have the high potential for an entrenched bureaucracy in such an old institution, and that is not at all what we encountered. We encountered an organization that felt almost flat, where everyone we were dealing with had enthusiasm. They understood the mission. They were part of the whole process. They had authority. They had autonomy. They worked well together. Different departments. I mean, it just was phenomenal.
 
 [00:02:09] Will:  
 I so I spent summers going to my grandparents in D.C. and my grandmother would take me every day. We'd hop on the metro and we'd ride up to a different museum.

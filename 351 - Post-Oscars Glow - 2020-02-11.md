@@ -878,7 +878,7 @@ The Winston case, the Chewbacca mask case, which I don't know that I've ever act
 I don't think we have.
 
 [00:21:43] Adam:  
-So we're going to do some show and tells soon of these cases because I realize I have an entire art show here called Vessel, which is when I love something like this Chewbacca mask that Tom Spina and his craftspeople made that is crazy accurate. I made a case that displays it. In the way that I feel befits its import to me, but also the case feels like it's part of the Star Wars universe, and I designed it that way.
+So we're going to do some show and tells soon of these cases because I realize I have an entire art show here called Vessel, which is when I love something like this Chewbacca mask that Tom Spina and his craftspeople made that is crazy accurate. I made a case that displays it in the way that I feel befits its import to me, but also the case feels like it's part of the Star Wars universe, and I designed it that way.
 
 [00:22:12] Will:  
 It feels like maybe an Empire guy might display that.

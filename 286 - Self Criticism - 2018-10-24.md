@@ -308,7 +308,7 @@ Pre way back.
 Yeah, and but the goal was, look, we want to spend enough time on everything that we rigorously get. Everything right, and as a result, they're the site that I know from that era that still exists in the form and is has flourished and grown and like they that happened because they got people with a diverse set of backgrounds right. It started out as a bunch of white kids who went to Harvard Divinity School, and then they brought in people from different areas and they hired one of their first hires was a woman, and it was like she was I think the only person I knew working in Enthusiast Press at that time that that was a woman, and like it makes everything gets better.
 
 [00:15:47] Adam:  
-Well, and this is a long way of me wheeling back around towards lower confidence in your output is doesn't mean you're not doing the right job. In fact, I submit we submit that that it's that that's how it feels. Like you never feel like I've nailed it. Every time I felt like that in my life, life was just about to reach out and pimp slap me.
+Well, and this is a long way of me wheeling back around towards lower confidence in your output is doesn't mean you're not doing the right job. In fact, I submit we submit that that it's that that's how it feels. Like you never feel like I've nailed it. Every time I have felt like that in my life, life was just about to reach out and pimp slap me.
 
 [00:16:11] Will:  
 This is really perfect. Good job, self.

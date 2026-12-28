@@ -140,7 +140,7 @@ Right. So I mean, well, just to put this in context, if you haven't seen, we did
 And the experience is that when you put on the goggles, you're sitting at the other side of the workbench from these makers, and you're in their shops and in their space and watching them do their thing.
 
 [00:10:29] Norm:  
-Which goes back to the very first test, which was literally across the workbench. The way you have your the little leather working demo you did, you know, we quickly realize the camera is, the avatar for the viewer. So where do we want the viewer to be when they're if they're a new visitor that's welcome into a space? Well, they want to be the best place. The Best seat in the house is going to be across the workbench,
+Which goes back to the very first test, which was literally across the workbench. The way you have your little leather working demo you did, you know, we quickly realize the camera is, the avatar for the viewer. So where do we want the viewer to be when they're if they're a new visitor that's welcome into a space? Well, they want to be the best place. The Best seat in the house is going to be across the workbench,
 
 [00:10:52] Joey Fameli:  
 Right? And then just going from there, we would just think about what are the areas that they can't get to, right? Like sitting that close to a welding, you know, a welding bench, or like being that close to a bandsaw. Like, will that be disorienting, or will that be someplace that the viewer can kind of almost be become a fly on the wall that they couldn't do as a human?

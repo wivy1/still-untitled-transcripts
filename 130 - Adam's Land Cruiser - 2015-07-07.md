@@ -182,7 +182,7 @@ It gets very weird, and some of the -
 It's very reminiscent of Dune.
 
 [00:04:09] Adam:  
-Like, I - I had some significant problems with some of the biggest pieces, like the way our hero moves around.
+Like, I had some significant problems with some of the biggest pieces, like the way our hero moves around.
 
 [00:04:16] Will:  
 Meaning,

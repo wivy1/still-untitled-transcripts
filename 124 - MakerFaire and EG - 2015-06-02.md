@@ -386,10 +386,10 @@ That's beautiful.
 You talked to a school teacher who came back with a garbage bag and loaded him up for his kids at school because they couldn't afford them. Wow, it was really nice. I talked to Chris DiBona at fair length about what they were doing there.
 
 [00:14:11] Adam:  
-Yeah, and he’s been here to the cave.
+Yeah, and he’s been here to the cave?
 
 [00:14:12] Will:  
-Yeah, I he said he'd been over. He's a super interesting guy. I met him at ORD Camp, I guess, earlier this year.
+Yeah, he said he'd been over. He's a super interesting guy. I met him at ORD Camp, I guess, earlier this year.
 
 [00:14:21] Adam:  
 He gave me the fire sword.

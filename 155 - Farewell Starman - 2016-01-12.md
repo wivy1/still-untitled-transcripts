@@ -449,7 +449,7 @@ Right?
 He's incredibly likable and charming and good looking.
 
 [00:16:55] Adam:  
-But let's talk about the way he's revealed, because I also was very impressed with that. There. You don't see him for at least four episodes.
+But let's talk about the way he's revealed, because I also was very impressed with that. There, you don't see him for at least four episodes.
 
 [00:17:02] Norm:  
 Yeah, they did the same thing with Daredevil and the Kingpin, and it's great because they let the his the presence without him actually being physically present that looms.
