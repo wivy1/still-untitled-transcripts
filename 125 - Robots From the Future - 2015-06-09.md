@@ -170,7 +170,7 @@ Yes, so finally, we reached out to Andy Weir, who's local, and we had him on the
 I am going in cold. I am taking the Joey Fameli approach to this one, and I saw those initial screens from EW, the grabs of the suits. I was like, " Okay, I am good. I know I am going to go see this movie. There is no amount of trailer watching that's going to convince me I should or should not. Yeah, I'll be there first night, midnight, you know, with bells on."
 
 [00:05:07] Norm:  
-so it is. We've had three years now of like kind of quote unquote hard science space movies with Gravity, Interstellar, and kind of think feel like it feels like it's all culminating to The Martian.
+so it is. We've had three years now of like kind of quote unquote hard science space movies with Gravity, Interstellar, and kind of think it feels like it's all culminating to The Martian.
 
 [00:05:19] Adam:  
 Well, and so when you said the anti gravity, I mean, what's funny is that between Interstellar and Gravity, I actually vastly preferred Gravity, even though it's far less rooted in hard science. I mean, Gravity plays so fast and loose, right, with physics,
