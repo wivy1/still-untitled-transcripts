@@ -1541,7 +1541,7 @@ Yeah,
 We should. I'd like to watch that too because honestly, I remember the transfer I saw feeling quite, quite muted.
 
 [00:39:17] Will:  
-If the one that I have that and I bought that in that first Kubrick box set, the white one with 2001 and all the other, and that move that set was like half good transfers and half really garbage transfers. And Barry Lyndon got the and I think Full Metal Jacket also, which was a Full Metal Jacket was a weird framing as I remember. It's like a full frame, kind of tall
+If the one that I have that and I bought that in that first Kubrick box set, the white one with 2001 and all the other, and that set was like half good transfers and half really garbage transfers. And Barry Lyndon got the and I think Full Metal Jacket also. Full Metal Jacket was a weird framing as I remember. It's like a full frame, kind of tall
 
 [00:39:36] Adam:  
 There's a endless amount of internet debate about Stanley's preferred aspect ratio for all of his movies.

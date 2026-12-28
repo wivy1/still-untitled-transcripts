@@ -263,7 +263,7 @@ Oh my God! Please do.
 And so here we are in Sacramento. You have no right to believe it's going to show up in Sacramento or anywhere else. And this thing shows up and it looks a bit like a sort of and you're a class A sculptor and model maker. And the person who put this together had put some care in it, but since it was going to be burnt as the prototype to see how we're going to make this shot work and how we're going to do this, it had no back. It was black on the inside and it had some sort of Little ornament to it, but it doesn't really look exactly like the actual Ark in the movie.
 
 [00:08:11] Adam:  
-Wow! But like a camera test version.
+Wow! But it was like a camera test version.
 
 [00:08:12] Sam Farrell:  
 Camera test version, yes.

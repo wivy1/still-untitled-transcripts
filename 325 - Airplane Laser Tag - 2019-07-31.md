@@ -746,7 +746,7 @@ Well, someone did a Photoshop of the drawing and of the famous photo of him, and
 Wow.
 
 [00:34:02] Norm:  
-And so the theory is that this may not have been his plane, but it may have been someone who admired him or people's. Theories are that for good luck,
+And so the theory is that this may not have been his plane, but it may have been someone who admired him or people's theories are that for good luck,
 
 [00:34:11] Adam:  
 like a little " Don't shoot me out of the sky, mezuzah," just to touch before you take off.

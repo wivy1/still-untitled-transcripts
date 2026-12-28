@@ -320,7 +320,7 @@ Yeah,
 I have a lot of respect for that.
 
 [00:10:27] Norm:  
-Oh my gosh! Yeah, Blue masking tape. Yeah, you're really laying out there for the flight attendants.
+Oh my gosh! Yeah, Blue masking tape. Yeah, you're really laying it out there for the flight attendants.
 
 [00:10:32] Adam:  
 Now, like one of the least controversial things to do with your family is to watch movies together.
