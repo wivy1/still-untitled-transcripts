@@ -764,7 +764,7 @@ yeah
 he did a whole sliding thing where he was
 
 [00:18:31] Will:  
-he did it again after he broke his arms because he didn’t realize he’d broken them it's so that movie the first I thought the first like act and a half were really really interesting and then I completely got bored by the end but the stunt work and the effects are pretty good in the beginning
+he did it again after he broke his arms because he didn’t realize he’d broken them. Oh my gosh. It's so that movie the first I thought the first like act and a half were really really interesting and then I completely got bored by the end but the stunt work and the effects are pretty good in the beginning
 
 [00:18:44] Adam:  
 it looks terrible
