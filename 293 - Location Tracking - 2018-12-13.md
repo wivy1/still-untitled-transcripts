@@ -71,7 +71,7 @@ Amazing.
 The favorite things you just recorded is [unclear: very good / mwah].
 
 [00:01:51] Adam:  
-I it's funny about that because this. This year feels like more than any other. I knew precisely what I wanted to highlight and how I wanted to highlight it. Other years, it's not like it's felt different, but just maybe less. This year, it felt like a real direction, and I was really pleased with the high and the low: high technology, low technology, bespoke personal stuff, mass-produced stuff. We included it all.
+I it's funny about that because this. This year feels like, more than any other, I knew precisely what I wanted to highlight and how I wanted to highlight it. Other years, it's not like it's felt different, but just maybe less. This year, it felt like a real direction, and I was really pleased with the high and the low: high technology, low technology, bespoke personal stuff, mass-produced stuff. We included it all.
 
 [00:02:18] Norm:  
 It's when coming up that list because that could be like a 20-item list if you are looking back at the year and the things that you know, whether it's techniques you learn or new things you process. I go look through my PayPal purchases essentially, not even the Amazon purchases, the PayPal purchases because it's that's where I am getting the one-offs and where I am finding small resellers and discovering things, and that's just a fun retrospective journey for myself internally.

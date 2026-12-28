@@ -1105,10 +1105,10 @@ Was so sweet. At the same time, is Happy balancing out his like I work with Spid
 [00:27:52] Adam:  
 And this is one of those ones where Jon Favreau just makes this minor what would in under almost every other circumstances be a cameo minor character.
 
-[00:27:52] Will:  
+[00:28:01] Will:  
 Yeah,
 
-[00:27:52] Adam:  
+[00:28:02] Adam:  
 And puts enough into it both as a director and an actor that it brings this whole new dimension.
 
 [00:28:08] Norm:  

@@ -221,7 +221,7 @@ And like, oh, I was thinking about this because I was watching the finale last n
 Yeah, yeah, yeah, yeah,
 
 [00:06:30] Adam:  
-In that they said one of the difficulties is that Snyder sets up these surpassingly beautiful visual moments, but does not. Frequently support them with the emotional beats that bring the catharsis.
+In that they said one of the difficulties is that Snyder sets up these surpassingly beautiful visual moments, but does not frequently support them with the emotional beats that bring the catharsis.
 
 [00:06:30] Unknown speaker:  
 Yeah.

@@ -550,10 +550,10 @@ You have to go all the way to rental car return if you go the wrong direction,
 [00:14:57] Adam:  
 Right? Yeah. Yeah. Jesus Christ.
 
-[00:14:57] Will:  
+[00:15:00] Will:  
 I.
 
-[00:14:57] Adam:  
+[00:15:01] Adam:  
 How about when United used to book some of their seats through U.S. Air, so you'd get to the U.S. Air counter only for them to tell you had to go all the way to Terminal One to go.
 
 [00:15:10] Will:  

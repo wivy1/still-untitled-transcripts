@@ -106,10 +106,10 @@ And I have to say, I have rarely encountered. It was just an amazing experience,
 [00:02:09] Will:  
 I so I spent summers going to my grandparents in D.C. and my grandmother would take me every day. We'd hop on the metro and we'd ride up to a different museum.
 
-[00:02:09] Adam:  
+[00:02:16] Adam:  
 Yeah,
 
-[00:02:09] Will:  
+[00:02:17] Will:  
 And went to all of the Smithsonian's over multiple times every summer for years and years. And there's such an incredible legacy of knowledge and just like embrace the way they embrace new ways of sharing information across all of those museums is incredible. It gets, it's astounding.
 
 [00:02:35] Adam:  

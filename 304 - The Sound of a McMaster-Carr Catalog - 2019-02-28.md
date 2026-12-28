@@ -403,7 +403,7 @@ Yeah, it's yeah. That's always been a weird section.
 [00:14:13] Joey:  
 We almost didn't have what cinematography, editing. Yeah,
 
-[00:14:13] Adam:  
+[00:14:16] Adam:  
 Right. Ah, I loved watching all the filmmakers. Like Guillermo was like, " These arts are cinema itself.
 
 [00:14:24] Joey:  
