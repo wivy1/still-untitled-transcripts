@@ -299,7 +299,7 @@ Right,
 She's in the bar, right, and you see that that beautiful shot of the shadow of Indiana Jones walking through the doors, right. What is she doing at that moment? She's stressed,
 
 [00:10:04] Kishore:  
-Isn't she? Like polishing glasses behind the bar.
+Isn't she, like, polishing glasses behind the bar?
 
 [00:10:07] Adam:  
 Yeah, she's picking up the glasses.

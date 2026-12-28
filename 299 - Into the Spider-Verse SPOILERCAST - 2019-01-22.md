@@ -1856,7 +1856,7 @@ I'm. I it's on my list. I really want to watch that.
 All right, I am rewatching, going through the Americans.
 
 [00:41:59] Adam:  
-Made it past the suitcase.
+You made it past the suitcase?
 
 [00:42:01] Will:  
 I started. I started the first season again the other day after we talked about it last week. So I'm going to go finish this.
