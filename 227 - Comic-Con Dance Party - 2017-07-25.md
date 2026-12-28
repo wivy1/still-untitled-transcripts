@@ -599,7 +599,7 @@ I mean, and children were just like hugging us. It's like Wookiees. Wookiees eli
 And we documented in the video, which you guys will see soon. But the costume, the Wookiee costume, that John wore was actually fabricated by a new friend of ours.
 
 [00:19:24] Adam:  
-Yeah, yeah. Sean Calhoun and Anovos are about to release a licensed Chewbacca costume, and as I said in the panel yesterday, it's really hard to get a Chewbacca face right. It's really easy to make Chewbacca's like weird cousin, Joebaca, but it's really hard to get the Chewbacca attitude right. And they so totally did. The fur has the fur on the suit on the bodysuit has been hand matched in the most meticulous way to the original ILM hair samples of Chewbacca from Empire Strikes Back and from Jedi, and it's masterpiece. It's amazing, and it's built just like mine. the hair is latch hooked onto netting, so it is a it is relatively cool costume, even though you sweat. Hodgman loved cosplay. It was his first time.
+Yeah, yeah. Sean Calhoun and Anovos are about to release a licensed Chewbacca costume, and as I said in the panel yesterday, it's really hard to get a Chewbacca face right. It's really easy to make Chewbacca's like weird cousin, Joebaca, but it's really hard to get the Chewbacca attitude right. And they so totally did. The fur on the suit on the bodysuit has been hand matched in the most meticulous way to the original ILM hair samples of Chewbacca from Empire Strikes Back and from Jedi, and it's masterpiece. It's amazing, and it's built just like mine. the hair is latch hooked onto netting, so it is a relatively cool costume, even though you sweat. Hodgman loved cosplay. It was his first time.
 
 [00:20:14] Norm:  
 Yeah,

@@ -548,7 +548,7 @@ Thank you.
 All right,
 
 [00:21:36] Adam:  
-because we need that. We need. It amazed me that coders can go to makers maker faires and still think that they are somehow outside a loop, when they are completely inside the same nucleus that we're all playing around in.
+because we need that. It amazed me that coders can go to makers maker faires and still think that they are somehow outside a loop, when they are completely inside the same nucleus that we're all playing around in.
 
 [00:21:50] Ian:  
 Most of those projects have code in them at some point, whether it's mechanical code or electronic code. But to your point, we even see this in Orlando in trying to recruit independent gamers or whatever. Is that they feel like they're outside our circle? And we had that originally with artists. We have a call for makers each year where we say, okay, you may now come and apply, and we would get the question, well, when is your call for artists?
