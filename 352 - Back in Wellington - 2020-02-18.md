@@ -32,7 +32,7 @@ Keep saying, when are you going to move?
 Someday soon. Someday soon. So we're down here in New Zealand. We're visiting Weta Workshop. Before we get started talking about what's going on in some of our recent projects, I wanted to talk about my first two hours here in Wellington, which is
 
 [00:01:07] Richard Taylor:  
-Well, I’m gonna make it colorful.
+We're all going to make it colorful.
 
 [00:01:10] Adam:  
 I landed a few days ago at nine in the morning, and Richard, you picked me up at the airport, brought me over here to Weta because you had a trailer full of concrete you wanted to take up north, and so we picked up the trailer, attached it to your Ute, started heading through Wellington. When the brakes on the trailer locked up, that's right.

@@ -359,7 +359,7 @@ No, no, no, no,
 For anything. I know what I was thinking. And I wouldn't wish it on my worst enemy.
 
 [00:08:00] Norm:  
-I going back to Watchmen. I'm like, wow. I wish the nostalgia pill was real, and everyone leaving this movie was forced to take the J.J. Abrams nostalgia pill of making and writing this film
+Going back to Watchmen, I'm like, wow. I wish the nostalgia pill was real, and everyone leaving this movie was forced to take the J.J. Abrams nostalgia pill of making and writing this film
 
 [00:08:13] Adam:  
 To know what

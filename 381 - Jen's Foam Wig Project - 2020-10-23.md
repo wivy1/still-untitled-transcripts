@@ -23,7 +23,7 @@ You too. You too. I'm reporting in from my cave here.
 Excellent. It looks like a great cave. I see a display case behind you. I see an ET. Is that a Carmen Sandiego costume?
 
 [00:00:20] Jen:  
-It is. Yeah. I have a. I have all of my create my Halloween creations gathered around me at all times.
+It is. Yeah. I have all of my Halloween creations gathered around me at all times.
 
 [00:00:27] Norm:  
 And that video camera is for your April O'Neil costume, right?

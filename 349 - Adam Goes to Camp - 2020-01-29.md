@@ -761,7 +761,7 @@ Because why not? It weighs 850 pounds.
 It's beautiful.
 
 [00:22:51] Will:  
-They have. They you got to see a Google one of the second gen Google racks,
+You got to see one of the second gen Google racks,
 
 [00:22:55] Adam:  
 Right?
