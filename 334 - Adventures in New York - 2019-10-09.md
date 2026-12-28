@@ -443,7 +443,7 @@ There's an entire room in the exhibit of children's armor.
 Well, of course, the kids gotta have armor too.
 
 [00:11:32] Adam:  
-And there is a pair of gauntlets. Towards the end that are so surpassingly beautiful, Melissa Ng, I think, will go and spend several days in a row staring at these gauntlets. Lumecluster to for research, and I know that she's actually based some of her designs on Maximilian armor designs.
+And there is a pair of gauntlets towards the end that are so surpassingly beautiful. Melissa Ng, I think, will go and spend several days in a row staring at these gauntlets. Lumecluster to for research, and I know that she's actually based some of her designs on Maximilian armor designs.
 
 [00:11:49] Unknown speaker:  
 Mm-hmm.
