@@ -607,7 +607,7 @@ Dude. It's an amazing film. Did we watch anything? We watched. We watched. We wa
 [00:31:47] Will:  
 And I.
 
-[00:31:47] Adam:  
+[00:31:50] Adam:  
 That film is not only terrible.
 
 [00:31:52] Will:  

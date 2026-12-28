@@ -518,7 +518,10 @@ What's wrong with Adam?
 It was. It was my wife and I both. We woke up between like seven and eight and like check the internet. I think I even made some coffee and then we made had a coffee nap.
 
 [00:15:35] Norm:  
-Yeah, those are the best. Drink coffee and then immediately go right back to sleep.
+Yeah, those are the best. Drink coffee and then immediately go
+
+[00:15:40] Adam:  
+Right back to sleep.
 
 [00:15:40] Adam:  
 And then we yeah.

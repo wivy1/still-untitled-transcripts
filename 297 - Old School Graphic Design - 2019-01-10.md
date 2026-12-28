@@ -823,10 +823,10 @@ well, and Touching the Void is a terrific example of a reenactment that is as go
 [00:26:51] Norm:  
 And then Gunther led me to another Netflix watch because Meru was on Netflix, but it's about it's called Valley Uprising. It's about the climbing culture in Yosemite from the '50s to today.
 
-[00:26:51] Adam:  
+[00:27:03] Adam:  
 Oh wow!
 
-[00:26:51] Norm:  
+[00:27:04] Norm:  
 And it's all the like who started first climbing?
 
 [00:27:07] Adam:  

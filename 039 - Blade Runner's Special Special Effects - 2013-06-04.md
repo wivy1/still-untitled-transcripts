@@ -473,7 +473,7 @@ Yes.
 Wow.
 
 [00:14:39] Adam:  
-Yes. So let me explain how these were done. So if you take an average cityscape like the blimp heading over the city, you're looking up through buildings. You see the blimp. You see the screen on the blimp. So there's a bazillion elements going on, and they don't expose them all at once. Especially since the blimp is going to be on rods on movers, right? That moves it through the frame. So the - these shots are filmed with what's called a motion control rig. It's effectively a robot with a film camera attached to it.
+Yes. So let me explain how these were done. So if you take an average cityscape like the blimp heading over the cities, you're looking up through buildings. You see the blimp. You see the screen on the blimp. So there's a bazillion elements going on, and they don't expose them all at once. Especially since the blimp is going to be on rods on movers, right? That moves it through the frame. So the - these shots are filmed with what's called a motion control rig. It's effectively a robot with a film camera attached to it.
 
 [00:15:07] Will:  
 This is the thing that they invented for Star Wars, basically?

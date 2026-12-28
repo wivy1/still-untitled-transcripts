@@ -1100,7 +1100,7 @@ And the places to look are like the local, not VA, the like the -
 Weeklies.
 
 [00:23:33] Will:  
-But look in the look in your if you have a weekly alternative magazine, definitely check there. Look in the newspaper. Check Craigslist. They're usually in places like the Shriners Hall and stuff like that the places where they used to have computer shows. You guys will know what we're talking about. Go there and find your -
+But if you have a weekly alternative magazine, definitely check there. Look in the newspaper. Check Craigslist. They're usually in places like the Shriners Hall and stuff like that, like the places where they used to have computer shows. You guys will know what we're talking about. Go there and find your -
 
 [00:23:52] Adam:  
 Find your maker.

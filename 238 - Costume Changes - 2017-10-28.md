@@ -107,7 +107,13 @@ Oh, okay. I'll get the light roast.
 Blonde, they call it.
 
 [00:01:36] Adam:  
-But I'm very happy to be back. My dogs are now old enough that they don't bark when I come home anymore. They're both sleeping on the bed in the heat. Oh no, they. They're both sleeping on the bed, and I walked into the bedroom, and I was like, " Hey guys," and they're like, " Oh, he's here." The happy tails, but they don't. Yeah, they're not like rushing downstairs.
+But I'm very happy to be back. My dogs are now old enough that they don't bark when I come home anymore. They're both sleeping on the bed in the heat. Oh no, they. They're both sleeping on the bed, and I walked into the bedroom, and I was like, " Hey guys," and they're like, " Oh, he's here."
+
+[00:01:49] Will:  
+The happy tails, but they don't. Yeah,
+
+[00:01:51] Adam:  
+They're not like rushing downstairs.
 
 [00:01:53] Will:  
 Chloe turns 13 this year.

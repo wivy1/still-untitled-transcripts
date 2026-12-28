@@ -988,7 +988,7 @@ Quinn.
 [00:24:04] Norm:  
 Quill, quill, quill, quill. Oh, the silence.
 
-[00:24:07] Will:  
+[00:24:10] Will:  
 Wait, is he the? Is he the Whills? He's Nick Nolte. Is he the things that the microscopic universe that was going to be the original third trilogy?
 
 [00:24:17] Norm:  

@@ -133,10 +133,10 @@ And that definitely is carried over to your current style of building. I think
 [00:03:15] Adam:  
 Yes. But we're ignoring the most important thing that happened this week.
 
-[00:03:15] Will:  
+[00:03:19] Will:  
 Okay,
 
-[00:03:15] Adam:  
+[00:03:20] Adam:  
 Which is that Terry Gross said my name.
 
 [00:03:24] Will:  

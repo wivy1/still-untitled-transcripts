@@ -464,7 +464,7 @@ Kind of. Yeah. I don't want to give too many spoilers, but it's a small small to
 Yeah,
 
 [00:24:42] Norm:  
-Local radio was a big thing for people driving on the interstate, and they hear something over. The signal, and it's small film, beautifully shot. There's great tracking shots, and it feels very true to the sensibilities of Twilight Zone, not only in the unraveling of the mystery, but also the way that it's not really about the mystery; it's about the tensions of the time and the people.
+Local radio was a big thing for people driving on the interstate, and they hear something over the signal, and it's small film, beautifully shot. There's great tracking shots, and it feels very true to the sensibilities of Twilight Zone, not only in the unraveling of the mystery, but also the way that it's not really about the mystery; it's about the tensions of the time and the people.
 
 [00:25:07] Adam:  
 Oh, interesting!
