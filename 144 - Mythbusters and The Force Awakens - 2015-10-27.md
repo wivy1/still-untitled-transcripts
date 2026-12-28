@@ -221,7 +221,7 @@ You will. You're not prepared for how intense the story is.
 I'll set my phone to silent.
 
 [00:10:40] Adam:  
-So I have been doing Mythbusters for 14 years. One of my favorite things we've been doing on this show over the years is the driving stuff. I was not a great driver when we started doing Mythbusters. I was semi distracted. I Just didn't I didn't pay enough attention, and MythBusters has turned me into a bona fide stunt driver.
+So I have been doing Mythbusters for 14 years. One of my favorite things I've been doing on this show over the years is the driving stuff. I was not a great driver when we started doing Mythbusters. I was semi distracted. I Just didn't I didn't pay enough attention, and MythBusters has turned me into a bona fide stunt driver.
 
 [00:11:01] Will:  
 You guys have done a literal few dozen amazing car stunts.
