@@ -101,7 +101,7 @@ That's my Larry David.
 That's pretty, pretty good Larry David.
 
 [00:02:03] Adam:  
-I don't know why you don't have a handle on there. And now I sound like the anteater from Pink, Pink, Pink Panther. The Jackie Mason [unclear: ante / anteater]. I'm an anteater. I eat ants. This is before your time.
+I don't know why you don't have a handle on there. And now I sound like the anteater from Pink, Pink, Pink Panther. The Jackie Mason anteater. I'm an anteater. I eat ants. This is before your time.
 
 [00:02:12] Will:  
 This is one of my gaps. Yeah.
