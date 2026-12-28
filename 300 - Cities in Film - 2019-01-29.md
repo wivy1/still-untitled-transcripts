@@ -637,7 +637,7 @@ I've just been going to the place that's really close by, that's like walking di
 [00:23:20] Adam:  
 Yeah.
 
-[00:23:20] Jen:  
+[00:23:27] Jen:  
 Time is very limited, so I get what's convenient. But uh, yeah, I mean, I'm open to recommendations for what I should check out.
 
 [00:23:35] Norm:  

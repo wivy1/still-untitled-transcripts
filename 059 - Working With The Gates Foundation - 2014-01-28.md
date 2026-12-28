@@ -212,7 +212,7 @@ Oh yeah, you guys do do that,
 Right? You don't have $1 billion to donate to charity,
 
 [00:03:52] Adam:  
-Right? But we do. We do have some science and some humor to bear. And just to briefly explain the myths that they wanted to dispel, a lot of people, and these aren't just things that the general public believes. Like Bill says that he gets. buttonholed by world leaders who believe this sometimes, which is things like giving money to a third world country is just pouring it into the hands of corrupt officials. That's one. Another is that
+Right? But we do. We do have some science and some humor to bear. And just to briefly explain the myths that they wanted to dispel, a lot of people, and these aren't just things that the general public believes. Like Bill says that he gets buttonholed by world leaders who believe this sometimes, which is things like giving money to a third world country is just pouring it into the hands of corrupt officials. That's one. Another is that
 
 [00:04:16] Will:  
 That's true, right?

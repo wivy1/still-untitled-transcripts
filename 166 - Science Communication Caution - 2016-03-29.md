@@ -722,7 +722,7 @@ And his tweets are full of his personality. Sometimes they're very sarcastic. I 
 The classic one is the New Year's tweet where he says, " Well, another completely arbitrary denotation of a revolution around the sun or whatever." Like,
 
 [00:17:13] Adam:  
-well, that's every Thanksgiving I always. Tweet. Remember, kids, all human progress is behind a vanguard of homicidal maniacs.
+well, that's every Thanksgiving I always tweet, “Remember, kids, all human progress is behind a vanguard of homicidal maniacs.”
 
 [00:17:21] Norm:  
 Technically true.

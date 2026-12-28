@@ -805,10 +805,10 @@ So go do the pre-orders so that there will be enough copies of the book when Ada
 [00:35:51] Adam:  
 It's funny. One of my closest friends was like you never go through your detailed biography with your close friends.
 
-[00:35:51] Will:  
+[00:35:58] Will:  
 No,
 
-[00:35:51] Adam:  
+[00:35:58] Adam:  
 You don't ever walk through it beat by beat. He's like, " There's all this stuff I didn't know where it fit in, but now I do."
 
 [00:36:03] Will:  

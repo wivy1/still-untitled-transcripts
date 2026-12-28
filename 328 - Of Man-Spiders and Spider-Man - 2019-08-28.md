@@ -931,10 +931,10 @@ Think that she. I think that the character is is slightly on the spectrum. I thi
 [00:22:16] Will:  
 She does a lot of face acting, like there's a lot of expressiveness.
 
-[00:22:16] Adam:  
+[00:22:20] Adam:  
 Yeah,
 
-[00:22:16] Will:  
+[00:22:21] Will:  
 It's the thing. Watching the movie three times, I'm like, oh, wow, she's doing a lot with her eyes in this bit, and it's clearly like I agree. I don't. I think now that you say that, I see it, but I hadn't thought about it.
 
 [00:22:32] Adam:  

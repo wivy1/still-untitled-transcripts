@@ -508,10 +508,10 @@ Yeah. And that's a great thing to happen.
 [00:14:17] Norm:  
 And that tram is I've built in my time to get to the gate because by taking the tram.
 
-[00:14:17] Adam:  
+[00:14:22] Adam:  
 Oh.
 
-[00:14:17] Norm:  
+[00:14:23] Norm:  
 And it says, " Oh, not working. You could walk, or you could take the tram the other direction. One is 30 minutes, and one's 26 minutes, and the flight leaves in like 18 minutes.
 
 [00:14:33] Will:  

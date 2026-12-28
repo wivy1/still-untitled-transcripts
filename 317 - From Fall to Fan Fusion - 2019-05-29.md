@@ -1336,10 +1336,10 @@ Okay, sorry.
 [00:35:33] Norm:  
 And on the site, we have we did publish one day build last week.
 
-[00:35:33] Adam:  
+[00:35:38] Adam:  
 Boom!
 
-[00:35:33] Norm:  
+[00:35:38] Norm:  
 So please check that out. It is the scratch building and kit bashing of a spaceship using Adam's vacuum former.
 
 [00:35:44] Adam:  

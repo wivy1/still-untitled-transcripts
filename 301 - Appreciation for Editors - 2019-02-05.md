@@ -244,10 +244,10 @@ So instead of a vertical dizziness, this is like a horizontal.
 [00:07:37] Will:  
 This is like a horizontal dizziness. This is the second axis, right?
 
-[00:07:37] Norm:  
+[00:07:41] Norm:  
 Right.
 
-[00:07:37] Will:  
+[00:07:42] Will:  
 Then what happens is when you stop and look up, then your eyes will keep trying to track left and right as you're going back and forth.
 
 [00:07:49] Norm:  

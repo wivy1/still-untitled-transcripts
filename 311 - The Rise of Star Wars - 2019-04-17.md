@@ -2029,10 +2029,10 @@ If you gotta seek out this trailer just for his scene because he knocks it out o
 [00:38:14] Norm:  
 Yeah. You have stormtroopers in this because it is you know in the wake of Return of the Jedi. No lightsabers that we can see.
 
-[00:38:14] Will:  
+[00:38:24] Will:  
 Gina Carano is who you’re thinking about.
 
-[00:38:14] Norm:  
+[00:38:25] Norm:  
 Yes, Gina Carano. That's the actress.
 
 [00:38:25] Jeremy:  
