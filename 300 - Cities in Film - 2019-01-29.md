@@ -56,7 +56,7 @@ Yeah, I've been in Baltimore for about 12 years, so this was it was almost like 
 What was the what made you want to move to San Francisco?
 
 [00:00:47] Jen:  
-Well, I had a really great opportunity to work with this gentleman here on a number of different projects, and yeah, the timing was just right. And I've been coming out for you know projects over the past several years, and this seemed like a good time to finally. Commit and be in San Francisco. So
+Well, I had a really great opportunity to work with this gentleman here on a number of different projects, and yeah, the timing was just right. And I've been coming out for you know projects over the past several years, and this seemed like a good time to finally commit and be in San Francisco. So
 
 [00:01:05] Adam:  
 So we're here really early because we're in production and today is a final build day before we head to a undisclosed location tomorrow to engage in some shenanigans.

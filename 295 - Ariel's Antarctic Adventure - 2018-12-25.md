@@ -50,7 +50,7 @@ Our friend, a friend of the site, Phil Broughton, who is runs the blog Funranium
 that's pretty awesome.
 
 [00:01:13] Will:  
-He had a lot of like he sounded kind of like he might have been a janitor. I think what you were doing was a little more sciencey. So I'm kind of I'm really curious. Like first off, like how did you how does one get to go to Antarctica?
+He had a lot of like he sounded kind of like he might have been a janitor. I think what you were doing was a little more sciencey. So I'm kind of I'm really curious. Like first off, like how did you—how does one get to go to Antarctica?
 
 [00:01:29] Ariel:  
 I mean, for me, it was certainly difficult. I spent five years trying to get a grant, and this grant was the NSF Antarctic Artists and Writers Grant, which is amazing because it's a grant that you know they send artists and writers down to Antarctica and they get to explore and do a bunch of awesome stuff. And so I figured, well, this might be you know my really good shot because I went to art school, and even though I do all the sciencey stuff now I still do artsy stuff as well. So I applied for this for five years, and I finally finally got it. So my path was a little bit strenuous. But

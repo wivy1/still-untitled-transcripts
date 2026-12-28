@@ -203,7 +203,7 @@ I have a waffle iron. I'll report back.
 Buying a waffle iron just to try this thing once, but
 
 [00:07:42] Will:  
-So the my waffle iron nightmare food is if you buy canned biscuit dough or canned cinnamon rolls, you can take those. I think you taught me. Maybe your maybe Danica taught me this, Norm. I feel it was this came from your household, but you put them flat. You put just put the cinnamon rolls out on the waffle iron and mash it down, and you get. Cinnamon roll flavored waffles, that are just wow!
+So my waffle iron nightmare food is if you buy canned biscuit dough or canned cinnamon rolls, you can take those. I think you taught me. Maybe your maybe Danica taught me this, Norm. I feel it was this came from your household, but you put them flat. You put just put the cinnamon rolls out on the waffle iron and mash it down, and you get cinnamon roll flavored waffles, that are just wow!
 
 [00:08:06] Adam:  
 Oh yeah, yeah. No, I've that was another that there and then. Then there was a whole set of reviews. I think someone on someone somewhere did a review of like all the waffle techniques.

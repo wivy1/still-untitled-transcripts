@@ -632,7 +632,7 @@ Oh, yeah, yeah. At least you get to go through the Salt Flats, right? I love thi
 Yes. Up above Salt Lake. Yeah.
 
 [00:39:55] Mary Roach:  
-Yeah. Love the Salt Flats. That's the highlight for me. I don't remember a lot about that trip. I was 21. But the Salt Flats are just amazing. Yeah. So yeah, road trip. Yeah, we were Ed and I were going to drive down to see his mom and but it was just the well, do we stay in hotels? We don't. We don't. And do we didn't want to do the back then people were quarantining for two weeks
+Yeah. Love the Salt Flats. That was the highlight for me. I don't remember a lot about that trip. I was 21. But the Salt Flats are just amazing. Yeah. So yeah, road trip. Yeah, we were Ed and I were going to drive down to see his mom and but it was just the well, do we stay in hotels? We don't. We don't. And do we didn't want to do the back then people were quarantining for two weeks
 
 [00:40:19] Adam:  
 Right.

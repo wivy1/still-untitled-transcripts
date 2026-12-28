@@ -344,7 +344,7 @@ Yeah.
 Yeah. Like all the benefits of all the social, the nightlife, and stuff. That's for people in their 20s.
 
 [00:08:09] Adam:  
-And yeah, I, I, there's a pacing that I'm not looking for a busier city. Than San Francisco at this point.
+And yeah, I, I, there's a pacing that I'm not looking for a busier city than San Francisco at this point.
 
 [00:08:15] Will:  
 Well, that's fair.
