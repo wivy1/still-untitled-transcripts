@@ -1042,8 +1042,8 @@ Yeah what I also like was that you know with the mysterious reveal right one of 
 [00:25:56] Will:  
 Well that and the whole idea of his actual supervillain costume being a 3D motion capture suit
 
-[00:25:56] Norm:  
-Yeah what's wrong with my hand?
+[00:26:03] Will:  
+Yeah, what's very good.
 
 [00:26:04] Adam:  
 Yeah very very and so to tie up this coming of age discussion I forgot so this is a slightly tangential but it's germane yesterday I drove thing two to the airport to go to college.

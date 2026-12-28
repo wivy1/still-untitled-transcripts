@@ -118,7 +118,7 @@ And I was in locations where I was only with like eight people. So when I was in
 [00:07:10] Will:  
 Wait, you didn't have like special like Arctic or Antarctic tents that are like double insulated or anything like that?
 
-[00:07:10] Ariel:  
+[00:07:17] Ariel:  
 I think, but no.
 
 [00:07:18] Norm:  
