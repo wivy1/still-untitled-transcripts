@@ -524,7 +524,7 @@ Okay. We're not going to spoilers. First of all, we acknowledge that there are h
 So we're going to talk about it in a spoiler-free. We may talk about some broad strokes, but we will not talk about plot points. We may talk about a character here or there, but for the most part, we will
 
 [00:15:00] Norm:  
-Yes, more about the way that they’re approached to making this serialized television, Star Wars.
+Yes, more about the way that their approach to making this serialized television, Star Wars.
 
 [00:15:04] Adam:  
 But the first thing you need to know is that it's really clear that this series seems to be going in a lone wolf and cub direction. Now, famously, Lucas based a lot of the plot of the original Star Wars films on Japanese samurai films,
