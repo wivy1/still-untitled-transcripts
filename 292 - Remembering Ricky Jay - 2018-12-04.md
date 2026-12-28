@@ -893,7 +893,7 @@ Yeah,
 There are a lot.
 
 [00:30:56] Adam:  
-I’ve got space gloves. I've got yeah, I've got early gauntlets that I made when I was. 25. Yeah,
+I’ve got space gloves. I've got yeah, I've got early gauntlets that I made when I was 25. Yeah,
 
 [00:31:02] Norm:  
 Sounds like a future-tested video.

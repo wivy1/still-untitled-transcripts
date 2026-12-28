@@ -226,10 +226,10 @@ And he had you know the jury's out on how much that affects us. I totally you kn
 [00:05:44] Norm:  
 But it was less about the listening,
 
-[00:05:44] Adam:  
+[00:05:46] Adam:  
 Yeah,
 
-[00:05:44] Norm:  
+[00:05:46] Norm:  
 And it was more about the recording.
 
 [00:05:47] Adam:  
