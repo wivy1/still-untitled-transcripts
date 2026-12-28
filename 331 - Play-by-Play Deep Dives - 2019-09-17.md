@@ -1610,7 +1610,7 @@ They came up with they basically tried a bunch of different methods and came up 
 What when you can't move the camera and can't control what the person's looking at, the way you tell stories is dramatic changes dramatically.
 
 [00:45:21] Adam:  
-And it's a for VR to become to fulfill its potential, it requires all these different teams of folks working in it. To play around with these, I'm preaching to the choir to anyone who's developing in VR. But for those watching at home, that might not be clear to you just how radically new all this stuff still can be.
+And for VR to fulfill its potential, it requires all these different teams of folks working in it to play around with these, I'm preaching to the choir to anyone who's developing in VR. But for those watching at home, that might not be clear to you just how radically new all this stuff still can be.
 
 [00:45:40] Will:  
 I'm generally not a fan of 360 or you know VR video, and you guys did a spectacular job. It's really good.
