@@ -557,7 +557,7 @@ Okay?
 Because it's a 3D tool. It's web-based. It's free, and but even though it's 3D, and that might be useful for you to realize a physical object. You can just say, you know, your one-eighth inch ply or whatever, and make you can then turn those planes into vectors, and just say this cross section is a vector.
 
 [00:29:45] Adam:  
-Also, by the way, maybe you already know this, but that acrylic is not a consistent. Width across a whole sheet, and so if that's mission critical, you got to measure it with mics.
+Also, by the way, maybe you already know this, but that acrylic is not a consistent width across a whole sheet, and so if that's mission critical, you got to measure it with mics.
 
 [00:29:57] Will:  
 So I don't need. Yes, A. I do have the. I have been using the calipers a lot, but B. I don't. It there's enough slop in getting the robot to work the game thing

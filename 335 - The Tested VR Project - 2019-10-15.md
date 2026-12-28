@@ -380,7 +380,7 @@ Right?
 And that can be very taxing on somebody.
 
 [00:29:36] Norm:  
-Yeah, we see that a lot. Like the have a conversation. There'd be a lot of these like scripted scenes, like you are in the middle of interrogation. You are literally in the middle of, yeah, you know, a heist scene. Yeah, theoretically, it sounds cool, but you are asking a lot.
+Yeah, we used to see that a lot. Like the have a conversation. There'd be a lot of these like scripted scenes, like you are in the middle of interrogation. You are literally in the middle of, yeah, you know, a heist scene. Yeah, theoretically, it sounds cool, but you are asking a lot.
 
 [00:29:50] Eric Cheng:  
 I mean, it could be used to make that feeling for you know to give this person a feeling of. Of insecurity, I think it could be used. But imagine if you had shot this, shot tested VR in 360, what would have changed?
