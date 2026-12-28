@@ -683,7 +683,7 @@ There's an easy solution for that.
 Never do it.
 
 [00:26:33] Will:  
-Don't ever put anything on your car.
+Don't ever put anything on the roof of your car.
 
 [00:26:36] Adam:  
 Don't ever put anything. So currently, I'm actually down to I normally usually have three pairs, but I am I have lost somewhere one of my pairs of bifocals.
