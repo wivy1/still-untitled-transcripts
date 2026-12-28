@@ -401,7 +401,7 @@ A lot of cool stuff.
 It's not a free show, is it?
 
 [00:08:21] Norm:  
-No, it's not a free show. In fact, it's maybe it's getting really big. So it used to be in one of those like hotel convention centers, like the Burbank Marriott, and it moved to the Pasadena Convention Center, which is where DesignerCon used to be. And now it feels like it's been there for three or four years, and it's too big for that. Like it opens doors open at 11, and outside in the April heat in Southern California, you have like thousands of people waiting in line outside, waiting to get in, and waiting some people waiting to buy tickets.
+No, it's not a free show. In fact, it's maybe it's getting really big. So it used to be in one of those like hotel convention centers, like the Burbank Marriott, and it moved to the Pasadena Convention Center, which is where DesignerCon used to be. And now it feels like it's been there for three or four years, and it's too big for that. Like, doors open at 11, and outside in the April heat in Southern California, you have like thousands of people waiting in line outside, waiting to get in, and waiting some people waiting to buy tickets.
 
 [00:08:52] Will:  
 So so this was your first. Trip with the baby, right?

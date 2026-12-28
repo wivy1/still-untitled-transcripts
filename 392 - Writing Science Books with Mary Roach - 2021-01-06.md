@@ -143,7 +143,7 @@ Well, it's almost book length. I was reading Ada Lovelace's notes on the analyti
 Of course,
 
 [00:06:47] Adam:  
-Yeah. I've been researching her for a thing I'm working on, and she's more amazing the deeper you get into her mind. Because she translated this French article about the analytical engine, and she'd been working with Babbage for years already. But in this translation, she included translator's notes, which are twice as long as the actual article she translated. And they're the first notes of, and this is - it's basically all a footnote that that presages the entire computer age because she realizes because she points out the difference between affecting numbers and affecting operations upon numbers.
+Yeah. I've been researching her for a thing I'm working on, and she's more amazing the deeper you get into her mind. Because she translated this French article about the analytical engine, and she'd been working with Babbage for years already. But in this translation, she included translator's notes, which are twice as long as the actual article she translated. And they're the first notes of—and this is—it's basically all a footnote that that presages the entire computer age because she realizes because she points out the difference between affecting numbers and affecting operations upon numbers.
 
 [00:07:26] Mary Roach:  
 Wow!

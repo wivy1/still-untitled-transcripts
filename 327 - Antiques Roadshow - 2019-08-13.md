@@ -224,7 +224,7 @@ This is a family vacation, but actually, we were here in May.
 We were. I was out of town for some reason.
 
 [00:05:00] Sam Farrell:  
-Yeah, and we shot in Sacramento at the Crocker Art Museum, and we made some pretty good TV there. It was exciting. It was Sacramento's a sweet. City, it's one of those one of the things I've discovered about being on Antiques Roadshow is these smaller cities, and I hope Sacramento doesn't mind me calling it that. But no, Sacramento. You were talking about Cleveland earlier, Fort Worth. These second cities are where all the energy is. It's great. Obviously, obviously, the big cities they've got their reputations. Everybody knows about them, but they're kind of jaded. They know what they are. These smaller cities are fun to visit.
+Yeah, and we shot in Sacramento at the Crocker Art Museum, and we made some pretty good TV there. It was exciting. Sacramento's a sweet city. It's one of those—one of the things I've discovered about being on Antiques Roadshow is these smaller cities, and I hope Sacramento doesn't mind me calling it that. But no, Sacramento. You were talking about Cleveland earlier, Fort Worth. These second cities are where all the energy is. It's great. Obviously, obviously, the big cities they've got their reputations. Everybody knows about them, but they're kind of jaded. They know what they are. These smaller cities are fun to visit.
 
 [00:05:38] Norm:  
 Is it part of how you decide where you go in a season, or
