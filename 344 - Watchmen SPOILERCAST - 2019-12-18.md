@@ -1352,10 +1352,10 @@ Yeah, right. Right. Right. Like it's a fascinating, like the chain of events. Ye
 It's a per. It's a beautifully done plot, right? So like, just from a mechanical standpoint, it's a it's an amazing execution of a plot.
 
 [00:40:34] Will:  
-Thank you. I was digging, and you just pulled me right. Yeah,
+Thank you. I was digging, and you just pulled me right. Yeah, no, no.
 
-[00:40:37] Adam:  
-No, no, yeah, you're exactly right. Like the way in which the loose ends all coalesce to bring the story to its fruition, yeah, is kind of amazing from a technical standpoint.
+[00:40:38] Adam:  
+Yeah, you're exactly right. Like the way in which the loose ends all coalesce to bring the story to its fruition, yeah, is kind of amazing from a technical standpoint.
 
 [00:40:49] Will:  
 I think that's the thing that appeals to me. That I mean, the characters are lovely. I can't say what appeals to us. It's one of the things that I love is that for a thing where there's a character to whom plot doesn't matter, the plot is perfect.

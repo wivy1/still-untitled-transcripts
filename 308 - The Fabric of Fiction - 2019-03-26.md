@@ -1462,8 +1462,11 @@ Cool.
 [00:46:45] Unknown (Adam or Will):  
 Yeah.
 
-[00:46:47] Max:  
-What's funny also is that even like a library stand with the brass light or like the green light on it, and you can see all the.
+[00:46:47] Adam:  
+What's funny also is that even-
+
+[00:46:48] Max:  
+Like a library stand with the brass light or like the green light on it, and you can see all the.
 
 [00:46:52] Adam:  
 And even though I have all this stuff digitally, when I'm actually working on a project, I have to print everything out in hard copy to help me build.

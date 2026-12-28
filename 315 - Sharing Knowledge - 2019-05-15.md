@@ -475,10 +475,10 @@ Yeah. No, no good.
 [00:20:37] Kevin:  
 Yes, exactly right. There's things like compact photo printer for if you're traveling and you want to print out photographs from your phone or something to give to people.
 
-[00:20:37] Adam:  
+[00:20:51] Adam:  
 Yeah.
 
-[00:20:37] Kevin:  
+[00:20:51] Kevin:  
 There's a little compact photo printer. Stuff like that.
 
 [00:20:54] Adam:  
@@ -494,7 +494,7 @@ Even as a teenager,
 Right?
 
 [00:21:00] Adam:  
-And I know you worked on. The Whole Earth Catalog, with Stewart and Wired. And I love the fact that these exercises of yours are always to me. They always sort of give me a wider picture of the world of the possible.
+And I know you worked on the Whole Earth Catalog, with Stewart and Wired. And I love the fact that these exercises of yours are always to me. They always sort of give me a wider picture of the world of the possible.
 
 [00:21:14] Kevin:  
 Yes, [unclear: ∅ / And] that is actually the subtitle for Cool Tools, which is a catalog of possibilities. And I think part of what you guys are doing here with Tested is opening up the possible, saying, " Look, you know, you don't know it, but you too, you could make a suit of armor. You can make something, you know, a new variety of materials that doesn't even exist now. You, 12-year-old girl out in the audience, that's something that you are capable of. [unclear: ∅ / Yeah]. Here are some tools that would allow you to do that. And the thing about tools, since we're talking about tools, is that even if you don't own it, knowing that it exists,

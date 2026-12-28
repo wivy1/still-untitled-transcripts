@@ -1342,10 +1342,10 @@ There you go. Something, anything.
 [00:33:21] Norm:  
 And Rebecca, when you've collected all the Pokemon,
 
-[00:33:21] Rebecca:  
+[00:33:23] Rebecca:  
 Mm-hmm.
 
-[00:33:21] Norm:  
+[00:33:24] Norm:  
 Bird watching will be waiting.
 
 [00:33:25] Rebecca:  

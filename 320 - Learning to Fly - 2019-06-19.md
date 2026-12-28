@@ -1537,10 +1537,10 @@ Oh, right, because he has a beard.
 [00:40:53] Adam:  
 Yeah.
 
-[00:40:53] Will:  
+[00:40:55] Will:  
 So.
 
-[00:40:53] Adam:  
+[00:40:56] Adam:  
 My only issue with the series is he's a little too venal for me in the second season. He's like unrelentingly dark and kind of the degree to which he and Fleabag seek to harm each other, I found really upsetting. Actually, not not exhausting. Actually, just upsetting.
 
 [00:41:10] Will:  

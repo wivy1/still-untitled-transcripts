@@ -1186,10 +1186,10 @@ and Kapton tape.
 [00:33:30] Will:  
 Yeah, yeah, Kapton tape too, but there wasn't anybody. Nobody sold one.
 
-[00:33:30] Adam:  
+[00:33:34] Adam:  
 No.
 
-[00:33:30] Will:  
+[00:33:34] Will:  
 Like there were no hobby shops that had that here. And it was something that would have been super common, maybe 10 years before even.
 
 [00:33:39] Adam:  

@@ -364,10 +364,10 @@ Exactly. That's right. Indoctrinate them in the creature culture.
 [00:06:42] Will:  
 Yeah, and especially like old timey monster movies are more funny than scary now, because like they've seen real special effects. Our kids, they know what you can do.
 
-[00:06:42] Norm:  
+[00:06:50] Norm:  
 Yeah.
 
-[00:06:42] Will:  
+[00:06:51] Will:  
 And you they watch some guy Lon Chaney, gluing some stuff on his face, and they think it's comedy, not not horror.
 
 [00:06:55] Norm:  

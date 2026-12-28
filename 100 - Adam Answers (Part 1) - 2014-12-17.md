@@ -455,7 +455,7 @@ Well, yes, and again, people are so often hamstrung by the " I want to build thi
 The first time
 
 [00:12:01] Adam:  
-they think that means the first time. And I remember learning to cut with a single-edged razor blade. My dad used to make fun of me. It's like, stop trying to cut through all of the mat board on the first cut. You're wasting your time. Nobody does that. It takes three cuts to cut through a full piece of cardboard like that. You just got to go gently and let the cut guide the blade. And cardboard, really, the best way to get good at building is just to start. So don't hamstring yourself thinking I don't have the wood, I don't have the springs, I don't have the machinery. Just grab some cardboard and start prototyping. Those prototypes, frankly, well, foghorn going by the building.
+they think that means the first time. And I remember learning to cut with a single-edged razor blade. My dad used to make fun of me. It's like, stop trying to cut through all of the mat board on the first cut. You're wasting your time. Nobody does that. It takes three cuts to cut through a full piece of cardboard like that. You just got to go gently and let the cut guide the blade. And cardboard, really, the best way to get good at building is just to start. So don't hamstring yourself thinking I don't have the wood, I don't have the springs, I don't have the machinery. Just grab some cardboard and start prototyping. Those prototypes, frankly, well, a foghorn going by the building.
 
 [00:12:39] Will:  
 It's a nice motorcycle.
