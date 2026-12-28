@@ -743,7 +743,7 @@ I can. I'm going to go ahead and make my prediction now based on two episodes, a
 He does say as much, and I think that is actually. Yeah, it’s a good…
 
 [00:22:50] Will:  
-My point is that he's that’s neither a force for good. Neither a force for good nor evil. It's just it's a he's the guy who goes out and finds his own weird goal on top of this other game layer.
+My point is that he's - that's neither a force for good nor evil. It's just it's a he's the guy who goes out and finds his own weird goal on top of this other game layer.
 
 [00:22:58] Norm:  
 There's purpose on top of that.

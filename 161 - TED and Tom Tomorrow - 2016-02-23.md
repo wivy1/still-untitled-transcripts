@@ -284,7 +284,7 @@ There you go.
 Yeah,
 
 [00:09:15] Adam:  
-yeah, exactly. In terms, and I, it was very intense. And when I do something like this, so again, you said I do lots of talks. Like when I speak at Maker Faire, I don't rehearse a lot, and I do that because I want the Maker Faire, I want the Maker Faire talk to be raw and unfinished. I want people to see behind the curtain and see me potentially failing or having dead spots because that's cool, and I you know I want to give permission to fail.
+yeah, exactly. In terms, and I, it was very intense. And when I do something like this, so again, you said I do lots of talks. Like when I speak at Maker Faire, I don't rehearse a lot, and I do that because I want the Maker Faire talk to be raw and unfinished. I want people to see behind the curtain and see me potentially failing or having dead spots because that's cool, and I you know I want to give permission to fail.
 
 [00:09:44] Will:  
 Yeah.

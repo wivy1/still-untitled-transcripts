@@ -1202,7 +1202,7 @@ they would have already happened
 to be a The liaison to the family for the astronaut who's up in space.
 
 [00:38:19] Will:  
-Yeah, yeah, I thought it was. I thought it was lovely.
+Yeah, yeah, I thought it was lovely.
 
 [00:38:22] Adam:  
 I found it incredibly moving, really, really exciting, and I can't imagine the mixture of emotions that Andy Weir is going through.

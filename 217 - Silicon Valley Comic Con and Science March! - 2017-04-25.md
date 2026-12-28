@@ -296,7 +296,7 @@ So you know that I love putting together the kits, and we covered the dressing. 
 How so?
 
 [00:18:38] Adam:  
-Well, just so that I can towel off at the end of the at the end of the run, I need to be able to sit down and just sort of cool down again.
+Well, just so that I can towel off at the end of the run, I need to be able to sit down and just sort of cool down again.
 
 [00:18:46] Norm:  
 I mean, there are different priorities for different cosplayers. Just even between the two Totoros, you and the other Adam, your rig, which we will have in the video, is completely upgraded. You had Two iPhones inside.

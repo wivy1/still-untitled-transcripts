@@ -866,7 +866,7 @@ It's been so great with the rain. I love the rain so much. I we didn't have a lo
 They finished the Kubrick exhibit this yesterday. At the Jewish Contemporary Museum, so the maze. I think they're moving that somewhere else.
 
 [00:28:28] Adam:  
-It goes back into its it goes back into its box, and I believe it goes to Mexico City.
+It goes back into its box, and I believe it goes to Mexico City.
 
 [00:28:35] Norm:  
 Okay,

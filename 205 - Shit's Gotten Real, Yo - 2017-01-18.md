@@ -317,7 +317,7 @@ the debates, you know, the just all the caucusing, the re-election voting, stayi
 Normals.
 
 [00:14:56] Janet Varney:  
-And normals, some normies. And they said you don't have to be exactly. You don't have to be. You don't have to be an expert on anything that we discuss. You can sort of be the person who says, well, now I don't really understand that. Could you, for the folks at home and for me, could you explain that?
+And normals, some normies. And they said you don't have to be exactly. You don't have to be an expert on anything that we discuss. You can sort of be the person who says, well, now I don't really understand that. Could you, for the folks at home and for me, could you explain that?
 
 [00:15:11] Adam:  
 Right.

@@ -53,7 +53,7 @@ You got a VIP access.
 Yeah, yeah. I was just there.
 
 [00:01:04] Adam:  
-So we had bingo, which my friend Jessica put together, and here were some of the here were some of the categories.
+So we had bingo, which my friend Jessica put together, and here were some of the categories.
 
 [00:01:11] Will:  
 Oh boy!

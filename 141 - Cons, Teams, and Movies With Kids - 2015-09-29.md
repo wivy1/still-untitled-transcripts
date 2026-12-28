@@ -362,7 +362,7 @@ And he said, " This is Adam Savage from MythBusters," and she was like, " This c
 And I have to imagine. I mean, I've worked in some intense work environments before. Nothing. I think probably like a TV production that goes on for five years. But you know, when you work with the same group of people for a long period of time even if you don't socialize outside of work, you develop this intense relationship that you carry with you for a long time.
 
 [00:10:49] Adam:  
-On MythBusters, yeah, we've been going for 13 years. Some of our cast members, some of our cast members, our crew and cast members have been with us for 11, 11. I think the longest running has been with us for 11.5 of those 13 years. But even the shortest is six or seven years. So yeah, we've seen each other. There's this thing that happens when you see each other at both your best and your worst. It is. It becomes a family type situation with all of the great things and pitfalls of family situations. You can get cranky with each other in really unique ways
+On MythBusters, yeah, we've been going for 13 years. Some of our cast members, our crew and cast members have been with us for 11, 11. I think the longest running has been with us for 11.5 of those 13 years. But even the shortest is six or seven years. So yeah, we've seen each other. There's this thing that happens when you see each other at both your best and your worst. It is. It becomes a family type situation with all of the great things and pitfalls of family situations. You can get cranky with each other in really unique ways
 
 [00:11:28] Unknown speaker:  
 Exactly.
