@@ -1136,7 +1136,7 @@ What does it sell?
 Yeah, it's a wonderful store.
 
 [00:23:33] Will:  
-It's like cheese boards and cards and books. and stuff like that.
+It's like cheese boards and cards and books and stuff like that.
 
 [00:23:36] Adam:  
 But not your standard run of cheese boards. Really, there's a from high to low, good taste, really wonderful stuff.

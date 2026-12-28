@@ -779,7 +779,7 @@ So the they are. You can look at close-up pictures of the glove, and you can see
 Wow!
 
 [00:25:56] Adam:  
-With electrics in it you, it's a testament to his team that they were absolutely able to film with this glove in pouring rain when they hadn't planned for it. The other, the main mechanical guy on the glove is a friend of mine named Mark Setrakian, and Setrakian is he's like one of those alien level intelligences when it comes to making animatronic things. He designed the tentacles for Samael where three tentacles were operated, moving seemingly independently off of a single motor.
+With electrics in it, you know, it's a testament to his team that they were absolutely able to film with this glove in pouring rain when they hadn't planned for it. The other, the main mechanical guy on the glove is a friend of mine named Mark Setrakian, and Setrakian is he's like one of those alien level intelligences when it comes to making animatronic things. He designed the tentacles for Samael where three tentacles were operated, moving seemingly independently off of a single motor.
 
 [00:25:56] Will:  
 Really?

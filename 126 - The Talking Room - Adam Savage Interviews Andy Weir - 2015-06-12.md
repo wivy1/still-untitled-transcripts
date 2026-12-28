@@ -1082,7 +1082,13 @@ Well, and that's one of the things that also feels genuinely real about it is th
 No, no, no, I didn't. Although what's funny is there is a There's a YouTube video online out there. R.C. Bray, who did the audio book, who is the narrator of the audio book,
 
 [00:42:38] Adam:  
-Who does a wonderful, excellent job. We talked about it on our podcast.
+Who does a wonderful, wonderful job.
+
+[00:42:40] Andy Weir:  
+Excellent job.
+
+[00:42:41] Adam:  
+We talked about it on our podcast.
 
 [00:42:42] Andy Weir:  
 He's a great voice actor. He, there's a video of him like just trying to eat just raw potatoes. Like he's just like I'm getting into character and stuff like that. He's like, ah, this is disgusting.
