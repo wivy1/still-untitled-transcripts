@@ -272,7 +272,7 @@ I last year I made a picture frame. I cut it. I designed a picture frame using m
 And she did about eight minutes worth of work for it.
 
 [00:07:55] Will:  
-I'm slow. I’m slow with the Illustrator. I’m slow with the illustrator. And but here's here's the hack: is I got my daughter to write in crayon. Mom and Dad. Yeah. Mom plus Dad.
+I'm slow. I’m slow with the Illustrator. And but here's here's the hack: is I got my daughter to write in crayon. Mom and Dad. Yeah. Mom plus Dad.
 
 [00:08:06] Adam:  
 Yeah.
