@@ -952,7 +952,7 @@ Fabulous.
 [00:27:03] Adam:  
 Yeah.
 
-[00:27:03] Will:  
+[00:27:05] Will:  
 I would go back. I would like if I could go back and do any job, I would be a Muppeteer or maybe just a puppet builder. I don't care.
 
 [00:27:10] Adam:  

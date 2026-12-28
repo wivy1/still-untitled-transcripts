@@ -250,7 +250,7 @@ You have a piece of brown paper sitting in front of you, next to the phone that 
 [00:05:31] Adam:  
 Oh, right.
 
-[00:05:31] Will:  
+[00:05:37] Will:  
 What is the piece of brown paper?
 
 [00:05:38] Adam:  
@@ -691,7 +691,7 @@ Oh, that one! Right, right, right. Okay. Where were we? Did we have a theme for 
 [00:18:51] Will:  
 We didn’t really.
 
-[00:18:51] Adam:  
+[00:18:57] Adam:  
 We just wandering around.
 
 [00:18:58] Will:  

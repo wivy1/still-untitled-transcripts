@@ -388,7 +388,7 @@ The thing that amazes me about his work is how organic. Like we've all put servo
 [00:13:53] Adam:  
 Yeah, exactly.
 
-[00:13:53] Will:  
+[00:14:05] Will:  
  When he his stuff all has like incredibly organic flowing movement. It's absolutely gorgeous to watch. I could have stood, I like, I actually did, literally stand next to him and watch the trophy stand for 10 or 15 minutes just because it's so pretty.
 
 [00:14:17] Adam:  

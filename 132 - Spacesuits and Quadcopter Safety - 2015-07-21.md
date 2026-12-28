@@ -943,7 +943,7 @@ That's correct.
 [00:26:58] Will:  
 Okay.
 
-[00:26:58] Adam:  
+[00:27:00] Adam:  
 The helmets are really lovely work. There, that white is not paint. That is actually polished gel coat.
 
 [00:27:05] Will:  

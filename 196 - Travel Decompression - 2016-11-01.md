@@ -217,7 +217,7 @@ Yeah, yeah. So, before having those traveled, like the airport adventures, what 
 [00:08:12] Adam:  
 Budapest?
 
-[00:08:12] Norm:  
+[00:08:21] Norm:  
 How was that city? I've never been.
 
 [00:08:22] Adam:  

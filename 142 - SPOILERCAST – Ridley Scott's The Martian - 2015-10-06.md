@@ -1033,7 +1033,7 @@ Which was also that was a great place to put the title card, The Martian.
 [00:33:49] Adam:  
 Yeah,
 
-[00:33:49] Norm:  
+[00:33:53] Norm:  
 When you showed him buried in the sand and everyone's gone, he's deserted.
 
 [00:33:56] Will:  

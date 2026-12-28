@@ -664,7 +664,7 @@ But here
 [00:21:08] Will:  
 It's completely useless.
 
-[00:21:08] Adam:  
+[00:21:10] Adam:  
 Okay, now here's something that's not an error code. But last time I tried printing something double sided, I was confronted with your classic
 
 [00:21:17] Will:  

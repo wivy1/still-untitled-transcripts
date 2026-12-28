@@ -469,7 +469,7 @@ There were. It's a hodgepodge, as many suits like this are after filming, right?
 [00:16:31] Unknown speaker:  
 Okay.
 
-[00:16:31] Adam:  
+[00:16:46] Adam:  
 And that means they made 20 of everything: 20 helmets, backpacks, front packs, boots, gloves, everything.
 
 [00:16:51] Will:  

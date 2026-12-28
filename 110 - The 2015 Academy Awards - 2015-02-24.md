@@ -775,7 +775,7 @@ Right.
 [00:17:55] Adam:  
 Oh, really?
 
-[00:17:55] Will:  
+[00:18:02] Will:  
 Yeah, yeah. I don't think you needed the ending as it was.
 
 [00:18:04] Norm:  
@@ -898,7 +898,7 @@ Yeah, like over the cable box.
 [00:21:14] Adam:  
 Wow,
 
-[00:21:14] Will:  
+[00:21:17] Will:  
 Like it depends on the channel. Yeah, but watching ESPN stuff on the ESPN app, when it works. Definitely better looking,
 
 [00:21:23] Adam:  
@@ -1021,7 +1021,7 @@ I can see that. I mean, well, the entire third act is not animated. A -
 [00:24:51] Adam:  
 Right.
 
-[00:24:51] Will:  
+[00:24:56] Will:  
 So would Mary Poppins win best animated? Probably not.
 
 [00:24:58] Norm:  

@@ -796,7 +796,7 @@ Yeah.
 [00:17:07] Will:  
 Wow.
 
-[00:17:07] Adam:  
+[00:17:09] Adam:  
 It was. It was really amazing. So we got to see. You know,
 
 [00:17:12] Will:  

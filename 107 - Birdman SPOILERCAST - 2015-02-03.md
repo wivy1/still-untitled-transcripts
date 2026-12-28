@@ -895,7 +895,7 @@ Yeah, and if you look at the Michael Bay films that I love, like The Rock.
 [00:24:26] Adam:  
 Ah, I love The Rock.
 
-[00:24:26] Will:  
+[00:24:32] Will:  
 He is. He doesn't cheat space.
 
 [00:24:33] Adam:  

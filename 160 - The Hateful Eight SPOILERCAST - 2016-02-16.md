@@ -319,7 +319,7 @@ I don’t know how, like it's a that's a brutal job because they're always bent 
 [00:05:29] Adam:  
 And working in the dark.
 
-[00:05:29] Will:  
+[00:05:36] Will:  
 Balls at the tennis court.
 
 [00:05:37] Norm:  

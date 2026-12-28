@@ -328,7 +328,7 @@ I loved the characters. Like I loved the new characters specifically.
 [00:06:43] Adam:  
 Yep.
 
-[00:06:43] Will:  
+[00:06:47] Will:  
 I thought that Rey and Finn and Poe
 
 [00:06:50] Adam:  
@@ -1267,7 +1267,7 @@ Coruscant. It’s Coruscant, not with a hard C on the C.
 [00:33:45] Will:  
 No hard C.
 
-[00:33:45] Adam:  
+[00:33:48] Adam:  
 Back in ILM, we used to say Coruscant. Maybe the movie hadn't come out yet, so we didn't know.
 
 [00:33:53] Norm:  

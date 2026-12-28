@@ -715,7 +715,7 @@ Will Ferrell vehicles.
 [00:19:29] Will:  
 Yeah,
 
-[00:19:29] Adam:  
+[00:19:31] Adam:  
 And this is one of the things I've maintained for years, and I might have said it on this podcast. I think that comedians often make among the best actors because I think of stand-up comedy as one of the more intense art forms of confronting yourself and getting over your own shit in order to be honest about what's going on with you in front of an audience. And there is that's just my working theory. But a lot of amazing comedians have become incredible actors.
 
 [00:19:59] Will:  

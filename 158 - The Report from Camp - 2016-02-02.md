@@ -277,7 +277,7 @@ We've talked about the defining characteristic podcast, right? Is that you have 
 [00:06:23] Adam:  
 Yeah.
 
-[00:06:23] Will:  
+[00:06:29] Will:  
 We stopped doing it for a while because people complained. I think it's charming, personally.
 
 [00:06:32] Adam:  

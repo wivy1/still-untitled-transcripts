@@ -814,7 +814,7 @@ Yeah, I took the mechanics out of the piano because I wanted to hear them.
 [00:24:45] Norm:  
 Ah,
 
-[00:24:45] Adam:  
+[00:24:49] Adam:  
 I wanted I didn't want the mechanics to dampen them. So yeah, I have the mechanics to the piano here.
 
 [00:24:54] Norm:  

@@ -196,7 +196,7 @@ I came to the shop today on a new toy.
 [00:06:38] Will:  
 Oh yeah!
 
-[00:06:38] Adam:  
+[00:06:41] Adam:  
 I showed it to you guys. I got a Onewheel last week from the guys from Onewheel.
 
 [00:06:45] Will:  
@@ -1114,7 +1114,7 @@ Yeah, yeah, right. It's Istanbul,
 [00:32:41] Will:  
 New York.
 
-[00:32:41] Adam:  
+[00:32:44] Adam:  
 It's a road on the spice route, right? It's yeah,
 
 [00:32:46] Norm:  

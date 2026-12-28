@@ -184,7 +184,7 @@ Oh my god! Have you not heard about this?
 [00:04:36] Will:  
 No.
 
-[00:04:36] Norm:  
+[00:04:38] Norm:  
 So there is a new company that started a trip down from San Francisco to L.A. and back, and I think it's like $60 or $70 each way. But it's basically it's a semi, but in the back they're all beds.
 
 [00:04:53] Will:  
@@ -220,7 +220,7 @@ AT&T Park.
 [00:05:08] Will:  
 Oh.
 
-[00:05:08] Norm:  
+[00:05:10] Norm:  
 And then you wake up in Santa Monica Pier, and then you don't even if they if the drive was fast, they don't even kick you off the bus until seven a.m. There's coffee and everything. I want to do it.
 
 [00:05:18] Will:  

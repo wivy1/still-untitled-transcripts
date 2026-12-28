@@ -223,7 +223,7 @@ The Force Awakens.
 [00:02:35] Adam:  
 The Force Awakens.
 
-[00:02:35] Will:  
+[00:02:37] Will:  
 So we've talked about this on the other podcast, but new stuff has come to light,
 
 [00:02:42] Norm:  

@@ -1135,7 +1135,7 @@ Yeah, boom, it just yeah, it just stops.
 [00:29:01] Will:  
 Oh,
 
-[00:29:01] Adam:  
+[00:29:04] Adam:  
 And it doesn't even stop in a way that sounds like someone threw a wrench into Metropolis. It stops and just goes thunk.
 
 [00:29:10] Will:  

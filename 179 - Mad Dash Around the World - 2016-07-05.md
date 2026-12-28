@@ -76,7 +76,7 @@ All right, there's a lot to talk about. I think briefly what we could say is, ye
 [00:01:41] Norm:  
 Yeah, yeah,
 
-[00:01:41] Adam:  
+[00:01:46] Adam:  
 Because it all just happened. It's a fat cast.
 
 [00:01:48] Will:  
@@ -271,7 +271,7 @@ Well, there's busy for you, and then there's busy for a team of people you emplo
 [00:07:33] Adam:  
 Right?
 
-[00:07:33] Will:  
+[00:07:40] Will:  
 And those are two different.
 
 [00:07:41] Adam:  

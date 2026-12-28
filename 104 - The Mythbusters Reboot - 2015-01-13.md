@@ -220,7 +220,7 @@ And I think this is probably going to go up not tomorrow but Tuesday following.
 [00:06:38] Adam:  
 Okay.
 
-[00:06:38] Will:  
+[00:06:42] Will:  
 Because the conversation we had earlier, I think probably needs to be more timely than this one. It's up to you, kind of, I guess.
 
 [00:06:46] Adam:  

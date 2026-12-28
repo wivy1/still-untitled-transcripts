@@ -109,7 +109,7 @@ Oh.
 [00:02:16] Will:  
 Oh.
 
-[00:02:16] Adam:  
+[00:02:20] Adam:  
 Yeah, that was lovely. That was really really fun.
 
 [00:02:23] Will:  
@@ -328,7 +328,7 @@ Edison's last breath
 [00:12:27] Unknown speaker:  
 Oh, right!
 
-[00:12:27] Will:  
+[00:12:29] Will:  
 Is in the Henry Ford Museum. It's another one of the great museums.
 
 [00:12:33] Norm:  
@@ -361,7 +361,7 @@ But that smelled great. Ugh. Um. Okay, so it wouldn't be an episode of Still Unt
 [00:13:49] Unknown speaker:  
 Mm-hmm.
 
-[00:13:49] Will:  
+[00:13:56] Will:  
 What's your favorite Alcatraz movie?
 
 [00:13:58] Adam:  
@@ -721,7 +721,7 @@ Yeah
 [00:19:33] Adam:  
 Wow
 
-[00:19:33] Will:  
+[00:19:37] Will:  
 Yeah yeah I bought that a long time ago
 
 [00:19:40] Adam:  
@@ -742,7 +742,7 @@ No, it didn't seem like a lot to me
 [00:19:58] Will:  
 Did you throw it?
 
-[00:19:58] Adam:  
+[00:20:01] Adam:  
 I was on the Alameda runway. I was expecting to go half the runway
 
 [00:20:03] Will:  

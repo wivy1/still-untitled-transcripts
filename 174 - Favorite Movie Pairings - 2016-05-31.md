@@ -1219,7 +1219,7 @@ Right.
 [00:26:04] Unknown speaker:  
 I know.
 
-[00:26:04] Adam:  
+[00:26:06] Adam:  
 Cool. Limitations are a massive thing. You want to read about amazing limitations. Read about the circumstances under which Coppola directed The Godfather.
 
 [00:26:14] Will:  
