@@ -1409,7 +1409,7 @@ It's Vin Diesel's voice.
 Oh, meister Groot, that's good. I remember seeing this thing where Eddie Izzard complained that he spent all this. He was going to do a bunch of shows in France, and so he worked very hard on his Sean Connery impression, speaking French, only to realize that French people have never heard Sean Connery speak. So, speaking French as Sean Connery just no fun at all.
 
 [00:34:33] Will:  
-Well, it's hard. Like that's a tough character. He has one line, right? And this was like you. They delivered the line both with comedic. It was used for comedic and dramatic, and and a
+Well, it's hard. Like that's a tough character. He has one line, right? And this was like you - they delivered the line both with comedic - it was used for comedic and dramatic, and and a
 
 [00:34:44] Adam:  
 Trivia question. This is not the first animated character Vin Diesel's played.

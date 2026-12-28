@@ -659,7 +659,7 @@ The one that I saw that I watched in its entirety, and it's like 40 minutes long
 Yeah.
 
 [00:14:53] Adam:  
-But he's doing it in this terrible Italian accent. Okay, Mario, we're gonna do the level. Oh, what the hell! And he gets madder and madder. It is. Really, side splitting, really funny.
+But he's doing it in this terrible Italian accent. Okay, Mario, we're gonna do the level. Oh, what the hell! And he gets madder and madder. It is really side splitting, really funny.
 
 [00:15:04] Will:  
 Well, so it is. It is literally like five games in one because there's like some people that just try to make levels that could be Nintendo levels that are masterpieces. They're brilliant, right? And then there's the sadists that make the one that wants to make you suffer, and they want to. They want 99,000 people to play it and have six completions.

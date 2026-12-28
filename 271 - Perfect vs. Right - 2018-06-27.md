@@ -167,7 +167,7 @@ Completely.
 Pop culture history. And like if you were if you're the culmination of the films you watched, then you maybe like you could replicate you just by inserting those films and into the pot that makes a person up.
 
 [00:06:38] Adam:  
-So I remember seeing Raiders and the credits are rolling in Raiders, and I'm there 14. I'm just like. My life is different now. This movie has happened to me, and my cousin turned to me and he went, " Well, for your eyes only is still the best movie this summer." And at 14, I remember saying, " I have no idea what you're talking about. We just, we just went through something really important, and you're denying its importance."
+So I remember seeing Raiders and the credits are rolling in Raiders, and I'm there 14. I'm just like, my life is different now. This movie has happened to me, and my cousin turned to me and he went, " Well, for your eyes only is still the best movie this summer." And at 14, I remember saying, " I have no idea what you're talking about. We just, we just went through something really important, and you're denying its importance."
 
 [00:07:03] Kishore:  
 Yeah, I think you won out.

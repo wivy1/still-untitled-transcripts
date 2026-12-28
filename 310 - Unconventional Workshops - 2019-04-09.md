@@ -293,7 +293,7 @@ Yeah, but I mean, I don't know for other people. I know for me, since I'm split 
 Yeah.
 
 [00:10:43] Melissa:  
-Thinking because those are still two separate companies. You're working with students and teachers and pianos and stuff. Lumecluster is. Fantasy armor, yeah, totally similar, right? It's totally similar, but it's also like you know those interruptions and maybe I shouldn't say interruptions, but those shifts can also really be a drag sometimes. But still, things have to be done. But people think that you know it's got to be. They think it's just a switch.
+Thinking because those are still two separate companies. You're working with students and teachers and pianos and stuff. Lumecluster is fantasy armor, yeah, totally similar, right? It's totally similar, but it's also like you know those interruptions and maybe I shouldn't say interruptions, but those shifts can also really be a drag sometimes. But still, things have to be done. But people think that you know it's got to be. They think it's just a switch.
 
 [00:11:11] Adam:  
 Yeah, you're supposed to just go gear switching is maybe the most tiring thing.

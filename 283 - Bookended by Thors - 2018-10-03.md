@@ -821,7 +821,7 @@ Yeah, exactly, exactly. Don't don't don't buy buy old things that you can't find
 It also happens in like in terms of like art and even mass produced, minimally mass produced stuff in terms of like designer toys, and we're going to see a lot of those at New York Comic Con.
 
 [00:24:24] Will:  
-Oh, can't wait!
+Oh, I can't wait!
 
 [00:24:24] Norm:  
 Like our friend Jason Freeny recently posted on his Instagram. He has a very iconic look to his style of his anatomical figures and toys. But there are other companies who have even companies he's worked with before who have taken that idea and riffed on it, and people assume on social media that it's. Credit to him,

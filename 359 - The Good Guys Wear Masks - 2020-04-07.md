@@ -233,10 +233,10 @@ It's Paul Reubens. It's Pee-wee Herman.
 Oh, okay, okay,
 
 [00:13:59] Adam:  
-Okay. Tina Fey goes, " You're not even listening to me." Poop monkey butt, and poop monkey butt has literally been like a regular refrain for. I'm not sure you're really listening to me.
+Okay. Tina Fey goes, " You're not even listening to me." Poop monkey butt, and poop monkey butt has literally been like a regular refrain for, "I'm not sure you're really listening to me."
 
 [00:14:13] Will:  
-That's funny. Um, yeah, I've been building Lego. I dug out. I went to the garage and dug out the vault of unopened Lego and pulled out the Simpsons house from like four or five years ago. And I've just been when I when I'm feeling stressed out, I pick out a bag, I sit down, I build some Lego for an hour, and then it kind of you know gives your brain something to do. It doesn't require it requires attention, but not. Full, full engagement.
+That's funny. Um, yeah, I've been building Lego. I dug out. I went to the garage and dug out the vault of unopened Lego and pulled out the Simpsons house from like four or five years ago. And I've just been when I when I'm feeling stressed out, I pick out a bag, I sit down, I build some Lego for an hour, and then it kind of you know gives your brain something to do. It doesn't require it requires attention, but not full, full engagement.
 
 [00:14:41] Adam:  
 It's funny because my wife asked me this morning to bring Lego home from the cave because that sounded like fun, and I agree. So she has no idea what she's in for because the one bin of my Lego is about the size of a body bag, but I will transfer some to a box and bring it home.

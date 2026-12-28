@@ -746,7 +746,7 @@ Yeah. So back in the day, I had a loft space, and a guy I knew who was a televis
 Wow. Yeah.
 
 [00:23:54] Adam:  
-I that that is something that we haven't talked about on the show about counseling younger builders what to charge and how to value themselves, but it is a really worthwhile thing to discuss more in the open
+That is something that we haven't talked about on the show about counseling younger builders what to charge and how to value themselves, but it is a really worthwhile thing to discuss more in the open
 
 [00:24:06] Bill:  
 So people have an idea.
