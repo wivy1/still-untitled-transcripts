@@ -245,7 +245,7 @@ of just I think of it now as polishing.
 Did you have someone there with you, or are you just recording and watching?
 
 [00:07:39] Adam:  
-Julia, my wife, she wasn't with me, but we were talking a couple of times a day, and I was running through later iterations of the talk. And actually, this is the first time I've that she's jumped with both feet into a talk with me. There's times I've done a talk for her late in the process, and she's like, " That's great, I changed that little bit, but this time it was nuts and bolts, sleeves rolled up, going over every transition, every bit, pulling stuff out."
+Julia, my wife, she wasn't with me, but we were talking a couple of times a day, and I was running through later iterations of the talk. And actually, this is the first time that she's jumped with both feet into a talk with me. There's times I've done a talk for her late in the process, and she's like, " That's great, I changed that little bit, but this time it was nuts and bolts, sleeves rolled up, going over every transition, every bit, pulling stuff out."
 
 [00:08:04] Norm:  
 I had a question. You've done talks, all sorts of talks. You've done talks like TED at like the EG conference, which you can Google and find. There's a great talk about the Maltese Falcon and the Dodo Bird sculpture. You've done Moth, which is a pure storytelling exercise, but TED has different goals. So when Chris gives you feedback, is it more in terms of the structure of it, or is it in terms of like you're not getting what he as the TED organizer wants the talk to do?

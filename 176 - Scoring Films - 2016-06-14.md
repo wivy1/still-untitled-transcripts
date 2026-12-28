@@ -377,7 +377,7 @@ That’d be cool.
 slide whistle
 
 [00:12:25] Norm:  
-yeah you could be you be the triangle yeah
+yeah you could be the triangle yeah
 
 [00:12:27] Will:  
 hey don't knock the triangle guy that's a hard job

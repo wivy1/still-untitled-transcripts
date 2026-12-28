@@ -437,7 +437,7 @@ Like
 yeah, it's hard to remember your beginner's mind.
 
 [00:14:39] Simone:  
-Yeah, and that's always. I mean, I tend to actually write down whenever I meet a new person or go to a new space or start a new job. I tend to write down my expectations before I actually meet the person or go to the place. That's a new friend. But it's this really fun thing to go back to and be like. Oh right, I imagine it as being this because as soon, I mean, just like coming to your shop, I mean, you've had like some sort of mental image of what it looks like, and now it's completely gone. It's just replaced with like, okay, this is what it actually looks like.
+Yeah, and that's always. I mean, I tend to actually write down whenever I meet a new person or go to a new space or start a new job. I tend to write down my expectations before I actually meet the person or go to the place. But it's this really fun thing to go back to and be like. Oh right, I imagine it as being this because as soon, I mean, just like coming to your shop, I mean, you've had like some sort of mental image of what it looks like, and now it's completely gone. It's just replaced with like, okay, this is what it actually looks like.
 
 [00:15:05] Adam:  
 This is something I told one of my sons. I said, " Okay, here's a mental exercise. You've been in your school now for five years. Think about when you first entered your school. Okay, he was doing that. Okay, now think about what your expectations were about how school would go. And he said, 'Okay.' And I said, 'Now, how close were you?'" And he was like, " Way off." And I was like, " Right, that process will continue for the rest of your life."

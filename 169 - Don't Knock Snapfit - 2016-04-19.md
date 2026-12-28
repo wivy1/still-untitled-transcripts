@@ -272,7 +272,7 @@ No, I'm too. That's before my time. Yeah,
 those are pretty cool.
 
 [00:05:15] Adam:  
-Those are plastic with die diecast metal in there. That was really
+Those are plastic with diecast metal in there. That was really
 
 [00:05:20] Will:  
 all I know. Is I had a couple of aunts and uncles that were like young enough. My dad was the oldest one, and I was the first kid in the generation. So like, I have an aunt who's 13 years older than me.

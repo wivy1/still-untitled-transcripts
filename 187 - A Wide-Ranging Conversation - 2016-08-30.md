@@ -377,7 +377,7 @@ Vectran's such a good name. That watching like my three year old kid will take a
 you like? Well, you said cargo cult, and the word I use, I like sympathetic magic, another anthropological term. Sympathetic magic is a voodoo doll that you push pins into, or you build a model of your enemy's fort and burn it down as a way of visualizing the demise of your foe. In the same way, you could there’s this thing called a, an ex voto, which is you build a model of your arm. Maybe you broke your arm, build a model of it. You bring it to your religious practitioner. He helps you pray to it, and what he's helping you do is visualize creatively the success of your healing. Like if you hurt yourself and you believe you'll never get better, you'll stay sick for a while. If you believe you're getting better, you'll get better. You can control that. You can control. The only thing we can control is our thoughts, and through our thoughts, we can affect things up to 20%. Which is in business, they say that's the leverage you need to like build or destroy anything. And similarly, I built my space program because I couldn't afford my own. And at the beginning, I did want to fly, but as I was learning about it was such a difficult thing that I realized that to organize everything, I really couldn't fly. I had to be organizing it. But similarly, this came. This has been my whole life. I've I grew up in this affluent community, but I didn't have as much. My parents didn't have as much money as the neighbors, so we. Buy things at Goodwill and refinished furniture. My mom taught me about how to do that, and I went to a fancy prep school, and it was really gross. You had to wear like the blue jacket and the in and the gray slacks and the and a striped tie, or you could wear a suit. But all the kids wore uniforms, so I'd go to Goodwill and I would buy these like '60s mod polyester suits with narrow lapels, and I was the only non-preppy at the school, and I felt in a sense of artistic expression there before I ever made sculpture through clothes.
 
 [00:22:36] Will:  
-Did you realize it was artistic expression, or you just do it to be different? And to
+Did you realize it was artistic expression, or did you just do it to be different? And to
 
 [00:22:39] Tom:  
 I
@@ -386,7 +386,7 @@ I
 what was your motivation?
 
 [00:22:40] Tom:  
-I did it because I love punk culture, and like I was introduced to ska and new wave, and it was a way of adapting to the things that inspired me, which is the music and the clothes. And the clothes were available because it was the '80s, so you could get clothes from the '60s. Now, if you go to the thrift shops, you get buying clothes from the '90s.
+I did it because I love punk culture, and like I was introduced to ska and new wave, and it was a way of adapting to the things that inspired me, which is the music and the clothes. And the clothes were available because it was the '80s, so you could get clothes from the '60s. Now, if you go to the thrift shops, you're buying clothes from the '90s.
 
 [00:23:01] Simone:  
 It's early 2000s,
