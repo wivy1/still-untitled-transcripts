@@ -1406,10 +1406,10 @@ Yeah, [unclear: subchild of Plato / the subchild of Plato], I think. Plato's sub
 Bat Shield.
 
 [00:41:58] Norm:  
-The Bat Shield from the Batman 1966. The
+The Bat Shield from the Batman 1966.
 
 [00:42:01] Will:  
-Unfolding one.
+The unfolding one?
 
 [00:42:01] Norm:  
 The unfolding one. I mean, if you got the money,

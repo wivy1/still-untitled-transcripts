@@ -1223,10 +1223,10 @@ What's usually stepper motors on a series of gears and pulleys, Right?
 Right. But what, yeah, gears and pulleys, or they have you know your tensioning band, a screw drive, or something. And they were using things where they needed to be fast, need to have a zero very low backlash when it stops acceleration, and very accurate. And this thing moves it like it hauls
 
 [00:27:38] Adam:  
-How many inches per foot, many inches per minute. I don't
+How many inches per foot, many inches per minute?
 
 [00:27:40] Norm:  
-Know, I don't know the exact number, but it was moving when it was cutting like a big sheet of MDF. It was just like chomping through.
+I don't know, I don't know the exact number, but it was moving when it was cutting like a big sheet of MDF. It was just like chomping through.
 
 [00:27:47] Adam:  
 Awesome.

@@ -848,7 +848,7 @@ But so what he talked about was you build something. His particular expertise wa
 Sold them on the experience,
 
 [00:42:20] Sam Farrell:  
-Which is why one of the criteria that we value perhaps most value in our appraisers is integrity. And it’s. It's a great business, and there's some fabulous stuff, and you learn a lot about culture and so on and so forth. But there's also not maybe an un a disproportionate number of people are out there who might want to make more money than they were properly allowed out of whatever it is they're selling
+Which is why one of the criteria that we value perhaps most value in our appraisers is integrity. And it's a great business, and there's some fabulous stuff, and you learn a lot about culture and so on and so forth. But there's also not maybe an un a disproportionate number of people are out there who might want to make more money than they were properly allowed out of whatever it is they're selling
 
 [00:42:48] Adam:  
 within the ethos of the system itself.

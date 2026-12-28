@@ -1274,10 +1274,10 @@ Think this is tough, right?
 Gary's a friend.
 
 [00:30:55] Norm:  
-This is like what would you say was the best " quote unquote" popular film of that
+This is like what would you say was the best " quote unquote" popular film of that year?
 
 [00:31:00] Adam:  
-Year? So I tend to. I am in my own head eliminating the animated features because they get their own category.
+So I tend to. I am in my own head eliminating the animated features because they get their own category.
 
 [00:31:05] Norm:  
 Okay, all right.
