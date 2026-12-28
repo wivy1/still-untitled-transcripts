@@ -692,7 +692,7 @@ And as someone who appreciates props, like there are props along the walls from 
 This place is overwhelming in terms of props.
 
 [00:26:24] Norm:  
-Yeah, Peter Lyon has some hero props. That we saw last time, and it was great to see them again.
+Yeah, Peter Lyon has some hero props that we saw last time, and it was great to see them again.
 
 [00:26:30] Adam:  
 A Boromir sword!

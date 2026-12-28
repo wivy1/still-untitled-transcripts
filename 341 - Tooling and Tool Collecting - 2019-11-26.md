@@ -245,7 +245,7 @@ And the world is better for it.
 It is absolutely.
 
 [00:09:33] Norm:  
-And the best part is where artists finding each other and connecting. Right. So like one artist would be I just sell prints and I just do this stylized type of character, but I met this other artist who does clothing at this scale, and now I'm going to do six scale figures of my character.
+And the best parts were artists finding each other and connecting. Right. So like one artist would be I just sell prints and I just do this stylized type of character, but I met this other artist who does clothing at this scale, and now I'm going to do six scale figures of my character.
 
 [00:09:46] Zach:  
 It's a networking event for makers.

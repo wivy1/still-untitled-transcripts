@@ -554,7 +554,7 @@ I’m not sure we told you about this. So I took the suit of armor that I made l
 The Big one.
 
 [00:15:25] Adam:  
-Yes, because the movie that it's from, Excalibur, is super important to both Peter Jackson and Richard Taylor. And I thought, well, let's make the armor. Let me fight a monster. They could make a monster. We could do a prosthetic. We could have some blood effects, some fight choreography. We do some propage and some knife making, and that's exactly what we did. And Peter Jackson and Richard Taylor are in it, and they play themselves, and they're hilarious. It is such a surreal and amazing thing. And Norman, Joey, and I were, I mean, directing this thing together in the middle of. This public park in the middle of Wellington, where they're like, oh yeah, over there's where Frodo was hiding from the Ringwraith, and the first shot from Lord of the Rings.
+Yes, because the movie that it's from, Excalibur, is super important to both Peter Jackson and Richard Taylor. And I thought, well, let's make the armor. Let me fight a monster. They could make a monster. We could do a prosthetic. We could have some blood effects, some fight choreography. We do some propage and some knife making, and that's exactly what we did. And Peter Jackson and Richard Taylor are in it, and they play themselves, and they're hilarious. It is such a surreal and amazing thing. And Norman, Joey, and I were, I mean, directing this thing together in the middle of this public park in the middle of Wellington, where they're like, oh yeah, over there's where Frodo was hiding from the Ringwraith, and the first shot from Lord of the Rings.
 
 [00:16:05] Simone:  
 Oh man!

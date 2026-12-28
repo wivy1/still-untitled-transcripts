@@ -773,7 +773,7 @@ No, you want it. It is crazy.
 You're just crashing in to make sure you've got the shot.
 
 [00:16:46] Norm:  
-In the '80s, it was a fun trick for. Directors to use and they overuse it. Then but that was it.
+In the '80s, it was a fun trick for directors to use and they overuse it. Then but that was it.
 
 [00:16:51] Adam:  
 Yes, yes. Oh, and also in the '50s when the first zoom lenses came out on home film cameras, we used these Sony's. God, what were those called? It was like your - It was the first three chip Sony.

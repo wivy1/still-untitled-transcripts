@@ -863,7 +863,7 @@ Yeah. Speaking of Blade Runner, one quick shout out also. There's a Kickstarter 
 Those guys are amazing.
 
 [00:26:55] Norm:  
-Luka, one of the two guys who were working on it, reached out. They're from Croatia. They like have this. No budget, but they're all doing things in miniatures, in camera.
+Luka, one of the two guys who were working on it, reached out. They're from Croatia. They like have this no budget, but they're all doing things in miniatures, in camera.
 
 [00:27:05] Adam:  
 They're doing actual miniature work, and it looks freaking fantastic. I'm overwhelmed by it.

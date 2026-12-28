@@ -347,7 +347,7 @@ So it's really cheap.
 Yeah.
 
 [00:10:07] Joe:  
-We sequence everything. So then, actually, counterintuitively, but maybe not, the compute. To actually do the analysis is getting more expensive. More data, more to compute.
+We sequence everything. So then, actually, counterintuitively, but maybe not, the compute to actually do the analysis is getting more expensive. More data, more to compute.
 
 [00:10:17] Will:  
 We have a lot of big computers with GPUs and stuff in there doing that stuff.

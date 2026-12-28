@@ -56,7 +56,7 @@ Yes, in the world. They're called isopods.
 Isopods.
 
 [00:00:49] Adam:  
-Isopods, and they're not nearly as cool looking as this. They, I think, they get really big down by Antarctica. Please don't. Go by me. I am not a font of actual information. Everything is half remembered.
+Isopods, and they're not nearly as cool looking as this. They, I think, they get really big down by Antarctica. Please don't go by me. I am not a font of actual information. Everything is half remembered.
 
 [00:01:01] Will:  
 You play one on TV,

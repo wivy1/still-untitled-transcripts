@@ -998,7 +998,7 @@ Yeah, yeah. I mean, I would assume you'd probably do everything out of a uniform
 Yeah,
 
 [00:31:53] Norm:  
-Yeah. Or it's just the inner layer. Of your material, and it looks like a flipped-out mango.
+Yeah. Or it's just the inner layer of your material, and it looks like a flipped-out mango.
 
 [00:32:01] Adam:  
 Yeah, a lot of finishing, lot of bondo in those long [unclear: chains / chins / chair]

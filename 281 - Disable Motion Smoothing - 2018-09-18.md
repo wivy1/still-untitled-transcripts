@@ -593,7 +593,7 @@ Well, it’s the remastering houses
 On exactly so on DVD and Blu-ray.
 
 [00:20:48] Adam:  
-Right. What you bring the point you bring up is the question is how do we value film as historical artifact in our culture? And there was a long article, God, I can't even remember where I read it a couple of weeks ago about the fact that even the most numerous the streaming service with the most numerous amount of videos has a fraction. Of the number of films that you could own on DVD, like there are video stores in the United States with 15,000 to 20,000 titles that you can go see in really faithful original formats, and what does Amazon have? 2,500 films.
+Right. What you bring the point you bring up is the question is how do we value film as historical artifact in our culture? And there was a long article, God, I can't even remember where I read it a couple of weeks ago about the fact that even the most numerous the streaming service with the most numerous amount of videos has a fraction of the number of films that you could own on DVD, like there are video stores in the United States with 15,000 to 20,000 titles that you can go see in really faithful original formats, and what does Amazon have? 2,500 films.
 
 [00:21:26] Will:  
 So Netflix has 4,000 pieces of content right now, but most, like the majority of that, is individual episodes of kids' TV shows. A lot of it. It seems like I'm not trying to be shitty, but that's you know that that's they know what the market is.

@@ -1289,7 +1289,7 @@ Now, yeah, and I always felt like Dinner for Five was this kind of lovely space 
 Yeah, and stopped doing it when he started doing Marvel movies, as I recall.
 
 [00:34:36] Adam:  
-Right, he had done Zathura, and I just I love. I guess what I felt was Favreau was like I am a director, but I. Can also do these other things. I can tell these other stories, and I can talk. So let me figure out mediums to do that. And as someone who's always playing around in different mediums, I felt that I really loved how wide he is ranged with his storytelling.
+Right, he had done Zathura, and I just I love. I guess what I felt was Favreau was like I am a director, but I can also do these other things. I can tell these other stories, and I can talk. So let me figure out mediums to do that. And as someone who's always playing around in different mediums, I felt that I really loved how wide he is ranged with his storytelling.
 
 [00:35:01] Will:  
 Well, he made good TV, and he made what was essentially a proto podcast,

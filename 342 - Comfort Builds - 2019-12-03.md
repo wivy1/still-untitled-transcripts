@@ -134,7 +134,7 @@ You can,
 And not so expensive. But the fake tree technology and how well I appreciate the artifice what they've done, and they're very load bearing. The branches are all load bearing.
 
 [00:02:59] Adam:  
-That's something that Julia pointed out too. Is you can put ornaments way out at the end of things because you can. Turn the wire up, and it'll hold on to stuff. And you're totally right. You get a lot more balance. Look, every year our tree looks like a Hallmark card.
+That's something that Julia pointed out too. Is you can put ornaments way out at the end of things because you can turn the wire up, and it'll hold on to stuff. And you're totally right. You get a lot more balance. Look, every year our tree looks like a Hallmark card.
 
 [00:03:14] Jen Schachter:  
 Oh,

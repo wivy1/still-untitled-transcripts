@@ -521,7 +521,7 @@ Can't wait to see what Darrell builds. It's going to be so awesome.
 I haven't seen him since Comic Con either. I'm, I love that guy.
 
 [00:25:05] Norm:  
-And so that's like that's kind of. How things go every year to year, right? Every year, meeting new people, expanding the family going to new cons and having new experiences, and
+And so that's like that's kind of how things go every year to year, right? Every year, meeting new people, expanding the family going to new cons and having new experiences, and
 
 [00:25:15] Adam:  
 Continuing to spread the joy of making. Really, yeah. I mean, that is the central ethos of this family is you know reach out and make something. It makes the it improves something for you. It improves the world around you. It is de facto you are improving the world. And those those that is a skill that you can work like a like an exercise, even if you don't think you can draw or that you can build stuff. We're here to tell you that we feel stupid all the time,

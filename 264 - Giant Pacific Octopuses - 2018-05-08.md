@@ -554,7 +554,7 @@ then you can. You gotta fly drone there.
 Frowned upon.
 
 [00:12:52] Norm:  
-You could, you would see it. There's, there's a great Instagram video of someone on an airplane. Yeah, right. You could shut down the whole launch. There's someone in a Cessna, I think, who. Saw it above the clouds, emerging from the clouds, and that looks.
+You could, you would see it. There's, there's a great Instagram video of someone on an airplane. Yeah, right. You could shut down the whole launch. There's someone in a Cessna, I think, who saw it above the clouds, emerging from the clouds, and that looks.
 
 [00:13:07] Will:  
 That seems like that would be really cool.

@@ -1058,7 +1058,7 @@ And this is the director and the writer's way of saying
 Stockholm syndrome is what that’s called
 
 [00:27:04] Norm:  
-Yeah exactly it's like now she has a choice I would have been happier with her and him switching off and going to sleep one year at a time
+Yeah exactly it's like now she has a choice. I would have been happier with her and him switching off and going to sleep one year at a time
 
 [00:27:14] Will:  
 That's a cop out though.
@@ -1076,7 +1076,7 @@ Years later they are
 Married last year.
 
 [00:27:23] Norm:  
-They are 90 years old they get to see the landing of the ship
+They are 90 years old. They get to see the landing of the ship
 
 [00:27:23] Adam:  
 Yeah
@@ -1202,7 +1202,7 @@ Needles, thread. We made the toolkit yesterday.
 Oh, that's so cool!
 
 [00:29:47] Adam:  
-Yeah, it's really, really. cool.
+Yeah, it's really, really cool.
 
 [00:29:49] Will:  
 This is one of the things that you talked about when we first went to Comic Con with you in 2012.

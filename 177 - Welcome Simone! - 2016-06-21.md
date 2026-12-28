@@ -608,7 +608,7 @@ So it's basically almost live, and I just think whenever you bring a hardware de
 Failed in the wrong way.
 
 [00:16:12] Simone:  
-It just failed in the wrong way, and that's like the shittiest robot is the one that doesn't start because it's just so. Boring, and that's always like a nervousness of mine. So I was just kept on like going through all the machines, making sure that everything was plugged in correctly, everything was working, everything was lubricated in the perfect way. But everything worked in its non-working way, and I think it was a lot of fun. Yeah, it's like as soon as you get on, you just stop being nervous. And there, I mean, it's like when you're doing something with as an experienced talk show host as Stephen Colbert, it's like you're sharing the burden of making it fun.
+It just failed in the wrong way, and that's like the shittiest robot is the one that doesn't start because it's just so boring, and that's always like a nervousness of mine. So I was just kept on like going through all the machines, making sure that everything was plugged in correctly, everything was working, everything was lubricated in the perfect way. But everything worked in its non-working way, and I think it was a lot of fun. Yeah, it's like as soon as you get on, you just stop being nervous. And there, I mean, it's like when you're doing something with as an experienced talk show host as Stephen Colbert, it's like you're sharing the burden of making it fun.
 
 [00:16:46] Adam:  
 Yeah,

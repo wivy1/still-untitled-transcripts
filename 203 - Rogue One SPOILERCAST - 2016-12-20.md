@@ -146,7 +146,7 @@ It's. I can't find. Does it stream anywhere?
 Syfy has some episodes online. Like they did the first episode online.
 
 [00:03:49] Adam:  
-I could be wrong, but I believe that before season two. Airs, they're going to allow you to stream season one, so you can get ready.
+I could be wrong, but I believe that before season two airs, they're going to allow you to stream season one, so you can get ready.
 
 [00:03:56] Will:  
 Oh, good. Okay.
@@ -1307,7 +1307,7 @@ They used him in one of the TV spots and one of the last trailer as like you got
 Yeah.
 
 [00:31:41] Norm:  
-And I think one of the reasons this film, and I'm not saying the film is perfect, there are parts of the film that maybe. Are a little clunky. I know they did reshoots. Like the Saw Gerrera part isn't concluded well.
+And I think one of the reasons this film, and I'm not saying the film is perfect, there are parts of the film that maybe are a little clunky. I know they did reshoots. Like the Saw Gerrera part isn't concluded well.
 
 [00:31:50] Will:  
 Saw Gerrera is such a good character, though.
@@ -1652,7 +1652,7 @@ That was really cool.
 Well, and it also had the tense because of the score. I think a lot of it had the kind of the tense feeling that I would expect an occupied city to have.
 
 [00:38:39] Adam:  
-And again, when you talk about the score, I love the way Giacchino uses the DNA of Williams without ever overtly copying or the brief quotes that. Kept on letting you know you were in a safe space, and yet giving you a brand new Star Wars score.
+And again, when you talk about the score, I love the way Giacchino uses the DNA of Williams without ever overtly copying or the brief quotes that kept on letting you know you were in a safe space, and yet giving you a brand new Star Wars score.
 
 [00:38:55] Will:  
 It could have been karaoke if it was done poorly, and it was executed. I mean, he did the same thing with the Star Trek score. I don't know if we're surprised. He copied. He captured the nuance of the original Star Trek music, both and brought it into this new franchise.
@@ -1934,7 +1934,7 @@ Absolutely
 Flexing um okay Norm anything what should people look for What are you doing?
 
 [00:45:50] Norm:  
-Oh my God we have a lot I mean we're ending the year really strong we had. Just this week, Adam's visit to the Lion King musical. We have some stuff. We have actually a new one-day build that Adam did last week with Michael Stevens. So that's going to pop on the site this week, and all our favorite things next week.
+Oh my God we have a lot. I mean we're ending the year really strong we had. Just this week, Adam's visit to the Lion King musical. We have some stuff. We have actually a new one-day build that Adam did last week with Michael Stevens. So that's going to pop on the site this week, and all our favorite things next week.
 
 [00:46:07] Adam:  
 All right,

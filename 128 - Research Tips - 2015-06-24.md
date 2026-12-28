@@ -443,7 +443,7 @@ What about when you are troubleshooting something? Like when you are troubleshoo
 I actually, I have to say, I found YouTube. YouTube is almost like a last resort because of the wheat to chaff ratio.
 
 [00:17:04] Norm:  
-Indexing videos tough.
+Indexing video is tough.
 
 [00:17:05] Will:  
 And well, and the time it takes to watch a video.

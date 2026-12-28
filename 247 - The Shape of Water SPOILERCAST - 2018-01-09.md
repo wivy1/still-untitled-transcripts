@@ -362,7 +362,7 @@ These are on Netflix now, right?
 These are on Netflix.
 
 [00:08:00] Will:  
-Used to be you had to go to BBCA or something like that.
+Because it used to be you had to go to BBCA or something like that.
 
 [00:08:04] Norm:  
 Netflix is paying for them. So the reason I bring up that one episode about raising a child,

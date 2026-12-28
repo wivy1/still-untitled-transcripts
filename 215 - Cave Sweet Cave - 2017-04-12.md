@@ -674,7 +674,7 @@ Some sometime in the fall. I want to make sure exactly. Son of Monsterpalooza. B
 Yeah,
 
 [00:18:47] Norm:  
-And I drove back on the drive back. A little late to this, but I listened to the audio book. Of between the world and me.
+And I drove back on the drive back. A little late to this, but I listened to the audio book of between the world and me.
 
 [00:18:47] Will:  
 Oh, by -

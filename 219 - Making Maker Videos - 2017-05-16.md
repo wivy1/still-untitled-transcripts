@@ -248,7 +248,7 @@ Yes.
 Yeah.
 
 [00:12:06] Simone:  
-We scrapped a video too, Norm. That we started filming.
+We scrapped a video too, Norm, that we started filming.
 
 [00:12:09] Norm:  
 Oh yeah.

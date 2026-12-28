@@ -125,7 +125,7 @@ The Beatles’ Yellow Submarine.
 Yeah, really. I got it on. I had it pre-ordered, or we've been watching it for a few weeks. Anyway, I got two sets. I got one so that I can build it at home with my wife, Mrs. Don't try this and one that I can build here on Tested. Maybe you and I can build it together.
 
 [00:03:00] Norm:  
-You know what? In the time between you showing me that set. Here at the cave and me setting up the podcast, I ordered it already. It's that's the curse of Lego having a VIP account, and I had enough VIP points.
+You know what? In the time between you showing me that set here at the cave and me setting up the podcast, I ordered it already. It's that's the curse of Lego having a VIP account, and I had enough VIP points.
 
 [00:03:00] Unknown:  
 Oh, you just logged in.

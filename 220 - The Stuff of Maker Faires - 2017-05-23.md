@@ -569,7 +569,7 @@ Oh, no, no.
 For booth space and all that?
 
 [00:22:24] Ian:  
-No, absolutely not. So the general rule for maker faires is if you're just exhibiting, it is free. You know, the event itself pays for the space, and you pay for your exhibit and what you're doing. If you're selling, if you're a commercial maker, then usually there's some low fee, and that's very dependent on the specific fair. And some fairs are free fairs, some are paid. So it just really depends on the market. But generally, no, your person just exhibiting that thing that. They made is there for free,
+No, absolutely not. So the general rule for maker faires is if you're just exhibiting, it is free. You know, the event itself pays for the space, and you pay for your exhibit and what you're doing. If you're selling, if you're a commercial maker, then usually there's some low fee, and that's very dependent on the specific fair. And some fairs are free fairs, some are paid. So it just really depends on the market. But generally, no, your person just exhibiting that thing that they made is there for free,
 
 [00:22:53] Will:  
 And that's the way it works for this maker for Bay Area and every like you if you apply to be a maker and you get in then it's you have to get there and you have to bring your stuff and you have to make the stuff that you bring but otherwise you just get a space to show off what cool thing you've built

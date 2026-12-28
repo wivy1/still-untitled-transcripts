@@ -551,7 +551,7 @@ Right, right, right, right, right. Okay, I'll buy that.
 Yeah, and it's also one of those categories. Like people say, how sci-fi films will never win Best Picture because that's not what people want to recognize. On makeup, it is. It feels like it's the opposite, where people like they want to see the flashy thing win, or they want to see the most the thing that the most transformative thing win.
 
 [00:27:41] Frank Ippolito:  
-Yeah, but transformative isn't always what the Academy's looking and what you know what the peers are looking at. We talk about this on my podcast all the time. Like doing a big, bloody, gory makeup is not something that most of my peers are super impressed by. Like, yeah, there's really nice ones done, but you can do like really simple nose makeups, like just like super small prosthetics, like things that you'll never ever see, and that's way more impressive. To me and my peers, than big, crazy, over-the-top monsters, and that's I think that's what the academy looks for - is those little subtle things.
+Yeah, but transformative isn't always what the Academy's looking and what you know what the peers are looking at. We talk about this on my podcast all the time. Like doing a big, bloody, gory makeup is not something that most of my peers are super impressed by. Like, yeah, there's really nice ones done, but you can do like really simple nose makeups, like just like super small prosthetics, like things that you'll never ever see, and that's way more impressive to me and my peers, than big, crazy, over-the-top monsters, and that's I think that's what the academy looks for - is those little subtle things.
 
 [00:28:14] Adam:  
 Well, and specifically, if the job is done right, you shouldn't notice it.

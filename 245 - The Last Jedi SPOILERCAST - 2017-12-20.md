@@ -773,7 +773,7 @@ I think she gets kind of a short shrift. Actually,
 I don't disagree, but I thought she's terrifically performed and a really awesome character.
 
 [00:26:54] Norm:  
-She has the winning line of the film, is when she says, " Finn," and she goes, " You know, I saved you, dummy. It's not about defeating what you hate; it's about saving what you love, who you love."
+She has the winning line of the film, is when she saves Finn, and she goes, " You know, I saved you, dummy. It's not about defeating what you hate; it's about saving what you love, who you love."
 
 [00:27:05] Adam:  
 Well, and that's Rian Johnson quote talking directly to our culture right now.

@@ -2237,7 +2237,7 @@ Yeah.
 And we we're beyond that now. We have we have different fears and different you know struggles, and some of them are internal now, especially in our country. And I feel like like maybe that's where the story needs to go if it wants to touch the same heartstones.
 
 [00:43:56] Norm:  
-Well, also storytelling is different now because there's so many other good stories that have. Taken what Star Wars did and done that right,
+Well, also storytelling is different now because there's so many other good stories that have taken what Star Wars did and done that right,
 
 [00:43:56] Jeremy:  
 Right

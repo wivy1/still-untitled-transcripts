@@ -386,7 +386,7 @@ Oh, this is an interesting challenge.
 This is Norm’s superpower.
 
 [00:07:40] Adam:  
-Okay, so Tom Cruise sets in motion his ability to reset. So the aliens that they're fighting have the ability to reset the day. So every time they lose, they can. Go back to the beginning of that day and figure out why they lost and undo that.
+Okay, so Tom Cruise sets in motion his ability to reset. So the aliens that they're fighting have the ability to reset the day. So every time they lose, they can go back to the beginning of that day and figure out why they lost and undo that.
 
 [00:07:53] Will:  
 And in the book, they explain that as sending information back into time.

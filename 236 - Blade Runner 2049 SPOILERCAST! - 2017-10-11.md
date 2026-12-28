@@ -1475,7 +1475,7 @@ Harrison Ford is has a preternatural ability to fight and take care of himself t
 In the film No, Sapper aged. [unclear speaker: Adam] No. Sapper, Sapper, absolutely aged.
 
 [00:42:18] Adam:  
-Sapper Morton is 20 years old I don't think that he was aging I think they made him about that age.
+Sapper Morton is 20 years old. I don't think that he was aging. I think they made him about that age.
 
 [00:42:22] Norm:  
 No, no.
@@ -2186,7 +2186,7 @@ It was really discomforting both both times. Yeah,
 Yeah, and that was discomforting. The music in that one, the screech almost as it's getting to the finale. I
 
 [01:04:53] Adam:  
-Want to make one of those. Eyes that he's looking at while he's having the baseline test.
+Want to make one of those eyes that he's looking at while he's having the baseline test.
 
 [01:04:57] Norm:  
 Also, like the voice that comes out from behind the eye, it's very casual.
@@ -2228,7 +2228,7 @@ Like hyper brutalist, yeah.
 USSR, like brutalist architecture, which is totally makes sense because 30 years ago, when the you know when the film came out, we were in the Cold War and we didn’t have iPhones. [unclear speaker: Unknown] Brutal-less was big. And they didn’t. They just extended that universe. It's a parallel reality as opposed to taking the things that we know now. There is no iPhone. They didn't have PDAs. It’s all tangible and mechanical.
 
 [01:06:47] Adam:  
-Well, I just want to, as a slight aside, I've seen questions about this. On the comments on tested for regular listeners of the podcast, that's my compressor kicking in and refilling with air. Sorry about that.
+Well, I just want to, as a slight aside, I've seen questions about this on the comments on tested for regular listeners of the podcast, that's my compressor kicking in and refilling with air. Sorry about that.
 
 [01:06:57] Will:  
 So one of the things that's interesting - it's a world without wood, right? When the, when without

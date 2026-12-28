@@ -293,7 +293,7 @@ Oh, really?
 The prop company who made the money for that, because the explosion scene, the money goes everywhere. People picked up that money and used it in casinos, and they got banned for making fake money. Like they can't do it anymore.
 
 [00:06:44] Adam:  
-There is a - We should do an article about this because there are some fairly. Impressive restrictions on makers of money in films, and you will notice. Well, there is one design that's been used for the last few dozen years.
+There is a - We should do an article about this because there are some fairly impressive restrictions on makers of money in films, and you will notice. Well, there is one design that's been used for the last few dozen years.
 
 [00:06:59] Will:  
 Its like official funny money,

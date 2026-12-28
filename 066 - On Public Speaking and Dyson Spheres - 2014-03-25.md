@@ -253,25 +253,25 @@ Probably not.
 [00:04:25] Will:  
 Speaking of,
 
-[00:04:25] Adam:  
+[00:04:26] Adam:  
 Yes,
 
-[00:04:25] Will:  
+[00:04:27] Will:  
 I think we should talk about speech writing.
 
-[00:04:25] Adam:  
+[00:04:30] Adam:  
 Okay.
 
-[00:04:25] Norm:  
+[00:04:30] Norm:  
 Oh, ah,
 
-[00:04:25] Will:  
+[00:04:31] Will:  
 It's a perfect, perfect transition there.
 
-[00:04:25] Adam:  
+[00:04:33] Adam:  
 Nice, nice, well done.
 
-[00:04:25] Will:  
+[00:04:34] Will:  
 Seamless. Well done.
 
 [00:04:35] Adam:  

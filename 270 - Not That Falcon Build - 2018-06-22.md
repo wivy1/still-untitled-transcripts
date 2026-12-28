@@ -569,7 +569,7 @@ And it's not to. This isn't the goal. Isn't to build stuff on people's wheelchai
 That's so good
 
 [00:15:03] Adam:  
-We went there last year at San Diego Comic Con there was a beautiful unveiling of all DC universe
+We went there last year at San Diego Comic Con. There was a beautiful unveiling of all DC universe
 
 [00:15:07] Norm:  
 Yeah Justice League

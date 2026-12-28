@@ -344,7 +344,7 @@ The time when the sun's starting to rise, is always the worst,
 Three becomes four. If you can't get
 
 [00:09:17] Adam:  
-And you can't. Believe you know that you're still doing this, and there's that, and then there's the. I just remember this point at which, and it wasn't easy for me to get there. Of like, oh, it's five a.m. and we're out of diapers. I got to run.
+And you can't believe you know that you're still doing this, and there's that, and then there's the. I just remember this point at which, and it wasn't easy for me to get there. Of like, oh, it's five a.m. and we're out of diapers. I got to run.
 
 [00:09:29] Will:  
 That's not a problem in the future.

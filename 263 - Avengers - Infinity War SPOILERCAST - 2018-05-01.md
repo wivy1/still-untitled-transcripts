@@ -515,7 +515,7 @@ And this so I really enjoyed the spit out of watching this movie like sitting th
 Yeah and I think
 
 [00:15:38] Adam:  
-A lot of big franchise movies really try and stand alone and it's often one of the difficulties with their plots is that there's all this like people explaining shit that you should already know in the film and the expositional requirements of releasing a tentpole film that newbies can go to are often as onerous as they can be this movie does not waste much time with any of that
+A lot of big franchise movies really try and stand alone and it's often one of the difficulties with their plots is that there's all this like people explaining shit that you should already know in the film and the expositional requirements of releasing a tentpole film that newbies can go to are often as onerous as they can be. This movie does not waste much time with any of that
 
 [00:15:59] Norm:  
 It gets you right into it

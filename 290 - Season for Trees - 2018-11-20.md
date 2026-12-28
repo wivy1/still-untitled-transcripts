@@ -704,7 +704,7 @@ true crime is a good place to start the six year olds.
 [unclear: Yeah, yeah. Dead, dead. Dexter / Dexter].
 
 [00:25:17] Will:  
-Yeah. Just, just look. We went straight. To True Detective season one, and she's a little creeped out by all the wooden monster things, but it seems like it's going to be fine. No, we've been watching American Ninja Warrior Junior, which is a new American Ninja Warrior,
+Yeah. Just, just look. We went straight to True Detective season one, and she's a little creeped out by all the wooden monster things, but it seems like it's going to be fine. No, we've been watching American Ninja Warrior Junior, which is a new American Ninja Warrior,
 
 [00:25:33] Adam:  
 One of my favorite shows.

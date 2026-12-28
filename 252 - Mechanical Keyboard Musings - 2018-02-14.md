@@ -899,7 +899,7 @@ Are those, is that the second trilogy.
 I think All Tomorrow's Parties is a short story collection, isn't it? I can't remember.
 
 [00:22:16] Adam:  
-I can't. Remember.
+I can't remember.
 
 [00:22:17] Will:  
 I don't like those as much as I like the first one.

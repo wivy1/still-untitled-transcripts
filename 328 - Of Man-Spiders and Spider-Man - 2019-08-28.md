@@ -344,7 +344,7 @@ He keeps popping up. He popped up in cameos, for what are the Hulks? Was the Ed 
 Oh, did he?
 
 [00:07:43] Norm:  
-Yeah, I think he. Was
+Yeah, I think he was
 
 [00:07:44] Will:  
 It the

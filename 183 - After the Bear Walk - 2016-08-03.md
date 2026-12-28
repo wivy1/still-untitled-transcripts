@@ -848,7 +848,7 @@ The cast, I really, I just, I love that cast. So that was a tremendous amount of
 Any good buys from Comic Con? Anything that you were able to pick up? And,
 
 [00:21:10] Adam:  
-Gosh, I don't think so. I don't. Think I purchased anything this year? I meant to go get. I, you know, the guys who make those beautiful wooden swords out of Seattle,
+Gosh, I don't think so. I don't think I purchased anything this year? I meant to go get. I, you know, the guys who make those beautiful wooden swords out of Seattle,
 
 [00:21:20] Norm:  
 Geek Chic,

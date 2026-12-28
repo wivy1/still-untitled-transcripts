@@ -440,7 +440,7 @@ Yeah. Yeah.
 This week
 
 [00:15:02] Adam:  
-That'll go up on the site on last Thursday because a lot of people come from all over the country who are working hard to bring making and maker culture to the most marginalized communities that really need it. A couple of my fellow board members from Nation of Makers and I held an event for 40 people here in the cave. That was just a long conversation. With some of the old people from Obama's Office of Science and Technology Policy, some people I knew, many people that I didn't - a really, really fruitful conversation - and all of that - and kind of engendered by the fact that they're all here for Maker Faire.
+That'll go up on the site on last Thursday because a lot of people come from all over the country who are working hard to bring making and maker culture to the most marginalized communities that really need it. A couple of my fellow board members from Nation of Makers and I held an event for 40 people here in the cave. That was just a long conversation with some of the old people from Obama's Office of Science and Technology Policy, some people I knew, many people that I didn't - a really, really fruitful conversation - and all of that - and kind of engendered by the fact that they're all here for Maker Faire.
 
 [00:15:43] Will:  
 It's, it's. I mean, they call it the world's greatest show and tell, but I think that really undersells what you get out of coming to this event.
@@ -527,7 +527,7 @@ That's so good.
 There’s a lot of Strandbeests there that have wheels as a backup, not this one.
 
 [00:17:21] Will:  
-Yeah. So, and it's not just the big scale stuff. It's not the stuff that somebody spends 1,000 hours on some enormous project or 200,000 hours on a huge enormous project like the prosthesis. There were people there was a team that 3D prints marble mazes like little fidget mazes where the marbles go through and they built a bunch of incredible designs they were in a little booth in one of the big big big rooms but they had designed a Sisyphus climber
+Yeah. So, and it's not just the big scale stuff. It's not the stuff that somebody spends 1,000 hours on some enormous project or 200,000 hours on a huge enormous project like the prosthesis. There were people there was a team that 3D prints marble mazes like little fidget mazes where the marbles go through and they built a bunch of incredible designs. They were in a little booth in one of the big big big rooms but they had designed a Sisyphus climber
 
 [00:17:21] Adam:  
 Oh

@@ -383,7 +383,7 @@ I mean, it. I'm always really curious about that kind of found filmmaking.
 Yeah.
 
 [00:10:54] Will:  
-Because I is he well, I don't want to ask questions that might we might. Get in trouble.
+Because I is he well, I don't want to ask questions that might we might get in trouble.
 
 [00:10:58] Norm:  
 There's a story I'll put in the show notes where he has done a video introducing this this documentary concept and as his next project. And I think what he's doing is after he makes it, he's going to make sure every school,

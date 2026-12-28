@@ -1298,7 +1298,7 @@ Look, I I I really I'm sad about what happened to James Gunn.
 Yes.
 
 [00:34:30] Adam:  
-And I I look forward to more films from him, and hopefully Marvel will come back and realize that. They should have him be part of the MCU directors' cadre.
+And I I look forward to more films from him, and hopefully Marvel will come back and realize that they should have him be part of the MCU directors' cadre.
 
 [00:34:48] Will:  
 I think Marvel feels like that. Maybe Disney doesn't. Is the word on the street? Well,

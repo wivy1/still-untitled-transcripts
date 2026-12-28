@@ -662,7 +662,7 @@ Yeah, that's the extra point. So I loved watching Nebula be pointlessly competit
 She was so enjoyable,
 
 [00:16:59] Norm:  
-And also she wins, and she graciously wins, and that's not something that she. Has experience with when Tony Stark puts his hand on fair game, you won. She's like, well, no, no. This is I'm not. I don't get this.
+And also she wins, and she graciously wins, and that's not something that she has experience with when Tony Stark puts his hand on fair game, you won. She's like, well, no, no. This is I'm not. I don't get this.
 
 [00:17:11] Adam:  
 She's used to someone stepping on her face.
