@@ -392,7 +392,7 @@ Oh, that's great!
 Just
 
 [00:08:19] Will:  
-they've heard from you.
+Look, they've heard from you.
 
 [00:08:20] Adam:  
 They understood exactly. Yeah, they knew why I was there. They knew exactly what we were doing there, and they had great questions. And the MythBusters had wonderful answers. It was really invigorating to see them get to experience a loving crowd like that.
