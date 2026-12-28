@@ -464,7 +464,7 @@ I think. Am I? He's in a couple of those Merchant Ivory films, but I also get hi
 Hopkins.
 
 [00:13:49] Adam:  
-Hopkins. Hopkins. Thank you. Ian Holm, man watching him in Alien again makes it really clear how incredible that ensemble was, and really how impressive his performance is. his annoyance at Ripley from the very first moment he meets her, he makes a ton of meat out of some very small lines.
+Hopkins. Hopkins. Thank you. Ian Holm, man watching him in Alien again makes it really clear how incredible that ensemble was, and really how impressive his performance is. His annoyance at Ripley from the very first moment he meets her, he makes a ton of meat out of some very small lines.
 
 [00:14:14] Norm:  
 Yeah, it's his kind of passive aggressive, like good luck, but you're not going to survive after he's just a head on the table. Like your odds of survival, not good. Like that resignation, it's the definitive android role that performance that then you know that was adapted on in Prometheus and in all the Alien films forth.
