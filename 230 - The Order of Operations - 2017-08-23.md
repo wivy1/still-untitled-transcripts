@@ -218,7 +218,7 @@ Once you were there, getting back out of there, it was madness. Unless you had m
 2024?
 
 [00:06:17] Norm:  
-yeah, and then 2045, I want to say.
+Yeah, and then 2045, I want to say.
 
 [00:06:31] Jeremy Williams:  
 I think there's two right away.
@@ -422,7 +422,7 @@ Only when I am writing. Like if I am writing, I need to do an outline. There is 
 And do you do an outline in longhand or in the computer?
 
 [00:15:26] Jeremy Williams:  
-no no never never no I haven't. That's a good question. No, I use my notes app now. Yeah, that's about it. And when programming, it's all done on the keyboard as well. I know you are almost an artist with your writing.
+No no never never no I haven't. That's a good question. No, I use my notes app now. Yeah, that's about it. And when programming, it's all done on the keyboard as well. I know you are almost an artist with your writing.
 
 [00:15:38] Adam:  
 I well, I to me, it's I plotted all the Mythbusters episodes on a whiteboard, and I have to plot as I am EPing a show for a friend of ours. I had to write the plot out in longhand on paper just because that's how I am paced to think about a script
@@ -893,7 +893,7 @@ These are the days of controlling your brand without any holds barred.
 I think that's it. On the site.
 
 [00:27:46] Adam:  
-what's on the site? Yes
+What's on the site? Yes
 
 [00:27:46] Norm:  
 on the site this week. There's a couple things unboxings and things that we're going to be showing from the cave that we're shooting actually today. We have pending an approval for an edit. A video from our visit to CERN is going to go up this week.

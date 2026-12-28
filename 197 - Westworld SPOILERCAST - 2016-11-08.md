@@ -416,7 +416,7 @@ They had to do reshoots shot a lot in Utah, so on location.
 I can tell you, it's I recognize. I've been, I've stood in many of the locations that it was shot when we filmed Duct Tape Canyon, because if you want to film that type of landscape, you can't go to the Grand Canyon. It's incredibly protected and you just you're not allowed to hurt that landscape at all, which is great. Moab, Utah, which is where we filmed Duct Tape Canyon, and it's Monument Valley and some really some of the most beautiful scenery I've ever seen in my whole life. And yeah, I've stood in several of the main locations in the [unclear: in] Westworld.
 
 [00:10:49] Norm:  
-so the money shows like it's an idea the conceit of a immersive amusement park like run by robots. You could do that on a network show. You could do it on basic cable, but they put money on this, and so it's a grand scale with. We're not in spoiler territory yet, but can we say the one big thematic difference between this show and the movie in that who the protagonists are?
+So the money shows like it's an idea the conceit of a immersive amusement park like run by robots. You could do that on a network show. You could do it on basic cable, but they put money on this, and so it's a grand scale with. We're not in spoiler territory yet, but can we say the one big thematic difference between this show and the movie in that who the protagonists are?
 
 [00:11:16] Will:  
 I don't know entirely that well. From what I've seen so far, that's not clear.
@@ -797,7 +797,7 @@ And HBO did come in and stop production a year and a half ago at around episode 
 So this is it. I'm fascinated because I remember when the first press came out, I thought, uh oh sounds like it could be a nightmare.
 
 [00:24:04] Norm:  
-right?
+Right?
 
 [00:24:04] Adam:  
 And then, honestly, I'm on episode five, and I've loved every bit of it. Now, Julia, my wife, and I are watching it. I'm watching it again with her.
@@ -1091,7 +1091,7 @@ double spoilers
 Double spoiler, and by the way I don’t want this spoiler to be true. I don’t want this fantasy to be true.
 
 [00:31:49] Norm:  
-so there's a whole
+So there's a whole
 
 [00:31:50] Adam:  
 it bothers
@@ -1154,7 +1154,7 @@ And here's the evidence. Here's the evidence. The most prevailing evidence is th
 Yeah.
 
 [00:32:52] Norm:  
-it's a distinctly different logo than the show logo, the modern day logo, which you see with Anthony Hopkins and Bernard. And in reshoots, the most compelling evidence is that HBO actually went back and. Redid those scenes to change the logo.
+it's a distinctly different logo than the show logo, the modern day logo, which you see with Anthony Hopkins and Bernard. And in reshoots, the most compelling evidence is that HBO actually went back and redid those scenes to change the logo.
 
 [00:33:06] Will:  
 Whoa!

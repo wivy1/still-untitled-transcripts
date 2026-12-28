@@ -116,7 +116,7 @@ With a two and, with a three and a half year old. And also it was the hottest it
 Nice.
 
 [00:02:58] Adam:  
-indoor playgrounds. Yeah, that makes sense.
+Indoor playgrounds. Yeah, that makes sense.
 
 [00:03:00] Will:  
 Look, I didn't know that indoor. I mean, we have indoor playgrounds here for when the weather's foggy and bad. But there, it's a completely different kind of lifesaving thing. And they were fucking cool, man.
@@ -155,19 +155,19 @@ and. Because we're like two 15-year-olds, like editing this fun, excruciating fu
 Oh no,
 
 [00:04:26] Adam:  
-we were such dicks.
+We were such dicks.
 
 [00:04:27] Norm:  
 So,
 
 [00:04:28] Will:  
-okay,
+Okay,
 
 [00:04:29] Norm:  
 playgrounds of today, I think, are probably better designed and probably more innovative, more fun. Those indoor playgrounds, but I
 
 [00:04:35] Will:  
-don't know that they're more fun.
+Don't know that they're more fun.
 
 [00:04:36] Norm:  
 I think they lack the imagination that the playgrounds of old gave you, like the spaceships and the airplanes that you climb in
@@ -197,16 +197,16 @@ Oh, you, like if you fell, it would have been like that scene. I can't even reme
 Yeah,
 
 [00:05:10] Will:  
-they don't make them like that anymore.
+They don't make them like that anymore.
 
 [00:05:21] Norm:  
 Playgrounds taught me about centripetal force,
 
 [00:05:23] Will:  
-right? The merry-go-rounds,
+Right? The merry-go-rounds,
 
 [00:05:25] Norm:  
-right? The
+Right? The
 
 [00:05:25] Adam:  
 merry-go-round is one of the greatest things. It was terrifying.
@@ -233,7 +233,7 @@ you're on a trip.
 A lot of time on the East Coast. The week of Comic Con, I was at my parents' house in Northern Virginia, and they live in again rural Northern Virginia. No, no DSL, no cable. You can get satellite internet. You can get microwave internet, which is blasted from a like it's like down here. But you have that line of sight,
 
 [00:05:58] Adam:  
-yeah.
+Yeah.
 
 [00:05:58] Will:  
 And the neighbor has a big tree right between their house and the tower.
@@ -257,7 +257,7 @@ It was great.
 Yeah. So the last episode we recorded, we did right before Adam your costume walk, your bear incognito. Yes, at the, on Saturday morning.
 
 [00:06:36] Adam:  
-we haven't done a podcast post Comic Con.
+We haven't done a podcast post Comic Con.
 
 [00:06:37] Norm:  
 We have not done a podcast. Right.
@@ -482,7 +482,7 @@ It wasn't. It was very difficult to capture everything.
 Okay,
 
 [00:11:28] Adam:  
-it was very. It was so much fun. I mean, people were just laughing their asses off, and I just kept on taking pictures of the bear, like raising his arms and the Leo, and it was gangbusters. It was one of my favorite walks ever.
+It was very. It was so much fun. I mean, people were just laughing their asses off, and I just kept on taking pictures of the bear, like raising his arms and the Leo, and it was gangbusters. It was one of my favorite walks ever.
 
 [00:11:43] Will:  
 Did you get the hugs like you do? I didn't
@@ -527,16 +527,16 @@ And like you said, I was sweaty, but it wasn't as heat strokey as it's been in t
 Yeah,
 
 [00:13:13] Norm:  
-yeah. You weren't dripping out sweat when you took the arms off,
+Yeah. You weren't dripping out sweat when you took the arms off,
 
 [00:13:15] Will:  
 and it looked like you had the arms. The arms were loose enough that there was a little bit of air moving through there.
 
 [00:13:19] Adam:  
-were, yeah. No people actually commented that they could see holes in the arms as I was walking, and only
+Were, yeah. No people actually commented that they could see holes in the arms as I was walking, and only
 
 [00:13:24] Norm:  
-when you lift your hands up.
+When you lift your hands up.
 
 [00:13:25] Adam:  
 Yes, yeah.
@@ -599,7 +599,7 @@ Yeah. Check this out.
 Yeah.
 
 [00:14:21] Adam:  
-it was like super exciting.
+It was like super exciting.
 
 [00:14:24] Will:  
 Oh, that's so cool.
@@ -635,7 +635,7 @@ and a better interviewer I have not met. He's incredible.
 So I mean, I started listening to podcasts like many people with this podcast years and years ago, and like watching him turn that from a show that was just two dudes in the den in his office,
 
 [00:15:01] Adam:  
-yeah,
+Yeah,
 
 [00:15:01] Will:  
 and then the gradual evolution of that over the last it's got to be almost 10 years now or more.
@@ -743,7 +743,7 @@ Large profile period TV thing. Cool.
 Exactly. Um,
 
 [00:17:03] Adam:  
-what other things came out of Comic Con. I hosted the Expanse panel.
+What other things came out of Comic Con. I hosted the Expanse panel.
 
 [00:17:06] Norm:  
 Oh yeah, yeah, yeah. I didn't get to see that.
@@ -887,10 +887,10 @@ That's good. Yeah, that's awesome.
 Yeah, and Sunday was a great day to walk around. I mentioned this on other podcasts. One booth that I didn't get a chance to do an interview with, but it definitely was great to stop by Moebius Models, and they do great model kits. They have a great 2001 Moonbus, and
 
 [00:22:21] Adam:  
-really,
+Really,
 
 [00:22:21] Norm:  
-yep.
+Yep.
 
 [00:22:38] Adam:  
 Oh, we got to get. I got. I
@@ -1001,7 +1001,7 @@ are across the bay from each other.
 Right, right,
 
 [00:24:11] Norm:  
-right. Geography and comics - no one ever knows where is Springfield in The Simpsons.
+Right. Geography and comics - no one ever knows where is Springfield in The Simpsons.
 
 [00:24:16] Will:  
 Oh, It's in Missouri, clearly. It's right here.
@@ -1082,7 +1082,7 @@ I love what he did with Fast and Furious. He made that in from a pulpy kind of i
 Well, still intentionally,
 
 [00:25:59] Will:  
-it's still intentionally bad.
+It's still intentionally bad.
 
 [00:26:00] Norm:  
 Yeah,
@@ -1118,7 +1118,7 @@ Oh my God, it’s so good. It's and Zootopia. If you've not heard the Zootopia s
 Also.
 
 [00:28:10] Will:  
-he did Zootopia. Also,
+He did Zootopia. Also,
 
 [00:28:12] Adam:  
 It’s his IMDb page, it's like I don't know where he finds time to actually eat because he did everything.
@@ -1283,7 +1283,7 @@ Uh, so
 it's an excellent translation. Um, yeah,
 
 [00:32:13] Norm:  
-yes. Let's make that homework for a couple of weeks, and then we will circle back.
+Yes. Let's make that homework for a couple of weeks, and then we will circle back.
 
 [00:32:17] Will:  
 Did we want to talk about something else too?
@@ -1298,7 +1298,7 @@ Oh, okay. Right. You didn't know until this morning.
 Let's assign it.
 
 [00:32:23] Norm:  
-save that. Let's assign it. Two homework assignments. Let's do three-body problem in like let's say a month.
+Save that. Let's assign it. Two homework assignments. Let's do three-body problem in like let's say a month.
 
 [00:32:29] Will:  
 A Dark Forest, you mean?
@@ -1307,7 +1307,7 @@ A Dark Forest, you mean?
 Yeah, sorry, the sequel, Dark Forest, and then
 
 [00:32:33] Adam:  
-we also want to talk about.
+We also want to talk about.
 
 [00:32:34] Will:  
 It's a big book, better better make it two.

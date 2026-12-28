@@ -59,7 +59,7 @@ It sounds like that's a philosophy that you can apply not only to internet comme
 Yes, one could one could absolutely. Some people have a way with words, and some people don't.
 
 [00:01:56] Norm:  
-Hey Adam, I noticed, and we had this in last week's episode. You have some. Eyes on the table.
+Hey Adam, I noticed, and we had this in last week's episode. You have some eyes on the table.
 
 [00:02:00] Adam:  
 I do.
@@ -68,10 +68,10 @@ I do.
 I know that you are using them in the future project, but I also notice you got these eyes from Shenzhen,
 
 [00:02:07] Adam:  
-yes,
+Yes,
 
 [00:02:07] Norm:  
-right? And Simone, you were recently in Shenzhen, right?
+Right? And Simone, you were recently in Shenzhen, right?
 
 [00:02:10] Simone:  
 That's right. I was, yeah.
@@ -86,7 +86,7 @@ How was that?
 Yeah,
 
 [00:02:14] Simone:  
-yeah. So there is a video on Tested about it,
+Yeah. So there is a video on Tested about it,
 
 [00:02:17] Adam:  
 but you speak Chinese,
@@ -107,7 +107,7 @@ Like how big is that? Like is it when you say market,
 Is it a city block? Is it multiple?
 
 [00:02:48] Simone:  
-huge? Yeah, multiple blocks, and it's like you have before you go there, you have some sort of image of actually being able to have an overview of the place and being able to see a little bit of everything. But it's just too big. Like you can't get a grasp of how big it is, and there's just a lot of people. And as an electronics enthusiast, I mean, I just got stuck on like tiny stuff and was like, oh my god, this little transistor and heatsink that they have here, and I had no chance of seeing all of it.
+Huge? Yeah, multiple blocks, and it's like you have before you go there, you have some sort of image of actually being able to have an overview of the place and being able to see a little bit of everything. But it's just too big. Like you can't get a grasp of how big it is, and there's just a lot of people. And as an electronics enthusiast, I mean, I just got stuck on like tiny stuff and was like, oh my god, this little transistor and heatsink that they have here, and I had no chance of seeing all of it.
 
 [00:03:15] Norm:  
 Bins full of buttons,
@@ -161,7 +161,7 @@ and also like people just being guides there because it is a very. I mean, if yo
 You need a guide.
 
 [00:04:45] Simone:  
-yeah. If you have a set list of what you're, I mean, I was just like walking around and kind of seeing what there was, but if you have like, okay, I actually need to find these parts, then you need a guide.
+Yeah. If you have a set list of what you're, I mean, I was just like walking around and kind of seeing what there was, but if you have like, okay, I actually need to find these parts, then you need a guide.
 
 [00:04:54] Norm:  
 It's like a Walmart greeter.
@@ -176,7 +176,7 @@ Yeah.
 Like there are so many subsets and subcategories, and
 
 [00:05:15] Simone:  
-yeah, and just minimal differences that you don't really know how they would interfere with or how they would affect your product. And I think also, and I'm like the worst shopper. I hate shopping. I get so indecisive. I'm like, oh, I could buy, oh, but also not.
+Yeah, and just minimal differences that you don't really know how they would interfere with or how they would affect your product. And I think also, and I'm like the worst shopper. I hate shopping. I get so indecisive. I'm like, oh, I could buy, oh, but also not.
 
 [00:05:28] Adam:  
 Also, are you so you know? There's a there's two kinds of people. There's maximizers and satisfiers, and maximizers always want to get the best possible thing, and satisfiers are like, that's good enough. Let's move on.
@@ -185,7 +185,7 @@ Also, are you so you know? There's a there's two kinds of people. There's maximi
 And don't need all the information,
 
 [00:05:40] Adam:  
-right?
+Right?
 
 [00:05:40] Norm:  
 And I'm very happy being a satisfier.
@@ -203,13 +203,13 @@ But I mean, I bought a bike yesterday, and I bought like the first best one. I m
 Craigslist or
 
 [00:06:02] Simone:  
-yeah, just on Craigslist, and but that was like. First, scroll through Craigslist. I found it, and I was like, " Okay, I need a bike. Let's go."
+Yeah, just on Craigslist, and but that was like. First, scroll through Craigslist. I found it, and I was like, " Okay, I need a bike. Let's go."
 
 [00:06:09] Adam:  
 You must have had this experience. I've had this too, where you like you go to look for something on Craigslist or eBay, and you pass by one, thinking, " Well, there's got to be a lot of those." And then you realize that one you passed by was a unicorn,
 
 [00:06:21] Simone:  
-probably the best one. Yeah.
+Probably the best one. Yeah.
 
 [00:06:22] Adam:  
 So that's good. I like the first thought, best thought, jump into it.
@@ -221,7 +221,7 @@ Yeah, it depends, but it's really for different. But I would just rather not buy
 Do you know if that market is open? Like, is it 24 hours, or they actually have
 
 [00:06:34] Simone:  
-no idea? But probably a lot of. I mean, I think it's very individual.
+No idea? But probably a lot of. I mean, I think it's very individual.
 
 [00:06:39] Adam:  
 Does it feel like you're on the set of Blade Runner, or in the middle of like a?
@@ -305,7 +305,7 @@ Okay. So, did you buy anything in Shenzhen that you came home with that you woul
 No,
 
 [00:09:35] Adam:  
-no.
+No.
 
 [00:09:35] Simone:  
 You know what? I only managed to buy two JST connectors.
@@ -383,16 +383,16 @@ Is this your intervention, Norm?
 No, no, no,
 
 [00:11:38] [unclear speaker]:  
-no,
+No,
 
 [00:11:38] Adam:  
-no. What? Well, one of so what? One of the ways I'm dealing with my collecting is right now I'm archiving my costume collection, in which every piece is being photographed, serial numbered, put into an Evernote document that I can annotate, so I know where everything is. I know what I have, and I have a comprehensive list of it. And we're going to then do it with all the props in these. Cabinets, and this is partially for posterity. It's a fairly there's a large collection here. It is also for being able to disperse other stuff that I have. Like when I'm building a costume, like Clint Eastwood's Man with No Name costume, I ended up with like four different engineer shirts to find the one that made the most sense for me for that costume. That means there's three I don't need.
+No. What? Well, one of so what? One of the ways I'm dealing with my collecting is right now I'm archiving my costume collection, in which every piece is being photographed, serial numbered, put into an Evernote document that I can annotate, so I know where everything is. I know what I have, and I have a comprehensive list of it. And we're going to then do it with all the props in these cabinets, and this is partially for posterity. It's a fairly there's a large collection here. It is also for being able to disperse other stuff that I have. Like when I'm building a costume, like Clint Eastwood's Man with No Name costume, I ended up with like four different engineer shirts to find the one that made the most sense for me for that costume. That means there's three I don't need.
 
 [00:12:26] Norm:  
-they make up the story of that costume build,
+They make up the story of that costume build,
 
 [00:12:28] Adam:  
-right? But I don't know. I don't need to keep those parts, and I don't want to throw them away because I'm not wasteful. But I think I am going to either start an Etsy store or an eBay account in which I let go of this stuff.
+Right? But I don't know. I don't need to keep those parts, and I don't want to throw them away because I'm not wasteful. But I think I am going to either start an Etsy store or an eBay account in which I let go of this stuff.
 
 [00:12:43] Simone:  
 As Adam Savage, are you going to have?
@@ -434,7 +434,7 @@ Right.
 Like
 
 [00:14:37] Adam:  
-yeah, it's hard to remember your beginner's mind.
+Yeah, it's hard to remember your beginner's mind.
 
 [00:14:39] Simone:  
 Yeah, and that's always. I mean, I tend to actually write down whenever I meet a new person or go to a new space or start a new job. I tend to write down my expectations before I actually meet the person or go to the place. But it's this really fun thing to go back to and be like. Oh right, I imagine it as being this because as soon, I mean, just like coming to your shop, I mean, you've had like some sort of mental image of what it looks like, and now it's completely gone. It's just replaced with like, okay, this is what it actually looks like.
@@ -464,7 +464,7 @@ Well, and it's I think this comes down to one of these things I think about a lo
 what to Google,
 
 [00:16:15] Adam:  
-right?
+Right?
 
 [00:16:16] Norm:  
 Names of things, knowing the names.
@@ -494,7 +494,7 @@ Oh, really?
 If you are searching from, if you're on a forum, and then you start typing in the search box,
 
 [00:18:10] Adam:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:18:10] Norm:  
 the autocomplete or what people who are on that page have searched.
@@ -605,7 +605,7 @@ I think yeah. Because even if they're positive, my mom has this great saying of 
 It's true, and then I learned this early on. Someone on a MythBusters forum said Adam says the word actually way too much, which is totally debatable. And
 
 [00:20:49] Norm:  
-you've stopped saying it since you read that comment.
+You've stopped saying it since you read that comment.
 
 [00:20:51] Simone:  
 Oh, really?
@@ -638,7 +638,7 @@ A friend of mine pointed out that Neil deGrasse Tyson is that I've said this on 
 Maybe
 
 [00:21:17] Adam:  
-he's the physical embodiment of the word actually.
+He's the physical embodiment of the word actually.
 
 [00:21:19] Simone:  
 He uses it a lot.
@@ -701,7 +701,7 @@ Implications, maybe that it would have on you, because like imagine, I mean, it 
 Right.
 
 [00:22:44] Simone:  
-that's not yeah on a planet.
+That's not yeah on a planet.
 
 [00:22:46] Adam:  
 It didn't get very dark.
@@ -752,7 +752,7 @@ It's very exciting.
 If you haven't read this,
 
 [00:24:20] Simone:  
-what is it, Seven?
+What is it, Seven?
 
 [00:24:21] Adam:  
 So Seveneves is the name of the book. It is about the end of the world. It is hard science fiction. So it takes place just a few years in the future, slightly undefinable few years in the future, and what happens is the moon blows up.
@@ -833,7 +833,7 @@ And in long form television too, a friend of mine got to watch David Fincher, on
 The Sopranos. Oh yes, yes, right,
 
 [00:27:20] Adam:  
-yeah. And Fincher loves The Sopranos, and Sopranos is one of the things that got Fincher interested in long form television to do
+Yeah. And Fincher loves The Sopranos, and Sopranos is one of the things that got Fincher interested in long form television to do
 
 [00:27:28] Norm:  
 House of Cards.
@@ -851,7 +851,7 @@ But it's going to feel weird.
 Yeah, it's going to feel weird. It's not going to feel like a real character,
 
 [00:28:01] Adam:  
-right? But in television, you do have that in long form format - 12 hours to tell a story. You do have the luxury of doing that. Like a great example of that are the, wow, the Helen Mirren series where she plays a detective on the BBC
+Right? But in television, you do have that in long form format - 12 hours to tell a story. You do have the luxury of doing that. Like a great example of that are the, wow, the Helen Mirren series where she plays a detective on the BBC
 
 [00:28:17] Norm:  
 I haven’t seen it.
@@ -935,7 +935,7 @@ In fact, actually, a dime. I'll tell you. Oh, pop tarts are great.
 They're great.
 
 [00:30:42] Adam:  
-specifically strawberry pop tarts.
+Specifically strawberry pop tarts.
 
 [00:30:43] Simone:  
 Gross.

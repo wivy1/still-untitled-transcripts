@@ -101,7 +101,7 @@ I found the types the specific the specificity of the questions they ask from th
 and amazing.
 
 [00:03:05] Adam:  
-really nifty like oh this is. Even deeper than I thought it would be.
+Really nifty like oh this is. Even deeper than I thought it would be.
 
 [00:03:05] Will:  
 Yeah, that's their job.
@@ -854,7 +854,7 @@ So here is the thing: a lot of the criticism of a popular movie category are the
 Mm-hmm.
 
 [00:23:01] Will:  
-Like the nominations are always at least thoughtful. I think they've had a couple of kind of crappy movies nominated over the years, but. As a general rule, the right movie wins that category, and
+Like the nominations are always at least thoughtful. I think they've had a couple of kind of crappy movies nominated over the years, but as a general rule, the right movie wins that category, and
 
 [00:23:25] Norm:  
 it's an implicit acknowledgement that what they would nominate for Best Picture could not be a popular film.
@@ -881,7 +881,7 @@ I totally agree with that.
 Return of the King, maybe. I don't know if Return of the King is actually an important movie, though. When I look back, on it.
 
 [00:24:00] Adam:  
-what's funny is that I love Return of the King, but it's actually my least favorite of the three movies.
+What's funny is that I love Return of the King, but it's actually my least favorite of the three movies.
 
 [00:24:03] Will:  
 If you pick the important movie out of that trilogy, it's Two Towers.

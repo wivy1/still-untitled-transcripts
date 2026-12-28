@@ -32,7 +32,7 @@ So, Tom, we visited you when we went to New York when we were there for New York
 Soon, right?
 
 [00:01:21] Norm:  
-yeah, very soon, just in a week or so, for people who don't know your work, how would you best describe yourself?
+Yeah, very soon, just in a week or so, for people who don't know your work, how would you best describe yourself?
 
 [00:01:27] Tom Spina:  
 Well, let's see here. It's a lot. We, you know, the simplest way to do it is we make and restore cool stuff. I think is like how I would boil it down. But I have two companies. One is called Tom Spina Designs. The other is called Regal Robot. Tom Spina Designs started about a dozen years ago. Really, it began when I was this big, though. Like I think so many people,
@@ -41,7 +41,7 @@ Well, let's see here. It's a lot. We, you know, the simplest way to do it is we 
 Like all of our endeavors did.
 
 [00:01:49] Tom Spina:  
-yeah, yeah, totally. And it grew out of me making masks and monsters and things like that, and morphed into this amazing journey of restoring original movie props and wardrobe and making awesome custom mannequins and. displays and things like that.
+Yeah, yeah, totally. And it grew out of me making masks and monsters and things like that, and morphed into this amazing journey of restoring original movie props and wardrobe and making awesome custom mannequins and. displays and things like that.
 
 [00:02:08] Adam:  
 This is how I first became acquainted with you: is that I had visited Bob Burns' place and seen the American Werewolf in London head of the werewolf and its decaying state as foam latex
@@ -98,7 +98,7 @@ Right. Yeah. Sometimes it's creature work, doing like Cantina monsters for Star 
 It's one-time use. Sometimes it needs to last for 50 years.
 
 [00:04:02] Tom Spina:  
-exactly. Yeah. So, Tom Spina Designs is the Swiss Army Knife shop.
+Exactly. Yeah. So, Tom Spina Designs is the Swiss Army Knife shop.
 
 [00:04:07] Adam:  
 Yeah.
@@ -482,7 +482,7 @@ Oh yeah,
 you can see the matte lines because the color and the balancing was done for film, not for video.
 
 [00:15:55] Tom Spina:  
-right.
+Right.
 
 [00:15:56] Adam:  
 Right. So oftentimes some of those witness marks for early films transferred to digital or to video, that stuff shows up. And so I rarely judge a movie on how it looks on a television or computer screen.
@@ -839,7 +839,7 @@ so a virgin Moscow Mule.
 Oh, yes. So I do. I do a lot of like I'll do ginger ale with pineapple juice. Don't know, a similar kind of vibe.
 
 [00:25:30] Adam:  
-yeah. So at my birthday party, I turned 50 this year. I had a little party, and the bartender, bartender we regularly use, he's amazing, and he came up with this whole non alcoholic drink menu for me. So the punches were only alcoholic if you asked for it. So a lot of people who like would normally have like enjoyed the hell out of the punch enjoyed the hell out of a non alcoholic punch and were like, " This party was great." Yeah. But one of the drinks that he made, and they just started. I love these kind of bartenders. They just started raiding our fridge and spice drawer, so they made me this drink. He used to work at a Chinese fusion place here in the marina called Betelnut.
+Yeah. So at my birthday party, I turned 50 this year. I had a little party, and the bartender, bartender we regularly use, he's amazing, and he came up with this whole non alcoholic drink menu for me. So the punches were only alcoholic if you asked for it. So a lot of people who like would normally have like enjoyed the hell out of the punch enjoyed the hell out of a non alcoholic punch and were like, " This party was great." Yeah. But one of the drinks that he made, and they just started. I love these kind of bartenders. They just started raiding our fridge and spice drawer, so they made me this drink. He used to work at a Chinese fusion place here in the marina called Betelnut.
 
 [00:26:10] Tom Spina:  
 Okay.

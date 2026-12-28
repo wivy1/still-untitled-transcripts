@@ -128,7 +128,7 @@ But I tweeted the picture.
 Oh, yeah.
 
 [00:01:36] Norm:  
-so the reason we were there, yeah, we were hanging out with our old friend Frank Ippolito, and this
+So the reason we were there, yeah, we were hanging out with our old friend Frank Ippolito, and this
 
 [00:01:40] Adam:  
 Mm-hmm. It was time after three years to finally start
@@ -137,7 +137,7 @@ Mm-hmm. It was time after three years to finally start
 That was three years ago?
 
 [00:01:45] Adam:  
-yeah, to finally start finishing the Martian suit,
+Yeah, to finally start finishing the Martian suit,
 
 [00:01:49] Norm:  
 resume the Martian suit. Frank himself has been through, I think, two and a half shop. Shop spaces.
@@ -524,7 +524,7 @@ Yeah, it was a big auditorium.
 Big auditorium. Perfect.
 
 [00:12:35] Adam:  
-It was great. The students were great. But yeah, so in the last four days, I've been in three states. I woke up in New York before leaving, before having to come back to LA. Sorry, yeah, I woke up in New York, having to come back to LA, and I'm lying there in my hotel room and. With my eyes closed, and I'm like, I have no idea what the shape of the room I'm in is. Right?
+It was great. The students were great. But yeah, so in the last four days, I've been in three states. I woke up in New York before leaving, before having to come back to LA. Sorry, yeah, I woke up in New York, having to come back to LA, and I'm lying there in my hotel room and with my eyes closed, and I'm like, I have no idea what the shape of the room I'm in is. Right?
 
 [00:12:59] Will:  
 Whoa, that's like,
@@ -743,7 +743,7 @@ No, that's plenty of time. That's absolutely plenty of time. If oh no, six vendo
 Oh, no.
 
 [00:20:13] Adam:  
-yeah, so the yeah,
+Yeah, so the yeah,
 
 [00:20:16] Will:  
 one of the things that struck me - I don't want to say what it is because I don't want to give it away - but I remember we first started working with you in 2012. We talked about how you feel about 3D printing.
@@ -959,7 +959,7 @@ No.
 It has Stark Tower.
 
 [00:26:43] Norm:  
-okay
+Okay
 
 [00:26:44] Will:  
 it has a Wakanda embassy.

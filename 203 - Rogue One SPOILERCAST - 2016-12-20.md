@@ -281,7 +281,7 @@ bright colors, breakout dance, choreography,
 old Hollywood musical, La La Land is magnificent.
 
 [00:06:43] Norm:  
-It's a movie where it celebrates Hollywood and it's unabashedly in love with. Itself, like the Hollywood culture,
+It's a movie where it celebrates Hollywood and it's unabashedly in love with itself, like the Hollywood culture,
 
 [00:06:51] Adam:  
 it is
@@ -647,7 +647,7 @@ Yeah,
 it's my favorite Star Wars movie that's come out since 1983.
 
 [00:15:40] Adam:  
-It's really, really great. I enjoyed the. spit out of it. I enjoyed how much it subverted some of my expectations. I enjoyed how much.
+It's really, really great. I enjoyed the spit out of it. I enjoyed how much it subverted some of my expectations. I enjoyed how much.
 
 [00:15:50] Norm:  
 So that's an interesting point about expectations because this is the first film in the first Star Wars film that's not a Star Wars film,
@@ -671,7 +671,7 @@ Well, so I'm going to make an admission here, and even though I said I try not t
 yeah, like the Rotten Tomatoes,
 
 [00:16:28] Adam:  
-and they were so different, each one that I was like, " Oh, I'm fascinated to see this," because clearly, what I’m seeing, when often when I see reviewers widely disagreeing with each other about how they felt about a movie, I feel like what that. Tells me is that a lot of people are going in with very specific expectations. It's less about the quality of the movie than the quality of the expectations of the review,
+and they were so different, each one that I was like, " Oh, I'm fascinated to see this," because clearly, what I’m seeing, when often when I see reviewers widely disagreeing with each other about how they felt about a movie, I feel like what that tells me is that a lot of people are going in with very specific expectations. It's less about the quality of the movie than the quality of the expectations of the review,
 
 [00:16:56] Will:  
 or that the movie is just incredibly dense.
@@ -884,7 +884,7 @@ So, it's tough to say because I watched the second time in 2D, so I knew what to
 Right.
 
 [00:21:31] Norm:  
-Like, yeah, there's uncanny valley whenever he turns. The animations were great, but we're talking about a film that needs to look in your head, like how the old films were shot, which were on film, and they shot this one digitally, so they had to. Work with the CG with how the film was shot, so you combine all these elements. I still think it's effective as a character.
+Like, yeah, there's uncanny valley whenever he turns. The animations were great, but we're talking about a film that needs to look in your head, like how the old films were shot, which were on film, and they shot this one digitally, so they had to work with the CG with how the film was shot, so you combine all these elements. I still think it's effective as a character.
 
 [00:21:49] Adam:  
 You're right. You're right. You're right. I don't mean to. I didn't mean to lead with it's terrible, but it really it ended up bugging me.
@@ -986,7 +986,7 @@ systems.
 Well, yeah, you're right. So they,
 
 [00:23:45] Will:  
-I think that was makeup. Yeah, I think most of them were practical. or. Shots from the old movie.
+I think that was makeup. Yeah, I think most of them were practical. or shots from the old movie.
 
 [00:23:50] Norm:  
 They had, yeah, the fan service elements of it and bringing back the old characters. They did it in three ways. You had Leia and Tarkin.
@@ -1712,7 +1712,7 @@ And the last third of the battle's really fantastic,
 Oh my God.
 
 [00:40:45] Adam:  
-really really amazing.
+Really really amazing.
 
 [00:40:49] Will:  
 Well, and somehow. So that was the place that that I became to love the pilot, the you know the guy who gets the brain slug tentacle monster treatment,
@@ -1805,7 +1805,7 @@ and Diego Luna did an amazing job at writing that fine line of the moral ambigui
 Jyn Erso's dad, Galen Erso.
 
 [00:42:39] Adam:  
-yeah,
+Yeah,
 
 [00:42:40] Will:  
 and and then the speech that he gives when they're when the rebellion looks like it's gonna break up and run for cover, he's like, " Look, we've done horrible shit. If we walk away now, we're unredeemed."

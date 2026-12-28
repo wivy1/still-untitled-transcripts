@@ -320,7 +320,7 @@ right. Your bones are all made of plastic. You recover from injuries quickly.
 true, Like fingers still grow back at that age.
 
 [00:08:48] Adam:  
-exactly.
+Exactly.
 
 [00:08:50] Will:  
 Yeah, we weren't allowed to use chainsaws or anything because I was like 12.
@@ -767,7 +767,7 @@ Yeah, so I'm partial to the new hosts are Sandi and Noel, and I'm a huge fan of 
 Yeah.
 
 [00:27:04] Kayte:  
-so I was already like just rearing to go. And my favorite thing to do is to we're very close. To Tartine, which is the delicious bakery, so I'll go during the day, knowing that I'm going to watch a night and buy myself my favorite lemon tart. And then, as I'm watching them bake, I'm eating the most delicious tart in the world. So, it's fantastic.
+So I was already like just rearing to go. And my favorite thing to do is to we're very close. To Tartine, which is the delicious bakery, so I'll go during the day, knowing that I'm going to watch a night and buy myself my favorite lemon tart. And then, as I'm watching them bake, I'm eating the most delicious tart in the world. So, it's fantastic.
 
 [00:27:33] Adam:  
 Well done. Yeah, we live about half a block from Tartine, and that was a great. That was a great bonus of having teenagers, as we made them go wait on line for the bread.

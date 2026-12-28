@@ -146,7 +146,7 @@ But so let's say you do it because no one's paying attention. I mean, we did the
 Yeah.
 
 [00:05:15] Adam:  
-right? That just doesn't happen anymore. And so he's like, he's done many commercials where it was like the agency wasn't super on him. They kind of let him do what he wanted to do. He did a great commercial, and they're like, " We got to do that again." And they went and did it again. The second one always terrible.
+Right? That just doesn't happen anymore. And so he's like, he's done many commercials where it was like the agency wasn't super on him. They kind of let him do what he wanted to do. He did a great commercial, and they're like, " We got to do that again." And they went and did it again. The second one always terrible.
 
 [00:05:34] Will:  
 Have, having done a handful of commercial shoots, some of which you guys know about, some which we haven't, we can't talk about. Like the difference, a lot of it is on the agency partner and how, like how much they trust the creative team and also kind of how much they keep the creative team in check. Because sometimes, sometimes people on our side get a lot of control.
@@ -203,7 +203,7 @@ It's the awards for the medium designed to make you yell at your car radio.
 So the Emmys were yesterday.
 
 [00:06:50] Will:  
-yeah.
+Yeah.
 
 [00:06:50] Adam:  
 Yeah.
@@ -803,7 +803,7 @@ thought they bought a movie as
 Everyone does.
 
 [00:28:41] Norm:  
-exactly, yeah. And then the movie iTunes lost the rights to deliver
+Exactly, yeah. And then the movie iTunes lost the rights to deliver
 
 [00:28:46] Adam:  
 his movie disappeared from his library, and when he reached out to iTunes, they were like, " Oh, that movie is no longer available on our service.
@@ -881,7 +881,7 @@ look. I'm going to Plex.tv. It's a great, great. It's a great thing. You rip you
 There was an ad on TV for Qwest, Q W E S T. It was like a fiber network. It was maybe
 
 [00:30:07] Adam:  
-another company teaching people how to. Spell wrong,
+another company teaching people how to spell wrong,
 
 [00:30:07] Norm:  
 right?

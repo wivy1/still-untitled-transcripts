@@ -152,7 +152,7 @@ no, no, no. The Obama administration fought this tooth and nail.
 Yeah,
 
 [00:02:51] Adam:  
-and because the implications to them are anathema. They the implication is that they're going to have to. Actually enact genuine policies to immediately start lowering the temperature.
+and because the implications to them are anathema. They the implication is that they're going to have to actually enact genuine policies to immediately start lowering the temperature.
 
 [00:03:09] Will:  
 Well, I mean, it's interesting because I was thinking about this after we talked about it last week. Like, what if everything that you bought had the total cost of that thing from creation, the carbon it creates during the creation, all the way down to disposal afterwards, safe disposal afterwards, built into it?
@@ -974,7 +974,7 @@ No cutbacks, man. No cutbacks. Within the trilogy, within the movies that have s
 The best Captain America movies?
 
 [00:29:02] Norm:  
-exactly. Like, let's talk about in the ranking of Captain America movies. The oh, simple Captain America movies: Winter Soldier, Civil War, Captain America.
+Exactly. Like, let's talk about in the ranking of Captain America movies. The oh, simple Captain America movies: Winter Soldier, Civil War, Captain America.
 
 [00:29:10] Will:  
 Yeah, I think that's the right order,
@@ -1427,7 +1427,7 @@ Spider
 Man. Spider Man. Spider Man does whatever a spider can.
 
 [00:36:30] Adam:  
-Black Panther. I was on a long haul flight from England a few months ago, and for some reason. I watched Black Panther three times in four days, and I will tell you that that is a movie that not only is super enjoyable to watch from any point at which you pick it up, but it gets better and better. And by better, I mean it gets more more emotional. It hits you deeper. Those characters and their triumphs and failures are more have more pathos to them. That might be my favorite of all the. MCU
+Black Panther. I was on a long haul flight from England a few months ago, and for some reason. I watched Black Panther three times in four days, and I will tell you that that is a movie that not only is super enjoyable to watch from any point at which you pick it up, but it gets better and better. And by better, I mean it gets more more emotional. It hits you deeper. Those characters and their triumphs and failures are more have more pathos to them. That might be my favorite of all the MCU
 
 [00:37:09] Norm:  
 only one that I've choked up at. Yeah, really,

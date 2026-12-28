@@ -80,7 +80,7 @@ So I had a boss who told me when I wrote something that everything I wrote shoul
 Or it is never finished. Just on deadlines. What was the first thing you did when you got back to San Francisco?
 
 [00:02:53] Adam:  
-I crawled. So I flew a 6 a.m. flight from. Reno, back to San Francisco. So I was home by 7:45 in the morning, and I flew United. And luckily, I was not dragged like a rag doll, bloody faced out of the plane.
+I crawled. So I flew a 6 a.m. flight from Reno, back to San Francisco. So I was home by 7:45 in the morning, and I flew United. And luckily, I was not dragged like a rag doll, bloody faced out of the plane.
 
 [00:03:08] Norm:  
 Yes, well, or denied because of your leggings.
@@ -131,7 +131,7 @@ Yeah,
 so you'll be shocked at what they remember and what they don't. Like they're much more astute, but the sense of time they definitely do not have.
 
 [00:04:38] Adam:  
-well, yeah, I think there's plenty of memory because I notice it on the dogs too when I take them through sections of town near dog parks I frequent. They're like, " What's going on?" But yeah, I think that they're, I think that their sense of temporal distance is is very different than ours.
+Well, yeah, I think there's plenty of memory because I notice it on the dogs too when I take them through sections of town near dog parks I frequent. They're like, " What's going on?" But yeah, I think that they're, I think that their sense of temporal distance is is very different than ours.
 
 [00:04:54] Will:  
 And the going to dog parks is funny because when we go to a dog park that Chloe hasn't been to in like nine years. She still does exactly the same stuff that she did when we took her there when she was a puppy, right? She goes in, she goes under the same bench, she sniffs around, she goes over and gets a drink of water, and then she goes and does a lap and checks out the yeah.
@@ -614,7 +614,7 @@ And frankly, painting stuff is super thrilling.
 Yeah, it's really fun.
 
 [00:16:58] Adam:  
-really, really fun. Even if you don't, if you're not good at sculpting, it's worth trying painting. I, when I painted my King Kong and my Fay Wray, that's where I learned that figure painting is done in the same way that we put on clothes, which means you like you paint the naked body first, and then you paint the clothes on top, and you each successive article of clothing is the lay like the outermost layer is the last thing you paint. And it was like I went with some YouTube tutorials in order to understand that, and then again, just as I've said many many times, the weathering and the final tying in of stuff is some of the most fun to do.
+Really, really fun. Even if you don't, if you're not good at sculpting, it's worth trying painting. I, when I painted my King Kong and my Fay Wray, that's where I learned that figure painting is done in the same way that we put on clothes, which means you like you paint the naked body first, and then you paint the clothes on top, and you each successive article of clothing is the lay like the outermost layer is the last thing you paint. And it was like I went with some YouTube tutorials in order to understand that, and then again, just as I've said many many times, the weathering and the final tying in of stuff is some of the most fun to do.
 
 [00:17:39] Will:  
 Well, when Frank came up and did we did a week of build with the sculpts. I think you bought those at Monsterpalooza too.

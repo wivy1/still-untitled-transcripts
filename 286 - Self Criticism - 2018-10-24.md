@@ -158,7 +158,7 @@ You're talking about along the arch,
 Everything, everything about it sucked.
 
 [00:06:58] Norm:  
-And this is a realization that you came to. Not in the day, and you actually - I think - you answered a question about this at New York Comic Con in the Q and A. It was an aha moment you had, like middle of the night, very similar to when you did the Exploratorium project for your Strandbeest.
+And this is a realization that you came to not in the day, and you actually - I think - you answered a question about this at New York Comic Con in the Q and A. It was an aha moment you had, like middle of the night, very similar to when you did the Exploratorium project for your Strandbeest.
 
 [00:07:12] Adam:  
 Yeah, and frankly, I was pissed. I thought I did some pre work on this one day build so that we could get it done in a day because I really wanted to.
@@ -413,7 +413,7 @@ Oh yeah! Yeah.
 Copy of the film.
 
 [00:22:52] Norm:  
-yes. Yeah.
+Yes. Yeah.
 
 [00:22:53] Will:  
 Oh my god! Yeah. Like I mean, just it's it. If you want to know how much how important the music is to Jurassic Park, watch the Jurassic Park Brontosaurus reveal with the Melodica instead of the orchestra.

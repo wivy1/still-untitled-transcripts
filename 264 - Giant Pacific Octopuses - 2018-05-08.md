@@ -689,7 +689,7 @@ It's very cool, highly recommended.
 That's fantastic.
 
 [00:16:17] Will:  
-yeah.
+Yeah.
 
 [00:16:18] Adam:  
 I want to try. I have not yet been to a large rocket launch.
@@ -836,7 +836,7 @@ I mean, kind of jaw-dropping.
 It's the kind of thing you watch and you turn around, you watch it again, and you turn around and watch it again. You're like, I think I think I like I feel this makes me feel ways that I didn't didn't expect music videos to make me feel.
 
 [00:19:47] Adam:  
-He is, yeah. He's I mean, he's commenting into culture like a lightning bolt is what it felt like. And I'm watching him shirtless, playing with his charisma and his acting and his comedy and. All of these things coming out. I mean, look, it's we are ill-equipped to discuss this in this podcast right now. But I watched it twice in a row, and it blew my freaking mind.
+He is, yeah. He's I mean, he's commenting into culture like a lightning bolt is what it felt like. And I'm watching him shirtless, playing with his charisma and his acting and his comedy and all of these things coming out. I mean, look, it's we are ill-equipped to discuss this in this podcast right now. But I watched it twice in a row, and it blew my freaking mind.
 
 [00:20:09] Will:  
 Well, the thing I found is that I was so distracted by watching him dance that I kind of wasn't paying attention to what was going on in the background. And then I went back and watched what was going on in the background. I was like, " Oh, right, okay."
@@ -899,7 +899,7 @@ Hillary swank, and um uh uh yeah, I mean I like the just to be clear, I really l
 [Will] It's, um. [Norm] no, no, no.
 
 [00:21:21] Norm:  
-what are you talking about? Will
+What are you talking about? Will
 
 [00:21:24] Will:  
 who plays the old guy? Who plays the anyway? It like they knew exactly what they were.
@@ -917,7 +917,7 @@ Lost in Space, back in space.
 it has unobtainium. So the robot is great. The science is really dumb. I haven't watched enough of it to know if it's intentionally dumb or just bad. I usually don't care about the science in science fiction, but like they go just far enough that you're like, man, somebody took care to learn about the super cooling of water, and then they just just missed it by that much, right?
 
 [00:22:04] Adam:  
-yeah, that'll get me.
+Yeah, that'll get me.
 
 [00:22:05] Will:  
 Yeah, like that. It's like if they just were dumb about it, I'd be fine. But yeah. Anyway, it's but it seems good. Like they have they set up a family. There's interesting dynamics in the family. Parker Posey is playing Doctor Smith,
@@ -1268,7 +1268,7 @@ I'm hoping to have those NASA videos up this week, so stay tuned for those. And 
 I think Friday is not open to the public, that's the same.
 
 [00:31:33] Norm:  
-so Saturday and Sunday we're gonna be there. Adam's gonna be there on Sunday.
+So Saturday and Sunday we're gonna be there. Adam's gonna be there on Sunday.
 
 [00:31:36] Adam:  
 I'll be there on Sunday.
@@ -1289,7 +1289,7 @@ Over 100,000 people are attending.
 It's madness,
 
 [00:32:04] Adam:  
-and they are actually they have thought through this problem. If you go without doing any research, you're actually contributing to the problem, but. If you do just a little research, it's going to be so much smoother for you, and it's not going to be nearly the traffic nightmare that it can often be.
+and they are actually they have thought through this problem. If you go without doing any research, you're actually contributing to the problem, but if you do just a little research, it's going to be so much smoother for you, and it's not going to be nearly the traffic nightmare that it can often be.
 
 [00:32:18] Will:  
 And it's not like you're trapped. The buses run constantly throughout the day. It takes literally 15 minutes to get back versus sitting in traffic for 45 minutes or an hour.

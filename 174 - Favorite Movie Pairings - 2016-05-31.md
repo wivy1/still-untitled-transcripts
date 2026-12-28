@@ -95,7 +95,7 @@ And so the First Blood is incredible. When you watch old movies like from the '7
 A different type of audience,
 
 [00:01:45] Adam:  
-yes.
+Yes.
 
 [00:01:47] Will:  
 What, why? When did that change? Like mid '80s MTV.
@@ -170,7 +170,7 @@ The ice cream truck bit from Delirious is one of the all-time funniest.
 The shoe throwing mother.
 
 [00:03:04] Unknown speaker:  
-right, yeah.
+Right, yeah.
 
 [00:03:04] Will:  
 Yeah,
@@ -335,7 +335,7 @@ It's terrifying, and you watch it, you realize Julia was like, my wife was like,
 Oh yeah,
 
 [00:06:35] Adam:  
-it's literally we're in the living room going, whoa, hey, and then also there’s like women, and I think there’s like seven women that you see on screen in 48 hours, and at least five of them show up topless.
+It's literally we're in the living room going, whoa, hey, and then also there’s like women, and I think there’s like seven women that you see on screen in 48 hours, and at least five of them show up topless.
 
 [00:06:50] Will:  
 And how many of them have names?
@@ -440,7 +440,7 @@ but Rudy's way after.
 Way after,
 
 [00:09:15] Adam:  
-yeah, Rudy is years after and based totally. I mean,
+Yeah, Rudy is years after and based totally. I mean,
 
 [00:09:21] Norm:  
 Wow, okay, yeah, okay.
@@ -482,7 +482,7 @@ Gomez on the Addams Family.
 I know that. Oh, man.
 
 [00:09:41] Adam:  
-that's the father of Sean Astin.
+That's the father of Sean Astin.
 
 [00:09:41] Unknown speaker:  
 Yeah.
@@ -503,7 +503,7 @@ Yes,
 and he's come full circle. So,
 
 [00:09:52] Adam:  
-well, and we've talked about " Long Kiss Goodnight" on the podcast. That is,
+Well, and we've talked about " Long Kiss Goodnight" on the podcast. That is,
 
 [00:09:55] Will:  
 we haven't talked about that on the podcast. I don't think
@@ -575,7 +575,7 @@ I don't think it's.
 I don't think it's good, but he has a really huge like Clint Eastwood. You can watch Dirty Harry. Do you want to know what peak Stallone is? This has to be over the top.
 
 [00:10:56] Will:  
-the climbing movie, no cliffhanger.
+The climbing movie, no cliffhanger.
 
 [00:10:58] Adam:  
 That's cliffhanger.
@@ -659,7 +659,7 @@ So, like in
 Captain America, Steve Rogers'
 
 [00:12:08] Adam:  
-yeah,
+Yeah,
 
 [00:12:08] Norm:  
 catch-up notebook.
@@ -728,7 +728,7 @@ I think we have everything we need to potentially initiate a Karl Urban.
 I know we need our fans to go come and
 
 [00:13:08] Adam:  
-well. So he was Eowyn.
+Well. So he was Eowyn.
 
 [00:13:10] Will:  
 Dredd, obviously.
@@ -752,7 +752,7 @@ Bourne Supremacy. Bourne
 supremacy is definitely I would watch. Yeah,
 
 [00:13:21] Adam:  
-yeah.
+Yeah.
 
 [00:13:21] Will:  
 And then Trek.
@@ -770,7 +770,7 @@ It's very entertaining in the event, and you'll attest to this. To for he's you 
 He's Comic Con.
 
 [00:13:42] Adam:  
-sounds terrible. I can't wait.
+Sounds terrible. I can't wait.
 
 [00:13:44] Will:  
 My favorite part of the whole. Anyway, my favorite part of Karl Urban of Star Trek is Karl Urban as Bones because he's more DeForest Kelley than DeForest Kelley.
@@ -911,7 +911,7 @@ Yes, that has this shape. Yeah, yeah, a cardboard flat flat cardboard.
 Oh wow,
 
 [00:17:20] Adam:  
-it's really beautiful, and it feels like an elephant watching it move.
+It's really beautiful, and it feels like an elephant watching it move.
 
 [00:17:24] Norm:  
 But you got to see one walking on the beach in person.
@@ -1007,7 +1007,7 @@ It is a lot of repetition. There are some critical mechanical things going on th
 Oh,
 
 [00:19:13] Adam:  
-yeah. The feet are totally critical to the functioning of a large, Strandbeest. In terms of how they sit and how much play there is in them, and it's actually the view from the side of a Strandbeest walking is like intoxicating. But from the back, where you get to watch the feet, they do this little sort of kick that is feels almost like a Charlie Chaplin move.
+Yeah. The feet are totally critical to the functioning of a large, Strandbeest. In terms of how they sit and how much play there is in them, and it's actually the view from the side of a Strandbeest walking is like intoxicating. But from the back, where you get to watch the feet, they do this little sort of kick that is feels almost like a Charlie Chaplin move.
 
 [00:20:05] Norm:  
 Right. So,
@@ -1019,7 +1019,7 @@ Oh, go ahead, Norman.
 No, so many people when we talk about Strandbeest, we associate it with one the PVC material and two the linkage system because that's his invention in 1991. But it's more, much more than just those 13 numbers and the linkage system. Now,
 
 [00:20:19] Adam:  
-oh, there's a whole central framework that has to be incredibly rigid. He talked to me about that. Like, if you're going to make it weight bearing, the rigidity is really vital because if it can adjust, you'll have problems. You won't. That won't be obvious in terms of the necessary,
+Oh, there's a whole central framework that has to be incredibly rigid. He talked to me about that. Like, if you're going to make it weight bearing, the rigidity is really vital because if it can adjust, you'll have problems. You won't. That won't be obvious in terms of the necessary,
 
 [00:20:33] Will:  
 like a little skitter sideways or something.
@@ -1040,7 +1040,7 @@ Don't give away more. Any more than that.
 That's it. That's it. I mean, I'm just interested. It's neat to me because he originally built them and they walked on the sand, which is a completely different
 
 [00:20:51] Adam:  
-yes,
+Yes,
 
 [00:20:51] Will:  
 like footing than when they're walking on asphalt or any of the other places that he's run them now. So
@@ -1058,10 +1058,10 @@ I asked if any of them ever get away if they get into the water, and he's like, 
 And he has systems now to detect whether. They have entered the water,
 
 [00:21:29] Adam:  
-right, right,
+Right, right,
 
 [00:21:29] Norm:  
-right, and then they will then expend the energy to run away from the wave.
+Right, and then they will then expend the energy to run away from the wave.
 
 [00:21:34] Adam:  
 So I found a couple of things really surprising. One is he uses a kind of PVC which is not readily available in the U.S. It's a narrower gauge and a narrower; it's much smaller.
@@ -1121,7 +1121,7 @@ And does he just leave them on the beach?
 No,
 
 [00:22:47] Will:  
-okay,
+Okay,
 
 [00:22:48] Adam:  
 No, but he's got a studio on the beach that takes a while to get to. He's he said he's traveling around a ton.
@@ -1169,7 +1169,7 @@ We interviewed somebody last year or the year before that built like Burning Man
 Yeah, that design is all public,
 
 [00:23:59] Adam:  
-right? And I was actually a little nervous when I decided to make mine out of steel. If he would approve, right? I wanted it to feel. Oh, I am giving away more. I wanted to feel like it was within a canon of materials, right? Because I feel like if it was all laser cut carbon fiber, that somehow isn't. Here is the thing: the beauty of seeing them made out of PVC is that part of what you are watching is the machine is triumphing over its own.
+Right? And I was actually a little nervous when I decided to make mine out of steel. If he would approve, right? I wanted it to feel. Oh, I am giving away more. I wanted to feel like it was within a canon of materials, right? Because I feel like if it was all laser cut carbon fiber, that somehow isn't. Here is the thing: the beauty of seeing them made out of PVC is that part of what you are watching is the machine is triumphing over its own.
 
 [00:24:28] Will:  
 Wiggliness,
@@ -1181,7 +1181,7 @@ wiggliness. Yeah, the material is imperfect, but he loves the limitations the ma
 it's applicable to any material, but he's just working with a specific type of constraints,
 
 [00:24:59] Adam:  
-exactly. But he's totally excited about everybody making Strandbeest. Oh, that's awesome! Whether they’re wood, beautiful Japanese shoes that have Strandbeest locomotion
+Exactly. But he's totally excited about everybody making Strandbeest. Oh, that's awesome! Whether they’re wood, beautiful Japanese shoes that have Strandbeest locomotion
 
 [00:25:09] Norm:  
 and 3D printed ones, he sees it as the viral, the meme nature of it. These are how they self propagate.
@@ -1190,13 +1190,13 @@ and 3D printed ones, he sees it as the viral, the meme nature of it. These are h
 We, at some point, we should do an episode about pieces of art that exist because of the limitations, and talk about this and jaws and all because like there’s an interesting talking to a lot of creative people lately,
 
 [00:25:26] Adam:  
-yeah.
+Yeah.
 
 [00:25:28] Will:  
 People, the question, the most common question that I get is, " What are the limitations of the thing that I'm doing for them?" Because they get excited about that. It gives them a different set of constraints than they're accustomed to, and it forces them to approach things in different ways. Which is something that I had always understood, like conceptually,
 
 [00:25:47] Adam:  
-yeah,
+Yeah,
 
 [00:25:48] Will:  
 but didn't really appreciate upfront. And thinking about how the PVC works with the Strandbeest is like, yeah, it's interesting.
@@ -1241,7 +1241,7 @@ It was under the worst duress, and the product that you get. And you mentioning 
 Yeah,
 
 [00:26:46] Adam:  
-it's invented by necessity. There's a quote that came about at this year's TED, which has been around for years. But the quote is something along the lines of, to make something truly great, you need an excellent plan and not quite enough time.
+It's invented by necessity. There's a quote that came about at this year's TED, which has been around for years. But the quote is something along the lines of, to make something truly great, you need an excellent plan and not quite enough time.
 
 [00:27:02] Will:  
 Yeah, that seems exactly right.

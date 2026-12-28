@@ -26,7 +26,7 @@ I didn’t want to say it, but. Me neither.
 I am wearing both pants and a shirt like a human. I am also my earphones. As you can imagine, I travel a tremendous amount. I have tried all sorts of different earphones, and I'm very pleased. I just discovered that Bose now makes their Quiet Comfort noise canceling in earbuds in a Bluetooth wireless mode in a Bluetooth wireless form, and I'm absolutely loving them. Oh. Yeah, they're it's so in order to get more battery life, they have this sort of neck ring that you wear around your neck.
 
 [00:01:38] Norm:  
-yeah.
+Yeah.
 
 [00:01:38] Adam:  
 That’s Not pretty unobtrusive, and on the bus, man, it cuts out all the bus noise entirely.
@@ -110,7 +110,7 @@ I think so. Yeah, if we had to set up an event and were put in a room and had to
 well, I mean, like when we did the live show in October, we kind of rolled right back into it. Like it's when you work with somebody for a long time. I see that like it makes sense, right?
 
 [00:04:54] Adam:  
-Yeah, no, you get used to their patterns, and that's so that's actually a nice segue into the fact that I'm doing this tour without Jamie. He doesn't want to tour anymore, and so my partner on stage and collaborator in content for Brain Candy is Michael Stevens from Vsauce, and tested viewers know this. And our director is a good friend of mine, Michael Weber, who's an amazing magician, magic designer, and director. And so I left Reno from the snowmobile gig on Thursday. Got to Fayetteville on Friday, and we spent really like 12 hours, 14 hours on Friday, Saturday, Sunday, and Monday, just finishing the builds and. Doing some builds and choreographing and refining and writing and getting our way into this show, and we had our first performance last night.
+Yeah, no, you get used to their patterns, and that's so that's actually a nice segue into the fact that I'm doing this tour without Jamie. He doesn't want to tour anymore, and so my partner on stage and collaborator in content for Brain Candy is Michael Stevens from Vsauce, and tested viewers know this. And our director is a good friend of mine, Michael Weber, who's an amazing magician, magic designer, and director. And so I left Reno from the snowmobile gig on Thursday. Got to Fayetteville on Friday, and we spent really like 12 hours, 14 hours on Friday, Saturday, Sunday, and Monday, just finishing the builds and doing some builds and choreographing and refining and writing and getting our way into this show, and we had our first performance last night.
 
 [00:05:56] Norm:  
 Oh man! I would never have thought that a show comes together like that.
@@ -515,7 +515,7 @@ So I have been i i my mental state on those has gone from well, this is weird. W
 really,
 
 [00:29:32] Will:  
-it is like if it is, it literally looks like they're making a shot for shot live action remake of the movie. They have the scene with Gaston jumping up on the table and you know flipping the table over on his little on his. Buddy, and they have the dance scene with the Angela Lansbury song and the whole thing, and like on one hand, it's it seems creatively bankrupt, and I'm really cynical about it. But on the other hand, it looks like an amazing piece of filmmaking.
+it is like if it is, it literally looks like they're making a shot for shot live action remake of the movie. They have the scene with Gaston jumping up on the table and you know flipping the table over on his little on his buddy, and they have the dance scene with the Angela Lansbury song and the whole thing, and like on one hand, it's it seems creatively bankrupt, and I'm really cynical about it. But on the other hand, it looks like an amazing piece of filmmaking.
 
 [00:30:01] Adam:  
 Oh, okay. I have not watched any of those trailers because I've been too afraid that it would just horrify me in the Uncanny Valley.

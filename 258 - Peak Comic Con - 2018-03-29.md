@@ -74,7 +74,7 @@ No.
 Okay.
 
 [00:01:26] Adam:  
-no, Alexa.
+No, Alexa.
 
 [00:01:29] Will:  
 Oh wow, you're really getting in on late on that one, huh?
@@ -392,7 +392,7 @@ It's good. I heard that in D.C. that the kids didn't let anybody older than 25 s
 That's- What?
 
 [00:08:52] Norm:  
-really?
+Really?
 
 [00:08:53] Will:  
 Yeah.
@@ -758,7 +758,7 @@ And we talk about often jokingly, and it's a real serious thing. Like the U.S. m
 That international is gonna be huge, yeah.
 
 [00:19:06] Norm:  
-exactly. It's going to be huge, and actually, I saw Pacific Rim too, and much of that film - it's not a spoiler to say - much of that film is actually in Chinese with subtitles, and I like that. I like that.
+Exactly. It's going to be huge, and actually, I saw Pacific Rim too, and much of that film - it's not a spoiler to say - much of that film is actually in Chinese with subtitles, and I like that. I like that.
 
 [00:19:17] Will:  
 That's cool.

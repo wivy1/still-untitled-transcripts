@@ -1094,7 +1094,7 @@ Next week I think we'll probably be talking about solo.
 Oh yeah, yeah, yeah, I’ll have to go see it this weekend.
 
 [00:31:43] Norm:  
-yeah. Or Deadpool. I don't know. We'll choose our poison. Yeah, one of those. They're both supposed to be good.
+Yeah. Or Deadpool. I don't know. We'll choose our poison. Yeah, one of those. They're both supposed to be good.
 
 [00:31:49] Will:  
 Did you guys see that that on Reddit today? Fans of Donald Glover have taken over, not the bad the Donald, but the slightly less bad the Donald subreddit, and made that the subreddit for the one true Donald.

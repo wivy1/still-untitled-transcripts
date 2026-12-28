@@ -836,7 +836,7 @@ yeah
 I like the I loved the video game as Planet Defense thing that was pretty that was the right kind of dumb.
 
 [00:23:01] Adam:  
-really well done
+Really well done
 
 [00:23:01] Will:  
 yeah
@@ -1007,7 +1007,7 @@ He's Daryl,
 No, Daryl’s brother.
 
 [00:26:34] Will:  
-yeah. Yeah, he's other brother [unclear: Daryl's / Daryl]
+Yeah. Yeah, he's other brother [unclear: Daryl's / Daryl]
 
 [00:26:37] Norm:  
 [unclear: brother / Daryl's brother]. Yeah. Season one.

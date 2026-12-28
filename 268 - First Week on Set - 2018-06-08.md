@@ -332,7 +332,7 @@ Mm-hmm. we got the band back together
 I bumped into someone walking around Maker Faire and I was like oh hey I wonder what you guys are doing.
 
 [00:09:03] Kayte:  
-so it feels like you're just slipping right back into your old routine
+So it feels like you're just slipping right back into your old routine
 
 [00:09:07] Adam:  
 no not the old routine there's a lot about that that's familiar but it's a totally different show so we're trying to find out to let this show reveal itself to us. You look at it on the granular level of each build of each piece to camera of each story beat of the desires of each kid of what they're interested in of each of the new MythBusters. It's this whole alchemy, and we're all sort of on the same page and the production team about like getting together at the end of each day and being like, " That worked. That one, we we need to figure out better ways to think about that one." And you know,

@@ -524,7 +524,7 @@ because you see the drops and the lighting is such that the drops are really bri
 It's from his cave.
 
 [00:17:24] Adam:  
-Beautiful sculptures from Mike Hill. Yeah, these are all from his man cave, which is down in L.A. and it's a giant mansion filled with his collection, which he calls Bleak House. And I've been to Bleak House a few times, and this was a lovely look at it. And LACMA also pulled out pieces like Goyas from their permanent collection to intersperse them among his collection, and it really layered in this extra depth of the kind of things that Guillermo finds and. Finds inspiring and puts into the iconography of his film.
+Beautiful sculptures from Mike Hill. Yeah, these are all from his man cave, which is down in L.A. and it's a giant mansion filled with his collection, which he calls Bleak House. And I've been to Bleak House a few times, and this was a lovely look at it. And LACMA also pulled out pieces like Goyas from their permanent collection to intersperse them among his collection, and it really layered in this extra depth of the kind of things that Guillermo finds and finds inspiring and puts into the iconography of his film.
 
 [00:17:55] Simone:  
 I just think it's such a different level when you exhibit your own art collection at a museum. That’s just like you've made it. You haven't only made it. You've made it. Like you're way ahead of all of us. Yeah,
@@ -722,7 +722,7 @@ Wow!
 It's such an amazing thing to see the inner workings of people's brains. I mean, it's the same with your sketches when you do costumes and seeing what you actually do, and kind of because you only get to see the end product, but actually seeing the working that goes into it.
 
 [00:23:36] Adam:  
-It's really, uh, yeah, it's very illuminating, and you feel it's why I like releasing the drawings and tweeting pictures of the drawings because. It's inclusive. You get to see that there were problems to solve, and there was a point of un…. There were many points of uncertainty.
+It's really, uh, yeah, it's very illuminating, and you feel it's why I like releasing the drawings and tweeting pictures of the drawings because it's inclusive. You get to see that there were problems to solve, and there was a point of un…. There were many points of uncertainty.
 
 [00:23:51] Simone:  
 Hmm.
@@ -989,7 +989,7 @@ Oh, I was in Indianapolis. I experienced America.
 Yeah, America.
 
 [00:30:24] Simone:  
-how was America? How was America doing?
+How was America? How was America doing?
 
 [00:30:27] Norm:  
 America was very pleasant.
@@ -1007,7 +1007,7 @@ Is it great again?
 I don't know if it was ever stopped being great. But.
 
 [00:30:33] Simone:  
-when did it stop?
+When did it stop?
 
 [00:30:36] Norm:  
 Uh, well, I can tell you a couple of weeks ago, but uh, yeah, it was. I was in Indianapolis meeting my wife's family for Thanksgiving, and it was great. It was. I'll tell you this: houses are massive
@@ -1313,7 +1313,7 @@ Really?
 Yeah.
 
 [00:36:47] Simone:  
-Yes, and then I can tell the story of. When I was on MythBusters.
+Yes, and then I can tell the story of when I was on MythBusters.
 
 [00:36:51] Norm:  
 Wait, what?

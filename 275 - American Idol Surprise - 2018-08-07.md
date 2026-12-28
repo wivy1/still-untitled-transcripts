@@ -116,7 +116,7 @@ remember once. Oh my god! Here's how tidy Jamie Hyneman is about, and how unsent
 A plow essentially.
 
 [00:01:22] Adam:  
-yeah, the plow. And so when it came time to do it again, I was like, " Well, so you've got the files, right?" And he's like, " No, I threw them out."
+Yeah, the plow. And so when it came time to do it again, I was like, " Well, so you've got the files, right?" And he's like, " No, I threw them out."
 
 [00:02:21] Will:  
 I wish I could be that. I wish I could do that. Like 80 k
@@ -416,7 +416,7 @@ Oh wow!
 Oh wow!
 
 [00:09:57] Adam:  
-That's how up to the minute this was and. Several reporters asked questions of each kid. Like, okay, down the line, telling you this, and again, they were fantastic. They spoke in sound bites.
+That's how up to the minute this was and several reporters asked questions of each kid. Like, okay, down the line, telling you this, and again, they were fantastic. They spoke in sound bites.
 
 [00:10:10] Unknown speaker (Will or Adam):  
 Oh, that’s so good.
@@ -743,7 +743,7 @@ The guilelessness of a child,
 like I think he punched me in the chest with glee. It's like, ah.
 
 [00:19:50] Will:  
-oh, that's so good.
+Oh, that's so good.
 
 [00:19:51] Norm:  
 Scheming for good cause,
@@ -869,7 +869,7 @@ If you do an hour, 10.
 Yeah.
 
 [00:22:01] Norm:  
-yeah, yeah. But with enough preparation, the basis.
+Yeah, yeah. But with enough preparation, the basis.
 
 [00:22:05] Adam:  
 The first person I want on the team is Will Wheaton. I don't know. I. I feel like he has this wonderful encyclopedic memory and a tremendous gut. Like Will's gut reaction to stuff is always like a hot take that I want to know about.
@@ -1532,7 +1532,7 @@ are late, working late, and they have the
 you never thank me. That's what the money's for.
 
 [00:34:45] Will:  
-yeah. That one,
+Yeah. That one,
 
 [00:34:46] Norm:  
 that's it. That's the suitcase.

@@ -287,7 +287,7 @@ It was string.
 Rope.
 
 [00:13:04] Norm:  
-wow!
+Wow!
 
 [00:13:05] Adam:  
 I am. I went through a whole spider web phase and I think it was so. We had a house on Cape Cod where we still go on the summers, where I grew up going every summer, and I had an uncle Paul who had a carpentry shop, and one of the things you did when you were there is you went by Uncle Paul's and you made puppets and you made things, and at one point he had me make a wooden frame and put nails around the perimeter and use string to make a star pattern and then weave your own spider web, and so I made tons and tons of spider webs, and since you told me that, I do have a memory of using some yarn of like, could it have been Mia Goldman that was babysitting us at that point if I was that young? I can't.
@@ -374,7 +374,7 @@ Yeah. Because oftentimes the things that your parents push onto you end up rebel
 Yeah. No, there was no pushing on an agenda. And I've said many times in talks that I've given our, what, our regular weekend activity was to go to the local public library and spend several hours there.
 
 [00:18:57] Norm:  
-absolutely
+Absolutely
 
 [00:18:57] Karen Savage:  
 yes

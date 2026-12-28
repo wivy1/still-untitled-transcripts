@@ -953,7 +953,7 @@ And then you core a three foot diameter ball. I'm sorry, we'll cut this down so 
 I’m sorry.
 
 [00:22:37] Norm:  
-no, they're going to get the whole
+No, they're going to get the whole
 
 [00:22:38] Adam:  
 look. It's my problem. I haven't explained it correctly. So then you core out the three foot diameter ball, so that again you're coring almost everything.
@@ -1226,7 +1226,7 @@ Wow. And those these things, the most interesting thing to me though, and I kept
 like the Carvey and stuff like that, Right?
 
 [00:27:11] Norm:  
-exactly. And they all use like every three-axis machine, or they use different drive systems, like whether it's a
+Exactly. And they all use like every three-axis machine, or they use different drive systems, like whether it's a
 
 [00:27:17] Will:  
 what's usually stepper motors on a series of gears and pulleys, Right?

@@ -38,7 +38,7 @@ I favor nice shirts all the time now. Over it doesn't matter what's on it.
 Yeah,
 
 [00:01:39] Norm:  
-it's comfy. It's got to be comfy.
+It's comfy. It's got to be comfy.
 
 [00:01:45] Will:  
 I have to say, I try. I guess somebody gave me a shirt, like a shot shirt, at an event a few weeks ago, and it is the softest shirt, like T-shirt, I've ever gotten. It's a canvas. Is the brand?
@@ -116,7 +116,7 @@ John Landis said it's the best Bond score anyone's ever written.
 It is. Oh man,
 
 [00:03:59] Norm:  
-absolutely. He did Lost, yeah, TV show.
+Absolutely. He did Lost, yeah, TV show.
 
 [00:03:59] Adam:  
 Yep.
@@ -128,7 +128,7 @@ And very
 alias. He started with alias,
 
 [00:04:04] Norm:  
-yeah.
+Yeah.
 
 [00:04:04] Adam:  
 And his beginning was he went to film school, then he went to Juilliard, then he was in marketing for years,
@@ -146,7 +146,7 @@ Well, video games. It turns out the composing video games is hard because you ne
 They do, yeah,
 
 [00:04:38] Will:  
-yeah. The former.
+Yeah. The former.
 
 [00:04:39] Adam:  
 Well, and so he JJ played the games that he scored for. That's how they became.
@@ -209,7 +209,7 @@ in sync.
 But then
 
 [00:07:03] Will:  
-yeah,
+Yeah,
 
 [00:07:03] Adam:  
 you'll have like. Justin will be like, " Hey, when the blah blah blah does the blah blah blah? Can the strings be a little more like dent dent dent?" And and Michael go, " Yeah." And then he'll push a button and be like, " On 87, I want the strings to go mezzo forte," right? Like this whole language, and that's all he needs to say to say, and like the strings will all reach out and make a little tick mark on their scores, and then they get it right the next time.
@@ -218,7 +218,7 @@ you'll have like. Justin will be like, " Hey, when the blah blah blah does the b
 So is he is, but he's not like standing up in front of the
 
 [00:07:32] Adam:  
-no. There is a composer. There is a conductor conducting the orchestra.
+No. There is a composer. There is a conductor conducting the orchestra.
 
 [00:07:32] Will:  
 Okay.
@@ -242,7 +242,7 @@ perfectly, right? And those actually have like a visual cue on the tape that is 
 Ah, so someone in the editing suite, whether it's Justin or his editor, they know like the beat. Okay, this for this take, we need to have that cue so that when the note needs to drop here, or
 
 [00:08:46] Adam:  
-right, right. But you could imagine that if they want to do any kind of recutting, this wreaks havoc on the score they've already recorded.
+Right, right. But you could imagine that if they want to do any kind of recutting, this wreaks havoc on the score they've already recorded.
 
 [00:08:54] Will:  
 That's why they do the score last, right?
@@ -311,7 +311,7 @@ everyone in the building, even the whole orchestra was like, we can't believe we
 How long? Like how this is a multi-day process. I assume?
 
 [00:11:19] Adam:  
-yeah, multi-day. I have no idea how long, but I mean, I was asking. I was like, on Lost, and he was like, yeah, we had to do this every week
+Yeah, multi-day. I have no idea how long, but I mean, I was asking. I was like, on Lost, and he was like, yeah, we had to do this every week
 
 [00:11:25] Will:  
 with a full orchestra.
@@ -329,7 +329,7 @@ Oh yeah, right.
 That's
 
 [00:11:29] Will:  
-oh man,
+Oh man,
 
 [00:11:30] Norm:  
 talking about
@@ -338,7 +338,7 @@ talking about
 23 episodes a year times
 
 [00:11:32] Norm:  
-yes, seven years.
+Yes, seven years.
 
 [00:11:33] Will:  
 Yeah, yeah, yeah. It's only an hour though, so I mean, it's half the work.
@@ -365,7 +365,7 @@ the Nichelle Nichols version singing version
 no not that version
 
 [00:12:10] Will:  
-okay
+Okay
 
 [00:12:10] Norm:  
 but talk about what a great that would be a great VR experience to put in pull you in that room or for someone to play their own instrument along with you know a score
@@ -377,10 +377,10 @@ That’d be cool.
 slide whistle
 
 [00:12:25] Norm:  
-yeah you could be the triangle yeah
+Yeah you could be the triangle yeah
 
 [00:12:27] Will:  
-hey don't knock the triangle guy that's a hard job
+Hey don't knock the triangle guy that's a hard job
 
 [00:12:29] Adam:  
 he has to get it right every single time
@@ -446,19 +446,19 @@ The video games he did though were Medal of Honor and Call of Duty, the very fir
 right, right,
 
 [00:14:07] Will:  
-right, makes sense.
+Right, makes sense.
 
 [00:14:08] Norm:  
 Yeah,
 
 [00:14:08] Will:  
-yeah,
+Yeah,
 
 [00:14:08] Norm:  
 fantastic. I love movie scores. I think they don't get enough appreciation. The one thing I wish composer - I don't know who decides this - if it's a composer,
 
 [00:14:17] Will:  
-yeah -
+Yeah -
 
 [00:14:17] Norm:  
 who names the songs, because
@@ -509,16 +509,16 @@ He has pictures of himself on set in the stormtrooper uniform and sitting in the
 is he the one that like that they turn away when they do that when Kylo Ren does the rage bit
 
 [00:15:21] Will:  
-maybe it's it you know the Amazon MP3 tracks don't list the spoiler.
+Maybe it's it you know the Amazon MP3 tracks don't list the spoiler.
 
 [00:15:25] Norm:  
 Well, thank you,
 
 [00:15:26] Will:  
-thanks Amazon,
+Thanks Amazon,
 
 [00:15:27] Norm:  
-thanks Amazon. Yeah, I’m not doing that, You’re an incomplete database. Save us a movie spoiler.
+Thanks Amazon. Yeah, I’m not doing that, You’re an incomplete database. Save us a movie spoiler.
 
 [00:15:31] Will:  
 Cool. I guess that's as good a place as any to wrap up. It's a little
@@ -590,7 +590,7 @@ He's at one point, a hooker that he has just been with said, " Yeah, I got the f
 Wow, wow,
 
 [00:16:50] Adam:  
-right." And that's what's clear.
+Right." And that's what's clear.
 
 [00:17:04] Will:  
 That's pretty scary.
@@ -653,7 +653,7 @@ Yeah, not as good as Days of Future Past, but Bryan Singer unabashedly goes full
 Oh,
 
 [00:17:56] Norm:  
-yeah, like the way
+Yeah, like the way
 
 [00:18:07] Adam:  
 Is that good or bad?
@@ -770,7 +770,7 @@ I believe he had Maskatron.
 We talked about Maskatron.
 
 [00:19:42] Will:  
-we have talked about this, but yeah, I remember you could take the you could take like the covering off the arms and stuff and see the circuits inside the Six Million Dollar Man. Yeah, really cool.
+We have talked about this, but yeah, I remember you could take the you could take like the covering off the arms and stuff and see the circuits inside the Six Million Dollar Man. Yeah, really cool.
 
 [00:19:50] Adam:  
 This is it's the tested comments where I realized I was educated that it wasn't Michael Ironside who played Maskatron; it was John Saxon. Oh, who is an actor who you'd know from Enter the Dragon?
@@ -779,7 +779,7 @@ This is it's the tested comments where I realized I was educated that it wasn't 
 Oh right,
 
 [00:20:05] Adam:  
-that John Saxon.
+That John Saxon.
 
 [00:20:05] Will:  
 Yeah, yeah, yeah. He looks like Michael Ironside.
@@ -791,7 +791,7 @@ He looks like Michael Ironside, who also looks like Peter Sagal. Or Peter Sagal
 looks like
 
 [00:20:08] Adam:  
-yeah , Peter Sagal, the NPR host, bears a somewhat of a resemblance to John Saxon.
+Yeah , Peter Sagal, the NPR host, bears a somewhat of a resemblance to John Saxon.
 
 [00:20:19] Norm:  
 I will never be able to listen to the show the same way again.
@@ -818,7 +818,7 @@ Awesome.
 Um,
 
 [00:20:59] Norm:  
-hey, we're always taking recommendations. We love to hear from you.
+Hey, we're always taking recommendations. We love to hear from you.
 
 [00:21:01] Adam:  
 absolutely

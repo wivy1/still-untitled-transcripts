@@ -638,10 +638,10 @@ We were given a good opportunity of being familiar here, of being friendly with 
 We couldn't have done this last time on our first tour.
 
 [00:24:17] Joey:  
-no, yeah.
+No, yeah.
 
 [00:24:18] Adam:  
-We could have only done it knowing what we know and kind of being able to understand how this place works and not get under their. Feet too, because this is a fully running production facility right now.
+We could have only done it knowing what we know and kind of being able to understand how this place works and not get under their feet too, because this is a fully running production facility right now.
 
 [00:24:18] Joey:  
 Yeah.
@@ -659,7 +659,7 @@ Oh, and people saw that I tweeted the other day that I got a helmet through secu
 But you guys can speak it in language and familiarity.
 
 [00:25:19] Adam:  
-Peter owned At least three suits of Terry's armor already, so we were able to talk about comparison things and original production details and. Details of the suit that he made with me.
+Peter owned At least three suits of Terry's armor already, so we were able to talk about comparison things and original production details and details of the suit that he made with me.
 
 [00:25:29] Norm:  
 And He brings the filmmaker's perspective when he watches that film and having empathy for Boorman's production and the yeah how influential that was.

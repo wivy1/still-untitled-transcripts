@@ -230,7 +230,7 @@ Drew, we have a friend Drew who is actually the white guy blinking meme. You've 
 I we just were talking about how what a violent question. What are you doing tomorrow? Is.
 
 [00:06:13] Will:  
-yeah, it's unkind.
+Yeah, it's unkind.
 
 [00:06:15] Adam:  
 No, yeah,
@@ -797,7 +797,7 @@ The Secret of the,
 Secret of NIMH.
 
 [00:19:05] Adam:  
-yeah, really dark. Yeah, there was an article about it. I saw that when it came out.
+Yeah, really dark. Yeah, there was an article about it. I saw that when it came out.
 
 [00:19:10] Norm:  
 Yeah, and there are parts of it just sticking in your brain. The

@@ -227,7 +227,7 @@ Blow my mind, too soon, Adam. No, I haven't been walking around that much. I mea
 Okay.
 
 [00:06:15] Simone:  
-so I've just been, yeah, kind of on the streets. But no, I haven't. I mean, but in all fairness, you guys know I'm not a huge movie buff and like sci-fi.
+So I've just been, yeah, kind of on the streets. But no, I haven't. I mean, but in all fairness, you guys know I'm not a huge movie buff and like sci-fi.
 
 [00:06:15] Unknown speaker:  
 Right.
@@ -398,7 +398,7 @@ and I really the thing I hope. That we get out of this is that more people now w
 At the Smithsonian?
 
 [00:10:19] Adam:  
-yeah, at the Smithsonian,
+Yeah, at the Smithsonian,
 
 [00:10:19] Unknown speaker:  
 Oh, wow.
@@ -503,7 +503,7 @@ I thought we were getting an exclusive. We're just going to see when everybody e
 No, I'm going to show it to you on my laptop right after this podcast. You'll see it several hours before anyone else sees it.
 
 [00:13:27] Simone:  
-oh yeah, okay, I'll take several hours.
+Oh yeah, okay, I'll take several hours.
 
 [00:13:29] Norm:  
 It's a couple reveals. There's going to be that, which I know a lot, we've all been waiting for.
@@ -632,7 +632,7 @@ They're social events. They're literally - it's not a place to get hammered. It'
 Exactly.
 
 [00:17:59] Norm:  
-Every year, on the main floor for people who collect toys and or collect collectibles, a bunch of things I want to give shout-outs to. Moebius, or at the Moebius booth, the company that made the 2001 Discovery model, they have a new one that is almost twice as long.
+Every year, on the main floor for people who collect toys and or collect collectibles, a bunch of things I want to give shout-outs to Moebius, or at the Moebius booth, the company that made the 2001 Discovery model, they have a new one that is almost twice as long.
 
 [00:18:28] Adam:  
 It's like eight feet long.

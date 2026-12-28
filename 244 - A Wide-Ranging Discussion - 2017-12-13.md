@@ -44,7 +44,7 @@ Yeah, and then there was a
 That guy?
 
 [00:01:32] Norm:  
-yes. In a World. And then there was also a movie written, directed, I want to say, by Lake Bell.
+Yes. In a World. And then there was also a movie written, directed, I want to say, by Lake Bell.
 
 [00:01:38] Adam:  
 Lake Bell, written and directed by Lake Bell, co-starring Dan Marino from Party Down.
@@ -86,7 +86,7 @@ We are tired.
 Yeah, I can imagine.
 
 [00:02:14] Adam:  
-my crew. I will tell you, this was the gold standard crew I have ever toured with. People, most of them have been with me on and off since 2012.
+my crew. I will tell you, this was the gold standard crew I have ever toured with people, most of them have been with me on and off since 2012.
 
 [00:02:14] Unknown speaker:  
 Wow.
@@ -728,7 +728,7 @@ Well, in San Francisco proper, right in the city, because it's it. We don't have
 They're not gonna do it.
 
 [00:21:33] Norm:  
-exactly. So what we do have is the Cow Palace, and
+Exactly. So what we do have is the Cow Palace, and
 
 [00:21:37] Adam:  
 so right the Dickens Fair, the Cow Palace. That's right. It's really it's at the Cow Palace.
@@ -1670,7 +1670,7 @@ Pod Save America.
 Yep.
 
 [00:42:22] Will:  
-yeah, lovely podcast.
+Yeah, lovely podcast.
 
 [00:42:24] Adam:  
 Those guys are amazing. Ana Marie Cox with friends like these.
@@ -1961,7 +1961,7 @@ It's been hard. Did you see the tweet thread that Kumail Nanjiani posted this mo
 No.
 
 [00:48:22] Will:  
-Oh my god, it's the it is the best thing. Basically, the upshot is that Kumail took a job interviewing people on the red carpet at Comic Con in like 10 years ago, before Silicon Valley, before all of his other stuff. And he interview he was introduced to Rian Johnson. He interviewed Rian Johnson on the Looper slash Total Recall remake thing. He recognized him. He knew he was, and he said, " Oh, I'm so excited to see how Total Recall turned out." Introduced him like he started an interview him as the director of Total Recall, the Total Recall remake. And Rian Johnson was cool about it and laughed and was like, " Oh no, that that would be awesome, but that's not me. I made Looper." Blah blah blah blah blah. And they laughed about it. And he you know Kumail had had a whole day of people being shitty to him on the red carpet, and he remembered Rian Johnson being kind despite of. Pretty big faux pas,
+Oh my god, it's the it is the best thing. Basically, the upshot is that Kumail took a job interviewing people on the red carpet at Comic Con in like 10 years ago, before Silicon Valley, before all of his other stuff. And he interview he was introduced to Rian Johnson. He interviewed Rian Johnson on the Looper slash Total Recall remake thing. He recognized him. He knew he was, and he said, " Oh, I'm so excited to see how Total Recall turned out." Introduced him like he started an interview him as the director of Total Recall, the Total Recall remake. And Rian Johnson was cool about it and laughed and was like, " Oh no, that that would be awesome, but that's not me. I made Looper." Blah blah blah blah blah. And they laughed about it. And he you know Kumail had had a whole day of people being shitty to him on the red carpet, and he remembered Rian Johnson being kind despite of pretty big faux pas,
 
 [00:48:22] Adam:  
 yeah, yeah, yeah.

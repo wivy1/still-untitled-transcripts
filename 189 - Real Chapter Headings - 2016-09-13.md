@@ -29,7 +29,7 @@ It has been
 a month, maybe.
 
 [00:01:01] Adam:  
-It's been a month. I have been gone for. Almost 23, 24 days.
+It's been a month. I have been gone for almost 23, 24 days.
 
 [00:01:05] Norm:  
 Yeah, the last episode that I think you and I were both on, we recorded weeks before
@@ -143,7 +143,7 @@ that's the trick. You never
 remember. Never
 
 [00:03:09] Will:  
-remember it. See, Gina and I eloped. So we went to an island someplace because we hadn't been on vacation in 20 years, and we're just like, let's just spend this money on a vacation instead of our.
+Remember it. See, Gina and I eloped. So we went to an island someplace because we hadn't been on vacation in 20 years, and we're just like, let's just spend this money on a vacation instead of our.
 
 [00:03:20] Adam:  
 It's that's a good vacation.
@@ -194,7 +194,7 @@ That's great. That's great. Speaking of new parents, I was having a flashback to
 Isn't that
 
 [00:04:16] Adam:  
-so? I get to put on some haz- a level five hazmat suit to go take care of it.
+So? I get to put on some haz- a level five hazmat suit to go take care of it.
 
 [00:04:21] Will:  
 Welcome,
@@ -209,7 +209,7 @@ Thank you. Welcome back to the mission.
 Yeah,
 
 [00:04:24] Will:  
-they don't have that in Toronto, do they?
+They don't have that in Toronto, do they?
 
 [00:04:26] Adam:  
 Uh, no,
@@ -224,10 +224,10 @@ Um, no, you know what? I saw some homeless people, some nut jobs in the in Toron
 Um, yeah,
 
 [00:04:34] Adam:  
-okay, it's true. They were there. They were
+Okay, it's true. They were there. They were
 
 [00:04:34] Will:  
-there. Yeah, okay.
+There. Yeah, okay.
 
 [00:04:37] Norm:  
 So first of all, thank you, Will, for taking the reins of the podcast.
@@ -386,7 +386,7 @@ Yeah,
 it's gorgeous. Driving through Shasta is unbelievable, and even you know even with the lakes down, there's still snow on the mountain, and you get to
 
 [00:09:27] Adam:  
-yeah.
+Yeah.
 
 [00:09:28] Will:  
 It was just so so so pretty,
@@ -407,7 +407,7 @@ The chairlift in general, you’re exhausted, usually by the time you get on the
 And we got like it was like, oh man, this is wow, this is high, and then we got to the top and realized, oh, after lunch, we're gonna have to go back down, and then you're looking at the-
 
 [00:10:40] Will:  
-oh my god, riding down is so much worse.
+Oh my god, riding down is so much worse.
 
 [00:10:43] Norm:  
 I don't know how they get away with liabilities on those things. Have you ever been stuck on a chairlift?
@@ -422,7 +422,7 @@ I know there.
 That's exactly. I mean, I'm sure that's precisely why it.
 
 [00:11:00] Norm:  
-There's a horror film about. Getting stuck on a chairlift, but it's happened to me in middle school.
+There's a horror film about getting stuck on a chairlift, but it's happened to me in middle school.
 
 [00:11:06] Will:  
 Thirty six hours is what the movie's called, isn't it? Something like that.
@@ -458,7 +458,7 @@ and I'm there with someone else, and you're making the decision who has to jump.
 Oh wow! You were
 
 [00:11:41] Will:  
-there? A bunch of you could see other people up further up and down the chairlift.
+There? A bunch of you could see other people up further up and down the chairlift.
 
 [00:11:44] Norm:  
 Lights went off.
@@ -560,7 +560,7 @@ It was Rochambeau.
 Oh,
 
 [00:12:34] Norm:  
-literally.
+Literally.
 
 [00:12:35] Will:  
 [unclear: Rochambeau]. Don't ever Rochambeau with Norm. He's really good too.
@@ -590,7 +590,7 @@ on top of each other.
 I would have stayed. I don't know. No, you’re exposed.
 
 [00:12:50] Will:  
-get really cold.
+Get really cold.
 
 [00:12:50] Adam:  
 You would get really cold.
@@ -611,7 +611,7 @@ No, no,
 they're made to be the people movers. Yeah,
 
 [00:13:04] Adam:  
-yeah, yeah. Oh my god, Norm, that's incredible.
+Yeah, yeah. Oh my god, Norm, that's incredible.
 
 [00:13:04] Norm:  
 Yeah.
@@ -632,7 +632,7 @@ No, we did that with the boys a few years ago. And there is mountain biking all 
 wait
 
 [00:13:32] Will:  
-wait Adam Adam don't read the comments.
+Wait Adam Adam don't read the comments.
 
 [00:13:34] Adam:  
 I read the comments.
@@ -689,7 +689,7 @@ happy face.
 It's a hybrid three. I think. Three-year-old,
 
 [00:14:14] Will:  
-he has like a Mona Lisa. She has a Mona Lisa smile.
+He has like a Mona Lisa. She has a Mona Lisa smile.
 
 [00:14:16] Adam:  
 Yeah, totally.
@@ -701,10 +701,10 @@ Kind of the.
 That's like the Tyler Durden Hindu cow smile. Like,
 
 [00:14:22] Will:  
-oh yeah, everything's cool. Okay, so
+Oh yeah, everything's cool. Okay, so
 
 [00:14:24] Adam:  
-so we did all of those national parks, and I said this on Twitter, and I really want to say it was not pandering at all to our national park system. I have never met a group of people more enthused about their jobs than the employees of the national parks. Every gatekeeper, every ranger, every person I talked to was so awesome, so informational, so helpful, and Mount Rushmore is an architectural masterpiece - not just the carved faces, but also the mid-century modern archway you walk through with all the flags of the world and the cafeteria. It's gorgeous, just totally.
+So we did all of those national parks, and I said this on Twitter, and I really want to say it was not pandering at all to our national park system. I have never met a group of people more enthused about their jobs than the employees of the national parks. Every gatekeeper, every ranger, every person I talked to was so awesome, so informational, so helpful, and Mount Rushmore is an architectural masterpiece - not just the carved faces, but also the mid-century modern archway you walk through with all the flags of the world and the cafeteria. It's gorgeous, just totally.
 
 [00:15:01] Will:  
 I've never so I've only been on the South Road. I've only gone across 40 because I'm usually coming or going to Tennessee.
@@ -854,7 +854,7 @@ And then I flew to Toronto for a week.
 So wait, so the road trip that was 10 days right there that you talked about.
 
 [00:18:37] Adam:  
-that was 10 days, which I just described.
+That was 10 days, which I just described.
 
 [00:18:39] Norm:  
 Question: How did you guys document it?
@@ -914,13 +914,13 @@ Yeah.
 So if you, when I was in San Francisco, if you put my destination Portland in, it's completely choice paralyzes. It's working through the flow chart of different routes and trying to figure out which way is fastest. And then it has to pull down all like, there's
 
 [00:21:18] Adam:  
-yeah it's exhausting
+Yeah it's exhausting
 
 [00:21:19] Will:  
 it's not good
 
 [00:21:19] Adam:  
-yeah
+Yeah
 
 [00:21:20] Will:  
 It isn't a great experience it freezes for like five minutes
@@ -929,7 +929,7 @@ It isn't a great experience it freezes for like five minutes
 and the reason I ask if you documented it is because that trip across country that 10 day trip or however long it usually takes that is the right amount of time you see enough different things that when people used to do it in the 20th century and they shot it with film you get this amazing story
 
 [00:21:36] Adam:  
-right right
+Right right
 
 [00:21:37] Norm:  
 that you have a whole beginning middle end and it's you can't get that any other any type of other trip
@@ -962,7 +962,7 @@ The first time I drove across the country was with a friend of mine from college
 Yeah, that's yeah. So
 
 [00:23:41] Will:  
-so we ended up driving and taking turns driving and just drove straight through.
+So we ended up driving and taking turns driving and just drove straight through.
 
 [00:23:45] Adam:  
 Wow.
@@ -977,7 +977,7 @@ No.
 But I took pictures the entire way, and I took pictures with my old Nikon film camera,
 
 [00:23:53] Adam:  
-right?
+Right?
 
 [00:23:53] Will:  
 Which led to some funny things, like me waking up in the him waking up in the back seat with me hanging my head out the window and my knee on the steering wheel, doing irresponsible things, taking wide angle shots of like multiple rows of cloud banks. But there is, I guess, my point is on that on a trip of that length, you are going to see amazing things.
@@ -1004,7 +1004,7 @@ Right.
 The automobile solved this problem. It brought all sorts of new problems, but got rid of that problem. And honestly, I think because I've taken the train across the country,
 
 [00:25:07] Norm:  
-yeah,
+Yeah,
 
 [00:25:07] Adam:  
 and the most beautiful thing about taking the train across the country, and we mirrored some of the trip that I took.
@@ -1130,13 +1130,13 @@ Well, the stuff that we watched and talked about on the show basically gets you 
 Right, it gets you to where things are actually start to happen.
 
 [00:29:16] Will:  
-introduces characters, sets the stage, yada yada.
+Introduces characters, sets the stage, yada yada.
 
 [00:29:18] Adam:  
 Well, so the show only gets better all the way through the whole first season, and I. I was asking the producers at the Comic Con panel, " How, like, you guys are already used half your budget halfway through the? How are the effects getting better? Because you're lose, right? You're and
 
 [00:29:33] Will:  
-yeah,
+Yeah,
 
 [00:29:34] Adam:  
 so it's all because of the dedication of the crew. And like, I'm just going to gush about it for months because I've rarely been on a set where every single person from the painter to the showrunner was having the time of their lives and really enjoying working with each other. And there's not like four huge sound stages and giant three-story sets and spaceships and ice tunnels and all sorts of amazing stuff. Yeah, it was great.
@@ -1157,7 +1157,7 @@ We'll talk about that next week, maybe. Yeah, we'll talk about next week.
 Norm's been on an epic. Just do a tease.
 
 [00:30:20] Norm:  
-we were all of them. All of us have been traveling.
+We were all of them. All of us have been traveling.
 
 [00:30:23] Will:  
 You're gonna talk about this? I think you have the cool one, though.
@@ -1208,7 +1208,7 @@ What? What? Did you see aurora borealis?
 No,
 
 [00:30:58] Adam:  
-no.
+No.
 
 [00:30:58] Will:  
 It's the wrong time of year, right?
@@ -1301,7 +1301,7 @@ I heard Sammus at XOXO this weekend. She did a little performance during her tal
 Awesome. yeah I want to hear
 
 [00:33:07] Will:  
-okay
+Okay
 
 [00:33:07] Adam:  
 All right.

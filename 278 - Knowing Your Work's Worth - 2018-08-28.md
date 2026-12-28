@@ -533,7 +533,7 @@ Suppliers who are importing foam,
 For this purpose.
 
 [00:13:54] Bill:  
-so you can get large sheets, different thicknesses, different densities. Like we are so spoiled now.
+So you can get large sheets, different thicknesses, different densities. Like we are so spoiled now.
 
 [00:13:59] Adam:  
 Oh my gosh! Can I get a sample ring?
@@ -1007,7 +1007,7 @@ Yeah, a lot of finishing, lot of bondo in those long [unclear: chains / chins / 
 Yeah.
 
 [00:32:04] Norm:  
-yeah. You mentioned DragonCon, and by the time this podcast comes out, it will be the week of DragonCon.
+Yeah. You mentioned DragonCon, and by the time this podcast comes out, it will be the week of DragonCon.
 
 [00:32:09] Adam:  
 Are you heading there? Are you going?

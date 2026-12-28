@@ -725,7 +725,7 @@ One of the great science museums of the world, but one of my favorite things abo
 Wow! Yes, yeah, I would check that out.
 
 [00:35:54] Norm:  
-yeah. We know some people who work there. Who can get us in? Yeah, cool. Absolutely.
+Yeah. We know some people who work there. Who can get us in? Yeah, cool. Absolutely.
 
 [00:35:57] Adam:  
 Yeah, we know people.

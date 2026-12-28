@@ -461,7 +461,7 @@ yeah, unbelievable? I love this shit out of it. What's that?
 You had gone into it relatively cold.
 
 [00:12:01] Adam:  
-So we're playing around and doing some projects with Broken Nerd, a wonderful maker who I met on Twitter, and he's been doing some Black Panther cosplay props that he's 3D printing and finishing, doing great work on. Watching his videos of. Making Black Panther cosplay props is the only spoiler I allowed myself. I haven't seen a single trailer. I avoided all plot twists. I'd seen a couple of shots of Michael B. Jordan with his shirt off, because that seems to be inescapable on the web right now.
+So we're playing around and doing some projects with Broken Nerd, a wonderful maker who I met on Twitter, and he's been doing some Black Panther cosplay props that he's 3D printing and finishing, doing great work on. Watching his videos of making Black Panther cosplay props is the only spoiler I allowed myself. I haven't seen a single trailer. I avoided all plot twists. I'd seen a couple of shots of Michael B. Jordan with his shirt off, because that seems to be inescapable on the web right now.
 
 [00:12:32] Will:  
 I mean, look,
@@ -473,7 +473,7 @@ but not to anyone's. Not that anyone's complaining. And holy cow, did I love tha
 So I walked out of the theater, and it's one of like I don't often walk out of the theater and think, man, I would turn around and walk back right in and watch another showing of that. Had it not been the Friday after it opened, I would have turned right back around and gone right back into the next showing because it was exceptional.
 
 [00:12:52] Adam:  
-Angela Bassett, by the way, seems to be using some alien technology to stay looking as badass as I can possibly imagine. She's a warrior. I loved the general. I loved Shuri. Chadwick Boseman was incredible. I'd read extensively about how they worked on a dialect that wasn't any specific African country, but that really was specific to Wakanda and getting everyone to. Speak that way, and at a certain point, my wife leans over and she's like, " The accents are amazing, and they really were like super consistent."
+Angela Bassett, by the way, seems to be using some alien technology to stay looking as badass as I can possibly imagine. She's a warrior. I loved the general. I loved Shuri. Chadwick Boseman was incredible. I'd read extensively about how they worked on a dialect that wasn't any specific African country, but that really was specific to Wakanda and getting everyone to speak that way, and at a certain point, my wife leans over and she's like, " The accents are amazing, and they really were like super consistent."
 
 [00:13:22] Will:  
 Yeah, across all the characters.
@@ -659,7 +659,7 @@ it's a riff on the Batman. At the end of you know Batman Dark Knight, right? It'
 Self-actualization.
 
 [00:18:49] Norm:  
-exactly, but it's much more powerful because it's about what the person asking the question sees in the character.
+Exactly, but it's much more powerful because it's about what the person asking the question sees in the character.
 
 [00:18:56] Adam:  
 Yeah, and like I love Marvel for getting out of the way of its own movies.
@@ -680,7 +680,7 @@ Ragnarok was like a
 yeah,
 
 [00:19:09] Adam:  
-a deeply New Zealand film and its sense of humor and. Play and folly. I mean, you know, this is a movie with a bunch of jokes that don't feel at all like Hollywood style jokes, and yet they totally scan and work.
+a deeply New Zealand film and its sense of humor and play and folly. I mean, you know, this is a movie with a bunch of jokes that don't feel at all like Hollywood style jokes, and yet they totally scan and work.
 
 [00:19:23] Will:  
 I mean, if they cut across during one of the fight scenes and like Jermaine Clements over there strumming a ukulele and singing, that would have been okay. I would have been okay with that. Yeah, so I mean, I don't know what like. Look, a lot of the stuff in Black Panther, I feel like I am woefully under equipped to discuss intelligently, and I don't think we need more.
@@ -923,7 +923,7 @@ It does. It has a good weight and a good balance, but at the mold lines of the c
 Right.
 
 [00:24:58] Adam:  
-Inspired by a video I tweeted earlier this week of an incredible master engraver hand engraving incredible designs into the watch band of a Rolex, and then there's it turns out there's hundreds of hours on YouTube of people engraving stuff. I started to get really into. Carefully filing, and so I've been with mostly with hand files, restoring this handle back to looking as good as it can. And I actually think I'm going to have this plated.
+Inspired by a video I tweeted earlier this week of an incredible master engraver hand engraving incredible designs into the watch band of a Rolex, and then there's it turns out there's hundreds of hours on YouTube of people engraving stuff. I started to get really into carefully filing, and so I've been with mostly with hand files, restoring this handle back to looking as good as it can. And I actually think I'm going to have this plated.
 
 [00:25:28] Norm:  
 Ooh!
@@ -1031,7 +1031,7 @@ With your props from the 2016 live show,
 That's right.
 
 [00:31:10] Will:  
-yeah, the stuff that we scanned, yeah, we built a fake not. Not at all like this, but kind of somewhat inspired by this version of the cave.
+Yeah, the stuff that we scanned, yeah, we built a fake not. Not at all like this, but kind of somewhat inspired by this version of the cave.
 
 [00:31:17] Adam:  
 Felt somewhat familiar,

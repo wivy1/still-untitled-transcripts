@@ -53,7 +53,7 @@ And for everyone out there, Comic Con is over, so we can talk about anything.
 Oh, right.
 
 [00:01:30] Norm:  
-there's no holding back. Adam, this has been your - you've been going to Comic Con since 2008, I believe.
+There's no holding back. Adam, this has been your - you've been going to Comic Con since 2008, I believe.
 
 [00:01:39] Adam:  
 Yeah, I think this is my eighth Comic Con.
@@ -152,7 +152,7 @@ That's the thing I have with shaving my legs. You aspire to do it. Sometimes it 
 And then when you get back from Comic Con,
 
 [00:04:58] Simone:  
-yeah, yeah, yeah. It's good.
+Yeah, yeah, yeah. It's good.
 
 [00:05:00] Adam:  
 So I will say something about this Comic Con right up front that I find really exciting is having been here eight times or nine times. I can't remember. I'm noticing a significantly higher amount of diversity at Comic Con this year than in previous years, and I mean diversity in terms of attendees and diversity in terms of the cosplayers.
@@ -278,7 +278,7 @@ Yes,
 but it is - it's interesting how clothes and costumes and things like that affect you. I mean, I just feel I just have something like I can't work if I don't put on pants. Like if I'm in my pajamas all day, I'm not going to get any work done. Like I have to actually put a bra and a pant or pair of pants on, and then it's like, okay, now I'm like work, Simone. Yeah,
 
 [00:11:28] Adam:  
-yeah, absolutely.
+Yeah, absolutely.
 
 [00:11:30] Norm:  
 So, any good stories from the convention? Any good encounters?
@@ -473,13 +473,13 @@ But
 Adam, it was the second time you saw it. Now
 
 [00:18:53] Adam:  
-it was. Yeah, we got to go to the screening in San Francisco.
+It was. Yeah, we got to go to the screening in San Francisco.
 
 [00:18:56] Simone:  
 Yeah, was it better? The second time, or
 
 [00:18:59] Adam:  
-no, it was about the same. I'm not a. I don't usually watch movies more than once.
+No, it was about the same. I'm not a. I don't usually watch movies more than once.
 
 [00:19:05] Simone:  
 And especially not within, yeah, like two days.
@@ -494,10 +494,10 @@ Yeah, yeah, I think it's a better movie also.
 And it's Saturday now that we're talking. I am right after this podcast. I'm going to put on the bear suit. Oh,
 
 [00:19:35] Simone:  
-yeah,
+Yeah,
 
 [00:19:35] Norm:  
-yeah. So this is like the time travel story. It went. It went great. It went great.
+Yeah. So this is like the time travel story. It went. It went great. It went great.
 
 [00:19:41] Adam:  
 Great. We don't know how it's going to go. We don't know how long it's going to take for someone to recognize me. I'm fascinated by what's going to happen here.
@@ -680,7 +680,7 @@ You can ring the bell at any time. No, I can't. You can ring out.
 But we were so we were riding down the harbor and I was like stop because the cast of Game of Thrones were getting off one of the boats and getting into a car their car and I was like stop turn around and I don't like I very rarely get starstruck and for one like I don't let myself get starstruck because I feel that it's a little bit I'm like a little bit too proud for it so I'm always playing it cool I was so not playing it cool like I ran up to Sir Davos and was like can I please please take a photo
 
 [00:25:49] Adam:  
-well you did you got a photo
+Well you did you got a photo
 
 [00:25:50] Simone:  
 I got a photo yeah I got a great photo and he was like. And I was like, " I know you kind of want it," and he was like, " Okay." And I got a photo, and I was like, " But it was fun because I got the, like I'm not, I mean I got the full fan experience which I rarely get, and I was like, I mean like my heart was racing, and I was like, that just happened, oh my god, that just happened, so yeah, it was a good.
@@ -740,7 +740,7 @@ and then have a lottery and stuff like that? I mean, it just people pay with the
 It is, and it's the earning of the thing. It's the you know
 
 [00:29:04] Simone:  
-right. You earn it by waiting, yeah.
+Right. You earn it by waiting, yeah.
 
 [00:29:06] Norm:  
 And as big as Comic Con is, everyone's Comic Con is different. You have your Comic Con, your path through it.
@@ -794,7 +794,7 @@ It's a lot to process.
 It's a little intense. Yeah,
 
 [00:31:00] Norm:  
-you think you're gonna head back to the floor, Simone?
+You think you're gonna head back to the floor, Simone?
 
 [00:31:03] Simone:  
 I'm not sure, but I really want to see your incognito, so I'm again gonna hide. Yeah,
@@ -806,13 +806,13 @@ excellent.
 Yeah, And look at you, yeah, I’ll keep my distance.
 
 [00:31:09] Norm:  
-that is a essential part of the tested Comic Con experience. How to follow Adam without being conspicuous.
+That is a essential part of the tested Comic Con experience. How to follow Adam without being conspicuous.
 
 [00:31:18] Adam:  
 I will be seven feet tall, so that's gonna be
 
 [00:31:21] Simone:  
-yeah, make it easier
+Yeah, make it easier
 
 [00:31:22] Adam:  
 So it’s gonna be easier to see me. Amazingly, the other night at w00tstock, I was talking to a I was talking to this woman, and she said, " What is your costume?" And I said, " It's a seven foot tall bear." And she was like, " Wait, really? You know, because I'm a professional puppeteer." She turned out to know Rick and Rod. She knew those guys. She does this stuff for a living. She was working on a bear costume currently, and on the side, she's a specialist in Regency era clothing.
@@ -845,7 +845,7 @@ Regency era. It's going to be a Regency era furry. No, it's there is specificall
 but it's No, having no idea is good enough reason. Just so you want to do it
 
 [00:33:04] Adam:  
-exactly. Do you have any ideas, Simone, of what kind of costume you might be interested in wearing?
+Exactly. Do you have any ideas, Simone, of what kind of costume you might be interested in wearing?
 
 [00:33:10] Simone:  
 I would love next year or Comic Con New York. I would love to have a full-on astronaut costume.
@@ -866,7 +866,7 @@ We'll get that. we’ll get started on that.
 We can make that happen.
 
 [00:33:26] Norm:  
-yes! All right. Well, hope everyone's been out there has been enjoying our Comic Con coverage. We gotta get ready for an incognito.
+Yes! All right. Well, hope everyone's been out there has been enjoying our Comic Con coverage. We gotta get ready for an incognito.
 
 [00:33:34] Adam:  
 Norm, I can tell you're a little tired.
@@ -893,7 +893,7 @@ Thank you, guys.
 Yeah, All right, we’ll see you next week.
 
 [00:33:46] Simone:  
-thank you.
+Thank you.
 
 [00:33:46] Unknown:  
 Bye-bye.

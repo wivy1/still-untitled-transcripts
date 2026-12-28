@@ -224,7 +224,7 @@ that's a simple stunt thing. Of course, they had to do that.
 Right, right, In.
 
 [00:08:23] Adam:  
-right.
+Right.
 
 [00:08:23] Kishore:  
 In the film, it goes by pretty quick.

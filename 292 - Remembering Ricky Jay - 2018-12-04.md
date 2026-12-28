@@ -131,7 +131,7 @@ oh well yeah I mean of course not of course it's a partnership you know I back w
 Wow.
 
 [00:03:35] Adam:  
-so that wasn't that bad they were they didn't walk until they were 16 months that was the best like you having them stay put it's incredible this is the joke I made to Kishore the moment they can walk it's like the Cambrian explosion and all hell breaks loose
+So that wasn't that bad they were they didn't walk until they were 16 months that was the best like you having them stay put it's incredible this is the joke I made to Kishore the moment they can walk it's like the Cambrian explosion and all hell breaks loose
 
 [00:03:51] Jeremy:  
 have you guys decided who is going to hold the rules and lay down the law in your household yet

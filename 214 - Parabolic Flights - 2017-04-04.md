@@ -641,7 +641,7 @@ Awesome. Well, we can't wait for you to get back, and I mean, you're we're all o
 Yeah.
 
 [00:30:50] Adam:  
-yes,
+Yes,
 
 [00:30:50] Norm:  
 we feel your proximity

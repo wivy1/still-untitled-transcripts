@@ -803,7 +803,7 @@ There's no real studio scale because they're CG, but They're calling them studio
 So they're like five feet long?
 
 [00:21:19] Norm:  
-yeah four or five feet long wow they're beautiful and
+Yeah four or five feet long wow they're beautiful and
 
 [00:21:23] Adam:  
 really hard to make those dimensionally stable as products

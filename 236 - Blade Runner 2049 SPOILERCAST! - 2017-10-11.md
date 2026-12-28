@@ -275,7 +275,7 @@ He built the mask off of my head, so when I open my mouth,
 that is too cool.
 
 [00:06:41] Adam:  
-Yeah, it's totally incredible. So I put on just that mask and like a black jacket and black shirt and wandered the con for an hour. No one found me. No one discovered me. Now, when I say no one, I no fans, right? I bought a whole bunch of I bought like a lion's a king's ransom of Jason Freeny figures, and. Each time I use the credit card, the vendors all know each other, so they all sort of knew that I was moving around, but they were keeping it quiet. Nobody was like,
+Yeah, it's totally incredible. So I put on just that mask and like a black jacket and black shirt and wandered the con for an hour. No one found me. No one discovered me. Now, when I say no one, I no fans, right? I bought a whole bunch of I bought like a lion's a king's ransom of Jason Freeny figures, and each time I use the credit card, the vendors all know each other, so they all sort of knew that I was moving around, but they were keeping it quiet. Nobody was like,
 
 [00:06:41] Unknown speaker (Adam or Will):  
 [unclear: "Hey, are you Adam?" / "Hey," - "That’s really cool" - "Adam"].
@@ -446,7 +446,7 @@ So I have three tips for those people who do that. Yeah,
 Because you’ve been on both sides.
 
 [00:10:53] Norm:  
-Yeah, if you're there and you want a photo, some I know the. Feeling is if you don't get the photo, you're going to have a missed opportunity, and you know you're going to miss.
+Yeah, if you're there and you want a photo, some I know the feeling is if you don't get the photo, you're going to have a missed opportunity, and you know you're going to miss.
 
 [00:11:01] Adam:  
 Because I totally understand that.
@@ -1337,7 +1337,7 @@ Well, and when you're talking about that, yeah, that's where Harrison Ford's per
 Oh my God,
 
 [00:38:03] Adam:  
-gets better and better each time I've seen it. And I was watching him getting chills as I described this, but I was watching it the third time, and I was watching him go, and I was like, right, that's what you get when you have a movie star of this caliber. He comes in and just layers and layers and layers of wonderful storytelling on his face of the. Narrative with just the way he's moving his eyes and his head and his body.
+gets better and better each time I've seen it. And I was watching him getting chills as I described this, but I was watching it the third time, and I was watching him go, and I was like, right, that's what you get when you have a movie star of this caliber. He comes in and just layers and layers and layers of wonderful storytelling on his face of the narrative with just the way he's moving his eyes and his head and his body.
 
 [00:38:25] Norm:  
 It’s got to be his face. It’s not with his wardrobe. Not with that t-shirt.
@@ -1625,7 +1625,7 @@ Yeah, and Deakins has no single look because it's masterful in service of a dire
 as well. I loved that Vegas looked this. The set design looked a lot like the pleasure area from AI. Like it had those large statues and right, like it's very evocative.
 
 [00:47:54] Adam:  
-right. Like it's a great thing to drag out, and apparently Deakins was super inspired by shots from an Australian dust storm that had happened a few years back. And when you see, I'm still kind of mystified by how they filmed some of that. I can only imagine it was on an absolutely gargantuan soundstage with some digital replacement of some distant objects. But I also know that Gosling said he had to learn while shooting this film to go to the set a couple of hours before he was needed to get used to the sets because he would step onto a set, it would be so overwhelming. It would throw off his ability to get into character.
+Right. Like it's a great thing to drag out, and apparently Deakins was super inspired by shots from an Australian dust storm that had happened a few years back. And when you see, I'm still kind of mystified by how they filmed some of that. I can only imagine it was on an absolutely gargantuan soundstage with some digital replacement of some distant objects. But I also know that Gosling said he had to learn while shooting this film to go to the set a couple of hours before he was needed to get used to the sets because he would step onto a set, it would be so overwhelming. It would throw off his ability to get into character.
 
 [00:48:31] Will:  
 Well, so I saw a screening that Jared Leto was interviewed after, and he said that a shocking amount of the stuff that they worked on was actual practical sets. So I, I nobody asked him, I didn't get to talk to him afterwards, but I think he meant since he was mostly in that office set. Yeah,
@@ -1700,7 +1700,7 @@ I thought
 I was you know 100% positive she was the kid or a kid.
 
 [00:50:50] Adam:  
-oh really
+Oh really
 
 [00:50:50] Will:  
 the moment I saw her
@@ -2318,7 +2318,7 @@ did people just not show up on Sunday
 They show up any [unclear speaker: Norm or Adam] day.
 
 [01:09:20] Will:  
-really
+Really
 
 [01:09:20] Adam:  
 word of mouth wasn't as strong as they were hoping and it seems like the deep Blade Runner fan base was smaller than anticipated or the knockdown effects of how fervid that fan base might be because the film itself is truly excellent and I wanted it to make a shit ton of money if only because I want more films like this I want more companies with the bravery of Alcon to put together the partnership to give Denis all the resources to make a film this great

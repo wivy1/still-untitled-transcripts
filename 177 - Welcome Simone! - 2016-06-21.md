@@ -17,7 +17,7 @@ I'm Simone, and yet I am Simone.
 You are. Hey,
 
 [00:01:00] Norm:  
-hello everyone.
+Hello everyone.
 
 [00:01:01] Adam:  
 Hello everybody.
@@ -77,7 +77,7 @@ Like Y-Schwa-T-C-H. Schwa is the verbal sound of, like, "the," "uh." It's that k
 Yes, that's a little bit of linguistics. Yes,
 
 [00:01:57] Simone:  
-yes. My name is.
+Yes. My name is.
 
 [00:02:00] Adam:  
 Yuch.
@@ -179,7 +179,7 @@ but then you also [unclear: were in / weren’t].
 Speaking of small makerspaces,
 
 [00:03:06] Norm:  
-right?
+Right?
 
 [00:03:06] Simone:  
 It was a very. I actually didn't build that much on the houseboat. I had a workshop.
@@ -197,7 +197,7 @@ I have been getting since on Twitter. I've been asking people to share pictures 
 It's end to end. I mean, and it's. I mean, we often talk about makers, kind of grouped by where they make,
 
 [00:03:39] Adam:  
-right?
+Right?
 
 [00:03:39] Norm:  
 Right, and the type, and their workshop is their philosophy, and it's beautiful. A lot of those workspaces.
@@ -230,13 +230,13 @@ Right, right, and most of it otherwise would be storage, but you don't want to h
 No,
 
 [00:04:45] Norm:  
-yeah, and everything's on wheels.
+Yeah, and everything's on wheels.
 
 [00:04:47] Simone:  
 And it’s also the more space you have, the more junk you're going to store. Like there is, I mean, okay, yeah, you have a lot of
 
 [00:04:52] Adam:  
-no, totally,
+No, totally,
 
 [00:04:53] Norm:  
 but like one person's junk.
@@ -311,7 +311,7 @@ Yeah, I would. Yeah, so whenever somebody's trolling on my YouTube channel or on
 Wow, that's awesome. That's like getting a cat. To do your responding for you.
 
 [00:09:09] Simone:  
-right, yeah, yeah, yeah. Maybe you should get a cat assistant
+Right, yeah, yeah, yeah. Maybe you should get a cat assistant
 
 [00:09:12] Adam:  
 because they care very much what other people think. Cats are such dicks,
@@ -326,7 +326,7 @@ So sorry, I'm a dog person.
 They are though, but they're not. They're not afraid to show it either. They're open dicks, like
 
 [00:09:27] Adam:  
-yeah, no, they're totally unabashed about it. Yeah, they're like, yeah, thanks for petting me. Have you seen my asshole? Yeah.
+Yeah, no, they're totally unabashed about it. Yeah, they're like, yeah, thanks for petting me. Have you seen my asshole? Yeah.
 
 [00:09:35] Simone:  
 Let me give you a close up look of my asshole.
@@ -362,7 +362,7 @@ Ah, Cancun. Yeah. Okay.
 Okay. Ninth Mission and 19th. Yeah. Yeah. It was a glorious experience. Good reunion of me and my burrito friend.
 
 [00:10:23] Adam:  
-I am a fan of. I'm particularly a fan of. El Farolito.
+I am a fan of. I'm particularly a fan of El Farolito.
 
 [00:10:27] Norm:  
 I know. Did you have to think about that? Because we gave it away earlier.
@@ -428,7 +428,7 @@ I guess I'm a salsa connoisseur.
 Yeah, I haven't really gotten into that. I just I don't know. I think it's a lot about what vegetarian options they have,
 
 [00:11:35] Norm:  
-right?
+Right?
 
 [00:11:35] Simone:  
 Right. Because otherwise, sometimes it's just like rice and beans.
@@ -467,7 +467,7 @@ Oh, I have had food there. It was very fancy,
 It's unbelievably great.
 
 [00:12:18] Simone:  
-yeah, but it was so good.
+Yeah, but it was so good.
 
 [00:12:19] Norm:  
 What's in vegan sushi?
@@ -494,7 +494,7 @@ I love Adam that you are talking about sushi in the same way as you talk about c
 textural art, it's always absolutely. And Shizen is like you could serve it to full meat eaters, and it would be like 15 minutes before they realized something was like, " What's going? Wait a minute! Wait,
 
 [00:13:06] Simone:  
-yeah."
+Yeah."
 
 [00:13:07] Adam:  
 So they do like tempura fried rolls and all sorts of like spicy and it's phenomenal. Okay.
@@ -512,7 +512,7 @@ I was very dubious, and now we order from there almost once a week.
 Wow,
 
 [00:13:18] Adam:  
-yep, amazing.
+Yep, amazing.
 
 [00:13:20] Simone:  
 So on this episode, sushi and burritos.
@@ -545,7 +545,7 @@ or not the Late Show.
 The Late Show. It's yeah. So I just moved to San Francisco. I came here like the day before yesterday, and I flew from Stockholm to L. A. Where I was at an internal YouTube conference, and then I was in Vancouver to pick up my visa because you can't pick up your U. S. Visa in the states because why make it easy? And then I flew to New York. To be on the Late Show,
 
 [00:14:13] Norm:  
-wow!
+Wow!
 
 [00:14:13] Simone:  
 Yeah, it was. very weird.
@@ -614,7 +614,7 @@ It just failed in the wrong way, and that's like the shittiest robot is the one 
 Yeah,
 
 [00:16:46] Simone:  
-it's not just on you. And I mean, it's his responsibility as well. So you can just kind of be like, okay, you're in good hands.
+It's not just on you. And I mean, it's his responsibility as well. So you can just kind of be like, okay, you're in good hands.
 
 [00:16:51] Norm:  
 Yeah. Was it live? You got one take, and that was it.
@@ -725,7 +725,7 @@ Well, and I found it the first time I did David Letterman. I it felt in the end 
 But is it slowing down for you now? Like when you're on stage,
 
 [00:21:40] Adam:  
-it does. It is slow. It does, and yet there are still times when I lose my train of thought. That happens in the middle of a question. I tend to I can tend to ramble, and if I'm rambling and I start to get self conscious about it, I'll just go. I may be rambling, and that's like one of the mechanisms in which I you know transparency is my.
+It does. It is slow. It does, and yet there are still times when I lose my train of thought. That happens in the middle of a question. I tend to I can tend to ramble, and if I'm rambling and I start to get self conscious about it, I'll just go. I may be rambling, and that's like one of the mechanisms in which I you know transparency is my.
 
 [00:22:00] Norm:  
 Your brain is very malleable, and I think it trains itself over time. I don't know if I've mentioned this, but when chatting with people on camera, I found that I have no track of time. You know how long things have gone, but at around exactly the six minute. Mark, the person's name comes back to me, and I know that's the six-minute mark. And I know I have two more questions, and that's it to get to around eight minutes.
@@ -761,7 +761,7 @@ mechanisms,
 those mechanisms, and
 
 [00:23:21] Norm:  
-oh, this is going to be fun.
+Oh, this is going to be fun.
 
 [00:23:22] Adam:  
 Yeah,
@@ -797,7 +797,7 @@ Like you can’t recover from it.
 Right. That's binary. That's like ridiculous. Like that's a wow, I really screwed up. Like
 
 [00:25:05] Norm:  
-it's binary. Like that - that's the end of the road of something.
+It's binary. Like that - that's the end of the road of something.
 
 [00:25:08] Adam:  
 Right. I burned a bridge. There's small F failure, which is like I cut that chair leg too small, and now I have to make it a third time. Right. And the thing is, is that on that level, when you make something. Even when you set out to make one of your shitty robots, what you end up with is never what you originally set out to make.
@@ -836,13 +836,13 @@ And that's good. And that's okay.
 I think so. I think and often it. I mean, often things fall out better than, Sometimes worse than you planned, or that you would have planned, but sometimes better. I mean, I could never have planned this happening because I wouldn't really have thought of it as a possibility,
 
 [00:27:23] Adam:  
-right?
+Right?
 
 [00:27:23] Simone:  
 Like, I would never have thought that I could make a living off of building useless robots because how,
 
 [00:27:28] Adam:  
-right?
+Right?
 
 [00:27:28] Simone:  
 How do you even do that? I have no idea.
@@ -854,7 +854,7 @@ Where's the business model for that?
 Yeah, where's the business model? And I still ask myself that, but
 
 [00:27:35] Adam:  
-we all are.
+We all are.
 
 [00:27:36] Simone:  
 But still, it's yeah, it's really. I think you're if you have a plan, you're excluding a lot of amazing opportunities.
@@ -863,7 +863,7 @@ But still, it's yeah, it's really. I think you're if you have a plan, you're exc
 Well, if you have a plan that you're rigidly adhering to,
 
 [00:27:46] Simone:  
-right? Yeah,
+Right? Yeah,
 
 [00:27:47] Adam:  
 in the lieu of data that's coming in, there's a quote that came about at this year's TED, which I had not heard before, which is what's required for something great to happen is an excellent plan and not quite enough time.
@@ -917,7 +917,7 @@ healthy
 within his Norwegian community, right?
 
 [00:29:08] Simone:  
-right? Right. Right.
+Right? Right. Right.
 
 [00:29:08] Adam:  
 And apparently went back and visited Norway in his middle age, so this would be the 1940s or '50s. And apparently, discovered at that point he was like speaking Norwegian because he grew up speaking Norwegian, and he's like going around Norway speaking to everybody like what he remembers from when he was 10 years old, and he's very proud that he can speak the language. It turns out a day and a half in that actually he speaks Swedish.

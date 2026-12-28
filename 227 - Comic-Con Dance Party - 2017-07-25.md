@@ -350,7 +350,7 @@ Yes. No, he really is.
 Like it's a little bullying, but in a very sweet way.
 
 [00:09:05] Adam:  
-He wants to dance, and he doesn't want to. Buck around and all he just would so like that. He has always been throwing the party at Concon for his friends, so that they can have a place to go dancing when all the other parties were burnt.
+He wants to dance, and he doesn't want to buck around and all he just would so like that. He has always been throwing the party at Concon for his friends, so that they can have a place to go dancing when all the other parties were burnt.
 
 [00:09:16] Danica:  
 Yeah,
@@ -1352,7 +1352,7 @@ Yeah, Dunkirk, and we definitely need to see it in theater.
 Yeah.
 
 [00:39:29] Danica:  
-yes. I want the big IMAX.
+Yes. I want the big IMAX.
 
 [00:39:30] Adam:  
 You want the seats vibrating with the sound.

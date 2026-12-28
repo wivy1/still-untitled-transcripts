@@ -104,7 +104,7 @@ Turns out a five-year-old movie can still be good. Norm,
 shocking.
 
 [00:01:51] Adam:  
-I also watched at your recommendation. I watched Ant Man and Wasp, which I hadn't gotten around to, and. Shockingly, everyone's right. Those are both delightful,
+I also watched at your recommendation. I watched Ant Man and Wasp, which I hadn't gotten around to, and shockingly, everyone's right. Those are both delightful,
 
 [00:02:02] Will:  
 Wonderful movies.
@@ -155,7 +155,7 @@ I didn't realize it was a spread spectrum like that.
 Yeah, yeah. They put it on a Venn diagram.
 
 [00:02:32] Adam:  
-Good movies, good villains, lovely tech, really fun physical comedy, and I love specifically those two movies have an irreverence to the screenwriting humor that I find very enjoyable. Characters are constantly not; they're not quite breaking the fourth wall, but they're breaking the fourth wall of conversational etiquette by commenting in meta ways upon the. Actual conversation,
+Good movies, good villains, lovely tech, really fun physical comedy, and I love specifically those two movies have an irreverence to the screenwriting humor that I find very enjoyable. Characters are constantly not; they're not quite breaking the fourth wall, but they're breaking the fourth wall of conversational etiquette by commenting in meta ways upon the actual conversation,
 
 [00:02:57] Norm:  
 and it's nice sidestep from the seriousness of all the other Marvel films that surround it, from Civil War to Infinity War, Ant Man participating in Civil War, and they address the fact. I mean, they make it a plot point. Why wasn't the Wasp involved,
@@ -470,7 +470,7 @@ It feels a little bit like that. Kind of Tarantino knockoff in that if you're go
 Albino Alligator?
 
 [00:10:52] Will:  
-yeah,
+Yeah,
 
 [00:10:53] Norm:  
 that with mysterious characters that come together, where the spaces are important, and that you have these title cards in between the scenes, just like Hateful Eight. Jeff Bridges is in it.
@@ -545,7 +545,7 @@ I believe. I but before we bury the lead, I was I had other segues planned in. Y
 Do you see a Star is Born yet?
 
 [00:12:40] Norm:  
-And then the Star is Born. No segue there. That one highly recommended if you have a chance to watch that in some type of Dolby Atmos. That song Shallow is incredible. I think Lady Gaga is going to. Get her egot at some point, real soon.
+And then the Star is Born. No segue there. That one highly recommended if you have a chance to watch that in some type of Dolby Atmos. That song Shallow is incredible. I think Lady Gaga is going to get her egot at some point, real soon.
 
 [00:12:52] Adam:  
 I think the articles about how they mixed a Star is Born, how they did all the vocals on site at places like Glastonbury Music Festival and Coachella, and yet didn't let the audience hear the audio. So they got
@@ -911,7 +911,7 @@ Claire Foy as Janet Armstrong,
 an amazing, amazing supporting cast.
 
 [00:21:02] Norm:  
-Yeah, I mean, as we've seen with a lot of. Space films, and there aren't a lot of films. There are a lot of films, but aren't a lot of them stand out. Apollo 13, of course, is probably the high bar still. I would say
+Yeah, I mean, as we've seen with a lot of space films, and there aren't a lot of films. There are a lot of films, but aren't a lot of them stand out. Apollo 13, of course, is probably the high bar still. I would say
 
 [00:21:13] Adam:  
 I totally agree. Yeah,
@@ -923,7 +923,7 @@ for Apollo era,
 For real life stuff?
 
 [00:21:15] Norm:  
-yes, real real life space films.
+Yes, real real life space films.
 
 [00:21:19] Will:  
 I think I'd probably put right stuff up there above.
@@ -1163,7 +1163,7 @@ Yeah.
 Okay. Are we into spoiler territory? I guess now, or do we want to talk about suits and stuff for a little bit?
 
 [00:27:31] Adam:  
-absolutely? Look, everyone knows how the story turns out.
+Absolutely? Look, everyone knows how the story turns out.
 
 [00:27:34] Unknown speaker (Will or Norm):  
 They make it.

@@ -95,7 +95,7 @@ Right, right, right.
 Yeah, and it's not only reflective of the people who've come and gone in history, but also the all the tools have changed. You can say things 10 years ago were mostly not made with, you know, the CNC machines we have now and laser cutters and the rapid prototyping machines.
 
 [00:04:11] Ian:  
-so kind of riffing off that idea of bringing the photo. The photo is neat, but what if you sort of carried a number of small, very strange parts?
+So kind of riffing off that idea of bringing the photo. The photo is neat, but what if you sort of carried a number of small, very strange parts?
 
 [00:04:11] Norm:  
 Yep.
@@ -236,7 +236,7 @@ And then there’s a task that’s got to leave like you know three months ago.
 Oh.
 
 [00:07:42] Will:  
-right. There's a podcast about that actually, Norm. You know,
+Right. There's a podcast about that actually, Norm. You know,
 
 [00:07:44] Norm:  
 yeah, shipping. Yeah, for shipping. They have actually a great art book they had there of sketches because to get to that stage, it's dozens and dozens of different mechanical sketches.
@@ -311,7 +311,7 @@ Yeah, big pinball convention, Dixon.
 Yeah.
 
 [00:11:23] Adam:  
-Years and years ago, I did a lot of sculpture with piano mechanics, the mechanics from pianos, and I still I have a few left over from those days. But the very first one I was given was by Bösendorfer piano, gave me the mechanics of this little little piano to make a sculpture for them out of, and the first thing I did with this, I cut the end and I made a mechanic of a single hammer assembly and how it works. It's in the cabinet over there. Yeah, we'll take some pictures of it. But it's exactly the same thing. It's like when you actually see how a piano key works, and you can't believe that this amazing music comes out of such a simple arrangement of. Dowels and felt and wooden chunks.
+Years and years ago, I did a lot of sculpture with piano mechanics, the mechanics from pianos, and I still I have a few left over from those days. But the very first one I was given was by Bösendorfer piano, gave me the mechanics of this little little piano to make a sculpture for them out of, and the first thing I did with this, I cut the end and I made a mechanic of a single hammer assembly and how it works. It's in the cabinet over there. Yeah, we'll take some pictures of it. But it's exactly the same thing. It's like when you actually see how a piano key works, and you can't believe that this amazing music comes out of such a simple arrangement of dowels and felt and wooden chunks.
 
 [00:12:05] Will:  
 There was. I was going to say this year in the dark room, they had a baby grand piano that was, I think it was all acrylic, it was transparent, and they it wasn't an actual baby grand piano though it was a synth hooked up to a bunch of arduinos and light controllers that were firing a string worth of lights on each note that you played. So when somebody sat down and actually played, it was this dancing light sculpture that was happening inside a piano. It was absolutely gorgeous.

@@ -68,13 +68,13 @@ and I'm Norm. It's nice to be back.
 Um,
 
 [00:01:31] Adam:  
-it is really nice to be back.
+It is really nice to be back.
 
 [00:01:32] Will:  
 It is good to be back. Yeah, I mean, those other people were okay, I guess, but
 
 [00:01:37] Norm:  
-um,
+Um,
 
 [00:01:38] Adam:  
 So I, uh, yes, I just got back. Look, we're this is somewhat time shifted, as many of our podcasts tend to be.
@@ -92,7 +92,7 @@ Nokia,
 at the Lowe's, the big one,
 
 [00:02:11] Adam:  
-yeah,
+Yeah,
 
 [00:02:11] Norm:  
 the one where the Oscars are.
@@ -185,7 +185,7 @@ A special variety show, variety special. Yeah,
 this is literally like the Simpsons joke,
 
 [00:05:33] Adam:  
-right?
+Right?
 
 [00:05:33] Will:  
 Where they're like, where the Simpsons won best new rap artist for their vocal, you know, the behind like that's insane.
@@ -215,7 +215,7 @@ Why are they in the same category?
 Why this is the this is television category.
 
 [00:05:54] Will:  
-okay okay awards
+Okay okay awards
 
 [00:05:56] Norm:  
 119 categories they couldn’t add anymore.
@@ -227,7 +227,7 @@ Our structured reality program included, as far as I can tell, among the six ent
 Yeah,
 
 [00:06:04] Will:  
-yeah.
+Yeah.
 
 [00:06:05] Adam:  
 We've got a thing where there's like 19 different makeup. And this is a I've bellyached about this every year. There's you know umpteen makeup categories, which there should be because there's lots of different kinds of makeup. And two reality program categories.
@@ -440,7 +440,7 @@ Like I, I used to be kind of okay. I used to think seals were really cute and ha
 And then the polar bears just camp the seal holes in the ice,
 
 [00:11:39] Will:  
-right? Well, and that's circle of life.
+Right? Well, and that's circle of life.
 
 [00:11:40] Adam:  
 And if you read about the Shackleton expedition, you learn about the leopard seal, which is about one of the scariest things you could imagine. It's a seal with bunch of razor sharp teeth, and they're super aggressive.
@@ -467,7 +467,7 @@ You eat seal?
 You eat a little bit of seal blubber, a little bit of narwhal skin.
 
 [00:12:05] Will:  
-you ate hold on,
+You ate hold on,
 
 [00:12:06] Norm:  
 Narwhals, are a real thing that people hunt.
@@ -494,7 +494,7 @@ It's actually a modified tooth.
 Actually,
 
 [00:12:16] Norm:  
-we went to towns where the people there. It was narwhal hunting season, so they were out on their boats and they with spears, going to hunt narwhal.
+We went to towns where the people there. It was narwhal hunting season, so they were out on their boats and they with spears, going to hunt narwhal.
 
 [00:12:26] Adam:  
 No way!
@@ -536,7 +536,7 @@ Rubbery.
 Yeah. Was the flavor is
 
 [00:12:48] Norm:  
-no flavor?
+No flavor?
 
 [00:12:48] Will:  
 No flavor. Just something's—
@@ -578,7 +578,7 @@ Yeah.
 Wow,
 
 [00:14:35] Adam:  
-it's that big, and it's that like, and they would have challenges with each other as to who can spot a human settlement, and they would go hours and hours and hours and hours in a plane, not seeing any sign of human habitation.
+It's that big, and it's that like, and they would have challenges with each other as to who can spot a human settlement, and they would go hours and hours and hours and hours in a plane, not seeing any sign of human habitation.
 
 [00:14:46] Will:  
 I have to imagine, like I've been to Alaska before, but the more settled, like Anchorage and parts south, right?
@@ -605,7 +605,7 @@ Yeah, right. But you're talking about places where you can walk for weeks.
 You could absolutely walk for weeks and not see another person. Also,
 
 [00:15:43] Adam:  
-was the ship going all night long every time you were going to get to the next place?
+Was the ship going all night long every time you were going to get to the next place?
 
 [00:15:47] Norm:  
 Yeah, at night, and we were very lucky. It wasn't. It wasn't the sea was very calm for most of the way.
@@ -629,7 +629,7 @@ Yeah, motion. Your motion sickness, I would see.
 But it was also it was an icebreaker,
 
 [00:16:02] Adam:  
-right?
+Right?
 
 [00:16:03] Norm:  
 So you would. I mean, coming from California, when the ship would rock and it would feel like an earthquake, and I got desensitized. To running over ice.
@@ -662,7 +662,7 @@ and behind you is the crack.
 No way
 
 [00:16:29] Will:  
-wow. That's amazing.
+Wow. That's amazing.
 
 [00:16:29] Norm:  
 You're just going through ice.
@@ -752,7 +752,7 @@ And so it was just like I imagined myself living on a starship.
 So you had away missions. You had
 
 [00:17:48] Norm:  
-yeah day trips out going on these Zodiac boats.
+Yeah day trips out going on these Zodiac boats.
 
 [00:17:50] Will:  
 Get to go on the bridge.
@@ -857,7 +857,7 @@ No, no, we had shower and bathroom. It.
 Was Joey sponge bathing?
 
 [00:19:08] Norm:  
-no, no sponging. There was no sponging.
+No, no sponging. There was no sponging.
 
 [00:19:10] Will:  
 Did you? Did
@@ -893,7 +893,7 @@ that's really cool.
 And they were so happy. They threw a disco party for us in the gym the last night because they said they would never have this type of experience again. We traded them whiskey because they weren't allowed to drink. For access, and it was
 
 [00:19:57] Will:  
-nice.
+Nice.
 
 [00:19:57] Norm:  
 That was the best part.
@@ -974,7 +974,7 @@ Chris always the tough hiking.
 Of course, he was up every morning, super early, the tough hiking group, and like everyone wanted. And then at some point let's just go on the tough hiking group with him. And
 
 [00:21:41] Will:  
-how was it?
+How was it?
 
 [00:21:41] Norm:  
 It was nice to walk up, hike in the snow, and literally walk in the footsteps of an astronaut.
@@ -1016,7 +1016,7 @@ negative two Fahrenheit would freeze.
 Yeah, no, it's negative two because it’s salt water.
 
 [00:22:25] Will:  
-zero is salt water freezes.
+Zero is salt water freezes.
 
 [00:22:26] Norm:  
 Exactly. So, bunch of people the last couple days took off their clothes and jumped into.
@@ -1028,7 +1028,7 @@ Joey jumping naked?
 No,
 
 [00:22:34] Will:  
-okay,
+Okay,
 
 [00:22:34] Norm:  
 swim trunks.
@@ -1046,7 +1046,7 @@ the world's not ready.
 I would not put that past Fameli. If everybody's doing it, He's game.
 
 [00:22:43] Norm:  
-it looks painful. Bodies go numb in seconds.
+It looks painful. Bodies go numb in seconds.
 
 [00:22:47] Adam:  
 Oh yeah.
@@ -1118,7 +1118,7 @@ Wow.
 Allocated a day, so I would only use that in case of emergencies. I sent one, two daily emails back home, and at the end of the day, and I had to make explicit instructions. Do not reply to this email,
 
 [00:24:07] Adam:  
-right?
+Right?
 
 [00:24:07] Norm:  
 Because if you reply, you include the email.
@@ -1136,7 +1136,7 @@ Yeah.
 Write a new email and keep it text. And at the end of the day, I would look and say, " Okay, I have 112k left. I'm going to Photoshop, take one of the photos,
 
 [00:24:19] Adam:  
-yeah,
+Yeah,
 
 [00:24:19] Norm:  
 compress it down to 80k, and send one photo home every day.
@@ -1208,7 +1208,7 @@ Yeah.
 18 days, yeah. Of course, like the moment you get back to like the last day, resolute. There was a ho loosely you could loosely call it a hotel, but they had Wi-Fi, and then the we're like people were saying, " No, we're not going to sign on. I'm wait till I get back to Canada, back to get to Ottawa. The moment we got there and saw the Wi-Fi. Everyone, all 100 people from the ship, heads on their iPads and their Wi-Fi, and I looked at my messages and 3,000 emails. Just
 
 [00:26:16] Adam:  
-oh my gosh,
+Oh my gosh,
 
 [00:26:17] Will:  
 not good. That's not what you want.

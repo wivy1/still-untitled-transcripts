@@ -20,7 +20,7 @@ We're back again. We promise. We promise you'll be on soon. And guess what?
 Wow,
 
 [00:00:35] Norm:  
-we’re on this week again.
+We’re on this week again.
 
 [00:00:36] Adam:  
 Bang!
@@ -311,7 +311,7 @@ right, no We think that we're liberal until we really read a worldview that's ra
 Yeah,
 
 [00:07:39] Norm:  
-yes,
+Yes,
 
 [00:07:40] Adam:  
 and he talks about the body, the black body. He talks about that control, that societal, that threat, and it's super intense to really internalize that, or to try internalize that and see what it's like from that point of view.
@@ -368,7 +368,7 @@ You guys are both going to be on stage this week at Comic Con for
 w00tstock, we are, yes,
 
 [00:09:11] Adam:  
-yes.
+Yes.
 
 [00:09:12] Norm:  
 Are you in w00tstock as well?
@@ -428,7 +428,7 @@ we had a lot of mutual friends in common. But there was a time I didn't know him
 Yeah,
 
 [00:10:01] Adam:  
-he's one of very few super people with notoriety writing deeply, honestly about that stuff, and I find it really powerful when he does.
+He's one of very few super people with notoriety writing deeply, honestly about that stuff, and I find it really powerful when he does.
 
 [00:10:10] Rebecca:  
 Yeah, I met him for the first time at the last w00tstock that we did, and he wore crocheted underpants.
@@ -440,7 +440,7 @@ All right.
 So yeah,
 
 [00:10:20] Adam:  
-it can be a little itchy.
+It can be a little itchy.
 
 [00:10:21] Rebecca:  
 Yeah, I mean, I don't, I didn't ask. We're not that close.
@@ -536,7 +536,7 @@ Is that the first time you met LeVar Burton?
 Yeah, and he
 
 [00:12:24] Adam:  
-he's a sweetheart.
+He's a sweetheart.
 
 [00:12:25] Rebecca:  
 He was awesome.  He was so nice.
@@ -599,7 +599,7 @@ Oh, wonderful!
 I’m sure, I'll bet
 
 [00:13:13] Rebecca:  
-also a great pickup line.
+Also a great pickup line.
 
 [00:13:17] Adam:  
 Oh. It's more like a taquito than a burrito, but.
@@ -647,7 +647,7 @@ No, I missed it. Stupid brother got married.
 Oh,
 
 [00:13:57] Rebecca:  
-yeah.
+Yeah.
 
 [00:13:59] Norm:  
 But you've heard this story, Rebecca, from the other Adam about we wanted to go to Aaron Douglas's party.
@@ -761,7 +761,7 @@ Comic Con, that's your chance. Tell me.
 Oh yeah,
 
 [00:17:14] Adam:  
-yeah, he'll be there.
+Yeah, he'll be there.
 
 [00:17:15] Rebecca:  
 Okay, all right, yeah. The one person I really wanted to meet at Comic Con, and this is a person that I've been trying to meet for the past 10 years, probably of my con-going life, is H. Jon Benjamin.
@@ -794,7 +794,7 @@ I am in love with Jon Benjamin.
 He’s in Master of None, Also,
 
 [00:18:01] Rebecca:  
-yes, he is.
+Yes, he is.
 
 [00:18:02] Norm:  
 he plays the co-actor when Aziz has that gig.
@@ -848,7 +848,7 @@ All right, now I'm really excited about Comic Con. I mean, I was kind of excited
 So, three years ago at Comic Con, three or four years ago at Comic Con, which is the hotel that's right at the end of the convention center,
 
 [00:18:58] Norm:  
-it's the Marriott.
+It's the Marriott.
 
 [00:18:58] Adam:  
 That's the one where we've often stayed at.
@@ -917,7 +917,7 @@ Yeah.
 So she didn't make the assumption that you were just hanging out with Jeff Bridges,
 
 [00:20:27] Rebecca:  
-right? Yeah. Where's the?
+Right? Yeah. Where's the?
 
 [00:20:30] Adam:  
 She knew that, she was like
@@ -953,7 +953,7 @@ Right.
 And I’d just go, Whoa
 
 [00:20:52] Rebecca:  
-who are they?
+Who are they?
 
 [00:20:53] Norm:  
 Patton Oswalt.
@@ -965,13 +965,13 @@ I got to introduce Patton Oswalt to Vince Gilligan, which was really fun.
 Nice. Yeah,
 
 [00:20:59] Adam:  
-that kind of stuff. Those confluences of people meeting.
+That kind of stuff. Those confluences of people meeting.
 
 [00:21:03] Rebecca:  
 I love introducing famous people to other famous people. It's the thing that makes me feel most good about myself, [unclear: which is / which is sad].
 
 [00:21:09] Norm:  
-mutual appreciation society.
+Mutual appreciation society.
 
 [00:21:12] Rebecca:  
 I introduce
@@ -1028,10 +1028,10 @@ Yeah, yeah. Hell on my forehead.
 Ken Plume did the same. He told me come to DragonCon the first time I went to DragonCon come to DragonCon I'll introduce you to Terry Gilliam and I was like all right we'll see how that goes I've heard such things before and I arrived at DragonCon at 6 a.m. only to find that the Hilton had given away my hotel room that I had prepaid for
 
 [00:22:21] Rebecca:  
-yeah
+Yeah
 
 [00:22:21] Adam:  
-thanks Hilton
+Thanks Hilton
 
 [00:22:22] Rebecca:  
 that's normal ah unfortunately
@@ -1040,7 +1040,7 @@ that's normal ah unfortunately
 they were like I was like we prepaid for it and they were like yeah but it went into a special mode what's that mode well we just give away whatever rooms are empty and I'm like it wasn't empty I paid for it and they're like yeah we still gave it away
 
 [00:22:37] Rebecca:  
-yeah that's the fuck you mode
+Yeah that's the fuck you mode
 
 [00:22:38] Adam:  
 ah anyway but we finally did get to a room and I texted Ken at like 7:30 and said I'm in my room we just got in and he said Well, come upstairs to blah blah blah and have breakfast with me and Terry. And we did.
@@ -1094,7 +1094,7 @@ Yeah, yeah.
 That's like this joke isn't working. Let's make sure it doesn't work by explaining it.
 
 [00:24:44] Rebecca:  
-exactly.
+Exactly.
 
 [00:24:45] Adam:  
 Okay, cool.

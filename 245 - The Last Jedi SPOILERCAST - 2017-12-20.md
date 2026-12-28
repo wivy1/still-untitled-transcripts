@@ -71,7 +71,7 @@ Yeah.
 No, I don't
 
 [00:01:57] Adam:  
-Let's just say you don't want spoilers. I managed. I will tell you, I did an. Admirable job of not reading the second half of all those Reddit posts
+Let's just say you don't want spoilers. I managed. I will tell you, I did an admirable job of not reading the second half of all those Reddit posts
 
 [00:02:05] Will:  
 Yeah.
@@ -368,7 +368,7 @@ it blew away my expectations were
 which is like all you can hope for.
 
 [00:16:13] Will:  
-yeah for Empire Strikes Back
+Yeah for Empire Strikes Back
 
 [00:16:15] Norm:  
 my expectations
@@ -548,7 +548,7 @@ So hold on. I don't think there's one specific reason that people are disliking 
 Yeah.
 
 [00:20:41] Norm:  
-right? Like the expectation that we would find out who Snoke is and that we would find out who Rey’s parents are. Yeah. Like the mystery boxes that were set up, and for many sometimes mystery boxes are made not to be, not to have satisfying answers. Yeah. The mystery is more interesting than the answer. And we talked about how this film subverts many expectations, and I don't think people are happy having those expectations subverted.
+Right? Like the expectation that we would find out who Snoke is and that we would find out who Rey’s parents are. Yeah. Like the mystery boxes that were set up, and for many sometimes mystery boxes are made not to be, not to have satisfying answers. Yeah. The mystery is more interesting than the answer. And we talked about how this film subverts many expectations, and I don't think people are happy having those expectations subverted.
 
 [00:21:05] Will:  
 I mean, one of the critiques, and my wife actually falls in this category. She thought it was too funny. So we walked back. We went back and watched bits and pieces of Empire afterwards. I was like, Empire is a funny movie. She's like, you can't defend this movie only in the context of Empire Strikes Back. That's not fair.
@@ -1457,7 +1457,7 @@ I think it's a denser movie than most people. who.
 I mean, the only thing that kind of like I didn't, I thought that they did a really good job giving the three core or four core characters of the new franchise arcs, but the Finn and Rose arc through the casino. I guess it's important because you have to set the stage for the slave kids and all that stuff, but it that that one that was the part that felt like maybe
 
 [00:45:27] Adam:  
-there's it's funny when she says I want to do something to this terrible beautiful place yeah right that I felt like again there's so much quoting of. Casablanca in those scenes. There's like there's easily half a dozen Casablanca references.
+there's it's funny when she says I want to do something to this terrible beautiful place yeah right that I felt like again there's so much quoting of Casablanca in those scenes. There's like there's easily half a dozen Casablanca references.
 
 [00:45:48] Will:  
 That's absolutely right.

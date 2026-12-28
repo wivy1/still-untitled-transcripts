@@ -188,7 +188,7 @@ You see the YouTube videos where they sell on like the fancy, like
 Yeah, the new first class bed seats.
 
 [00:04:15] Norm:  
-exactly. It's all for the first class. It's where the money
+Exactly. It's all for the first class. It's where the money
 
 [00:04:18] Adam:  
 can be spent, and
@@ -251,7 +251,7 @@ Right.
 And it was like I never ever ever. Am up and about in the airplane with my seatbelt off, unless it's it.
 
 [00:06:04] Adam:  
-yeah, yeah, yeah.
+Yeah, yeah, yeah.
 
 [00:06:05] Norm:  
 Shoes will go off, but not your seatbelt.
@@ -851,7 +851,7 @@ It was going to be a direct to video movie. Like it bounced around, and they did
 What a fascinating world where they can drop a. Big quote unquote big budget movie the day. It was Lemonade for movies.
 
 [00:20:10] Adam:  
-wow yep
+Wow yep
 
 [00:20:12] Will:  
 yeah Tide pods lots of Tide pod ads or something I don't know I didn't watch that. I was making food.

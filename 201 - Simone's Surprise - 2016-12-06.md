@@ -440,7 +440,7 @@ Yeah, I think
 so. Okay, it might have been. Oh yeah, you're right. You're right. You're right. Because we made like 8,000 labeled cans of like, [unclear: Oh, my God / …].
 
 [00:12:17] Simone:  
-yeah, it was wild. I mean,
+Yeah, it was wild. I mean,
 
 [00:12:19] Adam:  
 [unclear: bacon and stuff / Mythbusters, bacon and stuff].
@@ -1007,7 +1007,7 @@ The medium post is
 coming. [unclear: This is / Yeah. It’s just] amazing. How many
 
 [00:25:02] Will:  
-of those I’ve read. But so first, I have to say that. I had no idea how difficult the crowdfunding campaigns are actually in practice. Like we have covered a lot of them, tested over the years, and I had like you looked at it and you are like, oh, this is like a feature length article with a video, right? And then it's absolutely way more work than a feature length article with a video.
+of those I’ve read. But so first, I have to say that i had no idea how difficult the crowdfunding campaigns are actually in practice. Like we have covered a lot of them, tested over the years, and I had like you looked at it and you are like, oh, this is like a feature length article with a video, right? And then it's absolutely way more work than a feature length article with a video.
 
 [00:25:27] Simone:  
 So, in what ways is it more work? Like, what were the surprising parts?

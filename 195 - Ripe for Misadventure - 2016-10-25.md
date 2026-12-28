@@ -257,7 +257,7 @@ What is the piece of brown paper?
 This is fascinating. This is a really lovely thing. This came about. I never found a place to talk about this, but when I was researching the Shining Maze, which is now a year and a half ago,
 
 [00:05:51] Norm:  
-yeah,
+Yeah,
 
 [00:05:52] Adam:  
 or more actually, almost two years ago. I was. I'm a completist, so. I started to look at every aspect of the maze. I got access to some amazing archival materials from behind the scenes on The Shining, some ektachromes that allowed me to see things like the Shining maze plaque on the back of the maze that's in the exhibit that no one knew about. All of this is really, really cool stuff. But I was also looking at the kiosk in the full size maze fascia that's in the movie, and you get to see Wendy and Danny and Mr. Ullman walk past this kiosk, and it's like a well, there's two things: there's a magazine kiosk, and then there's also a sort of like a here's your Shining maze sort of like the bulletin board at any dog park kind of thing. And hanging on this kiosk are a bunch of different things,
@@ -302,7 +302,7 @@ Colorado.
 I’ve been there,
 
 [00:08:22] Adam:  
-right?
+Right?
 
 [00:08:22] Will:  
 I've had that map before.
@@ -359,13 +359,13 @@ Why would somebody put that on eBay?
 Oh, actually, sorry. Midwest Vacation Land ephemera is all over eBay.
 
 [00:09:43] Norm:  
-was it...
+Was it...
 
 [00:09:50] Will:  
 Really?
 
 [00:09:50] Adam:  
-postcards from if you name a famous lodge, let's say that's built during the robber baron age, during the railroad age. Even if it's no longer there, postcards of it, maps of it, lighters, coasters, everything is all available on eBay. People are constantly trading in this stuff.
+Postcards from if you name a famous lodge, let's say that's built during the robber baron age, during the railroad age. Even if it's no longer there, postcards of it, maps of it, lighters, coasters, everything is all available on eBay. People are constantly trading in this stuff.
 
 [00:10:08] Will:  
 Did you? Oh, go ahead, Norm.
@@ -398,7 +398,7 @@ It's a it's archaeology and it deeply satisfies this completist's brain.
 National Treasure movie edition, starring Adam Savage. Oh boy,
 
 [00:12:41] Will:  
-you can do a Nick Cage, right?
+You can do a Nick Cage, right?
 
 [00:12:44] Adam:  
 No one can do a Nick Cage.
@@ -419,7 +419,7 @@ I'm not positive about that, but he is committed and like overall, he's awesome.
 Oh no! I was thinking about The Rock and like the Rock and Face Off, right? Which kind of go together in my head,
 
 [00:13:00] Adam:  
-yeah.
+Yeah.
 
 [00:13:00] Will:  
 And like he went from The Rock is the moment that he went from being a kind of nebbishy nerd guy to being an action hero, right? I mean, that and Con Air and Face Off all came out around the same time.
@@ -431,7 +431,7 @@ Con Air is amazing. Con Air is. I love that movie.
 I've never actually seen Con Air.
 
 [00:13:25] Norm:  
-it's so bad.
+It's so bad.
 
 [00:13:26] Adam:  
 No, so yes, it is terrible.
@@ -488,7 +488,7 @@ I don't think it was quite that far back ago, Norm. I mean, I think it was '90s.
 Yeah, Norm doesn't remember. Norm doesn't remember the '90s. I don't remember. It's for me like if your expectation if you go if you watch a trailer for Con Air and you think oh man that looks like it's going to be a really You know, a heavy think piece with a lot of character development, and we're going to go on a spiritual journey with Nick Cage through the Con Air. Then you're going to be disappointed. Yeah,
 
 [00:15:01] Adam:  
-it's not high art, but it's wonderful. There's somebody did a beautiful article defending the acting of Nicolas Cage, and they it might have been a BuzzFeed article.
+It's not high art, but it's wonderful. There's somebody did a beautiful article defending the acting of Nicolas Cage, and they it might have been a BuzzFeed article.
 
 [00:15:01] Norm:  
 Okay.
@@ -587,7 +587,7 @@ Hey, even that's better than oh, son, you should have let the whole school bus f
 Good,
 
 [00:16:40] Norm:  
-what the hell is going on, Zack Snyder?
+What the hell is going on, Zack Snyder?
 
 [00:16:50] Will:  
 Everybody knows that Kevin Costner's a dick. That's all there is to it.
@@ -635,7 +635,7 @@ No, no, no. It was like the internship, or yeah, I can't even remember. But I re
 Okay, so I think that Kevin Costner's loop. Through the post-apocalypse,
 
 [00:17:56] Adam:  
-you mean in the Postman and Waterworld?
+You mean in the Postman and Waterworld?
 
 [00:17:57] Will:  
 I know that they are not good films. I acknowledge that, okay. But I would argue that Kevin Costner turns in good, good to great performances in both of those otherwise terrible movies.
@@ -647,7 +647,7 @@ Oh, I'm going to actually - I'll state unqualified that Kevin Costner is a fanta
 Yes,
 
 [00:18:15] Adam:  
-he's terrific. He is wonderfully committed, and actually, Dances with Wolves is a beautiful. movie.
+He's terrific. He is wonderfully committed, and actually, Dances with Wolves is a beautiful. movie.
 
 [00:18:20] Will:  
 Dances with Wolves is great,
@@ -719,7 +719,7 @@ It's a sixfold 8.5 by 11 pamphlet that you would get for going to Century City, 
 You find them in literally every Holiday Inn in Middle America, gas stations, rest stops,
 
 [00:19:34] Adam:  
-yeah,
+Yeah,
 
 [00:19:34] Will:  
 all the places.
@@ -782,7 +782,7 @@ Do you look at Halloween as the way you know people who are heavy drinkers look 
 We
 
 [00:20:56] Will:  
-have we made this joke before.
+Have we made this joke before.
 
 [00:20:56] Adam:  
 We have had this joke before.
@@ -986,7 +986,7 @@ On people,
 there was saliva and things involved. I don't want to give it away, but
 
 [00:25:05] Adam:  
-look, well, oh wow, that's.
+Look, well, oh wow, that's.
 
 [00:25:08] Will:  
 I don't want to be spit on.
@@ -1106,7 +1106,7 @@ We really need to watch West. You need to watch Westworld.
 Yeah, no, I, I-
 
 [00:27:15] Will:  
-there's a lot to talk about there.
+There's a lot to talk about there.
 
 [00:27:15] Adam:  
 I know, there's a lot of important stuff to talk about. I'm excited about it.
@@ -1118,7 +1118,7 @@ I don't like—I don't even like doing—I don't do scary VR games. I don't like
 I found that in this one, it was more in my head the scary stuff than what actually happened. But I love the idea of like these are very popular all over the country. Sometimes they run
 
 [00:27:40] Adam:  
-yeah, yeah, yeah.
+Yeah, yeah, yeah.
 
 [00:27:40] Norm:  
 12 months a year.
@@ -1136,10 +1136,10 @@ Oh, nice!
 And like, so it's about turning-
 
 [00:27:53] Adam:  
-yeah,
+Yeah,
 
 [00:27:53] Norm:  
-yeah, yeah, and turning all these old buildings into like these amusements.
+Yeah, yeah, and turning all these old buildings into like these amusements.
 
 [00:28:01] Adam:  
 Now there used to be a famous one in New Jersey when I was growing up. That I can't even remember what it was called or where it was. I'm sure someone will remember. But when I worked at one of my first adult jobs in was in New York. I worked at the Eighth Street Playhouse, where the Rocky Horror Picture Show fad and the Midnight Movie fad both began in downtown New York.
@@ -1205,7 +1205,7 @@ I know. Great. I've also seen. We have a picture that I saved from MythBusters a
 I mean,
 
 [00:30:45] Adam:  
-it encompasses multitudes.
+It encompasses multitudes.
 
 [00:30:46] Will:  
 One would not be surprised.
@@ -1223,7 +1223,7 @@ came out.
 What? You're crazy. Clearly, you have a Kato mask. Even
 
 [00:31:00] Norm:  
-yeah, I could loan you.
+Yeah, I could loan you.
 
 [00:31:01] Will:  
 Yeah.
@@ -1340,7 +1340,7 @@ are you gonna dress up to go with her are you gonna be like
 I don't think I'm gonna wear a King Triton costume
 
 [00:33:24] Unknown speaker:  
-no no no
+No no no
 
 [00:33:24] Will:  
 I thought about for a while she was on a Baymax she was on a Big Hero Six kick
@@ -1352,22 +1352,22 @@ I have an inflatable Baymax costume here you could
 you do can I borrow it
 
 [00:33:36] Adam:  
-yeah totally
+Yeah totally
 
 [00:33:37] Will:  
 I will totally wear that
 
 [00:33:37] Adam:  
-absolutely
+Absolutely
 
 [00:33:37] Will:  
 I was gonna buy one and then she didn't want to do she wanted to be one of the other she wanted to be the girl with the roller skates
 
 [00:33:44] Adam:  
-yeah I want an inflatable Baymax costume and I know I just said I had one but I want one that's better than the one I bought. I bought one on eBay; it's great it's you're huge
+Yeah I want an inflatable Baymax costume and I know I just said I had one but I want one that's better than the one I bought. I bought one on eBay; it's great it's you're huge
 
 [00:33:53] Will:  
-yeah
+Yeah
 
 [00:33:53] Adam:  
 you'll have it's amazing and you can see through the thing on his chest okay you'll I'll pull it down after the podcast, but I want to. This one's it's slightly translucent, and I want one that's a little bit better than that.
@@ -1400,7 +1400,7 @@ It's got to be inflatable.
 It's got to be inflatable.
 
 [00:34:18] Norm:  
-all about materials.
+All about materials.
 
 [00:34:19] Will:  
 I think that you can use some other materials. I want to do one that's inflatable with the armor on the outside.
@@ -1415,7 +1415,7 @@ But we've been. We have a. I think we have an interesting approach.
 So for the stage, I'm working on another stage tour, but that's just I'm not going to say any more about it than that. But one of the things we're looking at is some inflatable stuff, and I'm going to be looking for someone who can do custom inflatable,
 
 [00:34:32] Will:  
-oh cool,
+Oh cool,
 
 [00:34:32] Adam:  
 costume type stuff.
@@ -1424,7 +1424,7 @@ costume type stuff.
 Okay,
 
 [00:34:46] Norm:  
-awesome.
+Awesome.
 
 [00:34:46] Will:  
 Awesome.

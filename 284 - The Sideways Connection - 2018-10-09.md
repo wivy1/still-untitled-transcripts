@@ -560,7 +560,7 @@ I thought you were being for real.
 No, no, no.
 
 [00:28:46] Adam:  
-so funny.
+So funny.
 
 [00:28:47] Norm:  
 Yeah, no, but that's it was a good debate though.

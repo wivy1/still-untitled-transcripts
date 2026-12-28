@@ -302,7 +302,7 @@ Yeah.
 Yeah.
 
 [00:07:30] Adam:  
-really, really amazing. And so there were talks, there were dinners, but also there's all this after hours stuff, and there's activities to go to. So there's just tons of time to have these conversations that are literally mind blowing with the people. So at one point, I'm talking to this guy, and he's a Kiwi, and he says, " I'm a rocket scientist, and you know, I'm from New Zealand. " I'm getting his accent terrible. Sorry. And he says, " I said, oh, I was just there. I love your country. I was just there in January." He says, " Oh, I launched my rocket in January. We stopped the whole country." And I'm like, " You stopped the whole country? I think I heard something about that." He's like, " Well, now you're just being polite." And I was like, " No, I don't think so. I think I heard about it." And he's like, " Well, I did add a very special payload to my rocket." I'm like, " Oh, you're the disco ball guy." And he was like, " I'm the disco ball guy." So he launched at the top of his. First of all, his name is Peter Beck, and he established a treaty between the U.S. and New Zealand to allow him a spot on the east coast of New Zealand where he can launch a rocket every 72 hours. He has a greater launch capacity in his one site, New Zealand, than the United States has. And he builds these composite rockets with 3D printed electric motors, and he can launch microsatellites into the into into orbit.
+Really, really amazing. And so there were talks, there were dinners, but also there's all this after hours stuff, and there's activities to go to. So there's just tons of time to have these conversations that are literally mind blowing with the people. So at one point, I'm talking to this guy, and he's a Kiwi, and he says, " I'm a rocket scientist, and you know, I'm from New Zealand. " I'm getting his accent terrible. Sorry. And he says, " I said, oh, I was just there. I love your country. I was just there in January." He says, " Oh, I launched my rocket in January. We stopped the whole country." And I'm like, " You stopped the whole country? I think I heard something about that." He's like, " Well, now you're just being polite." And I was like, " No, I don't think so. I think I heard about it." And he's like, " Well, I did add a very special payload to my rocket." I'm like, " Oh, you're the disco ball guy." And he was like, " I'm the disco ball guy." So he launched at the top of his. First of all, his name is Peter Beck, and he established a treaty between the U.S. and New Zealand to allow him a spot on the east coast of New Zealand where he can launch a rocket every 72 hours. He has a greater launch capacity in his one site, New Zealand, than the United States has. And he builds these composite rockets with 3D printed electric motors, and he can launch microsatellites into the into into orbit.
 
 [00:08:51] Will:  
 Is he the guy that's in? No, he's not the guy that's in trouble for launching the unsolicited.
@@ -542,7 +542,7 @@ I know we're late, so it's going to go up today.
 Yes,
 
 [00:15:49] Adam:  
-okay. So then, I also want to point out, I am wearing a March for Our Lives t shirt because I'm going to the march here in San Francisco tomorrow. I will see you there. There's marches happening all over the country. This is engendered by the amazing young citizens from Stoneman Douglas High School. I, I'm so inspired by these kids. They make me feel weepy all the time with their. Incredible energy to effect change.
+okay. So then, I also want to point out, I am wearing a March for Our Lives t shirt because I'm going to the march here in San Francisco tomorrow. I will see you there. There's marches happening all over the country. This is engendered by the amazing young citizens from Stoneman Douglas High School. I, I'm so inspired by these kids. They make me feel weepy all the time with their incredible energy to effect change.
 
 [00:16:19] Will:  
 I mean, it's it is. They have done something that I would have said three weeks ago was impossible. I guess six weeks ago now was impossible. In that we're actually having conversations about gun control.
@@ -971,7 +971,7 @@ No, no,
 not yet. No, no. We're mostly making cartoons.
 
 [00:28:30] Adam:  
-I've been listening to Lovett or Leave It, and I love their. Little theme song.
+I've been listening to Lovett or Leave It, and I love their little theme song.
 
 [00:28:32] Will:  
 If you want to jam out some ukulele Foo Show theme real quick, I'll bust out the phone recorder. We'll drop it in the next one.

@@ -41,7 +41,7 @@ Prominent,
 he was working at a large media company, and they had opsec concerns. I'm sure,
 
 [00:01:02] Adam:  
-right? Ryan is definitely at the top of a list of people who could be desirous to be compromised.
+Right? Ryan is definitely at the top of a list of people who could be desirous to be compromised.
 
 [00:01:07] Norm:  
 I am far low on that list.
@@ -59,7 +59,7 @@ Since you won't be able to use it.
 What's his GSM? Yeah,
 
 [00:01:17] Norm:  
-so I'll bring now. I'll bring another phone with that can buy a card.
+So I'll bring now. I'll bring another phone with that can buy a card.
 
 [00:01:22] Will:  
 Oh, you'll well, yeah. I mean, the benefit of reviewing phones for years is you have a Bunch of.
@@ -98,7 +98,7 @@ What's that?
 I don't know if I'll be able to go to Shenzhen, but I hope for
 
 [00:01:45] Will:  
-we get electric electronics market.
+We get electric electronics market.
 
 [00:01:46] Norm:  
 Yes, so twenty about half an hour outside Hong Kong.
@@ -242,7 +242,7 @@ Yeah, there's a lot of interesting science and technology happening truly all th
 Again, this is not a great segue, but speaking of fish out of water,
 
 [00:04:30] Will:  
-okay.
+Okay.
 
 [00:04:32] Adam:  
 Norm and Adam take Japan. I saw a wonderful movie this week.
@@ -281,7 +281,7 @@ like the Hurt Locker.
 Ah, no, the Hurt Locker is far more of a genre. Yeah,
 
 [00:05:10] Will:  
-sorry.
+Sorry.
 
 [00:05:11] Adam:  
 Okay,
@@ -302,7 +302,7 @@ Yeah, it is. It is. Margot Robbie is in it?
 Okay,
 
 [00:05:32] Adam:  
-she's terrific.
+She's terrific.
 
 [00:05:36] Norm:  
 She's in everything now.
@@ -344,7 +344,7 @@ I think that movie going audiences get really wiggy when that goes on, and they'
 Why?" Because they half the audience goes in with one expectation or one reason, whether they want to see a specific actor or actress,
 
 [00:06:17] Adam:  
-yeah,
+Yeah,
 
 [00:06:17] Norm:  
 or because they like director, or they want they're in the mood for comedy, and when they get mixed, emotions are hard.
@@ -368,13 +368,13 @@ my friends and I were stumbling at two a.m. We wandered in this place. The servi
 Yeah,
 
 [00:07:00] Will:  
-yeah, yeah. So, Rotten Tomatoes is for things that are popular. It's going to be a good rating, whether it's good or not.
+Yeah, yeah. So, Rotten Tomatoes is for things that are popular. It's going to be a good rating, whether it's good or not.
 
 [00:07:08] Norm:  
 But that was the whole point with the Netflix, the challenge,
 
 [00:07:08] Adam:  
-right?
+Right?
 
 [00:07:08] Norm:  
 The algorithm is giving you the recommendation based on your history.
@@ -383,7 +383,7 @@ The algorithm is giving you the recommendation based on your history.
 Yeah, I still find that to be about, you know, when it shows me movies you might also like this, and I've already seen them. I'm like, you're close, but
 
 [00:07:24] Will:  
-you know what we didn't talk about that was really good.
+You know what we didn't talk about that was really good.
 
 [00:07:24] Adam:  
 What's that?
@@ -404,7 +404,7 @@ So can you tell me why the categories?
 So this was what they did was they found a way to access the list of categories. So
 
 [00:07:54] Norm:  
-this is Alexis Madrigal from the Atlantic.
+This is Alexis Madrigal from the Atlantic.
 
 [00:07:55] Will:  
 and the categories are like yeah, so Netflix. An example would be like. Edge of the seat thriller with magical elements, right? So it's like there's maybe a little bit of a mystic element. So like big trouble in Little China is probably in that.
@@ -416,7 +416,7 @@ So you think of how Netflix organizes its content. It's a big, basically a big E
 But then comedic spy thriller,
 
 [00:08:32] Adam:  
-right? And so this is the question I have. I can't remember why is it that Netflix makes it so hard to just look at the full list?
+Right? And so this is the question I have. I can't remember why is it that Netflix makes it so hard to just look at the full list?
 
 [00:08:39] Will:  
 So there were thousands and thousands of those categories, right?
@@ -431,7 +431,7 @@ You don't want to get to the end of the internet.
 Yeah. The list is ever because they take things out, they put things back in,
 
 [00:08:56] Adam:  
-right?
+Right?
 
 [00:08:56] Norm:  
 But and by not surfacing the list, then You have to trust Netflix to show you what they
@@ -440,7 +440,7 @@ But and by not surfacing the list, then You have to trust Netflix to show you wh
 think you want. Now, here is the problem I have with that: is on Netflix, it doesn't take me very much searching to feel like I've reached the end of what you've got to show me.
 
 [00:09:13] Will:  
-they're bad.
+They're bad.
 
 [00:09:14] Norm:  
 The problem, Adam, Is choice? Yeah,
@@ -476,16 +476,16 @@ Norm has a kick. What?
 Well, the Netflix algorithm is in one way an AI.
 
 [00:10:02] Will:  
-Yeah, it's a it's. We'll look back at this as the beginning of. The AI era, right now,
+Yeah, it's a it's. We'll look back at this as the beginning of the AI era, right now,
 
 [00:10:07] Norm:  
-right, and knowledge, and some of the things we've been talking on other podcasts is AI in the news right now. At least when we're recording this, is Google's DeepMind.
+Right, and knowledge, and some of the things we've been talking on other podcasts is AI in the news right now. At least when we're recording this, is Google's DeepMind.
 
 [00:10:15] Adam:  
 Yes,
 
 [00:10:16] Norm:  
-this is.
+This is.
 
 [00:10:16] Adam:  
 It's now three and one against one of the world's top Go players.
@@ -503,7 +503,7 @@ The thing I saw is that the decision, the problem set, the list of possible boar
 So, not the number of possible moves in Go,
 
 [00:10:37] Will:  
-yeah,
+Yeah,
 
 [00:10:37] Norm:  
 outnumbers the number of atoms in the universe.
@@ -512,7 +512,7 @@ outnumbers the number of atoms in the universe.
 Yes,
 
 [00:10:43] Adam:  
-oh my god!
+Oh my god!
 
 [00:10:44] Norm:  
 So it's not a solvable problem.
@@ -530,13 +530,13 @@ So this is another thing along these lines that I really enjoyed. Was did you co
 They have to be odd,
 
 [00:11:08] Adam:  
-right? And not five,
+Right? And not five,
 
 [00:11:11] Will:  
 never five,
 
 [00:11:11] Adam:  
-right? So when you are studying prime numbers, it you would imagine that as you look at these long strings that are that is a prime number, that the ending number would be random. But that's not the case. It actually turns out that prime numbers resist. It would. This is how the mathematicians are describing it. They seem to resist being next to other prime numbers that have the same numbers at the finish.
+Right? So when you are studying prime numbers, it you would imagine that as you look at these long strings that are that is a prime number, that the ending number would be random. But that's not the case. It actually turns out that prime numbers resist. It would. This is how the mathematicians are describing it. They seem to resist being next to other prime numbers that have the same numbers at the finish.
 
 [00:11:40] Will:  
 So, like the same last digit.
@@ -560,7 +560,7 @@ Well, this is the way
 prime numbers are found,
 
 [00:12:07] Adam:  
-right? And this is the thing where they're talking about. They're like they're looking at the first 400 or 500 million prime numbers.
+Right? And this is the thing where they're talking about. They're like they're looking at the first 400 or 500 million prime numbers.
 
 [00:12:07] Will:  
 Yeah.
@@ -584,7 +584,7 @@ pi being calculated to n degree. Turns out that 39 places, pi to 39 places, that
 Sure,
 
 [00:12:32] Adam:  
-sure.
+Sure.
 
 [00:12:42] Norm:  
 3.141592652 something.
@@ -605,7 +605,7 @@ Yeah,
 at 39,
 
 [00:12:58] Adam:  
-yeah,
+Yeah,
 
 [00:12:59] Norm:  
 the 10, you know, that's yeah, that's a lot. I like that when you talk about how prime numbers tend to resist or prefer.
@@ -629,10 +629,10 @@ intent,
 but with those words,
 
 [00:14:19] Will:  
-yeah,
+Yeah,
 
 [00:14:20] Norm:  
-right. Well, which is not something you would give to numbers.
+Right. Well, which is not something you would give to numbers.
 
 [00:14:24] Adam:  
 It also turns out to be the case whether or not you're looking at primes using a base 10 or log three or many other different permutations
@@ -683,10 +683,10 @@ that's.
 I mean, is that this is a job that's existed for a while? Because in chess, computer chess playing games,
 
 [00:15:45] Adam:  
-yeah, I mean,
+Yeah, I mean,
 
 [00:15:45] Will:  
-yeah, it's always been the case.
+Yeah, it's always been the case.
 
 [00:15:51] Adam:  
 We should get Simone to make a go playing robot.
@@ -740,7 +740,7 @@ Yep.
 Now I'm not sure if that was in response to something, but like what instance
 
 [00:17:59] Will:  
-that seems like a shower, like a Neil deGrasse Tyson shower thought.
+That seems like a shower, like a Neil deGrasse Tyson shower thought.
 
 [00:18:02] Norm:  
 Right. Totally.
@@ -767,7 +767,7 @@ about saying things on Twitter.
 Yeah, totally. I mean
 
 [00:18:57] Norm:  
-so the question is, does he have a responsibility to tweet things? He could have framed in a way where it could have posed it as a question, but it's he tweeted in a way to sound authoritative, and because he has 5 million followers and he is a trusted voice for astronomy and a great science communicator, like. What is his responsibility there?
+So the question is, does he have a responsibility to tweet things? He could have framed in a way where it could have posed it as a question, but it's he tweeted in a way to sound authoritative, and because he has 5 million followers and he is a trusted voice for astronomy and a great science communicator, like. What is his responsibility there?
 
 [00:19:17] Will:  
 Well, this is one of the lessons that you and I learned early on with Tested, right? When we started out doing this, it's weird. It was at the time weird to have a tech site where you were talking informally about products that you were in the middle of testing and things like that. And it's a you have to have a different standard when it's a public conversation, right?
@@ -830,7 +830,7 @@ I'm not sure it was a dad joke. But you're. That's why he was. Okay, so this is 
 Yeah,
 
 [00:21:20] Adam:  
-we know this.
+We know this.
 
 [00:21:21] Will:  
 Yeah.
@@ -848,7 +848,7 @@ I think it speaks to the larger or larger culture's tendency with platforms like
 Well, this is the challenge of Twitter, right? Twitter gives us a unique way to have this one to many, but then also a reciprocal conversation with a massive number of people that's completely unfettered by any kind of bureaucracy or organization. I guess is better than bureaucracy,
 
 [00:22:40] Norm:  
-right?
+Right?
 
 [00:22:41] Will:  
 So this is a problem that literally when Carl Sagan was doing the same thing in the '70s and early '80s, there was no. This wasn't an issue for him because there was no venue for this kind of communication.
@@ -869,13 +869,13 @@ Yeah, and that was really unpleasant. I don't like having people yell at me, eve
 I think every tweet because and this is a constraint and you know one of the strengths of the medium is how brief they are you know that word count that every tweet it should be understood it's I think
 
 [00:23:27] Adam:  
-yeah
+Yeah
 
 [00:23:27] Norm:  
 I it is my belief that and then your tweet but people don't read it as that they read it as I declare that
 
 [00:23:35] Adam:  
-right
+Right
 
 [00:23:35] Norm:  
 and it must be that
@@ -899,7 +899,7 @@ comedy's hard.
 Comedy's hard, man. Comedy is not pretty. Well, and I don't mean to excuse
 
 [00:24:42] Norm:  
-is complex.
+Is complex.
 
 [00:24:43] Adam:  
 Yes, thank you. That's probably much better.
@@ -956,7 +956,7 @@ and we love Neil deGrasse Tyson.
 We love Neil deGrasse Tyson. This is yeah, no, he's a friend. He's a colleague. He's an amazing, wonderful, vibrant man. I you know
 
 [00:27:02] Will:  
-he's done a lot of good for Science.
+He's done a lot of good for Science.
 
 [00:27:03] Adam:  
 totally. And this is an instructive case to discuss. I don't have a conclusion I've made about it. I just noted it and thought, oh shit, I better be careful.
@@ -1049,7 +1049,7 @@ Well, it was amazing, but here's my problem with the video: is the video said, "
 Oh, I saw it in the form of a GIF. So I'm
 
 [00:29:45] Will:  
-oh GIF. You mean
+Oh GIF. You mean
 
 [00:29:45] Adam:  
 GIF?
@@ -1070,7 +1070,7 @@ This is the robot sport equivalent of the ref getting punched in the face.
 Yeah.
 
 [00:30:07] Norm:  
-right.
+Right.
 
 [00:30:08] Adam:  
 This is great. I want this. I want more of this.

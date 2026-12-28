@@ -20,7 +20,7 @@ And I'm Norm.
 Gentlemen,
 
 [00:00:57] Norm:  
-wow, we rolled right into it.
+Wow, we rolled right into it.
 
 [00:00:58] Adam:  
 We did.
@@ -65,13 +65,13 @@ I guess Never say never, but that would strike me as unlikely.
 Okay,
 
 [00:01:36] Norm:  
-wow, and it was like over the weekend. There were like three new episodes.
+Wow, and it was like over the weekend. There were like three new episodes.
 
 [00:01:40] Adam:  
 It was three new episodes. Yes,
 
 [00:01:42] Norm:  
-there was a reunion special, and then also a never-before-seen duct tape special.
+There was a reunion special, and then also a never-before-seen duct tape special.
 
 [00:01:46] Adam:  
 So the finale aired at eight p.m. and that was the last episode. Then Kari, Grant and Tory came back so that the five of us could sit at a round table and talk about some of our favorite memories. That aired at nine o'clock on Saturday, and then Sunday. On the new home of MythBusters, the Science Channel, they aired a duct tape special which we recorded this year specifically for Science Channel because that's where MythBusters is going to live from here on in. Wow! And it's a it's very cool. It's a great episode. We decided to we Jamie and I basically decided there's nothing we can build out of duct tape that we haven't built, nothing that we're interested in building. And then I was driving and I was thinking, what if we made a trebuchet out of duct tape and using only duct tape and wood?
@@ -107,7 +107,7 @@ Jim Cameron.
 Yeah,
 
 [00:03:25] Norm:  
-so there seems to be two things I want to talk about for this. One, a little behind the scenes on the big things that you guys pulled off in the finale.
+So there seems to be two things I want to talk about for this. One, a little behind the scenes on the big things that you guys pulled off in the finale.
 
 [00:03:25] Adam:  
 Okay,
@@ -158,7 +158,7 @@ I have no idea. But I really, the fans turned out to celebrate it in their way, 
 It's almost like a reunion more than a funeral
 
 [00:06:07] Adam:  
-exactly.
+Exactly.
 
 [00:06:07] Norm:  
 And you talked about those feelings in the episode itself, in the stunt where you drove through all the props over the 14 years.
@@ -170,7 +170,7 @@ Yeah, that when I get choked up, that's genuine.
 If I
 
 [00:06:19] Adam:  
-that was the thing.
+That was the thing.
 
 [00:06:20] Will:  
 That's that was one of those days. After that, we saw you immediately after you did that. You came in and you were legitimately like I mean, and Norm and I have both worked places for a really long time and left, but it's not quite the same. I think as a small you know crazy tight team that made the amount of television and stuff that you did. I mean, it was really neat. I thought it was a really. I thought actually all three parts of that because you had basically the huge explosion
@@ -236,7 +236,7 @@ Absolutely,
 because if you just need to study the distance between something for television, it's different. And in filming high speed, you find that there's like a perfect speed to demonstrate different things. Like you don't need
 
 [00:08:18] Adam:  
-oh no
+Oh no
 
 [00:08:19] Norm:  
 10,000 fps for a lot of things.
@@ -362,10 +362,10 @@ Yeah, it was. It was,
 and that was also, you know, that was really tricky because we had 22 minutes out of the Inspire,
 
 [00:13:00] Will:  
-yeah,
+Yeah,
 
 [00:13:00] Adam:  
-right, or 20 minutes out of the Inspire. It's like we got to. That is the last thing that goes up.
+Right, or 20 minutes out of the Inspire. It's like we got to. That is the last thing that goes up.
 
 [00:13:09] Norm:  
 This is the cool behind the scenes, the logistics of it. And I know you guys had an episode about how an episode is made. A lot of that's the pre-planning, but just a day of the pressing of all the cameras, the setting up.
@@ -374,7 +374,7 @@ This is the cool behind the scenes, the logistics of it. And I know you guys had
 Well, and there's lots of decisions to be made. So they'll say you can't put a camera there, and then
 
 [00:13:25] Will:  
-they meaning New Mexico Tech.
+They meaning New Mexico Tech.
 
 [00:13:26] Adam:  
 New Mexico Tech will say we can't put a camera there. It's not safe. We have to have you over here. We only have two miles of cord to go over there, and so then all of this has to be worked out by all of us, right? So narratively, what's important to me to see out of this? What are the three key shots I want? They can get all these other shots that they want, but I've got a couple I want on my list. Okay, so we can't get one of mine. How are we going to get something similar to it? Et cetera. It's all of this back and forth. Okay, turns out we can't get this up until then. What do we do about this and that?
@@ -401,7 +401,7 @@ It's not very many. You got to get it,
 and if you miss it,
 
 [00:14:20] Adam:  
-oh, you're screwed.
+Oh, you're screwed.
 
 [00:14:20] Will:  
 You miss the whole thing.
@@ -572,7 +572,7 @@ Yeah, that's Alameda Runway.
 Okay,
 
 [00:18:38] Adam:  
-so that's where Tesla has been testing their autonomous cars.
+So that's where Tesla has been testing their autonomous cars.
 
 [00:18:46] Will:  
 Where the car chase in the Matrix was right?
@@ -593,7 +593,7 @@ I didn't know that was the last one.
 That was the last time we filmed there, and I can. Barely describe to you how much work the crew put into assembling all that stuff,
 
 [00:19:09] Norm:  
-right? Because it's not like they were just in ready in M5 to dig out.
+Right? Because it's not like they were just in ready in M5 to dig out.
 
 [00:19:13] Adam:  
 No, no, no, no. In fact, most of the time they were making a lot of that stuff from scratch in
@@ -611,7 +611,7 @@ Because for some, you have a whole series of things, 200 objects or so.
 Right,
 
 [00:20:01] Norm:  
-they all get a fraction of the time on camera.
+They all get a fraction of the time on camera.
 
 [00:20:01] Adam:  
 Yeah,
@@ -647,7 +647,7 @@ Oh God! Yeah, days and days.
 So you had to hope for no rain, and
 
 [00:20:28] Adam:  
-yeah, all wow, all that.
+Yeah, all wow, all that.
 
 [00:20:29] Norm:  
 And you say it on camera, but the drive was it was difficult to stay straight.
@@ -665,7 +665,7 @@ about 55 seconds.
 Yeah,
 
 [00:20:41] Adam:  
-so most of the drive, I can't see.
+So most of the drive, I can't see.
 
 [00:20:44] Will:  
 Was were you getting radio directions a little bit right?
@@ -695,7 +695,7 @@ I don't want to err towards the camera car. I can't see on my right because I do
 Did you guys put the last couple of vans in the funnel on purpose, or was that just a happy accident?
 
 [00:21:40] Adam:  
-was no. It was it wasn't that we didn't put them in that orientation to funnel me towards the Impala. We did that because we weren't sure how much impetus I would have, and we didn't want them to stop me. So that was a compromise that Steve O, Steve Christiansen, my director, and I came up with at the very end. We just we moved them. It was really fun using a forklift. On cars, I didn't care about.
+Was no. It was it wasn't that we didn't put them in that orientation to funnel me towards the Impala. We did that because we weren't sure how much impetus I would have, and we didn't want them to stop me. So that was a compromise that Steve O, Steve Christiansen, my director, and I came up with at the very end. We just we moved them. It was really fun using a forklift. On cars, I didn't care about.
 
 [00:22:03] Will:  
 Oh my god! I can't imagine. Between that and when you did the vacuum lifter and then just dropped it from 60 feet or whatever, how much? How much fun?
@@ -719,7 +719,7 @@ I mean, aside from the obvious,
 we did. Jamie designed the front fin, and we put in an extra, I think, like 10,000 pounds on the backside to balance it,
 
 [00:22:22] Will:  
-okay,
+Okay,
 
 [00:22:22] Adam:  
 so that even when it hit stuff, it wouldn't dig into the ground. It would have some counterweight to it, and we also wanted the truck to have a lot of momentum.
@@ -731,7 +731,7 @@ Yeah.
 So we rented trench plates again; those giant steel plates they used to cover construction in the road. We rented a bunch of those and just welded them in place in the back. This is a great thing about trench plates: is you can weld them,
 
 [00:22:51] Will:  
-yeah, they don't care,
+Yeah, they don't care,
 
 [00:22:52] Adam:  
 and grind the welds, and as long as it's still a piece of steel, they don't care.
@@ -743,7 +743,7 @@ Low center of gravity and a lot of momentum. 50 miles per hour.
 14 speeds. I
 
 [00:23:01] Will:  
-were you having to shift during the run? Are you downshifting?
+Were you having to shift during the run? Are you downshifting?
 
 [00:23:04] Adam:  
 I at one point it kicked itself out of gear 70% of the way in,
@@ -758,10 +758,10 @@ and I downshifted back to seventh and back into eighth gear to get the last bit.
 Wow!
 
 [00:23:16] Norm:  
-yeah, people just look at the destruction.
+Yeah, people just look at the destruction.
 
 [00:23:17] Will:  
-so
+So
 
 [00:23:17] Adam:  
 There's so much. Also, understand that at the same time as I'm doing this, I'm still performing for the camera. I'm still trying to explain to the camera what's going on.
@@ -896,7 +896,7 @@ Okay.
 We you know we could have used 5,004, but we seem
 
 [00:27:34] Will:  
-that seems right.
+That seems right.
 
 [00:27:35] Norm:  
 Prices right.
@@ -923,7 +923,7 @@ That one left a crater.
 It did.
 
 [00:28:21] Will:  
-that's unusual.
+That's unusual.
 
 [00:28:22] Adam:  
 About Four feet deep. Ah, we've made a bunch of craters, but not that big. This was about probably 15 feet and 20 feet in diameter and about five six feet deep.
@@ -992,7 +992,7 @@ sweep it in.
 That was Oscars. That was Oscars. Well, it was Oscars Deli on Cesar Chavez at Missouri, which is right
 
 [00:30:00] Will:  
-where it looked perfectly, just like it.
+Where it looked perfectly, just like it.
 
 [00:30:02] Adam:  
 Yeah, no, it was absolutely amazing. That's one of my producers, Yvette is the one sweeping up in the background,
@@ -1082,7 +1082,7 @@ because it's just they worked you.
 Yeah,
 
 [00:34:42] Adam:  
-they didn't have to work me. I didn't need to be eased into it.
+They didn't have to work me. I didn't need to be eased into it.
 
 [00:34:45] Will:  
 I mean, just clear.
@@ -1127,7 +1127,7 @@ Yeah,
 it's again, it couldn't happen to a nicer team. I you know I'll go on and do that show as many times as they want. It was great,
 
 [00:35:59] Will:  
-awesome,
+Awesome,
 
 [00:36:00] Norm:  
 awesome. Until then you can find more of Adam on Tested.
@@ -1166,7 +1166,7 @@ Thank you, gentlemen.
 And send Adam tweets and well wishes. And we have a lot more stuff going on. Again, check. Wait for that video. We go to go behind the scenes of that the chase car that saws built. So that's going to be
 
 [00:36:46] Will:  
-really. It's really cool. Cool. And that'll do it for us. We'll see you guys next week. Thanks for watching.
+Really. It's really cool. Cool. And that'll do it for us. We'll see you guys next week. Thanks for watching.
 
 [00:36:46] Adam:  
 Thanks for watching.

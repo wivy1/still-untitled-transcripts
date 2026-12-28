@@ -41,7 +41,7 @@ Yes, oh absolutely. Yeah, but now we tweeted pictures.
 Oh wow.
 
 [00:02:03] Adam:  
-And so I was a. Seven foot tall Totoro.
+And so I was a seven foot tall Totoro.
 
 [00:02:06] John Scalzi:  
 You would not. You would not been able to move.
@@ -50,7 +50,7 @@ You would not. You would not been able to move.
 And I couldn't see except from a camera hidden under my leaf hat that I had a monitor inside. And I had so actually when I asked you to stand in front of me upstairs,
 
 [00:02:18] John Scalzi:  
-yeah,
+Yeah,
 
 [00:02:19] Adam:  
 what I was doing was I was using a sharpie because I had both my hands free inside the costume.
@@ -149,7 +149,7 @@ But I'm going to store him up. Because he's
 Because.
 
 [00:04:07] Adam:  
-yeah, it's like a happiness machine. How can you ever be sad? if Totoro is standing in your house waiting for you to get home.
+Yeah, it's like a happiness machine. How can you ever be sad? if Totoro is standing in your house waiting for you to get home.
 
 [00:04:12] John Scalzi:  
 This is a very very good question.
@@ -341,19 +341,19 @@ Yeah. She
 Yes, and. And we met, and it was just so great to meet her, and she knew my stuff, and I knew her stuff, and we're like, okay, for the first 20 minutes, wee at each other, and then we could like calm down and be like normal human beings. But you do, you have that you have that thing where you know someone you admire, like I had someone who was on Serenity come up and ask me to sign my book for them, and I was just like, oh, okay,
 
 [00:09:29] Adam:  
-yeah,
+Yeah,
 
 [00:09:30] John Scalzi:  
 that's fabulous,
 
 [00:09:31] Adam:  
-yeah. So it's always cool when that happens.
+Yeah. So it's always cool when that happens.
 
 [00:09:32] Norm:  
 Speaking of your books, we're we did a spoiler cast of your book. I think it's the only one we've done a few books before, but we discussed Redshirts,
 
 [00:09:39] John Scalzi:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:09:40] Norm:  
 on our podcast.
@@ -494,7 +494,7 @@ I do, so.
 and you're wearing a shirt inspired by Stranger Things, and we just saw before we started this,
 
 [00:13:43] Adam:  
-we saw great Stranger Things cosplay.
+We saw great Stranger Things cosplay.
 
 [00:13:45] Norm:  
 Well, I like the more inventive ones. This was a guy wearing the wall.
@@ -521,19 +521,19 @@ And that's one of the really cool things is that. Just the fact that people, whe
 But look, even look over here,
 
 [00:14:21] John Scalzi:  
-right.
+Right.
 
 [00:14:21] Adam:  
 We don't have footage of it, but this couple - they just grabbed some paper,
 
 [00:14:25] John Scalzi:  
-right.
+Right.
 
 [00:14:26] Adam:  
 They needed to do something,
 
 [00:14:28] John Scalzi:  
-right.
+Right.
 
 [00:14:28] Adam:  
 And that need, even when it's just crayons and construction paper, even especially when it's crayons and construction paper, inspires me when I see people doing it.
@@ -545,7 +545,7 @@ Right. It says I am part of this too. Right. You know, this is what I identify w
 And also, even if you're not wearing the costume, on the other end, the appreciation of it. I find that ahead of big cons, I want to binge shows or watch new shows so I can spot the things,
 
 [00:14:56] John Scalzi:  
-right. Oh, oh, yeah.
+Right. Oh, oh, yeah.
 
 [00:14:57] Norm:  
 So I can appreciate it because it's a reciprocal relationship.
@@ -569,7 +569,7 @@ Yep.
 Where you have something from Minecraft plus something from Stranger Things,
 
 [00:15:18] Adam:  
-right?
+Right?
 
 [00:15:18] John Scalzi:  
 And you put it all together, and you're like, I would not have thought about that, but damn if that does not work.
@@ -626,7 +626,7 @@ Well, this was a prop master. They were like, prop master. He has to carry somet
 And then someone writing the novelization had to write. Okay, I guess that was must have been the computer core. Right,
 
 [00:16:42] Adam:  
-right, exactly.
+Right, exactly.
 
 [00:16:43] John Scalzi:  
 I have a t. I have a t-shirt that I made specific, which says, " I am here to usurp your narrative." And the reason that I have that t-shirt is it is a tribute to the minor characters that once you start writing them, they. Take over and have a life of their own, because when I'm writing my books, I will find characters that I just need somebody there.
@@ -704,7 +704,7 @@ Right.
 And he does that because you know that the fans were like, I want to know more about. He's the only guy besides the main characters who is in all three. But I want know. I want to know more about him. I want to know more about Wedge.
 
 [00:18:42] Adam:  
-And as people interested in esoterica and collecting information and stuff, we're I think all three of us completists, right? We get to start to learn something, and we tease out a bit of that thread, and we start to pull, and we just want to. Keep on pulling as long as that thread's going to afford it.
+And as people interested in esoterica and collecting information and stuff, we're I think all three of us completists, right? We get to start to learn something, and we tease out a bit of that thread, and we start to pull, and we just want to keep on pulling as long as that thread's going to afford it.
 
 [00:19:00] John Scalzi:  
 Right, right, right,
@@ -716,7 +716,7 @@ and that's what this is all about.
 Right,
 
 [00:19:03] Adam:  
-it's all about that. Like I'm going to need to read everything ever about this.
+It's all about that. Like I'm going to need to read everything ever about this.
 
 [00:19:05] Norm:  
 The books and the TVs are just tiny windows into worlds that exist in there

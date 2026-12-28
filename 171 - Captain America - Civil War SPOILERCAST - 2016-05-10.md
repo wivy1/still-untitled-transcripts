@@ -113,7 +113,7 @@ So many people saw that at my theater that the escalators were broken by Sunday 
 So I found myself wondering if the movie was tanking because at the Kabuki,
 
 [00:02:42] Will:  
-yeah,
+Yeah,
 
 [00:02:42] Adam:  
 Sundance yesterday's noon show, like there was no one in the theater.
@@ -239,7 +239,7 @@ But maybe that was the point.
 Yeah,
 
 [00:05:26] Adam:  
-could be absolutely. But this last season, it actually surpasses the first season.
+Could be absolutely. But this last season, it actually surpasses the first season.
 
 [00:05:33] Will:  
 Really?
@@ -335,7 +335,7 @@ So as 21st century, yeah. that's what you do.
 It's called catastrophe, and. It is so. Rob Delaney,
 
 [00:07:52] Will:  
-he's a great, awful Twitter follow, by the way.
+He's a great, awful Twitter follow, by the way.
 
 [00:07:54] Unknown speaker:  
 Oh really?
@@ -515,7 +515,7 @@ No.
 Yeah,
 
 [00:12:17] Will:  
-we'll have that conversation later this year.
+We'll have that conversation later this year.
 
 [00:12:18] Adam:  
 Adams, yeah, Adams is like a venal, totally angry, paranoid nut job. Is that how he comes across?
@@ -926,7 +926,7 @@ spoilercast starts now.
 If this, if yeah, I think you're right. Superhero movies are great. This is one of the great superhero movies. It's just not as great as
 
 [00:21:21] Norm:  
-would you guys agree that the individual moments are better than the sum of the parts.
+Would you guys agree that the individual moments are better than the sum of the parts.
 
 [00:21:28] Will:  
 Yes, absolutely.
@@ -977,7 +977,7 @@ but Tony Stark says as much in the movie.
 Yeah, like
 
 [00:22:30] Will:  
-wow, like that was the least believable part of the whole thing. If you put Tony Stark and Marisa Tomei in the same room, he's not going to be able to control himself.
+Wow, like that was the least believable part of the whole thing. If you put Tony Stark and Marisa Tomei in the same room, he's not going to be able to control himself.
 
 [00:22:37] Adam:  
 I love a little age appropriate flirting too. Yeah, thank you, movies.
@@ -1037,13 +1037,13 @@ And grabs his shoulders, which was an impromptu moment. They wrote that like tha
 Well, let's also point out that I mean, you say it's a great time for good action hero movies. One of the reasons is because all of the casts are top notch actors. Really, I mean, I will defend every single one of them as really among the best actors. Chris, Chris, sorry, Chris Evans is amazing as Cap. All of the supporting smaller characters, I Robert Downey Jr. Of course, it's like it's and again the
 
 [00:24:12] Norm:  
-they got their money's worth when they paid for Robert Downey Jr.
+They got their money's worth when they paid for Robert Downey Jr.
 
 [00:24:14] Adam:  
 Really, I thought
 
 [00:24:15] Will:  
-well, and I was excited to see Robert Downey Jr. Not jammed into the Iron Man suit the entire time. Like they actually spent. Like Robert Downey Jr. being Tony Stark is much more interesting to me than Robert Downey Jr. being Iron Man at this point. Like
+Well, and I was excited to see Robert Downey Jr. Not jammed into the Iron Man suit the entire time. Like they actually spent. Like Robert Downey Jr. being Tony Stark is much more interesting to me than Robert Downey Jr. being Iron Man at this point. Like
 
 [00:24:30] Adam:  
 I think he feels the same way.
@@ -1070,7 +1070,7 @@ A black man just stole a whole movie.
 Oh yeah,
 
 [00:24:49] Adam:  
-that was good. Black Panther. No, so again, one more thing with Spider Man. I thought the physicality of the action scenes was fantastic, especially the kinematics of Spider Man's moving through the space. And at the point when Spider Man goes, hey, okay, so that shield doesn't obey any of the laws of physics.
+That was good. Black Panther. No, so again, one more thing with Spider Man. I thought the physicality of the action scenes was fantastic, especially the kinematics of Spider Man's moving through the space. And at the point when Spider Man goes, hey, okay, so that shield doesn't obey any of the laws of physics.
 
 [00:25:08] Will:  
 Oh yeah, it's great.
@@ -1085,7 +1085,7 @@ and they crank up their shutter, so everything was a little bit faster. That sce
 More than eight, it's 12,
 
 [00:25:40] Norm:  
-um, or
+Um, or
 
 [00:25:40] Will:  
 11.
@@ -1103,13 +1103,13 @@ I mean, I feel like we've been talking about that since the Watchmen,
 probably
 
 [00:26:08] Will:  
-right, right, and or maybe Kingdom Come. I don't know, whatever some comic book arc 20 years ago. I hope that we can go back to just punching people and not thinking about the civilian casualties quite as much. The thing about the airport sequence to me. Is that it was incredibly coherent. This is the thing I loved about the Winter Soldier too. Is at no point did I get lost in action. At no point did I think, oh, where? Hold on, where is Black Widow and Black Panther? Where what are they doing standing?
+Right, right, and or maybe Kingdom Come. I don't know, whatever some comic book arc 20 years ago. I hope that we can go back to just punching people and not thinking about the civilian casualties quite as much. The thing about the airport sequence to me. Is that it was incredibly coherent. This is the thing I loved about the Winter Soldier too. Is at no point did I get lost in action. At no point did I think, oh, where? Hold on, where is Black Widow and Black Panther? Where what are they doing standing?
 
 [00:26:34] Adam:  
 It's almost like the opposite of Bayhem.
 
 [00:26:36] Will:  
-yeah, it really is.
+Yeah, it really is.
 
 [00:26:37] Norm:  
 And it's day daytime, complete bright daytime. You can't hide things in shadows.
@@ -1130,7 +1130,7 @@ it's yeah,
 you still know where he is. You know that he's swinging around the yeah, like it's really hard to do those tracking shots. Like the thing that J J Abrams did in the Force Awakens in the Jakku Millennium Falcon escape sequence,
 
 [00:27:01] Norm:  
-right?
+Right?
 
 [00:27:01] Will:  
 Where he's doing all these tracked camera shots, you have no idea where the actual spaceship is in those, or what the relationship to the ground is,
@@ -1172,19 +1172,19 @@ Hmm.
 Like completely isolated nation. Like, he's actually very ambivalent. They introduce him as a character because he doesn't pick a side. He has no side. He just has revenge
 
 [00:28:12] Adam:  
-right
+Right
 
 [00:28:12] Norm:  
 as his motivation, and so he's like a wild card. You know,
 
 [00:28:15] Will:  
-he's his own interest.
+He's his own interest.
 
 [00:28:16] Norm:  
 Exactly, but they bring him in. Ties perfectly with you know the vibranium storyline, so it makes sense in that universe, and completely equal to any character. Like
 
 [00:28:29] Adam:  
-yeah,
+Yeah,
 
 [00:28:29] Norm:  
 that chase scene with him and Bucky and Captain America running through the garage.
@@ -1211,10 +1211,10 @@ just don't watch it.
 I mean, it was equivalent to you know Dark Knight when Batman does Joker gets the motorcycle around the big trailer and then flips the Joker up and then he does that. spin with the Batpod. It's like just like nice little
 
 [00:29:18] Adam:  
-right, right,
+Right, right,
 
 [00:29:18] Norm:  
-nice moments.
+Nice moments.
 
 [00:29:20] Will:  
 Well, it’s a punchline on the action sequence,
@@ -1325,7 +1325,7 @@ So I think that's where it falls apart a little bit because while it did its job
 Totally. No, no, no,
 
 [00:32:10] Norm:  
-yeah, that's as their job in and the business of making movies. They did that. The idea of bringing Spider Man in, the whole idea is that. Spider-Man's supposed to be the emotional center of the movie. Like he's supposed to be the one that gets tugged between both sides.
+Yeah, that's as their job in and the business of making movies. They did that. The idea of bringing Spider Man in, the whole idea is that. Spider-Man's supposed to be the emotional center of the movie. Like he's supposed to be the one that gets tugged between both sides.
 
 [00:32:24] Adam:  
 Oh, really?
@@ -1349,7 +1349,7 @@ They didn't because it was more of a cameo role to just bring him. in to even ou
 I think
 
 [00:32:37] Norm:  
-that was.
+That was.
 
 [00:32:38] Adam:  
 I feel like he was in just.
@@ -1388,7 +1388,7 @@ Right,
 that could be
 
 [00:33:12] Will:  
-thanks, North Korea.
+Thanks, North Korea.
 
 [00:33:15] Norm:  
 Yeah. Oh, other great moments. Domestic Vision.

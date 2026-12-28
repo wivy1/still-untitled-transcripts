@@ -137,7 +137,7 @@ Boom. Yeah, and there was an extra seat, so three people.
 Yeah,
 
 [00:03:33] Rebecca:  
-yeah,
+Yeah,
 
 [00:03:33] Adam:  
 like less than $2,000. That's totally reasonable way to get to Fresno.
@@ -197,7 +197,7 @@ Okay, that's good.
 Okay.
 
 [00:04:40] Norm:  
-yeah. Okay, it's not coffee.
+Yeah. Okay, it's not coffee.
 
 [00:04:44] Adam:  
 What's that?
@@ -299,7 +299,7 @@ It's too early in the morning for that.
 Jon Ronson,
 
 [00:06:26] Norm:  
-yes,
+Yes,
 
 [00:06:26] Adam:  
 your friend
@@ -332,7 +332,7 @@ and he did a wonderful doc called Stanley Kubrick's Boxes. Yes, he's amazing, an
 Oh,
 
 [00:06:42] Adam:  
-you've got to see it.
+You've got to see it.
 
 [00:06:53] Rebecca:  
 He has not informed me of this.
@@ -386,7 +386,7 @@ And difference between psychopath and sociopath,
 which I can never remember.
 
 [00:08:54] Rebecca:  
-little to none.
+Little to none.
 
 [00:08:55] Norm:  
 Little, very okay.
@@ -563,7 +563,7 @@ So yeah, that was a really really fun build, and I had this moment where Joey Jo
 And from a production standpoint, it's like, oh, we need to… the story needs the happy ending, or needs something satisfying,
 
 [00:14:21] Rebecca:  
-yeah, or at least Adam getting impaled on a Strandbeest.
+Yeah, or at least Adam getting impaled on a Strandbeest.
 
 [00:14:23] Adam:  
 Well, and so you know what's funny is, is that you were, I'm sure you were wondering and worrying slightly. It's like, well, if this doesn't work, how do we wrap this up in a way that's narratively interesting? You're thinking like a producer. The only difference between that and MythBusters is that my producer Steve, who's known me longer than you have, would have come up and be like, " Mate, how are we going to get out of this if you can't make it work? It's going to be a dog's breakfast." I know it's a terrible Australian accent. I apologize.
@@ -596,7 +596,7 @@ No, and it was really fun to have people watch.
 Yeah, and it was a good crowd. A lot of people made it out just for that. Had heard about it on the podcast, and either were in town or like some. I think someone flew in from Dallas. There were a couple of overseas people who spent the day, and like they were on vacation for a week in San Francisco, and they spent one of their days here. Watching and building.
 
 [00:15:55] Adam:  
-that's far out.
+That's far out.
 
 [00:15:55] Rebecca:  
 That is cool, and it's good for the Exploratorium too.
@@ -659,7 +659,7 @@ It was. I ended up not getting sick remarkably, but I sat there for the rest of 
 When you when I do meet and greets, I've mentioned this on the podcast before. The whole trick is, shake hands with your right hand, touch your face with your left. Just don't ever,
 
 [00:17:40] Rebecca:  
-yeah. I, I've internalized that.
+Yeah. I, I've internalized that.
 
 [00:17:43] Norm:  
 Just don't touch your face.
@@ -710,10 +710,10 @@ I mean, can't you just wipe your hand on your jeans?
 Once you get the no,
 
 [00:18:16] Rebecca:  
-no,
+No,
 
 [00:18:16] Adam:  
-no.
+No.
 
 [00:18:16] Rebecca:  
 Okay. Well, that's the difference between a serious pool player
@@ -830,7 +830,7 @@ Mm-hmm.
 Yeah,
 
 [00:21:59] Adam:  
-you wanted to get this across to me, so it's important to you to have. Okay, cool. That tells me a lot about you.
+You wanted to get this across to me, so it's important to you to have. Okay, cool. That tells me a lot about you.
 
 [00:22:07] Rebecca:  
 And I think you are right. I think that was like textbook negging.
@@ -884,10 +884,10 @@ Right. And that's the moment at which I feel violated. That's the moment at whic
 If you're a white person and you heard that story and you're like, " Yeah, like me, like yeah," that I hate that. Now you know what a microaggression is,
 
 [00:23:44] Adam:  
-right? Right. And imagine, yeah, exactly. That's a microaggression
+Right? Right. And imagine, yeah, exactly. That's a microaggression
 
 [00:23:48] Rebecca:  
-right there. Yeah. Yeah. What were you talking about?
+Right there. Yeah. Yeah. What were you talking about?
 
 [00:23:49] Norm:  
 I don't know. I was talking. Oh, yeah, yeah. I was talking about small conventions, also, because this past weekend I was also at a small convention.
@@ -935,7 +935,7 @@ Yeah, it's a rentable prop, right?
 Yeah,
 
 [00:25:21] Norm:  
-yeah. Or when that computer company went out of business, all the prop companies bought that computer up and then put in better light bulbs.
+Yeah. Or when that computer company went out of business, all the prop companies bought that computer up and then put in better light bulbs.
 
 [00:25:21] Adam:  
 Amazing!
@@ -1052,13 +1052,13 @@ Yeah, and like the thread was amazing because they had photos from every angle s
 This is oh, usually
 
 [00:27:33] Rebecca:  
-it's great.
+It's great.
 
 [00:27:33] Adam:  
 Some of the most vigorous research happens between the first trailer,
 
 [00:27:37] Rebecca:  
-right,
+Right,
 
 [00:27:37] Adam:  
 and the film coming out because a lot of RPFers set as their goal the movie premiere to have a complete costume.
@@ -1163,7 +1163,7 @@ It's a square of a prime.
 I'm old now, but my TED talk is all about that, and it's really specifically about what it means, what's going on when you put on a costume, what that feels like, because for me, it's a very Clearly, very powerful driving force and
 
 [00:29:51] Rebecca:  
-yeah, you are kind of into it.
+Yeah, you are kind of into it.
 
 [00:29:53] Adam:  
 I am a little bit into it.
@@ -1178,16 +1178,16 @@ We've made a comprehensive list now of the costumes in my shop, and we're workin
 God, and that's just complete. That's not even like a random head here,
 
 [00:30:14] Adam:  
-right? No,
+Right? No,
 
 [00:30:15] Rebecca:  
-yeah.
+Yeah.
 
 [00:30:16] Adam:  
 There is all sorts of helmets that aren't part of costumes here,
 
 [00:30:16] Rebecca:  
-right?
+Right?
 
 [00:30:16] Adam:  
 But yeah, it's a 70 complete full.
@@ -1208,7 +1208,7 @@ Rebecca, do you have anything to talk about that's coming up in the next couple 
 Ah, oh gosh. Well, there is Comic Con
 
 [00:30:32] Adam:  
-right
+Right
 
 [00:30:32] Rebecca:  
 coming up.
@@ -1268,7 +1268,7 @@ Oh, right.
 I was walking downtown this weekend, and you could tell the hordes of. Like people, oh, is that a tour group outside the SF MOMA? No,
 
 [00:31:59] Rebecca:  
-nope.
+Nope.
 
 [00:31:59] Norm:  
 They were just all their phones
@@ -1352,7 +1352,7 @@ bird watching will be waiting.
 Oh dear,
 
 [00:33:25] Adam:  
-what?
+What?
 
 [00:33:26] Rebecca:  
 No,
@@ -1394,7 +1394,7 @@ No, we can't end there. Really?
 Yeah, on your yeah, it's a
 
 [00:33:47] Adam:  
-it’s a terrible place to end. I'm sorry.
+It’s a terrible place to end. I'm sorry.
 
 [00:33:51] Rebecca:  
 Is are we really ending there?

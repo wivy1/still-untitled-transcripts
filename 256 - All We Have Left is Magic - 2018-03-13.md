@@ -95,7 +95,7 @@ There's a sequence. They show the world with Paddington, and then they show the 
 Oh my gosh! Like Harry in It's a Wonderful Life.
 
 [00:01:38] Will:  
-Think about Shaun of the Dead and Hot Fuzz. Right. It's the same kind of. British comedy. Very very well done.
+Think about Shaun of the Dead and Hot Fuzz. Right. It's the same kind of british comedy. Very very well done.
 
 [00:01:43] Adam:  
 All right.
@@ -653,7 +653,7 @@ and we all love Westworld, the TV show,
 Mm-hmm.
 
 [00:18:59] Norm:  
-right? Did you see that at South by they set up a Westworld activation?
+Right? Did you see that at South by they set up a Westworld activation?
 
 [00:19:02] Will:  
 They did. This is the second time they've done it.

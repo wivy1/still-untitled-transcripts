@@ -647,7 +647,7 @@ let’s Inception back up.
 Okay.
 
 [00:16:00] Adam:  
-we Inception back up. Norm gave me a segue, and I was slightly distracted. A. But I have an announcement, which is just went live this morning, announced by the White House. The announcement is a. Nation of Makers. It is a nonprofit that we just released a press release today. A nonprofit that hopes to provide a structure by which makerspaces all over the country can communicate with each other and share ideas, material, playbooks, inspiration, and energy.
+we Inception back up. Norm gave me a segue, and I was slightly distracted. A. But I have an announcement, which is just went live this morning, announced by the White House. The announcement is a Nation of Makers. It is a nonprofit that we just released a press release today. A nonprofit that hopes to provide a structure by which makerspaces all over the country can communicate with each other and share ideas, material, playbooks, inspiration, and energy.
 
 [00:16:33] Will:  
 Oh man, that is so cool!
@@ -761,7 +761,7 @@ It was literally, I couldn’t -
 that's incredible. He like tipped a switch in my brain and I didn't even know it got tipped. I was in Toronto this weekend. I did an appearance and ended up emceeing Chris Hadfield, Chris Hadfield's Generator, which was a lovely variety show performance about two and a half hours long at Massey Hall in Toronto on Saturday night. We had pretty much a full house of really one of the best crowds I've performed for in a long time. Just loving, really smart, really engaged. It was fantastic. A couple people were there who were on your Arctic trip.
 
 [00:23:02] Norm:  
-yeah, on the Generator Arctic trip, yeah, Tom Scott and I believe Vivienne Gucwa, photographer from New York and YouTuber, yeah, they were there. I don't know about the other presenters. Can you tell us about some of their presentations or some?
+Yeah, on the Generator Arctic trip, yeah, Tom Scott and I believe Vivienne Gucwa, photographer from New York and YouTuber, yeah, they were there. I don't know about the other presenters. Can you tell us about some of their presentations or some?
 
 [00:23:16] Adam:  
 We had a wonderful. We had this wonderful autistic comedian who was really brilliant. He was. Hilarious! We had an appearance from the Lucky Iron Fish Company, a local entrepreneur who built a lucky iron fish. He sells for dirt cheap, and you throw it in your pot and you boil your stew, and it gives you all your [speaker unclear: Norm / Adam] daily dose of [speaker unclear: Norm / Adam] iron.
@@ -812,7 +812,7 @@ right?
 Oh, yeah.
 
 [00:24:18] Adam:  
-He looked for a thing that was lucky and. Symbolized food, you threw it in the pot, and in 10 minutes, you gave you 70 10 minutes of boiling in the pot gave you 70% of your day's needs of iron, Oh, and it eliminated anemia.
+He looked for a thing that was lucky and symbolized food, you threw it in the pot, and in 10 minutes, you gave you 70 10 minutes of boiling in the pot gave you 70% of your day's needs of iron, Oh, and it eliminated anemia.
 
 [00:24:32] Will:  
 That's amazing!

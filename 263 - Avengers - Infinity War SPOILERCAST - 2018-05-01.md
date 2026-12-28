@@ -203,7 +203,7 @@ Well, I was lucky enough to spend a. I don't know if I mentioned this on the pod
 So you have some news as well. I believe.
 
 [00:07:27] Adam:  
-yes, yes, yes. We announced this at Silicon Valley Comic Con, but I have signed on to go back to television. Dun dun dun! It's been two and a half years since I've been in television production to host and produce MythBusters Junior, a MythBusters spinoff show starring six amazing science kids.
+Yes, yes, yes. We announced this at Silicon Valley Comic Con, but I have signed on to go back to television. Dun dun dun! It's been two and a half years since I've been in television production to host and produce MythBusters Junior, a MythBusters spinoff show starring six amazing science kids.
 
 [00:07:51] Will:  
 Cool,
@@ -281,7 +281,7 @@ I can't wait to see it. Yeah.
 It's all led to this.
 
 [00:09:51] Adam:  
-It has all led to this. I well, so I will say that the announcement for this went on at the upfronts in New York, and I got to spend a couple of days with. All of the legacy Discovery and Scripps talent. You might not know that Discovery recently bought the Scripps network, so they now have 18 different channels in the Discovery family. I saw my old friend Alton Brown, my old friends the Tuttles from American Chopper, Cash Cab. I saw I hung out with Valerie Bertinelli because she's on Scripps. She was amazing. Martha Stewart was there. The gold, all the captains, Keith Sig from Deadliest Catch.
+It has all led to this. I well, so I will say that the announcement for this went on at the upfronts in New York, and I got to spend a couple of days with All of the legacy Discovery and Scripps talent. You might not know that Discovery recently bought the Scripps network, so they now have 18 different channels in the Discovery family. I saw my old friend Alton Brown, my old friends the Tuttles from American Chopper, Cash Cab. I saw I hung out with Valerie Bertinelli because she's on Scripps. She was amazing. Martha Stewart was there. The gold, all the captains, Keith Sig from Deadliest Catch.
 
 [00:10:26] Will:  
 Oh, right.
@@ -1199,7 +1199,7 @@ No, no, I guess not.
 I think like part of the other part of that sequence was really neat for me is you see the wake that Thanos leaves behind him. Like you get a hint of that on the spaceship at the beginning. You see it on Titan and the other places that he's been. You see it in the Gamora flashbacks, which we have to talk about in a minute. But the Dinklage world where he just like leaves the one guy behind that can help him and kills everybody else because it's the easiest thing to do.
 
 [00:33:43] Norm:  
-Well, it also establishes some continuity in the. Science fantasy aspect of all, like what does this gauntlet mean? Well, it was made in the same place Thor's hammer was made
+Well, it also establishes some continuity in the science fantasy aspect of all, like what does this gauntlet mean? Well, it was made in the same place Thor's hammer was made
 
 [00:33:52] Adam:  
 Right.
@@ -1673,7 +1673,7 @@ They let you see each one.
 And they let Peter Parker cry out to Tony Stark.
 
 [00:48:24] Adam:  
-And because I hadn't seen any of the. Trailers. I had no idea that people were going to die in this movie. I kept on thinking, " How do they get out of this?" Well, wait. I got a really wow. I got. There's got a lot of work to do. And then the credits came up.
+And because I hadn't seen any of the trailers. I had no idea that people were going to die in this movie. I kept on thinking, " How do they get out of this?" Well, wait. I got a really wow. I got. There's got a lot of work to do. And then the credits came up.
 
 [00:48:39] Will:  
 Yeah.
@@ -1745,7 +1745,7 @@ What do you think? I'm curious what Josh Brolin wears for the mocap sessions. Is
 Well, that so. Norm pointed this out earlier, but like as Thanos got as the glove got more powerful, Thanos was wearing less and less clothing. The whole way through the movie.
 
 [00:50:37] Adam:  
-oh, interesting. It's so I can't wait to see I can't wait to see more detailed shots of the filming gauntlet. I've not been a fan up till now, but now I'm a fan.
+Oh, interesting. It's so I can't wait to see I can't wait to see more detailed shots of the filming gauntlet. I've not been a fan up till now, but now I'm a fan.
 
 [00:50:53] Will:  
 You're ready to go.

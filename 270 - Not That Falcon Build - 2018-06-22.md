@@ -443,7 +443,7 @@ Well, the really cool thing that unlike one of the you know puzzles all one colo
 Oh, people just used whatever filament they had.
 
 [00:10:37] Adam:  
-no, no, Well, actually, the there was a specific thing, and it was this. Send it to us in a skin tone.
+No, no, Well, actually, the there was a specific thing, and it was this. Send it to us in a skin tone.
 
 [00:10:45] Will:  
 Oh, that's super smart. That's so good.
@@ -545,7 +545,7 @@ It’s a great train ride.
 was just an exceptional.
 
 [00:14:01] Adam:  
-Yeah, I've done it from Emeryville to. Chicago, but not the other way.
+Yeah, I've done it from Emeryville to Chicago, but not the other way.
 
 [00:14:04] Norm:  
 California Zephyr five.
@@ -599,7 +599,7 @@ Sounds good. Oh, so the dinosaur one of the big dinosaur chairs was at NOMCON an
 Oh man.
 
 [00:15:48] Will:  
-oh that sounds awesome
+Oh that sounds awesome
 
 [00:15:49] Adam:  
 yeah
@@ -611,7 +611,7 @@ and then this year for San Diego it's gonna be Star Wars themed
 ooh yeah yeah and we are helping test as part of this.
 
 [00:15:57] Norm:  
-yes yes
+Yes yes
 
 [00:15:58] Will:  
 that's awesome
@@ -704,7 +704,7 @@ those organizations
 Right, right, right.
 
 [00:18:16] Will:  
-right it's the thing I always say about Maker Faire which is I love that by the time a kid is walking around Maker Faire for four hours they're so tired of seeing robots they're like no dad I don't need to see another robot you know let's like what those kids that saw enough robots by like at age five I could have never gotten tired of seeing robots
+Right it's the thing I always say about Maker Faire which is I love that by the time a kid is walking around Maker Faire for four hours they're so tired of seeing robots they're like no dad I don't need to see another robot you know let's like what those kids that saw enough robots by like at age five I could have never gotten tired of seeing robots
 
 [00:18:16] Adam:  
 right right right

@@ -104,7 +104,7 @@ and you know TV show showrunners and you were invigorated.
 Yeah,
 
 [00:01:49] Norm:  
-it feels like this is the perfect time to not let that energy wane to roll into. Another production.
+it feels like this is the perfect time to not let that energy wane to roll into another production.
 
 [00:01:55] Adam:  
 And these aren't. It's not like this is seasonal. These are just new modes of working. So for the longest time, we did all the tested stuff while I was shooting full time.
@@ -644,7 +644,7 @@ Logan Lucky is wonderful I really enjoyed it
 It's spectacular.
 
 [00:14:55] Adam:  
-absolutely great Katherine Waterston. I love her. I love her.
+Absolutely great Katherine Waterston. I love her. I love her.
 
 [00:14:55] Norm:  
 Yes,

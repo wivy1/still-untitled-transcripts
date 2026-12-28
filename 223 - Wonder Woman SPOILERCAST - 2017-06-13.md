@@ -794,7 +794,7 @@ I don’t know.
 I don't know if they listed in the film.
 
 [00:30:21] Norm:  
-when we saw it. It was funny because we saw it with Czech subtitles,
+When we saw it, it was funny because we saw it with Czech subtitles,
 
 [00:30:26] Adam:  
 right?
@@ -1187,7 +1187,7 @@ I since the very beginning of my love for action movies, which I bring to the su
 Yes.
 
 [00:40:48] Adam:  
-really, really scary. And the Ares was not terrifying.
+Really, really scary. And the Ares was not terrifying.
 
 [00:41:33] Danica:  
 At all.
@@ -1298,7 +1298,7 @@ I would just it would be my preference that they don't jump directly to modern d
 Yeah, yeah.
 
 [00:45:34] Danica:  
-Especially when just Wonder Woman's history in general is so interesting to like bring her just from the. World War One into right now is too bad. Like,
+Especially when just Wonder Woman's history in general is so interesting to like bring her just from the World War One into right now is too bad. Like,
 
 [00:45:41] Adam:  
 I totally agree. I think that I think you're both right. I think that a past, a pre-history, another pre-history film makes total sense within this canon. Yeah. So I think it's a good place to wrap this.

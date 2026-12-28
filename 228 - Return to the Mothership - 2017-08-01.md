@@ -533,7 +533,7 @@ And then we yeah.
 I think it's hard. I'm so bad at taking time off because I was even just doing. I mean, I'm I'm starting to. I've been like dealing with some burnout symptoms, and I'm forcing myself to take proper weekends and like try and stay off the internet as much as possible. But it's like yesterday, I had a whole Sunday at my disposal, and I'm like, should I build something? And then I just started. I started going through my entire workshop and just throwing out stuff that I don't need and sorting through screws and stuff like that. I just like can't relax. Like relaxing is not relaxing for me.
 
 [00:16:11] Adam:  
-The same. No, I'm addicted to getting stuff done, and getting stuff done is relaxing. So, last week on eBay, I managed to win an auction for a piece of Apollo hardware. You were there when I was bidding on. I won a checklist pocket worn on the I think the left or right leg of the A7L suits. My pocket was made in the Apollo 15 and later era. I picked it up for a reasonable sum of dough, but I got it last week, and so I spent Sunday doing a detailed drawing of all of its dimensions and measurements. And this is something that we'll release on Tested because I'd love to. I want to make these dimensions and the layout of this bag public. So I just had fun. We had craft day. My wife was doing some collages at the dining room table, and I was doing drawing and drawing. Yeah, and we cooked last night. That was another thing we haven't done in a long time. Good job. We had our friends over who are vegetarians, so we did an entire entirely vegetarian meal. I made a soup. I made a zucchini corn and. Onion soup with basil that was phenomenal, and then Julia made this incredible street corn, and my son thing one, and Julia did a kind of a caprese salad. It was a really yummy meal.
+The same. No, I'm addicted to getting stuff done, and getting stuff done is relaxing. So, last week on eBay, I managed to win an auction for a piece of Apollo hardware. You were there when I was bidding on. I won a checklist pocket worn on the I think the left or right leg of the A7L suits. My pocket was made in the Apollo 15 and later era. I picked it up for a reasonable sum of dough, but I got it last week, and so I spent Sunday doing a detailed drawing of all of its dimensions and measurements. And this is something that we'll release on Tested because I'd love to. I want to make these dimensions and the layout of this bag public. So I just had fun. We had craft day. My wife was doing some collages at the dining room table, and I was doing drawing and drawing. Yeah, and we cooked last night. That was another thing we haven't done in a long time. Good job. We had our friends over who are vegetarians, so we did an entire entirely vegetarian meal. I made a soup. I made a zucchini corn and onion soup with basil that was phenomenal, and then Julia made this incredible street corn, and my son thing one, and Julia did a kind of a caprese salad. It was a really yummy meal.
 
 [00:17:37] Norm:  
 Cooking,
@@ -611,7 +611,7 @@ Yeah, I bought a like a. The biggest thing I bought was a Batwing from the Batma
 Ooh.
 
 [00:19:22] Norm:  
-and. Not because the movie's great, but because the design of that airplane - it's almost like the alien character. Like it's in the film for very short period.
+and not because the movie's great, but because the design of that airplane - it's almost like the alien character. Like it's in the film for very short period.
 
 [00:19:32] Adam:  
 Yeah.
@@ -758,7 +758,7 @@ Monday morning first thing we watched a horror movie. You did really well. You s
 wasn't it wasn't horror horror There were some jump scares.
 
 [00:23:51] Adam:  
-when the chestburster came out. So that chestburster, when it came out, made cinema history as the most disturbing thing that anyone had ever put to film in 1980.
+When the chestburster came out. So that chestburster, when it came out, made cinema history as the most disturbing thing that anyone had ever put to film in 1980.
 
 [00:24:01] Simone:  
 I were on the internet. I've seen way more disturbing things. No, it was a good movie. I was really surprised by it. Yeah, but yeah, we should definitely maybe Blade Runner.

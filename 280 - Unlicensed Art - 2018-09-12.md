@@ -401,7 +401,7 @@ I'm also interested from the artist perspective how important having something l
 Like Holly?
 
 [00:11:49] Norm:  
-yeah, but then that means that they give away the rights to their work to Disney, and Disney gets to put all of their work on T-shirts, and they never see a cent of that.
+Yeah, but then that means that they give away the rights to their work to Disney, and Disney gets to put all of their work on T-shirts, and they never see a cent of that.
 
 [00:11:57] Will:  
 Well, I think you, if you're the artist and you're doing that work for hire and you're established, then you charge what you charge and know that you're never going to see residuals. Continue to income from that.
@@ -815,7 +815,7 @@ Wait, and there's a whole level of buyer beware there.
 Yeah, that was elaborate, wasn’t it?
 
 [00:27:02] Will:  
-really intense.
+Really intense.
 
 [00:27:03] Norm:  
 Like getting in.

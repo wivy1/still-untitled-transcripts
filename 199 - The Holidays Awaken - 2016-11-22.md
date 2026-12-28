@@ -1223,7 +1223,7 @@ Because I want to talk about
 This is a serious conversation.
 
 [00:23:20] Norm:  
-yes, gift. Yes,
+Yes, gift. Yes,
 
 [00:23:20] Will:  
 important stuff.
@@ -1517,7 +1517,7 @@ Yeah.
 Yes.
 
 [00:29:51] Will:  
-We're also I don't know, I probably we might have some special Thanksgiving stuff that will help you demo virtual reality to your friends and family when they come to your house on Thursday. So if that sounds like something that might be interesting, then maybe load up Steam and. Update your Foo app tomorrow.
+We're also I don't know, I probably we might have some special Thanksgiving stuff that will help you demo virtual reality to your friends and family when they come to your house on Thursday. So if that sounds like something that might be interesting, then maybe load up Steam and update your Foo app tomorrow.
 
 [00:29:51] Adam:  
 Brilliant.

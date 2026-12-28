@@ -248,7 +248,7 @@ Well, and obviously we're interviewing people, many of whom are actively working
 Skull Island Kong.
 
 [00:07:44] Adam:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:07:46] Will:  
 Which was really well, good,
@@ -347,7 +347,7 @@ Should we talk about how it's the best September 11th ever, or how?
 Well, so
 
 [00:11:49] Will:  
-I'm making a joke about our. President, our Commander in Chief, talking through the moment of silence this morning.
+I'm making a joke about our President, our Commander in Chief, talking through the moment of silence this morning.
 
 [00:11:56] Unknown speaker:  
 Right, really?
@@ -458,7 +458,7 @@ And it does not feel that long. 11 days is 1 million seconds, right?
 Yeah. Wow, that's a lot of 11 days.
 
 [00:14:19] Adam:  
-yeah, 27 and a half years is 1 billion seconds.
+Yeah, 27 and a half years is 1 billion seconds.
 
 [00:14:23] Will:  
 Yeah, yeah. I'm not going to see my I mean my second billion. I got 10 years on, still 12 years on.
@@ -902,7 +902,7 @@ Yeah, you could tell from the animation, right? It's very Foo esque.
 How was it working on an actual commercial production?
 
 [00:22:29] Will:  
-So I'd never worked on an actual commercial before, and that was one of the hardest days I've ever like. When we work on tested, it's a small crew, and it's like three or four people, and. Shit goes wrong, and it's just kind of the way things go when you work with a small crew. And everybody's pretty chill about it, and you like roll on. On this commercial shoot, there are like 25 people there, and
+So I'd never worked on an actual commercial before, and that was one of the hardest days I've ever like. When we work on tested, it's a small crew, and it's like three or four people, and shit goes wrong, and it's just kind of the way things go when you work with a small crew. And everybody's pretty chill about it, and you like roll on. On this commercial shoot, there are like 25 people there, and
 
 [00:22:52] Adam:  
 still a very tiny crew for commercials.

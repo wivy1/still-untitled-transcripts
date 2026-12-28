@@ -221,7 +221,7 @@ Music halls of the world. That's like easily a top three or top five.
 [unclear: A little bit heady hall and a little bit heady. Yeah / A little bit heavy. That’s like many hall and that. A little bit heavy].
 
 [00:04:57] Norm:  
-how does it compare, like a Davies or a Carnegie?
+How does it compare, like a Davies or a Carnegie?
 
 [00:05:01] Will:  
 In terms of size,
@@ -374,7 +374,7 @@ So let's just make it fully absurd. Go out in a costume, and I'm not there to ta
 kill time if you need between setups or whatever.
 
 [00:09:02] Unknown speaker:  
-exactly
+Exactly
 
 [00:09:02] Adam:  
 just a little bit. And that's a fun gig to do, you know. It's not a you're just moving things forward, and that was really entertaining.
@@ -770,7 +770,7 @@ Danny Boyle is the only person I can think of that's kind of this kind of simila
 Mm-hmm.
 
 [00:19:54] Will:  
-right? Like he made zombie movies, he made science fiction movies, he made a
+Right? Like he made zombie movies, he made science fiction movies, he made a
 
 [00:19:57] Norm:  
 Bollywood.
@@ -803,7 +803,7 @@ I don't want that kind of. And this is coming from someone who had suffered from
 I would think Steven Soderbergh's the other director who does something different every single time. And speaking of Star Wars, you see that he posted recently his rejection letter from Lucasfilm back in the '80s, I believe. Like, sorry,
 
 [00:20:56] Adam:  
-Look, everybody has a story like that. I have a rejection letter from the. Exploratorium from a job I applied for there in 1996,
+Look, everybody has a story like that. I have a rejection letter from the Exploratorium from a job I applied for there in 1996,
 
 [00:20:56] Will:  
 Sorry, ’97.

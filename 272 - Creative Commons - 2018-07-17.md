@@ -683,7 +683,7 @@ Yeah. Well, I mean, so all the Liquid Television stuff is on archive.org now, an
 Oh wow! I did not realize that.
 
 [00:20:10] Will:  
-So and all of it, like because the thing we always remember like Æon Flux and Beavis and Butthead coming out of that, but. Also, there was a lot of like hand-drawn pencil animation that just
+So and all of it, like because the thing we always remember like Æon Flux and Beavis and Butthead coming out of that, but also, there was a lot of like hand-drawn pencil animation that just
 
 [00:20:20] Adam:  
 a good portion of that was done here in San Francisco at Colossal Pictures.
@@ -818,7 +818,7 @@ it could just be a command prompt, like a bash prompt.
 Yeah, but that's a that's really iconographic. That's a deep cut. But.
 
 [00:24:26] Will:  
-yeah, okay. I mean, I would say a bash prompt isn't that. Like, you can get it on if you open your terminal on your Mac; it's right there.
+Yeah, okay. I mean, I would say a bash prompt isn't that. Like, you can get it on if you open your terminal on your Mac; it's right there.
 
 [00:24:33] Adam:  
 No, I know.
@@ -1091,7 +1091,7 @@ ah, interesting. I hadn't even considered that.
 Like the cut fabric?
 
 [00:34:59] Norm:  
-yeah,
+Yeah,
 
 [00:35:00] Adam:  
 the cut well, or yeah, or just enough fabric and all the findings.
@@ -1130,7 +1130,7 @@ that was great. You guys both made a kind of an animal sound.
 What a perfect segue.
 
 [00:35:36] Norm:  
-I gave you the. Flickr Creative Commons segue, like 20 minutes ago.
+I gave you the Flickr Creative Commons segue, like 20 minutes ago.
 
 [00:35:40] Will:  
 I looked, I saw that one hanging there. I saw that one hanging there.

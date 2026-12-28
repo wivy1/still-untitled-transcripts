@@ -734,7 +734,7 @@ To cap an end to that Con Air story, one of our listeners was the visual effects
 Terrific.
 
 [00:21:01] Norm:  
-so he reached out and you know every film. The reason I watched The Great Wall, because I had extra two hours, and I know that really talented people work behind the scenes of that film, and I wanted to appreciate their work.
+So he reached out and you know every film. The reason I watched The Great Wall, because I had extra two hours, and I know that really talented people work behind the scenes of that film, and I wanted to appreciate their work.
 
 [00:21:21] Adam:  
 Also, look, I wanted to. There's been a there has been a lot of important debate about the casting of people of color in Hollywood, consistently taking white actors and turning them Japanese, like Scarlett Johansson in Ghost in the Shell, or not even turning Japanese but changing the plot of Japanese stories to fit white actors, and these are important debates to have. And this came up with Matt Damon starring in The Great Wall, and

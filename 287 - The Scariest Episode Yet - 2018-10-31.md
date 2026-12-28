@@ -290,7 +290,7 @@ Because They eventually take them to the vet,
 Okay.
 
 [00:08:15] Joe:  
-right? And they're like, " Look, if you have any snakes that come in like this, you know, put them in the freezer for me,
+Right? And they're like, " Look, if you have any snakes that come in like this, you know, put them in the freezer for me,
 
 [00:08:19] Adam:  
 right?
