@@ -202,7 +202,7 @@ He's the new ethicist? Randy Cohen is no longer.
 [00:04:30] Will:  
 Okay, I thought he used to be the ombudsman or something, right?
 
-[00:04:30] Adam:  
+[00:04:36] Adam:  
 I don't know. He's also an author.
 
 [00:04:37] Will:  
@@ -247,7 +247,7 @@ Her character has ridiculously oversized hands.
 [00:05:12] Adam:  
 She's just she's so awesome, and it's just great spending time with her.
 
-[00:05:12] Norm:  
+[00:05:15] Norm:  
 What event brought all three of you together?
 
 [00:05:17] Will:  

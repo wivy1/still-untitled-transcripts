@@ -409,7 +409,7 @@ Oh, yeah,
 [00:12:40] Will:  
 Yeah. Okay.
 
-[00:12:40] Adam:  
+[00:12:42] Adam:  
 This is the role that defined him, and in fact, it's the reason he plays Mister Darcy in * Bridget Jones' Diary* because it's the same character, effectively.
 
 [00:12:49] Will:  

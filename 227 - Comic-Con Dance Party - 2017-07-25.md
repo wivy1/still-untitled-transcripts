@@ -1252,7 +1252,7 @@ And the cinematography. Yeah, I think Matt Reeves said they wanted to make it lo
 [00:36:46] Adam:  
 Yeah, yeah,
 
-[00:36:46] Norm:  
+[00:37:02] Norm:  
 It's like it's majestic.
 
 [00:37:03] Adam:  

@@ -1264,7 +1264,7 @@ I mean it felt like Paramount and the writers more than the studio could have we
 [00:34:42] Will:  
 Sure
 
-[00:34:42] Norm:  
+[00:34:54] Norm:  
 And they could have told about Like what it means and more about the what the anime was about. And
 
 [00:34:59] Will:  

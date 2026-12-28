@@ -619,7 +619,7 @@ That's really funny because movies have no such requirement. If a director wants
 [00:12:19] Adam:  
 Yeah,
 
-[00:12:19] Norm:  
+[00:12:26] Norm:  
 Fantastic movie. But the director shot it with red epics, red scarlets, and then also GoPros, and you couldn't tell.
 
 [00:12:33] Adam:  

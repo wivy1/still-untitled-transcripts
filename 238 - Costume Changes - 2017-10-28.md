@@ -235,7 +235,7 @@ So I think it seats about 4,000, but because of the way the structure of this pe
 [00:05:03] Norm:  
 All right.
 
-[00:05:03] Adam:  
+[00:05:16] Adam:  
 It was a lively hall. You can really hear the audience from the stage. That is incredible.
 
 [00:05:22] Norm:  

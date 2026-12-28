@@ -289,7 +289,7 @@ It is the title of this podcast. It is going to be a spoiler cast. The funny sto
 [00:11:29] Adam:  
 Yeah,
 
-[00:11:29] Norm:  
+[00:11:39] Norm:  
 The movie came out I think June 1. First, I want to say in the states, and the ramp up, the contextual ramp up, like the buzz for this film was building. The reviews had come out. Rotten Tomatoes, 95%, glowing reviews everywhere. Studios were reevaluating how much money you think it was going to make. I think they initially estimated 75 million at most. Comparing it to Thor and Captain America,
 
 [00:12:05] Adam:  
@@ -472,7 +472,7 @@ Even just the way that they sequence that. In the trailer, you had the perfect r
 [00:20:16] Adam:  
 Yeah.
 
-[00:20:16] Danica:  
+[00:20:26] Danica:  
 That's not in the movie, and they actually don't even reveal that armor until that scene, and she’s going up.
 
 [00:20:31] Adam:  

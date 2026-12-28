@@ -82,7 +82,7 @@ Well, at any rate, it was like 80 degrees Fahrenheit, and everyone in Wellington
 [00:01:55] Adam:  
 Yes,
 
-[00:01:55] Will:  
+[00:02:06] Will:  
 It's like this is 80 is totally tolerable and very comfortable.
 
 [00:02:10] Adam:  
@@ -226,7 +226,7 @@ Yeah. No, it was. This was. I. I think I did seven, six of these connectors, six
 [00:07:12] Unknown speaker:  
 Wow.
 
-[00:07:12] Adam:  
+[00:07:19] Adam:  
 And it took me about 12 hours of machining. I mean, probably take a real machinist a fraction of that.
 
 [00:07:25] Norm:  
@@ -904,7 +904,7 @@ Yes, it is. It's '50s, not like Mad Men at all.
 [00:24:34] Adam:  
 Yeah,
 
-[00:24:34] Norm:  
+[00:24:38] Norm:  
 Even though they inhabit the same New York world, production design beautiful, beautiful. The costumes are beautiful. The apartments they live in are amazing, and the lead actress Rachel Brosnahan, who is in House of Cards as I guess also Rachel, is it? I think she is. She's wonderful.
 
 [00:25:00] Adam:  
@@ -1297,7 +1297,7 @@ I mean one of the things game developers are kind of on the same time frame a lo
 [00:33:32] Adam:  
 Right?
 
-[00:33:32] Will:  
+[00:33:48] Will:  
 Right? We want to sell enough copies of this game that we can keep doing this, and that this is the we don't have to go get straight jobs someplace else.
 
 [00:33:55] Norm:  

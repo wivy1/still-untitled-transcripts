@@ -64,7 +64,7 @@ I rode in one of their land speeders,
 [00:01:25] Will:  
 Nice.
 
-[00:01:25] Adam:  
+[00:01:29] Adam:  
 A Vallejo contingent that has an annual like Vallejo parade. These guys were awesome. The two things about land speeders that are a genuine ass kicker are the bubble windshield, yeah, and the engine nacelles, the three engines.
 
 [00:01:46] Will:  

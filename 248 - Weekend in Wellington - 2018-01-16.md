@@ -646,7 +646,7 @@ We could have only done it knowing what we know and kind of being able to unders
 [00:24:18] Joey:  
 Yeah.
 
-[00:24:18] Adam:  
+[00:24:29] Adam:  
 They don't have any time for us to slow them down.
 
 [00:24:31] Norm:  

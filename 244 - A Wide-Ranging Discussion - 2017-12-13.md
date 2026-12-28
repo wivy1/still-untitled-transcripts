@@ -229,7 +229,7 @@ The Nikon what FT seven or whatever the manual with the light meter
 [00:06:41] Adam:  
 Yeah
 
-[00:06:41] Will:  
+[00:06:48] Will:  
 Like film camera manual exposure manual focus this is a pinnacle that's a high watermark sorry Norm a lot of people in chat in the comments thought that when you said hey bring a camera and no selfies I think they thought that that meant Don't bring your cell phone. Bring a real camera.
 
 [00:07:08] Adam:  
@@ -1357,7 +1357,7 @@ I would love to hear some Christmas movie suggestions. I bought a movie on Amazo
 [00:34:20] Norm:  
 Your Name.
 
-[00:34:20] Adam:  
+[00:34:41] Adam:  
 Oh, and I have not seen it yet, and I have it queued up on my super drive on Blu-ray to watch at home because I've heard it's absolutely incredible.
 
 [00:34:51] Norm:  

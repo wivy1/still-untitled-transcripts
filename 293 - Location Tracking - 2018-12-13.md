@@ -784,7 +784,7 @@ But they're best friends, and they've been touring, and this is a three-episode 
 [00:25:30] Unknown speaker:  
 Fascinating.
 
-[00:25:30] Norm:  
+[00:25:55] Norm:  
 Like I'll just say, for example, Bruce Willis is in the audience, and they bring him up, and
 
 [00:25:59] Adam:  

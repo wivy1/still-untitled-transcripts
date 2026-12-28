@@ -262,7 +262,7 @@ So when I prep like an episode of the Foo Show, and I need to talk to a game dev
 [00:07:50] Adam:  
 Right?
 
-[00:07:50] Will:  
+[00:08:16] Will:  
 What like what's your like I go through and listen to podcasts that they do with other people because it's always like if you do a 40 minute podcast with somebody, you're going to get past the first five minutes of interview questions. I'm kind of curious what your prep process is for a show like that.
 
 [00:08:28] Adam:  

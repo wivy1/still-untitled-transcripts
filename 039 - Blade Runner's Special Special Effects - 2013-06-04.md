@@ -229,7 +229,7 @@ For meditation. But yeah, I wanted to talk about. I thought we've been talking a
 [00:04:10] Unknown speaker:  
 Yeah.
 
-[00:04:10] Adam:  
+[00:04:12] Adam:  
 And I've actually been talking to some of the guys from my favorite magazine in the world, my favorite special effects magazine ever, Cinefex.
 
 [00:04:19] Will:  

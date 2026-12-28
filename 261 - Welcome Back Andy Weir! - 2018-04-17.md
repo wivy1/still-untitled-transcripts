@@ -358,7 +358,7 @@ Well, now you're in the company of people who think about space cities.
 [00:10:43] Andy:  
 Yes.
 
-[00:10:43] Norm:  
+[00:10:47] Norm:  
 Right, like Elon Musk. Right. So what are some of the ideas other people have that you've learned about space cities that may differ or be well you had in mind too?
 
 [00:10:55] Andy:  

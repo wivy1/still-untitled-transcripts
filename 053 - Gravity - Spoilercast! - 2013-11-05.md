@@ -760,7 +760,7 @@ No,
 [00:19:04] Adam:  
 Yeah,
 
-[00:19:04] Will:  
+[00:19:06] Will:  
 By the end of that first shot, you’re kind of like okay, effects, whatever. This is an incredibly tense story about a woman.
 
 [00:19:11] Adam:  
@@ -1096,7 +1096,7 @@ Okay, so she's on the space station. I felt like they did a really wonderful job
 [00:31:01] Adam:  
 Yeah.
 
-[00:31:01] Will:  
+[00:31:03] Will:  
 It felt as small as I would have to imagine the real deal feels.
 
 [00:31:06] Adam:  

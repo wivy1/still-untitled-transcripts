@@ -235,7 +235,7 @@ I've done two incognitos, so I brought Totoro to display here.
 [00:14:45] Unknown speaker:  
 Yes,
 
-[00:14:45] Adam:  
+[00:14:50] Adam:  
 But yesterday there was another Totoro wandering around being operated. It was built by and operated by a guy named Adam. And we found him, and he. We brought him back to the room, and Adam and I went out together as two Totoros.
 
 [00:15:04] Kishore:  

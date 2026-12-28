@@ -634,7 +634,7 @@ God, it was so good. They made it for Burning Man first, and they brought it to 
 [00:27:01] Adam:  
 Yes,
 
-[00:27:01] Will:  
+[00:27:06] Will:  
 Unbelievable. And then it sat out on the Embarcadero for until the grant ran out.
 
 [00:27:10] Adam:  

@@ -811,7 +811,7 @@ first one with configurable buttons with no labeling on them.
 [00:23:11] Norm:  
 Yes, exactly.
 
-[00:23:11] Adam:  
+[00:23:14] Adam:  
 like that kind of first pro mirrorless. And I had the first Canon Prosumer, that very first like all plastic one, and then I bought the Mark One, bought the Mark Two, bought the Mark Three, trading up each time.
 
 [00:23:28] Norm:  

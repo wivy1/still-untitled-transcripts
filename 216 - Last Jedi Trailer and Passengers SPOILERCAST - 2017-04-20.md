@@ -532,7 +532,7 @@ Which now has become a famous. I mean, Little Miss Sunshine came out of this, So
 [00:13:51] Adam:  
 Right.
 
-[00:13:51] Norm:  
+[00:14:09] Norm:  
 They do the cost-benefit analysis, and so people in Hollywood had been championing this film from when Keanu Reeves been developing it to finally, Sony got the money to make it with Chris Pratt, Jennifer Lawrence, which spent the money,
 
 [00:14:22] Adam:  

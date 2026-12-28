@@ -148,7 +148,7 @@ So, like it's a tough. I have to imagine. Like I'm sure the conservators can tal
 [00:03:27] Adam:  
 Right?
 
-[00:03:27] Will:  
+[00:03:38] Will:  
 But it's small for the stuff that they're showing. Like they have the Spirit of St. Louis and the Bell X1 and the Voyager. The
 
 [00:03:44] Adam:  

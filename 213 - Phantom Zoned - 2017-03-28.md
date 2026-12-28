@@ -178,7 +178,7 @@ I said, he said, " What is it?" I said, " It's a science show on Discovery. We p
 [00:06:56] Will:  
 Okay, perfect.
 
-[00:06:56] Adam:  
+[00:07:07] Adam:  
 Yeah, that was the elevator pitch.
 
 [00:07:10] Will:  

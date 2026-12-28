@@ -973,7 +973,7 @@ They've aged okay. The effects are rough.
 [00:25:12] Adam:  
 Yeah.
 
-[00:25:12] Will:  
+[00:25:15] Will:  
 But it's very clear that they were all shot on backlots in the same way that the Tim Burton Batman movies were. Which I love and is neat, but they look really old as a result of that. Which
 
 [00:25:24] Adam:  

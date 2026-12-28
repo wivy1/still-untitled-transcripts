@@ -97,7 +97,7 @@ I've got that casting too over by the welding table. That's a casting of me when
 [00:02:13] Unknown speaker (Norm or Jeremy):  
 Wow.
 
-[00:02:13] Adam:  
+[00:02:20] Adam:  
 Yeah. That's the very last time I shaved my beard too.
 
 [00:02:23] Norm:  
@@ -154,7 +154,7 @@ Right, and like we're in the business of documenting process. That's what we do 
 [00:05:55] Adam:  
 Yeah,
 
-[00:05:55] Norm:  
+[00:06:13] Norm:  
 I mean, when you have conversations with the pieces that you're researching, when you know for Renaissance paintings, when they X-ray into behind the paintings, that is the most interesting part. Yeah, there's the painting on top. There's the surface layer. There's the finished work, but what goes into it is so much more interesting.
 
 [00:06:29] Adam:  
@@ -190,7 +190,7 @@ No, actually, so understand that he signed that contract or whatever that deal g
 [00:07:34] Norm:  
 Yeah.
 
-[00:07:34] Adam:  
+[00:07:49] Adam:  
 And so we sat down at dinner before the interview, and I said, " You want to bring it up, or shall we let the audience bring it up?" He's like, " Let's let the audience bring it up." And I totally agree with that. That's the organic way to let that happen.
 
 [00:08:02] Norm:  
@@ -223,7 +223,7 @@ So don't get me wrong. There's Part of me that actually, I absolutely would love
 [00:09:38] Norm:  
 Right.
 
-[00:09:38] Adam:  
+[00:09:56] Adam:  
 To do Star Wars. Look, those are machinations and deal points on a scale that I will never go near, and I am fascinated by them. But I don't pretend that anyone's ever going to tell me how that stuff goes, so I just leave it.
 
 [00:10:11] Norm:  
@@ -481,7 +481,7 @@ No, the DeAgostini paint job is total shit.
 [00:20:16] Unknown speaker (Adam, Norm or Jeremy):  
 You like bring your own paint?
 
-[00:20:16] Adam:  
+[00:20:21] Adam:  
 Let's just be clear. Like I don't mean it's total shit. I don't mean to crap on DeAgostini. They've done an amazing model. They've given me like a childhood dream, and it's a fine paint job. It's just nowhere near the level of beaten up and dirty and grungy that the real Falcon is. There's rust all over the real one, but when you zoom in and you're looking at it like this, the paint job is a little bit crunchy. And I'm going back and forth with myself whether I'm going to let it be that crunchy or whether I'm going to go for a finer grain of detail while hitting all the color points. Right, like. If you look at the real Falcon close up, the studio scale 32, you'll see rust spots that are like you can actually see the brush marks of like you know someone doing this, and water stains from adding a little detail to some of the high points and things like that. There are some details along the side that I can clearly see someone with an airbrush just going like this with a darker gray. I'm not sure that I'll be able to do that crunchy level of detail.
 
 [00:21:22] Norm:  

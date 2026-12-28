@@ -337,7 +337,7 @@ There’s no Pixar movie this year, is there?
 [00:06:07] Norm:  
 And there is no new Pixar movie this year. So it'll be two years in a row. I was a little disappointed that * Wind Rises* didn't win, but I know people love * Frozen*. It's I haven't seen it yet.
 
-[00:06:07] Adam:  
+[00:06:16] Adam:  
 Was the Wind Rises actually nominated?
 
 [00:06:17] Norm:  
@@ -622,7 +622,7 @@ But it has been so to a certain degree. Part of the meditation is the tedium of 
 [00:12:51] Will:  
 What makes you more familiar with it?
 
-[00:12:51] Adam:  
+[00:12:53] Adam:  
 There is a joy to that, and the drawing is feeding this tedium in this whole new, really exciting kind of way.
 
 [00:12:59] Norm:  

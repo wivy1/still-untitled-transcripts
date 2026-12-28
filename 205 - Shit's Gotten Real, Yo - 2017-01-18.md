@@ -811,7 +811,7 @@ Also like not. I don't know, but part of what makes that amazing is that he, at 
 [00:32:52] Unknown speaker:  
 Right. Yes.
 
-[00:32:52] Janet Varney:  
+[00:33:14] Janet Varney:  
 I could understand how extraordinary things would be possible. It's but it's great that he's like just a guy.
 
 [00:33:18] Adam:  

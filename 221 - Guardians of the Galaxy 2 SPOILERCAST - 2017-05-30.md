@@ -214,7 +214,7 @@ Well, so there's a thing with sequels. A lot of times, especially on new franchi
 [00:03:31] Adam:  
 Yes.
 
-[00:03:31] Will:  
+[00:03:49] Will:  
 And you end up with a little bit of a dissonance on the sequel sometimes, and this movie had none of that. Like I felt like they really nailed every part of what I liked about the original, and kind of just amped it up a little bit,
 
 [00:03:59] Unknown speaker:  

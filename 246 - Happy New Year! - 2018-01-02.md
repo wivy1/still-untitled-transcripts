@@ -634,7 +634,7 @@ I saw several movies. I by the way, and this is to talk about later, but I saw S
 [00:15:09] Will:  
 Ooh.
 
-[00:15:09] Adam:  
+[00:15:29] Adam:  
 Like that is something really specific to this movie. Like
 
 [00:15:32] Norm:  
@@ -835,7 +835,7 @@ I also love when Rey says. I followed you around. You are not busy,
 [00:19:55] Will:  
 Yeah.
 
-[00:19:55] Adam:  
+[00:20:01] Adam:  
 Because I thought it was going to go different. I was like, " I followed you around. I can tell you're in great shape, or like, you know, you are whatever.
 
 [00:20:08] Will:  

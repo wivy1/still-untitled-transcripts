@@ -355,7 +355,7 @@ It really felt like a small city
 [00:11:06] Adam:  
 Yeah.
 
-[00:11:06] Norm:  
+[00:11:09] Norm:  
 Gets deployed because in San Francisco, where it plays, is in basically the. We don't have a fairgrounds in the city proper, so it's the parking lot of our local baseball stadium.
 
 [00:11:20] Adam:  

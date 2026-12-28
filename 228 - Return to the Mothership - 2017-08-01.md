@@ -172,7 +172,7 @@ And it was really funny because you know you have a lot of people you gotta say 
 [00:03:45] Adam:  
 Yeah.
 
-[00:03:45] Norm:  
+[00:03:52] Norm:  
 And like oh look that's that person what's that person's name again oh my god that's the actor from that one TV show and then this year it was really funny because Danica was there and she spent a good so we're all hanging out. And then some people walk into the party and leave the party throughout. Right, it's a three-hour event, right? And at one point, Nichelle Nichols walks in.
 
 [00:04:13] Adam:  

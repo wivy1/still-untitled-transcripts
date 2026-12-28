@@ -607,7 +607,7 @@ Very different than optical compositing, which is the other style of special eff
 [00:30:33] Mark:  
 Oh wow!
 
-[00:30:33] Adam:  
+[00:30:59] Adam:  
 And that really also is on the screen again. You see a lot of that in the trailers. Just know that all of those sets in the trailers are practical sets.
 
 [00:31:07] Mark:  

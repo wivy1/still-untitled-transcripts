@@ -847,7 +847,7 @@ And it falls into the logic of the world where these robots have their dialogue 
 [00:25:42] Will:  
 Just loops, yeah.
 
-[00:25:42] Norm:  
+[00:26:03] Norm:  
 Is that you can screw around with time? You can completely screw around with what you are showing to the viewer. There is one scene I think you might have seen this, Adam, where Thandie Newton she starts to remember about the maintenance people, and so she struggles. And before she gets shut off, she draws. Before she goes to sleep, she draws one of the maintenance people.
 
 [00:26:23] Will:  
@@ -1210,7 +1210,7 @@ Oh, but you know what? Narratively, it's more interesting if his friend becomes 
 [00:33:42] Will:  
 Yeah.
 
-[00:33:42] Adam:  
+[00:33:47] Adam:  
 Even though I still don't want this to be true, it would posit that his so William's friend Logan is really the asshole. He is the he is. I guess
 
 [00:33:58] Will:  

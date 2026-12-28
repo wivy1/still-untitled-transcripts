@@ -313,7 +313,7 @@ And so you need an adapter, right, or a hub, and that makes a laptop not really 
 [00:08:00] Will:  
 Right?
 
-[00:08:00] Norm:  
+[00:08:05] Norm:  
 So you want a Bluetooth one, and you want one that works with Mac, I know. where it has a Mac icon and it's not a Windows icon.
 
 [00:08:12] Will:  

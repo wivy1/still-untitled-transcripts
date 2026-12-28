@@ -406,7 +406,7 @@ And so each layer had a full size printed out map
 [00:09:36] Norm:  
 Oh.
 
-[00:09:36] Adam:  
+[00:09:44] Adam:  
 And so everyone who got a piece put the number of the piece on it its orientation was something that I'm gonna I want to say we figured out but frankly I showed up on the second day of building and did a lot of the glory help the actual legwork was done by a whole team of people and under Jen and Todd's Incredible stewardship, and there was lots of. Wait, does this one go? There's eight positions for every,
 
 [00:10:11] Will:  
@@ -964,7 +964,7 @@ That is totally one. But imagine you've seen some of the Hulkbuster cosplays tha
 [00:26:27] Norm:  
 Yep.
 
-[00:26:27] Adam:  
+[00:26:36] Adam:  
 Yeah, imagine if you could do a dinosaur.
 
 [00:26:38] Norm:  

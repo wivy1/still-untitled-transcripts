@@ -70,7 +70,7 @@ And your videos are amazing. Without knowing that you were a friend of Simone's,
 [00:01:07] Laura Kampf:  
 Yeah, thank you.
 
-[00:01:07] Adam:  
+[00:01:19] Adam:  
 The video itself, the build was gorgeous, and I want one. But the video itself also was really peaceful and meditative. And I watch hundreds of hours of build videos a year. People hand screwing things in real time without any editing, and so finding really wonderful, wonderfully produced content is rare. And I was so glad to find out that you were a friend of Simone's.
 
 [00:01:42] Laura Kampf:  
@@ -586,7 +586,7 @@ Well, Simone, I'll tell you while we were making MythBusters full time, I got ma
 [00:30:22] Laura Kampf:  
 Oh, jeez.
 
-[00:30:22] Adam:  
+[00:30:29] Adam:  
 That's about it. That was a good week. Three or four hours a week was like a good week for me. So you've known me in the most. I have had more time in my shop in the last 18 months than I have in my whole previous life combined. Because I've we've just been able to be filming here. It's been absolutely luxurious. But again, that won't last. That'll change.
 
 [00:30:50] Norm:  

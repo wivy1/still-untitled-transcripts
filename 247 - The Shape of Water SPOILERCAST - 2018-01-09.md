@@ -349,7 +349,7 @@ It ends in a great great note. Ends in a really
 [00:07:49] Adam:  
 Amazing.
 
-[00:07:49] Norm:  
+[00:07:53] Norm:  
 They've called it like. A great pilot for a potential television show because it has an idea that you haven't really seen.
 
 [00:07:59] Adam:  
@@ -919,7 +919,7 @@ Yeah, yeah. And he's played Caesar for the all three of those movies. He also fa
 [00:20:42] Will:  
 Right.
 
-[00:20:42] Adam:  
+[00:21:18] Adam:  
 That Guillermo wanted to give him that honor of allowing him to use both his voice and his body for the role of Abe Sapien.
 
 [00:21:23] Norm:  
@@ -1273,7 +1273,7 @@ Octavia Spencer is phenomenal in it. Her character is again, you may feel when y
 [00:32:19] Norm:  
 Okay.
 
-[00:32:19] Adam:  
+[00:32:31] Adam:  
 Every, if that's another thing that typifies Guillermo's movies is he loves all his characters, especially the villains. He loves he loves them all. He gives them whole lives.
 
 [00:32:40] Norm:  

@@ -511,7 +511,7 @@ And it's because of those subtleties that sometimes they’re recognized because
 [00:25:52] Frank Ippolito:  
 Yeah,
 
-[00:25:52] Norm:  
+[00:26:10] Norm:  
 But because they could have him convincingly play this someone who's been living for 196 years on screen,
 
 [00:26:18] Frank Ippolito:  

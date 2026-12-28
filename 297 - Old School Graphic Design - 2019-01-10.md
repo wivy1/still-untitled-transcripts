@@ -934,7 +934,7 @@ Oh man, I didn't realize that. And then I watched. You guys had recommended Jack
 [00:28:39] Adam:  
 Yeah.
 
-[00:28:39] Will:  
+[00:28:46] Will:  
 We don't talk about the second one. Apparently,
 
 [00:28:47] Adam:  

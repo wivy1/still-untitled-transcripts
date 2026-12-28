@@ -580,7 +580,7 @@ Totally. I'm actually not watching any trailers or any reviews of it right now.
 [00:18:07] Norm:  
 Yeah,
 
-[00:18:07] Adam:  
+[00:18:12] Adam:  
 Guillermo del Toro's new film. And we don't just love movies; we love making fun even of movies we love.
 
 [00:18:17] Norm:  

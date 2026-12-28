@@ -352,7 +352,7 @@ They had the NASA mission control, their fake version of NASA mission control, a
 [00:09:12] Adam:  
 Right,
 
-[00:09:12] Norm:  
+[00:09:38] Norm:  
 And then they press the button, and then with the line, the screen image changed.
 
 [00:09:42] Adam:  
@@ -679,7 +679,7 @@ In no alternate reality, however, is the movie " A Great Wall." Is it a great wa
 [00:19:46] Norm:  
 The Great Wall.
 
-[00:19:46] Adam:  
+[00:19:54] Adam:  
 The Great Wall. In no alternate reality is the movie " The Great Wall" an amazingly great movie. Oh
 
 [00:19:59] Norm:  
@@ -1393,7 +1393,7 @@ But then they get the satisfaction now of watching it when they're older and ove
 [00:41:34] Jeremy:  
 Yeah, yeah.
 
-[00:41:34] Norm:  
+[00:41:39] Norm:  
 And that's a great feeling. Like I love watching these movies now. Even movie like Superman four, where the woman turns into a robot. Like there are God,
 
 [00:41:48] Adam:  

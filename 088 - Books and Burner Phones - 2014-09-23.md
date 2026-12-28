@@ -79,7 +79,7 @@ That’s dead. Now you -
 [00:00:45] Norm:  
 lift it up. No, no, no. No.
 
-[00:00:45] Will:  
+[00:00:49] Will:  
 I have leverage. My arms are slightly longer.
 
 [00:00:52] Adam:  

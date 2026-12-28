@@ -109,7 +109,7 @@ Well, I did hear that the owner of Sidebar comes via Vegas and
 [00:02:27] Will:  
 Oh yeah,
 
-[00:02:27] Adam:  
+[00:02:32] Adam:  
 Some genuine genuine bar owning chops and is well known for the how well run his establishment is and I have to say I found that entirely. I love that.
 
 [00:02:44] Will:  

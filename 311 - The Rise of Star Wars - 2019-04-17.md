@@ -58,7 +58,7 @@ He went far east. Maybe a little too far, but anyway, Adam will be back next wee
 [00:01:04] Jeremy:  
 Hi.
 
-[00:01:04] Norm:  
+[00:01:12] Norm:  
 Of tested and of our other podcasts, this is only a test.
 
 [00:01:16] Will:  

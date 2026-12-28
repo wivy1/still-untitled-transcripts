@@ -694,7 +694,7 @@ That's what Comic Con's artist alley was like when I was when I first started go
 [00:16:46] Norm:  
 Right, right, right.
 
-[00:16:46] Will:  
+[00:16:53] Will:  
 Like you had way off on the H side of the hall, it was all a bunch of artist tables, and there were just people sitting there doing sketches and like fans and artists doing sketches together, and it was super super cool. So that's really awesome.
 
 [00:17:05] Adam:  

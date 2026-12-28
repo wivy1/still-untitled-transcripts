@@ -1219,7 +1219,7 @@ Or 10 episodes of the season. He's the showrunner, lead writer, and so it's not 
 [00:23:21] Adam:  
 Eight episodes, oh.
 
-[00:23:21] Norm:  
+[00:23:23] Norm:  
 On their flashcards, and then sent out the flashcards to writers to flesh the episodes out. It was his from beginning to end, and you can kind of see that in the no no scene in True Detective has been fillers thus far.
 
 [00:23:36] Adam:  

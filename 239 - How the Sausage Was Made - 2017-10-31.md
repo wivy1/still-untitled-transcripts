@@ -400,7 +400,7 @@ Yeah, I think that was the thing for a lot of our presenters that once even thro
 [00:14:41] Adam:  
 I.
 
-[00:14:41] Norm:  
+[00:14:53] Norm:  
 Feed off of that, and no one was as good as they were actually in the moment of their talk.
 
 [00:15:01] Adam:  
@@ -766,7 +766,7 @@ Incredible, incredible, incredible. I mean, just it's so heartfelt and so sweet 
 [00:27:22] Kishore:  
 Just honest.
 
-[00:27:22] Adam:  
+[00:27:31] Adam:  
 Angela Bassett is a goddess. And then we also showed her New York. I love you. And when you realize that these three shows exist on a continuum of a single show in 20 episodes.
 
 [00:27:42] Norm:  

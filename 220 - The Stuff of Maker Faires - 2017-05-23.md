@@ -52,7 +52,7 @@ But I visited a space called Incite Focus in Detroit just last week. Again, ever
 [00:02:13] Ian:  
 Wow,
 
-[00:02:13] Adam:  
+[00:02:43] Adam:  
 Who's giving them hundreds of acres in the middle of the city to develop sustainable housing that's being built by its residents?
 
 [00:02:49] Will:  
@@ -73,7 +73,7 @@ And well, so this one plan I've been meaning to talk to you about, this Norm, is
 [00:03:26] Ian:  
 Yeah.
 
-[00:03:26] Adam:  
+[00:03:34] Adam:  
 I thought I should never again visit a makerspace without bringing a picture, but I don't want to bring a like, hey, Adam Savage was here, so we should take a picture of me like actively screwing something up with my hair messy and my face dirty. Of like, it's not glamorous, right?
 
 [00:03:47] Norm:  
@@ -520,7 +520,7 @@ Well, certainly is now. With the number of people arriving,
 [00:19:15] Norm:  
 Yeah.
 
-[00:19:15] Adam:  
+[00:19:19] Adam:  
 But it was curious to me on those on that regard to compare Maker Faires to Comic Cons. We were thinking along same lines, I guess, because San Diego Comic Con, where we've been going for 10 years now, is amazing. But when we went to New York Comic Con last year for the very first time, I was astonished at the level of diversity of the New York Comic Con. Put every other con I've ever been to shame, and I real and talking to one of the organizers, they're like, because most of the New York Comic Con is coming from the five boroughs. It's coming from one of the most diverse cities in the world, right? So this is they have the large number of locals to draw from, and that's great that New York pulls that, but it's quite a unique. Neat place and yeah, I'm I was looking around the crowd and thinking about how far and wide this group had come from.
 
 [00:20:07] Will:  
@@ -694,7 +694,7 @@ I was going to say I tweeted last night some pictures of like my adventure at Ma
 [00:27:12] Ian:  
 Hundreds, yeah,
 
-[00:27:12] Will:  
+[00:27:29] Will:  
 Yeah, like everywhere. There's even one in Oakland in the fall, so like you can right,
 
 [00:27:33] Ian:  

@@ -868,7 +868,7 @@ Like, look! If you look at, it's fascinating to look at like late '60s science f
 [00:21:28] Adam:  
 Yeah,
 
-[00:21:28] Will:  
+[00:21:52] Will:  
 You're like you're a solid 80% of the way there, guys.
 
 [00:21:57] Adam:  

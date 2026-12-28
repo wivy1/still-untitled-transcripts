@@ -265,7 +265,7 @@ We'll just go with it, yeah,
 [00:08:22] Norm:  
 And they tell each other stories about their life.
 
-[00:08:22] Adam:  
+[00:08:25] Adam:  
 Holy cow, the way in which Black Mirror takes an idea and dives really deeply into all the aspects of it that could be messed up is amazing.
 
 [00:08:34] Norm:  
