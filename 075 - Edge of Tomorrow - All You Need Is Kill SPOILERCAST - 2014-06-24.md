@@ -104,7 +104,7 @@ And soon they'll be on our wrists, and they'll be like handcuffs for our attenti
 No, it's
 
 [00:03:17] Will:  
-gonna, as soon as
+Gonna, as soon as
 
 [00:03:18] Adam:  
 It's an iris scanner, then we're all screwed because everyone's gonna have wandering eye, and you're wondering what they're surfing while you're talking to them.
@@ -338,7 +338,7 @@ Hudson. and Big Love, yeah, most amazing show.
 So this is his bookend to Hudson. Where in Hudson he plays the kind of
 
 [00:07:02] Will:  
-game over man,
+Game over man,
 
 [00:07:03] Norm:  
 Insubordinate. Why did you put her in charge? Yeah.
@@ -401,7 +401,7 @@ Not -
 Oh, okay. So in the movie, it just wakes up and it's Groundhog Day every day. So Tom Cruise gets this ability when he kills a slightly higher up alien, and it bleeds on him as he dies. The
 
 [00:08:09] Will:  
-bleeding didn't happen, but everything else. And the
+Bleeding didn't happen, but everything else. And the
 
 [00:08:11] Adam:  
 Bleeding gives him the ability to reset the day. Okay.
@@ -458,7 +458,7 @@ No. Oh, because the book. Oh, by the way, spoiler in the book too.
 Okay, well, we’ll get to the ending, and yeah, that’s a point of weakness of the movie. She’s -
 
 [00:09:27] Adam:  
-tried everything except that. So you think that that you think the loop is specific to one entity per battle?
+Tried everything except that. So you think that that you think the loop is specific to one entity per battle?
 
 [00:09:33] Will:  
 It's back to the future, right? So once he goes back in time, then that loop branches off, and it's a different loop, and he keeps using the same loop until they close the loop.
@@ -494,7 +494,7 @@ very likable. It is very likable. Vince Vaughn yelling at his mom, and Brad and 
 Couldn't agree more.
 
 [00:10:36] Norm:  
-I love Emily Blunt. I think she is wonderful. She's very versatile. I thought that it was a. She was originally supposed to be cast as the Black Widow in Iron Man Two before Scarlett Johansson, and it was a fan favorite. Where can you imagine Emily Blunt with her? Like she has that great stare.
+I love Emily Blunt. I think she is wonderful. She's very versatile. I thought that it was a - She was originally supposed to be cast as the Black Widow in Iron Man Two before Scarlett Johansson, and it was a fan favorite. Where can you imagine Emily Blunt with her? Like she has that great stare.
 
 [00:10:36] Adam:  
 Yeah.

@@ -29,7 +29,7 @@ I was in a whirlwind.
 Sorry, I was sick last week. That's
 
 [00:00:49] Adam:  
-okay. I can still hear it in your voice a little bit.
+Okay. I can still hear it in your voice a little bit.
 
 [00:00:50] Will:  
 It's uh, yeah it's tis the season. How are you? How's everybody doing?
@@ -137,7 +137,7 @@ one where you wear the dots.
 Oh, it's. Do
 
 [00:04:27] Norm:  
-you have the dot photo?.
+You have the dot photo?.
 
 [00:04:29] Will:  
 I did not. I did not let Gina take a photo.
@@ -263,7 +263,7 @@ Exactly.
 I've noticed, and I don't know if this is just conspiracy thinking, but in certain stores, just inside the store, no cell phone reception are. Are people blocking signals? Do you think
 
 [00:10:00] Will:  
-that's against the law?
+That's against the law?
 
 [00:10:01] Adam:  
 Number one, so if they were actively blocking the signal, cell phone companies would know it because they can see it.
@@ -272,7 +272,7 @@ Number one, so if they were actively blocking the signal, cell phone companies w
 Right.
 
 [00:10:01] Adam:  
-they can see the blank spots. There was a guy a few years ago who was really mad on his Florida commute about people talking on their cell phones. So he bought a Chinese cell phone jammer, and when he pulled up next to people, he turned it on, and their phone would shut off. And the f the local cell towers were picking this up. And over literally a couple of years, they were able to triangulate and figure out that it was a guy. It was a regular thing, and they eventually waited for him and they caught him. And it's a big fine, and it's a real crime.
+They can see the blank spots. There was a guy a few years ago who was really mad on his Florida commute about people talking on their cell phones. So he bought a Chinese cell phone jammer, and when he pulled up next to people, he turned it on, and their phone would shut off. And the f the local cell towers were picking this up. And over literally a couple of years, they were able to triangulate and figure out that it was a guy. It was a regular thing, and they eventually waited for him and they caught him. And it's a big fine, and it's a real crime.
 
 [00:10:01] Will:  
 Whoa! But you also remember we used to see that guy with like six cell phones in a briefcase in the park by battery, and he was one of the roving signal quality testers. And they would these guys just walk around with these cases. It's a really you actually really love it because it's like totally like you open it up, and at the time it was like 6 or 10 feature phones
@@ -311,7 +311,7 @@ Yeah, it's the yeah,
 [unclear: the bullet hole].
 
 [00:11:42] Adam:  
-and so in yeah, and in this one, at one point, two characters have a meeting, and one has a small pelican case, and he flips a switch, and the other one says, " What is that?" And he says, " It's a signal jammer that blocks everything from UHF, VHF, all the way up to shortwave and microwave." So we have a 50 foot bubble of Total silence.
+And so in yeah, and in this one, at one point, two characters have a meeting, and one has a small pelican case, and he flips a switch, and the other one says, " What is that?" And he says, " It's a signal jammer that blocks everything from UHF, VHF, all the way up to shortwave and microwave." So we have a 50 foot bubble of Total silence.
 
 [00:12:02] Will:  
 Yeah, the.
@@ -353,7 +353,7 @@ Somebody texts you what? How do you get the text?
 Well, you get the text when you pull it back out. Oh
 
 [00:12:59] Norm:  
-gosh!
+Gosh!
 
 [00:12:59] Adam:  
 You're not giving them constant updated data about where you are.
@@ -407,7 +407,7 @@ The white paint?
 No it's totally
 
 [00:14:09] Will:  
-it's the patterns it's basically like what was the razzle dazzle camouflage for your face
+It's the patterns it's basically like what was the razzle dazzle camouflage for your face
 
 [00:14:09] Norm:  
 Wow.
@@ -425,7 +425,7 @@ manufactured
 manufactured by computer from a database so is is it impossible for to make a juggalo face then
 
 [00:14:34] Adam:  
-oh no no no no no well here's the other aspect of this is it's easy to feel a little like oh my god they're coming for me but I really appreciate that paper of record like the Times is writing a deep dive into this we are right now as a society and culture across the world having this discussion is this a value to have me being tracked like this and the Paper and the reporters are really writing about it in a way that I find is engendering a public debate. The question is, how much do you sign over, and how clear is what you're signing over when you're in the process of doing it? These are the questions that we need to ask and to decide on what is our value.
+Oh no no no no no well here's the other aspect of this is it's easy to feel a little like oh my god they're coming for me but I really appreciate that paper of record like the Times is writing a deep dive into this we are right now as a society and culture across the world having this discussion is this a value to have me being tracked like this and the Paper and the reporters are really writing about it in a way that I find is engendering a public debate. The question is, how much do you sign over, and how clear is what you're signing over when you're in the process of doing it? These are the questions that we need to ask and to decide on what is our value.
 
 [00:15:13] Norm:  
 In weighing cost benefit, the benefits are tangible; the costs are not. They're incredibly intangible.
@@ -593,7 +593,7 @@ Mortal Engines.
 I finally saw Mission Impossible: Fallout the other day.
 
 [00:22:17] Unknown speaker (Adam/Will):  
-dude.
+Dude.
 
 [00:22:20] Unknown speaker (Adam/Norm):  
 Congratulations.
@@ -611,7 +611,7 @@ it turns out Chris McQuarrie he can make a movie. I watched my wife and I watche
 No, it well, like Henry Cavill's mustache is just,
 
 [00:22:28] Adam:  
-dude, and I just never get tired of watching him cock his arms.
+Dude, and I just never get tired of watching him cock his arms.
 
 [00:22:36] Will:  
 Yeah, it's
@@ -707,7 +707,7 @@ Interesting. The last two have been my two favorite, and the last one was absolu
 The Fallout or Rogue Nation,
 
 [00:24:32] Norm:  
-yeah. Rogue Nation Fallout, which that itself is, I think, is a trilogy. It's the Ethan Hunt Ilsa Faust relationship.
+Yeah. Rogue Nation Fallout, which that itself is, I think, is a trilogy. It's the Ethan Hunt Ilsa Faust relationship.
 
 [00:24:41] Will:  
 The Brad Bird one is going to be like an in betweener.
@@ -788,7 +788,7 @@ Fascinating.
 Like I'll just say, for example, Bruce Willis is in the audience, and they bring him up, and
 
 [00:25:59] Adam:  
-well, that's weird,
+Well, that's weird,
 
 [00:26:00] Norm:  
 and, you know, riff with him.
@@ -809,7 +809,7 @@ Yeah.
 And that’s doesn’t sound scary.
 
 [00:26:09] Norm:  
-it's not a comedy show. It's a feels very much like you're in the comedy cellar.
+It's not a comedy show. It's a feels very much like you're in the comedy cellar.
 
 [00:26:13] Adam:  
 Oh, I'm super psyched about that.

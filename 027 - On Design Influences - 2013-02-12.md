@@ -155,7 +155,7 @@ Right. The Story of Rubber.
 Yes.
 
 [00:03:58] Will:  
-It's great. If you've never watched The Story of Rubber, look for the. It's, I think it is actually called The Story of Rubber, and it tells the story of how rubber trees became a multi-billion-dollar industry in Ohio.
+It's great. If you've never watched The Story of Rubber, look for the - It's, I think it is actually called The Story of Rubber, and it tells the story of how rubber trees became a multi-billion-dollar industry in Ohio.
 
 [00:04:06] Norm:  
 It's like How It's Made.

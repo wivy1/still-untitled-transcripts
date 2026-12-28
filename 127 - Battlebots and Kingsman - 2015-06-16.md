@@ -44,7 +44,7 @@ So in my part of the country, Whitney is a is typically a female name.
 Ah, yes.
 
 [00:00:45] Will:  
-but I know that that's a geographic thing sometimes, right?
+But I know that that's a geographic thing sometimes, right?
 
 [00:00:48] Adam:  
 I don't know. 

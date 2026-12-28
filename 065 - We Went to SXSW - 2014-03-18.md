@@ -89,7 +89,7 @@ The good thing is that those things will get better over time.
 The automatic captioning,
 
 [00:02:04] Norm:  
-captioning,
+Captioning,
 
 [00:02:04] Will:  
 In theory, yes,
@@ -395,7 +395,7 @@ Spider Man has it. Superman
 Superman
 
 [00:07:49] Norm:  
-has it.
+Has it.
 
 [00:07:50] Will:  
 Oh, really? The S's are on the.
@@ -1136,7 +1136,7 @@ And the story of how he composes these without having seen the movie, sometimes.
 Really?
 
 [00:23:56] Norm:  
-Like his. Oh yeah. Like he did the thing poster with on a very short notice, never had
+Like his - Oh yeah. Like he did the thing poster with on a very short notice, never had
 
 [00:24:06] Adam:  
 And that's the one with the glowing face?

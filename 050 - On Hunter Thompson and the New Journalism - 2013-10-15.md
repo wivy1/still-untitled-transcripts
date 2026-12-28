@@ -50,7 +50,7 @@ And things.
 Oh, okay, the stuff and things one.
 
 [00:00:38] Adam:  
-The stuff and things. So check this out. I just got this because I love it. It's a. It is a stainless steel ring.
+The stuff and things. So check this out. I just got this because I love it. It is a stainless steel ring.
 
 [00:00:43] Will:  
 Okay.
@@ -92,13 +92,13 @@ Wait, wait, wait. What? Okay when we think about scenarios where we would need t
 Captured by spies,
 
 [00:01:29] Adam:  
-abduction,
+Abduction,
 
 [00:01:29] Norm:  
-abduction by by
+Abduction by by
 
 [00:01:31] Will:  
-rabid fans.
+Rabid fans.
 
 [00:01:32] Adam:  
 No, not by rabid fans.
@@ -254,7 +254,7 @@ Yeah. Yeah. As much as I love Gilliam and Depp, I thought that also Fear and Loa
 So good,
 
 [00:04:21] Adam:  
-perfect lawyer. And I'm including that. I think Peter Boyle in the original, Where the Buffalo Roam,
+Perfect lawyer. And I'm including that. I think Peter Boyle in the original, Where the Buffalo Roam,
 
 [00:04:29] Will:  
 With Bill Murray,
@@ -617,7 +617,7 @@ That's right,
 With not enough money to get a...
 
 [00:15:50] Will:  
-Right, no no wallet, no ID, no money, no shoes. And Steadman is the illustrator who did the. Ink drawings
+Right, no no wallet, no ID, no money, no shoes. And Steadman is the illustrator who did the ink drawings
 
 [00:15:57] Adam:  
 Yes.
@@ -695,7 +695,7 @@ They hung out a lot, right?
 What's that
 
 [00:18:14] Norm:  
-filming the production?
+Filming the production?
 
 [00:18:16] Adam:  
 They were very close. Absolutely, they were very close. They were good friends.
@@ -704,7 +704,7 @@ They were very close. Absolutely, they were very close. They were good friends.
 Depp toured with him and shaved his head and
 
 [00:18:22] Will:  
-spent time learning how he behaved. I don't know what the impetus of where the Buffalo Roam is. I think it's just like a collection of essays that were turned into stories with a little bit of Fear and Loathing stuff in there.
+Spent time learning how he behaved. I don't know what the impetus of where the Buffalo Roam is. I think it's just like a collection of essays that were turned into stories with a little bit of Fear and Loathing stuff in there.
 
 [00:18:36] Adam:  
 I think so. I think so.
@@ -713,7 +713,7 @@ I think so. I think so.
 But Bill Murray, like that was an early Bill Murray showing some real
 
 [00:18:42] Adam:  
-acting chops.
+Acting chops.
 
 [00:18:43] Will:  
 Yeah, outside of comedic stuff, pure comedic stuff,
@@ -734,7 +734,7 @@ Yeah, it's a Hunter Thompson quote.
 It's a Hunter Thompson quote
 
 [00:19:01] Will:  
-filtered through Bill Murray.
+Filtered through Bill Murray.
 
 [00:19:03] Adam:  
 Filtered through Bill Murray, and then Adam Savage, third generation quote. So the casting's a little smaller,

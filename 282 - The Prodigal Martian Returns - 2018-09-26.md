@@ -218,13 +218,13 @@ Yeah, it's, yeah.
 So there's some parts are sculpted and then molded. Some parts are 3D printed. The helmets they did an extensive
 
 [00:04:28] Unknown speaker (Adam or Norm):  
-amazing
+Amazing
 
 [00:04:28] Adam:  
 drawing. The whole helmet printed in one piece. It took like
 
 [00:04:32] Will:  
-wow
+Wow
 
 [00:04:32] Adam:  
 80 hours.
@@ -248,13 +248,13 @@ Well.
 Norm's hard.
 
 [00:04:48] Adam:  
-he's hardcore.
+He's hardcore.
 
 [00:04:49] Will:  
 Yeah.
 
 [00:04:50] Norm:  
-it's all in preparation for the baby.
+It's all in preparation for the baby.
 
 [00:04:53] Adam:  
 You're gonna check out early.
@@ -368,7 +368,7 @@ I think the first thing we said when we went to the World Maker Faire the first 
 like first robotics, huge presence,
 
 [00:07:28] Will:  
-yeah, but
+Yeah, but
 
 [00:07:29] Norm:  
 At New York,
@@ -410,7 +410,7 @@ That's what they're there for.
 [Adam] Yeah. [Will] They're there to write and file stories. [Adam] It's a professional thing.
 
 [00:08:59] Adam:  
-but this was, yeah, I think it was one of their. I think it was might be the first time they were all together in front of a crowd, wanting to hear about what they were really talking about, just extemporaneously.
+But this was, yeah, I think it was one of their. I think it was might be the first time they were all together in front of a crowd, wanting to hear about what they were really talking about, just extemporaneously.
 
 [00:09:10] Will and Adam:  
 That's awesome. [unclear actor: Will / Adam] Yeah,
@@ -458,19 +458,19 @@ What does a Queens shop, like a working shop, look like in Queens?
 Well, so that's actually something that I I don't want to talk about because I think that if we end up covering,
 
 [00:10:48] Will:  
-you should take cameras there.
+You should take cameras there.
 
 [00:10:49] Adam:  
 Yeah, it's actually pretty cool and pretty amazing. The setup that that she has,
 
 [00:10:53] Norm:  
-we'll have a chance to go back to New York to check it out. Maybe in like a week and a half.
+We'll have a chance to go back to New York to check it out. Maybe in like a week and a half.
 
 [00:10:57] Will:  
 I was going to say one of my favorite places that we visited when I was at Tested was NYC Resistor, which was one of the first maker spaces. And I think that that was one of the ones that some some friends were like, " Man, I really want a laser cutter, but it's $25,000. What if we all put in like $3,000 and and you know we
 
 [00:11:15] Adam:  
-yeah
+Yeah
 
 [00:11:15] Will:  
 figure out how to slice share slice some time on it? But like as a space, it was in the attic of this old warehouse in Brooklyn, and it was just it kind of looked like your grandfather's basement in that it was just full of stuff,
@@ -488,7 +488,7 @@ Fantastic!
 And now five years later, I mean, as we've seen from going to maker faires, all that stuff is now brought into home garages,
 
 [00:11:49] Adam:  
-yeah,
+Yeah,
 
 [00:11:49] Norm:  
 with home 3D printers and home laser cutters.
@@ -677,7 +677,7 @@ And this is this case has been winding through the courts for years. The Obama a
 Well, I mean, it's one of those things that I mean, we should have been thinking about for a long time, but having a kid brings it into sharp relief that we every generation has left the world a little worse than the one that came before, in some ways, and in some ways better,
 
 [00:18:35] Adam:  
-exactly, exactly.
+Exactly, exactly.
 
 [00:18:36] Will:  
 And and it's becoming apparent that the cost is is coming to bear on some of those choices that our forebears have made.
@@ -719,7 +719,7 @@ Exactly, and so all of those pieces and parts are coming together here in the ca
 Wow,
 
 [00:19:29] Adam:  
-yeah, so
+Yeah, so
 
 [00:19:31] Will:  
 Hope it all fits.
@@ -728,7 +728,7 @@ Hope it all fits.
 Yeah, no, it's all definitely going to fit. It's just it's making sure that I'm buttoned down on all the things. There's a ton of tiny details that, of course, I want to dial in and get right. So
 
 [00:19:44] Norm:  
-it's funny because like while you're I don't want to without saying what the costume is while you're working on one part of it and waiting for another part, it's like you're just spending more time on that one part when you're waiting for.
+It's funny because like while you're I don't want to without saying what the costume is while you're working on one part of it and waiting for another part, it's like you're just spending more time on that one part when you're waiting for.
 
 [00:19:59] Adam:  
 Yep. Yeah. So I think I have what I have two days this week and three days next week. To wrap it all up. Oh
@@ -755,10 +755,10 @@ Mm-hmm.
 And you had some really specific thoughts about how 3D printing was inadequate for a lot of the work that you were doing at the time.
 
 [00:20:30] Adam:  
-and it wasn't a natural fit for the long time because I like making things,
+And it wasn't a natural fit for the long time because I like making things,
 
 [00:20:35] Will:  
-yeah,
+Yeah,
 
 [00:20:35] Adam:  
 and you know we've talked about this before. When I got to ILM, I loved the laser cutter. The laser cutter and I we got so close that Tory Belleci used to sing " There He Goes, Laser Boy" as I walked down the hallways in the late '90s.
@@ -830,7 +830,7 @@ Very cool.
 Yeah,
 
 [00:24:31] Will:  
-yeah.
+Yeah.
 
 [00:24:31] Adam:  
 Is there anything else?
@@ -875,7 +875,7 @@ completely that, including long slow mo shots running over bridges as they're co
 the father, McNulty from The Wire,
 
 [00:25:13] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:25:13] Norm:  
 hams it up.
@@ -947,7 +947,7 @@ just buy the normal game and you can do that
 on what platform
 
 [00:26:31] Norm:  
-we can set it up
+We can set it up
 
 [00:26:35] Will:  
 but playing open world games like that like the new Spider-Man game that's set in Manhattan in like the it seems like the MCU Manhattan maybe
@@ -968,7 +968,7 @@ it has a Wakanda embassy.
 It’s its own thing
 
 [00:26:45] Will:  
-okay it's its own thing but it has anyway like
+Okay it's its own thing but it has anyway like
 
 [00:26:48] Adam:  
 his own thing
@@ -977,16 +977,16 @@ his own thing
 like my the point is my daughter has been swinging around in this fake fake fake Manhattan
 
 [00:26:54] Adam:  
-yeah
+Yeah
 
 [00:26:54] Will:  
 and she's like dad I need to go to Central Park can you help me get there and I'm like oh
 
 [00:26:58] Adam:  
-that's the greatest thing I've ever heard
+That's the greatest thing I've ever heard
 
 [00:27:00] Will:  
-yeah it's like she doesn't want to ever fight people she doesn't want to do any of that stuff.
+Yeah it's like she doesn't want to ever fight people she doesn't want to do any of that stuff.
 
 [00:27:04] Adam:  
 I don't either
@@ -995,7 +995,7 @@ I don't either
 she just wants to swing
 
 [00:27:06] Adam:  
-yeah
+Yeah
 
 [00:27:06] Will:  
 she wants to be Spider-Man.
@@ -1214,7 +1214,7 @@ It's a parody of some kind?
 It's a yeah, it's a riff on true crime serialized documentaries. It's a
 
 [00:31:21] Will:  
-no winks, no nods mockumentary about like manhunter and serial and those kinds,
+No winks, no nods mockumentary about like manhunter and serial and those kinds,
 
 [00:31:26] Norm:  
 but set in high school.
@@ -1253,7 +1253,7 @@ Oh, it's fantastic. It's a really good podcast.
 So the thing that I like about American Vandal, I mean, in addition to it being clever and funny and 30-minute episodes, I'll actually watch it. Is that it? It they really looked at the tropes of that format of
 
 [00:32:41] Adam:  
-right, right, right
+Right, right, right
 
 [00:32:42] Will:  
 that style of show and they've broken them down and skewer them very. I would say pretty subtly a lot of times. Like I don't watch a lot of those true crime shows, but it's like it's it was very interesting. It's very well done.
@@ -1304,7 +1304,7 @@ So if you've been curious about the Star Child project, Adam,
 That people have been seeing and noting in the background of the shop,
 
 [00:33:31] Norm:  
-you'll finally be able to hear the full story about that.
+You'll finally be able to hear the full story about that.
 
 [00:33:33] Will:  
 Was this a one day build, or you just have you just given up the lie that this is always one day?

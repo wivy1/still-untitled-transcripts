@@ -278,7 +278,7 @@ I wear my nicest T-shirt. I.
 The saddest thing is the first people in first class who are slumming it, who are just like wearing the
 
 [00:05:35] Will:  
-juicy sweatpants.
+Juicy sweatpants.
 
 [00:05:36] Norm:  
 Oh no, not not in first class.
@@ -614,7 +614,7 @@ Oh, okay. Yeah. Honey baked ham, turkey,
 Lots of it.
 
 [00:13:28] Will:  
-green bean casserole. Is that a staple?
+Green bean casserole. Is that a staple?
 
 [00:13:30] Norm:  
 No green bean casserole. Oh.
@@ -740,7 +740,7 @@ I also love pumpkin pie.
 Pumpkin pie is. Pretty amazing.
 
 [00:16:51] Adam:  
-I love pumpkin pie, and my. I have a relative who makes a phenomenal apple pie.
+I love pumpkin pie, and my - I have a relative who makes a phenomenal apple pie.
 
 [00:16:57] Will:  
 We usually do apple and pecan and pumpkin all from scratch.
@@ -905,7 +905,7 @@ Thanksgiving in Montreal, and let me just say that Montreal - we've done the Beh
 Really
 
 [00:20:10] Adam:  
-full stop. And we have some wonderful crowds, but Montreal pushed it over the edge by clapping so long. We did a curtain call, the only one in the Behind the Myths tour history.
+Full stop. And we have some wonderful crowds, but Montreal pushed it over the edge by clapping so long. We did a curtain call, the only one in the Behind the Myths tour history.
 
 [00:20:21] Will:  
 Wow.
@@ -968,7 +968,7 @@ Yeah.
 Not a.
 
 [00:21:43] Adam:  
-You know these guys. Yeah, that's the life, and it's pretty cool there, and it's a. In the same way that the film industry attracts a certain level of problem-solving professionals, so does the touring industry, and so there's a lot of simpatico.
+You know these guys. Yeah, that's the life, and it's pretty cool there, and it's a - In the same way that the film industry attracts a certain level of problem-solving professionals, so does the touring industry, and so there's a lot of simpatico.
 
 [00:21:56] Will:  
 Cool. So you're on tour now. We recorded this before you left, obviously.

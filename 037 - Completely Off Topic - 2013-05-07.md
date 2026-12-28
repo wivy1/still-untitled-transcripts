@@ -389,7 +389,7 @@ I will say, oh yeah, they just ran with it. I don't know if you remember, but Ma
 Oh, yeah.
 
 [00:08:46] Adam:  
-reason to switch your format.
+Reason to switch your format.
 
 [00:08:48] Unknown speaker:  
 Yeah.

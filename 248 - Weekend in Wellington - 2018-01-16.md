@@ -23,7 +23,7 @@ Thank you.
 And I guess
 
 [00:00:12] Adam:  
-we are doing something we have done a bunch of over the past few years, which is we are traveling around the world together.
+We are doing something we have done a bunch of over the past few years, which is we are traveling around the world together.
 
 [00:00:17] Norm:  
 Yeah. Yeah. We find ourselves this week halfway across the world in the future, a day ahead in the future.
@@ -125,7 +125,7 @@ Yeah, using all the same was like Irish, [unclear: Irish nylon bodies, silver] t
 Yes, yeah,
 
 [00:04:26] Adam:  
-yeah. Of German trenches.
+Yeah. Of German trenches.
 
 [00:04:27] Joey:  
 Yeah, German trenches.
@@ -146,7 +146,7 @@ They were bombing. They were bombing sights.
 Oh, wow.
 
 [00:04:43] Adam:  
-and then I double check that because I saw I noticed it right away. No, that's for bombing.
+And then I double check that because I saw I noticed it right away. No, that's for bombing.
 
 [00:04:47] Norm:  
 And the rear seat, which we were in, had a non-functioning but articulating model of a machine gun.
@@ -158,7 +158,7 @@ Yeah,
 that we could actually manipulate, and maneuver.
 
 [00:04:56] Adam:  
-it was built at Weta.
+It was built at Weta.
 
 [00:04:58] Norm:  
 Yep,
@@ -206,7 +206,7 @@ So it also really brings home. And I just finished Hugh Seg, Hugh Sebag Montefio
 What was Peter saying? Like five hours you get to spend with the plane,
 
 [00:06:55] Adam:  
-right?
+Right?
 
 [00:06:55] Joey:  
 Five hours of training, and then you're out.
@@ -242,7 +242,7 @@ Yeah, took off on grass too.
 Runways,
 
 [00:09:04] Norm:  
-yeah, grassy runway, but it was you know from where the hangar was maybe a kilometer out. And so, to get a better vantage point, when you and when you know when we were loading up on the plane and rolling out to the runway, he has a bus.
+Yeah, grassy runway, but it was you know from where the hangar was maybe a kilometer out. And so, to get a better vantage point, when you and when you know when we were loading up on the plane and rolling out to the runway, he has a bus.
 
 [00:09:20] Adam:  
 Yeah,
@@ -287,7 +287,7 @@ next week.
 Yeah,
 
 [00:10:20] Norm:  
-really funny
+Really funny
 
 [00:10:22] Adam:  
 with Brain Candy Live with Michael Stevens. We're doing five cities in Australia, and I'm really looking forward to that. And as long as I was coming down under, I figured let's make an extra trip to Wellington.
@@ -332,7 +332,7 @@ when I first got there in 1998, the model shop was larger than it ever would be 
 And you guys were just cranking out the prequels, right? Those were
 
 [00:12:11] Adam:  
-yeah. I came in the last few weeks of episode one, and it was actually even less sequestered and specialized than Weta is. There was a mold room, there was a machine shop, and there was the main model making room. So that was it. Here, Weta has spent so much time specializing in different departments. They have a sword master, they have armorers. They you know each of these places requires its own support.
+Yeah. I came in the last few weeks of episode one, and it was actually even less sequestered and specialized than Weta is. There was a mold room, there was a machine shop, and there was the main model making room. So that was it. Here, Weta has spent so much time specializing in different departments. They have a sword master, they have armorers. They you know each of these places requires its own support.
 
 [00:12:38] Norm:  
 And what's clear is that they always look toward the future of how to make this kind of shop sustainable and how they can work with new technologies. Because there's a lot of hand sculpting here, but that works alongside the digital sculpting. It's not like now that we have digital sculptors.
@@ -350,7 +350,7 @@ thinking forward while you know maintaining an artist's environment that's kind 
 Well, and we're only talking about Weta Workshop right now, not Weta Digital, which is a whole another department of hundreds of people also here in Wellington,
 
 [00:13:12] Norm:  
-right?
+Right?
 
 [00:13:12] Adam:  
 And they work hand in glove lots of the time, but they're two separate entities. So we're talking about the physical production plant at Weta, and yeah, Richard Taylor we talked to him a lot this weekend about the philosophy of running a large shop and keeping people employed, and what are the important aspects of that? And it's clear that from the top on down, this is a family.
@@ -416,7 +416,7 @@ It's intense. I mean, the artistic artistry there is amazing, but the actual lik
 Good,
 
 [00:16:16] Joey:  
-yeah, it's great.
+Yeah, it's great.
 
 [00:16:17] Adam:  
 I'm in.
@@ -455,7 +455,7 @@ I have a, there's a few places that. There's a few people who I don't often get 
 Oh, wow! They open the ceiling. They're undergoing some little bit of construction here, so we're gonna have some skylights being lifted up. But yeah,
 
 [00:18:27] Adam:  
-well, that's just open sky above us, isn't it?
+Well, that's just open sky above us, isn't it?
 
 [00:18:29] Norm:  
 Yeah, yeah. There we go. Are you gonna try to watch any movies while you're here?
@@ -680,7 +680,7 @@ Lyon was a jouster.
 He's like, when I was jousting. When who, where else but here could a sentence begin like that? When I was jousting,
 
 [00:26:00] Norm:  
-yeah, I wouldn't want to go up against him.
+Yeah, I wouldn't want to go up against him.
 
 [00:26:02] Adam:  
 It's deeply great to be able to share this craftspersonship with these folks. We're all like we're all adept at letting our freak flag fly. It's lovely to compare the various passions that we have.

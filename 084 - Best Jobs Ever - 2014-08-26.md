@@ -191,7 +191,7 @@ There is a big difference between a laborious job and where the work is tough, a
 Absolutely
 
 [00:04:08] Norm:  
-outside of the actual work.
+Outside of the actual work.
 
 [00:04:10] Will:  
 The hard work is good.
@@ -308,7 +308,7 @@ Oh,
 He wanted
 
 [00:09:22] Norm:  
-timeless,
+Timeless,
 
 [00:09:22] Will:  
 That's awesome.
@@ -569,7 +569,7 @@ So you know, when I wanted to learn how you know the first kind of computer micr
 But you end up you do end up using it somewhere. I mean, it goes into your brain. I mean, both of you guys have incredible resources that you draw on to be able to converse about something or extrapolate from something. And I mean, that's you know, when I read about things like the Amazon fulfillment centers or Walmart, where everyone is timed to the second to do what they do, I get that what you're doing is maximizing in every possible way the profits. But you are losing something really vital there by treating people like they're machines,
 
 [00:17:48] Norm:  
-intangibles, externalities, all the human aspect.
+Intangibles, externalities, all the human aspect.
 
 [00:17:51] Adam:  
 Yes, and the amount that I brought to jobs where I when I was allowed to breathe a little bit and go out and learn stuff, what I brought back to those jobs was a hundredfold. And actually, this is I didn't think we were going to go here, but I didn't think forward about going here, but I realized that one of the best jobs I had for the for a while was working for Jamie Hyneman.
@@ -668,7 +668,7 @@ Is that you level up. Like getting other people's feedback on the stuff that you
 Yeah,
 
 [00:22:01] Will:  
-almost always is a positive. Even if you'd end up not agreeing with them, it means you think about it more and think about it in a different way. So that communication is at least for me. Unbelievably valuable.
+Almost always is a positive. Even if you'd end up not agreeing with them, it means you think about it more and think about it in a different way. So that communication is at least for me. Unbelievably valuable.
 
 [00:22:12] Adam:  
 Absolutely. When I first got so after I worked for Jamie, I worked for Zoob, the toy company, ball and socket jointed building toy, for about a year plus
@@ -827,7 +827,7 @@ Yeah, 15 years old when I forgot my first internship, and back then, I mean, lab
 We were loose with labor laws. Yes,
 
 [00:26:25] Norm:  
-loose labor laws were the catalyst for many careers.
+Loose labor laws were the catalyst for many careers.
 
 [00:26:25] Will:  
 Yeah,
@@ -887,13 +887,13 @@ Because it's very tough to start off with a full time. It's great starting off w
 You mean CEO of T-shirt and T-shirt magazine.
 
 [00:27:40] Norm:  
-running your own t shirt small t shirt company, being an intern somewhere being an assistant somewhere else, and then being a manager in a school thing, right? Things that you learn about managing skills in one job,
+Running your own t shirt small t shirt company, being an intern somewhere being an assistant somewhere else, and then being a manager in a school thing, right? Things that you learn about managing skills in one job,
 
 [00:27:40] Adam:  
 Yeah,
 
 [00:27:40] Norm:  
-applied to other jobs, and they all feed each other.
+Applied to other jobs, and they all feed each other.
 
 [00:27:55] Adam:  
 Absolutely for a while in the early '90s, actually for a long time, for two and a half years, I worked as a backstage tech for Beach Blanket Babylon in North Beach. Now I was an understudy tech, which is an exhausting job because. Every position in Beach Blanket Babylon, which is this San Francisco institution that's been going for like 35 years or more, 40 years maybe,
@@ -986,7 +986,7 @@ We're flying blind here.
 But one of the particular things I like is crazy bosses who you realize later were awesome.
 
 [00:31:15] Will:  
-Oh, that's all. That's a good. That's a. It sounds like a TV cliche, but it's actually a good thing.
+Oh, that's all. That's a good - That's a - It sounds like a TV cliche, but it's actually a good thing.
 
 [00:31:19] Adam:  
 It's really true. You work. You'll work for some absolute nut jobs, but later on, you'll be like, " Wow, that was great."
@@ -1007,7 +1007,7 @@ What do you mean? Like, give me an example of crazy.
 Um,
 
 [00:31:51] Will:  
-give me a PG-13 example of crazy.
+Give me a PG-13 example of crazy.
 
 [00:31:53] Adam:  
 No, no, no, no. We had this the show we did the show I worked on was called " The Architecture of Catastrophic Change" and involved. Sort of loosely based around the Loma Prieta earthquake, and the stage was this huge ramp that lifted up and down, and actors flew across the stage on ropes and wire ropes and harnesses and stuff. And during one portion of the show, an actor supposed to has gets clicked into a harness, and he gets sort of supported on a block and fall while other actors support like a 15 foot ladder, and he climbs to the top. But he's supported by a block and fall. One night, the block and fall failed, and George ran to the front and made them actually climb the ladder anyway, while actors below supported the ladder.

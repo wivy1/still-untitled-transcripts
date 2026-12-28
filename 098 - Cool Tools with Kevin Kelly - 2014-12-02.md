@@ -50,7 +50,7 @@ So I have an awesome Kevin Kelly story.
 Okay.
 
 [00:01:49] Adam:  
-A few years ago, I'm at a. Oh, I have two, but the main one is I'm at this event that IDEO does called. Quickies, where people get up and talk about stuff that they're working on. I know.
+A few years ago, I'm at a. Oh, I have two, but the main one is I'm at this event that IDEO does called Quickies, where people get up and talk about stuff that they're working on. I know.
 
 [00:02:05] Will:  
 Okay, that's not what I was expecting.
@@ -140,10 +140,10 @@ Yeah. Totally like that.
 Yeah, so this idea that that tools are kind of handle at one end and opportunity at the other, I think is the main message of this book, Cool Tools, which is it's aimed at young people really to open up and say, hey there's so much more possibilities in the world than you think there are, and that the college is even going to tell you. And here is here's a thing that shows you how you can run for public office and win, or here's how to
 
 [00:08:32] Will:  
-build a treehouse,
+Build a treehouse,
 
 [00:08:33] Kevin:  
-build a treehouse. Yeah, here's how to build your own home,
+Build a treehouse. Yeah, here's how to build your own home,
 
 [00:08:35] Will:  
 Right?
@@ -380,7 +380,7 @@ That whatever is the best this
 month.
 
 [00:16:52] Kevin:  
-month is not going to be the best next month. But there are some camera stuff that let's say a tripod. They're not moving that fast, or other kind of gear that you might recommend. So yeah.
+Month is not going to be the best next month. But there are some camera stuff that let's say a tripod. They're not moving that fast, or other kind of gear that you might recommend. So yeah.
 
 [00:17:05] Will:  
 So do you want to you prepared a list, I think?
@@ -452,7 +452,7 @@ Knipex makes a host of tools, and in general, if they make a tool, they make one
 Yeah. I also have the wrenches. They have a set of kind of like channel lock wrenches that adjust the mouth of it, and they're otherwise they're kind of just two levers handles, and they are indestructible. They're hefty. They're very precise, and so
 
 [00:20:17] Adam:  
-fully parallel.
+Fully parallel.
 
 [00:20:18] Kevin:  
 They're fully parallel,
@@ -614,7 +614,7 @@ Years ago when I worked as a graphic designer in New York in the mid '80s, that 
 It was on a roll, so you can when you use too much, you can just replace it.
 
 [00:25:14] Adam:  
-basically about every two months, every three months, you'd peel off the old one and put on a new one. It allowed you to cut all day long on your desk.
+Basically about every two months, every three months, you'd peel off the old one and put on a new one. It allowed you to cut all day long on your desk.
 
 [00:25:14] Norm:  
 That's fantastic.
@@ -704,7 +704,7 @@ And the newest kind of these tape measures, if you haven't seen one even the fat
 Oh yeah,
 
 [00:27:53] Kevin:  
-almost 10 feet or more. It's amazing.
+Almost 10 feet or more. It's amazing.
 
 [00:28:04] Adam:  
 That's a contest. We do that in Industrial Light and Magic that used to be a contest as to these high ceilings on the stages. How far can you can get to 20 feet?
@@ -719,7 +719,7 @@ And you balance it, and then the whole thing.
 Oh
 
 [00:28:17] Kevin:  
-boy! Right, right, right. So, so, so, so, so it is worth looking at some of the newest one of these, and actually, I have a favorite that actually shows the markings are show it on show the feet and the inches together for each marking. In other words, they don't just
+Boy! Right, right, right. So, so, so, so, so it is worth looking at some of the newest one of these, and actually, I have a favorite that actually shows the markings are show it on show the feet and the inches together for each marking. In other words, they don't just
 
 [00:28:37] Will:  
 Oh, so it says six feet four inches
@@ -728,7 +728,7 @@ Oh, so it says six feet four inches
 Yeah, right, right.
 
 [00:28:40] Will:  
-instead of just four inches, and then you have to go back.
+Instead of just four inches, and then you have to go back.
 
 [00:28:41] Kevin:  
 So, so it's like why not? I mean, you are printing it doesn't doesn't cost any more to print that. So why not show all the markings?
@@ -845,7 +845,7 @@ Um. No, no. Go ahead. Sorry, I was just gonna say on the drill chuckless,
 Keyless chucking.
 
 [00:32:00] Will:  
-variable speed, keyless chuck, yeah, variable speed and variable torque probably are the three things you want to look for,
+Variable speed, keyless chuck, yeah, variable speed and variable torque probably are the three things you want to look for,
 
 [00:32:07] Kevin:  
 Right?
@@ -1157,10 +1157,10 @@ Yeah, I abuse my things.
 Um, unibits
 
 [00:40:02] Adam:  
-ah Unibits!
+Ah Unibits!
 
 [00:40:03] Kevin:  
-unibits are stepped drill bits. So it's a drill bit that is more than one diameter. It's kind of like a little inverted pyramid where they're stacked up.
+Unibits are stepped drill bits. So it's a drill bit that is more than one diameter. It's kind of like a little inverted pyramid where they're stacked up.
 
 [00:40:12] Will:  
 Are these ones you usually cut acrylic.
@@ -1190,7 +1190,7 @@ That's the thing is there are drill bits specifically made for acrylic and for s
 It's almost when you watch it, you almost make a curl of the acrylic off the side,
 
 [00:41:30] Kevin:  
-shaving it off, yeah, rather than cutting it. I guess is the word. I put in my box a little tiny pry bar. It's kind of has a little claw went in, and it has a kind of a wedge at the other, and it's. You use it all the time. It's for taking out old nails. It's for prying things. It's leverage. It's a small.
+Shaving it off, yeah, rather than cutting it. I guess is the word. I put in my box a little tiny pry bar. It's kind of has a little claw went in, and it has a kind of a wedge at the other, and it's. You use it all the time. It's for taking out old nails. It's for prying things. It's leverage. It's a small.
 
 [00:41:57] Will:  
 It's a simple tool.
@@ -1259,7 +1259,7 @@ Gambino
 So something else I would throw into this box is a magnetic stud finder so this is a little tiny thing which is basically a couple super magnets on in a handheld device and what you do is you're finding the nails in the stud which will allow you to tell you where the stud is so it's actually in my experience far more reliable than these I don't know the
 
 [00:43:57] Will:  
-ultrasonic ones.
+Ultrasonic ones.
 
 [00:43:57] Adam:  
 Well also if you have aluminum oh no they won't find the aluminum right right
@@ -1328,7 +1328,7 @@ The other nice thing about those is because essentially you know the screwdriver
 Twe tweezers,
 
 [00:45:25] Adam:  
-tweezers,
+Tweezers,
 
 [00:45:26] Will:  
 Good tweezers are life changing.
@@ -1337,7 +1337,7 @@ Good tweezers are life changing.
 Tweezerman.
 
 [00:45:27] Kevin:  
-tweezers are what you want.
+Tweezers are what you want.
 
 [00:45:30] Adam:  
 They are totally.
@@ -1358,13 +1358,13 @@ Yeah. Yeah. And they have a little bit of a grip at the end, and they're very ve
 You can pull out the smallest splinters,
 
 [00:45:50] Kevin:  
-splinters as well.
+Splinters as well.
 
 [00:45:51] Adam:  
 Tweezerman, tweezers, right, right. So beauty stores. I just want to make a case. I love going into stores where I think there's nothing there for me, and finding stuff for me. Right. Beauty stores are great for tweezers and for sanding sticks,
 
 [00:46:03] Will:  
-emery boards,
+Emery boards,
 
 [00:46:03] Adam:  
 Emery boards.
@@ -1418,7 +1418,7 @@ Yeah. Okay.
 Yeah,
 
 [00:46:45] Will:  
-beauty stores.
+Beauty stores.
 
 [00:46:45] Kevin:  
 Beauty stores. Who knew?
@@ -1520,10 +1520,10 @@ And what are you using now?
 I have this Tim Jenison Tim's Vermeer. If you've seen that movie about the guy, yeah. This is a pocketable. It's in the change pocket. It's
 
 [00:50:28] Will:  
-That is much smaller than my. It's
+That is much smaller than my - It's
 
 [00:50:29] Kevin:  
-pretty bright. It's not a photon. Yeah, it's much brighter than. No,
+Pretty bright. It's not a photon. Yeah, it's much brighter than. No,
 
 [00:50:34] Will:  
 Does he use like a CR123 or something?
@@ -1712,10 +1712,10 @@ It's funny. I have a whole drawer full of rulers of about 18 inches or less and 
 Yeah, right for kind of lumber
 
 [00:54:58] Will:  
-contractor work,
+Contractor work,
 
 [00:54:59] Kevin:  
-frame framing work, yeah.
+Frame framing work, yeah.
 
 [00:55:00] Adam:  
 So it's very very perfect for that application.
@@ -1820,10 +1820,10 @@ But it is, but having even a quality set of small micro screwdrivers and bits is
 Yeah, yeah,
 
 [00:57:51] Kevin:  
-modern gadget today has very tiny screws, and you need to be able to
+Modern gadget today has very tiny screws, and you need to be able to
 
 [00:58:09] Will:  
-eyeglasses too, Kevin.
+Eyeglasses too, Kevin.
 
 [00:58:10] Adam:  
 I particularly like The Wihas,
@@ -1850,7 +1850,7 @@ I think we're good. I think we have fantastic. Oh my god! I think this is a wond
 Oh yeah, totally.
 
 [00:58:31] Will:  
-obviously we left out stuff like hammers are hammers at a certain level.
+Obviously we left out stuff like hammers are hammers at a certain level.
 
 [00:58:44] Adam:  
 Well, every tool can be a hammer.
@@ -1925,7 +1925,7 @@ It's where specs are enough.
 Yeah, exactly. So those are the kinds of things I cover in Cool Tools, the book. I have a little bit more of kind of buying strategy, how you deal with warranties, is are extended warranties. Of any use? No, they're worthless except for refrigerators and
 
 [01:01:11] Will:  
-stuff you don't want to have to move.
+Stuff you don't want to have to move.
 
 [01:01:13] Kevin:  
 Refrigerators, things that have a high breakage rate, and

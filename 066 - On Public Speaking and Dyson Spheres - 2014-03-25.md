@@ -38,7 +38,7 @@ Yeah, there was a TNG episode where they met the people that uploaded too. The p
 Well,
 
 [00:00:28] Will:  
-didn't they?
+Didn't they?
 
 [00:00:28] Norm:  
 Oh no, I don't know about
@@ -122,7 +122,7 @@ Right?
 There would be stars that would just turn off all the time.
 
 [00:01:55] Adam:  
-And that only presupposes that during the very tiny period of like 150 or 300 years, let's say that we've been examining the night sky, that a completion happened during that time, which is given the. Probable construction time of a Dyson sphere.
+And that only presupposes that during the very tiny period of like 150 or 300 years, let's say that we've been examining the night sky, that a completion happened during that time, which is given the probable construction time of a Dyson sphere.
 
 [00:01:55] Will:  
 Well, it's a massive.
@@ -161,7 +161,7 @@ Now they're both bearded.
 I remember there's one episode where I can't remember who it is that gets him hot and bothered. It must be Deanna Troi because I don't think it's Tasha Yar. But he never
 
 [00:02:51] Norm:  
-speaks her name
+Speaks her name
 
 [00:02:52] Will:  
 again.
@@ -431,7 +431,7 @@ Oh yeah.
 Well, and at least you had questions piped to you, so you weren't responsible necessarily. You did good follow up questions, but you weren't responsible for the
 
 [00:09:08] Adam:  
-several really self generated.
+Several really self generated.
 
 [00:09:10] Norm:  
 Yeah, so I came to that. Okay, I’m going to ask like five questions that I’m curious about.
@@ -521,7 +521,7 @@ So I tend to speed up when I don't get feedback. That's one thing. I also think 
 So then, does that just go into your briefcase of things that you can talk about or expand about on further length? or is that
 
 [00:12:00] Adam:  
-Well, I had given a. I said when we were at South by, I said I had done a version of the talk for a corporate client a few weeks before to kind of see how things were laying out. It's funny; I don't tend to give talks. I tend to. Workshop them to a goal, and then once I speak at that thing, I'll just park it. I could give it again, or I could even refine it and make it much better. But for some reason, there is a part of me that always feels like that's cheating, which is totally ridiculous, right? Because the first time I gave my Maltese Falcon talk was at a, an event that IDEO had, and Kevin Kelly came up from Cool Tools, from Wired, from everything. Kevin came up and said, " That's a nice little talk you worked on there. It's very personal and very engaging."
+Well, I had given a - I said when we were at South by, I said I had done a version of the talk for a corporate client a few weeks before to kind of see how things were laying out. It's funny; I don't tend to give talks. I tend to workshop them to a goal, and then once I speak at that thing, I'll just park it. I could give it again, or I could even refine it and make it much better. But for some reason, there is a part of me that always feels like that's cheating, which is totally ridiculous, right? Because the first time I gave my Maltese Falcon talk was at a, an event that IDEO had, and Kevin Kelly came up from Cool Tools, from Wired, from everything. Kevin came up and said, " That's a nice little talk you worked on there. It's very personal and very engaging."
 
 [00:12:00] Will:  
 Did you know Kevin at the South by talk - at this point?
@@ -641,7 +641,7 @@ I love doing that. That's how I wrote the Maltese Falcon talk was something like
 Well, and you just it's interesting because you can be talking about one thing, and it's the thing I took a class in college called Pop Pop Culture and American Politics, which basically was a comparison of Ronald Reagan and John Wayne, because the guy's whole point was all the lessons. Ronald Reagan wanted American voters to think that he was John Wayne; that he was going to come in and save them from the communists. Anytime there was bad news, he would go to the ranch in California and ride a horse, so that the footage they would have of him from the day was him riding a Ron Reagan riding a horse, and the terrible economy news would hit. But you think, oh, Ronnie's riding a horse; everything's fine. Wow. And that that
 
 [00:18:57] Adam:  
-particular kind of genius.
+Particular kind of genius.
 
 [00:18:58] Will:  
 Well, yeah, but that imagery, like this, that type of presentation, does the same thing. It pumps those images into the back part of your brain, the reptilian back mind, where you are just thinking, oh, dog, cat, Adam said something, dog.
@@ -707,7 +707,7 @@ It's always a three second lag while the video cues.
 Yeah, and it just doesn't work. But I really like. I find that really engaging when people when I see talks like that,
 
 [00:21:21] Will:  
-animated gifs. Yeah, that's the future.
+Animated gifs. Yeah, that's the future.
 
 [00:21:21] Norm:  
 In terms of animation,
@@ -836,7 +836,7 @@ Yeah,
 You got more time than you think. And it takes you know that
 
 [00:26:34] Norm:  
-time distortions. It's that and also, oh, only five minutes.
+Time distortions. It's that and also, oh, only five minutes.
 
 [00:26:39] Adam:  
 Yeah, look, you know, the first time we did Letterman, it felt like it lasted all of about six seconds, and I'm sure that Dave could see all the jokes and responses coming from miles away because, you know, when you practice anything, it slows down for you. But the key lesson to me is relax, relax, relax. Relax your body, relax your voice, relax your breathing, and you will do substantively better because you are more interesting to watch.

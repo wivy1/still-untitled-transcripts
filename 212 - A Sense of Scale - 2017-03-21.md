@@ -95,7 +95,7 @@ Yeah, so this is something that we've been working on on and off for like the we
 It was a huge success. We got to meet all nine parties that found the puzzle pieces. Many of them had solved the clues for most of the clues, but it was complete success. Starting with Jen and her amazing ability to design, engineer, and construct. She's a triple threat, and the finished piece is magnificent. We'll post that up on Tested along with the video meeting the makers,
 
 [00:03:28] Norm:  
-yeah,
+Yeah,
 
 [00:03:28] Adam:  
 the finders.
@@ -146,7 +146,7 @@ So you made it like it was intentionally difficult enough that you needed more t
 Oh, and that that was something that was really lovely to watch was that thread developing as the Tested community was. And by the way, my big heart to the Tested community, putting out the answers and collaborating on them, understanding that it's a group effort, but also going back to the Pittsburgh Maker video that we released last week, and all the makerspaces from Tested Premium members around the country saying, " Hey, we've got a makerspace." I love the volume and
 
 [00:07:09] Will:  
-oh, that's awesome.
+Oh, that's awesome.
 
 [00:07:10] Adam:  
 Yeah. You know, that's one of the reasons that I'm on the board of Nation of Makers is so that we can have a comprehensive database, and that if you're in any given city, you know where you could go, where you know you could get stuff done.
@@ -341,13 +341,13 @@ But we did so much. It was a packed two days, so we got to see the robotics faci
 The 28 kilometers. The place between, okay,
 
 [00:14:43] Norm:  
-yeah,
+Yeah,
 
 [00:14:43] Will:  
 the people are just jogging down there all the time,
 
 [00:14:47] Norm:  
-right? Right.
+Right? Right.
 
 [00:14:47] Adam:  
 That's the one policed by BPRD, right?
@@ -401,7 +401,7 @@ She wasn't allowed to touch some of the robots. I
 can see why. Yeah,
 
 [00:15:49] Adam:  
-they'd have to explain to her that no, no, no, we're not trying to collide the robots into each other, just particles.
+They'd have to explain to her that no, no, no, we're not trying to collide the robots into each other, just particles.
 
 [00:15:54] Will:  
 Yeah, yeah. So it's funny you talk about you. You went to the particle physicist kind of mecca. I did a podcast last, well, a couple months ago now, but it's up now, called Titanium Physics, where we talked about neutrino beams, and three really smart physicists tried to explain neutrino beams to me, which is which also happens at CERN, and they fire neutrinos. I don't know if you know, but they're little particles that basically interact with nothing, yeah, and they fire them through the Earth from CERN to Italy, where they detect them, and they found all sorts. It was an interesting conversation. It's definitely worth checking out. I'll send you a link if you want to
@@ -422,7 +422,7 @@ That was my MythBusters research model.
 Yeah, yeah. Do just keep asking really smart people really dumb questions, right? Yeah,
 
 [00:16:55] Adam:  
-exactly.
+Exactly.
 
 [00:16:56] Will:  
 Cool.
@@ -455,7 +455,7 @@ I'm sure if something breaks, then it's not like you can get under the Radio Sha
 Yeah,
 
 [00:17:56] Will:  
-wow.
+Wow.
 
 [00:18:03] Norm:  
 But in the course of traveling, I also did a high-speed train.
@@ -542,7 +542,7 @@ He couldn't even wait.
 No,
 
 [00:20:34] Will:  
-right? That's
+Right? That's
 
 [00:20:34] Adam:  
 so good.
@@ -563,7 +563,7 @@ No,
 it's worth going there just for that. It is one of the most beautiful exhibits, and the literally when you see the shuttle, you will burst into tears as I did because it is they have engineered your first view of it in such a beautiful way. It is a completely destination-worthy museum, and I only experienced like one tenth of it. In the few hours that we had,
 
 [00:21:54] Norm:  
-that was the whole thing. Every museum that got a shuttle had to design it specific for their museum and to make that a unique experience. Because these are there are only so many of those relics.
+That was the whole thing. Every museum that got a shuttle had to design it specific for their museum and to make that a unique experience. Because these are there are only so many of those relics.
 
 [00:22:05] Will:  
 So
@@ -608,10 +608,10 @@ vertically.
 Or yes,
 
 [00:24:04] Will:  
-yeah,
+Yeah,
 
 [00:24:04] Adam:  
-yeah.
+Yeah.
 
 [00:24:05] Will:  
 Wow.
@@ -638,22 +638,22 @@ Oh, that's so cool!
 I have photos of all of this. Norm, I'm going to send you this so we can post it up on Tested. It's it was a like the scale the sheer scale of not only the building but then when you stand on the building and we stood on scaffolding on top of the building and look at where the mercury and where the Apollo where the astronauts there was a launch that night that we unfortunately it was what was it
 
 [00:27:14] Will:  
-there was a Delta and there was a SpaceX last week both Delta
+There was a Delta and there was a SpaceX last week both Delta
 
 [00:27:17] Adam:  
-it was a Delta and it was unfortunately like 30 minutes later than it should have been which meant that when it was supposed to go was 15 minutes before Brain Candy went on stage and so 15 minutes before my entire crew was on the roof of our theater because we would have been able to see it from Melbourne Florida
+It was a Delta and it was unfortunately like 30 minutes later than it should have been which meant that when it was supposed to go was 15 minutes before Brain Candy went on stage and so 15 minutes before my entire crew was on the roof of our theater because we would have been able to see it from Melbourne Florida
 
 [00:27:38] Norm:  
-yeah yeah is that a public tour or did you guys get special access
+Yeah yeah is that a public tour or did you guys get special access
 
 [00:27:42] Adam:  
-it was very special access in fact it's it was a very apparently a very rare. Rare treat, but
+It was very special access in fact it's it was a very apparently a very rare. Rare treat, but
 
 [00:27:49] Norm:  
-wow! Scale is absolutely one of those things where it's so tough to experience that. Even if you have a 360 panorama,
+Wow! Scale is absolutely one of those things where it's so tough to experience that. Even if you have a 360 panorama,
 
 [00:27:56] Will:  
-yeah, nothing captures it.
+Yeah, nothing captures it.
 
 [00:27:57] Norm:  
 And on the flip side, like you're talking about big scale, but same with small scale. When I got back, there's a new VR experience that NASA worked with to create called Mission ISS. It's a recreation of the International Space Station that you can actually fly through in VR, and I tried it and it convinced me how small that that those rooms are.
@@ -707,7 +707,7 @@ Yeah, yeah. No, they covered that as well. In fact, Michael Stevens is also a fa
 I. I spending time on Atlas Obscura has let me know that I'm really excited about tunnels. I didn't realize it, but like the article about the old Texas Super Collider, the tunnels there was is really good. The one about the tunnels that go under the Capitol Building, which are you know the staff house, House and Senate staff used to get around, also really interesting. Tunnel tunnels are always good. It turns out
 
 [00:30:06] Adam:  
-that's really. I want to just give a shout out. This is going up on Tuesday, right?
+That's really. I want to just give a shout out. This is going up on Tuesday, right?
 
 [00:30:06] Norm:  
 Yes,

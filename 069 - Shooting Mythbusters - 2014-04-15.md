@@ -83,7 +83,7 @@ I don't know.
 I always thought it was one or the other.
 
 [00:01:03] Adam:  
-Oh, I didn't know that there was a. I know that. Yeah. At any rate.
+Oh, I didn't know that there was a - I know that. Yeah. At any rate.
 
 [00:01:03] Will:  
 Yeah.
@@ -422,13 +422,13 @@ cameras.
 Well,
 
 [00:06:47] Adam:  
-specifically,
+Specifically,
 
 [00:06:49] Will:  
-quad rotor, octa rotor,
+Quad rotor, octa rotor,
 
 [00:06:49] Adam:  
-flying cameras.
+Flying cameras.
 
 [00:06:53] Will:  
 Let’s say, call them aerial jib replacements.
@@ -506,13 +506,13 @@ Yeah, it's pretty pretty amazing. And Duncan his father is actually a cameraman.
 Wow, yeah, that's heavy duty,
 
 [00:08:27] Adam:  
-heavy heavy duty. So Duncan's legacy and Duncan's particular bailiwick is quad rotors, and then now he's actually purchased a five foot diameter octo rotor that has, I think, all told, it’s 17 pounds when it's loaded with the camera, but it can handle a 5D Mark three. Yeah, I think you could even put an FS700 on it if you dared.
+Heavy heavy duty. So Duncan's legacy and Duncan's particular bailiwick is quad rotors, and then now he's actually purchased a five foot diameter octo rotor that has, I think, all told, it’s 17 pounds when it's loaded with the camera, but it can handle a 5D Mark three. Yeah, I think you could even put an FS700 on it if you dared.
 
 [00:08:53] Norm:  
 So he
 
 [00:08:53] Adam:  
-flies it. He actually flies it
+Flies it. He actually flies it
 
 [00:08:56] Will:  
 Oh, first person.
@@ -620,7 +620,7 @@ That's really funny because movies have no such requirement. If a director wants
 Yeah,
 
 [00:12:19] Norm:  
-fantastic movie. But the director shot it with red epics, red scarlets, and then also GoPros, and you couldn't tell.
+Fantastic movie. But the director shot it with red epics, red scarlets, and then also GoPros, and you couldn't tell.
 
 [00:12:33] Adam:  
 Interesting.
@@ -662,7 +662,7 @@ Yeah, well, because it outputs editor-ready
 Yeah,
 
 [00:14:06] Will:  
-file formats.
+File formats.
 
 [00:14:11] Adam:  
 So, Duke's Duncan. Everyone on our team has a nickname. So, our camera, our cameraman Scott Sorensen is Saza. Duncan Clark is Duke or Duky. I told him I can't believe
@@ -737,7 +737,7 @@ Yeah.
 Seen the evolution of that for production. Yeah. And the change to HD,
 
 [00:15:33] Will:  
-were you? Yeah, you were. You started SD, right?
+Were you? Yeah, you were. You started SD, right?
 
 [00:15:35] Adam:  
 We started SD.
@@ -776,7 +776,7 @@ You're just crashing in to make sure you've got the shot.
 In the '80s, it was a fun trick for. Directors to use and they overuse it. Then but that was it.
 
 [00:16:51] Adam:  
-Yes, yes. Oh, and also in the '50s when the first zoom lenses came out on home film cameras, we used these Sony's. God, what were those called? It was like your. It was the first three chip Sony.
+Yes, yes. Oh, and also in the '50s when the first zoom lenses came out on home film cameras, we used these Sony's. God, what were those called? It was like your - It was the first three chip Sony.
 
 [00:17:06] Norm:  
 Oh, not the Canons?
@@ -806,7 +806,7 @@ And everything was viewed on the little Sony clamshell.
 Oh right,
 
 [00:17:21] Adam:  
-recording deck.
+Recording deck.
 
 [00:17:22] Will:  
 Oh yeah,
@@ -1124,7 +1124,7 @@ Right.
 So like this this is
 
 [00:26:17] Norm:  
-hipster hipster enthusiasts.
+Hipster hipster enthusiasts.
 
 [00:26:19] Adam:  
 It’s well, no, actually, it's really funny watching Duncan fly the copter because he does it with these video goggles.
@@ -1142,7 +1142,7 @@ So there are in the hobbyist community for multirotors and flying by video.
 Yeah,
 
 [00:26:43] Norm:  
-their transmitters they don't use digital transmitters. They use like security camera transmitters, which is all all analog, all radio signals.
+Their transmitters they don't use digital transmitters. They use like security camera transmitters, which is all all analog, all radio signals.
 
 [00:26:58] Will:  
 900 megahertz,

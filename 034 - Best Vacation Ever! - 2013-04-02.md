@@ -41,7 +41,7 @@ The wastebasket. I think it's one of our highest
 People liked
 
 [00:00:26] Adam:  
-viewed videos that went all over the place.
+Viewed videos that went all over the place.
 
 [00:00:28] Will:  
 People liked it a lot.
@@ -227,7 +227,7 @@ No? You just drive there.
 Drive there in the
 
 [00:04:46] Adam:  
-middle of Cape Cod semi east of Buzzards Bay, down here around the arm. Armpit of Cape Cod.
+Middle of Cape Cod semi east of Buzzards Bay, down here around the arm. Armpit of Cape Cod.
 
 [00:04:56] Will:  
 Okay. Oh, Cape Cod's armpit, you say.
@@ -500,7 +500,7 @@ So yeah. So the road trip. The road trip. The thing that you brought up is somet
 All that research had to happen beforehand, you had to look at guides and go to the library. Now we're we live in a place where Chowhound and Yelp and other food places will get you to some fantastic meals.
 
 [00:14:39] Will:  
-And Chowhound is a real hidden gem. I mean, it is an amazing resource. If you go there, you go to the city that you're going to, and you look at the. I mean, you don't even have to ask. You just look for the stuff.
+And Chowhound is a real hidden gem. I mean, it is an amazing resource. If you go there, you go to the city that you're going to, and you look at the - I mean, you don't even have to ask. You just look for the stuff.
 
 [00:14:49] Adam:  
 Yeah.
@@ -542,7 +542,7 @@ We rode bikes all across Portland to Olympic Provisions, had a fantastic lunch, 
 Well, so yeah, you have to, but you have to speak the language enough to let them know that you don't want like
 
 [00:15:42] Norm:  
-touristy
+Touristy
 
 [00:15:43] Will:  
 You don't want the Starbucks, and you can't just say I don't want the tourist thing because everybody always says it. You have to say, oh, I really like this.

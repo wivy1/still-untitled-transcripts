@@ -62,7 +62,7 @@ Exactly.
 It's still. It's. It's just not. It's trying to get used to us.
 
 [00:01:06] Will:  
-The Nest doesn't know my. It doesn't work with my heating system. I have that old, a, heating system. It uses this millivolt thing. You can't. You. You can just get the $8 one off the shelf at Lowe's. That's the. That's the most fancy thermostat I can get.
+The Nest doesn't know my - It doesn't work with my heating system. I have that old, a, heating system. It uses this millivolt thing. You can't. You. You can just get the $8 one off the shelf at Lowe's. That's the most fancy thermostat I can get.
 
 [00:01:18] Adam:  
 No, I'm sorry.
@@ -158,7 +158,7 @@ But between. Ah yes.
 Yes. So I thought it was quite good. Yeah, thoroughly enjoyed.
 
 [00:02:43] Adam:  
-Now I'm a. When I'm a fan of somebody, I'm a big fan, and Tarantino is my favorite living filmmaker right now.
+Now I'm a - When I'm a fan of somebody, I'm a big fan, and Tarantino is my favorite living filmmaker right now.
 
 [00:02:52] Will:  
 There's a shelf back there with, well, I mean, I'm afraid to touch this cable because it's gonna make a bad noise.
@@ -233,7 +233,7 @@ As opposed to in the movie, he goes, "Oh, I get to choose my costume." And then 
 And -
 
 [00:05:50] Adam:  
-It's a beautiful. It's just a. It makes you feel the character is so human.
+It's a beautiful - It's just a - It makes you feel the character is so human.
 
 [00:05:54] Will:  
 Oh yeah.
@@ -617,7 +617,7 @@ Yes.
 Portrayal.
 
 [00:20:26] Will:  
-There's a lot of different. I mean, there's a. As, I'm not an actor, I've never been an actor. I got to think that as you're reading the script, some of you, some part of you, is thinking, "Wow, is this going to be the last thing I ever do? Is this it?"
+There's a lot of different. I mean, there's a - As, I'm not an actor, I've never been an actor. I got to think that as you're reading the script, some of you, some part of you, is thinking, "Wow, is this going to be the last thing I ever do? Is this it?"
 
 [00:20:36] Norm:  
 No, but it's Sam Jackson, and -
@@ -839,7 +839,7 @@ We were at home. We were like playing board games. I was like, "You want to watc
 Wow.
 
 [00:26:50] Will:  
-It is a. It is a. It was a hard turn. I mean, it's not, not recommended. Not a good idea.
+It is a - It was a hard turn. I mean, it's not, not recommended. Not a good idea.
 
 [00:26:54] Adam:  
 All right.

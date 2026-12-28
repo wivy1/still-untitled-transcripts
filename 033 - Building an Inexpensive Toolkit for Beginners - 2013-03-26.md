@@ -158,7 +158,7 @@ Yeah, exactly. I mean, I have a model of one upstairs that I've been meaning to 
 But it was like they eventually over a period of time shrunk that down, and they changed the way the suits fit, and they worked to design the one-size-fits-all suit that's on the shuttle now. But then over, you're right, over the period of time, there were people that wanted to build like deep sea diving suits, like the hard body
 
 [00:03:45] Adam:  
-hard pressure suits, and those pressure.
+Hard pressure suits, and those pressure.
 
 [00:03:46] Norm:  
 And there's like an X Prize type competition that they run just for different components of the suits, the gloves, the helmets.
@@ -401,7 +401,7 @@ But again, that's not the $200 starter kit. That's something to move up to. Now 
 Yeah, you should only use those for copper wire, maybe maybe aluminum,
 
 [00:10:34] Adam:  
-only use those for copper wire or aluminum, but don't go use them for steel.
+Only use those for copper wire or aluminum, but don't go use them for steel.
 
 [00:10:36] Will:  
 That's how I destroyed mine.
@@ -413,7 +413,7 @@ You will ruin them on plant wire, which is often a hardened spring steel.
 Zip twist ties,
 
 [00:10:44] Adam:  
-twist ties also. So for those, for cutting that kind of stuff what you want is a pair of snippers made by, wait for it, Knipex, K N I P E X.
+Twist ties also. So for those, for cutting that kind of stuff what you want is a pair of snippers made by, wait for it, Knipex, K N I P E X.
 
 [00:10:58] Will:  
 Okay.
@@ -728,7 +728,7 @@ It's kind of like the Leatherman.
 Don't trust anyone that says you can do everything with a tool. The Leatherman, sorry, the Dremel is really great for fine sanding and shaping and
 
 [00:22:02] Will:  
-cutting,
+Cutting,
 
 [00:22:02] Adam:  
 hard-edge model making and cutting. Those blades will go through your fingers really quickly. You've got to be very, very, very careful. I'm not someone who would say that a Dremel is one of the first tools you want because honestly, I can do tremendous amounts of shaping and sanding with an X-Acto knife and toilet, sorry nail files. Honestly, nail files of the foam nail files that you can buy at the beauty store of different grits from like 80 all the way up to 400. You buy a bunch of those 80 grit ones, and I use those more than almost any other sanding tool in my shop.
@@ -1013,7 +1013,7 @@ Now, I would recommend two different scissors. If you're a beginning maker, you 
 Really,
 
 [00:30:24] Adam:  
-paper is one of the worst things you can cut with a blade. The specific polymer chains that make up, or the chains of molecules that make up paper, are custom made for dulling steel.
+Paper is one of the worst things you can cut with a blade. The specific polymer chains that make up, or the chains of molecules that make up paper, are custom made for dulling steel.
 
 [00:30:37] Will:  
 Wow!
@@ -1082,7 +1082,7 @@ Yeah,
 An electrical multimeter. Electrical multimeters - they come in all shapes and sizes. If you're going to buy one, make sure you buy one. It's an electronic device that allows you to read the voltage coming out of a battery or a circuit,
 
 [00:32:23] Will:  
-resistance, continuity.
+Resistance, continuity.
 
 [00:32:25] Adam:  
 Yeah,
@@ -1166,7 +1166,7 @@ That stuff's awesome.
 The white now, I would I go with the white stuff that's super soft, rather than the 3M stuff, which is a little harder. The 3M you can
 
 [00:34:45] Will:  
-tell it's got the
+Tell it's got the
 
 [00:34:46] Adam:  
 M. It's got the green plaid.
@@ -1223,7 +1223,7 @@ I also want to talk glues. If you are going to get only a few kinds of glue my r
 Like white school glue,
 
 [00:36:19] Adam:  
-white school glue contact cement.
+White school glue contact cement.
 
 [00:36:23] Will:  
 So epoxy stuff, where you put it on both sides and then jam them together?
@@ -1250,7 +1250,7 @@ So more surface area.
 More surface area and more places for the glue to grab. Then you paint the metal surface with some contact cement, and you paint, let's say, the leather surface with some contact cement, and you let them dry. Now you don't let them dry too long. If they dry overnight, you won't be able to stick them together, but within like 20 minutes they'll dry to be tacky, and then you put them together and they'll be bonded. It'll be really, really nice,
 
 [00:37:21] Will:  
-glued forever.
+Glued forever.
 
 [00:37:22] Adam:  
 Absolutely, glued forever.
@@ -1262,7 +1262,7 @@ Very good.
 And then si- crazy glue, cyanoacrylate
 
 [00:37:30] Will:  
-glue, which
+Glue, which
 
 [00:37:31] Adam:  
 every hardware store carries, every hobby store carries, and is super useful.

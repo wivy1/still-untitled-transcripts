@@ -35,7 +35,7 @@ Yeah, absolutely.
 Um,
 
 [00:00:28] Adam:  
-well, good afternoon.
+Well, good afternoon.
 
 [00:00:28] Will:  
 Yeah. Hey, welcome back.
@@ -206,7 +206,7 @@ but it also has to kind of build a model of the object in order to determine tha
 like where the center of weight is,
 
 [00:05:39] Adam:  
-right?
+Right?
 
 [00:05:39] Norm:  
 How much it weighs.
@@ -218,7 +218,7 @@ Exactly.
 Because it knows its arm, but its arm has different strength profiles based on how far it's extended,
 
 [00:05:46] Adam:  
-yeah,
+Yeah,
 
 [00:05:46] Norm:  
 and how it's grabbing
@@ -245,10 +245,10 @@ Yeah,
 and both work great. But like a washer, neither
 
 [00:06:11] Will:  
-it's invisible. Yeah,
+It's invisible. Yeah,
 
 [00:06:12] Adam:  
-no.
+No.
 
 [00:06:14] Norm:  
 I'm feeling pretty good about team humans now.
@@ -266,7 +266,7 @@ And a bottle of Hershey's chocolate syrup.
 There's the can,
 
 [00:06:24] Adam:  
-no, the bottle, the plastic one with the yeah, yeah. They're like because the stuff in it moves.
+No, the bottle, the plastic one with the yeah, yeah. They're like because the stuff in it moves.
 
 [00:06:32] Will:  
 Oh, and it's topologically weird.
@@ -290,7 +290,7 @@ No, and to give you an idea, like I think a highly skilled person can pick up 60
 Can but robots? But turns out, you know what, Adam? You don't have to pay the robots. So let me tell you,
 
 [00:07:19] Adam:  
-there was also a couple of amazing talks about gravitational wave detection, both using LIGO and also using pulsars,
+There was also a couple of amazing talks about gravitational wave detection, both using LIGO and also using pulsars,
 
 [00:07:27] Will:  
 the newest form of astronomy.
@@ -356,7 +356,7 @@ We had one there, it's just like a polished geodesic hollow aluminum sphere.
 I was going to ask how electric rockets work. Is it just like I'm familiar with like peroxide and
 
 [00:10:17] Adam:  
-no? So it's an electric pump that pumps liquid oxygen into the combustion chamber.
+No? So it's an electric pump that pumps liquid oxygen into the combustion chamber.
 
 [00:10:17] Will:  
 Okay.
@@ -398,7 +398,7 @@ Maybe he has an answer.
 Well, he quantified everything
 
 [00:11:10] Adam:  
-exactly. It was stunning. Joey and I were down there doing a project, which we'll be talking about later.
+Exactly. It was stunning. Joey and I were down there doing a project, which we'll be talking about later.
 
 [00:11:19] Norm:  
 And I think you were able to film some pieces for Tested.
@@ -494,13 +494,13 @@ such a great, such a not just a great mind in the field of astrophysics and his 
 There were two books that I read when I was in middle school that made a massive impact and shaped the person I became. One of them was Hitchhiker's Guide to the Galaxy, which we've talked about here in the past. The other was A Brief History of Time, and the fact that Stephen Hawking, who was the great mind of our time. Took time to write a book for normals to understand to explain the basics of his work,
 
 [00:15:18] Adam:  
-yeah.
+Yeah.
 
 [00:15:18] Will:  
 So that like, I had a better understanding of the universe because I took the time to read that book,
 
 [00:15:25] Adam:  
-yeah.
+Yeah.
 
 [00:15:25] Will:  
 And I mean, yeah, we've we've lost one of the great ones.
@@ -524,7 +524,7 @@ That's the one I grew up with. young brain.
 Yes,
 
 [00:15:43] Norm:  
-well, I'm young enough that that's the one. I grew up with.
+Well, I'm young enough that that's the one. I grew up with.
 
 [00:15:44] Will:  
 Yeah,
@@ -542,7 +542,7 @@ I know we're late, so it's going to go up today.
 Yes,
 
 [00:15:49] Adam:  
-okay. So then, I also want to point out, I am wearing a March for Our Lives t shirt because I'm going to the march here in San Francisco tomorrow. I will see you there. There's marches happening all over the country. This is engendered by the amazing young citizens from Stoneman Douglas High School. I, I'm so inspired by these kids. They make me feel weepy all the time with their incredible energy to effect change.
+Okay. So then, I also want to point out, I am wearing a March for Our Lives t shirt because I'm going to the march here in San Francisco tomorrow. I will see you there. There's marches happening all over the country. This is engendered by the amazing young citizens from Stoneman Douglas High School. I, I'm so inspired by these kids. They make me feel weepy all the time with their incredible energy to effect change.
 
 [00:16:19] Will:  
 I mean, it's it is. They have done something that I would have said three weeks ago was impossible. I guess six weeks ago now was impossible. In that we're actually having conversations about gun control.
@@ -608,7 +608,7 @@ Totally.
 The best thing that has come out of every learning I've had about the Muppets and the people who worked on all the Henson projects is that none of them were dicks to each other. Because you like,
 
 [00:18:22] Adam:  
-well, they're constantly dicks to each other in this low but in a loving, sweet way.
+Well, they're constantly dicks to each other in this low but in a loving, sweet way.
 
 [00:18:25] Will:  
 Yeah, totally. Yeah, but I mean, it's like you can tell like we've all worked in places where the environment's a little bit toxic and like people are kind of low key shitty to each other all the time, and this is the exact opposite of that.
@@ -620,7 +620,7 @@ Completely true.
 Yeah,
 
 [00:18:38] Adam:  
-yeah, absolutely. You are totally right.
+Yeah, absolutely. You are totally right.
 
 [00:18:41] Norm:  
 And part of the documentary is a history of how some of the characters were created and some of the weird ways in which the origins of the characters were just from their back and forth.
@@ -647,7 +647,7 @@ So the format of the film is a conversation on literally on couches, the five of
 Well, and how about oh my god,
 
 [00:20:12] Will:  
-you're talking about the Muppet movie campfire?
+You're talking about the Muppet movie campfire?
 
 [00:20:14] Adam:  
 No, and Kermit playing the guitar on the thing.
@@ -728,7 +728,7 @@ Look, I think it would be an instructive process.
 I think you're totally right, but really the trick would maybe to bring
 
 [00:23:14] Will:  
-you need to bring somebody in,
+You need to bring somebody in,
 
 [00:23:15] Adam:  
 call up somebody who knew to help coach us through this.
@@ -785,7 +785,7 @@ at some point
 do some building. I will probably end up featuring it as a paint job,
 
 [00:24:17] Norm:  
-yeah,
+Yeah,
 
 [00:24:18] Adam:  
 because it's super involved. But the light, those lights have been completely critical for this work.
@@ -845,7 +845,7 @@ I guarantee you, in every dumpster full of stuff out of an apartment that you've
 I mean, yeah, I was going to say you can get these lamps at like before we bought the real ones for the... I had made one out of a lamp like a lamp head that I got at Target or someplace for like $15
 
 [00:25:43] Adam:  
-exactly.
+Exactly.
 
 [00:25:44] Norm:  
 And then there is also the week before we published a one day build, which was a collaboration with Bill Doran making the gauntlets your Nazgul gauntlets, which are on your pool table, but then patterning those and making them out of foam,
@@ -875,7 +875,7 @@ Yeah, he brought us a little stone.
 He does,
 
 [00:26:23] Norm:  
-yes, because they wear out foam.
+Yes, because they wear out foam.
 
 [00:26:23] Unknown speaker:  
 He does.
@@ -884,7 +884,7 @@ He does.
 Yeah.
 
 [00:26:26] Will:  
-we released an episode of the Foo Show this week.
+We released an episode of the Foo Show this week.
 
 [00:26:28] Adam:  
 Fantastic! Congratulations.
@@ -920,7 +920,7 @@ Well, it starts off with a picnic, I believe, in Chicago.
 Okay,
 
 [00:27:28] Norm:  
-yes, and then it zooms out first, and then goes in.
+Yes, and then it zooms out first, and then goes in.
 
 [00:27:38] Adam:  
 Right, and each time it moves, each time its frame moves, it's by a power of 10.
@@ -986,7 +986,7 @@ The march is going all over the country. March for Our Lives. It's tomorrow on S
 Yeah, and I'll be down in L.A. for WonderCon in Anaheim. So if
 
 [00:29:03] Adam:  
-you're heading down there tonight,
+You're heading down there tonight,
 
 [00:29:04] Norm:  
 tomorrow morning.

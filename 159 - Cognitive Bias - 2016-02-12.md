@@ -65,7 +65,7 @@ Mm-hmm.
 It has symmetry.
 
 [00:01:02] Adam:  
-and it has real-world implications.
+And it has real-world implications.
 
 [00:01:02] Norm:  
 Yes,

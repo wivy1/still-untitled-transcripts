@@ -107,7 +107,7 @@ No. A movie that originally was supposed to be directed by Steven Spielberg,
 Oh, really?
 
 [00:01:19] Norm:  
-adaptation of a book, and he felt the project because it was at Paramount, and then he moved all his projects
+Adaptation of a book, and he felt the project because it was at Paramount, and then he moved all his projects
 
 [00:01:19] Unknown speaker:  
 No.
@@ -164,7 +164,7 @@ I actually I thought this film was beautiful to look at. I really thought it was
 I yes, I
 
 [00:02:46] Norm:  
-thought it was a movie. Obviously, homage to 2001.
+Thought it was a movie. Obviously, homage to 2001.
 
 [00:02:50] Will:  
 Oh, it wasn't an homage to 2001. It was a let's make 2001 intelligible to a mass market. That's my complaint about it.
@@ -365,7 +365,7 @@ They didn't fill in the gaps in there. My presumption is that that is a [unclear
 And I know we're not going through this linearly; we're sort of going through it chaotically. TARS, the robot,
 
 [00:07:31] Will:  
-best robot ever,
+Best robot ever,
 
 [00:07:32] Adam:  
 Is really unbelievably cool, and it's one of those. How come no one's ever thought about this? I'm sure there's probably some NASA designs exactly like that. It's the robot is effectively monolithic. It's a high degree of artificial intelligence. There's a lot to. There's a lot that is played around within the film with its humor settings and its trust settings and its honesty settings, and they talk about this. The first humor setting is what's the humor setting you've got? This can you set it at 90%? Sure, I'll tell you a joke while I blow you out of the airlock. The robot says yes. I mean, and instantly I fell in love with the robot as a character.
@@ -392,7 +392,7 @@ It’s a terminal for someone else because he talks like a human,
 And you think someone's talking through it
 
 [00:08:50] Norm:  
-through it. Yeah, and then it kind of his dismissive attitude toward it. And then the way it rocks toward him,
+Through it. Yeah, and then it kind of his dismissive attitude toward it. And then the way it rocks toward him,
 
 [00:08:56] Adam:  
 Yeah,
@@ -401,7 +401,7 @@ Yeah,
 Those ungainly motions,
 
 [00:08:58] Norm:  
-charming from the beginning. But then also supremely functional robot as a R2-D2, basically as a pilot for the ship, docking
+Charming from the beginning. But then also supremely functional robot as a R2-D2, basically as a pilot for the ship, docking
 
 [00:09:05] Adam:  
 Anything, pilot, yeah.
@@ -545,10 +545,10 @@ I sent the message to myself
 To go to NASA and be the only pilot. Like now, also by the way, he arrives at NASA and they're like, " Hi, we didn't know you were alive, but you were the best
 
 [00:13:35] Will:  
-pilot ever. So
+Pilot ever. So
 
 [00:13:36] Adam:  
-please pilot our spaceship." That the whole
+Please pilot our spaceship." That the whole
 
 [00:13:38] Will:  
 That portion of the movie they didn't say he was the best. They said he was the only one with any flight time that they had.
@@ -632,7 +632,7 @@ And chaos cannot rule over the goodness of man. Way too heavy-handed,
 [unclear reply near this transition: I thought so too].
 
 [00:15:53] Norm:  
-And we get the same thing. in this movie.
+And we get the same thing in this movie.
 
 [00:15:54] Adam:  
 And I also thought that the whole Harvey Dent line was was was felt like overkill because the Joker is the center of that movie.
@@ -800,7 +800,7 @@ If you can find it.
 Yeah, you will not be disappointed. Is gorgeous. The but I was craving the plot holes of gravity.
 
 [00:19:17] Will:  
-So the other thing. The other thing that I thought is, I found the solution that Matthew McConaughey sent the answers back to himself in time and touched Anne Hathaway's hands, much more satisfying than well future space god whatever. Yeah. Was like that's much better. than God made us do it.
+So the other thing. The other thing that I thought is, I found the solution that Matthew McConaughey sent the answers back to himself in time and touched Anne Hathaway's hands, much more satisfying than well future space god whatever. Yeah. Was like that's much better than God made us do it.
 
 [00:19:17] Adam:  
 I like that too. But it's not that yeah, or it's not those super beings that we don't know about, as they refer to in Contact.
@@ -881,7 +881,7 @@ That’s one of those places. Their explanation.
 Adam. Their
 
 [00:20:59] Norm:  
-explanation for that was because they had sent the probes in and they had found that the wormhole led to, possibly idealized planets, which most likely that's not a random occurrence.
+Explanation for that was because they had sent the probes in and they had found that the wormhole led to, possibly idealized planets, which most likely that's not a random occurrence.
 
 [00:21:09] Will:  
 Right.
@@ -1205,7 +1205,7 @@ She plays Lewis.
 Ah, she plays the she
 
 [00:26:53] Norm:  
-plays the captain of the ship.
+Plays the captain of the ship.
 
 [00:26:55] Adam:  
 That’s brilliant. That's brilliant.
@@ -1220,4 +1220,4 @@ That’s awesome.
 All right,
 
 [00:27:09] Will:  
-fucking Matt Damon. We'll see you guys next week. Yeah, we'll see you on the next spoiler cast. Bye, guys.
+Fucking Matt Damon. We'll see you guys next week. Yeah, we'll see you on the next spoiler cast. Bye, guys.

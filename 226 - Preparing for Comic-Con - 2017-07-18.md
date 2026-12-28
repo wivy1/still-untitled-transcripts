@@ -164,7 +164,7 @@ see, you got to do away from you or towards you.
 That's what we always did. Was
 
 [00:03:30] Adam:  
-oh yeah, you have a lot more time. It’s a lot more forgiving.
+Oh yeah, you have a lot more time. It’s a lot more forgiving.
 
 [00:03:33] Norm:  
 Oh really? Okay. Okay.
@@ -182,7 +182,7 @@ Or we also had some hand throwers that my dad would huck when he wanted to throw
 lead. How to lead it? Yeah, it was really fun. So we did that. I brought a, so. 12 years ago,
 
 [00:04:04] Will:  
-okay,
+Okay,
 
 [00:04:05] Adam:  
 14 years ago, maybe. I
@@ -266,7 +266,7 @@ Yeah, he's a sensitive soul.
 Yeah,
 
 [00:05:42] Will:  
-yeah. So Chloe, we have a sedative prescription for her.
+Yeah. So Chloe, we have a sedative prescription for her.
 
 [00:05:50] Adam:  
 Ah, I keep forgetting about that.
@@ -281,7 +281,7 @@ She's like Jason Statham as a dog,
 pretty much. Yeah, you just you get the you pull the lamp cord apart and then you jam it on her chest and she starts murdering people. But yeah, we like our neighborhood. Like Gina and I, when we first moved there, would used to go climb up on the roof and watch the fireworks because they basically just go off all around you. It's a 360 degree. And people, I think, drive to Nevada or someplace you can get illegal fireworks, and they're firing off like three inch mortars that are
 
 [00:06:03] Unknown speaker (Adam or Norm):  
-really
+Really
 
 [00:06:03] Will:  
 Commercial almost. I would say almost commercial level fireworks, probably. But they'll explode and they'll have the million little puffs around and it's bonkers.
@@ -323,7 +323,7 @@ I'm so excited.
 Did you guys give me a room this year? You’re packing the car today. Oh
 
 [00:07:11] Norm:  
-yes, the car. I'm literally as you guys are listening to this. Wow. I'm probably packing a big van to drive things in this room down to Comic Con.
+Yes, the car. I'm literally as you guys are listening to this. Wow. I'm probably packing a big van to drive things in this room down to Comic Con.
 
 [00:07:19] Will:  
 So what are you taking this year?
@@ -428,10 +428,10 @@ No.
 Julia getting the
 
 [00:08:51] Norm:  
-oh yes
+Oh yes
 
 [00:08:52] Will:  
-yeah
+Yeah
 
 [00:08:52] Adam:  
 I did
@@ -497,7 +497,7 @@ No, we took 101.
 Man, that is such an awesome drive,
 
 [00:10:24] Adam:  
-dude. Can I tell you? I made it back from Santa Barbara this morning in just a shade under five hours flat.
+Dude. Can I tell you? I made it back from Santa Barbara this morning in just a shade under five hours flat.
 
 [00:10:30] Will:  
 You didn't take the Land Cruiser, I guess.
@@ -551,7 +551,7 @@ I'll go even further and say that cons are popping up so fast and furiously all 
 It's ritualistic,
 
 [00:13:29] Adam:  
-yeah. And those are things that yes are special about San Diego Comic Con. But a lot of the other things about going to see your people and finding, you know, your cosplayers of the genre that you like to Cosplay, in, you could probably find something within a couple hundred miles of you.
+Yeah. And those are things that yes are special about San Diego Comic Con. But a lot of the other things about going to see your people and finding, you know, your cosplayers of the genre that you like to Cosplay, in, you could probably find something within a couple hundred miles of you.
 
 [00:13:44] Will:  
 Well, and that, as somebody who's gone to a lot, I've been to like 10 Comic Cons, and then stopped when I stopped working here full time.
@@ -590,7 +590,7 @@ waiting for that train for an hour while it's going by in the middle of the nigh
 when the guys with the megaphones are yelling at you about about their religious beliefs,
 
 [00:15:00] Adam:  
-yeah,
+Yeah,
 
 [00:15:00] Will:  
 I'm probably okay. Well, I don't need to do that anymore. I'm good.
@@ -731,7 +731,7 @@ Yeah,
 with you,
 
 [00:17:32] Adam:  
-yes.
+Yes.
 
 [00:17:33] Will:  
 Because we were walking around, I was like, I just saw somebody in a Rocketeer helmet looked just like Adam, and I was like, it probably was Adam. It turns out,
@@ -749,7 +749,7 @@ Yeah,
 and also yes, and also a lot of the early Robot Wars incredible robots of different forms and functions. He built.
 
 [00:17:59] Norm:  
-if you've seen that Seven Up commercial with the musician Drake and his his whole face explodes like a robot. That is a real animatronic made by
+If you've seen that Seven Up commercial with the musician Drake and his his whole face explodes like a robot. That is a real animatronic made by
 
 [00:18:09] Adam:  
 Mark Setrakian. Wow, and he's an old friend of mine. I've known him for over 20 years. And last year was it? When did I? When did I do Kylo Ren? Last year.
@@ -782,7 +782,7 @@ good friend, and so he's coming to Comic Con. I think this is the first year tha
 Right, we bumped into him last year in New York Comic Con,
 
 [00:19:42] Adam:  
-right,
+Right,
 
 [00:19:42] Norm:  
 his hometown.
@@ -791,7 +791,7 @@ his hometown.
 Yes,
 
 [00:19:46] Norm:  
-yeah, but not San Diego.
+Yeah, but not San Diego.
 
 [00:19:46] Adam:  
 He came out and played. But no, this is San Diego. So we have we'll have a lot of mutual friends there. We're doing, I, as we said, w00tstock. The lineup for w00tstock on the Thursday night of Comic Con tickets are still available at the Balboa, one of my favorite little theaters in the country.
@@ -845,13 +845,13 @@ And strangely, I felt like a lot of the extra material stuff I saw about Kubo wa
 I like usually when I've watched enough films, effects films at this point, and I know enough about how that stuff works,
 
 [00:21:20] Adam:  
-yeah,
+Yeah,
 
 [00:21:20] Will:  
 that I can look at a film and see where the traditional filmmaking, where the digital stuff, where the separation is,
 
 [00:21:26] Adam:  
-yeah.
+Yeah.
 
 [00:21:26] Will:  
 And in most of that film, I have, I like those. They are such wizards at stop motion. I have no idea where the digital starts and the traditional ends, and it's astounding.
@@ -890,7 +890,7 @@ If you're internal, it's a cost to have those people on staff. And you know, the
 It's the Kubo's the skeleton head,
 
 [00:23:13] Adam:  
-yeah,
+Yeah,
 
 [00:23:13] Will:  
 The big, massive one.
@@ -902,7 +902,7 @@ the multi-sectioned
 [unclear: like snake thing / Dragon snake thing],
 
 [00:23:15] Adam:  
-yes, yeah. And this time lapse of the animator moving all around it, animating all of its parts is like I could sit and watch that forever. Oh my god! Do you know what I sat and watched for 30 minutes last night?
+Yes, yeah. And this time lapse of the animator moving all around it, animating all of its parts is like I could sit and watch that forever. Oh my god! Do you know what I sat and watched for 30 minutes last night?
 
 [00:23:30] Will:  
 I
@@ -914,7 +914,7 @@ I sat and watched a craftsman who in the Curta computers those little yeah yeah 
 Wow,
 
 [00:23:45] Norm:  
-yeah.
+Yeah.
 
 [00:23:46] Adam:  
 And I watch for 30 minutes. I watch a craftsman assemble one.
@@ -1100,7 +1100,7 @@ It was a Great Wall movie with Matt Damon,
 as a collaboration between Western studios and international studio. Yeah,
 
 [00:28:21] Will:  
-it's like Transformers Three.
+It's like Transformers Three.
 
 [00:28:22] Norm:  
 Well, not exactly like that because that you have the token money that goes in and but that one's a movie made for America. The Great Wall is weird because it's half made for China and half made for America, and I don't think it succeeded. But I did watch a movie in which I do think that succeeds, and that's Okja, and it’s a movie.
@@ -1136,7 +1136,7 @@ I'm good then. So thanks, good recommendation, Norm.
 But it is a film that half of it is set in Korea and half of it’s set in the U S. And there is English and Korean mixed logically, and
 
 [00:29:08] Adam:  
-amazing.
+Amazing.
 
 [00:29:08] Norm:  
 I think it's a really interesting cinematic achievement.
@@ -1211,10 +1211,10 @@ I've started Mrs. Don't Try This, and I've started watching The Leftovers. We he
 The people I have good friends whose taste I admire who like that show an awful lot, and I never I bounced off about three episodes into the first season. So
 
 [00:31:14] Norm:  
-we're in the middle of a, just a torrent of great movies,
+We're in the middle of a, just a torrent of great movies,
 
 [00:31:19] Will:  
-yeah.
+Yeah.
 
 [00:31:20] Norm:  
 In theaters, well reviewed movies. So I know we haven't done a big spoiler cast for a big movie, but there’s homework for you guys.

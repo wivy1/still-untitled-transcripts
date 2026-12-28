@@ -596,7 +596,7 @@ And just the sheer mechanics of that kind of typesetting work, and the fact that
 Yeah.
 
 [00:17:49] Will:  
-alloy is is fascinating to make millions of copies of newspapers a day.
+Alloy is is fascinating to make millions of copies of newspapers a day.
 
 [00:17:55] Adam:  
 Yeah.

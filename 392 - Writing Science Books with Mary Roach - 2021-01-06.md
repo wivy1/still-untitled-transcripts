@@ -548,7 +548,7 @@ I know. I don't.
 Can I call your publisher and complain?
 
 [00:36:21] Mary Roach:  
-call them up? Call them up. You know what? I'd have to pay for it, but that's okay. I would. But they're funny. Publishers are funny. They're like, you must pay for your author photo and photo permissions. It's like really okay.
+Call them up? Call them up. You know what? I'd have to pay for it, but that's okay. I would. But they're funny. Publishers are funny. They're like, you must pay for your author photo and photo permissions. It's like really okay.
 
 [00:36:35] Adam:  
 I was surprised at that.

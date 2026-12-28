@@ -44,7 +44,7 @@ I was going to say it's worth mentioning we're doing this over Skype, and you're
 I thought the Midwest had the best Wi-Fi because there it was so easy. Like Kansas City was going to get Google Wi-Fi, I get the Google Internet, and it's like fewer regulations, easier to lay down new lines,
 
 [00:01:20] Will:  
-less more space.
+Less more space.
 
 [00:01:21] Norm:  
 Yep.
@@ -83,7 +83,7 @@ Well, like I can understand why people who are after seeing what it's like on th
 Like totally broke
 
 [00:03:37] Will:  
-touring a lot.
+Touring a lot.
 
 [00:03:38] Adam:  
 Will oh, could you start that again?
@@ -455,7 +455,7 @@ Yeah, absolutely.
 Okay,
 
 [00:20:15] Will:  
-moon spoilers incoming.
+Moon spoilers incoming.
 
 [00:20:16] Adam:  
 No, no, no! I couldn't bear it. I lasted 20 minutes. But the trick is that he's a clone, right? Is that what it is?
@@ -500,7 +500,7 @@ Yeah,
 It's really funny that you know how they can categorize
 
 [00:20:55] Will:  
-raunchy independent late night comedies.
+Raunchy independent late night comedies.
 
 [00:20:56] Norm:  
 Oh yeah, or talking animals are judgmental too or something like that, like something ridiculous. And it makes you think about what type of movies you like, and you can say I like science fiction movies or I like space movies, but I think I realize I a hard sci-fi movies with very few actors, where just one on one.
@@ -512,7 +512,7 @@ Yeah,
 And you think of
 
 [00:21:17] Will:  
-movies almost.
+Movies almost.
 
 [00:21:18] Norm:  
 And you think about movies like 2001. You know, the third act of that, it's just one on one mostly.

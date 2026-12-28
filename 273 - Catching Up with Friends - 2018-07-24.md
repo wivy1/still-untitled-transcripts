@@ -116,7 +116,7 @@ But also, well, so we - I threw a party here in the room the other night. Was it
 It was last night,
 
 [00:02:12] Adam:  
-right? Wow.
+Right? Wow.
 
 [00:02:13] Simone:  
 Adam, are you okay? Do you need a glass of water?
@@ -134,7 +134,7 @@ There's a grace and a quietude to all the astronauts that I have met and am frie
 Because they have every opportunity to not be humble. And they are all very humble.
 
 [00:03:07] Norm:  
-they are the most humble people
+They are the most humble people
 
 [00:03:09] Simone:  
 humble by choice
@@ -143,7 +143,7 @@ humble by choice
 yeah uh huh and they know their importance their place in history
 
 [00:03:10] Adam:  
-yeah
+Yeah
 
 [00:03:10] Norm:  
 yeah yeah they're pushing us forward more so than a lot of people
@@ -236,7 +236,7 @@ Right.
 I'm not really. This is not my typical flavor of geek. I appreciate it so much when other people do it, but I'm not like, oh my god,
 
 [00:06:43] Adam:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:06:43] Simone:  
 in that way. I mean, it's a lot of cute kids. and you’re like, way to go.
@@ -245,7 +245,7 @@ in that way. I mean, it's a lot of cute kids. and you’re like, way to go.
 I love the kids in a superhero costume,
 
 [00:06:50] Simone:  
-yeah, and the supportive parents. That's the best one. The supportive parents who build a costume that matches their kids, and they're just like, yeah.
+Yeah, and the supportive parents. That's the best one. The supportive parents who build a costume that matches their kids, and they're just like, yeah.
 
 [00:06:58] Adam:  
 I saw a Wonder Woman and a little girl Wonder Woman and a little boy Aquaman and they weren't doing anything except like arguing in the street. But it was so just like a family might do, but it was super cute. Right? Like, no, you have to go this way. I don't. I know. It's like all little Wonder Woman.
@@ -281,7 +281,7 @@ Yeah.
 So have you noticed? Because I have done my cosplay walk, but I was staring through a sweat-soaked visor that was foggy, so I couldn't see much of anything. Is has a single costume stood out somewhere? No,
 
 [00:08:03] Norm:  
-no. I thought it would be Deadpool this year again because the movie came out, and there's a lot of Deadpool presence in general. Like, but not there's nothing. And maybe it speaks a way for Saturday. Saturday is the crazy costume day, and it's going to be the crazy, most packed day on the floor. And I'll have to keep an eye out for trends. Yeah, not. I think it's a little more mellow this year, and I like that. Yeah, I like Comic Con just being a little more mellow. People just enjoying themselves.
+No. I thought it would be Deadpool this year again because the movie came out, and there's a lot of Deadpool presence in general. Like, but not there's nothing. And maybe it speaks a way for Saturday. Saturday is the crazy costume day, and it's going to be the crazy, most packed day on the floor. And I'll have to keep an eye out for trends. Yeah, not. I think it's a little more mellow this year, and I like that. Yeah, I like Comic Con just being a little more mellow. People just enjoying themselves.
 
 [00:08:28] Adam:  
 It's also more mellow for us. We haven't overscheduled this year. Yeah, we've had space. But normally, on every day, I'm going from about seven a.m. till about one in the morning, and it's like I can do that. But it's really nice that we're not doing that. That there's like a few hours here and there between these things.
@@ -470,7 +470,7 @@ Never.
 Wow. And then tonight is your panel, and
 
 [00:13:00] Adam:  
-oh right.
+Oh right.
 
 [00:13:00] Norm:  
 We talked about MythBusters Junior. This is the first time people will potentially see something.
@@ -533,7 +533,7 @@ Oh yeah, I'll be back. I'll be back the day after tomorrow, Monday. I'll be back
 Wow. The other thing that we, by the time you listen to this, have revealed is a tested project, and we can finally talk about it. Back in January when we visited New Zealand, it was a return trip to visit Weta workshop, and this time, in addition to covering some of the things that the products they make and the movies they've worked on, we're able to do something with them,
 
 [00:14:29] Adam:  
-yeah,
+Yeah,
 
 [00:14:29] Norm:  
 collaborate with them, and it's an idea that you came up with. I would say not too much far before we left.
@@ -569,7 +569,7 @@ Yeah.
 And when we got there, it was six days, one week to put it together, and to their credit, I mean, they are world class filmmakers in a special effects house. They were able to work with us. We were sitting in rooms like working on a script,
 
 [00:16:35] Adam:  
-right? Working On a script. Peter sent Joey to his camera department.
+Right? Working On a script. Peter sent Joey to his camera department.
 
 [00:16:38] Norm:  
 Yeah, pick out a camera.
@@ -713,7 +713,7 @@ Yeah,
 they are magnificent. What I've seen so far,
 
 [00:20:18] Adam:  
-it's really cool.
+It's really cool.
 
 [00:20:18] Norm:  
 I don't know if I should say any more because we'll have a video about it.
@@ -746,7 +746,7 @@ Hanging out with your friends, yeah. So that's the main plan. I mean, I'm not. I
 Awesome,
 
 [00:20:56] Norm:  
-yeah, because we don't see you enough in San Francisco, so let's go travel to one of the craziest events in the world to hang out here
+Yeah, because we don't see you enough in San Francisco, so let's go travel to one of the craziest events in the world to hang out here
 
 [00:21:02] Adam:  
 to catch up.
@@ -812,7 +812,7 @@ So it's in the afternoon.
 Yeah,
 
 [00:21:48] Simone:  
-yeah, yeah. Okay.
+Yeah, yeah. Okay.
 
 [00:21:52] Norm:  
 All right, we're gonna head off to more activities.

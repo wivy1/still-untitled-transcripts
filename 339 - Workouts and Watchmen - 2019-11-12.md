@@ -1229,7 +1229,7 @@ Oh yeah, and tourism dollars are welcome.
 There you go.
 
 [00:33:20] Norm:  
-very frequently we get questions asked of us of what are the things to do and see when you have about two to three days.
+Very frequently we get questions asked of us of what are the things to do and see when you have about two to three days.
 
 [00:33:25] Adam:  
 You know what? I could do a two minute little quick rundown of a couple things that that are real highlights,

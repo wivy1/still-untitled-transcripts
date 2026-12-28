@@ -569,7 +569,7 @@ artisanal -
 Right.
 
 [00:20:59] Adam:  
-chamber pots.
+Chamber pots.
 
 [00:21:00] Will:  
 Right.
@@ -743,7 +743,7 @@ I think that the I don't know. I mean, I you know I just kept on following the t
 Yeah,
 
 [00:28:39] Adam:  
-science and art are both relatively inexpensive hobbies. There's a girl in Berkeley 10 or 15 years ago who, as her science fair project. Decided to find out how accurate the mechanical timers in Berkeley's parking meters were. Now Berkeley had rejected actually testing this themselves, saying the study would cost them umpteen hundreds of thousands of dollars. And she actually did it herself in a few weeks and showed that the mechanical timers in Berkeley's parking meters were all set slightly too fast. So
+Science and art are both relatively inexpensive hobbies. There's a girl in Berkeley 10 or 15 years ago who, as her science fair project. Decided to find out how accurate the mechanical timers in Berkeley's parking meters were. Now Berkeley had rejected actually testing this themselves, saying the study would cost them umpteen hundreds of thousands of dollars. And she actually did it herself in a few weeks and showed that the mechanical timers in Berkeley's parking meters were all set slightly too fast. So
 
 [00:29:10] Will:  
 Oh, you're so you so they were. So
@@ -1022,7 +1022,7 @@ yeah, exactly teaching to the test, right? Which is effectively the foundation o
 We brought the average way down with that. It was yeah,
 
 [00:39:29] Adam:  
-The idea that sorry, the idea that you should punish schools that are doing poorly by giving them less resources is. It's a guaranteed way to concentrate all the energy on a smaller number of schools rather than spreading the. God makes me so mad. Really, in order to learn, in order to inculcate yourself with a new concept, you need to be interested. And in order to be interested, you need to be exercising your brain to the problem, not trying to figure out what you've memorized and where it fits into this multiple choice question. And when you do use your brain to solve a problem based on information you've gleaned empirically, you have really learned something, and you've learned something that you can apply to something else. When all you're doing is memorizing, you all you've got in your head is a topology. Sorry, is a. That's not the word I'm thinking of. A
+The idea that sorry, the idea that you should punish schools that are doing poorly by giving them less resources is. It's a guaranteed way to concentrate all the energy on a smaller number of schools rather than spreading the - God makes me so mad. Really, in order to learn, in order to inculcate yourself with a new concept, you need to be interested. And in order to be interested, you need to be exercising your brain to the problem, not trying to figure out what you've memorized and where it fits into this multiple choice question. And when you do use your brain to solve a problem based on information you've gleaned empirically, you have really learned something, and you've learned something that you can apply to something else. When all you're doing is memorizing, you all you've got in your head is a topology. Sorry, is a - That's not the word I'm thinking of. A
 
 [00:40:26] Will:  
 tautology.

@@ -1088,7 +1088,7 @@ Really?
 Yeah, because our friend Gary wrote his la-last movie.
 
 [00:23:58] Adam:  
-I think Will Smith is a. I think you know he's a genuine movie star, and I think he's a fantastic actor from Six Degrees. He's genius.
+I think Will Smith is a - I think you know he's a genuine movie star, and I think he's a fantastic actor from Six Degrees. He's genius.
 
 [00:24:07] Will:  
 He's good in everything.
@@ -1307,7 +1307,7 @@ Yeah it's a beautiful documentary. That NASA stuff. I mean, Tom is totally obses
 If you ever, yeah. If you ever watched the right stuff or Apollo 13, we're like, I'd like to know more about this. Would you like to know more? Yeah, exactly. That's a whole different genre.
 
 [00:28:35] Norm:  
-documentaries about the design of the spacesuit. They're doing one documentary about
+Documentaries about the design of the spacesuit. They're doing one documentary about
 
 [00:28:39] Will:  
 About the playtex women who made spacesuits.
@@ -1400,7 +1400,7 @@ Yeah,
 But meeting JD Salinger at a party would be like, what do you say? Like what's the conversation? The you know,
 
 [00:30:29] Adam:  
-see, I would feel like I'm not sure I would have a lot to talk about with Salinger, but if I ran into, let's say Thomas Pynchon.
+See, I would feel like I'm not sure I would have a lot to talk about with Salinger, but if I ran into, let's say Thomas Pynchon.
 
 [00:30:37] Will:  
 Okay.

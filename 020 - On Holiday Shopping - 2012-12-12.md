@@ -1007,7 +1007,7 @@ Yeah.
 Yeah. A friend of mine's daughter only wants some little stuffed dog that actually poops.
 
 [00:21:41] Will:  
-Well, well, one year I wanted a bad dog - badminton racket. I didn't even want the net or the. I just wanted the racket because I didn't really work out the whole mechanism. I just assumed that once you had your own racket, badminton would find you wherever you went.
+Well, well, one year I wanted a bad dog - badminton racket. I didn't even want the net or the - I just wanted the racket because I didn't really work out the whole mechanism. I just assumed that once you had your own racket, badminton would find you wherever you went.
 
 [00:21:53] Norm:  
 I think don't get people don't get kids what they want. Get them things that they don't know they want.

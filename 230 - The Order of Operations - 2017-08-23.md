@@ -104,10 +104,10 @@ No, they had glasses. They weren't Donald Trumping it.
 That's what I wondered. It sounded like
 
 [00:02:25] Norm:  
-no, no,
+No, no,
 
 [00:02:25] Adam:  
-no, no. But I so I my sons and I watched a bunch of the eclipse from the roof of my house, and then and I actually took a selfie with them.
+No, no. But I so I my sons and I watched a bunch of the eclipse from the roof of my house, and then and I actually took a selfie with them.
 
 [00:02:32] Norm:  
 Nice.
@@ -122,7 +122,7 @@ Yeah, sounds about right. So, does a welding helmet look the same as the glasses
 It was, you had better field of view,
 
 [00:02:55] Jeremy Williams:  
-right?
+Right?
 
 [00:02:58] Adam:  
 You had a much better field of view. So the welding helmets I have are all auto darkening, and it's I if we had done this before the podcast before the eclipse, I would have. Explain this. It's really important to set them to the highest possible setting, which is 13 or 14.
@@ -158,7 +158,7 @@ Yeah, so you're anywhere outside of that path, and then you know you're still se
 75% occlusion,
 
 [00:04:17] Norm:  
-yeah, and which looked fantastic.
+Yeah, and which looked fantastic.
 
 [00:04:19] Adam:  
 Yeah, it was really nifty and weird.
@@ -170,7 +170,7 @@ It got a little bit dark. I mean, it wasn't like uneventful.
 It got crepuscular,
 
 [00:04:24] Jeremy Williams:  
-right?
+Right?
 
 [00:04:24] Adam:  
 To use the
@@ -434,16 +434,16 @@ like Eminem.
 That is the only time I will ever be compared to a genius of the level of. Did by the way, sorry. There is that Apple. There's the Apple documentary about Jimmy Iovine and
 
 [00:15:56] Norm:  
-oh yes,
+Oh yes,
 
 [00:15:56] Adam:  
 Eminem and Dre
 
 [00:16:10] Jeremy Williams:  
-yeah
+Yeah
 
 [00:16:11] Norm:  
-yeah HBO
+Yeah HBO
 
 [00:16:12] Adam:  
 HBO
@@ -461,7 +461,7 @@ that's excellent
 and there's a sequence in there that they released early of Eminem and Dre and Iovine talking about their first meeting and they have footage of Eminem freestyling in Dre's studio
 
 [00:16:29] Jeremy Williams:  
-yeah
+Yeah
 
 [00:16:30] Adam:  
 that's electric
@@ -476,10 +476,10 @@ I mean I've just never it's so exciting seeing how both impressed Eminem is by w
 it just turns him on
 
 [00:16:45] Adam:  
-right
+Right
 
 [00:16:45] Jeremy Williams:  
-yeah
+Yeah
 
 [00:16:47] Adam:  
 super amazing
@@ -491,7 +491,7 @@ yeah I enjoyed that whole documentary series that was good
 I mean I would never want to be at the other side of a negotiating table with Jimmy Iovine
 
 [00:16:55] Jeremy Williams:  
-no Iovine
+No Iovine
 
 [00:16:56] Adam:  
 I mean I would not want to be that person
@@ -563,7 +563,7 @@ Ah, I've heard good things about this.
 Jason Bateman,
 
 [00:19:10] Norm:  
-right?
+Right?
 
 [00:19:10] Adam:  
 Laura Linney, about a money launderer in the Midwest.
@@ -602,7 +602,7 @@ Yeah,
 Right, yeah,
 
 [00:19:55] Jeremy Williams:  
-yeah, like literally.
+Yeah, like literally.
 
 [00:19:56] Norm:  
 Yeah, no, totally. Add to my list. Did you guys see the trailer for the Bryan Cranston produced. Philip K. Dick sci-fi anthology series.
@@ -629,7 +629,7 @@ Okay.
 And the S on Patti Cake$ is a money is a dollar sign, and it's about a young woman who wants to be a rapper, and it's
 
 [00:20:50] Norm:  
-oh yes, yes,
+Oh yes, yes,
 
 [00:20:52] Adam:  
 a young obese white woman who wants to be a rapper, and the actress they cast is so electrically, invigoratingly exciting to watch, and it is looks like kind of an amazing film.
@@ -740,7 +740,7 @@ for a week.
 Yes,
 
 [00:24:13] Adam:  
-it would be very smart for them to do that.
+It would be very smart for them to do that.
 
 [00:24:15] Norm:  
 Yeah.
@@ -758,7 +758,7 @@ It's remarkable.
 Yeah,
 
 [00:24:22] Adam:  
-yeah. Especially watching it. So I've seen it. I've actually seen of the various cuts. I've seen one, two, three. I've seen four of the original cuts as they were released in the theater. Those famous compromise cut in the early '90s that was released here in the city in LA. I saw that. The first director's cut and then the final director's cut.
+Yeah. Especially watching it. So I've seen it. I've actually seen of the various cuts. I've seen one, two, three. I've seen four of the original cuts as they were released in the theater. Those famous compromise cut in the early '90s that was released here in the city in LA. I saw that. The first director's cut and then the final director's cut.
 
 [00:24:45] Norm:  
 There was back in that it's over 10 years ago. They had that briefcase five disc set.
@@ -803,7 +803,7 @@ I don't actually. I don't know.
 Maybe no,
 
 [00:25:12] Norm:  
-no, I don't think so.
+No, I don't think so.
 
 [00:25:13] Jeremy Williams:  
 I think you need a special player.
@@ -854,7 +854,7 @@ Exactly.
 Yes.
 
 [00:26:17] Adam:  
-he's playing screenplay. The famous Robert McKee. Oh, so Robert McKee is the father of the modern screenplay. He holds these classes and has written these seminal books on screenplay structure and writing. I have several friends have taken his course and swear by it as a how to write a screenplay. But adaptation is a wonderful meta analysis of that, while it breaks all the rules that he says are steadfast and should be followed.
+He's playing screenplay. The famous Robert McKee. Oh, so Robert McKee is the father of the modern screenplay. He holds these classes and has written these seminal books on screenplay structure and writing. I have several friends have taken his course and swear by it as a how to write a screenplay. But adaptation is a wonderful meta analysis of that, while it breaks all the rules that he says are steadfast and should be followed.
 
 [00:26:47] Norm:  
 Yeah. Speaking of Blade Runner, one quick shout out also. There's a Kickstarter going on right now for a short film inspired by the Blade Runner universe.

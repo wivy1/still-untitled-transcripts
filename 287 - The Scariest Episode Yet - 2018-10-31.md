@@ -215,7 +215,7 @@ But you know, where am I going to get some snakes that have this IBD? So you kno
 You just type into Google on the internet, and it turns out
 
 [00:06:56] Joe:  
-really close.
+Really close.
 
 [00:06:57] Will:  
 Okay.
@@ -293,7 +293,7 @@ Okay.
 Right? And they're like, " Look, if you have any snakes that come in like this, you know, put them in the freezer for me,
 
 [00:08:19] Adam:  
-right?
+Right?
 
 [00:08:19] Joe:  
 And put the call out to your friends." Now, I didn't realize how successful this would be because one day we walked in, there was a giant Coleman cooler sitting on this step with like a post-it. You know, it was like postmarked to us. We opened it up, and it was just like bags full of giant Burmese python heads that had been hacked off. Because apparently, you can get this
@@ -377,7 +377,7 @@ Machupo, Junin, and many other names, and but they're all arenaviruses. If they 
 Look, it's a good name goes a long way. When you're naming,
 
 [00:11:08] Adam:  
-yeah. So I have a question about the data crunching.
+Yeah. So I have a question about the data crunching.
 
 [00:11:10] Joe:  
 Yeah.
@@ -440,7 +440,7 @@ Boas and pythons. Okay. It's the boids, the ones that squeeze.
 Boids,
 
 [00:12:15] Joe:  
-yeah, wow, boids, and so we we sequence the California Academy red-tailed boa, and then you have this reference, and so with the random data you're getting from the the sequencing of the diseased animal, you can simply ask computationally, is this a mem, is this sequence part of the snake or not snake? And so then you just put in two different buckets. If it's snake, okay, who cares? Just throw that out.
+Yeah, wow, boids, and so we we sequence the California Academy red-tailed boa, and then you have this reference, and so with the random data you're getting from the the sequencing of the diseased animal, you can simply ask computationally, is this a mem, is this sequence part of the snake or not snake? And so then you just put in two different buckets. If it's snake, okay, who cares? Just throw that out.
 
 [00:12:39] Adam:  
 Okay, but there's more than one kind of boa, so if there's a separate boa than a red tail, those two genomes are going to be different enough where the sequence might think one part of one snake is not snake, right?
@@ -680,7 +680,7 @@ Meyer Sound are the guys that made the PA systems for The Grateful Dead, and the
 That's why Shoreline sounds good,
 
 [00:17:59] Adam:  
-right?
+Right?
 
 [00:17:59] Will:  
 Yeah.
@@ -866,7 +866,7 @@ Next time I bring an [unclear snake phrase] to your house, I'll give it a shot.
 Oh, it's better than that though. So you got to anesthetize the snakes. They use isoflurane for that. But snakes, like they, when you put isoflurane in a snake,
 
 [00:23:21] Will:  
-yeah,
+Yeah,
 
 [00:23:21] Joe:  
 to anesthetize them, but they stop breathing and die.
@@ -938,7 +938,7 @@ Really close. Use a doppler.
 Oh, okay. Yeah, yeah. And so, like an ultrasound. Yeah,
 
 [00:24:25] Adam:  
-yeah, yeah, yeah. Of course.
+Yeah, yeah, yeah. Of course.
 
 [00:24:25] Joe:  
 And then you find the part where, like it's like really beating. And then you get so one person then has to hold the tube. Imagine it's a tube and hold the heart in one place. So the heart moves around in there.
@@ -1091,7 +1091,7 @@ Juliet Kidney.
 Okay, and I'll say Juliet Kidney in the future. No,
 
 [00:27:37] Will:  
-no, it's okay.
+No, it's okay.
 
 [00:27:37] Adam:  
 Aren't those both military call sign letters? No, Kilo. Juliet, Kilo.
@@ -1151,7 +1151,7 @@ It gets better.
 All right. So that's interesting. It means that snake cells on themselves are competent to handle Ebola. Oh, and we sequenced the Ebola that came out of there. Because what if? What if the virus mutated and it had to jump through some mutational hoops to get into the cell? Oh,
 
 [00:29:09] Unknown (Adam or Will):  
-right, right, right. And it's no longer infectious to humans.
+Right, right, right. And it's no longer infectious to humans.
 
 [00:29:11] Joe:  
 Yeah, exactly. It is adapted to the snake cell.
@@ -1265,7 +1265,7 @@ Yeah, yeah.
 And you have to get the sort of chain chainmail gloves to go over your regular gloves. You are already in a spacesuit in there,
 
 [00:31:34] Adam:  
-right?
+Right?
 
 [00:31:34] Joe:  
 So it's kind of nuts.
@@ -1325,7 +1325,7 @@ I want these monkey fighting snakes off this Monday to Friday facility.
 Yeah, exactly,
 
 [00:32:20] Joe:  
-exactly.
+Exactly.
 
 [00:32:20] Adam:  
 What is the timeline from beginning to end of that story? How long did that take? Was that
@@ -1397,7 +1397,7 @@ No,
 the larger question is, does okay? You figured out what the virus is. You figured out it's related to these other viruses. We know kind of a lot about, but not all all the things that we want to know about them. Obviously,
 
 [00:34:17] Joe:  
-sure.
+Sure.
 
 [00:34:17] Will:  
 Is there like should Mister Larry become infected at some point in the future? Is there hope for him, or is he doomed?
@@ -1523,7 +1523,7 @@ All right. So this is
 why you're here. This is
 
 [00:38:50] Will:  
-yeah. Like, look, this is shock radio. This is what we do now.
+Yeah. Like, look, this is shock radio. This is what we do now.
 
 [00:38:53] Joe:  
 I'll have to do it without pictures or slides. This will be a challenge for me. All right. So you know, this all started with a 74 old woman here in San Francisco that came to the Chinese hospital with what looked like a UTI infection. She had a little altered mental status. They gave her a Z pack, sent her on her way. But then a couple days later, she has complete blindness in one eye, but no wound, just. Vision stopped in one eye.
@@ -1760,7 +1760,7 @@ It's the same with Naegleria. It's very high death rate.
 It's always it was always shocking to me the amoeba stuff that like the thing that you go out to ponds as a fifth grader to find and bring back to the classroom and look under the microscope also will eat your brain. Yeah,
 
 [00:44:57] Joe:  
-yeah. If you put that up your nose,
+Yeah. If you put that up your nose,
 
 [00:44:58] Will:  
 don't put it. Yeah, don't put it up your nose, kids.
@@ -1790,10 +1790,10 @@ right
 right and my argument there is why why does it have to be the scientist scientist is a good guy isn't curing cancer not a bad thing why are you making a scientist why was that you know nature comes up with some evil shit
 
 [00:45:46] Adam:  
-well this is a friend of mine who was in bioengineering at MIT said we were belly aching about the scaremongering about GMOs and he was like GM we've been genetically modifying food since we've been human that's what's arguably made us human and by the way humans are really shitty bioengineers if you want a great bioengineer try a virus
+Well this is a friend of mine who was in bioengineering at MIT said we were belly aching about the scaremongering about GMOs and he was like GM we've been genetically modifying food since we've been human that's what's arguably made us human and by the way humans are really shitty bioengineers if you want a great bioengineer try a virus
 
 [00:46:08] Joe:  
-yeah yeah nature's got this down they're
+Yeah yeah nature's got this down they're
 
 [00:46:10] Adam:  
 incredible and
@@ -2063,7 +2063,7 @@ Well, yeah, it's just going to suck while we die.
 Yeah,
 
 [00:53:14] Joe:  
-yeah. It's unclear what ancient viruses what they'll look like or if they'll be if they'll have to go through an adaptation. You know, if the organisms around them have changed, they'll have to change too.
+Yeah. It's unclear what ancient viruses what they'll look like or if they'll be if they'll have to go through an adaptation. You know, if the organisms around them have changed, they'll have to change too.
 
 [00:53:23] Will:  
 Right.
@@ -2243,7 +2243,7 @@ What's really horrifying was eating his iris.
 Exactly. So his iris is degrading over time from chronic inflammation. And so anytime you see somebody with asymmetric heterochromia,
 
 [00:57:36] Will:  
-yeah,
+Yeah,
 
 [00:57:36] Joe:  
 you give my number.
@@ -2399,7 +2399,7 @@ Wow, Christoph Waltz weeps rubella.
 So I was talking to we were doing an episode on whips Indiana Jones's whips, and I called up Neal Stephenson. We were the science fiction author,
 
 [01:00:52] Joe:  
-yeah, sure.
+Yeah, sure.
 
 [01:00:52] Adam:  
 And we were talking about something else, but I met. He's like, " What are you working on?" And I said, " We're about to. I'm about to get the high speed shot of a." Tip of the whip breaking the speed of sound, non-trivial from a methodological standpoint, and we did it. And he was like, " Oh," he said, " I did some, I did a bunch of research on whips for my last book." And the thing is, is when Neal tells you he's done a lot of research, it's been a dive, right? And he ends up finding the first guy to figure out that the speed of sound is a thing that can be broken, and he's this French scientist from the 1920s. And it all begins in the end of World War Two, where there are no more trucks. Sorry, the end of World War One. There is no trucks left in Europe. They've all been utilized for the war effort, and people still have to move commerce. So they start reintroducing horse-driven teams to drag large vehicles to drag trucks effectively, but they no longer have buggy whips or anything. So they start using what's left, which is in the factories. They find that copper grounding braided copper grounding straps make terrific whips. So, this guy comes in the '20s to this French doctor, and what he's got an irritation in his eye. And when the doctor looks really close, what he finds is these microscopic metal cylinders embedded in the lens of his eye.
@@ -2441,7 +2441,7 @@ through Ancestry,
 yeah, through Ancestry and stuff like is this a good thing? I mean, when I asked my doctor about DNA tests, he's like, " Don't we're good? You know, the 23andMe doesn't provide any actionable information or whatever on
 
 [01:03:54] Adam:  
-well. Now it turns out that even if you or I, as white, relatively European males, even if we don't get sequenced, so many. Of us have been sequenced, you could find us.
+Well. Now it turns out that even if you or I, as white, relatively European males, even if we don't get sequenced, so many. Of us have been sequenced, you could find us.
 
 [01:04:02] Will:  
 That's how the stringer just infers.
@@ -2477,7 +2477,7 @@ Absolutely, you got to build the database to begin this. Now I think, from my ow
 Right, right, right,
 
 [01:05:18] Joe:  
-right. That's the interesting part. We can get at that really quick without any interpretation. Balamuthia in the brain - that's pretty clear.
+Right. That's the interesting part. We can get at that really quick without any interpretation. Balamuthia in the brain - that's pretty clear.
 
 [01:05:22] Will:  
 No privacy implications from scanning the Balamuthia in the brain, right?
@@ -2495,10 +2495,10 @@ So, actually, that brings me to the next idea, right? So, the bigger idea here i
 Cool. I mean, as a technologist I've learned that technology gets less expensive as time goes on, right? So
 
 [01:06:17] Joe:  
-yeah, that's certainly true for sequencing, where the cheaper you know the cheap sequence is accelerating at a rate much faster than Moore's law,
+Yeah, that's certainly true for sequencing, where the cheaper you know the cheap sequence is accelerating at a rate much faster than Moore's law,
 
 [01:06:25] Will:  
-right?
+Right?
 
 [01:06:26] Joe:  
 Much faster than Moore's law.
@@ -2510,7 +2510,7 @@ Okay. So the problem is you are outpacing the rate at which the computers can ex
 Okay,
 
 [01:06:32] Joe:  
-right, right, right.
+Right, right, right.
 
 [01:06:33] Will:  
 By far, there's calculus here.
@@ -2552,7 +2552,7 @@ That we have lots of these locations around the world doing this. Then what you 
 It's like a you put sensors all over the world,
 
 [01:07:49] Joe:  
-yeah. And it would be, and if people are doing this all the time, there would be a real-time molecular layer pathogen sequencing. Why did it take a year to figure out that Zika had made the jump all the way over to South America?
+Yeah. And it would be, and if people are doing this all the time, there would be a real-time molecular layer pathogen sequencing. Why did it take a year to figure out that Zika had made the jump all the way over to South America?
 
 [01:08:00] Adam:  
 Right, right.

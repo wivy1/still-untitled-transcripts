@@ -608,7 +608,7 @@ Oh boy.
 But
 
 [00:17:55] Will:  
-people are gonna love this.
+People are gonna love this.
 
 [00:17:56] Adam:  
 You're just gonna have. I know. And

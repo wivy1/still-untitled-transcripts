@@ -281,7 +281,7 @@ Yeah.
 So, um, okay. I think we.
 
 [00:08:46] Adam:  
-So I'm agnostic. Let's. I'd say I'm agnostic about it. There are projects that I won't farm out, but they're few and far between. Like I've got a beautiful, beautiful, accurate kit of the one of the spinners from Blade Runner, and it's big. It's like it's got to be 18 inches long, with lights and everything. And if I dove into it would probably be about 40 or 50 hours of work for me. And I'm thinking about it, and I'm thinking how much I want to see it in here. And I'm thinking I'm just never going to get a. I'm not going to get around to that in the next five years.
+So I'm agnostic. Let's. I'd say I'm agnostic about it. There are projects that I won't farm out, but they're few and far between. Like I've got a beautiful, beautiful, accurate kit of the one of the spinners from Blade Runner, and it's big. It's like it's got to be 18 inches long, with lights and everything. And if I dove into it would probably be about 40 or 50 hours of work for me. And I'm thinking about it, and I'm thinking how much I want to see it in here. And I'm thinking I'm just never going to get a - I'm not going to get around to that in the next five years.
 
 [00:09:20] Will:  
 Yeah, it's it's on the list of things to do. That if you're like you're somewhat invalid, but not not so much that you can't work, but you, you're not you know.
@@ -344,7 +344,7 @@ Eli wants to know where you stand on the phrase " work smart, not hard." He's a 
 I think it sounds like a great idea in theory. I don't think anyone
 
 [00:11:28] Will:  
-ignoring it or the working smart but not hard.
+Ignoring it or the working smart but not hard.
 
 [00:11:31] Adam:  
 Well, no, sorry. Working smart, not hard, is a phrase that sounds good in theory.
@@ -665,7 +665,7 @@ Swords and armor.
 Swords and armor and devices, time travel stuff, or whatever you know is conceived of period
 
 [00:21:59] Will:  
-film stuff.
+Film stuff.
 
 [00:22:00] Norm:  
 Is that work that you could do and learn? Would that give you the skill to do something that's more in demand?
@@ -722,7 +722,7 @@ I mean, the thing I tell people who don't know what they want to do when they go
 Right.
 
 [00:24:14] Will:  
-out of college. Because I mean, odds are you're going to end up doing something that's completely off your degree anyway.
+Out of college. Because I mean, odds are you're going to end up doing something that's completely off your degree anyway.
 
 [00:24:19] Adam:  
 And in that case, also we can talk just very briefly about the egregious cost of college, which is ridiculous and angers me every time I think about it.

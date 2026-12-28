@@ -77,7 +77,7 @@ Yeah.
 killed it,
 
 [00:01:30] Norm:  
-yeah,
+Yeah,
 
 [00:01:30] Bill:  
 on the finish. But no, I had to bow out on that one.
@@ -140,7 +140,7 @@ Hmm, Sure.
 So I, I,
 
 [00:03:55] Unknown speaker (Bill or Norm):  
-you can't use the bag for that.
+You can't use the bag for that.
 
 [00:03:56] Adam:  
 So I'm debating. I'm debating. Do I use the bathroom? I mean, I have to use the bathroom, and I start to conclude. Wait a minute, I can't wait until we're at 10,000 feet because if the need strikes me, I'm not going to shit my pants, right? So. Clearly, I have to use the bathroom before we lock the door and go up to altitude. So I make my way to the bathroom, and as I close the door behind me, I realize I also have to throw up.
@@ -200,7 +200,7 @@ Still a thing, Bill. As is customary, because it is your first time on this podc
 My
 
 [00:06:11] Adam:  
-yeah, you were bit by a radioactive spider.
+Yeah, you were bit by a radioactive spider.
 
 [00:06:13] Bill:  
 Yep,
@@ -215,7 +215,7 @@ Actually, I am a twin. And my parents did not know they were having twins until 
 So wait,
 
 [00:06:22] Bill:  
-no sonogram until the day of for some reason
+No sonogram until the day of for some reason
 
 [00:06:25] Norm:  
 the '80s or something.
@@ -281,7 +281,7 @@ But fraternal twins pass maternally. It is the mother's proclivity to double ovu
 Yeah,
 
 [00:07:56] Norm:  
-that's really cool.
+That's really cool.
 
 [00:07:57] Bill:  
 After that, shortly after that, I got into cosplay and prop making.
@@ -557,7 +557,7 @@ Really,
 he made the pickup truck from Squidbillies. It was maybe seven feet long, and his head was the squid. It was a silicone casting of the squid in the driver's seat, and he flew it to TwitchCon to be in the contest. And then he was - he didn't want to bring it back. It's a massive pain,
 
 [00:14:58] Adam:  
-right?
+Right?
 
 [00:14:58] Bill:  
 So he said, " I'm going to throw it away." Went to the hotel and said, " Look, I'm just going to throw this in your dumpster." And they said, " No, you can't do that." And he's like, " Very well." And he took it out into the street and parked it in a parking spot, and walked away.
@@ -677,7 +677,7 @@ Yeah, exactly. But maybe like because of your perceived experience for yourself,
 That too,
 
 [00:21:05] Adam:  
-yeah.
+Yeah.
 
 [00:21:06] Bill:  
 Oh yeah,
@@ -704,13 +704,13 @@ I didn't see a penny of that.
 No, fulfilling it. But it goes fast.
 
 [00:22:10] Bill:  
-and it took two years to fulfill the whole thing.
+And it took two years to fulfill the whole thing.
 
 [00:22:16] Adam:  
 Man,
 
 [00:22:16] Bill:  
-yep.
+Yep.
 
 [00:22:17] Adam:  
 Yeah,
@@ -800,7 +800,7 @@ And again, it sounds like a lot of money when you think, " Wow, I'm going to cha
 because you're not working necessarily
 
 [00:25:42] Adam:  
-right
+Right
 
 [00:25:42] Norm:  
 nonstop.
@@ -809,7 +809,7 @@ nonstop.
 Yeah, yeah,
 
 [00:25:44] Bill:  
-yep. And you got to pay for all those other things.
+Yep. And you got to pay for all those other things.
 
 [00:25:46] Norm:  
 expenses.
@@ -851,7 +851,7 @@ That's a lovely partnership. She trusted you.
 She had also quit her job at Microsoft a year prior. So,
 
 [00:26:30] Adam:  
-oh, she couldn't even talk.
+Oh, she couldn't even talk.
 
 [00:26:31] Bill:  
 It was kind of my turn. She did go get another corporate job, but we had security, we had health insurance, we had steady income on her part, so we did put a little more thought into it.
@@ -860,7 +860,7 @@ It was kind of my turn. She did go get another corporate job, but we had securit
 Yeah,
 
 [00:26:45] Bill:  
-yeah, and it's working out
+Yeah, and it's working out
 
 [00:26:48] Norm:  
 totally. Six years later,
@@ -890,7 +890,7 @@ That's a whole thing with you and Harrison, like the design work that you put in
 Oh yeah, yeah,
 
 [00:27:15] Norm:  
-yeah. You can only make so many commissions for individuals to meet at DragonCon to hand off a prop. But if you're going to make a blueprint or a pattern, that's you know $5 or $10 for a blueprint can go a long way.
+Yeah. You can only make so many commissions for individuals to meet at DragonCon to hand off a prop. But if you're going to make a blueprint or a pattern, that's you know $5 or $10 for a blueprint can go a long way.
 
 [00:27:27] Bill:  
 You can help a lot more people. Our goal is to help people have that experience for themselves to get them along the road to start their journey into prop and costume making. I do very much enjoy seeing someone with a prop that I made and seeing them just elated with it in their costume, walking around at DragonCon. There's people I see every year at DragonCon who have props that I made, and they still bring them out. They're seven years ago, they still bring them out. That does bring me an incredible amount of joy. I
@@ -932,7 +932,7 @@ Right. And I think when we were doing our videos, we're shooting this week I cam
 Well, putting on that first coat of primer is always
 
 [00:29:05] Bill:  
-yeah,
+Yeah,
 
 [00:29:05] Adam:  
 yeah. It's always a lovely tying it all in.
@@ -998,7 +998,7 @@ Yeah, yeah. I mean, I would assume you'd probably do everything out of a uniform
 Yeah,
 
 [00:31:53] Norm:  
-yeah. Or it's just the inner layer. Of your material, and it looks like a flipped-out mango.
+Yeah. Or it's just the inner layer. Of your material, and it looks like a flipped-out mango.
 
 [00:32:01] Adam:  
 Yeah, a lot of finishing, lot of bondo in those long [unclear: chains / chins / chair]
@@ -1223,7 +1223,7 @@ When the director was watching the reactions of the trailer, they're like, " Tom
 All right, we'll go see Incredibles two. I think
 
 [00:37:46] Norm:  
-okay, Bill. It's been a pleasure having you here.
+Okay, Bill. It's been a pleasure having you here.
 
 [00:37:48] Bill:  
 It's been so much fun

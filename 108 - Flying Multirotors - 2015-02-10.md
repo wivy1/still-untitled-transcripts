@@ -743,7 +743,7 @@ Well, muscle memory.
 It just happens, yeah.
 
 [00:23:04] Adam:  
-and that's what I am trying to do right now. Is I am trying to go out every day, every couple of days, just logging more and more flight hours until the thing really. I felt it yesterday. It's it's starting to map into my head, right, so that I can start to do those like four fingers moving at once in concert to get this panning, tracking, swooping shot that I want to get. It's awesome, but it really takes a lot of practice to be able to one use it to film with, but also fly it safely.
+And that's what I am trying to do right now. Is I am trying to go out every day, every couple of days, just logging more and more flight hours until the thing really. I felt it yesterday. It's it's starting to map into my head, right, so that I can start to do those like four fingers moving at once in concert to get this panning, tracking, swooping shot that I want to get. It's awesome, but it really takes a lot of practice to be able to one use it to film with, but also fly it safely.
 
 [00:23:30] Will:  
 I mean, it's analogous to driving a car, right? There's a reason that most people have accidents. If you have most, there's an average of one accident per lifetime, and most of those happen between the ages of 16 and 20.

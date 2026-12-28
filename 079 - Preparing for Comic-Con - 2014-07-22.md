@@ -20,7 +20,7 @@ And I'm Norm.
 And we have a -
 
 [00:00:11] Adam:  
-special guest,
+Special guest,
 
 [00:00:12] Will:  
 Yeah.
@@ -41,7 +41,7 @@ The big Capcom Dragon thingy?
 Capcom Dragon. You've been on Tested a lot. You, you're
 
 [00:00:29] Frank:  
-lost a bet.
+Lost a bet.
 
 [00:00:29] Will:  
 Tell people, yeah, okay, that's good. But you're you happen to be in the shop today?
@@ -326,7 +326,7 @@ Right.
 What the Hitchhiker’s Guide Comic Con entry is like -
 
 [00:06:25] Will:  
-ancient history.
+Ancient history.
 
 [00:06:26] Adam:  
 Oh.
@@ -341,13 +341,13 @@ I mean, I should point out that - It's almost impossible to encapsulate, no matt
 What’s -
 
 [00:06:42] Will:  
-going on. There's like seven different Comic Cons. There's the floor. There's the panels. There's all the stuff that happens around outside that. There's yeah.
+Going on. There's like seven different Comic Cons. There's the floor. There's the panels. There's all the stuff that happens around outside that. There's yeah.
 
 [00:06:48] Frank:  
 Like if you wanted to describe Dragon Con, you could point somebody to a YouTube video. I know there's a couple of them where they have like just that
 
 [00:06:54] Norm:  
-montage,
+Montage,
 
 [00:06:54] Frank:  
 That montage of just epic cosplay, and you know that's Dragon Con. Yeah,
@@ -380,7 +380,7 @@ Yeah.
 And it made me think of what would if I was to design exhibit to showcase maybe 100 years. You always have the if I was in crowd, just sleep the Futurama. You became the expert on the 20th century for the 30th century. How would you encapsulate that -
 
 [00:07:35] Adam:  
-culture? Well, so I'll tell you a couple years ago, John Landis took me on a walk through Artist Alley because he was telling me, " You're full of shit. You don't know Comic Con unless you go into Artist Alley." And he took me down Artist Alley and introduced me to some of my favorite comic book artists who are just sitting there signing stuff at the tables, which is how Comic Con began.
+Culture? Well, so I'll tell you a couple years ago, John Landis took me on a walk through Artist Alley because he was telling me, " You're full of shit. You don't know Comic Con unless you go into Artist Alley." And he took me down Artist Alley and introduced me to some of my favorite comic book artists who are just sitting there signing stuff at the tables, which is how Comic Con began.
 
 [00:07:56] Norm:  
 Right. They're still accessible.
@@ -407,10 +407,10 @@ Frank, wasn't it?
 No, no. There was a man who
 
 [00:08:54] Frank:  
-played a
+Played a
 
 [00:08:55] Adam:  
-man who played a famous Character in science fiction movie, and he was sitting there at a booth signing memorabilia.
+Man who played a famous Character in science fiction movie, and he was sitting there at a booth signing memorabilia.
 
 [00:09:01] Norm:  
 You are talking about the Hall of Forgotten Stars.
@@ -1136,7 +1136,7 @@ For that available.
 Well, maybe they might be sold out by now. It's Tuesday before Comic Con, but
 
 [00:28:44] Adam:  
-plausibly sold out.
+Plausibly sold out.
 
 [00:28:45] Will:  
 Yes. You'll be at the EW party on Saturday night. It sounds like -
@@ -1193,7 +1193,7 @@ No, the other dude, the Australian,
 Amazing. Who -
 
 [00:29:20] Norm:  
-play? Who's a villain? Who plays? Also puts on the Tom Cruise mask. Double mask.
+Play? Who's a villain? Who plays? Also puts on the Tom Cruise mask. Double mask.
 
 [00:29:24] Will:  
 Double mask.
@@ -1337,7 +1337,7 @@ Can we bring the penguin?
 I felt like he was a little sad after. Like he was. Everybody had their cobblepot experience, and then there was like 20 minutes at the end where he's like, " Well, I'm just a guy in a in a cobblepot costume. Nobody wants to talk to me. I'm all alone. I'm
 
 [00:31:27] Adam:  
-creeping people out.
+Creeping people out.
 
 [00:31:28] Will:  
 Yeah. Let's Comic Con survival tips.
@@ -1460,7 +1460,7 @@ It really is.
 Respectfully.
 
 [00:33:32] Adam:  
-respectfully absolutely. Also, by the way, don't creep out on the hot chicks wearing the superhero heroine costumes. Fuck's sake.
+Respectfully absolutely. Also, by the way, don't creep out on the hot chicks wearing the superhero heroine costumes. Fuck's sake.
 
 [00:33:40] Will:  
 Yeah.
@@ -1580,7 +1580,7 @@ All right, we gotta make something next.
 And on that note, yeah,
 
 [00:35:39] Adam:  
-note, we will see you at Comic Con either virtually or in person.
+Note, we will see you at Comic Con either virtually or in person.
 
 [00:35:39] Will:  
 Yep.

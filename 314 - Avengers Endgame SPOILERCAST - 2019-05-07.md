@@ -521,7 +521,7 @@ Let's do it.
 Spoilers!
 
 [00:13:14] Will:  
-all right. Don't spoil this for other people. If you haven't watched the movie, don't. Stop right now. Turn it off. Walk away.
+All right. Don't spoil this for other people. If you haven't watched the movie, don't. Stop right now. Turn it off. Walk away.
 
 [00:13:18] Adam:  
 Yeah, truly, you don't want to hear these spoilers. It's far more enjoyable if you go in as cold as humanly possible.

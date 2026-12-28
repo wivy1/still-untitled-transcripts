@@ -65,7 +65,7 @@ Wow. Well, I mean, yeah, like we've talked about Muppets before, but I so I went
 And you know that,
 
 [00:05:17] Will:  
-yeah.
+Yeah.
 
 [00:05:17] Adam:  
 So this is 1980-ish, right? That was, I think, roughly
@@ -122,7 +122,7 @@ That's the thing is that he spent the whole he spent almost the entire film behi
 I
 
 [00:08:27] Adam:  
-yeah. And so I finished the thing, and I felt like I was watching someone. Just it was on the I don't know it just yeah I just wasn't that interested in the drama that they created.
+Yeah. And so I finished the thing, and I felt like I was watching someone. Just it was on the I don't know it just yeah I just wasn't that interested in the drama that they created.
 
 [00:08:36] Will:  
 I, I’m, I I just had a hard time caring. Like I knew that everybody was going to get murdered, and there was this kind of sweet moment with the Italian mob boss woman, and yeah I don't know it didn't have the emotional punch of the first one. The first one was kind of hard to watch in a really nice way, and this one didn't have that as much.
@@ -224,7 +224,7 @@ Yeah.
 And I was like, " Okay, that that is a that is a really satisfying like open pop close pop open pop close." Totally. But he said he was complaining he had complained about battery life because what happens is every time you open and close it, they turn on. So it was actually impacting the battery life of the case thing, flipping it open and closed, and he had to go to the Apple store. And anyway, yeah, I was
 
 [00:13:48] Adam:  
-oh wow,
+Oh wow,
 
 [00:13:49] Will:  
 I was I, I like they're really compelling. I they don't stay in my ears, which is unfortunate.
@@ -236,7 +236,7 @@ That's some people. People have that, and I know they make some silicone oversho
 I saw somebody posted a picture this morning from the East Coast blizzard, which is when we're recording this, and it's like I dropped my AirPod, and it was just a picture of all white. Can you guys see anything? It's not, it's gone, lost in the snow. I'll find it when the rain stops. Oh, oh, yeah, yeah. So let's see. Before we talk about the other thing, we're going to talk about that everybody else already knows because it's probably going to be in the title. If I had to guess, yeah. I watched a fascinating documentary called Ants on a Shrimp, or Ants Ants on the Shrimp. Maybe it's yeah about a restaurant called Noma in Copenhagen, and it's on I think HBO or Hulu. I'm not sure which one, and it's totally worth watching. I'm not going to say anything else. It's fascinating. It's a fascinating look into some of the people who are the best in the world at the thing that they do. So
 
 [00:14:59] Adam:  
-really,
+Really,
 
 [00:14:59] Will:  
 yeah. I mean, so that restaurant, Noma, has won Best Restaurant at the James Beard Awards multiple times over the last five or six years. It's a relatively new restaurant. It's a completely unique experience. They collect flavors like artists collect colors palettes and tools, and they do a lot of foraging and things like that to find novel ingredients and flavors that people have never tasted before. So
@@ -422,7 +422,7 @@ let's talk about Get Out.
 So, so I went into this expecting kind of a comedy comedy harm, a horror comedy. I don't know your kind of scream slash scary movie kind of
 
 [00:22:37] Adam:  
-yeah
+Yeah
 
 [00:22:37] Will:  
 parody joint. And somebody had kind of said something to me that about halfway through the movie, I was like, oh, and I realized what the twist was because I I had heard like you know conversation on a bus or something and kind of picked up what was going on. But holy hell! So okay, so the setup for the movie is really straightforward. If you're listening to this, I hope you've already seen it. But a couple a girl wants to take her boyfriend home to meet her parents for the weekend, and the boyfriend's black, the girl's white.
@@ -431,7 +431,7 @@ parody joint. And somebody had kind of said something to me that about halfway t
 He's nervous about meeting her family,
 
 [00:23:22] Will:  
-right? And she's like, " No, my parents aren't racist. It's cool. You'll be fine."
+Right? And she's like, " No, my parents aren't racist. It's cool. You'll be fine."
 
 [00:23:24] Adam:  
 And because what he also is, he's saying to her, " You haven't told them that I'm black."
@@ -491,7 +491,7 @@ Yeah, because and he plays in Sicario. He plays kind of the hey, this shit's goi
 so yeah yeah he's infused with the classic East Coast white guilt I think that's pretty that's the liberal liberal white guilt I think that's the way the character is presented
 
 [00:27:23] Will:  
-yeah but it gets real uncomfortable and you're like and at this point you kind of forget that it's a horror movie right there's little tinges the score cues you that it's a horror movie but you're just like shit maybe this whole thing is just about how horrible it is like the discomfort and then it quickly becomes apparent that that's not the case so yeah like I don't know I kind of don't know I guess the next yeah I mean the thing that that hit me was the they had this party I guess we can talk about the brother there's a lot of foreshadowing there's the
+Yeah but it gets real uncomfortable and you're like and at this point you kind of forget that it's a horror movie right there's little tinges the score cues you that it's a horror movie but you're just like shit maybe this whole thing is just about how horrible it is like the discomfort and then it quickly becomes apparent that that's not the case so yeah like I don't know I kind of don't know I guess the next yeah I mean the thing that that hit me was the they had this party I guess we can talk about the brother there's a lot of foreshadowing there's the
 
 [00:27:59] Adam:  
 brothers really upsetting
@@ -530,19 +530,19 @@ like a sprinter, and they've previously had a little bit of an interaction that 
 Party happens after that. So
 
 [00:29:40] Adam:  
-yes, party happens after that. Right, right, right.
+Yes, party happens after that. Right, right, right.
 
 [00:29:41] Will:  
 The other thing is, as horror movies do, this had a cold open too. I completely forgot about this, but the cold open is a as a black man walking through like a suburban neighborhood, and a it's the flip on the typical you know the most white people's fears walking in the dark at night, right? Like
 
 [00:29:41] Adam:  
-right.
+Right.
 
 [00:29:41] Will:  
 Yeah, so the car pulls up behind him. He's like, " Shit, this isn't happening to me. This is bad news." And then some guy in a mask jumps out and clocks him. At this point, I thought that the gardener was the guy with the mask, right? And I thought we were going to see a typical kind of Friday the 13th Jason
 
 [00:30:20] Adam:  
-ah, right, right,
+Ah, right, right,
 
 [00:30:21] Will:  
 scary monster murder guy serial killer type type slasher movie, I guess is what I'm looking for. So like my expectation of what I was seeing was constantly being mucked with the entire time we watched this, which I wasn't kind of expecting.
@@ -614,7 +614,7 @@ Stephen Root, the boss from the from NewsRadio.
 Yeah, and
 
 [00:35:19] Adam:  
-yes,
+Yes,
 
 [00:35:19] Will:  
 and what's his name from Office Space?
@@ -638,13 +638,13 @@ It is completely. Gasp-worthy moment because it, it's you know you're finding yo
 Well, so then there's this other there's another moment there when he when Chris the protagonist meets an elder an older white woman and her seemingly husband a like a 28 year old black guy it looks like
 
 [00:37:01] Adam:  
-right but a 28 year old black guy from nine from some weird vision of 1940
+Right but a 28 year old black guy from nine from some weird vision of 1940
 
 [00:37:05] Will:  
-yeah I would assume like a jazz he was in a jazz band in 1940 based on the attire. And like something's just profoundly off. So that actor was Lakeith Stanfield, who's a actor slash rapper. He's
+Yeah I would assume like a jazz he was in a jazz band in 1940 based on the attire. And like something's just profoundly off. So that actor was Lakeith Stanfield, who's a actor slash rapper. He's
 
 [00:37:20] Adam:  
-amazing.
+Amazing.
 
 [00:37:21] Will:  
 Yeah, he did an amazing amazing thing. But his his body language he did the same thing that that what's her name Kate McKinnon does in Ghostbusters, where he flips his body language is something that isn't what you are expecting based on his appearance.
@@ -665,7 +665,7 @@ And then this is the moment that the whole thing becomes clear. At least, this i
 Well, so the character starts screaming. Right, right, right. And then he goes upstairs to get his. Later on in the party, after that episode, right where this seemingly slightly strange African American goes totally off the rails when he takes a flash picture of him and says, " Yeah, get out, get out." And Chris goes upstairs, and runs into the housekeeper again, and she is totally bizarro. I've just looked it up. Betty Gabriel is the actress, and plays the character in such a terrifying way. And he says, " Well, I mean, look, this is spoiler, so we're talking about this to people who've already seen the film,
 
 [00:38:12] Will:  
-yeah.
+Yeah.
 
 [00:38:12] Adam:  
 So they know that that that the big reveal in the film, you know, that we should just say it instead of tiptoe to it. The big reveal in the film is that these people at this party are somehow capturing African Americans, and they are in putting putting their friends and family for high dollar amounts into their bodies, but the host of that body can still see as Chris can when he's in the sunken place. They can still watch, but there are They're a what do you call it? They're an audience to what their body is doing, but not in any control because the body's now being controlled by the person. The like grandma is the housekeeper and grandpa is the groundskeeper. It's the evil version of being John Malkovich.
@@ -674,7 +674,7 @@ So they know that that that the big reveal in the film, you know, that we should
 I think being John Malkovich is probably the evil version of being John Malkovich too. If you're John Malkovich,
 
 [00:39:42] Adam:  
-yeah, totally. But there's a point at which Chris says to Betty Gabriel, playing the housekeeper, " I'm just not this comfortable around this many white people," and she has this reaction that you later unpack and realize is the real person inside the body
+Yeah, totally. But there's a point at which Chris says to Betty Gabriel, playing the housekeeper, " I'm just not this comfortable around this many white people," and she has this reaction that you later unpack and realize is the real person inside the body
 
 [00:40:02] Will:  
 [unclear: is feeling / is a nine year old white woman] such
@@ -692,7 +692,7 @@ Right,
 which like it didn't seem that evil, and then I was sitting there thinking about it. I was like, " Oh my god, this is this is like bad moments all around." and that that and that and the Allison Williams moment when you're like they did it. I'd be interested to know how they if they tested this a bunch because it feels like something that they would have had to get it this right. But the sequence where he's looking at the pictures in Allison Williams's closet in her bedroom,
 
 [00:40:34] Adam:  
-right,
+Right,
 
 [00:40:34] Will:  
 and she realizes.
@@ -719,7 +719,7 @@ Don't run up the stairs. It's the classic. Right. Yeah.
 But in this movie, he looks. He finds the cache of photos of her and all these old boyfriends, also including one photo of her in a romantic embrace with Betty Gabriel, who plays the housekeeper. And so you realize, oh my god, she's been luring all of the African Americans you've seen, plus more here, for this crazy, fucked up, total plan. But he goes back downstairs, and he still says, " Rose, we gotta go." And that is one of the few moments in a horror movie where I was like, " I totally know where you're coming from. You have no anchor in this. Everything is completely." Other than what you thought it was, the world has turned upside down, and he's holding on to this one glimmer of hope because she's such a good actress. It turns out Rose, the girlfriend,
 
 [00:42:31] Will:  
-yeah,
+Yeah,
 
 [00:42:31] Adam:  
 that he's thinking there's some tiny possibility she's actually still good.
@@ -740,7 +740,7 @@ Exactly.
 It was so she was pretty terrifying in a way that you weren't at all see you didn't at all see coming like it's just it's a pretty incredible it's an incredible movie
 
 [00:44:16] Adam:  
-ah it's so so intense also. We would be remiss if we didn't give a shout out to Lil Ray Howery, who plays his cousin from the TSA,
+Ah it's so so intense also. We would be remiss if we didn't give a shout out to Lil Ray Howery, who plays his cousin from the TSA,
 
 [00:44:26] Will:  
 Rod.
@@ -767,7 +767,7 @@ Well, yeah, he. And like those scenes with him provided levity that balanced out
 Horror horror is even more intense when humor is used and I've I I I love talking about and unpacking the way Quentin Tarantino uses the one two punch of something really absurd and funny and something horrifying and he gets both more horror and more humor in the juxtaposition and Jordan Peele here you know there's there's harbingers of the sophistication in this film all over Key and Peele
 
 [00:45:31] Will:  
-yeah
+Yeah
 
 [00:45:31] Adam:  
 I think of certain amazing things like the pizza sketch the pizza delivery sketch and clearly they're interested in more than just humor and even more than just social commentary but real. Filmmaking as well, and this - it's just - it's such a lovely confluence of all of those things. It's - it feels like a giant talent has just stepped through the door, and I'm really excited. Jordan Peele says he's got like four other scripts in his head that are along these lines of social commentary plus horror, and I think that horror is the wrong name for this genre because it really does feel more like thriller, more Hitchcockian in terms of its visual and narrative sophistication, as well as how just freaking creepy it is.
@@ -836,7 +836,7 @@ the teacup that will paralyze him if she gets to touch it.
 Yeah. Exactly. Yeah. Anyway, that's I. I don't think I have anything else. I thought
 
 [00:49:44] Adam:  
-no I like
+No I like
 
 [00:49:45] Will:  
 yeah super good all around.
@@ -866,7 +866,7 @@ No, it's totally true.
 Now I'm excited to hear the internet tell us what we got wrong. So
 
 [00:50:30] Adam:  
-yeah, I'm sure we got some things wrong. But I think that's. I think we've overstayed our welcome. I think that's a great place to end. Thanks for making the time today, Will.
+Yeah, I'm sure we got some things wrong. But I think that's. I think we've overstayed our welcome. I think that's a great place to end. Thanks for making the time today, Will.
 
 [00:50:41] Will:  
 Of course,

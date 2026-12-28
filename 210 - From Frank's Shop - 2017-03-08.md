@@ -350,7 +350,7 @@ So yeah, man, I'll watch it again with you, Norm, when it comes out on.
 I would implore you. That's that. That's my hope. Like,
 
 [00:15:18] Adam:  
-okay,
+Okay,
 
 [00:15:18] Norm:  
 maybe get rid of like going into it a second time, having different expectations, knowing what the plot is going to be about, and just focusing on the choreography and the action. I think you might appreciate it a little differently.
@@ -371,7 +371,7 @@ There's, I mean, there's a time and a place for story, and I don't think that Jo
 Okay. On the flip side, the other film we saw was Get Out, which
 
 [00:16:33] Frank Ippolito:  
-yes,
+Yes,
 
 [00:16:33] Adam:  
 I'm here to say is I'm going to curse everybody. It was a fucking perfect movie. Holy cow!
@@ -413,7 +413,7 @@ Oh, yeah, that's right. Yeah, his buddy was the comic relief.
 Okay, interesting. Yeah,
 
 [00:19:47] Frank Ippolito:  
-oh, his buddy's really good. You're right. You're right. I forgot about that.
+Oh, his buddy's really good. You're right. You're right. I forgot about that.
 
 [00:19:50] Adam:  
 Everybody in the movie is incredible. Allison Williams is terrific. Bradley Whitford is terrifying,
@@ -509,13 +509,13 @@ and I think what you're pointing out is really valid, Frank. There are these are
 And it's because of those subtleties that sometimes they’re recognized because, every movie has makeup, every movie has costumes, but sometimes it's what you don't see and the things like Logan going back, incredible makeup because they made Hugh Jackman look. Really old, not just because of the gore,
 
 [00:25:52] Frank Ippolito:  
-yeah,
+Yeah,
 
 [00:25:52] Norm:  
 but because they could have him convincingly play this someone who's been living for 196 years on screen,
 
 [00:26:18] Frank Ippolito:  
-yeah.
+Yeah.
 
 [00:26:18] Adam:  
 You know, what did you think, Frank, of Dallas Buyers Club winning best makeup?
@@ -569,7 +569,7 @@ Yeah, I remember watching. Remember that Tom Hanks movie Road to Perdition? Yeah
 Adam, it's why Frank has stickers for his Creature Geek podcast. What do they say? It says like
 
 [00:29:04] Frank Ippolito:  
-you can right there if you can grab it. Yeah, we made stickers.
+You can right there if you can grab it. Yeah, we made stickers.
 
 [00:29:08] Norm:  
 There are little stickers here that says " Never underestimate the effectiveness of a solid nose makeup." And it's a little nose.
@@ -611,7 +611,7 @@ It's on Netflix.
 Oh, great,
 
 [00:31:13] Norm:  
-great.
+Great.
 
 [00:31:14] Adam:  
 Yeah,
@@ -650,7 +650,7 @@ The Accountant, no, the Accountant makes no sense at all. It's literally like I 
 Oh yeah,
 
 [00:32:00] Frank Ippolito:  
-that's so funny.
+That's so funny.
 
 [00:32:02] Norm:  
 Awesome. Well, thanks for checking in, Adam, and we can't wait to hear. Where you'll be next, I confess. While you're on tour, occasionally I will go on the Twitters and search hashtag Brain Candy Live to see what's going on in the crowds and the audiences, and everyone looks like they're having a ton of fun.
@@ -710,13 +710,13 @@ who's going to wear it? You going to get Doug Jones?
 No, I'm going to get my buddy Chuck Lines. He was the one that was Professor Farnsworth, and
 
 [00:34:44] Adam:  
-ah, yeah,
+Ah, yeah,
 
 [00:34:44] Frank Ippolito:  
 yeah. So he's got a perfect face for it, but we're having a really hard time getting a uniform that I am happy with. I've looked on the internet, I've looked to buy like it's really hard to get my hands on one of those Anovos ones. So like, we're just having a hard time. So we have a backup plan if we can't find a uniform. But if somebody's got a uniform and wants to throw one at us,
 
 [00:35:12] Adam:  
-you're going to do Tarkin in a hotel bathrobe.
+You're going to do Tarkin in a hotel bathrobe.
 
 [00:35:15] Frank Ippolito:  
 Not quite. We have another idea.

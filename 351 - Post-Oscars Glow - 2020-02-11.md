@@ -341,7 +341,7 @@ Practically, there wasn't a podium, but if there was, he would have put an elbow
 Yeah. So I thought the winners were. I thought they did a reasonably good job. Like I wasn't up. I wasn't filled with rage about any of the categories, which is unusual.
 
 [00:06:34] Adam:  
-shout out to Little Women for not netting. Did Little Women win?
+Shout out to Little Women for not netting. Did Little Women win?
 
 [00:06:38] Norm:  
 Won best costume.

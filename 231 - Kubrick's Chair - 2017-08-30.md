@@ -47,7 +47,7 @@ three times. It's three times. It's like part of a medley in one of them, though
 No, it's three. Yeah,
 
 [00:00:50] Will:  
-yeah.
+Yeah.
 
 [00:00:51] Adam:  
 Okay, it's almost. They're almost. It's and it's the same exact song. And you see when you're listening to the libretto, I feel like. You could skip past it. However, in person, Josh Groff is absolutely fucking electric. Like, holy cow! And there is an amazing, amazing video you can find on YouTube of him at a fundraiser, fronting a bunch of dancers and singing " Anything Goes." And I'm getting chills. I'm about to tell you about this, and I haven't mentioned this on the podcast.
@@ -146,7 +146,7 @@ a lot. It's farther than driving to Cape Cod from New York City.
 Yeah, like I when I first moved, I went to college and I moved 300 miles, 250 miles,
 
 [00:03:55] Adam:  
-right,
+Right,
 
 [00:03:56] Will:  
 right, which was a like it was a four-hour drive, right.
@@ -182,7 +182,7 @@ have that perspective. It's a great new adventure for them.
 Yeah,
 
 [00:04:48] Will:  
-yeah, I mean, it's a moment that they've been working toward. Like I am in a weird place because I am 42 years old. I can remember the day that I left to go to go to school.
+Yeah, I mean, it's a moment that they've been working toward. Like I am in a weird place because I am 42 years old. I can remember the day that I left to go to go to school.
 
 [00:04:58] Adam:  
 You and me both.
@@ -236,7 +236,7 @@ Yeah, it's unkind.
 No, yeah,
 
 [00:06:15] Norm:  
-that's not the
+That's not the
 
 [00:06:15] Adam:  
 question. The question is, would you like to do something tomorrow with me? Here is the plan I have. Let me know if this appeals to you. But what are you doing tomorrow? It's like fuck you. What do you got?
@@ -281,7 +281,7 @@ Really, he did that.
 Yeah,
 
 [00:07:18] Will:  
-nice,
+Nice,
 
 [00:07:19] Norm:  
 Nice, nice.
@@ -290,7 +290,7 @@ Nice, nice.
 So yeah, so that happened yesterday, and yeah, it's an intense thing. They're young adults now. They're 18. They're
 
 [00:07:28] Norm:  
-you have a free room.
+You have a free room.
 
 [00:07:29] Adam:  
 I have a free room.
@@ -464,7 +464,7 @@ Oh, right after this, we are going to enjoy the shit out of this new trailer.
 Okay,
 
 [00:11:00] Adam:  
-yeah, totally awesome.
+Yeah, totally awesome.
 
 [00:11:11] Will:  
 For me, Frances McDormand's mom is always almost famous.
@@ -512,7 +512,7 @@ still a perfect movie.
 Yeah,
 
 [00:11:44] Adam:  
-absolutely perfect.
+Absolutely perfect.
 
 [00:11:47] Will:  
 I had a film studies class where it was about media as portrayed in media, and we watched Broadcast News, All the President's Men, and Network as like a threefer.
@@ -626,7 +626,7 @@ no a con.
 Oh, sorry, it sounded like that. It's like
 
 [00:14:00] Adam:  
-we went to
+We went to
 
 [00:14:00] Will:  
 wait a second.
@@ -662,10 +662,10 @@ I saw the picture of the Totoro.
 Well, and apparently all weekend long there was a line to take pictures with Totoro.
 
 [00:14:36] Will:  
-dude.
+Dude.
 
 [00:14:40] Norm:  
-now,
+Now,
 
 [00:14:40] Norm:  
 but it was amazing just to meet. There are plenty of tested fans there,
@@ -677,7 +677,7 @@ but also it's anime, right? And people who love Japanese culture and manga and. 
 That was the thing I found most surprising. Look. At San Diego Comic Con, in a 300-person autograph line, there's usually five people of color, African Americans. There's at this one, it was probably 30%,
 
 [00:14:56] Norm:  
-yeah,
+Yeah,
 
 [00:14:56] Adam:  
 25%, and that's just one one group represented. This was it was super diverse and super diverse male to female ratios, all all different cultures represented. It was lovely, and there was an energy to this specific group that felt basically. I finished this weekend. Was like we got to go to more anime conventions because that was awesome.
@@ -698,7 +698,7 @@ But even the artist alley, so like typical big convention has a giant room, and 
 That's what Comic Con's artist alley was like when I was when I first started going 15 years ago, probably
 
 [00:16:46] Norm:  
-right, right, right.
+Right, right, right.
 
 [00:16:46] Will:  
 Like you had way off on the H side of the hall, it was all a bunch of artist tables, and there were just people sitting there doing sketches and like fans and artists doing sketches together, and it was super super cool. So that's really awesome.
@@ -755,7 +755,7 @@ Wow!
 Is it safe for a little? I assume so. It looked like it was for what? Yeah,
 
 [00:18:10] Adam:  
-no, no, no. There's, it's no. There's nothing. It's actually much safer even than Spirited Away.
+No, no, no. There's, it's no. There's nothing. It's actually much safer even than Spirited Away.
 
 [00:18:16] Norm:  
 castle Moving Castle is the one for later.
@@ -950,7 +950,7 @@ It’s not a detail that registers.
 No, and then as I'm looking at photos close up, I see that they use dowels to attach the boxes onto the side. But then I see marks that it's clear, like I can see the same holes from nail removal on that chair as I have on mine from going through the same process. And in this, I always feel like I'm talking to somebody from 45 years ago about what they were doing. Well, like somebody spent a couple of days on. I mean,
 
 [00:24:54] Will:  
-you're doing. You're doing like archaeology in place, right? Yeah. It's like the NASA folks who've gone through and recreated the Saturn V, so they could build the SLS to figure out how we did stuff on the Saturn V, so they can apply that to the SLS.
+You're doing. You're doing like archaeology in place, right? Yeah. It's like the NASA folks who've gone through and recreated the Saturn V, so they could build the SLS to figure out how we did stuff on the Saturn V, so they can apply that to the SLS.
 
 [00:25:09] Norm:  
 Yes. Very Sherlock Holmes.
@@ -1148,7 +1148,7 @@ Clearly, they are.
 Absolutely. the army in China the Terracotta Army
 
 [00:29:52] Adam:  
-that's how I'm going to be buried among like 3 600 versions of myself
+That's how I'm going to be buried among like 3 600 versions of myself
 
 [00:29:55] Will:  
 I think that's a fantastic idea
@@ -1160,7 +1160,7 @@ someone gets making those glasses
 yeah thank you all for watching anything else on the site
 
 [00:30:02] Norm:  
-yeah we have some other projects we're showing off some hydrochroming later this week
+Yeah we have some other projects we're showing off some hydrochroming later this week
 
 [00:30:02] Will:  
 Ooh.
@@ -1169,7 +1169,7 @@ Ooh.
 And either this week or next week we're be announcing the member gift for tested premium members this year so check that out on the site.
 
 [00:30:17] Unknown [Adam / Will]:  
-it's going to be very cool
+It's going to be very cool
 
 [00:30:18] Will:  
 I'm still playing pubg almost every night I like that battle royale

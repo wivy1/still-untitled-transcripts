@@ -68,7 +68,7 @@ idiolect.
 Idiolect. Sorry, idiolect. Yeah,
 
 [00:02:43] Will:  
-that's pretty good. I've never heard that one before.
+That's pretty good. I've never heard that one before.
 
 [00:02:45] Adam:  
 That's my compressor going.
@@ -83,7 +83,7 @@ Sorry, let's
 watch that video. 35 different Hollywood accents. Yeah,
 
 [00:02:50] Adam:  
-he's not very happy with Brad Pitt's accents in many different films.
+He's not very happy with Brad Pitt's accents in many different films.
 
 [00:02:55] Will:  
 I'd say. I mean, that's I think that's a fair criticism.
@@ -167,7 +167,7 @@ Was that a purposeful segue? Because it was a natural segue.
 Wow.
 
 [00:04:09] Adam:  
-he's really good. Because I like, I had to ask myself. And of course, we're going to draw attention to all segues to make sure that
+He's really good. Because I like, I had to ask myself. And of course, we're going to draw attention to all segues to make sure that
 
 [00:04:19] Will:  
 It's my podcast, it's how people know it's a podcast. Wow, Norm, that was a really awesome, super smooth segue. No one would have ever noticed that it was there.
@@ -197,7 +197,7 @@ My wife and I attended the White House Christmas party. There's several. To be c
 Nice,
 
 [00:05:11] Adam:  
-yeah.
+Yeah.
 
 [00:05:12] Norm:  
 Are you saying I could have got an invite?
@@ -212,7 +212,7 @@ Fringe benefits. So we went last Wednesday to the. Is this going up tomorrow?
 Yes,
 
 [00:05:27] Adam:  
-yeah. So last Wednesday we went to the White House Christmas party, and I am here to tell you it was an incredibly bittersweet and intense experience. More than that, I have been working obviously with the OSTP at the White House and people like Tom Kalil, Andrew Coy, in pushing the Maker agenda and Maker movement forward. We put videos up online on tested over the past few months in regards to that. So there were lots of meetings. We had the first board meeting for Nation of Makers, which we announced recently. There were some brainstorming sessions for future projects that I am working on with some of the lovely, amazing people I've met through the White House. So I spent. Pretty much all day Monday and all day Tuesday at the White House in meetings.
+Yeah. So last Wednesday we went to the White House Christmas party, and I am here to tell you it was an incredibly bittersweet and intense experience. More than that, I have been working obviously with the OSTP at the White House and people like Tom Kalil, Andrew Coy, in pushing the Maker agenda and Maker movement forward. We put videos up online on tested over the past few months in regards to that. So there were lots of meetings. We had the first board meeting for Nation of Makers, which we announced recently. There were some brainstorming sessions for future projects that I am working on with some of the lovely, amazing people I've met through the White House. So I spent. Pretty much all day Monday and all day Tuesday at the White House in meetings.
 
 [00:06:11] Will:  
 Do you have the red A badge?
@@ -269,7 +269,7 @@ You mean architecturally?
 Architecturally,
 
 [00:08:50] Adam:  
-it's not big.
+It's not big.
 
 [00:08:51] Will:  
 It's not big. No, like the biggest room is a closet in any other. Any other, yeah.
@@ -302,10 +302,10 @@ this holiday.
 This holiday,
 
 [00:09:48] Will:  
-wow,
+Wow,
 
 [00:09:48] Adam:  
-right?
+Right?
 
 [00:09:48] Will:  
 And Obama eats some damn cookies.
@@ -344,7 +344,7 @@ I was 10 seconds each, right? Yeah, you walk in, shake hands, take a photo.
 Got a very, very
 
 [00:10:39] Will:  
-wow.
+Wow.
 
 [00:10:39] Adam:  
 Look, I've taken pictures with maybe 250, 300 people at a time, at the most, max. They've probably doing this for every party. I and I can't even tell you how incredibly gracious they were, even in those 10 seconds. Like, I know what it is to. I know roughly what it is to like try and. I want to give everyone who's taking a picture with me a genuine experience. Want to make eye contact, and I want to. I want to be there with them, even if it's brief. And they were there doing that. I mean, they were so gracious and so beautiful, and.
@@ -377,7 +377,7 @@ So when you are walking around, though, everything's still kind of as it. Like t
 Yeah, no, so there it's all Christmas party,
 
 [00:12:04] Will:  
-okay,
+Okay,
 
 [00:12:04] Adam:  
 right? And in the Eisenhower Building, there were people had their offices. In Tom Kalil's office, there's all these brown paper bags saying " classified" and " unclassified." Jesus, right? It's really
@@ -437,7 +437,7 @@ Okay, in like one of the ballrooms or something.
 In all of the, you know, the green room and the blue room and
 
 [00:13:42] Will:  
-yeah, all the first floor,
+Yeah, all the first floor,
 
 [00:13:44] Adam:  
 but both the library floor and the top floor. Wow. Yeah,
@@ -470,7 +470,7 @@ And I did the tour too. I got, I saw the Oval Office and the looked at the door 
 Yeah,
 
 [00:14:37] Adam:  
-right. They're just they're hunkering down and they're doing their work and with as much good humor as they can bring.
+Right. They're just they're hunkering down and they're doing their work and with as much good humor as they can bring.
 
 [00:14:44] Will:  
 Well, those jobs don't ever stop.
@@ -653,7 +653,7 @@ You've interviewed filmmakers from Coppola to Guillermo, who's a friend. Is ther
 [unclear reply/speaker: Norm “There is a whole board” / Adam “Hmm”].
 
 [00:21:23] Norm:  
-and why isn't it Miyazaki?
+And why isn't it Miyazaki?
 
 [00:21:35] Adam:  
 Oh, I feel like I want to learn Japanese to interview Miyazaki. I would love to interview him. I'd love I'd love to sit down and talk practical effects with Jon Favreau. It was awesome to talk movies with Peter Jackson. I mean we filmed there, but still, tons of conversation above and on top of everything.
@@ -662,7 +662,7 @@ Oh, I feel like I want to learn Japanese to interview Miyazaki. I would love to 
 Dan Boyle.
 
 [00:22:00] Adam:  
-you know,
+You know,
 
 [00:22:00] Will:  
 Gilliam would be good.
@@ -671,7 +671,7 @@ Gilliam would be good.
 Gilliam is good. Gilliam is good. Gilliam's,
 
 [00:22:05] Will:  
-yeah.
+Yeah.
 
 [00:22:05] Adam:  
 I was lucky enough. Ken Plume arranged for me to have breakfast with Terry Gilliam the first time I went to Dragon Con.
@@ -713,13 +713,13 @@ Right.
 The thing that I found because I find myself talking to people who are in the creative fields a lot more often these days and it is almost a universal that if you need to give somebody like the other day I was talking about a visual reference that is a way to show a person is a person without doing a ton of work we were talking about putting a picture of a physical picture on top of an avatar in what I do
 
 [00:23:38] Adam:  
-yeah
+Yeah
 
 [00:23:39] Will:  
 like the face shields in Brazil
 
 [00:23:42] Adam:  
-right
+Right
 
 [00:23:42] Will:  
 and like it was a concept I spent six minutes trying to describe and I was just like no it's like the things in Brazil with the lenticular and he was like oh yeah totally yeah I know exactly what you're talking about I'm like oh Jesus everybody yeah so it's a universal that's where I would
@@ -731,10 +731,10 @@ say and then time bandits
 I've never seen time bandits which I know makes me a bad person
 
 [00:24:01] Adam:  
-it does not make you a bad person I am never going to be someone who shames anybody for not having seen something I am jealous
+It does not make you a bad person I am never going to be someone who shames anybody for not having seen something I am jealous
 
 [00:24:08] Norm:  
-yes
+Yes
 
 [00:24:08] Adam:  
 as I was of Julia when it turned out when we first met that she hadn't seen the thing oh now I am jealous that you get to see time bandits for the first time because it is ostensibly a children's movie. It is incredibly dark, incredibly subversive, super playful. It's tragic. As Guillermo had this great quote of the interview, he's like, " God doesn't care, he's up there making avocados." All right. And * Time Bandits* is really, really important to me as a seminal film. And it one of the things I realized in talking to Guillermo about it was because I saw it with my father, and my father took it really seriously.
@@ -764,7 +764,7 @@ from theatrical films of the flair from theatrical the actual theater.
 Yes,
 
 [00:25:43] Will:  
-okay. So you didn't see the live action remake featuring Emma Watson?
+Okay. So you didn't see the live action remake featuring Emma Watson?
 
 [00:25:47] Adam:  
 No, we went and,
@@ -776,7 +776,7 @@ No, that was Beauty and the Beast.
 Oh, sorry,
 
 [00:25:49] Adam:  
-we went and saw the stage play of the Lion King here at the SHN Orpheum Theater in San Francisco as part of a shoot for Tested.
+We went and saw the stage play of the Lion King here at the SHN Orpheum Theater in San Francisco as part of a shoot for Tested.
 
 [00:25:56] Norm:  
 Yes, yes,
@@ -791,13 +791,13 @@ Oh, yeah,
 it's
 
 [00:25:59] Will:  
-you know what they've been doing that they've been doing it for 20 years,
+You know what they've been doing that they've been doing it for 20 years,
 
 [00:26:00] Adam:  
 19 years, yeah,
 
 [00:26:01] Norm:  
-wow, yeah,
+Wow, yeah,
 
 [00:26:02] Adam:  
 and you know what? The hype is totally justified. It's gorgeous and very moving and very beautiful, and it's just an incredible cast. Hey, if any members of the cast of Lion King is listening, my hat is off to you guys. That is an exhaust. That must be. A exhausting show to put on. You when you walk backstage and you see that all the like hundreds of costumes and prop pieces are all hanging the rafters and they're all moving up and down during the show as they move them out. Huge sets are actually in multiple pieces on either side of the stage and they're put together in the middle of dance routines.
@@ -1034,7 +1034,7 @@ I do have the new Inspire 2.
 Oh, is that for review? Or
 
 [00:30:35] Norm:  
-yes, yes.
+Yes, yes.
 
 [00:30:36] Adam:  
 I'm excited to hear how you like it.
@@ -1142,7 +1142,7 @@ Trading, stealing, trading.
 Oh, right, you can do stealing. Yes. Oh, that's terrible. Oh my god! My ex wife used to work at this place, and we hosted a Christmas party for her bosses who were. Well, I won't tell you where she worked, but her bosses were absolute nut jobs, and the white elephant party with the two like narcissists. Bosses was literally one of them was like, " I've got this that I wanted, so no one stole from me, or you're fired." I'm just kidding. I'm not really kidding. I'm kidding. I'm probably not actually kidding. Like that kind of
 
 [00:33:24] Will:  
-wow. Right. I could tie this all back.
+Wow. Right. I could tie this all back.
 
 [00:33:28] Norm:  
 Bowling balls named Homer.
@@ -1199,10 +1199,10 @@ That's so sweet.
 Yeah,
 
 [00:34:25] Norm:  
-great. Yeah,
+Great. Yeah,
 
 [00:34:27] Will:  
-yeah.
+Yeah.
 
 [00:34:27] Norm:  
 Okay, that's a good place to stop.
@@ -1244,10 +1244,10 @@ works. [unclear: The seasons align, right? / The season’s at the line, right?]
 You know that I found out that in Ecuador, summer and winter happen at the same time, but because the country straddles the equator,
 
 [00:35:15] Will:  
-it's just always summer. There's no winter,
+It's just always summer. There's no winter,
 
 [00:35:15] Adam:  
-right?
+Right?
 
 [00:35:15] Will:  
 But no summer.

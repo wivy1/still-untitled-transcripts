@@ -65,7 +65,7 @@ that's really nice that way.
 How are you guys doing? How’s stuff?
 
 [00:01:30] Adam:  
-doing pretty good. We've been watching some fun movies. We watched Michael Clayton the other night.
+Doing pretty good. We've been watching some fun movies. We watched Michael Clayton the other night.
 
 [00:01:36] Will:  
 That's a fabulous movie,

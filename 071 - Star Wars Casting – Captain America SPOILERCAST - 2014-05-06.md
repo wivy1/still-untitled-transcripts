@@ -173,10 +173,10 @@ It is. It is absolutely gorgeous. And I'm a huge - you know - I respect greatly 
 Yeah,
 
 [00:04:10] Adam:  
-lucky, that -
+Lucky, that -
 
 [00:04:10] Will:  
-perfect compliment. Speaking of perfect compliments,
+Perfect compliment. Speaking of perfect compliments,
 
 [00:04:15] Adam:  
 I had a really fun time this weekend.
@@ -221,7 +221,7 @@ A person of note. A wonderful, wonderful mind. John Moe, who is the host of the 
 Perfect.
 
 [00:04:41] Adam:  
-sing as Gollum.
+Sing as Gollum.
 
 [00:04:55] Will:  
 That's exactly right.
@@ -359,13 +359,13 @@ I’ve never experienced that in my entire life.
 Norm didn't. Norm grew up in well, he grew up in the Valley of the Nerds
 
 [00:08:45] Adam:  
-here, yes,
+Here, yes,
 
 [00:08:46] Will:  
 And it was a positive. Yeah,
 
 [00:08:49] Adam:  
-man, it sucked for us back in those days.
+Man, it sucked for us back in those days.
 
 [00:08:49] Will:  
 It was not an easy time.
@@ -383,7 +383,7 @@ Now, now we talked to the kids, and when we were talking to the kids, we got to 
 Yeah.
 
 [00:09:22] Adam:  
-nobody's life is linear. It looks linear when you write it out as a story, like oh, all these choices that Adam made led inexorably to having all the skills for a TV show. Man, I was not. My goals changed all the time, and they weren't linear goals. And it seems much more. Even Chris Hart Hadfield, who knew he wanted to be an astronaut at the age of nine, says every time he gets in front of an audience, my life is not nearly as linear as it looks. And I think that's a really important thing, but more universal to get to the point of nerds is that we talked about the fact that really when you are talking about nerds or what you'd think of as a marginalized community. The trick is to remember that you might think that you're lonely and life is hard, but for other people it's easy. And the thing to that we're here to tell you as adults is everyone's life sucks.
+Nobody's life is linear. It looks linear when you write it out as a story, like oh, all these choices that Adam made led inexorably to having all the skills for a TV show. Man, I was not. My goals changed all the time, and they weren't linear goals. And it seems much more. Even Chris Hart Hadfield, who knew he wanted to be an astronaut at the age of nine, says every time he gets in front of an audience, my life is not nearly as linear as it looks. And I think that's a really important thing, but more universal to get to the point of nerds is that we talked about the fact that really when you are talking about nerds or what you'd think of as a marginalized community. The trick is to remember that you might think that you're lonely and life is hard, but for other people it's easy. And the thing to that we're here to tell you as adults is everyone's life sucks.
 
 [00:10:15] Will:  
 Yeah, well, the first noble truth of the Buddha holds true: is everyone suffers, and no one's having an easier time of it, even if it appears to you from the outside. And
@@ -485,7 +485,7 @@ No,
 All the way through?
 
 [00:12:44] Adam:  
-everyone that's ever at least as of 10 years ago. The last time I was in his house at that point. He had every Star Wars figure ever made.
+Everyone that's ever at least as of 10 years ago. The last time I was in his house at that point. He had every Star Wars figure ever made.
 
 [00:12:44] Will:  
 That is a lot of Star Wars figures.
@@ -566,7 +566,7 @@ and we'll have it on the site.
 Yes,
 
 [00:14:03] Will:  
-barring technical failures or disaster.
+Barring technical failures or disaster.
 
 [00:14:05] Adam:  
 I have spoken at every Maker Faire since I think the second one.
@@ -665,7 +665,7 @@ Rumors.
 But they've announced the casting, and of
 
 [00:15:45] Adam:  
-course the casting and the big reveal that we were all, I think, fairly confident of is that Harrison Ford, Carrie Fisher, and Mark Hamill. Are making a return as well as Kenny Baker as R2-D2, Anthony Daniels as C-3PO, and I'm very pleased about this. Peter Mayhew as Chewbacca.
+Course the casting and the big reveal that we were all, I think, fairly confident of is that Harrison Ford, Carrie Fisher, and Mark Hamill. Are making a return as well as Kenny Baker as R2-D2, Anthony Daniels as C-3PO, and I'm very pleased about this. Peter Mayhew as Chewbacca.
 
 [00:16:06] Norm:  
 Who is at the reading.
@@ -695,7 +695,7 @@ We presume -
 He is probably the villain.
 
 [00:16:23] Adam:  
-including R2-D2 in the crate, and I have personally packed R2-D2 into that crate.
+Including R2-D2 in the crate, and I have personally packed R2-D2 into that crate.
 
 [00:16:23] Will:  
 Wow.
@@ -908,7 +908,7 @@ I mean - Just because he has dark hair and white light skin doesn't mean he's ki
 It's so funny when I read all that speculation. Personally, I understand the excitement and the desire to speculate. I look at that and I think, oh, cool. Eventually, I'll find out what those people are doing. I mean, then I literally move my brain to the next thing,
 
 [00:23:08] Will:  
-And that's where I like. I went through the. We've done this before. Yeah. We have walked this path before, and we all know how that ended up.
+And that's where I like. I went through the - We've done this before. Yeah. We have walked this path before, and we all know how that ended up.
 
 [00:23:16] Norm:  
 It's not going to be like that.
@@ -971,7 +971,7 @@ Let's do a spoiler cast from this point forward.
 Oh my goodness. Okay. We’ll -
 
 [00:24:23] Adam:  
-talk about it for.
+Talk about it for.
 
 [00:24:24] Will:  
 Oh, I'm so excited! I -
@@ -1079,7 +1079,7 @@ He was just kind of a one note villain
 Exactly
 
 [00:26:45] Will:  
-without the Bucky Barnes connection.
+Without the Bucky Barnes connection.
 
 [00:26:47] Adam:  
 Yeah, it wasn't that interesting.
@@ -1127,7 +1127,7 @@ They got Robert Redford to say " Hail Hydra," which wow! Things you never though
 Well, and they did like you watched that movie and you saw the narrative points in the future as you're watching. There were no surprises in the third act of that movie, right? When you saw those three helicarriers, you're like, " Well, that's going to be bad for somebody." This is clearly not the way for the future of humanity. But it was so it's so well put together. Well, and it's so it's such a it was I just it was a very pleasant movie for me.
 
 [00:27:50] Adam:  
-So I'm going to also go back to. A convention that I think about action movies, which is one of the things I didn't like about Thor, is Thor started out, the original Thor,
+So I'm going to also go back to a convention that I think about action movies, which is one of the things I didn't like about Thor, is Thor started out, the original Thor,
 
 [00:27:50] Will:  
 Yeah,
@@ -1157,7 +1157,7 @@ No, he didn't. What about that nurse and the thing? I don't know about that. You
 Sets up,
 
 [00:28:52] Adam:  
-sets you up, but you don't feel like you're being set up. That's the trick with exposition.
+Sets you up, but you don't feel like you're being set up. That's the trick with exposition.
 
 [00:28:52] Will:  
 Yeah,
@@ -1217,7 +1217,7 @@ The second unit director was also the fight coordinator, which is I can't rememb
 Yeah,
 
 [00:30:48] Adam:  
-He was both directing them and choreographing them. They really had. I mean, I like to. Point out Michael Bay is a classic director who you have no idea where you are in physical space through most of a Michael Bay film. Yeah, just cut, cut, cut, cut, cut, cut, cut.
+He was both directing them and choreographing them. They really had. I mean, I like to point out Michael Bay is a classic director who you have no idea where you are in physical space through most of a Michael Bay film. Yeah, just cut, cut, cut, cut, cut, cut, cut.
 
 [00:31:01] Will:  
 It’s like MTV.

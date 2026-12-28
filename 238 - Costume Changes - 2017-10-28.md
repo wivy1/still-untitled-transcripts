@@ -212,7 +212,7 @@ It was surreal and really, really, really fun, crazy fun. Because I know all the
 I can't even like when you're talking about the famous theaters of the world,
 
 [00:04:44] Adam:  
-right?
+Right?
 
 [00:04:44] Will:  
 Music halls of the world. That's like easily a top three or top five.
@@ -227,7 +227,7 @@ How does it compare, like a Davies or a Carnegie?
 In terms of size,
 
 [00:05:02] Norm:  
-yeah, or size or stature.
+Yeah, or size or stature.
 
 [00:05:03] Adam:  
 So I think it seats about 4,000, but because of the way the structure of this performance they block off some sections that can't see properly. So I think we had 3,600 in the hall.
@@ -329,7 +329,7 @@ Did he score Super Eight?
 Yeah,
 
 [00:07:57] Will:  
-oh man, that makes so much. I had no idea.
+Oh man, that makes so much. I had no idea.
 
 [00:08:01] Unknown speaker:  
 Star Trek.
@@ -383,7 +383,7 @@ just a little bit. And that's a fun gig to do, you know. It's not a you're just 
 That's rad,
 
 [00:09:12] Adam:  
-yeah.
+Yeah.
 
 [00:09:12] Will:  
 That's really good.
@@ -392,7 +392,7 @@ That's really good.
 Wow,
 
 [00:09:14] Adam:  
-that was incredible. And London is beautiful. It was a little bit rainy, but it was warm. There was sort of an October warm rush, and it was you know London one of my favorite cities. What's that?
+That was incredible. And London is beautiful. It was a little bit rainy, but it was warm. There was sort of an October warm rush, and it was you know London one of my favorite cities. What's that?
 
 [00:09:27] Will:  
 Were you there for the hurricane?
@@ -458,7 +458,7 @@ Oh, awesome. Yeah, the last time I did Colbert, or maybe two times ago, I was ba
 as your attorney?" Joel never makes as your attorney. He doesn't seem like that. That he
 
 [00:10:58] Adam:  
-he's my friend first and foremost. If I had to give up one, I'd give up the attorney part.
+He's my friend first and foremost. If I had to give up one, I'd give up the attorney part.
 
 [00:11:03] Will:  
 Seems like it. I think that's the right choice.
@@ -491,22 +491,22 @@ Yeah.
 But it is magnificently laid out with incredible thought and foresight into making it. It they really wanted to give an analog, an architectural analog to Henson's career. So it's not linear. It's more like it goes off in this direction, goes off in that direction, goes off in this direction, and shows the kind of peripatetic, creative mind of someone who just never stopped looking at new avenues of really bringing joy to people,
 
 [00:12:00] Norm:  
-right? And experimenting in film.
+Right? And experimenting in film.
 
 [00:12:00] Will:  
 Yeah.
 
 [00:12:00] Norm:  
-all types of weird film experimentation and performing right like and so yeah, it's a permanent exhibition, museum moving image and we have we just finished our cut of a video piece we shot there, so
+All types of weird film experimentation and performing right like and so yeah, it's a permanent exhibition, museum moving image and we have we just finished our cut of a video piece we shot there, so
 
 [00:12:14] Will:  
-oh, in the exhibition,
+Oh, in the exhibition,
 
 [00:12:15] Norm:  
-yeah,
+Yeah,
 
 [00:12:15] Will:  
-oh, awesome,
+Oh, awesome,
 
 [00:12:15] Norm:  
 like a 40 minute video that’ll be up on Tested in a few weeks.
@@ -536,7 +536,7 @@ and there is seven and a half hours on Fincher.
 Wow,
 
 [00:12:46] Will:  
-that seems right,
+That seems right,
 
 [00:12:47] Adam:  
 and I watched it all.
@@ -551,7 +551,7 @@ this week.
 So this is like the antithesis of like your three minute
 
 [00:12:49] Adam:  
-yeah
+Yeah
 
 [00:12:49] Norm:  
 like snack YouTube
@@ -596,7 +596,7 @@ I had no idea that was Fincher. I'm really, but infinitely more because like you
 We all remember, yeah,
 
 [00:13:59] Will:  
-yeah, and I mean, it's still not great, but you can see that. There's like it's shot brilliantly. It's a lovely film.
+Yeah, and I mean, it's still not great, but you can see that. There's like it's shot brilliantly. It's a lovely film.
 
 [00:14:05] Norm:  
 Does it feel?
@@ -635,7 +635,7 @@ Oh, man. It's one of those things where because he's a film director and diving 
 Netflix,
 
 [00:14:41] Norm:  
-right? So he did House of Cards for them.
+Right? So he did House of Cards for them.
 
 [00:14:43] Adam:  
 Yeah.
@@ -701,10 +701,10 @@ trigger warning. I, I, I mean, the thing I love about Fincher is he kind of he h
 totally well so you know Tarantino is fond of saying that he writes movies so that if you came in anywhere in the movie you'd be like how did we get here
 
 [00:18:28] Will:  
-yeah
+Yeah
 
 [00:18:28] Adam:  
-right like you
+Right like you
 
 [00:18:38] Will:  
 that makes sense
@@ -905,7 +905,7 @@ So are you always getting the answer second?
 You have five seconds to answer the question, so it's very quick. You can't Google, and basically, like it works like Who Wants to Be a Millionaire. So every time,
 
 [00:25:15] Unknown speaker:  
-right?
+Right?
 
 [00:25:15] Will:  
 Every time you miss a question, you're out for that time. You get one shot,
@@ -1082,7 +1082,7 @@ I'm not in this one, Adam.
 Yeah. Well,
 
 [00:27:40] Norm:  
-you'll be in the audience.
+You'll be in the audience.
 
 [00:27:41] Adam:  
 Hey, if the shoe fits.

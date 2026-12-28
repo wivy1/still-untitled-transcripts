@@ -56,7 +56,7 @@ I think it was Bundyville. Okay, it's the most recent one about the government a
 I, as part of my new life as the dad of a kindergartner, I spend a lot of time talking to other parents about what you do for a job,
 
 [00:01:34] Adam:  
-right?
+Right?
 
 [00:01:34] Will:  
 Because it's what they people. It's the default question. Sure. Well, I run a VR company where we make cartoons and also I podcast some. Yeah. And they're like, oh, I want to start a podcast. I'm like, I think that's a great idea. Here's what you need to do, and I can send you some links. Yeah. But seriously, like I was talking to some people the other day who want to do a podcast about. Like their life experiences and some really specific, really personal stuff, and I was like, " Look, you know, what? Why do you want to do this?" She's like, " I want to talk. I want to have a. I want to have a constructed reason to talk about it with a person who's important to me on a regular basis." So I was like, " That is exactly the right reason to start a podcast."
@@ -128,13 +128,13 @@ and it was super. The Corning was an amazing company to work for. They're an ama
 Because by virtue of you doing a commercial and working for someone in the first place as work for hire,
 
 [00:05:11] Adam:  
-right?
+Right?
 
 [00:05:11] Norm:  
 There is already that power dynamic,
 
 [00:05:13] Adam:  
-right?
+Right?
 
 [00:05:13] Norm:  
 The creative versus.
@@ -182,7 +182,7 @@ I'm like, ooh,
 there you go. If we ever, if there's ever a podcasting award for best segue, I feel like,
 
 [00:06:32] Norm:  
-ah man, that's like a lower tier podcast award.
+Ah man, that's like a lower tier podcast award.
 
 [00:06:35] Will:  
 Potty,
@@ -293,7 +293,7 @@ I haven't watched it.
 Oh, you've got to watch that one. All right. Because she's just like she's ready to go,
 
 [00:09:06] Adam:  
-yeah, totally.
+Yeah, totally.
 
 [00:09:06] Will:  
 And is like and is so used to talking while having challenging eating experiences that she just doesn't break stride, like even and it's exceptional. Like he's he kind of doesn't know how to manage it because it's so unusual in his experience. Like usually everybody breaks.
@@ -356,7 +356,7 @@ Yeah.
 From Hot Bird in Oakland,
 
 [00:10:38] Adam:  
-yeah,
+Yeah,
 
 [00:10:39] Will:  
 that was just ah, it was like a sweet bun with some slaw and some pickles, and then this fried chicken breast that had, ah, like the breading almost crumbled. It was unlike anything I'd ever had.
@@ -401,7 +401,7 @@ Oh no, I'm quite sure because having being an Emmy member and a voter, I get the
 and as we are familiar with, because you know we've won Webby's
 
 [00:12:07] Adam:  
-right
+Right
 
 [00:12:07] Norm:  
 for Tested, the submission process. There's so much stuff to watch, right? A lot of times, it's what's submitted for the panel to vote on. Is it? It's your best foot forward, but it's the one foot, not necessarily the entire path you took.
@@ -431,7 +431,7 @@ This is about 10 years ago. I don't want to cast aspersions.
 As with anything, there's a Simpsons joke for this, which is that you know the Simpsons variety album is up in the best new hip hop or comedy album category, right? So look, I mean, they could introduce the most popular TV show category. That seems like a thing that's happening right now. Well,
 
 [00:14:05] Norm:  
-it's also a thing that I. Like as we've talked about before, the public we want a number one. We want one thing. Like we would not be happy as a public if the Emmys or the Oscars said, " Here is the best five of the year."
+It's also a thing that I. Like as we've talked about before, the public we want a number one. We want one thing. Like we would not be happy as a public if the Emmys or the Oscars said, " Here is the best five of the year."
 
 [00:14:17] Adam:  
 And what's funny about that wanting wanting the number one? I was at a small cocktail party on Saturday night where someone asked me, " What's your favorite movie?" And I said, " There is at least 30 movies in my top 10." My standard line, and I said, " What?" And we talked about some of my favorite movies, and I said, " What's your favorite movie?" And like no, he didn't have a ready answer. None of us do. There is no way you can. I just don't think there is any way you can reasonably. Most people can reasonably say this one thing is the best for of all for me.
@@ -449,7 +449,7 @@ Yeah, movies that were important to you, movies that you loved this year, movies
 Okay, to change,
 
 [00:15:06] Adam:  
-yes.
+Yes.
 
 [00:16:24] Will:  
 I just went back and rewatched Dune a couple. I wasn't feeling too good.
@@ -545,7 +545,7 @@ be clear, often the ones on the wall are way over tuned to
 always
 
 [00:19:38] Adam:  
-yeah
+Yeah
 
 [00:19:39] Will:  
 demo mode 100% of the time.
@@ -575,7 +575,7 @@ we should be smarter about it. It makes movies look like crap.
 Well, and what it does is it fills, it interpolates additional frames in between the frames that are there to get it to 60 hertz or 120 hertz or whatever the
 
 [00:20:12] Adam:  
-right. And it doesn't feel like film. It doesn't. I mean, I'm a proponent of detuning your television, and I've worked hard to detune all of my media playback devices so that it works right.
+Right. And it doesn't feel like film. It doesn't. I mean, I'm a proponent of detuning your television, and I've worked hard to detune all of my media playback devices so that it works right.
 
 [00:20:25] Norm:  
 I'm going to take to a logical extreme because I think we can all agree motion smoothing bad. Getting rid of grain necessarily sometimes
@@ -641,7 +641,7 @@ Look, I'm advocating going to theaters.
 Yes,
 
 [00:22:54] Adam:  
-right, sure. I totally agree with that, and I appreciate.
+Right, sure. I totally agree with that, and I appreciate.
 
 [00:22:58] Will:  
 What does your kid do, Norm?
@@ -686,7 +686,7 @@ But you know that's a good example, though. Like that's a real problem.
 Actually, it is the there is the famous thing of the Kubrick note to projectionists for 2001 that which is still in some dispute as to what is the proper aspect ratio to watch some of these movies,
 
 [00:25:12] Will:  
-right? 2001?
+Right? 2001?
 
 [00:25:12] Adam:  
 Actually, I don’t remember.
@@ -707,7 +707,7 @@ It holds everything popular, and then it holds arrows to a lot of other stuff. B
 I have to imagine that big services like Netflix and Hulu and Amazon and Filmstruck and stuff like that are using search the search results of hey I searched for Bridge over the River Kwai and it's not on the service
 
 [00:26:16] Adam:  
-right
+Right
 
 [00:26:16] Will:  
 and like they look at that stuff as a really good indicator about what people want to watch. I think I mean I think that it is important to think about how these kind of ephemeral streaming services are impacting our archives. This is why I run a Plex server. Yeah, I have a machine that runs in my garage around the clock and has a couple thousand movies on it that I've ripped off of Blu-rays and DVDs because it's the stuff that I want to have available whether Amazon or Netflix or whatever has a deal with the places you know.
@@ -725,7 +725,7 @@ All yeah, that's going to be a weird world.
 Getting the disc now for a present is like. The new getting the socks for a present, like you know how like
 
 [00:27:11] Adam:  
-you have to understand. I'm of the age where actually I love socks.
+You have to understand. I'm of the age where actually I love socks.
 
 [00:27:14] Norm:  
 No, definitely that's what I'm saying.
@@ -740,7 +740,7 @@ It used to be the cool thing. I love getting socks. Like socks are so uncool, bu
 And I mean, the other thing about the streaming services that I love about getting discs is you get all the extra stuff,
 
 [00:27:25] Adam:  
-right?
+Right?
 
 [00:27:25] Will:  
 Like I've learned so much from listening to director's commentaries over the years,
@@ -776,7 +776,7 @@ It’s a weird world.
 Ownership is dead. You hear about the see that thread that guy who
 
 [00:28:09] Adam:  
-yeah, but it turns out it might have been a region coding. Issue that he was having.
+Yeah, but it turns out it might have been a region coding. Issue that he was having.
 
 [00:28:15] Norm:  
 Oh, this I did
@@ -791,7 +791,7 @@ The story is that someone was extremely frustrated with iTunes because they
 don't get me wrong. There are a million and a half reasons to be frustrated with the scourge on humanity that is iTunes, but
 
 [00:28:30] Norm:  
-no, and on Windows, on Mac, and but the service for buying, I'm for renting movies. Bought a quote unquote bought
+No, and on Windows, on Mac, and but the service for buying, I'm for renting movies. Bought a quote unquote bought
 
 [00:28:30] Adam:  
 bought a movie,
@@ -815,7 +815,7 @@ So here's a code for three rentals or something.
 Here's a 5.99 code for a free rental. However, it turns out, and this sounds very plausible,
 
 [00:28:56] Norm:  
-yeah,
+Yeah,
 
 [00:28:56] Adam:  
 that it might have been a region coding thing. He might have moved to a different region,
@@ -857,13 +857,13 @@ Everything's real easy on DVD these days. DVD is well and truly broken.
 The last time I tried to strip a Sony machine of its region coding,
 
 [00:29:33] Will:  
-you need some help. I can hook you up.
+You need some help. I can hook you up.
 
 [00:29:35] Norm:  
 I can point. The frustration springs out is the concept of ownership and what is it that you buy
 
 [00:29:39] Adam:  
-it does. It does.
+It does. It does.
 
 [00:29:40] Norm:  
 even when you buy the disc, you are buying the license to play that disc at home for personal home use.
@@ -884,7 +884,7 @@ There was an ad on TV for Qwest, Q W E S T. It was like a fiber network. It was 
 another company teaching people how to spell wrong,
 
 [00:30:07] Norm:  
-right?
+Right?
 
 [00:30:10] Will:  
 Like look, all the real words are used. Adam can't use them anymore.
@@ -893,7 +893,7 @@ Like look, all the real words are used. Adam can't use them anymore.
 You got to Google this on YouTube. It's maybe a 15 or 20 year old ad, and it's a commercial that stuck with me because it's a woman who walks up to into a motel,
 
 [00:30:13] Adam:  
-yeah,
+Yeah,
 
 [00:30:13] Norm:  
 and says, " Oh, what movies you have on? You know, what one things can I rent? You know, because you used to go to the front desk to get behind the counter, the VHSs or the DVDs. Yeah, and the guy, this lethargic guy behind, I go with every single movie ever made. Anytime you want to watch it, how is that possible? Qwest. And 20 years ago, I was like, whoa, this is this is the dream. And four or five years ago, we got we reached there. We have we reached that dream of every single movie we'd ever want, except because of licensing and well, legal problems. We have the nightmare version of that.
@@ -932,7 +932,7 @@ No, no. I'm just taking this. Is this is a? I'm contrasting Norm's great segues 
 I wouldn't ride the electric unicycle up to the top of Twin Peaks. I don't think
 
 [00:31:28] Adam:  
-it was awesome. I and I wasn't planning to go to the top of Twin Peaks. I just I set out from I was having a one of those bad days in the shop where things weren't working. My brain wasn't in the right place. I was like, you know what? I need a ride. And so I got on the Onewheel and I struck out. And I was up on 17th Street and I thought I'm going to go to the top of 17th Street. And I got to the top of 17th Street and I'd only used 30 percent of my power to get there. And I thought I think I've got enough to get all the way up to Twin Peaks. And I did.
+It was awesome. I and I wasn't planning to go to the top of Twin Peaks. I just I set out from I was having a one of those bad days in the shop where things weren't working. My brain wasn't in the right place. I was like, you know what? I need a ride. And so I got on the Onewheel and I struck out. And I was up on 17th Street and I thought I'm going to go to the top of 17th Street. And I got to the top of 17th Street and I'd only used 30 percent of my power to get there. And I thought I think I've got enough to get all the way up to Twin Peaks. And I did.
 
 [00:31:54] Norm:  
 Yeah, the and
@@ -971,7 +971,7 @@ because
 careful,
 
 [00:32:13] Will:  
-no, of course.
+No, of course.
 
 [00:32:16] Norm:  
 Regenerative braking is the great metaphor for achievement in our life. If you reach the top of the mountain, that's all you need. It's like Gattaca, just energy to get there. You don't need to save anything for the way back.
@@ -1016,7 +1016,7 @@ his videos, his very his take on puppeteering on Facebook and YouTube. Check out
 Really Largely self invented,
 
 [00:33:00] Norm:  
-yes, incredibly from the puppets he designs to the mechs, and we learn a lot about his process and his origins. I didn't realize that. For example, he used to be a stop motion animator.
+Yes, incredibly from the puppets he designs to the mechs, and we learn a lot about his process and his origins. I didn't realize that. For example, he used to be a stop motion animator.
 
 [00:33:10] Adam:  
 That totally makes sense. Yeah, truly amazing stuff from him, and a wonderful conversation was delightful to have him in here.

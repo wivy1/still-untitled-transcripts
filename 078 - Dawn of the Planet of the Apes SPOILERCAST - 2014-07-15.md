@@ -62,7 +62,7 @@ All I want to say is, it's Dick Tracy.
 Why can't you video conference? Why not? Why God?
 
 [00:00:58] Adam:  
-stupid phone can't video conference. Stupid watch.
+Stupid phone can't video conference. Stupid watch.
 
 [00:01:01] Norm:  
 Hey, only tells time.
@@ -107,7 +107,7 @@ That was a yeah
 Right. The algorithm, whether the
 
 [00:01:48] Will:  
-whether math
+Whether math
 
 [00:01:49] Adam:  
 Decision betrays a deep misunderstanding of what an algorithm is.
@@ -308,7 +308,7 @@ Just close your eyes and hold up a number of fingers.
 If I had to give a rating out of five,
 
 [00:06:50] Will:  
-give it out of 10.
+Give it out of 10.
 
 [00:06:50] Norm:  
 Out of 10.
@@ -404,13 +404,13 @@ Two. Well, not two in a row, but we'll have another one between this and the las
 So the premise of the first one is it's Ape Zero, right? So it's the rise of the planet of the, right,
 
 [00:07:38] Norm:  
-rise,
+Rise,
 
 [00:07:39] Will:  
-rise,
+Rise,
 
 [00:07:39] Adam:  
-rise of the planet of the apes is about the experimentation that leads to the hyper intelligent ape Caesar, whose caretaker is played by James Franco, and it is about how Caesar becomes hyperintelligent and other apes also because of a virus, the simian flu virus, which also happens to have the negative quality of wiping out 499 out of every 500 people on Earth.
+Rise of the planet of the apes is about the experimentation that leads to the hyper intelligent ape Caesar, whose caretaker is played by James Franco, and it is about how Caesar becomes hyperintelligent and other apes also because of a virus, the simian flu virus, which also happens to have the negative quality of wiping out 499 out of every 500 people on Earth.
 
 [00:07:39] Norm:  
 Yeah. Well,
@@ -437,7 +437,7 @@ Third, the third reboot.
 Well, second,
 
 [00:08:16] Norm:  
-second reboot, but the third iteration. Because the Tim Burton one.
+Second reboot, but the third iteration. Because the Tim Burton one.
 
 [00:08:19] Adam:  
 What about the Tim Roth Marky Mark one?
@@ -488,7 +488,7 @@ Yeah,
 So
 
 [00:09:54] Will:  
-phenomenally awful.
+Phenomenally awful.
 
 [00:09:55] Adam:  
 Okay,
@@ -500,7 +500,7 @@ But
 Marky Mark doesn't like to be called Marky Mark. Also,
 
 [00:09:58] Norm:  
-mentioning that movie because that, that was the last Planet of the Apes movie where they actually use makeup. You said Rick Baker, and it's they actually had, when they cast the actors, it's for their ability to portray like apes in costume.
+Mentioning that movie because that, that was the last Planet of the Apes movie where they actually use makeup. You said Rick Baker, and it's they actually had, when they cast the actors, it's for their ability to portray like apes in costume.
 
 [00:10:10] Will:  
 To Andy Serkis, but in real life,
@@ -566,7 +566,7 @@ And what they're going to tweak to it. But with the face stuff, because these mo
 Yeah.
 
 [00:11:24] Norm:  
-pointing at their faces,
+Pointing at their faces,
 
 [00:11:25] Adam:  
 Yeah.
@@ -671,7 +671,7 @@ Yeah.
 Which is the character from the
 
 [00:13:49] Adam:  
-lead ape,
+Lead ape,
 
 [00:13:49] Norm:  
 Right? And it's if you remember the original five Planet of the Apes movies, it was time travel. It was time paradox that brought it - about the Planet of the Apes.
@@ -977,7 +977,7 @@ Were you the Were the other press people wearing suits?
 Oh yes. When people oh they're wearing whatever their L A whatever their on camera.
 
 [00:20:47] Adam:  
-shirt and a blazer.
+Shirt and a blazer.
 
 [00:20:49] Will:  
 That's good. That's very casual, but up.
@@ -992,16 +992,16 @@ Yeah.
 60% Of it is reserved seating. Like, it's clear signs on the seats, and this is the best seats in the house. Reserved
 
 [00:21:06] Adam:  
-center
+Center
 
 [00:21:07] Norm:  
-center rows.
+Center rows.
 
 [00:21:08] Adam:  
 The fillet
 
 [00:21:08] Norm:  
-cut exactly. But because they can't get 800 people or pay for 800 people from production to watch the movie, I'm sure it would be nice if all the camera people who made the movie got to watch at the premiere. They have to fill the seats with the press people and also
+Cut exactly. But because they can't get 800 people or pay for 800 people from production to watch the movie, I'm sure it would be nice if all the camera people who made the movie got to watch at the premiere. They have to fill the seats with the press people and also
 
 [00:21:23] Will:  
 People who win the radio shows.
@@ -1052,7 +1052,7 @@ Yeah.
 All the actors and producers are still doing the red carpet
 
 [00:23:26] Adam:  
-quite late.
+Quite late.
 
 [00:23:27] Norm:  
 And then that's how you know where you want to sit. You want to sit like maybe two rows right behind. That's the eyesight to Gary Oldman. There goes Jason Clarke. And then there's a nice introduction. The CEO of 20th Century Fox.
@@ -1205,7 +1205,7 @@ So were you first three rows?
 I was the back three rows.
 
 [00:26:43] Will:  
-back three rows. Okay,
+Back three rows. Okay,
 
 [00:26:44] Norm:  
 And then the rest of the movie,
@@ -1274,7 +1274,7 @@ Oh, cool!
 It's one of the most impressive sets he has ever seen in his life. That Caesar's home with the long built
 
 [00:28:57] Norm:  
-full scale. They built
+Full scale. They built
 
 [00:28:58] Adam:  
 Wow full scale. The whole Ape Village was built full scale for all those shots, and they had actors moving among them, and they were placing them and everything. Yeah, it was very cool.
@@ -1283,7 +1283,7 @@ Wow full scale. The whole Ape Village was built full scale for all those shots, 
 Yeah, the CG was fantastic. Of course, the final shot of the movie is up close, like looking into the camera,
 
 [00:29:14] Adam:  
-looking, see, looking into Caesar's eyes.
+Looking, see, looking into Caesar's eyes.
 
 [00:29:16] Will:  
 So, is this
@@ -1310,7 +1310,7 @@ Yeah, okay,
 But this is where the ball starts rolling. Let's put it that way.
 
 [00:29:33] Will:  
-toward the human genocide.
+Toward the human genocide.
 
 [00:29:34] Adam:  
 But it's also you know what they've done is you could attempt you could have attempted. And sequels are totally guilty of this all the time. You could have attempted to cover too much material. It's actually quite impressive how small this whole movie takes place in the span of a week.
@@ -1373,13 +1373,13 @@ You talked about how movies should can be summed up. The theme of movies should 
 Yeah.
 
 [00:31:40] Norm:  
-throughout both on the ape side and the human side? Because you had the Jason Clarke and Gary Oldman
+Throughout both on the ape side and the human side? Because you had the Jason Clarke and Gary Oldman
 
 [00:31:44] Adam:  
 Yeah.
 
 [00:31:44] Norm:  
-character, and the and I rewatched the trailer because the movie it's actually before the movie is out right now. The trailer is a little misleading.
+Character, and the and I rewatched the trailer because the movie it's actually before the movie is out right now. The trailer is a little misleading.
 
 [00:31:52] Adam:  
 Oh, really?

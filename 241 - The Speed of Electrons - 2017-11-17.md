@@ -224,7 +224,7 @@ That is I, in my experience in the special effects industry, it goes back and fo
 Yeah, I mean,
 
 [00:12:53] Norm:  
-yeah,
+Yeah,
 
 [00:12:54] Will:  
 But it oh, go ahead, Norm.
@@ -260,7 +260,7 @@ Pits.
 Well, specifically with Justice League and speaking about aggregates obviously Rotten Tomatoes. Is the aggregate that most people go to look at reviews, and they did something different this year for Justice League. They held their page, they held their tomato meter score because they want to announce and unveil the score because it's so important now. I guess
 
 [00:15:29] Will:  
-oh boy
+Oh boy
 
 [00:15:29] Norm:  
 with like a web show they were debuting last night.
@@ -284,7 +284,7 @@ Blade Runner has an 87 percent and made not much money, sadly.
 Right,
 
 [00:16:14] Adam:  
-it's done okay internationally, which I'm pleased about. But I mean, the saddest thing for me about Blade Runner's ticket sales receipts, not matching its not Rotten Tomatoes score, is that means that no one's going to try and make that movie again, or it's going to be a long time before a studio takes that kind of gamble. And we need more weird, hard R, thinky science fiction. We're just better if we have you know more than just bubblegum science fiction.
+It's done okay internationally, which I'm pleased about. But I mean, the saddest thing for me about Blade Runner's ticket sales receipts, not matching its not Rotten Tomatoes score, is that means that no one's going to try and make that movie again, or it's going to be a long time before a studio takes that kind of gamble. And we need more weird, hard R, thinky science fiction. We're just better if we have you know more than just bubblegum science fiction.
 
 [00:16:41] Will:  
 They should have put the Incredible Hulk in it. That would have brought people to the seats.
@@ -296,7 +296,7 @@ How great was Thor Ragnarok? Have you guys seen it yet?
 I haven't seen it yet. I'm going today. I'm the worst. We'll talk about it next week. Can we talk about it next week? Okay,
 
 [00:16:54] Norm:  
-we'll talk about it next week. For sure.
+We'll talk about it next week. For sure.
 
 [00:16:55] Adam:  
 I also want to point out that I've been totally silent about this. But the New Mythbusters aired last night on the Science Channel, and I feel like it's incumbent upon me to mention that I met Brian and Jon at New York's Comic Con. That was the second time I met them. I met them on the set of The search for the new MythBusters, back when that first started, they're delightful guys, and I just I'm only bringing it up to say I wish that I haven't watched it yet. I plan to today, but I wish them every success, and I love reading the Twitter response. Seems to be very positive. They were working with a lot of my own MythBuster crew, and so it makes me very very my heart is full with the idea that those two guys get to host that show. I hope they get to host it for years and enjoy it as much as I did.
@@ -419,7 +419,7 @@ I just sent it to you, Norm, so we can post.
 Yeah, we'll definitely share that. Absolutely,
 
 [00:22:21] Adam:  
-absolutely.
+Absolutely.
 
 [00:22:22] Will:  
 I also saw before we before I know we have to go momentarily, but I saw that you posted the video of your tour of the Museum of Moving Picture, the Henson exhibition there.
@@ -464,7 +464,7 @@ Yeah, they're very simple.
 The puppets are disassembled but they are diagrams, and the apparatus that the puppeteers use, are often on display right next to the puppets. So, from the headbands to the monitors to the rigs, yeah,
 
 [00:26:22] Will:  
-cool,
+Cool,
 
 [00:26:22] Norm:  
 totally worth visiting. The other thing I want to give a shout out to that's on the site this week is our final video from Adam. Your visit to the Blade Runner set, where you were honorary stuntmen in the second biggest water tank in Europe. It's a it was truly astounding to see those waves crash into you.

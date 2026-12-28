@@ -131,7 +131,7 @@ Yeah. Yeah. Yeah. I don't know if that's the theater that Dave Chappelle perform
 Nice segue because Dave Chappelle is performing at the Moody tonight for a three or four night run. Yeah,
 
 [00:04:03] Norm:  
-wow, wow, yeah, yeah, that would have been great to see him. But those specials, got to tell you, amazing.
+Wow, wow, yeah, yeah, that would have been great to see him. But those specials, got to tell you, amazing.
 
 [00:04:03] Adam:  
 Really,
@@ -194,7 +194,7 @@ Yeah.
 and quite enjoyed it. But flew to New York and then Sarasota, Florida, small town, it's a friendly city. But found a barcade last night that I hung out at and
 
 [00:07:36] Will:  
-nice
+Nice
 
 [00:07:37] Norm:  
 had some beers and played some video games and then heading out today to attend a wedding. A lot of traveling going on. We had our team out to meet you, Adam, Joey, Ryan, Kristen, meet you last week when you were in New Orleans.
@@ -245,7 +245,7 @@ Yeah, I will. I will. I will find out. The ribs had like a. Almost a peppercorn 
 Is that do you guys when you do that meal? Do you kind of break down how the show went that night sometimes, or is it like family meal at a restaurant, or is it
 
 [00:11:37] Adam:  
-yeah no it's
+Yeah no it's
 
 [00:11:37] Will:  
 kind of get calories.
@@ -290,7 +290,7 @@ Did you ever read Station Eight? Have we talked about this on the podcast?
 No,
 
 [00:14:40] Norm:  
-no, what's that?
+No, what's that?
 
 [00:14:42] Will:  
 Station Eight is a book by I think Elizabeth Spears, and it's basically a super flu wipes out a massive percentage of the population, and then like the book devotes the prologue to that, and the rest of it is. 10 or 15 years later, kind of exploring what the world is like, and there's a lot of that. Like theatrical performer is is one of the traveling jobs, and these people go from little village to village and recreate plays and things like that from the before times.
@@ -308,7 +308,7 @@ got it. Okay, Station Eleven.
 Highly recommended. It's short. I'm really excited to see this because when we went to your first show, the one of the first ones that you did with Jamie after we started working with you a few years ago,
 
 [00:16:17] Adam:  
-yeah,
+Yeah,
 
 [00:16:17] Will:  
 I was blown away because it was not at all like I was expecting your kind of '90s style dry science show, and you guys definitely didn't do that. So I'm really excited to see what you've done with Michael and see how this new shows come together and how it's different.
@@ -440,7 +440,7 @@ Because didn't you go to Huntsville too?
 Well, I went to Huntsville a couple years ago. We didn't want to play Huntsville this time. And it was amazing. Kjell Lindgren, astronaut Kjell Lindgren, took me around in the morning. I visited the neutral buoyancy lab. I watched an astronaut climbing into one of the new Z two suits, where you enter through the backpack.
 
 [00:24:25] Will:  
-are these the skin ones or the hard shell ones?
+Are these the skin ones or the hard shell ones?
 
 [00:24:27] Adam:  
 The hard shell one. Well, it's not a totally hard shell. It looks very similar to our current EMU suit, except instead of putting on the pants and then sliding into the shirt, you actually open the backpack, and that is the single entry for the entire ship for the entire suit.
@@ -452,7 +452,7 @@ Oh, nice.
 So there's no disconnect between the pants don't come down and
 
 [00:24:47] Adam:  
-no.
+No.
 
 [00:24:48] Norm:  
 There's no ring there. Got it. Got it.
@@ -491,7 +491,7 @@ Oh man!
 So yeah, Adam, did you ask them because they have the VR simulator now? Do they still use the ISS the physical mock up for training, or do they still do that? Okay,
 
 [00:26:49] Adam:  
-okay. Yeah, it is a combination of all three, and the whole. I mean. There's all these limitations to every way in which they train the astronauts. For instance, the pool, the NBL, is not big enough to house the entire space station in its orientation. So the astronauts have to move from one part and then move to another and realize that it's not where it is in the pool. It's actually on the end of this other thing. So the VR is like this final linchpin that Kjell was telling me that helps you really put into your body the understanding of where you are, both on the inside of the station and on the outside of the station at any given moment. And literally, every last thing that's on the outside of the station, whether it's a broken handle or some little doodad, is in the model. So there is like there is nothing that isn't there. What they see in the model is what they're going to encounter when they're up there.
+Okay. Yeah, it is a combination of all three, and the whole. I mean. There's all these limitations to every way in which they train the astronauts. For instance, the pool, the NBL, is not big enough to house the entire space station in its orientation. So the astronauts have to move from one part and then move to another and realize that it's not where it is in the pool. It's actually on the end of this other thing. So the VR is like this final linchpin that Kjell was telling me that helps you really put into your body the understanding of where you are, both on the inside of the station and on the outside of the station at any given moment. And literally, every last thing that's on the outside of the station, whether it's a broken handle or some little doodad, is in the model. So there is like there is nothing that isn't there. What they see in the model is what they're going to encounter when they're up there.
 
 [00:27:46] Norm:  
 Something that I immediately felt when using it, and Jeremy and I think Will as well, is how small it felt inside that simulation of the ISS. How little space. The astronauts really have, because you see these photos, and the photos are all wide-angle camera lenses, and you have no sense of where things are related to each other. But you realize the bathroom is right above, like the cupola.
@@ -506,7 +506,7 @@ Wasn't that incredible?
 Mind bending. Oh my god! I cannot believe
 
 [00:28:27] Will:  
-you would know each other so well at the end of seven days or 14 days. They were there for two weeks sometimes.
+You would know each other so well at the end of seven days or 14 days. They were there for two weeks sometimes.
 
 [00:28:39] Adam:  
 I know. I know. I sat in one of the toilets
@@ -545,7 +545,7 @@ You are, and that's actually a beautiful segue to talking about the science marc
 That's right. So we just announced yesterday that Adam, you'll be. Taking part in the Science March, March for Science, in April 22 Earth Day,
 
 [00:30:50] Adam:  
-yeah,
+Yeah,
 
 [00:30:50] Norm:  
 and you'll be the keynote speaker in San Francisco.

@@ -176,7 +176,7 @@ It's what one of the protesters yells at Noam Chomsky in the movie, The Manufact
 [unclear: I don't think]
 
 [00:03:34] Adam:  
-terrific documentary.
+Terrific documentary.
 
 [00:03:35] Will:  
 That's not what I was thinking about. No, no, but I'm sure it is.
@@ -215,7 +215,7 @@ No, no. But also Blade Runner, that is apples and oranges because Blade Runner t
 Which Blade Runner?
 
 [00:04:51] Adam:  
-cultural commentary.
+Cultural commentary.
 
 [00:04:52] Will:  
 The one with the voiceover.
@@ -311,13 +311,13 @@ And that that's from the per that's from the perspective the direction was a fan
 Well in a dramatically different ending
 
 [00:09:54] Adam:  
-also it is a dramatically different ending
+Also it is a dramatically different ending
 
 [00:09:56] Will:  
 I think better
 
 [00:09:57] Adam:  
-look I. One of the things that I think often gets lost is that it's really the amount of material that happens in a full-length novel is a ton more than happens in your full-length movie.
+Look I. One of the things that I think often gets lost is that it's really the amount of material that happens in a full-length novel is a ton more than happens in your full-length movie.
 
 [00:10:11] Will:  
 Yeah,
@@ -446,7 +446,7 @@ I mean, some of the Chandler adaptations basically just took the character and d
 Yeah, and actually, and very specifically speaking of Chandler. I don't feel like his hero Philip Marlowe has truly been represented on film. Like
 
 [00:15:04] Norm:  
-only Elliot Gould that captures.
+Only Elliot Gould that captures.
 
 [00:15:06] Adam:  
 Actually, actually, I will tell you that Elliot Gould gets closer than almost anybody else.
@@ -755,7 +755,7 @@ And then you have a sad, hairy man.
 I mean,
 
 [00:24:00] Will:  
-dressed as a robot.
+Dressed as a robot.
 
 [00:24:00] Adam:  
 Really, it was a that part of the film was great. I, my supervisor of that film was a terrible, terrible supervisor, and it was not a fun job for any of the modeling crew. We were working under weird time constrictions, and it was a strange film.
@@ -830,7 +830,7 @@ And he's terrific.
 Yes,
 
 [00:25:28] Adam:  
-wasn't available for Silence of the Lambs, so I'm told.
+Wasn't available for Silence of the Lambs, so I'm told.
 
 [00:25:31] Will:  
 Oops. Yeah, the adaptations. What about comic adaptations? There's like

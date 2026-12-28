@@ -62,7 +62,7 @@ It was the first time, yeah.
 And she just came out. She was just. So excited she was beside, and it was a tough ticket to pull. So
 
 [00:03:56] Janet Varney:  
-yeah, yeah, well done.
+Yeah, yeah, well done.
 
 [00:03:57] Will:  
 She was very excited.
@@ -149,13 +149,13 @@ Yeah,
 it’s really gratifying.
 
 [00:08:57] Will:  
-it's like camp.
+It's like camp.
 
 [00:08:58] Adam:  
 Yeah,
 
 [00:08:58] Will:  
-right. It's like summer camp.
+Right. It's like summer camp.
 
 [00:09:00] Janet Varney:  
 Yeah, that's what I think. Fred Armisen said that, and boy, we have. He said that on the record in an interview, and we have just we trot that quote out
@@ -251,7 +251,7 @@ Just silence.
 Silence. The crowd. No, it was like he was like Michelle, and he paused for the briefest second, but the whole crowd was like Kermit,
 
 [00:11:46] Will:  
-yeah, Muppet level enthusiasm.
+Yeah, Muppet level enthusiasm.
 
 [00:11:46] Adam:  
 Exactly.
@@ -308,7 +308,7 @@ Yeah. And I started getting good amounts of sleep. I started meditating, and I t
 Uh-huh. Yeah. I don't. I worked for. I guess it was about six months for the Huffington Post. I well, I was there for his re-election, so I real that was a very intense six months because within that six months, were Hurricane Sandy, Sandy Hook,
 
 [00:13:40] Adam:  
-oh wow,
+Oh wow,
 
 [00:13:40] Janet Varney:  
 the debates, you know, the just all the caucusing, the re-election voting, staying late and reporting that he was there. I'm not a journalist, but they created this show, this whole network called HuffPost Live, which was this sort of conversation and reporting, and they brought some people. Yeah, this is a crazy like left turn is a weird veer off the side of the road for me, but they came to me because of I guess because of Dinner and a Movie weirdly, and then this podcast I do, and the fact that I have some semblance of intelligence somehow somewhere publicly, and said we were doing these. We want people that are hosting. We have somebody who's like hardcore Politico. We have a couple of those. We have somebody who's kind of coming from Good Morning America type world, and but we want people who are also sort of smart, but the people who read us, but aren't necessarily the people who would be sitting and reporting.
@@ -401,7 +401,7 @@ most said word on media
 and so on some level and I do I feel the same way. I'm more interested in connecting with and understanding this the way this all went down and really getting a sense of like oh these are all the reasons why this happened, much more so than just you know pooping on people who felt that way. I totally get that I live in a bubble and I totally get that there's a lot of rhetoric that went out about you know Hillary that seemed right and maybe I'm wrong and you know the people that believe that are right. I don't I guess I don't know. I wasn't there you know
 
 [00:19:17] Adam:  
-right.
+Right.
 
 [00:19:17] Janet Varney:  
 But ultimately it for me was like someone said Kim Kardashian was running for president. Like that was the connection I had to it. I was like I don't they're both. Moguls. They're both magnates. They both have this somehow have managed to capture the industry, the industry, their respective industries
@@ -428,7 +428,7 @@ crazy
 and like presenting that with the world of today where you can have a phone that updates you every time somebody says something every time somebody writes a story about a thing where you're just constantly inundated with what seems like awful awful too terrible too apocalyptic news it's figuring out how to manage that is is hard and I don't think there's anything wrong with just saying no I'm gonna be over here
 
 [00:21:48] Adam:  
-well and I want to I'm gonna be over here isn't I've got my head in the sand it is oh and because I've confronted this too. I have my zone that I'm in. I'm I have a mission. I want to normalize making. I want every kid in the world to be building shit because I love that. Yeah. And so that's the zone I'm going to concentrate on.
+Well and I want to I'm gonna be over here isn't I've got my head in the sand it is oh and because I've confronted this too. I have my zone that I'm in. I'm I have a mission. I want to normalize making. I want every kid in the world to be building shit because I love that. Yeah. And so that's the zone I'm going to concentrate on.
 
 [00:21:48] Janet Varney:  
 Absolutely.
@@ -515,7 +515,7 @@ Well, and we're in the zone where you know we keep seeing the headlines like, we
 Yeah,
 
 [00:25:13] Will:  
-yeah. It's.
+Yeah. It's.
 
 [00:25:15] Janet Varney:  
 Should be weird.
@@ -611,7 +611,7 @@ It's like going to the circus circus for the first time.
 Yeah,
 
 [00:28:27] Will:  
-yeah.
+Yeah.
 
 [00:28:27] Janet Varney:  
 It's weird when you feel out of place wearing winter clothes in the middle of winter. Yeah. But it but the hotel that I was staying. I mean, it does have that sort of like it's like not Vegas. It's like Laughlin, you know, where you're sort of like the hotel I was in had some sort of native People's theme to it, where
@@ -692,7 +692,7 @@ I've done that in Vegas before, but never had the whole like that's amazing.
 And the flip side of that is a comic con a few years ago. I've told the story in the podcast, but you haven't heard it. So
 
 [00:30:43] Janet Varney:  
-great.
+Great.
 
 [00:30:43] Adam:  
 Sorry, everyone. You're just gonna have to listen.
@@ -740,7 +740,7 @@ I'm here to fix the cable.
 Yeah, you gotta stay hopeful. I would love to. I mean,
 
 [00:31:45] Adam:  
-yeah,
+Yeah,
 
 [00:31:45] Janet Varney:  
 I mean, when opportunity knocks, exactly literally, I guess, or when Julia knocks, I'm not sure, but yeah, God, that would be cool. I would love to meet Jeff Bridges.
@@ -797,7 +797,7 @@ The Daft Punk album's great.
 Daft Punk album’s terrific.
 
 [00:32:42] Janet Varney:  
-great.
+Great.
 
 [00:32:43] Adam:  
 Michael Sheen remains an unclassifiable actor. Like he's like, I'm gonna go play a pantywaist or a werewolf, depending on the day.
@@ -965,7 +965,7 @@ I think it's a good sign. I think people who work as hard as Norm deserve to tak
 I couldn't agree more. So he'll be back in a couple of weeks, and I think we're going to try to do at least one more, a couple more before you head out. So
 
 [00:36:18] Adam:  
-yeah, we will.
+Yeah, we will.
 
 [00:36:18] Will:  
 Nice. Thank you guys for watching. See you guys next week.

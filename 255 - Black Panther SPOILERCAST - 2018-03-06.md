@@ -134,7 +134,7 @@ bringing in a lot more youthful and diverse crowd.
 That's good because I read some excerpts of Academy voters and their commentary on films,
 
 [00:03:30] Will:  
-yeah,
+Yeah,
 
 [00:03:30] Adam:  
 including things like, " Oh, I really liked Get Out, but when I was watching interviews and saw Jordan Peele pull the race card, I thought that was overdoing it."
@@ -233,7 +233,7 @@ Well, that the big lander, right? I think that was them that they bought it.
 Ah,
 
 [00:05:35] Will:  
-that's very cool. I'm very excited about that.
+That's very cool. I'm very excited about that.
 
 [00:05:37] Adam:  
 Yeah, no, that's really cool. And so it was like we got to the end of the commercial, and someone who did not realize that my wife and I were having that discussion was like, " Wow, that was really worth watching."
@@ -380,13 +380,13 @@ Yeah, I still had not seen the majority of them, but I've seen enough of the mov
 and then he went up and thanked. Everyone he's worked with,
 
 [00:09:09] Adam:  
-yeah, no, he's an amazing guy. I heard this about Blade Runner and other films. He does not have a second unit.
+Yeah, no, he's an amazing guy. I heard this about Blade Runner and other films. He does not have a second unit.
 
 [00:09:18] Norm:  
 All him.
 
 [00:09:19] Adam:  
-he is there for every camera shot. He doesn't delegate that.
+He is there for every camera shot. He doesn't delegate that.
 
 [00:09:23] Will:  
 So typically, a second unit does like exterior shots and stuff without the kind of main actors.
@@ -455,7 +455,7 @@ Have some announcements to make. I'll have some announcements to make later on t
 What'd you think? Was it good or you know,
 
 [00:11:55] Adam:  
-yeah, unbelievable? I love this shit out of it. What's that?
+Yeah, unbelievable? I love this shit out of it. What's that?
 
 [00:11:59] Norm:  
 You had gone into it relatively cold.
@@ -554,7 +554,7 @@ God, I hope not. I loved the range of costumes. I loved the range of iconography
 And to give you a glimpse into that depth while not feeling superficial and to show that there is more there,
 
 [00:15:58] Adam:  
-yeah.
+Yeah.
 
 [00:15:58] Norm:  
 That I mean, explicitly say it. That is difficult.
@@ -605,10 +605,10 @@ I mean, the film also has a juggle between this very entertaining popcorn film a
 It doesn't make it subtext. It makes it directly text, and it feels honest and right. And
 
 [00:17:48] Norm:  
-yeah,
+Yeah,
 
 [00:17:48] Adam:  
-yeah.
+Yeah.
 
 [00:17:48] Norm:  
 I mean, opens up in Oakland, and then when they jump back to that flashback, and you realize it is Michael B. Jordan's character Killmonger looking up at the ship and running up into the apartment building. That is powerful.
@@ -632,7 +632,7 @@ Oh,
 and the kid walks up to him, and says, " Who are you?" And when they reveal themselves, not only to the world but to the kids there,
 
 [00:18:19] Will:  
-yeah.
+Yeah.
 
 [00:18:19] Norm:  
 And it's the complete opposite of what his father did, which was to hide and shroud in secrecy.
@@ -677,7 +677,7 @@ I mean, it seems like they're doing that more because Thor was kind of the same 
 Ragnarok was like a
 
 [00:19:08] Will:  
-yeah,
+Yeah,
 
 [00:19:09] Adam:  
 a deeply New Zealand film and its sense of humor and play and folly. I mean, you know, this is a movie with a bunch of jokes that don't feel at all like Hollywood style jokes, and yet they totally scan and work.
@@ -731,7 +731,7 @@ Yeah. That's That is, that's not what I would have pictured Andy Serkis looking 
 Oh,
 
 [00:21:21] Adam:  
-you didn't realize? I've seen dozens of movies with Andy Serkis actually present in them.
+You didn't realize? I've seen dozens of movies with Andy Serkis actually present in them.
 
 [00:21:27] Will:  
 So I realize that now, but also I didn't have any idea that that was Andy Serkis. He showed up first in what Civil War or something,
@@ -788,7 +788,7 @@ Oh yeah,
 like I was like, oh wow, they wow, wow, yeah,
 
 [00:22:42] Will:  
-yeah,
+Yeah,
 
 [00:22:43] Adam:  
 that's great.
@@ -803,10 +803,10 @@ Also, Going back to the Academy Awards, I want to now see a movie with Gal Gadot
 Yeah,
 
 [00:22:55] Adam:  
-yeah, yeah. We were talking about the extreme beauty of a bunch of the. I mean, that's
+Yeah, yeah. We were talking about the extreme beauty of a bunch of the. I mean, that's
 
 [00:23:03] Will:  
-really. I mean,
+Really. I mean,
 
 [00:23:04] Norm:  
 Hollywood. We'll find a way.
@@ -833,7 +833,7 @@ same thing.
 Yeah, right, right, right,
 
 [00:23:24] Norm:  
-yeah, this year.
+Yeah, this year.
 
 [00:23:26] Will:  
 Yeah, so, you know, this is completely off topic. I want to shout out. I finally watched Justice League, which is not a good movie in a lot of really important ways, but it was fun.
@@ -845,7 +845,7 @@ Okay,
 the score on Justice League that Danny Elfman did,
 
 [00:23:38] Adam:  
-yeah,
+Yeah,
 
 [00:23:38] Will:  
 is exceptional.
@@ -938,10 +938,10 @@ And that's the thing with like prop replicas like these because they're high end
 Look, I mean, and the simplest logical case to make for how hard it is is that master replicas repeatedly had access. To original props and still managed to regularly piss off their fans for getting large details wrong, and by wrong I mean they might have had one detail from one movie on a prop that was in the wrong movie of the franchise, because that happens when you go into the archives. Often the people managing these archives don't know as much as your base level obsessed fan like me or you,
 
 [00:26:38] Norm:  
-right? And as a licensee, the people who have who pay money to get the rights to make these replicas, they don't always get every all the access because the licensor doesn't care. They got the money and they'll sign off on something and they have you know those words you know authentic like a certificate of authenticity, but that may not be enough. So I love the idea that you're taking something that you've paid several hundred dollars for and then basically taking it apart,
+Right? And as a licensee, the people who have who pay money to get the rights to make these replicas, they don't always get every all the access because the licensor doesn't care. They got the money and they'll sign off on something and they have you know those words you know authentic like a certificate of authenticity, but that may not be enough. So I love the idea that you're taking something that you've paid several hundred dollars for and then basically taking it apart,
 
 [00:27:02] Adam:  
-yep,
+Yep,
 
 [00:27:02] Norm:  
 and rebuilding it.

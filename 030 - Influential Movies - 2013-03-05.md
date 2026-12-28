@@ -584,10 +584,10 @@ Yeah.
 But from a visual standpoint, it's gorgeous, and the world they create is actually way up there in terms of
 
 [00:18:30] Norm:  
-grimy, non-earth,
+Grimy, non-earth,
 
 [00:18:31] Will:  
-non-modern. And the production design between Australia and the UK, like it's there's. You never look at that, and you never don't know where they are. It's like they did a really great job with that stuff, but
+Non-modern. And the production design between Australia and the UK, like it's there's. You never look at that, and you never don't know where they are. It's like they did a really great job with that stuff, but
 
 [00:18:42] Adam:  
 Done
@@ -644,10 +644,10 @@ Oh, he cribbed that from everybody, right?
 They cribbed it from everybody, mostly from Matthew Barney. Mostly, I can't remember if I should call him a sculptor or a video artist because he's a film. He's a filmmaker. He's an art filmmaker whose films play in museums. The Cremaster series, they are. Opaque. They are often quite anti audience, anti narrative. They are weird, and they make you feel funny, and they're
 
 [00:20:17] Will:  
-uncomfortable,
+Uncomfortable,
 
 [00:20:18] Adam:  
-uncomfortable, and beautiful, and you know they're all of these things. And they practically lifted, just shot for shot, all this stuff from Matthew Barney and the Brothers Quay.
+Uncomfortable, and beautiful, and you know they're all of these things. And they practically lifted, just shot for shot, all this stuff from Matthew Barney and the Brothers Quay.
 
 [00:20:31] Unknown speaker:  
 Yeah.

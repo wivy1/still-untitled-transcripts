@@ -26,7 +26,7 @@ Welcome back, guys.
 Yes, I mean, I guess for regular listeners,
 
 [00:00:15] Will:  
-nothing's changed.
+Nothing's changed.
 
 [00:00:16] Adam:  
 Nothing's changed. It's just another week. But I have been gone into the other side of the world, the far side of the world, for the last 31 days.
@@ -155,7 +155,7 @@ Savages.
 But boy, they're unique all over the place. It's quite fascinating.
 
 [00:03:04] Will:  
-When you sent the trucks, this is a weird question. But when you said that, like one of the things that always blew me away in Australia is they do three and four deep tractor trailers through like the central part of the country, right? And I just I like that is a. I mean, I know that it's a big. Then there's lots of empty, and there's not much traffic. I assume, but an 18 wheeler with four trailers on it seems just reckless and wild and out of control.
+When you sent the trucks, this is a weird question. But when you said that, like one of the things that always blew me away in Australia is they do three and four deep tractor trailers through like the central part of the country, right? And I just I like that is a - I mean, I know that it's a big. Then there's lots of empty, and there's not much traffic. I assume, but an 18 wheeler with four trailers on it seems just reckless and wild and out of control.
 
 [00:03:26] Adam:  
 Except that there's almost nobody on those roads, from what I understand, and the distance between gas stations is so great that passenger cars pretty much don't make the trip because you have to bring extra fuel.
@@ -263,7 +263,7 @@ I don't think it's a lack of sense of pride, but perhaps just a different way of
 Or maybe just a resistance to cheap cheap
 
 [00:07:41] Adam:  
-audience pandering.
+Audience pandering.
 
 [00:07:42] Will:  
 Yeah.
@@ -356,7 +356,7 @@ laser etched into stainless steel.
 So we were on a flight this morning from. My wife and I were on a flight with our daughter this morning from Portland, and saw a friend on the plane who was like, " Hey, I'm going to tell you something that's going to really destroy your world." He was like, " One day she's going to get on a plane without you." Oh man, you are a bad person. So what did you tell them before? Is this the first time they've flown inter- I mean, I know they've flown unsupervised before. Oh, first time they flew
 
 [00:09:51] Adam:  
-internationally alone, but they have flown by themselves many, many, many times.
+Internationally alone, but they have flown by themselves many, many, many times.
 
 [00:09:51] Will:  
 Okay.
@@ -374,7 +374,7 @@ When did I start flying them alone? I think the first time they flew by themselv
 and was
 
 [00:10:13] Adam:  
-might have been nine.
+Might have been nine.
 
 [00:10:14] Will:  
 Both together.
@@ -485,7 +485,7 @@ Chicago, or LAX.
 Yeah.
 
 [00:12:47] Adam:  
-transferring between airlines and LAX. If you're not on the same airline, dude, that's that can be a while.
+Transferring between airlines and LAX. If you're not on the same airline, dude, that's that can be a while.
 
 [00:12:55] Will:  
 I went to Heathrow.
@@ -623,10 +623,10 @@ Yeah.
 So we both, as passengers, were like
 
 [00:16:44] Norm:  
-gnashing
+Gnashing
 
 [00:16:45] Adam:  
-our teeth and freaking out. There was a lot of that, and then the second hike we did was in Auckland. We took the ferry over to Waiheke Island, which is a beautiful, beautiful. Island about a 30-minute ferry ride and with a gorgeous hike. We set a bunch of gorgeous hikes. It's a really big island. We only got this one like four-mile loop done. But we were, how does this work? We were three quarters of the way done with the loop, and we were thinking, well, we can go to the town, which will be another hour and a half before we get back to the ferry, or we could just head back overland. And Lincoln head back overland, and it's one hour back to the ferry. And then Julia looks at her watch and she says, " When will the ferry get here?" And I said, " It leaves in exactly 31 minutes." And she's like, " I think we can make it." I'm like, " Back to the ferry, so we get back early." And she's like, " Come on, let's." And by the time we decided, it was 28 minutes.
+Our teeth and freaking out. There was a lot of that, and then the second hike we did was in Auckland. We took the ferry over to Waiheke Island, which is a beautiful, beautiful. Island about a 30-minute ferry ride and with a gorgeous hike. We set a bunch of gorgeous hikes. It's a really big island. We only got this one like four-mile loop done. But we were, how does this work? We were three quarters of the way done with the loop, and we were thinking, well, we can go to the town, which will be another hour and a half before we get back to the ferry, or we could just head back overland. And Lincoln head back overland, and it's one hour back to the ferry. And then Julia looks at her watch and she says, " When will the ferry get here?" And I said, " It leaves in exactly 31 minutes." And she's like, " I think we can make it." I'm like, " Back to the ferry, so we get back early." And she's like, " Come on, let's." And by the time we decided, it was 28 minutes.
 
 [00:17:44] Will:  
 So you made a one-hour walk in 28 minutes.
@@ -635,10 +635,10 @@ So you made a one-hour walk in 28 minutes.
 We ran. It was such a thing. So it was a thing where we like cross-country cresting over a hill, where we see the ferry coming into the harbor, and we're
 
 [00:17:56] Norm:  
-running
+Running
 
 [00:17:57] Adam:  
-along the path.
+Along the path.
 
 [00:17:58] Norm:  
 That's some amazing race. Yeah.
@@ -686,7 +686,7 @@ That’s right.
 Very strange group.
 
 [00:18:30] Norm:  
-reality show.
+Reality show.
 
 [00:18:31] Adam:  
 All very, very intelligent, super smart people. Just not a group I ever expected myself to find. It's like chatting within a green room for an hour and a half.
@@ -728,7 +728,7 @@ Can you describe that for us?
 Yeah, yeah. What's the entrance? Yeah, well, you're driving down the road. Is it grand
 
 [00:20:13] Adam:  
-building? It's actually a host of buildings over in this part of Wellington, and I can't remember the name of the area of Wellington that it's in. And I know there's a bunch of Kiwis yelling at the podcast right now.
+Building? It's actually a host of buildings over in this part of Wellington, and I can't remember the name of the area of Wellington that it's in. And I know there's a bunch of Kiwis yelling at the podcast right now.
 
 [00:20:25] Will:  
 That’s what podcasts are for, is getting the radio in your car.
@@ -776,13 +776,13 @@ But I also but yeah. We also then Peter Jackson joined us.
 What? It makes a lot of sense because the third Hobbit movie is still coming out, so this is interesting.
 
 [00:22:15] Adam:  
-He turns out to be a. He turns out to be very similar to Guillermo and I in his prop collecting habits, and we went to one of his caves and spent
+He turns out to be very similar to Guillermo and I in his prop collecting habits, and we went to one of his caves and spent
 
 [00:22:24] Norm:  
 One of his caves
 
 [00:22:26] Adam:  
-spent a couple, about two and a half hours geeking out over all sorts of props and objects and things. He has an unfathomable collection of amazing stuff.
+Spent a couple, about two and a half hours geeking out over all sorts of props and objects and things. He has an unfathomable collection of amazing stuff.
 
 [00:22:36] Will:  
 Oh my god.
@@ -983,7 +983,7 @@ On the radio,
 On the radio,
 
 [00:31:09] Adam:  
-stayed in our house with the dogs for a couple of weeks.
+Stayed in our house with the dogs for a couple of weeks.
 
 [00:31:11] Norm:  
 House sit.
@@ -992,7 +992,7 @@ House sit.
 We call her special lady friend on the other side.
 
 [00:31:14] Adam:  
-special lady friend, and it's awesome having Norm stay at your house. By the way, because he takes. Awesome pictures of your dogs in your house.
+Special lady friend, and it's awesome having Norm stay at your house. By the way, because he takes. Awesome pictures of your dogs in your house.
 
 [00:31:24] Norm:  
 I don't have dogs of my own. Well, time to take more photos.
@@ -1061,7 +1061,7 @@ This is Cafe Hanoi.
 Okay.
 
 [00:33:20] Adam:  
-phenomenal Vietnamese food, like. I think out of 31 days, we had five meals that weren't Asian food. The thing is, Asia is a three-hour flight,
+Phenomenal Vietnamese food, like. I think out of 31 days, we had five meals that weren't Asian food. The thing is, Asia is a three-hour flight,
 
 [00:33:31] Will:  
 Right.
@@ -1079,7 +1079,7 @@ Right? It is
 Or Hawaii, I guess.
 
 [00:33:37] Adam:  
-everyone goes all the time, and the food, the Asian food, is just of an order we just don't get here. Things were just unique and different. We discovered this. We discovered we had this dish we hadn't had before. It's Vietnamese called banh xeo, which is like a it's like a pancake, a battered pancake with pork and shrimp and cabbage, and fantastic, really, really delicious. We came home. We made it.
+Everyone goes all the time, and the food, the Asian food, is just of an order we just don't get here. Things were just unique and different. We discovered this. We discovered we had this dish we hadn't had before. It's Vietnamese called banh xeo, which is like a it's like a pancake, a battered pancake with pork and shrimp and cabbage, and fantastic, really, really delicious. We came home. We made it.
 
 [00:34:10] Will:  
 Oh, really?
@@ -1145,7 +1145,7 @@ We did a bunch of that. We did a bunch of that.
 Did you make a list of all the restaurants? I know you got business cards.
 
 [00:36:03] Adam:  
-Julia has a. I think Julia has a more comprehensive list. I will. Yeah, I have some photos of a couple of places we ate that were particularly notable.
+Julia has a - I think Julia has a more comprehensive list. I will. Yeah, I have some photos of a couple of places we ate that were particularly notable.
 
 [00:36:11] Will:  
 You know what I've started doing over the last few years is is I add. It only works if there's Yelp. But I add, I just bookmark stuff in Yelp that's good.
@@ -1307,7 +1307,7 @@ And that's great. I listened to American Gods,
 American Gods
 
 [00:40:36] Adam:  
-full cast recording.
+Full cast recording.
 
 [00:40:38] Will:  
 Yeah, and that's everybody should read American Gods. You American Gods is $0.99 on Kindle pretty much all the time now on Amazon. Get it, just go get it and read it if you know. But we should do it.

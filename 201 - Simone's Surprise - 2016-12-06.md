@@ -191,7 +191,7 @@ Oh, yeah.
 [unclear: asked Jerry Seinfeld / asked Jerry Seinfeld… asked Jerry Seinfeld], " How do you write a joke?" And he had this lovely thing he said, which was, " Well, when I go to the pool, he says I like to hold my breath and stand under water as long as possible. It's like my favorite thing to do." And he says, " When I write a joke, I do the opposite. I I take the punchline and I want to keep it up in the air as long as possible." And this is to illustrate this even further. In the beginning days of my friendship with Bill Prady, who's one of the co-creator of Big Bang Theory, and Steve Molaro over there, who's now the showrunner, I was hanging out on set, and Bill Prady was complaining to me that we had done an episode about ninjas. He's like, " There are 
 
 [00:05:13] Will:  
-no ninjas." You had done an episode
+No ninjas." You had done an episode
 
 [00:05:36] Adam:  
 about ninjas. [unclear: Yeah / Okay]. He said, " You guys did an episode about ninjas. There are no ninjas. The ninja line was broken in the 18th century. It's ludicrous for you to do. It's like doing an episode about Minutemen."
@@ -203,7 +203,7 @@ Okay.
 And I was like, " Oh, all right." And then one of his writers was like, " Well, Bill, you're a Minuteman, aren't you?" And he says, " Well, yes, I am." And they started doing this mock interview, right? Impromptu improvisation in the writers room of Big Bang, where he's like, you know, as he described him, he's like, " Well, you know, I've I've got the I've got all the gear in my Passat, and if I get the alarm, I can, you know, and on and on and on and on and on and on. After like five full minutes, the writer goes, 'So, um, you know, if you get the alarm, how long does it? take you to get going. And Bill’s like about eight or nine minutes. Right, and I'm laughing hysterically. And a few months later, we're at Comic Con having dinner, and I said, " How how did your writer and you both know? Because clearly, your
 
 [00:06:31] Will:  
-yes, and
+Yes, and
 
 [00:06:32] Adam:  
 what's that? Well, but even more than that, I said, 'How do you both know where the joke was going?'" And he said, " Any comedy writer worth his salt understands the punchline right off the premises instantly. The goal is take as long as you can to get there without wasting anybody's time.
@@ -278,7 +278,7 @@ The balls to the wall is so an elevator when it's going down has a little parall
 [unclear: But / But I love balls / But I love balls to the wall].
 
 [00:08:06] Adam:  
-and I believe balls to the wall is the same thing. [unclear: Well, the problem / I just picture it].
+And I believe balls to the wall is the same thing. [unclear: Well, the problem / I just picture it].
 
 [00:08:33] Will:  
 Yeah, like I've been doing that wrong all this time. Who knew? My poor wife.
@@ -311,7 +311,7 @@ Were you like following him down the mission one day or something?
 No, that too. But okay. But so prior to coming to Tested and actually starting like the whole Queen of Shitty Robot stuff, I was obviously a huge MythBusters fan, as anyone. I actually got a Facebook memory a couple of weeks ago where it was six years ago, and I was like, if I could only have one wish, it would be to become a MythBuster. Hey,
 
 [00:09:24] Will:  
-nice job.
+Nice job.
 
 [00:09:24] Simone:  
 And I almost started crying because my friend Tobias and I walked down the street here in the Mission, and we passed you, and I didn't see you. And he was like, Simone, did you see who that was? And I was like, What? What who? It was like, One of the MythBusters guys. And I was like, Which one? Which one? He's like, I don't know, [unclear: one of them / Wasn’t one of them] And I was like, [unclear: Was it Adam / Was it Adam? Was it Adam] I got so upset, but I did. Yeah, so I was a huge. Huge fan girl, and I applied to be a volunteer on the show three times, and that was one of the things that I was excited about moving to the Bay Area. That I was going to be on MythBusters.
@@ -581,7 +581,7 @@ Like we were like, I don't remember what we talked about, but I remember like we
 Or she's a good friend of hers in the East Bay. Yeah,
 
 [00:15:47] Will:  
-yeah, and we were just kind of just chatting, waiting for some stills to blow up. Yeah, which was
+Yeah, and we were just kind of just chatting, waiting for some stills to blow up. Yeah, which was
 
 [00:15:52] Simone:  
 sounds
@@ -695,7 +695,7 @@ You laugh,
 but if you're here for five or six years,
 
 [00:17:30] Simone:  
-gosh,
+Gosh,
 
 [00:17:30] Will:  
 you're gonna wake up one morning. Because I grew up in the mountains of Tennessee, where it actually like it's not Scandinavia cold, but it gets snowy and
@@ -746,7 +746,7 @@ Yeah. Thanks.
 So, but we had them on freshwater lakes, and it never got cold enough to freeze the water. But you did have to winterize the boat and get all the like water out of the engine block and stuff like that, [unclear: or else / Right. Or else] it would presumably crack if the power went off. [unclear: Yeah. Yeah / Yeah. Right. Yeah],
 
 [00:18:35] Simone:  
-there are a lot of issues around that. I mean, especially because I always, I mean, it freezes in, which is actually actually really nice because then it stops rocking and it's just like still.
+There are a lot of issues around that. I mean, especially because I always, I mean, it freezes in, which is actually actually really nice because then it stops rocking and it's just like still.
 
 [00:18:42] Adam:  
 I like the rocking, but you were describing to us in one of our early phone calls back at the beginning of our association. You were saying we're frozen in right now, and if you think it's quiet, you said we're hearing these cracks in the ice moving across the river that are making the whole boat
@@ -770,7 +770,7 @@ It’s happened.
 No, if you ever so, if you ever meet Jamie,
 
 [00:19:31] Simone:  
-yeah,
+Yeah,
 
 [00:19:32] Adam:  
 and you will again at some point, I suspect. You should talk to him about living on a boat because he lived on a sailboat for seven years.
@@ -806,7 +806,7 @@ They had an epic drought this summer, [unclear: which / Yeah, which] has been fo
 As in your parents or remote family? 
 
 [00:20:28] Will:  
-my parents are still holding on to the childhood home, but have bought a kind of more suitable retirement place a little bit further north because that's what apparently everybody does is move south when they move north when they retire. They so they're all fine. That all that's good. The bad stuff that's happened has been in North Carolina and kind of southeastern Tennessee near Great Smoky Mountains National Park. And earlier this week, they had just they had 80 mile an hour winds. They had what looked like a firestorm from what I was able to see through Gatlinburg and Pigeon Forge.
+My parents are still holding on to the childhood home, but have bought a kind of more suitable retirement place a little bit further north because that's what apparently everybody does is move south when they move north when they retire. They so they're all fine. That all that's good. The bad stuff that's happened has been in North Carolina and kind of southeastern Tennessee near Great Smoky Mountains National Park. And earlier this week, they had just they had 80 mile an hour winds. They had what looked like a firestorm from what I was able to see through Gatlinburg and Pigeon Forge.
 
 [00:21:07] Simone:  
 What does firestorm entail?
@@ -893,7 +893,7 @@ I'm excited. I'm participating in the Reddit Secret Santa.
 Ooh,
 
 [00:23:14] Simone:  
-yeah,
+Yeah,
 
 [00:23:14] Will:  
 [unclear: and I got / Oh], You’re a good draw.
@@ -1061,7 +1061,7 @@ So we have stretch goals.
 Yeah,
 
 [00:27:15] Will:  
-yeah.
+Yeah.
 
 [00:27:15] Simone:  
 Ooh,
@@ -1100,7 +1100,7 @@ Mid early 2000s reference.
 Yeah,
 
 [00:27:33] Simone:  
-it's Friday morning.
+It's Friday morning.
 
 [00:27:36] Will:  
 It's pretty early. We only have one coffee so far.
@@ -1130,7 +1130,7 @@ It's gonna go great. So it's
 gonna go great. Yeah,
 
 [00:28:26] Simone:  
-yeah.
+Yeah.
 
 [00:28:26] Will:  
 Well, thank you.
@@ -1241,7 +1241,7 @@ I was like 16, and my whole family was like, " We can't look at you. "
 Just can't even. Was do you do like cattywampus? Yeah,
 
 [00:31:12] Adam:  
-no, [unclear: I look like Quasimodo. My hair / I look like Quasimodo. I look like you’re / I put a cloth of Moda on it. It’s terrible. It’s] melting off my face.
+No, [unclear: I look like Quasimodo. My hair / I look like Quasimodo. I look like you’re / I put a cloth of Moda on it. It’s terrible. It’s] melting off my face.
 
 [00:31:16] Will:  
 What's going on in Toronto and Washington? Anything you can talk about?
@@ -1262,7 +1262,7 @@ in the LACMA was unbelievable.
 That exhibition was so beautiful. We you weren't here last week when we talked about it, but
 
 [00:32:06] Will:  
-oh, I'm sorry.
+Oh, I'm sorry.
 
 [00:32:07] Adam:  
 No, it was really, really thrilling and beautiful. And there’s a great book from it.
@@ -1277,7 +1277,7 @@ it was not what I expected. I didn't realize how much of it would be on the insp
 It’s stuff from his house,
 
 [00:32:23] Adam:  
-right? Yeah, the designers that he loves, and then I said this last week, but the LACMA brought pieces out of its permanent collection that augmented and helped deepen the commentary. Just [unclear: a great look / to look / a great. Really cool]. LACMA is an amazing place. I went there twice in two days and was not remotely bored. It's a fantastic museum.
+Right? Yeah, the designers that he loves, and then I said this last week, but the LACMA brought pieces out of its permanent collection that augmented and helped deepen the commentary. Just [unclear: a great look / to look / a great. Really cool]. LACMA is an amazing place. I went there twice in two days and was not remotely bored. It's a fantastic museum.
 
 [00:32:44] Will:  
 I've never like gone in there and come out and be like, well, that was a waste of time.
@@ -1400,7 +1400,7 @@ The Roots, right?
 I wish I did. Holy shit! I can't believe we talked about the Hamilton mixtape, which came out in the morning we recorded this,
 
 [00:34:38] Adam:  
-dude. Dude. [unclear: Yeah / Yeah. Yeah], we'll talk about this next week. Hamilton mixtape, go get it!
+Dude. Dude. [unclear: Yeah / Yeah. Yeah], we'll talk about this next week. Hamilton mixtape, go get it!
 
 [00:34:43] Will:  
 Oh my god.

@@ -338,7 +338,7 @@ Yeah, I think a Peltier with just normal like that small gauge refrigerator tubi
 Yeah,
 
 [00:11:23] Will:  
-hooked up to one of your cool shirts. And I think then what we can do is put a thermocouple inside the loop to measure the temperature of the liquid.
+Hooked up to one of your cool shirts. And I think then what we can do is put a thermocouple inside the loop to measure the temperature of the liquid.
 
 [00:11:23] Adam:  
 Okay.
@@ -563,7 +563,7 @@ I brought it all back around.
 It's a good wrap around. Any final Comic Con thoughts before we close this? The last time we'll talk about Comic Con for at least another like 10 months.
 
 [00:21:01] Adam:  
-10 months. I will say that the. I love the culture of Comic Con. I learn, I get credit in the press for being sort of like. There's a lot of articles that are like, Adam Savage is the ultimate Comic Con cosplayer. It's so not the case. I am still a dilettante when it comes to a lot of this stuff.
+10 months. I will say that the - I love the culture of Comic Con. I learn, I get credit in the press for being sort of like. There's a lot of articles that are like, Adam Savage is the ultimate Comic Con cosplayer. It's so not the case. I am still a dilettante when it comes to a lot of this stuff.
 
 [00:21:22] Will:  
 There are people, just to be clear, who go out in costume and go to the con. Yeah, you hit the floor for half an hour.
@@ -668,7 +668,7 @@ Hashtag this hashtag that.
 Yeah.
 
 [00:25:06] Norm:  
-tchotchkes and -
+Tchotchkes and -
 
 [00:25:30] Adam:  
 It's. I mean, it's still there's still a huge amount of saturation marketing, but I think the culture felt a little bit the overall Comic Con felt a little bit less. We are marketing at you, and a little more like this is our thing.
@@ -803,13 +803,13 @@ I'm just I was asking what it is. I don't know.
 Oh, it's the it's a silicone Bryan Cranston mask that is hyper realistic. They -
 
 [00:28:37] Will:  
-cast -
+Cast -
 
 [00:28:37] Adam:  
 insanely. No, it's a sculpt, but it's a
 
 [00:28:37] Norm:  
-beautiful sculpt. A little bit larger than his head, but it was of Breaking Bad. Bryan Cranston.
+Beautiful sculpt. A little bit larger than his head, but it was of Breaking Bad. Bryan Cranston.
 
 [00:28:51] Will:  
 Okay.
@@ -899,7 +899,7 @@ Oh. Oh,
 Oh, yeah.
 
 [00:29:56] Will:  
-poor short round. Yeah, it was a good show.
+Poor short round. Yeah, it was a good show.
 
 [00:30:01] Adam:  
 On that note, yeah, Comic Con. What an extravaganza!
@@ -908,7 +908,7 @@ On that note, yeah, Comic Con. What an extravaganza!
 We’ll be back next year. I guess.
 
 [00:30:05] Adam:  
-We’ll be back next week talking about some regular old costumes. I do have a. I think shortly we'll talk about another. The longest unfinished project on my bench is being finished this week.
+We’ll be back next week talking about some regular old costumes. I do have a - I think shortly we'll talk about another. The longest unfinished project on my bench is being finished this week.
 
 [00:30:17] Norm:  
 Oh my goodness!

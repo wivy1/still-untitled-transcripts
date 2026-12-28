@@ -305,7 +305,7 @@ Yeah, it was thrilling. It was absolutely an amazing, like I said, fantasy camp 
 Well, it's like in the end of
 
 [00:11:12] Adam:  
-everyone in the building, even the whole orchestra was like, we can't believe we're playing this.
+Everyone in the building, even the whole orchestra was like, we can't believe we're playing this.
 
 [00:11:15] Will:  
 How long? Like how this is a multi-day process. I assume?

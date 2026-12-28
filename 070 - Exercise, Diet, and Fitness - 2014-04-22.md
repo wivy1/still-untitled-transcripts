@@ -188,7 +188,7 @@ Really, that makes sense.
 So it was an optimistic version of the future?
 
 [00:02:53] Will:  
-also the voice of Tweety
+Also the voice of Tweety
 
 [00:02:54] Norm:  
 As envisioned in the '70s.
@@ -203,13 +203,13 @@ I specifically remember the first. I remember seeing the pilot when it aired, an
 You must have been young because it was. Yeah, I was early '70s. But I
 
 [00:03:09] Adam:  
-remember him kind of confusedly going to his bedroom and being like, " I'd like to go to bed," and the bed went shh and inflated in front of him. And I was like, " That's cool,
+Remember him kind of confusedly going to his bedroom and being like, " I'd like to go to bed," and the bed went shh and inflated in front of him. And I was like, " That's cool,
 
 [00:03:18] Norm:  
-robot dogs, robot pets,
+Robot dogs, robot pets,
 
 [00:03:19] Adam:  
-robot dogs." But the better robot dog was the one they put a chimp in for Battlestar Galactica.
+Robot dogs." But the better robot dog was the one they put a chimp in for Battlestar Galactica.
 
 [00:03:24] Will:  
 There was a chimp in that dog.
@@ -302,7 +302,7 @@ What?
 Yeah,
 
 [00:05:29] Norm:  
-possibly,
+Possibly,
 
 [00:05:30] Will:  
 possibly. Why? Why is Buck Rogers laying fallow all these many years?
@@ -413,7 +413,7 @@ A little
 A little
 
 [00:07:40] Adam:  
-glimpse into Will's brain.
+Glimpse into Will's brain.
 
 [00:07:41] Will:  
 Yeah. Nice. Three three to seven steps behind or ahead, depending on which way time flows for you. Right. We were going to talk about exercise and diet and you know maintaining a healthy lifestyle in a world full of temptation and evil.
@@ -458,7 +458,7 @@ It is.
 My simple trick is lunch,
 
 [00:08:45] Norm:  
-lunch, not eating. Or eating only -
+Lunch, not eating. Or eating only -
 
 [00:08:46] Adam:  
 No, only. Well, so I started out by not eating lunch. I just eliminated lunch from my day.
@@ -794,7 +794,7 @@ And I've now lost. Let's see, from 200 to
 15%. One -
 
 [00:22:31] Adam:  
-seven 168. That's 15% of my body weight. You were right. I heard it. You got it fast.
+Seven 168. That's 15% of my body weight. You were right. I heard it. You got it fast.
 
 [00:22:39] Will:  
 He explained the joke before too.

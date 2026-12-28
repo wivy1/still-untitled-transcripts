@@ -65,7 +65,7 @@ Yeah. Well, there are a few good RadioShacks left, in fairness.
 It's true. No, absolutely.
 
 [00:01:39] Will:  
-The one by my house in Pacifica has a. I don't want to say it's a good selection, but it has a much better than average selection. And if you've ever been to the one in Sebastopol, it's amazing. No, really, it is worth a trip. We should probably go up there and talk to them, do a video with those guys, because it's like a RadioShack plus plus.
+The one by my house in Pacifica has a - I don't want to say it's a good selection, but it has a much better than average selection. And if you've ever been to the one in Sebastopol, it's amazing. No, really, it is worth a trip. We should probably go up there and talk to them, do a video with those guys, because it's like a RadioShack plus plus.
 
 [00:01:54] Adam:  
 I had no idea.

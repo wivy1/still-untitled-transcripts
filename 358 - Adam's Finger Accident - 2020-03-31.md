@@ -929,7 +929,7 @@ Ooh.
 Yeah, yeah. That'll be fun. It is delightful as always to see your guys' faces, even if it's only on video.
 
 [00:46:09] Will:  
-always a pleasure. Yeah. Have a good week, guys. See you all next week.
+Always a pleasure. Yeah. Have a good week, guys. See you all next week.
 
 [00:46:14] Adam:  
 Thanks, everybody.

@@ -320,7 +320,7 @@ Yeah, because Norm and I have some experience with this. There's been a controve
 Right,
 
 [00:07:43] Will:  
-red and orange kind of Peruvian looking hat.
+Red and orange kind of Peruvian looking hat.
 
 [00:07:45] Adam:  
 And this is a famous episode of Firefly where Jayne, who is the warmongering tough guy,
@@ -386,7 +386,7 @@ Right,
 That is one thing, but I think that's only a small part. Of why they're coming after the Jayne hats. I think that for them, there's also this construct within large corporations, which is we control our brand, and the moment somebody does something unauthorized with it, we need to shut that down because brand control is paramount,
 
 [00:10:11] Norm:  
-regardless of whether it's good for the brand or not.
+Regardless of whether it's good for the brand or not.
 
 [00:10:14] Adam:  
 Right.
@@ -446,7 +446,7 @@ It's all about scale, right? In the eyes of in Lucas's, and Lucas has been doing
 Yes.
 
 [00:13:38] Norm:  
-masters of licensing.
+Masters of licensing.
 
 [00:13:40] Will:  
 Yeah,
@@ -665,7 +665,7 @@ And questions that you have,
 Yes,
 
 [00:20:14] Adam:  
-questions that you have, we will answer them periodically every month or two.
+Questions that you have, we will answer them periodically every month or two.
 
 [00:20:17] Will:  
 I think we should do a Google Hangout where we ask questions.

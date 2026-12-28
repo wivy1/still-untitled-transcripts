@@ -566,7 +566,7 @@ Yeah. So I found like the amount of layering in that. I the choreographer's name
 Yeah.
 
 [00:26:53] Adam:  
-all of the dancers' movements incorporate. It's not just a sort of an emotional through, but there's actually like physical actions that are speaking to the lines that they're singing.
+All of the dancers' movements incorporate. It's not just a sort of an emotional through, but there's actually like physical actions that are speaking to the lines that they're singing.
 
 [00:27:05] Norm:  
 Yes. Yeah, i - it's meticulous. I think that's one of those things that because the whole musical. Is sung. I mean, 99% of it is sung, and there is no traditional time for your, you know, the lights go down and set changes to happen.

@@ -350,7 +350,7 @@ Did you play Angry Birds?
 In Magic Leap, I haven't played the Magic Leap version. It wasn't out when I did this.
 
 [00:14:02] Adam:  
-the Magic Leap version of Angry Birds is mind-blowingly enjoyable.
+The Magic Leap version of Angry Birds is mind-blowingly enjoyable.
 
 [00:14:06] Will:  
 How angry are they?

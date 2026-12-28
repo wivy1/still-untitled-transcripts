@@ -440,7 +440,7 @@ Keeping the fans happy.
 Yeah, and it also keeps me happy. I I need to come to my. This is one of my self soothing locations. But Stephanie, I wanted to talk to you because you and I were supposed to have lunch today, and then I press ganged you into being on the podcast.
 
 [00:13:17] Steph:  
-doing a podcast is just as good as lunch. We're just catching up with a bigger audience.
+Doing a podcast is just as good as lunch. We're just catching up with a bigger audience.
 
 [00:13:22] Adam:  
 Stephanie is one of my fellow board members for Nation of Makers, and we're heading down to Chattanooga for NomCon soon,

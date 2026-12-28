@@ -353,7 +353,7 @@ Most likely. So Norm interviewed one of the divers who works in the Neutral Buoy
 Oh my God! The huge pool, the giant,
 
 [00:07:59] Norm:  
-second biggest pool in the world.
+Second biggest pool in the world.
 
 [00:08:00] Adam:  
 Where's the first one?
@@ -827,7 +827,7 @@ So, but the pitch that we gave to NASA was basically, " Hey, or to the CSA actua
 Right? Yes,
 
 [00:17:36] Norm:  
-make the circle donut fit into the square bread,
+Make the circle donut fit into the square bread,
 
 [00:17:39] Will:  
 Exactly.
@@ -1103,7 +1103,7 @@ Right.
 So then stuff like the baked tofu -
 
 [00:25:23] Norm:  
-astronauts also are encouraged to walk through supermarkets and find things they like because they get a personal selection of food as well.
+Astronauts also are encouraged to walk through supermarkets and find things they like because they get a personal selection of food as well.
 
 [00:25:29] Adam:  
 Did you find out any cool stuff about what personal items the astronauts have up there in terms of culinary?

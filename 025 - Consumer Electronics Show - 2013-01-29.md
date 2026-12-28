@@ -1334,7 +1334,7 @@ Because everyone's in the same place, and they'll see people they from across th
 Right, right, right. That's a big thing.
 
 [00:26:19] Will:  
-It's like going to camp. I mean, at least for us. I mean, you go and you work all day, and then you go to the bar at the end of the day, and you see people that you see literally once a year. And I mean, that's that part of it's really nice. But I don't know, like I don't think we'll ever go to CES like we did two years ago and bring 10 people and try to get 40 or 50 videos out of the week there. I don't think it's worth the. I mean, it's a lot of. It's just not worth it.
+It's like going to camp. I mean, at least for us. I mean, you go and you work all day, and then you go to the bar at the end of the day, and you see people that you see literally once a year. And I mean, that's that part of it's really nice. But I don't know, like I don't think we'll ever go to CES like we did two years ago and bring 10 people and try to get 40 or 50 videos out of the week there. I don't think it's worth the - I mean, it's a lot of. It's just not worth it.
 
 [00:26:42] Norm:  
 And some people will do the full coverage thing. They'll send 60 people this year, and because they want to be comprehensive -

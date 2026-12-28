@@ -53,7 +53,7 @@ I haven't kept up with Treasure Island.
 It’s here. Yeah. Anyway,
 
 [00:00:51] Eric Cheng:  
-depends who you ask. I think.
+Depends who you ask. I think.
 
 [00:00:52] Will:  
 But there's other stuff that you're kind of an adventurer, and I say kind of, but I really mean you're an adventurer, and you go around the world to different places. And shoot video of stuff that is amazing that I can't imagine seeing in person.
@@ -158,7 +158,7 @@ Right. Right. Right.
 So so what's your like What's your go/no-go when you get there? And you're, I assume there's like base camp set up, or you're at a hotel 20 miles away, or something like that. And then you have to hike in the last last few miles, or off road in the last few miles,
 
 [00:04:18] Eric Cheng:  
-off road in the last four hours or so. And so, yeah, they were really excited. We stopped at this really cute farmhouse with sheep like nibbling on the windows because it had like dirt or whatever. It had grass on the walls. It was really cool.
+Off road in the last four hours or so. And so, yeah, they were really excited. We stopped at this really cute farmhouse with sheep like nibbling on the windows because it had like dirt or whatever. It had grass on the walls. It was really cool.
 
 [00:04:18] Adam:  
 All right.
@@ -542,7 +542,7 @@ Yeah, the first thing we thought was let's. I mean, you should put sensors on it
 Yeah.
 
 [00:15:13] Eric Cheng:  
-missions out there. Like we, these things do support kind of map-based waypoint support flying. So, you could just program it to do, you know, some kind of transit.
+Missions out there. Like we, these things do support kind of map-based waypoint support flying. So, you could just program it to do, you know, some kind of transit.
 
 [00:15:27] Will:  
 Do a loop around the yeah yeah. Well, I mean, because you think about volcanologists, if they want to monitor the they you know they plant sensors before presumably before bad things happen and then rely on them to be there. But once stuff happens, then that that barrier is for everyone that's not wearing like a big I don't know those suits are called the bunny suits with the reflective stuff on the outside. Right. And I mean,
@@ -620,7 +620,7 @@ I believe so.
 Okay, it's good that nobody’s
 
 [00:17:25] Eric Cheng:  
-tested it. It’s good to know.
+Tested it. It’s good to know.
 
 [00:17:26] Adam:  
 I don’t want to test that. We've never tested it.
@@ -1109,7 +1109,7 @@ It was awesome. It was really great.
 Thank you.
 
 [00:27:00] Will:  
-thank you so much for stopping by, Eric.
+Thank you so much for stopping by, Eric.
 
 [00:27:01] Adam:  
 Yeah, I really appreciate it.

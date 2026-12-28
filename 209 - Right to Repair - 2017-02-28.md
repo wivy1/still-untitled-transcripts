@@ -23,7 +23,7 @@ Well, I am on the I am choosing whatever feed I'm looking at. I can see Norm or 
 Wow. Okay. You. Yeah, you've been from North Carolina. I think when we talked to you last,
 
 [00:00:27] Adam:  
-yeah,
+Yeah,
 
 [00:00:34] Norm:  
 Where you guys were rehearsing and did your first show.
@@ -80,7 +80,7 @@ Oh, cool.
 probably for about a week, and then I think shortly after that, Thing Two will join me, and hopefully hopefully, Mrs. Don't Try This. Shortly after that,
 
 [00:02:17] Will:  
-awesome.
+Awesome.
 
 [00:02:17] Adam:  
 Norm, I don't understand why you haven't turned the lights in the cabinets behind you on. I find the space so depressing when those are off.
@@ -143,7 +143,7 @@ Wow! And within yeah, within the confines of a physical space too. I mean, if yo
 Well, and like the initial thing that you do when you walk into the room is try to figure out what the puzzle is, right? Like that that is that the first puzzle is the is where do you start? Like, what are the different pieces of this thing and figuring all that stuff out? So there's like a scavenger hunt element. There's usually the designers have like physical space puzzles spatial puzzles, word puzzles, math puzzles, usually some kind of cryptography thing, and there's a lot of different opportunities for people to kind of like if you're good at math puzzles but are terrible at rebuses, then there will almost always be something. There should always be something for you to do. So and. And just for the record, like a lot of the ones that people see at the beginning are places where they go lock you in a room. There's always an emergency out. They're not actually going to leave you in the room if somebody has a panic attack or something like that because they know,
 
 [00:07:11] Adam:  
-right, right, right. There's a safe word.
+Right, right, right. There's a safe word.
 
 [00:07:13] Will:  
 Yeah, exactly. And a lot of them now are starting to not actually be rooms that they lock you in. So I did one a few weeks ago at a conference that a friend of mine did that was just a briefcase. So you split up into teams and each team got a briefcase and then you had to like you stepped through it from there first figuring out how to open the briefcase and then going through a series of puzzles to get the answer and at the end you know so there the I think the defining characteristic isn't that you're locked in a room. I think it's that you have this series of collaborative, massively like massively connected puzzles that require multiple brains working on. On different things to solve.
@@ -194,13 +194,13 @@ I know it's designed into the puzzle solving, but you know I want to get into th
 Well, I mean, the thing I'll say is that if you're in a group that's full of randoms, like it's a group of couples, like four or five couples, or trios, then usually the people that run the puzzle during the kind of outside the room orientation period spend more time with you than they did with us. So they'll talk to each other and they'll go around the room and they'll get people to talk about what kind of puzzles they like doing and things like that and that tends to accelerate that process because they're and typically there's somebody in the room that kind of nudges you if the group gets stuck or people are getting frustrated or whatever then there is a human there to kind of intervene and move things along and they'll help with that they'll say you know one of the ones I was in they actually said hey somebody should probably be kind of keeping an eye on the overall picture right because it was all people who were new at it and didn't know what's going on so like if you don't have a group of 12 people I would definitely not dissuade you from trying one of these if there's one in your area
 
 [00:11:38] Adam:  
-oh no I can assemble a team
+Oh no I can assemble a team
 
 [00:11:41] Will:  
-yeah I know one of our friends in the East Bay would definitely be into it he did the one in the briefcase with me and is I'm pretty sure hooked so
+Yeah I know one of our friends in the East Bay would definitely be into it he did the one in the briefcase with me and is I'm pretty sure hooked so
 
 [00:11:52] Adam:  
-well also the total team of tested contributors right now is about a dozen as well.
+Well also the total team of tested contributors right now is about a dozen as well.
 
 [00:11:58] Norm:  
 Yeah. Oh, yeah.
@@ -242,7 +242,7 @@ The yeah,
 wipe Wipeout is sort of the cartoon version of American Ninja Challenge, where you're running across large padded bridges that are spinning and stuff, and
 
 [00:13:43] Norm:  
-right, yeah, and they put the funky sound effects like when you get knocked into the water, like ooh. What about that that one that I think Fox did? Hole in the wall.
+Right, yeah, and they put the funky sound effects like when you get knocked into the water, like ooh. What about that that one that I think Fox did? Hole in the wall.
 
 [00:13:53] Will:  
 That's my favorite. Yeah.
@@ -365,7 +365,7 @@ That is, will that's great. I will cancel the tour right now and I'll be at your
 Awesome. Okay. Perfect. I'm only available from eight until eleven. After that, I'm pretty booked, but I'll be around on Tuesday from noon to three. So
 
 [00:22:28] Adam:  
-you're gonna restrict. Wow. Okay.
+You're gonna restrict. Wow. Okay.
 
 [00:22:31] Norm:  
 You just Comcasted him.
@@ -386,7 +386,7 @@ that's my little comedy bit about Comcast and their scheduling. Yeah. Wow, I rea
 No, no, I have a funky. I switched just from I just got fiber internet at my house, and there was a gray period where I was still paying for Comcast and their internet, but I was all my computers in my house were connected to Sonic to fiber, and Comcast must have known because my usage went from real high to nothing, and I got five calls within the week. Almost one every day from a customer service person trying to get me to stay on. It was very satisfying to say no, thank you, I want to cancel my service. Yeah,
 
 [00:24:10] Adam:  
-nice.
+Nice.
 
 [00:24:10] Norm:  
 So they were watching my usage, and they deduce that this person now has access to different internet, and they're suddenly not using their internet. They're going to be canceling soon.
@@ -470,7 +470,7 @@ We understood that we had a simpatico rhythm from the very first piece to camera
 Yeah,
 
 [00:28:11] Will:  
-he's an awesome performer, so I could see like I can see how that would like you yeah, you guys work together well.
+He's an awesome performer, so I could see like I can see how that would like you yeah, you guys work together well.
 
 [00:28:18] Norm:  
 Are you guys internally recording any of the shows just to review? Did you guys ever do that for the last last tour?
@@ -491,7 +491,7 @@ Oh, wow.
 And far from being intense or tiring, I find it super, super invigorating. I just love, I love that interaction after the show. For some reason, I mean, I people are so enthusiastic, and there's also now this really awesome mix of people who grew up on Vsauce and people who grew up on MythBusters, and some of them are the same, and some of them are totally different. So it's lovely seeing the different responses we're getting. Lots of parents with kids
 
 [00:29:31] Norm:  
-yeah, we got a
+Yeah, we got a
 
 [00:29:32] Adam:  
 lots of millennials. Go ahead, Norm. Sorry.
@@ -659,10 +659,10 @@ Well, but I mean, if you're nominated, they call you. So she couldn't have not k
 It was yeah, just for the public, yeah,
 
 [00:34:03] Will:  
-yeah,
+Yeah,
 
 [00:34:04] Adam:  
-wow. But still I don't have any predictions. I've seen a lot of the films this year. I loved La La Land. I absolutely loved loved loved it. I have not seen Moonlight. I'm dying to see it. Um. Yeah, I know that there's some great stuff. I'm not even sure I'm going to get to watch them tonight. Uh. Right, if I got a direct feed, I could watch the West Coast feed up until Showtime.
+Wow. But still I don't have any predictions. I've seen a lot of the films this year. I loved La La Land. I absolutely loved loved loved it. I have not seen Moonlight. I'm dying to see it. Um. Yeah, I know that there's some great stuff. I'm not even sure I'm going to get to watch them tonight. Uh. Right, if I got a direct feed, I could watch the West Coast feed up until Showtime.
 
 [00:34:36] Will:  
 Hmm. Oh, right. You have to work.
@@ -692,7 +692,7 @@ I'm buffering. I'm buffering.
 Yeah, exactly. Let's see. I a few weeks ago, I haven't talked about this yet, but I went to Adult Swim for Foo stuff, and we did a live episode of one of well, a show that they made with one of the Aqua Teen characters that we did the animation live with Foo, which was
 
 [00:35:32] Adam:  
-oh, right, right, we hadn't talked about that.
+Oh, right, right, we hadn't talked about that.
 
 [00:35:35] Will:  
 No, so we did 2D animation, and we animated Carl from Aqua Teen Hunger Force, which he's from New Jersey. He's a fascinating character study, but we got the voice actor Dave. Dave oh God, Willis, I think I'm completely blanking, but Dave, Dave, the voice of Carl came in. And put on the Vive and animated Carl by moving his hands around and being crazy and like did like took calls. We they hooked him up Skype and he took Skype calls as an animated character, which I'm sure somebody's done before, but never for the kind of the low budget that we were able to do it using Foo. And did an hour long show.
@@ -713,7 +713,7 @@ a link in the show notes, in the YouTube description.
 I'm very near Carl. Anyway, yeah. So, but we had a basically a feed. We like we set up a virtual studio, so we had our studio where Carl was walking around and interacting with the environment and stuff like that, and then we had multiple computers that were in that studio. We basically set up drone cameras that you controlled with an Xbox 360 controller that you could fly around the space just like you would with an Inspire Phantom 2 or whatever that that served as the 2D cameras for the actual show that went out on the stream and is on YouTube and all that stuff. So it was really it was interesting. It was interesting watching that work in a more real production environment. Too
 
 [00:36:55] Adam:  
-that's super cool.
+That's super cool.
 
 [00:36:55] Will:  
 It was fun.

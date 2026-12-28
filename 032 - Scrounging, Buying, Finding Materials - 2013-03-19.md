@@ -185,7 +185,7 @@ I used to live across the street from a rubber company called Darcoid Rubber. Th
 If they're going to throw it out,
 
 [00:04:45] Adam:  
-carfuls of crap. Yeah, if you go to
+Carfuls of crap. Yeah, if you go to
 
 [00:04:48] Norm:  
 And now, and they probably buy it at in bulk, yeah, at a cheaper rate than you could buy individually.
@@ -332,7 +332,7 @@ Yeah.
 Those came at $5 apiece from a pick-and-pull yard pulled them out of a Volvo. You find you get your wiring, you get relays, you get switches,
 
 [00:09:03] Will:  
-solenoids, all sorts of stuff, yeah.
+Solenoids, all sorts of stuff, yeah.
 
 [00:09:04] Adam:  
 Solenoids. Yeah.
@@ -356,10 +356,10 @@ Yeah.
 So, and they'll have standard prices for things like window washer motors and wheel hubs,
 
 [00:09:33] Will:  
-alternators,
+Alternators,
 
 [00:09:34] Adam:  
-gear shifts and stuff. And for a lot of the little crap that you need, they'll just be like, "Give me $5 for all that."
+Gear shifts and stuff. And for a lot of the little crap that you need, they'll just be like, "Give me $5 for all that."
 
 [00:09:40] Will:  
 Yeah. And well, and you can take like the back of, if you want a bunch of leather, take the back of a seat off.
@@ -377,7 +377,7 @@ Yes, exactly.
 If you want, headliners are good for stuff. Latches and
 
 [00:09:51] Adam:  
-light bulbs, lights. It's all 12 volt system.
+Light bulbs, lights. It's all 12 volt system.
 
 [00:09:54] Will:  
 All that kind of stuff.
@@ -395,7 +395,7 @@ Are fantastic. Yeah, take your own wrenches. You will lose one there one day, bu
 And
 
 [00:10:13] Will:  
-stale French fries, if you dig deep enough in the seats,
+Stale French fries, if you dig deep enough in the seats,
 
 [00:10:15] Adam:  
 stale French fries. But it's a great, great resource for really inexpensive robotic stuff, especially given that save your budget and spend it on a $20 Arduino, and then when you want to power stuff with it, man, you know, that's the place to go.
@@ -455,7 +455,7 @@ Absolutely great motors.
 They have lasers,
 
 [00:12:19] Adam:  
-magnets in them.
+Magnets in them.
 
 [00:12:20] Will:  
 Yeah, magnets are good.

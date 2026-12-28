@@ -20,7 +20,7 @@ You got to maintain the norms, Adam. We have to make a list of all the things th
 Yes, the electrons are moving a little faster this week, I think.
 
 [00:01:04] Adam:  
-it's possible. It's entirely possible. I am in Buffalo, New York, this afternoon. I'm actually going to see our tested contributor Terry Dunn later on today.
+It's possible. It's entirely possible. I am in Buffalo, New York, this afternoon. I'm actually going to see our tested contributor Terry Dunn later on today.
 
 [00:01:15] Norm:  
 Ah, you got to fly some RC planes or quadcopters.
@@ -74,7 +74,7 @@ Go ahead.
 I always imagine when I cross the border, because I wait in the line, like driving to Vancouver, and for some reason, whenever I do it, there's a lot of crows just walking along, but Between the cars,
 
 [00:04:11] Adam:  
-yeah,
+Yeah,
 
 [00:04:11] Norm:  
 and it's like to me they're the Night's Watch from Game of Thrones.
@@ -101,7 +101,7 @@ I am. I am well prepared. Yeah, going to Indianapolis, getting on an airplane in
 Well, last night I dry brined the turkey and spatchcocked it, so I've got a 36 hour dry brine per Kenji's recommendation. I cut the backbone out. I'm all ready to flatten it out tomorrow, and then after that was done, I was like, " Well, I have a couple hours. I'm going to go see Thor." And damn, that is a movie,
 
 [00:05:25] Adam:  
-dude! How great is Thor Ragnarok?
+Dude! How great is Thor Ragnarok?
 
 [00:05:28] Will:  
 I, so, real talk. I saw that trailer the like the '80s heavy metal one with all the swipey neon graphics coming in. I was like, " There's no way this movie is going to live up to this trailer." But if it's as half as awesome as this trailer promises, it's going to be really good. And the movie is way better than I expected from the trailer. It has all the stuff that I liked about Civil War, all the stuff that we talked about on this. This is only a test this week, Norm. Where there's like these great character interactions, it's the stuff that I get excited about Marvel movies for, and it's just super fun and really entertaining and good. I would go see it again. I liked it so much.
@@ -200,7 +200,7 @@ Yes.
 So okay, like that opening sentence. So this is an important thing. They maintain the fiction of that world. They're telling the same story. If there's a straight through line from Thor one to Avengers to Thor two to Thor three, that that makes sense. It's over the top. It's the family drama you expect from a story about Asgardian gods, and like all each of those movies is distinct. It like it's an amazing. I think they had three different directors on them, right? Or was it were two No,
 
 [00:10:24] Norm:  
-yeah, three different directors. Yeah, no, Kenneth Branagh and one of the Game of Thrones directors.
+Yeah, three different directors. Yeah, no, Kenneth Branagh and one of the Game of Thrones directors.
 
 [00:10:29] Will:  
 And at the end of this film, you have like Thor has gone like had a full arc for starting as the family fuck up who has to get kicked out of the family and his powers taken away, and ending with him self actualizing and becoming the god of thunder that he was destined to be.
@@ -254,7 +254,7 @@ I didn't know that.
 So they have to do and like Mark Ruffalo has talked about how he wishes there was a standalone Hulk film. So they had to find a way to tie it in, and they the characters they don't make sense. Like you can't it doesn't make sense to have a Hulk movie and like a Hawkeye movie. They're just two different. Power characters,
 
 [00:14:09] Unknown speaker (Norm or Will):  
-right?
+Right?
 
 [00:14:10] Norm:  
 But to put Hulk and Thor together makes total sense. And one of the fan favorite comic book series featuring the Hulk is this Planet Hulk story that Greg Pak wrote. And it's a Hulk being the gladiator. Basically, he's on a planet where the tagline is the Hulk is no longer the strongest one there is. Like that's a selling point.
@@ -281,7 +281,7 @@ She's Jeff Goldblum’s, she’s Jeff Goldblum’s right hand enforcer.
 Yes, yes.
 
 [00:15:19] Adam:  
-she's a Māori who is in Hunt for the Wilderpeople, and she's brilliant in both.
+She's a Māori who is in Hunt for the Wilderpeople, and she's brilliant in both.
 
 [00:15:29] Norm:  
 She, it’s, it's almost the same character, the enforcer role, who takes her job too seriously and plays off Goldblum so well. And Goldblum can be Goldblum. He’s fine as Goldblum.
@@ -302,7 +302,7 @@ Yeah, I look. I loved every bit of it. The weird world that they go to, where th
 Weta released a video this week because they worked on the costumes for the film, and it shows a lot of them doing that fabrication, which looks very similar to a lot of the costume we've seen before when we visited their shop. But for Karl Urban, who's in the film, and how they layered his armor, they're unafraid to put a bright light on it, which in many films because of the way costumes are made, they want to dramatically light it. And I don't think that's a deficiency of the director, because some people could say, oh, maybe they chose a cinematographer who just didn't know how to light dramatically. They also have the Valkyrie scenes that look like paintings,
 
 [00:17:16] Adam:  
-yeah,
+Yeah,
 
 [00:17:16] Norm:  
 that look like with Cate Blanchett in the flashbacks that looked the most gorgeous hard shadow lighting you'd seen.
@@ -443,7 +443,7 @@ I could be a one hit wonder. You never know. Listen, if this ends up being the o
 So, Adam, you're
 
 [00:29:20] Will:  
-oh, go ahead, Norm.
+Oh, go ahead, Norm.
 
 [00:29:21] Norm:  
 You're having both your book year in terms of you're writing a book with Drew Curtis and your bag year in the same year.
@@ -461,7 +461,7 @@ I had a couple questions from people when I posted about your bag on Twitter yes
 We're going to keep making them as long as there's orders, so
 
 [00:29:55] Will:  
-okay,
+Okay,
 
 [00:29:56] Adam:  
 they're not going to sell out. I'm not. I haven't put a limit on the edition at all. We just had a certain number that were available to be delivered by Christmas, the maximum amount the factory could make and deliver. I believe the final shipping date is the 19th to guarantee Christmas delivery. But there's still plenty that are that can be ordered that will be delivered by the end of January. At that point, if we sell out of those, we're just going to say we're out of stock for now, and we'll probably delay for a couple of weeks taking new orders until we have a factory pipeline that guarantees a delivery date. I don't want to sell a bag without being able to guarantee a specific delivery date.
