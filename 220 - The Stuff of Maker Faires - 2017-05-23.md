@@ -193,9 +193,6 @@ along those lines, I ran into Rodney Brooks last year from MIT, and he said, " Y
 [00:06:56] Norm:  
 spiders, the elephants.
 
-[00:06:56] Unknown speaker:  
-Those puppets.
-
 [00:06:58] Adam:  
 Those guys had this giant ant the size of a Volvo station wagon.
 
