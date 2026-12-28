@@ -154,7 +154,7 @@ One of the things I do when I see things that I'm encountering for the first tim
 [00:16:30] Richard:  
 Yeah.
 
-[00:16:30] Adam:  
+[00:16:41] Adam:  
 Sit in a room and just think about how the ceiling tiles were made.
 
 [00:16:44] Richard:  

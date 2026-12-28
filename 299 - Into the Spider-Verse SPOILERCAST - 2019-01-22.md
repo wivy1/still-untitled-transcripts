@@ -668,7 +668,7 @@ Electro.
 Sandman.
 
 [00:12:03] Norm:  
-My one, I don't know.
+My one, I don't know if -
 
 [00:12:04] Ben:  
 Oh, Jay Jonah Jameson! Can you edit?

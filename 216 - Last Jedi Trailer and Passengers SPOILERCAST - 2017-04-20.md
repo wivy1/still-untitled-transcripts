@@ -394,7 +394,7 @@ The trailer form factor. The 90 second now two and a half minute trailer is just
 [00:09:18] Adam:  
 Yeah,
 
-[00:09:18] Norm:  
+[00:09:28] Norm:  
 A part of the marketing process, the production process. Rogue One, especially part of the production process, is an artifact of that film being made,
 
 [00:09:36] Adam:  

@@ -94,10 +94,10 @@ Wonderful bar. Great, great. The people there were unbelievable. Super helpful.
 [00:01:58] Adam:  
 That is actually that is yeah I want to just single that out because the staff at Sidebar could not have been more professional more on it. There was at no point was did I feel in any way like it was difficult to talk to the house. Fire marshal came through. They took care of stuff in an instant. Oh yeah.
 
-[00:01:58] Norm:  
+[00:02:18] Norm:  
 Professionals.
 
-[00:01:58] Adam:  
+[00:02:19] Adam:  
 Like I mean, I love those guys.
 
 [00:02:20] Norm:  
@@ -925,16 +925,16 @@ I have one like I stole one and I put it in my back pocket.
 [00:27:58] Norm:  
 That was very surreal.
 
-[00:27:58] Will:  
+[00:27:59] Will:  
 Yeah,
 
-[00:27:58] Norm:  
+[00:28:00] Norm:  
 To have cocktail napkins.
 
-[00:27:58] Will:  
+[00:28:01] Will:  
 Yeah. That's funny.
 
-[00:27:58] Adam:  
+[00:28:02] Adam:  
 We had drinks made up based on costumes.
 
 [00:28:05] Will:  

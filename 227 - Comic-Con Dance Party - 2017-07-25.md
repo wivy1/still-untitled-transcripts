@@ -1159,7 +1159,7 @@ And it's Matt Reeves.
 [00:32:03] Norm:  
 It is Matt Reeves who's directing the new Batman film. He also directed Cloverfield. It's a friend of J. J. Abrams at school, and he did the last movie, Dawn of the Planet of the Apes.
 
-[00:32:03] Adam:  
+[00:32:14] Adam:  
 Dawn of the Planet of the Apes. So the Planet of the Apes movie are a funny trilogy to me because they're all really solid movies, but they're not like, oh, they're amazing. For some reason, they exist in this space in my head that isn't like, oh, you've got to go see it, but more like, oh yeah, solid, solidly great movie,
 
 [00:32:33] Norm:  

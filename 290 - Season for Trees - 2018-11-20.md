@@ -766,7 +766,7 @@ Yeah, so I'm partial to the new hosts are Sandi and Noel, and I'm a huge fan of 
 [00:27:04] Adam:  
 Yeah.
 
-[00:27:04] Kayte:  
+[00:27:14] Kayte:  
 So I was already like just rearing to go. And my favorite thing to do is to we're very close. To Tartine, which is the delicious bakery, so I'll go during the day, knowing that I'm going to watch a night and buy myself my favorite lemon tart. And then, as I'm watching them bake, I'm eating the most delicious tart in the world. So, it's fantastic.
 
 [00:27:33] Adam:  

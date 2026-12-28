@@ -142,10 +142,10 @@ Meanwhile, Hurricane Irma has just been upgraded to Category Five and is heading
 [00:04:53] Ryan Kiser:  
 It's hot, people. It's hot. I'm originally from Las Vegas, and people was like, " Oh, this is like nothing." But something like Las Vegas is like designed, you know what I mean?
 
-[00:04:53] Adam:  
+[00:05:03] Adam:  
 Right.
 
-[00:04:53] Ryan Kiser:  
+[00:05:03] Ryan Kiser:  
 Everybody has air conditioning. I mean, grocery store, everything.
 
 [00:05:06] Norm:  

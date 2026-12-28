@@ -1097,7 +1097,7 @@ That was the panel, the great debate for Syfy.
 Yes, yes.
 
 [00:29:39] Adam:  
-That the Anime Fest was really lovely, and the folks there were also great. But that's also Reed Pop. Am I right?
+The Anime Fest was really lovely, and the folks there were also great. But that's also Reed Pop. Am I right?
 
 [00:29:45] Norm:  
 Mm-hmm.

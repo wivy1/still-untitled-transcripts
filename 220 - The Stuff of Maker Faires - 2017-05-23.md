@@ -100,7 +100,7 @@ So kind of riffing off that idea of bringing the photo. The photo is neat, but w
 [00:04:11] Norm:  
 Yep.
 
-[00:04:11] Ian:  
+[00:04:20] Ian:  
 And you left behind, like I think of some of the amazing salvage places I've been, and you find these like really cool bits. And if you just kind of pin that thing to the wall with maybe a little bit of history of what it was,
 
 [00:04:30] Will:  

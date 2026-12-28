@@ -598,7 +598,7 @@ Yeah, it's that technology, and they've gotten so good at it that I mean, it's d
 [00:15:35] Adam:  
 Oh, they do.
 
-[00:15:35] Norm:  
+[00:15:45] Norm:  
 Companies come in as part of the process.
 
 [00:15:46] Adam:  

@@ -169,10 +169,10 @@ And the staging - I mean, you've seen it. The staging is just incredible. The bl
 [00:09:31] Adam:  
 Hurricane. I don't ever want to spoil it for anyone, but the staging and you know I've also said this on the podcast. I listened to the album so much before I saw it. I'd worked out most of the blocking in my head,
 
-[00:09:31] Norm:  
+[00:09:41] Norm:  
 Right?
 
-[00:09:31] Adam:  
+[00:09:42] Adam:  
 But the staging of Hurricane is one of the loveliest bits of theater choreography that I have ever seen.
 
 [00:09:48] Simone:  

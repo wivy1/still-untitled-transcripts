@@ -566,7 +566,7 @@ I don't know. Times, times funny.
 You will. Two beers in, you're getting cranky, old man.
 
 [00:24:21] Will:  
-I've been a GDC all day talking to people about business development. I'm wearing a collared shirt.
+I've been in GDC all day. I talk to people about business development. I'm wearing a collared shirt.
 
 [00:24:21] Adam:  
 No,

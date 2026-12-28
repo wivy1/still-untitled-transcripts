@@ -1078,7 +1078,7 @@ So this was in collaboration with the local California Academy of Sciences, and 
 [00:25:10] Adam:  
 Octopuses.
 
-[00:25:10] Norm:  
+[00:25:19] Norm:  
 And you got to meet a giant Pacific octopus.
 
 [00:25:24] Will:  
