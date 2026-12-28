@@ -1595,7 +1595,7 @@ I'm really psyched about this. And it was one of those we sit around here, Krist
 Yeah.
 
 [00:51:10] Adam:  
-And that was sort of my favorite moments. And Hyneman and I used to really value. You'd fight for your idea. You fight, fight, fight. And it's fun to argue and say no, that's not how we should do it. This is how we should do it. And someone else goes, what if we use rubber bands? And everyone looks over and goes. Oh yeah, that's how we're doing it. And often we can't even remember who came up with the idea because it doesn't even matter. It's just like it's the collective.
+And those are sort of my favorite moments. And Hyneman and I used to really value. You'd fight for your idea. You fight, fight, fight. And it's fun to argue and say no, that's not how we should do it. This is how we should do it. And someone else goes, what if we use rubber bands? And everyone looks over and goes, "Oh yeah, that's how we're doing it." And often we can't even remember who came up with the idea because it doesn't even matter. It's just like it's the collective.
 
 [00:51:32] Will:  
 That there is a fundamental one of my fundamental precepts about coming up with good ideas for content is that if you don't have a conversation, if you don't discuss, if you don't fight about it, then you are not doing the most you can to get the to chisel the good thing out of the bad.

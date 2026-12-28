@@ -788,7 +788,7 @@ Well, they want to see the Mark Rober. Implementation of an idea,
 Yeah, but also you lose if you're not the first to do it. It's harder to make it as impactful.
 
 [00:24:28] Adam:  
-It was very funny traveling around the country with Michael Stevens because the number of, I mean, obviously the over 25 set was my crowd, and the under 25 set was his crowd, very specifically split. But the there was a clear feeling from all the teenagers that loved Michael Stevens that they all thought he had a super easy job. That they were all like, man, he's just raking it in and not doing any work. And Michael, like in his Q and A, would be like, man, I'm just like you. I just work a lot harder. He didn't say it that arrogantly. I don't want to put words in his mouth, but I've met few people who work as hard as Michael Stevens.
+It was very funny traveling around the country with Michael Stevens because the number of, I mean, obviously the over 25 set was my crowd, and the under 25 set was his crowd, very specifically split. But the there was a clear feeling from all the teenagers that loved Michael Stevens that they all thought he had a super easy job, that they were all like, man, he's just raking it in and not doing any work. And Michael, like in his Q and A, would be like, man, I'm just like you. I just work a lot harder. He didn't say it that arrogantly. I don't want to put words in his mouth, but I've met few people who work as hard as Michael Stevens.
 
 [00:25:04] Mark Rober:  
 Well, And that's the thing now. They do like polls for kids in school, and it's like, what do you want to be when you grow up? And it's like now, YouTuber is above astronaut.

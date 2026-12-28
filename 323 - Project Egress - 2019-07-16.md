@@ -92,7 +92,7 @@ Exactly.
 And so it was this really horrible tragedy. And out of that came a need to redesign that hatch door with sort of minimal changes to the actual command module. So they had to reverse engineer and make this door that could be opened in three seconds.
 
 [00:03:41] Adam:  
-And this is this that last the caveat you gave is really really significant here because not many people realize. How many different teams of tens of thousands of people were working on all the systems to get us to the moon, and so the exterior, the interior, all the different pieces of the command module all had to work in concert with each other. And so to pull off a door and then decide to put in a completely new, redesigned door without altering or getting in the way of anything else that had been designed is a tremendous engineering achievement.
+And this is this that last the caveat you gave is really really significant here because not many people realize how many different teams of tens of thousands of people were working on all the systems to get us to the moon, and so the exterior, the interior, all the different pieces of the command module all had to work in concert with each other. And so to pull off a door and then decide to put in a completely new, redesigned door without altering or getting in the way of anything else that had been designed is a tremendous engineering achievement.
 
 [00:04:15] Norm:  
 Which is why all the mechanisms are within that profile.
