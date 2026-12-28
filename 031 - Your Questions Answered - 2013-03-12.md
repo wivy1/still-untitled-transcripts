@@ -431,7 +431,7 @@ If you're mowing you try to figure out what how you get your fastest lap.
 I think if you can work hard without working smart, but if you work hard long enough, the smarts come.
 
 [00:13:49] Adam:  
-They come, but you do need to ask yourself, " What am I doing? " it's like the you do need to run a subroutine that says, " Am I doing this right? Am I doing it fast enough? Could I be doing it more efficiently? " Because I see. I had to tell our shop guys at MythBusters, unless I say that the measurements matter, don't measure.
+They come, but you do need to ask yourself, " What am I doing? " it's like you do need to run a subroutine that says, " Am I doing this right? Am I doing it fast enough? Could I be doing it more efficiently? " Because I see. I had to tell our shop guys at MythBusters, unless I say that the measurements matter, don't measure.
 
 [00:14:13] Will:  
 Just eyeball.

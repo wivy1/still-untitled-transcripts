@@ -848,7 +848,7 @@ Without the helmets on, they were just they looked fantastic, and it was just.
 they were in your gallery, right?
 
 [00:29:16] Adam:  
-Yeah, yeah, and it was just like we're badass. That was that seemed to be the main theme. Am I right? Yeah,
+Yeah, yeah, and it was just like we're badass. That seemed to be the main theme. Am I right? Yeah,
 
 [00:29:16] Norm:  
 yeah,

@@ -173,7 +173,7 @@ It's really it is a massive, and they're dedicated to different areas. Like ther
 Yeah.
 
 [00:02:50] Will:  
-There's one room that's TVs and like broadcast gear, stuff like that. There's one, there's, then that, the double-stacked area is basically all PC stuff. So it's, and it's a really weird mix because it's stuff from Samsung and Sony are the big booths.
+There's one room that's TVs and like broadcast gear, stuff like that. Then the double-stacked area is basically all PC stuff. So it's, and it's a really weird mix because it's stuff from Samsung and Sony are the big booths.
 
 [00:03:04] Norm:  
 Yeah.
