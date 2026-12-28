@@ -433,22 +433,22 @@ Mind blowing.
 [00:12:43] Norm:  
 They're the same person
 
-[00:12:43] Will:  
+[00:12:44] Will:  
 Yeah
 
-[00:12:43] Norm:  
+[00:12:45] Norm:  
 Yeah
 
-[00:12:43] Adam:  
+[00:12:45] Adam:  
 What's that
 
-[00:12:43] Norm:  
+[00:12:46] Norm:  
 They're the same
 
-[00:12:43] Adam:  
+[00:12:46] Adam:  
 Right
 
-[00:12:43] Norm:  
+[00:12:47] Norm:  
 Yes
 
 [00:12:47] Adam:  

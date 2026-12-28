@@ -107,7 +107,7 @@ I know.
 And he still nailed it.
 
 [00:01:41] Adam:  
-Well, this is the thing: is is that Bowie the place Bowie occupies, and you we say this when a giant of the of an art form passes. That they it's how do I put this? There are so - certain artists. Most artists fit like a keyhole into the culture, but there are some that are the door. Michael Jackson,
+Well, this is the thing: is is that Bowie the place Bowie occupies, and you we say this when a giant of an art form passes. That they it's how do I put this? There are so - certain artists. Most artists fit like a keyhole into the culture, but there are some that are the door. Michael Jackson,
 
 [00:02:09] Norm:  
 Yeah,

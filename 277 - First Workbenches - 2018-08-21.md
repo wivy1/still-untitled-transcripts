@@ -722,7 +722,7 @@ Yeah. And castles and villages and some of the engineering he did that because i
 Right. Right.
 
 [00:31:03] Norm:  
-You gotta rebuild your village every time you do it. You could they're all stackable. You. If you want it to be a tower, you put four pieces together and looks like a tower. If you take the top of that and put it on the ground, it's a it's a hut.
+You gotta rebuild your village every time you do it. You could they're all stackable. You. If you want it to be a tower, you put four pieces together and it looks like a tower. If you take the top of that and put it on the ground, it's a it's a hut.
 
 [00:31:16] Adam:  
 John, go ahead.

@@ -926,13 +926,13 @@ And I'm Norm.
 Good afternoon.
 
 [00:24:54] Will:  
-We good evening,
+Good evening,
 
 [00:24:56] Norm:  
 And good night, and see you tomorrow.
 
 [00:24:57] Will:  
-We had. Unbelievable feedback from the driving episode.
+We had unbelievable feedback from the driving episode.
 
 [00:25:01] Adam:  
 I couldn't believe all the comments. That was awesome. I was like, " Did we do a giveaway?"
