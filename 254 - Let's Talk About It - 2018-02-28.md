@@ -653,7 +653,7 @@ Noma has featured prominently.
 I was going to say because like their experience in Japan leads me to believe that probably the most authentic of any kind of cuisine is probably being made in Japan right now by somebody who's gone just completely down the rabbit hole and and.
 
 [00:26:55] Adam:  
-Well, I mean, I remember in Momofuku Chang writes about being trained in soba noodles, and his teacher finally said after a couple of years. Now you either stop training with me, or you give over your whole life to this. You have to make a call. This is the fork in the road. Either you give your whole life to soba, or you can't stick around.
+Well, I mean, I remember in Momofuku Chang writes about being trained in soba noodles, and his teacher finally said after a couple of years: Now you either stop training with me, or you give over your whole life to this. You have to make a call. This is the fork in the road. Either you give your whole life to soba, or you can't stick around.
 
 [00:27:14] Will:  
 The soba monk.
