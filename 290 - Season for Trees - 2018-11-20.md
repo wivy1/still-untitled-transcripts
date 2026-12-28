@@ -694,8 +694,8 @@ making a murderer,
 [00:25:11] Will:  
 Manhunter. Actually,
 
-[00:25:11] Unknown speaker (Will or Will then Unknown speaker then Will):  
-[unclear: you know, we just, you know, we figured / We figured, Making a murderer? Yeah].
+[00:25:11] Will:  
+You know, we just, you know, we figured
 
 [00:25:11] Will:  
 true crime is a good place to start the six year olds.
