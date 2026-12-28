@@ -2174,7 +2174,7 @@ You see it the second time when he comes back from Deckard's daughter's upgrade 
 Yeah.
 
 [01:03:42] Adam:  
-And his lieutenant says, " I can get you out of this." Building alive, but you got 48 hours. So that was originally the script. Apparently, as written, was he reads a line from a, is it a Chekhov poem? It's a poem. I think it's a Chekhov poem. And Gosling was like, " I don't really understand that," and worked with Denny and apparently a dialogue coach. I'm trying to recall this. I've only read it once so far. So,
+And his lieutenant says, " I can get you out of this building alive, but you've got 48 hours." So that was originally the script. Apparently, as written, was he reads a line from a, is it a Chekhov poem? It's a poem. I think it's a Chekhov poem. And Gosling was like, " I don't really understand that," and worked with Denny and apparently a dialogue coach. I'm trying to recall this. I've only read it once so far. So,
 
 [01:03:42] Will:  
 Jeez.
