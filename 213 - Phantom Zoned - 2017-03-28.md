@@ -479,7 +479,7 @@ So that's what we talked about last week. When I it was last week, and I wanted 
 I used it.
 
 [00:26:03] Norm:  
-Through the ISS.
+Go through the ISS?
 
 [00:26:05] Adam:  
 I used it at NASA, and it's mind blowing. It's totally incredible. Yeah. Yeah. And then Don Pettit is an inveterate inventor himself. So we finished the day at Don's incredible shop in Houston. I got he gave me one of his beautiful zero gravity porcelain cups that he makes that exploit the surface tension of liquid to be able to have an open topped cup on the ISS to drink from it.
