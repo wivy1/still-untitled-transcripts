@@ -404,7 +404,7 @@ I'm going again.
 Okay.
 
 [00:14:37] Norm:  
-For three.
+Going for three.
 
 [00:14:38] Ryan:  
 All right. I'm going to make this happen this week, just to clarify, because I'm really tired of not knowing what's going on with this movie.
@@ -443,7 +443,7 @@ Visually, thematically,
 Oh, my gosh, that's a really great question.
 
 [00:16:37] Norm:  
-If you this type of Pixar film, because some people like they like Incredibles because of its action adventure, and yes, there's family there, but they or they like or Inside Out was wonderful because it's a movie you can really watch with a child growing up.
+If you like this type of Pixar film, because some people like they like Incredibles because of its action adventure, and yes, there's family there, but they or they like or Inside Out was wonderful because it's a movie you can really watch with a child growing up.
 
 [00:16:51] Adam:  
 Plays on multiple levels. This one also plays on multiple levels. It is an adventure story. It is a journey inside, right? So there's a lot. There's a little Inside Out. There's a little Bugs Life. Like this is what the world looks like from this perspective in a way that you didn't expect. Okay, it's Deeply musical in a way that's really important, and

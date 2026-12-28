@@ -638,7 +638,7 @@ Right.
 It’s just ridiculous.
 
 [00:16:46] Will:  
-$50 to you or [unclear: 50 bucks to them / 50 bucks to them. It’s 50 bucks to them], and they're going to defer it to you.
+$50 to you or 50 bucks to them, and they're going to defer it to you.
 
 [00:16:46] Simone:  
 It’s just -

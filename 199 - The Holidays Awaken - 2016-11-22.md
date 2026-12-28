@@ -587,7 +587,7 @@ two and a half hours
 to be to. To curate the rest of yes, easily pick any piece of crap.
 
 [00:13:12] Will:  
-So one of the nice things one of the nice things about having a kid that requires babysitting is that now the cost of going to a movie is so substantial that we really only do it if we're both in full agreement that we want to go see something. We'll probably go see the Arrival.
+So one of the nice things about having a kid that requires babysitting is that now the cost of going to a movie is so substantial that we really only do it if we're both in full agreement that we want to go see something. We'll probably go see the Arrival.
 
 [00:13:12] Adam:  
 Yeah,

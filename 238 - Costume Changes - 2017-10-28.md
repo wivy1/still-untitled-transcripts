@@ -764,7 +764,7 @@ Yeah, but that film in general, like I think you can pop into kind of any scene 
 Totally, totally. Yeah, I love the line. Dating you is like dating a Stairmaster.
 
 [00:19:43] Will:  
-Danny Danny Boyle is the only person I can think of that's kind of this kind of similar. I mean, like he's always working cross genre,
+Danny Boyle is the only person I can think of that's kind of this kind of similar. I mean, like he's always working cross genre,
 
 [00:19:53] Adam:  
 Mm-hmm.
@@ -776,7 +776,7 @@ right? Like he made zombie movies, he made science fiction movies, he made a
 Bollywood.
 
 [00:19:57] Will:  
-Bollywood musical. Yeah, I'm. It's just you don't often see that. A lot of time people people get into like a genre, and Fincher definitely tends to like true crime and kind of gritty, real.
+Bollywood musical. Yeah, I'm. It's just you don't often see that. A lot of time people get into like a genre, and Fincher definitely tends to like true crime and kind of gritty, real.
 
 [00:20:11] Adam:  
 Well, and I appreciated. Did you see the story this week about Fincher having said that he? I'm not sure if he was offered to direct one of the Star Wars movies.
