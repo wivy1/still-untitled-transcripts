@@ -998,7 +998,7 @@ Right?
 Or hell, charge $15 and you don't have to pay shipping if you're someplace far away. Maybe that's the solution.
 
 [00:30:54] Norm:  
-That's totally fair. They don't print it themselves.
+That's totally fair. They'll print it themselves.
 
 [00:30:56] Will:  
 There's a lot of movement in the software world. Like, there's a piece of software I use called Voicemeeter Banana. That's basically a software audio mixer. And you, it's free to download. You can to see if you need it because it's a special use case. And which kind of makes sense here. Because like, I'm not a particularly good. I'm not good at sewing. I may not know if I can actually like if I buy these plans. I might just buy a big piece of art for my wall and not something that I can actually use.

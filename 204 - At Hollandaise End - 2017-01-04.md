@@ -1460,7 +1460,13 @@ Yep.
 Eminently rewatchable. One of those intense sequences ever, both in the cold open and also in like first third of the movie,
 
 [00:38:47] Adam:  
-Dude. That that is unbelievable.
+Dude, that...
+
+[00:38:48] Norm:  
+That first third.
+
+[00:38:49] Adam:  
+That's unbelievable.
 
 [00:38:50] Norm:  
 The car.
