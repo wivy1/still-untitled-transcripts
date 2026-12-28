@@ -439,16 +439,16 @@ At least it felt like it had a plan. Yeah,
 [00:11:48] Will:  
 Yeah. So, the theater that I went to see this in Japan Town because that's where I could get tickets on Friday afternoon after it opened. They had a sign on the door as you walked out that said, " Hey, don't talk about the film until you're out of the lobby."
 
-[00:11:59] Adam:  
+[00:12:02] Adam:  
 Nice,
 
-[00:11:59] Will:  
+[00:12:03] Will:  
 Because the people for the next showing were lined up.
 
-[00:12:02] Adam:  
+[00:12:04] Adam:  
 Yeah,
 
-[00:12:02] Will:  
+[00:12:05] Will:  
 There is literally nothing you can say about this film that's not going to spoil it. I think
 
 [00:12:08] Adam:  
@@ -1621,17 +1621,17 @@ Yeah. Tilda Swinton. I mean, just being where he's like, " No, I'm going to take
 [00:38:23] Norm:  
 Push you to the astral plane, and then she does the Doc Brown chalkboard explanation of the timeline.
 
-[00:38:26] Adam:  
+[00:38:31] Adam:  
 Yes.
 
-[00:38:26] Norm:  
+[00:38:32] Norm:  
 And which the rules are different, not Back to the Future rules.
 
-[00:38:30] Adam:  
+[00:38:34] Adam:  
 But
 
-[00:38:30] Norm:  
-It doesn't matter what you do as long as the stones are in place. If the stones are in place, time will reconcile itself. Accept it, deal with it. That's yeah.
+[00:38:34] Norm:  
+It doesn't matter what you do as long as the stones are in place. If the stones are in place, time will reconcile itself. Accept it, deal with it. That's the end.
 
 [00:38:41] Will:  
 I love that they say Back to the Future rules are bullshit, and then they completely do the Back to the Future thing and put all the people in their pasts where they have to like avoid interacting with their past selves. It's absolutely lovely.

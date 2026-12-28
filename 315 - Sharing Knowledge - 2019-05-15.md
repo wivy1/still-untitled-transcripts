@@ -295,16 +295,16 @@ I know.
 [00:10:18] Kevin:  
 Yeah, but no. But if you do a search, term do add solution.
 
-[00:10:18] Adam:  
+[00:10:22] Adam:  
 Yeah,
 
-[00:10:18] Kevin:  
+[00:10:22] Kevin:  
 Looking for something that's also very helpful.
 
-[00:10:18] Adam:  
+[00:10:24] Adam:  
 Oh, nice.
 
-[00:10:18] Kevin:  
+[00:10:24] Kevin:  
 Yes,
 
 [00:10:25] Norm:  

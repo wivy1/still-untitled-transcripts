@@ -715,7 +715,7 @@ I would, well, let's discuss offline.
 [00:45:39] Adam:  
 All right.
 
-[00:45:39] Will:  
+[00:45:43] Will:  
 The thing that his yeah his commentaries are very good. That's all I'll say. Anyway, yeah. I think you might as well wrap it up.
 
 [00:45:51] Adam:  

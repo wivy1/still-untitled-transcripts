@@ -823,19 +823,19 @@ Great. Thank you so much. Where can people find out more about you, Groggport? G
 [00:36:13] Greg:  
 Well, that’s good. I am. I am shit at social media. I think you probably just go.
 
-[00:36:13] Will:  
+[00:36:16] Will:  
 Shit at social media?
 
-[00:36:13] Greg:  
+[00:36:17] Greg:  
 Yeah, there you go. So there's not many. There's no choices there. But if you go to wetaworkshop.co.nz or magicleap.com, I'm sure they'll tell you what we're doing.
 
-[00:36:13] Will:  
+[00:36:27] Will:  
 So much.
 
-[00:36:13] Greg:  
+[00:36:27] Greg:  
 All right.
 
-[00:36:13] Adam:  
+[00:36:28] Adam:  
 Thanks, everybody.
 
 [00:36:31] Norm:  

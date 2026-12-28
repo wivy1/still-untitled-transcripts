@@ -178,7 +178,7 @@ I will tell you we found a real happy place this on Friday I think I just spoole
 [00:12:10] Will:  
 Oh I watched that last night
 
-[00:12:10] Adam:  
+[00:12:13] Adam:  
 Our best friends have also been burning through it is so it is such dense comedy it's been activating my brain and reminding me of how great it was when it was first airing which was like '07 '08 am I right about that
 
 [00:12:27] Will:  
