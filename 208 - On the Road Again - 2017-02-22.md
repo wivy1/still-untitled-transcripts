@@ -617,7 +617,7 @@ There’s Hellboy news?
 Well, the news is there's no news. The news is the there's no not going to ever be any more Hellboy news, which is the project is totally dead, and they really can't get it going.
 
 [00:34:18] Norm:  
-He made his good faith effort. I think he polled on Twitter how many people would want to see it, and when it reached a certain amount of likes and retweets, and it far surpassed his benchmark. He met with all the principals, everyone that would be involved, and it just it wasn't meant to be. So it's a good reason to go back and rewatch the two Hellboys that we did get to appreciate the fact that we got those movies.
+He made his good faith effort. I think he polled on Twitter how many people would want to see it, and when it reached a certain amount of likes and retweets, and it far surpassed his benchmark, he met with all the principals, everyone that would be involved, and it just it wasn't meant to be. So it's a good reason to go back and rewatch the two Hellboys that we did get to appreciate the fact that we got those movies.
 
 [00:34:40] Will:  
 I actually rewatched those recently, and they are they hold up spectacularly.
