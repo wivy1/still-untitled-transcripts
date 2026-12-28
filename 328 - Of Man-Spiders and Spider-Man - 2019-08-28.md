@@ -956,7 +956,7 @@ It's a really it's an amazing convention, and I found it really thrilling. I was
 Yeah, I figured you were already working on it.
 
 [00:23:27] Norm:  
-They were saying that those sunglasses, which are the sunglasses or the glasses that Robert Downey Jr. wears in like the previous films, right? The big ones they only look that way because Robert Downey Jr. is the only person could pull those off as Iron Man as a prop choice. Like the actors pick their hairstyle, pick their props, and glasses, and yeah, he could pick for the Tony Stark character. That's the one; no one could pull it off, and that's why they look so goofy.
+They were saying that those sunglasses, which are the sunglasses or the glasses that Robert Downey Jr. wears in like the previous films, right? The big ones they only look that way because Robert Downey Jr. is the only person who could pull those off as Iron Man as a prop choice. Like the actors pick their hairstyle, pick their props, and glasses, and yeah, he could pick for the Tony Stark character. That's the one; no one could pull it off, and that's why they look so goofy.
 
 [00:23:52] Adam:  
 They're awesome,

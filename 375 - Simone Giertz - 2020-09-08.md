@@ -110,7 +110,7 @@ wrap it up all together.
 And I also feel like part of the lockdown was it was almost like a reset for everyone. I don't know if it was like a permission for people to because people were more lax in terms of at least initially deadlines and being patient about you know where everyone was, in which we all are. But I enjoyed that aspect of it for sure. That it felt like okay, if everyone's at home, everyone's working in there. There's no travel for sure. It was freeing in some way.
 
 [00:05:53] Simone:  
-No, I mean, yeah, because it was freeing. I know that we talked about this, Adam or like feeling guilty for spending time on things you care about.
+No, I mean, yeah, because I know that we talked about this, Adam or like feeling guilty for spending time on things you care about.
 
 [00:06:03] Adam:  
 Yeah.
