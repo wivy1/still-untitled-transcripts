@@ -98,7 +98,7 @@ It's a real city.
 I love it a little bit. Yeah.
 
 [00:00:54] Adam:  
-Well, there are a lot of great food and great stores, and crafts. People have moved into Cleveland. Cost of living is very low and what you end up with. Is a midwestern city that is very urbane and very familiar to a coastal attached person like me, like myself. I felt very at home in Cleveland.
+Well, there are a lot of great food and great stores, and craftspeople have moved into Cleveland. Cost of living is very low and what you end up with. Is a midwestern city that is very urbane and very familiar to a coastal attached person like me, like myself. I felt very at home in Cleveland.
 
 [00:01:14] Will:  
 It's on the Ohio River, right?
