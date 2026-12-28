@@ -755,7 +755,7 @@ This isn't going to go the way you expect it to go. What do you want me to do? W
 Yeah,
 
 [00:26:21] Will:  
-And then he goes it like literally does that at the end of the movie. He tells Kylo Ren everything he said is wrong. He tells Rey everything she says about the Force is wrong. And then it's all it all ends up being true. It's all foreshadowed. The whole movie is foreshadowed. Exquisitely, in the same way that Brick and Looper are, frankly,
+And then he goes it like literally does that at the end of the movie. He tells Kylo Ren, "Everything you said is wrong." He tells Rey everything she says about the Force is wrong. And then it's all it all ends up being true. It's all foreshadowed. The whole movie is foreshadowed. Exquisitely, in the same way that Brick and Looper are, frankly,
 
 [00:26:39] Norm:  
 Interesting. Same with the other character development, like Rose. When

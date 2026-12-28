@@ -401,7 +401,7 @@ And also, I mean, we haven't talked about it at all, but Ted's personal life, wh
 It is that is a really intense thing to witness his emotional landscape. Again, he is not a he's not perfect in any by any metric by any stretch of the imagination, but he's also okay with himself in a way that I have met few people who are that okay with themselves. You know,
 
 [00:31:53] Joey:  
-Yeah, having that dinner with the reporter, or like just spending the day with the reporter, like he's like this embodiment of what the entire country thinks of him when all these people, and he's just he's okay, just like going to the dinner and saying, hey, the waiter at this restaurant, you should meet this guy. You two are great guys. You be friends. Like, wow, what a,
+Yeah, having that dinner with the reporter, or like just spending the day with the reporter, like he's like this embodiment of what the entire country thinks of him with all these people, and he's just he's okay, just like going to the dinner and saying, hey, the waiter at this restaurant, you should meet this guy. You two are great guys. You be friends. Like, wow, what a,
 
 [00:32:13] Adam:  
 And you know that that's what's going to happen. You know that this like jaded bohemian reporter Trent Kim of the Independent or whatever his name is, and that crazy like mop of hair he's got. And you know that oh, Ted's going to win him over in this episode. But still, the way Ted wins him over, you really get the psychological weight of what it is for the reporter to like really witness. Wow, this guy's trying to win me over, and it's freaking working because he's remarkable.

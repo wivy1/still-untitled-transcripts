@@ -914,7 +914,7 @@ And the thing is, it turns out that can expand even further. So if when you get 
 You're getting excited, Will.
 
 [00:28:56] Will:  
-I know, I know. The squares. I've been thinking about it since I played it last night. The squares are each like a little mini representation of the other players' board, so you can see the other 98 players' boards pretty much all the time, just little tiny thumbnails of them. And it ends up being like this really mentally stimulating, like you doing the Tetris part, which is hard and gets going really really fast by the end, but also managing whether you're attacking people to like knock. There's this whole other badge thing we haven't even talked about. Doesn't matter. But yeah, it ends up being really really complicated and interesting. So
+I know, I know. The squares. I've been thinking about it since I played it last night. The squares are each like a little mini representation of the other players' board, so you can see the other 98 players' boards pretty much all the time, just little tiny thumbnails of them. And it ends up being like this really mentally stimulating, like you're doing the Tetris part, which is hard and gets going really really fast by the end, but also managing whether you're attacking people to like knock. There's this whole other badge thing we haven't even talked about. Doesn't matter. But yeah, it ends up being really really complicated and interesting. So
 
 [00:29:27] Kishore:  
 The game must have crazy phases because early when there's so many players. It must have like a rhythm to it. ,

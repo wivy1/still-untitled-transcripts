@@ -629,7 +629,7 @@ there's a bunch of interesting things happening in different. There's Afrofuturi
 I remember that. I've never seen in person. I saw the schematics for it.
 
 [00:27:01] Will:  
-God, it was so good. They made it for Burning Man first, and they brought it to Maker Faire, and I think 2010 or 2011.
+God, it was so good. They made it for Burning Man first, and they brought it to Maker Faire in, I think, 2010 or 2011.
 
 [00:27:06] Adam:  
 Yes,
