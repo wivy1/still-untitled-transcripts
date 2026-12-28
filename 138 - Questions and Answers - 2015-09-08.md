@@ -920,7 +920,7 @@ It is unbelievable.
 Okay, all right. So I'm not going to watch it tonight because tonight it turns out that my wife, Mrs. Don't Try This, has not seen Ocean's Eleven.
 
 [00:33:25] Will:  
-Oh, that's so good! Hold on the Clooney one.
+Oh, that's so good! Hold on. The Clooney one?
 
 [00:33:28] Adam:  
 Yeah,

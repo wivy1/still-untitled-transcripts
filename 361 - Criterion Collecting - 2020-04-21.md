@@ -44,7 +44,7 @@ Also turning off a breaker and changing a light switch is a very satisfying home
 Yeah, it's like 20 minutes if everything goes right, and it feels really good when it's done. And then we have these fancy new light switches, which is really nice.
 
 [00:01:54] Adam:  
-Right, and trying to read the tiny, tiny, tiny, minuscule, microscopic print on the Lutron. Poster that comes with every switch in 45 languages, the Rosetta Stone of Lutron.
+Right, and trying to read the tiny, tiny, tiny, minuscule, microscopic print on the Lutron poster that comes with every switch in 45 languages, the Rosetta Stone of Lutron.
 
 [00:02:08] Will:  
 I mean, look at one point, the aliens are going to find that, and they'll have figured out whatever language they'll have one language they understand, and that Lutron switch is going to let them decode all of the other languages. So,

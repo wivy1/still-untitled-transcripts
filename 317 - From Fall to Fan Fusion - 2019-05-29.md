@@ -707,7 +707,7 @@ About the screenplay?
 No,
 
 [00:19:10] Will:  
-So that movie had rewrites. Gary Whitta, a friend of the site and Rogue One screenwriter, posted about yesterday. I'll dig out the link and send it to you, so you can put in the show notes, and you should absolutely read it because it goes through and it compares the original draft that somebody found, yeah, unearthed recently,
+So that movie had rewrites. Gary Whitta, a friend of a friend of the site and Rogue One screenwriter, posted about yesterday. I'll dig out the link and send it to you, so you can put in the show notes, and you should absolutely read it because it goes through and it compares the original draft that somebody found, yeah, unearthed recently,
 
 [00:19:30] Adam:  
 right

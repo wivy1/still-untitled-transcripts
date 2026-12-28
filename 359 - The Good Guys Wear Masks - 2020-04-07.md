@@ -257,10 +257,10 @@ Norm. When society comes back again, we got to bring Angus MacLane back to finis
 It's yep, it's on the list, absolutely.
 
 [00:15:48] Adam:  
-I actually I, Will, I shot two one day builds last week on my phone.
+Actually, Will, I shot two one day builds last week on my phone.
 
 [00:15:57] Norm:  
-You went through a whole roller coaster of of emotions that week. I want I want to talk about that because it started after we recorded the podcast with you doing a live stream.
+You went through a whole roller coaster of emotions that week. I want to talk about that because it started after we recorded the podcast with you doing a live stream.
 
 [00:16:07] Unknown speaker (Will or Norm):  
 Yeah.
