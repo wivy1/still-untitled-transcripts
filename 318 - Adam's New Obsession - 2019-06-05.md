@@ -845,7 +845,7 @@ It's later in the fall.
 Yeah, it's as always.
 
 [00:20:27] Adam:  
-All right. So I am making no judgments. Whatsoever about how much shittier or better my music experience is going to be? The bar is already so low, Apple. All you can do is jump over it.
+All right. So I am making no judgments whatsoever about how much shittier or better my music experience is going to be. The bar is already so low, Apple. All you can do is jump over it.
 
 [00:20:38] Will:  
 I just switched to Spotify, and I don't care anymore.

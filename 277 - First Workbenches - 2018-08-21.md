@@ -641,7 +641,7 @@ No, no, no, no! Just the formal layout.
 [unclear: Okay / Oh, okay].
 
 [00:28:31] Adam:  
-And he liked using other people's aesthetic layout, and then working on his own color and distribution in there. He would take a picture with a film camera, have it developed as a slide, put it in a slide projector, project a slide.
+And he liked using other people's aesthetic layout, and then working on his own color and distribution in there. He would take a picture with a film camera, have it developed as a slide, put it in a slide projector, project the slide.
 
 [00:28:44] Kayte Sabicer:  
 Perfect.
