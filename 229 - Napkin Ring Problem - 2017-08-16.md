@@ -1322,7 +1322,7 @@ That's awesome.
 That's three people on it.
 
 [00:28:50] Will:  
-[unclear: it / …], and then like once you had it up and working, everything was kind of worked itself out.
+And then like once you had it up and working, everything was kind of worked itself out.
 
 [00:28:54] Norm:  
 A little bit of troubleshooting, but mostly.

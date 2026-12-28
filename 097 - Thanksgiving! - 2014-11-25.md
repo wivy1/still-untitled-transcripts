@@ -506,7 +506,7 @@ They have great food.
 Every day.
 
 [00:10:26] Will:  
-I think they have a turkey dinner most of the time. [unclear: They probably do.] It might be one of their weekly blue plates. I've had turkey dinner not on Thanksgiving,
+I think they have a turkey dinner most of the time. They probably - It might be one of their weekly blue plates. I've had turkey dinner not on Thanksgiving,
 
 [00:10:32] Norm:  
 And people ask for recommendations about San Francisco all the time. Tommy's Joynt, you can't miss it. It's on Van Ness, Geary or O'Farrell, Geary, I think, O'Farrell. And then there is a big it's the mural on the side of the wall.

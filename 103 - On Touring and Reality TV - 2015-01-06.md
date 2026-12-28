@@ -920,7 +920,7 @@ And when I go through cities like New York and L. A. , this time in L. A. , I th
 Well, you're gonna have to do it somewhere else in L. A. Next year. Now that you've.
 
 [00:23:56] Adam:  
-I still there's still a doorman.
+There's still a doorman.
 
 [00:23:58] Frank Ippolito:  
 Yeah,

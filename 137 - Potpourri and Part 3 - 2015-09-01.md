@@ -821,7 +821,7 @@ Which has the added advantage of maybe working.
 Yeah,
 
 [00:22:28] Adam:  
-which is exactly how it kind of worked out because yes, it was a panacea. I mean, he wrote it in that the governments of the world did sort of join together and like. Yeah, this is better than the alternative, [unclear: which is/was is/was just,] we all just sit around twiddling our thumbs,
+which is exactly how it kind of worked out because yes, it was a panacea. I mean, he wrote it in that the governments of the world did sort of join together and like. Yeah, this is better than the alternative, which is, we all just sit around twiddling our thumbs,
 
 [00:22:41] Will:  
 or everybody starts murdering everybody.

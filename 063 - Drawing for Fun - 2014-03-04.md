@@ -569,7 +569,7 @@ Right, right.
 I mean that's the, that's a key,
 
 [00:11:07] Adam:  
-Right? Yeah, that is totally [unclear: your] -
+Right? Yeah, that is totally your -
 
 [00:11:08] Will:  
 Because you're not as intimately familiar with that as you are with the thing that we're not talking about.
