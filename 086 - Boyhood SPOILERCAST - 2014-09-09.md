@@ -899,7 +899,7 @@ Is it all the way the same time of year?
 No.
 
 [00:22:45] Will:  
-Oh, so sometimes it's summertime. Is it sometimes fall? sometimes it’s spring, in whatever.
+Oh, so sometimes it's summertime. Is it sometimes fall? Sometimes it’s spring, in whatever.
 
 [00:22:45] Adam:  
 It's not even It’s Austin, it’s Texas. Yeah. The seasons are

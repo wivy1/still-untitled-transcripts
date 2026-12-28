@@ -176,7 +176,7 @@ So yeah,
 Nights in San Francisco have been bumming us out.
 
 [00:03:16] Will:  
-Are you guys? If it's yellow, letting it mellow.
+Are you guys, if it's yellow, letting it mellow?
 
 [00:03:19] Adam:  
 Yeah, well, yeah.

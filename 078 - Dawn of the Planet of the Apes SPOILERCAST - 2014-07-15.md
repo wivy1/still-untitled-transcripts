@@ -1076,7 +1076,7 @@ He came out and talked about the making the film.
 Very gracious.
 
 [00:23:49] Will:  
-Did he? Was he the director of the first film too? or was it someone else?
+Did he? Was he the director of the first film too, or was it someone else?
 
 [00:23:51] Norm:  
 Okay. I think it was someone else.

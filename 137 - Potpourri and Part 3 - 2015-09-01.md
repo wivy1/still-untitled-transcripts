@@ -947,7 +947,7 @@ Art
 Oh right right theater is the first thing that comes back after the apocalypse
 
 [00:27:41] Adam:  
-right. And I really believe, and when I say theater, I don't mean putting on full costumes and doing a dance routine, but I mean telling each other stories and making those stories have a greater impact. The development of storytelling, theater is just the natural extension of storytelling, as film is, as any other art form is. And I would be interested to see what kind of art would survive after 5,000 years. What it would look like. What it would feel.
+Right. And I really believe, and when I say theater, I don't mean putting on full costumes and doing a dance routine, but I mean telling each other stories and making those stories have a greater impact. The development of storytelling, theater is just the natural extension of storytelling, as film is, as any other art form is. And I would be interested to see what kind of art would survive after 5,000 years. What it would look like. What it would feel.
 
 [00:28:10] Norm:  
 And how storytelling informs the culture,

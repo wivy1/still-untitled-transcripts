@@ -20,7 +20,7 @@ We are in an unusual. If you don't watch other tested content, this is a shockin
 I've done one podcast from here before.
 
 [00:00:14] Will:  
-Oh yeah, yeah, yeah. With several, you've been on Octobercast.  a couple of times.
+Oh yeah, yeah, yeah. With several, you've been on Octobercast a couple of times.
 
 [00:00:17] Adam:  
 Yes, yes, yes. But this is it's rare that Still Untitled gets recorded here in the tested home office.

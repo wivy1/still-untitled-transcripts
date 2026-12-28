@@ -776,7 +776,7 @@ Right, because there's no way anyone in current EVA suits could
 Get in and out in 10 minutes.
 
 [00:20:23] Norm:  
-Could also like load up boulders.  and actually do mechanical work.
+Could also like load up boulders and actually do mechanical work.
 
 [00:20:23] Adam:  
 Yeah, no, no, no. And he says that in the beginning. He's like, " Oh, that's the one thing we've really improved as EVA suits," but he doesn't say how.

@@ -671,7 +671,7 @@ Yeah.
 Right. This is like you get so familiar with the way people are talking, what they're talking about. You realize, oh, that must be a transition from this to that. And yet,
 
 [00:15:53] Norm:  
-Well, could you imagine that?? You'd seen the stage.
+Well, could you imagine that you'd seen the stage?
 
 [00:15:56] Adam:  
 I had seen the stage from the Grammys. I'd watched the White House clips. I'd watched.

@@ -188,7 +188,7 @@ Well, there you go. That was the first time I got to see anything I worked on.
 Wait. So how was that? Right. So you worked on it.
 
 [00:04:15] Frank:  
-It was the coolest thing ever. Like it was my first time on set. on real set. It was my first time working with a lot of these really big makeup artists, like Joel Harlow and Todd McIntosh, and I met a lot of really great guys that really helped me out a lot in the beginning of my career, and that was pretty cool, and I still think Buffy's a pretty you know epic show as far as like creature of the week kind of stuff.
+It was the coolest thing ever. Like it was my first time on set, on real set. It was my first time working with a lot of these really big makeup artists, like Joel Harlow and Todd McIntosh, and I met a lot of really great guys that really helped me out a lot in the beginning of my career, and that was pretty cool, and I still think Buffy's a pretty you know epic show as far as like creature of the week kind of stuff.
 
 [00:04:37] Adam:  
 Buffy is amazing. Buffy was really amazing. They had a lot of fun with their makeup. They had a lot of fun within their budget, and because the drama was so good and the writing was so good, you often didn't mind that sometimes the makeups were a little bit crunchy.
