@@ -719,10 +719,10 @@ Okay.
 It's worth seeing.
 
 [00:20:39] Adam:  
-The tweet that I saw was " Ad Astra" is Latin for " good first hour." It's Latin
+The tweet that I saw was " Ad Astra" is Latin for " good first hour."
 
 [00:20:47] Norm:  
-for " to the stars," Adam. But that wasn't the best. Oh my god! Without, I mean, you guys have seen the trailer, right? No. You know the general premise, yeah? Kind of,
+It's Latin for " to the stars," Adam. But that wasn't the best. Oh my god! Without, I mean, you guys have seen the trailer, right? No. You know the general premise, yeah? Kind of,
 
 [00:20:56] Will:  
 right?

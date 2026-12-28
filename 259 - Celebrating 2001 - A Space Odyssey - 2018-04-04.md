@@ -614,7 +614,13 @@ Yeah, and
 I didn't know about this.
 
 [00:15:14] Norm:  
-The Onewheel turns out is a fantastic. Like production vehicle, yeah, to getting around on a big on a set on location,
+The Onewheel turns out is a fantastic, like, production vehicle.
+
+[00:15:18] Adam:  
+Yeah.
+
+[00:15:19] Norm:  
+To getting around on a big on a set on location,
 
 [00:15:22] Adam:  
 going to check a camera 500 feet away,

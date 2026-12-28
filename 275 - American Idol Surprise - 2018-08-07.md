@@ -605,7 +605,13 @@ Lee DeWyze.
 50 million people watched
 
 [00:16:25] Adam:  
-Lee DeWyze is the name of the guy who won that year. I'm remembering Kristen Bowersox because I think I they were both amazing. Yeah, and I slightly preferred her, but he won because teenage girls.
+Lee DeWyze is the name of the guy who won that year. I'm remembering Kristen Bowersox because I think I they were both amazing.
+
+[00:16:31] Will:  
+Yeah.
+
+[00:16:32] Adam:  
+And I slightly preferred her, but he won because teenage girls.
 
 [00:16:35] Will:  
 Well, so the thing about American Idol back then I don't think American Idol's even on anymore. But the thing about American Idol back then
