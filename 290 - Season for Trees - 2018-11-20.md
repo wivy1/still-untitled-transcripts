@@ -544,7 +544,7 @@ Oh no!
 [00:18:12] Adam:  
 And so. I'm I. This is the first news I have at 6 a.m. and I'm like, oh, and I start to think, okay, let's be positive about this. What are all the things they could have hurt on the TV that won't destroy it? Maybe they knocked the speaker grill off. Maybe they dented the outer frame. And so I said, hoping for a certain kind of answer, I said, " What happened, buddy?" And he said, " Something colorful."
 
-[00:18:37] Unknown speaker (Adam then Will then Adam, or Kayte then Will):  
+[00:18:37] Will:  
 Oh, no, the magic got out.
 
 [00:18:41] Adam:  

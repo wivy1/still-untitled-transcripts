@@ -466,7 +466,7 @@ Oh,
 [00:10:46] Norm:  
 yeah, yeah. But he is the perfectly '80s actor to bring into a show to pay tribute to the '80s,
 
-[00:10:52] Unknown speaker (Adam or Norm):  
+[00:10:52] Norm:  
 Cause you’d be like, hey, it’s that guy,
 
 [00:10:52] Norm:  
