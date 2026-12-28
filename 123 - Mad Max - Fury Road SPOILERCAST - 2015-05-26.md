@@ -1181,7 +1181,7 @@ Some great stuff
 The rock crawlers.
 
 [00:32:13] Will:  
-Oh yeah, yeah, all the big monster trucks,
+Oh yeah, yeah, the big monster truck,
 
 [00:32:15] Adam:  
 skull motifs. Yeah, it's wonderful. Go see it.

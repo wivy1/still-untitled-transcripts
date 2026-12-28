@@ -137,7 +137,7 @@ Okay, that's a pretty peppy car for a kid. Like I learned to drive on a. Brown, 
 Wow!
 
 [00:03:57] Will:  
-So they just did. It's the only year that they that wagon existed.
+So they just - it's the only year that that wagon existed.
 
 [00:04:01] Adam:  
 I learned in a Toyota pickup truck.
