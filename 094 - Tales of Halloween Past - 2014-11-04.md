@@ -542,7 +542,7 @@ so Norm's already had his childhood.
 Yes,
 
 [00:13:11] Will:  
-well, I mean, we know his childhood. Norm's inner child is a
+Well, I mean, we know his childhood. Norm's inner child is a
 
 [00:13:14] Norm:  
 that’s why I got to go back to the Disneyland.

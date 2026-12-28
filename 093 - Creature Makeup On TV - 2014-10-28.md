@@ -275,7 +275,7 @@ What was that?
 Something fell off of a shelf. It's all good. It looks like a knee pad. It looks like a cup.
 
 [00:06:28] Adam:  
-No, an actual athletic cup fell from somewhere onto somewhere. Only in my cave does something drop, and it turns out to be an athletic. cup.
+No, an actual athletic cup fell from somewhere onto somewhere. Only in my cave does something drop, and it turns out to be an athletic cup.
 
 [00:06:36] Will:  
 I must have dropped that. Sorry.
@@ -395,7 +395,7 @@ And the whole time at ILM, I only ran into a couple of people who were like that
 Yeah.
 
 [00:09:51] Adam:  
-yeah. I mean, and one was actually one was really open about it. I said, " Do you mind if I take pictures of the thing you're doing?" And he said, " Yeah, but I'm not going to tell you everything I know about it." And I was like, " Really?" And he goes, " Yeah, I know that's weird, but it's one of the things I get hired for a lot." And wow, I said that I'm sad about that. And he was like, " Yeah, I know.
+Yeah. I mean, and one was actually one was really open about it. I said, " Do you mind if I take pictures of the thing you're doing?" And he said, " Yeah, but I'm not going to tell you everything I know about it." And I was like, " Really?" And he goes, " Yeah, I know that's weird, but it's one of the things I get hired for a lot." And wow, I said that I'm sad about that. And he was like, " Yeah, I know.
 
 [00:10:19] Frank:  
 All right,

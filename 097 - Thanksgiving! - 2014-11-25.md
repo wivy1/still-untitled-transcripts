@@ -254,7 +254,7 @@ Their suitcase fucking fits.
 Yeah,
 
 [00:05:03] Will:  
-they don't have six kids attached to them.
+They don't have six kids attached to them.
 
 [00:05:05] Adam:  
 But at the holidays, you're behind some guy who's like, " Really, take off my shoes? What will they think of next?"
@@ -542,7 +542,7 @@ If you're reading a screenplay and it says the setting is a dive bar with a wood
 So so anyway, the wife and kids are meeting me in Montreal, and we're gonna have a French dinner.
 
 [00:11:32] Will:  
-enjoy your poutine, Canuck.
+Enjoy your poutine, Canuck.
 
 [00:11:33] Adam:  
 Poutine, you bet we're having poutine, and yeah,
@@ -641,7 +641,7 @@ My parents aren't from the south, by the way. They just lived there.
 All right. A friend of mine. Dated a guy whose family was quite religious, of a Christian fundamentalist point of view, and she was Jewish, so they viewed her, to put it mildly, as somewhat Satan,
 
 [00:14:01] Will:  
-yeah.
+Yeah.
 
 [00:14:01] Adam:  
 Like. But they warmed to her, and they wanted to show her their Christian ways, and so she was going back to his family's house over Thanksgiving, and they were like, " Oh, you are going to get to have the candle salad." Listeners who know what candle salad is, you'll see this coming, but it's an amazing thing. So she's she gets there right to his. I can't even remember where they're from, but it was somewhere in the south.
@@ -785,7 +785,7 @@ Absolutely, that's what he does every Thanksgiving.
 Okay. Okay. Just we've never been there for Thanksgiving before.
 
 [00:17:36] Adam:  
-I went to dinner at. I went to dinner at Jamie's house once.
+I went to dinner at Jamie's house once.
 
 [00:17:42] Will:  
 Okay,
@@ -1058,7 +1058,7 @@ Wow! Did they just drop?
 Their heads exploded. It was under. They were like, "Wow,"
 
 [00:24:57] Will:  
-that's so good!
+That's so good!
 
 [00:24:58] Norm:  
 And it wasn't even Christmas.

@@ -425,7 +425,7 @@ Yeah, it totally does.
 So back to the beginning, the blight. I think the portrayal of Earth, the desolate future, I think was beautiful.
 
 [00:09:31] Adam:  
-I thought it was. I agree. I thought it was beautiful. I thought the actress that plays Matthew McConaughey's daughter was. amazing.
+I thought it was. I agree. I thought it was beautiful. I thought the actress that plays Matthew McConaughey's daughter was amazing.
 
 [00:09:36] Will:  
 she was so good,
