@@ -911,7 +911,7 @@ That's when he turns her into Harley Quinn.
 Right. Oh, and I didn't think much of Jared Leto's Joker.
 
 [00:25:40] Will:  
-I like Jared Leto's Joker. That's a tough. That's a tough thing to walk into.
+I like Jared Leto's Joker. That's a tough thing to walk into.
 
 [00:25:44] Adam:  
 It is. It is totally. I would be remiss if I didn't. I wanted to cover this. My the 2001 suits that Hadfield and I wore at Comic Con. People wanted to know where they came from and what their provenance is. The helmets and silver soft suits.

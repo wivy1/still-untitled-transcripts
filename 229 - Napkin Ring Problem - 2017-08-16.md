@@ -1379,7 +1379,7 @@ If you’re traveling. If you are traveling, Michael Stevens and I turned out to
 Well.
 
 [00:29:58] Will:  
-This is like your. This is like your restaurant tip, right? Like go look and see if Parts Unknown has been.
+This is like your restaurant tip, right? Like go look and see if Parts Unknown has been.
 
 [00:30:06] Adam:  
 See if Anthony Bourdain has been there. You should go eat there.

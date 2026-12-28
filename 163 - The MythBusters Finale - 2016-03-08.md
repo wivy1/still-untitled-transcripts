@@ -689,7 +689,7 @@ I'm erring towards the camera car that I can see because that means I can avoid 
 Yeah,
 
 [00:20:59] Adam:  
-I don't want to err towards the camera car. I can't see on my right because I don't want to. I don't want to hurt him. Now that's being driven by a professional cop training driver, Brian. So I know he knows enough to stay safe. But again, I'm in the 60,000 pound vehicle. I want to keep it away from everybody. So I'm using touch. I'm using sight, and I'm. We put up street signs that had each year on them, and I'm using those to gauge my direction. It was. I said this to you guys on the podcast right afterwards. It was without a doubt the best driving I've ever done in my professional life.
+I don't want to err towards the camera car. I can't see on my right because I don't want to hurt him. Now that's being driven by a professional cop training driver, Brian. So I know he knows enough to stay safe. But again, I'm in the 60,000 pound vehicle. I want to keep it away from everybody. So I'm using touch. I'm using sight, and I'm. We put up street signs that had each year on them, and I'm using those to gauge my direction. It was. I said this to you guys on the podcast right afterwards. It was without a doubt the best driving I've ever done in my professional life.
 
 [00:21:36] Will:  
 Did you guys put the last couple of vans in the funnel on purpose, or was that just a happy accident?

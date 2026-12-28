@@ -650,7 +650,7 @@ No owl shot, man. And it's that's. I really respect that. I really like. I love 
 What is your relationship with a movie like this? We're in the pre watching it. You’re in post now. So are you in the future?
 
 [00:33:41] Adam:  
-I'm sitting here thinking. All I have to do is shut the fuck up. I'm like not telling anybody. I'm going to see. I'm going to see it with my wife in a couple of weeks, and I'm not telling her a damn thing.
+I'm sitting here thinking. All I have to do is shut the fuck up. I'm like not telling anybody. I'm going to see it with my wife in a couple of weeks, and I'm not telling her a damn thing.
 
 [00:33:51] Norm:  
 But how do you process your relationship with the film now? Post film, are you going through all the interviews now? Going through all the trailers?

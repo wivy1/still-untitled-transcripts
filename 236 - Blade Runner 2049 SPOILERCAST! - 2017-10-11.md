@@ -524,7 +524,7 @@ Excellent. So yeah, that was with Paul and Storm and Travis McElroy and a bunch 
 Cool. Okay. So we get to the business at hand.
 
 [00:14:59] Norm:  
-Yeah. Let’s get to the business. I mean, the other big thing of Blade Runner. I think Kristen was asking us at the end of the show, " What was your favorite moment of the favorite moment of the weekend?" I think you were your panel, and I was trying to think about what my favorite moment of the weekend was, and was, well, I got to see Blade Runner.
+Yeah. Let’s get to the business. I mean, the other big thing of Blade Runner. I think Kristen was asking us at the end of the show, " What was your favorite moment of the weekend?" I think you were your panel, and I was trying to think about what my favorite moment of the weekend was, and was, well, I got to see Blade Runner.
 
 [00:15:15] Will:  
 Did you go see Blade? You saw Blade Runner while you were in New York?

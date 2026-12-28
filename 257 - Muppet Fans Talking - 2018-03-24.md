@@ -734,7 +734,7 @@ You need to bring somebody in,
 Call up somebody who knew to help coach us through this.
 
 [00:23:18] Will:  
-Oh, I think you need. I think you need guidance. I think we definitely need guidance.
+Oh, I think you need guidance. I think we definitely need guidance.
 
 [00:23:22] Adam:  
 What else has been going on?

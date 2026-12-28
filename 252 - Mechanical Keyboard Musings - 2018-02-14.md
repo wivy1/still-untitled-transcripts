@@ -155,7 +155,7 @@ The emoji.
 Sometimes we just want more information. I just more information would be fine.
 
 [00:04:06] Will:  
-I was thinking about this the other day as I was sitting looking at an order form, and I was like, " Man, they're charging me $6 for two-day shipping. I don't like this company. I'm not going to buy this. I'm going to go buy it someplace else." And I thought back to like probably the first time I mail-ordered anything with like with my money was when I built my first computer when I was maybe a sophomore in college, right? And at that time, like there was no Amazon. Newegg wasn't a thing. You went to some. you went to some terrible website like with like frames.
+I was thinking about this the other day as I was sitting looking at an order form, and I was like, " Man, they're charging me $6 for two-day shipping. I don't like this company. I'm not going to buy this. I'm going to go buy it someplace else." And I thought back to like probably the first time I mail-ordered anything with like with my money was when I built my first computer when I was maybe a sophomore in college, right? And at that time, like there was no Amazon. Newegg wasn't a thing. You went to some terrible website like with like frames.
 
 [00:04:32] Adam:  
 Yeah.

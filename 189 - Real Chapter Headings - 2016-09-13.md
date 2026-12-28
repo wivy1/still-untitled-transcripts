@@ -1259,7 +1259,7 @@ Yeah,
 in the comments, I want to hear those family stories.
 
 [00:31:25] Will:  
-I want to hear. I want to hear about the significant ones. Like yeah, maybe next week, Norm.
+I want to hear about the significant ones. Like yeah, maybe next week, Norm.
 
 [00:31:29] Norm:  
 Real chapter headings.
