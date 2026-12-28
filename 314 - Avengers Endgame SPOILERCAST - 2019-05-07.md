@@ -317,7 +317,7 @@ Tom Holland. They cast Black Panther before Ryan Coogler was brought in, before 
 Fascinating.
 
 [00:07:37] Norm:  
-So Brie Larson filmed her scenes in Endgame without the experience of having filmed Captain Marvel, and so she
+So Brie Larson filmed her scenes in Endgame without that experience of having filmed Captain Marvel, and so she
 
 [00:07:45] Will:  
 Knew what I just said. She knew she’s an ultimate badass.

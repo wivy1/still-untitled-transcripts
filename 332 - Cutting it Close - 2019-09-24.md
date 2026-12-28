@@ -1970,7 +1970,7 @@ Oh god, I so want there.
 Yeah, yeah. It was it's.
 
 [00:43:55] Adam:  
-Hey, if there are any producers of the boys who listen to this podcast and want tested to maybe do a one day build of a prop for next season, you let us know.
+Hey, if there are any producers of The Boys who listen to this podcast and want Tested to maybe do a one day build of a prop for next season, you let us know.
 
 [00:44:04] Will:  
 Oh, you're there.

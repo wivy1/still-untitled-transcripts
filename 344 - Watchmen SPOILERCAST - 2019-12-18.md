@@ -65,7 +65,7 @@ Oh, you made poor choices. I mean, it's nice to have friends, I guess, but Star 
 Yeah, I'm not seeing it tomorrow.
 
 [00:00:52] Will:  
-Neither am I. I'm going on Saturday. Thanks, Norm. By the way,
+Neither am I. I'm going on Saturday. Thanks, Norm, by the way.
 
 [00:00:56] Norm:  
 No problem. I bought tickets, and then I was able to relinquish the tickets so Will could buy those seats.
@@ -139,8 +139,8 @@ Right?
 [00:02:10] Will:  
 And I was just like, hey, that can't possibly be it. And then you go and look at the cutaway,
 
-[00:02:17] Adam:  
-Right? Right,
+[00:02:17] Norm:  
+Right, right.
 
 [00:02:17] Will:  
 And it's incredible. Yeah, yeah, his hands up, his head's down. He's looking at a TV that's in Big Bird's stomach. He's moving one arm with one the other hand.

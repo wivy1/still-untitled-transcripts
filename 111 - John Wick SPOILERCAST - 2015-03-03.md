@@ -68,10 +68,10 @@ Oh, I stole that joke from Addams Family Values with regard to Girl Scouts.
 Oh my God. Raul Julia, I will forever miss him. He's great as a villain in Tequila Sunrise.
 
 [00:01:53] Will:  
-Really? Mel
+Really?
 
 [00:01:54] Norm:  
-Gibson. Oh my God, you say that. You said that, and not. Street Fighter,
+I'm glad you say that. You said that, and not Street Fighter.
 
 [00:01:57] Adam:  
 Street Fighter. I have read about that.
@@ -878,7 +878,7 @@ So delicious. I mean, it just all of that. My really really good friend of mine 
 Oh yeah!
 
 [00:20:49] Adam:  
-Like you immediately know why. My buddy David is like, " That's that is." He's like, " I will write my whole life hoping to get a moment that tells that much story with that little action."
+Like you immediately know why. My buddy David is like, " That's - that is..." He's like, " I will write my whole life hoping to get a moment that tells that much story with that little action."
 
 [00:20:59] Will:  
 Well, because like if you think about that moment, it the whole time up until that point, you are thinking, " How is it that John Cusack ends up being an assassin?" Right?
