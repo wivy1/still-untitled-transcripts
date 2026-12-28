@@ -71,7 +71,7 @@ Well, Joey, so Joey just like the lead MythBusters cameraman Scott Sorensen, who
 Love Scott.
 
 [00:02:29] Adam:  
-They are the most importantly dangerous kind of cameraman, camera people, because they're editors and producers as well as being camera people. And unfortunately, reality television is rife with a lot of camera people who are excellent at their jobs, but their jobs are usually to button on at the beginning of the day and button off at the end and cover everything that happens in the middle. And the kind of storytelling that we like to do, it benefits so much from a Joey or a Scott who thinks like an editor and cuts. So that every shot has something moving in it as a rhythm that can be used for cutting,
+They are the most importantly dangerous kind of cameraman, camera people, because they're editors and producers as well as being camera people. And unfortunately, reality television is rife with a lot of camera people who are excellent at their jobs, but their jobs are usually to button on at the beginning of the day and button off at the end and cover everything that happens in the middle. And the kind of storytelling that we like to do, it benefits so much from a Joey or a Scott who thinks like an editor and cuts so that every shot has something moving in it as a rhythm that can be used for cutting,
 
 [00:03:04] Will:  
 Purposeful. And even more importantly, like they're paying attention to what's going on around them enough so that if something amazing is, if they if they get the sense, if Joey gets the sense that something amazing is going to happen, he's aware of what's going on around him enough that he gets set up to get that shot when it happens, and that's super rare.

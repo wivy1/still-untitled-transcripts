@@ -404,7 +404,7 @@ Mm-hmm.
 Bow before me.
 
 [00:10:11] Bill:  
-I mean, I'm I like to think I'm a little more humble than that, but yeah, we I quit my day job. I worked at Microsoft. Publishing video of all things, quit that in 2012. Started making props and costumes, turned that into a YouTube channel, turned that into books, and now we just moved into a new shop space, a real big kid shop space, not in my basement.
+I mean, I'm I like to think I'm a little more humble than that, but yeah, we I quit my day job. I worked at Microsoft, publishing video of all things, quit that in 2012. Started making props and costumes, turned that into a YouTube channel, turned that into books, and now we just moved into a new shop space, a real big kid shop space, not in my basement.
 
 [00:10:34] Adam:  
 So awesome!
@@ -542,7 +542,7 @@ Oh my gosh! Can I get a sample ring?
 Oh yeah. Oh, they'll send you one. Yeah.
 
 [00:14:03] Adam:  
-That's what. Okay, yeah, we gotta work on. I mean, yeah, it's hard to overstate what a massive effect foam construction has had on the prop and cosplay community. It has the ubiquity of camping mats and floor mats, and the cheapness of contact cement. I mean, just Comic Cons. Have become so much more. Just what people are doing with that stuff is so much. Every year, it gets more and more incredible. People are doing Hulkbuster armor,
+That's what. Okay, yeah, we gotta work on. I mean, yeah, it's hard to overstate what a massive effect foam construction has had on the prop and cosplay community. It has the ubiquity of camping mats and floor mats, and the cheapness of contact cement. I mean, just Comic Cons have become so much more. Just what people are doing with that stuff is so much. Every year, it gets more and more incredible. People are doing Hulkbuster armor,
 
 [00:14:32] Unknown speaker (Adam or Bill):  
 Almost actual size.

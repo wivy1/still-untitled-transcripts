@@ -107,7 +107,7 @@ Yeah.
 That's so cute and menacing.
 
 [00:02:47] Adam:  
-It's really cool. So you got to see how Spot Mini looks at a room. And then estimates the best and compiles the best way to move through that.
+It's really cool. So you got to see how Spot Mini looks at a room and then estimates the best and compiles the best way to move through that.
 
 [00:02:56] Norm:  
 And does it have a lidar spinner on top of its head?

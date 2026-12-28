@@ -308,7 +308,7 @@ Well, have you been to a couple of those, Adam, on the road?
 On this tour, no. But Norm, antique mall is the search term I have found that is the highest percentage for a cool place to go look at a bunch of weird stuff in any city you go to. Like there is no higher percentage because antique malls exist all over the country, and I love them. I love wandering through them. It's a place where I found a lot of great old tools old signs. It's great for Christmas shopping. Yeah, they're fantastic.
 
 [00:19:53] Norm:  
-And you get a sense of the trends between the eras. Like, oh, everyone had that Darth Vader mask. In the '80s, and it's in like half a dozen stalls where everyone had this type of you know this thing was very popular in the '60s. So it's like archaeological almost.
+And you get a sense of the trends between the eras, like, oh, everyone had that Darth Vader mask. In the '80s, and it's in like half a dozen stalls where everyone had this type of you know this thing was very popular in the '60s. So it's like archaeological almost.
 
 [00:20:12] Adam:  
 Yeah, exactly.

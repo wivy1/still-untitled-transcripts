@@ -418,22 +418,22 @@ I hate making things twice. It Drives me crazy.
 [00:13:41] Will:  
 Well and if you're like, so I was doing stuff with glue, and it turns out glue is pretty permanent.
 
-[00:13:41] Adam:  
+[00:13:48] Adam:  
 Yes.
 
-[00:13:41] Will:  
+[00:13:48] Will:  
 So when you're into that kind of thing, like I found, I initially thought, oh, I'll just get to this point, and then I'll wing it from here because I'll figure it out.
 
-[00:13:41] Adam:  
+[00:13:57] Adam:  
 Right.
 
-[00:13:41] Will:  
+[00:13:58] Will:  
 But that doesn't work.
 
-[00:13:41] Adam:  
+[00:13:59] Adam:  
 Yeah,
 
-[00:13:41] Will:  
+[00:13:59] Will:  
 No, you really
 
 [00:14:00] Adam:  

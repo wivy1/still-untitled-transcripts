@@ -89,7 +89,7 @@ So amazing, and the revelation of the trip was pointed out by my wife, who came 
 Oh, man.
 
 [00:03:47] Adam:  
-But she pointed out that the most remarkable thing about Aspen's flora. Is the aspen tree itself? So the aspen tree itself has small leaves, like the size of silver dollars.
+But she pointed out that the most remarkable thing about Aspen's flora is the aspen tree itself? So the aspen tree itself has small leaves, like the size of silver dollars.
 
 [00:04:02] Unknown speaker, Will or Norm:  
 Okay.
@@ -224,7 +224,7 @@ Where the topiary animals actually chased them down. Right,
 A fine CBS product.
 
 [00:06:41] Norm:  
-The one that Stephen King was the one he signed off on because he hated the movie. That one was shot, I believe. In the hotel, that was it that actually inspired the book.
+The one that Stephen King was the one he signed off on because he hated the movie. That one was shot, I believe, in the hotel, that was it that actually inspired the book.
 
 [00:06:49] Will:  
 That thing with the movie and the author of the book not agreeing with each other,

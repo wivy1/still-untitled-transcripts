@@ -188,7 +188,7 @@ Right, right. Time dilation and everything.
 Well, actually, I ended up saying like, well, I want faster than light travel, and that's because I was going the soft sci fi route at the time. I said I want faster than light travel, so I'll try to come up with something that breaks as few rules as possible. But anyway, that's not one of the elements that I would steal from Jacques. I have these other ideas for how aliens would work and stuff.
 
 [00:05:58] Adam:  
-That one of my favorite authors of all time is Raymond Chandler, who famously. Got his start writing for Black Mask and other pulp fiction magazines, and then his first books, actually, I think, yeah, his first few books are have big chunks of his early short stories lifted whole cloth and put in. And when I was first reading Chandler, I was I'm a completist, so I devoured everything. And now I actually can't read those original stories because I prefer the final form of the novel.
+That one of my favorite authors of all time is Raymond Chandler, who famously got his start writing for Black Mask and other pulp fiction magazines, and then his first books, actually, I think, yeah, his first few books are have big chunks of his early short stories lifted whole cloth and put in. And when I was first reading Chandler, I was I'm a completist, so I devoured everything. And now I actually can't read those original stories because I prefer the final form of the novel.
 
 [00:06:30] Andy:  
 Well, sure, that makes sense because he had more time to revise it and blend them in and stuff.

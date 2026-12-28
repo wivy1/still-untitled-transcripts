@@ -251,7 +251,7 @@ But I mean, all Star Wars is about that. Like Star Wars is always about the rela
 I also thought that the way in which it sheds the past Star Wars movies is really beautiful. That's not a spoiler; it's just a way in which philosophically this movie definitely steps out from the field and plants a really interesting flag that makes me fascinated about what the third movie is going to go.
 
 [00:10:10] Norm:  
-The planting of the flag is the feeling I left with this movie, in that it makes a statement not only about Star Wars but itself as a film. And I felt like that Rian Johnson had a lot of confidence. In what he wrote, not only the big themes of the Star Wars themes with the Force and the characters, but also the individual character arcs. Upon the second viewing, and maybe even the third, it may become more apparent. The major leads of this film, for me, like Finn, Rey, Luke, Poe, all have really resonant character development.
+The planting of the flag is the feeling I left with this movie, in that it makes a statement not only about Star Wars but itself as a film. And I felt like that Rian Johnson had a lot of confidence in what he wrote, not only the big themes of the Star Wars themes with the Force and the characters, but also the individual character arcs. Upon the second viewing, and maybe even the third, it may become more apparent. The major leads of this film, for me, like Finn, Rey, Luke, Poe, all have really resonant character development.
 
 [00:10:41] Will:  
 Luke is a supporting character in this film. I mean, pretty clearly, which is I think part of the reason people are upset with it. But the film is about Kylo Poe, Finn, and Ren Rey.
@@ -344,7 +344,7 @@ So I will say you both are in for a treat.
 Ooh!
 
 [00:15:17] Norm:  
-Because Brothers Bloom, I feel like is the one both tonally and in terms of the affection and the character. Development is the one that's most akin to the Last Jedi,
+Because Brothers Bloom, I feel like is the one both tonally and in terms of the affection and the character development is the one that's most akin to the Last Jedi,
 
 [00:15:28] Adam:  
 Ah, okay.
@@ -1415,7 +1415,7 @@ Yes.
 Yeah. Yeah.
 
 [00:43:45] Norm:  
-And then a little, just a little bit of force will give you the momentum. To Mary Poppins all the way down there.
+And then a little, just a little bit of force will give you the momentum to Mary Poppins all the way down there.
 
 [00:43:51] Will:  
 They played Leia's theme from Return of the Jedi from the Ewok Village.

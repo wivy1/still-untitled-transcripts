@@ -74,7 +74,7 @@ Yeah.
 [unclear: Yes / ∅].
 
 [00:01:44] Norm:  
-I mean, thinking from an editorial perspective, the magazine lots of text. If you’ve never picked up a Cinefex, it's a interesting form factor. I think these days they cover maybe four or five films per issue. They go deep dives, and yeah, you have your before after VFX shots. They love the green screen and what it looks like before and after celebrating the people in that department, but they also love. Photos of people working on the practical effects, right? Because
+I mean, thinking from an editorial perspective, the magazine lots of text. If you’ve never picked up a Cinefex, it's a interesting form factor. I think these days they cover maybe four or five films per issue. They go deep dives, and yeah, you have your before after VFX shots. They love the green screen and what it looks like before and after celebrating the people in that department, but they also love photos of people working on the practical effects, right? Because
 
 [00:02:11] Adam:  
 And I literally grew up on Cinefex, looking at people, and then later on having the wonderful grace to work with and for some of those people that I grew up seeing in the pages of Cinefex.

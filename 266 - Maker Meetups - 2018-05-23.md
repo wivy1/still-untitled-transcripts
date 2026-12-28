@@ -266,7 +266,7 @@ Yeah.
 And that's something that I find really invigorating about moving around through Maker Faire and engaging with the fans.
 
 [00:05:07] Norm:  
-Well, it's such a Big area, and I know New York is even bigger, but there's so many different independent sections. You could go, and a lot of people do go just to wander and dip into one section, dip another section. It's great because you get really inspired. For us, it's super inspired. by people who are obsessed about the one thing, whether it's like crocheting or model trains, or if you're there and you can meet your fellow people who are interested in those things. And you could stay in that one spot the whole time and get a full weekend's worth of experience there.
+Well, it's such a Big area, and I know New York is even bigger, but there's so many different independent sections. You could go, and a lot of people do go just to wander and dip into one section, dip another section. It's great because you get really inspired. For us, it's super inspired by people who are obsessed about the one thing, whether it's like crocheting or model trains, or if you're there and you can meet your fellow people who are interested in those things. And you could stay in that one spot the whole time and get a full weekend's worth of experience there.
 
 [00:05:35] Will:  
 Yeah, yeah, or like like I I went we I was there with my daughter mostly, so we were exploring and and doing like just kind of going where she wanted to go and looking at what she wanted to see. And
@@ -287,7 +287,7 @@ So I listened to him talk about how he designed that whole thing. I wasn't going
 So they did a helium air mixture.
 
 [00:06:07] Will:  
-So they're doing a helium air mixture. It took them a long time to figure out how to do the helium air mixture. Without requiring like a gas infuser that's really expensive, sure.
+So they're doing a helium air mixture. It took them a long time to figure out how to do the helium air mixture without requiring like a gas infuser that's really expensive, sure.
 
 [00:06:15] Adam:  
 Wouldn't he use a Venturi?
@@ -674,7 +674,7 @@ And it has to be perfectly level.
 So you do no adjustments needed for elevation.
 
 [00:22:07] Will:  
-Right. So they don't adjust speed and stuff, and they don't, you know, crash right coming down the hill. And what they've done is they have four articulated legs that are like the sliding kind of tripod legs with the friction mounts, but they put round bubble levels on each end of each platform. So they level the first one, and then they level the second one, and they just keep working their way around like they're laying tracks. And as long as each individual piece is level. After the first one, then when they get to the other side, then it connects.
+Right. So they don't adjust speed and stuff, and they don't, you know, crash right coming down the hill. And what they've done is they have four articulated legs that are like the sliding kind of tripod legs with the friction mounts, but they put round bubble levels on each end of each platform. So they level the first one, and then they level the second one, and they just keep working their way around like they're laying tracks. And as long as each individual piece is level after the first one, then when they get to the other side, then it connects.
 
 [00:22:38] Unknown speaker (Adam or unknown speaker):  
 Oh, yeah, I guess you're right.

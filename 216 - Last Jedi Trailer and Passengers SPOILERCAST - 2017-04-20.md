@@ -734,7 +734,7 @@ So here's the thing.
 Yeah,
 
 [00:18:28] Will:  
-In the script, sorry, Norm, in the script, they do a really good job illustrating that the character played by Chris Pratt. Is full on completely has completely lost his mind in his descent into madness, right? And in the movie, you get that he's on the edge of that, but you get you don't get that he is mad. Just get that
+In the script, sorry, Norm, in the script, they do a really good job illustrating that the character played by Chris Pratt is full on completely has completely lost his mind in his descent into madness, right? And in the movie, you get that he's on the edge of that, but you get you don't get that he is mad. Just get that
 
 [00:18:54] Norm:  
 He is because he's put on a big fake beard, a pretty bad beard, by the way.
@@ -800,7 +800,7 @@ Listen. I still don't think it's redeemable
 I don’t think
 
 [00:20:32] Adam:  
-The shot of him but the shot of him. Outside the door, when you saw how much equipment he'd brought to try and get into the bridge, it made me deeply sad, and I really felt for that character of like, yeah, screw it, I am going to try every last thing, and all the tools laid out there, the mess - I mean, I've like was brilliantly laid out, and that was the one time I felt real.
+The shot of him but the shot of him outside the door, when you saw how much equipment he'd brought to try and get into the bridge, it made me deeply sad, and I really felt for that character of like, yeah, screw it, I am going to try every last thing, and all the tools laid out there, the mess - I mean, I've like was brilliantly laid out, and that was the one time I felt real.
 
 [00:20:52] Will:  
 And that was the show with the takeout food, [unclear: right? / Right. Right.]

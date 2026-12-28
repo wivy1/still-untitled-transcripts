@@ -653,7 +653,7 @@ Oh yeah,
 That's so funny.
 
 [00:32:02] Norm:  
-Awesome. Well, thanks for checking in, Adam, and we can't wait to hear. Where you'll be next, I confess. While you're on tour, occasionally I will go on the Twitters and search hashtag Brain Candy Live to see what's going on in the crowds and the audiences, and everyone looks like they're having a ton of fun.
+Awesome. Well, thanks for checking in, Adam, and we can't wait to hear where you'll be next, I confess. While you're on tour, occasionally I will go on the Twitters and search hashtag Brain Candy Live to see what's going on in the crowds and the audiences, and everyone looks like they're having a ton of fun.
 
 [00:32:19] Adam:  
 I will tell you, we have a demonstration. We have a demonstration in the show where we go from small to medium to large, and the response to the large portion of this demo got such a big response, we decided to go small, medium, gargantuan, and so I built this new execution of the effect on a loading dock in North Carolina or somewhere. And the first time the crowd saw this thing, I'm not giving anything away. The first time the crowd saw this thing, I've never heard this before. They were like, " Wow, that was beautiful!" Another one, and the whole crowd like screamed for a second execution of this effect, and so we're like, " All right, let's do it!" And it's happened a couple of times since then. It's super fun to do this show. Michael Stevens and I are just having a blast.

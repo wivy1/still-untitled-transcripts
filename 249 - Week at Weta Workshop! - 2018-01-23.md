@@ -47,7 +47,7 @@ Amazing.
 Because you didn't know that was coming, and that was great fun.
 
 [00:00:39] Adam:  
-Yeah, and really, it exemplifies the feeling that we get coming here. It's the third time I visited Wellington, and I pulled up to the front gate here at Weta. Oh, I you know it's like I'm home. I'm with the I'm with some family again. It feels like we're so welcomed, and it's so warm here. In every department that we've been covering.
+Yeah, and really, it exemplifies the feeling that we get coming here. It's the third time I visited Wellington, and I pulled up to the front gate here at Weta. Oh, I you know it's like I'm home. I'm with the I'm with some family again. It feels like we're so welcomed, and it's so warm here in every department that we've been covering.
 
 [00:01:00] Richard:  
 Great, and because of course, because of what is your core fascination, your love of making, and your love of giving to the world stories about how to make. That's the core of what we do here. Of course, I say to our team, it's all about what's at the end of your arms, these 10 digits, and what you can do with them. It's got to be about a love of making, and arguably, you I think that's what you feed off when you're here.

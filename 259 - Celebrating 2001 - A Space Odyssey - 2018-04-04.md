@@ -143,7 +143,7 @@ So you're absolutely right. We're going to get started. Silicon Valley Comic Con
 Unless you're like taking a picture or looking something up specific that you need. Yeah,
 
 [00:04:04] Adam:  
-And like that, the surfing of the web. Almost doesn't happen for me here in the shop because that play this space just doesn't engender that anymore.
+And like that, the surfing of the web almost doesn't happen for me here in the shop because that play this space just doesn't engender that anymore.
 
 [00:04:16] Will:  
 There's better stuff to do in this space,

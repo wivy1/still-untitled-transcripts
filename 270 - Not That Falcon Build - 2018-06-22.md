@@ -551,7 +551,7 @@ Yeah, I've done it from Emeryville to Chicago, but not the other way.
 California Zephyr five.
 
 [00:14:06] Adam:  
-Yep. Yep. So we got to do a Tested train. I'm totally, totally down with that. NOMCON was amazing. There were all sorts of phenomenal talks. Kipp Bradford did an amazing one. Jen Schachter also did a really incredible one on intersectionality and privilege. And then our friends at Magic Wheelchair gave a presentation. After which there was not a dry eye in the house, as there usually isn't when Magic Wheelchair is showing its wonderful.
+Yep. Yep. So we got to do a Tested train. I'm totally, totally down with that. NOMCON was amazing. There were all sorts of phenomenal talks. Kipp Bradford did an amazing one. Jen Schachter also did a really incredible one on intersectionality and privilege. And then our friends at Magic Wheelchair gave a presentation, after which there was not a dry eye in the house, as there usually isn't when Magic Wheelchair is showing its wonderful.
 
 [00:14:35] Will:  
 What's Magic Wheelchair, Adam?

@@ -41,7 +41,7 @@ Well, let's see here. It's a lot. We, you know, the simplest way to do it is we 
 Like all of our endeavors did.
 
 [00:01:49] Tom Spina:  
-Yeah, yeah, totally. And it grew out of me making masks and monsters and things like that, and morphed into this amazing journey of restoring original movie props and wardrobe and making awesome custom mannequins and. displays and things like that.
+Yeah, yeah, totally. And it grew out of me making masks and monsters and things like that, and morphed into this amazing journey of restoring original movie props and wardrobe and making awesome custom mannequins and displays and things like that.
 
 [00:02:08] Adam:  
 This is how I first became acquainted with you: is that I had visited Bob Burns' place and seen the American Werewolf in London head of the werewolf and its decaying state as foam latex
@@ -140,7 +140,7 @@ No,
 It's that's different.
 
 [00:05:07] Tom Spina:  
-It lives in between the. space of you know home goods and prop replicas, and it's sort of collectible in some cases, and it's sort of functional in other cases. But it's just you know for the most part, we're doing themed home decor, furniture, and sculpture and art.
+It lives in between the space of you know home goods and prop replicas, and it's sort of collectible in some cases, and it's sort of functional in other cases. But it's just you know for the most part, we're doing themed home decor, furniture, and sculpture and art.
 
 [00:05:24] Adam:  
 And you're not just doing the you know I remember seeing the very first Han Solo desk, and I was like, I want to meet the guy that pays for that has the disposable income for that kind of folly. It's wonderful. I love that guy. A lot of them are friends of mine.

@@ -359,7 +359,7 @@ Yeah, yeah, the Stark Expo.
 Stark Expo happened there way back in '56.
 
 [00:06:50] Norm:  
-But while like New York Comic Con and San Diego Comic Con. Are also widely different because they're just different organizations. Maker Faire thinks of these as different flagships. Also, New York is World Maker Faire, while the San Mateo one is the home base. And one, it's they curate different types of projects that are shown. It's not it's different different place, different projects, and different people. And so it's a whole different flavor.
+But while like New York Comic Con and San Diego Comic Con are also widely different because they're just different organizations. Maker Faire thinks of these as different flagships. Also, New York is World Maker Faire, while the San Mateo one is the home base. And one, it's they curate different types of projects that are shown. It's not it's different different place, different projects, and different people. And so it's a whole different flavor.
 
 [00:07:14] Will:  
 I think the first thing we said when we went to the World Maker Faire the first time was that there were way more robotic stuff. And that's shifted a little bit more toward Bay Area in the six years, I guess, since we went to

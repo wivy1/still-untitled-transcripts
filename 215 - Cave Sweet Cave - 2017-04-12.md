@@ -1067,7 +1067,7 @@ He is a heavy hitter. Okay. So he speaks only Japanese in the film, and no one e
 That's fine.
 
 [00:29:37] Adam:  
-Never discussed. It's a stylistic choice. He speaks Japanese. They speak English back, and he is subtitled. Yeah. But late in the film, the third act reveal is that major. Has memories and goes and
+Never discussed. It's a stylistic choice. He speaks Japanese. They speak English back, and he is subtitled. Yeah. But late in the film, the third act reveal is that Major has memories and goes and
 
 [00:29:59] Will:  
 Major Scarlett Johansson

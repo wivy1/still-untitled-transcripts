@@ -599,7 +599,7 @@ Yeah, it's absolutely gorgeous. We've taken the train from New York to Montreal,
 So San Francisco to Seattle is the same one, the Coast Starlight.
 
 [00:12:52] Adam:  
-Yeah, and we and that it's beautiful up through up up from here up north, and it's like 21 hours, and we've spent. 10 days in Seattle. This is back on our honeymoon, and at the end of our trip, we both had the same feeling, which was, " Yay! Tomorrow we have a 21 hour train ride." Like we were psyched about it because it is - it's - it's the, it's that whole thing. It's the social aspect, the fact that for most train rides that are of a long distance, the view out the window is actually pretty similar to what it was 100 years ago.
+Yeah, and we and that it's beautiful up through up up from here up north, and it's like 21 hours, and we've spent 10 days in Seattle. This is back on our honeymoon, and at the end of our trip, we both had the same feeling, which was, " Yay! Tomorrow we have a 21 hour train ride." Like we were psyched about it because it is - it's - it's the, it's that whole thing. It's the social aspect, the fact that for most train rides that are of a long distance, the view out the window is actually pretty similar to what it was 100 years ago.
 
 [00:13:24] Norm:  
 That's right,

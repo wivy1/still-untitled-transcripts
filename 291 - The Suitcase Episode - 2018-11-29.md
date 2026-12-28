@@ -587,7 +587,7 @@ It was really really neat. I was also honestly, I just love to point out a lot o
 It has to be a little like I mean there's a I have to imagine there's a lot of tension that is then followed up by a like a minor celebration which is then followed up by okay time to get to work kind of
 
 [00:16:15] Adam:  
-I think you're exactly right and then I mean as a gentleman engineer I guess I woke up that morning stressed stressed on behalf of all the engineers because as one of them said. 10,000 separate things have to go right for this to work, and only one of them has to go wrong.
+I think you're exactly right and then I mean as a gentleman engineer I guess I woke up that morning stressed stressed on behalf of all the engineers because as one of them said, 10,000 separate things have to go right for this to work, and only one of them has to go wrong.
 
 [00:16:36] Norm:  
 So, what was their level of confidence in the room? I mean, everyone has private feelings about it. NASA publicly never - you know - they always hedge a little bit and relay the risk. But in talking to the people there, did you get a sense that people were like anticipating failure or just bracing themselves?

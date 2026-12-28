@@ -182,7 +182,7 @@ And no one ever wants to make that long walk back to the hotel on a hot day.
 And so yeah, we've had a repair table set up here all day.
 
 [00:13:01] Norm:  
-Absolutely, yes, and it's we've. Met a lot of great cosplayers that way. Adam, you actually took some time yesterday to man the table.
+Absolutely, yes, and it's we've met a lot of great cosplayers that way. Adam, you actually took some time yesterday to man the table.
 
 [00:13:09] Adam:  
 I spent about 45 minutes fixing a few costumes, and I was talking to your wife Danica, who also found it just as invigorating as I did. She spent all day at the table helping people fix their costumes. She said she was using skills that she'd forgotten that she knew, which is awesome.

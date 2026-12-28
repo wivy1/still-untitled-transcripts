@@ -116,7 +116,7 @@ I'm not one of them.
 But let's also this from a philosophical standpoint. It's quite interesting because a lot of the quote scientific debate online occurs between people who are scientists saying science gets fuzzier the closer you look at it. The lines that science tries to taxonomically taxonomically draw between things, which are great for broad categories, become really useless when you drill down. The categories for gender and sex, for instance, are hotly debated. And in science itself, like when we hired experts on MythBusters, our worst experts were the ones who were super expert in one field. They couldn't help us extrapolate that to the three other fields we had to encompass in a testing scenario.
 
 [00:03:57] Joe:  
-Yeah, sure. I just like having fun. There's going to be fun things to work on. Something that interests me or catches my attention, I'm just going to do it because I I find it interesting. Want to Go where my curiosity goes, and that's what I tell my students. Right, you know, if you are not having fun coming in here and doing this, you are not chasing your own passion or curiosity. You shouldn't be here.
+Yeah, sure. I just like having fun. There's going to be fun things to work on, something that interests me or catches my attention, I'm just going to do it because I I find it interesting. Want to Go where my curiosity goes, and that's what I tell my students. Right, you know, if you are not having fun coming in here and doing this, you are not chasing your own passion or curiosity. You shouldn't be here.
 
 [00:04:17] Will:  
 I mean, that was the one good piece of advice my advisor gave me. In fairness, he was like, " Look, find something you think is fun. Go do that for 40 years." So, anyway, yeah, it's the but finding the thing that's fun is the important part. It seems like to me, the people I know who work in science, whether it's in private or private industry or in public labs, are people who are driven by gaining that knowledge.
@@ -743,7 +743,7 @@ Oh, is that frowned upon?
 Okay, yeah, I called the animal facility. I was like, hey, can I actually bring some boas in? Because you know they did fit in the mouse house, right?
 
 [00:20:36] Will:  
-I was there, and there were cockroaches or something. The last time I was in one of the labs up there, so you know,
+I was there, and there were cockroaches or something the last time I was in one of the labs up there, so you know,
 
 [00:20:40] Adam:  
 I visited the parasitology lab, and there's a lot of wonderful things over there.

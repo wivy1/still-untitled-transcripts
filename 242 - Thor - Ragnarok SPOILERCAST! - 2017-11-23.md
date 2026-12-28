@@ -233,7 +233,7 @@ From Nerdist, my friend from Nerdist, who hosted.
 He has the long Thor hair
 
 [00:12:00] Will:  
-Cutting. There is a time and place. For long hair on men, and it is not right now.
+Cutting. There is a time and place for long hair on men, and it is not right now.
 
 [00:12:08] Adam:  
 Did you see someone tweeted recently that the man bun is the mullet of today?

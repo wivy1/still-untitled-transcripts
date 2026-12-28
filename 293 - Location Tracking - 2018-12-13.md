@@ -440,7 +440,7 @@ So Mozilla, full disclosure: Mozilla asked me to help with this, but they did th
 Yeah,
 
 [00:15:36] Will:  
-And I'll be tweeting about it on. Thursday, which is probably when this is going up, or tomorrow, I would guess.
+And I'll be tweeting about it on Thursday, which is probably when this is going up, or tomorrow, I would guess.
 
 [00:15:58] Norm:  
 As soon as possible.

@@ -1451,7 +1451,7 @@ I’m sorry, I just farted. I hope it's not too awful.
 Then K punches him in the throat.
 
 [00:41:19] Will:  
-I, that, that was, On the list of things that I loved about. What they did with this movie to retcon the first movie without retconning the first movie the hey replicants are going to fight and they're going to fight like '80s action stars was awesome
+I, that, that was, On the list of things that I loved about what they did with this movie to retcon the first movie without retconning the first movie the hey replicants are going to fight and they're going to fight like '80s action stars was awesome
 
 [00:41:33] Adam:  
 And by the way that scene with Sapper Morton was written for the first film
@@ -2012,7 +2012,7 @@ Yeah,
 Jared chose a very man, Jared Leto. Amazing actor chose a very mannerist approach to Wallace's performance. I felt like and he spends a lot of the time in the film explaining why he's the bad guy. I'm not saying that as a negative, but he kind of like, you know, the killing of the replicant model that he's reviewing because he's angry that they found a child, but he still hasn't been able to figure out. It's like it's woken up this old wound in him that he can't make these fast enough. He wants domination. He's in the empire business. But in the first this, it's a lot to go over. There's a lot of exposition in Niander Wallace's character's role.
 
 [00:59:31] Will:  
-So I the screen I saw he was interviewed afterwards, and there were two things. One is that that I don't think they hit this in the movie very hard, but there's a moment in the beginning where he said where literally it becomes clear that Wallace. Saved the humanity from the blackout. He's responsible for food
+So I the screen I saw he was interviewed afterwards, and there were two things. One is that that I don't think they hit this in the movie very hard, but there's a moment in the beginning where he said where literally it becomes clear that Wallace saved the humanity from the blackout. He's responsible for food
 
 [00:59:47] Unknown speaker (Norm or Will):  
 Production post

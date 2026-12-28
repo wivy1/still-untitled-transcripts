@@ -758,7 +758,7 @@ And it is the whole documentary plays like a Christopher Guest mockumentary, but
 Wow.
 
 [00:24:56] Norm:  
-Because it's absurd. Because you can't, no one watching this could relate. To these people who are
+Because it's absurd. Because you can't, no one watching this could relate to these people who are
 
 [00:25:01] Adam:  
 Spending $3 million, $5 million, $10 million, Yes.

@@ -605,7 +605,7 @@ Right, yeah,
 Yeah, like literally.
 
 [00:19:56] Norm:  
-Yeah, no, totally. Add to my list. Did you guys see the trailer for the Bryan Cranston produced. Philip K. Dick sci-fi anthology series.
+Yeah, no, totally. Add to my list. Did you guys see the trailer for the Bryan Cranston produced Philip K. Dick sci-fi anthology series.
 
 [00:20:05] Adam:  
 Oh, called Electric Sheep.

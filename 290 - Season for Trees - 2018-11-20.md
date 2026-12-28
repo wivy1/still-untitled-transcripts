@@ -623,7 +623,7 @@ Yeah, and so we just stopped letting them watch TV in the mornings forever after
 Listen, I mean, it's just there's a way in which I felt like when they're waking up is greeted by like you can see anything you want, and you know it's just this reception. They are much more. I felt like they were much more entitled for the rest of the day. And actually, later on, when thing two got really into video games, we had to point out to him that after you played for two or three hours, you are like really hard to be around. You're loud, and you're kind of bombastic, and you're a little more kind of fighty, and that's super intense. And like to his credit, he was like he saw it and he modified his behavior.
 
 [00:22:10] Will:  
-But that's the thing you definitely see, like people, especially if you're not aware that that's the thing that that happens when you play. Competitive games. I mean, it happens when you play football or baseball or whatever too.
+But that's the thing you definitely see, like people, especially if you're not aware that that's the thing that that happens when you play competitive games. I mean, it happens when you play football or baseball or whatever too.
 
 [00:22:19] Adam:  
 And I don't look. This isn't a way of saying I think the video games are bad or evil or that they're some sort of cultural scourge or anything. I don't. But you know, that was something we noticed empirically in our house and adjusted accordingly.

@@ -41,7 +41,7 @@ Absolutely.
 What's so you're on tour, I assume?
 
 [00:01:49] Adam:  
-I am. This is the third day of Brain Candy Live tour. We started out in Providence, Rhode Island. Last night, we were in New Brunswick, New Jersey. Today, it's Morristown. The crowds have been lovely. It's just starting off. Both Michael Stevens and I were a little bit. Shocked by how much material there was to remember, so the first rehearsal was a little bit rough. But then, once we got into the tech Q to Q rehearsal, it all came crashing back. So it's been very fun, like getting back on a bicycle.
+I am. This is the third day of Brain Candy Live tour. We started out in Providence, Rhode Island. Last night, we were in New Brunswick, New Jersey. Today, it's Morristown. The crowds have been lovely. It's just starting off. Both Michael Stevens and I were a little bit shocked by how much material there was to remember, so the first rehearsal was a little bit rough. But then, once we got into the tech Q to Q rehearsal, it all came crashing back. So it's been very fun, like getting back on a bicycle.
 
 [00:02:22] Will:  
 So when you do the rehearsal, oh, go ahead, Norm.
@@ -431,7 +431,7 @@ Yeah.
 And we talked about a little bit a few weeks ago. I just wanted to plug that again because I haven't watched the video yet, but I everybody that I know that's been there has said it's incredible, and I wondered if you had any more thoughts about it.
 
 [00:22:43] Adam:  
-It's well, it's a permanent. So people should know it's a permanent exhibition, and it is an intimate one. It is in a. It's in a. I don't like to say it's in a small space because it doesn't feel like it's in a small space. Architecturally, it's put in just a few rooms, but narratively, it really moves you through Henson's incredible creativity and deep history. In a way that I found super moving. There's a point at which you turn around and see a classic Muppet, and I caught my breath at seeing Rowlf. I realized he's one of my all-time favorite Muppets, and maybe the only Muppet without any kind of neuroses.
+It's well, it's a permanent. So people should know it's a permanent exhibition, and it is an intimate one. It is in a. It's in a. I don't like to say it's in a small space because it doesn't feel like it's in a small space. Architecturally, it's put in just a few rooms, but narratively, it really moves you through Henson's incredible creativity and deep history in a way that I found super moving. There's a point at which you turn around and see a classic Muppet, and I caught my breath at seeing Rowlf. I realized he's one of my all-time favorite Muppets, and maybe the only Muppet without any kind of neuroses.
 
 [00:23:24] Will:  
 Rowlf's scene in the Muppet movie with Steve, where Steve Martin in the restaurant is my favorite Muppet scene ever. He's just so soulful. Rowlf is the most human of the Muppets. I think the least Muppetty.

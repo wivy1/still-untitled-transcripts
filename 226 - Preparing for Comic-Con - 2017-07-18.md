@@ -470,7 +470,7 @@ Yes.
 John Hodgman wrote this beautiful " uh, S, uh, Shouts and Murmurs" in the New Yorker a few years ago, and he wanted to talk about watching Downton Abbey with his kids. But he said, " I want to tell you about my kids. I'm going to miss. I'm going to mangle this opening. But he said, 'I want to tell you about my kids.' But all short stories about kids are the same story, and they're this story. Kids are hilarious, and I am old and dying.
 
 [00:09:42] Norm:  
-This is true. And every comedian who has kids, their bit, their act becomes. A variation of that story.
+This is true. And every comedian who has kids, their bit, their act becomes a variation of that story.
 
 [00:09:50] Adam:  
 Well, dude, so we just went to a wedding. My amazing and incredibly talented sister got married down in Santa Barbara yesterday, and so we drove down. Thing one and thing two drove down in thing two's new car he got and we rallied on the way down there. And we now are people who have adult children, right? They go off and do their own thing.
@@ -509,7 +509,7 @@ No, no, no, no. That was the Prius.
 Okay,
 
 [00:10:32] Adam:  
-And it was a great drive. So we had a what was the purpose of my story? Oh, about being older and the kids. Yeah, no, I have adult children, man, and they're like, okay, we'll see you old people later, and they would just. Take off and go do stuff.
+And it was a great drive. So we had a what was the purpose of my story? Oh, about being older and the kids. Yeah, no, I have adult children, man, and they're like, okay, we'll see you old people later, and they would just take off and go do stuff.
 
 [00:10:49] Will:  
 I mean, we're reaching the point now where my daughter's four and a half, and her friends are going to a lot of her friends are going to kindergarten. She was born in January, so she has another year with us, basically. And I'm seeing the end of like the little like the talking to stuffed animals and the little girl and little boy fa- stuff. And I'm like, oh man, I'm gonna be so sad when this goes. And she's like, Dad, no, I don't have imaginary friends anymore. So yeah, are your kids coming to Comic Con? I guess.
@@ -992,7 +992,7 @@ Like you don't want to see the drama of the day that the guy blew glitter on the
 Yeah, but I think you're right, Norm. The stuff from Lord of the Rings is so satisfyingly packed with information. All there's like there's the three original releases, the three extended releases. Each one, each movie has attached to it between those two six or seven hours worth of ancillary footage of the rocks that they're making and the way they recorded Treebeard's voice and the actors horsing around on such delightful.
 
 [00:25:58] Will:  
-But I mean, that's that is a rare example of a time that Peter Jackson. Knew he was making something that was he was trying to make something for the ages, and I think in large part succeeded.
+But I mean, that's that is a rare example of a time that Peter Jackson knew he was making something that was he was trying to make something for the ages, and I think in large part succeeded.
 
 [00:26:08] Adam:  
 Yeah,

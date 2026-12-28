@@ -167,7 +167,7 @@ And I actually I bought a grinder that kind of failed. It was a conical burr gri
 Rancilio Rocky, I think is What you had before, right?
 
 [00:05:16] Adam:  
-Yeah, and then I bought. A newer one, a better one that was. I can't. I don't think it was Wire Cutter, but I found a bunch of different sites that are like, oh, this is definitely the best. Prosumer version.
+Yeah, and then I bought a newer one, a better one that was. I can't. I don't think it was Wire Cutter, but I found a bunch of different sites that are like, oh, this is definitely the best. Prosumer version.
 
 [00:05:26] Will:  
 The Baratza Vario is I think the bee's knees.
@@ -911,7 +911,7 @@ Blowing my mind. Huh? The idea is that humanity has at this point in the future 
 An anarcho-syndicalist commune?
 
 [00:28:05] Adam:  
-It's more like commerce is their common goal, and it's not like avaricious commerce. It's just like to the benefit of all, right? But the book takes place with an envoy visiting a planet that has not yet been brought into the fold, so they don't know other planets exist. Full of sentient beings, they're all effectively humanoid because of seeding done long time ago. I guess or some plot thing.
+It's more like commerce is their common goal, and it's not like avaricious commerce. It's just like to the benefit of all, right? But the book takes place with an envoy visiting a planet that has not yet been brought into the fold, so they don't know other planets exist full of sentient beings, they're all effectively humanoid because of seeding done long time ago. I guess or some plot thing.
 
 [00:28:31] Will:  
 Yeah, it doesn't matter.

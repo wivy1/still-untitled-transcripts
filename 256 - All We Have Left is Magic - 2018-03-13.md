@@ -422,7 +422,7 @@ Well, I'm not sure if I'm correct in saying this, but he's a magician that hates
 I think… hates the routines, or hates the…
 
 [00:11:41] Adam:  
-He doesn't like the. He wants magic to be something. More essential and more pure, and that sounds like a terrible lead-in to something that's going to be pretentious. But
+He doesn't like the. He wants magic to be something more essential and more pure, and that sounds like a terrible lead-in to something that's going to be pretentious. But
 
 [00:11:53] Will:  
 Penn and Teller hate love magic, but hate magicians. I think

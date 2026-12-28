@@ -299,7 +299,7 @@ And that's what's great too is because there are so many angles to it. It would 
 That's where you find a high voltage slip ring.
 
 [00:15:40] Adam:  
-Yeah, yeah, you have to make your own. I keep these these Rockler makes some beautiful heavy duty bearings every every size from like six inches up to 24 inches. One of them's in the neck of my R2D2, but they're very very rigid. And as long as you engineer them correctly, they can be a really really robust. Lazy Susan with a big fat hole in the middle, so this thing doesn't rock or rattle or anything. Yeah, no, it's always an ongoing process to figure out how to. Once it's done, you want to see it, and I was surprised how much how disappointing it was for us when it was first completed on the table that it was hard to turn it around,
+Yeah, yeah, you have to make your own. I keep these these Rockler makes some beautiful heavy duty bearings every every size from like six inches up to 24 inches. One of them's in the neck of my R2D2, but they're very very rigid. And as long as you engineer them correctly, they can be a really really robust Lazy Susan with a big fat hole in the middle, so this thing doesn't rock or rattle or anything. Yeah, no, it's always an ongoing process to figure out how to. Once it's done, you want to see it, and I was surprised how much how disappointing it was for us when it was first completed on the table that it was hard to turn it around,
 
 [00:16:22] Kayte:  
 Right?
@@ -392,7 +392,7 @@ You made a short film
 With the folks from Weta and Peter Jackson and Richard Taylor.
 
 [00:19:44] Norm:  
-Yep. And then went back to chat with Peter Jackson about Mortal Engines. It's I mean, like I don’t think because I mean I don’t think I think I'm putting you in spot a little bit, but like going back, I think if you look at photos of the cave. At the beginning of the year, like these spacesuits weren't here.
+Yep. And then went back to chat with Peter Jackson about Mortal Engines. It's I mean, like I don’t think because I mean I don’t think I think I'm putting you in spot a little bit, but like going back, I think if you look at photos of the cave at the beginning of the year, like these spacesuits weren't here.
 
 [00:19:57] Adam:  
 No, no, it became a much. So I knew this at the beginning of '18 that spacesuits were going to become more prominent because we're entering 2019, the 50th anniversary of Apollo 11. NASA is very near and dear to my heart. First man came out this year. Ryan Nagata and his incredible work are showcased in that film, as well as Chris Gilman from Global Effects, and I have some of their pieces here. We also went to three cons. We did Silicon Valley Comic Con, San Diego Comic Con, and New York Comic Con. All three really unique cons with different cultures. It's it has been a terrific from a tested standpoint. It has been a terrific year on the politics front. It's been an absolute shit show. It's stressful for everyone. I don't care what side of the aisle you are on. It's been a stressful year for us. But like the making aspect of you know reaching out, encouraging people to make has felt really like it's been a great saturated year for that.
