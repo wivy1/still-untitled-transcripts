@@ -116,7 +116,7 @@ Yeah,
 Like there is no high noon in the Mandalorian for the most part. It's always raking beautiful light rays.
 
 [00:06:34] Joey:  
-There's an interesting conversation between Roger Deakins and Greig Fraser, who did who does a lot of the DP work for the Mandalorian. I can't remember how many episodes he's done, but they have a conversation about what it's like shooting in a real sunset and what it's like shooting on a sunset in the volume and how the fault like the fall off of light is differently and like they there's little. Things you have to kind of consider. It's not just one because it is a, it's a different kind of source, different kind of light, and the properties there are different.
+There's an interesting conversation between Roger Deakins and Greig Fraser, who did who does a lot of the DP work for the Mandalorian. I can't remember how many episodes he's done, but they have a conversation about what it's like shooting in a real sunset and what it's like shooting on a sunset in the volume and how the fault like the fall off of light is differently and like they there's little things you have to kind of consider. It's not just one because it is a, it's a different kind of source, different kind of light, and the properties there are different.
 
 [00:07:01] Norm:  
 And as you're looking at some of the behind-the-scenes pictures from the first version of the volume they built, it's yes, you get reflections, and yes, you get bokeh and shifting perspective in the backgrounds. But lighting, they still have practical lights. You still have spots coming in because you can't get all those hard shadows without practicals somewhere. So it's a real film set still.
