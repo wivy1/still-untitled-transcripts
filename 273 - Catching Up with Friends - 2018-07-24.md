@@ -421,7 +421,7 @@ In this pressurized suit, looking out through this thing,
 [00:10:27] Simone:  
 With a one eye.
 
-[00:10:27] Adam:  
+[00:11:34] Adam:  
 And he could yeah at a one eye and he could adjust the temperature because he had two air feeds into his helmet, one directly from the outside, so that was kind of cold, and then another that was wrapped around one of the parts of the engine, so he could heat the air with a needle valve.
 
 [00:11:52] Norm:  

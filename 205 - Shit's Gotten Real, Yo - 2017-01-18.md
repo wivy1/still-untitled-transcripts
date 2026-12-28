@@ -310,22 +310,22 @@ Uh-huh. Yeah. I don't. I worked for. I guess it was about six months for the Huf
 [00:13:40] Adam:  
 Oh wow,
 
-[00:13:40] Janet Varney:  
+[00:13:59] Janet Varney:  
 the debates, you know, the just all the caucusing, the re-election voting, staying late and reporting that he was there. I'm not a journalist, but they created this show, this whole network called HuffPost Live, which was this sort of conversation and reporting, and they brought some people. Yeah, this is a crazy like left turn is a weird veer off the side of the road for me, but they came to me because of I guess because of Dinner and a Movie weirdly, and then this podcast I do, and the fact that I have some semblance of intelligence somehow somewhere publicly, and said we were doing these. We want people that are hosting. We have somebody who's like hardcore Politico. We have a couple of those. We have somebody who's kind of coming from Good Morning America type world, and but we want people who are also sort of smart, but the people who read us, but aren't necessarily the people who would be sitting and reporting.
 
-[00:13:40] Adam:  
+[00:14:55] Adam:  
 Normals.
 
-[00:13:40] Janet Varney:  
+[00:14:56] Janet Varney:  
 And normals, some normies. And they said you don't have to be exactly. You don't have to be. You don't have to be an expert on anything that we discuss. You can sort of be the person who says, well, now I don't really understand that. Could you, for the folks at home and for me, could you explain that?
 
-[00:13:40] Adam:  
+[00:15:11] Adam:  
 Right.
 
-[00:13:40] Janet Varney:  
+[00:15:12] Janet Varney:  
 And so I just and then and I had a few meetings with them and I kept sort of saying, I don't want to say like, oh my God, they would not let me go. But I really was. I just kept thinking, I don't know if I'm the right person for this. Guys, as it turned out, I wasn't. But the reason wasn't that I. I think I was pretty good at it, and we launched the whole thing. I drank the Kool-Aid after I started having these meetings. It was like it was very Sorkinian. It was like guys,
 
-[00:13:40] Will:  
+[00:15:36] Will:  
 Ariana.
 
 [00:15:36] Janet Varney:  

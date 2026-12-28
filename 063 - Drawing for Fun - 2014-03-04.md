@@ -424,28 +424,28 @@ Steve McQueen.
 [00:07:25] Adam:  
 Steve McQueen, and we were all laughing. We were laughing about it. And I was like, " Mark my words, this will be the GIF of the day tomorrow morning." And like my friend Arlene was over. She was like, " Yep, sure thing. First thing on Gawker, there it is."
 
-[00:07:25] Will:  
+[00:07:39] Will:  
 It's pronounced Jif, Adam.
 
-[00:07:25] Norm:  
+[00:07:40] Norm:  
 No, It's GIF.
 
-[00:07:25] Adam:  
+[00:07:41] Adam:  
 GIF. GIF. GIF.
 
-[00:07:25] Norm:  
+[00:07:42] Norm:  
 GIF. GIF.
 
-[00:07:25] Adam:  
+[00:07:43] Adam:  
 Purpose of language is communication.
 
-[00:07:25] Will:  
+[00:07:44] Will:  
 Is it a giraffe?
 
-[00:07:25] Adam:  
+[00:07:45] Adam:  
 If people understand what I mean,
 
-[00:07:25] Will:  
+[00:07:46] Will:  
 Is it a giraffe?
 
 [00:07:48] Adam:  

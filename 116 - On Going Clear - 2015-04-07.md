@@ -1139,10 +1139,10 @@ Oh,
 And it doesn't even stop in a way that sounds like someone threw a wrench into Metropolis. It stops and just goes thunk.
 
 [00:29:10] Will:  
-I double clutched for the first year I drove a stick because I was used to driving tractors and thought that was what you had to do.
+I double clutched for the first year I drove a stick because I was used to driving tractors and thought
 
-[00:29:15] Adam:  
-Oops. He was asking me about double clutching, and I'm like, " It's a race car thing. You don't really need to do it.”
+[00:29:14] Adam:  
+That was what you had to do. Oops. He was asking me about double clutching, and I'm like, " It's a race car thing. You don't really need to do it.”
 
 [00:29:19] Will:  
 It's like heel toe braking. You're probably okay for at least 10 years.

@@ -122,10 +122,10 @@ Have you not been yet?
 I've been to one in L.A. And you know what? They're Almost exactly the same.
 
 [00:02:01] Adam:  
-Are they really? Are they almost identical? I
+Are they really? Are they almost identical?
 
 [00:02:02] Norm:  
-will say that the LA one, for even though there's less square footage in Disneyland because they have like they basically took a parking lot outside Disneyland and turned it into Galaxy's Edge, because it wraps around the top of the park, it feels a little bit more expansive. I think they got stretched it out a little bit more in LA, but they're both amazing places.
+I will say that the LA one, for even though there's less square footage in Disneyland because they have like they basically took a parking lot outside Disneyland and turned it into Galaxy's Edge, because it wraps around the top of the park, it feels a little bit more expansive. I think they got stretched it out a little bit more in LA, but they're both amazing places.
 
 [00:02:24] Adam:  
 So I have a business taking me to Orlando in the next couple of months, and I'm certainly planning to head over to Galaxy's Edge..

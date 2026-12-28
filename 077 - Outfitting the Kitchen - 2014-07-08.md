@@ -1600,16 +1600,16 @@ That. Yeah, there's no mystery to it. It's and there's no technique that's right
 [00:40:45] Will:  
 Measuring spoons, measuring cups.
 
-[00:40:45] Adam:  
+[00:40:47] Adam:  
 Yep.
 
-[00:40:45] Will:  
+[00:40:49] Will:  
 I think that's everything. Saucepan,
 
-[00:40:45] Norm:  
+[00:40:51] Norm:  
 Baking sheet.
 
-[00:40:45] Adam:  
+[00:40:51] Adam:  
 Baking sheet. I'll tell you one thing that I've started to do now that we all have printers that are also copiers and fax machines and telex machines, etc. Is that when I'm copying a recipe, I go and take the cookbook upstairs and I make a copy of it so that I don't have to have the cookbook open. I know it sounds a little precious.
 
 [00:41:07] Will:  

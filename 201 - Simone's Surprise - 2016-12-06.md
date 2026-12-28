@@ -748,8 +748,11 @@ So, but we had them on freshwater lakes, and it never got cold enough to freeze 
 [00:18:35] Simone:  
 There are a lot of issues around that. I mean, especially because I always, I mean, it freezes in, which is actually actually really nice because then it stops rocking and it's just like still.
 
+[00:18:42] Will:  
+I like the rocking.
+
 [00:18:42] Adam:  
-I like the rocking, but you were describing to us in one of our early phone calls back at the beginning of our association. You were saying we're frozen in right now, and if you think it's quiet, you said we're hearing these cracks in the ice moving across the river that are making the whole boat
+But you were describing to us in one of our early phone calls back at the beginning of our association. You were saying we're frozen in right now, and if you think it's quiet, you said we're hearing these cracks in the ice moving across the river that are making the whole boat
 
 [00:18:42] Simone:  
 Vibrate. Yeah, it's either that. I mean, sometimes you can hear it. Almost sounds like whales because the ice gets these cracks and it's, but then as soon as it starts cracking up, it's just like scraping against a hull, and it's actually really loud.
