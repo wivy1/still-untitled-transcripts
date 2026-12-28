@@ -1075,7 +1075,7 @@ I haven’t seen it.
 [00:28:11] Adam:  
 that. Was not eligible for an Emmy for fight choreography because the submissions could not be longer than three minutes.
 
-[00:28:11] Unknown (speaker not established):  
+[00:28:19] Unknown (speaker not established):  
 What?
 
 [00:28:20] Norm:  

@@ -1012,7 +1012,7 @@ Oh, I had no idea.
 [00:35:04] Adam:  
 Okay, it's kind of done as an Easter egg. But however, when you see Gene Hackman's character's early youthful ID, they're using a picture of Harry Caul from The Conversation.
 
-[00:35:04] Will:  
+[00:35:14] Will:  
 Oh my god!
 
 [00:35:15] Norm:  

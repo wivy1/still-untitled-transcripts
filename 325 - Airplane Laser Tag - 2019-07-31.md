@@ -202,10 +202,10 @@ I got to go up, yeah, and especially the landscape, right
 [00:09:36] Adam:  
 Over the patchwork quilt of New Zealand, which is literally like a Disney dream landscape come true.
 
-[00:09:36] Norm:  
+[00:09:42] Norm:  
 Yeah.
 
-[00:09:36] Adam:  
+[00:09:43] Adam:  
 And Peter's super. One of the things about him that's so amazing is, obviously, he makes these incredible movies in order to give people transformative experiences, but also as a person. He wants to do that for his friends too, so he's like, when I'm up in the plane, he's driving Norm and Joey over in the viewing van, the modified.
 
 [00:10:01] Norm:  
