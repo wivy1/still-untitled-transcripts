@@ -980,7 +980,7 @@ Michael Green, thank you so much for
 thank you for having me.
 
 [00:38:49] Adam:  
-This is great. San Francisco. And coming on the podcast, hopefully it's not the last time for either.
+This is great and coming on the podcast, hopefully it's not the last time for either.
 
 [00:38:53] Michael Green:  
 Thank you for letting me close on a shit joke.

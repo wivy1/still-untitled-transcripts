@@ -467,7 +467,7 @@ It does. It does. It does. It does. It does.
 in terms of the fact that they can go anywhere in the world and in exchange for a donation get some stormtroopers to show up and stormtrooper around their event is great. It's good for them.
 
 [00:14:35] Adam:  
-And I will tell you that when we put a storm when we put a Star Wars gag in the touring show that Jamie and I did, Lucasfilm was actually very easy to deal with on that front. No money exchanged hands. It was a limited license to do this thing. They saw video of what we wanted to do. They gave us parameters. The funniest one was, oh, if you have lightsabers on stage, you’re not allowed... you’re not allowed to actually cross them and
+And I will tell you that when we put a Star Wars gag in the touring show that Jamie and I did, Lucasfilm was actually very easy to deal with on that front. No money exchanged hands. It was a limited license to do this thing. They saw video of what we wanted to do. They gave us parameters. The funniest one was, oh, if you have lightsabers on stage, you’re not allowed... you’re not allowed to actually cross them and
 
 [00:14:57] Will:  
 make sparks.

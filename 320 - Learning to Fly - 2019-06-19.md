@@ -1151,7 +1151,7 @@ You should watch the Raid. Okay, the Raid Two.
 Yeah, let's. I'm totally looking forward to that.
 
 [00:29:47] Norm:  
-We should talk about that. Let's discuss and you know where we think it's places in martial arts.
+We should talk about that, and you know where we think its place is in martial arts.
 
 [00:29:53] Will:  
 I feel like Dredd. I haven't seen the Raid Two. I saw the Raid.
