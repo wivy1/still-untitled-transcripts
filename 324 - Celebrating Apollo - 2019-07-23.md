@@ -52,10 +52,10 @@ What was the temperature index in San Diego?
 [00:00:34] Norm:  
 It was 72.
 
-[00:00:34] Will:  
+[00:00:34] Norm:  
 This is the
 
-[00:00:34] Norm:  
+[00:00:34] Will:  
 Oh my god!
 
 [00:00:35] Adam:  

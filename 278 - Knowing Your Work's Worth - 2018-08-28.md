@@ -437,7 +437,7 @@ And our one employee, Paige, does a lot of the administrative stuff. Our one guy
 Yeah.
 
 [00:11:12] Bill:  
-Because with day to day, I'm I work this close to my face, both on props and the business, and sometimes you lose. You lose sight of things. Well, this is great to have more perspective on the team.
+Because with day to day, I'm I work this close to my face, both on props and the business, and sometimes you lose, you lose sight of things. Well, this is great to have more perspective on the team.
 
 [00:11:23] Adam:  
 I totally agree. this This day, I've been doing a lot of writing and interviewing for the book that I'm working on, but also I’ve built a thing for myself, and it's but it's it ends up becoming sometimes a way I'm avoiding the administrative boring details. Just go like maybe I'll refinish the scabbard.

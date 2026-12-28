@@ -23,7 +23,7 @@ I can. I love those guys. That video they did of all of them together was one of
 I haven't seen. I'll have to find that. The joke at the beginning of Tropic Thunder with the Ben Stiller trailers for that, where it's, "In a world," I don't know.
 
 [00:00:41] Norm:  
-It used to be just be one guy. I think he passed away, unfortunately, but it was- I mean, that whole trailer style was just a thing of the '90s.
+It used to just be one guy. I think he passed away, unfortunately, but it was- I mean, that whole trailer style was just a thing of the '90s.
 
 [00:00:49] Adam:  
 Yes.

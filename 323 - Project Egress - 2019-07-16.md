@@ -332,7 +332,7 @@ I do. It's required. I am not going to Comic Con for the first time in 12 years.
 And then, in terms of the other things happening, I think we can say that SFMOMA is doing something interesting. They have an exhibit. They’ve announced
 
 [00:18:48] Adam:  
-The night after. Sorry, yeah. So this goes up on the 16th.
+The night after. Sorry, yeah. So this goes up on the 16th?
 
 [00:18:51] Norm:  
 Yes, the Tuesday. Yep. That’s

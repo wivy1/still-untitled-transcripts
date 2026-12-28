@@ -101,7 +101,7 @@ Locally known as Star Wars Land. Hollywood Studios is one of the parks. The four
 Is that where Tower of Terror used to be?
 
 [00:01:30] Norm:  
-It is. Where Tower of Terror is still is.
+It is where Tower of Terror still is.
 
 [00:01:32] Will:  
 It used to be called MGM Studios, right? Or no,

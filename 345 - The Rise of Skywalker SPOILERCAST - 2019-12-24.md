@@ -1514,7 +1514,7 @@ Oh my God, 2020 is shaping up to be. It's funny. People always say things like t
 But guess what? We filmed so much of it for January.
 
 [00:34:12] Will:  
-It's Already all done. We
+It's already all done. We
 
 [00:34:13] Norm:  
 We can tell you it's good.

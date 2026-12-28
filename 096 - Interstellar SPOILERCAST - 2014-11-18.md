@@ -1061,12 +1061,12 @@ Did [unclear: Christian Horne] also read that?
 Oh. So I I think it's worth seeing. Here’s the thing: the plot holes really really annoyed me. The acting was on the largest part phenomenal, and it's visually gorgeous. But the plot holes drove me.
 
 [00:24:38] Will:  
-Do you know what I? You know what I do now when plot holes bother me?
+You know what I do now when plot holes bother me?
 
-[00:24:38] Adam:  
+[00:24:41] Adam:  
 What?
 
-[00:24:38] Will:  
+[00:24:42] Will:  
 I think about what James Cameron told you at the end of the Titanic episode of MythBusters when you said, " Hey, you know, Jim, you could have put him. They could have been on the door, and everybody, Jack and Rose could have both survived."
 
 [00:24:54] Adam:  

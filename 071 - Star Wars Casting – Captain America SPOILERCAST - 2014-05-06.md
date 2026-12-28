@@ -787,10 +787,10 @@ Oh, he's so good, though.
 [00:18:09] Adam:  
 Well, not only is he really great in Girls, but like lest you think that that's all he can do, go watch him in Frances Ha, which is by the way, freaking insanely great.
 
-[00:18:09] Norm:  
+[00:18:19] Norm:  
 Is that Noah Baumbach?
 
-[00:18:09] Adam:  
+[00:18:20] Adam:  
 Frances Ha is Noah Baumbach’s new film with Greta Gerwig. They wrote it together. It's beautiful, and frankly, having kind of growing up in New York, this is a perfect depiction of the total self-centeredness of the early 20s and growing up in New York. But Adam Driver has a bit part in it, and he's totally different than his character in Girls, and really excellent. So I think he's a wonderful actor.
 
 [00:18:42] Norm:  

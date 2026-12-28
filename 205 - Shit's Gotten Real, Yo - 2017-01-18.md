@@ -827,7 +827,7 @@ It's like it's Sam Rockwell's turn in Charlie's Angels.
 Yeah.
 
 [00:33:26] Adam:  
-Right. Because was he the bad guy? Yeah. That's right. That's before he was. Sam Rockwell to a certain degree. When he makes that switch from nerd to like dangerous guy, and he's so insanely good at it. Yeah. Local San Franciscan, by the way.
+Right. Because was he the bad guy? Yeah. That's right. That's before he was Sam Rockwell to a certain degree. So when he makes that switch from nerd to like dangerous guy, and he's so insanely good at it. Yeah. Local San Franciscan, by the way.
 
 [00:33:39] Janet Varney:  
 Badass.

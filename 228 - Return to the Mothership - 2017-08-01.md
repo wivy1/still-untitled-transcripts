@@ -872,7 +872,7 @@ I heard a little bit about it. It's people pimping or like making these wheelcha
 Yes, [unclear: play wheelchairs for / wheelchair sports]. Yeah,
 
 [00:27:25] Norm:  
-And they've done in the past. They've done Star Wars theme ones, Dragon theme ones, and At Comic Con this year, it was the Justice League theme one. So they had five wheelchairs that were just gobsmackingly beautiful. Like the Stan Winston Studio worked on them. Some people we know from the RPF worked on them.
+And they've done in the past, they've done Star Wars themed ones, Dragon themed ones, and at Comic Con this year, it was the Justice League themed one. So they had five wheelchairs that were just gobsmackingly beautiful. Like the Stan Winston Studio worked on them. Some people we know from the RPF worked on them.
 
 [00:27:42] Adam:  
 Yeah.
