@@ -608,7 +608,7 @@ Yeah.
 That's so cool.
 
 [00:17:20] Adam:  
-It was really thrilling. What else? There's so much. I mean, obviously, we covered it with a bunch of Tested videos, and I did my cosplay walk in the Wiley Post suit just somewhere around here.
+It was really thrilling. What else? There's just so much. I mean, obviously, we covered it with a bunch of Tested videos, and I did my cosplay walk in the Wiley Post suit just somewhere around here.
 
 [00:17:31] Will:  
 Those pictures, wow.

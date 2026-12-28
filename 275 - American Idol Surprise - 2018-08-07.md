@@ -1973,7 +1973,7 @@ Well, we can make this Karl Urban thing happen?
 Did I ever? Years ago, I was corresponding with Hodgman, and he said something about Oh, Serpent in the Rainbow was. He said, " Oh, Serpent in the Rainbow. That's my favorite of the Let's Fuck with Bill Pullman's Mind genre. " Oh my god! Oh my god!.
 
 [00:43:33] Will:  
-Wasn't he Jacob's Ladder too?
+Wasn't he in Jacob's Ladder too?
 
 [00:43:34] Adam:  
 What's that?

@@ -1333,13 +1333,13 @@ It's right before the monster says, and that's the shape of water.
 [00:33:40] Norm:  
 But they are embracing in water, and her shoes are falling off, and it. I think it's even the poster. You see her first shoe. It's a beautiful, just like visually beautiful scene. Apparently, that is Guillermo intentionally putting there as a reverse Cinderella moment.
 
-[00:33:58] Adam:  
+[00:34:00] Adam:  
 Oh, that's lovely.
 
-[00:33:58] Will:  
+[00:34:01] Will:  
 Yeah,
 
-[00:33:58] Adam:  
+[00:34:02] Adam:  
 That's a lovely elaboration.
 
 [00:34:03] Will:  
