@@ -50,7 +50,7 @@ Explain now, Vegas for CES for us, at least the two years that I've gone with Te
 Is it really?
 
 [00:00:44] Will:  
-It is a. Typically, last year we were like 18 hours, 20 hours a day, either walking show floor, shooting after shows, covering night events, and then like video editing and podcasting and all that stuff. And then you would maybe sleep three or four hours. And Norm -
+It is a - typically, last year we were like 18 hours, 20 hours a day, either walking show floor, shooting after shows, covering night events, and then like video editing and podcasting and all that stuff. And then you would maybe sleep three or four hours. And Norm -
 
 [00:01:01] Norm:  
 Depends where you want to get out of it.

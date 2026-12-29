@@ -26,7 +26,7 @@ We're doing great. We're here in the shop.
 Yes, yes. It's a nice weekend day in the shop. Beautiful outside, which means I like working indoors all day.
 
 [00:00:16] Will:  
-Yeah I realized the other day that I the only way I found out it was nice outside was when Karl the Fog was tweeting about how much he hates the sun. Do you follow Karl the Fog on Twitter?
+Yeah, I realized the other day that the only way I found out it was nice outside was when Karl the Fog was tweeting about how much he hates the sun. Do you follow Karl the Fog on Twitter?
 
 [00:00:24] Adam:  
 No,

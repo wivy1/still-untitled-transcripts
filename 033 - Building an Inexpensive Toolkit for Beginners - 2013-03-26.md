@@ -1409,7 +1409,7 @@ And also, yeah, success stories. Like, if I'd love to see comments on things lik
 Or ones that you can get away with the cheap X Y Z.
 
 [00:40:26] Adam:  
-Well, I will also tell you that like if you're buying screw assortment kits, don't buy the cheapest ones. They're made of some kind of pot metal that strips out so fast. Screws and nuts and bolts are not something to totally skimp on. I've found Allen Allen cap head screws that were really cheap that literally stripped the first time you used.
+Well, I will also tell you that like if you're buying screw assortment kits, don't buy the cheapest ones. They're made of some kind of pot metal that strips out so fast. Screws and nuts and bolts are not something to totally skimp on. I've found Allen cap head screws that were really cheap that literally stripped the first time you used.
 
 [00:40:46] Will:  
 Yeah, there's really nothing that'll ruin your day more than having to get out, find the tiny drill bit, and drill out a three millimeter screw. It's just no good. So I guess that'll do it for us. Yeah, if you have let's see, there's a lot. We're asking for a lot of feedback today. If you have stuff that we missed,

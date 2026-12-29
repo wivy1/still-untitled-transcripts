@@ -1181,7 +1181,7 @@ Yeah, yeah, yeah.
 And they have so much insight, and they have stories, and even before we start shooting video, we had long conversations, and it was wonderful.
 
 [00:27:59] Will:  
-Yeah, I wish. I mean, I know sometimes it's difficult to get people to talk in a kind of off the cuff way when you aim a camera at them, and I think that the next time we get to go do something with NASA folks, I am probably going to just roll the cameras the entire time, and then we'll have these massive, long, sprawling 40 minute conversations. So we just post and see what see people like.
+Yeah, I wish. I mean, I know sometimes it's difficult to get people to talk in a kind of off the cuff way when you aim a camera at them, and I think that the next time we get to go do something with NASA folks, I am probably going to just roll the cameras the entire time, and then we'll have these massive, long, sprawling 40 minute conversations. So we just post and see what people like.
 
 [00:28:16] Adam:  
 Totally agree. I totally agree. I think that's a plan.

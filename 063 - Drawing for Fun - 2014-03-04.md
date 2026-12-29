@@ -509,7 +509,7 @@ There are a lot of ways to go from animated films. We've talked about the Lego m
 Basically, this is part and parcel of by way of. I've been doing a lot of drawing over the past few days.
 
 [00:08:22] Will:  
-So, and you've been doing both functional and kind of you’re not just drawing drawing sketches and diagrams and plans and things like that.
+So, and you've been doing both functional and kind of, you know, not just drawing sketches and diagrams and plans and things like that.
 
 [00:08:31] Adam:  
 Well, I draw sketches and diagrams and plans all day long.
