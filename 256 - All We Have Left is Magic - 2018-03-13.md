@@ -811,10 +811,10 @@ Christopher Nolan's writing partner and brother, or brother and writing partner.
 [00:22:16] Norm:  
 No, no British accent. So weird. They were at South by Southwest talking about the writing of this show and how this show, I think, like many cultural phenomenons or TV shows that are serialized and come out one week by week, engage with the fans in a certain way, which is in a way that perhaps a Netflix show that drops all its episodes out cannot.
 
-[00:22:16] Adam:  
+[00:22:41] Adam:  
 I think because
 
-[00:22:16] Norm:  
+[00:22:42] Norm:  
 You don't have the week to week
 
 [00:22:44] Adam:  
