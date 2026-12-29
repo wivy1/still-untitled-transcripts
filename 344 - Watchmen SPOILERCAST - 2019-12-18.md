@@ -311,7 +311,7 @@ Showing up to be a minor functionary who's kind of funny.
 Well, yes, exactly it.
 
 [00:06:24] Will:  
-It's yeah, it's a character actor who a character part that's kind of odd, like in a really interesting way.
+It's yeah, it's a character actor who - a character part that's kind of odd, like in a really interesting way.
 
 [00:06:29] Adam:  
 Oh, and I remember watching American Werewolf in London, and I was such an adept of the Muppets. I already knew. I was like, oh, that's Frank Oz. That's very exciting.

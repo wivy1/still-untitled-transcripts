@@ -614,7 +614,7 @@ Because yeah, the what you see during the fair is awesome, but you're also runni
 Very little time to really engage
 
 [00:20:30] Norm:  
-And to meet your fellow people. Yeah. Afterward, at a Shared space close to the fairgrounds. I think is something that I would love to join more of those next year.
+And to meet your fellow people. Yeah. Afterward, at a shared space close to the fairgrounds, I think is something that I would love to join more of those next year.
 
 [00:20:39] Will:  
 I think that would be cool.

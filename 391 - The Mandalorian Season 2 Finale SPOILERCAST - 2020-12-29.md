@@ -497,7 +497,7 @@ It was an interesting conversation that I didn't think about until I read
 I was I I I frankly the end of the Believer in which Mando sends a video message to Moff Gideon that mirrors Moff Gideon's season one closer I thought that was some lovely stagecraft from Mando right the idea that he would send a similar message to his enemy and with a similar phrasing and all of that I thought that was again more of that strategic martial Knowledge that Mando has.
 
 [00:24:07] Norm:  
-Well, just also poetic writing because they mean so many different. They mean completely different things with the same words.
+Well, just also poetic writing because they mean so many different - they mean completely different things with the same words.
 
 [00:24:13] Adam:  
 Yeah,

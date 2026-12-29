@@ -98,7 +98,7 @@ Well, and I mean that's one of those things. It's often, I think, when you see a
 That was a sophomore slump.
 
 [00:03:34] Will:  
-Well, no, no, but I mean we watched that first season, and I think everybody, I think the audience had a completely different idea of what was magical and amazing about that season of TV than maybe the creators did, and they went they took the other path, and we were all wanting them to take the take a different path.
+Well, no, no, but I mean we watched that first season, and I think everybody, I think the audience had a completely different idea of what was magical and amazing about that season of TV than maybe the creators did, and they went they took the other path, and we were all wanting them to take a different path.
 
 [00:03:52] Adam:  
 Yeah,

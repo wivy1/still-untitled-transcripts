@@ -392,7 +392,7 @@ Totally fine.
 That my goal for 2021 is learn to do clubs so I can learn to pass.
 
 [00:12:49] Adam:  
-I want to do five balls. I keep. I've saved that every few years. I can do four.
+I want to do five balls. I keep - I've saved that every few years. I can do four.
 
 [00:12:53] Will:  
 Okay.
@@ -635,7 +635,7 @@ That was
 I was going to say. You guys came back, and Adam, you are talking about Werewolf.
 
 [00:19:50] Adam:  
-We were playing. So it's so funny. I think that ultimately, I am not an excellent Werewolf player, but I am a.
+We were playing. So it's so funny. I think that ultimately, I am not an excellent Werewolf player, but I am a -
 
 [00:19:59] Will:  
 That's real Werewolf talk, right there.
