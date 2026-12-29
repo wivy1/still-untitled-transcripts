@@ -950,12 +950,12 @@ Straight through to what Andy Serkis does.
 Andy Serkis and Josh Brolin and
 
 [00:28:04] Will:  
-Exactly how that's never been really recognized as a separate as a like for a long time the guys in the suits were not given serious performer credit.
+Exactly how that's never been really recognized as a separate, as a... Like, for a long time the guys in the suits were not given serious performer credit.
 
-[00:28:04] Adam:  
+[00:28:14] Adam:  
 Right. Right. Right.
 
-[00:28:04] Will:  
+[00:28:15] Will:  
 And I mean, I think that's starting to change with what Andy Serkis and Josh Brolin have done.
 
 [00:28:18] Norm:  

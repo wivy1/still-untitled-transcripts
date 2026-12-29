@@ -1154,7 +1154,7 @@ But they require usually they require. Some kind of divide and conquering. So of
 And each person, you divide up your team to.
 
 [00:27:21] Will:  
-Yeah, and it may not be that like it's one person per puzzle, but like you don't want to have six people working on one thing. Basically, is the core guiding thing. And usually, if they're done well, then there are things that that appeal to people that do word puzzles, or people that are spatially oriented, or people that are you know able to solve perspective and drawing puzzles and things like that.
+Yeah, and it may not be that like it's one person per puzzle, but like you don't want to have six people working on one thing, basically, is the core guiding thing. And usually, if they're done well, then there are things that that appeal to people that do word puzzles, or people that are spatially oriented, or people that are you know able to solve perspective and drawing puzzles and things like that.
 
 [00:27:41] Adam:  
 Yeah.

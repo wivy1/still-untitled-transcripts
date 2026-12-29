@@ -835,11 +835,11 @@ Right, right, right.
 [00:27:08] Norm:  
 And Half Dome in Yosemite, and not to spoil everything, but like all the big personalities. Back then, the people who wanted to be the first to climb, there was no free soloing.
 
-[00:27:08] Adam:  
+[00:27:18] Adam:  
 Right, right.
 
-[00:27:08] Norm:  
-There was, they would climb up, and then leave the gear up and come back down, and then climb up, and because it would still count as a climb. Because they would the climb the quote unquote climb would be putting in the
+[00:27:19] Norm:  
+There was, they would climb up, and then leave the gear up and come back down, and then climb up, and because it would still count as a climb. Because they would the climb the quote unquote climb would be just putting in the
 
 [00:27:34] Will:  
 Pitons and stuff.

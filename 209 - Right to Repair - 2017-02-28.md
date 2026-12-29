@@ -209,7 +209,7 @@ Yeah. Oh, yeah.
 Well, my wife will come back and do it anytime. She was super into it. It was her first time too.
 
 [00:12:03] Norm:  
-And that's the thing, like when you do these things together, we had a group. We did this, but sharing this experience, even relaying it after we were finished with it, like I just wanted to tell people about it, but at the same time, I didn't want to spoil the experience. So I wish there was a way to document it and go back and like and analyze what we did. I know for a fact that people are doing like escape room, trying to design escape rooms for television, as a format. But that's gonna be tough to design puzzles over and over and over again.
+And that's the thing, like when you do these things together, we had a group. We did this, but sharing this experience, even relaying it after we were finished with it, like I just wanted to tell people about it, but at the same time, I didn't want to spoil the experience. So I wish there was a way to document it and go back and like and analyze what we did. I know for a fact that people are doing like escape room - they're trying to design escape rooms for television, as a format. But that's gonna be tough to design puzzles over and over and over again.
 
 [00:12:39] Adam:  
 Yeah, you know, the model for that that I find most amazing is the American Ninja Challenge, a test so difficult nobody solved it for four years.
