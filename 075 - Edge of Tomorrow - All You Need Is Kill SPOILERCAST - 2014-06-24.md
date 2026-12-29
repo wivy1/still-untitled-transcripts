@@ -1159,10 +1159,10 @@ She is the female lead in Oblivion. Unless you’re talking about the other fema
 [00:26:37] Adam:  
 Oh, I’m talking about the one up in the house.
 
-[00:26:37] Norm:  
+[00:26:40] Norm:  
 Okay.
 
-[00:26:37] Adam:  
+[00:26:40] Adam:  
 Are you an effective team? That’s the one I’m talking about, not the Summer Glau impersonator.
 
 [00:26:45] Norm:  

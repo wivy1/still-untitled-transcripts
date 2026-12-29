@@ -406,10 +406,10 @@ Now, Skrillex case.
 [00:11:40] Norm:  
 No, no, no, no. Yeah, now there's a bit. Don't bury the lead because we had some awesome people.
 
-[00:11:40] Will:  
+[00:11:46] Will:  
 Oh.
 
-[00:11:40] Norm:  
+[00:11:46] Norm:  
 Also,
 
 [00:11:47] Adam:  

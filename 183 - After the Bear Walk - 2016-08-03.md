@@ -499,10 +499,10 @@ He reads almost like can read in so many ways. Distinguished, pissed, like the w
 [00:12:04] Adam:  
 I literally have this kind of lope with him as I'm walking.
 
-[00:12:04] Will:  
+[00:12:08] Will:  
 That's cool.
 
-[00:12:04] Adam:  
+[00:12:09] Adam:  
 It was really it exceeded all of my expectations.
 
 [00:12:13] Will:  

@@ -247,10 +247,10 @@ Especially tools only reduce the amount of time it takes.
 [00:06:38] Adam:  
 Tools and technique and knowledge reduce the time and make it actually a doable thing. And so there's two phases of the good enough. One is how do you get things to fit together correctly to move on to the next stage,
 
-[00:06:38] Will:  
+[00:06:53] Will:  
 Right?
 
-[00:06:38] Adam:  
+[00:06:54] Adam:  
 And then there's what is good enough. And then there's also how do you hide what steps can you take while building that you know you'll be able to hide the crimes of the tool marks and the difficulties and the mistakes that you made.
 
 [00:07:08] Will:  
@@ -586,10 +586,10 @@ Lorne comes over and he goes, " What are you doing?" And I said, " I am slump fo
 [00:20:42] Will:  
 Well, and they all everybody who's coming over and talking to you has to have a different set of mistakes and lessons that they've learned doing similar stuff,
 
-[00:20:42] Adam:  
+[00:20:49] Adam:  
 Right?
 
-[00:20:42] Will:  
+[00:20:49] Will:  
 And then they can apply, and everything comes out better as a result.
 
 [00:20:51] Adam:  
@@ -655,10 +655,10 @@ And I'm comfortable with that kind of process. I like sort of - I know that ther
 [00:23:48] Will:  
 Well, the downside of doing it that way is you tend to waste some materials.
 
-[00:23:48] Adam:  
+[00:23:51] Adam:  
 Yes.
 
-[00:23:48] Will:  
+[00:23:52] Will:  
 But if you keep your scraps, you almost always find a use for them. In my experience,
 
 [00:23:55] Adam:  

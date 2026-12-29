@@ -595,13 +595,13 @@ Of course it's a spoiler cast.
 [00:15:26] Adam:  
 It was in the title when you clicked on it.
 
-[00:15:27] Will:  
+[00:15:28] Will:  
 Yeah, so we gave you the segue. Now, if you don't want to hear about Guardians of the Galaxy, A, you should have gone to see it already because like 1.5 million people have or something.
 
-[00:15:27] Adam:  
+[00:15:34] Adam:  
 Yes.
 
-[00:15:27] Will:  
+[00:15:34] Will:  
 And B, from this point on, all bets are off.
 
 [00:15:37] Adam:  
@@ -610,10 +610,10 @@ All bets are off. I was really surprised. I'm not surprised how much I liked it,
 [00:15:49] Norm:  
 I really. What sucks about the DC? The Warner Brothers are struggling. They're scrambling.
 
-[00:15:49] Adam:  
+[00:15:54] Adam:  
 Yeah.
 
-[00:15:49] Norm:  
+[00:15:55] Norm:  
 And they have Superman.
 
 [00:15:56] Adam:  

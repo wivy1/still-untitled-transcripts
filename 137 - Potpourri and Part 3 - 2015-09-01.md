@@ -298,10 +298,10 @@ Luckily we were out on Treasure Island on a big tarmac, so I had some space to d
 [00:09:07] Will:  
 Have you taken it someplace where there's dirt? Because like that's the place the boosted board breaks down. And I know you've taken your SBU out into the desert before.
 
-[00:09:07] Adam:  
+[00:09:14] Adam:  
 Yeah.
 
-[00:09:07] Will:  
+[00:09:15] Will:  
 I assume that the Onewheel with the big giant wheel and totally sealed body is probably going to do okay and everything, but like loose sand.
 
 [00:09:21] Adam:  

@@ -307,10 +307,10 @@ No, they're different movies.
 [00:04:29] Frank:  
 How many times does he do the go darkly into the night? Do not go softly.
 
-[00:04:29] Adam:  
+[00:04:33] Adam:  
 Three times.
 
-[00:04:29] Will:  
+[00:04:34] Will:  
 No, I think it was five. Because it's on the plaque at the end.
 
 [00:04:36] Adam:  
@@ -754,10 +754,10 @@ It was a hell of a job.
 [00:18:09] Will:  
 Even like the Naboo starfighters, the kind of bulbous curved ones.
 
-[00:18:09] Adam:  
+[00:18:13] Adam:  
 Yeah.
 
-[00:18:09] Will:  
+[00:18:13] Will:  
 The trade like the Trade Federation ships are really cool looking.
 
 [00:18:16] Adam:  

@@ -343,10 +343,10 @@ I think that movie going audiences get really wiggy when that goes on, and they'
 [00:06:17] Norm:  
 Why?" Because they half the audience goes in with one expectation or one reason, whether they want to see a specific actor or actress,
 
-[00:06:17] Adam:  
+[00:06:24] Adam:  
 Yeah,
 
-[00:06:17] Norm:  
+[00:06:24] Norm:  
 Or because they like director, or they want they're in the mood for comedy, and when they get mixed, emotions are hard.
 
 [00:06:30] Adam:  

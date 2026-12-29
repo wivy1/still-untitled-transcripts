@@ -313,13 +313,13 @@ So last week we started with two questions that were
 [00:12:02] Adam:  
 Yes.
 
-[00:12:02] Will:  
+[00:12:05] Will:  
 Kind of connected. I have two more questions that are loosely connected.
 
-[00:12:02] Adam:  
+[00:12:07] Adam:  
 Okay.
 
-[00:12:02] Will:  
+[00:12:08] Will:  
 And we're going to start with them.
 
 [00:12:09] Adam:  

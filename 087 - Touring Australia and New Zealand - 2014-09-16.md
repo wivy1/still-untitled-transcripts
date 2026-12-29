@@ -589,10 +589,10 @@ That's a fun adjustment if you're not used to it.
 [00:16:10] Adam:  
 It is. I've actually gotten pretty good at it. We did some traveling in Scotland a couple years ago. The only problem I have is that the roads are so tiny.
 
-[00:16:10] Norm:  
+[00:16:18] Norm:  
 They're narrow.
 
-[00:16:10] Adam:  
+[00:16:18] Adam:  
 They're narrow.
 
 [00:16:19] Will:  

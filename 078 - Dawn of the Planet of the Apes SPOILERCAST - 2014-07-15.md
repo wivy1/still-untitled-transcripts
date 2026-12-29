@@ -550,10 +550,10 @@ No, he's not, and he's giving a full performance. And he did this for Gollum, an
 [00:10:56] Norm:  
 And movies like Tintin he was in that, and those movies, and this movie, when they're doing the motion capture, they're also doing the voices,
 
-[00:10:56] Adam:  
+[00:11:05] Adam:  
 The voice, the vocal performance, right?
 
-[00:10:56] Norm:  
+[00:11:07] Norm:  
 It's the full stuff, just like you could say, like Avatar, it was motion capture and the voice performance. And CG artists will say you can still see the touch of the animator, what the animator brings to it,
 
 [00:11:17] Adam:  
@@ -742,10 +742,10 @@ They do. They literally leave a legacy with Caesar,
 [00:15:57] Norm:  
 And they teach him. It's more about informing him, right? And then about the apes learning about themselves,
 
-[00:15:57] Adam:  
+[00:16:03] Adam:  
 Yes,
 
-[00:15:57] Norm:  
+[00:16:04] Norm:  
 And how they build their society.
 
 [00:16:04] Will:  

@@ -661,10 +661,10 @@ $200 million, hundred and fifty film. Yeah, I mean, but the thing that happens i
 [00:19:43] Adam:  
 Yes.
 
-[00:19:43] Will:  
+[00:19:54] Will:  
 And then people have to either be more inventive or use different effects or other
 
-[00:19:43] Adam:  
+[00:20:00] Adam:  
 Yeah, right.
 
 [00:20:00] Norm:  

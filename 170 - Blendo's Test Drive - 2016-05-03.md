@@ -586,10 +586,10 @@ And it was Sonya Pryor-Jones that brought the first FabLab to Cleveland, and so 
 [00:17:35] Will:  
 Did you find that they were engaging? Like the, I know that there's a lot of like retired machinists and retired woodworkers and stuff like that that are out there, just kind of looking, maybe not looking for stuff to do, but that are an incredible resource for people who are trying to get this stuff off the ground.
 
-[00:17:35] Adam:  
+[00:17:50] Adam:  
 Yeah.
 
-[00:17:35] Will:  
+[00:17:51] Will:  
 To to bring them in, and then you have a multi generational thing too. which has some positives.
 
 [00:17:54] Adam:  

@@ -505,10 +505,10 @@ Oh right, this was just the front part of the podcast.
 [00:17:25] Will:  
 We're only halfway in. You guys are getting a double episode this week. All right. I watched Kingsman finally. 
 
-[00:17:25] Adam:  
+[00:17:32] Adam:  
 Yes.
 
-[00:17:25] Will:  
+[00:17:32] Will:  
  And you guys had strongly different reactions to it, which is kind of unusual.
 
 [00:17:37] Adam:  

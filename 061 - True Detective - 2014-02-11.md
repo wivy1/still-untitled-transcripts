@@ -271,10 +271,10 @@ So it could have been that there was some confusion there, but yeah, I mean, I t
 [00:04:52] Adam:  
 Yeah. Also, I got an email from Sean, our Inventern winner this week, and we're, we, we've decided upon a project to embark on. So we should talk about what that's going to be and how we're going to cover it.
 
-[00:04:52] Will:  
+[00:05:05] Will:  
 Well, that's a heck of a tease.
 
-[00:04:52] Norm:  
+[00:05:06] Norm:  
 Yeah, you can read his stuff on Tested right now. He's writing 3D printing stuff for us.
 
 [00:05:11] Will:  
@@ -709,10 +709,10 @@ And it seems like this is the story. I mean, the thing that they're setting up. 
 [00:12:19] Adam:  
 Just a question: How did Jon teach you that lesson?
 
-[00:12:19] Will:  
+[00:12:22] Will:  
 Well, I watched a lot of Mad Men. It turns out that you know he likes to let things build over a long bit. No, no, no. I didn't get a note from him.
 
-[00:12:19] Norm:  
+[00:12:28] Norm:  
 He also like to stretch things out.
 
 [00:12:29] Will:  
