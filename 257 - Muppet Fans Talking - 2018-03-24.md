@@ -443,7 +443,7 @@ It sounds really fun.
 It was intimate. It was super egalitarian.
 
 [00:12:47] Will:  
-So anybody could just go buy tickets and show up.
+So anybody could just go buy tickets and show up?
 
 [00:12:49] Adam:  
 No, not in that regard. I guess what I mean is there was no at some of these events there can be some toxic strutting from some of the like hyper high level people there. And people who've been to these conferences know what I'm talking about. It happens.

@@ -194,7 +194,7 @@ It's better than the side bar.
 I have that desk, and I sit at that and work. It's where I do most of my writing and working stuff. But I also have a long couch. I call it my Don Draper.
 
 [00:06:46] Will:  
-Yes, I've I have I've spent time on your Don Draper. We've recorded podcasts there.
+Yes, I've spent time on your Don Draper. We've recorded podcasts there.
 
 [00:06:49] Adam:  
 Exactly, and that couch is made by Vioski, a California company. They hand build them down in Los Angeles, and it's just like I. There are two different spaces within the office. So sometimes I lie down on the couch or I’ll I'll relax on the couch, and other times I'll be at the desk. But neither pulls me from one to the other.

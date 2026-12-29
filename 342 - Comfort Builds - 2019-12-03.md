@@ -431,7 +431,7 @@ I don't know if it's costuming.
 Yeah, that might have just been some digital post processing they did, you know, like on the frame, or it could have been a setting on my television.
 
 [00:13:53] Norm:  
-Interesting. Yeah, I also love that the third episode. That's the one by Deborah Chow. She's the one who, a director who's now tapped to do the Obi Wan series, and I know people. Some people haven't seen the show yet, but that one is my favorite episode thus far.
+Interesting. Yeah, I also love that the third episode. That's the one by Deborah Chow. She's the one who, a director who's now tapped to do the Obi-Wan series, and I know people. Some people haven't seen the show yet, but that one is my favorite episode thus far.
 
 [00:14:07] Adam:  
 It's a terrific, terrific episode. They've all been and they're like nuggets. I don't know. It feels radical to see high budget, high level science fiction in 30 minute increments.

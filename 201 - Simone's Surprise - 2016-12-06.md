@@ -161,7 +161,7 @@ Just explain it in a seven-second.
 That's so funny.
 
 [00:04:08] Simone:  
-Like. Clip without audio.
+Like, clip without audio.
 
 [00:04:10] Will:  
 That's super good focusing technique. But I've never seen any [unclear: giraffes, or I don’t drink gin / graphs or … / graphs or … I’m going to go with GIFs] It's you know.

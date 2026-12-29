@@ -263,7 +263,7 @@ Yep. Josh Brolin doing an amazing young Tommy Lee Jones impression.
 Yeah, that one has the heart at the end, and I think it really that one. Rick Baker at his most powerful in terms of all the creature designs they threw in there.
 
 [00:15:56] Adam:  
-I remember texting Rick while he was working on that one, and I remember when it finally came out, I was like, " Oh, how is it?" He was like, " It's actually good."
+I remember texting Rick while he was working on that one, and I remember when it finally came out, I was like, "Oh, how is it?" He was like, "It's actually good."
 
 [00:16:10] Will:  
 I so I remember

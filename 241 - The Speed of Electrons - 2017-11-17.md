@@ -50,7 +50,7 @@ So when you do the rehearsal, oh, go ahead, Norm.
 Yeah, how much rehearsal time do you have?
 
 [00:02:31] Adam:  
-Well, with the crew, we spent a about a full, really full day and a half working through the bits and making sure that everyone was on the same page about them. Then we also rewrote a bunch of the show and we added in a few new bits. So those were required to figure out how they worked in the show. It was about a day and a half, and honestly, we probably could have used another day just for the technical details. But it's been going quite smoothly, regardless.
+Well, with the crew, we spent about a full, really full day and a half working through the bits and making sure that everyone was on the same page about them. Then we also rewrote a bunch of the show and we added in a few new bits. So those were required to figure out how they worked in the show. It was about a day and a half, and honestly, we probably could have used another day just for the technical details. But it's been going quite smoothly, regardless.
 
 [00:03:00] Will:  
 And do you do that like in the first theater for the first leg of the tour, or do you? Yeah, okay. You just have an extra day or two?

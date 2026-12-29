@@ -977,7 +977,7 @@ Plays a Texan.
 It's beautiful, yeah. It's a beautifully made show, and I'm really excited about where it's going to go. It's one of my favorite trilogies of fantasy novels.
 
 [00:29:01] Will:  
-It's - I love. I love that we're talking about TV shows that are airing every week instead of getting dumped 25 at a time or 10 at a time or whatever. So that you hammer through them as fast as possible and have no time to think about.
+It's - I love. I love that we're talking about TV shows that are airing every week instead of getting dumped 25 at a time or 10 at a time or whatever, so that you hammer through them as fast as possible and have no time to think about.
 
 [00:29:13] Adam:  
 Do you know who else watches TV and doesn't binge? It is Wil Wheaton.

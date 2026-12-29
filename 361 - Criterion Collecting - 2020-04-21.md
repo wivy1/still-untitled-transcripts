@@ -104,7 +104,7 @@ Oh.
 And it becomes a whole subtext into the persona that expert wants to portray in this new home production studio.
 
 [00:08:12] Adam:  
-I hadn't even considered that, but sure, like Woody Allen in " Play It Again, Sam," opening interesting books to leave around his house, so he seems really educated and erudite.
+I hadn't even considered that, but sure, like Woody Allen in "Play It Again, Sam," opening interesting books to leave around his house, so he seems really educated and erudite.
 
 [00:08:24] Norm:  
 Yes, I'll read an example. The Twitter account is B Credibility, and for one example, they name that they have screenshots of the people, and it's all the same type of screenshot. Kind of flatly lit with the bookcase in the back. It goes: This person has gone big with poses in front of a big bookcase. The bold grab at its credibility is somewhat undermined by the hardback copy of Da Vinci Code. That political biographies and a book about crime suggests politics, knavery, and bullshit.

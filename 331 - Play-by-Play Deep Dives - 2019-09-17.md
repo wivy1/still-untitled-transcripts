@@ -293,7 +293,7 @@ Sometimes I'm pausing to look at pictures of who the players are, also, and doin
 Well, it's funny because this is the place that like watching sports fails. Like the sports commentators, it's funny because the folks that make a video game called Dota do this big international tournament every few years, and they run multiple commentary streams. They run one for people who don't understand the game at all, and then they run others for people who like have played the game and understand basic strategy and stuff like that. And it's like that's the kind of thing that I think you miss on physical sports a lot of times. Like baseball commentators shoot for the median, right? Like they don't explain the strategy of pulling the pitcher at this point.
 
 [00:09:01] Adam:  
-No, and there have been some Deadspin articles about baseball moves where I'm like. I still don't understand why that's important. So then I'll go research that move and have to do all this research to fill in the story on deadspin because I want more. It's one of the actually. I mean, in general, on the internet, foundational perspective is often missing from stories that people are being paid $8 an hour to file 50 a day of.
+No, and there have been some Deadspin articles about baseball moves where I'm like, "I still don't understand why that's important." So then I'll go research that move and have to do all this research to fill in the story on Deadspin because I want more. It's one of the actually. I mean, in general, on the internet, foundational perspective is often missing from stories that people are being paid $8 an hour to file 50 a day of.
 
 [00:09:27] Norm:  
 YouTube is where the hobbyists really latch onto that,
@@ -302,7 +302,7 @@ YouTube is where the hobbyists really latch onto that,
 That's it.
 
 [00:09:30] Norm:  
-Yeah. And it happens in sports basketball especially, because all the footage is digital now, so they can find the people are uploading entire games, easy for you to rip. And there is some great literal play-by-play commentary where they're taking 15 seconds of a 48 minute game, and you watch a 10-minute video about the decisions of all 10 players on the court
+Yeah. And it happens in sports, basketball especially, because all the footage is digital now, so they can find the people are uploading entire games, easy for you to rip. And there is some great literal play-by-play commentary where they're taking 15 seconds of a 48 minute game, and you watch a 10-minute video about the decisions of all 10 players on the court
 
 [00:09:51] Adam:  
 Yeah.

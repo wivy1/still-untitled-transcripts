@@ -707,7 +707,7 @@ Maybe we should do that.
 Sounds like we got homework.
 
 [00:45:01] Adam:  
-You want to do that one? You know what I love about Crowe is how much he really, really workshopped. The films of his we really love. Jerry Maguire famously went through over 50 drafts with James L. Brooks, I think, if I remember correctly, acting as a consigliere on the script writing process. And Almost Famous also was really really workshoped and like let's we could watch Almost Famous and try and watch as much behind the scenes material as we can get our hands on and really just and talk about that whole process.
+You want to do that one? You know what I love about Crowe is how much he really, really workshopped the films of his we really love. Jerry Maguire famously went through over 50 drafts with James L. Brooks, I think, if I remember correctly, acting as a consigliere on the script writing process. And Almost Famous also was really really workshopped and like let's we could watch Almost Famous and try and watch as much behind the scenes material as we can get our hands on and really just and talk about that whole process.
 
 [00:45:36] Will:  
 I would, well, let's discuss offline.

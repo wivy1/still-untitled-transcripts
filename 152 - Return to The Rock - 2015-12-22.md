@@ -29,7 +29,7 @@ Well, thanks for having me, and I can't think of a better place to talk about sp
 a prison.
 
 [00:01:51] Norm:  
-The prison. Space is just full of rocks. So, Dave, you are the chief technologist. Of NASA.
+The prison. Space is just full of rocks. So, Dave, you are the chief technologist of NASA.
 
 [00:01:57] Dave Miller:  
 That’s right.

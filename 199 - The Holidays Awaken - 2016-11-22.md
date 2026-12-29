@@ -632,7 +632,7 @@ In the movies, one is more about a romance. I would recommend if you can find it
 No, no, nothing about.
 
 [00:14:07] Adam:  
-I know the central conceit of the of arrival.
+I know the central conceit of Arrival.
 
 [00:14:10] Norm:  
 I think you'll still enjoy it.

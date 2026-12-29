@@ -203,7 +203,7 @@ Yeah. But at the very same time, you could buy a stack of 100 at Office Max for 
 Oh yeah,
 
 [00:11:00] Norm:  
-And with the rise of internet, I mean, as a retailer, it is you kind of have to accept that there is a premium if you want it that day.
+And with the rise of internet, I mean, as a retailer, it is - you kind of have to accept that there is a premium if you want it that day.
 
 [00:11:07] Adam:  
 Which is a totally reasonable thing to pay.
@@ -215,7 +215,7 @@ Totally reasonable as long as they have what you need. So you're right. What is 
 In the internet age? I mean, that's scary if it's such a case because there's a lot of edge businesses.
 
 [00:11:25] Adam:  
-Look, I feel like I mean we it's a very it's a difficult time because you have a lot of people. What do you call that when they go and look at the item in the store and then order it online?
+Look, I feel like - I mean, it's a difficult time because you have a lot of people. What do you call that when they go and look at the item in the store and then order it online?
 
 [00:11:34] Will:  
 Show Showrooming.

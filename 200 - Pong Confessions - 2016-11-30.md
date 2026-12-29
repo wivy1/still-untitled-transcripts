@@ -41,7 +41,7 @@ So, what is ASMR?
 It's this bizarre phenomenon. I don't really know what it is. I've just seen these videos. It's a people speaking really faintly and just like a lot of mouth sounds and like plastics folding. It's just sounds, and people use it as a way to fall asleep. So.
 
 [00:02:34] Norm:  
-Or relaxing. Like it's a phenomenon where some people their brains are very receptive to very comforting sounds, like the sounds of small whispers or popping. Bubble wrap, and there’s a whole. If you search YouTube there's a whole genre of people who make these videos.
+Or relaxing. Like it's a phenomenon where some people their brains are very receptive to very comforting sounds, like the sounds of small whispers or popping bubble wrap, and there’s a whole. If you search YouTube there's a whole genre of people who make these videos.
 
 [00:02:55] Simone:  
 And It's really like when you watch it; it's like really, it's comforting in some way. It's also really unsettling. But I think what it did, does is it gives this like false, or it gives this like feeling of intimacy because you're so you feel like you're so close to this person and that they're kind of whispering into your ear.

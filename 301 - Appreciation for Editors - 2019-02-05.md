@@ -791,7 +791,7 @@ I was trying. So we were at we were eating at Foreign Cinema last night, and the
 It's really good.
 
 [00:28:52] Adam:  
-And I seem to remember I couldn't remember if it was Tony or not. I forgot to go look it up when I got home. But there's a there is an online analysis of a long scene between Jimmy Stewart and a psychiatrist. I think
+And I seem to remember I couldn't remember if it was Tony or not. I forgot to go look it up when I got home. But there is an online analysis of a long scene between Jimmy Stewart and a psychiatrist. I think
 
 [00:29:06] Norm:  
 Yes, when he's in the institution, and it's the last time you see Midge. I think she walks out from the institution, and then he talks about how he's obsessed.

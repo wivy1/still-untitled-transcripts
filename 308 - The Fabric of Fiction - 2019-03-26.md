@@ -128,7 +128,7 @@ Those human filters are really important.
 And it's one of the great lucky things that happened in my life was I became friends with Ryan, and I met Ryan's friend, and I feel like I skipped all of this work of meeting the cool people in games.
 
 [00:03:43] Will:  
-You never had to go to networking mixers at conventions. Yeah, it's good. That's a good. That's a good thing to be in.
+You never had to go to networking mixers at conventions. Yeah, it's good. That's a good thing to be in.
 
 [00:03:47] Adam:  
 I also really appreciate. I mean. I appreciate, in addition to the runaway success of the stuff that you keep on dabbling, jumping into not dabbling, is that there's a strong element of political activism as well.

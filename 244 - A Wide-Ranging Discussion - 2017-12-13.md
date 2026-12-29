@@ -1340,7 +1340,7 @@ Hey, I will say. I mean, the point of the story is that it was someone you know.
 Would have said was impossible.
 
 [00:34:06] Norm:  
-Yes, is is write and direct a film,
+Yes, is write and direct a film,
 
 [00:34:08] Will:  
 Made a $50,000 film for $6 million.

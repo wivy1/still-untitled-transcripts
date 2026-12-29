@@ -707,7 +707,7 @@ I think, or it could have been Seattle. I can't remember.
 It. I am curious, Adam. Why did you watch this movie? Because I've told people recently, I saw the Great Wall, and it's terrible. And
 
 [00:20:26] Adam:  
-People like, what
+People like, what?
 
 [00:20:26] Norm:  
 Why would you watch that?

@@ -1841,10 +1841,10 @@ And I think that's an example of why the main trilogy of trilogies was maybe tak
 I agree.
 
 [00:45:46] Norm:  
-In a way that you can't. I mean, I don't think Disney would allow a an episode nine to.
+In a way that you can't. I mean, I don't think Disney would allow an episode nine to.
 
 [00:45:52] Will:  
-So I think the difference between Star Wars and Marvel for Disney is that they'd make enough stuff with Marvel that they let people do that stuff. Like if you look at Thor Ragnarok and Guardians two, there is a lot of very self aware humor in there that they're clearly making a comic book movie and they're aware of it. And I feel like Star Wars doesn't get the freedom to do that because they only do one movie a year.
+So I think the difference between Star Wars and Marvel for Disney is that they'd make enough stuff with Marvel that they let people do that stuff. Like if you look at Thor: Ragnarok and Guardians two, there is a lot of very self aware humor in there that they're clearly making a comic book movie and they're aware of it. And I feel like Star Wars doesn't get the freedom to do that because they only do one movie a year.
 
 [00:46:13] Adam:  
 But yeah, but I also think that it speaks to a deep philosophy about what's important about filmmaking because I think it's really clear that the big successes within the MCU are often attributable to the specific visions of each of the directors in those seats. Whether it's the Russo brothers or Taika Waititi or

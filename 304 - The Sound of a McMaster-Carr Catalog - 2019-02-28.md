@@ -665,7 +665,7 @@ I tried to bring back
 You like doing hand cut pasta?
 
 [00:25:16] Joey:  
-Yeah. Yeah. Yeah. So I got a bunch of fish. We have some fish people in L. A. That I just got a bunch of stuff. I'm like, I'm going to make some pasta and popped open the cuttlefish ink and went nuts with the dough. I tried to bring back a bunch of tap water from New York to make pizza dough with the New York tap water to do it side by side and California tap water as opposed to
+Yeah. Yeah. Yeah. So I got a bunch of fish. We have some fish people in L.A. that I just got a bunch of stuff. I'm like, I'm going to make some pasta and popped open the cuttlefish ink and went nuts with the dough. I tried to bring back a bunch of tap water from New York to make pizza dough with the New York tap water to do it side by side and California tap water as opposed to
 
 [00:25:35] Adam:  
 Did it work?

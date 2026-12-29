@@ -128,7 +128,7 @@ Well, and moreover.
 Even if you have the best home theater or theater experience,
 
 [00:07:47] Adam:  
-Absolutely. And there are ways in which I think that someone who hasn't seen the show, I could imagine them looking at the filmed version and going, " Wait." Where is this taking place? Because the stage morphs so many times and so quickly.
+Absolutely. And there are ways in which I think that someone who hasn't seen the show, I could imagine them looking at the filmed version and going, "Wait. Where is this taking place?" Because the stage morphs so many times and so quickly.
 
 [00:08:00] Norm:  
 And unless you had a full wide, the biggest all-encompassing panoramic field of view, you know, it is an edit, right? They are they filmed it multiple times and they made choices in what to show you at what moment.

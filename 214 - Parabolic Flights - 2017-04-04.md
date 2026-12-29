@@ -140,7 +140,7 @@ If you can, I take pride in remembering an era that where I had to tell my paren
 Yeah, yeah. My sons are digital natives. There. That's the generation. Simone, I think you're pretty close to being a digital.
 
 [00:08:00] Simone:  
-I'm like borderline. I'm born 1990. I feel like it's like it's right up there. I mean, I remember a time before having a cell phone and where internet were like the web. Page was loading top bottom.
+I'm like borderline. I'm born 1990. I feel like it's like it's right up there. I mean, I remember a time before having a cell phone and where internet were like the web page was loading top bottom.
 
 [00:08:13] Adam:  
 I remember we used to have conversations like, " Dude, last weekend, did you download the new version of Netscape?"

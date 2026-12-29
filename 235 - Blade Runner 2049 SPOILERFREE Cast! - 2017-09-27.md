@@ -53,7 +53,7 @@ The picture you sent me of all the parts just laid out, just that picture is exh
 Yeah, and your eyes crossed, and even though everything was kind of like laid out on the table, you were still flummoxed by just how many parts there were.
 
 [00:01:03] Adam:  
-And being flummoxed. By how many parts there were is part of the design purpose of Cain, right?
+And being flummoxed by how many parts there were is part of the design purpose of Cain, right?
 
 [00:01:09] Mark:  
 Yeah. Yeah, not to go into too much detail, but it was kind of like a bit of a Russian nesting doll. It was just and everything kind of worked. Pieces were like overlaid. You would open it up, and where you imagine you'd just find like a block of like aluminum. There was actually like you know like a little piston that was crossing and all these little it was incredible. I think.

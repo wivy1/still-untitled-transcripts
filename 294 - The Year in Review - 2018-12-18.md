@@ -62,7 +62,7 @@ And these photos are beyond amazing. I could so it starts as a wide shot of the 
 It answered so many questions.
 
 [00:02:42] Kayte:  
-Yes, and they became canon. That was if the other photos were unclear or if I had conflicting stories. These photos were the ones that were the answer.
+Yes, and they became canon. That was, if the other photos were unclear or if I had conflicting stories, these photos were the ones that were the answer.
 
 [00:02:50] Adam:  
 And it's because there are hundreds of photos of the blimp online and of it being constructed. But it turns out there were multiple constructions of the blimp. There were tear downs and rebuilds. So there's a lot of confusing information out there. A note: we shot this video on Tested, but it's worth talking about here. There are 24 antennas all the way around the perimeter of the Blade Runner blimp.

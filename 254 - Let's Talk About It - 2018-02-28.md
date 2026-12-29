@@ -497,7 +497,7 @@ And he is also the creative collaborator producer of a new Netflix show that I w
 Oh, right, right, right, David Chang.
 
 [00:21:14] Norm:  
-But this is David Chang's new. It's his Netflix's Parts Unknown. Bourdain-type show.
+But this is David Chang's new. It's his Netflix's Parts Unknown Bourdain-type show.
 
 [00:21:20] Will:  
 Is it the same production team as " Mind of a Chef"?

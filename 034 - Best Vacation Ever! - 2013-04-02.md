@@ -458,7 +458,7 @@ Yeah. The decor is all Beetlejuice.
 But yeah, yes,
 
 [00:13:21] Will:  
-Yeah. Do you think? I think the dog rooms. They that's it's kind of. I don't know if the dog rooms are as nice as the normal human being rooms.
+Yeah. Do you think? I think the dog rooms - they, that's, it's kind of - I don't know if the dog rooms are as nice as the normal human being rooms.
 
 [00:13:27] Adam:  
 I having stayed in both, I think they're just fine.

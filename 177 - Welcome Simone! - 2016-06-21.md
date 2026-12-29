@@ -203,7 +203,7 @@ Right?
 Right, and the type, and their workshop is their philosophy, and it's beautiful. A lot of those workspaces.
 
 [00:03:46] Adam:  
-Well, it's a developing philosophy, right? It changes over the years. I am sure the way you organize your space has changed over the years as you've. Gotten to understand yourself better.
+Well, it's a developing philosophy, right? It changes over the years. I am sure the way you organize your space has changed over the years as you've gotten to understand yourself better.
 
 [00:03:55] Simone:  
 I've been kind of a workshop nomad, so I haven't had like my own workshop. Even the one I had in Stockholm, it was one of my friend's workshops, and I just tapped into that environment. But I really look forward to having it. But I mean, maybe that's the new thing with like mini housing or what's it called?

@@ -674,7 +674,7 @@ One of the things I love, we all know how fun it is to talk to screenwriters abo
 It took me 40 years to get to that spot, just for the record.
 
 [00:19:58] Adam:  
-And Parasite is one of the most interesting character films I have ever seen in terms of what you think about the people on screen, where your alliances fall, how you feel about the characters. It is. I have never felt so much tension and such a thrill over just thinking, " What the hell is going to happen next?"
+And Parasite is one of the most interesting character films I have ever seen in terms of what you think about the people on screen, where your alliances fall, how you feel about the characters. It is. I have never felt so much tension and such a thrill over just thinking, "What the hell is going to happen next?"
 
 [00:20:18] Norm:  
 And yes, and we're not going to do heavy spoilers. Actually, let's not do spoilers.

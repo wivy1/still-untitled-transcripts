@@ -455,7 +455,7 @@ In Montreal, so when I wake up, they'll have arrived. They'll fly on Thanksgivin
 Thanksgiving is a good day to fly.
 
 [00:09:16] Adam:  
-It is an awesome day to fly. If you have to get somewhere, thanks. The airports are empty, and the last flight out, red eyes on Thanksgiving, are also pretty reasonable.
+It is an awesome day to fly. If you have to get somewhere, thanks - the airports are empty, and the last flight out, red eyes on Thanksgiving, are also pretty reasonable.
 
 [00:09:25] Will:  
 I gotta imagine that that's a real hard living time to fly. You're on the plane with the hard livers.

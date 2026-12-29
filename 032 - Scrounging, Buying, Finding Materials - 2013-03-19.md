@@ -551,7 +551,7 @@ Yeah.
 Nothing. Nothing at all wrong with that. What about more esoteric stuff like resins and kind of special specialty stuff?
 
 [00:16:08] Adam:  
-That becomes casting and mold making materials become really difficult. So when we're talking about those sort of art supplies, I would lump in paints and glues and things like that.
+That becomes - casting and mold making materials become really difficult. So when we're talking about those sort of art supplies, I would lump in paints and glues and things like that.
 
 [00:16:18] Will:  
 Stuff that's hard to dispose of.

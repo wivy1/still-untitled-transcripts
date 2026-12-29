@@ -812,7 +812,7 @@ I read a lovely review of First Man the other day, talking about that it's a sha
 Yeah.
 
 [00:28:53] Adam:  
-Because this is such a terrific movie. But then they pointed out that it fits perfectly between the movies The Right Stuff and Apollo 13, and I thought that would be a really great triple feature. To enjoy
+Because this is such a terrific movie. But then they pointed out that it fits perfectly between the movies The Right Stuff and Apollo 13, and I thought that would be a really great triple feature to enjoy
 
 [00:29:05] Norm:  
 That'd be seven hours.

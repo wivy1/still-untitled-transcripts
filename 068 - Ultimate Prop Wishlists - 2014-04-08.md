@@ -1013,13 +1013,13 @@ It's clear. And I have to say,
 So you could, you, it’s always in front of you.
 
 [00:21:01] Adam:  
-You can buy a three-foot Millennium Falcon. Master replicas made one, and they're really expensive now. Like they become. I bought one and I traded it for my Stormtrooper costume years ago. So the problem with the three-foot Millennium Falcon that Master Replicas made was that it was made in like plaster, so it weighed a freaking ton.
+You can buy a three-foot Millennium Falcon. Master replicas made one, and they're really expensive now. Like they become - I bought one and I traded it for my Stormtrooper costume years ago. So the problem with the three-foot Millennium Falcon that Master Replicas made was that it was made in like plaster, so it weighed a freaking ton.
 
 [00:21:01] Norm:  
 Oh, that had to be 50 or 60 pounds.
 
 [00:21:26] Adam:  
-Oh, that made me so mad when I got it, and it’s the painting job was genuinely terrible.
+Oh, that made me so mad when I got it, and the painting job was genuinely terrible.
 
 [00:21:33] Norm:  
 So you couldn’t pick it up and go. Rrrrr.
