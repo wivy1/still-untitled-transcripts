@@ -1218,6 +1218,3 @@ See you.
 
 [00:33:19] Adam:  
 Bye.
-
-[00:34:00] Unknown speaker:  
-[unclear: The -]

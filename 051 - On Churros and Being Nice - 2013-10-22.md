@@ -5,7 +5,10 @@
 Episode URL: https://www.youtube.com/watch?v=-PUN4kjq8RQ
 
 [00:00:00] Will:  
-Eat the churros. Welcome to Still Untitled, the Adam Savage Project. I'm Will.
+Eat the churros.
+
+[00:00:21] Will:  
+Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 
 [00:00:24] Adam:  
 I am Adam,
