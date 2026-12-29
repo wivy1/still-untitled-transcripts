@@ -230,7 +230,7 @@ And good good for it. I love tightening that seatbelt when we're in turbulence. 
 I like tightening it when we're not in turbulence. That's the. It's much better to tighten it before you're in turbulence than while you're in turbulence.
 
 [00:04:52] Adam:  
-True, And yet, for some reason, I need it loose until and unless.
+True, and yet, for some reason, I need it loose until and unless.
 
 [00:04:56] Norm:  
 And turbulence is not just one direction. Turbulence is side to side, which is why it's not a three point. Belt buckle, because that your chest moving has it really doesn't matter. It's really just your hips.

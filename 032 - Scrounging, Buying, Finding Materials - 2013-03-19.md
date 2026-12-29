@@ -65,7 +65,7 @@ Ooh.
 In San Mateo. It's a really really common question, and some 12 or 13 year old kids said, " Where do I buy raw materials?"
 
 [00:00:56] Will:  
-Well, Well, because a lot of times, like you'll if you Google something, if you want something like wood or leather. Then you Google it and you get to a website that looks like it was designed in like 1996,
+Well, because a lot of times, like if you Google something, if you want something like wood or leather, then you Google it and you get to a website that looks like it was designed in like 1996,
 
 [00:01:05] Adam:  
 Right?

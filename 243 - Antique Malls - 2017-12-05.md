@@ -68,7 +68,7 @@ I understand Spotify. The problem I have is that I own over 16,000 songs on this
 My so my favorite part about that is sometimes I get in the car and it connects to the stereo in my car, and it's like, oh, I'm going to start playing the same U2 song that you've literally never asked me to play every day for six months. Then it just stops for no apparent reason. Like so, if you have a solution for any of these problems, and you're listening at home, we would love to hear them.
 
 [00:04:58] Adam:  
-Oh, hey, And if your solution is ditch the iPhone and go to Android, you're not helping. That's not the I every.
+Oh, hey, and if your solution is ditch the iPhone and go to Android, you're not helping. That's not the I every.
 
 [00:05:05] Will:  
 It's a pretty good solution.

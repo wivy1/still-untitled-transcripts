@@ -1208,7 +1208,7 @@ Nice.
 Wow. And those these things, the most interesting thing to me though, and I kept asking about this was the drive system they use for the CNCs, because like you know we have some desktop CNCs at our office, and they're perfectly fine. They're a little smaller, you know, a little more self-contained,
 
 [00:27:10] Will:  
-Like the Carvey and stuff like that, Right?
+Like the Carvey and stuff like that, right?
 
 [00:27:11] Norm:  
 Exactly. And they all use like every three-axis machine, or they use different drive systems, like whether it's a

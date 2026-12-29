@@ -956,7 +956,7 @@ Kinnaman,
 Kinnaman. Yeah, I wanted to say Edgerton, Kinnaman. One of my favorite voices in Hollywood right now.
 
 [00:26:03] Will:  
-He's got a good. He's got a real face for acting, Like he's got a Karl Urban kind of like very unique look.
+He's got a good. He's got a real face for acting, like he's got a Karl Urban kind of like very unique look.
 
 [00:26:10] Adam:  
 But his like at one point his body is so sculpted it's actually disconcertingly pushed me out of the narrative.

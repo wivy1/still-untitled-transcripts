@@ -1955,7 +1955,7 @@ You have a soul, and you're born. You have a soul. Yeah, she says you’re okay 
 And that's just one. Both thematically, I think there's an issue with that because I don't think you can. That I don't think that really works. And then also mechanically, logistically, the replicants, even if they could make babies, there's, then the that's exactly what Wallace wants because Wallace wants them to make babies too, so he can enslave them.
 
 [00:56:50] Adam:  
-Right, So why is it subversive? Well, it's subversive if they have the control. It's basically who controls the means of production.
+Right, so why is it subversive? Well, it's subversive if they have the control. It's basically who controls the means of production.
 
 [00:56:56] Norm:  
 Right. So if having babies is more means of production, then it's not really about the fact that having the baby makes you a person.
