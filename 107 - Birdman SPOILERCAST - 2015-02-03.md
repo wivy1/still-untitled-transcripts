@@ -1003,7 +1003,7 @@ The one technical thing I really want to give a shout out for in Birdman, and th
 [00:26:38] Adam:  
 That blew my mind,
 
-[00:26:38] Norm:  
+[00:26:50] Norm:  
 And it's basically.
 
 [00:26:51] Will:  

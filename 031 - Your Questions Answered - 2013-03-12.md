@@ -671,7 +671,7 @@ Film stuff.
 Is that work that you could do and learn? Would that give you the skill to do something that's more in demand?
 
 [00:22:07] Adam:  
-Well, the it's. I'm not even sure. The play the place in which you would get into that you know you'd almost be doing it from an art direction standpoint like there is making props which when you say oh I'd like to make props for a living there's making props in which if you want to do that you can do it for theater all day long. Theater always needs props and you know you're going to get $10 and three days to make something really complex but it's a great training ground if you want to make props for movies, um, well you could try and get hired by a prop shop but again work is going to be tight. It's not going to be constant but you're going to get more work if you turn out to also be a great designer
+Well, the it's. I'm not even sure. The place in which you would get into that you know you'd almost be doing it from an art direction standpoint like there is making props which when you say oh I'd like to make props for a living there's making props in which if you want to do that you can do it for theater all day long. Theater always needs props and you know you're going to get $10 and three days to make something really complex but it's a great training ground if you want to make props for movies, um, well you could try and get hired by a prop shop but again work is going to be tight. It's not going to be constant but you're going to get more work if you turn out to also be a great designer
 
 [00:22:52] Will:  
 Okay

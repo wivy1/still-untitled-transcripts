@@ -1127,7 +1127,7 @@ Do you know how they did that invisibility effect?
 You told me the other day, and I was blown away.
 
 [00:29:09] Adam:  
-It was that that those effects, the invisibility effect specifically, were done by a company called R. Greenberg Associates out of New York, a really high end special effects shop in the '80s. You can read all about them in all sorts of different issues of Cinefex. So if you remember, the effect had this kind of lensing from the outer steps, and the so they had the actor wear a red predator suit for high contrast to the green forest behind him, and then they optically printed each layer and rotoscoped in each of those layers by hand. It was so painstakingly meticulous. This is the kind of thing you could build a filter for now and just do.
+Those effects, the invisibility effect specifically, were done by a company called R. Greenberg Associates out of New York, a really high end special effects shop in the '80s. You can read all about them in all sorts of different issues of Cinefex. So if you remember, the effect had this kind of lensing from the outer steps, and the so they had the actor wear a red predator suit for high contrast to the green forest behind him, and then they optically printed each layer and rotoscoped in each of those layers by hand. It was so painstakingly meticulous. This is the kind of thing you could build a filter for now and just do.
 
 [00:29:48] Will:  
 Yeah, It takes like 10 seconds.

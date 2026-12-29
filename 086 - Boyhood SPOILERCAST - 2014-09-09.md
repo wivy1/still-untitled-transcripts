@@ -290,7 +290,7 @@ So
 This is the cut I am going to show her.
 
 [00:06:02] Adam:  
-Well, we will get to because he's just about to release the full cut. It's called the whole damn affair. And by the way, there is a poster. I believe we've talked about this on the podcast before, but there is a poster drawn by the inimitable Tyler Stout, who is just like
+Well, we will get to because he's just about to release the full cut. It's called the whole damn affair. And by the way, there is a poster. I believe we've talked about this on the podcast before, but there is a poster drawn by the inimitable Tyler Stout, who is just like -
 
 [00:06:22] Will:  
 This is the one on our wall in the office, right?

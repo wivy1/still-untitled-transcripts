@@ -59,7 +59,7 @@ It's the round one with the red stripes?
 Yes. Okay. Cool.
 
 [00:01:11] Will:  
-Yeah, the large men with the wooden wooden sticks.
+Yeah, the large men with the wooden sticks.
 
 [00:01:15] Adam:  
 Hey, I brought a piece of new technology into my house.

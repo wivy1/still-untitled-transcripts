@@ -284,10 +284,10 @@ Which is like my ideal way to eat.
 Yes,
 
 [00:10:39] Joey Fameli:  
-Like I just just give me whatever. I hate choosing. Just give me whatever you think is the best.
+Like I just give me whatever. I hate choosing. Just give me whatever you think is the best.
 
 [00:10:44] Adam:  
-I yeah, I don't. I love it when Bar Agricole has a deal here. If you are six or more people outdoors, you don't get to look at a menu; they'll just choose for you. And if you have food allergies, of course. And if there’s something you really loved, they'll bring it again. I mean, they'll work with you, but. I love the model of your menu being chosen for you, and frankly, because it's getting more and more expensive to staff up a full restaurant with a total number of servers, I think we're going to look at we're going to start seeing restaurants with more novel options for how to order and how to eat.
+I, yeah, I don't - I love it when Bar Agricole has a deal here. If you are six or more people outdoors, you don't get to look at a menu; they'll just choose for you. And if you have food allergies, of course. And if there’s something you really loved, they'll bring it again. I mean, they'll work with you, but. I love the model of your menu being chosen for you, and frankly, because it's getting more and more expensive to staff up a full restaurant with a total number of servers, I think we're going to look at we're going to start seeing restaurants with more novel options for how to order and how to eat.
 
 [00:11:19] Norm:  
 Yeah, I think those like the electronic menus, the robot servers. That's not going to be it.

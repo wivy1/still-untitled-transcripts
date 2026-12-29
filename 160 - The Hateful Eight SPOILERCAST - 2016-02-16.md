@@ -815,7 +815,7 @@ But the rest of it, reading later, almost all of the other characters that had t
 Right, right, right.
 
 [00:17:39] Will:  
-And it was there. I, it's. To be honest, it's the kind of movie that I said I would have turned around and gone back and rewatched again just because I wanted to unpack the performances after having, you know, the first viewing is for plot, the second one is for the individual performances.
+And it was there. I - it's - to be honest, it's the kind of movie that I said I would have turned around and gone back and rewatched again just because I wanted to unpack the performances after having, you know, the first viewing is for plot, the second one is for the individual performances.
 
 [00:17:53] Norm:  
 Maybe it's a Rorschach test.

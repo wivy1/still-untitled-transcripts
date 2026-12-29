@@ -818,12 +818,12 @@ The, so I want to talk about the first spoiler.
 Want to give people a second so they can like they can turn off
 
 [00:18:13] Adam:  
-The first spoiler, which is Jake Gyllenhaal. The realization that Jake Gyllenhaal is pulling a con.
+The first spoiler, which is Jake Gyllenhaal. The realization that Jake Gyllenhaal is pulling a con -
 
-[00:18:13] Norm:  
+[00:18:18] Norm:  
 Yeah,
 
-[00:18:13] Adam:  
+[00:18:18] Adam:  
 Is really heartbreaking.
 
 [00:18:20] Will:  

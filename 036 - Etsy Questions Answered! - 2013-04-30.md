@@ -719,7 +719,7 @@ Ah.
 And do you think science and the arts can be combined into new fields of study and/or employment?"
 
 [00:27:12] Adam:  
-I totally do. I totally I. Well, I see. I think that the thing that's happening now, and I think MythBusters has hopefully played a small role in getting people to understand this, is that science is a deeply creative field.
+I totally do. Well, I see. I think that the thing that's happening now, and I think MythBusters has hopefully played a small role in getting people to understand this, is that science is a deeply creative field.
 
 [00:27:26] Will:  
 Mm-hmm.
