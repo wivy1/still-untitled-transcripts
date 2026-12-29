@@ -1706,7 +1706,7 @@ I have a whole book, and it's sort of like, well, have we reached a limit to wha
 Well, and you can get those with a level built in too, which means that if you're hanging pictures or whatever, everyone needs a level for hanging pictures.
 
 [00:54:42] Adam:  
-It's funny. I have a whole drawer full of rulers of about 18 inches or less and squares, and that speed square ends up becoming. I actually wish someone would design one a little more precise, a little tighter, because the speed squares made meant for building stairs.
+It's funny. I have a whole drawer full of rulers of about 18 inches or less and squares, and that speed square ends up becoming - I actually wish someone would design one a little more precise, a little tighter, because the speed squares made meant for building stairs.
 
 [00:54:56] Kevin:  
 Yeah, right for kind of lumber

@@ -70,10 +70,10 @@ Oh right, I'm sorry. Collins was circling.
 [00:02:09] Will:  
 Collins was forever alone.
 
-[00:02:10] Adam:  
+[00:02:11] Adam:  
 My apologies. My apologies. That's right. So it does feel spacious. It feels like the coolest clubhouse ever.
 
-[00:02:10] Will:  
+[00:02:18] Will:  
 Yeah, that's well, and Norm said what Norm said is right. When you hit the door and see this, the scale is breathtaking.
 
 [00:02:25] Adam:  

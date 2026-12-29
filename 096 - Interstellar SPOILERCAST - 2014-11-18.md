@@ -733,10 +733,10 @@ Was, oh yeah,
 [00:17:52] Adam:  
 He was a terrific actor. He was really great. I found myself wishing they had, and it had to have been a conscious choice because they didn't do a lot of old age makeup at all.
 
-[00:17:52] Norm:  
+[00:18:02] Norm:  
 No.
 
-[00:17:52] Adam:  
+[00:18:03] Adam:  
 I really wanted some. I wanted to see 23 years on his face.
 
 [00:18:07] Will:  

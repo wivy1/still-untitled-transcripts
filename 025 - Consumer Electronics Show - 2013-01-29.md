@@ -248,7 +248,7 @@ Okay.
 Multi-story. Panasonic will have a wall of 200 TVs. It's, I mean, it makes no sense because nobody's going to put 200 TVs on their wall. It's crazy town.
 
 [00:04:31] Adam:  
-So I would assume that in this vast mix of all these products, there are, there's categories of, there's things you know are going to be there that you want to see.
+So I would assume that in this vast mix of all these products, there are - there's categories of - there's things you know are going to be there that you want to see.
 
 [00:04:41] Norm:  
 Yes.

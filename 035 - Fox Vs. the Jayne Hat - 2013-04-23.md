@@ -218,7 +218,7 @@ Oh I saw this in one of the comments. I didn't know that was the true answer.
 Yeah.
 
 [00:05:20] Norm:  
-There's a whole Wikipedia page on knolling. There's a, he has a phrase, Always be knolling.
+There's a whole Wikipedia page on knolling. There's a - he has a phrase, Always be knolling.
 
 [00:05:24] Adam:  
 Yeah. Well, that's Tom Sachs. Yeah says Always be knolling, and he's, it's funny because I've-

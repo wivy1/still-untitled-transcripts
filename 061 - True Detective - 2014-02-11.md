@@ -451,10 +451,10 @@ It's terrible.
 [00:07:33] Adam:  
 I enjoy Klaus Maria Brandauer is a very, very. Here’s your segue. Klaus Maria Brandauer is a very unsung actor who’s really, really brilliant.
 
-[00:07:33] Will:  
+[00:07:43] Will:  
 I don’t know what the segue is.
 
-[00:07:33] Adam:  
+[00:07:44] Adam:  
 He’s the villain. Oh, I can’t remember what the segue was. Just take us away.
 
 [00:07:49] Norm:  

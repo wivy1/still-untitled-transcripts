@@ -316,7 +316,7 @@ Like, absolutely.
 [00:08:11] Adam:  
 Right, right, right. No, I agree, and that's what I mean is that the journal goes through a progression that doesn't ever feel - you never feel like you are being handed exposition,
 
-[00:08:11] Will:  
+[00:08:21] Will:  
 Right?
 
 [00:08:22] Adam:  

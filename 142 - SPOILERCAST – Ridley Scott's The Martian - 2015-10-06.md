@@ -776,7 +776,7 @@ Yeah.
 Yep. And then up when they were in the zero g parts.
 
 [00:24:14] Will:  
-I looking at the way they shot those scenes specifically in the centripetal ring like thing, it made me appreciate how disconcerting it would be to be in one of those rooms. I hadn't really thought about it much, but it would be like the all your frame of reference rotating outside you constantly, not in a way that is down would make you.
+I looking at the way they shot those scenes specifically in the centripetal ring like thing, it made me appreciate how disconcerting it would be to be in one of those rooms. I hadn't really thought about it much, but it would be like all your frame of reference rotating outside you constantly, not in a way that is down would make you.
 
 [00:24:39] Norm:  
 And a beautiful shot of Kate Mara spinning around the I'll call the torus.

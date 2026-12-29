@@ -136,10 +136,10 @@ I mean, because then you just hand them the clothes and say, " Go get dressed. W
 [00:03:32] Adam:  
 Right, exactly.
 
-[00:03:32] Norm:  
+[00:03:33] Norm:  
 The robots will never replace us. They can't get their clothes on right.
 
-[00:03:32] Adam:  
+[00:03:37] Adam:  
 Stupid robots can't get dressed.
 
 [00:03:39] Will:  

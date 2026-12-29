@@ -764,7 +764,7 @@ Oh yeah,
 Yeah, he'll be there.
 
 [00:17:15] Rebecca:  
-Okay, all right, yeah. The one person I really wanted to meet at Comic Con, and this is a person that I've been trying to meet for the past 10 years, probably of my con-going life, is H. Jon Benjamin.
+Okay, all right, yeah. The one person I really want to meet at Comic Con, and this is a person that I've been trying to meet for the past 10 years, probably of my con-going life, is H. Jon Benjamin.
 
 [00:17:28] Adam:  
 Who is H. Jon Benjamin?

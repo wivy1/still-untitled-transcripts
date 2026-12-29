@@ -646,10 +646,10 @@ It's spectacular.
 [00:14:55] Adam:  
 Absolutely great Katherine Waterston. I love her. I love her.
 
-[00:14:55] Norm:  
+[00:14:59] Norm:  
 Yes,
 
-[00:14:55] Adam:  
+[00:15:00] Adam:  
 And I think I said this last time. She fills my Jennifer Ehle, super smart, really awesome, down to earth heroine.
 
 [00:15:08] Norm:  
@@ -1471,7 +1471,7 @@ What? What?
 [00:34:09] Will:  
 It's Wikipedia's list of lists of lists page. So I'm not even joking. It's got thousands of entries.
 
-[00:34:09] Adam:  
+[00:34:18] Adam:  
 Yeah.
 
 [00:34:19] Will:  

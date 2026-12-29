@@ -325,10 +325,10 @@ Balls at the tennis court.
 [00:05:37] Norm:  
 Yeah, and you have to take credit cards and get all the bills, everything checked out. Like I would imagine as technology gets better, and there's like you know Apple Pay or Google Pay, Google Wallet, you could just pay with your phone and not have that.
 
-[00:05:37] Adam:  
+[00:05:49] Adam:  
 Oh, nice.
 
-[00:05:37] Norm:  
+[00:05:50] Norm:  
 That yeah, and just bump to pay at every seat. But you get food service now. I watched Star Wars there, and I it wasn't my first time watching.
 
 [00:05:58] Will:  

@@ -629,7 +629,7 @@ It was a really lovely construction, and it's told in a pretty unique way in tha
 Post apocalypse. Any other details?
 
 [00:17:20] Will:  
-So the it it's a very personal story told in a on both the immediate pre and immediate post apocalypse, and then it jumps 15 years in the future and kind of intercuts between the past and the future in a way that gives you it's a really like I said it's in the same way, like Pat Rothfuss for the name of the wind in those books has this framework story that is a great construction for giving not to avoid the omnipotent narrator problem right and this is the same situation you I really had no idea where the book was going. It connected in a what is an incredibly implausible way in a way that I felt was very believable and quite good. And I finished the Three Body Problem, which I think we talked a little bit about a few weeks ago. And that book is outstanding.
+So it's a very personal story told on both the immediate pre and immediate post apocalypse, and then it jumps 15 years in the future and kind of intercuts between the past and the future in a way that gives you it's a really like I said it's in the same way, like Pat Rothfuss for the name of the wind in those books has this framework story that is a great construction for giving not to avoid the omnipotent narrator problem right and this is the same situation you I really had no idea where the book was going. It connected in a what is an incredibly implausible way in a way that I felt was very believable and quite good. And I finished the Three Body Problem, which I think we talked a little bit about a few weeks ago. And that book is outstanding.
 
 [00:18:11] Adam:  
 All right, I'm definitely going to grab that.

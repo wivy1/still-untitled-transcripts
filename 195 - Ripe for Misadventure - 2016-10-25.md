@@ -448,10 +448,10 @@ We’ve never discussed Con Air before.
 [00:13:37] Adam:  
 Right after Con Air came out, and I mean, literally like two days after it came out, and I just went on opening night because it looked like a fun movie, like totally goofy movie, and it was precisely what was offered, right? It's like a Jerry Bruckheimer film, right?
 
-[00:13:37] Norm:  
+[00:13:50] Norm:  
 Yeah.
 
-[00:13:37] Adam:  
+[00:13:51] Adam:  
 If it's not, it's that genre.
 
 [00:13:52] Will:  

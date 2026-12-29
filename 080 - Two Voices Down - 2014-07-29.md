@@ -700,7 +700,7 @@ Tom Hardy.
 [00:21:14] Will:  
 Tom Hardy has a small small head, but those Joker masks were every single one of them is gorgeous.
 
-[00:21:14] Adam:  
+[00:21:22] Adam:  
 It’s just great,
 
 [00:21:22] Will:  

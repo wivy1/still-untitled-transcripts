@@ -421,10 +421,10 @@ What is that?
 [00:11:31] Will:  
 So. Have you ever heard of the Bohemian Club? Yeah, I had to do some research about this.
 
-[00:11:31] Adam:  
+[00:11:36] Adam:  
 Yeah,
 
-[00:11:31] Will:  
+[00:11:36] Will:  
 So the Bohemian Club is a social club.
 
 [00:11:39] Adam:  

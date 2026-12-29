@@ -796,10 +796,10 @@ Jimmy Chin.
 [00:25:51] Adam:  
 Jimmy Chin. Sorry, when you hear him curse, and you realize this is him unhinged, and it is just like the tiniest hair's breadth away from totally calm.
 
-[00:25:51] Norm:  
+[00:26:01] Norm:  
 Yeah.
 
-[00:25:51] Adam:  
+[00:26:02] Adam:  
 Like that's how measured those guys can be in the face of the worst adversity.
 
 [00:26:06] Norm:  

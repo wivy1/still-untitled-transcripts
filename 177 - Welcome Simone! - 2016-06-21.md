@@ -227,7 +227,7 @@ And yeah, you know I've had both. I've had really small spaces. I've had really 
 Of your like hamster cage.
 
 [00:04:25] Adam:  
-Exactly. Yeah. Well, and out in that shop, like that's exactly. Even if you gave me another 5,000 square feet, which by the way I would love, so I could pull my Land Cruiser in and work on it indoors. But I'd still have my tools arranged pretty much how they're arranged, so that I don't have to walk too far to get to anything.
+Exactly. Yeah. Well, and out in that shop, like that's exactly - even if you gave me another 5,000 square feet, which by the way I would love, so I could pull my Land Cruiser in and work on it indoors. But I'd still have my tools arranged pretty much how they're arranged, so that I don't have to walk too far to get to anything.
 
 [00:04:41] Norm:  
 Right, right, and most of it otherwise would be storage, but you don't want to have to traverse long distance.

@@ -986,7 +986,7 @@ Yeah, they got a little more flashy.
 It’s like a Jenny Holzer add-on.
 
 [00:26:07] Norm:  
-Yeah. Okay. And the guy who built that one, building it for 20 years, Sean Bishop, he had talked about like 20 years ago, which again, that's in the '90s, I guess, right?
+Yeah. Okay. And the guy who built that one, been building it for 20 years, Sean Bishop, he had talked about like 20 years ago, which again, that's in the '90s, I guess, right?
 
 [00:26:20] Adam:  
 No. Jesus, '90s was 20 years ago.
