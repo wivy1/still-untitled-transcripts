@@ -557,7 +557,7 @@ And didn't work, right? And I discovered that getting turned away from a party f
 It never feels good.
 
 [00:12:43] Adam:  
-I was like, " Wow, that that sucks." I don't. So that's when I decided to throw my own party every Friday at Comic Con. That way, I get to see the people I want to see, right? And that's why Incognito is happening this year.
+I was like, "Wow, that that sucks." I don't. So that's when I decided to throw my own party every Friday at Comic Con. That way, I get to see the people I want to see, right? And that's why Incognito is happening this year.
 
 [00:12:54] Norm:  
 Great segue.
@@ -665,7 +665,7 @@ Look, you wrote about me.
 That never worked. At the moment you’re saying that you’ve lost all your dignity.
 
 [00:17:08] Will:  
-Yeah, exactly. So - Norm and I got bounced off of the red carpet at the Hyundai party last year because we were standing talking to Grant as he was getting ready to do his walk down the carpet, and the security guys were like, " You, I have no idea. Get the hell off!" So we were just on the sidewalk where the red carpet was.
+Yeah, exactly. So - Norm and I got bounced off of the red carpet at the Hyundai party last year because we were standing talking to Grant as he was getting ready to do his walk down the carpet, and the security guys were like, "You, I have no idea. Get the hell off!" So we were just on the sidewalk where the red carpet was.
 
 [00:17:30] Norm:  
 It also helps to dress up.

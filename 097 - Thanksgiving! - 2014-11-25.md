@@ -650,7 +650,7 @@ Like. But they warmed to her, and they wanted to show her their Christian ways, 
 Always is.
 
 [00:14:25] Adam:  
-They're like candle salad. Oh wow, you are going to have the candle salad. Awesome! It's like it becomes this touchstone, and they keep repeatingly talking about it to the point where at dinner it's like once turkey has been cleared, they're like, " Oh, candle salad's about to happen." Candle salad comes out. Ellen DeGeneres did a whole bit on this.
+They're like candle salad. Oh wow, you are going to have the candle salad. Awesome! It's like it becomes this touchstone, and they keep repeatingly talking about it to the point where at dinner it's like once turkey has been cleared, they're like, "Oh, candle salad's about to happen." Candle salad comes out. Ellen DeGeneres did a whole bit on this.
 
 [00:14:49] Will:  
 Well, I must have missed that.

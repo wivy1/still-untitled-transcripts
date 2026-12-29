@@ -98,7 +98,7 @@ Is why didn't you make more?" I am like, " Well, why didn't you make a turkey?"
 This is you could at the very surface chalk this up to American entitlement, but I think it's almost a bit of online over online culture syndrome of like everything comes to me.
 
 [00:03:03] Norm:  
-Oh, the convenience, the culture, which is entitlement. Our entitlement today. Is about convenience.
+Oh, the convenience, the culture, which is entitlement. Our entitlement today is about convenience.
 
 [00:03:08] Will:  
 I was looking at something the other day. I was like, oh man, it doesn't have free two day shipping. I'm not buying this. See you in hell.
@@ -614,7 +614,7 @@ But the spirits were good.
 Spirits were very good. It was a very light atmosphere, and it's beautiful Pasadena.
 
 [00:17:27] Will:  
-We're on, as a species, a pretty hot streak. With Mars, yeah, we are compared to like the early late '90s, early 2000s.
+We're on, as a species, a pretty hot streak with Mars, yeah, we are compared to like the early late '90s, early 2000s.
 
 [00:17:34] Adam:  
 So that, frankly, talking about that hot streak, the thing about the landing that was the most emotional to me was touchdown was great, and then there was a lot of celebrating, and then there was the waiting for the amount of data to come through for the photo

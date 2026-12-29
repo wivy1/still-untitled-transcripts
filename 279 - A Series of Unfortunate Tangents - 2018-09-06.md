@@ -788,7 +788,7 @@ That's the Ocean's Twelve.
 At that point, I was just like, "This is terrible. How unwatchable!" Sorry.
 
 [00:17:27] Adam:  
-Anne Hathaway is delightful in Ocean's Eight. Playing Anne Hathaway. Playing
+Anne Hathaway is delightful in Ocean's Eight, playing Anne Hathaway. Playing
 
 [00:17:31] Norm:  
 Essentially.

@@ -362,7 +362,7 @@ The reason we're talking about it is because we're sitting in the shop
 Yeah.
 
 [00:10:58] Will:  
-Before a show, and we're like, " Hey, what should we talk about today?" And you are like, " Oh, we just we're good. We just talked about it. Let's go deeper on this."
+Before a show, and we're like, "Hey, what should we talk about today?" And you are like, "Oh, we just we're good. We just talked about it. Let's go deeper on this."
 
 [00:11:07] Adam:  
 Exactly, and I got tons of feedback just that that stuff that the stuff that we're doing really it hits on a deep level, and people really appreciate it. And
@@ -428,7 +428,7 @@ Yeah,
 Yeah. I think it probably is. And you looked up the acronym in the back.
 
 [00:13:44] Adam:  
-So I haven't gone back into my research on this recently because I just got this last night. But back when I did, I spent a couple of weeks trying to do internet research to find this company. I found the company, but not any catalog, not any old buckles. And hundreds of members of the RPF have spent time doing this. And like I said, I believe this is one of the replicas from a few years ago. Even still, the replicas are rare as hen's teeth and almost never show up. So for him. To hand this over to me, I'm going to pull my rocketeer off the rafters and start working on it.
+So I haven't gone back into my research on this recently because I just got this last night. But back when I did, I spent a couple of weeks trying to do internet research to find this company. I found the company, but not any catalog, not any old buckles. And hundreds of members of the RPF have spent time doing this. And like I said, I believe this is one of the replicas from a few years ago. Even still, the replicas are rare as hen's teeth and almost never show up. So for him to hand this over to me, I'm going to pull my rocketeer off the rafters and start working on it.
 
 [00:14:14] Will:  
 Adam, you slow played something kind of important here.

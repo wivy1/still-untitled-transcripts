@@ -413,7 +413,7 @@ It's a cost, and it’s a pain in the butt.
 Can you do decal sheets like that at home?
 
 [00:11:03] Adam:  
-You can actually do. You can. You can buy. Yeah. If you went and looked on Amazon, you would be able to find waterslide decal stuff. You can do on either a laser printer or a inkjet. I believe there are systems for both.
+You can actually do. You can. You can buy. Yeah. If you went and looked on Amazon, you would be able to find waterslide decal stuff you can do on either a laser printer or a inkjet. I believe there are systems for both.
 
 [00:11:15] Will:  
 Then you have to trim them yourself with an exacto or something [unclear: before you get a flat ice / before you get them out / before you get it].
@@ -1211,7 +1211,7 @@ And it's hard to remember for the kids these days, but Robert Downey Jr. His car
 Tropic Thunder was coming, and that was very questionable for a lot of reasons.
 
 [00:32:19] Adam:  
-But he was marginalized. He had had a bunch of chances. He'd been arrested, this and all of that played into the Tony Stark character in the movie. So there was this wonderful sort of cultural plot mix going on for Iron Man that made it even more exciting and funnier. A lot of those jokes hit hard because culturally at that moment Robert Downey Jr. Was very much like Tony Stark.
+But he was marginalized. He had had a bunch of chances. He'd been arrested, this and all of that played into the Tony Stark character in the movie. So there was this wonderful sort of cultural plot mix going on for Iron Man that made it even more exciting and funnier. A lot of those jokes hit hard because culturally at that moment Robert Downey Jr. was very much like Tony Stark.
 
 [00:32:19] Will:  
 Yeah, he wasn't the executive producer on 21 MCU films at that point or whatever it is.

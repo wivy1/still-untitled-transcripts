@@ -491,7 +491,7 @@ Bill George worked on Blade Runner, and you can find pictures of him online buil
 Or he's wearing the respirators.
 
 [00:12:28] Bill:  
-Yeah, hey, that's a really good plug for people. PPE very important keeps you young. Clearly, I haven't. Clearly, I haven't been wearing mine enough. That's actually a side effect of making YouTube videos for the last six or seven years. Is if I go back and watch them, I can watch my beard get less gray.
+Yeah, hey, that's a really good plug for people. PPE very important keeps you young. Clearly, I haven't. Clearly, I haven't been wearing mine enough. That's actually a side effect of making YouTube videos for the last six or seven years is if I go back and watch them, I can watch my beard get less gray.
 
 [00:12:49] Adam:  
 Oh yeah, well MythBusters is you. It's all like this. At the beginning of making MythBusters in '03, I had no gray in my beard at all, and now you can see it's like rising like a water level.
@@ -1070,7 +1070,7 @@ It's all you do.
 That's it.
 
 [00:33:35] Norm:  
-Is the thing? The thing I love about you is that you start off with foam, but one of the projects that we just did, I don't want to spoil it. You went to computer model, 3D printing, laser cutting mold making, casting, sanding. Machining and all those came together for one thing.
+Is the thing? The thing I love about you is that you start off with foam, but one of the projects that we just did, I don't want to spoil it. You went to computer model, 3D printing, laser cutting mold making, casting, sanding, machining and all those came together for one thing.
 
 [00:33:53] Bill:  
 Yeah, that particular project, which I'm very excited to share when everyone gets to see it, I think that one pulled in just about every skill I have. Now, my background, my formal training is in 3D modeling and animation. So when 3D printing became a thing and I got my first printer, I was like, I'm Tony Stark. I really like I can visualize it, I can model it, and that machine will make it real. That was my I am Iron Man moment. Nice. So yeah, this particular project was all 3D printing, lots of sanding, lots of mold making. It took me about six months off and on to finish it, but it

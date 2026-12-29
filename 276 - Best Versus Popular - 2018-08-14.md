@@ -1007,7 +1007,7 @@ Yeah,
 Yeah.
 
 [00:26:16] Norm:  
-I mean, Hell's Kitchen's not. That big,
+I mean, Hell's Kitchen's not that big,
 
 [00:26:16] Unknown speaker:  
 No.
@@ -1355,7 +1355,7 @@ An amazing shift.
 Yes, well,
 
 [00:32:05] Adam:  
-I love it again when you make up a movie or you change it radically halfway through and end up with something. Truly great,
+I love it again when you make up a movie or you change it radically halfway through and end up with something truly great,
 
 [00:32:10] Norm:  
 Especially animated.

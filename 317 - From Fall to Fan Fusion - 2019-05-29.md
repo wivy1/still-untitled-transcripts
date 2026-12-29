@@ -413,7 +413,7 @@ Yes, that is the next film coming out in a month or half. Thank. Well done, Dad 
 Oh, but I'm actually really excited about Asgardians of the Galaxy.
 
 [00:10:48] Norm:  
-If that becomes, if that Is the film like
+If that becomes, if that is the film like
 
 [00:10:51] Adam:  
 well? So I so so gun James Gunn who's back in directing Guardians three has said that Guardians three will deal a lot more with Rocket's backstory and I'm super excited
@@ -914,7 +914,7 @@ Oh yeah, way too much. No, I need this muscle by muscle. I need to put into this
 How was the convention?
 
 [00:26:07] Adam:  
-The convention is great. The convention floor felt. Really big.
+The convention is great. The convention floor felt really big.
 
 [00:26:11] Will:  
 Was this at the Phoenix Convention Center, the big one downtown?

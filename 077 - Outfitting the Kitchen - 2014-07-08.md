@@ -104,7 +104,7 @@ Right? That were different.
 That were different
 
 [00:02:55] Adam:  
-Than the plays. Yeah, I know. I remember reading him saying, " There's not a single form of Hitchhiker's Guide that's that's similar to any other form."
+Than the plays. Yeah, I know. I remember reading him saying, "There's not a single form of Hitchhiker's Guide that's that's similar to any other form."
 
 [00:03:03] Will:  
 Oh no, no, it's all wonderful. It's all really good. There's a great bit about shoes.

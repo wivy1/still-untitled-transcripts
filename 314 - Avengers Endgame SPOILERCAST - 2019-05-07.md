@@ -593,7 +593,7 @@ I mean,
 So choked up.
 
 [00:14:55] Will:  
-So, that at that moment, I was like, oh, right. The people who got snapped are the lucky ones here, because like the mental anguish on you as a normal human. Assuming you're not a superhero.
+So, that at that moment, I was like, oh, right. The people who got snapped are the lucky ones here, because like the mental anguish on you as a normal human, assuming you're not a superhero.
 
 [00:15:02] Adam:  
 Yeah.
@@ -791,7 +791,7 @@ It's intense. Yeah.
 Well, it's the first time that they get together. The scene that you're talking about is when they're at the table when Tony Stark has the IV. He's gaunt, and he
 
 [00:19:39] Will:  
-Isn't there. A scene with Scarlett Johansson and Cap before that.
+Isn't there a scene with Scarlett Johansson and Cap before that?
 
 [00:19:43] Norm:  
 No, that's
@@ -1706,7 +1706,7 @@ I would love to see that movie. Well, yeah,
 He’s gotta hung the shield up though.
 
 [00:39:54] Will:  
-The sequence with the Ant Man. Getting old and young and old and young establishes that they can make people any age they want.
+The sequence with the Ant Man getting old and young and old and young establishes that they can make people any age they want.
 
 [00:40:01] Norm:  
 Right.
@@ -1934,7 +1934,7 @@ And that's why Thor says, "I knew it."
 Right.
 
 [00:44:45] Norm:  
-Right. The other theory is that Cap. Absolves himself of the guilt of the Bucky lie. That's why he's worthy. Then I don't believe that. I think he's always worthy.
+Right. The other theory is that Cap absolves himself of the guilt of the Bucky lie. That's why he's worthy. Then I don't believe that. I think he's always worthy.
 
 [00:44:51] Will:  
 I think he's always been worthy. He's always the best of us.

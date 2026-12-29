@@ -128,7 +128,7 @@ It's literally like a snipe. It's an Australian ripping of the tourists.
 Wow.
 
 [00:02:19] Adam:  
-And so I did this morning zoo show, and he's like, " How many drop bears?" Blah blah blah, and I was like, " I don't know how many draw. I don't know how big drop bears are." And he's like, " Oh my god, I fooled Adam Savage into thinking they was drop bears." Now I realize I'm doing a Kiwi accent there. Sorry, I got all mixed up with my accents while I was down under. There you go. There's an awkward.
+And so I did this morning zoo show, and he's like, "How many drop bears?" Blah blah blah, and I was like, "I don't know how many draw. I don't know how big drop bears are." And he's like, "Oh my god, I fooled Adam Savage into thinking they was drop bears." Now I realize I'm doing a Kiwi accent there. Sorry, I got all mixed up with my accents while I was down under. There you go. There's an awkward.
 
 [00:02:46] Will:  
 You just got to chew the vowels and the consonants in the back of the mouth there.
@@ -956,7 +956,7 @@ It's the thing that I found the last time I went to Canada is something as simpl
 Yeah.
 
 [00:30:36] Will:  
-The Canadians stop, motion the car through the traffic light because they're like, " Well, pal, you're not going to get through if I start walking, even though I could totally make it."
+The Canadians stop, motion the car through the traffic light because they're like, "Well, pal, you're not going to get through if I start walking, even though I could totally make it."
 
 [00:30:47] Adam:  
 Yeah, there was a lot of that.

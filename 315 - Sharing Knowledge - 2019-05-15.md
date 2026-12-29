@@ -419,7 +419,7 @@ And I could go for more because you get those double page spreads with like here
 So speaking of that, I watched. I said to Kevin earlier that I watched Aliens the other night. I was so wired from my talk in Cleveland, I went back to my hotel room and I didn't sleep for another four hours. So I was like, I better watch Aliens, and I loved it. And then I was like, I want to watch a making of Aliens. So I found this video from 2004, the making of Aliens, and it's funny that now you go on the you. Take a video tour of the set of the Marvel Universe, and it's all rosy, and everyone's like, " This is great." But 2004, they were removed enough from the production of Aliens that everyone was really talking openly about what a shitty production it was for so many of the people on it. And it was sort of really refreshing to hear these people complain and say, " Oh yeah, no, I did the best work of my career." [unclear: ∅ / and] Man, what a nightmare! And they, every single one of them appreciates the final product and under like, this is a thing, and it's a real abiding thing. But holy hell, it was hard to get there. It's like reading the early issues of Cinefex when people were like, " Well, the art director didn't really know what he wanted, so he figured it out." They won't say that now, but back then you now you have to kind of read between the lines.
 
 [00:17:53] Kevin:  
-My experience in working on very complicated projects is that even on a regular basis, like a monthly issue of Wired, each issue. Was a miracle that it actually existed on deadline. I mean, every time you think after years and years of doing on a regular basis that it would get easier, it doesn't. All that happens is that you move up the threshold of what you accept, and so each one is has a near death experience before the end. And you're like, it's a miracle that it came out this month.
+My experience in working on very complicated projects is that even on a regular basis, like a monthly issue of Wired, each issue was a miracle that it actually existed on deadline. I mean, every time you think after years and years of doing on a regular basis that it would get easier, it doesn't. All that happens is that you move up the threshold of what you accept, and so each one is has a near death experience before the end. And you're like, it's a miracle that it came out this month.
 
 [00:18:21] Norm:  
 And you can't breathe because you got to start on the next one.
@@ -818,7 +818,7 @@ I know. I know.
 At the workshop,
 
 [00:34:59] Adam:  
-Yeah, having she's having her own adventure there. I cannot wait. To see the result of that.
+Yeah, having she's having her own adventure there. I cannot wait to see the result of that.
 
 [00:35:04] Norm:  
 Thank you so much, Kevin.

@@ -110,7 +110,7 @@ Every time, and in my the desktop that is my head. The moment I know, I'm like e
 And next Thursday rolls around. It's right back. I
 
 [00:01:22] Adam:  
-Remember once. Oh my god! Here's how tidy Jamie Hyneman is about, and how unsentimental he is about the products that he makes. Back in like 2012, I think we did the truck driving through 16 cars with the big fin on it, and then in 2015 we did it again. Except this time I drove the same truck or an equivalent truck through you know the 15 years of MythBusters history. And the first time we did it, Jamie had taken the measurements of the truck, and in The computer done a 3D CAD drawing of the mounting points of the truck, and then designed this plasma cut sheet steel fin, right?
+Remember once. Oh my god! Here's how tidy Jamie Hyneman is about, and how unsentimental he is about the products that he makes. Back in like 2012, I think we did the truck driving through 16 cars with the big fin on it, and then in 2015 we did it again. Except this time I drove the same truck or an equivalent truck through you know the 15 years of MythBusters history. And the first time we did it, Jamie had taken the measurements of the truck, and in the computer done a 3D CAD drawing of the mounting points of the truck, and then designed this plasma cut sheet steel fin, right?
 
 [00:01:22] Will:  
 A plow essentially.
@@ -182,7 +182,7 @@ Oh, I do. Oh, oh yeah, I do.
 The IDE to SCSI to FireWire to USB C.
 
 [00:03:51] Will:  
-You can get a USB C thing that's for data archivists. I assume Jason Scott has like 50 of them, but it's basically a USB and it gives you SATA power. It gives you SATA. It's USB to SATA and An IDE, and you can plug either one in.
+You can get a USB C thing that's for data archivists. I assume Jason Scott has like 50 of them, but it's basically a USB and it gives you SATA power. It gives you SATA. It's USB to SATA and an IDE, and you can plug either one in.
 
 [00:04:05] Adam:  
 Those big square SCSI.
@@ -1301,7 +1301,7 @@ You're not a good white person, Will.
 I know. I know.
 
 [00:30:02] Norm:  
-It's the big stringer bell moment. Is all I'll say. I won't spoil it for you. This Idris Elba, one of his most iconic roles, a stringer bell, the drug dealer in The Wire, and it's him coming to confrontation with Omar, who's the other big character.
+It's the big stringer bell moment, is all I'll say. I won't spoil it for you. This Idris Elba, one of his most iconic roles, a stringer bell, the drug dealer in The Wire, and it's him coming to confrontation with Omar, who's the other big character.
 
 [00:30:18] Will:  
 This is season three.

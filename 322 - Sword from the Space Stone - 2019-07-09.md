@@ -1049,7 +1049,7 @@ Oh boy!
 Oh yeah! No, someday.
 
 [00:27:23] Will:  
-Jen said that people are posting stuff on that project egress hashtag. So if you want to find it, you can go search on Instagram, on YouTube, presumably wherever people post kind of maker videos and find the different builds as people are posting them this week and probably into next. Would be my guess.
+Jen said that people are posting stuff on that project egress hashtag. So if you want to find it, you can go search on Instagram, on YouTube, presumably wherever people post kind of maker videos and find the different builds as people are posting them this week and probably into next, would be my guess.
 
 [00:27:40] Adam:  
 And by the way, I just want a shout out to Jen Schachter for the wonderful first project management of Project Egress, which was no trivial thing.
@@ -1148,7 +1148,7 @@ Totally.
 Before wrap up, last two bits of shout outs. You brought to our attention that one of the last model shops in San Francisco,
 
 [00:31:11] Adam:  
-the Hobby Company on 16th and Geary, is closing after 44 years. I was there yesterday buying some paint for a project today, and the owner. Was telling me about this. They're doing an earthquake retrofit on the building. They are unsure whether they will be able to move back into the space. They're currently thinking about looking at a new retail space, but it's obviously difficult in one of the most expensive cities in the world.
+the Hobby Company on 16th and Geary, is closing after 44 years. I was there yesterday buying some paint for a project today, and the owner was telling me about this. They're doing an earthquake retrofit on the building. They are unsure whether they will be able to move back into the space. They're currently thinking about looking at a new retail space, but it's obviously difficult in one of the most expensive cities in the world.
 
 [00:31:37] Norm:  
 Yeah,

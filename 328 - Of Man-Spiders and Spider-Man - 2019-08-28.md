@@ -158,7 +158,7 @@ Yeah,
 You guys were working on it. But every time I came in.
 
 [00:02:58] Adam:  
-We were burning on it for a solid week and a half, and The costume came out way better than I thought it was going to. I mean, it just it is it's a beautiful rendition of volume one Star Lord from the opening scene.
+We were burning on it for a solid week and a half, and the costume came out way better than I thought it was going to. I mean, it just it is it's a beautiful rendition of volume one Star Lord from the opening scene.
 
 [00:03:11] Norm:  
 Well, first of all, volume one Star Lord, and we see a lot of like Infinity War Star Lord, the short jacket. You like the long jacket.

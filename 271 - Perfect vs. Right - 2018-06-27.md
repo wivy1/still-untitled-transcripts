@@ -404,7 +404,7 @@ April or October.
 Or October? Right, right. I'm going in the middle of June, so it's gonna be 91 degrees later this week when I'm there, and I have no idea what that means or how that's gonna feel.
 
 [00:12:05] Adam:  
-You Just want to be indoors as much as possible.
+You just want to be indoors as much as possible.
 
 [00:12:07] Kishore:  
 Hey, you stay inside from about like noon to six, and then luckily New York is a city that you know you can go out all all hours of the night.
@@ -476,7 +476,7 @@ But have you been to the World's Fair fairgrounds out in Queens with the model o
 No, I have not been in the model because that's where Maker Faire New York is out in Flushing. But I've never had a chance to see the Futurama right.
 
 [00:13:40] Adam:  
-The model is. Is shocking.
+The model is shocking.
 
 [00:13:42] Norm:  
 It's the one where they in at the World's Fair. It was called, I think it was called the Futurama. It's and it's an animated miniature, and

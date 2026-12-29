@@ -254,7 +254,7 @@ Right, Anaheim? Yeah.
 Did you get to do the Millennium Falcon ride?
 
 [00:06:49] Norm:  
-I Did. And I talked about it on other podcasts, and then someone reached out with, I don't know. I guess people try to speculate like how the ride works, and I did my own diagram. I actually did it in Tested office, like drew on the whiteboard my speculation of like. Based on doing it twice, where the line diverges, what goes behind the scenes to get this through, because it's six people per cockpit,
+I did. And I talked about it on other podcasts, and then someone reached out with, I don't know. I guess people try to speculate like how the ride works, and I did my own diagram. I actually did it in Tested office, like drew on the whiteboard my speculation of like. Based on doing it twice, where the line diverges, what goes behind the scenes to get this through, because it's six people per cockpit,
 
 [00:07:11] Adam:  
 And it feels like you're entering your own cockpit.

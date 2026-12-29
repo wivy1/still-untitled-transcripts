@@ -224,7 +224,7 @@ It's how you get pinged.
 But do people just send you an extension number and you go pick up a phone and dial it?
 
 [00:15:50] Ariel:  
-Yeah, so you have a phone like a old school phone in your dorm. You have an old school phone in your office. For me, I had a lab also, so I had an old school phone in my lab, and so all of those have extension numbers. And so then, yeah, if someone needed to reach me and they couldn't reach me at the exact time at the phone, then they would have to page me, and then I would have to go. Looking for a phone to call them back because there's no cellular service. So yeah, a lot of things are very '90s era tech.
+Yeah, so you have a phone like a old school phone in your dorm. You have an old school phone in your office. For me, I had a lab also, so I had an old school phone in my lab, and so all of those have extension numbers. And so then, yeah, if someone needed to reach me and they couldn't reach me at the exact time at the phone, then they would have to page me, and then I would have to go looking for a phone to call them back because there's no cellular service. So yeah, a lot of things are very '90s era tech.
 
 [00:15:50] Unknown speaker:  
 I love it.
@@ -338,7 +338,7 @@ Very dry.
 It's not like you get the humidity sucking all the warmth out of you.
 
 [00:25:24] Ariel:  
-Yeah, it's extremely dry, and I think that was something that really caught me off guard. Is that you know Antarctica is a desert. It's a polar desert, and it's drier than any regular desert that I've been in, and it ruins your skin. And you have to. I had to sleep with a humidifier, which I never do, just to like not wake up and feel like my face was concrete every day. So actually, the dryness like hits you way more than the cold.
+Yeah, it's extremely dry, and I think that was something that really caught me off guard is that you know Antarctica is a desert. It's a polar desert, and it's drier than any regular desert that I've been in, and it ruins your skin. And you have to. I had to sleep with a humidifier, which I never do, just to like not wake up and feel like my face was concrete every day. So actually, the dryness like hits you way more than the cold.
 
 [00:25:52] Norm:  
 The area around the base, I imagine, is pretty well explored. And so, what are the expeditions like when people leave base? How far they go out, and where are there set destinations people go to, or are is there actually new new places they go?

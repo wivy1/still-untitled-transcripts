@@ -530,7 +530,7 @@ I'm just thinking that the costume part makes you extra vulnerable. Yeah. Frankl
 I think it happens at Comic Con. For just normal people.
 
 [00:20:16] Adam:  
-I mean, when I say safe, I mean like when I think about going to you know going to grade school in costume on Halloween. There's no one walking around Comic Con going, " You look like an idiot."
+I mean, when I say safe, I mean like when I think about going to you know going to grade school in costume on Halloween. There's no one walking around Comic Con going, "You look like an idiot."
 
 [00:20:16] Will:  
 Yeah.

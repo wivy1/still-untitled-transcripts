@@ -578,7 +578,7 @@ Yes, and the amount that I brought to jobs where, when I was allowed to breathe 
 This is pre MythBusters.
 
 [00:18:18] Adam:  
-Pre MythBusters, 2003. Jamie hires me out of the theater industry to work in commercial special effects, and he had just been hearing about me and said, " Hey, I heard about you. Can you come in?" And I actually was working for Berkeley Repertory Theater for Woman Warrior. Maxine Hong Kingston
+Pre MythBusters, 2003. Jamie hires me out of the theater industry to work in commercial special effects, and he had just been hearing about me and said, "Hey, I heard about you. Can you come in?" And I actually was working for Berkeley Repertory Theater for Woman Warrior. Maxine Hong Kingston
 
 [00:18:32] Will:  
 Doing stage design.

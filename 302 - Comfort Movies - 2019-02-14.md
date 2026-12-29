@@ -464,7 +464,7 @@ I know comfort is a weird term.
 Yeah, the yeah. We have to talk Adam. I have some thoughts about what you find comfortable. There is a couple of scenes in Casino Royale that are pretty uncomfortable and then all the cannibalism and the. Do you hear the lambs?
 
 [00:13:59] Adam:  
-Here is the thing about Silence of the Lambs, Jonathan Demme. Is so amazing. R.I.P. I mean, he's so incredible, and we talked about swimming to Cambodia, and Stop Making Sense on the podcast because those are two amazing films. But as a narrative filmmaker, * Silence of the Lambs* is a perfect movie, and it's a deeply feminist film. There are so imagine this. There's a point at which Clarice and Scott Glenn, her boss, go to. There's a body that's been found in the river. They go to the together, representing the FBI, and then he pulls the police chief aside and he says, " I need to talk to you away from like the women, meaning Clarice Starling, played by Jodie Foster,
+Here is the thing about Silence of the Lambs, Jonathan Demme is so amazing. R.I.P. I mean, he's so incredible, and we talked about swimming to Cambodia, and Stop Making Sense on the podcast because those are two amazing films. But as a narrative filmmaker, * Silence of the Lambs* is a perfect movie, and it's a deeply feminist film. There are so imagine this. There's a point at which Clarice and Scott Glenn, her boss, go to. There's a body that's been found in the river. They go to the together, representing the FBI, and then he pulls the police chief aside and he says, " I need to talk to you away from like the women, meaning Clarice Starling, played by Jodie Foster,
 
 [00:14:45] Will:  
 rookie rookie FBI,

@@ -338,7 +338,7 @@ Then you would be allowed to buy it.
 No way! Yeah, I had no idea it was that.
 
 [00:08:11] Frank:  
-Wow. So I had to write in, and I'd send him some pictures. He'd go, " Oh, well, these are okay. Show me something else." And so I'd have to make something else and send him a second set of pictures.
+Wow. So I had to write in, and I'd send him some pictures. He'd go, "Oh, well, these are okay. Show me something else." And so I'd have to make something else and send him a second set of pictures.
 
 [00:08:22] Adam:  
 So wait a second.

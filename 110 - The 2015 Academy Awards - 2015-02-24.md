@@ -1094,7 +1094,7 @@ The Blu-ray for Big Hero Six comes tomorrow, so I'm very excited.
 Anyway, I think it was a fair celebration of movies, and I think people, whether or not you like the Oscars as an institution, you can appreciate that after watching it, you want to watch more movies.
 
 [00:26:10] Adam:  
-It’s totally true. I completely agree. It is always funny to me after they award Best Picture how quickly they shut that show down. Like the host goes, " Thanks, everybody."
+It’s totally true. I completely agree. It is always funny to me after they award Best Picture how quickly they shut that show down. Like the host goes, "Thanks, everybody."
 
 [00:26:19] Will:  
 How do you top it?

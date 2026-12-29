@@ -1079,7 +1079,7 @@ Done. It's such an easy thing, and no one ever overlaps.
 Well, we like Lego. I think Lincoln Logs are probably still a choking hazard for one more year, but I'm looking forward to those because those were always you know fun when I was a kid. Yeah. And that kind of stuff.
 
 [00:22:19] Norm:  
-Doing the kind of work we do, we get a lot of solicitations around this time. People asking companies asking, " Are you doing a gift guide? " Yeah. We like consideration in your gift guide, and we don't do gift guides, but I do like reading about recommendations.
+Doing the kind of work we do, we get a lot of solicitations around this time. People asking companies asking, "Are you doing a gift guide?" Yeah. We like consideration in your gift guide, and we don't do gift guides, but I do like reading about recommendations.
 
 [00:22:32] Will:  
 I like a good gift guide,

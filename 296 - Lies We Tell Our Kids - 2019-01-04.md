@@ -533,7 +533,7 @@ To see the failure.
 It's an incredible film. Wow!
 
 [00:13:31] Norm:  
-Yeah, so it's the filmmakers. This is like the rehearsal because they made this released in 2015, then also released the movie. Free Solo.
+Yeah, so it's the filmmakers. This is like the rehearsal because they made this released in 2015, then also released the movie Free Solo.
 
 [00:13:39] Adam:  
 Right. So Free Solo is shot by Jimmy Chin and his wife, and Meru is Jimmy Chin not only filming this film but also being one of the three climbers to summit Meru.

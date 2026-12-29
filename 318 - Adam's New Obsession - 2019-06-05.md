@@ -140,7 +140,7 @@ She’s been on the podcast.
 Yeah, she's on the podcast. We did a talking room with her.
 
 [00:03:09] Adam:  
-She Was so delighted. She just had hearts coming out of her eyes, and so did the fans that were asking for the autographs. It was delightful.
+She was so delighted. She just had hearts coming out of her eyes, and so did the fans that were asking for the autographs. It was delightful.
 
 [00:03:16] Will:  
 That's rad.
@@ -644,7 +644,7 @@ Like so, I'm really enjoying the Oculus Quest.
 It's really neat. I've spent some time with it. Finally,
 
 [00:16:19] Adam:  
-The lock to the room is really excellent. I'll tell you a feature I want. If you're a developer for Beat for Oculus Quest, I'd like to be able to flip on and off the external cameras at Any second.
+The lock to the room is really excellent. I'll tell you a feature I want. If you're a developer for Beat for Oculus Quest, I'd like to be able to flip on and off the external cameras at any second.
 
 [00:16:30] Norm:  
 Yeah, on the desktop version you can. It's a shortcut. It's. I think it's a power consumption thing. Or
@@ -998,7 +998,7 @@ Not the robot. With lots of asides to the camera, lots of breaking the fourth wa
 It's like okay, but time's not freezing. It's not a Saved by the Bell situation.
 
 [00:25:18] Adam:  
-It's not a Saved by the Bell situation. However, without giving any spoilers, I will say that what they do in the second season with that breaking of the fourth wall. Is some of the more exciting storytelling of the form I have not yet encountered. I'm not kidding; it feels like an entirely new approach. It’s overstating it, but it is. Each episode is like 25 minutes long. There's six in the first season, six in the second season.
+It's not a Saved by the Bell situation. However, without giving any spoilers, I will say that what they do in the second season with that breaking of the fourth wall is some of the more exciting storytelling of the form I have not yet encountered. I'm not kidding; it feels like an entirely new approach. It’s overstating it, but it is. Each episode is like 25 minutes long. There's six in the first season, six in the second season.
 
 [00:25:51] Will:  
 Easily bingeable. That is a thing. I can find time to watch that very quickly.

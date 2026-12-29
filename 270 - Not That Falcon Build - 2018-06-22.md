@@ -527,7 +527,7 @@ It would be a little loud, but the real trick would be get enough people where y
 Well, so my friend was saying that like they you guys set up the meals, you asked the conductor to set up the meals so that all of your group would kind of be seated in the same sitting, and you'd be able to like mix and mingle and meet new people every time. And she said it was amazing.
 
 [00:12:42] Adam:  
-It's exactly how it went. It was really lovely, and the observation car too. We would like get up really early and look at, and so you leave Los Angeles at like six p.m. You have dinner, you see the view of you know the various Los Angeles train stations on your way out west, east, sorry, and then you wake up and you're in the desert and The view out the window feels like it could be Wild Wild West. You know, it is. It's just it hasn't changed in 150 years since
+It's exactly how it went. It was really lovely, and the observation car too. We would like get up really early and look at, and so you leave Los Angeles at like six p.m. You have dinner, you see the view of you know the various Los Angeles train stations on your way out west, east, sorry, and then you wake up and you're in the desert and the view out the window feels like it could be Wild Wild West. You know, it is. It's just it hasn't changed in 150 years since
 
 [00:13:09] Norm:  
 They built
@@ -1448,7 +1448,7 @@ Harry Crane. Yeah. Right.
 Right. Like
 
 [00:36:06] Adam:  
-So, my dad was in that era, and my dad, I remember him telling me about getting hired in the mid to late '50s for I think N. W. Ayer as a quote television art director, and just like Harry. Is on the show. It's super accurate. My dad was like, "They hired me with that job title, and no one knew what that was or what I was supposed to do."
+So, my dad was in that era, and my dad, I remember him telling me about getting hired in the mid to late '50s for I think N. W. Ayer as a quote television art director, and just like Harry is on the show, it's super accurate. My dad was like, "They hired me with that job title, and no one knew what that was or what I was supposed to do."
 
 [00:36:28] Will:  
 Yeah,

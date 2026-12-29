@@ -590,7 +590,7 @@ Yeah.
 And I thought you'd be excited by that.
 
 [00:22:48] Norm:  
-I was very squeed. I squeed out loud. He signed on for two. They're going to film it back to back. Avengers style Lord of the Rings style,
+I was very squeed. I squeed out loud. He signed on for two. They're going to film it back to back, Avengers style, Lord of the Rings style,
 
 [00:22:57] Adam:  
 Yeah.

@@ -533,7 +533,7 @@ And that's Martin Scorsese is has been very vocal in his career that editing is 
 Well, it's like you have a found footage film. Like you find the editor walks into a room. There's a bunch of footage, and they have to figure out how to glue it all together. Right,
 
 [00:19:02] Norm:  
-But it's not just about reviewing takes and picking out the best take from your perspective as an editor, but also what she says she reviews like the minutes before takes begin and the minutes after just to feel the energy on set and what's said between the actors, between the directors and the crew, just so that's how she absorbs. The tone,
+But it's not just about reviewing takes and picking out the best take from your perspective as an editor, but also what she says she reviews like the minutes before takes begin and the minutes after just to feel the energy on set and what's said between the actors, between the directors and the crew, just so that's how she absorbs the tone,
 
 [00:19:22] Adam:  
 And if you're curious about this process at all, I strongly recommend you try filming something on your phone, a few shots that you lay out. Okay, I need this, this, this, this, and then try cutting them together in iMovie. Just incredibly simple, and it'll give you this gargantuan amount of respect for editors because the amount of finesse you can have in the pacing of a story just by choosing between one frame and the next frame for cutting, and the way a set of cuts pace together, and when you take a series of shots and you find a way to cut them together that you don't notice the cuts are happening, but you're just experiencing a story. Holy cow! That is it's magic
@@ -830,7 +830,7 @@ Wong Kar Wai's " In the Mood for Love." You know when you bite into something, a
 Yeah,
 
 [00:30:13] Adam:  
-Right. You take in something that's so other; it changes your whole perspective on that landscape. In the mood for love made it clear to me that I know nothing about color in film. It is a mind blowing. Dive into the power of color as a as an emotional driver of the plot, like a Stanley Donen film. It's so incredible. And he, Wong Kar Wai, used the same DP for a lot of films. An Australian man whose name escapes me right off the top of my head. But in the mood for love,
+Right. You take in something that's so other; it changes your whole perspective on that landscape. In the mood for love made it clear to me that I know nothing about color in film. It is a mind blowing dive into the power of color as a as an emotional driver of the plot, like a Stanley Donen film. It's so incredible. And he, Wong Kar Wai, used the same DP for a lot of films. An Australian man whose name escapes me right off the top of my head. But in the mood for love,
 
 [00:30:47] Norm:  
 He did a Hero as well.

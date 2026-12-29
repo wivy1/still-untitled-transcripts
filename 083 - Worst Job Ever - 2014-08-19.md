@@ -662,7 +662,7 @@ Best diet coke I ever had.
 Yeah, totally.
 
 [00:15:45] Will:  
-I worked one time. I was in a mall in college, and I was walking around like maybe two weeks before Thanksgiving. And this cute girl behind the counter was like, " Hey, you should you should come work here." Should I tell what the store was? It's a nationwide chain store.
+I worked one time. I was in a mall in college, and I was walking around like maybe two weeks before Thanksgiving. And this cute girl behind the counter was like, "Hey, you should you should come work here." Should I tell what the store was? It's a nationwide chain store.
 
 [00:15:45] Adam:  
 Go.
