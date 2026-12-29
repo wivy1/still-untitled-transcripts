@@ -2216,7 +2216,7 @@ Couple of years is what the word was, kind of.
 In past Interviews they've said that the things that they have announced are still going on. Rian Johnson is still working on his new trilogy. That's not a Skywalker saga. So presumably that will be a couple years. I don't think it's going to be 10 years before we see another Star Wars movie.
 
 [00:43:14] Jeremy:  
-What do they need to figure out exactly? I mean, what do they do? They need to figure out how to make a Star Wars film as good as the first three that we grew up with. It's a totally different era now.
+What do they need to figure out exactly? I mean, do they need to figure out how to make a Star Wars film as good as the first three that we grew up with? It's a totally different era now.
 
 [00:43:23] Norm:  
 I think they need to reset expectations.
