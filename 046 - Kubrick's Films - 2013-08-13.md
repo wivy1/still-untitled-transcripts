@@ -329,7 +329,7 @@ And
 She's right.
 
 [00:05:52] Adam:  
-She says you are an effing nut job, and he says. Really? Because I look around at you and your husband and your sister, and frankly, I feel relatively normal. That's a good one. So I also realized they haven't seen La Femme Nikita.
+She says, "You are an effing nut job," and he says, "Really? Because I look around at you and your husband and your sister, and frankly, I feel relatively normal." That's a good one. So I also realized they haven't seen La Femme Nikita.
 
 [00:06:09] Will:  
 Oh, the French,
