@@ -1376,7 +1376,7 @@ Yes.
 Yeah. Bernard. Okay.
 
 [00:37:03] Adam:  
-And nerd writer did a wonderful, wonderful video on YouTube, which I've watched twice now, of a detailed breakdown of the scene from episode four of Hopkins' acting. And they really take you through how a great actor layers in narrative to lines, and they show how Hopkins, with these incredibly long pauses, runs through multiple emotional arcs, multiple decision trees in his head to add a level of narrative complexity and malevolence and fascinating storyline to the to what is still a wonderfully written scene. But Hopkins deepens it times five. Yeah,
+And nerd writer did a wonderful, wonderful video on YouTube, which I've watched twice now, of a detailed breakdown of the scene from episode four of Hopkins' acting. And they really take you through how a great actor layers in narrative to lines, and they show how Hopkins, with these incredibly long pauses, runs through multiple emotional arcs, multiple decision trees in his head to add a level of narrative complexity and malevolence and fascinating storyline to what is still a wonderfully written scene. But Hopkins deepens it times five. Yeah,
 
 [00:37:51] Norm:  
 Absolutely.

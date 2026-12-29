@@ -62,7 +62,7 @@ But didn't they? Am I right that I read this that Lucasfilm is actually showing 
 All the IMAXes
 
 [00:02:23] Norm:  
-Too? Right, IMAX is a brand. Is in science centers, they're in big theaters, but they're also in converted other theaters where they push up the screen and they use IMAX projectors. So the current latest generation of IMAX projectors are the IMAX laser projectors, and they're digital. They're digital.
+Too? Right, IMAX is a brand, is in science centers, they're in big theaters, but they're also in converted other theaters where they push up the screen and they use IMAX projectors. So the current latest generation of IMAX projectors are the IMAX laser projectors, and they're digital. They're digital.
 
 [00:02:41] Adam:  
 It's really hard to do that not on felt.
