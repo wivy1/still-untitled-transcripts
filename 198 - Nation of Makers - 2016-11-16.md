@@ -1004,7 +1004,7 @@ I read
 Awesome.
 
 [00:30:05] Will:  
-I guess pattern recognition, maybe the first of the new
+I guess Pattern Recognition, maybe the first of the new
 
 [00:30:09] Adam:  
 William Gibson Yeah.

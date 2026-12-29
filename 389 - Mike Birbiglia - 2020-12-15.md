@@ -329,7 +329,7 @@ Oh my! I saw it twice in LA and also off Broadway. Derek's a good friend,
 And we just watched the documentary.
 
 [00:29:09] Mike Birbiglia:  
-I saw. I saw. I also saw it twice, and I saw an advance screening of the movie, and also directed by Frank Oz. Both of them are the stage and the in the film. Have you seen the film yet?
+I also saw it twice, and I saw an advance screening of the movie, and also directed by Frank Oz. Both of them are the stage and the in the film. Have you seen the film yet?
 
 [00:29:22] Adam:  
 I have.

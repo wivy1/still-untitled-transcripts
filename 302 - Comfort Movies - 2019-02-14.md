@@ -974,10 +974,7 @@ Yeah. I briefly met Vincent D'Onofrio at the Mortal Engines premiere.
 Is Vincent D'Onofrio the first one? Right,
 
 [00:28:28] Adam:  
-Vincent D'Onofrio.
-
-[00:28:28] Adam:  
-The first one is the first one.
+Vincent D'Onofrio. The first one is the first one.
 
 [00:28:29] Will:  
 Bugger. Never mind,

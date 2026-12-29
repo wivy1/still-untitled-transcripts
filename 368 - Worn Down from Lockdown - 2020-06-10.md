@@ -428,13 +428,13 @@ Yeah, and then the other recommendation I want to give is I'm finding that Amazo
 You said one last night.
 
 [00:27:23] Norm:  
-Yes, this one's called Making Waves. It is super high quality. It's directed by a woman who's the professor of sound at USC. I want to say, but it basically is the history of sound in film, starting with the jazz singer, the first time you heard the first talkie, all the way to the creation of Dolby with you know Apocalypse Now, and really profiles Walter Murch and Ben Burtt. Friend of yours -
+Yes, this one's called Making Waves. It is super high quality. It's directed by a woman who's the professor of sound at USC. I want to say, but it basically is the history of sound in film, starting with The Jazz Singer, the first time you heard the first talkie, all the way to the creation of Dolby with you know Apocalypse Now, and really profiles Walter Murch and Ben Burtt. Friend of yours -
 
 [00:27:50] Adam:  
 How exciting. How awesome.
 
 [00:27:51] Norm:  
-Gary Rydstrom of Jurassic Park and Pixar fame, their careers, and basically they all came from that same school of like Walter Murch with George Lucas and Ford Coppola, and then. Ben Burtt was hired for Star Wars because Walter Murch wasn't available, and Gary Rydstrom was hired for Pixar because Ben Burtt wasn't available.
+Gary Rydstrom of Jurassic Park and Pixar fame, their careers, and basically they all came from that same school of like Walter Murch with George Lucas and Ford Coppola, and then Ben Burtt was hired for Star Wars because Walter Murch wasn't available, and Gary Rydstrom was hired for Pixar because Ben Burtt wasn't available.
 
 [00:28:13] Adam:  
 Wow!

@@ -521,7 +521,7 @@ Oh, I think I already knew about that.
 Me too.
 
 [00:10:23] Adam:  
-Guillermo del Toro had actually. There's my name drop. That Guillermo del Toro had told me, "Holy crap, you got to see this movie. It's unbelievable what Iñárritu actually was able to do." So the entire movie is the conceit is the movie is a single shot.
+Guillermo del Toro had actually - there's my name drop - that Guillermo del Toro had told me, "Holy crap, you got to see this movie. It's unbelievable what Iñárritu actually was able to do." So the entire movie is - the conceit is the movie is a single shot.
 
 [00:10:42] Will:  
 Wait, what?

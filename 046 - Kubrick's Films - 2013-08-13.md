@@ -1343,7 +1343,7 @@ I worked on AI.
 Yeah.
 
 [00:33:48] Adam:  
-I had first heard about AI in the Christ in the mid '90s. I heard rumors about AI early '90s. I heard rumors about AI.
+I had first heard about AI in the - Christ, in the mid '90s. I heard rumors about AI early '90s. I heard rumors about AI.
 
 [00:33:56] Will:  
 Kubrick's science fiction masterpiece.

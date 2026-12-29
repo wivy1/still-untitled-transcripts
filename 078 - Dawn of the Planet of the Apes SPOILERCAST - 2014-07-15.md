@@ -464,7 +464,7 @@ We're going to waste your time discussing things. You're probably yelling at the
 Tim Burton one doesn't matter. That one was terrible. Universally, what's that? Tim Burton one. I think doesn't matter. No one should remember that. It was. I thought it's terrible.
 
 [00:08:46] Adam:  
-It has two things, yeah, that are totally amazing in it. One. All of Rick Baker's apes, every single one of them, mind blowing. Two Tim Roth,
+It has two things, yeah, that are totally amazing in it. One, all of Rick Baker's apes, every single one of them, mind blowing. Two, Tim Roth,
 
 [00:08:56] Will:  
 Tim Roth is really good,

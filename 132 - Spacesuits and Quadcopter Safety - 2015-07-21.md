@@ -1358,7 +1358,7 @@ Yes, and Star Wars, on the other hand, is cowboy movies.
 Yeah,
 
 [00:41:17] Adam:  
-I mean they are rip roaring Saturday morning serial adventure films, and that's what George grew up on, and what love, what he loved. And I think they're amazing at that. So for me, I think of Star Trek as the intellectual satisfaction, and Star Wars as the aesthetic satisfaction. I love the ships better in Star Wars,
+I mean they are rip roaring Saturday morning serial adventure films, and that's what George grew up on, and what love - what he loved. And I think they're amazing at that. So for me, I think of Star Trek as the intellectual satisfaction, and Star Wars as the aesthetic satisfaction. I love the ships better in Star Wars,
 
 [00:41:37] Will:  
 The dirty universe, the

@@ -617,13 +617,13 @@ Not Edgar Wright, not Hot Fuzz.
 Look it up, but it's very funny. It's very sweet. Lake Bell, you might know if you ever saw How to Make It in America, which was a terrific two shortly run series.
 
 [00:16:48] Norm:  
-She wrote and directed in a world.
+She wrote and directed In a World.
 
 [00:16:51] Adam:  
 She is really.
 
 [00:16:52] Norm:  
-She was on the practice.
+She was on The Practice.
 
 [00:16:53] Adam:  
 She's a very, very amazing actress. Really wonderful, really lovely. I met her on the red carpet a couple of years ago. She's about seven and a half feet tall. It's like hanging out with Aisha Tyler, and it's the one leap you have to make in this movie is that she's the she's like the ugly one who can't get a date, which is hilarious because she's gorgeous. But

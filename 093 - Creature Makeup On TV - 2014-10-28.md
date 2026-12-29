@@ -299,10 +299,10 @@ The famous book, the Dick Smith books.
 Yeah, the Dick Smith course and his books that he wrote. Yeah,
 
 [00:07:17] Adam:  
-I had I was talking to Guillermo del Toro and Greg Nicotero, and both of them have stories about being teenagers and writing letters to Dick Smith.
+I was talking to Guillermo del Toro and Greg Nicotero, and both of them have stories about being teenagers and writing letters to Dick Smith.
 
 [00:07:28] Frank:  
-That’s how I got. the course.
+That’s how I got the course.
 
 [00:07:28] Adam:  
 And getting a letter back with things like, oh, here's one of my appliances from a movie that I worked on.

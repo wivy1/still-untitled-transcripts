@@ -197,7 +197,7 @@ Yeah, so they do have a store where they've got you know some clothing there, an
 Well, speaking of like message boards, is there an intranet? Do people on the base communicate with each other and build little communities and to share resources?
 
 [00:14:56] Ariel:  
-Yeah, so let's talk about communication. So there is an intranet in McMurdo, and that's useful. But there's no, you're not allowed to have any internet on your phone unless you're an extremely important person. And I was not extremely important enough. To have internet on my phone, and so you are using a lot of 1990s era technology. So you're using a lot of Ethernet to plug your computer in to get internet access, and then everyone has pagers.
+Yeah, so let's talk about communication. So there is an intranet in McMurdo, and that's useful. But there's no, you're not allowed to have any internet on your phone unless you're an extremely important person. And I was not extremely important enough to have internet on my phone, and so you are using a lot of 1990s era technology. So you're using a lot of Ethernet to plug your computer in to get internet access, and then everyone has pagers.
 
 [00:15:23] Unknown speaker:  
 Wow.

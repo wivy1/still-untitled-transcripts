@@ -731,7 +731,7 @@ Yeah.
 And so it's their time to bond and their time to reconnect.
 
 [00:16:41] Adam:  
-Well, wasn't there a famous story about a Firefly convention not happening and the Cast was still there, so they held a meet and greet for the fans that had shown up for the canceled convention.
+Well, wasn't there a famous story about a Firefly convention not happening and the cast was still there, so they held a meet and greet for the fans that had shown up for the canceled convention.
 
 [00:16:53] Rebecca:  
 I did not hear that. That’s amazing.

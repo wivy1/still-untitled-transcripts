@@ -260,10 +260,7 @@ Pick up that latest issue.
 Yeah. Pick up that latest issue. Get Kayte to autograph it.
 
 [00:10:48] Kayte Sabicer:  
-Yeah.
-
-[00:10:48] Kayte Sabicer:  
-Maybe I will.
+Yeah. Maybe I will.
 
 [00:10:48] Norm:  
 What else is new, Adam?

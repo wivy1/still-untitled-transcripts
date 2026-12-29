@@ -926,7 +926,7 @@ Okay, so then the book does really well, and you start getting calls from I gues
 Yeah.
 
 [00:37:32] Adam:  
-Have any of those interactions? Caused you to want to go back and change things that you had originally put in?
+Have any of those interactions caused you to want to go back and change things that you had originally put in?
 
 [00:37:41] Andy Weir:  
 No, no, really not. So 99.999% of the interactions I have with them is just positive feedback.
@@ -938,7 +938,7 @@ Yeah,
 And I think they're used to reading like hand wavy, silly sci fi. So just something that takes it seriously at all to them gets an immediate plus 50 points.
 
 [00:37:59] Adam:  
-Hadfield was totally. I mean, that was the thing he found the most exciting. He said to me, " I ran into him in Sydney, Australia, a few months ago, and he said, 'I want to find out who his source was at NASA because he knows things that are really hard to learn.'"
+Hadfield was totally. I mean, that was the thing he found the most exciting. He said to me - I ran into him in Sydney, Australia, a few months ago - and he said, "I want to find out who his source was at NASA because he knows things that are really hard to learn."
 
 [00:38:15] Andy Weir:  
 I guess that would just be a combination of luck and watching a million documentaries. I guess, but yeah. So,

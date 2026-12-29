@@ -347,10 +347,10 @@ Yeah,
 It's the formula to their success.
 
 [00:26:03] Joey:  
-Right, right. Why they were probably successful in their fictional history of being football coaches in America?
+Right, right. Why they were probably successful in their fictional history of being football coaches in America.
 
 [00:26:09] Adam:  
-Exactly. And this is one of the things I found most amazing about the writing is that's a huge amount of exposition with a single action that Beard and Lasso would both have the same over theatrical reaction, which means they've done this before and this is territory they know. That's a huge amount of writing into a past without saying, " Well, do you remember Cincinnati?" and all that kind of dumb exposition that a lot of lesser writers would have done.
+Exactly. And this is one of the things I found most amazing about the writing is that's a huge amount of exposition with a single action that Beard and Lasso would both have the same over theatrical reaction, which means they've done this before and this is territory they know. That's a huge amount of writing into a past without saying, "Well, do you remember Cincinnati?" and all that kind of dumb exposition that a lot of lesser writers would have done.
 
 [00:26:35] Joey:  
 You can easily.

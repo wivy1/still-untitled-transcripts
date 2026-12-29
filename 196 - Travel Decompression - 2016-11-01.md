@@ -608,7 +608,7 @@ So I made a couple of pressed panini chicken sandwiches with mayo, some red onio
 That's exactly what we had for lunch yesterday.
 
 [00:21:02] Adam:  
-I kept on wanting to clean the house because right now my office at home is a little messy, and for the life of me, I could not muster the energy to. To get into it,
+I kept on wanting to clean the house because right now my office at home is a little messy, and for the life of me, I could not muster the energy to get into it,
 
 [00:21:11] Norm:  
 But once you got back in the shop, you're back to.

@@ -278,7 +278,7 @@ I love the newest trailer for The Martian. I just I can't freaking wait. I can't
 I've heard we've talked about The Martian a lot on this Still Untitled, and this is only a test at this point. People who've been to those screenings, we've gotten enough feedback from those now that I'm like I feel pretty okay about how this is going to go.
 
 [00:10:27] Adam:  
-Very very excited. Wait, I also actually I want to take the opportunity. So very very excited. I must say, in the book, it's about chapter six or seven that you cut back to Earth, and it's only then that you realize, holy cow, this of course this would be a Global event,
+Very very excited. Wait, I also actually I want to take the opportunity. So very very excited. I must say, in the book, it's about chapter six or seven that you cut back to Earth, and it's only then that you realize, holy cow, this of course this would be a global event,
 
 [00:10:47] Will:  
 Oh yeah!

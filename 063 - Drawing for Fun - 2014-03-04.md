@@ -545,7 +545,7 @@ Finishing, yeah,
 Photos, screenshots,
 
 [00:09:42] Adam:  
-And so I've I started. Well, I was again. I was inspired by Tom Sachs. I was looking through his book of Space Program when he did the Mars landing at the Gagosian Gallery in L.A.
+And so I've - I started. Well, I was again - I was inspired by Tom Sachs. I was looking through his book of Space Program when he did the Mars landing at the Gagosian Gallery in L.A.
 
 [00:09:54] Will:  
 And that was the second space program thing, right? Yeah.

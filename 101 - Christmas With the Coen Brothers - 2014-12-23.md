@@ -1583,10 +1583,10 @@ That's great. That's great. And there's been a lot of really good ones.
 That Star Wars costumes book is unbelievable.
 
 [00:31:50] Adam:  
-How beautiful is that book? It is incredible. Have we done? We've done a piece on it?
+How beautiful is that book? It is incredible. Have we done - we've done a piece on it?
 
 [00:31:55] Norm:  
-Yeah, yeah, we did. it.
+Yeah, yeah, we did it.
 
 [00:31:56] Adam:  
 Brandon has done a major, major work.

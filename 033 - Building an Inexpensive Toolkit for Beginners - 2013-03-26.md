@@ -221,7 +221,7 @@ So we, because we talked about materials, yeah, and you talk about how you find 
 Right?
 
 [00:05:32] Norm:  
-Obviously, if you have a project in mind, you buy the tools for those that project,
+Obviously, if you have a project in mind, you buy the tools for those - that project,
 
 [00:05:36] Adam:  
 Right?
