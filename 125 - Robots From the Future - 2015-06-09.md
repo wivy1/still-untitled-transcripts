@@ -38,10 +38,10 @@ Just three hours ago.
 All right. So I haven't been on the internet yet today.
 
 [00:00:59] Will:  
-I woke up to a bunch of Twitter messages saying. Hey, Will, Norm, Adam, have you guys seen this? It's really good, and it turns out
+I woke up to a bunch of Twitter messages saying, "Hey, Will, Norm, Adam, have you guys seen this? It's really good." And it turns out
 
 [00:01:06] Adam:  
-It is really good. This is the trailer for the Martian, Ridley Scott's version of Andy Weir's book, starring Matt Damon, Donald Glover, Jessica Chastain, Kristen Wiig, Jeff Daniels, Kate Mara, Chiwetel Ejiofor, who I never knew how his name was pronounced, but in my head it was Chiwetel Ejiofor, and it turns out
+It is really good. This is the trailer for The Martian, Ridley Scott's version of Andy Weir's book, starring Matt Damon, Donald Glover, Jessica Chastain, Kristen Wiig, Jeff Daniels, Kate Mara, Chiwetel Ejiofor, who I never knew how his name was pronounced, but in my head it was Chiwetel Ejiofor, and it turns out
 
 [00:01:27] Norm:  
 You're right.

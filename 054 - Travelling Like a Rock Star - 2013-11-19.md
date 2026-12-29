@@ -1094,7 +1094,7 @@ And he, she asked him on the last night, where should we go? We wanted to have a
 Wow.
 
 [00:28:58] Will:  
-And we, and he told he they told him we were coming, and we got the tour of the wine cellar, and it was unbelievable. It was like the, it was like those castles in the basement of European, you know. The cellars in the bottom of European castles. It was rad, and the food was just unbelievably good.
+And we, and he told he they told him we were coming, and we got the tour of the wine cellar, and it was unbelievable. It was like the, it was like those castles in the basement of European, you know - the cellars in the bottom of European castles. It was rad, and the food was just unbelievably good.
 
 [00:29:12] Norm:  
 American franchise, or is it?
@@ -1109,7 +1109,7 @@ Save all the good ones for Canada.
 I mean, we stay in Best Westerns when we travel with the dog because you can take the dog in, which tells you what kind of hotel they are in the U.S. But
 
 [00:29:24] Adam:  
-Well, that's the Kimpton group. Also, is very dog friendly.
+Well, that's the Kimpton group also is very dog friendly.
 
 [00:29:26] Will:  
 That's a little more expensive than the Best Western typically.

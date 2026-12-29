@@ -1406,7 +1406,7 @@ Yeah, there are three, [unclear speaker: Unknown] It would be lovely to make
 Two or three easy movies. But that is what they have said. This is true.
 
 [00:39:43] Will:  
-So here's the thing, and I'm not looking at it from a character development standpoint. I'm looking at from a mechanics of making more movies standpoint.
+So here's the thing, and I'm not looking at it from a character development standpoint. I'm looking at it from a mechanics of making more movies standpoint.
 
 [00:39:49] Adam:  
 Oh, okay.

@@ -38,7 +38,7 @@ I have,
 As happens. And then we were gone.
 
 [00:02:05] Adam:  
-There was a period of time where I was home for two 18-hour periods over a period of a month, and it was that was just not enough.
+There was a period of time where I was home for two 18-hour periods over a period of a month, and that was just not enough.
 
 [00:02:15] Will:  
 Like, My wife gets grumpy if I'm gone like two Saturdays in a row, so I can't imagine what you know.

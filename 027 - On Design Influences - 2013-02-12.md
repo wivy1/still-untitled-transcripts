@@ -902,7 +902,7 @@ I can't be self-conscious about everybody's thoughts about what doesn't work.
 I, you know, the other day I was gonna post a pedantic comment on the internet, and then I decided that it was already taken care of, so I just moved on and did something constructive.
 
 [00:26:52] Adam:  
-Someone just reposted that classic XKCD comic of, "Honey, are you coming to bed? I'll be there in a minute." Someone's wrong on the internet.
+Someone just reposted that classic XKCD comic of, "Honey, are you coming to bed?" "I'll be there in a minute. Someone's wrong on the internet."
 
 [00:27:01] Will:  
 Bat signal. See you guys next week.

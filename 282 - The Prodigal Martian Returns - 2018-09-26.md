@@ -1307,7 +1307,7 @@ That people have been seeing and noting in the background of the shop,
 You'll finally be able to hear the full story about that.
 
 [00:33:33] Will:  
-Was this a one day build, or you just have you just given up the lie that this is always one day?
+Was this a one day build, or have you just given up the lie that this is always one day?
 
 [00:33:38] Adam:  
 No, no, no, no. Star Child, we didn't call it one day.
