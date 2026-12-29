@@ -107,9 +107,9 @@ Zodiac.
 Zodiac, the pseudonymous books he wrote. I read all of that stuff. He's become a friend over the past few years, and knowing him is just as awesome as reading him. He is an amazing and wonderful guy.
 
 [00:02:55] Will:  
-He's kind of like Danny Boyle in that each of his books is a slightly different genre. I mean, he definitely hews more toward science fiction and kind of stuff that I, as a nerd, find core. But it's like the what is it the Baroque Cycle is this sprawling historical fiction thing. I think it's the idea is if William Gibson wrote Pattern Recognition as a science fiction book that happened in the current day.
+He's kind of like Danny Boyle in that each of his books is a slightly different genre. I mean, he definitely hews more toward science fiction and kind of stuff that I, as a nerd, find core. But it's like—what is it? The Baroque Cycle is this sprawling historical fiction thing. I think the idea is, if William Gibson wrote Pattern Recognition as a science fiction book that happened in the current day.
 
-[00:02:55] Adam:  
+[00:03:22] Adam:  
 Right?
 
 [00:03:22] Will:  

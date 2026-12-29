@@ -1121,13 +1121,13 @@ We had one dish that totally floored us, which was Korean fried cauliflower, whi
 I like all of those things,
 
 [00:35:22] Adam:  
-Yeah. Which was like, how do I describe this? Picture a tempura fly, fried tempura style, fried cauliflower chunks in a heavy, not a heavy batter, but a very well covered batter, drowning in a beautiful, not too sweet sauce.
+Yeah. Which was like, how do I describe this? Picture tempura-style fried cauliflower chunks in a heavy, not a heavy batter, but a very well covered batter, drowning in a beautiful, not too sweet sauce.
 
 [00:35:41] Will:  
 Are there air pockets inside?
 
 [00:35:42] Adam:  
-No, not much. Okay, and yet still crispy in the sauce. Oh, I like didn't even realize I was eating a vegetable. And then we were we ordered a second one. We're like, we have to get this again because this crap is off the hook.
+No, not much. Okay, and yet still crispy in the sauce. Oh, I like didn't even realize I was eating a vegetable. And then we ordered a second one. We're like, we have to get this again because this crap is off the hook.
 
 [00:35:56] Will:  
 I didn't think about it enough the first go round.

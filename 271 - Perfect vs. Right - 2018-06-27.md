@@ -140,16 +140,16 @@ Yeah, yeah, no, that's okay. Adam's going to look. While he mentions that. The r
 I think I saw this thread. It's mind blowing.
 
 [00:05:11] Norm:  
-It's one of those things once you see it, you can't see. But I'm not going to reveal until Adam list your movie is some 1981 ish.
+It's one of those things once you see it, you can't see. But I'm not going to reveal until Adam lists your movies from 1981-ish.
 
 [00:05:17] Adam:  
-This is why it was a great thing to be a 14 year old boy in 1981. We had Raiders of the Lost Ark, Stripes, Escape from New York, Evil Dead, American Werewolf in London, Halloween II, Cannonball Run, Road Warrior, Excalibur, Body Heat, Das Boot, Victory, Postman's Always Rings Twice, Ragtime, Endless Love, Heavy Metal, Friday the 13th Part Two, Clash of the Titans. Time Bandits, Dragonslayer, History of the World Part One for Your Eyes Only. That was the Bond movie that came out that year. Let's see, Scanners.
+This is why it was a great thing to be a 14 year old boy in 1981. We had Raiders of the Lost Ark, Stripes, Escape from New York, Evil Dead, American Werewolf in London, Halloween II, Cannonball Run, Road Warrior, Excalibur, Body Heat, Das Boot, Victory, Postman's Always Rings Twice, Ragtime, Endless Love, Heavy Metal, Friday the 13th Part Two, Clash of the Titans. Time Bandits, Dragonslayer, History of the World Part One, For Your Eyes Only. That was the Bond movie that came out that year. Let's see, Scanners.
 
 [00:05:55] Norm:  
 Wow.
 
 [00:05:55] Adam:  
-Right, Blowout, The Howling, Thief, Chariots of Fire, Quest for Fire. A great movie that no one talks about anymore. Let's see, Arthur, Gallipoli.
+Right, Blow Out, The Howling, Thief, Chariots of Fire, Quest for Fire. A great movie that no one talks about anymore. Let's see, Arthur, Gallipoli.
 
 [00:06:08] Kishore:  
 Arthur. Wow.

@@ -155,7 +155,7 @@ To borrow a phrase from sci-fi it's really full of stars.
 I mean, so Hubble is one of the great telescopes, right? There's a handful of others, and two of them, one of them has been in the news a lot lately for finding a bunch of exoplanets.
 
 [00:08:52] Dave Miller:  
-Yeah, the little satellite that could, the little telescope that could, Kepler. So it's been looking at. Let's see. Let me a little history going all the way back to 1995. In 1995, we knew of nine planets, and then we demoted. Poor old Pluto, but that was in 2006. But now we know of over 2,000, and there's probably three more that are on the yet to be verified list. 3,000 more on the yet to be verified list, and Kepler was only looking at about 1% of the sky, and the so we can in that 1% we've also identified a handful, maybe 8 or 10 that are planets about our size in the what we call the well not the technical term the Goldilocks zone,
+Yeah, the little satellite that could, the little telescope that could, Kepler. So it's been looking at. Let's see. Let me a little history going all the way back to 1995. In 1995, we knew of nine planets, and then we demoted poor old Pluto, but that was in 2006. But now we know of over 2,000, and there's probably three more that are on the yet to be verified list. 3,000 more on the yet to be verified list, and Kepler was only looking at about 1% of the sky, and the so we can in that 1% we've also identified a handful, maybe 8 or 10 that are planets about Earth's size in the what we call the well not the technical term the Goldilocks zone,
 
 [00:09:39] Will:  
 Which means not too hot and not too cold.

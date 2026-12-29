@@ -398,7 +398,7 @@ Yeah.
 Right. The compass renders it obsolete, and then it becomes a ludicrously Ornate execution of something that can be done really simply. And the Segway, while I don't think it's a south facing compass, it is a - the number of engineering successes within a Segway are jaw dropping. The battery life, the motor power, the balancing, the torque, the feedback loops,
 
 [00:10:32] Will:  
-Recharging, all that,
+Recharging, all that stuff,
 
 [00:10:33] Adam:  
 All of that is really really impressive, really like to be you know astonished by. But it solves a problem that wasn't really a problem.

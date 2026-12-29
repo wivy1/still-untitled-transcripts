@@ -158,12 +158,12 @@ Yeah, yeah. They put it on a Venn diagram.
 Good movies, good villains, lovely tech, really fun physical comedy, and I love specifically those two movies have an irreverence to the screenwriting humor that I find very enjoyable. Characters are constantly not; they're not quite breaking the fourth wall, but they're breaking the fourth wall of conversational etiquette by commenting in meta ways upon the actual conversation,
 
 [00:02:57] Norm:  
-and it's nice sidestep from the seriousness of all the other Marvel films that surround it, from Civil War to Infinity War, Ant Man participating in Civil War, and they address the fact. I mean, they make it a plot point. Why wasn't the Wasp involved,
+and it's a nice sidestep from the seriousness of all the other Marvel films that surround it, from Civil War to Infinity War, Ant Man participating in Civil War, and they address the fact. I mean, they make it a plot point. Why wasn't the Wasp involved?
 
-[00:02:57] Will:  
+[00:03:12] Will:  
 And why was Ant Man?
 
-[00:02:57] Unknown speaker (Will or Norm):  
+[00:03:14] Unknown speaker (Will or Norm):  
 Yeah,
 
 [00:03:14] Norm:  
@@ -1340,7 +1340,7 @@ Hmm.
 But it doesn't come come across so much in the movies. Like you see the funerals of the test pilots in the right stuff, but you don't see kind of the aftermath of that so much. It was just the cost of doing business.
 
 [00:33:45] Adam:  
-And ultimately, even though it's a very personal film about one person's journey through the incredible thing that is the space program, I feel like it stands as a wonderful testament to the incredible effort. Of the entire space program, right, and it does that by just shining a mirror, shining a light on this one person and saying it's the film makes it really clear he is not at all alone in his excellence and being able to do the thing. It is this incredible support network that does it, and you get to understand that through watching how it affects this one person and their family.
+And ultimately, even though it's a very personal film about one person's journey through the incredible thing that is the space program, I feel like it stands as a wonderful testament to the incredible effort of the entire space program, right, and it does that by just shining a mirror, shining a light on this one person and saying it's the film makes it really clear he is not at all alone in his excellence and being able to do the thing. It is this incredible support network that does it, and you get to understand that through watching how it affects this one person and their family.
 
 [00:34:22] Will:  
 The one thing that well, there are two things bum me out. The cinematography is I understand like it's one of those things I absolutely understand why you shoot those capsule sequences with the super tight cameras and you don't give the beautiful exterior shots because you want the audience to feel like what it felt like to be one of the astronauts inside the LEM going down for the very first time. I love those exterior shots.

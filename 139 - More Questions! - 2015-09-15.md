@@ -620,7 +620,7 @@ I'm going out to buy it after this because I was going to go out and get some mo
 So the only problem with King Killer is it's going to ruin you for all other fantasy because he writes such such such lovely prose. Like I, I, speaking of your fanboy interactions, when I was at w00tstock the first or second time, and Pat was there. I walked up to him and said something like, " Oh, I love your book. Your, your, your book is the only book I don't feel ashamed to recommend that's fantasy." And then I just ran away.
 
 [00:20:19] Adam:  
-Thanks. I think is the response to that.
+"Thanks, I think," is the response to that.
 
 [00:20:21] Will:  
 Yeah, yeah. So he gave me the look, and then I was like, and then I think I said, " I have a podcast." And he looked at me. He was like, " Well, I would next time I'm in San Francisco, send me a note to this address, and we'd love to." And I was, and I never did. So, this is that thing you can't back out of.

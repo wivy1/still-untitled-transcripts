@@ -583,7 +583,7 @@ Yeah, it's like summer time in Cornwall. It was the sun was setting at 10 p.m. S
 [00:22:09] Adam:  
 Right, like as we're recording this, we have like five more hours of sunlight, and the sun sets in California in like an hour.
 
-[00:22:19] Norm:  
+[00:22:16] Norm:  
 Yeah, yeah, yeah. I. We're getting. It's also interesting because we're hearing a lot from people who are reading news reports of what's going on in the states, and we're trying to offer our perspective.
 
 [00:22:30] Adam:  

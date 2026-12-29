@@ -377,7 +377,7 @@ And they don't come out from the wall a lot
 Because no, no, he's got shallow shelves. He's got like eight inch deep, but it gives him. This is the problem: is committing to a -
 
 [00:16:46] Kayte:  
-'Cause you're constantly rearranging. Yeah, every time, like every time you see one of those beautiful pegboards, and there's the outline of every tool, and I'm sitting there going. What happens when I get a new tool? Like, I've committed already. This is my only layout I'm allowed to have. So, how do you change that? I like being able to add.
+'Cause you're constantly rearranging. Yeah, every time, like every time you see one of those beautiful pegboards, and there's the outline of every tool, and I'm sitting there going, "What happens when I get a new tool? Like, I've committed already. This is my only layout I'm allowed to have." So, how do you change that? I like being able to add.
 
 [00:17:03] Norm:  
 Okay, your shop is that at your house or is that a place you rent?
