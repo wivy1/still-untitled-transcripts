@@ -92,7 +92,7 @@ And I just would like to do a shout out here for how great it is to see Karl Urb
 It's like it's - he's - he commands every scene he's in. Like that's the yeah. The perfect example of that,
 
 [00:04:56] Norm:  
-and so the boys' team - you know, this the this group that's trying to take down the seven - are Karl Urban. It's Jack Quaid who plays kind of the hapless kid Hughie, whose girlfriend dies at the hands of
+And so the boys' team - you know, this the this group that's trying to take down the seven - are Karl Urban. It's Jack Quaid who plays kind of the hapless kid Hughie, whose girlfriend dies at the hands of
 
 [00:05:10] Adam:  
 Dennis Quaid's son, by the way.
@@ -107,10 +107,10 @@ Oh, right, of course,
 He looks like a perfect combination of his parents -
 
 [00:05:17] Adam:  
-one pretty kid -
+One pretty kid -
 
 [00:05:18] Norm:  
-as well as you have a French demolitions expert, a Frenchie. You have Mother's Milk, and you have they have a superhero on of their own, the female who is
+As well as you have a French demolitions expert, a Frenchie. You have Mother's Milk, and you have they have a superhero on of their own, the female who is
 
 [00:05:30] Adam:  
 Kimiko.
@@ -128,7 +128,7 @@ Yeah.
 So, the end of season one, it's revealed that Homelander, grown in a lab, no moral compass, but the twist -
 
 [00:06:28] Adam:  
-never had parents, never had any love whatsoever. I mean, he's literally like a poster child for attachment disorder.
+Never had parents, never had any love whatsoever. I mean, he's literally like a poster child for attachment disorder.
 
 [00:06:36] Norm:  
 Exactly, exactly.
@@ -176,7 +176,7 @@ There's a Bradley Cooper look to him.
 Yeah,
 
 [00:10:03] Norm:  
-but yeah, and he could tell when he's like he's a psycho, right? He's a sociopath. He's in- but you can tell when he's insecure. That's when you're most afraid for everyone else on the show because then he's out of control. And the show in the first season was all about how they could control him psychologically. And when those reins are off, then what happens?
+But yeah, and he could tell when he's like he's a psycho, right? He's a sociopath. He's in- but you can tell when he's insecure. That's when you're most afraid for everyone else on the show because then he's out of control. And the show in the first season was all about how they could control him psychologically. And when those reins are off, then what happens?
 
 [00:10:26] Adam:  
 Well, he's like the kid from the Twilight Zone episode, right? Everyone's got to keep him happy, or he will literally burn the world down.
@@ -227,7 +227,7 @@ Well, I mean, in the most is it the most recent episode where they cleared out t
 burns himself, and you
 
 [00:15:31] Adam:  
-get like a 25 second shot of his face melting while he moans. It's horrific.
+Get like a 25 second shot of his face melting while he moans. It's horrific.
 
 [00:15:38] Joey:  
 This is right before the giant member comes out of the door. And.

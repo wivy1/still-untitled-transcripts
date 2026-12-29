@@ -83,7 +83,7 @@ That's awesome.
 Yeah,
 
 [00:03:11] Norm:  
-it's also one of the things I'm sure that if you just started, you wearing it last week. But as you're going to wear these this over coming weeks, you're going to have efficiencies that you want married to it, and it might be something that we get people to make their own.
+It's also one of the things I'm sure that if you just started, you wearing it last week. But as you're going to wear these this over coming weeks, you're going to have efficiencies that you want married to it, and it might be something that we get people to make their own.
 
 [00:03:27] Adam:  
 Well, and I've got this. It's funny that you say that because I've been doing so much specific, precise machining recently that I am. I came to a new conclusion about a tool I've been using for 30 years, and I'm about to do a. I'm right after this. I'm going to shoot a tooltip about it because I've been using this specific tool for 30 years, and just last week I was like, you know what? I need a different version of this tool, and it surprised me, but it's also a really good inflection point for talking about tool usage. Because even if you consider yourself a " quote unquote" expert in some specific tool, there may be some new thing you try with it where you need a modification to it that you didn't expect, and a new point of view can show up at any given moment. And I kind of like being awake to that.
@@ -491,10 +491,10 @@ I
 Yeah,
 
 [00:20:18] Adam:  
-still wrapping my head around how
+Still wrapping my head around how
 
 [00:20:20] Will:  
-it's not just that it's a woman whose only connection to the story is that she showed some kindness to the murderer.
+It's not just that it's a woman whose only connection to the story is that she showed some kindness to the murderer.
 
 [00:20:28] Adam:  
 Yeah,
@@ -533,7 +533,7 @@ So,
 I mean,
 
 [00:20:54] Adam:  
-so unfathomable to me.
+So unfathomable to me.
 
 [00:20:56] Will:  
 More than like the story of the murderer. It's I mean it's this is a it's funny. It's a racially tinged story that's tinged the other way than we usually see racially tinged stories presented today.
@@ -557,7 +557,7 @@ Why he did do it? We don't. We don't.
 You know
 
 [00:21:41] Karen (Adam's mother):  
-what really happened?
+What really happened?
 
 [00:21:42] Will:  
 The pres the what when there's guns in a situation, then gun violence is much more likely to happen. That seemed like the what happened to me.
@@ -584,7 +584,7 @@ I what by the end of the film, I found myself wondering. Look, if I was friends 
 I was going to say, yeah,
 
 [00:23:26] Adam:  
-it fits his mold of exploration. I think really well. His sort of central thesis about his films is that human beings are essentially perverted, and like that's a kind of central feature of us. Like we're all perverts to a certain extent, and there's a way in which that grids beautifully right into this film. Right, it feels a little like. Plus the fact that, by the way, we haven't even gotten to the cinematography is super beautiful, really, really gorgeous. When she, when, when Rosalind Russell goes in to meet the murderer in his Cage in the Hall of Justice. It's like a cage in a room with a stark shadow on it. It's all very gorgeously lit.
+It fits his mold of exploration. I think really well. His sort of central thesis about his films is that human beings are essentially perverted, and like that's a kind of central feature of us. Like we're all perverts to a certain extent, and there's a way in which that grids beautifully right into this film. Right, it feels a little like. Plus the fact that, by the way, we haven't even gotten to the cinematography is super beautiful, really, really gorgeous. When she, when, when Rosalind Russell goes in to meet the murderer in his Cage in the Hall of Justice. It's like a cage in a room with a stark shadow on it. It's all very gorgeously lit.
 
 [00:24:08] Will:  
 It's it the Hannibal Lecter intro in Silence of the Lambs, where Jodie Foster goes in to see him in the glass cage, is is 100% has to be had to be in the mind.
@@ -821,7 +821,7 @@ Let me tell you one to watch, and I don't know if we do a spoiler cast about thi
 No,
 
 [00:38:19] Will:  
-no.
+No.
 
 [00:38:20] Adam:  
 It's it is both scary and sexy in a way that will surprise you.

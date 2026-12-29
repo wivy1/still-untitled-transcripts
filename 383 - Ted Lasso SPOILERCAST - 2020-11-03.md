@@ -59,7 +59,7 @@ Kind of, if I may, like Sports Night. There is and specifically, it's mix of mov
 Yeah, I don't think the show does itself any favors with the advertising because the conceit of it, which it's all out there, is that an American football coach, college football coach, played by Jason Sudeikis. Is imported over goes the UK and then coaches a Premier League football team a club football club. I'm getting all the terminology wrong because I think that's one of the hard sells of the show because we don't in the states we don't follow soccer we don't follow football
 
 [00:03:11] Adam:  
-we don't.
+We don't.
 
 [00:03:11] Norm:  
 So like the fish out of water story is something that like was the only hook that people could get right. What does it feel like for a stupid American to be in the UK out of water coaching a sport he has no experience in and
@@ -68,7 +68,7 @@ So like the fish out of water story is something that like was the only hook tha
 Which doesn't sound great. Like on paper, I was like, I don't want to see that. But
 
 [00:03:28] Norm:  
-yeah, exactly.
+Yeah, exactly.
 
 [00:03:29] Adam:  
 Basically, there's a few times during the show in which characters in the show make fun of Ted Lasso, and the way they make fun of Ted Lasso is kind of the marketing campaign of the show. Hey, I'm Ted Lasso. I'm here to mix it up. Like that fish out of water is the least interesting aspect of the show. It turns out. But it's a hard show to market. You could imagine how what are you going to say? Watch this show; it'll make you feel better about the world.
@@ -236,7 +236,7 @@ Yeah, I think he's one of the first to actually. He's the most of the kind of th
 And I think
 
 [00:17:07] Unknown speaker (Norm or Joey):  
-a character.
+A character.
 
 [00:17:09] Adam:  
 I know Keeley man Keeley
@@ -272,7 +272,7 @@ Yeah, and meets resistance in the same way Ted meets resistance. Like her relati
 I'm cute as a button,
 
 [00:19:58] Norm:  
-cute as a button, and yeah, I can rhyme. It's yeah.
+Cute as a button, and yeah, I can rhyme. It's yeah.
 
 [00:20:02] Adam:  
 There's a great conversation between Rebecca and Keeley when they're chatting about fame and the press, because Keeley is moderately famous for being almost famous, that type of character. You say later on in the series she shows up on everyone's hotel TV introducing them all to Liverpool. I thought was a great. That's exactly how that would go. But she and Rebecca are chatting, and Rebecca says, " Oh, the press. There's such vultures. I mean, they you know they probably take a shot of you sunbathing on a boat in Majorca." And Keeley goes, " That's a weirdly specific example. Oh my God, there's a shot of you naked on a boat in Majorca." You wouldn't have told me unless you wanted someone to see it. Come on, let's see it. And Rebecca immediately turns around her laptop and shows us the photo. Like Keeley looks into her soul, identifies the whole thing, and they bond at that second, and it's beautiful.
@@ -482,7 +482,7 @@ Yeah, soccer football fans apparently love the show as well.
 Do they? Oh, I'm so glad to hear that.
 
 [00:37:14] Norm:  
-because it's putting their sport, which normally doesn't get a lot of American attention, screen attention, into and giving, and they even dissect it. Like the AFC Richmond team is not a real team, but like they are like graphics that are flash where they can analyze. Oh, which team to actually take the place of in the real Premier League? And yeah, you know, it did its job in terms of making me more curious about the structure of that sport and how different it is from how you know football is done here.
+Because it's putting their sport, which normally doesn't get a lot of American attention, screen attention, into and giving, and they even dissect it. Like the AFC Richmond team is not a real team, but like they are like graphics that are flash where they can analyze. Oh, which team to actually take the place of in the real Premier League? And yeah, you know, it did its job in terms of making me more curious about the structure of that sport and how different it is from how you know football is done here.
 
 [00:37:44] Adam:  
 Absolutely. Yeah, I. It's hard to overestimate how good it feels to watch a show that's just about watching good people get better. At this moment in time, it feels like exactly the right succor. And yeah, my my wife and I finished about 1 a.m. on that on Friday. Five hours of binging, and we started right up again on Sunday.

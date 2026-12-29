@@ -104,7 +104,7 @@ So I'm able to load those dice because I've got 30 years of building experience,
 Yeah,
 
 [00:05:24] Adam:  
-wrap it up all together.
+Wrap it up all together.
 
 [00:05:25] Norm:  
 And I also feel like part of the lockdown was it was almost like a reset for everyone. I don't know if it was like a permission for people to because people were more lax in terms of at least initially deadlines and being patient about you know where everyone was, in which we all are. But I enjoyed that aspect of it for sure. That it felt like okay, if everyone's at home, everyone's working in there. There's no travel for sure. It was freeing in some way.
@@ -119,7 +119,7 @@ Yeah.
 Which is -
 
 [00:06:03] Adam:  
-you always feel like you're stealing that time away from things.
+You always feel like you're stealing that time away from things.
 
 [00:06:06] Simone:  
 Yeah, and it's like because I always I've always felt really guilty like putting a lot of time into building things that I don't have an end goal for, or yeah, like not making doing things efficiently enough. But the fallacy about that, or the thing that really doesn't make sense about that, is that I don't feel guilty for like scrolling on Twitter, and that I have to justify that. Like nobody's going to ask me like Why are you spending time scrolling on Twitter? But if I spend time building a teeth wall, I mean, now I'm at a stage where people don't really question it because they're like, Oh, Simone does what Simone does. But before I always had to have a reason to do it, and I feel like you shouldn't need a reason to create things, unless the things are really evil.
@@ -215,7 +215,7 @@ I mean, my family. I have a six-month nephew that I haven't gotten to meet. Yeah
 Honestly, I'm so introverted. I'm. I think I had this conversation with someone I knew. Like yes, we make videos and we put ourselves out there, but the most uncomfortable I am is actually in person at conventions, at events, and so I've been relishing some you know at home time and forced at home time with the kids. So that's a
 
 [00:21:55] Adam:  
-you've been getting a lot done in the house. You've been getting you've been really really doing some cool shit.
+You've been getting a lot done in the house. You've been getting you've been really really doing some cool shit.
 
 [00:21:59] Norm:  
 Lots of rearranging the office nonstop and putting together IKEA furniture. Who knew IKEA can ship you as much as you want to order for $50, which is insane. Yeah, I've had like 1,000 pounds of furniture and boxes come in, cardboard, MDF, and all for $50.

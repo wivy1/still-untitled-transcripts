@@ -266,7 +266,7 @@ Westworld, which, by the way, has the first computer generated imagery of any fi
 Which is a pixelation of what the gunslinger sees. It's the blurring his view. The Terminator view is the first digitalization on screen, and so Futureworld had to one up that by having a polygonal representation, a digitalization of a human in Peter Fonda's visage, and so and then of course Star Trek Two had the first digital, all digital environment in
 
 [00:07:37] Will:  
-that. That was the Genesis Planet thing, right?
+That. That was the Genesis Planet thing, right?
 
 [00:07:39] Adam:  
 The Genesis Planet, right? And then there was the first generated character. Is
@@ -284,7 +284,7 @@ We've all seen the same ILM documentaries.
 Wow! Wow! Hold on, you missed the John Knoll animation in Star Wars. The you know, the little. The this is the Death Star the zoom in like the dot representation was CG,
 
 [00:08:05] Adam:  
-right right oh
+Right right oh
 
 [00:08:06] Norm:  
 Yeah. Um,
@@ -308,7 +308,7 @@ I heard about that the bartender right
 On Tatooine and like the thing that I didn't even realize is that's the bar in Tatooine that Luke goes to and the droid is a bartender and remember the bartender. In episode four, says we don't take
 
 [00:09:05] Will:  
-no droids.
+No droids.
 
 [00:09:06] Norm:  
 No droids here. None of their kind here. And yet, years later, and after you know the fall of the Empire, the droids run. And maybe in their head, [the bar / can't own the bar / own the bar?] Yeah. But the John Knoll story is they did a whole roundtable, and John Knoll talking about cameos and visual effects, and I didn't know this, but when they did the special edition remasters, yeah, the X-wing scene one of the big hero shots that they remastered was the squadron of X-wings descending on the Death Star
@@ -872,7 +872,7 @@ And it and I don't think you even get it on Amazon. TAP sells it.
 You can. But
 
 [00:27:32] Norm:  
-a little bit goes so far.
+A little bit goes so far.
 
 [00:27:34] Adam:  
 Yeah. Yeah.

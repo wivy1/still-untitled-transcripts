@@ -50,7 +50,7 @@ It is. It is so beautiful, Jen. For those who aren't watching the video, it look
 Oh man. Well, I mean, I started like any project with a ton of research. So I was like looking for, and there's luckily there's lots of images of her. There's all these fantastic political cartoons of like a person and then another person sized tower of hair on top of it. So there's just great reference images. And then real there's lots of Halloween wigs of this and figuring out what's the best hybrid of different styles. To create something that that reads as Marie Antoinette, but that has its own style and works in EVA foam and, uh, yeah, so
 
 [00:03:12] Adam:  
-and it's also wearable without ruining your neck.
+And it's also wearable without ruining your neck.
 
 [00:03:14] Jen:  
 Yeah, yes, that that too. You'll see in the video. It's it's I don't know. It's quite challenging. Luckily, I'm not going to any dance parties this year wearing this. So
@@ -83,7 +83,7 @@ Yeah, I started off huge, like ridiculous, enormous, and I took some pictures, w
 You mentioned political - or political cartoons, and it really immediately evokes like just like the hand drawn like line drawings because of you know the way the curls are and you I think you talked about the balance as a fabricator and as a sculptor of something that can go way toward realism like people we know work in foam can make things look like other materials really try to hide the fact that it's foam but it's like it you going for the style leans into its materials and it's cartoonish
 
 [00:06:33] Jen:  
-yeah I think I felt like instead of trying to mimic hair and like individual strands I was like I'm gonna do a more gestural more kind of cartoony thing and it's funny because in person like I can see there's all this texture where I sand it in but it doesn't read as much on camera so I actually like seeing it now and seeing the footage I'm like ah it needs more paint it needs more detail because it's not it doesn't have the texture and the dimension that it does in person it reads differently in Video,
+Yeah I think I felt like instead of trying to mimic hair and like individual strands I was like I'm gonna do a more gestural more kind of cartoony thing and it's funny because in person like I can see there's all this texture where I sand it in but it doesn't read as much on camera so I actually like seeing it now and seeing the footage I'm like ah it needs more paint it needs more detail because it's not it doesn't have the texture and the dimension that it does in person it reads differently in Video,
 
 [00:07:05] Adam:  
 Yeah, you need to go way farther for camera than you need to go in person. It's fascinating, isn't it?

@@ -314,7 +314,7 @@ Yeah,
 But it kind of self organizes. It's really a neat process. And as opposed to a normal conference, it goes from like nine o'clock in the morning until five o'clock, and then you go home and go to a bar or something, Yeah, hang out with people that you met that day. This one starts at like 10 and goes until six o'clock in the morning. Sometimes,
 
 [00:10:31] Adam:  
-oh wow!
+Oh wow!
 
 [00:10:32] Will:  
 Like people stay up late at in the wee hours. People are playing like werewolf and making music and working on Lego and singing karaoke and all sorts of stuff. It's a, it's. I find it always interesting to get a big, giant group of interesting people together and let them chat.

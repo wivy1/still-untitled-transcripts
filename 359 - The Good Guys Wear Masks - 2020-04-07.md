@@ -41,7 +41,7 @@ Yeah.
 A three pipe cleaners are twisted together to make the nose bridge, and actually having tried like about 15 different things in my shop for the nose bridge, pipe cleaners are it, man, they are
 
 [00:01:52] Norm:  
-that's awesome,
+That's awesome,
 
 [00:01:53] Adam:  
 beautiful, and I just finished three, four of them for my wife, my mom, my son, and myself, and I'm I've been wearing it for the last hour. It feels pretty comfortable. I mean, it's hot boxing in here, and when you have a pollen bloom and a runny nose, a mask is literally a Dantean level of hell.
@@ -74,10 +74,10 @@ Yeah,
 And you're also talking about
 
 [00:04:47] Adam:  
-go ahead
+Go ahead
 
 [00:04:48] Norm:  
-the resistance not only to wearing the mask once you have it and comfort is such a big part of that, but kind of the impetus to make the mask because you can get crippled by all the different designs out there, all the different reading materials, and sometimes you just got to go and make one and like to give that recommendation, say a pillowcase, which everyone has. Like we were crippled this weekend trying to figure out are we what type of fabric to use and what was going to be the most effective. But it's not about that right now. It's about just doing it and making it. And yeah, if you want to make one later, make it like you like. We were stuck with the elastic. We didn't have you know
+The resistance not only to wearing the mask once you have it and comfort is such a big part of that, but kind of the impetus to make the mask because you can get crippled by all the different designs out there, all the different reading materials, and sometimes you just got to go and make one and like to give that recommendation, say a pillowcase, which everyone has. Like we were crippled this weekend trying to figure out are we what type of fabric to use and what was going to be the most effective. But it's not about that right now. It's about just doing it and making it. And yeah, if you want to make one later, make it like you like. We were stuck with the elastic. We didn't have you know
 
 [00:05:24] Adam:  
 Yeah
@@ -146,7 +146,7 @@ It's I'm able to not count if I don't want to. It doesn't stress me out to think
 Yeah,
 
 [00:08:21] Adam:  
-everything redounds to the base level, the baseline of stress that is just competing for attention with every last detail of my life.
+Everything redounds to the base level, the baseline of stress that is just competing for attention with every last detail of my life.
 
 [00:08:32] Will:  
 The yeah. So Gina and I instituted really early on, before we even quarantined, I think a no talking about this after nine o'clock at night rule, just so that we can sleep without medical assistance.
@@ -161,7 +161,7 @@ It's, but that's been challenging because we don't. We have a seven-year-old in 
 Right, by increasing your stress level, lowering your immune system, and increasing the stress within your household. Of course, yeah,
 
 [00:09:43] Will:  
-yeah, yeah. So, so I'm not paying attention to what's going on in the outside world. I don't know that that's the right solution for everybody, but it's definitely helped my mental state. I'm sleeping better. I'm talking to family more. I'm talking to friends more. Reaching out to the people that matter and paying attention to the things that I can help with, and not worrying about the tangerine asshole.
+Yeah, yeah. So, so I'm not paying attention to what's going on in the outside world. I don't know that that's the right solution for everybody, but it's definitely helped my mental state. I'm sleeping better. I'm talking to family more. I'm talking to friends more. Reaching out to the people that matter and paying attention to the things that I can help with, and not worrying about the tangerine asshole.
 
 [00:10:05] Norm:  
 I've heard from a lot of friends I haven't heard from in a long time. I've reached out to a lot of people I haven't reached out to in a long time, which is great, and that's the plus side of it. But on the flip side, and Jeremy and Kishore, now we're talking about this when we check in with each other, it's the very basic " How are you guys doing?" You know, that rhetorical question now has this big elephant behind it, and it's even something as simple as that as " How are you guys doing? How are you doing?" Is is it something that feels okay to ask anymore?
@@ -170,7 +170,7 @@ I've heard from a lot of friends I haven't heard from in a long time. I've reach
 See, I disagree. I think it's well, okay. I totally understand that. I just would like to say. Given how much this is affecting me and my house, the people that I live with, and what I'm witnessing, I think it's really important to talk openly about about how the about the pathways of stress and what it's doing. Because when you don't normalize it, you can feel super alone in it at the moment that it's really affecting you. You know,
 
 [00:11:12] Will:  
-and on top of that, like you have to be able to find happiness and joy even in otherwise awful times, right? Like if you're just sitting here and bemoaning the fate of if, like there's nothing wrong with feeling everything, but there's also nothing wrong with when you're when your kid or your dog or you watch a movie and you're just like, holy shit, what an incredible movie! It's okay to be happy about that, even as the world burns around you. Because the thing that most of us are doing and that we should need to be doing is to stay at home and don't go out and don't expose ourselves to other people and don't expose other people to us and you know help where you can but it's okay to be happy it's okay to have a moment of happiness
+And on top of that, like you have to be able to find happiness and joy even in otherwise awful times, right? Like if you're just sitting here and bemoaning the fate of if, like there's nothing wrong with feeling everything, but there's also nothing wrong with when you're when your kid or your dog or you watch a movie and you're just like, holy shit, what an incredible movie! It's okay to be happy about that, even as the world burns around you. Because the thing that most of us are doing and that we should need to be doing is to stay at home and don't go out and don't expose ourselves to other people and don't expose other people to us and you know help where you can but it's okay to be happy it's okay to have a moment of happiness
 
 [00:12:00] Adam:  
 I will tell you we found a real happy place this on Friday I think I just spooled up season one episode one of 30 Rock
@@ -362,10 +362,10 @@ My mom helped a lot, but go ahead.
 But in terms of like a lot of it, you did yourself doing things by yourself when you're in a shared space is super helpful. Like,
 
 [00:24:01] Adam:  
-yeah,
+Yeah,
 
 [00:24:01] Norm:  
-the fact that all three of us are fortunate enough to again to be surrounded by loved ones with family that's great, and we are sharing this experience together, which is very helpful mentally. But just because we're sharing this experience doesn't mean we have to share every single part of our day. And the thing that helped us over the weekend was one day letting you know Danica sleep in, another day I got to sleep in, and then having time where at the end of the day when the baby gets goes to sleep, we can do separate things and still feel like We can, you know, have our thoughts to ourselves.
+The fact that all three of us are fortunate enough to again to be surrounded by loved ones with family that's great, and we are sharing this experience together, which is very helpful mentally. But just because we're sharing this experience doesn't mean we have to share every single part of our day. And the thing that helped us over the weekend was one day letting you know Danica sleep in, another day I got to sleep in, and then having time where at the end of the day when the baby gets goes to sleep, we can do separate things and still feel like We can, you know, have our thoughts to ourselves.
 
 [00:24:33] Will:  
 That balance, really. We're doing headphone time, which helps a lot. Like, if somebody has AirPods in, then you just leave them alone, and like all the way. My daughter is like, " Hey, I have my headphones on. I'm just, I don't want to talk to anybody right now," which is funny.

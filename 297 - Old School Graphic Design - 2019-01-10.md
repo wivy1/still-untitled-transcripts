@@ -377,7 +377,7 @@ And
 So I have documents on Quark that are so old Quark won't open them unless I buy legacy versions of Quark
 
 [00:11:08] Norm:  
-that was a business model. Yeah. Update every year, buy the software.
+That was a business model. Yeah. Update every year, buy the software.
 
 [00:11:11] Adam:  
 Oh my God, it's killing me. I have this all this old stuff that I have can't even look at.

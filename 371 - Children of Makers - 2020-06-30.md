@@ -290,7 +290,7 @@ Also, those friends of yours whose kids seem to be really excelling and why isn'
 Like, well.
 
 [00:16:31] Adam:  
-that that they're going through all the same weird versions of crap that you are trying to bring that kid in. You know.
+That that they're going through all the same weird versions of crap that you are trying to bring that kid in. You know.
 
 [00:16:40] Will:  
 The thing that's really really hard and dangerous is the competition. Like the most Anil Dash posted on Twitter when I, my daughter was very young that like, that, that one of his warning signs for a toxic parenting community is when you have certain labels applied to your kids, and when they're talking about how their kids are better than other people's kids.
@@ -323,7 +323,7 @@ I mean.
 the benefit of having the parents participating with the classrooms is that they know, like you, like Gina and I know where our daughter stacks up in relation to the other kids and all the different things that are important. And the teachers are making it abundantly clear that the things we need to be focused on at age seven, which is how old my daughter is now, are things like basic reading proficiency and basic math proficiency. And those are pretty binary; they're not like you like if you are reading at a fifth grade level in first grade, that's terrific, but like it isn't. It isn't going to change the outcome three years from now in a meaningful way,
 
 [00:18:59] Unknown speaker (Norm or Will):  
-right?
+Right?
 
 [00:18:59] Adam:  
 Right? Right?
@@ -332,7 +332,7 @@ Right? Right?
 Which is the thing that did not happen when I was a kid for sure. It's like if you were in the, reading at a higher proficiency level at an earlier age, then you got bumped up into different classes, and you had an hour with a special teacher every week, and like it, there was not a lot of positive outcome from that. Aside from the fact that I got to spend way more time with computers than most of the kids in my class did,
 
 [00:19:20] Norm:  
-at 18 or 19 months old, right now, which is what Avery is at right now, he's still he's starting to become more responsive, and you can tell that this is the stage where he's becoming less of a amorphous blob and something emergence of a personality. And there's almost this rush. I don't know if you guys felt it, but I can't wait to see the person that
+At 18 or 19 months old, right now, which is what Avery is at right now, he's still he's starting to become more responsive, and you can tell that this is the stage where he's becoming less of a amorphous blob and something emergence of a personality. And there's almost this rush. I don't know if you guys felt it, but I can't wait to see the person that
 
 [00:19:43] Will:  
 Oh yeah
@@ -359,19 +359,19 @@ And yet, there are aspects of thing one and thing two that I can see now that we
 Yeah, yeah. Yeah. Well,
 
 [00:20:35] Norm:  
-all the clothes still work.
+All the clothes still work.
 
 [00:20:36] Will:  
 Yeah. And also, like you can have you're starting to be able to have it won't be long before you're able to have conversations, and he'll start asking questions and things like that. And it's really really compelling. One of the things you told me early on, I think Adam was that they understand you. Well before you think they'll understand you, and to talk like even if they're not particularly verbal at at 12 or 18 months or whatever, to talk to them like they're human beings and not you know not just parrot noises back to them and stuff like that and like we already were doing that but once you start once I started talking to our daughter and like it it was really clear that she knew what was going on at a level that I had no idea
 
 [00:21:22] Adam:  
-yeah
+Yeah
 
 [00:21:22] Will:  
 That we that that I I I didn't I would never have guessed before having kids
 
 [00:21:28] Adam:  
-so I'll tell you a funny story about the maker dad thing so I, years ago I was on the cover of Wired magazine for an issue that was about maker parenting
+So I'll tell you a funny story about the maker dad thing so I, years ago I was on the cover of Wired magazine for an issue that was about maker parenting
 
 [00:21:38] Will:  
 Yeah

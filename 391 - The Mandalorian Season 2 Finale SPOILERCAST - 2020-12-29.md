@@ -35,7 +35,7 @@ The Marvelization.
 Yes, the MCU-ing of the Star Wars universe. We're talking about all of that and more today, and this should be about a week and a half after the season closed. So spoilers within, but we think it's fair. There's been enough time to talk about it, and certainly as we're recording this it's only been a couple of days for us. So new announcements may be happening. So forgive us if we omit anything that gets announced in the meantime because news is coming fast and heavy. But first, a recap. I guess we should do of not only this episode but the season. As we start the episode, it's chapter 16 called " The Rescue,"
 
 [00:01:15] Adam:  
-which is which I'm so happy for that name. Just like screw anything subtle, just bang the rescue.
+Which is which I'm so happy for that name. Just like screw anything subtle, just bang the rescue.
 
 [00:01:23] Norm:  
 And that's the it's the whole sequence, right? Like they start right into a chase. You have a Lambda shuttle right from Return of the Jedi. You have the Imperial ex Imperial Doctor on there. They're being attacked. You have Boba Fett Slave One, right,
@@ -44,7 +44,7 @@ And that's the it's the whole sequence, right? Like they start right into a chas
 Yeah.
 
 [00:01:42] Norm:  
-with Mando and Fennec on there, and they go and capture the Doctor.
+With Mando and Fennec on there, and they go and capture the Doctor.
 
 [00:01:49] Joey:  
 Wait did we miss did we have episode chapter 15 on our last?
@@ -140,7 +140,7 @@ I also really liked the conversation between Burr and Mando in the truck cab bec
 Yeah.
 
 [00:06:06] Adam:  
-but he's asking personal questions, and you can feel Mando. Hey, step. You that push pull when you've seen him fighting actual things this whole time is really nifty to have the social dynamics of a conversation also feel like a fight in a way.
+But he's asking personal questions, and you can feel Mando. Hey, step. You that push pull when you've seen him fighting actual things this whole time is really nifty to have the social dynamics of a conversation also feel like a fight in a way.
 
 [00:06:23] Norm:  
 I mean, we think about and to sort of reference MCU again, some of the best stuff is when there's two people in the car. You know, when it's Captain America and Black Widow driving to the military base. That's when they can have those quiet moments, and that's when it feels very comic booky of just the dialogue. Bubbles like this that felt very much like that here, and that's why Bill Burr I think is great casting for this because it very much is his persona and pushing buttons and knowing that he's pushing buttons in the real world too.
@@ -206,7 +206,7 @@ Yeah. Yeah.
 Yeah. He has this thing that some Aussies do is that his basic American accent almost feels Southern. It feels, or in some of his delivery, there's a drawl,
 
 [00:09:58] Joey:  
-a little bit of drawl, yeah.
+A little bit of drawl, yeah.
 
 [00:09:59] Adam:  
 And I felt that in this Imperial officer, and I didn't know if that was on purpose or not, but I thought it was a neat choice because that guy was creepy. Yeah, I really liked him.
@@ -293,7 +293,7 @@ Throw them into a table.
 Physicality. Yep. Throw them to break the table, and then they both flamethrower at the same time. Flame stopping flame,
 
 [00:14:24] Adam:  
-which I think, although we never tested on the show, I think that would actually work if they're tuned correctly.
+Which I think, although we never tested on the show, I think that would actually work if they're tuned correctly.
 
 [00:14:30] Joey:  
 Huh?
@@ -431,7 +431,7 @@ I was imagining people on set going, " Get me another panel for this hallway. We
 Reverse, reverse, reverse,
 
 [00:20:27] Adam:  
-right, exactly.
+Right, exactly.
 
 [00:20:29] Norm:  
 The rest of the assault with the four other members of the crew so badass, and not just because all four of them were were women, but also this unique fighting styles they had developed through the two seasons of the show we've seen all came to bear. Right, Fennec with the sniper. You had Cara Dune with the heavy heavy weapon. Like their personalities were were right there as they mowed down those stormtroopers.
@@ -479,16 +479,16 @@ Oh wait, how so?
 Him being so ready to like him him coming up there with Bo and with the crew. Having this arrangement of you know we're gonna get him and him immediately saying like I don't care like do whatever you want you can leave just give me the kid
 
 [00:23:18] Norm:  
-but I think it would have been technically a betrayal but it speaks to his bond with Grogu like
+But I think it would have been technically a betrayal but it speaks to his bond with Grogu like
 
 [00:23:23] Joey:  
 And he did
 
 [00:23:24] Norm:  
-his priority
+His priority
 
 [00:23:25] Joey:  
-like earlier in the episode he did I think explicitly say like my only priority is this kid
+Like earlier in the episode he did I think explicitly say like my only priority is this kid
 
 [00:23:32] Norm:  
 Yeah

@@ -35,7 +35,7 @@ And it's not even like it's allocated as that day. I think it's just my brain is
 Yeah,
 
 [00:00:30] Norm:  
-a certain part of the stack. Yeah,
+A certain part of the stack. Yeah,
 
 [00:00:33] Will:  
 You alphabetize them going in the closet, so you take them out in a specific order. This is the C day. It's a good T-shirt.
@@ -179,13 +179,13 @@ Side eye protection. That's the tough part.
 Yeah, you got side eye. Side eye is is a is very dangerous. You got to. Protect against that. So
 
 [00:06:48] Adam:  
-it's totally true. And the fact is, is that I, I, I have face shields, but somehow my I and I ordered them on Amazon this morning. My goggles, and I really love the. My favorite goggles are the Dewalt's because they fit around my glasses, but they actually provide a soft, complete covering around my eye sockets. I really dig that. In fact, the ophthalmologist this morning, Dr. Wang, was saying that she wants to promote protesters wearing goggles at the protests, and the mask wearing has been very extensive and terrific.
+It's totally true. And the fact is, is that I, I, I have face shields, but somehow my I and I ordered them on Amazon this morning. My goggles, and I really love the. My favorite goggles are the Dewalt's because they fit around my glasses, but they actually provide a soft, complete covering around my eye sockets. I really dig that. In fact, the ophthalmologist this morning, Dr. Wang, was saying that she wants to promote protesters wearing goggles at the protests, and the mask wearing has been very extensive and terrific.
 
 [00:07:25] Will:  
 Yeah. Um,
 
 [00:07:26] Adam:  
-but she also points out that if you really want to be safe, you should be wearing the goggles as well.
+But she also points out that if you really want to be safe, you should be wearing the goggles as well.
 
 [00:07:30] Will:  
 A literal pair of $5 goggles. There's a couple of reporters that got hit in the face. One of one in Minneapolis who is looks like she's going to lose her eye and has a mortgage worth of medical bills to pay. Ah. And like a pair of $5 goggles would have protected her in that situation, which it doesn't help now, but. Yeah,

@@ -98,7 +98,7 @@ The hustle of the city is, I have to imagine is is is the first casualty of this
 One could only hope? Well, I just wish that everyone would wear masks. This is the thing, is and this is I don't want to like I have an opinion about the specific types of people I think aren't wearing masks, and I won't voice it because it's just my own dumb like bias. But I want to say if you're listening to this and you're not wearing a mask, you're being kind of a jerk. Like,
 
 [00:05:49] Will:  
-yeah,
+Yeah,
 
 [00:05:49] Adam:  
 we can kill this if all of us wear masks, even if we're moving around the world, and that's incumbent on all of us to do that. Sorry.
@@ -359,7 +359,7 @@ And that was
 Wow
 
 [00:22:39] Norm:  
-what top of his mind, and that tells you everything we know about like he's one of us.
+What top of his mind, and that tells you everything we know about like he's one of us.
 
 [00:22:44] Will:  
 That's yeah. I have been watching, so I found a list someplace, and I'll dig it up and send you the link if you want to share it, Norm. But it's like the here are the 20 or 50 or something Clone Wars episodes you should watch because there's a lot of Clone Wars. I powered through Rebels really fast, which was Like I was blown away by Rebels. Like it is an astounding animated series. The stuff that I've seen of the Clone Wars, it's like it's all over the place, and there's so much of it. It's hard for me to watch six or seven seasons or whatever. But what this list has pushed me to has been so much fun and so good. And it's the things that I liked about Star Wars when I was a kid. It's the things I still like about Star Wars as an adult. And it's just really really delightful and really well done. And it's on Disney Plus, so I've been.

@@ -11,7 +11,7 @@ Welcome to the Adam Savage Project. I'm Adam,
 And I'm Norm,
 
 [00:00:04] Adam:  
-and our special guest today is Mike Birbiglia. We're going to visit him in his virtual studio in Providence, Rhode Island.
+And our special guest today is Mike Birbiglia. We're going to visit him in his virtual studio in Providence, Rhode Island.
 
 [00:00:14] Mike Birbiglia:  
 So, Adam, can I start by saying, first of all, thank you for having me on. Second of all, we are in something that I think we would like to think that we'd be making Adam Savage proud with what we have done to a straight-ahead office. Because this is me moving to camera two, right here, and this is my bulletin board with all of my jokes. You see, that's Boston Toddlers, and I'm in the I'm the future. So Boston Toddlers, for example, is like something very straightforward. Like I I the other day, my daughter is five. The other day, I I said to her, " Mom's going to put you to bed tonight," and she said, " She's not your mom. She's my mom." And I said, " That's what my therapist keeps telling me." Because all toddlers have a Boston accent, they're like, " I'm tired," and Boston toddlers are like, " I'm wicked tired." So that's Boston toddlers right there. So this is the board of jokes, right? And then I go to camera one over here. These are all iPhones, by the way. And camera one is where I monologue. I tell stories, top a show, and then I walk to camera two, which I just showed you, which is this, which is the joke board. I go to camera three, which is the slow round where I talk to virtual volunteers from around the world. On New Year's Eve, we're doing 4:30 p.m. and 6:30 p.m. to accommodate all of these European time zones and international time zones. We're going to try and get volunteers from Berlin and Paris and really all over the world and try to do multiple countdowns internationally. Someone's knocking. Someone's knocking at the door, which actually has never happened before, because this is not a this isn't a soundstage. It's just our office in Providence. We've had an office in our production company has had an office in Brooklyn, where I live, and Providence, where my brother Joe lives, for many many years. And now we've because this has more space and everything. We're here in this Providence office. So Adam, do you have any notes for our setup?
@@ -188,7 +188,7 @@ Because it's the only thing you can do alone in a room. Without an audience,
 Right.
 
 [00:12:13] Mike Birbiglia:  
-and so so. Typically, I'm harvesting to create, like Thank God for Jokes or The New One or My Girlfriend's Boyfriend. It usually takes me harvesting about five or six hours of stand-up comedy material and stories, and then it whittles down to a 90-minute show. In this instance, now because we're all indoors, it's probably going to be more like eight or nine hours. Wow! Like just more because it's like because what am I going to fill my day with? I'm not going to go to the Comedy Cellar. I'm not going to go to Go Bananas in Cincinnati. Like I can't. I can't. No one can.
+And so so. Typically, I'm harvesting to create, like Thank God for Jokes or The New One or My Girlfriend's Boyfriend. It usually takes me harvesting about five or six hours of stand-up comedy material and stories, and then it whittles down to a 90-minute show. In this instance, now because we're all indoors, it's probably going to be more like eight or nine hours. Wow! Like just more because it's like because what am I going to fill my day with? I'm not going to go to the Comedy Cellar. I'm not going to go to Go Bananas in Cincinnati. Like I can't. I can't. No one can.
 
 [00:12:51] Adam:  
 Yeah, yeah. Can we talk about the new book? Because I read.
@@ -269,7 +269,7 @@ Theater, it's so immediate. It's almost shocking, right? Like because you're in 
 Yes, I think that's 100% true because yeah, there's no trickery that your brain can even imagine, basically. Yeah. And so I immediately thought of that, and I go, " Well, what if the toys just just appeared? What what if they just appeared? You know?" And so we, I mentioned this to Seth, and he goes, " That's great. We brought it to our set designer, Beowulf Boritt, and he goes, 'Oh, well, you can rig that really easily. What you do is you put all the toys into these." Essentially, bags in the fly space above the theater, above the stage, and essentially it was like, How, how, just go to camera four, and I'll just like explain this to you up here. So it's like, if this is the front of the stage, it's like bag of toys, and this is all underneath me. It's like six. I'll go back to four, but go back to three. But it's like essentially six bags of toys, all the way to the back. And Beowulf did this really, yeah. Beowulf did this really smart thing, which is he had the ones that are upstage, farthest away from me, are like the car seats, and the ones that are like could kill you, literally, like if they hit you in the head, could kill you. So So I go and then the next morning my daughter was born, and then it's like and someone, and it's literally someone on Broadway. It's like someone on the side of the stage pulling a rope,
 
 [00:26:13] Adam:  
-yeah,
+Yeah,
 
 [00:26:13] Mike Birbiglia:  
 And all the bags go, and it's like, boom, and the audience all every night on Broadway, 1,000 people go, and it was so fun knowing that secret every night that that's what they were going to experience.
@@ -389,7 +389,7 @@ That's so funny.
 We have thousands of cobbler
 
 [00:32:52] Norm:  
-problem.
+Problem.
 
 [00:32:54] Mike Birbiglia:  
 That's absurd. That's ridiculous. So yeah, so I'm so I'm signing all these, shipping them out because we do. I think they're sold out for the Christmas and New Year's virtuals, but we do book bundles with tickets to the virtual show. And then the other thing that I'm doing right now is, since two things. One is when the pandemic started, I did this virtual Instagram live thing called Tip Your Waitstaff to raise money for comedy club restaurant waitstaffs across the country who were out of work. We with tipyourwaitstaff.com, we directed people to GoFundmes that raised about $750,000. It was great. It felt great, and it supported these small you know, the people at small clubs who are the restaurant workers. And then that pivoted into this thing, my podcast, which is called Working It Out, where we work out jokes in real time. And so John Mulaney's the one I know you listen to that you mentioned on one of your other episodes here with Amber Ruffin. And so we've had that, and Ira Glass, and then we've had Roy Wood Jr. and Ramy Youssef, and it's just been. I have to say, like. It's been similar to this. Well, it's like it's a great learning experience. Like the challenges of it are challenges, but they also have been satisfying.

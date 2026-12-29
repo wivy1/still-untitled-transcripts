@@ -26,7 +26,7 @@ In this way, for sure. I think the last time, well, I think we like passed each 
 Yeah, yeah, yeah,
 
 [00:00:24] Norm:  
-a bunch, and like Silicon Valley Comic Con was when you joined us the first time. That was like maybe two or three years ago. You had just started writing Rise of the Black Panther.
+A bunch, and like Silicon Valley Comic Con was when you joined us the first time. That was like maybe two or three years ago. You had just started writing Rise of the Black Panther.
 
 [00:00:35] Evan Narcisse:  
 Yeah, well, I mean, if you count the forever time paradigm that we're in now, it's even longer, right?
@@ -74,7 +74,7 @@ I mean, that's we've adjusted the podcast because one of the things I always wan
 Yes, right.
 
 [00:06:51] Adam:  
-origin comics. And I'm just like, I'd like to just check in and see creatively how how the current Global mood has been affecting your creativity, and then also how how you dealt with it through the break, through the bone break.
+Origin comics. And I'm just like, I'd like to just check in and see creatively how how the current Global mood has been affecting your creativity, and then also how how you dealt with it through the break, through the bone break.
 
 [00:07:08] Evan Narcisse:  
 Yeah, so one of the things I've always said, like in my career as like a critic, a journalist, and now creative writer, is like I've written a lot about superheroes, and superheroes are aspirational figures, right? Like they show us the best in humanity, the worst in humanity, the complexity of human behavior, right? So they give us things to aspire to, you know. When you are talking about villains, things to hopefully avoid and not emulate, lessons sometimes people have hard time parsing but also like okay, how how are the different ways we can be in the world, right? So, like finding myself hurt was like, oh, okay, here is a real can I curse?

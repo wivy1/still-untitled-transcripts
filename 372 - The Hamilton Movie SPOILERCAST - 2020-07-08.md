@@ -92,7 +92,7 @@ I have seen it three times as well, and I'm guessing, like me, you keep noticing
 Well, I was going to say for the people who had not seen it live, I'm really curious to hear what they think because so many people, what they think of when they think of Hamilton, it's not it's the soundtrack. The soundtrack is Hamilton,
 
 [00:05:28] Adam:  
-right?
+Right?
 
 [00:05:28] Norm:  
 And I would almost say that watching it on Disney Plus, the film version is is not the same because the visuals you don't I don't think you connect with necessarily the lyrics or even the music in the same way as if you had just headphones.
@@ -230,7 +230,7 @@ Right.
 For me, it was a big family vacation trip that Danica and I went to China. Like we like in the hotels that we went to on those days were different songs, and we have these intense ties. But we also have these sense memories of the first time we saw live, like a live concert. And I think the sound systems in musical theater are just so powerful, and the combination of that with the you're
 
 [00:11:53] Adam:  
-feeling it in your chest,
+Feeling it in your chest,
 
 [00:11:54] Norm:  
 Feeling it exactly, and
@@ -263,7 +263,7 @@ the live performance or the soundtrack and what's there, right?
 Look, I mean Daveed Diggs is not just an amazing performer; he's a world class rapper. I mean, on his rap album, there's at one point a song which he starts singing on quarters and then goes to eights and then goes to sixteenths and then starts rapping on 30 seconds of measure. It's like insanity, and it is such a difficult comparison for any other actor to step into that role. And it's a testament to the touring shows that they do and they can,
 
 [00:12:49] Norm:  
-and they make it their own,
+And they make it their own,
 
 [00:12:51] Adam:  
 And they make it their own. Yeah,
@@ -374,7 +374,7 @@ Be. By the way, if you're a Jonathan Groff stan like I am. And we should include
 No big fan from Glee. It's even his work on the Frozen stuff, and yeah, it's he's so good. Did you watch it with captions or without captions? That is
 
 [00:18:45] Adam:  
-without captions. I didn't need the captions.
+Without captions. I didn't need the captions.
 
 [00:18:48] Norm:  
 It doesn't matter. I don't think that was a big family decision.
@@ -404,7 +404,7 @@ Interesting. Yeah, I think. I mean, it's so deeply embedded in my head. I didn't
 Oh, I mean, there are so many things. You know, when they switch from you know " son of a whore" to " whoreson" to Jefferson,
 
 [00:19:56] Adam:  
-right?
+Right?
 
 [00:19:56] Norm:  
 Yeah, there's there's. I think that's those are the rhymes. Those little parts were things that we appreciated a lot more because we had, and maybe it's the second time you're watching because you know you're going to watch it more than once on the streaming service, and maybe it's you know one of the future times to turn on the captions. I think it's worth the exercise. We also made the decision to turn on just the bare, like the first of three levels of motion smoothing on our television.
@@ -503,13 +503,13 @@ Yes, where he throws the lines back at them, and one of the things he does is th
 that's the thing that that's the thing I found really interesting and noticed this time for the first time is that the last song of Act One feels almost like a reverse overture because it incorporates pieces and lines and musical themes from the entire first act boiled into here is why we've been going through all this and now we're on to the next stage
 
 [00:24:35] Norm:  
-and it's all internalized in Hamilton the character as a way and you see all these words in new meaning because he's again throwing back you know look around look around
+And it's all internalized in Hamilton the character as a way and you see all these words in new meaning because he's again throwing back you know look around look around
 
 [00:24:48] Adam:  
-yeah yeah
+Yeah yeah
 
 [00:24:49] Norm:  
-and yeah and it's about him not wanting to be with his family and then the same at the end you know when he does the thing about it would be enough right when he says that
+And yeah and it's about him not wanting to be with his family and then the same at the end you know when he does the thing about it would be enough right when he says that
 
 [00:24:58] Adam:  
 Right, right.
@@ -545,7 +545,7 @@ Yes.
 During the course of the show,
 
 [00:25:40] Norm:  
-yes,
+Yes,
 
 [00:25:40] Adam:  
 yeah. Is she so? In the beginning of the show, one of he's writing, and a bullet goes over his head. He doesn't notice that she's carrying it. At the end of the show, she carries the bullet during his entire pre-death soliloquy that hits him. But then, if you pay attention, apparently, and I didn't. If you pay attention, every character she speaks to dies soon after. She's one of the girls who flirts with Philip Schuyler and tells him where George Eacker is. She whispers in the ear of Madison. Oh, she whispers in the ear also of King George before George goes mad.

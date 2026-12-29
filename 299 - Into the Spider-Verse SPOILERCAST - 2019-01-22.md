@@ -1310,13 +1310,13 @@ J Rowling,
 She tweeted,
 
 [00:29:19] Adam:  
-she tweeted back and forth with me once.
+She tweeted back and forth with me once.
 
 [00:29:21] Will:  
 Oh, but no, like each of those Harry Potter books, she has to explain, hey, he was mistreated by the cousins, his parents were magic, killed by the bad guy,
 
 [00:29:21] Ben:  
-sure,
+Sure,
 
 [00:29:21] Will:  
 And it goes as if everybody didn't read every one of those books that came before.

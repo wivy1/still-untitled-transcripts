@@ -80,10 +80,10 @@ I mean that that's what we've done for stuff that's non, that doesn't go with a 
 Right, right.
 
 [00:03:14] Will:  
-that that and that works reasonably well with a child actively playing with them. So,
+That that and that works reasonably well with a child actively playing with them. So,
 
 [00:03:20] Adam:  
-also thing thing two is is in San Francisco and has been for the last few few for the last two months. But he's been sequestering away from us, in a different house, and he just finished school. He just finished virtual school, and the school year finished. And I don't and whether he's going to go back is an open question. But I hired him today to start moving some stuff from here to storage, which is fascinating, right? Because it's like. I can't get within 10 feet of him, but I can point to like 1,000 pounds of sand that I needed to get out of here, and he humped it all over there to storage, which is great.
+Also thing thing two is is in San Francisco and has been for the last few few for the last two months. But he's been sequestering away from us, in a different house, and he just finished school. He just finished virtual school, and the school year finished. And I don't and whether he's going to go back is an open question. But I hired him today to start moving some stuff from here to storage, which is fascinating, right? Because it's like. I can't get within 10 feet of him, but I can point to like 1,000 pounds of sand that I needed to get out of here, and he humped it all over there to storage, which is great.
 
 [00:03:59] Norm:  
 Laser pointer?
@@ -92,7 +92,7 @@ Laser pointer?
 No, we're talking. We're just having
 
 [00:04:05] Norm:  
-a long eight foot pole,
+A long eight foot pole,
 
 [00:04:07] Adam:  
 Exactly.
@@ -140,7 +140,7 @@ Happy birthday!
 We so we were talking about food, and like Gina was like, " Hey, what do you want me to make you for your birthday dinner?" Then I said, " You know, like a nice thick grilled homemade cheeseburger sounds ah, perfect,
 
 [00:05:01] Adam:  
-dude.
+Dude.
 
 [00:05:01] Will:  
 " And she said, " I can do that. We can do that." And I said, " Okay." And she said, " What do you think about French fries?" And I said, " You know, this is the longest in my adult life I've ever gone without having a fried potato." And she said, " Well, let's make some French fries." We made, we took Kenji's French fry recipe from Serious Eats, and we made those and did the full like two day prep. Cut them the day before, put them in the freezer, fried them, put them in the freezer, the whole thing. And holy hell, man, they were the best potatoes I think I've ever had in my life. So,
@@ -251,7 +251,7 @@ I followed it. I followed it slavishly in the early '90s when it was.
 Oh yeah,
 
 [00:10:11] Norm:  
-it was a whole phenomenon, and I think in our memory, our collective memory, it was a debacle because that's what all the media reporting was. And as I was like before we started documentary, we're like Danica and I were talking. Oh, this is the one where like they had to bail out in two weeks, right? And that sounds about right. And they made it two years. They made it the full two years. There was just you know there was controversy around it. But one of the things when you talk about Doing something special for your birthday. They mentioned in the documentary because everything had to be self-sustaining. They called it biosphere two because it was essentially a biodome. What they grew in there
+It was a whole phenomenon, and I think in our memory, our collective memory, it was a debacle because that's what all the media reporting was. And as I was like before we started documentary, we're like Danica and I were talking. Oh, this is the one where like they had to bail out in two weeks, right? And that sounds about right. And they made it two years. They made it the full two years. There was just you know there was controversy around it. But one of the things when you talk about Doing something special for your birthday. They mentioned in the documentary because everything had to be self-sustaining. They called it biosphere two because it was essentially a biodome. What they grew in there
 
 [00:10:45] Adam:  
 Right.
@@ -260,7 +260,7 @@ Right.
 Was what they ate and
 
 [00:10:47] Adam:  
-they breathed.
+They breathed.
 
 [00:10:48] Norm:  
 Exactly. They had to balance the carbon dioxide, oxygen balance load, and the birthdays were the big things because they didn't have flour, but they had you know special occasions where they could make these birthday cakes. And it just feels like we're in the macro version of that right now. Every you know biosphere one is Earth.
@@ -287,7 +287,7 @@ And I didn't realize how much of a hand that George had, that how much of a pres
 Yeah,
 
 [00:12:35] Adam:  
-that's where it all started. So it felt to me like a kind of a great like arc between 1975 and he starts going into pre production on Star Wars and now, and they're doing this in ways that haven't been tried before. The volume, I mean, I need to see hours and hours of footage of just how they use the Unreal Engine and the volume because it's so remarkable.
+That's where it all started. So it felt to me like a kind of a great like arc between 1975 and he starts going into pre production on Star Wars and now, and they're doing this in ways that haven't been tried before. The volume, I mean, I need to see hours and hours of footage of just how they use the Unreal Engine and the volume because it's so remarkable.
 
 [00:12:57] Will:  
 That whole the sequence, I think, was at the start of the second episode, but I can't remember where they show the Mandalorian in the cockpit of his ship with the puppet, and they're showing this space fight sequence, and they're showing how they're maneuvering the starfield behind him on the wall, and I and shaking the cameras, shaking the prop, shaking the whole thing, like that stuff. I so last week, Unreal released a tech demo video of the next version of their engine, which shows them basically taking incredibly incredibly detailed photogrammetry scenes with billions of polys, so that each pixel on the screen is one triangle in a lot of instances. And bringing that into a real-time engine in games, and I have to imagine that these two things are not unrelated. In Epic's the people make the Unreal engines. mind.
@@ -584,7 +584,7 @@ Was that on our homework for this week?
 No, it wasn't. It was
 
 [00:30:53] Adam:  
-a Norm suggestion a couple weeks ago.
+A Norm suggestion a couple weeks ago.
 
 [00:30:55] Will:  
 Okay. Oh shit! I didn't do my homework. Also, I'm not wearing pants. This is horrible.

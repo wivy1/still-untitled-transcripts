@@ -50,7 +50,7 @@ Right, and trying to read the tiny, tiny, tiny, minuscule, microscopic print on 
 I mean, look at one point, the aliens are going to find that, and they'll have figured out whatever language they'll have one language they understand, and that Lutron switch is going to let them decode all of the other languages. So,
 
 [00:02:19] Adam:  
-so we had so one of the issues I've been having lately is some interesting difficulties with Zoom. We've had it here in the cave with the amount of throughput on my internet service, but we had a fascinating problem this weekend. We set up a Zoom chat with our whole family, and we sent out a link to everybody, and then we set up our iMac in the living room so that we could sit there in the living room and be looking at a nice big screen with everyone's face and gallery view. And just as I was setting it up, we accidentally, as we were clicking stuff, we accidentally removed me from the meeting. And my account was the one that was the iMac, and there was no way to get me back into the meeting. Like I had been denied access, and re-granting me access was impossible.
+So we had so one of the issues I've been having lately is some interesting difficulties with Zoom. We've had it here in the cave with the amount of throughput on my internet service, but we had a fascinating problem this weekend. We set up a Zoom chat with our whole family, and we sent out a link to everybody, and then we set up our iMac in the living room so that we could sit there in the living room and be looking at a nice big screen with everyone's face and gallery view. And just as I was setting it up, we accidentally, as we were clicking stuff, we accidentally removed me from the meeting. And my account was the one that was the iMac, and there was no way to get me back into the meeting. Like I had been denied access, and re-granting me access was impossible.
 
 [00:03:18] Will:  
 So you had to recreate the whole thing.
@@ -335,7 +335,7 @@ And it's you and Guillermo talking about the makeup in the film. It was amazing.
 Oh, one of the great movies. No, that's Robert Redford and Faye Dunaway. With Max von Sydow as the hitman,
 
 [00:21:02] Norm:  
-they're both movies about being in it's '70s New York. Both '70s New York movies in which someone is being pursued. By an assassin.
+They're both movies about being in it's '70s New York. Both '70s New York movies in which someone is being pursued. By an assassin.
 
 [00:21:14] Will:  
 How's your finger doing, Adam?

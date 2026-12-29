@@ -125,7 +125,7 @@ Okay,
 she doesn't want me to, and this kills me because Adam, there is a footnote. It is the longest footnote. It is three quarters of a page. It's well beyond the allowable boundaries of a footnote. It is sort of a whole chapter unto itself, and it is for you, inspired by you, and entirely addressed to you. You can guess what it's about, but anyway,
 
 [00:06:24] Adam:  
-oh my god, I can't wait!
+Oh my god, I can't wait!
 
 [00:06:26] Mary Roach:  
 It was sort of an assignment that you gave me years ago.
@@ -356,7 +356,7 @@ Yeah. Yeah. Wonderful director. Yeah. Oh, okay. So, because she was as an actres
 Yeah,
 
 [00:22:09] Mary Roach:  
-created this lovely tension, not in a don't go down there way, but just a whoop, what? It's just like y'all is a little off kilter.
+Created this lovely tension, not in a don't go down there way, but just a whoop, what? It's just like y'all is a little off kilter.
 
 [00:22:17] Adam:  
 Well, there's a I and I thought that was the single best thing the show did with the book was really make that relationship feel real and substantive. I was because you finish the book and you're like wow the mom was an alcoholic and she taught her daughter how to be an alcoholic and a drug addict and that was kind of the way she loved her. Yeah, and we all have our crosses to bear, and the show got you right to that same point.
@@ -368,7 +368,7 @@ Yeah, yeah, it was a very it was well nuanced. Is that horrible word everybody u
 Oh no,
 
 [00:23:15] Mary Roach:  
-a lot of the book."
+A lot of the book."
 
 [00:23:17] Adam:  
 Mike Birbiglia has a joke in one of his recent specials where he says, " I've read hundreds and hundreds of books in my life and I don't remember anything."
@@ -401,7 +401,7 @@ Yeah.
 I mean, I could. I have another answer to that, which is never mind. But anyway, so I got this book, and I was like, " Ooh, it's not. I don't. It's not very, eh." So I was like, and I tried to get out of. I said, " You know, you don't have a lot of pages in that book review. So why don't we focus on a book that's more deserving of the treatment and the exposure, and let's just skip these?" Like, no, Mary, you have to do this review. You have to do this. You haven't you raved about every book I've given you. So I did this review. It was so painful for me. I pointed out a couple things about it, and then I would go. To be fair, though, the reason he may have done this I kind of like gave him an excuse, and then it came out. I was bracing for like a letter from the guy, and I got this thank you. Like he couldn't tell that I it was actually a bad review. Oh, to my mind, was a bad review, but he couldn't tell. So eh, yeah,
 
 [00:27:50] Adam:  
-but you were being constructive. I mean, and that's what he saw.
+But you were being constructive. I mean, and that's what he saw.
 
 [00:27:53] Mary Roach:  
 Yeah I was. It was exactly it was constructive criticism.

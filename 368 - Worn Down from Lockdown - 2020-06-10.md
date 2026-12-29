@@ -152,7 +152,7 @@ Wow.
 And it's the mon. I mean, it's funny because the things I really look forward to time talking to you guys and talking to Brad on the other podcasts that I do regularly, and the moments it's funny. I my grandmother used to tell stories about the Blitz when I was a kid because she was 17 when the Germans started bombing London on the Reg, and I completely misunderstood those stories looking at them now because she would tell a story about one of her neighbors on her block scroung everybody in the block working together to scrounge enough eggs and enough flour and sugar to make a wedding cake for somebody who was getting married during rationing, and I would and then they'd all come together, come to the wedding, and they'd all have a you know a literal bite sized piece of cake so that everybody could have as many people as possible could have a little bit of the cake, and you know when you're 10 and you're hearing this story, you're thinking oh shit that's terrible nobody got the cake. And like this cake was this huge sacrifice, but now you think about the things that break up the monotony of the regular and make things and not just to be clear, the thing we're going through, it's awful, it's tragic. A ton of people have died. I don't think it's the same as being bombed every every night by by you know the fascists
 
 [00:12:06] Adam:  
-by an enemy.
+By an enemy.
 
 [00:12:06] Will:  
 Yeah, yeah, but and I don't think it's any anything close to equivalent. But I can understand that the value.
@@ -404,7 +404,7 @@ Right, right.
 There's a bunch of icky, horrible stuff that goes with that. So, Carradine plays like the heavy who's been maimed and injured, but has managed to win three times or something. Sly Stallone plays the always second place babyface good guy to David Carradine's bad guy, and it is exploitative and schlocky and horrifying. But I'm glad I watched it. So
 
 [00:25:41] Norm:  
-it's Corman.
+It's Corman.
 
 [00:25:43] Will:  
 It's Corman. Yeah. It is. I think it's maybe the most Corman. Yeah, but I don't know for sure.
@@ -500,7 +500,7 @@ But it means also that I think I'm going to have to get rid of one of these benc
 I think we'll take it. Yeah, we'll find a way to move it over. We'll figure it out. Yeah, whenever we get a chance to get back in there. But yeah, that's a lot. I mean, there's so much going on. It's good to see you guys. Of course
 
 [00:32:16] Will:  
-always a pleasure.
+Always a pleasure.
 
 [00:32:17] Adam:  
 The world is waking up a little bit, bit by bit. I mean, we're not ready to start having Tested everyone back in the space, but we're starting to talk about what the best practices the film industry is using. It's fascinating. I have a shoot coming up in the next few months, and as it's approaching, obviously, it's a moving target of safety, and we're adjusting to that. But slowly, which is the right pace things are starting to move.
@@ -509,7 +509,7 @@ The world is waking up a little bit, bit by bit. I mean, we're not ready to star
 Yeah, and like I said, yeah, the thing I hope that we come out of this, whenever we come out of this, is that people will be will have had - use that time wisely to be active, either in activism or to be just be more introspective, or really flex that creativity and
 
 [00:33:09] Will:  
-learn a skill, make something whatever, do something, make fight entropy.
+Learn a skill, make something whatever, do something, make fight entropy.
 
 [00:33:17] Adam:  
 It's lovely to see you guys again this week, as always.

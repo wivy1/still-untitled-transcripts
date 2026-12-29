@@ -65,7 +65,7 @@ Yeah, the only way to survive an infant or a toddler is to just give all the way
 Well,
 
 [00:03:49] Adam:  
-if you're cleaning vomit off your eyeglasses or pulling a nail out of your foot, it is what's happening.
+If you're cleaning vomit off your eyeglasses or pulling a nail out of your foot, it is what's happening.
 
 [00:03:57] Will:  
 Well, and it's I mean the good thing about kids at that age too is that. Like they reawakened a sense of empathy that I don't think I was capable. I didn't. I wasn't capable of for a long time, or I had lost as I became a young adult. And you pay attention. You know the depression thing though. I'm sure that the number of people who are seeking mental health counseling and marital counseling and all of the other kinds of counseling that we all need after this. Like I I was really lucky when I was in college and went I like I was diagnosed with depression when I was in college and thought I had had like mono or something that was just a debilitating long term minor illness. And when the doctor's like, no, I don't think you have mono. I think you're probably depressed. Why don't you go talk to the therapist over here and like that really worked for me. It was really good and helped me figure it out. But part of that for me is learning triggers, the things that set me off and send me down on a spiral. And we're in a like normally it's goofy stuff. Like I'm almost out of shampoo and I don't have any replacement shampoo, and it's like the stupidest thing in the world. But I've learned that if I just keep a spare bottle of shampoo, I don't put myself in that situation and can avoid that. And the situation we're in now, it's hard to avoid the stuff that will set you off.
@@ -206,7 +206,7 @@ Was it really?
 I think I mean I saw so we watched Trolls World Tour this weekend when it was because they did the home release for $20 thing and which was very like good music lovely message good like the animation those movies is astounding they do all the physicality based renders that are just rad and it opens with the 25th anniversary of DreamWorks open like title card and I was just like oh shit DreamWorks has been around for 25 years that's amazing
 
 [00:14:28] Adam:  
-wow
+Wow
 
 [00:14:29] Norm:  
 Yeah Barry Sonnenfeld that's what was bothering me
@@ -230,7 +230,7 @@ Tony Scott
 Tony Scott absolutely and not like you know Terrence you know because every one of his movies but if they're very far apart like there are some filmmakers In the late '80s, early '90s, mid '90s, who just every year, amazing pieces of [- / our]
 
 [00:15:08] Adam:  
-turning out something incredible.
+Turning out something incredible.
 
 [00:15:09] Norm:  
 Yeah, and I think Barry Sonnenfeld should be on that list. Oh from Addams Family to Get Shorty, The Men in Black.
@@ -521,7 +521,7 @@ Light
 Iannucci. It's same guy who did Veep and In the Loop. It's
 
 [00:25:28] Adam:  
-right
+Right
 
 [00:25:28] Norm:  
 pure comedy pure farce satire about the death of Stalin, loosely based on what actually happened with the power grabs that happened in 1953 and it's hilarious.
@@ -620,7 +620,7 @@ Okay.
 My arms were sore the next day, which I didn't expect without weights. So
 
 [00:29:32] Adam:  
-who are you fighting?
+Who are you fighting?
 
 [00:29:33] Will:  
 No. So yeah, yeah. No, you're just you're basically just doing like you have balls flying at you have to punch them. But he wants you to do specific like crosses and jabs and uppercuts and stuff like that, and dodging. So it's more like shadowboxing the stuff that I've done so far.

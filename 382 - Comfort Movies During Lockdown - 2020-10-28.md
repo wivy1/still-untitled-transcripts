@@ -182,7 +182,7 @@ I and I did a live stream yesterday, and someone was asking me about my favorite
 Yeah, and you kind of realize quickly oh, that that's why movies take a long time. Like, we need to choreograph this, but then also save everyone's energy and make sure no one gets hurt. And
 
 [00:10:39] Adam:  
-and choreograph not just the fight, but the camera choreograph the beats. Right, it's all of those cascading. We kept being asked questions, and we'd be like.
+And choreograph not just the fight, but the camera choreograph the beats. Right, it's all of those cascading. We kept being asked questions, and we'd be like.
 
 [00:10:48] Joey:  
 No, you guys shot Lord of the Rings. You tell us.
@@ -215,7 +215,7 @@ So it's like Drax sitting there eating chips, totally silent.
 Like I remember that being a haunting thing when I was a child. I mean, I kind of grew up with Aliens being the '80s kind of action flick, but I remember going back to that movie and being like, " Ooh, this is this is too scary for me." Like,
 
 [00:14:24] Adam:  
-yeah, no, I was I would give the book about Alien, which I took out from the library in 1981, which was the There's a book called The Book of Alien, and it's actually a reprint of the issue of Heavy Metal about Alien.
+Yeah, no, I was I would give the book about Alien, which I took out from the library in 1981, which was the There's a book called The Book of Alien, and it's actually a reprint of the issue of Heavy Metal about Alien.
 
 [00:14:39] Joey:  
 Wow.
@@ -227,7 +227,7 @@ And so, uh, uh, yeah, and I took it out of the library in 1981, and it gave me n
 And you know,
 
 [00:14:52] Adam:  
-of the blood turkey and all the different iterations of the alien, I didn't watch it until I was probably 16 because I was too afraid.
+Of the blood turkey and all the different iterations of the alien, I didn't watch it until I was probably 16 because I was too afraid.
 
 [00:15:00] Norm:  
 Well, it's all in your imagination, right? You're building up, and you don't see the alien until that moment. I think some people think that even in that scene, it's the full body is too much. It's too much of the shark.
@@ -377,7 +377,7 @@ There was a tweet I made not too long ago comparing like the very first movie an
 We twice on MythBusters we came extremely close to doing the bank vault two cars dragging the bank vault stuff.
 
 [00:25:51] Norm:  
-fast five
+Fast five
 
 [00:25:52] Joey:  
 And like fast five in Rio, I believe it was yeah.
@@ -587,7 +587,7 @@ And then there's some also really stunning, delicate steadicam work that is just
 They get those walk and talks, right? Dude,
 
 [00:37:29] Adam:  
-yeah, it's so good. So I have an idea for a podcast that someone should take up, and you guys are in the thick of it because you've got young children, so you are watching the same movies week after week. This is a podcast kind of like those guys that watch grown ups every week.
+Yeah, it's so good. So I have an idea for a podcast that someone should take up, and you guys are in the thick of it because you've got young children, so you are watching the same movies week after week. This is a podcast kind of like those guys that watch grown ups every week.
 
 [00:37:46] Norm:  
 Oh my gosh! Okay.

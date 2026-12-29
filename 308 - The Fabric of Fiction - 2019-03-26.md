@@ -185,7 +185,7 @@ Okay. We'll we'll talk. Let's do like we'll do like a Mayor Pete fundraiser. I c
 The thing I love. My wife and I were talking about it this morning. The thing I really appreciate about him and AOC,
 
 [00:05:45] Max:  
-yeah,
+Yeah,
 
 [00:05:46] Adam:  
 is that there's a level of not just a level of intelligence and honesty. They, there's no none of their rhetoric includes all the obfuscation in any given politician's toolbox.
@@ -305,7 +305,7 @@ Well, and there's there's a there's a thing I look at.
 So many of you, I'm
 
 [00:10:13] Will:  
-yeah
+Yeah
 
 [00:10:13] Adam:  
 yeah. I know you. I know that many of you get upset when we talk politics.

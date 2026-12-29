@@ -194,7 +194,7 @@ Otherwise but like,
 Damn that kid.
 
 [00:08:26] Will:  
-bread is bread dependent, right? So we're like,
+Bread is bread dependent, right? So we're like,
 
 [00:08:30] Adam:  
 Yeah, yeah,
@@ -308,7 +308,7 @@ I mean, these are hard problems to solve, and you go down the road to solve them
 Oh, Jesus.
 
 [00:14:45] Adam:  
-and the cloth gets caught, and it pulls my hand in between two lead screws.
+And the cloth gets caught, and it pulls my hand in between two lead screws.
 
 [00:14:53] Will:  
 You're lucky you have a finger still.
@@ -455,7 +455,7 @@ It's the inside, yeah.
 It's right there. That's the. Oh,
 
 [00:23:01] Will:  
-you didn't waste any toilet paper on your damn hand, did you, Adam? That stuff's more precious than gold.
+You didn't waste any toilet paper on your damn hand, did you, Adam? That stuff's more precious than gold.
 
 [00:23:06] Adam:  
 So, so just as I finish irrigating it, my mom shows up, and she, I pick up, I open the door, and this is traditionally the moment when I'm going to faint. It's like once I've taken care of getting some help, that's often when I boom. So, I see her, I give her a hug, I bring her into the bathroom, and say, " I need you to be here with me." And my mom says, " Yeah, you need to eat something." And she gets me an energy bar.
@@ -572,7 +572,7 @@ Christ! Wow! Wow! Norm, how are you doing? How are you holding up?
 I was just going to say
 
 [00:29:26] Will:  
-this is a lot for Norm.
+This is a lot for Norm.
 
 [00:29:28] Adam:  
 I will enjoy the tested comments of everyone sharing their terrifying, awful shop injury stories. How's it going, Norm?
@@ -587,7 +587,7 @@ Content warning those pictures, please, when you post them. Oh
 Yeah. No, no, I'm not posting them. I no,
 
 [00:29:48] Will:  
-no, no. I mean, the people in chat in comments. Oh, they always do.
+No, no. I mean, the people in chat in comments. Oh, they always do.
 
 [00:29:50] Adam:  
 Yeah. Thing one and thing two. Both the boys wanted to see pictures. My wife did not, although she did ask to take a look at it when I was redressing it, just to reassure herself, and it looks great.
@@ -707,10 +707,10 @@ Yes, exactly.
 Okay,
 
 [00:35:36] Norm:  
-and watched six seasons essentially. But what was really fun is that now I have this entire season one that I have not seen, and I get to go back and watch what's essentially a flashback, the way I'm experiencing it, and everyone's a baby, and I get to see where the characters were formulated
+And watched six seasons essentially. But what was really fun is that now I have this entire season one that I have not seen, and I get to go back and watch what's essentially a flashback, the way I'm experiencing it, and everyone's a baby, and I get to see where the characters were formulated
 
 [00:35:57] Unknown speaker (Adam or Norm):  
-they're all so yeah,
+They're all so yeah,
 
 [00:35:59] Norm:  
 And where the actors haven't really locked into their portrayals of the characters, like Toby, he, their essences of Toby there and mannerisms that become his character,
@@ -827,7 +827,7 @@ Food banks need a ton of help right now.
 Yeah,
 
 [00:42:14] Will:  
-a lot of local support stuff needs a ton of help wherever you happen to be. So, anything you can do is good. But if you can't do anything, just stay home, please. That's all you have to do. Yeah,
+A lot of local support stuff needs a ton of help wherever you happen to be. So, anything you can do is good. But if you can't do anything, just stay home, please. That's all you have to do. Yeah,
 
 [00:42:24] Adam:  
 Your civic duty is staying home.

@@ -53,7 +53,7 @@ No, but I will look that up.
 Super important. They are super important. There's a German sculptor whose name is Bastiaan, whose last name escapes me, who worked with them, and he's one of those guys who built his whole machine shop on the after the wall came down with all the machines. Oh,
 
 [00:02:45] Laura:  
-they were on the street. Nice.
+They were on the street. Nice.
 
 [00:02:47] Adam:  
 Ah. Anyway, Survival Research Labs. All they did was build giant machines that did scary things, and they had a whip antenna on the end of a giant motor that. It was when it was going. The end of the whip was breaking the speed of sound, something like 3,000 times per minute.

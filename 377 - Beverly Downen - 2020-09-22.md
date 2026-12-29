@@ -23,10 +23,10 @@ From Downen Creative Studios.
 Renowned cosplayer, teacher, costumer, maker extraordinaire,
 
 [00:00:15] Beverly:  
-dabbler of everything,
+Dabbler of everything,
 
 [00:00:18] Adam:  
-member of the Tested family, Beverly. It's good to see you.
+Member of the Tested family, Beverly. It's good to see you.
 
 [00:00:23] Beverly:  
 Ah, it's good to be here. Yeah, it's so nice to talk to you and Norm today. It's been it's been a while. It's been almost a year since New York City Comic Con,
@@ -143,7 +143,7 @@ Totally [wording uncertain: is it / is a / isn't] totally how I want to relax.
 I know it's not helping anything. Um, uh, yeah, so I have been. It's been a kind of a struggle with no deadline, so I've been giving myself little deadlines, which worked for a little bit and I was able to finish a couple of smaller projects. I did a corset that was inspired by Spirited Away, Haku from Spirited Away. It was a project for Plaid Effects, and my friend and I are going to be doing these ball gown costumes at some point. We were going to do it for MomoCon this year, but MomoCon was canceled, so we didn't get to go there. But that just means I get to spend more time on something awesome for that. And then I just finished my second build of Hela, the helmet. I just finished that, which I wanted to have done for Emerald City. And like looking back on that, I'm like, I was never going to be able to finish that
 
 [00:13:22] Norm:  
-back in the spring.
+Back in the spring.
 
 [00:13:23] Beverly:  
 What was I thinking? Yeah, so this has actually worked out pretty well. Like I've been able to spend the time on it to make it beautiful because I wanted to remake it because the first version went away. And this was a really like a passion beyond passion project for myself. So it's been really nice to have something that is sitting in my shop that I can go that I could go to and have a couple of minutes to work on and put a podcast on or put some music on or something and just kind of like exit from the world for a little while without the looming deadline to further any stress, so it's been an interesting shift for sure.
@@ -278,7 +278,7 @@ I'm curious do you ever have a second dresser with you to help you get the costu
 If I can, yes. And we, I have a good friend of mine, Melanie from Deela Designs. She is in our bubble of people that we can interact with, still at a distance, but she does come over. And for that shoot, she was helping me because I have to do like the crab walk when I have the Hela helmet on. I have to go sideways everywhere, so she helped me quite a lot with that. And she's sort of like the person that will make sure that my horns are straight. Or
 
 [00:24:52] Adam:  
-that's the thing is you every extra pair of eyes is a really big help. And this is also sometimes the way for me. It's often the way I find the pose that I'll use at the con. Right,
+That's the thing is you every extra pair of eyes is a really big help. And this is also sometimes the way for me. It's often the way I find the pose that I'll use at the con. Right,
 
 [00:25:03] Beverly:  
 Yeah,

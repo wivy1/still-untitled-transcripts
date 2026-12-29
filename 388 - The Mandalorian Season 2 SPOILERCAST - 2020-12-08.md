@@ -29,7 +29,7 @@ They're windy.
 Windy,
 
 [00:00:12] Joey:  
-windy, windy. Going all right, but uh, yeah, we just went over to take our Christmas photos. You know where you do the cheesy family.
+Windy, windy. Going all right, but uh, yeah, we just went over to take our Christmas photos. You know where you do the cheesy family.
 
 [00:00:23] Adam:  
 Yeah.
@@ -221,7 +221,7 @@ Well, I think at the very end of an episode, either the most recent or the secon
 Well, let's move on to the episodes because we're
 
 [00:14:48] Adam:  
-okay. Sorry.
+Okay. Sorry.
 
 [00:14:48] Norm:  
 Yeah. So the Marshal, the first one, Joey. I want to let you give your thoughts because in our private conversations, you had a lot of opinions about the final shot of the first episode of season two, revealing Temuera Morrison.
@@ -230,7 +230,7 @@ Yeah. So the Marshal, the first one, Joey. I want to let you give your thoughts 
 Right. Yeah. So I had a mixed. I had like mixed responses to that. First, I want to just throw right back to earlier in the episode, the way the Tusken Sand Raiders, like
 
 [00:15:14] Norm:  
-yeah,
+Yeah,
 
 [00:15:14] Joey:  
 his relationship with that. I was like, oh, this is actually really kind of reminds me of some season one stuff, where you get you give the peripheral characters in the universe some time, some quiet time, some like time to humanize them, so to speak, and make them characters, which is kind of why that last shot sort of bugged me, right? So I'm talking about the shot where he finishes up, he's leaving somewhere, and we see a character turn around, and I was I did this twice during the season, but I turned to my wife and I was like. Oh, I don't like that. I don't want that. I don't want that. And I don't know. And then I was thinking about it, and I was like, well, you know what? Maybe this is a clone. Maybe this is like they're just giving us something to like kind of as a little.
@@ -368,13 +368,13 @@ Totally
 Being like they almost considered him like a cultist like completely lost in his ways, and now he's
 
 [00:24:10] Adam:  
-right.
+Right.
 
 [00:24:10] Joey:  
 He's starting to his identity is starting to kind of reform as he's parenting this small child, and
 
 [00:24:17] Norm:  
-and not just him. It's every Mandalorian we met in season one,
+And not just him. It's every Mandalorian we met in season one,
 
 [00:24:20] Joey:  
 Right?
@@ -419,13 +419,13 @@ So when he when it's because the ship's so messed up when he comes into the plan
 Oh my gosh I totally
 
 [00:25:20] Joey:  
-you should look it up. There's a bunch of videos kind of showing how that how they look side by side.
+You should look it up. There's a bunch of videos kind of showing how that how they look side by side.
 
 [00:25:24] Adam:  
 That's awesome. By the way, the line that I'm still having trouble wrapping my head around is from the gallery in the episode in which they're talking to the directors and Bryce Dallas Howard is talking about being in Tokyo with her dad. And having dinner with George Lucas, Ron Howard, and Akira Kurosawa, I'm just like
 
 [00:25:49] Norm:  
-as a kid, right?
+As a kid, right?
 
 [00:25:51] Adam:  
 As a kid,
@@ -551,7 +551,7 @@ I came across. Time for you, Sarah.
 Um, yeah, Michael Biehn playing a grizzled soldier of fortune,
 
 [00:32:50] Joey:  
-playing what Michael Biehn plays best.
+Playing what Michael Biehn plays best.
 
 [00:32:52] Norm:  
 Yep, exactly. I love everything that town, everything you are talking about. I think Dave Filoni that that like kind of opened with a lightsaber fight. Yep, you know, it opened with an amazing lightsaber fight in the fog, right?
@@ -605,7 +605,7 @@ But I also think that they have a real they seem to me to have a very specific p
 Yeah,
 
 [00:36:19] Adam:  
-get some sort of insight into its mindset.
+Get some sort of insight into its mindset.
 
 [00:36:23] Joey:  
 And like he, all the things that he was doing before this, the stuff that kind of made him a little bit of a rascal, where he kind of reminds you of Yoda, like oh he's a bit of a you know he's goofing around. Like you're right you don't get a sense that he's doing it intentionally. Like he's just kind of doing things. He doesn't quite have that personality, and there was a moment [I did / I didn't] get a little emotional when he said Grogu. He turns, I you're like. Looking back to my child, when like she first understood her name, and now he responds like, " Oh, that's a sweet little moment."
@@ -773,7 +773,7 @@ And that may be what the what they're really interested in is that kind of chara
 Yeah,
 
 [00:47:57] Norm:  
-one of the strongest cases for the potential, at least I'll say, for Boba Fett is what Dave Filoni did with Darth Maul, also kind of. Badass appeared very briefly on screen, had one great fight, but really was more a presence than anything. And for him to take a character that died on screen and then brought him back and made it a compelling, deep character with a real antagonist to Obi Wan in Clone Wars, that hopefully is what they're gonna - he's going to bring also to Boba Fett.
+One of the strongest cases for the potential, at least I'll say, for Boba Fett is what Dave Filoni did with Darth Maul, also kind of. Badass appeared very briefly on screen, had one great fight, but really was more a presence than anything. And for him to take a character that died on screen and then brought him back and made it a compelling, deep character with a real antagonist to Obi Wan in Clone Wars, that hopefully is what they're gonna - he's going to bring also to Boba Fett.
 
 [00:48:30] Adam:  
 I also, I the actor's name that plays Boba Fett,
