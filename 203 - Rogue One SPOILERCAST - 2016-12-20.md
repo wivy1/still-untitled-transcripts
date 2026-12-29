@@ -839,7 +839,7 @@ Oh, come on! It wasn't that bad. It wasn't Beowulf. Here's, I mean, we've gone a
 Paul Walker in Furious Seven last year was great.
 
 [00:20:51] Adam:  
-We still are in the uncanny…. We're still heavily in the uncanny valley when it comes to this stuff, and there were just little look. There were lots of shots of Grand Moff Tarkin that were absolutely spot on, but the performance there's a lot of performance.
+We still are in the uncanny…. We're still heavily in the uncanny valley when it comes to this stuff, and there were just little - look, there were lots of shots of Grand Moff Tarkin that were absolutely spot on, but the performance there's a lot of performance.
 
 [00:21:03] Norm:  
 They required a performance.

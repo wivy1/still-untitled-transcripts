@@ -1334,7 +1334,7 @@ Yeah. Robin Wright invests that part with so much awesome. She does all these se
 Well, and the beats that give you a moment to process what you just got is the thing that, like, I just can't imagine having the presence of mind while you're in a scene to come in and say, look, we need to give the audience a moment. Like I know what my reaction to this would be.
 
 [00:37:58] Adam:  
-Well, and when you're talking about that, yeah, that's where Harrison Ford's performance.
+Well, and when you're talking about that, yeah, that's where Harrison Ford's performance -
 
 [00:38:02] Will:  
 Oh my God,

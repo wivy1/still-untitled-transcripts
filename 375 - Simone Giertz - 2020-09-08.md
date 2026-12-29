@@ -455,7 +455,7 @@ Simone, you are one of the people who inspires me the most.
 Right back at you, Adam.
 
 [00:33:36] Adam:  
-I really appreciate the open way in which you approach all this stuff with like an eye towards well, let's see what happens rather than here is what I need to happen. That's a it's an impressive frame to have.
+I really appreciate the open way in which you approach all this stuff with like an eye towards, "Well, let's see what happens," rather than, "Here is what I need to happen." That's a it's an impressive frame to have.
 
 [00:33:47] Simone:  
 It's all about being okay with uncertainty. Yeah.

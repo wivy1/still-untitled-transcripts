@@ -404,7 +404,7 @@ Franklin Street, yeah,
 Yes, Van Ness, absolutely, yeah.
 
 [00:23:25] Adam:  
-What and what was the third film?
+And what was the third film?
 
 [00:23:28] Norm:  
 The third one - it's on Amazon. It's called *The Last Black Man in San Francisco*. Came out last year.

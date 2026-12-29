@@ -590,7 +590,7 @@ What Does that last hour start when Hulk does the snap?
 Yes.
 
 [00:37:31] Will:  
-Okay. Yeah. That it's an incredible. The fact that you can tell what's going on in that chaos remains amazing.
+Okay. Yeah. That's - it's an incredible - the fact that you can tell what's going on in that chaos remains amazing.
 
 [00:37:38] Adam:  
 The more I watch it, the more astounded I am by what the Russos were able to achieve. It is like a Mozart symphony in which you never don't hear the oboe.

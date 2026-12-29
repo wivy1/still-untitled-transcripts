@@ -893,7 +893,7 @@ Before we talked about Arrival last time I was on a couple weeks ago,
 Yeah.
 
 [00:25:44] Will:  
-I went and rewatched that after we talked about. Because I was like, I think I might have missed something here, and holy hell, I completely missed the entire point of the film.
+I went and rewatched that after we talked about it because I was like, I think I might have missed something here, and holy hell, I completely missed the entire point of the film.
 
 [00:25:52] Adam:  
 Oh wow!

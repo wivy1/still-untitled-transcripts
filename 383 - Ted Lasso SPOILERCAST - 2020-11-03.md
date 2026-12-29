@@ -440,13 +440,13 @@ Yeah. I mean, it says something about his coaching as it his coaching as like tr
 What he says to the reporter, he says, " My goal here is to make each of these young men the best versions of themselves, both on and off the court." And he really one of the things that's remarkable to watch with Sudeikis as he - as I watch the show a second time is how much this kind of Gee Willikers mask he wears is belied by this sort of incredible watchfulness in his eyes, scene after scene after scene. And when people say things that are surprising or awful to each other, you watch him just like he'll just blink a little bit and show you he's taking in this weird thing. And later on, he's going to respond to it, but Sudeikis is doing all this great subtle stuff.
 
 [00:35:04] Norm:  
-Yeah, it speaks to the confidence in the showrunners also, where they can really slow play their ending. It ends with so many hanging threads where they're basically really confident they're going to be able to extend the story, right? Like very, it could very have been easy, easily have been their victory have been like not being relegated. They don't necessarily win the game, but they ended that tie, and you almost end there. But the
+Yeah, I think it speaks to the confidence in the showrunners also, where they can really slow play their ending. It ends with so many hanging threads where they're basically really confident they're going to be able to extend the story, right? Like very, it could very have been easy, easily have been their victory have been like not being relegated. They don't necessarily win the game, but they ended that tie, and you almost end there. But the
 
 [00:35:26] Joey:  
 There's ties in soccer.
 
 [00:35:28] Norm:  
-Yeah, the fact that they do get relegated means that they get to extend that story where whenever they end up winning or getting back in their Premier League, like that becomes much more satisfying. And this show is renewed for two more seasons. So
+Yeah, the fact that they do get relegated means that they get to extend that story where whenever they end up winning or getting back in their Premier League, like that becomes much more satisfying. And this show is renewed for two more seasons. So -
 
 [00:35:43] Adam:  
 Two more seasons. So I had a theory, which is that this show is based off of, am I correct, a set of commercials?
