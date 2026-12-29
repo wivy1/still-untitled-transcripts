@@ -986,7 +986,7 @@ Edgar suit.
 Yeah, Earl
 
 [00:28:31] Adam:  
-Edgar Edgar. Right, Edgar. Of course, he's good friends with Rick Baker because they spent hundreds of hours in makeup together. And so I was talking to Rick, and Vincent came over and introduced himself. I'm Vincent, and Up until then, I'd seen him, and I kept on wondering, " Who's that really charismatic, handsome guy?" I don't. I feel like I should know who that is.
+Edgar Edgar. Right, Edgar. Of course, he's good friends with Rick Baker because they spent hundreds of hours in makeup together. And so I was talking to Rick, and Vincent came over and introduced himself, "I'm Vincent." And up until then, I'd seen him, and I kept on wondering, " Who's that really charismatic, handsome guy?" I don't. I feel like I should know who that is.
 
 [00:28:49] Norm:  
 It's the Kingpin.

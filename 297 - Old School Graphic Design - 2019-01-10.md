@@ -122,7 +122,7 @@ So before we started recording,
 Yes,
 
 [00:02:58] Adam:  
-I was showing you guys my new drawing table, and it's a mechanical arm for maintaining. Straightness and horizontality and verticality,
+I was showing you guys my new drawing table, and it's a mechanical arm for maintaining straightness and horizontality and verticality,
 
 [00:03:08] Will:  
 Like your perspective line. I mean, so I've always seen that used for mechanical drafting and like CAD, like pre-CAD, CAD work. Yeah,
@@ -236,7 +236,7 @@ Rockwell esque paintings. Yeah,
 Yeah. But so when you got an annual report in its raw form from your client, it was just hundreds of pages of stuff you had to lay out. My job as a type speccer was to count up the literal, do the math, and figure out the literal exact amount of column inches at the correct font, at the correct justification, and then figure out how many pages it would take to lay that out through all the photographs that had been laid out.
 
 [00:07:12] Norm:  
-Literally a job that you drag. The corner of a box and drag on a computer today,
+Literally a job that you drag the corner of a box and drag on a computer today,
 
 [00:07:17] Will:  
 Right? Or you just press down on the font size

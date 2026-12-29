@@ -770,7 +770,7 @@ When Scalzi worked on
 He worked on Stargate Universe, right?
 
 [00:20:01] Adam:  
-He actually says it in the He says, This is not about Stargate Universe.
+He actually says it in the - he says, "This is not about Stargate Universe."
 
 [00:20:06] Will:  
 This is I'm not, and we'll explain why in a minute.

@@ -1115,7 +1115,7 @@ It makes me crazy.
 There has to be a German word for it
 
 [00:35:30] Adam:  
-. I know. I will say that I am in the middle of signing all the 6,500 bookplates for my book.
+I know. I will say that I am in the middle of signing all the 6,500 bookplates for my book.
 
 [00:35:36] Kishore, possibly Will:  
 Ooh, Wow!
@@ -1127,7 +1127,7 @@ Yeah, I've done a quarter of them now.
 What's your rate? You know, we've talked about
 
 [00:35:42] Adam:  
-. Sorry, I have my cheat sheet around here somewhere. I'm able to sign 100 in less than four minutes.
+Sorry, I have my cheat sheet around here somewhere. I'm able to sign 100 in less than four minutes.
 
 [00:35:48] Will:  
 Oh, that's really good.

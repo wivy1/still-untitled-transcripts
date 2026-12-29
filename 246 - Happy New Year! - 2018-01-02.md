@@ -875,7 +875,7 @@ Yeah,
 Like in a very tangible way. So like one of those really hand sculpted creatures.
 
 [00:20:53] Adam:  
-And Sally Hawkins, the lead in Shape of Water. The two leads are Sally Hawkins and Richard Jenkins is one of those " Hey, it's that guy"s. He's the guy opposite Bradley Whitford in Cabin in the Woods, the other technician. And despite Robert McKee's exhortation to never use voiceover to explain your movie, Guillermo del Toro loves voiceover. He loves it. He's put it in most of his movies.
+And Sally Hawkins, the lead in Shape of Water. The two leads are Sally Hawkins and Richard Jenkins, and Richard Jenkins is one of those " Hey, it's that guy"s. He's the guy opposite Bradley Whitford in Cabin in the Woods, the other technician. And despite Robert McKee's exhortation to never use voiceover to explain your movie, Guillermo del Toro loves voiceover. He loves it. He's put it in most of his movies.
 
 [00:21:26] Norm:  
 The opening of the Pacific Rim?

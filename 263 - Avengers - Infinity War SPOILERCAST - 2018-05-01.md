@@ -401,7 +401,7 @@ Yeah, so we'll do what we typically do in like.
 We're going to creep up on the spoiler aspect.
 
 [00:12:30] Norm:  
-For those of you who have not seen it. We're going to creep up on it by talking about our experiences of watching it.
+For those of you who have not seen it, we're going to creep up on it by talking about our experiences of watching it.
 
 [00:12:36] Adam:  
 Right.
@@ -554,7 +554,7 @@ I don't count that.
 That was not Marvel Studios. Marvel Studios started with 2008 Iron Man 1. So I will before we jump in that I'll also say, for those of you who don't know, Kishore who watched it with Adam at a 7 p.m. showing, stuck around and watched it immediately after at the 10:45. That was the one I was at.
 
 [00:16:31] Will:  
-The next morning he went to the next day he went to a three o'clock as well.
+The next morning he went to - the next day he went to a three o'clock as well.
 
 [00:16:35] Adam:  
 Really?

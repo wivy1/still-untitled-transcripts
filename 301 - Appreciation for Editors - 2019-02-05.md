@@ -812,7 +812,7 @@ Wow, they do breakfast now?
 They do brunch on weekends. That is amazing.
 
 [00:29:42] Unknown speaker:  
-That’s amazing..
+That’s amazing.
 
 [00:29:46] Norm:  
 I'll tell you a Vertigo story. uh, okay.
@@ -830,7 +830,7 @@ Wong Kar Wai's " In the Mood for Love." You know when you bite into something, a
 Yeah,
 
 [00:30:13] Adam:  
-Right. You take in something that's so other; it changes your whole perspective on that landscape. In the mood for love made it clear to me that I know nothing about color in film. It is a mind blowing dive into the power of color as a as an emotional driver of the plot, like a Stanley Donen film. It's so incredible. And he, Wong Kar Wai, used the same DP for a lot of films. An Australian man whose name escapes me right off the top of my head. But in the mood for love,
+Right. You take in something that's so other; it changes your whole perspective on that landscape. In the Mood for Love made it clear to me that I know nothing about color in film. It is a mind blowing dive into the power of color as a as an emotional driver of the plot, like a Stanley Donen film. It's so incredible. And he, Wong Kar Wai, used the same DP for a lot of films. An Australian man whose name escapes me right off the top of my head. But in the mood for love,
 
 [00:30:47] Norm:  
 He did a Hero as well.
@@ -845,10 +845,10 @@ He was the cinematographer.
 Oh, really? Okay, I think you’re right. Such an amazing film.
 
 [00:30:51] Norm:  
-It’s an incredible film..
+It’s an incredible film.
 
 [00:30:55] Adam:  
-I barely remember what I ate because in the mood for love is so distractingly lovely on screen.
+I barely remember what I ate because In the Mood for Love is so distractingly lovely on screen.
 
 [00:31:01] Norm:  
 Yeah, I guess that makes watching films in foreign cinema and having that sense memory. It's a synesthetic experience as you're eating some delicious food.

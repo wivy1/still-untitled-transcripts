@@ -1088,7 +1088,7 @@ Good just for the good wind.
 As good as the Muybridge biography,
 
 [00:28:38] Adam:  
-Um, no Rebecca Solnit's Muybridge book, uh, not River of Dreams, but we Rebecca Solnit's book about Muybridge is one of the best books on technology and biography I've read. I've read in decades. Walter Isaacson is a reliably terrific writer, and the Wright brothers' biography is wonderful. And the other thing that's really amazing is they were unequivocally the first, and their documentation was fantastic. But a tipping point was happening in culture right then.
+Um, no Rebecca Solnit's Muybridge book, uh, not River of Dreams, but we Rebecca Solnit's book about Muybridge is one of the best books on technology and biography I've read in decades. Walter Isaacson is a reliably terrific writer, and the Wright brothers' biography is wonderful. And the other thing that's really amazing is they were unequivocally the first, and their documentation was fantastic. But a tipping point was happening in culture right then.
 
 [00:29:13] Norm:  
 Yeah, that's similar.

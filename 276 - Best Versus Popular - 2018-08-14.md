@@ -95,7 +95,7 @@ Yeah
 And it's a completely different thing.
 
 [00:02:57] Adam:  
-I found the types the specific the specificity of the questions they ask from the fact checking department at Wired to be thrilling
+I found the specificity of the questions they ask from the fact checking department at Wired to be thrilling
 
 [00:03:05] Will:  
 And amazing.
