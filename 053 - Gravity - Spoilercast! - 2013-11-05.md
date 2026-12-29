@@ -1778,7 +1778,7 @@ Yeah.
 Eleven o'clock at night. Fresh, fresh first impressions with absolutely no.
 
 [00:47:51] Adam:  
-I was thinking of the Sunday morning 10:30.  show.
+I was thinking of the Sunday morning 10:30 show.
 
 [00:47:53] Will:  
 Okay, that works too.

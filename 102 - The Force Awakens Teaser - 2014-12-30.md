@@ -719,7 +719,7 @@ Yep, the shuttles.
 They did.
 
 [00:16:49] Frank:  
-In the shuttles, so so they could film it because there's a lot of things that you get in filming it and lighting it in real life that you don't get out of the CG. So. I wouldn't be shocked if we saw a lot more practical than we think we're going to.
+In the shuttles, so so they could film it because there's a lot of things that you get in filming it and lighting it in real life that you don't get out of the CG. So I wouldn't be shocked if we saw a lot more practical than we think we're going to.
 
 [00:17:01] Norm:  
 If there was a slow-moving vehicle like a Death Star, then I absolutely believe that's a practical prop. But when we talk about fast-moving, yeah, maybe that's now. As someone who worked on in the art department for a Star Wars movie before, what did you think of the art design for the vehicles, the helmets, the guns, the uniforms?
