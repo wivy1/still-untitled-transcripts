@@ -461,7 +461,7 @@ And that's where this joke fell, and I felt confident that I was pitching a joke
 And he's not a humorless guy. He is a funny guy.
 
 [00:13:40] Norm:  
-He understands reach. He did hold the. He did a Reddit Secret Santa thing.
+He understands reach. He did hold the - he did a Reddit Secret Santa thing.
 
 [00:13:44] Adam:  
 Absolutely right. Right. That was yeah, totally, totally.

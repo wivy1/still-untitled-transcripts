@@ -602,7 +602,7 @@ So I got to say to Jamie, actually, Mr. Hyneman, I'm sorry I can't come in this 
 And hold on, is this the animated one? The
 
 [00:19:11] Adam:  
-No, this was just all condition gear. You just see water on a in a stream and stuff like that. But and eventually, I left after five years. I couldn't stand Jamie and his partners as bosses. I didn't. I remained professionally cordial. I just didn't like working for them,
+No, this was just all condition gear. You just see water in a stream and stuff like that. But and eventually, I left after five years. I couldn't stand Jamie and his partners as bosses. I didn't. I remained professionally cordial. I just didn't like working for them,
 
 [00:19:26] Will:  
 Which is a thing that it happens and is fine.

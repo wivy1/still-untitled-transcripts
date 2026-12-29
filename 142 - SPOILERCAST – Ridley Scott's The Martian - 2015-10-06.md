@@ -788,7 +788,7 @@ Yeah.
 When Beck is receiving the resupply mission.
 
 [00:24:48] Adam:  
-When one of the things that Ridley Scott is so amazing at is what is what's called framing, which is telling you the important elements of the story in every shot: what characters are in danger, what characters are thinking, where they are within the narrative, but also where you are in space. And there are few directors as good as Ridley Scott at doing that. So outside the windows, there's always something. It's not just interesting shit going on outside the windows for interesting sake. It's - I know where I am in Mars, in the spaceship, on Earth, shot to shot. I'm never abandoned. Unlike like Michael Bay, where it's like we shot with 60 cameras and we're using all of them in every shot.
+When one of the things that Ridley Scott is so amazing at is what's called framing, which is telling you the important elements of the story in every shot: what characters are in danger, what characters are thinking, where they are within the narrative, but also where you are in space. And there are few directors as good as Ridley Scott at doing that. So outside the windows, there's always something. It's not just interesting shit going on outside the windows for interesting sake. It's - I know where I am in Mars, in the spaceship, on Earth, shot to shot. I'm never abandoned. Unlike like Michael Bay, where it's like we shot with 60 cameras and we're using all of them in every shot.
 
 [00:25:34] Norm:  
 Spatial awareness.
@@ -884,7 +884,7 @@ Yeah yeah
 Go ahead.
 
 [00:28:36] Adam:  
-Let me say this. Good Drew Goddard is one of the best screenwriters going right now. My guess is that the first draft of this didn't have that, or at least the first treatment had it following at the book. And when they looked at this character breakdown, and they realized we've got this large crew, we can't tell all their stories. We can't really tell the story about the affair. We can kind of tease to it. Watney's knowing we're going to have to just we have to start mercilessly slicing stuff out. And when we do that, we end up in danger. I'm saying we, the royal we of, I'm trying to put myself in Drew's head. We still need things for the. Audience to connect to, and Lewis's guilt over leaving Watney is actually, I think, one of the more difficult things to communicate because none of us are mission commanders,
+Let me say this. Good Drew Goddard is one of the best screenwriters going right now. My guess is that the first draft of this didn't have that, or at least the first treatment had it following at the book. And when they looked at this character breakdown, and they realized we've got this large crew, we can't tell all their stories. We can't really tell the story about the affair. We can kind of tease to it. Watney's knowing we're going to have to just we have to start mercilessly slicing stuff out. And when we do that, we end up in danger. I'm saying we, the royal we of, I'm trying to put myself in Drew's head. We still need things for the audience to connect to, and Lewis's guilt over leaving Watney is actually, I think, one of the more difficult things to communicate because none of us are mission commanders,
 
 [00:28:36] Norm:  
 Right.

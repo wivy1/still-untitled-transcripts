@@ -269,7 +269,7 @@ Outlander.
 Oh, okay. Yeah, I've heard of Outlander.
 
 [00:16:46] Adam:  
-I tried to watch it. I watched four or five episodes, and it became such a. It's a bodice ripper. I mean, it's a bodice ripper. That's what it is, and it's really good. It's just not my personal cup of tea.
+I tried to watch it. I watched four or five episodes, and it became such a - it's a bodice ripper. I mean, it's a bodice ripper. That's what it is, and it's really good. It's just not my personal cup of tea.
 
 [00:16:58] Mary Roach:  
 There are no bodices ripped in this one. There are some people wearing strange things. That may be ripped, but no bodices. There are no bodices.

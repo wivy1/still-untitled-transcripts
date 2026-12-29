@@ -410,7 +410,7 @@ Buy that used, and buy that at a swapper,
 Yeah, antique store, something like that.
 
 [00:13:26] Adam:  
-But as far as gadgets, what are the gadgets that that like people wouldn't expect? I'm just thinking this out loud.
+But as far as gadgets, what are the gadgets that, like, people wouldn't expect? I'm just thinking this out loud.
 
 [00:13:26] Will:  
 Yeah.

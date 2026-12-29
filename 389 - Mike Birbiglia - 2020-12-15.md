@@ -539,7 +539,7 @@ No, but I'll try it. I've always played the Paramount in Austin.
 No, the Austin City Limits. Chappelle's. Chappelle did a show there.
 
 [00:43:41] Mike Birbiglia:  
-Oh, you're thinking of. Are you thinking of Stubbs?
+Oh, you're thinking of - are you thinking of Stubbs?
 
 [00:43:44] Adam:  
 No, no, no. It's called Austin City Limits.

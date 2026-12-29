@@ -329,7 +329,7 @@ And so I just and then and I had a few meetings with them and I kept sort of say
 Ariana.
 
 [00:15:36] Janet Varney:  
-We have the chance to do this thing. Yeah, we have the chance to do this thing that's never been done before. We're gonna have people. And so for the sort of beta phase, it was like that. Was like I would read. In the morning we would be in a bullpen, and I would read stories on. HuffPo and go. I want to know more about that. Can we get this guy, that girl, and that mom, and that senator who all had a point of view about this who never spoke, and get them all in this sort of Google Hangout together?
+We have the chance to do this thing. Yeah, we have the chance to do this thing that's never been done before. We're gonna have people. And so for the sort of beta phase, it was like that. Was like I would read. In the morning we would be in a bullpen, and I would read stories on HuffPo and go. I want to know more about that. Can we get this guy, that girl, and that mom, and that senator who all had a point of view about this who never spoke, and get them all in this sort of Google Hangout together?
 
 [00:15:37] Adam:  
 That’s fun.

@@ -647,7 +647,7 @@ And I feel like Ansel Elgort - that's the name of the lead kid. He's fantastic. 
 It's a musical.
 
 [00:28:27] Adam:  
-It's like a musical a bit, and. It feels to me like the requirement of his character is to have an impossible level of charisma about him. And when I say charisma, I'm thinking Brad Pitt in Fight Club, and I'm thinking Heath Ledger in Knight's Tale.
+It's like a musical a bit, and it feels to me like the requirement of his character is to have an impossible level of charisma about him. And when I say charisma, I'm thinking Brad Pitt in Fight Club, and I'm thinking Heath Ledger in Knight's Tale.
 
 [00:28:42] Norm:  
 Presence on screen.

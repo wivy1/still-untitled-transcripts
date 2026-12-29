@@ -32,7 +32,7 @@ I'm cold.
 I’m cold as hell.
 
 [00:00:46] Will:  
-You guys are wearing t-shirts. You're maniacs. I have a look. I have a. I have a. I have a warm cap in my jacket pocket.
+You guys are wearing t-shirts. You're maniacs. I have a look. I have a warm cap in my jacket pocket.
 
 [00:00:54] Norm:  
 We can’t talk about the cold.

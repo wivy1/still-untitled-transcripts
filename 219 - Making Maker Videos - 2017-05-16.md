@@ -770,7 +770,7 @@ Yeah, of course, big, of course,
 Cool.
 
 [00:36:33] Simone:  
-Build something super cool and. In my honor,
+Build something super cool and in my honor,
 
 [00:36:38] Adam:  
 Will do. And if you, yeah, cool.

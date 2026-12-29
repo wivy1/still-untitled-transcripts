@@ -95,7 +95,7 @@ We bought two cases of these from Kevin last year and gave them away to everyone
 Oh, that's awesome!
 
 [00:03:50] Kevin:  
-Yeah. That - so one of the things I did and talked about at XO XO was this self published entity. It was a physical book. It weighs five pounds. It has a lot of atoms in it. It's very big and oversized. It's a book that lists the coolest recommendable tools that that I and the readers of the website for the past 12 years know about, and the experience of self-publishing it is a pretty cool thing because I was just two people, and I made a book that was very similar to something that was made a long time ago called the Whole Earth Catalog, which I did work on eventually and publish, which is a same thing. It's kind of like an encyclopedia of user recommended cool stuff, and it was made with the state of the art technology at that time, which is newsprint, really cheap, Polaroids, IBM Selectric, typewriting for the text, but it took 30 people a year to make one of them, and I and my assistant basically made the same book in color. With two people, that is the power of technology. That's what is now possible. That's what all the stuff that we're excited by is allowing individuals to accomplish a lot more with fewer barriers.
+Yeah. That - so one of the things I did and talked about at XO XO was this self published entity. It was a physical book. It weighs five pounds. It has a lot of atoms in it. It's very big and oversized. It's a book that lists the coolest recommendable tools that I and the readers of the website for the past 12 years know about, and the experience of self-publishing it is a pretty cool thing because I was just two people, and I made a book that was very similar to something that was made a long time ago called the Whole Earth Catalog, which I did work on eventually and publish, which is a same thing. It's kind of like an encyclopedia of user recommended cool stuff, and it was made with the state of the art technology at that time, which is newsprint, really cheap, Polaroids, IBM Selectric, typewriting for the text, but it took 30 people a year to make one of them, and I and my assistant basically made the same book in color. With two people, that is the power of technology. That's what is now possible. That's what all the stuff that we're excited by is allowing individuals to accomplish a lot more with fewer barriers.
 
 [00:05:17] Will:  
 We do that right here, right? If you look at this, 20 years ago, this would have been a room in a special building, a special room in a special building with at least one and probably two people on the other side. More if we were actually doing real video, right? And yeah, everything. And this is a thousand, maybe $1,200 worth of gear. Exactly, and it's a little bit overkill for what we do.
@@ -179,7 +179,7 @@ That was
 That's a hell of a thing to extrapolate.
 
 [00:09:56] Kevin:  
-Yes, well, but and that's that set me on my course. It's like no, you can invent your life. You don't need to go to college. You don't need to work for corporation. There is this other parallel universe where you can make it up and do your own stuff. And I'm hoping to some extent that that's part of this message of this book is that people will say, " Oh my gosh, I can I can hire people, I can hire freelancers to help me do anything I want on Elance." It's like it's amazing.
+Yes, well, but and that's that set me on my course. It's like no, you can invent your life. You don't need to go to college. You don't need to work for corporation. There is this other parallel universe where you can make it up and do your own stuff. And I'm hoping to some extent that that's part of this message of this book is that people will say, " Oh my gosh, I can hire people, I can hire freelancers to help me do anything I want on Elance." It's like it's amazing.
 
 [00:10:28] Adam:  
 Yeah, yeah.
@@ -536,7 +536,7 @@ Okay, there's another use for it. So add that to the box. Another one is Kroil. 
 Oh, Kroil is great.
 
 [00:22:42] Kevin:  
-Right. So so the idea of penetrating oil is not like lubricating oil. That's normally how you think about oil. You're going to add it to your bike chain or whatever it is, or gear or bearing. Penetrating oil is used to unloosen things, and the way this Kroil works is that it's particularly thin oil that that. Almost like capillary action seeps into things, and so you put it on a bolt or anything that’s rusty that you want to get off, and you may actually need to leave it there for an hour.
+Right. So so the idea of penetrating oil is not like lubricating oil. That's normally how you think about oil. You're going to add it to your bike chain or whatever it is, or gear or bearing. Penetrating oil is used to unloosen things, and the way this Kroil works is that it's particularly thin oil that, almost like capillary action, seeps into things, and so you put it on a bolt or anything that’s rusty that you want to get off, and you may actually need to leave it there for an hour.
 
 [00:23:13] Adam:  
 I've soaked some stuff in overnight, yeah,
@@ -755,7 +755,7 @@ Right, and that's because you probably have a cordless drill.
 I do have a cordless driver, yeah.
 
 [00:29:38] Kevin:  
-And that’s probably these days the most essential tool there is, and you can use them for everything. You can make them go slow. You can make them go fast. You can drill. You can screw. But the thing these days that I'm noticing is is that when you buy this, you probably want to make some research about which brand you are going to commit to because everything else is going cordless. You're, you're,
+And that’s probably these days the most essential tool there is, and you can use them for everything. You can make them go slow. You can make them go fast. You can drill. You can screw. But the thing these days that I'm noticing is that when you buy this, you probably want to make some research about which brand you are going to commit to because everything else is going cordless. You're, you're,
 
 [00:30:05] Adam:  
 Oh yeah,
@@ -1739,7 +1739,7 @@ Or Allen. There's something else to actually prevent you from unscrewing it, and
 To prevent most people.
 
 [00:55:40] Kevin:  
-from most people. So all you need is a different tip for your set. But some of those securities are are kind of standard, and so you can actually get a set that covers most of the kind of screws that you would encounter, like say opening up a a Mac or something like that.
+from most people. So all you need is a different tip for your set. But some of those securities are kind of standard, and so you can actually get a set that covers most of the kind of screws that you would encounter, like say opening up a Mac or something like that.
 
 [00:55:55] Will:  
 iFixit sells, I think, the best one. It's 50 54, 58, or something security bits.
