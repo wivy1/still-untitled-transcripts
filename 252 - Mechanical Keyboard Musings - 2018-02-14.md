@@ -1346,7 +1346,7 @@ We don't know. Yeah,
 Yeah. I've spent the first half of the season wondering how they're going to get from here to where I know they're getting. And I spent the second season wondering how's I going to get a whole second season out of this?
 
 [00:32:25] Will:  
-I mean, so like the first 10 minutes of the first episode was like I don't know how this show lasts at all
+I mean, so like the first 10 minutes of the first episode was like, I don't know how this show lasts at all.
 
 [00:32:29] Adam:  
 Right.

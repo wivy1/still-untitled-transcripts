@@ -428,7 +428,7 @@ Yeah
 In many cases those people aren't there's no way to show that they are actual subscriber or they actually watch the video I mean people troll, that's the definition of trolling right they just go and post the comment even if they have not actually connected with it
 
 [00:20:32] Adam:  
-And the real question as a creator is is this comment geared to help me
+And the real question as a creator is, is this comment geared to help me?
 
 [00:20:32] Norm:  
 Yeah
