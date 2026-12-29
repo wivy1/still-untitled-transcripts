@@ -608,7 +608,7 @@ What you need are the memory pills that you know erase your short-term memory ju
 The Eternal Sunshine of the Spotless Mind.
 
 [00:28:26] Norm:  
-Yeah, yeah, yeah. I'll say that I wasn't spoiled that it was Luke, but I knew that there was because everyone, you know, the thing that was popular on Twitter was like, don't read. So I knew something was going to happen. Yeah, and I became too infatuated with the idea as the X-wing landed. I didn't have the timelines perfectly aligned, but my mind like, oh, is this Kylo Ren? Is this Ben Solo after he leaves Luke? Oh, because that would have been he.
+Yeah, yeah, yeah. I'll say that I wasn't spoiled that it was Luke, but I knew that there was because everyone, you know, the thing that was popular on Twitter was like, don't read. So I knew something was going to happen. Yeah, and I became too infatuated with the idea as the X-wing landed. I didn't have the timelines perfectly aligned, but in my mind, like, "Oh, is this Kylo Ren? Is this Ben Solo after he leaves Luke?" Oh, because that would have been he -
 
 [00:28:53] Adam:  
 No, I knew it was too early for that because yeah, Ben Solo is would only be five years old or something.
@@ -794,7 +794,7 @@ With these, a question though: Do you think because of the success of Mandaloria
 So is Mando the Tony Stark of the Star Wars Extended Universe?
 
 [00:39:09] Norm:  
-Yeah, and is Filoni and Favreau is that the one they're most passionate about, perhaps? Because the one they grew from the ground up. Yeah, they have confirmed it's going to be a season three with Pedro Pascal. No other details there, but if they make that the show where they explore the history of Mandalore and Bo-Katan and the Darksaber, right? I don't think it has to be a little more than that. I think they got to bring the Grogu of it back into it.
+Yeah, and is Filoni and Favreau - is that the one they're most passionate about, perhaps? Because the one they grew from the ground up. Yeah, they have confirmed it's going to be a season three with Pedro Pascal. No other details there, but if they make that the show where they explore the history of Mandalore and Bo-Katan and the Darksaber, right? I don't think it has to be a little more than that. I think they got to bring the Grogu of it back into it.
 
 [00:39:36] Joey:  
 It'd be interesting to see how he ages as well. I mean, he's a child at 50 right now, right? When Mando gets to become old and on his deathbed, is he still going to be the child?

@@ -374,7 +374,7 @@ I mean, there, there's that, there's the quiet bit in the middle of Aliens that 
 oh totally different genres, yeah,
 
 [00:19:15] Will:  
-and James Cameron did that with Terminator as well because like Terminator 2 is, I think a very different kind of movie than Terminator One. I mean, they both killer robot from space, whatever but it's something we don't do very much anymore is make a sequel that dramatically usurps your expectation. It's not like Guardians of the Galaxy 2 was a you know heartfelt period piece where you know.
+and James Cameron did that with Terminator as well because like Terminator 2 is, I think a very different kind of movie than Terminator One. I mean, they both killer robot from space, whatever but it's something we don't do very much anymore is make a sequel that dramatically usurps your expectation. It's not like Guardians of the Galaxy 2 was a you know heartfelt period piece where you know -
 
 [00:19:43] Norm:  
 You got to go to Ragnarok. Going back to Thor.
