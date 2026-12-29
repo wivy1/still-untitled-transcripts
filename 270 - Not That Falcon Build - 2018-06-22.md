@@ -1472,7 +1472,7 @@ So, Mad Men. It's just, it's not a singular pleasure. You can enjoy it again and
 In that tangentially, but in that world.
 
 [00:36:50] Will:  
-Is that what singular pleasure means? You can only enjoy it once?.
+Is that what singular pleasure means? You can only enjoy it once?
 
 [00:36:52] Adam:  
 That's what occurred to me when I was about to say singular pleasure.

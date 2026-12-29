@@ -686,7 +686,7 @@ He did the Descendants. He did the. Goodness gracious.
 Sideways.
 
 [00:16:33] Adam:  
-Yes, sorry, Sideways. So it's a lot of coming of age and coming to slow realization stories. There's a lot of emotional content in his movies. The Descendants is a great example. That Shailene Woodley's first. big breakout with George Clooney
+Yes, sorry, Sideways. So it's a lot of coming of age and coming to slow realization stories. There's a lot of emotional content in his movies. The Descendants is a great example. That Shailene Woodley's first big breakout with George Clooney
 
 [00:16:55] Norm:  
 And Hawaii, right?

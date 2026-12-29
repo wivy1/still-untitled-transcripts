@@ -227,7 +227,7 @@ Oh, I've got a project to talk to you offline.
 Okay,
 
 [00:08:25] Adam:  
-A restoration project. of the largest proportion.
+A restoration project of the largest proportion.
 
 [00:08:27] Tom Spina:  
 This isn't for you guys, but we'll yeah

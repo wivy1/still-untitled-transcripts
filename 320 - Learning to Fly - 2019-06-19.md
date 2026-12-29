@@ -1322,7 +1322,7 @@ but that last two episodes. Okay, first off, you guys did some spoilers. I think
 we did. Yep.
 
 [00:35:10] Will:  
-I don't. If you are worried about list, like I think listening to those greatly enhanced my experience watching that show. for the first time.
+I don't. If you are worried about list, like I think listening to those greatly enhanced my experience watching that show for the first time.
 
 [00:35:28] Adam:  
 Oh, interesting. Your results may vary, but yes,

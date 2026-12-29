@@ -1688,7 +1688,7 @@ Thanos will return.
 That was
 
 [00:48:43] Adam:  
-Brolin. I'm so blown away by Brolin's performance in it. This movie, to me, like the most important aspect of getting it over the top, so that you were really involved emotionally, was that performance. And I'm so happy they got. something so good.
+Brolin. I'm so blown away by Brolin's performance in it. This movie, to me, like the most important aspect of getting it over the top, so that you were really involved emotionally, was that performance. And I'm so happy they got something so good.
 
 [00:48:56] Norm:  
 I know you haven't seen Justice League, but that is a contrast. The villain Justice League, also a CG character.

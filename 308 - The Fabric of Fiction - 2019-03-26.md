@@ -1013,7 +1013,7 @@ This is good podcast.
 This is good podcast. Nothing like texting live on the podcast. Hey Gunther, cut this bit out.
 
 [00:28:26] Adam:  
-No, he's not cutting it. out.
+No, he's not cutting it out.
 
 [00:28:26] Will:  
 He's not going to cut it out.

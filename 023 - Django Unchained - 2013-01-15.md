@@ -818,7 +818,7 @@ Totally.
 Every interview.
 
 [00:26:30] Adam:  
-I would. I would love to meet him someday and talk for about 20 hours.
+I would love to meet him someday and talk for about 20 hours.
 
 [00:26:35] Will:  
 So I went and watched Blazing Saddles after I saw Django.

@@ -788,10 +788,10 @@ Also, it doesn't fit.
 The best part of these, auctions.
 
 [00:25:27] Adam:  
-Actually, Harrison Ford's head. I happen to know it's 58 centimeters precisely, the size of my. head.
+Actually, Harrison Ford's head. I happen to know it's 58 centimeters precisely, the size of my head.
 
 [00:25:33] Will:  
-Yeah, my head is a lot bigger. than that.
+Yeah, my head is a lot bigger than that.
 
 [00:25:34] Adam:  
 So my Raiders hats are canon. Ooh.

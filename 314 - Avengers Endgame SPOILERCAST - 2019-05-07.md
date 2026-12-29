@@ -1052,7 +1052,7 @@ Living your best life, Adam. Yeah.
 First choke up moment, crying out moment for me when he finds his daughter
 
 [00:24:20] Will:  
-You didn’t cry at the Hawkeye moment?.
+You didn’t cry at the Hawkeye moment?
 
 [00:24:22] Norm:  
 No, I cried at the daughter moment. The daughter when he finds Cassie and she's five years older, and they have reunion. That's the first moment where I lost.

@@ -974,7 +974,7 @@ Okay,
 So so you get riddance as far as I'm concerned.
 
 [00:26:56] Will:  
-I have two glitter thoughts. One is that you can get metal glitter. in addition to plastic glitter.
+I have two glitter thoughts. One is that you can get metal glitter in addition to plastic glitter.
 
 [00:27:00] Adam:  
 That's one.

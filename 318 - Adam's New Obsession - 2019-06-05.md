@@ -677,7 +677,7 @@ The ever, no.
 Like
 
 [00:17:03] Norm:  
-Any tracking loss?.
+Any tracking loss?
 
 [00:17:04] Will:  
 They're not losing tracking at the edges. No, I haven't. I haven't hit that either. I was kind of surprised.

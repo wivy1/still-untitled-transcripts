@@ -917,7 +917,7 @@ You haven't watched the full trailer.
 I am not going to watch anything else.
 
 [00:21:29] Adam:  
-I have. It's. I am in the middle of a very busy work time. I have a lot of stuff going on. I literally have not been dealing with the internet very much. at all.
+I have. It's. I am in the middle of a very busy work time. I have a lot of stuff going on. I literally have not been dealing with the internet very much at all.
 
 [00:21:38] Norm:  
 You know, this could be your opportunity to go into that movie completely clean.
@@ -1241,7 +1241,7 @@ And from a collaboration standpoint.
 Collaboration and creative. And they really did let us see the whole process.
 
 [00:29:39] Will:  
-I mean, I can't believe they let you guys tromp around the set when if you bump a camera, then there goes three days worth of work or two weeks. worth of work or whatever.
+I mean, I can't believe they let you guys tromp around the set when if you bump a camera, then there goes three days worth of work or two weeks worth of work or whatever.
 
 [00:29:45] Norm:  
 We had they had those concerns, and past they don't do it very frequently because of those problems. You know, when they do press tours like mid-production, not not really.

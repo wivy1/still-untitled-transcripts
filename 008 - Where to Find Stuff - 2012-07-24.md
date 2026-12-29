@@ -128,7 +128,7 @@ Well, and you get that a lot because you give them that you say what you're look
 Yeah.
 
 [00:03:51] Will:  
-Or it's it's a it's a pound sand basically. So,
+Or it's a pound sand basically. So,
 
 [00:03:55] Adam:  
 So I mean, you know when you're looking for aesthetic things, the places that you want to look are you want to browse hardware stores, and you want to browse them even when you're not looking for things. Like that is actually a really key aspect. If you're a prop maker and a designer for theater or for film, like just knowing what's out there can help you tremendously in solving problems when something comes up. But that's on an aesthetic level.

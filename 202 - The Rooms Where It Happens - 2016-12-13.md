@@ -1238,7 +1238,7 @@ I can't wait for you guys to see this.
 On the site. In addition to not this most recent visit to the White House, but previously when you went to the White House South by South Lawn event, some videos from there are also going to be popping up on the site this week. So a lot of content throughout the rest of the year, and I think we're going to kick off next year with some exciting stuff from our trip from to Australia.
 
 [00:35:02] Adam:  
-Yeah, we have so much. in the hopper.
+Yeah, we have so much in the hopper.
 
 [00:35:04] Will:  
 You had to save it for Australian summer when you shot here, right?

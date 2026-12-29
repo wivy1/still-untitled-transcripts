@@ -467,7 +467,7 @@ I'm really excited about NomCon.
 I am too. I think it's going to be a great second NomCon.
 
 [00:13:45] Will:  
-Does it move? It moves from city to city right?.
+Does it move? It moves from city to city right?
 
 [00:13:46] Steph:  
 Yeah, yeah, exactly. So last year it was in the great city of Santa Fe, which has an amazing maker culture.

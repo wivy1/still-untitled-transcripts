@@ -47,7 +47,7 @@ Both were wonderful.
 Really good. And but really, it is a welcome back for you, Adam, because you're kind of back to a schedule that you were in like three months ago.
 
 [00:00:35] Adam:  
-I am. I am. So we wrapped Mythbusters Junior. on Friday.
+I am. I am. So we wrapped Mythbusters Junior on Friday.
 
 [00:00:40] Will:  
 Welcome to unemployment.

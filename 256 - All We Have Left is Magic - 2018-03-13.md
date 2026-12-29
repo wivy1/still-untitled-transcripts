@@ -389,7 +389,7 @@ In the best way.
 Yeah.
 
 [00:10:17] Adam:  
-But so what they do so what I mean by not getting it is that like what Frank's been doing in posting stories and posting quotes about what it's like to work with Jim and with the other Muppeteers and stories from movies that he directed and movies that he's been in, he is elevating and changing Twitter a bit, like every new arrival, and saying maybe these are the stories that people are interested in. The answer is yes, we are. It's really exciting to see something totally different. show up. Oh, yeah.
+But so what they do so what I mean by not getting it is that like what Frank's been doing in posting stories and posting quotes about what it's like to work with Jim and with the other Muppeteers and stories from movies that he directed and movies that he's been in, he is elevating and changing Twitter a bit, like every new arrival, and saying maybe these are the stories that people are interested in. The answer is yes, we are. It's really exciting to see something totally different show up. Oh, yeah.
 
 [00:10:43] Norm:  
 Thank God for 280 characters.

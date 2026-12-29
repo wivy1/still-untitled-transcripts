@@ -29,10 +29,10 @@ He's a delightful human being.
 Also along with Stewart Brand, like one of the Forrest Gumps of the internet.
 
 [00:00:29] Will:  
-You need to explain that. more.
+You need to explain that more.
 
 [00:00:31] Adam:  
-I just feel like whenever you talk to Kevin, he was present at the beginning of so many important things. And even if he wasn't present, he was tangential and part of the. It's just like he shows up in all of these different. worlds.
+I just feel like whenever you talk to Kevin, he was present at the beginning of so many important things. And even if he wasn't present, he was tangential and part of the. It's just like he shows up in all of these different worlds.
 
 [00:00:45] Norm:  
 He was in the room where it happened.
