@@ -1583,7 +1583,7 @@ Who spot who's the first one to spot Watney and then tracks him. Of course, I wa
 No, really, no.
 
 [00:41:02] Adam:  
-That's unimaginative. I’m not being, I’m being terribly uncreative.  in that.
+That's unimaginative. I’m not being, I’m being terribly uncreative in that.
 
 [00:41:06] Norm:  
 Oh boy.

@@ -1145,7 +1145,7 @@ And that's the one with the glowing face?
 Right? Yeah, yeah. And he just did that in a weekend and sent to the studio, and that is one of the most iconic movie posters.
 
 [00:24:14] Adam:  
-He's amazing. Yeah, it's really, really. I'm just I'm in awe of his line,
+He's amazing. Yeah, it's really, really - I'm just - I'm in awe of his line,
 
 [00:24:18] Norm:  
 And he's still working. I mean, he's relatively young.
@@ -1181,7 +1181,7 @@ Yes.
 Yeah.
 
 [00:24:39] Adam:  
-Of about his diaries that he keeps, and there's a special edition, which I'll show you. It's got extra artifacts in it.
+Of - about his diaries that he keeps, and there's a special edition, which I'll show you. It's got extra artifacts in it.
 
 [00:24:51] Norm:  
 No.

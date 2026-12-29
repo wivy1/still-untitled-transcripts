@@ -176,7 +176,7 @@ Well, and so I went to the National Gallery. The most recent time was about five
 It's extraordinary.
 
 [00:06:43] Norm:  
-Yeah, the Musée d'Orsay in Paris has Degas dancers as well as his sculptures of those dancers working in multiple mediums, and then the buildings, the scale. I mean in America we're lucky if we have things that are over 100 years old in the cities that we live in, and Yes. and you're standing in you know at 11 p.m. in the center of the Louvre, and everything's well lit. Yeah. So like all their massive. Monuments and museums are lit at night, and people are walking around, engulfed by what looks like buildings for giants. Yeah.
+Yeah, the Musée d'Orsay in Paris has Degas dancers as well as his sculptures of those dancers working in multiple mediums, and then the buildings, the scale. I mean in America we're lucky if we have things that are over 100 years old in the cities that we live in, and Yes. and you're standing in you know at 11 p.m. in the center of the Louvre, and everything's well lit. Yeah. So like all their massive monuments and museums are lit at night, and people are walking around, engulfed by what looks like buildings for giants. Yeah.
 
 [00:07:15] Adam:  
 Yeah, so

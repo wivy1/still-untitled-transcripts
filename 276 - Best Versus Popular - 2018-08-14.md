@@ -1142,7 +1142,7 @@ Yeah.
 Like it's a it's an astounding piece
 
 [00:28:50] Adam:  
-Of work. I was blown away by I'm always blown away by the tightness. I mean, they're so famous about their story attention, but I'm always blown away by Pixar's the tightness and it's almost like every one of their plots is a Swiss watch. The way Coco leads you to leads one to believe in the beginning, the first five minutes, you're like, oh, I kind of see what how this movie's going to go, and then. 30 minutes later, you're like, I have no idea what's going to happen.
+Of work. I was blown away by I'm always blown away by the tightness. I mean, they're so famous about their story attention, but I'm always blown away by Pixar's the tightness and it's almost like every one of their plots is a Swiss watch. The way Coco leads one to believe in the beginning, the first five minutes, you're like, oh, I kind of see what how this movie's going to go, and then 30 minutes later, you're like, I have no idea what's going to happen.
 
 [00:29:16] Will:  
 Yeah.

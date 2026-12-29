@@ -740,7 +740,7 @@ No.
 I really wanted some. I wanted to see 23 years on his face.
 
 [00:18:07] Will:  
-Well, but he slept some. He said, "
+Well, but he slept some, he said.
 
 [00:18:08] Norm:  
 You still grow old.
@@ -752,7 +752,7 @@ Right.
 You still grow old.
 
 [00:18:10] Will:  
-" Yeah. Well, no, not necessarily. No, no, he's hyper-slept or whatever they called it here. I thought so. My thought was, had they cut from Anne Hathaway flipping out about love through all of the Matt Damon business,
+Yeah. Well, no, not necessarily. No, no, he's hyper-slept or whatever they called it here. I thought so. My thought was, had they cut from Anne Hathaway flipping out about love through all of the Matt Damon business,
 
 [00:18:10] Norm:  
 Right.
