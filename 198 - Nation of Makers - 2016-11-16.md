@@ -686,7 +686,7 @@ You can go scroll down and click it.
 Yeah, and this is the start of something really, really beautiful because. It. I've said this repeatedly, but we on Tested are absolutely have drunk the Kool Aid. dot org. That's Nation of Makers. dot org. It has never been a better time to be a maker, and we are trying just to keep making it better, to keep keeping those lines of communication open, keep building those communities of people who want to build the weirdest possible costume, let their freak flag fly, make things to improve their homes, their lives, their neighbors, their friends, each other, strangers, field researchers, dinner. I have. I get so excited about this, and it's just getting started today, and the future is very very bright. I'm. I don't have a wrap up, but I'm very excited.
 
 [00:18:59] Will:  
-That's really. I mean, that's awesome. That's it's that's so it's Nation of Makers. dot org.
+That's really. I mean, that's awesome. That's it's that's so it's Nation of Makers dot org.
 
 [00:19:03] Adam:  
 Yeah.

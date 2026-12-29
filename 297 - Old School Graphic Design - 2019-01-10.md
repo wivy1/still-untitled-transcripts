@@ -142,10 +142,10 @@ No, no, you used film.
 [00:03:43] Adam:  
 Yeah, it was one. So you had to go to a photostat camera, get photo paper in a dark room, load it in, put your object down, figure out exactly what size it needed to be, spec by the designer. Then you turned on the lights, turned them back off again, and developed the photo paper and handed it to the designer.
 
-[00:03:46] Will:  
+[00:04:02] Will:  
 It was a laborious process.
 
-[00:03:46] Adam:  
+[00:04:04] Adam:  
 For any magnification or shrinkage.
 
 [00:04:06] Will:  
@@ -349,10 +349,10 @@ and they removed it. They removed it in post, obviously. But apparently, everyon
 [00:10:10] Will:  
 a Jamiroquai. What it's it's funny that so that happened. The analog to digital transition happened with print, and then everything's been kind of like in 2004, 2005. We switched from the film prepress to PDF,
 
-[00:10:10] Adam:  
-Yeah,
+[00:10:26] Adam:  
+Yeah.
 
-[00:10:10] Will:  
+[00:10:27] Will:  
 And switched from QuarkXPress to InDesign, and then nothing's changed.
 
 [00:10:31] Adam:  

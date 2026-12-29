@@ -94,14 +94,14 @@ Wearing right now,
 [00:03:07] Adam:  
 And now plaid shirts. They're making the first plaid shirts to be built in the United States since the '80s.
 
-[00:03:07] Will:  
+[00:03:13] Will:  
 Wow.
 
-[00:03:07] Adam:  
+[00:03:14] Adam:  
 Yeah.
 
 [00:03:14] Will:  
-Like flannel.
+Like flannel?
 
 [00:03:15] Adam:  
 I'm not sure flannel specifically, but if you there's a beautiful New York Times article I tweeted from a couple weeks ago that's a deep dive into the work that American Giant did with manufacturers all over the country to bring this to fruition. Anyway one of the first compendiums I did. Favorite things included the American Giant hoodie, and we were talking about the fact that when I was talking about it wasn't really about the hoodie itself. It's also about the story of the hoodie, the story of local manufacturing, and the things that we like to highlight here on Tested.

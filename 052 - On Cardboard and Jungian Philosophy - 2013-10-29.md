@@ -41,7 +41,7 @@ So there's this funny thing that my wife and I like to do, which is try and noti
 Oh yeah, that's great.
 
 [00:00:51] Adam:  
-You know those videos that have been talking about the condition of bitchy resting face. There's a whole YouTube video of like. Do people sometimes misinterpret you? You might have bitchy resting face.
+You know those videos that have been talking about the condition of bitchy resting face. There's a whole YouTube video of like, "Do people sometimes misinterpret you? You might have bitchy resting face."
 
 [00:01:02] Will:  
 I have bitchy resting face.

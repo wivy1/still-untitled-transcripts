@@ -623,7 +623,7 @@ I mean, hard science fiction is hard science fiction. It's funny because last ye
 I never saw. I haven’t read that.
 
 [00:21:15] Will:  
-Aurora is a little more like Aurora. Any other year would have been one of the best science fiction books of the year.
+Aurora is a little more like - Aurora any other year would have been one of the best science fiction books of the year.
 
 [00:21:21] Adam:  
 Okay, that's the next one I'll read.

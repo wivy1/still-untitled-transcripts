@@ -968,7 +968,7 @@ Hot Aunt May.
 Mentally unprepared.
 
 [00:22:20] Adam:  
-Aunt May is played by Marisa Tomei. Who I fear will never love me as much as I love her,
+Aunt May is played by Marisa Tomei, who I fear will never love me as much as I love her,
 
 [00:22:26] Norm:  
 But Tony Stark says as much in the movie.

@@ -1076,7 +1076,7 @@ And taking a, making a note or -
 It's an episode. It's a wonderful episode of Star Trek.
 
 [00:25:50] Will:  
-I love what he did with Fast and Furious. He made that in from a pulpy kind of intentionally bad thing into something that's amazing.
+I love what he did with Fast and Furious. He made that in - from a pulpy kind of intentionally bad thing into something that's amazing.
 
 [00:25:57] Norm:  
 Well, still intentionally,
@@ -1196,7 +1196,7 @@ Ooh.
 So you get it's multiple players reading it. The guy that does Shadow is incredible. It's wonderful. That's actually I went back and forth reading the book and listening to that cast.
 
 [00:31:02] Norm:  
-And I hear they cut out a lot of the just the they make it more like a theatrical reading, like a script reading, and a lot of the he said stuff like is taken out.
+And I hear they cut out a lot of the, just the - they make it more like a theatrical reading, like a script reading, and a lot of the he said stuff like is taken out.
 
 [00:31:13] Adam:  
 I think you might be right. I can't quite remember.

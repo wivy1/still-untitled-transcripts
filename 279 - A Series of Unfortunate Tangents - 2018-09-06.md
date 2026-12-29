@@ -760,10 +760,10 @@ That's what I had a problem with the Twelve.
 [00:16:49] Norm:  
 Right, right, and the best ones are the ones where the monetary stakes are what is the apparent stakes, the apparent gravitas stakes are in contrast to the real stakes, their emotional stakes. As him and Julia Roberts in the first one.
 
-[00:16:49] Will:  
+[00:17:03] Will:  
 Yeah.
 
-[00:16:49] Norm:  
+[00:17:03] Norm:  
 In the second one, it's supposed to be about Catherine Zeta-Jones and her father.
 
 [00:17:09] Adam:  
@@ -1657,7 +1657,7 @@ He's missing daughter, so he's looking for his daughter, and it's emotional. You
 [00:39:13] Will:  
 Yeah.
 
-[00:39:13] Norm:  
+[00:39:31] Norm:  
 Is really well done.
 
 [00:39:34] Will:  

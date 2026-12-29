@@ -1172,7 +1172,7 @@ and it kind of started right after he died. I think there was a documentary that
 Oh, really?
 
 [00:28:36] Norm:  
-About about Kubrick came out in around 2001. Jan Harlan, but then they spent eight months going through all his archives and pulling stuff out. I think there is a really great story about the archivist who was in charge of curating the things because you know he had
+About Kubrick came out in around 2001. Jan Harlan, but then they spent eight months going through all his archives and pulling stuff out. I think there is a really great story about the archivist who was in charge of curating the things because you know he had
 
 [00:28:52] Will:  
 his stuff,

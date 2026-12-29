@@ -311,7 +311,7 @@ Yeah, awesome.
 And I found the people very. I found the. I mean, not to say that this is surprising because I really didn't have an impression of Budapest in my head. It's a very cosmopolitan city, very similar in size to San Francisco, 800,000 people with several million in the greater urban area. Interestingly, and look, I don't know if I'm being totally off the mark, but the Buda side is the hilly side with all these big sort of castles on it. As you're driving up the Danube, and I arrived at night, so the buildings are all lit up, just gorgeous. And in a way, that sort of felt a little like Pittsburgh to me. Pittsburgh sits on a river where there's this big hill, and a lot of houses sit up top of that palisades above Pittsburgh. And weirdly, Budapest felt a little like Pittsburgh. Maybe I'm the first one to point that out.
 
 [00:12:35] Joey Fameli:  
-I was in the farmers market, and they have over on one side they have like a big display of the wine regions, and but they also have a it's like a model of the landscapes of Budapest.
+I was in the farmers market, and they have over on one side they have like a big display of the wine regions, and but they also have, it's like a model of the landscapes of Budapest.
 
 [00:12:46] Adam:  
 Oh, cool!

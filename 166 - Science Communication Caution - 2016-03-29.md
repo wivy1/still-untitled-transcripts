@@ -620,7 +620,7 @@ And those that verbiage. Gives them because our association, maybe they're mathe
 Well, and the thing is, is that the thing that's apparently astonishing, and again, I haven't read deeply into this story, but it's very recently discovered, and it's not clear why. It's kind of amazing that something so basic wasn't discovered before, and all these mathematicians were hearing about it and be like, that can't be right, and they'd run a program and build a thing and test it on their computer. Sure enough, no, wow, there does really say what does this mean, and it could mean potentially all these things that we like. Again, the distribution of prime numbers is not necessary; it's not random, but it's not predictable. So this may illuminate for mathematicians some of the underlying structure built within mathematics that helps us understand why prime numbers are distributed the way they are.
 
 [00:14:12] Norm:  
-And by imbuing them with using those that verbiage, imbuing them with more than just characteristics,
+And by imbuing them with using those that verbiage, or imbuing them with more than just characteristics,
 
 [00:14:18] Will:  
 Intent,

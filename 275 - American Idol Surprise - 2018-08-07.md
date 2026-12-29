@@ -1351,11 +1351,11 @@ Yeah, it's like the Eddie Murphy bit when he when he starts at the beginning of 
 [00:31:06] Adam:  
 I will say, I heard a lovely thing from a friend of mine who's a comedy writer in LA, who said that Eddie Murphy, you'll be happy to know, even though he doesn't do stand up and isn't interested in doing stand up, is still the funniest guy you've ever met.
 
-[00:31:06] Norm:  
+[00:31:23] Norm:  
 It's good to know.
 
-[00:31:06] Adam:  
-It's good among LA comedians, like who hang out with him, he is still the one. He is like still preternaturally brilliant. At come - just the raw material out of his brain.
+[00:31:23] Adam:  
+It's good. Among LA comedians, like who hang out with him, he is still the one. He is like still preternaturally brilliant. At come - just the raw material out of his brain.
 
 [00:31:34] Will:  
 Wish he'd do that instead of you know making movies.

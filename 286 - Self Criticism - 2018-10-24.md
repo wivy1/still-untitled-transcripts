@@ -457,8 +457,8 @@ Oh man, really?
 [00:24:08] Norm:  
 Yeah. I don't think that's streaming anymore. That's you might be able to find it on like AMC's premiere program.
 
-[00:24:08] Will:  
-Okay,
+[00:24:14] Will:  
+Okay.
 
 [00:24:15] Adam:  
 The history of horror. Do you like horror?

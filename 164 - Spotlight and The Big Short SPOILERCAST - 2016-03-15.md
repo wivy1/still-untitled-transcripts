@@ -686,7 +686,7 @@ It's very breaking the fourth wall.
 I got through American Splendor.
 
 [00:18:53] Adam:  
-24 hour party people's masterful and does tons of breaking the fourth wall, and Coogan is incredible. It's the first time I saw Steve Coogan, and he's a genius.
+24 Hour Party People is masterful and does tons of breaking the fourth wall, and Coogan is incredible. It's the first time I saw Steve Coogan, and he's a genius.
 
 [00:19:02] Will:  
 It's a really it's a lovely film.

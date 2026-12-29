@@ -461,7 +461,7 @@ Right.
 For a franchise that, as Norman pointed out accurately, they have not cared about beyond the moment that it went on air for the first time.
 
 [00:14:29] Adam:  
-And the phrase they have not cared about it is such an understatement.
+And the phrase "they have not cared about it" is such an understatement.
 
 [00:14:32] Will:  
 Yeah, actively work to destroy, quash.

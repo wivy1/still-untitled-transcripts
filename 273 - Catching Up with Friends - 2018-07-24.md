@@ -535,7 +535,7 @@ Wow. The other thing that we, by the time you listen to this, have revealed is a
 [00:14:29] Adam:  
 Yeah,
 
-[00:14:29] Norm:  
+[00:14:52] Norm:  
 Collaborate with them, and it's an idea that you came up with. I would say not too much far before we left.
 
 [00:15:00] Adam:  

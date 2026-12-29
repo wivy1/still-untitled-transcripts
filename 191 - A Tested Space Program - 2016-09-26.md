@@ -515,7 +515,7 @@ You weren't pressing random buttons. You were pressing the buttons that you had 
 And the same thing is happening here. And that leap from the pretend to the work being actually real, and thus the enthusiasm is a very it's a much narrower gap than you think it is.
 
 [00:21:05] Norm:  
-And both from the performance, from the astronauts who are on the mission to the people watching it mirrors everything that you would feel, what the astronauts would feel, or us watching NASA missions would feel.
+And both from the performance, from the astronauts who are on the mission to the people watching it, it mirrors everything that you would feel, what the astronauts would feel, or us watching NASA missions would feel.
 
 [00:21:15] Adam:  
 Absolutely, and the astronauts get cranky. Those they wore [unclear: the - / …]

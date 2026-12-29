@@ -578,7 +578,7 @@ Because I check my walking stats and. Like this is not to go on the convention f
 Yeah.
 
 [00:22:07] Norm:  
-So in the times that I need to get places, and I can go and there's a straightaway. I'm going to use the Segway.
+So in the times that I need to get places, and I can go and there's a straightaway, I'm going to use the Segway.
 
 [00:22:14] Adam:  
 Well, so and this is the thing for me with the Onewheel is the way Comic Con is constructed. The convention center is right along the harbor.
