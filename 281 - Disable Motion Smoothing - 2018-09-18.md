@@ -461,7 +461,7 @@ Yeah. And I hadn't watched it. I hadn't watched it since HD was a thing.
 Yeah.
 
 [00:16:33] Will:  
-Because the version I had was on DVD, so I'd gotten a Blu Ray and I sat put it in, watched it, and man, that that movie is a completely different to me now than it was the last time I watched it.
+Because the version I had was on DVD, so I'd gotten a Blu Ray and I sat put it in, watched it, and man, that that movie is completely different to me now than it was the last time I watched it.
 
 [00:16:44] Adam:  
 Fascinating.

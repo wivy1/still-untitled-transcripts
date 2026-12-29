@@ -428,7 +428,7 @@ It is very efficient.
 Their roles and their how much experience they have.
 
 [00:10:07] Will:  
-So this is where it's important to note because for something that is so meticulously rendered as real. There was a fair amount of criticism from storied people about the science of the movie.
+So this is where it's important to note because for something that is so meticulously rendered as real, there was a fair amount of criticism from storied people about the science of the movie.
 
 [00:10:20] Adam:  
 Okay, well,

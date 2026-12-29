@@ -20,7 +20,7 @@ Michael Green, welcome to the cave. Welcome to Still Untitled.
 Thank you. I am so thrilled to be here. The people who are watching this will not know that Adam just took my family around, and they got to come in and see all this and be awed and enjoy every minute of it. So,
 
 [00:00:20] Adam:  
-Well, it was delightful that you're coming to town this week. We have a mutual admiration society. Michael and I met in line at the EW party at Comic Con. a few years back.
+Well, it was delightful that you're coming to town this week. We have a mutual admiration society. Michael and I met in line at the EW party at Comic Con a few years back.
 
 [00:00:28] Michael Green:  
 We did this terrible, terrible. Well, not terrible. It's a fun party, but it's like when you're at Comic Con and you're selling your wares.

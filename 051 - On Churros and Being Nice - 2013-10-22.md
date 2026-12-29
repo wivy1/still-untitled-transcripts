@@ -293,7 +293,7 @@ The venerable hundred and some
 PopSci these days.
 
 [00:05:58] Adam:  
-PopSci. Has removed comments from their online articles, and they've stated that they have some science to back up the idea that comments actually inhibit their ability to promote scientific debate and scientific thought.
+PopSci has removed comments from their online articles, and they've stated that they have some science to back up the idea that comments actually inhibit their ability to promote scientific debate and scientific thought.
 
 [00:06:14] Will:  
 Well, it was that it was. I think the specific thing that they said was that there's been some data that shows that negative

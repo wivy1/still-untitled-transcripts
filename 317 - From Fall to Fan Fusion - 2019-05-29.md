@@ -68,7 +68,7 @@ So I, yeah, I like I wanted to go back and go see both of those movies and just 
 It's out?
 
 [00:01:22] Will:  
-Because it looks like a real amazing. It looks like a the Roger Rabbit of our time.
+Because it looks like a real amazing. It looks like the Roger Rabbit of our time.
 
 [00:01:27] Norm:  
 Yeah, a little bit of noir.

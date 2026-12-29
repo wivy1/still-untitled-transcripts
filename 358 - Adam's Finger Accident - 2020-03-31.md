@@ -752,10 +752,10 @@ Seasons of non-Sorkin. Sorry, plus after three seasons of non-Sorkin writing. Yo
 Right? And it's all Sorkin, exactly.
 
 [00:37:14] Will:  
-Well, I mean, there's a thing that West Wing did that a lot of shows miss. You know, the second year, a lot of times with a sequel or a second season, the people who are making the show and the people who are watching the show like two completely different things about. Like, feel like the thing that's important is are two completely different things. And West Wing didn't exactly like West Wing landed that pretty well, but Lost is the is a classic example of like that second season being not exactly what the first season was. What I liked about the first season.
+Well, I mean, there's a thing that West Wing did that a lot of shows miss. You know, the second year, a lot of times with a sequel or a second season, the people who are making the show and the people who are watching the show like two completely different things about - like, feel like the thing that's important is - are two completely different things. And West Wing didn't exactly like West Wing landed that pretty well, but Lost is a classic example of like that second season being not exactly what the first season was - what I liked about the first season.
 
 [00:37:45] Adam:  
-But I mean, so apparently, from what I understand of some of the inside baseball in Lost, that was also because within the structure of the people putting the show together, there were disagreements about whether season to season there were disagreements about whether it was a soap opera or a science fiction drama.
+But I mean, so apparently, from what I understand of some of the inside baseball in Lost, that was also because within the structure of the people putting the show together, there were disagreements about whether - season to season, there were disagreements about whether it was a soap opera or a science fiction drama.
 
 [00:38:02] Norm:  
 Right.

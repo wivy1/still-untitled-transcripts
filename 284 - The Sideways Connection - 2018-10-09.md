@@ -311,7 +311,7 @@ It was totally different to see it through that lens because then, like all the 
 Yeah,
 
 [00:16:47] Kishore:  
-She would. She was always like, " I don't know what that is. This is amazing. Like, and oftentimes she would ask me what this character is. I'm like, I don't know either. Like, and like thinking about it in that context of just like appreciating the human story that's behind this is how I think she was looking at it, and it was amazing.
+She would. She was always like, "I don't know what that is. This is amazing." Like, and oftentimes she would ask me what this character is. I'm like, "I don't know either." Like, and like thinking about it in that context of just like appreciating the human story that's behind this is how I think she was looking at it, and it was amazing.
 
 [00:17:06] Norm:  
 Well, it's curious.

@@ -755,7 +755,7 @@ That's still it's a good number for a convention.
 It's great. It's been great for us. We've been doing it for about a decade, and because it's a larger con, we are able to find a lot of new people who have never heard of us who just showed up for like a Star Trek panel, and then they wandered into our global warming panel with a bunch of awesome women on stage. And we're like, oh, this is great. Where has this been all my life?
 
 [00:19:12] Norm:  
-I mean, we talk a lot on the podcast about wanting to visit makerspaces, big and small. From giant workshops to garages, and I think the same applies to conventions. Like there are so many conventions out there, gatherings that are from 50 people to 200 people to even less than 1,000, fewer than 1,000 people that are really interesting that most people don't cover and media doesn't cover.
+I mean, we talk a lot on the podcast about wanting to visit makerspaces, big and small, from giant workshops to garages, and I think the same applies to conventions. Like there are so many conventions out there, gatherings that are from 50 people to 200 people to even less than 1,000, fewer than 1,000 people that are really interesting that most people don't cover and media doesn't cover.
 
 [00:19:34] Adam:  
 Well, I think it's also one of those secondary aspects of the web making the world a little smaller because not only does the internet allow people to find communities, but it allows them to gather those communities on short notice sometimes and share their enthusiasms in one place.

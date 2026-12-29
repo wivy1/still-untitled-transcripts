@@ -203,7 +203,7 @@ Yeah,
 And we ended up with giving them cardboard.
 
 [00:06:49] Adam:  
-So my thinking on this was one corrugated cardboard was the first material I really sunk my teeth into, so it has a nostalgic thing. Second of all, a lot of submissions we got. I mean, so many of the submissions we got were incredibly creative and detailed and beautiful.
+So my thinking on this was, one, corrugated cardboard was the first material I really sunk my teeth into, so it has a nostalgic thing. Second of all, a lot of submissions we got. I mean, so many of the submissions we got were incredibly creative and detailed and beautiful.
 
 [00:07:12] Will:  
 Hundreds and hundreds of hours worth of work in some cases.
