@@ -797,12 +797,12 @@ Tom Holland is amazing.
 He's really good.
 
 [00:16:24] Adam:  
-He's my favorite Spider-Man hands down, and I'm a early Tobey Maguire adopter. I loved the Sam Raimi one and two Spider-Man
+He's my favorite Spider-Man hands down, and I'm a early Tobey Maguire adopter. I loved the Sam Raimi one and two Spider-Man -
 
-[00:16:24] Will:  
+[00:16:31] Will:  
 Yep.
 
-[00:16:24] Adam:  
+[00:16:32] Adam:  
 Films, and Tom Holland is just I think the most proto perfect Spider-Man.
 
 [00:18:03] Will:  

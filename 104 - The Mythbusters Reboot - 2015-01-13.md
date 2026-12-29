@@ -815,7 +815,7 @@ Which is the thing that was missing before.
 And makes it. I don't think that was missing before, but I think that there are ways in which this extra time, the extra time we have to tell these stories, and again, that's the other thing: we're not telling three stories or four stories per episode; we're telling two.
 
 [00:29:10] Will:  
-And it's always two-ish.
+And it's always two-ish?
 
 [00:29:11] Adam:  
 It's always two-ish, and it might be 2.3. You know, a smaller, a small, small story, but for the most part, we have trouble making small stories. We tend to get interested, and things get fat really quickly. But that extra time to tell the story has felt a little like a luxury because, again, that story can get deeper and deeper.
