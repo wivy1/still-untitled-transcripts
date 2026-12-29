@@ -815,7 +815,7 @@ Well, it's each cartoon is sort of a you know how a hologram contains the
 The multitude
 
 [00:29:26] Dan:  
-The entire thing in each segment of it. If you break it apart or whatever, that's what I feel about these cartoons. They may not obviously represent the entirety of my thinking or whatever, but they tend to represent pretty well. They tend to be a piece of it that represents the larger vision, the larger idea. I mean, I just as I say, I just put out, I just kickstarted this book. We had a very very very happily successful Kickstarter over the summer, so I, I’ve just put out this gigantic thing that is. Finally, just shipping this week, so it's been on my mind. We had to; it's 15 pounds. We had to construct a special box.
+The entire thing in each segment of it. If you break it apart or whatever, that's what I feel about these cartoons. They may not obviously represent the entirety of my thinking or whatever, but they tend to represent pretty well. They tend to be a piece of it that represents the larger vision, the larger idea. I mean, I just as I say, I just put out, I just kickstarted this book. We had a very very very happily successful Kickstarter over the summer, so I, I’ve just put out this gigantic thing that is finally just shipping this week, so it's been on my mind. We had to; it's 15 pounds. We had to construct a special box.
 
 [00:30:07] Adam:  
 Oh my gosh!
@@ -845,7 +845,7 @@ Well played, sir.
 To do something so regularly for so long, it's amazing to have that, and then people look back. It's like introspective.
 
 [00:31:25] Dan:  
-Yeah, well, when I was when I was going over this stuff, it was this weird, weirdly autobiographical. It’s, it’s like there's a hidden autobiography in there because I remember where I was when I was writing these things,
+Yeah, well, when I was going over this stuff, it was this weird, weirdly autobiographical. It’s, it’s like there's a hidden autobiography in there because I remember where I was when I was writing these things,
 
 [00:31:25] Unknown speaker:  
 Of course.

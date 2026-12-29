@@ -122,7 +122,7 @@ I left once of my own accord. Yes.
 Right.
 
 [00:02:34] Adam:  
-In 2003, in the first season of MythBusters, when we were still doing urban legends, we tested the Alcatraz escape, and that really is one of the episodes I'm most proud of, even after all these years, because it was almost like a sea change for us, because we were originally hired talent on MythBusters, and we learned how to. Host this show and then write it and produce it on the job, and in those days, you know, my producer said we're going to escape from Alcatraz. So the first thing I did was I found that you could download the entire FBI report on the escape, and the FBI devoted tremendous resources to finding Frank Morris and the Anglin brothers. So there's 1,600 pages
+In 2003, in the first season of MythBusters, when we were still doing urban legends, we tested the Alcatraz escape, and that really is one of the episodes I'm most proud of, even after all these years, because it was almost like a sea change for us, because we were originally hired talent on MythBusters, and we learned how to host this show and then write it and produce it on the job, and in those days, you know, my producer said we're going to escape from Alcatraz. So the first thing I did was I found that you could download the entire FBI report on the escape, and the FBI devoted tremendous resources to finding Frank Morris and the Anglin brothers. So there's 1,600 pages
 
 [00:02:34] Norm:  
 Wow.

@@ -857,7 +857,7 @@ Yes,
 Yeah.
 
 [00:29:31] Adam:  
-But I, I speaking back to the space program, I agree that it's sad that First Man didn't get any Oscar love. It's I don't know if you saw it.
+But speaking back to the space program, I agree that it's sad that First Man didn't get any Oscar love. It's I don't know if you saw it.
 
 [00:29:41] Jen:  
 I haven't seen it yet.

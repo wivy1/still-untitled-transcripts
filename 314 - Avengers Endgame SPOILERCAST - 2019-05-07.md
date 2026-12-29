@@ -329,7 +329,7 @@ So almost so also if you watch that movie in reverse, the release Endgame first,
 Right.
 
 [00:07:58] Will:  
-Wow. So it's there was an article about Captain Marvel in this movie where they talked about like the continuity. Like she wears a lot of makeup and has different styling and stuff in. In End
+Wow. So it's there was an article about Captain Marvel in this movie where they talked about like the continuity. Like she wears a lot of makeup and has different styling and stuff in End
 
 [00:08:07] Norm:  
 Endgame,

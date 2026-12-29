@@ -494,7 +494,7 @@ Han dies. It's the name of this song.
 There's literally a track called " The Death of Han Solo." Oh, that's not it. I can't find it.
 
 [00:14:55] Adam:  
-Speaking of the Force Awakens, it was a Abrams picture that Giacchino did not score because it was scored by John Williams of all people. The consolation prize Michael got was he got to play a. Stormtrooper.
+Speaking of the Force Awakens, it was a Abrams picture that Giacchino did not score because it was scored by John Williams of all people. The consolation prize Michael got was he got to play a Stormtrooper.
 
 [00:15:07] Norm:  
 Ah.

@@ -398,7 +398,7 @@ The fact is, is I am just as concerned and concerned about how to raise my kids 
 Yeah.
 
 [00:18:09] Adam:  
-And the entry level for almost all of them is, is, is surpassingly small. You can buy a welder for $150 on Craigslist. It's not going to weld very much, but at least you'll get somewhere with it.
+And the entry level for almost all of them is surpassingly small. You can buy a welder for $150 on Craigslist. It's not going to weld very much, but at least you'll get somewhere with it.
 
 [00:18:21] Will:  
 Well, or if you want to learn how to use it, you can go to the adult education, the adult extension classes, or TechShop.

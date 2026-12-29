@@ -605,7 +605,7 @@ Close Encounters, where Richard Dreyfuss is. There are two scenes. He's starting
 So he's drawing the thing he sees in his head.
 
 [00:28:40] Tom:  
-He's building it, but he's building like a 12 foot high model in his house, and he's destroyed his entire house and his entire family for his art. He doesn't give a shit about anything. He's pure. He's pure artist's psycho vision of build why, he didn’t know, doesn't know why he's building this thing, but he's compelled to. And the moment that he has the answer, which is he sees a stupid news story, he just walks straight out of the house and leaves it behind because he's on a vision, and the vision is. To leave Earth and to go be with the extraterrestrials.
+He's building it, but he's building like a 12 foot high model in his house, and he's destroyed his entire house and his entire family for his art. He doesn't give a shit about anything. He's pure. He's pure artist's psycho vision of build why, he didn’t know, doesn't know why he's building this thing, but he's compelled to. And the moment that he has the answer, which is he sees a stupid news story, he just walks straight out of the house and leaves it behind because he's on a vision, and the vision is to leave Earth and to go be with the extraterrestrials.
 
 [00:29:10] Will:  
 I need to watch Close Encounters again.

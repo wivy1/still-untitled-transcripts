@@ -938,7 +938,7 @@ Yes, I love Canada. I'm a fan.
 So that's - I like the Thanksgiving week tradition that we have now going to Canada. Last year we had a Thanksgiving dinner with our crew in Canada.
 
 [00:21:12] Will:  
-That's that that kind of road crew thing seemed when we when we stopped in for a day last year, it seemed like this weird road family, right?
+That's that that kind of road crew thing seemed when we stopped in for a day last year, it seemed like this weird road family, right?
 
 [00:21:20] Adam:  
 It is a weird road family, and it's really it's a lovely group of people, and you know they're all seasoned professionals. Who I mean, I some of my crew see their apartment like three times a year.

@@ -185,7 +185,7 @@ Like look at what you can do with Google Photos or Apple Photos now, where they'
 Amazing.
 
 [00:05:38] Norm:  
-I mean, the most magical thing is like books, right? The fact that I could search a phrase I distinctly remember in a book, but I don't remember the book title, and Google Books will have that, even if it's not 100% correct. I'm like, wow, it I I would never have been able to find this.
+I mean, the most magical thing is like books, right? The fact that I could search a phrase I distinctly remember in a book, but I don't remember the book title, and Google Books will have that, even if it's not 100% correct. I'm like, wow, I would never have been able to find this.
 
 [00:05:56] Will:  
 My favorite is that I want that movie with that guy who drives a truck with a groundhog in it, and you type that into Google, and it'll pop up, and it's like Bill Murray was in Groundhog Day in 1988.

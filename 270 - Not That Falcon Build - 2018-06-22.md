@@ -1439,7 +1439,7 @@ Rich is exceptional.
 Harry's Harry. Later, the way Harry treats Don's ex is is horrifying.
 
 [00:35:59] Will:  
-Well, and the kind of casual desperation that that he leads on his day to day in that show.
+Well, and the kind of casual desperation that he leads on his day to day in that show.
 
 [00:36:05] Adam:  
 Harry Crane. Yeah. Right.

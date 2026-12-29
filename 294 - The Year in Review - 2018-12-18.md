@@ -344,7 +344,7 @@ I was going to say, get a pickup truck. I will sit in the bed of the pickup truc
 It’s an open question. Maybe we'll film that. Yeah, it's definitely not coming home until after the holidays. Yeah,
 
 [00:17:23] Norm:  
-I love that you two have both fulfilled the promise of podcasting, which is to paint a word picture so tantalizing that that only the imaginations of listeners
+I love that you two have both fulfilled the promise of podcasting, which is to paint a word picture so tantalizing that only the imaginations of listeners
 
 [00:17:33] Adam:  
 We’ll include a picture with this.

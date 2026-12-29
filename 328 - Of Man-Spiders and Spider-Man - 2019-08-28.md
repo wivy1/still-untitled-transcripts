@@ -875,7 +875,7 @@ Well, and the thing that they do, the thing that they've done with Spider-Man re
 The Washington Monument was the tallest he'd ever climbed. He was more about five story buildings than 100 story buildings.
 
 [00:20:17] Will:  
-Yeah, like there's no there's not even that moment from Spider-Verse where Miles Morales takes the leap of faith and. Falls into the city from the 40 40 story building.
+Yeah, like there's no there's not even that moment from Spider-Verse where Miles Morales takes the leap of faith and falls into the city from the 40 40 story building.
 
 [00:20:26] Norm:  
 Yep.

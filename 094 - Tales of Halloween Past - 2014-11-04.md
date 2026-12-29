@@ -695,7 +695,7 @@ Dave, yes,
 Yeah, the guy who made the your Blade Runner stumos kit.
 
 [00:16:39] Adam:  
-Yeah, no, dude, it's beautiful, beautiful stuff, and beautiful design challenges that they that they confront. And I would love to go work with those guys in a heartbeat.
+Yeah, no, dude, it's beautiful, beautiful stuff, and beautiful design challenges that they confront. And I would love to go work with those guys in a heartbeat.
 
 [00:16:51] Norm:  
 Right, talk about makers at the most elite level.
