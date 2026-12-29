@@ -307,10 +307,10 @@ Got it. Okay, Station Eleven.
 [00:16:17] Will:  
 Highly recommended. It's short. I'm really excited to see this because when we went to your first show, the one of the first ones that you did with Jamie after we started working with you a few years ago,
 
-[00:16:17] Adam:  
+[00:16:29] Adam:  
 Yeah,
 
-[00:16:17] Will:  
+[00:16:30] Will:  
 I was blown away because it was not at all like I was expecting your kind of '90s style dry science show, and you guys definitely didn't do that. So I'm really excited to see what you've done with Michael and see how this new shows come together and how it's different.
 
 [00:16:45] Adam:  

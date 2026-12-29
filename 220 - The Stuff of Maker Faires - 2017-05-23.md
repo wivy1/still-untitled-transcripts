@@ -733,10 +733,10 @@ And if you know, if you make something amazing, consider taking that thing on va
 [00:28:20] Adam:  
 When I was a younger maker in the early '90s, and I wanted to take stuff out, and we were looking for opportunities, showing in group shows and building galleries to show your work. One of the strangest, most rewarding experiences I had was taking this giant gun I'd built, whose title is literally a work of fiction. Like it's like a 1,000-word work of fiction is the title of this piece. I'll put it up on the site at some point. And I won second prize at the California State Fair with it.
 
-[00:28:20] Ian:  
+[00:28:48] Ian:  
 Nice.
 
-[00:28:20] Adam:  
+[00:28:49] Adam:  
 I entered it in because there's a thing for local artwork in the state fair, and that was like my first kind of maker-ish type of fair. Christian Ristow, a friend of mine who's a robot builder, had a big Claw there, and I had some other friends who were in there, and that was just this tiny little room at the California State Fair, whereas you know each of these Maker Faires is like hundreds of thousands of square feet and amazing people showing the stuff.
 
 [00:29:10] Ian:  
@@ -757,7 +757,7 @@ It was totally cool. And so I think you got a blue ribbon yesterday at Maker Fai
 [00:29:22] Adam:  
 I did,
 
-[00:29:22] Ian:  
+[00:29:27] Ian:  
 And I can tell you that the featured fairs Maker Media also sends us blue ribbons, and that is one of the highlights of my year is going to you know those select makers who really did something fantastic. Either they built something fantastic, or they interacted in a very fantastic way, and being able to present them that and seeing it hanging there, and you know seeing them on social media, just being able to give them back that little bit and that fuel and knowing that they're going to take that and then build something. Even bigger, even more amazing, or collaborate with someone else. It's just it's amazing thing.
 
 [00:29:59] Will:  

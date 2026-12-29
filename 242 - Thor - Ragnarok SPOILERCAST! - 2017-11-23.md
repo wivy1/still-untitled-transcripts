@@ -301,10 +301,10 @@ Yeah, I look. I loved every bit of it. The weird world that they go to, where th
 [00:17:16] Norm:  
 Weta released a video this week because they worked on the costumes for the film, and it shows a lot of them doing that fabrication, which looks very similar to a lot of the costume we've seen before when we visited their shop. But for Karl Urban, who's in the film, and how they layered his armor, they're unafraid to put a bright light on it, which in many films because of the way costumes are made, they want to dramatically light it. And I don't think that's a deficiency of the director, because some people could say, oh, maybe they chose a cinematographer who just didn't know how to light dramatically. They also have the Valkyrie scenes that look like paintings,
 
-[00:17:16] Adam:  
+[00:17:54] Adam:  
 Yeah,
 
-[00:17:16] Norm:  
+[00:17:55] Norm:  
 That look like with Cate Blanchett in the flashbacks that looked the most gorgeous hard shadow lighting you'd seen.
 
 [00:18:01] Adam:  

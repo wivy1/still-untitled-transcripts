@@ -842,7 +842,7 @@ Really well done
 Yeah
 
 [00:23:01] Adam:  
-Really like again the other thing that I and look, I'm an unqualified fan of this film. You know, I think if I watched again I might spot some things that I thought were clunky, but I just enjoyed sitting through it and being a passenger along for the ride,
+Really like again the other thing that I and look, I'm an unqualified fan of this film. You know, I think if I watched it again I might spot some things that I thought were clunky, but I just enjoyed sitting through it and being a passenger along for the ride,
 
 [00:23:17] Will:  
 And I mean,

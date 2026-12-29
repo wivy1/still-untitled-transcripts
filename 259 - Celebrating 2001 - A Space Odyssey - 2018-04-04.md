@@ -457,10 +457,10 @@ You know more than I do about what it entails.
 [00:12:40] Will:  
 It is kind of a bullshit quiz show -
 
-[00:12:40] Adam:  
+[00:12:43] Adam:  
 Okay.
 
-[00:12:40] Will:  
+[00:12:43] Will:  
 In that she will give you a prompt, and the person who gets the question wins the point. Basically, gets an arbitrary number of points for giving the funniest, most absurd science-related answer.
 
 [00:12:54] Adam:  
