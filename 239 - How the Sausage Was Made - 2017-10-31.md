@@ -125,13 +125,13 @@ Absolutely, and actually, there are ways in which that's very similar to Brain C
 Less dancing though.
 
 [00:03:43] Adam:  
-The variety was really, really lovely, and I liked how sort of rough hewn it was. That's one of the, to me, that's one of the ways you bring the audience in. Like these aren't super polished TED talks, and that's on purpose. My talk wasn't super. My talk, actually, by the way, was a suggestion of norms.
+The variety was really, really lovely, and I liked how sort of rough hewn it was. That's one of the, to me, that's one of the ways you bring the audience in. Like these aren't super polished TED talks, and that's on purpose. My talk wasn't super. My talk, actually, by the way, was a suggestion of Norm's.
 
 [00:03:43] Norm:  
 Yeah,
 
 [00:03:43] Adam:  
-I talked about the Kubrick. Director's chair that I was working on, and you know me well enough to actually go. You should talk about that and talk about the blah blah blah blah blah blah. I'm like, fuck, you're totally right. All right, that's what we're gonna do.
+I talked about the Kubrick director's chair that I was working on, and you know me well enough to actually go, "You should talk about that and talk about the blah blah blah blah blah blah." I'm like, "Fuck, you're totally right. All right, that's what we're gonna do."
 
 [00:04:16] Norm:  
 That's this weird disconnect because we hang out, and sometimes you tell stories, and my brain's like, that'd be really cool on stage.

@@ -125,7 +125,7 @@ I almost find that as a good cadence. Cause I was here two years ago, and we fil
 Yeah,
 
 [00:05:49] Norm:  
-And there's so much in the workshop we couldn't film, but we were being hinted at that that was a lot of work, and so. Maybe two years later, now some of that stuff is finally being going to cinemas soon. I think like Mulan's coming out soon.
+And there's so much in the workshop we couldn't film, but we were being hinted at that that was a lot of work, and so. Maybe two years later, now some of that stuff is finally going to cinemas soon. I think like Mulan's coming out soon.
 
 [00:06:02] Richard Taylor:  
 Yes, yeah, that's exciting.
@@ -146,7 +146,7 @@ Yes, but today, many directors have not got that depth of understanding of physi
 Right.
 
 [00:06:53] Richard Taylor:  
-Because they've grown up in recent years as a young filmmaker, primarily, if not exclusively, working in digital effects, they can. In many cases, they're doing them themselves on their own computer, or they've put together a team of university graduates or friends that have helped them make their first short film and then their first feature film. So, with some directors, it's a process of inspiring them to think about physical effects. And what's lovely today, though, is that we're getting some directors, and "I Am Mother" is a very good example of a movie by an amazing director that came to us only focused on trying to do it with a physical suit.
+Because they've grown up in recent years as a young filmmaker, primarily, if not exclusively, working in digital effects, they can - in many cases, they're doing them themselves on their own computer, or they've put together a team of university graduates or friends that have helped them make their first short film and then their first feature film. So, with some directors, it's a process of inspiring them to think about physical effects. And what's lovely today, though, is that we're getting some directors, and "I Am Mother" is a very good example of a movie by an amazing director that came to us only focused on trying to do it with a physical suit.
 
 [00:07:38] Adam:  
 And this is a film about a robot that's raising a child on a space station or on a
@@ -197,7 +197,7 @@ Oh yeah, sure, and he's got no grounds for complaint. He's going to have to suff
 Right.
 
 [00:09:35] Johnny Fraser-Allen:  
-The only other situation I've heard of where the artist was focused on directing the build and performed the character was Ron Mueck as Ludo in Labyrinth. I think I can't think of another situation where. Where a main character in a movie that's a creature feature,
+The only other situation I've heard of where the artist was focused on directing the build and performed the character was Ron Mueck as Ludo in Labyrinth. I think I can't think of another situation where a main character in a movie that's a creature feature,
 
 [00:09:51] Adam:  
 Yeah,

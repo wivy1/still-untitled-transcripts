@@ -743,7 +743,7 @@ Kishore you are blowing my mind.
 This is like I was initially thinking. Like I'm going to watch some interviews with Harold Ramis. He's going to talk about his Buddhist philosophy that he put in that movie. And like I'm going to calculate how much time Bill Murray was stuck in a loop. Nope, so much more in that movie.
 
 [00:24:00] Will:  
-I always assumed that a marmot was like a small weasel because of the big Lebowski, without ever knowing what a marmot actually is.
+I always assumed that a marmot was like a small weasel because of The Big Lebowski, without ever knowing what a marmot actually is.
 
 [00:24:12] Adam:  
 Wow that's awesome! And you're doing Jurassic Park next month.

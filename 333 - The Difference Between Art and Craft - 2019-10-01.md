@@ -878,7 +878,7 @@ He was a VFX supervisor on Solo, and also an incredible photographer. He has put
 Oh wow!
 
 [00:30:11] Norm:  
-That is not told. It's told from chronologically from the point of production.
+That is not told - it's told from chronologically from the point of production.
 
 [00:30:16] Adam:  
 Oh,

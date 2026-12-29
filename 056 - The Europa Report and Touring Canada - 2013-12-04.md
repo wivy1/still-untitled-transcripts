@@ -554,7 +554,7 @@ Yeah, he's the bad guy.
 Yeah, he's the bad guy.
 
 [00:21:58] Norm:  
-He's also in Galaxy Galaxy Quest.
+He's also in Galaxy Quest.
 
 [00:22:00] Adam:  
 Oh no, no, he's amazing in Galaxy Quest as the red shirt.

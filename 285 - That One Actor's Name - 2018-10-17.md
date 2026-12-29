@@ -1217,10 +1217,10 @@ Totally intense. Yeah. Super. I like that was a sequence I found physically exha
 Oh.
 
 [00:28:30] Norm:  
-And I think exhausting is good. We describe the three main flight sequences because the way that Damien Chazelle and his cinematography cinematographer works on this is makes you feel like you're in the cockpit, in the space. It's very claustrophobic.
+And I think exhausting is good. We describe the three main flight sequences because the way that Damien Chazelle and his cinematographer works on this makes you feel like you're in the cockpit, in the space. It's very claustrophobic.
 
 [00:28:46] Adam:  
-I will have to tell you in a tiny way in which I've been lucky enough in my life to sit in devices that I have built to do ridiculous things. The movie is full of these little moments of camaraderie between naturally untalkative astronauts. These moments where Two people and who are excellent at their jobs stop and are like, "Wow, like, right?" And I connected with that moment because I've been there with Hyneman.
+I will have to tell you in a tiny way in which I've been lucky enough in my life to sit in devices that I have built to do ridiculous things. The movie is full of these little moments of camaraderie between naturally untalkative astronauts. These moments where two people who are excellent at their jobs stop and are like, "Wow, like, right?" And I connected with that moment because I've been there with Hyneman.
 
 [00:28:46] Will:  
 Yeah,

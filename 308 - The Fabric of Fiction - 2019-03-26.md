@@ -908,7 +908,7 @@ The idea of
 Tars harder.
 
 [00:26:01] Adam:  
-Sorry, I apologize. The idea of hiring Bill Irwin to do Tars, both the action and the voice, is was so inspired to bring in such a perfect physical mover as like our greatest living clown.
+Sorry, I apologize. The idea of hiring Bill Irwin to do TARS, both the action and the voice, is was so inspired to bring in such a perfect physical mover as like our greatest living clown.
 
 [00:26:15] Will:  
 Oh, and like the moments that that that they have when the when he goes into the star formation starts rolling through the water.

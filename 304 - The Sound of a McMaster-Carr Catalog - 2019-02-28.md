@@ -497,7 +497,7 @@ Oh, I would totally look at that.
 And do interviews and trends.
 
 [00:19:30] Adam:  
-Oh, also, at one point, hold on. At one point, a couple of years ago, I tweeted about how much I liked on the media, and they tweeted back to me, and it's such a thrill. Yesterday, I got the same thrill because I tweeted a picture of me receiving my new McMaster-Carr catalog, and McMaster-Carr tweeted to me, " We embrace your reality."
+Oh, also, at one point, hold on. At one point, a couple of years ago, I tweeted about how much I liked On the Media, and they tweeted back to me, and it's such a thrill. Yesterday, I got the same thrill because I tweeted a picture of me receiving my new McMaster-Carr catalog, and McMaster-Carr tweeted to me, " We embrace your reality."
 
 [00:19:54] Norm:  
 Nice,
@@ -512,7 +512,7 @@ Are you not familiar with this catalog?
 No, I never. That is massive.
 
 [00:20:02] Adam:  
-This is one of the this is this object here is something that the web can't do, and that is you can flip through this and not only look at gloves or solenoids or angled barbs or whatever and see every variant of every kind of mechanical part, factory part, construction piece, adhesive, wheel, shackle, bracket. There is, but also at the beginning of each section, there's explanations about how these are used and what industries they're used in. It is, I've learned so much about making stuff just from flipping through this catalog. And they do this. McMaster-Carr, to be clear, was one of the first people to go deeply online with a very searchable version of this. And yet, still, there's an aspect of flipping through this that's just like can't be equated digitally.
+This is one of the this is this object here is something that the web can't do, and that is you can flip through this and not only look at gloves or solenoids or angled barbs or whatever and see every variant of every kind of mechanical part, factory part, construction piece, adhesive, wheel, shackle, bracket there is, but also at the beginning of each section, there's explanations about how these are used and what industries they're used in. It is, I've learned so much about making stuff just from flipping through this catalog. And they do this. McMaster-Carr, to be clear, was one of the first people to go deeply online with a very searchable version of this. And yet, still, there's an aspect of flipping through this that's just like can't be equated digitally.
 
 [00:20:51] Joey:  
 Let me see that for a minute.

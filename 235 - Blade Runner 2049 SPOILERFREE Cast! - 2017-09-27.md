@@ -416,7 +416,7 @@ It was directed by Luke Scott, Ridley Scott's son, a filmmaker in his own right,
 Yes.
 
 [00:18:05] Adam:  
-In the scene in Alien, when the astronauts enter the chamber with the space jockey and they look like they're dwarfed by it, it's because they are. It's because the astronauts are three-quarter sized. They are Luke Scott, Charley Boorman, and I can't remember who the third one is. All at the age of 12 and 13 years old, putting on three-quarter size alien spacesuits to make the space jockey look extra big. So Luke Scott is pretty much exactly my age, and I said, " Do I do I have a picture of you in my computer in an alien spacesuit?" He's like, " Yes, you do. I still own that suit.
+In the scene in Alien, when the astronauts enter the chamber with the space jockey and they look like they're dwarfed by it, it's because they are. It's because the astronauts are three-quarter sized. They are Luke Scott, Charley Boorman, and I can't remember who the third one is. All at the age of 12 and 13 years old, putting on three-quarter size alien spacesuits to make the space jockey look extra big. So Luke Scott is pretty much exactly my age, and I said, " Do I do I have a picture of you in my computer in an alien spacesuit?" He's like, " Yes, you do. I still own that suit."
 
 [00:18:35] Norm:  
 That's amazing.
