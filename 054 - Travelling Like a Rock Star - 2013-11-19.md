@@ -824,7 +824,7 @@ No,
 Not all.
 
 [00:23:04] Adam:  
-No, no, we designed all the stuff. The builds came out of came actually. Out of a couple of different places, one of the main ones is my friend Fon Davis,
+No, no, we designed all the stuff. The builds came actually out of a couple of different places. One of the main ones is my friend Fon Davis,
 
 [00:23:12] Will:  
 Okay,

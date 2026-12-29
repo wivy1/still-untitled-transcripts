@@ -845,7 +845,7 @@ Sifting because -
 Of that.
 
 [00:23:01] Will:  
-Two pounds is probably two kilograms. Rather is a good. This is the one I use most of the time. If you're going to do a lot of meat, then you might want more. And I'm going to go ahead and head off the complaints about the $100 thermometer. If you're cooking a piece of meat, if you buy a nice piece of meat for Thanksgiving or Christmas or whatever, if you buy a $50 turkey, which isn't impossible, not at all, yeah. If you buy a big giant T-bone roast or a rib roast or anything that's a nice expensive piece of meat, you're going to have $50 or $60 or $70 worth of meat. And if the $100 thermometer saves you from ruining two of those money that you know you've saved yourself a lot of heartache.
+Two pounds is probably - two kilograms, rather, is a good. This is the one I use most of the time. If you're going to do a lot of meat, then you might want more. And I'm going to go ahead and head off the complaints about the $100 thermometer. If you're cooking a piece of meat, if you buy a nice piece of meat for Thanksgiving or Christmas or whatever, if you buy a $50 turkey, which isn't impossible, not at all, yeah. If you buy a big giant T-bone roast or a rib roast or anything that's a nice expensive piece of meat, you're going to have $50 or $60 or $70 worth of meat. And if the $100 thermometer saves you from ruining two of those money that you know you've saved yourself a lot of heartache.
 
 [00:23:38] Adam:  
 Yeah, I totally agree. It's also easy. It's a brilliant design and really really robust.

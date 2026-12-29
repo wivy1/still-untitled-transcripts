@@ -134,7 +134,7 @@ Oh my god, What a night. Like, Oh, that sounds horrible. So okay, but are you la
 Yeah, so you do have like a little. Thin layer of air between you and the ground to like also insulate you, which is really important. So, but it's only you know that thick. So.
 
 [00:08:18] Norm:  
-It's tents, not you're not digging holes in the ground like caves to hunker in too for warmth.
+It's tents; you're not digging holes in the ground like caves to hunker in too for warmth.
 
 [00:08:24] Ariel:  
 You just use rocks around the area to sort of weigh down the tent, and then yeah, you drive stakes into the ground and you know normal camping stuff. Which is funny because like I'm not much of a camper at all. I'm more of a glamper, but yeah.

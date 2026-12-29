@@ -629,7 +629,7 @@ It's like the sewer for the article.
 Yeah, and I think that, and it feels like a sewer. And I think that we don't have enough websites that realize that proper moderation of those comments is the way to spark a lively debate, which is what the whole purpose of them is in the beginning.
 
 [00:15:16] Will:  
-I mean, the thing we've found, not that we're some sort of magical comment Wonderland, don't be mean to us, please. Is that if you engage with the people in the comments and you have conversations with them and you treat them like human beings and you expect them to behave like human beings, then it kind of works. It works out, and I mean, we aren't substantially smaller than PopSci as a web property,
+I mean, the thing we've found (not that we're some sort of magical comment Wonderland, don't be mean to us, please) is that if you engage with the people in the comments and you have conversations with them and you treat them like human beings and you expect them to behave like human beings, then it kind of works. It works out, and I mean, we aren't substantially smaller than PopSci as a web property,
 
 [00:15:41] Norm:  
 Substantially smaller.

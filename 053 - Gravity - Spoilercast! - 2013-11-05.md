@@ -842,7 +842,7 @@ Lubinsky. Cuarón and Lubeski are absolutely - I mean, they're like doing Harryh
 Taking the pieces apart, putting them back together in a different way.
 
 [00:23:36] Adam:  
-I cannot wait to get the Cinefex about this movie. I'm going to read it twice. I was - I just want to say one other thing is that apparently Sandra Bullock, who, if you know her, apparently says, "Call me Sandy," and is every bit as nice and sweet as you could imagine. I know a couple people who know her. Was a machine and would sit in that chair in the box for nine hours at a stretch to get her stuff in. I mean, you only ever see two people on two people in this movie. It is her and Clooney, and Clooney's gone halfway through the movie. This whole movie is her in every single shot, and she just kills it. I
+I cannot wait to get the Cinefex about this movie. I'm going to read it twice. I was - I just want to say one other thing is that apparently Sandra Bullock, who, if you know her, apparently says, "Call me Sandy," and is every bit as nice and sweet as you could imagine (I know a couple people who know her), was a machine and would sit in that chair in the box for nine hours at a stretch to get her stuff in. I mean, you only ever see two people on two people in this movie. It is her and Clooney, and Clooney's gone halfway through the movie. This whole movie is her in every single shot, and she just kills it. I
 
 [00:24:16] Will:  
 Yeah

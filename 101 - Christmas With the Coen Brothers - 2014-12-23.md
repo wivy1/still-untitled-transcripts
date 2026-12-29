@@ -50,7 +50,7 @@ Or, you know.
 Impossible. Yeah, Miller's Crossing is an early film. I think it's their third or second film. I mean, it's really, really early.
 
 [00:01:02] Will:  
-So before raising Arizona, then?
+So before Raising Arizona, then?
 
 [00:01:03] Adam:  
 No, I think raising Arizona is the. Sorry, first is Blood Simple.
@@ -59,7 +59,7 @@ No, I think raising Arizona is the. Sorry, first is Blood Simple.
 Yeah.
 
 [00:01:03] Adam:  
-Then I think it's raising Arizona. Then I think it's Miller's Crossing.
+Then I think it's Raising Arizona. Then I think it's Miller's Crossing.
 
 [00:01:09] Will:  
 And then it's like Hudsucker or something after that.
@@ -68,7 +68,7 @@ And then it's like Hudsucker or something after that.
 Yeah, it's all those are in those early days, and I love Hudsucker Proxy too. I mean, it's just wonderful. Jennifer Jason Leigh, she can't do anything wrong.
 
 [00:01:19] Will:  
-She's the best. My Girl Friday ever.
+She's the best My Girl Friday ever.
 
 [00:01:22] Adam:  
 And I don't think she'll ever love me as much as I love her.
