@@ -775,11 +775,11 @@ Like yeah, you like you ski three miles and then you hold a gun steady and hit t
 [00:18:08] Adam:  
 Okay, so I want to derail this for a second
 
-[00:18:08] Will:  
+[00:18:11] Will:  
 Of course.
 
-[00:18:08] Adam:  
-And talk about another aspect of this, which is you were talking about the sports commentator talking about historic historical relationships between countries. I listened to a long form interview recently with Ta-Nehisi Coates, and he's taking questions from the audience, and people are asking about about the state of education in America, and he goes, he says I have a problem with people who do public speaking who are in my position. He said, just because I'm an expert in one aspect of the thing that I have chosen to be an expert in, doesn't mean that I know anything about anything else, and so I don’t want to talk about what I think of the state of education because I'm not an educator and I don't know.
+[00:18:12] Adam:  
+And talk about another aspect of this, which is you were talking about the sports commentator talking about historic historical relationships between countries. I listened to a long form interview recently with Ta-Nehisi Coates, and he's taking questions from the audience, and people are asking him about about the state of education in America, and he goes, he says I have a problem with people who do public speaking who are in my position. He said, just because I'm an expert in one aspect of the thing that I have chosen to be an expert in, doesn't mean that I know anything about anything else, and so I don’t want to talk about what I think of the state of education because I'm not an educator and I don't know.
 
 [00:18:59] Will:  
 I have opinions just like you, but they're not. Yeah, that makes total sense.

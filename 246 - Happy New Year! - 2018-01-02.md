@@ -502,13 +502,13 @@ A day trip to Tahoe.
 [00:12:23] Norm:  
 It's three, it's four hours, and just drove to South City.
 
-[00:12:23] Adam:  
+[00:12:28] Adam:  
 Ripley do? Ripley was into it?
 
-[00:12:23] Norm:  
+[00:12:29] Norm:  
 Yeah,
 
-[00:12:23] Will:  
+[00:12:29] Will:  
 [unclear: we took a dog / Did you put it in the dog?]
 
 [00:12:30] Norm:  

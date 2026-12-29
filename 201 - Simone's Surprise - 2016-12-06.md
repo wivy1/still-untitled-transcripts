@@ -712,13 +712,13 @@ Oh my god.
 [00:17:43] Simone:  
 I mean, that was like I used to have frost on the inside of my windows.
 
-[00:17:43] Will:  
+[00:17:50] Will:  
 Did it get frozen in?
 
-[00:17:43] Simone:  
+[00:17:51] Simone:  
 Yeah, it got yeah totally gets frozen in. And also, like I came to a point when I realized it was colder in my kitchen than in my refrigerator. So I realized I could just turn 
 
-[00:17:43] Adam:  
+[00:18:02] Adam:  
 It off. The refrigerator was a heater.
 
 [00:18:04] Simone:  

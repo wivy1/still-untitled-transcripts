@@ -58,10 +58,10 @@ Pretty much the same thing.
 [00:00:52] Adam:  
 And let me just tell you: in every production company, the production managers they keep the water running. They keep the buses running on time. It is a thankless and difficult job. You cannot perform it without somebody being mad at you. If I'm not incorrect, right?
 
-[00:00:52] Ryan Kiser:  
+[00:01:10] Ryan Kiser:  
 Very true.
 
-[00:00:52] Adam:  
+[00:01:10] Adam:  
 And you have to take that. Like I watched a lot of production managers on MythBusters try this in a lot of different ways, and some people were broken by the job.
 
 [00:01:19] Ryan Kiser:  

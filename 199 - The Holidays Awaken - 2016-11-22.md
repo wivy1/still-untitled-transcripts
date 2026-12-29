@@ -457,10 +457,10 @@ And then crying tiny people,
 [00:10:31] Will:  
 And she has been pissed off at me about that for 13 years, 14 years now.
 
-[00:10:31] Adam:  
+[00:10:35] Adam:  
 Really,
 
-[00:10:31] Will:  
+[00:10:35] Will:  
 She was like, " This is it's it's like a four hour long movie," and she had no idea what was going on through the entire thing. Every time she would lean over to ask, it was a totally full theater, so she, shh, and she was just like, I had to sit there and wait, and I couldn't like go out to the car because it was 10 degrees outside. So yeah, so she's I think and I think rightfully I think that was
 
 [00:10:57] Adam:  
@@ -1069,10 +1069,10 @@ Cut and pull back, he says, and drag it back.
 [00:21:31] Will:  
 Cut and drag the anywhere from right. So yeah, yeah, it was, and you couldn't leave the house because people would cut because it was your house. So somebody had to be there all the time from Thanksgiving until Christmas.
 
-[00:21:31] Adam:  
+[00:21:42] Adam:  
 Oh, that's awful.
 
-[00:21:31] Will:  
+[00:21:43] Will:  
 And yeah, and they would roll in at like 6:30 after dark and be like, " Hey, can you help me cut a tree?" It. You are like you don't want to be the Grinch and say no. I am not going to help you cut a damn. Come back right.
 
 [00:21:51] Unknown speaker:  
