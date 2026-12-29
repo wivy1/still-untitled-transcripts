@@ -326,7 +326,7 @@ Yeah. So in 1986, Christmas of 1986, Bob, I had called him and he called me and 
 How is he an animator?
 
 [00:09:54] Adam:  
-I know he's a wonderful illustrator and an incredible sense of design and story. It was really, really amazing. But he said, " I, I, your father gave me my first job in the business. That's why I am bringing you in. I, I don't know where you went to school. I don't really care. All I care about is if you have an eye, and if you have an eye, I can use you." It's a great thing to say. And what I realized was wrapping the presents was my interview.
+I know he's a wonderful illustrator and an incredible sense of design and story. It was really, really amazing. But he said, " Your father gave me my first job in the business. That's why I am bringing you in. I don't know where you went to school. I don't really care. All I care about is if you have an eye, and if you have an eye, I can use you." It's a great thing to say. And what I realized was wrapping the presents was my interview.
 
 [00:10:18] Will:  
 Oh, right,

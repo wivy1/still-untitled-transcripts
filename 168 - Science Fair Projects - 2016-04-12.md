@@ -623,7 +623,7 @@ This is, this, I view this as like in 10 years it will all be viewed as quaint p
 Well, I also feel like as nerds we go to extraordinary lengths to make things just a little bit more convenient in a way that maybe we actually don't need or actually will use. Like we'll wire things up. So we can do have music follow us from room to room, or so.
 
 [00:18:53] Adam:  
-To be clear, to be honest I've now got a projector in my living room, and the problem I end up having is depending on whether I'm watching Roku or Apple TV I might have different problems with how to get sound out of the Sonos speakers in my ceiling. And like
+To be clear, to be honest I've now got a projector in my living room, and the problem I end up having is depending on whether I'm watching Roku or Apple TV I might have different problems with how to get sound out of the Sonos speakers in my ceiling. And like -
 
 [00:19:14] Will:  
 They probably are using different inputs and stuff like that. Yeah, and the Sonos doesn't speak to the universal remote,

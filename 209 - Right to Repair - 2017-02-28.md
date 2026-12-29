@@ -146,7 +146,7 @@ Well, and like the initial thing that you do when you walk into the room is try 
 Right, right, right. There's a safe word.
 
 [00:07:13] Will:  
-Yeah, exactly. And a lot of them now are starting to not actually be rooms that they lock you in. So I did one a few weeks ago at a conference that a friend of mine did that was just a briefcase. So you split up into teams and each team got a briefcase and then you had to like you stepped through it from there, first figuring out how to open the briefcase and then going through a series of puzzles to get the answer. And at the end, you know, so there the I think the defining characteristic isn't that you're locked in a room. I think it's that you have this series of collaborative, massively like massively connected puzzles that require multiple brains working on different things to solve.
+Yeah, exactly. And a lot of them now are starting to not actually be rooms that they lock you in. So I did one a few weeks ago at a conference that a friend of mine did that was just a briefcase. So you split up into teams and each team got a briefcase and then you had to like you stepped through it from there, first figuring out how to open the briefcase and then going through a series of puzzles to get the answer. And at the end, you know, so I think the defining characteristic isn't that you're locked in a room. I think it's that you have this series of collaborative, massively like massively connected puzzles that require multiple brains working on different things to solve.
 
 [00:07:56] Adam:  
 That sounds so difficult to design for.

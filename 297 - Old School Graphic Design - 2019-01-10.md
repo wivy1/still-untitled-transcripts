@@ -584,7 +584,7 @@ Interesting.
 From that perspective,
 
 [00:17:11] Will:  
-There was a really good. I wish I can't remember the name of it. I was looking for it a second ago, but there was a great like YouTube or Vimeo short that I watched the other day about the process of typesetting for newspapers before the presses were digital. When they had to literally make lead versions of each column in the newspaper every day, and then they would melt it down at the end of the night and do another one the next day.
+There was a really good. I wish I can't remember the name of it. I was looking for it a second ago, but there was a great like YouTube or Vimeo short that I watched the other day about the process of typesetting for newspapers before the presses were digital, when they had to literally make lead versions of each column in the newspaper every day, and then they would melt it down at the end of the night and do another one the next day.
 
 [00:17:34] Adam:  
 Oh my god!
