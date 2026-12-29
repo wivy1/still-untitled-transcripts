@@ -329,7 +329,7 @@ Flickr. The story of Flickr has been sad with how Yahoo almost ruined it, destro
 Yeah.
 
 [00:12:53] Adam:  
-Or did. I still use it? I'm still loyal because I found so many things on it. For instance, when I was researching the Mecha Hand, there was a specific radio tube, and Flickr was where I realized, oh, there are radio tube junkies out there who do close up, beautiful photographs of every one, and I scrolled through about 600, and then I found the one that I was looking for.
+Or did. I still use it. I'm still loyal because I found so many things on it. For instance, when I was researching the Mecha Hand, there was a specific radio tube, and Flickr was where I realized, oh, there are radio tube junkies out there who do close up, beautiful photographs of every one, and I scrolled through about 600, and then I found the one that I was looking for.
 
 [00:13:12] Will:  
 Well, and Flickr was collecting images way earlier than everybody else. So one of the things that I found is that Google is amazing for everything that happened after Google came out, but for things that happened before Google came out, it's a real mixed bag. Uh huh. Right. Sometimes you're not so good.
@@ -368,7 +368,7 @@ What?
 Well, TinEye was the first reverse image search before Google built it into their.
 
 [00:13:52] Adam:  
-I have. I must say, I have found reverse image search to be a very difficult thing for me, specifically because I'm often looking for a part or piece of something, and it's very hard for any of the reverse search engines that I've used, and I've mostly used Google's. To extrapolate what I'm actually looking,
+I have. I must say, I have found reverse image search to be a very difficult thing for me, specifically because I'm often looking for a part or piece of something, and it's very hard for any of the reverse search engines that I've used, and I've mostly used Google's, to extrapolate what I'm actually looking,
 
 [00:14:09] Will:  
 So it's really good at finding the same image used in different places.

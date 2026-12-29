@@ -647,7 +647,7 @@ They were terrified.
 Wow!
 
 [00:13:39] Adam:  
-Every reason they have, every reason to be terrified of Frances McDormand. Dormand, she's a goddess. I love her so much. Watching her stand up there is the kind of like, just she's such a badass.
+Every reason they have, every reason to be terrified of Frances McDormand. She's a goddess. I love her so much. Watching her stand up there is the kind of like, just she's such a badass.
 
 [00:14:03] Will:  
 Yeah,
@@ -914,7 +914,7 @@ It's a masterpiece. Holy cow, is that movie great? And a significant portion of 
 He plays Caesar still,
 
 [00:20:42] Adam:  
-Yeah, yeah. And he's played Caesar for the all three of those movies. He also famously played King Kong. He played Snoke in the Last Jedi. Played Gollum in the Lord of the Rings, and the industry and the culture is still trying to figure out how to award people. Right, he hasn't been nominated for anything, even though he's recognized as a great actor doug Jones, too. Has been a muse for Guillermo since the beginning of his career. He's played many of the big monsters in his films, and he's an incredible physical performer. So much so that it's actually his voice that it's his voice in Hellboy too, not David Hyde Pierce.
+Yeah, yeah. And he's played Caesar for the all three of those movies. He also famously played King Kong. He played Snoke in the Last Jedi. Played Gollum in the Lord of the Rings, and the industry and the culture is still trying to figure out how to award people. Right, he hasn't been nominated for anything, even though he's recognized as a great actor. Doug Jones, too, has been a muse for Guillermo since the beginning of his career. He's played many of the big monsters in his films, and he's an incredible physical performer. So much so that it's actually his voice that it's his voice in Hellboy too, not David Hyde Pierce.
 
 [00:21:18] Will:  
 Right.

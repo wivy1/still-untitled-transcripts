@@ -563,7 +563,7 @@ I went on the last ride on the car.
 Oh, that's awesome!
 
 [00:11:38] Adam:  
-I am sad, and I am totally impressed. That's a train is my favorite way to travel of all the modes of transport.
+I am sad, and I am totally impressed. That's a - train is my favorite way to travel of all the modes of transport.
 
 [00:11:43] Will:  
 I've never gone on a long train ride. I've always wanted to, and it's so hard to say. I'll tell you, like

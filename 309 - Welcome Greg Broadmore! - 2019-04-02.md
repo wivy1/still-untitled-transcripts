@@ -89,16 +89,16 @@ Yeah. Yeah. So. So I've been at Weta Workshop for about 17 years or something li
 Mm-hmm.
 
 [00:02:09] Greg:  
-Just beautiful, rugged bit of coast. And he took me out and he stuck me in front of a boat, this miniature boat, and I was on one side holding a massive piece of metal, and on the other side was this other girl, and we were puppeteering the master and commander boat. And that was my first day.
+Just beautiful, rugged bit of coast. And he took me out and he stuck me in front of a boat, this miniature boat, and I was on one side holding a massive piece of metal, and on the other side was this other girl, and we were puppeteering the Master and Commander boat. And that was my first day.
 
 [00:02:22] Adam:  
-The surprise.
+The Surprise.
 
 [00:02:23] Greg:  
 Yeah. While someone sprayed it with a hose, we're like, "Is that realistic? Does that look like we're on the water?" I don't know what the fuck I'm doing. That's just like making this boat move up and down.
 
 [00:02:33] Adam:  
-I always forget that Weta built the surprise for that show.
+I always forget that Weta built the Surprise for that show.
 
 [00:02:36] Greg:  
 That's right.
@@ -143,7 +143,7 @@ Like Sam Shepard.
 Yeah. And I said, "So, what are you doing?" He said, "I work at NASA." Of course you do. And so he was at the time was working on a project I think to use machine vision to dock payloads with the ISS. So I'm like, " Okay, you know what you're doing," and a bunch of other smart people who are in the room. And so that that meeting was what made me think, "Okay, these people know how to build this system. It's possible. We will be able to figure out how to put the virtual in the real world." So I spent the last seven years helping to R and D the Magic Leap platform through the process of making a game that would help to shape the system. So Rony’s brilliant idea really was like games are a really hard problem to solve. They need to solve UI, they need to solve graphics, physics, blah blah blah, lighting. So if you can solve a game, you can actually for a computer system you can solve many many many problems. You can solve the basic core problem of like visualizing the 3D in the real world.
 
 [00:06:51] Adam:  
-So by the time you're done solving all the problems of the game. All other problems seem relatively easy by comparison.
+So by the time you're done solving all the problems of the game, all other problems seem relatively easy by comparison.
 
 [00:06:58] Greg:  
 Yeah, because if you're going to put pixels in the real world,

@@ -833,7 +833,7 @@ You’ve talked about this. Yeah, you have held to watching shows like that one 
 I've given up on it. At this point, it's all, look, I watched six episodes of The Good Place at once.
 
 [00:23:07] Norm:  
-But they're saying like specifically communities like in Reddit had, were so engaged with the show that most of the plot twists and turns that came out of the show were already predicted in one form or another.
+But they're saying like specifically communities like in Reddit had - were so engaged with the show that most of the plot twists and turns that came out of the show were already predicted in one form or another.
 
 [00:23:18] Adam:  
 Oh, sure.

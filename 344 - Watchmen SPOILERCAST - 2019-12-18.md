@@ -614,7 +614,7 @@ But it's not the same.
 No, it's not the same at all. Especially with artists as amazing as Frank Miller and Alan Moore, whose page layouts are legendary in how much they push the form of comic books forward. We've had the.
 
 [00:16:47] Norm:  
-We've said before Neil Gaiman pointed out, comic books is the only media where you can the reader chooses and pauses the image and the story before turning the page to reveal the next image.
+We've said before Neil Gaiman pointed out, comic books is the only media where you can - the reader chooses and pauses the image and the story before turning the page to reveal the next image.
 
 [00:17:02] Will:  
 You can take as much time studying the images in film. You don't get that option.

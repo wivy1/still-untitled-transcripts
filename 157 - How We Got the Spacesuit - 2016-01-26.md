@@ -401,7 +401,7 @@ Oh no, I just wanted to make another plug for an art gallery in L.A., Santa Moni
 He did the, he does the hands.
 
 [00:15:05] Norm:  
-Yes, he has a mechanic animatronic sculpture called the Axis, where it's the hand rotating the ball. You may have seen this if you saw BattleBots last season, but his newest version of that is now on display through February. Sixth.
+Yes, he has a mechanic animatronic sculpture called the Axis, where it's the hand rotating the ball. You may have seen this if you saw BattleBots last season, but his newest version of that is now on display through February sixth.
 
 [00:15:17] Adam:  
 Oh no! I'm totally going to go
@@ -488,7 +488,7 @@ From a studio. I've gotten it from Mike Elizalde at Spectral Motion when I was m
 You've gotten access through collectors and resellers of products.
 
 [00:17:45] Adam:  
-And I've gotten access from my own collection to be sure. But having a studio officially allow Frank and Norm and I to go to the studio, pick up a full screen used costume. Take it away!
+And I've gotten access from my own collection to be sure. But having a studio officially allow Frank and Norm and I to go to the studio, pick up a full screen used costume, take it away!
 
 [00:17:59] Norm:  
 It felt like a heist. It really that whole day.

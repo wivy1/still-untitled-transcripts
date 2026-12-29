@@ -215,7 +215,7 @@ Oh God, I hate that crap.
 The more they do, the less money they make.
 
 [00:04:53] Adam:  
-That that whole piecemeal payment. Thing where everyone's responsible to screw everyone else to make their money.
+That that whole piecemeal payment thing where everyone's responsible to screw everyone else to make their money.
 
 [00:05:00] Norm:  
 I can't believe we went through. I know I was drifting off topic, and I can't believe we went through all the last podcast, all the terrible jobs talk without talking about that Comcast call.
@@ -320,13 +320,13 @@ Right? It was really cool.
 That's a that is a very designy thing to do.
 
 [00:09:26] Adam:  
-Yeah. So in 1986, Christmas of 1986, Bob, I had called him and he called me and he said, " Listen, I could use you for about three days. I need you to wrap my Christmas presents and take them to the post office." And then I went in and met with him, and he was like, " Bob is like the quintessential white rabbit kind of dude. It's very there's always stuff going on, and he's very you know, frenetic." And he said, "
+Yeah. So in 1986, Christmas of 1986, Bob, I had called him and he called me and he said, " Listen, I could use you for about three days. I need you to wrap my Christmas presents and take them to the post office." And then I went in and met with him, and he was like - Bob is like the quintessential white rabbit kind of dude. It's very there's always stuff going on, and he's very you know, frenetic. And he said -
 
 [00:09:52] Will:  
-How is he an animator?"
+How is he an animator?
 
 [00:09:54] Adam:  
-I know he's a wonderful illustrator and an incredible sense of design and story. It was really, really amazing. But he said, " I, I, your father gave me my first job in the business. That's why I am bringing you in. I, I don't know where you went to school. I don't really care. All I care about is if you have an eye, and if you have an eye, I can use you. It's a great thing to say. And what I realized was wrapping the presents was my interview.
+I know he's a wonderful illustrator and an incredible sense of design and story. It was really, really amazing. But he said, " I, I, your father gave me my first job in the business. That's why I am bringing you in. I, I don't know where you went to school. I don't really care. All I care about is if you have an eye, and if you have an eye, I can use you." It's a great thing to say. And what I realized was wrapping the presents was my interview.
 
 [00:10:18] Will:  
 Oh, right,
