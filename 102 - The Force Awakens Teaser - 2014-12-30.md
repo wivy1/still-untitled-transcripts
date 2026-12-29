@@ -917,15 +917,15 @@ Norm breaking the movie's head.
 Yes, I love doing this. From my study of teaser trailers, I find that because the way post-production works and the way footage comes out from a shoot and how early many times scenes from a teaser do come from a sequence, a, one part of the movie, not just just All from one part, but I think that the Tatooine stuff shown in the teaser possibly connected, and I think that it is he's going to be much like a callback to Luke and Han wearing the stormtrooper outfit.
 
 [00:24:11] Adam:  
-I wonder.
+I wondered.
 
-[00:24:11] Norm:  
+[00:24:12] Norm:  
 And you know that look on his face, that look of like he's running away.
 
-[00:24:11] Adam:  
+[00:24:16] Adam:  
 Yeah,
 
-[00:24:11] Norm:  
+[00:24:16] Norm:  
 It reminds me so much of you know.
 
 [00:24:18] Adam:  

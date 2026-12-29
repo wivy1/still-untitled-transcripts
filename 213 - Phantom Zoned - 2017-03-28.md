@@ -133,10 +133,10 @@ Nice segue because Dave Chappelle is performing at the Moody tonight for a three
 [00:04:03] Norm:  
 Wow, wow, yeah, yeah, that would have been great to see him. But those specials, got to tell you, amazing.
 
-[00:04:03] Adam:  
+[00:04:09] Adam:  
 Really,
 
-[00:04:03] Norm:  
+[00:04:10] Norm:  
 The fact that you get two hours of completely different sets dropped in one night on Netflix, and another a third hour supposed to come later this year, is just like it's a wealth of content. And I watched those two specials the same day I watched Get Out, and it somehow felt really appropriate.
 
 [00:04:31] Will:  

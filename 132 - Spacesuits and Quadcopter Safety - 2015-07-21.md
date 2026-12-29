@@ -305,7 +305,7 @@ That's good. It was good. Good second watch though.
 Oh my god, it's actually so much richer the second time. Okay, you get to see since you know the arcs, what the actors are doing is so amazing. Dean Norris is just incredible as Hank. Anna Gunn, everybody in it, just is just amazing.
 
 [00:10:01] Will:  
-And it seems like the that the way they pulled together the last season, the way they wrapped up the fourth season, and then they carried that kind of momentum into the last season. Well, and pretty amazing,
+And it seems like the way they pulled together the last season, the way they wrapped up the fourth season, and then they carried that kind of momentum into the last season. Well, and pretty amazing,
 
 [00:10:10] Adam:  
 Yeah. And I’m, sorry,

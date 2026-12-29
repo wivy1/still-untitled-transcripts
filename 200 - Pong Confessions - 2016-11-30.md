@@ -472,10 +472,10 @@ Wait, they sell out of it? You can?
 [00:15:18] Adam:  
 LACMA ends up with exhibits that are so popular that you actually have to reserve a ticket and a time to go see.
 
-[00:15:18] Unknown speaker:  
+[00:15:24] Unknown speaker:  
 Oh wow!
 
-[00:15:18] Adam:  
+[00:15:25] Adam:  
 So that happened with the Kubrick show.
 
 [00:15:27] Norm:  

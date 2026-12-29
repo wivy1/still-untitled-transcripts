@@ -377,13 +377,13 @@ Oh my gosh. So this kid came up to me last night. What's his name?
 Jonathan. Jonathan Haber.
 
 [00:11:23] Adam:  
-Jonathan Haber. He comes up and he's patiently waits for about half an hour. I'm talking and taking pictures with many other people, and finally it's his turn, and he says, " I'm a big fan. You've meant a lot to me. You give me a lot of inspiration, and I have a gift for you." And it's this little box, and he hands it to me, and it's heavy, and he says, " I'm going to be interested in seeing how quickly you can. " And as he says that, I am cracking the top of this cardboard box, and there's some cardboard, you know, what do you call it, like hay in there,
+Jonathan Haber. He comes up and he's patiently waits for about half an hour. I'm talking and taking pictures with many other people, and finally it's his turn, and he says, " I'm a big fan. You've meant a lot to me. You've given me a lot of inspiration, and I have a gift for you." And it's this little box, and he hands it to me, and it's heavy, and he says, " I'm going to be interested in seeing how quickly you can. " And as he says that, I am cracking the top of this cardboard box, and there's some cardboard, you know, what do you call it, like hay in there,
 
 [00:11:52] Unknown speaker:  
 Yeah.
 
 [00:11:52] Adam:  
-and I part it and I see a little bit of steel, and I say, " He's like, I'm interested to see how fast you can get. " And I say, " It's a Rocketeer buckle. " And here's the thing: in the Rocketeer central chest buckle for his harness for his jetpack is an unfindable prop. Like there were a few for the production, and as far as I can tell, no one's ever been able to find the original manufacturer. It is the rarest bloody buckle in the world.
+and I part it and I see a little bit of steel, and I say, " He's like, I'm interested to see how fast you can get. " And I say, " It's a Rocketeer buckle. " And here's the thing: in The Rocketeer, the Rocketeer's central chest buckle for his harness for his jetpack is an unfindable prop. Like there were a few for the production, and as far as I can tell, no one's ever been able to find the original manufacturer. It is the rarest bloody buckle in the world.
 
 [00:12:23] Will:  
 So it was found by the production team, but it's something that's hyper rare.

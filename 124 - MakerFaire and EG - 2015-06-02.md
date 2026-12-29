@@ -329,21 +329,21 @@ It really warmed my heart. I'm very sad I didn't make it. The signing autographs
 Maybe we'll get you to New York this fall.
 
 [00:12:31] Adam:  
-But You guys went.
+But you guys went.
 
-[00:12:31] Will:  
+[00:12:32] Will:  
 We went. We were there. We got a lot of people said they missed you. We saw some pretty amazing. Like one of the things that I love about Maker Faire is that they've done a really good job in the last few years of kind of mixing up, especially the big stuff, but even the small stuff. So for a while you'd see that mousetrap every year, and the mousetrap is great.
 
-[00:12:31] Adam:  
+[00:12:50] Adam:  
 Yeah,
 
-[00:12:31] Will:  
+[00:12:50] Will:  
 But you've seen the mousetrap run once. Probably don't need to see it again.
 
-[00:12:31] Adam:  
+[00:12:53] Adam:  
 Yeah.
 
-[00:12:31] Will:  
+[00:12:55] Will:  
 This year they had a whole mess of all new big exhibitions. They had the MegaBots guys, which are those they want to make a robot fighting league of like 16-20 foot high mech warrior style robots.
 
 [00:13:09] Adam:  
