@@ -1427,7 +1427,7 @@ A.K.A. History.
 Yeah. Oh, interesting.
 
 [00:38:00] Adam:  
-I also want to say a shout out. A lot of splash was made in the last couple of weeks by the new Blade Runner trailer. Which is really beautiful and really exciting.
+I also want to say a shout out. A lot of splash was made in the last couple of weeks by the new Blade Runner trailer, which is really beautiful and really exciting.
 
 [00:38:09] Will:  
 Yeah.

@@ -74,7 +74,7 @@ That's really cool. That's really cool.
 Congratulations! It's what you left tested a year ago now to do.
 
 [00:03:35] Will:  
-Yeah. So we just so everybody knows, we had originally said when we released the preview in April, we said, " Hey, this is going to take a few months, and we'll have more episodes in the summer." And then we spent a lot of time making the animation better, and there was a bunch of work to be done.
+Yeah. So we - just so everybody knows, we had originally said when we released the preview in April, we said, " Hey, this is going to take a few months, and we'll have more episodes in the summer." And then we spent a lot of time making the animation better, and there was a bunch of work to be done.
 
 [00:03:49] Adam:  
 Always, a bunch of, work to be done.

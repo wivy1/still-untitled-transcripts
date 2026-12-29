@@ -296,7 +296,7 @@ The question we were debating or discussing was why do nerds rule the world?
 Oh, smarter money, right? Well, it’s one of those two.
 
 [00:06:32] Adam:  
-I mean in the end, it was fascinating. None of us. There's a rare and perfect grouping in that none of us had any kind of axe to grind or point to make, and we were all sort of open. And I think we all actually learned something in the course of the discussion. I got some more clarity about the way I think about it, and probably the main thing I got is nerd is now a popular term as opposed to a pejorative.
+I mean in the end, it was fascinating. None of us - there's a rare and perfect grouping in that none of us had any kind of axe to grind or point to make, and we were all sort of open. And I think we all actually learned something in the course of the discussion. I got some more clarity about the way I think about it, and probably the main thing I got is nerd is now a popular term as opposed to a pejorative.
 
 [00:07:01] Will:  
 When we were kids, That has happened in our lifetime.

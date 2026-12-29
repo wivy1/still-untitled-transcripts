@@ -616,10 +616,10 @@ It is, and you really see it. And I think it's a lovely way to see the world. On
 [00:19:32] Norm:  
 The literal lens in which most of you know media is consumed today - smartphones and cameras. Like that's why whenever we do model making or sculpting projects, when we do stuff with Frank. Just every so often, take a step back, take a photo with your phone.
 
-[00:19:32] Adam:  
+[00:19:44] Adam:  
 Yeah.
 
-[00:19:32] Norm:  
+[00:19:45] Norm:  
 Because that's how most people will see it.
 
 [00:19:46] Adam:  
@@ -802,10 +802,10 @@ I think the whole time we're watching, like the question we're asking is, "Who's
 [00:26:12] Adam:  
 I have a theory. I don't think that they were filming when the hutch broke. I think that they added that footage because Chin knew that they needed some footage of like ah, the thing broke.
 
-[00:26:12] Norm:  
-Really,
+[00:26:26] Norm:  
+Really?
 
-[00:26:12] Adam:  
+[00:26:26] Adam:  
 I'll wager. And then the fact that - I mean, I don't begrudge that. I don't begrudge that at all. If I was him up on that mountain, I would get that shot too because you need the storytelling.
 
 [00:26:34] Norm:  

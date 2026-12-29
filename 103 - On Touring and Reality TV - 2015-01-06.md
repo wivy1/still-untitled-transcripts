@@ -635,7 +635,7 @@ Five hours was what we spent. My mom and my wife and my kids, all of them, were 
 When you're asking questions and the experts are like, yeah, I think we're probably good. Let's just move on. That's when you have to pull back.
 
 [00:16:07] Adam:  
-So I've gotten tours back there, and the Royal Ontario Museum has. I didn't realize that one of the largest, one of the best places in the world you can go for dinosaur bones is Alberta, in Canada. It's you want to go to a place. You can go to the Gobi Desert or the Mongolian steppes, or you can go to Alberta, and they have just gobs and gobs and gobs of really important and amazing dinosaur skeletons up there. And what they do is, when they find it, they put it, they reveal as much as they can, and they cover it with plaster to carve out the rock and carry it back home. And this is the way they've been doing it for hundreds.
+So I've gotten tours back there, and the Royal Ontario Museum has - I didn't realize that one of the largest, one of the best places in the world you can go for dinosaur bones is Alberta, in Canada. It's - you want to go to a place - you can go to the Gobi Desert or the Mongolian steppes, or you can go to Alberta, and they have just gobs and gobs and gobs of really important and amazing dinosaur skeletons up there. And what they do is, when they find it, they put it - they reveal as much as they can, and they cover it with plaster to carve out the rock and carry it back home. And this is the way they've been doing it for hundreds.
 
 [00:16:44] Will:  
 Oh, so they cut the rock out of the ground,
@@ -899,7 +899,7 @@ Turns out that's where he lived.
 Yeah, and then I saw a good friend of mine. Hung out with a good friend of mine, and then that evening hung out with more friends of mine, the [unclear: Curbys] We had a lovely meal right up until it was time for the bus to leave. I saw lots and lots of close friends in Philly. I saw Len. Sorry, in Cleveland I saw Len. In Philly I saw Paul of Paul and Storm. In DC I saw Storm of Paul and Storm. In Philly in the evening I saw my friend Jill. I it's you have to find your level with touring. And the first time I toured, I didn't leave the bus and I didn't talk to or like hang out with anybody. I was just sort of super occupied. And the second time I made sure to leave the bus every day, but I didn't necessarily drop in on people in every city. This tour, I dropped in on everybody I knew in almost every city I was in, and it was fantastic.
 
 [00:23:15] Will:  
-Well, I mean, it's got to be. You're by the by the end of the first or second week of the tour, I have to imagine the show's pretty dialed in. You're making small changes, but it's not like you're spending hours every day thinking about what you're going to do that night.
+Well, I mean, it's got to be - you're - by the end of the first or second week of the tour, I have to imagine the show's pretty dialed in. You're making small changes, but it's not like you're spending hours every day thinking about what you're going to do that night.
 
 [00:23:28] Adam:  
 Yeah.

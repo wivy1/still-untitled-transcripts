@@ -1216,10 +1216,10 @@ There goes your John Wick connection.
 [00:30:38] Adam:  
 And there's Chef the movie has all this wonderful depiction of kitchen staff, Bobby Cannavale's in it, and Scarlett Johansson. It's all Favreau's friends,
 
-[00:30:38] Norm:  
-yeah.
+[00:30:48] Norm:  
+Yeah.
 
-[00:30:38] Adam:  
+[00:30:48] Adam:  
 And it's lovely for the camaraderie and love of kitchen.
 
 [00:30:52] Norm:  
@@ -1561,10 +1561,10 @@ you know,
 [00:41:22] Adam:  
 he's a wonderful look. Every performance in it. But again, I'm really curious about. I have yet to cough up a structure in my head about why some characters get names and others don't.
 
-[00:41:22] Will:  
+[00:41:32] Will:  
 I don't,
 
-[00:41:22] Adam:  
+[00:41:32] Adam:  
 but I believe there's a purpose behind that, and I'm curious about what it might be.
 
 [00:41:36] Will:  

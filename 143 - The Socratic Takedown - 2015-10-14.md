@@ -668,7 +668,7 @@ Something like that. Like it's a horse pun. And he you know he was a single guy,
 Okay that was the
 
 [00:16:04] Will:  
-That's the premise of the show that he was on but now it's 30 years later and he's kind of washed up but maybe knows that he's washed up but also doesn't know that he's washed up it's a Will Arnett joint so like it's oh it's Will Arnett being Will Arnett
+That's the premise of the show that he was on, but now it's 30 years later and he's kind of washed up but maybe knows that he's washed up but also doesn't know that he's washed up. It's a Will Arnett joint, so like it's, oh, it's Will Arnett being Will Arnett.
 
 [00:16:15] Adam:  
 And so it starts off really strong but isn't

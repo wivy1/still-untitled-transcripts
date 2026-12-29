@@ -362,7 +362,7 @@ Well, okay. Given that there's structured. It's
 Sorry. I
 
 [00:11:00] Adam:  
-No no no. It's fine. The Emmy Academy the governing board of the Emmys is I think a little slow to recognize how many different genres of reality television there are. But a couple of years ago, they made a step in the right direction by instead of having just one, in which we're up against Antiques Roadshow, Diners Drives, and
+No, no, no. It's fine. The Emmy Academy, the governing board of the Emmys, is, I think, a little slow to recognize how many different genres of reality television there are. But a couple of years ago, they made a step in the right direction by instead of having just one, in which we're up against Antiques Roadshow, Diners Drives, and
 
 [00:11:22] Will:  
 And Survivor.

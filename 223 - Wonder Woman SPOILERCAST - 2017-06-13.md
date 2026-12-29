@@ -614,7 +614,7 @@ And Robin Wright plays the general.
 Antiope.
 
 [00:24:51] Adam:  
-And by the way, this movie passes the Bechdel test. Because there's a couple of lovely scenes between Connie Nielsen and Robin Wright, and they're talking about something other than a man.
+And by the way, this movie passes the Bechdel test because there's a couple of lovely scenes between Connie Nielsen and Robin Wright, and they're talking about something other than a man.
 
 [00:24:51] Norm:  
 And they both have names.

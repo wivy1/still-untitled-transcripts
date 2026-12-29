@@ -934,7 +934,7 @@ We do we talk about the puppeted performances a few weeks ago? There was a docum
 [00:27:35] Adam:  
 Okay. All right.
 
-[00:27:35] Will:  
+[00:27:48] Will:  
 Because there was a real talk about what Andy Serkis does and how there's a direct lineage from Peter Mayhew and Kenny Baker and Anthony Daniels.
 
 [00:27:58] Adam:  

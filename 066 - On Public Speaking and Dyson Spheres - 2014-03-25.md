@@ -415,7 +415,7 @@ I mean, and that's the thing. You guys had what felt like a very personal, I mea
 [00:08:34] Adam:  
 I am really glad that some of the stuff we covered on in that Q and A stuff we hadn't covered before, but because you know me very well, we got to go over some stuff that most people don't usually get to.
 
-[00:08:34] Norm:  
+[00:08:44] Norm:  
 Right, and I had a good sense of the stuff you had questions you'd answer before, but also trying to bring it to a new audience. But you are right. I after what felt like the longest time, I looked at the timer because there was a clock running down,
 
 [00:08:55] Adam:  

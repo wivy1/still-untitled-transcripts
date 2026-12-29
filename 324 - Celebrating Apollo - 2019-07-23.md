@@ -955,7 +955,7 @@ And it's mind blowing. And I'll tell you a little bit of behind the scenes actio
 [00:35:22] Norm:  
 I mean, one of my favorite things. We got a little preview of it. The things that really from my childhood from the NASA Ames collection were these commissions of what would be like for humans to live on like ring worlds and space stations.
 
-[00:35:22] Adam:  
+[00:35:33] Adam:  
 Yeah, the paintings.
 
 [00:35:35] Norm:  

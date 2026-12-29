@@ -881,7 +881,7 @@ It's scripted.
 It’s scripted.
 
 [00:22:03] Will:  
-It's really, really delightfully written. It is incredibly intense and poignant and funny, all in the space of like 30 seconds. Sometimes, and the first, I guess, the first episode ends. I don't want. I don't want to talk about plot at all.
+It's really, really delightfully written. It is incredibly intense and poignant and funny, all in the space of like 30 seconds sometimes. And the first, I guess, the first episode ends. I don't want. I don't want to talk about plot at all.
 
 [00:22:19] Adam:  
 [unclear: Yeah / onset absent in Q/M]. Let’s not talk about [speaker unclear: Will / Adam] plot.

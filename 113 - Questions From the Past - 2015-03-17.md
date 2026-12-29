@@ -527,7 +527,7 @@ NYU.
 Absolutely, and some of these colleges, some of the lesser expensive colleges are incredibly hard to get into. Cooper Union is free and one of the most difficult colleges to get into. But it's really worth applying to those programs, one, because of the cost savings, but two, because hopefully at the graduate level, you've already built a body of work that is real and competitive, and there's no reason not to make an attempt to get into those programs.
 
 [00:19:54] Will:  
-Excellent, and then. The other thing is that there's also there's a ton of other free resources that if you aren't going to spend money and you don't then you don't have the requirement for money. You can audit tons of classes at MIT and Carnegie Mellon and stuff like that. They're all available for you.
+Excellent, and then the other thing is that there's also - there's a ton of other free resources that if you aren't going to spend money and you don't then you don't have the requirement for money. You can audit tons of classes at MIT and Carnegie Mellon and stuff like that. They're all available for you.
 
 [00:20:07] Adam:  
 I also want to state for the record, I think that there's a tremendous amount to be gotten out of a real education. I don't have a college degree, and that's largely because it was a combination of a family chip on the shoulder and a level of personal arrogance in my late teens and early 20s.
@@ -536,7 +536,7 @@ I also want to state for the record, I think that there's a tremendous amount to
 I can't imagine.
 
 [00:20:26] Adam:  
-I was so unbearable at 19, and I my path is my path. I've made I've I'm happy with how it went, but by no means take my experience and go. Well, Adam doesn't have a college degree, therefore I don't need one. Everybody's totally different, and you know, if you can go to SF State and utilize their filmmaking department or product design department and get a great education for the really low amount that they charge. Go do it. I really strongly believe that's a fantastic thing.
+I was so unbearable at 19, and I my path is my path. I've made I've I'm happy with how it went, but by no means take my experience and go, "Well, Adam doesn't have a college degree, therefore I don't need one." Everybody's totally different, and you know, if you can go to SF State and utilize their filmmaking department or product design department and get a great education for the really low amount that they charge, go do it. I really strongly believe that's a fantastic thing.
 
 [00:20:59] Will:  
 If nothing else, you make a network of friends that you'll surround yourself with for the rest of your life.

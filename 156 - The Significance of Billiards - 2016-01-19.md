@@ -287,7 +287,7 @@ And then every now, and, yeah, yeah, yeah, thinking about it, all of a sudden yo
 Yeah.
 
 [00:06:47] Adam:  
-So I wanted to talk a little bit about it. You know the folks at home can't see this, but my pool table, which is one of my central sort of staging tables. It’s for prop constructions, I like I lay stuff out to be able to see it all, has been clear for several weeks now.
+So I wanted to talk a little bit about it. You know the folks at home can't see this, but my pool table, which is one of my central sort of staging tables for prop constructions, I like I lay stuff out to be able to see it all, has been clear for several weeks now.
 
 [00:07:04] Will:  
 We've done a lot of videos on the pool table.

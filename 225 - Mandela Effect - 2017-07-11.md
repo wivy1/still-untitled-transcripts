@@ -959,7 +959,7 @@ If you're looking for an intro into Chinese cinema, so is it? Yeah, all of that 
 I'm digging it up right now.
 
 [00:30:35] Adam:  
-Big American release was Norm.
+Big American release was, Norm?
 
 [00:30:38] Norm:  
 Oh my god. Nope, I got nothing. Oh no! What? Okay. The reason I bring it up, the director of Hero, Zhang Yimou.

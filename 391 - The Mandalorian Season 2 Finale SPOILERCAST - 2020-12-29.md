@@ -758,7 +758,7 @@ Certainly
 Telling another part of the Mandalorian anthology, but no, it will be its own separate show, and Robert Rodriguez is producing that one too.
 
 [00:36:03] Adam:  
-Dude, that's so exciting! I mean, the thing about Rodriguez that is so exciting is he's not only an amazing action director, but he specifically. Trained himself to work on super tight budgets, with only what he needed in every shot. I mean, so precisely. I remember reading an interview with him where he'd be like, " Just build this door with one foot of wall," and they'd build a 10 foot wide wall, and he'd be like, " What are you doing? All I need is just this, and that's all I'm going to frame." Like he's perfect for this type of low budget, high quality production.
+Dude, that's so exciting! I mean, the thing about Rodriguez that is so exciting is he's not only an amazing action director, but he specifically trained himself to work on super tight budgets, with only what he needed in every shot. I mean, so precisely. I remember reading an interview with him where he'd be like, " Just build this door with one foot of wall," and they'd build a 10 foot wide wall, and he'd be like, " What are you doing? All I need is just this, and that's all I'm going to frame." Like he's perfect for this type of low budget, high quality production.
 
 [00:36:42] Joey:  
 And so we can expect him to become kind of the Dave Filoni for this show. Is that the idea? Is he kind of going to be the showrunner ish? With
@@ -818,7 +818,7 @@ To let us know, there's this whole panoply of Mandalorian executions.
 She's also one of those, like in that she has her beliefs and superstitions about the sword and everything, and yeah,
 
 [00:40:36] Joey:  
-it seems like everyone in Mandalorian or they're all kind of lost toys. Like they've all been a part of something and now have been are now exiled or now taken out of what and who they were and now trying to find their own identity, which was I thought I felt was so special about him and Grogu's relationship. Like Grogu. Star Wars has always been kind of a thing where. You're strong in the force, therefore you're special to someone. You're special to the plot, special to a person. And this Grogu was Force strong, but he was special to Mando for very different reasons because it helps him kind of grow out of what he was as a as this you know cultish Mandalorian into becoming a person who cared.
+it seems like everyone in Mandalorian or they're all kind of lost toys. Like they've all been a part of something and now have been are now exiled or now taken out of what and who they were and now trying to find their own identity, which was I thought I felt was so special about him and Grogu's relationship. Like Grogu. Star Wars has always been kind of a thing where you're strong in the force, therefore you're special to someone. You're special to the plot, special to a person. And this Grogu was Force strong, but he was special to Mando for very different reasons because it helps him kind of grow out of what he was as a as this you know cultish Mandalorian into becoming a person who cared.
 
 [00:41:17] Adam:  
 A key thing that we're also probably going to deal with is the legend that Jedi and Mandalorians were enemies. I that's gotta come into this in the in a subsequent season.
