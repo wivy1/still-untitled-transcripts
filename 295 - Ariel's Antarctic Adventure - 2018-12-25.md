@@ -292,10 +292,10 @@ You put on your halo mask, and the Tom Cruise jumps out and you follow after.
 [00:20:18] Ariel:  
 Yeah, so that was actually pretty comfortable considering on the way back from Antarctica. So coming back, the runways as the summer goes on, the runways start melting, and then different planes are not allowed to fly in anymore. And so I had to take a smaller plane on the way back, which was a C 130, which is a four propeller plane.
 
-[00:20:18] Norm:  
+[00:20:39] Norm:  
 Vietnam era.
 
-[00:20:18] Ariel:  
+[00:20:40] Ariel:  
 Yeah, definitely, and that one is not made for passengers whatsoever. They've got like cargo netting, and you sort of sit in that. And the difference between the C 17 going down from Christchurch to McMurdo versus the C 130 going back. So on the way there, it was a five hour flight. On the way back, because it's this propeller plane, eight hour flight, eight and a half hour flight.
 
 [00:21:01] Norm:  

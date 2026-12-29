@@ -1094,10 +1094,10 @@ It's also like we like parsing weird film festivals. Like John Hodgman pointed o
 Yes.
 
 [00:35:05] Adam:  
-While you were sleeping, * Serpent in the Rainbow*, * Mulholland Drive*, not * Mulholland Drive*, *
+*While You Were Sleeping*, *Serpent and the Rainbow*, *Mulholland Drive*, not *Mulholland Drive*,
 
 [00:35:11] Norm:  
-Lost Highway*.
+*Lost Highway*.
 
 [00:35:12] Adam:  
 Yeah, this is whole whole class of films. Let's mess with Bill Pullman's mind.

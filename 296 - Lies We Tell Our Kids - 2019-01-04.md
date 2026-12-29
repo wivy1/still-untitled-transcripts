@@ -386,7 +386,7 @@ You know.
 No, this is not.
 
 [00:10:38] Norm:  
-There was a whole Washington Post or New York Times story where they tested the people were selling. Counterfeit calamari, but it's really
+There was a whole Washington Post or New York Times story where they tested, the people were selling counterfeit calamari, but it's really
 
 [00:10:46] Will:  
 Like intestines,
