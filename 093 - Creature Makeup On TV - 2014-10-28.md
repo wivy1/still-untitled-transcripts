@@ -802,7 +802,7 @@ Yeah, when are you - what do you - at this time in the past when we were recordi
 [00:19:33] Adam:  
 Do one a year.
 
-[00:19:33] Will:  
+[00:19:41] Will:  
 That sounds good.
 
 [00:19:42] Frank:  
