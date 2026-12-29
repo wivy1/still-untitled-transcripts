@@ -149,7 +149,7 @@ Oh yeah.
 And he's the showrunner of this, and we got to sit and watch them for a whole afternoon workshop a scene where vampires are screaming at each other.
 
 [00:05:45] Norm:  
-So I had a question about that because Taika Waititi directed and wrote the original New Zealand picture, What We Do in the Shadows, which everyone should watch. The mockumentary about different era vampires living together, and this FX US adaptation of it takes a lot of the storylines, but of course it's set in America. How is? Are they on script? Like, are they line by line, or is it improv?
+So I had a question about that because Taika Waititi directed and wrote the original New Zealand picture, What We Do in the Shadows, which everyone should watch. The mockumentary about different era vampires living together, and this FX US adaptation of it takes a lot of the storylines, but of course it's set in America. How is - are they on script? Like, are they line by line, or is it improv?
 
 [00:06:08] Adam:  
 It's a little of both. Okay, it's a little of both. I mean, the entire cast is a bunch of really highly excellent improv actors. So they have a script, and we were looking at the sides there and then after they've got the script down, they just go off and try a bunch of different things. Yeah. And that I mean that was very fun. It was like you know you got to watch multiple iterations of the same joke. You got to watch them kind of find timings with each other. It was being directed by one of the two guys from the Flight of the Conchords. Hmm.
