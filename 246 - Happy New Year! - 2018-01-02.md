@@ -344,7 +344,7 @@ No, it is. We drove past it.
 Oh my god!
 
 [00:08:27] Adam:  
-And that was very cool. There were a couple of micro breweries which we were going to stop at, but they don't have public. There were a couple places that we thought would have public areas, but don't.
+And that was very cool. There were a couple of micro breweries which we were going to stop at, but they don't have public. There were a couple of places that we thought would have public areas, but don't.
 
 [00:08:37] Will:  
 Oh, like dog areas, yeah, yeah.
