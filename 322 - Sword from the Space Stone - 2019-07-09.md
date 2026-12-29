@@ -1145,7 +1145,7 @@ She's a very good podcast guest.
 Totally.
 
 [00:31:04] Norm:  
-Before wrap up, last two bits of shout outs. You brought to our attention that one of the last model shops in San Francisco,
+Before we wrap up, last two bits of shout outs. You brought to our attention that one of the last model shops in San Francisco,
 
 [00:31:11] Adam:  
 the Hobby Company on 16th and Geary, is closing after 44 years. I was there yesterday buying some paint for a project today, and the owner was telling me about this. They're doing an earthquake retrofit on the building. They are unsure whether they will be able to move back into the space. They're currently thinking about looking at a new retail space, but it's obviously difficult in one of the most expensive cities in the world.
