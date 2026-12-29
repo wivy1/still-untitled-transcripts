@@ -50,7 +50,7 @@ Yeah.
 Like where, what its reaction was,
 
 [00:01:57] Adam:  
-And orcas are. Like insanely smart, right? You understand this? They have a full culture. They have family units. They have adjustable hierarchies among themselves.
+And orcas are, like, insanely smart, right? You understand this? They have a full culture. They have family units. They have adjustable hierarchies among themselves.
 
 [00:02:08] Will:  
 They're giant dolphins,

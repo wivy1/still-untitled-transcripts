@@ -449,7 +449,7 @@ Let's see
 Do you remember
 
 [00:12:02] Adam:  
-This is obscene we ended up spending it was the three it was. Like $18 or something like that.
+This is obscene we ended up spending it was the three it was like $18 or something like that.
 
 [00:12:10] Will:  
 Still cheaper than here.

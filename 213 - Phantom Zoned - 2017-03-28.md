@@ -542,7 +542,7 @@ I mean, it's amazing to be in a place where tens or even hundreds of thousands o
 You are, and that's actually a beautiful segue to talking about the science march, for instance.
 
 [00:30:50] Norm:  
-That's right. So we just announced yesterday that Adam, you'll be. Taking part in the Science March, March for Science, in April 22 Earth Day,
+That's right. So we just announced yesterday that Adam, you'll be taking part in the Science March, March for Science, in April 22 Earth Day,
 
 [00:30:50] Adam:  
 Yeah,

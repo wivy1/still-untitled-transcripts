@@ -374,7 +374,7 @@ Oh wait, there's more.
 But wait, how much would you pay? And Marcos came back with a prototype that I traveled with for a while. We made a second prototype. I traveled with that and beat the hell out of that for a while, and we came up with this final design, and we're able to release it on Monday.
 
 [00:21:41] Norm:  
-I mean, I think more than like the bag itself, this is a culmination of your philosophy of how you use carry tools and use tools, because you talk about the ILM, you know, the clamshell boxes you made that we featured on the site before. This is. Like that, but portable.
+I mean, I think more than like the bag itself, this is a culmination of your philosophy of how you use carry tools and use tools, because you talk about the ILM, you know, the clamshell boxes you made that we featured on the site before. This is like that, but portable.
 
 [00:22:00] Adam:  
 Portable, and one of the problems I have with gear bags in general and tool bags specifically is too many pockets. Pockets in a bag are my equivalent of drawers, which I have no use for. As I've said, drawers are the place where things go to die. And pockets in a gear bag. How many times have you gotten a cool gear bag with tons of pockets and filled them all, and then you lose the stuff in them? You're like, I don't know where my Zune is, and then you've got to go find it in one of the pockets.
