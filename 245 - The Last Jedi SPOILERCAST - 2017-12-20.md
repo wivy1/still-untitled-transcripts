@@ -362,7 +362,7 @@ It's more than competent; it's confident.
 It is it's really confident and deservedly it's yeah it's fabulous.
 
 [00:16:09] Will:  
-It blew away my expectations were
+It blew away my expectations. My expectations were-
 
 [00:16:12] Norm:  
 Which is like all you can hope for.

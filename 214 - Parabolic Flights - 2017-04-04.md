@@ -40,14 +40,14 @@ Oh, just just a week and a half more, Adam. I can't help but notice that you hav
 [00:01:15] Adam:  
 Ah, yeah. I went. I was in an Apple store in Atlantic City, amazingly, and they had AirPods in, and I was like, " Oh, you have AirPods!" And he says, " Yeah, we just got them in today for the first time ever."
 
-[00:01:15] Simone:  
+[00:01:30] Simone:  
 Oh my god!
 
-[00:01:15] Adam:  
+[00:01:30] Adam:  
 And so I bought a pair, and I'm here to tell you, I really, really love them.
 
 [00:01:34] Simone:  
-Really, they're not falling out.
+Really? They're not falling out?
 
 [00:01:37] Adam:  
 No. Well, okay. Here's the thing: if the Apple earbuds work in your ears, then these will work in your ears. If they don't, they won't, or you'll need some special silicone, something or other. But they work on my ears just fine, and yeah, they're awesome. They're loud. Their bass response is good. Their pairing between my phone and my computer, once I understood how to make that work, is Relatively trivial. Look, I you know Apple still makes some amazing products, and I don't want to get recommendations for why I should switch to Android or PC. But I do want to spend part of today's podcast complaining about Apple.

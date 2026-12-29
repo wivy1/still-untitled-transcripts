@@ -1646,7 +1646,7 @@ Dakota Fanning playing Squeaky Fromme was terrifying. Bruce Dern, amazing.
 I didn't recognize Bruce Dern, which is like I don't know how you don't recognize Bruce Dern, but yeah, it was really good.
 
 [00:40:30] Adam:  
-Yeah, look, I loved so much about that movie, and the overall end product made me feel a little cold and just not awesome. I didn't want to hang out with those characters anymore, and I didn't fall in love with any. Frankly, that's one of the things that's great about Tarantino is even his evil characters can be so lovable and smart and amazing. And in this film, I didn't like anybody. Like there, that that was I just didn't connect with any specific character.
+Yeah, look, I loved so much about that movie, and the overall end product made me feel a little cold and just not awesome. I didn't want to hang out with those characters anymore, and I didn't fall in love with any. Frankly, that's one of the things that's great about Tarantino is even his evil characters can be so lovable and smart and amazing. And in this film, I didn't like anybody. Like there, that was - I just didn't connect with any specific character.
 
 [00:41:04] Norm:  
 Sharon Tate, Margot Robbie, too.

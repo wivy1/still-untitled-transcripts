@@ -464,7 +464,7 @@ It's Metafilter.
 Yeah, Metafilter.
 
 [00:09:59] Adam:  
-Metafilter is and Metafilter is not heavily moderated. It is. I think they have three or four full-time moderators, and they're in different parts of the world, so they take care of different hours of the day. And they are very, very good. They're very present. They delete things and explain: a whole bunch of comments were deleted because you people are all off the mark. This isn't - please no Mac versus PC debates. And in the end, what you end up reading, and I've read, I've been reading articles that disappeared halfway through.
+Metafilter is and Metafilter is not heavily moderated. It is. I think they have three or four full-time moderators, and they're in different parts of the world, so they take care of different hours of the day. And they are very, very good. They're very present. They delete things and explain: "A whole bunch of comments were deleted because you people are all off the mark. This isn't - please no Mac versus PC debates." And in the end, what you end up reading, and I've read, I've been reading articles that disappeared halfway through.
 
 [00:10:29] Unknown speaker:  
 Mm-hmm.

@@ -2072,7 +2072,7 @@ Avengers assemble! I mean, the whole crowd where I was watching it all cheered,
 Yeah, cheered, yeah, huge cheers,
 
 [00:47:20] Adam:  
-Total. And again, the way Cap says it, I mean, Chris Evans is such a wonderful. They're all such wonderful actors. I mean, that's the thing. Rewatching all these films, as we all have done, it just it is a call out to how every single character in these movies, whether big or small, does incredible work, is well directed, well written, and just beautiful. And the way he delivers that, which is just sort of like this. Assemble! Just, I love that.
+Total. And again, the way Cap says it, I mean, Chris Evans is such a wonderful—they're all such wonderful actors. I mean, that's the thing. Rewatching all these films, as we all have done, it just it is a call out to how every single character in these movies, whether big or small, does incredible work, is well directed, well written, and just beautiful. And the way he delivers that, which is just sort of like this, "Assemble!" Just, I love that.
 
 [00:47:45] Norm:  
 Okay,

@@ -1430,7 +1430,7 @@ They didn't mention their facial hair, thankfully. That would have been too easy
 Right? They have the same beard.
 
 [00:40:16] Norm:  
-Right. Yeah.
+You're right. Yeah.
 
 [00:40:16] Will:  
 Wow. But yeah that. Even that was like that was the part that I was like, surely they're not gonna put. And then they just jam them right up against each other for the whole movie.
