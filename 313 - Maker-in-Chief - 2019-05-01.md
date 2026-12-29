@@ -896,7 +896,7 @@ and want to do that for good,
 and want to do that for good. Indeed, no giving guns to robots.
 
 [00:37:52] Norm:  
-And since you mentioned Maker Faire in Bay Area is less than one month away.
+And since you mentioned Maker Faire, Maker Faire in Bay Area is less than one month away.
 
 [00:37:57] Adam:  
 Yes, yeah.

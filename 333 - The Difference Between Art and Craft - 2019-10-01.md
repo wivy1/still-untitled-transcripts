@@ -242,7 +242,7 @@ Okay.
 Like it's stuff that you need if you want to stream video games or crafts or cooking or whatever it is you do on Twitch. So there's not a lot of like, just hey, here's some video games or here's some stuff for normal people to buy. So it's a little, it's kind of trade showy in that regard.
 
 [00:10:13] Adam:  
-Okay. Okay. I found the people that. So I was brought down there to host the judging of a cosplay contest of people cosplaying as mostly as characters from various video games.
+Okay. Okay. I found the people that - so I was brought down there to host the judging of a cosplay contest of people cosplaying as mostly as characters from various video games.
 
 [00:10:26] Will:  
 Yep.

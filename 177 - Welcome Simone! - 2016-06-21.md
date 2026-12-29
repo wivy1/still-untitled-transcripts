@@ -491,7 +491,7 @@ And what you realize eating it is that sushi is a whole textural aesthetic in te
 I love Adam that you are talking about sushi in the same way as you talk about costumes. It's the
 
 [00:12:54] Adam:  
-Textural art, it's always absolutely. And Shizen is like you could serve it to full meat eaters, and it would be like 15 minutes before they realized something was like, " What's going? Wait a minute! Wait..."
+Textural art, it's always absolutely. And Shizen is like you could serve it to full meat eaters, and it would be like 15 minutes before they realized something was like, " What's going on? Wait a minute! Wait..."
 
 [00:13:06] Simone:  
 Yeah.

@@ -401,7 +401,7 @@ Right. Well, eBay started this. Right. Yeah. eBay started this in the late '90s,
 Oh man,
 
 [00:10:38] Will:  
-There are there is a market full of other people that are into collecting that exact same thing. And
+There is a market full of other people that are into collecting that exact same thing. And
 
 [00:10:55] Adam:  
 You can go and find the six million dollar man of your childhood dreams.
@@ -554,7 +554,7 @@ Yes. And by the time people listen to this, if they're in the Bay Area, you'll a
 I will also be at Maker Faire, speaking on Sunday in the middle of the day. I'm not sure exactly which time, but Sunday in the middle of the day.
 
 [00:13:54] Will:  
-And there'll be details at Maker Faire. If you're at Maker Faire, there'll be details. Where you can find out where you'll be and when,
+And there'll be details at Maker Faire. If you're at Maker Faire, there'll be details where you can find out where you'll be and when,
 
 [00:14:01] Norm:  
 And we'll have

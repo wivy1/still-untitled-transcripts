@@ -644,7 +644,7 @@ The way they showed it in The Martian.
 Yeah, yeah.
 
 [00:18:07] Adam:  
-But we see all the engineers gathered around a single computer, and then we see them go yeah, and then the image comes up, and you realize you're looking at the another planet's horizon, and it just like it. I got choked up.
+But we see all the engineers gathered around a single computer, and then we see them go yeah, and then the image comes up, and you realize you're looking at another planet's horizon, and it just like it. I got choked up.
 
 [00:18:07] Will:  
 So good.

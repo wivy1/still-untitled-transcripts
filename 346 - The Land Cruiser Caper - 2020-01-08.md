@@ -749,7 +749,7 @@ Well, I mean, that's there is so much,
 Yeah.
 
 [00:17:03] Will:  
-And King George makes appearances up in the eaves to mock at key moments throughout. The I wasn't prepared for how dynamic having the turntables. Would make the performance and have them able to do walk and talks and things like that, and how they shift from two perspectives of the story as they go.
+And King George makes appearances up in the eaves to mock at key moments throughout. The I wasn't prepared for how dynamic having the turntables would make the performance and have them able to do walk and talks and things like that, and how they shift from two perspectives of the story as they go.
 
 [00:17:21] Adam:  
 It's a remarkable piece of choreography on its whole, and also when you get into the libretto, I find the King George songs tend to be ones you skip over first because
