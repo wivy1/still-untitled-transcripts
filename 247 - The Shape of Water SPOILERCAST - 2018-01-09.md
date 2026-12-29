@@ -806,7 +806,7 @@ Mm hmm.
 I did a set of interviews with Guillermo for Criterion last year, and he gave me, I think, 15 or 16 films to watch before the interview, and it was such a masterclass in seeing how amazing film history has been in these corners that you don't know about. So he's yeah, all of this he brings to bear on every project, and it might be a giant tentpole action adventure movie, or it might be like this, a really, really beautiful, small, intimate monster film that is unique
 
 [00:17:54] Norm:  
-And very clearly he is a visual artist, like from his sketchbooks, which he's in his Cabinet of Curiosities book. You get a lot of his sketches, whereas, like Tarantino, who. Made an equivalent number of films, I want to say, close to it. You kind of know what you get with a Tarantino film in the texture of the dialogue, like right. You are going to get Tarantino.
+And very clearly he is a visual artist, like from his sketchbooks, which he's in his Cabinet of Curiosities book. You get a lot of his sketches, whereas, like Tarantino, who made an equivalent number of films, I want to say, close to it. You kind of know what you get with a Tarantino film in the texture of the dialogue, like right. You are going to get Tarantino.
 
 [00:18:18] Adam:  
 Right, right.
