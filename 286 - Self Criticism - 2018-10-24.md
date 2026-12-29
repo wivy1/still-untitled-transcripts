@@ -295,10 +295,10 @@ She said that she laid out this beautiful talk, and I want to link to put on
 [00:14:36] Will:  
 Yeah, yeah. the site. I'd love to watch that. When I started at Ars Technica a long time ago, I was working for a bunch of people who went to Harvard Divinity School, and their stated goal when we started that website was, "Hey, we don't want to ever publish a mistake, right?" And it's the web, right? It's the web in like 1998, so you could edit pages.
 
-[00:14:40] Adam:  
-Yeah,
+[00:15:02] Adam:  
+Yeah.
 
-[00:14:40] Will:  
+[00:15:02] Will:  
 Nobody would ever have known back then because it was pre Google Cache,
 
 [00:15:06] Adam:  

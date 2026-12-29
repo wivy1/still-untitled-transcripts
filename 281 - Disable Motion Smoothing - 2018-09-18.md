@@ -385,7 +385,7 @@ The big categories, right?
 [00:11:26] Norm:  
 Yeah. But and in the general public, I think that's not as transparent as it always can be because the assumption the public way it's presented these big awards is that these are the definitive ranking. Like this is like it will stand the test of time.
 
-[00:11:29] Adam:  
+[00:11:43] Adam:  
 Right.
 
 [00:11:43] Norm:  

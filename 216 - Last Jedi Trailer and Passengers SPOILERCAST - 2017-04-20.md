@@ -524,7 +524,7 @@ So,
 And Jon Spaihts also was one of the first writers on Prometheus, and this was a script to give you some sense context of why Hollywood. When you talk to a lot of people who are filmmakers, they say this. Everyone says the script was so good. The script was so good. The reason they're saying that is that passengers, the script that Jon Spaihts wrote, this is almost a decade ago now was on the blacklist as the blacklist was being formed, and this is the
 
 [00:13:47] Adam:  
-Famous, famous yearly compendium of unproduced genius scripts,
+The famous, famous yearly compendium of unproduced genius scripts,
 
 [00:13:51] Norm:  
 Which now has become a famous. I mean, Little Miss Sunshine came out of this, Social Network came out of it. But this is back in 2006 and 7 when Passengers was on the top of the blacklist. It was a film that Hollywood deemed could not be made because it was too expensive. The script, sometimes as great of a story as it could be, it was too expensive to make.
