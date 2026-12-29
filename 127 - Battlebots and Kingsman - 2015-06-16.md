@@ -1184,7 +1184,7 @@ I think that we may be getting that.
 It's a deep impact Armageddon all over again.
 
 [00:33:21] Adam:  
-Ah, I love Armageddon. We should do a. We should do a spoiler. Just watch that movie, Armageddon. One of my favorite dumb movies.
+Ah, I love Armageddon. We should do a spoiler. Just watch that movie, Armageddon. One of my favorite dumb movies.
 
 [00:33:30] Will:  
 Oh, it's so good!

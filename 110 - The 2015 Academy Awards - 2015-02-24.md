@@ -656,7 +656,7 @@ But both like the Eddie Redmayne, talk about all four of those who aren't Michae
 I really liked Birdman, but I didn't fall. I didn't. It didn't slay me. It didn't knock me.
 
 [00:14:59] Will:  
-Oh, I was. I was. I was a wreck by the end of that movie.
+Oh, I was a wreck by the end of that movie.
 
 [00:15:03] Adam:  
 Really?

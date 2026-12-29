@@ -890,7 +890,7 @@ It's very good. One is.
 Were you? I was waiting the whole movie for the betrayal or for the
 
 [00:25:47] Will:  
-For the robot to be the baddie?.
+For the robot to be the baddie?
 
 [00:25:48] Max:  
 For Something yeah for something with TARS and I was delighted by that they made it how it really would work. I guess

@@ -476,7 +476,7 @@ Okay,
 And then a little trip to Los Angeles to take care of some other business, and the shoots going. This is just an incredible crew. We're making some beautiful television. It's very different than what I've made before, although it will also feel quite familiar. It's really exciting. It's a really really neat thing that we're doing.
 
 [00:16:18] Will:  
-So this is. This is the first time in a while you've like MythBusters Junior. I mean, obviously, the last 10 seasons of MythBusters were informed by the first few seasons of MythBusters. The MythBusters Junior. is informed by everything that came before it with MythBusters. This is the first time in a while you've made something that was kind of from scratch.
+So this is. This is the first time in a while you've like MythBusters Junior. I mean, obviously, the last 10 seasons of MythBusters were informed by the first few seasons of MythBusters. The MythBusters Junior is informed by everything that came before it with MythBusters. This is the first time in a while you've made something that was kind of from scratch.
 
 [00:16:35] Adam:  
 Well, and obviously, it's got a ton of the same DNA that MythBusters does because it's me.

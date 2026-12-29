@@ -599,7 +599,7 @@ What John tells me is he thinks that might have been the very first commentary
 For that type of release for that type of home video feature.
 
 [00:31:30] Adam:  
-So there's this point in the commentary, and it's unedited. So there's this point in the commentary when the camera is. Zooming into Neo's mouth, and then you see the Matrix, and now you are in the Matrix, etc. The camera man's like, " This is visually interesting, John. Maybe you'd like to talk about this." And you hear John go, " What? Like all all of this annoyance is just right there." And he said, " Yeah, we didn't get any guidance at all. They just put us in a room, they put the movie on, and they recorded whatever we said. It wasn't we didn't know that there should be a structure to how we spoke about it or what they wanted us to talk about or anything."
+So there's this point in the commentary, and it's unedited. So there's this point in the commentary when the camera is zooming into Neo's mouth, and then you see the Matrix, and now you are in the Matrix, etc. The camera man's like, " This is visually interesting, John. Maybe you'd like to talk about this." And you hear John go, " What? Like all all of this annoyance is just right there." And he said, " Yeah, we didn't get any guidance at all. They just put us in a room, they put the movie on, and they recorded whatever we said. It wasn't we didn't know that there should be a structure to how we spoke about it or what they wanted us to talk about or anything."
 
 [00:32:11] Will:  
 The one the Affleck one for I think Armageddon is legendary because the number of fucks he gives is zero.

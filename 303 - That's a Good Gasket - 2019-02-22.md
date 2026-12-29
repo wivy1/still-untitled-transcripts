@@ -170,7 +170,7 @@ Here's the thing. This is ostensibly somewhat of a semi prequel because it takes
 Does it? Is does is it like a cultural cultural revolution story as well or no?
 
 [00:04:11] Adam:  
-Yes, it involves the cultural revolution and Chinese culture, scientific culture, deeply, and it's totally mind blowing and phenomenal. Like I really enjoyed it. I read it in two days flat. My wife was at the bookstore and she was like, " Hey, isn't this the guy you like? This is a book that seems to have just come out." I'm like, " Get it for me!" And I burned through it last week, and it's fantastic. ,
+Yes, it involves the cultural revolution and Chinese culture, scientific culture, deeply, and it's totally mind blowing and phenomenal. Like I really enjoyed it. I read it in two days flat. My wife was at the bookstore and she was like, " Hey, isn't this the guy you like? This is a book that seems to have just come out." I'm like, " Get it for me!" And I burned through it last week, and it's fantastic.
 
 [00:04:34] Will:  
 Oh that's great.
@@ -734,7 +734,7 @@ Marmots are groundhogs? Actually, so you hear the word woodchuck?
 Oh, the huge manatee!
 
 [00:23:33] Kishore:  
-You hear the word woodchuck, which is also a term for a groundhog. Actually, the more accurate term because it has indigenous roots. That term " woodchuck" is actually comes from native language. ,
+You hear the word woodchuck, which is also a term for a groundhog. Actually, the more accurate term because it has indigenous roots. That term " woodchuck" is actually comes from native language.
 
 [00:23:44] Adam:  
 Kishore you are blowing my mind.
@@ -743,7 +743,7 @@ Kishore you are blowing my mind.
 This is like I was initially thinking. Like I'm going to watch some interviews with Harold Ramis. He's going to talk about his Buddhist philosophy that he put in that movie. And like I'm going to calculate how much time Bill Murray was stuck in a loop. Nope, so much more in that movie.
 
 [00:24:00] Will:  
-I always assumed that a marmot was like a small weasel because of the big Lebowski, without ever knowing what a marmot actually is. ,
+I always assumed that a marmot was like a small weasel because of the big Lebowski, without ever knowing what a marmot actually is.
 
 [00:24:12] Adam:  
 Wow that's awesome! And you're doing Jurassic Park next month.
@@ -794,7 +794,7 @@ How did it come up with that?
 , guys. But okay,
 
 [00:25:13] Adam:  
-I am. We're gonna put this up today?.
+I am. We're gonna put this up today?
 
 [00:25:17] Will:  
 I have no idea.
@@ -884,7 +884,7 @@ There is ninety forty-seven, 48 on each side, 49 on each side of you, and then o
 And then, as you complete rows, you can send them to other players.
 
 [00:27:56] Kishore:  
-You said The word aggro in the context of Tetris. ,
+You said the word aggro in the context of Tetris.
 
 [00:27:58] Adam:  
 No, no no. This is the thing: is as you complete rows, you can take that row and send it to a specific player
@@ -917,7 +917,7 @@ You're getting excited, Will.
 I know, I know. The squares. I've been thinking about it since I played it last night. The squares are each like a little mini representation of the other players' board, so you can see the other 98 players' boards pretty much all the time, just little tiny thumbnails of them. And it ends up being like this really mentally stimulating, like you're doing the Tetris part, which is hard and gets going really really fast by the end, but also managing whether you're attacking people to like knock. There's this whole other badge thing we haven't even talked about. Doesn't matter. But yeah, it ends up being really really complicated and interesting. So
 
 [00:29:27] Kishore:  
-The game must have crazy phases because early when there's so many players. It must have like a rhythm to it. ,
+The game must have crazy phases because early when there's so many players. It must have like a rhythm to it.
 
 [00:29:34] Adam:  
 Apparently there are some games you join where you die almost immediately.
@@ -1163,10 +1163,10 @@ Yeah, Absolutely.
 We'll be back next week. I'm sure there's great stuff on tested this week. You should probably go to the site and look at it. Norm’ll yell at me if I don't say that. Probably.
 
 [00:36:25] Kishore:  
-There's a really good video on the prop store doing their first toy auction on like old Star Wars collectibles. ,
+There's a really good video on the prop store doing their first toy auction on like old Star Wars collectibles.
 
 [00:36:33] Adam:  
-Oh, awesome! Oh oh, oh! Wait, before we go, I just just for the podcast. ,
+Oh, awesome! Oh oh, oh! Wait, before we go, I just just for the podcast.
 
 [00:36:36] Will:  
 Yeah you have headphones on. Okay, he took the headphones off. That's good. I thought he was going to go get the Oscar.

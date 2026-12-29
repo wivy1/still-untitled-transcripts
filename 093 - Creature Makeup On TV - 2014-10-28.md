@@ -584,7 +584,7 @@ And they really are. Like when they're bad, they are bad.
 Yeah, they make or break a makeup.
 
 [00:15:25] Will:  
-So is is Scarlett Johansson's hair in the Avengers movies? Is it a wig or is it just a dye job? Do you, can you tell?
+So is Scarlett Johansson's hair in the Avengers movies? Is it a wig or is it just a dye job? Do you, can you tell?
 
 [00:15:33] Adam:  
 I do not.

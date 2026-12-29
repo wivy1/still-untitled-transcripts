@@ -1133,7 +1133,7 @@ I can't find her Twitter right now.
 We will link to it in the description.
 
 [00:30:59] Will:  
-We have to. We should get her on the show next time. she’s in San Francisco.
+We have to. We should get her on the show next time. She’s in San Francisco.
 
 [00:31:01] Adam:  
 Absolutely.

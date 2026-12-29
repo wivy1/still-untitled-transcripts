@@ -539,7 +539,7 @@ Yeah, like it's a fabulous album, and I'm shocked that they got Disney to sign o
 Yeah,
 
 [00:14:28] Will:  
-I mean, it seems like to me that Disney just said, " Hey, here's here's this character. Here are an incredibly talented team of actors and directors and and production writers. The whole thing, go make this film that you want to see." And then they kind of stayed out of their way.
+I mean, it seems like to me that Disney just said, " Hey, here's here's this character. Here are an incredibly talented team of actors and directors and production writers. The whole thing, go make this film that you want to see." And then they kind of stayed out of their way.
 
 [00:14:45] Adam:  
 It seems and feels and smells exactly like that. Like it is a complete vision that is joyful. It's dangerous. It's beautiful. We've talked coming back from San Diego Comic Con each year that there are touchstone films. A couple years ago, everyone there was so many Reys from Force Awakens. There, this year, I really think unequivocally, San Diego Comic Con is going to be the Black Panther Comic Con.

@@ -173,7 +173,7 @@ Because clearly, like that was done in like 1963, and then nobody's ever touched
 Really?
 
 [00:03:48] Will:  
-If you call Boeing? I called Boeing's press office and was like, " Hey, I want to talk to the people who, like, that's a subcontractor. We we can't point you to them.
+If you call Boeing? I called Boeing's press office and was like, " Hey, I want to talk to the people who, like, that's a subcontractor. We can't point you to them.
 
 [00:03:55] Adam:  
 Wow,

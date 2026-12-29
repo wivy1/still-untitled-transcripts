@@ -614,7 +614,7 @@ Yes. And I think Hela is striking because the makeup is so much part of it, and 
 Mm hmm.
 
 [00:15:30] Norm:  
-The headdress , the antlers, and Valkyrie is only in her final outfit, her battle outfit.
+The headdress, the antlers, and Valkyrie is only in her final outfit, her battle outfit.
 
 [00:15:42] Adam:  
 But Valkyrie could work. I mean, I just I want. So, if you do cosplay as Valkyrie, tweet to us or me, or put it in the comments because I'd love to see your Valkyrie costume. I think there should be more.

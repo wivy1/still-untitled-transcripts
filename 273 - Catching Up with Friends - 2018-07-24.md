@@ -524,7 +524,7 @@ I'm just really stoked, like having visited set a few times, like yeah, getting 
 And they're just becoming more and more awesome on camera every single day. Like we're just getting more more genuine awesomeness from them.
 
 [00:14:22] Norm:  
-Yeah, yeah. I know you're still in production for that. for a couple of months.
+Yeah, yeah. I know you're still in production for that for a couple of months.
 
 [00:14:24] Adam:  
 Oh yeah, I'll be back. I'll be back the day after tomorrow, Monday. I'll be back on Monday.

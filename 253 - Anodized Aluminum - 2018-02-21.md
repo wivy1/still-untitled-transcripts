@@ -830,7 +830,7 @@ Yeah,
 Someone in a room just went like, "
 
 [00:22:52] Will:  
-Oh, Savage is on his bullshit again." Yeah, no, it's three three billboards. If It's on on demand, I think, and in theaters. If you like, that movie absolutely wrecked me in a really like. I thoroughly enjoyed it.
+Oh, Savage is on his bullshit again." Yeah, no, it's three three billboards. If It's on demand, I think, and in theaters. If you like, that movie absolutely wrecked me in a really like. I thoroughly enjoyed it.
 
 [00:23:06] Adam:  
 Okay,

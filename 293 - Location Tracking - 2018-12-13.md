@@ -137,7 +137,7 @@ One where you wear the dots.
 Oh, it's. Do
 
 [00:04:27] Norm:  
-You have the dot photo?.
+You have the dot photo?
 
 [00:04:29] Will:  
 I did not. I did not let Gina take a photo.
@@ -929,7 +929,7 @@ All right, man. Have a lovely night.
 Yeah, thank you. See you guys next time. Well, I guess this is it till next year, right?
 
 [00:28:36] Will:  
-Or are you guys going to be back?.
+Or are you guys going to be back?
 
 [00:28:39] Norm:  
 I think so. I don't know. If Adam has time, we might do one more recording.

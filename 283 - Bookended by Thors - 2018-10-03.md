@@ -815,7 +815,7 @@ I mean, just in general, even even with computer hardware, somebody the other da
 That's burned out mining Bitcoin.
 
 [00:24:15] Will:  
-Yeah, exactly, exactly. Don't don't don't buy buy old things that you can't find anymore. New buy clothes, buy stuff like that. Don't buy. it all.
+Yeah, exactly, exactly. Don't don't don't buy buy old things that you can't find anymore. New buy clothes, buy stuff like that. Don't buy it all.
 
 [00:24:24] Norm:  
 It also happens in like in terms of like art and even mass produced, minimally mass produced stuff in terms of like designer toys, and we're going to see a lot of those at New York Comic Con.

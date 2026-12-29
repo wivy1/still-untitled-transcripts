@@ -1100,7 +1100,7 @@ So just like flour and water and cornstarch.
 I think so, and I can't remember the actual ingredients because Julia mixed that part up. But you, what you do after you make this pancake with mung beans and shrimp and pork and some seasoning, is you then take a thing of lettuce, a leaf of lettuce, and you put the bit of the pancake on there with some mint, and you dip it in this sweet sauce and eat it. Oh, it's phenomenal! And it was like every Asian meal we had was like introducing us to a new type of cuisine.
 
 [00:34:51] Will:  
-It's that's fascinating. That like my favorite thing about going outside the country is is is food because it's a completely different experience everywhere you go.
+It's that's fascinating. That like my favorite thing about going outside the country is food because it's a completely different experience everywhere you go.
 
 [00:34:59] Adam:  
 Yeah, and really also not realizing like oh right Australia is sitting right there under the Philippines and all all of Asia, so it's going to have some really different takes.

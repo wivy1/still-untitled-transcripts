@@ -521,7 +521,7 @@ Brazil came out very close to the same, if not the same year, that the first Bat
 I love the first Batman movie.
 
 [00:16:12] Adam:  
-See, I didn't because and Anton Furst got a lot of attention for that, and he's a wonderful production designer. But I felt that the execution of Batman paled in comparison to the execution of Brazil. I thought that the shots of Gotham, which were all composite shots, didn't make me feel like I was in there. Whereas in Brazil, I felt I was in that space in that city.
+See, I didn't because and Anton Furst got a lot of attention for that, and he's a wonderful production designer. But I felt that the execution of Batman paled in comparison to the execution of Brazil. I thought that the shots of Gotham, which were all composite shots, didn't make me feel like I was in there, whereas in Brazil, I felt I was in that space in that city.
 
 [00:16:34] Will:  
 So for me, the composite shots made it feel more like a real place to me than than which I know is kind of counterintuitive. But I looked at, I was like, oh, this is the most amazing. This is the gothic gothiciest gothic place I've ever seen.

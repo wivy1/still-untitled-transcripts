@@ -1076,7 +1076,7 @@ Yeah, I. I really like this movie a lot. I want to know more about how it and al
 And let's also bring this up that Keanu is both very open about his limitations as an actor, and from people I know that know him, one of the nicest guys alive. He had a stunt crew of I think 17 to 20 guys on the three Matrix films, and they were with him through almost all of that. And he became really close with them, up to and including giving them Ducatis one year for Christmas, like each of them a Ducati motorcycle, and then also cutting them into his profit sharing on the second two Matrix films to the point that I believe. Each of them will make well over $1 million by the end of the matrixes delivering checks for residuals and broadcast. So he clearly finds something really important in working with these guys, and it shows on film that like they're not only terrific fight choreographers but terrific directors. It's just wonderful.
 
 [00:26:51] Will:  
-It was. It was. It's a delightful movie. I really thoroughly enjoyed. it.
+It was. It was. It's a delightful movie. I really thoroughly enjoyed it.
 
 [00:26:54] Adam:  
 Delightful. A delightful killing.

@@ -302,7 +302,7 @@ Not the Bourne thing.
 Jack Jack Ryan.
 
 [00:08:09] Jeremy:  
-Sorry, Jack Ryan. thing.
+Sorry, Jack Ryan thing.
 
 [00:08:10] Adam:  
 I had someone tell me, oh, there's a Jack Reacher television show, and I was like, really? I love the Jack Reacher novels, and I went to Amazon. It's like, no, it's Jack Ryan.

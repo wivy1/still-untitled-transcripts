@@ -824,7 +824,7 @@ What else has been going on?
 Oh gosh,
 
 [00:30:27] Adam:  
-Let’s see. I I keep getting wonderful pictures of people's tiny workshops. I never tire of seeing the ingenuity people have in small spaces.
+Let’s see. I keep getting wonderful pictures of people's tiny workshops. I never tire of seeing the ingenuity people have in small spaces.
 
 [00:30:35] Simone:  
 Have you seen my workshop?

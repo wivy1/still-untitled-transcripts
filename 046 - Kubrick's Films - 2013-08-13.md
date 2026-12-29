@@ -1199,7 +1199,7 @@ And in fact, in Los Angeles, I met. Oh, I wish I could remember her name, but we
 Oh, really?
 
 [00:29:57] Adam:  
-And I said to her. God, I'm so glad to meet you. I wanted to tell you how much I loved moving through this exhibit because you can move through it linearly, but you can also it doubles back on itself. So you can constantly kind of circle back and go back and see things you hadn't seen, and it engenders this kind of it engenders a conversation with the material that's on your own terms.
+And I said to her, God, I'm so glad to meet you. I wanted to tell you how much I loved moving through this exhibit because you can move through it linearly, but you can also it doubles back on itself. So you can constantly kind of circle back and go back and see things you hadn't seen, and it engenders this kind of it engenders a conversation with the material that's on your own terms.
 
 [00:30:17] Will:  
 It's like an IKEA.

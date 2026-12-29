@@ -329,7 +329,7 @@ No, but I'm not sure I can get in a car with it.
 Oh right, because it is quite tall as well.
 
 [00:16:59] Adam:  
-I might have to just physically walk it. home.
+I might have to just physically walk it home.
 
 [00:17:02] Norm:  
 Oh, gosh. Wow! The ring of protection around you.

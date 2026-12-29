@@ -260,7 +260,7 @@ Oh, Volpin,
 Yeah, Volpin was a judge there.
 
 [00:10:35] Adam:  
-Was one of the judges wearing a mind-blowingly beautiful Fallout four, and actually, all four judges were dressed really neat and awesome, and they were. Fabulous about giving great perspective on the costumes, the 16 costumes that made the finals. And it was really fun. My co-host was Anna Prosser Robinson, who's a producer for Twitch and also an on-screen talent. Again, the whole team I dealt with at Twitch was fabulous. The production managers, the stage people, they were super professional, super buttoned down, really easy to deal with.
+Was one of the judges wearing a mind-blowingly beautiful Fallout four, and actually, all four judges were dressed really neat and awesome, and they were fabulous about giving great perspective on the costumes, the 16 costumes that made the finals. And it was really fun. My co-host was Anna Prosser Robinson, who's a producer for Twitch and also an on-screen talent. Again, the whole team I dealt with at Twitch was fabulous. The production managers, the stage people, they were super professional, super buttoned down, really easy to deal with.
 
 [00:11:12] Will:  
 It was at San Diego Comic Con.

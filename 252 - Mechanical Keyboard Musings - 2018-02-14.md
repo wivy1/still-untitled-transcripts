@@ -1199,7 +1199,7 @@ She constantly says things like " Holy shirt balls!"
 Yeah, what the fork? But it seems really cotton candy like as a show, and I didn't get hooked onto it until almost two years later. And I think a lot of people the same because it’s getting the momentum the show was building. It's now, I think, one of the best comedies on television.
 
 [00:28:51] Will:  
-So the thing, so Gina and I independently picked it up like in on our own separate television viewing time, and like it was interesting to me after watching the pilot. It was interesting because I was like, " Oh, okay, so the the gag is the fish out of water gag is. Is easy to see and obvious, and like yes, she is. She is the antithesis of the heaven is separated into communities based on how good you are, and if you're good enough to get in the top tier, Yeah. which she is, they're the very best of the best of the best.
+So the thing, so Gina and I independently picked it up like in on our own separate television viewing time, and like it was interesting to me after watching the pilot. It was interesting because I was like, " Oh, okay, so the gag is the fish out of water gag is. Is easy to see and obvious, and like yes, she is. She is the antithesis of the heaven is separated into communities based on how good you are, and if you're good enough to get in the top tier, Yeah. which she is, they're the very best of the best of the best.
 
 [00:29:19] Adam:  
 And you are joined with your soulmate, and you live out eternity in a beautiful house with them.

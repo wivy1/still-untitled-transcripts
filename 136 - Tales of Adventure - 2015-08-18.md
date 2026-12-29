@@ -1034,7 +1034,7 @@ Yeah.
 So you can go into the Natural History, American History, the Art Museums, Air and Space, all of that stuff, and it's just. I mean, it's astounding. The zoo,
 
 [00:30:20] Adam:  
-It is, and so it's like when you go to the National Gallery in London, when you walk in and you see Monets and Picassos, you realize that the ones you're seeing are the ones you grew up seeing in textbooks. Like they have, in many cases, the quintessential iconic example of that artist's work in their collection. And the Smithsonian. I walked into the Smithsonian the first time. I was like, " Oh, there's the actual spirit of St. Louis.
+It is, and so it's like when you go to the National Gallery in London, when you walk in and you see Monets and Picassos, you realize that the ones you're seeing are the ones you grew up seeing in textbooks. Like they have, in many cases, the quintessential iconic example of that artist's work in their collection. And the Smithsonian. I walked into the Smithsonian the first time. I was like, " Oh, there's the actual spirit of St. Louis."
 
 [00:30:44] Will:  
 Right?

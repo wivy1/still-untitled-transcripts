@@ -236,7 +236,7 @@ I don't know why I would extrapolate that. I'm just thinking the natural, all na
 So if we go way, way back,
 
 [00:06:37] Adam:  
-Sorry for talking about your mom. like that.
+Sorry for talking about your mom like that.
 
 [00:06:38] Bill:  
 That's fine.
@@ -653,7 +653,7 @@ And I think I still have some of the extra silicone we got from Smooth On from t
 Yeah, and that was your first time making a matrix mold.
 
 [00:20:18] Bill:  
-First time making a matrix mold .
+First time making a matrix mold.
 
 [00:20:19] Norm:  
 That was a project where you taught yourself that process.

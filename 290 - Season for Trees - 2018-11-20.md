@@ -911,7 +911,7 @@ Yeah, yeah.
 But it always seems fast. Like, it always seems fascinating. I am sure that the food is like by the time you get served or whatever, it's going to be you are going to look at cold, cold, cold meals,
 
 [00:30:42] Adam:  
-Yeah, that’s got to. be really intense too.
+Yeah, that’s got to be really intense too.
 
 [00:30:44] Will:  
 But I think it's got to be super intense. Like, it's always fun. One of the things when we used to go to the coffee convention, the Specialty Coffee Convention of America, where you have like the world's best baristas making coffee, is the most interesting coffee I've ever had is when baristas are showing off for their peers, right?
