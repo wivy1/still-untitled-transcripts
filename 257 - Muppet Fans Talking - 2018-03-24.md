@@ -935,7 +935,7 @@ It's and it's so beautiful.
 It's on YouTube. You can find it on YouTube.
 
 [00:27:48] Adam:  
-Totally find it for powers of ten right now and go watch it. It's a really important film about about context.
+Totally find it for powers of ten right now and go watch it. It's a really important film about context.
 
 [00:27:55] Will:  
 Like it's the San Francisco at the Cal Academy, California Academy of Sciences, the planetarium show there. The first one that they did when they re rolled the new planetarium out was a Powers of Ten based show, and you. It gives you a real sense of scale.
