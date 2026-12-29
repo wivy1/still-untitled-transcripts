@@ -1262,7 +1262,7 @@ All right.
 I don't know. Maybe it's a semi-spoiler cast.
 
 [00:33:29] Adam:  
-I think that the tested. Listeners are pretty cool, as far as I've determined from the comment sections. They're pretty cool with the spoiler casts. They don't really give crap about it.
+I think that the Tested listeners are pretty cool, as far as I've determined from the comment sections. They're pretty cool with the spoiler casts. They don't really give crap about it.
 
 [00:33:39] Will:  
 The objection is when somebody is in. We've had people who are in, let's say, regions where, like Australia, for example. If you want to go see Guardians of the Galaxy before you leave for Australia tomorrow, I don't think it's going to be in Australia until like 2017.

@@ -1322,7 +1322,7 @@ She has. I can imagine, as showrunners, you sit down with a show like this, you 
 Yeah.
 
 [00:34:38] Adam:  
-And she. Kills it.
+And she kills it.
 
 [00:34:40] Rebecca:  
 Yeah, it's like you have three words of dialogue for the first three episodes or something. You need to convey this range of emotions, and she just nailed it.
