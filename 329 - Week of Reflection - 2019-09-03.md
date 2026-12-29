@@ -68,7 +68,7 @@ There's a certain amount of like you just can't stop it.
 Yeah,
 
 [00:01:43] Adam:  
-But one of the side benefits of Burning Man is that San Francisco becomes as quiet as it was when I moved here in the early '90s.
+But one of the side benefits of Burning Man is that San Francisco becomes as quiet as it was when I moved here in the early '90s -
 
 [00:01:52] Will:  
 Yeah,

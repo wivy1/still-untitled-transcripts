@@ -416,7 +416,7 @@ It lacks sleep. It doesn't sleep. There's some phrase.
 Some phrase.
 
 [00:12:22] Adam:  
-The thing that's great about hot summer New York is, as Kishore says, after the sun goes down, walking for hundreds of blocks while chatting and talking and grabbing pizza and coffee and drinks and whatever. That is.
+The thing that's great about hot summer New York is, as Kishore says, after the sun goes down, walking for hundreds of blocks while chatting and talking and grabbing pizza and coffee and drinks and whatever. That is...
 
 [00:12:37] Kishore:  
 That's perfect.

@@ -50,7 +50,7 @@ You introduced yourself to me, and I know Neil Gaiman very well. So it was like 
 That was it turned into a fun line
 
 [00:01:18] Adam:  
-Because Max Landis was on the other side because he was there for Dirk Gently, and Max is a good friend.
+Because Max Landis was on the other side because he was there for Dirk Gently, and Max is a good friend -
 
 [00:01:22] Michael Green:  
 Okay,

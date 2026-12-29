@@ -1103,7 +1103,7 @@ Yeah,
 Was so sweet. At the same time, is Happy balancing out his like I work with Spider Man, not for Spider Man.
 
 [00:27:52] Adam:  
-And this is one of those ones where Jon Favreau just makes this minor what would in under almost every other circumstances be a cameo minor character.
+And this is one of those ones where Jon Favreau just makes this minor what would in under almost every other circumstances be a cameo minor character -
 
 [00:28:01] Will:  
 Yeah,

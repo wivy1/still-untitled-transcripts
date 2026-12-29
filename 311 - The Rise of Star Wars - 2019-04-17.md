@@ -1892,7 +1892,7 @@ Okay.
 I want to see he's doing the pilot, but it is in the outskirts of the galaxy, or a far away from where all the action's happening, and it's about a bounty. It's a western. I they straight up call it a western.
 
 [00:36:10] Jeremy:  
-I am so glad that people posted these videos because even the shaky cam shots of the two trailer bits that they shared from the Mandalorian have me about 10 times as excited.
+I am so glad that people posted these videos because even the shaky cam shots of the two trailer bits that they shared from the Mandalorian have me about 10 times as excited -
 
 [00:36:20] Norm:  
 Really?

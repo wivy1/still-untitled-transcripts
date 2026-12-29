@@ -1481,7 +1481,7 @@ That's what occurred to me when I was about to say singular pleasure.
 Okay.
 
 [00:36:56] Adam:  
-No, probably not. But I'm just, I'm riffing off of the.
+No, probably not. But I'm just, I'm riffing off of the...
 
 [00:36:58] Will:  
 Sorry, I was just like,

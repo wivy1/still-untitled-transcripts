@@ -383,7 +383,7 @@ How did it go?
 Right,
 
 [00:14:20] Norm:  
-It's the journey we go through.
+It's the journey we go through -
 
 [00:14:20] Adam:  
 Yeah,

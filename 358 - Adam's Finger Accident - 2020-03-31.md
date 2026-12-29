@@ -365,7 +365,7 @@ If I brought my mom here, and then was like, " Well, honey, I'm going to be out 
 So I'm being pulled towards it, and survival mechanism. I yank my hand, and my hand comes out, and now I experience the second moment of total terror. And please understand, it's taken me all weekend to work up the courage to talk about this. I didn't want to talk about it. I didn't want to. I didn't want to share this story because I still feel a fresh amount of shame and fear over it. Like it's like hurting your body and carving up your body is awful.
 
 [00:18:15] Will:  
-I mean, the mistake isn't making the mistake. It's it, you shouldn't, you don't need to be ashamed. Everybody makes mistakes. The mistake is.
+I mean, the mistake isn't making the mistake. It's it, you shouldn't, you don't need to be ashamed. Everybody makes mistakes. The mistake is -
 
 [00:18:20] Adam:  
 I know
