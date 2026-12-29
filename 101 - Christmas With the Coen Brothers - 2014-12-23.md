@@ -1436,7 +1436,7 @@ What could be weirder than a Karl Urban Film Festival?
 I would go to a Karl Urban - I mean, somebody else has to go.
 
 [00:29:39] Adam:  
-I believe Karl Urban might go to a Karl Urban Film Festival.
+I believe Karl Urban might go to a Karl Urban.
 
 [00:29:41] Will:  
 We could probably get him. Yeah.
