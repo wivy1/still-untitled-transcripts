@@ -917,7 +917,7 @@ Set here, or - and so the premiere is here. And when we say it's a world premier
 Yeah, they were all there
 
 [00:19:38] Norm:  
-For actors. They watch the movie possibly for the first time, unless they're heavily involved with the producing or the editing. In the world premiere, so someone who like Judy Greer, who is she's an ape in the movie, but she's not a main character. She's a supporting character. Doesn't have lines really at all.
+For actors. They watch the movie possibly for the first time, unless they're heavily involved with the producing or the editing, in the world premiere, so someone who like Judy Greer, who is she's an ape in the movie, but she's not a main character. She's a supporting character. Doesn't have lines really at all.
 
 [00:19:54] Will:  
 And I mean, I assume a lot of times they're just working on a green screen or in a mocap suit, yeah. And then they go away and come back and they see themselves as apes,

@@ -710,7 +710,7 @@ Of course.
 Yeah,
 
 [00:15:58] Adam:  
-But it has a he has a sharper edge and a more heightened. And I mean, you know, when you see him do stand up, he's incredibly smart, but he does not. That is not his stock in trade is playing incredibly smart, brilliant people. But he plays as the agent, manager, best friend of Michael Keaton, and he's like him, Ed Norton, and Emma Stone are worth watching that movie for, no matter what I thought of it.
+But it has a he has a sharper edge and a more heightened. And I mean, you know, when you see him do stand up, he's incredibly smart, but he does not—that is not his stock in trade is playing incredibly smart, brilliant people. But he plays this really—he plays as the agent, manager, best friend of Michael Keaton, and he's like him, Ed Norton, and Emma Stone are worth watching that movie for, no matter what I thought of it.
 
 [00:16:22] Will:  
 It, the thing about the technical, the so the Birdman is all one shot for the for all intents and purposes. Yeah.

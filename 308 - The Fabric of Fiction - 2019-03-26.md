@@ -1046,7 +1046,7 @@ Okay. Here's I have on the topic of attention span length thing. I'm actually ve
 Yeah, totally.
 
 [00:30:05] Max:  
-And the only difference between it happening and it not happening is that you can just do it. And I really appreciate and that was a gave me and it still gives me that feeling watching Junior.
+And the only difference between it happening and it not happening is that you can just do it. And I really appreciate it, and that was a—gave me, and it still gives me that feeling watching Junior.
 
 [00:30:16] Adam:  
 You could barely give, bestow a higher compliment on the show. Honestly, that is the exactly what we were. That's the story we were always trying to tell.

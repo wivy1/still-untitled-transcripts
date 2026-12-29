@@ -539,7 +539,7 @@ Wow, you're on the list. But Bob Iger hates you.
 What happened?
 
 [00:10:18] Norm:  
-I don't know what happened. Well, what happened there was a lot of stuff. Like if there was a celebration to be at, I don't think I think this was the one, the big one to be at since the one right before Force Awakens, because unlike with the last two Star Wars films, and you guys know this, you guys were probably following it online, but unlike for Last Jedi and the Force Awakens, there was no footage, was no name even announced for the film until Celebration. Previously, they had done sizzle reels at Comic Con.
+I don't know what happened. Well, what happened there was a lot of stuff. Like if there was a celebration to be at, I don't think—I think this was the one, the big one to be at since the one right before Force Awakens, because unlike with the last two Star Wars films, and you guys know this, you guys were probably following it online, but unlike for Last Jedi and the Force Awakens, there was no footage—was no name even announced for the film until Celebration. Previously, they had done sizzle reels at Comic Con.
 
 [00:10:45] Will:  
 That’s true.
@@ -2258,7 +2258,7 @@ Yeah, that was really cool. And then they made him a Jedi and messed up the whol
 Yeah.
 
 [00:44:45] Will:  
-So I hope I mean from a business side I'm sure that they're sitting back and saying okay what's our 10 what's our five year what's our 10 year what's our 20 year plan for this and you know if you look at what they did with MCU. MCU started with Iron Man, and then they were like, "Okay, well, let's let's let's make this about the Avengers." And they figured out we need three movies to do that.
+So I hope I mean from a business side I'm sure that they're sitting back and saying, "Okay, what's our 10—what's our five year, what's our 10 year, what's our 20 year plan for this?" And you know if you look at what they did with MCU. MCU started with Iron Man, and then they were like, "Okay, well, let's let's let's make this about the Avengers." And they figured out we need three movies to do that.
 
 [00:45:06] Jeremy:  
 Yeah,

@@ -788,7 +788,7 @@ And every movie plays a specific role in what you're supposed to get thematicall
 Right.
 
 [00:19:32] Norm:  
-Out of that universe, so that all builds up to their every once every four years tentpole that makes $1 billion or you know a hundred million opening weekend.
+Out of that universe, so that all builds up to their every four years tentpole that makes $1 billion or you know a hundred million opening weekend.
 
 [00:19:45] Adam:  
 So obviously the thing I'm always most interested in talking about on the talking room is how do you run a giant creative endeavor with integrity?
