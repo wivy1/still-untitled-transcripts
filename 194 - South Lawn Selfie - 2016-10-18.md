@@ -773,7 +773,7 @@ Yeah. That's not bad.
 To live in the future.
 
 [00:25:03] Adam:  
-Well, I mean, When I was when I lived for a portion of my time in New York, Grand Central was part of my daily commute.
+Well, I mean, when I lived for a portion of my time in New York, Grand Central was part of my daily commute.
 
 [00:25:10] Will:  
 Oh man,

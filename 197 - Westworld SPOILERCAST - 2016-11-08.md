@@ -437,7 +437,7 @@ That's absolutely true.
 Oh, absolutely,
 
 [00:11:47] Norm:  
-And that the robots are as much have as much agency and as much story on them as the humans.
+And that the robots have as much agency and as much story on them as the humans.
 
 [00:11:54] Will:  
 So the three main groups are the creators of the park.

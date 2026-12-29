@@ -230,7 +230,7 @@ And occasional horns. They sound like you know train horns.
 So the original blimp, it's a special effect, and it was filmed as a special effect. So what you see on screen, is that any of that composited? It's is it, like
 
 [00:09:41] Adam:  
-So? So I believe that I believe knowing how they did Blade Runner. So the original blimp was built by Bill George and other model makers at the time. Bill George specifically, I'm mentioning because I worked for Bill George on episodes one and two. He's an amazing effects director, an incredible model maker as well. He has all the chops, and weirdly enough, if you know Bill, you know that I'm telling the truth. Bill looks younger today than he does in photos of him working on Blade Runner, and I don't know how that works.
+So? So I believe knowing how they did Blade Runner... So the original blimp was built by Bill George and other model makers at the time. Bill George specifically, I'm mentioning because I worked for Bill George on episodes one and two. He's an amazing effects director, an incredible model maker as well. He has all the chops, and weirdly enough, if you know Bill, you know that I'm telling the truth. Bill looks younger today than he does in photos of him working on Blade Runner, and I don't know how that works.
 
 [00:10:12] Kayte:  
 I need to meet him after studying all these reference photos and seeing him there, and now I need to see him in person.

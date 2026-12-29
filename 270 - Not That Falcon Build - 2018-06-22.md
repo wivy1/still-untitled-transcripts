@@ -872,7 +872,7 @@ I'm so excited.
 No, me too. Me too. I cannot wait to hold. So we're gonna do we're gonna do a bronze one. That's what we're using their foundry at Anderson.
 
 [00:24:43] Will:  
-I was just saying one of the things we never did was do the like the lineup and you tell the story this slow way of the Falcons, and it would be a that would be a lovely. We talked about a bunch.
+I was just saying one of the things we never did was do the like the lineup and you tell the story this slow way of the Falcons, and that would be a lovely... We talked about a bunch.
 
 [00:24:43] Adam:  
 Yeah. Yeah.
