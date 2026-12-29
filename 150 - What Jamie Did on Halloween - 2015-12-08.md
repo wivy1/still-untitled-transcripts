@@ -485,7 +485,7 @@ That just, that.
 He always wears good jackets.
 
 [00:09:54] Adam:  
-The teaser trailer where he says, " Chewie, we're home." I was just like, " We just watched the trailer just prior to this, and Will and I were both demonstrating genuine chicken skin."
+The teaser trailer where he says, " Chewie, we're home." I was just like... We just watched the trailer just prior to this, and Will and I were both demonstrating genuine chicken skin.
 
 [00:10:05] Will:  
 I think I wish that I knew somebody who had a show where you could test myths, because I would love to know. I think that they can do that with like harmonics that you can't hear. I think that's a thing you can induce.

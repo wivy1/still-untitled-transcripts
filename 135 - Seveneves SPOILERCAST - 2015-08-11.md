@@ -254,7 +254,7 @@ He got this idea working for Bezos Space Company, tracking orbital debris
 Near Earth. Yeah,
 
 [00:08:50] Adam:  
-Yeah, and this this idea came to him back then, and like we said, he's worked on this world extensively. In all these different media, before sitting down and writing the book, he said, " When he finally wrote the book, it was one of the faster books he'd written. It was like a year from start to finish.
+Yeah, and this this idea came to him back then, and like we said, he's worked on this world extensively. In all these different media, before sitting down and writing the book, he said, when he finally wrote the book, it was one of the faster books he'd written. It was like a year from start to finish.
 
 [00:09:04] Will:  
 That's amazing because it's like a 900 page book or something.

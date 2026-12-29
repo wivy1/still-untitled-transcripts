@@ -818,7 +818,7 @@ That's a great way to put it.
 Yeah, because I mean, you're building it, and you're learning so much about the project. And I think that's why. I mean, I start building at a very early stage, so I have an idea. I maybe do a sketch, and then I start building, and then you just learn so much about the project that you wouldn't be able to anticipate.
 
 [00:26:01] Adam:  
-Right, and that's what I love that type of normalization of because it's not like, well I'm sure you get this question of like, " Wow, Simone, you're doing so great! How did you get to? How did you get here? And of course, the question implies that your life is a linear drive to this moment.
+Right, and that's what I love that type of normalization of because it's not like, well I'm sure you get this question of like, " Wow, Simone, you're doing so great! How did you get to? How did you get here?" And of course, the question implies that your life is a linear drive to this moment.
 
 [00:26:21] Simone:  
 But that's the thing; I've been kind of surprised because I mean, I'm really happy with where I'm at now, and it all seems like the steps I've done a lot of very random things that, in some way, directly or indirectly, led up to this. But you can kind of see how a lot of like the different things I've done in my life have contributed into some way in what I'm doing right now.

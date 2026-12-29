@@ -38,7 +38,7 @@ I know.
 I forgot.
 
 [00:01:29] Adam:  
-And he, yeah, he said, " I said, you know, I'm leaving tomorrow morning. Can you come do a podcast later in today?" And he was like, " It's Halloween," and I'm like, " I get it, I get it." And he goes, " Ask Joey. He's great. He hates doing it, but he's great." Is that true?
+And he, yeah, he said... I said, " You know, I'm leaving tomorrow morning. Can you come do a podcast later in today?" And he was like, " It's Halloween," and I'm like, " I get it, I get it." And he goes, " Ask Joey. He's great. He hates doing it, but he's great." Is that true?
 
 [00:01:49] Joey Fameli:  
 Yeah. No, it's fine.
