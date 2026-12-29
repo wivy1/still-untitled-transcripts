@@ -1850,7 +1850,7 @@ It's up to us. Yeah, it's worth reading. It's one of those fun things. We've tal
 Yeah, this is good. This is good talk.
 
 [00:40:40] Norm:  
-And let's think about the crew we get together to. That would be to do some type of collaborative debate and listing.
+And let's think about how the crew would get together to... That would be to do some type of collaborative debate and listing.
 
 [00:40:47] Adam:  
 The thing is, is that as you solidified the list, the audience would get more and more activated,

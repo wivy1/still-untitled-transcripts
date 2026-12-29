@@ -1043,7 +1043,7 @@ Yeah, so there may be an update that fixes that right now. We don't know.
 It's a beautiful. It's a beautiful pairing of a device and an accessory. I really is, and it makes me very excited for the future because I would love to use the iPad as my primary drawing source for all sorts of different things.
 
 [00:31:07] Norm:  
-Yeah, sketching. It's a new
+Yeah, sketching is a new
 
 [00:31:08] Adam:  
 Absolutely

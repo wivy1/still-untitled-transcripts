@@ -311,7 +311,7 @@ But it doesn't. It doesn't happen.
 No, I know. But I never. Nonetheless, it is like it is my. I have a test that I don't. I'm not wearing pants. Moment.
 
 [00:10:20] Will:  
-Well, but and sometimes having the giving the room that moment like gives the person you're talking to, you know, it's uncomfortable for people on both sides, right? So you have that that gives them an opportunity to kind of jump in if they've had something they wanted to hit that you haven't given them an opportunity to get to, and sometimes that's the best stuff, right? Like
+Well, but and sometimes having the giving the room that moment like gives the person you're talking to, you know, it's uncomfortable for people on both sides, right? So you have that that gives them an opportunity to kind of jump in if they've had something they've wanted to hit that you haven't given them an opportunity to get to, and sometimes that's the best stuff, right? Like
 
 [00:10:38] Adam:  
 This is true. This is totally true. And it's different if they're on the phone and I'm sitting there and I'm like doodling, which is kind of one of the ways I listen. I'll sit there and doodle and I'll like mark off which questions I've asked to kind of give myself a sense of the landscape. And I can see questions coming because I can look down. But if I'm in person with someone, I don't want to take that pause and go. That's great. Hey, so what about that thing that time? So I'm very sensitive to the actual conversational dynamic of two people in a room together. And I like you know it's

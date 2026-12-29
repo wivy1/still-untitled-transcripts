@@ -323,7 +323,7 @@ So okay, so there's a German factory that's been making record pressing machines
 That is your guess is as good as mine. Okay. I have not researched that deeply into it.
 
 [00:08:02] Will:  
-I am super curious about the economics and mechanics of rebuilding this. Like, it's got to be kind of like the like what NASA did with the SLS, where they came in and re. If they're starting from scratch 40 years after people stop making records,
+I am super curious about the economics and mechanics of rebuilding this. Like, it's got to be kind of like the like what NASA did with the SLS, where they came in and re. If they're starting from scratch 40 years after people stopped making records,
 
 [00:08:16] Adam:  
 That’s lost knowledge.

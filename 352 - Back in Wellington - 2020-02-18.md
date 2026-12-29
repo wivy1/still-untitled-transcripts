@@ -290,7 +290,7 @@ And this is why it's so important as a young person. I don't even think to limit
 Of course, you want every person that's working with you to be highly inquisitive, highly motivated, driven to explore and experience their own worlds, because that is only helping to hone their craft and, in turn, creates something very special around the team,
 
 [00:22:00] Adam:  
-And I know that what you love to do here, and it's so inspiring. And you talk to people here, and they started in one department, they moved to another, they did a third, they're running something else. And it's not like it's any kind of creative dictatorship where there's one creative mind and just spills out to everybody else. It's that you're counting on everybody on the team to bring their creativity to bear on the thing that they're working on.
+And I know that what you love to do here, and it's so inspiring. And you talk to people here, and they started in one department, they moved to another, they did a third, they're learning something else. And it's not like it's any kind of creative dictatorship where there's one creative mind and just spills out to everybody else. It's that you're counting on everybody on the team to bring their creativity to bear on the thing that they're working on.
 
 [00:22:22] Richard Taylor:  
 We have literally had the young gentleman that is our cleaner - he looks after the facility - make a suggestion which we've actioned.

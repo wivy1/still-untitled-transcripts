@@ -554,7 +554,7 @@ Oh boy.
 Um.
 
 [00:13:30] Norm:  
-The other thing I want to do. I mean, we'll talk a little more about Comic Con, but like people don't realize, it is a big production. This year we didn't have Will, so I do want to give a shout out and give a thanks to Adam, your shop assistant, Aaron, who took care of ferrying so much of the gear, all the gear down to Comic Con.
+The other thing I wanted to do. I mean, we'll talk a little more about Comic Con, but like people don't realize, it is a big production. This year we didn't have Will, so I do want to give a shout out and give a thanks to Adam, your shop assistant, Aaron, who took care of ferrying so much of the gear, all the gear down to Comic Con.
 
 [00:13:46] Adam:  
 And let's be clear, like ferrying the gear down to Comic Con is taking the costumes, which don't fit in any normal mode of conveyance, as you guys know. But then also taking my props and getting them onto the IMDb boat. They deadlifted the captain's chair over a gangway.

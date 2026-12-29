@@ -275,7 +275,7 @@ Ooh, Miller's Crossing? I didn't know was based on a book, but it's wonderful.
 Well, it's based on The Glass Key by Dashiell Hammett, and it's again, there are a lot of key - there are a lot of differences, but whatever is interesting about The Glass Key is in Miller's Crossing, and a lot more. And it's beautiful. I mean, I just love Miller's Crossing. I love that dialogue. I think that's perfect movie.
 
 [00:07:31] Norm:  
-It's it happens. It seems to happen all the time in Hollywood that good ideas come out of either books, comic books, short stories, short films, and then they are adapted for big screen, and the studios buy the rights, and there is no pretense. They can say to tell the narrative of the production that it was taken from the source, but it is really the screenwriter and director's work. On the other
+It's it happens. It seems to happen all the time in Hollywood that good ideas come out of other books, comic books, short stories, short films, and then they are adapted for big screen, and the studios buy the rights, and there is no pretense. They can say to tell the narrative of the production that it was taken from the source, but it is really the screenwriter and director's work. On the other
 
 [00:07:52] Adam:  
 And they're totally different.
