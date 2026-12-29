@@ -1427,7 +1427,7 @@ You really so nothing nothing will be as you expect.
 Okay,
 
 [00:34:24] Adam:  
-It is really surprising. like I started watching the second season, and every single episode, I'm like, I don't know where they can go from here, and every time they took someplace different and weird and awesome.
+It is really surprising. Like I started watching the second season, and every single episode, I'm like, I don't know where they can go from here, and every time they took someplace different and weird and awesome.
 
 [00:34:33] Will:  
 After listening to you talk to Vince Gilligan about their writing process for Breaking Bad and like the way that they would intentionally dig themselves into holes and then have to figure their way out of it based on like keeping the rules of the world, it's completely changed the way I watch TV in a really positive way, and it makes me very excited to go back and watch this now.

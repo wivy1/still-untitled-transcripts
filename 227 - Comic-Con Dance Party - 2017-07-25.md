@@ -413,7 +413,7 @@ Aaron Douglas's comment about the shoes - that he had in his closet for eight ye
 Totally,
 
 [00:12:20] Norm:  
-And there were some characters also in line. the guy who asked I think was the last question.
+And there were some characters also in line. The guy who asked I think was the last question.
 
 [00:12:26] Adam:  
 The Oogie Boogie.

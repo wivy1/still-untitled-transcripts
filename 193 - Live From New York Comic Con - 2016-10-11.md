@@ -685,10 +685,10 @@ That's great.
 [00:18:05] John Scalzi:  
 But that's the whole thing is and the fan appreciation of the guy running around with an ice cream maker is exactly that. The fact that Star Wars Rebels exists and has Wedge in it.
 
-[00:18:05] Adam:  
+[00:18:17] Adam:  
 Right.
 
-[00:18:05] John Scalzi:  
+[00:18:17] John Scalzi:  
 Right. Right. And he was literally just a guy going Red Three or Red Two, whatever. Which Red was it?
 
 [00:18:22] Adam:  

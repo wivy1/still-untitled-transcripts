@@ -734,7 +734,7 @@ Cloth. Maybe it's cloth.
 Can we talk about? Well, okay,
 
 [00:25:42] Adam:  
-Okay. let’s say it’s linen
+Okay. Let’s say it’s linen
 
 [00:25:44] Will:  
 I'm going to smack you.

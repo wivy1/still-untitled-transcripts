@@ -1111,10 +1111,10 @@ Wonderful practicals, which we'll talk to Frank about in another podcast because
 [00:30:39] Will:  
 The cantina scene, obviously,
 
-[00:30:39] Adam:  
+[00:30:43] Adam:  
 Yeah.
 
-[00:30:39] Will:  
+[00:30:43] Will:  
 I couldn't have imagined a better better alien bar. Yeah,
 
 [00:30:47] Norm:  
