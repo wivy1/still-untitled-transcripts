@@ -197,7 +197,7 @@ When they if they rewinded to see certain bits,
 Right, right, and there and then they're also connected to Amazon, or I mean, I'm sorry, IMDb, because they own IMDb, IMDb, so they can like see if people are looking up actors and like you know they can so much data, yeah,
 
 [00:04:33] Adam:  
-Really? that I didn't know.
+Really? That I didn't know.
 
 [00:04:34] Norm:  
 So there's a show pilot called " Man in the High Castle," and it's an adaptation of a Philip K. Dick book, and it's a alternate universe 1960s, late '60s. What if the Axis won World War II, and the U.S. is divided into Nazi-occupied East Coast and Midwest, and Japanese-owned occupied West Coast, and what the lives are. In that United States,

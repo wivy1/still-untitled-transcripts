@@ -1067,7 +1067,7 @@ Phenomenal Vietnamese food, like, I think out of 31 days, we had five meals that
 Right.
 
 [00:33:32] Adam:  
-Right? to Bali or Vietnam.
+Right? To Bali or Vietnam.
 
 [00:33:34] Will:  
 It's like going to Vegas here,

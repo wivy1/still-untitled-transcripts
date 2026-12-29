@@ -692,7 +692,7 @@ I watched them like, oh no, it changes my.
 The RPF is the name of an organization within Scientology,
 
 [00:19:22] Norm:  
-And what’s it stand for? and that’s like it's like the top floor of like their rehabilitation for right for people who've committed errors.
+And what’s it stand for? And that’s like it's like the top floor of like their rehabilitation for right for people who've committed errors.
 
 [00:19:28] Will:  
 Oh, it's like the Ned Flanders re-education camp.

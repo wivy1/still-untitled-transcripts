@@ -1136,7 +1136,7 @@ Is that it?
 I think that's it. Yes.
 
 [00:25:10] Adam:  
-Is there any? Okay, so anything special coming up on the site? this week?
+Is there any? Okay, so anything special coming up on the site this week?
 
 [00:25:12] Norm:  
 We have all the stuff from the RPF party we talked about last week is going to be on the site this week. So and then Comic Con stuff rolling out this weekend.

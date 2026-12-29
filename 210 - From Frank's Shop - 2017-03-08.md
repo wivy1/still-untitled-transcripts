@@ -224,7 +224,7 @@ No! Adam. Oh. I would not have. Wow.
 No, John Wick Two was everything I had wanted a sequel to John Wick to be.
 
 [00:10:42] Adam:  
-Okay. Can Can we just get? Can we? delve into this for a minute?
+Okay. Can Can we just get? Can we delve into this for a minute?
 
 [00:10:44] Norm:  
 Are you the one with delicate sensibilities now?

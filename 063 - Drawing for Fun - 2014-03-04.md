@@ -554,7 +554,7 @@ And that was the second space program thing, right? Yeah.
 And he has these beautiful drawings he does, and I was looking at these drawings, and they were really kind of getting to me in the right way. I was thinking, Ah, right, I totally get. I get him drawing this. I get the need to illustrate the thing that you've been building and obsessing and looking at pictures of.
 
 [00:10:14] Norm:  
-Isn't it the same need when you replicate something to drawing it is just another layer on top of that in terms of replicating it? but in a 2D form?
+Isn't it the same need when you replicate something to drawing it is just another layer on top of that in terms of replicating it, but in a 2D form?
 
 [00:10:14] Adam:  
 Well, that ends up being sort of. I've long said that building anything for me is about putting it into my head and then understanding its totality and kind of spinning it around. And so for me, I just look for complicated things to imbue into my head, like on plane rides and when on car drives and when I'm just like not working or not thinking about other stuff. It's that obsession that it feeds and becomes a sort of a meditation. And the drawing, so actually inspired by Tom's drawings, and we'd covered my Mercury suit. I attempted to do some drawings of the Mercury suit, but it was too close to Tom's drawings of his spacesuits, and I, that wasn't. I'd already sort of passed out of the Mercury mode at that point.
