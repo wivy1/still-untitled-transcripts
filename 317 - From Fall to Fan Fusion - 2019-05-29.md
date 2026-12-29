@@ -487,7 +487,7 @@ I watched it twice in theaters.
 [00:12:52] Adam:  
 So this is the thing: is I didn't know what we were going to get. I didn't, you know, you never know what
 
-[00:12:52] Will:  
+[00:12:58] Will:  
 Christoph Waltz is.
 
 [00:12:58] Adam:  
