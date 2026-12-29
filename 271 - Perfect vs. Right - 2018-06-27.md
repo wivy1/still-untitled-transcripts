@@ -677,7 +677,7 @@ Yeah, it's very small. It's it is. You're absolutely right. The show is a crucib
 Yeah, it's closing in August, so
 
 [00:19:48] Adam:  
-It is. It's such a singular, beautiful document as a performance. I mean, it's really. I can't gush enough about it. Well, I'm given to hyperbole,
+It is. It's such a singular, beautiful document as a performance. I mean, it's really. I can't gush enough about it. Well, I'm given to hyperbole.
 
 [00:20:02] Norm:  
 And without going, we're not going to go into the specifics. I'm going to see it in like two days, but yeah,

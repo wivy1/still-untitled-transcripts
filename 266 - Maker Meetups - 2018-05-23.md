@@ -1049,7 +1049,7 @@ Like a peasant?
 On the phone.
 
 [00:30:19] Adam:  
-Did that actually work? And they answered the phone.
+Did that actually work? And they answered the phone?
 
 [00:30:21] Norm:  
 They answered the phone.

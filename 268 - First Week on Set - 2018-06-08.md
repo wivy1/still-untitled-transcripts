@@ -743,7 +743,7 @@ Yeah, we did.
 Yeah, and I was reminded that a few years back, Steven Soderbergh took a copy of Raiders and stripped the color and the sound off it and put it up on YouTube.
 
 [00:20:45] Will:  
-I have a copy of that still,
+I have a copy of that still.
 
 [00:20:46] Adam:  
 And said, " Just take a look at how good Steven Spielberg even at the what was he like 35?

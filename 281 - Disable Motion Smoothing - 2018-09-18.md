@@ -329,7 +329,7 @@ It looks painful.
 It does. I want to do this show.
 
 [00:10:15] Norm:  
-Oh, I know, but I want you to say that because like you're campaigning. Clearly,
+Oh, I know, but I want you to say that because like you're campaigning, clearly.
 
 [00:10:21] Adam:  
 I am. I want to be on this show, and I'm ready. I'm ready. I you know at least
