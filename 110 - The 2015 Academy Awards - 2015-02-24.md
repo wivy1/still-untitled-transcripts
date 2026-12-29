@@ -964,7 +964,7 @@ Of the eight films nominated for best picture,
 [00:23:06] Adam:  
 Legacy Effects, by the way, the old Stan Winston Studios. Go ahead.
 
-[00:23:29] Norm:  
+[00:23:10] Norm:  
 Of the eight films nominated for best picture, most of them actually independently produced and funded, not studio pics. I think Selma was a studio pic. When we were talking about Birdman, an indie movie Boyhood, IFC, indie movie, and it. They're not. They some of those become mainstream movies. American Sniper was the other, the big studio movie.
 
 [00:23:32] Adam:  
