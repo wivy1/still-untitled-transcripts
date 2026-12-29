@@ -128,7 +128,7 @@ Right. So it's 9:30 in the morning. I jump out of bed. I get on my clothes. I ru
 So sad.
 
 [00:03:56] Adam:  
-And the cab pulls up out front, and I look, and there's like 500 people on line, and I remember at that moment that I'm famous, and everyone turns and is like, " Oh, cool." So I get on line, and people are really awesome, and we start talking about Star Trek, and then the organizers come out. They've heard that I'm in line, so they come out and it's Mr. Savage. Will you join us? And so they bring me in before it opens.
+And the cab pulls up out front, and I look, and there's like 500 people on line, and I remember at that moment that I'm famous, and everyone turns and is like, " Oh, cool." So I get on line, and people are really awesome, and we start talking about Star Trek, and then the organizers come out. They've heard that I'm in line, so they come out and it's, "Mr. Savage, will you join us?" And so they bring me in before it opens.
 
 [00:04:25] Norm:  
 Fantastic!

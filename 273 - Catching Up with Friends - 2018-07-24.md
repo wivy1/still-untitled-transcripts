@@ -623,7 +623,7 @@ The Weta party is tonight. That's where we get to hang out. The thing is, is tha
 Yeah.
 
 [00:17:39] Adam:  
-And that's why the parties are like. Throwing a party last night and going to the Weta tonight is like how you catch up.
+And that's why the parties are like, throwing a party last night and going to the wedding tonight is like how you catch up.
 
 [00:17:59] Norm:  
 They're social events. They're literally - it's not a place to get hammered. It's a place to literally just catch up. It's like the summer camp.

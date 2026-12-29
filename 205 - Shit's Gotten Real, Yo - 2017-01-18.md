@@ -262,16 +262,16 @@ I. What was the Like what was the room chatter going in? Were people talking abo
 [00:12:04] Adam:  
 Everybody was worried about the future.
 
-[00:12:04] Will:  
+[00:12:05] Will:  
 Yeah.
 
-[00:12:04] Adam:  
-This was a room of, as you can imagine, with Obama, it was a room of mostly people of color and one of the most diverse crowds I have ever been around that I've ever been in the middle of. And it was, like I said, it was a beautiful room. There was a lot of talk. He had released a statement saying it was going to be a speech about looking forward, not looking back. And I loved it. He spent like basically one minute of that speech going, " Here are all the things that we got done."
+[00:12:06] Adam:  
+This is a room of, as you can imagine, with Obama, it was a room of mostly people of color and one of the most diverse crowds I have ever been around that I've ever been in the middle of. And it was, like I said, it was a beautiful room. There was a lot of talk. He had released a statement saying it was going to be a speech about looking forward, not looking back. And I loved it. He spent like basically one minute of that speech going, " Here are all the things that we got done."
 
-[00:12:04] Will:  
+[00:12:32] Will:  
 Yeah.
 
-[00:12:04] Adam:  
+[00:12:34] Adam:  
 And that's where everyone's at is, what do we do moving forward? And all the people I know who are the staffers who are leaving this week or last week, that's they're like, where can I use these incredible skills that I have gleaned or discovered in myself over the past eight years?
 
 [00:12:49] Janet Varney:  

@@ -382,7 +382,7 @@ Right.
 [00:12:08] Adam:  
 But as everyone came in, a bunch of the folks who came over hadn't been to the house before, and so they walk in. The first thing you see is Totoro in my foyer, and they're just like, " Ah, Totoro!" Like people are so so happy.
 
-[00:12:08] Ryan Kiser:  
+[00:12:21] Ryan Kiser:  
 Just so happy. Just so happy. I just even yeah.
 
 [00:12:25] Norm:  
@@ -415,10 +415,10 @@ Another there was another Totoro.
 [00:12:51] Adam:  
 There was I got pictures of several Totoros from Dragon Con. All of them awesome.
 
-[00:12:51] Norm:  
+[00:12:56] Norm:  
 Yes,
 
-[00:12:51] Adam:  
+[00:12:56] Adam:  
 There was a super big one that was furry and beautiful.
 
 [00:12:59] Norm:  

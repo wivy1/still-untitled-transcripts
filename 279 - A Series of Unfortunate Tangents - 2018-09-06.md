@@ -656,13 +656,13 @@ And I think I said this last time. She fills my Jennifer Ehle, super smart, real
 Yeah,
 
 [00:15:08] Adam:  
-Just like you want her hold, you want her riding shotgun, or you want to ride shotgun while she drives.
+Just like you want her riding shotgun, or you want to ride shotgun while she drives.
 
 [00:15:14] Norm:  
 Yes,
 
 [00:15:15] Adam:  
-Whichever doesn't matter
+Whichever, doesn't matter.
 
 [00:15:16] Will:  
 Either way.

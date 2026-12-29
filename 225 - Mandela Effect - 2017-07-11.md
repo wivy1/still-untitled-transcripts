@@ -298,10 +298,10 @@ Twice before. Yeah, because that's a unnecessary aspect of production design. It
 [00:07:46] Adam:  
 It totally adds to the performance. So Ridley Scott said that when they kludged together all the interior of the Nostromo for Alien, the actors totally got into it because every switch lit something.
 
-[00:07:46] Norm:  
+[00:07:56] Norm:  
 Yeah.
 
-[00:07:46] Adam:  
+[00:07:56] Adam:  
 And they're all like, " Ooh, this is.
 
 [00:07:57] Jeremy:  
