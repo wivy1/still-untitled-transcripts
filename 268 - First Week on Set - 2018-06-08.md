@@ -779,7 +779,7 @@ I've not. I've kind of been afraid to watch it. I'll be honest. I downloaded tha
 I noticed something this time watching Raiders that I had not seen before,
 
 [00:21:24] Will:  
-Really,
+Really?
 
 [00:21:24] Adam:  
 Which was when they get to the well of souls and they really start uncovering it, and the lightning's happening, and it's very dramatic up there on that little hilly top. They cut several times to Harrison Ford in the throes of zeal. That's the best way to describe it, like this. Just the close up on his face where he's like, " Ah, I'm getting the thing I always wanted," and it's a. I want to watch it again because Spielberg cuts to this shot for many of the characters. Belloq gets that look just before he dies, and so do the other two Nazis Toht, and the other guy whose name never gets told. But it happens to Ford. Too, so you get to see his
