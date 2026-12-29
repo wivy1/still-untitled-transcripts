@@ -1525,7 +1525,7 @@ I'm with Norm. Very blue screeny.
 [00:29:55] Norm:  
 Yeah, very, very. Whereas Star Wars, it feels like they're filming this all around the world. They're going to go to some remote island.
 
-[00:29:55] Will:  
+[00:30:02] Will:  
 That's true.
 
 [00:30:02] Jeremy:  

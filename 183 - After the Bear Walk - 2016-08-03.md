@@ -776,7 +776,7 @@ Yeah, Canada.
 So the other thing about the Expanse interview panel is that the cast is not only terrific, and again, over the 10 episodes, they get better and better. The writing gets better, like the characters really develop.
 
 [00:18:16] Will:  
-The characters don't kind of meet up every each other until the end of the fourth or fifth episode.
+The characters don't kind of meet up every - each other until the end of the fourth or fifth episode.
 
 [00:18:20] Adam:  
 There's a lot of work to do, but the cast loves each other, and that was something that came out in the panel and hanging out with them backstage. Is like they all actually go out; they are friends, and it comes across on screen, and it really comes across in person how much fun they're having.

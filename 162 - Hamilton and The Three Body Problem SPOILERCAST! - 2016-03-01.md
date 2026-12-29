@@ -530,7 +530,7 @@ It's a very very great unpacking, and there's a great Star Trek episode.
 The book unpacks like a Sophon.
 
 [00:19:30] Adam:  
-The reveal, yeah, the reveal is totally the set of reveals in the book is absolutely thrilling.
+The reveal, yeah, the reveal is totally - the set of reveals in the book is absolutely thrilling.
 
 [00:19:35] Norm:  
 There's a great Star Trek Next Generation episode called " The Inner Light," which won a Hugo, and in it, Captain Picard he experiences

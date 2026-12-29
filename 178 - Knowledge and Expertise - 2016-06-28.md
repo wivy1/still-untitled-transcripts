@@ -629,7 +629,7 @@ Actually.
 Actually.
 
 [00:21:10] Adam:  
-A friend of mine pointed out that Neil deGrasse Tyson is that I've said this on the podcast before.
+A friend of mine pointed out that Neil deGrasse Tyson is that - I've said this on the podcast before.
 
 [00:21:15] Norm:  
 Maybe

@@ -508,10 +508,10 @@ It's just an assembly of the story, but it doesn't have a point of view, and you
 [00:17:48] Norm:  
 This reminds Did you read that io nine interview with one of the editors of Black Panther?
 
-[00:17:48] Adam:  
-I did,
+[00:17:53] Adam:  
+I did.
 
-[00:17:48] Norm:  
+[00:17:53] Norm:  
 And Captain Marvel. Berman is her name.
 
 [00:17:55] Adam:  

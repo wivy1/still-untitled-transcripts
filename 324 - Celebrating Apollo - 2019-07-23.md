@@ -343,7 +343,7 @@ How long did the show? The show ran for a couple hours, right?
 [00:13:08] Adam:  
 No, the show. So the show - the actual projection show was like - I want to say like 10 minutes.
 
-[00:13:08] Will:  
+[00:13:13] Will:  
 Oh, really?
 
 [00:13:14] Adam:  

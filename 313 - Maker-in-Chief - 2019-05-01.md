@@ -475,7 +475,7 @@ Yeah, yeah, exactly. So last year it was in the great city of Santa Fe, which ha
 [00:13:53] Adam:  
 Oh my gosh, we got to spend an entire day talking and visiting with the Meow Wolf folks. We went to their shop. Yeah.
 
-[00:13:53] Unknown speaker:  
+[00:14:00] Unknown speaker:  
 Oh wow.
 
 [00:14:00] Steph:  

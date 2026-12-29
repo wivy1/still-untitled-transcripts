@@ -1642,10 +1642,10 @@ Okay.
 [00:38:15] Adam:  
 No, yep. I'd like to move on to just talk about something else I watched this week. Okay. That I hated.
 
-[00:38:15] Will:  
+[00:38:21] Will:  
 Oh, great.
 
-[00:38:15] Adam:  
+[00:38:22] Adam:  
 Okay.
 
 [00:38:22] Will:  

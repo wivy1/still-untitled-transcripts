@@ -670,8 +670,8 @@ I always thought was a graphic, and you blew my mind and told me it was a basket
 [00:32:59] Norm:  
 Yeah, I love like these random things, things that like are embedded and associated in your brain. Like even the bokeh in the back - that's all just painted.
 
-[00:32:59] Kayte:  
-Wow,
+[00:33:05] Kayte:  
+Wow.
 
 [00:33:06] Adam:  
 Amazing!

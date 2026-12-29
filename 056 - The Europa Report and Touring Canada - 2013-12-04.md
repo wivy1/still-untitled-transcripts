@@ -503,7 +503,7 @@ It's really funny that you know how they can categorize
 Raunchy independent late night comedies.
 
 [00:20:56] Norm:  
-Oh yeah, or talking animals are judgmental too or something like that, like something ridiculous. And it makes you think about what type of movies you like, and you can say I like science fiction movies or I like space movies, but I think I realize I a hard sci-fi movies with very few actors, where just one on one.
+Oh yeah, or talking animals are judgmental too or something like that, like something ridiculous. And it makes you think about what type of movies you like, and you can say I like science fiction movies or I like space movies, but I think I realize I like hard sci-fi movies with very few actors, where just one on one.
 
 [00:21:16] Will:  
 Yeah,

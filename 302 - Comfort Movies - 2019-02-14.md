@@ -619,10 +619,10 @@ Yeah, that it's a good one.
 [00:18:57] Will:  
 It was interesting. It was not at all what I was expecting. It was very good.
 
-[00:18:57] Adam:  
+[00:19:00] Adam:  
 It was very good.
 
-[00:18:57] Will:  
+[00:19:01] Will:  
 Yeah, it was. It was. It was.
 
 [00:19:04] Norm:  
@@ -721,11 +721,11 @@ Absolutely right. Yeah, it almost reads like a plays like a web comic. Well, itâ
 [00:20:51] Will:  
 I didn't realize it was Gillian Anderson as the mom. It took me a long time to pick that up, and she is. She is very funny.
 
-[00:20:51] Norm:  
-Yeah,
+[00:20:57] Norm:  
+Yeah.
 
-[00:20:51] Will:  
-Yeah,
+[00:20:57] Will:  
+Yeah.
 
 [00:20:58] Norm:  
 Yeah. It's totally worth watching.
