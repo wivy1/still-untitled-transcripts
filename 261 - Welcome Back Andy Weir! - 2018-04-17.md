@@ -83,7 +83,7 @@ Probably, yeah,
 What was percolating in your head?
 
 [00:01:53] Andy:  
-Yeah, it was called Jacques. And it was it had aliens and faster than light travel and all these soft sci-fi concepts and that would have been fine for me to depart from my hard sci-fi roots, but it was also not very good. So I just went no, I can't do this. 70,000 words, by the way, is about three quarters of an entire novel.
+Yeah, it was called Zhek. And it was it had aliens and faster than light travel and all these soft sci-fi concepts and that would have been fine for me to depart from my hard sci-fi roots, but it was also not very good. So I just went no, I can't do this. 70,000 words, by the way, is about three quarters of an entire novel.
 
 [00:02:11] Adam:  
 When this is really interesting. When so I'm sure writers out there who want to get published would be loath to throw out 70,000 words, but that's kind of part of a process of being a writer, isn't it?
