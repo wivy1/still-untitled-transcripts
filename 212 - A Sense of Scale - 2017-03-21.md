@@ -242,7 +242,7 @@ Yeah.
 Wow.
 
 [00:11:05] Norm:  
-It's the cable management was something that we all appreciate, like as nerds, like we couldn't understand the particle physics.
+The cable management was something that we all appreciate, like as nerds, like we couldn't understand the particle physics.
 
 [00:11:12] Adam:  
 You have to post to that subreddit of Cat Five, well, good wiring and conduit work.

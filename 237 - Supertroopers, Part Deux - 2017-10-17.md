@@ -143,7 +143,7 @@ Oh yeah, and they show me around.
 What do they have?
 
 [00:04:30] Adam:  
-What they had, I mean, it was like you know panel displays and LCARS displays and costumes. I looked at it. I like touched a Klingon costume, and the woman went, " Trust me, you don't want to do you don't want to have anything to do with that costume." And it was like it's got the DNA and sweat of like seven. Thousand actors.
+What they had, I mean, it was like you know panel displays and LCARS displays and costumes. I looked at it. I like touched a Klingon costume, and the woman went, " Trust me, you don't want to do you don't want to have anything to do with that costume." And it was like it's got the DNA and sweat of like seven thousand actors.
 
 [00:04:52] Norm:  
 I bet the smell of foam latex.
@@ -158,7 +158,7 @@ Oh, oh! What would you have wanted from that? Do you think?
 I feel like I would have wanted some type of. I tell a lie. I actually did buy a little LCARS display, which somehow got lost in some move between shops at some point. But I would have wanted almost like a control panel, like one of the bridge, like one of the smaller bridge control panels, or some device from the background.
 
 [00:05:27] Norm:  
-Yeah, like the comms panel or navigation, so you can like tell tell. Wil Wheaton I got your panel.
+Yeah, like the comms panel or navigation, so you can like tell Wil Wheaton, "I got your panel."
 
 [00:05:33] Adam:  
 What is that thing Spock was always looking in? I want one of those. Yeah, the microscope with the glowing blue light.
@@ -269,7 +269,7 @@ And they tell each other stories about their life.
 Holy cow, the way in which Black Mirror takes an idea and dives really deeply into all the aspects of it that could be messed up is amazing.
 
 [00:08:34] Norm:  
-Which is why I like the original first two seasons a little more. I know it's trite to say than the U.S. one because the U.S. one they release like all these episodes at once, and I think the U.S. one is a little more like what? Hey, the story is what if cell phones, but too much. Like, I give me a little more depth, and I think the U.K. ones took some of those ideas a little further. There is one episode I think it was Emmy Award winning. That speaking of Blade Runner, Mackenzie Davis was in San Junipero. So that's the one I would recommend watching from the Netflix U.S. run.
+Which is why I like the original first two seasons a little more, I know it's trite to say, than the U.S. one because the U.S. one they release like all these episodes at once, and I think the U.S. one is a little more like what? Hey, the story is what if cell phones, but too much. Like, I give me a little more depth, and I think the U.K. ones took some of those ideas a little further. There is one episode I think it was Emmy Award winning. That speaking of Blade Runner, Mackenzie Davis was in San Junipero. So that's the one I would recommend watching from the Netflix U.S. run.
 
 [00:09:07] Adam:  
 You mean Junipero?
@@ -338,7 +338,7 @@ Wife. Yeah, yeah. Who is a journalist?
 It's a journalist. So it's 100% taken from the journalist perspective of someone who's embedded in a production, and interviewed all the participants throughout, and writing it more than just hiring a writer who's a fan and writing captions for photos.
 
 [00:11:20] Adam:  
-Well, and so as I was saying last week during the spoiler cast, when Ryan Gosling is having his baseline test, the book chronicles how the scene was originally written, how Gosling intersected with that scene, and thought, " I need something more to understand what's going on," and worked with Villeneuve to deepen that whole scene based on the goal of the scene, based on this. So it's just this wonderful example of the writers, Michael Green and Hampton Fancher, coming up with this really interesting scenario, and the actor Gosling coming in and saying. In order for me to understand what's happening here, I need to modify and deepen this experience. And doing that, so it's this entire this idea of that a great film like this comes out of a deep collaboration from all corners, from the screenwriters to the talent to the director, all going, " Oh, we can add this, we can add this, we can add this." And it's the book chronicles that repeatedly throughout the design process, throughout the writing and narrative process.
+Well, and so as I was saying last week during the spoiler cast, when Ryan Gosling is having his baseline test, the book chronicles how the scene was originally written, how Gosling intersected with that scene, and thought, " I need something more to understand what's going on," and worked with Villeneuve to deepen that whole scene based on the goal of the scene, based on this. So it's just this wonderful example of the writers, Michael Green and Hampton Fancher, coming up with this really interesting scenario, and the actor Gosling coming in and saying, "In order for me to understand what's happening here, I need to modify and deepen this experience." And doing that, so it's this entire this idea of that a great film like this comes out of a deep collaboration from all corners, from the screenwriters to the talent to the director, all going, " Oh, we can add this, we can add this, we can add this." And it's the book chronicles that repeatedly throughout the design process, throughout the writing and narrative process.
 
 [00:12:23] Norm:  
 Got to watch the film, Ryan.
