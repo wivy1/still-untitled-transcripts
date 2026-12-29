@@ -326,7 +326,7 @@ It goes on well, right? That's the other thing is that when you first get there,
 Wednesday.
 
 [00:09:12] Adam:  
-It starts on Wednesday, right? So I arrived Wednesday night this year, which is earlier than I've ever gone. And as the nights progress, as the week progresses, I do believe, and I don't mean any disrespect to the cosplayers because I am one of them, I am one of you, but things start to smell a little funky in the elevator on the third or fourth day because people aren't taking the costumes off and they're like they're walking around all day. It's Atlanta, it's Labor Day, so it's hot, and then everyone's standing up. I mean, the lobby of the hotel is going twenty four seven, and the hotel lets that go on so that you're not partying in the rooms and keeping people awake.
+It starts on Wednesday, right? So I arrived Wednesday night this year, which is earlier than I've ever gone. And as the nights progress, as the week progresses, I do believe, and I don't mean any disrespect to the cosplayers because I am one of them, I am one of you, but things start to smell a little funky in the elevator on the third or fourth day because people aren't taking the costumes off and they're like they're walking around all day. It's Atlanta, it's Labor Day, so it's hot, and then everyone's staying up. I mean, the lobby of the hotel is going twenty four seven, and the hotel lets that go on so that you're not partying in the rooms and keeping people awake.
 
 [00:09:51] Norm:  
 I confess, and then there's a lot of partying goes in. I confess, one night I did stay up till 5:30. And it was still very busy in the atrium.

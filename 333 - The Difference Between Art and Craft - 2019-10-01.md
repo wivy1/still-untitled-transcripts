@@ -491,7 +491,7 @@ They've closed it off probably because it's all like five and a half foot ceilin
 Yeah.
 
 [00:19:30] Adam:  
-And everyone bumps their heads. But, huh? Hopefully, when I go back, maybe we can set up like I can take some photos all over that and -
+And everyone bumped their heads. But, huh? Hopefully, when I go back, maybe we can set up like I can take some photos all over that and -
 
 [00:19:36] Norm:  
 Absolutely.
