@@ -941,7 +941,7 @@ Yeah, absolutely, absolutely.
 Well, and they made Iceland look like another planet, and they made whatever the other - I can't remember what the other location was - but
 
 [00:22:30] Adam:  
-Yeah, Gargantua, the beautiful, the black hole. I don't disagree with their choice. It seems like the right choice, but this was a rare year in which there were no. Sometimes there's like a multiple choice. There's always a throwaway answer. Sometimes it feels like there's a lot of those, and this year actually it felt like, like I said, a crowded field of really good contenders for many of the categories.
+Yeah, Gargantua, the beautiful, the black hole. I don't disagree with their choice. It seems like the right choice, but this was a rare year in which there were no - sometimes there's like a multiple choice. There's always a throwaway answer. Sometimes it feels like there's a lot of those, and this year actually it felt like, like I said, a crowded field of really good contenders for many of the categories.
 
 [00:22:53] Will:  
 I mean, if you look at the work that they did with makeup and effect, and the prosthetic arm on Winter Soldier alone,

@@ -332,7 +332,7 @@ Yes.
 This is on Syfy, and I think the first episode was online but we were able to watch the first four episodes, and it's really interesting science fiction.
 
 [00:11:31] Will:  
-So it's based on a book - based on a series of books, The Expanse books by written by a pair of authors that uses a pseudonym, I guess, or a pen name, I guess.
+So it's based on a book - based on a series of books, The Expanse books written by a pair of authors that uses a pseudonym, I guess, or a pen name, I guess.
 
 [00:11:40] Adam:  
 Right.

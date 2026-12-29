@@ -950,7 +950,7 @@ You're talking about the fracking boom, right?
 Yeah, the fracking boom in North Dakota. So coming back into the United States, where in general, walking down the street here in San Francisco, especially in my neighborhood in the Mission, there's a certain level of aggression. And it's I don't mean to say I want to be careful about saying this. I don't mean to say Americans are aggressive. It's more just like there was a gentility to the populace of Australia, New Zealand that I found I don't find in my city right now, and that makes me kind of sad.
 
 [00:30:22] Will:  
-It's the thing that I found the last time I went to Canada is something as simple as when the crosswalk is counting down and it has 10 seconds left, and somebody's in turning right out of the street that that that it has the green light right now.
+It's the thing that I found the last time I went to Canada is something as simple as when the crosswalk is counting down and it has 10 seconds left, and somebody's turning right out of the street that it has the green light right now.
 
 [00:30:36] Adam:  
 Yeah.

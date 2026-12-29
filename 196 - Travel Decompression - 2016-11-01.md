@@ -407,7 +407,7 @@ Yeah.
 It was great. That festival still going on. It's we didn’t know if we were going to record a podcast this week, but it's Halloween. It's very it was very festive out on the Castro. Also,
 
 [00:14:34] Adam:  
-It was you're right. I so I walked out of the Castro. This was Friday night. No Saturday.
+It was you're right. So I walked out of the Castro. This was Friday night. No Saturday.
 
 [00:14:41] Norm:  
 Saturday night,
