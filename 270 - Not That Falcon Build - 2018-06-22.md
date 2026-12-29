@@ -1304,7 +1304,7 @@ Of course. Yeah,
 Yeah, all the way through twice.
 
 [00:32:29] Adam:  
-I will tell you. So you watched it a second time.
+I will tell you. So you've watched it a second time.
 
 [00:32:29] Will:  
 Yeah.

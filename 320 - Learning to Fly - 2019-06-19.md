@@ -401,7 +401,7 @@ They can’t. Yeah.
 Did you feel like this year, lessons from last year had evolved or bore fruit, or...?
 
 [00:11:14] Adam:  
-that's a really good question. I'm not sure I have a direct. I was so on the ground. I mean, I spent three hours on Saturday just talking to attendees out in the hallway, which was super awesome. Everyone brings different. Everyone brings their experience, and the great thing about NomCon is there's space for everyone to learn from each other's experience.
+That's a really good question. I'm not sure I have a direct. I was so on the ground. I mean, I spent three hours on Saturday just talking to attendees out in the hallway, which was super awesome. Everyone brings different. Everyone brings their experience, and the great thing about NomCon is there's space for everyone to learn from each other's experience.
 
 [00:11:37] Will:  
 What's the purpose of NomCon? Just for people who don't know.
@@ -1436,16 +1436,16 @@ the kindness of Fleabag, in the end when she's kind of when she comes in and is 
 Olivia Colman. Oh my god.
 
 [00:38:51] Will:  
-she's so terrible
+She's so terrible.
 
 [00:39:06] Adam:  
-she says Olivia Colman says there's not a sentence that comes did I say this last week
+She says Olivia Colman says there's not a sentence that comes did I say this last week
 
 [00:39:11] Will:  
 Yeah, you did there's there's there's one sense when you first meet her she's not immediately horrible because I was waiting for that like that doesn't start until midway through the first season that's hilarious but so I was watching that and at first I thought that that show was about trying to make a character that is as unlikable as possible that the audience still likes because you like the character even when you find out the depths to which she’s sunk.
 
 [00:39:34] Adam:  
-and they give her some really interesting things right she's a paint she's a shitbird but she's a painter and she's an excellent painter
+And they give her some really interesting things right she's a paint she's a shitbird but she's a painter and she's an excellent painter.
 
 [00:39:40] Will:  
 Yeah.

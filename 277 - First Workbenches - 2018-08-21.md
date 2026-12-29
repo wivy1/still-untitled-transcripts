@@ -371,7 +371,7 @@ Without people sitting there holding this up, he said people would come up to hi
 The engagement level was really there. He said the what the biggest Problem was people didn't know what time it was. No one wears a watch.
 
 [00:15:00] Norm:  
-It's like a casino. You never, you don't need to know what time. Just be in the moment. You're there. As long as the set changes are on time.
+It's like a casino. You never, you don't need to know what time. Just be in the moment. Enjoy. As long as the set changes are on time.
 
 [00:15:06] Kayte Sabicer:  
 Yep.

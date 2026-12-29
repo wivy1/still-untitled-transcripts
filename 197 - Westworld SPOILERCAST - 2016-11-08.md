@@ -88,10 +88,10 @@ So that people can see it
 [00:02:11] Will:  
 It was so so so well done. Not that the rest of the show wasn't also awesome, but
 
-[00:02:11] Norm:  
+[00:02:15] Norm:  
 Garbage.
 
-[00:02:11] Will:  
+[00:02:16] Will:  
 I mean, it was all downhill from there. Breaking your toys.
 
 [00:02:18] Norm:  
