@@ -737,7 +737,7 @@ Yeah. Yeah. The director of that, I think her name is Deborah Chow. She's been t
 Dude, Mandalorian episode three is fantastic. Also, Watchmen remains phenomenal.
 
 [00:25:48] Norm:  
-Oh God, that last - I got back from DesignerCon at like 12:30 a.m. last night, and I still had to stay up to watch the latest episode, episode six of Watchmen. That should win all the Emmys. That episode
+Oh God, that last - I got back from DesignerCon at like 12:30 a.m. last night, and I still had to stay up to watch the latest episode, episode six of Watchmen. That should win all the Emmys, that episode.
 
 [00:25:59] Adam:  
 It is. There are levels of cultural intersection of talking about important issues that television can do in a way that is way deeper than films can do because you can carry things across long arcs like Breaking Bad,
