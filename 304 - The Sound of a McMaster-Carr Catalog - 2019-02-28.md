@@ -764,7 +764,7 @@ Really cool.
 Their warehouse and just see basically a museum of old prototype wax sculptures of toys, paint prototypes, original artwork that was shrunken down for the boxes of you know '80s and '90s toys, and then a toy photographer came by, and we did some shoots with him where he demonstrated some effects like putting fireworks in the in the background and creating some really beautiful small scale eight scale kind of portraits of these collectibles.
 
 [00:28:48] Adam:  
-Many years ago, when I was doing toy prot, when I was a model maker, I often took extra freelance work, and one of the things I did for a while was toy prototyping for Galoob. So I did prototypes of four Star Wars ships for Galoob back in around 2000 2001, and they asked me to if I would do some test photographs of them in situ, and so I took some of Galoob's toys and photographed them in miniature sets that looked like Naboo or Beggars Canyon.
+Many years ago, when I was doing toy prot—when I was a model maker, I often took extra freelance work, and one of the things I did for a while was toy prototyping for Galoob. So I did prototypes of four Star Wars ships for Galoob back in around 2000 2001, and they asked me to if I would do some test photographs of them in situ, and so I took some of Galoob's toys and photographed them in miniature sets that looked like Naboo or Beggars Canyon.
 
 [00:29:18] Norm:  
 Yeah, yeah,

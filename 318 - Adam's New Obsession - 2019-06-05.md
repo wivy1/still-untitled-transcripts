@@ -1190,7 +1190,7 @@ I just, I am about two thirds of the way through.
 Okay.
 
 [00:29:16] Adam:  
-And it's really like I am safe. This is. I am reading this book slower than I normally read. I am really savoring it. It's super incredible.
+And it's really like I am safe. This is—I am reading this book slower than I normally read. I am really savoring it. It's super incredible.
 
 [00:29:24] Will:  
 I looked at it last night. I was like, I am going to wait, not read this at midnight when I am tired. I am going to like start fresh.
