@@ -17,7 +17,7 @@ Norm. Norm's here. Let's talk today about Indiana Jones. Doctor Jones.
 Doctor Jones. You know.
 
 [00:00:11] Norm:  
-You mean Raiders of the Lost Ark.
+You mean Raiders of the Lost Ark?
 
 [00:00:12] Adam:  
 Raiders of the Lost Ark.

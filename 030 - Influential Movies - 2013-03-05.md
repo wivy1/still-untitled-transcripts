@@ -797,10 +797,10 @@ Hellboy loves you.
 And I think that about does it for time for us today. We should go back to do this again.
 
 [00:24:31] Adam:  
-Absolutely. So we're going to commit to doing a film thing by the end. Let's say the end of March.
+Absolutely. So we're going to commit to doing a film thing by the end - let's say the end of March.
 
 [00:24:34] Will:  
-Let's say end of okay, end of March.
+Let's say end of - okay, end of March.
 
 [00:24:37] Adam:  
 Yeah.

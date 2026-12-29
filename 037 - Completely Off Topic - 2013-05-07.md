@@ -128,7 +128,7 @@ It's a wonderful - if you have not watched it, and that's one of the few movies 
 Well, we talked about this, right? Did we talk about the Stairway to Heaven scene?
 
 [00:01:26] Will:  
-The "I'm a Golden God"
+The "I'm a Golden God"?
 
 [00:01:28] Adam:  
 No.
