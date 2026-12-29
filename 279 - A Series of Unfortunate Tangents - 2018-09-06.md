@@ -902,10 +902,10 @@ Of their trajectories
 Michael Mann is someone who you can crawl through their filmography and you will never be disappointed
 
 [00:22:33] Will:  
-Have you seen Miami Vice Adam
+Have you seen Miami Vice, Adam?
 
 [00:22:35] Adam:  
-No Is it really that bad
+No. Is it really that bad?
 
 [00:22:38] Will:  
 It's okay
@@ -920,7 +920,7 @@ I counter with collateral
 It's not never never not disappointed It's hold on Yeah But it's fine
 
 [00:22:49] Adam:  
-So one of the things I'll say about Man is he reminds me a little of Alan Parker sometimes Alan Parker did Angel Heart. So he also did Mississippi Burning. He did Bugsy Malone,
+So one of the things I'll say about Mann is he reminds me a little of Alan Parker sometimes. Alan Parker did Angel Heart. So he also did Mississippi Burning. He did Bugsy Malone,
 
 [00:23:07] Will:  
 Bugsy Malone or Bugsy

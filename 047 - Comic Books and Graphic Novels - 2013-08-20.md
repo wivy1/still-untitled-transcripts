@@ -1223,7 +1223,7 @@ And that was over a one month book tour.
 Novels, novels, comics, the biography that he did as a 19 year old about Douglas Adams. Everything he's ever done is worth reading.
 
 [00:30:06] Adam:  
-Yeah, And he's annoyingly prolific and
+Yeah, and he's annoyingly prolific and
 
 [00:30:08] Will:  
 Yeah, I mean,

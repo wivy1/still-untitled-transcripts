@@ -974,7 +974,7 @@ Oh, he's so good. So good.
 At the Premiere. He got a very grateful round of applause. Everyone was like, " Oh, Ron's here. It's awesome."
 
 [00:27:22] Will:  
-Oh, and well, yeah, and then the post credit thing was where's my other shoe? It's so good. So good. So dumb.
+Oh, and well, yeah, and then the post credit thing was, "Where's my other shoe?" It's so good. So good. So dumb.
 
 [00:27:29] Norm:  
 And what I hope is that people, if they watch Pacific Rim and like it, they go back and watch Hellboy again and Hellboy one and two.
