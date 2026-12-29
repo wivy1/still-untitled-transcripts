@@ -1028,7 +1028,7 @@ Even today.
 Yeah.
 
 [00:30:18] Will:  
-Like we're one bad asteroid away from never existing. Yeah.
+Like we're one bad asteroid away from never existing, right?
 
 [00:30:22] Adam:  
 Exactly.

@@ -146,7 +146,7 @@ In what is it? What is it?
 Well, it's a touring car, right? So, oh yeah, you sit there and it's like, bump, bump, bump. I mean you just feel so cushioned. It's meant to do that. It's what it's built for.
 
 [00:02:28] Will:  
-It's the kind of car that you get in and you think I'm going to go on 1 instead of on the freeway. Like I'm going to go on the windy coastal road.
+It's the kind of car that you get in and you think I'm going to go on 1 instead of on the freeway. Like I'm going to get on the windy coastal road.
 
 [00:02:37] Adam:  
 Yeah.

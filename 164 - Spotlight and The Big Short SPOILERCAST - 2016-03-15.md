@@ -919,10 +919,10 @@ I just squeaked past the boomer generation. I'm officially a Gen X, I guess. Rig
 [00:24:01] Will:  
 Yeah, see, I'm. I'm. I'm in Never Neverland because I'm too young for a Gen X and too old for a millennial. The world's oldest millennial.
 
-[00:24:01] Norm:  
+[00:24:07] Norm:  
 There's Y.
 
-[00:24:01] Will:  
+[00:24:08] Will:  
 No, they dropped that. It doesn't exist anymore. It's been retcon. Anyway, it is not as kind of self obsessed as girls is. So, which I found much more palatable.
 
 [00:24:19] Adam:  
