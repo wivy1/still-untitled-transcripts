@@ -634,7 +634,7 @@ And it was it's a pretty big. Like they built the bed like a fucking house. Like
 [00:23:42] Adam:  
 I do the same thing. I had I used to have a benchtop Enco Mill here. It weighs 600 pounds, and I got it onto its stand myself alone here. And I did it carefully. Don't worry. But I love doing stuff like that. I'm like you. I'm not gonna call people on a Sunday. I'm just gonna be like, let's just work through this problem.
 
-[00:23:42] Simone:  
+[00:24:02] Simone:  
 Yeah, it's also like it is extra satisfying because you're like, no, I did it myself. Yeah, I just like lowered it. You figure it out how to do it. I mean, it's a sweaty process because I got these really strong. What are those like cable? No,
 
 [00:24:17] Adam:  
