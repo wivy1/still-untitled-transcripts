@@ -602,7 +602,7 @@ Well, in that constraint that we've seen now, he's right now one of the masters 
 In video games. Nolan North
 
 [00:12:35] Adam:  
-Mm-hmm. But also in this in Dawn of Planet of the Apes they have. Judy Greer plays one of the apes,
+Mm-hmm. But also in Dawn of Planet of the Apes, Judy Greer plays one of the apes,
 
 [00:12:43] Norm:  
 And you would, who's Judy Greer?

@@ -509,7 +509,7 @@ Yeah,
 And he ended up somehow in charge of facilities for the Department of Biology, which meant like building cabinets for labs.
 
 [00:15:46] Adam:  
-Oh, so you did some of that.
+Oh, so you did some of that?
 
 [00:15:47] Will:  
 All The electronic stuff, all the mechanical stuff, all the woodworking stuff.

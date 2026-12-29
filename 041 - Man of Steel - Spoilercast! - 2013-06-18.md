@@ -800,7 +800,7 @@ Okay, we're gonna keep rolling.
 Those stakes were just slightly off kilter, and they threw off the morality and resolution of the final end of the battle at the end of the film.
 
 [00:16:54] Norm:  
-Which great finale for that battle.
+Which - great finale for that battle.
 
 [00:16:55] Adam:  
 Terrific finale.
