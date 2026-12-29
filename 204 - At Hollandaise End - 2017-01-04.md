@@ -536,10 +536,10 @@ Right, and does yeah,
 Like that is if you want a piece of advice and you have to work with people who make things, that is the single best thing I've ever learned that helped me be better at not making people angry at me all the time.
 
 [00:12:26] Adam:  
-Well, and as a problem solver, if you come to me with a base problem, there's nothing I love more than being like, " Oh, great,
+Well, and as a problem solver, if you come to me with a base problem, there's nothing I love more than being like, "Oh, great."
 
 [00:12:26] Will:  
-Yeah."
+Yeah.
 
 [00:12:26] Adam:  
 But if you come to me halfway to a solution, the silence you'll hear from me will be that I'm trying to use your question to figure out what problem you're attempting to solve

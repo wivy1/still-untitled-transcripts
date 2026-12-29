@@ -748,10 +748,10 @@ Those were in two scenes; they had to shoot those two scenes back to back.
 [00:25:00] Will:  
 Oh, yeah, and bang it out really fast. Like it was. There were. Great, I mean, everybody knows the story about Michelle Yeoh's ring, which was the you know the
 
-[00:25:02] Norm:  
+[00:25:12] Norm:  
 The green, the jade ring.
 
-[00:25:02] Will:  
+[00:25:13] Will:  
 The green jade ring that was her personal prop, her personal ring.
 
 [00:25:16] Adam:  
