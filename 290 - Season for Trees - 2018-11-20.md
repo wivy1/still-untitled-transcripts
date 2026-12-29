@@ -223,10 +223,10 @@ Yeah, that's not. But yeah, so...
 [00:06:30] Kayte:  
 I do always look forward to it. My family grows apples. They have an apple orchard, and so every year I go and I harvest it, and usually at that time around October, I'll make a couple of pies and then I'll freeze them, and so I always have one for Thanksgiving to pull out and have fresh apple pie. And there's an area that specializes in Gravenstein apples, which if you've never had one, they taste like a Starburst. They're amazing.
 
-[00:06:30] Will:  
+[00:06:54] Will:  
 What?
 
-[00:06:30] Kayte:  
+[00:06:54] Kayte:  
 They're fantastic, and they're beautiful, streaky with yellow and red. But they're this tart and sweet at the same time. It's sort of like a Granny Smith mixed in there, and it makes a delicious pie.
 
 [00:07:05] Will:  

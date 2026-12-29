@@ -1139,7 +1139,7 @@ What are his? What? Which one is it, man?
 That new movie like Draft Day?
 
 [00:25:42] Adam:  
-Yeah, man. I mean, that is just. He's born to play those roles.
+Yeah, man. I mean, that is just - he's born to play those roles.
 
 [00:25:45] Will:  
 I'm going to go ahead and tell you

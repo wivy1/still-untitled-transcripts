@@ -173,13 +173,13 @@ You can watch the moment in some of our interviews where they're like, and this 
 Right?
 
 [00:09:31] Will:  
-And then they're like, and then Norm or I ask a question. They're like, " Oh,
+And then they're like, and then Norm or I ask a question. They're like, "Oh."
 
 [00:09:35] Adam:  
 Oh, it's a great moment. It's a beautiful moment to see.
 
 [00:09:39] Will:  
-It's my favorite thing."
+It's my favorite thing.
 
 [00:09:40] Adam:  
 And really, so the trick is taking some of that mental energy and giving yourself the space to realize time moves much faster for you than it is for your listener, and you can take even what a five second pause before speaking. Your audience won't feel like it's that much, and they'll forget it almost as soon as it happened. Whereas for you, you start sweating, and you know you’re clenching.

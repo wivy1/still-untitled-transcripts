@@ -61,7 +61,7 @@ This morning, I woke up. I took some pictures for a project that I'm working on 
 [00:01:14] Will:  
 Yep.
 
-[00:01:14] Adam:  
+[00:01:39] Adam:  
 We did a catch up on a project that we've been working on for a few months here, and now we're doing this podcast. And then I'm jumping on the plane.
 
 [00:01:48] Unknown speaker:  

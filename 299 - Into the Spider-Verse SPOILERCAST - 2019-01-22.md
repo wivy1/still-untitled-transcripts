@@ -766,10 +766,10 @@ Call in.
 [00:13:46] Will:  
 Yeah. Don't worry. They'll let us know in the comments. I was really blown away, and she looked over. My six year old was like, "This movie looks really cool, Dad." And she was sitting on the edge of the seat, clapping. People were cheering when like different Spider Mans would appear. When Spider Gwen popped up for the first time, like the audience blew up. I was really really surprised. Like it's not a San Francisco movie audiences. I don't know if you've seen a lot of movies here, Ben.
 
-[00:13:46] Ben:  
+[00:14:14] Ben:  
 I haven't.
 
-[00:13:46] Will:  
+[00:14:14] Will:  
 Usually not that vocal. It's usually a pretty quiet, reserved. And people were really excited when I saw it in the theater. And I don't blame. I mean, I walked out and was like, could have turned around and gone back into the movie again.
 
 [00:14:28] Adam:  

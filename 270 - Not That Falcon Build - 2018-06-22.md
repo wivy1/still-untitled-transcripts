@@ -217,10 +217,10 @@ Oh right!
 [00:04:21] Adam:  
 Because it turns out that the hula girl lamp is based on a pottery line of tiki pottery that you can still buy. And then my friend Mark Yturralde from Comic Con, San Diego Comic Con, had some replicas made of the lampshade, and so my wife's bedside table is the lamp from Joe Versus the Volcano.
 
-[00:04:21] Will:  
+[00:04:54] Will:  
 Awesome!
 
-[00:04:21] Adam:  
+[00:04:55] Adam:  
 Yeah, makes me very happy every time I see it.
 
 [00:04:57] Will:  

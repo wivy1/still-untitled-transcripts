@@ -647,7 +647,7 @@ Yeah, and I mean, for me, that's so much fun. It's like showing up on location a
 What I like is that it's a form of working the problem, yeah working the story problem
 
 [00:22:28] Adam:  
-Exactly. And so we'll have vigorous discussions where you know. We’ll say too much in a piece to camera, and Steve's sitting there listening, and he's going, " There's, there's like three facts too many. We let's bring those in later. Let's do those after you've been working for a while. And now the audience. So it's like, you know, I'm building something, and sometimes Steve will say, " Well, can you talk about what you're building?" And I'll say, " Actually, it won't be apparent to the audience if I describe this as a castle, but it's just a piece of wood right now. It won't make sense. So wait till it looks half like a castle, and then I'll talk about it.
+Exactly. And so we'll have vigorous discussions where, you know, we’ll say too much in a piece to camera, and Steve's sitting there listening, and he's going, " There's, there's like three facts too many. We let's bring those in later. Let's do those after you've been working for a while. And now the audience. So it's like, you know, I'm building something, and sometimes Steve will say, " Well, can you talk about what you're building?" And I'll say, " Actually, it won't be apparent to the audience if I describe this as a castle, but it's just a piece of wood right now. It won't make sense. So wait till it looks half like a castle, and then I'll talk about it.
 
 [00:23:03] Will:  
 Do you and Jamie often do those PMTs? Do you both record them so that then editors can kind of choose what they're doing, or do you do a couple of takes and then let the editors cut back and forth as they need to or whatever?

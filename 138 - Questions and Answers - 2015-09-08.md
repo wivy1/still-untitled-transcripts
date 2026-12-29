@@ -536,7 +536,7 @@ I think it's totally doable. I think that living in a small apartment, as I have
 I think that's a fair assessment. Fair assumption.
 
 [00:17:41] Adam:  
-That assumption. Then let's further assume that you then want to work in a way that's efficient. Doesn't take too long to set up and take down, and gets the job done without ruining the apartment. And this is actually where you can, as a budding maker, develop some habits that I think are really great, even when you eventually have a really big shop. So let's posit that you can sit there and dream, because you should, that you will one day have a nice big workspace,
+That assumption. Then let's further assume that you then want to work in a way that's efficient, doesn't take too long to set up and take down, and gets the job done without ruining the apartment. And this is actually where you can, as a budding maker, develop some habits that I think are really great, even when you eventually have a really big shop. So let's posit that you can sit there and dream, because you should, that you will one day have a nice big workspace,
 
 [00:18:07] Will:  
 Or at least a garage.

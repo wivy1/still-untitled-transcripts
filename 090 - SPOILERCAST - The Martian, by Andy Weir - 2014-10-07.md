@@ -1754,7 +1754,7 @@ Yeah.
 Um. Yeah, I could see that.
 
 [00:43:17] Norm:  
-I mean, if you've seen the movie Sunshine, it's a lot of like that those type of personalities.
+I mean, if you've seen the movie Sunshine, it's a lot of like that - those type of personalities.
 
 [00:43:21] Adam:  
 I haven't seen it. I keep hearing  it’s terrible.

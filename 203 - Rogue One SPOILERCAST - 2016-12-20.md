@@ -1904,7 +1904,7 @@ Cool
 I think that's as good a place to leave it as any.
 
 [00:45:29] Will:  
-We're not going to do any better than that we'll see you guys after the new year.
+We're not going to do any better than that. We'll see you guys after the new year.
 
 [00:45:32] Adam:  
 Merry Christmas Happy Hanukkah Happy New Year Happy Festivus

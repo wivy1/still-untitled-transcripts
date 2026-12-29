@@ -527,7 +527,7 @@ Right?
 That's awesome.
 
 [00:13:43] Norm:  
-And so there is, I presume, in the art book, dozens more creations and. And eventually, they got to the ones that were representative of the characterizations they wanted. But as a creature designer, I'm sure the people working on it must have been one of the best jobs in the world.
+And so there is, I presume, in the art book, dozens more creations and. And eventually, they got to the ones that were representative of the characterizations they wanted. But as a creature designer, I'm sure the people working on it, it must have been one of the best jobs in the world.
 
 [00:13:59] Will:  
 So, did ILM do both the robot robots and the creatures, or just the creatures?

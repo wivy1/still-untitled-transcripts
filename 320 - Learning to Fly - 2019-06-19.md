@@ -1753,10 +1753,10 @@ That sounds filthy.
 [00:45:47] Adam:  
 You have to make sure everything is perfectly level. And I trammed it to a half a thou across every axis yesterday. It took me about three hours, and it was such a grace to spend that time kind of wrapping my arms around one of my favorite tools. And I realized how long has it been since I've actually had that kind of time in the cave since November.
 
-[00:45:47] Will:  
+[00:46:20] Will:  
 Oh wow!
 
-[00:45:47] Adam:  
+[00:46:21] Adam:  
 Yeah, it's been a while. So part of the vacation is going to be coming in here for a couple hours at a time to kind of reconnect with the space and kind of get to know it again.
 
 [00:46:28] Will:  

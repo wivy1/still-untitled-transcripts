@@ -581,7 +581,7 @@ Right,
 Which I thought was a good performance. Eddie Redmayne.
 
 [00:13:44] Will:  
-He played Alan Turing right.
+He played Alan Turing, right?
 
 [00:13:46] Norm:  
 Eddie Redmayne playing Stephen Hawking yeah, which some people call a technical performance

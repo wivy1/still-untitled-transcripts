@@ -1037,7 +1037,7 @@ Yeah, I’m ready to become a dad.
 Get your Dad dances going.
 
 [00:26:55] Adam:  
-I that feels like we've.
+I... that feels like we've...
 
 [00:26:58] Will:  
 I think we've covered everything.

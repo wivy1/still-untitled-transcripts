@@ -365,7 +365,7 @@ It was great because I did a little stone carving. I did a little pottery and fi
 But it never felt like a thing that was forced onto you.
 
 [00:18:38] Adam:  
-No, it was like we're going to do this now. And I'm like, okay.
+No, it was like, "We're going to do this now." And I'm like, "Okay."
 
 [00:18:40] Norm:  
 Yeah. Because oftentimes the things that your parents push onto you end up rebelling against.

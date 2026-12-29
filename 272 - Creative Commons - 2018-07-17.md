@@ -167,7 +167,7 @@ We are very productive when we're put in the same room together.
 Oh, that's awesome!
 
 [00:05:41] Adam:  
-We got a lot done, and it was really really fun. And so Tom and his family and I all drove to Denver at like. 6 a.m. the last day, and we went through the Continental Gap. We. Oh,
+We got a lot done, and it was really really fun. And so Tom and his family and I all drove to Denver at, like, 6 a.m. the last day, and we went through the Continental Gap. We. Oh,
 
 [00:05:53] Will:  
 The yeah, yeah, at Berthoud Pass,

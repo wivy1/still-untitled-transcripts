@@ -908,7 +908,7 @@ No, no
 stormtrooper outfit.
 
 [00:23:36] Norm:  
-I've plotted that that that movie that that scene already. Like, I think that. Oh,
+I've plotted that movie - that scene already. Like, I think that. Oh,
 
 [00:23:41] Will:  
 Norm breaking the movie's head.

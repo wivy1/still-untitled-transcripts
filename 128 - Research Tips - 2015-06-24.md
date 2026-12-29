@@ -44,7 +44,7 @@ Yes, and yeah, and Brad Fyfe, and so the RPF, which we talk about extensively, t
 Oh, I didn't realize that.
 
 [00:01:33] Norm:  
-He Frank volunteered to host it. It was a perfect space. There was a
+He - Frank volunteered to host it. It was a perfect space. There was a
 
 [00:01:37] Will:  
 He had a big pizza,

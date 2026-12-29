@@ -221,7 +221,7 @@ Oh, wow.
 And you took a lot from him.
 
 [00:05:58] Adam:  
-Yeah. And I went back, and I'm like, hey, I went to high school here 25 years ago.
+Yeah. And I went back, and I'm like, "Hey, I went to high school here 25 years ago."
 
 [00:06:04] Will:  
 So did a lot of other kids.
@@ -674,7 +674,7 @@ A day, yeah.
 Committed to a day where somebody or let's say, two days.
 
 [00:17:37] Will:  
-I think it's a week. I think you say, spend a day on me. I'll give you six.
+I think it's a week. I think you say, "Spend a day on me. I'll give you six."
 
 [00:17:41] Adam:  
 Maybe you get a certificate. I don't know

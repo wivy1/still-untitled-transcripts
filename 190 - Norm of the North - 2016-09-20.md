@@ -1205,7 +1205,7 @@ Yeah.
 18 days.
 
 [00:25:50] Norm:  
-18 days, yeah. Of course, like the moment you get back to like the last day, resolute. There was a ho loosely you could loosely call it a hotel, but they had Wi-Fi, and then the we're like people were saying, " No, we're not going to sign on. I'm wait till I get back to Canada, back to get to Ottawa. The moment we got there and saw the Wi-Fi. Everyone, all 100 people from the ship, heads on their iPads and their Wi-Fi, and I looked at my messages and 3,000 emails. Just
+18 days, yeah. Of course, like the moment you get back to like the last day, resolute. There was a ho loosely you could loosely call it a hotel, but they had Wi-Fi, and then the we're like people were saying, " No, we're not going to sign on. I'm wait till I get back to Canada, back to get to Ottawa. The moment we got there and saw the Wi-Fi, everyone, all 100 people from the ship, heads on their iPads and their Wi-Fi, and I looked at my messages and 3,000 emails. Just
 
 [00:26:16] Adam:  
 Oh my gosh,
