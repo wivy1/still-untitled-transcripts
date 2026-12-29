@@ -52,7 +52,7 @@ Yeah, and it didn't.
 [00:01:05] Adam:  
 No, but that's fine. That happens. Most projects end up that way.
 
-[00:01:05] Unknown speaker (Andy or Norm):  
+[00:01:08] Andy:  
 Yes.
 
 [00:01:09] Norm:  
@@ -71,7 +71,13 @@ Yeah, yeah, November. Thanks so much.
 So the whole time we were working on that project, you were building a moon city in your head.
 
 [00:01:28] Andy:  
-Yeah, I was. It was still. I was in the early stages back then, and I was actually working on a different novel that I. Oh. I got about 70,000 words into a completely different novel before I realized one day, " Oh dear, this sucks."
+Yeah, I was. It was still. I was in the early stages back then, and I was actually working on a different novel that I.
+
+[00:01:40] Unknown speaker:  
+Wow.
+
+[00:01:41] Andy:  
+I got about 70,000 words into a completely different novel before I realized one day, " Oh dear, this sucks."
 
 [00:01:47] Norm:  
 That that was the one that you had teased or mentioned when we did the talking room a while ago?
@@ -635,7 +641,7 @@ Impulse is I believe quarter c and it is not warping space so the effects of tim
 Nice. So that you don't have to readjust your clocks. That's the whole reason. I always love the fact that the starship is like guided by Sulu reaching over to that analog little pointy thing between the navigation and weapons stations, and that's the course heading. And I'm like, that is awesome. I want a spaceship with like an analog.
 
 [00:20:25] Adam:  
-Totally. I want to. I want to. When I'm giving full power, I want to have to push on something really hard.
+Totally. Completely. I want to. I want to. When I'm giving full power, I want to have to push on something really hard.
 
 [00:20:32] Andy:  
 I always liked how the transporter is so complicated because it has like three little levers, right? And so you have like the transporter operator sometimes has trouble, and there's the three little levers. And then Scotty will shove him out of the way, and he'll do the three little levers. And then when things are really dire, Spock shoves Scotty out of the way.

@@ -568,13 +568,13 @@ And you don't care about the longevity of it,
 [00:19:11] Zach:  
 You don't care about longevity or how it degrades or how precise it is.
 
-[00:19:14] Unknown speaker:  
+[00:19:14] Norm:  
 Yeah.
 
 [00:19:14] Zach:  
 You can do those sorts of things. And then there's high temperature plastics that you can actually do lower temperature metals, and you just barely get in there. But yeah, I mean, it's the hard part is when you want. 10,000 of something, or 100,000 of something, or 1 million of something - and they have to be absolutely perfect.
 
-[00:19:27] Unknown speaker:  
+[00:19:27] Adam:  
 Right.
 
 [00:19:27] Zach:  
@@ -587,7 +587,7 @@ Moving parts. Oh my god!
 So it can get really, really.
 
 [00:19:40] Norm:  
-And Is it factory specific? Like every factory does it their own way, and that's why you have to buy it from them. So they do the
+And is it factory specific? Like every factory does it their own way, and that's why you have to buy it from them. So they do the
 
 [00:19:45] Zach:  
 Yeah. I mean, it depends on the machines that they have. So there's the machines. You know, if it's just a single pass where it's you know two plates that come together and you squirt plastic in it, you know, that's one thing. But most of the time, there's extra bits and pieces that move in and out to give you those complex features, like you know the over center kind of latches or you know living hinges and all these different things.

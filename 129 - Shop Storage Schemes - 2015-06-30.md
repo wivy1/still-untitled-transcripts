@@ -35,15 +35,27 @@ I can't stop thinking about it. We have to get Neal down now to talk about this 
 I feel like given the feedback from Twitter and on Tested that we have to have been responsible for a small percentage of the Martian’s book sales over the past few months.
 
 [00:01:43] Norm:  
-A small percentage is not an insignificant absolute amount.
+A small percentage is not an insignificant absolute amount because...
 
 [00:01:46] Adam:  
-No, no, no. I want to do the same for Seveneves, Neal Stephenson’s new book.
+No, no, no.
+
+[00:01:46] Norm:  
+It's a New York Times best-seller.
+
+[00:01:46] Adam:  
+I want to do the same for Seveneves, Neal Stephenson’s new book.
 
 [00:01:51] Will:  
-I feel like maybe he doesn't need as much help. No, I don't. It's not a first novel.
+I feel like maybe he doesn't need as much help.
 
 [00:01:53] Adam:  
+No.
+
+[00:01:54] Will:  
+It's not a first novel.
+
+[00:01:55] Adam:  
 No, I'm not saying that this is. It's just that I want to trumpet to the world how great this book is.
 
 [00:02:03] Norm:  
@@ -56,7 +68,19 @@ Um.
 Generally.
 
 [00:02:09] Adam:  
-It is sometimes. They're more genre. Yeah. Right. So I mean, The Martian would be science fiction, but it doesn't go so deep into any specific area. That's not you know that takes you out of the drama. That.
+It is.
+
+[00:02:09] Norm:  
+Sometimes.
+
+[00:02:10] Adam:  
+They're more genre.
+
+[00:02:11] Will:  
+Yeah.
+
+[00:02:11] Adam:  
+Right. So I mean, The Martian would be science fiction, but it doesn't go so deep into any specific area. That's not you know that takes you out of the drama. That.
 
 [00:02:19] Will:  
 Well, it's hard science fiction, right? It's based in what we know about actual science.

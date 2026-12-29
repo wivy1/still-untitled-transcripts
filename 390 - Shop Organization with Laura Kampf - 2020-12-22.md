@@ -419,7 +419,7 @@ Yes, yes, and also we can always take it apart again, like the machine I built. 
 I think you could totally make a disc sander out of it.
 
 [00:29:46] Laura:  
-I think so too. It's all there, and. You need to tell me how big yours is because I want to make mine slightly bigger.
+I think so too. It's all there, and you need to tell me how big yours is because I want to make mine slightly bigger.
 
 [00:29:55] Adam:  
 I think mine is about 45 centimeters, 16 inches.

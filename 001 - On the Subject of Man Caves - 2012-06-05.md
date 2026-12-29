@@ -35,7 +35,7 @@ We'll know it when we see it.
 Exactly.
 
 [00:00:31] Norm:  
-Naming a child, right?
+It's like naming a child, right?
 
 [00:00:32] Adam:  
 Exactly.
@@ -86,7 +86,7 @@ It's a wedge with the wedge cut off.
 It's a machine that makes work more efficient.
 
 [00:01:54] Norm:  
-Yeah. Computer is a bicycle for the mind. Right. That Steve Jobs said that.
+Yeah. Computer is a bicycle for the mind. Right. Steve Jobs said that.
 
 [00:01:59] Adam:  
 Really?
@@ -116,10 +116,10 @@ Yeah.
 And he said, he calls his - he has this beautiful gothic mansion for all of his stuff and he calls it Bleak House. But he refers to it as his man cave, and when he said, “Come to my man cave,” I thought, “I should call this a man cave.” And it is, in a way, it's solidarity.
 
 [00:02:43] Will:  
-Yeah, right.
+Yeah.
 
 [00:02:44] Adam:  
-But I'm not attached to calling it my man cave and I've never loved the name. I feel a little - I'm not big on that whole Tim Allen, Tool Time, “Men are like that.” I appreciate the comedy, but I, I doesn't - it's not inherent in the format. This shop is something that is not gender specific at all, and nor do I believe that it should be. So I'm happy to abandon man cave, should I come up with something better. But if there's anything more pretentious than calling it my possibility engine, I can't imagine what.
+Right. But I'm not attached to calling it my man cave and I've never loved the name. I feel a little - I'm not big on that whole Tim Allen, Tool Time, “Men are like that.” I appreciate the comedy, but I, I doesn't - it's not inherent in the format. This shop is something that is not gender specific at all, and nor do I believe that it should be. So I'm happy to abandon man cave, should I come up with something better. But if there's anything more pretentious than calling it my possibility engine, I can't imagine what.
 
 [00:03:15] Will:  
 Yeah, I think possibility engine is probably worse. Adam, I don't want to judge, but -
