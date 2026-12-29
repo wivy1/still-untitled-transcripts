@@ -1181,7 +1181,7 @@ Yeah, model making in terms of supporting you know small scale model makers.
 Well, and she was saying she has to buy from dozens and dozens of different vendors just to keep stocked in models. So I wanted to go over there this week and purchase a bunch of stock of their models. I would like to help them out, and also look, it's a shout out to San Francisco people. If you somehow control a 1,500 square foot retail space that you'd like to rent to the last model stop in San Francisco, I know this is a long shot, but I'd really love to see it happen. We lost Franciscan Hobbies a few years ago; that was a tragedy. We still have that wonderful weird train store in Berkeley on University at Cal, which is terrific.
 
 [00:32:45] Will:  
-Is the electronics shop and train store in San Rafael still too?
+There's the electronics shop and train store in San Rafael still, too.
 
 [00:32:48] Adam:  
 Yes, all electronics.
@@ -1189,7 +1189,7 @@ Yes, all electronics.
 [00:32:49] Will:  
 Yeah,
 
-[00:32:49] Adam:  
+[00:32:51] Adam:  
 And but this is the sad thing about retail. It's really it's getting harder and harder for traditional retail to be able to cover its expenses, especially when everything's available online by tomorrow. And they're finding that's a real difficult needle to thread.
 
 [00:33:08] Will:  

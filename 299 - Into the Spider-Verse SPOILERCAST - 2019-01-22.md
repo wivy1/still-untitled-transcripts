@@ -1457,7 +1457,7 @@ So much fun and such
 That’s so good.
 
 [00:34:24] Ben:  
-I think it was Jeff Parker, and I'm bad at citing sources, but I think it was he tweeted a thing about when he writes Spider Man, and has he written Spider Man? I don't know. But the idea that if there's a crowd scene and Spider Man's in it and he's standing on the ground, do it again and have him in an angle. Like that's the perk of this character visually that that he should never just be like as Spider Man standing on the ground with everybody else.
+I think it was Jeff Parker, and I'm bad at citing sources, but I think it was he tweeted a thing about when he writes Spider Man, and has he written Spider Man? I don't know. But the idea that if there's a crowd scene and Spider Man's in it and he's standing on the ground, do it again and have him at an angle. Like that's the perk of this character visually that that he should never just be like as Spider Man standing on the ground with everybody else.
 
 [00:34:52] Norm:  
 That's why Spider Man in Central Park doesn't work. Right? You need the skyscrapers. You need

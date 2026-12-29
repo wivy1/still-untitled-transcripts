@@ -362,7 +362,7 @@ I will tell you that I only found out. I've said this last year. I only found ou
 Norm did it. That Norm right there.
 
 [00:08:56] Adam:  
-This year, I knew that I wanted to talk about sharing ideas and things and materials and processes. I knew I wanted to talk about sharing your toys, and that's the only thing I held in my brain. So this is sometimes how I do this. I just held that thought in my brain. And Sunday morning, I got up at seven a.m. and in 90 minutes, I wrote that 14-minute piece that I spoke, and I was really surprised where it went. I said that on stage, I was I didn't realize it was going to go this philosophical, as it were. But I was really pleased with how it came out, and the response has been incredibly lovely.
+This year, I knew that I wanted to talk about sharing ideas and things and materials and processes. I knew I wanted to talk about sharing your toys, and that's the only thing I held in my brain. So this is sometimes how I do this. I just held that thought in my brain. And Sunday morning, I got up at seven a.m. and in 90 minutes, I wrote that 14-minute piece that I spoke, and I was really surprised where it went. I said that on stage, I didn't realize it was going to go this philosophical, as it were. But I was really pleased with how it came out, and the response has been incredibly lovely.
 
 [00:09:34] Norm:  
 Yeah, we're gonna put the full audio of that after this podcast. But you said it didn't it went somewhere you didn't expect. Is it in form, like in structure or just in theme? Like what was it before it ended up being what it ended up being?

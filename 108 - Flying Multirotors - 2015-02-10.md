@@ -272,13 +272,13 @@ So, in addition to all this, the Nourse is right around the corner from Traci De
 Right. They
 
 [00:06:54] Adam:  
-Accepted. And look, all of this is by way of saying we had a fantastic dinner. They're lovely guys. They still love each other. They still make each other laugh hysterically, which they did repeatedly throughout dinner. So it was like. It was Spinal Tap Fantasy Camp for me. Watching these guys sort of play off of each other,
+Accepted. And look, all of this is by way of saying we had a fantastic dinner. They're lovely guys. They still love each other. They still make each other laugh hysterically, which they did repeatedly throughout dinner. So it was like, it was Spinal Tap Fantasy Camp for me, watching these guys sort of play off of each other,
 
-[00:06:54] Will:  
+[00:07:14] Will:  
 Oh yeah,
 
-[00:06:54] Adam:  
-And watching them riff on different things, seeing the different bends of each of their senses of humor. I'm such a huge. I've been a huge fan of all of theirs for decades, right?
+[00:07:15] Adam:  
+And, you know, watching them riff on different things, seeing the different bents of each of their senses of humor. I'm such a huge. I've been a huge fan of all of theirs for decades, right?
 
 [00:07:28] Norm:  
 Independently, also

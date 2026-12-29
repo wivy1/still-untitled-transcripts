@@ -943,10 +943,10 @@ It is, and I have a few pounds of Sculpey in the shop at all times, and I make s
 [00:32:07] Norm:  
 That's awesome.
 
-[00:32:07] Adam:  
+[00:32:08] Adam:  
 Yeah,
 
-[00:32:07] Norm:  
+[00:32:08] Norm:  
 We'll definitely be covering that.
 
 [00:32:09] Adam:  

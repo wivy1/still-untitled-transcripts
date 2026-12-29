@@ -380,7 +380,7 @@ Well, and.
 I mean, Gap built a whole industry on selling khakis. Let's be clear.
 
 [00:11:27] Adam:  
-Exactly, exactly. The we should note that you know I think that I love his costume in those movies. I love his costumes. They were designed by Deborah Nadoolman, who's John Landis's wife, and did all of John's movies and several of Spielberg's. And that that that perfect mix of the kind of I love that hat. She cut the hat on a special bias. I wear that hat. I have my daily hat.
+Exactly, exactly. We should note that you know I think that I love his costume in those movies. I love his costumes. They were designed by Deborah Nadoolman, who's John Landis's wife, and did all of John's movies and several of Spielberg's. And that perfect mix of the kind of - I love that hat. She cut the hat on a special bias. I wear that hat. I have my daily hat.
 
 [00:11:52] Will:  
 It's established.

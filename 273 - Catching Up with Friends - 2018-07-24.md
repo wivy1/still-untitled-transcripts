@@ -511,11 +511,11 @@ It's a couple reveals. There's going to be that, which I know a lot, we've all b
 [00:13:34] Adam:  
 It's this is the first time I've seen any footage from what we've been filming for the last couple months.
 
-[00:13:34] Norm:  
+[00:13:38] Norm:  
 Right. Right.
 
-[00:13:34] Adam:  
-And that's that was really exciting because you don't know you're making a thing, you don't know how it's going to go until you start seeing the footage, and you're like, oh, this flavor is, and it feels familiar, and yet it's really new, and it, and again, seeing these six kids, I'm so inspired by them every day, and to get to show them to the world and the world to them.
+[00:13:38] Adam:  
+And that was really exciting because you don't know. You're making a thing, you don't know how it's going to go until you start seeing the footage, and you're like, oh, this flavor is, and it feels familiar, and yet it's really new, and it, and again, seeing these six kids, I'm so inspired by them every day, and to get to show them to the world and the world to them.
 
 [00:14:00] Simone:  
 I'm just really stoked, like having visited set a few times, like yeah, getting to see footage because you just - I mean, I'm just seeing all of you guys working and the kids and stuff like that. It's yeah, it's excited to see, exciting to see the translation.

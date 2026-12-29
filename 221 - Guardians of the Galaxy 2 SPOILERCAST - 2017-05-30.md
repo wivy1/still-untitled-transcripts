@@ -866,7 +866,7 @@ It's dancing baby Groot. It's where the big action is all happening.
 Yeah, yeah, yeah.
 
 [00:23:30] Norm:  
-Where ILM tried to spend more money doing the background than the foreground, and it's all blurred out.
+Where ILM probably had to spend more money doing the background than the foreground, and it's all blurred out.
 
 [00:23:37] Will:  
 The thing, like it. This is a joyful movie.

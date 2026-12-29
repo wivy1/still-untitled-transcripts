@@ -982,16 +982,16 @@ Okay, right, because, so Zhang Yimou, what was his first big movie? In the U.S.,
 [00:31:01] Norm:  
 He did to live. Did you see that movie?
 
-[00:31:01] Adam:  
+[00:31:03] Adam:  
 No.
 
-[00:31:01] Norm:  
+[00:31:03] Norm:  
 Oh, it's a cultural revolution movie.
 
-[00:31:01] Adam:  
+[00:31:06] Adam:  
 Oh.
 
-[00:31:01] Norm:  
+[00:31:06] Norm:  
 House of Flying Daggers.
 
 [00:31:07] Adam:  

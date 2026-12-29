@@ -590,7 +590,7 @@ Oh, jeez.
 That's about it. That was a good week. Three or four hours a week was like a good week for me. So you've known me in the most. I have had more time in my shop in the last 18 months than I have in my whole previous life combined. Because I've we've just been able to be filming here. It's been absolutely luxurious. But again, that won't last. That'll change.
 
 [00:30:50] Norm:  
-I think what Simone said actually it echoes not just for people who make things, but who do any make videos of any type of things. I know people like who if you watch YouTube or watch Twitch for people who play video games or build things or do any type of turning what they love into the content. Like they have to turn off that streaming sometime and just do it for themselves, or else they'll stop enjoying it.
+I think what Simone said actually it echoes not just for people who make things, but who do any make videos of any type of things. I know people like who if you watch YouTube or watch Twitch for people who play video games or build things or do any type of turning what they love into the content, like they have to turn off that streaming sometime and just do it for themselves, or else they'll stop enjoying it.
 
 [00:31:13] Laura Kampf:  
 Yeah, for sure. That's what you did this week.
@@ -601,7 +601,7 @@ It's true. Yesterday, I finished this really really exciting one day build, whic
 [00:31:16] Unknown speaker (Laura Kampf or Adam):  
 Yeah, it's good.
 
-[00:31:16] Adam:  
+[00:31:22] Adam:  
 And we were all really excited about it, and I was so jazzed. I kind of wanted to keep on going and build something else, and I had to realize like. You actually, you're not going to get it done by the end of the day. You're going to kill the mood that you're in. Just put the shop back together, chill out a little bit, maybe make something for yourself off to the side.
 
 [00:31:42] Laura Kampf:  

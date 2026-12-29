@@ -800,13 +800,13 @@ So a lot of Kubrick stuff is about war because he kind of emerged out of that po
 Yeah,
 
 [00:18:40] Norm:  
-That's when he grew up, and the world was in a like. Reading a lot of Kubrick lately, so there's a lot like the world wasn't a place, America was in a place where it was trying to find its own identity,
+That's when he grew up, and the world was in a like. Reading a lot of Kubrick lately, so there's a lot like the world was in a place, America was in a place where it was trying to find its own identity,
 
 [00:18:51] Adam:  
 Yeah.
 
 [00:18:51] Norm:  
-And a lot of it was like very constructed. This is what this is the sense of you know anyone can be successful kind of thing, and but there's lingering taste of World War II, and so I think a lot of that stuff does permeate through his early work.
+And a lot of it was like very constructed. This is the sense of you know anyone can be successful kind of thing, and but there's lingering taste of World War II, and so I think a lot of that stuff does permeate through his early work.
 
 [00:19:04] Adam:  
 Well, I think that living in England as he did, there's a way in which if you spend time in Europe,
@@ -1247,10 +1247,10 @@ He was very famous for new pages constantly.
 And then his unmade work, Napoleon.
 
 [00:31:14] Adam:  
-Well, Napoleon is the kind of incredible piece because in '68 he wanted to make this sweeping epic about Napoleon's life. He wanted to shoot it in many of the original locations of Napoleon's famous battles to talk about the topography of Napoleon's genius as a general. And one of the things in the exhibit that blew me away is he had a local Kubrick consulted extensively with Napoleon historians, and at this college in England, he had he these students spent weeks assembling a card catalog for Kubrick that cross referenced every recorded day of Napoleon's life.
+Well, Napoleon is the kind of incredible piece because in '68 he wanted to make this sweeping epic about Napoleon's life. He wanted to shoot it in many of the original locations of Napoleon's famous battles to talk about the topography of Napoleon's genius as a general. And one of the things in the exhibit that blew me away is he had a local - Kubrick consulted extensively with Napoleon historians, and at this college in England, these students spent weeks assembling a card catalog for Kubrick that cross referenced every recorded day of Napoleon's life.
 
 [00:31:58] Norm:  
-So it was a calendar, and everyone who would you could pick a day, and they would have cards and. And everyone who would be in the movie, what their mood and attitude was on that day, and what they were wearing, linear throughout the entire day.
+So it was a calendar, and everyone who would - you could pick a day, and they would have cards, and everyone who would be in the movie, what their mood and attitude was on that day, and what they were wearing, linear throughout the entire day.
 
 [00:32:11] Will:  
 Wow!

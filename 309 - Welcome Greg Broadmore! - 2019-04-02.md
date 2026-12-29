@@ -53,7 +53,7 @@ Well, I’m not often here, to be honest.
 It's true. You're in New Zealand,
 
 [00:01:01] Greg:  
-I’ve been to San Francisco maybe three or four times, altogether. So.
+I’ve been to San Francisco maybe three or four times altogether, so...
 
 [00:01:06] Adam:  
 But we've also done our podcast from Comic Con, which is where we met. We met at San Diego Comic Con in I think 2009.
