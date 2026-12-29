@@ -155,7 +155,7 @@ So in the big fight, and it's obviously it's a very complicated logistic thing t
 Oh, I'm sure that's exactly what it was.
 
 [00:06:49] Norm:  
-But it's Ant-Man literally in one scene. He's in the van with Hope, and then. At the same time, they cut to the wide, and he's in the back as a giant.
+But it's Ant-Man literally in one scene. He's in the van with Hope, and then at the same time, they cut to the wide, and he's in the back as a giant.
 
 [00:06:59] Adam:  
 Yeah, yeah, that's. I'll see it next time, but it won't bother me. The thing that I love about watching something so many times is that you start to watch for other stuff, you start to ping on other details, and then it starts to sink into you how many hundreds of thousands of person hours went into every one of these sequences. Like there's a meeting and drawings about this guy and these two together and this one, and I mean, probably every beat of that was some like vigorous meeting in which someone was a champion for some aspect of it.

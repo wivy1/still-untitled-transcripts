@@ -401,16 +401,16 @@ What?
 All the way through? I've seen many parts of them, but I haven't sat through a single one.
 
 [00:07:03] Norm:  
-What? Goldeneye is great,
+What? GoldenEye is great,
 
 [00:07:04] Adam:  
 Really.
 
 [00:07:05] Will:  
-Goldeneye is amazing,
+GoldenEye is amazing,
 
 [00:07:06] Norm:  
-And Goldeneye it's Martin Campbell, the director who also directed Casino Royale.
+And GoldenEye, it's Martin Campbell, the director who also directed Casino Royale.
 
 [00:07:10] Adam:  
 Okay,

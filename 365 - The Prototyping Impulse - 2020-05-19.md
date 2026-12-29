@@ -458,7 +458,7 @@ Cool.
 Yeah.
 
 [00:23:04] Norm:  
-You're doing. I mean, the design work you use your sketch pad, and one of the things I'm always curious about is sketch is getting all your ideas. Like you want to have it from what I understand. You want to have it like fully realized in your head. Get it on paper and then start making. But do you iterate?
+You're doing. I mean, the design work you use your sketch pad, and one of the things I'm always curious about is sketch is getting all your ideas. Like you want to have it from what I understand. You want to have it like fully realized in your head, get it on paper and then start making. But do you iterate?
 
 [00:23:23] Adam:  
 Well, it's funny because on Saturday I ended up with an extra like I ended up with like four hours of time over here. Julia had something to do and I didn't, so I just came over here and I knocked out this first proto- I didn't realize it was the first prototype. I was just like, oh, I've got yeah two more hours. I think I could actually try this thing I've been thinking about. And when I finished it was so beautiful. That again, like I said, I've been like with certain things. I've been mooning over photos of it, and then realizing, you know what? I built it without filming something. It's the first thing I built without filming in weeks, and that felt kind of nice, right? Because it's just I get to not concentrate on the storytelling, just on the build. But as soon as I finish it, I was like, " This is so cool! I got to film it." And then once I decided that, I realized this is a first prototype. So I don't iterate as much as I actually often recommend other people do.

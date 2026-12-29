@@ -440,7 +440,7 @@ And so jackets tend to be sized a little over, and maybe it's just because peopl
 Well, I think the old rule was you were supposed to wear the jacket over your sport coat, right? Or your suit jacket when you were going to work, which completely throws off the whole system.
 
 [00:16:35] Adam:  
-Well, and that's a much more East Coast thing. In San Francisco, you're never ever, almost never, going to put something on over your suit. That's just it's never that cold,
+Well, and that's a much more East Coast thing. In San Francisco, you're never ever, almost never, going to put something on over your suit. That's just - it's never that cold,
 
 [00:16:46] Will:  
 Yeah.

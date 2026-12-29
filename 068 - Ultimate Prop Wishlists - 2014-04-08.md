@@ -899,7 +899,7 @@ And the theme for this exhibit was like, where does real science factor in,
 Right, right, right.
 
 [00:18:47] Norm:  
-Or how is science taking inspiration from Star Wars? And this one was done in 2006, and it's been traveling for. Almost eight years now,
+Or how is science taking inspiration from Star Wars? And this one was done in 2006, and it's been traveling for almost eight years now,
 
 [00:18:54] Adam:  
 And it originated at the Boston Museum of Science in Boston, which means it's probably really well written. That's a phenomenal museum,

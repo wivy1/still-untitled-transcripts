@@ -284,13 +284,13 @@ Yes, oh my goodness,
 Stephen Tobolowsky, Ned the Head, Needle Hosed Ned. Right, yes. Watch out for that first step; it's a doozy.
 
 [00:10:32] Adam:  
-He has become he's become a friend acquaintance over the years at EG, and he's a wonderful public speaker and an incredible raconteur.
+He's become a friend acquaintance over the years at EG, and he's a wonderful public speaker and an incredible raconteur.
 
 [00:10:40] Will:  
 He popped up someplace in something I was watching. Completely, was it Daredevil? Does he pop up in Daredevil or maybe the Avengers? He popped up in something that I watched recently, and I was like, "Oh..."
 
 [00:10:51] Adam:  
-Tobolowsky is a he's got a long tail. He's got many, many hidden depths, and he's he is. I'm not going to say remarkably intelligent because all sorts of people are intelligent, but he's wonderful to talk to and an incredible, incredible dinner companion. If you ever get a chance,
+Tobolowsky is a - he's got a long tail. He's got many, many hidden depths, and he is - I'm not going to say remarkably intelligent because all sorts of people are intelligent, but he's wonderful to talk to and an incredible, incredible dinner companion. If you ever get a chance,
 
 [00:11:07] Will:  
 We'll put him on the list. He's on the good list.

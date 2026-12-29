@@ -1124,7 +1124,7 @@ Hard to spoil it.
 Fuck you, Norm.
 
 [00:29:23] Norm:  
-I think that it's a story he wanted to tell. Obviously, so the way it's told is beautiful.
+I think that it's a story he wanted to tell, obviously, so the way it's told is beautiful.
 
 [00:29:28] Adam:  
 Yeah.

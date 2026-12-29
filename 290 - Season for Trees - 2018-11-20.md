@@ -722,7 +722,7 @@ The new the American Ninja Warrior the adult version is very very good. This the
 Right.
 
 [00:26:07] Will:  
-The grown up version is it's a lot of talking about how awesome the people are and maybe not so much of them running the obstacle courses, but they put the kids they put these nine year olds on the same Obstacles as the grownups do.
+The grown up version is it's a lot of talking about how awesome the people are and maybe not so much of them running the obstacle courses, but they put the kids they put these nine year olds on the same obstacles as the grownups do.
 
 [00:26:18] Adam:  
 Wow,

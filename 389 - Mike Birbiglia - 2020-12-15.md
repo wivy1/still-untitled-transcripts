@@ -371,7 +371,7 @@ It's very intense.
 Well, I guess the final magic trick in the show is a transformation that I don't think a magician has ever tried before - a kind of transformation - and the film perfectly illustrates that transformation.
 
 [00:31:55] Mike Birbiglia:  
-It really does, and like I think I said this to Derek, and I said it to Frank also, but I said that there are things that they're doing on film that they're capturing that we as filmmakers. Of narrative film, and of course Frank is a narrative filmmaker also. But we're always trying to capture with performance, always.
+It really does, and like I think I said this to Derek, and I said it to Frank also, but I said that there are things that they're doing on film that they're capturing that we as filmmakers of narrative film, and of course Frank is a narrative filmmaker also. But we're always trying to capture with performance, always.
 
 [00:32:20] Adam:  
 Yeah.

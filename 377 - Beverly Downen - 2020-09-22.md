@@ -323,7 +323,7 @@ You just yeah my husband always seems to make it work out in any kind of space. 
 And that's practice too. Like every time we do that, is thinking about how does that then scale up for a convention, and it's all about getting the shots in.
 
 [00:27:30] Adam:  
-How are you finding other cosplayers dealing with the same thing, the same lack of cons? Is there a potential where we all finally lose our minds and are like, " That's it, November 15, everyone's meeting online in costume."
+How are you finding other cosplayers dealing with the same thing, the same lack of cons? Is there a potential where we all finally lose our minds and are like, "That's it, November 15, everyone's meeting online in costume."
 
 [00:27:44] Beverly:  
 Yeah, pretty much. It's been interesting, and I spend so much time in my SheProp group, kind of like noodling around in there and trying to create places where people can talk about what they're working on, or inspiring people to share work in progress pictures or whatnot I think that going back to like the virtual content that that is happening more like more and more is happening. The virtual contests that are popping up all over the place has actually created a great outlet for a lot of these cosplayers who they want to have a deadline. They want to have something to work towards. Like the TwitchCon contest is the deadline's coming up, and someone posted it in the group the other day, and someone was like, " Oh, I think I can probably do that. I'm insane, but I kind of want to do that." So, I mean, I think that's crazy, but that's right up her alley. So, I think that those kinds of ti- smaller events that can give someone something to work towards has been something that has been injecting a little bit more normal into cosplayers' worlds because we certainly won't be seeing each other in costume in person anytime soon. Yeah,
@@ -380,7 +380,7 @@ Right.
 But there is a way in which that you can tell someone, " Oh, I did this brocade using a Cricut and these type of foils," but then watching the five or eight steps that they develop to do that, even if they're crude and you know they could be improved, it still gives you that jumping-off point to go try it yourself. And that's what's so generous about it, isn't it?
 
 [00:32:40] Beverly:  
-Yeah, absolutely, and that's what's exciting about it too. I have people that contact me about tutorials that I don't. I think I would rewrite at this point because I've learned new things, but they've contacted me to say, " Hey, I used your tutorial for this thing, and I just want to let you know, um." That this is what I did, and they'll show, send me a picture. Like, oh my gosh, that is the best! And that is, if I never make another tutorial again, like that right there is what I was trying to do.
+Yeah, absolutely, and that's what's exciting about it too. I have people that contact me about tutorials that I don't. I think I would rewrite at this point because I've learned new things, but they've contacted me to say, "Hey, I used your tutorial for this thing, and I just want to let you know, um, that this is what I did," and they'll show, send me a picture. Like, oh my gosh, that is the best! And that is, if I never make another tutorial again, like that right there is what I was trying to do.
 
 [00:33:07] Adam:  
 I totally have that experience where they use a tutorial and then they show me something that I don't know how to build, and I'm like,

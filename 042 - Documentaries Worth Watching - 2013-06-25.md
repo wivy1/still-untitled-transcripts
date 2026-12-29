@@ -1139,7 +1139,7 @@ Like, it is
 I'm a huge font. I'm a font nerd.
 
 [00:24:44] Will:  
-I'm going to go ahead and tell you. You can watch. You watch. You should watch the first like. Two thirds,
+I'm going to go ahead and tell you. You can watch. You watch. You should watch the first, like, two thirds,
 
 [00:24:48] Adam:  
 Yeah,

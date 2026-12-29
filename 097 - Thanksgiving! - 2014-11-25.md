@@ -830,7 +830,7 @@ Yeah. On the tour.
 Yeah. Like you're sitting there at the table, one of the big tables with the crew, and everybody just gets up and leaves all at the same time.
 
 [00:18:35] Adam:  
-Shit! Finish up. And then at 9:30, Jamie goes. All right, it's 9:30. I'm gonna go home. We were laughing hysterically. We couldn't believe it. It was literally like get the fuck out.
+Shit! Finish up. And then at 9:30, Jamie goes, "All right, it’s 9:30. I’m gonna go home." We were laughing hysterically. We couldn't believe it. It was literally like get the fuck out.
 
 [00:18:47] Will:  
 I mean, just to be clear, haven't you wanted to do that before though?

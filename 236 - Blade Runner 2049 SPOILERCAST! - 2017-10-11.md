@@ -605,10 +605,7 @@ I don't know that they made the second part, but we'll talk about that in a litt
 For a world that for a movie that had so much world building, as much as the first movie, it still ended up being a story about a person.
 
 [00:17:58] Will:  
-That's true,
-
-[00:17:58] Will:  
-Yeah. And it wasn't to save the world, although maybe it was. I don't know. We'll see.
+That's true. Yeah. And it wasn't to save the world, although maybe it was. I don't know. We'll see.
 
 [00:18:02] Adam:  
 I mean, yeah. Look, I've now seen it three times. My ultimate, my first take upon seeing it three times is, oh my god, see it in Dolby, not an IMAX, if you have a choice. Did

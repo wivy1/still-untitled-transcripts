@@ -647,7 +647,7 @@ But not just creatures, but characters, and these are people you haven't met the
 Because I see the trailer, and Michael Shannon is in it and I just see Michael Shannon from Boardwalk Empire.
 
 [00:15:45] Adam:  
-Nope, even Michael Shannon is a very different character than you imagine he is going to be. There's obviously you understand he's a villain, but I also saw downsizing.
+Nope, even Michael Shannon is a very different character than you imagine he is going to be. There's obviously you understand he's a villain, but I also saw Downsizing.
 
 [00:15:56] Will:  
 Oh, the Matt Damon.
@@ -662,7 +662,7 @@ Let me tell you about
 A smaller zoo.
 
 [00:16:01] Adam:  
-Let me tell you about downsizing. Everything you've seen in the trailer is the first 20 minutes of the movie.
+Let me tell you about Downsizing. Everything you've seen in the trailer is the first 20 minutes of the movie.
 
 [00:16:06] Will:  
 Oh, I love that.

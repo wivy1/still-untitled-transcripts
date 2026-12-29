@@ -110,7 +110,7 @@ Because holy hell, literally, it's hot as balls in San Francisco. My deck thermo
 What you almost hit the peak, the record, 106.
 
 [00:03:08] Adam:  
-It was absolutely. I'm not saying that my beautiful restoration hardware brass thermometer is super accurate. It's probably plus or minus four or five degrees, but and the heat hasn't broken. It's Tuesday, and it is still like really unpleasantly hot in this shop.
+It was absolutely. I'm not saying that my beautiful Restoration Hardware brass thermometer is super accurate. It's probably plus or minus four or five degrees, but and the heat hasn't broken. It's Tuesday, and it is still like really unpleasantly hot in this shop.
 
 [00:03:25] Ryan Kiser:  
 It's hot,

@@ -722,7 +722,7 @@ Depends what material you're going into, right?
 Yeah.
 
 [00:18:58] Adam:  
-So you were a really good sport about it, but I was glad that you weren't there to witness me.
+So you were a really good sport about it, but I was glad that you weren't there to witness me...
 
 [00:19:03] Norm:  
 Yeah.
@@ -731,7 +731,7 @@ Yeah.
 Oh boy.
 
 [00:19:03] Adam:  
-Problem solving, because that stress really matters, right? Like I take that on because I'm an empathetic human, and it's it makes it more.
+...problem solving, because that stress really matters, right? Like I take that on because I'm an empathetic human, and it's it makes it more.
 
 [00:19:11] Norm:  
 But I'm just glad that Joey had a camera there.

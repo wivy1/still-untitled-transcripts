@@ -209,7 +209,7 @@ Yeah, yeah, it’s totally true.
 If you’re lucky enough to have the time, because some people are there working 12, 14 hours, or they're not staying in the city. But if you're lucky enough to be in the city, we had a good time because sure, Joey, and I walked through New York Saturday night.
 
 [00:10:24] Adam:  
-Saturday at the end of the at the end of my requirements, I was walking over to the Hammerstein Ballroom, and I was at the talent exit there on 34th Street. And by the way, a big tip of the hat to the crew that runs New York Comic Con. They run it like a Swiss watch. I found everyone that we dealt with there to be incredibly professional and amazing. We got to where we needed to go in plenty of time. It was There was no stress put upon us by anything to do with the con itself. All the stress we endured was self generated.
+Saturday at the end of my requirements, I was walking over to the Hammerstein Ballroom, and I was at the talent exit there on 34th Street. And by the way, a big tip of the hat to the crew that runs New York Comic Con. They run it like a Swiss watch. I found everyone that we dealt with there to be incredibly professional and amazing. We got to where we needed to go in plenty of time. There was no stress put upon us by anything to do with the con itself. All the stress we endured was self generated.
 
 [00:10:24] Unknown speaker (Adam or Norm):  
 Yeah,

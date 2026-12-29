@@ -134,10 +134,10 @@ And we have it's a trickle down effect because we feel lazy around you, and when
 And then we also played around with Peter Jackson. We had many adventures with him, separate from and connected to the adventures we had with Richard.
 
 [00:02:50] Will:  
-Some of the stuff is going to show up on tested.
+Some of the stuff is going to show up on Tested.
 
 [00:02:52] Adam:  
-Some of the stuff is going to show up on tested over the next few months.
+Some of the stuff is going to show up on Tested over the next few months.
 
 [00:02:54] Norm:  
 Yep.

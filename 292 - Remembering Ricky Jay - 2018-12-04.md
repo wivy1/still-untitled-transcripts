@@ -764,7 +764,7 @@ Because it's absurd. Because you can't, no one watching this could relate to the
 Spending $3 million, $5 million, $10 million, Yes.
 
 [00:25:03] Norm:  
-And the people hawking and the artists who think their work is worth that much, I mean, there's this one plot point I'll talk about in which one of the auctioneers talks, or one of the Sotheby's people says that around Central Park there's high rises, and in these apartment buildings they know for sure that on certain floors there are multiple floors with exact same piece of artwork, like a limited run on the exact same wall$5 million, $10 million each on each floor, because that's what these people barter in. Like, it's what my neighbor has three stories below me because I am in a $50 million apartment building. Well, I got to have that same vase or the same painting.
+And the people hawking and the artists who think their work is worth that much, I mean, there's this one plot point I'll talk about in which one of the auctioneers talks, or one of the Sotheby's people says that around Central Park there's high rises, and in these apartment buildings they know for sure that on certain floors there are multiple floors with exact same piece of artwork, like a limited run on the exact same wall, $5 million, $10 million each on each floor, because that's what these people barter in. Like, it's what my neighbor has three stories below me because I am in a $50 million apartment building. Well, I got to have that same vase or the same painting.
 
 [00:25:41] Adam:  
 Seriously,

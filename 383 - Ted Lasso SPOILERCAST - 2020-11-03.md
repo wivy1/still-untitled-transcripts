@@ -80,7 +80,7 @@ And I'm also, after the fact, now glad that they did not kind of give that away,
 I want to get into that when we get to the spoiler aspect because of how many ways it subverts dominant narrative paradigms. But Norm, you didn't binge it like I did; you savored.
 
 [00:04:28] Norm:  
-Yeah, yeah. One of the things that someone recommended, and I think they tweeted, like, " Yeah, I only have two episodes of Ted Lasso left, and I'm I'm I'm going to be afraid when it's all over." That made me want to watch only one episode a night, and so we just did one episode a night for a week and a half, and it was
+Yeah, yeah. One of the things that someone recommended, and I think they tweeted, like, "Yeah, I only have two episodes of Ted Lasso left, and I'm I'm I'm going to be afraid when it's all over." That made me want to watch only one episode a night, and so we just did one episode a night for a week and a half, and it was
 
 [00:04:44] Joey, possibly Norm:  
 Just a

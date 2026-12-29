@@ -101,7 +101,7 @@ And now it turns out that when you're growing tissue, you can, very different th
 It's fascinating.
 
 [00:03:48] Adam:  
-Yeah, it was Cady Coleman at one point told me that while she was up there, one of the things she had to do was they had this fluid fluid dynamics experiment and. The job was to take it and hold it up in front of a video camera and twist it and turn it and go through these steps. She's just up there quietly doing this. Later on, months later, when she gets back, she finds out that this was like a shattering experience for all these fluid dynamicists on Earth who were glued to their screens watching this happen, going, " Whoa, whoa!" Like minds being blown by this new information they're learning. Meanwhile, she's like, "
+Yeah, it was Cady Coleman at one point told me that while she was up there, one of the things she had to do was they had this fluid dynamics experiment, and the job was to take it and hold it up in front of a video camera and twist it and turn it and go through these steps. She's just up there quietly doing this. Later on, months later, when she gets back, she finds out that this was like a shattering experience for all these fluid dynamicists on Earth who were glued to their screens watching this happen, going, " Whoa, whoa!" Like minds being blown by this new information they're learning. Meanwhile, she's like, "
 
 [00:04:27] Will:  
 So, I like, how much of it? I have to imagine a lot of it is that them just like sitting there with a list of here's the list of things you have to do in the order you have to do them, and then like it completely revolutionizes some field back on Earth, and they never know the impact.

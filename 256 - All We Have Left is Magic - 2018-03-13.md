@@ -824,7 +824,7 @@ Serialized,
 Serialized Yeah. the week, the wait,
 
 [00:22:46] Will:  
-Right? Well, you need to think about it, right? Like if you think about if they had dropped 23 episodes of Lost at one time, you wouldn't have had that week. To digest and think about and run through all the potential outcomes.
+Right? Well, you need to think about it, right? Like if you think about if they had dropped 23 episodes of Lost at one time, you wouldn't have had that week to digest and think about and run through all the potential outcomes.
 
 [00:22:58] Adam:  
 You’ve talked about this. Yeah, you have held to watching shows like that one night, one in.

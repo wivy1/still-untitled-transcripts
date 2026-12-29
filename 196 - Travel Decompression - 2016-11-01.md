@@ -695,7 +695,7 @@ and this would be my goal here is, and again, I'll say this in person. I said it
 Yeah,
 
 [00:24:08] Adam:  
-I want to announce like I'm gonna go to this con as Totoro I'm gonna. Go to San Silicon Valley Comic Con. I'm going to bring a big costume that'll be a reveal, like it always is. But I'm also going to bring Totoro because, shit, he's easy to travel and he's so much fun to wear.
+I want to announce like I'm gonna go to this con as Totoro. I'm gonna go to San Silicon Valley Comic Con. I'm going to bring a big costume that'll be a reveal, like it always is. But I'm also going to bring Totoro because, shit, he's easy to travel and he's so much fun to wear.
 
 [00:24:26] Joey Fameli:  
 Yeah, it was just a great thing to watch. Just people running up, hugging, and just conventions are great when it was really good energy out.

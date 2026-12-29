@@ -338,7 +338,7 @@ Yeah. Let me make it. There's a wonderful model makers catalog called Micro-Mark
 Well. I mean, they're very transactional. Like it's intentionally that way because they want you to find something, and their goal is to get you to click buy on something in as few clicks as possible and as less time because the more you click buy, the more money they make.
 
 [00:17:45] Adam:  
-Exactly. And I get that. And it's just I don't mean to say. I'm not lamenting the good old days.
+Exactly. And I get that. And it's just - I don't mean to say - I'm not lamenting the good old days.
 
 [00:17:54] Will:  
 Well, you kind of are.
@@ -347,7 +347,7 @@ Well, you kind of are.
 I guess I am, but I'm lamenting good old days that for me never existed with Radio Shack.
 
 [00:18:00] Norm:  
-But I think that going back to can could Radio Shack have sustained itself? Could it have survived as a nationwide chain? I don't think that's possible.
+But I think that going back to - could Radio Shack have sustained itself? Could it have survived as a nationwide chain? I don't think that's possible.
 
 [00:18:07] Adam:  
 I think you might be right.

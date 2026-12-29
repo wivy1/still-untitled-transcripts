@@ -668,7 +668,7 @@ Is that you level up. Like getting other people's feedback on the stuff that you
 Yeah,
 
 [00:22:01] Will:  
-Almost always is a positive. Even if you'd end up not agreeing with them, it means you think about it more and think about it in a different way. So that communication is at least for me. Unbelievably valuable.
+Almost always is a positive. Even if you'd end up not agreeing with them, it means you think about it more and think about it in a different way. So that communication is, at least for me, unbelievably valuable.
 
 [00:22:12] Adam:  
 Absolutely. When I first got so after I worked for Jamie, I worked for Zoob, the toy company, ball and socket jointed building toy, for about a year plus

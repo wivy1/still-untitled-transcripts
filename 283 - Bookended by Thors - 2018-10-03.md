@@ -1259,7 +1259,7 @@ I two makes. I love them both, and this is the finest of hair splitting because 
 Yeah.
 
 [00:33:15] Adam:  
-Get shorty. And Guardians too, absolutely. If it's on, I'm just watching it all the way.
+Get Shorty. And Guardians too, absolutely. If it's on, I'm just watching it all the way.
 
 [00:33:51] Norm:  
 Interesting.

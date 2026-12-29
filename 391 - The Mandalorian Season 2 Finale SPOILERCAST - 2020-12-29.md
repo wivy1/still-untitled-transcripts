@@ -785,7 +785,7 @@ Wait, before we go into this, I just want to quickly jump back. I think what hap
 Yeah.
 
 [00:38:07] Joey:  
-You have these episodes that have these characters. I mean, even Boba Fett. I'm glad he wasn't a main character. He was kind of a supporting character. That makes sense. They want to save a lot of his personality development for this next show, including Ahsoka and the rest. But I think that was a that was an odd thing at the time that I felt that I'm now understanding. Like, right, they're getting ready for a ton of shows.
+You have these episodes that have these characters. I mean, even Boba Fett. I'm glad he wasn't a main character. He was kind of a supporting character. That makes sense. They want to save a lot of his personality development for this next show, including Ahsoka and the rest. But I think that was an odd thing at the time that I felt that I'm now understanding. Like, right, they're getting ready for a ton of shows.
 
 [00:38:30] Norm:  
 With these, a question though: Do you think because of the success of Mandalorian, I think just from a from an acknowledgement of the fans part of it, like Grogu's got to come back at some point, right? I don't think Grogu and Mando. That's the heart of the show. I think they're going to find a way somehow to reunite them. Maybe it's a time jump. Who knows, right? But is a Mandalorian the show their flagship show? Is that going to be the anchor for which all these shows kind of revolve around? And maybe that's a creative thing. Maybe like

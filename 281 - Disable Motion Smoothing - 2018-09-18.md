@@ -605,7 +605,7 @@ Always changes.
 And so it shouldn't be expected that because you can stream it, that now the whole film library will be available on streaming or available in its original format. In that tweet this week of
 
 [00:21:52] Will:  
-Brian Tallerico from ebert. Com and a bunch of other places
+Brian Tallerico from ebert.com and a bunch of other places
 
 [00:21:56] Adam:  
 Showing a Die Hard,

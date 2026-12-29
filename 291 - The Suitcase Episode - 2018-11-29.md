@@ -851,7 +851,7 @@ It's not glamorous.
 No, it's so so not glamorous. But at a certain point in this romantic entanglement with the person that Keri Russell's character is running, she becomes emotionally moved, and she's able in the love scene with the person to show you that she's moved past the point. So she's showing you she's able to show you this puppet show and then pull the curtains a little bit so you can see her real personality in the middle
 
 [00:25:01] Will:  
-Of this. There's the performance for the character that she plays. There's the performance for the person that she's playing, and then there's the performance for us watching at home. It's and it's it is a tour de force. I assume this show has won a bunch of awards. I don't know. Okay, good. That makes me feel better.
+Of this. There's the performance for the character that she plays. There's the performance for the person that she's playing, and then there's the performance for us watching at home. And it is a tour de force. I assume this show has won a bunch of awards. I don't know. Okay, good. That makes me feel better.
 
 [00:25:17] Norm:  
 It stuck the landing from what I've read. So that was I was waiting for it to.
