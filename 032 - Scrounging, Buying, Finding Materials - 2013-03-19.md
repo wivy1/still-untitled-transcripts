@@ -98,7 +98,7 @@ So yeah, so where to get stuff? So obviously, the first place that we all got sh
 Yeah.
 
 [00:01:38] Adam:  
-I mean, dumpster diving is, and each city has its own specific thing. Like New York is the greatest dumpster diving city in the world
+I mean, dumpster diving is, and each city has its own specific thing. Like New York is the greatest dumpster diving city in the world.
 
 [00:01:46] Will:  
 Well, because they just put the trash out on the side of the street in bags, and you could just go dig through it.

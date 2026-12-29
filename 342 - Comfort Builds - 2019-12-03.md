@@ -797,7 +797,7 @@ And there was like the whole house of friends was cooking and prepping, and ther
 Yeah, yeah, same here. Lots of traditional foods: turkey, pie, scalloped potatoes, the green beans, all that jazz.
 
 [00:26:36] Adam:  
-Nice, Julia. She did a lot of prep cooking in the in a couple days before. So on the day of, we had a Friendsgiving, and it was very low key and delightful. I made mashed potatoes. I tried a new wrinkle on the mashed potatoes, which was to three-quarter roast them before boiling them and mashing them.
+Nice. Julia, she did a lot of prep cooking in the in a couple days before. So on the day of, we had a Friendsgiving, and it was very low key and delightful. I made mashed potatoes. I tried a new wrinkle on the mashed potatoes, which was to three-quarter roast them before boiling them and mashing them.
 
 [00:26:56] Jen Schachter:  
 Skin on or no skin?

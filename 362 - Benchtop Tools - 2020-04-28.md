@@ -515,7 +515,7 @@ Chuck.
 Everybody in it is really terrific.
 
 [00:25:13] Norm:  
-I have a question for you guys because a lot of the appeal the show is obviously this like the perspective of the host, which is not from the original story, the Michael Crichton book and the original films. This is you know from the host perspective, what it feels like to be subjugated in this game world, which is a western and also different worlds. The third season, without going too much in the plot, is a departure from the Western theme.
+I have a question for you guys because a lot of the appeal of the show is obviously this like the perspective of the host, which is not from the original story, the Michael Crichton book and the original films. This is you know from the host perspective, what it feels like to be subjugated in this game world, which is a western and also different worlds. The third season, without going too much in the plot, is a departure from the Western theme.
 
 [00:25:41] Adam:  
 The second season, the third season,

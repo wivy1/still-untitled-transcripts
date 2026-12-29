@@ -143,7 +143,7 @@ Well, what we did was we had a friend who travels a lot, and she uses a travel a
 Wow, that's awesome!
 
 [00:05:39] Adam:  
-And it made it much like. So the travel agent we worked with charged us a really reasonable fee as a couple to just make all these arrangements for us. And she's been doing this for a long time. So we said, here's the kind of hotels we like. Here's the amount of money we'd like to spend across the trip on hotels. Here's the amount we'd like to spend on food. Here's the places we'd like to see. So. In Seville, for instance, we spent an entire day with a birdwatching guide on a national park on the west coast of Spain, birdwatching.
+And it made it much like. So the travel agent we worked with charged us a really reasonable fee as a couple to just make all these arrangements for us. And she's been doing this for a long time. So we said, here's the kind of hotels we like. Here's the amount of money we'd like to spend across the trip on hotels. Here's the amount we'd like to spend on food. Here's the places we'd like to see. So in Seville, for instance, we spent an entire day with a birdwatching guide on a national park on the west coast of Spain, birdwatching.
 
 [00:06:16] Will:  
 That's amazing.

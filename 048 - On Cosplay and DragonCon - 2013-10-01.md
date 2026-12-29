@@ -158,7 +158,7 @@ As far as I can see, there were five or six sellers right now. I think this is w
 or some unscrupulous... Unscrupulous warehouse owner.
 
 [00:04:58] Adam:  
-I hope not. I hope that's not the case. I hope I, I, I really would be sad if I was helping someone screw somebody else out of some dough.
+I hope not. I hope that's not the case. I hope I really would be sad if I was helping someone screw somebody else out of some dough.
 
 [00:05:08] Norm:  
 But they're very good kits.
@@ -365,7 +365,7 @@ But what are your go to songs?
 For obvious reasons. I'll tell you the
 
 [00:10:37] Norm:  
-Not not to put you on the spot, but you mentioned it.
+Not to put you on the spot, but you mentioned it.
 
 [00:10:39] Adam:  
 No, I didn't think anyone would ask. That's so funny. I could nail " Round Here" by the Counting Crows.

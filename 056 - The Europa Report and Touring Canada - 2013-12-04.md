@@ -104,7 +104,7 @@ Yeah. My mom. My mom reminded me after reading that that my dad actually drove a
 And you've been going to thrift stores. There've been flea markets. Some places have been more fruitful than others. Since we've seen you last, have there been places that really surprised you, or things that you've seen that you didn't really expect to see on the road that you really enjoyed?
 
 [00:05:06] Adam:  
-Well, since you've seen me last, Thanksgiving happened, and Thanksgiving. Since there was some travel both before and after by plane, we went into Canada for most of the Thanksgiving week, and in Canada it was freezing, freezing cold. And with Thanksgiving and the hotel stuff that we're doing, I didn't get out very much. So now we just came back last night on the plane from Regina to Minneapolis. Though our flight was delayed a little bit, I woke up nice and early this morning, so I've actually been able to get some time out today. I went and bought some books for Christmas presents.
+Well, since you've seen me last, Thanksgiving happened, and Thanksgiving, since there was some travel both before and after by plane, we went into Canada for most of the Thanksgiving week, and in Canada it was freezing, freezing cold. And with Thanksgiving and the hotel stuff that we're doing, I didn't get out very much. So now we just came back last night on the plane from Regina to Minneapolis. Though our flight was delayed a little bit, I woke up nice and early this morning, so I've actually been able to get some time out today. I went and bought some books for Christmas presents.
 
 [00:05:43] Will:  
 Oh, that's great. What
