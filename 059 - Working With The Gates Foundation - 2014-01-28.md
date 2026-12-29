@@ -182,7 +182,7 @@ the makers of mosquito nets and
 cures of malaria, and I mean, really, it is that they have given away, they've put more money into helping people than any other foundation in history,
 
 [00:02:41] Will:  
-And I love the approach that they take because they've taken a really data driven approach and said how many people can we help per dollar spent, and that's what they're like that that seems to be a large, and it's not ephemeral help.
+And I love the approach that they take because they've taken a really data driven approach and said, "How many people can we help per dollar spent?" And that's what they're like that that seems to be a large, and it's not ephemeral help.
 
 [00:02:54] Adam:  
 No, it's not ephemeral help, and it's really basically that you know Bill Gates, the richest man in the world, has taken -

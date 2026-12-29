@@ -998,13 +998,13 @@ Yeah.
 The train is just such a hard hit every single time.
 
 [00:24:42] Norm:  
-Well, they what they did was they did a good job keeping you confused as to what was ground and what was wall, and in the same way that he was confused, he's basically shrouded
+Well, they what they did was they did a good job keeping you confused as to what was ground and what was wall, and in the same way that he was confused, he's basically shrouded -
 
 [00:24:52] Will:  
 Yeah, you’re right.
 
 [00:24:53] Norm:  
-In illusion. And so for someone who doesn't have his Peter Tingle for most of the film can't navigate.
+In illusion. And so for someone who doesn't have his Peter Tingle for most of the film can't navigate -
 
 [00:24:59] Will:  
 Please don’t say that.

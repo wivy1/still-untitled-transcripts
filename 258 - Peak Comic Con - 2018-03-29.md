@@ -509,7 +509,7 @@ I think so. Yeah, and everyone it was like a set from Star Trek, and everyone's 
 You're like nerds. These are my people. Yeah,
 
 [00:12:33] Adam:  
-And it was the first time I was able to purchase one of the. What are these? The badges that did that that was next generation those first electronic badges that came out, but you couldn't get them at the toy store. You could get them at the con.
+And it was the first time I was able to purchase one of these, the badges that did that that was next generation those first electronic badges that came out, but you couldn't get them at the toy store. You could get them at the con.
 
 [00:12:45] Norm:  
 Well, one

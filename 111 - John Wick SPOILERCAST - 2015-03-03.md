@@ -698,7 +698,7 @@ That's not to say that I didn't think it can be improved. We can gush. I will sa
 That's my biggest problem.
 
 [00:14:43] Will:  
-There was the.
+There was the captioning.
 
 [00:14:44] Adam:  
 So, it was terrible.

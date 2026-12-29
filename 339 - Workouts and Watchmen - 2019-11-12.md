@@ -1337,7 +1337,7 @@ I still don't mind it up there. But you're right. You're right.
 When you're going for the view,
 
 [00:36:51] Adam:  
-You can see the city. It is one of the more remarkable views of any city ever, except for the view of Cape Town from Table Mountain. I and the two feel not dissimilar, although Table Mountain's a bit more majestic.
+You can see the city. It is one of the more remarkable views of any city ever, except for the view of Cape Town from Table Mountain. And the two feel not dissimilar, although Table Mountain's a bit more majestic.
 
 [00:37:05] Will:  
 The first time I was in Hawaii, I was there. I was like, oh, it's a cloudy, it's an overcast day. Let's go to the top of the volcano today and see what it's like up there. So we drove three hours up to the side of the volcano and got to the top, and I was like, oh, right, this is why this is a bad time to do this. It's 40 degrees, and this is what the inside of a cloud feels like.

@@ -1379,7 +1379,7 @@ They are. If you really like stores like Paxton Gate, I recommend the site Atlas
 Ah, yeah,
 
 [00:27:24] Adam:  
-Which will list weird stores in as many cities as there are weird stores in. So it's worth checking your city because the places Atlas I've often used that as a guide. Like when I'm on tour, Atlas Obscura, I'm checking them, and of course I'm going to a lot of towns too small for them to have a thing in. But when they've got one, I go there.
+Which will list weird stores in as many cities as there are weird stores in. So it's worth checking your city because the places Atlas... I've often used that as a guide. Like when I'm on tour, Atlas Obscura, I'm checking them, and of course I'm going to a lot of towns too small for them to have a thing in. But when they've got one, I go there.
 
 [00:27:43] Will:  
 One of the oh, go ahead, Norm.

@@ -263,7 +263,7 @@ You should watch the talking room if you never saw it. It's really good.
 Is, is one of my favorites, and Tom had a retrospective of his boom boxes going back 15 years at the Contemporary Museum Austin, and then there was also talks given at the Sculpture Garden in Austin, where that has a few of Tom [unclear: Pete] Tom's pieces.
 
 [00:07:36] Will:  
-So I'm not familiar with the boom boxes. We talked about his Le Corbusier stuff and all that, but
+So I'm not familiar with the boom boxes. We've talked about his Le Corbusier stuff and all that, but
 
 [00:07:41] Adam:  
 So he has been making custom boom boxes for over for 15 years,
@@ -272,7 +272,7 @@ So he has been making custom boom boxes for over for 15 years,
 Like parting out old boom boxes and then putting them in new cases or?
 
 [00:07:48] Adam:  
-No, this is literally taking speakers. And a driver of some kind, and a mini amp, and putting them into different form factors. There's a boombox built into a cinder block.
+No, this is literally taking speakers and a driver of some kind, and a mini amp, and putting them into different form factors. There's a boombox built into a cinder block.
 
 [00:08:00] Will:  
 Oh wow!
