@@ -1025,7 +1025,7 @@ Yeah. So and the thing. So I went back and watched Fallout a few weeks ago again
 Chris McQuarrie wrote script for Usual Suspects.
 
 [00:31:07] Will:  
-Oh, that's right. Okay, and I wanted to see the through line, and like it's there's very much the things that came later with Mission Impossible, with Fallout, and Rogue Nation, but in a more constrained way with Reacher. It was really fun.
+Oh, that's right. Okay, and I wanted to see the through line, and like it's... there's very much the things that came later with Mission Impossible, with Fallout, and Rogue Nation, but in a more constrained way with Reacher. It was really fun.
 
 [00:31:25] Adam:  
 The fights, and again, the fight choreography in Reacher. I've never looked up who the fight choreographer was, but it's some of the best fight choreography in recent movies. In in terms of its clarity, there's a later fight in Reacher where he's fighting with a bunch of idiots in a house, and he doesn't do incredibly well. The close confines mean he gets hit a few times,

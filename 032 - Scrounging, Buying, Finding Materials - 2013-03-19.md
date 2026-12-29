@@ -719,7 +719,7 @@ I still do this. I still do this on an almost, let's say, a monthly basis. I'll 
 Yeah.
 
 [00:20:43] Adam:  
-You'll find, you know, if you're a maker, you're on. Sometimes you're looking for a specific switch, like a double-pole, double-throw, three-position toggle switch. But sometimes you're just looking for, "I need a chrome ring about eight inches in diameter," and I can't tell you how many times when I was young I'd go into a store and they go, "We don't have those." Like really? You know this quickly that you don't have a chrome ring?
+You'll find, you know, if you're a maker, sometimes you're looking for a specific switch, like a double-pole, double-throw, three-position toggle switch. But sometimes you're just looking for, "I need a chrome ring about eight inches in diameter," and I can't tell you how many times when I was young I'd go into a store and they go, "We don't have those." Like really? You know this quickly that you don't have a chrome ring?
 
 [00:21:03] Will:  
 There's 30,000 things in here.

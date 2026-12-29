@@ -1166,7 +1166,7 @@ Yeah,
 To the point that they had like stippled and you know it looked like newsprint in some cases. It was unbelievable, and they pulled each of the individual character designs into that. So
 
 [00:26:32] Adam:  
-They also were playing around with. What felt like there were times I thought I was watching a 3D movie without glasses.
+They also were playing around with what felt like... There were times I thought I was watching a 3D movie without glasses.
 
 [00:26:40] Will:  
 Yes, especially that final fight.

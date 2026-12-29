@@ -800,10 +800,10 @@ It's really good.
 I watched Black Panther three times this week.
 
 [00:25:30] Will:  
-A lot of plane travel.
+A lot of plane travel?
 
 [00:25:31] Adam:  
-I was yeah, I was in I was on United going to Florida and back, and so I watched it twice on the way there and once on the way back. Can I tell you that movie gets better every single time you watch it? I cry every time, and man. I can't figure out who's the villain anymore. I agree entirely with Killmonger, except that he's a monster.
+I was, yeah. I was on United going to Florida and back, and so I watched it twice on the way there and once on the way back. Can I tell you that movie gets better every single time you watch it? I cry every time, and man, I can't figure out who's the villain anymore. I agree entirely with Killmonger, except that he's a monster.
 
 [00:25:50] Will:  
 Yeah, except for the you know yeah, other than the murder, mass murder problem.

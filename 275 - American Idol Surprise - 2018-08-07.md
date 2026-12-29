@@ -614,7 +614,7 @@ Yeah.
 And I slightly preferred her, but he won because teenage girls.
 
 [00:16:35] Will:  
-Well, so the thing about American Idol back then I don't think American Idol's even on anymore. But the thing about American Idol back then
+Well, so the thing about American Idol back then... I don't think American Idol's even on anymore. But the thing about American Idol back then...
 
 [00:16:41] Adam:  
 It just came back.

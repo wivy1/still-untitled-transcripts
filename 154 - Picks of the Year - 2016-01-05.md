@@ -719,7 +719,7 @@ Speaking of delivering on the premise, the movie that does actually way more tha
 Oh, I can't.
 
 [00:19:16] Adam:  
-I went to The Big Short. So this is here's the pitch. It's a semi comedy about the financial disaster of 2007, 2008. It gives you a. Here's the thing. In order for you to get what's going on in this movie, you it is required that you understand the financial instruments of credit, default swaps, and all of that. And in order to get through this exposition, they have famous people show up randomly in the middle of the film. Like now, to explain what a credit default swap is, here's Margot Robbie in a bathtub. Here's Anthony Bourdain cooking some meat while he tells you about how this works.
+I went to The Big Short. So this is - here's the pitch. It's a semi comedy about the financial disaster of 2007, 2008. It gives you a - here's the thing. In order for you to get what's going on in this movie, you it is required that you understand the financial instruments of credit default swaps and all of that. And in order to get through this exposition, they have famous people show up randomly in the middle of the film. Like now, to explain what a credit default swap is, here's Margot Robbie in a bathtub. Here's Anthony Bourdain cooking some meat while he tells you about how this works.
 
 [00:20:02] Will:  
 Oh, that's great!
