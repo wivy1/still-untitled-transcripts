@@ -8,7 +8,7 @@ Episode URL: https://www.youtube.com/watch?v=Tct9rk_TnzQ
 I like the segue will be more notable to people watching the video than listening.
 
 [00:00:04] Will:  
-That was a you went must have gone to segue school or something. Welcome to Still Untitled, the Adam Savage Project. I'm Will.
+That was a - you must have gone to segue school or something. Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 
 [00:00:13] Adam:  
 I'm Adam.
