@@ -311,7 +311,7 @@ And everyone that's hunting her is taking the movie and the plot too seriously, 
 Oh, there's one person in the hunters that is self-aware anyway.
 
 [00:06:34] Adam:  
-Well, speaking of that, I actually watched. I watched several episodes of the new Netflix series, The Movies That Made Us.
+Well, speaking of that, I actually watched several episodes of the new Netflix series, The Movies That Made Us.
 
 [00:06:41] Norm:  
 Oh, oh, okay. So this is what is it? Six episodes. It's a spinoff off of The Toys That Made Us. Again, the nostalgia is very big.
@@ -413,7 +413,7 @@ Oh, they had the footage.
 Oh yeah, and they have him doing. It's just like you never see that, right? You hear Stuart Townsend spent a week playing Aragorn, but you're never going to see the footage. So you actually see some of this footage here. God,
 
 [00:09:35] Will:  
-You would never. We that we would not remember that movie if Patrick Swayze couldn't have danced.
+You would never - we would not remember that movie if Patrick Swayze couldn't have danced.
 
 [00:09:40] Adam:  
 No,
@@ -434,7 +434,7 @@ Ballet, and real dancing. But he blew out his knee playing football in high scho
 Was that Patrick Swayze's breakout?
 
 [00:10:15] Adam:  
-No, that's post Roadhouse. Isn't it?
+No, that's post Roadhouse, isn't it?
 
 [00:10:16] Will:  
 I couldn't remember if "Road House" was first or that was first.
@@ -632,7 +632,7 @@ It's a very Doctor Manhattan thing I just did.
 Yeah, it's. There's something lovely about having appointment television.
 
 [00:14:19] Adam:  
-Can I ask? Is the episode how many episodes of Watchmen do we have left?
+Can I ask? Is the episode - how many episodes of Watchmen do we have left?
 
 [00:14:23] Norm:  
 One.

@@ -461,7 +461,7 @@ It's like a three Michelin star.
 Norm, you want to go?
 
 [00:12:46] Adam:  
-Sitting in a theater and watching this show unfold. Plus, having watched the show, I saw it within the within its first week of opening at the Geffen, and then I saw it a few months later at the Geffen, and then I saw it off Broadway. And a show like this, Derek and Frank Oz directed it.
+Sitting in a theater and watching this show unfold. Plus, having watched the show, I saw it within its first week of opening at the Geffen, and then I saw it a few months later at the Geffen, and then I saw it off Broadway. And a show like this, Derek and Frank Oz directed it.
 
 [00:13:03] Will:  
 Oh, okay.

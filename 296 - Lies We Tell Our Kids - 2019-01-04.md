@@ -947,7 +947,7 @@ No, Albert Finney.
 Albert Finney. Oh my God.
 
 [00:29:11] Norm:  
-Yeah, and Albert and Agatha Christie said the only criticism she had of that adaptation was that his mustache was not as glorious as she has imagined being the best mustache in Europe. But Kenneth Branagh compensated for that with the most glorious mustache. I've seen on screen.
+Yeah, and Albert and Agatha Christie said the only criticism she had of that adaptation was that his mustache was not as glorious as she has imagined being the best mustache in Europe. But Kenneth Branagh compensated for that with the most glorious mustache I've seen on screen.
 
 [00:29:28] Will:  
 Pretty amazing! It's an amazing mustache.

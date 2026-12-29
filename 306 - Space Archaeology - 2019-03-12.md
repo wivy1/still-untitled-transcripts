@@ -677,7 +677,7 @@ It is all the footage as much footage as they filmed in the cockpit the two came
 Oh, wow.
 
 [00:37:01] Will:  
-Did you see it in IMAX
+Did you see it in IMAX?
 
 [00:37:03] Norm:  
 Yeah it's worth it

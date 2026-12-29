@@ -137,7 +137,7 @@ Right. Yeah.
 And there are few phrases that I could sink my teeth into deeper than that one because my whole life is based upon that principle and that understanding.
 
 [00:04:00] Norm:  
-Yeah, and you know they so eloquently said that it's what that means is just got to do the work, right? If you do the work, you find inspiration as you do it. You don't just sit around looking and thinking about things.
+Yeah, and you know they so eloquently said that what that means is just got to do the work, right? If you do the work, you find inspiration as you do it. You don't just sit around looking and thinking about things.
 
 [00:04:12] Adam:  
 And it also subverts this dominant idea that a creator comes up with an idea, and that's the hard part, and then they implement it, and that's somehow just the fait accompli. And it's famously exemplified by the idea that we have in the Western culture of Michelangelo going, well, I just took away all the parts of marble that didn't look like David, and then I created. And it's like, no, no, no, no, no, no. We actually have a sculpture of Michelangelo's mid-process, and we can see him changing the move the position of the head and the position of one of the arms. It is a organic process, and the reason we as creators and makers go Towards it is because we never end up where we think we're going to end up.
@@ -203,7 +203,7 @@ I beg to differ about that. There's no story there. I mean, there is the myth of
 Twice in a life. Yeah. Once. A twice in a lifetime chance.
 
 [00:08:24] Adam:  
-Look, I have an interesting theory about why he said one and done. Because I think that as a franchise rebooter, which JJ is par excellence, I mean. You know that first Star Trek is amazing. I think the second Star Trek film that he directed has issues, and I think that when he looked at that, I have this feeling in my head. We haven't spoken about it, but I have this feeling in my head that he was like, " There's not a lot of percentage in directing the second one because if the first one's good, everyone's going to be holding that up against your second one, and it's just it's a shit sandwich. There's nothing you can't get anything out of that. Let someone else have it, which makes all the sense in the world. And I, you know, I know Rian Johnson a little bit, and he's really ecstatic about Episode Eight.
+Look, I have an interesting theory about why he said one and done. Because I think that as a franchise rebooter, which JJ is par excellence, I mean. You know that first Star Trek is amazing. I think the second Star Trek film that he directed has issues, and I think that when he looked at that, I have this feeling in my head. We haven't spoken about it, but I have this feeling in my head that he was like, " There's not a lot of percentage in directing the second one because if the first one's good, everyone's going to be holding that up against your second one, and it's just it's a shit sandwich. There's nothing you can't get anything out of that. Let someone else have it," which makes all the sense in the world. And I, you know, I know Rian Johnson a little bit, and he's really ecstatic about Episode Eight.
 
 [00:09:14] Jeremy Williams:  
 Yeah,
@@ -245,7 +245,7 @@ Because we haven't talked about this yet. Last week,
 We got some insulting tweets about that.
 
 [00:10:30] Norm:  
-I don't know why was that the case. So we were hooked up with a fan of the site, Tommy Williamson, who runs website BrickNerd dot com, and. The Lego community - they're ravenous. They're like - they're obsessed. They're in the best way possible. And this guy Tommy came up to our office, to our shop, and we - he had one of the, I think, the dozen only Millennium Falcon UCS. This is the Lego set with 7,500 pieces, $800. People can buy it in the states at the end of the month. He got a review unit, and we helped him build it, and it was like a two-day,
+I don't know. Why was that the case? So we were hooked up with a fan of the site, Tommy Williamson, who runs website BrickNerd dot com, and. The Lego community - they're ravenous. They're like - they're obsessed. They're in the best way possible. And this guy Tommy came up to our office, to our shop, and we - he had one of the, I think, the dozen only Millennium Falcon UCS. This is the Lego set with 7,500 pieces, $800. People can buy it in the states at the end of the month. He got a review unit, and we helped him build it, and it was like a two-day,
 
 [00:11:08] Unknown speaker (Adam or Norm):  
 12 solid hours, 12 solid hours.

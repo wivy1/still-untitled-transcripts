@@ -1001,7 +1001,7 @@ Yeah,
 And as a result, like he was able to say, " Look, New Line, you're betting your entire business on this thing. Let's take the time and document it."
 
 [00:26:17] Adam:  
-It's great. I mean, I think it's a I would like to see more of that. And even again, I was saying before about the animators. It's really hard to film an animator while they're doing their work. It is incredibly intense, mentally intensive, backbreaking, exhausting work, and you don't want a camera crew going. So tell me what you're doing now. Right now, I'm doing a newspaper flying across the street. Leave me alone. Yeah,
+It's great. I mean, I think it's a I would like to see more of that. And even again, I was saying before about the animators. It's really hard to film an animator while they're doing their work. It is incredibly intense, mentally intensive, backbreaking, exhausting work, and you don't want a camera crew going, "So tell me what you're doing now." "Right now, I'm doing a newspaper flying across the street. Leave me alone." Yeah,
 
 [00:26:38] Norm:  
 Even the presence of a camera that you know is on.
@@ -1028,7 +1028,7 @@ Right, right, right. Yeah, no,
 And I mean that's it's like a really fast day. That's bonkers.
 
 [00:27:06] Adam:  
-But suffice to say. Laika, for your next movie, I'll watch all the behind the scenes footage you can throw at me.
+But suffice to say, Laika, for your next movie, I'll watch all the behind the scenes footage you can throw at me.
 
 [00:27:15] Norm:  
 Yeah,

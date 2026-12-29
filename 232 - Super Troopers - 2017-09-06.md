@@ -347,7 +347,7 @@ And it was the most beautiful. It like literally broke me for like the entire da
 Because they came in character. They came in character. They walked into the room, not just dressed and up as, but performing.
 
 [00:10:13] Ryan Kiser:  
-100%. I mean, movements, that whole hand thing, which I can't emulate. I don't want to offend anybody by trying to, but I mean, it was just, and so now every time I look at somebody that's in cosplay, I don't see oh, that's somebody dressed up. I see somebody having the time of their life for that day.
+100%. I mean, movements, that whole hand thing, which I can't emulate. I don't want to offend anybody by trying to, but I mean, it was just, and so now every time I look at somebody that's in cosplay, I don't see, "Oh, that's somebody dressed up." I see somebody having the time of their life for that day.
 
 [00:10:13] Norm:  
 Yeah.

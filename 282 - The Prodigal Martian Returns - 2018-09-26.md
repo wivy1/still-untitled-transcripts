@@ -167,7 +167,7 @@ There are hundreds of processes and steps to get to a suit,
 And he's been chipping away at it. A lot of the suit is made out of spray polyurea, a spray truck bed liner. And. There's actually turnkey services that now do this in L.A. So Frank's shop - they - they've really done the bulk of all the work on this. They sculpted some of the parts. They had them mold. They had open molds made and had them sprayed. So most of the pieces are there. It's now time for us to just start sanding and finishing and mechanizing and painting.
 
 [00:03:13] Norm:  
-Yeah. It's like this is no easy feat, and I think when we started three years ago, there was a thinking of well, we could approach this as what cost from the fan perspective and what cosplayers would do, and maybe make some stuff out of foam. But I think what Frank wanted to do, because he was still scaling up and building out his business. He wanted to really use this as an exercise to do it exactly as FBFX would have done it with you know very close reference. We had access to a suit.
+Yeah. It's like this is no easy feat, and I think when we started three years ago, there was a thinking of well, we could approach this as what... from the fan perspective and what cosplayers would do, and maybe make some stuff out of foam. But I think what Frank wanted to do, because he was still scaling up and building out his business. He wanted to really use this as an exercise to do it exactly as FBFX would have done it with you know very close reference. We had access to a suit.
 
 [00:03:45] Adam:  
 FBFX friends of Tested who actually built the Martian suit. They build all the spacesuits for all of Ridley Scott's films for the past few years.

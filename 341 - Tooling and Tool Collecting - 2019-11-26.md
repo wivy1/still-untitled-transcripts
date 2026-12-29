@@ -128,7 +128,7 @@ They're kit bashing. Exactly. Kit bashing large set like they pulled the Rocinan
 Oh my god! And at the same time, because they have so many locations, whether it's spaceships, space station, Earth, right? Graphics teams are working nonstop to create all the kind of signage and labels.
 
 [00:04:48] Adam:  
-Oh, we got to talk to their graphics department. We talked to their props department, who had these videos are going to come up quite soon. The props department had some beautiful things to show, specifically to help out. Expanse cosplayers,
+Oh, we got to talk to their graphics department. We talked to their props department, who had these videos are going to come up quite soon. The props department had some beautiful things to show, specifically to help out Expanse cosplayers,
 
 [00:05:01] Zach:  
 That's nice.
@@ -152,7 +152,7 @@ And he's the showrunner of this, and we got to sit and watch them for a whole af
 So I had a question about that because Taika Waititi directed and wrote the original New Zealand picture, What We Do in the Shadows, which everyone should watch. The mockumentary about different era vampires living together, and this FX US adaptation of it takes a lot of the storylines, but of course it's set in America. How is? Are they on script? Like, are they line by line, or is it improv?
 
 [00:06:08] Adam:  
-It's a little of both. Okay, it's a little of both. I mean, the entire cast is a bunch of really highly excellent improv actors. So I they have a script, and we were looking at the sides there and then after they've got the script down, they just go off and try a bunch of different things. Yeah. And that I mean that was very fun. It was like you know you got to watch multiple iterations of the same joke. You got to watch them kind of find timings with each other. It was being directed by one of the two guys from the Flight of the Conchords. Hmm.
+It's a little of both. Okay, it's a little of both. I mean, the entire cast is a bunch of really highly excellent improv actors. So they have a script, and we were looking at the sides there and then after they've got the script down, they just go off and try a bunch of different things. Yeah. And that I mean that was very fun. It was like you know you got to watch multiple iterations of the same joke. You got to watch them kind of find timings with each other. It was being directed by one of the two guys from the Flight of the Conchords. Hmm.
 
 [00:06:43] Norm:  
 Jemaine.
