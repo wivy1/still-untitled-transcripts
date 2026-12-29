@@ -1487,7 +1487,7 @@ So there's a great shot that was at exhibit of the his first photo he sold was a
 No, up and to the left.
 
 [00:38:02] Adam:  
-So he first. Then he was always interested in filmmaking, and he raised a little bit of money, which he said wasn't hard to do in the '40s when he made * Killer's Kiss*.
+So he first. Then he was always interested in filmmaking, and he raised a little bit of money, which he said wasn't hard to do in the '40s when he made *Killer's Kiss*.
 
 [00:38:12] Norm:  
 Yeah,
@@ -1496,13 +1496,13 @@ Yeah,
 And then that was the killer.
 
 [00:38:14] Norm:  
-No, the * Killer's Kiss* was *
+No, the *Killer's Kiss* was
 
 [00:38:17] Will:  
-Killer's Kiss*. Is it like a pulpy detective story? Sounds like
+*Killer's Kiss*. Is it like a pulpy detective story? Sounds like
 
 [00:38:20] Adam:  
-I believe so. Right, never seen * Killer's Kiss* or * The Killing*. Those are two Kubrick films.
+I believe so. Right, never seen *Killer's Kiss* or *The Killing*. Those are two Kubrick films.
 
 [00:38:24] Norm:  
 So he did documentaries before that about boxing. He did two short documentaries about boxing.
@@ -1511,10 +1511,10 @@ So he did documentaries before that about boxing. He did two short documentaries
 I totally forgot about that.
 
 [00:38:28] Norm:  
-And the photos from those, he like he did a photo shoot for * Look* about boxing, and then he said, " Okay, I'm done with photography. I'm interested in cinematography." And he shot and directed and edited his film about boxing. Also staged some of those shots.
+And the photos from those, he like he did a photo shoot for *Look* about boxing, and then he said, " Okay, I'm done with photography. I'm interested in cinematography." And he shot and directed and edited his film about boxing. Also staged some of those shots.
 
 [00:38:44] Adam:  
-Wow. You so go. I'll. I want to see * The Killing*. I know it's Sterling Hayden, and it's apparently fantastic. And it's the one. It's that and * The Killer's Kiss* are the two Kubricks I have not seen.
+Wow. You so go. I'll. I want to see *The Killing*. I know it's Sterling Hayden, and it's apparently fantastic. And it's the one. It's that and *The Killer's Kiss* are the two Kubricks I have not seen.
 
 [00:38:56] Will:  
 Okay.
