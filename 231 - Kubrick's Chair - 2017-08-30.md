@@ -151,10 +151,10 @@ Right,
 [00:03:56] Will:  
 Right, like it was a four-hour drive, right.
 
-[00:03:56] Adam:  
+[00:03:59] Adam:  
 Yeah.
 
-[00:03:56] Will:  
+[00:03:59] Will:  
 And that seemed like a good amount of distance to me. 19 year old me, 18 year old me. Yeah, and then it was like that was good. That's a big day.
 
 [00:04:08] Adam:  

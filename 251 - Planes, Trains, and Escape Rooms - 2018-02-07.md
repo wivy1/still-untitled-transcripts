@@ -455,7 +455,7 @@ No, well, it is. It is 12 hours from Emeryville, which is right by Oakland,
 Yeah.
 
 [00:09:17] Norm:  
-A few blocks away from Pixar. 12 hours from that to Los Angeles Union Station, and then we flew back next morning.
+A few blocks away from Pixar. 12 hours from that to Los Angeles Union Station, and then we flew back the next morning.
 
 [00:09:25] Will:  
 Why did it take so? Did you stop at every town?
@@ -1184,7 +1184,7 @@ Let's do it.
 Who are willing to come into town to do those.
 
 [00:28:25] Norm:  
-8 to 10. All right, we're going to put it in the end, and we'll talk about it in a future podcast.
+8 to 10. All right, we're going to put it in the can, and we'll talk about it in a future podcast.
 
 [00:28:29] Adam:  
 This feels like a lightweight podcast this week.

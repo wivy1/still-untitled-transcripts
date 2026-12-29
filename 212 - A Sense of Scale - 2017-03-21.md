@@ -674,7 +674,7 @@ It feels even smaller.
 And it feels even smaller than that. Yeah,
 
 [00:28:26] Norm:  
-Because you see photos that like Chris Hadfield, other astronauts take. You know, the exercise bikes or the cupola or the glove box room, and
+Because you see photos that like Chris Hadfield and other astronauts take. You know, the exercise bikes or the cupola or the glove box room, and
 
 [00:28:35] Will:  
 The little sleeping nooks.

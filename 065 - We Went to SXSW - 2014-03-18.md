@@ -172,10 +172,10 @@ Samantha Morton sitting there like -
 [00:03:16] Will:  
 That's the kind of job that I love learning about because like anything else, there's a Super Bowl of that. Like there's there is someone who is the best stenographer in the world who does that kind of live closed captioning, and I got to imagine that like it's probably not that they work for the State of the Union for the networks for the State of the Union because those guys get the script in advance.
 
-[00:03:16] Adam:  
+[00:03:38] Adam:  
 Right,
 
-[00:03:16] Will:  
+[00:03:38] Will:  
 But I wonder where that like where do you send the best live captioner? Like, what is their job? Where do they work?
 
 [00:03:45] Adam:  

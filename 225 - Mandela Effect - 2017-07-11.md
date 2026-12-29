@@ -173,10 +173,10 @@ What's the smallest form factor card you could put you can make that would still
 Depends on how small the magnet is. I mean, really,
 
 [00:03:44] Norm:  
-So you can do pretty small.
+So it can be pretty small.
 
 [00:03:45] Adam:  
-Yeah, what I've got on well, these cards are specific size; they're canon to Star Trek, and I've I machined three grooves in each one, and in some I have a magnet in one, and some I have a magnet in one of three places, and then I have a couple with two magnets. I can't even remember.
+Yeah, what I've got on well, these cards are a specific size; they're canon to Star Trek, and I've I machined three grooves in each one, and in some I have a magnet in one, and some I have a magnet in one of three places, and then I have a couple with two magnets. I can't even remember.
 
 [00:04:01] Jeremy:  
 Yeah, I thought there were three, and so there was a lot of configurations. I think there were more possibilities than we had cards to use.
@@ -191,7 +191,7 @@ Right. I mean, if someone wanted to make a you know a very bootstrap low end typ
 No, the beauty is it looks like a regular switch. I mean, I'd never used those switches before. That was Adam's idea.
 
 [00:04:27] Adam:  
-And it's me from because I was born in the '70s, and I was like, oh yeah, reed switch. I had literally, it's a Will Smith was like, why didn't you use a blankety blank switch? And I know you guys are going to write about it in the comments because I can't remember because I'm old. But
+And it's me from because I was born in the '70s, and I was like, oh yeah, reed switch. I had literally, it's like Will Smith was like, why didn't you use a blankety blank switch? And I know you guys are going to write about it in the comments because I can't remember because I'm old. But
 
 [00:04:39] Jeremy:  
 Now the beautiful thing is, like nowadays, anybody can make Arduino code because it's also accessible. And it just you look for a change in a pin. It looks like a switch, whether it's a leaf switch or a reed switch or whatever you want.
