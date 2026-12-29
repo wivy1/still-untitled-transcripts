@@ -503,13 +503,13 @@ Yeah.
 And it's like I. It's funny because as we're talking about it,
 
 [00:15:57] Will:  
-Sorry, the room is still dusty, by the way,
+By the way,
 
 [00:15:57] Adam:  
 What?
 
 [00:15:58] Will:  
-Sorry, the room is still dusty, by the way.
+Sorry, the room is still dusty.
 
 [00:15:59] Adam:  
 Oh no, no, no! I don't care. The thing I was going to say is this: all I'm sure there are some people at the beginning of this podcast who are like, " Oh, I can't wait for some hints about how to hide crimes." And it's like it's too big a subject. I can't even go near. Like, what do you do with plywood? What do you do with plastic? What do you do with styrene? You learn that there are materials that are really forgiving. For instance, styrene. Is super forgiving where acrylic is not.

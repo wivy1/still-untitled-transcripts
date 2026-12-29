@@ -818,7 +818,7 @@ That’s amazing.
 I'll tell you a Vertigo story. uh, okay.
 
 [00:29:49] Adam:  
-Just before, but one point we went there three times in a month, and that month they were playing Wong Kar Wai's " In the Mood for Love," which I don't know if you've seen it. You've seen it.
+Just before, but one point we went there three times in a month, and that month they were playing Wong Kar Wai's " In the Mood for Love," which I don't know if you've seen it. You've seen it?
 
 [00:30:01] Norm:  
 No.
