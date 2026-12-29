@@ -986,7 +986,7 @@ Gamora's character, which I thought that character was underserved, and
 I thought she was totally underserved.
 
 [00:26:45] Norm:  
-And this It’s a really good contrast.
+And this, it’s a really good contrast.
 
 [00:26:47] Adam:  
 Her complexity was both boring and inexplicable at times.

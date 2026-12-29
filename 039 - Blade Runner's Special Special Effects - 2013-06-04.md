@@ -854,7 +854,7 @@ So I guess that'll do it for us.
 That is my paean to Blade Runner.
 
 [00:25:19] Will:  
-At some point, we should do the thing where you say, okay, at the start of the film. Here's the point.
+At some point, we should do the thing where you say, "Okay, at the start of the film, here's the point."
 
 [00:25:28] Adam:  
 Oh yeah, we'll do a commentary.

@@ -992,10 +992,10 @@ No, no, no, no. So this is actually I've thought about this because I think that
 Right.
 
 [00:22:43] Norm:  
-That's what Tony Stark says in Homecoming, " If you need the suit, then
+That's what Tony Stark says in Homecoming, "If you need the suit, then..."
 
 [00:22:46] Ben:  
-Right, and that's not just anyone." Which I guess is the point of the thing. But literally, it could be anyone under the mask. Is not. It's not.
+Right, and that's not just anyone. Which I guess is the point of the thing. But literally, it could be anyone under the mask. Is not. It's not.
 
 [00:22:55] Adam:  
 So maybe there's a. Like Paris Hilton has Spider-Man.
@@ -1040,7 +1040,7 @@ There was one in their flashback was the Tobey Maguire.
 Yes, the Chris Pine Spider-Man was supposed to be the Uber Spider-Man, the Spider-Man as we in pop culture understand Spider-Man to be.
 
 [00:23:47] Will:  
-Okay. And okay, so as a person who's not a huge Spider-Man fan, and I say that meaning I've read like three comic book arcs and mostly watched movies and the '70s television show. What are all those real Spider-Men? Did they do comics for all those Spider-Spider? I know Spider Gwen's real.
+Okay. And okay, so as a person who's not a huge Spider-Man fan, and I say that meaning I've read like three comic book arcs and mostly watched movies and the '70s television show. Are all those real Spider-Men? Did they do comics for all those Spider-Spider? I know Spider Gwen's real.
 
 [00:24:06] Norm:  
 Yeah.

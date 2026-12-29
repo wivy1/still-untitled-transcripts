@@ -1316,7 +1316,7 @@ Right? And I don't mind wading into the debate and contributing my uninformed op
 The interesting thing to me about the whole Star Wars versus Star Trek thing, this is one of the dumbest things that's ever come up on the internet, is that on the macro scale, it's pretty clearly in favor of Star Trek, but on the micro scale, on the human scale, Force wins.
 
 [00:40:02] Adam:  
-Actually, no, I'll go even further than that because I did an interview at the party, and I they asked me Star Trek versus Star Wars, and instantly, and this happens sometimes. I've been asked that question before, but this is the first time a genuine answer, a real answer, occurred to me because I love things about both universes.
+Actually, no, I'll go even further than that because I did an interview at the party, and they asked me Star Trek versus Star Wars, and instantly, and this happens sometimes. I've been asked that question before, but this is the first time a genuine answer, a real answer, occurred to me because I love things about both universes.
 
 [00:40:22] Will:  
 Yeah,
@@ -1358,7 +1358,7 @@ Yes, and Star Wars, on the other hand, is cowboy movies.
 Yeah,
 
 [00:41:17] Adam:  
-I mean they are rip roaring Saturday morning serial adventure films, and that's what George grew up on, and what love - what he loved. And I think they're amazing at that. So for me, I think of Star Trek as the intellectual satisfaction, and Star Wars as the aesthetic satisfaction. I love the ships better in Star Wars,
+I mean they are rip roaring Saturday morning serial adventure films, and that's what George grew up on, and what he loved. And I think they're amazing at that. So for me, I think of Star Trek as the intellectual satisfaction, and Star Wars as the aesthetic satisfaction. I love the ships better in Star Wars,
 
 [00:41:37] Will:  
 The dirty universe, the

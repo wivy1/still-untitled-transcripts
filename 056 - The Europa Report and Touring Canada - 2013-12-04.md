@@ -71,10 +71,10 @@ Yeah.
 Norm, what did you think about it? Like, are you ready for a tour gig? Are you ready to get on the bus?
 
 [00:02:30] Norm:  
-A month is a perfect amount of time, and the way you're doing it, Adam, is that you're on the bus, you know, a couple most of the time, but then you also fly to some places, and there's some nights that you do get to stay at hotels. I love the idea that you're seeing you're waking up in a new place every day.
+A month is a perfect amount of time, and the way you're doing it, Adam, is that you're on the bus, you know, a couple most of the time, but then you also fly to some places, and there's some nights that you do get to stay at hotels. I love the idea that you're seeing - you're waking up in a new place every day.
 
 [00:02:47] Adam:  
-I'm waking up in a new place every day, and in contrast to the last time we did this tour, I am really, really trying to get out every single day. It's quite easy to calcify into the bus and never leave the bus. And then after like five or six cities, you're like, "What have I been doing?" So actually, I went to a bookstore today. When I'm done with you guys, I might actually go out and buy a scarf. And it's lovely to actually see each town that I'm in and actually get you know some pictures and some memories of each place. It actually makes it feel much more. Strangely, it makes me feel more relaxed having that activity.
+I'm waking up in a new place every day, and in contrast to the last time we did this tour, I am really, really trying to get out every single day. It's quite easy to calcify into the bus and never leave the bus. And then after like five or six cities, you're like, "What have I been doing?" So actually, I went to a bookstore today. When I'm done with you guys, I might actually go out and buy a scarf. And it's lovely to actually see each town that I'm in and actually get you know some pictures and some memories of each place. It actually makes it feel much more - strangely, it makes me feel more relaxed having that activity.
 
 [00:03:26] Will:  
 Well, like I can understand why people who are after seeing what it's like on the bus on the tour bus because you're on like a rock star tour bus now. I can totally understand why people who are
@@ -89,7 +89,7 @@ Touring a lot.
 Will oh, could you start that again?
 
 [00:03:40] Will:  
-Yeah, I just so after seeing what it's like on the tour bus, I can kind of imagine. I understand why people who spend a lot of time on the road like buy playstations and xboxes and all that stuff loaded on there and just play video games for hours and hours and hours a day. Because like if you're not if you don't have other stuff to do and you're driving that whole time instead of parked in a city, it's a little different situation.
+Yeah, I just so after seeing what it's like on the tour bus, I can kind of imagine. I understand why people who spend a lot of time on the road like buy playstations and xboxes and all that stuff loaded on there and just play video games for hours and hours and hours a day. Because like if you're not - if you don't have other stuff to do and you're driving that whole time instead of parked in a city, it's a little different situation.
 
 [00:04:02] Adam:  
 That is, and actually, I've got a lot to do. We are working on some new shows for Discovery. I've, as obviously, you guys know, I've been blogging every day, so it's like I've got a task list of things to take care of every day that actually makes the days feel quite full. And in real stark contrast to the last time we went on tour.
