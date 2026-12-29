@@ -161,10 +161,10 @@ Yeah, like so, this is really something no one can relate to except for myself. 
 Yeah.
 
 [00:10:44] Ariel:  
-Like I mean, I don't know. It just felt like you get to be in this cool place where everyone is interesting and fascinating, and you're there 24/7, and yeah, you get to learn about all this amazing stuff. And this is from the scientists and you know the janitors alike, because there are a bunch of people there doing science, but there are a lot of people there just with interesting stories that are working on the wastewater plant or working in the new and not the nuclear power plant, the power plant. And you know people who are doing really interesting stuff, and I loved hearing stories about how people found their way to Antarctica, and you know it was a broad range.
+Like I mean, I don't know. It just felt like you get to be in this cool place where everyone is interesting and fascinating, and you're there 24/7, and yeah, you get to learn about all this amazing stuff. And this is from the scientists and you know the janitors alike, because there are a bunch of people there doing science, but there are a lot of people there just with interesting stories that are working on the wastewater plant or working in the nuclear... and not the nuclear power plant, the power plant. And you know people who are doing really interesting stuff, and I loved hearing stories about how people found their way to Antarctica, and you know it was a broad range.
 
 [00:11:22] Norm:  
-It was a summer, so you weren't you had the ability to go outside and explore. And in the winter time, are people basically stuck in the base and the interconnected hallways, and it feels more like isolation?
+It was the summer, so you weren't... you had the ability to go outside and explore. And in the winter time, are people basically stuck in the base and the interconnected hallways, and it feels more like isolation?
 
 [00:11:38] Ariel:  
 From what I heard, a lot of the people who do winter over, so they stay for the full winter. Yeah, it's definitely a different vibe, and it takes a lot of adjustment once the summer months start. So for the winter people, it's definitely much more hermit mode. The winter people have a ton of video games, a ton of DVDs, a ton of like stuff that they bring with them, and people kind of keep to themselves. And there's no lines because in the winter there's maybe I don't know 150 people or so.
@@ -413,7 +413,7 @@ Yeah, like it's yeah,
 Like 20 feet deep or something.
 
 [00:30:46] Ariel:  
-Yeah, 20 plus feet deep, baby, and you crawl down this like little ladder into this pipe. It looks like from Mario, like you're going down one of the Mario pipes, and then you get down there, and there's a 360 windows surrounding you, and you get to actually be underneath the sea ice, looking at all the sea creatures and the sea floor and everything. So you get to have the same experience more or less as a diver in this little contained thing that you don't have to actually be a diver for, and it was fantastic because prior to Going in it, I was like, "Why would anyone ever be a diver in Antarctica? Like that sounds miserable and like oh, like who would dive in, you know, negative two degrees Celsius like water?" Like and then I went into this tube and saw like a glimpse of what they get to see, and I was like, I get it now. Like this is incredible.
+Yeah, 20 plus feet deep, baby, and you crawl down this like little ladder into this pipe. It looks like from Mario, like you're going down one of the Mario pipes, and then you get down there, and there's a 360 windows surrounding you, and you get to actually be underneath the sea ice, looking at all the sea creatures and the sea floor and everything. So you get to have the same experience more or less as a diver in this little contained thing that you don't have to actually be a diver for, and it was fantastic because prior to going in it, I was like, "Why would anyone ever be a diver in Antarctica? Like that sounds miserable and like oh, like who would dive in, you know, negative two degrees Celsius like water?" Like and then I went into this tube and saw like a glimpse of what they get to see, and I was like, I get it now. Like this is incredible.
 
 [00:31:42] Will:  
 Can you go get that cert and start reapplying.

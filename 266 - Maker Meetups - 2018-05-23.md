@@ -656,7 +656,7 @@ I know. I know the cleanest you could have it. The most sanctioned. coal.
 There you go. The pieces of coal that they use are about this big. They're about a half an inch square.
 
 [00:21:20] Norm:  
-The engineers are scooping the coal into the burners and explaining how at that small scale they have to run. They have to tune their engine, make sure the cooling's there, the they self lubricate, and they run around the track. And because there's no engineer on the train. They have to make sure it all works because if you run a train, you got to change the power for elevation and braking.
+The engineers are scooping the coal into the burners and explaining how at that small scale they have to run. They have to tune their engine, make sure the cooling's there, they self lubricate, and they run around the track. And because there's no engineer on the train, they have to make sure it all works because if you run a train, you got to change the power for elevation and braking.
 
 [00:21:45] Adam:  
 That's true. That's

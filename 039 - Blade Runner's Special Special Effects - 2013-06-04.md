@@ -422,7 +422,7 @@ Oh, right.
 You can see that he's in front of a screen that they're projecting the thing on, and it doesn't quite match. His crispness doesn't match the projection.
 
 [00:12:23] Will:  
-Well, and the other thing that happens is you see slight changes in things like lighting and shadows that, that you don't maybe consciously notice, right, but your brain looks at that and says, "Oh, it's fake." It's the same way that in the old days, when they'd shoot a car driving scene, and instead of driving - taking a car out on the road, mounting a camera on the hood of the car and driving down the street, they'd just project the video or the film of a car.
+Well, and the other thing that happens is you see slight changes in things like lighting and shadows that you don't maybe consciously notice, right, but your brain looks at that and says, "Oh, it's fake." It's the same way that in the old days, when they'd shoot a car driving scene, and instead of driving - taking a car out on the road, mounting a camera on the hood of the car and driving down the street, they'd just project the video or the film of a car.
 
 [00:12:44] Adam:  
 Precisely. So you see all those people in the old movies driving in the projection behind them.

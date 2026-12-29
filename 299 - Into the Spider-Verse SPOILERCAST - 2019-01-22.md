@@ -209,22 +209,22 @@ I we met I think because of Sketchfest.
 We did. You hosted the Hello Party.
 
 [00:03:36] Adam:  
-At this very table. Yeah. I just remember the first few years of throwing the Sketchfest party. This table was always a very specific, thrilling adventure hour crowd.
+At this very table. Yeah. I just remember the first few years of throwing the Sketchfest party. This table was always a very specific, Thrilling Adventure Hour crowd.
 
 [00:03:47] Ben:  
 And then we ratified that friendship at a Wootstock.
 
-[00:03:47] Adam:  
+[00:03:50] Adam:  
 We did.
 
-[00:03:47] Ben:  
-Where. You said hello, and I said hello. You said I said we met at the thing. I have had pizza at your clubhouse, and you said, "Do you want to see the replica of a T Rex skull I just got?" And I said, "Of course I do." And we were like kids at a slumber party, best friends ever since.
+[00:03:51] Ben:  
+Where you said hello, and I said hello. You said... I said, "We met at the thing. I have had pizza at your clubhouse," and you said, "Do you want to see the replica of a T Rex skull I just got?" And I said, "Of course I do." And we were like kids at a slumber party, best friends ever since.
 
 [00:04:09] Adam:  
 Indeed.
 
 [00:04:09] Ben:  
-I don't. I don't ask you to rank your friends. I am your best friend.
+I don't ask you to rank your friends. I am your best friend.
 
 [00:04:14] Norm:  
 You got 12 in your top 10, right?
