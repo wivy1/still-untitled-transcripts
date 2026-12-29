@@ -941,7 +941,7 @@ There's well, it depends upon the city you're in. There's big cosmopolitan citie
 Normal city jobs,
 
 [00:29:29] Adam:  
-Yeah. In Perth, it's a lot of mining. There's a lot of people making a lot of money in mining. Apparently, the economy in Perth is similar to what's going on in North Dakota, where you know even mid-level jobs pay really well because it's hard to find people to fill those jobs. There’s a lot of.
+Yeah. In Perth, it's a lot of mining. There's a lot of people making a lot of money in mining. Apparently, the economy in Perth is similar to what's going on in North Dakota, where you know even mid-level jobs pay really well because it's hard to find people to fill those jobs. There’s a lot of -
 
 [00:29:45] Will:  
 You're talking about the fracking boom, right?
