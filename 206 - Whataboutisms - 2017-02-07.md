@@ -911,7 +911,7 @@ The smoke machine build?
 Oh no, no, no!
 
 [00:32:24] Adam:  
-Right, so I have we have some smoke machines that we're using for the for brain candy, and I found these smoke machines. I've got to show you one; they're amazing. They're all made out of bakelite, and they were made by Mole. They were Mole Richardson foggers for movies, and I grew up in the film industry using these, and we're using them on stage. And I managed to find a couple of backups, so now I have three of these, and they're rare as hen's teeth. 110 volt Mole Richardson bakelite foggers are really hard to buy now because Mole no longer sells them. So to have three, I am very excited about that. I've got three working models.
+Right, so I have we have some smoke machines that we're using for the for Brain Candy, and I found these smoke machines. I've got to show you one; they're amazing. They're all made out of bakelite, and they were made by Mole. They were Mole Richardson foggers for movies, and I grew up in the film industry using these, and we're using them on stage. And I managed to find a couple of backups, so now I have three of these, and they're rare as hen's teeth. 110 volt Mole Richardson bakelite foggers are really hard to buy now because Mole no longer sells them. So to have three, I am very excited about that. I've got three working models.
 
 [00:32:59] Simone:  
 That's a good piece of. Does it smell a lot?

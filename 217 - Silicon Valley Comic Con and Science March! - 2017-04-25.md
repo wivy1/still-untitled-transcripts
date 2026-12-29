@@ -449,7 +449,7 @@ Yeah, you're. You said where have I seen you before? And then you're like, oh wa
 It was Mandalorian Merc who had the white armor with rust, and I was like, oh right, right, right, right. Your rust is using cinnamon, and he was like, yes.
 
 [00:23:54] Kishore:  
-I have to say, as somebody that I didn't cosplay for a long time, and then before I was at Tested, I would watch the Incognito videos. I'm like, I can do this. I can do this, but I don't have like very much skill. So my mayor McCheese is held together with like pins and it's just sort of mashed together. But I love it. That's the point. It's like that love, and then it just I inhabit that character. So I'm like walking around saying political slogans as a mayor. It's ridiculous, but I I love it, and I think it's charming to everyone around you.
+I have to say, as somebody that I didn't cosplay for a long time, and then before I was at Tested, I would watch the Incognito videos. I'm like, I can do this. I can do this, but I don't have like very much skill. So my Mayor McCheese is held together with like pins and it's just sort of mashed together. But I love it. That's the point. It's like that love, and then it just I inhabit that character. So I'm like walking around saying political slogans as a mayor. It's ridiculous, but I I love it, and I think it's charming to everyone around you.
 
 [00:24:24] Adam:  
 Well, so when I was walking as three sorry as Chewie just a few minutes ago and saw you, I didn't realize it was you at first.

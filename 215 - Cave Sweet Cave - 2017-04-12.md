@@ -341,7 +341,7 @@ Rules of the road.
 Also, we have to load in the show. It's a full day of loading in the show, so the crew needs time to do that. And it's amazing the alchemy of how they do it, right? Because they're also choosing cities we've played well in before, cities that have expressed demand, and we're working out deals with different theaters for their availability. It's just, it's I'm amazed that it works.
 
 [00:09:53] Will:  
-Do you still like when you first did this and you first went out on the tour and you were in the bus and you were driving around the country? We talked about almost famous a lot, as I recall. And do you still feel kind of like a rock star when you are tooling around the country and like you get places and there is a big crowd and they're all excited to see you?
+Do you still like when you first did this and you first went out on the tour and you were in the bus and you were driving around the country? We talked about Almost Famous a lot, as I recall. And do you still feel kind of like a rock star when you are tooling around the country and like you get places and there is a big crowd and they're all excited to see you?
 
 [00:10:08] Adam:  
 No, it's yeah, it's awesome. And I will also say, Michael Stevens and I have a very similar. We're quite similar in how we enjoy dealing with people, and so we used to do meet and greets for 50 people every night. But Michael Stevens and I on this tour did 100 people every night, and it honestly felt almost shorter.

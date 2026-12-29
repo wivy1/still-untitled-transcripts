@@ -320,7 +320,7 @@ Yeah, Laredo.
 I remember. I had a whole system involved where I’d press this button and then this button.
 
 [00:08:23] Norm:  
-The aliens had programmed the real ship based on his acting movements of that ship, and even like in helmets. We're talking about even like in the alien covenant helmets.
+The aliens had programmed the real ship based on his acting movements of that ship, and even like in helmets. We're talking about even like in the Alien Covenant helmets.
 
 [00:08:23] Adam:  
 Yeah.

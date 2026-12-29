@@ -614,7 +614,7 @@ I need to watch Close Encounters again.
 It's incredible. So that's where Adam is. It's almost like a pilgrimage. And he said it's only 250 feet wide. I think they make it bigger
 
 [00:29:21] Will:  
-At the top. Yeah. I mean, narrow lenses, long lenses, or something. So on that note, Adam, we're going to be here next week. The three of us, we're going to talk again. And then I think Adam will be back next the week after that, and we'll catch up with all the stuff like the reading of the dark forest, and I think we said we talk about Star Trek. I think they talked about Stranger Things a few weeks ago.
+At the top. Yeah. I mean, narrow lenses, long lenses, or something. So on that note, Adam, we're going to be here next week. The three of us, we're going to talk again. And then I think Adam will be back next the week after that, and we'll catch up with all the stuff like the reading of The Dark Forest, and I think we said we talk about Star Trek. I think they talked about Stranger Things a few weeks ago.
 
 [00:29:21] Simone:  
 Yeah,

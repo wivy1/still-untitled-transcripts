@@ -605,7 +605,7 @@ Oh, nice! That sounds great. Yeah. Why would you not want that, Wisconsin? I mea
 But so it sort of has this, like the hotel that I was staying. But I it just was the opposite of what I thought. Oh, I'm going to get all this great kind of great mat. No, it was I was it was cold. I was inside. It's everything smelled like chlorine because there's nowhere for that smell to go. And it was very surreal in that I came in like dusting snow off my shoes and like two screaming children in bathing suits ran past me right as I walked in. I was like, this is weird.
 
 [00:28:25] Will:  
-It's like going to the circus circus for the first time.
+It's like going to the Circus Circus for the first time.
 
 [00:28:27] Janet Varney:  
 Yeah,

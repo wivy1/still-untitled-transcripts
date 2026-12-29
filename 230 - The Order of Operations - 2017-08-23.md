@@ -5,7 +5,7 @@
 Episode URL: https://www.youtube.com/watch?v=XUWK4J6MWXw
 
 [00:00:05] Norm:  
-Welcome to Still Untitled the Adam Savage project. I'm Norm.
+Welcome to Still Untitled the Adam Savage Project. I'm Norm.
 
 [00:00:08] Adam:  
 I'm Adam,
@@ -692,7 +692,7 @@ And it's funny. I was thinking about Zack Snyder watching this because there was
 Yeah
 
 [00:22:20] Adam:  
-But he doesn't actually do a lot of the dramatic work to get you to those moments. He just builds them. Apocalypse now is this object lesson in both the drama being worthy of the imagery and the imagery being worthy of the genre of the drama, because every single shot in that movie is a painting.
+But he doesn't actually do a lot of the dramatic work to get you to those moments. He just builds them. Apocalypse Now is this object lesson in both the drama being worthy of the imagery and the imagery being worthy of the genre of the drama, because every single shot in that movie is a painting.
 
 [00:22:41] Norm:  
 I'm trying to think of films that do the other thing where they earn so much of it and the payoff is just missing the flourish.

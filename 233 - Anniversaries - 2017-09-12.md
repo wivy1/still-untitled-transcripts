@@ -5,7 +5,7 @@
 Episode URL: https://www.youtube.com/watch?v=Np_gjo6cxkc
 
 [00:00:05] Will:  
-Welcome to Still Untitled the Adam Savage project. I am Will.
+Welcome to Still Untitled the Adam Savage Project. I am Will.
 
 [00:00:08] Adam:  
 I am Adam,

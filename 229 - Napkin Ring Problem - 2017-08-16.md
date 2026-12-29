@@ -761,7 +761,7 @@ When I was a kid [unclear: my day, we we had to go to Canal Everlate / We’re g
 Um,
 
 [00:19:30] Norm:  
-Another video we also put up, and this one people have to watch is your build with, speaking of brain candy, with Michael Stevens,
+Another video we also put up, and this one people have to watch is your build with, speaking of Brain Candy, with Michael Stevens,
 
 [00:19:38] Adam:  
 That was so. I built a kendama with kendama, right?

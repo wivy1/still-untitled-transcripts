@@ -542,7 +542,7 @@ I haven't seen that.
 Yeah, it just came out.
 
 [00:12:09] Adam:  
-But the big sick.
+But The Big Sick.
 
 [00:12:10] Norm:  
 Yes.

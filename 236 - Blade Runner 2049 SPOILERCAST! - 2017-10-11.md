@@ -251,7 +251,7 @@ Yeah,
 That's cool.
 
 [00:05:48] Adam:  
-Yeah, no, it was totally cool. I went out on Saturday, my last day at the con, and put on an incredible mask that was built by my friend Steve Neill down in Los Angeles, who's an old school effects tech cut his teeth with Rick Baker on animatronics and mask and gorilla stuff for you know 30 40 years, and Steve made a Moonwatcher mask from - Moonwatcher is the lead ape from 2001, a space Odyssey, and it's incredible with animatronics. So when you open the mouth, the lips curl back. It's totally mind blowing.
+Yeah, no, it was totally cool. I went out on Saturday, my last day at the con, and put on an incredible mask that was built by my friend Steve Neill down in Los Angeles, who's an old school effects tech cut his teeth with Rick Baker on animatronics and mask and gorilla stuff for you know 30 40 years, and Steve made a Moonwatcher mask from - Moonwatcher is the lead ape from 2001, A Space Odyssey, and it's incredible with animatronics. So when you open the mouth, the lips curl back. It's totally mind blowing.
 
 [00:06:22] Will:  
 How does it? Does it?
