@@ -8,7 +8,7 @@ Episode URL: https://www.youtube.com/watch?v=-U-whV93wBc
 Those both sound great.
 
 [00:00:04] Will:  
-Welcome to Still Untitled, the Adam Savage project. I am Will.
+Welcome to Still Untitled, the Adam Savage Project. I am Will.
 
 [00:00:07] Adam:  
 I am Adam Savage,

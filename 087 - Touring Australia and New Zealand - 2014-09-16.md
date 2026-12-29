@@ -746,7 +746,7 @@ There's that one. That's a shooting stage. There's another shooting stage. That'
 Yeah.
 
 [00:20:46] Adam:  
-It's just. I mean, of course, you get in the cab. You say I'm going to Weta workshop, and they're like, " Oh, okay." They know exactly where that is.
+It's just. I mean, of course, you get in the cab. You say I'm going to Weta Workshop, and they're like, " Oh, okay." They know exactly where that is.
 
 [00:21:06] Will:  
 Yeah.

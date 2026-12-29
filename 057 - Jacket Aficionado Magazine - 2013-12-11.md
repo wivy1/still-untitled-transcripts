@@ -389,7 +389,7 @@ Is that a waxed cotton? It looks like a kind of dark blue gray.
 My Total Recall jacket.
 
 [00:15:25] Will:  
-Oh, it is a total recall jacket. Have you always done this, and I've just never noticed?
+Oh, it is a Total Recall jacket. Have you always done this, and I've just never noticed?
 
 [00:15:29] Norm:  
 Oh yeah,

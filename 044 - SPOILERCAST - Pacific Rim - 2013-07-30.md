@@ -830,7 +830,7 @@ Yeah, it's not War and Peace.
 It's a genre movie, and it is. It's exactly what I said in that review. It is. It is. What it is the ultimate rendition of what 12 year old you wanted during Monster Week.
 
 [00:24:13] Will:  
-Well, and the thing that I came out of thinking was, oh, this is the crouching tiger of monster movies, right?
+Well, and the thing that I came out of thinking was, oh, this is the Crouching Tiger of monster movies, right?
 
 [00:24:20] Adam:  
 Right, right.

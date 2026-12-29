@@ -404,7 +404,7 @@ Oh man,
 There is a market full of other people that are into collecting that exact same thing. And
 
 [00:10:55] Adam:  
-You can go and find the six million dollar man of your childhood dreams.
+You can go and find the Six Million Dollar Man of your childhood dreams.
 
 [00:10:58] Will:  
 Yeah.
@@ -1334,7 +1334,7 @@ Yeah,
 I think we should wrap it up.
 
 [00:34:15] Will:  
-I think that's a good time. We'll be back next week with more, still untitled. As always, thanks for watching. Like us on YouTube. Rate us on iTunes.
+I think that's a good time. We'll be back next week with more, Still Untitled. As always, thanks for watching. Like us on YouTube. Rate us on iTunes.
 
 [00:34:15] Adam:  
 Yes.
