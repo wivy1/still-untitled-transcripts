@@ -256,10 +256,10 @@ The very first
 [00:06:04] Adam:  
 Dude, you know that was a masterpiece of engineering and design, and it was precisely the size of a pack of cigarettes.
 
-[00:06:04] Norm:  
+[00:06:12] Norm:  
 Digital ELPH,
 
-[00:06:04] Adam:  
+[00:06:12] Adam:  
 Completely on purpose, I'm sure.
 
 [00:06:14] Will:  
@@ -1712,7 +1712,7 @@ Oh, did he really? Are they watchable when you do that?
 I don't know, but like, yeah, I would watch a fan edit of like the 20 episodes of Lost that I need to see. Anyway,
 
 [00:38:12] Adam:  
-It's probably more than 20. Actually, more than 20. Okay, but it's stunning. It's stunning. It's and there are some, yeah, there are some really magical and amazing things moments in that series that I still treasure. Yeah. Okay,
+It's probably more than 20. Actually, more than 20. Okay, but it's stunning. It's stunning. And there are some, yeah, there are some really magical and amazing moments in that series that I still treasure. Yeah. Okay,
 
 [00:38:25] Will:  
 So what? What? And

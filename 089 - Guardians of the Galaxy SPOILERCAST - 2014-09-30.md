@@ -446,10 +446,10 @@ Hold on how much is a movie ticket in Australia
 Let's see
 
 [00:12:01] Will:  
-Do you remember
+Do you remember?
 
 [00:12:02] Adam:  
-This is obscene we ended up spending it was the three it was like $18 or something like that.
+This is obscene. We ended up spending - it was the three - it was like $18 or something like that.
 
 [00:12:10] Will:  
 Still cheaper than here.

@@ -254,7 +254,7 @@ Yeah, yes. Makeup is heavily credited, but it is the combination.
 It's so funny, right? Like when we made Episode One, and Lucas was making all the talk show circuits, talking about how much of this film was CG. He was really proud of it, and it was the selling point. Like we got rid of all the models, and he kept on showing these shots of models. Right. So every time, I guarantee you, every time there was a shot, a sequence where he was like, " Yeah, we did this whole thing CG," they would show a crashing pod racer, and all of the pod race explosions were practical.
 
 [00:06:29] Will:  
-Well, and it's amazing because after people saw that movie, the thing that they said was, "Yeah, we would like less CG next time, probably." Right. Like the reaction from audiences was universally, " Oh, you made a whole character out of CG." I mean, did you ever stop to think whether that was a good idea or not? And it seems like yeah, maybe not.
+Well, and it's amazing because after people saw that movie, the thing that they said was, "Yeah, we would like less CG next time, probably." Right? Like the reaction from audiences was universally, " Oh, you made a whole character out of CG." I mean, did you ever stop to think whether that was a good idea or not? And it seems like yeah, maybe not.
 
 [00:06:47] Adam:  
 Yeah.

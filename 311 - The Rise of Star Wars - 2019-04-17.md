@@ -1223,7 +1223,7 @@ Can we talk about the helmet rebuild thing? Yes.
 Yeah.
 
 [00:22:14] Will:  
-Because that's a bummer to me. Like the movie, when he destroys the helmet in the last movie, and he's like, and the Snoke says, " Hey, you got to let go of childish things, yada yada yada, get rid of all this stuff, get rid of the ridiculous helmet." It is a clear turning point for that character, and if he goes back to putting the helmet together and rebuilding the helmet because he needs that crutch, but
+Because that's a bummer to me. Like the movie, when he destroys the helmet in the last movie, and he's like—and Snoke says, " Hey, you got to let go of childish things, yada yada yada, get rid of all this stuff, get rid of the ridiculous helmet." It is a clear turning point for that character, and if he goes back to putting the helmet together and rebuilding the helmet because he needs that crutch, but
 
 [00:22:39] Norm:  
 You never see him put on the helmet in the trailer. Yeah, in fact, when you see him on the ship, it's just Kylo Ren, without helmet.

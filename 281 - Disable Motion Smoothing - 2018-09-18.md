@@ -644,7 +644,7 @@ Right, sure. I totally agree with that, and I appreciate.
 What does your kid do, Norm?
 
 [00:23:00] Adam:  
-I appreciate the CEO of IMAX talking about all the streaming services coming to him and talking to him about stuff being projected in IMAX, which is great. I love services like Criterion Collection. has a wonderful service called Filmstruck, where they curate rosters of classic movies that aren't being streamed, that are hard to find in their most faithful aspect ratios. That those are really important things to support, and it comes down to viewers also making their voice heard about what they want to see and how they want to watch it.
+I appreciate the CEO of IMAX talking about all the streaming services coming to him and talking to him about stuff being projected in IMAX, which is great. I love services like Criterion Collection. has a wonderful service called Filmstruck, where they curate rosters of classic movies that aren't being streamed, that are hard to find in their most faithful aspect ratios. Those are really important things to support, and it comes down to viewers also making their voice heard about what they want to see and how they want to watch it.
 
 [00:23:33] Will:  
 I so I think I mean, look, if you, as always, the answer to this is if you care, buy the disc, right? Because the people who do the remasters and put together the discs are tend to be more preservation focused, at least since the pan and scan DVD era of the dark times of the mid late '90s.

@@ -512,7 +512,7 @@ Well, no, it's not even that you are impatient. So you don't have a lot of time,
 Yeah, I want to maximize the time I have in the shop.
 
 [00:18:50] Will:  
-So. So the other thing that you've done recently that I absolutely love, and it's all I think it's tied to the same thing probably, is that you. And if you want to buy any more, you better do it now because we're about to jack up the prices on eBay.
+So. So the other thing that you've done recently that I absolutely love, and it's all—I think it's tied to the same thing probably—is that you—and if you want to buy any more, you better do it now because we're about to jack up the prices on eBay.
 
 [00:19:00] Adam:  
 Go ahead.

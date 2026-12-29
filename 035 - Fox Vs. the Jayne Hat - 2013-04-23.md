@@ -401,7 +401,7 @@ And MythBusters has run into this many, many, many, many times. We just did an e
 And in the case of some brands and products like Kleenex or Xerox or Duck Tape, you know, these are brands, but they're also the same words we use to describe those category of products as a whole.
 
 [00:11:33] Adam:  
-And there's and corporations don't like their names to become household.
+And corporations don't like their names to become household.
 
 [00:11:38] Will:  
 Right.

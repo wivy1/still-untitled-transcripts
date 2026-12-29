@@ -527,7 +527,7 @@ Critical mass, all right, it gets its own category.
 Drawers, toolboxes,
 
 [00:24:19] Adam:  
-Yes, yes, exactly. So, part we should do a Tested piece on this one toolbox because my solution to drawers is to make them all clear so you can see everything inside of them.
+Yes, yes, exactly. So, we should do a Tested piece on this one toolbox because my solution to drawers is to make them all clear so you can see everything inside of them.
 
 [00:24:28] Kayte Sabicer:  
 And I love it. I love it. It changed my life. I never thought about it.

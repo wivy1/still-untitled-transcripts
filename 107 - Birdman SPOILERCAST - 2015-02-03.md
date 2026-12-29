@@ -758,7 +758,7 @@ I don't know.
 I felt like Sally Kellerman, but I don't think it was.
 
 [00:20:12] Norm:  
-But her and she does a speech, also a monologue about her perception of this production of and of him that I think is incredible, and then their blow up at that moment is the big climax, and everything after that that which is the leap I am talking about is character leap is the thing I am on.
+But her and she does a speech, also a monologue about her perception of this production of and of him that I think is incredible, and then their blow up at that moment is the big climax, and everything after that, which is the leap I am talking about, is character leap—is the thing I am—
 
 [00:20:31] Adam:  
 Yeah, and look, there is some amazing stuff. His scenes flying through New York are beautiful and really intense. The shots of New York.

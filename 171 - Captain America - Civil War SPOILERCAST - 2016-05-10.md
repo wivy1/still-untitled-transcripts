@@ -1505,7 +1505,7 @@ I think like if you look at this compared to say Guardians of the Galaxy or Ant 
 Yeah.
 
 [00:36:13] Will:  
-I feel like this will end up more on the high side of that. But I don’t know for sure.
+I feel like this will end up more on the high side of that, but I don’t know for sure.
 
 [00:36:18] Adam:  
 I think you’re right. I think you're totally right. I think that's a fine place to pause at the end of our media consumptive weekend.

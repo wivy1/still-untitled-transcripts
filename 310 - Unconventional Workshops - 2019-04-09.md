@@ -581,7 +581,7 @@ Every scene
 In every scene
 
 [00:31:12] Adam:  
-With a couple of extended scenes, so that they could initiate costume changes. So at one point, while they're like getting Kane's chestburster ready, the or no no no no later on. At one point, there a big costume change is happening, and they just the alien goes out into the audience and interacts with the crowd, so that they have time to change.
+With a couple of extended scenes, so that they could initiate costume changes. So at one point, while they're like getting Kane's chestburster ready, the or no no no no later on. At one point, there—a big costume change is happening, and they just—the alien goes out into the audience and interacts with the crowd, so that they have time to change.
 
 [00:31:29] Norm:  
 It's you can Google it's Bergen, yeah, and then like there's a scene at the end, the aliens climbing out from behind the curtains. They have the white spacesuit, the Nostromo spacesuit, and I think they're gonna film. They're gonna film it

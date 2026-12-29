@@ -1166,7 +1166,7 @@ Thirty mil, right? Which I mean, look, it's yeah, like yeah, yeah. I was so inte
 Thirty million is almost for free in Hollywood. Well, it’s not quite, but it's really really inexpensive for a movie starring Ryan Gosling and Emma Stone.
 
 [00:31:13] Will:  
-Well, it’s but John Waters years ago wrote an essay about how it's impossible to get an $8 million movie made today. Yeah. The thing that I realized is that the meta awareness of the people that created that film of what audiences expect at specific moments and because of specific setups and as our as the audiences
+Well, but John Waters years ago wrote an essay about how it's impossible to get an $8 million movie made today. Yeah. The thing that I realized is that the meta awareness of the people that created that film of what audiences expect at specific moments and because of specific setups and as our as the audiences
 
 [00:31:35] Norm:  
 You mean narratively

@@ -113,7 +113,7 @@ Which is a great way to watch it.
 Wonderful.
 
 [00:02:31] Will:  
-Yeah. Yeah, I saw a 2D screening, and I was. It was wonderful.
+Yeah. Yeah, I saw a 2D screening, and it was wonderful.
 
 [00:02:35] Norm:  
 Can we talk spoilers?

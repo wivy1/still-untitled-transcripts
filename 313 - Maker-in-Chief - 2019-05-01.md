@@ -695,7 +695,7 @@ Yeah.
 I hate those.
 
 [00:26:51] Adam:  
-They drove me nuts for years, and I was like, " Screw this! I'm going to come in here with some nice marine ply, and I'm going to make some separators that fit all in there and hold all the pots that I actually know that I have, and all the dividers and chopping blocks and wire racks. We're serious cooks in my house, so we have all this stuff, and it changed our lives. Like this rack was a total refinement of what the kitchen could do. And Nick said, " Ah, you built you told your house that you love it by building something beautiful into it.
+They drove me nuts for years, and I was like, " Screw this! I'm going to come in here with some nice marine ply, and I'm going to make some separators that fit all in there and hold all the pots that I actually know that I have, and all the dividers and chopping blocks and wire racks." We're serious cooks in my house, so we have all this stuff, and it changed our lives. Like this rack was a total refinement of what the kitchen could do. And Nick said, "Ah, you built—you told your house that you love it by building something beautiful into it."
 
 [00:27:20] Will:  
 That’s very good.
