@@ -107,7 +107,7 @@ You should always install like miniature houses.
 Norm doesn't know what we're talking about here.
 
 [00:02:45] Norm:  
-I also had National Geographic. I recognize. I respect the yellow magazine. Build doll houses or small like. Miniature houses or miniature furniture around, and kids would love that. It's perfect for imagination.
+I also had National Geographic. I recognize. I respect the yellow magazine. Build doll houses or small, like, miniature houses or miniature furniture around, and kids would love that. It's perfect for imagination.
 
 [00:03:02] Adam:  
 It is a long, unfinished project. I have around here somewhere a set of 1/24 scale blueprints of the house that I grew up in. That I would like to build a half. So dollhouse is one twelfth scale.

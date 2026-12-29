@@ -1505,7 +1505,7 @@ Oh yeah, every time. Yes, it's the same
 Which is a great rarity.
 
 [00:39:46] Norm:  
-Same font as the Choose Your Own Adventure books, and the Duffer Brothers asked the opening titles designers to. They gave them 12 Stephen King books, and they make it evoke the Stephen King books.
+Same font as the Choose Your Own Adventure books, and the Duffer Brothers asked the opening titles designers to - they gave them 12 Stephen King books, and they make it evoke the Stephen King books.
 
 [00:40:00] Rebecca:  
 Yeah,

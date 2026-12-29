@@ -557,7 +557,7 @@ Very satisfying.
 That's awesome.
 
 [00:13:49] Adam:  
-So yeah, that was a really really fun build, and I had this moment where Joey Joey Fameli from Tested turns to me as we're wrapping up on Thursday afternoon before the appearance, and he goes, " It's great that it ended up working." Like he's genuinely thrilled, and I was like, " Why is this familiar?" Oh, because that was my MythBusters crew all the time. Hey, it's great that it eventually worked. That's a very familiar noise to me.
+So yeah, that was a really really fun build, and I had this moment where Joey Fameli from Tested turns to me as we're wrapping up on Thursday afternoon before the appearance, and he goes, " It's great that it ended up working." Like he's genuinely thrilled, and I was like, " Why is this familiar?" Oh, because that was my MythBusters crew all the time. Hey, it's great that it eventually worked. That's a very familiar noise to me.
 
 [00:14:16] Norm:  
 And from a production standpoint, it's like, oh, we need to… the story needs the happy ending, or needs something satisfying,

@@ -548,7 +548,7 @@ That's the thing: is that each of these places that we visited is working hard t
 Yeah. Which part? Like the laser cutter section is always really busy, and the mill is probably not so much.
 
 [00:16:28] Adam:  
-And what do you do on the on their two biggest day, their two biggest weeks of the week before Christmas and the week before Valentine's Day?
+And what do you do on their two biggest day - their two biggest weeks of the week before Christmas and the week before Valentine's Day?
 
 [00:16:36] Unknown speaker:  
 [unclear: Oh, right.]

@@ -53,7 +53,7 @@ At night.
 At night.
 
 [00:01:07] Will:  
-Night is a cool time to be on Alcatraz. They open up parts of the park that are not open normally. We've talked about this before, but the audio tour here. I bet a bunch of people in the audience went on the audio tour already, and it's I think the best audio tour I've ever been on, except for maybe the American Natural History Museum in New York. It's just a great way to see all the bits and pieces of the park that you don't normally see.
+Night is a cool time to be on Alcatraz. They open up parts of the park that are not open normally. We've talked about this before, but the audio tour here - I bet a bunch of people in the audience went on the audio tour already, and it's I think the best audio tour I've ever been on, except for maybe the American Natural History Museum in New York. It's just a great way to see all the bits and pieces of the park that you don't normally see.
 
 [00:01:30] Adam:  
 This is a fantastic attraction. I mean, when I lived in New York, I would go to the Empire State Building probably once a year because it is truly an amazing thing to do, and locals never do that. And same thing here. Alcatraz is one of the world's great tourist attractions, and I've been out here half a dozen times.

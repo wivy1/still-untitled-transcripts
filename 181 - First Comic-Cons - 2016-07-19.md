@@ -1091,7 +1091,7 @@ That's a deep commitment.
 Yeah, yeah.
 
 [00:24:40] Adam:  
-That's like this joke isn't working. Let's make sure it doesn't work by explaining it.
+That's like, "This joke isn't working. Let's make sure it doesn't work by explaining it."
 
 [00:24:44] Rebecca:  
 Exactly.
