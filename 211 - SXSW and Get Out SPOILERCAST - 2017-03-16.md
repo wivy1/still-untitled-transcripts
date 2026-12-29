@@ -92,7 +92,7 @@ Oh yeah,
 It's like it's real. Like it's before they do the open. They had the opening with all the Muppets where they green screen the million Muppets into the big shot. Like before they have that one. They do that same thing, but only with like two rows of Muppets, and it wasn't green screen. It looked like it was practical. It's just it's fascinating to go back and watch that and see like it. It's a time capsule, right?
 
 [00:06:13] Adam:  
-Yeah. No, and you know now some of those guys are friends of mine, and listening to them sit around a dinner table and reminisce about how much fun it was and how goofy Jim Henson was, and how much camaraderie and love and I mean the crazy stories they have traveling all around the world doing performances at the Royal Albert Hall and you know movie openings and premieres and just it's was a really really fun evening. That Muppet film premiered on Monday this week, and they did a panel with Dave Goelz and Frank Oz and other wonderful Muppeteers, and the panel was moderated by, of all people, Austin's own Robert Rodriguez.
+Yeah. No, and you know now some of those guys are friends of mine, and listening to them sit around a dinner table and reminisce about how much fun it was and how goofy Jim Henson was, and how much camaraderie and love and I mean the crazy stories they have traveling all around the world doing performances at the Royal Albert Hall and you know movie openings and premieres and just it was a really really fun evening. That Muppet film premiered on Monday this week, and they did a panel with Dave Goelz and Frank Oz and other wonderful Muppeteers, and the panel was moderated by, of all people, Austin's own Robert Rodriguez.
 
 [00:06:53] Will:  
 Oh my God! Really?
@@ -152,7 +152,7 @@ Yeah.
 Yeah. But yeah, I don't know. I enjoyed it. I thought it was good. I'll see the third one.
 
 [00:09:56] Adam:  
-Okay. Yeah. No. I will totally see the third one. I before we started talk before we start to talk about another movie that you and I both want to get to. I want to tell you that I've had a couple of lovely headphone experiences on this tour.
+Okay. Yeah. No. I will totally see the third one. I before we start to talk about another movie that you and I both want to get to. I want to tell you that I've had a couple of lovely headphone experiences on this tour.
 
 [00:10:18] Will:  
 Ooh.

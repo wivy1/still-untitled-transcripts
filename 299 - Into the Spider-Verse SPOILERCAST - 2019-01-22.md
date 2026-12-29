@@ -1418,7 +1418,7 @@ Juggernaut.
 Try and think of any guy. Yeah, Green Goblin, Sub Goblin.
 
 [00:33:19] Will:  
-So there were two things that kind of surprised me. One is that they managed to make go the whole movie without doing a JJ, sorry, a Joss Whedon style like clever, just just superheroes sitting around being clever at each other, which was kind of pleasant. Like I like those most of the time, but usually they don't. It didn't seem like it would be right for that movie.
+So there were two things that kind of surprised me. One is that they managed to go the whole movie without doing a JJ, sorry, a Joss Whedon style like clever, just just superheroes sitting around being clever at each other, which was kind of pleasant. Like I like those most of the time, but usually they don't. It didn't seem like it would be right for that movie.
 
 [00:33:38] Adam:  
 Uh, well, there was a little. Can he say that legally? I mean, there was some breaking of the fourth wall on that front. Well, which I enjoy.

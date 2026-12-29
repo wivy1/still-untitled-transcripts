@@ -1025,7 +1025,7 @@ That's great. Phenomenal. There was a Hell Girl. There was a Hell Boy. This youn
 Oh like the Twi’lek dancing girl, yeah.
 
 [00:28:30] Adam:  
-I think so. woman came up dressed as that and said that actually she got into cosplay because of watching stuff on Tested and now she was a featured cosplay speaker at the Fan Fusion.
+I think so. Woman came up dressed as that and said that actually she got into cosplay because of watching stuff on Tested and now she was a featured cosplay speaker at the Fan Fusion.
 
 [00:28:40] Will:  
 That's rad.

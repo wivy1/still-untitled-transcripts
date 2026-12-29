@@ -293,7 +293,7 @@ And that's I got a lot out of being a kid and wandering around hardware stores a
 Here. They seem okay. They I don't know if that's equivalent to restaurants. I don't know if
 
 [00:14:14] Adam:  
-That's indicative. Yeah, it's self-selected here, but you know I got a lot out of wandering around and seeing stuff. If anyone's ever ordered from McMaster Carr, the difference between flipping through their print catalog and looking at them online, and McMaster was one of the earliest big companies, and they sell a little bit of everything, to have an incredibly navigable website that felt very much like navigating the catalog. They really worked hard on that interface, and they nailed it. And still, I think browsing that catalog is twice as useful. As going online because when you're looking at a wall of shelves or you're flipping through a catalog you're making connections that you wouldn't make normally you know you're looking for the micro switches but the micro switches are at the end of a 90 page chapter on switches of every kind oh I didn't know that wait they've got one I didn't even know you could get oh wait oh my god that one does 12 double pole double throw this and all of a sudden problems were solved you didn't know you had
+That's indicative. Yeah, it's self-selected here, but you know I got a lot out of wandering around and seeing stuff. If anyone's ever ordered from McMaster Carr, the difference between flipping through their print catalog and looking at them online, and McMaster was one of the earliest big companies, and they sell a little bit of everything, to have an incredibly navigable website that felt very much like navigating the catalog. They really worked hard on that interface, and they nailed it. And still, I think browsing that catalog is twice as useful as going online because when you're looking at a wall of shelves or you're flipping through a catalog you're making connections that you wouldn't make normally you know you're looking for the micro switches but the micro switches are at the end of a 90 page chapter on switches of every kind oh I didn't know that wait they've got one I didn't even know you could get oh wait oh my god that one does 12 double pole double throw this and all of a sudden problems were solved you didn't know you had
 
 [00:15:16] Will:  
 You find a better solution for a problem that you didn't know you had
@@ -566,7 +566,7 @@ And I walked up and I said, " I, I, I, I have to tell you guys, batteries in the
 Yeah.
 
 [00:23:36] Adam:  
-Our response to that was Radio Shack. You have questions? Well, frankly, so do we.
+Our response to that was, "Radio Shack. You have questions? Well, frankly, so do we."
 
 [00:23:43] Will:  
 I think that's as good a place as any to wrap this one up. So anyway, R.I.P. Radio Shack. I guess I don't know. Maybe the idea of Radio Shack more than Radio Shack.

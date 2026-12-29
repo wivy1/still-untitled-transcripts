@@ -1262,7 +1262,7 @@ So let's subscribe to your newsletter.
 And so just suffice to say, I'm very excited about putting together some really specific panels on pop culture, on science, on making, on technology in order to really widen and deepen the con experience with all the stuff that we love.
 
 [00:29:58] Norm:  
-I think that's the big story here. Is not just that you're putting your name on it and you're going to be there for the duration and have a bigger presence as creative director. You're going to be actually initiating these tracks.
+I think that's the big story here - is not just that you're putting your name on it and you're going to be there for the duration and have a bigger presence as creative director. You're going to be actually initiating these tracks.
 
 [00:30:10] Will:  
 You're programming,

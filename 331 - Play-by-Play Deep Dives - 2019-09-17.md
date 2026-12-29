@@ -209,7 +209,7 @@ When did you teach them how to play?
 Probably they knew by the time they were 10 or 11.
 
 [00:04:21] Norm:  
-Okay. Do you like chess for the same reason that you like pool? Because the learning curve is not. It definitely spikes up toward the end, but it has a nice hump where it's not like easy to learn.
+Okay. Do you like chess for the same reason that you like pool? Because the learning curve is not - it definitely spikes up toward the end, but it has a nice hump where it's not like easy to learn.
 
 [00:04:32] Adam:  
 Yeah,
@@ -263,7 +263,7 @@ Right, right.
 You kind of get a hint of what you are going to do next, but you never can really predict your opponent. And playing German games, Norm and I have played a lot of starting with Catan, like everybody does, and going through all the other stuff. You eventually get to the point with the games that you play enough that you can see that stuff, and it's fascinating when it happens because it's a real weird brain feel.
 
 [00:06:34] Adam:  
-So the thing that hooked me on this YouTube channel, the chess website, is this Bobby Fischer game called that Bobby Fischer played when he was, I think, 13. And he, I am sorry if I get this wrong because I watched a whole bunch of them, but I think in this is the specific game I was watching in which he sacrifices his queen without a return on his investment,
+So the thing that hooked me on this YouTube channel, the chess website, is this Bobby Fischer game called - that Bobby Fischer played when he was, I think, 13. And he, I am sorry if I get this wrong because I watched a whole bunch of them, but I think in this is the specific game I was watching in which he sacrifices his queen without a return on his investment,
 
 [00:07:02] Will:  
 Because he sees the return in five.

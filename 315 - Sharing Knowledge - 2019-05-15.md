@@ -770,7 +770,7 @@ So, it's a film based on your time at Weta.
 Kind of. Yes. I guess we should probably explain it. Yeah, we spent a week there with the idea of making a short film that Adam conceived of
 
 [00:32:52] Adam:  
-That would highlight all the different physical. Departments at Weta Workshop: mold making and painting, and the filmmaking and prosthetics and
+That would highlight all the different physical departments at Weta Workshop: mold making and painting, and the filmmaking and prosthetics and
 
 [00:33:01] Norm:  
 Creature design,

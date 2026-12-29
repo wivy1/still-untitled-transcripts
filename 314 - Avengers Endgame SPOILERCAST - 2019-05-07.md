@@ -1283,7 +1283,7 @@ Yeah,
 Yeah. Well, I mean, so the thing is, Rocket's whole thing is, I don't need anybody. I don't need anybody. I don't need anybody except he realizes somewhere. I think in the second Guardians movie that probably he does need people.
 
 [00:30:50] Adam:  
-Yeah, he does. The Yondu, the Yondu's. I'm still surprised by how moving the Yondu. Rocket scene is in Ragnarok. Ragnarok?
+Yeah, he does. The Yondu, the Yondu's. I'm still surprised by how moving the Yondu–Rocket scene is in Ragnarok. Ragnarok?
 
 [00:30:59] Will:  
 No, in

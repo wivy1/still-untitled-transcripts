@@ -1865,7 +1865,7 @@ This me too. All over Christmas, for the whole all of December, all I've been do
 I need to go back and watch His Dark Dark Materials because you are a chorus of people that have recommended it.
 
 [00:47:20] Adam:  
-Now, I will tell you the thing that's great about His Dark Materials is it's a giant trilogy of books, so of course it has to be a TV show. Trying to do it in film would be was folly.
+Now, I will tell you the thing that's great about His Dark Materials is it's a giant trilogy of books, so of course it has to be a TV show. Trying to do it in film would be - was folly.
 
 [00:47:29] Will:  
 Yeah.
