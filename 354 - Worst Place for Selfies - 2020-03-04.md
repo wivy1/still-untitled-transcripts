@@ -1391,7 +1391,7 @@ ILM uses one of the very first motion control cameras, and like the Wright broth
 Innovation in filmmaking. Oh my god! That that Titanic story. Well, who is it that tweeted out that they reversed the shot?
 
 [00:33:30] Adam:  
-Oh, that was I. I knew about that.
+Oh, that was - I knew about that.
 
 [00:33:32] Norm:  
 I didn't know about that.

@@ -1076,7 +1076,7 @@ We once upon a time we had a Thanksgiving. All of our stuff happens at Thanksgiv
 Yeah, yeah, it does.
 
 [00:25:15] Will:  
-And our dishwater from Thanksgiving aftermath was coming up their sink. And it just it was a disaster. It was in fairness that was way worse for them than it was for us. We weren't, we didn't get along super well with the downstairs neighbors after that. I can't. I don't understand why. Really
+And our dishwater from Thanksgiving aftermath was coming up their sink. And it just it was a disaster. It was in fairness that was way worse for them than it was for us. We weren't, we didn't get along super well with the downstairs neighbors after that. I can't - I don't understand why, really.
 
 [00:25:33] Adam:  
 Hilarious.

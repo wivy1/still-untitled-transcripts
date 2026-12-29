@@ -374,7 +374,7 @@ Okay, so Star Wars.
 Back to business here, guys.
 
 [00:05:39] Adam:  
-So besides all the bullshit about teasers and teasers of teasers, I was glad they released some footage, and some of the stuff we saw, I thought was pretty interesting. I thought he showed the first clip, which is of his name John Boyega is the black actor that you see in a stormtrooper costume. Yes. So right there. He's making a totally clear statement.
+So besides all the bullshit about trailers and teasers and teasers of teasers, I was glad they released some footage, and some of the stuff we saw, I thought was pretty interesting. I thought he showed the first clip, which is of his name John Boyega is the black actor that you see in a stormtrooper costume. Yes. So right there. He's making a totally clear statement.
 
 [00:06:00] Frank:  
 Spaceballs Part Two.

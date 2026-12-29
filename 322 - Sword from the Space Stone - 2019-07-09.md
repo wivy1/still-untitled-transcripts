@@ -1109,7 +1109,7 @@ Manhole covers?
 Patterns on them.
 
 [00:30:12] Will:  
-Oh my god! If I had known you could do that, we would have done that. We were at Johnson,
+Oh my god! If I had known you could do that, we would have done that when we were at Johnson.
 
 [00:30:15] Adam:  
 and there are so many different designs that are really, really beautiful. NASA worm logos.

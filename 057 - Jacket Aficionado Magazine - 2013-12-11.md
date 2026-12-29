@@ -719,7 +719,7 @@ Isn't all I know about Beastmaster. I know from filching my father's Playboys. I
 Yeah, Tanya Roberts, the fourth angel, or maybe even the fifth, if I'm not incorrect.
 
 [00:32:22] Will:  
-Oh, she was a scab angel. She wasn't even an original.
+Oh, she was a scab angel? She wasn't even an original?
 
 [00:32:24] Adam:  
 No.

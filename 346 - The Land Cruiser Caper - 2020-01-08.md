@@ -221,10 +221,10 @@ Oh, they're in for such a treat! What a wonderful thing to find out about.
 Indeed.
 
 [00:02:46] Norm:  
-Yeah. There's a neighborhood south of San Francisco. I want to say it's like Chestnut Avenue in South San Francisco, where like they go. All out. It's one of those we don't have the kind of suburbs, the Christmas vacation suburbs, right?
+Yeah. There's a neighborhood south of San Francisco. I want to say it's like Chestnut Avenue in South San Francisco, where like they go all out. It's one of those we don't have the kind of suburbs, the Christmas vacation suburbs, right?
 
 [00:02:59] Adam:  
-Or not necessarily, but there and there are Fair Oaks, a little street here between Mission and Noe Valley, does they close down and have great Christmas and Halloween,
+Or not necessarily, but there and there are Fair Oaks, a little street here between Mission and Noe Valley, does - they close down and have great Christmas and Halloween,
 
 [00:03:08] Norm:  
 Right?
