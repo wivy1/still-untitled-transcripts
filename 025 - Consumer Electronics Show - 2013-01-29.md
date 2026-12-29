@@ -362,7 +362,7 @@ Yeah, yeah, yeah.
 You can.
 
 [00:07:10] Adam:  
-I just bought a Samsung for my kids downstairs, for their downstairs, and it was. Brian Lam, Wirecutter, gave me the recommendation. I think it was less than $400 for a 42-inch television, plasma. The blacks are gorgeous. That TV is magnificent.
+I just bought a Samsung for my kids downstairs, for their downstairs, and it was - Brian Lam, Wirecutter, gave me the recommendation. I think it was less than $400 for a 42-inch television, plasma. The blacks are gorgeous. That TV is magnificent.
 
 [00:07:27] Will:  
 Well, so the thing that's happened with TVs is the vendors got hooked on selling TVs every few years because we had to switch to HD and we had to switch to flat panels, and then -

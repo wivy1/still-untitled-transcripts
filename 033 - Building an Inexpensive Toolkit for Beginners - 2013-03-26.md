@@ -362,7 +362,7 @@ It's much better. Like I, wire snips are one of those things that I spend a fair
 Right.
 
 [00:09:06] Will:  
-But you want if you have good a good pair of snips that gives you good fine control, you don't need the stripper.
+But you want - if you have a good pair of snips that gives you good fine control, you don't need the stripper.
 
 [00:09:11] Adam:  
 Ah, this is true. This is true. You could go with a simple pair of dikes, which is what those wire snips are called.

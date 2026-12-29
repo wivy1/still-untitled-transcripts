@@ -200,7 +200,7 @@ So. Right now, well, first off, you should explain what you're doing for the peo
 Oh, I, sorry, I've gotten some new lovely little pieces of camera gear from Zacuto and they're for my camera, my FS700. And I'm knolling. I'm just knolling. That's -
 
 [00:05:12] Norm:  
-What is it about the brain that we like like regular angles and straight lines and things that fit uniformly with other things?
+What is it about the brain that we like, like regular angles and straight lines and things that fit uniformly with other things?
 
 [00:05:21] Adam:  
 I don't know, but I'll tell you, my intuition says it has something to do with the reason we love music too.
