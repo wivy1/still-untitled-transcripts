@@ -289,11 +289,11 @@ Was that long ago?
 [00:06:16] Norm:  
 I know exactly, right? I mean, it feels like it was yesterday, but also that's enough time where the details have kind of lost of our been lost in our collective memory, and there was a whole generation who never experienced that. You might have heard of it, and it becomes essentially a Wikipedia entry page, a thing that still it's probably maybe happening today, but has impact lasting through today. But the story that never gets told, and I think I'm not sure if it was a book that because Big Short was a book, but the story of the Spotlight team, when you're talking about the institutions that harbored this scandal, in effect, they create the resistance of journalism of the seeking of truth,
 
-[00:06:16] Adam:  
+[00:07:03] Adam:  
 Right?
 
-[00:06:16] Norm:  
-And the whole movie is about how the journalists, the team of journalists, the four of them, face these walls. As they go out into their community.
+[00:07:03] Norm:  
+And the whole movie is about how the journalists, the team of journalists, the four of them, face these walls as they go out into their community.
 
 [00:07:11] Adam:  
 And to be clear, the Spotlight Group is a specialized group of five reporters within the Boston Globe that does long-term research on deep stories that have wide-ranging that go deep within their culture.

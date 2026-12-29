@@ -520,7 +520,7 @@ So I tend to speed up when I don't get feedback. That's one thing. I also think 
 [00:12:00] Will:  
 So then, does that just go into your briefcase of things that you can talk about or expand about on further length? Or is that -
 
-[00:12:00] Adam:  
+[00:12:07] Adam:  
 Well, I had given a - I said when we were at South by, I said I had done a version of the talk for a corporate client a few weeks before to kind of see how things were laying out. It's funny; I don't tend to give talks. I tend to workshop them to a goal, and then once I speak at that thing, I'll just park it. I could give it again, or I could even refine it and make it much better. But for some reason, there is a part of me that always feels like that's cheating, which is totally ridiculous, right? Because the first time I gave my Maltese Falcon talk was at a, an event that IDEO had, and Kevin Kelly came up from Cool Tools, from Wired, from everything. Kevin came up and said, "That's a nice little talk you worked on there. It's very personal and very engaging."
 
 [00:12:52] Will:  

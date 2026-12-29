@@ -38,13 +38,13 @@ I haven't seen it live yet.
 I am of two minds about that for a musical theater. Whether I want to experience it for the first time in person and get the association between the visual and the music,
 
 [00:01:42] Adam:  
-I am going to say. If you have a chance to see Hamilton, familiarizing yourself with the book first is smart money, and here is why: it is this is I don't think I am exaggerating. Although we all know that I am prone to hyperbole,
+I am going to say. If you have a chance to see Hamilton, familiarizing yourself with the book first is smart money, and here is why: I don't think I am exaggerating, although we all know that I am prone to hyperbole,
 
 [00:01:57] Will:  
 No,
 
 [00:01:57] Adam:  
-This is Shakespeare level writing. In terms of its density, its complexity, the beautiful external internal rhymes that he's doing, he gives different kinds of rhyming ability to different characters. He then changes that ability over the course of the character's arc, and it's different. The two Schuyler sisters have different ways of speaking, and their lyricism. It's an amazing achievement, and it's a dense, dense with information. So it is really worth knowing. I think worth knowing the book before seeing.
+This is Shakespeare level writing in terms of its density, its complexity, the beautiful external, internal rhymes that he's doing. He gives different kinds of rhyming ability to different characters. He then changes that ability over the course of the character's arc, and it's different. The two Schuyler sisters have different ways of speaking, and their lyricism. It's an amazing achievement, and it's a dense, dense with information. So it is really worth knowing. I think worth knowing the book before seeing.
 
 [00:02:29] Norm:  
 And when you say the book, you mean the book, the musical,

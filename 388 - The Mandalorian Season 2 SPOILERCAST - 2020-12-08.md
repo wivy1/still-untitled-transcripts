@@ -143,10 +143,10 @@ There's a thing that I know we're getting a little behind, maybe in terms of the
 Interesting
 
 [00:09:39] Norm:  
-For continuity for because one of the things when they started on the show was they wanted to film in a way that if George Lucas couldn't film it that way in 1977, then they didn't want to. They wanted to look more like a original trilogy Star Wars than the kind of fast camera moves that you saw in the sequel trilogy. JJ Abrams so many sweeping camera moves, nonstop cameras going around characters. You don't see any of that here, and I think it's very intentional. And they gradually stepped away from that, I think. But that was one of their guiding principles.
+For continuity for because one of the things when they started on the show was they wanted to film in a way that if George Lucas couldn't film it that way in 1977, then they didn't want to. They wanted to look more like a original trilogy Star Wars than the kind of fast camera moves that you saw in the sequel trilogy. JJ Abrams, so many sweeping camera moves, nonstop cameras going around characters. You don't see any of that here, and I think it's very intentional. And they gradually stepped away from that, I think. But that was one of their guiding principles.
 
 [00:10:13] Adam:  
-Well, that was that's a guiding principle of Dennis Muren's shot choices as an effects director. He's really specific, and I remember an interview with him after the first Lord of the Rings film came out. He said, " It's beautiful, and the effects work that Weta did was amazing." He has a problem when a camera in a movie does something that a real camera could not do.
+Well, that was - that's a guiding principle of Dennis Muren's shot choices as an effects director. He's really specific, and I remember an interview with him after the first Lord of the Rings film came out. He said, " It's beautiful, and the effects work that Weta did was amazing." He has a problem when a camera in a movie does something that a real camera could not do.
 
 [00:10:36] Joey:  
 Yeah, in early CG.

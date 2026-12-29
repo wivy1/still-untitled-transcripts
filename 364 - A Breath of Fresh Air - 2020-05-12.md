@@ -476,7 +476,7 @@ The that was the. I also I completely agree with you the it being taken to a pla
 Hopkins acting in the is is one of the best things about the first season is his measured, incredible beat by beat performance. Totally, he’s met -
 
 [00:34:17] Will:  
-I went back after watching. So I'm I just finished season one and I went back and watched the episode with Bernard. The with I don't want to spoil anything for people who haven't watched, but the Bernard reveal and the model the Hopkins performance in that episode is astounding. Like he's both that and the time when he's sitting with the other with the woman who's Bernard's
+I went back after watching - so I just finished season one and I went back and watched the episode with Bernard. I don't want to spoil anything for people who haven't watched, but the Bernard reveal and the model - the Hopkins performance in that episode is astounding. Like he's both that and the time when he's sitting with the other with the woman who's Bernard's
 
 [00:34:43] Norm:  
 The French woman. Yes,

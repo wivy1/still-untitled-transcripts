@@ -833,13 +833,13 @@ I'll say that you know I was also on the fence about whether to listen to it bef
 And so this is what Julia said: " Is I wish I'd listened to more of it. It is so dense that you really do. There is so much layer. There is so much layering to the lyricism and to what Lin Manuel weaves into the lyricism, even down to. Again, I've said this before. Each character has their own method of rhyming, has their own proclivities, and their own places they go. Washington. I've said this. I said this already on the podcast, but it's so clear when you listen to it, and when you are watching the way the actors imbue that physically. It's super thrilling. I also was unprepared for King George has several songs, but they're all effectively the same song.
 
 [00:23:19] Norm:  
-and his giggle,
+And his giggle,
 
 [00:23:22] Adam:  
 His Mozart giggle. The thing is, is that actor is so amazing on stage. Listening to his songs doesn't prepare you for how brilliantly funny that execution is on stage. It's an audience favorite. So,
 
 [00:23:40] Will:  
-So what is it like? What if you had to pick one thing? What is it that that triggered the obsession on this? Is that it's? It feels like for me, Hamilton feels very, very deliberate, and I mean that in the best possible way, as in everything is to a purpose, and it feels.
+So what is it like? What if you had to pick one thing? What is it that that triggered the obsession on this? Is that it's - it feels like for me, Hamilton feels very, very deliberate, and I mean that in the best possible way, as in everything is to a purpose, and it feels.
 
 [00:24:01] Norm:  
 It's a story of a man's life. I think that is deeply rooted in the origins of our country.

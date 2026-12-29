@@ -719,10 +719,10 @@ Sort by upvotes or time,
 Or sort by controversy.
 
 [00:18:19] Adam:  
-Okay. See, on Metafilter, it is literally time, yeah. And you're starting at the earliest one and moving down. And I got so used to that at my first few weeks on Metafilter, it's like I can't parse this stuff at all. However, I sort by upvotes, and it means that when I click on a thing that's I wonder if this article, I wonder if this headline is actually true. I know that the top thing is likely to be the most useful information in the Reddit article, and I really appreciate that.
+Okay. See, on Metafilter, it is literally time, yeah. And you're starting at the earliest one and moving down. And I got so used to that at my first few weeks on Metafilter, it's like I can't parse this stuff at all. However, I sort by upvotes, and it means that when I click on a thing that's - "I wonder if this article - I wonder if this headline is actually true." I know that the top thing is likely to be the most useful information in the Reddit article, and I really appreciate that.
 
 [00:18:43] Will:  
-Well, that's what I want. Yeah. Like if I if I'm looking at comments, I want to see. Hey, somebody else took the time to go out and vet this, and yes, it's correct. But the
+Well, that's what I want. Yeah. Like if I if I'm looking at comments, I want to see, "Hey, somebody else took the time to go out and vet this, and yes, it's correct." But the -
 
 [00:18:51] Norm:  
 People vetting again, it could be the mobs.

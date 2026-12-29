@@ -740,10 +740,10 @@ Yeah.
 And no one is having fun in Spectre.
 
 [00:17:14] Will:  
-If you go back to Casino Royale, the thing that I liked about it is just like he's he he's a misogynist and he's horrible, just like he kind of always has been. But it acknowledges it in a way that makes it okay. I think that I don't think that flies anymore.
+If you go back to Casino Royale, the thing that I liked about it is just like he's a misogynist and he's horrible, just like he kind of always has been. But it acknowledges it in a way that makes it okay. I think that - I don't think that flies anymore.
 
 [00:17:30] Adam:  
-Oh, right, right, right. So another thing that Craig said in one of the interviews, they were like, " How was it working with Monica Bellucci? How was it having an older actress be in the movie?" And Craig goes, " You know that she's my age, right? So it's the first time Bond's hooked up with an age appropriate person in a long time. Just absolutely that needs to be said. I'm glad he's been saying it.
+Oh, right, right, right. So another thing that Craig said in one of the interviews, they were like, " How was it working with Monica Bellucci? How was it having an older actress be in the movie?" And Craig goes, " You know that she's my age, right?" So it's the first time Bond's hooked up with an age appropriate person in a long time. Just absolutely that needs to be said. I'm glad he's been saying it.
 
 [00:17:50] Will:  
 Can you fix this? How do you fix Bond?

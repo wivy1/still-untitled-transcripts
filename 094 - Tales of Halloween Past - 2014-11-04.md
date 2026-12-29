@@ -194,13 +194,13 @@ Yes,
 Yes, watching it.
 
 [00:04:51] Adam:  
-Oh, it's you know they continue. Damian Kulash was on one of the morning shows with his drummer, and they continue to be crazy, charming, and sweet. But to surprise, and what he says is, they got an, a request from Honda to work with these things and go to Japan, and he said they showed up with an idea, and then they work with these collaborators
+Oh, it's you know they continue. Damian Kulash was on one of the morning shows with his drummer, and they continue to be crazy, charming, and sweet. But to surprise, and what he says is, they got a request from Honda to work with these things and go to Japan, and he said they showed up with an idea, and then they work with these collaborators
 
 [00:05:17] Norm:  
 With the director, the famous Japanese director,
 
 [00:05:20] Adam:  
-And then they spent a month choreographing that. And frankly, at the end, I actually got I got a little weepy because it was so beautiful. Now, Julia says, really on the spectrum of important things, things that you get weepy at is pretty much in the middle,
+And then they spent a month choreographing that. And frankly, at the end, I actually got a little weepy because it was so beautiful. Now, Julia says, really on the spectrum of important things, things that you get weepy at is pretty much in the middle,
 
 [00:05:34] Norm:  
 Right in the middle.
