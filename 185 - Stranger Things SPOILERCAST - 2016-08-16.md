@@ -725,7 +725,7 @@ So you know the thing that I loved Nancy the main older girl character.
 Yeah.
 
 [00:19:06] Adam:  
-I loved her boldness. and there is that incredible episode pairing of the end of episode five. I think in the beginning of episode six, where she crawls into the upside down land.
+I loved her boldness. And there is that incredible episode pairing of the end of episode five. I think in the beginning of episode six, where she crawls into the upside down land.
 
 [00:19:16] Rebecca:  
 Mm-hmm.

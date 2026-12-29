@@ -1394,7 +1394,7 @@ It's really probably.
 I don’t know how. I don't know what that'll do for me in any other circumstance. I'm useless in an apocalypse with that skill, but
 
 [00:35:51] Will:  
-It's a real. Yeah, that's a real. That's a real niche market there, Adam. Congratulations.
+Yeah, that's a real niche market there, Adam. Congratulations.
 
 [00:35:56] Adam:  
 It is, but there's a way in which when you're in your own head trying to fit something together, and you get it to go, and you hear a crowd behind you, go, oh, and you're like, oh, it's like your own mental landscape being voiced by this Greek chorus around you.

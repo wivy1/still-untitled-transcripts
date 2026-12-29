@@ -485,7 +485,7 @@ No no tree pissing. Okay. It's a very nice building [unclear: in in ferns / in, 
 Nice.
 
 [00:12:37] Will:  
-Oh my god, this is going just worse, way worse than I imagined. so they reached out and wanted me to come talk about technology, and just they never had anybody talk about technology, and they do weekly luncheons with like a speaker. So sometimes they have the conductor of the symphony come in. Sometimes they have you know it's usually arts and education.
+Oh my god, this is going just worse, way worse than I imagined. So they reached out and wanted me to come talk about technology, and just they never had anybody talk about technology, and they do weekly luncheons with like a speaker. So sometimes they have the conductor of the symphony come in. Sometimes they have you know it's usually arts and education.
 
 [00:13:02] Norm:  
 Focused. It's kind of like a Commonwealth Club of California.
