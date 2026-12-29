@@ -1442,7 +1442,7 @@ She's so terrible.
 She says, Olivia Colman says there's not a sentence that comes... Did I say this last week?
 
 [00:39:11] Will:  
-Yeah, you did there's there's there's one sense when you first meet her she's not immediately horrible because I was waiting for that like that doesn't start until midway through the first season that's hilarious but so I was watching that and at first I thought that that show was about trying to make a character that is as unlikable as possible that the audience still likes because you like the character even when you find out the depths to which she’s sunk.
+Yeah, you did. There's one sense that when you first meet her she's not immediately horrible because I was waiting for that like that doesn't start until midway through the first season that's hilarious but so I was watching that and at first I thought that that show was about trying to make a character that is as unlikable as possible that the audience still likes because you like the character even when you find out the depths to which she’s sunk.
 
 [00:39:34] Adam:  
 And they give her some really interesting things right she's a paint she's a shitbird but she's a painter and she's an excellent painter.

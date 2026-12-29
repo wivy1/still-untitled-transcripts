@@ -1250,7 +1250,7 @@ Wow!
 Oh, it's fantastic. It's a really good podcast.
 
 [00:32:29] Will:  
-So the thing that I like about American Vandal, I mean, in addition to it being clever and funny and 30-minute episodes, I'll actually watch it. Is that it? It they really looked at the tropes of that format of
+So the thing that I like about American Vandal (I mean, in addition to it being clever and funny and 30-minute episodes, I'll actually watch it) is that they really looked at the tropes of that format of
 
 [00:32:41] Adam:  
 Right, right, right

@@ -896,7 +896,7 @@ No, currently my inventory method is it's all in my head. I would like to invent
 Yeah, and everything has a story. I mean, we've done videos about this. It's a whole, whole series of videos. But you can pull something out and tell a whole story about it. Is that a way of like mentally like flexing your brain?
 
 [00:28:11] Adam:  
-Yeah, it is, and I mean, I'll actually sit here and frankly, and like grab a thing and think about it. Or people come over. So we had a fundraiser here last week. Traci Des Jardins and I had a fundraiser for La Cocina, and the winners of that auction item, which is drinks here in the cave for eight of your friends, they had watched all the tested videos. They knew this place shelf by shelf. It was actually almost a little creepy, but they were super awesome, and we had a great time. And so when they came across items they didn't know, they were like, " Okay, tell me the story of this."
+Yeah, it is, and I mean, I'll actually sit here and frankly, and like grab a thing and think about it. Or people come over. So we had a fundraiser here last week. Traci Des Jardins and I had a fundraiser for La Cocina, and the winners of that auction item, which is drinks here in the cave for eight of your friends, they had watched all the tested videos. They knew this place shelf by shelf by shelf. It was actually almost a little creepy, but they were super awesome, and we had a great time. And so when they came across items they didn't know, they were like, " Okay, tell me the story of this."
 
 [00:28:50] Norm:  
 So so when they went to the bathroom, they were like, " Oh my God, you never get to see this part."

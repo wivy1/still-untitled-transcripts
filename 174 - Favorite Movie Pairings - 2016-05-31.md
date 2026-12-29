@@ -1139,7 +1139,7 @@ Yeah.
 Talking about Strandbeest.
 
 [00:23:20] Adam:  
-Yeah, no, me too, and that's what I get really excited. I've also it was fascinating getting his take on them. He's incredibly generous with information and talking about it. He's clearly loves them. It’s just it’s lovely. It was lovely to spend some time with him, and to see them on the beach just felt like
+Yeah, no, me too, and that's what I get really excited. It was fascinating getting his take on them. He's incredibly generous with information and talking about it. He's clearly loves them. It’s just it’s lovely. It was lovely to spend some time with him, and to see them on the beach just felt like
 
 [00:23:39] Will:  
 That’s awesome.

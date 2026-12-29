@@ -224,7 +224,7 @@ The creative arts Emmys.
 Is it the Emmys? And then it wasn't. It was kind of the Emmys.
 
 [00:07:00] Adam:  
-The creative arts. Yeah, that's those are the Emmys that I lost eight times. Is the creative arts Emmys?
+The creative arts. Yeah, that's those are the Emmys that I lost eight times, is the Creative Arts Emmys.
 
 [00:07:05] Will:  
 At least you were nominated eight times. I'm not bitter. At least you were nominated eight times. It's a pleasure to be nominated.

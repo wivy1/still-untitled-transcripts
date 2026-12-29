@@ -632,7 +632,7 @@ Family, yeah,
 That's right.
 
 [00:16:02] Adam:  
-I also realized I. I always appreciate in sequels where the filmmakers take care to reset your expectations at the beginning of the film, right? Like, it's a hard thing to do. You're often picking up where someone else left off,
+I also realized I always appreciate in sequels where the filmmakers take care to reset your expectations at the beginning of the film, right? Like, it's a hard thing to do. You're often picking up where someone else left off,
 
 [00:16:20] Will:  
 Especially when it picks up five. You know the moment of the end of the climax of the last.

@@ -551,7 +551,7 @@ But I have to say, there have been movies in which I think he might have been po
 Vincent Cassel, and I think he brings the acting gravitas that kind of replaces Hopkins for season three. The monologue
 
 [00:36:23] Adam:  
-He has a it's a difficult role to play, and be scary, and he manages it. He does it.
+It's a difficult role to play, and be scary, and he manages it. He does it.
 
 [00:36:31] Norm:  
 Yeah, Yeah.

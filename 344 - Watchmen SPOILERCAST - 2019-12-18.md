@@ -392,7 +392,7 @@ Oh I still enjoy having such a highly lovely produced fantasy series that's only
 Yeah.
 
 [00:08:06] Adam:  
-And I, I'm, while some of the episodes captured me more than others, I still keep finding myself thinking, "Wait until the series airs and watch it again," because I think it'll it's going to feel different once I see them all.
+And while some of the episodes captured me more than others, I still keep finding myself thinking, "Wait until the series airs and watch it again," because I think it'll it's going to feel different once I see them all.
 
 [00:08:21] Will:  
 I mean,

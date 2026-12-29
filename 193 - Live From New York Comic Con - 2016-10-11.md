@@ -317,7 +317,7 @@ Yeah, and it's kind of a great thing because you do get the thing where you get 
 Yep.
 
 [00:08:25] John Scalzi:  
-And that was the way that we got to get introduced to each other, and so you do get that kind of cool thing because not only and this is the where it really is not only are you a creator, but you're also a fan. So like when you meet the people who you've admired, you know their work in one way or another, and you go and you're like, oh hey, it's great to meet you. Yeah. No, we're cool together. And that, but you saw that part of your brain that's like, "Don't freak out. Don't freak out. Don't freak out. Oh, I'm gonna freak out now."
+And that was the way that we got to get introduced to each other, and so you do get that kind of cool thing because not only - and this is where it really is - not only are you a creator, but you're also a fan. So like when you meet the people who you've admired, you know their work in one way or another, and you go and you're like, oh hey, it's great to meet you. Yeah. No, we're cool together. And that, but you saw that part of your brain that's like, "Don't freak out. Don't freak out. Don't freak out. Oh, I'm gonna freak out now."
 
 [00:08:52] Norm:  
 Mutual appreciation society.
