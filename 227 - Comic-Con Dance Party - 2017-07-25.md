@@ -1187,7 +1187,7 @@ Totally. You see the little hair and the sweat and the bokeh. And there's nothin
 There's an albino ape in the film
 
 [00:33:51] Adam:  
-And super intense character, and the actor. I was like looking. He came to a little gathering I had in the room a couple nights ago with Aaron Douglas from BSG and. He, you could see winter on his face.
+And super intense character, and the actor. I was like looking. He came to a little gathering I had in the room a couple nights ago with Aaron Douglas from BSG and. He, you could see Winter on his face.
 
 [00:33:51] Norm:  
 Yeah.

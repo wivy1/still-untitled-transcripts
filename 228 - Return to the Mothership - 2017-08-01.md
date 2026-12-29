@@ -842,7 +842,7 @@ I understand. I understand. Give it some time.
 Yeah, yeah, yeah.
 
 [00:26:25] Adam:  
-Because he. Aziz and his sort of regular cast of players explore some really amazing character arcs, some modes of storytelling. In the second season, starts you right off the bat, showing you that you're in a very different zone. And to me, it's really exciting. In this, I guess we're you know the post television age when a show like this can live and breathe, where each episode is radically different. And the second season of Master of None is some of the best television I've ever seen.
+Because he, Aziz and his sort of regular cast of players explore some really amazing character arcs, some modes of storytelling. In the second season, starts you right off the bat, showing you that you're in a very different zone. And to me, it's really exciting. In this, I guess we're you know the post television age when a show like this can live and breathe, where each episode is radically different. And the second season of Master of None is some of the best television I've ever seen.
 
 [00:26:53] Simone:  
 Okay, okay, I'll stick in there.

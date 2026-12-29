@@ -911,7 +911,7 @@ It's the front piece of the exhibit,
 And I don't think they give it enough. Like they don't signify enough to tell you that this is a one of a kind. There is something special about the construction of this chair. It's just okay. It belonged to him.
 
 [00:22:00] Adam:  
-And it's a lovely chair. I wanted to find. I could see that it was built off a standard director's chair. But not an American director's chair. It turned out that it was a British director's chair.
+And it's a lovely chair. I wanted to find. I could see that it was built off a standard director's chair, but not an American director's chair. It turned out that it was a British director's chair.
 
 [00:22:11] Will:  
 Well, of course.

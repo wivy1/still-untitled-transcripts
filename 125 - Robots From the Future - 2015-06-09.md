@@ -164,7 +164,7 @@ Yes, we have a talking room. It'll be Andy Weir
 This week.
 
 [00:04:08] Adam:  
-Yes, so finally, we reached out to Andy Weir, who's local, and we had him on the talking room, and we talk extensively about The Martian. We talk a bit about the film because it was just starting; literally, it started production a week before I interviewed him. So he was he hadn't visited the set yet. Of course, there is that famous photo of him in Budapest with Matt Damon on the set. He hadn't done that yet. It's very exciting. I mean, we all read the book; we're all totally obsessed with it. And I know that like a tremendous number of tested readers and viewers went and read the book based on our recommendation. The trailer is phenomenal.
+Yes, so finally, we reached out to Andy Weir, who's local, and we had him on the talking room, and we talk extensively about The Martian. We talk a bit about the film because it was just starting; literally, it started production a week before I interviewed him. So he was he hadn't visited the set yet. Of course, there is that famous photo of him in Budapest with Matt Damon on the set. He hadn't done that yet. It's very exciting. I mean, we all read the book; we're all totally obsessed with it. And I know that like a tremendous number of Tested readers and viewers went and read the book based on our recommendation. The trailer is phenomenal.
 
 [00:04:47] Will:  
 I am going in cold. I am taking the Joey Fameli approach to this one, and I saw those initial screens from EW, the grabs of the suits. I was like, " Okay, I am good. I know I am going to go see this movie. There is no amount of trailer watching that's going to convince me I should or should not. Yeah, I'll be there first night, midnight, you know, with bells on."

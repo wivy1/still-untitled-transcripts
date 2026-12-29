@@ -1151,7 +1151,7 @@ Wow. Wow.
 Anyway,
 
 [00:25:35] Norm:  
-Yeah, the video that build video is full of anecdotes. I
+Yeah, that build video is full of anecdotes. I
 
 [00:25:38] Adam:  
 Watched the whole thing. Look, I don't watch all the videos that we produce all in their entirety.

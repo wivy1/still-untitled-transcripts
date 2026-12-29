@@ -419,7 +419,7 @@ What did you guys think of? I'm blanking on his name. Jamie, Jamie's the hot, th
 Yeah, Jamie Tartt.
 
 [00:33:14] Joey:  
-I mean, I thought talking about like subverting expectations. Like by the moment we actually see something happen with him and Ted. He's gone from the show, essentially. Yeah. I thought that was an interesting choice that ultimately, by the end, after digesting everything, left me more fulfilled. I think, and seeing his effect on Jamie. Even though he beat the team that we were supposed to be rooting for.
+I mean, I thought talking about like subverting expectations. Like by the moment we actually see something happen with him and Ted, he's gone from the show, essentially. Yeah. I thought that was an interesting choice that ultimately, by the end, after digesting everything, left me more fulfilled. I think, and seeing his effect on Jamie. Even though he beat the team that we were supposed to be rooting for.
 
 [00:33:39] Adam:  
 Yeah, and not only beat them, but beat them by enough points that they're relegated, right? Like it's a really crushing defeat.
@@ -437,7 +437,7 @@ Character. [Bro, unclear] is a character.
 Yeah. I mean, it says something about his coaching as it his coaching as like transcended just his team, right? It's like he's inflicted something in this character in his own character for him to go on and succeed in ways.
 
 [00:34:20] Adam:  
-What he says to the reporter, he says, " My goal here is to make each of these young men the best versions of themselves, both on and off the court." And he really one of the things that's remarkable to watch with Sudeikis as he as I watch the show a second time is how much this kind of Gee Willikers mask he wears is belied by this sort of incredible watchfulness in his eyes, scene after scene after scene. And when people say things that are surprising or awful to each other, you watch him just like he'll just blink a little bit and show you he's taking in this weird thing. And later on, he's going to respond to it, but Sudeikis is doing all this great subtle stuff.
+What he says to the reporter, he says, " My goal here is to make each of these young men the best versions of themselves, both on and off the court." And he really one of the things that's remarkable to watch with Sudeikis as he - as I watch the show a second time is how much this kind of Gee Willikers mask he wears is belied by this sort of incredible watchfulness in his eyes, scene after scene after scene. And when people say things that are surprising or awful to each other, you watch him just like he'll just blink a little bit and show you he's taking in this weird thing. And later on, he's going to respond to it, but Sudeikis is doing all this great subtle stuff.
 
 [00:35:04] Norm:  
 Yeah, it speaks to the confidence in the showrunners also, where they can really slow play their ending. It ends with so many hanging threads where they're basically really confident they're going to be able to extend the story, right? Like very, it could very have been easy, easily have been their victory have been like not being relegated. They don't necessarily win the game, but they ended that tie, and you almost end there. But the

@@ -524,7 +524,7 @@ I can't quite remember the actual speed, but we played around with them. No, a l
 Oh, really?
 
 [00:09:37] Adam:  
-Yeah. But interesting. So I think that what Look, all we can do is we can look at Abrams' previous work and see that he loves this early '80s Spielberg Lucas aesthetic and storytelling device. He's brought in Larry Kasdan to write that script. So again, he's going back to the roots of Star Wars, and he's also going to add in new stuff that's going to freshen it up. And I don't think there's any director right now who is better qualified than J.J. Abrams to do all of the above.
+Yeah. But interesting. So I think that what... Look, all we can do is we can look at Abrams' previous work and see that he loves this early '80s Spielberg Lucas aesthetic and storytelling device. He's brought in Larry Kasdan to write that script. So again, he's going back to the roots of Star Wars, and he's also going to add in new stuff that's going to freshen it up. And I don't think there's any director right now who is better qualified than J.J. Abrams to do all of the above.
 
 [00:10:16] Will:  
 He has a amazing history of taking existing, coming into existing franchises and making them his own while not losing the essence. Like if you look what he did with Mission Impossible three, which we haven't talked about,
@@ -602,7 +602,7 @@ It's because Phil's probably sculpted it with like the backside of a popsicle st
 But we're getting away from the thing.
 
 [00:11:47] Norm:  
-Yeah, JJ Abrams and a lot of people watch Star Star Trek 2009 and also Into Darkness, and there are scenes in both where you can say that he really wanted to make Star Wars, and he was given the Star Trek franchise. And it's great that he got a lot of that maybe out of his system, so he challenges himself. Like for example, in Star Trek: Into Darkness, there's a great chase scene when they're in a small shuttle pod, and it's being chased by a Klingon bird of prey, and that feels very Star Wars like and the banter that's going on during that scene, and so it's great that he did that, so that he had he he's gone through the thought process over two movies now without the burden of it being then having to do Star Wars without anything before.
+Yeah, JJ Abrams and a lot of people watch Star Trek 2009 and also Into Darkness, and there are scenes in both where you can say that he really wanted to make Star Wars, and he was given the Star Trek franchise. And it's great that he got a lot of that maybe out of his system, so he challenges himself. Like for example, in Star Trek: Into Darkness, there's a great chase scene when they're in a small shuttle pod, and it's being chased by a Klingon bird of prey, and that feels very Star Wars like and the banter that's going on during that scene, and so it's great that he did that, so that he had he he's gone through the thought process over two movies now without the burden of it being then having to do Star Wars without anything before.
 
 [00:12:28] Will:  
 So, hold on, you’re saying he's getting called up to the big leagues now?

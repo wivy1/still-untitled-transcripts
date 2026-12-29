@@ -575,7 +575,7 @@ Right. In fact,
 Ridley Scott - they're like filming soon.
 
 [00:24:23] Andy Weir:  
-Ridley Scott is directing. Matt Damon is starring as Watney. Donald Glover as Rich Purnell, which I'm really excited by. Because I love that guy,
+Ridley Scott is directing. Matt Damon is starring as Watney. Donald Glover as Rich Purnell, which I'm really excited by because I love that guy,
 
 [00:24:31] Adam:  
 Rich Purnell is a stone cold rocket man.
@@ -653,7 +653,7 @@ No, I don't. Not not at the time that I wrote the book. Now I have talked to a l
 But the thing that I find surprising about the way you cover the astronauts, and I know that there's lots in the literature of NASA about their evolving understanding of the personality type that makes a good astronaut. Some of the early Apollo missions were evidence of them not getting that right. And yet there is a lot that they keep close to their vest about things that have gone wrong. So it's hard to find those stories. And I've met a lot of space nuts, but rarely have I come across someone who clearly loves every aspect from the technology to the engineering to also the psychology. And you get deep into the psychology of the entire Ares crew in a way that I find really fascinating. So you must all of that's fascinating to you.
 
 [00:27:28] Andy Weir:  
-It's all really exciting to me. Of course, I mean the people who are doing the manned spaceflight. I mean astronauts are just Universally acknowledged as like a cut above like the rest of humanity. I mean, they're just they're so awesome. And you say like, what makes a good astronaut, right? And one thing, if you're going to have a mission that's going to take you know an entire year from start to finish, you better have six people who work together. That's one thing. It's like I've never liked it. Well, not never liked it, but I usually don't like it when I'm watching a movie or reading a book and there's a crew, a space crew, and they have like these this tension and these like personal issues and stuff like that. And I'm like, no, like astronauts are unbelievably professional,
+It's all really exciting to me. Of course, I mean the people who are doing the manned spaceflight. I mean astronauts are just universally acknowledged as like a cut above like the rest of humanity. I mean, they're just they're so awesome. And you say like, what makes a good astronaut, right? And one thing, if you're going to have a mission that's going to take you know an entire year from start to finish, you better have six people who work together. That's one thing. It's like I've never liked it. Well, not never liked it, but I usually don't like it when I'm watching a movie or reading a book and there's a crew, a space crew, and they have like these this tension and these like personal issues and stuff like that. And I'm like, no, like astronauts are unbelievably professional,
 
 [00:28:09] Adam:  
 Right? Right. They do. You take the top one tenth of 1% and then shave off 99% of those and you get astronauts,
@@ -791,7 +791,7 @@ Yeah. Well funny story about that. When I so I went down to JPL earlier this mon
 Right?
 
 [00:32:28] Andy Weir:  
-And it's like a high level meeting. It's not for the engineers. It's for the managers saying like, okay, here's the map of the area and here's where Curiosity's going to go, and they have some Software that they use to like show a map of like a region of Mars or whatever, and a motion trace and stuff like that. And so he made a map of Mark Watney's movements using that software, and he gave it to me. And also, like he, you know, the map points things out of like what they're called and what they're used. And he denoted like the Watney triangle,
+And it's like a high level meeting. It's not for the engineers. It's for the managers saying like, okay, here's the map of the area and here's where Curiosity's going to go, and they have some software that they use to like show a map of like a region of Mars or whatever, and a motion trace and stuff like that. And so he made a map of Mark Watney's movements using that software, and he gave it to me. And also, like he, you know, the map points things out of like what they're called and what they're used. And he denoted like the Watney triangle,
 
 [00:32:58] Adam:  
 Yes,

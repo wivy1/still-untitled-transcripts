@@ -392,7 +392,7 @@ We have been blessed on MythBusters over the years, and I don't know if we've ta
 We've been really blessed, and we've had a series of awesome producers. And then, but then we've also worked with people who are like outside contractors, which sometimes get in a pinch when schedules don't work.
 
 [00:12:33] Adam:  
-And they don’t Speak the same language, and usually the biggest problem.
+And they don’t speak the same language, and usually the biggest problem.
 
 [00:12:35] Will:  
 It's shorthand, right? It is literally that. Oh, we want to do this shot, and I don't even have to tell Joey because he knows. Oh, he's working over his shoulder, and this is the way to do that.

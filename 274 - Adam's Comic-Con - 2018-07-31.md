@@ -557,7 +557,7 @@ In an air conditioned space. Kyle was awesome. I love him. And then we went from
 Oh, that's so good!
 
 [00:15:42] Adam:  
-It's amazing. And FONCO FON Davis built one. I contributed a little R2-D2 head to it. It was.
+It's amazing. And FONCO, Fon Davis built one. I contributed a little R2-D2 head to it. It was.
 
 [00:15:49] Norm:  
 A lot of our friends in the builder community from Mike McMaster, Tom Spina,

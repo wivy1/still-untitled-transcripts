@@ -836,7 +836,7 @@ Like I'd seen this movie so many times, and yet without the narration, while he'
 That's counterintuitive because it's more information you should be seeing everything and hearing more.
 
 [00:26:01] Norm:  
-It's like Brian Cox's character in Adaptation when he's like. Don't you dare go to narration! It's the cheapest thing.
+It's like Brian Cox's character in Adaptation when he's like, "Don't you dare go to narration! It's the cheapest thing."
 
 [00:26:08] Adam:  
 He says in a movie that is narrated,
