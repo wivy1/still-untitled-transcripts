@@ -497,7 +497,7 @@ Wow. Wow. What?
 So, yeah, it's sort of mind-blowing when you think about this, our perceptions of time and place, and how that changes.
 
 [00:30:30] Adam:  
-Yeah, there's a story that came up. I'm still trying to find it. I should have just written to you, but about a paint mixing cave in Africa that was being they mostly they made ochre, but they found evidence of other colors in the strata as they went through it, and they it existed something like more than 15,000 years ago for like 3,000 years. It was used as this paint mixing cave.
+Yeah, there's a story that came up. I'm still trying to find it. I should have just written to you, but about a paint mixing cave in Africa that was being... They mostly made ochre, but they found evidence of other colors in the strata as they went through it, and they it existed something like more than 15,000 years ago for like 3,000 years. It was used as this paint mixing cave.
 
 [00:30:53] Will:  
 Sherwin Williams.

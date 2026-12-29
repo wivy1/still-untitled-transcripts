@@ -176,7 +176,7 @@ And yeah, absolutely. And so to follow that act,
 Yes,
 
 [00:06:00] Adam:  
-Is again another pressure, a really difficult thing. So how do you take these Characters, these stories, and do something interesting with them. And again, when you're representing a giant tentpole for one of the biggest franchises in history,
+Is again another pressure, a really difficult thing. So how do you take these characters, these stories, and do something interesting with them? And again, when you're representing a giant tentpole for one of the biggest franchises in history,
 
 [00:06:16] Norm:  
 And also we would be remiss not to mention that we had a Star Wars movie last year in Rogue One, which exceeded many people's expectations in being,

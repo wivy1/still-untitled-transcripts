@@ -143,7 +143,7 @@ Yeah, I mean, this type of design it's made for remixing. It's supposed to evolv
 So you made it like it was intentionally difficult enough that you needed more than just a handful of brains working on the problems. That's good.
 
 [00:06:41] Adam:  
-Oh, and that that was something that was really lovely to watch was that thread developing as the Tested community was. And by the way, my big heart to the Tested community, putting out the answers and collaborating on them, understanding that it's a group effort, but also going back to the Pittsburgh Maker video that we released last week, and all the makerspaces from Tested Premium members around the country saying, " Hey, we've got a makerspace." I love the volume and
+Oh, and that that was something that was really lovely to watch was that thread developing as the Tested community was - and by the way, my big heart to the Tested community, putting out the answers and collaborating on them, understanding that it's a group effort, but also going back to the Pittsburgh Maker video that we released last week, and all the makerspaces from Tested Premium members around the country saying, " Hey, we've got a makerspace." I love the volume and
 
 [00:07:09] Will:  
 Oh, that's awesome.
